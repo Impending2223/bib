@@ -5343,14 +5343,16 @@ entries:
     date: '1968-05-28'
     thread: robert-kennedy-campaign-primaries
     also: [elections-1968]
-    c: 'Aboard the plane from Los Angeles to Portland, late on the day of Oregon''s primary, as the polls close; Kennedy, Goodwin, staff and family.{1} Reports radioed to the plane: defeat almost certain.{2} The cabin falls silent. Kennedy, near Goodwin: "We frightened them."{3}'
-    n: '[[w.goodwin-remembering-america]], 533 (Goodwin''s account); [[w.witcover-85-days]], 220–21 (Oregon''s primary day in the Santa Barbara–Ventura area; a CBS sampling of 400 key precincts late in the day; shortly before 8:30, at the plane''s stairway, Dougherty of the *Los Angeles Times*: "Bad news, Bob"; Kennedy: "Oh. That''s too bad." On the flight back to Oregon, to a reporter: "I''ve lost. I''m not one of those who think that coming in second or third is winning"; Humphrey, not McCarthy, the big gainer; "I think what he [McCarthy] wanted most was to knock me off. I guess he may hate me that much"; "They will use Oregon as an excuse for not supporting me"; Dutton writes the telegram of congratulation to McCarthy, at Kennedy''s insistence; not Goodwin, the silence or "We frightened them"). See [[cal.1968-05-28.elections-1968-2]]. Names: Robert Kennedy, Goodwin.'
+    follows:
+      - cal.1968-05-28.robert-kennedy-campaign-primaries-10
+    c: 'Aboard the plane from Los Angeles to Portland, late on the day of Oregon''s primary, as the polls close; Kennedy, Goodwin, staff and family.{1} Reports radioed to the plane: defeat almost certain.{2} The cabin falls silent. Kennedy, near Goodwin: "We frightened them."{3} On the flight, collar open, he tells a reporter: "I''ve lost. I''m not one of those who think that coming in second or third is winning." Humphrey, not McCarthy, was the big gainer; of McCarthy: "I guess he may hate me that much." "They will use Oregon as an excuse for not supporting me."{4} Dutton writes out a telegram of congratulation to McCarthy; Kennedy had insisted on it.{5}'
+    n: '[[w.goodwin-remembering-america]], 533 (Goodwin''s account); [[w.witcover-85-days]], 220–21 (Oregon''s primary day in the Santa Barbara–Ventura area; a CBS sampling of 400 key precincts late in the day; shortly before 8:30, at the plane''s stairway, Dougherty of the *Los Angeles Times*: "Bad news, Bob"; Kennedy: "Oh. That''s too bad." On the flight back to Oregon, to a reporter: "I''ve lost. I''m not one of those who think that coming in second or third is winning"; Humphrey, not McCarthy, the big gainer; "I think what he [McCarthy] wanted most was to knock me off. I guess he may hate me that much"; "They will use Oregon as an excuse for not supporting me"; Dutton writes the telegram of congratulation to McCarthy, at Kennedy''s insistence; not Goodwin, the silence or "We frightened them"). The order: after [[cal.1968-05-28.robert-kennedy-campaign-primaries-10]], [[w.witcover-85-days]], 220 ("Just before his plane took off"). See [[cal.1968-05-28.elections-1968-2]]. Names: Robert Kennedy, Goodwin, Humphrey, Dutton, McCarthy.'
     src:
-      c: f8db07ac
+      c: 6a0b93e9
       rows:
         - 'w.goodwin-remembering-america 533: ?'
-        - 'w.witcover-85-days 220–21: ?'
-    tags: [name:kennedy-robert-f, name:goodwin-richard-n, state:or]
+        - 'w.witcover-85-days 220–21: 4, 5'
+    tags: [name:kennedy-robert-f, name:goodwin-richard-n, state:or, name:humphrey-hubert-h, name:dutton-frederick-g, name:mccarthy-eugene-j, ok:note-substance]
     variants:
       - unit: '2'
         witness: w.witcover-85-days
@@ -5506,6 +5508,17 @@ entries:
     c: 'Atlanta, the Capitol lawn. Maddox drapes the Constitution in black and lowers the flags to half-staff against the Court''s school ruling of May 27: "another attack by the U.S. Supreme Court."'
     n: '"Maddox Lowers Flag in Protest," *Washington Evening Star*, May 29, 1968, as printed in [114 Cong. Rec. 16,021](https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt12/pdf/GPO-CRECB-1968-pt12-5-3.pdf#page=53) (1968). See [[cal.1968-05-27.desegregation-schools]]. Names: Maddox.'
     tags: [name:maddox-lester, state:ga, city:atlanta]
+  - id: cal.1968-05-28.robert-kennedy-campaign-primaries-10
+    when: May 28
+    date: '1968-05-28'
+    time: 1968-05-29T03:30Z
+    time_approx: true
+    place: los-angeles
+    thread: robert-kennedy-campaign-primaries
+    c: 'Los Angeles, shortly before 8:30 p.m., before the plane takes off for Oregon. Dougherty of the *Los Angeles Times*, back with the network projections, meets Kennedy on the stairway: "Bad news, Bob." Kennedy: "Oh. That''s too bad." He goes back into the plane.'
+    n: '[[w.witcover-85-days]], 220. See [[cal.1968-05-28.robert-kennedy-campaign-primaries-2]]. Names: Robert Kennedy.'
+    tags: [name:kennedy-robert-f, ok:fields-place]
+    time_zone: America/Los_Angeles
   - id: cal.1968-05-29.consumers
     when: May 29
     date: '1968-05-29'
