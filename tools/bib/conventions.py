@@ -52,7 +52,7 @@ METHODS = [("primary", "q1", "In a primary"),
            (None, "qU", "Not found")]
 FILL = {m: f for m, f, _ in METHODS}
 LABEL = {m: t for m, _, t in METHODS}
-EXTRA = {"DC": "District of Columbia", "PR": "Puerto Rico", "VI": "Virgin Islands"}
+EXTRA = {"DC": "District of Columbia", "PR": "Puerto Rico", "VI": "Virgin Islands", "CZ": "Canal Zone"}
 NOT_A_PERSON = ("Not voting",)
 FILLS = 9
 STYLE = """<style id="cv-css">
@@ -177,6 +177,8 @@ def chosen_html(C, s, links):
 
 
 def apport(s):
+    if s.get("apportion"):               # a Call that gives the votes by State, not at large and by district (1960-D)
+        return s["apportion"]
     if s["districts"]:
         return f'{s["at_large"]} at large, 2 from each of {s["districts"]} districts.'
     return f'{s["at_large"]} at large.'
@@ -395,7 +397,7 @@ def problems(series=None):
                 if not C.get("hughes"):
                     out.append((where, f"{key} {st}: no votes"))
                 continue
-            if s.get("at_large", 0) + 2 * s.get("districts", 0) != s.get("votes"):
+            if not s.get("apportion") and s.get("at_large", 0) + 2 * s.get("districts", 0) != s.get("votes"):
                 out.append((where, f"{key} {st}: {s.get('at_large')} at large + 2 x {s.get('districts')} is not {s.get('votes')}"))
             if s.get("method") not in methods:
                 out.append((where, f"{key} {st}: method {s.get('method')!r} not in the list"))
