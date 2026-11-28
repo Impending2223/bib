@@ -835,3 +835,10 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Defaults taken: (1) a conference or work-group bulletin (简报) that prints the act is "Printed for internal circulation" in its year, as batch k's audit held, not an archive record; (2) a work a scholar names as the source of a whole section counts as cited for each act in that section that has no note of its own; (3) crimes, escapes and cadres' abuses known only from records keep "Made public:", while queues, hoarding, rumors, open complaints, fires seen by all and locusts stay open acts (rulings 78, 82).
 - Where it applies: every R27 batch.
 - To overrule: bulletins treated as records; the section source taken for no act without its own note; any of the kinds moved between open and hidden.
+
+## 85. R27: a provincial Party committee's notice sent down (Nov. 28, 2026)
+
+- The question (the audit of R27 batch n, `notes/r27/rest-n-audit.md`): ruling 80 names only the Center's directives; does a provincial Party committee's notice sent down to its counties (Hunan, Aug. 1961 and Apr. 16; Sichuan, July 8) count as printed for internal circulation in its year?
+- Default taken: yes. A provincial committee's notice issued as a Party document is "Printed for internal circulation" in its year, like the Center's (ruling 80). The three entries batch n named take the sentence in a later pass (`notes/r27/waiting.md`).
+- Where it applies: every R27 batch.
+- To overrule: only the Center's documents so counted.
