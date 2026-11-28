@@ -77,6 +77,8 @@ The owner, Nov. 24: "That's not what the handoff says, is it? Can you reconcile 
 22b. The sweep of the 70 months read that no auditor swept, for every pair of same-day entries a chronology prints in order (owner-rulings 56; `notes/sequence/rerule/summary.md`, "What is not done"), placed here by the owner on Nov. 25, about 1:35 p.m.: "Put the sweep at the bottom of the list, after the 1969 foundations and before the atomic-claims trial." With it, by the session's default, the second reader for the 171 links of group c's sweep, which the owner holds until then ("Hold the 171 links until they have a second reader").
 23. The atomic-claims trial, February 1960 (owner-rulings 35g; notes/proposals/claims-atomic.md, section 8): last.
 
+**For the owner to procure, R27 (Nov. 28; `notes/r27/copyright-pages.md`):** the first edition of *Yang Shangkun riji* (2001), on which "Made public" rests in about 4,600 entries (only the 2017 edition is on the Drive); the 1997 *Zhou Enlai nianpu, 1949–1976*, vols. 上 and 下 with their copyright pages (only a re-scan of vol. 中 is held; 1,312 entries); a copy of the 2013 *Mao Zedong nianpu* with its copyright page (643 entries); the front matter of Bo Yibo's *Ruogan zhongda juece* and of Zhang Yunsheng's *Maojiawan jishi*; and *Zhonggong dangshi renwu zhuan*, vol. 46 (the *Luo Ruiqing* chapter). Until then those entries take "(marking not seen)".
+
 **On file, not queued** (the owner, Nov. 16; C0 items 18–20): Operation SOLO's visibility leads; tidying; the Near East skeletons; the JFK, RFK and LBJ oral histories. **Old lists** (B) and **for the owner to procure** (E): as set out below.
 
 ## The new way of working (the owner, Nov. 10, 2026: "I approve both")
