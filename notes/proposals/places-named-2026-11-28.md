@@ -66,3 +66,11 @@ The location pass itself did not record its token use, so I cannot give its cost
 - Leave named places with no page out of the "Places:" sentence, as now.
 - Move the 9,000-entry reading of the place field ahead of the China batches.
 - A provenance and address distinction later: the two things above are already that distinction (the place field is where the act was done, the "about" places what it concerns). Showing it would be a change of display only.
+
+## The four entries of Feb. 7–9, 1960 (the owner, Nov. 28, about 3:50 p.m.)
+
+Two separate faults show here.
+
+**Tongwei, Las Vegas and Nanchong are recorded, but the "Places:" sentence leaves them out.** Each entry has its place field set (`tongwei`, `las-vegas`, `nanchong`), and the dateline at the right of the heading prints it. The "Places:" sentence lists only places that have a page of their own, and a city gets a page only with 50 entries or more (ruling 66, Nov. 26). Tongwei has 9 entries and Las Vegas 10, so neither has a page, and the sentence falls back to the province or State. That is not what you wanted. The fix is the same as ruling 88's second item, made wider: every place the entry's place field, its tags or its line gives appears in the sentence, linked where it has a page and as plain text where it has none. The coding agent building ruling 88 has this added to its work.
+
+**The sit-ins entry of Feb. 8 has no place at all.** It has no place field and no place tags, so the only place shown is the nation, from the visibility record. The location pass left it out: it names two cities, and the brief's rule for a run across cities (take the first, or two at most) was not applied. Under ruling 88 the build will find Durham in the line, and with it North Carolina. It will not find Winston-Salem, because the gazetteer has no row for it. Places the gazetteer lacks need a reader to add a row. The Sonnet reader of the 201 entries that open with a place will take this entry too, and add the missing row.
