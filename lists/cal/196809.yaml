@@ -2752,13 +2752,18 @@ entries:
     when: Sept. 26
     date: '1968-09-26'
     thread: program
-    c: Johnson has Wilbur Cohen brief the White House aides on the programs ahead, a talk he had heard days before; he asks them to pick the ten most far-reaching laws of the last thirty years for an article; the public must know the programs.
-    n: '[[w.dallek-flawed-giant]], 553. Names: Johnson, Cohen.'
+    c: Johnson has Wilbur Cohen brief the White House aides on the programs ahead, a talk he had heard days before;{1} he asks them to pick the ten most far-reaching laws of the last thirty years for an article;{2} the public must know the programs.{3}
+    n: '[[w.dallek-flawed-giant]], 553. Check: Dallek, 553, has Johnson ask for the ten most comprehensive laws "of the last 50 years," not thirty. Names: Johnson, Cohen.'
     src:
       c: ae90843b
       rows:
-        - 'w.dallek-flawed-giant 553: all'
+        - 'w.dallek-flawed-giant 553: 1, 3'
     tags: [name:johnson-lyndon-b, name:cohen-wilbur-j]
+    variants:
+      - unit: '2'
+        witness: w.dallek-flawed-giant
+        reads: the top ten "of the last 50 years"
+        at: '553'
   - id: cal.1968-09-26.china-leadership
     when: Sept. 26
     date: '1968-09-26'
