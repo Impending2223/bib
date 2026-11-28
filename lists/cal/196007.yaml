@@ -437,7 +437,7 @@ entries:
       rows:
         - 'w.white-making-of-the-president 123: 1'
         - 'w.white-making-of-the-president 126: 2'
-    tags: [name:monroney-almer-s, name:stevenson-adlai-e]
+    tags: [name:monroney-almer-s, name:stevenson-adlai-e, ok:fields-place]
   - id: cal.1960-07-02.congo
     when: July 2
     date: '1960-07-02'
@@ -4780,7 +4780,7 @@ entries:
         - 'w.kallina-kennedy-v-nixon 72: all'
         - 'via w.kallina-kennedy-v-nixon 72 n.58a: all'
         - 'via w.kallina-kennedy-v-nixon 72 n.58b: all'
-    tags: [name:kennedy-robert-f, name:lawrence-david-l, name:kennedy-john-f, name:green-william-j-jr, state:pa]
+    tags: [name:kennedy-robert-f, name:lawrence-david-l, name:kennedy-john-f, name:green-william-j-jr, state:pa, ok:fields-place]
   - id: cal.1960-07-08.elections-1960-5
     when: July 8
     date: '1960-07-08'
@@ -4806,7 +4806,7 @@ entries:
         - 'w.shesol-mutual-contempt 37: 1, 2'
         - 'via w.shesol-mutual-contempt 37 n.specter: 1, 2'
         - 'w.caro-passage-of-power 98: 1'
-    tags: [name:johnson-lyndon-b, name:kennedy-robert-f]
+    tags: [name:johnson-lyndon-b, name:kennedy-robert-f, ok:fields-time, ok:fields-place]
   - id: cal.1960-07-08.elections-1960-3
     when: July 8
     date: '1960-07-08'
@@ -5131,6 +5131,27 @@ entries:
     c: 'Khrushchev to Castro: should Cuba find it hard to sell its sugar, the Soviet Union will buy in 1960 the 700,000 tons the United States has refused; the Ministry of Foreign Trade to negotiate.'
     n: '[FRUS 1958–60, VI, doc. 549](https://history.state.gov/historicaldocuments/frus1958-60v06/d549) (the message, read by Dorticós at the rally of July 10; the Embassy''s unofficial translation, telegram 148 from Havana, July 11). To check: telegram 148 from Havana, July 11, Department of State, Central Files, 737.00/7–1160 (cited by FRUS 1958–60, VI, doc. 549). See [[cal.1960-07-09.cuba]]. Names: Khrushchev, Castro. Check: the day: Bonsal, by the same note, calls it Khrushchev''s letter of July 10.'
     tags: [name:khrushchev-nikita-s, name:castro-fidel]
+  - id: cal.1960-07-09.elections-1960-los-angeles
+    when: July 9
+    date: '1960-07-09'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: Los Angeles. Stevenson arrives, the afternoon.
+    n: '[[w.white-making-of-the-president]], 163 ("his arrival on Saturday afternoon"). Names: Stevenson.'
+    tags: [name:stevenson-adlai-e, city:los-angeles, state:ca]
+    time_range:
+      - 1960-07-09T19:00Z
+      - 1960-07-10T01:00Z
+    time_band: afternoon
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-09.elections-1960-los-angeles-2
+    when: July 9
+    date: '1960-07-09'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: Los Angeles. Kennedy's area commanders of the spring primaries arrive, with almost twenty young Massachusetts delegates picked for work on the floor. Some forty delegate-shepherds, each assigned a State's delegation, are to report every shift they find in it to a tabulating headquarters in Room 3308 of the Biltmore, which is to prepare a new total every hour from Friday to the balloting.
+    n: '[[w.white-making-of-the-president]], 157 (arrival "on the Saturday before Convention"; the shepherds; Room 3308). Names: Kennedy.'
+    tags: [name:kennedy-john-f, city:los-angeles, state:ca]
   - id: cal.1960-07-10.elections-1960-2
     when: July 10
     date: '1960-07-10'
@@ -5180,7 +5201,7 @@ entries:
         - 'via w.mann-walls-of-jericho 275 n.most-vice-presidents-dont-do-much: 4'
         - 'w.sorensen-kennedy 155: 1, 2'
         - 'w.white-making-of-the-president 160: 1, 2, 3, 4'
-    tags: [name:johnson-lyndon-b, name:kennedy-john-f, name:symington-william-s]
+    tags: [name:johnson-lyndon-b, name:kennedy-john-f, name:symington-william-s, ok:fields-time]
     aliases: [cal.1960-07-10.elections-1960-4]
   - id: cal.1960-07-10.elections-1960-5
     when: July 10
@@ -5457,6 +5478,27 @@ entries:
     c: Havana. A mass rally before the Presidential Palace; Castro, ill with pneumonia, absent. Dorticós reads Khrushchev's message offering to buy the sugar.
     n: '[FRUS 1958–60, VI, doc. 549](https://history.state.gov/historicaldocuments/frus1958-60v06/d549) (the rally; the Embassy''s reports, Central Files, 737.00/7–1060). To check: the Embassy''s telegrams on the rally, Department of State, Central Files, 737.00/7–1060 (cited by FRUS 1958–60, VI, doc. 549). See [[cal.1960-07-09.cuba-4]]. Names: Castro, Dorticós.'
     tags: [name:castro-fidel, name:dorticos-torrado-osvaldo]
+  - id: cal.1960-07-10.elections-1960-los-angeles-6
+    when: July 10
+    date: '1960-07-10'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: Los Angeles. Finney, Monroney's executive assistant, briefs Stevenson on the operations in Los Angeles in support of his candidacy.
+    n: '[[w.white-making-of-the-president]], 163 ("the Sunday morning after his arrival"). Names: Monroney, Stevenson.'
+    tags: [name:monroney-almer-s, name:stevenson-adlai-e, city:los-angeles, state:ca]
+    time_range:
+      - 1960-07-10T13:00Z
+      - 1960-07-10T19:00Z
+    time_band: morning
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-10.elections-1960-los-angeles-7
+    when: July 10–12
+    date: '1960-07-10'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: Los Angeles. Minnesota's delegation caucuses on Sunday, twice on Monday and twice on Tuesday, and does not decide. Humphrey has freed its delegates of any loyalty to him. Williams pleads Kennedy's cause to it; Mrs. Roosevelt and Lehman, Stevenson's. Freeman is to nominate Kennedy, McCarthy Stevenson; Humphrey is to decide nothing.
+    n: '[[w.white-making-of-the-president]], 161. See [[cal.1960-07-11.elections-1960-6]]. Names: Humphrey, Williams, Eleanor Roosevelt, Kennedy, Stevenson, Freeman, McCarthy. Check: the hours of the caucuses.'
+    tags: [name:humphrey-hubert-h, name:williams-g-mennen, name:roosevelt-eleanor, name:kennedy-john-f, name:stevenson-adlai-e, name:freeman-orville-l, name:mccarthy-eugene-j, city:los-angeles, state:ca]
   - id: cal.1960-07-11.congo
     when: July 11
     date: '1960-07-11'
@@ -5477,9 +5519,18 @@ entries:
     date: '1960-07-11'
     place: los-angeles
     thread: elections-1960-los-angeles
-    c: 'Democratic National Convention opens, Los Angeles, at the Memorial Sports Arena. The party''s primaries: map and returns below.'
-    n: CQ Guide 6th (2010) 404–405. See [[cal.1960-03-08.elections-1960]].
+    c: 'Democratic National Convention opens, Los Angeles, at the Memorial Sports Arena. The party''s primaries: map and returns below.{1} Rayburn is applauded warmly as it opens.{2}'
+    n: CQ Guide 6th (2010) 404–405. [[w.white-making-of-the-president]], 155. See [[cal.1960-03-08.elections-1960]].
+    src:
+      c: 5bd5217b
+      rows:
+        - 'w.white-making-of-the-president 155: 2'
     tags: [primaries:1960-D]
+    time_range:
+      - 1960-07-12T02:00Z
+      - 1960-07-12T05:00Z
+    time_band: evening
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-11.latin-america
     when: July 11
     date: '1960-07-11'
@@ -5561,7 +5612,7 @@ entries:
       c: f1308be6
       rows:
         - 'w.nixon-six-crises 312: all'
-    tags: [name:nixon-richard-m, name:church-frank, name:rogers-william-p, name:johnson-lyndon-b]
+    tags: [name:nixon-richard-m, name:church-frank, name:rogers-william-p, name:johnson-lyndon-b, ok:fields-time]
   - id: cal.1960-07-11.elections-1960-8
     when: July 11–13
     date: '1960-07-11'
@@ -5719,6 +5770,44 @@ entries:
     c: 'Bonsal, telegram 153 from Havana: the rally comparatively unsuccessful, its crowd the smallest at such a demonstration, many leaving before Dorticós spoke. After Khrushchev''s statement and letter no Cuban can contend Cuba is not aligned with the Soviet orbit; "a powerful influence in developments here"; the opposition unorganized and leaderless.'
     n: '[FRUS 1958–60, VI, doc. 549](https://history.state.gov/historicaldocuments/frus1958-60v06/d549) (the telegram described and quoted). To check: telegram 153 from Havana, July 11, Department of State, Central Files, 737.00/7–1160 (cited by FRUS 1958–60, VI, doc. 549). See [[cal.1960-07-10.cuba]]. Names: Bonsal, Dorticós, Khrushchev.'
     tags: [name:bonsal-philip-w, name:dorticos-torrado-osvaldo, name:khrushchev-nikita-s]
+  - id: cal.1960-07-11.elections-1960-los-angeles-4
+    when: By July 11
+    date: '1960-07-11'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: 'Los Angeles. A cottage beside the Sports Arena, assigned to Kennedy by lot, becomes his liaison post: direct telephone lines run from it out to the convention and under the hall''s floor to telephone posts on the chairs of the Massachusetts, Illinois, Michigan, New York, Wyoming and Rhode Island delegations; eight of the forty shepherds are to carry walkie-talkies. Ribicoff and Robert Kennedy are to be floor managers; other lines run to the switchboard of Suite 8315, to Kennedy''s hideaway in Hollywood and to his public suite.'
+    n: '[[w.white-making-of-the-president]], 157–58. Check: the day. Names: Ribicoff, Robert Kennedy, Kennedy.'
+    tags: [name:ribicoff-abraham, name:kennedy-robert-f, name:kennedy-john-f, city:los-angeles, state:ca]
+  - id: cal.1960-07-11.elections-1960-los-angeles-5
+    when: July 11
+    date: '1960-07-11'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-11.elections-1960
+    c: Los Angeles, the Sports Arena. Senator Frank Church of Idaho gives the keynote address.
+    n: '[[w.white-making-of-the-president]], 153 ("on Monday evening"). To check: the keynote address. See [[cal.1960-07-11.elections-1960]]. Names: Church.'
+    tags: [name:church-frank, city:los-angeles, state:ca]
+    time_range:
+      - 1960-07-12T02:00Z
+      - 1960-07-12T05:00Z
+    time_band: evening
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-11.elections-1960-los-angeles-6
+    when: July 11
+    date: '1960-07-11'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-11.elections-1960
+    c: Los Angeles. About an hour after the convention opens, an endless chain of marchers, young and old, some with baby carriages, rings the Sports Arena chanting "We want Stevenson"; it parades round it all that evening.
+    n: '[[w.white-making-of-the-president]], 162–63. See [[cal.1960-07-11.elections-1960]]. Names: Stevenson.'
+    tags: [name:stevenson-adlai-e, city:los-angeles, state:ca]
+    time_range:
+      - 1960-07-12T02:00Z
+      - 1960-07-12T05:00Z
+    time_band: evening
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-12.congo
     when: July 12
     date: '1960-07-12'
@@ -5839,32 +5928,28 @@ entries:
         - 'w.white-making-of-the-president 163: all'
     tags: [name:docking-george, name:loveless-herschel-c, name:kennedy-john-f, state:ks, state:ia]
   - id: cal.1960-07-12.elections-1960-6
-    when: July 12–13
+    when: July 12
     date: '1960-07-12'
+    time: 1960-07-12T17:30Z
     place: los-angeles
     thread: elections-1960-los-angeles
-    c: 'Los Angeles. Stevenson speaks to Minnesota''s caucus, at its asking, and does not summon it to follow him. In the afternoon he takes his seat with Illinois on the floor, to an eruption from floor and galleries. At one in the morning, in the Sheraton-West''s LaFayette Room, to some 250 delegates and alternates: "But I have promises to keep."'
-    n: '[[w.white-making-of-the-president]], 163–64; [[w.schlesinger-journals]], 71–73 (the entry headed July 13: Humphrey calls the Minnesota caucus to order at 10:30 a.m., Kennedy and the other candidates having addressed it the day before; Stevenson, who has agreed to come, enters to a crowd that "went wild" and speaks, "polished, graceful, courtly, charming, rather noncommittal"; at 6 o''clock Stevenson comes to the floor, "The galleries went mad" and on the floor "there was pandemonium"; invited to the rostrum, he repeats his Biltmore joke ("the last man to survive") and the demonstration "quieted down almost instantly"; not the Sheraton-West meeting); [[w.salinger-with-kennedy]], 42 (the tumultuous demonstration when Stevenson takes his seat with the Illinois delegation, the house packed by his Southern California supporters; told that very morning by Illinois leaders that he could not count on his own State; not the Minnesota caucus or the LaFayette Room). Check: the day and the hour: [[w.schlesinger-journals]], 71–73, has the Minnesota caucus at 10:30 a.m. and the floor appearance at 6 o''clock in the entry headed July 13; this entry has the afternoon of July 12 for the floor. Check: the day of Stevenson''s seat with Illinois: [[w.salinger-with-kennedy]], 42, has it "the first day of the convention" (July 11). See [[cal.1960-07-11.elections-1960]]. Names: Stevenson.'
-    src:
-      c: 902af383
-      rows:
-        - 'w.white-making-of-the-president 163–64: all'
-        - 'w.schlesinger-journals 71–73: ?'
-        - 'w.salinger-with-kennedy 42: ?'
-    tags: [name:stevenson-adlai-e]
+    c: Los Angeles, Tuesday morning, 10:30. Humphrey calls Minnesota's caucus to order; Stevenson, come at its asking, enters to a crowd that goes wild and speaks, and does not summon it to follow him.
+    n: '[[w.schlesinger-journals]], 71–72 (the entry headed July 13); [[w.white-making-of-the-president]], 163 (Tuesday morning; the caucus asks him to come; he does not summon it to follow; not the hour). The hour: Humphrey calls the caucus to order "At 10:30 A.M." (Schlesinger, 71). The day: White''s Tuesday; Schlesinger''s entry headed July 13 tells Tuesday''s events, and its next, headed July 14, holds the balloting of July 13. Split under R17 and R25b: Stevenson''s seat on the floor is [[cal.1960-07-12.elections-1960-los-angeles-6]], his talk in the LaFayette Room [[cal.1960-07-13.elections-1960-los-angeles-17]]. See [[cal.1960-07-11.elections-1960]]. Names: Humphrey, Stevenson.'
+    tags: [name:stevenson-adlai-e, name:humphrey-hubert-h]
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-12.elections-1960-7
-    when: July 12–13
+    when: July 12
     date: '1960-07-12'
     place: los-angeles
     thread: elections-1960-los-angeles
-    also: [robert-kennedy]
-    c: 'Los Angeles. North Dakota''s delegation in revolt the night of July 12; Shriver works through the night on the delegate whose half-vote holds the unit rule. July 13, morning, Room 8315 of the Biltmore: Robert Kennedy''s last count with his State shepherds, 739½, New Jersey to be broken open after the first ballot.'
-    n: '[[w.white-making-of-the-president]], 168. See [[cal.1960-07-12.elections-1960-8]]. Names: Shriver, Robert Kennedy.'
-    src:
-      c: 9af0a736
-      rows:
-        - 'w.white-making-of-the-president 168: all'
-    tags: [name:shriver-r-sargent, name:kennedy-robert-f]
+    c: Los Angeles. North Dakota's delegation in revolt the night of July 12; Shriver works through the night on the delegate whose half-vote holds the unit rule, and North Dakota's eleven votes are safe again.
+    n: '[[w.white-making-of-the-president]], 164, 168. Split under R17: the morning''s count in Room 8315 of July 13 is on [[cal.1960-07-13.elections-1960-3]]. See [[cal.1960-07-12.elections-1960-8]]. Names: Shriver.'
+    tags: [name:shriver-r-sargent]
+    time_range:
+      - 1960-07-13T05:00Z
+      - 1960-07-13T07:00Z
+    time_band: night
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-12.elections-1960-4
     when: July 12
     date: '1960-07-12'
@@ -6097,6 +6182,46 @@ entries:
     c: 'Beidaihe 北戴河, the Central Work Conference 中共中央工作会议. Zhu De 朱德, in the third group: the chief thing now is to do our construction well, more steel and more grain.'
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1779. Made public: 2016. Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, vis:only:prc]
+  - id: cal.1960-07-12.elections-1960-los-angeles-3
+    when: July 12
+    date: '1960-07-12'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: Los Angeles. The chain of Stevenson marchers round the Sports Arena seems to have doubled in numbers; their chant is heard inside the hall.
+    n: '[[w.white-making-of-the-president]], 163. See [[cal.1960-07-11.elections-1960-los-angeles-6]]. Names: Stevenson.'
+    tags: [name:stevenson-adlai-e, city:los-angeles, state:ca]
+  - id: cal.1960-07-12.elections-1960-los-angeles-4
+    when: July 12
+    date: '1960-07-12'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: Los Angeles, the Ambassador. A rump faction of New York's delegation meets that night to reconsider Stevenson's chances.
+    n: '[[w.white-making-of-the-president]], 164. Names: Stevenson.'
+    tags: [name:stevenson-adlai-e, city:los-angeles, state:ca]
+    time_range:
+      - 1960-07-13T05:00Z
+      - 1960-07-13T07:00Z
+    time_band: night
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-12.elections-1960-los-angeles-5
+    when: July 12
+    date: '1960-07-12'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: Los Angeles. Stevenson's leaders count thirty-three publicly announced California votes for him and commitments for twelve more, to be turned as switches after the first ballot, their number less important than the trend they would start.
+    n: '[[w.white-making-of-the-president]], 164. Check: the day (the midnight of Tuesday, by White); the thirty-three against the thirty and a half to thirty-one and a half of [[cal.1960-07-12.elections-1960-8]]. Names: Stevenson.'
+    tags: [name:stevenson-adlai-e, city:los-angeles, state:ca]
+  - id: cal.1960-07-12.elections-1960-los-angeles-6
+    when: July 12
+    date: '1960-07-12'
+    time: 1960-07-13T01:00Z
+    time_approx: true
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: 'Los Angeles, the Sports Arena, about 6 o''clock. Stevenson comes onto the floor and takes his seat with Illinois''s delegation; galleries and delegates erupt, crushing him until he is brought safely to the platform. Invited to the rostrum, he repeats the joke of the morning''s caucus, the nominee will be "the last man to survive"; the demonstration quiets almost at once. Salinger: the house packed by his Southern California supporters; Stevenson told that morning by Illinois''s leaders that he could not count on his own State.'
+    n: '[[w.schlesinger-journals]], 72–73 (the entry headed July 13); [[w.white-making-of-the-president]], 163–64 ("On Tuesday afternoon"; not the hour or the joke); [[w.salinger-with-kennedy]], 42 (Salinger''s account; not the hour or the joke). The hour: "at 6 o''clock" (Schlesinger, 72). The day: White''s Tuesday; Schlesinger''s entry headed July 13 tells Tuesday''s events, and its next, headed July 14, holds the balloting of July 13. See [[cal.1960-07-12.elections-1960-6]]. Names: Stevenson, Salinger. Check: the day: Salinger, 42, has it "the first day of the convention" (July 11).'
+    tags: [name:stevenson-adlai-e, name:salinger-pierre, city:los-angeles, state:ca]
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-13.congo
     when: July 13–14
     date: '1960-07-13'
@@ -6122,15 +6247,17 @@ entries:
   - id: cal.1960-07-13.elections-1960
     when: July 13
     date: '1960-07-13'
+    time: 1960-07-14T04:15Z
+    time_approx: true
     thread: elections-1960-los-angeles
     follows:
       - cal.1960-07-13.elections-1960-5
       - cal.1960-07-13.elections-1960-los-angeles-3
       - cal.1960-07-13.elections-1960-los-angeles-4
-    c: 'Kennedy nominated on the first ballot, Wyoming''s votes putting him over: Kennedy 806, Johnson 409, Symington 86, Stevenson 79½.{1} 761 needed.{2}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 205–06 (Robert Kennedy''s count, Wednesday, 740: 21 short, by Schlesinger''s journal); [[w.white-making-of-the-president]], 165–70 (McCarthy''s speech for Stevenson; the count; Wyoming; the final tally, 169 n.9); [[w.guthman-we-band-of-brothers]], 74, 76–77 (761 needed; Wyoming''s 15 votes putting him over; not the totals); [[w.caro-passage-of-power]], 107 (the roll call from about 9:15: Kennedy 806, Johnson 409, the others together 306; Wyoming''s fifteen votes putting Kennedy over, at 763; not Symington''s and Stevenson''s totals, nor the 761); [[w.clifford-counsel-to-the-president-2]], 316 (the first-ballot victory on the evening of July 13: Kennedy 806, Johnson 409, Symington 86; not Wyoming, Stevenson''s total or the 761); [[w.ball-past-has-another-pattern]], 159 (McCarthy''s nominating speech for Stevenson, "inspired", and the protracted demonstration when Stevenson came to the convention floor; Ball gives no day; not the count); [[w.salinger-with-kennedy]], 35, 43 (761 needed, 35; the model home outside the Sports Arena with Robert Kennedy, O''Brien, O''Donnell and Smith; Wyoming''s fifteen votes put him over, 43; not the totals); [[w.obrien-no-final-victories]], 82–83 (the roll call, Wednesday night; O''Brien on the floor near the California delegation, which gives Kennedy 33½ of its 81; Wyoming puts Kennedy over, Edward Kennedy waving its standard; not the totals or the 761). [[w.kallina-kennedy-v-nixon]], 72–73 (Wyoming''s votes; 806; 761 needed). [[w.sorensen-kennedy]], 158–61. After [[cal.1960-07-13.elections-1960-5|Johnson''s plea of the morning]]. To check: Schlesinger, journal, July 14, 1960 (cited by [[w.schlesinger-robert-kennedy-and-his]], 206 n.64); Hugh Sidey OHI, Apr. 7, 1964, JFK Library; Joseph D. Tydings OHI, Sept. 30, 1965, JFK Library (cited by [[w.kallina-kennedy-v-nixon]], 73 n.59). See [[cal.1960-07-12.elections-1960]]. Names: Kennedy, Johnson, Symington, Stevenson.'
+    c: 'Kennedy nominated on the first ballot, Wyoming''s votes putting him over: Kennedy 806, Johnson 409, Symington 86, Stevenson 79½.{1} 761 needed.{2} The roll opens with Alabama: Johnson 20, Kennedy 3½, Stevenson ½, Symington 3½. At Washington''s call Kennedy stands at 710, West Virginia''s 15 and Wisconsin''s 23 to come; Wyoming''s national committeeman, Tracy S. McCraken, casts all fifteen for Kennedy, making 763.{3} All others together, 140½.{4} The roll call from about 9:15 p.m.{5}'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 205–06 (Robert Kennedy''s count, Wednesday, 740: 21 short, by Schlesinger''s journal); [[w.white-making-of-the-president]], 165–70 (McCarthy''s speech for Stevenson; the count; Wyoming; the final tally, 169 n.9); [[w.guthman-we-band-of-brothers]], 74, 76–77 (761 needed; Wyoming''s 15 votes putting him over; not the totals); [[w.caro-passage-of-power]], 107 (the roll call from about 9:15: Kennedy 806, Johnson 409, the others together 306; Wyoming''s fifteen votes putting Kennedy over, at 763; not Symington''s and Stevenson''s totals, nor the 761); [[w.clifford-counsel-to-the-president-2]], 316 (the first-ballot victory on the evening of July 13: Kennedy 806, Johnson 409, Symington 86; not Wyoming, Stevenson''s total or the 761); [[w.ball-past-has-another-pattern]], 159 (McCarthy''s nominating speech for Stevenson, "inspired", and the protracted demonstration when Stevenson came to the convention floor; Ball gives no day; not the count); [[w.salinger-with-kennedy]], 35, 43 (761 needed, 35; the model home outside the Sports Arena with Robert Kennedy, O''Brien, O''Donnell and Smith; Wyoming''s fifteen votes put him over, 43; not the totals); [[w.obrien-no-final-victories]], 82–83 (the roll call, Wednesday night; O''Brien on the floor near the California delegation, which gives Kennedy 33½ of its 81; Wyoming puts Kennedy over, Edward Kennedy waving its standard; not the totals or the 761); [[w.white-making-of-the-president]], 169; [[w.white-making-of-the-president]], 169 n.9; [[w.caro-passage-of-power]], 107. [[w.kallina-kennedy-v-nixon]], 72–73 (Wyoming''s votes; 806; 761 needed). [[w.sorensen-kennedy]], 158–61. After [[cal.1960-07-13.elections-1960-5|Johnson''s plea of the morning]]. To check: Schlesinger, journal, July 14, 1960 (cited by [[w.schlesinger-robert-kennedy-and-his]], 206 n.64); Hugh Sidey OHI, Apr. 7, 1964, JFK Library; Joseph D. Tydings OHI, Sept. 30, 1965, JFK Library (cited by [[w.kallina-kennedy-v-nixon]], 73 n.59). See [[cal.1960-07-12.elections-1960]]. Names: Kennedy, Johnson, Symington, Stevenson.'
     src:
-      c: 4424f56c
+      c: 752654fd
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 205–06: 2'
         - 'via w.schlesinger-robert-kennedy-and-his 206 n.64: 2'
@@ -6140,24 +6267,27 @@ entries:
         - 'w.sorensen-kennedy 158–61: 1, 2'
         - 'w.white-making-of-the-president 165–70: 1, 2'
         - 'w.guthman-we-band-of-brothers 74, 76–77: 1, 2'
-        - 'w.caro-passage-of-power 107: 1'
         - 'w.clifford-counsel-to-the-president-2 316: ?'
         - 'w.ball-past-has-another-pattern 159: ?'
         - 'w.salinger-with-kennedy 35, 43: 2'
         - 'w.obrien-no-final-victories 82–83: ?'
+        - 'w.white-making-of-the-president 169: 3'
+        - 'w.white-making-of-the-president 169 n.9: 4'
+        - 'w.caro-passage-of-power 107: 1, 5'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:stevenson-adlai-e, name:symington-william-s]
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-13.elections-1960-2
-    when: July 13–14
+    when: July 13
     date: '1960-07-13'
     thread: elections-1960-los-angeles
-    c: 'Clifford, for Symington, has Kennedy''s offer of second place by the evening: "We had a deal signed, sealed and delivered," by Clifford''s account.{1} In the early morning word from Johnson''s headquarters that he would accept;{2} the next morning Kennedy tells Clifford he cannot keep the agreement.{3}'
-    n: '[[w.kallina-kennedy-v-nixon]], 76–77. [[w.clifford-counsel-to-the-president-2]], 316–19 (the offer, for Symington, and its withdrawal, by Clifford''s account; not the quotation). To check: [[w.stossel-sarge]], 151–55. See [[cal.1960-07-13.elections-1960]]. Names: Clifford, Symington, Kennedy, Johnson. Check: Clifford, 317–18, has Kennedy''s offer late on Thursday, July 14, and its withdrawal the next morning, Johnson having accepted; Johnson was named July 14 ([[cal.1960-07-14.elections-1960]]).'
-    src:
-      c: cd7b2f89
-      rows:
-        - 'w.kallina-kennedy-v-nixon 76–77: 1, 2, 3'
-        - 'w.clifford-counsel-to-the-president-2 316–19: 1, 3'
-    tags: [name:clifford-clark, name:symington-william-s, name:kennedy-john-f, name:johnson-lyndon-b]
+    c: 'Clifford, for Symington, has Kennedy''s offer of second place by the evening: "We had a deal signed, sealed and delivered," by Clifford''s account.{1}'
+    n: '[[w.kallina-kennedy-v-nixon]], 76–77. [[w.clifford-counsel-to-the-president-2]], 316–19 (the offer, for Symington, by Clifford''s account; not the quotation). Split under R17: the word from Johnson''s headquarters in the early morning is now on [[cal.1960-07-14.elections-1960-los-angeles-2]], Kennedy''s word to Clifford that he cannot keep the agreement on [[cal.1960-07-14.elections-1960-los-angeles-22]]. To check: [[w.stossel-sarge]], 151–55. See [[cal.1960-07-13.elections-1960]]. Names: Clifford, Symington, Kennedy. Check: Clifford, 317–18, has Kennedy''s offer late on Thursday, July 14, and its withdrawal the next morning, Johnson having accepted; Johnson was named July 14 ([[cal.1960-07-14.elections-1960]]).'
+    tags: [name:clifford-clark, name:symington-william-s, name:kennedy-john-f]
+    time_range:
+      - 1960-07-14T02:00Z
+      - 1960-07-14T05:00Z
+    time_band: evening
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-13.elections-1960-6
     when: July 13
     date: '1960-07-13'
@@ -6195,21 +6325,21 @@ entries:
   - id: cal.1960-07-13.elections-1960-3
     when: July 13
     date: '1960-07-13'
+    time: 1960-07-13T15:30Z
+    place: los-angeles
     thread: elections-1960-los-angeles
-    c: 'Wednesday morning, the day of the nomination.{1} Robert Kennedy''s count, 740, twenty-one short: "If we don''t win tonight, we''re dead."{2} To Washington''s delegates: his own preference for second place "is not going to determine who is selected."{3}'
-    n: '[[w.shesol-mutual-contempt]], 40, 43; [[w.kallina-kennedy-v-nixon]], 72 (Robert Kennedy to his workers, the morning: "If we don''t win tonight, we''re dead."); [[w.schlesinger-journals]], 73 (Robert Kennedy''s 8:30 staff meeting before the balloting, in the journal entry headed July 14: the states run through for "the rock-bottom Kennedy tally," about 740 votes, 21 short of a majority; "if Jack had 720 votes by Washington, enough votes would shift"; not the words "If we don''t win tonight, we''re dead" or Washington''s delegates). Check: the day: [[w.schlesinger-journals]], 73, has the 8:30 staff meeting and the balloting in the entry headed July 14; this entry has Wednesday, July 13. Names: Robert Kennedy.'
+    also: [robert-kennedy]
+    c: 'Wednesday morning, the day of the nomination.{1} Robert Kennedy''s count, 740, twenty-one short: "If we don''t win tonight, we''re dead."{2} To Washington''s delegates: his own preference for second place "is not going to determine who is selected."{3} White: the count taken in Room 8315 of the Biltmore with the State shepherds, 739½, New Jersey to be broken open after the first ballot.{4}'
+    n: '[[w.shesol-mutual-contempt]], 40, 43; [[w.kallina-kennedy-v-nixon]], 72 (Robert Kennedy to his workers, the morning: "If we don''t win tonight, we''re dead."); [[w.schlesinger-journals]], 73 (Robert Kennedy''s 8:30 staff meeting before the balloting, in the journal entry headed July 14: the states run through for "the rock-bottom Kennedy tally," about 740 votes, 21 short of a majority; "if Jack had 720 votes by Washington, enough votes would shift"; not the words "If we don''t win tonight, we''re dead" or Washington''s delegates); [[w.white-making-of-the-president]], 168. The hour: "Bobby Kennedy''s 8:30 staff meeting" (Schlesinger, 73). The day: the journal''s entry headed July 14 holds the balloting of July 13, and its entry headed July 13 the events of Tuesday, July 12. Names: Robert Kennedy. Check: White, 157, has the shepherds gather in Room 8315 at nine each morning.'
     src:
-      c: fe20c2e3
+      c: 8e2c88d4
       rows:
         - 'w.shesol-mutual-contempt 40: 1, 2'
         - 'w.shesol-mutual-contempt 43: 3'
         - 'w.kallina-kennedy-v-nixon 72: 2'
         - 'w.schlesinger-journals 73: ?'
+        - 'w.white-making-of-the-president 168: 4'
     tags: [name:kennedy-robert-f]
-    time_range:
-      - 1960-07-13T13:00Z
-      - 1960-07-13T19:00Z
-    time_band: morning
     time_zone: America/Los_Angeles
   - id: cal.1960-07-13.elections-1960-4
     when: July 13
@@ -6290,26 +6420,28 @@ entries:
   - id: cal.1960-07-13.elections-1960-los-angeles
     when: July 13
     date: '1960-07-13'
+    place: los-angeles
     thread: elections-1960-los-angeles
-    c: 'The afternoon and evening of the balloting.{1} Kennedy slips out the back of his hideaway on North Rossmore Boulevard with Powers to the Beverly Hills villa his father has rented: the pool, Irish stew with his father and mother, Powers and Anne Gargan.{2} Back at eight, he marks the vote he expects from each State on his headquarters'' sample ballot, from memory, and by his special telephone finds it matches Robert Kennedy''s tally to the half-vote.{3} At Wyoming, to Powers: "This could do it."{4}'
-    n: '[[w.white-making-of-the-president]], 168–69; [[w.wofford-of-kennedys-and-kings]], 53 (that afternoon Kennedy goes to his parents'' pool, by the back fire escape and over a fence, eluding the newsmen; not Powers, Rossmore, the stew or the sample ballot); [[w.odonnell-johnny-we-hardly-knew]], 209–12 (out the back and over the fence to the Marion Davies house, a swim, Rayburn nominating Johnson and Freeman nominating Kennedy on television, dinner with his parents and Ann Gargan; back to the apartment, a tally sheet; the roll call; see Variant). Check: Wofford, 53, puts Joseph Kennedy''s encampment at Marion Davies'' villa in Santa Monica, not Beverly Hills. See [[cal.1960-07-13.elections-1960]]. Names: Kennedy, Powers, Joseph Kennedy, Robert Kennedy.'
+    follows:
+      - cal.1960-07-13.elections-1960-los-angeles-14
+    c: 'The afternoon of the balloting.{1} Kennedy slips out the back of his hideaway on North Rossmore Boulevard with Powers to the Beverly Hills villa his father has rented: the pool, Irish stew with his father and mother, Powers and Anne Gargan.{2}'
+    n: '[[w.white-making-of-the-president]], 168–69; [[w.wofford-of-kennedys-and-kings]], 53 (that afternoon Kennedy goes to his parents'' pool, by the back fire escape and over a fence, eluding the newsmen; not Powers, Rossmore or the stew); [[w.odonnell-johnny-we-hardly-knew]], 209–10 (out the back by the fire escape and over the fence to the Marion Davies house; a swim; dinner with his parents and Ann Gargan; see Variant). Split under R17 and R25b: the marking of the sample ballot at eight is [[cal.1960-07-13.elections-1960-los-angeles-18]], the words at Wyoming [[cal.1960-07-13.elections-1960-los-angeles-19]]. Check: Wofford, 53, puts Joseph Kennedy''s encampment at Marion Davies'' villa in Santa Monica, not Beverly Hills. The order: after [[cal.1960-07-13.elections-1960-los-angeles-14]], [[w.white-making-of-the-president]], 168 (out the back on his return at 3:30). See [[cal.1960-07-13.elections-1960]]. Names: Kennedy, Powers, Joseph Kennedy.'
     src:
-      c: 872d9ce2
       rows:
-        - 'w.white-making-of-the-president 168–69: 1, 2, 3, 4'
-        - 'via w.white-making-of-the-president 169 n.text: 3, 4'
-        - 'w.wofford-of-kennedys-and-kings 53: ?'
-        - 'w.odonnell-johnny-we-hardly-knew 209–12: 1'
-    tags: [name:kennedy-john-f, name:powers-david-f, name:kennedy-joseph-p, name:kennedy-robert-f]
+        - 'w.white-making-of-the-president 168–69: 1, 2'
+        - 'w.wofford-of-kennedys-and-kings 53: 2'
+        - 'w.odonnell-johnny-we-hardly-knew 209–10: 1'
+    tags: [name:kennedy-john-f, name:powers-david-f, name:kennedy-joseph-p]
     variants:
       - unit: '2'
         witness: w.odonnell-johnny-we-hardly-knew
         reads: dinner at the Davies house of "beef stew, hot rolls, salad and milk" with the Ambassador, Mrs. Kennedy and Ann Gargan; the address is "522 North Rossmore Avenue"
         at: 205, 210
-      - unit: '4'
-        witness: w.odonnell-johnny-we-hardly-knew
-        reads: 'at Wyoming, with 750 of the 761 votes, Kennedy, seeing Teddy "crouching in the middle of the Wyoming delegation with a wide grin," said: "This may be it."'
-        at: 211–12
+    time_range:
+      - 1960-07-13T19:00Z
+      - 1960-07-14T01:00Z
+    time_band: afternoon
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-13.elections-1960-los-angeles-2
     when: July 13
     date: '1960-07-13'
@@ -6317,7 +6449,7 @@ entries:
     place: los-angeles
     thread: elections-1960-los-angeles
     c: 'Los Angeles, the Sports Arena, the convention gaveled to order at 3 p.m. Rayburn makes the first nominating speech, for Johnson: "a poor boy who dreamed great dreams." Johnson watches it on television in his suite.'
-    n: '[[w.caro-passage-of-power]], 106–07. The time is the session''s opening; the speech''s hour is not given. Names: Rayburn, Johnson. Check: the hour of the speech.'
+    n: '[[w.caro-passage-of-power]], 106–07. The time is the session''s opening; the speech''s hour is not given. Check: the hour of Rayburn''s speech: White, 167, has the nominations beginning at four o''clock; the session opened at three (Caro, 106). Names: Rayburn, Johnson. Check: the hour of the speech.'
     tags: [name:rayburn-sam, name:johnson-lyndon-b]
     time_zone: America/Los_Angeles
   - id: cal.1960-07-13.elections-1960-los-angeles-3
@@ -6349,7 +6481,7 @@ entries:
     thread: elections-1960-los-angeles
     c: 'Los Angeles, the Biltmore, Kennedy''s suite, the Golden Door. A message from Kenny, Hudson County leader: after a long caucus that morning, Governor Meyner still holds New Jersey''s forty-one votes for himself on the first ballot; Kennedy can count on thirty-one on the second.'
     n: '[[w.odonnell-johnny-we-hardly-knew]], 208 (O''Donnell''s and Powers''s account). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Kennedy.'
-    tags: [name:kennedy-john-f, state:nj, city:los-angeles]
+    tags: [name:kennedy-john-f, state:nj, city:los-angeles, ok:fields-time]
   - id: cal.1960-07-13.elections-1960-los-angeles-6
     when: July 13
     date: '1960-07-13'
@@ -6358,6 +6490,11 @@ entries:
     c: 'Los Angeles, the Biltmore, Kennedy''s suite, at lunch, to his sister Pat Lawford, on the split in the California delegation over Stevenson: "Maybe I shouldn''t have listened to Pat Brown. I should have entered that primary."'
     n: '[[w.odonnell-johnny-we-hardly-knew]], 209 (O''Donnell''s and Powers''s account). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Kennedy, Brown.'
     tags: [name:kennedy-john-f, state:ca, city:los-angeles, name:brown-edmund-g]
+    time_range:
+      - 1960-07-13T19:00Z
+      - 1960-07-13T21:00Z
+    time_band: workday midday
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-13.elections-1960-nomination
     when: July 13
     date: '1960-07-13'
@@ -6452,6 +6589,149 @@ entries:
         - 'w.friedman-shadow-cold-war 56: all'
         - 'via x.1960-07-13.mfa-report-situation-black-africa-july-13: ?'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1960-07-13.elections-1960-los-angeles-9
+    when: July 13
+    date: '1960-07-13'
+    time: 1960-07-13T23:00Z
+    time_approx: true
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: 'Los Angeles. By four o''clock the Stevenson marchers about the Sports Arena are six and eight abreast, chanting; the police call for reinforcements as the marchers threaten to storm the hall. An evening paper''s banner: "Kennedy Bandwagon Falters"; another: "Kennedy Tide Ebbs."'
+    n: '[[w.white-making-of-the-president]], 165 (the hour: "By four o''clock"). See [[cal.1960-07-12.elections-1960-los-angeles-3]]. Names: Stevenson, Kennedy.'
+    tags: [name:kennedy-john-f, name:stevenson-adlai-e, city:los-angeles, state:ca]
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-13.elections-1960-los-angeles-10
+    when: July 13
+    date: '1960-07-13'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-13.elections-1960-los-angeles-2
+    c: Los Angeles, the Sports Arena. Governor Orville Freeman of Minnesota places Kennedy in nomination.
+    n: '[[w.odonnell-johnny-we-hardly-knew]], 210 (Kennedy, at the Davies house, sees Rayburn nominate Johnson, swims, and sees Freeman nominate Kennedy); [[w.white-making-of-the-president]], 161 (the plan: Freeman to nominate Kennedy, McCarthy Stevenson). The hour: during Kennedy''s afternoon at the pool ([[w.white-making-of-the-president]], 169; [[w.odonnell-johnny-we-hardly-knew]], 210). The order: after [[cal.1960-07-13.elections-1960-los-angeles-2]], [[w.caro-passage-of-power]], 106 (Rayburn''s "the first nominating speech"); [[w.odonnell-johnny-we-hardly-knew]], 210. Names: Freeman, Kennedy.'
+    tags: [name:freeman-orville-l, name:kennedy-john-f, city:los-angeles, state:ca]
+    time_range:
+      - 1960-07-13T19:00Z
+      - 1960-07-14T01:00Z
+    time_band: afternoon
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-13.elections-1960-los-angeles-11
+    when: July 13
+    date: '1960-07-13'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-13.elections-1960-los-angeles-10
+    c: Averell Harriman rises to second Kennedy's nomination; the delegates applaud him warmly.
+    n: '[[w.white-making-of-the-president]], 155. Check: the hour. Names: Harriman, Kennedy.'
+    tags: [name:harriman-w-averell, name:kennedy-john-f, city:los-angeles, state:ca]
+  - id: cal.1960-07-13.elections-1960-los-angeles-12
+    when: July 13
+    date: '1960-07-13'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: 'Los Angeles, the Sports Arena. Eugene McCarthy of Minnesota places Stevenson in nomination: "Do not reject this man who has made us all proud to be Democrats. Do not leave this prophet without honor in his own party." He asks the delegates to free themselves of their instructions.'
+    n: '[[w.white-making-of-the-president]], 165–66. The hour: just before the demonstration of the evening ([[cal.1960-07-13.elections-1960-los-angeles-13]]). Names: McCarthy, Stevenson.'
+    tags: [name:mccarthy-eugene-j, name:stevenson-adlai-e, city:los-angeles, state:ca]
+    time_range:
+      - 1960-07-14T02:00Z
+      - 1960-07-14T05:00Z
+    time_band: evening
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-13.elections-1960-los-angeles-13
+    when: July 13
+    date: '1960-07-13'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-13.elections-1960-los-angeles-12
+    c: Los Angeles, the Sports Arena. As McCarthy ends, Stevenson demonstrators pour in from all the gates, snake-dancing and chanting "We want Stevenson"; balloons fall, banners unfurl, the State standards of California, Nevada and Montana are torn loose, and a papier-mache ball bounces over the crowd. The chairman, Collins, and McCarthy plead for order; the band plays; the lights are turned out; the chant goes on.
+    n: '[[w.white-making-of-the-president]], 166; [[w.caro-passage-of-power]], 107 (Collins the chairman). The hour: "four hours later" than Daley''s call of about four ([[w.white-making-of-the-president]], 167–68), before the roll call of about 9:15 ([[w.caro-passage-of-power]], 107). Names: McCarthy, Stevenson, Collins. Check: how long it lasted.'
+    tags: [name:mccarthy-eugene-j, name:stevenson-adlai-e, name:collins-leroy, city:los-angeles, state:ca]
+    time_range:
+      - 1960-07-14T02:00Z
+      - 1960-07-14T05:00Z
+    time_band: evening
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-13.elections-1960-los-angeles-14
+    when: July 13
+    date: '1960-07-13'
+    time: 1960-07-13T22:30Z
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: Los Angeles. Kennedy returns to his hideaway on North Rossmore Boulevard at 3:30 p.m. from six more caucuses, half an hour before the nominations are to begin; newsmen have found the place.
+    n: '[[w.white-making-of-the-president]], 168 (the hour: "3:30 in the afternoon"). See [[cal.1960-07-11.elections-1960-8]]. Names: Kennedy.'
+    tags: [name:kennedy-john-f, city:los-angeles, state:ca]
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-13.elections-1960-los-angeles-15
+    when: July 13
+    date: '1960-07-13'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-13.elections-1960
+    c: 'Los Angeles, the cottage by the Sports Arena, after Wyoming''s vote. The leaders gather to wait for Kennedy: Bailey first, then DiSalle, Daley, Lawrence and Green; Harriman, Williams, McCormack, Ribicoff and others. Coca-Cola and beer only. Kennedy arrives in a police cavalcade and goes to Robert Kennedy and Shriver, waiting in a corner. Shriver brings the leaders over to congratulate him, Harriman first, then Daley and DiSalle.'
+    n: '[[w.white-making-of-the-president]], 170–71. Check: the hour. See [[cal.1960-07-13.elections-1960]]. Names: DiSalle, Daley, Lawrence, Green, Harriman, Williams, McCormack, Ribicoff, Kennedy, Robert Kennedy, Shriver.'
+    tags: [name:kennedy-john-f, name:kennedy-robert-f, name:disalle-michael-v, name:daley-richard-j, name:lawrence-david-l, name:green-william-j-jr, name:harriman-w-averell, name:williams-g-mennen, name:mccormack-john-w, name:ribicoff-abraham, name:shriver-r-sargent, city:los-angeles, state:ca]
+  - id: cal.1960-07-13.elections-1960-los-angeles-16
+    when: July 13
+    date: '1960-07-13'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-13.elections-1960-los-angeles-15
+    c: Los Angeles. Kennedy, escorted by the mayors, governors and bosses led by the police of Los Angeles, goes through the crowd from the cottage to the convention hall and speaks to the convention; he returns briefly to the gathering at the cottage.
+    n: '[[w.white-making-of-the-president]], 171–72. See [[cal.1960-07-13.elections-1960-los-angeles-15]]. Names: Kennedy. Check: the hour; the words of the speech, which White does not give.'
+    tags: [name:kennedy-john-f, city:los-angeles, state:ca]
+  - id: cal.1960-07-13.elections-1960-los-angeles-17
+    when: July 13
+    date: '1960-07-13'
+    time: 1960-07-13T08:00Z
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: Los Angeles, the Sheraton-West's LaFayette Room, one in the morning. Stevenson, brought down from his suite by his lieutenants, speaks to some 250 delegates and alternates, briefly and cryptically; he ends with Frost, "But I have promises to keep," and leaves.
+    n: '[[w.white-making-of-the-president]], 164 (the 250 assembled "at midnight on Tuesday"; Stevenson down "at one o''clock in the morning"). The day: one in the morning after Tuesday, July 12. See [[cal.1960-07-12.elections-1960-6]]. Names: Stevenson.'
+    tags: [name:stevenson-adlai-e, city:los-angeles, state:ca]
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-13.elections-1960-los-angeles-18
+    when: July 13
+    date: '1960-07-13'
+    time: 1960-07-14T03:00Z
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: Los Angeles, North Rossmore Avenue, eight o'clock. Back at his apartment unobserved, over the back fence, Kennedy marks on his headquarters' sample ballot the vote he expects from each State, from memory, and by his special telephone finds it matches Robert Kennedy's tally to the half-vote.{1}
+    n: '[[w.white-making-of-the-president]], 169 ("at eight o''clock," the nominations already begun; by Powers''s account); [[w.odonnell-johnny-we-hardly-knew]], 210–11 (back over the fence to the apartment; a tally sheet; not the hour or the call to Robert Kennedy). See [[cal.1960-07-13.elections-1960-los-angeles]]. Names: Kennedy, Robert Kennedy.'
+    src:
+      c: 9c1aee7b
+      rows:
+        - 'w.white-making-of-the-president 169: ?'
+        - 'w.odonnell-johnny-we-hardly-knew 210–11: ?'
+        - 'via w.white-making-of-the-president 169 n.text: 1'
+    tags: [name:kennedy-john-f, name:kennedy-robert-f]
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-13.elections-1960-los-angeles-19
+    when: July 13
+    date: '1960-07-13'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-13.elections-1960
+    c: 'Los Angeles, North Rossmore Avenue, the roll call.{2} At Wyoming, Kennedy to Powers: "This could do it."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.white-making-of-the-president]], 169 (by Powers''s account). See [[cal.1960-07-13.elections-1960-los-angeles]]. Names: Kennedy, Powers.'
+    src:
+      c: e5d68325
+      rows:
+        - 'w.white-making-of-the-president 169: ?'
+        - 'via w.white-making-of-the-president 169 n.text: 2, 3'
+    tags: [name:kennedy-john-f, name:powers-david-f]
+    variants:
+      - unit: '3'
+        witness: w.odonnell-johnny-we-hardly-knew
+        reads: 'at Wyoming, with 750 of the 761 votes, Kennedy, seeing Teddy "crouching in the middle of the Wyoming delegation with a wide grin," said: "This may be it."'
+        at: 211–12
   - id: cal.1960-07-14.elections-1960
     when: July 14
     date: '1960-07-14'
@@ -6461,7 +6741,7 @@ entries:
     thread: elections-1960-los-angeles
     also: [robert-kennedy]
     c: Kennedy offers Johnson second place;{1} Kennedy to Johnson's suite about 10:15 a.m.; the labor leaders and liberals protest in Kennedy's.{5}
-    n: '[[w.caro-passage-of-power]], 109–43 (the accounts of the day); [[w.schlesinger-robert-kennedy-and-his]], 206–11 (Robert Kennedy''s account, and Graham''s against it); [[w.mann-walls-of-jericho]], 276–78 (the offer, about 10 a.m.; Robert Kennedy''s call; the accounts); [[w.white-making-of-the-president]], 172–77 (Kennedy to Johnson''s suite at 10:15; the labor leaders against; Johnson accepts by telephone; the decision after three); [[w.guthman-we-band-of-brothers]], 77–80 (the choice of Johnson, by Jackson''s account; Robert Kennedy''s comments on Potter''s draft, 78–79); [[w.shesol-mutual-contempt]], 48–56 (the offer; Robert Kennedy''s visits to Johnson''s suite; the accounts: Robert Kennedy''s, Connally''s, Graham''s, Rowe''s); [[w.bernstein-guns-or-butter]], 5; [[w.thomas-robert-kennedy]], 97–98 (Robert Kennedy''s account; Kennedy on the telephone with Johnson half an hour before Robert Kennedy reached his suite; Conway to Robert Kennedy: "If you do this, you''re going to fuck everything up"); [[w.white-making-of-the-president-1965]], 411–15 (by Graham''s account: Robert Kennedy with Rayburn, about 1:30; Graham to Kennedy about 2:30, "in three minutes," then "It''s all set"; Robert Kennedy back, saying there is opposition; Kennedy to Graham: "Bobby''s been out of touch"; Johnson''s statement); [[w.wofford-of-kennedys-and-kings]], 53–57 (Shriver told about 2:30 a.m. Johnson would accept; Kennedy to Johnson at ten; the liberals'' and labor''s protests in the suite; Robert Kennedy to Johnson''s suite in the early afternoon; the offer confirmed about three); [[w.odonnell-johnny-we-hardly-knew]], 216, 220–23 (after Graham''s call, Robert Kennedy to Johnson''s suite, where Rayburn and Connally were: "Do you think he might be interested in being chairman of the national committee?" Rayburn: "Shit!"; Graham to Kennedy, "Bobby''s down here telling Rayburn and Lyndon that there''s opposition"; Johnson: "If the candidate will have me, I''ll join with him in making a fight for it"; the nomination by acclamation, McCormack''s motion, 223; not the hours or the galleries); [[w.schlesinger-journals]], 75–76 (Graham''s account to Schlesinger at dinner on July 15: Kennedy called Johnson early Thursday and called on him about 10:30 without raising the ticket; after 3 o''clock he telephoned him to ask him to go on it; Robert Kennedy came to Rayburn, then into Johnson''s suite, saying Johnson would face a floor fight and should withdraw; Graham got Kennedy on the telephone, who said it was too late, his statement already released; not the nomination by acclamation); [[w.obrien-no-final-victories]], 85–86 (the nomination: to avoid a roll call, with Reuther and Governor Williams of Michigan opposed, McCormack moves to suspend the rules and nominate by voice vote, Ribicoff, with O''Brien beside him, ready if anything fails; Collins rules two-thirds needed and, to a chorus of ayes and a scattering of no''s, declares Johnson nominated by acclamation; not the offer, Robert Kennedy''s visits or the galleries); [[w.odonnell-johnny-we-hardly-knew]], 221–22; [[w.white-making-of-the-president-1965]], 414. [[w.kallina-kennedy-v-nixon]], 74–79 (the offer; Robert Kennedy''s two calls on Johnson; the nomination). [[w.sorensen-kennedy]], 165–66. Split under R25b: Robert Kennedy''s visit to Johnson''s suite that afternoon, with the accounts, is [[cal.1960-07-14.elections-1960-los-angeles-24]]; the nomination by acclamation that evening is [[cal.1960-07-14.elections-1960-los-angeles-26]]. The Checks on Sorensen''s and Caro''s differences went with them. See [[cal.1960-07-12.elections-1960]]. Names: Kennedy, Johnson, Robert Kennedy, Rayburn, Connally, McCormack, Collins.'
+    n: '[[w.caro-passage-of-power]], 109–43 (the accounts of the day); [[w.schlesinger-robert-kennedy-and-his]], 206–11 (Robert Kennedy''s account, and Graham''s against it); [[w.mann-walls-of-jericho]], 276–78 (the offer, about 10 a.m.; Robert Kennedy''s call; the accounts); [[w.white-making-of-the-president]], 172–77 (Kennedy to Johnson''s suite at 10:15; the labor leaders against; Johnson accepts by telephone; the decision after three); [[w.guthman-we-band-of-brothers]], 77–80 (the choice of Johnson, by Jackson''s account; Robert Kennedy''s comments on Potter''s draft, 78–79); [[w.shesol-mutual-contempt]], 48–56 (the offer; Robert Kennedy''s visits to Johnson''s suite; the accounts: Robert Kennedy''s, Connally''s, Graham''s, Rowe''s); [[w.bernstein-guns-or-butter]], 5; [[w.thomas-robert-kennedy]], 97–98 (Robert Kennedy''s account; Kennedy on the telephone with Johnson half an hour before Robert Kennedy reached his suite; Conway to Robert Kennedy: "If you do this, you''re going to fuck everything up"); [[w.white-making-of-the-president-1965]], 411–15 (by Graham''s account: Robert Kennedy with Rayburn, about 1:30; Graham to Kennedy about 2:30, "in three minutes," then "It''s all set"; Robert Kennedy back, saying there is opposition; Kennedy to Graham: "Bobby''s been out of touch"; Johnson''s statement); [[w.wofford-of-kennedys-and-kings]], 53–57 (Shriver told about 2:30 a.m. Johnson would accept; Kennedy to Johnson at ten; the liberals'' and labor''s protests in the suite; Robert Kennedy to Johnson''s suite in the early afternoon; the offer confirmed about three); [[w.odonnell-johnny-we-hardly-knew]], 216, 220–23 (after Graham''s call, Robert Kennedy to Johnson''s suite, where Rayburn and Connally were: "Do you think he might be interested in being chairman of the national committee?" Rayburn: "Shit!"; Graham to Kennedy, "Bobby''s down here telling Rayburn and Lyndon that there''s opposition"; Johnson: "If the candidate will have me, I''ll join with him in making a fight for it"; the nomination by acclamation, McCormack''s motion, 223; not the hours or the galleries); [[w.schlesinger-journals]], 75–76 (Graham''s account to Schlesinger at dinner on July 15: Kennedy called Johnson early Thursday and called on him about 10:30 without raising the ticket; after 3 o''clock he telephoned him to ask him to go on it; Robert Kennedy came to Rayburn, then into Johnson''s suite, saying Johnson would face a floor fight and should withdraw; Graham got Kennedy on the telephone, who said it was too late, his statement already released; not the nomination by acclamation); [[w.obrien-no-final-victories]], 85–86 (the nomination: to avoid a roll call, with Reuther and Governor Williams of Michigan opposed, McCormack moves to suspend the rules and nominate by voice vote, Ribicoff, with O''Brien beside him, ready if anything fails; Collins rules two-thirds needed and, to a chorus of ayes and a scattering of no''s, declares Johnson nominated by acclamation; not the offer, Robert Kennedy''s visits or the galleries); [[w.odonnell-johnny-we-hardly-knew]], 221–22; [[w.white-making-of-the-president-1965]], 414; [[w.white-making-of-the-president]], 174 (Kennedy arrives at Johnson''s suite at 10:15). [[w.kallina-kennedy-v-nixon]], 74–79 (the offer; Robert Kennedy''s two calls on Johnson; the nomination). [[w.sorensen-kennedy]], 165–66. Split under R25b: Robert Kennedy''s visit to Johnson''s suite that afternoon, with the accounts, is [[cal.1960-07-14.elections-1960-los-angeles-24]]; the nomination by acclamation that evening is [[cal.1960-07-14.elections-1960-los-angeles-26]]. The Checks on Sorensen''s and Caro''s differences went with them. See [[cal.1960-07-12.elections-1960]]. Names: Kennedy, Johnson, Robert Kennedy, Rayburn, Connally, McCormack, Collins.'
     src:
       c: 4ca24505
       rows:
@@ -6501,6 +6781,7 @@ entries:
         - 'w.obrien-no-final-victories 85–86: ?'
         - 'w.odonnell-johnny-we-hardly-knew 221–22: ?'
         - 'w.white-making-of-the-president-1965 414: ?'
+        - 'w.white-making-of-the-president 174: time'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:kennedy-robert-f, name:rayburn-sam, name:connally-john, name:mccormack-john-w, name:collins-leroy, ok:note-substance]
     time_zone: America/Los_Angeles
   - id: cal.1960-07-14.immigration
@@ -6603,13 +6884,18 @@ entries:
     time: 1960-07-14T09:30Z
     time_approx: true
     thread: elections-1960-los-angeles
-    c: 'The Biltmore, about 2:30 a.m. A caller to Shriver: Johnson will take the vice presidency if Kennedy offers it. Shriver and Wofford to Kennedy''s suite about 7:30; Kennedy there about eight; Shriver talks with him; a meeting with Johnson set for ten. By Wofford''s account.'
-    n: '[[w.wofford-of-kennedys-and-kings]], 53–54; [[w.odonnell-johnny-we-hardly-knew]], 214–15 (Kennedy''s own message after two o''clock, typed and taken by Abe Lincoln, for ten that morning; Lady Bird Johnson, on the telephone in the morning, arranged the ten o''clock; not the caller, Shriver or Wofford). See [[cal.1960-07-14.elections-1960]]. Names: Shriver, Wofford, Johnson, Kennedy.'
+    c: 'The Biltmore, about 2:30 a.m.{2} A caller to Shriver: Johnson will take the vice presidency if Kennedy offers it.{3} Shriver and Wofford to Kennedy''s suite about 7:30; Kennedy there about eight; Shriver talks with him; a meeting with Johnson set for ten. By Wofford''s account.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.wofford-of-kennedys-and-kings]], 53–54; [[w.odonnell-johnny-we-hardly-knew]], 214–15 (Kennedy''s own message after two o''clock, typed and taken by Abe Lincoln, for ten that morning; Lady Bird Johnson, on the telephone in the morning, arranged the ten o''clock; not the caller, Shriver or Wofford); [[w.kallina-kennedy-v-nixon]], 76–77 (in the early morning, word from Johnson''s headquarters that he would accept; not Shriver or the hour). See [[cal.1960-07-14.elections-1960]]. Names: Shriver, Wofford, Johnson, Kennedy.'
     src:
       c: 79d74764
       rows:
-        - 'w.wofford-of-kennedys-and-kings 53–54: all'
+        - 'w.wofford-of-kennedys-and-kings 53–54: 2, 3, 4'
         - 'w.odonnell-johnny-we-hardly-knew 214–15: ?'
+        - 'w.kallina-kennedy-v-nixon 76–77: 3'
     tags: [name:shriver-r-sargent, name:wofford-harris, name:johnson-lyndon-b, name:kennedy-john-f]
     time_zone: America/Los_Angeles
   - id: cal.1960-07-14.elections-1960-los-angeles
@@ -6636,6 +6922,8 @@ entries:
     place: los-angeles
     thread: elections-1960-los-angeles
     also: [elections-1960-nomination]
+    follows:
+      - cal.1960-07-14.elections-1960
     c: Los Angeles, the Texans on Kennedy's choice of Johnson.{1} Kerr, told by Bobby Baker, slaps him and storms into Johnson's quarters, shouting betrayal.{2} Lady Bird Johnson and Rayburn at first against the offer; Rayburn and others won over in the morning.{3}
     n: '[[w.kallina-kennedy-v-nixon]], 77; [[w.mann-walls-of-jericho]], 277–78 (Lady Bird Johnson, Rayburn and Kerr against acceptance; Kerr bursts into the suite; Rayburn, for it by then, takes him aside). Check: Mann, 278, by Oren Harris''s account, has Kerr shout he will shoot Johnson "right between the eyes" if he accepts (by Buford Ellington''s, "I''ll go get my long rifle"), and, after Rayburn takes him into the bathroom, if he does not; no slap. To check: [[w.baker-wheeling-and-dealing]], 123–30 (cited by [[w.kallina-kennedy-v-nixon]], 77 n.72); Oren Harris, oral history; Buford Ellington, oral history, LBJ Library (cited by [[w.mann-walls-of-jericho]], 278). See [[cal.1960-07-14.elections-1960]]. Names: Kerr, Robert G. Baker, Johnson, Lady Bird Johnson, Rayburn.'
     src:
@@ -6645,13 +6933,15 @@ entries:
         - 'w.mann-walls-of-jericho 277–78: 1, 2, 3'
         - 'via w.mann-walls-of-jericho 278 n.bob-kerr-burst-into-the-room.a: 2'
         - 'via w.mann-walls-of-jericho 278 n.bob-kerr-burst-into-the-room.b: 2'
-    tags: [name:kerr-robert-s, name:baker-robert-g, name:johnson-lyndon-b, name:johnson-lady-bird, name:rayburn-sam]
+    tags: [name:kerr-robert-s, name:baker-robert-g, name:johnson-lyndon-b, name:johnson-lady-bird, name:rayburn-sam, ok:fields-time]
   - id: cal.1960-07-14.elections-1960-los-angeles-3
     when: July 14
     date: '1960-07-14'
     place: beverly-hills
     thread: elections-1960-los-angeles
     also: [robert-kennedy]
+    follows:
+      - cal.1960-07-14.elections-1960
     c: 'Beverly Hills, the evening, Marion Davies''s house, rented by Joseph Kennedy.{1} Kennedy and Robert Kennedy dine with their father;{2} Bartlett with them.{3} Joseph Kennedy on the choice of Johnson: "Don''t worry, Jack. Within two weeks they''ll be saying it''s the smartest thing you ever did."{4} Robert Kennedy to Bartlett: "Yesterday was the best day of my life. Today is the worst day." Jacqueline Kennedy low.{5} By Bartlett''s account.{6}'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 211 (the dinner, at Marion Davies''s house; Joseph Kennedy''s words; Schlesinger: the father had no part in the Johnson decision); [[w.thomas-robert-kennedy]], 98 (the house rented, in Beverly Hills; Robert Kennedy''s best day and worst; Joseph Kennedy: "In two weeks"); [[w.kallina-kennedy-v-nixon]], 77 (Thursday night; Jacqueline Kennedy low, Robert Kennedy near despair). To check: Charles Bartlett, interview by Jean Stein, Jan. 9, 1970, 14, Stein Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 211 n.83); [[w.bryant-bystander]], 149–51; Charles Bartlett OHI, May 6, 1969, LBJL, 35–36 (both cited by [[w.kallina-kennedy-v-nixon]], 77 n.73). See [[cal.1960-07-14.elections-1960]]. Names: Kennedy, Robert Kennedy, Joseph Kennedy, Bartlett, Jacqueline Kennedy.'
     src:
@@ -6661,6 +6951,11 @@ entries:
         - 'via w.schlesinger-robert-kennedy-and-his 211 n.83: 2, 4, 6'
     tags: [name:kennedy-john-f, name:kennedy-robert-f, name:kennedy-joseph-p, name:bartlett-charles, name:kennedy-jacqueline]
     aliases: [cal.1960-07-14.elections-1960-los-angeles-5, cal.1960-07-14.elections-1960-los-angeles-8]
+    time_range:
+      - 1960-07-15T02:00Z
+      - 1960-07-15T05:00Z
+    time_band: evening
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-14.elections-1960-los-angeles-4
     when: July 14
     date: '1960-07-14'
@@ -6676,6 +6971,11 @@ entries:
         - 'via w.schlesinger-robert-kennedy-and-his 211 n.86: 1, 2'
         - 'w.schlesinger-journals 74: 2, 3'
     tags: [name:schlesinger-arthur-m-jr, name:kennedy-robert-f, name:stevenson-adlai-e, name:mccarthy-eugene-j]
+    time_range:
+      - 1960-07-14T13:00Z
+      - 1960-07-14T19:00Z
+    time_band: morning
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-14.elections-1960-los-angeles-6
     when: July 14
     date: '1960-07-14'
@@ -6706,6 +7006,8 @@ entries:
     when: July 14
     date: '1960-07-14'
     thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-14.elections-1960
     c: 'Johnson, by telephone with Representative Thornberry, on the offer: if he refused and Kennedy lost, "they''ll blame me for it, and then my position as majority leader might be in jeopardy"; if Kennedy won, "they''ll say, ''He won without your help.''" Then: "I may owe a responsibility to try to carry this country for the Democratic party."'
     n: '[[w.mann-walls-of-jericho]], 277. To check: [[w.baker-wheeling-and-dealing]], 126; [[w.miller-lyndon]], 256 (cited by [[w.mann-walls-of-jericho]], 277). See [[cal.1960-07-14.elections-1960]]. Names: Johnson, Thornberry.'
     src:
@@ -6717,6 +7019,8 @@ entries:
     when: July 14
     date: '1960-07-14'
     thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-14.elections-1960
     c: 'Governor Daniel of Texas, against Johnson''s taking second place: a Kennedy-Johnson ticket would "have all its strength in its hind legs."'
     n: '[[w.mann-walls-of-jericho]], 277. To check: [[w.baker-wheeling-and-dealing]], 126; [[w.miller-lyndon]], 256 (cited by [[w.mann-walls-of-jericho]], 277). See [[cal.1960-07-14.elections-1960]]. Names: Daniel.'
     src:
@@ -6732,7 +7036,7 @@ entries:
       - cal.1960-07-14.elections-1960-los-angeles-9
       - cal.1960-07-14.elections-1960-los-angeles-10
     c: 'Johnson telephones Kennedy his decision. Minutes later, on a chair in the crowded corridor outside his suite: "Jack Kennedy has asked me to serve. I accept."'
-    n: '[[w.mann-walls-of-jericho]], 278. To check: [[w.miller-lyndon]], 262 (cited by [[w.mann-walls-of-jericho]], 278). See [[cal.1960-07-14.elections-1960]]. Names: Johnson, Kennedy.'
+    n: '[[w.mann-walls-of-jericho]], 278. Check: White, 176, has Kennedy telephone Johnson, not Johnson Kennedy: see [[cal.1960-07-14.elections-1960-los-angeles-35]]. To check: [[w.miller-lyndon]], 262 (cited by [[w.mann-walls-of-jericho]], 278). See [[cal.1960-07-14.elections-1960]]. Names: Johnson, Kennedy.'
     src:
       c: 8c25098a
       rows:
@@ -6742,6 +7046,8 @@ entries:
     when: July 14
     date: '1960-07-14'
     thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-14.elections-1960-los-angeles-38
     c: 'Humphrey, pleased with the choice of Johnson, sits "a good long time" with him, then works among the liberals on his behalf; Rauh and Governor Williams "up in arms." By Humphrey''s later account: "all hell broke loose."'
     n: '[[w.mann-walls-of-jericho]], 278. Check: the day; Mann gives the day of the choice. To check: Hubert H. Humphrey, oral history; A. S. Mike Monroney, oral history, LBJ Library; [[w.strober-let-us-begin-anew]], 21; [[w.viorst-fire-in-the-streets]], 238; [[w.matusow-unraveling-of-america]], 16 (cited by [[w.mann-walls-of-jericho]], 278). See [[cal.1960-07-14.elections-1960]]. Names: Humphrey, Johnson, Rauh, Williams.'
     src:
@@ -6774,8 +7080,16 @@ entries:
     time_approx: true
     place: los-angeles
     thread: elections-1960-los-angeles
-    c: 'Los Angeles, North Rossmore Avenue, after two o''clock in the morning. Kennedy, who has read aloud Johnson''s telegram, "LBJ now means Let''s Back Jack," has Powers try to reach Johnson by telephone; a sleepy aide: Johnson is in bed. Kennedy telephones a message by Evelyn Lincoln''s husband, Abe, who types it and takes it by hand to Johnson''s suite: Kennedy wants to see Johnson at ten that morning. To Powers: "I wish I had asked Lyndon and George Smathers to be at that meeting of Southern governors we''ve got scheduled for eleven-thirty."'
-    n: '[[w.odonnell-johnny-we-hardly-knew]], 214–15 (O''Donnell''s and Powers''s account). The hour: "after two o''clock in the morning" (214). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Kennedy, Johnson, Powers, Lincoln, Smathers.'
+    c: 'Los Angeles, North Rossmore Avenue, after two o''clock in the morning.{2} Kennedy is back from the convention at two, too tired to celebrate.{4} Kennedy, who has read aloud Johnson''s telegram, "LBJ now means Let''s Back Jack," has Powers try to reach Johnson by telephone; a sleepy aide: Johnson is in bed. Kennedy telephones a message by Evelyn Lincoln''s husband, Abe, who types it and takes it by hand to Johnson''s suite: Kennedy wants to see Johnson at ten that morning. To Powers: "I wish I had asked Lyndon and George Smathers to be at that meeting of Southern governors we''ve got scheduled for eleven-thirty."{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.odonnell-johnny-we-hardly-knew]], 214–15 (O''Donnell''s and Powers''s account); [[w.white-making-of-the-president]], 171–72. The hour: "after two o''clock in the morning" (214). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Kennedy, Johnson, Powers, Lincoln, Smathers.'
+    src:
+      c: d9dc3622
+      rows:
+        - 'w.odonnell-johnny-we-hardly-knew 214–15: ?'
+        - 'w.white-making-of-the-president 171–72: 4'
     tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:powers-david-f, name:lincoln-evelyn, city:los-angeles, name:smathers-george-a]
     time_zone: America/Los_Angeles
   - id: cal.1960-07-14.elections-1960-los-angeles-15
@@ -6799,7 +7113,7 @@ entries:
     follows:
       - cal.1960-07-14.elections-1960-los-angeles-15
     c: 'Los Angeles, the Biltmore, Robert Kennedy''s bedroom, half an hour after Kennedy tells him of the offer.{1} Salinger to O''Donnell: Robert Kennedy "just asked me to add up the electoral votes in the states we''re sure of, and to add Texas."{2} O''Donnell, to Robert Kennedy in the bathtub: "Don''t tell me it''s Johnson." "I guess it is. He''s seeing him now." O''Donnell: "Do you realize this is a disaster? Nixon will love this. ... I want to talk to your brother myself on this one."{3}'
-    n: '[[w.odonnell-johnny-we-hardly-knew]], 216 (O''Donnell''s and Powers''s account); [[w.salinger-with-kennedy]], 44 (Salinger''s memorandum: Robert Kennedy''s room at the Biltmore, O''Donnell there, Robert Kennedy asks Salinger to compute electoral votes, is "seriously thinking of Johnson," and says Kennedy will see Johnson at 10 a.m.; O''Donnell protests violently, Salinger with him; not the bathtub or the words). The hour: "about a half hour after Jack had broken the news to Bobby" (216), at about eight (see [[cal.1960-07-14.elections-1960-los-angeles-15]]). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: O''Donnell, Salinger, Robert Kennedy, Johnson, Nixon. Check: the hour; Robert Kennedy''s "He''s seeing him now" (216) would put the scene at ten, the hour of Kennedy''s call on Johnson.'
+    n: '[[w.odonnell-johnny-we-hardly-knew]], 216 (O''Donnell''s and Powers''s account); [[w.salinger-with-kennedy]], 44 (Salinger''s memorandum: Robert Kennedy''s room at the Biltmore, O''Donnell there, Robert Kennedy asks Salinger to compute electoral votes, is "seriously thinking of Johnson," and says Kennedy will see Johnson at 10 a.m.; O''Donnell protests violently, Salinger with him; not the bathtub or the words). The hour: "about a half hour after Jack had broken the news to Bobby" (216), at about eight (see [[cal.1960-07-14.elections-1960-los-angeles-15]]). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Check: White, 173, has Kennedy telephone Robert Kennedy at Suite 8315 by nine, and Salinger and O''Donnell put to the arithmetic of the electoral votes when they enter his room a few minutes later. Names: O''Donnell, Salinger, Robert Kennedy, Johnson, Nixon. Check: the hour; Robert Kennedy''s "He''s seeing him now" (216) would put the scene at ten, the hour of Kennedy''s call on Johnson.'
     src:
       c: ca08ec41
       rows:
@@ -6858,9 +7172,16 @@ entries:
     date: '1960-07-14'
     place: los-angeles
     thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-14.elections-1960-los-angeles-26
     c: Los Angeles, the Biltmore, the night after the vice-presidential nomination. John S. Knight's story says Johnson forced Kennedy to take him; Salinger denies it under his own name. Rayburn, through Moyers, wants a denial in Kennedy's name and a call from Kennedy to Knight; Salinger and Robert Kennedy draft the statement, and Robert Kennedy telephones Knight, whose confidence in the story is shaken. By Salinger's memorandum of the week after.
     n: '[[w.salinger-with-kennedy]], 44–45. Names: Salinger, Rayburn, Moyers, Robert Kennedy, Kennedy, Johnson.'
     tags: [name:salinger-pierre, name:kennedy-john-f, name:kennedy-robert-f, name:johnson-lyndon-b, name:rayburn-sam, name:moyers-bill]
+    time_range:
+      - 1960-07-15T05:00Z
+      - 1960-07-15T07:00Z
+    time_band: night
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-14.elections-1960-los-angeles-22
     when: July 14
     date: '1960-07-14'
@@ -6868,8 +7189,14 @@ entries:
     time_approx: true
     place: los-angeles
     thread: elections-1960-los-angeles
-    c: Los Angeles, about three in the afternoon. Kennedy tells Clifford, Symington's campaign manager, that Johnson will be the vice-presidential candidate, and that he is surprised Johnson was willing to make a fight for second place. By Salinger's memorandum of the week after.
-    n: '[[w.salinger-with-kennedy]], 45 (Clifford confides it to Governor Blair of Missouri, the source of Knight''s story). The hour: "around three on the afternoon of July 14" (45). See [[cal.1960-07-14.elections-1960]]. Names: Kennedy, Clifford, Symington, Johnson, Salinger.'
+    c: Los Angeles, about three in the afternoon. Kennedy tells Clifford, Symington's campaign manager, that Johnson will be the vice-presidential candidate, and that he is surprised Johnson was willing to make a fight for second place. By Salinger's memorandum of the week after.{1} By Clifford's account, Kennedy cannot keep his agreement with Symington.{2}
+    n: '[[w.salinger-with-kennedy]], 45 (Clifford confides it to Governor Blair of Missouri, the source of Knight''s story); [[w.clifford-counsel-to-the-president-2]], 318; [[w.kallina-kennedy-v-nixon]], 76–77 (not the hour). The hour: "around three on the afternoon of July 14" (45). Check: the day and the hour: Kallina, 76–77, has Kennedy tell Clifford the morning after an offer made by Wednesday evening; Clifford, 317–18, the morning after an offer late on Thursday, July 14. See [[cal.1960-07-14.elections-1960]]. Names: Kennedy, Clifford, Symington, Johnson, Salinger.'
+    src:
+      c: 1366e65e
+      rows:
+        - 'w.salinger-with-kennedy 45: ?'
+        - 'w.clifford-counsel-to-the-president-2 318: 2'
+        - 'w.kallina-kennedy-v-nixon 76–77: 2'
     tags: [name:kennedy-john-f, name:clifford-clark, name:symington-william-s, name:johnson-lyndon-b, name:salinger-pierre]
     time_zone: America/Los_Angeles
   - id: cal.1960-07-14.china-leadership
@@ -6939,9 +7266,15 @@ entries:
     thread: elections-1960-los-angeles
     follows:
       - cal.1960-07-14.elections-1960
-    c: 'Los Angeles, the afternoon. Robert Kennedy to Johnson''s suite, Rayburn and Connally with Johnson; the accounts of what he said differ. Robert Kennedy asks Rayburn whether Johnson might be interested in being chairman of the national committee; Johnson, after Kennedy''s call: "If the candidate will have me, I''ll join with him in making a fight for it." Graham, by his own account, tells Kennedy that Bobby is telling Rayburn and Johnson there is opposition; Kennedy: "Bobby''s been out of touch."'
-    n: '[[w.odonnell-johnny-we-hardly-knew]], 220–22 (O''Donnell''s and Powers''s account: "Early in the afternoon" Graham reports Johnson ready; Robert Kennedy to Johnson''s suite, Rayburn and Connally there; the chairmanship question; Graham''s call to Kennedy; Johnson''s words, 222). [[w.caro-passage-of-power]], 130–34 (the two visits and the accounts of them; Graham''s call, Kennedy: "Bobby''s been out of touch," 134). The hour: "early in the afternoon" Graham reports Johnson ready, then Robert Kennedy goes down to Johnson''s suite ([[w.odonnell-johnny-we-hardly-knew]], 220). See [[cal.1960-07-14.elections-1960]], which holds the day''s bibliography. Names: Robert Kennedy, Rayburn, Connally, Johnson, Kennedy. Check: Sorensen has Robert Kennedy go to Johnson at his brother''s request, and mention the National Committee chairmanship as an alternative ([[w.sorensen-kennedy]], 166).'
-    tags: [name:kennedy-robert-f, name:rayburn-sam, name:connally-john, name:johnson-lyndon-b, name:kennedy-john-f, state:ca]
+    c: 'Los Angeles, the afternoon. Robert Kennedy to Johnson''s suite, Rayburn and Connally with Johnson; the accounts of what he said differ. Robert Kennedy asks Rayburn whether Johnson might be interested in being chairman of the national committee; Johnson, after Kennedy''s call: "If the candidate will have me, I''ll join with him in making a fight for it." Graham, by his own account, tells Kennedy that Bobby is telling Rayburn and Johnson there is opposition; Kennedy: "Bobby''s been out of touch."{1} White has O''Donnell with Robert Kennedy, and Rowe and Graham with Rayburn; they describe the split upstairs between the big-city and the labor leaders and the danger of a floor fight.{2}'
+    n: '[[w.odonnell-johnny-we-hardly-knew]], 220–22 (O''Donnell''s and Powers''s account: "Early in the afternoon" Graham reports Johnson ready; Robert Kennedy to Johnson''s suite, Rayburn and Connally there; the chairmanship question; Graham''s call to Kennedy; Johnson''s words, 222); [[w.white-making-of-the-president]], 176. [[w.caro-passage-of-power]], 130–34 (the two visits and the accounts of them; Graham''s call, Kennedy: "Bobby''s been out of touch," 134). The hour: "early in the afternoon" Graham reports Johnson ready, then Robert Kennedy goes down to Johnson''s suite ([[w.odonnell-johnny-we-hardly-knew]], 220). See [[cal.1960-07-14.elections-1960]], which holds the day''s bibliography. Names: Robert Kennedy, Rayburn, Connally, Johnson, Kennedy, O''Donnell, Rowe. Check: Sorensen has Robert Kennedy go to Johnson at his brother''s request, and mention the National Committee chairmanship as an alternative ([[w.sorensen-kennedy]], 166).'
+    src:
+      c: b16f6fbd
+      rows:
+        - 'w.odonnell-johnny-we-hardly-knew 220–22: ?'
+        - 'w.caro-passage-of-power 130–34: ?'
+        - 'w.white-making-of-the-president 176: 2'
+    tags: [name:kennedy-robert-f, name:rayburn-sam, name:connally-john, name:johnson-lyndon-b, name:kennedy-john-f, state:ca, name:odonnell-kenneth-p, name:rowe-james-h-jr]
     time_band: afternoon
     time_range:
       - 1960-07-14T19:00Z
@@ -6984,28 +7317,144 @@ entries:
     n: '[[w.odonnell-johnny-we-hardly-knew]], 222 (O''Donnell''s and Powers''s account; "At seven-thirty"). See [[cal.1960-07-14.elections-1960-los-angeles-19]]. Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Conway, O''Donnell, Johnson.'
     tags: [name:conway-jack-t, name:odonnell-kenneth-p, name:johnson-lyndon-b, city:los-angeles]
     time_zone: America/Los_Angeles
+  - id: cal.1960-07-14.elections-1960-los-angeles-29
+    when: July 14
+    date: '1960-07-14'
+    time: 1960-07-14T15:00Z
+    time_approx: true
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: Los Angeles. Kennedy telephones Johnson's suite at the Biltmore at eight, reaches Lady Bird Johnson, who wakes her husband, and makes an appointment to visit the Senator in his suite.
+    n: '[[w.white-making-of-the-president]], 173 ("At eight the next morning"). Check: the hour: [[cal.1960-07-14.elections-1960-los-angeles-15]] has Kennedy with Robert Kennedy about eight, and the call earlier, after two o''clock. Names: Kennedy, Johnson, Lady Bird Johnson.'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:johnson-lady-bird, city:los-angeles, state:ca]
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-14.elections-1960-los-angeles-30
+    when: July 14
+    date: '1960-07-14'
+    time: 1960-07-14T16:30Z
+    time_approx: true
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: 'Los Angeles, the Biltmore, Johnson''s suite, about 9:30. A sleepy Johnson aide, hurriedly dressing, tells White he supposes Johnson would take the Vice Presidency if it came up; Lady Bird Johnson, he says, thinks the majority leadership too strenuous for a man who has had a heart attack, and the party needs Johnson on the ticket to carry the South or the Midwest. Johnson, waiting for Kennedy, telephones close friends; to one who says his power would be less: "Power is where power goes."'
+    n: '[[w.white-making-of-the-president]], 174. The hour: White in the suite "at about 9:30" (174). Names: White, Johnson, Lady Bird Johnson.'
+    tags: [name:white-theodore-h, name:johnson-lyndon-b, name:johnson-lady-bird, city:los-angeles, state:ca]
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-14.elections-1960-los-angeles-31
+    when: July 14
+    date: '1960-07-14'
+    time: 1960-07-14T17:45Z
+    time_approx: true
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-14.elections-1960
+    c: Los Angeles, the Biltmore. Kennedy, back upstairs from Johnson's suite, has talked briefly and alone with Rayburn in the corridor; by 10:45 the crowd of press, with the three networks' cables and cameras, fills the corridor outside Suite 9333.
+    n: '[[w.white-making-of-the-president]], 174 ("By 10:45"). The hour is when Kennedy is back upstairs. See [[cal.1960-07-14.elections-1960]]. Names: Kennedy, Rayburn.'
+    tags: [name:kennedy-john-f, name:rayburn-sam, city:los-angeles, state:ca]
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-14.elections-1960-los-angeles-32
+    when: July 14
+    date: '1960-07-14'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-14.elections-1960-los-angeles-31
+    c: 'Los Angeles, the Biltmore, Kennedy''s Suite 9333. The big-city leaders file through: Lawrence first, then Wagner, Harriman, DeSapio and Prendergast, then Green, DiSalle, Bailey and Ribicoff. Most, led by Lawrence, think Johnson a fine choice. David MacDonald of the Steelworkers favors him too.'
+    n: '[[w.white-making-of-the-president]], 175, 176. Check: the hours. See [[cal.1960-07-14.elections-1960-los-angeles-31]]. Names: Lawrence, Wagner, Harriman, DeSapio, DiSalle, Green, Ribicoff, Kennedy, Johnson.'
+    tags: [name:lawrence-david-l, name:wagner-robert-f-jr, name:harriman-w-averell, name:desapio-carmine, name:green-william-j-jr, name:disalle-michael-v, name:ribicoff-abraham, name:kennedy-john-f, name:johnson-lyndon-b, city:los-angeles, state:ca]
+  - id: cal.1960-07-14.elections-1960-los-angeles-33
+    when: July 14
+    date: '1960-07-14'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-14.elections-1960-los-angeles-32
+    c: 'Los Angeles, Kennedy''s suite. A deputation of labor leaders, Goldberg, Rose of the New York Liberal party and Reuther, object violently to Johnson: the Northern Negro vote must not be alienated. They would make a pro forma offer worded for refusal; Kennedy: an offer must be genuine. They withdraw to Reuther''s suite at the Statler-Hilton; Kennedy says he will call them by two.'
+    n: '[[w.white-making-of-the-president]], 175. See [[cal.1960-07-14.elections-1960-los-angeles-17]] for the labor leaders at the Statler. Names: Goldberg, Reuther, Kennedy, Johnson.'
+    tags: [name:goldberg-arthur-j, name:reuther-walter, name:kennedy-john-f, name:johnson-lyndon-b, city:los-angeles, state:ca]
+  - id: cal.1960-07-14.elections-1960-los-angeles-34
+    when: July 14
+    date: '1960-07-14'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: 'Los Angeles, the Biltmore, Johnson''s headquarters in the 7300 Wing. Southern friends divide: some say a ticket of civil rights and Catholicism would be treason to the Old South, others that the South must have a voice in the executive. Johnson, it is reported, telephones John Nance Garner, who answers that the Vice Presidency "isn''t worth a pitcher of warm spit."'
+    n: '[[w.white-making-of-the-president]], 175–76 (the Garner call "reported"). Check: the call, reported only. Names: Johnson.'
+    tags: [name:johnson-lyndon-b, city:los-angeles, state:ca]
+  - id: cal.1960-07-14.elections-1960-los-angeles-35
+    when: July 14
+    date: '1960-07-14'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-14.elections-1960-los-angeles-24
+    c: Los Angeles. Kennedy, by telephone, reads Johnson a draft statement announcing his choice. Johnson, sitting on the bed of his inner bedroom, asks whether Kennedy really wants him; told that he does, he agrees to accept, floor fight or not, and goes out to the others with his decision made.
+    n: '[[w.white-making-of-the-president]], 176. The hour: early in the afternoon, during the conference in Johnson''s suite of Rayburn, Rowe and Graham with Robert Kennedy and O''Donnell ([[cal.1960-07-14.elections-1960-los-angeles-24]]), which White has under way as the call comes (176). Names: Kennedy, Johnson. Check: Mann has Johnson telephoning Kennedy ([[cal.1960-07-14.elections-1960-los-angeles-11]]).'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, city:los-angeles, state:ca]
+    time_range:
+      - 1960-07-14T19:00Z
+      - 1960-07-15T01:00Z
+    time_band: afternoon
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-14.elections-1960-los-angeles-36
+    when: July 14
+    date: '1960-07-14'
+    time: 1960-07-14T22:00Z
+    time_approx: true
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-14.elections-1960-los-angeles-35
+    c: 'Los Angeles, Kennedy''s suite. The big-city leaders weigh Johnson''s willingness to fight and the threat of a break with labor: labor will not endorse Nixon; an offended Johnson with Rayburn could trap the summer Congress. Shortly after three it is decided that Johnson is to be nominee for Vice President.'
+    n: '[[w.white-making-of-the-president]], 176–77. See [[cal.1960-07-14.elections-1960-los-angeles-22]], Kennedy''s word to Clifford about three. Names: Johnson, Rayburn, Nixon, Kennedy.'
+    tags: [name:johnson-lyndon-b, name:rayburn-sam, name:nixon-richard-m, name:kennedy-john-f, city:los-angeles, state:ca]
+    time_zone: America/Los_Angeles
+  - id: cal.1960-07-14.elections-1960-los-angeles-37
+    when: July 14
+    date: '1960-07-14'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-14.elections-1960-los-angeles-36
+    c: Los Angeles, the Biltmore. The Police and Fire Departments clear the reporters and television equipment from the corridor outside Kennedy's suite; the security officers fear fire and a collapse of the floor.
+    n: '[[w.white-making-of-the-president]], 176–77. The order: after [[cal.1960-07-14.elections-1960-los-angeles-36]], [[w.white-making-of-the-president]], 176–77 ("At the same time" as Kennedy clears his room, after the decision). Names: Kennedy.'
+    tags: [name:kennedy-john-f, city:los-angeles, state:ca]
+  - id: cal.1960-07-14.elections-1960-los-angeles-38
+    when: July 14
+    date: '1960-07-14'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-14.elections-1960-los-angeles-36
+    c: Los Angeles, Kennedy's suite. Kennedy clears his room and dictates to one of his press secretaries, Charles Roche, the announcement of Johnson's selection; he reads the typed draft to Johnson by telephone, passes it for release when approved, and announces a press conference for 4:30.
+    n: '[[w.white-making-of-the-president]], 177. The order: after the decision, [[cal.1960-07-14.elections-1960-los-angeles-36]]. Names: Kennedy, Johnson. Check: the hour of the dictation.'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, city:los-angeles, state:ca]
   - id: cal.1960-07-15.elections-1960
     when: July 15
     date: '1960-07-15'
     place: los-angeles
     thread: elections-1960-los-angeles
-    c: 'Kennedy accepts at the Memorial Coliseum: "the New Frontier of which I speak is not a set of promises—it is a set of challenges."{1} On his religion: no "religious pressure or obligation."{3} Johnson accepts the same evening.{4}'
+    c: 'Kennedy accepts at the Memorial Coliseum: "the New Frontier of which I speak is not a set of promises—it is a set of challenges."{1} On his religion: no "religious pressure or obligation."{3} Johnson accepts the same evening.{4} He sits on the platform with his mother and sisters, flanked by Humphrey, Symington, Johnson and Stevenson, and speaks as the sun sets; eighty thousand are in the Coliseum, thirty-five million Americans watch on television.{5}'
     cut_from:
       '3': '2'
       '4': '2'
-    n: '"Text of Democratic Memorandum on Religion as Election Issue," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 15. [Address Accepting the Democratic Nomination for President](https://www.presidency.ucsb.edu/documents/address-accepting-the-democratic-nomination-for-president-the-memorial-coliseum-los); [Address of Senator Lyndon B. Johnson Accepting the Democratic Party Nomination for the Vice Presidency](https://www.presidency.ucsb.edu/documents/address-senator-lyndon-b-johnson-accepting-the-democratic-party-nomination-for-the-vice). [[w.kallina-kennedy-v-nixon]], 79–80 (the address at the Coliseum); [[w.white-making-of-the-president]], 177–78 (the acceptance, quoted); [[w.sorensen-counselor]], 217–19 (Sorensen''s drafting of the acceptance speech: his letter two weeks before the convention soliciting drafts; "the New Frontier" first in one of his drafts, by his recollection; not the text). [[w.sorensen-kennedy]], 166–67 (the acceptance; the New Frontier). To check: John Kenneth Galbraith to Kennedy, n.d., Galbraith Papers, JFK Library (cited by [[w.kallina-kennedy-v-nixon]], 80 n.78). See [[cal.1960-07-12.elections-1960]]. Names: Kennedy, Johnson.'
+    n: '"Text of Democratic Memorandum on Religion as Election Issue," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 15. [Address Accepting the Democratic Nomination for President](https://www.presidency.ucsb.edu/documents/address-accepting-the-democratic-nomination-for-president-the-memorial-coliseum-los); [Address of Senator Lyndon B. Johnson Accepting the Democratic Party Nomination for the Vice Presidency](https://www.presidency.ucsb.edu/documents/address-senator-lyndon-b-johnson-accepting-the-democratic-party-nomination-for-the-vice). [[w.kallina-kennedy-v-nixon]], 79–80 (the address at the Coliseum); [[w.white-making-of-the-president]], 177–78 (the acceptance, quoted); [[w.sorensen-counselor]], 217–19 (Sorensen''s drafting of the acceptance speech: his letter two weeks before the convention soliciting drafts; "the New Frontier" first in one of his drafts, by his recollection; not the text); [[w.white-making-of-the-president]], 177–78. [[w.sorensen-kennedy]], 166–67 (the acceptance; the New Frontier). To check: John Kenneth Galbraith to Kennedy, n.d., Galbraith Papers, JFK Library (cited by [[w.kallina-kennedy-v-nixon]], 80 n.78). See [[cal.1960-07-12.elections-1960]]. Names: Kennedy, Johnson, Humphrey, Symington, Stevenson.'
     src:
-      c: b93581d8
+      c: d3be8d84
       rows:
         - 'https://www.presidency.ucsb.edu/documents/address-accepting-the-democratic-nomination-for-president-the-memorial-coliseum-los: 1, 3, 4'
         - 'https://www.presidency.ucsb.edu/documents/address-senator-lyndon-b-johnson-accepting-the-democratic-party-nomination-for-the-vice: 1, 3, 4'
         - 'w.kallina-kennedy-v-nixon 79–80: 1'
         - 'via w.kallina-kennedy-v-nixon 80 n.78: 1'
         - 'w.sorensen-kennedy 166–67: 1'
-        - 'w.white-making-of-the-president 177–78: 1'
         - 'w.sorensen-counselor 217–19: ?'
         - 'https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html: 3'
-    tags: [name:kennedy-john-f, name:johnson-lyndon-b]
+        - 'w.white-making-of-the-president 177–78: 1, 5'
+    tags: [name:kennedy-john-f, name:johnson-lyndon-b, name:humphrey-hubert-h, name:symington-william-s, name:stevenson-adlai-e]
+    time_range:
+      - 1960-07-16T02:00Z
+      - 1960-07-16T05:00Z
+    time_band: evening
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-15.elections-1960-2
     when: July 15
     date: '1960-07-15'
@@ -7025,6 +7474,8 @@ entries:
     date: '1960-07-15'
     place: nyc
     thread: elections-1960-kennedy
+    follows:
+      - cal.1960-07-15.elections-1960
     c: New York. Joseph Kennedy, flown from Los Angeles that morning, telephones Henry Luce and watches his son's acceptance at Luce's home, with Luce and his son.
     n: '[[w.white-making-of-the-president]], 178–79. See [[cal.1960-07-15.elections-1960]]. Names: Joseph Kennedy, Luce.'
     src:
@@ -7032,6 +7483,11 @@ entries:
       rows:
         - 'w.white-making-of-the-president 178–79: all'
     tags: [name:kennedy-joseph-p, city:nyc, name:luce-henry-r]
+    time_range:
+      - 1960-07-16T02:00Z
+      - 1960-07-16T04:00Z
+    time_band: night
+    time_zone: America/New_York
   - id: cal.1960-07-15.congo
     when: July 15
     date: '1960-07-15'
@@ -7146,7 +7602,7 @@ entries:
     thread: democratic-party
     also: [elections-1960]
     c: Los Angeles. Kennedy, at a press conference, names Senator Jackson chairman of the Democratic National Committee.
-    n: '[[w.white-making-of-the-president]], 179; [[w.obrien-no-final-victories]], 86 (the national committee meeting the morning after the acceptance speech, where Kennedy is to announce O''Brien as director of organization for the campaign; Robert Kennedy and O''Brien brief the party leaders, moved from room to room past checkout time; not Jackson''s naming or the press conference). See [[cal.1960-07-15.elections-1960]]. Names: Kennedy, Jackson. Check: the day; White gives "Saturday morning, July 17th"; July 17, 1960, was a Sunday.'
+    n: '[[w.white-making-of-the-president]], 179; [[w.obrien-no-final-victories]], 86 (the national committee meeting the morning after the acceptance speech, where Kennedy is to announce O''Brien as director of organization for the campaign; Robert Kennedy and O''Brien brief the party leaders, moved from room to room past checkout time; not Jackson''s naming or the press conference). The day: White, 179, has "Saturday morning, July 17th"; the Saturday was July 16, the morning O''Brien, 86, has the National Committee meet, after the acceptance. See [[cal.1960-07-15.elections-1960]]. Names: Kennedy, Jackson.'
     src:
       c: 014764ed
       rows:
@@ -7154,9 +7610,9 @@ entries:
         - 'w.obrien-no-final-victories 86: ?'
     tags: [name:kennedy-john-f, name:jackson-henry-m]
     time_range:
-      - 1960-07-16T16:00Z
-      - 1960-07-17T00:00Z
-    time_band: workday daytime
+      - 1960-07-16T13:00Z
+      - 1960-07-16T19:00Z
+    time_band: morning
     time_zone: America/Los_Angeles
     range_basis: kind
   - id: cal.1960-07-16.elections-1960-los-angeles
@@ -7271,6 +7727,21 @@ entries:
     c: '*Jiankang bao* 健康报, an editorial: the "comprehensive quick therapy" 综合快速疗法 for chronic illness the fruit of applying Mao''s "On Contradiction" 矛盾论 in theory and practice.'
     n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 218 (the Propaganda Department''s report of Feb. 23, 1961, which names it among the faults in the propaganda of Mao Zedong Thought). To check: *Jiankang bao*, July 16, 1960.'
     tags: [polity:prc]
+  - id: cal.1960-07-16.elections-1960-los-angeles-3
+    when: July 16
+    date: '1960-07-16'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    follows:
+      - cal.1960-07-16.democratic-party
+    c: Los Angeles. Kennedy goes swimming in the afternoon, after his press conference naming Jackson.
+    n: '[[w.white-making-of-the-president]], 179 ("He went swimming in the afternoon"). See [[cal.1960-07-16.democratic-party]]. Names: Kennedy, Jackson.'
+    tags: [name:kennedy-john-f, name:jackson-henry-m, city:los-angeles, state:ca]
+    time_range:
+      - 1960-07-16T19:00Z
+      - 1960-07-17T01:00Z
+    time_band: afternoon
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-18.cuba
     when: July 17–18
     date: '1960-07-17'
@@ -7377,6 +7848,19 @@ entries:
     c: Beidaihe 北戴河. Chen Yun 陈云 talks with Li Xiannian 李先念, Yao Yilin 姚依林, Minister of Commerce 商业部, and Chen Guodong 陈国栋.
     n: '[[w.chen-yun-nianpu-xiuding]], III, 41. Made public: 2015. Names: Chen Yun, Li Xiannian, Yao Yilin, Chen Guodong.'
     tags: [polity:prc, name:chen-yun, name:li-xiannian, vis:only:prc, name:chen-guodong, name:yao-yilin]
+  - id: cal.1960-07-17.elections-1960-los-angeles
+    when: July 17
+    date: '1960-07-17'
+    place: los-angeles
+    thread: elections-1960-los-angeles
+    c: Los Angeles. Kennedy, his brothers, sisters, children, staff and newsmen leave by chartered plane for Hyannis Port.
+    n: '[[w.white-making-of-the-president]], 179 ("The next morning"; the day follows White''s Saturday press conference, July 16 here). Names: Kennedy.'
+    tags: [name:kennedy-john-f, city:los-angeles, state:ca]
+    time_range:
+      - 1960-07-17T13:00Z
+      - 1960-07-17T19:00Z
+    time_band: morning
+    time_zone: America/Los_Angeles
   - id: cal.1960-07-18.republican-party
     when: July 18–20
     date: '1960-07-18'
