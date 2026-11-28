@@ -50,6 +50,7 @@ ops:
       - name:hughes-thomas-l
       - name:humphrey-hubert-h
       - name:johnson-lyndon-b
+      - ok:fields-place
 - add:
     entry:
       id: cal.1965-02-19.vietnam-saigon
@@ -129,6 +130,7 @@ ops:
       - name:khrushchev-nikita-s
       - polity:prc
       - vis:only:prc
+      - ok:fields-place
       src:
         rows:
         - 'w.jianguo-yilai-mao-zedong XVIII, 29–33: all'
@@ -261,45 +263,14 @@ ops:
       also:
       - china-zhou
       c: 'Shanghai. Chen Pixian 陈丕显, the city''s Party secretary, asks Luo Ruiqing 罗瑞卿 to brief Zhou, come for Anna Louise Strong''s birthday, on Yao Wenyuan''s essay on *Hai Rui Dismissed from Office*: "the chairman has been quite unhappy about Beijing''s refusing to publish it in local papers."'
-      n: '[[w.jian-zhou-enlai]], 530; [[w.pu-weihua-zalan-jiu-shijie]], 78 (by the Shanghai committee''s account of 1966: Luo at Shanghai Nov. 25 or 26; Chen first talks with Luo, Luo telephones Peng Zhen, Chen tells the Premier). To check: [[w.pixian-chen-pixian-huiyilu]], 34 (cited by [[w.jian-zhou-enlai]], 530 n.48b). Check: Pu Weihua, 78, has Luo at Shanghai Nov. 25 or 26. See [[cal.1965-11-26.china-leadership-2]]. Names: Chen Pixian, Luo Ruiqing, Zhou Enlai.'
+      n: '[[w.jian-zhou-enlai]], 530; [[w.pu-weihua-zalan-jiu-shijie]], 78 (by the Shanghai committee''s account of 1966: Luo at Shanghai Nov. 25 or 26; Chen first talks with Luo, Luo telephones Peng Zhen, Chen tells the Premier). To check: [[w.pixian-chen-pixian-huiyilu]], 34 (cited by [[w.jian-zhou-enlai]], 530 n.48b). Check: Pu Weihua, 78, has Luo at Shanghai Nov. 25 or 26. See [[cal.1965-11-26.china-leadership-2]]. Names: Chen Pixian, Luo Ruiqing, Zhou Enlai, Anna Louise Strong, Yao Wenyuan.'
       tags:
       - polity:prc
       - name:chen-pixian
       - name:luo-ruiqing
       - name:zhou-enlai
-      - vis:only:prc
-- add:
-    entry:
-      id: cal.1965-11-27.china-zhou
-      when: Nov. 27
-      date: '1965-11-27'
-      place: shanghai
-      thread: china-zhou
-      also:
-      - china-hai-rui
-      c: Shanghai. Zhou thanks Chen Pixian 陈丕显 when he sees him.
-      n: '[[w.jian-zhou-enlai]], 530 ("the next day"). To check: [[w.pixian-chen-pixian-huiyilu]], 34 (cited by [[w.jian-zhou-enlai]], 530 n.48b). See [[cal.1965-11-26.china-hai-rui]]. Names: Zhou Enlai, Chen Pixian.'
-      tags:
-      - polity:prc
-      - name:zhou-enlai
-      - name:chen-pixian
-      - vis:only:prc
-- add:
-    entry:
-      id: cal.1965-11-27.china-luo-ruiqing
-      when: Nov. 27
-      date: '1965-11-27'
-      thread: china-luo-ruiqing
-      also:
-      - china-army
-      c: 'Li Zuopeng, deputy commander of the navy, with Wang Hongkun and Zhang Xiuchuan, writes for Lin Biao, on four questions Lin set, "The struggle of two lines of thought in the navy of late": over 7,000 characters; Luo Ruiqing "harbors a great plot" to seize the navy; aimed too at Xiao Jinguang and Su Zhenhua.'
-      n: '[[w.pu-weihua-zalan-jiu-shijie]], 26 (關於近來海軍兩種思想鬥爭的情況; 11月27日; 七千多字). See [[cal.1965-12.china-leadership-4]]. Names: Li Zuopeng, Lin Biao, Luo Ruiqing, Su Zhenhua.'
-      tags:
-      - polity:prc
-      - name:li-zuopeng
-      - name:lin-biao
-      - name:luo-ruiqing
-      - name:su-zhenhua
+      - name:anna-louise-strong
+      - name:yao-wenyuan
       - vis:only:prc
 - add:
     entry:
@@ -349,6 +320,7 @@ ops:
       id: cal.1961-03-21.middle-east
       when: By Mar. 21
       date: '1961-03-21'
+      place: jidda
       thread: middle-east
       c: 'A telegram from Jidda: King Saud is pleased with the tenor of the State Department''s press release on the Dhahran announcement.'
       n: 'FRUS 1961–63, XVII, doc. [24](https://history.state.gov/historicaldocuments/frus1961-63v17/d24) (Battle to Dungan, Mar. 21, 1961: "A telegram has since been received from Jidda"). Check: the day. See [[cal.1961-03-16.middle-east-2]]. Names: Saud ibn Abd al-Aziz Al Saud.'
@@ -1199,6 +1171,20 @@ ops:
     add: []
     tags:
     - ok:note-substance
+- add-words:
+    id: cal.1965-11-27.china-leadership-12
+    after: end
+    words: 'By Pu Weihua, written with Wang Hongkun at Lin''s bidding, on four questions he set: "The struggle of two lines of thought in the navy of late," over 7,000 characters; Luo "harbors a great plot" to seize the navy; aimed too at Xiao Jinguang and Su Zhenhua.'
+    item: '[[w.pu-weihua-zalan-jiu-shijie]], 26'
+- names:
+    id: cal.1965-11-27.china-leadership-12
+    add:
+    - Su Zhenhua
+    tags:
+    - name:su-zhenhua
+- check:
+    id: cal.1965-12.china-leadership-4
+    text: 'Check: Pu Weihua, 26, has Li Zuopeng deputy commander of the navy, and his material dated Nov. 27 ([[cal.1965-11-27.china-leadership-12]]).'
 - edit:
     id: cal.1965-12-02.vietnam-pause
     base: 21a0e799

@@ -1880,15 +1880,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [south-asia, china-liu, china-foreign]
-    c: Zhou, with Liu Shaoqi and others, attends in the Great Hall of the People the rally of all circles in the capital welcoming Marshal Ayub Khan.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 439 (Mar. 5, 1965; afternoon; Great Hall of the People); [[w.peng-zhen-nianpu-1902]], IV, 404–405 (Mar. 5, 1965; Peng Zhen, with Liu Shaoqi, Zhou Enlai and others, at the capital''s meeting of 10,000 welcoming President Ayub Khan, and speaks: Asian and African countries, great or small, to respect one another and settle disputes on equal terms, keep their word, no great-power chauvinism; on the U.S. air raids on the DRV three days before: however mad, the aggressors cannot escape defeat in Vietnam); [[w.chen-yi-nianpu]], 1088 (Mar. 5, 1965, afternoon, the Great Hall of the People; Chen Yi present). Names: Zhou Enlai, Liu Shaoqi, Ayub Khan.'
+    c: 'Zhou, with Liu Shaoqi and others, attends in the Great Hall of the People the rally of all circles in the capital welcoming Marshal Ayub Khan.{1} The meeting is of 10,000. Peng Zhen 彭真 speaks: Asian and African countries, great or small, to respect one another and settle disputes on equal terms, without great-power chauvinism; of the U.S. air raids on the DRV three days before, however mad, the aggressors cannot escape defeat in Vietnam.{2} Chen Yi 陈毅 attends.{3}'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 439 (Mar. 5, 1965; afternoon; Great Hall of the People); [[w.peng-zhen-nianpu-1902]], IV, 404–405 (Mar. 5, 1965; Peng Zhen, with Liu Shaoqi, Zhou Enlai and others, at the capital''s meeting of 10,000 welcoming President Ayub Khan, and speaks: Asian and African countries, great or small, to respect one another and settle disputes on equal terms, keep their word, no great-power chauvinism; on the U.S. air raids on the DRV three days before: however mad, the aggressors cannot escape defeat in Vietnam); [[w.chen-yi-nianpu]], 1088 (Mar. 5, 1965, afternoon, the Great Hall of the People; Chen Yi present); [[w.peng-zhen-nianpu-1902]], IV, 404–05; [[w.chen-yi-nianpu]], 1088. Names: Zhou Enlai, Liu Shaoqi, Ayub Khan, Peng Zhen, Chen Yi.'
     src:
-      c: cd82519a
+      c: 593867cc
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 439: all'
+        - 'w.zhou-enlai-waijiao-huodong 439: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 404–405: ?'
-        - 'w.chen-yi-nianpu 1088: ?'
-    tags: [polity:prc, name:zhou-enlai, name:liu-shaoqi, name:ayub-khan-mohammad]
+        - 'w.peng-zhen-nianpu-1902 IV, 404–05: 2'
+        - 'w.chen-yi-nianpu 1088: 3'
+    tags: [polity:prc, name:zhou-enlai, name:liu-shaoqi, name:ayub-khan-mohammad, name:peng-zhen, name:chen-yi]
     time_range:
       - 1965-03-05T04:00Z
       - 1965-03-05T10:00Z
@@ -3128,17 +3129,17 @@ entries:
     place: washington
     thread: voting-rights
     also: [alabama]
-    c: 'Yarborough in the Senate, of the Sunday at Selma: "Shame on you, George Wallace, for the wet ropes that bruised the muscles, for the bullwhips which cut the flesh, for the clubs that broke the bones."{1}'
+    c: 'Yarborough in the Senate, of the Sunday at Selma: "Shame on you, George Wallace, for the wet ropes that bruised the muscles, for the bullwhips which cut the flesh, for the clubs that broke the bones."{1} Under the head "The Alabama Tragedy": the events will hurt the country more than losing two battles in Vietnam; "I abhor this brutality which so smears the good name of one of the fairest sections of our land."{2}'
     n: '[111 Cong. Rec. 4335](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt4/pdf/GPO-CRECB-1965-pt4-2-1.pdf#page=64) (1965) (Mar. 8, 1965). [[w.mann-walls-of-jericho]], 454; [[w.kotz-judgment-days]], 290 ("I abhor this brutality which so smears the good name of one of the fairest sections of our land. Shame on you, George Wallace"); [[w.bernstein-guns-or-butter]], 227–28 (Javits, Yarborough and Mondale in the Senate). The Senate sat from noon to 5:30 p.m.: [Daily Digest, D92](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt23/pdf/GPO-CRECB-1965-pt23-1.pdf#page=90). See [[cal.1965-03-07.voting-rights]]. Names: Yarborough, Wallace.'
     src:
-      c: f6a43344
+      c: 4f441e88
       rows:
-        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt4/pdf/GPO-CRECB-1965-pt4-2-1.pdf#page=64: 1'
         - 'w.mann-walls-of-jericho 454: 1'
         - 'w.kotz-judgment-days 290: 1'
         - 'via x.1965-03-09.nyt-pp-23-24-selma-reaction: 1'
         - 'w.bernstein-guns-or-butter 227–28: 1'
-    tags: [name:yarborough-ralph, name:wallace-george-c]
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt4/pdf/GPO-CRECB-1965-pt4-2-1.pdf#page=64: 1, 2'
+    tags: [name:yarborough-ralph, name:wallace-george-c, ok:note-substance]
     time_range:
       - 1965-03-08T17:00Z
       - 1965-03-08T22:30Z
@@ -3652,6 +3653,20 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 405: all'
     tags: [polity:prc, name:peng-zhen, name:liu-shaoqi, vis:only:prc, ok:fields-place]
+  - id: cal.1965-03-08.voting-rights-4
+    when: Mar. 8
+    date: '1965-03-08'
+    place: washington
+    thread: voting-rights
+    also: [alabama]
+    c: 'Javits in the Senate, of Selma: "a disgraceful display of terror" yesterday against a peaceful march; the law, title 10, section 333, used at Little Rock, gives the President power to act: "the time has come to act."'
+    n: '[111 Cong. Rec. 4310–11](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt4/pdf/GPO-CRECB-1965-pt4-2-1.pdf#page=39) (1965) (Mar. 8, 1965). [[w.bernstein-guns-or-butter]], 227–28 (Javits, Yarborough and Mondale denounce the attack on the floor). The Senate sat from noon to 5:30 p.m.: [Daily Digest, D92](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt23/pdf/GPO-CRECB-1965-pt23-1.pdf#page=90). See [[cal.1965-03-07.voting-rights]]. Names: Javits.'
+    tags: [name:javits-jacob-k, state:al, city:selma]
+    time_range:
+      - 1965-03-08T17:00Z
+      - 1965-03-08T22:30Z
+    time_zone: America/New_York
+    range_basis: record
   - id: cal.1965-03-09.voting-rights
     when: Mar. 9
     date: '1965-03-09'
@@ -3693,7 +3708,7 @@ entries:
         - 'via w.dallek-flawed-giant 215 n.88a: 1, 2, 5'
         - 'via w.dallek-flawed-giant 215 n.88b: 1, 2, 5'
         - 'w.califano-triumph-and-tragedy-of 55–56: ?'
-    tags: [name:johnson-frank-m-jr, name:king-martin-luther-jr, name:collins-leroy, name:clark-james-g-jr, name:lingo-albert-j, name:reeb-james-j, name:johnson-lyndon-b]
+    tags: [name:johnson-frank-m-jr, name:king-martin-luther-jr, name:collins-leroy, name:clark-james-g-jr, name:lingo-albert-j, name:reeb-james-j, name:johnson-lyndon-b, ok:note-substance]
     variants:
       - unit: '3'
         witness: w.dallek-flawed-giant
@@ -4194,6 +4209,15 @@ entries:
       - 1965-03-09T10:00Z
     time_band: afternoon
     time_zone: Asia/Manila
+  - id: cal.1965-03-09.voting-rights-selma-6
+    when: Mar. 9
+    date: '1965-03-09'
+    place: selma
+    thread: voting-rights-selma
+    also: [king]
+    c: 'Selma, by Brown''s Chapel, before the march. Wofford, brought by Andrew Young, urges King to a protest short of defying the injunction, until Collins and Doar interrupt. Half an hour later King and Abernathy come out: "We march." King, to Wofford: "But we may not march very far."'
+    n: '[[w.wofford-of-kennedys-and-kings]], 181–82 (Wofford''s account). See [[cal.1965-03-09.voting-rights-selma-3]]. Made public: [[w.wofford-of-kennedys-and-kings]] (1980). Names: Wofford, Andrew Young, Martin Luther King, Collins, Doar, Abernathy.'
+    tags: [name:wofford-harris, name:young-andrew-j-jr, name:king-martin-luther-jr, name:collins-leroy, name:doar-john, name:abernathy-ralph-david, state:al, city:selma]
   - id: cal.1965-03-10.middle-east
     when: Mar. 10
     date: '1965-03-10'
@@ -4833,26 +4857,31 @@ entries:
   - id: cal.1965-03-11.china-leadership
     when: Mar. 11
     date: '1965-03-11'
+    place: peking
     thread: china-mao-foreign
     also: [soviet-union, china-foreign]
-    c: 'Mao presides over the Politburo Standing Committee, Fujian Hall, afternoon, revising the People''s Daily and Red Flag article on the Moscow splitting meeting (the CPSU''s "consultative meeting" of Mar. 1–5 and its communiqué of Mar. 10).{1} Beforehand he had read it, changed "small meeting" in the title to "meeting", and added that the Soviet leaders took over slogans and the U.S. took over Khrushchev''s: peaceful coexistence, competition, transition, détente, disarmament, two powers ruling the world, joint aid to India, joint help to reactionaries, joint use of the UN, joint anti-China.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Mar. 11, 1965. [[w.jianguo-yilai-mao-zedong]], XVIII, 29–33 (Mar. 11, 1965; Mao''s note of Mar. 11 to Kang Sheng, a few revisions to the article, to be considered for use; the title changed from "On the small meeting" to "On the Moscow splitting meeting"; the passage that the new leaders took over Khrushchev''s slogans and that U.S. imperialism took them over in turn, in his additions; the article printed Mar. 23; the volume does not say the Standing Committee met); [[w.deng-xiaoping-nianpu-1904]], III, 1850 (Mar. 11, 1965; afternoon, 下午; Deng at the Politburo Standing Committee meeting Mao presides over, on the CPSU''s meeting of communist and workers'' parties held at Moscow Mar. 1–5 and the plan to comment on it in the name of the editorial departments of the Renmin ribao and the Hongqi); [[w.peng-zhen-nianpu-1902]], IV, 405 (Mar. 11, 1965, afternoon; Peng Zhen sits in at Mao''s Standing Committee on the first draft of the editorial departments'' article on the Moscow splitting meeting: from Mar. 1 to 5 the new Soviet leaders held a "consultative meeting" of nineteen, only sixteen attending, the Albanian, Vietnamese, Indonesian, Chinese, Korean, Romanian and Japanese parties refusing; the article to expose a splitting meeting for a Khrushchev line without Khrushchev); [[w.khoo-collateral-damage]], 22 (Mao''s careful editing of the press statements against the Soviet conference, by documents printed in 1996; not the day). Made public: 2013. The article public: People''s Daily and Red Flag, Mar. 23, 1965, as "Comment on the March Moscow Meeting" (Check the date). To check: [[w.zedong-jianguo-yilai-mao-zedong]], XI, 346–350, 394–395 (cited by [[w.khoo-collateral-damage]], 22 n.78a); [[w.xie-yixian-zhongguo-dangdai-waijiaoshi]], 241–242 (cited by [[w.khoo-collateral-damage]], 22 n.78b). Names: Mao Zedong, Khrushchev.'
+    follows:
+      - cal.1965-03-11.china-mao-foreign
+    c: Mao presides over the Politburo Standing Committee, Fujian Hall, afternoon, revising the People's Daily and Red Flag article on the Moscow splitting meeting (the CPSU's "consultative meeting" of Mar. 1–5 and its communiqué of Mar. 10).{1} Peng Zhen 彭真 sits in on the first draft.{2}
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Mar. 11, 1965. [[w.deng-xiaoping-nianpu-1904]], III, 1850 (Mar. 11, 1965; afternoon, 下午; Deng at the Politburo Standing Committee meeting Mao presides over, on the CPSU''s meeting of communist and workers'' parties held at Moscow Mar. 1–5 and the plan to comment on it in the name of the editorial departments of the Renmin ribao and the Hongqi); [[w.peng-zhen-nianpu-1902]], IV, 405 (Mar. 11, 1965, afternoon; Peng Zhen sits in at Mao''s Standing Committee on the first draft of the editorial departments'' article on the Moscow splitting meeting: from Mar. 1 to 5 the new Soviet leaders held a "consultative meeting" of nineteen, only sixteen attending, the Albanian, Vietnamese, Indonesian, Chinese, Korean, Romanian and Japanese parties refusing; the article to expose a splitting meeting for a Khrushchev line without Khrushchev); [[w.peng-zhen-nianpu-1902]], IV, 405. The afternoon: Deng (下午) and Peng Zhen (下午). Made public: 2013. The article public: People''s Daily and Red Flag, Mar. 23, 1965, as "Comment on the March Moscow Meeting" (Check the date). Split under R17 and R25b: Mao''s revisions of the draft and his note to Kang Sheng, dated by the note (Wengao, XVIII, 29), are an entry of their own. The order: after [[cal.1965-03-11.china-mao-foreign]], the entry''s own line before the split ("Beforehand", by the Mao nianpu, V, Mar. 11, 1965). Names: Mao Zedong, Peng Zhen.'
     src:
-      c: ca684a70
+      c: e24627a6
       rows:
-        - 'w.zedong-mao-zedong-nianpu V, Mar. 11, 1965: 1, 2'
-        - 'w.jianguo-yilai-mao-zedong XVIII, 29–33: 2'
-        - 'via w.jianguo-yilai-mao-zedong XVIII, 31 n.1: 1, 2'
-        - 'via w.jianguo-yilai-mao-zedong XVIII, 32 n.1: 1, 2'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1850: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 405: ?'
-        - 'w.khoo-collateral-damage 22: ?'
-    tags: [name:mao-zedong, name:khrushchev-nikita-s, polity:prc, vis:only:prc]
+        - 'w.zedong-mao-zedong-nianpu V, Mar. 11, 1965: 1'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1850: 1'
+        - 'w.peng-zhen-nianpu-1902 IV, 405: 1, 2'
+    tags: [name:mao-zedong, polity:prc, vis:only:prc, name:peng-zhen, ok:note-substance]
     variants:
       - unit: '1'
         witness: w.lengxi-shinian-lunzhan-1956-1966
         reads: the Secretariat under Deng Xiaoping decided Mar. 12 to have the article drafted; the first draft Mar. 15
         at: '922'
+    time_range:
+      - 1965-03-11T04:00Z
+      - 1965-03-11T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+    range_basis: record
   - id: cal.1965-03-11.china-leadership-2
     when: Mar. 11–13
     date: '1965-03-11'
@@ -4914,6 +4943,22 @@ entries:
     n: '[[w.branch-at-canaans-edge]], 88–89; [[w.johnson-white-house-diary]], 251 (the congressional reception at 6:30; the briefings for the men; "It was 9:30 when they emerged"; not the remarks). The time: the reception''s, 6:30 p.m., Washington''s clock (Lady Bird Johnson''s diary, 251), the remarks prefacing the briefing (Branch, 89). The order: after [[cal.1965-03-11.civil-rights-the-executive-2]], Branch, 89 (the Attorney General explains "the judgment he had just rendered at a press conference"). To check: [*New York Times*, Mar. 13, 1965](https://timesmachine.nytimes.com/timesmachine/1965/03/13/issue.html), at 12 (cited by [[w.branch-at-canaans-edge]], 89). See [[cal.1965-03-07.voting-rights]]. Names: Johnson, Katzenbach, Williams, McNamara, Rusk.'
     tags: [name:johnson-lyndon-b, name:katzenbach-nicholas, name:williams-john-b, name:mcnamara-robert-s, name:rusk-dean]
     time_zone: America/New_York
+  - id: cal.1965-03-11.china-mao-foreign
+    when: Mar. 11
+    date: '1965-03-11'
+    thread: china-mao-foreign
+    also: [soviet-union, china-foreign]
+    c: 'Mao reads the editorial departments'' draft article on the Moscow meeting, changes "small meeting" in its title to "meeting", and adds that the Soviet leaders took over slogans and the U.S. took over Khrushchev''s: peaceful coexistence, competition, transition, détente, disarmament, two powers ruling the world, joint aid to India, joint help to reactionaries, joint use of the UN, joint anti-China. He sends the revisions to Kang Sheng 康生: a few changes, "consider whether they can be used."'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 29–33 (Mar. 11, 1965; Mao''s note of Mar. 11 to Kang Sheng, 作了一点修改，请考虑是否可用; the title changed from "On the small meeting" to "On the Moscow splitting meeting"; the passage that the new leaders took over Khrushchev''s slogans and that U.S. imperialism took them over in turn, in his additions; the article printed Mar. 23); [[w.zedong-mao-zedong-nianpu]], V, Mar. 11, 1965; [[w.khoo-collateral-damage]], 22 (Mao''s careful editing of the press statements against the Soviet conference, by documents printed in 1996; not the day). Made public: 2013. To check: [[w.zedong-jianguo-yilai-mao-zedong]], XI, 346–350, 394–395 (cited by [[w.khoo-collateral-damage]], 22 n.78a); [[w.xie-yixian-zhongguo-dangdai-waijiaoshi]], 241–242 (cited by [[w.khoo-collateral-damage]], 22 n.78b). Split under R17 and R25b from [[cal.1965-03-11.china-leadership]], whose line had these acts "Beforehand." Names: Mao Zedong, Kang Sheng, Khrushchev.'
+    src:
+      rows:
+        - 'w.jianguo-yilai-mao-zedong XVIII, 29–33: all'
+        - 'via w.jianguo-yilai-mao-zedong XVIII, 31 n.1: all'
+        - 'via w.jianguo-yilai-mao-zedong XVIII, 32 n.1: all'
+        - 'w.zedong-mao-zedong-nianpu V, Mar. 11, 1965: all'
+        - 'w.khoo-collateral-damage 22: all'
+      c: 1656b6c9
+    tags: [name:mao-zedong, name:kang-sheng, name:khrushchev-nikita-s, polity:prc, vis:only:prc, ok:fields-place]
   - id: cal.1965-03-12.opinion
     when: Mar. 12
     date: '1965-03-12'
@@ -10044,16 +10089,16 @@ entries:
     place: montgomery
     thread: voting-rights-selma
     also: [king]
-    c: Montgomery.{1} More than thirty thousand behind the three hundred, Randolph, Wilkins, Farmer, Lewis, King and Bunche at the head, past Dexter Avenue Baptist to the capitol.{2} The FBI counts some 12,000 passing the starting point at St. Jude, more joining along the last four miles.{4}
-    n: '[[w.kotz-judgment-days]], 323–24 (the march and the leaders at its head); [[w.bernstein-guns-or-butter]], 234 (past Dexter Avenue Baptist); [[w.wofford-of-kennedys-and-kings]], 197–98 (from St. Jude''s through Confederate Square, past the Dexter Avenue church, to the capitol; not the count, the leaders or King''s words); [[w.branch-at-canaans-edge]], 161 (the march "nearly two hours late, almost noon in Washington"; the front row Wilkins, Randolph, Bunche, Hosea Williams, Lewis, Bevel and Shuttlesworth with the Abernathys; the FBI: "one hour and 40 minutes to pass a starting point," some 12,000). Check: Bernstein, 234, gives a crowd estimated at 25,000. Check: Wofford gives "forty or fifty thousand people, no one could count them all" (198). Check: Branch, 161, does not name Farmer in the front row. The words: "almost noon in Washington" (161), taken as about 11 a.m., Montgomery''s clock. The march is dated by the entries on it and by the line; King''s speech is its own act. See [[cal.1965-03-21.voting-rights]]. Names: Randolph, Wilkins, Farmer, Lewis, Martin Luther King, Bunche, Johnson.'
+    c: Montgomery.{1} More than thirty thousand behind the three hundred, Randolph, Wilkins, Farmer, Lewis, King and Bunche at the head, past Dexter Avenue Baptist to the capitol.{2} The FBI counts some 12,000 passing the starting point at St. Jude, more joining along the last four miles.{4} Hosea Williams, Bevel and Shuttlesworth are in the front row too, with Abernathy, Coretta King and Juanita Abernathy.{5}
+    n: '[[w.kotz-judgment-days]], 323–24 (the march and the leaders at its head); [[w.bernstein-guns-or-butter]], 234 (past Dexter Avenue Baptist); [[w.wofford-of-kennedys-and-kings]], 197–98 (from St. Jude''s through Confederate Square, past the Dexter Avenue church, to the capitol; not the count, the leaders or King''s words); [[w.branch-at-canaans-edge]], 161 (the march "nearly two hours late, almost noon in Washington"; the front row Wilkins, Randolph, Bunche, Hosea Williams, Lewis, Bevel and Shuttlesworth with the Abernathys; the FBI: "one hour and 40 minutes to pass a starting point," some 12,000); [[w.branch-at-canaans-edge]], 161. Check: Bernstein, 234, gives a crowd estimated at 25,000. Check: Wofford gives "forty or fifty thousand people, no one could count them all" (198). Check: Branch, 161, does not name Farmer in the front row. The words: "almost noon in Washington" (161), taken as about 11 a.m., Montgomery''s clock. The march is dated by the entries on it and by the line; King''s speech is its own act. See [[cal.1965-03-21.voting-rights]]. Names: Randolph, Wilkins, Farmer, Lewis, Martin Luther King, Bunche, Johnson, Hosea Williams, Shuttlesworth, Abernathy, Coretta Scott King.'
     src:
-      c: da339cef
+      c: 80e027e9
       rows:
         - 'w.kotz-judgment-days 323–24: 1, 2'
         - 'w.bernstein-guns-or-butter 234: 1'
         - 'w.wofford-of-kennedys-and-kings 197–98: 1, 2'
-        - 'w.branch-at-canaans-edge 161: 4'
-    tags: [name:randolph-a-philip, name:wilkins-roy, name:farmer-james, name:lewis-john, name:king-martin-luther-jr, name:bunche-ralph-j, name:johnson-lyndon-b]
+        - 'w.branch-at-canaans-edge 161: 4, 5'
+    tags: [name:randolph-a-philip, name:wilkins-roy, name:farmer-james, name:lewis-john, name:king-martin-luther-jr, name:bunche-ralph-j, name:johnson-lyndon-b, name:williams-hosea, name:shuttlesworth-fred, name:abernathy-ralph-david, name:king-coretta-scott, ok:note-substance]
     time_zone: America/Chicago
   - id: cal.1965-03-25.voting-rights-selma-2
     when: Mar. 25
