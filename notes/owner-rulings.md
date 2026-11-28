@@ -828,3 +828,10 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Defaults taken: (1) a killing shown in public in a rural county, before its own people and not before the public at large or the press, keeps "Made public:", as an act before villagers does (ruling 78); a shooting in a city's streets stays open (ruling 80). (2) A directive sent down as a telegram by the Center with the other central bodies is "Printed for internal circulation" in its year, as a Zhongfa is (ruling 80). (3) Each work the note names stands for the whole passage (R32), so "Made public:" names the earliest of them, with a Check that names the next in line should its page not print the act.
 - Where it applies: every R27 batch.
 - To overrule: the county killings ruled open; the telegram left as a record only; "Made public:" named only from a work whose page is known to print the act.
+
+## 84. R27: bulletins, a scholar's source for a whole section, acts known only from records (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch m, `notes/r27/rest-m-audit.md`).
+- Defaults taken: (1) a conference or work-group bulletin (简报) that prints the act is "Printed for internal circulation" in its year, as batch k's audit held, not an archive record; (2) a work a scholar names as the source of a whole section counts as cited for each act in that section that has no note of its own; (3) crimes, escapes and cadres' abuses known only from records keep "Made public:", while queues, hoarding, rumors, open complaints, fires seen by all and locusts stay open acts (rulings 78, 82).
+- Where it applies: every R27 batch.
+- To overrule: bulletins treated as records; the section source taken for no act without its own note; any of the kinds moved between open and hidden.
