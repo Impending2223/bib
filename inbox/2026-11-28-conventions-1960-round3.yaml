@@ -10,7 +10,7 @@ ops:
       place: los-angeles
       follows:
       - cal.1960-07-09.democratic-party-10
-      c: 'Los Angeles. A Virginia delegate tells Butler that some Virginia names are left off a printed booklet. Butler: it is an unofficial book, a commercial one; the temporary roll will be official, ready Monday or some time Monday.'
+      c: 'Los Angeles. A Virginia delegate tells Butler that some Virginia names are left off a printed booklet. Butler: it is an unofficial book, a commercial one; the temporary roll will be official, ready Monday morning or some time Monday.'
       n: '[[w.committee-official-report-of-the]], 766. The time is the session''s span: 11 a.m. to 12:45 p.m. ([[w.committee-official-report-of-the]], 758, 778). The order: after [[cal.1960-07-09.democratic-party-10]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 766). See [[cal.1960-07-09.democratic-party]].'
       tags:
       - city:los-angeles
@@ -31,33 +31,15 @@ ops:
     why: the question on the booklet (766) comes between Butler on the deficit (765–66) and the Committee on Arrangements' recommendations (766–67)
 - add:
     entry:
-      id: cal.1960-07-09.democratic-party-15
-      when: July 9
-      date: '1960-07-09'
-      thread: democratic-party
-      place: los-angeles
-      follows:
-      - cal.1960-07-09.democratic-party-12
-      c: 'Los Angeles. Butler, after Ziffren: the interest in Friday''s session at the Coliseum is so great that all tickets but 20,000 of the hundred thousand are committed, and 10,000 of those are held for people who come before 4 p.m. He asks that no one make extravagant promises.'
-      n: '[[w.committee-official-report-of-the]], 773–74. The time is the session''s span: 11 a.m. to 12:45 p.m. ([[w.committee-official-report-of-the]], 758, 778). The order: after [[cal.1960-07-09.democratic-party-12]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 773–74). See [[cal.1960-07-09.democratic-party]].'
-      tags:
-      - city:los-angeles
-      - state:ca
-      time_range:
-      - 1960-07-09T18:00Z
-      - 1960-07-09T19:45Z
-      time_zone: America/Los_Angeles
-- add:
-    entry:
       id: cal.1960-07-09.democratic-party-16
       when: July 9
       date: '1960-07-09'
       thread: democratic-party
       place: los-angeles
       follows:
-      - cal.1960-07-09.democratic-party-15
-      c: 'Los Angeles. Mrs. Luckett of Indiana asks where she may pick up her dinner tickets, which the Dinner Committee told her were at a room in the hotel. Butler names the room and advises against waiting until the night of the dinner: "there will be a terrific jam" at the Beverly Hilton.'
-      n: '[[w.committee-official-report-of-the]], 774. The time is the session''s span: 11 a.m. to 12:45 p.m. ([[w.committee-official-report-of-the]], 758, 778). The order: after [[cal.1960-07-09.democratic-party-15]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 774). See [[cal.1960-07-09.democratic-party]].'
+      - cal.1960-07-09.democratic-party-12
+      c: 'Los Angeles. Mrs. Luckett of Indiana says the Dinner Committee told her she might pick up her dinner tickets at room 1339; she has not. Butler tells her to call there first, and advises against waiting until the night of the dinner: "there will be a terrific jam" at the Beverly Hilton.'
+      n: '[[w.committee-official-report-of-the]], 774. The time is the session''s span: 11 a.m. to 12:45 p.m. ([[w.committee-official-report-of-the]], 758, 778). The order: after [[cal.1960-07-09.democratic-party-12]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 774). See [[cal.1960-07-09.democratic-party]].'
       tags:
       - city:los-angeles
       - state:ca
@@ -74,7 +56,7 @@ ops:
       place: los-angeles
       follows:
       - cal.1960-07-09.democratic-party-16
-      c: 'Los Angeles. Jerry W. Carter of Florida complains to Butler that he has been to the ticket room "about thirty-nine times" and found no one who knew about tickets, and that Reinsch, in his presence, pretended to telephone Butler. Butler: no tickets go to a member individually while his fellow Committee member is present; Carter is to go with Mrs. Ehrmann and get his badges.'
+      c: 'Los Angeles. Jerry W. Carter of Florida complains to Butler that he has been to the ticket room "about thirty-nine times" and found no one who knew about tickets, and that Reinsch, in his presence, pretended to telephone Butler. Butler does not believe Reinsch would do that. He had said that no tickets go to a member individually while his fellow Committee member is present; Carter is to go with Mrs. Ehrmann and get his badges.'
       n: '[[w.committee-official-report-of-the]], 774–75. The time is the session''s span: 11 a.m. to 12:45 p.m. ([[w.committee-official-report-of-the]], 758, 778). The order: after [[cal.1960-07-09.democratic-party-16]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 774–75). See [[cal.1960-07-09.democratic-party]].'
       tags:
       - city:los-angeles
@@ -130,13 +112,14 @@ ops:
     remove:
     - cal.1960-07-09.democratic-party-12
     why: Butler on the Coliseum tickets and the members' questions (773–75) come between Ziffren (773) and Mrs. Fischer (776)
-- edit:
+- add-words:
     id: cal.1960-07-09.democratic-party-12
-    base: adaa56c5
-    kind: correct
-    set:
-      c: 'Los Angeles. Ziffren, asked by Davidson of Oregon whether the Dinner Committee has an office in the hotel: the arrangements could not be completed. Dinner tickets not picked up at the Beverly Hilton may be had at the door, in the International Room or the Grand Ballroom, before the dinner.'
-      n: '[[w.committee-official-report-of-the]], 773–74. The time is the session''s span: 11 a.m. to 12:45 p.m. ([[w.committee-official-report-of-the]], 758, 778). The order: after [[cal.1960-07-09.democratic-party-11]], the Proceedings'' order of business. The Proceedings give the statement on the Coliseum tickets to Butler, who speaks after Ziffren ("Paul, I would like to make one statement": [[w.committee-official-report-of-the]], 773–74); see [[cal.1960-07-09.democratic-party-15]]. See [[cal.1960-07-09.democratic-party]].'
+    after: end
+    words: Davidson of Oregon had asked whether the Dinner Committee has an office in the hotel; Ziffren says the arrangements could not be completed, and the door tickets are at the International Room or the Grand Ballroom. The Coliseum figures are given so that no one makes too extravagant promises.
+    item: '[[w.committee-official-report-of-the]], 773–74 (Davidson''s question and Butler''s turning it to Ziffren, 773; the rooms, 773; the promises, 774)'
+- check:
+    id: cal.1960-07-09.democratic-party-12
+    text: 'Check: the speaker of the statement on the Coliseum tickets. The Proceedings print it under Ziffren''s name, after his word on the dinner tickets, with no new heading; it opens "Paul," and Butler and Ziffren are both Paul; the words after it, to Mrs. Luckett, are the chair''s, also with no heading ([[w.committee-official-report-of-the]], 773–74).'
 - add:
     entry:
       id: cal.1960-07-12.elections-1960-los-angeles-45
@@ -146,11 +129,12 @@ ops:
       place: los-angeles
       follows:
       - cal.1960-07-12.elections-1960-los-angeles-16
-      c: Los Angeles, the Sports Arena. Collins announces that the next session will open promptly at 3:05 p.m. Pacific Daylight Saving Time, and asks delegates and alternates to be on time for the delegation buses from the hotel.
-      n: '[[w.committee-official-report-of-the]], 73 (Collins''s announcement, after Bowles moves the report''s adoption). The time is the session''s span: 4 to 10 p.m. ([[w.committee-official-report-of-the]], 39, 100). The order: after [[cal.1960-07-12.elections-1960-los-angeles-16]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 73). See [[cal.1960-07-11.elections-1960]].'
+      c: Los Angeles, the Sports Arena. Collins announces that the next day's session will open promptly at 3:05 p.m. Pacific Daylight Saving Time, and asks delegates and alternates to be on time for the delegation buses from the hotel.
+      n: '[[w.committee-official-report-of-the]], 73 (Collins''s announcement, after Bowles moves the report''s adoption). The time is the session''s span: 4 to 10 p.m. ([[w.committee-official-report-of-the]], 39, 100). The order: after [[cal.1960-07-12.elections-1960-los-angeles-16]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 73). See [[cal.1960-07-11.elections-1960]]. Names: Collins.'
       tags:
       - city:los-angeles
       - state:ca
+      - name:collins-leroy
       time_range:
       - 1960-07-12T23:00Z
       - 1960-07-13T05:00Z
@@ -173,12 +157,13 @@ ops:
       thread: elections-1960-los-angeles
       place: los-angeles
       follows:
-      - cal.1960-07-13.elections-1960-los-angeles-94
-      c: 'Los Angeles, the Sports Arena. At Alabama''s call in the roll for President, Collins stops Chairman Almon: the Clerk has omitted Barnett, nominated that afternoon. Alabama casts its 29 votes: Johnson 20, Kennedy 3½, Symington 3½, Stevenson ½, Smathers ½, Meyner ½, Faubus ½.'
-      n: '[[w.committee-official-report-of-the]], 160. The time is the session''s span: 3 p.m. to midnight ([[w.committee-official-report-of-the]], 101, 171). The order: after [[cal.1960-07-13.elections-1960-los-angeles-94]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 159–60). See [[cal.1960-07-13.elections-1960]].'
+      - cal.1960-07-13.elections-1960
+      c: 'Los Angeles, the Sports Arena. At Alabama''s call in the roll for President, Collins stops T. C. Almon, the delegation''s chairman: he thinks the Clerk, naming the nominees, omitted Barnett. Alabama casts its 29 votes: Johnson 20, Kennedy 3½, Symington 3½, Stevenson ½, Smathers ½, Meyner ½, Faubus ½. The Clerk records the half vote as Barnett''s; Collins corrects it to Faubus.'
+      n: '[[w.committee-official-report-of-the]], 160. The time is the session''s span: 3 p.m. to midnight ([[w.committee-official-report-of-the]], 101, 171). The order: after [[cal.1960-07-13.elections-1960]], the roll call its line names. See [[cal.1960-07-13.elections-1960]]. Names: Collins, Barnett, Johnson, Kennedy, Symington, Stevenson, Smathers, Faubus.'
       tags:
       - city:los-angeles
       - state:ca
+      - name:collins-leroy
       - name:johnson-lyndon-b
       - name:kennedy-john-f
       - name:symington-william-s
@@ -199,11 +184,12 @@ ops:
       place: los-angeles
       follows:
       - cal.1960-07-13.elections-1960-los-angeles-64
-      c: Los Angeles, the Sports Arena. Alaska's chairman, Governor Egan, in casting nine votes for Kennedy, praises him at some length. Collins tells the delegates it is out of order and irregular for a State to do anything in response to the roll but announce its votes.
-      n: '[[w.committee-official-report-of-the]], 160. The time is the session''s span: 3 p.m. to midnight ([[w.committee-official-report-of-the]], 101, 171). The order: after [[cal.1960-07-13.elections-1960-los-angeles-64]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 160). See [[cal.1960-07-13.elections-1960]].'
+      c: Los Angeles, the Sports Arena. Alaska's chairman, Governor Egan, casts its nine votes for Kennedy under the unit rule, with a tribute to him. Collins tells the delegates it is out of order and irregular for a State to do anything in response to the roll but announce its votes.
+      n: '[[w.committee-official-report-of-the]], 160. The time is the session''s span: 3 p.m. to midnight ([[w.committee-official-report-of-the]], 101, 171). The order: after [[cal.1960-07-13.elections-1960-los-angeles-64]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 160). See [[cal.1960-07-13.elections-1960]]. Names: Egan, Kennedy, Collins.'
       tags:
       - city:los-angeles
       - state:ca
+      - name:egan-william-a
       - name:kennedy-john-f
       - name:collins-leroy
       time_range:
@@ -220,7 +206,7 @@ ops:
       follows:
       - cal.1960-07-13.elections-1960-los-angeles-95
       c: 'Los Angeles, the Sports Arena. Richard Howe, chairman of Utah''s delegation, corrects its vote: Kennedy 8, not 7½, the half vote taken from Stevenson. The tally clerks then find a half vote unrecorded; Howe says he failed to cast it for Humphrey.'
-      n: '[[w.committee-official-report-of-the]], 166. The time is the session''s span: 3 p.m. to midnight ([[w.committee-official-report-of-the]], 101, 171). The order: after [[cal.1960-07-13.elections-1960-los-angeles-95]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 160–66). See [[cal.1960-07-13.elections-1960]].'
+      n: '[[w.committee-official-report-of-the]], 166. The time is the session''s span: 3 p.m. to midnight ([[w.committee-official-report-of-the]], 101, 171). The order: after [[cal.1960-07-13.elections-1960-los-angeles-95]], the Proceedings'' order of business ([[w.committee-official-report-of-the]], 160–66). See [[cal.1960-07-13.elections-1960]]. Names: Kennedy, Stevenson, Humphrey.'
       tags:
       - city:los-angeles
       - state:ca
@@ -233,7 +219,7 @@ ops:
       time_zone: America/Los_Angeles
 - check:
     id: cal.1960-07-13.elections-1960
-    text: 'Check: the first ballot''s roll has Florida''s chairman, Sikes, cast the State''s 29 for Smathers and Mississippi''s vice chairman, Colmer, its 23 for Barnett, each as announced to the clerk ([[w.committee-official-report-of-the]], 161, 163); the Proceedings mark no switch of either vote, and Caro''s account (108) is not borne out or contradicted by them.'
+    text: 'Check: in the first ballot''s roll Florida''s chairman, Sikes, casts the State''s 29 for Smathers and Mississippi''s vice chairman, Colmer, its 23 for Barnett under the unit rule, and the clerk records each so ([[w.committee-official-report-of-the]], 161, 163); the tabulation marks no change in either vote (167–68). The Proceedings neither bear out nor contradict Caro''s last-minute switch (108).'
 - add-words:
     id: cal.1960-07-13.elections-1960-los-angeles-16
     after: end
@@ -242,15 +228,17 @@ ops:
 - names:
     id: cal.1960-07-13.elections-1960-los-angeles-16
     add:
+    - Kefauver
     - Johnson
     - Symington
     tags:
+    - name:kefauver-estes
     - name:johnson-lyndon-b
     - name:symington-william-s
 - add-words:
     id: cal.1960-07-11.elections-1960-los-angeles-5
     after: end
-    words: 'He says the issue is "our country''s course," not Eisenhower or Nixon: the gross national product grew 2.3 percent a year under Eisenhower, 4.7 under Truman; Republican vetoes took four river and harbor bills, two depressed-areas bills and five farm bills. Khrushchev, he says, told the Senate Foreign Relations Committee that Americans'' grandchildren will be communists.'
+    words: 'He says the issue is "our country''s course," not Eisenhower or Nixon: the gross national product grew 2.3 percent a year under Eisenhower, 4.7 under Truman; Republican vetoes took four river and harbor bills, two depressed-areas bills and five farm bills. He says he heard Khrushchev, behind the closed doors of the Senate Foreign Relations Committee, predict that communism would win, and that Khrushchev "has boasted" that Americans'' grandchildren will be communists.'
     item: '[[w.committee-official-report-of-the]], 22–29 (the keynote; the course, 25; the growth rates, 25; the vetoes, 26; Khrushchev, 27)'
 - names:
     id: cal.1960-07-11.elections-1960-los-angeles-5
@@ -267,29 +255,35 @@ ops:
 - add-words:
     id: cal.1960-07-12.elections-1960-los-angeles-14
     after: end
-    words: He lists the turning points from Jefferson to Truman and says the American people "have not lost their way"; their leaders have failed to point it. He asks for a foreign policy "based on faith in our own future," not fear. Mrs. Roosevelt's arrival interrupts him.
+    words: He lists the turning points from Jefferson to Truman and says the American people "have not lost their way"; their leaders have failed to point it. He asks for a foreign policy "based on faith in our own future," not fear. He breaks off to announce Mrs. Roosevelt's arrival; a standing ovation.
     item: '[[w.committee-official-report-of-the]], 52–58 (the turning points, 52; the people and their leaders, 53; foreign policy, 55; Mrs. Roosevelt, 56)'
 - names:
     id: cal.1960-07-12.elections-1960-los-angeles-14
     add:
+    - Truman
     - Eleanor Roosevelt
     tags:
+    - name:truman-harry-s
     - name:roosevelt-eleanor
 - add-words:
     id: cal.1960-07-12.elections-1960-los-angeles-16
     after: end
-    words: 'Bowles reads the platform in three parts, each after a film he narrated: foreign affairs, the economy and civil rights. It pledges a national peace agency for disarmament planning, growth of 5 percent a year, a minimum wage of $1.25, medical care for the aged under social security, and plans for school desegregation by 1963; it opposes the admission of Communist China to the United Nations.'
+    words: 'Bowles reads the platform in three parts, each after a film he narrated: foreign affairs, the economy and civil rights. It pledges a national peace agency for disarmament planning, growth of 5 percent a year, a minimum wage of $1.25, medical care for the aged under social security, and a plan from every affected school district for at least first-step compliance with the school desegregation decision by 1963; it reaffirms opposition to the present admission of Communist China to the United Nations.'
     item: '[[w.committee-official-report-of-the]], 62–73 (the three films, 63; the peace agency, 64; the United Nations, 66; growth, 67; the minimum wage, 68; the aged, 69; the school plans, 72)'
 - add-words:
     id: cal.1960-07-14.elections-1960-los-angeles-41
     after: end
-    words: He quotes Eisenhower on Sputnik, "It doesn't matter one iota," says the U-2 affair "played into the hands of Khrushchev in Paris," and that "a balanced budget does not frighten our enemies or inspire our friends."
+    words: He quotes Eisenhower on Sputnik, "It doesn't matter one iota," says "this handling of the U-2 incident played into the hands of Khrushchev in Paris and in the street mobs in Tokyo," and that "a balanced budget does not frighten our enemies or inspire our friends."
     item: '[[w.committee-official-report-of-the]], 176 (the quoted words)'
 - names:
     id: cal.1960-07-14.elections-1960-los-angeles-41
     add:
+    - Eisenhower
+    - Nixon
     - Khrushchev
     tags:
+    - name:eisenhower-dwight-d
+    - name:nixon-richard-m
     - name:khrushchev-nikita-s
 - add-words:
     id: cal.1960-07-14.elections-1960-los-angeles-54
@@ -305,7 +299,7 @@ ops:
     id: cal.1960-07-14.elections-1960-los-angeles-81
     after: end
     words: He thanks the delegates for their action that night, says he will leave to others "what will be the title on my door," and that "there is only one place for America, and that is first place."
-    item: '[[w.committee-official-report-of-the]], 219–20 (the quoted words)'
+    item: '[[w.committee-official-report-of-the]], 219 (the quoted words)'
 - add-words:
     id: cal.1960-07-15.elections-1960-los-angeles-6
     after: end
@@ -327,7 +321,7 @@ ops:
 - add-words:
     id: cal.1960-07-15.elections-1960-los-angeles-9
     after: end
-    words: He says the platform's words "constitute action on the grandest scale," and that Kennedy and Johnson will "serve the Nation for the coming decade."
+    words: He says the platform's words "constitute action on the grandest scale," and that Kennedy and Johnson are "the men to serve the United States and the world."
     item: '[[w.committee-official-report-of-the]], 230 (the quoted words)'
 - names:
     id: cal.1960-07-15.elections-1960-los-angeles-9
@@ -353,7 +347,7 @@ ops:
 - add-words:
     id: cal.1960-07-15.elections-1960-los-angeles-11
     after: end
-    words: He says Kennedy is the leader the people "took to their minds and hearts," and introduces Johnson as an educator, statesman, war veteran and parliamentarian.
+    words: He says he has watched the people "take to their minds and hearts" Kennedy, and introduces Johnson as educator, statesman, war veteran and hero, and parliamentarian.
     item: '[[w.committee-official-report-of-the]], 232–33 (the introduction, 233)'
 - add-words:
     id: cal.1960-07-15.elections-1960-los-angeles-12

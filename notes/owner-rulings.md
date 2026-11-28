@@ -842,3 +842,24 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Default taken: yes. A provincial committee's notice issued as a Party document is "Printed for internal circulation" in its year, like the Center's (ruling 80). The three entries batch n named take the sentence in a later pass (`notes/r27/waiting.md`).
 - Where it applies: every R27 batch.
 - To overrule: only the Center's documents so counted.
+
+## 86. R27: Center notices and Military Commission circulations; a pedlar's trade; several acts in one entry (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch p, `notes/r27/rest-p-audit.md`).
+- Defaults taken: (1) ruling 80 reaches the Center's notices and forwardings and the Military Commission's circulations; (2) a pedlar's trade in a city's public places is an open act; (3) where one entry holds several acts first printed in different years, each takes its own "Made public:"; within one act, one year serves.
+- Where it applies: every R27 batch.
+- To overrule: name the kind to move.
+
+## 87. R27: a rail stoppage, a founding rally, a school Red Guard paper, a directive taken to rallies (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch q, `notes/r27/rest-q-audit.md`).
+- Defaults taken: (1) the Anting rail stoppage was done before the public at large and is open; (2) a founding rally is open, but a Party committee's decision on it is not; (3) a school Red Guard paper is done before a work unit and keeps "Made public:", while the Peking University open-letter poster stays open; (4) taking the Oct. 5, 1966 directive to mass rallies is not its printing.
+- Where it applies: every R27 batch.
+- To overrule: name the kind to move.
+
+## 88. Places an entry names count as places it is about, worked out by the build (Nov. 28, 2026)
+
+- The question (the owner, Nov. 28, 2026, about 3:15 p.m., of `cal.1960-02-06.china-leadership`: "I'm not so sure that (a) dropping \"about\" location tags is strongly preferable to the alternative, or (b) that realizing that end has or can be done at reasonable cost ... What can we do about it? Can we change it?"). The proposal: `notes/proposals/places-named-2026-11-28.md`.
+- Default taken: (1) every gazetteer place an entry's line names counts as a place the entry is about, worked out at build, as the Chinese provinces have been since Nov. 27, except names that are also people's names (a short list in the code), which need a stored tag; (2) a named place with no page shows in the "Places:" sentence as plain text; (3) the 201 entries whose line opens with their place, this one among them, go to a Sonnet reader for the place field, then an audit; (4) `./bib patch-check` warns on an added entry whose line names a gazetteer place and that sets no place field; (5) the rest of the place-field gap (about 9,000 entries) waits behind the R27 batches.
+- Where it applies: `tools/bib/placepages.py` (`where`, `line`), `tools/bib/patchcheck.py`.
+- To overrule: stored tags instead of the build's; places with no page left out of the sentence; the 9,000-entry reading moved up.
