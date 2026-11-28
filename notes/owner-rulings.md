@@ -807,3 +807,10 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Defaults taken: a shooting of demonstrators in a city's streets is an act done in the open and takes no "Made public:" (rulings 76(3), 78); a wall poster inside a central organ's offices is done before a work unit and keeps "Made public:" (ruling 78); a Central Committee directive (Zhongfa) is "Printed for internal circulation" in its year of issue.
 - Where it applies: every R27 batch.
 - To overrule: the shooting kept as hidden until printed; the poster treated as open; the directive dated by its first printed collection.
+
+## 81. R27: an act done within the army keeps "Made public" (Nov. 28, 2026)
+
+- The question (the audit of R27 batch i, `notes/r27/rest-i-audit.md`): the disarming of the Wuhan Independent Division (`cal.1967-07.china-leadership-14`), which the reader took for an open act.
+- Default taken: an act done within the army, before its own units and not before the public or the press, is like one done before a work unit (ruling 78) and keeps "Made public:".
+- Where it applies: every R27 batch.
+- To overrule: the act ruled open, "Made public:" struck.
