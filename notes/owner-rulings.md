@@ -792,3 +792,18 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Also (batch c, Nov. 28): a Hong Kong printing after 1997 that came before any mainland printing is named on its own, "in Hong Kong", beside the mainland's ("Made public: in Hong Kong, Bu Weihua (2008); on the mainland, [[w.x]] (2012)."): a mainland reader could not freely get a Hong Kong book, so it is not the mainland's publication, nor is it "abroad". A Hong Kong printing with no mainland printing cited is named alone.
 - To overrule: the village acts open, "Made public:" struck from them.
 
+
+## 79. R27: a web article as an open printing; a private word at a public occasion (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch f, `notes/r27/rest-f-audit.md`): (1) does a web article count as an open printing under R27? (2) `cal.1966-09-15.china-leadership` holds Mao's private word to Chen Yun inside a public reception, and R27 has no form for a part of an entry done in private.
+- Default taken (1): the tree's practice stands. A web article open to any reader is a printing for R27; "Made public:" names it with its year, and a Check asks for a printed copy where a later book gives one.
+- Default taken (2): the entry's public acts take no "Made public:" (ruling 76(3)); the private word is the part that does, named by its cut as the claim maps name a part ("Made public (the word to Chen Yun): [[w.x]] (year)"). Until that is done the entry stands as the reader left it.
+- Where it applies: every R27 batch.
+- To overrule: a web article not a printing (only paper counts), or the private word split into its own entry.
+
+## 80. R27: shootings in the street, posters inside an office, Party directives (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch g, `notes/r27/rest-g-audit.md`).
+- Defaults taken: a shooting of demonstrators in a city's streets is an act done in the open and takes no "Made public:" (rulings 76(3), 78); a wall poster inside a central organ's offices is done before a work unit and keeps "Made public:" (ruling 78); a Central Committee directive (Zhongfa) is "Printed for internal circulation" in its year of issue.
+- Where it applies: every R27 batch.
+- To overrule: the shooting kept as hidden until printed; the poster treated as open; the directive dated by its first printed collection.
