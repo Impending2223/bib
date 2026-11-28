@@ -821,3 +821,10 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Defaults taken: (1) a robbery of a city shop known only from an archive file keeps "Made public:", as an act no public record told at the time; (2) ruling 80 (a Central Committee directive is "Printed for internal circulation" in its year of issue) applies where the entry's chief act is Mao's note on the directive; (3) a cite added to an event's first entry may move its "Made public:" to an earlier printing it shows.
 - Where it applies: every R27 batch.
 - To overrule: the robbery treated as open; the note dated by its own first printing; "Made public:" moved only by a cite already in the note.
+
+## 83. R27: killings shown in public in a rural county; a joint telegram of the Center; a note's works for a passage (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch k, `notes/r27/rest-k-audit.md`): (1) `cal.1968.china-7` has victims beheaded in public in Liujiang county, Guangxi, and their heads shown; the reader took it for an open act. (2) `cal.1968-06-13.china-leadership-3` is an urgent telegram of the Center, the State Council, the Military Commission and the Cultural Revolution Group; ruling 80 names a Zhongfa directive only. (3) Where a scholar's note names several works for a passage and does not say which gives the act, which year is "Made public"?
+- Defaults taken: (1) a killing shown in public in a rural county, before its own people and not before the public at large or the press, keeps "Made public:", as an act before villagers does (ruling 78); a shooting in a city's streets stays open (ruling 80). (2) A directive sent down as a telegram by the Center with the other central bodies is "Printed for internal circulation" in its year, as a Zhongfa is (ruling 80). (3) Each work the note names stands for the whole passage (R32), so "Made public:" names the earliest of them, with a Check that names the next in line should its page not print the act.
+- Where it applies: every R27 batch.
+- To overrule: the county killings ruled open; the telegram left as a record only; "Made public:" named only from a work whose page is known to print the act.
