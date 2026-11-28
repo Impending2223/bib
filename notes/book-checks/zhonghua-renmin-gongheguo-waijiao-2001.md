@@ -1,0 +1,8 @@
+# Book-check: *Zhonghua renmin gongheguo waijiao dashiji* 中华人民共和国外交大事记, vol. II (2001) (card w.zhonghua-renmin-gongheguo-waijiao-2001)
+
+## Copyright page (R27)
+
+Read Nov. 28, 2026, on the page images (reader of `notes/briefs/r27-copyright-pages.md`).
+
+- Vol. 2, Drive `1tTkPLk14P_Fk4-7Ppn7URDPyzKhLhhFh` (465 PDF pages), copyright page PDF p. 4: 世界知识出版社出版发行 (北京东城区干面胡同51号, 100010), 世界知识出版社电脑科排版, 世界知识印刷厂印刷, 新华书店, 850×1168mm 32开本, 14.5印张, 290000字, 2001年8月第1版, 2001年8月第1次印刷, 印数 1—1500, 定价49.00元; CIP date 2001.10; ISBN 7-5012-1493-X (back cover: 7-5012-1493-X/D·297). Marking of circulation: none. 版权所有 翻印必究 only. The run is 1500 copies.
+- The second file the card's search finds, Drive `1YcaGDNJiNxEGhyT4GgcLPLDH1zDG2NPj` (474 PDF pages), is not this work: it is 中华人民共和国军事院校教育发展史, 陆军卷 (军事科学出版社, 2001年9月第1版, 2002年3月第1次印刷, 印数 1—1000册). Its file name misleads.

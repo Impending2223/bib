@@ -192,3 +192,10 @@ Every add was compared with the entries of its day sharing a person (the dupswee
 **After the audit.** 52 new entries (55, less 3 duplicates); 316 cites (312, plus 4), 190 with units; 11 variants; 65 checks (2, plus 1 from a variant, 2 the book's contradictions, 1 on the Apr. 1969 entry, 59 on "Made public"); 215 to-check lines; 127 `src` ops; 89 `edit` ops (79 "Made public", 17 time, 7 both); 19 `place` ops; 188 witness rows; 257 edges in run 3. Ledger: 3 claims released. `./bib patch-check`: 0 errors (warnings: same-day, possible duplicate, the edits' "sets only n"). Fit to merge.
 
 **Leads from the audit.** (1) Xu Xiangqian's letter to Lin Biao of Jan. 25, 1967 (ch. 76 n.22) and Mao's sentence added to the Ninth Congress report on Mar. 31, 1969 (ch. 77 n.62): dated acts with no entry. (2) `cal.1967-02-19.china-leadership` holds the life meetings of Feb. 25–Mar. 18 (its units E–H), now also the add `cal.1967-02-25.china-leadership-5`: a split for a later pass. (3) The first edition (2003), for every "Made public" now resting on it.
+
+## Copyright page (R27)
+
+Read Nov. 28, 2026, on the page images (reader of `notes/briefs/r27-copyright-pages.md`).
+
+- One EPUB of six volumes, Drive `1pHwAzyo4Qq4w1iPDRKQvWtvZRr6D37N1` (metadata date Nov. 30, 2013; publisher 中央文献出版社). It holds two copyright pages as text (parts 0001 and 0002): (a) 中央文献出版社 (北京西四北大街前毛家湾1号), CIP date 2010.12, ISBN 978-7-5073-3165-3, 680×960mm 16开, 175印张, 2050千字, 2011年1月第2版, 2012年4月第5次印刷, 印数 31001—41000套, 定价170.00元 (全6卷); (b) the same house, CIP date 2013.11, ISBN 978-7-5073-3947-5, 2013年12月第3版, 2013年12月第1次印刷, 定价198.00元 (全6卷). Marking of circulation on either: none.
+- The copy is a later printing (the 5th, April 2012) of the 2d edition, with the 3d edition's page bound in. The first printing of the 2d edition (Jan. 2011) is not seen.
