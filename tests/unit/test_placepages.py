@@ -230,8 +230,9 @@ def test_places_line_new_york_state(series, cal, monkeypatch):
     assert ("city", "nyc") in pp.gather(series)
     ent = next(e for _, e in cal.entries() if "when" in e and e.get("place") in ("nyc", "new-york"))
     got = pp.line(ent, series)
-    assert '<a href="places-nyc.html">New York City</a>, <a href="places-new-york-state.html">New York</a>' in got
-    pp.reset()
+    city, state = '<a href="places-nyc.html">New York City</a>', '<a href="places-new-york-state.html">New York</a>'
+    assert city in got and state in got and got.index(city) < got.index(state)   # the city's tier before the State's
+    pp.reset()                          # (the line may name other places too: ruling 88, the places a line names)
 
 
 def test_places_line_short_names(series, cal, register, monkeypatch):

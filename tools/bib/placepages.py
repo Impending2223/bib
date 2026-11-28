@@ -80,6 +80,13 @@ STYLE
     tag or a row names it (vis.canon; a patch's `polity:cuba` is `polity:cu`), its words still support its tag
     (nation_words), a city that bears it is still the nation's (Singapore: STYLE 1), and its page's old address
     (`places-cuba.html`) is a page that forwards to the new one (`places-cu.html`), the anchor kept (moved).
+11. The places a line names (ruling 88; the owner, Nov. 28, 2026: "can we do this programmatically? ... it certainly
+    shouldn't take 100 million readers given that it's already had 100 million readers"): every gazetteer place an
+    entry's `c` names, as whole words, the longest name first, titles and links not read (named_places), is a place
+    the entry concerns, beside its place field and its tags, with no cap; a name that is also a person's the
+    calendar tags (NAMED_PEOPLE) or shorter than four letters is left to a stored tag. A place with no page of its
+    own (a city of fewer than CITY_MIN entries, a province of Vietnam) is written in the "Places:" sentence as plain
+    text in its tier (STYLE 7; _no_page), whether the line, the place field or a tag gives it.
 """
 import datetime
 import html
