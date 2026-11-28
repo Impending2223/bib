@@ -24,6 +24,11 @@ ops:
       also:
       - elections-1960
       place: chicago
+      time_range:
+      - 1960-07-20T11:00Z
+      - 1960-07-20T17:00Z
+      time_band: morning
+      time_zone: America/Chicago
       c: 'Chicago. The platform committee''s subcommittee on national defense meets one morning and hears four witnesses: two advocates of "Fortress America," a Chamber of Commerce representative and a woman for Shelters Anonymous of California.'
       n: '[[w.white-making-of-the-president]], 194. See [[cal.1960-07-18.republican-party]]. Check: the day; White gives "one morning" after the hearings begin on July 20.'
       tags:
@@ -94,6 +99,7 @@ ops:
       - name:brownell-herbert-jr
       - city:chicago
       - state:il
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-07-22.elections-1960-5
@@ -209,7 +215,7 @@ ops:
       place: chicago
       time: 1960-07-23T15:00Z
       time_zone: America/Chicago
-      c: 'Chicago, 10 a.m. Goldwater, at the press conference called to release his Arizona and South Carolina delegates to Nixon, tears up his statement and speaks from notes: Nixon''s "overtures and concessions to the liberals" are "a sellout on nearly every point"; "I believe this to be immoral politics." If Nixon folds before "a spokesman for the ultra-liberals," he will fight Rockefeller''s platform changes on the floor. The Fourteen Points "will live in history as the Munich of the Republican Party," a surrender that guarantees "Republican defeat in November."'
+      c: 'Chicago, 10 a.m. Goldwater, at the press conference called to release his Arizona and South Carolina delegates to Nixon, tears up his statement and speaks from notes: Nixon''s "overtures and concessions to the liberals" are "a sell-out on nearly every point"; "I believe this to be immoral politics." If Nixon folds before "a spokesman for the ultra-liberals," he will fight Rockefeller''s platform changes on the floor. The Fourteen Points "will live in history as the Munich of the Republican Party," a surrender that guarantees "Republican defeat in November."'
       n: '[[w.perlstein-before-the-storm]], 85 ("scheduled for a 10 a.m. press conference"); [[w.white-making-of-the-president]], 199 (the "surrender," the "Munich of the Republican Party," the guarantee of defeat; Goldwater''s telephone call of the day before). See [[cal.1960-07-22.elections-1960]], which holds the Fifth Avenue statement''s bibliography. Names: Goldwater, Nixon, Rockefeller.'
       tags:
       - name:goldwater-barry-m
@@ -432,7 +438,7 @@ ops:
       - 1960-07-27T05:00Z
       time_band: night
       time_zone: America/Chicago
-      c: 'Chicago, the Blackstone, that night. Goldwater, back from the Amphitheatre and besieged by his would-be drafters, gives them an ultimatum: "Go out and get those delegates you say are willing to vote for me. I''ll sit in this room all night. You bring them in." They are to sign a paper that they will vote for him. He sits up all night, Old Crow on the rocks by one account; not a single delegate comes.'
+      c: 'Chicago, the Blackstone, that night. Goldwater, back from the Amphitheatre and besieged by his would-be drafters, gives them an ultimatum: "You go out and get those delegates you say are willing to vote for me. I''ll sit in this room all night. You bring them in." They are to sign a paper that they will vote for him. He sits up all night, Old Crow on the rocks by one account; not a single delegate comes.'
       n: '[[w.perlstein-before-the-storm]], 92 ("that night"; the whiskey is Perlstein''s conjecture, "perhaps"). Names: Goldwater.'
       tags:
       - name:goldwater-barry-m
@@ -567,6 +573,27 @@ ops:
       - name:nixon-richard-m
       - name:rockefeller-nelson
       - name:kissinger-henry-a
+      src:
+        c: d872180c
+        rows:
+        - 'w.perlstein-before-the-storm 81–84: 1, 2'
+        - 'via w.perlstein-before-the-storm 84 n.1: 2'
+        - 'w.young-two-suns-of-the 27: 1'
+        - 'w.kallina-kennedy-v-nixon 91–92: 1, 2'
+        - 'via w.kallina-kennedy-v-nixon 92 n.27a: 1, 2'
+        - 'via w.kallina-kennedy-v-nixon 92 n.27b: 1, 2'
+        - 'w.gifford-center-cannot-hold 52–53: 1, 2'
+        - 'w.gifford-center-cannot-hold 76: 1'
+        - 'w.gifford-center-cannot-hold 154–55: 2'
+        - 'w.nixon-rn 215: 1, 5, 6'
+        - 'w.kabaservice-rule-and-ruin 28–29: 1, 2, 6'
+        - 'w.nixon-six-crises 314–16: 1, 6'
+        - 'w.white-making-of-the-president 196–99, 388–90: 1, 2, 5, 6'
+        - 'w.goldberg-barry-goldwater 145: 1, 2, 5, 6'
+        - 'w.smith-on-his-own-terms 343–45: 1, 2, 5, 6'
+        - 'w.novak-agony-of-the-g 22–23: 1, 2'
+        - 'w.smith-on-his-own-terms 345: 7'
+        - 'w.smith-on-his-own-terms 344–45: 8'
 - edit:
     id: cal.1960-07-25.elections-1960
     base: e1cdf037
@@ -576,6 +603,9 @@ ops:
       n: CQ Guide 6th (2010) 404–405. See [[cal.1960-03-08.elections-1960]].
       tags:
       - primaries:1960-R
+      src:
+        c: b17da4e5
+        rows: []
 - edit:
     id: cal.1960-07-27.elections-1960-chicago-2
     base: 12ba12aa
@@ -588,6 +618,15 @@ ops:
       - name:fannin-paul-j
       - state:il
       - state:az
+    settles:
+    - 'Check: Goldberg, 145, quotes "Let''s if we want to take this party back—and I think we can some day—let''s get to work."'
+    - 'Check: Young, 27, quotes "Let''s get to work if we want to take this party back—and I think we can."'
+- edit:
+    id: cal.1960-07-26.elections-1960
+    base: 36573a94
+    kind: reword
+    set:
+      c: Eisenhower addresses the convention, July 26.{1} The gross national product has risen $100 billion, 25 percent, in seven and a half years; defense spending is over $41 billion a year, three times the level before the Korean War. A "cult of professional pessimists" mouths "the allegation that America has become a second rate military power."{2}
 - edit:
     id: cal.1960-07-28.elections-1960
     base: e1324000
@@ -602,6 +641,17 @@ ops:
       - 1960-07-29T03:00Z
       time_band: evening
       time_zone: America/Chicago
+      src:
+        c: a14191c3
+        rows:
+        - 'https://www.presidency.ucsb.edu/documents/address-accepting-the-presidential-nomination-the-republican-national-convention-chicago: 2'
+        - 'w.kallina-kennedy-v-nixon 95: 2'
+        - 'via w.kallina-kennedy-v-nixon 95 n.38: 2'
+        - 'w.gifford-center-cannot-hold 160: 2'
+        - 'via w.gifford-center-cannot-hold 160 n.62: 2'
+        - 'w.nixon-rn 216: 2'
+        - 'w.nixon-six-crises 318–20: 2'
+        - 'w.white-making-of-the-president 207–08, 263: 2'
 - edit:
     id: cal.1960-07-26.republican-party
     base: '63787125'
@@ -609,6 +659,14 @@ ops:
     set:
       c: The platform committee's last session, Laird in the chair.{1} The Nixon–Rockefeller civil rights plank over Tower's, 56–28.{2}
       n: '[[w.perlstein-before-the-storm]], 91; [[w.white-making-of-the-president]], 204–5 (the session, Laird in the chair); [[w.smith-on-his-own-terms]], 348 (the plank Nixon wanted, the strongest on civil rights a Republican convention had adopted). [[w.gifford-center-cannot-hold]], 155 (the plank, the Nixon–Rockefeller statement slightly modified). [[w.kabaservice-rule-and-ruin]], 29 (Nixon makes the platform committee take up the civil rights plank again; Tower at the head of the Southerners on its subcommittee). See [[cal.1960-07-22.elections-1960]]. Names: Laird, Nixon, Rockefeller, Tower. Check: the vote; White gives 50 to 35, abstentions aside, to hear Nixon''s plank, which was then adopted.'
+      src:
+        c: 100996f1
+        rows:
+        - 'w.perlstein-before-the-storm 91: 1, 2'
+        - 'via w.perlstein-before-the-storm 91 n.4: 1, 2'
+        - 'w.gifford-center-cannot-hold 155: 2'
+        - 'w.kabaservice-rule-and-ruin 29: 1, 2'
+        - 'w.white-making-of-the-president 204–5: 1'
 - add-words:
     id: cal.1960-07-24.elections-1960
     after: end
@@ -629,11 +687,6 @@ ops:
     after: end
     words: By Perlstein's account the changes include the word "intensified," a mention of Polaris missiles and Rockefeller's phrase from the Compact, "There is no price ceiling on American security," worked out by telephone with Newport during the opening session.
     item: '[[w.perlstein-before-the-storm]], 91'
-- add-words:
-    id: cal.1960-07-26.elections-1960
-    after: end
-    words: He says the gross national product has risen $100 billion, 25 percent, in seven and a half years, and that defense spending is over $41 billion a year, three times the level before the Korean War; a "cult of professional pessimists" mouths "the allegation that America has become a second rate military power."
-    item: Address at the Republican National Convention in Chicago, [1960–61 Pub. Papers 589](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=641) (July 26), at 591, 594
 - add-words:
     id: cal.1960-07-27.elections-1960
     after: end
@@ -671,6 +724,10 @@ ops:
 - check:
     id: cal.1960-07-27.elections-1960
     text: 'Check: Six Crises, 318, has Nixon announce his decision at the end of a long session in which each of 32 leaders spoke; White, 206, has thirty-six summoned "in the small hours of Thursday morning."'
+- primary:
+    id: cal.1960-07-26.elections-1960
+    text: Address at the Republican National Convention in Chicago, [1960–61 Pub. Papers 589](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=641) (July 26)
+    'on': The gross national product has risen $100 billion, 25 percent, in seven and a half years; defense spending is over $41 billion a year, three times the level before the Korean War. A "cult of professional pessimists" mouths "the allegation that America has become a second rate military power."
 - follows:
     id: cal.1960-07-22.elections-1960-3
     add:
@@ -687,10 +744,6 @@ ops:
     id: cal.1960-07-22.elections-1960
     add:
     - cal.1960-07-22.elections-1960-5
-- follows:
-    id: cal.1960-07-23.elections-1960-5
-    add:
-    - cal.1960-07-22.elections-1960
 - follows:
     id: cal.1960-07-23.elections-1960-6
     add:
