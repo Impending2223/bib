@@ -215,6 +215,61 @@ def named_provinces(text):
     return {pid for pid, pat in _PATS[1] if pat.search(text)}
 
 
+# The gazetteer's names that are also the names of people the calendar tags (STYLE 11; ruling 88): the `name:` tags'
+# surnames and given names held against the gazetteer's names on Nov. 28, 2026, and read by eye. A line's "Scranton"
+# is the governor, its "Eugene" McCarthy. An entry about one of these places needs a stored `city:` tag.
+NAMED_PEOPLE = {
+    "Washington", "Scranton", "Lincoln", "Cleveland", "Houston", "Montgomery", "Lawrence", "Gary", "Eugene",
+    "Clifton", "Manchester", "Salisbury", "Whiting", "Laurel", "Charlotte", "Sydney", "Richmond", "Quincy",
+}
+NAMED_MIN = 4                           # a shorter name is left out (STYLE 11)
+_NAMED = {}
+
+
+def _named_index():
+    """(pattern, {name: gazetteer key}): every gazetteer name (a row's `name`, its dated `names`, its aliases of more
+    than three letters as words) of four letters or more, no State's (a row `kind: state`), no name in NAMED_PEOPLE,
+    the longest first; built once, and again when the gazetteer changes (places.GEN,
+    a patch's own rows: fields._place_index)."""
+    from . import fields, places
+    gen = (places.GEN, tuple(sorted(places.PENDING)), id(places._load()[0]))
+    if _NAMED.get("gen") != gen:
+        rows, idx = places._load()
+        names = {}
+        for r in list(rows) + [r for k, r in places.PENDING.items() if k not in idx and r.get("key")]:
+            if r.get("kind") == "state":
+                continue
+            forms = [r.get("name")] + [n.get("name") for n in store.as_list(r.get("names")) if isinstance(n, dict)]
+            forms += [fields._alias_words(a) for a in store.as_list(r.get("aliases")) if len(str(a)) > 3]
+            for f in forms:
+                f = re.sub(r"^the ", "", str(f or "")).strip()
+                if len(f) < NAMED_MIN or f in NAMED_PEOPLE:
+                    continue
+                names.setdefault(f, r["key"])
+        alts = "|".join(re.escape(a) for a in sorted(names, key=len, reverse=True))
+        rx = re.compile(rf"(?<![\w-])(?:{alts})(?![\w-])") if names else None
+        _NAMED.update(gen=gen, rx=rx, of=names)
+    return _NAMED["rx"], _NAMED["of"]
+
+
+def named_places(text):
+    """[(name, gazetteer key)]: the gazetteer places a line names (STYLE 11), each once, in the order met: whole
+    words, case kept, a hyphenated word whole ("Winston-Salem" is not Salem), the longest name first ("West Berlin"
+    is not also Berlin); a title's words (italics) and links' addresses are not read."""
+    from . import fields
+    rx, of = _named_index()
+    if rx is None or not text:
+        return []
+    s = re.sub(r"\*[^*\n]+\*", " ", fields._strip_markup(str(text)))
+    out, seen = [], set()
+    for m in rx.finditer(s):
+        k = of[m.group(0)]
+        if k not in seen:
+            seen.add(k)
+            out.append((m.group(0), k))
+    return out
+
+
 def where(series, lst, e):
     """What an entry is in (STYLE 2): {"there": {kind: set of slugs}, "tagged": {kind: set of slugs}}, kind one of
     nation, state, province, city; a nation's "tagged" its concern by the register."""
@@ -251,13 +306,35 @@ def where(series, lst, e):
                 tagged["city"].add(r["key"])
                 if str(r.get("st") or "").upper() in codes:
                     tagged["state"].add(str(r["st"]).upper())
-        elif ns == "province" and k in prov:
+        elif ns == "province" and (k in prov or k in _vn_units()):   # a province of Vietnam has no page (STYLE 7)
             tagged["province"].add(k)
     tagged["province"] |= named_provinces(e.get("c") or "")      # the line names it (the owner, Nov. 27, 2026)
+    named = set()
+    for _, k in named_places(e.get("c") or ""):                  # the places the line names (STYLE 11; ruling 88)
+        r = places.get(k)
+        if r is None:
+            continue
+        p = G.get(r["key"])
+        if p and p.get("unit") in prov:
+            tagged["province"].add(p["unit"])
+            if p.get("area"):                                    # a province named as a place: the province
+                continue
+        named.add(r["key"])
+        if str(r.get("st") or "").upper() in codes:
+            tagged["state"].add(str(r["st"]).upper())
+    tagged["city"] |= named
     date = vis.iso(e.get("date")) or "1960-01-01"
     addr = vis.address(lst, e, None, date)[0]
     tagged["nation"] = {q for p in addr if not vis.is_org(p) for q in _fold(p)}
-    return {"there": there, "tagged": tagged}
+    return {"there": there, "tagged": tagged, "named": named}
+
+
+def _vn_units():
+    """{unit id: name}: the provinces of Vietnam of 1966 on the map of Indochina (vnmap.units), which have no page."""
+    if "vn-units" not in _C:
+        from . import vnmap
+        _C["vn-units"] = {k: str(u.get("name") or k) for k, u in vnmap.units().items()}
+    return _C["vn-units"]
 
 
 def gather(series):
@@ -638,9 +715,11 @@ def line(e, series=None):
     if _C.get("pos_of") is not got:
         _C.update(pos_of=got, pos={k: i for i, k in enumerate(got)})
     pos = _C["pos"]                     # the index's order: the nations as the register lists them, the rest by name
-    keys = [(kind, slug) for kind, _ in KINDS for slug in w["there"][kind] | w["tagged"][kind] if (kind, slug) in pos]
+    keys = {(kind, slug) for kind, _ in KINDS for slug in w["there"][kind] | w["tagged"][kind] if (kind, slug) in pos}
+    plain = _no_page(w, got, keys)                                    # a place with no page: its name, not linked
     here = {("nation", s) for s in w["there"]["nation"]}              # the nations it took place in, before the others
-    out = [got[k] for k in sorted(keys, key=lambda k: _line_order(k, got[k], pos, k in here))]
+    allp = {**plain, **{k: got[k] for k in keys}}
+    out = [allp[k] for k in sorted(allp, key=lambda k: _line_order(k, allp[k], pos, k in here))]
     if not out:
         return ""
     shown = [(pl, LINE_NAME.get((pl["kind"], pl["slug"]), pl["name"])) for pl in out]
@@ -651,8 +730,39 @@ def line(e, series=None):
         shown = [x for pl, n in shown for x in ([(pl, p) for p in uk if p not in listed]
                                                 if (pl["kind"], pl["slug"]) == ("nation", "uk") else [(pl, n)])]
     names = [(pl, f"{n} City" if pl["kind"] == "city" and n in states else n) for pl, n in shown]
-    return "Places: " + ", ".join(f'<a href="{pl["page"]}.html">{esc(n)}</a>' for pl, n in names) + (
-        "" if names[-1][1].endswith(".") else ".")
+    return "Places: " + ", ".join(f'<a href="{pl["page"]}.html">{esc(n)}</a>' if pl["page"] else esc(n)
+                                  for pl, n in names) + ("" if names[-1][1].endswith(".") else ".")
+
+
+def _no_page(w, got, keys):
+    """{(kind, slug): place} for the places an entry took place in, is tagged for or names that have no page of their
+    own (STYLE 7, 11; ruling 88): a city of the gazetteer (by its name there), a province of Vietnam (by the map's);
+    each "page" None. A place shown already under another tier (a city whose key is a nation's or a province's page,
+    Singapore, Peking; a province named as a place) is not written again; keys gains the page it is shown by."""
+    from . import places
+    out = {}
+    for slug in sorted(w["there"]["city"] | w["tagged"]["city"]):
+        if ("city", slug) in got:
+            continue
+        other = next((k for k in (("nation", slug), ("province", slug)) if k in got), None)
+        if other:
+            keys.add(other)
+            continue
+        r = places.get(slug)
+        if r is None or r.get("kind") == "state" or cnmap_area(slug):
+            continue
+        out[("city", slug)] = {"kind": "city", "slug": slug, "name": places.name_on(r, None), "page": None}
+    vn = _vn_units()
+    for slug in sorted(w["there"]["province"] | w["tagged"]["province"]):
+        if ("province", slug) not in got and slug in vn:
+            out[("province", slug)] = {"kind": "province", "slug": slug, "name": vn[slug], "page": None}
+    seen = {LINE_NAME.get(k, got[k]["name"]) for k in keys}
+    for k in list(out):
+        if out[k]["name"] in seen:
+            del out[k]                                                # a name shown already: once
+        else:
+            seen.add(out[k]["name"])
+    return out
 
 
 LINE_AS = {("city", "washington"): "state"}   # the federal district goes with the States (the owner, Nov. 27, 2026)

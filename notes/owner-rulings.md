@@ -863,3 +863,10 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Default taken: (1) every gazetteer place an entry's line names counts as a place the entry is about, worked out at build, as the Chinese provinces have been since Nov. 27, except names that are also people's names (a short list in the code), which need a stored tag; (2) a place with no page shows in the "Places:" sentence as plain text, whether it comes from the line, the place field or a tag (widened Nov. 28, about 3:50 p.m., on the owner's examples Tongwei, Las Vegas and Nanchong, which have place fields but no page); (3) the 201 entries whose line opens with their place, this one among them, go to a Sonnet reader for the place field, then an audit; (4) `./bib patch-check` warns on an added entry whose line names a gazetteer place and that sets no place field; (5) the rest of the place-field gap (about 9,000 entries) waits behind the R27 batches.
 - Where it applies: `tools/bib/placepages.py` (`where`, `line`), `tools/bib/patchcheck.py`.
 - To overrule: stored tags instead of the build's; places with no page left out of the sentence; the 9,000-entry reading moved up.
+
+## 89. R27: county notices, an army office's printing, earlier editions everywhere (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch s, `notes/r27/rest-s-audit.md`).
+- Defaults taken: (1) a county Party committee's notice sent down counts as "Printed for internal circulation" in its year (ruling 85 extended from provinces); (2) a report printed by an army unit's office counts the same; (3) rulings 14(c) and 19 apply to every entry citing the later Zhu De or Chen Yun nianpu where the first edition would be earlier, not only where "Made public:" rests on it.
+- Where it applies: every R27 batch.
+- To overrule: name the kind to move.
