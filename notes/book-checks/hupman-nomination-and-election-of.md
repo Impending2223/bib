@@ -12,3 +12,17 @@ Not in it, and not found: the convention's roll calls and the Republican convent
 
 - 5–7 | Jan. 1960 | the primaries' calendar (Table B), the filing deadlines and the congressional primaries | already entries of the calendar's primaries threads; the table is not read against them here. Waits: a reader of the primaries.
 - 1–24, 49–273 | Jan. 1960 | the constitutional provisions, State laws on the selection of delegates and electors | not events.
+
+## The Republican pages, read Nov. 28, 2026, with the Republican Proceedings (patch `inbox/2026-11-28-conventions-1960-rep-records.yaml`)
+
+### What was read
+
+The contents and the foreword; "B. The Republican Party" (34–48): the methods of choosing delegates (34), "Facts on the 1960 Republican National Convention" (34–37), the rules of 1956 on the convention's membership and the choice of delegates (37–45), and Table H, the apportionment of Dec. 12, 1959 (46–47); the table of "other important dates" (6–7).
+
+### What it gives that the Proceedings do or do not
+
+- Table H agrees with the Call the Proceedings print (20–29): 1,331 delegates, State by State, Mississippi and South Carolina in the same words as the Call. No variant.
+- The majority, 666 ("a simple majority, or 1 more than half of the 1,331," 36): the figure `needed` in the block of `elections/conventions.yaml`.
+- The national committee's actions it dates are before the calendar's span: the site, the date and the plans, Apr. 11, 1959; the committees named, May 25, 1959; the committees' meetings, Dec. 10–11, 1959; the Call and the apportionment, Dec. 12, 1959 (the last is the Call's own date, 29 of the Proceedings). Not entries (R18, outside the span).
+- The State law of each State on choosing delegates (Part IV) is law as of Jan. 1, 1960, not events of the span; the scheduled dates of primaries and conventions it prints are the calendar's primaries entries' matter.
+- The report holds no roll call, no hours and no event of the convention. It is cited on `cal.1960-07-25.elections-1960-chicago-14` (the Call, 46–47, 36) and on the two roll-call entries (36).
