@@ -665,6 +665,7 @@ ops:
       when: July 13
       date: '1960-07-13'
       thread: elections-1960-los-angeles
+      place: los-angeles
       time_range:
       - 1960-07-13T13:00Z
       - 1960-07-13T19:00Z
@@ -862,7 +863,7 @@ ops:
     - src
     set:
       when: July 13
-      c: 'Los Angeles, Kennedy''s hideaway. Kennedy, relaxed with a drink, asks Clifford to find out whether Symington will accept second place: "let me know right away." By Clifford''s account.'
+      c: 'Los Angeles, Kennedy''s hideaway. Kennedy, relaxed with a drink, asks Clifford to find out whether Symington will accept second place: "let me know right away." By Clifford''s account.{1}'
       n: '[[w.clifford-counsel-to-the-president-2]], 317; [[w.kallina-kennedy-v-nixon]], 76 (an offer for Symington, through Clifford, in hand on Wednesday evening; not the hideaway or the words). Split under R17: Symington''s council and acceptance are [[cal.1960-07-13.elections-1960-los-angeles-24]]; the word from Johnson''s headquarters in the early morning is on [[cal.1960-07-14.elections-1960-los-angeles-2]]; Kennedy''s word to Clifford that he cannot keep the agreement, on [[cal.1960-07-14.elections-1960-los-angeles-22]]. To check: [[w.stossel-sarge]], 151–55. See [[cal.1960-07-13.elections-1960]]. Names: Kennedy, Clifford, Symington. Check: the day: Clifford, 317, has the offer late on Thursday afternoon, July 14, Kallina, 76, Wednesday evening; Johnson was named July 14 ([[cal.1960-07-14.elections-1960]]).'
       place: los-angeles
       tags:
@@ -873,7 +874,7 @@ ops:
     - 'Check: Clifford, 317–18, has Kennedy''s offer late on Thursday'
 - edit:
     id: cal.1960-07-13.elections-1960-3
-    base: fe20c2e3
+    base: 1baeb135
     unset:
     - time_range
     - time_band
@@ -979,9 +980,11 @@ ops:
 - src:
     id: cal.1960-07-13.elections-1960-los-angeles-18
     row: via w.white-making-of-the-president 169 n.text
+    'on': Los Angeles, North Rossmore Avenue ... to the half-vote.
 - src:
     id: cal.1960-07-13.elections-1960-los-angeles-19
     row: via w.white-making-of-the-president 169 n.text
+    'on': Los Angeles, North Rossmore Avenue ... "This could do it."
 - to-check:
     id: cal.1960-07-11.elections-1960
     add:

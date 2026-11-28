@@ -1594,3 +1594,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Nov. 27, 2026, about 11:00 pm PT (Friday, after the pause), with a picture of `cal.1963-12-25.press-and-broadcasting`.** "What's the parsing issue in the citation block here?" (The note's sentence splitter cut the To check at its ellipsis inside the quoted title; fixed in tools/bib/notemerge.py, 106 notes mended.)
 
 **Nov. 28, 2026, about 10:15 am PT (Saturday).** "Did you default to \"no thread for American Indian affairs\"? Do you need my approval for that?" (Answered: no approval needed; the default reversed, the thread made, its entries to a reader; ruling 75 amended.)
+
+**Nov. 28, 2026, about 12:15 pm PT (Saturday).** "I've added the official reports of the 1960 Democratic and Republican national conventions, the latter in a ZIP file; the 1960 report by the Secretary of the U.S. Senate on the nomination and election of the President and Vice President of the United States; and the official program of the Democratic national convention, the latter also a ZIP file." (Passed to the two convention audits running, with the Drive ids.)
