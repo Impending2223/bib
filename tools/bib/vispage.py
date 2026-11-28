@@ -57,7 +57,7 @@ from . import store, vis
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(store.ROOT, "build")
-TOP = [("us", "US"), ("ussr", "USSR"), ("prc", "China"), ("fr", "France"), ("frg", "Germany"), ("uk", "UK")]
+TOP = [("us", "US"), ("ussr", "USSR"), ("prc", "China"), ("fr", "France"), ("de", "Germany"), ("uk", "UK")]
 MARK = "<!--vis-panel-->"
 _C = {}                    # the build's cache (STYLE 1): series, claims by id, assets
 PAGE = {"used": set()}     # the tag codes the page (the block) being rendered carries

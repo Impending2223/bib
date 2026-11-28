@@ -92,7 +92,7 @@ from . import store
 PREFIX = "t-"                    # the anchors of a thread's page (threads STYLE 3): the place pages are thread pages
 PAGE = "places-"
 CITY_MIN = 50                    # a city with this many entries or more has a page (ruling 66)
-FOLD = {"nlf": ("drv", "rvn"), "pathet-lao": ("laos",)}   # a polity on others' pages (STYLE 1)
+FOLD = {"nlf": ("drv", "rvn"), "pathet-lao": ("la",)}   # a polity on others' pages (STYLE 1)
 KINDS = [("nation", "Nations"), ("state", "States"), ("province", "Provinces of China, 1966"), ("city", "Cities")]
 _C = {}
 
@@ -352,7 +352,7 @@ def _map(pl):
     k, s = pl["kind"], pl["slug"]
     if k == "province" or (k == "nation" and s in ("prc", "roc")):
         return cnmap
-    if k == "nation" and s in ("rvn", "drv", "laos", "cambodia"):
+    if k == "nation" and s in ("rvn", "drv", "la", "kh"):
         return vnmap
     if k == "city":
         p = cnmap.gazetteer().get(s)
@@ -469,7 +469,7 @@ def plan(page_html, pl):
 def pages_(series, linker, template, only=None, save=True):
     """(file name, html), one page at a time: every place's page (a split place's index and parts), and a part a
     later plan dropped (pages.yaml `retired`) as a page that forwards. only: these pages' slugs alone (a test, the
-    preview: "laos", "alabama", "shaanxi", "chicago"). save: keep a plan made at the build in .cache (STYLE 4)."""
+    preview: "la", "alabama", "shaanxi", "chicago"). save: keep a plan made at the build in .cache (STYLE 4)."""
     from . import pages, threads
     got = gather(series)
     for pl in got.values():
@@ -704,26 +704,26 @@ NATION_WORDS = {
     "ussr": ["Soviet", "Russian", "Russia", "Moscow", "Kremlin"],
     "prc": ["Chinese", "Peking", "Beijing", "Sino"],
     "uk": ["Britain", "British", "English", "England", "London", "Scottish"],
-    "frg": ["West German", "German", "Bonn", "Federal Republic"], "gdr": ["East German", "German", "DDR", "Pankow"],
+    "de": ["West German", "German", "Bonn", "Federal Republic"], "ddr": ["East German", "German", "DDR", "Pankow"],
     "fr": ["French", "Paris"],
     "drv": ["North Vietnam", "Hanoi", "Vietnam", "Vietnamese"], "rvn": ["South Vietnam", "Saigon", "Vietnam", "Vietnamese"],
     "nlf": ["Front", "Viet Cong", "Liberation"], "pathet-lao": ["Neo Lao"],
     "roc": ["Taiwan", "Formosa", "Nationalist", "Kuomintang", "Chiang", "Taipei", "GRC"],
     "rok": ["South Korea", "Korea", "Korean", "Seoul"], "dprk": ["Korea", "Korean", "Pyongyang"],
     "uar": ["Egypt", "Egyptian", "Cairo", "Nasser", "Syria", "Syrian"],
-    "laos": ["Lao", "Laotian", "Vientiane"], "cambodia": ["Khmer", "Sihanouk", "Phnom Penh"], "thailand": ["Thai"],
-    "cuba": ["Castro", "Havana"], "indonesia": ["Sukarno", "Djakarta", "Jakarta"], "japan": ["Tokyo"], "india": ["Delhi"],
-    "netherlands": ["Dutch", "Holland", "Hague"], "switzerland": ["Swiss", "Geneva", "Bern"],
-    "philippines": ["Filipino", "Philippine", "Manila"], "el-salvador": ["Salvadoran"], "norway": ["Norwegian"],
-    "denmark": ["Danish", "Dane"], "finland": ["Finnish", "Finn"], "poland": ["Polish", "Pole", "Warsaw"],
-    "ireland": ["Irish"], "greece": ["Greek"], "turkey": ["Turkish", "Turk"], "cyprus": ["Cypriot"],
-    "sweden": ["Swedish", "Swede"], "portugal": ["Portuguese"], "iceland": ["Icelandic"],
-    "vatican": ["Pope", "Holy See", "Paul VI", "John XXIII"], "saudi-arabia": ["Saudi"],
-    "yugoslavia": ["Yugoslav", "Tito", "Belgrade"], "czechoslovakia": ["Czechoslovak", "Czech", "Slovak", "Prague"],
-    "afghanistan": ["Afghan"], "congo": ["Congolese", "Leopoldville", "Léopoldville", "Kinshasa"],
-    "congo-brazzaville": ["Brazzaville"], "ivory-coast": ["Ivorian"], "upper-volta": ["Voltaic"],
-    "western-samoa": ["Samoan"], "south-yemen": ["Aden", "Southern Yemen"], "dominican-republic": ["Dominican"],
-    "central-african-republic": ["Central African"], "malaysia": ["Malaya", "Malayan"], "tanzania": ["Tanganyika", "Zanzibar"],
+    "la": ["Lao", "Laotian", "Vientiane"], "kh": ["Khmer", "Sihanouk", "Phnom Penh"], "th": ["Thai"],
+    "cu": ["Castro", "Havana"], "id": ["Sukarno", "Djakarta", "Jakarta"], "jp": ["Tokyo"], "in": ["Delhi"],
+    "nl": ["Dutch", "Holland", "Hague"], "ch": ["Swiss", "Geneva", "Bern"],
+    "ph": ["Filipino", "Philippine", "Manila"], "sv": ["Salvadoran"], "no": ["Norwegian"],
+    "dk": ["Danish", "Dane"], "fi": ["Finnish", "Finn"], "pl": ["Polish", "Pole", "Warsaw"],
+    "ie": ["Irish"], "gr": ["Greek"], "tr": ["Turkish", "Turk"], "cy": ["Cypriot"],
+    "se": ["Swedish", "Swede"], "pt": ["Portuguese"], "is": ["Icelandic"],
+    "va": ["Pope", "Holy See", "Paul VI", "John XXIII"], "sa": ["Saudi"],
+    "yu": ["Yugoslav", "Tito", "Belgrade"], "cs": ["Czechoslovak", "Czech", "Slovak", "Prague"],
+    "af": ["Afghan"], "zr": ["Congolese", "Leopoldville", "Léopoldville", "Kinshasa"],
+    "cg": ["Brazzaville"], "ci": ["Ivorian"], "hv": ["Voltaic"],
+    "ws": ["Samoan"], "yd": ["Aden", "Southern Yemen"], "do": ["Dominican"],
+    "cf": ["Central African"], "my": ["Malaya", "Malayan"], "tz": ["Tanganyika", "Zanzibar"],
 }
 SUFFIX = r"(?:|e|n|an|ian|nian|ean|ese|lese|i|ish|ic|s|ns|ans|ians)(?:'s|’s)?"   # Cuban, Ghanaian, Nepalese, Iraqi
 STATE_WORDS = {"CA": ["Calif."], "KS": ["Kans."], "NE": ["Nebr."], "OR": ["Ore.", "Oreg."], "NM": ["N.Mex.", "N. Mex."],

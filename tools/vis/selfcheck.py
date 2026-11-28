@@ -30,7 +30,7 @@ def tags(e):
 
 # the words (vis_words.py, STYLE 1): an American post abroad is American; a nationality or a country after an office
 for role, want in [("Ambassador to the Soviet Union", "us"), ("Soviet Ambassador to the United States", "ussr"),
-                   ("Prime Minister of India", "india"), ("Director, Office of Soviet Union Affairs, Department of State", "us"),
+                   ("Prime Minister of India", "in"), ("Director, Office of Soviet Union Affairs, Department of State", "us"),
                    ("Counselor of the Soviet Embassy in the United States", "ussr"),
                    ("Commercial Representative in Paris of the Democratic Republic of Vietnam", "drv"),
                    ("President of the Republic of Vietnam", "rvn"), ("Secretary-General of the United Nations", "un"),
@@ -38,7 +38,7 @@ for role, want in [("Ambassador to the Soviet Union", "us"), ("Soviet Ambassador
                    ("USA, Chief of Staff, Military Assistance Command, Vietnam", "us")]:
     eq(f"role {role!r}", vis_words.role_polity(role, None), want)
 eq("strict: an American in an American section", vis_words.role_polity("NSC staff, Vietnam", "us", strict=True), "us")
-eq("strict: King of the Belgians", vis_words.role_polity("King of the Belgians, 1951–93", "us", strict=True), "belgium")
+eq("strict: King of the Belgians", vis_words.role_polity("King of the Belgians, 1951–93", "us", strict=True), "be")
 
 # dates (vis.py, STYLE 3)
 eq("iso of a month", vis.iso("1961-02"), "1961-02-01")
@@ -71,7 +71,7 @@ eq("the Times on Moscow: USSR public-A that morning, nonpublic-P (his own act)",
 un = {"id": "cal.test.un", "date": "1962-10-25", "thread": "missile-crisis", "tags": [],
       "c": "The Council meets.", "n": "[S/PV.1025](https://undocs.org/S/PV.1025)."}
 eq("an organization's record: its state parties' P and A (the thread's)", tags(un),
-   [["US:public-PA", "USSR:public-PA", "CUBA:public-PA"]])
+   [["US:public-PA", "USSR:public-PA", "CU:public-PA"]])
 none = {"id": "cal.test.none", "date": "1965-03-01", "thread": "economy", "tags": [], "c": "Something.",
         "n": "[Wikipedia](https://en.wikipedia.org/wiki/X)."}
 eq("nothing computable: the placeholder", tags(none), [["US:all"]])

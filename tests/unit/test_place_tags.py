@@ -9,13 +9,13 @@ from bib import check, patchcheck, placepages as pp, store, vis
 
 REGISTER = {
     "polities": {"us": {"name": "United States", "tag": "US"}, "prc": {"name": "China (the People's Republic)", "tag": "PRC"},
-                 "laos": {"name": "Laos", "tag": "LAOS"}, "switzerland": {"name": "Switzerland", "tag": "SWITZERLAND"},
+                 "la": {"aliases": ["laos"], "name": "Laos", "tag": "LA"}, "ch": {"aliases": ["switzerland"], "name": "Switzerland", "tag": "CH"},
                  "rvn": {"name": "Republic of Vietnam", "tag": "RVN"}, "drv": {"name": "Democratic Republic of Vietnam",
                  "tag": "DRV"}, "nlf": {"name": "NLF", "tag": "NLF", "folded": "drv"},
-                 "bulgaria": {"name": "Bulgaria", "tag": "BULGARIA"}, "un": {"name": "United Nations", "org": True}},
-    "names": {"souvanna-phouma": {"polity": "laos"}},
+                 "bg": {"aliases": ["bulgaria"], "name": "Bulgaria", "tag": "BG"}, "un": {"name": "United Nations", "org": True}},
+    "names": {"souvanna-phouma": {"polity": "la"}},
     "places": {"state:*": ["us"], "city:*": ["us"]},
-    "threads": {"laos": ["laos", "us"]},
+    "threads": {"laos": ["la", "us"]},
 }
 
 
@@ -60,7 +60,7 @@ def test_state_codes(register):
 
 def test_polity_in_the_register(register):
     assert pp.tag_errors(E(tags=["polity:prc", "polity:un"])) == []
-    usa, spain = pp.tag_errors(E(tags=["polity:usa", "polity:spain"]))
+    usa, spain = pp.tag_errors(E(tags=["polity:usa", "polity:es"]))
     assert usa == "polity:usa: no such polity in sources/polities.yaml (polity:us, United States?)"
     assert spain.endswith("add its row there first")
 
@@ -84,12 +84,12 @@ def test_check_holds_them(series, cal, register):
 
 def test_polity_supported(cal, register):
     assert rules(cal, E(place="peking", tags=["polity:prc"])) == []                  # its place
-    assert rules(cal, E(tags=["polity:laos", "name:souvanna-phouma"])) == []         # its people
-    assert rules(cal, E(thread="laos", tags=["polity:laos"])) == []                  # its thread
+    assert rules(cal, E(tags=["polity:la", "name:souvanna-phouma"])) == []         # its people
+    assert rules(cal, E(thread="laos", tags=["polity:la"])) == []                  # its thread
     assert rules(cal, E(tags=["polity:prc", "vis:only:prc"])) == []                  # a vis: ruling
-    assert rules(cal, E(tags=["polity:switzerland"], c="Talks at Geneva.")) == []     # a place its line names
-    assert rules(cal, E(tags=["polity:bulgaria"], c="Zhou receives the Bulgarian delegation.")) == []
-    assert rules(cal, E(tags=["polity:laos"], c="The Laotian question.")) == []      # its name with a suffix
+    assert rules(cal, E(tags=["polity:ch"], c="Talks at Geneva.")) == []     # a place its line names
+    assert rules(cal, E(tags=["polity:bg"], c="Zhou receives the Bulgarian delegation.")) == []
+    assert rules(cal, E(tags=["polity:la"], c="The Laotian question.")) == []      # its name with a suffix
     assert rules(cal, E(tags=["polity:prc"], c="The PRC answers.")) == []             # its code
     assert rules(cal, E(place="saigon", tags=["polity:nlf"])) == []                  # folded: the NLF's are the RVN's too
     assert rules(cal, E(tags=["polity:un"])) == []                                    # an organization: no nation
@@ -97,10 +97,10 @@ def test_polity_supported(cal, register):
 
 
 def test_polity_unsupported(cal, register):
-    e = E(place="peking", tags=["polity:switzerland"], c="Zhou receives the Chinese delegation.")
+    e = E(place="peking", tags=["polity:ch"], c="Zhou receives the Chinese delegation.")
     (rule, msg), = pp.tag_findings(cal, e)
-    assert rule == "polity-tag" and msg.startswith("polity:switzerland (Switzerland): nothing in the entry gives it")
-    assert rules(cal, dict(e, tags=["polity:switzerland", "ok:polity-tag"])) == []
+    assert rule == "polity-tag" and msg.startswith("polity:ch (Switzerland): nothing in the entry gives it")
+    assert rules(cal, dict(e, tags=["polity:ch", "ok:polity-tag"])) == []
 
 
 # ---------------------------------------------------------------- state: placed elsewhere, tied by nothing
@@ -143,7 +143,7 @@ def test_city(cal, register):
 # ---------------------------------------------------------------- what a tag names (STYLE 9), and patch-check
 
 def test_tag_name(register):
-    assert pp.tag_name("polity:switzerland") == "Switzerland"
+    assert pp.tag_name("polity:ch") == "Switzerland"
     assert pp.tag_name("polity:un") == "United Nations (an organization)"
     assert pp.tag_name("state:la") == "Louisiana" and pp.tag_name("state:dc") == "District of Columbia"
     assert pp.tag_name("city:chicago") == "Chicago"
@@ -157,13 +157,13 @@ def test_patch_check_prints_the_names(tmp_path, register):
     series = store.Series()
     p = tmp_path / "2026-11-27-fx.yaml"
     p.write_text("patch: fx-place-tags\nby: tests\nops:\n"
-                 f"  - names: {{id: {EID}, tags: ['polity:switzerland', 'state:la', 'polity:usa']}}\n", encoding="utf-8")
+                 f"  - names: {{id: {EID}, tags: ['polity:ch', 'state:la', 'polity:usa']}}\n", encoding="utf-8")
     tags = []
     errors, warnings = patchcheck.check(series, str(p), tags=tags)
-    assert tags == [f"{EID}: polity:switzerland: Switzerland", f"{EID}: state:la: Louisiana",
+    assert tags == [f"{EID}: polity:ch: Switzerland", f"{EID}: state:la: Louisiana",
                     f"{EID}: polity:usa: names nothing"]
     assert any("polity:usa: no such polity" in x for x in errors)
-    assert any("polity:switzerland (Switzerland): nothing in the entry gives it" in w and "[polity-tag]" in w
+    assert any("polity:ch (Switzerland): nothing in the entry gives it" in w and "[polity-tag]" in w
                for w in warnings)
     text, err = patchcheck.report(store.Series(), str(p))
-    assert err and f"  tag    {EID}: polity:switzerland: Switzerland" in text
+    assert err and f"  tag    {EID}: polity:ch: Switzerland" in text

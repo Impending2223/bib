@@ -372,8 +372,8 @@ POLITIES = """polities:
   srv: {name: 'Socialist Republic of Vietnam', tag: 'SRV', from: '1976-07-02'}
   rvn: {name: 'Republic of Vietnam', tag: 'RVN', until: '1975-04-30'}
   roc: {name: 'Republic of China', tag: 'ROC'}
-  laos: {name: 'Laos', tag: 'LAOS'}
-  thailand: {name: 'Thailand', tag: 'THAILAND'}
+  la: {name: 'Laos', tag: 'LA', aliases: [laos]}
+  th: {name: 'Thailand', tag: 'TH', aliases: [thailand]}
   uk: {name: 'United Kingdom', tag: 'UK', top: true}
   un: {name: 'United Nations', tag: 'UN', org: true}
 """

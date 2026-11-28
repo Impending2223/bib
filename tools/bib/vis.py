@@ -89,14 +89,14 @@ STYLE
     claim's own date nothing is known (§5: greyed). A public date `?` is not "by r" (a document series or a book is
     never public within a day of its event; a press or official item without a date takes the event's).
  8. A ruling (§8, "`vis:` rulings, an override of any computed tag"): `vis:only:ussr` (polities joined by "+",
-    `vis:only:ussr+cuba`) on an entry: at the time, these knew of it, and only these. Privity is set to them (a
+    `vis:only:ussr+cu`) on an entry: at the time, these knew of it, and only these. Privity is set to them (a
     partner named is privy though no person of his is tagged), and address is cut to them, so a Presidium session that names Kennedy as its subject is no longer the
     US's by his name tag; a witness's publication still makes it public where and when it was published. The reason
     is the entry's own (a Soviet record: the Presidium's protocol, a cable, a memoir of the inner circle). The owner,
     Nov. 13, 2026: "a pass on the two Fursenko and Naftali works to sort most of them into USSR:nonpublic".
     A unit's own ruling (the owner, Nov. 13: "I don't mind having different levels of visibility in a single entry.
     I like it!"): `@` and its letters after any ruling, a list joined by "." and runs by "-" (`vis:only:ussr@A`,
-    `vis:only:ussr+cuba@B-D`, `vis:only:ussr@A.C`); a unit's ruling wins over the entry's.
+    `vis:only:ussr+cu@B-D`, `vis:only:ussr@A.C`); a unit's ruling wins over the entry's.
     Learned later: `vis:from:us:1962-02-10` (a polity and a day, `@` units allowed): at the time that polity did not
     know; it knew, privately, from that day (its P and A both nonpublic from then, not from the event's day; a
     witness's publication still makes it public where and when it was published). A day not after the event's
@@ -130,7 +130,7 @@ KINDS = ("press", "official", "document series", "memoir", "diary", "oral histor
 PUBLIC_KINDS = {"press", "official"}          # public from their own date, a record of the time (§3, "Public sources")
 LATER_KINDS = {"document series", "memoir", "diary", "oral history", "scholarship"}  # public when published
 PRIVY_KINDS = {"memoir", "diary", "oral history", "document series", "archive"}   # their agents knew from the event
-TOP = ("us", "ussr", "prc", "fr", "frg", "uk")
+TOP = ("us", "ussr", "prc", "fr", "de", "uk")
 NLF_RX = re.compile(r"National Liberation Front|\bNLF\b|Viet ?Cong|Provisional Revolutionary Government|\bPRG\b|"
                     r"\bCOSVN\b|Liberation Radio|Liberation Press Agency|People's Revolutionary Party|\bthe Front\b")
 REF_DAYS = 1                                   # the next morning's papers (§5; the newspaper band, dayorder.py)
@@ -560,12 +560,12 @@ ARCHIVES = [(re.compile(r"\b(LBJ|JFK|Johnson|Kennedy|Eisenhower|Nixon|Truman) Li
             (re.compile(r"\bFO \d|\bFCO \d|\bPREM \d|\bCAB \d|\bDEFE \d|\bNAUK\b|\bTNA\b|\bPRO\b"), "uk"),
             (re.compile(r"\bAVP ?RF\b|\bRGANI\b|\bAPRF\b|\bTsKhSD\b|\bRGASPI\b|\bTsAMO\b"), "ussr"),
             (re.compile(r"\bMAE\b|Quai d|\bAN, \d|Archives nationales"), "fr"),
-            (re.compile(r"\bPA ?AA\b|\bBArch\b|Bundesarchiv"), "frg"),
-            (re.compile(r"\bSAPMO\b|\bBStU\b|\bMfS\b"), "gdr"),
+            (re.compile(r"\bPA ?AA\b|\bBArch\b|Bundesarchiv"), "de"),
+            (re.compile(r"\bSAPMO\b|\bBStU\b|\bMfS\b"), "ddr"),
             (re.compile(r"PRC (?:Foreign Ministry|FMA)|\bCFMA\b|Chinese Foreign Ministry"), "prc"),
-            (re.compile(r"\bANR\b|\bAMAE\b|Fond CC al PCR"), "romania"),
-            (re.compile(r"\bAQSH\b|\bAMPJ\b|Fondi 14"), "albania"),
-            (re.compile(r"\bMOL\b|\bMNL\b"), "hungary"),
+            (re.compile(r"\bANR\b|\bAMAE\b|Fond CC al PCR"), "ro"),
+            (re.compile(r"\bAQSH\b|\bAMPJ\b|Fondi 14"), "al"),
+            (re.compile(r"\bMOL\b|\bMNL\b"), "hu"),
             (re.compile(r"Vietnam National Archives|\bVNA\b|Trung tâm Lưu trữ"), "drv")]
 
 
@@ -630,7 +630,7 @@ def from_witness(series, wid, event, addressed):
 # polity alone; a country not in this map is looked up by its name in sources/polities.yaml ("France"; "China (the
 # People's Republic)" without its parenthesis). "elsewhere, " opens an ordinary item.
 LOCAL_NAMES = {"China": "prc", "the PRC": "prc", "the People's Republic of China": "prc", "the USSR": "ussr",
-               "the Soviet Union": "ussr", "the United States": "us", "France": "fr", "West Germany": "frg",
+               "the Soviet Union": "ussr", "the United States": "us", "France": "fr", "West Germany": "de",
                "Britain": "uk", "North Vietnam": "drv", "South Vietnam": "rvn", "Taiwan": "roc"}
 LOCAL_RX = re.compile(r"^in ([^,;]{2,40}),\s+")
 ELSEWHERE_RX = re.compile(r"^elsewhere,\s+")
@@ -844,7 +844,7 @@ def _applies(r, unit):
 
 
 def only_ruling(e, unit=None):
-    """A `vis:only:ussr` (or `vis:only:ussr+cuba`) ruling's polities (STYLE 8), or None: the unit's own, else the
+    """A `vis:only:ussr` (or `vis:only:ussr+cu`) ruling's polities (STYLE 8), or None: the unit's own, else the
     entry's."""
     rs = [r for r in rulings(e) if r["kind"] == "only" and _applies(r, unit)]
     rs.sort(key=lambda r: r["units"] is None)
