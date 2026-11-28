@@ -814,3 +814,10 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Default taken: an act done within the army, before its own units and not before the public or the press, is like one done before a work unit (ruling 78) and keeps "Made public:".
 - Where it applies: every R27 batch.
 - To overrule: the act ruled open, "Made public:" struck.
+
+## 82. R27: a robbery known from an archive; Mao's note on a directive; a cite that moves "Made public" (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch j, `notes/r27/rest-j-audit.md`).
+- Defaults taken: (1) a robbery of a city shop known only from an archive file keeps "Made public:", as an act no public record told at the time; (2) ruling 80 (a Central Committee directive is "Printed for internal circulation" in its year of issue) applies where the entry's chief act is Mao's note on the directive; (3) a cite added to an event's first entry may move its "Made public:" to an earlier printing it shows.
+- Where it applies: every R27 batch.
+- To overrule: the robbery treated as open; the note dated by its own first printing; "Made public:" moved only by a cite already in the note.
