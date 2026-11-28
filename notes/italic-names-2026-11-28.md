@@ -180,3 +180,5 @@ A phrase stays in italics where it is the name of a book, paper, journal, column
 - `cal.1969-10-06.china-leadership-2`: "Jisumo" 基苏莫 (quoted).
 - `cal.1969-10-06.china-leadership-3`: "Diyanei" 迪亚内 (quoted).
 - `cal.1969-10.china-leadership-15`: calls Liu Yishen 刘一身.
+
+Amended by the audit (`notes/italic-names-audit-2026-11-28.md`): Xie Deming and Xiao Yucan are quoted, not plain roman, as persons outside the PRC (ruling 77); three names the reader missed are quoted too.
