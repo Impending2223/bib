@@ -399,6 +399,9 @@ def problems(series=None):
                 continue
             if not s.get("apportion") and s.get("at_large", 0) + 2 * s.get("districts", 0) != s.get("votes"):
                 out.append((where, f"{key} {st}: {s.get('at_large')} at large + 2 x {s.get('districts')} is not {s.get('votes')}"))
+            m = re.match(r"(\d+) basic votes, one for the national committee members", str(s.get("apportion") or ""))
+            if m and int(m.group(1)) + 1 != s.get("votes"):     # the apportion line held to the State's votes too
+                out.append((where, f"{key} {st}: {m.group(1)} basic votes + 1 is not {s.get('votes')}"))
             if s.get("method") not in methods:
                 out.append((where, f"{key} {st}: method {s.get('method')!r} not in the list"))
             for x in s.get("chosen") or []:

@@ -445,8 +445,8 @@ def cmd_patch_check(series, a):
     """A patch held to the rules before it is handed in (tools/bib/patchcheck.py)."""
     from . import patchcheck
     bad = False
-    for path in a.patches:
-        text, err = patchcheck.report(store.Series(), path, legacy=a.legacy)
+    for k, path in enumerate(a.patches):     # the series loaded for the command serves the first patch (the dry run
+        text, err = patchcheck.report(series if k == 0 else store.Series(), path, legacy=a.legacy)   # changes it)
         print(text)
         bad = bad or err
     return 1 if bad else 0

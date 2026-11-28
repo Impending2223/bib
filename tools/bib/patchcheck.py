@@ -59,6 +59,14 @@ STYLE
     STYLE 8), a warning, where the patch brings it; and each place tag the patch adds is printed with what it names
     ("tag    cal.1961-04-29.x: polity:ch: Switzerland"; placepages.tag_name), so the auditor reads the code's
     meaning. Not counted as a warning.
+16. Speed (Nov. 28, 2026: a run took two to four minutes, and 22 for a patch of stale bases): the same report, line for
+    line, as the whole-series run (proved on every patch of Nov. 25-28 and those in the inbox). The bases of the
+    patch's edits found in one walk of the history before the ops are read, and kept between runs
+    (tools/bib/basefind.py). The claim maps and the witnesses (6, 8) held on the entries the dry run changes, and on
+    the entries that share an id with theirs, before and after (Before): each finding of claims.problems and of
+    witnesses.problems on an entry is the entry's own, from the entry, the witnesses' files and which cards there
+    are; the findings not on an entry are the same before and after and cancel. Where the dry run changes the
+    calendar's sections themselves, or which cards there are, every entry is held, as before.
 """
 import collections
 import os
@@ -107,6 +115,7 @@ def check(series, path, legacy=False, tags=None):
                 errs.append(f"{b.get('key')}: give st (a U.S. State) or in (a polity)")
             errors += [f"place-key {m}" for m in errs]
             places.PENDING[str(b.get("key"))] = dict(b)
+    prefetch_bases(series, ops)                          # STYLE 16: the stale bases found in one walk of the history
     for k, op in enumerate(ops):
         if not isinstance(op, dict) or len(op) != 1:
             errors.append(f"op {k}: one kind an op")
@@ -205,8 +214,7 @@ def check(series, path, legacy=False, tags=None):
                 if lst is not None and hit[0] is lst:      # STYLE 11: the place keys an add or an edit sets
                     out |= {(eid, chk.ERROR, f"{m} [place]") for m in places.entry_problems(hit[2])}
         return out
-    before = {(i, m) for i, m in claims.problems(series)[0]}
-    wbefore = set(witnesses.problems(series)[0])
+    held = Before(series)                                 # STYLE 16: the sections as they stand, for 6 and 8
     ebefore = entry_errs()
 
     from . import dayorder                                # STYLE 12: on the whole calendar (a cycle's other end; the
@@ -218,9 +226,12 @@ def check(series, path, legacy=False, tags=None):
     rep = merge.Report()
     merge.apply_patch(series, d, name, rep, dry=True)
     addops.join_clean(series, name, save=False)          # as the rolling merge will join them
-    after = {(i, m) for i, m in claims.problems(series)[0]}
+    was, now = held.views(series)                         # STYLE 16: the changed entries, before and after
+    before = {(i, m) for i, m in claims.problems(was)[0]}
+    after = {(i, m) for i, m in claims.problems(now)[0]}
     errors += [f"claims {i}: {m}" for i, m in sorted(after - before)]
-    errors += [f"witnesses {i}: {m}" for i, m in sorted(set(witnesses.problems(series)[0]) - wbefore, key=str)]
+    wbefore = set(witnesses.problems(was)[0])
+    errors += [f"witnesses {i}: {m}" for i, m in sorted(set(witnesses.problems(now)[0]) - wbefore, key=str)]
     for eid, lvl, msg in sorted(entry_errs() - ebefore):
         if msg.startswith("unresolved merge conflict"):     # the merge's to settle, not the patch's to refuse
             cs = (series.get(eid)[2].get("conflict") or []) if series.get(eid) else []
@@ -248,6 +259,129 @@ def check(series, path, legacy=False, tags=None):
     errors.extend(fe)
     warnings.extend(fw)
     return errors, warnings
+
+
+def prefetch_bases(series, ops):
+    """STYLE 16: the bases of the patch's edits and deletes that the tree no longer holds, looked for in the history
+    in one walk (basefind.prefetch); merge.find_base then finds each kept. Only a speed: find_base's answers are the
+    same without it."""
+    from . import basefind
+    from .merge import _base
+    pairs = []
+    for op in ops:
+        if isinstance(op, dict) and len(op) == 1:
+            (kind, body), = op.items()
+            if kind in ("edit", "delete") and isinstance(body, dict) and body.get("base") and isinstance(body.get("id"), str):
+                rev = _base(body["base"])
+                hit = series.get(body["id"])
+                if not (hit and store.rev(hit[2]) == rev):
+                    pairs.append((body["id"], rev))
+    if pairs:
+        basefind.prefetch(pairs)
+
+
+class _Calendar:
+    """A calendar list as claims.calendar reads it (its key, kind and sections), holding some sections' entries."""
+    kind = "calendar"
+
+    def __init__(self, key, sections):
+        self.key = key
+        self._sections = sections
+
+    def walk(self):
+        return iter(self._sections)
+
+
+class _Section:
+    def __init__(self, entries):
+        self.entries = entries
+
+
+class _Cards:
+    """Which cards there were (ids and aliases), as claims.problems and witnesses.problems ask it: get, alias."""
+
+    def __init__(self, ids, alias):
+        self.ids, self.alias = ids, alias
+
+    def get(self, cid):
+        c = self.alias.get(cid, cid)
+        return {"id": c} if c in self.ids else None
+
+
+class _View:
+    """The series as claims.problems and witnesses.problems read it: its calendar lists and its cards."""
+
+    def __init__(self, lists, works):
+        self.lists = lists
+        self.works = works
+
+
+def _differ(was, now):
+    """(the entries of was no entry of now equals, those of now no entry of was equals, those of now one of was
+    equals): equal as pickled, each matched once. Entries pickled alike are alike; two alike pickled otherwise (one
+    string object twice, or two equal strings) are counted changed, which only holds one more entry."""
+    import collections
+    import pickle
+    key = lambda e: pickle.dumps(e, protocol=pickle.HIGHEST_PROTOCOL)
+    left = collections.Counter(key(e) for e in was)
+    now_new, kept = [], []
+    for e in now:
+        k = key(e)
+        if left[k] > 0:
+            left[k] -= 1
+            kept.append(e)
+        else:
+            now_new.append(e)
+    was_new = []
+    for e in was:
+        k = key(e)
+        if left[k] > 0:
+            left[k] -= 1
+            was_new.append(e)
+    return was_new, now_new, kept
+
+
+class Before:
+    """STYLE 16: the calendar's sections as they stand before the dry run (each section's entries, pickled), and which
+    cards there are. views() gives the series before and after the dry run as claims.problems and witnesses.problems
+    read it, cut to what the dry run can change: the entries it changed (in the sections whose entries changed, those
+    no entry of the other side equals), and the entries left as they were that share an id with theirs (a finding
+    names its entry's id: one there both before and after cancels). Where the sections themselves or the cards
+    changed, every entry is in both."""
+
+    def __init__(self, series):
+        import pickle
+        self.lists = [(lst, [(sec, pickle.dumps(sec.entries, protocol=pickle.HIGHEST_PROTOCOL)) for sec in lst.walk()])
+                      for lst in series.lists.values() if lst.kind == "calendar"]
+        self.cards = (set(series.works.cards), dict(series.works.alias))
+
+    def views(self, series):
+        import pickle
+        cals = [lst for lst in series.lists.values() if lst.kind == "calendar"]
+        shape = [(id(lst), [id(s) for s in lst.walk()]) for lst in cals]
+        whole = shape != [(id(lst), [id(s) for s, _ in secs]) for lst, secs in self.lists]
+        cards = (set(series.works.cards), dict(series.works.alias))
+        whole = whole or cards != self.cards
+        was_lists, now_lists = {}, {}
+        if whole:                                         # every section, before (as pickled) and after
+            for lst, secs in self.lists:
+                was_lists[lst.key] = _Calendar(lst.key, [_Section(pickle.loads(b)) for _, b in secs])
+            for lst in cals:
+                now_lists[lst.key] = _Calendar(lst.key, [_Section(s.entries) for s in lst.walk()])
+        else:                                             # the entries the dry run changed, and those sharing their ids
+            for lst, secs in self.lists:
+                moved = [(sec, b) for sec, b in secs if pickle.dumps(sec.entries, protocol=pickle.HIGHEST_PROTOCOL) != b]
+                was = [e for _, b in moved for e in pickle.loads(b)]
+                now = [e for sec, _ in moved for e in sec.entries]
+                was_new, now_new, kept = _differ(was, now)
+                ids = {e.get("id") for e in now_new if isinstance(e, dict)}
+                gone = {id(sec) for sec, _ in moved}
+                same = [e for sec, _ in secs if id(sec) not in gone for e in sec.entries if e.get("id") in ids]
+                same += [e for e in kept if e.get("id") in ids]
+                was_lists[lst.key] = _Calendar(lst.key, [_Section(was_new + same)])
+                now_lists[lst.key] = _Calendar(lst.key, [_Section(now_new + same)])
+        was_cards = series.works if cards == self.cards else _Cards(*self.cards)
+        return _View(was_lists, was_cards), _View(now_lists, series.works)
 
 
 PLACE_NS = ("polity", "state", "city", "province", "place")
