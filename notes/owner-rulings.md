@@ -782,3 +782,11 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Default taken: every phonetic transliteration a line gives with its characters is quoted, the Burmese names among them ("Wu Ai Mao" and the rest), so the characters show; a Chinese person's name is plain roman before the characters ("tank commander Li Weibin 李维斌"). The display now keeps the characters of a quoted name with an apostrophe in it ("Wa'erwanni"), which it had dropped (`cjk.READING`).
 - Applied by the audit (Nov. 28): a person outside the PRC whom a Chinese source names only in characters, with no Latin form on the page, takes the quoted Pinyin reading and a Check asking for the name in Latin letters (R19a: a non-PRC person's name is not written in Pinyin as his own); so "Xie Deming" 谢德明 (Andropov's man, 1963) and "Xiao Yucan" 萧玉灿 (Indonesia, 1965).
 - To overrule: another mark for the transliterations, or the Burmese names unquoted.
+
+## 78. R27: acts done before villagers keep "Made public" (Nov. 28, 2026)
+
+- The question (the audit of R27 batch a, `notes/r27/rest-a-audit.md`): entries from Yang Jisheng and Dikötter record acts of the famine done in front of villagers (beatings, the "washing of taro", parades, a county's death toll). Rulings 46 and 76(3) would treat an act done in the open as needing no "Made public:"; the owner's reason of Nov. 21 for R27 (what a citizen could reach in print) and the visibility model would keep it.
+- Default taken: the tree's practice stands; such an act keeps "Made public:", since no one outside the village could know of it until a printing told it. "An act done in the open" in ruling 76(3) means one done before the public at large or the press (a rally, a published editorial, a broadcast), not before a village or a work unit.
+- Also: a Hong Kong printing (Yang's *Mubei*, 2008) with no mainland printing cited lets one year serve for all, as R27's "otherwise one year serves for all" says.
+- To overrule: the village acts open, "Made public:" struck from them.
+
