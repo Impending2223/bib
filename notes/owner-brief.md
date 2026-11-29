@@ -1606,3 +1606,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Nov. 28, 2026, about 4:30 pm PT (Saturday), interrupting.** "Claude, can we do this programmatically? You're still asking for what seems to me like a crazy number of reader runs, based on your strange prior that \"a wrong place is worse than none at all\" and that \"the first place; no more than two\" is a sensible cap. This is not the highest-priority task. And it certainly shouldn't take 100 million readers given that it's **already had** 100 million readers."
 
 **Nov. 28, 2026, about 3:42 pm PT (Saturday).** "Claude, give yourself a standing instruction to authorize you to restart agents that were not related to my objection. (I can't pick and choose which ones I stop.) Restart these."
+
+**Nov. 28–29, 2026, about 4:13 pm PT.** "Claude, the experience of running this R27 check has taught me that \"Made public:\" is simply not important enough to consume this many readers or resources. How much of this is left? Is there anything else like this in the queue?"

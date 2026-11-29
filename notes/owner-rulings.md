@@ -871,3 +871,9 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Defaults taken: (1) a county Party committee's notice sent down counts as "Printed for internal circulation" in its year (ruling 85 extended from provinces); (2) a report printed by an army unit's office counts the same; (3) rulings 14(c) and 19 apply to every entry citing the later Zhu De or Chen Yun nianpu where the first edition would be earlier, not only where "Made public:" rests on it.
 - Where it applies: every R27 batch.
 - To overrule: name the kind to move.
+
+## 90. R27 stopped as a reading pass (Nov. 29, 2026)
+
+- The owner (Nov. 28–29): "the experience of running this R27 check has taught me that \"Made public:\" is simply not important enough to consume this many readers or resources. How much of this is left? Is there anything else like this in the queue?"
+- Default taken: no new R27 reader batches. Batches ab to av (21 batches, 1,289 entries) are not read. The six agents now running (the audits of v, w, x, y and aa; the reader of z, then its audit) finish and are merged, since their reading is done. What is left of R27 is done by script only, or not at all: the H batches aw to bn (1,105 entries; rulings 14(c), 19) by script as planned; a bare "Made public: YEAR" named by script where the note cites exactly one work of that year. The R27 waiting list (`notes/r27/waiting.md`) goes to no reader.
+- To overrule: stop the running six now; or resume the batches.
