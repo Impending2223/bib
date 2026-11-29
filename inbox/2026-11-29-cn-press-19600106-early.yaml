@@ -224,7 +224,7 @@ ops:
       date: '1960-01-05'
       place: hanoi
       thread: vietnam-hanoi
-      c: 'Hanoi, the People''s Theater. Some 8,000 delegates of all circles meet for the Vietnam Workers'' Party''s thirtieth anniversary. Hồ Chí Minh presides; party, government and army leaders, the heads of the parties and organizations and foreign envoys attend. After Hồ Chí Minh''s speech, delegates of the nationalities, women and children give flowers to the leaders. After the telegrams, representatives of the Fatherland Front, the Democratic Party and the Socialist Party speak and present banners, among them one reading "United around the Vietnam Workers'' Party and President Hồ Chí Minh."'
+      c: 'Hanoi, the People''s Theater. Some 8,000 delegates of all circles meet for the Vietnam Workers'' Party''s thirtieth anniversary. Hồ Chí Minh attends, with party, government and army leaders, the heads of the parties and organizations and foreign envoys. After Hồ Chí Minh''s speech, delegates of the nationalities, women and children give flowers to the leaders. After the telegrams, representatives of the Fatherland Front, the Democratic Party and the Socialist Party speak and present banners, among them one reading "United around the Vietnam Workers'' Party and President Hồ Chí Minh."'
       n: '"Led by the Workers'' Party, from Victory to Victory: Vietnam''s People Celebrate the Party''s Birthday" 《在劳动党的领导下从胜利走向胜利　越南各界人民隆重庆祝党的生日》, [*Renmin ribao* 人民日报, Jan. 6, 1960](https://cn.govopendata.com/renminribao/1960/01/06/5/), at 5. The words: 今天晚上 (5). Names: Hồ Chí Minh. Check: the representatives'' names, printed 裴? and 严春庵, 阮阐.'
       tags:
       - polity:drv
@@ -393,22 +393,6 @@ ops:
       - polity:prc
 - add:
     entry:
-      id: cal.1960-01-05.vietnam-hanoi-8
-      when: Jan. 5
-      date: '1960-01-05'
-      place: hanoi
-      thread: vietnam-hanoi
-      also:
-      - laos
-      c: A spokesman of the DRV Foreign Ministry, answering a Vietnam News Agency question, says the war party in Laos's "Committee for the Defense of National Interests" has, with American help, forced Phoui Sananikone's government to resign and the King to hand power to the army, to set up a military dictatorship, widen the civil war and join the Southeast Asia aggressive bloc; the aim is to make South Vietnam and Laos U.S. war bases and threaten Cambodia and the DRV. He charges Laotian troops with entering DRV territory in the areas the page prints as 边发 and 寇都, on Dec. 6, 27 and 29, 1959.
-      n: '"Vietnamese Foreign Ministry Spokesman Points Out: the Present Situation in Laos Threatens Peace in Indochina" 《越南外交部发言人指出　老挝当前局势威胁印度支那和平》, [*Renmin ribao* 人民日报, Jan. 6, 1960](https://cn.govopendata.com/renminribao/1960/01/06/6/), at 6. Check: the two places, printed 边发 and 寇都; the speaker is not named.'
-      tags:
-      - polity:drv
-      - polity:la
-      - polity:us
-      - ok:name-untagged
-- add:
-    entry:
       id: cal.1960-01-04.laos
       when: Jan. 4
       date: '1960-01-04'
@@ -433,24 +417,6 @@ ops:
       - polity:us
       - polity:prc
       - name:kishi-nobusuke
-- add:
-    entry:
-      id: cal.1960-01-04.south-asia-2
-      when: Jan. 4
-      date: '1960-01-04'
-      place: lahore
-      thread: south-asia
-      c: 'In the afternoon India and Pakistan open talks at Lahore on the West Pakistan–India border dispute: Pakistan''s delegation under Interior and Police Intelligence Minister Sheikh, India''s under Sardar Swaran Singh, Minister of Steel, Mines and Fuel.'
-      n: '"Over the Border Dispute, India and Pakistan Begin Talks" 《就边界争端问题　印巴两国开始会谈》, [*Renmin ribao* 人民日报, Jan. 6, 1960](https://cn.govopendata.com/renminribao/1960/01/06/6/), at 6. The words: 今天下午 (6). Check: the delegation heads'' names as printed (谢赫, 萨·斯·辛格).'
-      tags:
-      - polity:in
-      - ok:name-untagged
-      time_range:
-      - 1960-01-04T07:00Z
-      - 1960-01-04T13:00Z
-      time_band: afternoon
-      time_zone: Asia/Karachi
-      range_basis: record
 - add:
     entry:
       id: cal.1960-01-03.china-2
@@ -866,20 +832,6 @@ ops:
       - name:brucker-wilber-m
 - add:
     entry:
-      id: cal.1960-01-04.defense-2
-      when: Jan. 4
-      date: '1960-01-04'
-      place: bangkok
-      thread: defense
-      c: 'Army Secretary Brucker arrives at Bangkok to talk with Thailand''s Defense Minister, Thanom Kittikachorn, with no purpose but to help Thailand, he says at the airport; asked if bases in the Philippines will move to Thailand: "There are always rumors; nothing is changed"; asked about missile bases in Thailand: "no such thing."'
-      n: '"U.S. Army Secretary Arrives in Bangkok" 《美陆军部长抵曼谷活动》, [*Cankao xiaoxi* 参考消息, Jan. 6, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/06/3/), at 3. Names: Brucker.'
-      tags:
-      - polity:us
-      - polity:th
-      - name:brucker-wilber-m
-      - ok:name-untagged
-- add:
-    entry:
       id: cal.1960-01-01.soviet-union
       when: Jan. 1
       date: '1960-01-01'
@@ -1092,6 +1044,41 @@ ops:
       tags:
       - polity:id
       - name:nasution-abdul-haris
+- primary:
+    id: cal.1960-01-05.laos
+    text: '"Vietnamese Foreign Ministry Spokesman Points Out: the Present Situation in Laos Threatens Peace in Indochina" 《越南外交部发言人指出　老挝当前局势威胁印度支那和平》, [*Renmin ribao* 人民日报, Jan. 6, 1960](https://cn.govopendata.com/renminribao/1960/01/06/6/), at 6 (the statement, answering a Vietnam News Agency question).'
+- add-words:
+    id: cal.1960-01-05.laos
+    after: end
+    words: 'The spokesman, answering a Vietnam News Agency question, says the war party of the Committee for the Defense of National Interests has, with American help, forced Phoui Sananikone''s government to resign and the King to hand power to the army, to set up a military dictatorship, widen the civil war and join the Southeast Asia bloc; he charges Laotian troops with entering DRV territory on Dec. 6, 27 and 29, 1959.'
+    text: '"Vietnamese Foreign Ministry Spokesman Points Out: the Present Situation in Laos Threatens Peace in Indochina" 《越南外交部发言人指出　老挝当前局势威胁印度支那和平》, [*Renmin ribao* 人民日报, Jan. 6, 1960](https://cn.govopendata.com/renminribao/1960/01/06/6/), at 6'
+- check:
+    id: cal.1960-01-05.laos
+    text: 'Check: the two places of the incursions, printed 边发 and 寇都.'
+- add-words:
+    id: cal.1960-01-04.south-asia-12
+    after: end
+    words: 'The talks open in the afternoon; Pakistan''s delegation is under the Minister of the Interior and Police Intelligence, Sheikh.'
+    text: '"Over the Border Dispute, India and Pakistan Begin Talks" 《就边界争端问题　印巴两国开始会谈》, [*Renmin ribao* 人民日报, Jan. 6, 1960](https://cn.govopendata.com/renminribao/1960/01/06/6/), at 6. The words: 今天下午 (6)'
+- edit:
+    id: cal.1960-01-04.south-asia-12
+    base: 'ac9807d1'
+    set:
+      time_range:
+      - 1960-01-04T07:00Z
+      - 1960-01-04T13:00Z
+      time_band: afternoon
+      time_zone: Asia/Karachi
+      range_basis: record
+- primary:
+    id: cal.1960-01-04.defense
+    text: '"U.S. Army Secretary Arrives in Bangkok" 《美陆军部长抵曼谷活动》, [*Cankao xiaoxi* 参考消息, Jan. 6, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/06/3/), at 3'
+    on: Wilber Brucker, American Secretary of the Army, flies to Bangkok on Jan. 4, Thai radio says.
+- add-words:
+    id: cal.1960-01-04.defense
+    after: Wilber Brucker, American Secretary of the Army, flies to Bangkok on Jan. 4, Thai radio says.
+    words: 'He comes to talk with Thailand''s Defense Minister, Thanom Kittikachorn, with no purpose but to help Thailand, he says at the airport; of moving the Philippine bases to Thailand, "there are always rumors; nothing is changed"; of missile bases in Thailand, "no such thing."'
+    text: '"U.S. Army Secretary Arrives in Bangkok" 《美陆军部长抵曼谷活动》, [*Cankao xiaoxi* 参考消息, Jan. 6, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/06/3/), at 3'
 - follows:
     id: cal.1960-01-05.vietnam-hanoi-3
     add:
@@ -1153,11 +1140,6 @@ ops:
     base: '2a95e107'
     set:
       n: '"Iraqis Greet Finish of Curb on Politics," [*New York Times*, Jan. 7, 1960](https://timesmachine.nytimes.com/timesmachine/1960/01/07/issue.html). See [[cal.1960-01-04.middle-east-2]].'
-- edit:
-    id: cal.1960-01-08.china-2
-    base: '5c825592'
-    set:
-      n: '[[w.guan-vietnamese-communists-relations-with]], 136–137. To check: NCNA, 8 January 1960, SWB/FE/228/A3/2-3 (cited by [[w.guan-vietnamese-communists-relations-with]], 137 n.12). See [[cal.1960-01-05.vietnam-hanoi-8]].'
 - edit:
     id: cal.1960-01-14.china-leadership
     base: '9c891adf'

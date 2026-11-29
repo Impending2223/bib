@@ -140,3 +140,76 @@ Yes. `./bib patch-check` shows 0 errors. The 48 warnings are the per-day duplica
 - p. 4: Hoover on obscene books, Friday, Jan. 1.
 - p. 4: the *New York Times*, Los Angeles, Jan. 2, on the Soviet lead in peaceful explosions.
 - p. 4: the Soviet "glasses" for the blind (Moscow radio, by Reuters, Jan. 3).
+
+## Audit of the second patch: the events of Jan. 1–5
+
+Auditor: Claude (Opus), Nov. 29, 2026. Patch audited: `inbox/2026-11-29-cn-press-19600106-early.yaml` (70 new entries, 4 place keys), with the reader's rulings in `notes/nyt/read-cn-press-19600106.md` under "## Jan. 1–5, by the owner's ruling of Nov. 29" and its rows in the dating file. I fetched all twelve pages again and read each item against its entry. The downloads are deleted.
+
+### Events the reader missed
+
+I set the patch against the list of Jan. 1–5 events above. Nine new entries came out of it.
+
+- `cal.1960-01-05.china-economy-6`: Zhenning county's canteens; staff "now" down from 8,127 to 4,907 (*Renmin ribao*, p. 1). The reader passed this over as dated Dec. 10, but the staff figure is the present one.
+- `cal.1960-01-05.china-economy-7`: Tunchang county's canteens as they stand "now" (p. 1). The editorial of Jan. 6 points back to it.
+- `cal.1960-01-04.china-foreign-4`: the ambassadors' farewell party for Rau's delegation, the evening of Jan. 4 (p. 1). The reader had put it inside the entry for the departure. It is an act of its own, on another day (R17).
+- `cal.1960-01-04.china-foreign-5` and `-6`: Brooke arrives at Hong Kong in the morning and leaves for Manila in the afternoon (*Cankao xiaoxi*, p. 1). Each act has its own hour, so each is its own entry (R25b). His statement is the entry between them, with `follows:` links in that order.
+- `cal.1960-01-03.soviet-union-3`: the Soviet "glasses" for the blind (*Cankao xiaoxi*, p. 4). R18 passes over sport and art only, not science, so this is an entry.
+- `cal.1960-01-02.indonesia-4`: Kawilarang's call for a cease-fire "not long ago". It is a separate act from Nasution's refusal of it.
+- `cal.1960-01-05.vietnam-hanoi-13` and `-14`: split out of `-5` (R17), so that each act stands alone. `-5` keeps the emulation drive and the leaders' visits. `-13` holds Hanoi's celebrations, the play and the film. `-14` holds Hồ Chí Minh's book and the papers' special issues.
+
+### Duplicates with other patches (R49)
+
+Three entries duplicated events other readers had claimed earlier. The Jan. 7 patches merged while I worked.
+
+- The Brucker entry (`cal.1960-01-04.defense-2`) duplicated `cal.1960-01-04.defense`, now in the tree. I took it out. Its item is now a cite on the tree's entry, by `primary` and `add-words` (the airport remarks).
+- The DRV Foreign Ministry spokesman on Laos (`cal.1960-01-05.vietnam-hanoi-8`) duplicated `cal.1960-01-05.laos`, which the Jan. 8 early patch claimed first. I took it out. Its item goes onto that pending entry by `primary`, `add-words` (Phoui's government forced out, the incursions of Dec. 6, 27 and 29) and a `check` on the two place names. Two things wait until that patch merges: the place (Hanoi) on that entry, and a "See [[cal.1960-01-05.laos]]" on `cal.1960-01-08.china-2`. A link to an entry not yet in the tree fails the check.
+- The Lahore talks entry (`cal.1960-01-04.south-asia-2`) was claimed first. But the Jan. 7 early patch's entry `cal.1960-01-04.south-asia-12` merged with the same event while I worked. I took ours out. Its item now adds words to the tree's entry (the afternoon opening, Pakistan's delegation head). An `edit` sets the afternoon time. The tree entry also carries an unsettled duplicate flag from its own merge.
+- I released the three claims in the ledger.
+
+### Mends to the reader's entries
+
+- The cite form: *Renmin Ribao* and *Cankao Xiaoxi* became *Renmin ribao* and *Cankao xiaoxi* throughout.
+- Datelines taken out of parentheticals (R26a): "(Baotou, Jan. 4)" and the three like it, "(the *Guardian*, Jan. 2)" (now in the line: "the *Guardian* reports"), and "(the AFP item from Rangoon)". Hull's "Names: none (Hull has no name entry)" came out too. His name is now a Check.
+- Forward links taken out: Rau (to Jan. 18), Kishi (to Jan. 19), Lemena, Menon and the Iraqi parade committee (to Jan. 6). A note points back, not forward. The links now run the other way, by `edit`s on the later entries (below).
+- Menon (`cal.1960-01-04.soviet-union-2`) was tagged as V. K. Krishna Menon. In January 1960 Krishna Menon was India's Defence Minister, not its ambassador in Moscow. That fact is my own knowledge, not this paper's (R4). The tag and the name are out, with "Check: the Ambassador's full name". I added Voroshilov's tag, since "Names:" had him untagged, and Gromyko's tag on Fujiyama's entry.
+- Hours set from the page's words (R25), each with its words in the note:
+  - Hanoi's rally entries are now in Hanoi's own zone, UTC+7 (the gazetteer's Asia/Bangkok), 12:00–15:00Z. The reader had used Asia/Ho_Chi_Minh, which is Saigon's clock, UTC+8 in 1960.
+  - Rau leaves Berlin in the morning.
+  - The Lahore talks open in the afternoon.
+  - Nehru speaks on the BBC in the evening.
+  - The Indian aircraft crashes in the morning.
+- Places corrected: the crash, Kandahar and Nasution had the dateline's city (Calcutta, Karachi) or a guess (Bandung, for the place printed 打音栋). The item places each act somewhere else, so the place is now unset and tagged `ok:fields-place`.
+- The rally entry: I fixed the order of the acts in its line. The page has Hồ Chí Minh's speech, then the flowers, then Trường Chinh's report, then the telegrams, then the Front's and the two parties' speeches. Also, Hồ "attends" (出席); the page does not say he presides.
+- "Augsburg" became the town as printed, 阿勒斯堡, with a Check.
+- 鸿广 and 锦普 are now Hồng Quảng (the tree's form) and Cẩm Phả, with a Check. "Appears in Vietnamese" came out of the line on Hồ Chí Minh's book: the page does not say so.
+- One correction to my first audit: `primary` and `add-words` with `text:` are the ops the tool provides for newspaper cites (tools/bib/addops.py, item 10). The reader's choice of `primary` was right. The seven cites I took out still went out because they did not bear out their lines (R32).
+
+### The reader's doubts, ruled
+
+- The Hull dispatch printed "the 8th": a paper of Jan. 6 cannot carry a dispatch of Jan. 8, so the day is a misprint. "By Jan. 6" by the paper (R15a) is right, with its Check.
+- The Hanoi rally as three entries: held. Each is an act the page names: the rally, Hồ Chí Minh's speech, Trường Chinh's report with the telegrams. The page shows the order ("接着", "献花之后"). So the speech follows the rally and the report follows the speech, and the reader's Check on the order is settled.
+- Plans entered on the day they were announced: held. An announcement and the act it announces are two entries (R17). The announcement goes on its own day (Fujiyama, Shoaib, Menon's remark, Diệm's visit). The planned act goes on its own date (the entries for Aug., Feb., Jan. 8 and Jan. 15 from the first patch). Each later entry now points back to its announcement.
+- The Tianjin conveyor belts (`cal.1960-01-06.china-economy-8`): moved to "By Jan. 5" by an `edit`. The Tianjin dispatch of Jan. 5 on the same page reports the same three belts. The edit settles "Check: the day." and points back to `cal.1960-01-05.china-economy-4`.
+
+### The "See" links
+
+`edit`s add "See [[id]]" to the later entries, each pointing back to its earlier entry on the same matter:
+
+- the kitchen editorial (to the Tunchang entry);
+- the hauling note (to the Tianjin dispatch);
+- Bai Tao (to Jan. 1);
+- Lê Đức Thọ (to the rally);
+- the two Indonesia entries of Jan. 6 (to Lemena);
+- the Khrushchev invitation (to Menon's remark);
+- Bonn's plans (to the spokesman of Jan. 2);
+- the Army Day parade (to the committee's call);
+- Mao's minute on Nasser (to Kallas);
+- Zhou receiving Rau (to the departure);
+- the security treaty signing of Jan. 19 (to Kishi at Atami);
+- the seven planned acts of the first patch (to their announcements).
+
+patch-check warns that these edits set only `n`. No additive op adds a "See".
+
+### Fit to merge
+
+Yes. `./bib patch-check` shows 0 errors and 128 warnings. The warnings are the per-day duplicate flags, the polity notices and the "sets only n" notes on the "See" edits. I read every flagged pair against the tree, which now holds the Jan. 7 patches. All are distinct events except the three cleared above.
