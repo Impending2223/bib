@@ -877,3 +877,10 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The owner (Nov. 28–29): "the experience of running this R27 check has taught me that \"Made public:\" is simply not important enough to consume this many readers or resources. How much of this is left? Is there anything else like this in the queue?"
 - Default taken: no new R27 reader batches. Batches ab to av (21 batches, 1,289 entries) are not read. The six agents now running (the audits of v, w, x, y and aa; the reader of z, then its audit) finish and are merged, since their reading is done. What is left of R27 is done by script only, or not at all: the H batches aw to bn (1,105 entries; rulings 14(c), 19) by script as planned; a bare "Made public: YEAR" named by script where the note cites exactly one work of that year. The R27 waiting list (`notes/r27/waiting.md`) goes to no reader.
 - To overrule: stop the running six now; or resume the batches.
+
+## 91. R27: a ministry's document, a mimeograph circulated for opinions, press reports in an internal compilation (Nov. 29, 2026)
+
+- The questions (the audit of R27 batch v, `notes/r27/rest-v-audit.md`).
+- Defaults taken: (1) a ministry's document issued to its own system (the Commerce Ministry's draft Hundred Articles, Dec. 25, 1961) counts as "Printed for internal circulation" in its year, as the Party's documents do (rulings 80, 85, 89); (2) a scholar's text mimeographed and "circulated for opinions" (Zhang Tianrong on the Seven Thousand Cadres Conference, May 12, 1981) counts as "Printed for internal circulation"; (3) an act the press reported at the time stays an open act, even where the only printing cited for it is a compilation of those reports printed for internal circulation (Guo Ming, *Xiandai Zhong Yue guanxi ziliao xuanbian*, 1986).
+- Where it applies: the entries of batch v; any R27 work still to be done by script.
+- To overrule: name the kind to move.
