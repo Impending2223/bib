@@ -550,3 +550,4 @@ Batch 7 (already in):
 - h17 audited (48 ops), merge after the copy-notes cleanup reports (no merge while it edits lists/).
 - Copy-details cleanup done (63 entries). A second pass waits: notes saying 'page image', 'the scan' (Mubei 1961 entries; the Korean gazette), and Văn kiện Đảng XXIX–XXX cites giving the copy's folios as pages.
 - 10:20 p.m.: all ten A2 readers done; four Opus audits of A2 running in trial2-A (audit-1: A2, p2; audit-2: p3, p4, g7; audit-3: g5, g6; audit-4: g8, g9, g10). Then the blind judge: a sample of 40 final changes from each arm, unlabelled, pages read. Then the comparison.
+- Deploy of #241 succeeded (04:46 UTC): the Names tap fix is live. h18 merged; h19 reader running.
