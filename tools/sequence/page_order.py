@@ -269,7 +269,8 @@ NOTE_LINE = re.compile(r"^\s*[\[〔【(（{]\s*\d{1,2}\s*[\]〕】)）}]")
 END = "。”！？）)」』\"'：:；;"
 ZH_HEAD = re.compile(r"^[\"“”'‘’\s]*(?:([\dSOolIZB]{1,2})\s*[月目]\s*)?([\dSOolIZB]{1,3})\s*[日曰目晶白]")
 DIGITISH = str.maketrans("SOolIZB", "5001128")
-ZH_MARK = re.compile(r"^(?:[会△▲◆◇○●□■◎※]\s|同日|当日|同月|是日|这天|本日)")
+ZH_MARK = re.compile(r"^(?:[会人△▲◆◇○●□■◎※][\s，,”\"、:：]|同日|当日|同月|是日|这天|本日)")
+NOTE_LINE2 = re.compile(r"^\s*\S{0,3}\s*[，,]?\s*[" + "\u3400-\u4dbf\u4e00-\u9fff" + r"·]{2,8}[，,]\s*(?:时任|当时任|曾任|后任|即|指)")
 EN_MONTHS = {m: i + 1 for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july",
                                              "august", "september", "october", "november", "december"])}
 WEEKDAY = r"(?:(monday|tuesday|wednesday|thursday|friday|saturday|sunday)[,.]?\s+)?"
@@ -298,7 +299,7 @@ def strip_page(text, printed):
         lines.pop()
     half = len(lines) // 3
     for i in range(half, len(lines)):
-        if NOTE_LINE.match(lines[i]):
+        if NOTE_LINE.match(lines[i]) or NOTE_LINE2.match(lines[i]):
             lines = lines[:i]
             break
     return lines
@@ -309,20 +310,20 @@ def build(pages_text, lang):
     after a line that closes a sentence, and the item starts (headings and marks)."""
     s, heads, starts = "", [], []
     for printed, text in pages_text:
-        prev_end = True
+        prev_end, blank = True, True
         for raw in strip_page(text, printed):
             line = raw.strip()
             if not line:
-                prev_end = True
+                blank = True
                 continue
             pos = len(s)
             if lang == "zh":
                 m = ZH_HEAD.match(line)
-                if m and prev_end:
+                if m and (prev_end or blank):
                     mo = int(m.group(1).translate(DIGITISH)) if m.group(1) else None
                     heads.append((pos, mo, int(m.group(2).translate(DIGITISH))))
                     starts.append(pos)
-                elif prev_end and ZH_MARK.match(line):
+                elif prev_end and (blank or ZH_MARK.match(line)):   # a new paragraph, or a mark: a new item
                     starts.append(pos)
                 piece = re.sub(r"\s", "", line)
             else:
@@ -338,7 +339,7 @@ def build(pages_text, lang):
                 else:
                     piece += " "
             s += piece
-            prev_end = line[-1] in END
+            prev_end, blank = line[-1] in END, False
     return Page(s, heads, starts, lang)
 
 
@@ -686,22 +687,26 @@ def distinct(terms):
 
 
 def locate(pg, lo, hi, terms, diary):
-    """{id: sorted unit indexes holding its counted terms} for the ids found (STYLE 5)."""
+    """{id: sorted unit indexes holding its counted terms} for the ids found (STYLE 5). A term counts where every
+    place it stands in the day's part is in one unit (the item is found once); an entry is found by two terms, or by
+    one of three or more Chinese characters from its line, or of four or more from anywhere (in English, a quoted
+    run of three words)."""
     bounds = units(pg, lo, hi, diary)
     out = {}
     for i, ts in terms.items():
         hit = []
-        for t, w in ts.items():
+        for t, tier in ts.items():
             occ = find_all(pg.s, t, lo, hi)
-            if len(occ) == 1:
-                hit.append((occ[0], t))
-        strong = any(len(re.findall("[" + CJK + "]", t)) >= 4 or (pg.lang == "en" and t.count(" ") >= 2)
-                     for _, t in hit)
-        # terms counted once a place: a term held within another counted one says nothing more
-        names = {t for _, t in hit}
+            us = {bisect.bisect_right(bounds, p) - 1 for p in occ}
+            if len(us) == 1:
+                hit.append((us.pop(), t, tier))
+        names = {t for _, t, _ in hit}
         kinds = {t for t in names if not any(t != u and t in u for u in names)}
+        strong = any((n >= 4 or (n >= 3 and tier == 1)) for _, t, tier in hit
+                     for n in [len(re.findall("[" + CJK + "]", t))]) or any(
+            pg.lang == "en" and t.count(" ") >= 2 for _, t, _ in hit)
         if len(kinds) >= 2 or strong:
-            out[i] = sorted({bisect.bisect_right(bounds, p) - 1 for p, _ in hit})
+            out[i] = sorted({u for u, _, _ in hit})
     return out
 
 
