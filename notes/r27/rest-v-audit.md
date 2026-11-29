@@ -69,7 +69,7 @@ The reader's reading of MacFarquhar's notes holds in every case I checked. Each 
 
 ## What waits
 
-These would go to a Sonnet reader, then an audit. Under ruling 90 (Nov. 29), R27's remaining work goes to no reader, so they wait with none assigned. Each stands in its entry as a Check:
+These would go to a Sonnet reader, then an audit. Under ruling 90 (Nov. 29), R27's remaining work goes to no reader, so they wait with none assigned. Most stand in their entries as Checks:
 
 - The *Jiaoyu nianjian*, 237: does it name Mao's approval of Sept. 15, or only the Standing Committee's?
 - Cong Jin, 494: does it give the passage on Peng Dehuai, or only the interjection? The *Zhongyao wenxian*, XIV, 378–384: does it print Mao's insertion of June 11?
