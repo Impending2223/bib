@@ -255,13 +255,13 @@ def block(key, links=None):
         rows.append(f'<tr id="{rid(key, st)}"><td><span title="{esc(state_name(st))}">{esc(st)}</span></td>'
                     f'<td class="ecs">{cands_html(C, B, v, leader(B, v))}</td><td class="em">{s["votes"]}</td>'
                     f'<td class="eno">{note}</td></tr>')
-    M = C["methods"]
+    M = C.get("methods")                 # none until a reader has read how the delegations were chosen
     src = (f'The Call ({fmt_date(C["call"]["issued"])}), {proc_cite(C, C["call"]["pages"])}; the apportionment '
            f'{page_link(C, C["call"]["table"])}, its total {C["call"]["total"]:,}'
            + (", the sum of the States'" if C["call"]["total"] == total else f"; the States add to {total:,}")
-           + f'. {esc(B["title"])}: {page_link(C, B["table"])}. How and when chosen: '
-           f'<a href="{esc(M["url"])}">{txt(M["cite"])}</a>, read {fmt_date(M["read"])}. '
-           f'Check: {re.sub(r"[*]([^*]+)[*]", r"<i>\1</i>", txt(M["check"]))}.')
+           + f'. {esc(B["title"])}: {page_link(C, B["table"])}.'
+           + (f' How and when chosen: <a href="{esc(M["url"])}">{txt(M["cite"])}</a>, read {fmt_date(M["read"])}. '
+              f'Check: {re.sub(r"[*]([^*]+)[*]", r"<i>\1</i>", txt(M["check"]))}.' if M else ''))
     name = f'{PARTY[p]} National Convention, {y}'
     return (f'<div class="cv">'
             f'<div class="cg el pq" data-cg="pqcv{y}{p}" id="pqcv{y}{p}">'
