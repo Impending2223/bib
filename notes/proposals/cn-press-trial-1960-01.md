@@ -16,7 +16,7 @@ Nov. 29, 2026. *Renmin ribao* and *Cankao xiaoxi*, read from the full Chinese te
 - The largest threads: China's economy (125), agriculture (108), foreign relations (70), South Asia (65), propaganda and culture (60), Indonesia (44), the Soviet Union (40), the anti-Jewish incidents (40).
 - New threads, on your word: Thailand, Malaya, Burma, the Philippines. North Korea goes under Korea, whose statement now reads "Korea: the South's governments, the alliance; the North."
 - A new card: `w.cankao-xiaoxi`.
-- `./bib check`: see the last line of this note.
+- `./bib check`: 0 errors, 1,987 warnings (1,952 before the batch). Not yet built or published: the branch is `ccr-eb159063-f0l6pt`, not `main`.
 
 ## What the audits caught
 
