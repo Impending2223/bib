@@ -46,7 +46,7 @@ STYLE:
     block_open): the day's heading once over the person's entries of the day; a span's, a month's or a loose date's,
     its `when` with its year. No "Cal." pointer. The thread rubric and the rules between entries as on the calendar (and, as
     there, no thread line with its ⟨⟨ ⟩⟩ since Nov. 27, 2026: calsplit.py, STYLE 7), no styling of the page's own (the owner, Nov. 22, 2026, reversing the same day's: "bring
-    the entries on the names pages into complete conformity with the calendar pages").
+    the entries on the names pages into complete conformity with the calendar pages"). A rubric cut short by its dateline opens on a tap, as on the calendar (dateline.SCRIPT; the owner, Nov. 28, 2026: "The ellipsis tap to expand thread titles doesn't appear to work on Names entries").
  8. "Nomination hearings" (the owner's request, Nov. 5, 2026), after "Testimony before Congress": the printed
     hearings on the person's nominations, a line each, by the first day held (linked to the calendar's day within its
     span), the title as printed to "hearing before", linked to govinfo; the committee, Congress and session, and the
@@ -3104,6 +3104,7 @@ def wrap(template, title, main):
         pg = pg.replace("</head>", footnotes.STYLE + "\n</head>", 1)
     if '<div class="day' in pg:          # the calendar's day blocks and datelines (STYLE 9)
         pg = pg.replace("</head>", daybook.STYLE + dateline.STYLE + "\n</head>", 1)
+        pg = pg.replace("</body>", dateline.SCRIPT + "\n</body>", 1)   # the tap that opens a rubric cut short
     return permalink.inject(pg.replace("</body>", CSS + "\n</body>", 1))
 
 

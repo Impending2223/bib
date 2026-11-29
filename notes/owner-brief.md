@@ -1620,3 +1620,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Nov. 28, 2026, about 6:19 pm PT (Saturday), of the comprehensive notes pass.** "We're not dropping the full audit pass. Can we do two trials, blind to one another, to compare the \"fetching and reading allowed\" to the \"fetching and reading disallowed\" passes?"
 
 **Nov. 28, 2026, about 6:30 pm PT (Saturday), of the sequence pass (the default that two acts printed in one item get no link).** "The order within an item counts as a sequence. Another weakest presumption." Then: "Explain the \"things that happened to Chen Yi\" and \"acts abroad\" links defaults. What are these? What do they look little?" and "*look like".
+
+**Nov. 28, 2026, about 6:50 pm PT (Saturday).** "The ellipsis tap to expand thread titles doesn't appear to work on Names entries. Is that true everywhere outside the calendar? Can we fix that?"
