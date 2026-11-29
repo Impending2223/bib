@@ -6,10 +6,10 @@ Work only in the directory you are given, a copy of the repository made for you 
 
 The owner's words (Nov. 29, 2026): "We're not dropping the full audit pass."
 
-Sources: the reader's patch `inbox/2026-11-29-notes-trial-A2.yaml` and note `notes/notes-pass/trial-A2-1960-02.md`; the rows `notes/notes-pass/rows-1960-02.tsv`; the entries; and the pages, which you may fetch and read (the copies on the owner's Drive by their book-check files; records online).
+Sources: the reader's patch `inbox/2026-11-29-notes-trial-A2.yaml` and note `notes/notes-pass/trial-A2-1962-05.md`; the rows `notes/notes-pass/rows-1962-05.tsv`; the entries; and the pages, which you may fetch and read (the copies on the owner's Drive by their book-check files; records online).
 
 Assignment:
 1. Audit every op against the record: each word added to a line, each rewording, each new entry and the cite moved to it, each name tag. Read every page that any op rests on, and every page the reader's note says it read; strike what the record does not bear; correct in place.
 2. Read every entry of the rows the reader left unchanged, and say in your note which ones it should have changed and how; make those changes only where they rest on what the reader read (an audit makes no first reading; CLAUDE.md, "Models for reading and auditing"); list the rest as missed.
-3. `./bib patch-check` in the foreground with the Bash tool's longest timeout (600000 ms) until 0 errors. Write `notes/notes-pass/trial-A2-1960-02-audit.md`: ops held, corrected, struck; entries missed; errors of fact. Plain everyday prose; a paragraph or a list item is one line (no hard wraps).
+3. `./bib patch-check` in the foreground with the Bash tool's longest timeout (600000 ms) until 0 errors. Write `notes/notes-pass/trial-A2-1962-05-audit.md`: ops held, corrected, struck; entries missed; errors of fact. Plain everyday prose; a paragraph or a list item is one line (no hard wraps).
 4. Read no file whose name holds "trial" except this brief, the reader's brief, and the reader's two outputs. Change nothing outside the patch. Do not merge, build, commit or push. Scratch files in a new empty directory of your own under /tmp, deleted before you report. Before you report, stop every watch and background command you started; report once, and then end.
