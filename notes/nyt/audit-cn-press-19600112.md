@@ -10,7 +10,7 @@ The span is the owner's for this batch (Nov. 29, 2026: "Include events from Janu
 
 ## The patch now
 
-The patch holds 162 new entries and 4 additions of words to entries claimed by other patches, and patch-check shows 0 errors. The reader's patch had 148 new entries. I took out 2 that other patches already hold, and added 16.
+The patch holds 194 new entries and 4 additions of words to entries now in the tree, and patch-check shows 0 errors. The reader's patch had 148 new entries. I took out 2 that the tree now holds and added 48: 16 missed items and split acts, 9 news photographs, and 23 planned acts (below).
 
 ## Items the reader missed, now added
 
@@ -31,9 +31,9 @@ The patch holds 162 new entries and 4 additions of words to entries claimed by o
 
 ## Events the calendar or another patch already holds
 
-- The Soviet rocket announcement: the reader's `cal.1960-01-08.space` was the same event as `cal.1960-01-07.soviet-union` in the patch for Jan. 10. I took ours out. What this paper adds goes in as an `add-words` on that entry: the rocket flies without its last stage, and ships and planes are warned off for 30 days. Patch-check refuses a link to an entry another patch claims. So I took out the reactions' "See" links to it. The merger should add "See [[cal.1960-01-07.soviet-union]]" to the reactions once that patch lands.
-- Semarang: the reader's `cal.1960-01-10.indonesia` is the incident of `cal.1960-01-08.indonesia-3` in the patch for Jan. 10. Both reports are Antara's, about the same city and the same week. I took ours out and added the stones and the nine arrests to that entry.
-- Nehru's news conference of Jan. 8: the patch for Jan. 10 has it as `cal.1960-01-08.south-asia-4`. Its ledger claim was gone when I last checked, and patch-check then refused additions to it. So I kept our entry (`cal.1960-01-08.south-asia-3`) and mended it: "I am afraid it will come off" is now "it will probably come off" (恐怕会实现). Its note asks the merger to combine the two if both land.
+- The Soviet rocket announcement: the reader's `cal.1960-01-08.space` was the same event as `cal.1960-01-07.soviet-union` (the patch for Jan. 10, since merged). I took ours out. What this paper adds goes in as an `add-words` on that entry: the rocket flies without its last stage, and ships and planes are warned off for 30 days. That patch has since merged, so the 13 reactions again point back to it with "See [[cal.1960-01-07.soviet-union]]".
+- Semarang: the reader's `cal.1960-01-10.indonesia` is the incident of `cal.1960-01-08.indonesia-3`, now in the tree. Both reports are Antara's, about the same city and the same week. I took ours out and added the stones and the nine arrests to that entry.
+- Nehru's news conference of Jan. 8: the audit of Jan. 10 dropped its own entry (`cal.1960-01-08.south-asia-4`) in favour of ours, `cal.1960-01-08.south-asia-3`, and sends its further words there by `add-words`. I kept ours and mended it: "I am afraid it will come off" is now "it will probably come off" (恐怕会实现).
 - Durdin's report: this is the paper's one cite of an entry already in the tree, `cal.1960-01-06.china-foreign`. The reader's `check` op named no disagreement. The paper's figures are something the page adds, not a reading that differs. So I made it a second `add-words`.
 - Montgomery: the merged tree has his New Delhi remarks of the evening of Jan. 8 (`cal.1960-01-08.china-4`). UPI says he spoke "yesterday," which gives Jan. 9. I kept our entry and added a Check that names the Jan. 8 report. I also took out "tells reporters in London" and the place, because the item gives neither.
 - None of these is in the tree or the ledger, and each is entered once: the State of the Union reactions (Moscow radio, Khokhlov in *Izvestia*, Alsop, the *Times* editorials of Jan. 7 and 9), Truman at Phoenix, Macmillan at Accra on Jan. 9 and 10, and the *Times* editorial of Jan. 8. Macmillan's earlier days in Ghana are in the tree on Jan. 6 and in the patch for Jan. 10 on Jan. 8.
@@ -66,7 +66,8 @@ The patch holds 162 new entries and 4 additions of words to entries claimed by o
 
 ## Threads moved (the owner, Nov. 29, 2026: "New threads for Thailand and Malaya. North Korea is part of the Korea thread.")
 
-- To `thailand`, with `also: defense`: the Thai–U.S. mine exercise (`cal.1960-01-08.defense`), the SEATO exercise at Rayong (`cal.1960-01-08.defense-2`), and Sarasin's statement on the SEATO Council (`cal.1960-01-05.defense`). The coordinator's message placed Sarasin's statement under `malaya`. I filed it under `thailand`, because Sarasin is Thai and spoke at Bangkok, and nothing in it is Malayan. The merger can move it if the coordinator meant otherwise.
+- To `thailand`, with `also: defense`: the Thai–U.S. mine exercise (`cal.1960-01-08.defense`), the SEATO exercise at Rayong (`cal.1960-01-08.defense-2`), and Sarasin's statement on the SEATO Council (`cal.1960-01-05.defense`). The coordinator first placed Sarasin's statement under `malaya`, then agreed that `thailand` is right: Sarasin is Thai and spoke at Bangkok. The two planned exercises below are filed under `thailand` too.
+- To `burma` (the owner, Nov. 29, 2026: "Create new threads for Burma and the Philippines."), with `also: china-foreign`: the border patrol, `cal.1960-01-08.south-asia-8`. No item of the day is Philippine.
 - To `malaya`, with `also: jewish-diaspora, press-and-broadcasting`: the *Malay Mail* editorial (`cal.1960-01-05.jewish-diaspora`).
 - To `korea`: the two *Rodong Sinmun* pieces, `cal.1960-01-10.japan-and-korea-treaty-3` (also `japan-and-korea-treaty`) and `cal.1960-01-09.china-foreign-4` (also `china-foreign`, `south-asia`).
 - The ids are unchanged. The tree already has ids whose thread differs from the entry's.
@@ -79,12 +80,28 @@ The patch holds 162 new entries and 4 additions of words to entries claimed by o
 - The Franco–Tomás meeting: held as an entry (R50).
 - The names with no name entry stay untagged. These are Ōno, Toki, Khokhlov, Verner, Wandel, Watkinson, Green, Siauw Giok Tjhan, Namboodiripad, Franco, Tomás, Moniz, Dahanayake and Garstecki. The Checks on Ōno and Green name the likely persons, which is all R4 allows. The *Herald Tribune*'s Alsop keeps "Check: which Alsop." Humphrey is named only inside UPI's guess about the rocket, so he is not tagged.
 - The duplicate flags: patch-check flags every pair of entries in one thread on one day. I read each flagged pair against the items and the other patches' claims. All are distinct acts except the two taken out above and the Nehru pair. Each Nehru entry gives the press conference from a different paper, and the note asks the merger to combine them.
-- Scheduled events in the future (the Kabuki of Feb. 15, Montgomery in May, Macmillan in Italy Mar. 22–24, Adenauer in Rome Jan. 19, the exercises of Jan. 18 and Jan. 28, the SEATO Council of May 23, Mazowsze's performances from Jan. 25): each is in the line of the announcement that dates it. I did not add a separate entry for the event itself. The audit of Jan. 6 did add such entries. The owner may rule which way.
+- Planned acts: an announcement and the act it announces are two events (CLAUDE.md; R17). So each planned act an item dates now has its own entry, on its own day or month. Each says "Check: that it took place as announced." and points back to its announcement with "See [[id]]". There are 23: the Japanese rallies of Jan. 14 and 16, the Thai–U.S. mine exercise (Jan. 18–23), the SEATO exercise at Rayong (from Jan. 28), the SEATO Council at Washington (May 23), Mazowsze in China (Jan. 25), the Japanese academic delegation (early March), the Kabuki at Peking (Feb. 15), the Japanese writers (May), the Japanese modern theater (late summer, set to late August with a Check), the National Assembly at Taipei (Jan. 20), Khrushchev in India (February), Nasser in Brazil (May), Naim at Rawalpindi (Jan. 10), Adenauer in Rome (Jan. 19), the Kerala election (Feb. 1), Nehru in Kerala (Jan. 18), Desai and Patil in Kerala (the second week of January), Ceylon's general election (March), Macmillan in Italy (Mar. 22–24), the Taiwan Railway's second staff cut (by the end of May), and Czechoslovakia's reorganization of its regions and its elections (both in 1960).
+- Planned acts the tree already holds as events got no second entry: the treaty signed at Washington on Jan. 19, Montgomery in China from May 24, Khrushchev at Jakarta on Feb. 18, the Ten-Nation Committee from Mar. 15, and the summit of May 16. Kishi's Shizuoka meeting of Jan. 10 is also already in the tree.
+- Not entered: plans with no date of their own, such as the Mazowsze stop in North Korea, the U.S. ships' call at Bangkok, and the exhibitions. Also not entered: production targets for the year, such as Xinding's 1960 plan and Albania's 1960 targets. These are goals, not acts.
 
 ## Passed over, checked
 
-These were rightly passed over (R18): the coal-shoveling song, the cartoon, the Xihe dagu story, the Guilin essay, the Mongolian painting, the skating records and the ice meet, and the Xinjiang winter photographs. The news photographs' captions were passed over, as in the audit of Jan. 6. These are Hu Shiyao's tool, the Anshan furnace repair, the Guiyang savers, the Shenqiu work sheds, the Miyun gathering, and the Guishan carts. The owner may want them as entries.
+These were rightly passed over (R18): the coal-shoveling song, the cartoon, the Xihe dagu story, the Guilin essay, the Mongolian painting, the skating records and the ice meet, and the Xinjiang winter photographs. These were also passed over: the paper-cut on page 8 and the Mongolian painting, both works of art; and the photographs of children playing in the Xinjiang snow, which are recreation with no political trace.
+
+## The news photographs
+
+Following another audit is no ground for passing an item over (R0). So I ruled each caption by R5, R15a and R18. A caption that reports an act or a present condition is now an entry dated by the paper, "By Jan. 12" (or "By Jan. 9" for the Cuban one, printed with the Havana dispatch of that day), with "Check: the day". There are 9:
+- Hu Shiyao's tool (`cal.1960-01-12.china-economy-7`).
+- The Anshan furnace repair (`-8`).
+- The Guiyang savers (`-9`).
+- The Shenqiu work sheds (`cal.1960-01-12.china-agriculture-15`).
+- The Miyun gathering (`-16`).
+- The Guishan carts (`-17`).
+- Albania's cotton industry (`cal.1960-01-12.comecon-2`).
+- The Echeverría student militia regiment (`cal.1960-01-09.cuba-3`).
+- The Japanese joint exercise under U.S. advisers (`cal.1960-01-12.japan`).
+The tractor photograph belongs to its article's entry. The diagrams belong to theirs.
 
 ## Fit to merge
 
-Yes. Patch-check shows 0 errors. The 252 warnings are the duplicate flags read above and the polity tags patch-check prints. The merger should land the patch for Jan. 10 first, so that the `add-words` on its entries apply. It should then add the "See" links named above and settle the Nehru pair.
+Yes. Patch-check shows 0 errors. The 293 warnings are the duplicate flags read above and the polity tags patch-check prints. The entries that the four `add-words` go to are now in the tree.
