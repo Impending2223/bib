@@ -21,6 +21,7 @@ The calendar's notes said these things about the copy read; by the rule against 
 
 - `cal.1965-01-12.china-leadership-3`: "and not read here from the image".
 - `cal.1965-12-07.china-leadership-2`: "; the names read from the page image only for Qu Qiyu and the first group".
+- `cal.1965.china-leadership-10`: "beside the text, read here from the page image only for "No need to copy Stalin."" became "beside the text." (the Wengao, XVIII, 196–98; moved here by the audit, Nov. 29, 2026, from the zedong-jianguo-yilai-mao-zedong book check).
 - `cal.1967-02-09.china-leadership`: "; read on the page image"; ", read on the page image".
 - `cal.1967-02-09.china-seizures`: "; read on the page image".
 - `cal.1967-02-11.china-leadership`: "; read on the page image".

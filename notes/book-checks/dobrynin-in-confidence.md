@@ -145,4 +145,6 @@ Not borne out: none. Doubtful, for the owner: the other rows of this table marke
 
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
-- `cal.1968-11-26.testing-missile-talks`: added "Times Books paperba"; added "k"; "py" became "f"; added "the fi"; added "st"; "a"; "N" became "iti"; "v. 4, 2026" became "n".
+- `cal.1966-10-10.soviet-union`: "the copy read Nov. 4, 2026 (Times Books, paperback of the first edition)" became "the Times Books paperback of the first edition" (moved here by the audit, Nov. 29, 2026, from the gibbons-u-s-government-and book check).
+- `cal.1968-03-31.soviet-union`: "the copy read Nov. 4, 2026 (Times Books, paperback of the first edition)" became "the Times Books paperback of the first edition" (moved here by the audit, Nov. 29, 2026, from the johnson-white-house-diary book check).
+- `cal.1968-11-26.testing-missile-talks`: "the copy read Nov. 4, 2026" became "the Times Books paperback of the first edition" (the edition the copy read Nov. 4, 2026 was, as the two other Dobrynin checks give it).

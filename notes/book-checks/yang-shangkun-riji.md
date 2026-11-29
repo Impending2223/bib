@@ -1192,6 +1192,7 @@ Opus audit of patch `2026-11-19-b15c-yang-1965` (printed II, 501–695, Jan. 22�
 
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
+- `cal.1960-09-19.china-leadership-7`: ", read from the OCR only" (moved here by the audit, Nov. 29, 2026, from the book check of the 2001 edition).
 - `cal.1961-01-06.china-leadership-8`: "; the OCR's 陈鹿章 read 陈麒章 on the page".
 - `cal.1961-01-19.china-leadership-3`: "; the OCR's 李颜伯 read 李颉伯 on the page".
 - `cal.1961-02-03.china-leadership-5`: "; the line opening p. 651 dropped by the OCR, read on the page".
@@ -1200,7 +1201,7 @@ The calendar's notes said these things about the copy read; by the rule against 
 - `cal.1961-02-27.china-leadership-7`: "; the OCR's 暗中 for the title's first characters".
 - `cal.1961-03-10.china-leadership-4`: "; the OCR's 子薪, 疲人 read 子荣, 波人 on the page".
 - `cal.1961-03-29.china-leadership-5`: "; the day's heading lost in the OCR, read on the page".
-- `cal.1961-05-15.china-leadership-5`: "; the OCR's 刘着春 for the name".
+- `cal.1961-05-15.china-leadership-5`: "; the OCR's 刘着春 for the name"; and in the Check, "the page has 刘着春 in the OCR" became "the page has 刘着春 (uncertain)" (the audit, Nov. 29, 2026).
 - `cal.1961-05-19.china-leadership-4`: "; the OCR's 漳涛 read 澜涛 on the page".
 - `cal.1961-07-10.china-leadership-9`: "; the OCR's 汉久 read 冯铉 on the page".
 - `cal.1961-07-12.china-leadership-6`: "; the OCR's 贰钢 read 鞍钢 on the page".
@@ -1213,6 +1214,9 @@ The calendar's notes said these things about the copy read; by the rule against 
 - `cal.1961-11-03.china-leadership-5`: "; the OCR's 奈劳 read 慰劳 on the page".
 - `cal.1961-11-13.china-leadership-3`: "; the OCR's 张萌寿 read 张荫吾 on the page".
 - `cal.1961-11-29.china-leadership-3`: "; the OCR's 替 for 赫 here and elsewhere".
+- `cal.1962-01-23.china-leadership`: "read on the image of" (moved here by the audit, Nov. 29, 2026, from the book check of the 2001 edition).
+- `cal.1962-03-21.china-leadership-3`: "read on the image of" (moved here by the audit, Nov. 29, 2026, from the book check of the 2001 edition).
 - `cal.1962-12-07.china-leadership-2`: ", read on the image".
-- `cal.1963-05-21.china-leadership-4`: "(the OCR's number and character are doubtful)".
+- `cal.1963-05-21.china-leadership-4`: "(the OCR's number and character are doubtful)" became "(a number and a character uncertain)" (the audit, Nov. 29, 2026).
+- `cal.1964-12-08.china-leadership-6`: "Check: the rest of his report and the days after: the copy lacks printed pp. 451–500." became "Check: the rest of his report and the days after (printed pp. 451–500)." (moved here by the audit, Nov. 29, 2026, from the book check of the 2001 edition).
 - `cal.1965-12-05.china-leadership-5`: "; the OCR reads 小向, the page 小阎".

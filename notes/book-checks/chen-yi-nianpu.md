@@ -375,5 +375,5 @@ Opus audit of patch `2026-11-21-b15b-chenyi-6` (printed 1191–1215, June 12, 19
 
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
-- `cal.1964-10-04.china-leadership-6`: "(OCR)".
+- `cal.1964-10-04.china-leadership-6`: "(OCR)" became "(uncertain)" (the audit, Nov. 29, 2026).
 - `cal.1967-06-16.china-leadership-3`: "(image read)".

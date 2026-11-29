@@ -870,12 +870,12 @@ The calendar's notes said these things about the copy read; by the rule against 
 
 - [w.macv-command-history-1964] `cal.1964-01.vietnam-5`: "; the OCR reads "January 1965", the paragraph treating 1964".
 - [w.macv-command-history-1964] `cal.1964-03.vietnam-3`: ", as the OCR reads "Chatman of the Military"".
-- [w.macv-command-history-1964] `cal.1964-05.vietnam-force-levels`: "or "the H6th" (OCR)".
+- [w.macv-command-history-1964] `cal.1964-05.vietnam-force-levels`: "or "the H6th" (OCR)" became "(uncertain)" (the audit, Nov. 29, 2026).
 - [w.macv-command-history-1964] `cal.1964-07-20.vietnam-operations`: "Check: the chronology's entry is queried in the margin of the copy read.".
 - [w.macv-command-history-1964] `cal.1964-07.vietnam-4`: "(the OCR reads "July 1966")".
-- [w.macv-command-history-1964] `cal.1964-09-26.vietnam-air-war`: ". Check: "AGM-12B" (the OCR reads "AGM-128")".
+- [w.macv-command-history-1964] `cal.1964-09-26.vietnam-air-war`: " (the OCR reads "AGM-128")" (the Check on "AGM-12B" kept by the audit, Nov. 29, 2026).
 - [w.macv-command-history-1964] `cal.1964-11.vietnam-saigon-4`: "(the OCR reads "November 1")".
-- [w.macv-command-history-1964] `cal.1964-12-26.vietnam`: "Check: "Đức Hòa" (the OCR garbled).".
+- [w.macv-command-history-1964] `cal.1964-12-26.vietnam`: " (the OCR garbled)" (the Check on "Đức Hòa" kept by the audit, Nov. 29, 2026).
 - [w.macv-command-history-1965] `cal.1965-06.vietnam-force-levels-3`: "(the copy reads "&taluna")".
 - [w.macv-command-history-1965] `cal.1965-09-16.vietnam-force-levels`: "the copy:".
 - [w.macv-command-history-1967] `cal.1967-01-13.vietnam-2`: "read off the page image".

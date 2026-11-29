@@ -2,7 +2,8 @@
 # Seeded by tools/vis/seed.py (its STYLE 1: who is whose); kept by hand after. A hand row: `hand: true`.
 # names: a name tag's key -> {polity, basis} (or a list of {polity, from, until} where office or allegiance
 # changes); places: a tag -> its polities (`state:*` every State); threads: a slug -> its polities (a subthread
-# not listed takes its parent's). `?`: not known; `doubtful`: a ruling wanted.
+# not listed takes its parent's). `?`: not known; `doubtful`: a ruling wanted. `region: true`: a regional grouping, whose
+# nations are not lent to its entries' "Places:" line or the nation pages (owner-rulings 102).
 
 # Top level (§2): us, ussr, prc, fr, de, uk; the rest under Other; org: an organization (§2: no polity by default).
 polities:
@@ -137,11 +138,12 @@ polities:
   zm: {name: 'Zambia', tag: 'ZM', aliases: [zambia]}
 
 threads:
-  africa: {polities: [us], doubtful: 'Africa apart from the Congo: many states; to re-pot by state'}
+  africa: {polities: [us], region: true, doubtful: 'Africa apart from the Congo: many states; to re-pot by state'}
   africa-algeria-morocco: [dz, ma, us]
   africa-rhodesia: [uk, rh, us]
   africa-wheelus: [ly, us]
   alabama: [us]
+  comecon: {polities: [], region: true}
   american-indians: [us]
   canada: [ca]
   mongolia: [mn]
@@ -196,7 +198,7 @@ threads:
   elections-1976: [us]
   specials: [us]
   electoral-college: [us]
-  europe-and-the-alliance: {polities: [us, uk, fr, de], doubtful: 'the Western Alliance, to be re-potted (the spec §4: a proposal follows)'}
+  europe-and-the-alliance: {polities: [us, uk, fr, de], region: true, doubtful: 'the Western Alliance, to be re-potted (the spec §4: a proposal follows)'}
   europe-and-the-alliance-britain: [uk]
   europe-and-the-alliance-federal-republic: [de]
   europe-and-the-alliance-france: [fr, us]
@@ -215,7 +217,7 @@ threads:
   indonesia: [id, us]
   intelligence: [us]
   japan: [jp, us]
-  japan-and-korea-far-east: [jp, rok, roc, ph, us]
+  japan-and-korea-far-east: {polities: [jp, rok, roc, ph, us], region: true}
   jobs-and-wages: [us]
   robert-kennedy: [us]
   king: [us]
@@ -228,7 +230,7 @@ threads:
   labor: [us]
   labor-disputes: [us]
   laos: [la, us, drv]
-  latin-america: {polities: [us], doubtful: 'the hemisphere: many states; to re-pot by state'}
+  latin-america: {polities: [us], region: true, doubtful: 'the hemisphere: many states; to re-pot by state'}
   latin-america-dominican-republic: [do, us]
   latin-america-trip: [us, br, ar, cl, uy]
   latin-america-panama: [pa, us]
@@ -237,7 +239,7 @@ threads:
   march-on-washington: [us]
   mayors: [us]
   medicare: [us]
-  middle-east: {polities: [us, il, uar], doubtful: 'the region: to re-pot by state'}
+  middle-east: {polities: [us, il, uar], region: true, doubtful: 'the region: to re-pot by state'}
   middle-east-dimona: [il, us]
   middle-east-iran-arms: [ir, us]
   middle-east-iran-oil: [ir, us]
@@ -263,7 +265,7 @@ threads:
   school-aid: [us]
   desegregation-schools: [us]
   sit-ins: [us]
-  south-asia: [in, pk, us]
+  south-asia: {polities: [in, pk, us], region: true}
   south-carolina: [us]
   soviet-union: [ussr, us]
   soviet-union-leadership: [ussr]

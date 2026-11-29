@@ -341,8 +341,8 @@ def where(series, lst, e):
             named_nations |= set(_row_polities(r))
     date = vis.iso(e.get("date")) or "1960-01-01"
     addr, _, _, basis = vis.address(lst, e, None, date)
-    if basis == "thread" and (there["nation"] or named_nations):
-        addr = []                       # a place of its own says where it is; its threads' nations do not (STYLE 2)
+    if basis == "thread":
+        addr = [] if (there["nation"] or named_nations) else lent(lst, e)   # a place of its own says where it is (STYLE 2)
     tagged["nation"] = {q for p in addr if not vis.is_org(p) for q in _fold(p)} | named_nations
     return {"there": there, "tagged": tagged, "named": named}
 
@@ -353,6 +353,28 @@ def _vn_units():
         from . import vnmap
         _C["vn-units"] = {k: str(u.get("name") or k) for k, u in vnmap.units().items()}
     return _C["vn-units"]
+
+
+def lent(lst, e):
+    """The nations an entry's threads lend it (STYLE 2): each thread's register row, or its nearest ancestor's, as
+    vis.thread_polities finds it; a row marked `region: true` (Europe and the Alliance, Comecon, Latin America ...)
+    lends none, nor does a subthread with no row of its own under it. The owner, Nov. 28, 2026: "They're just regional
+    groupings, not 'matters that concern all member nations.'" (owner-rulings 102)."""
+    from . import vis
+    T = vis.polities()["threads"]
+    out = []
+    for slug in [e.get("thread")] + store.as_list(e.get("also")):
+        for s in (lst.thread_line(slug) if lst is not None else [slug]):
+            v = T.get(s)
+            if v is None:
+                continue
+            if isinstance(v, dict) and v.get("region"):
+                break
+            pol = v.get("polities") if isinstance(v, dict) else v
+            if pol:
+                out += [p for p in store.as_list(pol) if p != "?" and not vis.is_org(p)]
+                break
+    return out
 
 
 def gather(series):

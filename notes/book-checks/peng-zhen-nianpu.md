@@ -291,4 +291,4 @@ The calendar's notes said these things about the copy read; by the rule against 
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
 - [w.peng-zhen-nianpu-1902] `cal.1964-02-21.china-leadership-4`: ", read on the image".
-- [w.peng-zhen-nianpu-1902] `cal.1967-11-27.china-leadership-2`: "; no copyright page in the scan".
+- [w.peng-zhen-nianpu-1902] `cal.1967-11-27.china-leadership-2`: "; no copyright page in the scan" became "; marking not seen" (the audit, Nov. 29, 2026; R27).

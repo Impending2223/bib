@@ -11,6 +11,6 @@ Read Nov. 28, 2026, on the page images (reader of `notes/briefs/r27-copyright-pa
 
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
-- `cal.1963-09-13.china-2`: "(the OCR's)".
+- `cal.1963-09-13.china-2`: "(the OCR's)" became "(uncertain)" (the audit, Nov. 29, 2026).
 - `cal.1964-05-08.china-leadership`: "is read from the image".
-- `cal.1964-11-08.china-leadership-3`: "image of printed p. 372 is damaged below the"; "lines of this item; the" became "pa"; "es"; added "."; "is" became "The"; "ad" became "st,"; "fr"; "m" became "n"; "'s first lines"; "which"; added "s"; "The first part is read from the clear lines only.".
+- `cal.1964-11-08.china-leadership-3`: "Check: the image of printed p. 372 is damaged below the first lines of this item; the rest of the cable is read from p. 373's first lines, which say that ... The first part is read from the clear lines only." became "Check: the first part of the cable. The rest, on p. 373, says that ..."

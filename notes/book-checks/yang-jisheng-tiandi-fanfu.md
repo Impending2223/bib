@@ -485,4 +485,4 @@ The audits' rule that "a condition â€” a share, a prevalence, a habit, a count â
 
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
-- `cal.1967-05-13.china-leadership-3`: ", read on the page image".
+- `cal.1967-07-13.china-leadership-2`: "(page image read)" (Yang, I, 324 n.20; moved here by the audit, Nov. 29, 2026, from the mao-zedong-sixiang-wan-n-d book check).

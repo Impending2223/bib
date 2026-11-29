@@ -317,9 +317,3 @@ R18, outside the span: 288 n.18 | Apr. 18, 1970 | Kang Sheng's speech to the Par
 **Counts after.** 83 adds (83 − 1 + 1), 75 cites, 71 to-check, 19 checks, 3 variants, 16 edits; 41 witness rows and 245 edges unchanged; 41 cards unchanged. Ledger: 1 released (`cal.1969-03.china-leadership-6`), 1 claimed (`cal.1969.china-leadership-41`); 83 claims, all used.
 
 **Doubts.** (1) The internal-printing rulings rest on the Bibliography's form and the book's words, not on the copyright pages; a reader with the volumes should confirm 内部 marks. (2) The tree's September "all-army war preparation conference" entry (from the Wengao's note, from a summary of Dec. 31, 1969), the Sept. 22 conference Zhou addressed, and the book's Military Commission conference of Sept. 25–27 may be one meeting; the tree also holds an all-army war preparation conference of Dec. 11–23. (3) The six speeches and statements of Apr. 14 stand as parentheticals on the session's entry; its `c` does not name them, and a later edit might list them as the session's matters. (4) Chen Boda's visits to Maojiawan "in the second half of 1969" (300) stay a lead: the book's "apparently" governs the sentence.
-
-## Copy details moved from entry notes, Nov. 28–29, 2026
-
-The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
-
-- `cal.1967-07-22.china-leadership-4`: ", read on the page image".

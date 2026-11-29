@@ -141,4 +141,4 @@ Patch `inbox/2026-11-05-mil2-shulimson.yaml` (patch `mil2-shulimson`): 37 ops, 3
 
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
-- `cal.1962-06-01.vietnam-operations`: "OCR's".
+- `cal.1962-06-01.vietnam-operations`: "the OCR's dates unclear" became "and their dates" (the audit, Nov. 29, 2026).

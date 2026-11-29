@@ -1203,5 +1203,5 @@ The calendar's notes said these things about the copy read; by the rule against 
 
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
-- `cal.1965-08-05.vietnam-hanoi`: "; the volume's text, as the PDF holds it, ends at 710"; "C" became "To c"; "the PDF ends at p. 710, mid-document;"; "not read".
+- `cal.1965-08-05.vietnam-hanoi`: "; the volume's text, as the PDF holds it, ends at 710" (after "appendix"); and "Check: the PDF ends at p. 710, mid-document; the rest of the resolution not read." became "To check: the rest of the resolution."
 - `cal.1968-02-04.vietnam-hanoi`: "(folios as the copy prints them)".

@@ -137,9 +137,3 @@ Audited against the same copy (the Wilson Center PDF, fetched afresh; printed = 
 **Left for the owner or a later pass.** `cal.1965-12-20.china-leadership` and `-2` are one reception entered twice (in the tree; `./bib combine`). `cal.1965-10-06.china-leadership` (six talks, Oct. 6–11, 1965) and `cal.1968-11-13.china-leadership` (three talks) are still spans of several talks. Nguyen Vu Tung's essay notes on pp. 49–50 and 57 other than n.64 (dated talks, Chen Jian, Luu Van Loi, Nguyen Khac Vien) are not registered. The Cambodia leads (Samlaut, early 1967; the bombing of eastern Cambodia from Mar. 18, 1969) stay leads.
 
 **Leads added.** The *Mao Zedong waijiao wenxuan* (1994) may print other talks of Mao's in the span (docs. 1, 2, 3, 9, 13, 26): not checked, and it would lower their Made public. Chen Jian, "China's Involvement in the Vietnam War, 1964–69" (1995; the essay's 49 n.62) may print the Liu–Lê Duẩn talk of Apr. 8, 1965 before 1998: not checked.
-
-## Copy details moved from entry notes, Nov. 28–29, 2026
-
-The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
-
-- [w.77-conversations-between-chinese] `cal.1968-02-07.china-leadership-2`: ", read on the page image".
