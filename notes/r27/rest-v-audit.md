@@ -69,7 +69,7 @@ The reader's reading of MacFarquhar's notes holds in every case I checked. Each 
 
 ## What waits
 
-For a Sonnet reader, then an audit:
+These would go to a Sonnet reader, then an audit. Under ruling 90 (Nov. 29), R27's remaining work goes to no reader, so they wait with none assigned. Each stands in its entry as a Check:
 
 - The *Jiaoyu nianjian*, 237: does it name Mao's approval of Sept. 15, or only the Standing Committee's?
 - Cong Jin, 494: does it give the passage on Peng Dehuai, or only the interjection? The *Zhongyao wenxian*, XIV, 378–384: does it print Mao's insertion of June 11?
@@ -80,7 +80,7 @@ For a Sonnet reader, then an audit:
 
 ## For the owner
 
-Defaults taken. Each is recorded as ruling 90 in `notes/owner-rulings.md`.
+Defaults taken. They are recorded as ruling 91 in `notes/owner-rulings.md`.
 
 1. A ministry's document issued to its own system (the Commerce Ministry's draft Hundred Articles, Dec. 25, 1961) counts as "Printed for internal circulation" in its year, as the Party's documents do (rulings 80, 85, 89).
 2. A scholar's text mimeographed and "circulated for opinions" (Zhang Tianrong, May 12, 1981) counts as "Printed for internal circulation".
