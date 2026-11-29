@@ -197,7 +197,7 @@ def test_two_entries_in_one_item_of_a_chronology_are_left():
 # STYLE 6-7: the sweep's links and the hand list
 
 def test_links_from_the_page_and_the_basis():
-    es = [ent(1, "Yang Shangkun ill: enteritis 肠炎.", f"[[{YANG}]], I, 468 (Jan. 6, 1960)"),
+    es = [ent(1, "Yang Shangkun ill: enteritis 肠炎, diarrhea 泻肚.", f"[[{YANG}]], I, 468 (Jan. 6, 1960)"),
           ent(2, "Hu Sheng 胡绳 and others on the *Political Economy* 《政治经济学》.", f"[[{YANG}]], I, 468 (Jan. 6, 1960)"),
           ent(3, "Yang swims, 9 to 10 p.m.", f"[[{YANG}]], I, 468 (Jan. 6, 1960). The words: 夜9时到10时同伯钊一起去游泳 (I, 468)."),
           ent(4, "Zhou Enlai back in Peking.", f"[[{YANG}]], I, 468 (Jan. 6, 1960; Mao's meeting, its own entry)")]
@@ -210,7 +210,7 @@ def test_links_from_the_page_and_the_basis():
 
 
 def test_a_time_against_the_text_sends_the_day_to_the_hand_list():
-    es = [ent(1, "Yang Shangkun ill: enteritis 肠炎, all day.", f"[[{YANG}]], I, 468 (Jan. 6, 1960)",
+    es = [ent(1, "Yang Shangkun ill: enteritis 肠炎, diarrhea 泻肚.", f"[[{YANG}]], I, 468 (Jan. 6, 1960)",
               time="1960-01-06T14:00Z"),
           ent(2, "Hu Sheng 胡绳 and others on the *Political Economy* 《政治经济学》.", f"[[{YANG}]], I, 468 (Jan. 6, 1960)",
               time="1960-01-06T01:00Z")]

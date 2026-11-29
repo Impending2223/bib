@@ -101,6 +101,9 @@ VOLUMES = {
     ("w.chen-yun-nianpu-xiuding", "III"): ("chenyun", 5, "zh"),
     ("w.peng-dehuai-nianpu", None): ("pengdh", 7, "zh"),
     ("w.johnson-white-house-diary", None): ("lbj", 14, "en"),
+    ("w.schlesinger-journals", None): ("schles", 18, "en"),
+    ("w.taking-charge", None): ("taking", 2, "en"),
+    ("w.macmillan-diaries", None): ("macm", 58, "en"),
 }
 KEYS = {v[0]: k for k, v in VOLUMES.items()}
 SETTLE = ("same page", "pages overlap", "the text's date not given")
@@ -269,8 +272,10 @@ DIGITISH = str.maketrans("SOolIZB", "5001128")
 ZH_MARK = re.compile(r"^(?:[会△▲◆◇○●□■◎※]\s|同日|当日|同月|是日|这天|本日)")
 EN_MONTHS = {m: i + 1 for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july",
                                              "august", "september", "october", "november", "december"])}
-EN_HEAD = re.compile(r"^\s*(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)[,.]?\s+([a-z]+)\s+(\d{1,2})\b",
-                     re.I)
+WEEKDAY = r"(?:(monday|tuesday|wednesday|thursday|friday|saturday|sunday)[,.]?\s+)?"
+EN_HEAD = re.compile(r"^\s*" + WEEKDAY + r"([a-z]+)\.?\s+(\d{1,2})\b", re.I)          # Thursday, January 23; February 6
+EN_HEAD_DM = re.compile(r"^\s*" + WEEKDAY + r"(\d{1,2})\s+([a-z]+)\b", re.I)           # 28 March (Macmillan)
+EN_MARK = re.compile(r"^\s*(?:[A-Z][A-Z.'\- ]+ AND [A-Z][A-Z.'\- ]+|\d{1,2}:\d\d\s*[AP]\.\s?M\.)\s*$")
 Page = collections.namedtuple("Page", "s heads starts lang")   # heads: [(pos, month, day)]; starts: item starts
 
 
@@ -321,9 +326,11 @@ def build(pages_text, lang):
                     starts.append(pos)
                 piece = re.sub(r"\s", "", line)
             else:
-                m = EN_HEAD.match(line)
-                if m and m.group(1).lower() in EN_MONTHS:
-                    heads.append((pos, EN_MONTHS[m.group(1).lower()], int(m.group(2))))
+                hd = en_heading(line)
+                if hd:
+                    heads.append((pos,) + hd)
+                    starts.append(pos)
+                elif EN_MARK.match(line):
                     starts.append(pos)
                 piece = re.sub(r"\s+", " ", line)
                 if piece[-1:] in "-¬" and len(piece) > 1 and piece[-2].isalpha():
@@ -333,6 +340,19 @@ def build(pages_text, lang):
             s += piece
             prev_end = line[-1] in END
     return Page(s, heads, starts, lang)
+
+
+def en_heading(line):
+    """(month, day) of an English dated heading (STYLE 3): a weekday and a date, or a date alone on a short line
+    ("February 6", "28 March"); None otherwise."""
+    short = len(line.strip()) <= 26
+    m = EN_HEAD.match(line)
+    if m and m.group(2).lower() in EN_MONTHS and (m.group(1) or short):
+        return EN_MONTHS[m.group(2).lower()], int(m.group(3))
+    m = EN_HEAD_DM.match(line)
+    if m and m.group(3).lower() in EN_MONTHS and (m.group(1) or short):
+        return EN_MONTHS[m.group(3).lower()], int(m.group(2))
+    return None
 
 
 def _month_ok(read, month):
