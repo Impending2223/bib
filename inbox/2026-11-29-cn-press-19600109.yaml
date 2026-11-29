@@ -228,6 +228,8 @@ ops:
       thread: china-army
       c: 'Xinhua: the Army gave over 40 million labor-days to construction in 1959: 102 new or extended works at Anshan, Baotou, Chongqing, Kunming and Sanming steel plants and others; 415 kilometers of railbed and 11,604 of road; 1.2 million truck trips; 5,631 water-works. The Air Force flew 500-plus sorties moving steel-plant equipment and 721 for rain-making and pest spraying in nine provinces.'
       n: '"解放军总政治部向全军发出通知 春节期间开展拥政爱民工作 全军去年为社会主义建设事业作出重大贡献" ("The PLA General Political Department Notifies the Whole Army: Carry Out Support-the-Government, Cherish-the-People Work in the Spring Festival; the Army''s Great Contribution to Socialist Construction Last Year"), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/4/), at 4.'
+      tags:
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-01-09.china-propaganda-3
@@ -404,6 +406,7 @@ ops:
       n: '"蒙德两国政府代表团举行会谈 蒙古党政领导人欢宴德国贵宾" ("Mongolian and German Government Delegations Hold Talks; Mongolian Party and State Leaders Give a Banquet for the German Guests"), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/5/), at 5. Check: the names and titles, from the Chinese. Names: Rau.'
       tags:
       - name:rau-heinrich
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1960-01-07.mongolia-2
@@ -417,6 +420,7 @@ ops:
       - name:tsedenbal
       - name:sambuu
       - name:rau-heinrich
+      - ok:name-untagged
       time_range:
       - 1960-01-07T12:00Z
       - 1960-01-07T15:00Z
@@ -475,6 +479,7 @@ ops:
       n: '"越南准备妥善安置旅泰归侨 胡志明主席访问将安顿归侨的住宅区" ("Vietnam Prepares to Settle the Returning Overseas Vietnamese From Thailand; President Ho Chi Minh Visits the Housing Area for Them"), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/5/), at 5. The words: 7日下午 (5). Check: the Vietnamese names, from the Chinese 阮康, 陈维兴, 陈名宣. Names: Ho Chi Minh.'
       tags:
       - name:ho-chi-minh
+      - ok:name-untagged
       time_range:
       - 1960-01-07T05:00Z
       - 1960-01-07T11:00Z
@@ -1003,7 +1008,9 @@ ops:
       place: hamburg
       thread: china-foreign
       c: 'Wolf Schenke 沃尔夫·沈克, president of the German-Chinese Society of West Germany, publishes a book on China, *The New World Power: China* 《新的世界大国——中国》, in Hamburg (Holsten); it treats the Chinese revolution and Mao Zedong.'
-      n: '"汉堡出版沈克所著「新的世界大国──中国」" ("Hamburg Publishes Schenke''s ''The New World Power: China''"), [*Cankao Xiaoxi* 参考消息, Jan. 9, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/1/), at 1. Check: the day of publication; the German title.'
+      n: '"汉堡出版沈克所著「新的世界大国──中国」" ("Hamburg Publishes Schenke''s ''The New World Power: China''"), [*Cankao Xiaoxi* 参考消息, Jan. 9, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/1/), at 1. Check: the day of publication; the German title. Names: Mao Zedong.'
+      tags:
+      - name:mao-zedong
 - add:
     entry:
       id: cal.1960-01-06.china-foreign-6
@@ -1053,6 +1060,7 @@ ops:
       n: '"“华盛顿邮报”报道：蒋介石对美记者诬蔑我将向印缅“扩张”" ("The Washington Post Reports: Chiang Kai-shek Slanders Us to an American Reporter That We Will ''Expand'' Toward India and Burma"), [*Cankao Xiaoxi* 参考消息, Jan. 9, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/1/), at 1. Check: the day of the interview; the report is an undated Taipei dispatch. Names: Chiang Kai-shek.'
       tags:
       - name:chiang-kai-shek
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1960-01-05.south-asia-12
@@ -1099,7 +1107,6 @@ ops:
       n: '"印尼舆论抗议政府抬高物价和增加税收" ("Indonesian Opinion Protests the Government''s Higher Prices and Taxes"), [*Cankao Xiaoxi* 参考消息, Jan. 9, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/2/), at 2. Check: the name Lemeina, from the Chinese 莱梅纳. Names: Sukarno.'
       tags:
       - name:sukarno
-      - name:djuanda
 - add:
     entry:
       id: cal.1960-01-05.indonesia-4
@@ -1320,9 +1327,6 @@ ops:
       tags:
       - name:radford-arthur-w
       - name:subandrio
-      - name:djuanda
-      follows:
-      - cal.1960-01-04.indonesia-4
 - add:
     entry:
       id: cal.1960-01-06.trade-2
@@ -1495,15 +1499,12 @@ ops:
       thread: japan
       c: From New Year's Day 1960 Japan's official publications are printed in horizontal lines from left to right, by a government order of Nov. 21, 1959; important Government documents will still run in vertical columns, Hong Kong's *Sin Wan Pao* reports.
       n: '"日本刊物今年开始横排" ("Japanese Publications Begin This Year to Be Set Horizontally"), [*Cankao Xiaoxi* 参考消息, Jan. 9, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/4/), at 4.'
-- cite:
+- primary:
     id: cal.1960-01-02.korea
-    item: '"驻南朝鲜美军侮辱妇女的暴行激起抗议浪潮 朝鲜人民要美军立即滚出南朝鲜" ("The U.S. Troops'' Outrage on Women in South Korea Stirs a Wave of Protest; the Korean People Demand That U.S. Troops Get Out at Once"), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/6/), at 6'
+    text: '"驻南朝鲜美军侮辱妇女的暴行激起抗议浪潮 朝鲜人民要美军立即滚出南朝鲜" ("The U.S. Troops'' Outrage on Women in South Korea Stirs a Wave of Protest; the Korean People Demand That U.S. Troops Get Out at Once"), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/6/), at 6.'
 - check:
     id: cal.1960-01-02.korea
     text: 'Check: the *Renmin Ribao* of Jan. 9, 1960 (at 6) puts the head-shaving at Tongduchon 东头川里 near Seoul, by men of the Seventh Division, and names the officer McGenary 麦克盖纳里; the *Times* calls the women prostitutes and names Capt. McEnery.'
-- cite:
-    id: cal.1960-01-07.program
-    item: '"艾森豪威尔向国会提出国情咨文" ("Eisenhower Presents the State of the Union to Congress"), [*Cankao Xiaoxi* 参考消息, Jan. 9, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/3/), at 3 (the message''s other points)'
 - add-words:
     id: cal.1960-01-07.program
     after: end
@@ -1512,47 +1513,40 @@ ops:
 - check:
     id: cal.1960-01-06.defense-6
     text: 'Check: the AP (in *Cankao Xiaoxi*, Jan. 9, 1960, at 3) has the Air Force announce that the Atlas fired Wednesday night flew 6,325 miles and hit its target area near Ascension Island; the *Times* gives the aim as 5,500 miles.'
-- cite:
-    id: cal.1960-01-06.soviet-union-5
-    item: '"国际简讯" ("International Briefs"), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/5/), at 5 (the postponement)'
 - add-words:
     id: cal.1960-01-06.soviet-union-5
     after: end
     words: Italy's Ambassador, Pietromarchi, asks the Soviet Government to agree to the delay, and Moscow announces it officially.
     text: '"国际简讯" ("International Briefs"), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/5/), at 5'
-- cite:
+- primary:
     id: cal.1960-01-06.indonesia
-    item: '"印尼“观察家报”叫嚷对我建议“当心”" ("Indonesia''s Observer Cries ''Beware'' of Our Proposal"), [*Cankao Xiaoxi* 参考消息, Jan. 9, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/1/), at 1 (Subandrio''s calling the proposals constructive)'
-- cite:
+    'on': Subandrio calls them constructive but declines to give details
+    text: '"印尼“观察家报”叫嚷对我建议“当心”" ("Indonesia''s Observer Cries ''Beware'' of Our Proposal"), [*Cankao Xiaoxi* 参考消息, Jan. 9, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/1/), at 1.'
+- primary:
     id: cal.1960-01-06.indonesia
-    item: '"印尼陆军发言人说：西爪哇大部分华侨被迫迁到城市" ("Indonesian Army Spokesman Says Most of West Java''s Overseas Chinese Are Forced to Move to the Cities"), [*Cankao Xiaoxi* 参考消息, Jan. 9, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/1/), at 1 (the further meeting with the Chinese ambassador on Sunday)'
+    'on': another meeting is set for Sunday.
+    text: '"印尼陆军发言人说：西爪哇大部分华侨被迫迁到城市" ("Indonesian Army Spokesman Says Most of West Java''s Overseas Chinese Are Forced to Move to the Cities"), [*Cankao Xiaoxi* 参考消息, Jan. 9, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/1/), at 1.'
 - check:
     id: cal.1960-01-06.indonesia-3
     text: 'Check: Australian radio of Jan. 8 (in *Cankao Xiaoxi*, Jan. 9, 1960, at 1) has the Indonesian Foreign Ministry unable to say when or whether Subandrio will tour West Java, the visit having been set to start the 12th.'
-- cite:
-    id: cal.1960-01-06.korea
-    item: '"驻南朝鲜美军侮辱妇女的暴行激起抗议浪潮 朝鲜人民要美军立即滚出南朝鲜" ("The U.S. Troops'' Outrage on Women in South Korea Stirs a Wave of Protest; the Korean People Demand That U.S. Troops Get Out at Once"), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/6/), at 6 (the head-shaving; the Seoul papers'' condemnation; not the call for jurisdiction)'
 - check:
     id: cal.1960-01-06.korea
     text: 'Check: the *Renmin Ribao* of Jan. 9, 1960 (at 6) has the two women seized while walking near the camp, not as prostitutes, and the *Chosun Ilbo* calling the act "cruel" and saying "we cannot but feel unpleasant and ashamed"; it names the officer McGenary 麦克盖纳里.'
-- cite:
-    id: cal.1960-01-06.europe-and-the-alliance-france-3
-    item: '"英国变成美国核战争基地 美又运入一批核弹和带核弹的飞机" ("Britain Becomes a U.S. Nuclear War Base; the U.S. Brings In Another Lot of Nuclear Bombs and Bomb-Carrying Aircraft"), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/6/), at 6 (the arrival at Lakenheath from France; not the numbers)'
 - check:
     id: cal.1960-01-06.europe-and-the-alliance-france-3
     text: 'Check: Xinhua (London, Jan. 6, in the *Renmin Ribao* of Jan. 9, 1960, at 6) has three squadrons, 75 Super Sabres, arriving from that day; the *Times* has twenty-two aircraft of one squadron, two more squadrons by mid-month.'
-- cite:
+- primary:
     id: cal.1960-01-07.soviet-union
-    item: '"苏联将向太平洋发射强大试验火箭" ("The Soviet Union Will Fire Powerful Test Rockets Into the Pacific"), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/1/), at 1'
-- cite:
+    text: '"苏联将向太平洋发射强大试验火箭" ("The Soviet Union Will Fire Powerful Test Rockets Into the Pacific"), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/1/), at 1.'
+- primary:
     id: cal.1960-01-07.soviet-union
-    item: '"苏联将发射威力强大的火箭" ("The Soviet Union Will Fire a Powerful Rocket"), [*Cankao Xiaoxi* 参考消息, Jan. 9, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/1/), at 1'
+    text: '"苏联将发射威力强大的火箭" ("The Soviet Union Will Fire a Powerful Rocket"), [*Cankao Xiaoxi* 参考消息, Jan. 9, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/09/1/), at 1.'
 - check:
     id: cal.1960-01-07.soviet-union
     text: 'Check: Xinhua (Moscow) dates the TASS communiqué the 8th; the AP, Reuters and AFP of Washington put it Thursday evening, Jan. 7, Eastern time.'
-- cite:
+- primary:
     id: cal.1960-01-09.china-foreign
-    item: '"欢迎德国兄弟的使者" ("Welcome the Envoy of Our German Brothers," editorial), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/5/), at 5 (the arrival "today")'
-- cite:
+    text: '"欢迎德国兄弟的使者" ("Welcome the Envoy of Our German Brothers," editorial), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/5/), at 5 (the arrival "today").'
+- primary:
     id: cal.1960-01-09.china-foreign
-    item: '"蒙德两国政府代表团举行会谈 蒙古党政领导人欢宴德国贵宾" ("Mongolian and German Government Delegations Hold Talks; Mongolian Party and State Leaders Give a Banquet for the German Guests"), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/5/), at 5 (the delegation''s going to China on the 9th)'
+    text: '"蒙德两国政府代表团举行会谈 蒙古党政领导人欢宴德国贵宾" ("Mongolian and German Government Delegations Hold Talks; Mongolian Party and State Leaders Give a Banquet for the German Guests"), [*Renmin Ribao* 人民日报, Jan. 9, 1960](https://cn.govopendata.com/renminribao/1960/01/09/5/), at 5 (the delegation''s going to China on the 9th).'
