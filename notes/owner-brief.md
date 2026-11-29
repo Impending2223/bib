@@ -1630,3 +1630,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Nov. 28, 2026, about 8:45 pm PT (Saturday), of the notes-pass trial.** "Are they at least reading a different month?"
 
 **Nov. 28, 2026, about 9:05 pm PT (Saturday), of the notes-pass trial.** "Do the auditors need to read pages in the \"no-read\" check? I thought that was the point here."
+
+**Nov. 28, 2026, 10:38 p.m. PT.** "What's the count of "material in the notes that's not in the entry" entries outstanding? How many entries? How many months?"
