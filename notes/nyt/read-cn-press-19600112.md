@@ -1,6 +1,6 @@
 # Renmin Ribao and Cankao Xiaoxi, Jan. 12, 1960: what was read and how each item was ruled
 
-Source: cn.govopendata.com, fetched with curl. Renmin Ribao pages 1 to 8 and Cankao Xiaoxi pages 1 to 4, every item read whole. Patch: `inbox/2026-11-29-cn-press-19600112.yaml`, 147 new entries, 1 cite with added words and a Check on an entry already in (`cal.1960-01-06.china-foreign`), 0 variants. Dating rows: `notes/nyt/dating-2026-11-29-cn-press-19600112.tsv`.
+Source: cn.govopendata.com, fetched with curl. Renmin Ribao pages 1 to 8 and Cankao Xiaoxi pages 1 to 4, every item read whole. Patch: `inbox/2026-11-29-cn-press-19600112.yaml`, 148 new entries, 1 cite with added words and a Check on an entry already in (`cal.1960-01-06.china-foreign`), 0 variants. Dating rows: `notes/nyt/dating-2026-11-29-cn-press-19600112.tsv`.
 
 The owner's ruling of Nov. 29, 2026 ("An exception for this batch. Include events from January 1, 1960 on") brought in these items, first set aside as before the span: the Slovak Pravda article of Jan. 3, the Malay Mail editorial of Jan. 5, Sarasin's Jan. 5 statement, Zuo Shunsheng's Jan. 1 article, the UPI Taipei report of Jan. 3, the Nepalese official's visit (dateline printed Jan. 1), the Valley Forge wreck of Jan. 4, and the Taiwan price rises from Jan. 1.
 
@@ -18,13 +18,13 @@ The owner's ruling of Nov. 29, 2026 ("An exception for this batch. Include event
 ## Cankao Xiaoxi
 
 - Page 1: all 14 items are entries or a cite (the Durdin report is added to `cal.1960-01-06.china-foreign`; the Nepalese official is an entry on the printed dateline, Check).
-- Page 2: 17 items. Passed over: the Burmese patrol of late December 1959 (before Jan. 1); the report of Franco and Tomás on a hunting trip (informal talks, entered not: see doubtful, below).
+- Page 2: 17 items. Passed over: the Burmese patrol of late December 1959 (before Jan. 1).
 - Page 3: all 10 items; the Soviet rocket reactions are one entry each by agency and day.
 - Page 4: 18 items. Passed over, events before Jan. 1, 1960: the Nov. 15 death of a Taiwan University lecturer; the Dec. 26 railway cuts; the Dec. 22 report of idle youth at Taitung; the Aug. 1959 doctorate; Xu Kan, Dec. 8; the Oct. 31 and Dec. 21 film reports; Li Zuyong's death, Dec. 23; the Hong Kong Governor, Dec. 18; Chen Lifu, Nov. 9. Passed over also: the Paris commentary of Dec. 25.
 
 ## Doubtful
 
-- Franco and Tomás (AP, Llerena, Jan. 10): not entered in this patch for want of name tags and a place key; it should be, as an informal meeting on Jan. 10 under `europe-and-the-alliance`. A lead for the audit.
+- Franco and Tomás (AP, Llerena, Jan. 10) is entered, on the coordinator's ruling that R50 makes an event a source dates an entry, never a lead; it has no name tags, as the persons have no name entries.
 - The Soviet rocket announcement has no day in these papers; it is entered "By Jan. 8" with Check. Other readers of the New York Times of Jan. 7 to 9 may hold the same event, and so may hold the State of the Union reaction, Truman's Phoenix speech, Macmillan in Ghana, the Times editorials and Nehru's news conference; the merger should combine duplicates.
 - Names without name entries are not tagged (Ōno, Toki, Khokhlov, Verner, Wandel, Watkinson, Schröder, Green, Siauw Giok Tjhan, Namboodiripad).
 - Chinese characters were copied from the page; where the text layer is garbled (Toki's given name) the entry says so.
