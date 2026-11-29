@@ -6,6 +6,10 @@ Work in /home/user/bib (branch `ccr-29ad5edc-peju1y`). Read `CLAUDE.md` and the 
 
 The owner's words (Nov. 28, 2026): "Could we give them to a Sonnet reader pass first, then an Opus audit?"
 
+The owner, Nov. 28, 2026: "The order within an item counts as a sequence. Another weakest presumption." Where the reader left two acts named in one item (or one sentence of a diary) without a link, and the item and the entries' times do not go against it, write the link yourself, with the basis `'the printed order alone ([[w.card]], II, 482, its order in the item)'` (ruling 97). This is not a first reading: the reader read the pair.
+
+An item of another's act printed among the leader's own (a cable or gift sent to the leader, a broadcast abroad, a joint communiqué, a death notice) takes the same weakest presumption on its printed place (ruling 98). Where the reader left such a pair for that reason alone, write the link.
+
 Sources: the reader's patch `inbox/2026-11-29-sequence-h08.yaml` and note `notes/sequence/hand/h08.md`; its list `notes/sequence/hand/h08.tsv`; the pages.
 
 Assignment:

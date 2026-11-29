@@ -872,44 +872,58 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Where it applies: every R27 batch.
 - To overrule: name the kind to move.
 
-## 90. R27 stopped as a reading pass (Nov. 29, 2026)
+## 90. R27 stopped as a reading pass (Nov. 28, 2026)
 
 - The owner (Nov. 28–29): "the experience of running this R27 check has taught me that \"Made public:\" is simply not important enough to consume this many readers or resources. How much of this is left? Is there anything else like this in the queue?"
 - Default taken: no new R27 reader batches. Batches ab to av (21 batches, 1,289 entries) are not read. The six agents now running (the audits of v, w, x, y and aa; the reader of z, then its audit) finish and are merged, since their reading is done. What is left of R27 is done by script only, or not at all: the H batches aw to bn (1,105 entries; rulings 14(c), 19) by script as planned; a bare "Made public: YEAR" named by script where the note cites exactly one work of that year. The R27 waiting list (`notes/r27/waiting.md`) goes to no reader.
 - To overrule: stop the running six now; or resume the batches.
 
-## 91. R27: a ministry's document, a mimeograph circulated for opinions, press reports in an internal compilation (Nov. 29, 2026)
+## 91. R27: a ministry's document, a mimeograph circulated for opinions, press reports in an internal compilation (Nov. 28, 2026)
 
 - The questions (the audit of R27 batch v, `notes/r27/rest-v-audit.md`).
 - Defaults taken: (1) a ministry's document issued to its own system (the Commerce Ministry's draft Hundred Articles, Dec. 25, 1961) counts as "Printed for internal circulation" in its year, as the Party's documents do (rulings 80, 85, 89); (2) a scholar's text mimeographed and "circulated for opinions" (Zhang Tianrong on the Seven Thousand Cadres Conference, May 12, 1981) counts as "Printed for internal circulation"; (3) an act the press reported at the time stays an open act, even where the only printing cited for it is a compilation of those reports printed for internal circulation (Guo Ming, *Xiandai Zhong Yue guanxi ziliao xuanbian*, 1986).
 - Where it applies: the entries of batch v; any R27 work still to be done by script.
 - To overrule: name the kind to move.
 
-## 92. What is done by script, and what keeps its readers (the owner, Nov. 29, 2026)
+## 92. What is done by script, and what keeps its readers (the owner, Nov. 28, 2026)
 
 - The owner's words: "The sequence pass seems valuable, at least in principle, and perhaps also in practice, and hard to do mechanically. The place, time-of-day, transliterated names, and the like should be done by script."
 - Settled: the sequence pass (item 22a, the 56 months unread) keeps its Sonnet readers and Opus audits. The place work (ruling 88 as amended), the time-of-day pass (item 19), the italics of transliterated names (item 4) and work of that kind are done by script, with no readers.
 - Items 22b and 3a: set out for the owner in the session's reply of this hour; no default taken on them yet beyond their place in the queue.
 
-## 93. Item 22b: by script first, then by hand (the owner, Nov. 29, 2026)
+## 93. Item 22b: by script first, then by hand (the owner, Nov. 28, 2026)
 
 - The owner's words: "No, that's alright. I don't need the diagnostic first. Do everything by script that can be done by script. Then do the rest by hand."
 - Taken as: item 22b starts now. A script writes every "printed order alone" link it can settle from the record (two entries of a day citing the same chronology on different pages; the 171 held links where their pages differ), over every month. The pairs the script cannot settle (both on one page, two volumes that disagree, a time or a note that bears on the pair) go to Sonnet readers and then Opus audits. The same holds for any other item: a script first wherever it can do the work.
 
-## 94. The places script's defaults (Nov. 29, 2026)
+## 94. The places script's defaults (Nov. 28, 2026)
 
 - From `notes/places/script-2026-11-29.md` (the script `tools/places/fromlines.py`, ruling 88 as amended, ruling 93).
 - Defaults taken: the place field takes every place a line opens with, no cap (the tools' two-place cap removed; the dateline still prints the first); a name that is both a city and a State is the State only where the State is tagged and the city is not; a U.S. place's State is written where the place had under 75,000 people by the 2020 census base (1960 not checked); a Chinese county is named "X county"; a name more than one gazetteer place fits gets no row and goes to the owner's list (`notes/places/script-ambiguous-2026-11-29.tsv`, 281 names); an opening name that is a person's (Harriman, Mansfield) is not a place.
 - To overrule: name the case.
 
-## 95. The page-order script's defaults (Nov. 29, 2026)
+## 95. The page-order script's defaults (Nov. 28, 2026)
 
 - From `notes/sequence/page-order-2026-11-29.md` (`tools/sequence/page_order.py`; ruling 93).
 - Defaults taken: (1) the 67 held links (ruling 56, the owner's "Hold the 171 links until they have a second reader") whose order the page's own text confirms go in, the script taken as that second reader; (2) for a pair whose text has no date of its own, a day's heading up to three pages back, with no other heading between, counts ("under the day's heading"); (3) two entries in one item of a chronology get no link, while in a diary the order of the sentences counts; (4) a heading of two dates ("9月29日至10月4日") is not the day's.
 - To overrule: (1) the 67 taken out again until a reader reads them (they are found by their pairs in `inbox/held/2026-11-25-rerule-printed-c-sweep.yaml`); (2) only a heading on the page itself.
 
-## 96. The comprehensive notes pass: full audits; a blind trial of two methods (the owner, Nov. 29, 2026)
+## 96. The comprehensive notes pass: full audits; a blind trial of two methods (the owner, Nov. 28, 2026)
 
 - The owner's words: "We're not dropping the full audit pass. Can we do two trials, blind to one another, to compare the \"fetching and reading allowed\" to the \"fetching and reading disallowed\" passes?"
 - Settled: every reader's work in the comprehensive notes pass gets a full Opus audit.
 - The trial, as set up: one month (February 1960), the same script-made rows for both. Reader A may fetch and read the pages; reader B may not, and works from the tree alone. Each works in its own copy of the repository (a git worktree), told nothing of the other and unable to see the other's files. Each gets its own full Opus audit, also in its own copy and blind to the other. Then a comparison, made from the two patches and the two audits: what each changed, what each audit struck or corrected, what each missed that the other found, and the tokens each spent. The comparison goes to the owner as a note; neither patch is merged until the owner chooses.
+
+## 97. The order within a printed item counts (the owner, Nov. 28, 2026)
+
+- The owner's words: "The order within an item counts as a sequence. Another weakest presumption."
+- Overrules ruling 95 (3) and the hand readers' default (h01, h07, h08) that two acts printed in one item ("receives … and attends the banquet"; "同日", "同时", a comma) get no link. Where one item of a chronology, or one sentence of a diary, names two acts that are separate entries, the later-named follows the earlier, as the weakest presumption, the same rank as the printed order of items (ruling 56). The basis names it: "the printed order alone ([[w.card]], II, 482, its order in the item)".
+- Still no link where the item itself says otherwise (an hour, "before", "earlier", a retelling, "separately" where the item says the acts ran at once) or where another volume or the entries' times go against it (R25c).
+- Applies to: the page-order script (`tools/sequence/page_order.py`), rerun on the pairs it left as "one item"; the hand readers and audits still to run (the templates amended); the batches already read (h01, h04, h07, h08, h09, h10), their audits told to take the pairs in; the links are found by "its order in the item".
+
+## 98. Another's act printed among a leader's own (default, Nov. 28, 2026)
+
+- The owner asked (Nov. 28, 2026): "Explain the \"things that happened to Chen Yi\" and \"acts abroad\" links defaults." (`notes/proposals/sequence-others-acts-2026-11-28.md`)
+- The question: does a `follows` link on the printed order alone reach an item that is not the leader's own act (a cable or gift sent to the leader, a broadcast abroad, a joint communiqué, a death notice), printed among the leader's acts of the day? The audit of group c had said no (`notes/sequence/rerule/audit-printed-c.md`), and flagged the death notices.
+- Default taken, on ruling 97's reasoning: yes, as the weakest presumption, with the basis "the printed order alone ([[w.card]], page, its order on the page)"; the flag on death notices is dropped. An hour in the item or another source still wins (R25c).
+- Applies to the hand readers and audits from now on, and the pairs already left on this ground in the batch notes (a script picks them up). To overrule: the links are found by the card and "the printed order alone" in their basis.
