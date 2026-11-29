@@ -388,8 +388,8 @@ def place(e, body):
     and `note` are the pass's record (notes/briefs/places.md, P6), not kept on the entry."""
     from . import places
     at = [str(k) for k in store.as_list(body.get("at"))]
-    if not at or len(at) > 2:
-        return None, "place: at, a gazetteer key or a list of two"
+    if not at:
+        return None, "place: at, a gazetteer key or a list of them"
     for k in at:
         if places.get(k) is None:
             return None, f"place {k!r}: not in the gazetteer (a place-key op in the patch adds it)"

@@ -2,9 +2,9 @@
 field"; the pass that fills it, notes/briefs/places.md).
 
 STYLE
- 1. `place:` on a calendar entry: a gazetteer key, or a list of two (a call, an exchange across a line: the first the
-    caller's or sender's place). Where the act was done (the brief's P1-P6); an entry the record does not place has
-    none.
+ 1. `place:` on a calendar entry: a gazetteer key, or a list (a call, an exchange across a line: the first the
+    caller's or sender's place; a run across places, in the line's order, with no cap: ruling 88 as amended, Nov. 28,
+    2026). Where the act was done (the brief's P1-P6); an entry the record does not place has none.
  2. The gazetteer, sources/places.yaml: a row a place, `key`, `name` (as the dateline prints it, the calendar's own
     form), `zone` (IANA), `st` (a U.S. State's code) or `in` (a polity, or a list), `kind: state` for a State taken as
     a place, `aliases` (other keys that name it). A key is unique across keys and aliases.
@@ -14,8 +14,8 @@ STYLE
  4. The zone the dateline reads: the entry's `time_zone`, else its first place's zone (dateline.py, STYLE 3).
  5. A place renamed in the span: `names:` on its row, each `{name, from, until}` (ISO dates, either open), the name
     the dateline prints for an entry of that date; `name` otherwise (Cape Kennedy, Nov. 29, 1963-Oct. 9, 1973).
- 6. `check`: every place key resolves; a list holds at most two; every row has a name and a zone the zone database
-    knows; no key or alias twice.
+ 6. `check`: every place key resolves; a list is not empty; every row has a name and a zone the zone database knows;
+    no key or alias twice.
 """
 import os
 import re
@@ -105,14 +105,14 @@ def problems(series):
 
 
 def entry_problems(e):
-    """STYLE 1 and 6 on one calendar entry: its `place` a gazetteer key (a patch's pending row too), or a list of two;
+    """STYLE 1 and 6 on one calendar entry: its `place` a gazetteer key (a patch's pending row too), or a list of them;
     check's [place] messages (patchcheck.py, STYLE 11, holds a patch's adds and edits to them)."""
     if "place" not in e:
         return []
     out = []
     ks = keys(e)
-    if not ks or len(ks) > 2:
-        out.append("place: a gazetteer key, or a list of two")
+    if not ks:
+        out.append("place: a gazetteer key, or a list of them")
     for k in ks:
         if get(k) is None:
             out.append(f"place {k!r}: not in the gazetteer (sources/places.yaml; a place-key op adds it)")

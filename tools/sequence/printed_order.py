@@ -462,7 +462,12 @@ def basis(links):
             continue
         seen.add(l.card)
         vol = l.pa.vol + ", " if l.pa.vol else ""
-        parts[WORKS[l.card]].append(f"[[{l.card}]], {vol}{l.pa.text}, {l.pb.text}")
+        if before(l.pa, l.pb):
+            parts[WORKS[l.card]].append(f"[[{l.card}]], {vol}{l.pa.text}, {l.pb.text}")
+        else:                                     # one page: its text gives the order (page_order.py, STYLE 7)
+            pins = l.pa.text if l.pa.text == l.pb.text else f"{l.pa.text}, {l.pb.text}"
+            where = "page" if l.pa.last == l.pa.first == l.pb.first == l.pb.last else "pages"
+            parts[WORKS[l.card]].append(f"[[{l.card}]], {vol}{pins}, its order on the {where}")
     out = []
     if parts["printed"] or parts["documents"]:
         out.append("the printed order alone (" + "; ".join(parts["printed"] + parts["documents"]) + ")")
@@ -501,10 +506,13 @@ NO_ORDER = ("same page", "pages overlap", "two volumes", "pages far apart", "the
             "a note to another text", "a span", "a paper", "an appendix", "the cite says", "the work gives no page")
 
 
-def day(entries, existing, held=(), noted=None):
+def day(entries, existing, held=(), noted=None, text_order=None, dated=None):
     """One day's sweep: (links, hand rows, counts). entries: the day's entries (dicts); existing: id -> the ids it
     follows in the tree (aliases resolved); held: [(later, earlier, card)] of the held patch on this day; noted: the
-    days the re-ruling's notes leave a pair unlinked (noted_days)."""
+    days the re-ruling's notes leave a pair unlinked (noted_days). Two hooks, both None here and given by
+    tools/sequence/page_order.py (its STYLE): text_order(card, {id: Cite}, {id: entry}, date) -> {(a, b): True} for
+    pairs of one page that the page's own text orders; dated(card, entry, Cite, entries) -> True where the page shows
+    the text under the entry's dated heading (a cite without the day's date then takes part, STYLE 3)."""
     noted = noted or {}
     counts = collections.Counter()
     es = {e["id"]: e for e in entries}
@@ -522,8 +530,8 @@ def day(entries, existing, held=(), noted=None):
             if pd == "span" or (pd and pd != date):
                 counts["another day's heading"] += 1
                 continue
-            if WORKS[c] in DATED and pd != date:   # STYLE 3: a text's place is its own date
-                undated[c][e["id"]] = ct
+            if WORKS[c] in DATED and pd != date and not (dated and dated(c, e, ct, entries)):
+                undated[c][e["id"]] = ct          # STYLE 3: a text's place is its own date
                 continue
             if WORKS[c] == "documents" and NOTE_CITE.match((ct.paren.split("; ") + [""])[1]):
                 undated[c][e["id"]] = ct          # STYLE 3: a note stands with the text it annotates
@@ -539,6 +547,8 @@ def day(entries, existing, held=(), noted=None):
             for j in ids:
                 if i != j and before(got[i], got[j]):
                     o[(i, j)] = True
+        if text_order and len(got) > 1:
+            o = _with_text(o, text_order(c, got, es, date), ids)
         orders[c] = o
     for c, got in by_card.items():
         if len(got) < 2:
@@ -628,6 +638,10 @@ def day(entries, existing, held=(), noted=None):
             continue
         ca, cb = got[earlier], got[later]
         b = before(ca, cb)
+        if b is None and (earlier, later) in orders.get(c, {}):     # the page's text (page_order.py)
+            b = True
+        elif b is None and (later, earlier) in orders.get(c, {}):
+            b = False
         if b is None and (times_agree(es[earlier], es[later]) or times_agree(es[later], es[earlier])
                           or reach(existing, later, earlier) or reach(existing, earlier, later)):
             counts["held, one page, placed by the times or the tree"] += 1
@@ -708,6 +722,25 @@ def day(entries, existing, held=(), noted=None):
         if k not in uniq or (h.source == "held" and uniq[k].source != "held"):
             uniq[k] = h
     return links, list(uniq.values()), counts
+
+
+def _with_text(o, extra, ids):
+    """The pages' order with the pairs the page's text orders (page_order.py), closed under transitivity; the text's
+    pairs are left out where they would make a cycle with the pages' order."""
+    if not extra:
+        return o
+    rel = set(o) | set(extra)
+    changed = True
+    while changed:
+        changed = False
+        for (a, b) in list(rel):
+            for k in ids:
+                if (b, k) in rel and (a, k) not in rel:
+                    rel.add((a, k))
+                    changed = True
+    if any((b, a) in rel for (a, b) in rel):
+        return o
+    return {p: True for p in rel}
 
 
 def _clock_broken(graph, es, later, earlier):

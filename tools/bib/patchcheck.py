@@ -37,7 +37,7 @@ STYLE
     or edits.
 11. `place:` set by an `add` or an `edit` (`set: {place: ...}`), as the dry run leaves the entry, held to check's
     [place] (places.entry_problems): every key in the gazetteer, sources/places.yaml, or added by the patch's own
-    `place-key` ops (places.PENDING); a single key or a list of at most two. The `place` additive op holds its own
+    `place-key` ops (places.PENDING); a single key or a list (no cap: ruling 88 as amended). The `place` additive op holds its own
     (addops.place).
 12. The day's order (dayorder.problems, check's day rules) on the calendar as the dry run leaves it: a `follows` naming
     nothing, itself, or an entry of another day (an exact day: two month- or year-dated entries cannot follow one

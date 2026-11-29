@@ -895,3 +895,9 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 
 - The owner's words: "No, that's alright. I don't need the diagnostic first. Do everything by script that can be done by script. Then do the rest by hand."
 - Taken as: item 22b starts now. A script writes every "printed order alone" link it can settle from the record (two entries of a day citing the same chronology on different pages; the 171 held links where their pages differ), over every month. The pairs the script cannot settle (both on one page, two volumes that disagree, a time or a note that bears on the pair) go to Sonnet readers and then Opus audits. The same holds for any other item: a script first wherever it can do the work.
+
+## 94. The places script's defaults (Nov. 29, 2026)
+
+- From `notes/places/script-2026-11-29.md` (the script `tools/places/fromlines.py`, ruling 88 as amended, ruling 93).
+- Defaults taken: the place field takes every place a line opens with, no cap (the tools' two-place cap removed; the dateline still prints the first); a name that is both a city and a State is the State only where the State is tagged and the city is not; a U.S. place's State is written where the place had under 75,000 people by the 2020 census base (1960 not checked); a Chinese county is named "X county"; a name more than one gazetteer place fits gets no row and goes to the owner's list (`notes/places/script-ambiguous-2026-11-29.tsv`, 281 names); an opening name that is a person's (Harriman, Mansfield) is not a place.
+- To overrule: name the case.

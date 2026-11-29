@@ -3,7 +3,7 @@
 It writes one patch: the place field of every calendar entry whose line opens with its place or places, and the
 gazetteer rows those lines and the rest of the calendar need, looked up in the public gazetteers.
 
-    python3 -I tools/places/fromlines.py --data DIR [--patch P] [--list T] [--stats]
+    python3 -I tools/places/fromlines.py --data DIR [--patch P] [--list T] [--stats] [--debug F]
 
 DIR holds the downloads, as fetched and never unpacked (STYLE 6): the Census Bureau's 2023 Gazetteer Files for places
 and counties (2023_Gaz_place_national.zip, 2023_Gaz_counties_national.zip) and its population estimates of places
@@ -13,54 +13,71 @@ KR.zip, KP.zip, TW.zip, TH.zip). Writes the patch (inbox/2026-11-29-places-scrip
 
 STYLE
  1. Who takes a place. A calendar entry with no `place:` whose line opens with a gazetteer place: the line's first
-    words (after "In " or "At ") a gazetteer name, whole, followed by ".", ":", ";", ",", " and" or " then" ("Hainan
-    Island, Feb. 6-10."; "Charlotte: ..."; "Peking, the Yinian Tang."; "Rock Hill, S.C.: ..."); a row abroad also
-    before " Island". A place named after it in the same run ("Warsaw, Berlin."; "Heilongjiang, Shandong and Sichuan
-    act"; "Albuquerque, then California") is another; a State, province or nation that holds the place before it
-    ("Luoding, Guangdong"; "Takhli, Thailand") is its qualifier, not another. Then every later sentence that opens
-    with a place and a colon, a date before or after it allowed ("Durham: ... Winston-Salem: ..."; "Nov. 18, Los
-    Angeles: ..."; "Seoul, June 19-20: ..."), in the line's order, each once, no cap. A line whose first sentence names
-    no place takes the colon places where its second sentence is one ("The sit-ins spread.{1} Durham: ..."). The op:
-    `place: {id, at, basis: c}`.
- 2. What stops it (each entry stopped is listed, with the reason):
-    - a person's name: the entry's own `name:` tags give it as a surname ("Houston, the CIA's General Counsel";
-      "Cleveland, Assistant Secretary"), or it is in LEAD_PEOPLE (read by eye, with its man); a name of
+    words (after "In " or "At ") a gazetteer name (a row's name, its dated names, its bare name before ", St.", an
+    alias of one word, a spelling STYLE 4 found), whole, followed by ".", ":", ";", ",", " and" or " then", or by a
+    State's abbreviation that ends the sentence ("Hainan Island, Feb. 6-10."; "Charlotte: ..."; "Peking, the Yinian
+    Tang."; "Worcester, Mass. Edward Kennedy ..."); a row abroad also before " Island". A place named after it in the
+    same run is another ("Warsaw, Berlin."; "Albuquerque, then California"), the last of a run of subjects too
+    ("Heilongjiang, Shandong and Sichuan act"; "Hanoi and Moscow sign"); a State, province or nation right after a
+    place is its qualifier, not another ("Luoding, Guangdong"; "Takhli, Thailand"; MUNICIPALITIES are places). Then
+    every later sentence that opens with a place and a colon, a date before or after it allowed ("Durham: ...
+    Winston-Salem: ..."; "Nov. 18, Los Angeles: ..."; "Seoul, June 19-20: ..."), in the line's order, each once, no
+    cap. A line whose first sentence names no place takes the colon places where its second sentence opens with one
+    and its first is short and names no one ("The sit-ins spread. Durham: ..."; not "Kennedy and Macmillan by
+    telephone, 11 p.m. London: ..."). The op: `place: {id, at, basis: c}`.
+ 2. What stops a name (each stop is listed, with the reason):
+    - a person's name: the entry's own `name:` tags give it as a surname, unless a tag of the place stands with it
+      ("Houston, the CIA's General Counsel"; "Mansfield: ..."); LEAD_PEOPLE (read by eye, with its man); a name of
       placepages.NAMED_PEOPLE ("Washington", "Charlotte") stands only on a colon, a State after it or a tag of the place;
-    - a code name: the line opens with the title of its own subthread whose parent is no gazetteer place ("Pennsylvania"
-      in vietnam-pennsylvania, the channel of 1967);
+    - a code name: CODE_NAMES, a name in its subthread (read by eye: "Pennsylvania" in vietnam-pennsylvania);
+    - a town's bare name ("Marion" for "Marion, Ill."): taken only where the entry has the town's tag or its State's,
+      or lies in that State's thread, and the name is no calendar surname; a county name one State alone has
+      ("Westchester County") needs none. Where the bare row was a U.S. place and the entry's nations are the United
+      States alone, the name abroad is not taken in its place ("Athens." on a Georgia judge is not Greece);
     - the tags place it elsewhere: the entry has place tags (`city:`, `state:`, `place:`, `province:`), all abroad and
-      the name American, or all American and the name abroad ("Buffalo" over `place:con-thien`, the Marines'
-      operation of 1967);
-    - two rows of one name ("Athens", Greece and Georgia; "New York", the State and the city) are told apart by the
-      entry's tags of place (a `city:` or `place:` tag of the row, a `state:` tag of its State), then by the nations
-      of its threads and tags (polities.yaml, `threads`); a State and its city of one name, neither tagged: the city;
+      the name American, or all American and the name abroad: an operation's name ("Buffalo" over
+      `place:con-thien`, the Marines' operation of 1967);
+    - two rows of one name are told apart by the entry's tags of place (a `city:` or `place:` tag of the row, a
+      `state:` tag of its State), then by the nations of its threads and tags (polities.yaml, `threads`); a State and
+      its city of one name: the State where the State is tagged and the city is not, else the city ("New York");
       where two still fit, no op, and the entry is listed.
  3. New gazetteer rows. Names in calendar lines (every entry, placed or not) that the forms below mark as places and
-    that no row names (its name, its bare name before ", St.", a dated name, an alias's words):
-    `colon` a sentence opening with the name and a colon; `lead` a line opening with the name and a full stop;
-    `state` "X, Ala." (a Bluebook abbreviation, or the common variants); `county` "X County", "X Parish", "X county";
-    `province` "X province"; `at` "at X"; `in` "X, Thailand", "X, Guangdong" (a nation of the register, a PRC province
-    of 1966 or a Vietnamese province of the gazetteer after it). Quotations and titles are not read. Not a name: a
-    word of NOT_PLACE (an office, a body, a party, a month), a person's name (STYLE 2's tags; any calendar `name:`
-    tag's surname or name, sources/people.yaml), an institution's (the calendar writes "X University", "X College",
-    "X Institute" ...), unless the form is `state` or `county` with its State.
- 4. The lookup. Where the name may lie: in a `state` or `county` form, that State; else the entry's `state:` tags; else
-    the United States if the nations of the entry's threads and tags hold it. Abroad: the nation or province the form
-    names; else the nations of the entry's threads and tags. The Census rows (a place's name less its kind, "city",
-    "CDP"; a county's name) and the GeoNames rows (class P or A; the name, its ASCII form and its other names, folded,
-    less a kind word, "Xian", "Tỉnh"; a "county" form only a county-level unit or seat) of that name in those
-    regions: rows within 30 km of one another are one place. Exactly one place: a `place-key` op; more than one: the
-    name goes to the list for the owner, with its candidates (none: it is counted, not listed). A name met in
-    several regions takes a row for each region that settles it.
+    that no row names (its name, its bare name, a dated name, an alias's words, its key's words):
+    `colon` a sentence opening with the name and a colon, where another sentence of the line opens with a gazetteer
+    place and a colon (places in turn: "Winston-Salem: ..."; not "Cosby: ..."); `lead` a line opening with the name
+    and a full stop; `state` "X, Ala." (a Bluebook abbreviation, or the common variants); `county` "X County",
+    "X Parish", and "X county" (China's, named "X county" as the gazetteer's county rows are; one of four letters or
+    fewer only with its province); `province` "X province"; `at` "at X"; `in` "X, Thailand", "X, Guangdong" (a nation
+    of the register, a PRC province of 1966, a Vietnamese province of the gazetteer). Quotations and titles are not
+    read. Not a name: a possessive ("at Aung San's tomb"); a word of NOT_PLACE (an office, a body, a party, a
+    month); REGIONS and the nations; a name with no lower-case letter or with a word of one letter ("CIA", "L.");
+    a person's name (any run of the words of a calendar `name:` tag's key, sources/people.yaml); an institution's
+    (the calendar writes "X University", "X College" ...) or a word the calendar writes in lower case three times
+    or more ("Gas", "Branch"), unless a State follows it.
+ 4. The lookup. Where the name may lie: in a `state` or `county` form, that State; else the entry's `state:` tags and
+    its State thread's State; else the United States if the nations of the entry's threads and tags hold it. Abroad:
+    the nation or province the form names; else the nations of the entry's threads and tags. The Census rows (a
+    place's name less its kind, "city", "CDP"; a county's name) and the GeoNames rows (class P or A; its name or its
+    ASCII form, folded, less a kind word, "Xian", "Tỉnh"; a "county" form only a county-level unit or seat) of that
+    name in those regions: rows within NEAR_KM of one another are one place. Spellings of one folded name are one
+    name, written as the calendar writes it most often. Exactly one place: a `place-key` op. More than one: the name
+    goes to the list for the owner, with its candidates; so too one name abroad that settles to two places in two
+    lines (the build could not tell them apart). None: counted, not listed. The gazetteer's place under another
+    spelling (a GeoNames town of the place that also bears a gazetteer name of its nation, close in spelling:
+    "Quy Nhơn" is "Qui Nhơn", "Chợ Lớn" is "Cholon"; not "Puyang" for "Wanxian") takes no row: it is listed, and read
+    as the gazetteer's place in STYLE 1.
  5. The row (G1-G3 of notes/briefs/places.md; notes/guide/entries.md, "Places"). United States: the name as the
     Census has it, with its State's Bluebook abbreviation where the place had under 75,000 people in the Census's
-    2020 base (a place the estimates lack, a CDP, counts as under); a county "X County, Ala."; key the name folded,
-    the State's code after where another State has a place of that name or the key is taken; zone the State's
-    (sources/daylight-time.yaml), in a State of two zones the zone GeoNames gives the nearest town of that State with
-    one of them. Abroad: the name as the calendar writes it most often (its diacritics); key the name folded, the
-    polity after where it is taken; `in` the polity (GeoNames' country, the register's code: VN north of 17 degrees
-    `drv`, south `rvn`; CN `prc`; TW `roc`; KR `rok`; KP `dprk`; the Soviet republics `ussr`; DE's eastern Lander
-    `ddr`; the rest by ISO_POLITY or the register); zone G3's (ZONE_OF), else GeoNames'.
+    2020 base (a place the estimates lack, a CDP, counts as under; 1960's census not read), or where another U.S. row,
+    new or old, has the same name ("Fayetteville, Ark.", "Fayetteville, N.C."); a town under 75,000 takes a row only
+    where a line writes it with its State, or opens with it on an entry of that State; a county "X County, Ala.";
+    key the name folded (store.slug's folding), the State's code after where another State has a place of that name
+    or the key is taken, a county's always; zone the State's (sources/daylight-time.yaml), in a State of two zones the
+    zone GeoNames gives the nearest town of that State with one of them. Abroad: the line's form (its diacritics);
+    key the name folded, the polity after where it is taken; `in` the polity (GeoNames' country, the register's
+    code: VN north of 17 degrees `drv`, south `rvn`; CN `prc`; TW `roc`; KR `rok`; KP `dprk`; the Soviet republics
+    `ussr`; DE's eastern Lander `ddr`; the rest by ISO_POLITY or the register; a polity the register lacks: listed);
+    zone G3's (ZONE_OF), else GeoNames'.
  6. The downloads are read from their zip files and CSVs as data, by `python3 -I`; nothing in them is run.
 """
 import argparse
@@ -157,6 +174,7 @@ POLITY_ISO = {"prc": ["CN"], "roc": ["TW"], "rok": ["KR"], "dprk": ["KP"], "rvn"
               "zr": ["CD"], "bu": ["MM"], "cs": ["CZ", "SK"], "yu": ["RS", "HR", "SI", "BA", "MK", "ME"],
               "ddr": ["DE"], "de": ["DE"]}
 NEAR_KM = 30
+MUNICIPALITIES = {"Peking", "Beijing", "Shanghai", "Tianjin"}   # provinces of 1966 that are cities: places, not qualifiers
 
 # ---------------------------------------------------------------------------------------------- the text (STYLE 1, 3)
 
@@ -196,12 +214,17 @@ def starts(s):
 
 
 def fold(name):
-    return re.sub(r"[^a-z0-9]+", "-", _ascii(name).lower()).strip("-")
+    """A key: the name folded as store.slug folds it (no marks, no apostrophes; "Chang'an county" is
+    changan-county), the letters NFKD leaves whole (ø, ł, æ, ß) given their plain forms."""
+    t = _ascii(name).lower().replace("'", "")
+    return "-".join(re.findall(r"[a-z0-9]+", t))
 
 
 def _ascii(t):
     import unicodedata
     t = str(t).replace("Đ", "D").replace("đ", "d").replace("’", "'")
+    for a, b in (("ø", "o"), ("Ø", "O"), ("ł", "l"), ("Ł", "L"), ("æ", "ae"), ("Æ", "Ae"), ("ß", "ss"), ("œ", "oe")):
+        t = t.replace(a, b)
     return "".join(ch for ch in unicodedata.normalize("NFKD", t) if not unicodedata.combining(ch))
 
 
@@ -215,7 +238,7 @@ def ffold(name):
 class Gaz:
     """The gazetteer's names: {form: [rows]}, and a pattern of them, the longest first."""
 
-    def __init__(self, rows):
+    def __init__(self, rows, extra=None):
         self.rows = {r["key"]: r for r in rows}
         self.forms = collections.defaultdict(list)
         self.known = set()
@@ -235,10 +258,16 @@ class Gaz:
                     if r not in self.forms[w]:
                         self.forms[w].append(r)
             self.known.add(ffold(" ".join(r["key"].split("-"))))
+        for f, rs in (extra or {}).items():                  # another spelling of a row's name (STYLE 4)
+            self.forms[f] += [r for r in rs if r not in self.forms[f]]
+            self.known.add(ffold(f))
         self.by_nation = collections.defaultdict(set)           # folded name -> the nations of its rows
         for f, rs in self.forms.items():
             for r in rs:
                 self.by_nation[ffold(f)] |= nation_of_row(r)
+        self.nospace = collections.defaultdict(set)             # "cholon" for "Chợ Lớn"
+        for f, n in self.by_nation.items():
+            self.nospace[f.replace(" ", "")] |= n
         self.us_bare = collections.Counter(ffold(re.sub(rf", (?:{ABBR_RX})$", "", str(r.get("name") or "")))
                                            for r in rows if r.get("st") and r.get("kind") != "state")
         alts = "|".join(re.escape(f) for f in sorted(self.forms, key=len, reverse=True))
@@ -344,11 +373,13 @@ def choose(rows, form, ev, strong, ctx, e):
     if form in _named_people() and not strong and not tagged:
         return None, "a name that is also a person's, with nothing else to place it"
     root = ctx.root_title(e.get("thread"))
+    before = rows
     rows = [r for r in rows if (form, r["key"]) not in ctx.gaz.bare or f1 in ctx.unique_counties or
             f1 not in ctx.surnames and (r["key"] in ev["keys"] or r.get("st") in ev["states"] or
                                         STATE_NAME.get(r.get("st")) == root)]
-    if not rows:
-        return None, "a town's name without its State, with nothing else to place it"
+    if not rows or ev["pol"] == {"us"} and any("us" in nation_of_row(r) for r in before if r not in rows) and \
+            not any("us" in nation_of_row(r) for r in rows):
+        return None, "a town's name without its State, with nothing else to place it"     # "Athens." on a judge
     if ev["has_place_tags"]:                       # a U.S. name over tags abroad, or the reverse: an operation's name
         home = "us" in ev["tagpol"]
         rows2 = [r for r in rows if ("us" in nation_of_row(r)) == home or nation_of_row(r) & ev["tagpol"]]
@@ -416,7 +447,7 @@ def lead(s, gaz, provinces=(), nations=()):
         i = m.end()
     first_end = None
     hit = gaz.at(s, i)
-    quals = set(provinces) | set(nations)
+    quals = (set(provinces) | set(nations)) - MUNICIPALITIES
     if hit:
         j = i
         while hit:
@@ -424,7 +455,7 @@ def lead(s, gaz, provinces=(), nations=()):
             k = j + len(form)
             rest = s[k:]
             ab = re.match(rf", (?:{ABBR_RX})(?=[\s,.:;{{]|$)", rest)
-            strong = False
+            strong = bool(re.search(rf", (?:{ABBR_RX})$", form))          # "Rock Hill, S.C." whole
             if ab:
                 k += ab.end()
                 rest = s[k:]
@@ -432,8 +463,8 @@ def lead(s, gaz, provinces=(), nations=()):
             if rest.startswith(" Island") and not any(r.get("st") for r in rows):
                 k += len(" Island")
                 rest = s[k:]
-            t = re.match(r":|\.|;|,| and | then |\{|$", rest)
-            if not t:
+            t = re.match(r":|\.|;|,| and | then |\{|$", rest) or (strong and re.match(r"\s", rest))
+            if not t:                                       # "Worcester, Mass. Edward Kennedy": the stop is the State's
                 if j > i and re.match(r" [a-z]", rest):       # the last of a run of subjects: "... and Sichuan act"
                     out.append((form, rows, strong))
                     first_end = k
@@ -540,7 +571,7 @@ FORMS = [
     ("state", re.compile(rf"(?P<n>{RUN}), (?P<st>{ABBR_RX})(?=[\s,.:;)]|$)")),
     ("county", re.compile(rf"(?P<n>{RUN}) (?P<kind>County|Parish|county)(?:, (?P<st>{ABBR_RX}))?(?![\w])")),
     ("province", re.compile(rf"(?P<n>{RUN}) province\b")),
-    ("at", re.compile(rf"(?<![\w]) at (?P<n>{RUN})(?:, (?P<st>{ABBR_RX}))?(?=[\s,.:;)]|$)")),
+    ("at", re.compile(rf"(?<![\w])at (?P<n>{RUN})(?:, (?P<st>{ABBR_RX}))?(?=[\s,.:;)]|$)")),
 ]
 
 
@@ -586,8 +617,8 @@ def candidates(entries, gaz, ctx, people, institutions, provinces, nations, vn_p
                 n = m.group("n")
                 st = ABBR.get(m.groupdict().get("st") or "")
                 if kind == "county":
-                    if m.group("kind") == "county":              # "Xiyang county": the county by its own name
-                        found.append((kind, _trim(n), st, ("nation", "prc"), "county"))
+                    if m.group("kind") == "county":              # "Xiyang county", as the gazetteer's rows
+                        found.append((kind, _trim(n) + " county", st, ("nation", "prc"), "county"))
                     else:
                         found.append((kind, _trim(n) + " " + m.group("kind"), st, None, m.group("kind")))
                     continue
@@ -600,22 +631,26 @@ def candidates(entries, gaz, ctx, people, institutions, provinces, nations, vn_p
                 found.append(("in", m.group("n"), None, regions[m.group("r")], None))
         ev = None
         for kind, n, st, region, ckind in found:
+            if re.search(r"['’]s$", n) and kind != "state":
+                continue                                         # "at Aung San's tomb", "at Johnson's ranch"
             n = _trim(n)
             if not n or n in regions or n in REGIONS:
                 continue
             words = n.split(" ")
-            core = words[:-1] if ckind in ("County", "Parish") else words
+            core = words[:-1] if ckind else words
             if not core or any(ffold(w) in NOT_FOLD for w in core):
                 continue
             if not re.search(r"[a-zà-ỹ]", n) or any(len(w.rstrip(".")) < 2 for w in core):
                 continue                                         # "CIA", "UAR", "L."
             fn = ffold(n)
-            if fn in gaz.known:
+            if fn in gaz.known or ckind == "county" and ffold(" ".join(core)) in gaz.known:
                 continue
             if fn in people or ffold(" ".join(core)) in people and len(core) > 1:
                 continue
             if n in institutions and not st:
                 continue
+            if ckind == "county" and len(core) == 1 and len(core[0]) <= 4 and not region[0] == "province":
+                continue                                         # "Xin county": many counties of one syllable
             if len(core) == 1 and ffold(core[0]) in lower_words and not st:
                 continue                                         # "Gas", "Branch": a word before it is a place
             if ev is None:
@@ -893,6 +928,9 @@ def _same(name, cl, gaz, world):
     rep = cl[0]
     if rep["nation"] == "us":
         return None
+    flat = ffold(name).replace(" ", "")
+    if rep["nation"] in gaz.nospace.get(flat, ()):
+        return next(f for f, n in gaz.by_nation.items() if f.replace(" ", "") == flat and rep["nation"] in n)
     for c in cl:
         if c.get("cls") != "P":                          # an area's other names are often its towns'
             continue
@@ -901,8 +939,9 @@ def _same(name, cl, gaz, world):
                     difflib.SequenceMatcher(None, a, ffold(name)).ratio() >= 0.6:
                 return a
     for nat, la, lo, k in world.same.get(ffold(name), ()):
-        if nat == rep["nation"] and nat in gaz.by_nation.get(k, ()) and km((la, lo), (rep["lat"], rep["lon"])) <= NEAR_KM \
-                and difflib.SequenceMatcher(None, k, ffold(name)).ratio() >= 0.6:     # a spelling, not a new name
+        near = km((la, lo), (rep["lat"], rep["lon"])) <= NEAR_KM
+        if nat == rep["nation"] and nat in gaz.by_nation.get(k, ()) and near and \
+                difflib.SequenceMatcher(None, k, ffold(name)).ratio() >= 0.6:       # a spelling, not a new name
             return k
     return None
 
@@ -913,8 +952,15 @@ def new_rows(cands, world, gaz, zones, polities, provinces_admin):
     taken = set(gaz.rows) | {a for r in gaz.rows.values() for a in r.get("aliases") or []}
     rows, ambiguous, variants, why = [], [], [], collections.Counter()
     by_key = {}
-    for name in sorted(cands):
-        occs = cands[name]
+    groups = collections.defaultdict(list)               # one folded name, its spellings ("Bàu Cỏ", "Bầu Cỏ")
+    for name, occs in cands.items():
+        groups[ffold(name)].append((name, occs))
+    merged = {}
+    for g in groups.values():
+        name = max(g, key=lambda x: (len(x[1]), sum(ord(ch) > 127 for ch in x[0]), x[0]))[0]
+        merged[name] = [o for _, occs in g for o in occs]
+    for name in sorted(merged):
+        occs = merged[name]
         settled, open_ = {}, []
         for o in occs:
             cls = lookup(name, o, world, provinces_admin)
@@ -926,6 +972,12 @@ def new_rows(cands, world, gaz, zones, polities, provinces_admin):
                 open_.append((o, cls))
             else:
                 why["no candidate"] += 1
+        abroad = [sig for sig in settled if sig[0] != "us"]
+        if len(abroad) > 1:                              # one name abroad, two places: the build could not tell them
+            ambiguous.append((name, [o for sig in abroad for o in settled[sig][1]],
+                              [settled[sig][0] for sig in abroad]))
+            why["one name, two places abroad"] += 1
+            settled = {sig: v for sig, v in settled.items() if sig[0] == "us"}
         if not settled and open_:
             o, cls = max(open_, key=lambda x: len(x[1]))
             other = [x for g in cls for x in [_same(name, g, gaz, world)] if x]
@@ -988,7 +1040,8 @@ def render(keys, places):
              "counts and the names left, notes/places/script-2026-11-29.md; the list for the owner, "
              "notes/places/script-ambiguous-2026-11-29.tsv.",
              f"patch: {PATCH_ID}",
-             "by: 'the script tools/places/fromlines.py (ruling 88 as amended; rulings 92, 93), Nov. 29, 2026; no reader'",
+             "by: 'the script tools/places/fromlines.py (ruling 88 as amended; rulings 92, 93), Nov. 29, 2026; "
+             "no reader'",
              "ops:"]
     for b in keys:
         parts = [f"key: {b['key']}", f"name: {_q(b['name'])}", f"zone: {b['zone']}"]
@@ -1042,8 +1095,6 @@ def load(root):
     place_tag_pol = {k: (v.get("polities", []) if isinstance(v, dict) else v if isinstance(v, list) else [v])
                      for k, v in (pol.get("places") or {}).items()}
     polities = set(pol.get("polities") or {})
-    for v in (pol.get("polities") or {}).values():
-        pass
     nations = {}
     for k, v in (pol.get("polities") or {}).items():
         if isinstance(v, dict) and not v.get("org") and v.get("name"):
@@ -1103,7 +1154,8 @@ def main(argv=None):
     gaz = Gaz(gaz_rows)
     ctx = Ctx(threads, thread_pol, place_tag_pol, gaz, people)
     inst = institutions_of(entries)
-    lower = collections.Counter(w for e in entries for w in re.findall(r"(?<![\w.])([a-z]+)(?![\w-])", clean(e.get("c") or "")))
+    lower = collections.Counter(w for e in entries
+                                for w in re.findall(r"(?<![\w.])([a-z]+)(?![\w-])", clean(e.get("c") or "")))
     lower_words = {w for w, c in lower.items() if c >= 3}
     cands = candidates(entries, gaz, ctx, people, inst, list(provinces.values()), nations, list(vn.values()),
                        lower_words)
@@ -1118,7 +1170,12 @@ def main(argv=None):
                        "Xinjiang": {"xinjiang", ffold("Xinjiang Uygur Zizhiqu")},
                        "Ningxia": {"ningxia", ffold("Ningxia Huizu Zizhiqu")}, "Tibet": {"tibet", "xizang"}})
     rows, ambiguous, variants, why = new_rows(cands, world, gaz, zones, polities, prov_admin)
-    gaz2 = Gaz(gaz_rows + [{k: v for k, v in r.items() if not k.startswith("_")} for r in rows])
+    spelled = {}
+    for name, k in variants:
+        rs = [r for f, x in gaz.forms.items() if ffold(f) == k for r in x]
+        if rs:
+            spelled[name] = rs
+    gaz2 = Gaz(gaz_rows + [{k: v for k, v in r.items() if not k.startswith("_")} for r in rows], spelled)
     ctx2 = Ctx(threads, thread_pol, place_tag_pol, gaz2, people)
     ctx2.unique_counties = world.unique_counties
     ops, stopped = place_ops(entries, gaz2, ctx2, list(provinces.values()), list(nations))
@@ -1134,11 +1191,13 @@ def main(argv=None):
                 f.write(f"{r['key']}\t{r['name']}\t{r.get('st') or r.get('in')}\t{r['zone']}\t{','.join(r['_forms'])}\t"
                         f"{r['_src']}\t{' '.join(r['_occ'])}\n")
     if a.stats:
-        print(f"place ops {len(ops)}; entries with several places {sum(1 for o in ops if not isinstance(o['place']['at'], str))}")
+        several = sum(1 for o in ops if not isinstance(o["place"]["at"], str))
+        print(f"place ops {len(ops)}; entries with several places {several}")
         print(f"new rows {len(rows)}; by nation {collections.Counter(r.get('in') or 'us' for r in rows).most_common()}")
         print(f"new rows used by place ops {len(used & {r['key'] for r in rows})}")
         print(f"ambiguous names {len(ambiguous)}; spellings {len(variants)}; stopped leads {len(stopped)}; {dict(why)}")
-        print("stopped by reason", collections.Counter(re.sub(r" \(.*|: .*", "", r) for _, _, r in stopped).most_common())
+        print("stopped by reason",
+              collections.Counter(re.sub(r" \(.*|: .*", "", r) for _, _, r in stopped).most_common())
     return rows, ambiguous, ops, stopped
 
 

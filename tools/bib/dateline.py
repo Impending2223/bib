@@ -19,7 +19,7 @@ STYLE
     Nov. 19, 2026: "Write 'noon' as '12:00 p.m.'"), in a span "12:00–2 p.m."; midnight "12:00 a.m." (Nov. 19,
     about 10:45 a.m.: "Yes, '12:00 a.m.'"), "10 p.m.–12:00 a.m.", "12:00–6 a.m."; in the datelines only, the
     notes' prose as written (the same: "Datelines only").
- 3. The place: the entry's `place:` (places.py; the first of two), its gazetteer name without a leading article
+ 3. The place: the entry's `place:` (places.py; the first of its list), its gazetteer name without a leading article
     ("LBJ Ranch", "Plain of Jars": the owner, Nov. 27, 2026; `_bare`); else, until the location pass
     reaches it, its city (`city:` tag), else its State (`state:`), else its zone's city (Washington for the eastern
     zone, Peking, Moscow, Saigon ...). The clock: `time_zone`, else the place's zone; an exact time with neither
