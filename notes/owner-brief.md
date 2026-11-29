@@ -1646,3 +1646,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Nov. 29, 2026, 1:39 p.m. PT.** "An exception for this batch. Include events from January 1, 1960 on" (of the Chinese press readings, *Renmin Ribao* and *Cankao Xiaoxi*, Jan. 6–12, 1960).
 
 **Nov. 29, 2026, about 3:30 p.m. PT.** "New threads for Thailand and Malaya. North Korea is part of the Korea thread. If we don't have a Korea thread, make one." (of the Chinese press readings, Jan. 6–12, 1960; a Jan. 9 reader had filed Thai and Malayan items under Singapore and asked for threads.)
+
+**Nov. 29, 2026, evening.** "Create new threads for Burma and the Philippines." (on the Jan. 10 audit's proposal; their items had been filed under South Asia.)
