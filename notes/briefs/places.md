@@ -22,7 +22,7 @@ Papers title, "Remarks in Seattle"; "Hyannis Port"; a FRUS heading, "Moscow, Mar
 parenthetical, "(at Lushan)"); its tags (`city:`, `state:`, `place:`), read as evidence, not as proof (a city tag can
 name the subject, not the scene: "Kennedy, at the White House, on Birmingham" is Washington). Or by **the seat**
 (P4). Never from what you know but the entry does not say; never from the thread alone; never a guess. An entry you
-cannot place stays without one: no op. A wrong place is worse than none.
+cannot place stays without one: no op.
 
 P4. **The seat.** An act a body does only where it sits takes the seat, basis `seat`:
 - the Congress's floor acts (passage, votes, adoption, confirmation, a bill's introduction, a session convened or
@@ -47,8 +47,9 @@ P4. **The seat.** An act a body does only where it sits takes the seat, basis `s
 - NOT an election: a State's election (its returns) is the State (`state` places in the gazetteer, `kind: state`);
   a national election has no place (no op).
 
-P5. **A span or a series** (a week's hearings, a run of raids): the place of the entry's acts if one; two at most
-(P2); a campaign day across several cities: the first stop and no other (the entry's `c` order), basis `c`.
+P5. **A span or a series** (a week's hearings, a run of raids): the place of the entry's acts if one; a run across
+places, or a campaign day across several cities: every place, in the entry's `c` order, no cap (ruling 88 as amended,
+Nov. 28, 2026), basis `c`.
 
 P6. **Basis**, on each op: `c` (the entry's text names it), `n` (its note does), `tag` (a tag, read with the text, is
 the only evidence and the text does not contradict it), `seat` (P4). Give `note:` a few words where the basis is not

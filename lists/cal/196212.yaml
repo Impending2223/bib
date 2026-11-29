@@ -186,20 +186,24 @@ entries:
     date: '1962-12-02'
     thread: china
     also: [laos]
+    follows:
+      - cal.1962-12-02.china-leadership-4
     c: 'Phoumi Nosavan, Deputy Prime Minister and Minister of Finance of the Royal Lao government, begins a visit to China at the head of a Lao government delegation (to Dec. 4). In the visit, the day not given, the two sides issue a joint press communique: they will strictly observe the Geneva agreements of 1962 and hope the states concerned will faithfully carry out their provisions and respect Laos''s independence and neutrality.'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 258 (Dec. 2–4, 1962); [[w.chen-yi-nianpu]], 945 (Dec. 2, 1962; Chen Yi welcomes Phoumi Nosavan at the airport in the afternoon, gives a banquet for him, his wife and the delegation in the evening and speaks on the peaceful settlement in Laos, and with Li Xiannian meets the delegation). Names: Phoumi Nosavan. Check: the book gives the visit''s span, Zhou''s reception of the delegation and the communique, no day for either.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 258 (Dec. 2–4, 1962); [[w.chen-yi-nianpu]], 945 (Dec. 2, 1962; Chen Yi welcomes Phoumi Nosavan at the airport in the afternoon, gives a banquet for him, his wife and the delegation in the evening and speaks on the peaceful settlement in Laos, and with Li Xiannian meets the delegation). The order: after [[cal.1962-12-02.china-leadership-4]], the printed order alone ([[w.chen-yi-nianpu]], 945, its order on the page). Names: Phoumi Nosavan. Check: the book gives the visit''s span, Zhou''s reception of the delegation and the communique, no day for either.'
     src:
       c: a7140046
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 258: all'
         - 'w.chen-yi-nianpu 945: ?'
-    tags: [polity:prc, polity:laos, name:phoumi-nosavan]
+    tags: [polity:prc, polity:la, name:phoumi-nosavan]
   - id: cal.1962-12-02.china-leadership
     when: Dec. 2
     date: '1962-12-02'
     thread: china-leadership
+    follows:
+      - cal.1962-12-02.china-leadership-2
     c: Yang Shangkun 杨尚昆 calls at Zhu De's 朱德 home on his birthday.
-    n: '[[w.yang-shangkun-riji]], II, 229 (Dec. 2, 1962). The words: 早饭后 (II, 229). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Zhu De.'
+    n: '[[w.yang-shangkun-riji]], II, 229 (Dec. 2, 1962). The words: 早饭后 (II, 229). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-12-02.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 229, its order on the page). Names: Yang Shangkun, Zhu De.'
     src:
       c: 7ba2e71e
       rows:
@@ -250,7 +254,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives the delegation of the Japanese Consumers' Cooperative Union led by "Tianzhong Junjie" 田中俊介.
     n: '[[w.chen-yi-nianpu]], 945. The words: 上午 (945). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-12-01T22:00Z
       - 1962-12-02T04:00Z
@@ -428,7 +432,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 516: ?'
         - 'w.zhou-enlai-waijiao-huodong 343–44: 1'
-    tags: [polity:prc, polity:indonesia, polity:india, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+indonesia, name:sukarni]
+    tags: [polity:prc, polity:id, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+id, name:sukarni]
     time_zone: Asia/Shanghai
   - id: cal.1962-12-03.china-leadership-2
     when: Dec. 3
@@ -446,7 +450,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 344: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 258: 1'
         - 'w.chen-yi-nianpu 945: ?'
-    tags: [polity:prc, polity:laos, name:zhou-enlai, name:phoumi-nosavan, vis:only:prc+laos]
+    tags: [polity:prc, polity:la, name:zhou-enlai, name:phoumi-nosavan, vis:only:prc+la]
     time_zone: Asia/Shanghai
   - id: cal.1962-12-03.china-leadership-3
     when: Dec. 3
@@ -459,7 +463,7 @@ entries:
       c: be67a59f
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 258: all'
-    tags: [polity:prc, polity:brazil, vis:only:prc+brazil, name:mao-zedong]
+    tags: [polity:prc, polity:br, vis:only:prc+br, name:mao-zedong]
   - id: cal.1962-12-03.china-leadership-4
     when: Dec. 3
     date: '1962-12-03'
@@ -490,8 +494,10 @@ entries:
     when: Dec. 3
     date: '1962-12-03'
     thread: china-center
+    follows:
+      - cal.1962-12-03.china-leadership-5
     c: Li Fuchun 李富春 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 229 (Dec. 3, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Li Fuchun, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 229 (Dec. 3, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-12-03.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 229, its order on the page). Names: Li Fuchun, Yang Shangkun.'
     src:
       c: 1427db4f
       rows:
@@ -516,7 +522,7 @@ entries:
     thread: china-india-war
     c: 'Zhu De 朱德 receives Arudji Kartawinata 阿鲁季·卡塔威纳塔, Deputy Speaker of Indonesia''s Gotong Royong parliament 印度尼西亚合作国会, and his wife, and Ahmadi 阿赫马迪, Minister of Transmigration and Cooperatives, and his secretary.{1} On the Sino-Indian 中印 border he says: in September 1959 the NPC Standing Committee''s eighth session adopted a good resolution urging India to settle the border by peaceful talks; India did not listen and encroached, each time warned, until the two sides'' posts stood some fifty meters apart; China held back and urged them not to use force, but they pressed on and on Oct. 20 attacked in force, and this time China struck back; the clash came wholly of India''s refusal of advice and talks, thinking China''s transport hard and troops few there; China won in self-defense yet withdrew of itself behind the line of actual control of Nov. 7, 1959; China wants no war and no land by force, but American imperialism stirs things up, setting Asians to fight Asians; the Bandung spirit 万隆会议精神 should guide this age, and by it war can be ended and peace kept.{2}'
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1854–1855. Made public: 2016. Names: Zhu De.'
-    tags: [polity:prc, polity:indonesia, ok:fields-place, name:zhu-de, vis:only:prc+indonesia@2]
+    tags: [polity:prc, polity:id, ok:fields-place, name:zhu-de, vis:only:prc+id@2]
   - id: cal.1962-12-04.laos
     when: Dec. 4
     date: '1962-12-04'
@@ -633,8 +639,10 @@ entries:
     when: Dec. 4
     date: '1962-12-04'
     thread: china-zhou
+    follows:
+      - cal.1962-12-04.china-leadership
     c: 'Zhou Enlai, after hearing the Broadcasting Bureau''s Party group: broadcasting is the Party''s throat and in fact an important tool of dictatorship; its achievements in recent years are firm; it may be changed to a Party-committee system, with no Party group and a political department, Ding Laifu first secretary, Mei Yi second, Li Zhefu head of the political department.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 517 (Dec. 4, 1962). Made public: 1997. Names: Zhou Enlai, Ding Laifu, Mei Yi, Li Zhefu.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 517 (Dec. 4, 1962). Made public: 1997. The order: after [[cal.1962-12-04.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 517, its order on the page). Names: Zhou Enlai, Ding Laifu, Mei Yi, Li Zhefu.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:ding-laifu, name:li-zhefu, name:mei-yi]
   - id: cal.1962-12-04.soviet-union
     when: Dec. 4–8
@@ -731,7 +739,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives Arudji Kartawinata 阿鲁季·卡塔威纳塔, Deputy Speaker of the Gotong Royong parliament, and his wife, and Ahmadi, Minister of Transmigration and Cooperatives.
     n: '[[w.chen-yi-nianpu]], 945. The words: 下午 (945). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:id, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-12-04T04:00Z
       - 1962-12-04T10:00Z
@@ -741,9 +749,11 @@ entries:
     when: Dec. 4
     date: '1962-12-04'
     thread: china-foreign
+    follows:
+      - cal.1962-12-04.china-leadership-7
     c: Chen Yi 陈毅 receives Sukarni Kartodiwirjo 苏卡尼·卡托迪维约, the Indonesian Ambassador.
-    n: '[[w.chen-yi-nianpu]], 945. The words: 下午 (945). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 945. The words: 下午 (945). The order: after [[cal.1962-12-04.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 945, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:id, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-12-04T04:00Z
       - 1962-12-04T10:00Z
@@ -753,9 +763,11 @@ entries:
     when: Dec. 4
     date: '1962-12-04'
     thread: china-foreign
+    follows:
+      - cal.1962-12-04.china-leadership-7
     c: Chen Yi 陈毅 receives Raza 罗查, the Pakistani Ambassador.
-    n: '[[w.chen-yi-nianpu]], 945. See [[cal.1962-12-04.china-leadership-8]]. The words: 下午 (945). Names: Chen Yi, Raza.'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, name:raza-nawabzada-agha-mohammad, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 945. The order: after [[cal.1962-12-04.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 945, its order on the page). See [[cal.1962-12-04.china-leadership-8]]. The words: 下午 (945). Names: Chen Yi, Raza.'
+    tags: [polity:prc, polity:pk, name:chen-yi, name:raza-nawabzada-agha-mohammad, ok:fields-place]
     time_range:
       - 1962-12-04T04:00Z
       - 1962-12-04T10:00Z
@@ -950,8 +962,10 @@ entries:
     date: '1962-12-05'
     thread: china-zhou
     also: [china-army]
+    follows:
+      - cal.1962-12-05.china-leadership-4
     c: Zhou Enlai at the Secretariat on the defense industry;{1} it agrees with Luo Ruiqing's general view, keeps the relation of the defense research bodies and the production departments as it is, to be harmonized by closer cooperation, and sets up a Fourth Ministry of Machine Building (the radio industry).{2}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 517 (Dec. 5, 1962); [[w.yang-shangkun-riji]], II, 230 (Dec. 5, 1962; the Secretariat, 3:30 to 6 p.m., hears the war industry; Zhou Enlai not named); [[w.deng-xiaoping-nianpu-1904]], III, 1736 (Dec. 5, 1962; afternoon; Deng presides, Zhou attends; Luo Ruiqing on the defense industry; decided, a Fourth Ministry of Machine Building); [[w.peng-zhen-nianpu-1902]], IV, 230 (Dec. 5, 1962, afternoon; the Secretariat''s 344th meeting; Peng Zhen there, Zhou Enlai attending; Luo Ruiqing on the defense industry; a Fourth Ministry of Machine Building (radio industry) agreed; the Defense Industry Office a working body of the State Council, answering also to the Center). Continues 518. Made public: 1997. Names: Zhou Enlai, Luo Ruiqing.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 517 (Dec. 5, 1962); [[w.yang-shangkun-riji]], II, 230 (Dec. 5, 1962; the Secretariat, 3:30 to 6 p.m., hears the war industry; Zhou Enlai not named); [[w.deng-xiaoping-nianpu-1904]], III, 1736 (Dec. 5, 1962; afternoon; Deng presides, Zhou attends; Luo Ruiqing on the defense industry; decided, a Fourth Ministry of Machine Building); [[w.peng-zhen-nianpu-1902]], IV, 230 (Dec. 5, 1962, afternoon; the Secretariat''s 344th meeting; Peng Zhen there, Zhou Enlai attending; Luo Ruiqing on the defense industry; a Fourth Ministry of Machine Building (radio industry) agreed; the Defense Industry Office a working body of the State Council, answering also to the Center). Continues 518. Made public: 1997. The order: after [[cal.1962-12-05.china-leadership-4]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 229, 230). Names: Zhou Enlai, Luo Ruiqing.'
     src:
       c: df846fc8
       rows:
@@ -971,8 +985,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [vietnam-hanoi, china-foreign]
+    follows:
+      - cal.1962-12-05.china-leadership
     c: Zhou Enlai receives the Vietnamese government trade delegation, and the same day attends the signing of the Sino-Vietnamese trade protocol and the Sino-Vietnamese treaty of commerce and navigation.{1}
-    n: '"[Summary of Trade Negotiations with Korea and Vietnam for 1963](https://digitalarchive.umd.edu/document/121759)" (Jan. 30, 1963), PRC FMA 106-01008-18, 48–53, obtained by Shen Zhihua, trans. Jeffrey Wang and Charles Kraus, Wilson Center Digital Archive (the signing, Dec. 5: the treaty of commerce and navigation and the protocol for 1963). [[w.zhou-enlai-nianpu-1949]], II, 518 (Dec. 5, 1962); [[w.zhou-enlai-waijiao-huodong]], 344 (Dec. 5, 1962; 下午, 中南海西花厅). Names: Zhou Enlai.'
+    n: '"[Summary of Trade Negotiations with Korea and Vietnam for 1963](https://digitalarchive.umd.edu/document/121759)" (Jan. 30, 1963), PRC FMA 106-01008-18, 48–53, obtained by Shen Zhihua, trans. Jeffrey Wang and Charles Kraus, Wilson Center Digital Archive (the signing, Dec. 5: the treaty of commerce and navigation and the protocol for 1963). [[w.zhou-enlai-nianpu-1949]], II, 518 (Dec. 5, 1962); [[w.zhou-enlai-waijiao-huodong]], 344 (Dec. 5, 1962; 下午, 中南海西花厅). The order: after [[cal.1962-12-05.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 517, 518). Names: Zhou Enlai.'
     src:
       c: 69ee55a8
       rows:
@@ -1269,8 +1285,10 @@ entries:
     when: Dec. 6
     date: '1962-12-06'
     thread: china-center
+    follows:
+      - cal.1962-12-06.china-leadership-4
     c: Zeng San 曾三 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 230 (Dec. 6, 1962). The words: 上午 (II, 230). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Zeng San, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 230 (Dec. 6, 1962). The words: 上午 (II, 230). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-12-06.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 230, its order in the item). Names: Zeng San, Yang Shangkun.'
     src:
       c: cea333b5
       rows:
@@ -1295,14 +1313,16 @@ entries:
     thread: china-foreign
     c: Phoumi Nosavan cables Chen Yi 陈毅 his thanks from Hanoi.
     n: '[[w.chen-yi-nianpu]], 945. Names: Phoumi Nosavan, Chen Yi.'
-    tags: [polity:prc, polity:laos, name:phoumi-nosavan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:la, name:phoumi-nosavan, name:chen-yi, ok:fields-place]
   - id: cal.1962-12-06.china-leadership-9
     when: Dec. 6
     date: '1962-12-06'
     thread: china-foreign
+    follows:
+      - cal.1962-12-06.china-leadership-8
     c: Chen Yi 陈毅 speaks and toasts at the reception of Toivola, the Finnish Ambassador, at the embassy on Finland's forty-fifth anniversary.
-    n: '[[w.chen-yi-nianpu]], 945. The words: 晚上 (945). Names: Chen Yi.'
-    tags: [polity:prc, polity:finland, name:chen-yi]
+    n: '[[w.chen-yi-nianpu]], 945. The words: 晚上 (945). The order: after [[cal.1962-12-06.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 945, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:fi, name:chen-yi]
     time_range:
       - 1962-12-06T11:00Z
       - 1962-12-06T14:00Z
@@ -1325,8 +1345,10 @@ entries:
     date: '1962-12-06'
     place: peking
     thread: china-economy
+    follows:
+      - cal.1962-12-06.china-leadership-6
     c: Peking 北京. Peng Zhen 彭真 with leaders of the Peking committee 北京市委 and of factories on the campaign for more output and thrift.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 229. Made public: 2012. See [[cal.1962-11-28.china-leadership-5]]. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 229. Made public: 2012. The order: after [[cal.1962-12-06.china-leadership-6]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 229, its order in the item). See [[cal.1962-11-28.china-leadership-5]]. Names: Peng Zhen.'
     src:
       c: a69da007
       rows:
@@ -1511,7 +1533,7 @@ entries:
       c: e563ad85
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 258: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-12-08.china-2
     when: Dec. 8
     date: '1962-12-08'
@@ -1523,7 +1545,7 @@ entries:
       c: fb1e2515
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 258: all'
-    tags: [polity:prc, polity:tanzania, name:liu-shaoqi, name:zhou-enlai, name:nyerere-julius-k]
+    tags: [polity:prc, polity:tz, name:liu-shaoqi, name:zhou-enlai, name:nyerere-julius-k]
   - id: cal.1962-12-08.china-3
     when: Dec. 8
     date: '1962-12-08'
@@ -1535,7 +1557,7 @@ entries:
       c: df5466e3
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 258–259: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-12-08.china-leadership-3
     when: Dec. 8
     date: '1962-12-08'
@@ -1601,15 +1623,17 @@ entries:
     date: '1962-12-09'
     thread: china-india-war
     also: [south-asia, china-zhou-foreign]
+    follows:
+      - cal.1962-12-09.china
     c: 'Zhou Enlai telegraphs Bandaranaike, for the Colombo conference of non-aligned states, wishing success to the six-state Afro-Asian conference to promote reopening of Sino-Indian talks: the boundary question can and should be settled by peaceful talks between the two for a fair and reasonable outcome;{1} China''s cease-fire and pullback of its own accord have stopped the clash and eased the situation, and it has begun to release Indian wounded and sick prisoners.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 518 (Dec. 9, 1962); [[w.zhou-enlai-waijiao-huodong]], 344–45 (Dec. 9, 1962); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 259 (Dec. 9, 1962; Zhou cables Prime Minister Bandaranaike of Ceylon, wishing the Colombo conference success). Continues 519; footnote: the conference met at Colombo Dec. 10–12 and hoped Bandaranaike would visit Peking and Delhi to carry its views. Made public: 1993. Names: Zhou Enlai, Srimavo Bandaranaike.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 518 (Dec. 9, 1962); [[w.zhou-enlai-waijiao-huodong]], 344–45 (Dec. 9, 1962); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 259 (Dec. 9, 1962; Zhou cables Prime Minister Bandaranaike of Ceylon, wishing the Colombo conference success). Continues 519; footnote: the conference met at Colombo Dec. 10–12 and hoped Bandaranaike would visit Peking and Delhi to carry its views. Made public: 1993. The order: after [[cal.1962-12-09.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 259, its order on the page). Names: Zhou Enlai, Srimavo Bandaranaike.'
     src:
       c: 00c7dd18
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 518: ?'
         - 'w.zhou-enlai-waijiao-huodong 344–45: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 259: 1'
-    tags: [polity:prc, polity:ceylon, name:zhou-enlai, name:bandaranaike-srimavo, vis:only:prc+ceylon]
+    tags: [polity:prc, polity:lk, name:zhou-enlai, name:bandaranaike-srimavo, vis:only:prc+lk]
   - id: cal.1962-12-09.china
     when: Dec. 9
     date: '1962-12-09'
@@ -1621,14 +1645,16 @@ entries:
       c: a8b9cb60
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 259: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-12-09.china-leadership-2
     when: Dec. 9
     date: '1962-12-09'
     place: peking
     thread: china-mao
+    follows:
+      - cal.1962-12-09.china-leadership-4
     c: Mao 毛泽东 leaves Peking 北京, by the diary.
-    n: '[[w.yang-shangkun-riji]], II, 231 (Dec. 9, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Mao Zedong.'
+    n: '[[w.yang-shangkun-riji]], II, 231 (Dec. 9, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-12-09.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 231, its order on the page). Names: Mao Zedong.'
     src:
       c: ffd3289f
       rows:
@@ -1655,8 +1681,10 @@ entries:
     when: Dec. 9
     date: '1962-12-09'
     thread: china-zhou
+    follows:
+      - cal.1962-12-09.china-leadership-3
     c: Yang Shangkun 杨尚昆 with Zhou Enlai 周恩来, by telephone.
-    n: '[[w.yang-shangkun-riji]], II, 231 (Dec. 9, 1962). The words: 晚饭后看了电影……孔原同志来谈话。与恩来同志通电话，2时回家睡 (II, 231). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Zhou Enlai.'
+    n: '[[w.yang-shangkun-riji]], II, 231 (Dec. 9, 1962). The words: 晚饭后看了电影……孔原同志来谈话。与恩来同志通电话，2时回家睡 (II, 231). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-12-09.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 231, its order in the item). Names: Yang Shangkun, Zhou Enlai.'
     src:
       c: 15ca1ee2
       rows:
@@ -1667,7 +1695,7 @@ entries:
     date: '1962-12-09'
     place: peking
     thread: china-foreign
-    c: Chen Yi 陈毅 at the joint concert of Soviet musicians and the Central Philharmonic's orchestra in the Cultural Palace of Nationalities 民族文化宫; in the interval receives the conductor *Niyaji* 尼亚基, the cellist *Kenusaiweiciji* 克努赛维茨基, the pianist *Malining* 马利宁 and the accompanist *Kaci* 卡茨.
+    c: Chen Yi 陈毅 at the joint concert of Soviet musicians and the Central Philharmonic's orchestra in the Cultural Palace of Nationalities 民族文化宫; in the interval receives the conductor "Niyaji" 尼亚基, the cellist "Kenusaiweiciji" 克努赛维茨基, the pianist "Malining" 马利宁 and the accompanist "Kaci" 卡茨.
     n: '[[w.chen-yi-nianpu]], 945. The words: 晚上 (945). Names: Chen Yi.'
     tags: [polity:prc, polity:ussr, name:chen-yi]
     time_range:
@@ -1792,7 +1820,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 345: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 259: 2'
         - 'w.chen-yi-nianpu 945: ?'
-    tags: [polity:prc, polity:pakistan, name:zhou-enlai]
+    tags: [polity:prc, polity:pk, name:zhou-enlai]
     time_range:
       - 1962-12-10T11:00Z
       - 1962-12-10T14:00Z
@@ -1818,7 +1846,7 @@ entries:
       c: 769a1389
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 259, 263–264: all'
-    tags: [polity:prc, polity:ceylon, polity:cambodia, polity:burma, polity:indonesia, polity:uar, polity:ghana, polity:india, name:bandaranaike-srimavo, name:zhou-enlai]
+    tags: [polity:prc, polity:lk, polity:kh, polity:bu, polity:id, polity:uar, polity:gh, polity:in, name:bandaranaike-srimavo, name:zhou-enlai]
   - id: cal.1962-12-10.china-leadership-3
     when: Dec. 10
     date: '1962-12-10'
@@ -1852,8 +1880,11 @@ entries:
     when: Dec. 10
     date: '1962-12-10'
     thread: china-organization
+    follows:
+      - cal.1962-12-10.china-leadership-3
+      - cal.1962-12-10.china-leadership-4
     c: Wang Yuming 王愈明 and Hu Jianqing 胡剑青 with Yang Shangkun 杨尚昆 on the trade unions' work conference.
-    n: '[[w.yang-shangkun-riji]], II, 232 (Dec. 10, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Wang Yuming, Hu Jianqing, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 232 (Dec. 10, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-12-10.china-leadership-3]] and [[cal.1962-12-10.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 231, 232). Names: Wang Yuming, Hu Jianqing, Yang Shangkun.'
     src:
       c: 8b68366e
       rows:
@@ -1981,7 +2012,7 @@ entries:
       c: 7cce5de4
       rows:
         - 'w.zhou-enlai-waijiao-huodong 345: all'
-    tags: [polity:prc, polity:ceylon, name:zhou-enlai, name:bandaranaike-srimavo]
+    tags: [polity:prc, polity:lk, name:zhou-enlai, name:bandaranaike-srimavo]
   - id: cal.1962-12-11.china
     when: Dec. 11
     date: '1962-12-11'
@@ -1993,7 +2024,7 @@ entries:
       c: 0163e04b
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 260: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-12-11.china-leadership-3
     when: Dec. 11
     date: '1962-12-11'
@@ -2142,10 +2173,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [japan]
-    c: Yangfeng Jiadao 养蜂夹道, 4:30 p.m. Deng Xiaoping 邓小平 talks with Japanese Communists and gives them a dinner, to 7:30; Ii Yashirō 伊井弥四郎 of the Secretariat and four Central Committee members (平苇信行, 深谷进, 西馆仁, 冈本博之). Yang Shangkun 杨尚昆 there.
+    c: Yangfeng Jiadao 养蜂夹道, 4:30 p.m. Deng Xiaoping 邓小平 talks with Japanese Communists and gives them a dinner, to 7:30; Ii Yashirō 伊井弥四郎 of the Secretariat and four Central Committee members, "Pingwei Xinxing" 平苇信行, "Shengu Jin" 深谷进, "Xiguan Ren" 西馆仁 and "Gangben Bozhi" 冈本博之. Yang Shangkun 杨尚昆 there.
     n: '[[w.yang-shangkun-riji]], II, 232 (Dec. 12, 1962; note 1: the five); [[w.deng-xiaoping-nianpu-1904]], III, 1736–1737 (Dec. 12, 1962; afternoon; Deng sees the JCP delegation under Ii Yashirō and gives a dinner; on the differences in the movement and the CCP delegations at the Hungarian, Bulgarian, Czechoslovak and Italian congresses); [[w.peng-zhen-nianpu-1902]], IV, 231 (Dec. 12, 1962; Peng Zhen, with Deng Xiaoping, Yang Shangkun, Liao Chengzhi, Liu Ningyi and others, meets and gives a dinner for the Japanese Communist Party''s delegation under Ii Yashirō, secretary of its Secretariat). The words: 4时半……6时半宴会……7时半完毕 (II, 232). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Deng Xiaoping, Yang Shangkun, Ii Yashiro.'
     src:
-      c: 8edd08f8
+      c: 23a3af0a
       rows:
         - 'w.yang-shangkun-riji II, 232: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1736–1737: ?'
@@ -2174,8 +2205,9 @@ entries:
     thread: china-center
     follows:
       - cal.1962-12-12.china-leadership-2
+      - cal.1962-12-12.china-leadership
     c: Wang Yuming 王愈明 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 232 (Dec. 12, 1962). The words: 7时半完毕……回家后同绍京谈话……王愈明来谈话 (II, 232). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Wang Yuming, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 232 (Dec. 12, 1962). The words: 7时半完毕……回家后同绍京谈话……王愈明来谈话 (II, 232). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-12-12.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 232, its order on the page). Names: Wang Yuming, Yang Shangkun.'
     src:
       c: f6009205
       rows:
@@ -2451,8 +2483,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [soviet-union, comecon]
+    follows:
+      - cal.1962-12-14.china-leadership-4
     c: The Chinese delegation to the Czechoslovak congress returns to Peking.{1}
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 514 ("the 14th"); [[w.yang-shangkun-riji]], II, 233 (Dec. 14, 1962; Yang Shangkun meets Wu Xiuquan at the Eastern Suburb airport, 2 p.m., and talks with him half an hour). See [[cal.1962-12-08.soviet-union]].'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 514 ("the 14th"); [[w.yang-shangkun-riji]], II, 233 (Dec. 14, 1962; Yang Shangkun meets Wu Xiuquan at the Eastern Suburb airport, 2 p.m., and talks with him half an hour). The order: after [[cal.1962-12-14.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 233, its order on the page). See [[cal.1962-12-08.soviet-union]].'
     src:
       c: a1601afe
       rows:
@@ -2470,7 +2504,7 @@ entries:
       c: 5e6b6af2
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 260: all'
-    tags: [polity:prc, polity:tanzania, name:nyerere-julius-k]
+    tags: [polity:prc, polity:tz, name:nyerere-julius-k]
   - id: cal.1962-12-14.china-3
     when: Dec. 14–16
     date: '1962-12-14'
@@ -2482,7 +2516,7 @@ entries:
       c: 3be78223
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 260: all'
-    tags: [polity:prc, polity:india, name:zhang-wenjin]
+    tags: [polity:prc, polity:in, name:zhang-wenjin]
   - id: cal.1962-12-14.china-leadership-4
     when: Dec. 14
     date: '1962-12-14'
@@ -2505,8 +2539,10 @@ entries:
     time: 1962-12-14T11:00Z
     thread: china-foreign
     also: [soviet-union]
+    follows:
+      - cal.1962-12-14.china-leadership-3
     c: At Liu Shaoqi's 刘少奇, 7 p.m., on answering Khrushchev's 赫鲁晓夫 speech. After asking Mao, the editorial to appear the next day; the speech to be studied before deciding what to do. Yang Shangkun 杨尚昆 there.
-    n: '[[w.yang-shangkun-riji]], II, 233 (Dec. 14, 1962; note 1: Khrushchev''s report to the Supreme Soviet, "The present international situation and the Soviet Union''s foreign policy," dated by the note Dec. 2, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1737 (Dec. 14, 1962; Deng at the meeting at Liu''s on Khrushchev''s report to the Supreme Soviet, "The present international situation and the foreign policy of the Soviet Union," and other matters; the chronology prints the report''s date as Dec. 2). The words: 晚间7时 (II, 233). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Liu Shaoqi, Khrushchev, Yang Shangkun. Check: the date of Khrushchev''s report: the editors'' note prints Dec. 2; the registered row has Dec. 12.'
+    n: '[[w.yang-shangkun-riji]], II, 233 (Dec. 14, 1962; note 1: Khrushchev''s report to the Supreme Soviet, "The present international situation and the Soviet Union''s foreign policy," dated by the note Dec. 2, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1737 (Dec. 14, 1962; Deng at the meeting at Liu''s on Khrushchev''s report to the Supreme Soviet, "The present international situation and the foreign policy of the Soviet Union," and other matters; the chronology prints the report''s date as Dec. 2). The words: 晚间7时 (II, 233). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-12-14.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 233, its order on the page). Names: Liu Shaoqi, Khrushchev, Yang Shangkun. Check: the date of Khrushchev''s report: the editors'' note prints Dec. 2; the registered row has Dec. 12.'
     src:
       c: '85172184'
       rows:
@@ -2519,8 +2555,10 @@ entries:
     when: Dec. 14
     date: '1962-12-14'
     thread: china-center
+    follows:
+      - cal.1962-12-14.china-leadership-3
     c: Yang Shangkun 杨尚昆 finishes reading Khrushchev's 赫鲁晓夫 speech. Tian Jiaying 田家英 with him that night.
-    n: '[[w.yang-shangkun-riji]], II, 233 (Dec. 14, 1962). The words: 办公到3时回家睡。把赫的讲话读完了 (II, 233). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Khrushchev, Tian Jiaying.'
+    n: '[[w.yang-shangkun-riji]], II, 233 (Dec. 14, 1962). The words: 办公到3时回家睡。把赫的讲话读完了 (II, 233). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-12-14.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 233, its order on the page). Names: Yang Shangkun, Khrushchev, Tian Jiaying.'
     src:
       c: 2d3a2ad4
       rows:
@@ -2535,8 +2573,10 @@ entries:
     when: Dec. 14
     date: '1962-12-14'
     thread: china-bomb
+    follows:
+      - cal.1962-12-14.china-leadership-5
     c: 'Deng Xiaoping 邓小平 signs and issues the Center''s decision setting up a Fifteen-Man Special Committee 十五人专门委员会 under the Center''s direct leadership, to strengthen the leadership of the atomic energy industry and win greater results in a shorter time: Zhou Enlai 周恩来 its chairman; He Long 贺龙, Li Fuchun 李富春, Li Xiannian 李先念, Bo Yibo 薄一波, Lu Dingyi 陆定一, Nie Rongzhen 聂荣臻, Luo Ruiqing 罗瑞卿, Zhao Erlu 赵尔陆, Zhang Aiping 张爱萍, Wang Heshou 王鹤寿, Liu Jie 刘杰, Sun Zhiyuan 孙志远, Duan Junyi 段君毅 and Gao Yang 高扬.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1737–1738 (Dec. 14, 1962). The chronology gives it under the 14th, a second item of the day (III, 1738 n.1: Gao Yang, Minister of Chemical Industry). Made public: 2009 (the nianpu). See [[cal.1962-11-17.china]]. Names: Deng Xiaoping, Zhou Enlai, He Long, Li Fuchun, Li Xiannian, Bo Yibo, Lu Dingyi, Nie Rongzhen, Luo Ruiqing, Zhao Erlu, Zhang Aiping, Liu Jie, Sun Zhiyuan, Duan Junyi, Gao Yang, Wang Heshou.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1737–1738 (Dec. 14, 1962). The chronology gives it under the 14th, a second item of the day (III, 1738 n.1: Gao Yang, Minister of Chemical Industry). Made public: 2009 (the nianpu). The order: after [[cal.1962-12-14.china-leadership-5]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1737, 1737–1738, its order on the pages). See [[cal.1962-11-17.china]]. Names: Deng Xiaoping, Zhou Enlai, He Long, Li Fuchun, Li Xiannian, Bo Yibo, Lu Dingyi, Nie Rongzhen, Luo Ruiqing, Zhao Erlu, Zhang Aiping, Liu Jie, Sun Zhiyuan, Duan Junyi, Gao Yang, Wang Heshou.'
     src:
       c: 5b965372
       rows:
@@ -2882,7 +2922,7 @@ entries:
     also: [japan]
     c: 'Chen Yi 陈毅 speaks and toasts at the reception of Nan Hanchen 南汉宸, chairman of the China Council for the Promotion of International Trade, for Suzuki Kazuo of the Japan–China Trade Promotion Association, Shukuya Eiichi and Kimura Ichizō of the Japan Association for the Promotion of International Trade: China wishes to promote trade with Japan; Sino-Japanese friendship no outside power can stop.'
     n: '[[w.chen-yi-nianpu]], 946. The words: 晚上 (946). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-12-17T11:00Z
       - 1962-12-17T14:00Z
@@ -3054,7 +3094,7 @@ entries:
       c: e2b02fc3
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 261: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-12-18.china-leadership-2
     when: Dec. 18
     date: '1962-12-18'
@@ -3067,7 +3107,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 261: all'
         - 'w.chen-yi-nianpu 946: ?'
-    tags: [polity:prc, polity:cambodia, polity:india, name:chen-yi]
+    tags: [polity:prc, polity:kh, polity:in, name:chen-yi]
     time_range:
       - 1962-12-18T11:00Z
       - 1962-12-18T14:00Z
@@ -3138,8 +3178,10 @@ entries:
     when: Dec. 18
     date: '1962-12-18'
     thread: china-center
+    follows:
+      - cal.1962-12-18.china-leadership-5
     c: Lai Zulie 赖祖烈 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 234 (Dec. 18, 1962). The words: 上午……赖祖烈来谈 (II, 234). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Lai Zulie, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 234 (Dec. 18, 1962). The words: 上午……赖祖烈来谈 (II, 234). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-12-18.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 234, its order in the item). Names: Lai Zulie, Yang Shangkun.'
     src:
       c: e70561a3
       rows:
@@ -3239,7 +3281,7 @@ entries:
       c: f9fb3437
       rows:
         - 'w.zhou-enlai-waijiao-huodong 345: all'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai]
+    tags: [polity:prc, polity:id, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1962-12-19.china-leadership-2
     when: Dec. 19
@@ -3248,7 +3290,7 @@ entries:
     also: [china-foreign]
     c: Liu Shaoqi receives Arudji Kartawinata (阿鲁季·卡塔威纳塔), vice-chairman of Indonesia's Cooperative Congress, and Ahmadi (阿赫马迪), the Minister of Migration and Cooperatives.
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 567 (Dec. 19, 1962). Names: Liu Shaoqi.'
-    tags: [polity:prc, polity:indonesia, name:liu-shaoqi]
+    tags: [polity:prc, polity:id, name:liu-shaoqi]
   - id: cal.1962-12-19.china-leadership-3
     when: Dec. 19
     date: '1962-12-19'
@@ -3278,7 +3320,7 @@ entries:
       c: caae694d
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 261: all'
-    tags: [polity:prc, polity:albania]
+    tags: [polity:prc, polity:al]
   - id: cal.1962-12-19.china-leadership-4
     when: Dec. 19
     date: '1962-12-19'
@@ -3459,7 +3501,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 519: ?'
         - 'w.zhou-enlai-waijiao-huodong 345: 1'
         - 'w.chen-yi-nianpu 946: ?'
-    tags: [polity:prc, polity:afghanistan, name:zhou-enlai]
+    tags: [polity:prc, polity:af, name:zhou-enlai]
     time_range:
       - 1962-12-20T11:00Z
       - 1962-12-20T14:00Z
@@ -3503,8 +3545,10 @@ entries:
     place: jinan
     thread: china-agriculture
     also: [china-organization, china-economy]
+    follows:
+      - cal.1962-12-20.china-leadership-5
     c: 'Jinan 济南, Shandong 山东省. Zhu De 朱德 arrives.{1} He hears Bai Rubing 白如冰, a secretary of the Shandong committee''s Secretariat 中共山东省委书记处, and the vice-governors Su Yiran 苏毅然 and Liu Binglin 刘秉琳 on village work. Told that some village cadres'' conduct is bad and they embezzle grain, he says: embezzlement breaks the law, a few to be punished to teach the many; much lawlessness is within the Party, and the control commission 监察委员会 must first educate the Party''s cadres; more goods for export, handicrafts developed, the supply cooperatives put right.{2}'
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1856. Made public: 2016. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1856. Made public: 2016. The order: after [[cal.1962-12-20.china-leadership-5]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1856, its order on the page). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, vis:only:prc@2]
   - id: cal.1962-12-21.cuba
     when: Dec. 21
@@ -3601,8 +3645,10 @@ entries:
     when: Dec. 21
     date: '1962-12-21'
     thread: china-center
+    follows:
+      - cal.1962-12-21.china-leadership-4
     c: Yang Shangkun 杨尚昆 with Liu Lantao 刘澜涛, by telephone.
-    n: '[[w.yang-shangkun-riji]], II, 235 (Dec. 21, 1962). The words: 下午……与澜涛同志通电话 (II, 235). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Liu Lantao.'
+    n: '[[w.yang-shangkun-riji]], II, 235 (Dec. 21, 1962). The words: 下午……与澜涛同志通电话 (II, 235). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-12-21.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 235, its order in the item). Names: Yang Shangkun, Liu Lantao.'
     src:
       c: c65b8dca
       rows:
@@ -3633,8 +3679,10 @@ entries:
     when: Dec. 21
     date: '1962-12-21'
     thread: china-center
+    follows:
+      - cal.1962-12-21.china-leadership-6
     c: Kong Yuan 孔原 with Yang Shangkun 杨尚昆, to midnight.
-    n: '[[w.yang-shangkun-riji]], II, 235 (Dec. 21, 1962). The words: 孔原同志来谈话到12时 (II, 235). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Kong Yuan, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 235 (Dec. 21, 1962). The words: 孔原同志来谈话到12时 (II, 235). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-12-21.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 235, its order on the page). Names: Kong Yuan, Yang Shangkun.'
     src:
       c: 8df651cd
       rows:
@@ -3673,8 +3721,10 @@ entries:
     date: '1962-12-21'
     place: nanjing
     thread: china-leadership
+    follows:
+      - cal.1962-12-21.china-leadership-9
     c: Nanjing 南京. Zhu De 朱德 visits the Nanjing Zhongshan botanical garden 南京中山植物园.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1857. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1857. The order: after [[cal.1962-12-21.china-leadership-9]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1856–1857, 1857). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
   - id: cal.1962-12-22.congo
     when: Dec. 22
@@ -3714,7 +3764,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 345: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 261: 1'
         - 'w.chen-yi-nianpu 946: ?'
-    tags: [polity:prc, polity:ceylon, polity:india, name:zhou-enlai, name:chen-yi, name:bandaranaike-srimavo, vis:only:prc+ceylon, name:g-s-peiris]
+    tags: [polity:prc, polity:lk, polity:in, name:zhou-enlai, name:chen-yi, name:bandaranaike-srimavo, vis:only:prc+lk, name:g-s-peiris]
     time_range:
       - 1962-12-21T22:00Z
       - 1962-12-22T04:00Z
@@ -3780,7 +3830,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 at the cocktail party of Reiz Malile, the Albanian Ambassador, for the Albanian–Chinese Friendship Association delegation led by *Peidi Shamubuli* 佩蒂·沙姆布利.
     n: '[[w.chen-yi-nianpu]], 946. See [[cal.1962-11-24.china-leadership-5]]. The words: 晚上 (946). Names: Chen Yi.'
-    tags: [polity:prc, polity:albania, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:al, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-12-22T11:00Z
       - 1962-12-22T14:00Z
@@ -3871,7 +3921,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 345: all'
         - 'w.chen-yi-nianpu 946–947: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 233: ?'
-    tags: [polity:prc, polity:albania, name:zhou-enlai, name:jiang-nanxiang]
+    tags: [polity:prc, polity:al, name:zhou-enlai, name:jiang-nanxiang]
     time_range:
       - 1962-12-23T11:00Z
       - 1962-12-23T14:00Z
@@ -3971,7 +4021,7 @@ entries:
     c: Kennedy calls Cardinal Cushing, who pledges $1 million, and General Clay, who raises the other $1,925,000 and signs a personal note for it.{3} At the President's suggestion, Kennedy asks Cushing for a million before the day is over; by Cushing's account he calls back that afternoon, within three hours, the money to be at the White House before six.{4} Cushing is a sponsor of the Families Committee, Clay head of its fund-raising.{5}
     n: '[[w.guthman-we-band-of-brothers]], 136; [[w.schlesinger-robert-kennedy-and-his]], 537 (Robert Kennedy turns to Cushing, who raises $1 million in a few hours from Latin American friends; Clay raises the rest on his personal note; not the flights, the hour, the figure $1,925,000 or the calls of Nolan and Williams); [[w.odonnell-johnny-we-hardly-knew]], 311–12 (Cushing''s account: Robert Kennedy telephones him, at the President''s suggestion, to ask for a million dollars before the day is over, to get the prisoners out before Christmas; he calls back in three hours with the money, to be delivered to the White House before six that night; Robert Kennedy had raised $1,900,000 with the help of General Clay; not Nolan and Williams''s calls, the flights, the hour or Katzenbach); [[w.odonnell-johnny-we-hardly-knew]], 311. The order: after [[cal.1962-12-24.cuba-6]], [[w.guthman-we-band-of-brothers]], 136 ("Bob immediately made two phone calls"). To check: Richard Cardinal Cushing, recorded interview by Jean Stein, n.d., 3, Stein Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 537 n.16). See [[cal.1962-12-23.cuba]]. Names: Robert Kennedy, Clay, Cushing. Check: the hour of the calls to Cushing and Clay.'
     src:
-      c: 53d2a8d8
+      c: '23091412'
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 537: ?'
         - 'w.odonnell-johnny-we-hardly-knew 311–12: ?'
@@ -4027,7 +4077,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Dec. 24, 1962: 1, 2'
         - 'w.jianguo-yilai-mao-zedong XVI, 449–450: 2'
-    tags: [polity:prc, polity:italy, name:mao-zedong, name:liu-shaoqi, name:chen-boda, name:kang-sheng, name:togliatti-palmiro, vis:only:prc, name:hu-qiaomu, name:tian-jiaying, name:wang-jiaxiang, name:yang-shangkun]
+    tags: [polity:prc, polity:it, name:mao-zedong, name:liu-shaoqi, name:chen-boda, name:kang-sheng, name:togliatti-palmiro, vis:only:prc, name:hu-qiaomu, name:tian-jiaying, name:wang-jiaxiang, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1962-12-24.china-leadership-2
     when: Dec. 24
@@ -4116,16 +4166,20 @@ entries:
     date: '1962-12-24'
     place: shanghai
     thread: china-economy
+    follows:
+      - cal.1962-12-24.china-leadership-7
     c: Shanghai 上海. Zhu De 朱德 inspects the Wujing chemical fertilizer works 上海吴泾化肥厂 and the Shanghai heavy machinery works 上海重型机械厂.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1857. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1857. The order: after [[cal.1962-12-24.china-leadership-7]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1857, its order on the page). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
   - id: cal.1962-12-24.china-leadership-9
     when: Dec. 24
     date: '1962-12-24'
     place: shanghai
     thread: china-economy
+    follows:
+      - cal.1962-12-24.china-leadership-8
     c: 'Shanghai 上海. Zhu De 朱德 hears the heads of the city''s commerce bureau 上海市商业局 and foreign trade bureau 外贸局. Told that the conflict between state commerce and the supply cooperatives is sharp, he says: state commerce and the basic cooperatives trade as buyer and seller, the cooperatives to make a profit, nothing taken from them without pay; a country so large and populous, its people scattered, cannot be served by state commerce alone, but through the basic cooperatives.'
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1857. Made public: 2016. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1857. Made public: 2016. The order: after [[cal.1962-12-24.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1857, its order on the page). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, vis:only:prc]
   - id: cal.1962-12-24.cuba-4
     when: Dec. 24
@@ -4221,7 +4275,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 521: ?'
         - 'w.zhou-enlai-waijiao-huodong 345: 1'
         - 'w.zhou-enlai-waijiao-huodong 346: 1'
-    tags: [polity:prc, polity:mongolia, name:zhou-enlai, vis:only:prc+mongolia, name:tsedenbal]
+    tags: [polity:prc, polity:mn, name:zhou-enlai, vis:only:prc+mn, name:tsedenbal]
     time_zone: Asia/Shanghai
   - id: cal.1962-12-25.china-leadership-3
     when: Dec. 25
@@ -4238,7 +4292,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 262: 2'
         - 'w.chen-yi-nianpu 947: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 233: ?'
-    tags: [polity:prc, polity:mongolia, name:zhou-enlai, name:tsedenbal]
+    tags: [polity:prc, polity:mn, name:zhou-enlai, name:tsedenbal]
     time_range:
       - 1962-12-24T22:00Z
       - 1962-12-25T04:00Z
@@ -4258,7 +4312,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 345: all'
         - 'w.chen-yi-nianpu 947: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:sirik-matak-sisowath, name:norodom-sihanouk, vis:only:prc+cambodia]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:sirik-matak-sisowath, name:norodom-sihanouk, vis:only:prc+kh]
     time_zone: Asia/Shanghai
   - id: cal.1962-12-25.china-leadership-5
     when: Dec. 25
@@ -4274,7 +4328,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 345: all'
         - 'w.chen-yi-nianpu 947: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 233: ?'
-    tags: [polity:prc, polity:mongolia, name:zhou-enlai, name:tsedenbal]
+    tags: [polity:prc, polity:mn, name:zhou-enlai, name:tsedenbal]
     time_range:
       - 1962-12-25T11:00Z
       - 1962-12-25T14:00Z
@@ -4286,14 +4340,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [soviet-union, china-foreign]
+    follows:
+      - cal.1962-12-25.china-leadership-5
     c: Peking, the Great Hall of the People. Zhou Enlai attends the evening of music, dance and acrobatics given by the Ministry of Culture and the China–Mongolia Friendship Association for Tsedenbal.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 345 (Dec. 25, 1962; 晚上); [[w.chen-yi-nianpu]], 947 (Dec. 25, 1962, evening; Chen Yi with Zhou at the evening of the Ministry of Culture and the China–Mongolia Friendship Association). See [[cal.1962-12-25.china-leadership-2]]. Names: Zhou Enlai, Tsedenbal.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 345 (Dec. 25, 1962; 晚上); [[w.chen-yi-nianpu]], 947 (Dec. 25, 1962, evening; Chen Yi with Zhou at the evening of the Ministry of Culture and the China–Mongolia Friendship Association). The order: after [[cal.1962-12-25.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 345, its order in the item). See [[cal.1962-12-25.china-leadership-2]]. Names: Zhou Enlai, Tsedenbal.'
     src:
       c: f89dd98b
       rows:
         - 'w.zhou-enlai-waijiao-huodong 345: all'
         - 'w.chen-yi-nianpu 947: ?'
-    tags: [polity:prc, polity:mongolia, name:zhou-enlai, name:tsedenbal]
+    tags: [polity:prc, polity:mn, name:zhou-enlai, name:tsedenbal]
     time_range:
       - 1962-12-25T11:00Z
       - 1962-12-25T14:00Z
@@ -4360,8 +4416,10 @@ entries:
       - shanghai
       - hangzhou
     thread: china-leadership
+    follows:
+      - cal.1962-12-25.china-leadership-11
     c: Zhu De 朱德 reaches Hangzhou 杭州, Zhejiang 浙江省.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1857. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1857. The order: after [[cal.1962-12-25.china-leadership-11]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1857, its order on the page). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
   - id: cal.1962-12-26.vietnam
     when: Dec. 26
@@ -4440,7 +4498,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 262: 1'
         - 'w.chen-yi-nianpu 947: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 234: ?'
-    tags: [polity:prc, polity:mongolia, name:zhou-enlai, name:tsedenbal]
+    tags: [polity:prc, polity:mn, name:zhou-enlai, name:tsedenbal]
     time_zone: Asia/Shanghai
   - id: cal.1962-12-26.china-leadership-2
     when: Dec. 26
@@ -4456,15 +4514,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [soviet-union, china-foreign]
+    follows:
+      - cal.1962-12-25.china-leadership-7
     c: Peking, the Great Hall of the People. Zhou Enlai attends the meeting of 10,000 of the capital's people welcoming Tsedenbal and celebrating the signing of the China–Mongolia boundary treaty.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 346 (Dec. 26, 1962; 下午); [[w.chen-yi-nianpu]], 947 (Dec. 26, 1962, afternoon; Chen Yi at the meeting in the Great Hall of the People); [[w.peng-zhen-nianpu-1902]], IV, 234 (Dec. 26, 1962, afternoon; Peng Zhen, with Zhou Enlai and others, at the meeting of more than 10,000 of the capital at the Great Hall of the People welcoming Tsedenbal and celebrating the treaty, and speaks: a common border of more than 4,000 km settled in a short time; between socialist brothers any question can be settled by Marxism-Leninism, proletarian internationalism and the norms of the Moscow Declaration and Statement; a contribution to the camp''s unity). See [[cal.1962-12-25.china-leadership-2]]. Names: Zhou Enlai, Tsedenbal.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 346 (Dec. 26, 1962; 下午); [[w.chen-yi-nianpu]], 947 (Dec. 26, 1962, afternoon; Chen Yi at the meeting in the Great Hall of the People); [[w.peng-zhen-nianpu-1902]], IV, 234 (Dec. 26, 1962, afternoon; Peng Zhen, with Zhou Enlai and others, at the meeting of more than 10,000 of the capital at the Great Hall of the People welcoming Tsedenbal and celebrating the treaty, and speaks: a common border of more than 4,000 km settled in a short time; between socialist brothers any question can be settled by Marxism-Leninism, proletarian internationalism and the norms of the Moscow Declaration and Statement; a contribution to the camp''s unity). The order: after [[cal.1962-12-25.china-leadership-7]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 234, its order on the page). See [[cal.1962-12-25.china-leadership-2]]. Names: Zhou Enlai, Tsedenbal.'
     src:
       c: 80c6c992
       rows:
         - 'w.zhou-enlai-waijiao-huodong 346: all'
         - 'w.chen-yi-nianpu 947: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 234: ?'
-    tags: [polity:prc, polity:mongolia, name:zhou-enlai, name:tsedenbal]
+    tags: [polity:prc, polity:mn, name:zhou-enlai, name:tsedenbal]
     time_range:
       - 1962-12-26T04:00Z
       - 1962-12-26T10:00Z
@@ -4538,7 +4598,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 goes with Zhou Enlai 周恩来 to the guesthouse to return Tsedenbal's 泽登巴尔 call.
     n: '[[w.chen-yi-nianpu]], 947. The words: 下午 (947). Names: Chen Yi, Zhou Enlai, Tsedenbal.'
-    tags: [polity:prc, polity:mongolia, name:chen-yi, name:zhou-enlai, ok:fields-place, name:tsedenbal]
+    tags: [polity:prc, polity:mn, name:chen-yi, name:zhou-enlai, ok:fields-place, name:tsedenbal]
     time_range:
       - 1962-12-26T04:00Z
       - 1962-12-26T10:00Z
@@ -4555,9 +4615,9 @@ entries:
       c: '27795086'
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 262: all'
-        - 'w.chen-yi-nianpu 947: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 234: ?'
-    tags: [polity:prc, polity:mongolia, name:liu-shaoqi, name:tsedenbal]
+        - 'w.chen-yi-nianpu 947: all'
+        - 'w.peng-zhen-nianpu-1902 IV, 234: all'
+    tags: [polity:prc, polity:mn, name:liu-shaoqi, name:tsedenbal]
     time_range:
       - 1962-12-26T04:00Z
       - 1962-12-26T10:00Z
@@ -4634,7 +4694,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 346: all'
         - 'w.chen-yi-nianpu 947: ?'
-    tags: [polity:prc, polity:japan, name:zhou-enlai]
+    tags: [polity:prc, polity:jp, name:zhou-enlai]
     time_range:
       - 1962-12-27T04:00Z
       - 1962-12-27T10:00Z
@@ -4655,7 +4715,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 346: all'
         - 'w.chen-yi-nianpu 947: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 234: ?'
-    tags: [polity:prc, polity:mongolia, name:zhou-enlai, name:tsedenbal]
+    tags: [polity:prc, polity:mn, name:zhou-enlai, name:tsedenbal]
     time_zone: Asia/Shanghai
   - id: cal.1962-12-27.china-leadership-4
     when: Dec. 27
@@ -4671,7 +4731,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 346: all'
         - 'w.chen-yi-nianpu 947: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 234: ?'
-    tags: [polity:prc, polity:mongolia, name:zhou-enlai, name:tsedenbal]
+    tags: [polity:prc, polity:mn, name:zhou-enlai, name:tsedenbal]
     time_range:
       - 1962-12-27T11:00Z
       - 1962-12-27T14:00Z
@@ -4695,8 +4755,10 @@ entries:
     time: 1962-12-27T09:00Z
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1962-12-27.china-leadership-6
     c: Peking Hospital 北京医院, 5 p.m. Yang Shangkun 杨尚昆 visits Li Xuefeng 李雪峰, after an appendectomy, and Wu Yuzhang 吴玉章.
-    n: '[[w.yang-shangkun-riji]], II, 236 (Dec. 27, 1962; note 2: the two). The words: 5时 (II, 236). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Li Xuefeng, Wu Yuzhang.'
+    n: '[[w.yang-shangkun-riji]], II, 236 (Dec. 27, 1962; note 2: the two). The words: 5时 (II, 236). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-12-27.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 236, its order on the page). Names: Yang Shangkun, Li Xuefeng, Wu Yuzhang.'
     src:
       c: 066820fa
       rows:
@@ -4724,8 +4786,10 @@ entries:
     date: '1962-12-27'
     place: peking
     thread: china-zhou
+    follows:
+      - cal.1962-12-27.china-leadership-4
     c: The CPPCC auditorium 政协礼堂, Peking 北京. Peng Zhen 彭真, with Zhou Enlai 周恩来 and others, at the New Year party of the Chinese Medical Association 中华医学会 and the national CPPCC 全国政协 for more than 110 doctors of Chinese and Western medicine, among them Yan Fuqing 颜福庆, Huang Jiasi 黄家驷, Lin Qiaozhi 林巧稚, Zhong Huilan 钟惠澜, Zhang Xiaoqian 张孝骞, Pu Fuzhou 蒲辅周, and Hou Baozhang 侯宝璋, back from abroad.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 234. The words: 晚 (IV, 234). Names: Peng Zhen, Zhou Enlai, Pu Fuzhou.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 234. The words: 晚 (IV, 234). The order: after [[cal.1962-12-27.china-leadership-4]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 234, its order on the page). Names: Peng Zhen, Zhou Enlai, Pu Fuzhou.'
     src:
       c: 688b93c3
       rows:
@@ -4779,8 +4843,10 @@ entries:
     when: Dec. 28
     date: '1962-12-28'
     thread: china-zhou
+    follows:
+      - cal.1962-12-28.china-leadership-4
     c: Zhou Enlai at the Politburo, hearing Cheng Zihua on the adjustment of the 1963 capital construction plan.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 521 (Dec. 28, 1962); [[w.yang-shangkun-riji]], II, 236 (Dec. 28, 1962; 3 to 6 p.m.; note 3: Cheng Zihua; Zhou Enlai not named); [[w.peng-zhen-nianpu-1902]], IV, 235 (Dec. 28, 1962, afternoon; Peng Zhen at the Politburo, Liu Shaoqi presiding, hearing Cheng Zihua on the adjusted 1963 construction plan). Made public: 1997. Names: Zhou Enlai, Cheng Zihua.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 521 (Dec. 28, 1962); [[w.yang-shangkun-riji]], II, 236 (Dec. 28, 1962; 3 to 6 p.m.; note 3: Cheng Zihua; Zhou Enlai not named); [[w.peng-zhen-nianpu-1902]], IV, 235 (Dec. 28, 1962, afternoon; Peng Zhen at the Politburo, Liu Shaoqi presiding, hearing Cheng Zihua on the adjusted 1963 construction plan). Made public: 1997. The order: after [[cal.1962-12-28.china-leadership-4]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 234–235, 235). Names: Zhou Enlai, Cheng Zihua.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:cheng-zihua]
     time_range:
       - 1962-12-28T04:00Z
@@ -4816,7 +4882,7 @@ entries:
       c: a43e6f11
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 262: all'
-    tags: [polity:prc, polity:pakistan]
+    tags: [polity:prc, polity:pk]
   - id: cal.1962-12-28.china-leadership-3
     when: Dec. 28
     date: '1962-12-28'
@@ -4839,7 +4905,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives Utsunomiya Tokuma 宇都宫德马, Liberal Democratic member of the House of Representatives, and his wife.
     n: '[[w.chen-yi-nianpu]], 947. The words: 上午 (947). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-12-27T22:00Z
       - 1962-12-28T04:00Z
@@ -5028,7 +5094,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 346: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 260: 2'
-    tags: [polity:prc, polity:japan, name:zhou-enlai]
+    tags: [polity:prc, polity:jp, name:zhou-enlai]
     time_range:
       - 1962-12-29T04:00Z
       - 1962-12-29T10:00Z
@@ -5050,7 +5116,7 @@ entries:
       c: 18fe2231
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 262: all'
-    tags: [polity:prc, polity:india, polity:roc, name:chiang-kai-shek]
+    tags: [polity:prc, polity:in, polity:roc, name:chiang-kai-shek]
   - id: cal.1962-12-29.china-2
     when: Dec. 29
     date: '1962-12-29'
@@ -5063,7 +5129,7 @@ entries:
       c: 10c255a7
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 262: all'
-    tags: [polity:prc, polity:cuba]
+    tags: [polity:prc, polity:cu]
   - id: cal.1962-12-29.china-leadership-2
     when: Dec. 29
     date: '1962-12-29'
@@ -5075,7 +5141,7 @@ entries:
       c: ecaa2d9a
       rows:
         - 'w.jianguo-yilai-mao-zedong XVI, 456–457: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, polity:romania]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, polity:ro]
   - id: cal.1962-12-29.china-leadership-3
     when: Dec. 29
     date: '1962-12-29'
@@ -5117,9 +5183,11 @@ entries:
     date: '1962-12-29'
     thread: china-foreign
     also: [comecon]
+    follows:
+      - cal.1962-12-29.china-leadership-7
     c: Chen Yi 陈毅 at the cocktail party of Dumitru Gheorghiu, the Romanian Ambassador, at the embassy for the fifteenth anniversary of the Romanian People's Republic.
-    n: '[[w.chen-yi-nianpu]], 948. The words: 晚上 (948). Names: Chen Yi, Dumitru Gheorghiu.'
-    tags: [polity:prc, polity:romania, name:chen-yi, name:dumitru-gheorghiu]
+    n: '[[w.chen-yi-nianpu]], 948. The words: 晚上 (948). The order: after [[cal.1962-12-29.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 948, its order on the page). Names: Chen Yi, Dumitru Gheorghiu.'
+    tags: [polity:prc, polity:ro, name:chen-yi, name:dumitru-gheorghiu]
     time_range:
       - 1962-12-29T11:00Z
       - 1962-12-29T14:00Z
@@ -5131,8 +5199,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [china-propaganda]
+    follows:
+      - cal.1962-12-29.china-leadership-8
     c: Chen Yi 陈毅 at the Peking People's Art Theater's 北京人民艺术剧院 opening night of the Korean play *The Red Propagandist* 《红色宣传员》 in the Capital Theater 首都剧场; on the stage after with Dong Biwu 董必武 and Lu Dingyi 陆定一.
-    n: '[[w.chen-yi-nianpu]], 948. The words: 晚上 (948). Names: Chen Yi, Dong Biwu, Lu Dingyi.'
+    n: '[[w.chen-yi-nianpu]], 948. The words: 晚上 (948). The order: after [[cal.1962-12-29.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 948, its order on the page). Names: Chen Yi, Dong Biwu, Lu Dingyi.'
     tags: [polity:prc, polity:dprk, name:chen-yi, name:dong-biwu, name:lu-dingyi]
     time_range:
       - 1962-12-29T11:00Z
@@ -5154,8 +5224,10 @@ entries:
     when: Dec. 29
     date: '1962-12-29'
     thread: china-political-legal
+    follows:
+      - cal.1962-12-29.china-leadership-5
     c: 'Peng Zhen 彭真 reviews the *Renmin ribao* 人民日报 editorial for the next day, "Hail the great victory in wiping out the U.S.–Chiang armed agents" 《祝全歼美蒋武装特务的重大胜利》: by the Ministry of Public Security, from October to December the police, the frontier forces, the militia and the masses on the Guangdong 广东 coast wiped out nine bands landed from the sea or dropped from the air.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 235. Made public: 2012. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 235. Made public: 2012. The order: after [[cal.1962-12-29.china-leadership-5]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 235, its order on the page). Names: Peng Zhen.'
     src:
       c: 0def37c0
       rows:
@@ -5219,7 +5291,7 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1739: 2'
         - 'w.mao-zedong-zhuan V, ch. 71 n.9: 1, 2'
         - 'via w.mao-zedong-zhuan V, ch.71 n.9: 1, 2'
-    tags: [polity:prc, polity:italy, name:mao-zedong, name:deng-xiaoping, name:togliatti-palmiro, vis:only:prc]
+    tags: [polity:prc, polity:it, name:mao-zedong, name:deng-xiaoping, name:togliatti-palmiro, vis:only:prc]
   - id: cal.1962-12-30.china-leadership-2
     when: Dec. 30
     date: '1962-12-30'
@@ -5227,13 +5299,18 @@ entries:
     also: [south-asia, china-zhou-foreign]
     c: 'Zhou Enlai to Nehru, by letter: China has made unremitting efforts for a peaceful settlement of the differences; he hopes both sides will seek a reasonable settlement by those principles. He proposes that officials of the two meet at once on the arrangements for disengagement and withdrawal, checkposts and the return of prisoners, and in January 1963 meet in Peking, in Delhi or in the capital of a friendly Afro-Asian state.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 521 (Dec. 30, 1962). Made public: 1997. To check: the letter''s text. Names: Zhou Enlai, Nehru.'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in]
   - id: cal.1962-12-30.china-leadership-3
     when: Dec. 30
     date: '1962-12-30'
     thread: china-zhou
+    follows:
+      - cal.1962-12-30.china-leadership-2
+      - cal.1962-12-30.china-leadership-8
+      - cal.1962-12-30.china-leadership-7
+      - cal.1962-12-30.china-leadership-9
     c: Zhou Enlai at the Politburo, hearing Bo Yibo on the industrial work conference.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 522 (Dec. 30, 1962); [[w.yang-shangkun-riji]], II, 237 (Dec. 30, 1962; 3:30 to 6:30 p.m., Bo Yibo on the Economic Commission''s Guangzhou meeting; Zhou Enlai not named); [[w.deng-xiaoping-nianpu-1904]], III, 1739 (Dec. 30, 1962; afternoon; Deng at the Politburo; Bo Yibo on the State Economic Commission''s Guangzhou conference); [[w.peng-zhen-nianpu-1902]], IV, 236 (Dec. 30, 1962, afternoon; Peng Zhen at the Politburo, Liu Shaoqi presiding, hearing Bo Yibo on the State Economic Commission''s Guangzhou conference). Made public: 1997. Names: Zhou Enlai, Bo Yibo.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 522 (Dec. 30, 1962); [[w.yang-shangkun-riji]], II, 237 (Dec. 30, 1962; 3:30 to 6:30 p.m., Bo Yibo on the Economic Commission''s Guangzhou meeting; Zhou Enlai not named); [[w.deng-xiaoping-nianpu-1904]], III, 1739 (Dec. 30, 1962; afternoon; Deng at the Politburo; Bo Yibo on the State Economic Commission''s Guangzhou conference); [[w.peng-zhen-nianpu-1902]], IV, 236 (Dec. 30, 1962, afternoon; Peng Zhen at the Politburo, Liu Shaoqi presiding, hearing Bo Yibo on the State Economic Commission''s Guangzhou conference). Made public: 1997. The order: after [[cal.1962-12-30.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 521, 522). The order: after [[cal.1962-12-30.china-leadership-8]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 235–236, 236). The order: after [[cal.1962-12-30.china-leadership-7]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 237, its order on the page). The order: after [[cal.1962-12-30.china-leadership-9]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 236, its order on the page). Names: Zhou Enlai, Bo Yibo.'
     tags: [polity:prc, name:zhou-enlai, name:bo-yibo, vis:only:prc]
     time_range:
       - 1962-12-30T04:00Z
@@ -5252,7 +5329,7 @@ entries:
       c: 875149b0
       rows:
         - 'w.zhou-enlai-waijiao-huodong 346–47: all'
-    tags: [polity:prc, polity:ceylon, name:zhou-enlai, vis:only:prc+ceylon]
+    tags: [polity:prc, polity:lk, name:zhou-enlai, vis:only:prc+lk]
     time_range:
       - 1962-12-30T04:00Z
       - 1962-12-30T10:00Z
@@ -5272,20 +5349,22 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 347: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 262: 2'
-    tags: [polity:prc, polity:japan, name:zhou-enlai]
+    tags: [polity:prc, polity:jp, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1962-12-30.china
     when: Dec. 30
     date: '1962-12-30'
     thread: china-india-war
     also: [south-asia]
+    follows:
+      - cal.1962-12-30.china-leadership-5
     c: The Defense Ministry spokesman issues a statement on the Chinese frontier troops' continuing their unilateral withdrawal from the eastern and western sectors of the boundary. They continue to withdraw on Dec. 30. By the end of December, in the east, except the Tawang area, both groups have withdrawn north of the line of actual control of Nov. 7, 1959 and to areas near it; in the west most have withdrawn to 20 kilometers from the line. This, he says, shows China's positive effort to consolidate the cease-fire, ease border tension and settle the Sino-Indian boundary question peacefully.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 262–263 (Dec. 30, 1962). Check: the book''s 达旺 is Tawang, back-converted.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 262–263 (Dec. 30, 1962). Check: the book''s 达旺 is Tawang, back-converted. The order: after [[cal.1962-12-30.china-leadership-5]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 262, 262–263, its order on the pages).'
     src:
       c: 80680ba7
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 262–263: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-12-30.china-leadership-6
     when: Dec. 30
     date: '1962-12-30'
@@ -5331,8 +5410,10 @@ entries:
     date: '1962-12-30'
     place: peking
     thread: china-foreign
+    follows:
+      - cal.1962-12-30.china-leadership-8
     c: The CPPCC auditorium 政协礼堂, Peking 北京. Peng Zhen 彭真 at the meeting celebrating the fourth anniversary of the Cuban revolution's victory and founding the China–Cuba Friendship Association 中古友好协会.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 236; [[w.chen-yi-nianpu]], 948 (Dec. 30, 1962, afternoon; Chen Yi at the meeting for the Cuban revolution''s fourth anniversary and the founding of the China–Cuba Friendship Association). The words: 下午 (IV, 236). Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 236; [[w.chen-yi-nianpu]], 948 (Dec. 30, 1962, afternoon; Chen Yi at the meeting for the Cuban revolution''s fourth anniversary and the founding of the China–Cuba Friendship Association). The words: 下午 (IV, 236). The order: after [[cal.1962-12-30.china-leadership-8]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 235–236, 236). Names: Peng Zhen.'
     src:
       c: '69608552'
       rows:
@@ -5392,6 +5473,7 @@ entries:
   - id: cal.1962-12.alabama-birmingham
     when: Dec.
     date: 1962-12
+    place: atlanta
     thread: alabama-birmingham
     also: [king]
     c: 'Atlanta, SCLC''s headquarters in the Masonic Lodge building, 334 Auburn Avenue.{1} The Alabama Christian Movement''s leaders with King, the plans drawn after Thanksgiving: the protest at Birmingham to open just before Easter, after the city''s election, so as not to turn white anger into votes for Connor.{2} In January King''s aides fly to Birmingham to reconnoiter; in February the recruiting of 300 volunteers.{3}'
@@ -5763,7 +5845,7 @@ entries:
     thread: cuba
     c: 'Palm Beach, the Christmas holidays, by telephone. The leaders of the Cuban brigade have asked Kennedy to review their troops at the Orange Bowl on Dec. 29. O''Donnell: "Don''t go there. After what you''ve been through with Castro, you can''t make an appearance in the Orange Bowl and pay a tribute to those rebels. It will look as though you''re planning to back them in another invasion of Cuba." Kennedy: "You''re absolutely right. I shouldn''t do it." Rusk and Bundy also advise against it; Robert Kennedy tells him to go.'
     n: '[[w.odonnell-johnny-we-hardly-knew]], 312–13 (O''Donnell''s and Powers''s account). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: O''Donnell, Kennedy, Rusk, Bundy, Robert Kennedy, Castro. Check: the day (the book gives none before the 29th).'
-    tags: [name:odonnell-kenneth-p, name:kennedy-john-f, name:rusk-dean, name:bundy-mcgeorge, name:kennedy-robert-f, name:castro-fidel, polity:cuba]
+    tags: [name:odonnell-kenneth-p, name:kennedy-john-f, name:rusk-dean, name:bundy-mcgeorge, name:kennedy-robert-f, name:castro-fidel, polity:cu]
   - id: cal.1962-12.europe-and-the-alliance-3
     when: Dec., Nassau, the night the pact is agreed
     date: 1962-12
@@ -5794,15 +5876,17 @@ entries:
     place: peking
     thread: china-india-war
     also: [south-asia, china-zhou-foreign]
+    follows:
+      - cal.1962-12-31.china-leadership-2
     c: Zhou Enlai has the first talk with Ceylon's Prime Minister, Srimavo Bandaranaike, arrived in Peking that day.{1} He tells her India has set up 43 posts in the western sector; the Chinese frontier force goes on withdrawing along the whole line, and in the west China keeps posts only in two river valleys.{2}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 522 (Dec. 31, 1962); [[w.zhou-enlai-waijiao-huodong]], 347 (Dec. 31, 1962; 下午, 会见); [[w.chen-yi-nianpu]], 948 (Dec. 31, 1962, afternoon; Chen Yi present). Made public: 1993. Names: Zhou Enlai, Srimavo Bandaranaike.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 522 (Dec. 31, 1962); [[w.zhou-enlai-waijiao-huodong]], 347 (Dec. 31, 1962; 下午, 会见); [[w.chen-yi-nianpu]], 948 (Dec. 31, 1962, afternoon; Chen Yi present). Made public: 1993. The order: after [[cal.1962-12-31.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 347, its order on the page). Names: Zhou Enlai, Srimavo Bandaranaike.'
     src:
       c: ec3b9506
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 522: ?'
         - 'w.zhou-enlai-waijiao-huodong 347: 1'
         - 'w.chen-yi-nianpu 948: ?'
-    tags: [polity:prc, polity:ceylon, polity:india, name:zhou-enlai, name:bandaranaike-srimavo, vis:only:prc+ceylon]
+    tags: [polity:prc, polity:lk, polity:in, name:zhou-enlai, name:bandaranaike-srimavo, vis:only:prc+lk]
     time_range:
       - 1962-12-31T04:00Z
       - 1962-12-31T10:00Z
@@ -5831,7 +5915,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 263–264: 2, 3'
         - 'w.chen-yi-nianpu 948: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 236: ?'
-    tags: [polity:prc, polity:ceylon, name:zhou-enlai, name:bandaranaike-srimavo]
+    tags: [polity:prc, polity:lk, name:zhou-enlai, name:bandaranaike-srimavo]
     time_range:
       - 1962-12-31T04:00Z
       - 1962-12-31T06:00Z
@@ -5856,7 +5940,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 347: all'
         - 'w.chen-yi-nianpu 948: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 236: ?'
-    tags: [polity:prc, polity:ceylon, name:zhou-enlai, name:bandaranaike-srimavo]
+    tags: [polity:prc, polity:lk, name:zhou-enlai, name:bandaranaike-srimavo]
     time_range:
       - 1962-12-31T11:00Z
       - 1962-12-31T14:00Z
@@ -5921,7 +6005,7 @@ entries:
       c: b34151d7
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 260: all'
-    tags: [polity:prc, polity:japan]
+    tags: [polity:prc, polity:jp]
   - id: cal.1962-12-31.china
     when: Dec. 31
     date: '1962-12-31'
@@ -5938,13 +6022,16 @@ entries:
     date: '1962-12-31'
     place: shanghai
     thread: china
+    follows:
+      - cal.1962-12-31.china
+      - cal.1962-12-31.china-leadership-2
     c: Switzerland closes its Consulate-General at Shanghai.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 264 (Dec. 31, 1962). Check: the book gives no reason.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 264 (Dec. 31, 1962). Check: the book gives no reason. The order: after [[cal.1962-12-31.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 263, 264). The order: after [[cal.1962-12-31.china-leadership-2]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 263–264, 264).'
     src:
       c: c767b5e4
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 264: all'
-    tags: [polity:prc, polity:switzerland]
+    tags: [polity:prc, polity:ch]
   - id: cal.1962-12.china-leadership-3
     when: Dec., after the 8th
     date: 1962-12
@@ -5959,7 +6046,7 @@ entries:
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 321: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 321 n.128: all'
-    tags: [polity:prc, polity:czechoslovakia]
+    tags: [polity:prc, polity:cs]
   - id: cal.1962-12.china-leadership-4
     when: Dec., after the 14th
     date: 1962-12
@@ -6023,21 +6110,25 @@ entries:
     date: '1962-12-31'
     thread: china-mao-foreign
     also: [cuba, china-liu, china-zhou-foreign, china-foreign]
+    follows:
+      - cal.1962-12-31.china-leadership-5
     c: 'Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhu De 朱德 and Zhou Enlai 周恩来 cable Fidel Castro and Osvaldo Dorticós on the fourth anniversary of the Cuban revolution: the first socialist state of the Western Hemisphere; holding to its five just demands, Cuba has again dealt American imperialism a heavy blow; 650 million Chinese stand with it.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 460–462 (Dec. 31, 1962; printed from *Renmin ribao* 人民日报, Jan. 1, 1963; note 1: the five demands of the Cuban government''s statement of Oct. 28, 1962). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Castro, Dorticós.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 460–462 (Dec. 31, 1962; printed from *Renmin ribao* 人民日报, Jan. 1, 1963; note 1: the five demands of the Cuban government''s statement of Oct. 28, 1962). The order: after [[cal.1962-12-31.china-leadership-5]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVI, 458–459, 460–462). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Castro, Dorticós.'
     src:
       c: 00dee2e7
       rows:
         - 'w.jianguo-yilai-mao-zedong XVI, 460–462: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 462 n.1: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:castro-fidel, name:dorticos-torrado-osvaldo, polity:cuba]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:castro-fidel, name:dorticos-torrado-osvaldo, polity:cu]
   - id: cal.1962-12-31.china-leadership-7
     when: Dec. 31
     date: '1962-12-31'
     thread: china-polemic
     also: [soviet-union, china-mao-foreign, china-liu, china-zhou-foreign]
+    follows:
+      - cal.1962-12-31.china-leadership-6
     c: 'Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhu De 朱德 and Zhou Enlai 周恩来 cable New Year greetings to Khrushchev and Brezhnev: the unity of the two parties and countries, of the camp and of the movement, the peoples'' basic interest; China to hold to the revolutionary principles of the Moscow Declaration and Statement.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 463–465 (Dec. 31, 1962; printed from *Renmin ribao* 人民日报, Jan. 1, 1963; note 1). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Khrushchev, Brezhnev.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 463–465 (Dec. 31, 1962; printed from *Renmin ribao* 人民日报, Jan. 1, 1963; note 1). The order: after [[cal.1962-12-31.china-leadership-6]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVI, 460–462, 463–465). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Khrushchev, Brezhnev.'
     src:
       c: 1c59925f
       rows:
@@ -6126,7 +6217,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 cables Raúl Roa García 劳尔·罗亚·加西亚, the Cuban Foreign Minister, on the fourth anniversary of the revolution.
     n: '[[w.chen-yi-nianpu]], 948. Names: Chen Yi, Roa.'
-    tags: [polity:prc, polity:cuba, name:chen-yi, name:roa-y-garcia-raul]
+    tags: [polity:prc, polity:cu, name:chen-yi, name:roa-y-garcia-raul]
   - id: cal.1962-12.china-leadership-9
     when: Dec.
     date: 1962-12

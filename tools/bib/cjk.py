@@ -105,7 +105,7 @@ def _quoted(before):
     return before[start:], start
 
 
-READING = re.compile(r"^[\"“][A-Z][a-z]+(?: [A-Z][a-z]+){0,3}[\"”]$")   # "Zhunei Meng" (STYLE 2a)
+READING = re.compile(r"^[\"“][A-Z][a-z'’]+(?: [A-Z][a-z'’]+){0,3}[\"”]$")   # "Zhunei Meng", "Wa'erwanni" (STYLE 2a)
 READING_DOT = re.compile(r"^[\"“][A-Z][A-Za-z'’-]*(?: [A-Za-z'’-]+){0,6}[\"”]$")   # "Abudule Aini Yibulaxin" (STYLE 2b)
 ITALIC_NAME = re.compile(r"^\*[A-Z][A-Za-z'’-]*(?: [A-Za-z'’-]+){0,6}\*$")      # *Abudule Aini Yibulaxin* (STYLE 2b)
 OPEN = "([\"“'‘"

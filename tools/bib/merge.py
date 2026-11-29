@@ -118,7 +118,17 @@ def git(*args, cwd=store.ROOT):
 
 
 def find_base(series, eid, rev):
-    """The version of entry `eid` whose rev is `rev`, from the store or git history."""
+    """The version of entry `eid` whose rev is `rev`, from the store or git history (the history read once and kept:
+    tools/bib/basefind.py, the same answer as _find_base_slow)."""
+    hit = series.get(eid)
+    if hit and store.rev(hit[2]) == rev:
+        return hit[2]
+    from . import basefind
+    return basefind.history_base(eid, rev)
+
+
+def _find_base_slow(series, eid, rev):
+    """find_base as it was before Nov. 28, 2026: each commit grepped, each file it names parsed (tests compare)."""
     hit = series.get(eid)
     if hit and store.rev(hit[2]) == rev:
         return hit[2]
@@ -512,7 +522,9 @@ def op_tag(series, body, source, report, touched):
     if not hit:
         return
     lst, sec, cur = hit
-    tags = [t for t in cur.get("tags", []) if t not in (body.get("remove") or [])]
+    canon = store.polity_canon() or str           # a tag removed by a polity's old id is its new one's (ruling 67)
+    remove = {canon(t) for t in body.get("remove") or []}
+    tags = [t for t in cur.get("tags", []) if canon(t) not in remove]
     tags += [t for t in body.get("add") or [] if t not in tags]
     new = dict(cur)
     if tags:

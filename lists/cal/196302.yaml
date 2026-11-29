@@ -306,7 +306,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 530: ?'
         - 'w.zhou-enlai-waijiao-huodong 350: 1'
-    tags: [polity:prc, polity:ceylon, polity:india, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+ceylon, name:a-b-perera]
+    tags: [polity:prc, polity:lk, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+lk, name:a-b-perera]
     variants:
       - unit: '1'
         witness: w.zhou-enlai-waijiao-huodong
@@ -318,15 +318,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [middle-east, china-foreign]
+    follows:
+      - cal.1963-02-03.china-leadership
     c: 'Zhou Enlai receives the Syrian economic delegation under Subhi Kahale, Minister of Communications: all the Arab friends China has met share the wish for unity, a basic factor;{1} the Arab peoples'' unity has favorable conditions, since the wish is the same; the key is how to express it in each Arab people''s struggle for independence and nation-building.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 530 (Feb. 3, 1963); [[w.zhou-enlai-waijiao-huodong]], 350 (Feb. 5, 1963; 晚6时30分, 中南海西花厅); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 269 (Feb. 3–25, 1963; the Syrian economic delegation under Subhi Kahale, Minister of Communications, visits China; Zhou receives it; trade, payments and economic and technical cooperation agreements are signed at Peking on Feb. 21). Continues 531. Made public: 1993. Names: Zhou Enlai, Subhi Kahale.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 530 (Feb. 3, 1963); [[w.zhou-enlai-waijiao-huodong]], 350 (Feb. 5, 1963; 晚6时30分, 中南海西花厅); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 269 (Feb. 3–25, 1963; the Syrian economic delegation under Subhi Kahale, Minister of Communications, visits China; Zhou receives it; trade, payments and economic and technical cooperation agreements are signed at Peking on Feb. 21). Continues 531. Made public: 1993. The order: after [[cal.1963-02-03.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 530, its order on the page). Names: Zhou Enlai, Subhi Kahale.'
     src:
       c: 1c25102d
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 530: ?'
         - 'w.zhou-enlai-waijiao-huodong 350: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 269: 1'
-    tags: [polity:prc, polity:syria, name:zhou-enlai, vis:only:prc+syria, name:subhi-kahale]
+    tags: [polity:prc, polity:sy, name:zhou-enlai, vis:only:prc+sy, name:subhi-kahale]
     variants:
       - unit: '1'
         witness: w.zhou-enlai-waijiao-huodong
@@ -336,8 +338,10 @@ entries:
     when: Feb. 3
     date: '1963-02-03'
     thread: china-zhou
+    follows:
+      - cal.1963-02-03.china-leadership-4
     c: Zhou Enlai 周恩来, back in Peking 北京, on the telephone with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 249 (Feb. 3, 1963). The words: 恩来同志已回京，通了电话 (II, 249). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Zhou Enlai, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 249 (Feb. 3, 1963). The words: 恩来同志已回京，通了电话 (II, 249). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-02-03.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 249, its order on the page). Names: Zhou Enlai, Yang Shangkun.'
     src:
       c: ce7f539b
       rows:
@@ -384,8 +388,10 @@ entries:
       - changsha
       - wuhan
     thread: china-leadership
+    follows:
+      - cal.1963-02-03.china-leadership-6
     c: Zhu De 朱德 reaches Wuhan 武汉, Hubei 湖北省.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1863. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1863. The order: after [[cal.1963-02-03.china-leadership-6]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1863, its order on the page). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
   - id: cal.1963-02-04.vietnam-force-levels
     when: Feb. 4
@@ -524,7 +530,7 @@ entries:
       c: f869c038
       rows:
         - 'w.zhou-enlai-waijiao-huodong 350: all'
-    tags: [polity:prc, polity:laos, name:zhou-enlai, name:khamking-souvanlasy]
+    tags: [polity:prc, polity:la, name:zhou-enlai, name:khamking-souvanlasy]
     time_zone: Asia/Shanghai
   - id: cal.1963-02-04.china-leadership-2
     when: Feb. 4
@@ -539,7 +545,7 @@ entries:
       c: 9e08abb4
       rows:
         - 'w.zhou-enlai-waijiao-huodong 350: all'
-    tags: [polity:prc, polity:bulgaria, name:zhou-enlai]
+    tags: [polity:prc, polity:bg, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1963-02-04.china-leadership-3
     when: Feb. 4–5
@@ -691,8 +697,10 @@ entries:
     date: '1963-02-05'
     place: peking
     thread: china-mao
+    follows:
+      - cal.1963-02-05.china-leadership-3
     c: 'Yinian Tang, evening. Mao with the Standing Committee and the regional bureaus'' first secretaries: the work conference is to begin tomorrow with small meetings.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 5, 1963. [[w.yang-shangkun-riji]], II, 250 (Feb. 5, 1963; 9:30 to 11 p.m., Mao''s Standing Committee with the regions'' first secretaries: small meetings from the next day; Yang there). Made public: 2013. Names: Mao Zedong.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 5, 1963. [[w.yang-shangkun-riji]], II, 250 (Feb. 5, 1963; 9:30 to 11 p.m., Mao''s Standing Committee with the regions'' first secretaries: small meetings from the next day; Yang there). Made public: 2013. The order: after [[cal.1963-02-05.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 250, its order on the page). Names: Mao Zedong.'
     src:
       c: e916276b
       rows:
@@ -734,8 +742,10 @@ entries:
     date: '1963-02-05'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-02-05.china-leadership
     c: Peking 北京. Tian Jiaying 田家英 with Yang Shangkun 杨尚昆, after the Standing Committee.
-    n: '[[w.yang-shangkun-riji]], II, 250 (Feb. 5, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Tian Jiaying, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 250 (Feb. 5, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-02-05.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 250, its order on the page). Names: Tian Jiaying, Yang Shangkun.'
     src:
       c: 3e8071d3
       rows:
@@ -752,7 +762,7 @@ entries:
     thread: china-foreign
     c: K. A. Ofori-Atta 科·阿·奥弗里-阿塔, Ghana's Minister of Justice and head of its government's friendship delegation, writes to Chen Yi 陈毅, thanking him for his part in the visit's success and in strengthening the two countries' fraternal relations.
     n: '[[w.chen-yi-nianpu]], 954. Made public: 1995. Names: Chen Yi.'
-    tags: [polity:prc, polity:ghana, name:chen-yi, ok:fields-place, vis:only:prc+ghana]
+    tags: [polity:prc, polity:gh, name:chen-yi, ok:fields-place, vis:only:prc+gh]
   - id: cal.1963-02-05.china-leadership-6
     when: Feb. 5
     date: '1963-02-05'
@@ -833,7 +843,7 @@ entries:
         - 'via x.2006.kcw-p514-1963-02-06: 1'
         - 'w.fursenko-khrushchevs-cold-war 427: 2'
         - 'via w.fursenko-khrushchevs-cold-war 427 n.47: 2'
-    tags: [name:castro-fidel, vis:only:ussr+cuba]
+    tags: [name:castro-fidel, vis:only:ussr+cu]
     time_range:
       - 1963-02-06T14:00Z
       - 1963-02-06T22:00Z
@@ -879,7 +889,7 @@ entries:
     thread: china-polemic
     also: [soviet-union, cuba, china-mao-foreign]
     c: 'Mao revises Chen Boda''s Feb. 3 article on Togliatti, retitling it "More on the differences between Comrade Togliatti and us: some great questions of Leninism today," and asking that the introduction recall the Dec. 31 article and say why another.{1} He also recommends to Chen a piece from *Neibu cankao* on Cuba''s view of the Soviet–Cuban differences: "Cuba''s view is right; worth reading." Cuba holds the main contradiction to be between imperialism and the colonial revolutions, not between socialism and capitalism; that conflict is chiefly in the lands now seeking liberation; against imperialism no yielding.{2} The article, in *Hongqi* nos. 3–4 of 1963, runs to 110,000 characters in eight parts.{3} He sends Chen too, for reference, the same issue''s report that de Gaulle proposed to Khrushchev a "general reorganization of Europe," which Khrushchev was said to welcome or not to reject.{4}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 6, 1963. [[w.lengxi-shinian-lunzhan-1956-1966]], 527–530 (Wu: the *Hongqi* article (nos. 3–4 of 1963), "More on the differences between Comrade Togliatti and us: some great questions of Leninism today" (Mao''s final title), of 110,000 characters in eight parts; Mao took great interest in it, gave many opinions through February and made many important changes himself; it opens with the "third great debate" in the history of Marxism, and argues from the main contradictions of the age, war and peace, state and revolution, and the two-front struggle); [[w.jianguo-yilai-mao-zedong]], XVI, 477, 482–484 (Feb. 6, 1963; items 1–4: the new title and the note on the introduction, on Chen Boda''s first draft of Feb. 3; the note of Feb. 6 "to Chen Boda: Cuba''s view is right, worth a look," on the *Neibu cankao* no. 431 of Jan. 31 item on a *Polityka* (1962 no. 52) Havana report; and "this too is worth a look," on that issue''s report of de Gaulle''s proposal to Khrushchev to "reorganize Europe"; printed from the manuscript; notes 1, 4, 5); [[w.mao-zedong-zhuan]], V, ch. 71 (the first three parts sent to Mao Feb. 3; Mao retitles the article and orders mention of the Dec. 31, 1962 editorial). [[w.lengxi-shinian-lunzhan-1956-1966]], 527; [[w.jianguo-yilai-mao-zedong]], XVI, 483 n.1, 484 n.5. Made public: 1999. To check: the Polish periodical''s article, as reported in *Neibu cankao*; Neibu cankao no. 431, Jan. 31, 1963, "The Polish party journal on the Cubans'' view of the Soviet–Cuban differences" (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 482 n.1a); Neibu cankao no. 431, Jan. 31, 1963, "British paper reports de Gaulle proposed to Khrushchev a ''general reorganization of Europe''" (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 484 n.5). Names: Mao Zedong, Chen Boda, Togliatti, de Gaulle, Khrushchev.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 6, 1963. [[w.lengxi-shinian-lunzhan-1956-1966]], 527–530 (Wu: the *Hongqi* article (nos. 3–4 of 1963), "More on the differences between Comrade Togliatti and us: some great questions of Leninism today" (Mao''s final title), of 110,000 characters in eight parts; Mao took great interest in it, gave many opinions through February and made many important changes himself; it opens with the "third great debate" in the history of Marxism, and argues from the main contradictions of the age, war and peace, state and revolution, and the two-front struggle); [[w.jianguo-yilai-mao-zedong]], XVI, 477, 482–484 (Feb. 6, 1963; items 1–4: the new title and the note on the introduction, on Chen Boda''s first draft of Feb. 3; the note of Feb. 6 "to Chen Boda: Cuba''s view is right, worth a look," on the *Neibu cankao* no. 431 of Jan. 31 item on a *Polityka* (1962 no. 52) Havana report; and "this too is worth a look," on that issue''s report of de Gaulle''s proposal to Khrushchev to "reorganize Europe"; printed from the manuscript; notes 1, 4, 5); [[w.mao-zedong-zhuan]], V, ch. 71 (the first three parts sent to Mao Feb. 3; Mao retitles the article and orders mention of the Dec. 31, 1962 editorial). [[w.lengxi-shinian-lunzhan-1956-1966]], 527; [[w.jianguo-yilai-mao-zedong]], XVI, 483 n.1, 484 n.5. Made public (the revision of the article): [[w.lengxi-shinian-lunzhan-1956-1966]], 527–530 (1999; copyright page seen: no 内部 mark). Made public (the piece on Cuba): [[w.zedong-mao-zedong-nianpu]], V, Feb. 6, 1963 (2013; marking not seen). Made public (the report on de Gaulle): [[w.jianguo-yilai-mao-zedong]], XVI, 484 n.5 (2023, the first open printing). To check: the Polish periodical''s article, as reported in *Neibu cankao*; Neibu cankao no. 431, Jan. 31, 1963, "The Polish party journal on the Cubans'' view of the Soviet–Cuban differences" (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 482 n.1a); Neibu cankao no. 431, Jan. 31, 1963, "British paper reports de Gaulle proposed to Khrushchev a ''general reorganization of Europe''" (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 484 n.5). Names: Mao Zedong, Chen Boda, Togliatti, de Gaulle, Khrushchev. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], 10, printed for internal circulation) printed Mao''s changes.'
     src:
       c: bc2fd024
       rows:
@@ -892,7 +902,7 @@ entries:
         - 'w.mao-zedong-zhuan V, ch. 71: 1'
         - 'w.lengxi-shinian-lunzhan-1956-1966 527: 3'
         - 'w.jianguo-yilai-mao-zedong XVI, 483 n.1, 484 n.5: 4'
-    tags: [polity:prc, polity:cuba, name:mao-zedong, name:chen-boda, name:togliatti-palmiro, vis:only:prc, name:de-gaulle-charles, name:khrushchev-nikita-s]
+    tags: [polity:prc, polity:cu, name:mao-zedong, name:chen-boda, name:togliatti-palmiro, vis:only:prc, name:de-gaulle-charles, name:khrushchev-nikita-s]
   - id: cal.1963-02-06.china-leadership-2
     when: Feb. 6–7
     date: '1963-02-06'
@@ -986,7 +996,7 @@ entries:
     place: baoding
     thread: china-leadership
     c: Baoding 保定. Zhu De 朱德 arrives.{1} He hears Liu Zihou 刘子厚, a secretary of the Secretariat of the Hebei committee 中共河北省委书记处 and governor of Hebei 河北省, on their work.{2}
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1863. Made public: 2016. Names: Zhu De, Liu Zihou.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1863. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1863 (2016; copyright page seen: no 内部 mark). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Zhu De, Liu Zihou. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     tags: [polity:prc, name:zhu-de, vis:only:prc@2, name:liu-zihou]
   - id: cal.1963-02-06.china-leadership-9
     when: Feb. 6
@@ -1086,7 +1096,7 @@ entries:
       c: c3519284
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 269: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1963-02-07.china-leadership
     when: Feb. 7
     date: '1963-02-07'
@@ -1259,8 +1269,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [china-army]
+    follows:
+      - cal.1963-02-08.china-leadership-2
     c: Peking 北京. Peng Zhen 彭真 at the reception of the Korean Embassy's military attaché, Colonel Kim Ryong-jun 金龙俊, for the fifteenth anniversary of the Korean People's Army.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 245. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 245. The order: after [[cal.1963-02-08.china-leadership-2]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 244–245, 245). Names: Peng Zhen.'
     src:
       c: adfc5b7e
       rows:
@@ -1285,7 +1297,7 @@ entries:
     thread: china-foreign
     c: Zhu De 朱德 receives Camara Moussa Sanguiana 桑吉亚纳, Guinea's Ambassador.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1864. Names: Zhu De.'
-    tags: [polity:prc, polity:guinea, ok:fields-place, name:zhu-de]
+    tags: [polity:prc, polity:gn, ok:fields-place, name:zhu-de]
   - id: cal.1963-02-09.soviet-union
     when: Feb. 9
     date: '1963-02-09'
@@ -1357,14 +1369,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [middle-east, china-foreign]
+    follows:
+      - cal.1963-02-09.china-leadership
     c: 'Zhou Enlai receives Subhi Kahale, Syria''s Minister of Communications: a new reactionary trend now is subversion from outside;{1} coups made so, revolutionary or not, China does not favor, for they come from outside; revolution is for the people to settle; the export of revolution and of counterrevolution are both wrong and dangerous; peaceful coexistence cannot go with subversion.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 532 (Feb. 9, 1963); [[w.zhou-enlai-waijiao-huodong]], 350 (Feb. 9, 1963; 上午11时40分, 中南海西花厅, 再次接见). Made public: 1993. Names: Zhou Enlai, Subhi Kahale.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 532 (Feb. 9, 1963); [[w.zhou-enlai-waijiao-huodong]], 350 (Feb. 9, 1963; 上午11时40分, 中南海西花厅, 再次接见). Made public: 1993. The order: after [[cal.1963-02-09.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 532, its order on the page). Names: Zhou Enlai, Subhi Kahale.'
     src:
       c: 0e74e1c9
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 532: ?'
         - 'w.zhou-enlai-waijiao-huodong 350: 1'
-    tags: [polity:prc, polity:syria, name:zhou-enlai, vis:only:prc+syria, name:subhi-kahale]
+    tags: [polity:prc, polity:sy, name:zhou-enlai, vis:only:prc+sy, name:subhi-kahale]
     time_zone: Asia/Shanghai
   - id: cal.1963-02-09.china
     when: Feb. 9
@@ -1377,7 +1391,7 @@ entries:
       c: 6c1fe35b
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 270: all'
-    tags: [polity:prc, polity:ceylon, polity:india]
+    tags: [polity:prc, polity:lk, polity:in]
   - id: cal.1963-02-09.china-leadership-3
     when: Feb. 9
     date: '1963-02-09'
@@ -1477,15 +1491,17 @@ entries:
     thread: china-foreign
     c: Zhu De 朱德 receives Khamking Souvanlasy 苏万拉西, the Kingdom of Laos's first Ambassador to China.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1864. Names: Zhu De, Khamking Souvanlasy.'
-    tags: [polity:prc, polity:laos, ok:fields-place, name:zhu-de, name:khamking-souvanlasy]
+    tags: [polity:prc, polity:la, ok:fields-place, name:zhu-de, name:khamking-souvanlasy]
   - id: cal.1963-02-09.china-leadership-10
     when: Feb. 9
     date: '1963-02-09'
     thread: china-foreign
     also: [comecon]
+    follows:
+      - cal.1963-02-09.china-leadership-9
     c: Zhu De 朱德 receives Stoichev 斯托伊切夫, Bulgaria's new Ambassador.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1864. Names: Zhu De.'
-    tags: [polity:prc, polity:bulgaria, ok:fields-place, name:zhu-de]
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1864. The order: after [[cal.1963-02-09.china-leadership-9]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1864, its order on the page). Names: Zhu De.'
+    tags: [polity:prc, polity:bg, ok:fields-place, name:zhu-de]
   - id: cal.1963-02-10.opinion
     when: Feb. 10
     date: '1963-02-10'
@@ -1516,7 +1532,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 532: ?'
         - 'w.zhou-enlai-waijiao-huodong 350: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 269–270: 1'
-    tags: [polity:prc, polity:cambodia, polity:india, name:zhou-enlai, name:norodom-sihanouk, vis:only:prc+cambodia]
+    tags: [polity:prc, polity:kh, polity:in, name:zhou-enlai, name:norodom-sihanouk, vis:only:prc+kh]
     time_range:
       - 1963-02-10T04:00Z
       - 1963-02-10T06:00Z
@@ -1534,7 +1550,7 @@ entries:
       c: 0b647c72
       rows:
         - 'w.zhou-enlai-waijiao-huodong 350: all'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
     time_range:
       - 1963-02-10T11:00Z
       - 1963-02-10T14:00Z
@@ -1692,7 +1708,7 @@ entries:
     thread: china-polemic
     also: [china-four-cleanups]
     c: 'The Central Work Conference opens in Peking (Feb. 11–28). It adopts directives on thrift and the "five-antis" campaign, on controlling fairs and speculation in the large and middle towns, a decision on cutting staff, rules on grain and procurement, a draft regulation for full-time schools and a directive on the schools, and the 1963 plan;{1} it also takes up the struggle against modern revisionism.{2} Zhu De 朱德 attends, in the Huairen Hall 怀仁堂, Zhongnanhai 中南海.{6} A drafting group on the anti-revisionist papers is set up under the Politburo Standing Committee: Kang Sheng 康生 head, Wu Lengxi 吴冷西 deputy.{5} Mao Zedong 毛泽东 commends Hunan''s socialist education and the "four clean-ups" of accounts, granaries, property and work points in Baoding, Hebei: "class struggle, grasp it and it works."{4} (Liu Shaoqi''s small meeting of Feb. 6–9 had prepared it.){3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 11, 1963. [[w.zhou-enlai-nianpu-1949]], II, 533 (Feb. 11–28, 1963: Zhou Enlai at the conference; a note says it took up the five-antis in cities, strict control of fairs and a blow at speculation, the 1963 plan and the primary and middle school rules, and that Mao introduced Hunan''s socialist education and the "four clean-ups" of Baoding in Hebei, "class struggle, grasp it and it works"); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 571 (Feb. 11–28, 1963; Liu attends the Central Work Conference; it discusses the five-antis in the cities, strict control of city fairs, the fight on speculation, the 1963 plan and the struggle against modern revisionism; Liu presides on Feb. 12 and 13; Mao recommends Hunan''s socialist-education movement and Hebei''s rectification); [[w.macfarquhar-origins-of-the-cultural]], III, 336 (Mao presses the Hunan and Hebei models on the provinces; the conference authorizes the four clean-ups in the villages and the five-antis in the cities, against graft, speculation, extravagance, dispersionism and bureaucratism; also the 1963 plan and the primary and middle school rules); [[w.deng-xiaoping-nianpu-1904]], III, 1746–1747 (Feb. 11–28, 1963; Deng attends the Central Work Conference; it takes up the ''five-antis'', fair management in the large and medium cities, the fight against speculation, the 1963 plan and the struggle against modern revisionism); [[w.jian-zhou-enlai]], 486–487 (the work conference from Feb. 11: Zhou had drafted its agenda (grain, salaries, output, waste, corruption); its focus becomes revisionism; Mao at the opening: socialist education the way); [[w.yang-jisheng-tiandi-fanfu]], I, 84 (Feb. 11–28; chiefly on socialist education in the villages); [[w.peng-zhen-nianpu-1902]], IV, 245 (Feb. 11–28, 1963; Peng Zhen at the Central Work Conference: the "five antis" in the cities, strict control of the great cities'' fairs and blows at speculation, the 1963 plan, the school regulations, the struggle against modern revisionism; Mao: revisionism in the Soviet Union bred in the last generation, Stalin had merit and errors, Khrushchev used the errors; Mao commends Hunan''s socialist education and Baoding''s four clean-ups (accounts, granaries, property, work points), "阶级斗争，一抓就灵"; a drafting group of the anti-revisionist papers set up under the Standing Committee, Kang Sheng head, Wu Lengxi deputy); [[w.zhu-de-nianpu-xinbian]], III, 1865 (Feb. 11–28, 1963; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 in the Huairen Tang 怀仁堂, Zhongnanhai 中南海, on the 1963 plan, the decision on industrial work, policies of the day, the trading policy of commercial enterprises, the draft rules for primary and middle schools and socialist education in the cities; Mao Zedong 毛泽东 tells of Hunan''s 湖南 socialist education movement and the "four clean-ups" 四清 of accounts, granaries, property and work points in the Baoding 保定 prefecture, Hebei, saying "class struggle, once grasped, works wonders"); [[w.peng-zhen-nianpu-1902]], IV, 245; [[w.zhu-de-nianpu-xinbian]], III, 1865. Made public: 1996. Check: the book gives the conference as Feb. 11–28 and the five-antis'' start as February (*Quzhe fazhande suiyue*, 527), noting a provincial source for January and others for Mar. 1 (III, 336 n.17). To check: [[w.zedong-jianguo-yilai-mao-zedong]], 10, 255–8 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14a); [[w.history-of-the-chinese]], 302–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14b); [[w.al-zhongguo-gongchan-dang-zhizheng]], 230 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14c); [[w.zhongguo-jiaoyu-nianjian-1949]], 699–705 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14d); [[w.zhonghua-renmin-gongheguo-jiaoyu]], 328–9 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14e); [[w.jin-1949-1989-niande-zhongguo]], 527 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.17a); [[w.qian-xiangli-lishi-de-bianju]], 294–295 (cited by [[w.jian-zhou-enlai]], 486 n.101); [[w.xianzhi-mao-zedong-zhuan-1949]], 1272, 1311 (cited by [[w.jian-zhou-enlai]], 487 n.104a). See [[cal.1963-02-05.china-leadership]]. Names: Liu Shaoqi, Mao Zedong, Kang Sheng, Wu Lengxi, Zhu De, Peng Zhen. Check: Mao''s presence is shown from Feb. 15 and 19.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 11, 1963. [[w.zhou-enlai-nianpu-1949]], II, 533 (Feb. 11–28, 1963: Zhou Enlai at the conference; a note says it took up the five-antis in cities, strict control of fairs and a blow at speculation, the 1963 plan and the primary and middle school rules, and that Mao introduced Hunan''s socialist education and the "four clean-ups" of Baoding in Hebei, "class struggle, grasp it and it works"); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 571 (Feb. 11–28, 1963; Liu attends the Central Work Conference; it discusses the five-antis in the cities, strict control of city fairs, the fight on speculation, the 1963 plan and the struggle against modern revisionism; Liu presides on Feb. 12 and 13; Mao recommends Hunan''s socialist-education movement and Hebei''s rectification); [[w.macfarquhar-origins-of-the-cultural]], III, 336 (Mao presses the Hunan and Hebei models on the provinces; the conference authorizes the four clean-ups in the villages and the five-antis in the cities, against graft, speculation, extravagance, dispersionism and bureaucratism; also the 1963 plan and the primary and middle school rules); [[w.deng-xiaoping-nianpu-1904]], III, 1746–1747 (Feb. 11–28, 1963; Deng attends the Central Work Conference; it takes up the ''five-antis'', fair management in the large and medium cities, the fight against speculation, the 1963 plan and the struggle against modern revisionism); [[w.jian-zhou-enlai]], 486–487 (the work conference from Feb. 11: Zhou had drafted its agenda (grain, salaries, output, waste, corruption); its focus becomes revisionism; Mao at the opening: socialist education the way); [[w.yang-jisheng-tiandi-fanfu]], I, 84 (Feb. 11–28; chiefly on socialist education in the villages); [[w.peng-zhen-nianpu-1902]], IV, 245 (Feb. 11–28, 1963; Peng Zhen at the Central Work Conference: the "five antis" in the cities, strict control of the great cities'' fairs and blows at speculation, the 1963 plan, the school regulations, the struggle against modern revisionism; Mao: revisionism in the Soviet Union bred in the last generation, Stalin had merit and errors, Khrushchev used the errors; Mao commends Hunan''s socialist education and Baoding''s four clean-ups (accounts, granaries, property, work points), "阶级斗争，一抓就灵"; a drafting group of the anti-revisionist papers set up under the Standing Committee, Kang Sheng head, Wu Lengxi deputy); [[w.zhu-de-nianpu-xinbian]], III, 1865 (Feb. 11–28, 1963; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 in the Huairen Tang 怀仁堂, Zhongnanhai 中南海, on the 1963 plan, the decision on industrial work, policies of the day, the trading policy of commercial enterprises, the draft rules for primary and middle schools and socialist education in the cities; Mao Zedong 毛泽东 tells of Hunan''s 湖南 socialist education movement and the "four clean-ups" 四清 of accounts, granaries, property and work points in the Baoding 保定 prefecture, Hebei, saying "class struggle, once grasped, works wonders"); [[w.peng-zhen-nianpu-1902]], IV, 245; [[w.zhu-de-nianpu-xinbian]], III, 1865. Made public: [[w.al-zhongguo-gongchan-dang-zhizheng]], 230 (1989, the first edition; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14c). Check: the book gives the conference as Feb. 11–28 and the five-antis'' start as February (*Quzhe fazhande suiyue*, 527), noting a provincial source for January and others for Mar. 1 (III, 336 n.17). To check: [[w.zhu-de-nianpu]] (the 1986 edition); [[w.zedong-jianguo-yilai-mao-zedong]], 10, 255–8 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14a); [[w.history-of-the-chinese]], 302–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14b); [[w.al-zhongguo-gongchan-dang-zhizheng]], 230 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14c); [[w.zhongguo-jiaoyu-nianjian-1949]], 699–705 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14d); [[w.zhonghua-renmin-gongheguo-jiaoyu]], 328–9 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14e); [[w.jin-1949-1989-niande-zhongguo]], 527 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.17a); [[w.qian-xiangli-lishi-de-bianju]], 294–295 (cited by [[w.jian-zhou-enlai]], 486 n.101); [[w.xianzhi-mao-zedong-zhuan-1949]], 1272, 1311 (cited by [[w.jian-zhou-enlai]], 487 n.104a). See [[cal.1963-02-05.china-leadership]]. Names: Liu Shaoqi, Mao Zedong, Kang Sheng, Wu Lengxi, Zhu De, Peng Zhen. Check: Mao''s presence is shown from Feb. 15 and 19. Check: whether p. 230 prints the conference; if not, Made public: [[w.history-of-the-chinese]], 302–3 (1991; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 336 n.14b). Check: whether the 1986 edition of the Zhu De nianpu prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     src:
       c: 562ff905
       rows:
@@ -1724,7 +1740,7 @@ entries:
       c: b7c46af8
       rows:
         - 'w.zhou-enlai-waijiao-huodong 351: all'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
     time_range:
       - 1963-02-11T11:00Z
       - 1963-02-11T14:00Z
@@ -1770,8 +1786,11 @@ entries:
     place: peking
     thread: china-polemic
     also: [soviet-union]
+    follows:
+      - cal.1963-02-11.china-leadership-2
+      - cal.1963-02-11.china-leadership-4
     c: 'Peking 北京. Yang Shangkun 杨尚昆 finishes the long article in *Pravda* 真理报 that names the *Renmin ribao* 人民日报 editorial, defends Yugoslavia, and proposes a halt to attacks and bilateral talks of several kinds. His verdict: bad but feeble.'
-    n: '[[w.yang-shangkun-riji]], II, 252 (Feb. 11, 1963). The words: 全文甚坏，但无力 (II, 252). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun. Check: the date of the *Pravda* article (the diary gives none).'
+    n: '[[w.yang-shangkun-riji]], II, 252 (Feb. 11, 1963). The words: 全文甚坏，但无力 (II, 252). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-02-11.china-leadership-2]] and [[cal.1963-02-11.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 251, 252). Names: Yang Shangkun. Check: the date of the *Pravda* article (the diary gives none).'
     src:
       c: 7792a8ad
       rows:
@@ -1811,8 +1830,10 @@ entries:
     when: Feb. 11
     date: '1963-02-11'
     thread: china-leadership
+    follows:
+      - cal.1963-02-11.china-leadership-7
     c: Peng Zhen 彭真 with Nie Rongzhen 聂荣臻 and Xiao Hua 萧华 to talk.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 245. Made public: 2012. Names: Peng Zhen, Nie Rongzhen, Xiao Hua.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 245. Made public: 2012. The order: after [[cal.1963-02-11.china-leadership-7]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 245, its order on the page). Names: Peng Zhen, Nie Rongzhen, Xiao Hua.'
     src:
       c: 7b715f0d
       rows:
@@ -1823,14 +1844,14 @@ entries:
     date: '1963-02-11'
     thread: china-mao
     c: Zhu De 朱德 calls on Mao Zedong 毛泽东.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1864. Made public: 2016. Names: Zhu De, Mao Zedong.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1864. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1864 (2016; copyright page seen: no 内部 mark). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Zhu De, Mao Zedong. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     tags: [polity:prc, ok:fields-place, name:zhu-de, name:mao-zedong, vis:only:prc]
   - id: cal.1963-02-11.china-leadership-10
     when: Feb. 11
     date: '1963-02-11'
     thread: china-economy
     c: 'Zhu De 朱德 talks with those of the State Council 国务院 in charge of the economy: the prices of coal and other raw materials to be settled, the mines too to earn; Guangxi 广西 to make more export goods; Hainan''s 海南 subtropical and tropical lands to grow tropical cash crops, not competing with grain for land; Hainan''s iron mine to prepare to export ore; the Yunnan 云南, Guizhou 贵州 and Sichuan 四川 railways the arteries, international lines, to be finished early; socialism in the villages a long process, still by two hands, the household first put in order; where transport is poor, still a self-sufficient economy, the teams to be consolidated; the works already built to produce; more exports, to buy what is needed; Guilin 桂林 a resort that can earn foreign exchange; frozen goods to be released.'
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1864–1865. Made public: 2016. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1864–1865. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1864–1865 (2016; copyright page seen: no 内部 mark). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Zhu De. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc]
   - id: cal.1963-02-12.civil-rights-the-executive
     when: Feb. 12
@@ -1985,8 +2006,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1963-02-12.china-leadership-3
     c: Zhou Enlai accompanies Sihanouk on his arrival in Peking, and then accompanies Liu Shaoqi in meeting him.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 532 (Feb. 12, 1963); [[w.zhou-enlai-waijiao-huodong]], 351 (Feb. 12, 1963; 中午, 乘专机自昆明到达北京; Liu Shaoqi, Dong Biwu and Zhu De at the airport); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 572 (Feb. 12, 1963; Liu receives Sihanouk; he says the revolution has won, and under Mao''s chairmanship all cadres and people, in dealing with any country''s people, are taught never to commit great-power chauvinism and to teach their descendants so; China opposes the great-power chauvinism of the Americans, British, Indians and others, does not buy their account and does not bow); [[w.yang-shangkun-riji]], II, 252 (Feb. 12, 1963; Sihanouk arrives in Peking). Names: Zhou Enlai, Sihanouk, Liu Shaoqi.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 532 (Feb. 12, 1963); [[w.zhou-enlai-waijiao-huodong]], 351 (Feb. 12, 1963; 中午, 乘专机自昆明到达北京; Liu Shaoqi, Dong Biwu and Zhu De at the airport); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 572 (Feb. 12, 1963; Liu receives Sihanouk; he says the revolution has won, and under Mao''s chairmanship all cadres and people, in dealing with any country''s people, are taught never to commit great-power chauvinism and to teach their descendants so; China opposes the great-power chauvinism of the Americans, British, Indians and others, does not buy their account and does not bow); [[w.yang-shangkun-riji]], II, 252 (Feb. 12, 1963; Sihanouk arrives in Peking). The order: after [[cal.1963-02-12.china-leadership-3]], the printed order alone ([[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 571, 572). Names: Zhou Enlai, Sihanouk, Liu Shaoqi.'
     src:
       c: e106ec1f
       rows:
@@ -1994,7 +2017,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 351: 1'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 572: ?'
         - 'w.yang-shangkun-riji II, 252: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk, name:liu-shaoqi]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk, name:liu-shaoqi]
     time_range:
       - 1963-02-12T04:00Z
       - 1963-02-12T06:00Z
@@ -2012,7 +2035,7 @@ entries:
       c: b67dd2f4
       rows:
         - 'w.zhou-enlai-waijiao-huodong 351: all'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:liu-shaoqi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:liu-shaoqi, name:norodom-sihanouk]
     time_range:
       - 1963-02-12T11:00Z
       - 1963-02-12T14:00Z
@@ -2023,8 +2046,10 @@ entries:
     date: '1963-02-12'
     thread: china-four-cleanups
     also: [china-liu]
+    follows:
+      - cal.1963-02-12.china-leadership-5
     c: 'The Central Work Conference: Liu Shaoqi presides at the sessions of Feb. 12 and 13. Feb. 12, after Peng Zhen''s report on the "five-antis" movement, he says the Tenth Plenum of the Eighth Central Committee spoke of class and class struggle, and now an action is to be formally deployed, a class struggle, its objects speculation, graft and theft, serious waste, degeneration, lawbreaking and serious decentralism;{1} to talk of class struggle and not act on it will not do.{2}'
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 571 (Feb. 12, 1963); [[w.yang-shangkun-riji]], II, 252 (Feb. 12, 1963; the work conference''s first plenary, 3:30 to 6 p.m., reports by Li Xiannian and Peng Zhen; Yang there); [[w.peng-zhen-nianpu-1902]], IV, 245–246 (Feb. 12, 1963; Peng Zhen explains to the work conference the draft directive on more output and thrift and against graft, theft, speculation, waste, dispersionism and bureaucratism: in the three hard years some cadres wavered, abused power, grew rich on hardship, speculated, stole, hired and exploited labor, took rents; after two years'' adjustment and the Seven Thousand, on Mao''s word that the chief contradiction is class, the movement needed; its aim rectification and education; graft and theft reckoned from 1961, the great and collective cases old and new, waste from the Seven Thousand; "我和小平都有" fears, for output and too wide an attack; unlike 1952, the new bourgeois mostly inside; more output and thrift the center throughout; March the preparation: cadres'' self-correction, trial points, streamlining done by April; rotten units given new leaders; the movement over within half a year); [[w.dikotter-cultural-revolution]], 21 n.20 (Liu interrupts Peng Zhen''s report on corruption in the cities: the campaign "a very acute class struggle," deciding "the life or death of our party"). Made public: 1996. To check: Jin Chongji and Huang Zheng, eds., *Liu Shaoqi zhuan* (1998), II, 948 (cited by [[w.dikotter-cultural-revolution]], 21 n.20). Names: Liu Shaoqi, Peng Zhen.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 571 (Feb. 12, 1963); [[w.yang-shangkun-riji]], II, 252 (Feb. 12, 1963; the work conference''s first plenary, 3:30 to 6 p.m., reports by Li Xiannian and Peng Zhen; Yang there); [[w.peng-zhen-nianpu-1902]], IV, 245–246 (Feb. 12, 1963; Peng Zhen explains to the work conference the draft directive on more output and thrift and against graft, theft, speculation, waste, dispersionism and bureaucratism: in the three hard years some cadres wavered, abused power, grew rich on hardship, speculated, stole, hired and exploited labor, took rents; after two years'' adjustment and the Seven Thousand, on Mao''s word that the chief contradiction is class, the movement needed; its aim rectification and education; graft and theft reckoned from 1961, the great and collective cases old and new, waste from the Seven Thousand; "我和小平都有" fears, for output and too wide an attack; unlike 1952, the new bourgeois mostly inside; more output and thrift the center throughout; March the preparation: cadres'' self-correction, trial points, streamlining done by April; rotten units given new leaders; the movement over within half a year); [[w.dikotter-cultural-revolution]], 21 n.20 (Liu interrupts Peng Zhen''s report on corruption in the cities: the campaign "a very acute class struggle," deciding "the life or death of our party"). Made public: 1996. The order: after [[cal.1963-02-12.china-leadership-5]], [[w.yang-shangkun-riji]], II, 252 (Zhou Yuanqing 上午; the plenary 3:30 to 6 p.m.). To check: Jin Chongji and Huang Zheng, eds., *Liu Shaoqi zhuan* (1998), II, 948 (cited by [[w.dikotter-cultural-revolution]], 21 n.20). Names: Liu Shaoqi, Peng Zhen.'
     src:
       c: df512273
       rows:
@@ -2046,7 +2071,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 270: all'
         - 'w.chen-yi-nianpu 954: ?'
-    tags: [polity:prc, polity:iraq, name:chen-yi]
+    tags: [polity:prc, polity:iq, name:chen-yi]
   - id: cal.1963-02-12.china-leadership-4
     when: Feb. 12
     date: '1963-02-12'
@@ -2069,8 +2094,10 @@ entries:
     date: '1963-02-12'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-02-12.china-leadership-4
     c: Peking 北京. Yang Shangkun 杨尚昆 talks with Zhou Yuanqing 周元青.
-    n: '[[w.yang-shangkun-riji]], II, 252 (Feb. 12, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Zhou Yuanqing.'
+    n: '[[w.yang-shangkun-riji]], II, 252 (Feb. 12, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-02-12.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 252, its order in the item). Names: Yang Shangkun, Zhou Yuanqing.'
     src:
       c: a6cf3cb0
       rows:
@@ -2086,8 +2113,10 @@ entries:
     date: '1963-02-12'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-02-12.china-leadership-3
     c: Peking 北京. Tian Jiaying 田家英 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 252 (Feb. 12, 1963). The words: 晚间在家看电视，田家英来谈后，办公到2时回家睡 (II, 252). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Tian Jiaying, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 252 (Feb. 12, 1963). The words: 晚间在家看电视，田家英来谈后，办公到2时回家睡 (II, 252). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-02-12.china-leadership-3]], [[w.yang-shangkun-riji]], II, 252 (the plenary 3:30 to 6; Tian Jiaying 晚间). Names: Tian Jiaying, Yang Shangkun.'
     src:
       c: 57d08dda
       rows:
@@ -2103,9 +2132,11 @@ entries:
     date: '1963-02-12'
     place: shanghai
     thread: china-foreign
+    follows:
+      - cal.1963-02-12.china
     c: Shanghai 上海. Chen Yi 陈毅 receives the Syrian Arab Republic's economic delegation, its head Subhi Kahhaleh 苏卜希·卡哈勒, Minister of Communications, his wife and the delegation's members, and then gives them a banquet.
-    n: '[[w.chen-yi-nianpu]], 954. The words: 晚上 (954). Names: Chen Yi.'
-    tags: [polity:prc, polity:syria, name:chen-yi]
+    n: '[[w.chen-yi-nianpu]], 954. The words: 晚上 (954). The order: after [[cal.1963-02-12.china]], the printed order alone ([[w.chen-yi-nianpu]], 954, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:sy, name:chen-yi]
     time_range:
       - 1963-02-12T11:00Z
       - 1963-02-12T14:00Z
@@ -2154,8 +2185,10 @@ entries:
     date: '1963-02-13'
     thread: china-zhou
     also: [china-economy, china-agriculture]
+    follows:
+      - cal.1963-02-13.china-leadership-2
     c: 'Zhou Enlai at the Central Committee''s work conference, report on grain and streamlining.{1} In 1962 grain output rose over 20 billion jin, the central point of the better situation; streamlining let sales fall; both to be consolidated. Grain and main farm products in 1963 are bought by the Center''s rules. On streamlining and wages: look to the next five and ten years for placing population and labor; the slogan is to face the countryside, farming, forestry, herding, fisheries; thrift, streamlining, control of the city population and family planning are long-term aims.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 533 (Feb. 13, 1963); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 571 (Feb. 13, 1963; Liu presides at the Central Work Conference session of Feb. 13); [[w.yang-shangkun-riji]], II, 252 (Feb. 13, 1963; the plenary, 5 to 7 p.m.: Zhou''s report on grain and streamlining; Yang there); [[w.jian-zhou-enlai]], 487 (Zhou on antirevisionism, but also grain output and curbing bureaucratism). Made public: 1996. To check: the report. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 533 (Feb. 13, 1963); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 571 (Feb. 13, 1963; Liu presides at the Central Work Conference session of Feb. 13); [[w.yang-shangkun-riji]], II, 252 (Feb. 13, 1963; the plenary, 5 to 7 p.m.: Zhou''s report on grain and streamlining; Yang there); [[w.jian-zhou-enlai]], 487 (Zhou on antirevisionism, but also grain output and curbing bureaucratism). Made public: 1996. The order: after [[cal.1963-02-13.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 252, its order on the page). To check: the report. Names: Zhou Enlai.'
     src:
       c: aaec7025
       rows:
@@ -2202,7 +2235,7 @@ entries:
     thread: china-foreign
     c: Peking 北京. Zhu De 朱德 accompanies Prince Norodom Sihanouk 诺罗敦·西哈努克, Cambodia's head of state, come to Peking the day before, and his wife at a performance.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1865. Names: Zhu De, Norodom Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:zhu-de, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhu-de, name:norodom-sihanouk]
   - id: cal.1963-02-14.program
     when: Feb. 14
     date: '1963-02-14'
@@ -2255,7 +2288,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 351: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 572: 2'
         - 'w.peng-zhen-nianpu-1902 IV, 247: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
     time_range:
       - 1963-02-14T04:00Z
       - 1963-02-14T10:00Z
@@ -2273,7 +2306,7 @@ entries:
       c: c737527e
       rows:
         - 'w.zhou-enlai-waijiao-huodong 351: all'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk, name:deng-yingchao]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk, name:deng-yingchao]
     time_range:
       - 1963-02-14T11:00Z
       - 1963-02-14T14:00Z
@@ -2326,7 +2359,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 81–82: all'
         - 'via x.1963-08-21.letter-ccp-liaison-department-soviet-policy-guinea: ?'
-    tags: [polity:mali, polity:ussr, polity:prc, name:keita-modibo, vis:only:mali+ussr+prc+czechoslovakia]
+    tags: [polity:ml, polity:ussr, polity:prc, name:keita-modibo, vis:only:ml+ussr+prc+cs]
   - id: cal.1963-02-14.china-leadership-5
     when: Feb. 14
     date: '1963-02-14'
@@ -2373,7 +2406,7 @@ entries:
     also: [china]
     c: 'The Presidium on the letter to the Chinese party. Khrushchev: the text not a success; no polemic, only the concern that a split may come; "По каким же вопросам расхождение?" (on what questions, then, do we diverge?); ready to meet at any level. The Secretariat to rework it. The Balzan prize: instructions to Kuzmin, Mazzolini may come to Moscow, and to Alekseyev, to sound Castro, approved with amendments.'
     n: 'Protocol 82, items XXVI and XXIX. [[w.prezidium-tsk-kpss-1954]], I, 698–99 (doc. 283, Malin''s notes, item XXVI only); III, 446–52 (P 82/XXVI, the draft letter and the departments'' note of Feb. 14), 439–46 (P 82/XXIX and the instructions; no record of its discussion, 439 n.д). See [[cal.1963-02-07.soviet-union]]. Made public: 2003. Names: Khrushchev, Kuzmin, Mazzolini, Alekseyev, Castro.'
-    tags: [name:khrushchev-nikita-s, name:alekseyev-aleksandr-i, name:castro-fidel, polity:ussr, polity:prc, polity:cuba, name:kuzmin, name:mazzolini]
+    tags: [name:khrushchev-nikita-s, name:alekseyev-aleksandr-i, name:castro-fidel, polity:ussr, polity:prc, polity:cu, name:kuzmin, name:mazzolini]
   - id: cal.1963-02-15.china-leadership
     when: Feb. 15
     date: '1963-02-15'
@@ -2381,8 +2414,8 @@ entries:
     thread: china-mao-foreign
     also: [china-foreign]
     c: 'Qinzheng Hall, afternoon.{1} Mao gives a banquet for Prince Norodom Sihanouk, Cambodia''s chief of state; Liu Shaoqi, Peng Zhen and He Long present. Glad that Cambodia has found its footing in Southeast Asia and grows in economy, politics and culture; kingdoms (Nepal, Afghanistan) are friendly with China and some presidencies are not: the matter is substance, not form. He warns Sihanouk to guard against subversion and assassination.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 15, 1963. [[w.peng-zhen-nianpu-1902]], IV, 247 (Feb. 15, 1963, at noon; Peng Zhen, with Liu Shaoqi and others, accompanies Mao in meeting Sihanouk and his wife, and at the banquet). Made public: 2013. Names: Mao Zedong, Norodom Sihanouk, Liu Shaoqi, Peng Zhen, He Long.'
-    tags: [polity:prc, polity:cambodia, name:mao-zedong, name:norodom-sihanouk, name:liu-shaoqi, name:peng-zhen, name:he-long, vis:only:prc+cambodia]
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 15, 1963. [[w.peng-zhen-nianpu-1902]], IV, 247 (Feb. 15, 1963, at noon; Peng Zhen, with Liu Shaoqi and others, accompanies Mao in meeting Sihanouk and his wife, and at the banquet). Made public (Mao''s words): [[w.zedong-mao-zedong-nianpu]], V (2013; marking not seen). Names: Mao Zedong, Norodom Sihanouk, Liu Shaoqi, Peng Zhen, He Long. Check: the meeting and banquet for Sihanouk were public, as his visit was; the *Renmin ribao* of Feb. 16, 1963 not read; [[w.peng-zhen-nianpu-1902]], IV, 247 (2012) prints the occasion.'
+    tags: [polity:prc, polity:kh, name:mao-zedong, name:norodom-sihanouk, name:liu-shaoqi, name:peng-zhen, name:he-long, vis:only:prc+kh]
     time_range:
       - 1963-02-15T04:00Z
       - 1963-02-15T06:00Z
@@ -2423,7 +2456,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 533: ?'
         - 'w.zhou-enlai-waijiao-huodong 351: 1'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk, vis:only:prc+cambodia]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk, vis:only:prc+kh]
     time_zone: Asia/Shanghai
   - id: cal.1963-02-15.china-leadership-4
     when: Feb. 15
@@ -2431,14 +2464,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1963-02-15.china-leadership-3
+      - cal.1963-02-15.china-leadership-6
     c: 'Zhou Enlai receives the departing Ambassador of Guinea, Sangiana (桑吉亚纳): foreign work and home work both matter;{1} economy is the base, and without it political independence is not secure and a state stays at foreign mercy, which many Afro-Asian states face. He asks him to tell President Touré to guard against assassination and be alert, rely on the masses and the unity of the leading core, and hold the army.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 534 (Feb. 15, 1963); [[w.zhou-enlai-waijiao-huodong]], 351 (Feb. 15, 1963; 中南海西花厅, 即将离任的几内亚驻华大使). Made public: 1993. Check: the ambassador''s name in Roman letters. Names: Zhou Enlai, Sékou Touré.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 534 (Feb. 15, 1963); [[w.zhou-enlai-waijiao-huodong]], 351 (Feb. 15, 1963; 中南海西花厅, 即将离任的几内亚驻华大使). Made public: 1993. Check: the ambassador''s name in Roman letters. The order: after [[cal.1963-02-15.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 533, 534). The order: after [[cal.1963-02-15.china-leadership-6]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 351, its order on the page). Names: Zhou Enlai, Sékou Touré.'
     src:
       c: 19dba107
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 534: ?'
         - 'w.zhou-enlai-waijiao-huodong 351: 1'
-    tags: [polity:prc, polity:guinea, name:zhou-enlai, name:toure-ahmed-sekou, vis:only:prc+guinea, name:sekou-toure]
+    tags: [polity:prc, polity:gn, name:zhou-enlai, name:toure-ahmed-sekou, vis:only:prc+gn, name:sekou-toure]
   - id: cal.1963-02-15.china-leadership-5
     when: Feb. 15
     date: '1963-02-15'
@@ -2451,7 +2487,7 @@ entries:
       c: 6ce7b5d0
       rows:
         - 'w.zhou-enlai-waijiao-huodong 351: all'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
     time_range:
       - 1963-02-15T04:00Z
       - 1963-02-15T10:00Z
@@ -2470,7 +2506,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 351: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 270–271: 2'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
     time_range:
       - 1963-02-15T11:00Z
       - 1963-02-15T14:00Z
@@ -2481,13 +2517,15 @@ entries:
     date: '1963-02-15'
     thread: china
     also: [middle-east-yemen]
+    follows:
+      - cal.1963-02-15.china-leadership-6
     c: China and the Yemen Arab Republic issue a joint communique announcing that the diplomatic representatives of the two countries, of the rank of minister, are raised to ambassadors.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 271 (Feb. 15, 1963).'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 271 (Feb. 15, 1963). The order: after [[cal.1963-02-15.china-leadership-6]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 270–271, 271).'
     src:
       c: 6fc4d06f
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 271: all'
-    tags: [polity:prc, polity:yemen]
+    tags: [polity:prc, polity:ye]
   - id: cal.1963-02-15.china-leadership-7
     when: Feb. 15
     date: '1963-02-15'
@@ -2539,7 +2577,7 @@ entries:
     also: [cuba, china-economy]
     c: Shanghai 上海. Chen Yi 陈毅 receives the Cuban government's economic delegation led by Alberto Mora 阿耳贝托·莫拉, Minister of Foreign Trade.
     n: '[[w.chen-yi-nianpu]], 954. The words: 下午 (954). Names: Chen Yi, Alberto Mora.'
-    tags: [polity:prc, polity:cuba, name:chen-yi, name:alberto-mora]
+    tags: [polity:prc, polity:cu, name:chen-yi, name:alberto-mora]
     time_range:
       - 1963-02-15T04:00Z
       - 1963-02-15T10:00Z
@@ -2573,7 +2611,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 534: ?'
         - 'w.zhou-enlai-waijiao-huodong 352: 1'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
   - id: cal.1963-02-16.china
     when: Feb. 16
     date: '1963-02-16'
@@ -2584,7 +2622,7 @@ entries:
       c: b674608e
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 271: all'
-    tags: [polity:prc, polity:switzerland, polity:roc]
+    tags: [polity:prc, polity:ch, polity:roc]
   - id: cal.1963-02-16.china-leadership-2
     when: Feb. 16
     date: '1963-02-16'
@@ -2654,14 +2692,16 @@ entries:
     place: shanghai
     thread: china-india-war
     also: [south-asia]
+    follows:
+      - cal.1963-02-17.china-leadership-5
     c: Chen Yi, Vice-Premier and Foreign Minister, receives Karlsson, a reporter of Swedish Radio and Television, and gives a television interview on the Sino-Indian boundary dispute. The large-scale armed conflict on the boundary was wholly started by India; the Chinese frontier troops' counterattack was wholly forced. China has always kept the five principles of peaceful coexistence in its relations with India, and holds for settling the border question amicably through negotiation on them. Until it is settled, the status quo on the boundary should be kept and armed conflict avoided.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 271 (Feb. 17, 1963); [[w.chen-yi-nianpu]], 955 (Feb. 17, 1963, morning, Shanghai; Chen Yi''s television interview with Karlsson of Swedish Radio). Names: Chen Yi. Check: the book gives the reporter as 卡尔逊.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 271 (Feb. 17, 1963); [[w.chen-yi-nianpu]], 955 (Feb. 17, 1963, morning, Shanghai; Chen Yi''s television interview with Karlsson of Swedish Radio). The order: after [[cal.1963-02-17.china-leadership-5]], the printed order alone ([[w.chen-yi-nianpu]], 955, its order on the page). Names: Chen Yi. Check: the book gives the reporter as 卡尔逊.'
     src:
       c: acdc227a
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 271: all'
         - 'w.chen-yi-nianpu 955: ?'
-    tags: [polity:prc, polity:sweden, polity:india, name:chen-yi]
+    tags: [polity:prc, polity:se, polity:in, name:chen-yi]
     time_range:
       - 1963-02-16T22:00Z
       - 1963-02-17T04:00Z
@@ -2690,7 +2730,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 cables Tulsi Giri 图尔西·吉里, Nepal's Minister of Foreign Affairs, on the twelfth anniversary of Nepal's Democracy Day.
     n: '[[w.chen-yi-nianpu]], 955. Names: Chen Yi, Tulsi Giri.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, ok:fields-place, name:tulsi-giri]
+    tags: [polity:prc, polity:np, name:chen-yi, ok:fields-place, name:tulsi-giri]
   - id: cal.1963-02-17.china-leadership-4
     when: Feb. 17
     date: '1963-02-17'
@@ -2851,7 +2891,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 352: all'
         - 'w.peng-zhen-nianpu-1902 IV, 248: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:liu-shaoqi, name:dong-biwu, name:zhu-de, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:liu-shaoqi, name:dong-biwu, name:zhu-de, name:norodom-sihanouk]
     time_range:
       - 1963-02-17T22:00Z
       - 1963-02-18T04:00Z
@@ -2869,7 +2909,7 @@ entries:
       c: 523f45d2
       rows:
         - 'w.zhou-enlai-waijiao-huodong 352: all'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai]
+    tags: [polity:prc, polity:np, name:zhou-enlai]
     time_range:
       - 1963-02-18T11:00Z
       - 1963-02-18T14:00Z
@@ -2928,7 +2968,7 @@ entries:
     thread: china-foreign
     c: Shanghai 上海, Longhua airport 龙华机场. Chen Yi 陈毅 welcomes Prince Norodom Sihanouk, Cambodia's chief of state.
     n: '[[w.chen-yi-nianpu]], 955. The words: 中午 (955). Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_range:
       - 1963-02-18T04:00Z
       - 1963-02-18T06:00Z
@@ -2941,7 +2981,7 @@ entries:
     thread: china-foreign
     c: Shanghai 上海. Chen Yi 陈毅 at the banquet of Cao Diqiu 曹荻秋, Vice-Mayor of Shanghai, and his wife for Sihanouk, his wife and the Cambodian guests; toasts.
     n: '[[w.chen-yi-nianpu]], 955. The words: 晚上 (955). Names: Chen Yi, Sihanouk, Cao Diqiu.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk, name:cao-diqiu]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk, name:cao-diqiu]
     time_range:
       - 1963-02-18T11:00Z
       - 1963-02-18T14:00Z
@@ -3008,7 +3048,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 515: all'
         - 'via x.2006.kcw-p515-1963-02-19: all'
-    tags: [vis:frame:ussr, vis:only:ussr+turkey]
+    tags: [vis:frame:ussr, vis:only:ussr+tr]
     time_range:
       - 1963-02-19T06:00Z
       - 1963-02-19T14:00Z
@@ -3066,15 +3106,17 @@ entries:
     place: peking
     thread: china-india-war
     also: [south-asia, china-mao-foreign, china-army]
+    follows:
+      - cal.1963-02-19.china-leadership-2
     c: 'The Great Hall, afternoon. Mao presides at the Work Conference''s plenary, which hears Zhang Guohua on the counterattack in self-defense on the eastern sector of the Sino-Indian border: troops sent in ten days, some fought on arrival;{1} the Indian battalion and higher commanders played little part. Mao: "Be ready to fight; do not think the world is at peace."{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 19, 1963. [[w.yang-shangkun-riji]], II, 254 (Feb. 19, 1963; the plenary, 4:30 to 7:30 p.m., Mao presiding, Zhang Guohua''s report on the counterattack on the Sino-Indian border; Yang there); [[w.mao-zedong-zhuan]], V, ch. 71 (on Zhang Guohua''s report to the Work Conference on the eastern sector of the Sino-Indian border, Mao''s interjection on the decision to fight (n.1); the book gives the interjection only, not who presided or the hour). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 71). Check: whether the first edition of Yang Shangkun''s diary ([[w.shangkun-yang-shangkun-riji-2]], 2001) prints the day. To check: Mao Zedong 毛泽东, interjections on Zhang Guohua''s 张国华 report on the eastern sector of the Sino-Indian border self-defensive counterattack, Central Work Conference 中央工作会议, Feb. 19, 1963 (record 插话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.1). Names: Mao Zedong, Zhang Guohua.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Feb. 19, 1963. [[w.yang-shangkun-riji]], II, 254 (Feb. 19, 1963; the plenary, 4:30 to 7:30 p.m., Mao presiding, Zhang Guohua''s report on the counterattack on the Sino-Indian border; Yang there); [[w.mao-zedong-zhuan]], V, ch. 71 (on Zhang Guohua''s report to the Work Conference on the eastern sector of the Sino-Indian border, Mao''s interjection on the decision to fight (n.1); the book gives the interjection only, not who presided or the hour). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 71). Check: whether the first edition of Yang Shangkun''s diary ([[w.shangkun-yang-shangkun-riji-2]], 2001) prints the day. The order: after [[cal.1963-02-19.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 254, its order on the page). To check: Mao Zedong 毛泽东, interjections on Zhang Guohua''s 张国华 report on the eastern sector of the Sino-Indian border self-defensive counterattack, Central Work Conference 中央工作会议, Feb. 19, 1963 (record 插话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.1). Names: Mao Zedong, Zhang Guohua.'
     src:
       c: 7d330080
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Feb. 19, 1963: 1, 2'
         - 'w.yang-shangkun-riji II, 254: 1'
         - 'w.mao-zedong-zhuan V, ch. 71: ?'
-    tags: [polity:prc, polity:india, name:mao-zedong, vis:only:prc, name:zhang-guohua]
+    tags: [polity:prc, polity:in, name:mao-zedong, vis:only:prc, name:zhang-guohua]
   - id: cal.1963-02-19.china-leadership-2
     when: Feb. 19
     date: '1963-02-19'
@@ -3185,8 +3227,10 @@ entries:
     when: Feb. 20
     date: '1963-02-20'
     thread: china-mao
+    follows:
+      - cal.1963-02-20.china-leadership
     c: 'Mao, on the Hebei 河北 committee''s report of Feb. 17 to him, the Center and the North China Bureau on rectifying the rural work style and the communes after the Tenth Plenum: print it for the conference;{1} to be studied with the Hunan 湖南 report; both good papers, each its own features, for all localities and central departments to study.{2}'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 490–491 (Feb. 20, 1963; Mao''s note of Feb. 20; printed from the manuscript; note 1: the report (about 3 million activists trained; about 80 percent of commune members taught the plenum''s three papers and Mao''s three questions; the movement''s three stages, to end by the end of March or early April); note 3: issued May 20 as annex one of the "Former Ten Points"); [[w.mao-zedong-zhuan]], VI, ch. 72 (Feb. 20 Mao''s comment on the Hebei committee''s report on rectification in the communes, a good document to be studied everywhere; with the Hunan report printed for the Work Conference (n.1)). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72); the text in full, 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Hebei provincial Party committee, report to Mao Zedong, the Center and the North China Bureau on carrying out the Tenth Plenum''s resolutions in the villages and the rectification of the communes, Feb. 17, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 490 n.1); Mao Zedong 毛泽东, comment on the Hebei Provincial Committee''s 河北省委 report on the rectification of the communes 农村整风整社运动 (manuscript 手稿), Feb. 20, 1963 (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.1). See [[cal.1963-02-15.china-leadership-7]]. Names: Mao Zedong. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 490–491 (Feb. 20, 1963; Mao''s note of Feb. 20; printed from the manuscript; note 1: the report (about 3 million activists trained; about 80 percent of commune members taught the plenum''s three papers and Mao''s three questions; the movement''s three stages, to end by the end of March or early April); note 3: issued May 20 as annex one of the "Former Ten Points"); [[w.mao-zedong-zhuan]], VI, ch. 72 (Feb. 20 Mao''s comment on the Hebei committee''s report on rectification in the communes, a good document to be studied everywhere; with the Hunan report printed for the Work Conference (n.1)). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72); the text in full, 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). The order: after [[cal.1963-02-20.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVI, 482–485, 490–491). To check: Hebei provincial Party committee, report to Mao Zedong, the Center and the North China Bureau on carrying out the Tenth Plenum''s resolutions in the villages and the rectification of the communes, Feb. 17, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 490 n.1); Mao Zedong 毛泽东, comment on the Hebei Provincial Committee''s 河北省委 report on the rectification of the communes 农村整风整社运动 (manuscript 手稿), Feb. 20, 1963 (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.1). See [[cal.1963-02-15.china-leadership-7]]. Names: Mao Zedong. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
     src:
       c: 72b7f3d0
       rows:
@@ -3251,7 +3295,7 @@ entries:
     thread: china-foreign
     c: Shanghai 上海. Sihanouk calls on Soong Ching-ling 宋庆龄, Vice-Chairman of the People's Republic; Chen Yi 陈毅 present.
     n: '[[w.chen-yi-nianpu]], 955. The words: 下午 (955). Names: Chen Yi, Sihanouk, Song Qingling.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk, name:song-qingling]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk, name:song-qingling]
     time_range:
       - 1963-02-20T04:00Z
       - 1963-02-20T10:00Z
@@ -3264,7 +3308,7 @@ entries:
     thread: china-foreign
     c: Shanghai 上海. Chen Yi 陈毅 at the Cambodian Royal Ballet's performance.
     n: '[[w.chen-yi-nianpu]], 955. The words: 晚上 (955). Names: Chen Yi.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi]
+    tags: [polity:prc, polity:kh, name:chen-yi]
     time_range:
       - 1963-02-20T11:00Z
       - 1963-02-20T14:00Z
@@ -3336,7 +3380,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Feb. 21, 1963: 1, 2, 3'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 269: 2'
-    tags: [polity:prc, polity:cuba, name:mao-zedong, name:liu-shaoqi, vis:only:prc+cuba, name:ye-jizhuang]
+    tags: [polity:prc, polity:cu, name:mao-zedong, name:liu-shaoqi, vis:only:prc+cu, name:ye-jizhuang]
   - id: cal.1963-02-21.china-leadership-2
     when: Feb. 21
     date: '1963-02-21'
@@ -3351,21 +3395,23 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 534: ?'
         - 'w.zhou-enlai-waijiao-huodong 352: 1'
-    tags: [polity:prc, polity:cuba, name:zhou-enlai, vis:only:prc+cuba, name:alberto-mora]
+    tags: [polity:prc, polity:cu, name:zhou-enlai, vis:only:prc+cu, name:alberto-mora]
     time_zone: Asia/Shanghai
   - id: cal.1963-02-21.china-leadership-3
     when: Feb. 21
     date: '1963-02-21'
     thread: china-india-war
     also: [south-asia, china-zhou-foreign]
+    follows:
+      - cal.1963-02-21.china-leadership-2
     c: Zhou Enlai replies to Bandaranaike's letter, restating China's stand on the border question and the Colombo proposals.{1} At the end of January he learned that she and others in New Delhi made clarifications of the Colombo proposals far from those given in Peking; neither is a statutory paper of the conference. Nehru's insisting on a "clarification of acceptance" beyond accepting the Colombo proposals is quite without ground; the proposals are no directive or award, and are seriously defective.{2}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 535 (Feb. 21, 1963); [[w.zhou-enlai-waijiao-huodong]], 352 (Feb. 22, 1963: the reply of Feb. 21, handed to Ambassador Perera). Made public: 1993. To check: the letter. Names: Zhou Enlai, Srimavo Bandaranaike, Nehru.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 535 (Feb. 21, 1963); [[w.zhou-enlai-waijiao-huodong]], 352 (Feb. 22, 1963: the reply of Feb. 21, handed to Ambassador Perera). Made public: 1993. The order: after [[cal.1963-02-21.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 534, 535). To check: the letter. Names: Zhou Enlai, Srimavo Bandaranaike, Nehru.'
     src:
       c: 895f1130
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 535: ?'
         - 'w.zhou-enlai-waijiao-huodong 352: 1'
-    tags: [polity:prc, polity:ceylon, polity:india, name:zhou-enlai, name:bandaranaike-srimavo, name:nehru-jawaharlal, vis:only:prc+ceylon]
+    tags: [polity:prc, polity:lk, polity:in, name:zhou-enlai, name:bandaranaike-srimavo, name:nehru-jawaharlal, vis:only:prc+lk]
   - id: cal.1963-02-21.china-leadership-4
     when: Feb. 21
     date: '1963-02-21'
@@ -3379,7 +3425,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 352: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 269: 2'
-    tags: [polity:prc, polity:syria, name:zhou-enlai]
+    tags: [polity:prc, polity:sy, name:zhou-enlai]
     time_range:
       - 1963-02-21T04:00Z
       - 1963-02-21T10:00Z
@@ -3397,7 +3443,7 @@ entries:
       c: 3f7dbf61
       rows:
         - 'w.zhou-enlai-waijiao-huodong 352: all'
-    tags: [polity:prc, polity:syria, name:zhou-enlai]
+    tags: [polity:prc, polity:sy, name:zhou-enlai]
     time_range:
       - 1963-02-21T11:00Z
       - 1963-02-21T14:00Z
@@ -3408,13 +3454,15 @@ entries:
     date: '1963-02-21'
     thread: china-india-war
     also: [south-asia]
+    follows:
+      - cal.1963-02-21.china-leadership-4
     c: The Foreign Ministry sends a note to the Indian embassy, sternly rejecting the Indian government's note of last Dec. 31, which slandered China by way of the agreement in principle reached in the China–Pakistan boundary talks, and flatly refusing India's baseless protest. China has always kept out of the India–Pakistan dispute over Kashmir; the China–Pakistan boundary talks and agreement do not touch the ownership of Kashmir and are no concern of a meeting on that question between India and Pakistan. India's renewed slander, it says, shows it means to go on poisoning the atmosphere between China and India and to wreck China–Pakistan relations.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 271–272 (Feb. 21, 1963).'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 271–272 (Feb. 21, 1963). The order: after [[cal.1963-02-21.china-leadership-4]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 269, 271–272).'
     src:
       c: 0701ec24
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 271–272: all'
-    tags: [polity:prc, polity:india, polity:pakistan]
+    tags: [polity:prc, polity:in, polity:pk]
   - id: cal.1963-02-21.china-leadership-6
     when: Feb. 21
     date: '1963-02-21'
@@ -3451,8 +3499,10 @@ entries:
     date: '1963-02-21'
     place: peking
     thread: china-polemic
+    follows:
+      - cal.1963-02-21.china-leadership-6
     c: Peking 北京. Yang Shangkun 杨尚昆 reads the fourth draft of "More on the differences between Comrade Togliatti and us" 再论陶里亚蒂同志与我们的分歧, 80,000 characters.
-    n: '[[w.yang-shangkun-riji]], II, 254 (Feb. 21, 1963). The words: （四稿），全文8万字 (II, 254). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Togliatti.'
+    n: '[[w.yang-shangkun-riji]], II, 254 (Feb. 21, 1963). The words: （四稿），全文8万字 (II, 254). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-02-21.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 254, its order on the page). Names: Yang Shangkun, Togliatti.'
     src:
       c: 05960fec
       rows:
@@ -3470,15 +3520,17 @@ entries:
     thread: china-foreign
     c: Shanghai 上海. Chen Yi 陈毅 takes Sihanouk and his wife to the Shanghai Museum of Revolutionary History 上海革命历史纪念馆 and Sun Yat-sen's former residence 中山故居, and about the city.
     n: '[[w.chen-yi-nianpu]], 955. Names: Chen Yi, Sihanouk, Sun Yat-sen.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk, ok:fields-time, name:sun-yat-sen]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk, ok:fields-time, name:sun-yat-sen]
   - id: cal.1963-02-21.china-leadership-10
     when: Feb. 21
     date: '1963-02-21'
     place: shanghai
     thread: china-foreign
+    follows:
+      - cal.1963-02-21.china-leadership-9
     c: Shanghai 上海. Chen Yi 陈毅 and his wife give an informal dinner for Sihanouk, his wife and the other Cambodian guests.
-    n: '[[w.chen-yi-nianpu]], 955. The words: 晚上 (955). Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    n: '[[w.chen-yi-nianpu]], 955. The words: 晚上 (955). The order: after [[cal.1963-02-21.china-leadership-9]], the printed order alone ([[w.chen-yi-nianpu]], 955, its order on the page). Names: Chen Yi, Sihanouk.'
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_range:
       - 1963-02-21T11:00Z
       - 1963-02-21T14:00Z
@@ -3503,14 +3555,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [cuba, trade, china-foreign, china-economy]
+    follows:
+      - cal.1963-02-22.china-leadership-3
     c: Peking.{1} Zhou Enlai attends the signing of the China–Cuba trade protocol and loan agreement.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 353 (Feb. 22, 1963; 下午); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 269 (Feb. 22, 1963 for the signing, the book giving only the visit''s span, Feb. 8–23; the two governments sign the 1963 trade protocol, China''s loan agreement to Cuba, and a protocol on delivery of goods by the two countries'' foreign trade bodies on common terms). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 353 (Feb. 22, 1963; 下午); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 269 (Feb. 22, 1963 for the signing, the book giving only the visit''s span, Feb. 8–23; the two governments sign the 1963 trade protocol, China''s loan agreement to Cuba, and a protocol on delivery of goods by the two countries'' foreign trade bodies on common terms). The order: after [[cal.1963-02-22.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 352, 353). Names: Zhou Enlai.'
     src:
       c: 2b15938f
       rows:
         - 'w.zhou-enlai-waijiao-huodong 353: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 269: 2'
-    tags: [polity:prc, polity:cuba, name:zhou-enlai]
+    tags: [polity:prc, polity:cu, name:zhou-enlai]
     time_range:
       - 1963-02-22T04:00Z
       - 1963-02-22T10:00Z
@@ -3528,7 +3582,7 @@ entries:
       c: 06b70a77
       rows:
         - 'w.zhou-enlai-waijiao-huodong 353: all'
-    tags: [polity:prc, polity:cuba, name:zhou-enlai]
+    tags: [polity:prc, polity:cu, name:zhou-enlai]
     time_range:
       - 1963-02-22T11:00Z
       - 1963-02-22T14:00Z
@@ -3547,7 +3601,7 @@ entries:
       c: ecdf3923
       rows:
         - 'w.zhou-enlai-waijiao-huodong 352: all'
-    tags: [polity:prc, polity:ceylon, name:zhou-enlai, name:bandaranaike-srimavo]
+    tags: [polity:prc, polity:lk, name:zhou-enlai, name:bandaranaike-srimavo]
     time_zone: Asia/Shanghai
   - id: cal.1963-02-22.soviet-union
     when: Feb. 22
@@ -3555,8 +3609,11 @@ entries:
     place: peking
     thread: soviet-union
     also: [china-leadership]
+    follows:
+      - cal.1963-02-22.china-leadership-5
+      - cal.1963-02-22.china-leadership-6
     c: Peking.{1} Ambassador Chervonenko hands Wu Xiuquan, vice-minister of the Liaison Department, the CPSU Central Committee's letter, signed Feb. 21, in the middle of the Central Work Conference.{2} It asks to stop the open polemic, to call an international meeting and, to prepare it, to begin with talks between the two parties.{3}
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 542 (the letter signed Feb. 21 and given to Wu Xiuquan Feb. 22; it followed the *Renmin ribao*''s fourth article, of Jan. 27, which, Wu says, alarmed Khrushchev''s group; the letter was printed in the *Renmin ribao* Mar. 14 with the replies (551)); [[w.yang-shangkun-riji]], II, 255 (Feb. 22, 1963; 8 p.m.: Yang Shangkun and Wu Xiuquan receive Chervonenko, who hands them the CPSU letter asking for talks between the two parties, time and place to be settled if China agrees). Check: Yang Shangkun''s diary has Yang receive Chervonenko with Wu Xiuquan, at 8 p.m. ([[w.yang-shangkun-riji]], II, 255). Check: the day: [[w.friedman-shadow-cold-war]], 101 (by Radchenko, 46), has the Presidium decide on the letter Jan. 2, 1963, and the letter delivered Feb. 21. See [[cal.1963-02-15.soviet-union-leadership]]. Names: Chervonenko, Wu Xiuquan.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 542 (the letter signed Feb. 21 and given to Wu Xiuquan Feb. 22; it followed the *Renmin ribao*''s fourth article, of Jan. 27, which, Wu says, alarmed Khrushchev''s group; the letter was printed in the *Renmin ribao* Mar. 14 with the replies (551)); [[w.yang-shangkun-riji]], II, 255 (Feb. 22, 1963; 8 p.m.: Yang Shangkun and Wu Xiuquan receive Chervonenko, who hands them the CPSU letter asking for talks between the two parties, time and place to be settled if China agrees). Check: Yang Shangkun''s diary has Yang receive Chervonenko with Wu Xiuquan, at 8 p.m. ([[w.yang-shangkun-riji]], II, 255). Check: the day: [[w.friedman-shadow-cold-war]], 101 (by Radchenko, 46), has the Presidium decide on the letter Jan. 2, 1963, and the letter delivered Feb. 21. The order: after [[cal.1963-02-22.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 255, its order on the page). The order: after [[cal.1963-02-22.china-leadership-6]], [[w.yang-shangkun-riji]], II, 255 (the speech read 下午; the Ambassador at 8 p.m.). See [[cal.1963-02-15.soviet-union-leadership]]. Names: Chervonenko, Wu Xiuquan.'
     src:
       c: 2cd9e8a5
       rows:
@@ -3590,8 +3647,10 @@ entries:
     date: '1963-02-22'
     thread: china-foreign
     also: [soviet-union]
+    follows:
+      - cal.1963-02-22.china-leadership-4
     c: Peking 北京. The *Renmin ribao* 人民日报 prints Khrushchev's 赫鲁晓夫 speech to the East German party's congress.
-    n: '[[w.yang-shangkun-riji]], II, 255 (Feb. 22, 1963). The words: 今天《人民日报》发表的赫在德党大会上的演说 (II, 255). Names: Khrushchev.'
+    n: '[[w.yang-shangkun-riji]], II, 255 (Feb. 22, 1963). The words: 今天《人民日报》发表的赫在德党大会上的演说 (II, 255). The order: after [[cal.1963-02-22.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 255, its order on the page). Names: Khrushchev.'
     src:
       c: b3c7d088
       rows:
@@ -3622,8 +3681,10 @@ entries:
     time: 1963-02-22T16:00Z
     place: peking
     thread: china-polemic
+    follows:
+      - cal.1963-02-22.soviet-union
     c: Peking 北京, midnight. Yan Mingfu 阎明复 and others bring Yang Shangkun 杨尚昆 their translation of the CPSU letter; sent at once to the printer.
-    n: '[[w.yang-shangkun-riji]], II, 255 (Feb. 22, 1963). The words: 24时小阎等译好交来，即交付印 (II, 255). See [[cal.1963-02-22.soviet-union]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yan Mingfu, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 255 (Feb. 22, 1963). The words: 24时小阎等译好交来，即交付印 (II, 255). The order: after [[cal.1963-02-22.soviet-union]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 255, its order on the page). See [[cal.1963-02-22.soviet-union]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yan Mingfu, Yang Shangkun.'
     src:
       c: cadf1c83
       rows:
@@ -3656,7 +3717,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 and his wife bring Sihanouk and his wife from Shanghai 上海 to Changsha 长沙.
     n: '[[w.chen-yi-nianpu]], 955. The words: 上午 (955). Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_range:
       - 1963-02-21T22:00Z
       - 1963-02-22T04:00Z
@@ -3671,7 +3732,7 @@ entries:
       - cal.1963-02-22.china-leadership-9
     c: Shaoshan 韶山, Xiangtan 湘潭. Chen Yi 陈毅 takes Sihanouk and his wife to Mao's 毛泽东 old home.
     n: '[[w.chen-yi-nianpu]], 955. The words: 中午 (955). Names: Chen Yi, Sihanouk, Mao Zedong.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk, name:mao-zedong]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk, name:mao-zedong]
     time_range:
       - 1963-02-22T04:00Z
       - 1963-02-22T06:00Z
@@ -3684,7 +3745,7 @@ entries:
     thread: china-foreign
     c: Changsha 长沙. Chen Yi 陈毅 speaks at the banquet of Zhang Bolin 章伯林, Vice-Governor of Hunan 湖南, and his wife for Sihanouk and the Cambodian guests.
     n: '[[w.chen-yi-nianpu]], 955. The words: 晚上 (955). Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_range:
       - 1963-02-22T11:00Z
       - 1963-02-22T14:00Z
@@ -3700,7 +3761,7 @@ entries:
       - cal.1963-02-22.china-leadership-11
     c: Chen Yi 陈毅 leaves Changsha 长沙 with Sihanouk.
     n: '[[w.chen-yi-nianpu]], 955. The words: 晚上9时 (955). Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_zone: Asia/Shanghai
   - id: cal.1963-02-23.middle-east
     when: Feb. 23
@@ -3820,9 +3881,11 @@ entries:
     date: '1963-02-23'
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1963-02-23.china-leadership-2
     c: Zhou Enlai presides at the 126th plenary meeting of the State Council, which adopts the agreement between China and Pakistan on the boundary between Xinjiang and the areas whose defense Pakistan actually controls, and the China–Mongolia border treaty, among other papers.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 535 (Feb. 23, 1963). Made public: 1997. Names: Zhou Enlai.'
-    tags: [polity:prc, polity:pakistan, polity:mongolia, name:zhou-enlai, vis:only:prc]
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 535 (Feb. 23, 1963). Made public: 1997. The order: after [[cal.1963-02-23.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 535, its order on the page). Names: Zhou Enlai.'
+    tags: [polity:prc, polity:pk, polity:mn, name:zhou-enlai, vis:only:prc]
   - id: cal.1963-02-23.china
     when: Feb. 23
     date: '1963-02-23'
@@ -3834,7 +3897,7 @@ entries:
       c: cff9996e
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 272: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1963-02-23.china-leadership-5
     when: Feb. 23
     date: '1963-02-23'
@@ -3920,7 +3983,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 reaches Guilin 桂林 with Sihanouk.
     n: '[[w.chen-yi-nianpu]], 955. The words: 上午10时许 (955). Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_zone: Asia/Shanghai
   - id: cal.1963-02-23.china-leadership-11
     when: Feb. 23
@@ -3929,7 +3992,7 @@ entries:
     thread: china-foreign
     c: Guilin 桂林. Chen Yi 陈毅 takes Sihanouk to the Reed Flute Cave 芦笛岩 on Guangming Hill 光明山, then Diecai Hill 叠彩山 and the Huanzhu Cave 还珠洞 under Fubo Hill 伏波山.
     n: '[[w.chen-yi-nianpu]], 956. The words: 下午 (956). Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_range:
       - 1963-02-23T04:00Z
       - 1963-02-23T10:00Z
@@ -4035,7 +4098,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 and Sihanouk go by boat down the Li River 漓江 to Yangshuo 阳朔.
     n: '[[w.chen-yi-nianpu]], 956. Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk, ok:fields-time]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk, ok:fields-time]
   - id: cal.1963-02-25.court
     when: Feb. 25
     date: '1963-02-25'
@@ -4204,8 +4267,10 @@ entries:
     date: '1963-02-25'
     thread: china-zhou-foreign
     also: [japan]
+    follows:
+      - cal.1963-02-25.china-leadership-2
     c: Zhou Enlai with Liao Chengzhi on Japan.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 535 (Feb. 25, 1963). Made public: 1997. Names: Zhou Enlai, Liao Chengzhi.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 535 (Feb. 25, 1963). Made public: 1997. The order: after [[cal.1963-02-25.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 535, its order on the page). Names: Zhou Enlai, Liao Chengzhi.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:liao-chengzhi]
   - id: cal.1963-02-25.china-leadership-6
     when: Feb. 25
@@ -4214,7 +4279,7 @@ entries:
     thread: china-foreign
     c: Guilin 桂林. Chen Yi 陈毅 takes Sihanouk to the Chuanshan People's Commune 穿山人民公社 outside the city.
     n: '[[w.chen-yi-nianpu]], 956. The words: 上午 (956). Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_range:
       - 1963-02-24T22:00Z
       - 1963-02-25T04:00Z
@@ -4239,7 +4304,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 leaves Guilin 桂林 with Sihanouk; they reach Nanning 南宁 on the 26th.
     n: '[[w.chen-yi-nianpu]], 956. The time is the first day''s. The words: 晚上……于26日到达南宁 (956). Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_range:
       - 1963-02-25T11:00Z
       - 1963-02-25T14:00Z
@@ -4384,8 +4449,10 @@ entries:
     place: peking
     thread: china-polemic
     also: [soviet-union]
+    follows:
+      - cal.1963-02-26.china-leadership-5
     c: Peking 北京.{1} Deng Xiaoping 邓小平 calls a meeting on the article and on the replies to the CPSU's letter and to the Italian letter;{2} Yang Shangkun 杨尚昆 there.{3}
-    n: '[[w.yang-shangkun-riji]], II, 256 (Feb. 26, 1963); [[w.deng-xiaoping-nianpu-1904]], III, 1748 (Feb. 26, 1963; afternoon, 下午; Deng presides at the meeting of the Anti-Revisionist Documents Drafting Group on the reply to the CPSU Central Committee''s letter of Feb. 21 and three articles: ''Whence the differences?'', the *Hongqi* article on Togliatti, and ''Comment on the statement of the American Communist Party'' 《评美国共产党声明》). The words: 讨论文章和答复苏共信、意大利信的问题 (II, 256). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Deng Xiaoping, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 256 (Feb. 26, 1963); [[w.deng-xiaoping-nianpu-1904]], III, 1748 (Feb. 26, 1963; afternoon, 下午; Deng presides at the meeting of the Anti-Revisionist Documents Drafting Group on the reply to the CPSU Central Committee''s letter of Feb. 21 and three articles: ''Whence the differences?'', the *Hongqi* article on Togliatti, and ''Comment on the statement of the American Communist Party'' 《评美国共产党声明》). The words: 讨论文章和答复苏共信、意大利信的问题 (II, 256). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-02-26.china-leadership-5]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1747, 1748). Names: Deng Xiaoping, Yang Shangkun.'
     src:
       c: 24ff5e57
       rows:
@@ -4430,8 +4497,11 @@ entries:
     place: peking
     thread: china-mao
     also: [china-liu, china-zhou]
+    follows:
+      - cal.1963-02-26.china-leadership-5
+      - cal.1963-02-26.china-leadership-3
     c: Deng Xiaoping 邓小平, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇 and Zhou Enlai 周恩来, calls the first secretaries of the Central Committee's 中央 regional bureaus to a meeting on rural work.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1748 (Feb. 26, 1963); [[w.mao-zedong-zhuan]], VI, ch. 72 (Feb. 26, at the Yinian Tang, Zhongnanhai, Mao calls the bureaus'' first secretaries on rural work, Liu and Deng present: provincial to county secretaries to lecture in the communes on the three documents of the Tenth Plenum; a system against revisionism in the countryside (n.3)). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72). Check: the *Mao Zedong zhuan* has Mao call the meeting at the Yinian Tang, Liu Shaoqi and Deng Xiaoping taking part, and does not name Zhou Enlai (VI, ch. 72 n.3). To check: Mao Zedong 毛泽东, talk with the first secretaries of the regional bureaus 中央局第一书记, Feb. 26, 1963 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.3). Names: Deng Xiaoping, Mao Zedong, Liu Shaoqi, Zhou Enlai.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1748 (Feb. 26, 1963); [[w.mao-zedong-zhuan]], VI, ch. 72 (Feb. 26, at the Yinian Tang, Zhongnanhai, Mao calls the bureaus'' first secretaries on rural work, Liu and Deng present: provincial to county secretaries to lecture in the communes on the three documents of the Tenth Plenum; a system against revisionism in the countryside (n.3)). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72). Check: the *Mao Zedong zhuan* has Mao call the meeting at the Yinian Tang, Liu Shaoqi and Deng Xiaoping taking part, and does not name Zhou Enlai (VI, ch. 72 n.3). The order: after [[cal.1963-02-26.china-leadership-5]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1747, 1748). The order: after [[cal.1963-02-26.china-leadership-3]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1748, its order on the page). To check: Mao Zedong 毛泽东, talk with the first secretaries of the regional bureaus 中央局第一书记, Feb. 26, 1963 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.3). Names: Deng Xiaoping, Mao Zedong, Liu Shaoqi, Zhou Enlai.'
     src:
       c: 84ad3a8b
       rows:
@@ -4508,8 +4578,10 @@ entries:
     when: Feb. 27
     date: '1963-02-27'
     thread: china-zhou
+    follows:
+      - cal.1963-02-27.china-leadership-4
     c: Zhou Enlai with persons concerned on wage adjustment.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 537 (Feb. 27, 1963); [[w.yang-shangkun-riji]], II, 257 (Feb. 27, 1963; 4 to 5 p.m., at Zhou''s, on wages; Yang there). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 537 (Feb. 27, 1963); [[w.yang-shangkun-riji]], II, 257 (Feb. 27, 1963; 4 to 5 p.m., at Zhou''s, on wages; Yang there). Made public: 1997. The order: after [[cal.1963-02-27.china-leadership-4]], [[w.yang-shangkun-riji]], II, 257 (Mei Xing 3 to 4; wages at Zhou''s 4 to 5). Names: Zhou Enlai.'
     src:
       c: 643ef363
       rows:
@@ -4538,8 +4610,10 @@ entries:
     date: '1963-02-27'
     place: peking
     thread: china-foreign
+    follows:
+      - cal.1963-02-27.china-leadership-2
     c: Peking 北京, the guesthouse 招待所. Yang Shangkun 杨尚昆 at the group meeting, again on the fight against revisionism.
-    n: '[[w.yang-shangkun-riji]], II, 257 (Feb. 27, 1963). See [[cal.1963-02-26.china-leadership-2]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 257 (Feb. 27, 1963). The order: after [[cal.1963-02-27.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 257, its order on the page). See [[cal.1963-02-26.china-leadership-2]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
     src:
       c: 071c7332
       rows:
@@ -4556,8 +4630,10 @@ entries:
     time: 1963-02-27T07:00Z
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-02-27.china-leadership-3
     c: Peking 北京, 3 to 4 p.m. Yang Shangkun 杨尚昆 talks with Mei Xing 梅行.
-    n: '[[w.yang-shangkun-riji]], II, 257 (Feb. 27, 1963). The words: 下午3时到4时约梅行谈话 (II, 257). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Mei Xing.'
+    n: '[[w.yang-shangkun-riji]], II, 257 (Feb. 27, 1963). The words: 下午3时到4时约梅行谈话 (II, 257). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-02-27.china-leadership-3]], [[w.yang-shangkun-riji]], II, 257 (the group 上午; Mei Xing 3 to 4 p.m.). Names: Yang Shangkun, Mei Xing.'
     src:
       c: d58946c5
       rows:
@@ -4570,8 +4646,10 @@ entries:
     time: 1963-02-27T09:00Z
     place: peking
     thread: china-economy
+    follows:
+      - cal.1963-02-27.china-leadership
     c: Peking 北京, the guesthouse 招待所, from 5 p.m. Yang Shangkun 杨尚昆 and Ma Wenrui 马文瑞 call the six comrades of the regions on wages, for a meeting at 9:30 the next morning.
-    n: '[[w.yang-shangkun-riji]], II, 257 (Feb. 27, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Ma Wenrui.'
+    n: '[[w.yang-shangkun-riji]], II, 257 (Feb. 27, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-02-27.china-leadership]], [[w.yang-shangkun-riji]], II, 257 (wages at Zhou''s 4 to 5; the guesthouse at 5). Names: Yang Shangkun, Ma Wenrui.'
     src:
       c: 7117d211
       rows:
@@ -4597,15 +4675,17 @@ entries:
     thread: china-foreign
     c: Nanning 南宁. Chen Yi 陈毅 takes Sihanouk to the Guangxi Nationalities Institute 广西民族学院.
     n: '[[w.chen-yi-nianpu]], 956. Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk, ok:fields-time]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk, ok:fields-time]
   - id: cal.1963-02-27.china-leadership-8
     when: Feb. 27
     date: '1963-02-27'
     place: nanning
     thread: china-india-war
+    follows:
+      - cal.1963-02-27.china-leadership-7
     c: Nanning 南宁. Chen Yi 陈毅 speaks at the banquet of Qin Yingji 覃应机, Vice-Chairman of the Guangxi Zhuang Autonomous Region 广西壮族自治区, for Sihanouk and his wife; praises Cambodia's independence and Sihanouk's efforts for direct Sino-Indian talks; Cambodia will keep China's support.
-    n: '[[w.chen-yi-nianpu]], 956. The words: 晚上 (956). Names: Chen Yi, Sihanouk, Qin Yingji.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk, name:qin-yingji]
+    n: '[[w.chen-yi-nianpu]], 956. The words: 晚上 (956). The order: after [[cal.1963-02-27.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 956, its order on the page). Names: Chen Yi, Sihanouk, Qin Yingji.'
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk, name:qin-yingji]
     time_range:
       - 1963-02-27T11:00Z
       - 1963-02-27T14:00Z
@@ -4625,8 +4705,10 @@ entries:
     place: peking
     thread: china-mao
     also: [china-liu, china-zhou, china-army]
+    follows:
+      - cal.1963-02-27.china-leadership-9
     c: The Huairen Tang 怀仁堂, Zhongnanhai 中南海, Peking 北京. Zhu De 朱德, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives the delegates to the PLA's all-army political work conference 解放军全军政治工作会议 and to the air force's political work conference 空军政治工作会议.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1866. The words: 下午 (1866). Names: Zhu De, Mao Zedong, Liu Shaoqi, Zhou Enlai, Deng Xiaoping.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1866. The words: 下午 (1866). The order: after [[cal.1963-02-27.china-leadership-9]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1865, 1866). Names: Zhu De, Mao Zedong, Liu Shaoqi, Zhou Enlai, Deng Xiaoping.'
     tags: [polity:prc, name:zhu-de, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping]
     time_range:
       - 1963-02-27T04:00Z
@@ -5207,7 +5289,7 @@ entries:
     also: [china-foreign]
     c: 'Liu Shaoqi receives Petri, Sweden''s new ambassador.{1} Liu: China has had decades of war and is backward in economy and culture; changing that needs decades of peace; war would stop its construction, so it hopes for peace, say at least fifty years.{2}'
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 572 (Feb. 28, 1963). Made public: 1996. Names: Liu Shaoqi, Petri. Check: the ambassador''s name is 佩特里 in the book (given there with a first name, read here as Lennart Petri).'
-    tags: [polity:prc, polity:sweden, name:liu-shaoqi, vis:only:prc+sweden@2, name:petri-lennart]
+    tags: [polity:prc, polity:se, name:liu-shaoqi, vis:only:prc+se@2, name:petri-lennart]
   - id: cal.1963-02.china
     when: Feb., after the 8th
     date: 1963-02
@@ -5220,7 +5302,7 @@ entries:
       c: ff319538
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 269–270: all'
-    tags: [polity:prc, polity:cambodia, polity:india, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, polity:in, name:norodom-sihanouk]
   - id: cal.1963-02.china-2
     when: Feb., after the 8th
     date: 1963-02
@@ -5233,14 +5315,14 @@ entries:
       c: c56191a2
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 269: all'
-    tags: [polity:prc, polity:cuba]
+    tags: [polity:prc, polity:cu]
   - id: cal.1963-02.china-leadership-3
     when: Feb.
     date: 1963-02
     thread: china-mao-foreign
     also: [south-asia]
     c: Mao, hearing a report on the success in the Himalayas, says it proves that the PLA has grasped politics.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 311; [[w.teiwes-tragedy-of-lin-biao]], 198 (Mao, commenting at a briefing on the war in February 1963, credits political work and the "four firsts"). Made public: 1997. To check: [[w.zedong-xuexi-ziliao-materials-of]], 3, 49 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 311 n.88); [[w.yao-luo-ruiqing]], 188–189 (cited by [[w.teiwes-tragedy-of-lin-biao]], 198 n.66a); [[w.mao-zedong-sixiang-wansui-beijing-1967]], 419 (cited by [[w.teiwes-tragedy-of-lin-biao]], 198 n.66b). Names: Mao Zedong. Check: the day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 311; [[w.teiwes-tragedy-of-lin-biao]], 198 (Mao, commenting at a briefing on the war in February 1963, credits political work and the "four firsts"). Made public: [[w.yao-luo-ruiqing]], 188–189 (1991; marking not seen; cited by [[w.teiwes-tragedy-of-lin-biao]], 198 n.66a). Circulated in China: [[w.mao-zedong-sixiang-wansui-beijing-1967]], 419 (a Red Guard collection, 1967; cited by [[w.teiwes-tragedy-of-lin-biao]], 198 n.66b); [[w.zedong-xuexi-ziliao-materials-of]], 3, 49 (a Red Guard or small-batch compilation, undated; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 311 n.88). To check: [[w.zedong-xuexi-ziliao-materials-of]], 3, 49 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 311 n.88); [[w.yao-luo-ruiqing]], 188–189 (cited by [[w.teiwes-tragedy-of-lin-biao]], 198 n.66a); [[w.mao-zedong-sixiang-wansui-beijing-1967]], 419 (cited by [[w.teiwes-tragedy-of-lin-biao]], 198 n.66b). Names: Mao Zedong. Check: the day.'
     src:
       c: 75e5b0f3
       rows:
@@ -5296,7 +5378,7 @@ entries:
     date: 1963-02
     thread: china-propaganda
     c: Djilas's *The New Class* published in China as a *neibu* (internal) book.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 363. Made public: 1997. To check: Michael Schoenhals, information on the neibu printing of Djilas''s *The New Class*, Feb. 1963 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 363 n.93c). Check: the day and the publisher; the book gives only February 1963 (III, 363 n.93).'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 363. Made public: [[w.macfarquhar-origins-of-the-cultural]], III, 363 (1997). Printed for internal circulation: the Chinese translation of *The New Class*, Feb. 1963 (the act itself; Schoenhals''s information, cited by [[w.macfarquhar-origins-of-the-cultural]], III, 363 n.93c). To check: Michael Schoenhals, information on the neibu printing of Djilas''s *The New Class*, Feb. 1963 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 363 n.93c). Check: the day and the publisher; the book gives only February 1963 (III, 363 n.93).'
     src:
       c: 20fe897e
       rows:
@@ -5340,7 +5422,7 @@ entries:
     thread: china-foreign
     c: Nanning 南宁. Chen Yi 陈毅 at the airport sees Sihanouk and the Cambodian guests off home.
     n: '[[w.chen-yi-nianpu]], 956. The words: 上午 (956). Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_range:
       - 1963-02-27T22:00Z
       - 1963-02-28T04:00Z
@@ -5399,7 +5481,7 @@ entries:
         - 'via x.1963-02-18.report-tursun-zade-third-aapso-conference-scscaa: ?'
         - 'via x.1963-02-23.documents-discussion-tricontinental-third-aapso-conference-december: ?'
         - 'via x.1963-02-08.report-liu-ningyi-third-aapso-conference-february: ?'
-    tags: [polity:tanzania, polity:prc, polity:ussr, polity:india, polity:cuba]
+    tags: [polity:tz, polity:prc, polity:ussr, polity:in, polity:cu]
   - id: cal.1963-02.china-leadership-10
     when: Feb.
     date: 1963-02

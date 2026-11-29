@@ -147,8 +147,10 @@ entries:
     date: '1967-09-01'
     time: 1967-09-01T07:00Z
     thread: china-zhou
+    follows:
+      - cal.1967-09-01.china-leadership-2
     c: Zhou Enlai, at 3 p.m., receives the Center's investigation team to Guangzhou and tells it to see that the two sides keep their agreement and to take no part in their struggle.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 180 (under Sept. 1, 1967). Made public: 2020. See [[cal.1967-09-01.china-leadership-2]]. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 180 (under Sept. 1, 1967). Made public: 2020. The order: after [[cal.1967-09-01.china-leadership-2]], the hours the page gives in one paragraph (凌晨, before dawn, then 下午三时, 3 p.m.) ([[w.zhou-enlai-nianpu-1949-2020]], III, 180). See [[cal.1967-09-01.china-leadership-2]]. Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-09-01.china-leadership-3
     when: Sept. 1
@@ -156,23 +158,30 @@ entries:
     place: peking
     thread: china-wuhan
     also: [china-zhou-cr]
-    c: 'Zhou Enlai tells the enlarged meeting of the Peking Revolutionary Committee that stopping armed fights, and the seizure of the PLA''s arms, is now the main task. Factional struggle has hampered production, transport is at its lowest, foreign ships cannot load. Some dig up things from his past years: help in good faith is welcome, but to use them as a threat for a plot he opposes.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 180–181 (Sept. 1, 1967, the item after); [[w.yang-jisheng-tiandi-fanfu]], I, 546–547 (the Group''s leaders at the enlarged standing meeting of the Peking Revolutionary Committee announce the turn: Jiang Qing, "Peking should lead in struggle-criticism-reform and the alliance," "oppose reactionary anarchism," "to seize the handful in the army is a wrong slogan ... we pull down our own Great Wall"; Chen Boda: her speech is the Group''s and the Center''s, "an important strategic speech at a turning point"; Zhou''s seven points: the second year one of victory, the third to finish; most generals good; the outsiders to go home; stop the link-ups; alliances and three-in-ones this year; the 1966 graduates paid as graduates from Sept. 1 (46 yuan a month)); [[w.yang-jisheng-tiandi-fanfu]], I, 558 (Jiang Qing at the Peking committee''s meeting: "the May 16 makes trouble in an ultra-left guise"). To check: speeches of Jiang Qing, Chen Boda, Zhou Enlai, Kang Sheng and others at the enlarged standing meeting of the Peking Revolutionary Committee, Sept. 1, 1967 (reprinted by the Ministry of Culture''s rebels'' liaison station) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 558 n.14). Names: Zhou Enlai.'
+    follows:
+      - cal.1967-09-01.china-leadership-2
+    c: 'Zhou Enlai tells the enlarged meeting of the Peking Revolutionary Committee that stopping armed fights, and the seizure of the PLA''s arms, is now the main task. Factional struggle has hampered production, transport is at its lowest, foreign ships cannot load. Some dig up things from his past years: help in good faith is welcome, but to use them as a threat for a plot he opposes.{1} By Yang, Jiang Qing: "to seize the handful in the army" is a wrong slogan, "we pull down our own Great Wall"; Chen Boda: her speech is the Group''s and the Center''s, "an important strategic speech at a turning point." Zhou''s seven points: the second year the year to win, the third to finish; most generals good; outsiders home; link-ups stopped; alliances and three-in-ones this year; revolution and production; the 1966 graduates paid as graduates from Sept. 1.{2}'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 180–181 (Sept. 1, 1967, the item after); [[w.yang-jisheng-tiandi-fanfu]], I, 546–547 (the Group''s leaders at the enlarged standing meeting of the Peking Revolutionary Committee announce the turn: Jiang Qing, "Peking should lead in struggle-criticism-reform and the alliance," "oppose reactionary anarchism," "to seize the handful in the army is a wrong slogan ... we pull down our own Great Wall"; Chen Boda: her speech is the Group''s and the Center''s, "an important strategic speech at a turning point"; Zhou''s seven points: the second year one of victory, the third to finish; most generals good; the outsiders to go home; stop the link-ups; alliances and three-in-ones this year; the 1966 graduates paid as graduates from Sept. 1 (46 yuan a month)); [[w.yang-jisheng-tiandi-fanfu]], I, 558 (Jiang Qing at the Peking committee''s meeting: "the May 16 makes trouble in an ultra-left guise"); [[w.yang-jisheng-tiandi-fanfu]], I, 546–47. The order: after [[cal.1967-09-01.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 180–181, its order on the page). To check: speeches of Jiang Qing, Chen Boda, Zhou Enlai, Kang Sheng and others at the enlarged standing meeting of the Peking Revolutionary Committee, Sept. 1, 1967 (reprinted by the Ministry of Culture''s rebels'' liaison station) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 558 n.14). Names: Zhou Enlai, Jiang Qing, Chen Boda.'
     src:
-      c: e16fa8c9
+      c: 44f370df
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 180–181: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 546–547: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 558: ?'
         - 'via w.yang-jisheng-tiandi-fanfu I, 558 n.14: ?'
-    tags: [name:zhou-enlai, polity:prc]
+        - 'w.yang-jisheng-tiandi-fanfu I, 546–47: 2'
+    tags: [name:zhou-enlai, polity:prc, name:jiang-qing, name:chen-boda, ok:note-substance]
   - id: cal.1967-09-01.china-leadership-4
     when: Sept. 1
     date: '1967-09-01'
     thread: china-foreign
+    follows:
+      - cal.1967-09-01.china-leadership-2
+      - cal.1967-09-01.china-leadership-5
+      - cal.1967-09-01.china-leadership-3
     c: Because Chinese staff abroad, under extreme-Left influence, meddled in Cambodia's internal affairs, Sihanouk dissolves the Cambodia–China Friendship Association. Zhou Enlai criticizes the Chinese staff in Cambodia.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 181 (Sept. 1, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Sihanouk. Check: the day of the dissolution; the chronology gives it after Sept. 1.'
-    tags: [name:zhou-enlai, name:norodom-sihanouk, polity:prc, vis:only:prc+cambodia]
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 181 (Sept. 1, 1967, the item after). Made public: 2020. The order: after [[cal.1967-09-01.china-leadership-2]] and [[cal.1967-09-01.china-leadership-5]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 180, 181). The order: after [[cal.1967-09-01.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 180–181, 181). Names: Zhou Enlai, Sihanouk. Check: the day of the dissolution; the chronology gives it after Sept. 1.'
+    tags: [name:zhou-enlai, name:norodom-sihanouk, polity:prc, vis:only:prc+kh]
   - id: cal.1967-09-01.china
     when: Sept. 1
     date: '1967-09-01'
@@ -184,7 +193,7 @@ entries:
       c: a0942923
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 171: all'
-    tags: [polity:prc, polity:burma]
+    tags: [polity:prc, polity:bu]
   - id: cal.1967-09-01.china-leadership-6
     when: Sept. 1
     date: '1967-09-01'
@@ -301,16 +310,21 @@ entries:
     date: '1967-09-02'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-09-02.china-leadership
     c: 'Zhou Enlai, on Mu Xin being secretly seized by rebels of the Central Drama Institute, writes Chen Boda, Kang Sheng, Jiang Qing, Xie Fuzhi and others: Xie to investigate; after the facts are known it must be declared that such abductions after the June 6 general order are in no way allowed, and a public admission of error written, and if they refuse it will be announced across the country.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 181–182 (Sept. 2, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Mu Xin, Chen Boda, Kang Sheng, Jiang Qing, Xie Fuzhi.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 181–182 (Sept. 2, 1967, the item after). Made public: 2020. The order: after [[cal.1967-09-02.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 181, 181–182, its order on the pages). Names: Zhou Enlai, Mu Xin, Chen Boda, Kang Sheng, Jiang Qing, Xie Fuzhi.'
     tags: [name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing, name:xie-fuzhi, polity:prc, vis:only:prc, name:mu-xin]
   - id: cal.1967-09-02.china-leadership-3
     when: Sept. 2
     date: '1967-09-02'
     thread: china-wuhan
     also: [vietnam-hanoi, china-zhou-cr, china-army, china-foreign]
+    follows:
+      - cal.1967-09-02.china-leadership
+      - cal.1967-09-02.china-leadership-2
     c: Zhou Enlai receives the air force men who shot down a U.S. aircraft over Guangxi.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 182 (Sept. 2, 1967, the item after). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 182 (Sept. 2, 1967, the item after). The order: after [[cal.1967-09-02.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 181, 182). The order: after [[cal.1967-09-02.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 181–182, 182). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc]
   - id: cal.1967-09-02.china-leadership-4
     when: Sept. 2
@@ -409,8 +423,10 @@ entries:
     date: '1967-09-03'
     thread: china-wuhan
     also: [testing, china-zhou-cr, china-army]
+    follows:
+      - cal.1967-09-03.china-leadership
     c: 'Zhou Enlai reviews and signs the State Council''s and Military Commission''s telegram to the Lanzhou Military Region, the local garrison and the Center''s investigation group on the seizure, in armed fights, of large stores of top-secret technical papers of the Second Ministry''s Company 103: the act is extremely wrong; the Region and the group are to deal with it severely, all files and materials seized to be handed over at once in full, and refusal to be judged under the law of the state.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 182 (Sept. 3, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 182 (Sept. 3, 1967, the item after). Made public: 2020. The order: after [[cal.1967-09-03.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 182, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-09-03.china
     when: Sept. 3
@@ -454,7 +470,7 @@ entries:
         - 'w.smith-on-his-own-terms 497: 1'
         - 'w.debenedetti-american-ordeal 194: 1'
         - 'w.zaroulis-who-spoke-up 123: 2'
-    tags: [name:romney-george-w, state:mi, city:detroit]
+    tags: [name:romney-george-w, state:mi, city:detroit, ok:note-substance]
     short: Romney's "brainwashing"
   - id: cal.1967-09-04.vietnam-operations
     when: Sept. 4
@@ -513,20 +529,24 @@ entries:
     date: '1967-09-04'
     thread: china-foreign
     also: [africa]
+    follows:
+      - cal.1967-09-04.china-leadership-2
     c: Li Xiannian receives Tanzania's minister of local government and rural development, Peter Kisumo, its principal secretary and its cultural commissioner, and other guests.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 172 (Sept. 4, 1967). Names: Li Xiannian. Check: the names of the secretary and commissioner, from the Chinese 姆丘乌鲁 and 恩蒂罗.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 172 (Sept. 4, 1967). The order: after [[cal.1967-09-04.china-leadership-2]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 172, its order on the page). Names: Li Xiannian. Check: the names of the secretary and commissioner, from the Chinese 姆丘乌鲁 and 恩蒂罗.'
     src:
       c: 5d02d9d6
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 172: all'
-    tags: [polity:prc, polity:tanzania, name:li-xiannian]
+    tags: [polity:prc, polity:tz, name:li-xiannian]
   - id: cal.1967-09-04.china
     when: Sept. 4
     date: '1967-09-04'
     thread: china
     also: [soviet-union]
+    follows:
+      - cal.1967-09-04.china-leadership-3
     c: A responsible official of the Soviet and East European department asks the Soviet embassy's chargé d'affaires, Burlin, to call and makes a strong protest at the Soviet side's pasting anti-Chinese slogans and articles on the news photo window newly built at the Chinese embassy in the Soviet Union. The Soviet demand, with threats, that the embassy take down a window on its own ground is, he says, a new anti-Chinese provocation; the embassy's right to show photographs there is sacred, and the Soviet side must not touch it.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 172 (Sept. 4, 1967). Check: the chargé''s name, from the Chinese 卜烈仁.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 172 (Sept. 4, 1967). Check: the chargé''s name, from the Chinese 卜烈仁. The order: after [[cal.1967-09-04.china-leadership-3]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 172, its order on the page).'
     src:
       c: e889af6c
       rows:
@@ -695,8 +715,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa]
+    follows:
+      - cal.1967-09-05.china-leadership-2
     c: Zhou attends the signing, in the Great Hall of the People, of the agreement among the Chinese, Tanzanian and Zambian governments on building the Tanzania–Zambia railway.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 515 (Sept. 5, 1967; evening; Great Hall of the People). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 515 (Sept. 5, 1967; evening; Great Hall of the People). The order: after [[cal.1967-09-05.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 515, its order in the item). Names: Zhou Enlai.'
     src:
       c: f48c9e46
       rows:
@@ -718,7 +740,7 @@ entries:
       c: e82c35b0
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 172–173: all'
-    tags: [polity:prc, polity:mongolia]
+    tags: [polity:prc, polity:mn]
   - id: cal.1967-09-05.china-leadership-4
     when: Sept. 5
     date: '1967-09-05'
@@ -768,9 +790,25 @@ entries:
       - 1967-09-05T01:30Z
       - 1967-09-05T06:00Z
     time_zone: Asia/Shanghai
+  - id: cal.1967-09-05.elections-1968
+    when: Sept. 5
+    date: '1967-09-05'
+    thread: elections-1968
+    also: [vietnam]
+    follows:
+      - cal.1967-09-05.press-and-broadcasting
+    c: Johnson, seeing the *New York Times*'s headline "Romney Asserts He Underwent 'Brainwashing' on Vietnam Trip," tells Bailey, the Democratic national chairman, to ask Romney to apologize for "insult[ing] the integrity of two dedicated and honorable men," Westmoreland and Lodge, by Califano.
+    n: '[[w.califano-triumph-and-tragedy-of]], 222. The words: "The next morning" (222), after the broadcast of Sept. 4. See [[cal.1967-09-04.elections-1968]]. Names: Johnson, Romney, Westmoreland, Lodge.'
+    tags: [name:johnson-lyndon-b, name:romney-george-w, name:westmoreland-william, name:lodge-henry-cabot, ok:fields-place]
+    time_range:
+      - 1967-09-05T10:00Z
+      - 1967-09-05T16:00Z
+    time_band: morning
+    time_zone: America/New_York
   - id: cal.1967-09-06.states-and-cities
     when: Sept. 6
     date: '1967-09-06'
+    place: washington
     thread: states-and-cities
     c: Washington. Johnson names Walter E. Washington, chairman of the New York City Housing Authority, Commissioner of the District of Columbia, the single Commissioner of Reorganization Plan No. 3 of 1967, which put him and a council of nine, all appointed by the President, in place of the three Commissioners.
     n: 'Statement by the President on His Intention To Nominate Walter E. Washington and Thomas W. Fletcher as Commissioner and Assistant to the Commissioner, [1967 Pub. Papers 826](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=218) (Sept. 6, 1967). [[w.califano-triumph-and-tragedy-of]], 235 (the nominations of Washington and Fletcher announced). See [[cal.1967-08-09.states-and-cities]]. Names: Walter Washington, Johnson.'
@@ -793,7 +831,7 @@ entries:
       rows:
         - 'w.white-making-of-the-president-1969 60: ?'
         - 'w.califano-triumph-and-tragedy-of 222: 1'
-    tags: [name:romney-george-w, name:westmoreland-william, name:lodge-henry-cabot, name:mcnamara-robert-s]
+    tags: [name:romney-george-w, name:westmoreland-william, name:lodge-henry-cabot, name:mcnamara-robert-s, ok:note-substance]
   - id: cal.1967-09-06.elections-1968-2
     when: Sept. 6
     date: '1967-09-06'
@@ -835,7 +873,7 @@ entries:
     also: [comecon]
     c: Budapest. Brezhnev leads the party-government delegation to Hungary, leaving Sept. 6, 8:20 a.m.; back Sept. 9, 4:32 p.m.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 210 (Sept. 6–9). Names: Brezhnev. Check: The record gives the presence only.'
-    tags: [name:brezhnev-leonid, polity:ussr, polity:hungary]
+    tags: [name:brezhnev-leonid, polity:ussr, polity:hu]
   - id: cal.1967-09-06.china-leadership
     when: Sept. 6
     date: '1967-09-06'
@@ -849,16 +887,20 @@ entries:
     date: '1967-09-06'
     thread: china-wuhan
     also: [china-zhou-cr, china-political-legal]
+    follows:
+      - cal.1967-09-06.china-leadership
     c: Zhou Enlai agrees, with the two factions of the Public Security Ministry's preliminary hearing bureau in fierce struggle and the office paralyzed, with the Ministry's Party groups request that the Peking garrison take it over.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 182 (Sept. 6, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 182 (Sept. 6, 1967, the item after). Made public: 2020. The order: after [[cal.1967-09-06.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 182, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-09-06.china-leadership-3
     when: Sept. 6
     date: '1967-09-06'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-09-06.china-leadership-2
     c: Zhou Enlai receives the Cultural Revolution Group's liaison men and correspondents in the provinces. Claims of a capitalist restoration current on the eve of a rebound, and that power "must be taken by arms", are wholly wrong, extreme Left; so is "seizing the handful in the army". Every province to stop armed fights and the seizing of guns first; then great criticism, great alliance, three-in-one, transport above all.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 182–183 (Sept. 6, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 182–183 (Sept. 6, 1967, the item after). Made public: 2020. The order: after [[cal.1967-09-06.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 182–183, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-09-06.china-leadership-4
     when: Sept. 6
@@ -949,7 +991,7 @@ entries:
     thread: china-wuhan
     also: [china-mao-cr]
     c: 'Mao reads Qi Benyu''s letter of Sept. 4 of self-criticism: some errors are useful, bringing thought and correction; tell Guan and Wang when he can. Qi writes that Guan Feng and Wang Li made very grave errors, "left" adventurism; his own part in the Foreign Ministry matter relates to Wang Li''s.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 7, 1967. [[w.jianguo-yilai-mao-zedong]], XIX, 152–153 (Sept. 7, 1967; Mao''s note of Sept. 7 ''Read; back to Comrade Qi Benyu''); [[w.macfarquhar-maos-last-revolution]], 232 (Mao''s comment: a few errors give food for thought, and so correction). Made public: 2013. To check: Qi Benyu 戚本禹, letter of self-criticism to Mao Zedong, Sept. 4, 1967: Guan Feng and Wang Li made grave ''left'' errors (misjudging the national situation, calling for the ''handful in the army'', doubting everything), and his own part in Wang Li''s errors in the Foreign Ministry (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 152 n.1); [[w.zedong-jianguo-yilai-mao-zedong]], XII, 412 (cited by [[w.macfarquhar-maos-last-revolution]], 232 n.49a). Names: Mao Zedong, Qi Benyu, Guan Feng, Wang Li.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 7, 1967. [[w.jianguo-yilai-mao-zedong]], XIX, 152–153 (Sept. 7, 1967; Mao''s note of Sept. 7 ''Read; back to Comrade Qi Benyu''); [[w.macfarquhar-maos-last-revolution]], 232 (Mao''s comment: a few errors give food for thought, and so correction). Made public: abroad, [[w.macfarquhar-maos-last-revolution]], 232 (2006); in China, [[w.zedong-mao-zedong-nianpu]], VI, Sept. 7, 1967 (2013; marking not seen). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], XII, 412 (1998; cited by [[w.macfarquhar-maos-last-revolution]], 232 n.49a). To check: Qi Benyu 戚本禹, letter of self-criticism to Mao Zedong, Sept. 4, 1967: Guan Feng and Wang Li made grave ''left'' errors (misjudging the national situation, calling for the ''handful in the army'', doubting everything), and his own part in Wang Li''s errors in the Foreign Ministry (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 152 n.1); [[w.zedong-jianguo-yilai-mao-zedong]], XII, 412 (cited by [[w.macfarquhar-maos-last-revolution]], 232 n.49a). Names: Mao Zedong, Qi Benyu, Guan Feng, Wang Li.'
     src:
       c: '35942082'
       rows:
@@ -964,7 +1006,7 @@ entries:
     thread: china-wuhan
     also: [china-zhou-cr, china-propaganda]
     c: 'Zhou Enlai, on the demand of eight colleges rebel bodies, Peking Aeronautics "Red Flag" and Tsinghua "Jinggangshan" among them, that the *Guangming ribao* be stopped, writes Chen Boda, Kang Sheng, Jiang Qing and Yao Wenyuan: how the *Guangming ribao* is to be handled he is not clear, but having it closed by college rebels is not needed.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 183 (Sept. 7, 1967). Made public: 2020. Names: Zhou Enlai, Chen Boda, Kang Sheng, Jiang Qing, Yao Wenyuan.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 183 (Sept. 7, 1967). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 183 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai, Chen Boda, Kang Sheng, Jiang Qing, Yao Wenyuan. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing, name:yao-wenyuan, polity:prc, vis:only:prc]
   - id: cal.1967-09-07.china-leadership-3
     when: Sept. 7
@@ -1089,8 +1131,10 @@ entries:
     date: '1967-09-08'
     place: peking
     thread: china-zhou
+    follows:
+      - cal.1967-09-08.china-leadership
     c: 'Zhou Enlai, in the evening, receives Fujian''s delegates in Peking: all sides to go back at once, make an agreement and carry out the Center''s order of Sept. 5; when local and whole interests clash the local yields; the main side of contradictions among the people is that small reasons yield to great; aiming the spearhead at the Military Region, "seizing the handful in the army" above all, is wholly wrong.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 183 (Sept. 8, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 183 (Sept. 8, 1967, the item after). Made public: 2020. The order: after [[cal.1967-09-08.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 183, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-09-08.china-leadership-3
     when: Sept. 8
@@ -1119,7 +1163,7 @@ entries:
       c: '80197328'
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 173: all'
-    tags: [polity:prc, polity:japan, name:sato-eisaku]
+    tags: [polity:prc, polity:jp, name:sato-eisaku]
   - id: cal.1967-09-08.china-leadership-4
     when: Sept. 8
     date: '1967-09-08'
@@ -1277,7 +1321,7 @@ entries:
       c: 868d6b70
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 173: all'
-    tags: [polity:prc, polity:japan]
+    tags: [polity:prc, polity:jp]
   - id: cal.1967-09-10.opinion
     when: Sept. 10
     date: '1967-09-10'
@@ -1371,8 +1415,10 @@ entries:
     date: '1967-09-10'
     thread: china-wuhan
     also: [china-zhou-cr, china-army]
+    follows:
+      - cal.1967-09-10.china-leadership
     c: Zhou Enlai drafts the Center's telegram to the Nanjing Military Region and Nanjing's three mass factions, agreeing to and backing the agreement the three reached to stop armed fights firmly; they are to print the agreement and the Center's reply across the province and call all bodies to carry it out and unite in great criticism.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184 (Sept. 10, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184 (Sept. 10, 1967, the item after). Made public: 2020. The order: after [[cal.1967-09-10.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 183–184, 184). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-09-10.china
     when: Sept. 10
@@ -1385,20 +1431,22 @@ entries:
       c: a3affaf8
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 173–174: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1967-09-10.china-2
     when: Sept. 10
     date: '1967-09-10'
     place: peking
     thread: china
     also: [japan]
+    follows:
+      - cal.1967-09-10.china
     c: A responsible official of the Foreign Ministry's information department summons the nine Japanese correspondents in Beijing and formally announces that three of them, from the *Mainichi Shimbun*, the *Sankei Shimbun* and the *Tokyo Shimbun*, must leave China by a set time.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 174 (Sept. 10, 1967).'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 174 (Sept. 10, 1967). The order: after [[cal.1967-09-10.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 173–174, 174).'
     src:
       c: 48113b08
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 174: all'
-    tags: [polity:prc, polity:japan]
+    tags: [polity:prc, polity:jp]
   - id: cal.1967-09-10.china-leadership-3
     when: Sept. 10
     date: '1967-09-10'
@@ -1463,15 +1511,15 @@ entries:
     date: '1967-09-11'
     place: saigon
     thread: vietnam-order-of-battle
-    c: 'Carver to Helms: the mission stalled. In his reading Westmoreland, with Komer''s encouragement, has in effect ordered that the enemy''s total not exceed 300,000.{1}'
-    n: 'FRUS 1964–68, V, doc. [314](https://history.state.gov/historicaldocuments/frus1964-68v05/d314), 0203Z. [[w.berman-lyndon-johnsons-war]], 81 (after a day of meetings: MACV "stonewalling"; its 298,000 against the CIA''s 431,000 at least; "the inescapable conclusion that General Westmoreland (with Robert Komer''s encouragement) has given instruction tantamount to direct order that VC strength total will not exceed 300,000 ceiling"). Made public: FRUS 1964–68, V (2002). Check: Berman''s note (211 n.5) dates Carver''s cable Sept. 12. See [[cal.1967-09-09.vietnam-order-of-battle]]. Names: Carver, Helms, Westmoreland, Komer.'
+    c: 'Carver to Helms: the mission stalled. In his reading Westmoreland, with Komer''s encouragement, has in effect ordered that the enemy''s total not exceed 300,000.{1} Berman: after a day of meetings MACV is "stonewalling," holding to 298,000 against the CIA''s minimum of 431,000.{2}'
+    n: 'FRUS 1964–68, V, doc. [314](https://history.state.gov/historicaldocuments/frus1964-68v05/d314), 0203Z. [[w.berman-lyndon-johnsons-war]], 81 (after a day of meetings: MACV "stonewalling"; its 298,000 against the CIA''s 431,000 at least; "the inescapable conclusion that General Westmoreland (with Robert Komer''s encouragement) has given instruction tantamount to direct order that VC strength total will not exceed 300,000 ceiling"); [[w.berman-lyndon-johnsons-war]], 81. Made public: FRUS 1964–68, V (2002). Check: Berman''s note (211 n.5) dates Carver''s cable Sept. 12. See [[cal.1967-09-09.vietnam-order-of-battle]]. Names: Carver, Helms, Westmoreland, Komer.'
     src:
-      c: a75e08f2
+      c: 5744f0c6
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d314: 1'
-        - 'w.berman-lyndon-johnsons-war 81: 1'
         - 'via x.1967-09-12.carver-to-helms-jx-258a: 1'
-    tags: [name:carver-george-a-jr, name:helms-richard, name:westmoreland-william, name:komer-robert-w]
+        - 'w.berman-lyndon-johnsons-war 81: 1, 2'
+    tags: [name:carver-george-a-jr, name:helms-richard, name:westmoreland-william, name:komer-robert-w, ok:note-substance]
     short: Carver's stalled mission
     time_range:
       - 1967-09-11T01:00Z
@@ -1572,15 +1620,17 @@ entries:
     thread: china-foreign
     c: Sihanouk closes five overseas Chinese papers in Cambodia.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 181 (under Sept. 1, 1967). See [[cal.1967-09-01.china-leadership-4]]. Names: Sihanouk.'
-    tags: [name:norodom-sihanouk, polity:cambodia, polity:prc]
+    tags: [name:norodom-sihanouk, polity:kh, polity:prc]
   - id: cal.1967-09-11.china-leadership
     when: Sept. 11
     date: '1967-09-11'
     thread: china-zhou-foreign
     also: [south-asia]
+    follows:
+      - cal.1967-09-11.china-leadership-2
     c: 'Zhou Enlai, on the Indian army''s provocations against Chinese border troops, puts forward a plan of deployment: if the enemy does not fire again, our side need not return fire.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184 (Sept. 11, 1967). Made public: 2020. Names: Zhou Enlai.'
-    tags: [name:zhou-enlai, polity:prc, vis:only:prc+india]
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184 (Sept. 11, 1967). Made public: 2020. The order: after [[cal.1967-09-11.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 181, 184). Names: Zhou Enlai.'
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc+in]
   - id: cal.1967-09-11.china
     when: Sept. 11
     date: '1967-09-11'
@@ -1592,7 +1642,7 @@ entries:
       c: 50a39073
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 174: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1967-09-11.china-leadership-3
     when: Sept. 11
     date: '1967-09-11'
@@ -1863,8 +1913,10 @@ entries:
     date: '1967-09-12'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-09-12.china-leadership
     c: 'Zhou Enlai receives the Cultural Revolution Group''s correspondents posted in the provinces and the petitions staff: sum up experience and give the Center reports both objective and aimed at solving things, so that the Center sees where the knot of some problems lies.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184 (Sept. 12, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184 (Sept. 12, 1967, the item after). Made public: 2020. The order: after [[cal.1967-09-12.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 184, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-09-12.china-leadership-3
     when: Sept. 12
@@ -2060,8 +2112,10 @@ entries:
     date: '1967-09-13'
     thread: china-wuhan
     also: [china-mao-cr]
+    follows:
+      - cal.1967-09-13.china-leadership
     c: 'Mao twice reads Lin Biao''s talk of Aug. 9 to Zeng Siyu and Liu Feng. Sept. 13: "read, changed some; send it down." Oct. 11: kept long, read again, a small change; Zhou, Chen Boda and Kang Sheng to read it; to go out under the Center''s heading. He strikes every mention of Chen Zaidao by name; strikes "this is a great development of Marxism" after the line on the main contradiction;{1} and a passage that all earlier revolutions began in haste (Autumn Harvest, land revolution, the landlord, Chiang, Japan).{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 13, 1967 and Oct. 11, 1967. [[w.jianguo-yilai-mao-zedong]], XIX, 156–158 (Sept. 13, 1967; Mao''s notes of Sept. 13 and Oct. 11, and his changes; the talk is Lin Biao''s of Aug. 9 to Zeng Siyu and Liu Feng of the Wuhan Military Region, and the Center sent it out Oct. 19). Made public: 2013. To check: Lin Biao, talk of Aug. 9, 1967 to Zeng Siyu 曾思玉, commander, and Liu Feng 刘丰, political commissar of the Wuhan Military Region (record): the Cultural Revolution going very well; two conditions, Mao Zedong Thought and the PLA; three ways to avoid falling; the left and right not to be told by who storms the military region (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 157 n.1). Names: Mao Zedong, Lin Biao, Zeng Siyu, Liu Feng, Chen Zaidao, Zhou Enlai, Chen Boda, Kang Sheng.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 13, 1967 and Oct. 11, 1967. [[w.jianguo-yilai-mao-zedong]], XIX, 156–158 (Sept. 13, 1967; Mao''s notes of Sept. 13 and Oct. 11, and his changes; the talk is Lin Biao''s of Aug. 9 to Zeng Siyu and Liu Feng of the Wuhan Military Region, and the Center sent it out Oct. 19). Made public: 2013. The order: after [[cal.1967-09-13.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 154–155, 156–158). To check: Lin Biao, talk of Aug. 9, 1967 to Zeng Siyu 曾思玉, commander, and Liu Feng 刘丰, political commissar of the Wuhan Military Region (record): the Cultural Revolution going very well; two conditions, Mao Zedong Thought and the PLA; three ways to avoid falling; the left and right not to be told by who storms the military region (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 157 n.1). Names: Mao Zedong, Lin Biao, Zeng Siyu, Liu Feng, Chen Zaidao, Zhou Enlai, Chen Boda, Kang Sheng.'
     src:
       c: e1869a50
       rows:
@@ -2080,22 +2134,27 @@ entries:
     thread: china-foreign
     c: Sihanouk announces the withdrawal of Cambodia's embassy staff from China, without a break of relations.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 181 (under Sept. 1, 1967). See [[cal.1967-09-01.china-leadership-4]]. Names: Sihanouk.'
-    tags: [name:norodom-sihanouk, polity:cambodia, polity:prc]
+    tags: [name:norodom-sihanouk, polity:kh, polity:prc]
   - id: cal.1967-09-13.china-leadership-3
     when: Sept. 13
     date: '1967-09-13'
     thread: china-wuhan
     also: [china-zhou-cr, china-army]
+    follows:
+      - cal.1967-09-13.china-leadership-6
     c: Zhou Enlai, on peasants entering the Guangzhou Military Region compound for armed fighting and planning a meeting, talks with the delegates of the Guangzhou suburban "Poor Peasants' Federation" and orders them to telephone home at once to have those in the compound withdraw and stop the meeting.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184 (Sept. 13, 15, 1967). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184 (Sept. 13, 15, 1967). Made public: 2020. The order: after [[cal.1967-09-13.china-leadership-6]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 181, 184). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-09-13.china-leadership-4
     when: Sept. 13
     date: '1967-09-13'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-09-13.china-leadership-6
+      - cal.1967-09-13.china-leadership-3
     c: 'Zhou Enlai telephones Yang Chengwu, for Mao away from Peking: Tianjin''s Tanggu port is wholly at a standstill from armed fights of the two sides, with over forty foreign ships in port; he has called the two sides'' delegates to Peking to talk and they have agreed to stop the fighting and keep an eight-hour day; he proposes military control of the port to help loading and unloading. Mao agrees.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184 (Sept. 13, 1967, the item after). Made public: 2020. See [[cal.1967-09-13.china-leadership]]. Names: Zhou Enlai, Yang Chengwu, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184 (Sept. 13, 1967, the item after). Made public: 2020. The order: after [[cal.1967-09-13.china-leadership-6]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 181, 184). The order: after [[cal.1967-09-13.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 184, its order on the page). See [[cal.1967-09-13.china-leadership]]. Names: Zhou Enlai, Yang Chengwu, Mao Zedong.'
     tags: [name:zhou-enlai, name:mao-zedong, polity:prc, vis:only:prc, name:yang-chengwu]
   - id: cal.1967-09-13.china-leadership-5
     when: Sept. 13
@@ -2103,8 +2162,11 @@ entries:
     place: peking
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-09-13.china-leadership-6
+      - cal.1967-09-13.china-leadership-4
     c: 'Zhou Enlai, for the sixth time, receives Guangxi''s delegates in Peking: the railways to be taken over along the whole line by the PLA; Guilin''s "Laoduo" to join in protecting the line; the "April 22" to pull down its works; both sides to seal arms.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184–185 (Sept. 13, 16, 1967). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184–185 (Sept. 13, 16, 1967). Made public: 2020. The order: after [[cal.1967-09-13.china-leadership-6]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 181, 184–185). The order: after [[cal.1967-09-13.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 184–185, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-09-13.china
     when: Sept. 13
@@ -2117,7 +2179,7 @@ entries:
       c: cf25a646
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 174: all'
-    tags: [polity:prc, polity:ceylon, name:chiang-kai-shek]
+    tags: [polity:prc, polity:lk, name:chiang-kai-shek]
   - id: cal.1967-09-13.china-leadership-7
     when: Sept. 13
     date: '1967-09-13'
@@ -2233,7 +2295,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 181: ?'
         - 'w.zhou-enlai-waijiao-huodong 516: 1'
-    tags: [name:zhou-enlai, polity:prc, vis:only:prc+cambodia]
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc+kh]
     time_zone: Asia/Shanghai
   - id: cal.1967-09-14.china
     when: Sept. 14
@@ -2247,7 +2309,7 @@ entries:
       c: 5f927c87
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 174: all'
-    tags: [polity:prc, polity:japan]
+    tags: [polity:prc, polity:jp]
   - id: cal.1967-09-14.china-2
     when: Sept. 14
     date: '1967-09-14'
@@ -2258,7 +2320,7 @@ entries:
       c: 5d7bd9ae
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 1100: all'
-    tags: [polity:prc, name:mao-zedong, polity:tunisia, ok:fields-place]
+    tags: [polity:prc, name:mao-zedong, polity:tn, ok:fields-place]
   - id: cal.1967-09-14.china-leadership-2
     when: Sept. 14
     date: '1967-09-14'
@@ -2276,9 +2338,14 @@ entries:
     when: Sept. 15
     date: '1967-09-15'
     thread: railroads
-    c: 'The Special Railroad Board, Morse its chairman, created by the joint resolution of July 17 on the shopcraft unions'' dispute with the railroads, reports to Johnson: its determination, unanimous, to have the effect of an agreement between the parties (Check its terms).'
-    n: 'The President''s Remarks at a News Briefing by Members of the Special Railroad Board on Their Final Recommendations, [1967 Pub. Papers 841](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=233) (Sept. 15, 1967); "Report and Determination of the Special Railroad Board Established Pursuant to Public Law 90-54" (Sept. 15, 1967). [[w.califano-triumph-and-tragedy-of]], 194–95 (Morse chairman, "the black bean"; Meany and Kappel on the board; Siemiller: "the biggest strike-breaker in the nation"; the settlement imposed in October). See [[cal.1967-01-28.railroads]]; [[cal.1967-07-16.jobs-and-wages]]. Names: Morse, Johnson.'
-    tags: [name:morse-wayne, name:johnson-lyndon-b]
+    c: 'The Special Railroad Board, Morse its chairman, created by the joint resolution of July 17 on the shopcraft unions'' dispute with the railroads, reports to Johnson: its determination, unanimous, to have the effect of an agreement between the parties (Check its terms).{1} Meany and Frederick Kappel, the board''s labor and business members, sign the unanimous report.{2}'
+    n: 'The President''s Remarks at a News Briefing by Members of the Special Railroad Board on Their Final Recommendations, [1967 Pub. Papers 841](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=233) (Sept. 15, 1967); "Report and Determination of the Special Railroad Board Established Pursuant to Public Law 90-54" (Sept. 15, 1967). [[w.califano-triumph-and-tragedy-of]], 194–95 (Morse chairman, "the black bean"; Meany and Kappel on the board; Siemiller: "the biggest strike-breaker in the nation"; the settlement imposed in October); [[w.califano-triumph-and-tragedy-of]], 194–95. See [[cal.1967-01-28.railroads]]; [[cal.1967-07-16.jobs-and-wages]]. Names: Morse, Johnson, Meany, Kappel.'
+    src:
+      c: 84e7d152
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=233: 1'
+        - 'w.califano-triumph-and-tragedy-of 194–95: 2'
+    tags: [name:morse-wayne, name:johnson-lyndon-b, name:meany-george, name:kappel-frederick-r, ok:note-substance]
     short: the Special Board's award
     time_range:
       - 1967-09-15T13:00Z
@@ -2369,7 +2436,7 @@ entries:
     also: [comecon]
     c: Moscow. Brezhnev negotiates with Zhivkov, 11 to 3; sees him off at 4.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 211 (Sept. 15). Names: Brezhnev, Zhivkov.'
-    tags: [name:brezhnev-leonid, name:zhivkov-todor, polity:ussr, polity:bulgaria]
+    tags: [name:brezhnev-leonid, name:zhivkov-todor, polity:ussr, polity:bg]
   - id: cal.1967-09-15.china-leadership
     when: Sept. 15
     date: '1967-09-15'
@@ -2389,7 +2456,7 @@ entries:
       c: af287c7e
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 174–175: all'
-    tags: [polity:prc, polity:tunisia]
+    tags: [polity:prc, polity:tn]
   - id: cal.1967-09-15.china-leadership-2
     when: Sept. 15
     date: '1967-09-15'
@@ -2484,7 +2551,7 @@ entries:
     thread: china-wuhan
     also: [china-mao-cr]
     c: Mao leaves Shanghai by train in the morning for Hangzhou.{1}
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 16, 1967. [[w.macfarquhar-maos-last-revolution]], 217 (in September, on a brief visit, Mao tries to get Zhejiang''s rival groups to unite; his call goes unheeded); [[w.deng-xiaoping-nianpu-1904]], III, 1939 (Sept. 16, 1967; Mao Zedong 毛泽东, on his train stopped at Hangzhou 杭州, in talk with Nan Ping 南萍 and Chen Liyun 陈励耘 (footnote 1: Nan, political commissar of the 20th Army and head of Zhejiang''s military control committee; Chen, political commissar of the Air Force''s 5th Army and deputy head), mentions that Deng Xiaoping 邓小平 and Liu Shaoqi 刘少奇 still differ); [[w.mao-zedong-zhuan]], VI, ch. 76 n.69 (Sept. 16 Mao leaves Shanghai by train for Peking by way of Hangzhou, Nanchang, Changsha, Wuhan and Zhengzhou, talking with the heads of each province on the way; in Zhejiang, to Nan Ping and Chen Liyun, n.69: Long Qian and Ruan Xianbang have errors, are to be helped, not beaten to death, cadres are not landlords, no kneeling, jet planes, house searches, tall hats, placards; ''I cannot make out why one factory, one school divides in two, both sides have backers''; ''left in form, right in fact'', the first year of the movement past, the second three months gone, July, Aug., Sept., ''by the Spring Festival, I think, perhaps an outline''). [[w.yang-jisheng-tiandi-fanfu]], I, 547 (Mao leaves Shanghai on Sept. 16, to return to Peking by Hangzhou, Nanchang, Changsha, Wuhan and Zhengzhou). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 76). Check: the book (217) gives no day for Mao''s call to Zhejiang''s factions and names no source for it. To check: Mao Zedong 毛泽东, talk with Nan Ping 南萍 and Chen Liyun 陈励耘 (record 谈话记录), Sept. 16, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.69); [[w.zedong-jianguo-yilai-mao-zedong]], XII, 385–390 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 548 n.88). Split under R25b and R17: the Mao nianpu (VI, Sept. 16, 1967) gives the talk on the train its own part of the day (中午, after the morning''s arrival at Hangzhou); it is an entry of its own, with the words of Mao''s talk. Names: Mao Zedong.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 16, 1967. [[w.macfarquhar-maos-last-revolution]], 217 (in September, on a brief visit, Mao tries to get Zhejiang''s rival groups to unite; his call goes unheeded); [[w.deng-xiaoping-nianpu-1904]], III, 1939 (Sept. 16, 1967; Mao Zedong 毛泽东, on his train stopped at Hangzhou 杭州, in talk with Nan Ping 南萍 and Chen Liyun 陈励耘 (footnote 1: Nan, political commissar of the 20th Army and head of Zhejiang''s military control committee; Chen, political commissar of the Air Force''s 5th Army and deputy head), mentions that Deng Xiaoping 邓小平 and Liu Shaoqi 刘少奇 still differ); [[w.mao-zedong-zhuan]], VI, ch. 76 n.69 (Sept. 16 Mao leaves Shanghai by train for Peking by way of Hangzhou, Nanchang, Changsha, Wuhan and Zhengzhou, talking with the heads of each province on the way; in Zhejiang, to Nan Ping and Chen Liyun, n.69: Long Qian and Ruan Xianbang have errors, are to be helped, not beaten to death, cadres are not landlords, no kneeling, jet planes, house searches, tall hats, placards; ''I cannot make out why one factory, one school divides in two, both sides have backers''; ''left in form, right in fact'', the first year of the movement past, the second three months gone, July, Aug., Sept., ''by the Spring Festival, I think, perhaps an outline''). [[w.yang-jisheng-tiandi-fanfu]], I, 547 (Mao leaves Shanghai on Sept. 16, to return to Peking by Hangzhou, Nanchang, Changsha, Wuhan and Zhengzhou). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003; marking not seen), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 76). Check: the book (217) gives no day for Mao''s call to Zhejiang''s factions and names no source for it. To check: Mao Zedong 毛泽东, talk with Nan Ping 南萍 and Chen Liyun 陈励耘 (record 谈话记录), Sept. 16, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.69); [[w.zedong-jianguo-yilai-mao-zedong]], XII, 385–390 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 548 n.88). Split under R25b and R17: the Mao nianpu (VI, Sept. 16, 1967) gives the talk on the train its own part of the day (中午, after the morning''s arrival at Hangzhou); it is an entry of its own, with the words of Mao''s talk. Names: Mao Zedong.'
     src:
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, Sept. 16, 1967: 1'
@@ -2505,7 +2572,7 @@ entries:
     place: peking
     thread: china-wuhan
     c: The two Guangxi factions reach in Peking a seven-point agreement on handing in all guns and ammunition.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184–185 (under Sept. 13, 1967). Made public: 2020. See [[cal.1967-09-13.china-leadership-5]]. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 184–185 (under Sept. 13, 1967). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 184–185 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). See [[cal.1967-09-13.china-leadership-5]]. Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen).'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1967-09-16.china-leadership-2
     when: Sept. 16–17
@@ -2513,7 +2580,7 @@ entries:
     thread: china-wuhan
     also: [china-zhou-cr]
     c: Zhou Enlai, with Chen Boda, Jiang Qing and others of the Cultural Revolution Group, receives the "Heaven" and "Earth" factions of the Peking colleges' Red Guard Congress and warns Kuai Dafu and others that "seize the handful in the army" is an extreme-Left trend. Corporal punishment of cadres and tapping telephones are fascist acts; the factions are not to carry their views to other places; those still out linking up to return in a month; military training in all schools.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 185 (Sept. 16, 17, 1967); [[w.mao-zedong-zhuan]], VI, ch. 76 n.76 (Sept. 16, in Zhou Enlai''s talk to the representatives of the ''Heaven faction'' of the Peking colleges, the record n.76, as the book quotes it: ''with you our words have always not worked, while wrong estimates and extreme-left things spread without legs over the whole country; still now the ''handful in the army'' is being seized everywhere, many mass organizations are still fighting a ''civil war'', individualism, small-group-ism, anarchism, ''doubt everything'', ''overthrow everything'' show in your words and deeds, this is petty-bourgeois fanaticism and wholly wrong''; the book names the Heaven faction''s representatives only, not the Earth faction). Made public: 2020. To check: Zhou Enlai 周恩来, talk on receiving the delegates of the ''Heaven faction'' 天派 of the colleges of Peking (record 讲话记录), Sept. 16, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.76). Names: Zhou Enlai, Chen Boda, Jiang Qing, Kuai Dafu.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 185 (Sept. 16, 17, 1967); [[w.mao-zedong-zhuan]], VI, ch. 76 n.76 (Sept. 16, in Zhou Enlai''s talk to the representatives of the ''Heaven faction'' of the Peking colleges, the record n.76, as the book quotes it: ''with you our words have always not worked, while wrong estimates and extreme-left things spread without legs over the whole country; still now the ''handful in the army'' is being seized everywhere, many mass organizations are still fighting a ''civil war'', individualism, small-group-ism, anarchism, ''doubt everything'', ''overthrow everything'' show in your words and deeds, this is petty-bourgeois fanaticism and wholly wrong''; the book names the Heaven faction''s representatives only, not the Earth faction). Made public: [[w.mao-zedong-zhuan]], VI, ch. 76 n.76 (2011; the copyright page of the 2012 printing seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition); the first edition (2003) of the same book, [[w.xianzhi-mao-zedong-zhuan-1949]], for the same passage; Zhou Enlai 周恩来, talk on receiving the delegates of the ''Heaven faction'' 天派 of the colleges of Peking (record 讲话记录), Sept. 16, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.76). Names: Zhou Enlai, Chen Boda, Jiang Qing, Kuai Dafu. Check: whether the 1997 edition or the first edition of the *Mao Zedong zhuan* (2003) prints it; if so, Made public is that year (marking not seen).'
     tags: [name:zhou-enlai, name:chen-boda, name:jiang-qing, polity:prc, vis:only:prc, name:kuai-dafu]
   - id: cal.1967-09-16.china-leadership-4
     when: Sept. 16
@@ -2535,7 +2602,7 @@ entries:
     thread: china-wuhan
     also: [china-zhou-cr]
     c: 'Peking. Zhou Enlai 周恩來 receives the Agricultural University''s "East Is Red" delegates: "you are very active ... four May 16 elements you caught first, eight more in the school, and Qin Hualong you dragged out"; with his approval they hand Qin Hualong 秦化龍 to the Peking garrison, and he writes Fu Chongbi 傅崇碧 and Huang Zuozhen 黃作珍 to "receive and guard him pending the Center''s decision."'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 570. Made public: 2006. To check: Zhou Enlai 周恩來, talk receiving the Agricultural University "East Is Red" delegates, Sept. 16, 1967, in the *Wenku* (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 570 n.37). Names: Zhou Enlai, Fu Chongbi, Huang Zuozhen.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 570. Made public: [[w.song-yongyi-zhongguo-wenhua-dageming-wenku]] (2006, as Yang gives it; cited by [[w.yang-jisheng-tiandi-fanfu]], I, 570 n.37). To check: Zhou Enlai 周恩來, talk receiving the Agricultural University "East Is Red" delegates, Sept. 16, 1967, in the *Wenku* (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 570 n.37). Names: Zhou Enlai, Fu Chongbi, Huang Zuozhen.'
     src:
       c: 5f994424
       rows:
@@ -2624,7 +2691,7 @@ entries:
     also: [south-asia]
     c: 'The Foreign Ministry, without the Center''s approval, agrees that the Chinese embassy in Pakistan protest to Pakistan''s government over a non-official Pakistani paper printing Taiwan''s anti-Communist news and Brezhnev''s anti-China remarks. After receiving Pakistan''s ambassador that day Zhou Enlai severely rebukes the Ministry''s men: "you have made another mess for me; was the reply to the embassy approved by me? why was it not sent to me?"'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 185 (Sept. 17, 1967). Made public: 2020. Names: Zhou Enlai, Brezhnev.'
-    tags: [name:zhou-enlai, name:brezhnev-leonid, polity:prc, vis:only:prc+pakistan]
+    tags: [name:zhou-enlai, name:brezhnev-leonid, polity:prc, vis:only:prc+pk]
   - id: cal.1967-09-17.china-leadership-3
     when: Sept. 17
     date: '1967-09-17'
@@ -2710,7 +2777,7 @@ entries:
     thread: china-foreign
     c: Sihanouk cancels the withdrawal of Cambodia's embassy staff from China.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 181 (under Sept. 1, 1967). See [[cal.1967-09-01.china-leadership-4]]. Names: Sihanouk.'
-    tags: [name:norodom-sihanouk, polity:cambodia, polity:prc]
+    tags: [name:norodom-sihanouk, polity:kh, polity:prc]
   - id: cal.1967-09-18.china-leadership-2
     when: Sept. 18
     date: '1967-09-18'
@@ -3203,7 +3270,7 @@ entries:
       c: 47d5c4aa
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 175: all'
-    tags: [polity:prc, polity:indonesia, polity:roc]
+    tags: [polity:prc, polity:id, polity:roc]
   - id: cal.1967-09-22.vietnam-force-levels
     when: Sept. 22
     date: '1967-09-22'
@@ -3260,7 +3327,7 @@ entries:
     also: [comecon]
     c: Moscow. Gomułka and Cyrankiewicz arrive at Vnukovo, 11:10 a.m.; Brezhnev negotiates with the Polish delegation, 11:45 to 6.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 213 (Sept. 22). Names: Brezhnev, Gomułka, Cyrankiewicz.'
-    tags: [name:brezhnev-leonid, name:gomu-ka-w-adys-aw, name:cyrankiewicz-jozef, polity:ussr, polity:poland]
+    tags: [name:brezhnev-leonid, name:gomu-ka-w-adys-aw, name:cyrankiewicz-jozef, polity:ussr, polity:pl]
   - id: cal.1967-09-22.china-leadership
     when: Sept. 22
     date: '1967-09-22'
@@ -3283,8 +3350,10 @@ entries:
     date: '1967-09-22'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-09-22.china-leadership-2
     c: Zhou Enlai reviews the draft Emergency Notice on the Immediate Return of Students Linking up Elsewhere and of Petitioners in Peking to Their Own Units, and sends it to Mao.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 186 (Sept. 22, 1967, the item after). Names: Zhou Enlai, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 186 (Sept. 22, 1967, the item after). The order: after [[cal.1967-09-22.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 186, its order on the page). Names: Zhou Enlai, Mao Zedong.'
     tags: [name:zhou-enlai, name:mao-zedong, polity:prc]
   - id: cal.1967-09-22.china-leadership-4
     when: Sept. 22
@@ -3418,7 +3487,7 @@ entries:
       c: 34efedf8
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 175: all'
-    tags: [polity:prc, polity:mauritania, name:song-qingling]
+    tags: [polity:prc, polity:mr, name:song-qingling]
   - id: cal.1967-09-23.china-leadership-3
     when: Sept. 23
     date: '1967-09-23'
@@ -3522,8 +3591,10 @@ entries:
     when: Sept. 24
     date: '1967-09-24'
     thread: china-mao
+    follows:
+      - cal.1967-09-24.china-leadership-2
     c: 'Mao calls Zhou Enlai and others and speaks of the Ninth Congress: the successor is of course Lin Biao; Liu Shaoqi and Deng Xiaoping to be told apart.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 24, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 187 (Sept. 24, 1967; Zhou at Mao''s: on convening the Ninth Congress Mao says the successor is of course Lin Biao, and that Liu Shaoqi and Deng Xiaoping are to be told apart); [[w.deng-xiaoping-nianpu-1904]], III, 1940 (Sept. 24, 1967; Mao calls Zhou Enlai and others to a meeting; on the Ninth Congress, while confirming Lin Biao as successor, says Liu Shaoqi and Deng Xiaoping must be told apart). Made public: 2013. Names: Mao Zedong, Zhou Enlai, Lin Biao, Liu Shaoqi, Deng Xiaoping.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 24, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 187 (Sept. 24, 1967; Zhou at Mao''s: on convening the Ninth Congress Mao says the successor is of course Lin Biao, and that Liu Shaoqi and Deng Xiaoping are to be told apart); [[w.deng-xiaoping-nianpu-1904]], III, 1940 (Sept. 24, 1967; Mao calls Zhou Enlai and others to a meeting; on the Ninth Congress, while confirming Lin Biao as successor, says Liu Shaoqi and Deng Xiaoping must be told apart). Made public: 2013. The order: after [[cal.1967-09-24.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 186, 187). Names: Mao Zedong, Zhou Enlai, Lin Biao, Liu Shaoqi, Deng Xiaoping.'
     src:
       c: fb4d407c
       rows:
@@ -3549,7 +3620,7 @@ entries:
       c: 8cd36b07
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 175: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1967-09-25.states-and-cities
     when: Sept. 25
     date: '1967-09-25'
@@ -3644,8 +3715,10 @@ entries:
     when: Sept. 25
     date: '1967-09-25'
     thread: vietnam-support
+    follows:
+      - cal.1967-09-25.elections-1968-johnson
     c: Johnson's lunch for Sir Robert Menzies and Dame Patty and the Australian Ambassador and Mrs. Keith Waller; Lady Bird Johnson attends. Menzies "talked about how much he approved of what Lyndon was doing internationally," and tells him, "You've got to keep telling the people—go on TV," with the story of the candidate who made one speech "to seventy different audiences."
-    n: '[[w.johnson-white-house-diary]], 570–71. Names: Johnson, Lady Bird Johnson, Menzies.'
+    n: '[[w.johnson-white-house-diary]], 570–71. The order: after [[cal.1967-09-25.elections-1968-johnson]], the diary''s order alone ([[w.johnson-white-house-diary]], 570, 570–71, its order on the pages, under the day''s heading). Names: Johnson, Lady Bird Johnson, Menzies.'
     tags: [name:johnson-lyndon-b, name:johnson-lady-bird, name:menzies-robert-g]
   - id: cal.1967-09-25.china-leadership
     when: Sept. 25–26
@@ -3666,7 +3739,7 @@ entries:
       c: 6c670551
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 175–176: all'
-    tags: [polity:prc, polity:indonesia]
+    tags: [polity:prc, polity:id]
   - id: cal.1967-09-25.china-leadership-2
     when: Sept. 25
     date: '1967-09-25'
@@ -3887,8 +3960,10 @@ entries:
     place: peking
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-09-26.china-leadership
     c: 'Zhou Enlai receives the army heads of Hubei, Henan and other provinces, drilled in Peking: the great alliance now rising is good and is to be pushed, led and furthered with skill; do not unite without principle, do not hurry, do not cover up contradictions that should be pointed out.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 187 (Sept. 26, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 187 (Sept. 26, 1967, the item after). Made public: 2020. The order: after [[cal.1967-09-26.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 187, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-09-26.china-leadership-3
     when: Sept. 26–Oct. 14
@@ -3902,7 +3977,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 187: ?'
         - 'w.zhou-enlai-waijiao-huodong 516: 1'
-    tags: [name:zhou-enlai, polity:prc, vis:only:prc+albania, name:mehmet-shehu]
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc+al, name:mehmet-shehu]
     time_range:
       - 1967-09-26T04:00Z
       - 1967-09-26T10:00Z
@@ -3920,7 +3995,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 176: all'
         - 'w.yang-jisheng-tiandi-fanfu II, 1100: ?'
-    tags: [polity:prc, polity:tunisia]
+    tags: [polity:prc, polity:tn]
   - id: cal.1967-09-26.china-leadership-4
     when: Sept. 26
     date: '1967-09-26'
@@ -4082,8 +4157,10 @@ entries:
     date: '1967-09-27'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-09-27.china-leadership-2
     c: 'Zhou Enlai, before dawn, receives for the fourth time the delegates of Guangzhou''s mass bodies: drop "self", set up "public"; Party spirit, not factionalism. The spearhead is not to be pointed at the Military Region; an error of carrying out the reactionary line is among the people. Guard against both extreme-Left and Right moods. Public security, paralyzed, is under military control, with the airfields, railways, vaults and ports.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 187–188 (Sept. 27, 1967). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 187–188 (Sept. 27, 1967). Made public: 2020. The order: after [[cal.1967-09-27.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 186, 187–188). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-09-27.china-leadership-3
     when: Sept. 27
@@ -4298,7 +4375,7 @@ entries:
       c: b776c37c
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 177: all'
-    tags: [polity:prc, polity:iraq, name:nie-rongzhen]
+    tags: [polity:prc, polity:iq, name:nie-rongzhen]
   - id: cal.1967-09-28.china-leadership-6
     when: Sept. 28
     date: '1967-09-28'
@@ -4418,8 +4495,10 @@ entries:
     when: Sept. 29
     date: '1967-09-29'
     thread: china-mao-foreign
+    follows:
+      - cal.1967-09-29.china-leadership-2
     c: 'Mao reads Lin Biao''s draft National Day speech: very good, broad and solid, no boasting; a summing-up of the year''s struggle. It says: Chairman Mao has just told us, fight self, criticize revisionism. Printed Oct. 2.{1} Afternoon: Mao calls Zhou Enlai and others on the Ninth Congress.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 29, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 188 (Sept. 29, 1967; Zhou at Mao''s meeting on convening the Ninth Congress); [[w.jianguo-yilai-mao-zedong]], XIX, 164–165 (Sept. 29, 1967; Mao''s note of 9 p.m. Sept. 29 ''Back to Comrade Lin Biao''; the draft was written by Zhang Chunqiao and revised by Zhou Enlai, Kang Sheng and the Group; printed Oct. 2). Made public: 2013. To check: Lin Biao, draft of the speech at the rally for the eighteenth anniversary of the People''s Republic, sent to Mao Sept. 29, 1967; written by Zhang Chunqiao, revised by Zhou Enlai, Kang Sheng and members of the Cultural Revolution Group (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 164 n.1). Names: Mao Zedong, Lin Biao, Zhou Enlai.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Sept. 29, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 188 (Sept. 29, 1967; Zhou at Mao''s meeting on convening the Ninth Congress); [[w.jianguo-yilai-mao-zedong]], XIX, 164–165 (Sept. 29, 1967; Mao''s note of 9 p.m. Sept. 29 ''Back to Comrade Lin Biao''; the draft was written by Zhang Chunqiao and revised by Zhou Enlai, Kang Sheng and the Group; printed Oct. 2). Made public: 2013. The order: after [[cal.1967-09-29.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 188, its order on the page). To check: Lin Biao, draft of the speech at the rally for the eighteenth anniversary of the People''s Republic, sent to Mao Sept. 29, 1967; written by Zhang Chunqiao, revised by Zhou Enlai, Kang Sheng and members of the Cultural Revolution Group (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 164 n.1). Names: Mao Zedong, Lin Biao, Zhou Enlai.'
     src:
       c: 0542d3a6
       rows:
@@ -4443,7 +4522,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 188: ?'
         - 'w.zhou-enlai-waijiao-huodong 516: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 176: 1'
-    tags: [name:zhou-enlai, polity:prc, vis:only:prc+congo-brazzaville, name:noumazalaye]
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc+cg, name:noumazalaye]
     time_zone: Asia/Shanghai
   - id: cal.1967-09-29.china-leadership-4
     when: Sept. 29
@@ -4470,8 +4549,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign, comecon]
+    follows:
+      - cal.1967-09-29.china-leadership-4
     c: Zhou goes with Shehu, Noumazalaye, Hoàng Văn Hoan, Hoàng Văn Đán and other guests to a performance by the arts soldiers of the three services.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 516–17 (Sept. 29, 1967; evening; Beijing). Names: Zhou Enlai, Mehmet Shehu, Noumazalaye, Hoàng Văn Hoan, Hoàng Văn Đán.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 516–17 (Sept. 29, 1967; evening; Beijing). The order: after [[cal.1967-09-29.china-leadership-4]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 516–17, its order on the page). Names: Zhou Enlai, Mehmet Shehu, Noumazalaye, Hoàng Văn Hoan, Hoàng Văn Đán.'
     src:
       c: b063e7d4
       rows:
@@ -4927,23 +5008,27 @@ entries:
         - 'w.mao-zedong-zhuan VI, ch. 76 n.77: 3, 5'
         - 'via w.mao-zedong-zhuan VI, ch.76 n.77: 3, 5'
         - 'w.chen-yun-nianpu-xiuding III, 162: ?'
-    tags: [name:mao-zedong, name:zhou-enlai, name:kang-sheng, polity:prc, polity:albania, vis:only:prc+albania@3.4.5, name:liu-ningyi, name:mehmet-shehu]
+    tags: [name:mao-zedong, name:zhou-enlai, name:kang-sheng, polity:prc, polity:al, vis:only:prc+al@3.4.5, name:liu-ningyi, name:mehmet-shehu]
     time_zone: Asia/Shanghai
   - id: cal.1967-09-30.china-leadership-2
     when: Sept. 30
     date: '1967-09-30'
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1967-09-30.china-leadership
     c: Zhou Enlai, after talking with Chen Yi and the Foreign Ministry's Party group, studies the list of those to be on the Tiananmen tower for National Day.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 188 (Sept. 30, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Chen Yi.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 188 (Sept. 30, 1967, the item after). Made public: 2020. The order: after [[cal.1967-09-30.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 188, its order on the page). Names: Zhou Enlai, Chen Yi.'
     tags: [name:zhou-enlai, name:chen-yi, polity:prc, vis:only:prc]
   - id: cal.1967-09-30.china-leadership-3
     when: Sept. 30
     date: '1967-09-30'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-09-30.china-leadership-2
     c: 'Zhou Enlai drafts the Center''s several decisions on reporting the National Day meetings in the provinces, municipalities and regions: besides the names of the revolutionary committee, military control committee or preparatory group heads at the celebration, the names of the main heads of the large military region and provincial military district who are not on the military control committee are also to be reported. (The chronology notes this was Zhou''s way of protecting cadres: a cadre named in the National Day report was understood to have no political problem.)'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 188–189 (Sept. 30, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 188–189 (Sept. 30, 1967, the item after). Made public: 2020. The order: after [[cal.1967-09-30.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 188–189, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-09-30.china-leadership-4
     when: Sept. 30
@@ -4997,7 +5082,7 @@ entries:
     at: before 1967-09-20
     thread: china-wuhan
     c: 'Yang Chengwu, acting chief of staff, on the "May 16": very big, some eight "front armies," with liaison offices in every sector from agriculture to overseas Chinese affairs.'
-    n: '[[w.macfarquhar-maos-last-revolution]], 222; [[w.dikotter-cultural-revolution]], 233 n.2 (after the burning of the British mission the hunt escalates, with detailed charts of a conspiracy at all levels, in nearly every sector of the state and the army). To check: *Dongtai*, no. 154, Sept. 20, 1967 (cited by [[w.macfarquhar-maos-last-revolution]], 222 n.9). Check: the day; the note''s source, *Dongtai*, no. 154, is of Sept. 20, 1967. Names: Yang Chengwu.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 222; [[w.dikotter-cultural-revolution]], 233 n.2 (after the burning of the British mission the hunt escalates, with detailed charts of a conspiracy at all levels, in nearly every sector of the state and the army). Made public: [[w.macfarquhar-maos-last-revolution]], 222 (2006). Circulated in China: *Dongtai*, no. 154 (Sept. 20, 1967; the sheet of the Tsinghua University Jinggangshan Third Current Intelligence Group, a Red Guard printing, by [[w.macfarquhar-maos-last-revolution]], 620; cited by [[w.macfarquhar-maos-last-revolution]], 222 n.9). To check: *Dongtai*, no. 154, Sept. 20, 1967 (cited by [[w.macfarquhar-maos-last-revolution]], 222 n.9). Check: the day; the note''s source, *Dongtai*, no. 154, is of Sept. 20, 1967. Names: Yang Chengwu.'
     src:
       c: 89eabc2d
       rows:
@@ -5023,7 +5108,7 @@ entries:
     thread: china-wuhan
     also: [china-mao-cr]
     c: 'Wuhan, a stopover. Mao, by report: in China''s revolutions the people of real promise have been those who think the issues over, not those who seek the limelight; today''s noisemakers will be passing figures.'
-    n: '[[w.macfarquhar-maos-last-revolution]], 248 ("supposed to have made"; never cited in the official media, widely spread at the time). Made public: 2006. To check: Mao''s remark, in Shanghai shi geming weiyuanhui jiedaizu, *Xuexi ziliao*, no. 1, Oct. 12, 1967, 8 (cited by [[w.macfarquhar-maos-last-revolution]], 248 n.41). Names: Mao Zedong. Check: the day; the book (248) gives September 1967. Check: whether *Xuexi ziliao*, no. 1, was printed for internal circulation; if not, the year made public is 1967.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 248 ("supposed to have made"; never cited in the official media, widely spread at the time). Made public: [[w.macfarquhar-maos-last-revolution]], 248 (2006). Circulated in China: *Xuexi ziliao*, no. 1 (Oct. 12, 1967; a sheet of the Shanghai revolutionary committee''s reception group, a limited-circulation printing, presumed; bibliography, [[w.macfarquhar-maos-last-revolution]], 640; cited by [[w.macfarquhar-maos-last-revolution]], 248 n.41). To check: Mao''s remark, in Shanghai shi geming weiyuanhui jiedaizu, *Xuexi ziliao*, no. 1, Oct. 12, 1967, 8 (cited by [[w.macfarquhar-maos-last-revolution]], 248 n.41). Names: Mao Zedong. Check: the day; the book (248) gives September 1967. Check: whether *Xuexi ziliao*, no. 1, was an open printing; if so, the year made public is 1967.'
     src:
       c: '37415307'
       rows:
@@ -5154,7 +5239,7 @@ entries:
     thread: china-wuhan
     also: [china-mao-cr]
     c: Mao 毛泽东 gives Zhang Chunqiao 张春桥 and Yao Wenyuan 姚文元 charge of rebuilding the Party, Xie Fuzhi 谢富治 also involved.
-    n: '[[w.teiwes-tragedy-of-lin-biao]], 131. Made public: 1988 ([[w.nianyi-da-dongluande-niandai]]). To check: [[w.nianyi-da-dongluande-niandai]], 339–341 (cited by [[w.teiwes-tragedy-of-lin-biao]], 132 n.56a); [[w.jin-chunming-luelun-dang-de-jiudahou]], 59 (cited by [[w.teiwes-tragedy-of-lin-biao]], 132 n.56b); Teiwes and Sun''s unnamed oral sources (interviews with Party and military historians and with persons connected to the actors, early 1990s), as they report them (cited by [[w.teiwes-tragedy-of-lin-biao]], 132 n.56c). Names: Mao Zedong, Zhang Chunqiao, Yao Wenyuan, Xie Fuzhi.'
+    n: '[[w.teiwes-tragedy-of-lin-biao]], 131. Made public: [[w.jin-chunming-luelun-dang-de-jiudahou]], 59 (1985; marking not seen). To check: [[w.nianyi-da-dongluande-niandai]], 339–341 (cited by [[w.teiwes-tragedy-of-lin-biao]], 132 n.56a); [[w.jin-chunming-luelun-dang-de-jiudahou]], 59 (cited by [[w.teiwes-tragedy-of-lin-biao]], 132 n.56b); Teiwes and Sun''s unnamed oral sources (interviews with Party and military historians and with persons connected to the actors, early 1990s), as they report them (cited by [[w.teiwes-tragedy-of-lin-biao]], 132 n.56c). Names: Mao Zedong, Zhang Chunqiao, Yao Wenyuan, Xie Fuzhi. Check: the assignment stands before n.55 in Teiwes''s paragraph, which n.56 closes; whether Jin''s page 59 prints it; if not, Made public: [[w.nianyi-da-dongluande-niandai]], 339–341 (1988; copyright page read: open).'
     src:
       c: 636cd970
       rows:

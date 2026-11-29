@@ -151,7 +151,7 @@ entries:
       c: 03a29852
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 164: all'
-    tags: [polity:prc, polity:kenya]
+    tags: [polity:prc, polity:ke]
   - id: cal.1967-07-01.china-leadership-2
     when: July 1
     date: '1967-07-01'
@@ -252,7 +252,7 @@ entries:
     also: [soviet-union, comecon]
     c: Romania's Premier Maurer visits China; Zhou Enlai receives him and holds many talks with him.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 164–165 (July 3–8, 1967). Made public: 2020. Names: Zhou Enlai, Maurer.'
-    tags: [name:zhou-enlai, name:maurer-ion-gheorghe, polity:prc, vis:only:prc+romania]
+    tags: [name:zhou-enlai, name:maurer-ion-gheorghe, polity:prc, vis:only:prc+ro]
   - id: cal.1967-07-03.china
     when: July 3
     date: '1967-07-03'
@@ -264,7 +264,7 @@ entries:
       c: 2b2c74f0
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 164: all'
-    tags: [polity:prc, polity:burma]
+    tags: [polity:prc, polity:bu]
   - id: cal.1967-07-03.china-2
     when: July 3
     date: '1967-07-03'
@@ -276,7 +276,7 @@ entries:
       c: adfff71f
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 1095: all'
-    tags: [polity:prc, polity:burma]
+    tags: [polity:prc, polity:bu]
   - id: cal.1967-07-03.china-leadership-2
     when: July 3
     date: '1967-07-03'
@@ -284,7 +284,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 at the Capital Airport 首都机场, Peking 北京, to meet the ashes of Liu Yi 刘逸, the Chinese aid expert to Burma stabbed to death by Burmese mobs, and to welcome the diplomatic couriers 遭达林 (so printed) and 张瑞琏, beaten by them.
     n: '[[w.chen-yi-nianpu]], 1192. Names: Chen Yi.'
-    tags: [polity:prc, polity:burma, name:chen-yi]
+    tags: [polity:prc, polity:bu, name:chen-yi]
   - id: cal.1967-07-03.soviet-union
     when: July 3
     date: '1967-07-03'
@@ -354,8 +354,10 @@ entries:
     date: '1967-07-04'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-07-04.china-leadership-3
     c: 'Zhou Enlai receives delegates of Henan''s factions: on flood prevention, whichever sides view, all prevent floods together; no robbing of flood-prevention gear and what was taken is to be recovered; the leaders of any who rob it or beat flood-prevention staff are to be arrested and punished, for it is a matter of the lives of thousands; flood prevention is finally under the military control side. Both sides to telephone home and issue a joint notice.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165 (July 4, 1967). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165 (July 4, 1967). Made public: 2020. The order: after [[cal.1967-07-04.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 162–163, 165). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-07-04.china-leadership-4
     when: July 4
@@ -478,7 +480,7 @@ entries:
     also: [comecon]
     c: Moscow. Novotný. Brezhnev meets him at Vnukovo July 5, 1 p.m., and, 7 to 11, outside the city; sees him off July 7, 10 a.m.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 202–203 (July 5–7). Names: Brezhnev, Novotný.'
-    tags: [name:brezhnev-leonid, name:novotny-antonin, polity:ussr, polity:czechoslovakia]
+    tags: [name:brezhnev-leonid, name:novotny-antonin, polity:ussr, polity:cs]
   - id: cal.1967-07-05.china-leadership
     when: July 5
     date: '1967-07-05'
@@ -520,14 +522,14 @@ entries:
       c: 89fc05c7
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 164–165: all'
-    tags: [polity:prc, polity:indonesia]
+    tags: [polity:prc, polity:id]
   - id: cal.1967-07-05.china-leadership-3
     when: July 5
     date: '1967-07-05'
     thread: china-foreign
-    c: Chen Yi 陈毅 at the airport to meet the ashes of 傅体广, chargé d'affaires of the Chinese Embassy in the GDR, the attaché 杨先文 and the staff members 程信泉 and 黄小康, killed on duty, and the embassy's third secretary 王仲龙, gravely injured.
+    c: Chen Yi 陈毅 at the airport to meet the ashes of 傅体广, chargé d'affaires of the Chinese Embassy in the GDR, the attaché Yang Xianwen 杨先文 and the staff members Cheng Xinquan 程信泉 and Huang Xiaokang 黄小康, killed on duty, and the embassy's third secretary Wang Zhonglong 王仲龙, gravely injured.
     n: '[[w.chen-yi-nianpu]], 1192. The words: 下午 (1192). Names: Chen Yi.'
-    tags: [polity:prc, polity:gdr, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:ddr, name:chen-yi, ok:fields-place]
     time_range:
       - 1967-07-05T04:00Z
       - 1967-07-05T10:00Z
@@ -626,8 +628,10 @@ entries:
     date: '1967-07-06'
     thread: china-wuhan
     also: [china-mao-cr]
+    follows:
+      - cal.1967-07-06.china-leadership-2
     c: 'Mao reads two booklets of *Chairman Mao on Education*, one of the Center''s Political Research Office (June), one of the Tianjin University "Aug. 13" Red Guards (May). The first: "to Chen Boda: many errors, cut at least a third." The second: he has not read it; it may hold bad things too; Chen and the Group to go over it with theirs, strike the bad and keep the more correct half or so.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 6, 1967; [[w.jianguo-yilai-mao-zedong]], XIX, 113–116 (July 6, 1967; Mao''s two notes of July 6 to Chen Boda; the first booklet is the Political Research Office''s of June 1967, nine parts, sent by Chen June 27, the second the Tianjin University Red Guards'' of May 1967, fifteen parts). Made public: 2013. To check: Central Committee Political Research Office, booklet ''Chairman Mao on education'' (Mao zhuxi lun jiaoyu 毛主席论教育), June 1967, nine parts, sent to Mao by Chen Boda June 27 with a proposal to issue it as positive teaching material on reform of the teaching system (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 114 n.1a); Tianjin University ''Aug. 13'' Red Guards, booklet ''Chairman Mao on education'', May 1967, fifteen parts (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 114 n.1b). Names: Mao Zedong, Chen Boda.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 6, 1967; [[w.jianguo-yilai-mao-zedong]], XIX, 113–116 (July 6, 1967; Mao''s two notes of July 6 to Chen Boda; the first booklet is the Political Research Office''s of June 1967, nine parts, sent by Chen June 27, the second the Tianjin University Red Guards'' of May 1967, fifteen parts). Made public: 2013. The order: after [[cal.1967-07-06.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 111–112, 113–116). To check: Central Committee Political Research Office, booklet ''Chairman Mao on education'' (Mao zhuxi lun jiaoyu 毛主席论教育), June 1967, nine parts, sent to Mao by Chen Boda June 27 with a proposal to issue it as positive teaching material on reform of the teaching system (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 114 n.1a); Tianjin University ''Aug. 13'' Red Guards, booklet ''Chairman Mao on education'', May 1967, fifteen parts (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 114 n.1b). Names: Mao Zedong, Chen Boda.'
     src:
       c: dccaaed1
       rows:
@@ -775,7 +779,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 165: all'
         - 'w.chen-yi-nianpu 1192–1193: ?'
-    tags: [polity:prc, polity:guinea, name:chen-yi]
+    tags: [polity:prc, polity:gn, name:chen-yi]
     time_range:
       - 1967-07-07T04:00Z
       - 1967-07-07T10:00Z
@@ -816,7 +820,7 @@ entries:
       c: b839380e
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 1093: all'
-    tags: [polity:prc, polity:czechoslovakia]
+    tags: [polity:prc, polity:cs]
   - id: cal.1967-07-07.china-leadership-5
     when: July 7
     date: '1967-07-07'
@@ -1043,7 +1047,7 @@ entries:
     date: '1967-07-09'
     thread: china-zhou
     c: Zhou Enlai has the Railways Ministry's production command group find out how the Peking–Guangzhou and Baoji–Chengdu trunk lines are blocked.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165 (July 9, 1967). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165 (July 9, 1967). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 165 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-07-09.china
     when: July 9
@@ -1075,7 +1079,7 @@ entries:
     thread: china-wuhan
     also: [china-army]
     c: 'Wuhan 武漢. The Wuhan Military Region''s Standing Committee fixes its line before the Center''s men come: no error of direction and line; no reversal for the Workers'' Headquarters; the criticism of the Feb. 8 Statement right; the Million Heroes a revolutionary mass body.'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 526. Made public: 2011. To check: Chen Zaidao 陳再道, oral self-criticism, Dec. 1, 1967, in Shishi 史實, ed., *Wenge zhong de jiantaoshu* 《文革中的檢討書》 (Shiying chubanshe 時英出版社, Taipei, 2011), 322 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22a); *Qiu Huizuo huiyilu* 《邱會作回憶錄》 (Xin shiji chubanshe 新世紀出版社, Hong Kong, 2011), 533 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22b).'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 526. Made public: in Taiwan, Chen Zaidao 陳再道, oral self-criticism, Dec. 1, 1967, in Shishi 史實, ed., *Wenge zhong de jiantaoshu* 《文革中的檢討書》 (Shiying chubanshe 時英出版社, Taipei, 2011), 322 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22a); in Hong Kong, *Qiu Huizuo huiyilu* 《邱會作回憶錄》 (Xin shiji chubanshe 新世紀出版社, 2011), 533 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22b). To check: Chen Zaidao 陳再道, oral self-criticism, Dec. 1, 1967, in Shishi 史實, ed., *Wenge zhong de jiantaoshu* 《文革中的檢討書》 (Shiying chubanshe 時英出版社, Taipei, 2011), 322 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22a); *Qiu Huizuo huiyilu* 《邱會作回憶錄》 (Xin shiji chubanshe 新世紀出版社, Hong Kong, 2011), 533 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22b).'
     src:
       c: 1c0676d9
       rows:
@@ -1100,7 +1104,7 @@ entries:
     date: '1967-07-09'
     thread: china-wuhan
     c: 'Mao Zedong 毛澤東, by Zhou Enlai''s account the next day: still no use of force (on Hong Kong).'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 1097; [[w.jian-zhou-enlai]], 580 (after Sha Tau Kok, Mao''s "definitive instructions": Hong Kong "should remain what it has been"; "better not to use force there"; not the day). Made public: 2012. To check: Yu Ruxin 餘汝信, *Xianggang, 1967* 《香港，1967》 (Tiandi tushu, Hong Kong, 2012), 197 (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 1097 n.17); [[w.chen-yangyong-kucheng-weiju]], 355–356 (cited by [[w.jian-zhou-enlai]], 580 n.61). Names: Mao Zedong, Zhou Enlai.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 1097; [[w.jian-zhou-enlai]], 580 (after Sha Tau Kok, Mao''s "definitive instructions": Hong Kong "should remain what it has been"; "better not to use force there"; not the day). Made public: [[w.chen-yangyong-kucheng-weiju]], 355–356 (1999; marking not seen; cited by [[w.jian-zhou-enlai]], 580 n.61). To check: Yu Ruxin 餘汝信, *Xianggang, 1967* 《香港，1967》 (Tiandi tushu, Hong Kong, 2012), 197 (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 1097 n.17); [[w.chen-yangyong-kucheng-weiju]], 355–356 (cited by [[w.jian-zhou-enlai]], 580 n.61). Names: Mao Zedong, Zhou Enlai.'
     src:
       c: fc1f7b76
       rows:
@@ -1171,16 +1175,16 @@ entries:
     date: '1967-07-10'
     thread: king
     also: [civil-rights-the-executive]
-    c: 'DeLoach to Tolson: Johnson has asked whether King''s tie to Levison could be made public, and how. DeLoach: through the newspapers;{1} Ramsey Clark against any leak about King.{2}'
-    n: '[[w.garrow-bearing-the-cross]], 570; [[w.branch-at-canaans-edge]], 629 (King and Carmichael against the war "to replenish their empty larders"; Johnson for leaks against Carmichael, not King; Hoover: "I assume we have to do it, but I don''t like it"). To check: DeLoach to Clyde Tolson, July 10, 1967, FBI file 100-106670-NR (section 84) (cited by [[w.garrow-bearing-the-cross]], 570 n.50); Hoover''s handwritten note on ibid (cited by [[w.branch-at-canaans-edge]], 628). Made public: Check; Garrow had the FBI''s files under the Freedom of Information Act ([[w.garrow-bearing-the-cross]], 627). Names: DeLoach, Johnson, King, Levison, Clark.'
+    c: 'DeLoach to Tolson: Johnson has asked whether King''s tie to Levison could be made public, and how. DeLoach: through the newspapers;{1} Ramsey Clark against any leak about King.{2} Branch: Hoover''s liaison brings the White House a report that King and Carmichael oppose the war "to replenish their empty larders"; Johnson urges DeLoach to arrange leaks against Carmichael, not King.{3}'
+    n: '[[w.garrow-bearing-the-cross]], 570; [[w.branch-at-canaans-edge]], 629 (King and Carmichael against the war "to replenish their empty larders"; Johnson for leaks against Carmichael, not King; Hoover: "I assume we have to do it, but I don''t like it"); [[w.branch-at-canaans-edge]], 629. Check: Branch, 629, has Johnson urge leaks against Carmichael and not King; the line has him ask how King''s tie to Levison could be made public (Garrow, 570). To check: DeLoach to Clyde Tolson, July 10, 1967, FBI file 100-106670-NR (section 84) (cited by [[w.garrow-bearing-the-cross]], 570 n.50); Hoover''s handwritten note on ibid (cited by [[w.branch-at-canaans-edge]], 628). Made public: Check; Garrow had the FBI''s files under the Freedom of Information Act ([[w.garrow-bearing-the-cross]], 627). Names: DeLoach, Johnson, King, Levison, Clark, Carmichael, Hoover.'
     src:
-      c: 2f64ffa2
+      c: ac1b5dcc
       rows:
         - 'w.garrow-bearing-the-cross 570: 1, 2'
         - 'via w.garrow-bearing-the-cross 570 n.50a: 1, 2'
-        - 'w.branch-at-canaans-edge 629: 1'
         - 'via x.undated.hoovers-handwritten-note-on-ibid: 1'
-    tags: [name:deloach-cartha, name:johnson-lyndon-b, name:king-martin-luther-jr, name:levison-stanley-d, name:clark-ramsey]
+        - 'w.branch-at-canaans-edge 629: 1, 3'
+    tags: [name:deloach-cartha, name:johnson-lyndon-b, name:king-martin-luther-jr, name:levison-stanley-d, name:clark-ramsey, name:carmichael-stokely, name:hoover-j-edgar, ok:note-substance]
     time_range:
       - 1967-07-10T13:00Z
       - 1967-07-10T21:00Z
@@ -1227,15 +1231,17 @@ entries:
     thread: china-wuhan
     also: [china-zhou-cr]
     c: Zhou Enlai and Chen Boda wire the "Red Cheng Headquarters" to turn back the eight or nine thousand of its petitioners still on the way to Peking.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 161–162 (under June 29, 1967). Made public: 2020. See [[cal.1967-06-29.china-leadership-2]]. Names: Zhou Enlai, Chen Boda.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 161–162 (under June 29, 1967). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 161–162 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). See [[cal.1967-06-29.china-leadership-2]]. Names: Zhou Enlai, Chen Boda. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, name:chen-boda, polity:prc, vis:only:prc]
   - id: cal.1967-07-10.china-leadership-4
     when: July 10
     date: '1967-07-10'
     thread: china-wuhan
     also: [china-zhou-cr, china-army]
+    follows:
+      - cal.1967-07-10.china-leadership-3
     c: Zhou Enlai telephones the Wuhan Military Region that the Wuhan mass bodies' delegates need not come to Peking and are to settle matters in Wuhan.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165 (under July 6, 1967); [[w.macfarquhar-maos-last-revolution]], 206 (Zhou telephones Chen Zaidao that the talks will be in Wuhan, not Peking, apparently without saying that Mao or he will come); [[w.yang-jisheng-tiandi-fanfu]], I, 522 (Zhou tells Chen Zaidao there is no need to come to Peking to report: "we will come to Wuhan and settle it there"; Mao means to go himself). Made public: 1989. Check: Chen Zaidao says Zhou told him on the telephone that Mao might come to swim; Wang Li''s account implies, and Wang Shaoguang says, that he did not (207 n.39). To check: [[w.li-insiders-account-of-the]], 67–68 (cited by [[w.macfarquhar-maos-last-revolution]], 207 n.39a); [[w.zaidao-haojie-zhongde-yi-mu]], 54–57, 65–66 (cited by [[w.macfarquhar-maos-last-revolution]], 207 n.39b); [[w.shaoguang-failure-of-charisma]], 149 (cited by [[w.macfarquhar-maos-last-revolution]], 207 n.39c); [[w.zhou-enlai-nianpu-1949]], III, 168–169 (cited by [[w.macfarquhar-maos-last-revolution]], 207 n.39d); [[w.wenqian-wannian-zhou-enlai]], 26th printing (2004), 227 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 522 n.6a); Chen Zaidao 陳再道, 〈武漢7·20事件始末〉, in [[w.wenhua-dageming-yanjiu-ziliao]], 514 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 522 n.6b). See [[cal.1967-07-06.china-leadership-3]]. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165 (under July 6, 1967); [[w.macfarquhar-maos-last-revolution]], 206 (Zhou telephones Chen Zaidao that the talks will be in Wuhan, not Peking, apparently without saying that Mao or he will come); [[w.yang-jisheng-tiandi-fanfu]], I, 522 (Zhou tells Chen Zaidao there is no need to come to Peking to report: "we will come to Wuhan and settle it there"; Mao means to go himself). Made public: [[w.zaidao-haojie-zhongde-yi-mu]], 54–57, 65–66 (1989; copyright page seen: no 内部 mark; cited by [[w.macfarquhar-maos-last-revolution]], 207 n.39b). Check: Chen Zaidao says Zhou told him on the telephone that Mao might come to swim; Wang Li''s account implies, and Wang Shaoguang says, that he did not (207 n.39). The order: after [[cal.1967-07-10.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 161–162, 165). To check: [[w.li-insiders-account-of-the]], 67–68 (cited by [[w.macfarquhar-maos-last-revolution]], 207 n.39a); [[w.zaidao-haojie-zhongde-yi-mu]], 54–57, 65–66 (cited by [[w.macfarquhar-maos-last-revolution]], 207 n.39b); [[w.shaoguang-failure-of-charisma]], 149 (cited by [[w.macfarquhar-maos-last-revolution]], 207 n.39c); [[w.zhou-enlai-nianpu-1949]], III, 168–169 (cited by [[w.macfarquhar-maos-last-revolution]], 207 n.39d); [[w.wenqian-wannian-zhou-enlai]], 26th printing (2004), 227 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 522 n.6a); Chen Zaidao 陳再道, 〈武漢7·20事件始末〉, in [[w.wenhua-dageming-yanjiu-ziliao]], 514 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 522 n.6b). See [[cal.1967-07-06.china-leadership-3]]. Names: Zhou Enlai. Check: whether Chen Zaidao''s account in [[w.wenhua-dageming-yanjiu-ziliao]], 514 (1988; printed for internal circulation), which Yang Jisheng cites for Chen''s view of who was to go to Wuhan (I, 522 n.6b), prints the call; if so, Printed for internal circulation: that.'
     src:
       c: 5d00ae2d
       rows:
@@ -1250,8 +1256,10 @@ entries:
     place: peking
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-07-10.china-leadership-3
     c: 'Zhou Enlai hears Huang Yongsheng on Guangdong: a great alliance with the Left as its core is no monopoly; "conservatives" cannot be excluded, or the Red Congress will not be approved. On Hong Kong: force there does not fit present policy; China leaves Macao as an opening to the market; the struggle in Hong Kong is long and not to be hurried.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165 (July 10, 1967); [[w.yang-jisheng-tiandi-fanfu]], II, 1097 (at the Jingxi Hotel, hearing the Guangzhou Military Region''s leaders: "the Chairman said yesterday: still no force"); [[w.jian-zhou-enlai]], 580 (Zhou conveys Mao''s words to the General Staff and the officials for Hong Kong: Sha Tau Kok not to be repeated, against the policy of no force there; the struggle "a long one," not to be rushed; not the day). Made public: 2020. To check: Yu Ruxin 餘汝信, *Xianggang, 1967* 《香港，1967》 (2012), 197 (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 1097 n.17); [[w.chen-yangyong-kucheng-weiju]], 355–356 (cited by [[w.jian-zhou-enlai]], 580 n.61). Names: Zhou Enlai, Huang Yongsheng.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165 (July 10, 1967); [[w.yang-jisheng-tiandi-fanfu]], II, 1097 (at the Jingxi Hotel, hearing the Guangzhou Military Region''s leaders: "the Chairman said yesterday: still no force"); [[w.jian-zhou-enlai]], 580 (Zhou conveys Mao''s words to the General Staff and the officials for Hong Kong: Sha Tau Kok not to be repeated, against the policy of no force there; the struggle "a long one," not to be rushed; not the day). Made public: the talk on Hong Kong, [[w.chen-yangyong-kucheng-weiju]], 355–356 (1999; marking not seen; cited by [[w.jian-zhou-enlai]], 580 n.61); the rest, [[w.zhou-enlai-nianpu-1949-2020]], III, 165 (2020; copyright page seen: no 内部 mark). The order: after [[cal.1967-07-10.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 161–162, 165). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition); Yu Ruxin 餘汝信, *Xianggang, 1967* 《香港，1967》 (2012), 197 (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 1097 n.17); [[w.chen-yangyong-kucheng-weiju]], 355–356 (cited by [[w.jian-zhou-enlai]], 580 n.61). Names: Zhou Enlai, Huang Yongsheng. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, name:huang-yongsheng, polity:prc, vis:only:prc]
   - id: cal.1967-07-10.china-leadership-2
     when: July 10
@@ -1261,8 +1269,9 @@ entries:
     also: [china-zhou-cr]
     follows:
       - cal.1967-07-10.china-leadership
+      - cal.1967-07-10.china-leadership-3
     c: Zhou Enlai receives the delegates of both Jiangxi factions in Peking on an agreement to carry out the Center's "June 24" notice and his instructions. The masses may have radicals and gradualists; "conservative" is not to be lumped with reactionary and counter-revolutionary, it is still among the people. If all were rebels they would go to the extreme Left.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165–166 (July 10, 1967, the item after). Made public: 2020. The order: after [[cal.1967-07-10.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 165–66). To check: the Center''s Several Decisions on the Jiangxi Question, as issued. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165–166 (July 10, 1967, the item after). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 165–166 (2020; copyright page seen: no 内部 mark). The order: after [[cal.1967-07-10.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 165–66). The order: after [[cal.1967-07-10.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 161–162, 165–166). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition); the Center''s Several Decisions on the Jiangxi Question, as issued. Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-07-10.china-leadership-5
     when: July 10
@@ -1275,7 +1284,7 @@ entries:
       c: adb4256a
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 166: all'
-    tags: [polity:prc, polity:tanzania, polity:mali, name:chen-yi]
+    tags: [polity:prc, polity:tz, polity:ml, name:chen-yi]
   - id: cal.1967-07-10.china-leadership-6
     when: July 10
     date: '1967-07-10'
@@ -1314,7 +1323,7 @@ entries:
     thread: china-wuhan
     also: [china-army]
     c: Wuhan 武漢. A meeting of the heads of the Wuhan Military Region's main units makes all speak with one voice on the line fixed the day before.
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 526. Made public: 2011. To check: Chen Zaidao 陳再道, oral self-criticism, Dec. 1, 1967, in Shishi 史實, ed., *Wenge zhong de jiantaoshu* 《文革中的檢討書》 (Shiying chubanshe 時英出版社, Taipei, 2011), 322 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22a); *Qiu Huizuo huiyilu* 《邱會作回憶錄》 (Xin shiji chubanshe 新世紀出版社, Hong Kong, 2011), 533 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22b). See [[cal.1967-07-09.china-leadership-3]].'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 526. Made public: in Taiwan, Chen Zaidao 陳再道, oral self-criticism, Dec. 1, 1967, in Shishi 史實, ed., *Wenge zhong de jiantaoshu* 《文革中的檢討書》 (Shiying chubanshe 時英出版社, Taipei, 2011), 322 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22a); in Hong Kong, *Qiu Huizuo huiyilu* 《邱會作回憶錄》 (Xin shiji chubanshe 新世紀出版社, 2011), 533 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22b). To check: Chen Zaidao 陳再道, oral self-criticism, Dec. 1, 1967, in Shishi 史實, ed., *Wenge zhong de jiantaoshu* 《文革中的檢討書》 (Shiying chubanshe 時英出版社, Taipei, 2011), 322 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22a); *Qiu Huizuo huiyilu* 《邱會作回憶錄》 (Xin shiji chubanshe 新世紀出版社, Hong Kong, 2011), 533 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22b). See [[cal.1967-07-09.china-leadership-3]].'
     src:
       c: 3ef9ad13
       rows:
@@ -1340,9 +1349,9 @@ entries:
     date: '1967-07-10'
     thread: china-foreign
     also: [china-army, comecon]
-    c: Chen Yi 陈毅 at the banquet of *Hatu* 哈图, military attaché of the Albanian Embassy, for the twenty-fourth anniversary of the Albanian People's Army.
+    c: Chen Yi 陈毅 at the banquet of "Hatu" 哈图, military attaché of the Albanian Embassy, for the twenty-fourth anniversary of the Albanian People's Army.
     n: '[[w.chen-yi-nianpu]], 1193. The words: 晚上 (1193). Names: Chen Yi.'
-    tags: [polity:prc, polity:albania, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:al, name:chen-yi, ok:fields-place]
     time_range:
       - 1967-07-10T11:00Z
       - 1967-07-10T14:00Z
@@ -1421,7 +1430,7 @@ entries:
     also: [middle-east, comecon]
     c: Budapest. Brezhnev leads the Soviet delegation (Kosygin, Ponomarev, Rusakov) to the meeting of the Eastern European parties' and governments' leaders on the Middle East, flying out July 11, 10 a.m.; the talks July 12; back July 13, 3:30 p.m.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 204 (July 11–13). Names: Brezhnev, Kosygin, Ponomarev, Rusakov.'
-    tags: [name:brezhnev-leonid, name:kosygin-aleksei, name:ponomarev-boris-n, polity:ussr, polity:israel, polity:hungary, name:rusakov]
+    tags: [name:brezhnev-leonid, name:kosygin-aleksei, name:ponomarev-boris-n, polity:ussr, polity:il, polity:hu, name:rusakov]
   - id: cal.1967-07-11.china-leadership
     when: July 11
     date: '1967-07-11'
@@ -1454,8 +1463,10 @@ entries:
     date: '1967-07-11'
     thread: china-wuhan
     also: [europe-and-the-alliance-britain]
+    follows:
+      - cal.1967-07-11.china-leadership-2
     c: A responsible official of the Foreign Ministry's West European department summons the British chargé, Hopson, and strongly protests the Hong Kong authorities' unreasonable arrest of Xue Ping, a Xinhua Hong Kong branch reporter, and their steady provocation and persecution of the branch's staff. China asks that the British government make the authorities free those held, apologize in public and promise no repeat.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 166 (July 11, 1967).'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 166 (July 11, 1967). The order: after [[cal.1967-07-11.china-leadership-2]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 166, its order on the page).'
     src:
       c: 0a9fc763
       rows:
@@ -1466,34 +1477,40 @@ entries:
     date: '1967-07-11'
     thread: china-foreign
     also: [korea]
+    follows:
+      - cal.1967-07-11.china-leadership-2
     c: Chen Yi 陈毅 at the reception of "Xuan Junji" 玄峻极, North Korea's Ambassador, for the sixth anniversary of the Sino-Korean Treaty of Friendship, Cooperation and Mutual Assistance.
-    n: '[[w.chen-yi-nianpu]], 1193. Names: Chen Yi.'
+    n: '[[w.chen-yi-nianpu]], 1193. The order: after [[cal.1967-07-11.china-leadership-2]], the printed order alone ([[w.chen-yi-nianpu]], 1193, its order on the page). Names: Chen Yi.'
     tags: [polity:prc, polity:dprk, name:chen-yi, ok:fields-place]
   - id: cal.1967-07-12.civil-disorders
     when: July 12–13
     date: '1967-07-12'
+    time: 1967-07-13T01:30Z
+    time_approx: true
     place: newark
     thread: civil-disorders-newark
     also: [states-and-cities]
-    c: 'Newark.{1} July 12, evening: a Negro cab driver, arrested after a traffic stop, is seen dragged into the Fourth Precinct station; a crowd gathers, rocks and fire bombs.{2} Looting and fires the next night.{3}'
-    n: '[[w.report-of-the-national]], [56–69](https://archive.org/details/reportofnation00unit/page/n84/mode/1up) (Bantam ed.). [[w.califano-triumph-and-tragedy-of]], 209 (the arrest of a cab driver, the rumor, the rioting; Hughes: "criminal insurrection"); [[w.branch-at-canaans-edge]], 630–31 (John Smith; 1,200 jailed, six hundred hurt, twenty-three dead); [[w.bernstein-guns-or-butter]], 418 (26 dead, 1,500 injured); [[w.zelizer-fierce-urgency-of-now]], 273 (the cab driver arrested; the residents of the project across the street); [[w.graham-uncertain-triumph]], 162 (Newark, July 12–17); [[w.white-making-of-the-president-1969]], 202 (July 12: a Negro taxi driver arrested and dragged to a police station; a crowd; a Molotov cocktail; the next night, Thursday, July 13, looting on a larger scale; not the precinct or the traffic stop). To check: [[w.hayden-rebellion-in-newark]]; [[w.mumford-newark]]; [[w.tuttle-how-newark-became-newark]]; [[w.mclaughlin-long-hot-summer-of]]; Kerner, *Report* (n.d.), 60–62 (cited by [[w.branch-at-canaans-edge]], 630); [*New York Times*, July 13, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/13/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 630); Kerner, *Report* (n.d.), 56–59 (cited by [[w.branch-at-canaans-edge]], 630); "Newark''s Mayor Calls in Guard as Riots Spread," [*New York Times*, July 14, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/14/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 630); [*New York Times*, July 15, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/15/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 630); [*New York Times*, July 19, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/19/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 630); Kerner, *Report* (n.d.), 66–69 (cited by [[w.branch-at-canaans-edge]], 630).'
+    c: 'Newark.{1} July 12, evening: a Negro cab driver, arrested after a traffic stop, is seen dragged into the Fourth Precinct station; a crowd gathers, rocks and fire bombs.{2} Looting and fires the next night.{3} The driver is John Smith, by Branch. Shortly after 9:30 p.m. he is seen dragged into the station; upward of 200 gather, several Molotov cocktails break against its wall, and a delegation of citizens and police commanders refutes rumors of lynching.{4} A rumor that the police have beaten the driver to death sweeps the ghetto.{5}'
+    n: '[[w.report-of-the-national]], [56–69](https://archive.org/details/reportofnation00unit/page/n84/mode/1up) (Bantam ed.). [[w.califano-triumph-and-tragedy-of]], 209 (the arrest of a cab driver, the rumor, the rioting; Hughes: "criminal insurrection"); [[w.branch-at-canaans-edge]], 630–31 (John Smith; 1,200 jailed, six hundred hurt, twenty-three dead); [[w.bernstein-guns-or-butter]], 418 (26 dead, 1,500 injured); [[w.zelizer-fierce-urgency-of-now]], 273 (the cab driver arrested; the residents of the project across the street); [[w.graham-uncertain-triumph]], 162 (Newark, July 12–17); [[w.white-making-of-the-president-1969]], 202 (July 12: a Negro taxi driver arrested and dragged to a police station; a crowd; a Molotov cocktail; the next night, Thursday, July 13, looting on a larger scale; not the precinct or the traffic stop); [[w.branch-at-canaans-edge]], 630; [[w.califano-triumph-and-tragedy-of]], 209; [[w.bernstein-guns-or-butter]], 418. To check: [[w.hayden-rebellion-in-newark]]; [[w.mumford-newark]]; [[w.tuttle-how-newark-became-newark]]; [[w.mclaughlin-long-hot-summer-of]]; Kerner, *Report* (n.d.), 60–62 (cited by [[w.branch-at-canaans-edge]], 630); [*New York Times*, July 13, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/13/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 630); Kerner, *Report* (n.d.), 56–59 (cited by [[w.branch-at-canaans-edge]], 630); "Newark''s Mayor Calls in Guard as Riots Spread," [*New York Times*, July 14, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/14/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 630); [*New York Times*, July 15, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/15/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 630); [*New York Times*, July 19, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/19/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 630); Kerner, *Report* (n.d.), 66–69 (cited by [[w.branch-at-canaans-edge]], 630). The time is the first day''s, shortly after 9:30 p.m. ([[w.branch-at-canaans-edge]], 630).'
     src:
-      c: bcca9b03
+      c: a08a3345
       rows:
         - 'https://archive.org/details/reportofnation00unit/page/n84/mode/1up: 1, 2, 3'
-        - 'w.califano-triumph-and-tragedy-of 209: ?'
         - 'w.branch-at-canaans-edge 630–31: ?'
         - 'via x.undated.kerner-report: 1, 2, 3'
         - 'via x.1967-07-13.new-york-times-july-13-1967-2: 1, 2, 3'
         - 'via x.1967-07-14.newarks-mayor-calls-in-guard-as: 1, 2, 3'
         - 'via x.1967-07-15.new-york-times-july-15-1967: 1, 2, 3'
         - 'via x.1967-07-19.new-york-times-july-19-1967: 1, 2, 3'
-        - 'w.bernstein-guns-or-butter 418: 1'
         - 'w.zelizer-fierce-urgency-of-now 273: 2'
         - 'w.graham-uncertain-triumph 162: 1'
         - 'w.white-making-of-the-president-1969 202: ?'
-    tags: [state:nj, city:newark]
+        - 'w.branch-at-canaans-edge 630: 4'
+        - 'w.califano-triumph-and-tragedy-of 209: 5'
+        - 'w.bernstein-guns-or-butter 418: 1, 5'
+    tags: [state:nj, city:newark, ok:note-substance]
     short: Newark
+    time_zone: America/New_York
   - id: cal.1967-07-12.opinion
     when: July 12
     date: '1967-07-12'
@@ -1531,10 +1548,10 @@ entries:
     place: washington
     thread: vietnam-force-levels
     also: [vietnam-program-5]
-    c: 'The Cabinet Room, 1:05–2:38 p.m. McNamara, back from Vietnam, reports: "There is not a military stalemate"; Wheeler: "There is no military stalemate" and "There are no great military problems in sight"; the Chiefs'' request trimmed by 100,000.{1}'
-    n: 'FRUS 1964–68, V, doc. [238](https://history.state.gov/historicaldocuments/frus1964-68v05/d238). [[w.branch-at-canaans-edge]], 629–30; [[w.drea-mcnamara-clifford-and-the-2011]], 141 (McNamara back, ambivalent); [[w.dallek-flawed-giant]], 470–71 (McNamara back July 11, Johnson: "Are we going to be able to win this goddamned war?"; the White House meeting of July 12: McNamara''s recollection of the optimistic briefings in Saigon; Wheeler, "an unbroken series of military successes," "no great military problems in sight," the absence of a stalemate stressed; Katzenbach; not the press statement, the hours, the room, the 100,000 or July 13); [[w.gibbons-u-s-government-and]], IV, 731; [[w.mcnamara-in-retrospect]], ch. 10 at n.9 (Johnson: "Are we going to be able to win this goddamned war?"); [[w.mann-grand-delusion]], 547 (McNamara and Wheeler to Johnson); [[w.berman-lyndon-johnsons-war]], 55 (McNamara: "there is not a military stalemate"); [[w.clifford-counsel-to-the-president-2]], 447 (McNamara: "there is no military stalemate"; Clifford asks whether the war can be won; McNamara: "if we follow the same program we will win the war"; Johnson writes it down); [[w.westmoreland-soldier-reports]], 230 (the July 13 choice of package, on its own entry). Wheeler''s words are FRUS''s (doc. 238); the line as first written had "There is no stalemate." The July 13 scene at the residence and Westmoreland''s account go to the entries of July 13; McNamara''s words to the press are their own entry. To check: Tom Johnson''s notes of the meeting of 2:50 p.m., LBJ Library; Taylor''s memorandum for the record, Taylor Papers, National Defense University; [*New York Times*, July 13, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/13/issue.html) (cited by [[w.gibbons-u-s-government-and]], IV, 731 n.63, 733 n.66); Meeting notes, Cabinet Room, 1:05-2:38 p.m., July 12, 1967, "Literally Eyes Only," Tom Johnson meeting notes, Box 1, LBJ (cited by [[w.branch-at-canaans-edge]], 628); "Joint Chiefs Back Troop Rise Asked by Westmoreland," [*New York Times*, July 3, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/03/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 628). See [[cal.1967-07-07.vietnam]]. Names: McNamara, Wheeler, Johnson, Westmoreland.'
+    c: 'The Cabinet Room, 1:05–2:38 p.m. McNamara, back from Vietnam, reports: "There is not a military stalemate"; Wheeler: "There is no military stalemate" and "There are no great military problems in sight"; the Chiefs'' request trimmed by 100,000.{1} By McNamara''s account, Johnson asks: "Are we going to be able to win this goddamned war?"{2} By Clifford''s account, Clifford asks whether the war can be won; McNamara: "For the first time, I feel that if we follow the same program we will win the war and end the fighting." Johnson writes it down.{3}'
+    n: 'FRUS 1964–68, V, doc. [238](https://history.state.gov/historicaldocuments/frus1964-68v05/d238). [[w.branch-at-canaans-edge]], 629–30; [[w.drea-mcnamara-clifford-and-the-2011]], 141 (McNamara back, ambivalent); [[w.dallek-flawed-giant]], 470–71 (McNamara back July 11, Johnson: "Are we going to be able to win this goddamned war?"; the White House meeting of July 12: McNamara''s recollection of the optimistic briefings in Saigon; Wheeler, "an unbroken series of military successes," "no great military problems in sight," the absence of a stalemate stressed; Katzenbach; not the press statement, the hours, the room, the 100,000 or July 13); [[w.gibbons-u-s-government-and]], IV, 731; [[w.mcnamara-in-retrospect]], ch. 10 at n.9 (Johnson: "Are we going to be able to win this goddamned war?"); [[w.mann-grand-delusion]], 547 (McNamara and Wheeler to Johnson); [[w.berman-lyndon-johnsons-war]], 55 (McNamara: "there is not a military stalemate"); [[w.clifford-counsel-to-the-president-2]], 447 (McNamara: "there is no military stalemate"; Clifford asks whether the war can be won; McNamara: "if we follow the same program we will win the war"; Johnson writes it down); [[w.westmoreland-soldier-reports]], 230 (the July 13 choice of package, on its own entry). Wheeler''s words are FRUS''s (doc. 238); the line as first written had "There is no stalemate." The July 13 scene at the residence and Westmoreland''s account go to the entries of July 13; McNamara''s words to the press are their own entry. [[w.mcnamara-in-retrospect]], ch. 10 at n.9. [[w.clifford-counsel-to-the-president-2]], 447. Check: Dallek, 470, has Johnson ask "Are we going to be able to win this goddamned war?" when McNamara returned on July 11; Dallek''s note (470 n.75) cites McNamara, *In Retrospect*, 283, which puts the question at the report of July 12. To check: Tom Johnson''s notes of the meeting of 2:50 p.m., LBJ Library; Taylor''s memorandum for the record, Taylor Papers, National Defense University; [*New York Times*, July 13, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/13/issue.html) (cited by [[w.gibbons-u-s-government-and]], IV, 731 n.63, 733 n.66); Meeting notes, Cabinet Room, 1:05-2:38 p.m., July 12, 1967, "Literally Eyes Only," Tom Johnson meeting notes, Box 1, LBJ (cited by [[w.branch-at-canaans-edge]], 628); "Joint Chiefs Back Troop Rise Asked by Westmoreland," [*New York Times*, July 3, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/03/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 628). See [[cal.1967-07-07.vietnam]]. Names: McNamara, Wheeler, Johnson, Westmoreland.'
     src:
-      c: 3d64ac75
+      c: 045bbe1c
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d238: 1'
         - 'w.branch-at-canaans-edge 629–30: 1'
@@ -1547,12 +1564,12 @@ entries:
         - 'via w.gibbons-u-s-government-and IV, 731 n.63c: 1'
         - 'w.mann-grand-delusion 547: 1'
         - 'via w.mann-grand-delusion 547 n.17: 1'
-        - 'w.clifford-counsel-to-the-president-2 447: 1'
         - 'via w.clifford-counsel-to-the-president-2 447 n.4: 1'
-        - 'w.mcnamara-in-retrospect ch. 10 at n.9: 1'
         - 'w.berman-lyndon-johnsons-war 55: 1'
         - 'via x.1967-07-12.report-of-the-presidents-meeting-in: 1'
-    tags: [name:mcnamara-robert-s, name:wheeler-earle, name:johnson-lyndon-b, name:westmoreland-william, name:clifford-clark]
+        - 'w.mcnamara-in-retrospect ch. 10 at n.9: 1, 2'
+        - 'w.clifford-counsel-to-the-president-2 447: 1, 3'
+    tags: [name:mcnamara-robert-s, name:wheeler-earle, name:johnson-lyndon-b, name:westmoreland-william, name:clifford-clark, ok:note-substance]
     aliases: [cal.1967-07-12.vietnam-program-5]
   - id: cal.1967-07-12.poverty
     when: July 12
@@ -1658,7 +1675,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 166: all'
         - 'w.chen-yi-nianpu 1193: ?'
-    tags: [polity:prc, polity:algeria, name:chen-yi]
+    tags: [polity:prc, polity:dz, name:chen-yi]
   - id: cal.1967-07-12.vietnam-force-levels-2
     when: July 12
     date: '1967-07-12'
@@ -1779,8 +1796,10 @@ entries:
     when: July 13
     date: '1967-07-13'
     thread: china-mao
+    follows:
+      - cal.1967-07-13.china-leadership-4
     c: 'Mao reads Zhou Enlai''s draft Center notice forbidding the stirring of peasants to enter cities to fight (in Jiangxi and elsewhere some bad men in local armed-forces offices incite peasants into the towns): "do it." He changes "bad men" to "a few comrades whose thinking is not remolded": "not to be called bad men." Issued that day.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 13, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 166 (July 13, 1967; Zhou''s draft Center notice forbidding the stirring of peasants into towns for armed fights; the instruction on statues of Mao); [[w.jianguo-yilai-mao-zedong]], XIX, 119–120 (July 13, 1967; Mao''s note ''Do as proposed'' on Zhou''s draft sent July 13 and his marginal note; the draft''s five articles are in n.1). Made public: 2013. To check: Draft Central Committee notice forbidding the stirring of peasants to enter the cities for armed fights, sent to Mao by Zhou Enlai July 13, 1967, issued the same day: five articles (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 119 n.1). Names: Mao Zedong, Zhou Enlai.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 13, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 166 (July 13, 1967; Zhou''s draft Center notice forbidding the stirring of peasants into towns for armed fights; the instruction on statues of Mao); [[w.jianguo-yilai-mao-zedong]], XIX, 119–120 (July 13, 1967; Mao''s note ''Do as proposed'' on Zhou''s draft sent July 13 and his marginal note; the draft''s five articles are in n.1). Made public: 2013. The order: after [[cal.1967-07-13.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 165–166, 166). To check: Draft Central Committee notice forbidding the stirring of peasants to enter the cities for armed fights, sent to Mao by Zhou Enlai July 13, 1967, issued the same day: five articles (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 119 n.1). Names: Mao Zedong, Zhou Enlai.'
     src:
       c: fd1dd796
       rows:
@@ -1795,7 +1814,7 @@ entries:
     thread: china-wuhan
     also: [china-mao-cr]
     c: 'Afternoon. Mao calls Lin Biao, Zhou Enlai, the Group''s liaison meeting members, Xiao Hua and Yang Chengwu. A year to start; the second year to see the outline and settle the base; the next to end: that is the Cultural Revolution. He proposes going to Hubei and Hunan;{1} to Zhou: go to Wuhan, protect Chen Zaidao.{2} Most think Wuhan''s fighting is grave and no safe place for him. He does not fear disorder; Yang Chengwu will go with him. Wang Dongxing to ready the train; Zheng Weishan to ride with them to talk on Hebei.{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 13, 1967; [[w.macfarquhar-maos-last-revolution]], 206 n.34 (by Quan Yanchi, Yang Chengwu told of the trip at a meeting on the afternoon of July 13); [[w.macfarquhar-maos-last-revolution]], 206 ("On the eve of his departure" Mao to senior PLA officers: do not fear trouble, the more the better; do not open fire; "pustules" are bound to burst); [[w.mao-zedong-zhuan]], VI, ch. 76 n.47 (July 13, afternoon, Mao calls Lin Biao, Zhou Enlai, the members of the Group''s liaison meeting, Xiao Hua and Yang Chengwu: the mass-rousing stage is past: ''the first year opens, the second sees an outline and fixes a base, next year ends: that is the cultural revolution''; he proposes to go to Hubei and Hunan; most of those present oppose his going to Wuhan, where the fighting is grave and safety not assured; Mao: ''I do not fear disorder, I go''; Yang Chengwu to go with him; Wang Dongxing to get the special train ready; Zheng Weishan, deputy commander of the Peking Military Region, to ride on the same train to talk of Hebei; Zhou flies to Wuhan that night to arrange his lodging, n.47). [[w.yang-jisheng-tiandi-fanfu]], I, 324 (July 1967, no day: Mao on the Cultural Revolution, "a year to open, two to see its shape and lay the base, three to wind up," by Li Zuopeng''s account; Wang Li''s has "a year to launch, a year to win, a year to sweep up"); [[w.jian-zhou-enlai]], 575 (Mao tells Lin, Zhou and the Group he will go to Wuhan to see "how the masses are doing there"; Zhou tries to dissuade him for his safety; Mao orders Wang Dongxing to ready his train). Made public: 1997. Check: whether Mao''s words to senior PLA officers "On the eve of his departure" (206) were spoken at this meeting; the book cites a Red Guard print of them (206 n.35). To check: [[w.yanchi-weixing]], 22–31 (cited by [[w.macfarquhar-maos-last-revolution]], 206 n.34b); [[w.mao-zedong-sixiang-wan-n-d]], 319 (cited by [[w.macfarquhar-maos-last-revolution]], 206 n.35); Yang Chengwu 杨成武, account of Mao''s meeting of July 13, 1967, in [[w.zhang-zishen-yang-chengwu-jiangjun-fangtanlu]], 39 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.47); *Li Zuopeng huiyilu* 《李作鵬回憶錄》, 592 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 324 n.20); [[w.li-wang-li-fansi-lu]], 下, 251 (Beixing ed., 2008) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 324 n.20); [[w.yang-chengwu-jiangjun-zishu]], 268–270 (cited by [[w.jian-zhou-enlai]], 575 n.39b). Names: Mao Zedong, Lin Biao, Zhou Enlai, Xiao Hua, Yang Chengwu, Chen Zaidao, Wang Dongxing, Zheng Weishan.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 13, 1967; [[w.macfarquhar-maos-last-revolution]], 206 n.34 (by Quan Yanchi, Yang Chengwu told of the trip at a meeting on the afternoon of July 13); [[w.macfarquhar-maos-last-revolution]], 206 ("On the eve of his departure" Mao to senior PLA officers: do not fear trouble, the more the better; do not open fire; "pustules" are bound to burst); [[w.mao-zedong-zhuan]], VI, ch. 76 n.47 (July 13, afternoon, Mao calls Lin Biao, Zhou Enlai, the members of the Group''s liaison meeting, Xiao Hua and Yang Chengwu: the mass-rousing stage is past: ''the first year opens, the second sees an outline and fixes a base, next year ends: that is the cultural revolution''; he proposes to go to Hubei and Hunan; most of those present oppose his going to Wuhan, where the fighting is grave and safety not assured; Mao: ''I do not fear disorder, I go''; Yang Chengwu to go with him; Wang Dongxing to get the special train ready; Zheng Weishan, deputy commander of the Peking Military Region, to ride on the same train to talk of Hebei; Zhou flies to Wuhan that night to arrange his lodging, n.47). [[w.yang-jisheng-tiandi-fanfu]], I, 324 (July 1967, no day: Mao on the Cultural Revolution, "a year to open, two to see its shape and lay the base, three to wind up," by Li Zuopeng''s account; Wang Li''s has "a year to launch, a year to win, a year to sweep up"); [[w.jian-zhou-enlai]], 575 (Mao tells Lin, Zhou and the Group he will go to Wuhan to see "how the masses are doing there"; Zhou tries to dissuade him for his safety; Mao orders Wang Dongxing to ready his train). Made public: [[w.zhang-zishen-yang-chengwu-jiangjun-fangtanlu]], 39 (1994; marking not seen; Yang Chengwu''s account of this meeting, cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.47). Check: whether Mao''s words to senior PLA officers "On the eve of his departure" (206) were spoken at this meeting; the book cites a Red Guard print of them (206 n.35). Check: if so, Circulated in China: [[w.mao-zedong-sixiang-wan-n-d]], 319 ([Shanghai?], [1968?], as MacFarquhar gives it, 206 n.35). Check: Yang, I, 324, gives Mao''s saying of July 1967, no day, from Li Zuopeng''s memoirs, 592: a year to open, two to see its shape and lay the base, three to wind up; its note 20 gives the other wording, "a year to launch, a year to win, a year to sweep up," as the recollection of "Wang Lide" 王立德, citing Wang Li''s *Fansi lu*, II, 251: the account is Wang Li''s, the name a misprint (page image read). To check: [[w.yanchi-weixing]], 22–31 (cited by [[w.macfarquhar-maos-last-revolution]], 206 n.34b); [[w.mao-zedong-sixiang-wan-n-d]], 319 (cited by [[w.macfarquhar-maos-last-revolution]], 206 n.35); Yang Chengwu 杨成武, account of Mao''s meeting of July 13, 1967, in [[w.zhang-zishen-yang-chengwu-jiangjun-fangtanlu]], 39 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.47); *Li Zuopeng huiyilu* 《李作鵬回憶錄》, 592 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 324 n.20); [[w.li-wang-li-fansi-lu]], 下, 251 (Beixing ed., 2008) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 324 n.20); [[w.yang-chengwu-jiangjun-zishu]], 268–270 (cited by [[w.jian-zhou-enlai]], 575 n.39b). Names: Mao Zedong, Lin Biao, Zhou Enlai, Xiao Hua, Yang Chengwu, Chen Zaidao, Wang Dongxing, Zheng Weishan.'
     src:
       c: 4f011fa4
       rows:
@@ -1806,7 +1825,7 @@ entries:
         - 'via w.mao-zedong-zhuan VI, ch.76 n.47: 1, 3'
         - 'w.yang-jisheng-tiandi-fanfu I, 324: ?'
         - 'w.jian-zhou-enlai 575: ?'
-    tags: [name:mao-zedong, name:lin-biao, name:zhou-enlai, polity:prc, vis:only:prc, name:chen-zaidao, name:wang-dongxing, name:xiao-hua, name:yang-chengwu, name:zheng-weishan]
+    tags: [name:mao-zedong, name:lin-biao, name:zhou-enlai, polity:prc, vis:only:prc, name:chen-zaidao, name:wang-dongxing, name:xiao-hua, name:yang-chengwu, name:zheng-weishan, ok:note-substance]
     time_range:
       - 1967-07-13T04:00Z
       - 1967-07-13T10:00Z
@@ -1818,15 +1837,17 @@ entries:
     thread: china-wuhan
     also: [china-zhou-cr]
     c: 'Zhou Enlai receives the Jiangxi delegates and reads and explains the Center''s Several Decisions on the Jiangxi Question: no small moves on return, no mass meeting to seize and struggle against anyone; armed fights and beating are against Mao Zedong Thought.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165–166 (under July 10, 1967). Made public: 2020. See [[cal.1967-07-10.china-leadership-2]]. Names: Zhou Enlai, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165–166 (under July 10, 1967). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 165–166 (2020; copyright page seen: no 内部 mark). See [[cal.1967-07-10.china-leadership-2]]. To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai, Mao Zedong. Check: whether the 1997 edition prints it; if so, Made public: 1997 (marking not seen).'
     tags: [name:zhou-enlai, name:mao-zedong, polity:prc, vis:only:prc]
   - id: cal.1967-07-13.china-leadership-3
     when: July 13
     date: '1967-07-13'
     thread: china-wuhan
     also: [china-zhou-cr, china-army]
+    follows:
+      - cal.1967-07-13.china-leadership-4
     c: 'Zhou Enlai reviews and signs the State Council''s and Military Commission''s telegram to the military control committee of Plant 221 and the "Prairie Red Rebel Headquarters" and other bodies: stop the armed fight at once, and quickly restore production and normal order.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 166 (July 13, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 166 (July 13, 1967, the item after). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 166 (2020; copyright page seen: no 内部 mark). The order: after [[cal.1967-07-13.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 165–166, 166). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: 1997 (marking not seen).'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-07-13.china-leadership-5
     when: July 13
@@ -2170,7 +2191,7 @@ entries:
     thread: china-wuhan
     also: [china-zhou-cr, china-army]
     c: Zhou Enlai leaves Peking at 2:30 a.m. for Wuhan.{1} On arrival he talks in turn with the heads of the Wuhan Military Region and the Wuhan air force, and in the evening goes to Mao's.{2}
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 166 (July 14, 1967); [[w.macfarquhar-maos-last-revolution]], 206–207 (Zhou leaves at 2:30 a.m. on an air force plane with Li Zuopeng; met by Liu Feng; at air force headquarters sends for Chen Zaidao and Zhong Hanhua; consults Xie Fuzhi, Wang Li, Yu Lijin and Peking Red Guards who flew in from Chongqing at noon; in the evening joins Mao); [[w.mao-zedong-zhuan]], VI, ch. 76 n.50 (Zhou Enlai, who reached Wuhan first, says to Chen Zaidao and Zhong Hanhua: ''before we left Chairman Mao said to me, go to Wuhan, go and protect Chen Zaidao; do not worry''; the day of the remark not given, Chen Zaidao''s account, n.50). [[w.yang-jisheng-tiandi-fanfu]], I, 523 (Zhou flies in that morning, with Li Zuopeng to accompany Mao''s swimming, and lodges at Baihua No. 1; Liu Feng, deputy commander of the Wuhan air force, and its commissar Xiao Qian 蕭前 meet him at Wangjiadun; Chen Zaidao, not told, is displeased); [[w.jian-zhou-enlai]], 575 (Zhou flies from Peking to Wuhan half an hour before Mao leaves, and arranges the chairman''s tour of the city); [[w.dikotter-cultural-revolution]], 149–151 n.5 (Zhou flies to Wuhan on July 14 to pass Peking''s orders on the rebel organizations to the local leaders). Made public: 1997. To check: [[w.yanchi-weixing]], 46 (cited by [[w.macfarquhar-maos-last-revolution]], 207 n.38a); [[w.chen-zaidao-huiyilu]], II, 318 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.50); *Li Zuopeng huiyilu* 《李作鵬回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 2011), 592 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 523 n.7a); Chen Zaidao 陳再道, 〈武漢7·20事件始末〉, in [[w.wenhua-dageming-yanjiu-ziliao]], 514 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 523 n.8); [[w.zhou-enlai-nianpu-1949]], III, 170 (cited by [[w.jian-zhou-enlai]], 575 n.40); [[w.milton-wind-will-not-subside]], 253–258 (cited by [[w.dikotter-cultural-revolution]], 151 n.5a); [[w.robinson-wuhan-incident]], 413–438 (cited by [[w.dikotter-cultural-revolution]], 151 n.5b); Zhang Guanghua, *Zhenshi de huiyi* (2010), 66–69 (cited by [[w.dikotter-cultural-revolution]], 151 n.5c). See [[cal.1967-07-14.china-leadership]]. Names: Zhou Enlai, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 166 (July 14, 1967); [[w.macfarquhar-maos-last-revolution]], 206–207 (Zhou leaves at 2:30 a.m. on an air force plane with Li Zuopeng; met by Liu Feng; at air force headquarters sends for Chen Zaidao and Zhong Hanhua; consults Xie Fuzhi, Wang Li, Yu Lijin and Peking Red Guards who flew in from Chongqing at noon; in the evening joins Mao); [[w.mao-zedong-zhuan]], VI, ch. 76 n.50 (Zhou Enlai, who reached Wuhan first, says to Chen Zaidao and Zhong Hanhua: ''before we left Chairman Mao said to me, go to Wuhan, go and protect Chen Zaidao; do not worry''; the day of the remark not given, Chen Zaidao''s account, n.50). [[w.yang-jisheng-tiandi-fanfu]], I, 523 (Zhou flies in that morning, with Li Zuopeng to accompany Mao''s swimming, and lodges at Baihua No. 1; Liu Feng, deputy commander of the Wuhan air force, and its commissar Xiao Qian 蕭前 meet him at Wangjiadun; Chen Zaidao, not told, is displeased); [[w.jian-zhou-enlai]], 575 (Zhou flies from Peking to Wuhan half an hour before Mao leaves, and arranges the chairman''s tour of the city); [[w.dikotter-cultural-revolution]], 149–151 n.5 (Zhou flies to Wuhan on July 14 to pass Peking''s orders on the rebel organizations to the local leaders). Made public: abroad, [[w.robinson-wuhan-incident]], 413–438 (1971; cited by [[w.dikotter-cultural-revolution]], 151 n.5b); in China, [[w.chen-zaidao-huiyilu]], II, 318 (1991; marking not seen; cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.50). Printed for internal circulation: Chen Zaidao 陳再道, 〈武漢7·20事件始末〉, in [[w.wenhua-dageming-yanjiu-ziliao]], 514 (1988; cited by [[w.yang-jisheng-tiandi-fanfu]], I, 523 n.8). Check: whether Robinson''s pages print Zhou''s flight of July 14; if not, Made public: abroad, [[w.milton-wind-will-not-subside]], 253–258 (1976; cited by [[w.dikotter-cultural-revolution]], 151 n.5a). To check: [[w.yanchi-weixing]], 46 (cited by [[w.macfarquhar-maos-last-revolution]], 207 n.38a); [[w.chen-zaidao-huiyilu]], II, 318 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.50); *Li Zuopeng huiyilu* 《李作鵬回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 2011), 592 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 523 n.7a); [[w.li-wang-li-fansi-lu]], 下, 252 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 523 n.7b); Chen Zaidao 陳再道, 〈武漢7·20事件始末〉, in [[w.wenhua-dageming-yanjiu-ziliao]], 514 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 523 n.8); [[w.zhou-enlai-nianpu-1949]], III, 170 (cited by [[w.jian-zhou-enlai]], 575 n.40); [[w.milton-wind-will-not-subside]], 253–258 (cited by [[w.dikotter-cultural-revolution]], 151 n.5a); [[w.robinson-wuhan-incident]], 413–438 (cited by [[w.dikotter-cultural-revolution]], 151 n.5b); Zhang Guanghua, *Zhenshi de huiyi* (2010), 66–69 (cited by [[w.dikotter-cultural-revolution]], 151 n.5c). See [[cal.1967-07-14.china-leadership]]. Names: Zhou Enlai, Mao Zedong.'
     src:
       c: bef3aa0a
       rows:
@@ -2241,8 +2262,9 @@ entries:
       - cal.1967-07-14.china-leadership-5
       - cal.1967-07-14.china-leadership-7
       - cal.1967-07-14.china-leadership-9
+      - cal.1967-07-14.china-wuhan
     c: Wuhan, late in the evening. Xie Fuzhi and Wang Li, with the Red Guards come with them from Chongqing, go out to read wall posters and visit Hubei University. Crowds greet them with bands and firecrackers; both factions put up slogans.
-    n: '[[w.macfarquhar-maos-last-revolution]], 207–208 ("late on the evening that Mao arrived"); [[w.mao-zedong-zhuan]], VI, ch. 76 (Xie Fuzhi and Wang Li reach Wuhan on the 14th; against Zhou Enlai''s instruction not to appear in public for the time, they go that night to Hubei University and meet a group of rebels, whom they support; next day the rebels hold a great parade welcoming them to settle Wuhan''s question; the book does not give the Red Guards from Chongqing, the wall posters or the slogans). [[w.yang-jisheng-tiandi-fanfu]], I, 523 (Xie Fuzhi, Yu Lijin and Wang Li, with Peking Aeronautics Institute Red Guards, reach Wuhan on the 14th, met at the airport by Li Zuopeng); [[w.yang-jisheng-tiandi-fanfu]], I, 526–527 (late on July 14 Wang Li and Xie Fuzhi read the posters at Hubei University and let out something of the Center''s mind to the crowd; the rebels post welcomes; the schools'' loudspeakers play "Chairman Mao has sent his men," not knowing Mao himself is in Wuhan). After [[cal.1967-07-14.china-leadership-4|Zhou''s arrival]], [[cal.1967-07-14.china-leadership-5|the guesthouse staff]], [[cal.1967-07-14.china-leadership-7|the Chongqing reception]] and [[cal.1967-07-14.china-leadership-9|the accord]]: Xie Fuzhi and Wang Li, passing through Chongqing on the 14th, receive the factions and preside at the accord''s signing ([[w.yang-jisheng-tiandi-fanfu]], I, 495) and reach Wuhan that day (I, 523); Liu Feng meets Zhou''s plane, Zhou sees to the staff before Mao''s arrival, and the walk is "late on the evening that Mao arrived," Liu Feng having gone with Zhou to meet Mao ([[w.macfarquhar-maos-last-revolution]], 207). Made public: 1994. To check: [[w.li-insiders-account-of-the]], 68 (cited by [[w.macfarquhar-maos-last-revolution]], 208 n.40); [[w.shaoguang-failure-of-charisma]], 149–150 (cited by [[w.macfarquhar-maos-last-revolution]], 208 n.41); [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 251 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 523 n.9). Names: Xie Fuzhi, Wang Li.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 207–208 ("late on the evening that Mao arrived"); [[w.mao-zedong-zhuan]], VI, ch. 76 (Xie Fuzhi and Wang Li reach Wuhan on the 14th; against Zhou Enlai''s instruction not to appear in public for the time, they go that night to Hubei University and meet a group of rebels, whom they support; next day the rebels hold a great parade welcoming them to settle Wuhan''s question; the book does not give the Red Guards from Chongqing, the wall posters or the slogans). [[w.yang-jisheng-tiandi-fanfu]], I, 523 (Xie Fuzhi, Yu Lijin and Wang Li, with Peking Aeronautics Institute Red Guards, reach Wuhan on the 14th, met at the airport by Li Zuopeng); [[w.yang-jisheng-tiandi-fanfu]], I, 526–527 (late on July 14 Wang Li and Xie Fuzhi read the posters at Hubei University and let out something of the Center''s mind to the crowd; the rebels post welcomes; the schools'' loudspeakers play "Chairman Mao has sent his men," not knowing Mao himself is in Wuhan). After [[cal.1967-07-14.china-leadership-4|Zhou''s arrival]], [[cal.1967-07-14.china-leadership-5|the guesthouse staff]], [[cal.1967-07-14.china-leadership-7|the Chongqing reception]] and [[cal.1967-07-14.china-leadership-9|the accord]]: Xie Fuzhi and Wang Li, passing through Chongqing on the 14th, receive the factions and preside at the accord''s signing ([[w.yang-jisheng-tiandi-fanfu]], I, 495) and reach Wuhan that day (I, 523); Liu Feng meets Zhou''s plane, Zhou sees to the staff before Mao''s arrival, and the walk is "late on the evening that Mao arrived," Liu Feng having gone with Zhou to meet Mao ([[w.macfarquhar-maos-last-revolution]], 207). Made public: 1994. The order: after [[cal.1967-07-14.china-wuhan]], [[w.macfarquhar-maos-last-revolution]], 207 (in at noon; the walk "late on the evening that Mao arrived"). To check: [[w.li-insiders-account-of-the]], 68 (cited by [[w.macfarquhar-maos-last-revolution]], 208 n.40); [[w.shaoguang-failure-of-charisma]], 149–150 (cited by [[w.macfarquhar-maos-last-revolution]], 208 n.41); [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 251 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 523 n.9). Names: Xie Fuzhi, Wang Li.'
     src:
       c: ded9de41
       rows:
@@ -2250,7 +2272,7 @@ entries:
         - 'w.mao-zedong-zhuan VI, ch. 76: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 523: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 526–527: ?'
-    tags: [polity:prc, name:xie-fuzhi, vis:only:prc, name:wang-li]
+    tags: [polity:prc, name:xie-fuzhi, vis:only:prc, name:wang-li, ok:note-substance]
     time_range:
       - 1967-07-14T14:00Z
       - 1967-07-14T16:00Z
@@ -2313,6 +2335,19 @@ entries:
         - 'w.yang-jisheng-tiandi-fanfu II, 1076: all'
         - 'via w.yang-jisheng-tiandi-fanfu II, 1076 n.19: all'
     tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:chen-zaidao]
+  - id: cal.1967-07-14.china-wuhan
+    when: July 14
+    date: '1967-07-14'
+    time: 1967-07-14T04:00Z
+    time_approx: true
+    place: wuhan
+    thread: china-wuhan
+    follows:
+      - cal.1967-07-14.china-leadership-9
+    c: Wuhan 武漢, about noon. Xie Fuzhi, Yu Lijin and Wang Li, the Center's investigating group, arrive from Chongqing with Red Guards of the Peking Aeronautics Institute; Li Zuopeng, come ahead, meets them at the airport.
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 523 (on the 14th; met at the airport by Li Zuopeng); [[w.macfarquhar-maos-last-revolution]], 207 (the Peking Red Guards fly in at noon from Chongqing). The time is MacFarquhar''s, of the Red Guards who came with them. The order: after [[cal.1967-07-14.china-leadership-9]], [[w.yang-jisheng-tiandi-fanfu]], I, 495 (the accord signed at Chongqing before they leave). Made public: 2001 ([[w.li-wang-li-fansi-lu]]). To check: [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 251 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 523 n.9). Names: Xie Fuzhi, Yu Lijin, Wang Li, Li Zuopeng.'
+    tags: [polity:prc, vis:only:prc, name:xie-fuzhi, name:yu-lijin, name:wang-li, name:li-zuopeng]
+    time_zone: Asia/Shanghai
   - id: cal.1967-07-15.war-opposition
     when: July 15
     date: '1967-07-15'
@@ -2543,15 +2578,15 @@ entries:
     place: wuhan
     thread: china-wuhan
     also: [china-mao-cr]
-    c: 'Wuhan 武漢, the East Lake guesthouse. Mao calls a meeting to hear Zhou Enlai 周恩來 on Wuhan, Yang Chengwu 楊成武, Wang Dongxing 汪東興, Xie Fuzhi 謝富治, Yu Lijin 余立金, Wang Li 王力 and Li Zuopeng 李作鵬 present: rehabilitate the Workers'' Headquarters, free Zhu Hongxia and the other rebel heads; the Military Region to support both sides, not sit with the Million Heroes; the two sides to agree and declare their alliance; admit the error of direction and line in supporting the left; "the army must own its errors fast and mend them fast."'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 524; [[w.jian-zhou-enlai]], 575 (Mao and Zhou hear Xie Fuzhi and Wang Li over two days; Mao: first "rehabilitate the reputation of the Workers'' Headquarters," the Million Heroes too a lawful mass body, the two to stop fighting; Chen Zaidao and Zhong Hanhua to change toward the Workers'' Headquarters and own serious mistakes; both factions "now are trying to use my name"). Made public: 2011. To check: *Li Zuopeng huiyilu* 《李作鵬回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 2011), 592–593 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 524 n.11). Names: Zhou Enlai, Xie Fuzhi, Li Zuopeng, Mao Zedong, Yang Chengwu, Yu Lijin, Wang Li.'
+    c: 'Wuhan 武漢, the East Lake guesthouse. Mao calls a meeting to hear Zhou Enlai 周恩來 on Wuhan, Yang Chengwu 楊成武, Wang Dongxing 汪東興, Xie Fuzhi 謝富治, Yu Lijin 余立金, Wang Li 王力 and Li Zuopeng 李作鵬 present: rehabilitate the Workers'' Headquarters, free Zhu Hongxia and the other rebel heads; the Military Region to support both sides, not sit with the Million Heroes; the two sides to agree and declare their alliance; admit the error of direction and line in supporting the left; "the army must own its errors fast and mend them fast."{1} By Jian, Chen Zaidao and Zhong Hanhua are to change toward the Workers'' Headquarters and own serious mistakes; Mao: both factions "now are trying to use my name."{2}'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 524; [[w.jian-zhou-enlai]], 575 (Mao and Zhou hear Xie Fuzhi and Wang Li over two days; Mao: first "rehabilitate the reputation of the Workers'' Headquarters," the Million Heroes too a lawful mass body, the two to stop fighting; Chen Zaidao and Zhong Hanhua to change toward the Workers'' Headquarters and own serious mistakes; both factions "now are trying to use my name"); [[w.jian-zhou-enlai]], 575. Made public: 2011. To check: *Li Zuopeng huiyilu* 《李作鵬回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 2011), 592–593 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 524 n.11). Names: Zhou Enlai, Xie Fuzhi, Li Zuopeng, Mao Zedong, Yang Chengwu, Yu Lijin, Wang Li, Chen Zaidao, Zhong Hanhua.'
     src:
-      c: 551a236f
+      c: 9d7cf4d8
       rows:
-        - 'w.yang-jisheng-tiandi-fanfu I, 524: all'
-        - 'via w.yang-jisheng-tiandi-fanfu I, 524 n.11: all'
-        - 'w.jian-zhou-enlai 575: ?'
-    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:xie-fuzhi, name:li-zuopeng, name:mao-zedong, name:wang-li, name:yang-chengwu, name:yu-lijin]
+        - 'w.yang-jisheng-tiandi-fanfu I, 524: 1'
+        - 'via w.yang-jisheng-tiandi-fanfu I, 524 n.11: 1'
+        - 'w.jian-zhou-enlai 575: 2'
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:xie-fuzhi, name:li-zuopeng, name:mao-zedong, name:wang-li, name:yang-chengwu, name:yu-lijin, name:chen-zaidao, name:zhong-hanhua, ok:note-substance]
   - id: cal.1967-07-16.china-leadership-4
     when: July 16
     date: '1967-07-16'
@@ -2727,7 +2762,7 @@ entries:
     also: [middle-east]
     c: Moscow. Boumediene, chairman of Algeria's Revolutionary Council, and Arif, President of Iraq. Brezhnev meets them July 17, 5:35 p.m.; negotiates with them in the Kremlin, 8 p.m. to 1 a.m., and July 18, 10 to 1, Kosygin, Ponomarev and Grechko with him; sees them off July 18, 3 p.m.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 205–206 (July 17–19). Names: Brezhnev, Boumediene, Arif.'
-    tags: [name:brezhnev-leonid, name:boumediene-houari, name:arif-abdul-salam-muhammad, polity:ussr, polity:algeria, polity:iraq, polity:iran]
+    tags: [name:brezhnev-leonid, name:boumediene-houari, name:arif-abdul-salam-muhammad, polity:ussr, polity:dz, polity:iq, polity:ir]
   - id: cal.1967-07-17.china-leadership
     when: July 17
     date: '1967-07-17'
@@ -2814,6 +2849,19 @@ entries:
     c: 'The Peking Aeronautics Institute''s 北京航空学院 "preparatory group for struggling Peng Dehuai" 北航"斗彭德怀筹备组" to Qi Benyu 戚本禹, by letter: the material he sent has come but is too abstract; with the Geology Institute 地质学院 they plan a small meeting on Thursday and a big one on Sunday; they ask written leave, to get material soon, without which a struggle meeting is hard to hold.'
     n: '[[w.peng-dehuai-nianpu]], 806. The nianpu''s note: the material Qi Benyu had the Peng Dehuai case group give the Red Guards of the two institutes (806 n.1). Made public: 1998. Names: Peng Dehuai, Qi Benyu.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai, name:qi-benyu]
+  - id: cal.1967-07-17.china-wuhan
+    when: July 17
+    date: '1967-07-17'
+    place: peking
+    thread: china-wuhan
+    c: Peking, the Great Hall of the People, evening. Jiang Qing, Kang Sheng, Chen Boda, Qi Benyu and others meet and decide to struggle against Liu Shaoqi, Deng Xiaoping, and Tao Zhu and his wife.
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1937–38. The words: 晚 (1937). Made public: 2009. Names: Jiang Qing, Kang Sheng, Chen Boda, Qi Benyu, Liu Shaoqi, Deng Xiaoping, Tao Zhu.'
+    tags: [polity:prc, vis:only:prc, name:jiang-qing, name:kang-sheng, name:chen-boda, name:qi-benyu, name:liu-shaoqi, name:deng-xiaoping, name:tao-zhu]
+    time_range:
+      - 1967-07-17T11:00Z
+      - 1967-07-17T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1967-07-18.conservation
     when: July 18
     date: '1967-07-18'
@@ -2937,7 +2985,7 @@ entries:
     thread: china-wuhan
     also: [china-zhou-cr, china-army]
     c: 'Zhou Enlai sums up the meeting of the Wuhan Military Region''s heads: he affirms the Region''s work and proposes that Chen Zaidao and Zhong Hanhua admit of their own accord an error of direction and line in supporting the Left, the self-criticism meant to protect them, not to down them.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 166 (under July 15, 1967); [[w.yang-jisheng-tiandi-fanfu]], I, 524–525 (the afternoon of July 18, to the Military Region''s division and second-level department heads: the Feb. 8 Statement wrong in views but right in its direction of seizure; the Million Heroes the armed department''s and the Zhuaban''s, its mobilization order of June 8 a city-wide counterattack; eight points: the Region to admit of itself its errors of direction and line, above all dissolving the Workers'' Headquarters, and rehabilitate it; the "three steel" and "three new" the left and the core of the alliance; no mass body to be banned, even conservative; the Million Heroes conservative; no peasants into the towns; Yang Chengwu took Zhou''s outline to Mao the night of the 17th and Mao returned it, "agreed, let him speak"; Chen Zaidao, angry: "Zhou the bearded, what is so great about you ... if the Chairman truly signed your outline, we carry it out"; Zhou bangs the table: "do not think we can do nothing with you"); [[w.jian-zhou-enlai]], 575 (Zhou urges Chen and Zhong to come out for the "leftist workers": if they do, Mao will not purge them); [[w.teiwes-tragedy-of-lin-biao]], 82 (Mao, in Wuhan about a week before the 20th, holds that the Military Region has committed very serious mistakes in failing to support the left, which Zhou conveys to Chen Zaidao on the 18th; Chen will not admit errors of direction). Made public: 2020. To check: Zhou Enlai 周恩來, speech to the Wuhan Military Region''s and Hubei Military District''s cadres, July 18, 1967, in the *Wenku* (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 525 n.16a); [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 252–253 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 525 n.16b); [[w.yanchi-weixing]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 525 n.17); Zhang Jiancheng 張建成, *Suiyue liuhen: Wuhan shuidian xueyuan wenge qinliji* 《歲月留痕——武漢水電學院文革親歷記》 (Zhongguo wenhua chuanbo chubanshe 中國文化傳播出版社, 2014), 183 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 525 n.18); Zhou''s speech at the conference of officers above division level in the Hubei Military Command, July 18, 1967, in [[w.song-yongyi-zhongguo-wenhua-dageming-wenku]] (cited by [[w.jian-zhou-enlai]], 575 n.42a); [[w.zhou-enlai-nianpu-1949]], III, 170 (cited by [[w.jian-zhou-enlai]], 575 n.42b); [[w.gao-wenhua-dageming-shinian-shi]], 261–263 (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51a); [[w.harding-chinese-state-in-crisis-1991]], 181–182 (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51b); Wang Li''s notebook recording Mao''s comments, which he showed to radical groups in Wuhan, July 1967, as Teiwes and Sun report it (by Ye Yonglie and Chen Zaidao) (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51c); the Party Center''s conclusion, after fifteen years of investigation, exonerating Wang Li of wrongdoing in the Wuhan incident, as Teiwes and Sun report it (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51d); [[w.ye-yonglie-zhonggong-shenmi-zhangquanzhe]], 242 (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51e); [[w.zaidao-haojie-zhongde-yi-mu]], 61 (cited as "Huodong zhongde yimu") (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51f). See [[cal.1967-07-15.china-leadership]]. Names: Zhou Enlai, Chen Zaidao, Zhong Hanhua.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 166 (under July 15, 1967); [[w.yang-jisheng-tiandi-fanfu]], I, 524–525 (the afternoon of July 18, to the Military Region''s division and second-level department heads: the Feb. 8 Statement wrong in views but right in its direction of seizure; the Million Heroes the armed department''s and the Zhuaban''s, its mobilization order of June 8 a city-wide counterattack; eight points: the Region to admit of itself its errors of direction and line, above all dissolving the Workers'' Headquarters, and rehabilitate it; the "three steel" and "three new" the left and the core of the alliance; no mass body to be banned, even conservative; the Million Heroes conservative; no peasants into the towns; Yang Chengwu took Zhou''s outline to Mao the night of the 17th and Mao returned it, "agreed, let him speak"; Chen Zaidao, angry: "Zhou the bearded, what is so great about you ... if the Chairman truly signed your outline, we carry it out"; Zhou bangs the table: "do not think we can do nothing with you"); [[w.jian-zhou-enlai]], 575 (Zhou urges Chen and Zhong to come out for the "leftist workers": if they do, Mao will not purge them); [[w.teiwes-tragedy-of-lin-biao]], 82 (Mao, in Wuhan about a week before the 20th, holds that the Military Region has committed very serious mistakes in failing to support the left, which Zhou conveys to Chen Zaidao on the 18th; Chen will not admit errors of direction). Made public: abroad, [[w.teiwes-tragedy-of-lin-biao]], 82 (1996; Zhou''s conveying to Chen Zaidao on the 18th that the Region erred); in China, [[w.zhou-enlai-nianpu-1949]], III, 170 (1997; marking not seen; cited by [[w.jian-zhou-enlai]], 575 n.42b). To check: Zhou Enlai 周恩來, speech to the Wuhan Military Region''s and Hubei Military District''s cadres, July 18, 1967, in the *Wenku* (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 525 n.16a); [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 252–253 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 525 n.16b); [[w.yanchi-weixing]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 525 n.17); Zhang Jiancheng 張建成, *Suiyue liuhen: Wuhan shuidian xueyuan wenge qinliji* 《歲月留痕——武漢水電學院文革親歷記》 (Zhongguo wenhua chuanbo chubanshe 中國文化傳播出版社, 2014), 183 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 525 n.18); Zhou''s speech at the conference of officers above division level in the Hubei Military Command, July 18, 1967, in [[w.song-yongyi-zhongguo-wenhua-dageming-wenku]] (cited by [[w.jian-zhou-enlai]], 575 n.42a); [[w.zhou-enlai-nianpu-1949]], III, 170 (cited by [[w.jian-zhou-enlai]], 575 n.42b); [[w.gao-wenhua-dageming-shinian-shi]], 261–263 (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51a); [[w.harding-chinese-state-in-crisis-1991]], 181–182 (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51b); Wang Li''s notebook recording Mao''s comments, which he showed to radical groups in Wuhan, July 1967, as Teiwes and Sun report it (by Ye Yonglie and Chen Zaidao) (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51c); the Party Center''s conclusion, after fifteen years of investigation, exonerating Wang Li of wrongdoing in the Wuhan incident, as Teiwes and Sun report it (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51d); [[w.ye-yonglie-zhonggong-shenmi-zhangquanzhe]], 242 (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51e); [[w.zaidao-haojie-zhongde-yi-mu]], 61 (cited as "Huodong zhongde yimu") (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51f). See [[cal.1967-07-15.china-leadership]]. Names: Zhou Enlai, Chen Zaidao, Zhong Hanhua. Check: whether the 1997 edition, III, 170, prints Zhou''s summing-up of July 18; the 2020 edition places it under July 15. Check: whether [[w.gao-wenhua-dageming-shinian-shi]], 261–263 (1986), cited by Teiwes (82 n.51a) for the delegation''s part, tells of Zhou''s summing-up, and whether that printing was open; if both, in China, Made public: 1986.'
     src:
       c: f1ef791f
       rows:
@@ -2960,15 +3008,18 @@ entries:
     date: '1967-07-18'
     place: peking
     thread: china-wuhan
-    c: While Zhou Enlai is away from Peking, Jiang Qing, Kang Sheng and Chen Boda stir rebels to seize and struggle against Liu Shaoqi, Deng Xiaoping and Tao Zhu and their wives, and raid their homes.{1}
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 167 (July 18, 1967); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 657 (July 18, 1967; the book says Jiang Qing, Kang Sheng and Chen Boda, while Mao is away from Peking, organize a meeting to struggle against Liu and his wife, with raids on the house and personal persecution; before being dragged to the meeting Liu says to Wang Guangmei, "Fortunately in history it is the people who write"; after the meeting he is separated from his family, held alone and loses freedom of movement); [[w.deng-xiaoping-nianpu-1904]], III, 1937–1938 (July 17, 1967; evening, 晚; Jiang Qing, Kang Sheng, Chen Boda, Qi Benyu and others meet at the Great Hall of the People and decide to struggle against Liu Shaoqi, Deng Xiaoping, Tao Zhu and Tao''s wife (the nianpu: Tao Zhu and his wife; Liu and Deng, with their wives, in the calendar''s entry); on July 18, in the small hours, Qi Benyu calls some Zhongnanhai people to a meeting at the Great Hall to arrange face-to-face struggle against Liu, Deng and Tao Zhu). Made public: 1996. Names: Zhou Enlai, Jiang Qing, Kang Sheng, Chen Boda, Liu Shaoqi, Deng Xiaoping, Tao Zhu.'
+    follows:
+      - cal.1967-07-18.china-wuhan
+      - cal.1967-07-18.china-leadership-4
+    c: 'While Zhou Enlai is away from Peking, Jiang Qing, Kang Sheng and Chen Boda stir rebels to seize and struggle against Liu Shaoqi, Deng Xiaoping and Tao Zhu and their wives, and raid their homes.{1} Liu Shaoqi, before he is dragged to the meeting, says to Wang Guangmei: "Fortunately history is written by the people."{2}'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 167 (July 18, 1967); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 657 (July 18, 1967; the book says Jiang Qing, Kang Sheng and Chen Boda, while Mao is away from Peking, organize a meeting to struggle against Liu and his wife, with raids on the house and personal persecution; before being dragged to the meeting Liu says to Wang Guangmei, "Fortunately in history it is the people who write"; after the meeting he is separated from his family, held alone and loses freedom of movement); [[w.deng-xiaoping-nianpu-1904]], III, 1937–1938 (July 17, 1967; evening, 晚; Jiang Qing, Kang Sheng, Chen Boda, Qi Benyu and others meet at the Great Hall of the People and decide to struggle against Liu Shaoqi, Deng Xiaoping, Tao Zhu and Tao''s wife (the nianpu: Tao Zhu and his wife; Liu and Deng, with their wives, in the calendar''s entry); on July 18, in the small hours, Qi Benyu calls some Zhongnanhai people to a meeting at the Great Hall to arrange face-to-face struggle against Liu, Deng and Tao Zhu); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 657. Made public: 1996. The order: after [[cal.1967-07-18.china-wuhan]], [[w.deng-xiaoping-nianpu-1904]], III, 1938 (the small hours'' meeting arranges the struggle). The order: after [[cal.1967-07-18.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 166, 167). Names: Zhou Enlai, Jiang Qing, Kang Sheng, Chen Boda, Liu Shaoqi, Deng Xiaoping, Tao Zhu, Wang Guangmei.'
     src:
-      c: 4e86bfc6
+      c: c9833ba0
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 167: ?'
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 657: ?'
         - 'w.deng-xiaoping-nianpu-1904 III, 1937–1938: 1'
-    tags: [name:zhou-enlai, name:jiang-qing, name:kang-sheng, name:chen-boda, name:liu-shaoqi, name:deng-xiaoping, name:tao-zhu, polity:prc, vis:only:prc]
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 657: 2'
+    tags: [name:zhou-enlai, name:jiang-qing, name:kang-sheng, name:chen-boda, name:liu-shaoqi, name:deng-xiaoping, name:tao-zhu, polity:prc, vis:only:prc, name:wang-guangmei, ok:note-substance]
   - id: cal.1967-07-18.china-leadership-3
     when: July 18
     date: '1967-07-18'
@@ -2978,9 +3029,11 @@ entries:
       - peking
     thread: china-wuhan
     also: [china-zhou-cr, china-mao-cr]
+    follows:
+      - cal.1967-07-18.china-wuhan-2
     c: Zhou Enlai, after the evening meeting at Mao's, flies back to Peking at 11:30 p.m.{1}
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 167 (July 18, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 209 (Zhou leaves for Peking at eleven); [[w.yang-jisheng-tiandi-fanfu]], I, 526 (Zhou flies back to Peking at 11:30 p.m., having again charged the Wuhan air force with Mao''s safety, its deputy commander Liu Feng and commissar Xiao Qian, not its commander Fu Chuanzuo 傅傳作, called "He Long''s man"); [[w.jian-zhou-enlai]], 575 (Zhou, believing the crisis nearly settled, flies back to Peking that evening); [[w.dikotter-cultural-revolution]], 150–151 n.5 (Zhou flies back to Peking, believing the crisis resolved); [[w.macfarquhar-maos-last-revolution]], 209. Made public: 1989. To check: [[w.zaidao-haojie-zhongde-yi-mu]], 74–79 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.44a); [[w.shaoguang-failure-of-charisma]], 152–153 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.44d); *Li Zuopeng huiyilu* 《李作鵬回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 2011), 594 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.21a); [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 253 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.21b). See [[cal.1967-07-18.china-leadership]]. Names: Zhou Enlai, Mao Zedong.'
-    tags: [name:zhou-enlai, name:mao-zedong, polity:prc, vis:only:prc]
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 167 (July 18, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 209 (Zhou leaves for Peking at eleven); [[w.yang-jisheng-tiandi-fanfu]], I, 526 (Zhou flies back to Peking at 11:30 p.m., having again charged the Wuhan air force with Mao''s safety, its deputy commander Liu Feng and commissar Xiao Qian, not its commander Fu Chuanzuo 傅傳作, called "He Long''s man"); [[w.jian-zhou-enlai]], 575 (Zhou, believing the crisis nearly settled, flies back to Peking that evening); [[w.dikotter-cultural-revolution]], 150–151 n.5 (Zhou flies back to Peking, believing the crisis resolved); [[w.macfarquhar-maos-last-revolution]], 209. Made public: 1989. The order: after [[cal.1967-07-18.china-wuhan-2]], [[w.yang-jisheng-tiandi-fanfu]], I, 526 ("臨行前"). To check: [[w.zaidao-haojie-zhongde-yi-mu]], 74–79 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.44a); [[w.shaoguang-failure-of-charisma]], 152–153 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.44d); *Li Zuopeng huiyilu* 《李作鵬回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 2011), 594 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.21a); [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 253 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.21b). See [[cal.1967-07-18.china-leadership]]. Names: Zhou Enlai, Mao Zedong.'
+    tags: [name:zhou-enlai, name:mao-zedong, polity:prc, vis:only:prc, ok:note-substance]
     variants:
       - unit: '1'
         witness: w.macfarquhar-maos-last-revolution
@@ -3007,7 +3060,7 @@ entries:
     follows:
       - cal.1967-07-18.china-leadership-3
     c: Xie Fuzhi takes his group, late at night, to a rebel headquarters at the Wuhan Institute of Hydroelectric Engineering with the news that the Military Region will climb down.
-    n: '[[w.macfarquhar-maos-last-revolution]], 209 ("Despite the lateness of the hour"); [[w.yang-jisheng-tiandi-fanfu]], I, 528 (that night Xie Fuzhi 謝富治 and Wang Li 王力, straight from seeing Zhou off at the airport, speak to thousands of the rebels who have fled there: the Region''s direction in supporting the left wrong; the Workers'' Headquarters to be rehabilitated; the "three steel," "three new" and the Third Headquarters the left; the Million Heroes conservative). Made public: 1989. Check: whether Wang Li gave the "four points" at the Institute: Xu Hailiang, present, and the Million Heroes'' heads say he did not; Wang denied it to the Center; Jin Chunming, who heard the tape, found the talk inflammatory (I, 528 n.26, n.28). To check: [[w.zaidao-haojie-zhongde-yi-mu]], 74–79 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.44a); [[w.li-insiders-account-of-the]], 71 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.44b); [[w.ke-wenhua-dageming-zhongde-renmin]], 49 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.44c); [[w.shaoguang-failure-of-charisma]], 152–153 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.44d); Xu Hailiang 徐海亮, in *Wenhua dageming: lishi zhenxiang he jiti jiyi* (2010) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.26); Ronggen 榮根, 〈武漢「7•20」事件40周年——「百萬雄師」頭頭俞文斌、章迪傑等採訪記〉 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.25); Zhonggong Wuhan shiwei dangshi bangongshi, *Wuhan "wenhua dageming" shiqi dashiji* 《武漢「文化大革命」時期大事記》 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.27a); Chen Zaidao 陳再道, 〈武漢7·20事件始末〉, in [[w.wenhua-dageming-yanjiu-ziliao]], 515 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.27b); Bu Weihua 卜偉華, *Zalan jiu shijie: wenhua dageming de dongluan yu haojie* 《砸爛舊世界——文化大革命的動亂與浩劫》 (Chinese University Press, Hong Kong, 2008), 533 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.27c); Jin Chunming 金春明 to Yang Jisheng and Wang Youqin, July 10, 2011 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.28); Zhang Jiancheng 張建成, *Suiyue liuhen: Wuhan shuidian xueyuan wenge qinliji* 《歲月留痕——武漢水電學院文革親歷記》 (Zhongguo wenhua chuanbo chubanshe 中國文化傳播出版社, 2014), 184 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.29). See [[cal.1967-07-18.china-leadership]]. Names: Xie Fuzhi.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 209 ("Despite the lateness of the hour"); [[w.yang-jisheng-tiandi-fanfu]], I, 528 (that night Xie Fuzhi 謝富治 and Wang Li 王力, straight from seeing Zhou off at the airport, speak to thousands of the rebels who have fled there: the Region''s direction in supporting the left wrong; the Workers'' Headquarters to be rehabilitated; the "three steel," "three new" and the Third Headquarters the left; the Million Heroes conservative). Made public: [[w.zaidao-haojie-zhongde-yi-mu]], 74–79 (1989; marking not seen; cited by [[w.macfarquhar-maos-last-revolution]], 210 n.44a). Printed for internal circulation: [[w.wenhua-dageming-yanjiu-ziliao]], 515 (1988; Chen Zaidao, 〈武漢7·20事件始末〉, which names Xie and Wang''s doings that evening as the fuse of the July 20 incident; cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.27b). Check: whether Wang Li gave the "four points" at the Institute: Xu Hailiang, present, and the Million Heroes'' heads say he did not; Wang denied it to the Center; Jin Chunming, who heard the tape, found the talk inflammatory (I, 528 n.26, n.28). To check: [[w.zaidao-haojie-zhongde-yi-mu]], 74–79 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.44a); [[w.li-insiders-account-of-the]], 71 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.44b); [[w.ke-wenhua-dageming-zhongde-renmin]], 49 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.44c); [[w.shaoguang-failure-of-charisma]], 152–153 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.44d); Xu Hailiang 徐海亮, in *Wenhua dageming: lishi zhenxiang he jiti jiyi* (2010) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.26); Ronggen 榮根, 〈武漢「7•20」事件40周年——「百萬雄師」頭頭俞文斌、章迪傑等採訪記〉 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.25); Zhonggong Wuhan shiwei dangshi bangongshi, *Wuhan "wenhua dageming" shiqi dashiji* 《武漢「文化大革命」時期大事記》 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.27a); Chen Zaidao 陳再道, 〈武漢7·20事件始末〉, in [[w.wenhua-dageming-yanjiu-ziliao]], 515 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.27b); Bu Weihua 卜偉華, *Zalan jiu shijie: wenhua dageming de dongluan yu haojie* 《砸爛舊世界——文化大革命的動亂與浩劫》 (Chinese University Press, Hong Kong, 2008), 533 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.27c); Jin Chunming 金春明 to Yang Jisheng and Wang Youqin, July 10, 2011 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.28); Zhang Jiancheng 張建成, *Suiyue liuhen: Wuhan shuidian xueyuan wenge qinliji* 《歲月留痕——武漢水電學院文革親歷記》 (Zhongguo wenhua chuanbo chubanshe 中國文化傳播出版社, 2014), 184 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.29). See [[cal.1967-07-18.china-leadership]]. Names: Xie Fuzhi. Check: whether Chen Zaidao''s pp. 74–79 (1989) tell of the visit to the Institute; MacFarquhar''s n.44 sits on p. 210. Check: the year and kind of [[w.ke-wenhua-dageming-zhongde-renmin]], also in n.44 (1989 by its card, 1988 by Chen Jian); if an open printing of 1988 that tells of the visit, Made public: 1988.'
     src:
       c: 0e8d7840
       rows:
@@ -3100,6 +3153,34 @@ entries:
     c: 'Peking 北京. A guard officer of the Peking Garrison 北京卫戍区 goes to the Aeronautics Institute and gives Han Aijing 韩爱晶 Zhou Enlai''s 周恩来 instruction, to be passed on to the meeting: Peng Dehuai 彭德怀 may be criticized, but no "jet plane," no forced confessions believed, no parading in the streets; struggle by words, not by force.'
     n: '[[w.peng-dehuai-nianpu]], 806. Made public: 1998. Names: Zhou Enlai, Peng Dehuai, Han Aijing.'
     tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:peng-dehuai, name:han-aijing]
+  - id: cal.1967-07-18.china-wuhan
+    when: July 18
+    date: '1967-07-18'
+    place: peking
+    thread: china-wuhan
+    c: Peking, the Great Hall of the People, the small hours. Qi Benyu calls some of the Zhongnanhai offices' people to a meeting and arranges face-to-face struggle against Liu Shaoqi, Deng Xiaoping and Tao Zhu.
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1938. The words: 凌晨 (1938). Made public: 2009. See [[cal.1967-07-17.china-wuhan]]. Names: Qi Benyu, Liu Shaoqi, Deng Xiaoping, Tao Zhu.'
+    tags: [polity:prc, vis:only:prc, name:qi-benyu, name:liu-shaoqi, name:deng-xiaoping, name:tao-zhu]
+    time_range:
+      - 1967-07-17T16:00Z
+      - 1967-07-17T22:00Z
+    time_band: predawn
+    time_zone: Asia/Shanghai
+  - id: cal.1967-07-18.china-wuhan-2
+    when: July 18
+    date: '1967-07-18'
+    place: wuhan
+    thread: china-wuhan
+    also: [china-zhou-cr]
+    follows:
+      - cal.1967-07-18.china-leadership
+    c: 'Wuhan 武漢. Zhou Enlai, before leaving, again charges the Wuhan air force with Mao''s safety: its deputy commander Liu Feng and its commissar Xiao Qian, not its commander Fu Chuanzuo, said to be "He Long''s man."'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 526. The words: 臨行前 (I, 526), after the meeting that ran to 9:30 and before his flight at 11:30. The order: after [[cal.1967-07-18.china-leadership]], the same page. Made public: 2001 ([[w.li-wang-li-fansi-lu]]). To check: *Li Zuopeng huiyilu* 《李作鵬回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 2011), 594 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.21a). See [[cal.1967-07-14.china-leadership-4]]. Names: Zhou Enlai, Liu Feng, Fu Chuanzuo, He Long.'
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:liu-feng, name:fu-chuanzuo, name:he-long]
+    time_range:
+      - 1967-07-18T13:30Z
+      - 1967-07-18T15:30Z
+    time_zone: Asia/Shanghai
   - id: cal.1967-07-19.civil-disorders
     when: July 19
     date: '1967-07-19'
@@ -3275,7 +3356,7 @@ entries:
       c: f2969d7b
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 166: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1967-07-19.china-leadership-2
     when: July 19
     date: '1967-07-19'
@@ -3425,9 +3506,9 @@ entries:
     time_approx: true
     place: peking
     thread: china-foreign
-    c: Chen Yi 陈毅 at the Capital Airport 首都机场, Peking 北京, to welcome 于民生, Xinhua's 新华社 correspondent at Rangoon, back from Burma after his expulsion.
+    c: Chen Yi 陈毅 at the Capital Airport 首都机场, Peking 北京, to welcome Yu Minsheng 于民生, Xinhua's 新华社 correspondent at Rangoon, back from Burma after his expulsion.
     n: '[[w.chen-yi-nianpu]], 1193. The words: 下午8时许 (1193). Names: Chen Yi.'
-    tags: [polity:prc, polity:burma, name:chen-yi]
+    tags: [polity:prc, polity:bu, name:chen-yi]
     time_zone: Asia/Shanghai
   - id: cal.1967-07-19.china-leadership-11
     when: July 19
@@ -3446,10 +3527,10 @@ entries:
     place: washington
     thread: cities-and-housing
     also: [poverty]
-    c: 'The House refuses the rule for H.R. 11000, the Rat Extermination Act, [176–207](https://voteview.com/rollcall/RH0900097): grants to cities for rat control, $20 million a year asked.{1} Christian reads Johnson''s statement: "a cruel blow to the poor children of America."{2}'
-    n: 'Statement by the President on the Failure of the House To Act on the Rat Extermination Act, [1967 Pub. Papers 710](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=102) (July 20, 1967). [[w.dallek-flawed-giant]], 415 (the bill''s ridicule in the House; Johnson''s answer, July 27); [[w.califano-triumph-and-tragedy-of]], 212–13 (the "civil rats bill," "buy a lot of cats"; Johnson''s statement, "a cruel blow to the poor children of America"; Califano shows the press pictures of bitten babies; the program added to the Partnership for Health Act, Dec. 4); [[w.zelizer-fierce-urgency-of-now]], 276 (207–176, Republicans 148 and Democrats 59 against; Johnson: "cruel blow to the poor children of America"); [[w.bernstein-guns-or-butter]], 418 (207 to 176; the "civil rats bill"; passed Dec. 4); [[w.zaroulis-who-spoke-up]], 120 (the rat bill, laughed out of court, congressmen voting nay); [[w.albert-little-giant-1990]], 301 (the House votes down "House Resolution 749, the Rat Extermination and Control Act of 1967," July 20, 207 to 176; Broyhill: "the ''rat smart thing'' for us to do is to vote down this rat bill ''rat now''"; not H.R. 11000, the $20 million or Christian''s statement). Names: Christian, Johnson.'
+    c: 'The House refuses the rule for H.R. 11000, the Rat Extermination Act, [176–207](https://voteview.com/rollcall/RH0900097): grants to cities for rat control, $20 million a year asked.{1} Christian reads Johnson''s statement: "a cruel blow to the poor children of America."{2} House Republicans and southern Democrats ridicule it as a "civil rats bill"; one suggests the President "buy a lot of cats and turn them loose."{3} Broyhill: "the ''rat smart thing'' for us to do is to vote down this rat bill ''rat now.''"{4}'
+    n: 'Statement by the President on the Failure of the House To Act on the Rat Extermination Act, [1967 Pub. Papers 710](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=102) (July 20, 1967). [[w.dallek-flawed-giant]], 415 (the bill''s ridicule in the House; Johnson''s answer, July 27); [[w.califano-triumph-and-tragedy-of]], 212–13 (the "civil rats bill," "buy a lot of cats"; Johnson''s statement, "a cruel blow to the poor children of America"; Califano shows the press pictures of bitten babies; the program added to the Partnership for Health Act, Dec. 4); [[w.zelizer-fierce-urgency-of-now]], 276 (207–176, Republicans 148 and Democrats 59 against; Johnson: "cruel blow to the poor children of America"); [[w.bernstein-guns-or-butter]], 418 (207 to 176; the "civil rats bill"; passed Dec. 4); [[w.zaroulis-who-spoke-up]], 120 (the rat bill, laughed out of court, congressmen voting nay); [[w.albert-little-giant-1990]], 301 (the House votes down "House Resolution 749, the Rat Extermination and Control Act of 1967," July 20, 207 to 176; Broyhill: "the ''rat smart thing'' for us to do is to vote down this rat bill ''rat now''"; not H.R. 11000, the $20 million or Christian''s statement); [[w.califano-triumph-and-tragedy-of]], 212; [[w.albert-little-giant-1990]], 301. Names: Christian, Johnson, Broyhill.'
     src:
-      c: 9a0436a3
+      c: a114b400
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=102: 1, 2'
         - 'w.dallek-flawed-giant 415: 1'
@@ -3457,8 +3538,9 @@ entries:
         - 'w.zelizer-fierce-urgency-of-now 276: ?'
         - 'w.bernstein-guns-or-butter 418: 1'
         - 'w.zaroulis-who-spoke-up 120: ?'
-        - 'w.albert-little-giant-1990 301: ?'
-    tags: [name:christian-george, name:johnson-lyndon-b]
+        - 'w.califano-triumph-and-tragedy-of 212: 3'
+        - 'w.albert-little-giant-1990 301: 4'
+    tags: [name:christian-george, name:johnson-lyndon-b, name:broyhill-joel-t, ok:note-substance]
     short: the rat bill refused a rule
     time_range:
       - 1967-07-20T18:00Z
@@ -3618,16 +3700,19 @@ entries:
     place: wuhan
     thread: china-wuhan
     also: [china-army]
-    c: 'Wuhan. The "Million Heroes," some with soldiers backing them who did not know where Mao was lodged, storm the East Lake guesthouse and take Wang Li to the Wuhan Military Region compound to question him.{1} It came of Xie Fuzhi''s and Wang Li''s open support for days of the rebel "Three New Two Headquarters" and "Third Headquarters," pressing the army-backed "Million Heroes," named "conservative."{2} Lin Biao and Jiang Qing write Mao that Wuhan is bad and his safety threatened; leave early. Mao decides to leave at once.{3} About 200 delegates of the "Million Heroes" come at dawn to Baihua No. 2 for Wang Li; Chen Zaidao and Xie Fuzhi promise to see them in the afternoon; several hundred, mostly soldiers, then rush in and beat Chen. Qiu Huizuo carries the letter of Lin Biao and Jiang Qing to Mao by plane.{4} At 5:10, 21 trucks of Unit 8201 and 41 armed vehicles of the Million Heroes burst into the guesthouse; about 6 Chen Zaidao is beaten and Wang Li put on a truck. Niu Huailong at the west gate: "put the machine guns away."{5}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 20, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 167 (July 20, 1967; the Wuhan Incident: Xie Fuzhi and Wang Li, the Center''s delegation, suppress the "Million Heroes" backed by the Wuhan Military Region and call it a "conservative organization"; on the 20th the Heroes haul Wang Li from his lodging to the Region''s compound and question him; Wang is later falsely made out to have been a "mutiny" by Chen Zaidao, a "counter-revolutionary incident"); [[w.macfarquhar-maos-last-revolution]], 210 (early in the morning some 200 Million Heroes, mostly former cadres, come to Xie Fuzhi''s quarters for Wang Li; Xie and Chen Zaidao talk with them on the grass; then several hundred officers and men beat Chen and drag Wang to the Region''s headquarters); [[w.macfarquhar-maos-last-revolution]], 211 (Lin Biao''s letter, endorsed by Jiang Qing, carried by Qiu Huizuo, urging Mao to leave for Shanghai at once); [[w.mao-zedong-zhuan]], VI, ch. 76 n.54 (July 20 at dawn some two hundred delegates of the ''Million Heroes'' come to Baihua No. 2 at the East Lake to ask Wang Li to answer questions; Chen Zaidao and Xie Fuzhi come out and promise to see them in the afternoon; as they are leaving several hundred, mostly soldiers, rush in, beat Chen Zaidao and seize Wang Li to take him to the military region compound; they did not know Mao was at Wuhan nor that he lived in the guesthouse, nor went toward Meiling No. 1; Lin Biao and Jiang Qing that day write Mao jointly that the Wuhan situation is bad, his safety threatened, he should move early; the letter carried by plane by Qiu Huizuo, head of the General Logistics Department; Mao for a time took it very seriously, whether Chen Zaidao and the Million Heroes had risen in a ''riot'', and decided to leave at once; called the ''July 20 incident'', n.54). [[w.mao-zedong-zhuan]], VI, ch. 76 (July 20 at dawn more than 200 delegates of the ''Million Heroes'' come to Baihua No. 2 of the East Lake guesthouse to demand answers of Wang Li; Chen Zaidao and Xie Fuzhi come out, promise to receive them in the afternoon; as the delegates are about to go, several hundred more, most of them soldiers, rush into the East Lake guesthouse, in a state of feeling beat Chen Zaidao, rush into the rooms and drag Wang Li off to the Military Region compound; the book does not give Mao''s lodging, the letter of Lin Biao and Jiang Qing or Mao''s leaving). [[w.yang-jisheng-tiandi-fanfu]], I, 530–532 (at 0:30 on the 20th fourteen of the "Wuhan Public Security" 武漢公安 of the Million Heroes drive to the East Lake guesthouse''s north gate near Mao''s Meiling lodge with a letter from a regiment''s political head: "we want Xie Fuzhi and Wang Li"; the Region''s security chief Wang Zhenying 王振英 stops them; Wang Dongxing sends Zhang Gencheng 張根成 of the Group''s staff; Zhong Hanhua, asleep, does not answer; about 3 a.m. a platoon of the 29th Division comes; the "Horticulture Army" leads a truck into Baihua No. 2; Xie: "I am Xie Fuzhi ... would you kidnap us?"; at 5:10, 21 trucks, 6 propaganda vans, 3 jeeps and a car of Unit 8201 and 41 Million Heroes vehicles and 3 fire engines burst in; soldiers with submachine guns at Xie and Wang; Chen Zaidao clubbed down: "I am Chen Zaidao, not Wang Li!"; about 6 Wang Li is put in a truck, Zhang Gencheng and two Beihang students taken; Niu Huailong at the west gate: "put the machine guns away"; Wang Dongxing tells the code clerks Xie Jingyi 謝靜宜 and Fan Yimin 樊一民 to be ready to burn the codes); [[w.yang-jisheng-tiandi-fanfu]], II, 1145 (Wang Li held by the "Million Heroes," backed by Chen Zaidao); [[w.teiwes-tragedy-of-lin-biao]], 82–83 (on the 20th the conservative organization storms the delegation''s hotel, briefly seizes other leaders of the delegation and kidnaps Wang Li; the local leadership does nothing; all Wang''s acts had followed Mao''s orders); [[w.jian-zhou-enlai]], 576 (members of the One Million Heroes and many officers and soldiers backing them surround and break into the East Lake Guest House, search room by room for Wang Li and drag him off to denounce and torture him; Mao, in a nearby room, "frightened"; Lin Biao and Jiang Qing, told by Zhou, write Mao to leave Wuhan at once); [[w.liu-jixian-ye-jianying-nianpu]], II, 969 (July 20, 1967; Xie Fuzhi 谢富治 and Wang Li 王力, sent to Wuhan 武汉, put down the "Million Heroes" 百万雄师 backed by the Wuhan Military Region, calling it "conservative", and are besieged and questioned by it; the incident called a "mutiny" by Chen Zaidao 陈再道, later the "July 20 incident" 七二〇事件); [[w.mao-zedong-zhuan]], VI, ch. 76, at n.54. [[w.yang-jisheng-tiandi-fanfu]], I, 531. Made public: 1988. To check: [[w.zaidao-haojie-zhongde-yi-mu]], 79–85 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.45a); [[w.shaoguang-failure-of-charisma]], 154–155 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.45b); [[w.yunsheng-maojiawan-jishi]], 124–132 (cited by [[w.macfarquhar-maos-last-revolution]], 211 n.46a); Yang Chengwu 杨成武, account of the letter of Lin Biao and Jiang Qing to Mao of July 20, 1967, in [[w.yang-chengwu-jiangjun-zishu]], 284 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.54); Xu Hailiang 徐海亮, *7·20 shijian shilu* 《7·20事件實錄》 (Zhongguo wenhua chuanbo chubanshe, 2010; Yang cites the electronic ed.) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 530 n.35); Yu Yan 餘言, 〈也說「7·20事件」中的「8201」——致余汝信先生〉, *Fenghua yuan* 《楓華園》 (Feb. 25, 2005) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 531 n.37); Xie Jingyi 謝靜宜, *Mao Zedong shenbian gongzuo suoyi* 《毛澤東身邊工作瑣憶》 (Zhongyang wenxian chubanshe, 2015), 58 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 531 n.38); Xu Hailiang 徐海亮, in Song Yongyi 宋永毅, ed., *Wenhua dageming: lishi zhenxiang he jiti jiyi* 《文化大革命：歷史真相和集體記憶》 (2010), 473 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 532 n.39); [[w.gao-wenhua-dageming-shinian-shi]], 261–263 (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51a); [[w.harding-chinese-state-in-crisis-1991]], 181–182 (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51b); Wang Li''s notebook recording Mao''s comments, which he showed to radical groups in Wuhan, July 1967, as Teiwes and Sun report it (by Ye Yonglie and Chen Zaidao) (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51c); the Party Center''s conclusion, after fifteen years of investigation, exonerating Wang Li of wrongdoing in the Wuhan incident, as Teiwes and Sun report it (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51d); [[w.ye-yonglie-zhonggong-shenmi-zhangquanzhe]], 242 (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51e); [[w.zaidao-haojie-zhongde-yi-mu]], 61 (cited as "Huodong zhongde yimu") (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51f); [[w.wen-feng-shentanxia-de-lin-biao]], 148–149 (cited by [[w.teiwes-tragedy-of-lin-biao]], 83 n.52a); [[w.yunsheng-maojiawan-jishi]], 124–125 (cited by [[w.teiwes-tragedy-of-lin-biao]], 83 n.52b); [[w.lee-politics-of-the-chinese]], 246–247 (cited by [[w.teiwes-tragedy-of-lin-biao]], 83 n.52c). Names: Wang Li, Xie Fuzhi, Lin Biao, Jiang Qing, Mao Zedong, Chen Zaidao, Qiu Huizuo, Niu Huailong.'
+    c: 'Wuhan. The "Million Heroes," some with soldiers backing them who did not know where Mao was lodged, storm the East Lake guesthouse and take Wang Li to the Wuhan Military Region compound to question him.{1} It came of Xie Fuzhi''s and Wang Li''s open support for days of the rebel "Three New Two Headquarters" and "Third Headquarters," pressing the army-backed "Million Heroes," named "conservative."{2} Lin Biao and Jiang Qing write Mao that Wuhan is bad and his safety threatened; leave early.{6} Mao decides to leave at once.{7} About 200 delegates of the "Million Heroes" come at dawn to Baihua No. 2 for Wang Li; Chen Zaidao and Xie Fuzhi promise to see them in the afternoon; several hundred, mostly soldiers, then rush in and beat Chen. Qiu Huizuo carries the letter of Lin Biao and Jiang Qing to Mao by plane.{4} At 5:10, 21 trucks of Unit 8201 and 41 armed vehicles of the Million Heroes burst into the guesthouse; about 6 Chen Zaidao is beaten and Wang Li put on a truck. Niu Huailong at the west gate: "put the machine guns away."{5}'
+    cut_from:
+      '6': '3'
+      '7': '3'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 20, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 167 (July 20, 1967; the Wuhan Incident: Xie Fuzhi and Wang Li, the Center''s delegation, suppress the "Million Heroes" backed by the Wuhan Military Region and call it a "conservative organization"; on the 20th the Heroes haul Wang Li from his lodging to the Region''s compound and question him; Wang is later falsely made out to have been a "mutiny" by Chen Zaidao, a "counter-revolutionary incident"); [[w.macfarquhar-maos-last-revolution]], 210 (early in the morning some 200 Million Heroes, mostly former cadres, come to Xie Fuzhi''s quarters for Wang Li; Xie and Chen Zaidao talk with them on the grass; then several hundred officers and men beat Chen and drag Wang to the Region''s headquarters); [[w.macfarquhar-maos-last-revolution]], 211 (Lin Biao''s letter, endorsed by Jiang Qing, carried by Qiu Huizuo, urging Mao to leave for Shanghai at once); [[w.mao-zedong-zhuan]], VI, ch. 76 n.54 (July 20 at dawn some two hundred delegates of the ''Million Heroes'' come to Baihua No. 2 at the East Lake to ask Wang Li to answer questions; Chen Zaidao and Xie Fuzhi come out and promise to see them in the afternoon; as they are leaving several hundred, mostly soldiers, rush in, beat Chen Zaidao and seize Wang Li to take him to the military region compound; they did not know Mao was at Wuhan nor that he lived in the guesthouse, nor went toward Meiling No. 1; Lin Biao and Jiang Qing that day write Mao jointly that the Wuhan situation is bad, his safety threatened, he should move early; the letter carried by plane by Qiu Huizuo, head of the General Logistics Department; Mao for a time took it very seriously, whether Chen Zaidao and the Million Heroes had risen in a ''riot'', and decided to leave at once; called the ''July 20 incident'', n.54). [[w.mao-zedong-zhuan]], VI, ch. 76 (July 20 at dawn more than 200 delegates of the ''Million Heroes'' come to Baihua No. 2 of the East Lake guesthouse to demand answers of Wang Li; Chen Zaidao and Xie Fuzhi come out, promise to receive them in the afternoon; as the delegates are about to go, several hundred more, most of them soldiers, rush into the East Lake guesthouse, in a state of feeling beat Chen Zaidao, rush into the rooms and drag Wang Li off to the Military Region compound; the book does not give Mao''s lodging, the letter of Lin Biao and Jiang Qing or Mao''s leaving). [[w.yang-jisheng-tiandi-fanfu]], I, 530–532 (at 0:30 on the 20th fourteen of the "Wuhan Public Security" 武漢公安 of the Million Heroes drive to the East Lake guesthouse''s north gate near Mao''s Meiling lodge with a letter from a regiment''s political head: "we want Xie Fuzhi and Wang Li"; the Region''s security chief Wang Zhenying 王振英 stops them; Wang Dongxing sends Zhang Gencheng 張根成 of the Group''s staff; Zhong Hanhua, asleep, does not answer; about 3 a.m. a platoon of the 29th Division comes; the "Horticulture Army" leads a truck into Baihua No. 2; Xie: "I am Xie Fuzhi ... would you kidnap us?"; at 5:10, 21 trucks, 6 propaganda vans, 3 jeeps and a car of Unit 8201 and 41 Million Heroes vehicles and 3 fire engines burst in; soldiers with submachine guns at Xie and Wang; Chen Zaidao clubbed down: "I am Chen Zaidao, not Wang Li!"; about 6 Wang Li is put in a truck, Zhang Gencheng and two Beihang students taken; Niu Huailong at the west gate: "put the machine guns away"; Wang Dongxing tells the code clerks Xie Jingyi 謝靜宜 and Fan Yimin 樊一民 to be ready to burn the codes); [[w.yang-jisheng-tiandi-fanfu]], II, 1145 (Wang Li held by the "Million Heroes," backed by Chen Zaidao); [[w.teiwes-tragedy-of-lin-biao]], 82–83 (on the 20th the conservative organization storms the delegation''s hotel, briefly seizes other leaders of the delegation and kidnaps Wang Li; the local leadership does nothing; all Wang''s acts had followed Mao''s orders); [[w.jian-zhou-enlai]], 576 (members of the One Million Heroes and many officers and soldiers backing them surround and break into the East Lake Guest House, search room by room for Wang Li and drag him off to denounce and torture him; Mao, in a nearby room, "frightened"; Lin Biao and Jiang Qing, told by Zhou, write Mao to leave Wuhan at once); [[w.liu-jixian-ye-jianying-nianpu]], II, 969 (July 20, 1967; Xie Fuzhi 谢富治 and Wang Li 王力, sent to Wuhan 武汉, put down the "Million Heroes" 百万雄师 backed by the Wuhan Military Region, calling it "conservative", and are besieged and questioned by it; the incident called a "mutiny" by Chen Zaidao 陈再道, later the "July 20 incident" 七二〇事件); [[w.mao-zedong-zhuan]], VI, ch. 76, at n.54. [[w.yang-jisheng-tiandi-fanfu]], I, 531; [[w.jian-zhou-enlai]], 576. Made public: 1988. To check: [[w.zaidao-haojie-zhongde-yi-mu]], 79–85 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.45a); [[w.shaoguang-failure-of-charisma]], 154–155 (cited by [[w.macfarquhar-maos-last-revolution]], 210 n.45b); [[w.yunsheng-maojiawan-jishi]], 124–132 (cited by [[w.macfarquhar-maos-last-revolution]], 211 n.46a); Yang Chengwu 杨成武, account of the letter of Lin Biao and Jiang Qing to Mao of July 20, 1967, in [[w.yang-chengwu-jiangjun-zishu]], 284 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.54); Xu Hailiang 徐海亮, *7·20 shijian shilu* 《7·20事件實錄》 (Zhongguo wenhua chuanbo chubanshe, 2010; Yang cites the electronic ed.) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 530 n.35); Yu Yan 餘言, 〈也說「7·20事件」中的「8201」——致余汝信先生〉, *Fenghua yuan* 《楓華園》 (Feb. 25, 2005) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 531 n.37); Xie Jingyi 謝靜宜, *Mao Zedong shenbian gongzuo suoyi* 《毛澤東身邊工作瑣憶》 (Zhongyang wenxian chubanshe, 2015), 58 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 531 n.38); Xu Hailiang 徐海亮, in Song Yongyi 宋永毅, ed., *Wenhua dageming: lishi zhenxiang he jiti jiyi* 《文化大革命：歷史真相和集體記憶》 (2010), 473 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 532 n.39); [[w.gao-wenhua-dageming-shinian-shi]], 261–263 (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51a); [[w.harding-chinese-state-in-crisis-1991]], 181–182 (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51b); Wang Li''s notebook recording Mao''s comments, which he showed to radical groups in Wuhan, July 1967, as Teiwes and Sun report it (by Ye Yonglie and Chen Zaidao) (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51c); the Party Center''s conclusion, after fifteen years of investigation, exonerating Wang Li of wrongdoing in the Wuhan incident, as Teiwes and Sun report it (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51d); [[w.ye-yonglie-zhonggong-shenmi-zhangquanzhe]], 242 (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51e); [[w.zaidao-haojie-zhongde-yi-mu]], 61 (cited as "Huodong zhongde yimu") (cited by [[w.teiwes-tragedy-of-lin-biao]], 82 n.51f); [[w.wen-feng-shentanxia-de-lin-biao]], 148–149 (cited by [[w.teiwes-tragedy-of-lin-biao]], 83 n.52a); [[w.yunsheng-maojiawan-jishi]], 124–125 (cited by [[w.teiwes-tragedy-of-lin-biao]], 83 n.52b); [[w.lee-politics-of-the-chinese]], 246–247 (cited by [[w.teiwes-tragedy-of-lin-biao]], 83 n.52c). Names: Wang Li, Xie Fuzhi, Lin Biao, Jiang Qing, Mao Zedong, Chen Zaidao, Qiu Huizuo, Niu Huailong.'
     src:
       c: d32ec0cf
       rows:
-        - 'w.zedong-mao-zedong-nianpu VI, July 20, 1967: 1, 2, 3'
+        - 'w.zedong-mao-zedong-nianpu VI, July 20, 1967: 1, 2, 6, 7'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 167: ?'
         - 'w.macfarquhar-maos-last-revolution 210: ?'
         - 'w.macfarquhar-maos-last-revolution 211: ?'
-        - 'w.mao-zedong-zhuan VI, ch. 76 n.54: 1, 3'
+        - 'w.mao-zedong-zhuan VI, ch. 76 n.54: 1, 6, 7'
         - 'w.mao-zedong-zhuan VI, ch. 76: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 530–532: ?'
         - 'via w.yang-jisheng-tiandi-fanfu I, 530 n.35: ?'
@@ -3637,11 +3722,11 @@ entries:
         - 'w.teiwes-tragedy-of-lin-biao 82–83: ?'
         - 'via x.1967-07.wang-li-notebook-mao-comments-wuhan: ?'
         - 'via x.undated.party-center-conclusion-exonerating-wang-li-wuhan: ?'
-        - 'w.jian-zhou-enlai 576: ?'
         - 'w.liu-jixian-ye-jianying-nianpu II, 969: ?'
         - 'w.mao-zedong-zhuan VI, ch. 76, at n.54: 4'
         - 'w.yang-jisheng-tiandi-fanfu I, 531: 5'
-    tags: [name:xie-fuzhi, name:lin-biao, name:jiang-qing, name:mao-zedong, polity:prc, vis:only:prc@3, name:wang-li, name:chen-zaidao, name:qiu-huizuo, name:niu-huailong]
+        - 'w.jian-zhou-enlai 576: 6'
+    tags: [name:xie-fuzhi, name:lin-biao, name:jiang-qing, name:mao-zedong, polity:prc, vis:only:prc@6.7, name:wang-li, name:chen-zaidao, name:qiu-huizuo, name:niu-huailong]
     time_zone: Asia/Shanghai
   - id: cal.1967-07-20.china-leadership-2
     when: July 20
@@ -3653,24 +3738,34 @@ entries:
     also: [china-zhou-cr]
     follows:
       - cal.1967-07-20.china-leadership-6
-    c: Zhou Enlai goes to Lin Biao's for a meeting and in the afternoon flies to Wuhan. Wu Faxian falsely says Chen Zaidao has sent troops to ring the Wangjiadun airfield to seize Zhou, and has Zhou's plane diverted to a hillside field over sixty kilometers from Wuhan. Zhou leaves his secretary and two companies of guards at the hillside field and, with two bodyguards, drives to the city to talk with Wuhan Region cadres and steady the situation.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 167 (July 20, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 211 (Zhou lands late in the afternoon at the Shanpo air base, almost forty miles out, and urges Mao to leave); [[w.yang-jisheng-tiandi-fanfu]], I, 535 (Zhou flies back to Wuhan in the afternoon, his movements known: over a hundred of the independent division and Million Heroes trucks burst into the Wangjiadun airfield, armed, "we want the Premier"; by Wu Faxian, told by Liu Feng of the trucks, he had the plane land at Shanpo, 60 km away; by Zhou''s doctor Zhang Zuoliang 張佐良, two more planes carry men of Unit 8341; after circling over the crowd at Wangjiadun they land at Shanpo about 5, later fly to Wangjiadun, and after dark Zhou, in plain clothes and dark glasses, goes by two jeeps to the East Lake guesthouse, Baihua No. 1, to arrange Mao''s leaving; the 15th Airborne Army''s Eighth Company of Shangganling guards Mao to his train at the Hankou airfield siding); [[w.jian-zhou-enlai]], 576 (Zhou, shocked that Mao "was almost attacked," reports at once to Lin Biao and Jiang Qing; he flies back to Wuhan on the afternoon of July 20 and arranges Mao''s evacuation). After [[cal.1967-07-20.china-leadership-6|Yang Chengwu''s call]]: Zhou, told in the morning, will settle Peking''s business and fly at once to Wuhan ([[w.yang-jisheng-tiandi-fanfu]], I, 534); he lands at Shanpo about 5 p.m. (I, 535). Made public: 2020. Check: the venue of the meeting; [[w.zhou-enlai-nianpu-1949-2020]], III, 167 has Lin Biao''s, [[cal.1967-07-20.china-leadership-15]] the Great Hall. To check: Xu Hailiang 徐海亮, *7·20 shijian shilu* 《7·20事件實錄》 (2010) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 535 n.51); *Wu Faxian huiyilu* 《吳法憲回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 3rd ed., 2011), 687 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 535 n.52); the recollection of Zhou''s doctor Zhang Zuoliang 張佐良 (named in the text) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 535 n.t1); [[w.zhou-enlai-nianpu-1949]], III, 171 (cited by [[w.jian-zhou-enlai]], 576 n.48b). Names: Zhou Enlai, Lin Biao, Wu Faxian, Chen Zaidao.'
+    c: Zhou Enlai goes to Lin Biao's for a meeting and in the afternoon flies to Wuhan.{2} By Jian, Zhou, shocked that Mao "was almost attacked," reports at once to Lin Biao and Jiang Qing.{4} Wu Faxian falsely says Chen Zaidao has sent troops to ring the Wangjiadun airfield to seize Zhou, and has Zhou's plane diverted to a hillside field over sixty kilometers from Wuhan.{5} Zhou leaves his secretary and two companies of guards at the hillside field and, with two bodyguards, drives to the city to talk with Wuhan Region cadres and steady the situation.{6}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '5': '3'
+      '6': '3'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 167 (July 20, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 211 (Zhou lands late in the afternoon at the Shanpo air base, almost forty miles out, and urges Mao to leave); [[w.yang-jisheng-tiandi-fanfu]], I, 535 (Zhou flies back to Wuhan in the afternoon, his movements known: over a hundred of the independent division and Million Heroes trucks burst into the Wangjiadun airfield, armed, "we want the Premier"; by Wu Faxian, told by Liu Feng of the trucks, he had the plane land at Shanpo, 60 km away; by Zhou''s doctor Zhang Zuoliang 張佐良, two more planes carry men of Unit 8341; after circling over the crowd at Wangjiadun they land at Shanpo about 5, later fly to Wangjiadun, and after dark Zhou, in plain clothes and dark glasses, goes by two jeeps to the East Lake guesthouse, Baihua No. 1, to arrange Mao''s leaving; the 15th Airborne Army''s Eighth Company of Shangganling guards Mao to his train at the Hankou airfield siding); [[w.jian-zhou-enlai]], 576 (Zhou, shocked that Mao "was almost attacked," reports at once to Lin Biao and Jiang Qing; he flies back to Wuhan on the afternoon of July 20 and arranges Mao''s evacuation); [[w.jian-zhou-enlai]], 576. After [[cal.1967-07-20.china-leadership-6|Yang Chengwu''s call]]: Zhou, told in the morning, will settle Peking''s business and fly at once to Wuhan ([[w.yang-jisheng-tiandi-fanfu]], I, 534); he lands at Shanpo about 5 p.m. (I, 535). Made public: 2020. Check: the venue of the meeting; [[w.zhou-enlai-nianpu-1949-2020]], III, 167 has Lin Biao''s, [[cal.1967-07-20.china-leadership-15]] the Great Hall. To check: Xu Hailiang 徐海亮, *7·20 shijian shilu* 《7·20事件實錄》 (2010) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 535 n.51); *Wu Faxian huiyilu* 《吳法憲回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 3rd ed., 2011), 687 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 535 n.52); the recollection of Zhou''s doctor Zhang Zuoliang 張佐良 (named in the text) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 535 n.t1); [[w.zhou-enlai-nianpu-1949]], III, 171 (cited by [[w.jian-zhou-enlai]], 576 n.48b). Names: Zhou Enlai, Lin Biao, Wu Faxian, Chen Zaidao, Jiang Qing.'
     src:
-      c: b642bb2a
+      c: 761570fd
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 167: ?'
         - 'w.macfarquhar-maos-last-revolution 211: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 535: ?'
         - 'via w.yang-jisheng-tiandi-fanfu I, 535 n.51: ?'
         - 'via w.yang-jisheng-tiandi-fanfu I, 535 n.t1: ?'
-        - 'w.jian-zhou-enlai 576: ?'
-    tags: [name:zhou-enlai, name:lin-biao, name:wu-faxian, polity:prc, vis:only:prc, name:chen-zaidao]
+        - 'w.jian-zhou-enlai 576: 4'
+    tags: [name:zhou-enlai, name:lin-biao, name:wu-faxian, polity:prc, vis:only:prc, name:chen-zaidao, name:jiang-qing, ok:note-substance]
     time_range:
       - 1967-07-20T04:00Z
       - 1967-07-20T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
     range_basis: record
+    variants:
+      - unit: '5'
+        witness: w.yang-jisheng-tiandi-fanfu
+        reads: over a hundred men of the independent division and trucks of the Million Heroes, armed, do burst into the Wangjiadun airfield, shouting "we want to see Premier Zhou!"; by Wu Faxian's memoir, Liu Feng telephoned him that more than ten vehicles had burst in, and he had the plane land at Shanpo, 60 km away
+        at: I, 535
   - id: cal.1967-07-20.china-leadership-3
     when: July 20–24
     date: '1967-07-20'
@@ -4252,24 +4347,21 @@ entries:
   - id: cal.1967-07-22.china-leadership-6
     when: July 22
     date: '1967-07-22'
+    time: 1967-07-21T19:00Z
     place: wuhan
     thread: china-wuhan
-    c: Shanpo air base, before dawn.{2} Wang Li and Xie Fuzhi are brought there and seen off by Zhou Enlai, who then hurries to the city airport.{3}
+    c: 'Shanpo air base, before dawn.{2} Wang Li and Xie Fuzhi are brought there and seen off by Zhou Enlai, who then hurries to the city airport.{3} By Yang, at 3 a.m. Li Zuopeng, Wang Li and Liu Feng drive there from a Wuhan air force unit; Zhou and Xie Fuzhi come with the Eighth Company. Zhou, unshaven, calls "where is Wang Li?" and embraces him: "support Comrade Wang Li!"{4}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.macfarquhar-maos-last-revolution]], 212 ("In the early hours of July 22"); [[w.yang-jisheng-tiandi-fanfu]], I, 537 (late on the 21st Zhou has Li Zuopeng and Liu Feng bring Wang Li to the Shanpo airfield and holds a meeting there on steadying Wuhan, troop moves among them; at 3 a.m. of the 22nd Li, Wang and Liu drive there; Zhou and Xie Fuzhi come with the Eighth Company; Zhou, unshaven: "where is Wang Li?"; he embraces him: "support Comrade Wang Li!" (by Wang Li, in tears)); [[w.dikotter-cultural-revolution]], 150–151 n.5 (Li Zuopeng already in Wuhan to protect Mao, reinforced by airborne divisions; Xie Fuzhi and Wang Li rescued in a rebel operation and smuggled out two days later). Made public: 1994. To check: [[w.li-insiders-account-of-the]], 73 (cited by [[w.macfarquhar-maos-last-revolution]], 212 n.49a); *Li Zuopeng huiyilu* 《李作鵬回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 2011), 596 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 537 n.57). See [[cal.1967-07-22.china-leadership-4]]. Names: Xie Fuzhi, Zhou Enlai, Wang Li.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 212 ("In the early hours of July 22"); [[w.yang-jisheng-tiandi-fanfu]], I, 537 (late on the 21st Zhou has Li Zuopeng and Liu Feng bring Wang Li to the Shanpo airfield and holds a meeting there on steadying Wuhan, troop moves among them; at 3 a.m. of the 22nd Li, Wang and Liu drive there; Zhou and Xie Fuzhi come with the Eighth Company; Zhou, unshaven: "where is Wang Li?"; he embraces him: "support Comrade Wang Li!" (by Wang Li, in tears)); [[w.dikotter-cultural-revolution]], 150–151 n.5 (Li Zuopeng already in Wuhan to protect Mao, reinforced by airborne divisions; Xie Fuzhi and Wang Li rescued in a rebel operation and smuggled out two days later); [[w.yang-jisheng-tiandi-fanfu]], I, 537. Made public: 1994. To check: [[w.li-insiders-account-of-the]], 73 (cited by [[w.macfarquhar-maos-last-revolution]], 212 n.49a); *Li Zuopeng huiyilu* 《李作鵬回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 2011), 596 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 537 n.57). See [[cal.1967-07-22.china-leadership-4]]. Names: Xie Fuzhi, Zhou Enlai, Wang Li, Li Zuopeng, Liu Feng.'
     src:
-      c: 653781b5
+      c: d586e909
       rows:
         - 'w.macfarquhar-maos-last-revolution 212: 2, 3'
-        - 'w.yang-jisheng-tiandi-fanfu I, 537: ?'
         - 'w.dikotter-cultural-revolution 150–151 n.5: ?'
-    tags: [polity:prc, name:xie-fuzhi, name:zhou-enlai, vis:only:prc, name:wang-li]
-    time_range:
-      - 1967-07-21T16:00Z
-      - 1967-07-21T22:00Z
-    time_band: predawn
+        - 'w.yang-jisheng-tiandi-fanfu I, 537: 4'
+    tags: [polity:prc, name:xie-fuzhi, name:zhou-enlai, vis:only:prc, name:wang-li, name:li-zuopeng, name:liu-feng, ok:note-substance]
     time_zone: Asia/Shanghai
     variants:
       - unit: '3'
@@ -4284,15 +4376,15 @@ entries:
     thread: china-wuhan
     follows:
       - cal.1967-07-22.china-wuhan
-    c: Peking airport, 4:55 p.m. Xie Fuzhi and Wang Li land, met by Zhou Enlai, Chen Boda, Kang Sheng and Jiang Qing. Zhou has had their plane circle so that his own lands first.
-    n: '[[w.macfarquhar-maos-last-revolution]], 212; [[w.yang-jisheng-tiandi-fanfu]], I, 537 (Zhou sees Wang Li and Xie Fuzhi off in the afternoon and flies with Li Zuopeng in another plane; he has theirs circle so that he lands first at the western suburb airport; by Chen Zaidao Lin Biao and Jiang Qing had the plane circle for show; over 10,000 welcome Wang Li (Li Zuopeng), a few thousand (Wang Guangyu); Zhou and Jiang Qing hold him up as he limps through the crowd in an ill-fitting air force uniform). After [[cal.1967-07-22.china-leadership-4|Zhou at the Wangjiadun airfield]]: Zhou flies back to Peking in the afternoon ([[w.zhou-enlai-nianpu-1949-2020]], III, 168), his plane taking off after theirs, and has theirs circle so that he lands first and meets them ([[w.yang-jisheng-tiandi-fanfu]], I, 537). The order: after [[cal.1967-07-22.china-wuhan]], [[w.yang-jisheng-tiandi-fanfu]], I, 537 (Zhou''s plane takes off after theirs, then has theirs circle over Peking). To check: [[w.li-insiders-account-of-the]], 73 (cited by [[w.macfarquhar-maos-last-revolution]], 212 n.49a); "Quarterly Chronicle and Documentation," China Quarterly, no. 32 (October–December 1967), 185 (cited by [[w.macfarquhar-maos-last-revolution]], 212 n.49b); Chen Zaidao 陳再道, 〈武漢7·20事件始末〉, in [[w.wenhua-dageming-yanjiu-ziliao]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 537 n.58); *Li Zuopeng huiyilu* 《李作鵬回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 2011), 596 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 537 n.59a); [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 255 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 537 n.59b); Wang Guangyu 王廣宇, 〈「7·20」事件後中央文革小組的幾件事〉, *Jiyi* 《記憶》, no. 16 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 537 n.59c, n.60). Names: Xie Fuzhi, Zhou Enlai, Chen Boda, Kang Sheng, Jiang Qing, Wang Li.'
+    c: 'Peking airport, 4:55 p.m. Xie Fuzhi and Wang Li land, met by Zhou Enlai, Chen Boda, Kang Sheng and Jiang Qing. Zhou has had their plane circle so that his own lands first.{1} Yang: over 10,000 welcome Wang Li; he limps through the crowd in an ill-fitting air force uniform, held up by Zhou and Jiang Qing.{2}'
+    n: '[[w.macfarquhar-maos-last-revolution]], 212; [[w.yang-jisheng-tiandi-fanfu]], I, 537 (Zhou sees Wang Li and Xie Fuzhi off in the afternoon and flies with Li Zuopeng in another plane; he has theirs circle so that he lands first at the western suburb airport; by Chen Zaidao Lin Biao and Jiang Qing had the plane circle for show; over 10,000 welcome Wang Li (Li Zuopeng), a few thousand (Wang Guangyu); Zhou and Jiang Qing hold him up as he limps through the crowd in an ill-fitting air force uniform); [[w.yang-jisheng-tiandi-fanfu]], I, 537. After [[cal.1967-07-22.china-leadership-4|Zhou at the Wangjiadun airfield]]: Zhou flies back to Peking in the afternoon ([[w.zhou-enlai-nianpu-1949-2020]], III, 168), his plane taking off after theirs, and has theirs circle so that he lands first and meets them ([[w.yang-jisheng-tiandi-fanfu]], I, 537). The order: after [[cal.1967-07-22.china-wuhan]], [[w.yang-jisheng-tiandi-fanfu]], I, 537 (Zhou''s plane takes off after theirs, then has theirs circle over Peking). Check: the crowd: Yang''s over 10,000 rests on Li Zuopeng''s and Wang Li''s memoirs; Wang Guangyu gives only a few thousand (I, 537 n.59). To check: [[w.li-insiders-account-of-the]], 73 (cited by [[w.macfarquhar-maos-last-revolution]], 212 n.49a); "Quarterly Chronicle and Documentation," China Quarterly, no. 32 (October–December 1967), 185 (cited by [[w.macfarquhar-maos-last-revolution]], 212 n.49b); Chen Zaidao 陳再道, 〈武漢7·20事件始末〉, in [[w.wenhua-dageming-yanjiu-ziliao]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 537 n.58); *Li Zuopeng huiyilu* 《李作鵬回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 2011), 596 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 537 n.59a); [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 255 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 537 n.59b); Wang Guangyu 王廣宇, 〈「7·20」事件後中央文革小組的幾件事〉, *Jiyi* 《記憶》, no. 16 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 537 n.59c, n.60). Names: Xie Fuzhi, Zhou Enlai, Chen Boda, Kang Sheng, Jiang Qing, Wang Li.'
     src:
-      c: 9300c0a4
+      c: f211ee1f
       rows:
-        - 'w.macfarquhar-maos-last-revolution 212: all'
-        - 'w.yang-jisheng-tiandi-fanfu I, 537: ?'
+        - 'w.macfarquhar-maos-last-revolution 212: 1'
         - 'via w.yang-jisheng-tiandi-fanfu I, 537 n.59c: ?'
-    tags: [polity:prc, name:xie-fuzhi, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing, name:wang-li]
+        - 'w.yang-jisheng-tiandi-fanfu I, 537: 2'
+    tags: [polity:prc, name:xie-fuzhi, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing, name:wang-li, ok:note-substance]
     time_zone: Asia/Shanghai
   - id: cal.1967-07-22.china-leadership-8
     when: July 22
@@ -4770,6 +4862,14 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 497: all'
     tags: [polity:prc, name:peng-zhen, vis:only:prc]
+  - id: cal.1967-07-24.china-wuhan
+    when: July 24 or 25
+    date: '1967-07-24'
+    thread: china-wuhan
+    also: [china-army, china-mao-cr]
+    c: Mao approves the use of the slogan "Drag out the small handful in the army."
+    n: '[[w.teiwes-tragedy-of-lin-biao]], 84 n.57 ("at least twice on 24 or 25 July and 27 July"; the slogan coined by Guan Feng in January 1967). Check: the day; whether it is his note on the Wuhan forces'' notice, July 25. To check: [[w.zhonggong-dangshi-jiaoxue-cankao]], XXV, 505, 524 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.57b). Names: Mao Zedong.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, ok:fields-place]
   - id: cal.1967-07-25.civil-disorders-detroit
     when: July 25–26
     date: '1967-07-25'
@@ -4972,9 +5072,10 @@ entries:
     time: 1967-07-25T09:00Z
     thread: china-wuhan
     also: [china-mao-cr, china-army]
-    c: 'Afternoon. Mao reads the Wuhan Military Region committee''s draft "Notice of the PLA Wuhan Forces" (July 24) and drafts the Center''s reply to it: their stand and policy now right, the notice to be published;{1} erring cadres, Chen Zaidao too, whom the masses want brought down, may stand and join the revolution if they mend and are forgiven;{2} work on the troops and the Million Heroes; the left to take no revenge; watch for bad men. The notice is posted July 26 and printed July 29.{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 25, 1967; [[w.jianguo-yilai-mao-zedong]], XIX, 127–131 (July 25, 1967; Mao''s note of 5 p.m. July 25 and his draft reply of the Center to the Wuhan Military Region''s telegram of 8:10 p.m. July 24 with its notice; his note of 10 p.m. to Lin Biao on the draft letter ''To the revolutionary masses of Wuhan and the commanders and fighters'', which he adds a paragraph to, that the Center issued July 27); [[w.mao-zedong-zhuan]], VI, ch. 76 nn.56, 57 (July 25 Mao drafts the reply of the Center to the Party committee of the Wuhan Military Region, n.56: ''for cadres who have made serious errors, including you and comrade Chen Zaidao whom the broad revolutionary masses want to overthrow, if they no longer hold to the errors, correct them in earnest and are understood by the masses, they may still stand up and join the revolutionary ranks''; Chen Zaidao writes in his memoirs that without Mao''s word ''comrade'' Lin Biao and the rest could have done for them easily, n.57). [[w.teiwes-tragedy-of-lin-biao]], 84 n.57 (Mao approves the slogan "Drag out the small handful" on the 24th or 25th, and again on the 27th; Guan Feng coined it in January 1967); [[w.teiwes-tragedy-of-lin-biao]], 84 n.55 (Mao and Lin approve two letters, the harsh open letter of the 27th and a milder one, dated the 26th, to the Party committee of the Wuhan Military Region, which speaks of "Comrade Chen Zaidao"). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 76). To check: Wuhan Military Region Party Committee Standing Committee, telegram of 8:10 p.m. July 24, 1967 to Mao Zedong, Lin Biao, Zhou Enlai and the Center''s bodies, sending the ''Notice of the PLA Wuhan forces'' on the ''July 20 incident'' for examination: the incident stirred up by a very few in the army and the ''Million Heroes'' (Baiwan xiongshi 百万雄师), Chen Zaidao its ringleader; the region''s leaders made errors of direction and line; posted July 26, printed in the Renmin ribao July 29 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 128 n.3); Draft Letter to the revolutionary masses of Wuhan and the broad commanders and fighters (Gei Wuhanshi geming qunzhong he guangda zhizhanyuan de yi feng xin 给武汉市革命群众和广大指战员的一封信), forwarded by Lin Biao July 24, 1967; issued by the Center, State Council, Military Commission and Cultural Revolution Group July 27 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 130 n.1); Mao Zedong 毛泽东, reply telegram of the Center to the Party committee of the Wuhan Military Region 武汉军区党委, drafted for the Central Committee (manuscript 手稿), July 25, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.56); Chen Zaidao 陈再道, remark on the word "comrade" in Mao''s telegram of July 25, 1967, in [[w.chen-zaidao-huiyilu]], II, 363 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.57); Shen Tao-sheng, "The ''Gang of Four'' and Lin Piao," *Renmin ribao*, May 18, 1978, translated in FBIS, May 24, 1978, E6 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.57a); [[w.zhonggong-dangshi-jiaoxue-cankao]], XXV, 505, 524 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.57b). Split under R25b and R17: the Wengao (XIX, 130: 七月二十五日下午十时) and the nianpu (晚十时) give Mao''s revision of the letter to Wuhan its own hour, 10 p.m.; it is now an entry. Names: Mao Zedong, Chen Zaidao.'
+    c: 'Afternoon. Mao reads the Wuhan Military Region committee''s draft "Notice of the PLA Wuhan Forces" (July 24) and drafts the Center''s reply to it: their stand and policy now right, the notice to be published;{1} erring cadres, Chen Zaidao too, whom the masses want brought down, may stand and join the revolution if they mend and are forgiven;{2} work on the troops and the Million Heroes; the left to take no revenge; watch for bad men. The notice is posted July 26 and printed July 29.{3} By Teiwes, the reply, dated the 26th and approved by Mao and Lin Biao, speaks of "Comrade Chen Zaidao."{4}'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 25, 1967; [[w.jianguo-yilai-mao-zedong]], XIX, 127–131 (July 25, 1967; Mao''s note of 5 p.m. July 25 and his draft reply of the Center to the Wuhan Military Region''s telegram of 8:10 p.m. July 24 with its notice; his note of 10 p.m. to Lin Biao on the draft letter ''To the revolutionary masses of Wuhan and the commanders and fighters'', which he adds a paragraph to, that the Center issued July 27); [[w.mao-zedong-zhuan]], VI, ch. 76 nn.56, 57 (July 25 Mao drafts the reply of the Center to the Party committee of the Wuhan Military Region, n.56: ''for cadres who have made serious errors, including you and comrade Chen Zaidao whom the broad revolutionary masses want to overthrow, if they no longer hold to the errors, correct them in earnest and are understood by the masses, they may still stand up and join the revolutionary ranks''; Chen Zaidao writes in his memoirs that without Mao''s word ''comrade'' Lin Biao and the rest could have done for them easily, n.57). [[w.teiwes-tragedy-of-lin-biao]], 84 n.57 (Mao approves the slogan "Drag out the small handful" on the 24th or 25th, and again on the 27th; Guan Feng coined it in January 1967); [[w.teiwes-tragedy-of-lin-biao]], 84 n.55 (Mao and Lin approve two letters, the harsh open letter of the 27th and a milder one, dated the 26th, to the Party committee of the Wuhan Military Region, which speaks of "Comrade Chen Zaidao"); [[w.teiwes-tragedy-of-lin-biao]], 84 n.55; [[w.yang-jisheng-tiandi-fanfu]], I, 538 (the Center''s reply telegram of July 26, sent down with the Military Region''s notice as Central Document Zhongfa [1967] 227: "Comrade Chen Zaidao" may stand again if he mends). Made public: [[w.nianyi-da-dongluande-niandai]], 264 (1988; copyright page read: open; the milder letter of the 26th, cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.55b). Printed for internal circulation: Zhongfa [1967] 227, July 26, 1967 (the reply with the notice; [[w.yang-jisheng-tiandi-fanfu]], I, 538); [[w.zhonggong-dangshi-jiaoxue-cankao]], XXV, 503–506 (Oct. 1988, by Teiwes''s bibliography; the two letters, cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.55a). The reply''s text: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 76). To check: Wuhan Military Region Party Committee Standing Committee, telegram of 8:10 p.m. July 24, 1967 to Mao Zedong, Lin Biao, Zhou Enlai and the Center''s bodies, sending the ''Notice of the PLA Wuhan forces'' on the ''July 20 incident'' for examination: the incident stirred up by a very few in the army and the ''Million Heroes'' (Baiwan xiongshi 百万雄师), Chen Zaidao its ringleader; the region''s leaders made errors of direction and line; posted July 26, printed in the Renmin ribao July 29 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 128 n.3); Draft Letter to the revolutionary masses of Wuhan and the broad commanders and fighters (Gei Wuhanshi geming qunzhong he guangda zhizhanyuan de yi feng xin 给武汉市革命群众和广大指战员的一封信), forwarded by Lin Biao July 24, 1967; issued by the Center, State Council, Military Commission and Cultural Revolution Group July 27 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 130 n.1); Mao Zedong 毛泽东, reply telegram of the Center to the Party committee of the Wuhan Military Region 武汉军区党委, drafted for the Central Committee (manuscript 手稿), July 25, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.56); Chen Zaidao 陈再道, remark on the word "comrade" in Mao''s telegram of July 25, 1967, in [[w.chen-zaidao-huiyilu]], II, 363 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.57); Shen Tao-sheng, "The ''Gang of Four'' and Lin Piao," *Renmin ribao*, May 18, 1978, translated in FBIS, May 24, 1978, E6 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.57a); [[w.zhonggong-dangshi-jiaoxue-cankao]], XXV, 505, 524 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.57b); [[w.zhonggong-dangshi-jiaoxue-cankao]], XXV, 503–506 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.55a); [[w.nianyi-da-dongluande-niandai]], 264 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.55b). Split under R25b and R17: the Wengao (XIX, 130: 七月二十五日下午十时) and the nianpu (晚十时) give Mao''s revision of the letter to Wuhan its own hour, 10 p.m.; it is now an entry. Names: Mao Zedong, Chen Zaidao, Lin Biao. Check: whether Wang Nianyi, 264, and the *Cankao ziliao*, XXV, 503–506, print the reply to the Wuhan Military Region''s Party committee (the milder letter) or only the open letter of the 27th.'
     src:
+      c: f88ac112
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, July 25, 1967: 1, 2, 3'
         - 'w.jianguo-yilai-mao-zedong XIX, 127–131: 1, 2, 3'
@@ -4983,9 +5084,8 @@ entries:
         - 'w.mao-zedong-zhuan VI, ch. 76 nn.56, 57: 2'
         - 'w.teiwes-tragedy-of-lin-biao 84 n.57: ?'
         - 'via x.1978-05-18.shen-tao-sheng-gang-of-four-and-lin-piao-renmin-ribao: ?'
-        - 'w.teiwes-tragedy-of-lin-biao 84 n.55: ?'
-      c: 29e74dce
-    tags: [name:mao-zedong, polity:prc, vis:only:prc, name:chen-zaidao]
+        - 'w.teiwes-tragedy-of-lin-biao 84 n.55: 4'
+    tags: [name:mao-zedong, polity:prc, vis:only:prc, name:chen-zaidao, name:lin-biao, ok:note-substance]
     time_zone: Asia/Shanghai
   - id: cal.1967-07-25.china-leadership-2
     when: July 25
@@ -4994,7 +5094,7 @@ entries:
     thread: china-wuhan
     also: [china-army]
     c: 'Peking, Tiananmen square. A rally of a million welcomes Xie Fuzhi and Wang Li back from Wuhan and backs Wuhan''s rebels; Lin Biao and Jiang Qing attend.{1} Lin proposes "smash the General Political Department''s Yamen": four directors and twenty heads of the department are put under investigation one after another.{2} Some 300,000 (by another account a million). Zhou Enlai is on the rostrum, Wang Li in a wheelchair at the center between Lin and Zhou. Wang opposed the grand reception, which Lin directed: "not for you, for the Chairman." Kuai Dafu, on the rostrum: Lin raises his hand at "down with the handful in the army."{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 25, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 168 (July 25, 1967; Zhou at the Tiananmen rally of a million welcoming Wang Li back "in victory"); [[w.macfarquhar-maos-last-revolution]], 213 (in the afternoon; the whole elite of Party, army and Group there except Mao, still in Shanghai); [[w.yang-jisheng-tiandi-fanfu]], I, 538, 540 (300,000 (by another account a million) at Tiananmen Square welcome the Center''s delegation back; Lin Biao, Zhou and all the leaders on the rostrum, Wang Li in a wheelchair at the center between Lin and Zhou; Wang opposed the grand reception, which Lin directed: "not for you, for the Chairman"; Kuai Dafu on the rostrum: Lin raises his hand to "down with the handful in the army," and in a rest says the July 20 incident has set them a subject to make a great article of; next, the Military Regions); [[w.teiwes-tragedy-of-lin-biao]], 84 (Lin accepts the Cultural Revolution Group''s demand for a million-strong welcome for Wang Li and his associates, and is prominent at the rally); [[w.teiwes-tragedy-of-lin-biao]], 44 (Lin, having withdrawn his support of Xiao Hua by July after a hint from Mao, 44 n.85, endorses on the 25th the moves of Li Na, Jiang Qing''s and Mao''s daughter, to "demolish" the General Political Department, and backs the faction of Wu Faxian, Li Zuopeng and Qiu Huizuo); [[w.dikotter-cultural-revolution]], 151 n.5 (a million march in a great rally welcoming Xie Fuzhi and Wang Li as martyrs; "Down with Chen Zaidao!"); [[w.yang-jisheng-tiandi-fanfu]], I, 538, 540. Made public: 2013. To check: [[w.li-insiders-account-of-the]], 73 (cited by [[w.macfarquhar-maos-last-revolution]], 213 n.52a); [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 255 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 538 n.61); Xu Aijing 許愛晶, *Qinghua Kuai Dafu* 《清華蒯大富》 (Zhongguo wenhua lishi chubanshe, Hong Kong, 2011), 289 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 540 n.64); [[w.wen-feng-shentanxia-de-lin-biao]], 149–151, 154 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.56a); [[w.yunsheng-maojiawan-jishi]], 126–129 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.56b). Names: Xie Fuzhi, Wang Li, Lin Biao, Jiang Qing, Zhou Enlai, Kuai Dafu.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, July 25, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 168 (July 25, 1967; Zhou at the Tiananmen rally of a million welcoming Wang Li back "in victory"); [[w.macfarquhar-maos-last-revolution]], 213 (in the afternoon; the whole elite of Party, army and Group there except Mao, still in Shanghai); [[w.yang-jisheng-tiandi-fanfu]], I, 538, 540 (300,000 (by another account a million) at Tiananmen Square welcome the Center''s delegation back; Lin Biao, Zhou and all the leaders on the rostrum, Wang Li in a wheelchair at the center between Lin and Zhou; Wang opposed the grand reception, which Lin directed: "not for you, for the Chairman"; Kuai Dafu on the rostrum: Lin raises his hand to "down with the handful in the army," and in a rest says the July 20 incident has set them a subject to make a great article of; next, the Military Regions); [[w.teiwes-tragedy-of-lin-biao]], 84 (Lin accepts the Cultural Revolution Group''s demand for a million-strong welcome for Wang Li and his associates, and is prominent at the rally); [[w.teiwes-tragedy-of-lin-biao]], 44 (Lin, having withdrawn his support of Xiao Hua by July after a hint from Mao, 44 n.85, endorses on the 25th the moves of Li Na, Jiang Qing''s and Mao''s daughter, to "demolish" the General Political Department, and backs the faction of Wu Faxian, Li Zuopeng and Qiu Huizuo); [[w.dikotter-cultural-revolution]], 151 n.5 (a million march in a great rally welcoming Xie Fuzhi and Wang Li as martyrs; "Down with Chen Zaidao!"); [[w.yang-jisheng-tiandi-fanfu]], I, 538, 540. Made public (the parts done in private: the planning of the welcome, Wang Li''s objection to it and Lin''s reply): [[w.yunsheng-maojiawan-jishi]], 126–129 (1988; marking not seen; cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.56b). To check: [[w.li-insiders-account-of-the]], 73 (cited by [[w.macfarquhar-maos-last-revolution]], 213 n.52a); [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 255 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 538 n.61); Xu Aijing 許愛晶, *Qinghua Kuai Dafu* 《清華蒯大富》 (Zhongguo wenhua lishi chubanshe, Hong Kong, 2011), 289 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 540 n.64); [[w.wen-feng-shentanxia-de-lin-biao]], 149–151, 154 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.56a); [[w.yunsheng-maojiawan-jishi]], 126–129 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.56b). Names: Xie Fuzhi, Wang Li, Lin Biao, Jiang Qing, Zhou Enlai, Kuai Dafu. Check: whether Zhang Yunsheng, 126–129, or Wen Feng, 149–151, 154 (1993), gives Wang Li''s objection to the reception and Lin''s reply, which Yang has from Wang Li''s *Fansi lu* (I, 538 n.61).'
     src:
       c: da95824f
       rows:
@@ -5020,7 +5120,7 @@ entries:
     follows:
       - cal.1967-07-25.china-leadership-2
     c: 'Zhou Enlai receives the delegates of both Anshan factions and sharply criticizes the two for harming output by faction: unite and go back at once to restore production. He cannot believe the Anshan question cannot be solved; if he could find time he would go; output has fallen to a thousand-odd tons a day and many coke ovens have stopped; he does not believe Anshan''s working class can watch it collapse without pain.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 168–169 (July 25, 1967, the item after). Made public: 2020. The order: after [[cal.1967-07-25.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 168–69). Names: Zhou Enlai. Check: the chronology''s note says that Jiang Qing, Chen Boda, Kang Sheng and Zhang Chunqiao first opposed Zhou''s proposal that Li Fuchun go to Anshan, then proposed Guan Feng, and that Zhou did not agree.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 168–169 (July 25, 1967, the item after). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 168–169 (2020; copyright page seen: no 内部 mark). The order: after [[cal.1967-07-25.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 168–69). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: the chronology''s note says that Jiang Qing, Chen Boda, Kang Sheng and Zhang Chunqiao first opposed Zhou''s proposal that Li Fuchun go to Anshan, then proposed Guan Feng, and that Zhou did not agree. Check: whether the 1997 edition prints it; if so, Made public: 1997 (marking not seen).'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-07-25.china-leadership-4
     when: July 25
@@ -5041,7 +5141,7 @@ entries:
     thread: china-wuhan
     also: [china-zhou-cr]
     c: 'Peking. Zhou Enlai 周恩來, Kang Sheng 康生 and Xie Fuzhi 謝富治 receive the Henan army leaders. Zhou: the rehabilitation of Henan''s Feb. 7 Commune soon touched Wuhan''s Workers'' Headquarters; "I gave four points in Wuhan, then eight; when I left it happened; they put the blame on Comrade Wang Li, wholly premeditated, aimed wholly at the Center."'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 528. Made public: 2006. To check: Zhou Enlai, Kang Sheng and Xie Fuzhi, speeches receiving the Henan army leaders, July 25, 1967, in the *Wenku* (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.30). Names: Zhou Enlai, Kang Sheng, Xie Fuzhi, Wang Li.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 528. Made public: Zhou Enlai, Kang Sheng and Xie Fuzhi, speeches receiving the Henan army leaders, July 25, 1967, in [[w.song-yongyi-zhongguo-wenhua-dageming-wenku]] (the *Wenku*, 2nd ed., 2006, as Yang gives it; cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.30). To check: Zhou Enlai, Kang Sheng and Xie Fuzhi, speeches receiving the Henan army leaders, July 25, 1967, in the *Wenku* (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 528 n.30). Names: Zhou Enlai, Kang Sheng, Xie Fuzhi, Wang Li. Check: whether an earlier edition of the *Wenku* (the card gives no year) printed the speeches.'
     src:
       c: d5e16d87
       rows:
@@ -5209,8 +5309,10 @@ entries:
     place: peking
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-07-26.china-leadership-2
     c: 'Zhou Enlai chairs, at the Jingxi Hotel, the enlarged liaison meeting of the Standing Committee: Politburo members, Cultural Revolution Group members, heads of the General Department''s and services and the regional and military-district heads in Peking. Xie Fuzhi and Wu Faxian call Chen Zaidao and others the "ringleaders" of the "July 20 counter-revolutionary riot" and attack Xu Xiangqian. Wu Faxian also fights Chen Zaidao and the others, for which Zhou rebukes him sharply; Jiang Qing praises Wu for "the rebel spirit".{1} Chen Zaidao and Zhong Hanhua are struggled. Zhou to Chen: "Chen Zaidao, yours is a betrayal of Chairman Mao and the Party!" Wu Faxian, Liu Feng and others tear the badges from their collars and caps and make them bow in the "jet plane"; Wu slaps Chen.{2} The meeting runs six to seven hours. When Wu boxes Chen''s ears, Chen Yi and Tan Zhenlin walk out; Xu Xiangqian, accused, rejects it and leaves. In a recess orderlies beat the Wuhan officers. Kang Sheng cuts Chen off when he appeals to him.{3} Ye Jianying attends.{4}'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 169 (July 26, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 213 (six or seven hours at the Capital West Hotel; Wu Faxian, urged on by Jiang Qing, boxes Chen Zaidao''s ears; Chen Yi and Tan Zhenlin walk out; Xu Xiangqian leaves; orderlies beat the Wuhan officers in a recess; Zhou rebukes Wu and the orderlies; Kang Sheng cuts Chen short); [[w.yang-jisheng-tiandi-fanfu]], I, 539 (Zhou chairs the enlarged Standing Committee liaison meeting in the first conference room of the Jingxi Hotel; Chen Zaidao and Zhong Hanhua, brought to Peking on July 24, are struggled; Zhou: "Chen Zaidao, yours is a betrayal of Chairman Mao and the Party!"; Wu Faxian, Liu Feng and others tear off their badges and give them the "jet plane," and Wu slaps Chen); [[w.dikotter-cultural-revolution]], 150–151 n.5 (a marathon meeting of six hours at the Capital West Hotel; Wu Faxian, in charge, shouts down and slaps Chen Zaidao; Xu Xiangqian accused of standing behind the rebellion); [[w.liu-jixian-ye-jianying-nianpu]], II, 969 (July 26, 1967; afternoon; Ye Jianying 叶剑英 at the liaison meeting of the Politburo Standing Committee, the Politburo and Cultural Revolution Group members, the heads of the general departments, services and arms, and of the military regions and districts in Peking attending, which criticizes Chen Zaidao''s 陈再道 "errors" in the July 20 incident); [[w.yang-jisheng-tiandi-fanfu]], I, 539; [[w.macfarquhar-maos-last-revolution]], 213; [[w.liu-jixian-ye-jianying-nianpu]], II, 969. Made public: 1989. To check: [[w.zaidao-haojie-zhongde-yi-mu]], 58 (cited by [[w.macfarquhar-maos-last-revolution]], 213 n.53); *Qiu Huizuo huiyilu* 《邱會作回憶錄》 (Xin shiji chubanshe 新世紀出版社, Hong Kong, 2011), 532–535 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 539 n.62a); Bu Weihua 卜偉華, *Zalan jiu shijie: wenhua dageming de dongluan yu haojie* 《砸爛舊世界——文化大革命的動亂與浩劫》 (Chinese University Press, Hong Kong, 2008), 540 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 539 n.62b). See [[cal.1967-07-26.china-leadership]]. Names: Zhou Enlai, Xie Fuzhi, Wu Faxian, Chen Zaidao, Xu Xiangqian, Jiang Qing, Chen Yi, Tan Zhenlin, Kang Sheng, Liu Feng, Ye Jianying, Zhong Hanhua.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 169 (July 26, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 213 (six or seven hours at the Capital West Hotel; Wu Faxian, urged on by Jiang Qing, boxes Chen Zaidao''s ears; Chen Yi and Tan Zhenlin walk out; Xu Xiangqian leaves; orderlies beat the Wuhan officers in a recess; Zhou rebukes Wu and the orderlies; Kang Sheng cuts Chen short); [[w.yang-jisheng-tiandi-fanfu]], I, 539 (Zhou chairs the enlarged Standing Committee liaison meeting in the first conference room of the Jingxi Hotel; Chen Zaidao and Zhong Hanhua, brought to Peking on July 24, are struggled; Zhou: "Chen Zaidao, yours is a betrayal of Chairman Mao and the Party!"; Wu Faxian, Liu Feng and others tear off their badges and give them the "jet plane," and Wu slaps Chen); [[w.dikotter-cultural-revolution]], 150–151 n.5 (a marathon meeting of six hours at the Capital West Hotel; Wu Faxian, in charge, shouts down and slaps Chen Zaidao; Xu Xiangqian accused of standing behind the rebellion); [[w.liu-jixian-ye-jianying-nianpu]], II, 969 (July 26, 1967; afternoon; Ye Jianying 叶剑英 at the liaison meeting of the Politburo Standing Committee, the Politburo and Cultural Revolution Group members, the heads of the general departments, services and arms, and of the military regions and districts in Peking attending, which criticizes Chen Zaidao''s 陈再道 "errors" in the July 20 incident); [[w.yang-jisheng-tiandi-fanfu]], I, 539; [[w.macfarquhar-maos-last-revolution]], 213; [[w.liu-jixian-ye-jianying-nianpu]], II, 969. Made public: 1989. The order: after [[cal.1967-07-26.china-leadership-2]], the hours the page gives (凌晨, before dawn, then the meeting) ([[w.zhou-enlai-nianpu-1949-2020]], III, 169). To check: [[w.zaidao-haojie-zhongde-yi-mu]], 58 (cited by [[w.macfarquhar-maos-last-revolution]], 213 n.53); *Qiu Huizuo huiyilu* 《邱會作回憶錄》 (Xin shiji chubanshe 新世紀出版社, Hong Kong, 2011), 532–535 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 539 n.62a); Bu Weihua 卜偉華, *Zalan jiu shijie: wenhua dageming de dongluan yu haojie* 《砸爛舊世界——文化大革命的動亂與浩劫》 (Chinese University Press, Hong Kong, 2008), 540 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 539 n.62b). See [[cal.1967-07-26.china-leadership]]. Names: Zhou Enlai, Xie Fuzhi, Wu Faxian, Chen Zaidao, Xu Xiangqian, Jiang Qing, Chen Yi, Tan Zhenlin, Kang Sheng, Liu Feng, Ye Jianying, Zhong Hanhua.'
     src:
       c: df08ce91
       rows:
@@ -5230,8 +5332,10 @@ entries:
     when: July 26
     date: '1967-07-26'
     thread: china-zhou
+    follows:
+      - cal.1967-07-26.china-leadership-3
     c: Zhou Enlai goes in the evening to Lin Biao's for a meeting.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 169 (July 26, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Lin Biao.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 169 (July 26, 1967, the item after). Made public: 2020. The order: after [[cal.1967-07-26.china-leadership-3]], the hours the page gives (the meeting, then 晚, the evening) ([[w.zhou-enlai-nianpu-1949-2020]], III, 169). Names: Zhou Enlai, Lin Biao.'
     tags: [name:zhou-enlai, name:lin-biao, polity:prc, vis:only:prc]
   - id: cal.1967-07-26.china-leadership-5
     when: July 26
@@ -5301,10 +5405,10 @@ entries:
     time: 1967-07-28T02:30Z
     place: washington
     thread: civil-disorders-kerner
-    c: 'Johnson''s address on civil disorders, 10:30 p.m.{1} "We have endured a week such as no nation should live through." A National Advisory Commission on Civil Disorders: Kerner chairman, Lindsay vice chairman;{2} Fred Harris and Brooke of the Senate, Corman and McCulloch of the House; Abel of the Steelworkers, Thornton of Litton Industries, Wilkins of the NAACP, Peden of Kentucky''s Commerce Department, Jenkins, Atlanta''s chief of police. The looting and arson "not part of the civil rights protest"; new riot-control training for the National Guard; the FBI to look for evidence of conspiracy; the House''s defeat of the rat bill and the cut in model cities funds named. A day of prayer, July 30.{3}'
-    n: 'The President''s Address to the Nation on Civil Disorders, [1967 Pub. Papers 721](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=113) (July 27, 1967). [Johnson and Lindsay, 5:02 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-john-lindsay-july-27-1967), July 27, Conversation WH6707-01-12009 (Miller Center). [[w.califano-triumph-and-tragedy-of]], 219–20 (decided that day; Califano against; Kerner chosen to be controlled; Ginsburg called back from Seattle; "if we should settle for order that is imposed by the muzzle of a gun"); [[w.branch-at-canaans-edge]], 633 ("We deplore the few who rely upon words and works of terror"); [[w.bernstein-guns-or-butter]], 419; [[w.zaroulis-who-spoke-up]], 120 (July 27, after four days of rioting in Detroit: Johnson announces a commission chaired by Governor Kerner; the address quoted); [[w.dallek-flawed-giant]], 415 (the televised address; the commission under Kerner, Lindsay vice chairman; the House''s ridicule of the rat bill as a "civil rats bill"; not the hour, the other members, the Guard, the FBI, the day of prayer or the House''s defeat of the bill). To check: [[w.report-of-the-national]]; [[w.gillon-separate-and-unequal]]; [[w.barnhart-kerner]]; [[w.harris-potomac-fever]]; [[w.cannato-ungovernable-city]]; [[w.flamm-law-and-order]]; [[w.mclaughlin-long-hot-summer-of]]; [*New York Times*, July 28, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/28/issue.html), rojop MG WL (cited by [[w.branch-at-canaans-edge]], 633); [*New York Times*, July 29, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/29/issue.html), at 24 (cited by [[w.branch-at-canaans-edge]], 633); "U.S. Combat Loss in Vietnam Drops to Six-Month Low," [*New York Times*, Aug. 4, 1967](https://timesmachine.nytimes.com/timesmachine/1967/08/04/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 633). Names: Kerner, Lindsay, Harris, Brooke, Corman, McCulloch, Abel, Thornton, Wilkins, Peden, Jenkins, Johnson.'
+    c: 'Johnson''s address on civil disorders, 10:30 p.m.{1} "We have endured a week such as no nation should live through." A National Advisory Commission on Civil Disorders: Kerner chairman, Lindsay vice chairman;{2} Fred Harris and Brooke of the Senate, Corman and McCulloch of the House; Abel of the Steelworkers, Thornton of Litton Industries, Wilkins of the NAACP, Peden of Kentucky''s Commerce Department, Jenkins, Atlanta''s chief of police. The looting and arson "not part of the civil rights protest"; new riot-control training for the National Guard; the FBI to look for evidence of conspiracy; the House''s defeat of the rat bill and the cut in model cities funds named. A day of prayer, July 30.{3} Johnson: it would "compound the tragedy ... if we should settle for order that is imposed by the muzzle of a gun."{4}'
+    n: 'The President''s Address to the Nation on Civil Disorders, [1967 Pub. Papers 721](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=113) (July 27, 1967). [Johnson and Lindsay, 5:02 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-john-lindsay-july-27-1967), July 27, Conversation WH6707-01-12009 (Miller Center). [[w.califano-triumph-and-tragedy-of]], 219–20 (decided that day; Califano against; Kerner chosen to be controlled; Ginsburg called back from Seattle; "if we should settle for order that is imposed by the muzzle of a gun"); [[w.branch-at-canaans-edge]], 633 ("We deplore the few who rely upon words and works of terror"); [[w.bernstein-guns-or-butter]], 419; [[w.zaroulis-who-spoke-up]], 120 (July 27, after four days of rioting in Detroit: Johnson announces a commission chaired by Governor Kerner; the address quoted); [[w.dallek-flawed-giant]], 415 (the televised address; the commission under Kerner, Lindsay vice chairman; the House''s ridicule of the rat bill as a "civil rats bill"; not the hour, the other members, the Guard, the FBI, the day of prayer or the House''s defeat of the bill); [[w.califano-triumph-and-tragedy-of]], 220. To check: [[w.report-of-the-national]]; [[w.gillon-separate-and-unequal]]; [[w.barnhart-kerner]]; [[w.harris-potomac-fever]]; [[w.cannato-ungovernable-city]]; [[w.flamm-law-and-order]]; [[w.mclaughlin-long-hot-summer-of]]; [*New York Times*, July 28, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/28/issue.html), rojop MG WL (cited by [[w.branch-at-canaans-edge]], 633); [*New York Times*, July 29, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/29/issue.html), at 24 (cited by [[w.branch-at-canaans-edge]], 633); "U.S. Combat Loss in Vietnam Drops to Six-Month Low," [*New York Times*, Aug. 4, 1967](https://timesmachine.nytimes.com/timesmachine/1967/08/04/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 633). Names: Kerner, Lindsay, Harris, Brooke, Corman, McCulloch, Abel, Thornton, Wilkins, Peden, Jenkins, Johnson.'
     src:
-      c: 310c952d
+      c: e7ddc502
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=113: 1, 2, 3'
         - 'https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-john-lindsay-july-27-1967: 1, 2, 3'
@@ -5316,7 +5420,8 @@ entries:
         - 'w.bernstein-guns-or-butter 419: 1'
         - 'w.zaroulis-who-spoke-up 120: ?'
         - 'w.dallek-flawed-giant 415: ?'
-    tags: [name:johnson-lyndon-b, name:kerner-otto, name:lindsay-john-v, name:harris-fred-r, name:brooke-edward-w, name:corman-james-c, name:mcculloch-william-m, name:abel-i-w, name:thornton-charles-b, name:wilkins-roy, name:peden-katherine-graham, name:jenkins-herbert, name:hoover-j-edgar]
+        - 'w.califano-triumph-and-tragedy-of 220: 4'
+    tags: [name:johnson-lyndon-b, name:kerner-otto, name:lindsay-john-v, name:harris-fred-r, name:brooke-edward-w, name:corman-james-c, name:mcculloch-william-m, name:abel-i-w, name:thornton-charles-b, name:wilkins-roy, name:peden-katherine-graham, name:jenkins-herbert, name:hoover-j-edgar, ok:note-substance]
     short: the address of July 27 and the Kerner Commission
   - id: cal.1967-07-27.civil-disorders-detroit
     when: July 27
@@ -5500,7 +5605,7 @@ entries:
       c: fa255a19
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 167: all'
-    tags: [polity:prc, polity:czechoslovakia]
+    tags: [polity:prc, polity:cs]
   - id: cal.1967-07-27.china-leadership-3
     when: July 27–28
     date: '1967-07-27'
@@ -5519,13 +5624,20 @@ entries:
     thread: china-wuhan
     also: [china-army]
     c: 'The Center, the State Council, the Military Commission and the Cultural Revolution Group issue "A letter to the revolutionary masses and the officers and men of Wuhan": "you have bravely defeated the ultra-arrogant attack of a handful of capitalist-roaders in the Party and the army"; some of the Region''s heads erred gravely in line, dissolving the Workers'' Headquarters and arresting many; all to be rehabilitated and released.'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 539; [[w.teiwes-tragedy-of-lin-biao]], 84 (the open letter of July 27 to the Wuhan masses, approved by Lin and by Mao: a small group of bourgeois powerholders in the Party and the army defeated; with the others'' acts it inflames the fighting in at least half a dozen provinces). To check: [[w.zhonggong-dangshi-jiaoxue-cankao]], XXV, 503–506 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.55a); [[w.nianyi-da-dongluande-niandai]], 264 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.55b); [[w.wen-feng-shentanxia-de-lin-biao]], 149–151, 154 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.56a); [[w.yunsheng-maojiawan-jishi]], 126–129 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.56b).'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 539; [[w.teiwes-tragedy-of-lin-biao]], 84 (the open letter of July 27 to the Wuhan masses, approved by Lin and by Mao: a small group of bourgeois powerholders in the Party and the army defeated; with the others'' acts it inflames the fighting in at least half a dozen provinces). Check: Teiwes, 84 n.57, has Mao approve the slogan "Drag out the small handful" on July 27 as well; whether in this letter. To check: [[w.zhonggong-dangshi-jiaoxue-cankao]], XXV, 503–506 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.55a); [[w.nianyi-da-dongluande-niandai]], 264 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.55b); [[w.wen-feng-shentanxia-de-lin-biao]], 149–151, 154 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.56a); [[w.yunsheng-maojiawan-jishi]], 126–129 (cited by [[w.teiwes-tragedy-of-lin-biao]], 84 n.56b).'
     src:
       c: a626b953
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 539: all'
         - 'w.teiwes-tragedy-of-lin-biao 84: ?'
     tags: [polity:prc, ok:fields-place]
+  - id: cal.1967-07-27.civil-disorders-kerner
+    when: July 27
+    date: '1967-07-27'
+    thread: civil-disorders-kerner
+    c: Johnson calls David Ginsburg back from Seattle, on his first family vacation in years, to be the staff director of the new commission on civil disorders, by Califano.
+    n: '[[w.califano-triumph-and-tragedy-of]], 220. Check: the day; Califano tells it with the commission''s founding of July 27. See [[cal.1967-07-27.civil-disorders]]. Names: Johnson, Ginsburg.'
+    tags: [name:johnson-lyndon-b, name:ginsburg-david, ok:fields-place]
   - id: cal.1967-07-28.crime-and-hijacking-ca
     when: July 28
     date: '1967-07-28'
@@ -5825,8 +5937,10 @@ entries:
     date: '1967-07-30'
     thread: china-wuhan
     also: [china-zhou-cr, china-army]
+    follows:
+      - cal.1967-07-30.china-leadership
     c: 'Zhou Enlai receives the Hunan Military District''s heads and delegates of Hunan''s two factions: if Hunan is not brought under control it is dangerous; the Region''s and subdistricts'' comrades must stop at once the reckless issue and seizing of guns; guns issued must be taken back.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 170–171 (July 30, Aug. 1, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 170–171 (July 30, Aug. 1, 1967, the item after). Made public: 2020. The order: after [[cal.1967-07-30.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 170, 170–171, its order on the pages). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-07-30.china-leadership-3
     when: July 30
@@ -6216,6 +6330,7 @@ entries:
     when: July
     date: 1967-07
     thread: robert-kennedy
+    also: [american-indians]
     c: Robert Kennedy ends his rafting trip down the Colorado with a visit to an Indian reservation.
     n: '[[w.thomas-robert-kennedy]], 352. To check: [*New York Times*, July 6, 1967](https://timesmachine.nytimes.com/timesmachine/1967/07/06/issue.html) (cited by [[w.thomas-robert-kennedy]], 468). See [[cal.1967-07-01.robert-kennedy]]. Names: Robert Kennedy. Check: the day and the reservation.'
     src:
@@ -6477,8 +6592,10 @@ entries:
     when: July 31
     date: '1967-07-31'
     thread: elections-1968-johnson
+    follows:
+      - cal.1967-07-31.civil-disorders-detroit
     c: 'Lady Bird Johnson''s diary, on what has been on her mind "over the weekend," after a Sunday poll showing "a distinct downward trend" in approval of Johnson''s handling of the war: "Our own decision, our hope, our determination, is to leave when this term ends." When to tell it: "in the fall, as John Connally suggested? Or not until March 1968—my own idea?"'
-    n: '[[w.johnson-white-house-diary]], 549–50 (Mrs. Johnson''s account; Connally''s suggestion undated). Made public: 1970. Names: Lady Bird Johnson, Johnson, Connally.'
+    n: '[[w.johnson-white-house-diary]], 549–50 (Mrs. Johnson''s account; Connally''s suggestion undated). Made public: 1970. The order: after [[cal.1967-07-31.civil-disorders-detroit]], the diary''s order alone ([[w.johnson-white-house-diary]], 549, 549–50, its order on the pages, under the day''s heading). Names: Lady Bird Johnson, Johnson, Connally.'
     tags: [name:johnson-lady-bird, name:johnson-lyndon-b, name:connally-john]
   - id: cal.1967-07-31.china-leadership
     when: July 31
@@ -6501,7 +6618,7 @@ entries:
     thread: china-wuhan
     also: [china-zhou-cr, china-army]
     c: In the first ten days and the middle of July armed fighting in Changsha, Hunan, kills a dozen or more. To settle Hunan Zhou Enlai talks in turn with the Hunan Military District, the Party committees heads and the mass bodies.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165 (July, early and mid 1967). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 165 (July, early and mid 1967). Made public: Zhou''s talks, [[w.zhou-enlai-nianpu-1949-2020]], III, 165 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-07-31.china-leadership-2
     when: July 31
@@ -6714,7 +6831,7 @@ entries:
     thread: china-wuhan
     also: [china-army]
     c: The 1st Hubei Military District Independent Division is disarmed and sent to labor camps outside Wuhan for "political training"; the 15th Airborne takes its headquarters and its 1st, 2nd, 3rd and 5th Regiments, the 29th Division its 4th and 6th.
-    n: '[[w.macfarquhar-maos-last-revolution]], 214; [[w.dikotter-cultural-revolution]], 151 n.5 (on July 27 a new team of military leaders close to Lin Biao takes control of Wuhan, forcibly disarming the units that had suppressed mass organizations). To check: [[w.nianyi-da-dongluande-niandai]], 264–266 (cited by [[w.macfarquhar-maos-last-revolution]], 214 n.55a); [[w.shaoguang-failure-of-charisma]], 159–160 (cited by [[w.macfarquhar-maos-last-revolution]], 214 n.55b). Check: the day.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 214; [[w.dikotter-cultural-revolution]], 151 n.5 (on July 27 a new team of military leaders close to Lin Biao takes control of Wuhan, forcibly disarming the units that had suppressed mass organizations). Made public: [[w.nianyi-da-dongluande-niandai]], 264–266 (1988; copyright page seen: no 内部 mark; cited by [[w.macfarquhar-maos-last-revolution]], 214 n.55a). To check: [[w.nianyi-da-dongluande-niandai]], 264–266 (cited by [[w.macfarquhar-maos-last-revolution]], 214 n.55a); [[w.shaoguang-failure-of-charisma]], 159–160 (cited by [[w.macfarquhar-maos-last-revolution]], 214 n.55b). Check: the day. Check: whether Wang Nianyi (264–266) prints the disarming; MacFarquhar''s n.55 closes a paragraph that runs on to the killings of the following months; if not, Made public: [[w.shaoguang-failure-of-charisma]], 159–160 (1995), if it prints it, else [[w.macfarquhar-maos-last-revolution]], 214 (2006).'
     src:
       c: 493d9de2
       rows:
@@ -7100,7 +7217,7 @@ entries:
     place: shanghai
     thread: china-wuhan
     c: 'Shanghai 上海: Zhang Chunqiao 张春桥 asks, days after Mao''s 毛泽东 arrival from Wuhan 武汉, that the workers be allowed to set up their own militias; Mao agrees.'
-    n: '[[w.dikotter-cultural-revolution]], 152 n.10. Made public: 2016 at the latest. To check: [[w.perry-proletarian-power]], 139–141 (cited by [[w.dikotter-cultural-revolution]], 152 n.10a); [[w.jiaqi-turbulent-decade]], 390 (cited by [[w.dikotter-cultural-revolution]], 152 n.10b); Yiching Wu, *The Cultural Revolution at the Margins* (2014), 139 (cited by [[w.dikotter-cultural-revolution]], 152 n.10c). Names: Zhang Chunqiao, Mao Zedong.'
+    n: '[[w.dikotter-cultural-revolution]], 152 n.10. Made public: [[w.jiaqi-turbulent-decade]], 390 (1996; cited by [[w.dikotter-cultural-revolution]], 152 n.10b). To check: [[w.perry-proletarian-power]], 139–141 (cited by [[w.dikotter-cultural-revolution]], 152 n.10a); [[w.jiaqi-turbulent-decade]], 390 (cited by [[w.dikotter-cultural-revolution]], 152 n.10b); Yiching Wu, *The Cultural Revolution at the Margins* (2014), 139 (cited by [[w.dikotter-cultural-revolution]], 152 n.10c). Names: Zhang Chunqiao, Mao Zedong. Check: which of the three works of Dikötter''s n.10 prints Zhang Chunqiao''s request; the note closes a paragraph that runs on to the battle at the Shanghai Diesel Engine Factory of Aug. 4.'
     src:
       c: cf2d90db
       rows:
@@ -7136,7 +7253,7 @@ entries:
     thread: china-wuhan
     also: [china-propaganda]
     c: 'Yang Keming 杨克明 sends Qi Benyu 戚本禹 and Jiang Qing 江青 a special report, "How Peking University''s first Marxist-Leninist poster in the country came about" 〈北京大学的全国第一张马列主义大字报的产生经过〉: Zhang Enci 张恩慈 was the center of the philosophy department''s leftists; at the crucial moment Kang Sheng 康生 and Cao Yi''ou 曹轶欧, through Zhang, told them they could write a poster.'
-    n: '[[w.pu-weihua-zalan-jiu-shijie]], 128 n.71b. Made public: 2002 (Xiang Luo and Meng Jin). To check: Xiang Luo 向洛 and Meng Jin 孟金, 〈全國「第一張大字報」出籠真相〉, *Zhonggong dangshi ziliao* 《中共黨史資料》, no. 83 (2002), 113–127 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 128 n.71c). Names: Jiang Qing, Kang Sheng, Yang Keming, Qi Benyu, Zhang Enci.'
+    n: '[[w.pu-weihua-zalan-jiu-shijie]], 128 n.71b. Made public: Xiang Luo 向洛 and Meng Jin 孟金, 〈全國「第一張大字報」出籠真相〉, *Zhonggong dangshi ziliao* 《中共黨史資料》, no. 83 (2002), 113–127 (marking not seen; cited by [[w.pu-weihua-zalan-jiu-shijie]], 128 n.71c). To check: Xiang Luo 向洛 and Meng Jin 孟金, 〈全國「第一張大字報」出籠真相〉, *Zhonggong dangshi ziliao* 《中共黨史資料》, no. 83 (2002), 113–127 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 128 n.71c). Names: Jiang Qing, Kang Sheng, Yang Keming, Qi Benyu, Zhang Enci.'
     src:
       c: 4dc01f39
       rows:
@@ -7170,3 +7287,12 @@ entries:
       - 1967-07-31T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1967-07.king-2
+    when: July, after the 10th
+    date: 1967-07
+    at: after 1967-07-10
+    thread: king
+    also: [civil-rights-the-executive]
+    c: 'Hoover, on DeLoach''s report of Johnson''s word for leaks against Carmichael but not King: "I assume we have to do it, but I don''t like it."'
+    n: '[[w.branch-at-canaans-edge]], 629. To check: Hoover''s handwritten note on DeLoach to Tolson, July 10, 1967 (cited by [[w.branch-at-canaans-edge]], 628). See [[cal.1967-07-10.king]]. Names: Hoover, DeLoach, Johnson, Carmichael, King.'
+    tags: [name:hoover-j-edgar, name:deloach-cartha, name:johnson-lyndon-b, name:carmichael-stokely, name:king-martin-luther-jr]

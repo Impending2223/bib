@@ -237,7 +237,7 @@ entries:
       c: 733ecf81
       rows:
         - 'w.jianguo-yilai-mao-zedong XV, 143–145: all'
-    tags: [polity:prc, polity:hungary, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:kadar-janos, name:dobi]
+    tags: [polity:prc, polity:hu, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:kadar-janos, name:dobi]
   - id: cal.1960-04-02.china-leadership-4
     when: Apr. 2
     date: '1960-04-02'
@@ -260,8 +260,10 @@ entries:
     date: '1960-04-02'
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1960-04-02.china-leadership-4
     c: Peking 北京. Yang Shangkun 杨尚昆 at the Peking Hospital 北京医院 for his teeth.
-    n: '[[w.yang-shangkun-riji]], I, 495 (Apr. 2, 1960). The words: 11时去北京医院看牙 (I, 495). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun. Check: the hour: "11时", entered after the afternoon''s meeting.'
+    n: '[[w.yang-shangkun-riji]], I, 495 (Apr. 2, 1960). The words: 11时去北京医院看牙 (I, 495). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1960-04-02.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], I, 495, its order on the page). Names: Yang Shangkun. Check: the hour: "11时", entered after the afternoon''s meeting.'
     src:
       c: 23f28db8
       rows:
@@ -321,7 +323,7 @@ entries:
       c: 9f8c1bf0
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 136: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1960-04-03.china-leadership-2
     when: Apr. 3
     date: '1960-04-03'
@@ -359,24 +361,28 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 telegraphs Son Sann 松山, Deputy Prime Minister and Foreign Minister of Cambodia, in condolence on the death of King Suramarit 苏拉玛里特.
     n: '[[w.chen-yi-nianpu]], 809. Names: Chen Yi, Son Sann.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:son-sann]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:son-sann]
   - id: cal.1960-04-03.china-leadership-6
     when: Apr. 3
     date: '1960-04-03'
     thread: china-foreign
     also: [comecon]
+    follows:
+      - cal.1960-04-03.china-leadership-5
     c: Chen Yi 陈毅 telegraphs Endre Sík 西克·安德烈, the Hungarian Foreign Minister, on the fifteenth anniversary of Hungary's liberation.
-    n: '[[w.chen-yi-nianpu]], 809. Names: Chen Yi.'
-    tags: [polity:prc, polity:hungary, name:chen-yi]
+    n: '[[w.chen-yi-nianpu]], 809. The order: after [[cal.1960-04-03.china-leadership-5]], the printed order alone ([[w.chen-yi-nianpu]], 809, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:hu, name:chen-yi]
   - id: cal.1960-04-03.china-leadership-7
     when: Apr. 3
     date: '1960-04-03'
     place: peking
     thread: china-foreign
     also: [comecon]
+    follows:
+      - cal.1960-04-03.china-leadership-6
     c: The CPPCC auditorium 政协礼堂, Peking 北京. Chen Yi 陈毅 speaks at the rally of the capital's circles for the fifteenth anniversary of Hungary's liberation.
-    n: '[[w.chen-yi-nianpu]], 809. The words: 晚上 (809). Names: Chen Yi.'
-    tags: [polity:prc, polity:hungary, name:chen-yi]
+    n: '[[w.chen-yi-nianpu]], 809. The words: 晚上 (809). The order: after [[cal.1960-04-03.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 809, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:hu, name:chen-yi]
     time_range:
       - 1960-04-03T11:00Z
       - 1960-04-03T14:00Z
@@ -391,7 +397,7 @@ entries:
       - cal.1960-04-03.china-leadership-7
     c: Chen Yi 陈毅, with Zhu De 朱德, Dong Biwu 董必武, Shen Junru 沈钧儒 and Guo Moruo 郭沫若, receives the whole delegation of the Hungarian–Chinese Friendship Association led by *Pataji Yanuoshi* 帕塔基·亚诺什.
     n: '[[w.chen-yi-nianpu]], 809. The words: 晚上 (809). The order: after [[cal.1960-04-03.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 809). Names: Chen Yi, Zhu De, Dong Biwu, Shen Junru, Guo Moruo.'
-    tags: [polity:prc, polity:hungary, name:chen-yi, name:zhu-de, name:dong-biwu, name:guo-moruo, name:shen-junru]
+    tags: [polity:prc, polity:hu, name:chen-yi, name:zhu-de, name:dong-biwu, name:guo-moruo, name:shen-junru]
     time_range:
       - 1960-04-03T11:00Z
       - 1960-04-03T14:00Z
@@ -464,15 +470,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1960-04-04.china-leadership-2
     c: Zhou Enlai at the Cambodian Embassy, in condolence on the death of the King.{1} On the way he tells Peking's vice-mayor that horse carts need dung bags and the Public Security Bureau should see to it.{2}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 301 (Apr. 4, 1960); [[w.zhou-enlai-waijiao-huodong]], 272 (Apr. 4, 1960; 上午, 柬埔寨驻华大使馆); [[w.chen-yi-nianpu]], 809 (Apr. 4, 1960, morning; Chen Yi with Zhou Enlai at the Cambodian Embassy in condolence on King Norodom Suramarit''s death). Made public: 1993. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 301 (Apr. 4, 1960); [[w.zhou-enlai-waijiao-huodong]], 272 (Apr. 4, 1960; 上午, 柬埔寨驻华大使馆); [[w.chen-yi-nianpu]], 809 (Apr. 4, 1960, morning; Chen Yi with Zhou Enlai at the Cambodian Embassy in condolence on King Norodom Suramarit''s death). Made public: 1993. The order: after [[cal.1960-04-04.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 300, 301). Names: Zhou Enlai.'
     src:
       c: 2c91ea71
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 301: ?'
         - 'w.zhou-enlai-waijiao-huodong 272: 1'
         - 'w.chen-yi-nianpu 809: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, vis:only:prc]
     time_range:
       - 1960-04-03T22:00Z
       - 1960-04-04T04:00Z
@@ -492,8 +500,11 @@ entries:
     date: '1960-04-04'
     thread: china-zhou-foreign
     also: [south-asia]
+    follows:
+      - cal.1960-04-04.china-leadership-2
+      - cal.1960-04-04.china-leadership
     c: Zhou Enlai with Zhang Hanfu and others on the plan for the negotiations in India.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 301 (Apr. 4, 1960). Made public: 1997. Names: Zhou Enlai, Zhang Hanfu.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 301 (Apr. 4, 1960). Made public: 1997. The order: after [[cal.1960-04-04.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 300, 301). The order: after [[cal.1960-04-04.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 301, its order on the page). Names: Zhou Enlai, Zhang Hanfu.'
     tags: [polity:prc, name:zhou-enlai, name:chang-han-fu, vis:only:prc, name:zhang-hanfu]
   - id: cal.1960-04-04.china-leadership-4
     when: Apr. 4
@@ -509,7 +520,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 272: all'
         - 'w.chen-yi-nianpu 809: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1771: ?'
-    tags: [polity:prc, polity:hungary, name:zhou-enlai]
+    tags: [polity:prc, polity:hu, name:zhou-enlai]
     time_range:
       - 1960-04-04T11:00Z
       - 1960-04-04T14:00Z
@@ -766,8 +777,10 @@ entries:
     date: '1960-04-05'
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1960-04-05.china-leadership
     c: 'Zhou Enlai drafts "The plan for the talks of the two premiers of China and India on the boundary question." Estimate: some agreement is possible, full settlement not likely, no result at all not likely. Policy: time and the situation favor China; seek continued relaxation without fear of delay; aim at agreement on some principles or points to ease the situation and prepare later talks toward a reasonable settlement. He sends the draft that day to Mao, Liu, Zhu, Lin and Deng.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 302 (Apr. 5, 1960); [[w.jian-zhou-enlai]], 447 (the plan, drafted under Zhou''s direction: some consensus possible, neither complete success nor total failure; at least to ease the situation). Made public: 1997. To check: Premier Zhou to visit five countries in Asia, *Waishi dongtai*, no. 22 (April 13, 1960), 2–3 (cited by [[w.jian-zhou-enlai]], 447 n.21a); [[w.zhou-enlai-zhuan-1949]], I, 557 (cited by [[w.jian-zhou-enlai]], 447 n.21c). Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Zhu De, Lin Biao, Deng Xiaoping.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 302 (Apr. 5, 1960); [[w.jian-zhou-enlai]], 447 (the plan, drafted under Zhou''s direction: some consensus possible, neither complete success nor total failure; at least to ease the situation). Made public: 1997. The order: after [[cal.1960-04-05.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 301, 302). To check: Premier Zhou to visit five countries in Asia, *Waishi dongtai*, no. 22 (April 13, 1960), 2–3 (cited by [[w.jian-zhou-enlai]], 447 n.21a); [[w.zhou-enlai-zhuan-1949]], I, 557 (cited by [[w.jian-zhou-enlai]], 447 n.21c). Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Zhu De, Lin Biao, Deng Xiaoping.'
     src:
       c: bf78a16e
       rows:
@@ -934,9 +947,11 @@ entries:
     place: peking
     thread: china-mao-foreign
     also: [south-asia]
+    follows:
+      - cal.1960-04-06.china-leadership-10
     c: 'Peking, the Yinian Tang, evening. Mao''s meeting on Zhou Enlai''s journey to Burma, India and Nepal: Liu Shaoqi, Zhou, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping, Peng Zhen.'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 6, 1960. [[w.deng-xiaoping-nianpu-1904]], III, 1538 (Apr. 6, 1960; evening; Deng, with Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun and others, at Mao''s meeting on Zhou''s visits to Burma, India and Nepal); [[w.peng-zhen-nianpu-1902]], IV, 16 (Apr. 6, 1960, evening; Peng Zhen, with Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping and others, at Mao''s meeting in the Yinian Tang on Zhou Enlai''s visits to Burma, India and Nepal); [[w.zhu-de-nianpu-xinbian]], III, 1771 (Apr. 6, 1960, 8 p.m.; Zhu De 朱德 at the meeting Mao Zedong 毛泽东 calls, with Liu Shaoqi, Zhou Enlai, Chen Yun, Lin Biao, Deng Xiaoping and Peng Zhen); [[w.chen-yun-nianpu-xiuding]], III, 33 (Apr. 6: Chen Yun at the meeting Mao calls on Zhou Enlai''s journey to Burma, India and Nepal and his report to the Congress). Made public: 2013. Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping, Peng Zhen.'
-    tags: [polity:prc, polity:india, polity:burma, polity:nepal, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:chen-yun, name:lin-biao, name:deng-xiaoping, name:peng-zhen, vis:only:prc]
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 6, 1960. [[w.deng-xiaoping-nianpu-1904]], III, 1538 (Apr. 6, 1960; evening; Deng, with Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun and others, at Mao''s meeting on Zhou''s visits to Burma, India and Nepal); [[w.peng-zhen-nianpu-1902]], IV, 16 (Apr. 6, 1960, evening; Peng Zhen, with Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping and others, at Mao''s meeting in the Yinian Tang on Zhou Enlai''s visits to Burma, India and Nepal); [[w.zhu-de-nianpu-xinbian]], III, 1771 (Apr. 6, 1960, 8 p.m.; Zhu De 朱德 at the meeting Mao Zedong 毛泽东 calls, with Liu Shaoqi, Zhou Enlai, Chen Yun, Lin Biao, Deng Xiaoping and Peng Zhen); [[w.chen-yun-nianpu-xiuding]], III, 33 (Apr. 6: Chen Yun at the meeting Mao calls on Zhou Enlai''s journey to Burma, India and Nepal and his report to the Congress). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1538 (2009; copyright page seen: no 内部 mark). The order: after [[cal.1960-04-06.china-leadership-10]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 15–16, 16). To check: [[w.zhu-de-nianpu]] (the 1986 edition); [[w.chen-yun-nianpu-1905]] (the 2000 first edition). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping, Peng Zhen. Check: whether the 1986 edition of the Zhu De nianpu prints Zhu De''s part in this; if so, it is the earlier printing in China ([[w.zhu-de-nianpu]], 1986; marking not seen), by ruling 14(c). Check: whether the 2000 first edition of the Chen Yun nianpu prints Chen Yun''s part in this; if so, it is the earlier printing ([[w.chen-yun-nianpu-1905]], 2000; marking not seen).'
+    tags: [polity:prc, polity:in, polity:bu, polity:np, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:chen-yun, name:lin-biao, name:deng-xiaoping, name:peng-zhen, vis:only:prc]
     time_zone: Asia/Shanghai
   - id: cal.1960-04-06.china-leadership-2
     when: Apr. 6
@@ -955,8 +970,10 @@ entries:
     when: Apr. 6
     date: '1960-04-06'
     thread: china-zhou
+    follows:
+      - cal.1960-04-06.china-leadership-2
     c: 'Zhou Enlai inscribes for the film actress Tian Hua: study hard, remold hard, work hard.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 303 (Apr. 6, 1960). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 303 (Apr. 6, 1960). The order: after [[cal.1960-04-06.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 302, 303). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai]
   - id: cal.1960-04-06.china-leadership-4
     when: Apr. 6
@@ -1173,7 +1190,7 @@ entries:
     date: '1960-04-07'
     thread: china-mao
     c: 'Mao drafts the Center''s comment forwarding the Jiangsu committee''s report of Mar. 30 on its six-level cadre conference: the conference was held very well, the report is sent for reference. He sends it to Liu Shaoqi, Deng Xiaoping and Peng Zhen and asks Yang Shangkun to have it telegraphed. The report: the conference, Mar. 19, took two days on the situation and Mar. 22–28 on the transition to commune ownership and the commune economy; hard argument on "whether to pass over" and on conditions; the three-level ownership with the brigade as base to stay for now; "levelling and transfers" shown unworkable; the brigade economy over 70 percent of income, the commune''s about 10.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 148–150 (Apr. 7, 1960); [[w.peng-zhen-nianpu-1902]], IV, 16 (Apr. 7, 1960; Peng Zhen, Liu Shaoqi and Deng Xiaoping receive the Center''s forwarding of the Jiangsu report and Mao''s comment: the cadres learned that commune-level economy must rest on brigade-level economy, "one levelling, two transfers" and the "communist wind" will not do; Mao: "干部会议开得很好", to go to the provinces by telegram through Yang Shangkun). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Jiangsu Provincial Committee, report of Mar. 30, 1960 to the Center, Mao and the Shanghai Bureau on its six-level Party cadre conference of Mar. 19–28 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 148 n.1). See [[cal.1960-03-14.china-leadership-2]]. Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Yang Shangkun.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 148–150 (Apr. 7, 1960); [[w.peng-zhen-nianpu-1902]], IV, 16 (Apr. 7, 1960; Peng Zhen, Liu Shaoqi and Deng Xiaoping receive the Center''s forwarding of the Jiangsu report and Mao''s comment: the cadres learned that commune-level economy must rest on brigade-level economy, "one levelling, two transfers" and the "communist wind" will not do; Mao: "干部会议开得很好", to go to the provinces by telegram through Yang Shangkun). Made public: [[w.peng-zhen-nianpu-1902]], IV, 16 (2012; no copyright page in the copy; cover and catalogue show an open printing); the text in full, 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: the comment as the Center sent it by telegram, 1960; [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Jiangsu Provincial Committee, report of Mar. 30, 1960 to the Center, Mao and the Shanghai Bureau on its six-level Party cadre conference of Mar. 19–28 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 148 n.1). See [[cal.1960-03-14.china-leadership-2]]. Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Yang Shangkun.'
     src:
       c: 0bb2f59e
       rows:
@@ -1290,8 +1307,10 @@ entries:
     date: '1960-04-07'
     place: peking
     thread: china-political-legal
+    follows:
+      - cal.1960-04-07.china-leadership-3
     c: 'Peking 北京. Peng Zhen 彭真 at the second enlarged meeting of the presidium of the National People''s Congress''s 全国人大 second session: 287 speeches given, 109 still to come, the session extended two days; passages of some deputies'' speeches touching secret advanced technology cut from the printed texts.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 16. The words: 晚 (IV, 16). Made public: 2012. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 16. The words: 晚 (IV, 16). Made public: 2012. The order: after [[cal.1960-04-07.china-leadership-3]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 16, its order on the page). Names: Peng Zhen.'
     src:
       c: dc45c3e9
       rows:
@@ -1410,7 +1429,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 16: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1771: ?'
         - 'w.chen-yun-nianpu-xiuding III, 33: ?'
-    tags: [polity:prc, polity:india, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:nehru-jawaharlal, name:zhu-de, name:chen-yun, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:lu-dingyi, name:peng-dehuai, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, polity:in, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:nehru-jawaharlal, name:zhu-de, name:chen-yun, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:lu-dingyi, name:peng-dehuai, vis:only:prc, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1960-04-08.china-leadership-3
     when: Apr. 8
@@ -1510,11 +1529,12 @@ entries:
     thread: vietnam-diplomacy
     also: [china-leadership]
     c: 'British officials in Hanoi to the Foreign Office: until March the North Vietnamese reports on China perfunctory and scarce, much made of Khrushchev''s doings.'
-    n: '[[w.guan-vietnamese-communists-relations-with]], 140. Made public: 1997. To check: FO 371/152745, DV 1016/13, 8 April 1960, from Hanoi to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 140 n.27). Names: Khrushchev.'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 140 & n.27. Made public: 1997. To check: FO 371/152745, DV 1016/13, 8 April 1960, from Hanoi to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 140 n.27). Names: Khrushchev.'
     src:
       c: 2c3caf7c
       rows:
         - 'via x.1960-04-08.fo-152745-dv-1016-13: ?'
+        - 'w.guan-vietnamese-communists-relations-with 140 & n.27: all'
     tags: [polity:drv, polity:uk, vis:only:uk, name:khrushchev-nikita-s, ok:fields-place]
   - id: cal.1960-04-08.china-leadership-9
     when: Apr. 8
@@ -1525,7 +1545,7 @@ entries:
       - cal.1960-04-08.china-leadership-8
     c: Peking 北京. Zhu De 朱德 meets and gives a banquet for Jargalsaikhan 贾尔卡赛汗, chairman of Mongolia's Great People's Khural, and the Khural's delegation he leads.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1771. Names: Zhu De.'
-    tags: [polity:prc, polity:mongolia, name:zhu-de]
+    tags: [polity:prc, polity:mn, name:zhu-de]
   - id: cal.1960-04-09.conservative-movement
     when: Apr. 9
     date: '1960-04-09'
@@ -1570,7 +1590,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 272: 1, 2'
         - 'w.yang-shangkun-riji I, 498: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 16–17: ?'
-    tags: [polity:prc, polity:mongolia, name:zhou-enlai]
+    tags: [polity:prc, polity:mn, name:zhou-enlai]
     time_range:
       - 1960-04-09T04:00Z
       - 1960-04-09T10:00Z
@@ -1583,8 +1603,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [soviet-union]
+    follows:
+      - cal.1960-04-09.china-leadership-2
     c: Peking 北京. Deng Xiaoping 邓小平 with Yang Shangkun 杨尚昆 on the Lenin anniversary, 5 p.m.
-    n: '[[w.yang-shangkun-riji]], I, 498 (Apr. 9, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1539 (Apr. 9, 1960; afternoon; Deng calls Peng Zhen, Lu Dingyi, Kang Sheng, Chen Boda, Yang Shangkun and others together on the articles for Lenin''s ninetieth anniversary and the selected works and collections); [[w.peng-zhen-nianpu-1902]], IV, 17 (Apr. 9, 1960, afternoon; Peng Zhen, with Chen Boda, Lu Dingyi, Kang Sheng and others, at Deng Xiaoping''s meeting on the articles for Lenin''s ninetieth anniversary and the publication of *Lenin''s Selected Works* and of his writings on related subjects). The words: 5时 (I, 498). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Deng Xiaoping, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 498 (Apr. 9, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1539 (Apr. 9, 1960; afternoon; Deng calls Peng Zhen, Lu Dingyi, Kang Sheng, Chen Boda, Yang Shangkun and others together on the articles for Lenin''s ninetieth anniversary and the selected works and collections); [[w.peng-zhen-nianpu-1902]], IV, 17 (Apr. 9, 1960, afternoon; Peng Zhen, with Chen Boda, Lu Dingyi, Kang Sheng and others, at Deng Xiaoping''s meeting on the articles for Lenin''s ninetieth anniversary and the publication of *Lenin''s Selected Works* and of his writings on related subjects). The words: 5时 (I, 498). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1960-04-09.china-leadership-2]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 16–17, 17). Names: Deng Xiaoping, Yang Shangkun.'
     src:
       c: 5adf0823
       rows:
@@ -1607,12 +1629,13 @@ entries:
     date: '1960-04-09'
     thread: vietnam-hanoi
     c: 'British consulate-general in Hanoi to the Foreign Office, from the Czechoslovak ambassador: "quite a serious malaise" in the army, many units dispersed about the country; Giáp touring them to learn what upsets them.'
-    n: '[[w.guan-vietnamese-communists-relations-with]], 134 ("reported by British sources in April"). Made public: 1997. To check: FO 371/152746, DV 1016/16, 9 April 1960, from Hanoi to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 134 n.5). Names: Võ Nguyên Giáp.'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 134 & n.5 ("reported by British sources in April"). Made public: 1997. To check: FO 371/152746, DV 1016/16, 9 April 1960, from Hanoi to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 134 n.5). Names: Võ Nguyên Giáp.'
     src:
       c: d4820691
       rows:
         - 'via x.1960-04-09.fo-152746-dv-1016-16: ?'
-    tags: [polity:drv, polity:uk, polity:czechoslovakia, name:vo-nguyen-giap, vis:only:uk+czechoslovakia, ok:fields-place]
+        - 'w.guan-vietnamese-communists-relations-with 134 & n.5: all'
+    tags: [polity:drv, polity:uk, polity:cs, name:vo-nguyen-giap, vis:only:uk+cs, ok:fields-place]
   - id: cal.1960-04-10.china-leadership
     when: Apr. 10
     date: '1960-04-10'
@@ -1648,13 +1671,15 @@ entries:
     date: '1960-04-10'
     thread: china
     also: [africa]
+    follows:
+      - cal.1960-04-10.china-leadership
     c: Zhou Enlai telegraphs congratulations to the Second Afro-Asian People's Solidarity Conference, opening at Conakry, Guinea.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 137 (Apr. 10, 1960). Names: Zhou Enlai.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 137 (Apr. 10, 1960). The order: after [[cal.1960-04-10.china-leadership]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 137, its order on the page). Names: Zhou Enlai.'
     src:
       c: 7943cb08
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 137: all'
-    tags: [polity:prc, polity:guinea, name:zhou-enlai]
+    tags: [polity:prc, polity:gn, name:zhou-enlai]
   - id: cal.1960-04-10.china-leadership-3
     when: Apr. 10
     date: '1960-04-10'
@@ -1697,7 +1722,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 46: all'
         - 'via x.1960-04-10.liu-dingyi-liao-chengzhi-zhou-enlai-chen: ?'
-    tags: [polity:prc, polity:algeria, vis:only:prc, name:zhou-enlai, name:chen-yi, name:liao-chengzhi, name:liu-ningyi]
+    tags: [polity:prc, polity:dz, vis:only:prc, name:zhou-enlai, name:chen-yi, name:liao-chengzhi, name:liu-ningyi]
   - id: cal.1960-04-10.china-leadership-6
     when: Apr. 10
     date: '1960-04-10'
@@ -1766,16 +1791,21 @@ entries:
     date: '1960-04-11'
     thread: china-zhou-foreign
     also: [south-asia]
+    follows:
+      - cal.1960-04-11.china-leadership
     c: Zhou Enlai with Yunnan's democratic figures on the border question.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 303 (Apr. 11, 1960). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 303 (Apr. 11, 1960). Made public: 1997. The order: after [[cal.1960-04-11.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 299, 303). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1960-04-11.china-leadership-3
     when: Apr. 11
     date: '1960-04-11'
     thread: china-zhou
     also: [trade, china-economy]
+    follows:
+      - cal.1960-04-11.china-leadership
+      - cal.1960-04-11.china-leadership-2
     c: Zhou Enlai with Lei Renmin on cotton yarn exports.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 303 (Apr. 11, 1960). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 303 (Apr. 11, 1960). Made public: 1997. The order: after [[cal.1960-04-11.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 299, 303). The order: after [[cal.1960-04-11.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 303, its order on the page). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1960-04-11.china
     when: Apr. 11–15
@@ -1791,7 +1821,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 137: 1'
         - 'via x.1960-04-10.liu-dingyi-liao-chengzhi-zhou-enlai-chen: ?'
         - 'w.friedman-shadow-cold-war 46: 2'
-    tags: [polity:prc, polity:guinea, name:liao-chengzhi, name:sadat-anwar, name:lumumba-patrice, name:kasavubu-joseph]
+    tags: [polity:prc, polity:gn, name:liao-chengzhi, name:sadat-anwar, name:lumumba-patrice, name:kasavubu-joseph]
   - id: cal.1960-04-11.china-2
     when: Apr. 11
     date: '1960-04-11'
@@ -1804,7 +1834,7 @@ entries:
       c: 3eb7a285
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 138: all'
-    tags: [polity:prc, polity:guinea, name:toure-ahmed-sekou, name:ke-hua]
+    tags: [polity:prc, polity:gn, name:toure-ahmed-sekou, name:ke-hua]
   - id: cal.1960-04-11.china-leadership-4
     when: Apr. 11
     date: '1960-04-11'
@@ -1825,8 +1855,10 @@ entries:
     place: peking
     thread: china-moscow-1960
     also: [soviet-union]
+    follows:
+      - cal.1960-04-11.china-leadership
     c: Peking 北京. Deng Xiaoping 邓小平 presides, 7 to 10 p.m., at a discussion of Chen Boda's 陈伯达 article (the draft of "Long Live Leninism" 《列宁主义万岁》, by the editors' note); Yang Shangkun 杨尚昆 there.{1} At Zhongnanhai, the Jurentang; Peng Zhen, Lu Dingyi, Kang Sheng and Hu Qiaomu are there too.{2}
-    n: '[[w.yang-shangkun-riji]], I, 498 (Apr. 11, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1540 (Apr. 11–21, 1960; Deng calls Peng Zhen, Lu Dingyi, Kang Sheng, Chen Boda, Liu Lantao, Yang Shangkun, Hu Qiaomu and others together on the drafts for Lenin''s anniversary: the People''s Publishing House''s six collections of Lenin (on imperialism, the dictatorship of the proletariat, national liberation, war and peace, revisionism, the party of a new type); *Hongqi*''s "Long live Leninism"; the *Renmin ribao*''s "Forward along the road of the great Lenin"; Lu Dingyi''s speech "Unite under Lenin''s revolutionary banner"; all published Apr. 22; the three articles later a pamphlet, in English, Russian, German, Japanese and French); [[w.peng-zhen-nianpu-1902]], IV, 17 (Apr. 11, 1960, 7 p.m., Zhongnanhai, the Jurentang; Peng Zhen, with Chen Boda, Lu Dingyi, Kang Sheng, Hu Qiaomu, Yang Shangkun and others, at Deng Xiaoping''s meeting on *Hongqi*''s editorial for Lenin''s ninetieth anniversary, "Long Live Leninism"); [[w.peng-zhen-nianpu-1902]], IV, 17. The words: 晚间7时至10时 (I, 498). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). To check: *Hongqi* editorial department, "Long Live Leninism," 1960 (cited by [[w.yang-shangkun-riji]], I, 498 n.1). Names: Deng Xiaoping, Chen Boda, Yang Shangkun, Peng Zhen, Lu Dingyi, Kang Sheng, Hu Qiaomu.'
+    n: '[[w.yang-shangkun-riji]], I, 498 (Apr. 11, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1540 (Apr. 11–21, 1960; Deng calls Peng Zhen, Lu Dingyi, Kang Sheng, Chen Boda, Liu Lantao, Yang Shangkun, Hu Qiaomu and others together on the drafts for Lenin''s anniversary: the People''s Publishing House''s six collections of Lenin (on imperialism, the dictatorship of the proletariat, national liberation, war and peace, revisionism, the party of a new type); *Hongqi*''s "Long live Leninism"; the *Renmin ribao*''s "Forward along the road of the great Lenin"; Lu Dingyi''s speech "Unite under Lenin''s revolutionary banner"; all published Apr. 22; the three articles later a pamphlet, in English, Russian, German, Japanese and French); [[w.peng-zhen-nianpu-1902]], IV, 17 (Apr. 11, 1960, 7 p.m., Zhongnanhai, the Jurentang; Peng Zhen, with Chen Boda, Lu Dingyi, Kang Sheng, Hu Qiaomu, Yang Shangkun and others, at Deng Xiaoping''s meeting on *Hongqi*''s editorial for Lenin''s ninetieth anniversary, "Long Live Leninism"); [[w.peng-zhen-nianpu-1902]], IV, 17. The words: 晚间7时至10时 (I, 498). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1960-04-11.china-leadership]], the diary''s hours ([[w.yang-shangkun-riji]], I, 498: the closing session 10 to 12, the discussion 7 to 10 p.m.). To check: *Hongqi* editorial department, "Long Live Leninism," 1960 (cited by [[w.yang-shangkun-riji]], I, 498 n.1). Names: Deng Xiaoping, Chen Boda, Yang Shangkun, Peng Zhen, Lu Dingyi, Kang Sheng, Hu Qiaomu.'
     src:
       c: 1dc95c24
       rows:
@@ -1879,8 +1911,10 @@ entries:
     place: peking
     thread: china-mao-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1960-04-12.china-leadership-2
     c: 'Diaoyutai, Building 12, morning.{1} Mao''s meeting on Zhou Enlai''s journey abroad, and grain and cotton: Liu Shaoqi, Zhou, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping, Peng Zhen, Chen Yi.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 12, 1960. [[w.zhou-enlai-nianpu-1949]], II, 303, Apr. 12, 1960 (Zhou''s journey and the negotiations in India discussed (the morning meeting at Mao''s)). [[w.deng-xiaoping-nianpu-1904]], III, 1541 (Apr. 12, 1960; afternoon; Deng, with Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao and others, at Mao''s meeting on Zhou''s visits to Burma, India and Nepal and on grain); [[w.peng-zhen-nianpu-1902]], IV, 17 (Apr. 12, 1960, morning, Diaoyutai, Building 12; Peng Zhen, with Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping, Chen Yi and others, at Mao''s meeting on Zhou''s visits to Burma, India and Nepal and on grain and cotton); [[w.zhu-de-nianpu-xinbian]], III, 1772 (Apr. 12, 1960; Zhu De 朱德 at the meeting Mao Zedong 毛泽东 calls, on Zhou Enlai''s journey abroad and grain; Liu Shaoqi, Zhou Enlai, Chen Yun, Lin Biao, Deng Xiaoping, Peng Zhen, Chen Yi there); [[w.chen-yun-nianpu-xiuding]], III, 33 (Apr. 12: Chen Yun at the meeting Mao calls on Zhou Enlai''s journey). Made public: 1997. Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping, Peng Zhen, Chen Yi.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 12, 1960. [[w.zhou-enlai-nianpu-1949]], II, 303, Apr. 12, 1960 (Zhou''s journey and the negotiations in India discussed (the morning meeting at Mao''s)). [[w.deng-xiaoping-nianpu-1904]], III, 1541 (Apr. 12, 1960; afternoon; Deng, with Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao and others, at Mao''s meeting on Zhou''s visits to Burma, India and Nepal and on grain); [[w.peng-zhen-nianpu-1902]], IV, 17 (Apr. 12, 1960, morning, Diaoyutai, Building 12; Peng Zhen, with Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping, Chen Yi and others, at Mao''s meeting on Zhou''s visits to Burma, India and Nepal and on grain and cotton); [[w.zhu-de-nianpu-xinbian]], III, 1772 (Apr. 12, 1960; Zhu De 朱德 at the meeting Mao Zedong 毛泽东 calls, on Zhou Enlai''s journey abroad and grain; Liu Shaoqi, Zhou Enlai, Chen Yun, Lin Biao, Deng Xiaoping, Peng Zhen, Chen Yi there); [[w.chen-yun-nianpu-xiuding]], III, 33 (Apr. 12: Chen Yun at the meeting Mao calls on Zhou Enlai''s journey). Made public: 1997. The order: after [[cal.1960-04-12.china-leadership-2]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1540, 1541). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Lin Biao, Deng Xiaoping, Peng Zhen, Chen Yi.'
     src:
       c: d353d439
       rows:
@@ -1936,8 +1970,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [soviet-union]
+    follows:
+      - cal.1960-04-12.china-leadership-2
     c: 'Peking 北京, Yangfengjiadao 养蜂夹道, 4 to 7 p.m.: the books for Lenin''s anniversary 纪念列宁的几本书 discussed; Yang Shangkun 杨尚昆 there.'
-    n: '[[w.yang-shangkun-riji]], I, 498 (Apr. 12, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1540 (Apr. 11–21, 1960; Deng''s meetings on the Lenin anniversary drafts, from the 11th). The words: 下午4时到7时 (I, 498). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 498 (Apr. 12, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1540 (Apr. 11–21, 1960; Deng''s meetings on the Lenin anniversary drafts, from the 11th). The words: 下午4时到7时 (I, 498). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1960-04-12.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], I, 498, its order on the page). Names: Yang Shangkun.'
     src:
       c: 14827fb8
       rows:
@@ -1975,8 +2011,10 @@ entries:
     date: '1960-04-12'
     place: peking
     thread: china-agriculture
+    follows:
+      - cal.1960-04-12.china-leadership-2
     c: 'Peking 北京. Peng Zhen 彭真 to the Peking municipal committee''s Secretariat on rural work: whether the suburbs can reach 2.1 billion jin of grain this year; transition to commune ownership only when members earn 150 to 200 yuan a head and the commune''s economy is half the net income; what was "levelled and transferred" to be returned; the "three antis" for the minority of cadres who broke the law; small teams merged only with the consent of poor and rich members, after a five-level cadre meeting.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 17–18. The words: 晚 (IV, 17–18). Made public: 2012. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 17–18. The words: 晚 (IV, 17–18). Made public: 2012. The order: after [[cal.1960-04-12.china-leadership-2]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 17, its order on the page). Names: Peng Zhen.'
     src:
       c: 45981ad1
       rows:
@@ -1995,7 +2033,7 @@ entries:
     also: [south-asia]
     c: Zhu De 朱德 presides at the twenty-fifth session of the Standing Committee of the Second National People's Congress 第二届全国人大常委会. It approves the agreement of the governments of the PRC and the Kingdom of Nepal on the boundary question.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1772. Names: Zhu De.'
-    tags: [polity:prc, polity:nepal, name:zhu-de]
+    tags: [polity:prc, polity:np, name:zhu-de]
   - id: cal.1960-04-13.vietnam-hanoi
     when: Apr. 13
     date: '1960-04-13'
@@ -2031,7 +2069,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 18: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1772: ?'
         - 'w.chen-yun-nianpu-xiuding III, 34: ?'
-    tags: [polity:prc, polity:burma, polity:india, polity:nepal, name:zhou-enlai, name:chen-yi, name:dong-biwu, name:zhu-de, name:chen-yun, name:lin-biao, name:deng-xiaoping, name:song-qingling]
+    tags: [polity:prc, polity:bu, polity:in, polity:np, name:zhou-enlai, name:chen-yi, name:dong-biwu, name:zhu-de, name:chen-yun, name:lin-biao, name:deng-xiaoping, name:song-qingling]
     aliases: [cal.1960-04-13.china-leadership-2]
     time_range:
       - 1960-04-12T22:00Z
@@ -2043,8 +2081,10 @@ entries:
     date: '1960-04-13'
     place: peking
     thread: china-economy
+    follows:
+      - cal.1960-04-13.china-leadership-3
     c: Peking 北京. Yang Shangkun 杨尚昆 finishes the last chapter of the *Political Economy* 《政治经济学》.
-    n: '[[w.yang-shangkun-riji]], I, 499 (Apr. 13, 1960). The words: 上午 (I, 499). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 499 (Apr. 13, 1960). The words: 上午 (I, 499). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1960-04-13.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], I, 498, 499). Names: Yang Shangkun.'
     src:
       c: fefa8344
       rows:
@@ -2106,11 +2146,12 @@ entries:
     thread: laos
     also: [vietnam-diplomacy]
     c: 'British embassy in Vientiane to the Foreign Office: over the past months the 2nd Battalion and other elements trained in North Vietnam have come back and spread thinly over Laos; 200 to 400 regular units reckoned infiltrated into southern Laos, central and northern Laos perhaps likewise; the Pathet Lao either about to attack or holding its forces ready.'
-    n: '[[w.guan-vietnamese-communists-relations-with]], 138. Made public: 1997. To check: FO 371/152328, DF 1015/144, 13 April 1960, from Vientiane to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 138 n.20).'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 138 & n.20. Made public: 1997. To check: FO 371/152328, DF 1015/144, 13 April 1960, from Vientiane to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 138 n.20).'
     src:
       c: 01dc642c
       rows:
         - 'via x.1960-04-13.fo-152328-df-1015-144: ?'
+        - 'w.guan-vietnamese-communists-relations-with 138 & n.20: all'
     tags: [polity:pathet-lao, polity:uk, vis:only:uk, ok:fields-place]
   - id: cal.1960-04-13.china-zhou-foreign
     when: Apr. 13
@@ -2122,7 +2163,7 @@ entries:
       - cal.1960-04-13.china-leadership-3
     c: Kunming 昆明. Zhou Enlai and Chen Yi reach Kunming in the afternoon.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 303 (Apr. 13, 1960); [[w.zhou-enlai-waijiao-huodong]], 273 (Apr. 13, 1960; 下午, 抵达昆明); [[w.chen-yi-nianpu]], 809 (Apr. 13, 1960, afternoon (下午); Chen Yi reaches Kunming). See [[cal.1960-04-13.china-leadership-3]]. The order: after [[cal.1960-04-13.china-leadership-3]], the morning departure ([[w.zhou-enlai-waijiao-huodong]], 273: 上午; 下午). Names: Zhou Enlai, Chen Yi.'
-    tags: [polity:prc, polity:burma, polity:india, polity:nepal, name:zhou-enlai, name:chen-yi]
+    tags: [polity:prc, polity:bu, polity:in, polity:np, name:zhou-enlai, name:chen-yi]
     time_range:
       - 1960-04-13T04:00Z
       - 1960-04-13T10:00Z
@@ -2169,7 +2210,7 @@ entries:
     thread: china-mao
     also: [china-army]
     c: 'Mao, on Tan Zheng and Xi Zhongxun''s report of Mar. 21 on preparing the national militia representatives'' conference: before the meeting Tan Zheng is to confer with Deng Xiaoping; he wants real problems solved and no loud boasting outside. The report: the preparatory committee first met Mar. 17; 5,500 delegates (5,040 militia, 110 Red Guard, Young Pioneer and old militia, 350 soldiers about to be demobilized); to open Apr. 18 for ten days, Luo Ronghuan to open, Luo Ruiqing to report, Lin Biao to close.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 160–161 (Apr. 14, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1540 (Apr. 14, 1960; Mao: Tan Zheng to consult Deng before the meeting; practical problems to be solved, no big boasting to the outside; the conference sat Apr. 18–27). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Tan Zheng and Xi Zhongxun to Zhou Enlai, Mao and the Center, Mar. 21, 1960, report on preparations and proposed arrangements for the national militia representatives'' conference (cited by [[w.jianguo-yilai-mao-zedong]], XV, 160 n.1). Names: Mao Zedong, Deng Xiaoping, Luo Ronghuan, Luo Ruiqing, Lin Biao, Tan Zheng, Xi Zhongxun.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 160–161 (Apr. 14, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1540 (Apr. 14, 1960; Mao: Tan Zheng to consult Deng before the meeting; practical problems to be solved, no big boasting to the outside; the conference sat Apr. 18–27). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1540 (2009; copyright page seen: no 内部 mark); the Wengao''s text in full, 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Tan Zheng and Xi Zhongxun to Zhou Enlai, Mao and the Center, Mar. 21, 1960, report on preparations and proposed arrangements for the national militia representatives'' conference (cited by [[w.jianguo-yilai-mao-zedong]], XV, 160 n.1). Names: Mao Zedong, Deng Xiaoping, Luo Ronghuan, Luo Ruiqing, Lin Biao, Tan Zheng, Xi Zhongxun.'
     src:
       c: 0ae014bf
       rows:
@@ -2218,7 +2259,7 @@ entries:
     date: '1960-04-14'
     thread: china-famine
     c: A report in *Neibu cankao*, circulated to the party leadership, blames cannibalism on saboteurs who exhumed bodies and pretended to eat them to publicize the famine.
-    n: '[[w.dikotter-maos-great-famine]], 321. Made public: 2010. To check: *Neibu cankao*, Apr. 14, 1960, pp. 25–26 (cited by [[w.dikotter-maos-great-famine]], 321 n.9).'
+    n: '[[w.dikotter-maos-great-famine]], 321. Made public: [[w.dikotter-maos-great-famine]], 321 (2010, the first edition). Printed for internal circulation: *Neibu cankao*, Apr. 14, 1960, pp. 25–26 (a Xinhua bulletin, 1960; cited by [[w.dikotter-maos-great-famine]], 321 n.9). To check: *Neibu cankao*, Apr. 14, 1960, pp. 25–26 (cited by [[w.dikotter-maos-great-famine]], 321 n.9).'
     src:
       c: 2cb0942f
       rows:
@@ -2336,7 +2377,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, Apr. 15, 1960: 1, 2, 3'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 136–137: 2'
-    tags: [polity:prc, polity:mongolia, name:mao-zedong, name:lin-boqu, vis:only:prc+mongolia]
+    tags: [polity:prc, polity:mn, name:mao-zedong, name:lin-boqu, vis:only:prc+mn]
   - id: cal.1960-04-15.china-leadership-2
     when: Apr. 15
     date: '1960-04-15'
@@ -2363,7 +2404,7 @@ entries:
         - 'w.chen-yi-nianpu 809: ?'
         - 'w.guan-vietnamese-communists-relations-with 141–142: ?'
         - 'via x.1960-04.swb-fe-310-325-zhou-enlai-tour: ?'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:u-nu, name:ne-win]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, name:ne-win]
     time_range:
       - 1960-04-14T23:30Z
       - 1960-04-15T05:30Z
@@ -2374,14 +2415,16 @@ entries:
     date: '1960-04-15'
     place: rangoon
     thread: china-zhou-foreign
+    follows:
+      - cal.1960-04-15.china-leadership-2
     c: Rangoon. Zhou Enlai dines with Ne Win and his wife.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 273 (Apr. 15, 1960; 晚上); [[w.chen-yi-nianpu]], 809 (Apr. 15, 1960, evening; Chen Yi, Zhou Enlai and Zhang Hanfu dine with Ne Win and his wife at the guesthouse). Made public: 1993. See [[cal.1960-04-13.china-leadership-3]]. Names: Zhou Enlai, Ne Win.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 273 (Apr. 15, 1960; 晚上); [[w.chen-yi-nianpu]], 809 (Apr. 15, 1960, evening; Chen Yi, Zhou Enlai and Zhang Hanfu dine with Ne Win and his wife at the guesthouse). Made public: 1993. The order: after [[cal.1960-04-15.china-leadership-2]], the printed order alone ([[w.chen-yi-nianpu]], 809, its order on the page). See [[cal.1960-04-13.china-leadership-3]]. Names: Zhou Enlai, Ne Win.'
     src:
       c: 577a483f
       rows:
         - 'w.zhou-enlai-waijiao-huodong 273: all'
         - 'w.chen-yi-nianpu 809: ?'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:ne-win, vis:only:prc+burma]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:ne-win, vis:only:prc+bu]
     time_range:
       - 1960-04-15T12:30Z
       - 1960-04-15T15:30Z
@@ -2399,7 +2442,7 @@ entries:
       rows:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 483: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 136–137: 1'
-    tags: [polity:prc, polity:mongolia, name:liu-shaoqi]
+    tags: [polity:prc, polity:mn, name:liu-shaoqi]
   - id: cal.1960-04-15.china-leadership-6
     when: Apr. 15
     date: '1960-04-15'
@@ -2424,8 +2467,10 @@ entries:
     time: 1960-04-15T09:00Z
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1960-04-15.china-leadership-6
     c: 'Peking 北京. Yang Shangkun 杨尚昆 at the Peking Hospital 北京医院 for his teeth, 5 p.m.: a change of dressing.'
-    n: '[[w.yang-shangkun-riji]], I, 499 (Apr. 15, 1960). The words: 5时 (I, 499). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 499 (Apr. 15, 1960). The words: 5时 (I, 499). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1960-04-15.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], I, 499, its order on the page). Names: Yang Shangkun.'
     src:
       c: 7cefc778
       rows:
@@ -2535,7 +2580,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 273: 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 138: 2'
         - 'w.chen-yi-nianpu 809–810: 3'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:u-nu, name:chen-yi]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, name:chen-yi]
   - id: cal.1960-04-16.china-leadership-3
     when: Apr. 16
     date: '1960-04-16'
@@ -2553,7 +2598,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 303: ?'
         - 'w.zhou-enlai-waijiao-huodong 273: 1'
         - 'w.chen-yi-nianpu 810: 3'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:ne-win, vis:only:prc+burma, name:chen-yi, name:zhang-hanfu]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:ne-win, vis:only:prc+bu, name:chen-yi, name:zhang-hanfu]
     time_zone: Asia/Yangon
   - id: cal.1960-04-16.china-leadership-4
     when: Apr. 16
@@ -2578,8 +2623,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [soviet-union]
+    follows:
+      - cal.1960-04-16.china-leadership-4
     c: Peking 北京. Liu Xiao 刘晓 takes his leave of Yang Shangkun 杨尚昆; back to Moscow 莫斯科 the next day.
-    n: '[[w.yang-shangkun-riji]], I, 499 (Apr. 16, 1960). The words: 上午 (I, 499). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Liu Xiao, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 499 (Apr. 16, 1960). The words: 上午 (I, 499). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1960-04-16.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], I, 499, its order on the page). Names: Liu Xiao, Yang Shangkun.'
     src:
       c: 68352b9b
       rows:
@@ -2652,9 +2699,11 @@ entries:
     time: 1960-04-16T12:30Z
     place: rangoon
     thread: china-foreign
+    follows:
+      - cal.1960-04-16.china-leadership-2
     c: Rangoon. Chen Yi 陈毅 at the state banquet given by U Nu and his wife for Zhou Enlai 周恩来.
-    n: '[[w.chen-yi-nianpu]], 810. See [[cal.1960-04-15.china-leadership-3]]. The words: 晚上7时 (810). Names: Chen Yi, U Nu, Zhou Enlai.'
-    tags: [polity:prc, polity:burma, name:chen-yi, name:u-nu, name:zhou-enlai]
+    n: '[[w.chen-yi-nianpu]], 810. The order: after [[cal.1960-04-16.china-leadership-2]], the printed order alone ([[w.chen-yi-nianpu]], 809–810, 810). See [[cal.1960-04-15.china-leadership-3]]. The words: 晚上7时 (810). Names: Chen Yi, U Nu, Zhou Enlai.'
+    tags: [polity:prc, polity:bu, name:chen-yi, name:u-nu, name:zhou-enlai]
     time_zone: Asia/Yangon
   - id: cal.1960-04-16.vietnam-hanoi
     when: Apr. 16
@@ -2670,7 +2719,7 @@ entries:
     place: shanghai
     thread: china-propaganda
     c: 'Shanghai 上海. Chen Yun 陈云, by letter to Wu Zongxi 吴宗锡 and Yan Renhan 颜仁翰, deputy head of the Suzhou Pingtan Troupe 苏州市评弹团: doubting whether in the Ming 明 one could go by boat from Suzhou 苏州 to Zhuxianzhen 朱仙镇 or Kaifeng 开封, as the ballad *Miao jin feng* 《描金凤》 has it, he had the Institute of History 中国历史研究所 look into it on his return to Peking 北京: the waterway was open from the Sui 隋 and still in the Ming; copies of its paper for the old storytellers Yang Binkui 杨斌奎, Zhu Jiesheng 朱介生 and Xue Xiaoqing 薛筱卿; Kaifeng to Xiangyang 襄阳 (*Zhenzhu ta* 《珍珠塔》) and Nanyang 南阳 to Luoyang 洛阳 (*Shuang zhu feng* 《双珠凤》) still being looked into.'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 34. Made public: 1997 ([[w.chen-yun-tongzhi-guanyu-1997]], where the nianpu says it is printed). To check: [[w.chen-yun-tongzhi-guanyu-1997]]; [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition, which may print it earlier). Names: Chen Yun.'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 34. Made public: [[w.chen-yun-tongzhi-guanyu-1997]] (1997; marking not seen), where the nianpu says it is printed. To check: [[w.chen-yun-tongzhi-guanyu-1997]]; [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition). Names: Chen Yun. Check: whether the 1983 first edition prints it; if so, Made public: [[w.chen-yun-tongzhi-guanyu]] (1983; marking not seen).'
     tags: [polity:prc, name:chen-yun, vis:only:prc]
   - id: cal.1960-04-17.elections-1960-rockefeller
     when: Apr. 17
@@ -2691,8 +2740,10 @@ entries:
     place: rangoon
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1960-04-17.china-leadership-4
     c: 'Zhou Enlai''s first talk with U Nu.{1} On the boundary: the sides have come close, only the size of areas remains. Measures: several survey teams for the northern sector; the people of Pianma, Gulang and Gangfang to mix with those east of the watershed before demarcation; surveys of the 1941 line, with the Panghung and Panlao lands to China; exchange of land farmed across the line; marker posts on the settled middle and southern sectors. Trade also discussed.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 304 (Apr. 17, 1960); [[w.zhou-enlai-waijiao-huodong]], 273 (Apr. 17, 1960; 上午10时30分); [[w.chen-yi-nianpu]], 810 (Apr. 17, 1960, morning; Chen Yi takes part in the talks of Zhou Enlai and U Nu); [[w.jian-zhou-enlai]], 447 (Rangoon, the first talk: U Nu: not time enough for the Burmese parliament to pass the enabling legislation before Zhou goes to India). Made public: 1993. To check: Premier Zhou to visit five countries in Asia, *Waishi dongtai*, no. 22 (April 13, 1960), 2–3 (cited by [[w.jian-zhou-enlai]], 447 n.22). Names: Zhou Enlai, U Nu.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 304 (Apr. 17, 1960); [[w.zhou-enlai-waijiao-huodong]], 273 (Apr. 17, 1960; 上午10时30分); [[w.chen-yi-nianpu]], 810 (Apr. 17, 1960, morning; Chen Yi takes part in the talks of Zhou Enlai and U Nu); [[w.jian-zhou-enlai]], 447 (Rangoon, the first talk: U Nu: not time enough for the Burmese parliament to pass the enabling legislation before Zhou goes to India). Made public: 1993. The order: after [[cal.1960-04-17.china-leadership-4]], the printed order alone ([[w.chen-yi-nianpu]], 810, its order on the page). The order: after [[cal.1960-04-17.china-leadership-4]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 273, its order on the page). To check: Premier Zhou to visit five countries in Asia, *Waishi dongtai*, no. 22 (April 13, 1960), 2–3 (cited by [[w.jian-zhou-enlai]], 447 n.22). Names: Zhou Enlai, U Nu.'
     src:
       c: '24059220'
       rows:
@@ -2701,7 +2752,7 @@ entries:
         - 'w.chen-yi-nianpu 810: ?'
         - 'w.jian-zhou-enlai 447: ?'
         - 'via x.1960-04-13.waishi-dongtai-22: ?'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:u-nu, vis:only:prc+burma]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, vis:only:prc+bu]
     time_zone: Asia/Yangon
   - id: cal.1960-04-17.china-leadership-2
     when: Apr. 17
@@ -2736,7 +2787,7 @@ entries:
         - 'w.jian-zhou-enlai 447: ?'
         - 'via x.1960-04.second-meeting-zhou-u-nu: ?'
         - 'via x.1960-04-25.waishi-dongtai-25: ?'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:u-nu, vis:only:prc+burma]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, vis:only:prc+bu]
     time_zone: Asia/Yangon
   - id: cal.1960-04-17.china-leadership-4
     when: Apr. 17
@@ -2751,7 +2802,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 273: all'
         - 'w.chen-yi-nianpu 810: ?'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:kyaw-nyein-u, vis:only:prc+burma]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:kyaw-nyein-u, vis:only:prc+bu]
     time_range:
       - 1960-04-16T23:30Z
       - 1960-04-17T05:30Z
@@ -2770,7 +2821,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 273: all'
         - 'w.chen-yi-nianpu 810: ?'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:u-nu, name:ne-win]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, name:ne-win]
     time_range:
       - 1960-04-17T05:30Z
       - 1960-04-17T07:30Z
@@ -2789,7 +2840,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 274: all'
         - 'w.chen-yi-nianpu 810: ?'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:u-nu, name:ne-win]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, name:ne-win]
     time_range:
       - 1960-04-17T12:30Z
       - 1960-04-17T15:30Z
@@ -2817,8 +2868,10 @@ entries:
     date: '1960-04-17'
     thread: china-foreign
     also: [africa]
+    follows:
+      - cal.1960-04-17.china-leadership-8
     c: Zhu De 朱德, with Lin Boqu 林伯渠, Shen Junru 沈钧儒, Chen Shutong 陈叔通, Cheng Qian 程潜, Xi Zhongxun 习仲勋 and others, at the rally of the capital's people for the fifth anniversary of the Bandung Conference 万隆会议 and the founding of the China–Africa People's Friendship Association 中国非洲人民友好协会.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1772. Names: Zhu De, Lin Boqu, Shen Junru, Chen Shutong, Cheng Qian, Xi Zhongxun.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1772. The order: after [[cal.1960-04-17.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1772, its order on the page). Names: Zhu De, Lin Boqu, Shen Junru, Chen Shutong, Cheng Qian, Xi Zhongxun.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, name:lin-boqu, name:chen-shutong, name:cheng-qian, name:shen-junru, name:xi-zhongxun]
   - id: cal.1960-04-17.china-leadership-10
     when: Apr. 17
@@ -2861,7 +2914,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 305: ?'
         - 'w.zhou-enlai-waijiao-huodong 274: 1'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:u-nu, vis:only:prc+burma]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, vis:only:prc+bu]
     time_zone: Asia/Yangon
   - id: cal.1960-04-18.china-leadership-3
     when: Apr. 18
@@ -2877,7 +2930,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 306: ?'
         - 'w.zhou-enlai-waijiao-huodong 274: 1'
         - 'w.chen-yi-nianpu 810: ?'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:ba-swe, vis:only:prc+burma, name:kyaw-nyein-u]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:ba-swe, vis:only:prc+bu, name:kyaw-nyein-u]
     time_zone: Asia/Yangon
   - id: cal.1960-04-18.china-leadership-4
     when: Apr. 18
@@ -2892,7 +2945,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 274: all'
         - 'w.chen-yi-nianpu 810: ?'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:ne-win]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:ne-win]
     time_range:
       - 1960-04-18T05:30Z
       - 1960-04-18T07:30Z
@@ -2911,7 +2964,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 274: all'
         - 'w.chen-yi-nianpu 810: ?'
-    tags: [polity:prc, polity:burma, name:zhou-enlai]
+    tags: [polity:prc, polity:bu, name:zhou-enlai]
     time_range:
       - 1960-04-18T12:30Z
       - 1960-04-18T15:30Z
@@ -2922,8 +2975,11 @@ entries:
     date: '1960-04-18'
     place: peking
     thread: china-army
+    follows:
+      - cal.1960-04-18.china-leadership-13
+      - cal.1960-04-18.china-leadership-9
     c: The national militia representatives' conference opens at Peking (to Apr. 27).{1} Luo Ronghuan gives the opening address, "Raise high the banner of Mao Zedong's military thought and bring into play the militia's four great functions"; Luo Ruiqing reports on militia building.{2}
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 161 (Apr. 18, 1960, in note 1); [[w.yang-shangkun-riji]], I, 500 (Apr. 18, 1960; Yang at the conference, 3 to 5 p.m.); [[w.peng-zhen-nianpu-1902]], IV, 19 (Apr. 18, 1960; Peng Zhen, with Zhu De, Lin Biao, Song Qingling, Dong Biwu, Deng Xiaoping and others, at the opening); [[w.zhu-de-nianpu-xinbian]], III, 1772 (Apr. 18, 1960; Zhu De 朱德, with Lin Biao 林彪, Soong Ching Ling 宋庆龄, Dong Biwu 董必武, Deng Xiaoping 邓小平 and others, at the opening of the national militia representatives'' conference 全国民兵代表会议). See [[cal.1960-04-14.china-leadership-2]]. Names: Luo Ruiqing, Luo Ronghuan.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 161 (Apr. 18, 1960, in note 1); [[w.yang-shangkun-riji]], I, 500 (Apr. 18, 1960; Yang at the conference, 3 to 5 p.m.); [[w.peng-zhen-nianpu-1902]], IV, 19 (Apr. 18, 1960; Peng Zhen, with Zhu De, Lin Biao, Song Qingling, Dong Biwu, Deng Xiaoping and others, at the opening); [[w.zhu-de-nianpu-xinbian]], III, 1772 (Apr. 18, 1960; Zhu De 朱德, with Lin Biao 林彪, Soong Ching Ling 宋庆龄, Dong Biwu 董必武, Deng Xiaoping 邓小平 and others, at the opening of the national militia representatives'' conference 全国民兵代表会议). The order: after [[cal.1960-04-18.china-leadership-13]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 18–19, 19). The order: after [[cal.1960-04-18.china-leadership-9]], the diary''s order alone ([[w.yang-shangkun-riji]], I, 500, its order on the page). See [[cal.1960-04-14.china-leadership-2]]. Names: Luo Ruiqing, Luo Ronghuan.'
     src:
       c: 4ebb9cc2
       rows:
@@ -2936,8 +2992,10 @@ entries:
     when: Apr. 18
     date: '1960-04-18'
     thread: china-mao
+    follows:
+      - cal.1960-04-18.china-leadership-5
     c: 'Mao drafts the Center''s comment forwarding the Central-South Cooperation Region''s report on the standing committees'' meeting held at Zhengzhou: the Center holds its basic line correct and worth study and reference. He sends it to Liu, Deng and Peng Zhen, and Yang Shangkun is to telegraph it. The report: 38 to 40 million tons of steel for the nation by 1962 possible, the region aiming at 6.1 to 6.4 million; the technical movement; small modern and small native mines and furnaces; the "three antis" in two steps; cadres to avoid their home districts, a third of grass-roots cadres to be from elsewhere; secretaries to go down to the villages from April to mid-May.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 166–168 (Apr. 18, 1960). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Central-South Cooperation Region Committee, report of Apr. 9, 1960 to the Central Committee on the standing committees'' meeting of Apr. 7–8 at Zhengzhou (cited by [[w.jianguo-yilai-mao-zedong]], XV, 166 n.1). Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Yang Shangkun.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 166–168 (Apr. 18, 1960). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). The order: after [[cal.1960-04-18.china-leadership-5]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XV, 161, 166–168). To check: Central-South Cooperation Region Committee, report of Apr. 9, 1960 to the Central Committee on the standing committees'' meeting of Apr. 7–8 at Zhengzhou (cited by [[w.jianguo-yilai-mao-zedong]], XV, 166 n.1). Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Yang Shangkun.'
     src:
       c: 150d2d97
       rows:
@@ -2949,8 +3007,10 @@ entries:
     date: '1960-04-18'
     thread: china-mao
     also: [china-economy]
+    follows:
+      - cal.1960-04-18.china-leadership-7
     c: 'Mao drafts the Center''s comment forwarding the State Planning Commission''s article "Every trade making machinery is the good way to develop the machine industry at high speed": a good document, to be followed, and it may go in the Party journals. He sends it to Deng, Peng Zhen and Li Fuchun, and Yang Shangkun is to send it out. The article: besides the two specialist ministries (First Machine Building, Agricultural Machinery), two half-machine ministries (Railways, Textiles) and seventeen small machine ministries make about half the planned products; the road is unified planning with every trade making its own equipment.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 169–171 (Apr. 18, 1960). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: State Planning Commission, Jihua gongzuo jianbao no. 15, 1960, "Every trade making machinery is the good way to develop the machine industry at high speed" (cited by [[w.jianguo-yilai-mao-zedong]], XV, 169 n.1). Names: Mao Zedong, Deng Xiaoping, Peng Zhen, Li Fuchun, Yang Shangkun.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 169–171 (Apr. 18, 1960). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). The order: after [[cal.1960-04-18.china-leadership-7]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XV, 166–168, 169–171). To check: State Planning Commission, Jihua gongzuo jianbao no. 15, 1960, "Every trade making machinery is the good way to develop the machine industry at high speed" (cited by [[w.jianguo-yilai-mao-zedong]], XV, 169 n.1). Names: Mao Zedong, Deng Xiaoping, Peng Zhen, Li Fuchun, Yang Shangkun.'
     src:
       c: 2624827c
       rows:
@@ -2977,8 +3037,10 @@ entries:
     time: 1960-04-18T11:30Z
     place: peking
     thread: china-center
+    follows:
+      - cal.1960-04-18.china-leadership-5
     c: Peking 北京. Yang Shangkun 杨尚昆 with the Party committee of the Central Newsreel Studio 新闻纪录制片厂 on the case of Xu Xiaobing 徐肖冰, its deputy director, 7:30 to 9:30 p.m.
-    n: '[[w.yang-shangkun-riji]], I, 500 (Apr. 18, 1960). The words: 晚7时半至9时半 (I, 500). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Xu Xiaobing.'
+    n: '[[w.yang-shangkun-riji]], I, 500 (Apr. 18, 1960). The words: 晚7时半至9时半 (I, 500). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1960-04-18.china-leadership-5]], the diary''s hours ([[w.yang-shangkun-riji]], I, 500: the conference 3 to 5 p.m., the Newsreel studio''s committee 7:30 to 9:30). Names: Yang Shangkun, Xu Xiaobing.'
     src:
       c: 378b65ea
       rows:
@@ -3019,8 +3081,10 @@ entries:
     date: '1960-04-18'
     place: peking
     thread: china-united-front
+    follows:
+      - cal.1960-04-18.china-leadership-11
     c: Peng Zhen 彭真 sends the draft of the Center's directive, written by the United Front Department 中央统战部, on the bourgeoisie's high salaries, pay on sick leave and "retirement" to Mao Zedong 毛泽东, Deng Xiaoping 邓小平 and Li Fuchun 李富春 for review.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 18–19. Made public: 2012. Names: Peng Zhen, Mao Zedong, Deng Xiaoping, Li Fuchun.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 18–19. Made public: 2012. The order: after [[cal.1960-04-18.china-leadership-11]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 18, its order on the page). Names: Peng Zhen, Mao Zedong, Deng Xiaoping, Li Fuchun.'
     src:
       c: 92540a61
       rows:
@@ -3039,13 +3103,15 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 47: all'
         - 'via x.1960-04-18.conversation-sekou-toure-chinese-afro-asian-solidarity: ?'
-    tags: [polity:prc, polity:guinea, vis:only:prc+guinea, name:toure-ahmed-sekou]
+    tags: [polity:prc, polity:gn, vis:only:prc+gn, name:toure-ahmed-sekou]
   - id: cal.1960-04-18.china-leadership-14
     when: Apr. 18
     date: '1960-04-18'
     thread: china-foreign
+    follows:
+      - cal.1960-04-18.china-leadership-5
     c: Zhu De 朱德, with Lin Boqu 林伯渠, Shen Junru 沈钧儒, Chen Shutong 陈叔通, Cheng Qian 程潜, He Long 贺龙, Xi Zhongxun 习仲勋 and others, at the Foreign Ministry's 外交部 reception for the fifth anniversary of the Bandung Conference 万隆会议.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1772. The words: 晚 (1772). Names: Zhu De, Lin Boqu, He Long, Shen Junru, Chen Shutong, Cheng Qian, Xi Zhongxun.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1772. The words: 晚 (1772). The order: after [[cal.1960-04-18.china-leadership-5]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1772, its order on the page). Names: Zhu De, Lin Boqu, He Long, Shen Junru, Chen Shutong, Cheng Qian, Xi Zhongxun.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, name:lin-boqu, name:he-long, name:chen-shutong, name:cheng-qian, name:shen-junru, name:xi-zhongxun]
     time_range:
       - 1960-04-18T11:00Z
@@ -3058,8 +3124,9 @@ entries:
     thread: china-foreign
     follows:
       - cal.1960-04-18.china-leadership-14
+      - cal.1960-04-18.china-leadership-5
     c: Zhu De 朱德, during the Foreign Ministry's 外交部 reception for the Bandung anniversary, receives the American writer Anna Louise Strong 安娜·路易斯·斯特朗.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1772. The words: 晚; 会议中间 (1772). Names: Zhu De, Anna Louise Strong.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1772. The words: 晚; 会议中间 (1772). The order: after [[cal.1960-04-18.china-leadership-5]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1772, its order on the page). Names: Zhu De, Anna Louise Strong.'
     tags: [polity:prc, polity:us, ok:fields-place, name:zhu-de, name:anna-louise-strong]
     time_range:
       - 1960-04-18T11:00Z
@@ -3082,8 +3149,9 @@ entries:
     also: [china-foreign]
     follows:
       - cal.1960-04-18.china-leadership
+      - cal.1960-04-18.china-leadership-4
     c: Rangoon, afternoon. Zhou Enlai, Chen Yi with him, receives 220 overseas Chinese representatives.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 305 (Apr. 18, 1960; after the visit to the textile mill, receives 220 overseas Chinese representatives); [[w.zhou-enlai-waijiao-huodong]], 274 (Apr. 18, 1960; 下午, 接见220名华侨代表); [[w.chen-yi-nianpu]], 810 (Apr. 18, 1960, afternoon; Chen Yi with Zhou Enlai receives 220 overseas Chinese representatives at Rangoon). The order: after [[cal.1960-04-18.china-leadership]], [[w.zhou-enlai-waijiao-huodong]], 274 (the mill in the morning, Ne Win''s lunch, the 220 "下午"). See [[cal.1960-04-18.china-leadership]]. Names: Zhou Enlai, Chen Yi.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 305 (Apr. 18, 1960; after the visit to the textile mill, receives 220 overseas Chinese representatives); [[w.zhou-enlai-waijiao-huodong]], 274 (Apr. 18, 1960; 下午, 接见220名华侨代表); [[w.chen-yi-nianpu]], 810 (Apr. 18, 1960, afternoon; Chen Yi with Zhou Enlai receives 220 overseas Chinese representatives at Rangoon). The order: after [[cal.1960-04-18.china-leadership]], [[w.zhou-enlai-waijiao-huodong]], 274 (the mill in the morning, Ne Win''s lunch, the 220 "下午"). The order: after [[cal.1960-04-18.china-leadership-4]], the parts of the day on the page, noon and then the afternoon ([[w.chen-yi-nianpu]], 810). The order: after [[cal.1960-04-18.china-leadership-4]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 274, its order on the page). See [[cal.1960-04-18.china-leadership]]. Names: Zhou Enlai, Chen Yi.'
     tags: [polity:prc, name:zhou-enlai, name:chen-yi]
     time_band: afternoon
     time_range:
@@ -3210,7 +3278,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 274: all'
         - 'w.chen-yi-nianpu 810: ?'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:u-nu, name:ne-win]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, name:ne-win]
     time_range:
       - 1960-04-18T23:30Z
       - 1960-04-19T05:30Z
@@ -3229,7 +3297,7 @@ entries:
       c: d8084ab6
       rows:
         - 'w.zhou-enlai-waijiao-huodong 274: all'
-    tags: [polity:prc, polity:india, name:zhou-enlai]
+    tags: [polity:prc, polity:in, name:zhou-enlai]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-19.china
     when: Apr. 19
@@ -3244,7 +3312,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 138: all'
         - 'w.jian-zhou-enlai 447: ?'
         - 'via x.1960-04-13.waishi-dongtai-22: ?'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:chen-yi]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:chen-yi]
   - id: cal.1960-04-19.china-leadership-4
     when: Apr. 19
     date: '1960-04-19'
@@ -3292,8 +3360,10 @@ entries:
     when: Apr. 19
     date: '1960-04-19'
     thread: china-center
+    follows:
+      - cal.1960-04-19.china-leadership-6
     c: 'Nie Rongzhen 聂荣臻 to Deng Xiaoping 邓小平 and the Center: the press has printed high percentages of mechanization some cities have reached or will reach by July 1 or Oct. 1; leave room in reporting it; plans not met and high estimates not to be printed, nor slogans that a city has in the main reached mechanization and semi-mechanization.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1545 (Apr. 19, 1960). Made public: 2009 (the nianpu). Names: Nie Rongzhen, Deng Xiaoping.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1545 (Apr. 19, 1960). Made public: 2009 (the nianpu). The order: after [[cal.1960-04-19.china-leadership-6]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1541, 1545). Names: Nie Rongzhen, Deng Xiaoping.'
     src:
       c: c26216dd
       rows:
@@ -3324,7 +3394,7 @@ entries:
       c: ce5fca9f
       rows:
         - 'via x.1960-04-19.vna-fe-313-a3-3: ?'
-    tags: [polity:drv, polity:laos, name:pham-van-dong, name:kou-abhay]
+    tags: [polity:drv, polity:la, name:pham-van-dong, name:kou-abhay]
   - id: cal.1960-04-19.china-leadership-9
     when: Apr. 19
     date: '1960-04-19'
@@ -3370,8 +3440,10 @@ entries:
     place: new-delhi
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1960-04-20.china-leadership-2
     c: 'Zhou Enlai''s first talk with Nehru, in the morning;{1} chiefly Nehru''s statement of India''s view: the boundary peaceful for long and definite, the trouble from events on China''s side.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 307 (Apr. 20, 1960); [[w.zhou-enlai-waijiao-huodong]], 274 (Apr. 20, 1960; 上午11时30分, 总理官邸); [[w.chen-yi-nianpu]], 811 (Apr. 20, 1960, 11 a.m.; Chen Yi with Zhou Enlai calls on Nehru at the Prime Minister''s house; then Chen Yi, Swaran Singh and the others withdraw and Zhou and Nehru talk); [[w.jian-zhou-enlai]], 447 (New Delhi, the first meeting, the morning of Apr. 20: Nehru, the Himalayan watershed the boundary; Chinese "aggressions," the road through the west; no intervention in Tibet). Made public: 1993. To check: "First Talk," n.d. (Nehru and Zhou, April 20, 1960) (cited by [[w.jian-zhou-enlai]], 447 n.25a). Names: Zhou Enlai, Nehru.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 307 (Apr. 20, 1960); [[w.zhou-enlai-waijiao-huodong]], 274 (Apr. 20, 1960; 上午11时30分, 总理官邸); [[w.chen-yi-nianpu]], 811 (Apr. 20, 1960, 11 a.m.; Chen Yi with Zhou Enlai calls on Nehru at the Prime Minister''s house; then Chen Yi, Swaran Singh and the others withdraw and Zhou and Nehru talk); [[w.jian-zhou-enlai]], 447 (New Delhi, the first meeting, the morning of Apr. 20: Nehru, the Himalayan watershed the boundary; Chinese "aggressions," the road through the west; no intervention in Tibet). Made public: 1993. The order: after [[cal.1960-04-20.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 306, 307; [[w.chen-yi-nianpu]], 810, 811). To check: "First Talk," n.d. (Nehru and Zhou, April 20, 1960) (cited by [[w.jian-zhou-enlai]], 447 n.25a). Names: Zhou Enlai, Nehru.'
     src:
       c: f1660652
       rows:
@@ -3380,7 +3452,7 @@ entries:
         - 'w.chen-yi-nianpu 811: ?'
         - 'w.jian-zhou-enlai 447: ?'
         - 'via x.1960-04-20.first-talk-nehru-zhou-haksar: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-20.china-leadership-4
     when: Apr. 20
@@ -3396,7 +3468,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 307: ?'
         - 'w.zhou-enlai-waijiao-huodong 274: 1'
         - 'w.chen-yi-nianpu 811: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:menon-v-k-krishna, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:menon-v-k-krishna, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-20.china-leadership-5
     when: Apr. 20
@@ -3414,7 +3486,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 274: 1'
         - 'w.jian-zhou-enlai 447–448: ?'
         - 'via x.1960-04-20.talks-pm-premier-chou-5-to-7-pm: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-20.china-leadership-6
     when: Apr. 20
@@ -3644,7 +3716,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 308: ?'
         - 'w.zhou-enlai-waijiao-huodong 275: 1'
         - 'w.chen-yi-nianpu 811: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:radhakrishnan-sarvepalli, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:radhakrishnan-sarvepalli, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-21.china-leadership-2
     when: Apr. 21
@@ -3660,7 +3732,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 308: ?'
         - 'w.zhou-enlai-waijiao-huodong 275: 1'
         - 'w.chen-yi-nianpu 811: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-21.china-leadership-3
     when: Apr. 21
@@ -3678,7 +3750,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 275: 1'
         - 'w.jian-zhou-enlai 448–449: ?'
         - 'via x.1960-04-21.talks-pm-premier-chou-4-to-6-30-pm: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-21.china-leadership-4
     when: Apr. 21
@@ -3693,7 +3765,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 310: ?'
         - 'w.zhou-enlai-waijiao-huodong 275: 1'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:nehru-r-k, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-r-k, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-21.china-leadership-5
     when: Apr. 21
@@ -3708,7 +3780,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 275: all'
         - 'w.chen-yi-nianpu 811: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:prasad-rajendra]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:prasad-rajendra]
     time_range:
       - 1960-04-21T06:30Z
       - 1960-04-21T08:30Z
@@ -3727,7 +3799,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 275: all'
         - 'w.chen-yi-nianpu 811: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:radhakrishnan-sarvepalli, name:nehru-jawaharlal, name:pan-zili]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:radhakrishnan-sarvepalli, name:nehru-jawaharlal, name:pan-zili]
     time_range:
       - 1960-04-21T13:30Z
       - 1960-04-21T16:30Z
@@ -3750,8 +3822,10 @@ entries:
     when: Apr. 21
     date: '1960-04-21'
     thread: china-mao
+    follows:
+      - cal.1960-04-21.china-leadership-7
     c: 'Mao to Yang Kaiying, cousin of his late wife Yang Kaihui: long unseen, and on his mind; how is she? He asks her to write when she has time.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 178 (Apr. 21, 1960). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). Names: Mao Zedong.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 178 (Apr. 21, 1960). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). The order: after [[cal.1960-04-21.china-leadership-7]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XV, 176–177, 178). Names: Mao Zedong.'
     src:
       c: f3809786
       rows:
@@ -3822,8 +3896,10 @@ entries:
     when: Apr. 21
     date: '1960-04-21'
     thread: china-economy
+    follows:
+      - cal.1960-04-21.china-leadership-11
     c: Deng Xiaoping 邓小平 approves the Foreign Trade Ministry's request, sent by Kong Yuan 孔原, on its plan for the Second Afro-Asian Economic Conference 第二次亚非经济会议.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1542 (Apr. 21, 1960). Footnote 3: Kong, then deputy director of the State Council''s Foreign Affairs Office; footnote 4: the conference, Cairo, Apr. 30–May 3, 1960 (III, 1542). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Kong Yuan.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1542 (Apr. 21, 1960). Footnote 3: Kong, then deputy director of the State Council''s Foreign Affairs Office; footnote 4: the conference, Cairo, Apr. 30–May 3, 1960 (III, 1542). Made public: 2009 (the nianpu). The order: after [[cal.1960-04-21.china-leadership-11]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542, its order on the page). Names: Deng Xiaoping, Kong Yuan.'
     src:
       c: 68f2eb35
       rows:
@@ -3834,8 +3910,10 @@ entries:
     date: '1960-04-21'
     thread: china-foreign
     also: [vietnam-hanoi]
+    follows:
+      - cal.1960-04-21.china-leadership-12
     c: 'Deng Xiaoping 邓小平, on the Embassy in Vietnam''s report to the Foreign Ministry and the International Liaison Department on Ung Văn Khiêm''s talk of Apr. 15 on the line of struggle in South Vietnam: "Chairman: this is indeed an important question, please consider it. When the Premier visits Vietnam, South Vietnam and Laos must be discussed."'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1542–1543 (Apr. 21, 1960). The report: Ung Văn Khiêm, to the fraternal envoys on Apr. 15, said the Lao Động Central Committee''s line for the South is chiefly political struggle, but the Americans'' and Ngô Đình Diệm''s repression forces the people to armed self-defense; how to keep the peace and keep its forces is a hard question (III, 1543). Footnote 5: Ung, then Deputy Foreign Minister; 1543 n.1: Diệm. Made public: 2009 (the nianpu). Names: Deng Xiaoping, Ung Văn Khiêm.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1542–1543 (Apr. 21, 1960). The report: Ung Văn Khiêm, to the fraternal envoys on Apr. 15, said the Lao Động Central Committee''s line for the South is chiefly political struggle, but the Americans'' and Ngô Đình Diệm''s repression forces the people to armed self-defense; how to keep the peace and keep its forces is a hard question (III, 1543). Footnote 5: Ung, then Deputy Foreign Minister; 1543 n.1: Diệm. Made public: 2009 (the nianpu). The order: after [[cal.1960-04-21.china-leadership-12]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542, 1542–1543, its order on the pages). Names: Deng Xiaoping, Ung Văn Khiêm.'
     src:
       c: 3bae40bd
       rows:
@@ -3846,9 +3924,11 @@ entries:
     date: '1960-04-21'
     thread: china-foreign
     also: [south-asia]
+    follows:
+      - cal.1960-04-21.china-leadership-5
     c: Chen Yi 陈毅 receives Swaran Singh, India's Minister of Steel, Mines and Fuel.
-    n: '[[w.chen-yi-nianpu]], 811. See [[cal.1960-04-19.china-leadership]]. The words: 下午 (811). Names: Chen Yi, Singh.'
-    tags: [polity:prc, polity:india, name:chen-yi, name:singh-swaran]
+    n: '[[w.chen-yi-nianpu]], 811. The order: after [[cal.1960-04-21.china-leadership-5]], the parts of the day on the page, the luncheon and then the afternoon ([[w.chen-yi-nianpu]], 811). See [[cal.1960-04-19.china-leadership]]. The words: 下午 (811). Names: Chen Yi, Singh.'
+    tags: [polity:prc, polity:in, name:chen-yi, name:singh-swaran]
     time_range:
       - 1960-04-21T06:30Z
       - 1960-04-21T12:30Z
@@ -3864,7 +3944,7 @@ entries:
       c: be68f69c
       rows:
         - 'via x.1961-06-23.fo-159811-df-1011-1: ?'
-    tags: [polity:laos, polity:uk, name:phoumi-nosavan, vis:only:laos+uk]
+    tags: [polity:la, polity:uk, name:phoumi-nosavan, vis:only:la+uk]
   - id: cal.1960-04-21.china-leadership-16
     when: Apr. 21
     date: '1960-04-21'
@@ -3917,8 +3997,12 @@ entries:
     place: peking
     thread: china-mao-foreign
     also: [cuba]
+    follows:
+      - cal.1960-04-22.china-leadership-11
+      - cal.1960-04-22.china-leadership-13
+      - cal.1960-04-22.china-leadership-9
     c: Diaoyutai, evening.{1} Mao with Deng Xiaoping, Peng Zhen, Yang Shangkun and Wu Xiuquan on Cuba, Algeria and Vietnam; the May Day plans.{2}
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 22, 1960. [[w.yang-shangkun-riji]], I, 501–502 (Apr. 22, 1960; 10:30 p.m. to 12:30; Mao calls Deng, Peng Zhen and Yang to Diaoyutai: Cuba, Algeria, Vietnam; Yang reports this year''s May Day plans); [[w.deng-xiaoping-nianpu-1904]], III, 1543 (Apr. 22, 1960; evening; Deng, with Peng Zhen, Yang Shangkun and Wu Xiuquan, at Mao''s meeting on Cuba, Algeria and Vietnam and the plans for May Day; footnote 2: Wu, then deputy director of the International Liaison Department); [[w.peng-zhen-nianpu-1902]], IV, 21 (Apr. 22, 1960, 10:30 p.m.; Peng Zhen, with Deng Xiaoping, Yang Shangkun and Wu Xiuquan, to Mao''s at Diaoyutai on Cuba, Algeria and Vietnam; they report the plan for May Day this year, celebrated in many places, without a parade). Made public: 2013. Check: Made public: the diary printed its record of the day in 2001 ([[w.shangkun-yang-shangkun-riji-2]]; reprinted [[w.yang-shangkun-riji]], I, 501–502), before the year the note gives. Names: Mao Zedong, Deng Xiaoping, Peng Zhen, Yang Shangkun, Wu Xiuquan.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 22, 1960. [[w.yang-shangkun-riji]], I, 501–502 (Apr. 22, 1960; 10:30 p.m. to 12:30; Mao calls Deng, Peng Zhen and Yang to Diaoyutai: Cuba, Algeria, Vietnam; Yang reports this year''s May Day plans); [[w.deng-xiaoping-nianpu-1904]], III, 1543 (Apr. 22, 1960; evening; Deng, with Peng Zhen, Yang Shangkun and Wu Xiuquan, at Mao''s meeting on Cuba, Algeria and Vietnam and the plans for May Day; footnote 2: Wu, then deputy director of the International Liaison Department); [[w.peng-zhen-nianpu-1902]], IV, 21 (Apr. 22, 1960, 10:30 p.m.; Peng Zhen, with Deng Xiaoping, Yang Shangkun and Wu Xiuquan, to Mao''s at Diaoyutai on Cuba, Algeria and Vietnam; they report the plan for May Day this year, celebrated in many places, without a parade). Made public: [[w.shangkun-yang-shangkun-riji-2]], I, 501–502 (2001, the first edition; marking not seen), the day as the 2017 edition''s page gives it ([[w.yang-shangkun-riji]], I, 501–502). The order: after [[cal.1960-04-22.china-leadership-11]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542, 1543). The order: after [[cal.1960-04-22.china-leadership-13]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542–1543, 1543). The order: after [[cal.1960-04-22.china-leadership-9]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 20, 21). Names: Mao Zedong, Deng Xiaoping, Peng Zhen, Yang Shangkun, Wu Xiuquan.'
     src:
       c: cde13c36
       rows:
@@ -3944,7 +4028,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 275: 1'
         - 'w.jian-zhou-enlai 448–449: ?'
         - 'via x.1960-04-22.talks-pm-premier-chou-to-1-10-pm: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-22.china-leadership-3
     when: Apr. 22
@@ -3952,15 +4036,17 @@ entries:
     time: 1960-04-22T10:00Z
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1960-04-22.china-leadership-5
     c: 'Zhou Enlai calls on Finance Minister Morarji Desai: Kalimpong is the command center of the Tibetan rebellion;{1} the western boundary issue arose only with the rebellion, and India''s territorial claim was a surprise; the boundary can be settled only by negotiation, war unthinkable.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 311 (Apr. 22, 1960); [[w.zhou-enlai-waijiao-huodong]], 275 (Apr. 22, 1960; 下午3时30分); [[w.chen-yi-nianpu]], 811 (Apr. 22, 1960, afternoon; Chen Yi present when Zhou Enlai calls on Morarji Desai). Made public: 1993. Names: Zhou Enlai, Desai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 311 (Apr. 22, 1960); [[w.zhou-enlai-waijiao-huodong]], 275 (Apr. 22, 1960; 下午3时30分); [[w.chen-yi-nianpu]], 811 (Apr. 22, 1960, afternoon; Chen Yi present when Zhou Enlai calls on Morarji Desai). Made public: 1993. The order: after [[cal.1960-04-22.china-leadership-5]], the parts of the day on the page, noon and then the afternoon ([[w.chen-yi-nianpu]], 811). Names: Zhou Enlai, Desai.'
     src:
       c: 45cbf502
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 311: ?'
         - 'w.zhou-enlai-waijiao-huodong 275: 1'
         - 'w.chen-yi-nianpu 811: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:desai-morarji-ranchhodji, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:desai-morarji-ranchhodji, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-22.china-leadership-4
     when: Apr. 22
@@ -3969,8 +4055,11 @@ entries:
     place: peking
     thread: china-moscow-1960
     also: [soviet-union]
+    follows:
+      - cal.1960-04-22.china-leadership-11
+      - cal.1960-04-22.china-leadership-13
     c: 'Peking.{1} The Central Committees meeting for Lenins ninetieth anniversary hears Lu Dingyis report, "Unite under Lenins Revolutionary Banner": Leninisms essence its revolutionary spirit;{2} revisionism, fearing war, comes to fear revolution, and opposes it in others. No Soviet text quoted.{3} Peng Zhen presides; Zhu De, Lin Biao, Deng Xiaoping, Song Qingling, Lin Boqu and Dong Biwu attend, with 10,000 cadres and others.{4} The meeting opens at 3; Lu''s report ends at 4:15, warmly received; a concert follows, 5 to 6. Yang Shangkun and Li Bozhao are there from 2.{5} Luo Ronghuan, Li Fuchun and He Long are there too.{6}'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 262–264 (the plate, 264: the report dated Apr. 22); [[w.yang-shangkun-riji]], I, 501 (Apr. 22, 1960; the Great Hall; Yang and Li Bozhao there from 2 p.m.; the meeting from 3, Lu''s report ending at 4:15, warmly received; a concert, 5 to 6); [[w.deng-xiaoping-nianpu-1904]], III, 1543 (Apr. 22, 1960; afternoon; Deng at the Center''s meeting for Lenin''s ninetieth anniversary); [[w.yang-jisheng-mubei]], II, 1150 (Lu Dingyi''s report at the meeting for Lenin''s anniversary, one of the three articles of April 1960); [[w.peng-zhen-nianpu-1902]], IV, 20 (Apr. 22, 1960, afternoon, the Great Hall of the People; Peng Zhen presides; Zhu De, Lin Biao, Deng Xiaoping, Song Qingling, Lin Boqu, Dong Biwu and 10,000 cadres and others there; Lu Dingyi''s report); [[w.zhu-de-nianpu-xinbian]], III, 1772–1773 (Apr. 22, 1960; Zhu De 朱德, with Lin Biao 林彪, Deng Xiaoping 邓小平, Soong Ching Ling 宋庆龄, Lin Boqu 林伯渠, Dong Biwu 董必武, Peng Zhen 彭真, Luo Ronghuan 罗荣桓, Li Fuchun 李富春, He Long 贺龙 and others, at the Central Committee''s meeting for Lenin''s ninetieth birthday); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 335–354 (Lu Dingyi''s 陆定一 report in full, printed from his *Wenji* 陆定一文集); [[w.peng-zhen-nianpu-1902]], IV, 20; [[w.yang-shangkun-riji]], I, 501; [[w.zhu-de-nianpu-xinbian]], III, 1772–1773. See [[cal.1960-04-16.china-leadership]], [[cal.1960-04-20.china-leadership]]. Names: Lu Dingyi, Peng Zhen, Zhu De, Lin Biao, Deng Xiaoping, Song Qingling, Lin Boqu, Dong Biwu, Yang Shangkun, Li Bozhao, Luo Ronghuan, Li Fuchun, He Long. Check: the place of the meeting.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 262–264 (the plate, 264: the report dated Apr. 22); [[w.yang-shangkun-riji]], I, 501 (Apr. 22, 1960; the Great Hall; Yang and Li Bozhao there from 2 p.m.; the meeting from 3, Lu''s report ending at 4:15, warmly received; a concert, 5 to 6); [[w.deng-xiaoping-nianpu-1904]], III, 1543 (Apr. 22, 1960; afternoon; Deng at the Center''s meeting for Lenin''s ninetieth anniversary); [[w.yang-jisheng-mubei]], II, 1150 (Lu Dingyi''s report at the meeting for Lenin''s anniversary, one of the three articles of April 1960); [[w.peng-zhen-nianpu-1902]], IV, 20 (Apr. 22, 1960, afternoon, the Great Hall of the People; Peng Zhen presides; Zhu De, Lin Biao, Deng Xiaoping, Song Qingling, Lin Boqu, Dong Biwu and 10,000 cadres and others there; Lu Dingyi''s report); [[w.zhu-de-nianpu-xinbian]], III, 1772–1773 (Apr. 22, 1960; Zhu De 朱德, with Lin Biao 林彪, Deng Xiaoping 邓小平, Soong Ching Ling 宋庆龄, Lin Boqu 林伯渠, Dong Biwu 董必武, Peng Zhen 彭真, Luo Ronghuan 罗荣桓, Li Fuchun 李富春, He Long 贺龙 and others, at the Central Committee''s meeting for Lenin''s ninetieth birthday); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 335–354 (Lu Dingyi''s 陆定一 report in full, printed from his *Wenji* 陆定一文集); [[w.peng-zhen-nianpu-1902]], IV, 20; [[w.yang-shangkun-riji]], I, 501; [[w.zhu-de-nianpu-xinbian]], III, 1772–1773. The order: after [[cal.1960-04-22.china-leadership-11]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542, 1543). The order: after [[cal.1960-04-22.china-leadership-13]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542–1543, 1543). See [[cal.1960-04-16.china-leadership]], [[cal.1960-04-20.china-leadership]]. Names: Lu Dingyi, Peng Zhen, Zhu De, Lin Biao, Deng Xiaoping, Song Qingling, Lin Boqu, Dong Biwu, Yang Shangkun, Li Bozhao, Luo Ronghuan, Li Fuchun, He Long. Check: the place of the meeting.'
     src:
       c: 0096f97d
       rows:
@@ -4004,14 +4093,16 @@ entries:
     place: new-delhi
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1960-04-22.china-leadership-14
     c: Delhi. Zhou Enlai attends the luncheon given by Vice President Radhakrishnan.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 275 (Apr. 22, 1960; 中午); [[w.chen-yi-nianpu]], 811 (Apr. 22, 1960, noon; Chen Yi at Radhakrishnan''s luncheon for Zhou Enlai). See [[cal.1960-04-19.china-leadership]]. Names: Zhou Enlai, Radhakrishnan.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 275 (Apr. 22, 1960; 中午); [[w.chen-yi-nianpu]], 811 (Apr. 22, 1960, noon; Chen Yi at Radhakrishnan''s luncheon for Zhou Enlai). The order: after [[cal.1960-04-22.china-leadership-14]], the parts of the day on the page, the morning and then noon ([[w.chen-yi-nianpu]], 811). See [[cal.1960-04-19.china-leadership]]. Names: Zhou Enlai, Radhakrishnan.'
     src:
       c: 333f0a09
       rows:
         - 'w.zhou-enlai-waijiao-huodong 275: all'
         - 'w.chen-yi-nianpu 811: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:radhakrishnan-sarvepalli]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:radhakrishnan-sarvepalli]
     time_range:
       - 1960-04-22T06:30Z
       - 1960-04-22T08:30Z
@@ -4023,28 +4114,32 @@ entries:
     place: new-delhi
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1960-04-22.china-leadership-3
     c: Delhi. Zhou Enlai attends the dinner given by Krishna Menon, Defense Minister.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 275 (Apr. 22, 1960; 宴会); [[w.chen-yi-nianpu]], 811 (Apr. 22, 1960; Krishna Menon''s dinner at his house for Zhou Enlai and Chen Yi). See [[cal.1960-04-19.china-leadership]]. Names: Zhou Enlai, Menon.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 275 (Apr. 22, 1960; 宴会); [[w.chen-yi-nianpu]], 811 (Apr. 22, 1960; Krishna Menon''s dinner at his house for Zhou Enlai and Chen Yi). The order: after [[cal.1960-04-22.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 811, its order on the page). The order: after [[cal.1960-04-22.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 275, its order on the page). See [[cal.1960-04-19.china-leadership]]. Names: Zhou Enlai, Menon.'
     src:
       c: 1177f505
       rows:
         - 'w.zhou-enlai-waijiao-huodong 275: all'
         - 'w.chen-yi-nianpu 811: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:menon-v-k-krishna]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:menon-v-k-krishna]
   - id: cal.1960-04-22.china-leadership-7
     when: Apr. 22
     date: '1960-04-22'
     place: new-delhi
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1960-04-22.china-leadership-6
     c: Delhi, President's House. Zhou Enlai attends a song and dance evening.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 275 (Apr. 22, 1960; 晚上, 总统府); [[w.chen-yi-nianpu]], 811 (Apr. 22, 1960, evening; Chen Yi at the song and dance evening at the President''s House). See [[cal.1960-04-19.china-leadership]]. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 275 (Apr. 22, 1960; 晚上, 总统府); [[w.chen-yi-nianpu]], 811 (Apr. 22, 1960, evening; Chen Yi at the song and dance evening at the President''s House). The order: after [[cal.1960-04-22.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 811, its order on the page). The order: after [[cal.1960-04-22.china-leadership-6]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 275, its order on the page). See [[cal.1960-04-19.china-leadership]]. Names: Zhou Enlai.'
     src:
       c: 9687fd63
       rows:
         - 'w.zhou-enlai-waijiao-huodong 275: all'
         - 'w.chen-yi-nianpu 811: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai]
+    tags: [polity:prc, polity:in, name:zhou-enlai]
     time_range:
       - 1960-04-22T13:30Z
       - 1960-04-22T16:30Z
@@ -4057,14 +4152,17 @@ entries:
     place: new-delhi
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1960-04-22.china-leadership-15
+      - cal.1960-04-22.china-leadership-7
     c: Delhi. Zhou Enlai meets R. K. Nehru, India's former Ambassador to China, and his wife.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 275 (Apr. 22, 1960; 晚10时30分); [[w.chen-yi-nianpu]], 811 (Apr. 22, 1960, 10:30 p.m.; Chen Yi present when Zhou Enlai receives R. K. Nehru and his wife). Made public: 1993. See [[cal.1960-04-21.china-leadership-4]]. Names: Zhou Enlai, R. K. Nehru. Check: the book (275) has Zhou meeting R. K. Nehru at 10:30 p.m. on Apr. 21 and again on Apr. 22; the nianpu has one meeting.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 275 (Apr. 22, 1960; 晚10时30分); [[w.chen-yi-nianpu]], 811 (Apr. 22, 1960, 10:30 p.m.; Chen Yi present when Zhou Enlai receives R. K. Nehru and his wife). Made public: 1993. The order: after [[cal.1960-04-22.china-leadership-15]], the printed order alone ([[w.chen-yi-nianpu]], 811, its order on the page). The order: after [[cal.1960-04-22.china-leadership-7]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 275, its order on the page). See [[cal.1960-04-21.china-leadership-4]]. Names: Zhou Enlai, R. K. Nehru. Check: the book (275) has Zhou meeting R. K. Nehru at 10:30 p.m. on Apr. 21 and again on Apr. 22; the nianpu has one meeting.'
     src:
       c: a895ae03
       rows:
         - 'w.zhou-enlai-waijiao-huodong 275: all'
         - 'w.chen-yi-nianpu 811: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:nehru-r-k, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-r-k, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-22.china-leadership-10
     when: Apr. 22
@@ -4083,8 +4181,10 @@ entries:
     date: '1960-04-22'
     thread: china-mao-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1960-04-22.china-leadership-10
     c: 'Mao, on Deng Xiaoping''s note of Apr. 21 sending Liao Chengzhi and Liu Ningyi''s report of Apr. 17 on the Second Afro-Asian Peoples'' Solidarity Conference at Conakry: Yang Shangkun is to act on Deng''s view. Deng had written that the report tells so much that it might be printed for the Politburo and Secretariat, the central ministries and Party groups, and telegraphed to the provincial committees.{1} The report: the conference, Apr. 11–15, with 72 Asian and African delegations and observers, was filled with opposition to imperialism and colonialism; the reactionary and revisionist positions were routed; the Chinese delegation, under Liao, with Liu as deputy, held a weighty place.{2}'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 179–180 (Apr. 22, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1542 (Apr. 22, 1960; Mao adds to Deng''s note "the ministries and Party groups at the center" and "by telegram", and writes "Shangkun to act on Xiaoping''s view"). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Liao Chengzhi and Liu Ningyi to the Central Committee, Apr. 17, 1960, report on the Second Afro-Asian Peoples'' Solidarity Conference at Conakry, Apr. 11–15, 1960 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 179 n.1); Deng Xiaoping, note of Apr. 21, 1960 on the Conakry report, proposing it be printed for the Politburo, the Secretariat, central ministries and Party groups and telegraphed to provincial committees (cited by [[w.jianguo-yilai-mao-zedong]], XV, 179 n.1b). Names: Mao Zedong, Deng Xiaoping, Liao Chengzhi, Liu Ningyi, Yang Shangkun.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 179–180 (Apr. 22, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1542 (Apr. 22, 1960; Mao adds to Deng''s note "the ministries and Party groups at the center" and "by telegram", and writes "Shangkun to act on Xiaoping''s view"). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1542 (2009; copyright page seen: no 内部 mark); the text in full, 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). The order: after [[cal.1960-04-22.china-leadership-10]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XV, 173–174, 179–180). To check: Liao Chengzhi and Liu Ningyi to the Central Committee, Apr. 17, 1960, report on the Second Afro-Asian Peoples'' Solidarity Conference at Conakry, Apr. 11–15, 1960 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 179 n.1); Deng Xiaoping, note of Apr. 21, 1960 on the Conakry report, proposing it be printed for the Politburo, the Secretariat, central ministries and Party groups and telegraphed to provincial committees (cited by [[w.jianguo-yilai-mao-zedong]], XV, 179 n.1b). Names: Mao Zedong, Deng Xiaoping, Liao Chengzhi, Liu Ningyi, Yang Shangkun.'
     src:
       c: e5c1bf34
       rows:
@@ -4098,8 +4198,11 @@ entries:
     date: '1960-04-22'
     place: peking
     thread: china-united-front
+    follows:
+      - cal.1960-04-22.china-leadership-11
+      - cal.1960-04-22.china-leadership-13
     c: Peking 北京. The Secretariat 书记处 hears Zhang Jingwu 张经武, secretary of the Tibet Work Committee 西藏工委, on Tibet.
-    n: '[[w.yang-shangkun-riji]], I, 501 (Apr. 22, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1543 (Apr. 22, 1960; morning; Deng presides. Deng: the troops in Tibet not cut; after the large bands of rebels are wiped out, posts along the roads, military strongpoints and bases of work and production, the army a fighting, working and producing force; farming first, then industrialization; the class struggle carried through); [[w.peng-zhen-nianpu-1902]], IV, 20 (Apr. 22, 1960, morning; the 180th meeting; Peng Zhen there; Zhang Jingwu on work in Tibet, decisions taken; on the Tibet Work Committee''s request for more cadres, Peng: not too many). The words: 上午 (I, 501). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Zhang Jingwu.'
+    n: '[[w.yang-shangkun-riji]], I, 501 (Apr. 22, 1960); [[w.deng-xiaoping-nianpu-1904]], III, 1543 (Apr. 22, 1960; morning; Deng presides. Deng: the troops in Tibet not cut; after the large bands of rebels are wiped out, posts along the roads, military strongpoints and bases of work and production, the army a fighting, working and producing force; farming first, then industrialization; the class struggle carried through); [[w.peng-zhen-nianpu-1902]], IV, 20 (Apr. 22, 1960, morning; the 180th meeting; Peng Zhen there; Zhang Jingwu on work in Tibet, decisions taken; on the Tibet Work Committee''s request for more cadres, Peng: not too many). The words: 上午 (I, 501). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1960-04-22.china-leadership-11]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542, 1543). The order: after [[cal.1960-04-22.china-leadership-13]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542–1543, 1543). Names: Zhang Jingwu.'
     src:
       c: 9f9c2c00
       rows:
@@ -4131,7 +4234,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 receives Swaran Singh again.
     n: '[[w.chen-yi-nianpu]], 811. See [[cal.1960-04-21.china-leadership-15]]. The words: 上午 (811). Names: Chen Yi, Singh.'
-    tags: [polity:prc, polity:india, name:chen-yi, name:singh-swaran]
+    tags: [polity:prc, polity:in, name:chen-yi, name:singh-swaran]
     time_range:
       - 1960-04-22T00:30Z
       - 1960-04-22T06:30Z
@@ -4143,8 +4246,9 @@ entries:
     thread: china-leadership
     follows:
       - cal.1960-04-22.china-leadership-7
+      - cal.1960-04-22.china-leadership-6
     c: Chen Yi 陈毅 writes the poem "At a song and dance evening, visiting India" 《访印度参观歌舞晚会》, after the evening at the President's House.
-    n: '[[w.chen-yi-nianpu]], 811. See [[cal.1960-04-22.china-leadership-7]]. Names: Chen Yi.'
+    n: '[[w.chen-yi-nianpu]], 811. The order: after [[cal.1960-04-22.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 811, its order on the page). See [[cal.1960-04-22.china-leadership-7]]. Names: Chen Yi.'
     tags: [polity:prc, name:chen-yi, ok:fields-place, ok:fields-time]
   - id: cal.1960-04-23.china-leadership
     when: Apr. 23
@@ -4162,7 +4266,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 275: 1'
         - 'w.jian-zhou-enlai 448–449: ?'
         - 'via x.1960-04-23.talks-pm-premier-chou-4-30-to-7-45-pm: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-23.china-leadership-2
     when: Apr. 23
@@ -4176,7 +4280,7 @@ entries:
       c: db8efe6b
       rows:
         - 'w.zhou-enlai-waijiao-huodong 275: all'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:nehru-jawaharlal]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal]
     time_range:
       - 1960-04-23T06:30Z
       - 1960-04-23T08:30Z
@@ -4223,8 +4327,10 @@ entries:
     time: 1960-04-23T08:30Z
     place: peking
     thread: china-united-front
+    follows:
+      - cal.1960-04-23.china-leadership-3
     c: Peking 北京. Peng Zhen 彭真 with the United Front Department 统战部, 4:30 to 6 p.m.; Yang Shangkun 杨尚昆 records it.
-    n: '[[w.yang-shangkun-riji]], I, 502 (Apr. 23, 1960); [[w.peng-zhen-nianpu-1902]], IV, 21 (Apr. 23, 1960, afternoon, Zhongnanhai, the Jurentang; Xu Bing and Ping Jiesan report on the united front work forum to Peng Zhen; Peng: a change of class stand and world view is no easy thing, time to be given those willing to remold; the proletarian intellectuals not yet dominant; tension and relaxation in class struggle a law, the bourgeoisie now behind the times, "跟" not "反"; held tight in the main, relaxed in the minor). The words: 下午4时半至6时 (I, 502). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Peng Zhen, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 502 (Apr. 23, 1960); [[w.peng-zhen-nianpu-1902]], IV, 21 (Apr. 23, 1960, afternoon, Zhongnanhai, the Jurentang; Xu Bing and Ping Jiesan report on the united front work forum to Peng Zhen; Peng: a change of class stand and world view is no easy thing, time to be given those willing to remold; the proletarian intellectuals not yet dominant; tension and relaxation in class struggle a law, the bourgeoisie now behind the times, "跟" not "反"; held tight in the main, relaxed in the minor). The words: 下午4时半至6时 (I, 502). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1960-04-23.china-leadership-3]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 21, its order on the page). Names: Peng Zhen, Yang Shangkun.'
     src:
       c: 0e318247
       rows:
@@ -4237,8 +4343,10 @@ entries:
     date: '1960-04-23'
     thread: china-moscow-1960
     also: [soviet-union]
+    follows:
+      - cal.1960-04-23.china-leadership-4
     c: 'Deng Xiaoping 邓小平 sends Mao Zedong 毛泽东 the Embassy in the Soviet Union''s digest of the *Pravda* 真理报 article "The triumph of the great ideas of Leninism" 《列宁主义伟大思想的胜利》: "this can be looked at." The article: peaceful coexistence the starting point of all international questions; the CPSU has developed Lenin: while capitalism survives in part of the world, world war can really be rooted out.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1544 (Apr. 23, 1960). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Mao Zedong.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1544 (Apr. 23, 1960). Made public: 2009 (the nianpu). The order: after [[cal.1960-04-23.china-leadership-4]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1543–1544, 1544). Names: Deng Xiaoping, Mao Zedong.'
     src:
       c: 96775ac6
       rows:
@@ -4267,7 +4375,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 and Zhang Hanfu 章汉夫, with Swaran Singh, to Agra.
     n: '[[w.chen-yi-nianpu]], 811. Names: Chen Yi, Singh, Zhang Hanfu.'
-    tags: [polity:prc, polity:india, name:chen-yi, name:singh-swaran, name:zhang-hanfu]
+    tags: [polity:prc, polity:in, name:chen-yi, name:singh-swaran, name:zhang-hanfu]
   - id: cal.1960-04-23.china-leadership-9
     when: Apr. 23
     date: '1960-04-23'
@@ -4277,7 +4385,7 @@ entries:
       - cal.1960-04-23.china-leadership-8
     c: Agra. Chen Yi 陈毅, with local officials, at the Taj Mahal and Agra Fort; then writes the poem "Visiting India's Taj Mahal" 《参观印度泰姬陵》.
     n: '[[w.chen-yi-nianpu]], 812. See [[cal.1960-04-23.china-leadership-8]]. The words: 上午 (812). Names: Chen Yi.'
-    tags: [polity:prc, polity:india, name:chen-yi]
+    tags: [polity:prc, polity:in, name:chen-yi]
     time_range:
       - 1960-04-23T00:30Z
       - 1960-04-23T06:30Z
@@ -4288,9 +4396,11 @@ entries:
     date: '1960-04-23'
     thread: china-foreign
     also: [south-asia]
+    follows:
+      - cal.1960-04-23.china-leadership-8
     c: Chen Yi 陈毅 and Zhang Hanfu 章汉夫 hold talks with Swaran Singh.
-    n: '[[w.chen-yi-nianpu]], 812. Made public: 1995. See [[cal.1960-04-23.china-leadership-8]]. The words: 下午 (812). Names: Chen Yi, Singh, Zhang Hanfu.'
-    tags: [polity:prc, polity:india, name:chen-yi, vis:only:prc+india, name:singh-swaran, name:zhang-hanfu]
+    n: '[[w.chen-yi-nianpu]], 812. Made public: 1995. The order: after [[cal.1960-04-23.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 811, 812). See [[cal.1960-04-23.china-leadership-8]]. The words: 下午 (812). Names: Chen Yi, Singh, Zhang Hanfu.'
+    tags: [polity:prc, polity:in, name:chen-yi, vis:only:prc+in, name:singh-swaran, name:zhang-hanfu]
     time_range:
       - 1960-04-23T06:30Z
       - 1960-04-23T12:30Z
@@ -4340,7 +4450,7 @@ entries:
         - 'w.jian-zhou-enlai 449: ?'
         - 'via x.1960-04-24.talks-pm-premier-chou-10-30-am-to-2-40-pm: ?'
         - 'via x.1960-04-24.talks-pm-premier-chou-10-30-am-to-1-45-pm: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-24.china-leadership-2
     when: Apr. 24
@@ -4372,7 +4482,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 313: ?'
         - 'w.zhou-enlai-waijiao-huodong 276: 1'
         - 'w.chen-yi-nianpu 812: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:chen-yi, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:chen-yi, vis:only:prc+in]
     time_zone: Asia/Kolkata
     variants:
       - field: time
@@ -4399,8 +4509,10 @@ entries:
     when: Apr. 24
     date: '1960-04-24'
     thread: china-mao
+    follows:
+      - cal.1960-04-24.china-leadership-4
     c: 'Mao, on Bo Yibo''s report of Apr. 18 on the technical innovation and technical revolution movement: send it to the provincial committees, the committees of the big and medium cities and autonomous regions, and the central ministries and Party groups; Deng Xiaoping and Peng Zhen to read it, Yang Shangkun to see to it. The report: on the first three and a half months the year''s industrial output is certain to go on leaping; the movement has ten marks (of the whole people, all-round, mechanizing first, scientific, modern and native together, continuous revolution, and joined to revolutions in organization, ideas and culture); four tasks now.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 184–186 (Apr. 24, 1960). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Bo Yibo, report of Apr. 18, 1960 to Mao on the technical innovation and technical revolution movement, given for the State Economic Commission Party group at the industrial secretaries'' conference (cited by [[w.jianguo-yilai-mao-zedong]], XV, 184 n.1). Names: Mao Zedong, Bo Yibo, Deng Xiaoping, Peng Zhen, Yang Shangkun.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 184–186 (Apr. 24, 1960). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). The order: after [[cal.1960-04-24.china-leadership-4]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XV, 181–183, 184–186). To check: Bo Yibo, report of Apr. 18, 1960 to Mao on the technical innovation and technical revolution movement, given for the State Economic Commission Party group at the industrial secretaries'' conference (cited by [[w.jianguo-yilai-mao-zedong]], XV, 184 n.1). Names: Mao Zedong, Bo Yibo, Deng Xiaoping, Peng Zhen, Yang Shangkun.'
     src:
       c: 5ddf790b
       rows:
@@ -4412,15 +4524,17 @@ entries:
     date: '1960-04-24'
     thread: china-mao-foreign
     also: [soviet-union, china-foreign, china-economy]
+    follows:
+      - cal.1960-04-24.china-leadership-5
     c: 'Mao, on the International Liaison Department''s digest of Apr. 22 of an article in the Italian Communist Party''s monthly *Rinascita*, no. 1, 1960, "Are there socialist economic forms inside capitalist society?": for Chen Boda and Lu Dingyi to read, then back to Deng Xiaoping; it can be read; he calls it a typical revisionist argument, a lackey of the bourgeoisie''s. The article: socialist forms begin before the proletariat takes power and are its precondition; modern capitalist factories, joint-stock companies, producers'' cooperatives and state capitalism are new socialist forms; the revolution is to resolve capitalism''s contradictions, not to deepen them till they explode.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 187–188 (Apr. 24, 1960). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Zhonglian bu, Gezhong gongchandang dongxiang, Apr. 22, 1960, "The Italian Communist monthly Rinascita holds that socialist economic forms exist inside capitalist society" (cited by [[w.jianguo-yilai-mao-zedong]], XV, 188 n.3); Rinascita, no. 1, 1960, "Are there socialist economic forms inside capitalist society?" (cited by [[w.jianguo-yilai-mao-zedong]], XV, 188 n.3b). Names: Mao Zedong, Chen Boda, Lu Dingyi, Deng Xiaoping.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 187–188 (Apr. 24, 1960). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). The order: after [[cal.1960-04-24.china-leadership-5]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XV, 184–186, 187–188). To check: Zhonglian bu, Gezhong gongchandang dongxiang, Apr. 22, 1960, "The Italian Communist monthly Rinascita holds that socialist economic forms exist inside capitalist society" (cited by [[w.jianguo-yilai-mao-zedong]], XV, 188 n.3); Rinascita, no. 1, 1960, "Are there socialist economic forms inside capitalist society?" (cited by [[w.jianguo-yilai-mao-zedong]], XV, 188 n.3b). Names: Mao Zedong, Chen Boda, Lu Dingyi, Deng Xiaoping.'
     src:
       c: 4b772e95
       rows:
         - 'w.jianguo-yilai-mao-zedong XV, 187–188: all'
         - 'via w.jianguo-yilai-mao-zedong XV, 188 n.3: all'
         - 'via w.jianguo-yilai-mao-zedong XV, 188 n.3b: all'
-    tags: [polity:prc, polity:italy, name:mao-zedong, name:chen-boda, name:lu-dingyi, name:deng-xiaoping, vis:only:prc]
+    tags: [polity:prc, polity:it, name:mao-zedong, name:chen-boda, name:lu-dingyi, name:deng-xiaoping, vis:only:prc]
   - id: cal.1960-04-24.china-leadership-7
     when: Apr. 24
     date: '1960-04-24'
@@ -4436,15 +4550,17 @@ entries:
         - 'w.yang-shangkun-riji I, 502: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1544: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 21: ?'
-    tags: [polity:prc, vis:only:prc+cuba, name:blas-roca, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc+cu, name:blas-roca, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1960-04-24.china-leadership-8
     when: Apr. 24
     date: '1960-04-24'
     thread: china-foreign
     also: [soviet-union]
+    follows:
+      - cal.1960-04-24.china-leadership-7
     c: 'Deng Xiaoping 邓小平 sends Mao Zedong 毛泽东 "Togliatti on the relation of reform and revolution" 《陶里亚蒂论改革和革命的关系》 from the International Liaison Department''s *Gezhong gongchandang dongxiang* 各国共产党动向: these few hundred words sum up the Italian party''s guiding idea, peaceful evolution 和平演变.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1544 (Apr. 24, 1960). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Mao Zedong, Togliatti. Check: whether the piece is the *Rinascita* article of [[cal.1960-04-24.china-leadership-6]]; Mao''s comment the same day, "for Boda and Dingyi to read, then back to Comrade Xiaoping" (III, 1544).'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1544 (Apr. 24, 1960). Made public: 2009 (the nianpu). The order: after [[cal.1960-04-24.china-leadership-7]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1544, its order on the page). Names: Deng Xiaoping, Mao Zedong, Togliatti. Check: whether the piece is the *Rinascita* article of [[cal.1960-04-24.china-leadership-6]]; Mao''s comment the same day, "for Boda and Dingyi to read, then back to Comrade Xiaoping" (III, 1544).'
     src:
       c: '92661462'
       rows:
@@ -4483,7 +4599,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 opens talks with V. K. Krishna Menon, India's Defense Minister.
     n: '[[w.chen-yi-nianpu]], 812. The words: 上午11时40分 (812). Made public: 1995. Names: Chen Yi, Menon.'
-    tags: [polity:prc, polity:india, name:chen-yi, name:menon-v-k-krishna, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:chen-yi, name:menon-v-k-krishna, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-24.china-leadership-12
     when: Apr. 24
@@ -4492,7 +4608,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 and Zhang Hanfu 章汉夫 hold talks with V. K. Krishna Menon.
     n: '[[w.chen-yi-nianpu]], 812. Made public: 1995. See [[cal.1960-04-24.china-leadership-11]]. The words: 晚上 (812). Names: Chen Yi, Menon, Zhang Hanfu.'
-    tags: [polity:prc, polity:india, name:chen-yi, name:menon-v-k-krishna, vis:only:prc+india, name:zhang-hanfu]
+    tags: [polity:prc, polity:in, name:chen-yi, name:menon-v-k-krishna, vis:only:prc+in, name:zhang-hanfu]
     time_range:
       - 1960-04-24T13:30Z
       - 1960-04-24T16:30Z
@@ -4550,15 +4666,17 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 276: 1'
         - 'w.jian-zhou-enlai 449: ?'
         - 'via x.1960-04-25.talks-pm-premier-chou-11-am-to-2-40-pm: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+india]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+in]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-25.china-leadership-2
     when: Apr. 25
     date: '1960-04-25'
     thread: china-foreign
     also: [south-asia]
+    follows:
+      - cal.1960-04-25.china-leadership
     c: The Sino-Indian prime ministers' joint communiqué is issued. After seven days of talks no agreement on the boundary; officials of both sides to meet and examine, check and study the factual materials and report to both governments; both to avoid friction in the border areas meanwhile.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 313 (Apr. 25, 1960); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 138–139 (Apr. 19–25, 1960; the visit to India; the joint communique: each premier set out his side''s position, no result on the boundary; officials to examine the documents and report; to meet in each capital in turn, June–Sept. 1960; to avoid friction); [[w.jian-zhou-enlai]], 449 (a brief communiqué: differences remain; the talks to go on). To check: Talks between PM and Premier Chou held on 25th April 1960, from 11 a.m. to 2:40 p.m. (cited by [[w.jian-zhou-enlai]], 449 n.29a); [[w.renmin-ribao]], Apr. 26, 1960, 1 (cited by [[w.jian-zhou-enlai]], 449 n.29c). Names: Zhou Enlai, Nehru.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 313 (Apr. 25, 1960); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 138–139 (Apr. 19–25, 1960; the visit to India; the joint communique: each premier set out his side''s position, no result on the boundary; officials to examine the documents and report; to meet in each capital in turn, June–Sept. 1960; to avoid friction); [[w.jian-zhou-enlai]], 449 (a brief communiqué: differences remain; the talks to go on). The order: after [[cal.1960-04-25.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 313, its order on the page). To check: Talks between PM and Premier Chou held on 25th April 1960, from 11 a.m. to 2:40 p.m. (cited by [[w.jian-zhou-enlai]], 449 n.29a); [[w.renmin-ribao]], Apr. 26, 1960, 1 (cited by [[w.jian-zhou-enlai]], 449 n.29c). Names: Zhou Enlai, Nehru.'
     src:
       c: b78f6ede
       rows:
@@ -4573,8 +4691,10 @@ entries:
     place: new-delhi
     thread: china-zhou-foreign
     also: [south-asia]
+    follows:
+      - cal.1960-04-25.china-leadership-2
     c: 'Zhou Enlai''s press conference, 10:30 p.m. to 1 a.m., with a written statement of common or near points: a dispute exists;{1} an actual line of control exists; geographical principles, watersheds, river valleys and passes, apply to every sector; both peoples'' feeling for the Himalayas and the Karakoram to be regarded; each to keep to the line of actual control, with no territorial claim as a precondition but individual adjustments allowed; patrols to stay stopped on every sector.{2} He answers Indian and other foreign reporters.{3}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 314 (Apr. 25, 1960); [[w.zhou-enlai-waijiao-huodong]], 276 (Apr. 25, 1960; 晚10时30分至次日凌晨1时, 总统府); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 139 (Apr. 25, 1960; Zhou''s press conference at Delhi and his written statement of six points on the boundary); [[w.chen-yi-nianpu]], 812 (Apr. 25, 1960, evening; Chen Yi at Zhou Enlai''s press conference, the President''s House). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 314 (Apr. 25, 1960); [[w.zhou-enlai-waijiao-huodong]], 276 (Apr. 25, 1960; 晚10时30分至次日凌晨1时, 总统府); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 139 (Apr. 25, 1960; Zhou''s press conference at Delhi and his written statement of six points on the boundary); [[w.chen-yi-nianpu]], 812 (Apr. 25, 1960, evening; Chen Yi at Zhou Enlai''s press conference, the President''s House). The order: after [[cal.1960-04-25.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 313, 314). Names: Zhou Enlai.'
     src:
       c: f103b255
       rows:
@@ -4601,7 +4721,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 276: all'
         - 'w.chen-yi-nianpu 812: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:prasad-rajendra]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:prasad-rajendra]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-25.china-leadership-5
     when: Apr. 25
@@ -4617,7 +4737,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 276: all'
         - 'w.chen-yi-nianpu 812: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai]
+    tags: [polity:prc, polity:in, name:zhou-enlai]
     time_zone: Asia/Kolkata
   - id: cal.1960-04-25.china-leadership-6
     when: Apr. 25
@@ -4632,7 +4752,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 276: all'
         - 'w.chen-yi-nianpu 812: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:radhakrishnan-sarvepalli, name:nehru-jawaharlal, name:gandhi-indira]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:radhakrishnan-sarvepalli, name:nehru-jawaharlal, name:gandhi-indira]
     time_range:
       - 1960-04-25T13:30Z
       - 1960-04-25T16:30Z
@@ -4681,7 +4801,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji I, 502: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1544: ?'
-    tags: [polity:prc, vis:only:prc+cuba, name:blas-roca, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc+cu, name:blas-roca, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1960-04-25.china-leadership-10
     when: Apr. 25
@@ -4705,8 +4825,10 @@ entries:
     date: '1960-04-25'
     thread: china-foreign
     also: [africa, cuba]
+    follows:
+      - cal.1960-04-25.china-leadership-8
     c: Deng Xiaoping 邓小平 calls the heads of the departments concerned together on Guinea and Cuba.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1545 (Apr. 25, 1960). The words: 上午 (III, 1545). Made public: 2009 (the nianpu). Names: Deng Xiaoping.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1545 (Apr. 25, 1960). The words: 上午 (III, 1545). Made public: 2009 (the nianpu). The order: after [[cal.1960-04-25.china-leadership-8]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1545, its order on the page). Names: Deng Xiaoping.'
     src:
       c: 0a85233d
       rows:
@@ -4856,7 +4978,7 @@ entries:
     place: peking
     thread: china-mao
     c: 'Diaoyutai.{1} Mao''s meeting on the publication of the fourth volume of his *Selected Works*: Zhu De, Lin Biao, Deng Xiaoping, Peng Zhen, He Long, Li Fuchun, Chen Boda, Kang Sheng, Bo Yibo, Luo Ruiqing and the editors.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 26, 1960. [[w.yang-shangkun-riji]], I, 503 (Apr. 26, 1960; a meeting at Mao''s at Diaoyutai, 3 to 8 p.m.; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1545 (Apr. 26, 1960; afternoon; Deng at Mao''s meeting); [[w.peng-zhen-nianpu-1902]], IV, 22 (Apr. 26, 1960, afternoon, Diaoyutai; Peng Zhen at Mao''s meeting on the publication of the fourth volume of his *Selected Works*); [[w.zhu-de-nianpu-xinbian]], III, 1773 (Apr. 26, 1960, afternoon; Zhu De 朱德 at the Politburo meeting Mao Zedong 毛泽东 presides, on publishing the fourth volume of the *Selected Works of Mao Zedong* 《毛泽东选集》; Lin Biao, Deng Xiaoping, Peng Zhen, He Long, Chen Boda, Li Fuchun, Bo Yibo, Yang Shangkun 杨尚昆 there). Made public: 2013. Check: Made public: the diary printed its record of the day in 2001 ([[w.shangkun-yang-shangkun-riji-2]]; reprinted [[w.yang-shangkun-riji]], I, 503), before the year the note gives. Names: Mao Zedong, Zhu De, Lin Biao, Deng Xiaoping, Peng Zhen, He Long, Li Fuchun, Chen Boda, Kang Sheng, Bo Yibo, Liu Lantao, Yang Shangkun, Hu Qiaomu, Luo Ruiqing, Wu Lengxi, Tian Jiaying.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 26, 1960. [[w.yang-shangkun-riji]], I, 503 (Apr. 26, 1960; a meeting at Mao''s at Diaoyutai, 3 to 8 p.m.; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1545 (Apr. 26, 1960; afternoon; Deng at Mao''s meeting); [[w.peng-zhen-nianpu-1902]], IV, 22 (Apr. 26, 1960, afternoon, Diaoyutai; Peng Zhen at Mao''s meeting on the publication of the fourth volume of his *Selected Works*); [[w.zhu-de-nianpu-xinbian]], III, 1773 (Apr. 26, 1960, afternoon; Zhu De 朱德 at the Politburo meeting Mao Zedong 毛泽东 presides, on publishing the fourth volume of the *Selected Works of Mao Zedong* 《毛泽东选集》; Lin Biao, Deng Xiaoping, Peng Zhen, He Long, Chen Boda, Li Fuchun, Bo Yibo, Yang Shangkun 杨尚昆 there). Made public: [[w.shangkun-yang-shangkun-riji-2]], I, 503 (2001, the first edition; marking not seen), the day as the 2017 edition''s page gives it ([[w.yang-shangkun-riji]], I, 503). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Mao Zedong, Zhu De, Lin Biao, Deng Xiaoping, Peng Zhen, He Long, Li Fuchun, Chen Boda, Kang Sheng, Bo Yibo, Liu Lantao, Yang Shangkun, Hu Qiaomu, Luo Ruiqing, Wu Lengxi, Tian Jiaying. Check: whether the 1986 edition of the Zhu De nianpu prints Zhu De''s part in this; if so, it is the earlier printing in China ([[w.zhu-de-nianpu]], 1986; marking not seen), by ruling 14(c).'
     src:
       c: 2b73c984
       rows:
@@ -4890,7 +5012,7 @@ entries:
         - 'w.guan-vietnamese-communists-relations-with 141–142: ?'
         - 'via x.1960-04.swb-fe-310-325-zhou-enlai-tour: ?'
         - 'w.zhou-enlai-waijiao-huodong 276: 1, 2'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai, name:koirala-bisweswar-prasad]
+    tags: [polity:prc, polity:np, name:zhou-enlai, name:koirala-bisweswar-prasad]
     time_band: morning
     time_range:
       - 1960-04-26T00:30Z
@@ -4899,6 +5021,7 @@ entries:
   - id: cal.1960-04-26.china-leadership-3
     when: Apr. 26
     date: '1960-04-26'
+    place: peking
     thread: china-moscow-1960
     also: [soviet-union]
     c: 'Peking, at Mao''s house. The Politburo Standing Committee, after the three Lenin pieces: ordinary international questions to be commented on as before, articles on modern revisionism suspended. Mao: imperialism''s anti-China campaign comes in intervals; as between battles, a pause, a wave; the struggle to go back and forth, stopping and starting, for ten years or more.'
@@ -4921,7 +5044,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 276: all'
         - 'w.chen-yi-nianpu 812: ?'
-    tags: [polity:prc, polity:india, name:zhou-enlai, name:nehru-jawaharlal]
+    tags: [polity:prc, polity:in, name:zhou-enlai, name:nehru-jawaharlal]
     time_range:
       - 1960-04-26T00:30Z
       - 1960-04-26T06:30Z
@@ -4935,14 +5058,16 @@ entries:
     also: [south-asia, china-foreign]
     follows:
       - cal.1960-04-26.china-zhou-foreign-3
+      - cal.1960-04-26.china-zhou-foreign
+      - cal.1960-04-26.china-zhou-foreign-2
     c: Katmandu. Zhou Enlai attends the reception given by the Nepal Chamber of Commerce.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 277 (Apr. 26, 1960; 下午); [[w.chen-yi-nianpu]], 812 (Apr. 26, 1960, afternoon; Chen Yi at the reception of the Nepal Chamber of Commerce (拉萨)). The order: after [[cal.1960-04-26.china-zhou-foreign-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 276–277). See [[cal.1960-04-26.china-leadership-2]]. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 277 (Apr. 26, 1960; 下午); [[w.chen-yi-nianpu]], 812 (Apr. 26, 1960, afternoon; Chen Yi at the reception of the Nepal Chamber of Commerce (拉萨)). The order: after [[cal.1960-04-26.china-zhou-foreign-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 276–277). The order: after [[cal.1960-04-26.china-zhou-foreign]] and [[cal.1960-04-26.china-zhou-foreign-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 276, 277). See [[cal.1960-04-26.china-leadership-2]]. Names: Zhou Enlai.'
     src:
       c: 95601b7f
       rows:
         - 'w.zhou-enlai-waijiao-huodong 277: all'
         - 'w.chen-yi-nianpu 812: ?'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai]
+    tags: [polity:prc, polity:np, name:zhou-enlai]
     time_range:
       - 1960-04-26T06:30Z
       - 1960-04-26T12:30Z
@@ -4964,7 +5089,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 277: all'
         - 'w.chen-yi-nianpu 813: ?'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai, name:koirala-bisweswar-prasad]
+    tags: [polity:prc, polity:np, name:zhou-enlai, name:koirala-bisweswar-prasad]
     time_zone: Asia/Kathmandu
   - id: cal.1960-04-26.china-leadership-5
     when: Apr. 26
@@ -4980,7 +5105,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji I, 502: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1544: ?'
-    tags: [polity:prc, vis:only:prc+cuba, name:blas-roca, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc+cu, name:blas-roca, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1960-04-26.china-leadership-8
     when: Apr. 26
@@ -5000,7 +5125,7 @@ entries:
     place: hebei
     thread: china-famine
     c: Followers travel from Hebei 河北 to Shandong 山東 to pray at the grave of the leader of a village sect, the Heaven and Earth Teaching Society.
-    n: '[[w.dikotter-maos-great-famine]], 228. To check: Hebei Provincial Archives, Apr. 26, 1960, 884-1-184, p. 36 (cited by [[w.dikotter-maos-great-famine]], 228 n.27).'
+    n: '[[w.dikotter-maos-great-famine]], 228. Made public: [[w.dikotter-maos-great-famine]], 228 (2010, the first edition). To check: Hebei Provincial Archives, Apr. 26, 1960, 884-1-184, p. 36 (cited by [[w.dikotter-maos-great-famine]], 228 n.27).'
     src:
       c: 280ed7b6
       rows:
@@ -5018,7 +5143,7 @@ entries:
       - cal.1960-04-26.china-leadership-2
     c: Katmandu. Zhou Enlai calls on Prime Minister Koirala, 1:30 p.m.; Chen Yi present. Friendly talk, then lunch together.
     n: 'Sino-Nepalese joint communique, Kathmandu, Apr. 29, 1960, [[w.peking-review]], no. 18 (May 3, 1960), 6 (Zhou calls on Koirala during the visit; the day not given); [[w.zhou-enlai-waijiao-huodong]], 276 (Apr. 26, 1960; 下午1时30分, 拜会柯伊拉腊首相; after the friendly talk, host and guest lunch together); [[w.chen-yi-nianpu]], 812 (Apr. 26, 1960, 1:30 p.m. (下午13时30分); Chen Yi present when Zhou Enlai calls on Koirala); [[w.zhou-enlai-nianpu-1949]], II, 314 (Apr. 26, 1960; calls in turn on Koirala and Prince Himalaya). The order: after [[cal.1960-04-26.china-leadership-2]], [[w.zhou-enlai-waijiao-huodong]], 276 (the arrival "上午", the call "下午1时30分"). See [[cal.1960-04-26.china-leadership-2]]. Names: Zhou Enlai, Chen Yi, Koirala.'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai, name:koirala-bisweswar-prasad, name:chen-yi]
+    tags: [polity:prc, polity:np, name:zhou-enlai, name:koirala-bisweswar-prasad, name:chen-yi]
     time_zone: Asia/Kathmandu
   - id: cal.1960-04-26.china-zhou-foreign-2
     when: Apr. 26
@@ -5030,7 +5155,7 @@ entries:
       - cal.1960-04-26.china-zhou-foreign
     c: Katmandu, the national stadium. Zhou Enlai, Chen Yi with him, at the citizens' welcome meeting, afternoon.
     n: '[[w.zhou-enlai-waijiao-huodong]], 276 (Apr. 26, 1960; 下午, 出席市民欢迎大会); [[w.chen-yi-nianpu]], 812 (Apr. 26, 1960, afternoon; Chen Yi with Zhou Enlai at the citizens'' welcome meeting at the national stadium (国家运动场)); [[w.zhou-enlai-nianpu-1949]], II, 314 (Apr. 26, 1960; the citizens'' welcome meeting). The order: after [[cal.1960-04-26.china-zhou-foreign]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 276; [[w.chen-yi-nianpu]], 812). See [[cal.1960-04-26.china-leadership-2]]. Names: Zhou Enlai, Chen Yi.'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai, name:chen-yi]
+    tags: [polity:prc, polity:np, name:zhou-enlai, name:chen-yi]
     time_band: afternoon
     time_range:
       - 1960-04-26T06:30Z
@@ -5043,12 +5168,14 @@ entries:
     place: katmandu
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1960-04-26.china-zhou-foreign-2
     c: Katmandu.{2} Zhou Enlai calls on Prince Himalaya, 4:30 p.m.;{3} Chen Yi present.{4}
     cut_from:
       '2': '1'
       '3': '1'
       '4': '1'
-    n: 'Sino-Nepalese joint communique, Kathmandu, Apr. 29, 1960, [[w.peking-review]], no. 18 (May 3, 1960), 6 (Zhou calls on "His Royal Highness Prince Himalaya Bir Bickram Shah Deva" during the visit; the day not given); [[w.zhou-enlai-waijiao-huodong]], 276 (Apr. 26, 1960; 下午4时30分, 拜会喜马拉雅亲王); [[w.zhou-enlai-nianpu-1949]], II, 314 (Apr. 26, 1960; calls in turn on Koirala and Prince Himalaya); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 139 (Apr. 26–29, 1960; Zhou and Chen Yi call on Himalaya Bir Bikram Shah Deva, the day not given); [[w.chen-yi-nianpu]], 813 (4:30 p.m. (下午16时30分); Chen Yi present when Zhou Enlai calls on Prince Himalaya Bir Bikram Shah Deva; the book has the call on Apr. 27). See [[cal.1960-04-26.china-leadership-2]]. Check: the day: the Chen Yi nianpu has the call on Apr. 27, 4:30 p.m., after the morning''s trip to Pokhara, and none on the 26th (813); the Waijiao huodong (276) and the Zhou nianpu (II, 314) have it on the 26th, and the Waijiao huodong has Zhou in talks with Koirala at Pokhara at 4 p.m. on the 27th (277). The Waijiao dashiji (139) has "the king of Nepal," 国王喜马拉雅; the communique has the Prince. Names: Zhou Enlai, Chen Yi.'
+    n: 'Sino-Nepalese joint communique, Kathmandu, Apr. 29, 1960, [[w.peking-review]], no. 18 (May 3, 1960), 6 (Zhou calls on "His Royal Highness Prince Himalaya Bir Bickram Shah Deva" during the visit; the day not given); [[w.zhou-enlai-waijiao-huodong]], 276 (Apr. 26, 1960; 下午4时30分, 拜会喜马拉雅亲王); [[w.zhou-enlai-nianpu-1949]], II, 314 (Apr. 26, 1960; calls in turn on Koirala and Prince Himalaya); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 139 (Apr. 26–29, 1960; Zhou and Chen Yi call on Himalaya Bir Bikram Shah Deva, the day not given); [[w.chen-yi-nianpu]], 813 (4:30 p.m. (下午16时30分); Chen Yi present when Zhou Enlai calls on Prince Himalaya Bir Bikram Shah Deva; the book has the call on Apr. 27). The order: after [[cal.1960-04-26.china-zhou-foreign-2]], the printed order alone ([[w.chen-yi-nianpu]], 812, 813). See [[cal.1960-04-26.china-leadership-2]]. Check: the day: the Chen Yi nianpu has the call on Apr. 27, 4:30 p.m., after the morning''s trip to Pokhara, and none on the 26th (813); the Waijiao huodong (276) and the Zhou nianpu (II, 314) have it on the 26th, and the Waijiao huodong has Zhou in talks with Koirala at Pokhara at 4 p.m. on the 27th (277). The Waijiao dashiji (139) has "the king of Nepal," 国王喜马拉雅; the communique has the Prince. Names: Zhou Enlai, Chen Yi.'
     src:
       c: 01f6ebbb
       rows:
@@ -5056,7 +5183,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 314: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 139: ?'
         - 'w.chen-yi-nianpu 813: ?'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai, name:chen-yi]
+    tags: [polity:prc, polity:np, name:zhou-enlai, name:chen-yi]
     time_zone: Asia/Kathmandu
     variants:
       - field: date
@@ -5127,7 +5254,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 314: ?'
         - 'w.zhou-enlai-waijiao-huodong 277: 1'
         - 'w.zhou-enlai-waijiao-huodong 277: ?'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai, name:koirala-bisweswar-prasad, vis:only:prc+nepal]
+    tags: [polity:prc, polity:np, name:zhou-enlai, name:koirala-bisweswar-prasad, vis:only:prc+np]
     time_zone: Asia/Kathmandu
   - id: cal.1960-04-27.china-leadership-2
     when: Apr. 27
@@ -5144,7 +5271,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 277: all'
         - 'w.chen-yi-nianpu 813: ?'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai, name:koirala-bisweswar-prasad]
+    tags: [polity:prc, polity:np, name:zhou-enlai, name:koirala-bisweswar-prasad]
     time_range:
       - 1960-04-27T00:30Z
       - 1960-04-27T06:30Z
@@ -5162,20 +5289,22 @@ entries:
       c: 2b37235b
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 140: all'
-    tags: [polity:prc, polity:iraq, name:song-qingling]
+    tags: [polity:prc, polity:iq, name:song-qingling]
   - id: cal.1960-04-27.china-2
     when: Apr. 27
     date: '1960-04-27'
     thread: china
     also: [africa]
+    follows:
+      - cal.1960-04-27.china
     c: Zhou Enlai and Chen Yi cable Olympio, Prime Minister of Togo, congratulations on its independence, and announce that the Chinese government has decided to recognize the Republic of Togo.{1}
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 140 (Apr. 27, 1960); [[w.chen-yi-nianpu]], 812 (Apr. 26, 1960; Chen Yi telegraphs Sylvanus Olympio, Prime Minister of Togo, that the PRC has decided to recognize Togo). Names: Zhou Enlai, Chen Yi, Olympio.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 140 (Apr. 27, 1960); [[w.chen-yi-nianpu]], 812 (Apr. 26, 1960; Chen Yi telegraphs Sylvanus Olympio, Prime Minister of Togo, that the PRC has decided to recognize Togo). The order: after [[cal.1960-04-27.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 140, its order on the page). Names: Zhou Enlai, Chen Yi, Olympio.'
     src:
       c: 1c13ec20
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 140: 1'
         - 'w.chen-yi-nianpu 812: ?'
-    tags: [polity:prc, polity:togo, name:zhou-enlai, name:chen-yi, name:olympio-sylvanus]
+    tags: [polity:prc, polity:tg, name:zhou-enlai, name:chen-yi, name:olympio-sylvanus]
     variants:
       - unit: '1'
         witness: w.chen-yi-nianpu
@@ -5368,6 +5497,7 @@ entries:
     when: Apr., after the Wisconsin primary
     date: 1960-04
     at: after 1960-04-05
+    place: west-virginia
     thread: elections-1960-primaries
     c: 'West Virginia, after Wisconsin. Humphrey, broke, hears offers of help from the other candidates: Johnson''s people refuse money "absolutely"; Symington''s come up with a little, later, by Humphrey''s account.'
     n: '[[w.humphrey-education-of-a-public-1976]], 213. See [[cal.1960-04.elections-1960]]. Check: the day. Check: Solberg, 210, has a few Johnson friends send $1,000 contributions from New York toward the end, and Clements in the State to check on the delegates. Names: Humphrey, Johnson, Symington.'
@@ -5468,6 +5598,7 @@ entries:
     when: Apr., after the Wisconsin primary
     date: 1960-04
     at: after 1960-04-05
+    place: west-virginia
     thread: elections-1960-primaries
     also: [labor]
     c: West Virginia, after Wisconsin.{1} Kennedy asks Meany and Reuther, quietly, to have Humphrey disavow religious bigotry;{2} they call on him. Humphrey refuses to be labor's "tool." By O'Donnell's account.{3}
@@ -5660,7 +5791,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 277: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 139: 1'
         - 'w.chen-yi-nianpu 813: ?'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai, name:koirala-bisweswar-prasad]
+    tags: [polity:prc, polity:np, name:zhou-enlai, name:koirala-bisweswar-prasad]
     time_zone: Asia/Kathmandu
   - id: cal.1960-04-28.china-leadership-4
     when: Apr. 28
@@ -5675,7 +5806,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 277: all'
         - 'w.chen-yi-nianpu 813: ?'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai, name:koirala-bisweswar-prasad]
+    tags: [polity:prc, polity:np, name:zhou-enlai, name:koirala-bisweswar-prasad]
     time_range:
       - 1960-04-28T06:30Z
       - 1960-04-28T08:30Z
@@ -5686,8 +5817,10 @@ entries:
     date: '1960-04-28'
     time: 1960-04-27T17:00Z
     thread: china-center
+    follows:
+      - cal.1960-04-28.china-leadership-12
     c: 'Yang Shangkun 杨尚昆 goes with Mao 毛泽东 to Tianjin 天津 on his train: aboard at 1 a.m., off at 2 (the night of Apr. 27–28).'
-    n: '[[w.yang-shangkun-riji]], I, 503 (Apr. 28, 1960); [[w.peng-zhen-nianpu-1902]], IV, 22 (Mao leaves Peking for Tianjin at 2 a.m. on Apr. 28, 1960). The words: 1时上车，随主席去天津，2时开车 (I, 503). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Mao Zedong.'
+    n: '[[w.yang-shangkun-riji]], I, 503 (Apr. 28, 1960); [[w.peng-zhen-nianpu-1902]], IV, 22 (Mao leaves Peking for Tianjin at 2 a.m. on Apr. 28, 1960). The words: 1时上车，随主席去天津，2时开车 (I, 503). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1960-04-28.china-leadership-12]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 18–19, 22). Names: Yang Shangkun, Mao Zedong.'
     src:
       c: d1652bbd
       rows:
@@ -5784,9 +5917,11 @@ entries:
     date: '1960-04-28'
     place: katmandu
     thread: china-foreign
+    follows:
+      - cal.1960-04-28.china-leadership-4
     c: Katmandu. Chen Yi 陈毅 at the tea party of Prince Himalaya Bir Bikram Shah Deva for Zhou Enlai 周恩来.
-    n: '[[w.chen-yi-nianpu]], 813. See [[cal.1960-04-26.china-leadership-2]]. The words: 下午 (813). Names: Chen Yi, Zhou Enlai.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, name:zhou-enlai]
+    n: '[[w.chen-yi-nianpu]], 813. The order: after [[cal.1960-04-28.china-leadership-4]], the parts of the day on the page, noon and then the afternoon ([[w.chen-yi-nianpu]], 813). See [[cal.1960-04-26.china-leadership-2]]. The words: 下午 (813). Names: Chen Yi, Zhou Enlai.'
+    tags: [polity:prc, polity:np, name:chen-yi, name:zhou-enlai]
     time_range:
       - 1960-04-28T06:30Z
       - 1960-04-28T12:30Z
@@ -5797,9 +5932,11 @@ entries:
     date: '1960-04-28'
     place: katmandu
     thread: china-foreign
+    follows:
+      - cal.1960-04-28.china-leadership-15
     c: Katmandu. Chen Yi 陈毅 at the reception of Pan Zili 潘自力, the Chinese Ambassador to Nepal, for Zhou Enlai 周恩来.
-    n: '[[w.chen-yi-nianpu]], 813. See [[cal.1960-04-26.china-leadership-2]]. The words: 晚上 (813). Names: Chen Yi, Zhou Enlai, Pan Zili.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, name:zhou-enlai, name:pan-zili]
+    n: '[[w.chen-yi-nianpu]], 813. The order: after [[cal.1960-04-28.china-leadership-15]], the parts of the day on the page, the afternoon and then the evening ([[w.chen-yi-nianpu]], 813). See [[cal.1960-04-26.china-leadership-2]]. The words: 晚上 (813). Names: Chen Yi, Zhou Enlai, Pan Zili.'
+    tags: [polity:prc, polity:np, name:chen-yi, name:zhou-enlai, name:pan-zili]
     time_range:
       - 1960-04-28T13:30Z
       - 1960-04-28T16:30Z
@@ -5811,9 +5948,11 @@ entries:
     place: katmandu
     thread: china-foreign
     also: [south-asia]
+    follows:
+      - cal.1960-04-28.china-leadership-16
     c: Katmandu. Chen Yi 陈毅 speaks at the Nepal–China Friendship Association's reception for Zhou Enlai 周恩来; China holds that in the world big countries must not bully big or small, nor small countries big.
-    n: '[[w.chen-yi-nianpu]], 813. See [[cal.1960-04-26.china-leadership-2]]. The words: 晚上 (813). Names: Chen Yi, Zhou Enlai.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, name:zhou-enlai]
+    n: '[[w.chen-yi-nianpu]], 813. The order: after [[cal.1960-04-28.china-leadership-16]], the printed order alone ([[w.chen-yi-nianpu]], 813, its order on the page). See [[cal.1960-04-26.china-leadership-2]]. The words: 晚上 (813). Names: Chen Yi, Zhou Enlai.'
+    tags: [polity:prc, polity:np, name:chen-yi, name:zhou-enlai]
     time_range:
       - 1960-04-28T13:30Z
       - 1960-04-28T16:30Z
@@ -5837,8 +5976,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [korea]
+    follows:
+      - cal.1960-04-28.china-leadership-12
     c: Tiananmen Square 天安门广场, Peking. Peng Zhen 彭真 at the rally of 600,000 of the capital in support of the South Korean people's patriotic struggle against the authorities' bloody massacre and repression.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 22. The words: 下午 (IV, 22). Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 22. The words: 下午 (IV, 22). The order: after [[cal.1960-04-28.china-leadership-12]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 18–19, 22). Names: Peng Zhen.'
     src:
       c: 48d6891d
       rows:
@@ -5854,8 +5995,11 @@ entries:
     date: '1960-04-28'
     place: peking
     thread: china-propaganda
+    follows:
+      - cal.1960-04-28.china-leadership-12
+      - cal.1960-04-28.china-leadership-13
     c: 'The Peking municipal committee 北京市委 reports to the Center in writing on workers'' education: of 1,020,000 workers about 80 percent need and can take spare-time schooling, 180,000 young illiterates and semi-literates among them; 17 spare-time universities with the big plants, over 30 secondary technical schools, eleven more in the districts and a television university; 68 percent of workers studying; one teacher to 224 students, attendance 79 percent.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 22. The report recalls Mao''s urging at the enlarged Standing Committee at Tianjin in March that the localities and plants see to education (IV, 22). Made public: 2012. To check: 中共北京市委关于北京市职工教育问题的书面报告 (Apr. 28, 1960; named by [[w.peng-zhen-nianpu-1902]], IV, 22).'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 22. The report recalls Mao''s urging at the enlarged Standing Committee at Tianjin in March that the localities and plants see to education (IV, 22). Made public: 2012. The order: after [[cal.1960-04-28.china-leadership-12]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 18–19, 22). The order: after [[cal.1960-04-28.china-leadership-13]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 22, its order on the page). To check: 中共北京市委关于北京市职工教育问题的书面报告 (Apr. 28, 1960; named by [[w.peng-zhen-nianpu-1902]], IV, 22).'
     src:
       c: 90f98109
       rows:
@@ -5876,7 +6020,7 @@ entries:
     thread: china-mao-foreign
     also: [cuba, china-foreign]
     c: 'Tianjin, on the train. Mao receives Blas Roca, general secretary of Cuba''s Popular Socialist Party, and his wife;{1} Deng Xiaoping, Yang Shangkun, Wu Xiuquan present. The Cuban revolution "a nail at America''s side," of world meaning. On the party''s draft program: more on the national bourgeoisie and Latin America; wages with output; free medicine promised too soon in China, half-free better.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 29, 1960. [[w.yang-shangkun-riji]], I, 503 (Apr. 29, 1960; Yang meets Roca and his wife at the station at 11 a.m., Deng with them; Mao and Roca talk on the train, noon to 6:30 p.m., a meal together at 2); [[w.deng-xiaoping-nianpu-1904]], III, 1546 (Apr. 29, 1960; afternoon; on Mao''s train stopped at Tianjin, Deng with Mao receiving Roca and his wife). Made public: 2013. Check: Made public: the diary printed its record of the day in 2001 ([[w.shangkun-yang-shangkun-riji-2]]; reprinted [[w.yang-shangkun-riji]], I, 503), before the year the note gives. Names: Mao Zedong, Blas Roca, Deng Xiaoping, Yang Shangkun, Wu Xiuquan.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 29, 1960. [[w.yang-shangkun-riji]], I, 503 (Apr. 29, 1960; Yang meets Roca and his wife at the station at 11 a.m., Deng with them; Mao and Roca talk on the train, noon to 6:30 p.m., a meal together at 2); [[w.deng-xiaoping-nianpu-1904]], III, 1546 (Apr. 29, 1960; afternoon; on Mao''s train stopped at Tianjin, Deng with Mao receiving Roca and his wife). Made public: [[w.shangkun-yang-shangkun-riji-2]], I, 503 (2001, the first edition; marking not seen), the day as the 2017 edition''s page gives it ([[w.yang-shangkun-riji]], I, 503). Names: Mao Zedong, Blas Roca, Deng Xiaoping, Yang Shangkun, Wu Xiuquan.'
     src:
       c: a7776bf1
       rows:
@@ -5917,7 +6061,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 277: all'
         - 'w.chen-yi-nianpu 813: ?'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai, name:koirala-bisweswar-prasad]
+    tags: [polity:prc, polity:np, name:zhou-enlai, name:koirala-bisweswar-prasad]
     time_zone: Asia/Kathmandu
   - id: cal.1960-04-29.china-leadership-4
     when: Apr. 29
@@ -5938,7 +6082,7 @@ entries:
     also: [china-army, comecon]
     c: Zhu De 朱德, with Dong Biwu 董必武, meets the Polish military delegation led by Jerzy Bordziłowski 博齐洛夫斯基, Vice-Minister of National Defense and Chief of the General Staff; Luo Ruiqing 罗瑞卿 and Peng Shaohui 彭绍辉 present.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1773. Names: Zhu De, Dong Biwu, Luo Ruiqing, Peng Shaohui.'
-    tags: [polity:prc, polity:poland, ok:fields-place, name:zhu-de, name:dong-biwu, name:luo-ruiqing, name:peng-shaohui]
+    tags: [polity:prc, polity:pl, ok:fields-place, name:zhu-de, name:dong-biwu, name:luo-ruiqing, name:peng-shaohui]
   - id: cal.1960-04-29.china-leadership-6
     when: Apr. 29
     date: '1960-04-29'
@@ -6087,8 +6231,10 @@ entries:
     time: 1960-04-30T09:00Z
     place: tianjin
     thread: china-center
+    follows:
+      - cal.1960-04-30.china-leadership
     c: Tianjin 天津, the club. Yang Shangkun 杨尚昆 at the exhibition of advanced technology 尖端展览, 5 p.m.
-    n: '[[w.yang-shangkun-riji]], I, 504 (Apr. 30, 1960). The words: 5时 (I, 504). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], I, 504 (Apr. 30, 1960). The words: 5时 (I, 504). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1960-04-30.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], I, 504, its order on the page). Names: Yang Shangkun.'
     src:
       c: 322b3ea0
       rows:
@@ -6171,7 +6317,7 @@ entries:
     thread: china-moscow-1960
     also: [soviet-union, china-mao-foreign]
     c: 'While the three articles for Lenin''s ninetieth anniversary 列宁诞辰九十周年 are drafted, Mao 毛泽东 reads "Long Live Leninism" 《列宁主义万岁》 and gives his changes; in Wu Lengxi''s 吴冷西 account he says: argue fully, with the other side distinguished and room left; take friends as friends; aim at the Yugoslav revisionists; quote no Soviet views, not Khrushchev''s own speeches; the CPSU is still to be united with and not named; the criticism may make them think again.'
-    n: '[[w.mao-zedong-zhuan]], V, ch. 66 (Wu Lengxi''s recollection, n.18). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]]). To check: [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage; [[w.lengxi-shinian-lunzhan-1956-1966]], I, 261 (cited by [[w.mao-zedong-zhuan]], V, ch. 66 n.18). Check: the day or days: the book gives no date, between Mar. 25 and the articles of Apr. 20–23. See [[cal.1960-04-11.china-leadership-5]]. Names: Mao Zedong, Wu Lengxi.'
+    n: '[[w.mao-zedong-zhuan]], V, ch. 66 (Wu Lengxi''s recollection, n.18). Made public: [[w.lengxi-shinian-lunzhan-1956-1966]], I, 261 (1999; copyright page seen: no 内部 mark), Wu Lengxi''s account, cited by [[w.mao-zedong-zhuan]], V, ch. 66 n.18. To check: [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage; [[w.lengxi-shinian-lunzhan-1956-1966]], I, 261 (cited by [[w.mao-zedong-zhuan]], V, ch. 66 n.18). Check: the day or days: the book gives no date, between Mar. 25 and the articles of Apr. 20–23. See [[cal.1960-04-11.china-leadership-5]]. Names: Mao Zedong, Wu Lengxi. Check: whether Wu''s page prints Mao''s changes to the article; if not, Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003; marking not seen), by the text of the second edition ([[w.mao-zedong-zhuan]]).'
     src:
       c: c672422c
       rows:
@@ -6207,14 +6353,14 @@ entries:
     date: 1960-04
     place: meitan
     thread: china-famine
-    c: The provincial and prefectural committees send work groups to Meitan 湄潭 county after the incident comes to light, and take emergency steps to save the people, opening the granaries to arrange livelihood.{1} The county committee keeps the lid on, and the leaders of Suiyang 綏陽 commune drive people up the hills to keep them from the group.{2}
-    n: '[[w.yang-jisheng-mubei]], I, 573; [[w.dikotter-maos-great-famine]], 314 n.21 (an inspection team due at Meitan in April 1960; the local leaders hurry day and night to bury the corpses in mass graves by the road, lock up sick villagers and neglected children under militia guard, and tear out the trees stripped of bark). Made public: 2007 (Liu Xingsheng 劉興盛, article on the Meitan 湄潭 incident, *Yanhuang chunqiu* 2007 no. 11, the section''s source: I, 574 n.12). Check: [[w.dikotter-maos-great-famine]], 314 n.21, gives a Chishui county file for the Meitan inspection. To check: Chishui county file, May 9, 1960, 1-A11-9, pp. 5–9 (cited by [[w.dikotter-maos-great-famine]], 314 n.21). To check: Liu Xingsheng 劉興盛, "Lishi de beiju, chentong de jingshi: 1959 nian Guizhou sheng ''Meitan shijian'' shimo" 《歷史的悲劇　沉痛的警示——1959年貴州省「湄潭事件」始末》, *Yanhuang chunqiu* 炎黃春秋 2007 no. 11 (cited by [[w.yang-jisheng-mubei]], I, 574 n.12).'
+    c: The provincial and prefectural committees send work groups to Meitan 湄潭 county after the incident comes to light, and take emergency steps to save the people, opening the granaries to arrange livelihood.{1} The county committee keeps the lid on, and the leaders of Suiyang 綏陽 commune drive people up the hills to keep them from the group.{2} The commune locks the gravely ill and the orphans in a tobacco-curing house, where 36 die, and throws bodies into two large caves.{3}
+    n: '[[w.yang-jisheng-mubei]], I, 573; [[w.dikotter-maos-great-famine]], 314 (an inspection team due at Meitan in April 1960; the local leaders hurry day and night to bury the corpses in mass graves by the road, lock up sick villagers and neglected children under militia guard, and tear out the trees stripped of bark). Made public: 2007 (Liu Xingsheng 劉興盛, article on the Meitan 湄潭 incident, *Yanhuang chunqiu* 2007 no. 11, the section''s source: I, 574 n.12). Check: [[w.dikotter-maos-great-famine]], 314 n.21, gives a Chishui county file for the Meitan inspection. To check: Chishui county file, May 9, 1960, 1-A11-9, pp. 5–9 (cited by [[w.dikotter-maos-great-famine]], 314 n.21). To check: Liu Xingsheng 劉興盛, "Lishi de beiju, chentong de jingshi: 1959 nian Guizhou sheng ''Meitan shijian'' shimo" 《歷史的悲劇　沉痛的警示——1959年貴州省「湄潭事件」始末》, *Yanhuang chunqiu* 炎黃春秋 2007 no. 11 (cited by [[w.yang-jisheng-mubei]], I, 574 n.12).'
     src:
-      c: 93c08267
+      c: 5aa84a6d
       rows:
-        - 'w.yang-jisheng-mubei I, 573: 1, 2'
-        - 'w.dikotter-maos-great-famine 314 n.21: ?'
+        - 'w.dikotter-maos-great-famine 314: 2'
         - 'via w.dikotter-maos-great-famine 314 n.21: 2'
+        - 'w.yang-jisheng-mubei I, 573: 1, 2, 3'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1960-04.china-leadership-16
     when: Apr.
@@ -6374,7 +6520,7 @@ entries:
         - 'w.friedman-shadow-cold-war 78: all'
         - 'via x.undated.charles-bettelheim-chinas-economic-growth-china-shakes: ?'
         - 'via x.1961.keita-nfamara-sozdanie-ekonomicheskikh-osnov-nezavisimoi-gvinei: ?'
-    tags: [polity:guinea]
+    tags: [polity:gn]
   - id: cal.1960-04.africa-2
     when: Apr.
     date: 1960-04
@@ -6388,7 +6534,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 79: all'
         - 'via x.1963-03-21.prc-embassy-conakry-mfa-march-21-1963: ?'
-    tags: [polity:bulgaria, polity:prc, polity:guinea, vis:only:prc+bulgaria]
+    tags: [polity:bg, polity:prc, polity:gn, vis:only:prc+bg]
   - id: cal.1960-04.vietnam-diplomacy
     when: Apr., after the 4th
     date: 1960-04

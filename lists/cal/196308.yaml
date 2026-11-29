@@ -111,7 +111,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 366: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 292: 2'
         - 'w.chen-yi-nianpu 979: ?'
-    tags: [polity:prc, polity:japan, name:zhou-enlai]
+    tags: [polity:prc, polity:jp, name:zhou-enlai]
     time_range:
       - 1963-08-01T04:00Z
       - 1963-08-01T10:00Z
@@ -123,15 +123,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [japan, testing, china-foreign, china-nuclear-diplomacy]
+    follows:
+      - cal.1963-08-01.china-leadership-2
     c: Peking.{1} Zhou Enlai receives Japanese friends including Hoashi Kei, a Japan Socialist Party member of the House of Representatives, and tells them that the conference has grown yearly since Japan began it, and that the recently signed three-power treaty is a complete swindle.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 366 (Aug. 1, 1963); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 292 (Aug. 1, 1963; Zhou receives the Japanese friends visiting Peking, Hoashi Kei, a member of the House of Representatives of the Japan Socialist Party, and others); [[w.chen-yi-nianpu]], 979 (Aug. 1, 1963, afternoon; Chen Yi present when Zhou receives Hoashi Kei 帆足计, Miyakoshi Kisuke 宫腰喜助 of the Japan–China Friendship Association, its study activists'' delegation under 大冢有章, the Japan–Korea Problems Institute''s delegation under Furuya Sadao 古屋贞雄, and 押三俊夫 (so printed) of the Japan–China Trade Promotion Association). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 366 (Aug. 1, 1963); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 292 (Aug. 1, 1963; Zhou receives the Japanese friends visiting Peking, Hoashi Kei, a member of the House of Representatives of the Japan Socialist Party, and others); [[w.chen-yi-nianpu]], 979 (Aug. 1, 1963, afternoon; Chen Yi present when Zhou receives Hoashi Kei 帆足计, Miyakoshi Kisuke 宫腰喜助 of the Japan–China Friendship Association, its study activists'' delegation under 大冢有章, the Japan–Korea Problems Institute''s delegation under Furuya Sadao 古屋贞雄, and 押三俊夫 (so printed) of the Japan–China Trade Promotion Association). The order: after [[cal.1963-08-01.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 366, its order on the page). Names: Zhou Enlai.'
     src:
       c: 8a0a45c3
       rows:
         - 'w.zhou-enlai-waijiao-huodong 366: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 292: 2'
         - 'w.chen-yi-nianpu 979: ?'
-    tags: [polity:prc, polity:japan, name:zhou-enlai]
+    tags: [polity:prc, polity:jp, name:zhou-enlai]
     time_range:
       - 1963-08-01T04:00Z
       - 1963-08-01T10:00Z
@@ -143,19 +145,22 @@ entries:
     place: kabul
     thread: china
     also: [south-asia]
+    follows:
+      - cal.1963-08-01.china-leadership-2
+      - cal.1963-08-01.china-leadership-3
     c: China and Afghanistan reach agreement on a draft boundary treaty. The Chinese and Afghan delegations' talks at Kabul, from June 17 to Aug. 1, on formally delimiting the boundary between the two countries, end in success. The two sides reach agreement on the position and alignment of the boundary line and on a draft of a boundary treaty, and issue a press communique.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 293 (Aug. 1, 1963).'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 293 (Aug. 1, 1963). The order: after [[cal.1963-08-01.china-leadership-2]] and [[cal.1963-08-01.china-leadership-3]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 292, 293).'
     src:
       c: 180b6b18
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 293: all'
-    tags: [polity:prc, polity:afghanistan]
+    tags: [polity:prc, polity:af]
   - id: cal.1963-08-01.china-leadership-4
     when: Aug. 1
     date: '1963-08-01'
     thread: china-mao
     c: 'Mao''s mixed-meter poem "Ode to the Eighth Company," on the Eighth Company of the Liberation Army on Nanjing Road, Shanghai, quartered there since May 1949: fourteen years in the busy city and untouched; the Defense Ministry named it "Good Eighth Company on Nanjing Road" Apr. 25, 1963.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 25 (Aug. 1, 1963). Made public: by 1996 ([[w.zedong-jianguo-yilai-mao-zedong]], vol. 10). Check: when first printed; the Wengao prints it from the *Mao Zedong shici ji*; Mao''s letter of Dec. 5, 1963 to Tian Jiaying has it printed for inner-Party circulation only (XVII, 120). Names: Mao Zedong.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 25 (Aug. 1, 1963). Made public: [[w.jianguo-yilai-mao-zedong]], XVII, 25 (2023). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 10 (1996); an inner-Party printing before Dec. 5, 1963, named in Mao''s letter to Tian Jiaying ([[w.jianguo-yilai-mao-zedong]], XVII, 120). Check: when first openly printed; the 2023 Wengao prints the poem from the *Mao Zedong shici ji* (year not found), which may be earlier. Names: Mao Zedong.'
     src:
       c: 08a23ef8
       rows:
@@ -182,9 +187,11 @@ entries:
     when: Aug. 1
     date: '1963-08-01'
     thread: china-foreign
+    follows:
+      - cal.1963-08-01.china-leadership-3
     c: Chen Yi 陈毅 speaks at the reception of Hans Keller, the Swiss Ambassador, for Switzerland's national day; Swiss neutrality useful in world affairs.
-    n: '[[w.chen-yi-nianpu]], 979. The words: 下午 (979). Names: Chen Yi.'
-    tags: [polity:prc, polity:switzerland, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 979. The words: 下午 (979). The order: after [[cal.1963-08-01.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 979, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:ch, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-08-01T04:00Z
       - 1963-08-01T10:00Z
@@ -535,8 +542,10 @@ entries:
     place: peking
     thread: china-polemic
     also: [soviet-union, japan, china-mao-foreign]
+    follows:
+      - cal.1963-08-04.china-leadership-4
     c: Yinian Tang, afternoon.{1} Mao receives Kurahara Korehito, a member of the Japanese Communist Party's Politburo;{2} Deng Xiaoping, Peng Zhen, Yang Shangkun, Liao Chengzhi present.{3} The Soviet side printed our June 14 reply in 50,000 copies, "to put us off," while *Pravda* has over three million; the *People's Daily* prints all they say, and local papers shall; and the Chinese press speaks to the world in a dozen languages.{4}
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 4, 1963. [[w.yang-shangkun-riji]], II, 303 (Aug. 4, 1963; 6:30 to 8:30 p.m., Mao sees Kurahara and dines with him; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1769 (Aug. 4, 1963; afternoon, 下午; Deng with Peng Zhen, Yang Shangkun and Liao Chengzhi accompanies Mao in meeting Kurahara Korehito); [[w.peng-zhen-nianpu-1902]], IV, 286 (Aug. 4, 1963, afternoon; Peng Zhen, with Deng Xiaoping, Yang Shangkun and Liao Chengzhi, accompanies Mao in meeting Kurahara Korehito). Made public: 2013. Check: Yang Shangkun''s diary has Mao see Kurahara from 6:30 to 8:30 p.m., with a meal ([[w.yang-shangkun-riji]], II, 303), against "afternoon". Names: Mao Zedong, Deng Xiaoping, Peng Zhen, Kurahara Korehito, Yang Shangkun, Liao Chengzhi.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 4, 1963. [[w.yang-shangkun-riji]], II, 303 (Aug. 4, 1963; 6:30 to 8:30 p.m., Mao sees Kurahara and dines with him; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1769 (Aug. 4, 1963; afternoon, 下午; Deng with Peng Zhen, Yang Shangkun and Liao Chengzhi accompanies Mao in meeting Kurahara Korehito); [[w.peng-zhen-nianpu-1902]], IV, 286 (Aug. 4, 1963, afternoon; Peng Zhen, with Deng Xiaoping, Yang Shangkun and Liao Chengzhi, accompanies Mao in meeting Kurahara Korehito). Made public: [[w.shangkun-yang-shangkun-riji-2]], II, 303 (2001, the first edition; marking not seen), the reception and dinner, as the 2017 edition''s page gives it ([[w.yang-shangkun-riji]], II, 303); [[w.zedong-mao-zedong-nianpu]], V, Aug. 4, 1963 (2013; marking not seen), Mao''s words. Check: Yang Shangkun''s diary has Mao see Kurahara from 6:30 to 8:30 p.m., with a meal ([[w.yang-shangkun-riji]], II, 303), against "afternoon". The order: after [[cal.1963-08-04.china-leadership-4]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1769, its order on the page). Names: Mao Zedong, Deng Xiaoping, Peng Zhen, Kurahara Korehito, Yang Shangkun, Liao Chengzhi. Check: whether the press reported the reception at the time; if so, only Mao''s words take "Made public:". Check: [[w.jin-1949-1989-niande-zhongguo]], 533 (1989), gives a remark of Mao''s of Aug. 4, 1963 to a Politburo member of the Japanese party (seen by the audit, not read for this entry); if it is of this talk, Made public: [[w.jin-1949-1989-niande-zhongguo]], 533 (1989; copyright page seen: no 内部 mark), Mao''s words.'
     src:
       c: 55975a81
       rows:
@@ -573,7 +582,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 366: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 293–294: 1, 3'
         - 'w.chen-yi-nianpu 979–980: ?'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+somalia, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke]
     time_range:
       - 1963-08-04T11:00Z
       - 1963-08-04T14:00Z
@@ -599,7 +608,7 @@ entries:
     also: [africa]
     c: Peking 北京, the Capital Airport 首都机场. Chen Yi 陈毅 welcomes Abdirashid Ali Shermarke 阿卜迪拉希德·阿里·舍马克, Prime Minister of Somalia.
     n: '[[w.chen-yi-nianpu]], 979. The words: 下午4时15分 (979). Names: Chen Yi, Shermarke.'
-    tags: [polity:prc, polity:somalia, name:chen-yi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:chen-yi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-04.china-leadership-6
     when: Aug. 4
@@ -609,7 +618,7 @@ entries:
     also: [africa, china-foreign]
     c: Peking 北京. Zhou Enlai 周恩来 meets Shermarke and his party; Chen Yi 陈毅 present.
     n: '[[w.chen-yi-nianpu]], 979. The words: 下午 (979). Names: Zhou Enlai, Chen Yi, Shermarke.'
-    tags: [polity:prc, polity:somalia, name:chen-yi, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:chen-yi, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
     time_range:
       - 1963-08-04T04:00Z
       - 1963-08-04T10:00Z
@@ -623,7 +632,7 @@ entries:
     also: [africa, china-foreign]
     c: Peking 北京, the Great Hall of the People 人民大会堂. Chen Yi 陈毅 at Zhou Enlai's 周恩来 banquet welcoming Shermarke.
     n: '[[w.chen-yi-nianpu]], 979. The words: 晚上 (979). Names: Chen Yi, Zhou Enlai, Shermarke.'
-    tags: [polity:prc, polity:somalia, name:chen-yi, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:chen-yi, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
     time_range:
       - 1963-08-04T11:00Z
       - 1963-08-04T14:00Z
@@ -635,7 +644,7 @@ entries:
     thread: china-foreign
     c: Zhu De 朱德 meets José Antonio Anzisa Lopez 何塞·安西萨尔·洛佩斯, Speaker of the House of Representatives 众议院议长 of Colombia 哥伦比亚, and the Colombian parliamentary delegation he leads.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1881. The name as the entry of Aug. 11 gives it, from the *Waijiao* chronology (何塞·安西萨·洛佩斯 there): see [[cal.1963-08-11.china-leadership]]. Names: Zhu De.'
-    tags: [polity:prc, polity:colombia, ok:fields-place, name:zhu-de]
+    tags: [polity:prc, polity:co, ok:fields-place, name:zhu-de]
   - id: cal.1963-08-04.china-leadership-9
     when: Aug. 4
     date: '1963-08-04'
@@ -726,7 +735,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 367: all'
         - 'w.chen-yi-nianpu 980: ?'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
     time_range:
       - 1963-08-05T11:00Z
       - 1963-08-05T14:00Z
@@ -748,7 +757,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives the Belgian students' delegation led by Michel 格兰多尔热.
     n: '[[w.chen-yi-nianpu]], 980. The words: 下午 (980). Names: Chen Yi.'
-    tags: [polity:prc, polity:belgium, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:be, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-08-05T04:00Z
       - 1963-08-05T10:00Z
@@ -845,7 +854,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 367: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 579: 2'
         - 'w.chen-yi-nianpu 980: ?'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai, name:liu-shaoqi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:liu-shaoqi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
     time_range:
       - 1963-08-05T22:00Z
       - 1963-08-06T04:00Z
@@ -906,7 +915,7 @@ entries:
     also: [africa]
     c: Peking 北京, the Great Hall of the People 人民大会堂. Chen Yi 陈毅 at the capital's rally welcoming Shermarke.
     n: '[[w.chen-yi-nianpu]], 980. The words: 下午3时10分 (980). Names: Chen Yi, Shermarke.'
-    tags: [polity:prc, polity:somalia, name:chen-yi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:chen-yi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-06.china-leadership-6
     when: Aug. 6
@@ -916,7 +925,7 @@ entries:
     also: [africa]
     c: Peking 北京. Chen Yi 陈毅 takes Shermarke to the Summer Palace 颐和园 and dines with the guests at the Tingliguan 听鹂馆.
     n: '[[w.chen-yi-nianpu]], 980. The words: 傍晚 (980). Names: Chen Yi, Shermarke.'
-    tags: [polity:prc, polity:somalia, name:chen-yi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:chen-yi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
     time_range:
       - 1963-08-06T09:00Z
       - 1963-08-06T11:00Z
@@ -1054,7 +1063,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 570: ?'
         - 'w.zhou-enlai-waijiao-huodong 367: 1'
         - 'w.chen-yi-nianpu 980: ?'
-    tags: [polity:prc, polity:somalia, polity:ussr, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+somalia, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, polity:ussr, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke]
     time_range:
       - 1963-08-06T22:00Z
       - 1963-08-07T04:00Z
@@ -1065,8 +1074,10 @@ entries:
     date: '1963-08-07'
     place: shanghai
     thread: china-zhou
+    follows:
+      - cal.1963-08-07.china-leadership-8
     c: 'Zhou Enlai with Chen Yi receives the medical workers of Shanghai''s Sixth Hospital, Qian Yunqing, Chen Zhongwei and others, who replanted a severed hand: he praises their useful, creative work in Chinese surgery. The same day he talks with persons concerned on Shanghai''s airport.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 571 (Aug. 7, 1963); [[w.chen-yi-nianpu]], 981 (Aug. 7, 1963, evening, Shanghai; Chen Yi with Zhou receives the Sixth People''s Hospital''s 钱允庆 and Chen Zhongwei 陈中伟 and others who rejoined the worker Wang Cunbai''s 王存柏 severed right hand). Names: Zhou Enlai, Chen Yi, Qian Yunqing, Chen Zhongwei.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 571 (Aug. 7, 1963); [[w.chen-yi-nianpu]], 981 (Aug. 7, 1963, evening, Shanghai; Chen Yi with Zhou receives the Sixth People''s Hospital''s 钱允庆 and Chen Zhongwei 陈中伟 and others who rejoined the worker Wang Cunbai''s 王存柏 severed right hand). The order: after [[cal.1963-08-07.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 980–981, 981). Names: Zhou Enlai, Chen Yi, Qian Yunqing, Chen Zhongwei.'
     tags: [polity:prc, name:zhou-enlai, name:chen-yi, name:chen-zhongwei, name:qian-yunqing]
     time_range:
       - 1963-08-07T11:00Z
@@ -1078,14 +1089,16 @@ entries:
     date: '1963-08-07'
     thread: china-nuclear-diplomacy
     also: [japan, soviet-union, china-bomb, china-zhou-foreign, china-foreign]
+    follows:
+      - cal.1963-08-07.china-leadership-2
     c: 'Zhou Enlai telegraphs the Ninth World Conference against Atomic and Hydrogen Bombs at Hiroshima: China stands always with the Japanese people who firmly demand a ban on nuclear weapons.{1} Before this he told the Chinese delegation: let it be seen that China truly works for peace and effectively against nuclear war and so opposes the three-power treaty, which is the theme; hold to principle in the speeches, pierce the treaty''s fraud, and put a nuclear-free zone along the Pacific into the main resolution.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 571 (Aug. 7, 1963); [[w.zhou-enlai-waijiao-huodong]], 366 (July 31, 1963; 电贺第九届禁止原子弹氢弹大会). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 571 (Aug. 7, 1963); [[w.zhou-enlai-waijiao-huodong]], 366 (July 31, 1963; 电贺第九届禁止原子弹氢弹大会). The order: after [[cal.1963-08-07.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 571, its order on the page). Names: Zhou Enlai.'
     src:
       c: 7d6aa183
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 571: ?'
         - 'w.zhou-enlai-waijiao-huodong 366: 1'
-    tags: [polity:prc, polity:japan, name:zhou-enlai]
+    tags: [polity:prc, polity:jp, name:zhou-enlai]
     variants:
       - unit: '1'
         witness: w.zhou-enlai-waijiao-huodong
@@ -1097,14 +1110,16 @@ entries:
     place: shanghai
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1963-08-07.china-leadership-8
     c: Shanghai. Zhou Enlai attends the welcoming banquet given by Ke Qingshi, Mayor of Shanghai, for Shermarke.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 367 (Aug. 7, 1963; 晚上); [[w.chen-yi-nianpu]], 981 (Aug. 7, 1963, evening; Chen Yi present). See [[cal.1963-08-04.china-leadership-3]]. Names: Zhou Enlai, Ke Qingshi, Shermarke.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 367 (Aug. 7, 1963; 晚上); [[w.chen-yi-nianpu]], 981 (Aug. 7, 1963, evening; Chen Yi present). The order: after [[cal.1963-08-07.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 980–981, 981). See [[cal.1963-08-04.china-leadership-3]]. Names: Zhou Enlai, Ke Qingshi, Shermarke.'
     src:
       c: ecfd4534
       rows:
         - 'w.zhou-enlai-waijiao-huodong 367: all'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai, name:ke-qingshi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:ke-qingshi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
     time_range:
       - 1963-08-07T11:00Z
       - 1963-08-07T14:00Z
@@ -1161,7 +1176,7 @@ entries:
     also: [africa]
     c: Shanghai 上海. Chen Yi 陈毅 and Ke Qingshi 柯庆施, Mayor of Shanghai, take Shermarke to a people's commune outside the city and the Shanghai industrial exhibition, and about the city.
     n: '[[w.chen-yi-nianpu]], 980–981. Names: Chen Yi, Ke Qingshi, Shermarke.'
-    tags: [polity:prc, polity:somalia, name:chen-yi, name:ke-qingshi, name:abdirascid-ali-shermarke, ok:fields-time, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:chen-yi, name:ke-qingshi, name:abdirascid-ali-shermarke, ok:fields-time, name:abdirashid-ali-shermarke]
   - id: cal.1963-08-07.china
     when: Aug. 7
     date: '1963-08-07'
@@ -1287,8 +1302,10 @@ entries:
     date: '1963-08-08'
     thread: china-zhou
     also: [china-propaganda]
+    follows:
+      - cal.1963-08-08.china-leadership
     c: 'The Ministry of Education wires Zhou Enlai''s instruction on the year''s graduates: assignment is to be handled with care, not made simple; thought is truly to be raised; reasonable requests of graduates who ask to have their wishes heeded are not all to be called individualism; students are to be given the spirit of forgetting self for the public, but in assignment the leaders must also keep "public first, private after" and give both public and private their due, meeting reasonable personal wishes as far as possible.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 572 (Aug. 8, 1963). Made public: 1997. To check: the telegram. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 572 (Aug. 8, 1963). Made public: 1997. The order: after [[cal.1963-08-08.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 571, 572). To check: the telegram. Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1963-08-08.china-leadership-3
     when: Aug. 8
@@ -1304,7 +1321,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 367: all'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+somalia, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-08.china-leadership-4
     when: Aug. 8
@@ -1319,7 +1336,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 367: all'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
     time_range:
       - 1963-08-08T11:00Z
       - 1963-08-08T14:00Z
@@ -1469,7 +1486,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 9, 1963: ?'
         - 'w.zhou-enlai-waijiao-huodong 367: 1'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:chen-yi, name:li-xiannian, polity:somalia, name:abdirascid-ali-shermarke, vis:only:prc+somalia, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:chen-yi, name:li-xiannian, polity:so, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-09.china-leadership-3
     when: Aug. 9
@@ -1487,7 +1504,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 367: all'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+somalia, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-09.china-leadership-4
     when: Aug. 9
@@ -1495,15 +1512,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, trade, china-foreign, china-economy]
+    follows:
+      - cal.1963-08-09.china-leadership-2
     c: Peking.{1} Zhou Enlai signs, for China, the China–Somalia agreement on economic and technical cooperation, and attends Shermarke's farewell reception.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 367–68 (Aug. 9, 1963); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 293 (Aug. 9, 1963; the two governments sign the agreement on economic and technical cooperation: China agrees to give Somalia, from Oct. 1, 1963 to Sept. 30, 1970, an interest-free loan without conditions or privileges of 80 million Swiss francs, to supply complete sets of equipment, technical aid and other goods); [[w.chen-yi-nianpu]], 981 (Aug. 9, 1963, afternoon, Chen Yi at the signing; evening, at Shermarke''s farewell banquet). See [[cal.1963-08-04.china-leadership-3]]. Names: Zhou Enlai, Shermarke.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 367–68 (Aug. 9, 1963); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 293 (Aug. 9, 1963; the two governments sign the agreement on economic and technical cooperation: China agrees to give Somalia, from Oct. 1, 1963 to Sept. 30, 1970, an interest-free loan without conditions or privileges of 80 million Swiss francs, to supply complete sets of equipment, technical aid and other goods); [[w.chen-yi-nianpu]], 981 (Aug. 9, 1963, afternoon, Chen Yi at the signing; evening, at Shermarke''s farewell banquet). The order: after [[cal.1963-08-09.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 367, 367–68, its order on the pages). See [[cal.1963-08-04.china-leadership-3]]. Names: Zhou Enlai, Shermarke.'
     src:
       c: 92dd2e9c
       rows:
         - 'w.zhou-enlai-waijiao-huodong 367–68: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 293: 2'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
     time_range:
       - 1963-08-09T04:00Z
       - 1963-08-09T10:00Z
@@ -1515,13 +1534,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [indonesia, china-foreign]
+    follows:
+      - cal.1963-08-09.china-leadership-2
+      - cal.1963-08-09.china-leadership-3
+      - cal.1963-08-09.china-leadership-4
     c: Peking. Zhou Enlai receives Nasution, a journalist of the Medan paper Waspada, and his wife.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 368 (Aug. 9, 1963). Names: Zhou Enlai. Check: the paper, 《警锡报》 in the OCR.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 368 (Aug. 9, 1963). The order: after [[cal.1963-08-09.china-leadership-2]] and [[cal.1963-08-09.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 367, 368). The order: after [[cal.1963-08-09.china-leadership-4]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 367–68, 368). Names: Zhou Enlai. Check: the paper, 《警锡报》 in the OCR.'
     src:
       c: 3f38e08f
       rows:
         - 'w.zhou-enlai-waijiao-huodong 368: all'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai]
+    tags: [polity:prc, polity:id, name:zhou-enlai]
   - id: cal.1963-08-09.china-leadership-6
     when: Aug. 9
     date: '1963-08-09'
@@ -1539,8 +1562,10 @@ entries:
     when: Aug. 9
     date: '1963-08-09'
     thread: china-zhou
+    follows:
+      - cal.1963-08-09.china-leadership-6
     c: Zhou Enlai, handed Mao's comment, reports to him in person and proposes that the comparison figures not yet be printed.
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 35 n.2 (Aug. 9, 1963). Made public: 2023. Check: whether the notes of the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], vol. 10, 1996) give it. See [[cal.1963-08-09.china-leadership-6]]. Names: Zhou Enlai, Mao Zedong.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 35 n.2 (Aug. 9, 1963). Made public: 2023. Check: whether the notes of the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], vol. 10, 1996) give it. The order: after [[cal.1963-08-09.china-leadership-6]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVII, 34–35, 35 n.2). See [[cal.1963-08-09.china-leadership-6]]. Names: Zhou Enlai, Mao Zedong.'
     src:
       c: 8f2dd74b
       rows:
@@ -1587,7 +1612,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives the Japan–China Friendship Association's study activists' delegation led by Ōtsuka Yūshō, and Sasaki Kazushi 佐佐木一司 of the Central Committee of the Democratic Youth League of Japan and his wife.
     n: '[[w.chen-yi-nianpu]], 981. The words: 下午 (981). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-08-09T04:00Z
       - 1963-08-09T10:00Z
@@ -1635,7 +1660,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 570: ?'
         - 'w.zhou-enlai-waijiao-huodong 368: 1'
-    tags: [polity:prc, polity:somalia, polity:ussr, polity:us, polity:uk, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+somalia, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, polity:ussr, polity:us, polity:uk, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-10.china-leadership-2
     when: Aug. 10
@@ -1643,14 +1668,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1963-08-10.china-leadership
     c: Peking. Zhou Enlai goes to the airport to see off Shermarke.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 368 (Aug. 10, 1963); [[w.chen-yi-nianpu]], 981 (Aug. 10, 1963; Chen Yi at the airport). See [[cal.1963-08-04.china-leadership-3]]. Names: Zhou Enlai, Shermarke.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 368 (Aug. 10, 1963); [[w.chen-yi-nianpu]], 981 (Aug. 10, 1963; Chen Yi at the airport). The order: after [[cal.1963-08-10.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 368, its order on the page). See [[cal.1963-08-04.china-leadership-3]]. Names: Zhou Enlai, Shermarke.'
     src:
       c: d1d25de9
       rows:
         - 'w.zhou-enlai-waijiao-huodong 368: all'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
   - id: cal.1963-08-10.china
     when: Aug. 10
     date: '1963-08-10'
@@ -1662,7 +1689,7 @@ entries:
       c: af285de7
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 293–294: all'
-    tags: [polity:prc, polity:somalia, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
   - id: cal.1963-08-10.china-leadership-3
     when: Aug. 10
     date: '1963-08-10'
@@ -1694,8 +1721,10 @@ entries:
     date: '1963-08-10'
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1963-08-10.china-leadership-4
     c: Peking 北京. Yang Shangkun 杨尚昆 swims.
-    n: '[[w.yang-shangkun-riji]], II, 305 (Aug. 10, 1963). The words: 下午去游泳 (II, 305). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 305 (Aug. 10, 1963). The words: 下午去游泳 (II, 305). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-08-10.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 305, its order on the page). Names: Yang Shangkun.'
     src:
       c: 74d021a1
       rows:
@@ -1710,9 +1739,9 @@ entries:
     when: Aug. 10
     date: '1963-08-10'
     thread: china-foreign
-    c: Chen Yi 陈毅 receives Asian and African writers invited to China after the meeting of the Afro-Asian Writers' Conference's executive committee (the Koreans "Cui Ronghua" 崔荣化 and "Jiang Shangwei" 姜尚渭, the Vietnamese "Xin Gang" 新钢, the Japanese Miyake Tsuyako 三宅艳子 and Saionji Kinkazu 西园寺公一, *Jiaxianggeli* 加享格里, and *Makongbei* 马孔贝 of Zimbabwe).
+    c: Chen Yi 陈毅 receives Asian and African writers invited to China after the meeting of the Afro-Asian Writers' Conference's executive committee (the Koreans "Cui Ronghua" 崔荣化 and "Jiang Shangwei" 姜尚渭, the Vietnamese "Xin Gang" 新钢, the Japanese Miyake Tsuyako 三宅艳子 and Saionji Kinkazu 西园寺公一, "Jiaxianggeli" 加享格里, and "Makongbei" 马孔贝 of Zimbabwe).
     n: '[[w.chen-yi-nianpu]], 981. The words: 下午 (981). Names: Chen Yi.'
-    tags: [polity:prc, polity:dprk, polity:drv, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:dprk, polity:drv, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-08-10T04:00Z
       - 1963-08-10T10:00Z
@@ -1736,8 +1765,12 @@ entries:
     date: '1963-08-10'
     thread: china-foreign
     also: [africa]
+    follows:
+      - cal.1963-08-10.china-leadership-2
+      - cal.1963-08-10.china-leadership-6
+      - cal.1963-08-10.china-leadership-7
     c: Chen Yi 陈毅 receives the Basutoland Congress Party's delegation led by its general secretary, Godfrey 科利桑, and its members.
-    n: '[[w.chen-yi-nianpu]], 982. The words: 下午 (982). Names: Chen Yi.'
+    n: '[[w.chen-yi-nianpu]], 982. The words: 下午 (982). The order: after [[cal.1963-08-10.china-leadership-2]] and [[cal.1963-08-10.china-leadership-6]] and [[cal.1963-08-10.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 981, 982). Names: Chen Yi.'
     tags: [polity:prc, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-08-10T04:00Z
@@ -1819,7 +1852,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 572: ?'
         - 'w.zhou-enlai-waijiao-huodong 368: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 294–295: 1, 3'
-    tags: [polity:prc, polity:colombia, name:zhou-enlai, vis:only:prc+colombia]
+    tags: [polity:prc, polity:co, name:zhou-enlai, vis:only:prc+co]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-11.china-leadership-2
     when: Aug. 11
@@ -1993,15 +2026,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1963-08-12.china-leadership-3
     c: 'Zhou Enlai with Chen Yi receives Pakistan''s Ambassador, Raza (罗查).{1} On Sino-American relations: America''s wish to trade and exchange with China shows two sides of its diplomacy, to use it to press the Soviet Union to yield and to sound China out;{2} whatever America and the Soviet Union change, however small, China will think it over with care.{3}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 572 (Aug. 12, 1963); [[w.zhou-enlai-waijiao-huodong]], 368 (Aug. 12, 1963; 下午5时, 人民大会堂北京厅); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 295 (Aug. 12, 1963; Zhou and Chen Yi receive the Pakistani ambassador, Raza (罗查); Chen Yi on the three powers'' test ban treaty: the treaty''s fraud must be seen through, for after its signing underground tests are made lawful, which in truth is a nuclear monopoly and a political monopoly, and China must stress exposing and opposing it; on Sino-American relations, Zhou says that the U.S. is not truly trying to improve them, and Chen Yi that to improve them the U.S. must settle the Taiwan question, restore China''s lawful rights in the United Nations, lift the economic blockade and withdraw the military bases threatening China, nuclear bases among them). Made public: 1993. Check: the ambassador''s name in Roman letters. Names: Zhou Enlai, Chen Yi.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 572 (Aug. 12, 1963); [[w.zhou-enlai-waijiao-huodong]], 368 (Aug. 12, 1963; 下午5时, 人民大会堂北京厅); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 295 (Aug. 12, 1963; Zhou and Chen Yi receive the Pakistani ambassador, Raza (罗查); Chen Yi on the three powers'' test ban treaty: the treaty''s fraud must be seen through, for after its signing underground tests are made lawful, which in truth is a nuclear monopoly and a political monopoly, and China must stress exposing and opposing it; on Sino-American relations, Zhou says that the U.S. is not truly trying to improve them, and Chen Yi that to improve them the U.S. must settle the Taiwan question, restore China''s lawful rights in the United Nations, lift the economic blockade and withdraw the military bases threatening China, nuclear bases among them). Made public: 1993. Check: the ambassador''s name in Roman letters. The order: after [[cal.1963-08-12.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 368, its order on the page). Names: Zhou Enlai, Chen Yi.'
     src:
       c: 00b31c17
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 572: ?'
         - 'w.zhou-enlai-waijiao-huodong 368: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 295: 1, 2'
-    tags: [polity:prc, polity:pakistan, polity:us, polity:ussr, name:zhou-enlai, name:chen-yi, vis:only:prc+pakistan]
+    tags: [polity:prc, polity:pk, polity:us, polity:ussr, name:zhou-enlai, name:chen-yi, vis:only:prc+pk]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-12.china-leadership-2
     when: Aug. 12
@@ -2016,8 +2051,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1963-08-12.china-leadership-2
     c: Zhou Enlai and Chen Yi at the capital's rally in support of the American Black people's struggle against racial discrimination.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 572 (Aug. 12, 1963); [[w.zhou-enlai-waijiao-huodong]], 368 (Aug. 12, 1963); [[w.chen-yi-nianpu]], 982 (Aug. 12, 1963, afternoon; Chen Yi at the rally of nine organizations). See [[cal.1963-08-04.china-leadership-2]]. Names: Zhou Enlai, Chen Yi.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 572 (Aug. 12, 1963); [[w.zhou-enlai-waijiao-huodong]], 368 (Aug. 12, 1963); [[w.chen-yi-nianpu]], 982 (Aug. 12, 1963, afternoon; Chen Yi at the rally of nine organizations). The order: after [[cal.1963-08-12.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 572, its order on the page). See [[cal.1963-08-04.china-leadership-2]]. Names: Zhou Enlai, Chen Yi.'
     src:
       c: 7ca48bfc
       rows:
@@ -2071,7 +2108,7 @@ entries:
     thread: china-foreign
     c: Peking 北京, the Peking Gymnasium 北京体育馆. Chen Yi 陈毅 watches the Indonesian sports delegation's men's basketball and volleyball teams play China's; is photographed with the players after.
     n: '[[w.chen-yi-nianpu]], 982. The words: 晚上……赛后 (982). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi]
+    tags: [polity:prc, polity:id, name:chen-yi]
     time_range:
       - 1963-08-12T11:00Z
       - 1963-08-12T14:00Z
@@ -2230,8 +2267,9 @@ entries:
     thread: china-center
     follows:
       - cal.1963-08-13.china-leadership-3
+      - cal.1963-08-13.china-leadership-6
     c: Yang Shangkun 杨尚昆, Peking 北京, on the telephone with Li Fuchun 李富春.
-    n: '[[w.yang-shangkun-riji]], II, 306 (Aug. 13, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Li Fuchun.'
+    n: '[[w.yang-shangkun-riji]], II, 306 (Aug. 13, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-08-13.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 305, 306). Names: Yang Shangkun, Li Fuchun.'
     src:
       c: aa85f31f
       rows:
@@ -2301,8 +2339,10 @@ entries:
     place: peking
     thread: china-four-cleanups
     also: [china-organization]
+    follows:
+      - cal.1963-08-13.china-leadership-8
     c: The Peking committee of the Party 中共北京市委 sends 2,800 cadres from organs, schools, factories and enterprises to the first batch of the rural "four clean-ups," about three months, after study at the committee's Party school of the Center's decision on rural work.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 287. Under Peng Zhen''s day; his part in the decision is not stated. Made public: 2012. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 287. Under Peng Zhen''s day; his part in the decision is not stated. Made public: 2012. The order: after [[cal.1963-08-13.china-leadership-8]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 286–287, 287). Names: Peng Zhen.'
     src:
       c: c32c7962
       rows:
@@ -2445,7 +2485,7 @@ entries:
       c: bcead034
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 295: all'
-    tags: [polity:prc, polity:afghanistan]
+    tags: [polity:prc, polity:af]
   - id: cal.1963-08-14.china-leadership
     when: Aug. 14
     date: '1963-08-14'
@@ -2464,8 +2504,10 @@ entries:
     date: '1963-08-14'
     thread: china-mao-foreign
     also: [china-liu, china-zhou-foreign, china-foreign]
+    follows:
+      - cal.1963-08-14.china-leadership
     c: 'Mao, Liu Shaoqi, Zhu De and Zhou Enlai telegraph Kim Il Sung and Choe Yong Gon on the 18th anniversary of Korea''s liberation: Korean achievements; support for the struggle against U.S. occupation of the South and for peaceful reunification; Choe''s June visit and the joint statement; unity against imperialism and modern revisionism.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 37–38 (Aug. 14, 1963; printed from *Renmin ribao*, Aug. 15, 1963). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Kim Il Sung, Choe Yong-gon.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 37–38 (Aug. 14, 1963; printed from *Renmin ribao*, Aug. 15, 1963). The order: after [[cal.1963-08-14.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVII, 36, 37–38). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Kim Il Sung, Choe Yong-gon.'
     src:
       c: 65bd5405
       rows:
@@ -2757,8 +2799,10 @@ entries:
     date: '1963-08-15'
     place: beidaihe
     thread: china-center
+    follows:
+      - cal.1963-08-15.china-leadership-5
     c: Beidaihe 北戴河. Yang Shangkun 杨尚昆 calls on Li Fuchun 李富春.
-    n: '[[w.yang-shangkun-riji]], II, 306 (Aug. 15, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Li Fuchun.'
+    n: '[[w.yang-shangkun-riji]], II, 306 (Aug. 15, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-08-15.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 306, its order in the item). Names: Yang Shangkun, Li Fuchun.'
     src:
       c: 5a2b926f
       rows:
@@ -2769,8 +2813,10 @@ entries:
     date: '1963-08-15'
     place: beidaihe
     thread: china-center
+    follows:
+      - cal.1963-08-15.china-leadership-3
     c: Beidaihe 北戴河. Yang Shangkun 杨尚昆 bathes in the sea twice.
-    n: '[[w.yang-shangkun-riji]], II, 306 (Aug. 15, 1963). The words: 两次下海 (II, 306). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 306 (Aug. 15, 1963). The words: 两次下海 (II, 306). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-08-15.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 306, its order on the page). Names: Yang Shangkun.'
     src:
       c: d69e0bee
       rows:
@@ -2901,7 +2947,7 @@ entries:
     also: [indonesia]
     c: Chen Yi 陈毅 cables Subandrio, Indonesia's Foreign Minister, on Indonesia's national day.
     n: '[[w.chen-yi-nianpu]], 982–983. Names: Chen Yi, Subandrio.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, name:subandrio, ok:fields-place]
+    tags: [polity:prc, polity:id, name:chen-yi, name:subandrio, ok:fields-place]
   - id: cal.1963-08-17.elections-1964
     when: Aug. 17
     date: '1963-08-17'
@@ -2933,7 +2979,7 @@ entries:
       c: 78ca8dd3
       rows:
         - 'w.zhou-enlai-waijiao-huodong 368–69: all'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai]
+    tags: [polity:prc, polity:id, name:zhou-enlai]
   - id: cal.1963-08-17.china-leadership-3
     when: Aug. 17
     date: '1963-08-17'
@@ -2989,7 +3035,7 @@ entries:
     also: [indonesia, china-bomb]
     c: 'Peking 北京, the Peking Hotel 北京饭店. Chen Yi 陈毅 speaks at the reception of *Sufulei Youshufu* 苏弗雷·尤淑夫, the Indonesian chargé, for the eighteenth anniversary of independence: Indonesia, birthplace of the Bandung spirit; the Games of the New Emerging Forces at Jakarta; the United States'' "nuclear fraud."'
     n: '[[w.chen-yi-nianpu]], 983. The words: 晚上 (983). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi]
+    tags: [polity:prc, polity:id, name:chen-yi]
     time_range:
       - 1963-08-17T11:00Z
       - 1963-08-17T14:00Z
@@ -3029,7 +3075,7 @@ entries:
     also: [indonesia, japan, china-foreign]
     c: 'Zhou Enlai receives and dines the Indonesian football team and other sports delegations; of the New Emerging Forces Games to come: a new force at its birth looks weaker and smaller than the old, as a newborn child is smaller and weaker than an old man, but which has life, which has a future? the child, not the old man. The same day he watches a China–Japan volleyball match.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 574 (Aug. 18, 1963). Names: Zhou Enlai.'
-    tags: [polity:prc, polity:indonesia, polity:japan, name:zhou-enlai]
+    tags: [polity:prc, polity:id, polity:jp, name:zhou-enlai]
   - id: cal.1963-08-18.china-leadership-2
     when: Aug. 18
     date: '1963-08-18'
@@ -3042,20 +3088,22 @@ entries:
       c: 666cb833
       rows:
         - 'w.zhou-enlai-waijiao-huodong 369: all'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai]
+    tags: [polity:prc, polity:gh, name:zhou-enlai]
   - id: cal.1963-08-18.china-leadership-3
     when: Aug. 18
     date: '1963-08-18'
     place: peking
     thread: china-zhou-foreign
     also: [indonesia, china-foreign]
+    follows:
+      - cal.1963-08-18.china-leadership-2
     c: Peking. Zhou Enlai attends the banquet given by Huang Zhong, vice director of the State Physical Culture and Sports Commission, for the Indonesian sports friends.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 369 (Aug. 18, 1963). Names: Zhou Enlai, Huang Zhong. Check: perhaps the dinner of [[cal.1963-08-18.china-leadership]], which the nianpu has Zhou give.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 369 (Aug. 18, 1963). The order: after [[cal.1963-08-18.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 369, its order on the page). Names: Zhou Enlai, Huang Zhong. Check: perhaps the dinner of [[cal.1963-08-18.china-leadership]], which the nianpu has Zhou give.'
     src:
       c: 5a01374b
       rows:
         - 'w.zhou-enlai-waijiao-huodong 369: all'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai, name:huang-zhong]
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:huang-zhong]
   - id: cal.1963-08-18.china-leadership-4
     when: Aug. 18
     date: '1963-08-18'
@@ -3101,6 +3149,7 @@ entries:
   - id: cal.1963-08-19.middle-east-dimona
     when: Aug. 19
     date: '1963-08-19'
+    place: dimona
     thread: middle-east-dimona
     c: 'Dimona. Eshkol''s reply: a first visit near the year''s end; later visits to be agreed. Ball to Kennedy, Aug. 23: reply as if he had agreed.'
     n: '[FRUS 1961–63, XVIII, doc. 317](https://history.state.gov/historicaldocuments/frus1961-63v18/d317) (Ball, Aug. 23). Check: Eshkol''s letter. Made public: FRUS 1961–63, XVIII (1995). See [[cal.1963-07-04.middle-east]]. Names: Eshkol, Ball, Kennedy.'
@@ -3292,7 +3341,7 @@ entries:
       rows:
         - 'w.chang-friends-and-enemies 243 n.31: all'
         - 'via x.1963-08-19.memo-harriman-penn-nouth: all'
-    tags: [polity:us, polity:cambodia, vis:only:us+cambodia, name:harriman-w-averell, name:penn-nouth]
+    tags: [polity:us, polity:kh, vis:only:us+kh, name:harriman-w-averell, name:penn-nouth]
   - id: cal.1963-08-20.testing
     when: Aug. 20
     date: '1963-08-20'
@@ -3768,7 +3817,7 @@ entries:
       c: bd7125db
       rows:
         - 'w.zhou-enlai-waijiao-huodong 369: all'
-    tags: [polity:prc, polity:brazil, name:zhou-enlai]
+    tags: [polity:prc, polity:br, name:zhou-enlai]
   - id: cal.1963-08-22.china-leadership-2
     when: Aug. 22
     date: '1963-08-22'
@@ -3780,19 +3829,21 @@ entries:
       c: dd5d7a75
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 296: all'
-    tags: [polity:prc, polity:belgium, name:mao-zedong]
+    tags: [polity:prc, polity:be, name:mao-zedong]
   - id: cal.1963-08-22.china
     when: Aug. 22
     date: '1963-08-22'
     thread: china
     also: [cuba]
+    follows:
+      - cal.1963-08-22.china-leadership-2
     c: China's chargé d'affaires in Cuba, Shen Jian, on the Chinese government's instruction, replies to Cuban Foreign Minister Raúl Roa. He strongly condemns the U.S. hostile acts against the Cuban people, firmly supports the just stand of the Cuban government and its measures against U.S. aggression.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 296 (Aug. 22, 1963). Names: Roa. Check: the book gives the chargé as 申健 and the minister as 劳尔·罗亚.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 296 (Aug. 22, 1963). The order: after [[cal.1963-08-22.china-leadership-2]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 296, its order on the page). Names: Roa. Check: the book gives the chargé as 申健 and the minister as 劳尔·罗亚.'
     src:
       c: 409604fd
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 296: all'
-    tags: [polity:prc, polity:cuba, polity:us, name:roa-y-garcia-raul]
+    tags: [polity:prc, polity:cu, polity:us, name:roa-y-garcia-raul]
   - id: cal.1963-08-22.china-leadership-3
     when: Aug. 22
     date: '1963-08-22'
@@ -3806,7 +3857,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVII, 43–45: all'
         - 'via w.jianguo-yilai-mao-zedong XVII, 44 n.1a: all'
         - 'via w.jianguo-yilai-mao-zedong XVII, 44 n.1b: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:gheorghiu-dej-gheorghe, name:maurer-ion-gheorghe, polity:romania]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:gheorghiu-dej-gheorghe, name:maurer-ion-gheorghe, polity:ro]
   - id: cal.1963-08-22.china-leadership-4
     when: Aug. 22
     date: '1963-08-22'
@@ -3859,7 +3910,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 cables Corneliu Mănescu, Romania's Foreign Minister, on the nineteenth anniversary of Romania's liberation.
     n: '[[w.chen-yi-nianpu]], 983. Names: Chen Yi, Mănescu.'
-    tags: [polity:prc, polity:romania, name:chen-yi, name:manescu-corneliu, ok:fields-place]
+    tags: [polity:prc, polity:ro, name:chen-yi, name:manescu-corneliu, ok:fields-place]
   - id: cal.1963-08-23.foreign-aid
     when: Aug. 23
     date: '1963-08-23'
@@ -4037,7 +4088,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 369: all'
         - 'w.peng-zhen-nianpu-1902 IV, 288: ?'
-    tags: [polity:prc, polity:romania, name:zhou-enlai]
+    tags: [polity:prc, polity:ro, name:zhou-enlai]
     time_range:
       - 1963-08-23T11:00Z
       - 1963-08-23T14:00Z
@@ -4261,7 +4312,7 @@ entries:
       c: 92c53259
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 296: all'
-    tags: [polity:prc, polity:czechoslovakia]
+    tags: [polity:prc, polity:cs]
   - id: cal.1963-08-24.china-leadership
     when: Aug. 24
     date: '1963-08-24'
@@ -4508,7 +4559,7 @@ entries:
     place: saigon
     thread: vietnam-saigon
     c: 'Saigon. Lodge, the morning, with Harkins, Trueheart, Mecklin and the station chief: the American official hand not to show; Harkins to take no initiative with the generals.{1} Conein to Trần Thiện Khiêm, about 12:45 p.m., with the points of the American position; the generals in accord, Khiêm replies;{2} Đôn not to be told yet.{3} Another officer to Nguyễn Khánh at Pleiku.{4}'
-    n: 'FRUS 1961–63, III, docs. [290](https://history.state.gov/historicaldocuments/frus1961-63v03/d290); [291](https://history.state.gov/historicaldocuments/frus1961-63v03/d291) (the station, Aug. 26). [[w.miller-misalliance]], 291 (Lodge to go "straight to the generals"; Conein to Khiêm, Aug. 26); [[w.sen-church-alleged-assassination-plots]], 219 (the Director to Saigon, Aug. 26: Conein and another CIA officer told to see Generals Khiêm and Khánh, "to convey to them the substance of Deptel 243," and to remind them "We cannot be of any help during initial action of assuming power of state. Entirely their own action, win or lose"; not the meetings, the hour, Lodge''s meeting or Pleiku). See [[cal.1963-08-24.vietnam]]. Names: Lodge, Harkins, Trueheart, Mecklin, Conein, Trần Thiện Khiêm, Trần Văn Đôn, Nguyễn Khánh.'
+    n: 'FRUS 1961–63, III, docs. [290](https://history.state.gov/historicaldocuments/frus1961-63v03/d290); [291](https://history.state.gov/historicaldocuments/frus1961-63v03/d291) (the station, Aug. 26). [[w.miller-misalliance]], 291 (Lodge to go "straight to the generals"; Conein to Khiêm, Aug. 26); [[w.miller-misalliance]], 291 n.43 (another CIA officer sent to Khánh); [[w.sen-church-alleged-assassination-plots]], 219 (the Director to Saigon, Aug. 26: Conein and another CIA officer told to see Generals Khiêm and Khánh, "to convey to them the substance of Deptel 243," and to remind them "We cannot be of any help during initial action of assuming power of state. Entirely their own action, win or lose"; not the meetings, the hour, Lodge''s meeting or Pleiku). See [[cal.1963-08-24.vietnam]]. Names: Lodge, Harkins, Trueheart, Mecklin, Conein, Trần Thiện Khiêm, Trần Văn Đôn, Nguyễn Khánh.'
     src:
       c: 687aacc3
       rows:
@@ -4517,6 +4568,7 @@ entries:
         - 'w.miller-misalliance 291: 2'
         - 'via w.miller-misalliance 291 n.43: 1, 2, 3, 4'
         - 'w.sen-church-alleged-assassination-plots 219: ?'
+        - 'w.miller-misalliance 291 n.43: 4'
     tags: [name:lodge-henry-cabot, name:harkins-paul-d, name:trueheart-william-c, name:mecklin-john, name:conein-lucien, name:tran-thien-khiem, name:tran-van-don, name:nguyen-khanh, place:saigon]
     time_range:
       - 1963-08-25T22:00Z
@@ -4650,7 +4702,7 @@ entries:
     place: peking
     thread: china-mao
     c: 'Yinian Tang. Mao presides at the Standing Committee on the draft "On the development of industry" and the work conference called for September.{1} Deng Xiaoping reports the drafting committee''s discussions.{2} Mao agrees to two steps; the time he would stretch: first stage fifteen years, then fifteen more; leave out "in the front rank" and say "a socialist power of the four modernizations."{3} (In late August he had already changed "ten years" to "fifteen" in both steps, and "to the front rank" to "near the world''s advanced level."){4}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 26, 1963. [[w.jianguo-yilai-mao-zedong]], XVII, 40–42 (Aug. 1963; the August changes to the draft "On problems of industrial development": the period "short" made "not too long"; the first step ten years made fifteen, the second step ten years to be in the world''s front rank made fifteen years to approach the world''s advanced level; note 1 dates parts 1–4 in August, the added paragraph 5 in early September); [[w.deng-xiaoping-nianpu-1904]], III, 1771 (Aug. 26, 1963; Deng at the Politburo Standing Committee meeting Mao presides over; reports the drafting committee''s discussions of the last few days and explains the revision of the draft ''Questions of industrial development''). Made public: 2013. To check: Draft "On problems of industrial development" (Guanyu gongye fazhan wenti), first draft, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 42 n.1). Names: Mao Zedong, Deng Xiaoping.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 26, 1963. [[w.jianguo-yilai-mao-zedong]], XVII, 40–42 (Aug. 1963; the August changes to the draft "On problems of industrial development": the period "short" made "not too long"; the first step ten years made fifteen, the second step ten years to be in the world''s front rank made fifteen years to approach the world''s advanced level; note 1 dates parts 1–4 in August, the added paragraph 5 in early September); [[w.deng-xiaoping-nianpu-1904]], III, 1771 (Aug. 26, 1963; Deng at the Politburo Standing Committee meeting Mao presides over; reports the drafting committee''s discussions of the last few days and explains the revision of the draft ''Questions of industrial development''). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1771 (2009; copyright page seen: no 内部 mark), the meeting and Deng''s report; [[w.zedong-mao-zedong-nianpu]], V, Aug. 26, 1963 (2013; marking not seen), Mao''s two steps and his words; [[w.jianguo-yilai-mao-zedong]], XVII, 40–42 (2023), the August changes to the draft. To check: Draft "On problems of industrial development" (Guanyu gongye fazhan wenti), first draft, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 42 n.1). Names: Mao Zedong, Deng Xiaoping. Check: whether the first edition of the *Wengao* ([[w.zedong-jianguo-yilai-mao-zedong]], vol. 10, printed for internal circulation) prints Mao''s changes.'
     src:
       c: 780c8eb1
       rows:
@@ -4674,28 +4726,32 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 575: ?'
         - 'w.zhou-enlai-waijiao-huodong 369: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 296–297: 1, 2, 4'
-    tags: [polity:prc, polity:belgium, name:zhou-enlai, vis:only:prc+belgium]
+    tags: [polity:prc, polity:be, name:zhou-enlai, vis:only:prc+be]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-26.china-leadership-3
     when: Aug. 26
     date: '1963-08-26'
     thread: china-zhou
     also: [china-economy]
+    follows:
+      - cal.1963-08-26.china-leadership-2
     c: Zhou Enlai reads the Ministry of Communications Party group's report on inspecting the safety of ocean ships at the South China ports and notes points to watch on the routes of ocean freighters and passenger ships and other matters.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 576 (Aug. 26, 1963). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 576 (Aug. 26, 1963). Made public: 1997. The order: after [[cal.1963-08-26.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 575, 576). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1963-08-26.china
     when: Aug. 26
     date: '1963-08-26'
     thread: china
     also: [south-asia]
+    follows:
+      - cal.1963-08-26.china-leadership-2
     c: The Foreign Ministry sends a note to the Indian embassy, a strong protest at Indian troops' renewed intrusion, on the 10th of this month, into the 呷林公 plateau on the line of actual control of Nov. 7, 1959 in the eastern sector. They crossed the line and made reconnaissance, and China demands that India stop the intrusion at once.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 297 (Aug. 26, 1963). Check: the place is 呷林公台地 in the book; the Latin form is not recovered.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 297 (Aug. 26, 1963). Check: the place is 呷林公台地 in the book; the Latin form is not recovered. The order: after [[cal.1963-08-26.china-leadership-2]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 296–297, 297).'
     src:
       c: 68dc233f
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 297: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1963-08-27.railroads
     when: Aug. 27–28
     date: '1963-08-27'
@@ -4909,8 +4965,10 @@ entries:
     date: '1963-08-27'
     thread: china-mao-foreign
     also: [china-foreign]
+    follows:
+      - cal.1963-08-27.china-leadership-6
     c: Mao receives Thakin Ba Thein Tin, Vice-Chairman of the Communist Party of Burma; Deng Xiaoping and Li Qixin present. Unite the many, the more patriotic included, against the few; unite all anti-imperialist forces; oppose only the imperialists' lackeys and the comprador bourgeoisie; persuade General Ne Win to the same; and sends regards to Ne Win from himself, Liu Shaoqi and Zhou Enlai.
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 27, 1963. [[w.deng-xiaoping-nianpu-1904]], III, 1771 (Aug. 27, 1963; afternoon, 下午; Deng accompanies Mao in meeting Thakin Ba Thein Tin 德钦巴登项, vice-chairman of the Central Committee of the Burmese Communist Party). Made public: 2013. Names: Mao Zedong, Deng Xiaoping, Ne Win, Liu Shaoqi, Zhou Enlai, Thakin Ba Thein Tin, Li Qixin.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 27, 1963. [[w.deng-xiaoping-nianpu-1904]], III, 1771 (Aug. 27, 1963; afternoon, 下午; Deng accompanies Mao in meeting Thakin Ba Thein Tin 德钦巴登项, vice-chairman of the Central Committee of the Burmese Communist Party). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1771 (2009; copyright page seen: no 内部 mark), the meeting; [[w.zedong-mao-zedong-nianpu]], V, Aug. 27, 1963 (2013; marking not seen), Mao''s words. The order: after [[cal.1963-08-27.china-leadership-6]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1771, its order on the page). Names: Mao Zedong, Deng Xiaoping, Ne Win, Liu Shaoqi, Zhou Enlai, Thakin Ba Thein Tin, Li Qixin. Check: whether the press reported the reception at the time; if so, only Mao''s words take "Made public:".'
     tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:ne-win, name:liu-shaoqi, name:zhou-enlai, vis:only:prc, name:li-qixin, name:thakin-ba-thein-tin]
   - id: cal.1963-08-27.china-leadership-2
     when: Aug. 27
@@ -5255,15 +5313,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [indonesia, china-foreign]
+    follows:
+      - cal.1963-08-28.china-leadership-6
     c: Peking.{1} Zhou Enlai goes to the airport to welcome Aidit, chairman of the Indonesian Communist Party's Central Committee, and its delegation.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 369 (Aug. 28, 1963); [[w.deng-xiaoping-nianpu-1904]], III, 1771 (Aug. 28, 1963; Deng with Zhou Enlai and Peng Zhen at the airport welcoming the Indonesian Communist Party delegation under Aidit 艾地, chairman of its Central Committee); [[w.peng-zhen-nianpu-1902]], IV, 289 (Aug. 28, 1963, afternoon; Peng Zhen, with Zhou Enlai, Deng Xiaoping and others, at the airport welcoming Aidit, chairman of the Indonesian Communist Party, and his delegation). Names: Zhou Enlai, Aidit.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 369 (Aug. 28, 1963); [[w.deng-xiaoping-nianpu-1904]], III, 1771 (Aug. 28, 1963; Deng with Zhou Enlai and Peng Zhen at the airport welcoming the Indonesian Communist Party delegation under Aidit 艾地, chairman of its Central Committee); [[w.peng-zhen-nianpu-1902]], IV, 289 (Aug. 28, 1963, afternoon; Peng Zhen, with Zhou Enlai, Deng Xiaoping and others, at the airport welcoming Aidit, chairman of the Indonesian Communist Party, and his delegation). The order: after [[cal.1963-08-28.china-leadership-6]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 289, its order on the page). Names: Zhou Enlai, Aidit.'
     src:
       c: db70e000
       rows:
         - 'w.zhou-enlai-waijiao-huodong 369: 1, 2'
         - 'w.deng-xiaoping-nianpu-1904 III, 1771: 2'
         - 'w.peng-zhen-nianpu-1902 IV, 289: ?'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai, name:aidit-dipa-nusantara]
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:aidit-dipa-nusantara]
     time_range:
       - 1963-08-28T04:00Z
       - 1963-08-28T10:00Z
@@ -5529,8 +5589,10 @@ entries:
     place: peking
     thread: china-mao-foreign
     also: [vietnam-diplomacy, china-foreign]
+    follows:
+      - cal.1963-08-29.china-leadership-3
     c: Yinian Tang, afternoon.{1} Mao receives the National Liberation Front's delegation under Nguyễn Thị Bình, with the poet Thanh Hải.{2} Ngô Đình Diệm presses monks, students, teachers and professors; the struggle in the south widens; Hồ Chí Minh has made a statement, a good one; he will echo it with his own, and likes to study the Front's tactics, in which it has invented much, as in the war with Japan.{3}
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 29, 1963. [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 297–298 (Aug. 29, 1963; Mao receives the delegation of the National Liberation Front of South Vietnam under Nguyễn Thị Bình (阮氏苹), which has come to take part in the rally of all circles in the capital supporting the patriotic struggle of the South Vietnamese people and Buddhists against the U.S. and the Ngô Đình Diệm clique). Made public: 2001. To check: Hồ Chí Minh''s statement of Aug. 28, 1963 (n. 63). Names: Mao Zedong, Nguyễn Thị Bình, Hồ Chí Minh, Ngô Đình Diệm, Thanh Hải.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 29, 1963. [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 297–298 (Aug. 29, 1963; Mao receives the delegation of the National Liberation Front of South Vietnam under Nguyễn Thị Bình (阮氏苹), which has come to take part in the rally of all circles in the capital supporting the patriotic struggle of the South Vietnamese people and Buddhists against the U.S. and the Ngô Đình Diệm clique). Made public: 2001. The order: after [[cal.1963-08-29.china-leadership-3]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 297, 297–298, its order on the pages). To check: Hồ Chí Minh''s statement of Aug. 28, 1963 (n. 63). Names: Mao Zedong, Nguyễn Thị Bình, Hồ Chí Minh, Ngô Đình Diệm, Thanh Hải.'
     src:
       c: 74664ea5
       rows:
@@ -5566,28 +5628,32 @@ entries:
     date: '1963-08-29'
     thread: china-mao-foreign
     also: [china-foreign]
+    follows:
+      - cal.1963-08-29.china-leadership-2
     c: 'Mao cables Mrs.{1} Du Bois on the death of W. E. B. Du Bois in Ghana (Aug. 27): "a great man of our time"; his heroic struggle for the liberation of the Black people and of mankind, his scholarship, and his sincere friendship for China will live in the Chinese people''s memory.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 29, 1963 ("同日"). [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 297 (Aug. 29, 1963; Mao, Soong Ching Ling, Zhou and Chen Yi each cable Mrs. Du Bois, in the book the wife of the well-known American Black scholar and anti-imperialist fighter, to mourn Du Bois''s death); [[w.jianguo-yilai-mao-zedong]], XVII, 51 (Aug. 29, 1963; the telegram to Mrs. Du Bois, printed from *Renmin ribao* Aug. 30; signed by Mao alone). Names: Mao Zedong, W. E. B. Du Bois.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 29, 1963 ("同日"). [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 297 (Aug. 29, 1963; Mao, Soong Ching Ling, Zhou and Chen Yi each cable Mrs. Du Bois, in the book the wife of the well-known American Black scholar and anti-imperialist fighter, to mourn Du Bois''s death); [[w.jianguo-yilai-mao-zedong]], XVII, 51 (Aug. 29, 1963; the telegram to Mrs. Du Bois, printed from *Renmin ribao* Aug. 30; signed by Mao alone). The order: after [[cal.1963-08-29.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVII, 46–50, 51). Names: Mao Zedong, W. E. B. Du Bois.'
     src:
       c: e729e84b
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 29, 1963: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 297: 1'
         - 'w.jianguo-yilai-mao-zedong XVII, 51: 1, 2'
-    tags: [polity:prc, polity:us, polity:ghana, name:mao-zedong, name:w-e-b-du-bois]
+    tags: [polity:prc, polity:us, polity:gh, name:mao-zedong, name:w-e-b-du-bois]
   - id: cal.1963-08-29.china-leadership-4
     when: Aug. 29
     date: '1963-08-29'
     thread: china-nuclear-diplomacy
     also: [soviet-union, china-zhou-foreign, china-foreign]
+    follows:
+      - cal.1963-08-29.china-leadership-5
     c: Zhou Enlai telegraphs Sihanouk to thank him for his letter of Aug. 21 supporting the Chinese government's proposal of a summit of the world's governments to discuss a total ban and thorough destruction of nuclear arms, and fully agrees with and supports his proposal of a "round table" of Asian heads of state.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 576 (Aug. 29, 1963); [[w.zhou-enlai-waijiao-huodong]], 369 (Aug. 29, 1963). Made public: 1993. See [[cal.1963-07-31.china]]. Names: Zhou Enlai, Sihanouk.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 576 (Aug. 29, 1963); [[w.zhou-enlai-waijiao-huodong]], 369 (Aug. 29, 1963). Made public: 1993. The order: after [[cal.1963-08-29.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 369, its order on the page). See [[cal.1963-07-31.china]]. Names: Zhou Enlai, Sihanouk.'
     src:
       c: 7fd2c1a1
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 576: ?'
         - 'w.zhou-enlai-waijiao-huodong 369: 1'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk, vis:only:prc+cambodia]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk, vis:only:prc+kh]
   - id: cal.1963-08-29.china-leadership-5
     when: Aug. 29
     date: '1963-08-29'
@@ -5607,25 +5673,33 @@ entries:
     place: karachi
     thread: china
     also: [south-asia]
+    follows:
+      - cal.1963-08-29.china-leadership
+      - cal.1963-08-29.china-leadership-2
+      - cal.1963-08-29.china-leadership-3
     c: At Karachi the Chinese and Pakistani governments sign an air transport agreement.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 298 (Aug. 29, 1963).'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 298 (Aug. 29, 1963). The order: after [[cal.1963-08-29.china-leadership]] and [[cal.1963-08-29.china-leadership-2]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 297–298, 298). The order: after [[cal.1963-08-29.china-leadership-3]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 297, 298).'
     src:
       c: 0ed0b525
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 298: all'
-    tags: [polity:prc, polity:pakistan]
+    tags: [polity:prc, polity:pk]
   - id: cal.1963-08-29.china-2
     when: Aug. 29
     date: '1963-08-29'
     thread: china
     also: [south-asia]
+    follows:
+      - cal.1963-08-29.china-leadership
+      - cal.1963-08-29.china-leadership-2
+      - cal.1963-08-29.china-leadership-3
     c: The Foreign Ministry sends a note to the Indian embassy, a serious and strong protest at the Indian troops' and administrative personnel's intrusion into the Wuje area of Chinese territory, in the middle sector of the boundary, which China had of its own accord emptied under the cease-fire arrangement the two sides were discussing, and at the Indians' illegal detention of Chinese citizens.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 298 (Aug. 29, 1963). Check: the place is 乌热 in the book (Wuje, the calendar''s spelling).'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 298 (Aug. 29, 1963). Check: the place is 乌热 in the book (Wuje, the calendar''s spelling). The order: after [[cal.1963-08-29.china-leadership]] and [[cal.1963-08-29.china-leadership-2]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 297–298, 298). The order: after [[cal.1963-08-29.china-leadership-3]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 297, 298).'
     src:
       c: 1f30c21e
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 298: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1963-08-29.china-leadership-6
     when: Aug. 29
     date: '1963-08-29'
@@ -5901,7 +5975,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 370: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 298–299: 2'
-    tags: [polity:prc, polity:algeria, name:zhou-enlai]
+    tags: [polity:prc, polity:dz, name:zhou-enlai]
     time_range:
       - 1963-08-30T04:00Z
       - 1963-08-30T10:00Z
@@ -5913,13 +5987,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa-algeria-morocco, china-foreign]
+    follows:
+      - cal.1963-08-30.china-leadership-3
     c: Peking, the Great Hall of the People, Beijing Hall. Zhou Enlai accompanies Mao Zedong in receiving the Algerian press delegation headed by Maghrawi Mohammed.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Aug. 30, 1963; 下午). Names: Zhou Enlai, Mao Zedong.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Aug. 30, 1963; 下午). The order: after [[cal.1963-08-30.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 370, its order on the page). Names: Zhou Enlai, Mao Zedong.'
     src:
       c: 60bb6cdb
       rows:
         - 'w.zhou-enlai-waijiao-huodong 370: all'
-    tags: [polity:prc, polity:algeria, name:zhou-enlai, name:mao-zedong]
+    tags: [polity:prc, polity:dz, name:zhou-enlai, name:mao-zedong]
     time_range:
       - 1963-08-30T04:00Z
       - 1963-08-30T10:00Z
@@ -5931,8 +6007,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [indonesia, china-liu, china-foreign]
+    follows:
+      - cal.1963-08-30.china-leadership-8
     c: Peking.{1} Zhou Enlai, with Liu Shaoqi, Zhu De and Deng Xiaoping, gives a banquet in welcome of Aidit and the Indonesian Communist Party delegation.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Aug. 30, 1963); [[w.yang-shangkun-riji]], II, 310 (Aug. 30, 1963; 6:30 to 8 p.m., Liu Shaoqi, Zhou Enlai, Zhu De and others give Aidit and the Indonesian delegation a banquet; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1772 (Aug. 30, 1963; that evening, 同日晚; Deng with Liu Shaoqi, Zhou Enlai and Zhu De at the banquet welcoming the Indonesian Communist Party delegation); [[w.chen-yi-nianpu]], 983 (Aug. 30, 1963, evening; Chen Yi at the banquet for D. N. Aidit 迪·努·艾地 and the PKI delegation); [[w.peng-zhen-nianpu-1902]], IV, 289 (Aug. 30, 1963, evening; Peng Zhen, with Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping and others, at the banquet welcoming Aidit and his delegation); [[w.zhu-de-nianpu-xinbian]], III, 1881 (Aug. 30, 1963; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, gives a banquet for D. N. Aidit 迪·努·艾地, chairman of the Central Committee of the Indonesian Communist Party 印度尼西亚共产党中央委员会, and the delegation he leads). Names: Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Aidit.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Aug. 30, 1963); [[w.yang-shangkun-riji]], II, 310 (Aug. 30, 1963; 6:30 to 8 p.m., Liu Shaoqi, Zhou Enlai, Zhu De and others give Aidit and the Indonesian delegation a banquet; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1772 (Aug. 30, 1963; that evening, 同日晚; Deng with Liu Shaoqi, Zhou Enlai and Zhu De at the banquet welcoming the Indonesian Communist Party delegation); [[w.chen-yi-nianpu]], 983 (Aug. 30, 1963, evening; Chen Yi at the banquet for D. N. Aidit 迪·努·艾地 and the PKI delegation); [[w.peng-zhen-nianpu-1902]], IV, 289 (Aug. 30, 1963, evening; Peng Zhen, with Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping and others, at the banquet welcoming Aidit and his delegation); [[w.zhu-de-nianpu-xinbian]], III, 1881 (Aug. 30, 1963; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, gives a banquet for D. N. Aidit 迪·努·艾地, chairman of the Central Committee of the Indonesian Communist Party 印度尼西亚共产党中央委员会, and the delegation he leads). The order: after [[cal.1963-08-30.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1881, its order on the page). Names: Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Aidit.'
     src:
       c: b807949e
       rows:
@@ -5942,7 +6020,7 @@ entries:
         - 'w.chen-yi-nianpu 983: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 289: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1881: ?'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:aidit-dipa-nusantara]
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:aidit-dipa-nusantara]
     time_range:
       - 1963-08-30T11:00Z
       - 1963-08-30T14:00Z
@@ -5979,7 +6057,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 310: 1, 2, 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1771–1772: 2'
-    tags: [polity:prc, name:aidit-dipa-nusantara, name:deng-xiaoping, vis:only:prc+indonesia, name:yang-shangkun]
+    tags: [polity:prc, name:aidit-dipa-nusantara, name:deng-xiaoping, vis:only:prc+id, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-30.china-leadership-8
     when: Aug. 30
@@ -6574,7 +6652,7 @@ entries:
       c: 9cee6d4e
       rows:
         - 'w.yang-shangkun-riji II, 310: all'
-    tags: [polity:prc, vis:only:prc+indonesia, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc+id, name:yang-shangkun]
     time_range:
       - 1963-08-31T11:00Z
       - 1963-08-31T14:00Z

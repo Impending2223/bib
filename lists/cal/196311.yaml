@@ -383,7 +383,7 @@ entries:
     also: [comecon]
     c: Horváth József 霍拉斯·约瑟夫, Hungary's new Ambassador, calls on Chen Yi 陈毅 about presenting his credentials.
     n: '[[w.chen-yi-nianpu]], 992. The words: 上午 (992). Names: Chen Yi.'
-    tags: [polity:prc, polity:hungary, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:hu, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-10-31T22:00Z
       - 1963-11-01T04:00Z
@@ -406,8 +406,10 @@ entries:
     date: '1963-11-01'
     place: peking
     thread: china-foreign
+    follows:
+      - cal.1963-11-01.china-leadership-6
     c: Peking 北京. Peng Zhen 彭真 meets the Ceylonese parliamentary delegation under S. D. Bandaranaike.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 297. The words: 下午 (IV, 297). Names: Peng Zhen, Bandaranaike.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 297. The words: 下午 (IV, 297). The order: after [[cal.1963-11-01.china-leadership-6]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 297, its order on the page). Names: Peng Zhen, Bandaranaike.'
     src:
       c: fe146759
       rows:
@@ -425,7 +427,7 @@ entries:
     thread: china-foreign
     c: Peking 北京. Zhu De 朱德, with He Long 贺龙, at the meeting of the capital's people for the ninth anniversary of the Algerian revolution 阿尔及利亚革命.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1890. Names: Zhu De, He Long.'
-    tags: [polity:prc, polity:algeria, name:zhu-de, name:he-long]
+    tags: [polity:prc, polity:dz, name:zhu-de, name:he-long]
   - id: cal.1963-11-02.mississippi-ms
     when: Nov. 2–4
     date: '1963-11-02'
@@ -783,7 +785,7 @@ entries:
     also: [japan]
     c: Shanghai 上海. Chen Yi 陈毅 receives the film actress Takamine Hideko 高峰秀子 and her husband, the director Matsuyama Zenzō 松山善三.
     n: '[[w.chen-yi-nianpu]], 993. The words: 上午 (993). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    tags: [polity:prc, polity:jp, name:chen-yi]
     time_range:
       - 1963-11-02T22:00Z
       - 1963-11-03T04:00Z
@@ -975,7 +977,7 @@ entries:
       c: 8bbf9293
       rows:
         - 'w.zhou-enlai-waijiao-huodong 376: all'
-    tags: [polity:prc, polity:uruguay, name:zhou-enlai]
+    tags: [polity:prc, polity:uy, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1963-11-04.china-leadership-3
     when: Nov. 4
@@ -1028,7 +1030,7 @@ entries:
     also: [comecon]
     c: Peking 北京. Nesti Nase 奈斯蒂·纳赛, Albania's new Ambassador, calls on Chen Yi 陈毅 about presenting his credentials.
     n: '[[w.chen-yi-nianpu]], 993. The words: 下午 (993). Names: Chen Yi.'
-    tags: [polity:prc, polity:albania, name:chen-yi]
+    tags: [polity:prc, polity:al, name:chen-yi]
     time_range:
       - 1963-11-04T04:00Z
       - 1963-11-04T10:00Z
@@ -1050,6 +1052,12 @@ entries:
   - id: cal.1963-11-05.states-and-cities
     when: Nov. 5
     date: '1963-11-05'
+    place:
+      - kentucky
+      - mississippi
+      - philadelphia
+      - san-francisco
+      - boston
     thread: elections-1963
     also: [governors, mayors]
     c: 'Off-year elections. Kentucky: Breathitt (D) governor over Nunn, 449,551 to 436,496, 50.7 percent. Mississippi: Paul Johnson (D) over Phillips, 225,456 to 138,515, 61.9 percent, the first Republican nominee for governor since 1947. Philadelphia: Tate (D) elected mayor over the Republican, 401,714 to 333,446, 54.3 percent; Kennedy spoke for him Oct. 30. San Francisco: U.S. Representative Shelley (D) mayor. Boston: Collins re-elected.'
@@ -1341,7 +1349,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives the stage actress Sugimura Haruko 杉村春子 and the director "Changgang Huizi" 长冈辉子.
     n: '[[w.chen-yi-nianpu]], 993. The words: 下午 (993). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-11-05T04:00Z
       - 1963-11-05T10:00Z
@@ -1354,7 +1362,7 @@ entries:
     also: [africa, china-army]
     c: Chen Yi 陈毅 at the farewell banquet of Nie Rongzhen 聂荣臻, Vice-Premier and Vice-Chairman of the National Defense Council, for the Algerian military delegation led by Maj. Chadli Bendjedid 本·杰迪德·沙德利; with Nie receives the whole delegation.
     n: '[[w.chen-yi-nianpu]], 993. The words: 晚上 (993). Names: Chen Yi, Nie Rongzhen.'
-    tags: [polity:prc, polity:algeria, name:chen-yi, name:nie-rongzhen, ok:fields-place]
+    tags: [polity:prc, polity:dz, name:chen-yi, name:nie-rongzhen, ok:fields-place]
     time_range:
       - 1963-11-05T11:00Z
       - 1963-11-05T14:00Z
@@ -1459,7 +1467,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 367 n.114a: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 367 n.114b: 2'
         - 'w.chen-yi-nianpu 993: ?'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai, name:he-long]
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:he-long]
     time_range:
       - 1963-11-05T22:00Z
       - 1963-11-06T04:00Z
@@ -1524,9 +1532,9 @@ entries:
     when: Nov. 6
     date: '1963-11-06'
     thread: china-foreign
-    c: Chen Yi 陈毅 receives *Weikebomu* 魏克伯姆, head of news at Swedish Radio, and answers his questions.
+    c: Chen Yi 陈毅 receives "Weikebomu" 魏克伯姆, head of news at Swedish Radio, and answers his questions.
     n: '[[w.chen-yi-nianpu]], 993. The words: 下午 (993). Names: Chen Yi.'
-    tags: [polity:prc, polity:sweden, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:se, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-11-06T04:00Z
       - 1963-11-06T10:00Z
@@ -1537,9 +1545,9 @@ entries:
     date: '1963-11-06'
     time: 1963-11-06T10:00Z
     thread: china-foreign
-    c: '*Lideman* 利德曼, an Indonesian expert of the Foreign Languages Press and a member of the PKI, dies.'
+    c: '"Lideman" 利德曼, an Indonesian expert of the Foreign Languages Press and a member of the PKI, dies.'
     n: '[[w.chen-yi-nianpu]], 993. The words: 下午6时 (993).'
-    tags: [polity:prc, polity:indonesia, ok:fields-place]
+    tags: [polity:prc, polity:id, ok:fields-place]
     time_zone: Asia/Shanghai
   - id: cal.1963-11-06.china-leadership-8
     when: Nov. 6
@@ -1559,8 +1567,9 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1963-11-06.china-leadership-8
+      - cal.1963-11-06.china-leadership-5
     c: Chen Yi 陈毅 and Dong Biwu 董必武, Vice-Chairman of the People's Republic, receive the Soviet–Chinese Friendship Society's delegation led by Afanasenko.
-    n: '[[w.chen-yi-nianpu]], 994. The words: 晚上 (994). The order: after [[cal.1963-11-06.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 993–94). Names: Chen Yi, Dong Biwu.'
+    n: '[[w.chen-yi-nianpu]], 994. The words: 晚上 (994). The order: after [[cal.1963-11-06.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 993–94). The order: after [[cal.1963-11-06.china-leadership-5]], the printed order alone ([[w.chen-yi-nianpu]], 993, 994). Names: Chen Yi, Dong Biwu.'
     tags: [polity:prc, polity:ussr, name:chen-yi, name:dong-biwu, ok:fields-place]
     time_range:
       - 1963-11-06T11:00Z
@@ -1730,8 +1739,10 @@ entries:
     date: '1963-11-07'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-11-07.china-leadership
     c: Peking 北京. Li Jian 李鉴 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 325 (Nov. 7, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Li Jian, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 325 (Nov. 7, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-11-07.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 325, its order on the page). Names: Li Jian, Yang Shangkun.'
     src:
       c: 7c1356a4
       rows:
@@ -1742,9 +1753,11 @@ entries:
     date: '1963-11-07'
     thread: china-zhou-foreign
     also: [indonesia, china-foreign]
+    follows:
+      - cal.1963-11-07.china-leadership
     c: Chen Yi 陈毅 and Zhou Enlai 周恩来 cable President Sukarno their condolences on the death of Djuanda, Indonesia's First Minister.
-    n: '[[w.chen-yi-nianpu]], 994. Names: Chen Yi, Zhou Enlai, Sukarno, Djuanda.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, name:zhou-enlai, name:sukarno, name:djuanda-kartawidjaja, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 994. The order: after [[cal.1963-11-07.china-leadership]], the printed order alone ([[w.chen-yi-nianpu]], 994, its order on the page). Names: Chen Yi, Zhou Enlai, Sukarno, Djuanda.'
+    tags: [polity:prc, polity:id, name:chen-yi, name:zhou-enlai, name:sukarno, name:djuanda-kartawidjaja, ok:fields-place]
   - id: cal.1963-11-07.china-leadership-6
     when: Nov. 7
     date: '1963-11-07'
@@ -1813,7 +1826,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 305: all'
         - 'w.friedman-shadow-cold-war 141–42: ?'
-    tags: [polity:prc, polity:indonesia, name:he-long]
+    tags: [polity:prc, polity:id, name:he-long]
   - id: cal.1963-11-08.china-leadership-3
     when: Nov. 8
     date: '1963-11-08'
@@ -1837,13 +1850,15 @@ entries:
     date: '1963-11-08'
     thread: china-mao-foreign
     also: [china-foreign]
+    follows:
+      - cal.1963-11-08.china-leadership-3
     c: 'Mao telegraphs Norodom Sihanouk, Chief of State of Cambodia, on the tenth anniversary of the Kingdom''s full independence: congratulations; admiration for the nation-building and defense of independence; friendship of the two peoples to grow.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 104 (Nov. 8, 1963; printed from *Renmin ribao*, Nov. 9, 1963). Names: Mao Zedong, Sihanouk.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 104 (Nov. 8, 1963; printed from *Renmin ribao*, Nov. 9, 1963). The order: after [[cal.1963-11-08.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVII, 93–103, 104). Names: Mao Zedong, Sihanouk.'
     src:
       c: 8ab2a6de
       rows:
         - 'w.jianguo-yilai-mao-zedong XVII, 104: all'
-    tags: [polity:prc, name:mao-zedong, name:norodom-sihanouk, polity:cambodia]
+    tags: [polity:prc, name:mao-zedong, name:norodom-sihanouk, polity:kh]
   - id: cal.1963-11-08.china-leadership-5
     when: Nov. 8
     date: '1963-11-08'
@@ -1866,9 +1881,9 @@ entries:
     date: '1963-11-08'
     place: peking
     thread: china-foreign
-    c: Peking 北京, Babaoshan 八宝山. Chen Yi 陈毅 is chief mourner at the memorial meeting for *Lideman* 利德曼 and speaks of his work for the friendship of the Chinese and Indonesian peoples.
+    c: Peking 北京, Babaoshan 八宝山. Chen Yi 陈毅 is chief mourner at the memorial meeting for "Lideman" 利德曼 and speaks of his work for the friendship of the Chinese and Indonesian peoples.
     n: '[[w.chen-yi-nianpu]], 993. See [[cal.1963-11-06.china-leadership-7]]. The words: 上午 (993). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi]
+    tags: [polity:prc, polity:id, name:chen-yi]
     time_range:
       - 1963-11-07T22:00Z
       - 1963-11-08T04:00Z
@@ -1878,17 +1893,21 @@ entries:
     when: Nov. 8
     date: '1963-11-08'
     thread: china-foreign
+    follows:
+      - cal.1963-11-08.china-leadership-7
     c: Chen Yi 陈毅 cables Huot Sambath 胡森巴, Cambodia's Secretary of State for Foreign Affairs, on the tenth anniversary of Cambodia's full independence.
-    n: '[[w.chen-yi-nianpu]], 994. Names: Chen Yi, Sambath.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, ok:fields-place, name:sambath-huot]
+    n: '[[w.chen-yi-nianpu]], 994. The order: after [[cal.1963-11-08.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 993, 994). Names: Chen Yi, Sambath.'
+    tags: [polity:prc, polity:kh, name:chen-yi, ok:fields-place, name:sambath-huot]
   - id: cal.1963-11-08.china-leadership-9
     when: Nov. 8
     date: '1963-11-08'
     thread: china-foreign
     also: [south-asia]
+    follows:
+      - cal.1963-11-08.china-leadership-8
     c: Chen Yi 陈毅 receives the delegation of Pakistan's society for Eastern medicine led by Hakim Mohammed Said 哈基姆·穆罕默德·赛义德.
-    n: '[[w.chen-yi-nianpu]], 994. The words: 下午 (994). Names: Chen Yi.'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 994. The words: 下午 (994). The order: after [[cal.1963-11-08.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 994, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:pk, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-11-08T04:00Z
       - 1963-11-08T10:00Z
@@ -1900,7 +1919,7 @@ entries:
     thread: china-foreign
     c: 'Chen Yi 陈毅 toasts at the China–Cambodia Friendship Association''s reception for the tenth anniversary of Cambodia''s full independence: Cambodia follows neither the Western great powers nor the Eastern, but sets its own policies, its most precious trait.'
     n: '[[w.chen-yi-nianpu]], 994. The words: 晚上 (994). Names: Chen Yi.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:kh, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-11-08T11:00Z
       - 1963-11-08T14:00Z
@@ -1968,8 +1987,10 @@ entries:
     date: '1963-11-09'
     place: peking
     thread: china-liu
+    follows:
+      - cal.1963-11-09.china-leadership-3
     c: Liu Shaoqi returns to Peking.{1}
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 584 (Nov. 9, 1963); [[w.yang-shangkun-riji]], II, 325 (Nov. 9, 1963; Liu, Deng and others back from Hangzhou in the afternoon). Made public: 1996. Names: Liu Shaoqi.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 584 (Nov. 9, 1963); [[w.yang-shangkun-riji]], II, 325 (Nov. 9, 1963; Liu, Deng and others back from Hangzhou in the afternoon). Made public: 1996. The order: after [[cal.1963-11-09.china-leadership-3]], the diary''s parts of the day ([[w.yang-shangkun-riji]], II, 325: the call on Li Fuchun 上午, the morning; Liu and Deng back from Hangzhou 下午, the afternoon). Names: Liu Shaoqi.'
     src:
       c: 3127a266
       rows:
@@ -1999,7 +2020,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 306: all'
         - 'w.chen-yi-nianpu 994: ?'
-    tags: [polity:prc, polity:japan]
+    tags: [polity:prc, polity:jp]
     time_range:
       - 1963-11-09T04:00Z
       - 1963-11-09T06:00Z
@@ -2018,7 +2039,7 @@ entries:
       c: 8daeded5
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 306: all'
-    tags: [polity:prc, polity:japan]
+    tags: [polity:prc, polity:jp]
   - id: cal.1963-11-09.china-leadership-3
     when: Nov. 9
     date: '1963-11-09'
@@ -2043,8 +2064,10 @@ entries:
     place: peking
     thread: china-four-cleanups
     also: [china-political-legal]
+    follows:
+      - cal.1963-11-09.china-leadership
     c: 'Peking 北京, 5 p.m. The Secretariat 书记处 on the report to the National People''s Congress, the policies of the rural socialist education movement and other papers: the members of the Central Committee in Peking to be put in groups and discuss them for two days, from Monday.'
-    n: '[[w.yang-shangkun-riji]], II, 325 (Nov. 9, 1963); [[w.deng-xiaoping-nianpu-1904]], III, 1777 (Nov. 9, 1963; afternoon, 下午; Deng presides at the Secretariat on the draft report to the Fourth Session of the Second NPC and questions of the Latter Ten Points); [[w.peng-zhen-nianpu-1902]], IV, 297 (Nov. 9, 1963; the Secretariat''s 367th meeting; Peng Zhen there; the Standing Committee''s decision told: an enlarged Politburo on Nov. 13 on the draft provisions on rural socialist education and the reports for the NPC''s fourth session). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]).'
+    n: '[[w.yang-shangkun-riji]], II, 325 (Nov. 9, 1963); [[w.deng-xiaoping-nianpu-1904]], III, 1777 (Nov. 9, 1963; afternoon, 下午; Deng presides at the Secretariat on the draft report to the Fourth Session of the Second NPC and questions of the Latter Ten Points); [[w.peng-zhen-nianpu-1902]], IV, 297 (Nov. 9, 1963; the Secretariat''s 367th meeting; Peng Zhen there; the Standing Committee''s decision told: an enlarged Politburo on Nov. 13 on the draft provisions on rural socialist education and the reports for the NPC''s fourth session). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-11-09.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 325, its order in the item).'
     src:
       c: 7339ec44
       rows:
@@ -2058,8 +2081,10 @@ entries:
     date: '1963-11-09'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-11-09.china-leadership
     c: Peking 北京. Kong Yuan 孔原 and Tian Jiaying 田家英 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 325 (Nov. 9, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Kong Yuan, Tian Jiaying, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 325 (Nov. 9, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-11-09.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 325, its order on the page). Names: Kong Yuan, Tian Jiaying, Yang Shangkun.'
     src:
       c: 528d91f2
       rows:
@@ -2095,15 +2120,17 @@ entries:
     also: [china-political-legal]
     c: The NPC Standing Committee's 全国人大常务委员会 106th meeting names Chen Yi 陈毅 plenipotentiary to sign the boundary treaty with Afghanistan and approves an Agricultural Bank of China 中国农业银行.
     n: '[[w.chen-yi-nianpu]], 994; [[w.zhu-de-nianpu-xinbian]], III, 1890–1891 (Nov. 9, 1963; Zhu De 朱德 presides at the hundred-and-sixth session of the Second National People''s Congress Standing Committee 第二届全国人大常委会第一百零六次会议, which examines the boundary treaty of the People''s Republic and the Kingdom of Afghanistan 《中华人民共和国和阿富汗王国边界条约》, names Chen Yi 陈毅 plenipotentiary to sign it, and approves the setting up of the Agricultural Bank of China 中国农业银行 under the State Council). Names: Chen Yi.'
-    tags: [polity:prc, polity:afghanistan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:af, name:chen-yi, ok:fields-place]
   - id: cal.1963-11-09.china-leadership-8
     when: Nov. 9
     date: '1963-11-09'
     thread: china-foreign
     also: [japan]
+    follows:
+      - cal.1963-11-09.china-leadership-7
     c: Chen Yi 陈毅 receives the Japan–China Fisheries Council's delegation led by "Jiangkou Cizuo" 江口次作.
-    n: '[[w.chen-yi-nianpu]], 994. See [[cal.1963-11-09.china]]. The words: 中午 (994). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 994. The order: after [[cal.1963-11-09.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 994, its order on the page). See [[cal.1963-11-09.china]]. The words: 中午 (994). Names: Chen Yi.'
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-11-09T04:00Z
       - 1963-11-09T06:00Z
@@ -2114,9 +2141,11 @@ entries:
     date: '1963-11-09'
     thread: china-foreign
     also: [latin-america]
+    follows:
+      - cal.1963-11-09.china-leadership-8
     c: Chen Yi 陈毅 receives the Argentine ophthalmologist *Fuluolai'a'er Ka'erwayue* 弗罗莱阿尔·卡尔瓦约.
-    n: '[[w.chen-yi-nianpu]], 994. The words: 下午 (994). Names: Chen Yi.'
-    tags: [polity:prc, polity:argentina, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 994. The words: 下午 (994). The order: after [[cal.1963-11-09.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 994, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:ar, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-11-09T04:00Z
       - 1963-11-09T10:00Z
@@ -2127,9 +2156,9 @@ entries:
     date: '1963-11-09'
     place: peking
     thread: china-foreign
-    c: Peking 北京, the Peking Hotel 北京饭店. Chen Yi 陈毅 speaks at the reception of *Jinsong* 金宋, the Cambodian chargé d'affaires, for the tenth anniversary of full independence.
+    c: Peking 北京, the Peking Hotel 北京饭店. Chen Yi 陈毅 speaks at the reception of "Jinsong" 金宋, the Cambodian chargé d'affaires, for the tenth anniversary of full independence.
     n: '[[w.chen-yi-nianpu]], 994. The words: 晚上 (994). Names: Chen Yi.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi]
+    tags: [polity:prc, polity:kh, name:chen-yi]
     time_range:
       - 1963-11-09T11:00Z
       - 1963-11-09T14:00Z
@@ -2409,7 +2438,7 @@ entries:
     also: [latin-america]
     c: Chen Yi 陈毅 receives Muniz Falcão 穆尼斯·法贡, vice-chairman of Brazil's Social Progressive Party, a deputy and former Governor of Alagoas, and his wife.
     n: '[[w.chen-yi-nianpu]], 995. The words: 上午 (995). Names: Chen Yi.'
-    tags: [polity:prc, polity:brazil, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:br, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-11-10T22:00Z
       - 1963-11-11T04:00Z
@@ -2697,7 +2726,7 @@ entries:
       c: 9bbf69f6
       rows:
         - 'w.zhou-enlai-waijiao-huodong 376: all'
-    tags: [polity:prc, polity:cuba, name:zhou-enlai]
+    tags: [polity:prc, polity:cu, name:zhou-enlai]
   - id: cal.1963-11-13.china-leadership-2
     when: Nov. 13
     date: '1963-11-13'
@@ -2722,7 +2751,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives the peace and friendship delegation of the city of Okayama led by Terada Kumao 寺田熊雄.
     n: '[[w.chen-yi-nianpu]], 995. The words: 上午 (995). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-11-12T22:00Z
       - 1963-11-13T04:00Z
@@ -2894,8 +2923,12 @@ entries:
     place: peking
     thread: china-four-cleanups
     also: [china-liu, china-propaganda]
+    follows:
+      - cal.1963-11-14.china-leadership-4
+      - cal.1963-11-14.china-leadership-5
+      - cal.1963-11-14.china-leadership-8
     c: 'Huairen Hall.{1} The enlarged Politburo, Liu Shaoqi presiding, adopts the Central Committee''s "Some concrete policies in the rural socialist education movement (draft)" (the "Later Ten Points") and its notice on printing and publicizing the two rural documents, a revision of Mao''s draft of Oct. 25: the May 20 and September drafts to go to every rural branch, two copies each, and to be read to all Party members and peasants, in factories, offices, schools and streets, to the democratic parties, the army and police, and to the landlords, rich peasants, counter-revolutionaries, bad elements and rightists.{2} Sent out Nov. 18.{3} Zhou Enlai, Zhu De and Peng Zhen attend.{4} The meeting adopts in principle the reports on the 1963 plan and 1964 draft plan and the 1963 budget, to be given by Li Fuchun and Li Xiannian at the Fourth Session of the Second NPC.{5} Peng Zhen explains the session''s procedure and the election of the next NPC''s deputies.{6} Liu relays two measures of Mao''s against modern revisionism, agreed at Hangzhou: wider propaganda; wider relaying, from cadres below grade 17 to all the people.{7} The document: unity with over 95 percent of peasants and cadres; work teams from above to rectify cadres; no general reclassification of peasants.{8}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 14, 1963. [[w.zhou-enlai-nianpu-1949]], II, 594 (Nov. 14, 1963: Zhou Enlai at the enlarged Politburo, which adopts the draft Provisions on some concrete policies in the rural socialist education movement and the drafts of the reports on the 1963 plan and 1964 draft plan and on the 1963 budget and the first arrangement of the 1964 budget, to be revised by the Standing Committee and given by Li Fuchun and Li Xiannian at the Fourth Session of the Second NPC; the same day the Center issues a notice on printing and publicizing the "First Ten Points" and the "Later Ten Points"); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 584–585 (Nov. 14, 1963; Liu presides at the enlarged Politburo meeting, which also adopts in principle the reports to the Fourth Session of the Second NPC on the 1963 plan and the 1964 draft plan and on the 1963 budget and the first arrangement of the 1964 budget, and hears Peng Zhen on the session''s opening and the election of deputies to the next NPC; Liu conveys the two measures against modern revisionism agreed with Mao at Hangzhou); [[w.jianguo-yilai-mao-zedong]], XVII, 81–82, 85–86 (Nov. 14, 1963; the notice as printed from the Central Committee''s text, dated Nov. 14; note 1 gives its drafting Oct. 25, Mao''s and others'' revision, and settling of the text Nov. 16, the date left at Nov. 14); [[w.macfarquhar-origins-of-the-cultural]], III, 344–47 (the Politburo under Liu passes the document, issued with Mao''s leave: praise of Mao and the Former Ten Points; unity with over 95 percent of peasants and cadres; work teams from above to rectify cadres; no general reclassification of peasants); [[w.yang-shangkun-riji]], II, 327 (Nov. 14, 1963; the enlarged Politburo, 3 to 5 p.m., adopts the rural papers (the First and Later Ten Points, drafts, and the notice on printing them, the editors note) and matters of the NPC; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1777–1778 (Nov. 14, 1963; afternoon, 下午; Deng at the enlarged Politburo meeting Liu Shaoqi presides over, which adopts the Latter Ten Points and the notice on the two documents, approves in principle the reports for the NPC session on the 1963 plan, the 1964 plan draft and the budgets, and hears Peng Zhen on the NPC session and the election of the next NPC''s deputies); [[w.mao-zedong-zhuan]], VI, ch. 72 (Nov. 14 Liu presides at the enlarged Politburo, which finally passes the Latter Ten Points, sent down with Mao''s notice). [[w.peng-zhen-nianpu-1902]], IV, 299 (Nov. 14, 1963, afternoon; Peng Zhen at the enlarged Politburo, Liu Shaoqi presiding, explains the procedure of the NPC''s fourth session and the election of the next NPC''s deputies; the provisions on rural socialist education adopted, the reports on the 1963 plan and 1964 draft plan and on the 1963 budget and 1964 arrangement passed in principle; Liu relays two measures of Mao against revisionism: wider propaganda, provincial and central papers organizing articles with the propaganda departments'' approval; wider relaying, from cadres below grade 17 to all the people); [[w.zhu-de-nianpu-xinbian]], III, 1891 (Nov. 14, 1963; in the afternoon Zhu De 朱德 at the Politburo 中共中央政治局会议, which adopts two documents on the rural socialist education movement and in principle two reports for the Fourth Session; Liu Shaoqi 刘少奇 relays the two measures against modern revisionism 现代修正主义 settled with Mao Zedong 毛泽东 at Hangzhou 杭州); [[w.zhou-enlai-nianpu-1949]], II, 594 (Zhou); [[w.zhu-de-nianpu-xinbian]], III, 1891 (Zhu De); [[w.peng-zhen-nianpu-1902]], IV, 299 (Peng Zhen); [[w.zhou-enlai-nianpu-1949]], II, 594; [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 584–85; [[w.peng-zhen-nianpu-1902]], IV, 299; [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 585; [[w.macfarquhar-origins-of-the-cultural]], III, 346–47. Made public: 1996. Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 10 (1996). To check: the notice and the two drafts, Nov. 18, 1963; Central Committee, Decision on some current problems in rural work (draft), the "First Ten Points," issued May 20, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 86 n.6); Central Committee, Provisions on some concrete policies in the rural socialist education movement (draft), the "Later Ten Points," Sept. 1963 (first titled "Some concrete policy questions in the rural socialist education movement"; retitled Nov. 14, 1963) (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 85 n.3); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1112 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56a); [[w.zedong-jianguo-yilai-mao-zedong]], 10, 386–93 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56f); CCP CC, Some concrete policy formulations in the rural socialist education movement (the Latter Ten Points), Nov. 1963, in [[w.baum-ssu-ching]], 72, 73, 75, 76, 78 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 345 n.57a); [[w.jin-1949-1989-niande-zhongguo]], 531 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 345 n.57b); [[w.baum-ssu-ching]], 63, 70 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 345 n.64); the Central Committee''s "Decision on some questions of present rural work (draft)" (cited by [[w.yang-shangkun-riji]], II, 327 n.1a); the Central Committee''s "Provisions on some concrete policies in the rural socialist education movement (draft)" (cited by [[w.yang-shangkun-riji]], II, 327 n.1b); the Central Committee''s notice of Nov. 14, 1963, on printing and publicizing the two documents (cited by [[w.yang-shangkun-riji]], II, 327 n.1c). See [[cal.1963-10-25.china-leadership]]. Names: Liu Shaoqi, Mao Zedong, Zhou Enlai, Zhu De, Peng Zhen, Li Fuchun, Li Xiannian.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 14, 1963. [[w.zhou-enlai-nianpu-1949]], II, 594 (Nov. 14, 1963: Zhou Enlai at the enlarged Politburo, which adopts the draft Provisions on some concrete policies in the rural socialist education movement and the drafts of the reports on the 1963 plan and 1964 draft plan and on the 1963 budget and the first arrangement of the 1964 budget, to be revised by the Standing Committee and given by Li Fuchun and Li Xiannian at the Fourth Session of the Second NPC; the same day the Center issues a notice on printing and publicizing the "First Ten Points" and the "Later Ten Points"); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 584–585 (Nov. 14, 1963; Liu presides at the enlarged Politburo meeting, which also adopts in principle the reports to the Fourth Session of the Second NPC on the 1963 plan and the 1964 draft plan and on the 1963 budget and the first arrangement of the 1964 budget, and hears Peng Zhen on the session''s opening and the election of deputies to the next NPC; Liu conveys the two measures against modern revisionism agreed with Mao at Hangzhou); [[w.jianguo-yilai-mao-zedong]], XVII, 81–82, 85–86 (Nov. 14, 1963; the notice as printed from the Central Committee''s text, dated Nov. 14; note 1 gives its drafting Oct. 25, Mao''s and others'' revision, and settling of the text Nov. 16, the date left at Nov. 14); [[w.macfarquhar-origins-of-the-cultural]], III, 344–47 (the Politburo under Liu passes the document, issued with Mao''s leave: praise of Mao and the Former Ten Points; unity with over 95 percent of peasants and cadres; work teams from above to rectify cadres; no general reclassification of peasants); [[w.yang-shangkun-riji]], II, 327 (Nov. 14, 1963; the enlarged Politburo, 3 to 5 p.m., adopts the rural papers (the First and Later Ten Points, drafts, and the notice on printing them, the editors note) and matters of the NPC; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1777–1778 (Nov. 14, 1963; afternoon, 下午; Deng at the enlarged Politburo meeting Liu Shaoqi presides over, which adopts the Latter Ten Points and the notice on the two documents, approves in principle the reports for the NPC session on the 1963 plan, the 1964 plan draft and the budgets, and hears Peng Zhen on the NPC session and the election of the next NPC''s deputies); [[w.mao-zedong-zhuan]], VI, ch. 72 (Nov. 14 Liu presides at the enlarged Politburo, which finally passes the Latter Ten Points, sent down with Mao''s notice). [[w.peng-zhen-nianpu-1902]], IV, 299 (Nov. 14, 1963, afternoon; Peng Zhen at the enlarged Politburo, Liu Shaoqi presiding, explains the procedure of the NPC''s fourth session and the election of the next NPC''s deputies; the provisions on rural socialist education adopted, the reports on the 1963 plan and 1964 draft plan and on the 1963 budget and 1964 arrangement passed in principle; Liu relays two measures of Mao against revisionism: wider propaganda, provincial and central papers organizing articles with the propaganda departments'' approval; wider relaying, from cadres below grade 17 to all the people); [[w.zhu-de-nianpu-xinbian]], III, 1891 (Nov. 14, 1963; in the afternoon Zhu De 朱德 at the Politburo 中共中央政治局会议, which adopts two documents on the rural socialist education movement and in principle two reports for the Fourth Session; Liu Shaoqi 刘少奇 relays the two measures against modern revisionism 现代修正主义 settled with Mao Zedong 毛泽东 at Hangzhou 杭州); [[w.zhou-enlai-nianpu-1949]], II, 594 (Zhou); [[w.zhu-de-nianpu-xinbian]], III, 1891 (Zhu De); [[w.peng-zhen-nianpu-1902]], IV, 299 (Peng Zhen); [[w.zhou-enlai-nianpu-1949]], II, 594; [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 584–85; [[w.peng-zhen-nianpu-1902]], IV, 299; [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 585; [[w.macfarquhar-origins-of-the-cultural]], III, 346–47. [[w.jin-1949-1989-niande-zhongguo]], 531 (the Later Ten Points: the Work Conference of Sept. 6–27 adopts them; Liu Shaoqi and Peng Zhen draft them; the document praises Mao''s analysis of class struggle and sets the aim of uniting over 95 percent of cadres and masses). Made public: abroad, [[w.baum-ssu-ching]], 72–78 (1968; the text of the Later Ten Points in translation, dated Nov. 1963; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 345 n.57a); in China, [[w.jin-1949-1989-niande-zhongguo]], 531 (1989; copyright page seen: no 内部 mark), the document''s terms, and [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 584–585 (1996; copyright page seen: no 内部 mark), the meeting. Printed for internal circulation: the Center''s notice and the two documents as sent out, Nov. 18, 1963; [[w.zedong-jianguo-yilai-mao-zedong]], vol. 10 (1996). The order: after [[cal.1963-11-14.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 327, its order on the page). The order: after [[cal.1963-11-14.china-leadership-5]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1777, 1777–1778, its order on the pages). The order: after [[cal.1963-11-14.china-leadership-8]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 299, its order on the page). To check: the notice and the two drafts, Nov. 18, 1963; Central Committee, Decision on some current problems in rural work (draft), the "First Ten Points," issued May 20, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 86 n.6); Central Committee, Provisions on some concrete policies in the rural socialist education movement (draft), the "Later Ten Points," Sept. 1963 (first titled "Some concrete policy questions in the rural socialist education movement"; retitled Nov. 14, 1963) (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 85 n.3); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1112 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56a); [[w.zedong-jianguo-yilai-mao-zedong]], 10, 386–93 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56f); CCP CC, Some concrete policy formulations in the rural socialist education movement (the Latter Ten Points), Nov. 1963, in [[w.baum-ssu-ching]], 72, 73, 75, 76, 78 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 345 n.57a); [[w.baum-ssu-ching]], 63, 70 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 345 n.64); the Central Committee''s "Decision on some questions of present rural work (draft)" (cited by [[w.yang-shangkun-riji]], II, 327 n.1a); the Central Committee''s "Provisions on some concrete policies in the rural socialist education movement (draft)" (cited by [[w.yang-shangkun-riji]], II, 327 n.1b); the Central Committee''s notice of Nov. 14, 1963, on printing and publicizing the two documents (cited by [[w.yang-shangkun-riji]], II, 327 n.1c). See [[cal.1963-10-25.china-leadership]]. Names: Liu Shaoqi, Mao Zedong, Zhou Enlai, Zhu De, Peng Zhen, Li Fuchun, Li Xiannian. Check: whether [[w.jin-1949-1989-niande-zhongguo]], 533 (1989), which the audit saw give the Center''s notice of Nov. 14 on sending the two documents down (not read for this entry), or [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1112 (1993; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56a), names the sitting or its notice; if so, the meeting was made public in China in that year, not 1996.'
     src:
       c: d2089818
       rows:
@@ -3240,7 +3273,7 @@ entries:
     also: [latin-america]
     c: Chen Yi 陈毅 receives Gen. Gonzaga Leite 冈萨加·莱特, a well-known Brazilian public figure, and his wife, and Maj. Gen. Felipe Fonseca 费利贝·方西嘉 and his wife.
     n: '[[w.chen-yi-nianpu]], 995. The words: 晚上 (995). Names: Chen Yi.'
-    tags: [polity:prc, polity:brazil, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:br, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-11-15T11:00Z
       - 1963-11-15T14:00Z
@@ -3343,7 +3376,7 @@ entries:
     thread: soviet-union-leadership
     c: Iran. Brezhnev's visit, with his wife. In his speech to the parliament the Soviet Union makes more cement, machine tools and electric motors than the United States and will in seven years produce twice as much; the plan to turn Siberian rivers south to the Caspian would benefit Iran too. Isfahan and Shiraz; the Hermitage not comparable to what he sees.
     n: '[[w.schattenberg-brezhnev]], 161–62 (nn.362–66). To check: GARF, f. R-7523, op. 83, d. 20, l. 11 f., 21 f., 38 f., 52 f., 55 (Nov. 16–23, 1963) (cited by [[w.schattenberg-brezhnev]], 162 nn.362–66). Names: Brezhnev.'
-    tags: [name:brezhnev-leonid, polity:ussr, polity:iran]
+    tags: [name:brezhnev-leonid, polity:ussr, polity:ir]
   - id: cal.1963-11-16.china-leadership
     when: Nov. 16
     date: '1963-11-16'
@@ -3402,7 +3435,7 @@ entries:
     date: '1963-11-16'
     thread: china-foreign
     also: [africa]
-    c: Chen Yi 陈毅 receives the Tanganyika Federation of Labour's delegation led by its deputy general secretary, *Luweijiaxila* 鲁韦加西拉.
+    c: Chen Yi 陈毅 receives the Tanganyika Federation of Labour's delegation led by its deputy general secretary, "Luweijiaxila" 鲁韦加西拉.
     n: '[[w.chen-yi-nianpu]], 995. The words: 晚上 (995). Names: Chen Yi.'
     tags: [polity:prc, name:chen-yi, ok:fields-place]
     time_range:
@@ -3506,7 +3539,7 @@ entries:
     date: '1963-11-17'
     thread: china-mao
     c: 'Mao writes for the Hebei flood-fight exhibition at Tianjin, at the request of Lin Tie, first secretary of the Hebei committee: "The Hai River must be tamed at the root."{1} To Lin: he did as asked, with a few words, not knowing if usable; the poem to the tune "Langtaosha" to be written later.{2}'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 105–106 (Nov. 17, 1963). Made public: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 10 (1996) (the letter to Lin Tie). Check: whether the inscription was shown or printed at the time; the Wengao prints it from Mao''s manuscript. Names: Mao Zedong, Lin Tie.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 105–106 (Nov. 17, 1963). Made public: [[w.jianguo-yilai-mao-zedong]], XVII, 105–106 (2023). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 10 (1996) (the letter to Lin Tie). Check: whether the inscription was shown or printed at the time; the Wengao prints it from Mao''s manuscript. Names: Mao Zedong, Lin Tie.'
     src:
       c: 07e5f141
       rows:
@@ -3692,14 +3725,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1963-11-18.china-leadership-6
     c: Peking. Zhou Enlai receives and gives a luncheon for Maulana Bhashani, head of the Pakistani delegation to the National Day celebrations.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 376 (Nov. 18, 1963; 中午); [[w.chen-yi-nianpu]], 995 (Nov. 18, 1963, morning; Chen Yi with Zhou receives and lunches Bhashani). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 376 (Nov. 18, 1963; 中午); [[w.chen-yi-nianpu]], 995 (Nov. 18, 1963, morning; Chen Yi with Zhou receives and lunches Bhashani). The order: after [[cal.1963-11-18.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 995, its order on the page). Names: Zhou Enlai.'
     src:
       c: 20eac9f4
       rows:
         - 'w.zhou-enlai-waijiao-huodong 376: all'
         - 'w.chen-yi-nianpu 995: ?'
-    tags: [polity:prc, polity:pakistan, name:zhou-enlai]
+    tags: [polity:prc, polity:pk, name:zhou-enlai]
     time_range:
       - 1963-11-18T04:00Z
       - 1963-11-18T06:00Z
@@ -3711,13 +3746,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1963-11-18.china-leadership-2
     c: Peking. Zhou Enlai receives Swai, treasurer of the Tanganyika African National Union and Minister of Planning and Development.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 376 (Nov. 18, 1963). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 376 (Nov. 18, 1963). The order: after [[cal.1963-11-18.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 376, its order on the page). Names: Zhou Enlai.'
     src:
       c: fa543204
       rows:
         - 'w.zhou-enlai-waijiao-huodong 376: all'
-    tags: [polity:prc, polity:tanzania, name:zhou-enlai]
+    tags: [polity:prc, polity:tz, name:zhou-enlai]
   - id: cal.1963-11-18.china-leadership-4
     when: Nov. 18
     date: '1963-11-18'
@@ -3747,7 +3784,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 cables Ahmed Reda Guedira, congratulating him on becoming Morocco's Foreign Minister.
     n: '[[w.chen-yi-nianpu]], 995. Names: Chen Yi, Guedira.'
-    tags: [polity:prc, polity:morocco, name:chen-yi, name:guedira-ahmed-reda, ok:fields-place]
+    tags: [polity:prc, polity:ma, name:chen-yi, name:guedira-ahmed-reda, ok:fields-place]
   - id: cal.1963-11-18.china-leadership-5
     when: Nov. 18
     date: '1963-11-18'
@@ -3917,7 +3954,7 @@ entries:
     also: [vietnam]
     c: 'The White House, Tuesday. Kennedy meets Rusk, who leaves the next day for Hawaii and Japan: in Hawaii he is to meet Lodge, back from Saigon for talks with the President on Vietnam; he and several other Cabinet members will go on to Tokyo for a joint meeting with the Japanese cabinet on economic problems. Kennedy and Rusk talk of paving the way for Kennedy''s own visit to Japan in his trip to the Far East early in 1964.'
     n: '[[w.odonnell-johnny-we-hardly-knew]], 442 (O''Donnell''s and Powers''s account). Names: Kennedy, Rusk, Lodge.'
-    tags: [name:kennedy-john-f, name:rusk-dean, name:lodge-henry-cabot, polity:japan, polity:rvn]
+    tags: [name:kennedy-john-f, name:rusk-dean, name:lodge-henry-cabot, polity:jp, polity:rvn]
   - id: cal.1963-11-19.white-house-2
     when: Nov. 19
     date: '1963-11-19'
@@ -3955,6 +3992,7 @@ entries:
   - id: cal.1963-11-19.china-leadership
     when: Nov. 19
     date: '1963-11-19'
+    place: peking
     thread: china-polemic
     also: [soviet-union, china-bomb]
     c: Peking.{1} The *Renmin ribao* and *Hongqi* print the fifth commentary, "The two lines on the question of war and peace."{2} It sets Khrushchev in the line of the Second International, of Bernstein and Kautsky; lists the American arms drive against the Soviet Union;{3} and calls his "nuclear fetishism and nuclear blackmail" the ground of modern revisionism on war and peace.{4}
@@ -4022,7 +4060,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives Baron Antoine Allard 安多瓦纳·阿拉男爵, a Belgian peace figure, and his wife.
     n: '[[w.chen-yi-nianpu]], 995. Names: Chen Yi.'
-    tags: [polity:prc, polity:belgium, name:chen-yi, ok:fields-place, ok:fields-time]
+    tags: [polity:prc, polity:be, name:chen-yi, ok:fields-place, ok:fields-time]
   - id: cal.1963-11-20.vietnam
     when: Nov. 20
     date: '1963-11-20'
@@ -4331,14 +4369,16 @@ entries:
     place: peking
     thread: china-polemic
     also: [soviet-union, china-zhou-foreign, comecon]
+    follows:
+      - cal.1963-11-20.china-leadership-3
     c: 'Zhou Enlai receives the new Albanian Ambassador, Nesti Nase: two dogmatisms, one to spread revisionism as dogma, the other not applying the general truths of Marxism-Leninism to one''s own conditions, no attention to ways of struggle, the same for all;{1} truth or error alike, only in practice are they told apart.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 596 (Nov. 20, 1963); [[w.zhou-enlai-waijiao-huodong]], 376 (Nov. 20, 1963; 下午2时, 中南海西花厅). Continues 597. Made public: 1993. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 596 (Nov. 20, 1963); [[w.zhou-enlai-waijiao-huodong]], 376 (Nov. 20, 1963; 下午2时, 中南海西花厅). Continues 597. Made public: 1993. The order: after [[cal.1963-11-20.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 376, its order on the page). Names: Zhou Enlai.'
     src:
       c: 8769a1ce
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 596: ?'
         - 'w.zhou-enlai-waijiao-huodong 376: 1'
-    tags: [polity:prc, polity:albania, name:zhou-enlai, vis:only:prc+albania]
+    tags: [polity:prc, polity:al, name:zhou-enlai, vis:only:prc+al]
     time_zone: Asia/Shanghai
   - id: cal.1963-11-20.china-leadership-2
     when: Nov. 20
@@ -4346,14 +4386,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [soviet-union, china-foreign, comecon]
+    follows:
+      - cal.1963-11-20.china-leadership
+      - cal.1963-11-20.china-leadership-3
     c: Zhou Enlai tells Hungary's Ambassador (Horváth József) that each state's socialist building must rest first on itself, each people has hands, brains and wit;{1} cooperation of socialist states should strengthen each state's ability and independence; independence of a state and mutual aid of the camp go together; patriotism and internationalism are one.{2}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 597 (Nov. 20, 1963); [[w.zhou-enlai-waijiao-huodong]], 376 (Nov. 20, 1963; 中南海西花厅, 新任驻华大使). Made public: 1993. Check: the ambassador''s name in Roman letters. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 597 (Nov. 20, 1963); [[w.zhou-enlai-waijiao-huodong]], 376 (Nov. 20, 1963; 中南海西花厅, 新任驻华大使). Made public: 1993. Check: the ambassador''s name in Roman letters. The order: after [[cal.1963-11-20.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 596, 597). The order: after [[cal.1963-11-20.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 376, its order on the page). Names: Zhou Enlai.'
     src:
       c: bfe03f51
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 597: ?'
         - 'w.zhou-enlai-waijiao-huodong 376: 1'
-    tags: [polity:prc, polity:hungary, name:zhou-enlai, vis:only:prc+hungary]
+    tags: [polity:prc, polity:hu, name:zhou-enlai, vis:only:prc+hu]
   - id: cal.1963-11-20.china-leadership-3
     when: Nov. 20
     date: '1963-11-20'
@@ -4407,8 +4450,10 @@ entries:
     date: '1963-11-20'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-11-20.china-leadership-7
     c: Peking 北京. Tian Jiaying 田家英 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 328 (Nov. 20, 1963). The words: 晚间与伯钊打球后，田家英同志来谈话 (II, 328). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Tian Jiaying, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 328 (Nov. 20, 1963). The words: 晚间与伯钊打球后，田家英同志来谈话 (II, 328). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-11-20.china-leadership-7]], the diary''s "after" ([[w.yang-shangkun-riji]], II, 328: 与伯钊打球后, after playing ball with Li Bozhao, Tian Jiaying came). Names: Tian Jiaying, Yang Shangkun.'
     src:
       c: 57d08dda
       rows:
@@ -4443,7 +4488,7 @@ entries:
     thread: china-foreign
     c: Peking 北京, the airport. Chen Yi 陈毅 welcomes the Afghan government's delegation to sign the boundary treaty, led by Dr. Abdul Qayyum 阿布杜·卡尤姆, Minister of the Interior, and speaks.
     n: '[[w.chen-yi-nianpu]], 995–996. The words: 下午 (995–996). Names: Chen Yi.'
-    tags: [polity:prc, polity:afghanistan, name:chen-yi]
+    tags: [polity:prc, polity:af, name:chen-yi]
     time_range:
       - 1963-11-20T04:00Z
       - 1963-11-20T10:00Z
@@ -4456,7 +4501,7 @@ entries:
     thread: china-foreign
     c: 'Peking 北京, the Great Hall of the People 人民大会堂. Chen Yi 陈毅 gives a banquet for Qayyum''s delegation and speaks: the treaty to be signed; condemns the American imperialists and their servants for setting Cambodian traitors on Cambodia; China backs Cambodia''s people.'
     n: '[[w.chen-yi-nianpu]], 996. The words: 晚上 (996). Names: Chen Yi.'
-    tags: [polity:prc, polity:afghanistan, name:chen-yi]
+    tags: [polity:prc, polity:af, name:chen-yi]
     time_range:
       - 1963-11-20T11:00Z
       - 1963-11-20T14:00Z
@@ -4469,7 +4514,7 @@ entries:
     also: [comecon]
     c: Zhu De 朱德 meets Horváth József 郝拉思·尤若夫, Hungary's new Ambassador.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1892. Names: Zhu De.'
-    tags: [polity:prc, polity:hungary, ok:fields-place, name:zhu-de]
+    tags: [polity:prc, polity:hu, ok:fields-place, name:zhu-de]
   - id: cal.1963-11-21.economy-debt-limit
     when: Nov. 21
     date: '1963-11-21'
@@ -4840,8 +4885,10 @@ entries:
     when: Nov. 21
     date: '1963-11-21'
     thread: china-zhou
+    follows:
+      - cal.1963-11-21.china-leadership-4
     c: Zhou Enlai at the Secretariat, which discusses and in principle approves Nie Rongzhen's report for the Central Science Group and the Party group of the State Science Commission on the 1963–72 plan for science and technology.{1} Research cut off from production is to be remedied at once.{2}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 597 (Nov. 21, 1963); [[w.yang-shangkun-riji]], II, 329 (Nov. 21, 1963; the Secretariat, 4 to 6 p.m.; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1778 (Nov. 21, 1963; Deng presides at the Secretariat, which discusses and in principle approves Nie Rongzhen''s report for the Central Science Group 中央科学小组 and the State Science Commission''s Party group on the plan for science and technology, 1963–72); [[w.peng-zhen-nianpu-1902]], IV, 300 (Nov. 21, 1963; the Secretariat''s 368th meeting; Peng Zhen there; Nie Rongzhen''s report for the Central Science Group and the State Science Commission''s Party group on the science plan of 1963–72 approved in principle; a bureau of expert cadres under the State Council; Peng Zhen on degrees and titles: whoever can do an engineer''s work, graduate or worker, to be an engineer, the door open to workers; graduates still technicians after five or six years a great loss). Made public: 1997. To check: the report. Names: Zhou Enlai, Nie Rongzhen.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 597 (Nov. 21, 1963); [[w.yang-shangkun-riji]], II, 329 (Nov. 21, 1963; the Secretariat, 4 to 6 p.m.; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1778 (Nov. 21, 1963; Deng presides at the Secretariat, which discusses and in principle approves Nie Rongzhen''s report for the Central Science Group 中央科学小组 and the State Science Commission''s Party group on the plan for science and technology, 1963–72); [[w.peng-zhen-nianpu-1902]], IV, 300 (Nov. 21, 1963; the Secretariat''s 368th meeting; Peng Zhen there; Nie Rongzhen''s report for the Central Science Group and the State Science Commission''s Party group on the science plan of 1963–72 approved in principle; a bureau of expert cadres under the State Council; Peng Zhen on degrees and titles: whoever can do an engineer''s work, graduate or worker, to be an engineer, the door open to workers; graduates still technicians after five or six years a great loss). Made public: 1997. The order: after [[cal.1963-11-21.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 328, 329). To check: the report. Names: Zhou Enlai, Nie Rongzhen.'
     src:
       c: e182306a
       rows:
@@ -4857,8 +4904,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1963-11-21.china-leadership
     c: 'Zhou Enlai receives Abdul Qayyum, Afghan Minister of State, and asks how Afghanistan treats the silt in its reservoirs: the two countries share a problem, both cut many forests, both old cultural lands that have lost much forest.{1}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 597 (Nov. 21, 1963); [[w.zhou-enlai-waijiao-huodong]], 376 (Nov. 21, 1963; 上午11时30分, 中南海西花厅, 接见并宴请); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 306 (Nov. 19–Dec. 2, 1963; Abdul Qayyum, Afghanistan''s Minister of the Interior, leads a government delegation to sign the China–Afghanistan boundary treaty and visit China; Mao, Liu Shaoqi and Zhou each receive him, the days not given); [[w.chen-yi-nianpu]], 996 (Nov. 21, 1963, noon; Chen Yi present when Zhou receives Qayyum and his delegation and gives them a banquet). Made public: 1993. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 597 (Nov. 21, 1963); [[w.zhou-enlai-waijiao-huodong]], 376 (Nov. 21, 1963; 上午11时30分, 中南海西花厅, 接见并宴请); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 306 (Nov. 19–Dec. 2, 1963; Abdul Qayyum, Afghanistan''s Minister of the Interior, leads a government delegation to sign the China–Afghanistan boundary treaty and visit China; Mao, Liu Shaoqi and Zhou each receive him, the days not given); [[w.chen-yi-nianpu]], 996 (Nov. 21, 1963, noon; Chen Yi present when Zhou receives Qayyum and his delegation and gives them a banquet). Made public: 1993. The order: after [[cal.1963-11-21.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 597, its order on the page). Names: Zhou Enlai.'
     src:
       c: b737c60a
       rows:
@@ -4866,7 +4915,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 376: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 306: 1'
         - 'w.chen-yi-nianpu 996: ?'
-    tags: [polity:prc, polity:afghanistan, name:zhou-enlai, vis:only:prc+afghanistan]
+    tags: [polity:prc, polity:af, name:zhou-enlai, vis:only:prc+af]
     time_zone: Asia/Shanghai
   - id: cal.1963-11-21.china-leadership-3
     when: Nov. 21
@@ -4897,7 +4946,7 @@ entries:
       c: d285ca5a
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 306: all'
-    tags: [polity:prc, polity:cambodia, polity:us]
+    tags: [polity:prc, polity:kh, polity:us]
   - id: cal.1963-11-21.china-leadership-4
     when: Nov. 21
     date: '1963-11-21'
@@ -4917,8 +4966,10 @@ entries:
     date: '1963-11-21'
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1963-11-21.china-leadership
     c: Peking 北京. Yang Shangkun 杨尚昆 plays badminton 羽毛球.
-    n: '[[w.yang-shangkun-riji]], II, 329 (Nov. 21, 1963). The words: 看文件，打羽毛球，2时了睡 (II, 329). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 329 (Nov. 21, 1963). The words: 看文件，打羽毛球，2时了睡 (II, 329). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-11-21.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 329, its order on the page). Names: Yang Shangkun.'
     src:
       c: d03528af
       rows:
@@ -4935,7 +4986,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 takes Qayyum and the Afghan guests to the Peking opera evening of the Ministry of Culture 文化部 and the China–Afghanistan Friendship Association, *The Women Generals of the Yang Family* 《杨门女将》.
     n: '[[w.chen-yi-nianpu]], 996. The words: 晚上 (996). Names: Chen Yi.'
-    tags: [polity:prc, polity:afghanistan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:af, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-11-21T11:00Z
       - 1963-11-21T14:00Z
@@ -4948,7 +4999,7 @@ entries:
     also: [comecon]
     c: Zhu De 朱德 meets Nesti Nase 奈斯蒂·纳赛, Albania's new Ambassador.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1892. Names: Zhu De.'
-    tags: [polity:prc, polity:albania, ok:fields-place, name:zhu-de]
+    tags: [polity:prc, polity:al, ok:fields-place, name:zhu-de]
   - id: cal.1963-11-22.assassination
     when: Nov. 22
     date: '1963-11-22'
@@ -6319,8 +6370,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1963-11-22.china-leadership-9
     c: Peking.{1} Zhou Enlai attends the signing of the China–Afghanistan boundary treaty.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 376 (Nov. 22, 1963); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 585 (Nov. 22, 1963; Liu attends the signing of the China–Afghanistan boundary treaty); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 306 (Nov. 22, 1963; the China–Afghanistan boundary treaty is signed at Peking); [[w.chen-yi-nianpu]], 996 (Nov. 22, 1963, 3 p.m.; Chen Yi signs the treaty for China); [[w.peng-zhen-nianpu-1902]], IV, 301 (Nov. 22, 1963, afternoon; Peng Zhen, with Liu Shaoqi, Zhu De, Zhou Enlai and others, at the signing of the China–Afghanistan boundary treaty); [[w.zhu-de-nianpu-xinbian]], III, 1892 (Nov. 22, 1963; Zhu De 朱德, with Liu Shaoqi 刘少奇 and Zhou Enlai 周恩来, at the signing of the boundary treaty of the People''s Republic and the Kingdom of Afghanistan). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 376 (Nov. 22, 1963); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 585 (Nov. 22, 1963; Liu attends the signing of the China–Afghanistan boundary treaty); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 306 (Nov. 22, 1963; the China–Afghanistan boundary treaty is signed at Peking); [[w.chen-yi-nianpu]], 996 (Nov. 22, 1963, 3 p.m.; Chen Yi signs the treaty for China); [[w.peng-zhen-nianpu-1902]], IV, 301 (Nov. 22, 1963, afternoon; Peng Zhen, with Liu Shaoqi, Zhu De, Zhou Enlai and others, at the signing of the China–Afghanistan boundary treaty); [[w.zhu-de-nianpu-xinbian]], III, 1892 (Nov. 22, 1963; Zhu De 朱德, with Liu Shaoqi 刘少奇 and Zhou Enlai 周恩来, at the signing of the boundary treaty of the People''s Republic and the Kingdom of Afghanistan). The order: after [[cal.1963-11-22.china-leadership-9]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 301, its order on the page). Names: Zhou Enlai.'
     src:
       c: 0decb4dc
       rows:
@@ -6330,7 +6383,7 @@ entries:
         - 'w.chen-yi-nianpu 996: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 301: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1892: ?'
-    tags: [polity:prc, polity:afghanistan, name:zhou-enlai]
+    tags: [polity:prc, polity:af, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1963-11-22.china-leadership-2
     when: Nov. 22
@@ -6345,7 +6398,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 377: 1, 2'
         - 'w.chen-yi-nianpu 996: ?'
-    tags: [polity:prc, polity:afghanistan, name:zhou-enlai]
+    tags: [polity:prc, polity:af, name:zhou-enlai]
     time_range:
       - 1963-11-22T11:00Z
       - 1963-11-22T14:00Z
@@ -6363,8 +6416,8 @@ entries:
     thread: china-liu
     also: [china-foreign]
     c: 'Liu Shaoqi receives Dr. Abdul Qayyum, Afghanistan''s Minister of the Interior, who has come to sign the boundary treaty.{1} Liu: China wants to build its economy and culture and hopes for a peaceful international environment, without which construction comes to nothing; changing its economic and cultural backwardness needs decades and China does not want war anywhere.{2}'
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 585 (Nov. 22, 1963); [[w.chen-yi-nianpu]], 996 (Nov. 22, 1963, afternoon; Chen Yi present). Made public: 1996. Names: Liu Shaoqi. Check: the Latin form of 阿布杜·卡尤姆.'
-    tags: [polity:prc, polity:afghanistan, name:liu-shaoqi, vis:only:prc+afghanistan@2]
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 585 (Nov. 22, 1963); [[w.chen-yi-nianpu]], 996 (Nov. 22, 1963, afternoon; Chen Yi present). Made public: [[w.chen-yi-nianpu]], 996 (1995; copyright page seen: no 内部 mark), the reception; [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 585 (1996; copyright page seen: no 内部 mark), Liu''s words. Names: Liu Shaoqi. Check: the Latin form of 阿布杜·卡尤姆. Check: whether the reception was reported in *Renmin ribao* of Nov. 23, 1963; if so, it was done in the open and takes no "Made public:".'
+    tags: [polity:prc, polity:af, name:liu-shaoqi, vis:only:prc+af@2]
     time_range:
       - 1963-11-22T04:00Z
       - 1963-11-22T10:00Z
@@ -6376,7 +6429,7 @@ entries:
     thread: china-mao
     also: [china-political-legal]
     c: 'Mao to Xie Fuzhi and Peng Zhen on Xie''s draft speech for the NPC''s fourth session, "Rely on the broad masses, strengthen the people''s democratic dictatorship, remake most of the reactionary forces into new men": read, very good.{1} After it is given, they are to consider sending it to the county Party committees and county public security bureaus with a few lines of introduction from the Center, as material for educating cadres, mentioning the Zhuji example, for places to copy through trial points and then spread.{2}'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 109–110 (Nov. 22, 1963); [[w.peng-zhen-nianpu-1902]], IV, 300 (Nov. 21, 1963; Mao, having read Xie Fuzhi''s draft speech for the NPC''s fourth session, "Rely on the broad masses, strengthen the people''s democratic dictatorship, remake the great majority of the reactionary forces into new men": "很好"; Xie and Peng Zhen to consider sending it after delivery to the county committees and police bureaus as material for teaching cadres, with a few lines from the Center, naming Zhuji''s good example for trial and spread). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 10 (1996). To check: Xie Fuzhi, draft speech "Rely on the broad masses, strengthen the people''s democratic dictatorship, remake most of the reactionary forces into new men," for the fourth session of the Second NPC, Nov. 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 109 n.2); Experience of Fengqiao district, Zhuji county, Zhejiang, in the struggle against the enemy in the socialist education movement (as Xie''s draft cites it; forwarded by the Zhejiang provincial committee) (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 110 n.3a); Central Committee, directive on relying on the strength of the masses, strengthening the people''s democratic dictatorship and remaking most of the four types into new men, Jan. 14, 1964 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 110 n.3b). Names: Mao Zedong, Xie Fuzhi, Peng Zhen.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 109–110 (Nov. 22, 1963); [[w.peng-zhen-nianpu-1902]], IV, 300 (Nov. 21, 1963; Mao, having read Xie Fuzhi''s draft speech for the NPC''s fourth session, "Rely on the broad masses, strengthen the people''s democratic dictatorship, remake the great majority of the reactionary forces into new men": "很好"; Xie and Peng Zhen to consider sending it after delivery to the county committees and police bureaus as material for teaching cadres, with a few lines from the Center, naming Zhuji''s good example for trial and spread). Made public: [[w.peng-zhen-nianpu-1902]], IV, 300 (2012; marking not seen), Mao''s note (dated Nov. 21 there); [[w.jianguo-yilai-mao-zedong]], XVII, 109–110 (2023, the first open printing of the text). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 10 (1996). To check: Xie Fuzhi, draft speech "Rely on the broad masses, strengthen the people''s democratic dictatorship, remake most of the reactionary forces into new men," for the fourth session of the Second NPC, Nov. 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 109 n.2); Experience of Fengqiao district, Zhuji county, Zhejiang, in the struggle against the enemy in the socialist education movement (as Xie''s draft cites it; forwarded by the Zhejiang provincial committee) (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 110 n.3a); Central Committee, directive on relying on the strength of the masses, strengthening the people''s democratic dictatorship and remaking most of the four types into new men, Jan. 14, 1964 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 110 n.3b). Names: Mao Zedong, Xie Fuzhi, Peng Zhen. Check: the Peng Zhen nianpu has Mao''s note on Nov. 21, the *Wengao* on Nov. 22.'
     src:
       c: 32d45f6e
       rows:
@@ -6396,8 +6449,10 @@ entries:
     date: '1963-11-22'
     thread: china-mao-foreign
     also: [china-liu, china-zhou-foreign, china-foreign]
+    follows:
+      - cal.1963-11-22.china-leadership-4
     c: 'Mao, Liu Shaoqi, Zhu De and Zhou Enlai telegraph Kim Il Sung and Choe Yong Gon on the tenth anniversary of the Sino-Korean agreement on economic and cultural cooperation: ten years of economic and technical cooperation and cultural exchange; struggle shared against U.S. imperialism, modern revisionism and dogmatism.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 111–112 (Nov. 22, 1963; printed from *Renmin ribao*, Nov. 23, 1963). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Kim Il Sung, Choe Yong-gon.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 111–112 (Nov. 22, 1963; printed from *Renmin ribao*, Nov. 23, 1963). The order: after [[cal.1963-11-22.china-leadership-4]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVII, 109–110, 111–112). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Kim Il Sung, Choe Yong-gon.'
     src:
       c: e919ad51
       rows:
@@ -6449,7 +6504,7 @@ entries:
       c: 5340dd96
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1778–1779: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc+albania]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc+al]
   - id: cal.1963-11-22.vietnam-hanoi
     when: Nov. 22
     date: '1963-11-22'
@@ -6552,8 +6607,10 @@ entries:
     date: '1963-11-23'
     place: washington
     thread: succession
+    follows:
+      - cal.1963-11-23.assassination-6
     c: 'Eisenhower down from Gettysburg: the better part of an hour with Johnson in the Executive Office Building; then, in the outer office, his advice written out in longhand and dictated to Alice Boyce, by Johnson''s account.{1}'
-    n: '[President''s Daily Diary, Nov. 23, 1963](https://catalog.archives.gov/id/192431), image 1 (LBJ Library; National Archives Catalog) (11:50 a.m., to the Executive Office Building with Johnson; 12:35 p.m., waiting there, "more discussion," his memorandum dictated after). [[w.johnson-vantage-point]], 31; [[w.white-making-of-the-president-1965]], 43 (Eisenhower''s account to friends weeks later: Johnson in shock; Eisenhower urged him to the budget and the economy at once); [[w.bernstein-guns-or-butter]], 23–24 (Eisenhower''s memorandum: a joint session, "a speech of not over ten or twelve minutes"; Robert Anderson on matters "of a fiscal and financial character"); [[w.schlesinger-journals]], 205 (by Bundy''s account to Schlesinger after the 3 o''clock staff meeting: Schlesinger''s letter of resignation reached Johnson "when Johnson was having his meeting with Eisenhower"; Johnson handed it to Bundy: "Please take this letter back and have him withdraw it. And send out instructions that I do not want any letters of resignation"; Eisenhower demurred, Johnson need not accept resignations right away; not the place, the length or the longhand advice); [[w.purdum-idea-whose-time-has-2014]], 152 (Eisenhower''s notes in the outer office; the advice for a short address to Congress; not the hour nor Boyce). Names: Eisenhower, Johnson.'
+    n: '[President''s Daily Diary, Nov. 23, 1963](https://catalog.archives.gov/id/192431), image 1 (LBJ Library; National Archives Catalog) (11:50 a.m., to the Executive Office Building with Johnson; 12:35 p.m., waiting there, "more discussion," his memorandum dictated after). [[w.johnson-vantage-point]], 31; [[w.white-making-of-the-president-1965]], 43 (Eisenhower''s account to friends weeks later: Johnson in shock; Eisenhower urged him to the budget and the economy at once); [[w.bernstein-guns-or-butter]], 23–24 (Eisenhower''s memorandum: a joint session, "a speech of not over ten or twelve minutes"; Robert Anderson on matters "of a fiscal and financial character"); [[w.schlesinger-journals]], 205 (by Bundy''s account to Schlesinger after the 3 o''clock staff meeting: Schlesinger''s letter of resignation reached Johnson "when Johnson was having his meeting with Eisenhower"; Johnson handed it to Bundy: "Please take this letter back and have him withdraw it. And send out instructions that I do not want any letters of resignation"; Eisenhower demurred, Johnson need not accept resignations right away; not the place, the length or the longhand advice); [[w.purdum-idea-whose-time-has-2014]], 152 (Eisenhower''s notes in the outer office; the advice for a short address to Congress; not the hour nor Boyce). The order: after [[cal.1963-11-23.assassination-6]], the diary''s order alone ([[w.schlesinger-journals]], 204–05, 205, 205, its order on the pages, under the day''s heading). Names: Eisenhower, Johnson.'
     src:
       c: 416ff06a
       rows:
@@ -7130,8 +7187,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [korea, china-foreign]
+    follows:
+      - cal.1963-11-23.china-leadership-2
     c: Peking. Zhou Enlai attends the reception given by the DPRK Embassy's chargé d'affaires for the 10th anniversary of the China–DPRK agreement on economic and cultural cooperation.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 377 (Nov. 23, 1963); [[w.chen-yi-nianpu]], 997 (Nov. 23, 1963, evening, the Peking Hotel; Chen Yi speaks at the reception of the chargé, Chŏng Pong-gyu, for the tenth anniversary of the agreement on economic and cultural cooperation). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 377 (Nov. 23, 1963); [[w.chen-yi-nianpu]], 997 (Nov. 23, 1963, evening, the Peking Hotel; Chen Yi speaks at the reception of the chargé, Chŏng Pong-gyu, for the tenth anniversary of the agreement on economic and cultural cooperation). The order: after [[cal.1963-11-23.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 377, its order on the page). Names: Zhou Enlai.'
     src:
       c: 2ec632d8
       rows:
@@ -7207,7 +7266,7 @@ entries:
       c: e2b02b37
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1779: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc+hungary]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc+hu]
   - id: cal.1963-11-23.vietnam-hanoi-2
     when: Nov. 23
     date: '1963-11-23'
@@ -7224,7 +7283,7 @@ entries:
     thread: china-foreign
     c: Peking 北京. Chen Yi 陈毅 takes Qayyum's delegation to the Peking Institute of Physical Education 北京体育学院.
     n: '[[w.chen-yi-nianpu]], 997. The words: 上午 (997). Names: Chen Yi.'
-    tags: [polity:prc, polity:afghanistan, name:chen-yi]
+    tags: [polity:prc, polity:af, name:chen-yi]
     time_range:
       - 1963-11-22T22:00Z
       - 1963-11-23T04:00Z
@@ -7234,9 +7293,11 @@ entries:
     when: Nov. 23
     date: '1963-11-23'
     thread: china-foreign
+    follows:
+      - cal.1963-11-23.china-leadership-3
     c: Sihanouk cables Chen Yi 陈毅 his thanks for his speech backing the Cambodian people's struggle against imperialism and for sovereignty.
-    n: '[[w.chen-yi-nianpu]], 997. Names: Sihanouk, Chen Yi.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 997. The order: after [[cal.1963-11-23.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 997, its order on the page). Names: Sihanouk, Chen Yi.'
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk, ok:fields-place]
   - id: cal.1963-11-23.china-leadership-8
     when: Nov. 23
     date: '1963-11-23'
@@ -7277,8 +7338,10 @@ entries:
     time: 1963-11-24T17:21Z
     place: dallas
     thread: assassination
+    follows:
+      - cal.1963-11-24.succession-6
     c: Ruby, a Dallas nightclub owner, shoots Oswald in the basement of police headquarters, 11:21 a.m., before live television;{1} Oswald dead at Parkland, 1:07 p.m.{2} Kennedy lies in state in the Capitol Rotunda.{3} Johnson and Mrs. Johnson ride to the Capitol behind the caisson in one car with Mrs. Kennedy, her children and Robert Kennedy, who says, passing a building, "That was where it all began." In the Rotunda, Warren, McCormack and Mansfield give eulogies and Johnson lays a wreath.{4} The leaders of Congress walk to the Rotunda at 1:30 p.m.; the line outside is twenty blocks long.{5}
-    n: '[*Report of the President''s Commission on the Assassination of President Kennedy*, ch. V](https://www.archives.gov/research/jfk/warren-commission-report/chapter-5.html) (1964). [[w.humphrey-education-of-a-public-1976]], 263–64 (the Rotunda at 1:30 p.m.; Mansfield, Warren and McCormack speak; the line twenty blocks long); [[w.dallek-flawed-giant]], 50–51 (Ruby, a Dallas nightclub operator, shoots Oswald on his way to a court hearing); [[w.johnson-white-house-diary]], 8–10 (the ride behind the caisson with Mrs. Kennedy and Robert Kennedy, who says passing a building, "That was where it all began. That was where he ran for the Presidency"; the Rotunda, eulogies by Warren, McCormack and Mansfield, Johnson''s wreath; Mrs. Shriver''s word that Oswald has been killed, in the Green Room before; not Ruby or the times); [[w.johnson-white-house-diary]], 8–9; [[w.humphrey-education-of-a-public-1976]], 263–64. To check: [[w.johnson-vantage-point]], 25–27 (cited by [[w.dallek-flawed-giant]], 51 n.107). See [[cal.1963-11-22.assassination]]. Names: Ruby, Lee Harvey Oswald, Warren, Robert Kennedy, Johnson, Lady Bird Johnson, Jacqueline Kennedy, McCormack, Mansfield.'
+    n: '[*Report of the President''s Commission on the Assassination of President Kennedy*, ch. V](https://www.archives.gov/research/jfk/warren-commission-report/chapter-5.html) (1964). [[w.humphrey-education-of-a-public-1976]], 263–64 (the Rotunda at 1:30 p.m.; Mansfield, Warren and McCormack speak; the line twenty blocks long); [[w.dallek-flawed-giant]], 50–51 (Ruby, a Dallas nightclub operator, shoots Oswald on his way to a court hearing); [[w.johnson-white-house-diary]], 8–10 (the ride behind the caisson with Mrs. Kennedy and Robert Kennedy, who says passing a building, "That was where it all began. That was where he ran for the Presidency"; the Rotunda, eulogies by Warren, McCormack and Mansfield, Johnson''s wreath; Mrs. Shriver''s word that Oswald has been killed, in the Green Room before; not Ruby or the times); [[w.johnson-white-house-diary]], 8–9; [[w.humphrey-education-of-a-public-1976]], 263–64. The order: after [[cal.1963-11-24.succession-6]], the diary''s order alone ([[w.johnson-white-house-diary]], 8, 8–10, 8–9, its order on the pages, under the day''s heading). To check: [[w.johnson-vantage-point]], 25–27 (cited by [[w.dallek-flawed-giant]], 51 n.107). See [[cal.1963-11-22.assassination]]. Names: Ruby, Lee Harvey Oswald, Warren, Robert Kennedy, Johnson, Lady Bird Johnson, Jacqueline Kennedy, McCormack, Mansfield.'
     src:
       c: 9f9d2886
       rows:
@@ -7555,8 +7618,8 @@ entries:
     thread: china-mao-foreign
     also: [south-asia, china-foreign]
     c: The Great Hall, afternoon. Mao receives the Afghan government delegation that signed the Sino-Afghan border treaty, under Interior Minister Kayum; Chen Yi, Zeng Shan and Huang Zhen present. The treaty good; there was no dispute, and now there is a treaty still better.
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 24, 1963. [[w.chen-yi-nianpu]], 997 (Nov. 24, 1963, afternoon; Chen Yi present). Made public: 2013. Names: Mao Zedong, Chen Yi, Kayum, Zeng Shan, Huang Zhen.'
-    tags: [polity:prc, name:mao-zedong, name:chen-yi, name:huang-zhen, polity:afghanistan, vis:only:prc+afghanistan, name:kayum, name:zeng-shan]
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 24, 1963. [[w.chen-yi-nianpu]], 997 (Nov. 24, 1963, afternoon; Chen Yi present). Made public: [[w.chen-yi-nianpu]], 997 (1995; copyright page seen: no 内部 mark), the reception; [[w.zedong-mao-zedong-nianpu]], V, Nov. 24, 1963 (2013; marking not seen), Mao''s words. Names: Mao Zedong, Chen Yi, Kayum, Zeng Shan, Huang Zhen. Check: whether the reception was reported in *Renmin ribao* of Nov. 25, 1963; if so, it was done in the open and takes no "Made public:".'
+    tags: [polity:prc, name:mao-zedong, name:chen-yi, name:huang-zhen, polity:af, vis:only:prc+af, name:kayum, name:zeng-shan]
     time_range:
       - 1963-11-24T04:00Z
       - 1963-11-24T10:00Z
@@ -7575,7 +7638,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 377: all'
         - 'w.chen-yi-nianpu 997: ?'
-    tags: [polity:prc, polity:afghanistan, name:zhou-enlai]
+    tags: [polity:prc, polity:af, name:zhou-enlai]
     time_range:
       - 1963-11-24T11:00Z
       - 1963-11-24T14:00Z
@@ -7624,7 +7687,7 @@ entries:
     time: 1963-11-24T14:00Z
     thread: china-center
     c: Zhu De 朱德 at the Politburo Standing Committee 中共中央政治局常委会议.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1892. The words: 晚十时，出席中共中央政治局常委会议 (1892). Made public: 2016. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1892. The words: 晚十时，出席中共中央政治局常委会议 (1892). Made public: [[w.zhu-de-nianpu-xinbian]], III, 1892 (2016; copyright page seen: no 内部 mark). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Zhu De. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc]
     time_zone: Asia/Shanghai
   - id: cal.1963-11-24.press-and-broadcasting
@@ -8024,7 +8087,7 @@ entries:
       c: 00264b5a
       rows:
         - 'w.zhou-enlai-waijiao-huodong 377: all'
-    tags: [polity:prc, polity:japan, name:zhou-enlai, name:daimatsu-hirobumi]
+    tags: [polity:prc, polity:jp, name:zhou-enlai, name:daimatsu-hirobumi]
   - id: cal.1963-11-25.china-leadership-2
     when: Nov. 25
     date: '1963-11-25'
@@ -8049,7 +8112,7 @@ entries:
     thread: china-foreign
     c: Peking 北京, the airport. Chen Yi 陈毅 sees Qayyum's delegation off on its tour of the south.
     n: '[[w.chen-yi-nianpu]], 997. The words: 上午 (997). Names: Chen Yi.'
-    tags: [polity:prc, polity:afghanistan, name:chen-yi]
+    tags: [polity:prc, polity:af, name:chen-yi]
     time_range:
       - 1963-11-24T22:00Z
       - 1963-11-25T04:00Z
@@ -8062,7 +8125,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives Yasunaga Hajime 安永一, chairman of the Japan Amateur Go Federation, and Ishige Kazuo 石毛嘉久夫, a sixth-dan professional of the Nihon Ki-in and go columnist of *Akahata*'s Sunday edition, and lunches with them.
     n: '[[w.chen-yi-nianpu]], 997. The words: 上午……接见后 (997). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-11-24T22:00Z
       - 1963-11-25T04:00Z
@@ -8188,8 +8251,10 @@ entries:
     date: '1963-11-26'
     place: washington
     thread: latin-america
+    follows:
+      - cal.1963-11-26.succession-3
     c: 'Johnson to the Latin American representatives at the White House, Mrs.{1} Kennedy present at her wish: the Alliance for Progress reaffirmed, "all the energies of my Government" pledged to it.{2}'
-    n: 'Remarks on the Alliance for Progress to Representatives of the Countries of Latin America, [1963–64 Pub. Papers 6](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=90) (Nov. 26, 1963). [[w.johnson-vantage-point]], 22 (Mrs. Kennedy); [[w.johnson-white-house-diary]], 12 (the East Room, about 5 p.m.: Johnson to the Alliance for Progress members, by Mrs. Johnson to reassure them of "our country''s continued strength and interest in them"; Mrs. Johnson and Mrs. Kennedy take seats behind him; not his words); [[w.schlesinger-journals]], 208 (Schlesinger and Goodwin at the East Room meeting of Latin American diplomats "called to enable Johnson to reaffirm our national commitment to the Alliance for Progress"; Johnson reads "fairly well a few remarks prepared by Dick"; Jackie came down and attended; the page does not give her wish or the pledge''s words). Names: Johnson, Jacqueline Kennedy.'
+    n: 'Remarks on the Alliance for Progress to Representatives of the Countries of Latin America, [1963–64 Pub. Papers 6](https://www.govinfo.gov/content/pkg/PPP-1963-book2/pdf/PPP-1963-book2.pdf#page=90) (Nov. 26, 1963). [[w.johnson-vantage-point]], 22 (Mrs. Kennedy); [[w.johnson-white-house-diary]], 12 (the East Room, about 5 p.m.: Johnson to the Alliance for Progress members, by Mrs. Johnson to reassure them of "our country''s continued strength and interest in them"; Mrs. Johnson and Mrs. Kennedy take seats behind him; not his words); [[w.schlesinger-journals]], 208 (Schlesinger and Goodwin at the East Room meeting of Latin American diplomats "called to enable Johnson to reaffirm our national commitment to the Alliance for Progress"; Johnson reads "fairly well a few remarks prepared by Dick"; Jackie came down and attended; the page does not give her wish or the pledge''s words). The order: after [[cal.1963-11-26.succession-3]], the diary''s order alone ([[w.johnson-white-house-diary]], 10, 12, under the day''s heading). Names: Johnson, Jacqueline Kennedy.'
     src:
       c: 391a3bfa
       rows:
@@ -8403,8 +8468,10 @@ entries:
     date: '1963-11-26'
     place: washington
     thread: succession
+    follows:
+      - cal.1963-11-26.latin-america
     c: 'The White House, Johnson''s office. Johnson to Schlesinger: "I need you far more than John Kennedy ever needed you. He had the knowledge, the skills, the understanding himself. I need you to provide those things for me.... I have your letter of resignation and that is fine as a gesture but I reject it as a fact. If you act upon it, I will have you arrested." He asks him to stay "at least a year." By Schlesinger''s journal.'
-    n: '[[w.schlesinger-journals]], 208–09. Made public: [[w.schlesinger-journals]] (2007). See [[cal.1963-11-26.latin-america]]. Names: Johnson, Schlesinger, Kennedy.'
+    n: '[[w.schlesinger-journals]], 208–09. Made public: [[w.schlesinger-journals]] (2007). The order: after [[cal.1963-11-26.latin-america]], the diary''s order alone ([[w.schlesinger-journals]], 208, 208–09, its order on the pages, under the day''s heading). See [[cal.1963-11-26.latin-america]]. Names: Johnson, Schlesinger, Kennedy.'
     tags: [name:johnson-lyndon-b, name:schlesinger-arthur-m-jr, name:kennedy-john-f, city:washington]
   - id: cal.1963-11-26.succession-7
     when: Nov. 26
@@ -8441,7 +8508,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Nov. 24, 1963: ?'
         - 'w.jianguo-yilai-mao-zedong XVII, 114–116: 1'
-    tags: [polity:prc, polity:indonesia, name:mao-zedong, name:kang-sheng, name:sukarno, vis:only:prc]
+    tags: [polity:prc, polity:id, name:mao-zedong, name:kang-sheng, name:sukarno, vis:only:prc]
   - id: cal.1963-11-26.china-leadership-2
     when: Nov. 26
     date: '1963-11-26'
@@ -8455,7 +8522,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 377: all'
         - 'w.chen-yi-nianpu 997–998: ?'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai, name:he-long]
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:he-long]
     time_range:
       - 1963-11-26T04:00Z
       - 1963-11-26T06:00Z
@@ -8517,9 +8584,11 @@ entries:
     date: '1963-11-26'
     thread: china-foreign
     also: [indonesia]
-    c: Chen Yi 陈毅 receives the Indonesian economic delegation led by Col. *Suba'erduo* 苏巴尔多.
-    n: '[[w.chen-yi-nianpu]], 998. The words: 下午 (998). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, ok:fields-place]
+    follows:
+      - cal.1963-11-26.china-leadership-2
+    c: Chen Yi 陈毅 receives the Indonesian economic delegation led by Col. "Suba'erduo" 苏巴尔多.
+    n: '[[w.chen-yi-nianpu]], 998. The words: 下午 (998). The order: after [[cal.1963-11-26.china-leadership-2]], the printed order alone ([[w.chen-yi-nianpu]], 997–998, 998). Names: Chen Yi.'
+    tags: [polity:prc, polity:id, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-11-26T04:00Z
       - 1963-11-26T10:00Z
@@ -8752,13 +8821,15 @@ entries:
     when: Nov. 27
     date: '1963-11-27'
     thread: china
+    follows:
+      - cal.1963-11-27.china-leadership-2
     c: China's ambassador to Cambodia, Chen Shuliang, tells the Secretary-General of the Cambodian Foreign Ministry, on the Chinese government's behalf, that China fully supports Cambodia's proposal to convene an international conference to guarantee Cambodia's neutrality.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 307 (Nov. 27, 1963). Check: the ambassador is 陈叔亮 in the book; no name entry. Names: Chen Shuliang.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 307 (Nov. 27, 1963). Check: the ambassador is 陈叔亮 in the book; no name entry. The order: after [[cal.1963-11-27.china-leadership-2]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 306–307, 307). Names: Chen Shuliang.'
     src:
       c: 50e84b7d
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 307: all'
-    tags: [polity:prc, polity:cambodia, name:chen-shuliang]
+    tags: [polity:prc, polity:kh, name:chen-shuliang]
   - id: cal.1963-11-27.china-leadership-3
     when: Nov. 27
     date: '1963-11-27'
@@ -8848,8 +8919,10 @@ entries:
     when: Nov. 27
     date: '1963-11-27'
     thread: china-leadership
+    follows:
+      - cal.1963-11-27.china-leadership-8
     c: Zhu De 朱德 goes to Mao Zedong's 毛泽东 for a meeting.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1892. The words: 下午，到毛泽东处开会 (1892). Made public: 2016. Names: Zhu De, Mao Zedong.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1892. The words: 下午，到毛泽东处开会 (1892). Made public: 2016. The order: after [[cal.1963-11-27.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1892, its order on the page). Names: Zhu De, Mao Zedong.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, name:mao-zedong, vis:only:prc]
     time_range:
       - 1963-11-27T04:00Z
@@ -8926,7 +8999,7 @@ entries:
       c: 2a4006c4
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 307: all'
-    tags: [polity:prc, polity:poland, name:liao-chengzhi]
+    tags: [polity:prc, polity:pl, name:liao-chengzhi]
   - id: cal.1963-11-28.china-leadership
     when: Nov. 28
     date: '1963-11-28'
@@ -8940,7 +9013,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVII, 117–119: all'
         - 'via w.jianguo-yilai-mao-zedong XVII, 119 n.1a: all'
         - 'via w.jianguo-yilai-mao-zedong XVII, 119 n.1b: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, polity:albania, name:enver-hoxha, name:mehmet-shehu]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, polity:al, name:enver-hoxha, name:mehmet-shehu]
   - id: cal.1963-11-28.china-leadership-2
     when: Nov. 28
     date: '1963-11-28'
@@ -8979,7 +9052,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 cables Behar Shtylla 贝哈尔·什图拉, Albania's Foreign Minister, on the nineteenth anniversary of Albania's liberation.
     n: '[[w.chen-yi-nianpu]], 998. Names: Chen Yi.'
-    tags: [polity:prc, polity:albania, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:al, name:chen-yi, ok:fields-place]
   - id: cal.1963-11-28.china-leadership-4
     when: Nov. 28
     date: '1963-11-28'
@@ -10088,7 +10161,7 @@ entries:
     place: taoyuan-hebei
     thread: china-four-cleanups
     c: Wang Guangmei, as Dong Pu, masked and scarfed, joins a socialist education work team in Hebei at the Taoyuan brigade, Luwangzhuang commune, Funing county, Tangshan district.{1} Its three months planned become five.{2}
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 400; [[w.yang-jisheng-mubei]], II, 1134, 1137 n.54 (Wang Guangmei goes under Liu Shaoqi''s wish, as Dong Pu and deputy head of the work team in the name of a secretary of the Hebei public security department, to Taoyuan brigade, Funing county; the book gives five months; she finds the Party branch "basically not Communist" and the branch secretary Wu Chen a "bad element"; at II, 1137 the book dates her going Nov. 1963); [[w.yang-jisheng-tiandi-fanfu]], I, 84, 87 (Wang Guangmei, as Dong Pu 董樸, a secretary of the Hebei public security department, deputy head of the team under Xiao Feng 蕭風; five months; each time back in Peking she reports to Mao, who says more than once "the root is above"); [[w.dikotter-cultural-revolution]], 21 n.21 (by the end of 1963, at "Peach Garden" in Funing county, to "take power back from class enemies": suspects beaten, made to stand naked in the cold, threatened with execution; by rumour she brings in the "jet plane"; her finding: all the cadres, "big or small," have problems). She and Liu had visited the place in 1958 (III, 400). By the Cultural Revolution account five security agents guarded her (III, 400 n.9). Made public: 1967 (the *Renmin ribao*''s attack of Sept. 6, 1967). To check: [[w.zhonggong-dangshi-jiaoxue-cankao]], 24, 472 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 400 n.8); [[w.jin-1949-1989-niande-zhongguo]], 540 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 400 n.9a); [[w.survey-of-china-mainland-2]], No. 4024, 4, 12–13, 16 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 400 n.9b); Wang Guangmei, report on the Taoyuan experience, July 5, 1964, in [[w.zhonggong-dangshi-jiaoxue-cankao]], 24, 472–3, 472–84 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 400 n.10a); [[w.shaoqi-yanlun-ji-a-collection]], 3, 471–570 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 400 n.10b); Song Yongyi, "Bei yancang de lishi: Liu Shaoqi dui ''wenge'' de dute gongxian," in Song Yongyi, ed., *Wenhua da geming: Lishi zhenxiang he jiti jiyi* (2007), II, 45–62 (cited by [[w.dikotter-cultural-revolution]], 21 n.21a); Edward Friedman, Paul G. Pickowicz and Mark Selden, *Revolution, Resistance and Reform in Village China* (2005), 61 (cited by [[w.dikotter-cultural-revolution]], 21 n.21b). Names: Wang Guangmei.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 400; [[w.yang-jisheng-mubei]], II, 1134, 1137 n.54 (Wang Guangmei goes under Liu Shaoqi''s wish, as Dong Pu and deputy head of the work team in the name of a secretary of the Hebei public security department, to Taoyuan brigade, Funing county; the book gives five months; she finds the Party branch "basically not Communist" and the branch secretary Wu Chen a "bad element"; at II, 1137 the book dates her going Nov. 1963); [[w.yang-jisheng-tiandi-fanfu]], I, 84, 87 (Wang Guangmei, as Dong Pu 董樸, a secretary of the Hebei public security department, deputy head of the team under Xiao Feng 蕭風; five months; each time back in Peking she reports to Mao, who says more than once "the root is above"); [[w.dikotter-cultural-revolution]], 21 n.21 (by the end of 1963, at "Peach Garden" in Funing county, to "take power back from class enemies": suspects beaten, made to stand naked in the cold, threatened with execution; by rumour she brings in the "jet plane"; her finding: all the cadres, "big or small," have problems). She and Liu had visited the place in 1958 (III, 400). By the Cultural Revolution account five security agents guarded her (III, 400 n.9). Made public: [[w.renmin-ribao]], Sept. 6, 1967 (the attack on Wang Guangmei; translated in [[w.survey-of-china-mainland-2]], No. 4024, 4, 12–13, 16; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 400 n.9b). To check: [[w.zhonggong-dangshi-jiaoxue-cankao]], 24, 472 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 400 n.8); [[w.jin-1949-1989-niande-zhongguo]], 540 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 400 n.9a); [[w.survey-of-china-mainland-2]], No. 4024, 4, 12–13, 16 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 400 n.9b); Wang Guangmei, report on the Taoyuan experience, July 5, 1964, in [[w.zhonggong-dangshi-jiaoxue-cankao]], 24, 472–3, 472–84 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 400 n.10a); [[w.shaoqi-yanlun-ji-a-collection]], 3, 471–570 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 400 n.10b); Song Yongyi, "Bei yancang de lishi: Liu Shaoqi dui ''wenge'' de dute gongxian," in Song Yongyi, ed., *Wenhua da geming: Lishi zhenxiang he jiti jiyi* (2007), II, 45–62 (cited by [[w.dikotter-cultural-revolution]], 21 n.21a); Edward Friedman, Paul G. Pickowicz and Mark Selden, *Revolution, Resistance and Reform in Village China* (2005), 61 (cited by [[w.dikotter-cultural-revolution]], 21 n.21b). Names: Wang Guangmei. Check: whether [[w.shaoqi-yanlun-ji-a-collection]], 3, 471–570 (a Red Guard collection, 1967; cited at n.10b with Wang''s report of July 5, 1964) prints anything on the team''s going in Nov. 1963; if so, Circulated in China.'
     src:
       c: b40537a7
       rows:
@@ -10207,7 +10280,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 135: all'
         - 'via x.1964.r-g-landa-nekapitalisticheskii-put-razvitii-alzhira-narody: ?'
-    tags: [polity:algeria, name:ben-bella-ahmed]
+    tags: [polity:dz, name:ben-bella-ahmed]
   - id: cal.1963-11.china-leadership-5
     when: Nov.
     date: 1963-11

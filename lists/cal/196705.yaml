@@ -61,18 +61,18 @@ entries:
     when: May 1
     date: '1967-05-01'
     thread: vietnam-program-5
-    c: 'Enthoven to McNamara, "Increase of Southeast Asia Forces": an enemy that "just may have found a dangerously clever strategy for licking the United States," holding its losses to what it can bear while waiting for American opinion to turn.{1} More combat forces "a step in the wrong direction."{2}'
-    n: 'FRUS 1964–68, V, doc. [155](https://history.state.gov/historicaldocuments/frus1964-68v05/d155) (editorial note). [[w.gibbons-u-s-government-and]], IV, 627–29; [[w.berman-lyndon-johnsons-war]], 36–37 (Enthoven: "we can''t hurt them so badly as to destroy their society or, more to the point, their hope"; "Hanoi is betting that we''ll lose public support in the United States before we can build a nation in South Vietnam"; 200,000 more men, 400 more enemy losses a week, "In theory, we''d then wipe them out in 10 years"); [[w.drea-mcnamara-clifford-and-the-2011]], 138 (hold to Program 4''s 470,000). Check: Berman (36–37, 209 n.11) quotes this memorandum and Enthoven''s of May 4 without telling them apart. To check: Enthoven to McNamara, May 1, 1967, Warnke Papers, McNaughton Files, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 627 n.60). Made public: [[w.pentagon-papers]], IV, 463–68 (1971). See [[cal.1967-04-24.vietnam-program-5]]. Names: Enthoven, McNamara.'
+    c: 'Enthoven to McNamara, "Increase of Southeast Asia Forces": an enemy that "just may have found a dangerously clever strategy for licking the United States," holding its losses to what it can bear while waiting for American opinion to turn.{1} More combat forces "a step in the wrong direction."{2} Berman quotes Enthoven: "we can''t hurt them so badly as to destroy their society or, more to the point, their hope"; "Hanoi is betting that we''ll lose public support in the United States before we can build a nation in South Vietnam." 200,000 more men would add 400 a week to the enemy''s losses: "In theory, we''d then wipe them out in 10 years."{3}'
+    n: 'FRUS 1964–68, V, doc. [155](https://history.state.gov/historicaldocuments/frus1964-68v05/d155) (editorial note). [[w.gibbons-u-s-government-and]], IV, 627–29; [[w.berman-lyndon-johnsons-war]], 36–37 (Enthoven: "we can''t hurt them so badly as to destroy their society or, more to the point, their hope"; "Hanoi is betting that we''ll lose public support in the United States before we can build a nation in South Vietnam"; 200,000 more men, 400 more enemy losses a week, "In theory, we''d then wipe them out in 10 years"); [[w.drea-mcnamara-clifford-and-the-2011]], 138 (hold to Program 4''s 470,000); [[w.berman-lyndon-johnsons-war]], 36–37. Check: Berman (36–37, 209 n.11) quotes this memorandum and Enthoven''s of May 4 without telling them apart. To check: Enthoven to McNamara, May 1, 1967, Warnke Papers, McNaughton Files, LBJ Library (cited by [[w.gibbons-u-s-government-and]], IV, 627 n.60). Made public: [[w.pentagon-papers]], IV, 463–68 (1971). See [[cal.1967-04-24.vietnam-program-5]]. Names: Enthoven, McNamara.'
     src:
-      c: 07f79eb3
+      c: 0f68f2cf
       rows:
         - 'w.gibbons-u-s-government-and IV, 627: 1, 2'
         - 'via w.gibbons-u-s-government-and IV, 627 n.60: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d155: 1, 2'
-        - 'w.berman-lyndon-johnsons-war 36–37: 1'
         - 'via x.1967-05-01.enthoven-to-mcnamara-increase-of-southeast: 1'
         - 'w.drea-mcnamara-clifford-and-the-2011 138: ?'
-    tags: [name:enthoven-alain-c, name:mcnamara-robert-s]
+        - 'w.berman-lyndon-johnsons-war 36–37: 1, 3'
+    tags: [name:enthoven-alain-c, name:mcnamara-robert-s, ok:note-substance]
     time_range:
       - 1967-05-01T13:00Z
       - 1967-05-01T21:00Z
@@ -151,6 +151,9 @@ entries:
   - id: cal.1967-05-01.vietnam-air-war
     when: May 1
     date: '1967-05-01'
+    place:
+      - kep
+      - hoa-lac
     thread: vietnam-air-war
     c: Kép and Hòa Lạc struck again; sixteen MiGs destroyed on the ground.
     n: '[[w.cosmas-joint-chiefs-of-staff]], 21. Seven American planes lost to MiGs in April (21). To check: NMCC OPSUMs 95-67 through 100–67, 24 through 29 Apr 67 (cited by [[w.cosmas-joint-chiefs-of-staff]], 21 n.16); CINCPAC ROLLING THUNDER Digest, Apr-Jun 67, JMF 912/323 (10 Feb 67), sec ID (cited by [[w.cosmas-joint-chiefs-of-staff]], 21 n.16); CINCPAC to JCS, 300055Z Apr 67, JMF 9155 (18 Feb 65) ROLLING THUNDER 55, sec 16 (cited by [[w.cosmas-joint-chiefs-of-staff]], 21 n.16); JCS 3223-67 to CINCPAC, 2 May 67, JMF 9155 (18 Feb 65) ROLLING THUNDER 55, sec 16 (cited by [[w.cosmas-joint-chiefs-of-staff]], 21 n.16). See [[cal.1967-04-24.vietnam-air-war]].'
@@ -212,7 +215,7 @@ entries:
       c: a21ce7f5
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 152: all'
-    tags: [polity:prc, polity:pakistan, name:li-xiannian]
+    tags: [polity:prc, polity:pk, name:li-xiannian]
   - id: cal.1967-05-01.china-leadership-3
     when: May 1
     date: '1967-05-01'
@@ -264,12 +267,14 @@ entries:
     place: peking
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-05-01.china-leadership-7
     c: Peking, the Tiananmen rostrum.{5} Zhou Enlai 周恩來 has Yao Dengshan 姚登山 on the rostrum for the evening's fireworks;{6} Mao receives him and is photographed with him.{7} In the photograph Yao stands between Mao and Jiang Qing.{2} Ye Jianying is with the other central leaders on the rostrum for the fireworks.{3} Chen Yun attends the capital's May Day gala at Tiananmen.{4}
     cut_from:
       '5': '1'
       '6': '1'
       '7': '1'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 567; [[w.jian-zhou-enlai]], 578 (on May Day Mao meets Yao at the Gate of Heavenly Peace, a meeting "not arranged by Zhou"; photographed standing between Mao and Jiang Qing); [[w.liu-jixian-ye-jianying-nianpu]], II, 964 (May 1, 1967; Ye Jianying 叶剑英 with the other central leaders on the Tiananmen 天安门 rostrum at the May Day fireworks evening); [[w.chen-yun-nianpu-xiuding]], III, 162 (evening: Chen Yun at the capital''s May Day gala at Tiananmen 天安门); [[w.jian-zhou-enlai]], 578; [[w.liu-jixian-ye-jianying-nianpu]], II, 964; [[w.chen-yun-nianpu-xiuding]], III, 162. The words: 5月1日晚 (I, 567). See [[cal.1967-04.china-leadership-14]]. Names: Zhou Enlai, Mao Zedong, Jiang Qing, Ye Jianying, Chen Yun.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 567; [[w.jian-zhou-enlai]], 578 (on May Day Mao meets Yao at the Gate of Heavenly Peace, a meeting "not arranged by Zhou"; photographed standing between Mao and Jiang Qing); [[w.liu-jixian-ye-jianying-nianpu]], II, 964 (May 1, 1967; Ye Jianying 叶剑英 with the other central leaders on the Tiananmen 天安门 rostrum at the May Day fireworks evening); [[w.chen-yun-nianpu-xiuding]], III, 162 (evening: Chen Yun at the capital''s May Day gala at Tiananmen 天安门); [[w.jian-zhou-enlai]], 578; [[w.liu-jixian-ye-jianying-nianpu]], II, 964; [[w.chen-yun-nianpu-xiuding]], III, 162. The words: 5月1日晚 (I, 567). The order: after [[cal.1967-05-01.china-leadership-7]], the printed order alone ([[w.chen-yun-nianpu-xiuding]], III, 162, its order on the page). See [[cal.1967-04.china-leadership-14]]. Names: Zhou Enlai, Mao Zedong, Jiang Qing, Ye Jianying, Chen Yun.'
     src:
       c: a69e1f75
       rows:
@@ -487,8 +492,10 @@ entries:
     date: '1967-05-02'
     thread: china-foreign
     also: [europe-and-the-alliance]
+    follows:
+      - cal.1967-05-02.china
     c: Chen Yi receives the president of the Geneva "Connaissance de la Chine" society, Léon Boffa, and his wife, and its vice-president, Fernand Olivier, and his wife.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 152 (May 2, 1967); [[w.chen-yi-nianpu]], 1189 (May 2, 1967, afternoon; Léon Bouffard 利昂·布法 and his wife and the vice-president 费尔南·奥利维尔 and his wife). Names: Chen Yi. Check: the names, from the Chinese 利郧·布法 and 费尔南·奥利维尔.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 152 (May 2, 1967); [[w.chen-yi-nianpu]], 1189 (May 2, 1967, afternoon; Léon Bouffard 利昂·布法 and his wife and the vice-president 费尔南·奥利维尔 and his wife). The order: after [[cal.1967-05-02.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 152, its order on the page). Names: Chen Yi. Check: the names, from the Chinese 利郧·布法 and 费尔南·奥利维尔.'
     src:
       c: 092c372b
       rows:
@@ -803,7 +810,7 @@ entries:
     thread: china-wuhan
     also: [china-mao-cr]
     c: 'Mao three times reads Chen Boda''s draft, by Wang Li and Guan Feng, "The Essence of *Self-Cultivation* Is Betrayal of the Proletarian Dictatorship" (Liu Shaoqi''s *On the Self-Cultivation of a Communist*).{1} May 4: his views written into the text; after revision, to the Group and the Standing Committee liaison meeting. May 6: a few lines added on page 7, if right; a clean proof for him. May 7: "print so." He adds two paragraphs, on the book''s picture of communist society, all good with no dark side, no contradiction, no opposite, society''s growth ended; and on how any thing, any person, divides in two.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 4, 1967; [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 656 (May 8, 1967; the book says the editorial departments of the *Renmin ribao* and *Hongqi* publish "The Essence of ''Self-Cultivation'' Is Betrayal of the Proletarian Dictatorship," criticizing Liu Shaoqi''s *On the Self-Cultivation of a Communist* without naming him); [[w.jianguo-yilai-mao-zedong]], XIX, 54–57 (May 4, 1967; Mao''s notes of May 4, May 6 and 7 p.m. May 7, on the first draft of May 2, the second of May 5 and the third of May 7; the added passages are in items 4 and 5). Made public: 1996. To check: Drafts of the Hongqi and Renmin ribao editorial ''The essence of Self-Cultivation is betrayal of the proletarian dictatorship'' (Xiuyang de yaohai shi beipan wuchan jieji zhuanzheng 《修养》的要害是背叛无产阶级专政), drafted by Wang Li and Guan Feng and revised by Chen Boda: first draft sent to Mao May 2, second May 5, third May 7, 1967 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 56 n.1a). Names: Mao Zedong, Chen Boda, Wang Li, Guan Feng, Liu Shaoqi.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 4, 1967; [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 656 (May 8, 1967; the book says the editorial departments of the *Renmin ribao* and *Hongqi* publish "The Essence of ''Self-Cultivation'' Is Betrayal of the Proletarian Dictatorship," criticizing Liu Shaoqi''s *On the Self-Cultivation of a Communist* without naming him); [[w.jianguo-yilai-mao-zedong]], XIX, 54–57 (May 4, 1967; Mao''s notes of May 4, May 6 and 7 p.m. May 7, on the first draft of May 2, the second of May 5 and the third of May 7; the added passages are in items 4 and 5). Made public: [[w.zedong-mao-zedong-nianpu]], VI, May 4, 1967 (2013; marking not seen). To check: Drafts of the Hongqi and Renmin ribao editorial ''The essence of Self-Cultivation is betrayal of the proletarian dictatorship'' (Xiuyang de yaohai shi beipan wuchan jieji zhuanzheng 《修养》的要害是背叛无产阶级专政), drafted by Wang Li and Guan Feng and revised by Chen Boda: first draft sent to Mao May 2, second May 5, third May 7, 1967 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 56 n.1a). Names: Mao Zedong, Chen Boda, Wang Li, Guan Feng, Liu Shaoqi. Check: whether the first edition of the *Wengao* ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed his notes; if so, Printed for internal circulation: that.'
     src:
       c: 20b9ecd6
       rows:
@@ -818,7 +825,7 @@ entries:
     thread: china-wuhan
     also: [china-zhou-cr, china-economy]
     c: 'Zhou Enlai receives the finance-and-trade mass bodies and does not agree to their forming a "liaison station to criticize Li Xiannian". To the rebels who seized cadres and left them untraced: "what style is that? a kidnappers style"; the finance and trade ministries must not do so. Of the "February adverse current": it was a difference of understanding and view, no question of principle; a mistaken leaning is among the people; Li Xiannian''s is among the people; judge a man by his whole history, not a moment; the Center knows its cadres.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 147 (May 4, 1967). Made public: 2020. Names: Zhou Enlai, Li Xiannian.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 147 (May 4, 1967). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 147 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai, Li Xiannian. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, name:li-xiannian, polity:prc, vis:only:prc]
   - id: cal.1967-05-04.china-leadership-3
     when: May 4
@@ -851,7 +858,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 153: all'
         - 'w.chen-yi-nianpu 1189: ?'
-    tags: [polity:prc, polity:sudan, name:chen-yi]
+    tags: [polity:prc, polity:sd, name:chen-yi]
     time_range:
       - 1967-05-04T04:00Z
       - 1967-05-04T10:00Z
@@ -862,13 +869,15 @@ entries:
     date: '1967-05-04'
     thread: china-foreign
     also: [africa]
+    follows:
+      - cal.1967-05-04.china-leadership-4
     c: Guo Moruo receives the delegation of the revolutionary youth organization of Burundi and Rwagasore, led by the minister of national education and culture.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 153 (May 4, 1967). Check: the minister''s name, from the Chinese 弗朗索瓦·基萨马雷. Names: Guo Moruo.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 153 (May 4, 1967). Check: the minister''s name, from the Chinese 弗朗索瓦·基萨马雷. The order: after [[cal.1967-05-04.china-leadership-4]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 153, its order on the page). Names: Guo Moruo.'
     src:
       c: b12f4104
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 153: all'
-    tags: [polity:prc, polity:burundi, name:guo-moruo]
+    tags: [polity:prc, polity:bi, name:guo-moruo]
   - id: cal.1967-05-04.china-leadership-6
     when: May 4
     date: '1967-05-04'
@@ -1093,7 +1102,7 @@ entries:
       c: 9ec07b16
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 153: all'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
   - id: cal.1967-05-07.opinion
     when: May 7
     date: '1967-05-07'
@@ -1158,8 +1167,10 @@ entries:
     date: '1967-05-07'
     thread: china-wuhan
     also: [china-mao-cr, china-organization, china-army]
+    follows:
+      - cal.1967-05-07.china-leadership-2
     c: 'Mao reads the Guangdong control commission''s report of May 5 on training the men sent to support the left: to Lin, to be sent out for reference: every military region''s troops to drill ten to fourteen days on the Guangzhou plan, those already drilled again in a month or two, all the men of the "three supports, two armies" every month or two, to praise the good, mend the wrong and go on.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 7, 1967; [[w.jianguo-yilai-mao-zedong]], XIX, 62–63 (May 7, 1967; Mao''s note to Lin Biao on the Guangdong control commission''s report of May 5, on training 1,700 cadres sent to support the left, support industry and exercise military control; the Military Commission sent it on to Party committees of regimental level and up). Made public: 2013. To check: Guangdong Provincial Military Control Commission, report of May 5, 1967 to the Cultural Revolution Group and the All-Army Cultural Revolution Group on the training of the cadres sent to support the Left (Guanyu zhi zuo ganbu jixun de qingkuang baogao 关于支左干部集训的情况报告): over 1,700 trained in two groups (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 62 n.1). Names: Mao Zedong, Lin Biao.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 7, 1967; [[w.jianguo-yilai-mao-zedong]], XIX, 62–63 (May 7, 1967; Mao''s note to Lin Biao on the Guangdong control commission''s report of May 5, on training 1,700 cadres sent to support the left, support industry and exercise military control; the Military Commission sent it on to Party committees of regimental level and up). Made public: 2013. The order: after [[cal.1967-05-07.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 60–61, 62–63). To check: Guangdong Provincial Military Control Commission, report of May 5, 1967 to the Cultural Revolution Group and the All-Army Cultural Revolution Group on the training of the cadres sent to support the Left (Guanyu zhi zuo ganbu jixun de qingkuang baogao 关于支左干部集训的情况报告): over 1,700 trained in two groups (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 62 n.1). Names: Mao Zedong, Lin Biao.'
     src:
       c: 2daae6e9
       rows:
@@ -1194,8 +1205,10 @@ entries:
     date: '1967-05-07'
     thread: china-wuhan
     also: [china-mao-cr, china-army]
+    follows:
+      - cal.1967-05-07.china-leadership
     c: 'Mao 毛泽东 to the Cultural Revolution Group: is the material ''How the troops doing military training at Peking Normal University supported the Left'' fit to print? If so, first check it with the 5th Artillery Division, Tan Houlan 谭厚兰 and Li Qinglin 李庆林 and amend what is wrong. And the Sichuan 四川 document is of great weight: tell him how it was revised.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 64–65 (May 7, 1967). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. To check: Cultural Revolution Bulletin no. 470, May 5, 1967: ''How the troops doing military training at Peking Normal University supported the Left'' (Zai Beishida gao junxun de budui shi ruhe zhichi zuopai de? 在北师大搞军训的部队是如何支持左派的?), printed in the Renmin ribao May 16 with the editorial ''Military and political training is good'' (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 64 n.1); Central Committee, Decision on handling the Sichuan problem (Guanyu chuli Sichuan wenti de jueding 关于处理四川问题的决定), May 7, 1967 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 65 n.4). Names: Mao Zedong, Tan Houlan.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 64–65 (May 7, 1967). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. The order: after [[cal.1967-05-07.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 62–63, 64–65). To check: Cultural Revolution Bulletin no. 470, May 5, 1967: ''How the troops doing military training at Peking Normal University supported the Left'' (Zai Beishida gao junxun de budui shi ruhe zhichi zuopai de? 在北师大搞军训的部队是如何支持左派的?), printed in the Renmin ribao May 16 with the editorial ''Military and political training is good'' (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 64 n.1); Central Committee, Decision on handling the Sichuan problem (Guanyu chuli Sichuan wenti de jueding 关于处理四川问题的决定), May 7, 1967 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 65 n.4). Names: Mao Zedong, Tan Houlan.'
     src:
       c: d8db872f
       rows:
@@ -1394,7 +1407,7 @@ entries:
       - cal.1967-05-08.china-leadership-2
     c: 'Zhou Enlai, on the Ministry of Communications rebels'' wish to send men to supervise the coming talks between the ministry and the Albanian shipping company: in foreign negotiations keep to the Center''s line, no supervision; in the foreign affairs system there is no such precedent.'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 148 (May 8, 1967, the item after). Made public: 2020. The order: after [[cal.1967-05-08.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 148). Names: Zhou Enlai.'
-    tags: [name:zhou-enlai, polity:prc, vis:only:prc+albania]
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc+al]
   - id: cal.1967-05-08.china-leadership-4
     when: May 8
     date: '1967-05-08'
@@ -1557,7 +1570,7 @@ entries:
     thread: china-mao
     also: [china-propaganda]
     c: 'Mao reads the Group''s draft opinion on propaganda for the 25th anniversary of the Yan''an Talks on Literature and Art: May''s propaganda to turn on the *Talks*, with performances and commemorations; the papers to reprint the *Talks* and six other texts of Mao. Mao: to the liaison meeting to decide; if all agree, he does not object.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 9, 1967; [[w.jianguo-yilai-mao-zedong]], XIX, 66–67 (May 9, 1967; Mao''s note at 1 a.m. May 9, ''return to Chen Boda''; the opinion is the Group''s of May 8, with seven points). Made public: 2013. To check: Cultural Revolution Group, opinion on the propaganda for the 25th anniversary of the publication of Mao''s ''Talks at the Yan''an forum on literature and art'' (Guanyu jinian ''Zai Yan''an wenyi zuotanhui shang de jianghua'' fabiao ershiwu zhounian xuanchuan gongzuo de yijian 关于纪念《在延安文艺座谈会上的讲话》发表二十五周年宣传工作的意见), sent by Chen Boda May 8, 1967: seven points, among them reprints, a mass meeting May 23 and celebrations May 10–31 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 66 n.1). Names: Mao Zedong.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 9, 1967; [[w.jianguo-yilai-mao-zedong]], XIX, 66–67 (May 9, 1967; Mao''s note at 1 a.m. May 9, ''return to Chen Boda''; the opinion is the Group''s of May 8, with seven points). Made public: [[w.zedong-mao-zedong-nianpu]], VI, May 9, 1967 (2013; marking not seen). To check: Cultural Revolution Group, opinion on the propaganda for the 25th anniversary of the publication of Mao''s ''Talks at the Yan''an forum on literature and art'' (Guanyu jinian ''Zai Yan''an wenyi zuotanhui shang de jianghua'' fabiao ershiwu zhounian xuanchuan gongzuo de yijian 关于纪念《在延安文艺座谈会上的讲话》发表二十五周年宣传工作的意见), sent by Chen Boda May 8, 1967: seven points, among them reprints, a mass meeting May 23 and celebrations May 10–31 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 66 n.1). Names: Mao Zedong.'
     src:
       c: c8adead0
       rows:
@@ -1571,7 +1584,7 @@ entries:
     thread: china-bomb
     also: [testing, china-zhou]
     c: Zhou Enlai chairs the Central Special Commission to check the preparation of the hydrogen bomb air-burst test. Every link of the test is to be examined again and again for safety and success; health protection along the track of the cloud to be done thoroughly and emergency measures made ready against accident.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 148 (May 9, 1967); [[w.liu-jixian-ye-jianying-nianpu]], II, 964 (May 9, 1967; Ye Jianying 叶剑英 at the Central Special Commission 中央专委 Zhou calls on the preparations for the hydrogen bomb air-burst test). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 148 (May 9, 1967); [[w.liu-jixian-ye-jianying-nianpu]], II, 964 (May 9, 1967; Ye Jianying 叶剑英 at the Central Special Commission 中央专委 Zhou calls on the preparations for the hydrogen bomb air-burst test). Made public: [[w.liu-jixian-ye-jianying-nianpu]], II, 964 (2007; copyright page seen: no 内部发行). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-05-09.soviet-union-leadership-2
     when: May 9
@@ -1580,7 +1593,7 @@ entries:
     also: [comecon]
     c: Brezhnev works on the papers for the coming visit of the party-government delegation he is to lead to Bulgaria, 11 a.m. to 2 p.m.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 189 (May 9, 11:00–14:00; read on the page image). Made public: 2016. Names: Brezhnev.'
-    tags: [name:brezhnev-leonid, polity:ussr, polity:bulgaria]
+    tags: [name:brezhnev-leonid, polity:ussr, polity:bg]
     time_range:
       - 1967-05-09T08:00Z
       - 1967-05-09T11:00Z
@@ -1681,8 +1694,10 @@ entries:
     date: '1967-05-10'
     place: nyc
     thread: war-opposition
+    follows:
+      - cal.1967-05-10.labor
     c: 'Hotel Pierre, evening: dinner of the Citizens'' Committee for the Children of New York, with Mayor Lindsay, who leaves for another dinner; the speaker is Thurgood Marshall. The Women''s Strike for Peace chants outside. The Secret Service tells Lady Bird Johnson one woman in the audience "may arise and say ''Stop the War in Vietnam.''" It does not happen.'
-    n: '[[w.johnson-white-house-diary]], 516–17. Names: Lady Bird Johnson, Lindsay, Marshall.'
+    n: '[[w.johnson-white-house-diary]], 516–17. The order: after [[cal.1967-05-10.labor]], the diary''s order alone ([[w.johnson-white-house-diary]], 515–16, 516–17, under the day''s heading). Names: Lady Bird Johnson, Lindsay, Marshall.'
     tags: [name:johnson-lady-bird, name:lindsay-john-v, name:marshall-thurgood, city:nyc]
   - id: cal.1967-05-10.china-leadership
     when: May 10
@@ -1744,7 +1759,7 @@ entries:
     also: [comecon]
     c: Moscow, Sofia. Brezhnev leads the party-government delegation (Mazurov, Demichev, Karpova and Kuznetsov) on an official visit to Bulgaria, flying out at 8:25 a.m., Moscow time.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 189 (May 10, 8:25; landing at Sofia 11:07, the clock not stated; read on the page image). Split under R25b and R17: the workbook gives the treaty its own hour (May 12, 12:40, Moscow time), the rally and the reception their parts of that day, and the return its own day and hour (May 13, 14:55); each is now an entry. Made public: 2016. Names: Brezhnev, Mazurov, Demichev, Kuznetsov.'
-    tags: [name:brezhnev-leonid, name:mazurov-kirill-t, polity:ussr, name:demichev-pyotr-n, polity:bulgaria, name:kuznetsov-vasily-v]
+    tags: [name:brezhnev-leonid, name:mazurov-kirill-t, polity:ussr, name:demichev-pyotr-n, polity:bg, name:kuznetsov-vasily-v]
     time_zone: Europe/Moscow
   - id: cal.1967-05-11.mississippi
     when: May 11
@@ -1875,8 +1890,10 @@ entries:
     date: '1967-05-11'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-05-11.china-leadership-2
     c: 'Zhou Enlai sends Mao the Hebei military-control request and the Gansu opinions: military control of Hebei as a transition, its committee best headed by Zheng Weishan; Hebei''s leaders Liu Zihou, Yan Dakai, Li Yanbo and Lin Tie need no conclusion now;{1} for Gansu, military control for now.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 148 (under May 10, 1967); [[w.jianguo-yilai-mao-zedong]], XIX, 72–74 (May 12, 1967; Mao''s note ''Do as proposed'' (zhaoban) of May 12 on the Center''s ''several opinions on the Gansu problem'', which put the province under military control). Made public: 2020. To check: Central Committee, State Council, Military Commission, Cultural Revolution Group and All-Army Cultural Revolution Group, ''Several opinions on the Gansu problem'' (Guanyu Gansu wenti de jidian yijian 关于甘肃问题的几点意见), May 12, 1967: military control for Gansu, the provisional three-in-one organ being not yet ripe (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 73 n.1a). See [[cal.1967-05-10.china-leadership-2]]. Names: Zhou Enlai, Zheng Weishan, Liu Zihou, Yan Dakai, Li Yanbo, Lin Tie, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 148 (under May 10, 1967); [[w.jianguo-yilai-mao-zedong]], XIX, 72–74 (May 12, 1967; Mao''s note ''Do as proposed'' (zhaoban) of May 12 on the Center''s ''several opinions on the Gansu problem'', which put the province under military control). Made public: 2020. The order: after [[cal.1967-05-11.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 148–149, 148, its order on the pages). To check: Central Committee, State Council, Military Commission, Cultural Revolution Group and All-Army Cultural Revolution Group, ''Several opinions on the Gansu problem'' (Guanyu Gansu wenti de jidian yijian 关于甘肃问题的几点意见), May 12, 1967: military control for Gansu, the provisional three-in-one organ being not yet ripe (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 73 n.1a). See [[cal.1967-05-10.china-leadership-2]]. Names: Zhou Enlai, Zheng Weishan, Liu Zihou, Yan Dakai, Li Yanbo, Lin Tie, Mao Zedong.'
     src:
       c: cbb01fd7
       rows:
@@ -1897,8 +1914,11 @@ entries:
     date: '1967-05-11'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-05-11.china-leadership-2
+      - cal.1967-05-11.china-leadership-5
     c: 'Zhou Enlai, in the evening, receives the foreign affairs system''s rebel delegates and dissuades them from a mass meeting to struggle against Chen Yi: the Center does not agree; Chen is not dismissed and must work. When they press him to call Chen a "three-anti element", he protests in anger: he did not say it; there are several vice-premiers, and he will protect them one by one.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 149 (May 11, 1967, the item after); [[w.chen-yi-nianpu]], 1189 (May 11, 1967, evening to the small hours, five hours in the State Council''s conference room). Made public: 2020. Names: Zhou Enlai, Chen Yi.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 149 (May 11, 1967, the item after); [[w.chen-yi-nianpu]], 1189 (May 11, 1967, evening to the small hours, five hours in the State Council''s conference room). Made public: 2020. The order: after [[cal.1967-05-11.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 148–149, 149). The order: after [[cal.1967-05-11.china-leadership-5]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 148, 149). Names: Zhou Enlai, Chen Yi.'
     tags: [name:zhou-enlai, name:chen-yi, polity:prc, vis:only:prc]
     time_range:
       - 1967-05-11T11:00Z
@@ -2207,7 +2227,7 @@ entries:
     also: [comecon]
     c: Brezhnev and Todor Zhivkov sign the new treaty of friendship, cooperation and mutual assistance between the Soviet Union and Bulgaria, and a Soviet–Bulgarian communiqué, in the Central Committee building, 12:40 Moscow time.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 189 (May 12, 12:40, Moscow time, read on the page image). Made public: 2016. To check: the text of the treaty and the communiqué. See [[cal.1967-05-09.soviet-union-leadership]]. Names: Brezhnev, Zhivkov.'
-    tags: [name:brezhnev-leonid, name:zhivkov-todor, polity:ussr, polity:bulgaria]
+    tags: [name:brezhnev-leonid, name:zhivkov-todor, polity:ussr, polity:bg]
     time_zone: Europe/Moscow
   - id: cal.1967-05-12.soviet-union-leadership-2
     when: May 12
@@ -2219,7 +2239,7 @@ entries:
       - cal.1967-05-12.soviet-union-leadership
     c: After a short break, a mass rally of Sofia's working people; Zhivkov and Brezhnev speak.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 189 (May 12, read on the page image). Made public: 2016. See [[cal.1967-05-09.soviet-union-leadership]]. Names: Brezhnev, Zhivkov.'
-    tags: [name:brezhnev-leonid, name:zhivkov-todor, polity:ussr, polity:bulgaria]
+    tags: [name:brezhnev-leonid, name:zhivkov-todor, polity:ussr, polity:bg]
   - id: cal.1967-05-12.soviet-union-leadership-3
     when: May 12
     date: '1967-05-12'
@@ -2230,7 +2250,7 @@ entries:
       - cal.1967-05-12.soviet-union-leadership-2
     c: Sofia, evening. A reception, Brezhnev's delegation present.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 189 (May 12, "Вечером состоялся прием"; the workbook names no host or guest; read on the page image). Made public: 2016. See [[cal.1967-05-09.soviet-union-leadership]]. Names: Brezhnev.'
-    tags: [name:brezhnev-leonid, polity:ussr, polity:bulgaria]
+    tags: [name:brezhnev-leonid, polity:ussr, polity:bg]
     time_range:
       - 1967-05-12T17:00Z
       - 1967-05-12T20:00Z
@@ -2326,15 +2346,18 @@ entries:
     date: '1967-05-13'
     thread: china-wuhan
     also: [china-zhou-cr]
-    c: Zhou Enlai, for the 25th anniversary of Mao's Yan'an Talks on literature and art, directs the arts troupes of the army, navy and air force in Peking to perform jointly. Li Zuopeng and others, backing one side, work against it.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 149–150 (May 13, 1967, the item after); [[w.yang-jisheng-tiandi-fanfu]], I, 429–430 (that evening Zhou, Chen Boda, Xiao Hua and Zhang Xiuchuan 張秀川 are at the Great Hall; Zhou, not knowing Mao''s and Lin''s mind, works on both sides'' heads for a joint performance; Liu Suyuan comes and tells him Mao backs her side; Zhou stands on a chair: "do not storm the performance; to storm it again is to storm Chairman Mao''s revolutionary line!" and sends Chen Boda and Xiao Hua to the theater to stop it). Made public: 2020. To check: *Qiu Huizuo huiyilu* 《邱會作回憶錄》 (Xin shiji chubanshe 新世紀出版社, Hong Kong, 2011), 529 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 430 n.32). Split under R17: the nianpu (III, 150, read on the page image) goes on to the fight of May 13, which is [[cal.1967-05-13.china-leadership-5]], and to Zhou''s criticism of the two sides, now an entry. Names: Zhou Enlai, Li Zuopeng.'
+    follows:
+      - cal.1967-05-13.china-leadership-2
+    c: Zhou Enlai, for the 25th anniversary of Mao's Yan'an Talks on literature and art, directs the arts troupes of the army, navy and air force in Peking to perform jointly. Li Zuopeng and others, backing one side, work against it.{1} That evening Zhou, Chen Boda, Xiao Hua and Zhang Xiuchuan are at the Great Hall; not knowing Mao's and Lin's mind, Zhou works on both sides' heads for a joint performance.{2}
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 149–150 (May 13, 1967, the item after); [[w.yang-jisheng-tiandi-fanfu]], I, 429–430 (that evening Zhou, Chen Boda, Xiao Hua and Zhang Xiuchuan 張秀川 are at the Great Hall; Zhou, not knowing Mao''s and Lin''s mind, works on both sides'' heads for a joint performance; Liu Suyuan comes and tells him Mao backs her side; Zhou stands on a chair: "do not storm the performance; to storm it again is to storm Chairman Mao''s revolutionary line!" and sends Chen Boda and Xiao Hua to the theater to stop it); [[w.yang-jisheng-tiandi-fanfu]], I, 429. Made public: 2020. The order: after [[cal.1967-05-13.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 149, 149–150, its order on the pages). To check: *Qiu Huizuo huiyilu* 《邱會作回憶錄》 (Xin shiji chubanshe 新世紀出版社, Hong Kong, 2011), 529 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 430 n.32). Split under R17: the nianpu (III, 150, read on the page image) goes on to the fight of May 13, which is [[cal.1967-05-13.china-leadership-5]], and to Zhou''s criticism of the two sides, now an entry. Names: Zhou Enlai, Li Zuopeng, Chen Boda, Xiao Hua.'
     src:
-      c: be3f5f70
+      c: 1a2930ef
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 149–150: ?'
         - 'w.yang-jisheng-tiandi-fanfu I, 429–430: ?'
         - 'via w.yang-jisheng-tiandi-fanfu I, 430 n.32: ?'
-    tags: [name:zhou-enlai, name:li-zuopeng, polity:prc, vis:only:prc]
+        - 'w.yang-jisheng-tiandi-fanfu I, 429: 2'
+    tags: [name:zhou-enlai, name:li-zuopeng, polity:prc, vis:only:prc, name:chen-boda, name:xiao-hua, ok:note-substance]
   - id: cal.1967-05-13.china-leadership-4
     when: May 13
     date: '1967-05-13'
@@ -2416,7 +2439,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 at the airport to welcome Gohar Ayub Khan 古哈·阿尤布·汗, member of Pakistan's National Assembly, and his wife.
     n: '[[w.chen-yi-nianpu]], 1189. Names: Chen Yi, Ayub Khan.'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, name:ayub-khan-mohammad, ok:fields-place]
+    tags: [polity:prc, polity:pk, name:chen-yi, name:ayub-khan-mohammad, ok:fields-place]
   - id: cal.1967-05-13.soviet-union-leadership
     when: May 13
     date: '1967-05-13'
@@ -2426,7 +2449,7 @@ entries:
     also: [comecon]
     c: Brezhnev, heading the delegation, returns from Bulgaria to Moscow, Vnukovo-2 airport, 2:55 p.m., after the talks.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 189 (May 13, 14:55, read on the page image). Made public: 2016. See [[cal.1967-05-09.soviet-union-leadership]]. Names: Brezhnev.'
-    tags: [name:brezhnev-leonid, polity:ussr, polity:bulgaria]
+    tags: [name:brezhnev-leonid, polity:ussr, polity:bg]
     time_zone: Europe/Moscow
   - id: cal.1967-05-13.china-wuhan
     when: May 13
@@ -2436,9 +2459,27 @@ entries:
     also: [china-zhou-cr]
     follows:
       - cal.1967-05-13.china-leadership-5
+      - cal.1967-05-13.china-leadership-2
+      - cal.1967-05-13.china-leadership-3
     c: Zhou Enlai criticizes the two sides that took part in the armed fight.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 150 (May 13, 1967; 周恩来批评了参加武斗的两派, after the fight; read on the page image). Made public: 2020. See [[cal.1967-05-13.china-leadership-3]]; [[cal.1967-05-13.china-leadership-5]]. The order: after [[cal.1967-05-13.china-leadership-5]], the nianpu (150: the criticism is of the fight''s two sides). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 150 (May 13, 1967; 周恩来批评了参加武斗的两派, after the fight; read on the page image). Made public: 2020. The order: after [[cal.1967-05-13.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 149, 150). The order: after [[cal.1967-05-13.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 150, its order in the item). See [[cal.1967-05-13.china-leadership-3]]; [[cal.1967-05-13.china-leadership-5]]. The order: after [[cal.1967-05-13.china-leadership-5]], the nianpu (150: the criticism is of the fight''s two sides). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
+  - id: cal.1967-05-13.china-wuhan-2
+    when: May 13
+    date: '1967-05-13'
+    place: peking
+    thread: china-wuhan
+    also: [china-zhou-cr]
+    follows:
+      - cal.1967-05-13.china-leadership-6
+    c: 'Peking, the Great Hall of the People, the evening. Liu Suyuan tells Zhou Enlai that Mao backs her side. Zhou, standing on a chair: "do not storm the performance; to storm it again is to storm Chairman Mao''s revolutionary line!" He sends Chen Boda and Xiao Hua to the theater to stop it.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 429–30. The words: 5月13日晚 (I, 429). The order: after [[cal.1967-05-13.china-leadership-6]], [[w.yang-jisheng-tiandi-fanfu]], I, 430 (Liu Suyuan, from Mao''s, hurries to the Great Hall). Made public: 2016. To check: *Qiu Huizuo huiyilu* 《邱會作回憶錄》 (Beixing chubanshe 北星出版社, Hong Kong, 2011, 3rd ed.), 529 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 430 n.32). See [[cal.1967-05-13.china-leadership-3]]. Names: Zhou Enlai, Chen Boda, Xiao Hua, Mao Zedong.'
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:chen-boda, name:xiao-hua, name:mao-zedong]
+    time_range:
+      - 1967-05-13T11:00Z
+      - 1967-05-13T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1967-05-14.opinion
     when: May 14
     date: '1967-05-14'
@@ -2530,8 +2571,10 @@ entries:
     date: '1967-05-14'
     thread: china-wuhan
     also: [china-army]
+    follows:
+      - cal.1967-05-14.china-leadership-3
     c: 'For the Center''s note forwarding the Guangdong military control commission''s report of May 13 and the Hunan military district''s of May 12, Mao drafts the note to the whole army (Center, Military Commission, Cultural Revolution Group, army Cultural Revolution Group): mistakes must be mended outright, or they sink deeper and cost more in the end; do not waver; do not believe what wives and children bring from the "protect" bodies;{1} bear criticism from workers, peasants, students, soldiers and cadres, accept the good, explain the wrong; the great majority are good, the bad no more than one, two, three percent.{2} "To Zhou and Lin, the liaison meeting, issue."{3} Sent May 15.{4}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 14, 1967; [[w.jianguo-yilai-mao-zedong]], XIX, 79–81 (May 14, 1967; the note''s five points as the Center sent it; Mao''s separate note on the Hunan report, that the time (five to seven days) is too little and should be ten to fourteen; the book gives no date for the sending); [[w.mao-zedong-zhuan]], VI, ch. 76 n.43 (May 14 Mao''s comment on the reports of the Guangdong military control commission and the Hunan military district, n.43: ''you must be able to stand the criticism of workers, peasants, students, soldiers and cadres, analyze it, accept the good, explain the wrong; if it cannot be explained, put it aside for later''; ''firmly believe that the great majority of the masses are good, the bad only a very few, one, two or three percent; think so and everything is clear''). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 76). To check: Guangdong Provincial Military Control Commission, report of May 13, 1967 to the Central Committee, the Military Commission and the Cultural Revolution Group, ''The lessons of the earlier support-the-Left work and the next steps'' (Guanyu qian duan zhi zuo gongzuo de jiaoxun he xia yi bu de zuofa 关于前段支左工作的教训和下一步的做法) (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 80 n.1); Hunan Military District Party Committee, report of May 12, 1967 to the Cultural Revolution Group, the All-Army Cultural Revolution Group and the Guangzhou Military Region, on carrying out the instructions of the Guangzhou Military Region''s chiefs (conveyed by telephone May 11 by Long Shujin from Guangzhou) (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 81 n.1); Mao Zedong 毛泽东, draft comment for the note forwarding the reports of the Guangdong military control commission and the Hunan military district on left support (manuscript 手稿), May 14, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.43). Names: Mao Zedong, Zhou Enlai, Lin Biao.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 14, 1967; [[w.jianguo-yilai-mao-zedong]], XIX, 79–81 (May 14, 1967; the note''s five points as the Center sent it; Mao''s separate note on the Hunan report, that the time (five to seven days) is too little and should be ten to fourteen; the book gives no date for the sending); [[w.mao-zedong-zhuan]], VI, ch. 76 n.43 (May 14 Mao''s comment on the reports of the Guangdong military control commission and the Hunan military district, n.43: ''you must be able to stand the criticism of workers, peasants, students, soldiers and cadres, analyze it, accept the good, explain the wrong; if it cannot be explained, put it aside for later''; ''firmly believe that the great majority of the masses are good, the bad only a very few, one, two or three percent; think so and everything is clear''). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 76). The order: after [[cal.1967-05-14.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 77–78, 79–81). To check: Guangdong Provincial Military Control Commission, report of May 13, 1967 to the Central Committee, the Military Commission and the Cultural Revolution Group, ''The lessons of the earlier support-the-Left work and the next steps'' (Guanyu qian duan zhi zuo gongzuo de jiaoxun he xia yi bu de zuofa 关于前段支左工作的教训和下一步的做法) (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 80 n.1); Hunan Military District Party Committee, report of May 12, 1967 to the Cultural Revolution Group, the All-Army Cultural Revolution Group and the Guangzhou Military Region, on carrying out the instructions of the Guangzhou Military Region''s chiefs (conveyed by telephone May 11 by Long Shujin from Guangzhou) (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 81 n.1); Mao Zedong 毛泽东, draft comment for the note forwarding the reports of the Guangdong military control commission and the Hunan military district on left support (manuscript 手稿), May 14, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.43). Names: Mao Zedong, Zhou Enlai, Lin Biao.'
     src:
       c: 4767cebc
       rows:
@@ -2546,8 +2589,10 @@ entries:
     when: May 14
     date: '1967-05-14'
     thread: china-wuhan
+    follows:
+      - cal.1967-05-14.china-leadership
     c: The Peking Revolutionary Committee's important notice against armed fights, beating, smashing and looting is issued, Mao having approved it.{1}
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 148–149 (under May 11, 1967); [[w.jianguo-yilai-mao-zedong]], XIX, 77–78 (May 14, 1967; Mao''s note ''Do as proposed'' on Zhou''s draft of the important notice sent for review May 11; the notice is dated May 14, its six points are in n.1). Made public: 2020. To check: Peking Municipal Revolutionary Committee, important notice (Beijingshi geming weiyuanhui zhongyao tongzao 北京市革命委员会重要通告), draft sent to Mao by Zhou Enlai May 11, issued May 14, 1967: carry out the order to grasp revolution and promote production, argue and do not fight, no damage to state property, no leaving the city to link up (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 77 n.1). See [[cal.1967-05-11.china-leadership-2]]. Names: Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 148–149 (under May 11, 1967); [[w.jianguo-yilai-mao-zedong]], XIX, 77–78 (May 14, 1967; Mao''s note ''Do as proposed'' on Zhou''s draft of the important notice sent for review May 11; the notice is dated May 14, its six points are in n.1). Made public: 2020. The order: after [[cal.1967-05-14.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 72–74, 77–78). To check: Peking Municipal Revolutionary Committee, important notice (Beijingshi geming weiyuanhui zhongyao tongzao 北京市革命委员会重要通告), draft sent to Mao by Zhou Enlai May 11, issued May 14, 1967: carry out the order to grasp revolution and promote production, argue and do not fight, no damage to state property, no leaving the city to link up (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 77 n.1). See [[cal.1967-05-11.china-leadership-2]]. Names: Mao Zedong.'
     src:
       c: 318d58b3
       rows:
@@ -2902,7 +2947,7 @@ entries:
     also: [europe-and-the-alliance]
     c: Moscow. Brezhnev receives Fanfani, Foreign Minister of Italy, 10 to 11, Gromyko, the ambassador Ryzhov and the Italian ambassador present.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 190 (May 16). Names: Brezhnev, Gromyko, Fanfani, Ryzhov.'
-    tags: [name:brezhnev-leonid, name:gromyko-andrei, name:fanfani-amintore, polity:ussr, polity:italy, name:ryzhov]
+    tags: [name:brezhnev-leonid, name:gromyko-andrei, name:fanfani-amintore, polity:ussr, polity:it, name:ryzhov]
   - id: cal.1967-05-16.china-leadership
     when: May 16
     date: '1967-05-16'
@@ -2919,7 +2964,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao 154: 1'
         - 'w.mao-zedong-zhuan VI, ch. 76 n.40: 2, 4'
         - 'via w.mao-zedong-zhuan VI, ch.76 n.40: 2, 4'
-    tags: [name:mao-zedong, name:zhou-enlai, name:xie-fuzhi, polity:prc, polity:congo-brazzaville, vis:only:prc+congo-brazzaville@2.3.4, name:bindi]
+    tags: [name:mao-zedong, name:zhou-enlai, name:xie-fuzhi, polity:prc, polity:cg, vis:only:prc+cg@2.3.4, name:bindi]
   - id: cal.1967-05-16.china-leadership-2
     when: May 16
     date: '1967-05-16'
@@ -2933,8 +2978,10 @@ entries:
     date: '1967-05-16'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-05-16.china-leadership-2
     c: 'Zhou Enlai receives the Chongqing factions'' delegates and reads and explains the Center''s Opinions on the Chongqing Question: look ahead and stop debate; mass bodies not to seize each other''s men; respect and trust the PLA.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 150 (May 16, 1967, the item after); [[w.yang-jisheng-tiandi-fanfu]], I, 493 (the Center''s opinions on the Chongqing question, Zhongfa [67] 159 中發〔67〕159號, approved by Mao (the "red five articles"): the army that supported the left has great achievements, but in February and March wrongly backed one side and the police''s wrong arrests; the bodies wrongly banned to be cleared and the arrested freed; a Chongqing revolutionary committee preparatory group at once, Lan Yinong, deputy commissar of the 54th Army, its head, Bai Bin 白斌 his deputy). Made public: 2020. To check: the Center''s Opinions on the Chongqing Question, as issued. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 150 (May 16, 1967, the item after); [[w.yang-jisheng-tiandi-fanfu]], I, 493 (the Center''s opinions on the Chongqing question, Zhongfa [67] 159 中發〔67〕159號, approved by Mao (the "red five articles"): the army that supported the left has great achievements, but in February and March wrongly backed one side and the police''s wrong arrests; the bodies wrongly banned to be cleared and the arrested freed; a Chongqing revolutionary committee preparatory group at once, Lan Yinong, deputy commissar of the 54th Army, its head, Bai Bin 白斌 his deputy). Made public: 2020. The order: after [[cal.1967-05-16.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 150, its order on the page). To check: the Center''s Opinions on the Chongqing Question, as issued. Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-05-16.china-leadership-4
     when: May 16
@@ -2943,8 +2990,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1967-05-16.china-leadership
     c: Zhou receives Gohar Ayub Khan, second son of Pakistan's president and member of the National Assembly, and his wife in the Anhui Hall of the Great Hall of the People.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 512 (May 16, 1967; 2 p.m., Anhui Hall, Great Hall of the People); [[w.zhonghua-renmin-gongheguo-waijiao]], 154 (May 16, 1967; Gohar Ayub Khan and his wife); [[w.chen-yi-nianpu]], 1190 (May 16, 1967; Chen Yi present). Names: Zhou Enlai, Ayub Khan.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 512 (May 16, 1967; 2 p.m., Anhui Hall, Great Hall of the People); [[w.zhonghua-renmin-gongheguo-waijiao]], 154 (May 16, 1967; Gohar Ayub Khan and his wife); [[w.chen-yi-nianpu]], 1190 (May 16, 1967; Chen Yi present). The order: after [[cal.1967-05-16.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 512, its order on the page; [[w.zhonghua-renmin-gongheguo-waijiao]], 154, its order on the page). Names: Zhou Enlai, Ayub Khan.'
     src:
       c: 6c552981
       rows:
@@ -3015,9 +3064,9 @@ entries:
     when: May 16
     date: '1967-05-16'
     thread: china-foreign
-    c: Chen Yi 陈毅 receives *Yabentang* 雅本塘, secretary of Cambodia's Foreign Ministry.
+    c: Chen Yi 陈毅 receives "Yabentang" 雅本塘, secretary of Cambodia's Foreign Ministry.
     n: '[[w.chen-yi-nianpu]], 1190. The words: 晚上 (1190). Names: Chen Yi.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:kh, name:chen-yi, ok:fields-place]
     time_range:
       - 1967-05-16T11:00Z
       - 1967-05-16T14:00Z
@@ -3257,8 +3306,10 @@ entries:
     date: '1967-05-17'
     thread: china-wuhan
     also: [china-propaganda]
+    follows:
+      - cal.1967-05-17.china-leadership-2
     c: The Center notices that it will publish the May 16, 1966 Circular, and the *Renmin ribao* prints it.{1}
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 17, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 150 (May 17, 1967; the *Renmin ribao* prints the May 16 Circular; next day the *Hongqi* and *Renmin ribao* editorial "A Great Historical Document", drafted by the Cultural Revolution Group and revised by Mao); [[w.macfarquhar-maos-last-revolution]], 41 (declassified and reprinted in the *People''s Daily*, May 17, 1967); [[w.macfarquhar-maos-last-revolution]], 221 (the belated printing read by the May 16 Regiment as a sign of Zhou Enlai''s coming fall); [[w.mao-zedong-zhuan]], VI, ch. 76 (May 17 the *Renmin ribao* publishes in the open the ''May 16 Circular'' 《五一六通知》 passed a year before; the next day the Group sends Mao the joint editorial of *Hongqi* and the *Renmin ribao* written for it, ''A great historic document''; the book does not say the Center gave notice of publishing). [[w.peng-zhen-nianpu-1902]], IV, 496 (May 17, 1967; the May 16 Circular published in the papers of the whole country); [[w.pu-weihua-zalan-jiu-shijie]], 80 n.3 (the *Renmin ribao* prints the Notice with Mao''s added words in bold type); [[w.dikotter-cultural-revolution]], 232 (the circular of May 16, 1966, an inner-Party document restricted until published on May 17, 1967: other revisionists "are still trusted by us and are being trained as our successors"). To check: Zhou Enlai, remarks to the enlarged Politburo meeting, May 21, 1966, in [[w.ziliao-xuanbian]], 10–11 (cited by [[w.macfarquhar-maos-last-revolution]], 41 n.40); [[w.nianyi-da-dongluande-niandai]], 272 (cited by [[w.macfarquhar-maos-last-revolution]], 221 n.5). See [[cal.1966-05-16.china-leadership]].'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 17, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 150 (May 17, 1967; the *Renmin ribao* prints the May 16 Circular; next day the *Hongqi* and *Renmin ribao* editorial "A Great Historical Document", drafted by the Cultural Revolution Group and revised by Mao); [[w.macfarquhar-maos-last-revolution]], 41 (declassified and reprinted in the *People''s Daily*, May 17, 1967); [[w.macfarquhar-maos-last-revolution]], 221 (the belated printing read by the May 16 Regiment as a sign of Zhou Enlai''s coming fall); [[w.mao-zedong-zhuan]], VI, ch. 76 (May 17 the *Renmin ribao* publishes in the open the ''May 16 Circular'' 《五一六通知》 passed a year before; the next day the Group sends Mao the joint editorial of *Hongqi* and the *Renmin ribao* written for it, ''A great historic document''; the book does not say the Center gave notice of publishing). [[w.peng-zhen-nianpu-1902]], IV, 496 (May 17, 1967; the May 16 Circular published in the papers of the whole country); [[w.pu-weihua-zalan-jiu-shijie]], 80 n.3 (the *Renmin ribao* prints the Notice with Mao''s added words in bold type); [[w.dikotter-cultural-revolution]], 232 (the circular of May 16, 1966, an inner-Party document restricted until published on May 17, 1967: other revisionists "are still trusted by us and are being trained as our successors"). The order: after [[cal.1967-05-17.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 150, its order on the page). To check: Zhou Enlai, remarks to the enlarged Politburo meeting, May 21, 1966, in [[w.ziliao-xuanbian]], 10–11 (cited by [[w.macfarquhar-maos-last-revolution]], 41 n.40); [[w.nianyi-da-dongluande-niandai]], 272 (cited by [[w.macfarquhar-maos-last-revolution]], 221 n.5). See [[cal.1966-05-16.china-leadership]].'
     src:
       c: d33828b1
       rows:
@@ -3309,8 +3360,10 @@ entries:
     date: '1967-05-17'
     place: peking
     thread: china-wuhan
+    follows:
+      - cal.1967-05-17.china-leadership
     c: The *Beijing ribao* 北京日报 prints the editorial "Down with Peng Zhen!" 《打倒彭真!》.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 496. See [[cal.1967-05-17.china-leadership]]. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 496. The order: after [[cal.1967-05-17.china-leadership]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 496, its order in the item). See [[cal.1967-05-17.china-leadership]]. Names: Peng Zhen.'
     src:
       c: 519609a3
       rows:
@@ -3320,9 +3373,9 @@ entries:
     when: May 17
     date: '1967-05-17'
     thread: china-foreign
-    c: Chen Yi 陈毅 at the reception of *Ao'ergao* 奥尔高, Norway's Ambassador, for Norway's Constitution Day.
+    c: Chen Yi 陈毅 at the reception of "Ao'ergao" 奥尔高, Norway's Ambassador, for Norway's Constitution Day.
     n: '[[w.chen-yi-nianpu]], 1190. Names: Chen Yi.'
-    tags: [polity:prc, polity:norway, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:no, name:chen-yi, ok:fields-place]
   - id: cal.1967-05-17.china
     when: May 17
     date: '1967-05-17'
@@ -3535,8 +3588,11 @@ entries:
     when: May 18
     date: '1967-05-18'
     thread: china-wuhan
+    follows:
+      - cal.1967-05-18.china-leadership-5
+      - cal.1967-05-18.china-leadership-4
     c: 'Jiang Qing forwards to Lin Biao, Zhou Enlai and Kang Sheng a notice faked by the Kuomintang in 1932 papers, "the Wuhao and others leave the Communist Party," which Nankai University''s rebels found, with a letter: they had found an anti-Communist notice headed by Wuhao (Zhou xx) and wanted to talk. May 19 Zhou notes on her letter: forged by the enemy; writes Mao with a chronology of 1931–32; the forgeries were made after he left for Jiangxi. Mao: "To the Group: read and file."'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 18, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 151 (May 18, 1967; Jiang Qing sends Lin Biao, Zhou and Kang Sheng the "Wu Hao and others leave the Communist Party" notice that Nankai University rebels found in a pre-1949 Kuomintang paper, saying the notice was headed by Wu Hao (Zhou), and asks to see him); [[w.jian-zhou-enlai]], 573 (Nankai University Red Guards find "Wu Hao''s Statement on Splitting with the Communist Party," *Shenbao*, late February 1932, Wu Hao an alias of Zhou''s, and give it to the Group as evidence "Zhou is a traitor"; Jiang Qing passes it to Zhou); [[w.dikotter-cultural-revolution]], 159–160 n.28 (rebels in Tianjin unearth a newspaper article of the early 1930s claiming that Zhou had resigned from the Party, and send it to Mao through Jiang Qing, who demands a full confession). Made public: 2013. To check: [[w.zhou-enlai-nianpu-1949]], III, 154 (cited by [[w.jian-zhou-enlai]], 573 n.32); Gao Wenqian, *Zhou Enlai: The Last Perfect Revolutionary* (2007), 169–170 (cited by [[w.dikotter-cultural-revolution]], 160 n.28a); Jin Chongji, ed., *Zhou Enlai zhuan* (as cited, 1989), 1732–1734 (cited by [[w.dikotter-cultural-revolution]], 160 n.28b); Barbara Barnouin and Yu Changgen, *Zhou Enlai: A Political Life* (2009), 236–237 (cited by [[w.dikotter-cultural-revolution]], 160 n.28c). Names: Jiang Qing, Lin Biao, Zhou Enlai, Kang Sheng, Mao Zedong.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 18, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 151 (May 18, 1967; Jiang Qing sends Lin Biao, Zhou and Kang Sheng the "Wu Hao and others leave the Communist Party" notice that Nankai University rebels found in a pre-1949 Kuomintang paper, saying the notice was headed by Wu Hao (Zhou), and asks to see him); [[w.jian-zhou-enlai]], 573 (Nankai University Red Guards find "Wu Hao''s Statement on Splitting with the Communist Party," *Shenbao*, late February 1932, Wu Hao an alias of Zhou''s, and give it to the Group as evidence "Zhou is a traitor"; Jiang Qing passes it to Zhou); [[w.dikotter-cultural-revolution]], 159–160 n.28 (rebels in Tianjin unearth a newspaper article of the early 1930s claiming that Zhou had resigned from the Party, and send it to Mao through Jiang Qing, who demands a full confession). Made public: Jin Chongji, ed., *Zhou Enlai zhuan* (1989), 1732–1734 (marking not seen; cited by [[w.dikotter-cultural-revolution]], 160 n.28b). The order: after [[cal.1967-05-18.china-leadership-5]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 150, 151). The order: after [[cal.1967-05-18.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 151, its order on the page). To check: [[w.zhou-enlai-nianpu-1949]], III, 154 (cited by [[w.jian-zhou-enlai]], 573 n.32); Gao Wenqian, *Zhou Enlai: The Last Perfect Revolutionary* (2007), 169–170 (cited by [[w.dikotter-cultural-revolution]], 160 n.28a); Jin Chongji, ed., *Zhou Enlai zhuan* (as cited, 1989), 1732–1734 (cited by [[w.dikotter-cultural-revolution]], 160 n.28b); Barbara Barnouin and Yu Changgen, *Zhou Enlai: A Political Life* (2009), 236–237 (cited by [[w.dikotter-cultural-revolution]], 160 n.28c). Names: Jiang Qing, Lin Biao, Zhou Enlai, Kang Sheng, Mao Zedong. Check: Dikötter (160 n.28) gives Jin''s *Zhou Enlai zhuan* as the volume of 1898–1949 (1989), at pp. 1732–34; whether that volume prints the act of 1967; if not, Made public: [[w.zhou-enlai-nianpu-1949]], III, 154 (1997; marking not seen; cited by [[w.jian-zhou-enlai]], 573 n.32).'
     src:
       c: d14d64b6
       rows:
@@ -3554,14 +3610,16 @@ entries:
     thread: china-wuhan
     also: [china-zhou-cr]
     c: Zhou Enlai, receiving the Economic Relations Commission's rebels, says Fang Yi's going abroad was approved by the Center.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 150 (under May 16, 1967). Made public: 2020. See [[cal.1967-05-16.china-leadership-2]]. Names: Zhou Enlai, Fang Yi.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 150 (under May 16, 1967). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 150 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). See [[cal.1967-05-16.china-leadership-2]]. Names: Zhou Enlai, Fang Yi. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:fang-yi]
   - id: cal.1967-05-18.china-leadership-3
     when: May 18
     date: '1967-05-18'
     thread: china-zhou
+    follows:
+      - cal.1967-05-18.china-leadership-5
     c: Zhou Enlai convenes the State Council's business group.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 151 (May 18, 1967). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 151 (May 18, 1967). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 151 (2020; copyright page seen: no 内部 mark). The order: after [[cal.1967-05-18.china-leadership-5]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 150, 151). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-05-18.china-leadership-4
     when: May 18
@@ -3569,8 +3627,11 @@ entries:
     place: peking
     thread: china-wuhan
     also: [china-zhou-cr, china-army]
+    follows:
+      - cal.1967-05-18.china-leadership-5
+      - cal.1967-05-18.china-leadership-3
     c: 'Zhou Enlai receives people from Inner Mongolia in Peking and the delegates of the Inner Mongolia Military Region''s guard battalion. To the battalion: the army is the pillar of the dictatorship of the proletariat and must stay steady, not leave at once like students; no red armbands, no linking up with mass bodies; organizations across trades to dissolve.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 151 (May 18, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 151 (May 18, 1967, the item after). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 151 (2020; copyright page seen: no 内部 mark). The order: after [[cal.1967-05-18.china-leadership-5]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 150, 151). The order: after [[cal.1967-05-18.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 151, its order on the page). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-05-18.china-leadership-6
     when: May 18
@@ -3595,8 +3656,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1967-05-18.china-leadership-6
     c: Zhou receives Savimbi (萨文比), chairman of the Angolan National Union for the Total Independence of Angola, in the Fujian Hall of the Great Hall of the People.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 512 (May 18, 1967; 3 p.m., Fujian Hall, Great Hall of the People). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 512 (May 18, 1967; 3 p.m., Fujian Hall, Great Hall of the People). The order: after [[cal.1967-05-18.china-leadership-6]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 512, its order on the page). Names: Zhou Enlai.'
     src:
       c: 7e37ef44
       rows:
@@ -3917,8 +3980,10 @@ entries:
     date: '1967-05-19'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-05-19.china-leadership-2
     c: 'Zhou Enlai receives the Railways Ministry rebels. To a proposal to smash the Ministry''s business supervision group: "you go too fast to principle"; "I announce military control of the Railways Ministry; if you storm again you will be dealt with as under military control."'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 151 (May 19, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 151 (May 19, 1967, the item after). Made public: 2020. The order: after [[cal.1967-05-19.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 151, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-05-19.vietnam-hanoi
     when: May 19
@@ -4182,8 +4247,10 @@ entries:
     date: '1967-05-21'
     thread: china-wuhan
     also: [china-zhou-cr, china-army]
+    follows:
+      - cal.1967-05-21.china-leadership
     c: 'Zhou Enlai, after talking with the heads of the Inner Mongolia committee and Military Region, attends the enlarged meeting of the Military Commission''s Standing Committee, which makes its five-point decision on Inner Mongolia: all Inner Mongolians in Peking back by May 24; the Region''s organs and troops to have positive education only, no "four bigs" or fighting groups; defiers punished; no part in armed fights; support the Left, educate the conservatives.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 152 (May 21, 1967, the item after); [[w.liu-jixian-ye-jianying-nianpu]], II, 964–965 (May 21, 1967; Ye Jianying 叶剑英 at the enlarged meeting of the Military Commission''s Standing Committee, Zhou attending, which makes the five-point decision on Inner Mongolia 内蒙古; on the 22nd the Inner Mongolia Military Region issues it as five orders). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 152 (May 21, 1967, the item after); [[w.liu-jixian-ye-jianying-nianpu]], II, 964–965 (May 21, 1967; Ye Jianying 叶剑英 at the enlarged meeting of the Military Commission''s Standing Committee, Zhou attending, which makes the five-point decision on Inner Mongolia 内蒙古; on the 22nd the Inner Mongolia Military Region issues it as five orders). Made public: 2020. The order: after [[cal.1967-05-21.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 151, 152). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-05-21.china
     when: May 21
@@ -4196,14 +4263,16 @@ entries:
       c: 1c7d9461
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 154: all'
-    tags: [polity:prc, polity:mongolia, name:han-nianlong]
+    tags: [polity:prc, polity:mn, name:han-nianlong]
   - id: cal.1967-05-21.china-2
     when: May 21
     date: '1967-05-21'
     thread: china
     also: [vietnam-hanoi]
+    follows:
+      - cal.1967-05-21.china
     c: The Foreign Ministry's statement condemns the U.S. aircraft's continued bombing of Hanoi and firmly backs the stern stand in the Vietnamese Foreign Ministry's statement of May 19.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 154 (May 21, 1967).'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 154 (May 21, 1967). The order: after [[cal.1967-05-21.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 154, its order on the page).'
     src:
       c: 5210907b
       rows:
@@ -4367,16 +4436,18 @@ entries:
   - id: cal.1967-05-22.soviet-union-leadership
     when: May 22–23
     date: '1967-05-22'
+    time: 1967-05-22T13:00Z
     place: moscow
     thread: soviet-union-leadership
     also: [berlin-and-vienna]
-    c: 'Moscow. Brezhnev receives a delegation of the German Communist party, banned in the Federal Republic, under Max Reimann. His notes: the Soviet "firm position" has dispelled illusions in West Germany; Bonn''s policy unchanged in substance, the Social Democrats brought in as its support; the unions, the workers and the intelligentsia against the emergency laws; a firm line against the Kiesinger government; neo-Nazi influence to be watched, a difference between Brandt and Wehner.'
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 214–17 (№ 56, "Рабочие записи... во время встречи с делегацией ЦК Компартии Германии во главе с М. Рейманом" (notes during the meeting with the delegation of the German Communist party under M. Reimann), May 22–23), 282 nn.180–186 (the editors: the SED congress, the Karlovy Vary conference of Apr. 24–26, the emergency laws, Romania the exception to the firm position). [[w.brezhnev-rabochie-i-dnevnikovye]], II, 191 (the secretaries'' record, May 22–23: Brezhnev receives the KPD delegation under Reimann May 22 from 4 p.m., Suslov, Ponomarev and Belyakov taking part, and again May 23, 10 to 12:30, in the Politburo''s meeting hall). Made public: 2016. To check: the German record. Names: Reimann, Brezhnev, Kiesinger, Brandt, Wehner.'
+    c: 'Moscow. Brezhnev receives a delegation of the German Communist party, banned in the Federal Republic, under Max Reimann. His notes: the Soviet "firm position" has dispelled illusions in West Germany; Bonn''s policy unchanged in substance, the Social Democrats brought in as its support; the unions, the workers and the intelligentsia against the emergency laws; a firm line against the Kiesinger government; neo-Nazi influence to be watched, a difference between Brandt and Wehner.{1} The secretaries'' record: Brezhnev receives them May 22 from 4 p.m., Suslov, Ponomarev and Belyakov taking part; the talks continue May 23, 10:30 to 12:30, in the Politburo''s meeting hall, Suslov and Ponomarev taking part.{2}'
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], I, 214–17 (№ 56, "Рабочие записи... во время встречи с делегацией ЦК Компартии Германии во главе с М. Рейманом" (notes during the meeting with the delegation of the German Communist party under M. Reimann), May 22–23), 282 nn.180–186 (the editors: the SED congress, the Karlovy Vary conference of Apr. 24–26, the emergency laws, Romania the exception to the firm position). [[w.brezhnev-rabochie-i-dnevnikovye]], II, 191 (the secretaries'' record, May 22–23: Brezhnev receives the KPD delegation under Reimann May 22 from 4 p.m., Suslov, Ponomarev and Belyakov taking part, and again May 23, 10:30 to 12:30, in the Politburo''s meeting hall); [[w.brezhnev-rabochie-i-dnevnikovye]], II, 191. Made public: 2016. To check: the German record. The time is the first day''s. Names: Reimann, Brezhnev, Kiesinger, Brandt, Wehner, Suslov, Ponomarev.'
     src:
-      c: 30ccc477
+      c: 39b8122d
       rows:
-        - 'w.brezhnev-rabochie-i-dnevnikovye II, 191: ?'
-    tags: [polity:ussr, name:brezhnev-leonid, name:brandt-willy, name:reimann-max, name:kiesinger-kurt-georg, name:wehner-herbert, vis:only:ussr]
+        - 'w.brezhnev-rabochie-i-dnevnikovye II, 191: 2'
+    tags: [polity:ussr, name:brezhnev-leonid, name:brandt-willy, name:reimann-max, name:kiesinger-kurt-georg, name:wehner-herbert, vis:only:ussr, name:suslov-mikhail-a, name:ponomarev-boris-n, ok:note-substance]
+    time_zone: Europe/Moscow
   - id: cal.1967-05-22.china-leadership
     when: May 22
     date: '1967-05-22'
@@ -4408,8 +4479,10 @@ entries:
     date: '1967-05-22'
     thread: china-wuhan
     also: [europe-and-the-alliance-britain]
+    follows:
+      - cal.1967-05-22.china-leadership-2
     c: Luo Guibo summons the British chargé, Hopson, and strongly protests the Hong Kong British authorities' persecution of the Chinese there, and asks the British government for a prompt reply to the Foreign Ministry's statement. He also announces the Chinese government's decision to cancel the arrangement under which the British office posts to Shanghai an officer for matters of overseas British subjects, and orders Mr. Hewitt to leave Shanghai within 48 hours.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 155 (May 22, 1967). Check: the officer''s name and post, from the Chinese 侯卫德. Names: Luo Guibo.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 155 (May 22, 1967). Check: the officer''s name and post, from the Chinese 侯卫德. The order: after [[cal.1967-05-22.china-leadership-2]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 154–155, 155). Names: Luo Guibo.'
     src:
       c: 887be79c
       rows:
@@ -4536,10 +4609,10 @@ entries:
     date: '1967-05-23'
     place: washington
     thread: middle-east-six-day-war
-    c: 'Rusk with Foreign Relations, a long session on the Middle East.{1} Johnson determined to avoid a clash with the Soviet Union and to see the crisis settled in peace.{2} By Rusk''s account to the British the next day: all agree the United States cannot stay out and the Arabs cannot drive Israel into the sea; any action multilateral, the United Nations used to the full.{3}'
-    n: '[113 Cong. Rec. 13,788](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt10/pdf/GPO-CRECB-1967-pt10-8-1.pdf#page=104) (1967) (Clark, Senate, May 24, 1967: "yesterday ... after a long session in the Foreign Relations Committee of the Senate with Secretary of State Dean Rusk"). The session was in the morning: Lausche and Clark in the Senate that day, "this morning" ([113 Cong. Rec. 13,480–81](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt10/pdf/GPO-CRECB-1967-pt10-7-1.pdf#page=23) (1967)); Morse, May 24, "yesterday morning" (13,789). [Daily Digest, D249](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt29/pdf/GPO-CRECB-1967-pt29-1.pdf#page=247) (the committee''s executive meeting with Rusk; no hour). [FRUS 1964–68, XIX, doc. 53](https://history.state.gov/historicaldocuments/frus1964-68v19/d53) (Rusk to Thomson, May 24). [[w.woods-j-william-fulbright-vietnam]], 151 (Rusk to Fulbright and the other leaders; Johnson''s aim); [[w.gibbons-u-s-government-and]], IV, 680 (in executive session, at Fulbright''s request for a hearing; the Middle East dominates). Check: Woods has the leaders called to the State Department. To check: Fulbright to Irma Jennings, May 22, 1967, Fulbright Papers (SPF), series 48:18, box 52:2, University of Arkansas (cited by [[w.woods-j-william-fulbright-vietnam]], 151 n.3). See [[cal.1967-05-22.middle-east]]. Names: Rusk, Johnson, Clark, Fulbright.'
+    c: 'Rusk with Foreign Relations, a long session on the Middle East.{1} Johnson determined to avoid a clash with the Soviet Union and to see the crisis settled in peace.{2} By Rusk''s account to the British the next day: all agree the United States cannot stay out and the Arabs cannot drive Israel into the sea; any action multilateral, the United Nations used to the full.{3} An executive session, as Rusk had offered in place of the public hearing Fulbright asked for.{4}'
+    n: '[113 Cong. Rec. 13,788](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt10/pdf/GPO-CRECB-1967-pt10-8-1.pdf#page=104) (1967) (Clark, Senate, May 24, 1967: "yesterday ... after a long session in the Foreign Relations Committee of the Senate with Secretary of State Dean Rusk"). The session was in the morning: Lausche and Clark in the Senate that day, "this morning" ([113 Cong. Rec. 13,480–81](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt10/pdf/GPO-CRECB-1967-pt10-7-1.pdf#page=23) (1967)); Morse, May 24, "yesterday morning" (13,789). [Daily Digest, D249](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt29/pdf/GPO-CRECB-1967-pt29-1.pdf#page=247) (the committee''s executive meeting with Rusk; no hour). [FRUS 1964–68, XIX, doc. 53](https://history.state.gov/historicaldocuments/frus1964-68v19/d53) (Rusk to Thomson, May 24). [[w.woods-j-william-fulbright-vietnam]], 151 (Rusk to Fulbright and the other leaders; Johnson''s aim); [[w.gibbons-u-s-government-and]], IV, 680 (in executive session, at Fulbright''s request for a hearing; the Middle East dominates); [[w.gibbons-u-s-government-and]], IV, 680. Check: Woods has the leaders called to the State Department. To check: Fulbright to Irma Jennings, May 22, 1967, Fulbright Papers (SPF), series 48:18, box 52:2, University of Arkansas (cited by [[w.woods-j-william-fulbright-vietnam]], 151 n.3). See [[cal.1967-05-22.middle-east]]. Names: Rusk, Johnson, Clark, Fulbright.'
     src:
-      c: d3bc77c8
+      c: ad7efe33
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt10/pdf/GPO-CRECB-1967-pt10-8-1.pdf#page=104: 1, 2, 3'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v19/d53: 1, 2, 3'
@@ -4549,8 +4622,8 @@ entries:
         - 'w.woods-j-william-fulbright-vietnam 151: 1, 2'
         - 'via x.1967-05-22.fulbright-to-irma-jennings: 1, 2'
         - 'via x.1967-05-24.clark-senate-crisis-middle-east: 1'
-        - 'w.gibbons-u-s-government-and IV, 680: 1'
-    tags: [name:rusk-dean, name:johnson-lyndon-b, name:clark-joseph-s, name:fulbright-j-william]
+        - 'w.gibbons-u-s-government-and IV, 680: 1, 4'
+    tags: [name:rusk-dean, name:johnson-lyndon-b, name:clark-joseph-s, name:fulbright-j-william, ok:note-substance]
     time_range:
       - 1967-05-23T10:00Z
       - 1967-05-23T16:00Z
@@ -4894,7 +4967,7 @@ entries:
       rows:
         - 'w.macfarquhar-maos-last-revolution 224–225: all'
         - 'via x.undated.hewitt-to-hopson-dispatch-on-the-shanghai-consulate-fco-21-33: all'
-    tags: [polity:prc, polity:uk, polity:poland]
+    tags: [polity:prc, polity:uk, polity:pl]
   - id: cal.1967-05-24.china
     when: May 24
     date: '1967-05-24'
@@ -4917,6 +4990,16 @@ entries:
     c: Peking 北京. The *Renmin ribao* 《人民日报》 prints "Chairman Mao's Talks at the Yan'an Forum on Literature and Art are the program for building the proletarian cultural army" 《毛主席〈在延安文艺座谈会上的讲话〉是无产阶级文化大军的建军纲领》, by the nianpu's note Qi Benyu's 戚本禹, the first criticism of Peng Dehuai 彭德怀 by name in public.
     n: '[[w.peng-dehuai-nianpu]], 805. The nianpu gives it as Qi Benyu''s 戚本禹 (805 n.1). Names: Peng Dehuai, Mao Zedong, Qi Benyu.'
     tags: [polity:prc, name:peng-dehuai, name:mao-zedong, name:qi-benyu]
+  - id: cal.1967-05-24.middle-east-six-day-war-3
+    when: May 24
+    date: '1967-05-24'
+    time: 1967-05-24T15:00Z
+    place: washington
+    thread: middle-east-six-day-war
+    c: 'The State Department, 11 to 11:40 a.m. George Thomson, the British Minister of State for Foreign Affairs, to Rusk: the Cabinet''s decisions of the night before, a maritime declaration and a probing escort through the Strait of Tiran backed in the Eastern Mediterranean. Rusk: Congress must be with us before any shooting; his long session with Foreign Relations the day before; the two staffs to work out a plan with as many countries as possible.'
+    n: '[FRUS 1964–68, XIX, doc. 53](https://history.state.gov/historicaldocuments/frus1964-68v19/d53) (the time from Rusk''s Appointment Book, by the source note). See [[cal.1967-05-23.middle-east-six-day-war]]. Names: Rusk.'
+    tags: [name:rusk-dean]
+    time_zone: America/New_York
   - id: cal.1967-05-25.program
     when: May 25
     date: '1967-05-25'
@@ -5065,15 +5148,17 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 152: ?'
         - 'w.zhou-enlai-waijiao-huodong 512: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 155: 1'
-    tags: [name:zhou-enlai, polity:prc, vis:only:prc+japan]
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc+jp]
     time_zone: Asia/Shanghai
   - id: cal.1967-05-25.china-leadership-2
     when: May 25
     date: '1967-05-25'
     thread: china-zhou
     also: [china-army]
+    follows:
+      - cal.1967-05-25.china-leadership
     c: Zhou Enlai orders the arrest of those who beat the Inner Mongolia Military Region's heads at the meeting on Inner Mongolia in the CPPCC auditorium on the 24th, and goes to Mao's to report on Inner Mongolia.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 152 (May 25, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 152 (May 25, 1967, the item after). Made public: 2020. The order: after [[cal.1967-05-25.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 152, its order on the page). Names: Zhou Enlai, Mao Zedong.'
     tags: [name:zhou-enlai, name:mao-zedong, polity:prc, vis:only:prc]
   - id: cal.1967-05-25.china-leadership-3
     when: May 25
@@ -5282,7 +5367,7 @@ entries:
     thread: china-zhou
     also: [china-propaganda]
     c: 'Zhou Enlai receives members of the Academy of Sciences'' "Power-Seizing Committee" and some cadres: Guo Moruo is to be brought into the three-in-one. Told that the liaison men headed by Liu Xiyao are a work group in disguise and should be downed: "it does not fit the facts; I cannot agree in any case; that is no fear, many shout down with."'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 153 (May 26, 1967). Made public: 2020. Names: Zhou Enlai, Guo Moruo, Liu Xiyao.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 153 (May 26, 1967). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 153 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai, Guo Moruo, Liu Xiyao. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:guo-moruo, name:liu-xiyao]
   - id: cal.1967-05-26.china-leadership-3
     when: May 26
@@ -5291,9 +5376,14 @@ entries:
     also: [china-army]
     follows:
       - cal.1967-05-26.china-leadership-2
-    c: 'Zhou Enlai receives the Hohhot mass bodies'' delegates and announces the Military Commission''s five-point decision on Inner Mongolia. Not to quarrel and not work over a difference of view: grasp revolution, production, work and war preparation. As to criticizing Ulanhu, no hurry to seize him back; the time has not come; there is a nationality question too.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 153 (May 26, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 182 (Zhou, Kang Sheng and Wang Li, to agitated rebels and PLA officers from Inner Mongolia: Zhou, "If someone is already dead, then you should not go too far in your attempts to determine [who was responsible]"; Kang Sheng, refrain for now from deciding who deserved to die and who died in vain; Wang Li, it is "inevitable that people will die in the course of a revolution"). Made public: 2020. Check: the book names Kang Sheng and Wang Li as speaking at the same conversation; the entry holds Zhou only. The order: after [[cal.1967-05-26.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 153). To check: [[w.zhongyang-guanyu-chuli-neimeng]], II, 67 (cited by [[w.macfarquhar-maos-last-revolution]], 182 n.75). Names: Zhou Enlai, Ulanhu.'
-    tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:ulanhu]
+    c: 'Zhou Enlai receives the Hohhot mass bodies'' delegates and announces the Military Commission''s five-point decision on Inner Mongolia. Not to quarrel and not work over a difference of view: grasp revolution, production, work and war preparation. As to criticizing Ulanhu, no hurry to seize him back; the time has not come; there is a nationality question too.{1} By MacFarquhar, to the Inner Mongolian rebels and officers Zhou says: "If someone is already dead, then you should not go too far in your attempts to determine [who was responsible]"; Kang Sheng: refrain for now from deciding "who deserved to die and who died in vain"; Wang Li: it is "inevitable that people will die in the course of a revolution."{2}'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 153 (May 26, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 182 (Zhou, Kang Sheng and Wang Li, to agitated rebels and PLA officers from Inner Mongolia: Zhou, "If someone is already dead, then you should not go too far in your attempts to determine [who was responsible]"; Kang Sheng, refrain for now from deciding who deserved to die and who died in vain; Wang Li, it is "inevitable that people will die in the course of a revolution"); [[w.macfarquhar-maos-last-revolution]], 182. Made public: the reception and the five-point decision, [[w.zhou-enlai-nianpu-1949-2020]], III, 153 (2020; copyright page seen: no 内部 mark); the words of Zhou, Kang Sheng and Wang Li, [[w.macfarquhar-maos-last-revolution]], 182 (2006). Circulated in China: [[w.zhongyang-guanyu-chuli-neimeng]], II, 67 (1967; a compilation of the Center''s decision and central leaders'' speeches on Inner Mongolia, Huhehot, its compiler not named; cited by [[w.macfarquhar-maos-last-revolution]], 182 n.75). Check: the book names Kang Sheng and Wang Li as speaking at the same conversation; the entry holds Zhou only. The order: after [[cal.1967-05-26.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 153). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition); [[w.zhongyang-guanyu-chuli-neimeng]], II, 67 (cited by [[w.macfarquhar-maos-last-revolution]], 182 n.75). Names: Zhou Enlai, Ulanhu, Kang Sheng, Wang Li. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
+    src:
+      c: 4b5cad4a
+      rows:
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 153: ?'
+        - 'w.macfarquhar-maos-last-revolution 182: 2'
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:ulanhu, name:kang-sheng, name:wang-li, ok:note-substance]
   - id: cal.1967-05-26.china-leadership-4
     when: May 26
     date: '1967-05-26'
@@ -5302,7 +5392,7 @@ entries:
     follows:
       - cal.1967-05-26.china-leadership-3
     c: 'Zhou Enlai, on Wang Enmao''s report that the masses at Urumqi''s Liudaogou coal mine and Yuhuliang power plant have fought two days and cannot be dissuaded: the plant is under military control and no armed fight is allowed between the two sides; send unarmed troops to separate them and work among the masses, but no hurry to arrest. He wires the Yuhuliang plant to cooperate with the Xinjiang Military Region, stop the fight, and bring the workers back to their posts so the plant keeps generating.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 153 (May 26, 1967, the item after). Made public: 2020. The order: after [[cal.1967-05-26.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 153). Names: Zhou Enlai, Wang Enmao.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 153 (May 26, 1967, the item after). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 153 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). The order: after [[cal.1967-05-26.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 153). Names: Zhou Enlai, Wang Enmao. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:wang-enmao]
   - id: cal.1967-05-26.china-leadership-6
     when: May 26
@@ -5327,7 +5417,7 @@ entries:
     also: [south-asia, china-army]
     c: Chen Yi 陈毅 at the Ministry of Defense's banquet for Vice-Admiral Afzal Rahman Khan 阿夫扎尔·拉赫曼·汗, Pakistan's Minister of Defense, and Yusuf 优素福, its foreign secretary.
     n: '[[w.chen-yi-nianpu]], 1190. The words: 晚上 (1190). Names: Chen Yi.'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:pk, name:chen-yi, ok:fields-place]
     time_range:
       - 1967-05-26T11:00Z
       - 1967-05-26T14:00Z
@@ -5442,8 +5532,10 @@ entries:
     date: '1967-05-27'
     thread: china-wuhan
     also: [china-zhou-cr, china-army]
+    follows:
+      - cal.1967-05-27.china-leadership-2
     c: Zhou Enlai chairs the Center's liaison meeting, which adopts the Decision of the Center, State Council, Military Commission and Cultural Revolution Group on Military Control of the State Council's Departments (a trial draft).
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 153 (May 27, 1967); [[w.liu-jixian-ye-jianying-nianpu]], II, 965 (May 27, 1967; evening; Ye Jianying 叶剑英 at the liaison meeting Zhou chairs, which passes the trial draft decision on military control of the State Council''s ministries and commissions). Made public: 2007 ([[w.liu-jixian-ye-jianying-nianpu]], II, 965). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 153 (May 27, 1967); [[w.liu-jixian-ye-jianying-nianpu]], II, 965 (May 27, 1967; evening; Ye Jianying 叶剑英 at the liaison meeting Zhou chairs, which passes the trial draft decision on military control of the State Council''s ministries and commissions). Made public: 2007 ([[w.liu-jixian-ye-jianying-nianpu]], II, 965). The order: after [[cal.1967-05-27.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 152, 153). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
     time_range:
       - 1967-05-27T11:00Z
@@ -5461,20 +5553,23 @@ entries:
       c: aafb6a32
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 155: all'
-    tags: [polity:prc, polity:syria, polity:uar, polity:us]
+    tags: [polity:prc, polity:sy, polity:uar, polity:us]
   - id: cal.1967-05-27.china-leadership-4
     when: May 27
     date: '1967-05-27'
     thread: china-foreign
     also: [middle-east]
+    follows:
+      - cal.1967-05-27.china
+      - cal.1967-05-27.china-leadership-5
     c: The same day Chen Yi, for Zhou, receives together the ambassadors of the UAR, Algeria, Syria, Iraq and Yemen, the chargé d'affaires of Morocco's embassy and the deputy director of the PLO's Beijing office, and restates that the Chinese people are for ever the Arab people's comrades-in-arms against imperialism.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 156 (May 27, 1967); [[w.chen-yi-nianpu]], 1190–1191 (May 27, 1967, evening; for Zhou, Chen Yi receives Imam, Sahli 萨赫利 of Algeria, Sadiq of Syria, 拉希德 of Iraq, Morocco''s chargé 阿洛伊 and 加尔布 of the PLO''s Peking office). Names: Chen Yi, Zhou Enlai.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 156 (May 27, 1967); [[w.chen-yi-nianpu]], 1190–1191 (May 27, 1967, evening; for Zhou, Chen Yi receives Imam, Sahli 萨赫利 of Algeria, Sadiq of Syria, 拉希德 of Iraq, Morocco''s chargé 阿洛伊 and 加尔布 of the PLO''s Peking office). The order: after [[cal.1967-05-27.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 155, 156). The order: after [[cal.1967-05-27.china-leadership-5]], the printed order alone ([[w.chen-yi-nianpu]], 1190, 1190–1191, its order on the pages). Names: Chen Yi, Zhou Enlai.'
     src:
       c: 5fe2a6a9
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 156: all'
         - 'w.chen-yi-nianpu 1190–1191: ?'
-    tags: [polity:prc, polity:uar, polity:algeria, polity:syria, polity:iraq, polity:yemen, polity:morocco, name:chen-yi, name:zhou-enlai]
+    tags: [polity:prc, polity:uar, polity:dz, polity:sy, polity:iq, polity:ye, polity:ma, name:chen-yi, name:zhou-enlai]
     time_range:
       - 1967-05-27T11:00Z
       - 1967-05-27T14:00Z
@@ -5485,14 +5580,16 @@ entries:
     date: '1967-05-27'
     thread: china-foreign
     also: [vietnam-hanoi]
+    follows:
+      - cal.1967-05-27.china
     c: 'Chen Yi, at the National Day reception of Afghanistan''s ambassador, Suhail: the Chinese government and people are watching Vietnam closely and will take every needed action to support the Vietnamese war against the U.S. He strongly condemns the U.S. for using Israel to make heavy disaster for the Palestinians and for armed aggression and subversion against Syria and other Arab states.'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 156 (May 27, 1967); [[w.chen-yi-nianpu]], 1190 (May 27, 1967, evening; the speech condemns the British repression of the compatriots in Hong Kong, which China cannot sit by). Names: Chen Yi.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 156 (May 27, 1967); [[w.chen-yi-nianpu]], 1190 (May 27, 1967, evening; the speech condemns the British repression of the compatriots in Hong Kong, which China cannot sit by). The order: after [[cal.1967-05-27.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 155, 156). Names: Chen Yi.'
     src:
       c: 6704f167
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 156: all'
         - 'w.chen-yi-nianpu 1190: ?'
-    tags: [polity:prc, polity:afghanistan, polity:us, name:chen-yi]
+    tags: [polity:prc, polity:af, polity:us, name:chen-yi]
     time_range:
       - 1967-05-27T11:00Z
       - 1967-05-27T14:00Z
@@ -5503,13 +5600,16 @@ entries:
     date: '1967-05-27'
     thread: china
     also: [soviet-union]
+    follows:
+      - cal.1967-05-27.china
+      - cal.1967-05-27.china-leadership-5
     c: The Foreign Ministry's statement makes the strongest protest at the savage beating and detention on May 21, by Mongolian armed police and plainclothes agents at the Ulan Bator railway station, of embassy and Xinhua staff and Chinese residents who came to see off three Chinese teachers unreasonably expelled. It demands that Mongolia admit its error in public, release at once all the Chinese held, guarantee the diplomatic privilege of Chinese staff and the rights and safety of Chinese in Mongolia and no repeat, and punish the killers and instigators, with compensation for all China's losses.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 156 (May 27, 1967).'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 156 (May 27, 1967). The order: after [[cal.1967-05-27.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 155, 156). The order: after [[cal.1967-05-27.china-leadership-5]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 156, its order on the page).'
     src:
       c: 088ee772
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 156: all'
-    tags: [polity:prc, polity:mongolia]
+    tags: [polity:prc, polity:mn]
   - id: cal.1967-05-27.china-leadership-6
     when: May 27
     date: '1967-05-27'
@@ -5617,8 +5717,10 @@ entries:
     date: '1967-05-28'
     thread: china-wuhan
     also: [china-mao-cr, china-army]
+    follows:
+      - cal.1967-05-28.china-leadership-5
     c: 'Mao reads Zhou Enlai''s draft of the Center, State Council, Military Commission and Group decision on military control of State Council ministries ("trial draft"): "do it."{1} It goes out that day;{2} the ministries form control commissions or groups.{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 28, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 153 (May 27–28, 1967; the decision adopted at Zhou''s liaison meeting May 27 and sent to Mao and Lin Biao May 28: military control cannot be avoided); [[w.jianguo-yilai-mao-zedong]], XIX, 95–96 (May 28, 1967; Mao''s note ''Do as proposed''; Zhou''s report sending the draft says the Standing Committee''s liaison meeting passed it May 27); [[w.mao-zedong-zhuan]], VI, ch. 76 n.26 (May 28 Zhou Enlai sends Mao the draft decision of the Center, State Council, Military Commission and Cultural Revolution Group on the military control of the State Council''s ministries and commissions (trial draft), writing that after this year''s seizures of power most units'' rebels are split in two and fight each other to the great harm of work and production, so that military control is unavoidable; Mao writes: ''do it''; the manuscript is dated May 1967, n.26). Made public: 2013. Check: Made public: the *Mao Zedong zhuan* prints the act in its 2011 text ([[w.mao-zedong-zhuan]], VI, ch. 76), by its postscript first in 2003 ([[w.xianzhi-mao-zedong-zhuan-1949]]), earlier than the year given; earlier still if the 1997 edition of the Zhou chronology ([[w.zhou-enlai-nianpu-1949]]), cited here, prints it. To check: Central Committee, State Council, Military Commission and Cultural Revolution Group, Decision on military control of the ministries (commissions) of the State Council, trial draft (Guanyu dui Guowuyuan geji bu (wei) shixing junshi guanzhi de jueding (shixing caoan) 关于对国务院各部(委)实行军事管制的决定(试行草案)), passed by the Standing Committee''s liaison meeting May 27, sent to Mao by Zhou Enlai May 28, issued that day (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 95 n.1); Mao Zedong 毛泽东, comment on the draft decision on the military control of ministries and commissions of the State Council 《关于对国务院××部（委）实行军事管制的决定（试行草案）》 (manuscript 手稿), May 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.26). Names: Mao Zedong, Zhou Enlai.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 28, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 153 (May 27–28, 1967; the decision adopted at Zhou''s liaison meeting May 27 and sent to Mao and Lin Biao May 28: military control cannot be avoided); [[w.jianguo-yilai-mao-zedong]], XIX, 95–96 (May 28, 1967; Mao''s note ''Do as proposed''; Zhou''s report sending the draft says the Standing Committee''s liaison meeting passed it May 27); [[w.mao-zedong-zhuan]], VI, ch. 76 n.26 (May 28 Zhou Enlai sends Mao the draft decision of the Center, State Council, Military Commission and Cultural Revolution Group on the military control of the State Council''s ministries and commissions (trial draft), writing that after this year''s seizures of power most units'' rebels are split in two and fight each other to the great harm of work and production, so that military control is unavoidable; Mao writes: ''do it''; the manuscript is dated May 1967, n.26). Made public: [[w.mao-zedong-zhuan]], VI, ch. 76 n.26 (2011; the 2012 printing seen: no 内部 mark). Check: whether the first edition of the *Mao Zedong zhuan* ([[w.xianzhi-mao-zedong-zhuan-1949]], 2003; its postscript says the 2011 text is that edition''s) prints the act, which would be earlier than 2011; earlier still if the 1997 edition of the Zhou chronology ([[w.zhou-enlai-nianpu-1949]]) prints it. The order: after [[cal.1967-05-28.china-leadership-5]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 94, 95–96). To check: Central Committee, State Council, Military Commission and Cultural Revolution Group, Decision on military control of the ministries (commissions) of the State Council, trial draft (Guanyu dui Guowuyuan geji bu (wei) shixing junshi guanzhi de jueding (shixing caoan) 关于对国务院各部(委)实行军事管制的决定(试行草案)), passed by the Standing Committee''s liaison meeting May 27, sent to Mao by Zhou Enlai May 28, issued that day (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 95 n.1); Mao Zedong 毛泽东, comment on the draft decision on the military control of ministries and commissions of the State Council 《关于对国务院××部（委）实行军事管制的决定（试行草案）》 (manuscript 手稿), May 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.26). Names: Mao Zedong, Zhou Enlai.'
     src:
       c: 9d36900f
       rows:
@@ -5635,15 +5737,17 @@ entries:
     thread: china-wuhan
     also: [china-zhou-cr]
     c: 'Zhou Enlai receives the rebel delegates of the Health Ministry''s system and criticizes their having first acted, then reported: seizing away several of the ministry''s leaders without Center approval. All sides to unite and agree on picking some bureau heads to run business; the Health Ministry is unlike the Culture and Education ministries, it cannot stop work, with so many hospitals.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 153 (May 28, 1967). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 153 (May 28, 1967). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 153 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-05-28.china-leadership-3
     when: May 28
     date: '1967-05-28'
     thread: china-wuhan
     also: [china-zhou-cr, china-propaganda]
+    follows:
+      - cal.1967-05-28.china-leadership-2
     c: 'Zhou Enlai instructs Xinhua on *Cankao xiaoxi*: it should report not only the good news; some of what the enemy says of China must be printed too, or the masses and rebels cannot know the many sides; do not let "fear" come first.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 154 (May 28, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 154 (May 28, 1967, the item after). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 154 (2020; copyright page seen: no 内部 mark). The order: after [[cal.1967-05-28.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 153, 154). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-05-28.china-leadership-4
     when: May 28
@@ -5804,7 +5908,7 @@ entries:
     thread: china-wuhan
     also: [china-mao-cr]
     c: 'Mao writes on a letter from Wang Hairong and Tang Wensheng reporting a current of attacks on Zhou Enlai in society, to Lin Biao, Zhou and the Cultural Revolution Group: "Please read. The ultra-Left view is wrong; the comrades of the Group should persuade them."{1}'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 154 (May 29, 1967); [[w.jianguo-yilai-mao-zedong]], XIX, 97–98 (May 29, 1967; Mao''s note on the letter of May 27 of Tang Wensheng 唐闻生, translator of the Foreign Ministry, and Wang Hairong 王海容, cadre of its general office); [[w.mao-zedong-zhuan]], VI, ch. 76 n.35 (May 27 two cadres of the Foreign Ministry, Tang Wensheng and Wang Hairong, write Mao that a wind of attacking Premier Zhou has risen in society and in the Ministry''s revolutionary rebel liaison station, we cannot agree to the saying that bombarding the Premier is the main direction of the movement; two days later Mao passes the letter to Lin Biao, Zhou Enlai and the members of the Cultural Revolution Group: ''Please read this. The view of the extreme left is wrong; comrades of the Group, please persuade them'', n.35). [[w.jian-zhou-enlai]], 573 (Mao defends Zhou: "the views (about Zhou) of the extraleftists are wrong. The comrades of the CCRG should persuade the students"; he passes the words to Zhou); [[w.chen-yi-nianpu]], 1191 (May 29, 1967; Mao, seeing that rebels of the foreign affairs system use Chen Yi''s "problems" to besiege Zhou, writes that the ultra-left''s view is wrong, and the rebels'' "seizing Chen" is for a time held back). Made public: 2020. To check: Tang Wensheng and Wang Hairong, letter of May 27, 1967 to Mao Zedong on the current of attacks on Premier Zhou Enlai in society and inside the Foreign Ministry''s revolutionary rebel liaison station and its combat teams (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 97 n.1); Mao Zedong 毛泽东, comment on the letter of Tang Wensheng 唐闻生 and Wang Hairong 王海容 (manuscript 手稿), May 29, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.35); [[w.zedong-jianguo-yilai-mao-zedong]], XII, 359 (cited by [[w.jian-zhou-enlai]], 573 n.33a). Names: Zhou Enlai, Mao Zedong, Wang Hairong, Tang Wensheng, Lin Biao.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 154 (May 29, 1967); [[w.jianguo-yilai-mao-zedong]], XIX, 97–98 (May 29, 1967; Mao''s note on the letter of May 27 of Tang Wensheng 唐闻生, translator of the Foreign Ministry, and Wang Hairong 王海容, cadre of its general office); [[w.mao-zedong-zhuan]], VI, ch. 76 n.35 (May 27 two cadres of the Foreign Ministry, Tang Wensheng and Wang Hairong, write Mao that a wind of attacking Premier Zhou has risen in society and in the Ministry''s revolutionary rebel liaison station, we cannot agree to the saying that bombarding the Premier is the main direction of the movement; two days later Mao passes the letter to Lin Biao, Zhou Enlai and the members of the Cultural Revolution Group: ''Please read this. The view of the extreme left is wrong; comrades of the Group, please persuade them'', n.35). [[w.jian-zhou-enlai]], 573 (Mao defends Zhou: "the views (about Zhou) of the extraleftists are wrong. The comrades of the CCRG should persuade the students"; he passes the words to Zhou); [[w.chen-yi-nianpu]], 1191 (May 29, 1967; Mao, seeing that rebels of the foreign affairs system use Chen Yi''s "problems" to besiege Zhou, writes that the ultra-left''s view is wrong, and the rebels'' "seizing Chen" is for a time held back). Made public: [[w.chen-yi-nianpu]], 1191 (1995; copyright page seen: no 内部 mark). To check: Tang Wensheng and Wang Hairong, letter of May 27, 1967 to Mao Zedong on the current of attacks on Premier Zhou Enlai in society and inside the Foreign Ministry''s revolutionary rebel liaison station and its combat teams (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 97 n.1); Mao Zedong 毛泽东, comment on the letter of Tang Wensheng 唐闻生 and Wang Hairong 王海容 (manuscript 手稿), May 29, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.35); [[w.zedong-jianguo-yilai-mao-zedong]], XII, 359 (cited by [[w.jian-zhou-enlai]], 573 n.33a). Names: Zhou Enlai, Mao Zedong, Wang Hairong, Tang Wensheng, Lin Biao.'
     src:
       c: 401a5130
       rows:
@@ -5821,16 +5925,20 @@ entries:
     date: '1967-05-29'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-05-29.china-leadership
     c: Zhou Enlai, after consulting Song Renqiong and Chen Xilian, talks with the rebels on the Anshan Iron and Steel problem.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 154 (May 29, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Song Renqiong, Chen Xilian.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 154 (May 29, 1967, the item after). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 154 (2020; copyright page seen: no 内部 mark). The order: after [[cal.1967-05-29.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 154, its order on the page). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai, Song Renqiong, Chen Xilian. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, name:chen-xilian, polity:prc, vis:only:prc, name:song-renqiong]
   - id: cal.1967-05-29.china-leadership-3
     when: May 29
     date: '1967-05-29'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-05-29.china-leadership-2
     c: Zhou Enlai attends the Cultural Revolution Group's meeting on Henan.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 154 (May 29, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 154 (May 29, 1967, the item after). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 154 (2020; copyright page seen: no 内部 mark). The order: after [[cal.1967-05-29.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 154, its order on the page). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-05-29.china-leadership-4
     when: May 29
@@ -5851,7 +5959,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 at the banquet of Vice-Admiral Afzal Rahman Khan 阿夫扎尔·拉赫曼·汗 for his visit to China.
     n: '[[w.chen-yi-nianpu]], 1191. The words: 晚上 (1191). Names: Chen Yi.'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:pk, name:chen-yi, ok:fields-place]
     time_range:
       - 1967-05-29T11:00Z
       - 1967-05-29T14:00Z
@@ -5863,7 +5971,7 @@ entries:
     place: shanghai
     thread: china-wuhan
     c: 'Shanghai 上海: rebels knock down the door of Zhao Ada, a factory worker, take him, his son and his daughter into custody and beat them as "hoodlums"; Zhao dies of his injuries.'
-    n: '[[w.dikotter-cultural-revolution]], 148 n.4. To check: Shanghai Municipal Archives, June 19, 1967, B168-3-136, pp. 29–32 (cited by [[w.dikotter-cultural-revolution]], 148 n.4).'
+    n: '[[w.dikotter-cultural-revolution]], 148 n.4. Made public: [[w.dikotter-cultural-revolution]], 148 n.4 (2016). To check: Shanghai Municipal Archives, June 19, 1967, B168-3-136, pp. 29–32 (cited by [[w.dikotter-cultural-revolution]], 148 n.4).'
     src:
       c: 47c42086
       rows:
@@ -5936,7 +6044,7 @@ entries:
     also: [middle-east]
     c: Moscow. Brezhnev receives Nureddin Atassi, head of the Syrian state, with Foreign Minister Makhus, Information Minister Zouabi and the ambassador Tarazi, 9 to 11 a.m., Gromyko present.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 193 (May 30). Names: Brezhnev, Gromyko, Atassi, Makhus, Zouabi, Tarazi.'
-    tags: [name:brezhnev-leonid, name:gromyko-andrei, name:atassi-noureddine-el, polity:ussr, polity:syria, name:tarazi-salah-al-din, name:makhus, name:zouabi]
+    tags: [name:brezhnev-leonid, name:gromyko-andrei, name:atassi-noureddine-el, polity:ussr, polity:sy, name:tarazi-salah-al-din, name:makhus, name:zouabi]
     time_range:
       - 1967-05-30T06:00Z
       - 1967-05-30T08:00Z
@@ -6003,7 +6111,7 @@ entries:
       rows:
         - 'w.chen-yi-nianpu 1191: 1'
         - 'w.zhou-enlai-waijiao-huodong 512: 2'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, name:zhou-enlai, ok:fields-place]
+    tags: [polity:prc, polity:pk, name:chen-yi, name:zhou-enlai, ok:fields-place]
     time_range:
       - 1967-05-30T04:00Z
       - 1967-05-30T06:00Z
@@ -6133,17 +6241,17 @@ entries:
     date: 1967-05
     place: dmz
     thread: vietnam-operations
-    c: The first American sweeps into the southern half of the DMZ, to the Bến Hải, usually two Marine battalions;{1} 13,000 residents south of the river moved to camps farther south.{2}
-    n: '[[w.westmoreland-soldier-reports]], 204; [[w.macv-command-history-1967]], 359 (Hickory, May 17–28, north of Côn Thiên and Gio Linh, with the Special Landing Force''s Beau Charger and Belt Tight and the South Vietnamese Lam Sơn 54: "for the first time" search-and-destroy operations in the southern half of the DMZ; the civilians evacuated to a resettlement area); [[w.cosmas-joint-chiefs-of-staff]], 37–38 (four Marine and South Vietnamese operations in the DMZ, May 18–28, five battalions each; more than 700 of the enemy killed; allied losses 163 killed, 1,012 wounded; some 10,000 civilians to be evacuated). Check: the days.'
+    c: 'The first American sweeps into the southern half of the DMZ, to the Bến Hải, usually two Marine battalions;{1} 13,000 residents south of the river moved to camps farther south.{2} By Cosmas, four Marine and South Vietnamese operations in the DMZ, May 18–28, five Marine and five ARVN battalions in all: more than 700 of the enemy killed; allied casualties 163 killed and 1,012 wounded.{3}'
+    n: '[[w.westmoreland-soldier-reports]], 204; [[w.macv-command-history-1967]], 359 (Hickory, May 17–28, north of Côn Thiên and Gio Linh, with the Special Landing Force''s Beau Charger and Belt Tight and the South Vietnamese Lam Sơn 54: "for the first time" search-and-destroy operations in the southern half of the DMZ; the civilians evacuated to a resettlement area); [[w.cosmas-joint-chiefs-of-staff]], 37–38 (four Marine and South Vietnamese operations in the DMZ, May 18–28, five battalions each; more than 700 of the enemy killed; allied losses 163 killed, 1,012 wounded; some 10,000 civilians to be evacuated); [[w.cosmas-joint-chiefs-of-staff]], 37–38. Check: the days. Check: Cosmas, 37, has Westmoreland direct III MAF to evacuate some 10,000 civilians from the buffer zone; the line, by Westmoreland (204), 13,000 moved.'
     src:
-      c: 60ee21cd
+      c: 1cc7282e
       rows:
         - 'w.westmoreland-soldier-reports 204: 1, 2'
         - 'w.macv-command-history-1967 359: 1'
-        - 'w.cosmas-joint-chiefs-of-staff 37–38: 1'
         - 'via x.1967-05-05.jcs-4549-to-cincpac-5-may-67: 1'
         - 'via x.1967.fmfpac-operations-of-us-marine-forces-vietnam: 1'
-    tags: [place:dmz, place:ben-hai-river]
+        - 'w.cosmas-joint-chiefs-of-staff 37–38: 1, 3'
+    tags: [place:dmz, place:ben-hai-river, ok:note-substance]
   - id: cal.1967-05.middle-east-six-day-war
     when: May, after the Strait's closing
     date: 1967-05
@@ -6604,8 +6712,10 @@ entries:
     date: '1967-05-31'
     thread: china-wuhan
     also: [china-mao-cr]
+    follows:
+      - cal.1967-05-31.china-leadership-2
     c: Mao hears Zhou Enlai at noon and agrees that military control of the Ministries of Railways and Communications cannot wait.{1}
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 31, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 155 (May 31, 1967; Zhou at Mao''s at noon (中午, read on the page image): rail and shipping are the country''s arteries, and their military control cannot wait). Made public: 2013. Split under R25b and R17: the Wengao (XIX, 99–100, read on the page image) gives Mao''s two notes "Do as proposed" on the draft decisions, after he heard Zhou, no hour, and the order of June 1 its own day; the notes and the issue of the decisions are now an entry, and the order another. Names: Mao Zedong, Zhou Enlai.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 31, 1967; [[w.zhou-enlai-nianpu-1949-2020]], III, 155 (May 31, 1967; Zhou at Mao''s at noon (中午, read on the page image): rail and shipping are the country''s arteries, and their military control cannot wait). Made public: 2013. Split under R25b and R17: the Wengao (XIX, 99–100, read on the page image) gives Mao''s two notes "Do as proposed" on the draft decisions, after he heard Zhou, no hour, and the order of June 1 its own day; the notes and the issue of the decisions are now an entry, and the order another. The order: after [[cal.1967-05-31.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 154–155, 155). Names: Mao Zedong, Zhou Enlai.'
     src:
       c: a98b14fc
       rows:
@@ -6639,8 +6749,11 @@ entries:
     date: '1967-05-31'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-05-31.china-leadership-2
+      - cal.1967-05-31.china-leadership
     c: 'Zhou Enlai calls Li Fuchun, Li Xiannian, Ye Jianying, Xiao Hua, Yang Chengwu, Gu Mu and Yu Qiuli, and they fix measures: an order against stopping rail and ship traffic, issued quickly in public; the 18 railway administrations to nearby garrisons under military control, and coastal and river shipping to the navy; the General Staff to plan the troop movements by the next day. He sends the report to Mao.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 155 (May 31, 1967, the item after); [[w.liu-jixian-ye-jianying-nianpu]], II, 965 (May 31, 1967; afternoon; Ye Jianying 叶剑英 with Li Fuchun, Li Xiannian, Xiao Hua 萧华, Yang Chengwu 杨成武, Gu Mu 谷牧 and Yu Qiuli 余秋里 at the meeting Zhou calls: an order against stopping rail and ship traffic to be issued soon; the eighteen railway bureaus given to the nearby troops, the coastal and river shipping to the Navy, for military control; those troops kept apart from the local military subdistricts and armed departments and from supporting the left; the General Staff to draft the moves of troops by the next day). Made public: 2020. Names: Zhou Enlai, Li Fuchun, Li Xiannian, Ye Jianying, Xiao Hua, Yang Chengwu, Gu Mu, Yu Qiuli.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 155 (May 31, 1967, the item after); [[w.liu-jixian-ye-jianying-nianpu]], II, 965 (May 31, 1967; afternoon; Ye Jianying 叶剑英 with Li Fuchun, Li Xiannian, Xiao Hua 萧华, Yang Chengwu 杨成武, Gu Mu 谷牧 and Yu Qiuli 余秋里 at the meeting Zhou calls: an order against stopping rail and ship traffic to be issued soon; the eighteen railway bureaus given to the nearby troops, the coastal and river shipping to the Navy, for military control; those troops kept apart from the local military subdistricts and armed departments and from supporting the left; the General Staff to draft the moves of troops by the next day). Made public: 2020. The order: after [[cal.1967-05-31.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 154–155, 155). The order: after [[cal.1967-05-31.china-leadership]], the page''s own hours in one paragraph (中午, then 下午: Mao at noon, the meeting in the afternoon) ([[w.zhou-enlai-nianpu-1949-2020]], III, 154–155). Names: Zhou Enlai, Li Fuchun, Li Xiannian, Ye Jianying, Xiao Hua, Yang Chengwu, Gu Mu, Yu Qiuli.'
     tags: [name:zhou-enlai, name:li-fuchun, name:li-xiannian, name:ye-jianying, polity:prc, vis:only:prc, name:gu-mu, name:xiao-hua, name:yang-chengwu, name:yu-qiuli]
     time_range:
       - 1967-05-31T04:00Z

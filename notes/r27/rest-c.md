@@ -1,0 +1,47 @@
+# R27 over rest batch c (Nov. 28, 2026)
+
+Patch `inbox/2026-11-28-r27-c.yaml`: 58 edits of `n`, each with its base; `./bib patch-check` ends at 0 errors and 58 warnings (each the standing notice that an edit sets only `n`). Two entries are left as they are. Grounds below. Sources read on the Drive: MacFarquhar, *Origins* III (text and notes), MacFarquhar and Schoenhals, *Mao's Last Revolution* (notes to chs. 1–3 and 5), Teiwes and Sun (appendix and notes), Schattenberg (notes to ch. 4), Bu Weihua pp. 145 and 180 (page images). The Wilson Center site refused this machine (403), so no posting year was read.
+
+- `cal.1963-12-14.china-leadership-4`: Teiwes 199 n.71 takes the letter from the Red Guard *Wansui* (1967), so it goes under "Circulated in China"; Teiwes (1996) printed it abroad before the 2003 *Mao Zedong zhuan*, so "Made public" names each country.
+- `cal.1963-12-14.china-leadership-5`: the Peng Zhen nianpu (2012) prints Mao's comment before the 2023 *Wengao*; "Made public" names it, marking not seen.
+- `cal.1963-12-16.china-leadership`: Teiwes 200 n.72 cites Ma Qibin 238 (1991, copyright page seen) for the letter, ahead of Bo Yibo (1993); the Red Guard pamphlet of 1969 (n.72c) goes under "Circulated in China". A Check asks whether Ma Qibin prints the letter itself.
+- `cal.1963-12-16.china-leadership-6`: unchanged. A leader's death was announced at once; the diary gives only the hour.
+- `cal.1964-02-13.china-leadership`: "Made public" names Liu's nianpu (1996); MacFarquhar 392 n.71 takes the talk from the Red Guard *Wansui* (1969), under "Circulated in China".
+- `cal.1964-08-18.china-leadership`: MacFarquhar 395 n.90 cites Schram (1974) for the talk, so abroad 1974, in China the 2011 *Mao Zedong zhuan*; a Check asks about the 2003 first edition.
+- `cal.1964-08-18.china-leadership-2`: n.86 gives Mao's August order from the Red Guard *Wansui* (July 1967); abroad 1997, in China 2023, Red Guard printing noted. The Check on whether it is the same order stays.
+- `cal.1964-08-18.china-leadership-4`: n.96 gives Mao's comments from the first-edition *Wengao* vol. 11, 135 (internal), now noted; MacFarquhar (1997) printed the order abroad before 2023. Cong Jin and Dai Zhixian are cited for the campaign, not Mao's comment, so they stay a Check.
+- `cal.1964-10-14.china-leadership-2`: n.101 cites Wu Xiuquan (1991) for the advance notice through the ambassador; "Made public" names it. The 1999 and 2015 readings of the night stay as later printings.
+- `cal.1964-10-14.soviet-union-leadership`: Schattenberg 173 nn.14–15 cite *Istoricheskii arkhiv* 1993 no. 1 for Suslov's report, so the plenum was printed in part in 1993, before the 2007 stenogram.
+- `cal.1964-12-20.china-leadership`: n.109 says the text first reached the West in the Red Guard *Wansui* (1969), translated in the *Miscellany* (1974); abroad 1974, in China Liu's nianpu (1996). The *Xuexi wenxuan* and *Wansui* go under "Circulated in China". The 1994 *Fengyun shilu* (n.107) is cited for the conference dates, not this meeting.
+- `cal.1964-12-29.china-leadership-6`: Teiwes 203 n.82 cites Huang Yao (1991) and a Red Guard Lin Biao collection (1968) for the audience; the 1989 Ma Qibin Check is kept in new words.
+- `cal.1965.china-leadership`: MLR 22 n.31 rests on an unpublished manuscript (so 2006 for the dossier); n.32 gives Huang Yao (1991) for the officers.
+- `cal.1965.china-leadership-17`: n.71c cites Mao's account to the Albanians in a Cultural Revolution compilation (n.d.), now under "Circulated in China", which settles the old Check.
+- `cal.1965.china-leadership-2`: n.22 cites the Yang Shangkun diary (2001) for the interview.
+- `cal.1965.china-leadership-20`: act before a district; ruling 78, so "Made public" names Yang (2016). Tan Hecheng is cited at another page and is not a Red Guard work.
+- `cal.1965.china-leadership-3`: n.48 cites the Inner Mongolia chronology (1988).
+- `cal.1965.soviet-union`: "Made public" names Friedman (2015); a Check asks whether the stands were public in 1965.
+- `cal.1965.soviet-union-leadership`, `cal.1965.vietnam-hanoi`, `-8`, `cal.1965-05.south-asia`, `cal.1966.china`, `cal.1966.china-leadership-35`, `cal.1966-01-05.vietnam-diplomacy`, `cal.1966-01-07.vietnam-diplomacy`: private records now in the Wilson Center Archive; "Made public" names the Archive, and the posting year is a Check (not read).
+- `cal.1965-02-20.china-leadership-8`: marking not seen added to the diary.
+- `cal.1965-05.china-leadership-10`: Bu Weihua 145 n.89 cites his own article of 1999 for the whole account (page image read); it comes first. A school act, ruling 78.
+- `cal.1965-05.china-leadership-2`: marking not seen added; a Check asks whether the lyric was printed in the press (1976) before 1996.
+- `cal.1965-05.china-leadership-4`: n.6 of the biography cites the 1993 *Guzhong* for Mao's reply; 1993 before MacFarquhar's 1997.
+- `cal.1965-05.china-leadership-6`: the self-printed book has no year; Yang (2016) named, a Check on the book's year.
+- `cal.1965-11.china-leadership`: the Guangming ribao bulletin no. 362 is an internal bulletin; noted as printed for internal circulation.
+- `cal.1965-11.china-leadership-17`: Bu Weihua (Hong Kong, 2008) before Peng's nianpu (2012); each named.
+- `cal.1965-11.china-leadership-3`: Teiwes 210 n.108 cites Huang Yao 277 (1991); a Check on the year of the *Jiangling zhuan* vol. 7.
+- `cal.1965-11.china-leadership-4`: n.17 (Mao yu Zhejiang) is cited for the villa; n.18 (An Jianshe, 2005) for the tours, which is the printing.
+- `cal.1965-11.china-leadership-6`: the source is the Red Guard Fan Jin volume (1967), under "Circulated in China".
+- `cal.1965.china-leadership-32`: Yang Chengwu's post, Huang Yao (1991) by Teiwes n.108; Lu Yang's, Bu Weihua (2008).
+- `cal.1965-12-02.china-leadership-4`: n.45 cites the Red Guard *Wansui* for the talk.
+- `cal.1965-12-22.china-leadership`: MLR 28 nn.60, 62 rest on the 1988 internal *Wenhua dageming* volume; the annex to the May 16 Circular is a Central Committee document, taken as internal.
+- `cal.1965-12-22.china-leadership-6`, `cal.1966-01-05.china-leadership-2`, `cal.1966-02.china-leadership`, `cal.1966-02-02.china-leadership-3`: earlier edition (1986 Zhu De, 1997 Zhou) behind "To check:" with its Check (rulings 14(c), 19); the work named.
+- `cal.1966.china-leadership`: n.15 cites the 1968 compilation for an earlier chronology, not this act; not a printing, so no "Circulated" sentence.
+- `cal.1966.china-leadership-113`: the tabloid is unnamed in Bu Weihua 180 n.129, which cites a 2002 collection; a Check asks for its name.
+- `cal.1966.china-leadership-15`: unchanged. The press dropping a label was done in the open (ruling 76(3)).
+- `cal.1966.china-leadership-18`: n.5 gives Perry and Li (1997) for Shanghai; Wang Shaoguang is cited for Wuhan.
+- `cal.1966.china-leadership-2`, `-4`, `-6`, `-42`, `-50`, `-72`, `cal.1966-02-02.china-leadership-4`: earlier Chinese printings named from the notes read (50 n.81, 50 n.83, 42 n.45, 51 n.90 Red Guard, Teiwes 42 n.83); in `-6` the Qingquan article is cited for Lu Dingyi's wife, not this; `-72` and `-50` are local acts, ruling 78.
+- `cal.1966.vietnam-hanoi-5`, `cal.1966-02.vietnam-congress-foreign-relations`: Friedman 169 (2015) and Gibbons IV (1995, from memory) named.
+- `cal.1966-01-07.china-leadership-2`: *Cankao xiaoxi* was of restricted circulation; noted.
+- `cal.1966-02.china-leadership-2`: MLR 31 n.71a is the 1988 internal volume; the 1999 Lengxi gives only the stop.
+- `cal.1966-02.china-leadership-3`: the Schoenhals paper (1997) is a conference paper, not a printing.
+- `cal.1966-02-02.china-leadership`: Zhongfa [1966] 211 and its 1986 reprint are internal; Jin (1989) named.

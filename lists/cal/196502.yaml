@@ -183,15 +183,20 @@ entries:
     when: Feb. 1
     date: '1965-02-01'
     thread: china-zhou
+    follows:
+      - cal.1965-02-01.china-leadership
     c: 'Zhou, on Yu Qiuli''s report on the preliminary decisions for drawing up the long-term plan: "propose to agree; send to Mao for his instruction, whether to answer Qiuli, and report to the Standing Committee and Secretariat." Yu''s report: pool wisdom, decide well; the plan to have ambition and scientific grounds.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 705 (Feb. 1, 1965). Made public: 1997. Names: Zhou Enlai, Yu Qiuli.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 705 (Feb. 1, 1965). Made public: 1997. The order: after [[cal.1965-02-01.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 705, its order on the page). Names: Zhou Enlai, Yu Qiuli.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:yu-qiuli]
   - id: cal.1965-02-01.china-leadership-3
     when: Feb. 1
     date: '1965-02-01'
     thread: china-zhou-foreign
+    follows:
+      - cal.1965-02-01.china-leadership
+      - cal.1965-02-01.china-leadership-2
     c: Zhou calls responsible officials on foreign affairs work.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 705 (Feb. 1, 1965). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 705 (Feb. 1, 1965). Made public: 1997. The order: after [[cal.1965-02-01.china-leadership]] and [[cal.1965-02-01.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 705, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1965-02-01.china-leadership-4
     when: Feb. 1
@@ -224,7 +229,7 @@ entries:
     also: [indonesia]
     c: Chen Yi 陈毅 receives Marjoko 马尔佐科, first vice-chairman of SOBSI 全印度尼西亚中央职工会.
     n: '[[w.chen-yi-nianpu]], 1083. The words: 上午 (1083). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:id, name:chen-yi, ok:fields-place]
     time_range:
       - 1965-01-31T22:00Z
       - 1965-02-01T04:00Z
@@ -371,6 +376,7 @@ entries:
   - id: cal.1965-02-03.legislatures-ar
     when: Feb. 3
     date: '1965-02-03'
+    place: arkansas
     thread: legislatures
     also: [court]
     c: 'Arkansas. *Park v. Faubus*: the congressional districts of 1961 void, further elections under them enjoined.'
@@ -561,8 +567,10 @@ entries:
     time_approx: true
     place: washington
     thread: poverty
+    follows:
+      - cal.1965-02-03.conservation
     c: 'About 4 p.m., Lady Bird Johnson''s tea in the Blue Room, at Shriver''s asking, for some thirty: the War on Poverty''s Advisory Council, five Cabinet members, Celebrezze, Freeman, Katzenbach, Udall and Wirtz, and Mrs. McNamara. Singletary, Job Corps director: applications about six thousand a day. Galbraith and A. Philip Randolph present. Shriver asks her to sponsor Head Start, an honorary chairmanship.'
-    n: '[[w.johnson-white-house-diary]], 234–35 (Mrs. Johnson''s account). Made public: 1970. Names: Shriver, Celebrezze, Freeman, Katzenbach, Udall, Wirtz, Galbraith, Randolph, Johnson.'
+    n: '[[w.johnson-white-house-diary]], 234–35 (Mrs. Johnson''s account). Made public: 1970. The order: after [[cal.1965-02-03.conservation]], the diary''s order alone ([[w.johnson-white-house-diary]], 234, 234–35, its order on the pages, under the day''s heading). Names: Shriver, Celebrezze, Freeman, Katzenbach, Udall, Wirtz, Galbraith, Randolph, Johnson.'
     tags: [name:johnson-lady-bird, name:shriver-r-sargent, name:celebrezze-anthony-j, name:freeman-orville-l, name:katzenbach-nicholas, name:udall-stewart-l, name:wirtz-w-willard, name:galbraith-john-kenneth, name:randolph-a-philip]
   - id: cal.1965-02-03.civil-rights-organizations
     when: Feb. 3
@@ -618,7 +626,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 6: all'
         - 'w.chen-yi-nianpu 1083: ?'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    tags: [polity:prc, polity:jp, name:chen-yi]
     time_range:
       - 1965-02-02T22:00Z
       - 1965-02-03T04:00Z
@@ -757,6 +765,7 @@ entries:
   - id: cal.1965-02-04.voting-rights-selma
     when: Feb. 4
     date: '1965-02-04'
+    place: selma
     thread: voting-rights-selma
     also: [alabama]
     c: Selma. Judge Thomas suspends the registrars' literacy test and orders at least 100 applications taken each registration day.{1}
@@ -973,8 +982,10 @@ entries:
     place: washington
     thread: republican-party-congress
     also: [program]
+    follows:
+      - cal.1965-02-04.soviet-union-un
     c: 'Dirksen at the family quarters, late afternoon, with Johnson in the West Hall for some two hours. Dirksen: "You don''t mind if we denounce you once in a while, do you, Lyndon?" Johnson on his years as Minority Leader under Eisenhower: with the President when he thought him right, against him "with dignity," and no "ugly things about him, nor about his wife, nor about his dog, nor his grandchildren."'
-    n: '[[w.johnson-white-house-diary]], 237 (Mrs. Johnson, who left them and returned: "In the late afternoon Lyndon had a guest—Senator Dirksen"; "Nearly two hours later" she found them in the same postures). The range: late afternoon, four to seven. Made public: 1970. To check: the President''s Daily Diary, Feb. 4, 1965. Names: Dirksen, Eisenhower, Johnson, Lady Bird Johnson.'
+    n: '[[w.johnson-white-house-diary]], 237 (Mrs. Johnson, who left them and returned: "In the late afternoon Lyndon had a guest—Senator Dirksen"; "Nearly two hours later" she found them in the same postures). The range: late afternoon, four to seven. Made public: 1970. The order: after [[cal.1965-02-04.soviet-union-un]], the diary''s order alone ([[w.johnson-white-house-diary]], 236, 237, under the day''s heading). To check: the President''s Daily Diary, Feb. 4, 1965. Names: Dirksen, Eisenhower, Johnson, Lady Bird Johnson.'
     tags: [name:johnson-lady-bird, name:johnson-lyndon-b, name:dirksen-everett, name:eisenhower-dwight-d]
     time_range:
       - 1965-02-04T21:00Z
@@ -992,8 +1003,10 @@ entries:
     date: '1965-02-04'
     thread: china-zhou-foreign
     also: [cuba, china-liu, china-foreign]
+    follows:
+      - cal.1965-02-04.china-leadership
     c: Zhou, with Liu Shaoqi, Deng Xiaoping and others, meets the delegation of the Cuban United Party of the Socialist Revolution under Ernesto Guevara, Secretariat member.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 706 (Feb. 4, 1965); [[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 4, 1965; evening; Zhou, with Liu Shaoqi and Deng Xiaoping, meets the delegation and gives a banquet for it); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 614 (Feb. 4, 6, 7 and 8, 1965; Liu, with Deng Xiaoping and others, holds talks with the Cuban United Party of the Socialist Revolution delegation, made up of Ernesto Guevara, Emilio Aragonés Navarro and Osmany Cienfuegos Gorriarán, members of the National Directorate); [[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 4, 6, 7 and 8, 1965; Deng with Liu Shaoqi and others in talks with Guevara''s party); [[w.peng-zhen-nianpu-1902]], IV, 396 (Feb. 4, 1965, evening; Peng Zhen, with Liu Shaoqi, Zhou Enlai and Deng Xiaoping, meets and gives a dinner for Guevara''s delegation); [[w.chen-yi-nianpu]], 1083 (Feb. 4, 1965, evening; Liu Shaoqi, Zhou and Deng Xiaoping meet Guevara, Emilio Aragonés Navarro and Osmany Cienfuegos and give them a banquet, Chen Yi present). Made public: 1993. Names: Zhou Enlai, Liu Shaoqi, Deng Xiaoping, Guevara.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 706 (Feb. 4, 1965); [[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 4, 1965; evening; Zhou, with Liu Shaoqi and Deng Xiaoping, meets the delegation and gives a banquet for it); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 614 (Feb. 4, 6, 7 and 8, 1965; Liu, with Deng Xiaoping and others, holds talks with the Cuban United Party of the Socialist Revolution delegation, made up of Ernesto Guevara, Emilio Aragonés Navarro and Osmany Cienfuegos Gorriarán, members of the National Directorate); [[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 4, 6, 7 and 8, 1965; Deng with Liu Shaoqi and others in talks with Guevara''s party); [[w.peng-zhen-nianpu-1902]], IV, 396 (Feb. 4, 1965, evening; Peng Zhen, with Liu Shaoqi, Zhou Enlai and Deng Xiaoping, meets and gives a dinner for Guevara''s delegation); [[w.chen-yi-nianpu]], 1083 (Feb. 4, 1965, evening; Liu Shaoqi, Zhou and Deng Xiaoping meet Guevara, Emilio Aragonés Navarro and Osmany Cienfuegos and give them a banquet, Chen Yi present). Made public: 1993. The order: after [[cal.1965-02-04.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 706, its order on the page). Names: Zhou Enlai, Liu Shaoqi, Deng Xiaoping, Guevara.'
     src:
       c: 8ca52437
       rows:
@@ -1003,7 +1016,7 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1845: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 396: ?'
         - 'w.chen-yi-nianpu 1083: ?'
-    tags: [name:zhou-enlai, name:liu-shaoqi, name:deng-xiaoping, name:guevara-ernesto, polity:prc, polity:cuba, vis:only:prc+cuba]
+    tags: [name:zhou-enlai, name:liu-shaoqi, name:deng-xiaoping, name:guevara-ernesto, polity:prc, polity:cu, vis:only:prc+cu]
     time_range:
       - 1965-02-04T11:00Z
       - 1965-02-04T14:00Z
@@ -1028,13 +1041,15 @@ entries:
     date: '1965-02-04'
     thread: china-mao-foreign
     also: [china-foreign, comecon]
+    follows:
+      - cal.1965-02-04.china-leadership-3
     c: 'Mao telegraphs Władysław Gomułka 哥穆尔卡, first secretary of the Polish United Workers'' Party, on his 60th birthday: his long work tied to the Polish revolution and construction; the party''s friendship and unity with the Chinese party and people to grow on Marxism-Leninism and proletarian internationalism.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 7 (Feb. 4, 1965; printed from the typeset copy in the Central Archives). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). Names: Mao Zedong, Gomułka. Check: whether *Renmin ribao* printed it.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 7 (Feb. 4, 1965; printed from the typeset copy in the Central Archives). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). The order: after [[cal.1965-02-04.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVIII, 5–6, 7). Names: Mao Zedong, Gomułka. Check: whether *Renmin ribao* printed it.'
     src:
       c: 04d9eb82
       rows:
         - 'w.jianguo-yilai-mao-zedong XVIII, 7: all'
-    tags: [polity:prc, name:mao-zedong, name:gomulka-wladyslaw, polity:poland, vis:only:prc+poland]
+    tags: [polity:prc, name:mao-zedong, name:gomulka-wladyslaw, polity:pl, vis:only:prc+pl]
   - id: cal.1965-02-04.china-leadership-5
     when: Feb. 4
     date: '1965-02-04'
@@ -1396,8 +1411,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [soviet-union, china-foreign]
+    follows:
+      - cal.1965-02-05.china-leadership-3
     c: Zhou gives a banquet for Kosygin and his delegation; their second talk.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 5, 1965; evening; Beijing; the second of the four talks of Feb. 5–6 at the banquet); [[w.chen-yi-nianpu]], 1083 (Feb. 5, 1965, evening; the banquet for Kosygin''s delegation, and after it Chen Yi talks with Kosygin). See [[cal.1965-02-05.china-leadership]]. Names: Zhou Enlai, Kosygin.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 5, 1965; evening; Beijing; the second of the four talks of Feb. 5–6 at the banquet); [[w.chen-yi-nianpu]], 1083 (Feb. 5, 1965, evening; the banquet for Kosygin''s delegation, and after it Chen Yi talks with Kosygin). The order: after [[cal.1965-02-05.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 435, its order on the page). See [[cal.1965-02-05.china-leadership]]. Names: Zhou Enlai, Kosygin.'
     src:
       c: ac886dfd
       rows:
@@ -1522,8 +1539,10 @@ entries:
     place: peking
     thread: china-zhou
     also: [china-mao]
+    follows:
+      - cal.1965-02-05.china-leadership-12
     c: Peking 北京. Peng Zhen 彭真, with Zhou Enlai 周恩来 and others, at Mao's 毛泽东 to prepare Zhou's talk that evening with Kosygin, passing through on his way to Vietnam.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 396. The words: 下午 (IV, 396). Made public: 2012. See [[cal.1965-02-05.china-leadership-2]]. Names: Peng Zhen, Zhou Enlai, Mao Zedong, Kosygin.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 396. The words: 下午 (IV, 396). Made public: 2012. The order: after [[cal.1965-02-05.china-leadership-12]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 396, its order on the page). See [[cal.1965-02-05.china-leadership-2]]. Names: Peng Zhen, Zhou Enlai, Mao Zedong, Kosygin.'
     src:
       c: f15cbe49
       rows:
@@ -1731,7 +1750,7 @@ entries:
       c: 951e5130
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 7: all'
-    tags: [polity:prc, polity:congo-brazzaville]
+    tags: [polity:prc, polity:cg]
   - id: cal.1965-02-06.china-leadership
     when: Feb. 6
     date: '1965-02-06'
@@ -2018,8 +2037,7 @@ entries:
       c: c6595418
       rows:
         - 'w.preston-war-council 174: 1, 2, 3'
-        - 'via w.preston-war-council 174 n.41a: 1'
-        - 'via w.preston-war-council 174 n.41a: 2'
+        - 'via w.preston-war-council 174 n.41a: 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v02/d79: 1, 2'
     tags: [name:mcnaughton-john-t, name:mcnamara-robert-s, name:vance-cyrus, name:bundy-mcgeorge, name:taylor-maxwell, name:westmoreland-william, name:sharp-u-s-grant]
     time_range:
@@ -2315,23 +2333,22 @@ entries:
     place: washington
     thread: vietnam-congress
     also: [vietnam]
-    c: 'The 547th NSC, 10:30 a.m., the leaders, Mansfield, Dirksen, McCormack and Ford, joining.{1} Johnson: "We are now ready to return to our program of pushing forward in an effort to defeat North Vietnamese aggression without escalating the war."{2} The Congressional Resolution and his powers enough;{3} "the views of a few Senators could not control his actions";{4} he will use it "carefully but effectively."{5} Ford: more money and men?{6} McNamara: "not in the initial stages."{7} Dirksen asks what a withdrawal would mean; Bundy: the consequences in Southeast Asia very large, elsewhere "even to the extent of affecting the morale in Berlin."{8}'
-    n: 'FRUS 1964–68, II, docs. [87](https://history.state.gov/historicaldocuments/frus1964-68v02/d87) (summary notes); [88](https://history.state.gov/historicaldocuments/frus1964-68v02/d88) (McCone''s memorandum for the record). [[w.mann-grand-delusion]], 398 (Johnson''s words); [[w.mcnamara-in-retrospect]], ch. 7 at n.4 (Johnson to Dirksen: not to imply the United States sought to "broaden the war"). [[w.preston-war-council]], 179 (Dirksen and Bundy; Bundy''s report of the trip); [[w.woods-fulbright]], 364 (Johnson: "the views of a few senators would not be allowed to control his actions"; Fulbright''s misgiving, Kosygin in Hanoi); [[w.dallek-flawed-giant]], 248 (the leaders join the NSC meeting; Johnson''s words; Ford asks whether the aim is only to react to Viet Cong provocations; Johnson closes by asking that no one call it a broadening of the war; not the hour or the meeting''s number). See [[cal.1965-02-07.vietnam-congress]]. Names: Mansfield, Dirksen, McCormack, Ford, Johnson, McNamara.'
+    c: 'The 547th NSC, 10:30 a.m., the leaders, Mansfield, Dirksen, McCormack and Ford, joining.{1} Johnson: "We are now ready to return to our program of pushing forward in an effort to defeat North Vietnamese aggression without escalating the war."{2} The Congressional Resolution and his powers enough;{3} "the views of a few Senators could not control his actions";{4} he will use it "carefully but effectively."{5} Ford: more money and men?{6} McNamara: "not in the initial stages."{7} Dirksen asks what a withdrawal would mean; Bundy: the consequences in Southeast Asia very large, elsewhere "even to the extent of affecting the morale in Berlin."{8} Ford asks whether all that is intended is to react to Viet Cong provocations; Johnson: the Viet Cong''s actions call for a response, but the United States does not mean to limit itself to retaliating against them.{9} Johnson closes: none can say the United States seeks to broaden the war, or that it will withdraw; he asks them not to discuss the military actions in public.{10} Fulbright, there, by Woods''s account, voices only misgivings about bombing the North while Kosygin is in Hanoi.{11}'
+    n: 'FRUS 1964–68, II, docs. [87](https://history.state.gov/historicaldocuments/frus1964-68v02/d87) (summary notes); [88](https://history.state.gov/historicaldocuments/frus1964-68v02/d88) (McCone''s memorandum for the record). [[w.mann-grand-delusion]], 398 (Johnson''s words); [[w.mcnamara-in-retrospect]], ch. 7 at n.4 (Johnson to Dirksen: not to imply the United States sought to "broaden the war"). [[w.preston-war-council]], 179 (Dirksen and Bundy; Bundy''s report of the trip); [[w.woods-fulbright]], 364 (Johnson: "the views of a few senators would not be allowed to control his actions"; Fulbright''s misgiving, Kosygin in Hanoi); [[w.dallek-flawed-giant]], 248 (the leaders join the NSC meeting; Johnson''s words; Ford asks whether the aim is only to react to Viet Cong provocations; Johnson closes by asking that no one call it a broadening of the war; not the hour or the meeting''s number); [[w.dallek-flawed-giant]], 248; [[w.woods-fulbright]], 364. See [[cal.1965-02-07.vietnam-congress]]. Names: Mansfield, Dirksen, McCormack, Ford, Johnson, McNamara, Fulbright, Kosygin.'
     src:
-      c: 1e6df038
+      c: 891fa078
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v02/d87: 1, 2, 3, 4, 5'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v02/d88: 1, 6, 7'
         - 'w.mann-grand-delusion 398: 2, 3, 4, 5'
         - 'via w.mann-grand-delusion 398 n.25: 2, 3, 4, 5'
-        - 'https://history.state.gov/historicaldocuments/frus1964-68v02/d87: 6'
         - 'w.preston-war-council 179: 6'
         - 'w.mcnamara-in-retrospect ch. 7 at n.4: 1, 2'
         - 'via x.1965-02-08.summary-notes-of-the-547th-nsc: 1, 2'
         - 'via w.preston-war-council 179 n.51a: 6'
-        - 'w.woods-fulbright 364: 1, 2, 4'
-        - 'w.dallek-flawed-giant 248: 2'
-    tags: [name:mansfield-mike, name:dirksen-everett, name:mccormack-john-w, name:ford-gerald-r, name:johnson-lyndon-b, name:mcnamara-robert-s]
+        - 'w.dallek-flawed-giant 248: 2, 9'
+        - 'https://history.state.gov/historicaldocuments/frus1964-68v02/d87: 1, 2, 3, 4, 5, 6, 9, 10'
+        - 'w.woods-fulbright 364: 1, 2, 4, 11'
+    tags: [name:mansfield-mike, name:dirksen-everett, name:mccormack-john-w, name:ford-gerald-r, name:johnson-lyndon-b, name:mcnamara-robert-s, name:fulbright-j-william, name:kosygin-aleksei, ok:note-substance]
   - id: cal.1965-02-08.vietnam-force-levels
     when: Feb. 8
     date: '1965-02-08'
@@ -2569,16 +2586,21 @@ entries:
     date: '1965-02-08'
     thread: china-zhou-foreign
     also: [cuba, china-foreign, china-economy]
+    follows:
+      - cal.1965-02-08.china-leadership
     c: 'Zhou, in talks with the Cuban delegation under Guevara: Mao raised in 1956 a socialist-construction idea suited to China, though government plans turned only in 1958. In finance China did not copy the Soviet Union but its old base areas: first rely on farm output for the people''s needs, supply assured, and improve living as production grows. Running plants in the government''s name brings too much administrative order and too many layers; China will try the capitalist trust form in socialist fashion, companies led by trade from the top, run by economic methods and accounting, no administrative order. Do not build behind closed doors; learn from all, to take fewer bypaths.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 707 (Feb. 8, 1965). Made public: 1997. Names: Zhou Enlai, Guevara.'
-    tags: [name:zhou-enlai, name:guevara-ernesto, polity:prc, polity:cuba, vis:only:prc+cuba]
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 707 (Feb. 8, 1965). Made public: 1997. The order: after [[cal.1965-02-08.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 706–07, 707). Names: Zhou Enlai, Guevara.'
+    tags: [name:zhou-enlai, name:guevara-ernesto, polity:prc, polity:cu, vis:only:prc+cu]
   - id: cal.1965-02-08.china-leadership-3
     when: Feb. 8
     date: '1965-02-08'
     thread: china-zhou-foreign
     also: [vietnam-hanoi, vietnam, china-foreign]
+    follows:
+      - cal.1965-02-08.china-leadership
+      - cal.1965-02-08.china-leadership-2
     c: Zhou calls the State Council's Foreign Affairs Office and others to arrange the capital's rally and march supporting Vietnam against American aggression. Feb. 10 attends with Mao, Liu, Deng and others the rally and march of 1.5 million.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 707 (Feb. 8, 1965). Made public: 1997. Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Deng Xiaoping.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 707 (Feb. 8, 1965). Made public: 1997. The order: after [[cal.1965-02-08.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 706–07, 707). The order: after [[cal.1965-02-08.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 707, its order on the page). Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Deng Xiaoping.'
     tags: [name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, polity:prc, vis:only:prc]
   - id: cal.1965-02-08.china
     when: Feb. 8–10
@@ -2645,7 +2667,7 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 at the airport to meet Liu Yufeng 柳雨峰, the Ambassador withdrawn from Burundi, and the whole embassy staff.
     n: '[[w.chen-yi-nianpu]], 1084. The words: 下午 (1084). Names: Chen Yi.'
-    tags: [polity:prc, polity:burundi, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:bi, name:chen-yi, ok:fields-place]
     time_range:
       - 1965-02-08T04:00Z
       - 1965-02-08T10:00Z
@@ -2660,7 +2682,7 @@ entries:
       - cal.1965-02-08.china-leadership-6
     c: Chen Yi 陈毅 receives Ambassador Liu Yufeng 柳雨峰 and the staff withdrawn from Burundi; the Burundian people will one day drive out the American and Belgian imperialist forces, and normal relations will one day be restored.
     n: '[[w.chen-yi-nianpu]], 1084. The words: 下午 (1084). Names: Chen Yi.'
-    tags: [polity:prc, polity:burundi, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:bi, name:chen-yi, ok:fields-place]
     time_range:
       - 1965-02-08T04:00Z
       - 1965-02-08T10:00Z
@@ -2673,7 +2695,7 @@ entries:
     also: [africa]
     c: Tanzania's first Ambassador to China calls on Chen Yi 陈毅 about presenting his credentials.
     n: '[[w.chen-yi-nianpu]], 1084. The words: 下午 (1084). Names: Chen Yi.'
-    tags: [polity:prc, polity:tanzania, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:tz, name:chen-yi, ok:fields-place]
     time_range:
       - 1965-02-08T04:00Z
       - 1965-02-08T10:00Z
@@ -2871,8 +2893,10 @@ entries:
     date: '1965-02-09'
     place: washington
     thread: vietnam-congress
+    follows:
+      - cal.1965-02-09.soviet-union
     c: 'The White House, the first of near-daily briefings for members of Congress, thirty at a time.{1} Ball, for Rusk: China''s drive must be "checked in South Vietnam," else "an overrunning of the whole of Southeast Asia by Red China"; "our options are very limited." McGeorge Bundy: "by no means finished business."{2}'
-    n: '[[w.branch-pillar-of-fire]], 584; [[w.johnson-white-house-diary]], 240 (at the first of ten Congressional receptions, Johnson takes the men to the East Room "to be briefed by McNamara ... and Ball, standing in for Rusk"; not the words). To check: Transcript of Feb. 9, 1965, Congressional Briefings on Vietnam, Box 1, LBJ (cited by [[w.branch-pillar-of-fire]], 584); [*New York Times*, Feb. 9, 1965](https://timesmachine.nytimes.com/timesmachine/1965/02/09/issue.html), at 12 (cited by [[w.branch-pillar-of-fire]], 584). Names: Ball, Rusk, Bundy, Johnson.'
+    n: '[[w.branch-pillar-of-fire]], 584; [[w.johnson-white-house-diary]], 240 (at the first of ten Congressional receptions, Johnson takes the men to the East Room "to be briefed by McNamara ... and Ball, standing in for Rusk"; not the words). The order: after [[cal.1965-02-09.soviet-union]], the diary''s order alone ([[w.johnson-white-house-diary]], 239, 240, under the day''s heading). To check: Transcript of Feb. 9, 1965, Congressional Briefings on Vietnam, Box 1, LBJ (cited by [[w.branch-pillar-of-fire]], 584); [*New York Times*, Feb. 9, 1965](https://timesmachine.nytimes.com/timesmachine/1965/02/09/issue.html), at 12 (cited by [[w.branch-pillar-of-fire]], 584). Names: Ball, Rusk, Bundy, Johnson.'
     src:
       c: 5dcafee9
       rows:
@@ -2970,8 +2994,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1965-02-09.china-leadership-2
     c: Zhou receives Tanzania's government trade delegation.{1} China is breaking the limits of protocol, which came from monarchies, from capitalist states grown into imperialist unequal treatment, and from the U.S. since the war, casual at first and now arrogant and overbearing; none is good; China wants a form of truly equal, brotherly, respectful Asian states. Trade must rest on equality, mutual benefit, mutual aid.{2}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 707–08 (Feb. 9, 1965); [[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 9, 1965; 7:30 p.m., Fujian Hall, Great Hall of the People; the delegation led by Babu (巴布), minister of commerce and co-operatives); [[w.zhonghua-renmin-gongheguo-waijiao]], 7 (Feb. 9, 1965; Chen Yi also receives; the minister named as Babu); [[w.chen-yi-nianpu]], 1084 (Feb. 9, 1965, evening; Chen Yi with Zhou receives Babu, Minister of Commerce and Cooperatives, and the delegation). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 707–08 (Feb. 9, 1965); [[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 9, 1965; 7:30 p.m., Fujian Hall, Great Hall of the People; the delegation led by Babu (巴布), minister of commerce and co-operatives); [[w.zhonghua-renmin-gongheguo-waijiao]], 7 (Feb. 9, 1965; Chen Yi also receives; the minister named as Babu); [[w.chen-yi-nianpu]], 1084 (Feb. 9, 1965, evening; Chen Yi with Zhou receives Babu, Minister of Commerce and Cooperatives, and the delegation). The order: after [[cal.1965-02-09.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 705, 707–08). Names: Zhou Enlai.'
     src:
       c: 163aae1c
       rows:
@@ -2979,15 +3005,17 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 435: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 7: 1'
         - 'w.chen-yi-nianpu 1084: ?'
-    tags: [name:zhou-enlai, polity:prc, polity:tanzania]
+    tags: [name:zhou-enlai, polity:prc, polity:tz]
     time_zone: Asia/Shanghai
   - id: cal.1965-02-09.china-leadership-2
     when: Feb. 9
     date: '1965-02-09'
     thread: china-zhou-foreign
     also: [latin-america, china-foreign]
+    follows:
+      - cal.1965-02-09.china-leadership-4
     c: Zhou receives Fuad Tom, Argentine lawyer, of the international lawyers' group that worked to free the nine Chinese held in Brazil.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 705 (Feb. 9, 1965); [[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 9, 1965; the lawyers'' group; the book names Fuad Tom (富亚德·托姆)). See [[cal.1965-01-29.china-leadership-2]]. Names: Zhou Enlai, Fuad Tom.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 705 (Feb. 9, 1965); [[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 9, 1965; the lawyers'' group; the book names Fuad Tom (富亚德·托姆)). The order: after [[cal.1965-02-09.china-leadership-4]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 435, its order on the page). See [[cal.1965-01-29.china-leadership-2]]. Names: Zhou Enlai, Fuad Tom.'
     src:
       c: db70b092
       rows:
@@ -3384,20 +3412,20 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [vietnam-hanoi, china-mao-foreign, china-liu, china-foreign]
-    c: Zhou, with Mao Zedong, Liu Shaoqi, Deng Xiaoping and other Party and state leaders, takes part in the demonstration of 1,500,000 in the capital supporting Vietnam's struggle against the United States.{1}
-    n: '"[Record of the Fifth Contact between Premier Zhou and Vice Premier Chen Yi and Kosygin (1)](https://digitalarchive.umd.edu/document/165487)" (Feb. 10, 1965), PRC FMA 109-03957-06, 121–135, trans. Stephen Mercado, Wilson Center Digital Archive (Zhou to Kosygin, 3:20 p.m.: at "our mass meeting this morning" Liu Ningyi spoke of the United States letting the South Vietnamese army invade the North for the first time, giving the DRV the right to strike back; not the number or the leaders present). [[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 10, 1965; Beijing; the time not given); [[w.lengxi-shinian-lunzhan-1956-1966]], 913 (the rally of Feb. 10, Mao and the leaders on Tiananmen; the number, see the variant); [[w.macfarquhar-origins-of-the-cultural]], III, 371 (Mao and his senior colleagues at the anti-American rally of 1,500,000 in Beijing, Feb. 10); [[w.yang-shangkun-riji]], II, 508 (Feb. 9, 1965; Tiananmen 天安门, 10 a.m. to before noon: the anti-American demonstration, Yang with Mao and the Standing Committee; Peng Zhen 彭真, Liu Ningyi 刘宁一, Hoàng Bắc 黄北, the DRV embassy''s chargé (the editors'' note), and the South Vietnamese representative speak; Zhou not named; the words: 上午10时，随主席等常委同志，去天安门参加反美示威，12时前结束); [[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 10, 1965; morning, 上午; Deng with Mao, Liu Shaoqi, Zhou Enlai and others at the rally of 1.5 million of the capital''s people in Tiananmen Square against American armed aggression against the DRV); [[w.peng-zhen-nianpu-1902]], IV, 396 (Feb. 10, 1965; Tiananmen Square; Peng Zhen presides at the meeting of 1.5 million supporting the Vietnamese people against U.S. armed aggression, Mao, Liu Shaoqi, Zhou Enlai, Deng Xiaoping and others there, and speaks: China cannot ignore the U.S. bombing and strafing of the DRV''s towns and villages; the whole people to strengthen preparations on every front to support Vietnam and beat back U.S. war provocations); [[w.chen-yi-nianpu]], 1084 (Feb. 10, 1965, morning, Tiananmen Square; Chen Yi with Mao, Liu Shaoqi and the other leaders). The day: Feb. 10. Zhou, talking with Kosygin on Feb. 10, speaks of "our mass meeting this morning" and "yesterday, on the 9th" (Wilson Center, doc. 165487, the fifth contact); the demonstration Yang puts on Feb. 9 (II, 508) is a variant; the same day''s entry in Yang has Kosygin back from Vietnam "today," which the record (3:20 p.m., "Arriving from Vietnam"), the Waijiao (435) and the Chen Yi nianpu (1084) put on Feb. 10. Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Deng Xiaoping.'
+    c: 'Zhou, with Mao Zedong, Liu Shaoqi, Deng Xiaoping and other Party and state leaders, takes part in the demonstration of 1,500,000 in the capital supporting Vietnam''s struggle against the United States.{1} Peng Zhen 彭真 presides and speaks: China cannot ignore the U.S. bombing and strafing of the DRV''s towns and villages; the whole people to strengthen preparations on every front to support Vietnam and beat back U.S. war provocations.{2} Liu Ningyi 刘宁一 speaks.{3} Chen Yi 陈毅 attends, in the morning.{4}'
+    n: '"[Record of the Fifth Contact between Premier Zhou and Vice Premier Chen Yi and Kosygin (1)](https://digitalarchive.umd.edu/document/165487)" (Feb. 10, 1965), PRC FMA 109-03957-06, 121–135, trans. Stephen Mercado, Wilson Center Digital Archive (Zhou to Kosygin, 3:20 p.m.: at "our mass meeting this morning" Liu Ningyi spoke of the United States letting the South Vietnamese army invade the North for the first time, giving the DRV the right to strike back; not the number or the leaders present). [[w.zhou-enlai-waijiao-huodong]], 435 (Feb. 10, 1965; Beijing; the time not given); [[w.lengxi-shinian-lunzhan-1956-1966]], 913 (the rally of Feb. 10, Mao and the leaders on Tiananmen; the number, see the variant); [[w.macfarquhar-origins-of-the-cultural]], III, 371 (Mao and his senior colleagues at the anti-American rally of 1,500,000 in Beijing, Feb. 10); [[w.yang-shangkun-riji]], II, 508 (Feb. 9, 1965; Tiananmen 天安门, 10 a.m. to before noon: the anti-American demonstration, Yang with Mao and the Standing Committee; Peng Zhen 彭真, Liu Ningyi 刘宁一, Hoàng Bắc 黄北, the DRV embassy''s chargé (the editors'' note), and the South Vietnamese representative speak; Zhou not named; the words: 上午10时，随主席等常委同志，去天安门参加反美示威，12时前结束); [[w.deng-xiaoping-nianpu-1904]], III, 1845 (Feb. 10, 1965; morning, 上午; Deng with Mao, Liu Shaoqi, Zhou Enlai and others at the rally of 1.5 million of the capital''s people in Tiananmen Square against American armed aggression against the DRV); [[w.peng-zhen-nianpu-1902]], IV, 396 (Feb. 10, 1965; Tiananmen Square; Peng Zhen presides at the meeting of 1.5 million supporting the Vietnamese people against U.S. armed aggression, Mao, Liu Shaoqi, Zhou Enlai, Deng Xiaoping and others there, and speaks: China cannot ignore the U.S. bombing and strafing of the DRV''s towns and villages; the whole people to strengthen preparations on every front to support Vietnam and beat back U.S. war provocations); [[w.chen-yi-nianpu]], 1084 (Feb. 10, 1965, morning, Tiananmen Square; Chen Yi with Mao, Liu Shaoqi and the other leaders); [[w.peng-zhen-nianpu-1902]], IV, 396; [[w.yang-shangkun-riji]], II, 508; [[w.chen-yi-nianpu]], 1084. The day: Feb. 10. Zhou, talking with Kosygin on Feb. 10, speaks of "our mass meeting this morning" and "yesterday, on the 9th" (Wilson Center, doc. 165487, the fifth contact); the demonstration Yang puts on Feb. 9 (II, 508) is a variant; the same day''s entry in Yang has Kosygin back from Vietnam "today," which the record (3:20 p.m., "Arriving from Vietnam"), the Waijiao (435) and the Chen Yi nianpu (1084) put on Feb. 10. Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Liu Ningyi, Chen Yi.'
     src:
-      c: fd70939f
+      c: 8c35a8ca
       rows:
         - 'w.zhou-enlai-waijiao-huodong 435: 1'
         - 'w.lengxi-shinian-lunzhan-1956-1966 913: 1'
         - 'w.macfarquhar-origins-of-the-cultural III, 371: 1'
-        - 'w.yang-shangkun-riji II, 508: ?'
         - 'w.deng-xiaoping-nianpu-1904 III, 1845: 1'
         - 'https://digitalarchive.umd.edu/document/165487: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 396: ?'
-        - 'w.chen-yi-nianpu 1084: ?'
-    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping]
+        - 'w.peng-zhen-nianpu-1902 IV, 396: 2'
+        - 'w.yang-shangkun-riji II, 508: 3'
+        - 'w.chen-yi-nianpu 1084: 4'
+    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:liu-ningyi, name:chen-yi]
     variants:
       - unit: '1'
         witness: w.lengxi-shinian-lunzhan-1956-1966
@@ -3488,7 +3516,7 @@ entries:
       c: 7565029e
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 7: all'
-    tags: [polity:prc, polity:tanzania]
+    tags: [polity:prc, polity:tz]
   - id: cal.1965-02-10.china-leadership-7
     when: Feb. 10
     date: '1965-02-10'
@@ -3550,8 +3578,10 @@ entries:
     when: Feb. 10
     date: '1965-02-10'
     thread: china-economy
+    follows:
+      - cal.1965-02-10.china-leadership-3
     c: Peng Zhen 彭真, after men sent on Liu Shaoqi's 刘少奇 instruction of Jan. 20 heard worker activists, groups and factory leaders and the city committees at Tianjin 天津 and Shanghai 上海, revises again the Center's notice on handling relations of group leaders and workers in industry and communications, and sends it to Mao 毛泽东, Liu and others.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 397. Made public: 2012. Names: Peng Zhen, Liu Shaoqi, Mao Zedong.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 397. Made public: 2012. The order: after [[cal.1965-02-10.china-leadership-3]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 396, 397). Names: Peng Zhen, Liu Shaoqi, Mao Zedong.'
     src:
       c: 74d36a3e
       rows:
@@ -3917,8 +3947,10 @@ entries:
     time: 1965-02-11T23:30Z
     place: washington
     thread: vietnam-congress
+    follows:
+      - cal.1965-02-11.conservation
     c: 'The second of the ten Congressional receptions, 6:30 p.m.: Lady Bird Johnson meets the guests in the East Room, then the Green Room.'
-    n: '[[w.johnson-white-house-diary]], 242 (Mrs. Johnson''s account; not the briefing). See [[cal.1965-02-09.vietnam-congress-3]]. Names: Johnson.'
+    n: '[[w.johnson-white-house-diary]], 242 (Mrs. Johnson''s account; not the briefing). The order: after [[cal.1965-02-11.conservation]], the diary''s order alone ([[w.johnson-white-house-diary]], 240–42, 242, under the day''s heading). See [[cal.1965-02-09.vietnam-congress-3]]. Names: Johnson.'
     tags: [name:johnson-lady-bird]
   - id: cal.1965-02-11.china-leadership-2
     when: Feb. 11
@@ -3946,8 +3978,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [soviet-union, china-foreign]
+    follows:
+      - cal.1965-02-11.china-leadership-2
     c: 'Zhou, accompanying Kosygin to the airport, says on the road that the two sides'' views on foreign and international questions need regular exchange; differences of view and policy can be held, understood through unpublicized, informal exchanges; not everything at once, but many exchanges will show each side''s thinking. On state relations: China''s Friendship Association will agree to the Soviet–Chinese Friendship Association''s plan, on equal terms, beginning with the fifteenth anniversary of the treaty; Sino-Soviet trade in 1965 to grow somewhat over last year; cultural exchange to go on with fewer items; on travel, best to carry out the agreement.'
-    n: '[[w.zhou-enlai-waijiao-huodong]], 436 (Feb. 11, 1965; 1:35 p.m.; on the road to the airport, Beijing); [[w.chen-yi-nianpu]], 1084 (Feb. 11, 1965, afternoon; Chen Yi at the airport to see off Kosygin''s delegation, leaving for Korea). Made public: 1993. Check: [[cal.1965-02-05.china-leadership]] (Zhou nianpu) holds Zhou''s proposals to Kosygin on the same matters, Feb. 5–6. Names: Zhou Enlai, Kosygin.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 436 (Feb. 11, 1965; 1:35 p.m.; on the road to the airport, Beijing); [[w.chen-yi-nianpu]], 1084 (Feb. 11, 1965, afternoon; Chen Yi at the airport to see off Kosygin''s delegation, leaving for Korea). Made public: 1993. Check: [[cal.1965-02-05.china-leadership]] (Zhou nianpu) holds Zhou''s proposals to Kosygin on the same matters, Feb. 5–6. The order: after [[cal.1965-02-11.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 436, its order on the page; [[w.chen-yi-nianpu]], 1084, its order on the page). Names: Zhou Enlai, Kosygin.'
     src:
       c: fa4ab7ab
       rows:
@@ -3961,13 +3995,15 @@ entries:
     place: peking
     thread: china-foreign
     also: [africa]
+    follows:
+      - cal.1965-02-11.soviet-union
     c: Tanzania's first ambassador to China presents his credentials to Liu Shaoqi. He arrived in Beijing Feb. 6.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 8 (Feb. 11, 1965). Names: Liu Shaoqi. Check: the ambassador''s name, given in the Chinese as 哈塞·特瓦·赛义德·特瓦.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 8 (Feb. 11, 1965). The order: after [[cal.1965-02-11.soviet-union]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 7–8, 8). Names: Liu Shaoqi. Check: the ambassador''s name, given in the Chinese as 哈塞·特瓦·赛义德·特瓦.'
     src:
       c: ef80b2cc
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 8: all'
-    tags: [polity:prc, polity:tanzania, name:liu-shaoqi]
+    tags: [polity:prc, polity:tz, name:liu-shaoqi]
   - id: cal.1965-02-11.china-leadership-5
     when: Feb. 11
     date: '1965-02-11'
@@ -4018,6 +4054,7 @@ entries:
   - id: cal.1965-02-12.legislatures-ia
     when: Feb. 12
     date: '1965-02-12'
+    place: iowa
     thread: legislatures
     also: [court]
     c: Iowa. The federal court holds the General Assembly's make-up void for future elections. The Assembly adopts a new temporary plan, Senate 61 (Check the date).
@@ -4106,8 +4143,10 @@ entries:
     date: '1965-02-12'
     time: 1965-02-12T22:00Z
     thread: transition-and-staff
+    follows:
+      - cal.1965-02-12.program
     c: 'At 5 p.m. Lady Bird Johnson with Clark Clifford, Bill Heath and Busby on the Lyndon Baines Johnson Library: the University of Texas wants his papers, and proposes land, a building and a School of Political Science or Public Affairs named for him, at several million dollars.'
-    n: '[[w.johnson-white-house-diary]], 243. Made public: 1970. Names: Clifford, Busby, Johnson, Lady Bird Johnson.'
+    n: '[[w.johnson-white-house-diary]], 243. Made public: 1970. The order: after [[cal.1965-02-12.program]], the diary''s order alone ([[w.johnson-white-house-diary]], 242–43, 243, under the day''s heading). Names: Clifford, Busby, Johnson, Lady Bird Johnson.'
     tags: [name:johnson-lady-bird, name:johnson-lyndon-b, name:clifford-clark, name:busby-horace, state:tx]
   - id: cal.1965-02-12.transition-and-staff-2
     when: Feb. 12
@@ -4136,7 +4175,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 436: 1, 3'
         - 'w.zhonghua-renmin-gongheguo-waijiao 8: 1'
         - 'w.chen-yi-nianpu 1084: ?'
-    tags: [name:zhou-enlai, polity:prc, polity:kuwait]
+    tags: [name:zhou-enlai, polity:prc, polity:kw]
     time_zone: Asia/Shanghai
   - id: cal.1965-02-12.china-leadership-2
     when: Feb. 12
@@ -4154,8 +4193,10 @@ entries:
     when: Feb. 12
     date: '1965-02-12'
     thread: china-center
+    follows:
+      - cal.1965-02-12.china-leadership-2
     c: Wang Yuming 王愈明 telephones Yang Shangkun 杨尚昆; an hour.
-    n: '[[w.yang-shangkun-riji]], II, 509 (Feb. 12, 1965). The words: 晚间王愈明来了电话，谈了1小时 (II, 509). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Wang Yuming, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 509 (Feb. 12, 1965). The words: 晚间王愈明来了电话，谈了1小时 (II, 509). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1965-02-12.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 509, its order on the page). Names: Wang Yuming, Yang Shangkun.'
     src:
       c: 8a3e7a2b
       rows:
@@ -4374,8 +4415,10 @@ entries:
     when: Feb. 13
     date: '1965-02-13'
     thread: china-mao
+    follows:
+      - cal.1965-02-13.china-leadership
     c: 'Mao approves the Central Committee''s draft notice on handling the relations of group leaders 班组长 and workers in industrial and transport enterprises 关于正确地处理工业、交通企业中班组长同工人群众关系问题的通知: "Agreed, issue." He adds a passage: in this movement boldly mobilize the masses, develop criticism and self-criticism, unite the great majority of cadres, workshop and factory level and above, and deal only with the very few who stubbornly take the capitalist road. The Center issues the notice Feb. 16.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 10–11 (Feb. 13, 1965; Mao''s note and his insertion; printed from the manuscript and his revised copy); [[w.peng-zhen-nianpu-1902]], IV, 397 (Feb. 13, 1965; Mao on Peng Zhen''s revised notice on group leaders and workers: "同意，照发," adding: unite most cadres, shop and factory level and up, rectify only the very few diehards firmly on the capitalist road; on the 16th the Center issues it to the enterprises'' Party committees and work teams). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). To check: Central Committee, notice on correctly handling the relations between group leaders and the worker masses in industrial and transport enterprises, issued Feb. 16, 1965 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 10 n.1). Names: Mao Zedong.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 10–11 (Feb. 13, 1965; Mao''s note and his insertion; printed from the manuscript and his revised copy); [[w.peng-zhen-nianpu-1902]], IV, 397 (Feb. 13, 1965; Mao on Peng Zhen''s revised notice on group leaders and workers: "同意，照发," adding: unite most cadres, shop and factory level and up, rectify only the very few diehards firmly on the capitalist road; on the 16th the Center issues it to the enterprises'' Party committees and work teams). Made public: [[w.peng-zhen-nianpu-1902]], IV, 397 (2012; marking not seen). Printed for internal circulation: Mao''s insertion, in the notice as the Center issued it, Feb. 16, 1965 (rulings 80, 86(1)); [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). The order: after [[cal.1965-02-13.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVIII, 8–9, 10–11). To check: Central Committee, notice on correctly handling the relations between group leaders and the worker masses in industrial and transport enterprises, issued Feb. 16, 1965 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 10 n.1). Names: Mao Zedong.'
     src:
       c: d7522a2a
       rows:
@@ -4388,8 +4431,10 @@ entries:
     date: '1965-02-13'
     thread: china-mao-foreign
     also: [vietnam-hanoi, china-liu, china-zhou-foreign, china-foreign]
+    follows:
+      - cal.1965-02-13.china-leadership-2
     c: 'Mao, Liu Shaoqi 刘少奇, Zhu De 朱德 and Zhou Enlai 周恩来 telegraph Brezhnev, Mikoyan and Kosygin on the 15th anniversary of the Sino-Soviet treaty of friendship, alliance and mutual assistance 《中苏友好同盟互助条约》: the treaty serves both peoples and the socialist camp; American armed aggression against the DRV is aggression on the whole camp; China stands with the Soviet people whatever happens; support for Vietnam and Indochina, against the arming of Japan and West Germany, for Cuba and the Congo (Leopoldville).'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 12–14 (Feb. 13, 1965; printed from *Renmin ribao*, Feb. 14, 1965). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Brezhnev, Mikoyan, Kosygin.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 12–14 (Feb. 13, 1965; printed from *Renmin ribao*, Feb. 14, 1965). The order: after [[cal.1965-02-13.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVIII, 10–11, 12–14). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Brezhnev, Mikoyan, Kosygin.'
     src:
       c: c04bd745
       rows:
@@ -4424,8 +4469,10 @@ entries:
     date: '1965-02-13'
     place: peking
     thread: china-political-legal
+    follows:
+      - cal.1965-02-13.china-leadership-5
     c: Peking 北京. Peng Zhen 彭真 presides at the third NPC Standing Committee's 全国人大常委会 second session, which divides the work of the eight deputy secretaries-general, Wu Xinyu 武新宇, first deputy, to head the Standing Committee's General Office, the other seven its deputy heads.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 397. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 397. The order: after [[cal.1965-02-13.china-leadership-5]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 397, its order on the page). Names: Peng Zhen.'
     src:
       c: 3d94bbba
       rows:
@@ -4469,6 +4516,20 @@ entries:
       - 1965-02-13T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1965-02-13.vietnam-humphrey
+    when: Feb. 13
+    date: '1965-02-13'
+    thread: vietnam-humphrey
+    also: [vietnam]
+    c: 'Thomas L. Hughes, State''s Director of Intelligence and Research and Humphrey''s former assistant, telephones Humphrey that night, Humphrey left out of the day''s meeting: "the die was cast"; any last chance to weigh in must be taken at once.'
+    n: '[[w.gibbons-u-s-government-and]], III, 92 (Hughes''s account; the night of the 13th). To check: *Washington Post*, May 9, 1976 (cited by [[w.gibbons-u-s-government-and]], III, 92 n.127). See [[cal.1965-02-08.vietnam-congress-3]]. Names: Hughes, Humphrey.'
+    tags: [name:hughes-thomas-l, name:humphrey-hubert-h]
+    time_range:
+      - 1965-02-14T03:00Z
+      - 1965-02-14T05:00Z
+    time_band: night
+    time_zone: America/New_York
+    range_basis: record
   - id: cal.1965-02-14.vietnam-congress
     when: Feb. 14
     date: '1965-02-14'
@@ -4531,6 +4592,7 @@ entries:
   - id: cal.1965-02-14.laos
     when: Feb. 14
     date: '1965-02-14'
+    place: hua-muong
     thread: laos
     c: Hua Muong, Lima Site 58, falls; the Meo back to Na Khang, Lima Site 36, with their families. Air America Caribous lift several thousand to Sam Thong and Long Tieng. Muong Khao, Pha Thom and Ban Na Lieu had fallen Feb. 8–10, despite seventeen T-28 sorties Feb. 10.
     n: '[[w.anthony-war-in-northern-laos]], 153. To check: ARMA Vientiane to DA, CX-88, 120600Z Feb. 65 (cited by [[w.anthony-war-in-northern-laos]], 153 n.68a); AmEmb Vientiane to SECSTATE, 1277, Feb. 13, 1965 (cited by [[w.anthony-war-in-northern-laos]], 153 n.68b); COMUSMACV, 140453Z Feb. 65 (cited by [[w.anthony-war-in-northern-laos]], 153 n.68c). Names: Vang Pao.'
@@ -4587,8 +4649,10 @@ entries:
     date: '1965-02-14'
     thread: china-four-cleanups
     also: [china-propaganda]
+    follows:
+      - cal.1965-02-14.china-leadership-2
     c: 'Peng Zhen 彭真 writes to Liu Shaoqi 刘少奇: in the Peking University 北京大学 "four clean-ups" the Propaganda Department''s work team and the head of the Peking committee''s university department "disagree," and the school is now much divided; with the Propaganda Department inquiry group''s paper of August 1964 from the personnel files on the families and origins of the main cadres of the school and departments, and the August 30 comment of its executive deputy head: "看来，北大硬是存在‘夺印’问题."'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 397–398. Made public: 2012. See [[cal.1964-12-13.china-leadership-3]]. Names: Peng Zhen, Liu Shaoqi.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 397–398. Made public: 2012. The order: after [[cal.1965-02-14.china-leadership-2]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 397, 397–398, its order on the pages). See [[cal.1964-12-13.china-leadership-3]]. Names: Peng Zhen, Liu Shaoqi.'
     src:
       c: d2d7cd8e
       rows:
@@ -4613,6 +4677,15 @@ entries:
     c: 'The Center''s General Office 中央办公厅, by notice: the Center has decided to merge the Peng Dehuai special case review committee 彭德怀专案审查委员会 and the Xi Zhongxun special case review committee 习仲勋专案审查委员会 into one, the Peng Dehuai and Xi Zhongxun special case review committee.'
     n: '[[w.peng-dehuai-nianpu]], 784. Made public: 1998. Names: Peng Dehuai, Xi Zhongxun.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai, name:xi-zhongxun]
+  - id: cal.1965-02-14.vietnam-humphrey
+    when: Feb. 14
+    date: '1965-02-14'
+    place: georgia
+    thread: vietnam-humphrey
+    also: [vietnam]
+    c: 'Humphrey, with Hughes, flies to Georgia on the private plane of Ford Bell, a supporter from Minneapolis. At Bell''s plantation he reads the latest documents Hughes has brought and decides to write Johnson on the domestic political effects of more military involvement: "I can only talk to him as a long-standing political ally."'
+    n: '[[w.gibbons-u-s-government-and]], III, 92 (Hughes''s account). To check: *Washington Post*, May 9, 1976 (cited by [[w.gibbons-u-s-government-and]], III, 92 n.127). See [[cal.1965-02-13.vietnam-humphrey]]. Names: Humphrey, Hughes, Johnson.'
+    tags: [name:humphrey-hubert-h, name:hughes-thomas-l, name:johnson-lyndon-b, state:ga]
   - id: cal.1965-02-15.vietnam
     when: Feb. 15
     date: '1965-02-15'
@@ -4762,8 +4835,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [soviet-union, china-foreign]
+    follows:
+      - cal.1965-02-15.china-leadership-8
     c: Zhou attends the reception given by the Soviet embassy for the fifteenth anniversary of the Sino-Soviet treaty of friendship, alliance and mutual assistance.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 436 (Feb. 15, 1965; evening; Beijing); [[w.peng-zhen-nianpu-1902]], IV, 398 (Feb. 15, 1965, evening; Peng Zhen, with Zhou Enlai, at the Soviet Embassy''s reception for the fifteenth anniversary of the treaty of friendship, alliance and mutual assistance); [[w.chen-yi-nianpu]], 1085 (Feb. 15, 1965, evening; Chen Yi speaks: the treaty the fruit of the two peoples'' fighting friendship; weakening the alliance serves only imperialism headed by the United States; China has always treasured Sino-Soviet unity). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 436 (Feb. 15, 1965; evening; Beijing); [[w.peng-zhen-nianpu-1902]], IV, 398 (Feb. 15, 1965, evening; Peng Zhen, with Zhou Enlai, at the Soviet Embassy''s reception for the fifteenth anniversary of the treaty of friendship, alliance and mutual assistance); [[w.chen-yi-nianpu]], 1085 (Feb. 15, 1965, evening; Chen Yi speaks: the treaty the fruit of the two peoples'' fighting friendship; weakening the alliance serves only imperialism headed by the United States; China has always treasured Sino-Soviet unity). The order: after [[cal.1965-02-15.china-leadership-8]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 398, its order on the page). Names: Zhou Enlai.'
     src:
       c: 40a0db13
       rows:
@@ -4853,8 +4928,10 @@ entries:
     date: '1965-02-15'
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1965-02-15.china-leadership-3
     c: Peking 北京. Peng Zhen 彭真 calls Zheng Tianxiang 郑天翔, Wu Lengxi 吴冷西, Xu Liqun 许立群 and others to a meeting.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 398. The words: 晚 (IV, 398). Made public: 2012. Names: Peng Zhen, Wu Lengxi, Xu Liqun.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 398. The words: 晚 (IV, 398). Made public: 2012. The order: after [[cal.1965-02-15.china-leadership-3]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 398, its order on the page). Names: Peng Zhen, Wu Lengxi, Xu Liqun.'
     src:
       c: 1db7e005
       rows:
@@ -4878,6 +4955,14 @@ entries:
         - 'w.friedman-shadow-cold-war 125: all'
         - 'via x.1965-02-15.report-soviet-east-european-department-mfa-foreign: ?'
     tags: [polity:prc, vis:only:prc, ok:fields-place, name:aidit-dipa-nusantara]
+  - id: cal.1965-02-15.vietnam-humphrey
+    when: Feb. 15
+    date: '1965-02-15'
+    thread: vietnam-humphrey
+    also: [vietnam]
+    c: On the flight back to Washington from Georgia, Hughes drafts Humphrey's memorandum to Johnson on the war's politics, dated Feb. 15.
+    n: '[FRUS 1964–68, II, doc. 134](https://history.state.gov/historicaldocuments/frus1964-68v02/d134) (the source note: an earlier version, drafted by Hughes of INR and dated Feb. 15, printed in Humphrey''s *Education of a Public Man*, 320–24). [[w.gibbons-u-s-government-and]], III, 92 (drafted by Hughes on the plane back to Washington, Feb. 15). To check: [[w.humphrey-education-of-a-public-1976]], 320–24. See [[cal.1965-02-13.vietnam-humphrey]]. Names: Hughes, Humphrey, Johnson.'
+    tags: [name:hughes-thomas-l, name:humphrey-hubert-h, name:johnson-lyndon-b, ok:fields-place]
   - id: cal.1965-02-16.vietnam
     when: Feb. 16
     date: '1965-02-16'
@@ -5145,7 +5230,7 @@ entries:
       - cal.1965-02-16.vietnam-diplomacy
     c: The Soviet side asks China's view of negotiations on Vietnam; China answers that it would first ask the Vietnamese, as Zhou tells Ben Bella on Mar. 31. By Zhou's account to the Romanian leaders, Mar. 25, the Soviets then ask the Chinese, who say they must first know Hanoi's view.
     n: '"[Transcript of Conversations Between the Romanian Delegation Led by First Secretary of the C.C. of the R.W.P., Nicolae Ceausescu, and the Chinese Delegation, Led by Premier of the Council of State of the Chinese P.R., Zhou Enlai](https://digitalarchive.umd.edu/document/122552)" (Mar. 25, 1965), Document 252 in Romulus Ioan Budura, Politica independenţă a României şi relaţiile Româno-Chineze, 1954–1975: Documente, Bucharest, The National Archives, 2008 and Relaţiile Româno-Chineze, 1880–1974: Documente, Bucharest, Romanian Foreign Ministry and The National Archives, 2005, p. 690–714; ANR, fond C.C. al P.C.R. – Secţia Cancelarie, dosar nr. 39/1965, f. 53–86, Wilson Center Digital Archive. Zhou: ''on 16 February of this year''; Đồng ''responded on the spot''. "[Record of the Second Meeting between Premier Zhou and President Ben Bella](https://digitalarchive.umd.edu/document/165405)" (Mar. 31, 1965), PRC FMA 203-00651-02, 55–85, trans. Stephen Mercado, Wilson Center Digital Archive (Zhou''s account: "This was on 16 February"; before it Kosygin, back from Vietnam, had proposed negotiations with the United States, Phạm Văn Đồng refusing them under bombing). The record gives no place or hour. [[w.khoo-collateral-damage]], 26 (on Kosygin''s return to Moscow, Feb. 16, the Soviet proposal for an international conference on Vietnam; Peking then turns against one). Made public: 2005 ([[w.relatiile-romano-chineze-1880]], Document 252, 690–714). To check: [[w.yang-kuisong-changes-in-mao-zedongs]], 32 (cited by [[w.khoo-collateral-damage]], 26 n.105); [[w.luthi-sino-soviet-split]], 315–316 (cited by [[w.khoo-collateral-damage]], 26 n.106). Names: Zhou Enlai, Ben Bella. Check: the year the Archive posted the document.'
-    tags: [polity:prc, polity:ussr, name:zhou-enlai, name:ben-bella-ahmed, vis:only:prc+ussr, vis:from:algeria:1965-03-31]
+    tags: [polity:prc, polity:ussr, name:zhou-enlai, name:ben-bella-ahmed, vis:only:prc+ussr, vis:from:dz:1965-03-31]
   - id: cal.1965-02-16.vietnam-diplomacy
     when: Feb. 16
     date: '1965-02-16'
@@ -5153,7 +5238,7 @@ entries:
     also: [soviet-union, china]
     c: By Zhou's account to the Romanian leaders, Mar. 25, the Soviet government asks the DRV's whether peace talks can be held, and Phạm Văn Đồng answers on the spot that the DRV does not agree.
     n: '"[Transcript of Conversations Between the Romanian Delegation Led by First Secretary of the C.C. of the R.W.P., Nicolae Ceausescu, and the Chinese Delegation, Led by Premier of the Council of State of the Chinese P.R., Zhou Enlai](https://digitalarchive.umd.edu/document/122552)" (Mar. 25, 1965), Document 252 in Romulus Ioan Budura, Politica independenţă a României şi relaţiile Româno-Chineze, 1954–1975: Documente, Bucharest, The National Archives, 2008 and Relaţiile Româno-Chineze, 1880–1974: Documente, Bucharest, Romanian Foreign Ministry and The National Archives, 2005, p. 690–714; ANR, fond C.C. al P.C.R. – Secţia Cancelarie, dosar nr. 39/1965, f. 53–86, Wilson Center Digital Archive. Zhou: ''on 16 February of this year''; Đồng ''responded on the spot''. Made public: 2005 ([[w.relatiile-romano-chineze-1880]], Document 252, 690–714). The approach to the Chinese is its own entry. Names: Phạm Văn Đồng, Zhou Enlai. Check: a Soviet or Vietnamese record of the request.'
-    tags: [ok:fields-place, polity:ussr, polity:drv, polity:prc, name:pham-van-dong, name:zhou-enlai, vis:only:ussr+drv+prc, vis:from:romania:1965-03-25]
+    tags: [ok:fields-place, polity:ussr, polity:drv, polity:prc, name:pham-van-dong, name:zhou-enlai, vis:only:ussr+drv+prc, vis:from:ro:1965-03-25]
   - id: cal.1965-02-16.china-leadership-3
     when: Feb. 16
     date: '1965-02-16'
@@ -5171,7 +5256,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives Lars P. Jensen 拉尔斯·普·任生, Denmark's Minister of Commerce, his wife and party.
     n: '[[w.chen-yi-nianpu]], 1085. The words: 上午 (1085). Names: Chen Yi.'
-    tags: [polity:prc, polity:denmark, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:dk, name:chen-yi, ok:fields-place]
     time_range:
       - 1965-02-15T22:00Z
       - 1965-02-16T04:00Z
@@ -5305,7 +5390,7 @@ entries:
         - 'w.logevall-choosing-war 347: 1, 2'
         - 'w.logevall-choosing-war 356: 4'
         - 'w.barrett-uncertain-warriors 19–20: 2'
-    tags: [name:humphrey-hubert-h, name:johnson-lyndon-b]
+    tags: [name:humphrey-hubert-h, name:johnson-lyndon-b, ok:note-substance]
     time_range:
       - 1965-02-17T14:00Z
       - 1965-02-17T22:00Z
@@ -5602,8 +5687,10 @@ entries:
     date: '1965-02-17'
     place: peking
     thread: china-center
+    follows:
+      - cal.1965-02-17.china-leadership-6
     c: Yang Shangkun 杨尚昆 and Luo Qingchang 罗青长 by telephone.
-    n: '[[w.yang-shangkun-riji]], II, 510 (Feb. 17, 1965). The words: 晚间清理文件，准备行装，并与子文、青长、富春通了电话 (II, 510). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Luo Qingchang.'
+    n: '[[w.yang-shangkun-riji]], II, 510 (Feb. 17, 1965). The words: 晚间清理文件，准备行装，并与子文、青长、富春通了电话 (II, 510). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1965-02-17.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 510, its order in the item). Names: Yang Shangkun, Luo Qingchang.'
     src:
       c: 0bb46b2c
       rows:
@@ -5619,8 +5706,10 @@ entries:
     date: '1965-02-17'
     place: peking
     thread: china-center
+    follows:
+      - cal.1965-02-17.china-leadership-7
     c: Yang Shangkun 杨尚昆 and Li Fuchun 李富春 by telephone.
-    n: '[[w.yang-shangkun-riji]], II, 510 (Feb. 17, 1965). The words: 晚间清理文件，准备行装，并与子文、青长、富春通了电话 (II, 510). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Li Fuchun.'
+    n: '[[w.yang-shangkun-riji]], II, 510 (Feb. 17, 1965). The words: 晚间清理文件，准备行装，并与子文、青长、富春通了电话 (II, 510). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1965-02-17.china-leadership-7]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 510, its order in the item). Names: Yang Shangkun, Li Fuchun.'
     src:
       c: c0ecab67
       rows:
@@ -5676,7 +5765,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 cables Bista 比斯塔, Nepal's Foreign Minister, on Nepal's Democracy Day.
     n: '[[w.chen-yi-nianpu]], 1085. Names: Chen Yi.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:np, name:chen-yi, ok:fields-place]
   - id: cal.1965-02-17.china-leadership-12
     when: Feb. 17
     date: '1965-02-17'
@@ -5702,10 +5791,10 @@ entries:
     place: marion-al
     thread: voting-rights-selma
     also: [alabama]
-    c: Marion, Perry County.{1} A night march of some 500 from Zion Methodist Church toward the jail, where an SCLC worker is held;{2} the street lights go out, and state troopers and local police beat the marchers back.{3} A trooper shoots Jimmie Lee Jackson, 26, in a café where he had gone with his mother and grandfather.{4} He dies at Selma, Feb. 26.{5} Check.{6}
-    n: '[[w.garrow-bearing-the-cross]], 391–92 (not the count, nor Jackson''s death); [[w.branch-at-canaans-edge]], 8 (the troopers, the street lights shot out, Jackson''s age and his death two days before Feb. 28; not the count, nor the café); [[w.mann-walls-of-jericho]], 451–52 (the march from Zion Methodist; the beatings; Jackson shot, dead eight days later); [[w.branch-pillar-of-fire]], 592–93; [[w.kotz-judgment-days]], 275–76 (9:30 p.m., Zion''s Chapel; Chief Harris; Lingo and fifty troopers; Mack''s Cafe; Cager Lee, Viola and Jimmie Lee Jackson; Clark: "Things got a little too quiet for me over in Selma"); [[w.bernstein-guns-or-butter]], 221–22 (Orange arrested that day; Vivian at Zion Chapel; Pete Fisher of UPI clubbed, Valeriani of NBC six stitches; Mack''s Cafe); [[w.young-easy-burden]], 353; [[w.califano-triumph-and-tragedy-of]], 55 (Feb. 26, "a young Selma black was shot and clubbed to death"; not Jackson''s name or Marion). Check: Branch gives four hundred leaving Mount Zion at 9:30 p.m., Albert Turner and James Dobynes leading, the march toward the jail for James Orange; Mack''s Cafe (593). Check: Kotz gives four hundred marchers (275). Check: Bernstein, 222, dates Jackson''s death Feb. 16. Check: Young, 353, dates the night march Feb. 17 and has Jackson die "Within two days.". Check: Califano, 55, has a "young Selma black" shot and clubbed to death Feb. 26; the entry, shot by a trooper at Marion, dying at Selma Feb. 26. To check: [[w.garrow-protest-at-selma]]; [[w.may-bending-toward-justice]]; [[w.fairclough-to-redeem-the-soul]]; Fager, Selma 1965 (1985), 72–73 (cited by [[w.branch-pillar-of-fire]], 592); Int. C. T. Vivian, May 26, 1990 (cited by [[w.branch-pillar-of-fire]], 592); Int. Willie Bolden, May 14, 1992 (cited by [[w.branch-pillar-of-fire]], 592); Hampton, Voices of Freedom, 222–23 (cited by [[w.branch-pillar-of-fire]], 592); Fager, Selma 1965 (1985), 72–74 (cited by [[w.branch-pillar-of-fire]], 593); [*New York Times*, Feb. 19, 1965](https://timesmachine.nytimes.com/timesmachine/1965/02/19/issue.html), at 1, 29 (cited by [[w.branch-pillar-of-fire]], 593); [*New York Times*, Feb. 20, 1965](https://timesmachine.nytimes.com/timesmachine/1965/02/20/issue.html), at 1 (cited by [[w.branch-pillar-of-fire]], 593); STJ, Feb. 19, 1965, p. 1 (cited by [[w.branch-pillar-of-fire]], 593); Affidavit of Viola Jackson, Feb. 23, 1965, Inter-Citizens Committee of Birmingham (cited by [[w.branch-pillar-of-fire]], 593); Affidavit of Cager Lee, Feb. 23, 1965, Inter-Citizens Committee of Birmingham (cited by [[w.branch-pillar-of-fire]], 593). See [[cal.1965-01-02.voting-rights]]; [[cal.1965-02-01.voting-rights]]. Names: Jackson.'
+    c: 'Marion, Perry County.{1} A night march of some 500 from Zion Methodist Church toward the jail, where an SCLC worker is held;{2} the street lights go out, and state troopers and local police beat the marchers back.{3} After a speech by C. T. Vivian, just out of jail, the march sets out at 9:30 p.m.; Police Chief T. O. Harris declares an unlawful assembly; Colonel Al Lingo and fifty troopers wade in with nightsticks.{7} A trooper shoots Jimmie Lee Jackson, 26, in a café where he had gone with his mother and grandfather.{4} He dies at Selma, Feb. 26.{5} Check.{6} Pete Fisher of UPI is clubbed and his camera smashed; Richard Valeriani of NBC takes six stitches.{8} Sheriff Jim Clark, among the troopers in sports clothes with a nightstick, asked why: "Things got a little too quiet for me over in Selma tonight."{9}'
+    n: '[[w.garrow-bearing-the-cross]], 391–92 (not the count, nor Jackson''s death); [[w.branch-at-canaans-edge]], 8 (the troopers, the street lights shot out, Jackson''s age and his death two days before Feb. 28; not the count, nor the café); [[w.mann-walls-of-jericho]], 451–52 (the march from Zion Methodist; the beatings; Jackson shot, dead eight days later); [[w.branch-pillar-of-fire]], 592–93; [[w.kotz-judgment-days]], 275–76 (9:30 p.m., Zion''s Chapel; Chief Harris; Lingo and fifty troopers; Mack''s Cafe; Cager Lee, Viola and Jimmie Lee Jackson; Clark: "Things got a little too quiet for me over in Selma"); [[w.bernstein-guns-or-butter]], 221–22 (Orange arrested that day; Vivian at Zion Chapel; Pete Fisher of UPI clubbed, Valeriani of NBC six stitches; Mack''s Cafe); [[w.young-easy-burden]], 353; [[w.califano-triumph-and-tragedy-of]], 55 (Feb. 26, "a young Selma black was shot and clubbed to death"; not Jackson''s name or Marion); [[w.kotz-judgment-days]], 275; [[w.bernstein-guns-or-butter]], 222; [[w.kotz-judgment-days]], 276. Check: Branch gives four hundred leaving Mount Zion at 9:30 p.m., Albert Turner and James Dobynes leading, the march toward the jail for James Orange; Mack''s Cafe (593). Check: Kotz gives four hundred marchers (275). Check: Bernstein, 222, dates Jackson''s death Feb. 16. Check: Young, 353, dates the night march Feb. 17 and has Jackson die "Within two days.". Check: Califano, 55, has a "young Selma black" shot and clubbed to death Feb. 26; the entry, shot by a trooper at Marion, dying at Selma Feb. 26. Check: Bernstein, 221–22, has Vivian, jailed in Selma that day and released, call for the march; Kotz, 275, has King order it. To check: [[w.garrow-protest-at-selma]]; [[w.may-bending-toward-justice]]; [[w.fairclough-to-redeem-the-soul]]; Fager, Selma 1965 (1985), 72–73 (cited by [[w.branch-pillar-of-fire]], 592); Int. C. T. Vivian, May 26, 1990 (cited by [[w.branch-pillar-of-fire]], 592); Int. Willie Bolden, May 14, 1992 (cited by [[w.branch-pillar-of-fire]], 592); Hampton, Voices of Freedom, 222–23 (cited by [[w.branch-pillar-of-fire]], 592); Fager, Selma 1965 (1985), 72–74 (cited by [[w.branch-pillar-of-fire]], 593); [*New York Times*, Feb. 19, 1965](https://timesmachine.nytimes.com/timesmachine/1965/02/19/issue.html), at 1, 29 (cited by [[w.branch-pillar-of-fire]], 593); [*New York Times*, Feb. 20, 1965](https://timesmachine.nytimes.com/timesmachine/1965/02/20/issue.html), at 1 (cited by [[w.branch-pillar-of-fire]], 593); STJ, Feb. 19, 1965, p. 1 (cited by [[w.branch-pillar-of-fire]], 593); Affidavit of Viola Jackson, Feb. 23, 1965, Inter-Citizens Committee of Birmingham (cited by [[w.branch-pillar-of-fire]], 593); Affidavit of Cager Lee, Feb. 23, 1965, Inter-Citizens Committee of Birmingham (cited by [[w.branch-pillar-of-fire]], 593). See [[cal.1965-01-02.voting-rights]]; [[cal.1965-02-01.voting-rights]]. Names: Jackson, Lingo, Jim Clark.'
     src:
-      c: 2a712544
+      c: f286822c
       rows:
         - 'w.garrow-bearing-the-cross 391–92: 1, 2, 3, 4'
         - 'via w.garrow-bearing-the-cross 391 n.33a: 1, 2, 3, 4'
@@ -5729,7 +5818,10 @@ entries:
         - 'w.bernstein-guns-or-butter 221–22: 1, 2, 3, 4'
         - 'w.young-easy-burden 353: 1, 2, 3, 4'
         - 'w.califano-triumph-and-tragedy-of 55: ?'
-    tags: [name:jackson-jimmie-lee]
+        - 'w.kotz-judgment-days 275: 7'
+        - 'w.bernstein-guns-or-butter 222: 8'
+        - 'w.kotz-judgment-days 276: 9'
+    tags: [name:jackson-jimmie-lee, name:lingo-albert-j, name:clark-james-g-jr, ok:note-substance]
     short: Marion
   - id: cal.1965-02-18.economy
     when: Feb. 18
@@ -5991,7 +6083,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao 9: 1'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 615: 1, 2'
         - 'w.chen-yi-nianpu 1085: ?'
-    tags: [name:zhou-enlai, name:liu-shaoqi, name:mao-zedong, name:nyerere-julius-k, polity:prc, polity:tanzania, vis:only:prc+tanzania]
+    tags: [name:zhou-enlai, name:liu-shaoqi, name:mao-zedong, name:nyerere-julius-k, polity:prc, polity:tz, vis:only:prc+tz]
     time_range:
       - 1965-02-18T04:00Z
       - 1965-02-18T10:00Z
@@ -6004,7 +6096,7 @@ entries:
     also: [china-foreign, comecon]
     c: Zhou writes Shehu welcoming an Albanian delegation to Beijing to discuss economic cooperation and goods exchange during Albania's fourth five-year plan; proposes an expert group first, late in February, for preliminary talks with the Chinese offices.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 709–10 (Feb. 18, 1965). Made public: 1997. Names: Zhou Enlai, Shehu.'
-    tags: [name:zhou-enlai, polity:prc, polity:albania, vis:only:prc+albania, name:mehmet-shehu]
+    tags: [name:zhou-enlai, polity:prc, polity:al, vis:only:prc+al, name:mehmet-shehu]
   - id: cal.1965-02-18.china-leadership-3
     when: Feb. 18
     date: '1965-02-18'
@@ -6136,8 +6228,10 @@ entries:
     date: '1965-02-18'
     place: peking
     thread: china-four-cleanups
+    follows:
+      - cal.1965-02-18.china-leadership-9
     c: 'Peking 北京. Peng Zhen 彭真 speaks to the secretaries of the "four clean-ups" Tongxian 通县 branch teams: since the "Twenty-three Articles," great progress, many erring cadres have confessed, planned repayment and laid down burdens, only a few branch secretaries with great popular anger not yet freed; neither clutched nor let off; with most cadres and masses, the few landlords and the like and grave "four unclean" cadres met by "using contradictions, winning the many, opposing the few, defeating them one by one"; landlords missed in land reform treated case by case, labels for those with popular anger or recent counter-revolution; reactionary rich peasants few; property confiscated only by law; grave grafters who confess and repay may go unlabeled; production and the "four clean-ups" both, good branches built so the teams can leave.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 399. Made public: 2012. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 399. Made public: 2012. The order: after [[cal.1965-02-18.china-leadership-9]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 399, its order on the page). Names: Peng Zhen.'
     src:
       c: bf92651f
       rows:
@@ -6151,7 +6245,7 @@ entries:
     also: [africa]
     c: Peking 北京. Chen Yi 陈毅 takes President Nyerere, his wife and party to the Peking No. 3 Cotton Mill 北京第三棉纺织厂.
     n: '[[w.chen-yi-nianpu]], 1085. The words: 上午 (1085). Names: Chen Yi, Nyerere.'
-    tags: [polity:prc, polity:tanzania, name:chen-yi, name:nyerere-julius-k]
+    tags: [polity:prc, polity:tz, name:chen-yi, name:nyerere-julius-k]
     time_range:
       - 1965-02-17T22:00Z
       - 1965-02-18T04:00Z
@@ -6162,9 +6256,11 @@ entries:
     date: '1965-02-18'
     thread: china-foreign
     also: [africa]
+    follows:
+      - cal.1965-02-18.china-leadership-3
     c: Chen Yi 陈毅 accompanies President Nyerere and his wife to the evening of arts of the Ministry of Culture and the China–Africa Friendship Association, *The Red Detachment of Women*.
-    n: '[[w.chen-yi-nianpu]], 1086. The words: 晚上 (1086). Names: Chen Yi, Nyerere.'
-    tags: [polity:prc, polity:tanzania, name:chen-yi, name:nyerere-julius-k, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 1086. The words: 晚上 (1086). The order: after [[cal.1965-02-18.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1085–1086, 1086). Names: Chen Yi, Nyerere.'
+    tags: [polity:prc, polity:tz, name:chen-yi, name:nyerere-julius-k, ok:fields-place]
     time_range:
       - 1965-02-18T11:00Z
       - 1965-02-18T14:00Z
@@ -6198,10 +6294,10 @@ entries:
     time_approx: true
     place: saigon
     thread: vietnam-saigon
-    c: Saigon.{1} General Phát and Colonel Thảo move against Khánh, tanks in the city;{2} the coup collapses by the next morning.{3}
-    n: '[FRUS 1964–68, II, doc. 141](https://history.state.gov/historicaldocuments/frus1964-68v02/d141); [doc. 148](https://history.state.gov/historicaldocuments/frus1964-68v02/d148). [[w.gibbons-u-s-government-and]], III, 109–10 (not the tanks); [[w.cosmas-joint-chiefs-of-staff-2012]], 206–07; [[w.marolda-united-states-navy-and]], 504 (the attempt against Khánh, Feb. 19, short-lived); [[w.futrell-united-states-air-force]], 267 (the revolt against Khánh, Feb. 19; loyal troops clear Saigon); [[w.moyar-triumph-forsaken]], 363–64; [[w.branch-pillar-of-fire]], 595; [[w.taylor-swords-and-plowshares]], 336 (Phát''s second attempt, its failure); [[w.staaveren-gradual-failure]], 81–82 (Thảo, with Phát, against Khánh; the army''s headquarters and the radio station taken, tanks on the runway at Tan Son Nhut; Kỳ and Thi in control the next day); [[w.lich-su-khang-chien-chong-my]], III, 395 (Feb. 19, 1965: Phát and Col. Phạm Ngọc Thảo, as the "force to protect the nation", surround Khánh''s headquarters, take the radio station, the post office and Tân Sơn Nhứt airport; Khánh''s and Kỳ''s forces surround them and retake the places). [[w.westmoreland-soldier-reports]], 96–97 (the coup; Westmoreland back from the Delta with Forrestal, at the embassy; his call to Kỳ to stop his planes buzzing the city; the collapse by daylight). Check: Van Staaveren dates Thảo''s move against Khánh Feb. 18, 1 p.m., Saigon time (81–82). To check: [[w.karnow-vietnam]], 401 (cited by [[w.branch-pillar-of-fire]], 595); Msg, Hq PACAF to CINCPACFLT et al., 190835Z Feb 65; msg, CINCPACAF to Comdr Thirteenth AF, 19001Z Feb 65; Kenneth Sams, *Nguyen Cao Ky* (Project CHECO, 1965), 13–15 (cited by [[w.staaveren-gradual-failure]], 82 nn.34–35). See [[cal.1965-02-16.vietnam]]. Names: Lâm Văn Phát, Phạm Ngọc Thảo, Nguyễn Khánh.'
+    c: 'Saigon.{1} General Phát and Colonel Thảo move against Khánh, tanks in the city;{2} the coup collapses by the next morning.{3} Styling themselves the "force to protect the nation," they surround Khánh''s headquarters and take the radio station, the post office and Tân Sơn Nhứt airport.{4} Early afternoon: Thảo''s troops and tanks take the post office and radio station and surround the homes of the Chief of State and Khánh; Phát''s forces seize Tân Sơn Nhứt, tanks blocking the runways; Khánh escapes in his plane to Vũng Tàu.{5}'
+    n: '[FRUS 1964–68, II, doc. 141](https://history.state.gov/historicaldocuments/frus1964-68v02/d141); [doc. 148](https://history.state.gov/historicaldocuments/frus1964-68v02/d148). [[w.gibbons-u-s-government-and]], III, 109–10 (not the tanks); [[w.cosmas-joint-chiefs-of-staff-2012]], 206–07; [[w.marolda-united-states-navy-and]], 504 (the attempt against Khánh, Feb. 19, short-lived); [[w.futrell-united-states-air-force]], 267 (the revolt against Khánh, Feb. 19; loyal troops clear Saigon); [[w.moyar-triumph-forsaken]], 363–64; [[w.branch-pillar-of-fire]], 595; [[w.taylor-swords-and-plowshares]], 336 (Phát''s second attempt, its failure); [[w.staaveren-gradual-failure]], 81–82 (Thảo, with Phát, against Khánh; the army''s headquarters and the radio station taken, tanks on the runway at Tan Son Nhut; Kỳ and Thi in control the next day); [[w.lich-su-khang-chien-chong-my]], III, 395 (Feb. 19, 1965: Phát and Col. Phạm Ngọc Thảo, as the "force to protect the nation", surround Khánh''s headquarters, take the radio station, the post office and Tân Sơn Nhứt airport; Khánh''s and Kỳ''s forces surround them and retake the places); [[w.lich-su-khang-chien-chong-my]], III, 395; [[w.westmoreland-soldier-reports]], 96. [[w.westmoreland-soldier-reports]], 96–97 (the coup; Westmoreland back from the Delta with Forrestal, at the embassy; his call to Kỳ to stop his planes buzzing the city; the collapse by daylight). Check: Van Staaveren dates Thảo''s move against Khánh Feb. 18, 1 p.m., Saigon time (81–82). To check: [[w.karnow-vietnam]], 401 (cited by [[w.branch-pillar-of-fire]], 595); Msg, Hq PACAF to CINCPACFLT et al., 190835Z Feb 65; msg, CINCPACAF to Comdr Thirteenth AF, 19001Z Feb 65; Kenneth Sams, *Nguyen Cao Ky* (Project CHECO, 1965), 13–15 (cited by [[w.staaveren-gradual-failure]], 82 nn.34–35). See [[cal.1965-02-16.vietnam]]. Names: Lâm Văn Phát, Phạm Ngọc Thảo, Nguyễn Khánh.'
     src:
-      c: 647c2919
+      c: 6c3ac7f4
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v02/d141: 1, 2, 3'
         - 'w.marolda-united-states-navy-and 504: 1, 2, 3'
@@ -6218,8 +6314,9 @@ entries:
         - 'via w.staaveren-gradual-failure 82 n.34a: 2'
         - 'via w.staaveren-gradual-failure 82 n.34b: 2'
         - 'via w.staaveren-gradual-failure 82 n.34d: 2, 3'
-        - 'w.lich-su-khang-chien-chong-my III, 395: 2, 3'
-    tags: [name:lam-van-phat, name:pham-ngoc-thao, name:nguyen-khanh, place:saigon]
+        - 'w.lich-su-khang-chien-chong-my III, 395: 2, 3, 4'
+        - 'w.westmoreland-soldier-reports 96: 5'
+    tags: [name:lam-van-phat, name:pham-ngoc-thao, name:nguyen-khanh, place:saigon, ok:note-substance]
   - id: cal.1965-02-19.vietnam-2
     when: Feb. 19
     date: '1965-02-19'
@@ -6493,14 +6590,16 @@ entries:
     date: '1965-02-19'
     thread: china-zhou-foreign
     also: [africa, soviet-union, china-foreign]
+    follows:
+      - cal.1965-02-19.china-leadership-3
     c: 'Zhou, in talk with Nyerere: if the U.S. goes on manipulating the U.N. it has no future;{1} an organization steered by one state must break up, an objective law; China is outside and the members are held by the U.S.; the U.N. must be reorganized.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 709 (Feb. 19, 1965); [[w.zhou-enlai-waijiao-huodong]], 437 (Feb. 19, 1965; afternoon, Zhou and Liu Shaoqi continue the talks with Nyerere; 10 p.m., Fujian Hall, Great Hall of the People, Zhou talks with Nyerere; the book does not say in which the U.N. remarks fell). Made public: 1993. Names: Zhou Enlai, Nyerere.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 709 (Feb. 19, 1965); [[w.zhou-enlai-waijiao-huodong]], 437 (Feb. 19, 1965; afternoon, Zhou and Liu Shaoqi continue the talks with Nyerere; 10 p.m., Fujian Hall, Great Hall of the People, Zhou talks with Nyerere; the book does not say in which the U.N. remarks fell). Made public: 1993. The order: after [[cal.1965-02-19.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 437, its order on the page). Names: Zhou Enlai, Nyerere.'
     src:
       c: 5e5e6dfa
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 709: ?'
         - 'w.zhou-enlai-waijiao-huodong 437: 1'
-    tags: [name:zhou-enlai, name:nyerere-julius-k, polity:prc, polity:tanzania, vis:only:prc+tanzania]
+    tags: [name:zhou-enlai, name:nyerere-julius-k, polity:prc, polity:tz, vis:only:prc+tz]
   - id: cal.1965-02-19.china-leadership-2
     when: Feb. 19
     date: '1965-02-19'
@@ -6595,8 +6694,9 @@ entries:
     thread: china-four-cleanups
     follows:
       - cal.1965-02-19.china-leadership-6
+      - cal.1965-02-19.china-leadership-4
     c: Xi'an 西安. Hu Sheng 胡绳, deputy head of the Center's political research office and squatting in Chang'an county (the editors' note), with Yang Shangkun 杨尚昆 before dinner.
-    n: '[[w.yang-shangkun-riji]], II, 512 (Feb. 19, 1965). The words: 晚饭前胡绳同志来谈话 (II, 512). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Hu Sheng, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 512 (Feb. 19, 1965). The words: 晚饭前胡绳同志来谈话 (II, 512). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1965-02-19.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 511, 512). Names: Hu Sheng, Yang Shangkun.'
     src:
       c: 06b44c07
       rows:
@@ -6607,8 +6707,10 @@ entries:
     date: '1965-02-19'
     place: xian
     thread: china-four-cleanups
+    follows:
+      - cal.1965-02-19.china-leadership-7
     c: Xi'an 西安, to 10 p.m. Yang Shangkun 杨尚昆 with Feng Jiping 冯基平; then Li Dengying 李登瀛, Li Qiyang 李屺阳, Zhang Guosheng 张国声, Fu Zihe 傅子和 and others.
-    n: '[[w.yang-shangkun-riji]], II, 512 (Feb. 19, 1965). The words: 晚饭后约冯基平同志谈话，以后李登瀛、李屺阳、张国声、傅子和等同志都来了，谈到10时才完 (II, 512). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Feng Jiping, Li Dengying, Li Qiyang, Zhang Guosheng, Fu Zihe.'
+    n: '[[w.yang-shangkun-riji]], II, 512 (Feb. 19, 1965). The words: 晚饭后约冯基平同志谈话，以后李登瀛、李屺阳、张国声、傅子和等同志都来了，谈到10时才完 (II, 512). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1965-02-19.china-leadership-7]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 512, its order on the page). Names: Yang Shangkun, Feng Jiping, Li Dengying, Li Qiyang, Zhang Guosheng, Fu Zihe.'
     src:
       c: 5e93dea9
       rows:
@@ -6619,6 +6721,22 @@ entries:
       - 1965-02-19T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1965-02-19.vietnam-saigon
+    when: Feb. 19
+    date: '1965-02-19'
+    place: saigon
+    thread: vietnam-saigon
+    follows:
+      - cal.1965-02-19.vietnam
+    c: Saigon, the embassy, during the coup. Westmoreland, back that afternoon from the Delta with Michael Forrestal, sends Kỳ, whose bomb-laden planes are buzzing the city, an ultimatum through General Rowland, then telephones him to stop. The buzzing stops.
+    n: '[[w.westmoreland-soldier-reports]], 96–97 (Westmoreland''s account: back at Tan Son Nhut "only a short time before the coup attempt began," in the early afternoon). The order: during [[cal.1965-02-19.vietnam]], its line. Made public: [[w.westmoreland-soldier-reports]] (1976). Names: Westmoreland, Forrestal, Nguyễn Cao Kỳ.'
+    tags: [name:westmoreland-william, name:forrestal-michael-v, name:nguyen-cao-ky, place:saigon]
+    time_range:
+      - 1965-02-19T04:00Z
+      - 1965-02-19T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Ho_Chi_Minh
+    range_basis: record
   - id: cal.1965-02-20.vietnam
     when: Feb. 20
     date: '1965-02-20'
@@ -6691,8 +6809,10 @@ entries:
     date: '1965-02-20'
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1965-02-20.china-leadership-3
     c: Zhou attends the signing of the Sino-Tanzanian treaty of friendship.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 710 (Feb. 20, 1965); [[w.zhou-enlai-waijiao-huodong]], 437 (Feb. 20, 1965; afternoon; Liu Shaoqi and Nyerere sign for the two states); [[w.zhonghua-renmin-gongheguo-waijiao]], 9 (Feb. 20, 1965; the treaty signed on the 20th); [[w.peng-zhen-nianpu-1902]], IV, 400 (Feb. 20, 1965, morning; Peng Zhen at the signing of the treaty of friendship of China and Tanzania); [[w.chen-yi-nianpu]], 1086 (Feb. 20, 1965, afternoon; Chen Yi at the signing). Names: Zhou Enlai, Nyerere.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 710 (Feb. 20, 1965); [[w.zhou-enlai-waijiao-huodong]], 437 (Feb. 20, 1965; afternoon; Liu Shaoqi and Nyerere sign for the two states); [[w.zhonghua-renmin-gongheguo-waijiao]], 9 (Feb. 20, 1965; the treaty signed on the 20th); [[w.peng-zhen-nianpu-1902]], IV, 400 (Feb. 20, 1965, morning; Peng Zhen at the signing of the treaty of friendship of China and Tanzania); [[w.chen-yi-nianpu]], 1086 (Feb. 20, 1965, afternoon; Chen Yi at the signing). The order: after [[cal.1965-02-20.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 437, its order on the page). Names: Zhou Enlai, Nyerere.'
     src:
       c: 1ab8253c
       rows:
@@ -6701,7 +6821,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao 9: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 400: ?'
         - 'w.chen-yi-nianpu 1086: ?'
-    tags: [name:zhou-enlai, name:nyerere-julius-k, polity:prc, polity:tanzania]
+    tags: [name:zhou-enlai, name:nyerere-julius-k, polity:prc, polity:tz]
     variants:
       - unit: '1'
         witness: w.peng-zhen-nianpu-1902
@@ -6724,7 +6844,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 710: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao 9: 1'
-    tags: [name:zhou-enlai, polity:prc, polity:algeria]
+    tags: [name:zhou-enlai, polity:prc, polity:dz]
     variants:
       - unit: '1'
         witness: w.zhonghua-renmin-gongheguo-waijiao
@@ -6755,16 +6875,19 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
-    c: Zhou attends in the Great Hall of the People the rally of all circles in the capital welcoming President and Mrs. Nyerere.{1}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 437 (Feb. 20, 1965; afternoon; Great Hall of the People); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 615 (Feb. 20, 1965; Liu attends the rally of the capital welcoming Nyerere); [[w.peng-zhen-nianpu-1902]], IV, 400 (Feb. 20, 1965, afternoon; Peng Zhen speaks at the capital''s meeting of 10,000 welcoming President Nyerere and celebrating the treaty, Liu Shaoqi, Zhou Enlai and others there: the Tanzanian people''s victorious struggle a bright page of Africa''s anti-imperialist revolution; China firmly supports them); [[w.chen-yi-nianpu]], 1086 (Feb. 20, 1965, afternoon; Chen Yi present). Names: Zhou Enlai, Nyerere.'
+    follows:
+      - cal.1965-02-20.china-leadership-3
+      - cal.1965-02-20.china-leadership
+    c: 'Zhou attends in the Great Hall of the People the rally of all circles in the capital welcoming President and Mrs. Nyerere.{1} The meeting, of 10,000, also marks the China–Tanzania friendship treaty; Liu Shaoqi 刘少奇 attends. Peng Zhen 彭真 speaks: the Tanzanian people''s victory a glorious page in Africa''s anti-imperialist revolution; China firmly supports them.{2} Chen Yi 陈毅 attends.{3}'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 437 (Feb. 20, 1965; afternoon; Great Hall of the People); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 615 (Feb. 20, 1965; Liu attends the rally of the capital welcoming Nyerere); [[w.peng-zhen-nianpu-1902]], IV, 400 (Feb. 20, 1965, afternoon; Peng Zhen speaks at the capital''s meeting of 10,000 welcoming President Nyerere and celebrating the treaty, Liu Shaoqi, Zhou Enlai and others there: the Tanzanian people''s victorious struggle a bright page of Africa''s anti-imperialist revolution; China firmly supports them); [[w.chen-yi-nianpu]], 1086 (Feb. 20, 1965, afternoon; Chen Yi present); [[w.peng-zhen-nianpu-1902]], IV, 400; [[w.chen-yi-nianpu]], 1086. The order: after [[cal.1965-02-20.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1086, its order on the page). The order: after [[cal.1965-02-20.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 437, its order on the page). Names: Zhou Enlai, Nyerere, Liu Shaoqi, Peng Zhen, Chen Yi.'
     src:
-      c: 61772ba8
+      c: 905bd42c
       rows:
         - 'w.zhou-enlai-waijiao-huodong 437: 1'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 615: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 400: ?'
-        - 'w.chen-yi-nianpu 1086: ?'
-    tags: [polity:prc, name:zhou-enlai, name:nyerere-julius-k]
+        - 'w.peng-zhen-nianpu-1902 IV, 400: 2'
+        - 'w.chen-yi-nianpu 1086: 3'
+    tags: [polity:prc, name:zhou-enlai, name:nyerere-julius-k, name:liu-shaoqi, name:peng-zhen, name:chen-yi]
     time_range:
       - 1965-02-20T04:00Z
       - 1965-02-20T10:00Z
@@ -6801,7 +6924,7 @@ entries:
       c: f3b6bfa0
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 9: all'
-    tags: [polity:prc, polity:uganda, name:zhou-enlai, name:obote-a-milton, name:tshombe-moise]
+    tags: [polity:prc, polity:ug, name:zhou-enlai, name:obote-a-milton, name:tshombe-moise]
   - id: cal.1965-02-20.china-leadership-6
     when: Feb. 20
     date: '1965-02-20'
@@ -6841,7 +6964,7 @@ entries:
     thread: china-opera
     also: [china-four-cleanups]
     c: Xi'an 西安, the Dasha's 大厦 hall, from 7 p.m. After the Xi'an schools' amateur *The East Is Red* 东方红, Yang Shangkun 杨尚昆 and Liu Lantao 刘澜涛 go on stage to see the performers.
-    n: '[[w.yang-shangkun-riji]], II, 512 (Feb. 20, 1965). The words: 晚间7时，在大厦礼堂看西安市各学校业余演出的《东方红》……演完后同澜涛同志一起上台去看演员们 (II, 512). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Liu Lantao.'
+    n: '[[w.yang-shangkun-riji]], II, 512 (Feb. 20, 1965). The words: 晚间7时，在大厦礼堂看西安市各学校业余演出的《东方红》……演完后同澜涛同志一起上台去看演员们 (II, 512). Made public: [[w.shangkun-yang-shangkun-riji-2]] (2001; marking not seen). Names: Yang Shangkun, Liu Lantao.'
     src:
       c: de71c3d6
       rows:
@@ -6992,8 +7115,10 @@ entries:
     date: '1965-02-21'
     thread: china-zhou
     also: [china-propaganda]
+    follows:
+      - cal.1965-02-21.china-leadership
     c: 'Zhou calls Health Ministry heads Qian Xinzhong, Zhang Kai and He Biao with the Propaganda Department and State Council culture and education office to study the health plan. The Ministry is to make a long-range plan, fifteen years to wipe out disease. Five points: prevention and cure, sanitation of water and night soil tied to production, first in epidemic areas, early prevention; the patriotic health campaign, big twice a year, in school vacations, no formalism or forms, only results; health work for the countryside, urban medical teams a good start, serving workers, peasants and soldiers; train health workers faster by varied schooling; join Chinese and Western medicine, no uniformity, no forcing of either to learn the other, but unity.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 710–11 (Feb. 21, 1965). Made public: 1997. Names: Zhou Enlai, Qian Xinzhong, Zhang Kai, He Biao.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 710–11 (Feb. 21, 1965). Made public: 1997. The order: after [[cal.1965-02-21.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 710, 710–11, its order on the pages). Names: Zhou Enlai, Qian Xinzhong, Zhang Kai, He Biao.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:he-biao, name:qian-xinzhong, name:zhang-kai]
   - id: cal.1965-02-21.china-leadership-3
     when: Feb. 21
@@ -7029,7 +7154,7 @@ entries:
       - cal.1965-02-21.china-leadership-3
     c: Liu Shaoqi accompanies Nyerere to Nanjing, where they visit the Nanjing radio factory and see a military display by soldiers and militia of the People's Liberation Army.
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 615 (Feb. 21, 1965); [[w.chen-yi-nianpu]], 1086 (Feb. 21, 1965, morning, Chen Yi with Liu Shaoqi and Wang Guangmei accompanies the Nyereres from Peking to Nanjing; afternoon, with Liu, Wang and Xu Shiyou 许世友, at the display of a PLA unit and the Nanjing militia in rain and snow). Names: Liu Shaoqi, Nyerere.'
-    tags: [polity:prc, polity:tanzania, name:liu-shaoqi, name:nyerere-julius-k]
+    tags: [polity:prc, polity:tz, name:liu-shaoqi, name:nyerere-julius-k]
     time_range:
       - 1965-02-20T22:00Z
       - 1965-02-21T04:00Z
@@ -7094,7 +7219,7 @@ entries:
     also: [africa]
     c: Nanjing 南京. Chen Yi 陈毅 at the banquet of Feng Jixin 冯纪新, vice-governor of Jiangsu 江苏, and his wife for President Nyerere and his wife.
     n: '[[w.chen-yi-nianpu]], 1086. The words: 晚上 (1086). Names: Chen Yi, Nyerere.'
-    tags: [polity:prc, polity:tanzania, name:chen-yi, name:nyerere-julius-k]
+    tags: [polity:prc, polity:tz, name:chen-yi, name:nyerere-julius-k]
     time_range:
       - 1965-02-21T11:00Z
       - 1965-02-21T14:00Z
@@ -7258,9 +7383,11 @@ entries:
     place: shanghai
     thread: china-liu
     also: [africa, china-foreign]
+    follows:
+      - cal.1965-02-22.china-leadership-10
     c: Liu Shaoqi accompanies Nyerere to Shanghai and visits the Shanghai industrial exhibition.
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 615 (Feb. 22, 1965); [[w.chen-yi-nianpu]], 1087 (Feb. 22, 1965, 11:40 a.m.; Chen Yi with Liu Shaoqi accompanies the Nyereres from Nanjing to Shanghai). Names: Liu Shaoqi, Nyerere.'
-    tags: [polity:prc, polity:tanzania, name:liu-shaoqi, name:nyerere-julius-k]
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 615 (Feb. 22, 1965); [[w.chen-yi-nianpu]], 1087 (Feb. 22, 1965, 11:40 a.m.; Chen Yi with Liu Shaoqi accompanies the Nyereres from Nanjing to Shanghai). The order: after [[cal.1965-02-22.china-leadership-10]], the printed order alone ([[w.chen-yi-nianpu]], 1087, its order on the page). Names: Liu Shaoqi, Nyerere.'
+    tags: [polity:prc, polity:tz, name:liu-shaoqi, name:nyerere-julius-k]
     time_zone: Asia/Shanghai
   - id: cal.1965-02-22.china-leadership-4
     when: Feb. 22
@@ -7351,8 +7478,10 @@ entries:
     place: peking
     thread: china-mao
     also: [china-zhou]
+    follows:
+      - cal.1965-02-22.china-leadership-8
     c: Peking 北京. Peng Zhen 彭真, with Mao Zedong 毛泽东, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives those at the navy's cadres' conference and the *Jiefangjun bao* editors' and reporters' conference, the third soldiers' troupe, and the delegates to conferences of industry, trade, agriculture and forestry and the unions.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 400–401; [[w.pu-weihua-zalan-jiu-shijie]], 31 (Mao to the delegates of two army meetings: the "four firsts" good, a creation, a discovery; we relied on the army before and will again); [[w.teiwes-tragedy-of-lin-biao]], 204 (Mao, receiving navy cadres and *Jiefangjun bao* journalists, praises Lin''s work: the "four firsts" a creative and inventive feat; "we still need to rely on the PLA"). The words: 下午 (IV, 400–401). To check: [[w.xuexi-ziliao-1962-1967]], 176 (cited by [[w.teiwes-tragedy-of-lin-biao]], 204 n.86a); [[w.qibin-zhongguo-gongchandang-zhizheng-sishinian]], 254 (cited by [[w.teiwes-tragedy-of-lin-biao]], 204 n.86b); [[w.mao-zedong-sixiang-wansui-beijing-1967]], 200 (cited by [[w.teiwes-tragedy-of-lin-biao]], 204 n.86c). Names: Peng Zhen, Mao Zedong, Zhou Enlai, Deng Xiaoping.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 400–401; [[w.pu-weihua-zalan-jiu-shijie]], 31 (Mao to the delegates of two army meetings: the "four firsts" good, a creation, a discovery; we relied on the army before and will again); [[w.teiwes-tragedy-of-lin-biao]], 204 (Mao, receiving navy cadres and *Jiefangjun bao* journalists, praises Lin''s work: the "four firsts" a creative and inventive feat; "we still need to rely on the PLA"). The words: 下午 (IV, 400–401). The order: after [[cal.1965-02-22.china-leadership-8]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 400–401, its order on the page). To check: [[w.xuexi-ziliao-1962-1967]], 176 (cited by [[w.teiwes-tragedy-of-lin-biao]], 204 n.86a); [[w.qibin-zhongguo-gongchandang-zhizheng-sishinian]], 254 (cited by [[w.teiwes-tragedy-of-lin-biao]], 204 n.86b); [[w.mao-zedong-sixiang-wansui-beijing-1967]], 200 (cited by [[w.teiwes-tragedy-of-lin-biao]], 204 n.86c). Names: Peng Zhen, Mao Zedong, Zhou Enlai, Deng Xiaoping.'
     src:
       c: 06c4f2e6
       rows:
@@ -7372,7 +7501,7 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 cables Ganao 加纳奥, Foreign Minister of Congo (Brazzaville), on the first anniversary of relations.
     n: '[[w.chen-yi-nianpu]], 1087. Names: Chen Yi.'
-    tags: [polity:prc, polity:congo-brazzaville, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:cg, name:chen-yi, ok:fields-place]
   - id: cal.1965-02-22.china-leadership-11
     when: Feb. 22
     date: '1965-02-22'
@@ -7381,7 +7510,7 @@ entries:
     also: [africa]
     c: Shanghai 上海. Chen Yi 陈毅 at the banquet of Cao Diqiu 曹荻秋, vice mayor of Shanghai, and his wife for President and Mrs. Nyerere.
     n: '[[w.chen-yi-nianpu]], 1087. The words: 晚上 (1087). Names: Chen Yi, Nyerere, Cao Diqiu.'
-    tags: [polity:prc, polity:tanzania, name:chen-yi, name:nyerere-julius-k, name:cao-diqiu]
+    tags: [polity:prc, polity:tz, name:chen-yi, name:nyerere-julius-k, name:cao-diqiu]
     time_range:
       - 1965-02-22T11:00Z
       - 1965-02-22T14:00Z
@@ -7557,7 +7686,7 @@ entries:
       c: 383966b8
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 9: all'
-    tags: [polity:prc, polity:tanzania, name:nyerere-julius-k]
+    tags: [polity:prc, polity:tz, name:nyerere-julius-k]
   - id: cal.1965-02-23.china-2
     when: Feb. 23
     date: '1965-02-23'
@@ -7569,7 +7698,7 @@ entries:
       c: 5c6d65db
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 9–10: all'
-    tags: [polity:prc, polity:cambodia, polity:drv, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, polity:drv, name:zhou-enlai, name:norodom-sihanouk]
   - id: cal.1965-02-23.china-leadership-3
     when: Feb. 23
     date: '1965-02-23'
@@ -7578,7 +7707,7 @@ entries:
     also: [africa]
     c: Liu Shaoqi sees Nyerere off at Shanghai.
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 615 (Feb. 23, 1965); [[w.chen-yi-nianpu]], 1087 (Feb. 23, 1965; Chen Yi at the Shanghai airport). Names: Liu Shaoqi, Nyerere.'
-    tags: [polity:prc, polity:tanzania, name:liu-shaoqi, name:nyerere-julius-k]
+    tags: [polity:prc, polity:tz, name:liu-shaoqi, name:nyerere-julius-k]
   - id: cal.1965-02-23.china-leadership-4
     when: Feb. 23–24
     date: '1965-02-23'
@@ -7610,8 +7739,10 @@ entries:
     date: '1965-02-23'
     place: xian
     thread: china-four-cleanups
+    follows:
+      - cal.1965-02-23.china-leadership-5
     c: Yang Shangkun 杨尚昆 and Yao Zhen 姚溱 by telephone.
-    n: '[[w.yang-shangkun-riji]], II, 513 (Feb. 23, 1965). The words: 上午看文件，给李波人、姚溱同志通了电话 (II, 513). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Yao Zhen.'
+    n: '[[w.yang-shangkun-riji]], II, 513 (Feb. 23, 1965). The words: 上午看文件，给李波人、姚溱同志通了电话 (II, 513). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1965-02-23.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 513, its order in the item). Names: Yang Shangkun, Yao Zhen.'
     src:
       c: fae797f8
       rows:
@@ -7697,7 +7828,7 @@ entries:
     also: [soviet-union, europe-and-the-alliance-france]
     c: By Zhou's account to the Romanian leaders, Mar. 25, and to Ben Bella, Mar. 31, the Soviet Union, against the DRV's opposition and with China's answer not yet given, makes contact with de Gaulle on peace talks on Vietnam.
     n: '"[Transcript of Conversations Between the Romanian Delegation Led by First Secretary of the C.C. of the R.W.P., Nicolae Ceausescu, and the Chinese Delegation, Led by Premier of the Council of State of the Chinese P.R., Zhou Enlai](https://digitalarchive.umd.edu/document/122552)" (Mar. 25, 1965), Document 252 in Romulus Ioan Budura, Politica independenţă a României şi relaţiile Româno-Chineze, 1954–1975: Documente, Bucharest, The National Archives, 2008 and Relaţiile Româno-Chineze, 1880–1974: Documente, Bucharest, Romanian Foreign Ministry and The National Archives, 2005, p. 690–714; ANR, fond C.C. al P.C.R. – Secţia Cancelarie, dosar nr. 39/1965, f. 53–86, Wilson Center Digital Archive. Zhou: ''on 23 February of this year''. "[Record of the Second Meeting between Premier Zhou and President Ben Bella](https://digitalarchive.umd.edu/document/165405)" (Mar. 31, 1965), PRC FMA 203-00651-02, 55–85, trans. Stephen Mercado, Wilson Center Digital Archive (Zhou''s account: "contacted the French government on 23 February"; the Soviet ambassador to France later told the Chinese ambassador that the French attitude was Moscow''s, for unconditional cease-fire talks). The record gives no place or hour. Made public: 2005 ([[w.relatiile-romano-chineze-1880]], Document 252, 690–714). The approach to the British government is its own entry. Names: de Gaulle, Zhou Enlai, Ben Bella. Check: a Soviet or French record of the contact. Check: when the Chinese embassy in Paris learned of it. Check: the year the Archive posted the document.'
-    tags: [polity:ussr, polity:fr, polity:uk, name:de-gaulle-charles, name:zhou-enlai, vis:from:romania:1965-03-25, name:ben-bella-ahmed, vis:from:prc:1965-03-31, vis:from:algeria:1965-03-31, ok:fields-place, vis:only:ussr+fr]
+    tags: [polity:ussr, polity:fr, polity:uk, name:de-gaulle-charles, name:zhou-enlai, vis:from:ro:1965-03-25, name:ben-bella-ahmed, vis:from:prc:1965-03-31, vis:from:dz:1965-03-31, ok:fields-place, vis:only:ussr+fr]
     aliases: [cal.1965-02-23.soviet-union]
   - id: cal.1965-02-23.china-leadership-10
     when: Feb. 23
@@ -7721,8 +7852,10 @@ entries:
     date: '1965-02-23'
     place: peking
     thread: china-opera
+    follows:
+      - cal.1965-02-23.china-leadership-10
     c: The West Hall of the Great Hall of the People 人民大会堂西大厅, Peking 北京. Peng Zhen 彭真 presides at the enlarged Five-Man Group of the Cultural Revolution 中央文化革命五人小组 on rectification in the arts.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 401. The words: 下午 (IV, 401). Made public: 2012. See [[cal.1965-02-17.china-leadership-10]]. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 401. The words: 下午 (IV, 401). Made public: 2012. The order: after [[cal.1965-02-23.china-leadership-10]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 401, its order on the page). See [[cal.1965-02-17.china-leadership-10]]. Names: Peng Zhen.'
     src:
       c: ac759428
       rows:
@@ -7750,7 +7883,7 @@ entries:
       - cal.1965-02-23.vietnam-diplomacy
     c: By Zhou's account to the Romanian leaders, Mar. 25, the Soviet Union, after de Gaulle, makes contact with the British government on peace talks on Vietnam.
     n: '"[Transcript of Conversations Between the Romanian Delegation Led by First Secretary of the C.C. of the R.W.P., Nicolae Ceausescu, and the Chinese Delegation, Led by Premier of the Council of State of the Chinese P.R., Zhou Enlai](https://digitalarchive.umd.edu/document/122552)" (Mar. 25, 1965), Document 252 in Romulus Ioan Budura, Politica independenţă a României şi relaţiile Româno-Chineze, 1954–1975: Documente, Bucharest, The National Archives, 2008 and Relaţiile Româno-Chineze, 1880–1974: Documente, Bucharest, Romanian Foreign Ministry and The National Archives, 2005, p. 690–714; ANR, fond C.C. al P.C.R. – Secţia Cancelarie, dosar nr. 39/1965, f. 53–86, Wilson Center Digital Archive. Zhou: ''on 23 February of this year''. Made public: 2005 ([[w.relatiile-romano-chineze-1880]], Document 252, 690–714). See [[cal.1965-02-23.vietnam-diplomacy]]. The order: after [[cal.1965-02-23.vietnam-diplomacy]], the contact with de Gaulle ("after him"). Names: Zhou Enlai. Check: the day; the transcript gives none ("after him").'
-    tags: [polity:ussr, polity:uk, name:zhou-enlai, vis:only:ussr+uk, vis:from:romania:1965-03-25, ok:fields-place]
+    tags: [polity:ussr, polity:uk, name:zhou-enlai, vis:only:ussr+uk, vis:from:ro:1965-03-25, ok:fields-place]
   - id: cal.1965-02-24.vietnam
     when: Feb. 24
     date: '1965-02-24'
@@ -8052,7 +8185,7 @@ entries:
     thread: republican-party-congress
     also: [voting-rights, republican-party]
     c: 'Five Republican governors, four Senators and twenty-two Representatives, Romney, Scranton, Javits, Kuchel and Lindsay among them: "How long will Congress and the American people be asked to wait while this administration studies and restudies Dr. King''s request for new federal legislation." "Republicans march with them."{1} Kuchel puts the statement in the Record Mar. 1.{2}'
-    n: 'Kuchel, [111 Cong. Rec. 3746–47](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt3/pdf/GPO-CRECB-1965-pt3-8-1.pdf#page=26) (1965) (Mar. 1, 1965). [[w.sundquist-politics-and-policy]], 272; [[w.kabaservice-rule-and-ruin]], 139 (the statement from Mathias''s and Kuchel''s offices: "Republicans march with them"). Check: the day: Feb. 24, by the statement Kabaservice cites (139 n.88b). See [[cal.1965-02-09.voting-rights]]. Names: Romney, Scranton, Javits, Kuchel, Lindsay. Check: the day; Kuchel, Mar. 1, has it issued "several days ago."'
+    n: 'Kuchel, [111 Cong. Rec. 3746–47](https://www.govinfo.gov/content/pkg/GPO-CRECB-1965-pt3/pdf/GPO-CRECB-1965-pt3-8-1.pdf#page=26) (1965) (Mar. 1, 1965). [[w.sundquist-politics-and-policy]], 272; [[w.sundquist-politics-and-policy]], 272 n.162 (the statement inserted in the Record Mar. 1); [[w.kabaservice-rule-and-ruin]], 139 (the statement from Mathias''s and Kuchel''s offices: "Republicans march with them"). Check: the day: Feb. 24, by the statement Kabaservice cites (139 n.88b). See [[cal.1965-02-09.voting-rights]]. Names: Romney, Scranton, Javits, Kuchel, Lindsay. Check: the day; Kuchel, Mar. 1, has it issued "several days ago."'
     src:
       c: b40f0fc9
       rows:
@@ -8060,6 +8193,7 @@ entries:
         - 'w.sundquist-politics-and-policy 272: 1'
         - 'via w.sundquist-politics-and-policy 272 n.162: 1, 2'
         - 'w.kabaservice-rule-and-ruin 139: 1, 2'
+        - 'w.sundquist-politics-and-policy 272 n.162: 2'
     tags: [name:romney-george-w, name:scranton-william-w, name:javits-jacob-k, name:kuchel-thomas-h, name:lindsay-john-v]
   - id: cal.1965-02-25.middle-east
     when: Feb. 25
@@ -8183,8 +8317,10 @@ entries:
     when: Feb. 25
     date: '1965-02-25'
     thread: china-mao
+    follows:
+      - cal.1965-02-25.china-leadership-3
     c: 'Mao, at one o''clock, on the publisher''s note to the third volume of *Khrushchev''s Speeches* 《赫鲁晓夫言论》 that Kang Sheng 康生 sent him Feb. 24, to be broadcast the night of the 25th and printed the 26th: read, agreed, do so.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 18–19 (Feb. 25, 1965; Mao''s note, "Feb. 25, one o''clock" (一时), a.m. or p.m. not said; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). To check: Kang Sheng, letter to Mao Zedong sending the publisher''s note to the third volume of *Khrushchev''s Speeches*, to be broadcast the night of Feb. 25 and printed Feb. 26, Feb. 24, 1965 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 18 n.1). Names: Mao Zedong, Kang Sheng, Khrushchev.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 18–19 (Feb. 25, 1965; Mao''s note, "Feb. 25, one o''clock" (一时), a.m. or p.m. not said; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). The order: after [[cal.1965-02-25.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVIII, 16–17, 18–19). To check: Kang Sheng, letter to Mao Zedong sending the publisher''s note to the third volume of *Khrushchev''s Speeches*, to be broadcast the night of Feb. 25 and printed Feb. 26, Feb. 24, 1965 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 18 n.1). Names: Mao Zedong, Kang Sheng, Khrushchev.'
     src:
       c: 631a5bf1
       rows:
@@ -8450,15 +8586,19 @@ entries:
     date: '1965-02-26'
     thread: china-zhou
     also: [china-agriculture]
+    follows:
+      - cal.1965-02-26.china-leadership
     c: 'Zhou calls Liu Baiyu, Situ Huimin, Zheng Junli, Zhang Ruifang and others on documentaries: young people going to the countryside, cotton growing; mature, directional subjects this year, with emphasis, not as in 1958; creators after rectification and the storm must cool down first.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 713 (Feb. 26, 1965). Made public: 1997. Names: Zhou Enlai, Liu Baiyu, Situ Huimin, Zheng Junli, Zhang Ruifang.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 713 (Feb. 26, 1965). Made public: 1997. The order: after [[cal.1965-02-26.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 713, its order on the page). Names: Zhou Enlai, Liu Baiyu, Situ Huimin, Zheng Junli, Zhang Ruifang.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:liu-baiyu, name:situ-huimin, name:zhang-ruifang, name:zheng-junli]
   - id: cal.1965-02-26.china-leadership-3
     when: Feb. 26
     date: '1965-02-26'
     thread: china-third-front
+    follows:
+      - cal.1965-02-26.china-leadership-2
     c: 'The Central Committee and State Council decide on the setup for third-front construction in the Southwest: to strengthen leadership a Southwest Third Front Construction Commission is to be formed.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 713 (Feb. 26, 1965); [[w.deng-xiaoping-nianpu-1904]], III, 1847 (Feb. 26, 1965; Deng signs the Central Committee and State Council decision on the system for building the Southwest third front, which sets up the Southwest Third Front Construction Committee 西南三线建设委员会); [[w.peng-dehuai-nianpu]], 786 n.3 (Feb. 26, 1965: the Center and the State Council issue the decision on the setup for the southwest''s third-front construction 《关于西南三线建设体制问题的决定》, setting up the Southwest Third-Front Construction Committee 西南三线建设委员会; Mao Zedong 毛泽东 had proposed at the work conference of May–June 1964, from his estimate of the danger of a new world war, a first, second and third line for the atomic age). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 713 (Feb. 26, 1965); [[w.deng-xiaoping-nianpu-1904]], III, 1847 (Feb. 26, 1965; Deng signs the Central Committee and State Council decision on the system for building the Southwest third front, which sets up the Southwest Third Front Construction Committee 西南三线建设委员会); [[w.peng-dehuai-nianpu]], 786 n.3 (Feb. 26, 1965: the Center and the State Council issue the decision on the setup for the southwest''s third-front construction 《关于西南三线建设体制问题的决定》, setting up the Southwest Third-Front Construction Committee 西南三线建设委员会; Mao Zedong 毛泽东 had proposed at the work conference of May–June 1964, from his estimate of the danger of a new world war, a first, second and third line for the atomic age). Made public: 1997. The order: after [[cal.1965-02-26.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 713, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1965-02-26.china-leadership-4
     when: Feb. 26
@@ -8495,8 +8635,10 @@ entries:
     date: '1965-02-26'
     place: niujiao
     thread: china-four-cleanups
+    follows:
+      - cal.1965-02-26.china-leadership-5
     c: 'Niujiao 牛角. Wang Cuncai 王存才, a brigade member (the editors'' note), tells Yang Shangkun 杨尚昆: the members find the Twenty-three Articles lenient (cuts, delays, remissions) and fear offending the cadres to no end; the cadres feel unburdened, some lose their tempers; members who once leaned on the cadres lean on them again; an "activist" of the movement, Yu Zhi''an 余志安, was idle while the team was away; a gap remains between the team and the members.'
-    n: '[[w.yang-shangkun-riji]], II, 515 (Feb. 26, 1965). The words: 上午工作组开会……存才来谈 (II, 515). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Wang Cuncai, Yang Shangkun, Yu Zhi''an.'
+    n: '[[w.yang-shangkun-riji]], II, 515 (Feb. 26, 1965). The words: 上午工作组开会……存才来谈 (II, 515). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1965-02-26.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 515, its order on the page). Names: Wang Cuncai, Yang Shangkun, Yu Zhi''an.'
     src:
       c: f707c089
       rows:
@@ -8712,14 +8854,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1965-02-27.china-leadership
     c: 'Zhou, interviewed by Philippine journalists Fadul of the *Taliba* and De Guzman of the weekly *Central Luzon Mail*: Sino-American relations are international, the Chiang question domestic;{1} when to liberate Taiwan is the Chinese people''s right; fifteen years waited, no hurry. Taiwan touches the U.S., so China talks with it. No fear it will bring a world war; China will never attack or start a war.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 714 (Feb. 27, 1965); [[w.zhou-enlai-waijiao-huodong]], 438 (Feb. 27, 1965; 11:30 a.m., Fujian Hall, Great Hall of the People; the book names the journalists as of the *Taliba* daily and the weekly *Zhong Lu Song youxun* (《中吕宋邮讯》), and the weekly''s head 德古斯曼). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 714 (Feb. 27, 1965); [[w.zhou-enlai-waijiao-huodong]], 438 (Feb. 27, 1965; 11:30 a.m., Fujian Hall, Great Hall of the People; the book names the journalists as of the *Taliba* daily and the weekly *Zhong Lu Song youxun* (《中吕宋邮讯》), and the weekly''s head 德古斯曼). The order: after [[cal.1965-02-27.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 713–14, 714). Names: Zhou Enlai.'
     src:
       c: 876a57b6
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 714: ?'
         - 'w.zhou-enlai-waijiao-huodong 438: 1'
-    tags: [name:zhou-enlai, polity:prc, polity:philippines]
+    tags: [name:zhou-enlai, polity:prc, polity:ph]
     time_zone: Asia/Shanghai
   - id: cal.1965-02-27.china
     when: Feb. 27
@@ -8732,7 +8876,7 @@ entries:
       c: c838a661
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 10: all'
-    tags: [polity:prc, polity:dprk, polity:rok, polity:japan]
+    tags: [polity:prc, polity:dprk, polity:rok, polity:jp]
   - id: cal.1965-02-27.china-leadership-3
     when: Feb. 27
     date: '1965-02-27'
@@ -8833,8 +8977,10 @@ entries:
     date: '1965-02-27'
     place: peking
     thread: china-mao
+    follows:
+      - cal.1965-02-27.china-leadership-8
     c: Peking 北京. Peng Zhen 彭真 at a meeting at Mao's 毛泽东.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 402. The words: 下午 (IV, 402). Made public: 2012. Names: Peng Zhen, Mao Zedong.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 402. The words: 下午 (IV, 402). Made public: 2012. The order: after [[cal.1965-02-27.china-leadership-8]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 401–402, 402). Names: Peng Zhen, Mao Zedong.'
     src:
       c: fdd5611a
       rows:
@@ -9146,8 +9292,10 @@ entries:
     date: '1965-02-28'
     thread: china-zhou-foreign
     also: [korea, china-foreign]
+    follows:
+      - cal.1965-02-28.china-leadership
     c: 'Zhou calls Shi Ximin, Liu Baiyu, Situ Huimin, Zheng Junli and Zhang Ruifang on the film *Li Shanzi*: do not force class struggle in, which the audience is sensitive to; too much play, too little earnest, too much show, too little production; the red thread is lost; show it through production, labor, practice, work on people. The film must be largely redone.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 714–15 (Feb. 28, 1965). Made public: 1997. Names: Zhou Enlai, Shi Ximin, Liu Baiyu, Situ Huimin, Zheng Junli, Zhang Ruifang.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 714–15 (Feb. 28, 1965). Made public: 1997. The order: after [[cal.1965-02-28.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 714, 714–15, its order on the pages). Names: Zhou Enlai, Shi Ximin, Liu Baiyu, Situ Huimin, Zheng Junli, Zhang Ruifang.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:liu-baiyu, name:shi-ximin, name:situ-huimin, name:zhang-ruifang, name:zheng-junli]
   - id: cal.1965-02-28.china-leadership-3
     when: Feb. 28
@@ -9176,7 +9324,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 10: all'
         - 'w.chen-yi-nianpu 1087: ?'
-    tags: [polity:prc, polity:italy, name:chen-yi]
+    tags: [polity:prc, polity:it, name:chen-yi]
     time_range:
       - 1965-02-28T04:00Z
       - 1965-02-28T10:00Z
@@ -9312,7 +9460,7 @@ entries:
     also: [soviet-union, vietnam-diplomacy]
     c: 'By Zhou''s account to the Romanian leaders, Mar. 25, the Soviet list sent after Kosygin''s return from Hanoi: with the two antiaircraft missile regiments for the DRV, 4,000 regular troops; a unit of 12 MiG-21s with 500 men at Kunming; two air corridors across China. China, having consulted the Vietnamese, refuses the troops.'
     n: '"[Transcript of Conversations Between the Romanian Delegation Led by First Secretary of the C.C. of the R.W.P., Nicolae Ceausescu, and the Chinese Delegation, Led by Premier of the Council of State of the Chinese P.R., Zhou Enlai](https://digitalarchive.umd.edu/document/122552)" (Mar. 25, 1965), Document 252 in Romulus Ioan Budura, Politica independenţă a României şi relaţiile Româno-Chineze, 1954–1975: Documente, Bucharest, The National Archives, 2008 and Relaţiile Româno-Chineze, 1880–1974: Documente, Bucharest, Romanian Foreign Ministry and The National Archives, 2005, p. 690–714; ANR, fond C.C. al P.C.R. – Secţia Cancelarie, dosar nr. 39/1965, f. 53–86, Wilson Center Digital Archive. Zhou: ''in the last ten days of February''; ''not for instruction, but to ensure their control''; the list of arms itself given in mid-March, ''300 and some armaments wagons''. Made public: 2005 ([[w.relatiile-romano-chineze-1880]], Document 252, 690–714). Names: Kosygin, Zhou Enlai. Check: the day of the refusal.'
-    tags: [polity:ussr, polity:prc, polity:drv, name:kosygin-aleksei, name:zhou-enlai, vis:only:ussr+prc+drv, vis:from:romania:1965-03-25, ok:fields-place]
+    tags: [polity:ussr, polity:prc, polity:drv, name:kosygin-aleksei, name:zhou-enlai, vis:only:ussr+prc+drv, vis:from:ro:1965-03-25, ok:fields-place]
   - id: cal.1965-02.china-3
     when: Feb., late
     date: 1965-02
@@ -9321,7 +9469,7 @@ entries:
     also: [soviet-union, vietnam-diplomacy]
     c: By Zhou's account to the Romanian leaders, Mar. 25, the Soviet Union proposes sending 40 AN-12 aircraft to North Vietnam with 75 machine guns and 18 37-mm antiaircraft guns; China answers that Hanoi's airport cannot take them, and sends 100 machine guns and 66 guns itself.
     n: '"[Transcript of Conversations Between the Romanian Delegation Led by First Secretary of the C.C. of the R.W.P., Nicolae Ceausescu, and the Chinese Delegation, Led by Premier of the Council of State of the Chinese P.R., Zhou Enlai](https://digitalarchive.umd.edu/document/122552)" (Mar. 25, 1965), Document 252 in Romulus Ioan Budura, Politica independenţă a României şi relaţiile Româno-Chineze, 1954–1975: Documente, Bucharest, The National Archives, 2008 and Relaţiile Româno-Chineze, 1880–1974: Documente, Bucharest, Romanian Foreign Ministry and The National Archives, 2005, p. 690–714; ANR, fond C.C. al P.C.R. – Secţia Cancelarie, dosar nr. 39/1965, f. 53–86, Wilson Center Digital Archive. Zhou: ''At the end of February of this year''. Made public: 2005 ([[w.relatiile-romano-chineze-1880]], Document 252, 690–714). Names: Zhou Enlai. Check: the day.'
-    tags: [ok:fields-place, polity:ussr, polity:prc, polity:drv, name:zhou-enlai, vis:only:ussr+prc, vis:from:romania:1965-03-25]
+    tags: [ok:fields-place, polity:ussr, polity:prc, polity:drv, name:zhou-enlai, vis:only:ussr+prc, vis:from:ro:1965-03-25]
   - id: cal.1965-02.soviet-union
     when: Feb., late
     date: 1965-02
@@ -9331,7 +9479,7 @@ entries:
     also: [comecon]
     c: 'A representative of the CPSU Central Committee''s International Department, at Bucharest, asks the Romanians to take part in the meeting of Mar. 1. They refuse and advise renouncing it: Kosygin''s visits to Vietnam, China and Korea, they say, have made it needless. Ceaușescu''s account to Zhou, Mar. 25.'
     n: '"[Transcript of Conversations Between the Romanian Delegation Led by First Secretary of the C.C. of the R.W.P., Nicolae Ceausescu, and the Chinese Delegation, Led by Premier of the Council of State of the Chinese P.R., Zhou Enlai](https://digitalarchive.umd.edu/document/122552)" (Mar. 25, 1965), Document 252 in Romulus Ioan Budura, Politica independenţă a României şi relaţiile Româno-Chineze, 1954–1975: Documente, Bucharest, The National Archives, 2008 and Relaţiile Româno-Chineze, 1880–1974: Documente, Bucharest, Romanian Foreign Ministry and The National Archives, 2005, p. 690–714; ANR, fond C.C. al P.C.R. – Secţia Cancelarie, dosar nr. 39/1965, f. 53–86, Wilson Center Digital Archive. Ceaușescu: ''Just a few days before the beginning of that gathering''; the representative ''was here''. Made public: 2005 ([[w.relatiile-romano-chineze-1880]], Document 252, 690–714). See [[cal.1965-02-06.soviet-union]]. Names: Ceaușescu, Kosygin. Check: the day and the representative''s name.'
-    tags: [polity:ussr, polity:romania, name:ceausescu-nicolae, name:kosygin-aleksei, vis:only:romania+ussr, vis:from:prc:1965-03-25]
+    tags: [polity:ussr, polity:ro, name:ceausescu-nicolae, name:kosygin-aleksei, vis:only:ro+ussr, vis:from:prc:1965-03-25]
   - id: cal.1965-02.china-leadership-2
     when: Feb., Kosygin's passage through China
     date: 1965-02
@@ -9340,7 +9488,7 @@ entries:
     also: [soviet-union]
     c: 'Zhou, with Kosygin on his way through China to and from Vietnam, raises again China''s word: even if the United States strikes China, China will not ask the Soviet Union to take part in the war. So Zhou tells Ben Bella, Mar. 31.'
     n: '"[Record of the Second Meeting between Premier Zhou and President Ben Bella](https://digitalarchive.umd.edu/document/165405)" (Mar. 31, 1965), PRC FMA 203-00651-02, 55–85, trans. Stephen Mercado, Wilson Center Digital Archive (Zhou: "In February this year, Kosygin visited Vietnam and Korea, stopping by China along the way. Once again I raised this matter"; no talk named). See [[cal.1964-11.china-leadership-5]]; the visit''s first talk, [[cal.1965-02-05.china-leadership]]. Names: Zhou Enlai, Kosygin, Ben Bella. Check: the day, and in which talk. Check: the year the Archive posted the document.'
-    tags: [polity:prc, polity:ussr, name:zhou-enlai, name:kosygin-aleksei, name:ben-bella-ahmed, vis:only:prc+ussr, vis:from:algeria:1965-03-31]
+    tags: [polity:prc, polity:ussr, name:zhou-enlai, name:kosygin-aleksei, name:ben-bella-ahmed, vis:only:prc+ussr, vis:from:dz:1965-03-31]
   - id: cal.1965-02-28.china-leadership-10
     when: Feb. 28
     date: '1965-02-28'
@@ -9363,8 +9511,10 @@ entries:
     date: '1965-02-28'
     place: peking
     thread: china-mao
+    follows:
+      - cal.1965-02-28.china-leadership-10
     c: Peking 北京. Peng Zhen 彭真 at a meeting at Mao's 毛泽东.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 402. The words: 下午 (IV, 402). Made public: 2012. Names: Peng Zhen, Mao Zedong.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 402. The words: 下午 (IV, 402). Made public: 2012. The order: after [[cal.1965-02-28.china-leadership-10]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 402, its order on the page). Names: Peng Zhen, Mao Zedong.'
     src:
       c: fdd5611a
       rows:
@@ -9387,7 +9537,7 @@ entries:
       c: e64169e0
       rows:
         - 'w.friedman-shadow-cold-war 120: all'
-    tags: [polity:zambia, name:nyerere-julius-k]
+    tags: [polity:zm, name:nyerere-julius-k]
   - id: cal.1965-02-28.china
     when: Feb. 28
     date: '1965-02-28'

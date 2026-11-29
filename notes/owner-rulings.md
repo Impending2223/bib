@@ -711,6 +711,7 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The owner's words: "We should give a dashed/dotted (whatever we settled on for the Works cross-reference) underline to covered units in the dateline. (And extend the dateline? Or give covered national amd subnational units a cross-referenced spot somewhere in the citation block? Probably the latter, right? Just before "Names:"?) ... Why are we using verbose, fully-spelled-out names for nations and national subdivisions, rather than some two- or three-letter standard, with additions and variants for entities within our span? Would the readers have a hard time remembering "polity:fr," "polity:de," ... "polity:ddr" ...?"
 - Default taken (`notes/proposals/place-pages.md`, the last two sections): a place in the dateline with a page links to it in the calendar's one cross-reference style (the faint solid underline the Works and Names links use; there is no dotted one); a "Places:" line before "Names:", written by the build; the dateline not lengthened. The nations' tags move to ISO 3166-1 alpha-2 codes as of 1974, lower case, with three-letter additions for states gone before 1974, by one scripted change after the place pages, the old names kept as aliases; amended the same evening (the owner, 9:27 p.m.: "Given your point on the Vietnams, is "DD" still better than "DDR"?"): the standard's code except where a reader would misread it or the series already writes a short name readers know; so `gdr` (the calendar writes "GDR" 148 times), `drv`, `rvn`, `ussr`, `prc`, `dprk`, `uar`, `uk` stay, and `fr`, `in`, `jp` and the rest are the standard's. Amended again (the owner, 9:32 p.m., on "Taiwan" and "ROC": the calendar's counts follow its coverage, which is thick on the PRC and nearly nil on the ROC's own record; FRUS writes "GRC" 2,952 times): each half of a divided state keeps the short form of its own name, both alike: `frg`/`gdr`, `rok`/`dprk`, `rvn`/`drv`, `roc`/`prc`; the counts are not the test for them. Ruled for Germany by the owner (about 9:39 pm PT): "I'm cool with it for Germany, if not the other three, since "FRG"/"GDR" read awkwardly to me while apparently "BRD" is both taboo and unmemorable. The West gets the DE. The East gets DDR." So `de` for the Federal Republic and `ddr` for the Democratic Republic; the other three pairs stay `rok`/`dprk`, `rvn`/`drv`, `roc`/`prc`. The States (the owner, 9:36 p.m., "What would minimize error at least cost?"): `state:` keeps the postal codes, no prefix; instead `check` warns on any place tag nothing in the entry supports (its place, its people's and its thread's nations), and `patch-check` prints each added place tag with its name.
 - To overrule: a dotted or dashed underline for place links (a new rule); `ddr` or other codes; or no change of codes.
+- The table and its defaults (Nov. 28, 2026; `notes/proposals/nation-codes.md`; the change scripted in `tools/places/recode.py`, not yet run, to be run when no patch waits in `inbox/`): 108 of the 129 polities take the standard's code of 1974, 21 keep their ids; no two polities share a code. Defaults taken: one code for each state throughout the span, its code of 1974, where its name changed within it (Cambodia `kh`, Ceylon `lk`, Malaysia `my`, Tanzania `tz`, and the rest); the Congo of Léopoldville `zr`, Zaire's code of 1974, not today's `cd`; the Socialist Republic of Vietnam, formed after 1974, keeps `srv`; codes the standard later dropped or reassigned (`bu`, `cs`, `dy`, `hv`, `rh`, `yd`, `yu`, `zr`) as they were in 1974; the seventeen codes that are also a State's postal code kept, the tag's kind telling them apart; the Federation of South Arabia, gone in 1967 and named only in FRUS's parties, `fsa`; each polity's label on the visibility pages its code in capitals ("CU:public-PA"); a nation's page at its new code, its old address forwarding to it; Norway's `no` quoted in YAML. To overrule: any code in the table (`TABLE` in the script), `cd` for the Congo, the old labels on the visibility pages.
 
 ## 68. The place pages: the smaller questions settled in building them (Nov. 27, 2026; `tools/bib/placepages.py`, `notes/proposals/place-pages-preview.md`)
 
@@ -767,3 +768,162 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Default taken (read on Sonnet, audited on Opus; `notes/leftovers/puyallup-1968-audit.md`): the protest stays in the Poor People's Campaign's thread, with the Court's in `also:`. *CQ* files it under the Campaign and calls the protesters "the campaigners", acting for the Campaign's Indian contingent, whose spokesman, Hank Adams, spoke for it again on June 3. The ruling is *Puyallup*, now named and linked in the line; the decision of May 27 is an entry of its own, with *Menominee Tribe v. United States* the same day, and the earlier steps of both cases.
 - Open: the day (CQ's May 29 against the papers of May 31 McKnight cites) and the hour; each has its Check.
 - The calendar has no thread for the American Indians' affairs (the fishing cases, *Menominee*, the Campaign's Indian contingent, the Indian Civil Rights Act of 1968, Alcatraz in 1969). To overrule: a thread of their own, these entries moved to it, the Campaign in `also:`.
+- Reversed (the owner, Nov. 28, 2026, about 10:15 a.m.: "Did you default to 'no thread for American Indian affairs'? Do you need my approval for that?"): the default ran against the owner's own new threads (ruling 62) and the question of Nov. 26 on national and local threads, so it is taken back. A thread `american-indians` ("American Indians") is made at the top level of `lists/cal/th.yaml`: American Indians and Alaska Natives, their tribes and bodies, their lands, waters, treaty rights and claims, and what the federal and State governments, the courts and Congress did about them. The 376 entries whose lines or notes name words of it go to a Sonnet reader who places each (primary where the present thread is a holding place, else `also:`; `notes/briefs/threads-new-ai.md`), then an Opus audit, then an apply by script (thread and `also:` only), as ruling 62 did. The May 29, 1968 protest is placed by that reading like the rest.
+
+## 76. R27 over the rest of the China entries: three questions the measure raised (Nov. 28, 2026)
+
+- The measure (`notes/r27/rest-measure.md`): 4,001 China entries that may fall short of R27, in 66 batches; 556 Chinese works whose kind of printing is not recorded, fourteen of them under most of the entries. The batches go to readers in the measure's order, after a reader reads the fourteen works' copyright pages (`notes/briefs/r27-copyright-pages.md`), since one internal marking would move "Made public" in thousands of entries.
+- Defaults taken on the three questions the measure put: (1) a bare year in "Made public:" does not meet R27; the sentence names the work ("Made public: [[w.x]] (1997)"); a script names it where exactly one cited work has that year (about 10,000 entries), a reader the rest. (2) "Each country" applies to a scholar's book printed abroad as to a translation: where a book abroad printed the act before any Chinese printing, the sentence names each. (3) An act done in the open (a rally, a published editorial) takes no "Made public:" though a Red Guard printing is cited for it; the printing goes under "Circulated in China:" only where the act was private.
+- Also taken (the audit of batch b, Nov. 28): a speech released to lower-level cadres as a Party document (MacFarquhar: released Apr. 10, 1962) counts as a printing for internal circulation, "Printed for internal circulation:" beside "Made public:".
+- To overrule: any of the three; the order of the batches.
+
+## 77. Transliterated names with their characters: quoted, the Burmese too (Nov. 28, 2026)
+
+- The question: the italic-names pass (queue items 4 and 7; `notes/italic-names-2026-11-28.md`) took 182 transliterated names out of italics. The guide gives a transliteration with its characters in quotation marks (`cjk.py`, STYLE 2a: `"Aijian" 艾坚`) but a Burmese name without them; without a mark the display drops the characters.
+- Default taken: every phonetic transliteration a line gives with its characters is quoted, the Burmese names among them ("Wu Ai Mao" and the rest), so the characters show; a Chinese person's name is plain roman before the characters ("tank commander Li Weibin 李维斌"). The display now keeps the characters of a quoted name with an apostrophe in it ("Wa'erwanni"), which it had dropped (`cjk.READING`).
+- Applied by the audit (Nov. 28): a person outside the PRC whom a Chinese source names only in characters, with no Latin form on the page, takes the quoted Pinyin reading and a Check asking for the name in Latin letters (R19a: a non-PRC person's name is not written in Pinyin as his own); so "Xie Deming" 谢德明 (Andropov's man, 1963) and "Xiao Yucan" 萧玉灿 (Indonesia, 1965).
+- To overrule: another mark for the transliterations, or the Burmese names unquoted.
+
+## 78. R27: acts done before villagers keep "Made public" (Nov. 28, 2026)
+
+- The question (the audit of R27 batch a, `notes/r27/rest-a-audit.md`): entries from Yang Jisheng and Dikötter record acts of the famine done in front of villagers (beatings, the "washing of taro", parades, a county's death toll). Rulings 46 and 76(3) would treat an act done in the open as needing no "Made public:"; the owner's reason of Nov. 21 for R27 (what a citizen could reach in print) and the visibility model would keep it.
+- Default taken: the tree's practice stands; such an act keeps "Made public:", since no one outside the village could know of it until a printing told it. "An act done in the open" in ruling 76(3) means one done before the public at large or the press (a rally, a published editorial, a broadcast), not before a village or a work unit.
+- Also: a Hong Kong printing (Yang's *Mubei*, 2008) with no mainland printing cited lets one year serve for all, as R27's "otherwise one year serves for all" says.
+- Also (batch c, Nov. 28): a Hong Kong printing after 1997 that came before any mainland printing is named on its own, "in Hong Kong", beside the mainland's ("Made public: in Hong Kong, Bu Weihua (2008); on the mainland, [[w.x]] (2012)."): a mainland reader could not freely get a Hong Kong book, so it is not the mainland's publication, nor is it "abroad". A Hong Kong printing with no mainland printing cited is named alone.
+- To overrule: the village acts open, "Made public:" struck from them.
+
+
+## 79. R27: a web article as an open printing; a private word at a public occasion (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch f, `notes/r27/rest-f-audit.md`): (1) does a web article count as an open printing under R27? (2) `cal.1966-09-15.china-leadership` holds Mao's private word to Chen Yun inside a public reception, and R27 has no form for a part of an entry done in private.
+- Default taken (1): the tree's practice stands. A web article open to any reader is a printing for R27; "Made public:" names it with its year, and a Check asks for a printed copy where a later book gives one.
+- Default taken (2): the entry's public acts take no "Made public:" (ruling 76(3)); the private word is the part that does, named by its cut as the claim maps name a part ("Made public (the word to Chen Yun): [[w.x]] (year)"). Until that is done the entry stands as the reader left it.
+- Where it applies: every R27 batch.
+- To overrule: a web article not a printing (only paper counts), or the private word split into its own entry.
+
+## 80. R27: shootings in the street, posters inside an office, Party directives (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch g, `notes/r27/rest-g-audit.md`).
+- Defaults taken: a shooting of demonstrators in a city's streets is an act done in the open and takes no "Made public:" (rulings 76(3), 78); a wall poster inside a central organ's offices is done before a work unit and keeps "Made public:" (ruling 78); a Central Committee directive (Zhongfa) is "Printed for internal circulation" in its year of issue.
+- Where it applies: every R27 batch.
+- To overrule: the shooting kept as hidden until printed; the poster treated as open; the directive dated by its first printed collection.
+
+## 81. R27: an act done within the army keeps "Made public" (Nov. 28, 2026)
+
+- The question (the audit of R27 batch i, `notes/r27/rest-i-audit.md`): the disarming of the Wuhan Independent Division (`cal.1967-07.china-leadership-14`), which the reader took for an open act.
+- Default taken: an act done within the army, before its own units and not before the public or the press, is like one done before a work unit (ruling 78) and keeps "Made public:".
+- Where it applies: every R27 batch.
+- To overrule: the act ruled open, "Made public:" struck.
+
+## 82. R27: a robbery known from an archive; Mao's note on a directive; a cite that moves "Made public" (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch j, `notes/r27/rest-j-audit.md`).
+- Defaults taken: (1) a robbery of a city shop known only from an archive file keeps "Made public:", as an act no public record told at the time; (2) ruling 80 (a Central Committee directive is "Printed for internal circulation" in its year of issue) applies where the entry's chief act is Mao's note on the directive; (3) a cite added to an event's first entry may move its "Made public:" to an earlier printing it shows.
+- Where it applies: every R27 batch.
+- To overrule: the robbery treated as open; the note dated by its own first printing; "Made public:" moved only by a cite already in the note.
+
+## 83. R27: killings shown in public in a rural county; a joint telegram of the Center; a note's works for a passage (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch k, `notes/r27/rest-k-audit.md`): (1) `cal.1968.china-7` has victims beheaded in public in Liujiang county, Guangxi, and their heads shown; the reader took it for an open act. (2) `cal.1968-06-13.china-leadership-3` is an urgent telegram of the Center, the State Council, the Military Commission and the Cultural Revolution Group; ruling 80 names a Zhongfa directive only. (3) Where a scholar's note names several works for a passage and does not say which gives the act, which year is "Made public"?
+- Defaults taken: (1) a killing shown in public in a rural county, before its own people and not before the public at large or the press, keeps "Made public:", as an act before villagers does (ruling 78); a shooting in a city's streets stays open (ruling 80). (2) A directive sent down as a telegram by the Center with the other central bodies is "Printed for internal circulation" in its year, as a Zhongfa is (ruling 80). (3) Each work the note names stands for the whole passage (R32), so "Made public:" names the earliest of them, with a Check that names the next in line should its page not print the act.
+- Where it applies: every R27 batch.
+- To overrule: the county killings ruled open; the telegram left as a record only; "Made public:" named only from a work whose page is known to print the act.
+
+## 84. R27: bulletins, a scholar's source for a whole section, acts known only from records (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch m, `notes/r27/rest-m-audit.md`).
+- Defaults taken: (1) a conference or work-group bulletin (简报) that prints the act is "Printed for internal circulation" in its year, as batch k's audit held, not an archive record; (2) a work a scholar names as the source of a whole section counts as cited for each act in that section that has no note of its own; (3) crimes, escapes and cadres' abuses known only from records keep "Made public:", while queues, hoarding, rumors, open complaints, fires seen by all and locusts stay open acts (rulings 78, 82).
+- Where it applies: every R27 batch.
+- To overrule: bulletins treated as records; the section source taken for no act without its own note; any of the kinds moved between open and hidden.
+
+## 85. R27: a provincial Party committee's notice sent down (Nov. 28, 2026)
+
+- The question (the audit of R27 batch n, `notes/r27/rest-n-audit.md`): ruling 80 names only the Center's directives; does a provincial Party committee's notice sent down to its counties (Hunan, Aug. 1961 and Apr. 16; Sichuan, July 8) count as printed for internal circulation in its year?
+- Default taken: yes. A provincial committee's notice issued as a Party document is "Printed for internal circulation" in its year, like the Center's (ruling 80). The three entries batch n named take the sentence in a later pass (`notes/r27/waiting.md`).
+- Where it applies: every R27 batch.
+- To overrule: only the Center's documents so counted.
+
+## 86. R27: Center notices and Military Commission circulations; a pedlar's trade; several acts in one entry (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch p, `notes/r27/rest-p-audit.md`).
+- Defaults taken: (1) ruling 80 reaches the Center's notices and forwardings and the Military Commission's circulations; (2) a pedlar's trade in a city's public places is an open act; (3) where one entry holds several acts first printed in different years, each takes its own "Made public:"; within one act, one year serves.
+- Where it applies: every R27 batch.
+- To overrule: name the kind to move.
+
+## 87. R27: a rail stoppage, a founding rally, a school Red Guard paper, a directive taken to rallies (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch q, `notes/r27/rest-q-audit.md`).
+- Defaults taken: (1) the Anting rail stoppage was done before the public at large and is open; (2) a founding rally is open, but a Party committee's decision on it is not; (3) a school Red Guard paper is done before a work unit and keeps "Made public:", while the Peking University open-letter poster stays open; (4) taking the Oct. 5, 1966 directive to mass rallies is not its printing.
+- Where it applies: every R27 batch.
+- To overrule: name the kind to move.
+
+## 88. Places an entry names count as places it is about, worked out by the build (Nov. 28, 2026)
+
+- The question (the owner, Nov. 28, 2026, about 3:15 p.m., of `cal.1960-02-06.china-leadership`: "I'm not so sure that (a) dropping \"about\" location tags is strongly preferable to the alternative, or (b) that realizing that end has or can be done at reasonable cost ... What can we do about it? Can we change it?"). The proposal: `notes/proposals/places-named-2026-11-28.md`.
+- Default taken: (1) every gazetteer place an entry's line names counts as a place the entry is about, worked out at build, as the Chinese provinces have been since Nov. 27, except names that are also people's names (a short list in the code), which need a stored tag; (2) a place with no page shows in the "Places:" sentence as plain text, whether it comes from the line, the place field or a tag (widened Nov. 28, about 3:50 p.m., on the owner's examples Tongwei, Las Vegas and Nanchong, which have place fields but no page); (3) the 201 entries whose line opens with their place, this one among them, go to a Sonnet reader for the place field, then an audit; (4) `./bib patch-check` warns on an added entry whose line names a gazetteer place and that sets no place field; (5) the rest of the place-field gap (about 9,000 entries) waits behind the R27 batches.
+- Where it applies: `tools/bib/placepages.py` (`where`, `line`), `tools/bib/patchcheck.py`.
+- To overrule: stored tags instead of the build's; places with no page left out of the sentence.
+- **Amended by the owner (Nov. 28, 2026, about 4:30 p.m.: "can we do this programmatically? You're still asking for what seems to me like a crazy number of reader runs, based on your strange prior that 'a wrong place is worse than none at all' and that 'the first place; no more than two' is a sensible cap ... it certainly shouldn't take 100 million readers given that it's already had 100 million readers").** No reader runs: items (3) and (5) are withdrawn. Everything is done by script: the build finds every place the line names, with no cap; a place with no page shows as plain text; the place field is set by script where the line opens with its place; places the gazetteer lacks are added by script from the public gazetteers (the Census Bureau's for the United States, GeoNames abroad), with a list for the owner. `notes/briefs/places.md` loses "a wrong place is worse than none" and the two-place cap (P3, P5).
+
+## 89. R27: county notices, an army office's printing, earlier editions everywhere (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch s, `notes/r27/rest-s-audit.md`).
+- Defaults taken: (1) a county Party committee's notice sent down counts as "Printed for internal circulation" in its year (ruling 85 extended from provinces); (2) a report printed by an army unit's office counts the same; (3) rulings 14(c) and 19 apply to every entry citing the later Zhu De or Chen Yun nianpu where the first edition would be earlier, not only where "Made public:" rests on it.
+- Where it applies: every R27 batch.
+- To overrule: name the kind to move.
+
+## 90. R27 stopped as a reading pass (Nov. 28, 2026)
+
+- The owner (Nov. 28–29): "the experience of running this R27 check has taught me that \"Made public:\" is simply not important enough to consume this many readers or resources. How much of this is left? Is there anything else like this in the queue?"
+- Default taken: no new R27 reader batches. Batches ab to av (21 batches, 1,289 entries) are not read. The six agents now running (the audits of v, w, x, y and aa; the reader of z, then its audit) finish and are merged, since their reading is done. What is left of R27 is done by script only, or not at all: the H batches aw to bn (1,105 entries; rulings 14(c), 19) by script as planned; a bare "Made public: YEAR" named by script where the note cites exactly one work of that year. The R27 waiting list (`notes/r27/waiting.md`) goes to no reader.
+- To overrule: stop the running six now; or resume the batches.
+
+## 91. R27: a ministry's document, a mimeograph circulated for opinions, press reports in an internal compilation (Nov. 28, 2026)
+
+- The questions (the audit of R27 batch v, `notes/r27/rest-v-audit.md`).
+- Defaults taken: (1) a ministry's document issued to its own system (the Commerce Ministry's draft Hundred Articles, Dec. 25, 1961) counts as "Printed for internal circulation" in its year, as the Party's documents do (rulings 80, 85, 89); (2) a scholar's text mimeographed and "circulated for opinions" (Zhang Tianrong on the Seven Thousand Cadres Conference, May 12, 1981) counts as "Printed for internal circulation"; (3) an act the press reported at the time stays an open act, even where the only printing cited for it is a compilation of those reports printed for internal circulation (Guo Ming, *Xiandai Zhong Yue guanxi ziliao xuanbian*, 1986).
+- Where it applies: the entries of batch v; any R27 work still to be done by script.
+- To overrule: name the kind to move.
+
+## 92. What is done by script, and what keeps its readers (the owner, Nov. 28, 2026)
+
+- The owner's words: "The sequence pass seems valuable, at least in principle, and perhaps also in practice, and hard to do mechanically. The place, time-of-day, transliterated names, and the like should be done by script."
+- Settled: the sequence pass (item 22a, the 56 months unread) keeps its Sonnet readers and Opus audits. The place work (ruling 88 as amended), the time-of-day pass (item 19), the italics of transliterated names (item 4) and work of that kind are done by script, with no readers.
+- Items 22b and 3a: set out for the owner in the session's reply of this hour; no default taken on them yet beyond their place in the queue.
+
+## 93. Item 22b: by script first, then by hand (the owner, Nov. 28, 2026)
+
+- The owner's words: "No, that's alright. I don't need the diagnostic first. Do everything by script that can be done by script. Then do the rest by hand."
+- Taken as: item 22b starts now. A script writes every "printed order alone" link it can settle from the record (two entries of a day citing the same chronology on different pages; the 171 held links where their pages differ), over every month. The pairs the script cannot settle (both on one page, two volumes that disagree, a time or a note that bears on the pair) go to Sonnet readers and then Opus audits. The same holds for any other item: a script first wherever it can do the work.
+
+## 94. The places script's defaults (Nov. 28, 2026)
+
+- From `notes/places/script-2026-11-29.md` (the script `tools/places/fromlines.py`, ruling 88 as amended, ruling 93).
+- Defaults taken: the place field takes every place a line opens with, no cap (the tools' two-place cap removed; the dateline still prints the first); a name that is both a city and a State is the State only where the State is tagged and the city is not; a U.S. place's State is written where the place had under 75,000 people by the 2020 census base (1960 not checked); a Chinese county is named "X county"; a name more than one gazetteer place fits gets no row and goes to the owner's list (`notes/places/script-ambiguous-2026-11-29.tsv`, 281 names); an opening name that is a person's (Harriman, Mansfield) is not a place.
+- To overrule: name the case.
+
+## 95. The page-order script's defaults (Nov. 28, 2026)
+
+- From `notes/sequence/page-order-2026-11-29.md` (`tools/sequence/page_order.py`; ruling 93).
+- Defaults taken: (1) the 67 held links (ruling 56, the owner's "Hold the 171 links until they have a second reader") whose order the page's own text confirms go in, the script taken as that second reader; (2) for a pair whose text has no date of its own, a day's heading up to three pages back, with no other heading between, counts ("under the day's heading"); (3) two entries in one item of a chronology get no link, while in a diary the order of the sentences counts; (4) a heading of two dates ("9月29日至10月4日") is not the day's.
+- To overrule: (1) the 67 taken out again until a reader reads them (they are found by their pairs in `inbox/held/2026-11-25-rerule-printed-c-sweep.yaml`); (2) only a heading on the page itself.
+
+## 96. The comprehensive notes pass: full audits; a blind trial of two methods (the owner, Nov. 28, 2026)
+
+- The owner's words: "We're not dropping the full audit pass. Can we do two trials, blind to one another, to compare the \"fetching and reading allowed\" to the \"fetching and reading disallowed\" passes?"
+- Settled: every reader's work in the comprehensive notes pass gets a full Opus audit.
+- The trial, as set up: one month (February 1960), the same script-made rows for both. Reader A may fetch and read the pages; reader B may not, and works from the tree alone. Each works in its own copy of the repository (a git worktree), told nothing of the other and unable to see the other's files. Each gets its own full Opus audit, also in its own copy and blind to the other. Then a comparison, made from the two patches and the two audits: what each changed, what each audit struck or corrected, what each missed that the other found, and the tokens each spent. The comparison goes to the owner as a note; neither patch is merged until the owner chooses.
+
+## 97. The order within a printed item counts (the owner, Nov. 28, 2026)
+
+- The owner's words: "The order within an item counts as a sequence. Another weakest presumption."
+- Overrules ruling 95 (3) and the hand readers' default (h01, h07, h08) that two acts printed in one item ("receives … and attends the banquet"; "同日", "同时", a comma) get no link. Where one item of a chronology, or one sentence of a diary, names two acts that are separate entries, the later-named follows the earlier, as the weakest presumption, the same rank as the printed order of items (ruling 56). The basis names it: "the printed order alone ([[w.card]], II, 482, its order in the item)".
+- Still no link where the item itself says otherwise (an hour, "before", "earlier", a retelling, "separately" where the item says the acts ran at once) or where another volume or the entries' times go against it (R25c).
+- Applies to: the page-order script (`tools/sequence/page_order.py`), rerun on the pairs it left as "one item"; the hand readers and audits still to run (the templates amended); the batches already read (h01, h04, h07, h08, h09, h10), their audits told to take the pairs in; the links are found by "its order in the item".
+
+## 98. Another's act printed among a leader's own (default, Nov. 28, 2026)
+
+- The owner asked (Nov. 28, 2026): "Explain the \"things that happened to Chen Yi\" and \"acts abroad\" links defaults." (`notes/proposals/sequence-others-acts-2026-11-28.md`)
+- The question: does a `follows` link on the printed order alone reach an item that is not the leader's own act (a cable or gift sent to the leader, a broadcast abroad, a joint communiqué, a death notice), printed among the leader's acts of the day? The audit of group c had said no (`notes/sequence/rerule/audit-printed-c.md`), and flagged the death notices.
+- Default taken, on ruling 97's reasoning: yes, as the weakest presumption, with the basis "the printed order alone ([[w.card]], page, its order on the page)"; the flag on death notices is dropped. An hour in the item or another source still wins (R25c).
+- Applies to the hand readers and audits from now on, and the pairs already left on this ground in the batch notes (a script picks them up). To overrule: the links are found by the card and "the printed order alone" in their basis.

@@ -166,6 +166,7 @@ entries:
   - id: cal.1962-10-01.elections-1962-2
     when: Oct. 1?
     date: '1962-10-01'
+    place: new-york-state
     thread: elections-1962
     also: [conservative-movement]
     c: New York. The Republicans give up their challenge to the Conservatives' petitions, Rockefeller, by report, overruling Morhouse.
@@ -238,7 +239,7 @@ entries:
     follows:
       - cal.1962-10-01.china-2
     c: Zhou Enlai forms a nine-man leading group for the guard (警卫领导小组), Luo Ruiqing its head, Xie Fuzhi his deputy; detailed arrangements made.
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 1, 1962 ("同日"; "当天"). [[w.zhou-enlai-nianpu-1949]], II, 500 (Oct. 1, 1962: Zhou Enlai with He Long, Nie Rongzhen, Luo Ruiqing and Xie Fuzhi on public security; not the group). Made public: Check (2013 at the latest). See [[cal.1962-10-01.china-2]]. Names: Zhou Enlai, Luo Ruiqing, Xie Fuzhi.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 1, 1962 ("同日"; "当天"). [[w.zhou-enlai-nianpu-1949]], II, 500 (Oct. 1, 1962: Zhou Enlai with He Long, Nie Rongzhen, Luo Ruiqing and Xie Fuzhi on public security; not the group). Made public: [[w.zedong-mao-zedong-nianpu]], V (2013; marking not seen). See [[cal.1962-10-01.china-2]]. Names: Zhou Enlai, Luo Ruiqing, Xie Fuzhi.'
     tags: [name:zhou-enlai, polity:prc, name:luo-ruiqing, name:xie-fuzhi]
   - id: cal.1962-10-01.european-community
     when: Oct. 1
@@ -249,7 +250,7 @@ entries:
     also: [europe-and-the-alliance]
     c: Cadenabbia, 11 a.m. Adenauer receives Heath. Fanfani's ideas of the Franco-German tie wrong; de Gaulle and he want the two peoples bound so close that no French government could go with Russia against Germany, nor a German one against France. On British entry he had spoken with de Gaulle once, last winter. German farming and textiles; the Common Market's "bittere Früchte" (bitter fruits).
     n: '*Gespräch des Bundeskanzlers Adenauer mit dem britischen Lordsiegelbewahrer Heath in Cadenabbia* (Kusterer''s record). [[w.akten-zur-auswartigen-politik]], III, 1571–74 (Dok. 368; present, Barth, Osterheld, Shuckburgh, Higgins). Names: Adenauer, Heath, Fanfani, de Gaulle.'
-    tags: [name:adenauer-konrad, name:heath-edward-r-g, name:fanfani-amintore, name:de-gaulle-charles, polity:frg, polity:uk, polity:fr]
+    tags: [name:adenauer-konrad, name:heath-edward-r-g, name:fanfani-amintore, name:de-gaulle-charles, polity:de, polity:uk, polity:fr]
   - id: cal.1962-10-01.vietnam-hanoi
     when: Oct. 1
     date: '1962-10-01'
@@ -311,18 +312,22 @@ entries:
     date: '1962-10-01'
     thread: china-mao-foreign
     also: [china-liu, china-foreign]
-    c: Mao Zedong 毛泽东, Liu Shaoqi 刘少奇 and Zhu De 朱德 receive eight new ambassadors and chargés and their wives, Chen Yi 陈毅 with them, from Ghana, Bulgaria, Denmark, Mongolia, the UAR, Mali and Pakistan, and *Jiawei* 贾维, the British chargé.
-    n: '[[w.chen-yi-nianpu]], 935. Names: Mao Zedong, Liu Shaoqi, Zhu De, Chen Yi.'
-    tags: [polity:prc, polity:ghana, polity:bulgaria, polity:denmark, polity:mongolia, polity:uar, polity:mali, polity:pakistan, polity:uk, name:chen-yi, name:mao-zedong, name:liu-shaoqi, name:zhu-de, ok:fields-place]
+    follows:
+      - cal.1962-10-01.china
+    c: Mao Zedong 毛泽东, Liu Shaoqi 刘少奇 and Zhu De 朱德 receive eight new ambassadors and chargés and their wives, Chen Yi 陈毅 with them, from Ghana, Bulgaria, Denmark, Mongolia, the UAR, Mali and Pakistan, and "Jiawei" 贾维, the British chargé.
+    n: '[[w.chen-yi-nianpu]], 935. The order: after [[cal.1962-10-01.china]], the printed order alone ([[w.chen-yi-nianpu]], 935, its order on the page). Names: Mao Zedong, Liu Shaoqi, Zhu De, Chen Yi.'
+    tags: [polity:prc, polity:gh, polity:bg, polity:dk, polity:mn, polity:uar, polity:ml, polity:pk, polity:uk, name:chen-yi, name:mao-zedong, name:liu-shaoqi, name:zhu-de, ok:fields-place]
   - id: cal.1962-10-01.china-leadership-8
     when: Oct. 1
     date: '1962-10-01'
     place: tokyo
     thread: china-foreign
     also: [japan, china-nuclear-diplomacy]
+    follows:
+      - cal.1962-10-01.china-leadership-7
     c: Tokyo's broadcasting system and a network of eighteen Japanese stations broadcast Chen Yi's 陈毅 television talk of June 13 to "Liuze Gongxiong" 柳泽恭雄 of the *Denpa Shimbun*, on Japan and China, China's foreign policy, the banning of nuclear weapons and China's building.
-    n: '[[w.chen-yi-nianpu]], 935. See [[cal.1962-06-13.china-leadership-5]]. Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    n: '[[w.chen-yi-nianpu]], 935. The order: after [[cal.1962-10-01.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 935, its order on the page). See [[cal.1962-06-13.china-leadership-5]]. Names: Chen Yi.'
+    tags: [polity:prc, polity:jp, name:chen-yi]
   - id: cal.1962-10-01.china-leadership-5
     when: Oct. 1
     date: '1962-10-01'
@@ -435,7 +440,7 @@ entries:
     also: [china]
     c: 'Zhongnanhai, the Yinian Tang, afternoon.{1} Mao Zedong chairs the Politburo Standing Committee on the border conflict with India. Decided: a note to India on Oct. 3, the two sides to meet on Oct. 15 as before proposed, either side free to put its views.{2}'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 2, 1962 (and n. 110: the proposal of Sept. 13, talks from Oct. 15 in Peking, then Delhi, each side''s forces back 20 kilometers). [[w.zhu-de-nianpu-xinbian]], III, 1851 (Oct. 2, 1962; in the afternoon Zhu De 朱德 at the meeting Mao Zedong 毛泽东 calls, which the nianpu places in the Fujian Room of the Great Hall of the People 人民大会堂福建厅). Made public: Check (2013 at the latest). Names: Mao Zedong.'
-    tags: [name:mao-zedong, polity:prc, polity:india]
+    tags: [name:mao-zedong, polity:prc, polity:in]
     time_range:
       - 1962-10-02T04:00Z
       - 1962-10-02T10:00Z
@@ -455,7 +460,7 @@ entries:
     also: [european-community]
     c: 'Cadenabbia, noon. Adenauer receives McGeorge Bundy with Dowling, the American Ambassador. America must lead; Khrushchev a convinced Communist; Soviet power grown enormously in ten years; Khrushchev afraid of America, and more of Red China; America should help Red China a little. De Gaulle''s reserve toward NATO, in confidence: put his generals under NATO and he would no longer have them in hand.'
     n: '*Gespräch des Bundeskanzlers Adenauer mit dem Sicherheitsberater des amerikanischen Präsidenten, Bundy, in Cadenabbia*. [[w.akten-zur-auswartigen-politik]], III, 1589–92 (Dok. 370; Kusterer''s record). Names: Adenauer, McGeorge Bundy, Dowling, Khrushchev, de Gaulle.'
-    tags: [name:adenauer-konrad, name:bundy-mcgeorge, name:dowling-walter-c, name:khrushchev-nikita-s, name:de-gaulle-charles, polity:frg, polity:us, polity:fr, polity:prc]
+    tags: [name:adenauer-konrad, name:bundy-mcgeorge, name:dowling-walter-c, name:khrushchev-nikita-s, name:de-gaulle-charles, polity:de, polity:us, polity:fr, polity:prc]
   - id: cal.1962-10-02.china-leadership
     when: Oct. 2
     date: '1962-10-02'
@@ -468,7 +473,7 @@ entries:
       c: e4a255b3
       rows:
         - 'w.zhou-enlai-waijiao-huodong 336: all'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai, name:hartini-sukarno]
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:hartini-sukarno]
     time_range:
       - 1962-10-01T22:00Z
       - 1962-10-02T04:00Z
@@ -481,13 +486,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1962-10-02.china-leadership
     c: Peking, Xihuating. Zhou Enlai receives the Somali government's cultural delegation headed by Ali Mohamed Hirave, Minister of Information.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 336 (Oct. 2, 1962; 上午10时50分). Names: Zhou Enlai. Check: the minister''s name, 阿里·穆罕默德·希拉维 in the book.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 336 (Oct. 2, 1962; 上午10时50分). The order: after [[cal.1962-10-02.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 336, its order on the page). Names: Zhou Enlai. Check: the minister''s name, 阿里·穆罕默德·希拉维 in the book.'
     src:
       c: ab41967c
       rows:
         - 'w.zhou-enlai-waijiao-huodong 336: all'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai]
+    tags: [polity:prc, polity:so, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1962-10-02.china-leadership-3
     when: Oct. 2
@@ -503,7 +510,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 336–37: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 244–245: 2'
-    tags: [polity:prc, polity:tanzania, name:zhou-enlai]
+    tags: [polity:prc, polity:tz, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1962-10-02.china-leadership-4
     when: Oct. 2
@@ -511,14 +518,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1962-10-02.china-leadership-7
     c: Peking Hotel. Zhou Enlai attends the national day reception given by the Guinean Embassy.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 337 (Oct. 2, 1962; 晚上); [[w.chen-yi-nianpu]], 936 (Oct. 2, 1962, evening; the reception of 邦古拉·莫阿, the Guinean chargé, at the Peking Hotel; Chen Yi speaks and condemns the imperialists'' subversion of African independence). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 337 (Oct. 2, 1962; 晚上); [[w.chen-yi-nianpu]], 936 (Oct. 2, 1962, evening; the reception of 邦古拉·莫阿, the Guinean chargé, at the Peking Hotel; Chen Yi speaks and condemns the imperialists'' subversion of African independence). The order: after [[cal.1962-10-02.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 936, its order on the page). Names: Zhou Enlai.'
     src:
       c: 3a20e6bc
       rows:
         - 'w.zhou-enlai-waijiao-huodong 337: all'
         - 'w.chen-yi-nianpu 936: ?'
-    tags: [polity:prc, polity:guinea, name:zhou-enlai]
+    tags: [polity:prc, polity:gn, name:zhou-enlai]
     time_range:
       - 1962-10-02T11:00Z
       - 1962-10-02T14:00Z
@@ -635,7 +644,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Oct. 2, 1962: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 245: 1'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-03.europe-and-the-alliance
     when: Oct. 3
     date: '1962-10-03'
@@ -650,7 +659,7 @@ entries:
     also: [cuba]
     c: 'Home at supper with Macmillan, to report on New York and Washington. Macmillan: "The Russians are clearly using Cuba as a counter-irritant to Berlin"; the President angry with Britain for not joining a boycott or blockade, British shipping not to be ordered off Cuba without legislation; and for not boycotting Congolese copper.'
     n: '[[w.macmillan-diaries]], 502. See [[cal.1962-10-03.europe-and-the-alliance]]. Names: Douglas-Home, Macmillan, Kennedy.'
-    tags: [name:douglas-home-alec, name:macmillan-harold, name:kennedy-john-f, polity:uk, polity:us, polity:ussr, polity:cuba, polity:congo, name:home-alec-douglas]
+    tags: [name:douglas-home-alec, name:macmillan-harold, name:kennedy-john-f, polity:uk, polity:us, polity:ussr, polity:cu, polity:zr, name:home-alec-douglas]
   - id: cal.1962-10-03.china-leadership
     when: Oct. 3
     date: '1962-10-03'
@@ -664,7 +673,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 337: all'
         - 'w.chen-yi-nianpu 936: ?'
-    tags: [polity:prc, polity:ceylon, name:zhou-enlai]
+    tags: [polity:prc, polity:lk, name:zhou-enlai]
     time_range:
       - 1962-10-03T11:00Z
       - 1962-10-03T14:00Z
@@ -681,7 +690,7 @@ entries:
       c: d6e80f7d
       rows:
         - 'w.jianguo-yilai-mao-zedong XVI, 420–421: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, polity:mongolia, name:sambuu, name:tsedenbal]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, polity:mn, name:sambuu, name:tsedenbal]
   - id: cal.1962-10-03.china-leadership-3
     when: Oct. 3
     date: '1962-10-03'
@@ -720,15 +729,17 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 and Shagdarsüren, the Mongolian Foreign Minister, exchange cables on the tenth anniversary of the Sino-Mongolian agreement on economic and cultural cooperation.
     n: '[[w.chen-yi-nianpu]], 936. Names: Chen Yi.'
-    tags: [polity:prc, polity:mongolia, name:chen-yi]
+    tags: [polity:prc, polity:mn, name:chen-yi]
   - id: cal.1962-10-03.china-leadership-7
     when: Oct. 3
     date: '1962-10-03'
     thread: china-foreign
     also: [comecon]
+    follows:
+      - cal.1962-10-03.china-leadership-6
     c: Chen Yi 陈毅 receives the Polish–Chinese Friendship Association delegation led by *Yang Kelaiha* 扬·克莱哈 of the Polish United Workers' Party's Central Committee.
-    n: '[[w.chen-yi-nianpu]], 936. The words: 下午 (936). Names: Chen Yi.'
-    tags: [polity:prc, polity:poland, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 936. The words: 下午 (936). The order: after [[cal.1962-10-03.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 936, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:pl, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-10-03T04:00Z
       - 1962-10-03T10:00Z
@@ -851,7 +862,7 @@ entries:
       rows:
         - 'w.fursenko-one-hell-of-a 217: 1'
         - 'w.thomas-robert-kennedy 205: 1'
-    tags: [vis:only:ussr+cuba]
+    tags: [vis:only:ussr+cu]
   - id: cal.1962-10-04.vietnam
     when: Oct. 4
     date: '1962-10-04'
@@ -922,14 +933,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [south-asia, trade, china-foreign, china-economy]
+    follows:
+      - cal.1962-10-04.china-leadership-9
     c: Peking Hotel. Zhou Enlai attends the farewell luncheon given by Illangaratne, Ceylon's Minister of Commerce and Trade.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 337 (Oct. 4, 1962; 中午); [[w.chen-yi-nianpu]], 936 (Oct. 4, 1962, midday; Chen Yi speaks at the farewell lunch of 特·勃·伊兰加拉特尼 on the trade and economic agreements). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 337 (Oct. 4, 1962; 中午); [[w.chen-yi-nianpu]], 936 (Oct. 4, 1962, midday; Chen Yi speaks at the farewell lunch of 特·勃·伊兰加拉特尼 on the trade and economic agreements). The order: after [[cal.1962-10-04.china-leadership-9]], the printed order alone ([[w.chen-yi-nianpu]], 936, its order on the page). Names: Zhou Enlai.'
     src:
       c: b9b498d6
       rows:
         - 'w.zhou-enlai-waijiao-huodong 337: all'
         - 'w.chen-yi-nianpu 936: ?'
-    tags: [polity:prc, polity:ceylon, name:zhou-enlai]
+    tags: [polity:prc, polity:lk, name:zhou-enlai]
     time_range:
       - 1962-10-04T04:00Z
       - 1962-10-04T06:00Z
@@ -946,7 +959,7 @@ entries:
       c: 154fabbe
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 306–07: all'
-    tags: [polity:india, name:kaul-b-m]
+    tags: [polity:in, name:kaul-b-m]
   - id: cal.1962-10-04.china-leadership-2
     when: Oct. 4
     date: '1962-10-04'
@@ -964,8 +977,10 @@ entries:
     when: Oct. 4
     date: '1962-10-04'
     thread: china-center
+    follows:
+      - cal.1962-10-04.china-leadership-2
     c: Six of the Youth League's Secretariat with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 213 (Oct. 4, 1962). The words: 上午9时到12时，办公厅会议……与青年团书记处六位同志谈话 (II, 213). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 213 (Oct. 4, 1962). The words: 上午9时到12时，办公厅会议……与青年团书记处六位同志谈话 (II, 213). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-10-04.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 213, its order in the item). Names: Yang Shangkun.'
     src:
       c: 451abf18
       rows:
@@ -1022,8 +1037,10 @@ entries:
     date: '1962-10-04'
     thread: china-agriculture
     also: [china-economy]
+    follows:
+      - cal.1962-10-04.china-leadership-6
     c: 'Deng Xiaoping 邓小平, on the Center''s draft note forwarding the Light Industry Ministry''s 轻工业部 Party group''s proposal to set the 1963–64 grain and cash-crop targets together: "Premier to read, then back to Tan [Zhenlin 谭震林]. Not to be issued; to be set as one in next year''s plan." Zhou Enlai 周恩来: "Agree with Deng."'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1728 (Oct. 4, 1962). The chronology gives it under the 4th, a second item of the day; Zhou''s comment undated (III, 1728 n.1: Tan, Tan Zhenlin). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Tan Zhenlin, Zhou Enlai.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1728 (Oct. 4, 1962). The chronology gives it under the 4th, a second item of the day; Zhou''s comment undated (III, 1728 n.1: Tan, Tan Zhenlin). Made public: 2009 (the nianpu). The order: after [[cal.1962-10-04.china-leadership-6]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1728, its order on the page). Names: Deng Xiaoping, Tan Zhenlin, Zhou Enlai.'
     src:
       c: 1584fea7
       rows:
@@ -1044,14 +1061,16 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 and Tulsi Giri 图尔西·吉里, Nepal's Vice-Chairman of the Council of Ministers and Foreign Minister, exchange cables on the first anniversary of the boundary treaty.
     n: '[[w.chen-yi-nianpu]], 936. Names: Chen Yi, Tulsi Giri.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, name:tulsi-giri]
+    tags: [polity:prc, polity:np, name:chen-yi, name:tulsi-giri]
   - id: cal.1962-10-04.china-leadership-10
     when: Oct. 4
     date: '1962-10-04'
     thread: china-foreign
+    follows:
+      - cal.1962-10-04.china-leadership
     c: Chen Yi 陈毅 speaks at the China–Nepal Friendship Association's banquet on the boundary treaty's first anniversary; Nepal, a small country, has beaten off imperialist attacks three times; China will stand by it.
-    n: '[[w.chen-yi-nianpu]], 936. The words: 下午 (936). Names: Chen Yi.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 936. The words: 下午 (936). The order: after [[cal.1962-10-04.china-leadership]], the parts of the day on the page, midday and then the afternoon ([[w.chen-yi-nianpu]], 936). Names: Chen Yi.'
+    tags: [polity:prc, polity:np, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-10-04T04:00Z
       - 1962-10-04T10:00Z
@@ -1063,7 +1082,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 speaks at the reception of Dun Tsebegmid, the Mongolian Ambassador, at the embassy on the tenth anniversary of the economic and cultural agreement.
     n: '[[w.chen-yi-nianpu]], 936. The words: 晚上 (936). Names: Chen Yi.'
-    tags: [polity:prc, polity:mongolia, name:chen-yi]
+    tags: [polity:prc, polity:mn, name:chen-yi]
     time_range:
       - 1962-10-04T11:00Z
       - 1962-10-04T14:00Z
@@ -1240,8 +1259,10 @@ entries:
     place: peking
     thread: vietnam-hanoi
     also: [china]
+    follows:
+      - cal.1962-10-05.china-leadership
     c: 'Zhongnanhai, the Yinian Tang, afternoon.{1} Mao Zedong receives a Vietnamese military delegation led by Võ Nguyên Giáp;{2} Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Ye Jianying, Luo Ruiqing and Xiao Xiangrong present.{3} Mao: imperialism reaches too far, "十个指头按十只跳蚤，结果是一个也抓不到" (ten fingers on ten fleas: in the end it catches none); in South Vietnam and Laos the Vietnamese have caught one of America''s "fingers"; five or ten more years of war, and when they call for a Geneva conference America may have to compromise, or else intervene further; an attack on the North must reckon with the South''s guerrillas, the peoples'' struggles in Laos and Thailand, China, Korea and the North''s own strength; "美国还不敢轻易下手" (America does not yet dare move lightly).{4}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 5, 1962. [[w.jian-zhou-enlai]], 494 (Mao and Zhou with Giap; Mao, in Chen''s translation: "in the past years, we have not thought much about the offensives by the imperialists. We now should give some good attention to it"; the Vietnamese have "caught one of the Americans'' five fingers"; "it is not an easy decision for the United States to intervene"; China "will pay very close attention to the situation in South Vietnam and Laos"; not the place, the hour, the others present or the fleas); [[w.zhou-enlai-nianpu-1949]], II, 501 (Oct. 5, 1962: Zhou Enlai with Mao and Võ Nguyên Giáp: the mutual support of China and Vietnam is all-round, not military only but political and economic); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 561 (Oct. 5, 1962; Liu, with Mao, Zhou Enlai, Zhu De and Deng Xiaoping, meets the Vietnamese military delegation headed by Võ Nguyên Giáp); [[w.deng-xiaoping-nianpu-1904]], III, 1728 (Oct. 5, 1962; afternoon; Deng with Mao, Zhou, Liu, Zhu De and others; Giáp, Minister of Defense); [[w.zhu-de-nianpu-xinbian]], III, 1851–1852 (Oct. 5, 1962; Zhu De 朱德, with Mao Zedong 毛泽东, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives the Vietnamese military delegation led by Võ Nguyên Giáp 武元甲). Made public: Check (the words; 2013 at the latest). To check: [[w.jian-maos-china-and-the]], 207; Mao''s conversation with Giap, Oct. 5, 1962, Chinese Central Archive (cited by [[w.jian-zhou-enlai]], 494 n.11a). Names: Mao Zedong, Võ Nguyên Giáp, Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Ye Jianying, Luo Ruiqing, Xiao Xiangrong.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 5, 1962. [[w.jian-zhou-enlai]], 494 (Mao and Zhou with Giap; Mao, in Chen''s translation: "in the past years, we have not thought much about the offensives by the imperialists. We now should give some good attention to it"; the Vietnamese have "caught one of the Americans'' five fingers"; "it is not an easy decision for the United States to intervene"; China "will pay very close attention to the situation in South Vietnam and Laos"; not the place, the hour, the others present or the fleas); [[w.zhou-enlai-nianpu-1949]], II, 501 (Oct. 5, 1962: Zhou Enlai with Mao and Võ Nguyên Giáp: the mutual support of China and Vietnam is all-round, not military only but political and economic); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 561 (Oct. 5, 1962; Liu, with Mao, Zhou Enlai, Zhu De and Deng Xiaoping, meets the Vietnamese military delegation headed by Võ Nguyên Giáp); [[w.deng-xiaoping-nianpu-1904]], III, 1728 (Oct. 5, 1962; afternoon; Deng with Mao, Zhou, Liu, Zhu De and others; Giáp, Minister of Defense); [[w.zhu-de-nianpu-xinbian]], III, 1851–1852 (Oct. 5, 1962; Zhu De 朱德, with Mao Zedong 毛泽东, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives the Vietnamese military delegation led by Võ Nguyên Giáp 武元甲). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 561 (1996; copyright page of vol. 2 seen: no 内部 mark). The order: after [[cal.1962-10-05.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 500–501, its order on the page). To check: [[w.zhu-de-nianpu]] (the 1986 edition); [[w.jian-maos-china-and-the]], 207; Mao''s conversation with Giap, Oct. 5, 1962, Chinese Central Archive (cited by [[w.jian-zhou-enlai]], 494 n.11a). Names: Mao Zedong, Võ Nguyên Giáp, Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Ye Jianying, Luo Ruiqing, Xiao Xiangrong. Check: whether the press reported the reception at the time; if it did, the reception was open, and "Made public (the words):" names [[w.zhou-enlai-nianpu-1949]], II, 501 (1997; marking not seen) for Zhou''s, and for Mao''s [[w.jian-maos-china-and-the]], 207 (2001), if it gives them (not read), else [[w.zedong-mao-zedong-nianpu]], V (2013; marking not seen). Check: whether the 1986 edition of the Zhu De nianpu prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     src:
       c: 29c81015
       rows:
@@ -1251,7 +1272,7 @@ entries:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 561: 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1728: 2'
         - 'w.zhu-de-nianpu-xinbian III, 1851–1852: ?'
-    tags: [name:mao-zedong, name:vo-nguyen-giap, name:zhou-enlai, polity:prc, polity:drv, polity:us, polity:laos, polity:thailand, polity:dprk, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:ye-jianying, name:luo-ruiqing, name:xiao-xiangrong]
+    tags: [name:mao-zedong, name:vo-nguyen-giap, name:zhou-enlai, polity:prc, polity:drv, polity:us, polity:la, polity:th, polity:dprk, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:ye-jianying, name:luo-ruiqing, name:xiao-xiangrong]
   - id: cal.1962-10-05.soviet-union
     when: Oct. 5
     date: '1962-10-05'
@@ -1265,7 +1286,7 @@ entries:
     thread: berlin-and-vienna
     c: 'About an hour. Kennedy with Brandt, Knappstein, the German Ambassador, present. Civilian access: the "Westdeutschen und die West-Berliner" (West Germans and West Berliners) to bring concrete proposals now, the United States to make no more; formalities not to be met with a self-blockade that endangers Berlin''s "viability." And Bonn''s defense budget.'
     n: 'Knappstein to the Auswärtiges Amt, Fernschreiben Nr. 2946, Oct. 5, 1962, 10 p.m. [[w.akten-zur-auswartigen-politik]], III, 1629–31 (Dok. 377). To check: FRUS 1961–63, XV, 344–48 (cited by [[w.akten-zur-auswartigen-politik]], III, 1629 n.2). Names: Kennedy, Brandt, Knappstein.'
-    tags: [name:kennedy-john-f, name:brandt-willy, name:knappstein-heinrich-k, polity:us, polity:frg]
+    tags: [name:kennedy-john-f, name:brandt-willy, name:knappstein-heinrich-k, polity:us, polity:de]
   - id: cal.1962-10-05.south-asia
     when: Oct. 5
     date: '1962-10-05'
@@ -1273,14 +1294,16 @@ entries:
     also: [china]
     c: 'Zhou Enlai, on the General Staff''s intelligence report quoting AP and AFP from New Delhi (Indian troops likely to attack within days), in the margin: "If the enemy begins taking action in the eastern sector of the border, we should not only give him a bitter strike there but also eliminate some of his strongholds in the western sector." Luo Ruiqing to "submit plans for the Party Center to consider."'
     n: '[[w.jian-zhou-enlai]], 479 (Chen''s translation); [[w.zhou-enlai-nianpu-1949]], II, 500 (Oct. 5, 1962: the General Staff''s report from AP and AFP: India stepping up war preparations, an attack likely within days, "the first real fighting in three years of border conflict," India "resolved to drive the Chinese back"; Zhou''s comment: if the enemy moves in the east, besides a hard blow there some of his strongholds in the west can be wiped out at the same time; he orders Luo Ruiqing, Chief of the General Staff, to hasten the deployments; a note: by Oct. 20 India had set up 43 posts on Chinese ground in the western sector). Made public: Check (1997 at the latest). To check: [[w.zhou-enlai-zhuan-1949]], 699 (cited by [[w.jian-zhou-enlai]], 479 n.69a). Names: Zhou Enlai, Luo Ruiqing.'
-    tags: [name:zhou-enlai, name:luo-ruiqing, polity:prc, polity:india]
+    tags: [name:zhou-enlai, name:luo-ruiqing, polity:prc, polity:in]
   - id: cal.1962-10-05.china-leadership
     when: Oct. 5
     date: '1962-10-05'
     thread: china-zhou-foreign
     also: [korea, china-foreign, china-economy]
+    follows:
+      - cal.1962-10-05.south-asia
     c: 'Zhou Enlai with responsible persons on trade with and aid to Korea. On the Foreign Economic Liaison Bureau''s report on complete-plant projects: in principle China takes the initiative and gives Korea the aid that is possible and needed, so its economy can industrialize. Earlier he had told Fang Yi, Ye Jizhuang and the Foreign Affairs Office to sort economic cooperation with socialist and newly independent states into classes and put principles to the Center.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 500 (Oct. 5, 1962). Made public: 1997. Names: Zhou Enlai, Fang Yi, Ye Jizhuang.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 500 (Oct. 5, 1962). Made public: 1997. The order: after [[cal.1962-10-05.south-asia]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 500, its order on the page). Names: Zhou Enlai, Fang Yi, Ye Jizhuang.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:fang-yi, name:ye-jizhuang]
   - id: cal.1962-10-05.china
     when: Oct. 5
@@ -1321,8 +1344,10 @@ entries:
     when: Oct. 5
     date: '1962-10-05'
     thread: china-center
+    follows:
+      - cal.1962-10-05.china-leadership-2
     c: Yang Shangkun 杨尚昆 with Tao Zhu 陶铸, by telephone, on his talk with Feng Baiju 冯白驹.
-    n: '[[w.yang-shangkun-riji]], II, 214 (Oct. 5, 1962; note 3: Feng Baiju). The words: 上午 (II, 214). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). See [[cal.1962-09-30.china-leadership-12]]. Names: Yang Shangkun, Tao Zhu, Feng Baiju.'
+    n: '[[w.yang-shangkun-riji]], II, 214 (Oct. 5, 1962; note 3: Feng Baiju). The words: 上午 (II, 214). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-10-05.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 214, its order on the page). See [[cal.1962-09-30.china-leadership-12]]. Names: Yang Shangkun, Tao Zhu, Feng Baiju.'
     src:
       c: 5fea07be
       rows:
@@ -1454,8 +1479,10 @@ entries:
     date: '1962-10-06'
     thread: china-tenth-plenum
     also: [china-zhou, china-economy]
+    follows:
+      - cal.1962-10-06.china-leadership
     c: 'Zhou Enlai gives detailed arrangements at the meeting of the Party-group secretaries of the State Council''s departments for work after the Tenth Plenum: farming and the market, enterprise losses, production and capital construction, and the 1963 plan. His 1963 targets: grain 320 billion jin, cotton 20 million dan, coal 200 million tons, timber 23 million cubic meters, capital investment 6 to 7 billion yuan.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 501 (Oct. 6, 1962). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 501 (Oct. 6, 1962). Made public: 1997. The order: after [[cal.1962-10-06.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 501, its order on the page). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1962-10-06.china
     when: Oct. 6
@@ -1469,7 +1496,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 245–246: all'
         - 'w.chen-yi-nianpu 937: ?'
-    tags: [polity:prc, polity:yemen, name:zhou-enlai, name:chen-yi, name:sallal-abdullah-al]
+    tags: [polity:prc, polity:ye, name:zhou-enlai, name:chen-yi, name:sallal-abdullah-al]
   - id: cal.1962-10-06.china-leadership-3
     when: Oct. 6
     date: '1962-10-06'
@@ -1497,7 +1524,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVI, 422–424: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 423 n.2a: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 424 n.2b: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:ulbricht-walter, polity:gdr, name:correns, name:dieckmann]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:ulbricht-walter, polity:ddr, name:correns, name:dieckmann]
   - id: cal.1962-10-06.china-leadership-5
     when: Oct. 6
     date: '1962-10-06'
@@ -1546,14 +1573,16 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 cables Lothar Bolz, the East German Foreign Minister, on the GDR's thirteenth anniversary.
     n: '[[w.chen-yi-nianpu]], 937. Names: Chen Yi, Bolz.'
-    tags: [polity:prc, polity:gdr, name:chen-yi, name:bolz-lothar]
+    tags: [polity:prc, polity:ddr, name:chen-yi, name:bolz-lothar]
   - id: cal.1962-10-06.china-leadership-10
     when: Oct. 6
     date: '1962-10-06'
     thread: china-mao
     also: [china-liu, china-zhou]
+    follows:
+      - cal.1962-10-06.china-leadership-8
     c: Chen Yi 陈毅, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德, Deng Xiaoping 邓小平, He Long 贺龙 and Li Weihan 李维汉, receives the representatives of the PLA and the armed police come for National Day.
-    n: '[[w.chen-yi-nianpu]], 937; [[w.liu-jixian-ye-jianying-nianpu]], II, 896 (Oct. 6, 1962; Ye Jianying 叶剑英 with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇 and the other Party and state leaders receiving the National Day observation delegations 国庆观礼代表团 of the People''s Liberation Army 人民解放军 and of the national minorities 少数民族); [[w.zhu-de-nianpu-xinbian]], III, 1852 (Oct. 6, 1962; Zhu De 朱德, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives in turn the representatives of the PLA 解放军, the armed police 武装警察部队 and the minorities come to Peking 北京 for the thirteenth anniversary). The words: 下午 (937). Names: Chen Yi, Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, He Long, Li Weihan.'
+    n: '[[w.chen-yi-nianpu]], 937; [[w.liu-jixian-ye-jianying-nianpu]], II, 896 (Oct. 6, 1962; Ye Jianying 叶剑英 with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇 and the other Party and state leaders receiving the National Day observation delegations 国庆观礼代表团 of the People''s Liberation Army 人民解放军 and of the national minorities 少数民族); [[w.zhu-de-nianpu-xinbian]], III, 1852 (Oct. 6, 1962; Zhu De 朱德, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives in turn the representatives of the PLA 解放军, the armed police 武装警察部队 and the minorities come to Peking 北京 for the thirteenth anniversary). The words: 下午 (937). The order: after [[cal.1962-10-06.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 937, its order on the page). Names: Chen Yi, Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, He Long, Li Weihan.'
     tags: [polity:prc, name:chen-yi, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:he-long, ok:fields-place, name:li-weihan]
     time_range:
       - 1962-10-06T04:00Z
@@ -1567,7 +1596,7 @@ entries:
     also: [south-asia]
     c: 'Chen Yi 陈毅 speaks at the reception of Keshar Bahadur, the Nepalese Ambassador, on the boundary treaty''s first anniversary: a permanent peaceful boundary about to be born; India seeks by force to impose on China a seizure of territory British imperialism could not achieve, and the British Foreign Secretary''s charge of Chinese "aggression" shows them birds of a feather; if any power attacks Nepal, China will stand by it.'
     n: '[[w.chen-yi-nianpu]], 937. The words: 下午 (937). Names: Chen Yi.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:np, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-10-06T04:00Z
       - 1962-10-06T10:00Z
@@ -1580,7 +1609,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 speaks at the reception of Josef Hegen, the East German Ambassador, at the embassy for the GDR's thirteenth anniversary; backs the Soviet and German stand on a peace treaty and East Germany's defense against the United States and West Germany.
     n: '[[w.chen-yi-nianpu]], 937. The words: 晚上 (937). Names: Chen Yi.'
-    tags: [polity:prc, polity:gdr, name:chen-yi]
+    tags: [polity:prc, polity:ddr, name:chen-yi]
     time_range:
       - 1962-10-06T11:00Z
       - 1962-10-06T14:00Z
@@ -1622,7 +1651,7 @@ entries:
       c: 4fa83886
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 246: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-07.china-leadership-2
     when: Oct. 7
     date: '1962-10-07'
@@ -1844,7 +1873,7 @@ entries:
     date: '1962-10-08'
     thread: china
     c: 'Mao Zedong reads the Central Committee General Office''s bulletin of Oct. 4, no. 348, "A case of ''enemy''-fear sickness": in August a commune Party secretary at Shuangquan, Bei''an, Heilongjiang, fires shots by night to drive off wolves; cadres and commune members take it for an enemy attack and flee. Mao sends it to Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Luo Ruiqing and Xie Fuzhi: "此事拟在常委会上谈一谈" (this to be talked over at the Standing Committee).{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 8, 1962 ("同日"). [[w.jianguo-yilai-mao-zedong]], XVI, 425 (Oct. 8, 1962; Mao''s note of Oct. 8 to Liu, Zhou, Zhu, Deng, Luo Ruiqing and Xie Fuzhi: "to be talked over at the Standing Committee"; read and back to Mao; printed from the manuscript; note 1: the bulletin of Oct. 4 reports the Bei''an city committee''s propaganda department; the secretary is Qiu Yulin 邱玉林). Made public: Check (2013 at the latest). To check: *Qingkuang jianbao* (情况简报), no. 348, Oct. 4, 1962, "恐''敌''病一例" (cited by [[w.zedong-mao-zedong-nianpu]], V, Oct. 8, 1962); Center General Office, Qingkuang jianbao no. 348, Oct. 4, 1962, "A case of ''enemy''-fear sickness" (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 425 n.1). Names: Mao Zedong, Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Luo Ruiqing, Xie Fuzhi.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 8, 1962 ("同日"). [[w.jianguo-yilai-mao-zedong]], XVI, 425 (Oct. 8, 1962; Mao''s note of Oct. 8 to Liu, Zhou, Zhu, Deng, Luo Ruiqing and Xie Fuzhi: "to be talked over at the Standing Committee"; read and back to Mao; printed from the manuscript; note 1: the bulletin of Oct. 4 reports the Bei''an city committee''s propaganda department; the secretary is Qiu Yulin 邱玉林). Made public: [[w.zedong-mao-zedong-nianpu]], V, Oct. 8, 1962 (2013; marking not seen). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], 10, printed for internal circulation) printed Mao''s note; the bulletin of Oct. 4 is the record Mao read, not a printing of his note. To check: *Qingkuang jianbao* (情况简报), no. 348, Oct. 4, 1962, "恐''敌''病一例" (cited by [[w.zedong-mao-zedong-nianpu]], V, Oct. 8, 1962); Center General Office, Qingkuang jianbao no. 348, Oct. 4, 1962, "A case of ''enemy''-fear sickness" (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 425 n.1). Names: Mao Zedong, Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Luo Ruiqing, Xie Fuzhi.'
     src:
       c: 9107034c
       rows:
@@ -1859,7 +1888,7 @@ entries:
     thread: south-asia
     also: [china]
     c: Afternoon. Mao Zedong calls Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Chen Yi, He Long, Nie Rongzhen and Luo Ruiqing together on the border conflict with India.{1}
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 8, 1962. [[w.jian-zhou-enlai]], 479 (an enlarged meeting of the Standing Committee, Zhou present, to hear the General Staff''s briefing on the conflict; after hearing Luo Ruiqing and others, Mao decides on a "war of self-defense against the invading Indian troops"; not the hour or the others present); [[w.zhou-enlai-nianpu-1949]], II, 500 (Oct. 8, 1962: Zhou Enlai is called to Mao''s to study the Sino-Indian border struggle); [[w.deng-xiaoping-nianpu-1904]], III, 1728 (Oct. 8, 1962; afternoon; Deng with Liu, Zhou, Zhu De, Chen Yi, He Long, Nie Rongzhen and Luo Ruiqing at Mao''s meeting on the border conflict); [[w.zhu-de-nianpu-xinbian]], III, 1852 (Oct. 8, 1962; in the afternoon Zhu De 朱德 at the meeting at the Yinian Tang 颐年堂). Made public: Check (2013 at the latest). To check: [[w.zishen-yang-chengwu-nianpu-chronological]], 368. See [[cal.1962-10-02.south-asia]]. Names: Mao Zedong, Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Chen Yi, He Long, Nie Rongzhen, Luo Ruiqing.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 8, 1962. [[w.jian-zhou-enlai]], 479 (an enlarged meeting of the Standing Committee, Zhou present, to hear the General Staff''s briefing on the conflict; after hearing Luo Ruiqing and others, Mao decides on a "war of self-defense against the invading Indian troops"; not the hour or the others present); [[w.zhou-enlai-nianpu-1949]], II, 500 (Oct. 8, 1962: Zhou Enlai is called to Mao''s to study the Sino-Indian border struggle); [[w.deng-xiaoping-nianpu-1904]], III, 1728 (Oct. 8, 1962; afternoon; Deng with Liu, Zhou, Zhu De, Chen Yi, He Long, Nie Rongzhen and Luo Ruiqing at Mao''s meeting on the border conflict); [[w.zhu-de-nianpu-xinbian]], III, 1852 (Oct. 8, 1962; in the afternoon Zhu De 朱德 at the meeting at the Yinian Tang 颐年堂). Made public: [[w.zhou-enlai-nianpu-1949]], II, 500 (1997; marking not seen). To check: [[w.zishen-yang-chengwu-nianpu-chronological]], 368. See [[cal.1962-10-02.south-asia]]. Names: Mao Zedong, Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Chen Yi, He Long, Nie Rongzhen, Luo Ruiqing.'
     src:
       c: 3f9e3024
       rows:
@@ -1868,7 +1897,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 500: ?'
         - 'w.deng-xiaoping-nianpu-1904 III, 1728: 1'
         - 'w.zhu-de-nianpu-xinbian III, 1852: ?'
-    tags: [name:mao-zedong, name:zhou-enlai, polity:prc, polity:india, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:chen-yi, name:he-long, name:nie-rongzhen, name:luo-ruiqing]
+    tags: [name:mao-zedong, name:zhou-enlai, polity:prc, polity:in, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:chen-yi, name:he-long, name:nie-rongzhen, name:luo-ruiqing]
     time_range:
       - 1962-10-08T04:00Z
       - 1962-10-08T10:00Z
@@ -1881,7 +1910,7 @@ entries:
     also: [china]
     c: 'The PLA''s General Staff: a preliminary order (预先号令) to annihilate the Indian troops that entered Kejielang (克节朗) in August.'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 8, 1962 (and n. 114, August; the nianpu''s ground: India''s forces ready for a large attack). Made public: Check (2013 at the latest). See [[cal.1962-10-08.south-asia]].'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-08.south-asia-3
     when: Oct. 8
     date: '1962-10-08'
@@ -1889,7 +1918,7 @@ entries:
     thread: south-asia
     also: [china, soviet-union]
     c: 'Zhou Enlai to the Soviet Ambassador, Chervonenko: if India''s forces attack, China will defend itself resolutely.{1} India uses Soviet-made "米格式直升机" (MiG helicopters) to drop supplies in the western and eastern sectors; it tells on China''s soldiers at the front.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 8, 1962. [[w.jian-zhou-enlai]], 479 (India might launch a large-scale offensive; "If they indeed attack us, we will surely take action in self-defense"; not the helicopters); [[w.zhou-enlai-nianpu-1949]], II, 502 (Oct. 8, 1962: Zhou Enlai to Chervonenko: India may open a large war in the east; China holds only to defense, has never fired first, and will defend itself if attacked; Indian use of Soviet helicopters and transports to supply the front); [[w.zhou-enlai-waijiao-huodong]], 337 (Oct. 8, 1962; 下午3时, 中南海西花厅); [[w.lengxi-shinian-lunzhan-1956-1966]], 497 (Wu: on Oct. 8 the Chinese government tells the Soviet ambassador that India has massed troops on the border and seems to mean war, and asks the Soviet government to use its influence and to persuade Nehru to turn back from the cliff''s edge; the Indian prime minister, in spite of seven strong protests, had not stopped the advance and had said in Parliament that China''s troops on the border must be cleared out); [[w.macfarquhar-origins-of-the-cultural]], III, 312 (a Chinese leader, said to be Zhou Enlai, tells the Soviet ambassador that China has information that India is about to launch a massive attack and that China would resolutely defend itself, and that Soviet-made helicopters and transport planes used by India for airdropping and transporting military supplies make a bad impression on the frontier guards); [[w.westad-introduction]], 28 n.100 (the Soviet record details China''s positions and its request for Soviet aid at the start of the crisis). Made public: Check (2013 at the latest). To check: Zhou''s conversation with the Soviet Ambassador, Chervonenko, Oct. 8, 1962, 109-03804-01, Chinese Foreign Ministry Archive (cited by [[w.jian-zhou-enlai]], 479 n.73); Zhou Enlai (?), talk with the Soviet ambassador, Oct. 8, 1962, in [[w.xiao-chushi-sulian-banian-ambassador]], 121, 122 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 312 n.89); Zhou Enlai (?), talk with the Soviet ambassador, Oct. 8, 1962, in [[w.gittings-survey-of-the-sino]], 178 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 312 n.90a); Renmin Ribao, Nov. 2, 1963 (the account of the Oct. 8, 1962 talk with the Soviet ambassador), in [[w.gittings-survey-of-the-sino]], 178 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 312 n.90b); Record of conversation, Chervonenko–Zhou Enlai, Oct. 8, 1962, AVPRF, f. 0100, op. 55, pa. 480, d. 7, pp. 59–70 (cited by [[w.westad-introduction]], 28 n.100). See [[cal.1962-10-08.south-asia]]. Names: Zhou Enlai.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 8, 1962. [[w.jian-zhou-enlai]], 479 (India might launch a large-scale offensive; "If they indeed attack us, we will surely take action in self-defense"; not the helicopters); [[w.zhou-enlai-nianpu-1949]], II, 502 (Oct. 8, 1962: Zhou Enlai to Chervonenko: India may open a large war in the east; China holds only to defense, has never fired first, and will defend itself if attacked; Indian use of Soviet helicopters and transports to supply the front); [[w.zhou-enlai-waijiao-huodong]], 337 (Oct. 8, 1962; 下午3时, 中南海西花厅); [[w.lengxi-shinian-lunzhan-1956-1966]], 497 (Wu: on Oct. 8 the Chinese government tells the Soviet ambassador that India has massed troops on the border and seems to mean war, and asks the Soviet government to use its influence and to persuade Nehru to turn back from the cliff''s edge; the Indian prime minister, in spite of seven strong protests, had not stopped the advance and had said in Parliament that China''s troops on the border must be cleared out); [[w.macfarquhar-origins-of-the-cultural]], III, 312 (a Chinese leader, said to be Zhou Enlai, tells the Soviet ambassador that China has information that India is about to launch a massive attack and that China would resolutely defend itself, and that Soviet-made helicopters and transport planes used by India for airdropping and transporting military supplies make a bad impression on the frontier guards); [[w.westad-introduction]], 28 n.100 (the Soviet record details China''s positions and its request for Soviet aid at the start of the crisis). Made public: *Renmin ribao*, Nov. 2, 1963 (the account of the talk, quoted in [[w.gittings-survey-of-the-sino]], 178 (1968); cited by [[w.macfarquhar-origins-of-the-cultural]], III, 312 n.90). To check: Zhou''s conversation with the Soviet Ambassador, Chervonenko, Oct. 8, 1962, 109-03804-01, Chinese Foreign Ministry Archive (cited by [[w.jian-zhou-enlai]], 479 n.73); Zhou Enlai (?), talk with the Soviet ambassador, Oct. 8, 1962, in [[w.xiao-chushi-sulian-banian-ambassador]], 121, 122 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 312 n.89); Zhou Enlai (?), talk with the Soviet ambassador, Oct. 8, 1962, in [[w.gittings-survey-of-the-sino]], 178 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 312 n.90a); Renmin Ribao, Nov. 2, 1963 (the account of the Oct. 8, 1962 talk with the Soviet ambassador), in [[w.gittings-survey-of-the-sino]], 178 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 312 n.90b); Record of conversation, Chervonenko–Zhou Enlai, Oct. 8, 1962, AVPRF, f. 0100, op. 55, pa. 480, d. 7, pp. 59–70 (cited by [[w.westad-introduction]], 28 n.100). See [[cal.1962-10-08.south-asia]]. Names: Zhou Enlai. Check: whether the *Renmin ribao* account names Zhou (MacFarquhar, III, 312, names only "a Chinese leader"); if not, Zhou as the speaker made public by [[w.xiao-chushi-sulian-banian-ambassador]], 121, 122 (1986; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 312 n.89).'
     src:
       c: 4046fd4b
       rows:
@@ -1904,7 +1933,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 312 n.90b: 1, 2'
         - 'w.westad-introduction 28 n.100: ?'
         - 'via x.1962-10-08.chervonenko-zhou-record-avprf: ?'
-    tags: [name:zhou-enlai, polity:prc, polity:ussr, polity:india]
+    tags: [name:zhou-enlai, polity:prc, polity:ussr, polity:in]
     time_zone: Asia/Shanghai
   - id: cal.1962-10-08.south-asia-4
     when: Oct. 8
@@ -1915,7 +1944,7 @@ entries:
       - cal.1962-10-08.south-asia
     c: 'After the Standing Committee, Luo Ruiqing calls a Central Military Commission work meeting: conveys Mao Zedong''s instructions and orders final mobilization for the war.'
     n: '[[w.jian-zhou-enlai]], 479 ("immediately"). Made public: Check (2014 at the latest). To check: [[w.zishen-yang-chengwu-nianpu-chronological]], 368 (cited by [[w.jian-zhou-enlai]], 479 n.72). See [[cal.1962-10-08.south-asia]]. Names: Luo Ruiqing, Mao Zedong.'
-    tags: [name:luo-ruiqing, name:mao-zedong, polity:prc, polity:india]
+    tags: [name:luo-ruiqing, name:mao-zedong, polity:prc, polity:in]
   - id: cal.1962-10-08.china-leadership
     when: Oct. 8
     date: '1962-10-08'
@@ -1929,7 +1958,7 @@ entries:
       c: 6a0ec4c8
       rows:
         - 'w.zhou-enlai-waijiao-huodong 337: all'
-    tags: [polity:prc, polity:congo, name:zhou-enlai, vis:only:prc+congo]
+    tags: [polity:prc, polity:zr, name:zhou-enlai, vis:only:prc+zr]
     time_zone: Asia/Shanghai
   - id: cal.1962-10-08.china-2
     when: Oct. 8
@@ -1943,7 +1972,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 246: all'
         - 'w.chen-yi-nianpu 937: ?'
-    tags: [polity:prc, polity:uganda, name:zhou-enlai, name:chen-yi, name:obote-a-milton]
+    tags: [polity:prc, polity:ug, name:zhou-enlai, name:chen-yi, name:obote-a-milton]
   - id: cal.1962-10-08.china-leadership-2
     when: Oct. 8–Nov. 3
     date: '1962-10-08'
@@ -1994,7 +2023,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 cables Prince Norodom Kantol 诺罗敦·康托尔, congratulating him on becoming Cambodia's Foreign Minister.
     n: '[[w.chen-yi-nianpu]], 938. Names: Chen Yi, Norodom Kantol.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-kantol]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-kantol]
   - id: cal.1962-10-08.china-leadership-5
     when: Oct. 8
     date: '1962-10-08'
@@ -2118,7 +2147,7 @@ entries:
       rows:
         - 'w.fursenko-one-hell-of-a 220: all'
         - 'via w.fursenko-one-hell-of-a 220 n.14: all'
-    tags: [name:castro-fidel, vis:only:ussr+cuba]
+    tags: [name:castro-fidel, vis:only:ussr+cu]
     time_range:
       - 1962-10-09T14:00Z
       - 1962-10-09T22:00Z
@@ -2186,7 +2215,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives *Ali Tanbuwei* 阿里·坦布维, head of the Tanganyikan cultural friendship delegation and administrative secretary of TANU.
     n: '[[w.chen-yi-nianpu]], 938. The words: 下午 (938). Names: Chen Yi.'
-    tags: [polity:prc, polity:tanzania, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:tz, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-10-09T04:00Z
       - 1962-10-09T10:00Z
@@ -2196,7 +2225,7 @@ entries:
     when: Oct. 9
     date: '1962-10-09'
     thread: china-foreign
-    c: Chen Yi 陈毅 at the banquet of *Jiawei* 贾维, the British chargé d'affaires, and his wife for Malcolm MacDonald's visit.
+    c: Chen Yi 陈毅 at the banquet of "Jiawei" 贾维, the British chargé d'affaires, and his wife for Malcolm MacDonald's visit.
     n: '[[w.chen-yi-nianpu]], 938. The words: 晚上 (938). Names: Chen Yi, MacDonald.'
     tags: [polity:prc, polity:uk, name:chen-yi, name:macdonald-malcolm-john, ok:fields-place]
     time_range:
@@ -2327,13 +2356,13 @@ entries:
     place: peking
     thread: china
     c: 'Zhongnanhai, the Yinian Tang, afternoon.{1} Mao Zedong receives Cambodia''s departing ambassador (Lan Neth); Zhou Enlai present. Mao: China and Cambodia friends, each supporting the other; Cambodia''s struggle under Prince Sihanouk right, and much of the world behind it; "你们会胜利的" (you will win).{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 10, 1962. [[w.zhou-enlai-waijiao-huodong]], 337 (Oct. 10, 1962; 下午5时15分, 中南海颐年堂, 陪同毛泽东主席会见). Made public: Check (the words; 2013 at the latest). Names: Mao Zedong, Zhou Enlai, Norodom Sihanouk. Check: the ambassador''s name in Khmer or French.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 10, 1962. [[w.zhou-enlai-waijiao-huodong]], 337 (Oct. 10, 1962; 下午5时15分, 中南海颐年堂, 陪同毛泽东主席会见). Made public: [[w.zhou-enlai-waijiao-huodong]], 337 (1993; copyright page seen: no 内部 mark). Names: Mao Zedong, Zhou Enlai, Norodom Sihanouk. Check: the ambassador''s name in Khmer or French. Check: whether the press reported the reception at the time; if it did, the reception was open, and "Made public (Mao''s words):" names [[w.zedong-mao-zedong-nianpu]], V (2013; marking not seen).'
     src:
       c: ab39b1c7
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Oct. 10, 1962: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 337: 1'
-    tags: [name:mao-zedong, name:zhou-enlai, name:norodom-sihanouk, polity:prc, polity:cambodia]
+    tags: [name:mao-zedong, name:zhou-enlai, name:norodom-sihanouk, polity:prc, polity:kh]
     time_zone: Asia/Shanghai
   - id: cal.1962-10-10.berlin-and-vienna
     when: Oct. 10
@@ -2341,21 +2370,21 @@ entries:
     thread: berlin-and-vienna
     c: 'Schröder to Adenauer, by letter: a plebiscite in West Berlin, welcomed by Bundy and Kennedy, to be held when the East moves again, expected late November; the bill of April 1960 its basis; Brandt''s two questions, on the Western powers'' staying and West Berlin''s ties to the Federal Republic, likely to meet the Allies'' objections, the French''s above all.'
     n: '[[w.akten-zur-auswartigen-politik]], III, 1663–64 (Dok. 385). Names: Schröder, Adenauer, McGeorge Bundy, Kennedy, Brandt.'
-    tags: [name:schroder-gerhard, name:adenauer-konrad, name:bundy-mcgeorge, name:kennedy-john-f, name:brandt-willy, polity:frg, polity:us, polity:fr]
+    tags: [name:schroder-gerhard, name:adenauer-konrad, name:bundy-mcgeorge, name:kennedy-john-f, name:brandt-willy, polity:de, polity:us, polity:fr]
   - id: cal.1962-10-10.europe-and-the-alliance
     when: Oct. 10
     date: '1962-10-10'
     thread: europe-and-the-alliance
     c: '*Der Spiegel*, no. 41: "Bedingt abwehrbereit" (Conditionally ready for defense), by Ahlers, on General Foertsch and the Bundeswehr, pp. 32–53.'
     n: '[[w.akten-zur-auswartigen-politik]], III, 1766 (Dok. 410, n.2, n.3: the article; the Foreign Office''s note of Oct. 23, that it rests in part on accurate secret information). Names: Ahlers, Foertsch.'
-    tags: [name:foertsch-friedrich, name:ahlers-conrad, polity:frg]
+    tags: [name:foertsch-friedrich, name:ahlers-conrad, polity:de]
   - id: cal.1962-10-10.european-community
     when: Oct. 10
     date: '1962-10-10'
     thread: european-community
     c: 'Eden (Lord Avon) at luncheon with Macmillan, alone: doubtful but, Macmillan thinks, resigned about Europe; New Zealand to be safeguarded, Australia to some extent; Canada little affected.'
     n: '[[w.macmillan-diaries]], 505. See [[cal.1962-10-04.european-community]]. Names: Eden, Macmillan.'
-    tags: [name:eden-anthony, name:macmillan-harold, polity:uk, polity:nz, polity:australia, polity:canada]
+    tags: [name:eden-anthony, name:macmillan-harold, polity:uk, polity:nz, polity:au, polity:ca]
   - id: cal.1962-10-10.europe-and-the-alliance-2
     when: Oct. 10
     date: '1962-10-10'
@@ -2370,7 +2399,7 @@ entries:
     also: [china-foreign]
     c: Zhou Enlai with responsible persons on the working line for China's trade delegation to Italy.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 502 (Oct. 10, 1962). Made public: 1997. Names: Zhou Enlai.'
-    tags: [polity:prc, polity:italy, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, polity:it, name:zhou-enlai, vis:only:prc]
   - id: cal.1962-10-10.china-leadership-2
     when: Oct. 10
     date: '1962-10-10'
@@ -2390,7 +2419,7 @@ entries:
       c: 832899cd
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 246: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-10.south-asia
     when: Oct. 10
     date: '1962-10-10'
@@ -2404,7 +2433,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 307: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 307 n.60a: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 307 n.60d: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-10.china-leadership-3
     when: Oct. 10
     date: '1962-10-10'
@@ -2426,8 +2455,10 @@ entries:
     date: '1962-10-10'
     thread: china-economy
     also: [korea]
+    follows:
+      - cal.1962-10-10.china-leadership-3
     c: Yang Shangkun 杨尚昆 with Tong Xiaopeng 童小鹏, by telephone; the Streamlining Group's plan of the day before has gone to Zhou Enlai 周恩来; they fly to Korea the next day.
-    n: '[[w.yang-shangkun-riji]], II, 215 (Oct. 10, 1962). The words: 办公……到1时回家。与童小鹏通电话 (II, 215). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Tong Xiaopeng, Zhou Enlai.'
+    n: '[[w.yang-shangkun-riji]], II, 215 (Oct. 10, 1962). The words: 办公……到1时回家。与童小鹏通电话 (II, 215). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-10-10.china-leadership-3]], [[w.yang-shangkun-riji]], II, 215 (Li Jian and Cui Yaozhang 上午; the call to Tong Xiaopeng in the evening paragraph). Names: Yang Shangkun, Tong Xiaopeng, Zhou Enlai.'
     src:
       c: 3b50c312
       rows:
@@ -2582,7 +2613,7 @@ entries:
     also: [berlin-and-vienna, comecon]
     c: 'Khrushchev receives Max Reimann: West Germany; meat and milk short in the GDR; could Moscow help? Reimann, by his own word, without a mandate. Khrushchev: no promise, but Moscow will think about it.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 615 (Khrushchev to the Presidium, Oct. 12, of "yesterday"; the stenogram, f. 3, op. 16, d. 935). Made public: 2003. Names: Khrushchev, Reimann.'
-    tags: [name:khrushchev-nikita-s, name:reimann-max, polity:ussr, polity:frg, polity:gdr]
+    tags: [name:khrushchev-nikita-s, name:reimann-max, polity:ussr, polity:de, polity:ddr]
   - id: cal.1962-10-11.european-community
     when: Oct. 11
     date: '1962-10-11'
@@ -2616,7 +2647,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 246: 1'
         - 'w.yang-shangkun-riji II, 216: 1'
         - 'w.chen-yi-nianpu 938: ?'
-    tags: [polity:prc, polity:dprk, polity:india, polity:mongolia, name:zhou-enlai, name:kim-il-sung, vis:only:prc+dprk]
+    tags: [polity:prc, polity:dprk, polity:in, polity:mn, name:zhou-enlai, name:kim-il-sung, vis:only:prc+dprk]
     time_zone: Asia/Pyongyang
   - id: cal.1962-10-11.china-2
     when: Oct. 11
@@ -2629,7 +2660,7 @@ entries:
       c: 233de799
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 246: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-11.south-asia-2
     when: Oct. 11
     date: '1962-10-11'
@@ -2642,7 +2673,7 @@ entries:
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 307–08: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 308 n.61: all'
-    tags: [polity:india, vis:only:india, name:nehru-jawaharlal]
+    tags: [polity:in, vis:only:in, name:nehru-jawaharlal]
     time_range:
       - 1962-10-11T13:30Z
       - 1962-10-11T16:30Z
@@ -2744,7 +2775,7 @@ entries:
     thread: china-foreign
     c: Zhu De 朱德 receives Lan Neth, Cambodia's Ambassador.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1852. Names: Zhu De.'
-    tags: [polity:prc, polity:cambodia, ok:fields-place, name:zhu-de]
+    tags: [polity:prc, polity:kh, ok:fields-place, name:zhu-de]
   - id: cal.1962-10-12.latin-america-panama
     when: Oct. 12
     date: '1962-10-12'
@@ -2802,7 +2833,7 @@ entries:
     part_of: cal.1962-10-12.soviet-union-leadership
     c: 'The Presidium, stenographed, on Khrushchev''s report of his Central Asian tour and his notes of Sept. 29 and Oct. 5: the production administration for cotton and a Central Asian Bureau; Khrushchev against Gosplan''s officials; Dymshits for one sovnarkhoz. Approved: the Secretariat, with Gosplan and the five republics, to draft proposals. Plastics: more production, whole plants to be bought abroad. Gosplan and Foreign Trade to study more meat for the GDR.'
     n: 'Protocol 58, items I, III and IV. [[w.prezidium-tsk-kpss-1954]], I, 597–616 (doc. 262, the uncorrected stenogram); III, 318–19 (P 58/I), 334–35 (P 58/III, P 58/IV). See [[cal.1962-10-05.soviet-union]]. Made public: 2003. Names: Khrushchev, Dymshits.'
-    tags: [name:dymshits-veniamin-e, name:khrushchev-nikita-s, polity:ussr, polity:gdr]
+    tags: [name:dymshits-veniamin-e, name:khrushchev-nikita-s, polity:ussr, polity:ddr]
   - id: cal.1962-10-12.berlin-and-vienna
     when: Oct. 12
     date: '1962-10-12'
@@ -2810,7 +2841,7 @@ entries:
     thread: berlin-and-vienna
     c: '5:45 p.m., Osterheld present. Dowling brings Adenauer an invitation to Washington for Nov. 7–8; accepted. Brandt "etwas viel geredet" (had talked rather much). Adenauer''s idea, to be kept secret: to propose to the Soviets "die Frage der deutschen Wiedervereinigung auf zehn Jahre hinauszuschieben" (to put off the question of German reunification for ten years), if the people in the Soviet zone could live decently and access to Berlin stayed free. Dowling: promising; one for the President.'
     n: '*Gespräch des Bundeskanzlers Adenauer mit dem amerikanischen Botschafter Dowling* (Weber''s record, Oct. 16). [[w.akten-zur-auswartigen-politik]], III, 1677–78 (Dok. 390; n.5: the "Burgfriedensplan," put to Smirnov on June 6). Names: Osterheld, Adenauer, Dowling, Brandt.'
-    tags: [name:osterheld-horst, name:adenauer-konrad, name:dowling-walter-c, name:brandt-willy, polity:frg, polity:us, polity:ussr]
+    tags: [name:osterheld-horst, name:adenauer-konrad, name:dowling-walter-c, name:brandt-willy, polity:de, polity:us, polity:ussr]
   - id: cal.1962-10-12.soviet-union-leadership
     when: Oct. 12
     date: '1962-10-12'
@@ -2855,7 +2886,7 @@ entries:
       c: c41d4d0c
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 247: all'
-    tags: [polity:prc, polity:laos, name:savang-vatthana, name:liu-chun]
+    tags: [polity:prc, polity:la, name:savang-vatthana, name:liu-chun]
   - id: cal.1962-10-12.south-asia-2
     when: Oct. 12
     date: '1962-10-12'
@@ -2871,7 +2902,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 308 n.62: all'
         - 'w.jian-zhou-enlai 480: ?'
         - 'via x.1962-10-13.statesman: ?'
-    tags: [polity:india, polity:prc, name:nehru-jawaharlal]
+    tags: [polity:in, polity:prc, name:nehru-jawaharlal]
   - id: cal.1962-10-12.china-leadership-2
     when: Oct. 12
     date: '1962-10-12'
@@ -2969,7 +3000,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 313 n.94a: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 313 n.94b: 1, 2'
         - 'w.friedman-shadow-cold-war 96: ?'
-    tags: [name:khrushchev-nikita-s, name:zhou-enlai, name:chervonenko-stepan-v, polity:ussr, polity:prc, polity:india, name:liu-xiao]
+    tags: [name:khrushchev-nikita-s, name:zhou-enlai, name:chervonenko-stepan-v, polity:ussr, polity:prc, polity:in, name:liu-xiao]
   - id: cal.1962-10-13.china
     when: Oct. 13
     date: '1962-10-13'
@@ -2981,7 +3012,7 @@ entries:
       c: 9a97da95
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 246: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-13.china-leadership
     when: Oct. 13
     date: '1962-10-13'
@@ -3086,7 +3117,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 95: all'
         - 'via x.1962-10-13.conversation-between-che-guevara-prc-ambassador-cuba: ?'
-    tags: [polity:prc, polity:cuba, vis:only:prc+cuba, name:guevara-ernesto]
+    tags: [polity:prc, polity:cu, vis:only:prc+cu, name:guevara-ernesto]
   - id: cal.1962-10-14.missile-crisis
     when: Oct. 14
     date: '1962-10-14'
@@ -3153,7 +3184,7 @@ entries:
     thread: berlin-and-vienna
     c: 'Washington, an hour and three quarters. Rusk with Schröder: his talks with Gromyko in New York without progress; could the Soviets'' four-power arbitration body be made a four-power organ with real powers? Schröder: the access authority of nine members agreed in June still good. Rusk on nonproliferation: Red China comes first.'
     n: 'Schröder to the Auswärtiges Amt, Fernschreiben Nr. 3059, Oct. 15, 1962 (the talk "gestern"). [[w.akten-zur-auswartigen-politik]], III, 1694–95 (Dok. 394). Names: Rusk, Schröder, Gromyko.'
-    tags: [name:rusk-dean, name:schroder-gerhard, name:gromyko-andrei, polity:us, polity:frg, polity:ussr, polity:prc]
+    tags: [name:rusk-dean, name:schroder-gerhard, name:gromyko-andrei, polity:us, polity:de, polity:ussr, polity:prc]
   - id: cal.1962-10-14.china-leadership
     when: Oct. 14
     date: '1962-10-14'
@@ -3193,7 +3224,7 @@ entries:
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 308: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 308 n.63: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-14.china-leadership-3
     when: Oct. 14
     date: '1962-10-14'
@@ -3308,7 +3339,7 @@ entries:
     thread: berlin-and-vienna
     c: 'Washington, the afternoon, nearly two and a half hours. Schröder with Rusk, Tyler, Hillenbrand, Thompson and Dowling: the Soviets have not settled their next steps; Khrushchev''s war of nerves; Berlin no war to him unless his prestige is gravely engaged. Rusk: not sure Khrushchev knows the West will fight; he will reopen talks after the American elections, insisting on West Berlin and the separate treaty.'
     n: 'Schröder to the Auswärtiges Amt, Fernschreiben Nr. 3070, Oct. 16, 1962, 6:40 p.m. (the talk "gestern"). [[w.akten-zur-auswartigen-politik]], III, 1712–14 (Dok. 398). See [[cal.1962-10-14.berlin-and-vienna]]. Names: Schröder, Rusk, Tyler, Thompson, Dowling, Khrushchev.'
-    tags: [name:schroder-gerhard, name:rusk-dean, name:tyler-william-r, name:thompson-llewellyn-e, name:dowling-walter-c, name:khrushchev-nikita-s, polity:frg, polity:us, polity:ussr]
+    tags: [name:schroder-gerhard, name:rusk-dean, name:tyler-william-r, name:thompson-llewellyn-e, name:dowling-walter-c, name:khrushchev-nikita-s, polity:de, polity:us, polity:ussr]
   - id: cal.1962-10-15.china-2
     when: Oct. 15
     date: '1962-10-15'
@@ -3316,7 +3347,7 @@ entries:
     also: [south-asia]
     c: '*People''s Daily*, Xinhua''s report: Nehru''s words to the press of Oct. 12, "Our instructions are to free our territory," rendered "Our orders are to cleanse all of them from our territory."'
     n: '[[w.jian-zhou-enlai]], 480 (Zhou and the other leaders take it for Nehru''s intent to open a big offensive, and a reason to act). To check: [[w.maxwell-indias-china-war]], 369–71 (the 1972 ed.); *Statesman*, Oct. 13, 1962 (Nehru''s words; cited by [[w.jian-zhou-enlai]], 480 n.75b); *Renmin ribao*, Oct. 15, 1962 (cited by [[w.jian-zhou-enlai]], 480 n.76). Names: Nehru. Check: the day (Chen''s text dates no report; his note cites the issue of Oct. 15).'
-    tags: [name:nehru-jawaharlal, polity:prc, polity:india]
+    tags: [name:nehru-jawaharlal, polity:prc, polity:in]
   - id: cal.1962-10-15.defense
     when: Oct. 15
     date: '1962-10-15'
@@ -3529,14 +3560,14 @@ entries:
     also: [berlin-and-vienna]
     c: 'Washington, about an hour and a half, Taylor joining at the end. Schröder with McNamara: McNamara on his German tour, the forces'' readiness high but too dependent on nuclear war, a massive Soviet aggression the least likely case. Schröder: Khrushchev must see men ready, if need be, to fight a nuclear war; conventional forces needed as well.'
     n: 'Schröder to the Auswärtiges Amt, Fernschreiben Nr. 3086, Oct. 17, 1962, 10 a.m. (the visit "gestriger"). [[w.akten-zur-auswartigen-politik]], III, 1728 (Dok. 400). Names: Schröder, McNamara, Khrushchev.'
-    tags: [name:schroder-gerhard, name:mcnamara-robert-s, name:khrushchev-nikita-s, polity:frg, polity:us]
+    tags: [name:schroder-gerhard, name:mcnamara-robert-s, name:khrushchev-nikita-s, polity:de, polity:us]
   - id: cal.1962-10-16.middle-east
     when: Oct. 16
     date: '1962-10-16'
     thread: middle-east
     c: '4:30 to about 5 p.m. Adenauer receives Istuany, the Syrian Ambassador, at his request: the Cabinet''s decision of the week before misread; Bonn for going on with the talks on the Euphrates dam, a World Bank director''s opinion on the water first; Syria''s Cabinet decision, if the press has it right, rather hasty.'
     n: 'The record, Stiftung Bundeskanzler-Adenauer-Haus, Bestand III/78. [[w.akten-zur-auswartigen-politik]], III, 1708–09, 1712 (Dok. 397). Names: Adenauer.'
-    tags: [name:adenauer-konrad, polity:frg, polity:syria]
+    tags: [name:adenauer-konrad, polity:de, polity:sy]
     time_range:
       - 1962-10-16T15:30Z
       - 1962-10-16T16:00Z
@@ -3549,7 +3580,7 @@ entries:
     thread: europe-and-the-alliance
     c: Edinburgh, noon. The King of Norway, come to Leith by yacht, arrives at Princes Street Station for his state visit; Macmillan there.
     n: '[[w.macmillan-diaries]], 506. Names: Macmillan.'
-    tags: [name:macmillan-harold, polity:uk, polity:norway]
+    tags: [name:macmillan-harold, polity:uk, polity:no]
   - id: cal.1962-10-16.europe-and-the-alliance-3
     when: Oct. 16
     date: '1962-10-16'
@@ -3573,7 +3604,7 @@ entries:
     thread: missile-crisis
     c: 'The White House, Tuesday morning, at O''Donnell''s desk. Kennedy: "You still think that fuss about Cuba is unimportant?" O''Donnell: "Absolutely. The voters won''t give a damn about Cuba." In his office Kennedy shows him enlarged U-2 prints, a magnifying glass over one: "It''s the beginning of a launching site for a medium-range ballistic missile." "We''ve just elected Capehart in Indiana, and Ken Keating will probably be the next President of the United States. Rearrange the schedule so we can have a meeting on this in the Cabinet Room at eleven-forty-five, and not a word to anybody about what it''s all about." He is to keep all the day''s other appointments so that nothing seems unusual.'
     n: '[[w.odonnell-johnny-we-hardly-knew]], 351–52 (O''Donnell''s and Powers''s account). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Kennedy, O''Donnell, Capehart, Keating.'
-    tags: [name:kennedy-john-f, name:odonnell-kenneth-p, name:capehart-homer-e, name:keating-kenneth-b, polity:cuba]
+    tags: [name:kennedy-john-f, name:odonnell-kenneth-p, name:capehart-homer-e, name:keating-kenneth-b, polity:cu]
   - id: cal.1962-10-16.missile-crisis-warnings
     when: Oct. 16
     date: '1962-10-16'
@@ -3814,7 +3845,7 @@ entries:
     thread: south-asia
     also: [china]
     c: 1:30 p.m.{1} Mao Zedong calls Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Peng Zhen, Chen Yi, He Long, Nie Rongzhen, Luo Ruiqing and others together on a counterattack in self-defense against India's attacks.{2}
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 17, 1962 ("同日"). [[w.jian-zhou-enlai]], 480 (1:30 p.m., "a final round of discussion"; Luo Ruiqing: "now it seems that there is no way out for us unless we wage a war of self-defense. We should act immediately"; Mao: "Can we win the war?" Luo: "Yes, we can." Mao: "You must wait for the order from the supreme command to fire the first shot. After firing that shot, how to fight the war will be entirely your responsibility"; both sectors, east and west, decided on; not all those present); [[w.mao-zedong-zhuan]], V, ch. 71 (Mao calls the meeting and it decides on the counterattack; not the hour or those present). [[w.deng-xiaoping-nianpu-1904]], III, 1730 (Oct. 17, 1962; 1:30 p.m. (下午一时三十分); Deng at Mao''s meeting on the counterattack in self-defense); [[w.peng-zhen-nianpu-1902]], IV, 220 (Oct. 17, 1962, 1:30 p.m.; Peng Zhen, with Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Chen Yi, He Long, Nie Rongzhen, Luo Ruiqing and others, at Mao''s meeting on the counterattack in self-defense against the Indian troops'' attack). Made public: Check (2013 at the latest). To check: [[w.zedong-mao-zedong-nianpu]], V, 165; [[w.yingfu-zai-zuigao-tongshuaibu-dang]], 209–10 (Lei dates the meeting Oct. 18; Chen calls it wrong) (cited by [[w.jian-zhou-enlai]], 480 n.77c). See [[cal.1962-10-08.south-asia]]. Names: Mao Zedong, Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Peng Zhen, Chen Yi, He Long, Nie Rongzhen, Luo Ruiqing.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 17, 1962 ("同日"). [[w.jian-zhou-enlai]], 480 (1:30 p.m., "a final round of discussion"; Luo Ruiqing: "now it seems that there is no way out for us unless we wage a war of self-defense. We should act immediately"; Mao: "Can we win the war?" Luo: "Yes, we can." Mao: "You must wait for the order from the supreme command to fire the first shot. After firing that shot, how to fight the war will be entirely your responsibility"; both sectors, east and west, decided on; not all those present); [[w.mao-zedong-zhuan]], V, ch. 71 (Mao calls the meeting and it decides on the counterattack; not the hour or those present). [[w.deng-xiaoping-nianpu-1904]], III, 1730 (Oct. 17, 1962; 1:30 p.m. (下午一时三十分); Deng at Mao''s meeting on the counterattack in self-defense); [[w.peng-zhen-nianpu-1902]], IV, 220 (Oct. 17, 1962, 1:30 p.m.; Peng Zhen, with Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Chen Yi, He Long, Nie Rongzhen, Luo Ruiqing and others, at Mao''s meeting on the counterattack in self-defense against the Indian troops'' attack). Made public: [[w.yingfu-zai-zuigao-tongshuaibu-dang]], 209–10 (1997; marking not seen; cited by [[w.jian-zhou-enlai]], 480 n.77c). To check: [[w.zedong-mao-zedong-nianpu]], V, 165; [[w.yingfu-zai-zuigao-tongshuaibu-dang]], 209–10 (Lei dates the meeting Oct. 18; Chen calls it wrong) (cited by [[w.jian-zhou-enlai]], 480 n.77c). See [[cal.1962-10-08.south-asia]]. Names: Mao Zedong, Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Peng Zhen, Chen Yi, He Long, Nie Rongzhen, Luo Ruiqing. Check: whether Lei''s pages print the meeting, which he dates Oct. 18 (the note, 480 n.77, holds the date wrong and the meeting this one); if not, Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 71).'
     src:
       c: '91250665'
       rows:
@@ -3823,7 +3854,7 @@ entries:
         - 'w.mao-zedong-zhuan V, ch. 71: ?'
         - 'w.deng-xiaoping-nianpu-1904 III, 1730: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 220: ?'
-    tags: [name:mao-zedong, name:zhou-enlai, polity:prc, polity:india, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:he-long, name:nie-rongzhen, name:luo-ruiqing]
+    tags: [name:mao-zedong, name:zhou-enlai, polity:prc, polity:in, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:he-long, name:nie-rongzhen, name:luo-ruiqing]
   - id: cal.1962-10-17.south-asia-2
     when: Oct. 17
     date: '1962-10-17'
@@ -3831,14 +3862,14 @@ entries:
     thread: south-asia
     also: [china]
     c: '11 p.m. Mao Zedong signs the Central Military Commission''s order to annihilate the invading Indian troops: "中央决定进行反击战役" (the Center has decided on a counterattack). The Tibet Military Region''s forces first to crush the Indian attack at Kejielang, north of the McMahon line, then to destroy any reinforcements; the Xinjiang frontier forces to crush the Indian attack, then destroy the Indian troops in the Galwan valley and at Hongshantou (红山头). The counterattack to open along the whole line at dawn, Oct. 19.'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 17, 1962 ("同日"; the nianpu''s summary of the order). [[w.jian-zhou-enlai]], 480 ("That evening," Mao signs an order detailing "operations to eliminate the invading Indian troops"; not the hour, the words or the order''s terms); [[w.mao-zedong-zhuan]], V, ch. 71 ("当天", the Central Military Commission issues the 《歼灭入侵印军的作战命令》; not the hour, Mao''s signature or the terms). Made public: Check (2013 at the latest). See [[cal.1962-10-17.south-asia]]. Names: Mao Zedong.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 17, 1962 ("同日"; the nianpu''s summary of the order). [[w.jian-zhou-enlai]], 480 ("That evening," Mao signs an order detailing "operations to eliminate the invading Indian troops"; not the hour, the words or the order''s terms); [[w.mao-zedong-zhuan]], V, ch. 71 ("当天", the Central Military Commission issues the 《歼灭入侵印军的作战命令》; not the hour, Mao''s signature or the terms). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 71). See [[cal.1962-10-17.south-asia]]. Names: Mao Zedong.'
     src:
       c: 27c94a9a
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Oct. 17, 1962: ?'
         - 'w.jian-zhou-enlai 480: ?'
         - 'w.mao-zedong-zhuan V, ch. 71: ?'
-    tags: [name:mao-zedong, polity:prc, polity:india]
+    tags: [name:mao-zedong, polity:prc, polity:in]
   - id: cal.1962-10-17.berlin-and-vienna
     when: Oct. 17
     date: '1962-10-17'
@@ -3847,7 +3878,7 @@ entries:
     thread: berlin-and-vienna
     c: 'The White House, 10 a.m. Schröder with Kennedy, Bundy, Dowling and Salinger among those present: the Soviets may not mean to force the crisis by late November; a pass and visa requirement for civilian traffic would put land access in the Soviet zone''s hands, and must meet a hard reaction. Kennedy: civil and military access interdependent, but military access can go by air, the city''s supply cannot.'
     n: '*Gespräch des Bundesministers Schröder mit Präsident Kennedy in Washington*. [[w.akten-zur-auswartigen-politik]], III, 1717–19 (Dok. 399). Names: Schröder, Kennedy, McGeorge Bundy, Dowling, Salinger.'
-    tags: [name:schroder-gerhard, name:kennedy-john-f, name:bundy-mcgeorge, name:dowling-walter-c, name:salinger-pierre, polity:frg, polity:us, polity:ussr, polity:gdr]
+    tags: [name:schroder-gerhard, name:kennedy-john-f, name:bundy-mcgeorge, name:dowling-walter-c, name:salinger-pierre, polity:de, polity:us, polity:ussr, polity:ddr]
   - id: cal.1962-10-17.soviet-union-leadership
     when: Oct. 17
     date: '1962-10-17'
@@ -3882,13 +3913,15 @@ entries:
       c: 298cf500
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 247: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-17.china-leadership-2
     when: Oct. 17
     date: '1962-10-17'
     thread: china-center
+    follows:
+      - cal.1962-10-17.china-leadership
     c: Wang Dongxing 汪东兴 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 217 (Oct. 17, 1962). The words: 10时才办公 (II, 217). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Wang Dongxing, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 217 (Oct. 17, 1962). The words: 10时才办公 (II, 217). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-10-17.china-leadership]], [[w.yang-shangkun-riji]], II, 217 (Zhou''s report 3 to 7:30 p.m.; Wang Dongxing after Yang began work at 10). Names: Wang Dongxing, Yang Shangkun.'
     src:
       c: c22b6c44
       rows:
@@ -4155,7 +4188,7 @@ entries:
     also: [soviet-union, china]
     c: 'The Presidium, by poll, approves instructions to Benediktov, the Ambassador in New Delhi: to see Nehru alone and tell him in confidence that Moscow is deeply disturbed and disappointed by recent events; the McMahon line drawn by Britain and never recognized by China; Peking''s proposal of talks without preconditions constructive; a new withdrawal humiliating to China.'
     n: '*Ob ukazaniyakh sovposlu v Indii v svyazi s kitaisko-indiiskim pogranichnym konfliktom*, P 59/33, Oct. 18, 1962, and the instructions, drafted by the Foreign Ministry (Kuznetsov). [[w.prezidium-tsk-kpss-1954]], III, 335–39 (doc. 263.0; for: Kozlov, Kosygin, Polyansky, Suslov, Khrushchev, Shvernik); I, 1108 n.1 (the signed protocol of the session of Oct. 14 dated Oct. 18). See [[cal.1962-10-14.soviet-union]]. Made public: 2008. Names: Nehru, Benediktov.'
-    tags: [name:benediktov-ivan-a, name:nehru-jawaharlal, polity:ussr, polity:india, polity:prc, polity:uk]
+    tags: [name:benediktov-ivan-a, name:nehru-jawaharlal, polity:ussr, polity:in, polity:prc, polity:uk]
   - id: cal.1962-10-18.europe-and-the-alliance
     when: Oct. 18
     date: '1962-10-18'
@@ -4187,7 +4220,7 @@ entries:
     also: [china]
     c: Afternoon. The Central Military Commission orders the troops to begin the "border campaign of self-defense."
     n: '[[w.jian-zhou-enlai]], 480 ("The next afternoon," after Mao Zedong signed the order of Oct. 17). Made public: Check (1994 at the latest). To check: [[w.zedong-mao-zedong-nianpu]], V, 165; [[w.zhongyin-bianjie-ziwei-fanji]], 179–80 (cited by [[w.jian-zhou-enlai]], 480 n.78b). See [[cal.1962-10-17.south-asia-2]]. Check: whether this is the order that put the attack back a day, to Oct. 20.'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
     time_range:
       - 1962-10-18T04:00Z
       - 1962-10-18T10:00Z
@@ -4222,15 +4255,19 @@ entries:
     date: '1962-10-18'
     thread: china-zhou
     also: [china-propaganda, china-economy]
+    follows:
+      - cal.1962-10-18.china-leadership
     c: Zhou Enlai approves the Ministry of Culture's Party group's report on emergency repair of the cliff of the Mogao Caves at Dunhuang, directs the State Planning Commission to provide for it in the 1963 plan, and advances 50,000 yuan this year.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 503 (Oct. 18, 1962). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 503 (Oct. 18, 1962). Made public: 1997. The order: after [[cal.1962-10-18.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 503, its order on the page). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1962-10-18.china-leadership-3
     when: Oct. 18
     date: '1962-10-18'
     thread: china-zhou
+    follows:
+      - cal.1962-10-18.china-leadership-2
     c: 'Zhou Enlai and Deng Xiaoping jointly issue two documents: the Central Committee''s and State Council''s urgent notice on pressing the present purchase of farm products, and their transmittal of the State Planning Commission''s report on preliminary ideas for cotton output and purchases, 1963–67. The report: solving the people''s clothing is now one of the main tasks.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 503 (Oct. 18, 1962). Made public: 1997. To check: the notice and the report. Names: Zhou Enlai, Deng Xiaoping.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 503 (Oct. 18, 1962). Made public: 1997. The order: after [[cal.1962-10-18.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 503, its order on the page). To check: the notice and the report. Names: Zhou Enlai, Deng Xiaoping.'
     tags: [polity:prc, name:zhou-enlai, name:deng-xiaoping, vis:only:prc]
   - id: cal.1962-10-18.china
     when: Oct. 18
@@ -4244,7 +4281,7 @@ entries:
       c: c1db2169
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 247: all'
-    tags: [polity:prc, polity:uganda]
+    tags: [polity:prc, polity:ug]
   - id: cal.1962-10-18.china-leadership-4
     when: Oct. 18–Nov. 15
     date: '1962-10-18'
@@ -4416,7 +4453,7 @@ entries:
     thread: missile-crisis
     c: 'The White House, Friday morning, before the flight to Cleveland and Chicago. Kennedy to Robert Kennedy: "If you have any trouble, call me and I''ll call off the trip and come back and talk to them." O''Donnell: what if he cannot get a consensus? Kennedy: "I''ll make my own decision anyway. I''m the one who has the responsibility, so we''ll do what I want to do." He tells of Lincoln''s Cabinet: all aye, Lincoln no, "the no''s had it." To O''Donnell: "You''ll probably have to cut the trip short. I''ll make that speech in Chicago for Sid Yates and Dick Daley that you''re worrying about, but I don''t know about Wisconsin and the Seattle Fair."'
     n: '[[w.odonnell-johnny-we-hardly-knew]], 362 (O''Donnell''s and Powers''s account). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Kennedy, Robert Kennedy, O''Donnell, Yates, Daley.'
-    tags: [name:kennedy-john-f, name:kennedy-robert-f, name:odonnell-kenneth-p, name:yates-sidney-r, name:daley-richard-j, polity:cuba]
+    tags: [name:kennedy-john-f, name:kennedy-robert-f, name:odonnell-kenneth-p, name:yates-sidney-r, name:daley-richard-j, polity:cu]
   - id: cal.1962-10-19.missile-crisis-warnings
     when: Oct. 19
     date: '1962-10-19'
@@ -4430,7 +4467,7 @@ entries:
         - 'w.odonnell-johnny-we-hardly-knew 363: ?'
         - 'w.salinger-with-kennedy 250–51: 1, 5'
         - 'w.salinger-with-kennedy 251: 6'
-    tags: [name:salinger-pierre, name:kennedy-john-f, name:odonnell-kenneth-p, name:mcnamara-robert-s, polity:cuba, city:chicago, ok:note-substance]
+    tags: [name:salinger-pierre, name:kennedy-john-f, name:odonnell-kenneth-p, name:mcnamara-robert-s, polity:cu, city:chicago, ok:note-substance]
     variants:
       - unit: '2'
         witness: w.salinger-with-kennedy
@@ -4460,7 +4497,7 @@ entries:
         - 'w.odonnell-johnny-we-hardly-knew 363–64: ?'
         - 'w.salinger-with-kennedy 251: 2, 5'
         - 'w.odonnell-johnny-we-hardly-knew 363: 6'
-    tags: [name:odonnell-kenneth-p, name:salinger-pierre, name:kennedy-john-f, polity:cuba, city:chicago, name:powers-david-f]
+    tags: [name:odonnell-kenneth-p, name:salinger-pierre, name:kennedy-john-f, polity:cu, city:chicago, name:powers-david-f]
     variants:
       - unit: '3'
         witness: w.salinger-with-kennedy
@@ -4553,7 +4590,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 cables Obote, Prime Minister of Uganda, congratulating him on the establishment of diplomatic relations.
     n: '[[w.chen-yi-nianpu]], 938. See [[cal.1962-10-08.china-2]]. Names: Chen Yi, Obote.'
-    tags: [polity:prc, polity:uganda, name:chen-yi, name:obote-a-milton]
+    tags: [polity:prc, polity:ug, name:chen-yi, name:obote-a-milton]
   - id: cal.1962-10-19.china-leadership-6
     when: Oct. 19
     date: '1962-10-19'
@@ -4885,7 +4922,7 @@ entries:
     place: peking
     thread: china
     c: Zhongnanhai, the Juxiang Shuwu, 7 p.m.{1} Mao Zedong calls Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping and others to a meeting.{2}
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 20, 1962. [[w.deng-xiaoping-nianpu-1904]], III, 1730 (Oct. 20, 1962; 7 p.m. (晚七时); Deng with Liu, Zhou, Zhu De and others). Made public: Check (2013 at the latest). See [[cal.1962-10-20.india-and-china]]. Names: Mao Zedong, Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping. Check: the subject (the nianpu gives none).'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 20, 1962. [[w.deng-xiaoping-nianpu-1904]], III, 1730 (Oct. 20, 1962; 7 p.m. (晚七时); Deng with Liu, Zhou, Zhu De and others). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1730 (2009; copyright page seen: no 内部 mark). See [[cal.1962-10-20.india-and-china]]. Names: Mao Zedong, Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping. Check: the subject (the nianpu gives none).'
     src:
       c: 8afab953
       rows:
@@ -4906,7 +4943,7 @@ entries:
     also: [south-asia]
     c: 'Zhou Enlai, at a State Council meeting: once Nehru''s "head was broken and bleeding," China will return to the table to settle the border by negotiation.'
     n: '[[w.jian-zhou-enlai]], 483; [[w.zhou-enlai-nianpu-1949]], II, 504 (Oct. 20, 1962: Zhou Enlai presides at the 117th plenary meeting of the State Council on the border war: Nehru refused talks and ordered the attack; China has not given up talks; the root is India''s claim to Britain''s inheritance; let him bump until his head is broken and bleeding). Made public: Check (1997 at the latest). See [[cal.1962-10-20.india-and-china]]. Names: Zhou Enlai, Nehru. Check: one State Council meeting or two: Chen dates this Oct. 20 (483) and Zhou''s statement at a State Council meeting Oct. 21 (481), both from II, 504.'
-    tags: [name:zhou-enlai, name:nehru-jawaharlal, polity:prc, polity:india]
+    tags: [name:zhou-enlai, name:nehru-jawaharlal, polity:prc, polity:in]
   - id: cal.1962-10-20.missile-crisis-7
     when: Oct. 20
     date: '1962-10-20'
@@ -4916,7 +4953,7 @@ entries:
     thread: missile-crisis
     c: The White House, Saturday afternoon. Kennedy telephones Jackie at Glen Ora, where she is with Caroline and John for the weekend, and asks her to come back with the children that evening so that he and his family can be together if there is a sudden emergency.
     n: '[[w.odonnell-johnny-we-hardly-knew]], 367 (O''Donnell''s and Powers''s account). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Check: Sorensen, *Kennedy*, 693, has the call made from Chicago, before he boarded his plane ([[w.sorensen-kennedy]], 693). Names: Kennedy.'
-    tags: [name:kennedy-john-f, polity:cuba]
+    tags: [name:kennedy-john-f, polity:cu]
     time_range:
       - 1962-10-20T16:00Z
       - 1962-10-20T22:00Z
@@ -5027,7 +5064,7 @@ entries:
     thread: china-nuclear-diplomacy
     also: [soviet-union]
     c: Zhang Hanfu, Vice-Minister of Foreign Affairs, hands the Soviet ambassador, Chervonenko, China's reply to the Soviet aide-memoire of Sept. 26 on the nonproliferation of nuclear weapons. While the U.S. nuclear threat hangs over the Chinese people and the world's peoples, China will never accept an international obligation not to make nuclear weapons. If the Soviet Union takes on in China's place the obligation not to make them, China reserves the right to make a corresponding statement.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 247 (Oct. 20, 1962); [[w.westad-sino-soviet-alliance-and]], 180 (Oct. 20, the Chinese note: the socialist world must seek nuclear superiority, not disarmament; "The Soviet comrades have lost their class position"; by refusing China nuclear weapons Moscow betrayed proletarian internationalism). Made public: 1998 ([[w.westad-sino-soviet-alliance-and]], 180). To check: Chinese government note to the Soviet government, Oct. 20, 1962, AVPRF, f. 0100, op. 55, pa. 480, d. 2, pp. 90–102 (cited by [[w.westad-sino-soviet-alliance-and]], 180 n.42). Names: Chervonenko, Zhang Hanfu. Check: the Soviet aide-memoire of Sept. 26 is not in the calendar. See [[cal.1962-09-03.china]].'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 247 (Oct. 20, 1962); [[w.westad-sino-soviet-alliance-and]], 180 (Oct. 20, the Chinese note: the socialist world must seek nuclear superiority, not disarmament; "The Soviet comrades have lost their class position"; by refusing China nuclear weapons Moscow betrayed proletarian internationalism). Made public: abroad, [[w.westad-sino-soviet-alliance-and]], 180 (1998); in China, [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 247 (2001; copyright page seen: no 内部 mark). To check: Chinese government note to the Soviet government, Oct. 20, 1962, AVPRF, f. 0100, op. 55, pa. 480, d. 2, pp. 90–102 (cited by [[w.westad-sino-soviet-alliance-and]], 180 n.42). Names: Chervonenko, Zhang Hanfu. Check: the Soviet aide-memoire of Sept. 26 is not in the calendar. See [[cal.1962-09-03.china]].'
     src:
       c: d19ba0f4
       rows:
@@ -5048,7 +5085,7 @@ entries:
       c: 08cce05f
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 248: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-20.soviet-union-2
     when: Oct. 20
     date: '1962-10-20'
@@ -5062,7 +5099,7 @@ entries:
       c: 3dee9e4a
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 314, 316: all'
-    tags: [polity:ussr, polity:india, vis:only:ussr+india, name:nehru-jawaharlal, name:khrushchev-nikita-s, name:zhou-enlai]
+    tags: [polity:ussr, polity:in, vis:only:ussr+in, name:nehru-jawaharlal, name:khrushchev-nikita-s, name:zhou-enlai]
   - id: cal.1962-10-20.missile-crisis-11
     when: Oct. 20
     date: '1962-10-20'
@@ -5381,7 +5418,7 @@ entries:
     also: [europe-and-the-alliance]
     c: 'About 10 p.m., London. A message from Kennedy to Macmillan: a short account of the serious situation developing between the United States and the Soviet Union over Cuba.'
     n: '[[w.macmillan-diaries]], 508. See [[cal.1962-10-21.missile-crisis-6]]. Names: Kennedy, Macmillan.'
-    tags: [name:kennedy-john-f, name:macmillan-harold, polity:uk, polity:us, polity:ussr, polity:cuba]
+    tags: [name:kennedy-john-f, name:macmillan-harold, polity:uk, polity:us, polity:ussr, polity:cu]
   - id: cal.1962-10-21.china-2
     when: Oct. 21
     date: '1962-10-21'
@@ -5389,7 +5426,7 @@ entries:
     also: [south-asia]
     c: 'Zhou Enlai, at a State Council meeting: "We are in favor of settling international disputes through negotiation. But Nehru refused to negotiate, called for the war, and launched the attack. ... We cannot make endless concessions, so we fight back. If Nehru remains stubborn and refuses to seek compromise with us, we have no other choice but teach him a bitter lesson."'
     n: '[[w.jian-zhou-enlai]], 481 (Chen''s translation); [[w.zhou-enlai-nianpu-1949]], II, 504 (the words in substance, at the 117th plenary meeting of the State Council, Oct. 20, 1962). Made public: Check (1997 at the latest). Check: Zhou''s nianpu (II, 504) has one State Council meeting, the 117th plenary, on Oct. 20, with the same charges against Nehru, and none on Oct. 21; the next is the 118th, Oct. 27 (II, 506). See [[cal.1962-10-20.china-2]]. Names: Zhou Enlai, Nehru. Check: one State Council meeting or two (Chen, 481, 483).'
-    tags: [name:zhou-enlai, name:nehru-jawaharlal, polity:prc, polity:india]
+    tags: [name:zhou-enlai, name:nehru-jawaharlal, polity:prc, polity:in]
   - id: cal.1962-10-21.missile-crisis-9
     when: Oct. 21
     date: '1962-10-21'
@@ -5464,9 +5501,11 @@ entries:
     date: '1962-10-21'
     thread: china-zhou-foreign
     also: [south-asia, china-foreign, china-economy]
+    follows:
+      - cal.1962-10-21.china-leadership
     c: Zhou Enlai approves the request of the Foreign Ministry and the Foreign Economic Liaison Bureau to pay Nepal 700,000 pounds sterling in foreign exchange for the road China is building in Nepal, any shortfall of cost to be paid in goods; the road is to be finished early.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 504 (Oct. 21, 1962). Made public: 1997. Names: Zhou Enlai.'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai, vis:only:prc+nepal]
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 504 (Oct. 21, 1962). Made public: 1997. The order: after [[cal.1962-10-21.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 504, its order on the page). Names: Zhou Enlai.'
+    tags: [polity:prc, polity:np, name:zhou-enlai, vis:only:prc+np]
   - id: cal.1962-10-21.china-3
     when: Oct. 21
     date: '1962-10-21'
@@ -5478,7 +5517,7 @@ entries:
       c: 7e8723d2
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 248: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-21.china-4
     when: Oct. 21
     date: '1962-10-21'
@@ -5490,7 +5529,7 @@ entries:
       c: a74acce7
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 248: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-21.china-leadership-3
     when: Oct. 21
     date: '1962-10-21'
@@ -6207,7 +6246,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Oct. 22, 1962: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 248–249: 1'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-23.soviet-union
     when: Oct. 22–23
     date: '1962-10-22'
@@ -6245,7 +6284,7 @@ entries:
     part_of: cal.1962-10-22.soviet-union-leadership
     c: 'The Presidium, after Cuba, on Demichev''s report of the CPSU delegation in the GDR: the Ambassador better replaced by one who has their trust; their information wrong; Ulbricht to be answered on his planned reorganization of economic management: "в отношении Советов не разделяем, не возлагаем надежды" (on the councils, we do not share it, we place no hopes in them). The delegation''s work approved, by resolution of Oct. 23.'
     n: 'Protocol 60, item IV. [[w.prezidium-tsk-kpss-1954]], I, 619 (Malin''s notes); III, 351 (P 60/IV, Oct. 23). See [[cal.1962-10-22.soviet-union]]. Made public: 2003. Names: Ulbricht, Demichev.'
-    tags: [name:demichev-pyotr-n, name:ulbricht-walter, polity:ussr, polity:gdr]
+    tags: [name:demichev-pyotr-n, name:ulbricht-walter, polity:ussr, polity:ddr]
   - id: cal.1962-10-22.missile-crisis-diplomacy-2
     when: Oct. 22
     date: '1962-10-22'
@@ -6255,7 +6294,7 @@ entries:
     thread: missile-crisis-diplomacy
     c: 'London, after the text of Kennedy''s speech arrives about 5 p.m. Macmillan and Home draft the reply: support in preventing the Russians'' "new act of aggression," with points for thought. A first draft, advising him to seize Cuba, dropped.'
     n: '[[w.macmillan-diaries]], 509 (the "Suez analogy"; the fear of a trade of the Cuban rockets for Turkish or Italian bases, or of Berlin for Cuba). See [[cal.1962-10-22.missile-crisis-16]]. Names: Macmillan, Douglas-Home, Kennedy.'
-    tags: [name:macmillan-harold, name:douglas-home-alec, name:kennedy-john-f, polity:uk, polity:us, polity:cuba, polity:ussr, name:home-alec-douglas]
+    tags: [name:macmillan-harold, name:douglas-home-alec, name:kennedy-john-f, polity:uk, polity:us, polity:cu, polity:ussr, name:home-alec-douglas]
     time_zone: Europe/London
   - id: cal.1962-10-22.europe-and-the-alliance
     when: Oct. 22
@@ -6285,22 +6324,22 @@ entries:
     also: [europe-and-the-alliance]
     c: Dowling briefs Adenauer in advance on the President's measures against the Soviet missile sites in Cuba, with the text of the address and the CIA's intelligence memorandum of Oct. 21.
     n: '[[w.akten-zur-auswartigen-politik]], III, 1764 n.9 (with Knappstein to the Auswärtiges Amt, Drahtbericht Nr. 3151, Oct. 22: his thanks to Tyler for the advance briefing). To check: the letters of Kennedy and Adenauer, Oct. 22–23, [[w.adenauer-briefe-1961-1963]], 175–76, 453 (cited by [[w.akten-zur-auswartigen-politik]], III, 1765 n.9). See [[cal.1962-10-22.missile-crisis-22]]. Names: Dowling, Adenauer.'
-    tags: [name:dowling-walter-c, name:adenauer-konrad, polity:us, polity:frg, polity:cuba, polity:ussr]
+    tags: [name:dowling-walter-c, name:adenauer-konrad, polity:us, polity:de, polity:cu, polity:ussr]
   - id: cal.1962-10-22.middle-east
     when: Oct. 22
     date: '1962-10-22'
     thread: middle-east
     c: 'After luncheon with Home, Macmillan with the Governor of Aden, Home and Sandys present, on Yemen: the royalists unlikely to overthrow the new revolutionary government; early recognition inevitable. The Governor asks more time, about a week.'
     n: '[[w.macmillan-diaries]], 509 (n.93: Hassan, Badr). Names: Macmillan, Douglas-Home, Sandys.'
-    tags: [name:macmillan-harold, name:douglas-home-alec, name:sandys-duncan-e, polity:uk, polity:yemen, name:home-alec-douglas]
+    tags: [name:macmillan-harold, name:douglas-home-alec, name:sandys-duncan-e, polity:uk, polity:ye, name:home-alec-douglas]
   - id: cal.1962-10-22.soviet-union-4
     when: Oct. 22
     date: '1962-10-22'
     thread: soviet-union
     also: [china, south-asia]
     c: 'The Soviet government''s memorandum to the Chinese government: Moscow endorses China''s position in the war with India; on the McMahon line it "supports China''s stand, that is, it is not an established borderline, but a legacy of the tragic historical past."'
-    n: '[[w.jian-zhou-enlai]], 485–86. Made public: Check. To check: Memorandum of the Soviet government to the Chinese government, Oct. 22, 1962, 109-03801-02, Chinese Foreign Ministry Archive (cited by [[w.jian-zhou-enlai]], 486 n.97). See [[cal.1962-10-18.south-asia]].'
-    tags: [polity:ussr, polity:prc, polity:india]
+    n: '[[w.jian-zhou-enlai]], 485–86. Made public: [[w.jian-zhou-enlai]], 485–86 (2024). To check: Memorandum of the Soviet government to the Chinese government, Oct. 22, 1962, 109-03801-02, Chinese Foreign Ministry Archive (cited by [[w.jian-zhou-enlai]], 486 n.97). See [[cal.1962-10-18.south-asia]]. Check: whether an earlier printing of the memorandum or its summary exists; none is cited.'
+    tags: [polity:ussr, polity:prc, polity:in]
   - id: cal.1962-10-22.missile-crisis-33
     when: Oct. 22
     date: '1962-10-22'
@@ -6310,7 +6349,7 @@ entries:
       - cal.1962-10-22.missile-crisis-4
     c: 'The White House, after the congressional leaders have left his office. Kennedy to O''Donnell and others: "Oh, sure, we support you, Mister President. But it''s your decision, not ours, and if it goes wrong, we''ll knock your block off."'
     n: '[[w.odonnell-johnny-we-hardly-knew]], 372–73 (O''Donnell''s and Powers''s account). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Kennedy, O''Donnell.'
-    tags: [name:kennedy-john-f, name:odonnell-kenneth-p, polity:cuba]
+    tags: [name:kennedy-john-f, name:odonnell-kenneth-p, polity:cu]
   - id: cal.1962-10-22.missile-crisis-quarantine
     when: Oct. 22
     date: '1962-10-22'
@@ -6450,7 +6489,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives the delegation of the Yamaguchi prefecture council to abolish the Japan–U.S. "security treaty" and defend peace, led by Edamura Yōsaku.
     n: '[[w.chen-yi-nianpu]], 938. The words: 下午 (938). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-10-22T04:00Z
       - 1962-10-22T10:00Z
@@ -6514,7 +6553,7 @@ entries:
     place: moscow
     thread: missile-crisis-diplomacy
     c: 'Khrushchev''s reply: the quarantine a gross violation of the UN Charter and of freedom of navigation;{1} the arms in Cuba defensive.{2} Not to be published for the time being.{3}'
-    n: 'FRUS 1961–63, VI, doc. [61](https://history.state.gov/historicaldocuments/frus1961-63v06/d61). [[w.fursenko-one-hell-of-a]], 248; [[w.prezidium-tsk-kpss-1954]], III, 339–40, 345–46 (P 60/I, Oct. 23: the text approved, to go with the government''s statement through the American Ambassador; the letter: a "gross violation" of the UN Charter and of free navigation; the arms "exclusively" for defense; not its publication); [[w.lengxi-shinian-lunzhan-1956-1966]], 501 (Wu: Khrushchev''s reply of Oct. 23: no missile bases in Cuba, the blockade "piracy," which the Soviet Union would not obey). See [[cal.1962-10-16.missile-crisis]]. Made public: [[w.department-of-state-bulletin]], Nov. 19, 1973, 636–637. Names: Khrushchev.'
+    n: 'FRUS 1961–63, VI, doc. [61](https://history.state.gov/historicaldocuments/frus1961-63v06/d61). [[w.fursenko-one-hell-of-a]], 248; [[w.prezidium-tsk-kpss-1954]], III, 339–40, 345–46 (P 60/I, Oct. 23: the text approved, to go with the government''s statement through the American Ambassador; the letter: a "gross violation" of the UN Charter and of free navigation; the arms "exclusively" for defense; not its publication); [[w.lengxi-shinian-lunzhan-1956-1966]], 501 (Wu: Khrushchev''s reply of Oct. 23: no missile bases in Cuba, the blockade "piracy," which the Soviet Union would not obey). Made public: abroad, [[w.department-of-state-bulletin]], Nov. 19, 1973, 636–637; in China, [[w.lengxi-shinian-lunzhan-1956-1966]], 501 (1999; copyright page seen: no 内部 mark). See [[cal.1962-10-16.missile-crisis]]. Names: Khrushchev.'
     src:
       c: 0e57daee
       rows:
@@ -6937,7 +6976,7 @@ entries:
     also: [china]
     c: 'Zhongnanhai, the Juxiang Shuwu, 5 a.m. Mao Zedong calls Zhou Enlai and others together on settling the armed conflict on the border with India. Decided: a statement by the central government proposing an end to the conflict, renewed peaceful talks and a settlement of the boundary; Zhou to direct its drafting.'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 23, 1962. Made public: Check (2013 at the latest). See [[cal.1962-10-17.south-asia]]. Names: Mao Zedong, Zhou Enlai.'
-    tags: [name:mao-zedong, name:zhou-enlai, polity:prc, polity:india]
+    tags: [name:mao-zedong, name:zhou-enlai, polity:prc, polity:in]
   - id: cal.1962-10-23.south-asia-2
     when: Oct. 23
     date: '1962-10-23'
@@ -6946,7 +6985,7 @@ entries:
     thread: south-asia
     also: [china]
     c: After 10 p.m. Mao Zedong calls a second meeting; the government's statement discussed and adopted.
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 23, 1962. [[w.zhou-enlai-nianpu-1949]], II, 504 (Oct. 23, 1962: Zhou Enlai drafts the statement with Chen Yi, Wu Lengxi, Qiao Guanhua and Yao Zhen and consults Mao and the other Standing Committee members; meetings after 11 p.m., a foreign guest at 2 a.m., Mao''s at 5). Made public: Check (2013 at the latest). See [[cal.1962-10-23.south-asia]]. Names: Mao Zedong.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 23, 1962. [[w.zhou-enlai-nianpu-1949]], II, 504 (Oct. 23, 1962: Zhou Enlai drafts the statement with Chen Yi, Wu Lengxi, Qiao Guanhua and Yao Zhen and consults Mao and the other Standing Committee members; meetings after 11 p.m., a foreign guest at 2 a.m., Mao''s at 5). Made public: [[w.zhou-enlai-nianpu-1949]], II, 504 (1997; marking not seen). See [[cal.1962-10-23.south-asia]]. Names: Mao Zedong. Check: whether the meetings after 11 p.m. that the Zhou nianpu gives include Mao''s second meeting; if not, Made public: [[w.zedong-mao-zedong-nianpu]], V (2013; marking not seen).'
     tags: [name:mao-zedong, polity:prc]
   - id: cal.1962-10-23.missile-crisis-diplomacy
     when: Oct. 23
@@ -6954,14 +6993,16 @@ entries:
     place: moscow
     thread: missile-crisis-diplomacy
     also: [soviet-union]
+    follows:
+      - cal.1962-10-23.china-leadership
     c: 'Moscow.{1} The Soviet government''s statement on Kennedy''s address: the quarantine piracy, a step toward a world thermonuclear war; Cuba''s arms for its defense; all foreign troops to come home; the Security Council to be called. Approved by the Presidium that day, for the press.{2}'
-    n: 'P 60/I, Oct. 23, 1962, item 1, and *Zayavlenie Sovetskogo pravitel''stva* (the revised draft). [[w.prezidium-tsk-kpss-1954]], III, 339–45 (341: "Соединенные Штаты Америки делают шаг на пути к развязыванию мировой термоядерной войны" (the United States is taking a step toward unleashing a world thermonuclear war)); I, 1109 n.3 (the editors: published Oct. 23; "но если агрессоры развяжут войну, то Советский Союз нанесет самый мощный ответный удар" (but if the aggressors unleash war, the Soviet Union will strike the most powerful return blow); the defensive arms to go if all foreign bases go). [[w.yang-shangkun-riji]], II, 219 (Oct. 23, 1962; as noted at Peking: the Soviet Union rejects Kennedy''s demand, "but weakly"). See [[cal.1962-10-22.soviet-union]]. Check: the volume prints the revised draft (III, 340 n.д); the text as published not read. Names: Kennedy.'
+    n: 'P 60/I, Oct. 23, 1962, item 1, and *Zayavlenie Sovetskogo pravitel''stva* (the revised draft). [[w.prezidium-tsk-kpss-1954]], III, 339–45 (341: "Соединенные Штаты Америки делают шаг на пути к развязыванию мировой термоядерной войны" (the United States is taking a step toward unleashing a world thermonuclear war)); I, 1109 n.3 (the editors: published Oct. 23; "но если агрессоры развяжут войну, то Советский Союз нанесет самый мощный ответный удар" (but if the aggressors unleash war, the Soviet Union will strike the most powerful return blow); the defensive arms to go if all foreign bases go). [[w.yang-shangkun-riji]], II, 219 (Oct. 23, 1962; as noted at Peking: the Soviet Union rejects Kennedy''s demand, "but weakly"). The order: after [[cal.1962-10-23.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 219, its order on the page). See [[cal.1962-10-22.soviet-union]]. Check: the volume prints the revised draft (III, 340 n.д); the text as published not read. Names: Kennedy.'
     src:
       c: 3ba18da5
       rows:
         - 'w.prezidium-tsk-kpss-1954 III, 339–45: ?'
         - 'w.yang-shangkun-riji II, 219: 1'
-    tags: [name:kennedy-john-f, polity:ussr, polity:us, polity:cuba]
+    tags: [name:kennedy-john-f, polity:ussr, polity:us, polity:cu]
   - id: cal.1962-10-23.missile-crisis-anadyr
     when: Oct. 23
     date: '1962-10-23'
@@ -6969,7 +7010,7 @@ entries:
     also: [cuba]
     c: 'Khrushchev to Castro, by cable to Alekseyev for delivery at once, with Kennedy''s letter: the address a gross interference in Cuba''s affairs and a brazen provocation against the Soviet Union; the Soviet military in Cuba ordered to take measures and be in full readiness. Approved by the Presidium.'
     n: 'P 60/I, Oct. 23, 1962, item 3. [[w.prezidium-tsk-kpss-1954]], III, 346–47 (doc. 264.0.3); I, 1110 n.7. Made public: 2003. Names: Khrushchev, Castro, Kennedy, Alekseyev.'
-    tags: [name:alekseyev-aleksandr-i, name:khrushchev-nikita-s, name:castro-fidel, name:kennedy-john-f, polity:ussr, polity:cuba, polity:us]
+    tags: [name:alekseyev-aleksandr-i, name:khrushchev-nikita-s, name:castro-fidel, name:kennedy-john-f, polity:ussr, polity:cu, polity:us]
   - id: cal.1962-10-23.missile-crisis-diplomacy-2
     when: Oct. 23
     date: '1962-10-23'
@@ -6977,7 +7018,7 @@ entries:
     also: [europe-and-the-alliance]
     c: '5:45 to about 7 p.m. Acheson, with Dowling, briefs Adenauer: an air strike on the missile sites, 3,000 to 4,000 Russians killed; then the airfields and SAM sites, 10,000 to 15,000 Cubans; then a landing of 75,000 to 100,000; the President chose the blockade. Adenauer: unrest could be stirred up inside Cuba; no conflict if the West stands firm.'
     n: '*Gespräch des Bundeskanzlers Adenauer mit dem Sonderberater des amerikanischen Präsidenten, Acheson* (Weber''s record, Oct. 30). [[w.akten-zur-auswartigen-politik]], III, 1762–66 (Dok. 409). To check: FRUS 1961–63, American Republics; Cuba 1961–1962; Cuban Missile Crisis and Aftermath, Microfiche Supplement, doc. 378 (cited by [[w.akten-zur-auswartigen-politik]], III, 1762 n.2). See [[cal.1962-10-22.missile-crisis-22]]. Names: Acheson, Dowling, Adenauer.'
-    tags: [name:acheson-dean-g, name:dowling-walter-c, name:adenauer-konrad, polity:us, polity:frg, polity:cuba, polity:ussr]
+    tags: [name:acheson-dean-g, name:dowling-walter-c, name:adenauer-konrad, polity:us, polity:de, polity:cu, polity:ussr]
     time_range:
       - 1962-10-23T16:45Z
       - 1962-10-23T18:00Z
@@ -6988,7 +7029,7 @@ entries:
     thread: missile-crisis-diplomacy
     c: 'Adenauer to Kennedy, by letter: "aus voller Überzeugung" (from full conviction) for the President''s "große, umfassende Aktion" (great, comprehensive action) against the Soviet missile sites in Cuba.'
     n: '[[w.akten-zur-auswartigen-politik]], III, 1903 n.3. To check: [[w.adenauer-briefe-1961-1963]], 176 (cited by [[w.akten-zur-auswartigen-politik]], III, 1903 n.3). Names: Adenauer, Kennedy.'
-    tags: [name:adenauer-konrad, name:kennedy-john-f, polity:frg, polity:us, polity:cuba]
+    tags: [name:adenauer-konrad, name:kennedy-john-f, polity:de, polity:us, polity:cu]
   - id: cal.1962-10-23.missile-crisis-diplomacy-4
     when: Oct. 23
     date: '1962-10-23'
@@ -7008,7 +7049,7 @@ entries:
     thread: missile-crisis-diplomacy
     c: London, late into the night. Macmillan's messages, each drafted apart, to de Gaulle, Adenauer and Fanfani; to Diefenbaker, Menzies and Holyoake; to Nehru and Ayub; and to Nehru a personal one on his war with China.
     n: '[[w.macmillan-diaries]], 511 (Canada "has already got cold feet"; India given ammunition and light arms). Names: Macmillan, de Gaulle, Adenauer, Fanfani, Diefenbaker, Menzies, Holyoake, Nehru, Ayub Khan.'
-    tags: [name:macmillan-harold, name:de-gaulle-charles, name:adenauer-konrad, name:fanfani-amintore, name:diefenbaker-john-g, name:menzies-robert-g, name:holyoake-keith, name:nehru-jawaharlal, name:ayub-khan-mohammad, polity:uk, polity:fr, polity:frg, polity:italy, polity:canada, polity:australia, polity:nz, polity:india, polity:pakistan, polity:prc]
+    tags: [name:macmillan-harold, name:de-gaulle-charles, name:adenauer-konrad, name:fanfani-amintore, name:diefenbaker-john-g, name:menzies-robert-g, name:holyoake-keith, name:nehru-jawaharlal, name:ayub-khan-mohammad, polity:uk, polity:fr, polity:de, polity:it, polity:ca, polity:au, polity:nz, polity:in, polity:pk, polity:prc]
   - id: cal.1962-10-23.european-community
     when: Oct. 23
     date: '1962-10-23'
@@ -7017,7 +7058,7 @@ entries:
     also: [missile-crisis-diplomacy]
     c: 'Brussels, the EEC''s foreign ministers in consultation, Piccioni in the chair. Cuba first: understanding for the American stand; firmness against the Soviet threat. Schröder on his talks with Kennedy and Rusk; in the afternoon, on Bonn''s recognition of the new government in Yemen, Piccioni and the French minister favorable, Paris to wait.'
     n: 'Jansen''s circular of Oct. 24, 1962, Fernschreiben Nr. 3674 Plurex, sent Oct. 25. [[w.akten-zur-auswartigen-politik]], III, 1779 (Dok. 414). See [[cal.1962-10-17.berlin-and-vienna]]. Names: Piccioni, Schröder, Kennedy, Rusk.'
-    tags: [name:piccioni-attilio, name:schroder-gerhard, name:kennedy-john-f, name:rusk-dean, polity:frg, polity:italy, polity:fr, polity:us, polity:ussr, polity:yemen]
+    tags: [name:piccioni-attilio, name:schroder-gerhard, name:kennedy-john-f, name:rusk-dean, polity:de, polity:it, polity:fr, polity:us, polity:ussr, polity:ye]
   - id: cal.1962-10-23.missile-crisis-quarantine-2
     when: Oct. 23
     date: '1962-10-23'
@@ -7027,7 +7068,7 @@ entries:
       - cal.1962-10-23.missile-crisis-15
     c: 'The White House, after the evening meeting, in Kennedy''s office with Robert Kennedy, Sorensen and O''Donnell, on the rash actions that start wars. Kennedy, who had lately read Tuchman''s The Guns of August, quotes the German Chancellor asked how the war began: "Ah, if we only knew." "I wish we could send a copy of that book to every Navy officer on every Navy ship right now. But they probably wouldn''t read it."'
     n: '[[w.odonnell-johnny-we-hardly-knew]], 375 (O''Donnell''s and Powers''s account). See [[cal.1962-10-23.missile-crisis-15]]. Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Kennedy, Robert Kennedy, Sorensen, O''Donnell.'
-    tags: [name:kennedy-john-f, name:kennedy-robert-f, name:sorensen-theodore-c, name:odonnell-kenneth-p, polity:cuba]
+    tags: [name:kennedy-john-f, name:kennedy-robert-f, name:sorensen-theodore-c, name:odonnell-kenneth-p, polity:cu]
   - id: cal.1962-10-23.press-and-broadcasting
     when: Oct. 23
     date: '1962-10-23'
@@ -7101,7 +7142,7 @@ entries:
     also: [china-propaganda]
     c: Chen Yi 陈毅 receives *Yuemi'er A'ermansu'er* 约米尔·阿尔曼苏尔, professor of letters at the University of São Paulo, and the Uruguayan writer and critic *Anhe'er Lama* 安赫尔·拉马.
     n: '[[w.chen-yi-nianpu]], 938. The words: 下午 (938). Names: Chen Yi.'
-    tags: [polity:prc, polity:brazil, polity:uruguay, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:br, polity:uy, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-10-23T04:00Z
       - 1962-10-23T10:00Z
@@ -7121,7 +7162,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 gives a banquet for the Polish–Chinese Friendship Association delegation led by *Yang Kelaiha* 扬·克莱哈.
     n: '[[w.chen-yi-nianpu]], 938–939. See [[cal.1962-10-03.china-leadership-7]]. The words: 晚上 (938–939). Names: Chen Yi.'
-    tags: [polity:prc, polity:poland, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:pl, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-10-23T11:00Z
       - 1962-10-23T14:00Z
@@ -7420,14 +7461,17 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 504: ?'
         - 'w.lengxi-shinian-lunzhan-1956-1966 498–499: 1, 2, 3'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 249: 1, 2, 3, 4'
-    tags: [name:nehru-jawaharlal, polity:prc, polity:india]
+    tags: [name:nehru-jawaharlal, polity:prc, polity:in]
   - id: cal.1962-10-24.south-asia-3
     when: Oct. 24
     date: '1962-10-24'
     thread: south-asia
     also: [china]
+    follows:
+      - cal.1962-10-24.china-leadership
+      - cal.1962-10-24.south-asia
     c: 'Zhou Enlai to Nehru, by letter: a call to respond positively ("积极响应") to the government''s proposals.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 24, 1962 ("同时"). [[w.jian-zhou-enlai]], 481 (Zhou "extremely pained" by the clashes; the three proposals restated; not the call to respond); [[w.zhou-enlai-nianpu-1949]], II, 505 (Oct. 24, 1962: Zhou Enlai to Nehru, pained by the conflict, to look forward and turn the situation, the three proposals restated; no words of "respond positively" in the nianpu); [[w.zhou-enlai-waijiao-huodong]], 338 (Oct. 24, 1962); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 249 (Oct. 24, 1962; the same day Zhou writes to Prime Minister Nehru, hoping the Indian government will respond positively to the three proposals); [[w.macfarquhar-origins-of-the-cultural]], III, 310 (in his first letter Zhou presses Nehru in measured language to come to the conference table, without putting his name to the Chinese propaganda allegation that India had attacked first; Zhou also woos the leaders of the Afro-Asian non-aligned movement). To check: the letter''s text; [[w.maxwell-indias-china-war]], 405 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 310 n.75a); [[w.whiting-chinese-calculus-of-deterrence]], 123–4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 310 n.75b). See [[cal.1962-10-24.south-asia]]. Names: Zhou Enlai, Nehru.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 24, 1962 ("同时"). [[w.jian-zhou-enlai]], 481 (Zhou "extremely pained" by the clashes; the three proposals restated; not the call to respond); [[w.zhou-enlai-nianpu-1949]], II, 505 (Oct. 24, 1962: Zhou Enlai to Nehru, pained by the conflict, to look forward and turn the situation, the three proposals restated; no words of "respond positively" in the nianpu); [[w.zhou-enlai-waijiao-huodong]], 338 (Oct. 24, 1962); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 249 (Oct. 24, 1962; the same day Zhou writes to Prime Minister Nehru, hoping the Indian government will respond positively to the three proposals); [[w.macfarquhar-origins-of-the-cultural]], III, 310 (in his first letter Zhou presses Nehru in measured language to come to the conference table, without putting his name to the Chinese propaganda allegation that India had attacked first; Zhou also woos the leaders of the Afro-Asian non-aligned movement). The order: after [[cal.1962-10-24.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 338, its order on the page). The order: after [[cal.1962-10-24.south-asia]], the printed order ([[w.zhou-enlai-nianpu-1949]], II, 504–505, the statement first, then the letter) and the letter''s own words, which "again" (再次) set out the statement''s three proposals. To check: the letter''s text; [[w.maxwell-indias-china-war]], 405 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 310 n.75a); [[w.whiting-chinese-calculus-of-deterrence]], 123–4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 310 n.75b). See [[cal.1962-10-24.south-asia]]. Names: Zhou Enlai, Nehru.'
     src:
       c: ef4a42c0
       rows:
@@ -7439,7 +7483,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 310: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 310 n.75a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 310 n.75b: 1'
-    tags: [name:zhou-enlai, name:nehru-jawaharlal, polity:prc, polity:india]
+    tags: [name:zhou-enlai, name:nehru-jawaharlal, polity:prc, polity:in]
   - id: cal.1962-10-24.south-asia-2
     when: Oct. 24
     date: '1962-10-24'
@@ -7449,7 +7493,7 @@ entries:
       - cal.1962-10-24.south-asia
     c: 'The PLA''s General Staff, to accord with the government''s statement: the frontier forces to stop the pursuit, not yet to cross the Tawang river (达旺河), and to concentrate north of it to await orders.'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 24, 1962. Made public: Check (2013 at the latest). See [[cal.1962-10-24.south-asia]].'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-24.missile-crisis-diplomacy
     when: Oct. 24
     date: '1962-10-24'
@@ -7459,7 +7503,7 @@ entries:
       - cal.1962-10-24.missile-crisis-4
     c: 'Kennedy and Macmillan by telephone, 11 p.m. London, Home and Caccia with Macmillan. Kennedy: "Should he take out Cuba." Macmillan to think and answer. U Thant''s intervention "giving the show away": Khrushchev could accept an unpoliced truce, Kennedy could not.'
     n: '[[w.macmillan-diaries]], 511–12. See [[cal.1962-10-24.missile-crisis-4]]. Names: Kennedy, Macmillan, Douglas-Home, Caccia, U Thant, Khrushchev.'
-    tags: [name:kennedy-john-f, name:macmillan-harold, name:douglas-home-alec, name:caccia-harold-a, name:u-thant, name:khrushchev-nikita-s, polity:uk, polity:us, polity:cuba, name:home-alec-douglas]
+    tags: [name:kennedy-john-f, name:macmillan-harold, name:douglas-home-alec, name:caccia-harold-a, name:u-thant, name:khrushchev-nikita-s, polity:uk, polity:us, polity:cu, name:home-alec-douglas]
   - id: cal.1962-10-24.missile-crisis-diplomacy-2
     when: Oct. 24
     date: '1962-10-24'
@@ -7467,7 +7511,7 @@ entries:
     also: [europe-and-the-alliance]
     c: 'Adenauer to Steel, the British Ambassador, of his briefing by Dowling "und einem Herrn Smith von der CIA" (and a Mr. Smith of the CIA): "sehr beeindruckt von der großen Gefahr" (much impressed by the great danger) the United States was in; he could not see how it went unnoticed so long; Khrushchev wanted no "Fischereigeschäft" (fishing business) with Castro.'
     n: '[[w.akten-zur-auswartigen-politik]], III, 1765 n.9 (the editors'' quotation). To check: the record, Stiftung Bundeskanzler-Adenauer-Haus, Bestand III/61 (cited by [[w.akten-zur-auswartigen-politik]], III, 1765 n.9). See [[cal.1962-10-22.missile-crisis-diplomacy-4]]. Names: Adenauer, Steel, Dowling, Khrushchev, Castro.'
-    tags: [name:adenauer-konrad, name:steel-christopher-e, name:dowling-walter-c, name:khrushchev-nikita-s, name:castro-fidel, polity:frg, polity:uk, polity:us, polity:cuba]
+    tags: [name:adenauer-konrad, name:steel-christopher-e, name:dowling-walter-c, name:khrushchev-nikita-s, name:castro-fidel, polity:de, polity:uk, polity:us, polity:cu]
   - id: cal.1962-10-24.missile-crisis-diplomacy-3
     when: Oct. 24
     date: '1962-10-24'
@@ -7538,7 +7582,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 505: ?'
         - 'w.zhou-enlai-waijiao-huodong 338: 1'
-    tags: [polity:prc, polity:uar, polity:india, name:zhou-enlai, name:nasser-gamal-abdel, vis:only:prc+uar, name:zakaria-adli-imam]
+    tags: [polity:prc, polity:uar, polity:in, name:zhou-enlai, name:nasser-gamal-abdel, vis:only:prc+uar, name:zakaria-adli-imam]
     time_zone: Asia/Shanghai
   - id: cal.1962-10-24.china-leadership-2
     when: Oct. 24
@@ -7561,8 +7605,10 @@ entries:
     date: '1962-10-24'
     thread: china-center
     also: [comecon]
+    follows:
+      - cal.1962-10-24.china-leadership-2
     c: Hu Yaobang 胡耀邦 with Yang Shangkun 杨尚昆 on his impressions of Albania 阿尔巴尼亚.
-    n: '[[w.yang-shangkun-riji]], II, 219 (Oct. 24, 1962). The words: 下午 (II, 219). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Hu Yaobang, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 219 (Oct. 24, 1962). The words: 下午 (II, 219). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-10-24.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 219, its order on the page). Names: Hu Yaobang, Yang Shangkun.'
     src:
       c: e7bd086a
       rows:
@@ -7596,7 +7642,7 @@ entries:
     also: [laos]
     c: Chen Yi 陈毅 at the airport meets Prince Souphanouvong, Deputy Prime Minister of the Lao provisional government, in Peking 北京 on his way home from the Soviet Union.
     n: '[[w.chen-yi-nianpu]], 939. The words: 下午 (939). Names: Chen Yi, Souphanouvong.'
-    tags: [polity:prc, polity:laos, name:chen-yi, name:souphanouvong, ok:fields-place]
+    tags: [polity:prc, polity:la, name:chen-yi, name:souphanouvong, ok:fields-place]
     time_range:
       - 1962-10-24T04:00Z
       - 1962-10-24T10:00Z
@@ -7928,7 +7974,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 314 n.98c: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 314 n.99a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 314 n.99b: 1'
-    tags: [polity:ussr, polity:prc, polity:india]
+    tags: [polity:ussr, polity:prc, polity:in]
   - id: cal.1962-10-25.missile-crisis-diplomacy-2
     when: Oct. 25
     date: '1962-10-25'
@@ -7971,7 +8017,7 @@ entries:
     part_of: cal.1962-10-25.soviet-union-leadership
     c: 'The Presidium''s instructions to Zorin on the Ghana–UAR draft in the Security Council: abstain if it will pass without the Soviet vote, else vote for it; in explaining the vote, call the resolution insufficient. Mikoyan, in the discussion, for voting "for."'
     n: 'P 61/II, Oct. 25, 1962, and the instructions. [[w.prezidium-tsk-kpss-1954]], III, 360–61 (docs. 265.2, 265.2.1); I, 620 (Malin''s notes: Mikoyan; "Т. Зорин правильно предлагает" (Comrade Zorin proposes rightly)). See [[cal.1962-10-25.missile-crisis]]. Made public: 2003. Names: Zorin, Mikoyan.'
-    tags: [name:zorin-valerian, name:mikoyan-anastas, polity:ussr, polity:ghana, polity:uar]
+    tags: [name:zorin-valerian, name:mikoyan-anastas, polity:ussr, polity:gh, polity:uar]
   - id: cal.1962-10-25.missile-crisis-11
     when: Oct. 25
     date: '1962-10-25'
@@ -8003,8 +8049,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [korea, china-foreign]
+    follows:
+      - cal.1962-10-25.china-leadership-5
     c: Peking Hotel. Zhou Enlai attends the banquet given by the DPRK Embassy's chargé d'affaires, Jong Bong-gu, for the 12th anniversary of the Chinese People's Volunteers' entry into the Korean War.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 338 (Oct. 25, 1962; 晚上); [[w.chen-yi-nianpu]], 939 (Oct. 25, 1962, evening; Chen Yi at the banquet of 郑凤珪, the DPRK chargé, at the Peking Hotel for the twelfth anniversary of the Volunteers'' going to Korea); [[w.peng-zhen-nianpu-1902]], IV, 222 (Oct. 25, 1962, evening; Peng Zhen at the banquet given at the Peking Hotel by the Korean Embassy''s chargé d''affaires, Jong Bong-gu, for the twelfth anniversary of the Volunteers'' entry into the war). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 338 (Oct. 25, 1962; 晚上); [[w.chen-yi-nianpu]], 939 (Oct. 25, 1962, evening; Chen Yi at the banquet of 郑凤珪, the DPRK chargé, at the Peking Hotel for the twelfth anniversary of the Volunteers'' going to Korea); [[w.peng-zhen-nianpu-1902]], IV, 222 (Oct. 25, 1962, evening; Peng Zhen at the banquet given at the Peking Hotel by the Korean Embassy''s chargé d''affaires, Jong Bong-gu, for the twelfth anniversary of the Volunteers'' entry into the war). The order: after [[cal.1962-10-25.china-leadership-5]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 221–222, its order on the page). Names: Zhou Enlai.'
     src:
       c: 4626b451
       rows:
@@ -8068,7 +8116,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives *Lijiaduo Bosasi Axiniejia* 里加多·波萨斯·阿西涅加, head of the Mexican cultural delegation and president of the Mexico–China Friendship Association, and his wife.
     n: '[[w.chen-yi-nianpu]], 939. The words: 下午 (939). Names: Chen Yi.'
-    tags: [polity:prc, polity:mexico, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:mx, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-10-25T04:00Z
       - 1962-10-25T10:00Z
@@ -8250,7 +8298,7 @@ entries:
       c: 0e46ce5a
       rows:
         - 'w.fursenko-khrushchevs-cold-war 490: all'
-    tags: [name:castro-fidel, name:khrushchev-nikita-s, vis:only:ussr+cuba]
+    tags: [name:castro-fidel, name:khrushchev-nikita-s, vis:only:ussr+cu]
     time_range:
       - 1962-10-26T23:00Z
       - 1962-10-27T11:00Z
@@ -8275,7 +8323,7 @@ entries:
     thread: south-asia
     also: [china]
     c: 'The afternoon.{1} B. K. Nehru, India''s Ambassador, gives Kennedy the Prime Minister''s letter on the Chinese attack: India confident it "shall have your sympathy and support."{2} Kennedy: he will reply at once, full sympathy and support, help within American capabilities.{3} By Sorensen''s account he adds, unofficially, that Nehru should make Khrushchev "put up or shut up" on the MIGs promised.{4}'
-    n: '[FRUS 1961–63, XIX: South Asia, doc. 182](https://history.state.gov/historicaldocuments/frus1961-63v19/d182), Washington to New Delhi, Oct. 27. [[w.sorensen-kennedy]], 663 (the first of some fifteen letters in six months; the Ambassador on "support" rather than "military assistance"). See [[cal.1962-10-20.india-and-china]]. Names: Jawaharlal Nehru, Khrushchev, Kennedy.'
+    n: '[FRUS 1961–63, XIX: South Asia, doc. 182](https://history.state.gov/historicaldocuments/frus1961-63v19/d182), Washington to New Delhi, Oct. 27. [[w.sorensen-kennedy]], 663 (the first of some fifteen letters in six months; the Ambassador on "support" rather than "military assistance"). Made public: [[w.sorensen-kennedy]], 663 (1965). See [[cal.1962-10-20.india-and-china]]. Names: Jawaharlal Nehru, Khrushchev, Kennedy.'
     src:
       c: 431c0365
       rows:
@@ -8415,14 +8463,14 @@ entries:
     also: [berlin-and-vienna]
     c: 'Schröder''s office, 3 p.m. Smirnov, the Soviet Ambassador, hands Schröder his government''s statement and asks Bonn to condemn the American aggression and use its influence with its allies. Schröder: the evidence shows Cuba made an offensive base, missiles of 1,800 to 3,700 km; peace threatened in Berlin too, where the Soviets are leaving the four powers'' footing.'
     n: '*Gespräch des Bundesministers Schröder mit dem sowjetischen Botschafter Smirnow* (Reinkemeyer present). [[w.akten-zur-auswartigen-politik]], III, 1782–84 (Dok. 415). See [[cal.1962-10-23.missile-crisis-diplomacy]]. Names: Smirnov, Schröder. Check: the record has the statement "vom 24. Oktober"; the editors, of Oct. 23 (1782 n.3).'
-    tags: [name:smirnov-andrei-a, name:schroder-gerhard, polity:frg, polity:ussr, polity:us, polity:cuba]
+    tags: [name:smirnov-andrei-a, name:schroder-gerhard, polity:de, polity:ussr, polity:us, polity:cu]
   - id: cal.1962-10-26.europe-and-the-alliance
     when: Oct. 26
     date: '1962-10-26'
     thread: europe-and-the-alliance
     c: '*Der Spiegel*''s offices searched under the Federal Court''s orders; several of its staff provisionally arrested.'
     n: '[[w.akten-zur-auswartigen-politik]], III, 1768 n.11 (the Federal Prosecutor''s application of Oct. 22; the warrants of Oct. 23 against Augstein and Ahlers; Augstein gives himself up Oct. 27; Ahlers held in Spain). See [[cal.1962-10-10.europe-and-the-alliance]].'
-    tags: [polity:frg]
+    tags: [polity:de]
   - id: cal.1962-10-26.europe-and-the-alliance-2
     when: Oct. 26
     date: '1962-10-26'
@@ -8440,13 +8488,13 @@ entries:
     thread: china
     also: [south-asia]
     c: 'Zhou Enlai to Nasser and other leaders of Asian and African countries: the border dispute''s course and the conflict''s causes; China not using force to take territory but pushed into a war of self-defense;{1} its aim still talks and a peaceful settlement.{2}'
-    n: '[[w.jian-zhou-enlai]], 485 ("immediately after the war began"; letters to the leaders of dozens of countries); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 249–250 (Oct. 26, 1962; Liu Shaoqi and Zhou each send letters or cables to the leaders of 13 Asian and African countries, among them Ceylon, Cambodia and Ghana, hoping they will help bring about the three proposals of the Oct. 24 statement for a peaceful settlement of the boundary question). Made public: Check. To check: Zhou to President Nasser and other leaders of Asian and African countries, Oct. 26, 1962, 107-00528-11, Chinese Foreign Ministry Archive (cited by [[w.jian-zhou-enlai]], 485 n.95). Names: Zhou Enlai, Nasser. Check: the day (Chen''s text dates none; his note dates this letter Oct. 26).'
+    n: '[[w.jian-zhou-enlai]], 485 ("immediately after the war began"; letters to the leaders of dozens of countries); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 249–250 (Oct. 26, 1962; Liu Shaoqi and Zhou each send letters or cables to the leaders of 13 Asian and African countries, among them Ceylon, Cambodia and Ghana, hoping they will help bring about the three proposals of the Oct. 24 statement for a peaceful settlement of the boundary question). Made public: [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 249–250 (2001; the copyright page read, no marking). To check: Zhou to President Nasser and other leaders of Asian and African countries, Oct. 26, 1962, 107-00528-11, Chinese Foreign Ministry Archive (cited by [[w.jian-zhou-enlai]], 485 n.95). Names: Zhou Enlai, Nasser. Check: the day (Chen''s text dates none; his note dates this letter Oct. 26). Check: whether the letters named there, to the leaders of 13 Asian and African countries, include the one to Nasser.'
     src:
       c: 0cbb6b4f
       rows:
         - 'w.jian-zhou-enlai 485: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 249–250: 2'
-    tags: [name:zhou-enlai, name:nasser-gamal-abdel, polity:prc, polity:uar, polity:india]
+    tags: [name:zhou-enlai, name:nasser-gamal-abdel, polity:prc, polity:uar, polity:in]
   - id: cal.1962-10-26.missile-crisis-diplomacy-2
     when: Oct. 26
     date: '1962-10-26'
@@ -8461,7 +8509,7 @@ entries:
       rows:
         - 'w.odonnell-johnny-we-hardly-knew 379–80: ?'
         - 'w.salinger-with-kennedy 274–75: 2, 5'
-    tags: [name:rusk-dean, name:scali-john-a, name:salinger-pierre, name:kennedy-john-f, name:odonnell-kenneth-p, polity:ussr, polity:cuba]
+    tags: [name:rusk-dean, name:scali-john-a, name:salinger-pierre, name:kennedy-john-f, name:odonnell-kenneth-p, polity:ussr, polity:cu]
     variants:
       - unit: '4'
         witness: w.salinger-with-kennedy
@@ -8542,7 +8590,7 @@ entries:
     also: [missile-crisis-diplomacy]
     c: '*Leixinuo Peideluosu A''erdama* 雷希诺·佩德罗苏·阿尔达玛, the Cuban chargé d''affaires, sends Chen Yi 陈毅 a note on the American blockade of Cuba.'
     n: '[[w.chen-yi-nianpu]], 939. Names: Chen Yi.'
-    tags: [polity:prc, polity:cuba, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:cu, name:chen-yi, ok:fields-place]
   - id: cal.1962-10-26.china-leadership-3
     when: Oct. 26
     date: '1962-10-26'
@@ -8700,6 +8748,7 @@ entries:
     date: '1962-10-27'
     time: 1962-10-27T06:00Z
     time_approx: true
+    place: moscow
     thread: soviet-union
     also: [missile-crisis]
     c: 'Moscow, just after 9 a.m., Pliyev''s flash cable: an American strike expected that night or at dawn;{1} Castro has ordered his air defense to fire;{2} "in the event of a U.S. air attack on our installations, we will employ all available means of air defense." Malinovsky, 11 a.m.: "I propose to confirm."{3}'
@@ -8710,7 +8759,7 @@ entries:
         - 'w.fursenko-one-hell-of-a 271–72: 1, 2, 3'
         - 'via w.fursenko-one-hell-of-a 271 n.55: 1, 2, 3'
         - 'w.mcnamara-in-retrospect appendix at n.2: 1'
-    tags: [name:castro-fidel, name:malinovsky-rodion-y, vis:only:ussr, vis:only:ussr+cuba@2]
+    tags: [name:castro-fidel, name:malinovsky-rodion-y, vis:only:ussr, vis:only:ussr+cu@2]
   - id: cal.1962-10-27.missile-crisis-6
     when: Oct. 27
     date: '1962-10-27'
@@ -8743,7 +8792,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 491: all'
         - 'via x.2006.kcw-p491-ulbricht: all'
-    tags: [name:khrushchev-nikita-s, name:ulbricht-walter, vis:only:ussr+gdr]
+    tags: [name:khrushchev-nikita-s, name:ulbricht-walter, vis:only:ussr+ddr]
     time_range:
       - 1962-10-27T06:00Z
       - 1962-10-27T14:00Z
@@ -8965,7 +9014,7 @@ entries:
       rows:
         - 'w.prezidium-tsk-kpss-1954 I, 622–23: ?'
         - 'w.prezidium-tsk-kpss-1954 I, 623: 4'
-    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:malinovsky-rodion-y, name:gromyko-andrei, polity:ussr, polity:us, polity:turkey, polity:pakistan, polity:cuba, name:brezhnev-leonid, name:kozlov-frol-r, name:ponomarev-boris-n, name:grechko-andrei-a, name:kosygin-aleksei, name:suslov-mikhail-a]
+    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:malinovsky-rodion-y, name:gromyko-andrei, polity:ussr, polity:us, polity:tr, polity:pk, polity:cu, name:brezhnev-leonid, name:kozlov-frol-r, name:ponomarev-boris-n, name:grechko-andrei-a, name:kosygin-aleksei, name:suslov-mikhail-a]
   - id: cal.1962-10-27.missile-crisis-anadyr
     when: Oct. 27
     date: '1962-10-27'
@@ -8974,7 +9023,7 @@ entries:
     also: [soviet-union]
     c: 'Moscow to Pliyev ("Pavlov"), by cipher cable over "Director": "применять ядерное оружие из ракет, ФКР, Луна и с самолетов без санкции из Москвы запрещается" (the use of nuclear weapons from missiles, cruise missiles, Lunas and aircraft without Moscow''s sanction is forbidden), "categorically" confirmed.'
     n: 'APRF, f. 3, op. 65, d. 906, l. 2 (a copy), approved with Pavlov''s instructions by P 63/IX, Oct. 28. [[w.prezidium-tsk-kpss-1954]], III, 390 (doc. 268.8.1); I, 1112 n.3 (the editors: after the U-2 was shot down, Khrushchev''s cable to Pliyev forbidding the missiles'' use). See [[cal.1962-10-27.soviet-union]]. Made public: 2008. Names: Pliyev.'
-    tags: [name:pliyev-issa-a, polity:ussr, polity:cuba]
+    tags: [name:pliyev-issa-a, polity:ussr, polity:cu]
   - id: cal.1962-10-27.missile-crisis-excomm-3
     when: Oct. 27
     date: '1962-10-27'
@@ -8982,7 +9031,7 @@ entries:
     thread: missile-crisis-excomm
     c: 'The White House, Saturday, the Rose Garden, after the word that Major Anderson''s U-2 had been shot down. Kennedy walks out to restrain his irritation; O''Donnell follows. By O''Donnell, Kennedy is "not so much upset by Khrushchev''s change in attitude as exasperated because the Jupiter missiles were still in Turkey." Kennedy: "Just to set the record straight, will you find out when was the last time I asked to have those damned missiles taken out of Turkey? Not the first five times I asked for their removal, just the date of the last time." O''Donnell has Bromley Smith check the file: the order was in August.'
     n: '[[w.odonnell-johnny-we-hardly-knew]], 382 (O''Donnell''s and Powers''s account). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Kennedy, Khrushchev, O''Donnell, Bromley Smith.'
-    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:odonnell-kenneth-p, polity:ussr, polity:cuba, polity:turkey, name:smith-bromley-k]
+    tags: [name:kennedy-john-f, name:khrushchev-nikita-s, name:odonnell-kenneth-p, polity:ussr, polity:cu, polity:tr, name:smith-bromley-k]
   - id: cal.1962-10-27.missile-crisis-excomm-4
     when: Oct. 27
     date: '1962-10-27'
@@ -8992,7 +9041,7 @@ entries:
       - cal.1962-10-27.governors
     c: 'Washington, the Sans Souci, lunch, after the morning ExComm meeting at which Kennedy asked McNamara to sound out NATO on trading the Jupiters. O''Donnell to Robert Kennedy: "Your brother will be making a terrible mistake if he pulls those missiles out of Turkey right now. Everybody in Western Europe will turn against us. And there''s no need of it." Robert Kennedy: "You''re right. Let''s eat up quickly, and get back there and talk to him."'
     n: '[[w.odonnell-johnny-we-hardly-knew]], 384 (O''Donnell''s and Powers''s account). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: O''Donnell, Robert Kennedy, Kennedy, McNamara.'
-    tags: [name:odonnell-kenneth-p, name:kennedy-robert-f, name:kennedy-john-f, name:mcnamara-robert-s, polity:cuba, polity:turkey]
+    tags: [name:odonnell-kenneth-p, name:kennedy-robert-f, name:kennedy-john-f, name:mcnamara-robert-s, polity:cu, polity:tr]
   - id: cal.1962-10-27.missile-crisis-excomm-5
     when: Oct. 27
     date: '1962-10-27'
@@ -9002,7 +9051,7 @@ entries:
       - cal.1962-10-27.missile-crisis-excomm-4
     c: 'The White House, the mansion, lunch, after Kennedy''s swim. Robert Kennedy and O''Donnell tell him their talk at the Sans Souci against taking the missiles out of Turkey. Kennedy: "Relax. You fellows ought to know me better than that. I have no intention of taking those missiles out of Turkey. The only reason I asked McNamara to talk to the NATO people about it was because I was wondering what they would say."'
     n: '[[w.odonnell-johnny-we-hardly-knew]], 384 (O''Donnell''s and Powers''s account). Made public: [[w.odonnell-johnny-we-hardly-knew]] (1972). Names: Robert Kennedy, O''Donnell, Kennedy, McNamara.'
-    tags: [name:kennedy-robert-f, name:odonnell-kenneth-p, name:kennedy-john-f, name:mcnamara-robert-s, polity:cuba, polity:turkey]
+    tags: [name:kennedy-robert-f, name:odonnell-kenneth-p, name:kennedy-john-f, name:mcnamara-robert-s, polity:cu, polity:tr]
   - id: cal.1962-10-27.press-and-broadcasting
     when: Oct. 27
     date: '1962-10-27'
@@ -9043,7 +9092,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 506: ?'
         - 'w.zhou-enlai-waijiao-huodong 338: 1'
-    tags: [polity:prc, polity:uar, polity:india, polity:burma, name:zhou-enlai, name:nasser-gamal-abdel, name:ne-win, vis:only:prc+uar, name:zakaria-adli-imam]
+    tags: [polity:prc, polity:uar, polity:in, polity:bu, name:zhou-enlai, name:nasser-gamal-abdel, name:ne-win, vis:only:prc+uar, name:zakaria-adli-imam]
     time_zone: Asia/Shanghai
   - id: cal.1962-10-27.china-leadership-3
     when: Oct. 27
@@ -9075,14 +9124,14 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 310 n.76d: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 310 n.76e: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 310 n.76f: all'
-    tags: [polity:prc, polity:india, name:mao-zedong, name:nehru-jawaharlal]
+    tags: [polity:prc, polity:in, name:mao-zedong, name:nehru-jawaharlal]
   - id: cal.1962-10-27.china-leadership-4
     when: Oct. 27
     date: '1962-10-27'
     thread: china-foreign
     c: Chen Yi 陈毅 receives the Japanese philosophers "Shanqi Qian" 山崎谦, "Size Hengxin" 寺泽恒信 and "Gaotian Qiu" 高田求, and Mrs. Yamazaki.
     n: '[[w.chen-yi-nianpu]], 939. The words: 下午 (939). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-10-27T04:00Z
       - 1962-10-27T10:00Z
@@ -9351,7 +9400,7 @@ entries:
         - 'via w.fursenko-one-hell-of-a 291 n.3: all'
         - 'w.prezidium-tsk-kpss-1954 III, 384–85: all'
         - 'via x.1962-10-28.instructions-to-alekseyev-protocol-63: all'
-    tags: [name:castro-fidel, name:scali-john-a, name:kennedy-john-f, vis:only:ussr+cuba]
+    tags: [name:castro-fidel, name:scali-john-a, name:kennedy-john-f, vis:only:ussr+cu]
     time_range:
       - 1962-10-28T06:00Z
       - 1962-10-28T14:00Z
@@ -9501,12 +9550,15 @@ entries:
     follows:
       - cal.1962-10-28.missile-crisis
     c: 'That night. Kennedy, remembering Lincoln shot at Ford''s Theatre after Appomattox, to his brother: "This is the night I should go to the theater." Robert Kennedy: "If you go, I want to go with you";{1} he had seen Johnson make no contribution in all the meetings; after them Johnson would "whine and complain about our being weak," and on Saturday night said people felt they were backing down, with no specifics. By Robert Kennedy''s memorandum of Nov. 15.{2} Kennedy to Powers: "Thank God for Bobby."{3}'
-    n: '[[w.schlesinger-robert-kennedy-and-his]], 525 & n.* (the theater; Johnson in the meetings); [[w.thomas-robert-kennedy]], 231 (Ford''s Theatre; the words), 233 ("Thank God for Bobby"). To check: Robert Kennedy, memorandum, Nov. 15, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 525 n.*); [[w.kennedy-thirteen-days]], 110 (cited by Thomas, 438). Names: Kennedy, Robert Kennedy, Johnson, Powers. Check: the night of "Thank God for Bobby"; Thomas: "on the last night of the Cuban Missile Crisis."'
+    n: '[[w.schlesinger-robert-kennedy-and-his]], 525 & n.* (the theater; Johnson in the meetings); [[w.thomas-robert-kennedy]], 231 (Ford''s Theatre; the words); [[w.thomas-robert-kennedy]], 233 ("Thank God for Bobby"). To check: Robert Kennedy, memorandum, Nov. 15, 1962, RFK Papers (cited by [[w.schlesinger-robert-kennedy-and-his]], 525 n.*); [[w.kennedy-thirteen-days]], 110 (cited by Thomas, 438). Names: Kennedy, Robert Kennedy, Johnson, Powers. Check: the night of "Thank God for Bobby"; Thomas: "on the last night of the Cuban Missile Crisis."'
     src:
       c: 18701da0
       rows:
+        - 'w.schlesinger-robert-kennedy-and-his 525: 1'
         - 'w.schlesinger-robert-kennedy-and-his 525 & n.*: 2'
         - 'via w.schlesinger-robert-kennedy-and-his 525 n.*: 2'
+        - 'w.thomas-robert-kennedy 231: 1'
+        - 'w.thomas-robert-kennedy 233: 3'
     tags: [name:kennedy-john-f, name:kennedy-robert-f, name:johnson-lyndon-b, name:powers-david-f]
     aliases: [cal.1962-10-28.missile-crisis-settlement-2]
     time_range:
@@ -9525,7 +9577,7 @@ entries:
     part_of: cal.1962-10-28.soviet-union-leadership
     c: 'Khrushchev to Castro, dictated at the Presidium: "в такой кризисный, переломный момент не поддаваться чувству, проявить выдержку" (at such a critical turning point not to give way to feeling, to show restraint); no pretext for the Americans to wreck the settlement in sight: "Вчера вы сбили один из них" (Yesterday you shot one of them down).'
     n: 'Protocol 63, item V; P 63/V, Oct. 28, 1962, and the instructions to Alekseyev with the letter (f. 3, op. 18, d. 101, l. 17–18). [[w.prezidium-tsk-kpss-1954]], III, 386–87 (doc. 268.5.1); I, 624 (the letter dictated; its discussion not recorded); I, 1113 n.2. See [[cal.1962-10-28.soviet-union]]. Made public: 2003. Names: Khrushchev, Castro.'
-    tags: [name:khrushchev-nikita-s, name:castro-fidel, polity:ussr, polity:cuba, polity:us]
+    tags: [name:khrushchev-nikita-s, name:castro-fidel, polity:ussr, polity:cu, polity:us]
   - id: cal.1962-10-28.missile-crisis-diplomacy
     when: Oct. 28
     date: '1962-10-28'
@@ -9536,7 +9588,7 @@ entries:
     part_of: cal.1962-10-28.soviet-union-leadership
     c: 'Khrushchev to U Thant, approved by the Presidium: a copy of that day''s message to Kennedy; Kuznetsov sent to New York to help his talks with the Soviet, American and Cuban representatives.'
     n: 'P 63/II, Oct. 28, 1962. [[w.prezidium-tsk-kpss-1954]], III, 378–79 (doc. 268.2.1); I, 1113 n.4. See [[cal.1962-10-28.soviet-union]]. Names: Khrushchev, U Thant, Kennedy, Kuznetsov.'
-    tags: [name:khrushchev-nikita-s, name:u-thant, name:kennedy-john-f, name:kuznetsov-vasily-v, polity:ussr, polity:us, polity:cuba]
+    tags: [name:khrushchev-nikita-s, name:u-thant, name:kennedy-john-f, name:kuznetsov-vasily-v, polity:ussr, polity:us, polity:cu]
   - id: cal.1962-10-28.missile-crisis-diplomacy-2
     when: Oct. 28
     date: '1962-10-28'
@@ -9545,7 +9597,7 @@ entries:
     also: [europe-and-the-alliance]
     c: 'Rhöndorf, 11:30 a.m. to 1:15 p.m., Globke present. Dowling brings Adenauer Kennedy''s answer to Khrushchev and asks his view: the United States may soon have to bomb the sites or invade, within twenty-four hours, he expects. Adenauer: "er sei für beide Maßnahmen; die Basen müßten weg" (he was for both measures; the bases must go), for an invasion too; more pressure on Castro, an ultimatum of twenty-four hours. Bonn''s man at NATO to be instructed so.'
     n: '*Gespräch des Bundeskanzlers Adenauer mit dem amerikanischen Botschafter Dowling in Rhöndorf*. [[w.akten-zur-auswartigen-politik]], III, 1799–1803 (Dok. 419). See [[cal.1962-10-23.missile-crisis-diplomacy-2]]. Names: Globke, Dowling, Adenauer, Kennedy, Khrushchev, Castro.'
-    tags: [name:globke-hans, name:dowling-walter-c, name:adenauer-konrad, name:kennedy-john-f, name:khrushchev-nikita-s, name:castro-fidel, polity:frg, polity:us, polity:cuba, polity:ussr]
+    tags: [name:globke-hans, name:dowling-walter-c, name:adenauer-konrad, name:kennedy-john-f, name:khrushchev-nikita-s, name:castro-fidel, polity:de, polity:us, polity:cu, polity:ussr]
     time_range:
       - 1962-10-28T10:30Z
       - 1962-10-28T12:15Z
@@ -9558,7 +9610,7 @@ entries:
     thread: missile-crisis-diplomacy
     c: 'London, noon. Macmillan to Khrushchev, Butler, Home, Thorneycroft and Heath agreeing: the missiles to be taken out of Cuba, as the Americans demand; then to more constructive work, disarmament and the like. Sent through diplomatic channels; Moscow''s climb-down came by radio as they finished lunch.'
     n: '[[w.macmillan-diaries]], 513–14. See [[cal.1962-10-28.missile-crisis]]. Names: Macmillan, Khrushchev, Butler, Douglas-Home, Thorneycroft, Heath.'
-    tags: [name:macmillan-harold, name:khrushchev-nikita-s, name:butler-richard-a, name:douglas-home-alec, name:thorneycroft-peter, name:heath-edward-r-g, polity:uk, polity:ussr, polity:us, polity:cuba, name:home-alec-douglas]
+    tags: [name:macmillan-harold, name:khrushchev-nikita-s, name:butler-richard-a, name:douglas-home-alec, name:thorneycroft-peter, name:heath-edward-r-g, polity:uk, polity:ussr, polity:us, polity:cu, name:home-alec-douglas]
   - id: cal.1962-10-28.china
     when: Oct. 28
     date: '1962-10-28'
@@ -9576,7 +9628,7 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1730: 1'
         - 'w.chen-yi-nianpu 939: 5'
         - 'w.peng-zhen-nianpu-1902 IV, 223: 6, 4'
-    tags: [name:zhou-enlai, name:castro-fidel, polity:prc, polity:cuba, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:kennedy-john-f]
+    tags: [name:zhou-enlai, name:castro-fidel, polity:prc, polity:cu, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:kennedy-john-f]
     time_range:
       - 1962-10-28T04:00Z
       - 1962-10-28T10:00Z
@@ -9609,8 +9661,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [laos, china-foreign]
+    follows:
+      - cal.1962-10-28.china
     c: Peking. Zhou Enlai meets Prince Souphanouvong, chairman of the Neo Lao Hak Xat.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 339 (Oct. 28, 1962; 下午). Made public: 1993. Names: Zhou Enlai, Souphanouvong.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 339 (Oct. 28, 1962; 下午). Made public: 1993. The order: after [[cal.1962-10-28.china]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 339, its order on the page). Names: Zhou Enlai, Souphanouvong.'
     src:
       c: 64ec059c
       rows:
@@ -9627,8 +9681,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [vietnam-hanoi, china-foreign]
+    follows:
+      - cal.1962-10-28.china-leadership
     c: Peking. Zhou Enlai meets Hoàng Văn Hoan, member of the Politburo of the Lao Động Party's Central Committee.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 339 (Oct. 28, 1962; 下午). Made public: 1993. Names: Zhou Enlai, Hoàng Văn Hoan.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 339 (Oct. 28, 1962; 下午). Made public: 1993. The order: after [[cal.1962-10-28.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 339, its order in the item). Names: Zhou Enlai, Hoàng Văn Hoan.'
     src:
       c: 1c8deb27
       rows:
@@ -9644,8 +9700,10 @@ entries:
     date: '1962-10-28'
     thread: china-india-war
     also: [south-asia]
+    follows:
+      - cal.1962-10-28.missile-crisis
     c: Yang Shangkun 杨尚昆 finishes, late at night, the *Renmin ribao* 人民日报 editorial article of Oct. 27 on Nehru's 尼赫鲁 philosophy.
-    n: '[[w.yang-shangkun-riji]], II, 220 (Oct. 28, 1962; note 2: "More on Nehru''s philosophy in the light of the Sino-Indian boundary question" 《从中印边界问题再论尼赫鲁的哲学》, parts one and two). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). To check: *Renmin ribao*, Oct. 27, 1962 (cited by [[w.yang-shangkun-riji]], II, 220 n.2). Names: Yang Shangkun, Nehru.'
+    n: '[[w.yang-shangkun-riji]], II, 220 (Oct. 28, 1962; note 2: "More on Nehru''s philosophy in the light of the Sino-Indian boundary question" 《从中印边界问题再论尼赫鲁的哲学》, parts one and two). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-10-28.missile-crisis]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 220, its order on the page). To check: *Renmin ribao*, Oct. 27, 1962 (cited by [[w.yang-shangkun-riji]], II, 220 n.2). Names: Yang Shangkun, Nehru.'
     src:
       c: 828751b3
       rows:
@@ -9659,7 +9717,7 @@ entries:
     also: [japan, china-economy]
     c: Liao Chengzhi 廖承志, for Zhou Enlai 周恩来 and Chen Yi 陈毅, welcomes at the airport Takasaki Tatsunosuke 高碕达之助, former Minister of International Trade and Industry and Liberal Democratic member of the Diet, and his party.
     n: '[[w.chen-yi-nianpu]], 939. The words: 下午 (939). Names: Zhou Enlai, Chen Yi, Takasaki, Liao Chengzhi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, name:zhou-enlai, name:takasaki-tatsunosuke, ok:fields-place, name:liao-chengzhi]
+    tags: [polity:prc, polity:jp, name:chen-yi, name:zhou-enlai, name:takasaki-tatsunosuke, ok:fields-place, name:liao-chengzhi]
     time_range:
       - 1962-10-28T04:00Z
       - 1962-10-28T10:00Z
@@ -9724,7 +9782,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 494: all'
         - 'via x.2006.kcw-p494-alekseyev: all'
-    tags: [name:castro-fidel, vis:frame:ussr, vis:only:ussr+cuba]
+    tags: [name:castro-fidel, vis:frame:ussr, vis:only:ussr+cu]
     time_range:
       - 1962-10-29T14:00Z
       - 1962-10-29T22:00Z
@@ -9744,7 +9802,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 494: all'
         - 'via x.2006.kcw-p494-kgb: all'
-    tags: [name:castro-fidel, vis:frame:ussr, vis:only:ussr+cuba]
+    tags: [name:castro-fidel, vis:frame:ussr, vis:only:ussr+cu]
     time_range:
       - 1962-10-29T14:00Z
       - 1962-10-29T22:00Z
@@ -9831,14 +9889,14 @@ entries:
     thread: china-india-war
     also: [south-asia]
     c: 'Zhou Enlai with Burma''s Ambassador, Maung Maung Kyaw Win: Nehru''s condition, the line of Sept. 8, 1962, would leave India the ground it took in Aksai Chin in two years and push China further north in the east from positions already north of the McMahon line.{1} "How can this be called cease-fire? This is not cease-fire. This is to ask us to surrender."{2}'
-    n: '[[w.jian-zhou-enlai]], 481–82 (Chen''s translation); [[w.zhou-enlai-nianpu-1949]], II, 506–07 (Oct. 29, 1962: Zhou Enlai receives Kyaw Win and takes Ne Win''s letter; the Sept. 8 line was India''s proposal after China''s statement of Oct. 24; restoring it would push China back in the east, not a cease-fire but surrender; China keeps to a 20-kilometer pullback from the line of actual control; the nianpu has it at 506, not at 571); [[w.zhou-enlai-waijiao-huodong]], 339 (Oct. 29, 1962; 晚11时15分, 中南海西花厅; 缅甸驻华大使转交奈温主席的来信). Made public: Check. To check: Zhou''s conversation with the Burmese Ambassador, Kyaw Win, Oct. 29, 1962, 105-01781-02, Chinese Foreign Ministry Archive. Names: Zhou Enlai, Nehru.'
+    n: '[[w.jian-zhou-enlai]], 481–82 (Chen''s translation); [[w.zhou-enlai-nianpu-1949]], II, 506–07 (Oct. 29, 1962: Zhou Enlai receives Kyaw Win and takes Ne Win''s letter; the Sept. 8 line was India''s proposal after China''s statement of Oct. 24; restoring it would push China back in the east, not a cease-fire but surrender; China keeps to a 20-kilometer pullback from the line of actual control; the nianpu has it at 506, not at 571); [[w.zhou-enlai-waijiao-huodong]], 339 (Oct. 29, 1962; 晚11时15分, 中南海西花厅; 缅甸驻华大使转交奈温主席的来信). Made public: [[w.zhou-enlai-waijiao-huodong]], 339 (1993; the reception named; the copyright page read, no marking); Zhou''s words, [[w.zhou-enlai-nianpu-1949]], II, 506–07 (1997; marking not seen). To check: Zhou''s conversation with the Burmese Ambassador, Kyaw Win, Oct. 29, 1962, 105-01781-02, Chinese Foreign Ministry Archive. Names: Zhou Enlai, Nehru.'
     src:
       c: 9eb49552
       rows:
         - 'w.jian-zhou-enlai 481–82: ?'
         - 'w.zhou-enlai-nianpu-1949 II, 506–07: ?'
         - 'w.zhou-enlai-waijiao-huodong 339: 1'
-    tags: [name:zhou-enlai, name:nehru-jawaharlal, polity:prc, polity:burma, polity:india]
+    tags: [name:zhou-enlai, name:nehru-jawaharlal, polity:prc, polity:bu, polity:in]
     time_zone: Asia/Shanghai
   - id: cal.1962-10-29.south-asia
     when: Oct. 29
@@ -9846,7 +9904,7 @@ entries:
     thread: south-asia
     also: [china]
     c: Peking orders its troops to halt all operations.{1}
-    n: '[[w.jian-zhou-enlai]], 482; [[w.macfarquhar-origins-of-the-cultural]], III, 309, 316 (after a week the Chinese halt their advance in NEFA and hostilities cease there, though Indian posts in the western sector continue to be picked off; the book''s table dates the end of the first Chinese offensive Oct. 27). Made public: Check. Check: the book''s table (III, 316) gives Oct. 27 for the end of the first offensive; this entry has Oct. 29. To check: [[w.maxwell-indias-china-war]], 222–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 309 n.70a); [[w.whiting-chinese-calculus-of-deterrence]], 119–21 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 309 n.70b). See [[cal.1962-10-24.south-asia-2]].'
+    n: '[[w.jian-zhou-enlai]], 482; [[w.macfarquhar-origins-of-the-cultural]], III, 309, 316 (after a week the Chinese halt their advance in NEFA and hostilities cease there, though Indian posts in the western sector continue to be picked off; the book''s table dates the end of the first Chinese offensive Oct. 27). Made public: abroad, [[w.whiting-chinese-calculus-of-deterrence]], 119–21 (1975; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 309 n.70b; not read); in China, [[w.zhongyin-bianjie-ziwei-fanji]], 222–54 (1994; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 309 n.70a, whose "Ibid." follows this work at the end of n.69). Check: the book''s table (III, 316) gives Oct. 27 for the end of the first offensive; this entry has Oct. 29. To check: [[w.zhongyin-bianjie-ziwei-fanji]], 222–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 309 n.70a); [[w.whiting-chinese-calculus-of-deterrence]], 119–21 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 309 n.70b). See [[cal.1962-10-24.south-asia-2]]. Check: whether Whiting, 119–21, or the 1994 history dates a Chinese order to halt Oct. 29, or only describes the pause in the fighting.'
     src:
       c: a41b8025
       rows:
@@ -9855,7 +9913,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 309 n.70a: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 309 n.70b: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 309 n.70c: 1'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-10-29.press-and-broadcasting
     when: Oct. 29
     date: '1962-10-29'
@@ -9893,7 +9951,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 250–251: 1, 3'
         - 'w.chen-yi-nianpu 939: ?'
         - 'w.jian-zhou-enlai 505: ?'
-    tags: [polity:prc, polity:japan, name:zhou-enlai, name:chen-yi]
+    tags: [polity:prc, polity:jp, name:zhou-enlai, name:chen-yi]
     time_range:
       - 1962-10-29T11:00Z
       - 1962-10-29T14:00Z
@@ -9911,7 +9969,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 251: all'
         - 'w.friedman-shadow-cold-war 136: ?'
-    tags: [polity:prc, polity:algeria, name:xu-guangda]
+    tags: [polity:prc, polity:dz, name:xu-guangda]
   - id: cal.1962-10-29.china-leadership-2
     when: Oct. 29
     date: '1962-10-29'
@@ -10118,6 +10176,7 @@ entries:
   - id: cal.1962-10.goldwater-3
     when: Oct.
     date: 1962-10
+    place: nyc
     thread: goldwater
     also: [republican-party, elections-1962]
     c: New York, during the campaign.{1} Rockefeller asks Goldwater to a dinner with conservative businessmen; his aides would keep it secret and write Goldwater a statement for the airport. Goldwater calls it off.{2} By White's account.{3}
@@ -10225,6 +10284,7 @@ entries:
   - id: cal.1962-10-30.testing
     when: Oct. 30
     date: '1962-10-30'
+    place: geneva
     thread: testing
     also: [soviet-union]
     c: Geneva. Dean, the American negotiator, with Kuznetsov. Kuznetsov leaves with the impression that the Senate would accept a treaty with three on-site inspections a year. Kennedy is privately considering eight; Washington's figure, twelve.
@@ -10246,7 +10306,7 @@ entries:
       rows:
         - 'w.fursenko-one-hell-of-a 291: all'
         - 'via w.fursenko-one-hell-of-a 291 n.5: all'
-    tags: [name:khrushchev-nikita-s, name:castro-fidel, vis:only:ussr+cuba]
+    tags: [name:khrushchev-nikita-s, name:castro-fidel, vis:only:ussr+cu]
     time_range:
       - 1962-10-30T06:00Z
       - 1962-10-30T14:00Z
@@ -10331,7 +10391,7 @@ entries:
     date: '1962-10-30'
     thread: china-bomb
     c: 'Luo Ruiqing, a report: the Second Ministry of Machine Building to aim at exploding the first atomic bomb in 1964, two years off;{1} beyond any one ministry. Proposed: a special committee under the Center to direct the atomic industry, Zhou Enlai in overall charge, with He Long, Li Fuchun, Zhang Aiping, Li Xiannian, Bo Yibo, Lu Dingyi, Nie Rongzhen, Luo Ruiqing, Zhao Erlu, Liu Jie, Sun Zhiyuan, Duan Junyi and Gao Yang. Liu Shaoqi has agreed in principle.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 3, 1962 (the report, of Oct. 30, as Mao Zedong read it). [[w.jian-zhou-enlai]], 515 (Luo to Zhou, Oct. 10: a special committee under the Center''s direct leadership, Zhou to lead it, the first test slated for 1964; not the Second Ministry, the members or Liu Shaoqi''s agreement); [[w.jianguo-yilai-mao-zedong]], XVI, 428–429 (Oct. 30, 1962; note 1 to Mao''s note of Nov. 3: the report of Oct. 30 to Mao and the Center; the proposal made at the Defense Industry Office''s report to the Standing Committee on Oct. 19, which Liu Shaoqi approved in principle; on Liu''s instruction Zhou Enlai in overall charge, with He Long, Li Fuchun, Li Xiannian, Bo Yibo, Lu Dingyi, Nie Rongzhen, Luo Ruiqing, Zhao Erlu, Zhang Aiping, Liu Jie, Sun Zhiyuan, Duan Junyi and Gao Yang). Made public: Check (2013 at the latest). Check: the day, or an earlier proposal: Chen Jian, 515, has Luo''s proposal to Zhou on Oct. 10 (Mao''s approval Nov. 3). To check: [[w.yao-luo-ruiqing-zhuan-a]], 393–94; [[w.zhou-enlai-zhuan-1949]], 788–89 (cited by [[w.jian-zhou-enlai]], 515 n.99b); Luo Ruiqing, report to Mao Zedong and the Central Committee on setting up a special committee to strengthen the leadership of the atomic industry, Oct. 30, 1962 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 428 n.1). Names: Zhou Enlai, Luo Ruiqing, He Long, Li Fuchun, Zhang Aiping, Li Xiannian, Bo Yibo, Lu Dingyi, Nie Rongzhen, Zhao Erlu, Liu Jie, Sun Zhiyuan, Duan Junyi, Gao Yang, Liu Shaoqi.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 3, 1962 (the report, of Oct. 30, as Mao Zedong read it). [[w.jian-zhou-enlai]], 515 (Luo to Zhou, Oct. 10: a special committee under the Center''s direct leadership, Zhou to lead it, the first test slated for 1964; not the Second Ministry, the members or Liu Shaoqi''s agreement); [[w.jianguo-yilai-mao-zedong]], XVI, 428–429 (Oct. 30, 1962; note 1 to Mao''s note of Nov. 3: the report of Oct. 30 to Mao and the Center; the proposal made at the Defense Industry Office''s report to the Standing Committee on Oct. 19, which Liu Shaoqi approved in principle; on Liu''s instruction Zhou Enlai in overall charge, with He Long, Li Fuchun, Li Xiannian, Bo Yibo, Lu Dingyi, Nie Rongzhen, Luo Ruiqing, Zhao Erlu, Zhang Aiping, Liu Jie, Sun Zhiyuan, Duan Junyi and Gao Yang). Made public: [[w.yao-luo-ruiqing-zhuan-a]], 393–94 (1996; marking not seen; cited by [[w.jian-zhou-enlai]], 515 n.99), Luo''s proposal. Check: the day, or an earlier proposal: Chen Jian, 515, has Luo''s proposal to Zhou on Oct. 10 (Mao''s approval Nov. 3). To check: [[w.yao-luo-ruiqing-zhuan-a]], 393–94; [[w.zhou-enlai-zhuan-1949]], 788–89 (cited by [[w.jian-zhou-enlai]], 515 n.99b); Luo Ruiqing, report to Mao Zedong and the Central Committee on setting up a special committee to strengthen the leadership of the atomic industry, Oct. 30, 1962 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 428 n.1). Names: Zhou Enlai, Luo Ruiqing, He Long, Li Fuchun, Zhang Aiping, Li Xiannian, Bo Yibo, Lu Dingyi, Nie Rongzhen, Zhao Erlu, Liu Jie, Sun Zhiyuan, Duan Junyi, Gao Yang, Liu Shaoqi. Check: whether pp. 393–94 print the report of Oct. 30; if not, the next in line is [[w.zhou-enlai-zhuan-1949]], 788–89 (1998), then [[w.jianguo-yilai-mao-zedong]], XVI, 428–429 (2023). Check: the year of the Luo Ruiqing zhuan: the card gives 1996; [[w.jian-zhou-enlai]], 473 n.34 gives Beijing: Dangdai zhongguo, 1991.'
     src:
       c: 0b3ab53a
       rows:
@@ -10353,7 +10413,7 @@ entries:
     also: [china]
     c: '11 a.m. Adenauer receives Mrs. Pandit. She thanks him for Bonn''s full support; the Chinese aggression an attack on India''s way of life: if Indian democracy fails, communism Asia''s only alternative. Adenauer: Khrushchev may not mind China turning on India.'
     n: '*Gespräch des Bundeskanzlers Adenauer mit der indischen Gouverneurin Pandit*. [[w.akten-zur-auswartigen-politik]], III, 1807–08 (Dok. 422). Names: Adenauer, Pandit, Khrushchev.'
-    tags: [name:adenauer-konrad, name:pandit-vijaya-l, name:khrushchev-nikita-s, polity:frg, polity:india, polity:prc, polity:ussr]
+    tags: [name:adenauer-konrad, name:pandit-vijaya-l, name:khrushchev-nikita-s, polity:de, polity:in, polity:prc, polity:ussr]
   - id: cal.1962-10-30.berlin-and-vienna
     when: Oct. 30
     date: '1962-10-30'
@@ -10362,7 +10422,7 @@ entries:
     also: [soviet-union]
     c: 'Moscow. Brezhnev, Chairman of the Supreme Soviet''s Presidium, takes Groepper''s credentials. Brezhnev: relations to be normalized quickly, so a peace treaty with both German states. Groepper: only with a reunited Germany.'
     n: 'Groepper''s record, Oct. 31, 1962 (Semenov and Scholl present). [[w.akten-zur-auswartigen-politik]], III, 1817–18 (Dok. 426). Names: Brezhnev, Groepper.'
-    tags: [name:brezhnev-leonid, name:groepper-horst, polity:ussr, polity:frg, polity:gdr]
+    tags: [name:brezhnev-leonid, name:groepper-horst, polity:ussr, polity:de, polity:ddr]
   - id: cal.1962-10-30.china-leadership
     when: Oct. 30–31
     date: '1962-10-30'
@@ -10430,7 +10490,7 @@ entries:
     also: [japan, china-foreign]
     c: Chen Yi 陈毅 and Zhou Enlai 周恩来 hold talks with Takasaki Tatsunosuke 高碕达之助.
     n: '[[w.chen-yi-nianpu]], 939. See [[cal.1962-10-29.china-leadership]]. Made public: 1995. Names: Chen Yi, Zhou Enlai, Takasaki.'
-    tags: [polity:prc, polity:japan, name:chen-yi, name:zhou-enlai, name:takasaki-tatsunosuke, vis:only:prc+japan]
+    tags: [polity:prc, polity:jp, name:chen-yi, name:zhou-enlai, name:takasaki-tatsunosuke, vis:only:prc+jp]
   - id: cal.1962-10-30.china-leadership-5
     when: Oct. 30
     date: '1962-10-30'
@@ -10462,7 +10522,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 494: all'
         - 'via x.2006.kcw-p494-castro: all'
-    tags: [name:castro-fidel, vis:only:ussr+cuba]
+    tags: [name:castro-fidel, vis:only:ussr+cu]
     time_range:
       - 1962-10-31T14:00Z
       - 1962-10-31T22:00Z
@@ -10851,7 +10911,7 @@ entries:
     thread: europe-and-the-alliance
     c: 'Bonn, the morning. Stammberger, a federal minister, hands Adenauer his request for dismissal: he was not told of the action against *Der Spiegel*.'
     n: '[[w.akten-zur-auswartigen-politik]], III, 1821 n.4 (Dohms''s chronology of Nov. 5: the complaint in the Cabinet, Oct. 29; in public, Oct. 30; the request withdrawn Nov. 5). See [[cal.1962-10-26.europe-and-the-alliance]]. Names: Adenauer, Stammberger.'
-    tags: [name:stammberger-wolfgang, name:adenauer-konrad, polity:frg]
+    tags: [name:stammberger-wolfgang, name:adenauer-konrad, polity:de]
   - id: cal.1962-10-31.europe-and-the-alliance-3
     when: Oct. 31
     date: '1962-10-31'
@@ -10859,7 +10919,7 @@ entries:
     thread: europe-and-the-alliance
     c: Bonn, the Cabinet all day, with long breaks; from 6:30 p.m. without the FDP's ministers. The social package passed all the same (continued pay in sickness, sickness insurance, child allowances), eleven CDU/CSU ministers a quorum. The FDP's parliamentary executive asks the dismissal of Hopf and Strauß, the state secretaries.
     n: 'Carstens to Schröder at Entebbe, Fernschreiben Nr. 21, Oct. 31, 1962, 9 p.m.: "Hier ist eine ernste Regierungskrise ausgebrochen" (a serious government crisis has broken out here). [[w.akten-zur-auswartigen-politik]], III, 1821 (Dok. 427; n.5, the FDP''s demand, refused Nov. 2; n.6, the Cabinet''s decision). The range: the Cabinet sat all day; the hour the FDP''s ministers left, 6:30 p.m., is a later act. To check: *Kabinettsprotokolle* 1962, 490–92 (cited by [[w.akten-zur-auswartigen-politik]], III, 1821 n.6). See [[cal.1962-10-31.europe-and-the-alliance-2]]. Names: Hopf, Strauss.'
-    tags: [name:hopf-volkmar, name:strauss-walter, polity:frg]
+    tags: [name:hopf-volkmar, name:strauss-walter, polity:de]
     time_range:
       - 1962-10-31T05:00Z
       - 1962-10-31T18:00Z
@@ -10879,7 +10939,7 @@ entries:
         - 'w.jian-zhou-enlai 505: 1, 2'
         - 'w.zhou-enlai-nianpu-1949 II, 506: ?'
         - 'w.zhou-enlai-waijiao-huodong 339–40: 1'
-    tags: [name:zhou-enlai, polity:japan, polity:prc, name:takasaki-tatsunosuke]
+    tags: [name:zhou-enlai, polity:jp, polity:prc, name:takasaki-tatsunosuke]
   - id: cal.1962-10.elections-1962-2
     when: Oct., before the missile crisis
     date: 1962-10
@@ -10934,7 +10994,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 508: ?'
         - 'w.zhou-enlai-waijiao-huodong 340: 1'
-    tags: [polity:prc, polity:ceylon, polity:india, name:zhou-enlai, name:bandaranaike-srimavo, vis:only:prc+ceylon, name:a-b-perera]
+    tags: [polity:prc, polity:lk, polity:in, name:zhou-enlai, name:bandaranaike-srimavo, vis:only:prc+lk, name:a-b-perera]
   - id: cal.1962-10-31.china-leadership-2
     when: Oct. 31, Nov. 1
     date: '1962-10-31'
@@ -10976,7 +11036,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 308: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 308 n.64: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 308 n.65: all'
-    tags: [polity:india, vis:only:india]
+    tags: [polity:in, vis:only:in]
   - id: cal.1962-10.china-leadership-2
     when: Oct.
     date: 1962-10
@@ -11039,7 +11099,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 309: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 309 n.74a: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 309 n.74b: all'
-    tags: [polity:india, name:nehru-jawaharlal]
+    tags: [polity:in, name:nehru-jawaharlal]
   - id: cal.1962-10.south-asia-5
     when: Oct., before the 20th
     date: 1962-10
@@ -11054,7 +11114,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 309: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 309 n.71a: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 309 n.71b: all'
-    tags: [polity:india, vis:only:india]
+    tags: [polity:in, vis:only:in]
   - id: cal.1962-10-31.china-leadership-3
     when: Oct. 31
     date: '1962-10-31'
@@ -11066,7 +11126,7 @@ entries:
       c: 00df8871
       rows:
         - 'w.jianguo-yilai-mao-zedong XVI, 426–427: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:ben-bella-ahmed, name:abbas-ferhat, polity:algeria, name:khider]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:ben-bella-ahmed, name:abbas-ferhat, polity:dz, name:khider]
   - id: cal.1962-10-31.china-leadership-4
     when: Oct. 31
     date: '1962-10-31'
@@ -11106,14 +11166,14 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 cables Mohammed Khemisti 穆罕默德·赫米斯提, the Algerian Foreign Minister, on Algeria's national day.
     n: '[[w.chen-yi-nianpu]], 939. Names: Chen Yi.'
-    tags: [polity:prc, polity:algeria, name:chen-yi]
+    tags: [polity:prc, polity:dz, name:chen-yi]
   - id: cal.1962-10-31.china-leadership-7
     when: Oct. 31
     date: '1962-10-31'
     thread: china-foreign
     c: Chen Yi 陈毅 at the capital's meeting for Algeria's national day.
     n: '[[w.chen-yi-nianpu]], 939. The words: 下午 (939). Names: Chen Yi.'
-    tags: [polity:prc, polity:algeria, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:dz, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-10-31T04:00Z
       - 1962-10-31T10:00Z
@@ -11172,7 +11232,7 @@ entries:
       c: d01abc89
       rows:
         - 'w.friedman-shadow-cold-war 135: all'
-    tags: [polity:algeria]
+    tags: [polity:dz]
   - id: cal.1962-10-31.china-leadership-9
     when: Oct. 31
     date: '1962-10-31'

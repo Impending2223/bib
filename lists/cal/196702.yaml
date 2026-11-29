@@ -202,14 +202,17 @@ entries:
     date: '1967-02-01'
     thread: china-foreign
     also: [japan]
+    follows:
+      - cal.1967-02-01.china
+      - cal.1967-02-01.china-leadership-11
     c: Chen Yi receives Shiraishi Bon, standing director of the Japan–China Cultural Exchange Association, its secretary-general Shirado Waremi, and Ōkuma Arifusa, vice-president and director-general of the Osaka head office (Orthodox) of the Japan–China Friendship Association, and his wife.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 144–145 (Feb. 1, 1967); [[w.chen-yi-nianpu]], 1182 (Feb. 1, 1967; with its secretary-general and Ōtsuka Yūshō 大塚有章 of the Osaka Japan–China Friendship Association (Orthodox) and his wife). Names: Chen Yi. Check: the names, from the Chinese 白石凡, 白土吾夫 and 大孤有章.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 144–145 (Feb. 1, 1967); [[w.chen-yi-nianpu]], 1182 (Feb. 1, 1967; with its secretary-general and Ōtsuka Yūshō 大塚有章 of the Osaka Japan–China Friendship Association (Orthodox) and his wife). The order: after [[cal.1967-02-01.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 144, 144–145, its order on the pages). The order: after [[cal.1967-02-01.china-leadership-11]], the printed order alone ([[w.chen-yi-nianpu]], 1182, its order on the page). Names: Chen Yi. Check: the names, from the Chinese 白石凡, 白土吾夫 and 大孤有章.'
     src:
       c: 0145f0e5
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 144–145: all'
         - 'w.chen-yi-nianpu 1182: ?'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    tags: [polity:prc, polity:jp, name:chen-yi]
   - id: cal.1967-02-01.china-leadership-6
     when: Feb. 1
     date: '1967-02-01'
@@ -291,8 +294,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [soviet-union]
+    follows:
+      - cal.1967-02-01.china-leadership-10
     c: Chen Yi 陈毅 at the Peking 北京 station to welcome the Chinese students from Europe come home through the Soviet Union.
-    n: '[[w.chen-yi-nianpu]], 1182. Names: Chen Yi.'
+    n: '[[w.chen-yi-nianpu]], 1182. The order: after [[cal.1967-02-01.china-leadership-10]], the printed order alone ([[w.chen-yi-nianpu]], 1182, its order on the page). Names: Chen Yi.'
     tags: [polity:prc, name:chen-yi]
   - id: cal.1967-02-02.india-and-china
     when: Feb. 2
@@ -478,9 +483,16 @@ entries:
     date: '1967-02-02'
     thread: china-seizures
     also: [china-zhou-cr]
-    c: 'Zhou Enlai writes Chen Boda, Jiang Qing and the Cultural Revolution Group proposing two series of meetings: Monday, Wednesday and Friday at 10 p.m. at Diaoyutai, on the Cultural Revolution, he attending; Tuesday, Thursday and Saturday at 3:30 p.m. at the Huairen Hall or the State Council, four Standing Committee members with the vice-premiers and Ye Jianying, on Party and government business, a Group member to come.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 119 (Feb. 2, 1967, the item after); [[w.jian-zhou-enlai]], 567 (Feb. 2, two liaison groups to meet regularly: the Group with Zhou, on "the situation, policymaking, and drafting related documents"; Zhou, Chen Boda, Kang Sheng, Li Fuchun, marshals and veterans with Jiang Qing and Group members, on "routine issues concerning party and government operations"). Made public: 2020. To check: [[w.zhou-enlai-nianpu-1949]], III, 122 (cited by [[w.jian-zhou-enlai]], 567 n.7a); [[w.zhou-enlai-zhuan-1949]], 954–955 (cited by [[w.jian-zhou-enlai]], 567 n.7b). Names: Zhou Enlai, Chen Boda, Jiang Qing, Ye Jianying.'
-    tags: [name:zhou-enlai, name:chen-boda, name:jiang-qing, name:chen-yi, name:ye-jianying, polity:prc, vis:only:prc]
+    follows:
+      - cal.1967-02-02.china-leadership-2
+    c: 'Zhou Enlai writes Chen Boda, Jiang Qing and the Cultural Revolution Group proposing two series of meetings: Monday, Wednesday and Friday at 10 p.m. at Diaoyutai, on the Cultural Revolution, he attending; Tuesday, Thursday and Saturday at 3:30 p.m. at the Huairen Hall or the State Council, four Standing Committee members with the vice-premiers and Ye Jianying, on Party and government business, a Group member to come.{1} By Jian, the first group is to deal with "the situation, policymaking, and drafting related documents"; the second is Zhou, Chen Boda, Kang Sheng and Li Fuchun, the Standing Committee members, with marshals, veteran leaders, Jiang Qing and Group members.{2}'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 119 (Feb. 2, 1967, the item after); [[w.jian-zhou-enlai]], 567 (Feb. 2, two liaison groups to meet regularly: the Group with Zhou, on "the situation, policymaking, and drafting related documents"; Zhou, Chen Boda, Kang Sheng, Li Fuchun, marshals and veterans with Jiang Qing and Group members, on "routine issues concerning party and government operations"); [[w.jian-zhou-enlai]], 567. Made public: 2020. The order: after [[cal.1967-02-02.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 119, its order on the page). To check: [[w.zhou-enlai-nianpu-1949]], III, 122 (cited by [[w.jian-zhou-enlai]], 567 n.7a); [[w.zhou-enlai-zhuan-1949]], 954–955 (cited by [[w.jian-zhou-enlai]], 567 n.7b). Names: Zhou Enlai, Chen Boda, Jiang Qing, Ye Jianying, Kang Sheng, Li Fuchun.'
+    src:
+      c: 565c10af
+      rows:
+        - 'w.zhou-enlai-nianpu-1949-2020 III, 119: ?'
+        - 'w.jian-zhou-enlai 567: 2'
+    tags: [name:zhou-enlai, name:chen-boda, name:jiang-qing, name:chen-yi, name:ye-jianying, polity:prc, vis:only:prc, name:kang-sheng, name:li-fuchun, ok:note-substance]
   - id: cal.1967-02-02.china-leadership-4
     when: Feb. 2
     date: '1967-02-02'
@@ -499,7 +511,7 @@ entries:
       c: a1217c6f
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 145: all'
-    tags: [polity:prc, polity:kenya]
+    tags: [polity:prc, polity:ke]
   - id: cal.1967-02-02.china-leadership-5
     when: Feb. 2
     date: '1967-02-02'
@@ -529,7 +541,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 at the Capital Airport 首都机场, Peking 北京, to meet the Chinese students in the Soviet Union gravely wounded by Soviet troops and police, and those from France and Iraq.
     n: '[[w.chen-yi-nianpu]], 1182. The words: 下午 (1182). Names: Chen Yi.'
-    tags: [polity:prc, polity:ussr, polity:fr, polity:iraq, name:chen-yi]
+    tags: [polity:prc, polity:ussr, polity:fr, polity:iq, name:chen-yi]
     time_range:
       - 1967-02-02T04:00Z
       - 1967-02-02T10:00Z
@@ -638,15 +650,18 @@ entries:
     also: [comecon]
     c: Prague. Brezhnev in Czechoslovakia, Feb. 3 to 7, leaving Moscow by train Feb. 2, 6:35 p.m.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 172–173 (Feb. 3–7). Made public: 2016. Names: Brezhnev. Check: The record gives the place and the dates only.'
-    tags: [name:brezhnev-leonid, polity:ussr, polity:czechoslovakia, vis:only:ussr+czechoslovakia]
+    tags: [name:brezhnev-leonid, polity:ussr, polity:cs, vis:only:ussr+cs]
   - id: cal.1967-02-03.china-leadership
     when: Feb. 3
     date: '1967-02-03'
     place: peking
     thread: china-seizures
     also: [china-mao-cr, china-foreign, comecon]
+    follows:
+      - cal.1967-02-03.china-leadership-2
+      - cal.1967-02-03.china-leadership-3
     c: 'Great Hall, room 118.{1} Mao receives Hysni Kapo and Beqir Balluku of the Albanian Party of Labor, Zhou Enlai, Kang Sheng, Ye Jianying, Yang Chengwu, Xiao Hua and Wang Shusheng present.{2} In the Party the struggle has not been public: at the Seven Thousand Cadres Conference he said revisionism would overthrow us;{3} in five years only single cases and single men were taken up; no form had been found to expose our dark side openly, from below.{4} The attack on Wu Han began in Peking''s absence, a team in Shanghai under Yao Wenyuan; he read the article first alone.{5} The decisive battle is not yet finished: February, March and April are the time of decision, and the solving of all may take to next February, March or April or longer; only by rousing the masses is there a way.{6} Of the article on *Hai Rui*: Jiang Qing''s people organized it in Shanghai; he was told to show it to no one, not Zhou Enlai or Kang Sheng, for then Liu Shaoqi, Deng Xiaoping, Peng Zhen and Lu Dingyi, who opposed its publication, would see it.{7}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 3, 1967, and note 25. [[w.zhou-enlai-nianpu-1949-2020]], III, 120 (Feb. 3, 1967; Zhou with Mao at the meeting with Hysni Kapo and Beqir Balluku of Albania); [[w.zhou-enlai-waijiao-huodong]], 508 (Feb. 4, 1967; afternoon; Zhou accompanies Mao in receiving Kapo and Balluku); [[w.zhonghua-renmin-gongheguo-waijiao]], 143 (Feb. 3, 1967; Mao receives Balluku and the delegation members; the delegation''s visit, Jan. 10–Feb. 10); [[w.jianguo-yilai-mao-zedong]], XVIII, 459 (Feb. 3, 1967; the passage printed from *Renmin ribao*, Apr. 28, 1969, as quoted in Lin Biao''s report to the Ninth Congress (given Apr. 1, adopted Apr. 14, 1969)); [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.68, 441 n.71 (Mao to the Albanians: he was in the plan from the start; Jiang Qing would not show the draft to Zhou or Kang Sheng); [[w.mao-zedong-zhuan]], VI, ch. 76 nn.11, 12 (Feb. 3 Mao''s talk with Hysni Kapo and Beqir Balluku: for many years the struggle in the Party was not open; at the conference of 7,000 in Jan. 1962 he said revisionism would overthrow us and if we did not take care China would become a fascist dictatorship in several years to several decades; in the five years 1962 to 1966 only some single questions and single persons were taken up; no form had been found to expose our dark side openly, as a whole, from below; the decisive battle not yet finished, Feb., Mar. and Apr. the time of decision, solving all may take to next Feb., Mar., Apr. or longer; only by rousing the masses is there a way; the kinds of men in the Party who show themselves: old cadres of the democratic revolution, those who joined after liberation, men taken over from the Kuomintang, sons of the bourgeoisie, landlords and rich peasants; the anarchism now abroad, ''doubt everything, overthrow everything, it ends on oneself'', n.11, n.12). [[w.yang-jisheng-tiandi-fanfu]], II, 699 (Mao: "I do not know what ''formalities'' they went through; now it is found: for the Kuomintang, against the Communist Party"); [[w.yang-jisheng-mubei]], II, 1115 n.10 (Mao to Balluku: the struggle in the Party not made public for years; at the Seven Thousand Cadres Conference of 1962 he said revisionism would overthrow us; the speech then unpublished); [[w.yang-jisheng-tiandi-fanfu]], I, 68 (Mao to Kapo: at the Seven Thousand Cadres Conference he said revisionism would overthrow us within years or decades; the speech not then published; Zhang Suhua finds no such words in the original record of his speech); [[w.pu-weihua-zalan-jiu-shijie]], 12 (Mao''s words: at first he did not know, Jiang Qing''s people did it; they could not organize it in Peking and went to Shanghai; the article given him to read alone, not Zhou Enlai or Kang Sheng, lest Liu Shaoqi, Deng Xiaoping, Peng Zhen and Lu Dingyi, against its publication, see it); [[w.pu-weihua-zalan-jiu-shijie]], 83 (Mao to Kapo and Balluku: when the Peking committee''s reorganization was announced two garrison divisions were added, so that you and we can go about); [[w.mao-zedong-zhuan]], VI, ch. 76, at n.11. [[w.pu-weihua-zalan-jiu-shijie]], 12; [[w.zedong-mao-zedong-nianpu]], VI, Feb. 3, 1967 (the hour: 下午). Made public: 1993. To check: [[w.yanjiushi-guanyu-jianguo-yilai-dangde]], 373 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.68b); Mao Zedong, conversation with Albanians, Feb. 3, 1967, in [[w.zedong-xuexi-ziliao-materials-of]], 287–8 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.68d); Mao Zedong, conversation with Albanians, Feb. 3, 1967, in [[w.zedong-xuexi-ziliao-materials-of]], 288 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 441 n.71c); Mao Zedong 毛泽东, talk with Hysni Kapo 卡博 and Beqir Balluku 巴卢库 (record 谈话记录), Feb. 3, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.11); Mao Zedong 毛泽东, talk with Hysni Kapo 卡博 and Beqir Balluku 巴卢库 (record 谈话记录), Feb. 3, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.12); Mao Zedong 毛澤東, 〈和卡博、巴廬庫同志的談話〉, Feb. 3, 1967, *Mao Zedong sixiang wansui* 《毛澤東思想萬歲》 (1967–1968), pt. 3, 88 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 68 n.63a); [[w.xianzhi-mao-zedong-zhuan-1949]], II, 1397 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 12 n.21). Names: Mao Zedong, Hysni Kapo, Beqir Balluku, Zhou Enlai, Kang Sheng, Ye Jianying, Yang Chengwu, Xiao Hua, Wang Shusheng, Wu Han, Yao Wenyuan, Jiang Qing, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Lu Dingyi. Check: the reception as reported at the time (Xinhua; *Renmin ribao*, the next day).'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 3, 1967, and note 25. [[w.zhou-enlai-nianpu-1949-2020]], III, 120 (Feb. 3, 1967; Zhou with Mao at the meeting with Hysni Kapo and Beqir Balluku of Albania); [[w.zhou-enlai-waijiao-huodong]], 508 (Feb. 4, 1967; afternoon; Zhou accompanies Mao in receiving Kapo and Balluku); [[w.zhonghua-renmin-gongheguo-waijiao]], 143 (Feb. 3, 1967; Mao receives Balluku and the delegation members; the delegation''s visit, Jan. 10–Feb. 10); [[w.jianguo-yilai-mao-zedong]], XVIII, 459 (Feb. 3, 1967; the passage printed from *Renmin ribao*, Apr. 28, 1969, as quoted in Lin Biao''s report to the Ninth Congress (given Apr. 1, adopted Apr. 14, 1969)); [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.68, 441 n.71 (Mao to the Albanians: he was in the plan from the start; Jiang Qing would not show the draft to Zhou or Kang Sheng); [[w.mao-zedong-zhuan]], VI, ch. 76 nn.11, 12 (Feb. 3 Mao''s talk with Hysni Kapo and Beqir Balluku: for many years the struggle in the Party was not open; at the conference of 7,000 in Jan. 1962 he said revisionism would overthrow us and if we did not take care China would become a fascist dictatorship in several years to several decades; in the five years 1962 to 1966 only some single questions and single persons were taken up; no form had been found to expose our dark side openly, as a whole, from below; the decisive battle not yet finished, Feb., Mar. and Apr. the time of decision, solving all may take to next Feb., Mar., Apr. or longer; only by rousing the masses is there a way; the kinds of men in the Party who show themselves: old cadres of the democratic revolution, those who joined after liberation, men taken over from the Kuomintang, sons of the bourgeoisie, landlords and rich peasants; the anarchism now abroad, ''doubt everything, overthrow everything, it ends on oneself'', n.11, n.12). [[w.yang-jisheng-tiandi-fanfu]], II, 699 (Mao: "I do not know what ''formalities'' they went through; now it is found: for the Kuomintang, against the Communist Party"); [[w.yang-jisheng-mubei]], II, 1115 n.10 (Mao to Balluku: the struggle in the Party not made public for years; at the Seven Thousand Cadres Conference of 1962 he said revisionism would overthrow us; the speech then unpublished); [[w.yang-jisheng-tiandi-fanfu]], I, 68 (Mao to Kapo: at the Seven Thousand Cadres Conference he said revisionism would overthrow us within years or decades; the speech not then published; Zhang Suhua finds no such words in the original record of his speech); [[w.pu-weihua-zalan-jiu-shijie]], 12 (Mao''s words: at first he did not know, Jiang Qing''s people did it; they could not organize it in Peking and went to Shanghai; the article given him to read alone, not Zhou Enlai or Kang Sheng, lest Liu Shaoqi, Deng Xiaoping, Peng Zhen and Lu Dingyi, against its publication, see it); [[w.pu-weihua-zalan-jiu-shijie]], 83 (Mao to Kapo and Balluku: when the Peking committee''s reorganization was announced two garrison divisions were added, so that you and we can go about); [[w.mao-zedong-zhuan]], VI, ch. 76, at n.11. [[w.pu-weihua-zalan-jiu-shijie]], 12; [[w.zedong-mao-zedong-nianpu]], VI, Feb. 3, 1967 (the hour: 下午). Made public: in part, *Renmin ribao*, Apr. 28, 1969 (a passage, in Lin Biao''s report to the Ninth Congress; cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 459); in part, [[w.yanjiushi-guanyu-jianguo-yilai-dangde]], 373 (1985; marking not seen; an official version of what Mao told the visitors of the start of the article on *Hai Rui*, cited by [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.68b); the rest, [[w.xianzhi-mao-zedong-zhuan-1949]], II, 1397 (2003; marking not seen; cited by [[w.pu-weihua-zalan-jiu-shijie]], 12 n.21), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 76 nn.11, 12). Circulated in China: [[w.zedong-xuexi-ziliao-materials-of]], 287–288 (a compilation of Mao''s talks, n.d.; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.68d); *Mao Zedong sixiang wansui*, pt. 3, 88 (1967–68; cited by [[w.yang-jisheng-tiandi-fanfu]], I, 68 n.63a). The order: after [[cal.1967-02-03.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 119, 120). The order: after [[cal.1967-02-03.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 119–120, 120). To check: [[w.yanjiushi-guanyu-jianguo-yilai-dangde]], 373 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.68b); Mao Zedong, conversation with Albanians, Feb. 3, 1967, in [[w.zedong-xuexi-ziliao-materials-of]], 287–8 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 440 n.68d); Mao Zedong, conversation with Albanians, Feb. 3, 1967, in [[w.zedong-xuexi-ziliao-materials-of]], 288 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 441 n.71c); Mao Zedong 毛泽东, talk with Hysni Kapo 卡博 and Beqir Balluku 巴卢库 (record 谈话记录), Feb. 3, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.11); Mao Zedong 毛泽东, talk with Hysni Kapo 卡博 and Beqir Balluku 巴卢库 (record 谈话记录), Feb. 3, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.12); Mao Zedong 毛澤東, 〈和卡博、巴廬庫同志的談話〉, Feb. 3, 1967, *Mao Zedong sixiang wansui* 《毛澤東思想萬歲》 (1967–1968), pt. 3, 88 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 68 n.63a); [[w.xianzhi-mao-zedong-zhuan-1949]], II, 1397 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 12 n.21). Names: Mao Zedong, Hysni Kapo, Beqir Balluku, Zhou Enlai, Kang Sheng, Ye Jianying, Yang Chengwu, Xiao Hua, Wang Shusheng, Wu Han, Yao Wenyuan, Jiang Qing, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Lu Dingyi. Check: the reception as reported at the time (Xinhua; *Renmin ribao*, the next day). Check: whether the first edition of the *Mao Zedong zhuan* (II, 1397, which Bu cites for the words on the article) prints the rest of the talk; if not, the rest: in Hong Kong, [[w.yang-jisheng-mubei]], II, 1115 n.10, and [[w.pu-weihua-zalan-jiu-shijie]], 12, 83 (2008); on the mainland, [[w.mao-zedong-zhuan]], VI, ch. 76 (2011). The *Zhou Enlai waijiao huodong dashiji* (508) gives the reception, not the talk.'
     src:
       c: f8222ed9
       rows:
@@ -670,7 +685,7 @@ entries:
         - 'w.mao-zedong-zhuan VI, ch. 76, at n.11: 6'
         - 'w.pu-weihua-zalan-jiu-shijie 12: 5, 7'
         - 'w.zedong-mao-zedong-nianpu VI, Feb. 3, 1967: time'
-    tags: [name:mao-zedong, name:zhou-enlai, name:kang-sheng, name:ye-jianying, name:yao-wenyuan, polity:prc, polity:albania, vis:only:prc+albania@3.4.5, name:beqir-balluku, name:hysni-kapo, name:wang-shusheng, name:wu-han, name:xiao-hua, name:yang-chengwu, name:jiang-qing, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:lu-dingyi, ok:note-substance]
+    tags: [name:mao-zedong, name:zhou-enlai, name:kang-sheng, name:ye-jianying, name:yao-wenyuan, polity:prc, polity:al, vis:only:prc+al@3.4.5, name:beqir-balluku, name:hysni-kapo, name:wang-shusheng, name:wu-han, name:xiao-hua, name:yang-chengwu, name:jiang-qing, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, name:lu-dingyi, ok:note-substance]
     variants:
       - unit: '1'
         witness: w.zhou-enlai-waijiao-huodong
@@ -687,15 +702,17 @@ entries:
     date: '1967-02-03'
     thread: china-seizures
     c: 'The Center and the State Council issue the notice on linking up on foot: long-distance marches stop for now; those out return, in principle on foot, paying their own city fares and meals; from Feb. 8 board in Peking is no longer free.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 119 (under Feb. 2, 1967); [[w.macfarquhar-maos-last-revolution]], 173 (students and teachers told to stop marching to revolutionary shrines, where lack of lodging and facilities has led to outbreaks of infectious disease, and to go home; provincials camped in Peking told that their free lunches are ending); [[w.dikotter-cultural-revolution]], 114 n.31 (in February 1967 the Cultural Revolution Group finally calls on all Red Guards to go home). Made public: 2020. Check: the book (173) gives no day for the free lunches and the shrines; the note cites CCP Documents, pp. 225–229. To check: [[w.1966-1967-ccp-documents-of-the]], 225–229 (cited by [[w.macfarquhar-maos-last-revolution]], 173 n.12). See [[cal.1967-02-02.china-leadership-2]]. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 119 (under Feb. 2, 1967); [[w.macfarquhar-maos-last-revolution]], 173 (students and teachers told to stop marching to revolutionary shrines, where lack of lodging and facilities has led to outbreaks of infectious disease, and to go home; provincials camped in Peking told that their free lunches are ending); [[w.dikotter-cultural-revolution]], 114 n.31 (in February 1967 the Cultural Revolution Group finally calls on all Red Guards to go home). Made public: abroad, [[w.1966-1967-ccp-documents-of-the]], 225–229 (Hong Kong, 1968; cited by [[w.macfarquhar-maos-last-revolution]], 173 n.12); in China, [[w.zhou-enlai-nianpu-1949-2020]], III, 119 (2020; copyright page seen: no 内部 mark). Check: the book (173) gives no day for the free lunches and the shrines; the note cites CCP Documents, pp. 225–229. To check: [[w.1966-1967-ccp-documents-of-the]], 225–229 (cited by [[w.macfarquhar-maos-last-revolution]], 173 n.12); [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). See [[cal.1967-02-02.china-leadership-2]]. Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen). Check: whether the notice was printed at the time (the Red Guard press or *Renmin ribao*).'
     tags: [polity:prc]
   - id: cal.1967-02-03.china-leadership-3
     when: Feb. 3
     date: '1967-02-03'
     thread: china-seizures
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-02-03.china-leadership-8
     c: Zhou Enlai's staff, worried by his health, write a big-character poster on his office door asking him to change his way of work and rest; Chen Yi, Nie Rongzhen, Li Xiannian, Ye Jianying and others sign it.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 119–120 (under Feb. 2, 1967); [[w.chen-yi-nianpu]], 1183 (Feb. 3, 1967; Chen Yi, with Li Fuchun, Ye Jianying, Li Xiannian, Nie Rongzhen and others, signs the poster in support); [[w.liu-jixian-ye-jianying-nianpu]], II, 957–958 (Feb. 3, 1967; the big-character poster of Zhou''s secretaries, doctors, nurses, attendants, guards, cooks and drivers on his office door; Ye Jianying 叶剑英, Chen Yi 陈毅, Li Xiannian 李先念 and Nie Rongzhen 聂荣臻 sign it). Made public: 2020. See [[cal.1967-02-02.china-leadership-4]]. Names: Zhou Enlai, Chen Yi, Nie Rongzhen, Li Xiannian, Ye Jianying.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 119–120 (under Feb. 2, 1967); [[w.chen-yi-nianpu]], 1183 (Feb. 3, 1967; Chen Yi, with Li Fuchun, Ye Jianying, Li Xiannian, Nie Rongzhen and others, signs the poster in support); [[w.liu-jixian-ye-jianying-nianpu]], II, 957–958 (Feb. 3, 1967; the big-character poster of Zhou''s secretaries, doctors, nurses, attendants, guards, cooks and drivers on his office door; Ye Jianying 叶剑英, Chen Yi 陈毅, Li Xiannian 李先念 and Nie Rongzhen 聂荣臻 sign it). Made public: [[w.chen-yi-nianpu]], 1183 (1995; copyright page seen: no 内部 mark). The order: after [[cal.1967-02-03.china-leadership-8]], the printed order alone ([[w.liu-jixian-ye-jianying-nianpu]], II, 957, 957–958, its order on the pages). See [[cal.1967-02-02.china-leadership-4]]. Names: Zhou Enlai, Chen Yi, Nie Rongzhen, Li Xiannian, Ye Jianying.'
     tags: [name:zhou-enlai, name:chen-yi, name:nie-rongzhen, name:li-xiannian, name:ye-jianying, polity:prc, vis:only:prc]
   - id: cal.1967-02-03.china-leadership-4
     when: Feb. 3
@@ -743,9 +760,11 @@ entries:
     date: '1967-02-03'
     thread: china-foreign
     also: [comecon]
+    follows:
+      - cal.1967-02-03.china-leadership-3
     c: Chen Yi 陈毅 at the banquet of Nathanaili 纳塔奈利, Albania's Ambassador, for the Albanian military delegation led by Beqir Balluku 贝基尔·巴卢库 and *Xituo Qiake* 希托·恰科.
-    n: '[[w.chen-yi-nianpu]], 1183. The words: 晚上 (1183). Names: Chen Yi, Beqir Balluku.'
-    tags: [polity:prc, polity:albania, name:chen-yi, ok:fields-place, name:beqir-balluku]
+    n: '[[w.chen-yi-nianpu]], 1183. The words: 晚上 (1183). The order: after [[cal.1967-02-03.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1183, its order on the page). Names: Chen Yi, Beqir Balluku.'
+    tags: [polity:prc, polity:al, name:chen-yi, ok:fields-place, name:beqir-balluku]
     time_range:
       - 1967-02-03T11:00Z
       - 1967-02-03T14:00Z
@@ -764,6 +783,15 @@ entries:
       - 1967-02-03T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1967-02-03.china-seizures
+    when: Feb. 3
+    date: '1967-02-03'
+    place: peking
+    thread: china-seizures
+    also: [china-mao-cr]
+    c: '*Hongqi* 红旗, 1967, no. 3, appears with the editorial "On the Proletarian Revolutionaries'' Struggle to Seize Power" 〈论无产阶级革命派的夺权斗争〉, prepared by Wang Li and Guan Feng and revised by Mao.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 452 n.1 (*Hongqi* no. 3, Feb. 3, 1967; Chen Boda''s covering words: Wang Li 王力 and Guan Feng 关锋 prepared it); [[w.yang-jisheng-tiandi-fanfu]], I, 357 (the *Hongqi* editorial of Feb. 3, revised by Mao in person). See [[cal.1967-01-30.china-leadership-2]]; [[cal.1967-01-31.china-leadership-9]]. Names: Wang Li, Guan Feng, Mao Zedong.'
+    tags: [polity:prc, name:wang-li, name:guan-feng, name:mao-zedong]
   - id: cal.1967-02-04.robert-kennedy
     when: Feb. 4
     date: '1967-02-04'
@@ -805,7 +833,7 @@ entries:
     thread: china-mao
     c: 'Mao writes on Zhou Enlai''s letter of Feb. 2 proposing two series of liaison meetings: "This paper is not used; return to Zhou."'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 119 (under Feb. 2, 1967); [[w.macfarquhar-maos-last-revolution]], 156 n.6 (Zhou''s letter to Chen Boda and Jiang Qing proposing near-daily meetings of the State Council and the Group; Mao: "This document is no use; send it back to Zhou"); [[w.jian-zhou-enlai]], 567 (Mao at once vetoes Zhou''s proposals). Made public: 2020. To check: [[w.zhou-enlai-nianpu-1949]], III, 122 (cited by [[w.macfarquhar-maos-last-revolution]], 156 n.6b). See [[cal.1967-02-02.china-leadership-3]]. Names: Zhou Enlai, Mao Zedong.'
-    tags: [name:zhou-enlai, name:mao-zedong, polity:prc, vis:only:prc]
+    tags: [name:zhou-enlai, name:mao-zedong, polity:prc, vis:only:prc, ok:note-substance]
   - id: cal.1967-02-04.china-leadership-3
     when: Feb. 4
     date: '1967-02-04'
@@ -818,8 +846,11 @@ entries:
     date: '1967-02-04'
     thread: china-seizures
     also: [china-zhou-cr, china-organization]
+    follows:
+      - cal.1967-02-04.china-leadership-2
+      - cal.1967-02-04.china-leadership-3
     c: Zhou Enlai sends to find the cause of the death of Zhao Erlu, who died after repeated struggle meetings, and presses for the autopsy findings.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 120 (Feb. 4, 6, 1967). Made public: 2020. Names: Zhou Enlai, Zhao Erlu.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 120 (Feb. 4, 6, 1967). Made public: 2020. The order: after [[cal.1967-02-04.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 119, 120). The order: after [[cal.1967-02-04.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 119–120, 120). Names: Zhou Enlai, Zhao Erlu.'
     tags: [name:zhou-enlai, name:zhao-erlu, polity:prc, vis:only:prc]
   - id: cal.1967-02-04.vietnam-hanoi
     when: Feb. 4
@@ -863,7 +894,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 speaks at the reception of Gunawardena, Ceylon's Ambassador, for the nineteenth anniversary of Ceylon's independence, on the situation at home and abroad.
     n: '[[w.chen-yi-nianpu]], 1183. Names: Chen Yi.'
-    tags: [polity:prc, polity:ceylon, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:lk, name:chen-yi, ok:fields-place]
   - id: cal.1967-02-04.china-leadership-6
     when: Feb. 4
     date: '1967-02-04'
@@ -1168,8 +1199,10 @@ entries:
     place: peking
     thread: china-seizures
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-02-06.china-leadership-3
     c: Zhou Enlai calls Nie Rongzhen, Chen Yi, Xu Xiangqian, Ye Jianying, Xiao Hua and Yang Chengwu on the army question.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 120 (Feb. 6, 1967, the item after); [[w.liu-jixian-ye-jianying-nianpu]], II, 958 (Feb. 6, 1967; morning; at the Jingxi Hotel 京西宾馆; Ye Jianying 叶剑英 with Nie Rongzhen, Chen Yi, Xu Xiangqian, Xiao Hua 萧华 and Yang Chengwu 杨成武 at the meeting Zhou calls on the army). Made public: 2007 ([[w.liu-jixian-ye-jianying-nianpu]], II, 958). Names: Zhou Enlai, Nie Rongzhen, Chen Yi, Xu Xiangqian, Ye Jianying, Xiao Hua, Yang Chengwu.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 120 (Feb. 6, 1967, the item after); [[w.liu-jixian-ye-jianying-nianpu]], II, 958 (Feb. 6, 1967; morning; at the Jingxi Hotel 京西宾馆; Ye Jianying 叶剑英 with Nie Rongzhen, Chen Yi, Xu Xiangqian, Xiao Hua 萧华 and Yang Chengwu 杨成武 at the meeting Zhou calls on the army). Made public: 2007 ([[w.liu-jixian-ye-jianying-nianpu]], II, 958). The order: after [[cal.1967-02-06.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 120, its order on the page). Names: Zhou Enlai, Nie Rongzhen, Chen Yi, Xu Xiangqian, Ye Jianying, Xiao Hua, Yang Chengwu.'
     tags: [name:zhou-enlai, name:nie-rongzhen, name:chen-yi, name:xu-xiangqian, name:ye-jianying, polity:prc, vis:only:prc, name:xiao-hua, name:yang-chengwu]
     time_range:
       - 1967-02-05T22:00Z
@@ -1181,8 +1214,10 @@ entries:
     date: '1967-02-06'
     thread: china-seizures
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-02-06.china-leadership-4
     c: Zhou Enlai tells Li Xiannian through his secretary that the Finance Ministry's business power cannot be seized.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 120 (Feb. 6, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Li Xiannian.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 120 (Feb. 6, 1967, the item after). Made public: 2020. The order: after [[cal.1967-02-06.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 120, its order on the page). Names: Zhou Enlai, Li Xiannian.'
     tags: [name:zhou-enlai, name:li-xiannian, polity:prc, vis:only:prc]
   - id: cal.1967-02-06.china-leadership-7
     when: Feb. 6
@@ -1196,14 +1231,16 @@ entries:
       c: df22e693
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 145: all'
-    tags: [polity:prc, polity:yemen, name:song-qingling]
+    tags: [polity:prc, polity:ye, name:song-qingling]
   - id: cal.1967-02-06.china-leadership-8
     when: Feb. 6
     date: '1967-02-06'
     thread: china-foreign
+    follows:
+      - cal.1967-02-06.china-leadership-6
     c: Chen Yi 陈毅 receives all the members of the Australian and New Zealand university students' touring group.
-    n: '[[w.chen-yi-nianpu]], 1183. The words: 下午 (1183). Names: Chen Yi.'
-    tags: [polity:prc, polity:australia, polity:nz, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 1183. The words: 下午 (1183). The order: after [[cal.1967-02-06.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 1183, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:au, polity:nz, name:chen-yi, ok:fields-place]
     time_range:
       - 1967-02-06T04:00Z
       - 1967-02-06T10:00Z
@@ -1355,8 +1392,10 @@ entries:
     date: '1967-02-07'
     thread: china-seizures
     also: [china-mao-cr, china-army]
+    follows:
+      - cal.1967-02-07.china-leadership-6
     c: 'Mao reads the Tibet Military Region committee''s telegram of Feb. 6: Tibetan rebels want Zhang Guohua brought down and call the Region''s committee "royalist"; they ask the Center to state a view soon. Mao to Lin, Zhou, Ye, Nie and Xu: find out whether Zhang Guohua, Zhou Renshan, Wang Qimei and others are good or bad and wire him in a day or two; a statement to be made; some matters are settled too slowly, Xinjiang to be settled quickly; some great matters too fast, without the Standing Committee''s leisure. On Feb. 12 the Military Commission replies: Zhang is on Mao''s line.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 7, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 121 (Feb. 7, 1967; Mao''s note to Lin Biao, Zhou, Ye Jianying, Nie Rongzhen and Xu Xiangqian: some questions handled too slowly, Xinjiang to be settled sooner, some great ones too fast); [[w.macfarquhar-maos-last-revolution]], 177 (Zhang Guohua, first secretary and military region commander in Tibet, gains from Mao''s wish to postpone the movement in military regions bordering enemy territory); [[w.jianguo-yilai-mao-zedong]], XVIII, 460–462 (Feb. 7, 1967; Mao''s note of Feb. 7 to Lin Biao, Zhou Enlai, Ye Jianying, Nie Rongzhen and Xu Xiangqian, with its postscript, and "Done, filed," Feb. 8; printed from the manuscript; note 1: the Cultural Revolution Group''s telegram of Feb. 24 to the Lhasa rebels backed the Commission''s; note 4: on Feb. 7 and 8 Zhou, Nie, Ye and Xu decided on military control in Xinjiang and the Production and Construction Corps); [[w.liu-jixian-ye-jianying-nianpu]], II, 958 (Feb. 7, 1967; Mao''s comment on a paper to Lin Biao 林彪, Zhou Enlai 周恩来, Ye Jianying 叶剑英, Nie Rongzhen 聂荣臻 and Xu Xiangqian 徐向前: some matters handled too slowly, Xinjiang 新疆 to be settled quickly; some great matters too fast, without the Standing Committee''s unhurried discussion). Made public: 2013. Check: the book (177 n.40) cites Mao wengao XII, 218–219, with no day; whether this telegram. To check: [[w.zedong-jianguo-yilai-mao-zedong]], XII, 218–219 (cited by [[w.macfarquhar-maos-last-revolution]], 177 n.40); Tibet Military Region Party committee, telegram to the Center, the Military Commission and the Cultural Revolution Group of Feb. 6, 1967 on the rebels'' attack on Zhang Guohua (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 461 n.1a). Names: Mao Zedong, Lin Biao, Zhou Enlai, Ye Jianying, Nie Rongzhen, Xu Xiangqian, Zhang Guohua, Zhou Renshan, Wang Qimei.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 7, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 121 (Feb. 7, 1967; Mao''s note to Lin Biao, Zhou, Ye Jianying, Nie Rongzhen and Xu Xiangqian: some questions handled too slowly, Xinjiang to be settled sooner, some great ones too fast); [[w.macfarquhar-maos-last-revolution]], 177 (Zhang Guohua, first secretary and military region commander in Tibet, gains from Mao''s wish to postpone the movement in military regions bordering enemy territory); [[w.jianguo-yilai-mao-zedong]], XVIII, 460–462 (Feb. 7, 1967; Mao''s note of Feb. 7 to Lin Biao, Zhou Enlai, Ye Jianying, Nie Rongzhen and Xu Xiangqian, with its postscript, and "Done, filed," Feb. 8; printed from the manuscript; note 1: the Cultural Revolution Group''s telegram of Feb. 24 to the Lhasa rebels backed the Commission''s; note 4: on Feb. 7 and 8 Zhou, Nie, Ye and Xu decided on military control in Xinjiang and the Production and Construction Corps); [[w.liu-jixian-ye-jianying-nianpu]], II, 958 (Feb. 7, 1967; Mao''s comment on a paper to Lin Biao 林彪, Zhou Enlai 周恩来, Ye Jianying 叶剑英, Nie Rongzhen 聂荣臻 and Xu Xiangqian 徐向前: some matters handled too slowly, Xinjiang 新疆 to be settled quickly; some great matters too fast, without the Standing Committee''s unhurried discussion). Made public: [[w.liu-jixian-ye-jianying-nianpu]], II, 958 (2007; copyright page seen: no 内部 mark). Check: the book (177 n.40) cites Mao wengao XII, 218–219, with no day; whether this telegram. The order: after [[cal.1967-02-07.china-leadership-6]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 120–121, 121). To check: [[w.zedong-jianguo-yilai-mao-zedong]], XII, 218–219 (cited by [[w.macfarquhar-maos-last-revolution]], 177 n.40); Tibet Military Region Party committee, telegram to the Center, the Military Commission and the Cultural Revolution Group of Feb. 6, 1967 on the rebels'' attack on Zhang Guohua (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 461 n.1a). Names: Mao Zedong, Lin Biao, Zhou Enlai, Ye Jianying, Nie Rongzhen, Xu Xiangqian, Zhang Guohua, Zhou Renshan, Wang Qimei.'
     src:
       c: 5f24c618
       rows:
@@ -1374,7 +1413,7 @@ entries:
     thread: china-seizures
     also: [china-zhou-cr]
     c: Zhou Enlai talks with Nie Rongzhen, Ye Jianying, Xu Xiangqian and the Xinjiang regional leaders on Xinjiang; judging the conditions for seizing power in the Region not ripe, he proposes military control of the Region and the Production and Construction Corps to push forward the "three-in-one".
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 121 (Feb. 7, 8, 1967); [[w.liu-jixian-ye-jianying-nianpu]], II, 958 (Feb. 7 and 8, 1967; Ye Jianying 叶剑英 with Nie Rongzhen and Xu Xiangqian at the meetings Zhou calls with the Xinjiang 新疆 regional leaders, on the problems the seizures of power raised there). Made public: 2020. Names: Zhou Enlai, Nie Rongzhen, Ye Jianying, Xu Xiangqian.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 121 (Feb. 7, 8, 1967); [[w.liu-jixian-ye-jianying-nianpu]], II, 958 (Feb. 7 and 8, 1967; Ye Jianying 叶剑英 with Nie Rongzhen and Xu Xiangqian at the meetings Zhou calls with the Xinjiang 新疆 regional leaders, on the problems the seizures of power raised there). Made public: [[w.liu-jixian-ye-jianying-nianpu]], II, 958 (2007; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai, Nie Rongzhen, Ye Jianying, Xu Xiangqian. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen).'
     tags: [name:zhou-enlai, name:nie-rongzhen, name:ye-jianying, name:xu-xiangqian, polity:prc, vis:only:prc]
   - id: cal.1967-02-07.china-leadership-5
     when: Feb. 7
@@ -1420,7 +1459,7 @@ entries:
       c: fcc86deb
       rows:
         - 'w.friedman-shadow-cold-war 155: all'
-    tags: [polity:tanzania, name:nyerere-julius-k]
+    tags: [polity:tz, name:nyerere-julius-k]
   - id: cal.1967-02-07.china-leadership-7
     when: Feb. 7
     date: '1967-02-07'
@@ -1578,8 +1617,10 @@ entries:
     date: '1967-02-08'
     thread: china-seizures
     also: [china-mao-cr]
+    follows:
+      - cal.1967-02-08.china-leadership-2
     c: 'Evening. Mao reads Zhou Enlai''s letter: the Center liaison meeting of Feb. 7 proposes to bring Jiang Hua, Cao Xiangren, Ye Fei, Tan Qilong, Jiang Weiqing and Liu Junxiu to Peking, to rest and be protected, and to put Peking and Tianjin under military control. Mao: "seen; returned to Zhou to keep."'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 8, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 121 (Feb. 8, 1967; Zhou''s letter to Mao and Lin Biao reporting Xinjiang, Tibet, Shandong, Jiangsu, Hunan, Shaanxi, Zhejiang, Yunnan and Guangxi, and proposing to bring Ye Fei, Tan Qilong, Jiang Weiqing, Yang Shangkui, Liu Junxiu and Jiang Hua to Peking to rest, and military control of Peking and Tianjin, beginning with the public security bureaus); [[w.zedong-mao-zedong-nianpu]], VI, Feb. 8, 1967 (the hour: 晚上). Made public: 2013. Names: Mao Zedong, Zhou Enlai, Jiang Hua, Cao Xiangren, Ye Fei, Tan Qilong, Jiang Weiqing, Liu Junxiu.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 8, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 121 (Feb. 8, 1967; Zhou''s letter to Mao and Lin Biao reporting Xinjiang, Tibet, Shandong, Jiangsu, Hunan, Shaanxi, Zhejiang, Yunnan and Guangxi, and proposing to bring Ye Fei, Tan Qilong, Jiang Weiqing, Yang Shangkui, Liu Junxiu and Jiang Hua to Peking to rest, and military control of Peking and Tianjin, beginning with the public security bureaus); [[w.zedong-mao-zedong-nianpu]], VI, Feb. 8, 1967 (the hour: 晚上). Made public: 2013. The order: after [[cal.1967-02-08.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 121, its order on the page). Names: Mao Zedong, Zhou Enlai, Jiang Hua, Cao Xiangren, Ye Fei, Tan Qilong, Jiang Weiqing, Liu Junxiu.'
     src:
       c: 87d69873
       rows:
@@ -1611,14 +1652,14 @@ entries:
       c: 42136cac
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 145: all'
-    tags: [polity:prc, polity:czechoslovakia]
+    tags: [polity:prc, polity:cs]
   - id: cal.1967-02-08.vietnam-diplomacy
     when: Feb. 8
     date: '1967-02-08'
     thread: vietnam-diplomacy
     c: India. Foreign Minister Chagla says his government notes with satisfaction Nguyễn Duy Trinh's statement that talks are possible once the bombing ends. The history lists U Thant's three points (stop the bombing of the North, scale down military action by all sides in the South, give the Front a part in any settlement) and de Gaulle's sharp criticism of the United States in the same days.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 326. See [[cal.1967-01-28.vietnam]]. Names: Nguyễn Duy Trinh, U Thant. Check: the place; the history gives the statement without one.'
-    tags: [polity:india, polity:drv, name:nguyen-duy-trinh, name:u-thant]
+    tags: [polity:in, polity:drv, name:nguyen-duy-trinh, name:u-thant]
   - id: cal.1967-02-08.china-leadership-3
     when: Feb. 8
     date: '1967-02-08'
@@ -1658,8 +1699,10 @@ entries:
     place: peking
     thread: china-seizures
     also: [china-foreign, comecon]
-    c: Peking 北京, the airport. Ye Jianying 叶剑英, with Xiao Hua 萧华, Yang Chengwu 杨成武 and others, sees off the Albanian military delegation 阿尔巴尼亚军事代表团 of Beqir Balluku 巴卢库 and *Qiake* 恰科, leaving Peking for Shanghai 上海.
-    n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 958. Names: Ye Jianying, Xiao Hua, Yang Chengwu, Beqir Balluku.'
+    follows:
+      - cal.1967-02-08.china-leadership-2
+    c: Peking 北京, the airport. Ye Jianying 叶剑英, with Xiao Hua 萧华, Yang Chengwu 杨成武 and others, sees off the Albanian military delegation 阿尔巴尼亚军事代表团 of Beqir Balluku 巴卢库 and "Qiake" 恰科, leaving Peking for Shanghai 上海.
+    n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 958. The order: after [[cal.1967-02-08.china-leadership-2]], the printed order alone ([[w.liu-jixian-ye-jianying-nianpu]], II, 958, its order on the page). Names: Ye Jianying, Xiao Hua, Yang Chengwu, Beqir Balluku.'
     tags: [polity:prc, name:ye-jianying, name:beqir-balluku, name:xiao-hua, name:yang-chengwu]
   - id: cal.1967-02-08.vietnam-air-war-2
     when: Feb. 8
@@ -1756,12 +1799,13 @@ entries:
     thread: china-seizures
     also: [china-mao-cr, china-army]
     c: 'Mao reads and revises the Military Commission''s draft rule, which Lin Biao sent him Feb. 7, that the army, supporting the proletarian left''s seizures of power, is not to fire at will: some changes; much support now goes to the right, not the left, and they are on the defensive; several instructions to be written from the experience, quickly.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 9, 1967. [[w.jianguo-yilai-mao-zedong]], XVIII, 463–465 (Feb. 9, 1967; the first note, 二月九日上午, on Lin Biao''s draft of Feb. 7, four articles; read on the page image). Made public: 2013. Split under R25b and R17: the Wengao (XVIII, 463, read on the page image) dates Mao''s second note, to Lin Biao, 二月九日下午; it is now an entry. Names: Mao Zedong, Lin Biao.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 9, 1967. [[w.jianguo-yilai-mao-zedong]], XVIII, 463–465 (Feb. 9, 1967; the first note, 二月九日上午, 463; read on the page image); [[w.jianguo-yilai-mao-zedong]], XVIII, 465 n.1 (Lin Biao''s draft of Feb. 7, four articles). Made public: 2013. Split under R25b and R17: the Wengao (XVIII, 463, read on the page image) dates Mao''s second note, to Lin Biao, 二月九日下午; it is now an entry. Names: Mao Zedong, Lin Biao.'
     src:
-      c: 3721a43d
+      c: 21d9ec6f
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, Feb. 9, 1967: 1'
-        - 'w.jianguo-yilai-mao-zedong XVIII, 463–465: 1'
+        - 'w.jianguo-yilai-mao-zedong XVIII, 463: 1'
+        - 'w.jianguo-yilai-mao-zedong XVIII, 465 n.1: 1'
     tags: [name:mao-zedong, name:lin-biao, polity:prc, vis:only:prc]
     time_range:
       - 1967-02-08T22:00Z
@@ -1812,8 +1856,11 @@ entries:
     date: '1967-02-09'
     thread: china-seizures
     also: [china-mao-cr]
+    follows:
+      - cal.1967-02-09.china-leadership
+      - cal.1967-02-09.china-seizures
     c: 'Mao to Chen Boda 陈伯达, on the Cultural Revolution Group''s *Wenhua geming jianbao* 文化革命简报 no. 390 of Feb. 7 with "The basic experience of the Heilongjiang Red Rebels'' struggle to seize power" (a three-in-one seizure with the provincial committee''s leading figures and the army''s; the papers, radio and public security first): may it be published and broadcast, revised where need be? The *Renmin ribao* 人民日报 prints it Feb. 10.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 466–467 (Feb. 9, 1967; Mao''s note; printed from the manuscript; note 1). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). To check: Cultural Revolution Group, office, Wenhua geming jianbao no. 390, Feb. 7, 1967, with "The basic experience of the Heilongjiang Red Rebels'' struggle to seize power" (printed in Renmin ribao, Feb. 10) (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 466 n.1). Names: Mao Zedong, Chen Boda.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 466–467 (Feb. 9, 1967; Mao''s note; printed from the manuscript; note 1). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). The order: after [[cal.1967-02-09.china-leadership]] and [[cal.1967-02-09.china-seizures]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVIII, 463–465, 466–467). To check: Cultural Revolution Group, office, Wenhua geming jianbao no. 390, Feb. 7, 1967, with "The basic experience of the Heilongjiang Red Rebels'' struggle to seize power" (printed in Renmin ribao, Feb. 10) (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 466 n.1). Names: Mao Zedong, Chen Boda.'
     src:
       c: 3bfb8da8
       rows:
@@ -1927,10 +1974,10 @@ entries:
     date: '1967-02-10'
     thread: china-seizures
     also: [china-mao-cr]
-    c: 'Mao presides over an enlarged Standing Committee meeting: Lin Biao, Zhou Enlai, Chen Boda, Kang Sheng, Li Fuchun, Ye Jianying, Jiang Qing and Wang Li.{1} He tells the Cultural Revolution Group to meet and criticizes Chen Boda and Jiang Qing for publicly naming and bringing down Tao Zhu: "a standing member bringing down a standing member," great in aim, small in talent;{2} they did it alone;{3} it is as before, he thinks: no reports, a blockade of him, the Premier excepted.{4} He proposes to widen the meeting: Chen Yi, Tan Zhenlin, Xu Xiangqian, Li Xiannian, Xie Fuzhi, Guan Feng, Qi Benyu.{5} Xiao Hua, Yang Chengwu and Ye Qun too, Zhang Chunqiao and Yao Wenyuan when in Peking; Chen Yun and Zhu De not to be told.{6} Chen Boda offers a self-criticism, and Mao stops him.{7} The matter to be raised only here and in the Group.{8}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 10, 1967. [[w.macfarquhar-maos-last-revolution]], 188–189, 191 (Mao, by Wang Li''s account angry after reading a transcript of the Jan. 4 attacks on Tao Zhu, faults Chen Boda and Jiang Qing; Chen offers a self-criticism and Mao stops him; the Group to criticize the two, with Zhang Chunqiao and Yao Wenyuan called back from Shanghai; more members to be called to such meetings); [[w.mao-zedong-zhuan]], VI, ch. 76 n.27 (Feb. 10 Mao at the enlarged Standing Committee meeting, as Wang Li later told, n.27: to Chen Boda, ''you, one standing member bringing down another''; to Jiang Qing, ''eyes high, hand low, ambition large, talent small; with Tao Zhu overthrown no one else was involved, it was you two alone''; ''I see it is as before, no reports to me, a blockade of me, the Premier excepted''; Chen Boda and Jiang Qing had named Tao Zhu in public among the masses without reporting to the Center; Mao ends by asking the Group to meet and criticize Chen and Jiang). [[w.yang-jisheng-tiandi-fanfu]], I, 386–387 (Mao, at an enlarged Standing Committee meeting, upbraids Chen Boda, "a standing member bringing down a standing member," and Jiang Qing, "your eyes higher than your hands"; he checked the record: only Chen spoke and Jiang broke in; the matter to be raised only here and in the Group; Ye Jianying tells the marshals and Li Fuchun the vice-premiers); [[w.jian-zhou-enlai]], 568 (Mao urges Jiang to criticize herself, "high aspirations but low capacity"; the Group "an independent kingdom that has ignored the Politburo and its Standing Committee"; no intention of "bringing down all cadres," "anarchism in action"; the Shanghai Commune "a huge matter ... not discussed in advance"; Chen puts it "days later" than Feb. 11); [[w.teiwes-tragedy-of-lin-biao]], 71, 78 n.42 (Mao''s rebuke of "one Standing Committee member [Chen] knocking over another [Tao]," Chen Boda and Jiang Qing to make self-criticisms; on the same occasion in early February he reportedly complains to Lin: "You kept me in the dark like you have always done in the past"); [[w.chen-yi-nianpu]], 1184 (Feb. 10, 1967; Mao announces that the enlarged Standing Committee will be enlarged further, with Chen Yi, Tan Zhenlin, Li Xiannian, Xu Xiangqian, Guan Feng, Qi Benyu 戚本禹, Xie Fuzhi, Xiao Hua, Yang Chengwu and Ye Qun 叶群, and Zhang Chunqiao and Yao Wenyuan when in Peking; Chen Yun, Zhu De and Liu Shaoqi not to be told); [[w.dikotter-cultural-revolution]], 135–136 n.18 (Mao, irritated with the Group, calls it politically inexperienced and arrogant, Chen Boda an "opportunist," and tells Jiang Qing she has great aspirations but not an ounce of talent: "You don''t report to me, you block me out!"); [[w.liu-jixian-ye-jianying-nianpu]], II, 958–959 (Feb. 10, 1967; Ye Jianying 叶剑英 at the enlarged Standing Committee Mao calls; Mao: the enlarged Standing Committee to be widened, Chen Yi 陈毅, Tan Zhenlin 谭震林, Li Xiannian 李先念, Xu Xiangqian 徐向前, Guan Feng 关锋, Qi Benyu 戚本禹, Xie Fuzhi 谢富治, Xiao Hua 萧华, Yang Chengwu 杨成武 and Ye Qun 叶群 added, Zhang Chunqiao 张春桥 and Yao Wenyuan 姚文元 when in Peking; Chen Yun 陈云, Zhu De 朱德 and Nie Rongzhen 聂荣臻 not to be told). Made public: 1993. Check: the day: Yang (I, 387) prints the meeting "12月10日", after Jiang Qing''s denunciation of Tao Zhu of Jan. 4, 1967, and before the Huairen Hall meeting of Feb. 11. To check: [[w.chen-boda-zuihou-koushu]], 326 (cited by [[w.macfarquhar-maos-last-revolution]], 188 n.36); [[w.li-xianchang-lishi]], 29–30 (cited by [[w.macfarquhar-maos-last-revolution]], 189 n.38); [[w.xuan-wenhua-dageming-jianshi]], 148 (cited by [[w.macfarquhar-maos-last-revolution]], 191 n.46a); [[w.li-wang-li-fansi-lu]], II, 974 (cited by [[w.macfarquhar-maos-last-revolution]], 191 n.46b); Interview 访问 with Wang Li 王力, Aug. 12, 1983 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.27); [[w.yanchi-tao-zhu-zai-wenhua]], 207–211, 214–216, 224–226, 229–234 (cited by [[w.teiwes-tragedy-of-lin-biao]], 71 n.29a); [[w.ye-yonglie-chen-boda]], 348–349, 366 (cited by [[w.teiwes-tragedy-of-lin-biao]], 71 n.29b); *Dangshi ziliao tongxun*, no. 10 (dated "1978" in the note; the bibliography lists no. 10 of 1987, Tan Zhongji''s article), on Mao''s complaint to Lin Biao in early February 1967, 5 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.42); [[w.xianzhi-mao-zedong-zhuan-1949]], 1480–1481 (cited by [[w.dikotter-cultural-revolution]], 136 n.18a); [[w.pu-weihua-zalan-jiu-shijie]], 447–448 (cited by [[w.dikotter-cultural-revolution]], 136 n.18b). Names: Mao Zedong, Lin Biao, Zhou Enlai, Chen Boda, Kang Sheng, Li Fuchun, Ye Jianying, Jiang Qing, Wang Li, Tao Zhu, Chen Yi, Tan Zhenlin, Xu Xiangqian, Li Xiannian, Xie Fuzhi, Guan Feng, Qi Benyu, Ye Qun, Zhang Chunqiao, Yao Wenyuan, Chen Yun, Zhu De, Xiao Hua, Yang Chengwu.'
+    c: 'Mao presides over an enlarged Standing Committee meeting: Lin Biao, Zhou Enlai, Chen Boda, Kang Sheng, Li Fuchun, Ye Jianying, Jiang Qing and Wang Li.{1} He tells the Cultural Revolution Group to meet and criticizes Chen Boda and Jiang Qing for publicly naming and bringing down Tao Zhu: "a standing member bringing down a standing member," great in aim, small in talent;{2} they did it alone;{3} it is as before, he thinks: no reports, a blockade of him, the Premier excepted.{4} He proposes to widen the meeting: Chen Yi, Tan Zhenlin, Xu Xiangqian, Li Xiannian, Xie Fuzhi, Guan Feng, Qi Benyu.{5} Xiao Hua, Yang Chengwu and Ye Qun too, Zhang Chunqiao and Yao Wenyuan when in Peking; Chen Yun and Zhu De not to be told.{6} Nie Rongzhen not to be told either.{9} Chen Boda offers a self-criticism, and Mao stops him.{7} The matter to be raised only here and in the Group.{8} Yang: Mao says he checked the record; only Chen Boda spoke, and Jiang Qing broke in.{10}'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 10, 1967. [[w.macfarquhar-maos-last-revolution]], 188–189, 191 (Mao, by Wang Li''s account angry after reading a transcript of the Jan. 4 attacks on Tao Zhu, faults Chen Boda and Jiang Qing; Chen offers a self-criticism and Mao stops him; the Group to criticize the two, with Zhang Chunqiao and Yao Wenyuan called back from Shanghai; more members to be called to such meetings); [[w.mao-zedong-zhuan]], VI, ch. 76 n.27 (Feb. 10 Mao at the enlarged Standing Committee meeting, as Wang Li later told, n.27: to Chen Boda, ''you, one standing member bringing down another''; to Jiang Qing, ''eyes high, hand low, ambition large, talent small; with Tao Zhu overthrown no one else was involved, it was you two alone''; ''I see it is as before, no reports to me, a blockade of me, the Premier excepted''; Chen Boda and Jiang Qing had named Tao Zhu in public among the masses without reporting to the Center; Mao ends by asking the Group to meet and criticize Chen and Jiang). [[w.yang-jisheng-tiandi-fanfu]], I, 386–387 (Mao, at an enlarged Standing Committee meeting, upbraids Chen Boda, "a standing member bringing down a standing member," and Jiang Qing, "your eyes higher than your hands"; he checked the record: only Chen spoke and Jiang broke in; the matter to be raised only here and in the Group; Ye Jianying tells the marshals and Li Fuchun the vice-premiers); [[w.jian-zhou-enlai]], 568 (Mao urges Jiang to criticize herself, "high aspirations but low capacity"; the Group "an independent kingdom that has ignored the Politburo and its Standing Committee"; no intention of "bringing down all cadres," "anarchism in action"; the Shanghai Commune "a huge matter ... not discussed in advance"; Chen puts it "days later" than Feb. 11); [[w.teiwes-tragedy-of-lin-biao]], 71, 78 n.42 (Mao''s rebuke of "one Standing Committee member [Chen] knocking over another [Tao]," Chen Boda and Jiang Qing to make self-criticisms; on the same occasion in early February he reportedly complains to Lin: "You kept me in the dark like you have always done in the past"); [[w.chen-yi-nianpu]], 1184 (Feb. 10, 1967; Mao announces that the enlarged Standing Committee will be enlarged further, with Chen Yi, Tan Zhenlin, Li Xiannian, Xu Xiangqian, Guan Feng, Qi Benyu 戚本禹, Xie Fuzhi, Xiao Hua, Yang Chengwu and Ye Qun 叶群, and Zhang Chunqiao and Yao Wenyuan when in Peking; Chen Yun, Zhu De and Nie Rongzhen not to be told); [[w.dikotter-cultural-revolution]], 135–136 n.18 (Mao, irritated with the Group, calls it politically inexperienced and arrogant, Chen Boda an "opportunist," and tells Jiang Qing she has great aspirations but not an ounce of talent: "You don''t report to me, you block me out!"); [[w.liu-jixian-ye-jianying-nianpu]], II, 958–959 (Feb. 10, 1967; Ye Jianying 叶剑英 at the enlarged Standing Committee Mao calls; Mao: the enlarged Standing Committee to be widened, Chen Yi 陈毅, Tan Zhenlin 谭震林, Li Xiannian 李先念, Xu Xiangqian 徐向前, Guan Feng 关锋, Qi Benyu 戚本禹, Xie Fuzhi 谢富治, Xiao Hua 萧华, Yang Chengwu 杨成武 and Ye Qun 叶群 added, Zhang Chunqiao 张春桥 and Yao Wenyuan 姚文元 when in Peking; Chen Yun 陈云, Zhu De 朱德 and Nie Rongzhen 聂荣臻 not to be told); [[w.chen-yi-nianpu]], 1184; [[w.liu-jixian-ye-jianying-nianpu]], II, 959; [[w.yang-jisheng-tiandi-fanfu]], I, 387. Made public: abroad, [[w.li-xianchang-lishi]], 29–30 (Hong Kong, 1993; cited by [[w.macfarquhar-maos-last-revolution]], 189 n.38); in China, [[w.chen-yi-nianpu]], 1184 (1995; copyright page seen: no 内部 mark). Check: the day: Yang (I, 387) prints the meeting "12月10日", after Jiang Qing''s denunciation of Tao Zhu of Jan. 4, 1967, and before the Huairen Hall meeting of Feb. 11. To check: [[w.chen-boda-zuihou-koushu]], 326 (cited by [[w.macfarquhar-maos-last-revolution]], 188 n.36); [[w.li-xianchang-lishi]], 29–30 (cited by [[w.macfarquhar-maos-last-revolution]], 189 n.38); [[w.xuan-wenhua-dageming-jianshi]], 148 (cited by [[w.macfarquhar-maos-last-revolution]], 191 n.46a); [[w.li-wang-li-fansi-lu]], II, 974 (cited by [[w.macfarquhar-maos-last-revolution]], 191 n.46b); Interview 访问 with Wang Li 王力, Aug. 12, 1983 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.27); [[w.yanchi-tao-zhu-zai-wenhua]], 207–211, 214–216, 224–226, 229–234 (cited by [[w.teiwes-tragedy-of-lin-biao]], 71 n.29a); [[w.ye-yonglie-chen-boda]], 348–349, 366 (cited by [[w.teiwes-tragedy-of-lin-biao]], 71 n.29b); *Dangshi ziliao tongxun*, no. 10 (dated "1978" in the note; the bibliography lists no. 10 of 1987, Tan Zhongji''s article), on Mao''s complaint to Lin Biao in early February 1967, 5 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.42); [[w.xianzhi-mao-zedong-zhuan-1949]], 1480–1481 (cited by [[w.dikotter-cultural-revolution]], 136 n.18a); [[w.pu-weihua-zalan-jiu-shijie]], 447–448 (cited by [[w.dikotter-cultural-revolution]], 136 n.18b). Names: Mao Zedong, Lin Biao, Zhou Enlai, Chen Boda, Kang Sheng, Li Fuchun, Ye Jianying, Jiang Qing, Wang Li, Tao Zhu, Chen Yi, Tan Zhenlin, Xu Xiangqian, Li Xiannian, Xie Fuzhi, Guan Feng, Qi Benyu, Ye Qun, Zhang Chunqiao, Yao Wenyuan, Chen Yun, Zhu De, Xiao Hua, Yang Chengwu, Nie Rongzhen. Check: *Dangshi ziliao tongxun*, no. 10, which Teiwes and Sun (78 n.42) cite for Mao''s complaint to Lin Biao in early February: its year (the note says 1978, the bibliography 1987) and whether it was printed for internal circulation; if open, it is the earliest printing in China of Mao''s complaint and is named there; if internal, it goes under "Printed for internal circulation:".'
     src:
-      c: a6f3671e
+      c: 06b4ee4e
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, Feb. 10, 1967: 1, 2, 3, 4, 5'
         - 'w.macfarquhar-maos-last-revolution 188–189, 191: 1, 2, 3, 7'
@@ -1940,10 +1987,12 @@ entries:
         - 'w.jian-zhou-enlai 568: 2'
         - 'w.teiwes-tragedy-of-lin-biao 71, 78 n.42: 2'
         - 'via x.undated.dangshi-ziliao-tongxun-no-10: ?'
-        - 'w.chen-yi-nianpu 1184: 5, 6'
         - 'w.dikotter-cultural-revolution 135–136 n.18: 2, 4'
         - 'w.liu-jixian-ye-jianying-nianpu II, 958–959: 1, 5, 6'
-    tags: [name:mao-zedong, name:lin-biao, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:li-fuchun, name:ye-jianying, name:jiang-qing, name:tao-zhu, name:chen-yi, name:tan-zhenlin, name:xu-xiangqian, name:li-xiannian, name:xie-fuzhi, polity:prc, vis:only:prc, name:ye-qun, name:zhang-chunqiao, name:yao-wenyuan, name:chen-yun, name:zhu-de, ok:fields-place, name:guan-feng, name:qi-benyu, name:wang-li, name:xiao-hua, name:yang-chengwu]
+        - 'w.chen-yi-nianpu 1184: 5, 6, 9'
+        - 'w.liu-jixian-ye-jianying-nianpu II, 959: 9'
+        - 'w.yang-jisheng-tiandi-fanfu I, 387: 10'
+    tags: [name:mao-zedong, name:lin-biao, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:li-fuchun, name:ye-jianying, name:jiang-qing, name:tao-zhu, name:chen-yi, name:tan-zhenlin, name:xu-xiangqian, name:li-xiannian, name:xie-fuzhi, polity:prc, vis:only:prc, name:ye-qun, name:zhang-chunqiao, name:yao-wenyuan, name:chen-yun, name:zhu-de, ok:fields-place, name:guan-feng, name:qi-benyu, name:wang-li, name:xiao-hua, name:yang-chengwu, name:nie-rongzhen, ok:note-substance]
   - id: cal.1967-02-10.china-leadership-2
     when: Feb. 10
     date: '1967-02-10'
@@ -1952,7 +2001,7 @@ entries:
     follows:
       - cal.1967-02-10.china-leadership
     c: 'Zhou Enlai, after the meeting at Mao''s, calls the liaison meeting of Center Party, government and army heads and Cultural Revolution Group members, which adopts the Military Commission''s Several Provisions on the Cultural Revolution in Organs above Army Level: the "four bigs" by stages, under the Party committees; none in units below army level; no seizing of power from below, no storming of military leading organs, no fighting groups in them. He sends it to Mao and Lin Biao.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 122 (Feb. 10, 1967); [[w.liu-jixian-ye-jianying-nianpu]], II, 959 (Feb. 10, 1967; Ye Jianying 叶剑英 at the liaison meeting Zhou calls, which passes the Military Commission''s Several Provisions on the Cultural Revolution in organs above army level 《关于军以上领导机关文化大革命的几项规定》). Made public: 2020. Names: Zhou Enlai, Mao Zedong, Lin Biao.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 122 (Feb. 10, 1967); [[w.liu-jixian-ye-jianying-nianpu]], II, 959 (Feb. 10, 1967; Ye Jianying 叶剑英 at the liaison meeting Zhou calls, which passes the Military Commission''s Several Provisions on the Cultural Revolution in organs above army level 《关于军以上领导机关文化大革命的几项规定》). Made public: [[w.liu-jixian-ye-jianying-nianpu]], II, 959 (2007; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai, Mao Zedong, Lin Biao. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen).'
     tags: [name:zhou-enlai, name:mao-zedong, name:lin-biao, polity:prc, vis:only:prc]
   - id: cal.1967-02-10.china
     when: Feb. 10
@@ -2118,8 +2167,10 @@ entries:
     date: '1967-02-11'
     thread: china-zhou
     also: [china-army]
+    follows:
+      - cal.1967-02-11.china-leadership-6
     c: 'Zhou Enlai receives Xian delegates from eight units. Wang Renzhong is gravely ill and Mao told him to bring Wang back to rest; for ten days he could not find him, and had to order the military region to find him by a time; only today was Wang handed over: "anarchism and liberalism have flooded to the edge."'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 122–123 (Feb. 11, 1967). Made public: 2020. Names: Zhou Enlai, Wang Renzhong, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 122–123 (Feb. 11, 1967). Made public: 2020. The order: after [[cal.1967-02-11.china-leadership-6]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 121–122, 122–123). Names: Zhou Enlai, Wang Renzhong, Mao Zedong.'
     tags: [name:zhou-enlai, name:mao-zedong, polity:prc, vis:only:prc, name:wang-renzhong]
   - id: cal.1967-02-11.china-leadership-3
     when: Feb. 11
@@ -2127,8 +2178,10 @@ entries:
     place: peking
     thread: china-seizures
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-02-11.china-leadership-2
     c: 'Zhou Enlai chairs the Center''s liaison meeting at Huairen Hall.{1} Ye Jianying and Xu Xiangqian and others confront face to face the Cultural Revolution Group''s throwing the Party and the army into confusion.{2} Ye to Chen Boda: "you have thrown the Party into confusion, the government, the factories and villages, and still not enough, you must throw the army too; what do you want? Can there be revolution without the Party''s leadership? Without the army?"{3} Xu, thumping the table: the army is the pillar of the dictatorship of the proletariat;{4} shall men like Kuai Dafu command it?{5} Kang Sheng defends Chen.{6} Ye: the Shanghai seizure renamed the Shanghai Commune without the Politburo.{7} Nie Rongzhen on the arrests of the United Action members.{8} Chen Yi, Tan Zhenlin, Li Fuchun and Li Xiannian also object.{9} Zhou ends the meeting.{10} The agenda is "grasping revolution and promoting production"; of the Group only Chen Boda, Kang Sheng and Wang Li are present.{11}'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 123 (Feb. 11, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 191–192 (on the agenda "grasping revolution and promoting production"; of the Group only Chen Boda, Kang Sheng and Wang Li present; Kang Sheng defends Chen; Ye Jianying on the Shanghai Commune; Chen Boda abashed; Zhou ends the meeting; Chen Yi''s whispered praise of Ye); [[w.deng-xiaoping-nianpu-1904]], III, 1936 (Feb. 11 and 16, 1967; the nianpu: Tan Zhenlin, Chen Yi, Ye Jianying, Li Fuchun, Li Xiannian, Xu Xiangqian, Nie Rongzhen and others speak in turn at the Center''s head-bumping meetings, criticizing sharply the many wrong ways of the Central Cultural Revolution Group; before that several leaders of the Military Commission quarrelled sharply on the army''s stability with Jiang Qing, Chen Boda and Kang Sheng at the enlarged Commission meeting of Jan. 19; their resistance is slandered as the ''February countercurrent'' and suppressed; after it the Cultural Revolution Group in the main takes over the Politburo''s function, and the Center''s head-bumping meeting that Zhou Enlai had presided over is replaced by the Group''s); [[w.yang-jisheng-tiandi-fanfu]], I, 388 (Zhou presides at Huairen Hall 懷仁堂; Ye Jianying to Kang Sheng, Chen Boda and Zhang Chunqiao: you have thrown the Party, the government, the factories and the villages into confusion and now would the army; renaming Shanghai''s power the "Shanghai Commune" without the Politburo; Xu Xiangqian bangs the table, the army the pillar of the dictatorship; Nie Rongzhen on the arrests of the United Action members, children struggled to bring down their fathers); [[w.jian-zhou-enlai]], 568 (Ye Jianying, pointing at Jiang: "You have caused chaos in the party, in the government, and in factories and the countryside! Now, you even try to bring chaos to the military"; the Shanghai Commune started "without going through the Politburo"; Xu Xiangqian: "The army is a pillar of the revolution; do you still want it? If not, I will quit!"; Zhou calm, neither joining nor stopping them); [[w.chen-yi-nianpu]], 1184 (Feb. 11, 1967, afternoon, Huairen Hall 怀仁堂; Chen Yi with Tan Zhenlin, Ye Jianying, Li Fuchun, Li Xiannian, Xu Xiangqian and Nie Rongzhen strongly objects to the wrong ways of the Cultural Revolution); [[w.dikotter-cultural-revolution]], 136 n.19 (at a meeting of the central leadership the day after, Ye Jianying lays into Chen Boda: "You have made a mess of the government, a mess of the party ..."; Xu Xiangqian bangs the table: "For people like Kuai Dafu to lead the army?"); [[w.liu-jixian-ye-jianying-nianpu]], II, 959–960 (Feb. 11, 1967; Huairen Hall 怀仁堂, Zhongnanhai 中南海; Ye Jianying 叶剑英 with Xu Xiangqian 徐向前, Nie Rongzhen 聂荣臻 and others against the Cultural Revolution Group 中央文革; to Chen Boda 陈伯达 and Zhang Chunqiao 张春桥: you have thrown the Party, the government, the factories and villages into confusion, and must throw the army too; the Shanghai seizure renamed the Shanghai Commune without the Politburo''s discussion; to Chen Boda, in mockery: we do not read books or papers, nor know the Paris Commune''s principles; explain them); [[w.chen-yun-nianpu-xiuding]], III, 160 (Feb. 11: the Politburo members and Military Commission leaders criticize the Cultural Revolution Group to its face (with Feb. 16, the "February adverse current")); [[w.macfarquhar-maos-last-revolution]], 191–192. Made public: 1988. To check: [[w.xuan-wenhua-dageming-jianshi]], 148 (cited by [[w.macfarquhar-maos-last-revolution]], 191 n.51); [[w.nianyi-da-dongluande-niandai]], 208 (cited by [[w.macfarquhar-maos-last-revolution]], 192 n.53, n.54); Zhonggong zhongyang dangshi yanjiushi 中共中央黨史研究室, *Zhongguo gongchandang lishi* 《中國共產黨歷史》, vol. 2 (1949–1978) (Zhonggong dangshi chubanshe 中共黨史出版社, 2011), 788 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 388 n.6); [[w.fan-shuo-ye-jianying-zhuan]], 586–587 (cited by [[w.jian-zhou-enlai]], 568 n.10a); [[w.pu-weihua-zalan-jiu-shijie]], 449–450 (cited by [[w.jian-zhou-enlai]], 568 n.11a); [[w.xu-xiangqian-zhuan]], 532 (cited by [[w.jian-zhou-enlai]], 568 n.11b); [[w.liu-wusheng-wenge-zhong-de-zhou-enlai]], 192 (cited by [[w.jian-zhou-enlai]], 568 n.12); Wang Guangyu, *Qingshi nanyin* (2011), 121 (cited by [[w.dikotter-cultural-revolution]], 136 n.19). Names: Zhou Enlai, Ye Jianying, Xu Xiangqian, Chen Boda, Kuai Dafu, Kang Sheng, Nie Rongzhen, Chen Yi, Tan Zhenlin, Li Fuchun, Li Xiannian, Wang Li.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 123 (Feb. 11, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 191–192 (on the agenda "grasping revolution and promoting production"; of the Group only Chen Boda, Kang Sheng and Wang Li present; Kang Sheng defends Chen; Ye Jianying on the Shanghai Commune; Chen Boda abashed; Zhou ends the meeting; Chen Yi''s whispered praise of Ye); [[w.deng-xiaoping-nianpu-1904]], III, 1936 (Feb. 11 and 16, 1967; the nianpu: Tan Zhenlin, Chen Yi, Ye Jianying, Li Fuchun, Li Xiannian, Xu Xiangqian, Nie Rongzhen and others speak in turn at the Center''s head-bumping meetings, criticizing sharply the many wrong ways of the Central Cultural Revolution Group; before that several leaders of the Military Commission quarrelled sharply on the army''s stability with Jiang Qing, Chen Boda and Kang Sheng at the enlarged Commission meeting of Jan. 19; their resistance is slandered as the ''February countercurrent'' and suppressed; after it the Cultural Revolution Group in the main takes over the Politburo''s function, and the Center''s head-bumping meeting that Zhou Enlai had presided over is replaced by the Group''s); [[w.yang-jisheng-tiandi-fanfu]], I, 388 (Zhou presides at Huairen Hall 懷仁堂; Ye Jianying to Kang Sheng, Chen Boda and Zhang Chunqiao: you have thrown the Party, the government, the factories and the villages into confusion and now would the army; renaming Shanghai''s power the "Shanghai Commune" without the Politburo; Xu Xiangqian bangs the table, the army the pillar of the dictatorship; Nie Rongzhen on the arrests of the United Action members, children struggled to bring down their fathers); [[w.jian-zhou-enlai]], 568 (Ye Jianying, pointing at Jiang: "You have caused chaos in the party, in the government, and in factories and the countryside! Now, you even try to bring chaos to the military"; the Shanghai Commune started "without going through the Politburo"; Xu Xiangqian: "The army is a pillar of the revolution; do you still want it? If not, I will quit!"; Zhou calm, neither joining nor stopping them); [[w.chen-yi-nianpu]], 1184 (Feb. 11, 1967, afternoon, Huairen Hall 怀仁堂; Chen Yi with Tan Zhenlin, Ye Jianying, Li Fuchun, Li Xiannian, Xu Xiangqian and Nie Rongzhen strongly objects to the wrong ways of the Cultural Revolution); [[w.dikotter-cultural-revolution]], 136 n.19 (at a meeting of the central leadership the day after, Ye Jianying lays into Chen Boda: "You have made a mess of the government, a mess of the party ..."; Xu Xiangqian bangs the table: "For people like Kuai Dafu to lead the army?"); [[w.liu-jixian-ye-jianying-nianpu]], II, 959–960 (Feb. 11, 1967; Huairen Hall 怀仁堂, Zhongnanhai 中南海; Ye Jianying 叶剑英 with Xu Xiangqian 徐向前, Nie Rongzhen 聂荣臻 and others against the Cultural Revolution Group 中央文革; to Chen Boda 陈伯达 and Zhang Chunqiao 张春桥: you have thrown the Party, the government, the factories and villages into confusion, and must throw the army too; the Shanghai seizure renamed the Shanghai Commune without the Politburo''s discussion; to Chen Boda, in mockery: we do not read books or papers, nor know the Paris Commune''s principles; explain them); [[w.chen-yun-nianpu-xiuding]], III, 160 (Feb. 11: the Politburo members and Military Commission leaders criticize the Cultural Revolution Group to its face (with Feb. 16, the "February adverse current")); [[w.macfarquhar-maos-last-revolution]], 191–192. Made public: 1988. The order: after [[cal.1967-02-11.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 122–123, 123). To check: [[w.xuan-wenhua-dageming-jianshi]], 148 (cited by [[w.macfarquhar-maos-last-revolution]], 191 n.51); [[w.nianyi-da-dongluande-niandai]], 208 (cited by [[w.macfarquhar-maos-last-revolution]], 192 n.53, n.54); Zhonggong zhongyang dangshi yanjiushi 中共中央黨史研究室, *Zhongguo gongchandang lishi* 《中國共產黨歷史》, vol. 2 (1949–1978) (Zhonggong dangshi chubanshe 中共黨史出版社, 2011), 788 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 388 n.6); [[w.fan-shuo-ye-jianying-zhuan]], 586–587 (cited by [[w.jian-zhou-enlai]], 568 n.10a); [[w.pu-weihua-zalan-jiu-shijie]], 449–450 (cited by [[w.jian-zhou-enlai]], 568 n.11a); [[w.xu-xiangqian-zhuan]], 532 (cited by [[w.jian-zhou-enlai]], 568 n.11b); [[w.liu-wusheng-wenge-zhong-de-zhou-enlai]], 192 (cited by [[w.jian-zhou-enlai]], 568 n.12); Wang Guangyu, *Qingshi nanyin* (2011), 121 (cited by [[w.dikotter-cultural-revolution]], 136 n.19). Names: Zhou Enlai, Ye Jianying, Xu Xiangqian, Chen Boda, Kuai Dafu, Kang Sheng, Nie Rongzhen, Chen Yi, Tan Zhenlin, Li Fuchun, Li Xiannian, Wang Li.'
     src:
       c: 85fbfa35
       rows:
@@ -2154,16 +2207,22 @@ entries:
     date: '1967-02-11'
     thread: china-seizures
     also: [china-army]
+    follows:
+      - cal.1967-02-11.china-leadership-2
+      - cal.1967-02-11.china-leadership-3
     c: 'Du Ping, political commissar of the Nanjing Military Region, as the Center''s representative at the Zhejiang Military District, meets Chen Liyun, Nan Ping, Ruan Xianbang and rebel delegates and conveys Zhou Enlai''s instruction: the Center sends a special plane the evening of the 11th to take Jiang Hua to Peking, and he must be taken safely to Jiaxing airfield.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 123 (Feb. 11, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Du Ping, Jiang Hua, Chen Liyun, Nan Ping.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 123 (Feb. 11, 1967, the item after). Made public: 2020. The order: after [[cal.1967-02-11.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 122–123, 123). The order: after [[cal.1967-02-11.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 123, its order on the page). Names: Zhou Enlai, Du Ping, Jiang Hua, Chen Liyun, Nan Ping.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:chen-liyun, name:du-ping, name:jiang-hua, name:nan-ping]
   - id: cal.1967-02-11.china-leadership-5
     when: Feb. 11
     date: '1967-02-11'
     thread: china-seizures
     also: [china-zhou-cr, china-agriculture]
+    follows:
+      - cal.1967-02-11.china-leadership-2
+      - cal.1967-02-11.china-leadership-4
     c: 'Zhou Enlai receives the rebel delegates of the Agriculture, State Farms and Land Reclamation and Aquatic Products ministries, the Meteorological Bureau and the Farm Office, which have seized power: fire the first shot of spring plowing; farming is seasonal and lost once the season is gone; each unit to study its production team well; the farm branch to prepare an appeal to the whole country to grasp revolution and promote production.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 123 (Feb. 11, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 123 (Feb. 11, 1967, the item after). Made public: 2020. The order: after [[cal.1967-02-11.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 122–123, 123). The order: after [[cal.1967-02-11.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 123, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-02-11.china-leadership-7
     when: Feb. 11
@@ -2171,8 +2230,10 @@ entries:
     place: peking
     thread: china-seizures
     also: [soviet-union, china-zhou-cr, china-foreign]
+    follows:
+      - cal.1967-02-11.china-leadership-3
     c: Zhou attends the rally of 100,000 in the capital denouncing the Soviet leading clique.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 508 (Feb. 11, 1967; Beijing; the time not given); [[w.chen-yi-nianpu]], 1185 (Feb. 11, 1967, afternoon, the Workers'' Stadium; Chen Yi speaks, greeting the students and embassy staff come home; the Soviet revisionist leading group''s fascist acts a grave provocation to the Chinese people and an insult to the Soviet people and to Lenin). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 508 (Feb. 11, 1967; Beijing; the time not given); [[w.chen-yi-nianpu]], 1185 (Feb. 11, 1967, afternoon, the Workers'' Stadium; Chen Yi speaks, greeting the students and embassy staff come home; the Soviet revisionist leading group''s fascist acts a grave provocation to the Chinese people and an insult to the Soviet people and to Lenin). The order: after [[cal.1967-02-11.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1184, 1185). Names: Zhou Enlai.'
     src:
       c: a89e5f53
       rows:
@@ -2190,14 +2251,16 @@ entries:
     place: peking
     thread: china-foreign
     also: [japan]
+    follows:
+      - cal.1967-02-11.china-leadership-3
     c: Chen Yi receives Japanese friends visiting Beijing, among them the writers Ema Mitsuru and Toyoda Masako, Harada Tsukasa, standing director of the Japan International Trade Promotion Association, Kimura Ichizō, standing director of its Kansai office, and the heads of its Tokai, Ishikawa, Kobe and Kyoto branch offices.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 146 (Feb. 11, 1967); [[w.chen-yi-nianpu]], 1185 (Feb. 11, 1967; with Toyoda Masako 丰田正子, Hagiwara Teiji 荻原定司 (so printed) and Kimura Ichizō 木村一三 of the Japan International Trade Promotion Association, its regional branch heads and 安井正幸 of the Tōhō Shoten). Names: Chen Yi. Check: the names, from the Chinese 江马修, 丰田正子 and 原定司.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 146 (Feb. 11, 1967); [[w.chen-yi-nianpu]], 1185 (Feb. 11, 1967; with Toyoda Masako 丰田正子, Hagiwara Teiji 荻原定司 (so printed) and Kimura Ichizō 木村一三 of the Japan International Trade Promotion Association, its regional branch heads and 安井正幸 of the Tōhō Shoten). The order: after [[cal.1967-02-11.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1184, 1185). Names: Chen Yi. Check: the names, from the Chinese 江马修, 丰田正子 and 原定司.'
     src:
       c: 010e3b11
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 146: all'
         - 'w.chen-yi-nianpu 1185: ?'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    tags: [polity:prc, polity:jp, name:chen-yi]
   - id: cal.1967-02-11.vietnam-hanoi
     when: Feb. 11–Apr. 7
     date: '1967-02-11'
@@ -2339,7 +2402,7 @@ entries:
     also: [africa]
     c: 'Chen Yi 陈毅 at the Capital Airport 首都机场, Peking 北京, to welcome the Mauritanian government delegation led by Birane Mamadou Wane 比拉尼·马马杜·瓦尼, Minister of Foreign Affairs and Planning;{1} on arriving he says angrily that at the Foreign Ministry''s meeting days before he was made to bow and confess: what crime? after forty years of revolution he will fight with his old life; let all the schools in Peking and the country come to seize him, he is not afraid.{2}'
     n: '[[w.chen-yi-nianpu]], 1185. The words: 上午 (1185). Made public: 1995. Names: Chen Yi.'
-    tags: [polity:prc, polity:mauritania, name:chen-yi, vis:only:prc@2]
+    tags: [polity:prc, polity:mr, name:chen-yi, vis:only:prc@2]
     time_range:
       - 1967-02-11T22:00Z
       - 1967-02-12T04:00Z
@@ -2352,7 +2415,7 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 holds talks with Birane Mamadou Wane 比拉尼·马马杜·瓦尼.
     n: '[[w.chen-yi-nianpu]], 1185. The words: 下午 (1185). Made public: 1995. Names: Chen Yi.'
-    tags: [polity:prc, polity:mauritania, name:chen-yi, ok:fields-place, vis:only:prc+mauritania]
+    tags: [polity:prc, polity:mr, name:chen-yi, ok:fields-place, vis:only:prc+mr]
     time_range:
       - 1967-02-12T04:00Z
       - 1967-02-12T10:00Z
@@ -2384,7 +2447,7 @@ entries:
         - 'w.chen-yi-nianpu 1185–1186: all'
         - 'w.friedman-shadow-cold-war 166: ?'
         - 'via x.1967-03-09.embassy-prc-chronicle-chinese-press-vietnam-march-9: ?'
-    tags: [polity:prc, polity:mauritania, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:mr, name:chen-yi, ok:fields-place]
     time_range:
       - 1967-02-12T11:00Z
       - 1967-02-12T14:00Z
@@ -2700,8 +2763,10 @@ entries:
     date: '1967-02-14'
     thread: china-seizures
     also: [china-mao-cr, china-propaganda, china-army]
+    follows:
+      - cal.1967-02-14.china-leadership
     c: 'Mao to Lin Biao 林彪, on Xinhua''s *Neibu cankao* 内部参考 special issue of Feb. 13 on military training at Peking''s No. 2 and No. 25 Middle Schools: send men to check whether it is true; then a summary of about a thousand characters for the whole country, and one for the colleges.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 474–475 (Feb. 14, 1967; Mao''s note; printed from the manuscript; note 1). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). To check: Xinhua, Neibu cankao special issue Wenhua geming dongxiang, Feb. 13, 1967, "Military training at two Peking middle schools" (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 474 n.1). Names: Mao Zedong, Lin Biao.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 474–475 (Feb. 14, 1967; Mao''s note; printed from the manuscript; note 1). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). The order: after [[cal.1967-02-14.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVIII, 472–473, 474–475). To check: Xinhua, Neibu cankao special issue Wenhua geming dongxiang, Feb. 13, 1967, "Military training at two Peking middle schools" (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 474 n.1). Names: Mao Zedong, Lin Biao.'
     src:
       c: a8823fe9
       rows:
@@ -2777,9 +2842,11 @@ entries:
     date: '1967-02-14'
     thread: china-foreign
     also: [africa]
+    follows:
+      - cal.1967-02-14.china-leadership-7
     c: Chen Yi 陈毅 takes the Mauritanian delegation to the ballet *The Red Detachment of Women* 《红色娘子军》 and on the stage after it.
-    n: '[[w.chen-yi-nianpu]], 1186. The words: 晚上 (1186). Names: Chen Yi.'
-    tags: [polity:prc, polity:mauritania, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 1186. The words: 晚上 (1186). The order: after [[cal.1967-02-14.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 1186, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:mr, name:chen-yi, ok:fields-place]
     time_range:
       - 1967-02-14T11:00Z
       - 1967-02-14T14:00Z
@@ -2966,7 +3033,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 124: ?'
         - 'w.zhou-enlai-waijiao-huodong 508: 1'
         - 'w.chen-yi-nianpu 1186: ?'
-    tags: [name:mao-zedong, name:zhou-enlai, name:chen-yi, polity:prc, polity:mauritania, vis:only:prc+mauritania@3, name:wane]
+    tags: [name:mao-zedong, name:zhou-enlai, name:chen-yi, polity:prc, polity:mr, vis:only:prc+mr@3, name:wane]
     time_zone: Asia/Shanghai
     variants:
       - unit: '1'
@@ -2992,7 +3059,7 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 speaks at the farewell banquet of Birane Mamadou Wane 比拉尼·马马杜·瓦尼, restating the principles Zhou set out in 1963 for China's relations with African states and condemning Kosygin's attempt, on his visit to Britain, to lay the worsening of Sino-Soviet relations on China.
     n: '[[w.chen-yi-nianpu]], 1186. Names: Chen Yi, Zhou Enlai, Kosygin.'
-    tags: [polity:prc, polity:mauritania, name:chen-yi, name:zhou-enlai, name:kosygin-aleksei, ok:fields-place]
+    tags: [polity:prc, polity:mr, name:chen-yi, name:zhou-enlai, name:kosygin-aleksei, ok:fields-place]
   - id: cal.1967-02-16.consumers
     when: Feb. 16
     date: '1967-02-16'
@@ -3059,8 +3126,10 @@ entries:
     place: peking
     thread: china-seizures
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-02-16.china-leadership-10
     c: 'Peking, Huairen Hall, afternoon.{1} At the Center''s liaison meeting, Zhou Enlai chairing, on "grasping revolution, promoting production," Tan Zhenlin, Chen Yi, Ye Jianying, Xu Xiangqian, Li Xiannian, Yu Qiuli and others attack the present way of the Cultural Revolution.{2} Tan, asked why Chen Pixian may not come to Peking: Zhang Chunqiao says they will ask the masses;{3} Tan: the masses, always the masses; where is the Party''s leadership?{4} The old cadres are being broken one by one, the cruelest struggle in the Party''s history.{5} He rises to leave;{6} Zhou calls him back;{7} Chen Yi: do not go; fight them;{8} those who rise are revisionists.{9} This is later called the "February Countercurrent."{10} Also there: Li Fuchun, Nie Rongzhen, Xie Fuzhi, Chen Boda, Kang Sheng, Wang Li and Yao Wenyuan.{11} Li Xiannian: the *Hongqi* editorial of issue 13 the start;{12} Zhou asks Chen Boda why it was not shown the Standing Committee.{13} Zhou telephones Mao;{14} Mao sends Wang Dongxing to listen.{15} Chen Yi: Stalin handed over to Khrushchev, who made revisionism; at Yan''an Liu Shaoqi, Deng Xiaoping and Peng Zhen were the keenest for Mao Zedong Thought, while Chen Yi and his like were struck.{16}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 16, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 124 (Feb. 16, 1967; Zhou chairs at Huairen Hall; the meeting was to take up grasping revolution and promoting production in the State Council''s branches; Tan Zhenlin, Chen Yi, Ye Jianying, Li Xiannian and Yu Qiuli lose their temper at the Cultural Revolution Group''s Jiang Qing, Chen Boda and Kang Sheng for confusing Party and army and persecuting old cadres; Tan to Zhang Chunqiao: "you want to knock the old cadres down one by one; I will fight to the end, though they cut off my head, jail me and expel me from the Party"; Tan starts to leave and Zhou calls him back; Zhou asks Chen Boda why the *Hongqi* editorial of issue 13 was not shown to the Standing Committee); [[w.macfarquhar-maos-last-revolution]], 192–194 (the recriminations start before Zhou opens the meeting; Tan Zhenlin on the masses, the old cadres and the children of high cadres, against Jiang Qing, and on leaving; Xie Fuzhi; Chen Yi on Liu, Deng and Peng Zhen in Yan''an and on Stalin and Khrushchev; Zhou''s reply; three hours; "At seven o''clock" Zhou ends it); [[w.mao-zedong-zhuan]], VI, ch. 76 n.29 (Feb. 16 at the meeting of the Standing Committee''s liaison group chaired by Zhou Enlai, intended for ''grasping revolution, promoting production'', Tan Zhenlin asks Zhang Chunqiao why the Shanghai first secretary Chen Pixian may not come to Peking, Zhang: we shall go back and consult the masses; Tan: ''what masses, always the masses, where is the Party''s leadership? from morning to night the masses free themselves, teach themselves, make revolution themselves, what is this? it is metaphysics; your aim is to clear out the old cadres, one by one; this is the cruelest struggle in the Party''s history''; he rises to leave, Zhou calls him back; Chen Yi: ''do not go, fight them; when these fellows come to power it is they who do revisionism'', and of the Yan''an rectification those who praised Mao Thought most were the ones who struck; Li Xiannian: it began with the *Hongqi* editorial no. 13, the two-line struggle among the masses on that scale, the link-ups, all the old cadres knocked out, n.29; later called the ''February countercurrent''). [[w.yang-jisheng-tiandi-fanfu]], I, 388–390 (Zhou presides at Huairen Hall 懷仁堂; present Tan Zhenlin, Chen Yi, Li Xiannian, Ye Jianying, Li Fuchun, Xu Xiangqian, Nie Rongzhen, Xie Fuzhi, Chen Boda, Kang Sheng, Yu Qiuli, Zhang Chunqiao, Wang Li, Yao Wenyuan; before the agenda, "grasping revolution, promoting production," Tan asks Zhang why Chen Pixian may not come to Peking; Tan on the old cadres beaten down, "I have wept three times," rises to leave and Zhou calls him back; Chen Yi: "worse than Wang Ming," on Yan''an; Li Xiannian: "a nationwide forced confession," the *Hongqi* editorial of issue 13 the start; Zhou asks Chen Boda and Kang Sheng why it was not shown them; the quarrel lasts to 7 p.m.; Zhou rings Mao in the course of it and Mao sends Wang Dongxing to listen); [[w.yang-jisheng-tiandi-fanfu]], II, 1145 ("mid-February," Zhou presiding; Tan Zhenlin, Chen Yi and Ye Jianying among the critics: the "February adverse current"); [[w.jian-zhou-enlai]], 568–569 (all the Group but Jiang, the marshals and veterans, on "making revolution and promoting production"; Tan Zhenlin against Zhang Chunqiao: "the struggles now are the most ruthless in our party''s history ... I will struggle to the end"; Zhou bids him stay as he rises to leave; Chen Yi: "Do not leave! Stay and struggle against them!"; the Yan''an purges; Zhou''s one rebuttal, of Chen Boda on the *Hongqi* essay; Zhou telephones Mao several times); [[w.chen-yi-nianpu]], 1184–1185 (Feb. 16, 1967, afternoon, Huairen Hall; when Tan Zhenlin, having told Zhang Chunqiao this was the cruelest struggle in the Party''s history, takes his briefcase to leave, Chen Yi calls him back: stay and fight; if these men come up they will make revisionism; Stalin handed over to Khrushchev; and, at Kang Sheng, the Yan''an "rescue movement" wronged many; do not forget that lesson); [[w.friedman-shadow-cold-war]], 152 (Chen Yi with other Politburo members against the Red Guards'' excesses; Jiang Qing appeals to Mao, who has enlarged Politburo meetings under Zhou condemn the "February Adverse Current"); [[w.dikotter-cultural-revolution]], 136 n.19 (five days later, at a second session, Tan Zhenlin to Zhang Chunqiao: "What masses? ... Your aim is to purge the old cadres"; Chen Yi on Liu, Deng and Peng Zhen as Mao''s keenest supporters at Yan''an, and Khrushchev''s embrace of Stalin; Zhou says little, and pounds the table to make Tan return to the meeting); [[w.liu-jixian-ye-jianying-nianpu]], II, 960 (Feb. 16, 1967; Ye Jianying 叶剑英 with Tan Zhenlin 谭震林, Chen Yi 陈毅, Li Xiannian 李先念, Nie Rongzhen 聂荣臻, Yu Qiuli 余秋里 and others against the Cultural Revolution''s wrong ways and the Group''s persecution of old cadres); [[w.chen-yun-nianpu-xiuding]], III, 160 (Feb. 11 and 16, at the Center''s liaison meeting, Tan Zhenlin, Chen Yi, Ye Jianying, Li Fuchun, Li Xiannian, Xu Xiangqian, Nie Rongzhen and other Politburo members and Military Commission leaders criticize the Central Cultural Revolution Group to its face; branded the "February adverse current"; thereafter the Group in effect replaces the Politburo); [[w.zhu-de-nianpu-xinbian]], III, 1963 (the nianpu''s note: at the Politburo briefing meetings 中共中央政治局碰头会 Zhou Enlai 周恩来 presides over, Feb. 11–16, 1967, Tan Zhenlin 谭震林, Chen Yi 陈毅, Ye Jianying 叶剑英, Li Fuchun 李富春, Li Xiannian 李先念, Xu Xiangqian 徐向前, Nie Rongzhen 聂荣臻 and others fight back against Lin Biao''s 林彪 and Jiang Qing''s 江青 persecution of old cadres and disordering of Party and army, their views coming to one point, whether the Party''s leadership is still wanted; their resistance is slandered as the "February adverse current"); [[w.yang-jisheng-tiandi-fanfu]], I, 389. Made public: [[w.chen-yi-nianpu]], 1184–1185 (1995). Check: the book (197) has Li Xiannian challenge Xie Fuzhi "during the February Countercurrent confrontation" on calling teenagers counterrevolutionaries; which of the meetings of Feb. 11 and 16. Check: Tan Zhenlin''s words on following Mao forty-one years are not in the minutes; Zhou cited them in his Twelfth Plenum speech (193 n.60). To check: [[w.li-insiders-account-of-the]], 44 (cited by [[w.macfarquhar-maos-last-revolution]], 192 n.56a); [[w.li-wang-li-fansi-lu]], II, 977 (cited by [[w.macfarquhar-maos-last-revolution]], 192 n.56b); [[w.zhou-enlai-nianpu-1949]], III, 126–127 (cited by [[w.macfarquhar-maos-last-revolution]], 192 n.56c); [[w.wenge-shinian-ziliao-xuanbian]], I, 183–185 (cited by [[w.macfarquhar-maos-last-revolution]], 193 nn.57–59, 61; 194 nn.62–63); [[w.debate-between-the-blood]] (cited by [[w.macfarquhar-maos-last-revolution]], 193 n.58b); Zhou Enlai''s speech to the Twelfth Plenum, October 1968, in [[w.zai-zhonggong-ba-jie]], 35 (cited by [[w.macfarquhar-maos-last-revolution]], 193 n.60); "Meeting in Huairen Hall on February 16" (cited by [[w.macfarquhar-maos-last-revolution]], 194 n.66); Zhang Chunqiao 张春桥, Yao Wenyuan 姚文元 and Wang Li 王力, record of the Huairen Hall meeting 《二月十六日怀仁堂会议》, Feb. 16, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.29); [[w.wenqian-wannian-zhou-enlai]], 26th printing (2004), 201, 203 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 390 n.8); [[w.nianyi-da-dongluande-niandai]], 209–211 (cited by [[w.jian-zhou-enlai]], 569 n.14a); [[w.li-wang-li-fansi-lu]], 977–978 (cited by [[w.jian-zhou-enlai]], 569 n.14b); [[w.qi-benyu-huiyilu]], II, 576–577 (cited by [[w.jian-zhou-enlai]], 569 n.14c); [[w.zhou-enlai-nianpu-1949]], III, 127 (cited by [[w.jian-zhou-enlai]], 569 n.14d); [[w.zhou-enlai-zhuan-1949]], 956 (cited by [[w.jian-zhou-enlai]], 569 n.15b); [[w.pu-weihua-zalan-jiu-shijie]], 449–450 (cited by [[w.jian-zhou-enlai]], 569 n.16); Wang Guangyu, *Qingshi nanyin* (2011), 121 (cited by [[w.dikotter-cultural-revolution]], 136 n.19). Names: Zhou Enlai, Tan Zhenlin, Chen Yi, Ye Jianying, Xu Xiangqian, Li Xiannian, Yu Qiuli, Chen Pixian, Zhang Chunqiao, Li Fuchun, Nie Rongzhen, Xie Fuzhi, Chen Boda, Kang Sheng, Yao Wenyuan, Wang Li, Wang Dongxing, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Stalin, Khrushchev. Check: [[w.nianyi-da-dongluande-niandai]] (1988) and [[w.li-insiders-account-of-the]] (1994) may print it earlier.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 16, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 124 (Feb. 16, 1967; Zhou chairs at Huairen Hall; the meeting was to take up grasping revolution and promoting production in the State Council''s branches; Tan Zhenlin, Chen Yi, Ye Jianying, Li Xiannian and Yu Qiuli lose their temper at the Cultural Revolution Group''s Jiang Qing, Chen Boda and Kang Sheng for confusing Party and army and persecuting old cadres; Tan to Zhang Chunqiao: "you want to knock the old cadres down one by one; I will fight to the end, though they cut off my head, jail me and expel me from the Party"; Tan starts to leave and Zhou calls him back; Zhou asks Chen Boda why the *Hongqi* editorial of issue 13 was not shown to the Standing Committee); [[w.macfarquhar-maos-last-revolution]], 192–194 (the recriminations start before Zhou opens the meeting; Tan Zhenlin on the masses, the old cadres and the children of high cadres, against Jiang Qing, and on leaving; Xie Fuzhi; Chen Yi on Liu, Deng and Peng Zhen in Yan''an and on Stalin and Khrushchev; Zhou''s reply; three hours; "At seven o''clock" Zhou ends it); [[w.mao-zedong-zhuan]], VI, ch. 76 n.29 (Feb. 16 at the meeting of the Standing Committee''s liaison group chaired by Zhou Enlai, intended for ''grasping revolution, promoting production'', Tan Zhenlin asks Zhang Chunqiao why the Shanghai first secretary Chen Pixian may not come to Peking, Zhang: we shall go back and consult the masses; Tan: ''what masses, always the masses, where is the Party''s leadership? from morning to night the masses free themselves, teach themselves, make revolution themselves, what is this? it is metaphysics; your aim is to clear out the old cadres, one by one; this is the cruelest struggle in the Party''s history''; he rises to leave, Zhou calls him back; Chen Yi: ''do not go, fight them; when these fellows come to power it is they who do revisionism'', and of the Yan''an rectification those who praised Mao Thought most were the ones who struck; Li Xiannian: it began with the *Hongqi* editorial no. 13, the two-line struggle among the masses on that scale, the link-ups, all the old cadres knocked out, n.29; later called the ''February countercurrent''). [[w.yang-jisheng-tiandi-fanfu]], I, 388–390 (Zhou presides at Huairen Hall 懷仁堂; present Tan Zhenlin, Chen Yi, Li Xiannian, Ye Jianying, Li Fuchun, Xu Xiangqian, Nie Rongzhen, Xie Fuzhi, Chen Boda, Kang Sheng, Yu Qiuli, Zhang Chunqiao, Wang Li, Yao Wenyuan; before the agenda, "grasping revolution, promoting production," Tan asks Zhang why Chen Pixian may not come to Peking; Tan on the old cadres beaten down, "I have wept three times," rises to leave and Zhou calls him back; Chen Yi: "worse than Wang Ming," on Yan''an; Li Xiannian: "a nationwide forced confession," the *Hongqi* editorial of issue 13 the start; Zhou asks Chen Boda and Kang Sheng why it was not shown them; the quarrel lasts to 7 p.m.; Zhou rings Mao in the course of it and Mao sends Wang Dongxing to listen); [[w.yang-jisheng-tiandi-fanfu]], II, 1145 ("mid-February," Zhou presiding; Tan Zhenlin, Chen Yi and Ye Jianying among the critics: the "February adverse current"); [[w.jian-zhou-enlai]], 568–569 (all the Group but Jiang, the marshals and veterans, on "making revolution and promoting production"; Tan Zhenlin against Zhang Chunqiao: "the struggles now are the most ruthless in our party''s history ... I will struggle to the end"; Zhou bids him stay as he rises to leave; Chen Yi: "Do not leave! Stay and struggle against them!"; the Yan''an purges; Zhou''s one rebuttal, of Chen Boda on the *Hongqi* essay; Zhou telephones Mao several times); [[w.chen-yi-nianpu]], 1184–1185 (Feb. 16, 1967, afternoon, Huairen Hall; when Tan Zhenlin, having told Zhang Chunqiao this was the cruelest struggle in the Party''s history, takes his briefcase to leave, Chen Yi calls him back: stay and fight; if these men come up they will make revisionism; Stalin handed over to Khrushchev; and, at Kang Sheng, the Yan''an "rescue movement" wronged many; do not forget that lesson); [[w.friedman-shadow-cold-war]], 152 (Chen Yi with other Politburo members against the Red Guards'' excesses; Jiang Qing appeals to Mao, who has enlarged Politburo meetings under Zhou condemn the "February Adverse Current"); [[w.dikotter-cultural-revolution]], 136 n.19 (five days later, at a second session, Tan Zhenlin to Zhang Chunqiao: "What masses? ... Your aim is to purge the old cadres"; Chen Yi on Liu, Deng and Peng Zhen as Mao''s keenest supporters at Yan''an, and Khrushchev''s embrace of Stalin; Zhou says little, and pounds the table to make Tan return to the meeting); [[w.liu-jixian-ye-jianying-nianpu]], II, 960 (Feb. 16, 1967; Ye Jianying 叶剑英 with Tan Zhenlin 谭震林, Chen Yi 陈毅, Li Xiannian 李先念, Nie Rongzhen 聂荣臻, Yu Qiuli 余秋里 and others against the Cultural Revolution''s wrong ways and the Group''s persecution of old cadres); [[w.chen-yun-nianpu-xiuding]], III, 160 (Feb. 11 and 16, at the Center''s liaison meeting, Tan Zhenlin, Chen Yi, Ye Jianying, Li Fuchun, Li Xiannian, Xu Xiangqian, Nie Rongzhen and other Politburo members and Military Commission leaders criticize the Central Cultural Revolution Group to its face; branded the "February adverse current"; thereafter the Group in effect replaces the Politburo); [[w.zhu-de-nianpu-xinbian]], III, 1963 (the nianpu''s note: at the Politburo briefing meetings 中共中央政治局碰头会 Zhou Enlai 周恩来 presides over, Feb. 11–16, 1967, Tan Zhenlin 谭震林, Chen Yi 陈毅, Ye Jianying 叶剑英, Li Fuchun 李富春, Li Xiannian 李先念, Xu Xiangqian 徐向前, Nie Rongzhen 聂荣臻 and others fight back against Lin Biao''s 林彪 and Jiang Qing''s 江青 persecution of old cadres and disordering of Party and army, their views coming to one point, whether the Party''s leadership is still wanted; their resistance is slandered as the "February adverse current"); [[w.yang-jisheng-tiandi-fanfu]], I, 389. Made public: [[w.wenge-shinian-ziliao-xuanbian]], I, 183–185 (1981; marking not seen; cited by [[w.macfarquhar-maos-last-revolution]], 193 n.59, 61–63). Circulated in China: [[w.zai-zhonggong-ba-jie]], 35 (a college''s compilation of the Twelfth Plenum speeches, Apr. 1969: Zhou''s speech quoting Tan Zhenlin''s words as he rose to leave; cited by [[w.macfarquhar-maos-last-revolution]], 193 n.60). Check: the book (197) has Li Xiannian challenge Xie Fuzhi "during the February Countercurrent confrontation" on calling teenagers counterrevolutionaries; which of the meetings of Feb. 11 and 16. Check: Tan Zhenlin''s words on following Mao forty-one years are not in the minutes; Zhou cited them in his Twelfth Plenum speech (193 n.60). The order: after [[cal.1967-02-16.china-leadership-10]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1962, 1963). To check: [[w.li-insiders-account-of-the]], 44 (cited by [[w.macfarquhar-maos-last-revolution]], 192 n.56a); [[w.li-wang-li-fansi-lu]], II, 977 (cited by [[w.macfarquhar-maos-last-revolution]], 192 n.56b); [[w.zhou-enlai-nianpu-1949]], III, 126–127 (cited by [[w.macfarquhar-maos-last-revolution]], 192 n.56c); [[w.wenge-shinian-ziliao-xuanbian]], I, 183–185 (cited by [[w.macfarquhar-maos-last-revolution]], 193 nn.57–59, 61; 194 nn.62–63); [[w.debate-between-the-blood]] (cited by [[w.macfarquhar-maos-last-revolution]], 193 n.58b); Zhou Enlai''s speech to the Twelfth Plenum, October 1968, in [[w.zai-zhonggong-ba-jie]], 35 (cited by [[w.macfarquhar-maos-last-revolution]], 193 n.60); "Meeting in Huairen Hall on February 16" (cited by [[w.macfarquhar-maos-last-revolution]], 194 n.66); Zhang Chunqiao 张春桥, Yao Wenyuan 姚文元 and Wang Li 王力, record of the Huairen Hall meeting 《二月十六日怀仁堂会议》, Feb. 16, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.29); [[w.wenqian-wannian-zhou-enlai]], 26th printing (2004), 201, 203 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 390 n.8); [[w.nianyi-da-dongluande-niandai]], 209–211 (cited by [[w.jian-zhou-enlai]], 569 n.14a); [[w.li-wang-li-fansi-lu]], 977–978 (cited by [[w.jian-zhou-enlai]], 569 n.14b); [[w.qi-benyu-huiyilu]], II, 576–577 (cited by [[w.jian-zhou-enlai]], 569 n.14c); [[w.zhou-enlai-nianpu-1949]], III, 127 (cited by [[w.jian-zhou-enlai]], 569 n.14d); [[w.zhou-enlai-zhuan-1949]], 956 (cited by [[w.jian-zhou-enlai]], 569 n.15b); [[w.pu-weihua-zalan-jiu-shijie]], 449–450 (cited by [[w.jian-zhou-enlai]], 569 n.16); Wang Guangyu, *Qingshi nanyin* (2011), 121 (cited by [[w.dikotter-cultural-revolution]], 136 n.19). Names: Zhou Enlai, Tan Zhenlin, Chen Yi, Ye Jianying, Xu Xiangqian, Li Xiannian, Yu Qiuli, Chen Pixian, Zhang Chunqiao, Li Fuchun, Nie Rongzhen, Xie Fuzhi, Chen Boda, Kang Sheng, Yao Wenyuan, Wang Li, Wang Dongxing, Liu Shaoqi, Deng Xiaoping, Peng Zhen, Stalin, Khrushchev. Check: whether the 1981 volume was printed for internal circulation; if so, it goes under "Printed for internal circulation:", and Made public: [[w.nianyi-da-dongluande-niandai]], 209–211 (1988; copyright page seen: no 内部 mark; cited by [[w.jian-zhou-enlai]], 569 n.14a).'
     src:
       c: fdba7f23
       rows:
@@ -3108,10 +3177,10 @@ entries:
     thread: china-seizures
     follows:
       - cal.1967-02-16.china-leadership-6
-    c: 'Zhang Chunqiao, Yao Wenyuan and Wang Li with Jiang Qing, after the Huairen Hall meeting, draw up a "record" and report to Mao, Zhang adding that Zhou has objected to the *Hongqi* editorial of issue 13 not being sent to him for review.{1} Mao: the Party constitution does not require that editorials go through the Standing Committee. He tells Zhang to talk with Zhou: the Cultural Revolution Group is to be treated as a secretariat, and major Party and state questions put first to it for discussion.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 124 (Feb. 16, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 194–195 (Zhang Chunqiao, Wang Li and Yao Wenyuan compare notes and report to Jiang Qing at villa No. 11, Diaoyutai; Mao receives the three between ten and midnight in the Beijing Room of the Great Hall); [[w.mao-zedong-zhuan]], VI, ch. 76 n.30 (after the meeting Zhang Chunqiao, Yao Wenyuan and Wang Li go to Jiang Qing, who says to report to the Chairman at once; they report that evening; Wang Li''s account, n.30: Mao smiling until Chen Yi''s remark on the Yan''an rectification, then his face set; when Zhang says the Premier objects that the *Hongqi* editorial no. 13 was not sent to him, Mao: the Party constitution has no such article, editorials of the Party''s papers and journals must be examined by the Standing Committee; the report was short). [[w.yang-jisheng-tiandi-fanfu]], I, 390 (Zhang Chunqiao, Wang Li and Yao Wenyuan tell Jiang Qing, and about 10 p.m. the three go to Mao; Mao laughs at the first of it and stops laughing at Chen Yi''s words; Zhang adds Zhou''s complaint that the *Hongqi* issue 13 editorial was not sent him; Mao: the Party constitution does not require editorials to go to the Standing Committee; Zhang to talk with Zhou: the Group to be treated as the Secretariat, great questions to go to it first); [[w.teiwes-tragedy-of-lin-biao]], 76 (the radicals'' record of the marshals'' words, allegedly distorted, angers Mao); [[w.chen-yi-nianpu]], 1184 (Feb. 16, 1967; Zhang Chunqiao, Yao Wenyuan and Wang Li 王力 secretly put together the "record of the Huairen Hall meeting of Feb. 16" and, after plotting with Jiang Qing, report it to Mao); [[w.liu-jixian-ye-jianying-nianpu]], II, 960 (after the meeting of Feb. 16, 1967, Zhang Chunqiao 张春桥, Yao Wenyuan 姚文元 and Wang Li 王力 secretly draw up its record and, with Jiang Qing 江青, report to Mao). Made public: 2001. Check: the hour of the report to Mao, about 10 p.m. ([[w.yang-jisheng-tiandi-fanfu]], I, 390, "晚上 10 點左右"; [[w.macfarquhar-maos-last-revolution]], 194–195, between ten and midnight); the drawing up of the record is also told in [[cal.1967-02-16.china-leadership-6]], and the report, split from it (R25b), would take its hour. To check: [[w.li-wang-li-fansi-lu]], I, 242; II, 980–981 (cited by [[w.macfarquhar-maos-last-revolution]], 195 n.67); Interview 访问 with Wang Li 王力, Aug. 12, 1983 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.30); Xi Chen, "A great struggle to defend Party principles: revealing the true nature of a major political incident, the ''February countercurrent''," *Renmin ribao*, Feb. 26, 1979, translated in FBIS, Feb. 28, 1979, E10–15 (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35a); Nie Rongzhen, "Several questions concerning Lin Biao," *Xinhua ribao* (Nanjing), Oct. 18–26, 1984, parts of his memoirs serialized, translated in FBIS, Nov. 5–7, 1984, Oct. 21–22, 1984 (FBIS, Nov. 6, 1984, K22–24) (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35b); [[w.baocun-tan-zhenlin-wai-zhuan]], 128 (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35c). See [[cal.1967-02-16.china-leadership]]. Names: Zhou Enlai, Zhang Chunqiao, Yao Wenyuan, Wang Li, Jiang Qing, Mao Zedong.'
+    c: 'Zhang Chunqiao, Yao Wenyuan and Wang Li with Jiang Qing, after the Huairen Hall meeting, draw up a "record" and report to Mao, Zhang adding that Zhou has objected to the *Hongqi* editorial of issue 13 not being sent to him for review.{1} Mao: the Party constitution does not require that editorials go through the Standing Committee. He tells Zhang to talk with Zhou: the Cultural Revolution Group is to be treated as a secretariat, and major Party and state questions put first to it for discussion.{2} By Jian, Jiang Qing has Kang Sheng go with them; Mao listens with "a smiling face" until Kang mentions Chen Yi''s words on the Yan''an Rectification: "Was the Rectification wrong? Should I ask Wang Ming to come back?"{3}'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 124 (Feb. 16, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 194–195 (Zhang Chunqiao, Wang Li and Yao Wenyuan compare notes and report to Jiang Qing at villa No. 11, Diaoyutai; Mao receives the three between ten and midnight in the Beijing Room of the Great Hall); [[w.mao-zedong-zhuan]], VI, ch. 76 n.30 (after the meeting Zhang Chunqiao, Yao Wenyuan and Wang Li go to Jiang Qing, who says to report to the Chairman at once; they report that evening; Wang Li''s account, n.30: Mao smiling until Chen Yi''s remark on the Yan''an rectification, then his face set; when Zhang says the Premier objects that the *Hongqi* editorial no. 13 was not sent to him, Mao: the Party constitution has no such article, editorials of the Party''s papers and journals must be examined by the Standing Committee; the report was short). [[w.yang-jisheng-tiandi-fanfu]], I, 390 (Zhang Chunqiao, Wang Li and Yao Wenyuan tell Jiang Qing, and about 10 p.m. the three go to Mao; Mao laughs at the first of it and stops laughing at Chen Yi''s words; Zhang adds Zhou''s complaint that the *Hongqi* issue 13 editorial was not sent him; Mao: the Party constitution does not require editorials to go to the Standing Committee; Zhang to talk with Zhou: the Group to be treated as the Secretariat, great questions to go to it first); [[w.teiwes-tragedy-of-lin-biao]], 76 (the radicals'' record of the marshals'' words, allegedly distorted, angers Mao); [[w.chen-yi-nianpu]], 1184 (Feb. 16, 1967; Zhang Chunqiao, Yao Wenyuan and Wang Li 王力 secretly put together the "record of the Huairen Hall meeting of Feb. 16" and, after plotting with Jiang Qing, report it to Mao); [[w.liu-jixian-ye-jianying-nianpu]], II, 960 (after the meeting of Feb. 16, 1967, Zhang Chunqiao 张春桥, Yao Wenyuan 姚文元 and Wang Li 王力 secretly draw up its record and, with Jiang Qing 江青, report to Mao); [[w.jian-zhou-enlai]], 569. Made public: *Renmin ribao*, Feb. 26, 1979 (Xi Chen, "A great struggle to defend Party principles", translated in FBIS, Feb. 28, 1979; cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35a). Check: the hour of the report to Mao, about 10 p.m. ([[w.yang-jisheng-tiandi-fanfu]], I, 390, "晚上 10 點左右"; [[w.macfarquhar-maos-last-revolution]], 194–195, between ten and midnight); the drawing up of the record is also told in [[cal.1967-02-16.china-leadership-6]], and the report, split from it (R25b), would take its hour. To check: [[w.li-wang-li-fansi-lu]], I, 242; II, 980–981 (cited by [[w.macfarquhar-maos-last-revolution]], 195 n.67); Interview 访问 with Wang Li 王力, Aug. 12, 1983 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.30); Xi Chen, "A great struggle to defend Party principles: revealing the true nature of a major political incident, the ''February countercurrent''," *Renmin ribao*, Feb. 26, 1979, translated in FBIS, Feb. 28, 1979, E10–15 (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35a); Nie Rongzhen, "Several questions concerning Lin Biao," *Xinhua ribao* (Nanjing), Oct. 18–26, 1984, parts of his memoirs serialized, translated in FBIS, Nov. 5–7, 1984, Oct. 21–22, 1984 (FBIS, Nov. 6, 1984, K22–24) (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35b); [[w.baocun-tan-zhenlin-wai-zhuan]], 128 (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35c). See [[cal.1967-02-16.china-leadership]]. Names: Zhou Enlai, Zhang Chunqiao, Yao Wenyuan, Wang Li, Jiang Qing, Mao Zedong, Kang Sheng, Chen Yi. Check: whether the *Renmin ribao* article of Feb. 26, 1979 tells of the record and the report to Mao (Teiwes and Sun cite it, with Nie Rongzhen''s memoir in the *Xinhua ribao* of October 1984 and Dong Baochun, 128 (1992), for their paragraph on the meetings, 76 n.35); if not, Made public: the earlier of those two that does, or else [[w.chen-yi-nianpu]], 1184 (1995; copyright page seen: no 内部 mark).'
     src:
-      c: 625caab0
+      c: ce1a39fa
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 124: ?'
         - 'w.macfarquhar-maos-last-revolution 194–195: ?'
@@ -3122,7 +3191,8 @@ entries:
         - 'via x.1984-10.nie-rongzhen-several-questions-concerning-lin-biao: ?'
         - 'w.chen-yi-nianpu 1184: ?'
         - 'w.liu-jixian-ye-jianying-nianpu II, 960: ?'
-    tags: [name:zhou-enlai, name:zhang-chunqiao, name:yao-wenyuan, name:jiang-qing, name:mao-zedong, polity:prc, vis:only:prc, name:wang-li]
+        - 'w.jian-zhou-enlai 569: 3'
+    tags: [name:zhou-enlai, name:zhang-chunqiao, name:yao-wenyuan, name:jiang-qing, name:mao-zedong, polity:prc, vis:only:prc, name:wang-li, name:kang-sheng, name:chen-yi]
     variants:
       - unit: '1'
         witness: w.macfarquhar-maos-last-revolution
@@ -3133,8 +3203,10 @@ entries:
     date: '1967-02-16'
     thread: china-seizures
     also: [china-zhou-cr, china-army]
+    follows:
+      - cal.1967-02-16.china-leadership
     c: Zhou Enlai, in the evening, receives the Inner Mongolia regional committees and military regions' heads and the Inner Mongolia rebel delegates, and stresses that the army must stay steady; to storm the army is "not thinking of the nation's whole interest"; the military region may not be stormed, nor the military factories, and the army does not seize power; trust and cherish the PLA.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 124 (Feb. 16, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 124 (Feb. 16, 1967, the item after). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 124 (2020; copyright page seen: no 内部 mark). The order: after [[cal.1967-02-16.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 124, its order on the page). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen).'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-02-16.china-leadership-5
     when: Feb. 16
@@ -3142,8 +3214,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-economy]
+    follows:
+      - cal.1967-02-16.china-leadership
     c: Zhou attends the signing of three China–Mauritania agreements, on trade, economic and technical cooperation, and cultural cooperation.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 508 (Feb. 16, 1967; afternoon; Beijing); [[w.zhonghua-renmin-gongheguo-waijiao]], 146 (Feb. 11–17, 1967; Mauritania''s delegation under the foreign and planning minister, Feb. 11–17; Mao and Zhou receive it; Chen Yi''s talks; the trade, economic and technical, and cultural agreements; the joint press communique of the 17th); [[w.chen-yi-nianpu]], 1186 (Feb. 16, 1967, afternoon; Chen Yi and Wane sign for their governments the trade, economic and technical cooperation and cultural cooperation agreements). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 508 (Feb. 16, 1967; afternoon; Beijing); [[w.zhonghua-renmin-gongheguo-waijiao]], 146 (Feb. 11–17, 1967; Mauritania''s delegation under the foreign and planning minister, Feb. 11–17; Mao and Zhou receive it; Chen Yi''s talks; the trade, economic and technical, and cultural agreements; the joint press communique of the 17th); [[w.chen-yi-nianpu]], 1186 (Feb. 16, 1967, afternoon; Chen Yi and Wane sign for their governments the trade, economic and technical cooperation and cultural cooperation agreements). The order: after [[cal.1967-02-16.china-leadership]], the printed order alone ([[w.chen-yi-nianpu]], 1184–1185, 1186). Names: Zhou Enlai.'
     src:
       c: c73dcf57
       rows:
@@ -3167,7 +3241,7 @@ entries:
       c: 7a40aa9c
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 146: all'
-    tags: [polity:prc, polity:tunisia]
+    tags: [polity:prc, polity:tn]
   - id: cal.1967-02-16.china-leadership-6
     when: Feb. 16
     date: '1967-02-16'
@@ -3178,7 +3252,7 @@ entries:
     follows:
       - cal.1967-02-16.china-leadership
     c: Zhou Enlai, ending the Huairen Hall meeting, tells Wang Li to draft at once a record of it for the Politburo and Group members who were not there.{1} At seven.{2} Wang Li, Zhang Chunqiao and Yao Wenyuan write it, Wang holding the pen; Chen Boda and Zhou revise it; 15 copies printed, the type broken up.{3}
-    n: '[[w.macfarquhar-maos-last-revolution]], 194 n.66 (at seven o''clock, 194); [[w.yang-jisheng-tiandi-fanfu]], I, 390 (Wang Li, Zhang Chunqiao and Yao Wenyuan write up the meeting, Wang holding the pen; Chen Boda and Zhou revise it, Zhou adding several short interjections, among them his "Come back! Sit down" to Tan Zhenlin and, after Chen Yi on Yan''an, "it was right to criticize me"; Wang Li and Guan Feng have Wang Guangyu 王廣宇 of the Group''s office set it in type with a trusted printer, 15 copies, the type broken up at once; signed "recorded afterward by Zhang Chunqiao, Wang Li, Yao Wenyuan"; that night Wang Li gives Wang Guangyu a list of about ten to receive it, Mao, Lin Biao and Zhou among them, Jiang Qing and Qi Benyu too); [[w.teiwes-tragedy-of-lin-biao]], 76 (the "putting heads together" meetings of early and mid-February, chaired by Zhou because Lin is absent, the marshals and Vice Premiers on one side of the table, the Cultural Revolution Group on the other). Made public: 2006. To check: Wang Guangyu 王廣宇, 〈我是「二月逆流」會議記錄稿的唯一見證人〉, in Yan Changgui 閻長貴 and Wang Guangyu, *Wenshi qiuxin ji* 《問史求信集》 (Hongqi chubanshe 紅旗出版社, 2009), 193 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 390 n.9); the record of the Huairen Hall meeting of Feb. 16 《2月16日懷仁堂記錄》 (cited by [[w.wenqian-wannian-zhou-enlai]], 202, 210) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 390 n.10a); Xi Chen, "A great struggle to defend Party principles: revealing the true nature of a major political incident, the ''February countercurrent''," *Renmin ribao*, Feb. 26, 1979, translated in FBIS, Feb. 28, 1979, E10–15 (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35a); Nie Rongzhen, "Several questions concerning Lin Biao," *Xinhua ribao* (Nanjing), Oct. 18–26, 1984, parts of his memoirs serialized, translated in FBIS, Nov. 5–7, 1984, Oct. 21–22, 1984 (FBIS, Nov. 6, 1984, K22–24) (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35b); [[w.baocun-tan-zhenlin-wai-zhuan]], 128 (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35c). See [[cal.1967-02-16.china-leadership]]. Names: Zhou Enlai, Zhang Chunqiao, Yao Wenyuan, Chen Boda, Wang Li. Check: the note (194 n.66) names no source for the instruction.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 194 n.66 (at seven o''clock, 194); [[w.yang-jisheng-tiandi-fanfu]], I, 390 (Wang Li, Zhang Chunqiao and Yao Wenyuan write up the meeting, Wang holding the pen; Chen Boda and Zhou revise it, Zhou adding several short interjections, among them his "Come back! Sit down" to Tan Zhenlin and, after Chen Yi on Yan''an, "it was right to criticize me"; Wang Li and Guan Feng have Wang Guangyu 王廣宇 of the Group''s office set it in type with a trusted printer, 15 copies, the type broken up at once; signed "recorded afterward by Zhang Chunqiao, Wang Li, Yao Wenyuan"; that night Wang Li gives Wang Guangyu a list of about ten to receive it, Mao, Lin Biao and Zhou among them, Jiang Qing and Qi Benyu too); [[w.teiwes-tragedy-of-lin-biao]], 76 (the "putting heads together" meetings of early and mid-February, chaired by Zhou because Lin is absent, the marshals and Vice Premiers on one side of the table, the Cultural Revolution Group on the other). Made public: *Renmin ribao*, Feb. 26, 1979 (Xi Chen, "A great struggle to defend Party principles", translated in FBIS, Feb. 28, 1979; cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35a). To check: Wang Guangyu 王廣宇, 〈我是「二月逆流」會議記錄稿的唯一見證人〉, in Yan Changgui 閻長貴 and Wang Guangyu, *Wenshi qiuxin ji* 《問史求信集》 (Hongqi chubanshe 紅旗出版社, 2009), 193 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 390 n.9); the record of the Huairen Hall meeting of Feb. 16 《2月16日懷仁堂記錄》 (cited by [[w.wenqian-wannian-zhou-enlai]], 202, 210) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 390 n.10a); Xi Chen, "A great struggle to defend Party principles: revealing the true nature of a major political incident, the ''February countercurrent''," *Renmin ribao*, Feb. 26, 1979, translated in FBIS, Feb. 28, 1979, E10–15 (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35a); Nie Rongzhen, "Several questions concerning Lin Biao," *Xinhua ribao* (Nanjing), Oct. 18–26, 1984, parts of his memoirs serialized, translated in FBIS, Nov. 5–7, 1984, Oct. 21–22, 1984 (FBIS, Nov. 6, 1984, K22–24) (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35b); [[w.baocun-tan-zhenlin-wai-zhuan]], 128 (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35c). See [[cal.1967-02-16.china-leadership]]. Names: Zhou Enlai, Zhang Chunqiao, Yao Wenyuan, Chen Boda, Wang Li. Check: the note (194 n.66) names no source for the instruction. Check: whether the *Renmin ribao* article of Feb. 26, 1979 tells of the record (Teiwes and Sun cite it, with Nie Rongzhen''s memoir in the *Xinhua ribao* of October 1984 and Dong Baochun, 128 (1992), for their paragraph on the meetings, 76 n.35); if not, Made public: the earlier of those two that does, or else [[w.teiwes-tragedy-of-lin-biao]], 76 (1996).'
     src:
       c: c955e11e
       rows:
@@ -3195,7 +3269,7 @@ entries:
     date: '1967-02-16'
     thread: china-seizures
     c: 'Jiang Qing 江青, with Wang Li 王力, reports the Huairen Hall meeting to Lin Biao 林彪 that night.{1} Lin listens and says little; of Xu Xiangqian: "he cannot represent the Liberation Army"; "Chen Boda is a scholar."{2}'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 391; [[w.teiwes-tragedy-of-lin-biao]], 78 (Jiang Qing and Wang Li brief Lin on the fierce debate of the previous evening and on Mao''s first critical response, to Chen Yi''s remarks above all). The words: 16日晚上 (I, 391). Made public: 2001. To check: [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 240 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 391 n.15); [[w.baocun-tan-zhenlin-wai-zhuan]], 122 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.43). See [[cal.1967-02-16.china-leadership]]. Names: Jiang Qing, Lin Biao, Xu Xiangqian, Chen Boda, Wang Li.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 391; [[w.teiwes-tragedy-of-lin-biao]], 78 (Jiang Qing and Wang Li brief Lin on the fierce debate of the previous evening and on Mao''s first critical response, to Chen Yi''s remarks above all). The words: 16日晚上 (I, 391). Made public: [[w.baocun-tan-zhenlin-wai-zhuan]], 122 (1992; marking not seen; cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.43). To check: [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 240 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 391 n.15); [[w.baocun-tan-zhenlin-wai-zhuan]], 122 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.43). See [[cal.1967-02-16.china-leadership]]. Names: Jiang Qing, Lin Biao, Xu Xiangqian, Chen Boda, Wang Li. Check: the day: Teiwes and Sun (78) put the briefing on the 17th, of the debate of the evening before.'
     src:
       c: 2f8b5aaf
       rows:
@@ -3217,9 +3291,11 @@ entries:
     date: '1967-02-16'
     thread: china-foreign
     also: [africa]
+    follows:
+      - cal.1967-02-16.china-leadership-3
     c: Chen Yi 陈毅 at the airport to see off the Mauritanian delegation.
-    n: '[[w.chen-yi-nianpu]], 1186. The words: 晚上 (1186). Names: Chen Yi.'
-    tags: [polity:prc, polity:mauritania, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 1186. The words: 晚上 (1186). The order: after [[cal.1967-02-16.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1184, 1186). Names: Chen Yi.'
+    tags: [polity:prc, polity:mr, name:chen-yi, ok:fields-place]
     time_range:
       - 1967-02-16T11:00Z
       - 1967-02-16T14:00Z
@@ -3232,8 +3308,11 @@ entries:
     time_approx: true
     place: peking
     thread: china-seizures
+    follows:
+      - cal.1967-02-16.china-leadership-3
+      - cal.1967-02-16.china-leadership-8
     c: 'In the conference room of the West Building of Zhongnanhai 中南海, Peking 北京, Chen Yi 陈毅 receives representatives of the students come home from abroad and speaks for over two hours: do not climb up on others'' shoulders or dye your cap red with others'' blood; posting Liu Shaoqi''s 刘少奇 "hundred crimes" at Wangfujing leaks secrets; Zhu De 朱德 a warlord, He Long 贺龙 a bandit?; if only eleven in the great Party are clean, he does not want to be clean; a Communist who does not dare speak out now is not worth a copper; the Cultural Revolution''s after-effects will last ten or twenty years; power will not be handed to careerists and double-dealers.'
-    n: '[[w.chen-yi-nianpu]], 1186–1187; [[w.pu-weihua-zalan-jiu-shijie]], 90 n.17 (Chen Yi to the students home from abroad: Zhu De eighty-one, "Zhu-Mao" in history; to call him a warlord is to burn the bridge after crossing it). The words: 晚上9时许 (1186–1187). Made public: 1995. Names: Chen Yi, Liu Shaoqi, Zhu De, He Long.'
+    n: '[[w.chen-yi-nianpu]], 1186–1187; [[w.pu-weihua-zalan-jiu-shijie]], 90 n.17 (Chen Yi to the students home from abroad: Zhu De eighty-one, "Zhu-Mao" in history; to call him a warlord is to burn the bridge after crossing it). The words: 晚上9时许 (1186–1187). Made public: 1995. The order: after [[cal.1967-02-16.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1184, 1186–1187). The order: after [[cal.1967-02-16.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 1186, 1186–1187, its order on the pages). Names: Chen Yi, Liu Shaoqi, Zhu De, He Long.'
     tags: [polity:prc, name:chen-yi, name:liu-shaoqi, name:zhu-de, name:he-long, vis:only:prc]
     time_zone: Asia/Shanghai
   - id: cal.1967-02-16.china-leadership-10
@@ -3429,8 +3508,10 @@ entries:
     when: Feb. 17
     date: '1967-02-17'
     thread: china-seizures
+    follows:
+      - cal.1967-02-17.china-leadership
     c: 'Tan Zhenlin writes Lin Biao, going on against Jiang Qing and others: "the Premier has been worked over enough; he is broad-minded and can endure; wait and see."{1}'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 125 (Feb. 17, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 195 (Tan Zhenlin appeals to Lin Biao against the Group); [[w.yang-jisheng-tiandi-fanfu]], I, 391 (Tan Zhenlin, his say at Huairen Hall unfinished, writes Lin Biao: the Group likened to Wu Zetian in Jiang Qing, its methods vicious beyond any in the Party; "I have decided to sacrifice myself, but I will not kill myself nor betray the country"; "this rebellion I will make"); [[w.teiwes-tragedy-of-lin-biao]], 76–77 (Tan, the most hot-headed, writes Lin alone in an angry tone against Jiang Qing and her associates; he wrote at least three such letters, to Lin, to "the Chairman, Vice Chairman Lin and all Politburo comrades," and to Chen Boda, 77 n.40). Made public: 1988. To check: [[w.wenhua-dageming-yanjiu-ziliao]], I, 294 (cited by [[w.macfarquhar-maos-last-revolution]], 195 n.70); Tan Zhenlin 譚震林, letter to Lin Biao, Feb. 17, 1967, in [[w.wenge-shinian-ziliao-xuanbian]] (cited by [[w.wenqian-wannian-zhou-enlai]], 208) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 391 n.13a); [[w.baocun-tan-zhenlin-wai-zhuan]], 124–126 (cited by [[w.teiwes-tragedy-of-lin-biao]], 77 n.40a); [[w.ye-yonglie-chen-boda]], 376–377 (cited by [[w.teiwes-tragedy-of-lin-biao]], 77 n.40b). Names: Zhou Enlai, Tan Zhenlin, Lin Biao, Jiang Qing.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 125 (Feb. 17, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 195 (Tan Zhenlin appeals to Lin Biao against the Group); [[w.yang-jisheng-tiandi-fanfu]], I, 391 (Tan Zhenlin, his say at Huairen Hall unfinished, writes Lin Biao: the Group likened to Wu Zetian in Jiang Qing, its methods vicious beyond any in the Party; "I have decided to sacrifice myself, but I will not kill myself nor betray the country"; "this rebellion I will make"); [[w.teiwes-tragedy-of-lin-biao]], 76–77 (Tan, the most hot-headed, writes Lin alone in an angry tone against Jiang Qing and her associates; he wrote at least three such letters, to Lin, to "the Chairman, Vice Chairman Lin and all Politburo comrades," and to Chen Boda, 77 n.40). Made public: 1988. The order: after [[cal.1967-02-17.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 125, its order on the page). To check: [[w.wenhua-dageming-yanjiu-ziliao]], I, 294 (cited by [[w.macfarquhar-maos-last-revolution]], 195 n.70); Tan Zhenlin 譚震林, letter to Lin Biao, Feb. 17, 1967, in [[w.wenge-shinian-ziliao-xuanbian]] (cited by [[w.wenqian-wannian-zhou-enlai]], 208) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 391 n.13a); [[w.baocun-tan-zhenlin-wai-zhuan]], 124–126 (cited by [[w.teiwes-tragedy-of-lin-biao]], 77 n.40a); [[w.ye-yonglie-chen-boda]], 376–377 (cited by [[w.teiwes-tragedy-of-lin-biao]], 77 n.40b). Names: Zhou Enlai, Tan Zhenlin, Lin Biao, Jiang Qing.'
     src:
       c: a87aa327
       rows:
@@ -3501,7 +3582,7 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 at the China–Africa Friendship Association's reception for the second anniversary of the China–Tanzania treaty of friendship.
     n: '[[w.chen-yi-nianpu]], 1187. The words: 晚上 (1187). Names: Chen Yi.'
-    tags: [polity:prc, polity:tanzania, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:tz, name:chen-yi, ok:fields-place]
     time_range:
       - 1967-02-17T11:00Z
       - 1967-02-17T14:00Z
@@ -3608,8 +3689,13 @@ entries:
     date: '1967-02-18'
     thread: china-seizures
     also: [china-mao-cr, china-army]
+    follows:
+      - cal.1967-02-18.china-leadership-2
+      - cal.1967-02-18.china-leadership-3
+      - cal.1967-02-18.china-leadership-4
+      - cal.1967-02-18.china-leadership-5
     c: 'Mao reads Zhou Enlai''s draft *Hongqi* editorial "Cadres Must Be Treated Rightly." Zhou: it should be discussed at the party-government-army-culture liaison meeting, and the passage on the revolutionary cadres joining the masses should explain the three-in-one in the localities and inside organs. Mao: agreed; discuss, write in the three-in-one; hereafter all important editorials the same. He strikes the last three slogans (long live the Cultural Revolution; long live Mao''s line; long live the great teacher, leader, commander, helmsman). On Feb. 22 he reads the revised text: "issue."{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 18, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 126 (Feb. 18, 1967; Zhou reads the draft *Hongqi* editorial "Cadres Must Be Treated Rightly", which holds the great majority of cadres good and calls refusal of class analysis of power-holders, and doubt and overthrow of all, an anarchist trend; he notes that it is very important and timely and proposes it be discussed at the Party-government-army-Group liaison meeting before it appears; Mao agrees and asks the three-in-one be written in; printed Mar. 1); [[w.jianguo-yilai-mao-zedong]], XVIII, 480–482 (Feb. 18, 1967; Mao''s note, 8 p.m. Feb. 18, on the draft Chen Boda sent Feb. 17 and Zhou forwarded, and "Issue as is" on the revision of Feb. 22 by Chen, Guan Feng and Wang Li; he also made "some cadres" "many cadres" who may join the provisional organs; the revision added two paragraphs on the three-in-one; printed in *Renmin ribao* Feb. 23 and *Hongqi* no. 4, Mar. 1); [[w.macfarquhar-maos-last-revolution]], 195 ("early in the evening" Mao approves the draft: "I agree with your viewpoint"). Made public: 2006. Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 12 (1998). To check: Zhou Enlai, note to Mao Zedong of Feb. 18, 1967 forwarding the Hongqi editorial draft "Cadres must be treated rightly" (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 481 n.3); Mao Zedong''s comment on the draft, in [[w.zedong-jianguo-yilai-mao-zedong]], XII, 233–234 (cited by [[w.macfarquhar-maos-last-revolution]], 195 n.71a). Names: Mao Zedong, Zhou Enlai.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 18, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 126 (Feb. 18, 1967; Zhou reads the draft *Hongqi* editorial "Cadres Must Be Treated Rightly", which holds the great majority of cadres good and calls refusal of class analysis of power-holders, and doubt and overthrow of all, an anarchist trend; he notes that it is very important and timely and proposes it be discussed at the Party-government-army-Group liaison meeting before it appears; Mao agrees and asks the three-in-one be written in; printed Mar. 1); [[w.jianguo-yilai-mao-zedong]], XVIII, 480–482 (Feb. 18, 1967; Mao''s note, 8 p.m. Feb. 18, on the draft Chen Boda sent Feb. 17 and Zhou forwarded, and "Issue as is" on the revision of Feb. 22 by Chen, Guan Feng and Wang Li; he also made "some cadres" "many cadres" who may join the provisional organs; the revision added two paragraphs on the three-in-one; printed in *Renmin ribao* Feb. 23 and *Hongqi* no. 4, Mar. 1); [[w.macfarquhar-maos-last-revolution]], 195 ("early in the evening" Mao approves the draft: "I agree with your viewpoint"). Made public: 2006. Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 12 (1998). The order: after [[cal.1967-02-18.china-leadership-2]] and [[cal.1967-02-18.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 125, 126). The order: after [[cal.1967-02-18.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 126, its order on the page). The order: after [[cal.1967-02-18.china-leadership-5]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 126, its order on the page). To check: Zhou Enlai, note to Mao Zedong of Feb. 18, 1967 forwarding the Hongqi editorial draft "Cadres must be treated rightly" (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 481 n.3); Mao Zedong''s comment on the draft, in [[w.zedong-jianguo-yilai-mao-zedong]], XII, 233–234 (cited by [[w.macfarquhar-maos-last-revolution]], 195 n.71a). Names: Mao Zedong, Zhou Enlai.'
     src:
       c: ff721020
       rows:
@@ -3640,8 +3726,10 @@ entries:
     date: '1967-02-18'
     thread: china-zhou
     also: [china-army]
+    follows:
+      - cal.1967-02-18.china-leadership-2
     c: 'Zhou Enlai, in talk of the army, says the Military Commission''s emergency instruction of Oct. 5 had a mobilizing effect and a side effect: of late the storming of military organs is very fierce.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 125 (Feb. 18, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 125 (Feb. 18, 1967, the item after). Made public: 2020. The order: after [[cal.1967-02-18.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 125–126, its order in the item). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-02-18.china-leadership-4
     when: Feb. 18
@@ -3649,24 +3737,35 @@ entries:
     place: peking
     thread: china-seizures
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-02-18.china-leadership-2
+      - cal.1967-02-18.china-leadership-3
     c: Zhou Enlai chairs the liaison meeting at Huairen Hall.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 126 (Feb. 18, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 126 (Feb. 18, 1967, the item after). Made public: 2020. The order: after [[cal.1967-02-18.china-leadership-2]] and [[cal.1967-02-18.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 125, 126). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-02-18.china-leadership-5
     when: Feb. 18
     date: '1967-02-18'
     thread: china-seizures
     also: [china-zhou-cr, china-economy]
+    follows:
+      - cal.1967-02-18.china-leadership-2
+      - cal.1967-02-18.china-leadership-3
+      - cal.1967-02-18.china-leadership-4
     c: 'Zhou Enlai receives rebel delegates of the defence-industry branch and, told that the Second Ministry''s rebels seized its Party committee''s leadership, says: "you have no limit." Rebels may seize only the Cultural Revolution''s leadership and supervise business; finance, foreign affairs, defence, defence industry and propaganda belong to the Center. Beating, boards and parading are "cruel struggle, merciless blows".'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 126 (Feb. 18, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 126 (Feb. 18, 1967, the item after). Made public: 2020. The order: after [[cal.1967-02-18.china-leadership-2]] and [[cal.1967-02-18.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 125, 126). The order: after [[cal.1967-02-18.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 126, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-02-18.china-leadership-6
     when: Feb. 18
     date: '1967-02-18'
     thread: china-seizures
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-02-18.china-leadership
+      - cal.1967-02-18.china-leadership-4
+      - cal.1967-02-18.china-leadership-5
     c: 'Zhou Enlai has his secretary telephone the Jiangxi committee: the Jiangxi rebels are to take Yang Shangkui and Liu Junxiu safely to Peking by Feb. 20.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 127 (Feb. 18, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Yang Shangkui, Liu Junxiu.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 127 (Feb. 18, 1967, the item after). Made public: 2020. The order: after [[cal.1967-02-18.china-leadership]] and [[cal.1967-02-18.china-leadership-4]] and [[cal.1967-02-18.china-leadership-5]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 126, 127). Names: Zhou Enlai, Yang Shangkui, Liu Junxiu.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:liu-junxiu, name:yang-shangkui]
   - id: cal.1967-02-18.vietnam-hanoi
     when: Feb. 18
@@ -3715,17 +3814,22 @@ entries:
     when: Feb. 18
     date: '1967-02-18'
     thread: china-seizures
+    follows:
+      - cal.1967-02-18.china-leadership-8
     c: 'Talking with the representatives of the "preparatory office of the rally to accuse the reactionary line''s crimes in the missions abroad," Chen Yi 陈毅 says angrily that the posters grow more and bigger and their level lower: how is Zhu De 朱德 a great warlord, He Long 贺龙, Politburo member and marshal, a great bandit? the Center cannot agree.'
-    n: '[[w.chen-yi-nianpu]], 1187; [[w.pu-weihua-zalan-jiu-shijie]], 90 n.17 (Chen Yi to the foreign affairs rebels: how is Zhu De a great warlord; this blackens our own faces). Made public: 1995. Names: Chen Yi, Zhu De, He Long.'
+    n: '[[w.chen-yi-nianpu]], 1187; [[w.pu-weihua-zalan-jiu-shijie]], 90 n.17 (Chen Yi to the foreign affairs rebels: how is Zhu De a great warlord; this blackens our own faces). Made public: 1995. The order: after [[cal.1967-02-18.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 1184–1185, 1187). Names: Chen Yi, Zhu De, He Long.'
     tags: [polity:prc, name:chen-yi, name:zhu-de, name:he-long, ok:fields-place, vis:only:prc]
   - id: cal.1967-02-18.china-leadership-11
     when: Feb. 18
     date: '1967-02-18'
     thread: china-foreign
     also: [south-asia]
+    follows:
+      - cal.1967-02-18.china-leadership-8
+      - cal.1967-02-18.china-leadership-10
     c: Chen Yi 陈毅 speaks at the reception of Randhir Subba, Nepal's Ambassador, for Nepal's National Democracy Day.
-    n: '[[w.chen-yi-nianpu]], 1187. The words: 晚上 (1187). Names: Chen Yi.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 1187. The words: 晚上 (1187). The order: after [[cal.1967-02-18.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 1184–1185, 1187). The order: after [[cal.1967-02-18.china-leadership-10]], the printed order alone ([[w.chen-yi-nianpu]], 1187, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:np, name:chen-yi, ok:fields-place]
     time_range:
       - 1967-02-18T11:00Z
       - 1967-02-18T14:00Z
@@ -3782,7 +3886,7 @@ entries:
     thread: china-seizures
     also: [china-mao-cr]
     c: 'Morning.{1} Mao presides over a Politburo meeting, Zhou Enlai, Li Fuchun, Ye Jianying, Li Xiannian, Kang Sheng, Xie Fuzhi and Ye Qun (for Lin Biao) present. He severely criticizes the speeches of Tan Zhenlin, Chen Yi and Xu Xiangqian of Feb. 16. The meeting makes Tan, Chen and Xu "ask leave and examine themselves." From Feb. 25 to Mar. 18, at Mao''s view, seven "Politburo life meetings" at Huairen Hall criticize them and Li Fuchun, Li Xiannian, Ye Jianying and Nie Rongzhen;{2} Jiang Qing and others call it a "bourgeois restoration countercurrent."{3} The Politburo then stops meeting;{4} the Center Cultural Revolution Group''s liaison meetings replace Zhou''s Standing Committee liaison meeting.{5} Mao, in anger: he and Lin Biao will go; Chen Boda and Jiang Qing to be shot, Kang Sheng exiled; let Chen Yi head the Group, Tan Zhenlin and Xu Xiangqian his deputies, and if the strength is not enough, bring back Wang Ming 王明 and Zhang Guotao 張國燾.{6} The Group''s errors are one, two, perhaps three percent; it is 97 percent right. He tells Ye Qun to tell Lin Biao he is not safe either.{7}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 19, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 127 (Feb. 19, 1967; Zhou at the Politburo meeting; Zhou also makes self-criticism at the "life meetings" of Feb. 25 to Mar. 18; the Politburo stops meeting and the Cultural Revolution Group in effect takes its place; the liaison meeting Zhou led, with the vice-premiers and others, is replaced by the Cultural Revolution Group''s, which Wu Faxian and others join); [[w.macfarquhar-maos-last-revolution]], 195–196 (Mao calls the meeting "In the early hours of February 19"; it lasts until daybreak; his words for the Group and against Chen Yi; Zhou''s self-criticism; who is to work on Chen Yi, Tan Zhenlin and Xu Xiangqian); [[w.macfarquhar-maos-last-revolution]], 196 (seven criticism meetings, Feb. 25 to Mar. 18, chaired by Zhou Enlai, the Group''s members joining); [[w.mao-zedong-zhuan]], VI, ch. 76 (before dawn on the 19th Mao calls a meeting and in a rage says ''I go at once, Lin Biao too; reorganize the Cultural Revolution Group and let them run it, Chen Yi as head, Tan Zhenlin and Xu Xiangqian deputy heads''; Zhou Enlai urges him not to be so angry and makes a self-criticism; it is decided to hold meetings of criticism, ''life meetings'', of the three, who stop work and examine themselves; from Feb. 25 to Mar. 18 seven Politburo ''life meetings'' criticize Chen Yi, Tan Zhenlin, Xu Xiangqian and also Li Fuchun, Li Xiannian, Ye Jianying and Nie Rongzhen, Jiang Qing and others attacking them fiercely as a ''bourgeois restoration countercurrent'', called after the ''February countercurrent''; then the Politburo stops meeting, the Cultural Revolution Group''s liaison meeting in effect taking its place). [[w.yang-jisheng-tiandi-fanfu]], I, 391–392 (before dawn of Feb. 19 Mao calls a meeting: Zhou, Ye Qun for Lin Biao, Kang Sheng, Li Fuchun, Ye Jianying, Li Xiannian, Xie Fuzhi, of the Group only Kang Sheng, who takes notes; Mao in a great rage: "I leave at once, Lin Biao too! Chen Boda, Jiang Qing shot! Kang Sheng banished"; let Chen Yi lead the Group, Tan Zhenlin and Xu Xiangqian his deputies, bring back Wang Ming and Zhang Guotao, invite America and the Soviet Union too; the Politburo to meet on it, if need be for two months; the Group''s errors one, two or three percent, 97 right; Zhou makes self-criticism; "life meetings" decided for Chen Yi, Tan Zhenlin and Xu Xiangqian, the three to "ask leave and examine themselves"; Kang Sheng afterward: never in all his years seen the Chairman so angry); [[w.jian-zhou-enlai]], 569–570 (Mao in "thunderous anger": the meeting a "huge matter," its complainers "big troublemakers"; "only 1, 2, or 3 percent of what CCRR has done is incorrect, and 97 percent is correct. I will firmly oppose whoever opposes them"; Zhou takes the blame; Mao orders meetings, "if one month is not enough, it will be extended to two months"); [[w.teiwes-tragedy-of-lin-biao]], 76, 78 (Mao''s meeting, Ye Qun attending for Lin, who begs off ill; the furious Mao lambasts the marshals and Vice Premiers and demands they step aside and examine themselves; the Politburo suspended as a policy body; Mao: "whoever opposes the CRG will meet my resolute opposition"); [[w.dikotter-cultural-revolution]], 137–138 n.21 (the meeting "in the early hours of 19 February": the meetings that attacked the Group aimed at him and Lin Biao; to Ye Qun: "you tell Lin Biao that he is not safe either"; the Group''s errors "no more than two or three per cent"; he and Lin Biao would go to the mountains for a guerrilla war; "Arrest and execute Chen Boda and Jiang Qing, send Kang Sheng into exile. I, too, will step down!"); [[w.liu-jixian-ye-jianying-nianpu]], II, 960 (Feb. 19, 1967; before dawn 凌晨; Mao calls Zhou Enlai, Ye Qun 叶群 for Lin Biao, Kang Sheng, Li Fuchun, Ye Jianying 叶剑英, Li Xiannian and Xie Fuzhi; the Group''s errors one, two or three percent; to make a great uproar in the Huairen Hall is to want a capitalist restoration, Liu and Deng back in power; an enlarged Politburo to criticize the old comrades); [[w.yang-jisheng-tiandi-fanfu]], I, 391; [[w.macfarquhar-maos-last-revolution]], 195–196. Made public: 1988. To check: [[w.nianyi-da-dongluande-niandai]], 216 (cited by [[w.macfarquhar-maos-last-revolution]], 195 n.72a, 196 n.73); [[w.zhou-enlai-nianpu-1949]], III, 129 (cited by [[w.macfarquhar-maos-last-revolution]], 195 n.72b); [[w.li-wang-li-fansi-lu]], II, 983 (cited by [[w.macfarquhar-maos-last-revolution]], 196 n.74); [[w.li-insiders-account-of-the]], 53 (cited by [[w.macfarquhar-maos-last-revolution]], 196 n.75); [[w.wenqian-wannian-zhou-enlai]], 26th printing (2004), 206 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 392 n.17); Xi Chen, "A great struggle to defend Party principles: revealing the true nature of a major political incident, the ''February countercurrent''," *Renmin ribao*, Feb. 26, 1979, translated in FBIS, Feb. 28, 1979, E10–15 (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35a); Nie Rongzhen, "Several questions concerning Lin Biao," *Xinhua ribao* (Nanjing), Oct. 18–26, 1984, parts of his memoirs serialized, translated in FBIS, Nov. 5–7, 1984, Oct. 21–22, 1984 (FBIS, Nov. 6, 1984, K22–24) (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35b); [[w.baocun-tan-zhenlin-wai-zhuan]], 128 (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35c); [[w.yunsheng-maojiawan-jishi]], 95–96 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41a); [[w.wen-feng-shentanxia-de-lin-biao]], 106 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41b); Xi Chen, "A great struggle to defend Party principles: revealing the true nature of a major political incident, the ''February countercurrent''," *Renmin ribao*, Feb. 26, 1979, translated in FBIS, Feb. 28, 1979, E14 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41c); [[w.xianzhi-mao-zedong-zhuan-1949]], 1482–1483 (cited by [[w.dikotter-cultural-revolution]], 138 n.21a); [[w.pu-weihua-zalan-jiu-shijie]], 452–453 (cited by [[w.dikotter-cultural-revolution]], 138 n.21b); Gao Wenqian, *Zhou Enlai: The Last Perfect Revolutionary* (2007), 160 (cited by [[w.dikotter-cultural-revolution]], 138 n.21c). Names: Mao Zedong, Zhou Enlai, Li Fuchun, Ye Jianying, Li Xiannian, Kang Sheng, Xie Fuzhi, Ye Qun, Lin Biao, Tan Zhenlin, Chen Yi, Xu Xiangqian, Nie Rongzhen, Jiang Qing, Wang Ming, Zhang Guotao, Chen Boda.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 19, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 127 (Feb. 19, 1967; Zhou at the Politburo meeting; Zhou also makes self-criticism at the "life meetings" of Feb. 25 to Mar. 18; the Politburo stops meeting and the Cultural Revolution Group in effect takes its place; the liaison meeting Zhou led, with the vice-premiers and others, is replaced by the Cultural Revolution Group''s, which Wu Faxian and others join); [[w.macfarquhar-maos-last-revolution]], 195–196 (Mao calls the meeting "In the early hours of February 19"; it lasts until daybreak; his words for the Group and against Chen Yi; Zhou''s self-criticism; who is to work on Chen Yi, Tan Zhenlin and Xu Xiangqian); [[w.macfarquhar-maos-last-revolution]], 196 (seven criticism meetings, Feb. 25 to Mar. 18, chaired by Zhou Enlai, the Group''s members joining); [[w.mao-zedong-zhuan]], VI, ch. 76 (before dawn on the 19th Mao calls a meeting and in a rage says ''I go at once, Lin Biao too; reorganize the Cultural Revolution Group and let them run it, Chen Yi as head, Tan Zhenlin and Xu Xiangqian deputy heads''; Zhou Enlai urges him not to be so angry and makes a self-criticism; it is decided to hold meetings of criticism, ''life meetings'', of the three, who stop work and examine themselves; from Feb. 25 to Mar. 18 seven Politburo ''life meetings'' criticize Chen Yi, Tan Zhenlin, Xu Xiangqian and also Li Fuchun, Li Xiannian, Ye Jianying and Nie Rongzhen, Jiang Qing and others attacking them fiercely as a ''bourgeois restoration countercurrent'', called after the ''February countercurrent''; then the Politburo stops meeting, the Cultural Revolution Group''s liaison meeting in effect taking its place). [[w.yang-jisheng-tiandi-fanfu]], I, 391–392 (before dawn of Feb. 19 Mao calls a meeting: Zhou, Ye Qun for Lin Biao, Kang Sheng, Li Fuchun, Ye Jianying, Li Xiannian, Xie Fuzhi, of the Group only Kang Sheng, who takes notes; Mao in a great rage: "I leave at once, Lin Biao too! Chen Boda, Jiang Qing shot! Kang Sheng banished"; let Chen Yi lead the Group, Tan Zhenlin and Xu Xiangqian his deputies, bring back Wang Ming and Zhang Guotao, invite America and the Soviet Union too; the Politburo to meet on it, if need be for two months; the Group''s errors one, two or three percent, 97 right; Zhou makes self-criticism; "life meetings" decided for Chen Yi, Tan Zhenlin and Xu Xiangqian, the three to "ask leave and examine themselves"; Kang Sheng afterward: never in all his years seen the Chairman so angry); [[w.jian-zhou-enlai]], 569–570 (Mao in "thunderous anger": the meeting a "huge matter," its complainers "big troublemakers"; "only 1, 2, or 3 percent of what CCRR has done is incorrect, and 97 percent is correct. I will firmly oppose whoever opposes them"; Zhou takes the blame; Mao orders meetings, "if one month is not enough, it will be extended to two months"); [[w.teiwes-tragedy-of-lin-biao]], 76, 78 (Mao''s meeting, Ye Qun attending for Lin, who begs off ill; the furious Mao lambasts the marshals and Vice Premiers and demands they step aside and examine themselves; the Politburo suspended as a policy body; Mao: "whoever opposes the CRG will meet my resolute opposition"); [[w.dikotter-cultural-revolution]], 137–138 n.21 (the meeting "in the early hours of 19 February": the meetings that attacked the Group aimed at him and Lin Biao; to Ye Qun: "you tell Lin Biao that he is not safe either"; the Group''s errors "no more than two or three per cent"; he and Lin Biao would go to the mountains for a guerrilla war; "Arrest and execute Chen Boda and Jiang Qing, send Kang Sheng into exile. I, too, will step down!"); [[w.liu-jixian-ye-jianying-nianpu]], II, 960 (Feb. 19, 1967; before dawn 凌晨; Mao calls Zhou Enlai, Ye Qun 叶群 for Lin Biao, Kang Sheng, Li Fuchun, Ye Jianying 叶剑英, Li Xiannian and Xie Fuzhi; the Group''s errors one, two or three percent; to make a great uproar in the Huairen Hall is to want a capitalist restoration, Liu and Deng back in power; an enlarged Politburo to criticize the old comrades); [[w.yang-jisheng-tiandi-fanfu]], I, 391; [[w.macfarquhar-maos-last-revolution]], 195–196. Made public: *Renmin ribao*, Feb. 26, 1979 (Xi Chen, "A great struggle to defend Party principles", translated in FBIS, Feb. 28, 1979; cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35a). To check: [[w.nianyi-da-dongluande-niandai]], 216 (cited by [[w.macfarquhar-maos-last-revolution]], 195 n.72a, 196 n.73); [[w.zhou-enlai-nianpu-1949]], III, 129 (cited by [[w.macfarquhar-maos-last-revolution]], 195 n.72b); [[w.li-wang-li-fansi-lu]], II, 983 (cited by [[w.macfarquhar-maos-last-revolution]], 196 n.74); [[w.li-insiders-account-of-the]], 53 (cited by [[w.macfarquhar-maos-last-revolution]], 196 n.75); [[w.wenqian-wannian-zhou-enlai]], 26th printing (2004), 206 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 392 n.17); Xi Chen, "A great struggle to defend Party principles: revealing the true nature of a major political incident, the ''February countercurrent''," *Renmin ribao*, Feb. 26, 1979, translated in FBIS, Feb. 28, 1979, E10–15 (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35a); Nie Rongzhen, "Several questions concerning Lin Biao," *Xinhua ribao* (Nanjing), Oct. 18–26, 1984, parts of his memoirs serialized, translated in FBIS, Nov. 5–7, 1984, Oct. 21–22, 1984 (FBIS, Nov. 6, 1984, K22–24) (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35b); [[w.baocun-tan-zhenlin-wai-zhuan]], 128 (cited by [[w.teiwes-tragedy-of-lin-biao]], 76 n.35c); [[w.yunsheng-maojiawan-jishi]], 95–96 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41a); [[w.wen-feng-shentanxia-de-lin-biao]], 106 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41b); Xi Chen, "A great struggle to defend Party principles: revealing the true nature of a major political incident, the ''February countercurrent''," *Renmin ribao*, Feb. 26, 1979, translated in FBIS, Feb. 28, 1979, E14 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41c); [[w.xianzhi-mao-zedong-zhuan-1949]], 1482–1483 (cited by [[w.dikotter-cultural-revolution]], 138 n.21a); [[w.pu-weihua-zalan-jiu-shijie]], 452–453 (cited by [[w.dikotter-cultural-revolution]], 138 n.21b); Gao Wenqian, *Zhou Enlai: The Last Perfect Revolutionary* (2007), 160 (cited by [[w.dikotter-cultural-revolution]], 138 n.21c). Names: Mao Zedong, Zhou Enlai, Li Fuchun, Ye Jianying, Li Xiannian, Kang Sheng, Xie Fuzhi, Ye Qun, Lin Biao, Tan Zhenlin, Chen Yi, Xu Xiangqian, Nie Rongzhen, Jiang Qing, Wang Ming, Zhang Guotao, Chen Boda. Check: whether the *Renmin ribao* article of Feb. 26, 1979 tells of Mao''s meeting (Teiwes and Sun cite it, with Nie Rongzhen''s memoir in the *Xinhua ribao* of October 1984 and Dong Baochun, 128 (1992), for their paragraph, 76 n.35); if not, Made public: Nie Rongzhen''s memoir, if it does, or else [[w.nianyi-da-dongluande-niandai]], 216 (1988; copyright page seen: no 内部 mark; cited by [[w.macfarquhar-maos-last-revolution]], 195 n.72a, 196 n.73).'
     src:
       c: 738c6d33
       rows:
@@ -3835,7 +3939,7 @@ entries:
     follows:
       - cal.1967-02-19.china-leadership
     c: 'Mao reads Tan Zhenlin''s letter of Feb. 17 to Lin Biao, which Lin sends on (Tan: Jiang Qing and the others enjoy knocking down old cadres, the Group will not do as successors; he is resolved to rebel and ready to die, but will not kill himself nor betray the country). Lin''s note: Tan''s thought has sunk to this, past all hope.{1} Mao: "Seen. To Zhou; return to Lin."{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 19, 1967. [[w.macfarquhar-maos-last-revolution]], 195 (Lin Biao sends Tan Zhenlin''s letter on to Mao, remarking that Tan''s thinking has sunk to a new low); [[w.mao-zedong-zhuan]], VI, ch. 76 n.31 (Tan Zhenlin''s letter to Lin Biao of Feb. 17, n.31: Jiang Qing and the others are interested in beating the old cadres, seize on one fault and beat to death; whether they can govern or succeed I doubt; ''I have resolved, prepared to sacrifice; I will not kill myself nor betray the country, but will not let them go on so recklessly; I am set to rebel''; Lin Biao sends it to Mao with a letter that Tan''s thinking has sunk ''to such a state'', wholly unexpected; Mao marks it ''read''). [[w.yang-jisheng-tiandi-fanfu]], I, 391 (Lin Biao sends Tan Zhenlin''s letter to Mao with a note: Tan''s thought has sunk to such muddle and degeneracy, wholly unforeseen; Mao writes "read"); [[w.teiwes-tragedy-of-lin-biao]], 78 (only on the 19th, after the meeting, does Lin forward the letter, with a comment of amazement at the degraded state of Tan''s mind). Made public: 1988. To check: [[w.wenhua-dageming-yanjiu-ziliao]], I, 294 (cited by [[w.macfarquhar-maos-last-revolution]], 195 n.70); Tan Zhenlin 谭震林, letter to Lin Biao 林彪 (original 原件), Feb. 17, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.31); [[w.yunsheng-maojiawan-jishi]], 95–96 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41a); [[w.wen-feng-shentanxia-de-lin-biao]], 106 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41b); Xi Chen, "A great struggle to defend Party principles: revealing the true nature of a major political incident, the ''February countercurrent''," *Renmin ribao*, Feb. 26, 1979, translated in FBIS, Feb. 28, 1979, E14 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41c). Names: Mao Zedong, Tan Zhenlin, Lin Biao, Jiang Qing, Zhou Enlai.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 19, 1967. [[w.macfarquhar-maos-last-revolution]], 195 (Lin Biao sends Tan Zhenlin''s letter on to Mao, remarking that Tan''s thinking has sunk to a new low); [[w.mao-zedong-zhuan]], VI, ch. 76 n.31 (Tan Zhenlin''s letter to Lin Biao of Feb. 17, n.31: Jiang Qing and the others are interested in beating the old cadres, seize on one fault and beat to death; whether they can govern or succeed I doubt; ''I have resolved, prepared to sacrifice; I will not kill myself nor betray the country, but will not let them go on so recklessly; I am set to rebel''; Lin Biao sends it to Mao with a letter that Tan''s thinking has sunk ''to such a state'', wholly unexpected; Mao marks it ''read''). [[w.yang-jisheng-tiandi-fanfu]], I, 391 (Lin Biao sends Tan Zhenlin''s letter to Mao with a note: Tan''s thought has sunk to such muddle and degeneracy, wholly unforeseen; Mao writes "read"); [[w.teiwes-tragedy-of-lin-biao]], 78 (only on the 19th, after the meeting, does Lin forward the letter, with a comment of amazement at the degraded state of Tan''s mind). Made public: *Renmin ribao*, Feb. 26, 1979 (Xi Chen, "A great struggle to defend Party principles", p. E14 of the FBIS translation, Feb. 28, 1979; cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41c). To check: [[w.wenhua-dageming-yanjiu-ziliao]], I, 294 (cited by [[w.macfarquhar-maos-last-revolution]], 195 n.70); Tan Zhenlin 谭震林, letter to Lin Biao 林彪 (original 原件), Feb. 17, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.31); [[w.yunsheng-maojiawan-jishi]], 95–96 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41a); [[w.wen-feng-shentanxia-de-lin-biao]], 106 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41b); Xi Chen, "A great struggle to defend Party principles: revealing the true nature of a major political incident, the ''February countercurrent''," *Renmin ribao*, Feb. 26, 1979, translated in FBIS, Feb. 28, 1979, E14 (cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41c). Names: Mao Zedong, Tan Zhenlin, Lin Biao, Jiang Qing, Zhou Enlai. Check: whether the *Renmin ribao* article of Feb. 26, 1979 tells of Lin Biao''s forwarding of the letter and Mao''s reading of it (Teiwes and Sun cite its p. E14, with Zhang Yunsheng and Wen Feng, for their paragraph, 78 n.41); if not, Made public: abroad, [[w.teiwes-tragedy-of-lin-biao]], 78 (1996); in China, [[w.yunsheng-maojiawan-jishi]], 95–96 (1988; marking not seen; cited by [[w.teiwes-tragedy-of-lin-biao]], 78 n.41a).'
     src:
       c: 2bc5f6a3
       rows:
@@ -3888,7 +3992,7 @@ entries:
     date: '1967-02-19'
     thread: china-mao
     c: 'Mao reads Zhou Enlai''s draft of the Center''s letter to the poor and lower-middle peasants and cadres of the communes: rouse all for spring plowing at once;{1} hold a three-level cadre meeting and a team members'' meeting. For Lin Biao to read, then to Wang Dongxing to issue.{2} Sent Feb. 22.{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 19, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 128 (Feb. 20, 1967; Zhou reviews the Center''s Letter to the Poor and Lower-Middle Peasants and Cadres of the People''s Communes: most commune cadres good; those who erred to make good in spring plowing; he proposes at once a three-level cadre meeting of commune, brigade and team to arrange spring work; he sends it to Wang Dongxing for Mao, who writes "do as proposed"); [[w.macfarquhar-maos-last-revolution]], 173–174 (peasants exhorted to "work to seize victory in the spring cultivation"; power-seizures in production brigades and teams declared undesirable); [[w.jianguo-yilai-mao-zedong]], XVIII, 487–488 (Feb. 20, 1967; Mao''s note, 11 a.m. Feb. 20, "Lin Biao to read, then back to Wang Dongxing to do so," on the letter Zhou and others sent that day; printed from the manuscript). Made public: 2013. Check: Zhou''s chronology gives his review of the letter, and Mao''s "do as proposed", under Feb. 20. Check: the book (173–174) gives no day. To check: [[w.1966-1967-ccp-documents-of-the]], 329–333, 347–350 (cited by [[w.macfarquhar-maos-last-revolution]], 174 n.22); Central Committee, letter to the poor and lower-middle peasants and the cadres of the rural people''s communes, Feb. 20, 1967 (draft sent by Zhou Enlai and others that day), to be read out and posted in the villages (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 487 n.1). Names: Mao Zedong, Zhou Enlai, Lin Biao, Wang Dongxing.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Feb. 19, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 128 (Feb. 20, 1967; Zhou reviews the Center''s Letter to the Poor and Lower-Middle Peasants and Cadres of the People''s Communes: most commune cadres good; those who erred to make good in spring plowing; he proposes at once a three-level cadre meeting of commune, brigade and team to arrange spring work; he sends it to Wang Dongxing for Mao, who writes "do as proposed"); [[w.macfarquhar-maos-last-revolution]], 173–174 (peasants exhorted to "work to seize victory in the spring cultivation"; power-seizures in production brigades and teams declared undesirable); [[w.jianguo-yilai-mao-zedong]], XVIII, 487–488 (Feb. 20, 1967; Mao''s note, 11 a.m. Feb. 20, "Lin Biao to read, then back to Wang Dongxing to do so," on the letter Zhou and others sent that day; printed from the manuscript). Made public: [[w.zedong-mao-zedong-nianpu]], VI, Feb. 19, 1967 (2013; marking not seen). Check: Zhou''s chronology gives his review of the letter, and Mao''s "do as proposed", under Feb. 20. Check: the book (173–174) gives no day. To check: [[w.1966-1967-ccp-documents-of-the]], 329–333, 347–350 (cited by [[w.macfarquhar-maos-last-revolution]], 174 n.22); Central Committee, letter to the poor and lower-middle peasants and the cadres of the rural people''s communes, Feb. 20, 1967 (draft sent by Zhou Enlai and others that day), to be read out and posted in the villages (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 487 n.1). Names: Mao Zedong, Zhou Enlai, Lin Biao, Wang Dongxing.'
     src:
       c: 46dc1d26
       rows:
@@ -3912,8 +4016,10 @@ entries:
     date: '1967-02-19'
     thread: china-seizures
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-02-19.china-leadership
     c: Zhou Enlai, told that the "West Suburb Preparatory Office to Struggle against the Peng, Lu, Luo and Yang Counter-revolutionary Revisionist Clique" of Peking University and Tsinghua rebels will hold criticism meetings on Feb. 26 and 27 and will "seize above and sweep below", parading twenty-six, Peng Zhen and Lu Dingyi among them, asks Chen Boda, Kang Sheng and Jiang Qing whether "sweeping below" is fit and whether dragging out so many helps the criticism.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 127 (Feb. 19, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Peng Zhen, Lu Dingyi, Chen Boda, Kang Sheng, Jiang Qing.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 127 (Feb. 19, 1967, the item after). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 127 (2020; copyright page seen: no 内部 mark). The order: after [[cal.1967-02-19.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 127, its order on the page). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai, Peng Zhen, Lu Dingyi, Chen Boda, Kang Sheng, Jiang Qing. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen).'
     tags: [name:zhou-enlai, name:peng-zhen, name:lu-dingyi, name:luo-ruiqing, name:chen-boda, name:kang-sheng, name:jiang-qing, polity:prc, vis:only:prc]
   - id: cal.1967-02-19.china-leadership-7
     when: Feb. 19
@@ -4179,7 +4285,7 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 at the reception of Paul Elieli Mwaluko 保罗·埃利埃尔·姆瓦卢科, Tanzania's Ambassador, at the embassy for the second anniversary of the treaty of friendship.
     n: '[[w.chen-yi-nianpu]], 1187. The words: 晚上 (1187). Names: Chen Yi.'
-    tags: [polity:prc, polity:tanzania, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:tz, name:chen-yi, ok:fields-place]
     time_range:
       - 1967-02-20T11:00Z
       - 1967-02-20T14:00Z
@@ -4439,8 +4545,10 @@ entries:
     date: '1967-02-22'
     thread: china-seizures
     also: [china-zhou-cr, china-army]
+    follows:
+      - cal.1967-02-22.china-leadership
     c: 'Zhou Enlai reviews and revises the Center''s Notice on the supplementary explanation of the Military Commission''s eight orders: all but the seventh apply to the localities.{1} Those linking up elsewhere to return at once; military organs and the war-preparation and cipher systems not to be stormed; the Party Center''s organs, key ministries and commissions, the banks, the main papers, Xinhua and the Broadcasting Bureau not to be taken over by outsiders. Mao approves.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 128–129 (Feb. 22, 1967, the item after); [[w.jianguo-yilai-mao-zedong]], XVIII, 441–443 (Feb. 22, 1967; Mao''s note "Do so" on the revised notice Zhou sent at three o''clock (三时), Feb. 22, issued dated Feb. 21: the eight orders, the seventh apart, apply to the localities; five points of explanation; to be posted in every unit). Made public: 2020. To check: Central Committee, notice dated Feb. 21, 1967 (the revised draft Zhou Enlai sent at three o''clock, Feb. 22): the Military Commission''s eight orders, the seventh apart, apply to the localities; five points; to be posted in every basic unit (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 441 n.1d). Names: Zhou Enlai, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 128–129 (Feb. 22, 1967, the item after); [[w.jianguo-yilai-mao-zedong]], XVIII, 441–443 (Feb. 22, 1967; Mao''s note "Do so" on the revised notice Zhou sent at three o''clock (三时), Feb. 22, issued dated Feb. 21: the eight orders, the seventh apart, apply to the localities; five points of explanation; to be posted in every unit). Made public: 2020. The order: after [[cal.1967-02-22.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 128–129, its order on the page). To check: Central Committee, notice dated Feb. 21, 1967 (the revised draft Zhou Enlai sent at three o''clock, Feb. 22): the Military Commission''s eight orders, the seventh apart, apply to the localities; five points; to be posted in every basic unit (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 441 n.1d). Names: Zhou Enlai, Mao Zedong.'
     src:
       c: f352508d
       rows:
@@ -4657,15 +4765,17 @@ entries:
     thread: china-zhou
     also: [china-army]
     c: 'Zhou Enlai talks with the heads of the large military regions: provinces, prefectures and counties are to be put into action, with the military departments foremost, and form production offices at each level to lead spring plowing, quickly. The regions'' commanders take charge and draw in the provincial and prefectural cadres; leaders who have not passed their test may come out and work first.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 129 (Feb. 23, 1967); [[w.liu-jixian-ye-jianying-nianpu]], II, 960 (Feb. 23, 1967; at the Jingxi Hotel 京西宾馆, Ye Jianying 叶剑英 with Zhou Enlai 周恩来 talking with the heads of the large military regions: the provinces, prefectures and counties, with the military departments foremost, to set up production offices at each level and lead the spring plowing). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 129 (Feb. 23, 1967); [[w.liu-jixian-ye-jianying-nianpu]], II, 960 (Feb. 23, 1967; at the Jingxi Hotel 京西宾馆, Ye Jianying 叶剑英 with Zhou Enlai 周恩来 talking with the heads of the large military regions: the provinces, prefectures and counties, with the military departments foremost, to set up production offices at each level and lead the spring plowing). Made public: [[w.liu-jixian-ye-jianying-nianpu]], II, 960 (2007; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen).'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-02-23.china-leadership-2
     when: Feb. 23
     date: '1967-02-23'
     thread: china-seizures
     also: [china-army, china-agriculture]
+    follows:
+      - cal.1967-02-23.china-leadership
     c: The Military Commission issues its instruction on the army's help to the localities in spring production.{1}
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 129 (under Feb. 23, 1967); [[w.mao-zedong-zhuan]], VI, ch. 76 (Feb. 23 the Military Commission issues the instruction on the army''s energetic help to the localities in the spring plowing and production 《关于军队大力支援地方抓好春耕生产的指示》; the book gives title and day only). [[w.liu-jixian-ye-jianying-nianpu]], II, 960 (Feb. 23, 1967; the Military Commission''s instruction on the army''s full help to the localities in the spring production 《关于军队大力支援地方抓好春耕生产的指示》). Made public: 2020. See [[cal.1967-02-23.china-leadership]]. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 129 (under Feb. 23, 1967); [[w.mao-zedong-zhuan]], VI, ch. 76 (Feb. 23 the Military Commission issues the instruction on the army''s energetic help to the localities in the spring plowing and production 《关于军队大力支援地方抓好春耕生产的指示》; the book gives title and day only). [[w.liu-jixian-ye-jianying-nianpu]], II, 960 (Feb. 23, 1967; the Military Commission''s instruction on the army''s full help to the localities in the spring production 《关于军队大力支援地方抓好春耕生产的指示》). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003; marking not seen), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 76). Check: whether the first edition (2003) prints it; if not, Made public: [[w.liu-jixian-ye-jianying-nianpu]], II, 960 (2007; copyright page seen: no 内部 mark). The order: after [[cal.1967-02-23.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 129, its order in the item). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). See [[cal.1967-02-23.china-leadership]]. Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen).'
     src:
       c: 12bb7b2e
       rows:
@@ -4766,29 +4876,35 @@ entries:
   - id: cal.1967-02.china-leadership-8
     when: Feb. 23
     date: '1967-02-23'
+    time: 1967-02-23T12:00Z
+    time_approx: true
+    place: xining
     thread: china-seizures
     also: [china-army]
     follows:
       - cal.1967-02-23.china-leadership-4
-    c: 'Immediately after the shooting at the Qinghai Daily the Military Commission congratulates the units involved: "You did the right thing, you fought well!"{1}'
-    n: '[[w.macfarquhar-maos-last-revolution]], 180; [[w.yang-jisheng-tiandi-fanfu]], I, 399 (about 8 p.m. a leader of the Military Commission rings Zhao Yongfu: "well fought, a very handsome battle," "the Military Commission backs you"; wipe out the counter-revolutionaries left; Zhao tells others it was Vice-Chairman Lin; it was Ye Jianying, as the *Ye Jianying nianpu*''s entry of Feb. 23, 1967 bears out); [[w.dikotter-cultural-revolution]], 135 n.17 (the deputy commander telegraphs his report to Ye Jianying, who compliments him; Lin Biao and Mao do not intervene); [[w.liu-jixian-ye-jianying-nianpu]], II, 961 (Feb. 23, 1967; Ye Jianying 叶剑英, by telephone, hears Zhao Yongfu 赵永夫, deputy commander of the Qinghai Military District 青海省军区, on the handling of the rebels who stormed the *Qinghai ribao* 青海日报, and approves what the troops did). Made public: 1988. Check: the hour: Yang (I, 399) has the Military Commission leader''s call to Zhao Yongfu about 8 p.m. (晚八時許), after the General Staff''s call of 2 p.m. ([[cal.1967-02-23.china-leadership-5]]); MacFarquhar (180) has the congratulations immediately after the shooting. To check: [[w.nianyi-da-dongluande-niandai]], 204 (cited by [[w.macfarquhar-maos-last-revolution]], 180 n.64b); Xian Henghan 冼恒漢, *Fengyu bashi zai* 《風雨八十載》 (electronic ed.) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 399 n.29); *Ye Jianying nianpu* 《葉劍英年譜》, Feb. 23, 1967 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 399 n.t1); Ding Shu, "L''Événement du 23 février au Qinghai," in Song Yongyi, *Les Massacres de la Révolution Culturelle* (2009), 67–88 (cited by [[w.dikotter-cultural-revolution]], 135 n.17a); Liu Guokai, *A Brief Analysis of the Cultural Revolution* (1987), 61 (cited by [[w.dikotter-cultural-revolution]], 135 n.17b). See [[cal.1967-02-23.china-leadership-4]].'
+      - cal.1967-02-23.china-leadership
+      - cal.1967-02-23.china-leadership-2
+    c: 'Immediately after the shooting at the Qinghai Daily the Military Commission congratulates the units involved: "You did the right thing, you fought well!"{1} By Yang, about 8 p.m. a leader of the Military Commission telephones Zhao Yongfu: "well fought, a very handsome battle," "the Military Commission backs you"; wipe out the counter-revolutionaries left. Zhao tells others it was Lin Biao; it was Ye Jianying.{2}'
+    n: '[[w.macfarquhar-maos-last-revolution]], 180 n.64; [[w.yang-jisheng-tiandi-fanfu]], I, 399 (about 8 p.m. a leader of the Military Commission rings Zhao Yongfu: "well fought, a very handsome battle," "the Military Commission backs you"; wipe out the counter-revolutionaries left; Zhao tells others it was Vice-Chairman Lin; it was Ye Jianying, as the *Ye Jianying nianpu*''s entry of Feb. 23, 1967 bears out); [[w.dikotter-cultural-revolution]], 135 n.17 (the deputy commander telegraphs his report to Ye Jianying, who compliments him; Lin Biao and Mao do not intervene); [[w.liu-jixian-ye-jianying-nianpu]], II, 961 (Feb. 23, 1967; Ye Jianying 叶剑英, by telephone, hears Zhao Yongfu 赵永夫, deputy commander of the Qinghai Military District 青海省军区, on the handling of the rebels who stormed the *Qinghai ribao* 青海日报, and approves what the troops did); [[w.yang-jisheng-tiandi-fanfu]], I, 399. Made public: [[w.nianyi-da-dongluande-niandai]], 204 (1988; copyright page seen: no 内部 mark; cited by [[w.macfarquhar-maos-last-revolution]], 180 n.64b). Check: the hour: Yang (I, 399) has the Military Commission leader''s call to Zhao Yongfu about 8 p.m. (晚八時許), after the General Staff''s call of 2 p.m. ([[cal.1967-02-23.china-leadership-5]]); MacFarquhar (180 n.64) has the congratulations immediately after the shooting. The order: after [[cal.1967-02-23.china-leadership]] and [[cal.1967-02-23.china-leadership-2]], the printed order alone ([[w.liu-jixian-ye-jianying-nianpu]], II, 960, 961). To check: [[w.nianyi-da-dongluande-niandai]], 204 (cited by [[w.macfarquhar-maos-last-revolution]], 180 n.64b); Xian Henghan 冼恒漢, *Fengyu bashi zai* 《風雨八十載》 (electronic ed.) (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 399 n.29); *Ye Jianying nianpu* 《葉劍英年譜》, Feb. 23, 1967 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 399 n.t1); Ding Shu, "L''Événement du 23 février au Qinghai," in Song Yongyi, *Les Massacres de la Révolution Culturelle* (2009), 67–88 (cited by [[w.dikotter-cultural-revolution]], 135 n.17a); Liu Guokai, *A Brief Analysis of the Cultural Revolution* (1987), 61 (cited by [[w.dikotter-cultural-revolution]], 135 n.17b). See [[cal.1967-02-23.china-leadership-4]]. Names: Ye Jianying, Lin Biao. Check: whether Liu Guokai, 61 (1987, abroad), which Dikötter cites with Ding Shu for the paragraph on Qinghai (135 n.17b), tells of the congratulation; if so, Made public: abroad, Liu (1987); in China, [[w.nianyi-da-dongluande-niandai]], 204 (1988).'
     src:
-      c: 2deb1aa3
+      c: 97c0db1c
       rows:
-        - 'w.macfarquhar-maos-last-revolution 180: 1'
-        - 'w.yang-jisheng-tiandi-fanfu I, 399: ?'
+        - 'w.macfarquhar-maos-last-revolution 180 n.64: 1'
         - 'via w.yang-jisheng-tiandi-fanfu I, 399 n.29: ?'
         - 'via w.yang-jisheng-tiandi-fanfu I, 399 n.t1: ?'
         - 'w.dikotter-cultural-revolution 135 n.17: ?'
         - 'via w.dikotter-cultural-revolution 135 n.17a: ?'
         - 'via w.dikotter-cultural-revolution 135 n.17b: ?'
         - 'w.liu-jixian-ye-jianying-nianpu II, 961: ?'
-    tags: [polity:prc, vis:only:prc]
+        - 'w.yang-jisheng-tiandi-fanfu I, 399: 2'
+    tags: [polity:prc, vis:only:prc, name:ye-jianying, name:lin-biao, ok:note-substance]
     variants:
       - unit: '1'
         witness: w.yang-jisheng-tiandi-fanfu
         reads: the praise is Ye Jianying's, by telephone to Zhao Yongfu about 8 p.m. of Feb. 23 itself, the evening of the shooting; Zhao gave out that Lin Biao had called
         at: I, 399
+    time_zone: Asia/Shanghai
   - id: cal.1967-02-23.china-leadership-8
     when: Feb. 23
     date: '1967-02-23'
@@ -4884,7 +5000,7 @@ entries:
     also: [comecon]
     c: Moscow. Brezhnev receives Václav David, Czechoslovakia's Foreign Minister, 6 to 7:20 p.m.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175 (Feb. 24). Names: Brezhnev, David.'
-    tags: [name:brezhnev-leonid, name:david-vaclav, polity:ussr, polity:czechoslovakia]
+    tags: [name:brezhnev-leonid, name:david-vaclav, polity:ussr, polity:cs]
     time_range:
       - 1967-02-24T15:00Z
       - 1967-02-24T16:20Z
@@ -4949,6 +5065,7 @@ entries:
   - id: cal.1967-02-25.war-opposition
     when: Feb. 25
     date: '1967-02-25'
+    place: beverly-hills
     thread: war-opposition
     also: [king]
     c: 'Beverly Hills, Cal.{1} King, at a symposium of *The Nation* with Hatfield, McCarthy and Gruening: "The Casualties of the War in Vietnam," his first address given wholly to the war (Check the place and the sponsor).{2}'
@@ -5065,7 +5182,7 @@ entries:
     also: [comecon]
     c: Moscow, Zavidovo. Kádár and the Hungarian party-government delegation. Brezhnev meets them at the Kiev station Feb. 25, 6:35 p.m.; negotiates with them at Zavidovo Feb. 26 and in the Politburo's hall Feb. 28, 10 to 2:30; a dinner for the delegation.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 175–176 (Feb. 25–28). Names: Brezhnev, Kádár.'
-    tags: [name:brezhnev-leonid, name:kadar-janos, polity:ussr, polity:hungary]
+    tags: [name:brezhnev-leonid, name:kadar-janos, polity:ussr, polity:hu]
   - id: cal.1967-02-25.china
     when: Feb. 25
     date: '1967-02-25'
@@ -5077,7 +5194,7 @@ entries:
       c: e7c0e44f
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 147: all'
-    tags: [polity:prc, polity:cambodia, polity:us]
+    tags: [polity:prc, polity:kh, polity:us]
   - id: cal.1967-02-25.china-2
     when: Feb. 25
     date: '1967-02-25'
@@ -5090,7 +5207,7 @@ entries:
       c: bade27ee
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 147: all'
-    tags: [polity:prc, polity:bulgaria]
+    tags: [polity:prc, polity:bg]
   - id: cal.1967-02-25.china-leadership
     when: Feb. 25
     date: '1967-02-25'
@@ -5204,8 +5321,10 @@ entries:
     date: '1967-02-25'
     place: peking
     thread: china-seizures
+    follows:
+      - cal.1967-02-25.china-leadership-7
     c: Peng Dehuai 彭德怀 writes to his niece Peng Meikui 彭梅魁 in Peking 北京 for his clothes and some money.
-    n: '[[w.peng-dehuai-nianpu]], 804. Made public: 1998. Names: Peng Dehuai.'
+    n: '[[w.peng-dehuai-nianpu]], 804. Made public: 1998. The order: after [[cal.1967-02-25.china-leadership-7]], the printed order alone ([[w.peng-dehuai-nianpu]], 803–804, 804). Names: Peng Dehuai.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai]
   - id: cal.1967-02-26.opinion
     when: Feb. 26
@@ -5598,8 +5717,10 @@ entries:
     time: 1967-02-27T02:00Z
     thread: china-seizures
     also: [china-mao-cr, china-army]
+    follows:
+      - cal.1967-02-27.china-leadership-2
     c: 'Mao to Lin Biao 林彪, at ten o''clock (十时), on the article by Zhang Riqing 张日清, second political commissar of the Shanxi 山西 Military District, "Firmly support the proletarian revolutionaries'' struggle to seize power," which Chen Boda 陈伯达, Wang Li 王力 and Guan Feng 关锋 sent Feb. 25 and Lin forwarded Feb. 26: it may be printed and broadcast, and the army will see it; no need to print it for them. The *Renmin ribao* 人民日报 prints it Feb. 28, *Hongqi* 红旗 no. 4 on Mar. 1.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 495–496 (Feb. 27, 1967; Mao''s note; printed from the manuscript; note 1); [[w.jianguo-yilai-mao-zedong]], XVIII, 495 (the hour: 二月二十七日十时, read on the page image). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). To check: Zhang Riqing, "Firmly support the proletarian revolutionaries'' struggle to seize power," written for Hongqi, sent to Lin Biao by Chen Boda, Wang Li and Guan Feng Feb. 25, 1967 (Renmin ribao, Feb. 28) (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 495 n.1). Names: Mao Zedong, Lin Biao, Zhang Riqing, Chen Boda, Wang Li, Guan Feng.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 495–496 (Feb. 27, 1967; Mao''s note; printed from the manuscript; note 1); [[w.jianguo-yilai-mao-zedong]], XVIII, 495 (the hour: 二月二十七日十时, read on the page image). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). The order: after [[cal.1967-02-27.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVIII, 493–494, 495–496, 495). To check: Zhang Riqing, "Firmly support the proletarian revolutionaries'' struggle to seize power," written for Hongqi, sent to Lin Biao by Chen Boda, Wang Li and Guan Feng Feb. 25, 1967 (Renmin ribao, Feb. 28) (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 495 n.1). Names: Mao Zedong, Lin Biao, Zhang Riqing, Chen Boda, Wang Li, Guan Feng.'
     src:
       c: 83ff9984
       rows:
@@ -6406,14 +6527,16 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVIII, 478–479: all'
         - 'via w.jianguo-yilai-mao-zedong XVIII, 479 n.1: all'
         - 'w.jian-zhou-enlai 569: ?'
-    tags: [polity:prc, name:mao-zedong, name:zhang-chunqiao, name:yao-wenyuan, name:tan-zhenlin, name:chen-yi, name:li-xiannian, name:chen-boda, vis:only:prc, name:wang-li, name:yu-qiuli]
+    tags: [polity:prc, name:mao-zedong, name:zhang-chunqiao, name:yao-wenyuan, name:tan-zhenlin, name:chen-yi, name:li-xiannian, name:chen-boda, vis:only:prc, name:wang-li, name:yu-qiuli, ok:note-substance]
   - id: cal.1967-02-28.china-leadership-3
     when: Feb. 28
     date: '1967-02-28'
     thread: china-seizures
     also: [china-mao-cr, china-political-legal]
+    follows:
+      - cal.1967-02-28.china-leadership
     c: 'Mao, on "Whom did the Peking Political-Legal Commune support at Xiaozhan 小站, Tianjin?" in the Group''s *Kuaibao* 快报 no. 1332 of Feb. 25 (a team of it backed cadres removed in the Four Cleanups in seizing a brigade''s seal), which Chen Boda 陈伯达 sent Feb. 27 as an example of capitalist restoration: "From top to bottom, at every level, there is this phenomenon of counter-revolutionary restoration; it deserves attention."'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 497 (Feb. 28, 1967; Mao''s note; printed from the manuscript; note 1); [[w.mao-zedong-zhuan]], VI, ch. 76 n.32 (Feb. 27 Chen Boda sends Mao the Group office''s *Kuaibao* with the Tianjin Xiaozhan commune''s materials, writing ''this is an example of making capitalist restoration''; the next day Mao reads it and writes: ''from top to bottom every level has this phenomenon of counterrevolutionary restoration, it deserves attention''; the note names the *Kuaibao* no. 1332 and dates the manuscript Feb. 28, n.32). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 76); the text in full, 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). To check: Cultural Revolution Group, office, Kuaibao no. 1332, Feb. 25, 1967, "Whom did the Peking Political-Legal Commune support at the Xiaozhan commune, Tianjin?" (sent to Mao by Chen Boda Feb. 27) (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 497 n.1); Mao Zedong 毛泽东, comment on the Cultural Revolution Group office''s *Kuaibao* 《快报》 no. 1332 (manuscript 手稿), Feb. 28, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.32). Names: Mao Zedong, Chen Boda.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 497 (Feb. 28, 1967; Mao''s note; printed from the manuscript; note 1); [[w.mao-zedong-zhuan]], VI, ch. 76 n.32 (Feb. 27 Chen Boda sends Mao the Group office''s *Kuaibao* with the Tianjin Xiaozhan commune''s materials, writing ''this is an example of making capitalist restoration''; the next day Mao reads it and writes: ''from top to bottom every level has this phenomenon of counterrevolutionary restoration, it deserves attention''; the note names the *Kuaibao* no. 1332 and dates the manuscript Feb. 28, n.32). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 76); the text in full, 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]] (1987–98; Check: the volume and year). The order: after [[cal.1967-02-28.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVIII, 491–492, 491, 497). To check: Cultural Revolution Group, office, Kuaibao no. 1332, Feb. 25, 1967, "Whom did the Peking Political-Legal Commune support at the Xiaozhan commune, Tianjin?" (sent to Mao by Chen Boda Feb. 27) (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 497 n.1); Mao Zedong 毛泽东, comment on the Cultural Revolution Group office''s *Kuaibao* 《快报》 no. 1332 (manuscript 手稿), Feb. 28, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.32). Names: Mao Zedong, Chen Boda.'
     src:
       c: f86ac468
       rows:
@@ -6990,3 +7113,12 @@ entries:
     c: Peng Dehuai 彭德怀 writes to the Peking Aeronautics Institute's Red Flag 北航红旗; by Feb. 20 he has no answer.
     n: '[[w.peng-dehuai-nianpu]], 803 (under Feb. 20, 1967: "some days ago"). Made public: 1998. Names: Peng Dehuai.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai, ok:fields-place]
+  - id: cal.1967-02.china-seizures
+    when: Feb., after the 10th
+    date: 1967-02
+    at: after 1967-02-10
+    thread: china-seizures
+    also: [china-mao-cr]
+    c: 'Mao''s rebuke of Chen Boda and Jiang Qing of Feb. 10 is told on, against his word that it be raised only there and in the Cultural Revolution Group: Ye Jianying tells the marshals and others, Li Fuchun the vice-premiers and others.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 387. Made public: 2001 ([[w.li-wang-li-fansi-lu]]). To check: [[w.li-wang-li-fansi-lu]], the Beixing ed. as Yang cites it (2011, 2nd ed.), 下, 235–237 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 387 n.3). See [[cal.1967-02-10.china-leadership]]. Names: Ye Jianying, Li Fuchun, Chen Boda, Jiang Qing, Mao Zedong.'
+    tags: [polity:prc, vis:only:prc, name:ye-jianying, name:li-fuchun, name:chen-boda, name:jiang-qing, name:mao-zedong, ok:fields-place]

@@ -157,7 +157,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 557: ?'
         - 'w.zhou-enlai-waijiao-huodong 361: 1'
-    tags: [polity:prc, polity:pakistan, name:zhou-enlai, vis:only:prc+pakistan, name:khan-malik-nur, name:m-m-salim]
+    tags: [polity:prc, polity:pk, name:zhou-enlai, vis:only:prc+pk, name:khan-malik-nur, name:m-m-salim]
     time_range:
       - 1963-06-01T04:00Z
       - 1963-06-01T10:00Z
@@ -174,7 +174,7 @@ entries:
       c: a875b6e9
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 285: all'
-    tags: [polity:prc, polity:kenya, name:zhou-enlai, name:kenyatta-jomo]
+    tags: [polity:prc, polity:ke, name:zhou-enlai, name:kenyatta-jomo]
   - id: cal.1963-06-01.china-leadership-2
     when: June 1
     date: '1963-06-01'
@@ -308,7 +308,7 @@ entries:
       c: b55fb33d
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 285: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1963-06-02.china-leadership-3
     when: June 2
     date: '1963-06-02'
@@ -585,7 +585,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 558: ?'
         - 'w.zhou-enlai-waijiao-huodong 361: 1'
         - 'https://digitalarchive.umd.edu/document/165600: 1, 2'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, vis:only:prc+cambodia, name:liu-shaoqi, name:norodom-sihanouk, name:sirik-matak-sisowath, name:chiang-kai-shek]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, vis:only:prc+kh, name:liu-shaoqi, name:norodom-sihanouk, name:sirik-matak-sisowath, name:chiang-kai-shek]
     time_zone: Asia/Shanghai
   - id: cal.1963-06-03.china-leadership-4
     when: June 3
@@ -737,7 +737,7 @@ entries:
       c: 205a8c54
       rows:
         - 'w.zhou-enlai-waijiao-huodong 361: all'
-    tags: [polity:prc, polity:bolivia, name:zhou-enlai]
+    tags: [polity:prc, polity:bo, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1963-06-04.china-leadership-3
     when: June 4
@@ -760,7 +760,7 @@ entries:
       c: 8f6587f6
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 285: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1963-06-04.china-leadership-4
     when: June 4
     date: '1963-06-04'
@@ -994,24 +994,30 @@ entries:
     date: '1963-06-05'
     thread: china-zhou
     also: [china-army]
+    follows:
+      - cal.1963-06-05.china-leadership
     c: Zhou Enlai, on a paper reporting a serious leak by a cadre of the Guangxi Military District, asks the Central Committee's General Office to study better means of keeping documents secret, and tells his own office staff to check how classified papers are sent for reading, entered, distributed, stored, filed and returned and to fix a surer and easier method to check and clear.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 558 (June 5, 1963). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 558 (June 5, 1963). Made public: 1997. The order: after [[cal.1963-06-05.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 558, its order on the page). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1963-06-05.china-leadership-3
     when: June 5
     date: '1963-06-05'
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1963-06-05.china-leadership-2
     c: Zhou Enlai receives the members of China's economic and technical survey group to Somalia.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 558 (June 5, 1963). Made public: 1997. Names: Zhou Enlai.'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai, vis:only:prc]
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 558 (June 5, 1963). Made public: 1997. The order: after [[cal.1963-06-05.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 558, its order on the page). Names: Zhou Enlai.'
+    tags: [polity:prc, polity:so, name:zhou-enlai, vis:only:prc]
   - id: cal.1963-06-05.china-leadership-4
     when: June 5
     date: '1963-06-05'
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1963-06-05.china-leadership-3
     c: Zhou Enlai replies to Lord Bertrand Russell's letter on the truth of the Sino-Indian boundary question and China's constant stand on settling it by peaceful talks on equal cooperation and mutual accommodation. Russell's new book *Unarmed Victory* is, he writes, not true to history on Tibet's status and liberation and the background of the illegal McMahon line, and Russell's understanding of the Chinese government's peaceful foreign policy is far from full.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 558 (June 5, 1963). Continues 559. Made public: 1997. To check: the letter. Names: Zhou Enlai, Bertrand Russell.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 558 (June 5, 1963). Continues 559. Made public: 1997. The order: after [[cal.1963-06-05.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 558, its order on the page). To check: the letter. Names: Zhou Enlai, Bertrand Russell.'
     tags: [polity:prc, polity:uk, name:zhou-enlai, vis:only:prc+uk, name:bertrand-russell]
   - id: cal.1963-06-05.china-leadership-5
     when: June 5
@@ -1089,7 +1095,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 speaks at the reception of Anker Svart, the Danish Ambassador, and his wife for Denmark's Constitution Day.
     n: '[[w.chen-yi-nianpu]], 969. The words: 下午 (969). Names: Chen Yi.'
-    tags: [polity:prc, polity:denmark, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:dk, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-06-05T04:00Z
       - 1963-06-05T10:00Z
@@ -1198,15 +1204,17 @@ entries:
       c: 86c1db84
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 287: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1963-06-06.china-leadership-4
     when: June 6
     date: '1963-06-06'
     place: peking
     thread: china-four-cleanups
     also: [china-organization]
+    follows:
+      - cal.1963-06-06.china-leadership-3
     c: Peking 北京. Yang Shangkun 杨尚昆 with Wang Congwu 王从吾 and Qian Ying 钱瑛 on the control commissions and the five-antis 五反.
-    n: '[[w.yang-shangkun-riji]], II, 285 (June 6, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Wang Congwu, Qian Ying.'
+    n: '[[w.yang-shangkun-riji]], II, 285 (June 6, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-06.china-leadership-3]], the diary''s parts of the day ([[w.yang-shangkun-riji]], II, 285: Deng and his party back from Hankou 上午, the morning; the talk with Wang Congwu and Qian Ying 下午, the afternoon). Names: Yang Shangkun, Wang Congwu, Qian Ying.'
     src:
       c: f3ee5ef5
       rows:
@@ -1271,7 +1279,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 speaks at the Swedish Ambassador Petri's 佩特里 reception at the embassy for Sweden's Flag Day; Sweden's peaceful foreign policy, standing aside from the great powers' quarrels, serves world peace.
     n: '[[w.chen-yi-nianpu]], 969. The words: 下午 (969). Names: Chen Yi, Petri.'
-    tags: [polity:prc, polity:sweden, name:chen-yi, name:petri-lennart, ok:fields-place]
+    tags: [polity:prc, polity:se, name:chen-yi, name:petri-lennart, ok:fields-place]
     time_range:
       - 1963-06-06T04:00Z
       - 1963-06-06T10:00Z
@@ -1380,7 +1388,7 @@ entries:
         - 'via x.1963-06-07.presidium-stenogram-june-7: ?'
         - 'w.friedman-shadow-cold-war 102: 2'
         - 'w.prezidium-tsk-kpss-1954 III, 535: 3'
-    tags: [name:khrushchev-nikita-s, name:castro-fidel, name:podgorny-nikolai-v, name:brezhnev-leonid, polity:ussr, polity:cuba, polity:romania, name:guevara-ernesto, name:lesechko, name:semichastny, name:ponomarev-boris-n]
+    tags: [name:khrushchev-nikita-s, name:castro-fidel, name:podgorny-nikolai-v, name:brezhnev-leonid, polity:ussr, polity:cu, polity:ro, name:guevara-ernesto, name:lesechko, name:semichastny, name:ponomarev-boris-n]
   - id: cal.1963-06-07.civil-rights-bill
     when: June 7
     date: '1963-06-07'
@@ -1435,7 +1443,7 @@ entries:
       c: 2ff28154
       rows:
         - 'w.zhou-enlai-waijiao-huodong 361–62: all'
-    tags: [polity:kenya, polity:jordan, polity:prc, name:zhou-enlai]
+    tags: [polity:ke, polity:jo, polity:prc, name:zhou-enlai]
     time_range:
       - 1963-06-07T04:00Z
       - 1963-06-07T10:00Z
@@ -1447,8 +1455,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [korea, china-liu, china-foreign]
+    follows:
+      - cal.1963-06-07.china-leadership-3
     c: Peking.{1} Zhou Enlai, with Liu Shaoqi, returns Choe Yong Gon's call and holds talks with him in a friendly atmosphere.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 362 (June 7, 1963; 下午); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 578 (June 7, 1963; Liu talks with Choe); [[w.chen-yi-nianpu]], 969 (June 7, 1963, afternoon; Chen Yi present at the talks and with Liu on the return call at the guesthouse). Made public: 1993. See [[cal.1963-06-06.china-leadership]]. Names: Zhou Enlai, Liu Shaoqi, Choe Yong-gon.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 362 (June 7, 1963; 下午); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 578 (June 7, 1963; Liu talks with Choe); [[w.chen-yi-nianpu]], 969 (June 7, 1963, afternoon; Chen Yi present at the talks and with Liu on the return call at the guesthouse). Made public: 1993. The order: after [[cal.1963-06-07.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 361–62, 362). See [[cal.1963-06-06.china-leadership]]. Names: Zhou Enlai, Liu Shaoqi, Choe Yong-gon.'
     src:
       c: 3c29db83
       rows:
@@ -1498,8 +1508,10 @@ entries:
     date: '1963-06-07'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-06-07.china-leadership-6
     c: Peking 北京. Yang Shangkun 杨尚昆 has the meetings section arrange the printing of papers.
-    n: '[[w.yang-shangkun-riji]], II, 285 (June 7, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 285 (June 7, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-07.china-leadership-6]], the diary''s parts of the day ([[w.yang-shangkun-riji]], II, 285: Deng''s meeting 9:30 to 12 上午, the morning; the printing of papers 下午, the afternoon). Names: Yang Shangkun.'
     src:
       c: cbaf2546
       rows:
@@ -1515,8 +1527,10 @@ entries:
     date: '1963-06-07'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-06-07.china-leadership-7
     c: Peking 北京. The Politburo 政治局 meeting set for June 8 called off.
-    n: '[[w.yang-shangkun-riji]], II, 285 (June 7, 1963). The words: 原定明天政治局会议不开了 (II, 285). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]).'
+    n: '[[w.yang-shangkun-riji]], II, 285 (June 7, 1963). The words: 原定明天政治局会议不开了 (II, 285). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-07.china-leadership-7]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 285, its order in the item).'
     src:
       c: 680d9976
       rows:
@@ -1559,8 +1573,10 @@ entries:
     place: guiyang
     thread: china-four-cleanups
     also: [china-agriculture]
+    follows:
+      - cal.1963-06-07.china-leadership-9
     c: 'Guiyang 贵阳. Peng Zhen 彭真 hears the secretaries of eight Guizhou counties, Xifeng 息烽 among them: in Qianxi 黔西 a brigade''s branch secretary, with a landlord and a former bao head, grafted, dealt in horses and bought state grain to sell and make wine, the county unheeding, seven teams contracting by household; Peng Zhen: not an erring cadre but an object of class struggle, the fortress taken from within; of fifteen landlord and rich peasant households in two Xifeng brigades seven law-abiding, so they can be divided and remolded; in Fuquan 福泉 88 percent of brigade cadres labor; praise cadres too, not demand perfection; to Dafang''s 大方 secretary, repayment firm but not dug too deep.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 273. Made public: 2012. See [[cal.1963-05.china-leadership-5]]. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 273. Made public: 2012. The order: after [[cal.1963-06-07.china-leadership-9]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 272–273, 273). See [[cal.1963-05.china-leadership-5]]. Names: Peng Zhen.'
     src:
       c: 3314c89e
       rows:
@@ -2396,7 +2412,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 523: all'
         - 'via x.2006.kcw-p523-1963-06-11: all'
-    tags: [name:smirnov-andrei-a, name:kroll-hans-s, name:adenauer-konrad, vis:only:ussr+frg]
+    tags: [name:smirnov-andrei-a, name:kroll-hans-s, name:adenauer-konrad, vis:only:ussr+de]
     time_range:
       - 1963-06-11T08:00Z
       - 1963-06-11T16:00Z
@@ -2479,7 +2495,7 @@ entries:
     when: June 11
     date: '1963-06-11'
     thread: china-foreign
-    c: Chen Yi 陈毅 receives African and Latin American students' representatives visiting China (*Mamadu* 马马杜 of the Black African students in France, *Beilaisi* 贝莱斯 of Martinique's, Antonio *Luokewate* 洛克瓦特 of the Dominican Republic's, *Lakeduweiluo* 拉科都委罗 of the Malagasy students in France, *Beiteluo* 贝特罗 of Guadeloupe's).
+    c: Chen Yi 陈毅 receives African and Latin American students' representatives visiting China ("Mamadu" 马马杜 of the Black African students in France, "Beilaisi" 贝莱斯 of Martinique's, Antonio "Luokewate" 洛克瓦特 of the Dominican Republic's, "Lakeduweiluo" 拉科都委罗 of the Malagasy students in France, "Beiteluo" 贝特罗 of Guadeloupe's).
     n: '[[w.chen-yi-nianpu]], 970. The words: 上午 (970). Names: Chen Yi.'
     tags: [polity:prc, name:chen-yi, ok:fields-place]
     time_range:
@@ -2493,17 +2509,19 @@ entries:
     place: peking
     thread: china-united-front
     also: [china-organization]
+    follows:
+      - cal.1963-06-11.china-leadership-5
     c: Shen Junru 沈钧儒 (Hengshan 衡山), Vice-Chairman of the NPC Standing Committee and of the CPPCC and Chairman of the China Democratic League 中国民主同盟, dies in Peking 北京, aged ninety.
-    n: '[[w.chen-yi-nianpu]], 970. Names: Shen Junru.'
+    n: '[[w.chen-yi-nianpu]], 970. The order: after [[cal.1963-06-11.china-leadership-5]], the printed order alone ([[w.chen-yi-nianpu]], 970, its order on the page). Names: Shen Junru.'
     tags: [polity:prc, ok:fields-time, name:shen-junru]
   - id: cal.1963-06-11.china-leadership-7
     when: June 11
     date: '1963-06-11'
     place: peking
     thread: china-foreign
-    c: Peking 北京, the Peking Hotel 北京饭店. Chen Yi 陈毅 speaks at the reception of *Basiniyate* 巴斯尼亚特, Nepal's chargé d'affaires, for King Mahendra's forty-fourth birthday, bringing Liu Shaoqi's 刘少奇 and the government's greetings.
+    c: Peking 北京, the Peking Hotel 北京饭店. Chen Yi 陈毅 speaks at the reception of "Basiniyate" 巴斯尼亚特, Nepal's chargé d'affaires, for King Mahendra's forty-fourth birthday, bringing Liu Shaoqi's 刘少奇 and the government's greetings.
     n: '[[w.chen-yi-nianpu]], 970. The words: 晚上 (970). Names: Chen Yi, Liu Shaoqi.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, name:liu-shaoqi]
+    tags: [polity:prc, polity:np, name:chen-yi, name:liu-shaoqi]
     time_range:
       - 1963-06-11T11:00Z
       - 1963-06-11T14:00Z
@@ -2722,7 +2740,7 @@ entries:
     c: 'Albert to the President by telephone, after the House vote, recorded, on the Democrats who sank a $450 million section of the public works bill: "I couldn''t do a damn thing with them."{1} Kennedy: "Civil rights did it";{2} "it''s like they shoot this guy in Mississippi ... this has become everything."{3} Albert: civil rights "overwhelming the whole program."{4}'
     n: '[[w.branch-parting-the-waters]], 827–28; [[w.risen-bill-of-the-century]], 69 (Albert and Kennedy on the Area Redevelopment bill lost: "Civil rights did it"; "overwhelming the whole program"); [[w.purdum-idea-whose-time-has-2014]], 63 (the call after the vote that sank the Area Redevelopment funds, the day after the address; Albert: "awful," it will hurt the farm bill and mass transit; not the figure nor the words quoted here). The order: after [[cal.1963-06-12.program]], [[w.purdum-idea-whose-time-has-2014]], 63 ("an exasperated phone call after the vote"). To check: [Kennedy and Albert, June 12](https://prde.upress.virginia.edu/conversations/4001530), JFK Dictabelt 22A.2 (PRDE only) (cited by [[w.branch-parting-the-waters]], 827 n.2). The call is after the vote on June 12 ([[cal.1963-06-12.program]]), not in the morning: Purdum has it "after the vote" that sank the Area Redevelopment funds that day (63), the House having sat from noon, and the recording is dated June 12 (PRDE); Branch''s "the morning after the Evers murder" (827) cannot be the morning of June 12, before the vote. Check: the bill (Branch''s "public works bill"; the House that day rejected the area redevelopment amendments). See [[cal.1963-06-12.program]]. Names: Albert, Kennedy.'
     src:
-      c: f5dc96b7
+      c: a836f0aa
       rows:
         - 'w.branch-parting-the-waters 827-28: 1, 2, 3, 4'
         - 'via w.branch-parting-the-waters 827 n.2: 1, 2, 3, 4'
@@ -2868,8 +2886,10 @@ entries:
     place: peking
     thread: china-polemic
     also: [soviet-union, china-liu]
+    follows:
+      - cal.1963-06-12.china-leadership-2
     c: Huairen Hall, afternoon.{1} The Politburo, Liu Shaoqi presiding, adopts the Central Committee's reply to the Soviet letter of Mar. 30 (the "proposal on the general line of the international communist movement"), and the list of the Chinese delegation to the July talks.{2} Mao revised it many times;{3} in the draft of May 19 he added a long passage that a proletarian party must think for itself, investigate, know the true course of its country's classes, and apply Marxism–Leninism to its own conditions.{4}
-    n: '[[w.zedong-mao-zedong-nianpu]], V, June 12, 1963; [[w.zhou-enlai-nianpu-1949]], II, 559 (June 12, 1963: Zhou Enlai at the Politburo on the reply to the CPSU letter of Mar. 30; the letter goes out June 14 as "A Proposal Concerning the General Line of the International Communist Movement," stating the Chinese Central Committee''s views on the general line, the basic contradictions of the world, the proletariat and its dictatorship, and war and peace, as a proposal for the content of the two parties'' talks); [[w.lengxi-shinian-lunzhan-1956-1966]], 576–577 (Wu: June 12, Liu Shaoqi presides at the full Politburo, which passes the revised reply; all the drafts had been sent to its members beforehand; few changes, passed quickly; the draft''s first title "Reply of the Chinese Central Committee to the CPSU Central Committee''s letter of Mar. 30" is changed at the last drafting by Mao); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 579 (June 12, 1963; Liu presides at the Politburo meeting, which adopts the "Proposal Concerning the General Line of the International Communist Movement," the reply to the CPSU letter of Mar. 30, and prepares the list of the Chinese delegation to the July talks of the two parties); [[w.yang-shangkun-riji]], II, 286 (June 12, 1963; the Politburo, in the afternoon, settles the reply finally, to go to Moscow on the 15th, and adopts the list of the delegation; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1759–1760 (June 12, 1963; Deng at the Politburo meeting Liu Shaoqi presides over, which adopts the reply, titled on Mao''s proposal ''A proposal concerning the general line of the international communist movement'' 《关于国际共产主义运动总路线的建议》; Deng reports how it was drafted and revised: the hardest of all the papers, near seventy days, a programmatic paper); [[w.mao-zedong-zhuan]], V, ch. 71 (Liu presides; Deng reports how the reply was drafted and revised, from 21 points to 25; the draft of June 10; the Politburo adopts it, to be handed over June 15 and broadcast that evening; the place not given). Made public: 1996. To check: the letter (dated June 14, as the nianpu later calls it) and its publication in the *Renmin ribao*; Deng Xiaoping 邓小平, speech at the Politburo meeting 中共中央政治局会议, June 12, 1963 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.20); Politburo meeting 中共中央政治局会议, record 记录, June 12, 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.22); Mao Zedong 毛泽东, revision of the draft reply of the Central Committee to the CPSU Central Committee (draft of May 19; manuscript 手稿), May 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.21). See [[cal.1963-06-04.china-leadership]]. Names: Liu Shaoqi, Mao Zedong.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, June 12, 1963; [[w.zhou-enlai-nianpu-1949]], II, 559 (June 12, 1963: Zhou Enlai at the Politburo on the reply to the CPSU letter of Mar. 30; the letter goes out June 14 as "A Proposal Concerning the General Line of the International Communist Movement," stating the Chinese Central Committee''s views on the general line, the basic contradictions of the world, the proletariat and its dictatorship, and war and peace, as a proposal for the content of the two parties'' talks); [[w.lengxi-shinian-lunzhan-1956-1966]], 576–577 (Wu: June 12, Liu Shaoqi presides at the full Politburo, which passes the revised reply; all the drafts had been sent to its members beforehand; few changes, passed quickly; the draft''s first title "Reply of the Chinese Central Committee to the CPSU Central Committee''s letter of Mar. 30" is changed at the last drafting by Mao); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 579 (June 12, 1963; Liu presides at the Politburo meeting, which adopts the "Proposal Concerning the General Line of the International Communist Movement," the reply to the CPSU letter of Mar. 30, and prepares the list of the Chinese delegation to the July talks of the two parties); [[w.yang-shangkun-riji]], II, 286 (June 12, 1963; the Politburo, in the afternoon, settles the reply finally, to go to Moscow on the 15th, and adopts the list of the delegation; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1759–1760 (June 12, 1963; Deng at the Politburo meeting Liu Shaoqi presides over, which adopts the reply, titled on Mao''s proposal ''A proposal concerning the general line of the international communist movement'' 《关于国际共产主义运动总路线的建议》; Deng reports how it was drafted and revised: the hardest of all the papers, near seventy days, a programmatic paper); [[w.mao-zedong-zhuan]], V, ch. 71 (Liu presides; Deng reports how the reply was drafted and revised, from 21 points to 25; the draft of June 10; the Politburo adopts it, to be handed over June 15 and broadcast that evening; the place not given). Made public: 1996. The order: after [[cal.1963-06-12.china-leadership-2]], the diary''s parts of the day ([[w.yang-shangkun-riji]], II, 286: the Health Bureau''s report 上午, the morning; the Politburo 下午, the afternoon). To check: the letter (dated June 14, as the nianpu later calls it) and its publication in the *Renmin ribao*; Deng Xiaoping 邓小平, speech at the Politburo meeting 中共中央政治局会议, June 12, 1963 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.20); Politburo meeting 中共中央政治局会议, record 记录, June 12, 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.22); Mao Zedong 毛泽东, revision of the draft reply of the Central Committee to the CPSU Central Committee (draft of May 19; manuscript 手稿), May 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.21). See [[cal.1963-06-04.china-leadership]]. Names: Liu Shaoqi, Mao Zedong.'
     src:
       c: daebc4f8
       rows:
@@ -2904,8 +2924,10 @@ entries:
     date: '1963-06-12'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-06-12.china-leadership
     c: Peking 北京. Zeng San 曾三 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 286 (June 12, 1963). The words: 晚间曾三同志来谈话 (II, 286). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Zeng San, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 286 (June 12, 1963). The words: 晚间曾三同志来谈话 (II, 286). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-12.china-leadership]], the diary''s parts of the day ([[w.yang-shangkun-riji]], II, 286: the Politburo 下午, the afternoon; Zeng San 晚间, the evening). Names: Zeng San, Yang Shangkun.'
     src:
       c: 0bfb4542
       rows:
@@ -2934,8 +2956,10 @@ entries:
     date: '1963-06-12'
     place: chengdu
     thread: china-four-cleanups
+    follows:
+      - cal.1963-06-12.china-leadership-4
     c: 'Chengdu 成都. Peng Zhen 彭真 reports to the Sichuan provincial organs'' cadres: production better after adjustment, but relations of production behind, planning, balance and commerce behind; the Center''s decision on rural work settles how to go on in the socialist stage; ten years since the old "five antis," never "four clean-ups" since cooperation, so cadres unready for class struggle; going it alone, speculation and underground factories in the hard years, reaching the Party; the ranks rectified, the poor peasants organized, the upper-middle peasants friends; enemies who got in or degenerates cleared out, others to confess, repay and correct, as a doctor treats the sick.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 276. Made public: 2012. See [[cal.1963-05.china-leadership-5]]. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 276. Made public: 2012. The order: after [[cal.1963-06-12.china-leadership-4]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 275–276, 276). See [[cal.1963-05.china-leadership-5]]. Names: Peng Zhen.'
     src:
       c: f76d494d
       rows:
@@ -3158,7 +3182,7 @@ entries:
     thread: china-zhou-foreign
     c: Zhou Enlai at the cocktail party of *People's China* for the tenth anniversary of its Japanese edition and the fifth of its Indonesian; he thanks the Japanese and Indonesian experts who help edit it.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 559 (June 13, 1963); [[w.chen-yi-nianpu]], 970 (June 13, 1963, evening, the CPPCC auditorium; Chen Yi at the cocktail party for the tenth anniversary of the Japanese edition and the fifth of the Indonesian). Names: Zhou Enlai.'
-    tags: [polity:prc, polity:japan, polity:indonesia, name:zhou-enlai]
+    tags: [polity:prc, polity:jp, polity:id, name:zhou-enlai]
     time_range:
       - 1963-06-13T11:00Z
       - 1963-06-13T14:00Z
@@ -3184,7 +3208,7 @@ entries:
       c: 2990e3e0
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 287: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1963-06-13.china-leadership-3
     when: June 13
     date: '1963-06-13'
@@ -3508,8 +3532,10 @@ entries:
     date: '1963-06-14'
     thread: china-polemic
     also: [soviet-union, china-mao-foreign]
+    follows:
+      - cal.1963-06-14.china-leadership-3
     c: 'Mao''s 毛泽东 office telephones Yang Shangkun 杨尚昆 in Peking 北京: the reply to the CPSU may be sent, without waiting for Mao. Yang passes it to Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and Kang Sheng 康生.'
-    n: '[[w.yang-shangkun-riji]], II, 287 (June 14, 1963). The words: 主席处电话，复苏共信可以送出，不要等他了 (II, 287). See [[cal.1963-06-14.china-leadership]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Mao Zedong, Yang Shangkun, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Kang Sheng.'
+    n: '[[w.yang-shangkun-riji]], II, 287 (June 14, 1963). The words: 主席处电话，复苏共信可以送出，不要等他了 (II, 287). The order: after [[cal.1963-06-14.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 287, its order on the page). See [[cal.1963-06-14.china-leadership]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Mao Zedong, Yang Shangkun, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Kang Sheng.'
     src:
       c: d595a3ac
       rows:
@@ -3560,8 +3586,10 @@ entries:
     date: '1963-06-14'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-06-14.china-leadership-6
     c: Peking 北京. Kong Yuan 孔原 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 287 (June 14, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Kong Yuan, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 287 (June 14, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-14.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 287, its order on the page). Names: Kong Yuan, Yang Shangkun.'
     src:
       c: e8b68451
       rows:
@@ -3595,9 +3623,11 @@ entries:
     date: '1963-06-14'
     thread: china-foreign
     also: [south-asia]
+    follows:
+      - cal.1963-06-14.china-leadership-10
     c: Chen Yi 陈毅 receives and gives a dinner for the Pakistani members of the China–Pakistan joint boundary commission after its first meeting in Peking 北京, its chief Maj. Gen. N. A. M. Raza 纳·阿·穆·罗查, Pakistan's Ambassador, and *Mu Younasi* 穆·尤纳斯 and *Mu A Chaxide* 穆·阿·查希德.
-    n: '[[w.chen-yi-nianpu]], 970. Names: Chen Yi, Raza.'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, name:raza-nawabzada-agha-mohammad, ok:fields-place, ok:fields-time]
+    n: '[[w.chen-yi-nianpu]], 970. The order: after [[cal.1963-06-14.china-leadership-10]], the printed order alone ([[w.chen-yi-nianpu]], 970, its order on the page). Names: Chen Yi, Raza.'
+    tags: [polity:prc, polity:pk, name:chen-yi, name:raza-nawabzada-agha-mohammad, ok:fields-place, ok:fields-time]
   - id: cal.1963-06-14.china-leadership-12
     when: June 14
     date: '1963-06-14'
@@ -3605,7 +3635,7 @@ entries:
     also: [cuba]
     c: Chen Yi 陈毅 receives the Cuban Academy of Sciences' delegation led by Dr. Antonio Núñez Jiménez 希门尼斯, chairman of its national commission.
     n: '[[w.chen-yi-nianpu]], 970. The words: 晚上 (970). Names: Chen Yi, Núñez Jiménez.'
-    tags: [polity:prc, polity:cuba, name:chen-yi, name:nunez-jimenez-antonio, ok:fields-place]
+    tags: [polity:prc, polity:cu, name:chen-yi, name:nunez-jimenez-antonio, ok:fields-place]
     time_range:
       - 1963-06-14T11:00Z
       - 1963-06-14T14:00Z
@@ -3619,7 +3649,7 @@ entries:
     also: [cuba, china-propaganda]
     c: Peking 北京, the CPPCC auditorium 政协礼堂. Chen Yi 陈毅 at the Chinese Academy of Sciences' 中国科学院 and the China–Cuba Friendship Association's meeting welcoming the Cuban Academy of Sciences' delegation.
     n: '[[w.chen-yi-nianpu]], 970. The words: 晚上 (970). Names: Chen Yi, Núñez Jiménez.'
-    tags: [polity:prc, polity:cuba, name:chen-yi, name:nunez-jimenez-antonio]
+    tags: [polity:prc, polity:cu, name:chen-yi, name:nunez-jimenez-antonio]
     time_range:
       - 1963-06-14T11:00Z
       - 1963-06-14T14:00Z
@@ -3816,7 +3846,7 @@ entries:
     also: [indonesia]
     c: Chen Yi 陈毅 receives *Yibulaxin Yisa* 易卜拉欣·伊萨, Indonesia's representative in the Afro-Asian People's Solidarity Organization, and his wife.
     n: '[[w.chen-yi-nianpu]], 971. The words: 下午 (971). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:id, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-06-15T04:00Z
       - 1963-06-15T10:00Z
@@ -3925,8 +3955,11 @@ entries:
     when: June 16
     date: '1963-06-16'
     thread: china-zhou
+    follows:
+      - cal.1963-06-16.china-leadership-2
+      - cal.1963-06-16.china-leadership
     c: Zhou Enlai with persons concerned on streamlining and the placing of labor;{1} he revises Tan Zhenlin's request report on state-farm questions where farms and communes are merged and adds a passage on the relation of a farm or commune to the local Party and government organs.{2}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 560 (June 16, 1963); [[w.yang-shangkun-riji]], II, 287 (June 16, 1963; 5 to 6:15 p.m., at the Premier''s, on streamlining and other matters; Yang there). Made public: 1997. Names: Zhou Enlai, Tan Zhenlin.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 560 (June 16, 1963); [[w.yang-shangkun-riji]], II, 287 (June 16, 1963; 5 to 6:15 p.m., at the Premier''s, on streamlining and other matters; Yang there). Made public: 1997. The order: after [[cal.1963-06-16.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 560, its order on the page). The order: after [[cal.1963-06-16.china-leadership]], the diary''s hours ([[w.yang-shangkun-riji]], II, 287: Mao''s reception and banquet 1 to 4, the meeting at Zhou''s office 5 to 6:15). Names: Zhou Enlai, Tan Zhenlin.'
     src:
       c: 522fdbdd
       rows:
@@ -3939,13 +3972,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [latin-america, china-foreign]
+    follows:
+      - cal.1963-06-16.china-leadership
     c: Peking. Zhou Enlai receives Oeste, vice president of the Rio de Janeiro Brazil–China Friendship Association, and his wife, and the educator Paula.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 362 (June 16, 1963; 下午). Names: Zhou Enlai. Check: the names, 奥埃斯特 and 保拉·葛阿西尔 in the book.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 362 (June 16, 1963; 下午). The order: after [[cal.1963-06-16.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 362, its order on the page). Names: Zhou Enlai. Check: the names, 奥埃斯特 and 保拉·葛阿西尔 in the book.'
     src:
       c: e2892780
       rows:
         - 'w.zhou-enlai-waijiao-huodong 362: all'
-    tags: [polity:prc, polity:brazil, name:zhou-enlai]
+    tags: [polity:prc, polity:br, name:zhou-enlai]
     time_range:
       - 1963-06-16T04:00Z
       - 1963-06-16T10:00Z
@@ -4001,7 +4036,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives Japanese friends visiting China (Suzuki Kazuo 铃木一雄, chairman of the Japan–China Trade Promotion Association; the workers' study activists' delegation under Maeda Ken'ichirō 前田坚一郎; the metal workers' council's under Matsuo Takashi 松尾乔; the port unions' under Iwanami Yukio 岩波幸雄; the philosopher Shimada Yutaka 岛田丰).
     n: '[[w.chen-yi-nianpu]], 971. The words: 上午 (971). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-06-15T22:00Z
       - 1963-06-16T04:00Z
@@ -4486,7 +4521,7 @@ entries:
       c: e4c9acc6
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 287: all'
-    tags: [polity:prc, polity:norway]
+    tags: [polity:prc, polity:no]
   - id: cal.1963-06-18.china-leadership-3
     when: June 18
     date: '1963-06-18'
@@ -4555,7 +4590,7 @@ entries:
     c: Civil rights message.{1} Public accommodations;{2} school suits by the Attorney General;{3} a Community Relations Service;{4} no federal funds for discrimination;{5} in voting suits, a sixth-grade education presumed literacy.{6} Fair employment backed, not asked.{7}
     n: 'Special Message to the Congress on Civil Rights and Job Opportunities, [1963 Pub. Papers 483](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=541) (June 19, 1963). [[w.branch-pillar-of-fire]], 114; [[w.sorensen-kennedy]], 496–99 (the message and bill); [[w.sundquist-politics-and-policy]], 263; [[w.zelizer-fierce-urgency-of-now]], 49–50; [[w.bernstein-guns-or-butter]], 43, 45 (the omnibus measure; its titles); [[w.reeves-president-kennedy]], 527–28 (the White House bill, seven titles, introduced June 19; Title II on public accommodations); [[w.obrien-no-final-victories]], 144 (the civil rights bill sent to Congress on June 19: a ban on discrimination in public accommodations, authority for the Attorney General to seek school desegregation, a Community Relations Service; not the rest); [[w.risen-bill-of-the-century]], 77–78 (the message and the seven titles of H.R. 7152; fair employment endorsed, not in the bill; the sixth-grade presumption, not said to be in voting suits); [[w.purdum-idea-whose-time-has-2014]], 60–62, 80 (the bill sent June 19: voting referees, public accommodations, school suits, a Community Relations Service, four more years for the Commission, the cutoff of federal aid, an Equal Employment Opportunity Commission; no FEPC; not the sixth-grade rule); [[w.mann-walls-of-jericho]], 371. To check: [[w.graham-civil-rights-era]]. Celler''s bill of the message, H.R. 7152, is his of June 20, not this day''s act ([[w.mann-walls-of-jericho]], 371: "introduced Kennedy''s entire program on June 20"). See [[cal.1963-06-11.civil-rights-bill]].'
     src:
-      c: 0dbb71f6
+      c: 3d0954c0
       rows:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=541: 1, 2, 3, 4, 5, 6, 7'
         - 'w.branch-pillar-of-fire 114: 1'
@@ -4814,8 +4849,10 @@ entries:
       - peking
       - chengdu
     thread: china-center
+    follows:
+      - cal.1963-06-19.china-leadership-4
     c: Yang Shangkun 杨尚昆, Peking 北京, telephones Chengdu 成都 for Liu Shaoqi's 刘少奇 instructions.
-    n: '[[w.yang-shangkun-riji]], II, 288 (June 19, 1963). The words: 上午读文件，与成都通话，向少奇同志请示 (II, 288). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Liu Shaoqi.'
+    n: '[[w.yang-shangkun-riji]], II, 288 (June 19, 1963). The words: 上午读文件，与成都通话，向少奇同志请示 (II, 288). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-19.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 288, its order on the page). Names: Yang Shangkun, Liu Shaoqi.'
     src:
       c: e3c48260
       rows:
@@ -4865,8 +4902,10 @@ entries:
     date: '1963-06-19'
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1963-06-19.china-leadership-6
     c: Peking 北京. Yang Shangkun 杨尚昆 swims.
-    n: '[[w.yang-shangkun-riji]], II, 288 (June 19, 1963). The words: 去游泳 (II, 288). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 288 (June 19, 1963). The words: 去游泳 (II, 288). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-19.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 288, its order in the item). Names: Yang Shangkun.'
     src:
       c: 74d021a1
       rows:
@@ -4903,9 +4942,17 @@ entries:
     place: washington
     thread: civil-rights-bill
     also: [republican-party-congress]
-    c: In the Senate Mansfield introduces S. 1731, the whole program of the message, thirty-seven Democrats and nine Republicans sponsoring; with Magnuson, S. 1732, public accommodations alone.
-    n: 'The Senate sat from noon to 7:09 p.m.: [Daily Digest, D285](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=283). 109 Cong. Rec. [11,076–77, 11,081](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt8/pdf/GPO-CRECB-1963-pt8-13-1.pdf#page=3) (1963) (S. 1731, "proposed by the President"; he says a second bill, without the public accommodations title, will come "this afternoon"; S. 1732, introduced by Mr. Mansfield for himself and Mr. Magnuson, the Interstate Public Accommodations Act of 1963). [[w.civil-rights-presidents-program-1963]], 1–12 (S. 1731, the program as a Senate bill: "most of the recommendations" of the messages of Feb. 28 and June 19, Eastland, 1); [[w.mann-walls-of-jericho]], 371 (Mansfield''s three bills, June 19: the whole program, thirty-seven Democrats and nine Republicans sponsoring; with Dirksen, all but public accommodations; with Magnuson, public accommodations alone); [[w.purdum-idea-whose-time-has-2014]], 60–62, 80 (Mansfield''s introduction in the Senate with Dirksen''s alternative and Magnuson''s separate bill). The hour is a range: the Senate sat from noon, and Dirksen at the Republican conference, 2:45 p.m., has Mansfield already introduced two ([[cal.1963-06-19.republican-party-congress]]). Split under R25b. See [[cal.1963-06-19.civil-rights-bill]]. Names: Mansfield, Magnuson.'
-    tags: [name:mansfield-mike, name:magnuson-warren-g]
+    c: 'In the Senate Mansfield introduces S. 1731, the whole program of the message, thirty-seven Democrats and nine Republicans sponsoring;{1} with Magnuson, S. 1732, public accommodations alone.{2} S. 1731 goes to the Judiciary Committee, S. 1732 to Commerce; Mansfield asks that the bills be held at the desk until Monday for cosponsors, with a third, his and Dirksen''s, to come that afternoon.{3} Dirksen, answering, goes through the eight titles of "the package bill": the public accommodations title, as first drafted, he could not accept, unenforceable, he believes, against the Constitution and an invasion of a private right; the third bill leaves it out.{4}'
+    n: 'The Senate sat from noon to 7:09 p.m.: [Daily Digest, D285](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=283). 109 Cong. Rec. [11,076–77, 11,081](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt8/pdf/GPO-CRECB-1963-pt8-13-1.pdf#page=3) (1963) (S. 1731, "proposed by the President"; he says a second bill, without the public accommodations title, will come "this afternoon"; S. 1732, introduced by Mr. Mansfield for himself and Mr. Magnuson, the Interstate Public Accommodations Act of 1963). [[w.civil-rights-presidents-program-1963]], 1–12 (S. 1731, the program as a Senate bill: "most of the recommendations" of the messages of Feb. 28 and June 19, Eastland, 1); [[w.mann-walls-of-jericho]], 371 (Mansfield''s three bills, June 19: the whole program, thirty-seven Democrats and nine Republicans sponsoring; with Dirksen, all but public accommodations; with Magnuson, public accommodations alone); [[w.purdum-idea-whose-time-has-2014]], 60–62, 80 (Mansfield''s introduction in the Senate with Dirksen''s alternative and Magnuson''s separate bill). The hour is a range: the Senate sat from noon, and Dirksen at the Republican conference, 2:45 p.m., has Mansfield already introduced two ([[cal.1963-06-19.republican-party-congress]]). Split under R25b. See [[cal.1963-06-19.civil-rights-bill]]. Names: Mansfield, Magnuson, Dirksen.'
+    src:
+      c: a8479260
+      rows:
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=283: 1'
+        - 'w.civil-rights-presidents-program-1963 1–12: ?'
+        - 'w.mann-walls-of-jericho 371: ?'
+        - 'w.purdum-idea-whose-time-has-2014 60–62, 80: ?'
+        - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt8/pdf/GPO-CRECB-1963-pt8-13-1.pdf#page=3: 3, 4'
+    tags: [name:mansfield-mike, name:magnuson-warren-g, name:dirksen-everett, ok:note-substance]
     time_range:
       - 1963-06-19T16:00Z
       - 1963-06-19T18:45Z
@@ -5087,7 +5134,7 @@ entries:
       c: 8bf023ad
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 287: all'
-    tags: [polity:prc, polity:chile, name:zhu-de]
+    tags: [polity:prc, polity:cl, name:zhu-de]
   - id: cal.1963-06-20.china-leadership-4
     when: June 20
     date: '1963-06-20'
@@ -5105,8 +5152,10 @@ entries:
     date: '1963-06-20'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-06-20.china-leadership-4
     c: Peking 北京. Ma Wenrui 马文瑞 with Yang Shangkun 杨尚昆, to 1 p.m.
-    n: '[[w.yang-shangkun-riji]], II, 288 (June 20, 1963). The words: 上午约马文瑞同志谈话到1时才完 (II, 288). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Ma Wenrui, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 288 (June 20, 1963). The words: 上午约马文瑞同志谈话到1时才完 (II, 288). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-20.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 288, its order on the page). Names: Ma Wenrui, Yang Shangkun.'
     src:
       c: 64dd7a8b
       rows:
@@ -5121,8 +5170,10 @@ entries:
     when: June 20
     date: '1963-06-20'
     thread: china-center
+    follows:
+      - cal.1963-06-20.china-leadership-8
     c: Yang Shangkun 杨尚昆, Peking 北京, on the telephone with Peng Zhen 彭真.
-    n: '[[w.yang-shangkun-riji]], II, 289 (June 20, 1963). The words: 下午去游泳，与彭真同志通电话 (II, 289). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Peng Zhen.'
+    n: '[[w.yang-shangkun-riji]], II, 289 (June 20, 1963). The words: 下午去游泳，与彭真同志通电话 (II, 289). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-20.china-leadership-8]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 289, its order in the item). Names: Yang Shangkun, Peng Zhen.'
     src:
       c: c9a15b5a
       rows:
@@ -5743,8 +5794,9 @@ entries:
     thread: china-leadership
     follows:
       - cal.1963-06-25.china-leadership-2
+      - cal.1963-06-23.china-leadership-5
     c: Peng Zhen 彭真 reaches Chengdu 成都, as Yao Zhen 姚溱 tells Yang Shangkun 杨尚昆 by telephone that night.
-    n: '[[w.yang-shangkun-riji]], II, 289 (June 23, 1963); [[w.deng-xiaoping-nianpu-1904]], III, 1760 (June 23, 1963; Deng, with Peng Zhen 彭真, leads members of the Anti-Revisionist Documents Drafting Group to Chengdu 成都); [[w.peng-zhen-nianpu-1902]], IV, 279 (June 23, 1963; Peng Zhen, with Deng Xiaoping, takes the anti-revisionist drafting group to Chengdu to prepare the material for the Sino-Soviet talks in Moscow). The words: 与姚溱通了电话，彭真已到成都 (II, 289). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-25.china-leadership-2]], [[w.yang-shangkun-riji]], II, 289 (Yao Zhen''s call reports Peng Zhen at Chengdu that night). Names: Peng Zhen, Yao Zhen, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 289 (June 23, 1963); [[w.deng-xiaoping-nianpu-1904]], III, 1760 (June 23, 1963; Deng, with Peng Zhen 彭真, leads members of the Anti-Revisionist Documents Drafting Group to Chengdu 成都); [[w.peng-zhen-nianpu-1902]], IV, 279 (June 23, 1963; Peng Zhen, with Deng Xiaoping, takes the anti-revisionist drafting group to Chengdu to prepare the material for the Sino-Soviet talks in Moscow). The words: 与姚溱通了电话，彭真已到成都 (II, 289). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-25.china-leadership-2]], [[w.yang-shangkun-riji]], II, 289 (Yao Zhen''s call reports Peng Zhen at Chengdu that night). The order: after [[cal.1963-06-23.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 289, its order on the page: the afternoon swim, then the call at the end of the night with Yao Zhen). Names: Peng Zhen, Yao Zhen, Yang Shangkun.'
     src:
       c: e680aee0
       rows:
@@ -5759,8 +5811,9 @@ entries:
     thread: china-zhou
     follows:
       - cal.1963-06-23.china-leadership
+      - cal.1963-06-23.china-leadership-3
     c: Zhou Enlai 周恩来 back in Peking 北京; Yang Shangkun 杨尚昆 on the telephone with him.
-    n: '[[w.yang-shangkun-riji]], II, 289 (June 23, 1963). See [[cal.1963-06-23.china-leadership]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Zhou Enlai, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 289 (June 23, 1963). The order: after [[cal.1963-06-23.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 289, its order on the page). See [[cal.1963-06-23.china-leadership]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Zhou Enlai, Yang Shangkun.'
     src:
       c: 4bff58e4
       rows:
@@ -5892,8 +5945,10 @@ entries:
     date: '1963-06-24'
     thread: china-zhou
     also: [china-army]
+    follows:
+      - cal.1963-06-24.china-leadership
     c: Zhou Enlai receives Xu Tingze, former Nationalist Air Force captain, who flew his plane over to the mainland on June 1.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 561 (June 24, 1963). Made public: 1997. Names: Zhou Enlai, Xu Tingze.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 561 (June 24, 1963). Made public: 1997. The order: after [[cal.1963-06-24.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 561, its order on the page). Names: Zhou Enlai, Xu Tingze.'
     tags: [polity:prc, polity:roc, name:zhou-enlai, vis:only:prc, name:xu-tingze]
   - id: cal.1963-06-24.china
     when: June 24–29
@@ -5965,8 +6020,10 @@ entries:
     time: 1963-06-24T09:00Z
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1963-06-24.china-leadership-4
     c: Peking 北京. Yang Shangkun 杨尚昆 swims, at 5 p.m.
-    n: '[[w.yang-shangkun-riji]], II, 289 (June 24, 1963). The words: 5时去游泳 (II, 289). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 289 (June 24, 1963). The words: 5时去游泳 (II, 289). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-24.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 289, its order in the item). Names: Yang Shangkun.'
     src:
       c: d6b5ba87
       rows:
@@ -5981,7 +6038,7 @@ entries:
     also: [japan]
     c: Peking 北京. Chen Yi 陈毅 receives the delegations of the All-Japan Federation of Automobile Transport Workers' Unions, led by Yamano Yonekichi 山野米吉, and of the Japanese chemical and oil workers' unions, led by "Tuqiao Zhaofu" 土桥昭富.
     n: '[[w.chen-yi-nianpu]], 972. The words: 上午 (972). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    tags: [polity:prc, polity:jp, name:chen-yi]
     time_range:
       - 1963-06-23T22:00Z
       - 1963-06-24T04:00Z
@@ -5994,7 +6051,7 @@ entries:
     also: [cuba, china-propaganda]
     c: Chen Yi 陈毅, with Guo Moruo 郭沫若, at the song and dance evening of the China–Cuba Friendship Association and others welcoming the Cuban Academy of Sciences' delegation.
     n: '[[w.chen-yi-nianpu]], 972. The words: 晚上 (972). Names: Chen Yi, Guo Moruo.'
-    tags: [polity:prc, polity:cuba, name:chen-yi, ok:fields-place, name:guo-moruo]
+    tags: [polity:prc, polity:cu, name:chen-yi, ok:fields-place, name:guo-moruo]
     time_range:
       - 1963-06-24T11:00Z
       - 1963-06-24T14:00Z
@@ -6027,12 +6084,13 @@ entries:
   - id: cal.1963-06-25.republican-party
     when: June 25–29
     date: '1963-06-25'
+    place: san-francisco
     thread: republican-party
     also: [goldwater, conservative-movement]
     c: 'San Francisco, the Young Republican National Federation''s convention.{1} A session of twenty-two hours.{3} Its platform: the federal income tax abolished, the United States out of the United Nations, a "Court of the Union" over the Supreme Court, segregation kept.{6}'
     n: '[[w.perlstein-before-the-storm]], 216–21; [[w.white-suite-3505]], 166–72 (the convention, June 25–28, at the Sheraton-Palace; Goldwater''s speech Thursday night, 169–70); [[w.goldberg-barry-goldwater]], 172 (the Goldwaterites in control; Hinman on the Birchers there: "There is an insanity in the air around here"); [[w.smith-on-his-own-terms]], 410 (a week after Denver); [[w.novak-agony-of-the-g]], 195–201 (June 27–28 on the floor, the Sheraton-Palace; three in four delegates for Goldwater; Gaston directing the disruption; Nadasdy; adjourned at 5:15 a.m., having adopted only the statement of principles and elected officers, by Hiller''s report; the resolutions committee''s civil rights plank never brought to the floor). [[w.kabaservice-rule-and-ruin]], 64–65 (Nadasdy kept in the chair twenty-two hours; the tallies at 5:15 a.m., McDevitt winning or losing by two; Lukens declared elected; the platform). Check: the days. Check: Goldberg, 172, puts the Young Republicans'' convention at Denver. Check: Young, 67, puts the convention in August 1963.'
     src:
-      c: 0713c80e
+      c: 8d82f963
       rows:
         - 'w.perlstein-before-the-storm 216–21: 1, 3, 6'
         - 'w.kabaservice-rule-and-ruin 64–65: 3, 6'
@@ -6042,7 +6100,7 @@ entries:
         - 'w.smith-on-his-own-terms 410: 1'
         - 'w.novak-agony-of-the-g 195–201: 1, 3, 6'
         - 'via x.1963-06.hiller-report-young-republican-convention: 3'
-    tags: [city:san-francisco]
+    tags: [city:san-francisco, ok:note-substance]
     short: the Young Republicans at San Francisco
   - id: cal.1963-06-25.laos
     when: June 25
@@ -6501,7 +6559,7 @@ entries:
       c: 0cb951ab
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 287–288: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1963-06-26.china-leadership-3
     when: June 26
     date: '1963-06-26'
@@ -6554,8 +6612,10 @@ entries:
     date: '1963-06-26'
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1963-06-26.china-leadership-5
     c: Peking 北京. Yang Shangkun 杨尚昆 swims.
-    n: '[[w.yang-shangkun-riji]], II, 290 (June 26, 1963). The words: 游泳 (II, 290). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 290 (June 26, 1963). The words: 游泳 (II, 290). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-26.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 290, its order on the page). Names: Yang Shangkun.'
     src:
       c: 74d021a1
       rows:
@@ -6799,7 +6859,7 @@ entries:
       c: efb33bac
       rows:
         - 'w.zhou-enlai-waijiao-huodong 363: all'
-    tags: [polity:prc, polity:cuba, name:zhou-enlai]
+    tags: [polity:prc, polity:cu, name:zhou-enlai]
     time_range:
       - 1963-06-27T04:00Z
       - 1963-06-27T06:00Z
@@ -7042,7 +7102,7 @@ entries:
       c: a890d922
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 288: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1963-06-28.china-leadership-4
     when: June 28
     date: '1963-06-28'
@@ -7196,21 +7256,23 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 561: ?'
         - 'w.zhou-enlai-waijiao-huodong 363: 1'
-    tags: [polity:prc, polity:ceylon, polity:india, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+ceylon, name:a-b-perera]
+    tags: [polity:prc, polity:lk, polity:in, name:zhou-enlai, name:nehru-jawaharlal, vis:only:prc+lk, name:a-b-perera]
     time_zone: Asia/Shanghai
   - id: cal.1963-06-29.china-leadership-2
     when: June 29
     date: '1963-06-29'
     thread: china-zhou-foreign
     also: [laos, china-foreign]
+    follows:
+      - cal.1963-06-29.china-leadership
     c: 'Zhou Enlai with persons concerned on Laos;{1} the same day he receives Laos''s Ambassador, Khamking Souvanlasy (坎京·苏万拉西): China, a near neighbor of Laos and a party to the Geneva Conference, cares for Laos''s peace, neutrality and independence; the root of the present grave situation lies with the United States and the Phoumi group; Souvanna Phouma should stay neutral at home and abroad and keep friendly with all sides.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 561 (June 29, 1963); [[w.zhou-enlai-waijiao-huodong]], 363 (June 29, 1963; 晚8时, 中南海西花厅, 老挝驻华大使坎京·苏万拉西). Continues 562. Made public: 1993. Check: the ambassador''s name in Roman letters. Names: Zhou Enlai, Souvanna Phouma, Phoumi Nosavan, Khamking Souvanlasy.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 561 (June 29, 1963); [[w.zhou-enlai-waijiao-huodong]], 363 (June 29, 1963; 晚8时, 中南海西花厅, 老挝驻华大使坎京·苏万拉西). Continues 562. Made public: 1993. Check: the ambassador''s name in Roman letters. The order: after [[cal.1963-06-29.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 561, its order on the page; [[w.zhou-enlai-waijiao-huodong]], 363, its order on the page). Names: Zhou Enlai, Souvanna Phouma, Phoumi Nosavan, Khamking Souvanlasy.'
     src:
       c: 72c20bc4
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 561: ?'
         - 'w.zhou-enlai-waijiao-huodong 363: 1'
-    tags: [polity:prc, polity:laos, name:zhou-enlai, name:souvanna-phouma, name:phoumi-nosavan, vis:only:prc+laos, name:khamking-souvanlasy]
+    tags: [polity:prc, polity:la, name:zhou-enlai, name:souvanna-phouma, name:phoumi-nosavan, vis:only:prc+la, name:khamking-souvanlasy]
   - id: cal.1963-06-29.china-leadership-3
     when: June 29
     date: '1963-06-29'
@@ -7250,7 +7312,7 @@ entries:
     also: [africa]
     c: Peking 北京. Chen Yi 陈毅 at the reception of James Mercer 詹姆斯·默塞尔, the Ghanaian Ambassador, and his wife on the embassy's move to its new premises, and cuts the ribbon.
     n: '[[w.chen-yi-nianpu]], 973. Names: Chen Yi.'
-    tags: [polity:prc, polity:ghana, name:chen-yi, ok:fields-time]
+    tags: [polity:prc, polity:gh, name:chen-yi, ok:fields-time]
   - id: cal.1963-06-29.china-leadership-5
     when: June 29
     date: '1963-06-29'
@@ -7755,8 +7817,10 @@ entries:
     time: 1963-06-30T12:00Z
     thread: china-zhou-foreign
     also: [soviet-union, china-foreign]
+    follows:
+      - cal.1963-06-30.china-leadership
     c: 'Zhou Enlai at the enlarged Politburo, which takes up the Central Committee''s statement, to come out July 1, on the talks between the Chinese and Soviet parties.{1} Liu Shaoqi 刘少奇 presides. The meeting adopts the statement and the line the delegation is to take at the talks in Moscow, July 5–20.{2} It meets at 8 p.m.; the statement is to be broadcast at midnight; Yang Shangkun 杨尚昆 is there.{3} Deng Xiaoping 邓小平: the talks can bring no positive result now; the outcome can only be "drag" or "break"; Khrushchev dares not break now, but China must prepare for a break.{4} Zhu De 朱德 attends.{5}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 562 (June 30, 1963); [[w.lengxi-shinian-lunzhan-1956-1966]], 599 (Wu: June 30, Liu Shaoqi presides at the enlarged Politburo, which hears the analysis, line and tactics of Mao and the Standing Committee for the talks, agrees after careful discussion and passes the Central Committee''s statement, published July 1); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 579 (June 30, 1963; Liu presides at the enlarged Politburo meeting, which adopts the Central Committee''s statement on the talks of the two parties (published in the *People''s Daily* July 1) and the line the Chinese delegation is to take at the talks, July 5–20 at Moscow); [[w.yang-shangkun-riji]], II, 291 (June 30, 1963; the enlarged Politburo, 8 p.m., adopts the Center''s statement, to be broadcast at midnight; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1761 (June 30, 1963; evening, 晚; Deng at the enlarged Politburo meeting, which adopts the statement on the Sino-Soviet party talks and the delegation''s line; Deng says the talks can bring no positive result now, neither side ready for a compromise; the outcome can only be ''drag'' or ''break''; he judges Khrushchev dare not break now, but the Chinese must prepare for a break); [[w.mao-zedong-zhuan]], V, ch. 71 (evening; Liu presides at the enlarged Politburo, which adopts the Center''s statement and the delegation''s line; Deng: "drag" or "break," not to break first (n.24); Zhou: the "edge," "one break, two drag" (n.24)). [[w.zhu-de-nianpu-xinbian]], III, 1880 (June 30, 1963; Zhu De 朱德 at the enlarged Politburo 中共中央政治局扩大会议, which adopts the Center''s statement on the talks of the Chinese and Soviet parties 《关于中苏两党会谈的声明》 (in *Renmin ribao* 人民日报 July 1) and the line the Chinese delegation is to take at the talks, held in Moscow July 5–20); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 579; [[w.yang-shangkun-riji]], II, 291; [[w.deng-xiaoping-nianpu-1904]], III, 1761; [[w.zhu-de-nianpu-xinbian]], III, 1880. Made public: 1996. To check: Enlarged Politburo meeting 中共中央政治局扩大会议, record 记录, June 30, 1963 (Deng Xiaoping''s and Zhou Enlai''s remarks) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.24). Names: Zhou Enlai, Liu Shaoqi, Yang Shangkun, Deng Xiaoping, Khrushchev, Zhu De.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 562 (June 30, 1963); [[w.lengxi-shinian-lunzhan-1956-1966]], 599 (Wu: June 30, Liu Shaoqi presides at the enlarged Politburo, which hears the analysis, line and tactics of Mao and the Standing Committee for the talks, agrees after careful discussion and passes the Central Committee''s statement, published July 1); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 579 (June 30, 1963; Liu presides at the enlarged Politburo meeting, which adopts the Central Committee''s statement on the talks of the two parties (published in the *People''s Daily* July 1) and the line the Chinese delegation is to take at the talks, July 5–20 at Moscow); [[w.yang-shangkun-riji]], II, 291 (June 30, 1963; the enlarged Politburo, 8 p.m., adopts the Center''s statement, to be broadcast at midnight; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1761 (June 30, 1963; evening, 晚; Deng at the enlarged Politburo meeting, which adopts the statement on the Sino-Soviet party talks and the delegation''s line; Deng says the talks can bring no positive result now, neither side ready for a compromise; the outcome can only be ''drag'' or ''break''; he judges Khrushchev dare not break now, but the Chinese must prepare for a break); [[w.mao-zedong-zhuan]], V, ch. 71 (evening; Liu presides at the enlarged Politburo, which adopts the Center''s statement and the delegation''s line; Deng: "drag" or "break," not to break first (n.24); Zhou: the "edge," "one break, two drag" (n.24)). [[w.zhu-de-nianpu-xinbian]], III, 1880 (June 30, 1963; Zhu De 朱德 at the enlarged Politburo 中共中央政治局扩大会议, which adopts the Center''s statement on the talks of the Chinese and Soviet parties 《关于中苏两党会谈的声明》 (in *Renmin ribao* 人民日报 July 1) and the line the Chinese delegation is to take at the talks, held in Moscow July 5–20); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 579; [[w.yang-shangkun-riji]], II, 291; [[w.deng-xiaoping-nianpu-1904]], III, 1761; [[w.zhu-de-nianpu-xinbian]], III, 1880. Made public: 1996. The order: after [[cal.1963-06-30.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 562, its order on the page). To check: Enlarged Politburo meeting 中共中央政治局扩大会议, record 记录, June 30, 1963 (Deng Xiaoping''s and Zhou Enlai''s remarks) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.24). Names: Zhou Enlai, Liu Shaoqi, Yang Shangkun, Deng Xiaoping, Khrushchev, Zhu De.'
     src:
       c: 13561f65
       rows:
@@ -7860,10 +7924,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [soviet-union]
-    c: Peking 北京, 10 p.m. Yang Shangkun 杨尚昆 receives *Liefupulinkefu* 列夫普林科夫, an official of the Soviet embassy, and gives him the delegation's members and the time of its departure.
+    c: Peking 北京, 10 p.m. Yang Shangkun 杨尚昆 receives "Liefupulinkefu" 列夫普林科夫, an official of the Soviet embassy, and gives him the delegation's members and the time of its departure.
     n: '[[w.yang-shangkun-riji]], II, 291 (June 30, 1963). The words: 10时接见列夫普林科夫，通知他代表团成员和起程时间 (II, 291). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun. Check: the Soviet official''s name in Latin letters (the diary: 列夫普林科夫).'
     src:
-      c: 163a6d5a
+      c: 04cdb459
       rows:
         - 'w.yang-shangkun-riji II, 291: all'
     tags: [polity:prc, vis:only:prc+ussr, name:yang-shangkun]
@@ -7890,8 +7954,10 @@ entries:
     date: '1963-06-30'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-06-30.china-leadership-5
     c: Peking 北京. Tian Jiaying 田家英 with Yang Shangkun 杨尚昆, to 3 a.m.
-    n: '[[w.yang-shangkun-riji]], II, 291 (June 30, 1963). The words: 晚间田家英来谈话，3时才睡 (II, 291). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Tian Jiaying, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 291 (June 30, 1963). The words: 晚间田家英来谈话，3时才睡 (II, 291). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-06-30.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 291, its order on the page). Names: Tian Jiaying, Yang Shangkun.'
     src:
       c: 26d8be23
       rows:
@@ -8016,7 +8082,7 @@ entries:
     at: before 1963-06-18
     thread: china
     c: In the Xingtai region of Hebei 河北 cadres have joined reactionary elements to build temples, stage plays, burn incense and invoke the spirits; in the Qujiang region of Jiangxi 江西 more than a hundred Buddhist temples have been rebuilt; idols appear across the country.
-    n: '[[w.dikotter-cultural-revolution]], 31–32 n.11. Made public: 2016. To check: *Neibu cankao*, June 18, 1963, 5; June 12, 1963, 14–15; June 4, 1963, 7–8 (cited by [[w.dikotter-cultural-revolution]], 32 n.11a–c). Check: the day; the note gives three reports for the paragraph.'
+    n: '[[w.dikotter-cultural-revolution]], 31–32 n.11. Made public: [[w.dikotter-cultural-revolution]], 31–32 (2016). Printed for internal circulation: *Neibu cankao*, June 18, 1963, 5; June 12, 1963, 14–15; June 4, 1963, 7–8 (Xinhua bulletins, 1963; cited by [[w.dikotter-cultural-revolution]], 32 n.11a–c). To check: *Neibu cankao*, June 18, 1963, 5; June 12, 1963, 14–15; June 4, 1963, 7–8 (cited by [[w.dikotter-cultural-revolution]], 32 n.11a–c). Check: the day; the note gives three reports for the paragraph.'
     src:
       c: a092b9cb
       rows:
@@ -8031,7 +8097,7 @@ entries:
     at: before 1963-06-18
     thread: china
     c: 'Hundreds of women sold into marriage; Xu Rongda pays 2,200 yuan for his bride; his commune''s Party secretary buys a girl of fifteen. Villagers: "Year in, year out there is a catastrophe ... when will it be over?" In Shunde: "Did we really walk down the right road to socialism?"'
-    n: '[[w.dikotter-cultural-revolution]], 32 n.11. Made public: 2016. To check: *Neibu cankao*, June 18, 1963, 5; June 12, 1963, 14–15; June 4, 1963, 7–8 (cited by [[w.dikotter-cultural-revolution]], 32 n.11a–c). Check: the day; the note gives three reports for the paragraph.'
+    n: '[[w.dikotter-cultural-revolution]], 32 n.11. Made public: [[w.dikotter-cultural-revolution]], 31–32 (2016). Printed for internal circulation: *Neibu cankao*, June 18, 1963, 5; June 12, 1963, 14–15; June 4, 1963, 7–8 (Xinhua bulletins, 1963; cited by [[w.dikotter-cultural-revolution]], 32 n.11a–c). To check: *Neibu cankao*, June 18, 1963, 5; June 12, 1963, 14–15; June 4, 1963, 7–8 (cited by [[w.dikotter-cultural-revolution]], 32 n.11a–c). Check: the day; the note gives three reports for the paragraph.'
     src:
       c: 06a10589
       rows:

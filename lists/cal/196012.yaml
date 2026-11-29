@@ -142,7 +142,7 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1602: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 82: ?'
         - 'w.guan-vietnamese-communists-relations-with 168: ?'
-    tags: [polity:prc, name:liu-shaoqi, vis:only:prc+ussr+albania+bulgaria+czechoslovakia+gdr+hungary+poland+romania+dprk+drv+mongolia+indonesia]
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro+dprk+drv+mn+id]
     time_zone: Europe/Moscow
   - id: cal.1960-12-01.soviet-union-2
     when: Dec. 1
@@ -194,8 +194,10 @@ entries:
     place: moscow
     thread: china-liu
     also: [soviet-union, china-foreign]
+    follows:
+      - cal.1960-12-01.soviet-union
     c: Moscow. Liu Shaoqi receives more than 2,500 Chinese students and trainees studying in Moscow and Chinese embassy staff.
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 497 (Dec. 1, 1960). Names: Liu Shaoqi.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 497 (Dec. 1, 1960). The order: after [[cal.1960-12-01.soviet-union]], the printed order alone ([[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 496, 497). Names: Liu Shaoqi.'
     tags: [polity:prc, name:liu-shaoqi]
   - id: cal.1960-12-01.china-leadership-3
     when: Dec. 1
@@ -224,7 +226,7 @@ entries:
         - 'w.yang-shangkun-riji I, 636: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1602: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 82: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, name:li-jingquan, vis:only:prc+albania, name:alia, name:hysni-kapo, name:yang-shangkun]
+    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, name:li-jingquan, vis:only:prc+al, name:alia, name:hysni-kapo, name:yang-shangkun]
     time_zone: Europe/Moscow
   - id: cal.1960-12-01.china-leadership-5
     when: Dec. 1
@@ -392,8 +394,10 @@ entries:
     date: '1960-12-02'
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1960-12-02.china-leadership
     c: Zhou Enlai receives Han Suyin, then calls on Anna Louise Strong.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 374 (Dec. 2, 1960). Made public: 1997. Names: Zhou Enlai, Han Suyin, Anna Louise Strong.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 374 (Dec. 2, 1960). Made public: 1997. The order: after [[cal.1960-12-02.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 374, its order on the page). Names: Zhou Enlai, Han Suyin, Anna Louise Strong.'
     tags: [polity:prc, polity:us, name:zhou-enlai, vis:only:prc+us, name:anna-louise-strong, name:han-suyin]
   - id: cal.1960-12-02.soviet-union
     when: Dec. 2
@@ -402,8 +406,10 @@ entries:
     place: moscow
     thread: soviet-union
     also: [china-leadership]
+    follows:
+      - cal.1960-12-02.china-leadership-4
     c: Moscow.{1} The delegation's work at the conference over, Liu Shaoqi begins an official visit to the USSR as head of state, with Li Jingquan, Lu Dingyi, Yang Shangkun, Liu Xiao, Liu Ningyi and advisers, Wu Lengxi and Qiao Guanhua among them.{2} At 10 p.m. he leaves Moscow by special train for Leningrad;{3} Brezhnev sits with him awhile and says little. Deng Xiaoping, Peng Zhen, Kang Sheng, Hu Qiaomu, Liao Chengzhi and the rest fly home that night.{4}
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 430–431 ("at 10 o''clock in the evening" of Dec. 2); [[w.yang-shangkun-riji]], I, 637 (Dec. 2, 1960; to leave for Leningrad at 9:45 p.m.; the diary ends here for 1960 (no entries Dec. 3–31, by the editors'' note)). Made public: 1999. See [[cal.1960-12-01.soviet-union-2]]. Names: Liu Shaoqi, Li Jingquan, Lu Dingyi, Qiao Guanhua, Brezhnev, Deng Xiaoping, Peng Zhen, Kang Sheng, Yang Shangkun, Liu Xiao, Liu Ningyi, Wu Lengxi, Hu Qiaomu, Liao Chengzhi.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 430–431 ("at 10 o''clock in the evening" of Dec. 2); [[w.yang-shangkun-riji]], I, 637 (Dec. 2, 1960; to leave for Leningrad at 9:45 p.m.; the diary ends here for 1960 (no entries Dec. 3–31, by the editors'' note)). Made public: 1999. The order: after [[cal.1960-12-02.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], I, 637, its order on the page). See [[cal.1960-12-01.soviet-union-2]]. Names: Liu Shaoqi, Li Jingquan, Lu Dingyi, Qiao Guanhua, Brezhnev, Deng Xiaoping, Peng Zhen, Kang Sheng, Yang Shangkun, Liu Xiao, Liu Ningyi, Wu Lengxi, Hu Qiaomu, Liao Chengzhi.'
     src:
       c: a263a2e3
       rows:
@@ -500,7 +506,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives Endō Saburō 远藤三郎, the former Japanese officer, and his secretary "Dedi Mofu" 德地末夫.
     n: '[[w.chen-yi-nianpu]], 846. The words: 下午 (846). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    tags: [polity:prc, polity:jp, name:chen-yi]
     time_range:
       - 1960-12-02T04:00Z
       - 1960-12-02T10:00Z
@@ -519,7 +525,7 @@ entries:
       c: '67279140'
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 82: all'
-    tags: [polity:prc, name:peng-zhen, name:deng-xiaoping, vis:only:prc+ussr+albania+bulgaria+czechoslovakia+gdr+hungary+poland+romania+dprk+drv+mongolia]
+    tags: [polity:prc, name:peng-zhen, name:deng-xiaoping, vis:only:prc+ussr+al+bg+cs+ddr+hu+pl+ro+dprk+drv+mn]
     time_zone: Europe/Moscow
   - id: cal.1960-12-02.vietnam-diplomacy
     when: Dec. 2
@@ -532,7 +538,7 @@ entries:
       c: '54891608'
       rows:
         - 'via x.1960-12-02.vina-fe-506-a3-5-6: ?'
-    tags: [polity:laos, polity:drv, ok:fields-place]
+    tags: [polity:la, polity:drv, ok:fields-place]
   - id: cal.1960-12-02.vietnam-diplomacy-2
     when: Dec. 2
     date: '1960-12-02'
@@ -588,8 +594,10 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1960-12-03.china-leadership-11
+      - cal.1960-12-03.china-leadership-4
+      - cal.1960-12-03.china-leadership-5
     c: 'The Qinzheng Hall, 4 p.m.{1} Mao''s meeting hears Deng Xiaoping and Peng Zhen, back that day, on the conference of the communist and workers'' parties: Zhou Enlai, Zhu De, Chen Yi, Li Fuchun, He Long, Chen Boda, Luo Ruiqing.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 3, 1960. [[w.zhou-enlai-nianpu-1949]], II, 375, Dec. 3, 1960 (Zhou present). [[w.deng-xiaoping-nianpu-1904]], III, 1603 (Dec. 3, 1960; back at 1:30 p.m. Peking time, at 4 Deng and members of the delegation report the conference to Mao''s enlarged Standing Committee); [[w.peng-zhen-nianpu-1902]], IV, 82 (Dec. 3, 1960, afternoon; Peng Zhen, with Deng Xiaoping, Kang Sheng, Hu Qiaomu and Liao Chengzhi, reports on the 81 parties'' meeting to Mao, Zhou Enlai, Zhu De and others in the Qinzheng Hall); [[w.zhu-de-nianpu-xinbian]], III, 1788 (Dec. 3, 1960; Zhu De 朱德 at the meeting Mao Zedong 毛泽东 presides, hearing Deng Xiaoping 邓小平, Peng Zhen 彭真 and others on the conference of the communist and workers'' parties at Moscow; Zhou Enlai, Li Fuchun, Chen Yi, He Long and others there). Made public: 1997. Names: Mao Zedong, Deng Xiaoping, Peng Zhen, Zhou Enlai, Zhu De, Chen Yi, Li Fuchun, He Long, Chen Boda, Luo Ruiqing.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 3, 1960. [[w.zhou-enlai-nianpu-1949]], II, 375, Dec. 3, 1960 (Zhou present). [[w.deng-xiaoping-nianpu-1904]], III, 1603 (Dec. 3, 1960; back at 1:30 p.m. Peking time, at 4 Deng and members of the delegation report the conference to Mao''s enlarged Standing Committee); [[w.peng-zhen-nianpu-1902]], IV, 82 (Dec. 3, 1960, afternoon; Peng Zhen, with Deng Xiaoping, Kang Sheng, Hu Qiaomu and Liao Chengzhi, reports on the 81 parties'' meeting to Mao, Zhou Enlai, Zhu De and others in the Qinzheng Hall); [[w.zhu-de-nianpu-xinbian]], III, 1788 (Dec. 3, 1960; Zhu De 朱德 at the meeting Mao Zedong 毛泽东 presides, hearing Deng Xiaoping 邓小平, Peng Zhen 彭真 and others on the conference of the communist and workers'' parties at Moscow; Zhou Enlai, Li Fuchun, Chen Yi, He Long and others there). Made public: 1997. The order: after [[cal.1960-12-03.china-leadership-4]] and [[cal.1960-12-03.china-leadership-5]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 374, 375). Names: Mao Zedong, Deng Xiaoping, Peng Zhen, Zhou Enlai, Zhu De, Chen Yi, Li Fuchun, He Long, Chen Boda, Luo Ruiqing.'
     src:
       c: 514d4e25
       rows:
@@ -607,8 +615,9 @@ entries:
     also: [vietnam-hanoi, soviet-union, china-mao-foreign]
     follows:
       - cal.1960-12-03.china-leadership-7
+      - cal.1960-12-03.china-leadership-12
     c: 'The Qinzheng Hall, 5:30 p.m.{1} Mao gives a dinner for Hồ Chí Minh, Lê Duẩn and others; Zhou Enlai, Zhu De, Deng Xiaoping, Peng Zhen, Chen Yi and others present. The eighty-one parties'' conference good: agreement, unity kept; "first peace, then quarrel, then peace." Hồ''s cigarette again: since Bucharest the Soviets have thrown big ones, the experts, the petrol; at Moscow sixty-odd parties attacked China.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 3, 1960. [[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 3, 1960; 晚上, 毛泽东主席为胡志明主席举行的宴会); [[w.lengxi-shinian-lunzhan-1956-1966]], 438–442 (Wu''s account of the talks with the Vietnamese delegation, Hồ Chí Minh, Lê Duẩn and Hoàng Văn Hoan, on its way home from Moscow, early December: Mao thanks Hồ as peacemaker, peace and quarrels alternate, the principle of consultation to agreement the chief result, the gentleman''s agreement to stop mutual attacks; Hồ: no more cigarettes thrown, hand them round; Deng and Peng Zhen on the conference; Mao: not all the shot fired, Khrushchev afraid of Deng''s stick; of Hồ''s midnight call, Mao: not yet time, a day short; Zhou: the Center''s cable was drafted to give ground only when Khrushchev gave); [[w.deng-xiaoping-nianpu-1904]], III, 1603 (Dec. 3, 1960; 5:30 p.m.; Deng, with Zhou and Zhu De, at Mao''s talks with Hồ on the Moscow meeting); [[w.chen-yi-nianpu]], 847 (Dec. 3, 1960, evening; Chen Yi with Zhou Enlai, Zhu De, Deng Xiaoping, Peng Zhen and others at Mao''s meeting and dinner for Hồ Chí Minh); [[w.peng-zhen-nianpu-1902]], IV, 82 (Dec. 3, 1960, 5:30 p.m.; Peng Zhen accompanies Mao, Zhou Enlai, Zhu De and others in meeting and dining Hồ Chí Minh and the Vietnamese delegation; a performance after); [[w.guan-vietnamese-communists-relations-with]], 170 (Hồ, Lê Duẩn, Nguyễn Chí Thanh and Trần Quang Huy with Mao in the evening, a cordial meeting; Zhou Enlai, Zhu De, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, He Long, Luo Ruiqing, Hu Qiaomu and Liao Chengzhi there; the same evening a banquet for Hồ); [[w.zhu-de-nianpu-xinbian]], III, 1788–1789 (Dec. 3, 1960, evening; Zhu De 朱德, with Zhou Enlai, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, He Long and others, at Mao Zedong''s 毛泽东 banquet for Hồ Chí Minh 胡志明 and the Vietnamese Party and government delegation, on their way home). Made public: 1993. To check: NCNA, 3 December 1960, SWB/FE/507/A3/1 (cited by [[w.guan-vietnamese-communists-relations-with]], 170 n.74a); [[w.guo-ming-xiandai-zhong-yue-guanxi]], II, 438 (cited by [[w.guan-vietnamese-communists-relations-with]], 170 n.74b). Names: Mao Zedong, Hồ Chí Minh, Lê Duẩn, Zhou Enlai, Zhu De, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, He Long, Chen Boda, Kang Sheng, Luo Ruiqing, Hu Qiaomu, Liao Chengzhi.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 3, 1960. [[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 3, 1960; 晚上, 毛泽东主席为胡志明主席举行的宴会); [[w.lengxi-shinian-lunzhan-1956-1966]], 438–442 (Wu''s account of the talks with the Vietnamese delegation, Hồ Chí Minh, Lê Duẩn and Hoàng Văn Hoan, on its way home from Moscow, early December: Mao thanks Hồ as peacemaker, peace and quarrels alternate, the principle of consultation to agreement the chief result, the gentleman''s agreement to stop mutual attacks; Hồ: no more cigarettes thrown, hand them round; Deng and Peng Zhen on the conference; Mao: not all the shot fired, Khrushchev afraid of Deng''s stick; of Hồ''s midnight call, Mao: not yet time, a day short; Zhou: the Center''s cable was drafted to give ground only when Khrushchev gave); [[w.deng-xiaoping-nianpu-1904]], III, 1603 (Dec. 3, 1960; 5:30 p.m.; Deng, with Zhou and Zhu De, at Mao''s talks with Hồ on the Moscow meeting); [[w.chen-yi-nianpu]], 847 (Dec. 3, 1960, evening; Chen Yi with Zhou Enlai, Zhu De, Deng Xiaoping, Peng Zhen and others at Mao''s meeting and dinner for Hồ Chí Minh); [[w.peng-zhen-nianpu-1902]], IV, 82 (Dec. 3, 1960, 5:30 p.m.; Peng Zhen accompanies Mao, Zhou Enlai, Zhu De and others in meeting and dining Hồ Chí Minh and the Vietnamese delegation; a performance after); [[w.guan-vietnamese-communists-relations-with]], 170 (Hồ, Lê Duẩn, Nguyễn Chí Thanh and Trần Quang Huy with Mao in the evening, a cordial meeting; Zhou Enlai, Zhu De, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, He Long, Luo Ruiqing, Hu Qiaomu and Liao Chengzhi there; the same evening a banquet for Hồ); [[w.zhu-de-nianpu-xinbian]], III, 1788–1789 (Dec. 3, 1960, evening; Zhu De 朱德, with Zhou Enlai, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, He Long and others, at Mao Zedong''s 毛泽东 banquet for Hồ Chí Minh 胡志明 and the Vietnamese Party and government delegation, on their way home). Made public (the talk): [[w.lengxi-shinian-lunzhan-1956-1966]], 438–442 (1999; copyright page seen: no 内部 mark). The dinner itself was reported at the time: NCNA, Dec. 3, 1960 (SWB/FE/507/A3/1; cited by [[w.guan-vietnamese-communists-relations-with]], 170 n.74a). The order: after [[cal.1960-12-03.china-leadership-12]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1788, 1788–1789, its order on the pages). To check: NCNA, 3 December 1960, SWB/FE/507/A3/1 (cited by [[w.guan-vietnamese-communists-relations-with]], 170 n.74a); [[w.guo-ming-xiandai-zhong-yue-guanxi]], II, 438 (cited by [[w.guan-vietnamese-communists-relations-with]], 170 n.74b). Names: Mao Zedong, Hồ Chí Minh, Lê Duẩn, Zhou Enlai, Zhu De, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, He Long, Chen Boda, Kang Sheng, Luo Ruiqing, Hu Qiaomu, Liao Chengzhi.'
     src:
       c: 6ae67c0f
       rows:
@@ -632,7 +641,7 @@ entries:
     thread: china-economy
     also: [economy]
     c: 'The Center issues its urgent directive on holding the steel output: the task of 18.6 million tons this year a matter watched at home and abroad, a political one;{1} from Nov. 21 steel, iron and coal output has fallen day by day, and unless that is reversed the target is in danger, to the harm of the political fight and next year''s leap; every area and department to seize the time.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 374 (Dec. 3, 1960); [[w.macfarquhar-origins-of-the-cultural]], III, 11–12 (the emergency directive on steel: one final push; Mao on the national honour; the year''s output, 18,660,000 tons); [[w.yang-jisheng-mubei]], II, 1031 (the book dates the Center''s two urgent instructions on the year''s steel plan of 18.6 million tons, as a political task, to Aug. and Dec.; no day for the second). Made public: 1997. To check: [[w.xin-zhongguo-biannianshi-1949]], 181 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.8a); [[w.zhonggong-dangshi-jiaoxue-cankao]], 23, 411–13 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.8c); [[w.renqiong-song-renqiong-huiyilu]], 376–78 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.8d). Names: Zhou Enlai, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 374 (Dec. 3, 1960); [[w.macfarquhar-origins-of-the-cultural]], III, 11–12 (the emergency directive on steel: one final push; Mao on the national honour; the year''s output, 18,660,000 tons); [[w.yang-jisheng-mubei]], II, 1031 (the book dates the Center''s two urgent instructions on the year''s steel plan of 18.6 million tons, as a political task, to Aug. and Dec.; no day for the second). Made public: [[w.macfarquhar-origins-of-the-cultural]], III, 11–12 (1997); [[w.zhou-enlai-nianpu-1949]], II, 374 (1997; marking not seen). Printed for internal circulation: the directive as the Center issued it, Dec. 3, 1960; its text in [[w.zhonggong-dangshi-jiaoxue-cankao]], 23, 411–13 (1986; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.8). To check: [[w.xin-zhongguo-biannianshi-1949]], 181 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.8a); [[w.zhonggong-dangshi-jiaoxue-cankao]], 23, 411–13 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.8c); [[w.renqiong-song-renqiong-huiyilu]], 376–78 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.8d). Names: Zhou Enlai, Mao Zedong. Check: whether [[w.xin-zhongguo-biannianshi-1949]], 181 (1989; marked 内部发行), prints the directive.'
     src:
       c: 44a38da1
       rows:
@@ -648,8 +657,10 @@ entries:
     when: Dec. 3
     date: '1960-12-03'
     thread: china-organization
+    follows:
+      - cal.1960-12-03.china-leadership-4
     c: 'The Center''s Organization Department issues a notice on drawing cadres from central organs down to the base: 10,000 from the central level (about 7,800 to the villages, Tibet and Xinjiang included), nearly all on production teams and small teams, most outside the staff table and a few within, to return to their offices after two years.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 374 (Dec. 3, 1960). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 374 (Dec. 3, 1960). Made public: 1997. The order: after [[cal.1960-12-03.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 374, its order on the page). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1960-12-03.china-leadership-7
     when: Dec. 3
@@ -657,8 +668,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [vietnam-hanoi, china-foreign]
+    follows:
+      - cal.1960-12-03.china-leadership-11
     c: Peking. Zhou Enlai goes to the airport to welcome Hồ Chí Minh, returning from Moscow by way of Peking.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 3, 1960; 下午); [[w.chen-yi-nianpu]], 846–847 (Dec. 3, 1960, afternoon; Chen Yi at the airport to welcome Hồ Chí Minh and his Party and government delegation, back from the Soviet Union by way of Peking); [[w.guan-vietnamese-communists-relations-with]], 170 (received with the highest ceremony). Names: Zhou Enlai, Hồ Chí Minh.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 3, 1960; 下午); [[w.chen-yi-nianpu]], 846–847 (Dec. 3, 1960, afternoon; Chen Yi at the airport to welcome Hồ Chí Minh and his Party and government delegation, back from the Soviet Union by way of Peking); [[w.guan-vietnamese-communists-relations-with]], 170 (received with the highest ceremony). The order: after [[cal.1960-12-03.china-leadership-11]], the printed order alone ([[w.chen-yi-nianpu]], 846–847, its order on the page). Names: Zhou Enlai, Hồ Chí Minh.'
     src:
       c: 385d2fc9
       rows:
@@ -744,7 +757,7 @@ entries:
     also: [cuba]
     c: Chen Yi 陈毅 and his wife give a luncheon welcoming Oscar Pino Santos 奥斯卡·皮诺·桑托斯, Cuba's first Ambassador to China, and his wife.
     n: '[[w.chen-yi-nianpu]], 846. See [[cal.1960-11-24.china-leadership-7]]. The words: 午宴 (846). Names: Chen Yi.'
-    tags: [polity:prc, polity:cuba, name:chen-yi]
+    tags: [polity:prc, polity:cu, name:chen-yi]
     time_range:
       - 1960-12-03T04:00Z
       - 1960-12-03T06:00Z
@@ -755,8 +768,10 @@ entries:
     date: '1960-12-03'
     thread: china-foreign
     also: [soviet-union]
+    follows:
+      - cal.1960-12-03.china-leadership-10
     c: Chen Yi 陈毅 at the airport to welcome Deng Xiaoping 邓小平, deputy head of the Party and government delegation, and part of the delegation, back from the October Revolution's 43rd anniversary in Moscow.
-    n: '[[w.chen-yi-nianpu]], 846. The words: 下午 (846). Names: Chen Yi, Deng Xiaoping.'
+    n: '[[w.chen-yi-nianpu]], 846. The words: 下午 (846). The order: after [[cal.1960-12-03.china-leadership-10]], the parts of the day on the page, the luncheon and then the afternoon ([[w.chen-yi-nianpu]], 846). Names: Chen Yi, Deng Xiaoping.'
     tags: [polity:prc, name:chen-yi, name:deng-xiaoping, ok:fields-place]
     time_range:
       - 1960-12-03T04:00Z
@@ -803,8 +818,8 @@ entries:
     thread: china-foreign
     also: [cuba]
     c: 'Zhu De 朱德 receives Oscar Pino Santos 桑托斯, Cuba''s first Ambassador Extraordinary and Plenipotentiary to China: two very friendly countries, comrades-in-arms, who must help each other. Of Agnes Smedley 史沫特莱: a revolutionary writer who gave her life to the Chinese revolution, lived long in China, knew the Red Army''s 红军 life and fighting, and took part in the war against Japan.'
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1788. Made public: 2016. Names: Zhu De.'
-    tags: [polity:prc, polity:cuba, ok:fields-place, name:zhu-de, vis:only:prc+cuba]
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1788. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1788 (2016; copyright page seen: no 内部 mark). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Zhu De. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
+    tags: [polity:prc, polity:cu, ok:fields-place, name:zhu-de, vis:only:prc+cu]
   - id: cal.1960-12-04.vietnam
     when: Dec. 4
     date: '1960-12-04'
@@ -872,8 +887,11 @@ entries:
     place: peking
     thread: china-army
     also: [china-mao]
+    follows:
+      - cal.1960-12-04.china-leadership-2
+      - cal.1960-12-04.china-leadership-5
     c: Zhongnanhai, 9:40 p.m.{1} Xiao Hua and Luo Ruiqing report on the rectification in the General Political Department to Mao, Zhou Enlai, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, He Long, Nie Rongzhen, Chen Boda and Kang Sheng.{2}
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 4, 1960. [[w.zhou-enlai-nianpu-1949]], II, 375, Dec. 4, 1960 (Zhou present). [[w.deng-xiaoping-nianpu-1904]], III, 1603 (Dec. 4, 1960; evening; Deng at Mao''s meeting hearing Xiao Hua and Luo Ruiqing); [[w.peng-zhen-nianpu-1902]], IV, 83 (Dec. 4, 1960, evening, the Yinian Tang; Peng Zhen, with Zhou Enlai, Deng Xiaoping, Li Fuchun, Chen Yi, He Long, Chen Boda, Kang Sheng, Lin Biao and others, at Mao''s meeting hearing Xiao Hua (the page''s note: deputy secretary-general of the Military Commission and deputy director of the General Political Department) and Luo Ruiqing on the rectification in the General Political Department, to 1:40 a.m.). Made public: 1997. Names: Mao Zedong, Xiao Hua, Luo Ruiqing, Zhou Enlai, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, He Long, Nie Rongzhen, Chen Boda, Kang Sheng.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 4, 1960. [[w.zhou-enlai-nianpu-1949]], II, 375, Dec. 4, 1960 (Zhou present). [[w.deng-xiaoping-nianpu-1904]], III, 1603 (Dec. 4, 1960; evening; Deng at Mao''s meeting hearing Xiao Hua and Luo Ruiqing); [[w.peng-zhen-nianpu-1902]], IV, 83 (Dec. 4, 1960, evening, the Yinian Tang; Peng Zhen, with Zhou Enlai, Deng Xiaoping, Li Fuchun, Chen Yi, He Long, Chen Boda, Kang Sheng, Lin Biao and others, at Mao''s meeting hearing Xiao Hua (the page''s note: deputy secretary-general of the Military Commission and deputy director of the General Political Department) and Luo Ruiqing on the rectification in the General Political Department, to 1:40 a.m.). Made public: 1997. The order: after [[cal.1960-12-04.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 375, its order on the page). The order: after [[cal.1960-12-04.china-leadership-5]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1603, its order on the page). Names: Mao Zedong, Xiao Hua, Luo Ruiqing, Zhou Enlai, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, He Long, Nie Rongzhen, Chen Boda, Kang Sheng.'
     src:
       c: 664aadee
       rows:
@@ -954,8 +972,10 @@ entries:
     date: '1960-12-04'
     place: peking
     thread: china-center
+    follows:
+      - cal.1960-12-04.china-leadership
     c: Peking 北京. Peng Zhen 彭真 votes in the Dongjiaominxiang 东交民巷 constituency of the Dongcheng 东城 district for the fourth district people's congress.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 83. See [[cal.1960-12-04.china-leadership-5]]. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 83. The order: after [[cal.1960-12-04.china-leadership]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 83, its order on the page). See [[cal.1960-12-04.china-leadership-5]]. Names: Peng Zhen.'
     src:
       c: f2722733
       rows:
@@ -968,7 +988,7 @@ entries:
     also: [soviet-union]
     c: Regular flights carrying fuel from Hanoi to Vientiane begin.
     n: '[[w.guan-vietnamese-communists-relations-with]], 170.'
-    tags: [polity:ussr, polity:drv, polity:laos, ok:fields-place]
+    tags: [polity:ussr, polity:drv, polity:la, ok:fields-place]
   - id: cal.1960-12-05.desegregation-public-places
     when: Dec. 5
     date: '1960-12-05'
@@ -1072,8 +1092,10 @@ entries:
     date: '1960-12-05'
     thread: china-zhou-foreign
     also: [vietnam-hanoi, foreign-aid, china-foreign]
+    follows:
+      - cal.1960-12-05.china-leadership
     c: Zhou Enlai with the officials concerned on aid to Vietnam.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 376 (Dec. 5, 1960). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 376 (Dec. 5, 1960). Made public: 1997. The order: after [[cal.1960-12-05.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 375, 376). Names: Zhou Enlai.'
     tags: [polity:prc, polity:drv, name:zhou-enlai, vis:only:prc]
   - id: cal.1960-12-05.china-leadership-3
     when: Dec. 5
@@ -1082,8 +1104,11 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [vietnam-hanoi, trade, china-foreign, china-economy]
+    follows:
+      - cal.1960-12-05.china-leadership
+      - cal.1960-12-05.china-leadership-2
     c: 'Zhou Enlai receives the Vietnamese government''s economic and trade delegation under Vice-Premier Nguyễn Duy Trinh: first-five-year-plan targets should be set low enough to be exceeded each year, as Stalin said, but not very low, with a yearly check so they may be raised after the second and third years.{1} The Leap''s gains great, with faults, such as drawing too much rural labor to the cities; in Asian and African states industry and farming should go together, on two legs; the village feeds the town and is its market.{2}'
-    n: '"[Record of Conversation from Premier Zhou Enlai''s Reception of the Vietnamese Government Economic and Trade Delegation led by Vice Premier Nguyen Duy Trinh](https://digitalarchive.umd.edu/document/122016)" (Dec. 5, 1960), PRC FMA 106-00602-01, 1–10, trans. Stephen Mercado, Wilson Center Digital Archive. [[w.zhou-enlai-nianpu-1949]], II, 376 (Dec. 5, 1960); [[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 5, 1960; 晚6时, 中南海西花厅); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 174 (Dec. 3–11, 1960, Jan. 20–Feb. 3, 1961; Nguyễn Duy Trinh (阮维桢), Vice-Premier, leads the Vietnamese government''s economic and trade delegation (the editors'' note: it was in the Soviet Union Dec. 11–Jan. 20); Zhou receives it); [[w.guan-vietnamese-communists-relations-with]], 170 (the economic delegation in China to Dec. 11, then to the Soviet Union and Eastern Europe). Made public: 1993. Names: Zhou Enlai, Nguyễn Duy Trinh.'
+    n: '"[Record of Conversation from Premier Zhou Enlai''s Reception of the Vietnamese Government Economic and Trade Delegation led by Vice Premier Nguyen Duy Trinh](https://digitalarchive.umd.edu/document/122016)" (Dec. 5, 1960), PRC FMA 106-00602-01, 1–10, trans. Stephen Mercado, Wilson Center Digital Archive. [[w.zhou-enlai-nianpu-1949]], II, 376 (Dec. 5, 1960); [[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 5, 1960; 晚6时, 中南海西花厅); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 174 (Dec. 3–11, 1960, Jan. 20–Feb. 3, 1961; Nguyễn Duy Trinh (阮维桢), Vice-Premier, leads the Vietnamese government''s economic and trade delegation (the editors'' note: it was in the Soviet Union Dec. 11–Jan. 20); Zhou receives it); [[w.guan-vietnamese-communists-relations-with]], 170 (the economic delegation in China to Dec. 11, then to the Soviet Union and Eastern Europe). Made public: 1993. The order: after [[cal.1960-12-05.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 375, 376). The order: after [[cal.1960-12-05.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 376, its order on the page). Names: Zhou Enlai, Nguyễn Duy Trinh.'
     src:
       c: 5c40d7b9
       rows:
@@ -1144,7 +1169,7 @@ entries:
     thread: china-famine
     also: [china-zhou]
     c: 'Zhou Enlai 周恩来, on Li Xiannian''s 李先念 report of Nov. 29 on importing grain: ''Have told Xiannian to proceed.'''
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 436 (Dec. 5, 1960; note 1, Zhou''s notation); [[w.chen-yun-nianpu-xiuding]], III, 57 (Dec. 5, Zhou Enlai''s minute: "have told Xiannian to proceed"). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Li Xiannian, report of Nov. 29, 1960 to Zhou Enlai, Li Fuchun and others and to Mao Zedong on importing grain this year (1.2 billion jin or more) (cited by [[w.jianguo-yilai-mao-zedong]], XV, 436 n.1). Names: Zhou Enlai, Li Xiannian. Check: whether the first edition''s notes (vol. 9, 1996) give it.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 436 (Dec. 5, 1960; note 1, Zhou''s notation); [[w.chen-yun-nianpu-xiuding]], III, 57 (Dec. 5, Zhou Enlai''s minute: "have told Xiannian to proceed"). Made public: [[w.chen-yun-nianpu-xiuding]], III, 57 (2015; copyright page seen: no 内部 mark); [[w.jianguo-yilai-mao-zedong]], XV, 436 (2023), the first open printing of Zhou''s notation. To check: [[w.chen-yun-nianpu-1905]] (the 2000 edition); Li Xiannian, report of Nov. 29, 1960 to Zhou Enlai, Li Fuchun and others and to Mao Zedong on importing grain this year (1.2 billion jin or more) (cited by [[w.jianguo-yilai-mao-zedong]], XV, 436 n.1). Names: Zhou Enlai, Li Xiannian. Check: whether the first edition''s notes (vol. 9, 1996) give it. Check: whether the 2000 edition of the Chen Yun nianpu prints it; if so, Made public: [[w.chen-yun-nianpu-1905]] (2000; marking not seen).'
     src:
       c: e326b16f
       rows:
@@ -1234,16 +1259,21 @@ entries:
     date: '1960-12-06'
     thread: china-zhou
     also: [farm]
+    follows:
+      - cal.1960-12-06.china-leadership
     c: 'Zhou Enlai drafts for the Center a comment forwarding the reports of grave conditions in parts of Shandong, Henan, Gansu and Guizhou: in Zunyi and Bijie, waste, graft, lawlessness and disregard for people''s lives among cadres beyond imagining; some sabotage feudal forces'' revenge, the sharpest class struggle in the village. The four provincial committees to check and correct, and convey the twelve-article urgent directive to the masses without reserve.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 377 (Dec. 6, 1960). Made public: 1997. Check: Mubei dates the Center''s directive "on the grave situation in parts of Shandong, Henan, Gansu and Guizhou," which it quotes, Dec. 8 (II, 835–836); the Zhou nianpu has Zhou draft it Dec. 6. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 377 (Dec. 6, 1960). Made public: 1997. Check: Mubei dates the Center''s directive "on the grave situation in parts of Shandong, Henan, Gansu and Guizhou," which it quotes, Dec. 8 (II, 835–836); the Zhou nianpu has Zhou draft it Dec. 6. The order: after [[cal.1960-12-06.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 376, 377). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1960-12-06.china-leadership-3
     when: Dec. 6
     date: '1960-12-06'
     thread: china-zhou
     also: [economy, china-economy]
+    follows:
+      - cal.1960-12-06.china-leadership
+      - cal.1960-12-06.china-leadership-2
     c: 'Zhou Enlai, on a letter from Huang Shilin of Peking that the national industrial exhibition, three years running, shows many machines and uses many staff: the important equipment to be returned to the ministries'' enterprises to install and run, staff cut sharply, only needed custodians kept.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 377 (Dec. 6, 1960). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 377 (Dec. 6, 1960). Made public: 1997. The order: after [[cal.1960-12-06.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 376, 377). The order: after [[cal.1960-12-06.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 377, its order on the page). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1960-12-06.china-leadership-4
     when: Dec. 6
@@ -1279,7 +1309,7 @@ entries:
       c: 1173bf6b
       rows:
         - 'w.zhou-enlai-waijiao-huodong 295: all'
-    tags: [polity:prc, polity:finland, name:zhou-enlai]
+    tags: [polity:prc, polity:fi, name:zhou-enlai]
     time_range:
       - 1960-12-06T11:00Z
       - 1960-12-06T14:00Z
@@ -1368,9 +1398,9 @@ entries:
     when: Dec. 6
     date: '1960-12-06'
     thread: china-foreign
-    c: Chen Yi 陈毅 at the reception of *Wa'erwanni* 瓦尔万尼, the Finnish Ambassador, at the Embassy, for Finland's national day.
+    c: Chen Yi 陈毅 at the reception of "Wa'erwanni" 瓦尔万尼, the Finnish Ambassador, at the Embassy, for Finland's national day.
     n: '[[w.chen-yi-nianpu]], 847. The words: 晚上 (847). Names: Chen Yi.'
-    tags: [polity:prc, polity:finland, name:chen-yi]
+    tags: [polity:prc, polity:fi, name:chen-yi]
     time_range:
       - 1960-12-06T11:00Z
       - 1960-12-06T14:00Z
@@ -1512,7 +1542,7 @@ entries:
     thread: china-famine
     also: [china-organization]
     c: 'A Communist Youth League investigation team reports on students'' doubts about the Great Leap Forward, the communes and socialism: why food is short if the communes are superior, why peasants leave their villages, why goods are scarce and the standard of living low.'
-    n: '[[w.dikotter-maos-great-famine]], 216. Made public: 2010. To check: *Neibu cankao*, Dec. 7, 1960, pp. 21–24 (cited by [[w.dikotter-maos-great-famine]], 216 n.6). Check: the day.'
+    n: '[[w.dikotter-maos-great-famine]], 216. Made public: [[w.dikotter-maos-great-famine]], 216 (2010, the first edition). Printed for internal circulation: *Neibu cankao*, Dec. 7, 1960, pp. 21–24 (a Xinhua bulletin, 1960; cited by [[w.dikotter-maos-great-famine]], 216 n.6). To check: *Neibu cankao*, Dec. 7, 1960, pp. 21–24 (cited by [[w.dikotter-maos-great-famine]], 216 n.6). Check: the day.'
     src:
       c: 321da937
       rows:
@@ -1525,7 +1555,7 @@ entries:
     place: shanghai
     thread: china-propaganda
     c: 'Shanghai 上海. Chen Yun 陈云 meets the heads of the Shanghai and Suzhou 苏州 culture bureaus and the Shanghai People''s Pingtan Troupe 上海市人民评弹团, Li Taicheng 李太成, Wu Zongxi 吴宗锡, He Zhanchun 何占春 and Zhou Liang 周良: *Zhenzhu ta* 《珍珠塔》 has great sway, and a good revision of it will show the old pieces can be revised well; no cry of "left" or "right" at every fault, a hundred schools contending; the working people in art may have faults, as Lu Xun 鲁迅 held; "I deal in clothes and food".'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 57–58. Made public: 1997 ([[w.chen-yun-tongzhi-guanyu-1997]], where the nianpu says it is printed). To check: [[w.chen-yun-tongzhi-guanyu-1997]]; [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition, which may print it earlier). Names: Chen Yun, Lu Xun.'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 57–58. Made public: [[w.chen-yun-tongzhi-guanyu-1997]] (1997; marking not seen), where the nianpu says it is printed. To check: [[w.chen-yun-tongzhi-guanyu-1997]]; [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition). Names: Chen Yun, Lu Xun. Check: whether the 1983 edition prints it; if so, Made public: [[w.chen-yun-tongzhi-guanyu]] (1983; marking not seen).'
     tags: [polity:prc, name:chen-yun, vis:only:prc, name:lu-xun]
   - id: cal.1960-12-08.laos
     when: Dec. 8–9
@@ -1547,6 +1577,7 @@ entries:
   - id: cal.1960-12-08.middle-east
     when: Dec. 8
     date: '1960-12-08'
+    place: dimona
     thread: middle-east-dimona
     c: 'Dimona. Dulles to the NSC: Israel building in the Negev, with French help, a nuclear complex, probably with a reactor able to make weapons-grade plutonium.'
     n: 'FRUS 1958–60, XIII, doc. [177](https://history.state.gov/historicaldocuments/frus1958-60v13/d177). Made public: the London *Daily Express*, Dec. 16, and the *New York Times*, Dec. 19 (Check). To check: [[w.hersh-samson-option]]; [[w.cohen-israel-and-the-bomb]]. Names: Dulles.'
@@ -1721,7 +1752,7 @@ entries:
       c: dab30682
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 174–175: all'
-    tags: [polity:prc, polity:congo, name:lumumba-patrice, name:mobutu-joseph-d]
+    tags: [polity:prc, polity:zr, name:lumumba-patrice, name:mobutu-joseph-d]
   - id: cal.1960-12-08.china-leadership-3
     when: Dec. 8
     date: '1960-12-08'
@@ -1749,7 +1780,7 @@ entries:
       rows:
         - 'via x.1960-12-08.savannakhet-radio-fe-510-b-2: ?'
         - 'w.guan-vietnamese-communists-relations-with 171: 2'
-    tags: [polity:laos, name:souvanna-phouma, name:kouprasith-abhay, name:phoumi-nosavan]
+    tags: [polity:la, name:souvanna-phouma, name:kouprasith-abhay, name:phoumi-nosavan]
     time_zone: Asia/Vientiane
   - id: cal.1960-12-08.vietnam-diplomacy
     when: Dec. 8
@@ -1883,10 +1914,11 @@ entries:
     also: [soviet-union, china-zhou-foreign, china-foreign]
     follows:
       - cal.1960-12-09.soviet-union
+      - cal.1960-12-09.china-leadership-3
     c: Mao, Zhou Enlai, Zhu De, Chen Yun and Deng Xiaoping meet Liu Shaoqi at the airport, back from the conference and a tour of the Soviet Union by way of Irkutsk.{1}
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 9, 1960. [[w.zhou-enlai-nianpu-1949]], II, 378, Dec. 9, 1960 (Zhou at the airport and Mao''s meeting). [[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 9, 1960; 下午); [[w.lengxi-shinian-lunzhan-1956-1966]], 438 (Liu left Irkutsk by air in the afternoon and reached Peking very late; Mao, the Standing Committee, the whole Politburo, the NPC Standing Committee''s chairman and vice-chairmen and the heads of the democratic parties were at the airport); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 499 (Dec. 9, 1960; Liu back in Peking; Mao, Zhu De, Zhou Enlai and others meet him at the airport; that day Mao convenes a meeting and hears Liu''s report on his visit to the USSR and the Moscow conference); [[w.deng-xiaoping-nianpu-1904]], III, 1604 (Dec. 9, 1960; afternoon; Deng, with Mao, Zhou, Zhu De and Chen Yun, meets Liu at the airport; evening (晚), Deng at Mao''s meeting hearing Liu on the conference of the eighty-one parties and his visit to the Soviet Union); [[w.mao-zedong-zhuan]], V, ch. 66 (Dec. 9: Liu Shaoqi back at Peking; Mao, Zhu De, Zhou Enlai and others meet him at the airport). [[w.chen-yi-nianpu]], 847 (Dec. 9, 1960, 6:40 p.m.; Chen Yi at the airport to welcome Liu Shaoqi and the Party and government delegation back from the Soviet Union); [[w.peng-zhen-nianpu-1902]], IV, 83 (Dec. 9, 1960, afternoon; Peng Zhen, with Mao, Zhou Enlai, Zhu De, Chen Yun, Deng Xiaoping, Li Fuchun and others, at the capital airport to meet Liu Shaoqi''s delegation, Li Jingquan, Lu Dingyi, Yang Shangkun and Liu Ningyi on the same plane); [[w.zhu-de-nianpu-xinbian]], III, 1789 (Dec. 9, 1960; Zhu De 朱德, with Mao Zedong 毛泽东, Zhou Enlai 周恩来, Chen Yun 陈云, Deng Xiaoping 邓小平 and others, at the airport to welcome Liu Shaoqi''s 刘少奇 delegation back from the October celebrations, the conference of the parties and the visit to the Soviet Union); [[w.chen-yun-nianpu-xiuding]], III, 58 (afternoon: Chen Yun with Mao, Zhou Enlai, Zhu De and others at the airport to meet Liu Shaoqi''s delegation back from the October Revolution''s forty-third anniversary and the meeting of the eighty-one parties). Liu''s report that evening, at Mao''s meeting, is [[cal.1960-12-09.china-leadership-11]] ([[w.zhou-enlai-nianpu-1949]], II, 378). Made public: 1993. Names: Mao Zedong, Zhou Enlai, Zhu De, Chen Yun, Deng Xiaoping, Liu Shaoqi.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 9, 1960. [[w.zhou-enlai-nianpu-1949]], II, 378, Dec. 9, 1960 (Zhou at the airport and Mao''s meeting). [[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 9, 1960; 下午); [[w.lengxi-shinian-lunzhan-1956-1966]], 438 (Liu left Irkutsk by air in the afternoon and reached Peking very late; Mao, the Standing Committee, the whole Politburo, the NPC Standing Committee''s chairman and vice-chairmen and the heads of the democratic parties were at the airport); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 499 (Dec. 9, 1960; Liu back in Peking; Mao, Zhu De, Zhou Enlai and others meet him at the airport; that day Mao convenes a meeting and hears Liu''s report on his visit to the USSR and the Moscow conference); [[w.deng-xiaoping-nianpu-1904]], III, 1604 (Dec. 9, 1960; afternoon; Deng, with Mao, Zhou, Zhu De and Chen Yun, meets Liu at the airport; evening (晚), Deng at Mao''s meeting hearing Liu on the conference of the eighty-one parties and his visit to the Soviet Union); [[w.mao-zedong-zhuan]], V, ch. 66 (Dec. 9: Liu Shaoqi back at Peking; Mao, Zhu De, Zhou Enlai and others meet him at the airport). [[w.chen-yi-nianpu]], 847 (Dec. 9, 1960, 6:40 p.m.; Chen Yi at the airport to welcome Liu Shaoqi and the Party and government delegation back from the Soviet Union); [[w.peng-zhen-nianpu-1902]], IV, 83 (Dec. 9, 1960, afternoon; Peng Zhen, with Mao, Zhou Enlai, Zhu De, Chen Yun, Deng Xiaoping, Li Fuchun and others, at the capital airport to meet Liu Shaoqi''s delegation, Li Jingquan, Lu Dingyi, Yang Shangkun and Liu Ningyi on the same plane); [[w.zhu-de-nianpu-xinbian]], III, 1789 (Dec. 9, 1960; Zhu De 朱德, with Mao Zedong 毛泽东, Zhou Enlai 周恩来, Chen Yun 陈云, Deng Xiaoping 邓小平 and others, at the airport to welcome Liu Shaoqi''s 刘少奇 delegation back from the October celebrations, the conference of the parties and the visit to the Soviet Union); [[w.chen-yun-nianpu-xiuding]], III, 58 (afternoon: Chen Yun with Mao, Zhou Enlai, Zhu De and others at the airport to meet Liu Shaoqi''s delegation back from the October Revolution''s forty-third anniversary and the meeting of the eighty-one parties). Liu''s report that evening, at Mao''s meeting, is [[cal.1960-12-09.china-leadership-11]] ([[w.zhou-enlai-nianpu-1949]], II, 378). Made public: 1993. The order: after [[cal.1960-12-09.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 378, its order on the page; the two entries'' times agree). Names: Mao Zedong, Zhou Enlai, Zhu De, Chen Yun, Deng Xiaoping, Liu Shaoqi.'
     src:
-      c: 65f0152c
+      c: abf3be7b
       rows:
         - 'w.zedong-mao-zedong-nianpu IV, Dec. 9, 1960: 1'
         - 'w.zhou-enlai-nianpu-1949 II, 378, Dec. 9, 1960: 1'
@@ -1915,7 +1947,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 378: ?'
         - 'w.zhou-enlai-waijiao-huodong 295: 1'
-    tags: [polity:prc, polity:burma, name:zhou-enlai, name:u-nu, vis:only:prc+burma]
+    tags: [polity:prc, polity:bu, name:zhou-enlai, name:u-nu, vis:only:prc+bu]
     time_zone: Asia/Shanghai
   - id: cal.1960-12-09.china-leadership-3
     when: Dec. 9
@@ -1923,8 +1955,10 @@ entries:
     time: 1960-12-09T10:30Z
     thread: china-zhou-foreign
     also: [soviet-union, vietnam-hanoi, china-foreign]
+    follows:
+      - cal.1960-12-09.china-leadership-5
     c: Zhou Enlai receives the Soviet Embassy's chargé, Sudarikov, on the transit through China of fuel and gasoline shipped by the Soviet Union to Vietnam.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 378 (Dec. 9, 1960); [[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 9, 1960; 晚6时30分, 东郊机场). Made public: 1993. Names: Zhou Enlai, Sudarikov.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 378 (Dec. 9, 1960); [[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 9, 1960; 晚6时30分, 东郊机场). Made public: 1993. The order: after [[cal.1960-12-09.china-leadership-5]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 378, its order on the page). Names: Zhou Enlai, Sudarikov.'
     src:
       c: d81fc129
       rows:
@@ -1936,8 +1970,10 @@ entries:
     when: Dec. 9
     date: '1960-12-09'
     thread: china-zhou
+    follows:
+      - cal.1960-12-09.china-leadership-2
     c: Zhou Enlai with Xi Zhongxun, Yang Xiufeng, Zhang Jichun and others on culture and education.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 378 (Dec. 9, 1960). Made public: 1997. Names: Zhou Enlai, Xi Zhongxun, Yang Xiufeng, Zhang Jichun.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 378 (Dec. 9, 1960). Made public: 1997. The order: after [[cal.1960-12-09.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 378, its order on the page). Names: Zhou Enlai, Xi Zhongxun, Yang Xiufeng, Zhang Jichun.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:xi-zhongxun, name:yang-xiufeng, name:zhang-jichun]
   - id: cal.1960-12-09.soviet-union
     when: Dec. 9
@@ -2023,7 +2059,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives the academic delegation of the Japan–China Friendship Association 日中友协, led by "Fudao Yaoyi" 福岛要一.
     n: '[[w.chen-yi-nianpu]], 847. The words: 上午 (847). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    tags: [polity:prc, polity:jp, name:chen-yi]
     time_range:
       - 1960-12-08T22:00Z
       - 1960-12-09T04:00Z
@@ -2034,9 +2070,11 @@ entries:
     date: '1960-12-09'
     thread: china-foreign
     also: [japan]
+    follows:
+      - cal.1960-12-09.china-leadership-12
     c: Chen Yi 陈毅 receives the whole Gunma prefecture peace delegation 日本群马县和平代表团, led by "Shihei Yingui" 石黑寅龟.
-    n: '[[w.chen-yi-nianpu]], 847. See [[cal.1960-12-09.china-leadership-12]]. The words: 上午 (847). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    n: '[[w.chen-yi-nianpu]], 847. The order: after [[cal.1960-12-09.china-leadership-12]], the printed order alone ([[w.chen-yi-nianpu]], 847, its order on the page). See [[cal.1960-12-09.china-leadership-12]]. The words: 上午 (847). Names: Chen Yi.'
+    tags: [polity:prc, polity:jp, name:chen-yi]
     time_range:
       - 1960-12-08T22:00Z
       - 1960-12-09T04:00Z
@@ -2051,7 +2089,7 @@ entries:
     follows:
       - cal.1960-12-09.china-leadership
     c: The Yinian Tang 颐年堂, Zhongnanhai 中南海, Peking. Peng Zhen 彭真 at Mao Zedong's 毛泽东 meeting hearing Liu Shaoqi 刘少奇 on the 81 parties' meeting and the visit to the Soviet Union.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 83; [[w.zhu-de-nianpu-xinbian]], III, 1789 (Dec. 9, 1960, evening; Zhu De 朱德 at the meeting Mao Zedong 毛泽东 calls, hearing Liu Shaoqi 刘少奇 on the visit and the conference; Zhou Enlai, Chen Yun, Deng Xiaoping, Peng Zhen, Li Fuchun, Chen Yi and others there); [[w.chen-yun-nianpu-xiuding]], III, 58 (evening: Chen Yun with Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping and others at the meeting Mao calls to hear Liu on the Moscow meeting and the visit); [[w.zedong-mao-zedong-nianpu]], IV, Dec. 9, 1960 (晚上, the Yinian Tang: Liu reports on the conference and the visit; Peng Zhen among those present). The words: 晚 (IV, 83). [[w.zhou-enlai-nianpu-1949]], II, 378 (Dec. 9, 1960: after the airport, "到毛泽东处开会。会上刘少奇谈赴苏情况"; the meeting and Liu''s report, not Peng Zhen''s presence); [[w.deng-xiaoping-nianpu-1904]], III, 1604 (Dec. 9, 1960: 晚, Deng at the meeting Mao calls, hearing Liu on the conference of the eighty-one parties and the visit to the Soviet Union; not Peng Zhen''s presence). Made public: 2012. Names: Peng Zhen, Mao Zedong, Liu Shaoqi.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 83; [[w.zhu-de-nianpu-xinbian]], III, 1789 (Dec. 9, 1960, evening; Zhu De 朱德 at the meeting Mao Zedong 毛泽东 calls, hearing Liu Shaoqi 刘少奇 on the visit and the conference; Zhou Enlai, Chen Yun, Deng Xiaoping, Peng Zhen, Li Fuchun, Chen Yi and others there); [[w.chen-yun-nianpu-xiuding]], III, 58 (evening: Chen Yun with Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping and others at the meeting Mao calls to hear Liu on the Moscow meeting and the visit); [[w.zedong-mao-zedong-nianpu]], IV, Dec. 9, 1960 (晚上, the Yinian Tang: Liu reports on the conference and the visit; Peng Zhen among those present). The words: 晚 (IV, 83). [[w.zhou-enlai-nianpu-1949]], II, 378 (Dec. 9, 1960: after the airport, "到毛泽东处开会。会上刘少奇谈赴苏情况"; the meeting and Liu''s report, not Peng Zhen''s presence); [[w.deng-xiaoping-nianpu-1904]], III, 1604 (Dec. 9, 1960: 晚, Deng at the meeting Mao calls, hearing Liu on the conference of the eighty-one parties and the visit to the Soviet Union; not Peng Zhen''s presence). Made public: [[w.zhou-enlai-nianpu-1949]], II, 378 (1997; marking not seen). Names: Peng Zhen, Mao Zedong, Liu Shaoqi.'
     src:
       c: d1b8b581
       rows:
@@ -2088,7 +2126,7 @@ entries:
     also: [china-leadership]
     c: First report that a Cambodian delegation under Sihanouk will visit China.
     n: '[[w.guan-vietnamese-communists-relations-with]], 172. Names: Sihanouk.'
-    tags: [polity:cambodia, polity:prc, name:norodom-sihanouk, ok:fields-place]
+    tags: [polity:kh, polity:prc, name:norodom-sihanouk, ok:fields-place]
   - id: cal.1960-12-09.china-leadership-15
     when: Dec. 9
     date: '1960-12-09'
@@ -2141,14 +2179,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [cuba, latin-america, china-foreign]
+    follows:
+      - cal.1960-12-10.china-leadership-2
     c: 'Zhou Enlai receives Cuba''s Ambassador, Oscar Pino Santos, and his wife: peoples press to be free of poverty and backwardness, no easy thing, long to do;{1} to be free of colonial control needs full economic independence, without which there is no full independence.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 378 (Dec. 10, 1960); [[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 10, 1960; 下午3时15分, 中南海西花厅). Made public: 1993. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 378 (Dec. 10, 1960); [[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 10, 1960; 下午3时15分, 中南海西花厅). Made public: 1993. The order: after [[cal.1960-12-10.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 295, its order on the page). Names: Zhou Enlai.'
     src:
       c: 5b49590a
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 378: ?'
         - 'w.zhou-enlai-waijiao-huodong 295: 1'
-    tags: [polity:prc, polity:cuba, name:zhou-enlai, vis:only:prc+cuba]
+    tags: [polity:prc, polity:cu, name:zhou-enlai, vis:only:prc+cu]
     time_zone: Asia/Shanghai
   - id: cal.1960-12-10.china-leadership-2
     when: Dec. 10
@@ -2162,7 +2202,7 @@ entries:
       c: 94179a77
       rows:
         - 'w.zhou-enlai-waijiao-huodong 295: all'
-    tags: [polity:prc, polity:afghanistan, name:zhou-enlai]
+    tags: [polity:prc, polity:af, name:zhou-enlai]
     time_range:
       - 1960-12-10T04:00Z
       - 1960-12-10T10:00Z
@@ -2395,8 +2435,10 @@ entries:
     time: 1960-12-12T14:10Z
     place: peking
     thread: china-economy
+    follows:
+      - cal.1960-12-12.china-leadership
     c: The Yinian Tang, evening.{1} The Politburo Standing Committee (Mao, Liu Shaoqi, Chen Yun, Deng Xiaoping; Peng Zhen attending) hears Zhou Enlai and Li Fuchun on the 1961 plan.{2}
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 12, 1960. [[w.zhou-enlai-nianpu-1949]], II, 379, Dec. 12, 1960 (Zhou''s report on the 1961 plan). [[w.deng-xiaoping-nianpu-1904]], III, 1605 (Dec. 12, 1960; evening; Deng at Mao''s Standing Committee hearing Zhou and Li Fuchun on the 1961 plan); [[w.peng-zhen-nianpu-1902]], IV, 83 (Dec. 12, 1960, 10:10 p.m. to 1 a.m.; Peng Zhen sits in at Mao''s Standing Committee hearing Zhou Enlai and Li Fuchun on the 1961 plan); [[w.chen-yun-nianpu-xiuding]], III, 58 (evening: Chen Yun at the Standing Committee hearing Zhou Enlai and Li Fuchun on the 1961 plan; the meeting runs to 1 a.m.). Made public: 1997. Names: Mao Zedong, Liu Shaoqi, Chen Yun, Deng Xiaoping, Peng Zhen, Zhou Enlai, Li Fuchun.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 12, 1960. [[w.zhou-enlai-nianpu-1949]], II, 379, Dec. 12, 1960 (Zhou''s report on the 1961 plan). [[w.deng-xiaoping-nianpu-1904]], III, 1605 (Dec. 12, 1960; evening; Deng at Mao''s Standing Committee hearing Zhou and Li Fuchun on the 1961 plan); [[w.peng-zhen-nianpu-1902]], IV, 83 (Dec. 12, 1960, 10:10 p.m. to 1 a.m.; Peng Zhen sits in at Mao''s Standing Committee hearing Zhou Enlai and Li Fuchun on the 1961 plan); [[w.chen-yun-nianpu-xiuding]], III, 58 (evening: Chen Yun at the Standing Committee hearing Zhou Enlai and Li Fuchun on the 1961 plan; the meeting runs to 1 a.m.). Made public: 1997. The order: after [[cal.1960-12-12.china-leadership]], the printed order alone ([[w.chen-yun-nianpu-xiuding]], III, 57, 58). Names: Mao Zedong, Liu Shaoqi, Chen Yun, Deng Xiaoping, Peng Zhen, Zhou Enlai, Li Fuchun.'
     src:
       c: e96509f8
       rows:
@@ -2442,13 +2484,15 @@ entries:
       c: f5ec5938
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 175: all'
-    tags: [polity:prc, polity:cambodia]
+    tags: [polity:prc, polity:kh]
   - id: cal.1960-12-12.china-leadership-6
     when: Dec. 12
     date: '1960-12-12'
     thread: china-mao
+    follows:
+      - cal.1960-12-12.china-leadership
     c: 'Mao 毛泽东 to Yang Shangkun 杨尚昆: send the provincial, city and regional committees by telegram Yao Yilin''s 姚依林 account of Nov. 12 of the conference on food substitutes; a month old, but still of use. The account: the delegates find Tan Zhenlin''s 谭震林 report clear on the line for food substitutes; nutrition, not only quantity; much zeal; bodies, labor and training to be set up; the peasants'' view of fungi to be changed.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 438–439 (Dec. 12, 1960; Mao''s comment of Dec. 12; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Yao Yilin, deputy director of the State Council''s Finance and Trade Office and Minister of Commerce, "Report on the food substitutes conference", Nov. 12, 1960 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 438 n.2). Names: Mao Zedong, Yang Shangkun, Yao Yilin, Tan Zhenlin.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 438–439 (Dec. 12, 1960; Mao''s comment of Dec. 12; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). The order: after [[cal.1960-12-12.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XV, 436–437, 438–439). To check: Yao Yilin, deputy director of the State Council''s Finance and Trade Office and Minister of Commerce, "Report on the food substitutes conference", Nov. 12, 1960 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 438 n.2). Names: Mao Zedong, Yang Shangkun, Yao Yilin, Tan Zhenlin.'
     src:
       c: 6ec028f6
       rows:
@@ -2479,7 +2523,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 at the exchange of the instruments of ratification of the treaty of friendship and mutual nonaggression of the PRC and Afghanistan of Aug. 26, 1960.
     n: '[[w.chen-yi-nianpu]], 847. See [[cal.1960-08-26.china-leadership-5]]. Names: Chen Yi.'
-    tags: [polity:prc, polity:afghanistan, name:chen-yi]
+    tags: [polity:prc, polity:af, name:chen-yi]
   - id: cal.1960-12-12.china-leadership-9
     when: Dec. 12
     date: '1960-12-12'
@@ -2627,14 +2671,17 @@ entries:
     date: '1960-12-13'
     thread: china-zhou-foreign
     also: [africa-algeria-morocco, china-foreign]
+    follows:
+      - cal.1960-12-13.china-leadership
+      - cal.1960-12-13.china-leadership-3
     c: Zhou Enlai answers Ferhat Abbas's cable, protesting French atrocities in Algeria after the mass anti-French demonstrations in the French-held areas when de Gaulle came to promote his plebiscite.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 379 (Dec. 13, 1960); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 175 (Dec. 13, 1960; Zhou''s reply by cable to the appeal of Ferhat Abbas, protesting the French colonialists'' mass killing of Algerians in Algiers and other cities). Made public: 1997. Names: Zhou Enlai, Ferhat Abbas.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 379 (Dec. 13, 1960); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 175 (Dec. 13, 1960; Zhou''s reply by cable to the appeal of Ferhat Abbas, protesting the French colonialists'' mass killing of Algerians in Algiers and other cities). Made public: 1997. The order: after [[cal.1960-12-13.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 379, its order on the page). The order: after [[cal.1960-12-13.china-leadership-3]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 175, its order on the page). Names: Zhou Enlai, Ferhat Abbas.'
     src:
       c: 143b1fdd
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 379: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 175: 1'
-    tags: [polity:prc, polity:algeria, name:zhou-enlai, name:abbas-ferhat, vis:only:prc+algeria]
+    tags: [polity:prc, polity:dz, name:zhou-enlai, name:abbas-ferhat, vis:only:prc+dz]
   - id: cal.1960-12-13.china-leadership-3
     when: Dec. 13
     date: '1960-12-13'
@@ -2647,7 +2694,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 175: all'
         - 'w.chen-yi-nianpu 847: ?'
-    tags: [polity:prc, polity:poland, polity:frg, name:chen-yi]
+    tags: [polity:prc, polity:pl, polity:de, name:chen-yi]
   - id: cal.1960-12-13.china-leadership-4
     when: Dec. 13
     date: '1960-12-13'
@@ -2861,32 +2908,40 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 175: all'
         - 'w.guan-vietnamese-communists-relations-with 174: ?'
-    tags: [polity:prc, polity:laos, polity:us, polity:thailand]
+    tags: [polity:prc, polity:la, polity:us, polity:th]
   - id: cal.1960-12-14.china-2
     when: Dec. 14
     date: '1960-12-14'
     thread: china
     also: [africa-algeria-morocco]
+    follows:
+      - cal.1960-12-14.china
     c: 'The Chinese government issues a statement backing the Algerian people''s patriotic struggle: it condemns the French colonialists'' aggression and their recent massacres of Algerians, and firmly backs the Algerian people''s just struggle against French aggression for national independence.'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 176 (Dec. 14, 1960).'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 176 (Dec. 14, 1960). The order: after [[cal.1960-12-14.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 175, 176).'
     src:
       c: cc9ce957
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 176: all'
-    tags: [polity:prc, polity:algeria, polity:fr]
+    tags: [polity:prc, polity:dz, polity:fr]
   - id: cal.1960-12-14.china-leadership
     when: Dec. 14
     date: '1960-12-14'
     thread: china-foreign
     also: [japan]
-    c: 'Chen Yi receives the delegation of the All-Japan Farmers'' Union Federation, led by "Qimu Zhongyi" 齐木重一. Chen: the Japanese people''s great struggle against the U.S.–Japan military alliance treaty has world significance; the Japanese and Chinese peoples are brothers, with no reason for hostility, and should cooperate closely in the struggle against the United States.'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 176 (Dec. 14, 1960); [[w.chen-yi-nianpu]], 847 (Dec. 14, 1960, evening; the delegation of the All-Japan Farmers'' Union Federation, led by 齐木重一). Made public: 2001. Names: Chen Yi. Check: the delegation''s head is 齐木重一 in the book; no Latin form is settled.'
+    follows:
+      - cal.1960-12-14.china
+      - cal.1960-12-14.china-2
+    c: 'Chen Yi receives the delegation of the All-Japan Farmers'' Union Federation, led by "Qimu Zhongyi" 齐木重一.{2} Chen: the Japanese people''s great struggle against the U.S.–Japan military alliance treaty has world significance; the Japanese and Chinese peoples are brothers, with no reason for hostility, and should cooperate closely in the struggle against the United States.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 176 (Dec. 14, 1960); [[w.chen-yi-nianpu]], 847 (Dec. 14, 1960, evening; the delegation of the All-Japan Farmers'' Union Federation, led by 齐木重一). Made public: [[w.chen-yi-nianpu]], 847 (1995; copyright page seen: no 内部 mark). The order: after [[cal.1960-12-14.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 175, 176). The order: after [[cal.1960-12-14.china-2]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 176, its order on the page). Names: Chen Yi. Check: the delegation''s head is 齐木重一 in the book; no Latin form is settled.'
     src:
       c: 90463b77
       rows:
-        - 'w.zhonghua-renmin-gongheguo-waijiao-2001 176: all'
-        - 'w.chen-yi-nianpu 847: ?'
-    tags: [polity:prc, polity:japan, polity:us, name:chen-yi, vis:only:prc+japan]
+        - 'w.zhonghua-renmin-gongheguo-waijiao-2001 176: 2, 3'
+        - 'w.chen-yi-nianpu 847: 2'
+    tags: [polity:prc, polity:jp, polity:us, name:chen-yi, vis:only:prc+jp]
     time_range:
       - 1960-12-14T11:00Z
       - 1960-12-14T14:00Z
@@ -2897,20 +2952,23 @@ entries:
     date: '1960-12-14'
     thread: china
     also: [africa]
+    follows:
+      - cal.1960-12-14.china
+      - cal.1960-12-14.china-leadership
     c: China and Somalia establish diplomatic relations. Shermarke, the Somali Prime Minister, cables Zhou Enlai that the Somali Republic agrees to the Chinese government's proposal and hopes that ambassador-level representatives will be exchanged soon.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 176 (Dec. 14, 1960). See [[cal.1960-11-28.china]]. Names: Zhou Enlai.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 176 (Dec. 14, 1960). The order: after [[cal.1960-12-14.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 175, 176). The order: after [[cal.1960-12-14.china-leadership]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 176, its order on the page). See [[cal.1960-11-28.china]]. Names: Zhou Enlai.'
     src:
       c: 54c49e9f
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 176: all'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai, name:abdirascid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke]
   - id: cal.1960-12-14.china-leadership-2
     when: Dec. 14
     date: '1960-12-14'
     thread: china-mao
     also: [china-army]
     c: 'Mao 毛泽东 to Liu Shaoqi 刘少奇, Zhu De 朱德, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and Peng Zhen 彭真: the Military Commission''s resolution on political and ideological work in the army, revised by a small group of Chen Boda 陈伯达 and Tian Jiaying 田家英, the changes agreed by Luo Ruiqing 罗瑞卿, Xiao Hua 萧华 and Liu Zhijian 刘志坚; to be read in about ten days and given to Yang Shangkun 杨尚昆 to print for the Party, government, army and mass systems, the army first. He revises the corrected draft again: leading cadres to study Mao''s works and the classics of Marx, Engels, Lenin and Stalin for their spirit; the militia''s composition to be pure, under reliable Party cadres.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 432–435 (Dec. 14, 1960; Mao''s note of Dec. 14 and his revisions and addition that day; printed from the manuscript and his revised copy); [[w.teiwes-tragedy-of-lin-biao]], 190 (Lin sends Mao the draft; Mao, pleased, has Tian Jiaying, Luo Ruiqing and Xiao Hua polish it, and adds that all units carry it out and report yearly; undated there). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Enlarged meeting of the Central Military Commission (Peking, Sept. 14–Oct. 20, 1960), "Resolution on strengthening political and ideological work in the army" (draft), Oct. 20, 1960, submitted to the Center Oct. 27 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 434 n.3); [[w.yao-luo-ruiqing]], 210–212 (cited by [[w.teiwes-tragedy-of-lin-biao]], 190 n.50). See [[cal.1960-12-11.china-leadership]]. Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Deng Xiaoping, Peng Zhen, Chen Boda, Tian Jiaying, Luo Ruiqing, Xiao Hua, Liu Zhijian, Yang Shangkun.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 432–435 (Dec. 14, 1960; Mao''s note of Dec. 14 and his revisions and addition that day; printed from the manuscript and his revised copy); [[w.teiwes-tragedy-of-lin-biao]], 190 (Lin sends Mao the draft; Mao, pleased, has Tian Jiaying, Luo Ruiqing and Xiao Hua polish it, and adds that all units carry it out and report yearly; undated there). Made public: [[w.yao-luo-ruiqing]], 210–212 (1991; marking not seen; cited by [[w.teiwes-tragedy-of-lin-biao]], 190 n.50); the text of Mao''s note and revisions, 2023 ([[w.jianguo-yilai-mao-zedong]], XV, 432–435, the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Enlarged meeting of the Central Military Commission (Peking, Sept. 14–Oct. 20, 1960), "Resolution on strengthening political and ideological work in the army" (draft), Oct. 20, 1960, submitted to the Center Oct. 27 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 434 n.3); [[w.yao-luo-ruiqing]], 210–212 (cited by [[w.teiwes-tragedy-of-lin-biao]], 190 n.50). See [[cal.1960-12-11.china-leadership]]. Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Deng Xiaoping, Peng Zhen, Chen Boda, Tian Jiaying, Luo Ruiqing, Xiao Hua, Liu Zhijian, Yang Shangkun. Check: whether [[w.yao-luo-ruiqing]], 210–212 names Mao''s note or revisions; if not, Made public: abroad, [[w.teiwes-tragedy-of-lin-biao]], 190 (1996); in China, 2023.'
     src:
       c: 905c5161
       rows:
@@ -2962,7 +3020,7 @@ entries:
     thread: laos
     c: 'Nehru, by message to the co-chairmen of the Geneva conference: the International Commission in Laos to be reactivated.'
     n: '[[w.guan-vietnamese-communists-relations-with]], 174. To check: [[w.office-documents-relating-to-british]], 154–155 (cited by [[w.guan-vietnamese-communists-relations-with]], 174 n.97). Names: Nehru.'
-    tags: [polity:india, name:nehru-jawaharlal, ok:fields-place]
+    tags: [polity:in, name:nehru-jawaharlal, ok:fields-place]
   - id: cal.1960-12-14.china-leadership-6
     when: Dec. 14
     date: '1960-12-14'
@@ -3059,8 +3117,10 @@ entries:
     place: peking
     thread: china-liu
     also: [china-zhou-foreign, china-foreign]
+    follows:
+      - cal.1960-12-15.china-leadership-6
     c: Liu Shaoqi, Zhou Enlai, Zhu De and Dong Biwu meet Prince Sihanouk, on a state visit to China.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 379 (Dec. 15, 1960); [[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 15, 1960; 上午, 北京车站); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 499 (Dec. 15, 1960; Liu meets Sihanouk, head of state, with Penn Nouth, vice-chairman of the Supreme Council of the Throne and the prime minister, and Nhiek Tioulong, first deputy prime minister); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 176–177 (Dec. 15–26, 1960; Prince Sihanouk, head of state, visits on the invitation of Liu and Zhou; Mao, Liu, Zhu De and Zhou receive him and his party); [[w.chen-yi-nianpu]], 848 (Dec. 15, 1960, afternoon; Chen Yi present when Liu Shaoqi meets Sihanouk and at the talks after); [[w.peng-zhen-nianpu-1902]], IV, 84 (Dec. 15, 1960, morning, at the Peking station; Peng Zhen, with Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai and others, meets Prince Sihanouk; in the afternoon with them meets the prince and his party); [[w.guan-vietnamese-communists-relations-with]], 172–173 (the state visit, Dec. 14–26, at the invitation of Liu Shaoqi and Zhou Enlai, his third since February 1956, to sign a treaty of friendship and nonaggression; talks with Liu Dec. 15, cordial); [[w.zhu-de-nianpu-xinbian]], III, 1789 (Dec. 15, 1960; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Dong Biwu 董必武 and others, at the railway station to welcome Prince Norodom Sihanouk 诺罗敦·西哈努克, Cambodia''s head of state, and meets him). To check: BBC, Summary of World Broadcasts (Far East), December 1960 (Sihanouk''s visit to China) (cited by [[w.guan-vietnamese-communists-relations-with]], 172 n.89a). Names: Zhou Enlai, Liu Shaoqi, Zhu De, Dong Biwu, Sihanouk.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 379 (Dec. 15, 1960); [[w.zhou-enlai-waijiao-huodong]], 295 (Dec. 15, 1960; 上午, 北京车站); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 499 (Dec. 15, 1960; Liu meets Sihanouk, head of state, with Penn Nouth, vice-chairman of the Supreme Council of the Throne and the prime minister, and Nhiek Tioulong, first deputy prime minister); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 176–177 (Dec. 15–26, 1960; Prince Sihanouk, head of state, visits on the invitation of Liu and Zhou; Mao, Liu, Zhu De and Zhou receive him and his party); [[w.chen-yi-nianpu]], 848 (Dec. 15, 1960, afternoon; Chen Yi present when Liu Shaoqi meets Sihanouk and at the talks after); [[w.peng-zhen-nianpu-1902]], IV, 84 (Dec. 15, 1960, morning, at the Peking station; Peng Zhen, with Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai and others, meets Prince Sihanouk; in the afternoon with them meets the prince and his party); [[w.guan-vietnamese-communists-relations-with]], 172–173 (the state visit, Dec. 14–26, at the invitation of Liu Shaoqi and Zhou Enlai, his third since February 1956, to sign a treaty of friendship and nonaggression; talks with Liu Dec. 15, cordial); [[w.zhu-de-nianpu-xinbian]], III, 1789 (Dec. 15, 1960; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Dong Biwu 董必武 and others, at the railway station to welcome Prince Norodom Sihanouk 诺罗敦·西哈努克, Cambodia''s head of state, and meets him). The order: after [[cal.1960-12-15.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 847–848, 848). To check: BBC, Summary of World Broadcasts (Far East), December 1960 (Sihanouk''s visit to China) (cited by [[w.guan-vietnamese-communists-relations-with]], 172 n.89a). Names: Zhou Enlai, Liu Shaoqi, Zhu De, Dong Biwu, Sihanouk.'
     src:
       c: cac69f82
       rows:
@@ -3072,7 +3132,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 84: ?'
         - 'w.guan-vietnamese-communists-relations-with 172–173: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1789: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:liu-shaoqi, name:zhu-de, name:dong-biwu, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:liu-shaoqi, name:zhu-de, name:dong-biwu, name:norodom-sihanouk]
     time_range:
       - 1960-12-14T22:00Z
       - 1960-12-15T04:00Z
@@ -3091,7 +3151,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 296: all'
         - 'w.chen-yi-nianpu 848: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk, name:deng-yingchao]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk, name:deng-yingchao]
     time_range:
       - 1960-12-15T11:00Z
       - 1960-12-15T14:00Z
@@ -3110,7 +3170,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 177: all'
         - 'w.guan-vietnamese-communists-relations-with 173: all'
-    tags: [polity:prc, polity:indonesia, name:huang-chen]
+    tags: [polity:prc, polity:id, name:huang-chen]
   - id: cal.1960-12-15.china-leadership-3
     when: Dec. 15
     date: '1960-12-15'
@@ -3159,7 +3219,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 at the station to welcome Prince Norodom Sihanouk, Cambodia's head of state, Penn Nouth 宾努, vice-chairman of the Supreme Council of the Throne, Pho Proeung 福·波伦, Prime Minister, and Nhiek Tioulong 涅·刁隆, First Deputy Prime Minister.
     n: '[[w.chen-yi-nianpu]], 847–848. The words: 上午 (847–848). Names: Chen Yi, Sihanouk, Penn Nouth, Pho Proeung.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk, name:penn-nouth, name:pho-proeung]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk, name:penn-nouth, name:pho-proeung]
     time_range:
       - 1960-12-14T22:00Z
       - 1960-12-15T04:00Z
@@ -3314,8 +3374,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1960-12-16.china
     c: 'Zhou Enlai''s talk with Sihanouk: added equipment for the four projects already aided, a concrete agreement for the steel and machinery works, technical help for the railway and survey of its line;{1} Zhou asks about Cambodian farming, to decide whom to send to help and advise.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 380 (Dec. 16, 1960); [[w.zhou-enlai-waijiao-huodong]], 296 (Dec. 16, 1960; 下午3时, 中南海西花厅); [[w.chen-yi-nianpu]], 848 (Dec. 16, 1960, afternoon; Chen Yi in the talks of Zhou Enlai and Sihanouk); [[w.guan-vietnamese-communists-relations-with]], 173 (the afternoon). Made public: 1993. Names: Zhou Enlai, Sihanouk.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 380 (Dec. 16, 1960); [[w.zhou-enlai-waijiao-huodong]], 296 (Dec. 16, 1960; 下午3时, 中南海西花厅); [[w.chen-yi-nianpu]], 848 (Dec. 16, 1960, afternoon; Chen Yi in the talks of Zhou Enlai and Sihanouk); [[w.guan-vietnamese-communists-relations-with]], 173 (the afternoon). Made public: 1993. The order: after [[cal.1960-12-16.china]], the printed order alone ([[w.chen-yi-nianpu]], 848, its order on the page). Names: Zhou Enlai, Sihanouk.'
     src:
       c: d7a62bbe
       rows:
@@ -3323,7 +3385,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 296: 1'
         - 'w.chen-yi-nianpu 848: ?'
         - 'w.guan-vietnamese-communists-relations-with 173: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk, vis:only:prc+cambodia]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk, vis:only:prc+kh]
     time_zone: Asia/Shanghai
   - id: cal.1960-12-16.china-leadership-3
     when: Dec. 16
@@ -3331,15 +3393,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1960-12-16.china
     c: Zhou Enlai takes the Cambodian guests through the Military Museum.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 380 (Dec. 16, 1960); [[w.zhou-enlai-waijiao-huodong]], 296 (Dec. 17, 1960; 上午, 军事博物馆、农业展览馆); [[w.chen-yi-nianpu]], 848 (Dec. 16, 1960, toward evening (傍晚); Chen Yi with Zhou Enlai takes Sihanouk and the other guests round the Military Museum). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 380 (Dec. 16, 1960); [[w.zhou-enlai-waijiao-huodong]], 296 (Dec. 17, 1960; 上午, 军事博物馆、农业展览馆); [[w.chen-yi-nianpu]], 848 (Dec. 16, 1960, toward evening (傍晚); Chen Yi with Zhou Enlai takes Sihanouk and the other guests round the Military Museum). The order: after [[cal.1960-12-16.china]], the printed order alone ([[w.chen-yi-nianpu]], 848, its order on the page). Names: Zhou Enlai.'
     src:
       c: f69372ca
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 380: ?'
         - 'w.zhou-enlai-waijiao-huodong 296: 1'
         - 'w.chen-yi-nianpu 848: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai]
+    tags: [polity:prc, polity:kh, name:zhou-enlai]
     variants:
       - unit: '1'
         witness: w.zhou-enlai-waijiao-huodong
@@ -3378,7 +3442,7 @@ entries:
       c: a1c4e2a4
       rows:
         - 'w.zhou-enlai-waijiao-huodong 296: all'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:liu-shaoqi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:liu-shaoqi, name:norodom-sihanouk]
     time_range:
       - 1960-12-16T11:00Z
       - 1960-12-16T14:00Z
@@ -3396,7 +3460,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 176: all'
         - 'w.chen-yi-nianpu 848: ?'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai, name:chen-yi, name:abdirascid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:chen-yi, name:abdirascid-ali-shermarke]
   - id: cal.1960-12-16.china-leadership-7
     when: Dec. 16
     date: '1960-12-16'
@@ -3462,7 +3526,7 @@ entries:
       c: 0dc8f2f1
       rows:
         - 'https://digitalarchive.umd.edu/document/120870: all'
-    tags: [name:norodom-sihanouk, name:mao-zedong, polity:drv, polity:cambodia, vis:only:cambodia+drv, vis:from:prc:1960-12-17, ok:fields-place]
+    tags: [name:norodom-sihanouk, name:mao-zedong, polity:drv, polity:kh, vis:only:kh+drv, vis:from:prc:1960-12-17, ok:fields-place]
     time_range:
       - 1960-12-16T14:00Z
       - 1960-12-16T16:00Z
@@ -3479,7 +3543,7 @@ entries:
       c: '32127442'
       rows:
         - 'https://digitalarchive.umd.edu/document/120870: all'
-    tags: [name:norodom-sihanouk, name:mao-zedong, polity:fr, polity:cambodia, polity:laos, vis:only:fr+cambodia, vis:from:prc:1960-12-17, ok:fields-place]
+    tags: [name:norodom-sihanouk, name:mao-zedong, polity:fr, polity:kh, polity:la, vis:only:fr+kh, vis:from:prc:1960-12-17, ok:fields-place]
     time_range:
       - 1960-12-16T14:00Z
       - 1960-12-16T16:00Z
@@ -3491,8 +3555,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-liu, china-foreign]
+    follows:
+      - cal.1960-12-16.china
     c: Peking 北京. Peng Zhen 彭真, with Dong Biwu 董必武, Zhu De 朱德, Zhou Enlai 周恩来, Chen Yi 陈毅 and others, at Liu Shaoqi's 刘少奇 banquet welcoming Prince Norodom Sihanouk 诺罗敦·西哈努克.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 84; [[w.chen-yi-nianpu]], 848 (Dec. 16, 1960, 7:30 p.m.; Liu Shaoqi''s banquet, the banquet hall of the Great Hall of the People). The words: 晚 (IV, 84). Names: Peng Zhen, Dong Biwu, Zhu De, Zhou Enlai, Chen Yi, Liu Shaoqi, Sihanouk.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 84; [[w.chen-yi-nianpu]], 848 (Dec. 16, 1960, 7:30 p.m.; Liu Shaoqi''s banquet, the banquet hall of the Great Hall of the People). The words: 晚 (IV, 84). The order: after [[cal.1960-12-16.china]], the printed order alone ([[w.chen-yi-nianpu]], 848, its order on the page). Names: Peng Zhen, Dong Biwu, Zhu De, Zhou Enlai, Chen Yi, Liu Shaoqi, Sihanouk.'
     src:
       c: 3ba6e4c4
       rows:
@@ -3554,8 +3620,11 @@ entries:
     place: peking
     thread: china-mao-foreign
     also: [laos, vietnam-diplomacy, china-foreign]
+    follows:
+      - cal.1960-12-17.china-leadership-9
+      - cal.1960-12-17.china-leadership-5
     c: 'The Qinzheng Hall.{1} Mao receives Prince Sihanouk, Cambodia''s head of state, his wife and Penn Nouth, Prime Minister, at dinner;{2} Liu Shaoqi, Zhu De, Zhou Enlai, Peng Zhen, Chen Yi and others present.{3} In his absence Laos has changed: Phoumi, backed by America, its guns and officers, has taken most of Vientiane; Laos now America''s question, not Britain''s or France''s.{4} Per the Chinese record, Mao passes on Hồ Chí Minh''s greetings, his invitation to visit the DRV and his request for diplomatic relations; Sihanouk cannot go now, returning to Phnom Penh Dec. 26, and keeps no relations with a divided country, offering consulates instead, as in New Delhi.{5}'
-    n: '"[Memorandum of Chairman Mao''s Conversation with Sihanouk on 17 December 1960](https://digitalarchive.umd.edu/document/120870)" (Dec. 17, 1960), PRC FMA 106-00274-01, 1–7, obtained by Yiming Feng, trans. Jake Tompkins, Wilson Center Digital Archive. [[w.zedong-mao-zedong-nianpu]], IV, Dec. 17, 1960. [[w.zhou-enlai-nianpu-1949]], II, 380, Dec. 17, 1960 (Zhou present). [[w.zhou-enlai-waijiao-huodong]], 296 (Dec. 17, 1960; 下午5时, 中南海勤政殿, with Deng Yingchao); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 499 (Dec. 17, 1960; Liu, with Mao, Zhu De and Zhou Enlai, meets Sihanouk); [[w.chen-yi-nianpu]], 848 (Dec. 17, 1960, afternoon, the Qinzheng Hall; Chen Yi present when Mao receives Sihanouk and his wife); [[w.peng-zhen-nianpu-1902]], IV, 84 (Dec. 17, 1960, afternoon; Peng Zhen accompanies Mao, Liu Shaoqi, Zhu De, Zhou Enlai and others in meeting the prince in the Qinzheng Hall); [[w.guan-vietnamese-communists-relations-with]], 173. The words: "Time: 17 December 1960, 5:00pm / Location: Zhongnanhai Government Reception Hall" (the record''s heading). Made public: 1993. Names: Mao Zedong, Sihanouk, Penn Nouth, Phoumi, Liu Shaoqi, Zhu De, Zhou Enlai, Peng Zhen, Chen Yi, Hồ Chí Minh.'
+    n: '"[Memorandum of Chairman Mao''s Conversation with Sihanouk on 17 December 1960](https://digitalarchive.umd.edu/document/120870)" (Dec. 17, 1960), PRC FMA 106-00274-01, 1–7, obtained by Yiming Feng, trans. Jake Tompkins, Wilson Center Digital Archive. [[w.zedong-mao-zedong-nianpu]], IV, Dec. 17, 1960. [[w.zhou-enlai-nianpu-1949]], II, 380, Dec. 17, 1960 (Zhou present). [[w.zhou-enlai-waijiao-huodong]], 296 (Dec. 17, 1960; 下午5时, 中南海勤政殿, with Deng Yingchao); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 499 (Dec. 17, 1960; Liu, with Mao, Zhu De and Zhou Enlai, meets Sihanouk); [[w.chen-yi-nianpu]], 848 (Dec. 17, 1960, afternoon, the Qinzheng Hall; Chen Yi present when Mao receives Sihanouk and his wife); [[w.peng-zhen-nianpu-1902]], IV, 84 (Dec. 17, 1960, afternoon; Peng Zhen accompanies Mao, Liu Shaoqi, Zhu De, Zhou Enlai and others in meeting the prince in the Qinzheng Hall); [[w.guan-vietnamese-communists-relations-with]], 173. The words: "Time: 17 December 1960, 5:00pm / Location: Zhongnanhai Government Reception Hall" (the record''s heading). Made public: 1993. The order: after [[cal.1960-12-17.china-leadership-9]], the printed order alone ([[w.chen-yi-nianpu]], 848, its order on the page). The order: after [[cal.1960-12-17.china-leadership-5]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 380, its order on the page). Names: Mao Zedong, Sihanouk, Penn Nouth, Phoumi, Liu Shaoqi, Zhu De, Zhou Enlai, Peng Zhen, Chen Yi, Hồ Chí Minh.'
     src:
       c: 61de3a4f
       rows:
@@ -3567,7 +3636,7 @@ entries:
         - 'w.chen-yi-nianpu 848: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 84: ?'
         - 'w.guan-vietnamese-communists-relations-with 173: 1, 2, 3, 4, 5'
-    tags: [polity:prc, polity:cambodia, name:mao-zedong, name:norodom-sihanouk, name:phoumi-nosavan, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:peng-zhen, name:chen-yi, name:penn-nouth, vis:only:prc+cambodia, name:ho-chi-minh, polity:drv]
+    tags: [polity:prc, polity:kh, name:mao-zedong, name:norodom-sihanouk, name:phoumi-nosavan, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:peng-zhen, name:chen-yi, name:penn-nouth, vis:only:prc+kh, name:ho-chi-minh, polity:drv]
     time_zone: Asia/Shanghai
   - id: cal.1960-12-17.china-leadership-2
     when: Dec. 17
@@ -3582,22 +3651,26 @@ entries:
     date: '1960-12-17'
     thread: china-zhou-foreign
     also: [foreign-aid, china-foreign]
+    follows:
+      - cal.1960-12-17.china-leadership-2
     c: Zhou Enlai with Luo Ruiqing, Wei Guoqing, Ji Pengfei and Yang Chengwu on foreign aid.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 380 (Dec. 17, 1960). Made public: 1997. Names: Zhou Enlai, Luo Ruiqing, Ji Pengfei, Wei Guoqing, Yang Chengwu.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 380 (Dec. 17, 1960). Made public: 1997. The order: after [[cal.1960-12-17.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 380, its order on the page). Names: Zhou Enlai, Luo Ruiqing, Ji Pengfei, Wei Guoqing, Yang Chengwu.'
     tags: [polity:prc, name:zhou-enlai, name:luo-ruiqing, name:ji-pengfei, vis:only:prc, name:wei-guoqing, name:yang-chengwu]
   - id: cal.1960-12-17.china-leadership-4
     when: Dec. 17
     date: '1960-12-17'
     thread: china-zhou-foreign
     also: [congo, china-foreign]
+    follows:
+      - cal.1960-12-17.china-leadership
     c: 'Zhou Enlai answers Gizenga, Deputy Premier, on his cable of the 13th: China continues to support the legitimate Congo government headed by Premier Lumumba and the Congolese people, and firmly opposes American imperialist aggression and interference in the Congo.{1}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 380 (Dec. 17, 1960); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 177 (Dec. 17, 1960; Zhou''s cable reply to Deputy Premier Gizenga: China will go on backing the legitimate Congolese government of Lumumba and Gizenga, the anti-colonial Congolese people, and oppose U.S. aggression and interference). Made public: 1997. Names: Zhou Enlai, Gizenga, Lumumba.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 380 (Dec. 17, 1960); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 177 (Dec. 17, 1960; Zhou''s cable reply to Deputy Premier Gizenga: China will go on backing the legitimate Congolese government of Lumumba and Gizenga, the anti-colonial Congolese people, and oppose U.S. aggression and interference). Made public: 1997. The order: after [[cal.1960-12-17.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 380, its order on the page). Names: Zhou Enlai, Gizenga, Lumumba.'
     src:
       c: 44cce0bf
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 380: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 177: 1'
-    tags: [polity:prc, polity:congo, name:zhou-enlai, name:gizenga-antoine, name:lumumba-patrice, vis:only:prc+congo]
+    tags: [polity:prc, polity:zr, name:zhou-enlai, name:gizenga-antoine, name:lumumba-patrice, vis:only:prc+zr]
   - id: cal.1960-12-17.china-leadership-6
     when: Dec. 17
     date: '1960-12-17'
@@ -3611,7 +3684,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 296: all'
         - 'w.chen-yi-nianpu 848: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
     time_range:
       - 1960-12-17T11:00Z
       - 1960-12-17T14:00Z
@@ -3654,7 +3727,7 @@ entries:
     thread: china-foreign
     c: The Peking Institute of Physical Culture 北京体育学院. Chen Yi 陈毅 and his wife with Sihanouk; a demonstration game of a Cambodian youth basketball team and Chinese students.
     n: '[[w.chen-yi-nianpu]], 848. See [[cal.1960-12-15.china-leadership-6]]. The words: 下午 (848). Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_range:
       - 1960-12-17T04:00Z
       - 1960-12-17T10:00Z
@@ -3690,7 +3763,7 @@ entries:
         - 'w.chen-yi-nianpu 848: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 84: ?'
         - 'w.guan-vietnamese-communists-relations-with 173: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
     time_range:
       - 1960-12-18T11:00Z
       - 1960-12-18T14:00Z
@@ -3701,8 +3774,10 @@ entries:
     date: '1960-12-18'
     thread: china-zhou
     also: [economy, china-economy]
+    follows:
+      - cal.1960-12-18.china-leadership
     c: Zhou Enlai with the secretaries in charge of industry of each great region and of eleven provinces, Liaoning and Heilongjiang among them, on the plan.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 380 (Dec. 18, 1960). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 380 (Dec. 18, 1960). Made public: 1997. The order: after [[cal.1960-12-18.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 380, its order on the page). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1960-12-18.china-leadership-3
     when: Dec. 18
@@ -3779,8 +3854,10 @@ entries:
     time: 1960-12-19T13:50Z
     place: peking
     thread: china-mao
+    follows:
+      - cal.1960-12-19.china-leadership-5
     c: 'The Yinian Tang.{1} The enlarged Standing Committee, Mao presiding, on the 1961 plan: Liu Shaoqi, Zhou Enlai, Chen Yun, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, Li Xiannian, Tan Zhenlin, Lu Dingyi, Bo Yibo, Luo Ruiqing.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 19, 1960. [[w.zhou-enlai-nianpu-1949]], II, 380, Dec. 19, 1960 (Zhou present). [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 499 (Dec. 19, 1960; Liu attends the meeting Mao convenes on the national economic plan); [[w.deng-xiaoping-nianpu-1904]], III, 1605 (Dec. 19, 1960; evening; Deng at Mao''s enlarged Standing Committee on the 1961 plan (the page''s "12月1日", between the 17th and the 22nd)); [[w.peng-zhen-nianpu-1902]], IV, 85 (Dec. 19, 1960, 9:50 p.m. to 2 a.m., the Yinian Tang; Peng Zhen at Mao''s enlarged Standing Committee on the 1961 plan); [[w.chen-yun-nianpu-xiuding]], III, 59 (evening: Chen Yun at the enlarged Standing Committee on the 1961 plan). Made public: 1996. Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Chen Yun, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, Li Xiannian, Tan Zhenlin, Lu Dingyi, Bo Yibo, Luo Ruiqing.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 19, 1960. [[w.zhou-enlai-nianpu-1949]], II, 380, Dec. 19, 1960 (Zhou present). [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 499 (Dec. 19, 1960; Liu attends the meeting Mao convenes on the national economic plan); [[w.deng-xiaoping-nianpu-1904]], III, 1605 (Dec. 19, 1960; evening; Deng at Mao''s enlarged Standing Committee on the 1961 plan (the page''s "12月1日", between the 17th and the 22nd)); [[w.peng-zhen-nianpu-1902]], IV, 85 (Dec. 19, 1960, 9:50 p.m. to 2 a.m., the Yinian Tang; Peng Zhen at Mao''s enlarged Standing Committee on the 1961 plan); [[w.chen-yun-nianpu-xiuding]], III, 59 (evening: Chen Yun at the enlarged Standing Committee on the 1961 plan). Made public: 1996. The order: after [[cal.1960-12-19.china-leadership-5]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 85, its order on the page). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Chen Yun, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, Li Xiannian, Tan Zhenlin, Lu Dingyi, Bo Yibo, Luo Ruiqing.'
     src:
       c: a2199794
       rows:
@@ -3810,7 +3887,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 177: 2, 3'
         - 'w.chen-yi-nianpu 848–849: 3'
         - 'w.zhu-de-nianpu-xinbian III, 1789: 4'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:liu-shaoqi, name:norodom-sihanouk, name:pho-proeung, name:chen-yi, name:nhiek-tioulong, name:zhu-de]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:liu-shaoqi, name:norodom-sihanouk, name:pho-proeung, name:chen-yi, name:nhiek-tioulong, name:zhu-de]
     time_zone: Asia/Shanghai
   - id: cal.1960-12-19.china-leadership-4
     when: Dec. 19
@@ -3828,7 +3905,7 @@ entries:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 499: 2'
         - 'w.chen-yi-nianpu 849: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 84–85: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai]
+    tags: [polity:prc, polity:kh, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1960-12-19.china-leadership-5
     when: Dec. 19
@@ -3844,7 +3921,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 296: all'
         - 'w.chen-yi-nianpu 849: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 85: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
     time_range:
       - 1960-12-19T11:00Z
       - 1960-12-19T14:00Z
@@ -3857,7 +3934,7 @@ entries:
     also: [china-foreign]
     c: Liu Shaoqi talks with Prince Norodom Sihanouk, Cambodia's head of state.
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 499 (Dec. 19, 1960); [[w.chen-yi-nianpu]], 848 (Dec. 19, 1960, afternoon; Chen Yi in the talks); [[w.peng-zhen-nianpu-1902]], IV, 84 (Dec. 19, 1960, afternoon; Peng Zhen takes part in Liu Shaoqi''s talks with Sihanouk). Names: Liu Shaoqi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:liu-shaoqi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:liu-shaoqi, name:norodom-sihanouk]
     time_range:
       - 1960-12-19T04:00Z
       - 1960-12-19T06:00Z
@@ -3875,7 +3952,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 177–178: 1, 2'
         - 'https://digitalarchive.umd.edu/document/120871: 2'
-    tags: [polity:prc, polity:laos, polity:drv, polity:us]
+    tags: [polity:prc, polity:la, polity:drv, polity:us]
     time_range:
       - 1960-12-19T11:00Z
       - 1960-12-19T14:00Z
@@ -3898,12 +3975,13 @@ entries:
     date: '1960-12-19'
     thread: laos
     c: 'British embassy in Vientiane to the Foreign Office: American officials there find no evidence of direct North Vietnamese intervention in the battle for Vientiane; evidence of Thai support, troops and supplies for the attack, from as early as Dec. 9.'
-    n: '[[w.guan-vietnamese-communists-relations-with]], 172. Made public: 1997. To check: FO 371/152375, DF 1015/990, 19 December 1960, from Vientiane to Foreign Office (Secret) (cited by [[w.guan-vietnamese-communists-relations-with]], 172 n.87).'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 172 & n.87. Made public: 1997. To check: FO 371/152375, DF 1015/990, 19 December 1960, from Vientiane to Foreign Office (Secret) (cited by [[w.guan-vietnamese-communists-relations-with]], 172 n.87).'
     src:
       c: e955a035
       rows:
         - 'via x.1960-12-19.fo-152375-df-1015-990: ?'
-    tags: [polity:uk, polity:us, polity:thailand, vis:only:uk, ok:fields-place]
+        - 'w.guan-vietnamese-communists-relations-with 172 & n.87: all'
+    tags: [polity:uk, polity:us, polity:th, vis:only:uk, ok:fields-place]
   - id: cal.1960-12-19.china-leadership-8
     when: Dec. 19
     date: '1960-12-19'
@@ -3982,7 +4060,7 @@ entries:
         - 'https://digitalarchive.umd.edu/document/120871: 2'
         - 'w.chen-yi-nianpu 849: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 85: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:chen-yi, name:norodom-sihanouk, vis:only:prc+cambodia, name:khrushchev-nikita-s, polity:drv]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:chen-yi, name:norodom-sihanouk, vis:only:prc+kh, name:khrushchev-nikita-s, polity:drv]
     time_range:
       - 1960-12-19T22:00Z
       - 1960-12-20T04:00Z
@@ -3993,7 +4071,7 @@ entries:
     date: '1960-12-20'
     thread: china-famine
     c: 'Zhang Chunsheng 張春生, deputy head of Shandong''s 山東 grain department, speaks at the Ministry of Grain''s symposium on livelihood arrangements of 15 northern provinces: grain is in and shared out across the province. By his department''s account the year''s income was 5.482 billion jin, among it 500 million of army grain from the Center, 100 million seed, 200 million from East China, 4.26 billion levy and 422 million in store at the end of June; outlay 5.47 billion.'
-    n: '[[w.yang-jisheng-mubei]], I, 446. Made public: 2008. To check: *Bulletin of the Ministry of Grain''s conference of the grain bureau chiefs of 15 provinces* 糧食部15省糧食廳長會議簡報, Dec. 20, 1960 (cited by [[w.yang-jisheng-mubei]], I, 446 n.16).'
+    n: '[[w.yang-jisheng-mubei]], I, 446. Made public: [[w.yang-jisheng-mubei]], I, 446 (2008). Printed for internal circulation: *Bulletin of the Ministry of Grain''s conference of the grain bureau chiefs of 15 provinces* 糧食部15省糧食廳長會議簡報, Dec. 20, 1960 (the conference''s bulletin of that day; cited by [[w.yang-jisheng-mubei]], I, 446 n.16). To check: *Bulletin of the Ministry of Grain''s conference of the grain bureau chiefs of 15 provinces* 糧食部15省糧食廳長會議簡報, Dec. 20, 1960 (cited by [[w.yang-jisheng-mubei]], I, 446 n.16).'
     src:
       c: edf37aab
       rows:
@@ -4133,7 +4211,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 381: ?'
         - 'w.zhou-enlai-waijiao-huodong 297: 1'
         - 'w.chen-yi-nianpu 849: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk, name:sun-yat-sen]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk, name:sun-yat-sen]
     time_zone: Asia/Shanghai
   - id: cal.1960-12-21.china-leadership-2
     when: Dec. 21
@@ -4148,7 +4226,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 297: all'
         - 'w.chen-yi-nianpu 849: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
     time_range:
       - 1960-12-21T11:00Z
       - 1960-12-21T14:00Z
@@ -4171,7 +4249,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 297: all'
         - 'w.chen-yi-nianpu 849: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:chen-yi, name:norodom-sihanouk]
     time_range:
       - 1960-12-21T11:00Z
       - 1960-12-21T14:00Z
@@ -4302,7 +4380,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 381: ?'
         - 'w.zhou-enlai-waijiao-huodong 297: 1'
         - 'w.chen-yi-nianpu 849: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
     time_zone: Asia/Shanghai
   - id: cal.1960-12-22.china-leadership-2
     when: Dec. 22
@@ -4317,7 +4395,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 297: all'
         - 'w.chen-yi-nianpu 849–850: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk, name:zhou-jianren]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk, name:zhou-jianren]
     time_range:
       - 1960-12-22T11:00Z
       - 1960-12-22T14:00Z
@@ -4330,7 +4408,7 @@ entries:
     also: [china-foreign]
     c: Liu Shaoqi receives Tim Buck, general secretary of the Communist Party of Canada, and his wife.
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 500 (Dec. 22, 1960). Names: Liu Shaoqi.'
-    tags: [polity:prc, polity:canada, name:liu-shaoqi]
+    tags: [polity:prc, polity:ca, name:liu-shaoqi]
   - id: cal.1960-12-22.china-leadership-4
     when: Dec. 22
     date: '1960-12-22'
@@ -4424,8 +4502,10 @@ entries:
     when: Dec. 22
     date: '1960-12-22'
     thread: china-propaganda
+    follows:
+      - cal.1960-12-22.china-leadership-8
     c: 'Chen Yun 陈云, by letter to Zhou Yang 周扬, deputy head of the Propaganda Department 中共中央宣传部 and vice-chairman of the All-China Federation of Literary and Art Circles 全国文联, sends a list of the long pingtan 评弹 pieces: 56 traditional pieces from before 1949, 75 new ones on history or from classical novels and plays, and 25 on new people and new things, which draw far smaller houses, the work on them too short, the storytellers strangers to such people, and the pieces too solemn; he proposes that the Federation bring new writers into the work.'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 59–60. Made public: 1997 ([[w.chen-yun-tongzhi-guanyu-1997]], where the nianpu says it is printed). To check: [[w.chen-yun-tongzhi-guanyu-1997]]; [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition, which may print it earlier). Names: Chen Yun, Zhou Yang.'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 59–60. Made public: [[w.chen-yun-tongzhi-guanyu-1997]] (1997; marking not seen), where the nianpu says it is printed. The order: after [[cal.1960-12-22.china-leadership-8]], the printed order alone ([[w.chen-yun-nianpu-xiuding]], III, 59, 59–60, its order on the pages). To check: [[w.chen-yun-tongzhi-guanyu-1997]]; [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition). Names: Chen Yun, Zhou Yang. Check: whether the 1983 edition prints it; if so, Made public: [[w.chen-yun-tongzhi-guanyu]] (1983; marking not seen).'
     tags: [polity:prc, name:chen-yun, vis:only:prc, name:zhou-yang]
   - id: cal.1960-12-23.foreign-aid
     when: Dec. 23
@@ -4500,7 +4580,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 297: all'
         - 'w.chen-yi-nianpu 850: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
     time_range:
       - 1960-12-23T04:00Z
       - 1960-12-23T06:00Z
@@ -4512,14 +4592,16 @@ entries:
     place: hangzhou
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1960-12-23.china-leadership-2
     c: Hangzhou, the Hangzhou Hotel. Zhou Enlai accepts, for the Chinese government and people, the gifts of the Cambodian government and people brought by Sihanouk.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 297–98 (Dec. 23, 1960; 下午); [[w.chen-yi-nianpu]], 850 (Dec. 23, 1960, afternoon, the Hangzhou Hotel; Chen Yi at the presentation of the Cambodian gifts; Sihanouk''s gift of $50,000 to China''s welfare bodies received by Chen Yi to pass on). Names: Zhou Enlai, Sihanouk.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 297–98 (Dec. 23, 1960; 下午); [[w.chen-yi-nianpu]], 850 (Dec. 23, 1960, afternoon, the Hangzhou Hotel; Chen Yi at the presentation of the Cambodian gifts; Sihanouk''s gift of $50,000 to China''s welfare bodies received by Chen Yi to pass on). The order: after [[cal.1960-12-23.china-leadership-2]], the printed order alone ([[w.chen-yi-nianpu]], 850, its order on the page). The order: after [[cal.1960-12-23.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 297–98, its order on the page). Names: Zhou Enlai, Sihanouk.'
     src:
       c: 9d623551
       rows:
         - 'w.zhou-enlai-waijiao-huodong 297–98: all'
         - 'w.chen-yi-nianpu 850: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk]
     time_range:
       - 1960-12-23T04:00Z
       - 1960-12-23T10:00Z
@@ -4544,8 +4626,10 @@ entries:
     date: '1960-12-23'
     thread: china-famine
     also: [china-mao]
+    follows:
+      - cal.1960-12-23.china-leadership-4
     c: 'Mao 毛泽东: Tan Zhenlin''s 谭震林 report of Dec. 12 on grain to be printed for those at the coming Central Work Conference, to study and discuss whether it is fit; he titles it ''The grain situation and the planned use of grain''. Tan: the year''s output about 370 billion jin, 320 to 330 billion into the granaries; rations very low in the villages, city sales and exports cannot be cut more; eat less for three months to avoid grain troubles in spring; next year a tight-then-loose plan, rations of one jin of rice a head a day and 0.75 jin of wheat and coarse grain, city sales 4.2 billion jin a month.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 445–446 (Dec. 23, 1960; Mao''s comment of Dec. 23, written on the report; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Tan Zhenlin, report of Dec. 12, 1960 to Mao Zedong and the Politburo Standing Committee on the grain situation (titled by Mao "The grain situation and the planned use of grain") (cited by [[w.jianguo-yilai-mao-zedong]], XV, 445 n.1). Names: Mao Zedong, Tan Zhenlin.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 445–446 (Dec. 23, 1960; Mao''s comment of Dec. 23, written on the report; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). The order: after [[cal.1960-12-23.china-leadership-4]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XV, 442–444, 445–446). To check: Tan Zhenlin, report of Dec. 12, 1960 to Mao Zedong and the Politburo Standing Committee on the grain situation (titled by Mao "The grain situation and the planned use of grain") (cited by [[w.jianguo-yilai-mao-zedong]], XV, 445 n.1). Names: Mao Zedong, Tan Zhenlin.'
     src:
       c: acd5b4a4
       rows:
@@ -4594,7 +4678,7 @@ entries:
     also: [china-foreign]
     c: Hangzhou 杭州. Chen Yi 陈毅 with Zhou Enlai 周恩来, Zhou Jianren 周建人, Wu Xian 吴宪 and Wang Youping 王幼平, Ambassador to Cambodia, takes Sihanouk round the city and to the Eryue production team of the West Lake people's commune.
     n: '[[w.chen-yi-nianpu]], 850. See [[cal.1960-12-20.china-leadership]]. The words: 上午 (850). Names: Chen Yi, Zhou Enlai, Sihanouk, Zhou Jianren, Wang Youping.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:zhou-enlai, name:norodom-sihanouk, name:wang-youping, name:zhou-jianren]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:zhou-enlai, name:norodom-sihanouk, name:wang-youping, name:zhou-jianren]
     time_range:
       - 1960-12-22T22:00Z
       - 1960-12-23T04:00Z
@@ -4634,8 +4718,11 @@ entries:
     place: peking
     thread: china-twelve-articles
     also: [china-moscow-1960, china-famine, china-economy]
+    follows:
+      - cal.1960-12-24.china-leadership-3
+      - cal.1960-12-24.china-leadership-12
     c: 'Peking.{1} The Central Work Conference opens (to Jan. 13, 1961): the rectification of the communes and the "five winds," the 1961 plan, the report on the Moscow conference.Its minutes add to the Twelve Articles: rectification at the bad communes first;{2} whatever was levelled and transferred paid back in kind, 2.5 billion yuan from the state for it;{3} the grain purchase price raised, not the sale price;{4} private plots from 5 to 7 percent;{5} pigs chiefly private;{6} side lines and rural fairs allowed.{7} Chen Yun speaks on the way through the difficulties, from his three months'' inquiry. The conference also sets a billion yuan to raise the grain purchase price and raises the prices of oil-seed, pigs, poultry and eggs. Mao: socialist construction not to be rushed, half a century; 1961 a year of seeking truth from facts. The Center puts Chen Yun at the head of a small group on grain prices.{8} Peng Zhen attends.{9} Zhu De attends.{10}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 24, 1960 (the entry for Dec. 24, 1960–Jan. 13, 1961). [[w.zhou-enlai-nianpu-1949]], II, 381–82, Dec. 24, 1960 (the conference, Dec. 24 to Jan. 13, 1961, and its summary). [[w.macfarquhar-origins-of-the-cultural]], III, 12–13 (the conference and its decisions: procurement prices, compensation, private plots); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 500 (Dec. 24, 1960–Jan. 13, 1961; Liu attends the Central Work Conference: the 1961 national economic plan; the "Summary of the discussion on rectifying the style and the communes in the countryside and some policies on cadres"; every commune team in 1961 to take the Center''s Twelve Articles as its guide, check and correct the "communist wind", exaggeration, blind command, cadres'' privilege and coercive command, and settle the accounts for levelled and transferred goods; Mao urges a great wind of investigation and study; the conference prepares the Ninth Plenum); [[w.jianguo-yilai-mao-zedong]], XV, 444 (note 4: the Central Work Conference at Peking, Dec. 24, 1960–Jan. 13, 1961; the place and the dates only); [[w.yang-jisheng-mubei]], II, 1172 (the Central Work Conference, Dec. 24 to Jan. 13, 1961, takes up the movement of the international communists, the rectification of the rural communes and the correction of the five winds, and the 1961 plan); [[w.deng-xiaoping-nianpu-1904]], III, 1606–1607 (Dec. 24, 1960–Jan. 13, 1961; Deng attends; in preparation for the Ninth Plenum; the summary on rural rectification; all communes in 1961 to rectify by the Center''s twelve articles (footnote 1: the urgent directive letter of Nov. 3, 1960), the "five winds" corrected, transfers repaid; Mao: "man-made disaster", errors owned, half a century, 1961 a year of seeking truth from facts); [[w.yang-jisheng-tiandi-fanfu]], I, 81 (Dec. 24, 1960 to Jan. 13, 1961, on the rectification of the communes and the correction of the "five winds"); [[w.peng-zhen-nianpu-1902]], IV, 86 (Dec. 24, 1960–Jan. 13, 1961; Peng Zhen attends; the 1961 plan; the summary on rectifying the communes and certain policies; in 1961 every commune and brigade to rectify on the key link of the twelve articles, the "five winds" (communism, exaggeration, blind command, cadre privilege, coercion) corrected, the "levelling and transfers" (so the page''s note) reckoned and repaid; Mao: a wave of investigation, 1961 a year of seeking truth from facts); [[w.zhu-de-nianpu-xinbian]], III, 1790 (Dec. 24, 1960–Jan. 13, 1961; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 in Peking 北京, on the 1961 plan, the trials of rectifying the communes in the past two months, the spread of the rectification and the carrying out of the Center''s emergency directive letter); [[w.chen-yun-nianpu-xiuding]], III, 60–61 (Chen Yun at the Central Work Conference, Dec. 24–Jan. 13; he speaks on the ways through the difficulties from his three months'' inquiry; a billion yuan for higher grain purchase prices, oil-seed, pig, poultry and egg prices raised, 2.5 billion yuan for compensation, private plots from 5 to 7 percent of the land, rural fairs freed; Mao: socialist construction not to be rushed, half a century; 1961 a year of seeking truth from facts; Dec. 24, pigs "raised publicly and privately, chiefly privately"); [[w.chen-yun-nianpu-xiuding]], III, 60–61; [[w.peng-zhen-nianpu-1902]], IV, 86; [[w.zhu-de-nianpu-xinbian]], III, 1790. Made public: 1996. To check: [[w.zhonggong-dangshi-dashi-nianbiao]], 310 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.13a); [[w.huainian-mao-zedong-tongzhi]], 216 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.13b); [[w.weizhong-zhonghua-renmin-gongheguo-jingji]], 287–89 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.13c); [[w.zhonghua-renmin-gongheguo-guomin]], 161 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 13 n.14b); [[w.zhonghua-renmin-gongheguo-shangye]], 210 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 13 n.14c); [[w.biji-tao-zhu]], 354 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 13 n.15d). Names: Mao Zedong, Chen Yun, Peng Zhen, Zhu De.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 24, 1960 (the entry for Dec. 24, 1960–Jan. 13, 1961). [[w.zhou-enlai-nianpu-1949]], II, 381–82, Dec. 24, 1960 (the conference, Dec. 24 to Jan. 13, 1961, and its summary). [[w.macfarquhar-origins-of-the-cultural]], III, 12–13 (the conference and its decisions: procurement prices, compensation, private plots); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 500 (Dec. 24, 1960–Jan. 13, 1961; Liu attends the Central Work Conference: the 1961 national economic plan; the "Summary of the discussion on rectifying the style and the communes in the countryside and some policies on cadres"; every commune team in 1961 to take the Center''s Twelve Articles as its guide, check and correct the "communist wind", exaggeration, blind command, cadres'' privilege and coercive command, and settle the accounts for levelled and transferred goods; Mao urges a great wind of investigation and study; the conference prepares the Ninth Plenum); [[w.jianguo-yilai-mao-zedong]], XV, 444 (note 4: the Central Work Conference at Peking, Dec. 24, 1960–Jan. 13, 1961; the place and the dates only); [[w.yang-jisheng-mubei]], II, 1172 (the Central Work Conference, Dec. 24 to Jan. 13, 1961, takes up the movement of the international communists, the rectification of the rural communes and the correction of the five winds, and the 1961 plan); [[w.deng-xiaoping-nianpu-1904]], III, 1606–1607 (Dec. 24, 1960–Jan. 13, 1961; Deng attends; in preparation for the Ninth Plenum; the summary on rural rectification; all communes in 1961 to rectify by the Center''s twelve articles (footnote 1: the urgent directive letter of Nov. 3, 1960), the "five winds" corrected, transfers repaid; Mao: "man-made disaster", errors owned, half a century, 1961 a year of seeking truth from facts); [[w.yang-jisheng-tiandi-fanfu]], I, 81 (Dec. 24, 1960 to Jan. 13, 1961, on the rectification of the communes and the correction of the "five winds"); [[w.peng-zhen-nianpu-1902]], IV, 86 (Dec. 24, 1960–Jan. 13, 1961; Peng Zhen attends; the 1961 plan; the summary on rectifying the communes and certain policies; in 1961 every commune and brigade to rectify on the key link of the twelve articles, the "five winds" (communism, exaggeration, blind command, cadre privilege, coercion) corrected, the "levelling and transfers" (so the page''s note) reckoned and repaid; Mao: a wave of investigation, 1961 a year of seeking truth from facts); [[w.zhu-de-nianpu-xinbian]], III, 1790 (Dec. 24, 1960–Jan. 13, 1961; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 in Peking 北京, on the 1961 plan, the trials of rectifying the communes in the past two months, the spread of the rectification and the carrying out of the Center''s emergency directive letter); [[w.chen-yun-nianpu-xiuding]], III, 60–61 (Chen Yun at the Central Work Conference, Dec. 24–Jan. 13; he speaks on the ways through the difficulties from his three months'' inquiry; a billion yuan for higher grain purchase prices, oil-seed, pig, poultry and egg prices raised, 2.5 billion yuan for compensation, private plots from 5 to 7 percent of the land, rural fairs freed; Mao: socialist construction not to be rushed, half a century; 1961 a year of seeking truth from facts; Dec. 24, pigs "raised publicly and privately, chiefly privately"); [[w.chen-yun-nianpu-xiuding]], III, 60–61; [[w.peng-zhen-nianpu-1902]], IV, 86; [[w.zhu-de-nianpu-xinbian]], III, 1790. Made public: [[w.huainian-mao-zedong-tongzhi]], 216 (1980; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.13b). Printed for internal circulation: [[w.weizhong-zhonghua-renmin-gongheguo-jingji]], 287–89 (1984; marked 内部发行 on its copyright page; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.13c). The order: after [[cal.1960-12-24.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 381, 381–82, its order on the pages). The order: after [[cal.1960-12-24.china-leadership-12]], the printed order alone ([[w.chen-yun-nianpu-xiuding]], III, 60, 60–61, its order on the pages). To check: [[w.zhonggong-dangshi-dashi-nianbiao]], 310 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.13a); [[w.huainian-mao-zedong-tongzhi]], 216 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.13b); [[w.weizhong-zhonghua-renmin-gongheguo-jingji]], 287–89 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.13c); [[w.zhonghua-renmin-gongheguo-guomin]], 161 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 13 n.14b); [[w.zhonghua-renmin-gongheguo-shangye]], 210 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 13 n.14c); [[w.biji-tao-zhu]], 354 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 13 n.15d). Names: Mao Zedong, Chen Yun, Peng Zhen, Zhu De.'
     src:
       c: f0bc0ca9
       rows:
@@ -4675,8 +4762,10 @@ entries:
     when: Dec. 24
     date: '1960-12-24'
     thread: china-zhou
+    follows:
+      - cal.1960-12-24.china-leadership-2
     c: 'Zhou Enlai signs the State Council''s order on conscription for 1960: 50,000 men from young men of 18 to 21, the task reduced or lifted in badly stricken areas.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 381 (Dec. 24, 1960). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 381 (Dec. 24, 1960). The order: after [[cal.1960-12-24.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 381, its order on the page). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai]
   - id: cal.1960-12-24.china-leadership-5
     when: Dec. 24
@@ -4691,7 +4780,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 298: all'
         - 'w.chen-yi-nianpu 850: ?'
-    tags: [polity:prc, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk, name:chen-yi]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk, name:chen-yi]
     time_range:
       - 1960-12-23T22:00Z
       - 1960-12-24T04:00Z
@@ -4708,7 +4797,7 @@ entries:
       c: 7c178278
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 178: all'
-    tags: [polity:prc, polity:cuba, polity:ecuador, name:mao-zedong, vis:only:prc+cuba+ecuador]
+    tags: [polity:prc, polity:cu, polity:ec, name:mao-zedong, vis:only:prc+cu+ec]
   - id: cal.1960-12-24.china-leadership-7
     when: Dec. 24
     date: '1960-12-24'
@@ -4781,11 +4870,12 @@ entries:
     thread: china-foreign
     also: [laos]
     c: 'British embassy in Peking to the Foreign Office: the Chinese press follows Laos closely but gives it no particular prominence.'
-    n: '[[w.guan-vietnamese-communists-relations-with]], 173. Made public: 1997. To check: FO 371/152379, DF 1015/1049, 24 December 1960, from Beijing to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 173 n.93).'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 173 & n.93. Made public: 1997. To check: FO 371/152379, DF 1015/1049, 24 December 1960, from Beijing to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 173 n.93).'
     src:
       c: 0898a768
       rows:
         - 'via x.1960-12-24.fo-152379-df-1015-1049: ?'
+        - 'w.guan-vietnamese-communists-relations-with 173 & n.93: all'
     tags: [polity:uk, polity:prc, vis:only:uk, ok:fields-place]
   - id: cal.1960-12-24.vietnam-diplomacy
     when: Dec. 24
@@ -4800,14 +4890,16 @@ entries:
     date: '1960-12-24'
     thread: china-propaganda
     c: 'Chen Yun 陈云 talks with the heads of the Chinese Quyi Workers'' Association 中国曲艺工作者协会 on writing new pieces: a famous storyteller with a new piece draws less than a young one with an old piece, so the fault is the new pieces'' art; quyi has stressed politics and slighted entertainment; every piece the storytellers play to be recorded live and transcribed word for word.'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 60. Made public: 1997 ([[w.chen-yun-tongzhi-guanyu-1997]], where the nianpu says it is printed). To check: [[w.chen-yun-tongzhi-guanyu-1997]]; [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition, which may print it earlier). Names: Chen Yun.'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 60. Made public: [[w.chen-yun-tongzhi-guanyu-1997]] (1997; marking not seen), where the nianpu says it is printed. To check: [[w.chen-yun-tongzhi-guanyu-1997]]; [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition). Names: Chen Yun. Check: whether the 1983 edition prints it; if so, Made public: [[w.chen-yun-tongzhi-guanyu]] (1983; marking not seen).'
     tags: [polity:prc, name:chen-yun, vis:only:prc]
   - id: cal.1960-12-24.china-leadership-12
     when: Dec. 24
     date: '1960-12-24'
     thread: china-economy
+    follows:
+      - cal.1960-12-24.china-leadership-11
     c: Chen Yun 陈云 talks with Peng Tao 彭涛 and Wang Daohan 汪道涵 on making plant for the fertilizer works.
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 60. The words: 晚 (60). Made public: 2015. Names: Chen Yun, Peng Tao.'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 60. The words: 晚 (60). Made public: 2015. The order: after [[cal.1960-12-24.china-leadership-11]], the printed order alone ([[w.chen-yun-nianpu-xiuding]], III, 60, its order on the page). Names: Chen Yun, Peng Tao.'
     tags: [polity:prc, name:chen-yun, vis:only:prc, name:peng-tao]
     time_range:
       - 1960-12-24T11:00Z
@@ -4837,8 +4929,10 @@ entries:
     when: Dec. 25
     date: '1960-12-25'
     thread: china-mao
+    follows:
+      - cal.1960-12-25.china-leadership-2
     c: 'Mao 毛泽东 inscribes for Yang Ying 杨颖, deputy section chief in the Liaoning 辽宁 Public Security Department: ''Seek truth from facts; work hard to serve the people.'''
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 452 (Dec. 25, 1960; inscription; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). Names: Mao Zedong, Yang Ying. Check: when, where and whether the inscription was shown or reported at the time.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 452 (Dec. 25, 1960; inscription; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). The order: after [[cal.1960-12-25.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XV, 449–451, 452). Names: Mao Zedong, Yang Ying. Check: when, where and whether the inscription was shown or reported at the time.'
     src:
       c: 897faeec
       rows:
@@ -4864,7 +4958,7 @@ entries:
     thread: china-foreign
     c: Guangzhou 广州. Chen Yi 陈毅 takes Sihanouk to the Chinese export commodities exhibition hall on the Pearl River 珠江.
     n: '[[w.chen-yi-nianpu]], 850. See [[cal.1960-12-20.china-leadership]]. The words: 上午 (850). Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_range:
       - 1960-12-24T22:00Z
       - 1960-12-25T04:00Z
@@ -4877,7 +4971,7 @@ entries:
     thread: china-foreign
     c: Guangzhou 广州. Chen Yi 陈毅 at the farewell banquet of Chen Yu 陈郁, Governor of Guangdong 广东, for Sihanouk, his wife and the Cambodian guests; praises Cambodia's independence and its refusal to bow to force.
     n: '[[w.chen-yi-nianpu]], 850. See [[cal.1960-12-20.china-leadership]]. The words: 晚上 (850). Names: Chen Yi, Sihanouk, Chen Yu.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk, name:chen-yu]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk, name:chen-yu]
     time_range:
       - 1960-12-25T11:00Z
       - 1960-12-25T14:00Z
@@ -4888,9 +4982,11 @@ entries:
     date: '1960-12-25'
     place: canton
     thread: china-foreign
+    follows:
+      - cal.1960-12-25.china-leadership-6
     c: Guangzhou 广州, the Guangzhou Guesthouse 广州宾馆. Sihanouk confers on Chen Yi 陈毅 Cambodia's highest honor, the Royal Cross; Chen Yi replies.
-    n: '[[w.chen-yi-nianpu]], 850. See [[cal.1960-12-20.china-leadership]]. The words: 晚上 (850). Names: Sihanouk, Chen Yi.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    n: '[[w.chen-yi-nianpu]], 850. The order: after [[cal.1960-12-25.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 850, its order on the page). See [[cal.1960-12-20.china-leadership]]. The words: 晚上 (850). Names: Sihanouk, Chen Yi.'
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_range:
       - 1960-12-25T11:00Z
       - 1960-12-25T14:00Z
@@ -4983,7 +5079,7 @@ entries:
     thread: china-foreign
     c: Guangzhou 广州. Chen Yi 陈毅 at the airport to see Sihanouk and his party off for home.
     n: '[[w.chen-yi-nianpu]], 850. See [[cal.1960-12-20.china-leadership]]. The words: 上午 (850). Names: Chen Yi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk]
     time_range:
       - 1960-12-25T22:00Z
       - 1960-12-26T04:00Z
@@ -4995,7 +5091,7 @@ entries:
     place: canton
     thread: china-foreign
     also: [comecon]
-    c: Guangzhou 广州. Chen Yi 陈毅 receives the consuls at Guangzhou, *Kaobeike* 考贝克 of Czechoslovakia and *Weigaociji* 维高茨基 of Poland, and the vice-consuls of the Vietnamese consulate-general, "Chen Wentong" 陈文通 and "Huang Qingmei" 黄青梅.
+    c: Guangzhou 广州. Chen Yi 陈毅 receives the consuls at Guangzhou, "Kaobeike" 考贝克 of Czechoslovakia and "Weigaociji" 维高茨基 of Poland, and the vice-consuls of the Vietnamese consulate-general, "Chen Wentong" 陈文通 and "Huang Qingmei" 黄青梅.
     n: '[[w.chen-yi-nianpu]], 850. The words: 下午 (850). Names: Chen Yi.'
     tags: [polity:prc, name:chen-yi]
     time_range:
@@ -5009,11 +5105,12 @@ entries:
     thread: china-foreign
     also: [laos]
     c: 'British embassy in Peking to the Foreign Office: the Chinese follow Laos closely, but to the year''s end Laos not on the papers'' front pages.'
-    n: '[[w.guan-vietnamese-communists-relations-with]], 170. Made public: 1997. To check: FO 371/152379, DF 1015/1053, 26 December 1960, from Beijing to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 170 n.71).'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 170 & n.71. Made public: 1997. To check: FO 371/152379, DF 1015/1053, 26 December 1960, from Beijing to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 170 n.71).'
     src:
       c: 897f4734
       rows:
         - 'via x.1960-12-26.fo-152379-df-1015-1053: ?'
+        - 'w.guan-vietnamese-communists-relations-with 170 & n.71: all'
     tags: [polity:uk, polity:prc, vis:only:uk, ok:fields-place]
   - id: cal.1960-12-26.china-leadership-9
     when: Dec. 26
@@ -5175,7 +5272,7 @@ entries:
       c: 09d36e22
       rows:
         - 'via x.1960-12-27.ncna-fe-526-b-3: ?'
-    tags: [polity:cambodia, name:norodom-sihanouk, ok:fields-place]
+    tags: [polity:kh, name:norodom-sihanouk, ok:fields-place]
   - id: cal.1960-12-27.china-leadership-5
     when: Dec. 27
     date: '1960-12-27'
@@ -5267,33 +5364,38 @@ entries:
       c: aef2814d
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 178: all'
-    tags: [polity:prc, polity:cuba, name:dorticos-torrado-osvaldo]
+    tags: [polity:prc, polity:cu, name:dorticos-torrado-osvaldo]
   - id: cal.1960-12-28.china-2
     when: Dec. 28
     date: '1960-12-28'
     thread: china
     also: [laos]
+    follows:
+      - cal.1960-12-28.china
     c: 'Chen Yi writes to the Geneva conference''s co-chairmen, Gromyko, the Soviet Foreign Minister, and Lord Home, the British Foreign Secretary, on the grave situation in Laos: they are asked to take active and effective measures to stop the U.S. government''s wrecking of the Geneva agreement and its interference and aggression in Laos. China bears a responsibility for the security of its own country; the International Commission for Laos should resume work at once and cooperate with Souvanna Phouma''s government to restore peace.'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 179 (Dec. 28, 1960); [[w.chen-yi-nianpu]], 850–851 (Dec. 28, 1960; Zeng Yongquan 曾涌泉, Vice Minister, and Song Zhiguang 宋之光, deputy head of the West European Department, hand Chen Yi''s letter, the one to Chervonenko, the other to Rogers (罗杰士), counsellor of the British office of the chargé d''affaires; it asks the co-chairmen to stop the American government''s wrecking of the Geneva agreements and its intervention in Laos). Names: Chen Yi, Gromyko, Douglas-Home, Souvanna Phouma.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 179 (Dec. 28, 1960); [[w.chen-yi-nianpu]], 850–851 (Dec. 28, 1960; Zeng Yongquan 曾涌泉, Vice Minister, and Song Zhiguang 宋之光, deputy head of the West European Department, hand Chen Yi''s letter, the one to Chervonenko, the other to Rogers (罗杰士), counsellor of the British office of the chargé d''affaires; it asks the co-chairmen to stop the American government''s wrecking of the Geneva agreements and its intervention in Laos). The order: after [[cal.1960-12-28.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 178, 179). Names: Chen Yi, Gromyko, Douglas-Home, Souvanna Phouma.'
     src:
       c: 807f44e2
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 179: all'
         - 'w.chen-yi-nianpu 850–851: ?'
-    tags: [polity:prc, polity:laos, polity:ussr, polity:uk, polity:us, name:chen-yi, name:gromyko-andrei, name:souvanna-phouma, name:douglas-home-alec]
+    tags: [polity:prc, polity:la, polity:ussr, polity:uk, polity:us, name:chen-yi, name:gromyko-andrei, name:souvanna-phouma, name:douglas-home-alec]
   - id: cal.1960-12-28.china-leadership
     when: Dec. 28
     date: '1960-12-28'
     thread: china-foreign
     also: [indonesia, china-united-front]
+    follows:
+      - cal.1960-12-28.china
+      - cal.1960-12-28.china-2
     c: 'Chen Yi, on the publication of the measures to carry out the dual-nationality treaty by the two governments, to the Indonesian Antara news agency''s correspondent: on the five principles and by friendly talks the two sides signed in 1955 the treaty on dual nationality, and now, in a spirit of friendship and mutual accommodation, a measure to carry it out. It is fair, reasonable and workable, and will pave the way for a full settlement of the overseas Chinese question. The friendship of the two countries will grow in new ways.'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 179 (Dec. 28, 1960); [[w.chen-yi-nianpu]], 851 (Dec. 28, 1960, afternoon; at the request of Antara''s Peking correspondent, 苏维多). See [[cal.1960-12-15.china]]. Names: Chen Yi. Check: the correspondent is 苏明多 in the book.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 179 (Dec. 28, 1960); [[w.chen-yi-nianpu]], 851 (Dec. 28, 1960, afternoon; at the request of Antara''s Peking correspondent, 苏维多). The order: after [[cal.1960-12-28.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 178, 179). The order: after [[cal.1960-12-28.china-2]], the printed order alone ([[w.chen-yi-nianpu]], 850–851, 851). See [[cal.1960-12-15.china]]. Names: Chen Yi. Check: the correspondent is 苏明多 in the book.'
     src:
       c: e2fc83a1
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 179: all'
         - 'w.chen-yi-nianpu 851: ?'
-    tags: [polity:prc, polity:indonesia, name:chen-yi]
+    tags: [polity:prc, polity:id, name:chen-yi]
     time_range:
       - 1960-12-28T04:00Z
       - 1960-12-28T10:00Z
@@ -5381,8 +5483,10 @@ entries:
     date: '1960-12-28'
     place: peking
     thread: china-foreign
+    follows:
+      - cal.1960-12-28.china-2
     c: Great Hall of the People 人民大会堂, Peking 北京. Chen Yi 陈毅 gives a reception and party for the ambassadors, chargés and diplomats in Peking and their wives; New Year wishes; China's foreign policy of peace reaffirmed.
-    n: '[[w.chen-yi-nianpu]], 851. The words: 晚上 (851). Names: Chen Yi.'
+    n: '[[w.chen-yi-nianpu]], 851. The words: 晚上 (851). The order: after [[cal.1960-12-28.china-2]], the printed order alone ([[w.chen-yi-nianpu]], 850–851, 851). Names: Chen Yi.'
     tags: [polity:prc, name:chen-yi]
     time_range:
       - 1960-12-28T11:00Z
@@ -5424,14 +5528,14 @@ entries:
     thread: china-mao-foreign
     also: [laos]
     c: 'The Yinian Tang, 10:10 p.m. The enlarged Standing Committee, Mao presiding, on Laos and on cadres: Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Deng Xiaoping, Peng Zhen, Chen Yi, Luo Ruiqing, Wei Guoqing.'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 29, 1960. [[w.deng-xiaoping-nianpu-1904]], III, 1608 (Dec. 29, 1960; evening; Deng at Mao''s enlarged Standing Committee on Laos and cadres); [[w.peng-zhen-nianpu-1902]], IV, 88 (Dec. 29, 1960, 10:10 p.m. to 1:45 a.m.; Peng Zhen at Mao''s enlarged Standing Committee on Laos and on cadres; Luo Ruiqing and Wei Guoqing there); [[w.chen-yun-nianpu-xiuding]], III, 61 (Chen Yun at the enlarged Standing Committee on international questions and the work conference). Made public: 2013. Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Deng Xiaoping, Peng Zhen, Chen Yi, Luo Ruiqing, Wei Guoqing.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 29, 1960. [[w.deng-xiaoping-nianpu-1904]], III, 1608 (Dec. 29, 1960; evening; Deng at Mao''s enlarged Standing Committee on Laos and cadres); [[w.peng-zhen-nianpu-1902]], IV, 88 (Dec. 29, 1960, 10:10 p.m. to 1:45 a.m.; Peng Zhen at Mao''s enlarged Standing Committee on Laos and on cadres; Luo Ruiqing and Wei Guoqing there); [[w.chen-yun-nianpu-xiuding]], III, 61 (Chen Yun at the enlarged Standing Committee on international questions and the work conference). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1608 (2009; copyright page seen: no 内部 mark). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Chen Yun, Deng Xiaoping, Peng Zhen, Chen Yi, Luo Ruiqing, Wei Guoqing.'
     tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:chen-yun, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:luo-ruiqing, vis:only:prc, name:wei-guoqing]
   - id: cal.1960-12-29.china-leadership-2
     when: Dec. 29
     date: '1960-12-29'
     thread: china-famine
     c: The Ministry of Food calls a conference to prepare to handle the "entrepot grain," the imported grain.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 24. Made public: 1997. To check: [[w.zhonghua-renmin-gongheguo-shangye]], 206 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 24 n.15).'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 24. Made public: [[w.zhonghua-renmin-gongheguo-shangye]], 206 (1990; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 24 n.15). To check: [[w.zhonghua-renmin-gongheguo-shangye]], 206 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 24 n.15).'
     src:
       c: 56ba1b1a
       rows:
@@ -5449,7 +5553,7 @@ entries:
       c: 5f7bf909
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 179: all'
-    tags: [polity:prc, polity:yemen, name:mao-zedong, vis:only:prc+yemen]
+    tags: [polity:prc, polity:ye, name:mao-zedong, vis:only:prc+ye]
   - id: cal.1960-12-29.china-leadership-4
     when: Dec. 29
     date: '1960-12-29'
@@ -5468,7 +5572,7 @@ entries:
     place: wengyuan
     thread: china-famine
     c: In Wengyuan county, Guangdong 广东, villagers burn a granary and write on a wall nearby that the grain, no longer theirs, might as well burn.
-    n: '[[w.dikotter-maos-great-famine]], 226. To check: Kaiping archives, Dec. 29, 1960, 3-A10-81, p. 2 (cited by [[w.dikotter-maos-great-famine]], 226 n.21). Check: the day.'
+    n: '[[w.dikotter-maos-great-famine]], 226. Made public: [[w.dikotter-maos-great-famine]], 226 (2010, the first edition). To check: Kaiping archives, Dec. 29, 1960, 3-A10-81, p. 2 (cited by [[w.dikotter-maos-great-famine]], 226 n.21). Check: the day.'
     src:
       c: fd230c71
       rows:
@@ -5496,7 +5600,7 @@ entries:
     also: [china-propaganda]
     c: Chen Yi 陈毅 receives *Luosu Kasiteluo* 罗素·卡斯特罗, a woman journalist of the Brazilian magazine 《永恒》, and answers her questions.
     n: '[[w.chen-yi-nianpu]], 851. The words: 上午 (851). Names: Chen Yi.'
-    tags: [polity:prc, polity:brazil, name:chen-yi]
+    tags: [polity:prc, polity:br, name:chen-yi]
     time_range:
       - 1960-12-28T22:00Z
       - 1960-12-29T04:00Z
@@ -5653,7 +5757,7 @@ entries:
     thread: china-famine
     also: [china-mao, china-economy, china-twelve-articles]
     c: 'The Yinian Tang. Song Renqiong and Li Xuefeng report the Northeast and North China groups.{1} Mao 毛泽东 hears the third report of the Central Work Conference''s 中央工作会议 groups on the villages.{6} Mao: raise the grain purchase price only, not the sale price, a gap of a billion yuan a year, to end the unequal exchange with the peasants; repayment for what was levelled and transferred, in kind, "even to bankruptcy": "Marxists must never expropriate the laborers."{7} Grain is to rise in price, which he had refused in Oct. 1959. Levelling and transfers 一平二调 are to be repaid to the last, counties and communes going bankrupt if need be.{9} Building can only go step by step, perhaps half a century.{8} The Center bears blame for the communist wind 共产风, not the provinces alone;{2} some faults are two or three fingers, not one 一个指头;{3} the year''s disaster is in part man-made 人祸.{4} Chen Yun 陈云: 1961 will be no better than 1960; rest the people and the animals, and import grain.{5} His words: "eating first, construction second"; someone adds "the market second, construction third," and Mao sums it up so.{12} Peng Zhen attends.{10} Deng Xiaoping asks Chen Yun what poultry and eggs will earn abroad in 1961.{11} By Jian''s account, Mao tells Chen Yun he endorses his proposal to import grain, and leaves the details to Zhou Enlai and Chen.{13}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 30, 1960. [[w.deng-xiaoping-nianpu-1904]], III, 1608 (Dec. 30, 1960; afternoon; Deng at Mao''s meeting hearing Song Renqiong and Li Xuefeng on the Northeast and North China groups (footnote 1: then first secretaries of the Northeast and North China bureaus); Deng asks Chen Yun what poultry and eggs will earn abroad in 1961); [[w.peng-zhen-nianpu-1902]], IV, 88 (Dec. 30, 1960, afternoon, the Yinian Tang; Peng Zhen at Mao''s meeting of the Standing Committee and the regional bureaus'' first and second secretaries, hearing Song Renqiong (the page''s note: first secretary of the Northeast Bureau) and Li Xuefeng (first secretary of the North China Bureau) on the Northeast and North China groups); [[w.chen-yun-nianpu-xiuding]], III, 61–62 (afternoon: Chen Yun at Mao''s meeting in Zhongnanhai hearing the Northeast and North China groups; on Mao''s word to live the rich days as poor ones, Chen Yun: next year no better than this; three things: be ready in mind and work; men and beasts to rest this winter for the spring ploughing; import as much grain as can be had, "eating first, construction second"; Mao sums up: eating first, the market second, construction third); [[w.peng-zhen-nianpu-1902]], IV, 88; [[w.deng-xiaoping-nianpu-1904]], III, 1608; [[w.chen-yun-nianpu-xiuding]], III, 61–62; [[w.jian-zhou-enlai]], 457. [[w.mao-zedong-zhuan]], V, ch. 67 n.5; [[w.yang-jisheng-mubei]], II, 806–807 n.62 (Mao''s insertion of Dec. 30 at the Central Work Conference''s report meeting: it was the Center''s own thinking that was confused, with the Zhengzhou and Shanghai papers against the winds and the great drives for steel, county and commune industry, transport and culture raising them again; the "man-made disaster" 人禍 is not the enemy''s but our own; this year''s levelling is worse than 1958''s, a whole year, not four or five months; industry above the county has drawn 50 million laborers, 24 million in 1957, 44 million in 1958, 6 million more in 1959–60, 26 million over 1957); [[w.jian-zhou-enlai]], 457 (the work conference, Dec. 30: Mao endorses Chen Yun''s proposal to import grain and gives Zhou and Chen the details). Made public: 2013; [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]]). To check: Mao Zedong 毛泽东, interjections at the report meeting of the Central Work Conference 中央工作会议汇报会, Dec. 30, 1960 (record 插话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 67 n.5); [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage; The chairman''s comments during reports by leaders of various central bureaus, December 30, 1960 (cited by [[w.jian-zhou-enlai]], 457 n.65a); [[w.jin-chongji-chen-yun-zhuan]], 1224, 1226 (cited by [[w.jian-zhou-enlai]], 457 n.65b); [[w.chen-yun-nianpu-1905]], III, 51–52 (cited by [[w.jian-zhou-enlai]], 457 n.65c). See [[cal.1960-12-27.china-leadership]]. Names: Mao Zedong, Song Renqiong, Li Xuefeng, Chen Yun, Peng Zhen, Deng Xiaoping, Zhou Enlai.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Dec. 30, 1960. [[w.deng-xiaoping-nianpu-1904]], III, 1608 (Dec. 30, 1960; afternoon; Deng at Mao''s meeting hearing Song Renqiong and Li Xuefeng on the Northeast and North China groups (footnote 1: then first secretaries of the Northeast and North China bureaus); Deng asks Chen Yun what poultry and eggs will earn abroad in 1961); [[w.peng-zhen-nianpu-1902]], IV, 88 (Dec. 30, 1960, afternoon, the Yinian Tang; Peng Zhen at Mao''s meeting of the Standing Committee and the regional bureaus'' first and second secretaries, hearing Song Renqiong (the page''s note: first secretary of the Northeast Bureau) and Li Xuefeng (first secretary of the North China Bureau) on the Northeast and North China groups); [[w.chen-yun-nianpu-xiuding]], III, 61–62 (afternoon: Chen Yun at Mao''s meeting in Zhongnanhai hearing the Northeast and North China groups; on Mao''s word to live the rich days as poor ones, Chen Yun: next year no better than this; three things: be ready in mind and work; men and beasts to rest this winter for the spring ploughing; import as much grain as can be had, "eating first, construction second"; Mao sums up: eating first, the market second, construction third); [[w.peng-zhen-nianpu-1902]], IV, 88; [[w.deng-xiaoping-nianpu-1904]], III, 1608; [[w.chen-yun-nianpu-xiuding]], III, 61–62; [[w.jian-zhou-enlai]], 457. [[w.mao-zedong-zhuan]], V, ch. 67 n.5; [[w.yang-jisheng-mubei]], II, 806–807 n.62 (Mao''s insertion of Dec. 30 at the Central Work Conference''s report meeting: it was the Center''s own thinking that was confused, with the Zhengzhou and Shanghai papers against the winds and the great drives for steel, county and commune industry, transport and culture raising them again; the "man-made disaster" 人禍 is not the enemy''s but our own; this year''s levelling is worse than 1958''s, a whole year, not four or five months; industry above the county has drawn 50 million laborers, 24 million in 1957, 44 million in 1958, 6 million more in 1959–60, 26 million over 1957); [[w.jian-zhou-enlai]], 457 (the work conference, Dec. 30: Mao endorses Chen Yun''s proposal to import grain and gives Zhou and Chen the details). Made public: [[w.chen-yun-nianpu-1905]], III, 51–52 (2000; marking not seen; cited by [[w.jian-zhou-enlai]], 457 n.65c), Chen Yun''s words and the meeting; [[w.xianzhi-mao-zedong-zhuan-1949]] (2003, the first edition; marking not seen), Mao''s words, by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 67 n.5, 2011). To check: Mao Zedong 毛泽东, interjections at the report meeting of the Central Work Conference 中央工作会议汇报会, Dec. 30, 1960 (record 插话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 67 n.5); [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage; The chairman''s comments during reports by leaders of various central bureaus, December 30, 1960 (cited by [[w.jian-zhou-enlai]], 457 n.65a); [[w.jin-chongji-chen-yun-zhuan]], 1224, 1226 (cited by [[w.jian-zhou-enlai]], 457 n.65b); [[w.chen-yun-nianpu-1905]], III, 51–52 (cited by [[w.jian-zhou-enlai]], 457 n.65c). See [[cal.1960-12-27.china-leadership]]. Names: Mao Zedong, Song Renqiong, Li Xuefeng, Chen Yun, Peng Zhen, Deng Xiaoping, Zhou Enlai.'
     src:
       c: 0b69604f
       rows:
@@ -5684,7 +5788,7 @@ entries:
     thread: china-famine
     also: [trade, farm, china-zhou]
     c: 'Zhou Enlai leaves Peking for Burma, Chen Yi and his wife, Luo Ruiqing and his wife with him.{1} Before boarding he agrees with Chen Yun and Ye Jizhuang on importing grain: 1.5 million tons. He reaches Wuhan that day.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 382 (Dec. 30, 1960); [[w.zhou-enlai-waijiao-huodong]], 298 (Dec. 30, 1960; 上午, 乘专机离开北京); [[w.chen-yi-nianpu]], 851 (Dec. 30, 1960, morning; Chen Yi leaves Peking with Zhou Enlai for Burma''s thirteenth independence anniversary, the exchange of the boundary treaty''s ratifications and a friendly visit); [[w.jian-zhou-enlai]], 457 (at the airport, learning of Mao''s decision, Zhou meets Chen Yun and Ye Jizhuang: 1.5 million tons to be imported at once); [[w.peng-zhen-nianpu-1902]], IV, 88 (Dec. 30, 1960, morning; Peng Zhen at the airport to see Zhou off with the friendship delegation to Burma); [[w.zhu-de-nianpu-xinbian]], III, 1790 (Dec. 30, 1960; Zhu De 朱德, with Dong Biwu 董必武, Chen Yun 陈云, Deng Xiaoping 邓小平 and others, at the airport to see off Zhou Enlai 周恩来 and his delegation to Burma); [[w.chen-yun-nianpu-xiuding]], III, 62 (Chen Yun with Zhu De and others at the airport to see Zhou Enlai''s friendship delegation off to Burma; there with Zhou and Ye Jizhuang settles the grain to be imported at 1.5 million tons). Made public: 1993. Check: the order; Jian has Mao endorse the import at the work conference first and Zhou, at the airport, learn of it ([[w.jian-zhou-enlai]], 457); the airport is the morning here and Mao''s report meeting the afternoon ([[cal.1960-12-30.china-leadership]]). To check: [[w.chen-yun-nianpu-1905]], III, 55 (cited by [[w.jian-zhou-enlai]], 457 n.66a); [[w.bujinde-sinian]], 254 (Lei Renmin, "Recalling the Premier''s Care and Instruction of Foreign Trade Work") (cited by [[w.jian-zhou-enlai]], 457 n.66b). Names: Zhou Enlai, Chen Yi, Chen Yun, Luo Ruiqing, Ye Jizhuang.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 382 (Dec. 30, 1960); [[w.zhou-enlai-waijiao-huodong]], 298 (Dec. 30, 1960; 上午, 乘专机离开北京); [[w.chen-yi-nianpu]], 851 (Dec. 30, 1960, morning; Chen Yi leaves Peking with Zhou Enlai for Burma''s thirteenth independence anniversary, the exchange of the boundary treaty''s ratifications and a friendly visit); [[w.jian-zhou-enlai]], 457 (at the airport, learning of Mao''s decision, Zhou meets Chen Yun and Ye Jizhuang: 1.5 million tons to be imported at once); [[w.peng-zhen-nianpu-1902]], IV, 88 (Dec. 30, 1960, morning; Peng Zhen at the airport to see Zhou off with the friendship delegation to Burma); [[w.zhu-de-nianpu-xinbian]], III, 1790 (Dec. 30, 1960; Zhu De 朱德, with Dong Biwu 董必武, Chen Yun 陈云, Deng Xiaoping 邓小平 and others, at the airport to see off Zhou Enlai 周恩来 and his delegation to Burma); [[w.chen-yun-nianpu-xiuding]], III, 62 (Chen Yun with Zhu De and others at the airport to see Zhou Enlai''s friendship delegation off to Burma; there with Zhou and Ye Jizhuang settles the grain to be imported at 1.5 million tons). Made public (the talk on the grain): [[w.bujinde-sinian]], 254 (1987; marking not seen; cited by [[w.jian-zhou-enlai]], 457 n.66b). Check: whether [[w.bujinde-sinian]], 254, is for the talk at the airport, as Jian cites it. Check: the order; Jian has Mao endorse the import at the work conference first and Zhou, at the airport, learn of it ([[w.jian-zhou-enlai]], 457); the airport is the morning here and Mao''s report meeting the afternoon ([[cal.1960-12-30.china-leadership]]). To check: [[w.chen-yun-nianpu-1905]], III, 55 (cited by [[w.jian-zhou-enlai]], 457 n.66a); [[w.bujinde-sinian]], 254 (Lei Renmin, "Recalling the Premier''s Care and Instruction of Foreign Trade Work") (cited by [[w.jian-zhou-enlai]], 457 n.66b). Names: Zhou Enlai, Chen Yi, Chen Yun, Luo Ruiqing, Ye Jizhuang.'
     src:
       c: ae9de6e0
       rows:
@@ -5712,14 +5816,14 @@ entries:
       c: d4f3f1bc
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 180: all'
-    tags: [polity:prc, polity:cuba, name:dorticos-torrado-osvaldo, name:guo-moruo]
+    tags: [polity:prc, polity:cu, name:dorticos-torrado-osvaldo, name:guo-moruo]
   - id: cal.1960-12-30.china-leadership-3
     when: Dec. 30
     date: '1960-12-30'
     thread: china-mao
     also: [china-propaganda]
     c: 'Mao 毛泽东: the Propaganda Department''s *Xuanjiao dongtai* 宣教动态 no. 113 of Dec. 26, on educating the masses on grain, to be printed for those at the conference;{1} Jinzhou''s 锦州 experience very good, to be used in factories and mines, offices, schools and the army; the groups to discuss it. The piece, from the Liaoning 辽宁 committee''s industry department''s report of Oct. 24: output stalled since May–June over grain troubles; ''politics in command'', airing and debate, old workers'' recollections; at Jinzhou''s Factory 401, where 85 percent had made or backed grain troubles, rations cut by over 9,000 jin and no one complains.{2}'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 457–458 (Dec. 30, 1960; Mao''s comment of Dec. 30; printed from the manuscript); [[w.yang-jisheng-mubei]], I, 623 (the Liaoning committee''s industrial department''s report of Oct. 24 on an education drive on grain, the Xuanjiao dongtai no. 113 of Dec. 26, and Mao''s comment of Dec. 30, quoted from the Mao wengao vol. 9, p. 402: Jinzhou''s experience very good, to be used in factories and mines, offices, schools and the army; nn.7–8). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Propaganda Department of the Central Committee, *Xuanjiao dongtai*, no. 113, Dec. 26, 1960: "Some noteworthy points on ideological education of the masses on the grain question" (cited by [[w.jianguo-yilai-mao-zedong]], XV, 457 n.1a); Industry Department of the Liaoning Provincial Party Committee, report of Oct. 24, 1960 on a campaign of education on the grain question among workers (forwarded by the Liaoning committee Oct. 30) (cited by [[w.jianguo-yilai-mao-zedong]], XV, 457 n.1b). Names: Mao Zedong.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 457–458 (Dec. 30, 1960; Mao''s comment of Dec. 30; printed from the manuscript); [[w.yang-jisheng-mubei]], I, 623 (the Liaoning committee''s industrial department''s report of Oct. 24 on an education drive on grain, the Xuanjiao dongtai no. 113 of Dec. 26, and Mao''s comment of Dec. 30, quoted from the Mao wengao vol. 9, p. 402: Jinzhou''s experience very good, to be used in factories and mines, offices, schools and the army; nn.7–8). Made public: in Hong Kong, [[w.yang-jisheng-mubei]], I, 623 (2008); in China, [[w.jianguo-yilai-mao-zedong]], XV, 457–458 (2023, the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Propaganda Department of the Central Committee, *Xuanjiao dongtai*, no. 113, Dec. 26, 1960: "Some noteworthy points on ideological education of the masses on the grain question" (cited by [[w.jianguo-yilai-mao-zedong]], XV, 457 n.1a); Industry Department of the Liaoning Provincial Party Committee, report of Oct. 24, 1960 on a campaign of education on the grain question among workers (forwarded by the Liaoning committee Oct. 30) (cited by [[w.jianguo-yilai-mao-zedong]], XV, 457 n.1b). Names: Mao Zedong.'
     src:
       c: 996e1666
       rows:
@@ -5733,8 +5837,10 @@ entries:
     date: '1960-12-30'
     thread: china-moscow-1960
     also: [soviet-union, china-mao-foreign, china-liu, china-zhou-foreign]
+    follows:
+      - cal.1960-12-30.china-leadership-3
     c: 'Mao 毛泽东, Liu Shaoqi 刘少奇, Zhu De 朱德 and Zhou Enlai 周恩来 send Khrushchev and Brezhnev New Year greetings for 1961: the Moscow conference of the parties just ended has strengthened the unity of the camp and the movement; the Soviet people''s gains under the Central Committee ''headed by Comrade Khrushchev''; Liu''s state visit has further strengthened the friendship.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 459–460 (Dec. 30, 1960; telegram of Dec. 30, 1960; printed from the *Renmin ribao* of Jan. 1, 1961). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Khrushchev, Brezhnev.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 459–460 (Dec. 30, 1960; telegram of Dec. 30, 1960; printed from the *Renmin ribao* of Jan. 1, 1961). The order: after [[cal.1960-12-30.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XV, 457–458, 459–460). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Khrushchev, Brezhnev.'
     src:
       c: 197ad2d8
       rows:
@@ -5744,8 +5850,10 @@ entries:
     when: Dec. 30
     date: '1960-12-30'
     thread: china-mao
+    follows:
+      - cal.1960-12-30.china-leadership-4
     c: 'Mao 毛泽东: Chen Boda''s 陈伯达 notes on how many each farm worker feeds in America, Britain and the Soviet Union to be printed for those at the conference; Chen says he has not studied them closely. The notes, for 1958: an American farm worker feeds thirty; Britain''s, 4 percent of its labor, supply half its needs, 26.7 each; a Soviet farm worker, 6.4.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 461–462 (Dec. 30, 1960; Mao''s two comments of Dec. 30; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). To check: Chen Boda, excerpted notes on the farm labor burden in the United States, Britain and the Soviet Union (1958 figures) (cited by [[w.jianguo-yilai-mao-zedong]], XV, 461 n.2). Names: Mao Zedong, Chen Boda.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 461–462 (Dec. 30, 1960; Mao''s two comments of Dec. 30; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996). The order: after [[cal.1960-12-30.china-leadership-4]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XV, 459–460, 461–462). To check: Chen Boda, excerpted notes on the farm labor burden in the United States, Britain and the Soviet Union (1958 figures) (cited by [[w.jianguo-yilai-mao-zedong]], XV, 461 n.2). Names: Mao Zedong, Chen Boda.'
     src:
       c: 3d11a11d
       rows:
@@ -5784,7 +5892,7 @@ entries:
     also: [china-leadership]
     c: 'Souvanna Phouma to Zhou Enlai, by letter: an international conference on Laos proposed.'
     n: '[[w.guan-vietnamese-communists-relations-with]], 175. Names: Souvanna Phouma, Zhou Enlai.'
-    tags: [polity:laos, name:souvanna-phouma, name:zhou-enlai, ok:fields-place]
+    tags: [polity:la, name:souvanna-phouma, name:zhou-enlai, ok:fields-place]
   - id: cal.1960-12-30.china-leadership-8
     when: Dec. 30
     date: '1960-12-30'
@@ -6443,7 +6551,7 @@ entries:
     date: 1960-12
     thread: china-leadership
     c: Zeng Xisheng, Anhui first secretary and now also first secretary in Shandong, tells a group of Anhui officials who report to him in Shandong to try assigning production responsibility to households (baochan daohu) in mountain areas.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 209–10. Figures (III, 209): some 2,200,000 died in Anhui in 1960; one estimate puts the Leap''s abnormal deaths there at 8 million; 1962 grain output 35 percent below 1957, oil crops 20, cotton 15. Made public: 1997. To check: [[w.kunchi-60-niandai-zeng-xisheng]], 56–57 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 210 n.12a); [[w.ren-gongheguo-zhongda-shijian-jishi]], 67 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 210 n.12b). Check: the day. Names: Zeng Xisheng.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 209–10. Figures (III, 209): some 2,200,000 died in Anhui in 1960; one estimate puts the Leap''s abnormal deaths there at 8 million; 1962 grain output 35 percent below 1957, oil crops 20, cotton 15. Made public: [[w.kunchi-60-niandai-zeng-xisheng]], 56–57 (1994; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 210 n.12a). To check: [[w.kunchi-60-niandai-zeng-xisheng]], 56–57 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 210 n.12a); [[w.ren-gongheguo-zhongda-shijian-jishi]], 67 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 210 n.12b). Check: the day. Names: Zeng Xisheng.'
     src:
       c: 18b7e4e6
       rows:
@@ -6456,7 +6564,7 @@ entries:
     date: 1960-12
     thread: china-economy
     c: 'Qian Ying, formerly Minister of Internal Affairs, and Rong Zihe, a former Vice-Minister of Finance, investigate Gansu: the claimed grain output of 7 billion catties is in fact 4 billion; the county secretaries, too frightened to say so, are pressed by the Northwest Bureau''s official to accept the first secretary''s figure.'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 12. Made public: 1997. To check: [[w.womende-zhou-zongli]], 304 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.12a); [[w.gansu-sishi-nian]], 306 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.12b); [[w.klein-biographic-dictionary-of-chinese]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.12c). Names: Qian Ying, Rong Zihe.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 12. Made public: [[w.womende-zhou-zongli]], 304 (1990; marking not seen; Rong Zihe''s account; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.12a). To check: [[w.womende-zhou-zongli]], 304 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.12a); [[w.gansu-sishi-nian]], 306 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.12b); [[w.klein-biographic-dictionary-of-chinese]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 12 n.12c). Names: Qian Ying, Rong Zihe.'
     src:
       c: 57abccb5
       rows:
@@ -6471,7 +6579,7 @@ entries:
     thread: china-famine
     also: [china-zhou-foreign]
     c: Zhou Enlai and Chen Yun persuade the Standing Committee to buy grain abroad.{1} Supplies for Peking, Tianjin, Shanghai, Shenyang and other cities stand at a few days', in some at one;{2} the big cities' monthly cooking-fat ration is 3.5 oz.{3}
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 23. Made public: 1997. To check: [[w.xiaozu-huainian-zhou-enlai]], 253 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.3a); [[w.zhonggong-dangshi-renwuzhuan]], 44, 93 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.3b); State Council emergency directive, Apr. 6, 1960, in [[w.xiaozu-huainian-zhou-enlai]], 253 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.3c); [[w.dangdai-zhongguode-liangshi-gongzuo]], 224–28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.4); [[w.xinhua-yuebao]], No. 11, 1989, 50 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.6). Names: Zhou Enlai, Chen Yun. Check: the day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 23. Made public: the decision, [[w.macfarquhar-origins-of-the-cultural]], III, 23 (1997); the supplies, [[w.xiaozu-huainian-zhou-enlai]], 253 (1986; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.3a). To check: [[w.xiaozu-huainian-zhou-enlai]], 253 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.3a); [[w.zhonggong-dangshi-renwuzhuan]], 44, 93 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.3b); State Council emergency directive, Apr. 6, 1960, in [[w.xiaozu-huainian-zhou-enlai]], 253 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.3c); [[w.dangdai-zhongguode-liangshi-gongzuo]], 224–28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.4); [[w.xinhua-yuebao]], No. 11, 1989, 50 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.6). Names: Zhou Enlai, Chen Yun. Check: the day. Check: whether [[w.xiaozu-huainian-zhou-enlai]], 253 prints the decision; MacFarquhar cites [[w.xinhua-yuebao]], No. 11, 1989, 50 (n.6) for Tao Zhu''s comments on importing grain, not for the decision.'
     src:
       c: 27ff5a77
       rows:
@@ -6488,7 +6596,7 @@ entries:
     at: before 1960-12-21
     thread: china-famine
     c: At Peking airport, as Zhou Enlai leaves for Burma, Zhou, Chen Yun and Ye Jizhuang, Minister of Foreign Trade, fix the grain import at 1.5 million tonnes;{1} at Kunming a phone message makes it 2.5 million, which Chen Yun, called, says is essential.{2}
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 23; [[w.dikotter-maos-great-famine]], 109 n.9 (Zhou Enlai and Chen Yun win Mao to importing grain from capitalist countries; the first contracts negotiated in Hong Kong at the end of 1960); [[w.jian-zhou-enlai]], 457 (the airport meeting of Dec. 30, 1.5 million tons; the call from Kunming "a few hours later," 2.5 million). Made public: 1997. To check: [[w.agency-chinas-foreign-relations]], 209 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.7); [[w.zhonggong-dangshi-renwuzhuan]], 45, 273–76 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.8); [[w.bujinde-sinian]], 253–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.9a); [[w.ping-kaiguo-zongli-zhou-enlai]], 376–77 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.9b); Jin Chongji, ed., Zhou Enlai zhuan, 1414–1415 (cited by [[w.dikotter-maos-great-famine]], 109 n.9). Names: Zhou Enlai, Chen Yun, Ye Jizhuang. Check: the day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 23; [[w.dikotter-maos-great-famine]], 109 n.9 (Zhou Enlai and Chen Yun win Mao to importing grain from capitalist countries; the first contracts negotiated in Hong Kong at the end of 1960); [[w.jian-zhou-enlai]], 457 (the airport meeting of Dec. 30, 1.5 million tons; the call from Kunming "a few hours later," 2.5 million). Made public: [[w.bujinde-sinian]], 253–54 (1987; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.9a). To check: [[w.agency-chinas-foreign-relations]], 209 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.7); [[w.zhonggong-dangshi-renwuzhuan]], 45, 273–76 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.8); [[w.bujinde-sinian]], 253–54 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.9a); [[w.ping-kaiguo-zongli-zhou-enlai]], 376–77 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 23 n.9b); Jin Chongji, ed., Zhou Enlai zhuan, 1414–1415 (cited by [[w.dikotter-maos-great-famine]], 109 n.9). Names: Zhou Enlai, Chen Yun, Ye Jizhuang. Check: the day.'
     src:
       c: 91a0c827
       rows:
@@ -6514,7 +6622,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 25 n.17b: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 25 n.17c: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 25 n.17d: all'
-    tags: [polity:prc, polity:australia, polity:canada]
+    tags: [polity:prc, polity:au, polity:ca]
   - id: cal.1960-12.china-leadership-6
     when: Dec., end
     date: 1960-12
@@ -6522,7 +6630,7 @@ entries:
     place: shanghai
     thread: china-propaganda
     c: 'Shanghai. The Shanghai branch of the Academy of Sciences holds a "meeting of immortals" at which all may speak: research projects wiped out by the Leap; science without class character;{1} outsiders cannot lead experts.{2}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 91. Made public: 1997. To check: [[w.da-pipan-beijing-cailiao]], 1–2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 91 n.18a); [[w.zhanduan-liu-deng-shenxiang-3]], passim (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 91 n.18b); [[w.hundred-flowers-campaign-and]], 85–86 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 91 n.19). Check: the day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 91. Made public: [[w.macfarquhar-origins-of-the-cultural]], III, 91 (1997). Circulated in China: [[w.da-pipan-beijing-cailiao]], 1–2; *Zhanduan Liu, Deng shenxiang keji jiede hei shou* (ziliao huibian 5) (Red Guard or small-batch printings, 1967; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 91 n.18a, n.18b). To check: [[w.da-pipan-beijing-cailiao]], 1–2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 91 n.18a); [[w.zhanduan-liu-deng-shenxiang-3]], passim (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 91 n.18b); [[w.hundred-flowers-campaign-and]], 85–86 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 91 n.19). Check: the day.'
     src:
       c: a7bd068f
       rows:
@@ -6537,7 +6645,7 @@ entries:
     at: before 1960-12-21
     thread: china-liu
     c: Deng Zihui's forty-article proposal on communes, from his inquiries in Shanxi and Jiangsu the summer before, at Liu Shaoqi's request, goes to Mao.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 43. Made public: 1997. To check: [[w.mao-zhuxide-geming-luxian]], 595 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.27a); [[w.bian-mao-zedong-he-tade]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.27b); [[w.shehuizhuyi-jingjizhong-jihua-yu]], 98, 253 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.27c); [[w.zhonggong-dangshi-renwuzhuan]], 7, 372–73, 366–72 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.28a); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 912–13 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.28b); [[w.macfarquhar-origins-of-the-cultural]], I, 19 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.28c); [[w.dangshi-yanjiu]], No. 1, 1981, 2–9, 10–17 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.28d); [[w.xuehui-deng-zihui-nongye-hezuo]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.28e). Names: Liu Shaoqi, Mao Zedong, Deng Zihui. Check: the day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 43. Made public: [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 912–13 (1993; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.28b). To check: [[w.mao-zhuxide-geming-luxian]], 595 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.27a); [[w.bian-mao-zedong-he-tade]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.27b); [[w.shehuizhuyi-jingjizhong-jihua-yu]], 98, 253 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.27c); [[w.zhonggong-dangshi-renwuzhuan]], 7, 372–73, 366–72 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.28a); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 912–13 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.28b); [[w.macfarquhar-origins-of-the-cultural]], I, 19 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.28c); [[w.dangshi-yanjiu]], No. 1, 1981, 2–9, 10–17 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.28d); [[w.xuehui-deng-zihui-nongye-hezuo]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 43 n.28e). Names: Liu Shaoqi, Mao Zedong, Deng Zihui. Check: the day. Check: whether [[w.zhonggong-dangshi-renwuzhuan]], 7, 372–73 (n.28a; the volume''s year not found, the series from 1980) or [[w.xuehui-deng-zihui-nongye-hezuo]] (1989; n.28e) prints the proposal before 1993.'
     src:
       c: 42856ea5
       rows:
@@ -6557,7 +6665,7 @@ entries:
     at: before 1960-12-21
     thread: china-army
     c: The Central Committee's Military Affairs Commission sends a forty-man work team under a full general to clean up the militia in Henan, where "mad dogs" and "tiger bands" rape, rob and kill; after six weeks all training is suspended until June.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 61. Made public: 1997. To check: [[w.politics-of-the-chinese]], 119, 120, 122, 138, 140, 142 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 61 n.122a); [[w.lewis-chinas-secret-military-papers]], 68–78 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 61 n.122b); [[w.gittings-chinas-militia-the-china]], 113–17 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 61 n.122c); [[w.selections-from-china-mainland]], (Supplement), No. 32, 22 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 61 n.122d). Check: the day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 61. Made public: [[w.lewis-chinas-secret-military-papers]], 68–78 (1964); [[w.gittings-chinas-militia-the-china]], 113–17 (1964); both cited by [[w.macfarquhar-origins-of-the-cultural]], III, 61 n.122b, n.122c. To check: [[w.politics-of-the-chinese]], 119, 120, 122, 138, 140, 142 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 61 n.122a); [[w.lewis-chinas-secret-military-papers]], 68–78 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 61 n.122b); [[w.gittings-chinas-militia-the-china]], 113–17 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 61 n.122c); [[w.selections-from-china-mainland]], (Supplement), No. 32, 22 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 61 n.122d). Check: the day.'
     src:
       c: b5bf7b6d
       rows:
@@ -6572,7 +6680,7 @@ entries:
     date: 1960-12
     thread: china-famine
     c: The State Statistical Bureau reports that grain procurement is down 34 per cent through November; oil crops 47.7 per cent below 1959, procurement down 42 per cent; cotton output down 37.8 per cent.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 13–14. Made public: 1997. To check: [[w.zhongguo-nongye-nianjian-1980]], 34, 36, 38 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 14 n.19a); [[w.dangshi-yanjiu]], 23 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 14 n.19b); [[w.zhongguo-tongji-nianjian-1983]], 103 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 14 n.19c). Check: the day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 13–14. Made public: [[w.macfarquhar-origins-of-the-cultural]], III, 13–14 (1997). To check: [[w.zhongguo-nongye-nianjian-1980]], 34, 36, 38 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 14 n.19a); [[w.dangshi-yanjiu]], 23 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 14 n.19b); [[w.zhongguo-tongji-nianjian-1983]], 103 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 14 n.19c). Check: the day. Check: whether Liu Suinian''s article, [[w.dangshi-yanjiu]], No. 6, 1980, 23, which MacFarquhar cites for the procurement figures (III, 14 n.19b), names the Bureau''s report; if so, Made public: 1980 (marking not seen).'
     src:
       c: 006e2233
       rows:
@@ -6594,7 +6702,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 25 n.18a: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 25 n.18b: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 25 n.18c: all'
-    tags: [polity:prc, polity:canada]
+    tags: [polity:prc, polity:ca]
   - id: cal.1960-12.china-leadership-12
     when: Dec., after the 20th
     date: 1960-12
@@ -6640,8 +6748,10 @@ entries:
     when: Dec. 31
     date: '1960-12-31'
     thread: china-organization
+    follows:
+      - cal.1960-12-31.china-leadership-5
     c: Deng Xiaoping 邓小平 calls Peng Zhen 彭真, Luo Ronghuan 罗荣桓, Li Fuchun 李富春 and others together on dealing with cadres.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1608 (Dec. 31, 1960); [[w.peng-zhen-nianpu-1902]], IV, 89 (Dec. 31, 1960; Peng Zhen, with Luo Ronghuan and Li Fuchun, at Deng Xiaoping''s meeting on the handling of certain cadres). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Peng Zhen, Luo Ronghuan, Li Fuchun.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1608 (Dec. 31, 1960); [[w.peng-zhen-nianpu-1902]], IV, 89 (Dec. 31, 1960; Peng Zhen, with Luo Ronghuan and Li Fuchun, at Deng Xiaoping''s meeting on the handling of certain cadres). Made public: 2009 (the nianpu). The order: after [[cal.1960-12-31.china-leadership-5]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 88, 89). Names: Deng Xiaoping, Peng Zhen, Luo Ronghuan, Li Fuchun.'
     src:
       c: dae0abbf
       rows:
@@ -6845,7 +6955,7 @@ entries:
     at: before 1960-12-07
     thread: china-famine
     c: A dozen forged ration coupons circulate in the canteens of the East China Hydraulic Institute.
-    n: '[[w.dikotter-maos-great-famine]], 205. Made public: 2010. To check: *Neibu cankao*, Dec. 7, 1960, p. 24 (cited by [[w.dikotter-maos-great-famine]], 205 n.35). Check: the day.'
+    n: '[[w.dikotter-maos-great-famine]], 205. Made public: [[w.dikotter-maos-great-famine]], 205 (2010, the first edition). Printed for internal circulation: *Neibu cankao*, Dec. 7, 1960, p. 24 (a Xinhua bulletin, 1960; cited by [[w.dikotter-maos-great-famine]], 205 n.35). To check: *Neibu cankao*, Dec. 7, 1960, p. 24 (cited by [[w.dikotter-maos-great-famine]], 205 n.35). Check: the day.'
     src:
       c: aa5ea3be
       rows:
@@ -6886,7 +6996,7 @@ entries:
     place: tongwei
     thread: china-famine
     c: Tongwei 通渭 county, Gansu 甘肅. After the Northwest Bureau's Lanzhou 蘭州 meeting the Center, the province and the prefecture send in a work group of 250 and a medical team of 128. They bring over 33.7 million jin of grain, over 3.3 million yuan of relief, 136 tons of medicine, over 1.1 million chi of cotton cloth and over 60,000 jin of cotton, bring over 80,000 back from the edge of death and open an orphanage for over 1,200; the state lends and grants 1.42 million yuan, invests over 2.7 million free and buys over 4,700 head of livestock. In the course of the rescue two of the medical team, Wang Jun 王俊 and Liu Chunhua 劉春華 (a woman), lose their lives.
-    n: '[[w.yang-jisheng-mubei]], I, 172, 173 n.50. Made public: 2008. To check: Tongwei County Committee, "Guanyu Tongwei de lishi jingyan jiaoxun" 《關於通渭的歷史經驗教訓》, July 5, 1965, with the Gansu committee''s report forwarding it, Ganfa [65] 374 (cited by [[w.yang-jisheng-mubei]], I, 173 n.50). See [[cal.1960-12.china-leadership-13]].'
+    n: '[[w.yang-jisheng-mubei]], I, 172, 173 n.50. Made public: [[w.yang-jisheng-mubei]], I, 172 (2008). To check: Tongwei County Committee, "Guanyu Tongwei de lishi jingyan jiaoxun" 《關於通渭的歷史經驗教訓》, July 5, 1965, with the Gansu committee''s report forwarding it, Ganfa [65] 374 (cited by [[w.yang-jisheng-mubei]], I, 173 n.50). See [[cal.1960-12.china-leadership-13]].'
     src:
       c: f43a5dbd
       rows:
@@ -6911,7 +7021,7 @@ entries:
     also: [cuba]
     c: Chen Yi 陈毅 telegraphs Raúl Roa 劳尔·罗亚, Cuba's Foreign Minister, on the revolution's second anniversary.
     n: '[[w.chen-yi-nianpu]], 851. Names: Chen Yi, Roa.'
-    tags: [polity:prc, polity:cuba, name:chen-yi, name:roa-y-garcia-raul]
+    tags: [polity:prc, polity:cu, name:chen-yi, name:roa-y-garcia-raul]
   - id: cal.1960-12.china-leadership-29
     when: Dec.
     date: 1960-12
@@ -6969,7 +7079,7 @@ entries:
       c: 12f23b96
       rows:
         - 'via x.1960-12-11.ncna-fe-514: ?'
-    tags: [polity:laos, polity:drv, name:souvanna-phouma, ok:fields-place]
+    tags: [polity:la, polity:drv, name:souvanna-phouma, ok:fields-place]
   - id: cal.1960-12.laos-2
     when: Dec., after the 12th
     date: 1960-12
@@ -6977,7 +7087,7 @@ entries:
     thread: laos
     c: The United States and Thailand at once recognize Boun Oum's government.
     n: '[[w.guan-vietnamese-communists-relations-with]], 171. Names: Boun Oum.'
-    tags: [polity:us, polity:thailand, name:boun-oum-na-champassak, ok:fields-place]
+    tags: [polity:us, polity:th, name:boun-oum-na-champassak, ok:fields-place]
   - id: cal.1960-12.china-5
     when: Dec.
     date: 1960-12

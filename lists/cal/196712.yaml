@@ -73,7 +73,7 @@ entries:
     also: [middle-east]
     c: Moscow. Brezhnev receives the Syrian delegation led by Yusuf Zuayyin, 4 to 6:30, Gromyko present.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 225 (Dec. 1). Names: Brezhnev, Gromyko, Zuayyin.'
-    tags: [name:brezhnev-leonid, name:gromyko-andrei, polity:ussr, polity:syria, name:zuayyin]
+    tags: [name:brezhnev-leonid, name:gromyko-andrei, polity:ussr, polity:sy, name:zuayyin]
     time_range:
       - 1967-12-01T13:00Z
       - 1967-12-01T15:30Z
@@ -104,7 +104,7 @@ entries:
       c: aba54c58
       rows:
         - 'w.jianguo-yilai-mao-zedong XIX, 2: all'
-    tags: [polity:prc, name:yao-wenyuan, name:mao-zedong, polity:japan, vis:only:prc+japan, name:anzai-kuji]
+    tags: [polity:prc, name:yao-wenyuan, name:mao-zedong, polity:jp, vis:only:prc+jp, name:anzai-kuji]
   - id: cal.1967-12-01.vietnam-hanoi
     when: Dec. 1
     date: '1967-12-01'
@@ -120,7 +120,7 @@ entries:
     thread: china-wuhan
     also: [china-organization, china-army]
     c: 'Chen Zaidao 陳再道, former commander of the Wuhan Military Region, in an oral self-criticism, on the repression of February and March: he misused the "eight articles"; over 200 arrested in the army; cadres put into the "office for grasping revolution" to back the conservatives; the conservative Red Guards restored; the Notice of Mar. 21 dissolved the Workers'' General Headquarters and its heads were arrested: "first 200, then 300, in the end 470 in one night."'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 404–405. Made public: 2016. To check: Chen Zaidao 陳再道, 《陳再道的口頭檢查》, Dec. 1, 1967 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 405 n.42). Names: Chen Zaidao.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 404–405. Made public: Chen Zaidao 陳再道, oral self-criticism, Dec. 1, 1967, in Shishi 史實, ed., *Wenge zhong de jiantaoshu* 《文革中的檢討書》 (Shiying chubanshe 時英出版社, Taipei, 2011), 322 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22a). To check: Chen Zaidao 陳再道, 《陳再道的口頭檢查》, Dec. 1, 1967 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 405 n.42); the same, in Shishi 史實, ed., *Wenge zhong de jiantaoshu* 《文革中的檢討書》 (Shiying chubanshe 時英出版社, Taipei, 2011), 322 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 526 n.22a). Names: Chen Zaidao.'
     src:
       c: abef8804
       rows:
@@ -208,8 +208,10 @@ entries:
     date: '1967-12-02'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-12-02.china-leadership-2
     c: 'Zhou Enlai, with Chen Boda, Kang Sheng and Jiang Qing, receives Tianjin''s delegates; Kang reads the Center''s approval of Tianjin''s revolutionary committee. To the rumor in Tianjin that Zhou took part in the eighth reception of Tianjin delegates and upset the "leaders" plan: proletarian political acts are open and factual; no slandering or inventing; if anyone doubts, put it out and settle it face to face, and not scheme behind one''s back.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 199–200 (Dec. 2, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 244 n.20 (Kang Sheng tells Tianjin''s delegates their revolutionary committee is approved). Made public: 1997 ([[w.zhou-enlai-nianpu-1949]], III; by [[w.macfarquhar-maos-last-revolution]], 244 n.20). To check: [[w.zhou-enlai-nianpu-1949]], III (cited by [[w.macfarquhar-maos-last-revolution]], 244 n.20). Names: Zhou Enlai, Chen Boda, Kang Sheng, Jiang Qing.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 199–200 (Dec. 2, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 244 n.20 (Kang Sheng tells Tianjin''s delegates their revolutionary committee is approved). Made public: 1997 ([[w.zhou-enlai-nianpu-1949]], III; by [[w.macfarquhar-maos-last-revolution]], 244 n.20). The order: after [[cal.1967-12-02.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 199, 199–200, its order on the pages). To check: [[w.zhou-enlai-nianpu-1949]], III (cited by [[w.macfarquhar-maos-last-revolution]], 244 n.20). Names: Zhou Enlai, Chen Boda, Kang Sheng, Jiang Qing.'
     tags: [name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing, polity:prc, vis:only:prc]
   - id: cal.1967-12-02.china
     when: Dec. 2
@@ -448,16 +450,20 @@ entries:
     time: 1967-12-05T00:38Z
     place: washington
     thread: vietnam-support
+    follows:
+      - cal.1967-12-04.press-and-broadcasting
     c: 'Evening, the State Department: Johnson addresses the National Foreign Policy Conference of business executives; home at 9:30, "in a fighting mood," by Lady Bird Johnson''s account.'
-    n: 'Remarks to the Foreign Policy Conference for Business Executives, [1967 Pub. Papers 1094](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=486) (Dec. 4, 1967) (the hour, 7:38 p.m., and the Benjamin Franklin Room: its note, 1099). [[w.johnson-white-house-diary]], 594–95. Names: Johnson, Lady Bird Johnson.'
+    n: 'Remarks to the Foreign Policy Conference for Business Executives, [1967 Pub. Papers 1094](https://www.govinfo.gov/content/pkg/PPP-1967-book2/pdf/PPP-1967-book2.pdf#page=486) (Dec. 4, 1967) (the hour, 7:38 p.m., and the Benjamin Franklin Room: its note, 1099). [[w.johnson-white-house-diary]], 594–95. The order: after [[cal.1967-12-04.press-and-broadcasting]], the diary''s order alone ([[w.johnson-white-house-diary]], 594, 594–95, its order on the pages, under the day''s heading). Names: Johnson, Lady Bird Johnson.'
     tags: [name:johnson-lyndon-b, name:johnson-lady-bird]
     time_zone: America/New_York
   - id: cal.1967-12-04.press-and-broadcasting
     when: Dec. 4
     date: '1967-12-04'
     thread: press-and-broadcasting
+    follows:
+      - cal.1967-12-04.health
     c: 'Johnson''s evening, by Lady Bird Johnson''s account: from the Harrimans'' party for Lynda Bird Johnson and Chuck Robb to "an important appointment with William Randolph Hearst," then the National Foreign Policy Conference at the State Department.'
-    n: '[[w.johnson-white-house-diary]], 594 (her account in the afternoon, of what he "would" do; nothing of what was said). Names: Johnson, Lady Bird Johnson, Harriman, Lynda Bird Johnson.'
+    n: '[[w.johnson-white-house-diary]], 594 (her account in the afternoon, of what he "would" do; nothing of what was said). The order: after [[cal.1967-12-04.health]], the diary''s order alone ([[w.johnson-white-house-diary]], 593, 594, under the day''s heading). Names: Johnson, Lady Bird Johnson, Harriman, Lynda Bird Johnson.'
     tags: [name:johnson-lyndon-b, name:johnson-lady-bird, name:harriman-w-averell, name:johnson-lynda-bird]
   - id: cal.1967-12-04.vietnam-2
     when: Dec. 4
@@ -466,7 +472,7 @@ entries:
     also: [vietnam-diplomacy]
     c: 'A United States note to Phnom Penh, "the recent Rusk message" in the *Times*''s question, urges a diplomatic settlement of the Viet Cong''s use of Cambodian territory: the United States "continues to respect the neutrality, sovereignty, independence and territorial integrity of Cambodia."'
     n: 'Tillman Durdin, "Sihanouk Hopeful on U.S. Relations," [*New York Times*, Jan. 6, 1968](https://timesmachine.nytimes.com/timesmachine/1968/01/06/issue.html), at 1, 5 (the note, Dec. 4); "Transcript of Replies by Sihanouk to Questions on Vietnam Border Issue," [*New York Times*, Jan. 6, 1968](https://timesmachine.nytimes.com/timesmachine/1968/01/06/issue.html), at 4 ("the recent Rusk message"). Names: Rusk. Check: the channel (no relations since May 1965), and whether the note was made public at the time.'
-    tags: [name:rusk-dean, polity:us, polity:cambodia]
+    tags: [name:rusk-dean, polity:us, polity:kh]
   - id: cal.1967-12-04.china-leadership-2
     when: Dec. 4
     date: '1967-12-04'
@@ -632,8 +638,10 @@ entries:
     date: '1967-12-05'
     place: washington
     thread: conservation
+    follows:
+      - cal.1967-12-05.congress
     c: 'Lincoln Sitting Room, thirty minutes of tea: Stewart Udall gives Lady Bird Johnson a sketch of the Administration''s conservation record: the air and water pollution laws, the Wilderness Bill, 2 to 3 percent of the country''s acreage; National Seashore Parks, Padre Island and Assateague; beautification of highways and cities. For the Committee for a More Beautiful Capital, "we couldn''t get much more federal expansion, moneywise": business and the schools.'
-    n: '[[w.johnson-white-house-diary]], 596–97 (Mrs. Johnson''s account). Made public: 1970. Names: Lady Bird Johnson, Udall.'
+    n: '[[w.johnson-white-house-diary]], 596–97 (Mrs. Johnson''s account). Made public: 1970. The order: after [[cal.1967-12-05.congress]], the diary''s order alone ([[w.johnson-white-house-diary]], 595–96, 596–97, under the day''s heading). Names: Lady Bird Johnson, Udall.'
     tags: [name:johnson-lady-bird, name:udall-stewart-l]
   - id: cal.1967-12-05.congress-2
     when: Dec. 5
@@ -641,8 +649,10 @@ entries:
     time: 1967-12-06T01:30Z
     time_approx: true
     thread: congress
+    follows:
+      - cal.1967-12-05.conservation
     c: Hale and Lindy Boggs's dinner at their house for Lynda Bird Johnson and Chuck Robb, between thirty and forty guests; the Johnsons leave the White House about 8:30 p.m. Seated by Boggs, Lady Bird Johnson hears "the progress of legislation, the state of affairs on the Hill." Toasts by Boggs, Robb, Johnson and Robb's father.
-    n: '[[w.johnson-white-house-diary]], 597–98 (Mrs. Johnson''s account). Names: Boggs, Lady Bird Johnson, Johnson, Lynda Bird Johnson.'
+    n: '[[w.johnson-white-house-diary]], 597–98 (Mrs. Johnson''s account). The order: after [[cal.1967-12-05.conservation]], the diary''s order alone ([[w.johnson-white-house-diary]], 596–97, 597–98, under the day''s heading). Names: Boggs, Lady Bird Johnson, Johnson, Lynda Bird Johnson.'
     tags: [name:boggs-hale, name:johnson-lady-bird, name:johnson-lyndon-b, name:johnson-lynda-bird]
   - id: cal.1967-12-05.china-leadership
     when: Dec. 5
@@ -771,9 +781,9 @@ entries:
     when: Dec. 6
     date: '1967-12-06'
     thread: china-foreign
-    c: Chen Yi 陈毅 at the reception of *Hailainiwusi* 海莱尼乌斯, Finland's Ambassador, for the fiftieth anniversary of Finland's independence.
+    c: Chen Yi 陈毅 at the reception of "Hailainiwusi" 海莱尼乌斯, Finland's Ambassador, for the fiftieth anniversary of Finland's independence.
     n: '[[w.chen-yi-nianpu]], 1196 (printed under Nov. 6, 1967, one of the items of 1195–1198 printed a month early, as their anniversaries and the other records show). Names: Chen Yi.'
-    tags: [polity:prc, polity:finland, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:fi, name:chen-yi, ok:fields-place]
   - id: cal.1967-12-06.china-leadership-4
     when: Dec. 6
     date: '1967-12-06'
@@ -1043,7 +1053,7 @@ entries:
       rows:
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 226: ?'
         - 'w.schattenberg-brezhnev 271–72: 1'
-    tags: [name:brezhnev-leonid, polity:ussr, polity:czechoslovakia, vis:only:ussr+czechoslovakia]
+    tags: [name:brezhnev-leonid, polity:ussr, polity:cs, vis:only:ussr+cs]
   - id: cal.1967-12-08.soviet-union
     when: Dec. 8
     date: '1967-12-08'
@@ -1117,8 +1127,10 @@ entries:
     date: '1967-12-09'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-12-09.china-leadership-3
     c: 'Zhou Enlai, in the Cultural Revolution Group''s liaison meeting, takes up the Decision on Military Control of Public Security Organs. In revising it he adds: where rebels inside or outside have seized power, military control still goes on; after it the outside rebels leave and link up there no more, and the inside rebels come under the control committee and join no local alliances.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 200 (Dec. 9, 1967). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 200 (Dec. 9, 1967). Made public: 2020. The order: after [[cal.1967-12-09.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 200, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-12-09.china-leadership-3
     when: Dec. 9
@@ -1132,8 +1144,10 @@ entries:
     date: '1967-12-09'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-12-09.china-leadership
     c: 'Zhou Enlai tells Huang Yongsheng, on the offices of the Guangdong revolutionary committees preparatory group: following other provinces experience, do not divide it into so many groups, which hurts leadership; leave some specific work to the departments and bureaus.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 200–201 (Dec. 9, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Huang Yongsheng.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 200–201 (Dec. 9, 1967, the item after). Made public: 2020. The order: after [[cal.1967-12-09.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 200–201, its order on the page). Names: Zhou Enlai, Huang Yongsheng.'
     tags: [name:zhou-enlai, name:huang-yongsheng, polity:prc, vis:only:prc]
   - id: cal.1967-12-10.opinion
     when: Dec. 10
@@ -1246,15 +1260,19 @@ entries:
     date: '1967-12-10'
     thread: china-wuhan
     also: [testing, china-bomb, china-zhou-cr]
+    follows:
+      - cal.1967-12-10.china-leadership-2
     c: 'Zhou Enlai chairs the 19th meeting of the Central Special Commission on the coming nuclear test: only the needed tests in the air, economy in production; ready before the 24th. The commission to name the commander, deputies, commissar and chief of staff, each absolutely responsible; no outsiders in the test area; the factions'' disputes to stop; "test now, settle accounts after" is wrong.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 201 (Dec. 10, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 201 (Dec. 10, 1967, the item after). Made public: 2020. The order: after [[cal.1967-12-10.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 201, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-12-10.china-leadership-4
     when: Dec. 10
     date: '1967-12-10'
     thread: china-zhou
+    follows:
+      - cal.1967-12-10.china-leadership-3
     c: 'Zhou Enlai receives delegates of the health system and hears the report of its work conference: medicines are not to be a source of profit; a handling charge and the cost of renewed production are enough.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 201 (Dec. 10, 1967, the item after); [[w.yang-jisheng-tiandi-fanfu]], I, 577–578 (Zhou: "Sun Zheng made a Mar. 10 ... mixing the lords'' ministry with the Central leaders'' medical records"; Liu Weidong 劉維棟, who published the other side''s attacks on the headquarters in *Weisheng zhanbao* no. 49, he had detained "to stop the spread"; Li Xiannian: the Mar. 10 men are spies; Zhou calls the leaders'' doctor Ye Xinqing 葉心清 a quack). Made public: 2020. To check: Zhou Enlai and Li Xiannian, speeches receiving the health system''s delegates, Dec. 10, 1967 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 578 n.48). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 201 (Dec. 10, 1967, the item after); [[w.yang-jisheng-tiandi-fanfu]], I, 577–578 (Zhou: "Sun Zheng made a Mar. 10 ... mixing the lords'' ministry with the Central leaders'' medical records"; Liu Weidong 劉維棟, who published the other side''s attacks on the headquarters in *Weisheng zhanbao* no. 49, he had detained "to stop the spread"; Li Xiannian: the Mar. 10 men are spies; Zhou calls the leaders'' doctor Ye Xinqing 葉心清 a quack). Made public: 2020. The order: after [[cal.1967-12-10.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 201, its order on the page). To check: Zhou Enlai and Li Xiannian, speeches receiving the health system''s delegates, Dec. 10, 1967 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 578 n.48). Names: Zhou Enlai.'
     src:
       c: 6540432f
       rows:
@@ -1474,7 +1492,7 @@ entries:
     also: [berlin-and-vienna, comecon]
     c: Moscow. Brezhnev meets the East German party-government delegation led by Ulbricht at the Belorussky station, 9 a.m., negotiates in the Kremlin, 12 to 4, and again Dec. 12, 10 to 1.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 227 (Dec. 11–12). Names: Brezhnev, Ulbricht.'
-    tags: [name:brezhnev-leonid, name:ulbricht-walter, polity:ussr, polity:gdr]
+    tags: [name:brezhnev-leonid, name:ulbricht-walter, polity:ussr, polity:ddr]
   - id: cal.1967-12-11.china-leadership
     when: Dec. 11
     date: '1967-12-11'
@@ -1988,7 +2006,7 @@ entries:
     also: [comecon]
     c: Moscow. Ceaușescu and the Romanian party-government delegation. Brezhnev meets them at the Kiev station Dec. 14, 8 a.m.; negotiates in the Kremlin from 11, and Dec. 15 from 9; lunch Dec. 15, 3 p.m.; sees them off at 8 p.m.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 228 (Dec. 14–15). Names: Brezhnev, Ceaușescu.'
-    tags: [name:brezhnev-leonid, name:ceausescu-nicolae, polity:ussr, polity:romania]
+    tags: [name:brezhnev-leonid, name:ceausescu-nicolae, polity:ussr, polity:ro]
   - id: cal.1967-12-14.china-leadership
     when: Dec. 14
     date: '1967-12-14'
@@ -2010,7 +2028,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 163: all'
         - 'via x.1967-11-30.gdr-sed-department-international-ties-aiv-proposal-politburo: ?'
-    tags: [polity:ussr, polity:gdr, polity:bulgaria, polity:hungary, polity:czechoslovakia, polity:poland, polity:mongolia, vis:only:ussr+gdr+bulgaria+hungary+czechoslovakia+poland+mongolia]
+    tags: [polity:ussr, polity:ddr, polity:bg, polity:hu, polity:cs, polity:pl, polity:mn, vis:only:ussr+ddr+bg+hu+cs+pl+mn]
   - id: cal.1967-12-14.china-leadership-2
     when: Dec. 14
     date: '1967-12-14'
@@ -2167,8 +2185,10 @@ entries:
     date: '1967-12-15'
     thread: china-wuhan
     also: [china-zhou-cr, china-army]
+    follows:
+      - cal.1967-12-15.china-leadership
     c: Zhou Enlai calls the Cultural Revolution Group's liaison meeting, which adopts the Decision of the Center, State Council, Military Commission and Group on Military Control of Xinhua.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 202 (Dec. 15, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 202 (Dec. 15, 1967, the item after). Made public: 2020. The order: after [[cal.1967-12-15.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 202, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-12-15.china-leadership-3
     when: Dec. 15
@@ -2252,15 +2272,15 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 at the cocktail party of the China–Cambodia Friendship Association 中柬友协 for the seventh anniversary of the Sino-Cambodian Treaty of Friendship and Mutual Non-Aggression.
     n: '[[w.chen-yi-nianpu]], 1196 (printed under Nov. 16, 1967, one of the items of 1195–1198 printed a month early, as their anniversaries and the other records show). Names: Chen Yi.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:kh, name:chen-yi, ok:fields-place]
   - id: cal.1967-12-16.china-leadership-4
     when: Dec. 16
     date: '1967-12-16'
     thread: china-foreign
     also: [middle-east]
-    c: Chen Yi 陈毅 at the first performance in China of the Syrian Umayyad folk art troupe; at the interval he and Guo Moruo 郭沫若 receive its leader *Shakela* 沙克拉, its deputy leader *Kudexi* 库德西 and its chief members, and after it they go on the stage to congratulate the troupe.
+    c: Chen Yi 陈毅 at the first performance in China of the Syrian Umayyad folk art troupe; at the interval he and Guo Moruo 郭沫若 receive its leader "Shakela" 沙克拉, its deputy leader "Kudexi" 库德西 and its chief members, and after it they go on the stage to congratulate the troupe.
     n: '[[w.chen-yi-nianpu]], 1196–1197 (printed under Nov. 16, 1967, one of the items of 1195–1198 printed a month early, as their anniversaries and the other records show). The words: 晚上 (1196–1197). Names: Chen Yi, Guo Moruo.'
-    tags: [polity:prc, polity:syria, name:chen-yi, ok:fields-place, name:guo-moruo]
+    tags: [polity:prc, polity:sy, name:chen-yi, ok:fields-place, name:guo-moruo]
     time_range:
       - 1967-12-16T11:00Z
       - 1967-12-16T14:00Z
@@ -2348,8 +2368,10 @@ entries:
     date: '1967-12-17'
     thread: china-wuhan
     also: [china-mao-cr, china-army]
+    follows:
+      - cal.1967-12-17.china-leadership
     c: 'Mao reads Yao Wenyuan''s draft of the Center, State Council, Military Commission and Group decision on military control of Xinhua; strikes three "boundless" and two "extremely" from item 3 of part 2 (a firm leadership core "boundlessly loyal to Chairman Mao," a news corps "extremely proletarian, extremely militant"): "I struck a few improper adjectives." Issued Dec. 18.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Dec. 17, 1967. [[w.jianguo-yilai-mao-zedong]], XIX, 205 (Dec. 17, 1967; Mao''s note ''Struck a few improper adjectives in article 3''; the draft is Yao Wenyuan''s, sent Dec. 16 by Zhou, Chen Boda, Kang Sheng and Jiang Qing; issued Dec. 18). Made public: 2013. To check: Draft decision of the Central Committee, State Council, Military Commission and Cultural Revolution Group on military control of the Xinhua News Agency (Guanyu Xinhuashe shixing junshi guanzhi de jueding 关于新华社实行军事管制的决定), drafted by Yao Wenyuan, sent to Mao Dec. 16, 1967 by Zhou Enlai, Chen Boda, Kang Sheng and Jiang Qing; issued Dec. 18 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 205 n.1). Names: Mao Zedong, Yao Wenyuan.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Dec. 17, 1967. [[w.jianguo-yilai-mao-zedong]], XIX, 205 (Dec. 17, 1967; Mao''s note ''Struck a few improper adjectives in article 3''; the draft is Yao Wenyuan''s, sent Dec. 16 by Zhou, Chen Boda, Kang Sheng and Jiang Qing; issued Dec. 18). Made public: 2013. The order: after [[cal.1967-12-17.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 203–204, 205). To check: Draft decision of the Central Committee, State Council, Military Commission and Cultural Revolution Group on military control of the Xinhua News Agency (Guanyu Xinhuashe shixing junshi guanzhi de jueding 关于新华社实行军事管制的决定), drafted by Yao Wenyuan, sent to Mao Dec. 16, 1967 by Zhou Enlai, Chen Boda, Kang Sheng and Jiang Qing; issued Dec. 18 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 205 n.1). Names: Mao Zedong, Yao Wenyuan.'
     src:
       c: e5336fbd
       rows:
@@ -2377,16 +2399,20 @@ entries:
     date: '1967-12-17'
     thread: china-zhou-foreign
     also: [vietnam-hanoi]
+    follows:
+      - cal.1967-12-17.china-leadership-3
     c: Zhou Enlai and Kang Sheng, in the evening, go to Yuquanshan to see Hồ Chí Minh.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 202 (under Dec. 17, 1967). Made public: 2020. See [[cal.1967-12-17.china-leadership-3]]. Names: Zhou Enlai, Kang Sheng, Hồ Chí Minh.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 202 (under Dec. 17, 1967). Made public: 2020. The order: after [[cal.1967-12-17.china-leadership-3]], the page''s own words in one item (the letter, then 本日晚, that evening) ([[w.zhou-enlai-nianpu-1949-2020]], III, 202). See [[cal.1967-12-17.china-leadership-3]]. Names: Zhou Enlai, Kang Sheng, Hồ Chí Minh.'
     tags: [name:zhou-enlai, name:kang-sheng, name:ho-chi-minh, polity:prc, vis:only:prc+drv]
   - id: cal.1967-12-17.china-leadership-4
     when: Dec. 17
     date: '1967-12-17'
     thread: china-zhou-foreign
     also: [china-propaganda, china-foreign]
+    follows:
+      - cal.1967-12-17.china-leadership-6
     c: Zhou Enlai receives students abroad about to return to study, and tells them Mao's quotations are not to be used at random; propaganda to the Soviet and East European peoples is not to be forced on them; every nation has its self-respect and forcing things on it breeds ill feeling.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 202 (Dec. 17, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 202 (Dec. 17, 1967, the item after). Made public: 2020. The order: after [[cal.1967-12-17.china-leadership-6]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 202, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-12-17.china-leadership-7
     when: Dec. 17
@@ -2419,7 +2445,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 184–185: all'
         - 'w.chen-yi-nianpu 1197: ?'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, name:li-xiannian]
+    tags: [polity:prc, polity:pk, name:chen-yi, name:li-xiannian]
     time_range:
       - 1967-12-17T11:00Z
       - 1967-12-17T14:00Z
@@ -2574,7 +2600,7 @@ entries:
     also: [vietnam-johnson-asia]
     c: 'The Oval Office, the day after Holt''s death. Johnson calls in Valenti, now at the Motion Picture Association: he is going to Holt''s funeral; Valenti to come and arrange, "quietly, very quietly," a visit to the Pope, through his Vatican contact: "He may be able to help us in the prisoner of war problem." Check with Jim Cross, the pilot, when they could reach Rome from Australia, with a stop in Vietnam, kept quiet. By Valenti''s account.'
     n: '[[w.valenti-very-human-president]], 278–79 (Valenti''s account). See [[cal.1967-12-17.vietnam-2]]. Names: Holt, Johnson, Valenti, Paul VI.'
-    tags: [name:holt-harold-e, name:johnson-lyndon-b, name:valenti-jack, name:paul-vi, polity:vatican]
+    tags: [name:holt-harold-e, name:johnson-lyndon-b, name:valenti-jack, name:paul-vi, polity:va]
   - id: cal.1967-12-18.vietnam-prisoners-2
     when: Dec. 18
     date: '1967-12-18'
@@ -2582,15 +2608,17 @@ entries:
     also: [vietnam-johnson-asia]
     c: 'Valenti, within the hour, from a pay telephone near his home, to Monsignor Paul Marcinkus at the Vatican: "My friend here is anxious to talk to your friend"; Marcinkus will ask and hear from him the next day. Valenti reports to Johnson, who adds that if all is well Jim Rowe will go to Rome to settle the details. By Valenti''s account.'
     n: '[[w.valenti-very-human-president]], 279–80 (Valenti''s account). See [[cal.1967-12-18.vietnam-prisoners]]. Names: Valenti, Johnson, Rowe.'
-    tags: [name:valenti-jack, name:johnson-lyndon-b, name:rowe-james-h-jr, polity:vatican]
+    tags: [name:valenti-jack, name:johnson-lyndon-b, name:rowe-james-h-jr, polity:va]
   - id: cal.1967-12-18.china-leadership
     when: Dec. 18
     date: '1967-12-18'
     place: peking
     thread: china-wuhan
     also: [china-mao-cr, china-foreign, comecon]
+    follows:
+      - cal.1967-12-18.china-leadership-2
     c: Evening, Great Hall.{1} Mao receives the Albanian-Chinese Friendship Association delegation under Peçi (the nianpu's 佩奇), a member of the Albanian Party of Labor's Central Committee and minister without portfolio, Lin Biao, Zhou Enlai, Chen Boda, Kang Sheng, Yang Chengwu and Wang Shusheng present, on the Cultural Revolution.{2} We did not foresee that each office and place would split into two, nor large-scale armed fighting.{3} A great examination of cadres by mass method; some good men may be wronged, none killed; if wrong, redressed later.{4} The Cultural Revolution is a name for a political and economic revolution.{5}
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Dec. 18, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 202 (Dec. 18, 1967; Zhou with Mao at the reception of the delegation of the Albania–China Friendship Association); [[w.zhou-enlai-waijiao-huodong]], 521 (Dec. 18, 1967; evening, Great Hall of the People; Zhou accompanies Mao in receiving the Albanian friendship delegation under Peçi, member of the Party''s Central Committee and minister without portfolio); [[w.zhonghua-renmin-gongheguo-waijiao]], 185 (Dec. 18, 1967; Mao and Zhou receive the delegation of the Albania–China Friendship Association led by Albania''s minister without portfolio); [[w.mao-zedong-zhuan]], VI, ch. 76 nn.13, 46, 80 (Dec. 18 Mao''s talk with the Albanian–Chinese Friendship Association delegation under Sepi 谢·佩奇, n.13, n.46, n.80: ''there are things we did not foresee, every office and place split into two factions and large-scale armed fighting; the use of hot weapons began in June''; this cultural revolution is ''a great examination, of the cadres by mass methods; some good men may be wronged, but no one is killed, and if mistakes are made they will be redressed later''; the text puts it soon after Oct. 12). [[w.mao-zedong-zhuan]], VI, ch. 77 n.8 (ch. 77 gives the same record again: ''there are things we did not foresee, that every office and every place would split in two and fight great armed battles; only when it came out did we see the phenomena; it is no accident, a sharp struggle; the Kuomintang, bourgeoisie, landlords, Kuomintang agents and counterrevolutionaries kept on after liberation are the men behind the armed fighting'', n.8). Made public: 1993. To check: Mao Zedong 毛泽东, talk with the delegation of the Albanian–Chinese Friendship Association 阿中友好协会代表团 (record 谈话记录), Dec. 18, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.13). Names: Mao Zedong, Lin Biao, Zhou Enlai, Chen Boda, Kang Sheng, Yang Chengwu, Wang Shusheng, Peçi. Check: Peçi, the nianpu''s 佩奇, as Shefqet Peçi. Check: the reception as reported at the time (Xinhua; *Renmin ribao*, the next day).'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Dec. 18, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 202 (Dec. 18, 1967; Zhou with Mao at the reception of the delegation of the Albania–China Friendship Association); [[w.zhou-enlai-waijiao-huodong]], 521 (Dec. 18, 1967; evening, Great Hall of the People; Zhou accompanies Mao in receiving the Albanian friendship delegation under Peçi, member of the Party''s Central Committee and minister without portfolio); [[w.zhonghua-renmin-gongheguo-waijiao]], 185 (Dec. 18, 1967; Mao and Zhou receive the delegation of the Albania–China Friendship Association led by Albania''s minister without portfolio); [[w.mao-zedong-zhuan]], VI, ch. 76 nn.13, 46, 80 (Dec. 18 Mao''s talk with the Albanian–Chinese Friendship Association delegation under Sepi 谢·佩奇, n.13, n.46, n.80: ''there are things we did not foresee, every office and place split into two factions and large-scale armed fighting; the use of hot weapons began in June''; this cultural revolution is ''a great examination, of the cadres by mass methods; some good men may be wronged, but no one is killed, and if mistakes are made they will be redressed later''; the text puts it soon after Oct. 12). [[w.mao-zedong-zhuan]], VI, ch. 77 n.8 (ch. 77 gives the same record again: ''there are things we did not foresee, that every office and every place would split in two and fight great armed battles; only when it came out did we see the phenomena; it is no accident, a sharp struggle; the Kuomintang, bourgeoisie, landlords, Kuomintang agents and counterrevolutionaries kept on after liberation are the men behind the armed fighting'', n.8). Made public: 1993. The order: after [[cal.1967-12-18.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 521, its order on the page). To check: Mao Zedong 毛泽东, talk with the delegation of the Albanian–Chinese Friendship Association 阿中友好协会代表团 (record 谈话记录), Dec. 18, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.13). Names: Mao Zedong, Lin Biao, Zhou Enlai, Chen Boda, Kang Sheng, Yang Chengwu, Wang Shusheng, Peçi. Check: Peçi, the nianpu''s 佩奇, as Shefqet Peçi. Check: the reception as reported at the time (Xinhua; *Renmin ribao*, the next day).'
     src:
       c: 05b3ca1a
       rows:
@@ -2602,7 +2630,7 @@ entries:
         - 'via w.mao-zedong-zhuan VI, ch.76 n.13: 3, 4'
         - 'w.mao-zedong-zhuan VI, ch. 77 n.8: 3'
         - 'via w.mao-zedong-zhuan VI, ch.77 n.8: 3'
-    tags: [name:mao-zedong, name:lin-biao, name:zhou-enlai, name:chen-boda, name:kang-sheng, polity:prc, polity:albania, vis:only:prc+albania@3.4.5, name:peci, name:wang-shusheng, name:yang-chengwu]
+    tags: [name:mao-zedong, name:lin-biao, name:zhou-enlai, name:chen-boda, name:kang-sheng, polity:prc, polity:al, vis:only:prc+al@3.4.5, name:peci, name:wang-shusheng, name:yang-chengwu]
   - id: cal.1967-12-18.china-leadership-2
     when: Dec. 18
     date: '1967-12-18'
@@ -2817,7 +2845,7 @@ entries:
     also: [vietnam-johnson-asia]
     c: 'Marcinkus to Valenti, by telephone, at the same hour as the day before: "My friend says he will be delighted to see your friend." Valenti: the President''s emissary, Jim Rowe, will be in Rome within hours to complete the plans, dealing with Marcinkus directly, not through the embassy. By Valenti''s account.'
     n: '[[w.valenti-very-human-president]], 280–81 (Valenti''s account; the same day the party leaves Andrews, 12:05 p.m.). See [[cal.1967-12-18.vietnam-prisoners-2]]. Names: Valenti, Rowe.'
-    tags: [name:valenti-jack, name:rowe-james-h-jr, polity:vatican]
+    tags: [name:valenti-jack, name:rowe-james-h-jr, polity:va]
   - id: cal.1967-12-19.china-leadership
     when: Dec. 19
     date: '1967-12-19'
@@ -2862,8 +2890,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1967-12-19.china-leadership
     c: Zhou receives the executive secretary of the Tanganyika African National Union and the Tanzania–China friendship delegation he leads.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 521 (Dec. 19, 1967; 1 p.m., Beijing); [[w.zhonghua-renmin-gongheguo-waijiao]], 185–186 (Dec. 19, 1967; the TANU friendship delegation under its executive secretary; Zhou: the more urgent matter is to keep national independence, shut out imperialism and old and new colonialism, win economic independence, with most strength against imperialism and the compradors at home; unite all anti-imperialist forces). The book names the secretary 姆塞克瓦. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 521 (Dec. 19, 1967; 1 p.m., Beijing); [[w.zhonghua-renmin-gongheguo-waijiao]], 185–186 (Dec. 19, 1967; the TANU friendship delegation under its executive secretary; Zhou: the more urgent matter is to keep national independence, shut out imperialism and old and new colonialism, win economic independence, with most strength against imperialism and the compradors at home; unite all anti-imperialist forces). The book names the secretary 姆塞克瓦. The order: after [[cal.1967-12-19.china-leadership]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 185, 185–186, its order on the pages). Names: Zhou Enlai.'
     src:
       c: 2807a39d
       rows:
@@ -2877,8 +2907,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [vietnam-hanoi, china-foreign]
+    follows:
+      - cal.1967-12-19.china-leadership-4
     c: Zhou receives the South Vietnam People's delegation led by Nguyễn Xuân Long (阮春龙) in the Great Hall of the People.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 521 (Dec. 19, 1967; afternoon; Great Hall of the People); [[w.zhonghua-renmin-gongheguo-waijiao]], 185 (Dec. 19, 1967; the delegation of the people of South Vietnam, led by Nguyễn Xuân Long and with Lê Thị Chi and Sơn Lộc as deputy heads); [[w.chen-yi-nianpu]], 1197 (under Nov. 19, 1967 (so printed); Zhou and others, Chen Yi among them, receive all the members of the delegation, with its deputy heads 黎氏芝 and 山禄). Names: Zhou Enlai, Nguyễn Xuân Long.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 521 (Dec. 19, 1967; afternoon; Great Hall of the People); [[w.zhonghua-renmin-gongheguo-waijiao]], 185 (Dec. 19, 1967; the delegation of the people of South Vietnam, led by Nguyễn Xuân Long and with Lê Thị Chi and Sơn Lộc as deputy heads); [[w.chen-yi-nianpu]], 1197 (under Nov. 19, 1967 (so printed); Zhou and others, Chen Yi among them, receive all the members of the delegation, with its deputy heads 黎氏芝 and 山禄). The order: after [[cal.1967-12-19.china-leadership-4]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 521, its order on the page). Names: Zhou Enlai, Nguyễn Xuân Long.'
     src:
       c: 615b2eda
       rows:
@@ -2897,8 +2929,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [vietnam-hanoi, china-foreign]
+    follows:
+      - cal.1967-12-19.china-leadership-5
     c: Zhou attends the rally of more than 10,000 of the capital's people celebrating the seventh anniversary of the founding of the National Liberation Front of South Vietnam.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 521 (Dec. 19, 1967; afternoon; Beijing); [[w.chen-yi-nianpu]], 1197 (under Nov. 19, 1967 (so printed), afternoon, the Great Hall of the People; Chen Yi at the capital''s rally for the Front''s seventh anniversary). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 521 (Dec. 19, 1967; afternoon; Beijing); [[w.chen-yi-nianpu]], 1197 (under Nov. 19, 1967 (so printed), afternoon, the Great Hall of the People; Chen Yi at the capital''s rally for the Front''s seventh anniversary). The order: after [[cal.1967-12-19.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 521, its order in the item). Names: Zhou Enlai.'
     src:
       c: 8cb08649
       rows:
@@ -2943,7 +2977,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 at Li Fuchun's 李富春 reception seeing off the delegation of the Albania–China Friendship Association led by Sh. Peçi 谢·佩奇.
     n: '[[w.chen-yi-nianpu]], 1197 (printed under Nov. 19, 1967, one of the items of 1195–1198 printed a month early, as their anniversaries and the other records show). The words: 晚上 (1197). Names: Chen Yi, Li Fuchun, Peçi.'
-    tags: [polity:prc, polity:albania, name:chen-yi, name:li-fuchun, ok:fields-place, name:peci]
+    tags: [polity:prc, polity:al, name:chen-yi, name:li-fuchun, ok:fields-place, name:peci]
     time_range:
       - 1967-12-19T11:00Z
       - 1967-12-19T14:00Z
@@ -3187,14 +3221,16 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 203: ?'
         - 'w.zhou-enlai-waijiao-huodong 521: 1'
         - 'w.chen-yi-nianpu 1197: ?'
-    tags: [name:zhou-enlai, polity:prc, vis:only:prc+pakistan]
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc+pk]
   - id: cal.1967-12-21.china-leadership-2
     when: Dec. 21
     date: '1967-12-21'
     thread: china-bomb
     also: [testing, china-zhou]
+    follows:
+      - cal.1967-12-21.china-leadership
     c: 'Zhou Enlai hears Luo Shunchu on preparation for the nuclear test. On the safety of the radar commander and tracking and photographing stations: if safe, do it; if not, not; in research and tests "safety first"; under socialism we care for men''s safety; in war there are sacrifices, in war on nature the test is whether a sacrifice is unavoidable; where not unavoidable, safety must be assured, and what is not worth it is not done.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 203 (Dec. 21, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Luo Shunchu.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 203 (Dec. 21, 1967, the item after). Made public: 2020. The order: after [[cal.1967-12-21.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 203, its order on the page). Names: Zhou Enlai, Luo Shunchu.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:luo-shunchu]
   - id: cal.1967-12-21.china-leadership-3
     when: Dec. 21
@@ -3319,8 +3355,10 @@ entries:
     time: 1967-12-22T05:50Z
     thread: china-zhou-foreign
     also: [africa, china-foreign, china-propaganda]
+    follows:
+      - cal.1967-12-22.china-leadership-3
     c: 'Zhou Enlai receives delegates of nineteen countries at the consultative meeting of the Afro-Asian Writers Association.{1} On a united front of Afro-Asian writers: the leading members take Marxism-Leninism and Mao Zedong Thought as the Association''s guide, but the programme need not state it in so many words, to suit the Party-minded level of the Afro-Asian and Latin American masses and the times.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 203–204 (Dec. 22, 1967, the item after); [[w.zhou-enlai-waijiao-huodong]], 521 (Dec. 22, 1967; 1:50 p.m., Hebei Hall, Great Hall of the People, delegates of nineteen states to the Afro-Asian Writers'' consultative meeting, led by Ceylon''s Sennanayake). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 203–204 (Dec. 22, 1967, the item after); [[w.zhou-enlai-waijiao-huodong]], 521 (Dec. 22, 1967; 1:50 p.m., Hebei Hall, Great Hall of the People, delegates of nineteen states to the Afro-Asian Writers'' consultative meeting, led by Ceylon''s Sennanayake). The order: after [[cal.1967-12-22.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 203–204, its order on the page). Names: Zhou Enlai.'
     src:
       c: fbf58ae4
       rows:
@@ -3397,22 +3435,27 @@ entries:
   - id: cal.1967-12-23.vietnam-2
     when: Dec. 23
     date: '1967-12-23'
+    time: 1967-12-23T19:55Z
     place: vatican-city
     thread: vietnam-prisoners
-    c: 'The Vatican, the Pope''s library.{1} Johnson with Paul VI: Hanoi believes "the U.S. will tire and fail just like France did"; "My right hand keeps the pressure steady and with my left hand we seek negotiations." He asks the Pope to persuade Thiệu to talk informally with the NLF, and to send a representative to the prisoners North and South; the Pope: "I think I can do something," and asks the Christmas truce extended. An aide-mémoire: no halt, for every past cessation "has been used by the other side to accelerate the movement of supplies and men." Johnson gives him a bust of himself.{2}'
-    n: '[[w.berman-lyndon-johnsons-war]], 114, 124–25, 137; [[w.branch-at-canaans-edge]], 665–66 ("My right hand keeps the pressure steady"; the Pope, "I can never agree to war"; the sentence removed from the statement); [[w.valenti-very-human-president]], 286–91 (the Pope''s library, 8:55 to 10:17 p.m., Valenti taking notes, Rostow brought in midway; the Christmas truce asked extended; the prisoners; the Pope objects to "we will never surrender South Vietnam to aggression or attack" in the draft release and Johnson strikes it; read here only in part, 286–89 by search). To check: transcript of the meeting with the Pope, Dec. 23, 1967, LBJ Library (cited by [[w.berman-lyndon-johnsons-war]], 137 n.11); Notes, "Meeting of the Pope and the President," Dec. 23, 1967, Meeting Notes File, Box 2, p. 2, LBJ (cited by [[w.branch-at-canaans-edge]], 665); Notes, "Meeting of the Pope and the President," Dec. 23, 1967, Meeting Notes File, Box 2, p. 2, LBJ (cited by [[w.branch-at-canaans-edge]], 665); Valenti, *Norton, 1975; Pocket Books, 1977, 1976.* (n.d.), 228–32 (cited by [[w.branch-at-canaans-edge]], 665); "Johnson Confers with Pope Paul on Vietnam War," [*New York Times*, Dec. 24, 1967](https://timesmachine.nytimes.com/timesmachine/1967/12/24/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 666); Valenti, *Norton, 1975; Pocket Books, 1977, 1976.* (n.d.), 232–38 (cited by [[w.branch-at-canaans-edge]], 666). Check: Berman''s epigraph dates the meeting Dec. 22, the text the day before Christmas. See [[cal.1967-12-19.vietnam]]. Names: Johnson, Paul VI, Nguyễn Văn Thiệu.'
+    c: 'The Vatican, the Pope''s library.{1} Johnson with Paul VI: Hanoi believes "the U.S. will tire and fail just like France did"; "My right hand keeps the pressure steady and with my left hand we seek negotiations." He asks the Pope to persuade Thiệu to talk informally with the NLF, and to send a representative to the prisoners North and South; the Pope: "I think I can do something," and asks the Christmas truce extended. An aide-mémoire: no halt, for every past cessation "has been used by the other side to accelerate the movement of supplies and men." Johnson gives him a bust of himself.{2} Valenti takes notes; the meeting runs from 8:55 to 10:17 p.m., the Pope with Cardinal Cicognani and Archbishop Benelli, Monsignor Marcinkus interpreting; Rostow, fetched by Valenti, joins midway.{3} The Pope: "you must understand I can never agree to war"; he suggests a halt in the bombing, "a more defensive war." Johnson refuses to extend the truce.{4} The Pope objects to a sentence of the draft joint statement, "We will never surrender South Vietnam to aggression or attack"; Johnson strikes it.{5}'
+    n: '[[w.berman-lyndon-johnsons-war]], 114, 124–25, 137; [[w.branch-at-canaans-edge]], 665–66 ("My right hand keeps the pressure steady"; the Pope, "I can never agree to war"; the sentence removed from the statement); [[w.valenti-very-human-president]], 286–91 (the Pope''s library, 8:55 to 10:17 p.m., Valenti taking notes, Rostow brought in midway; the Christmas truce asked extended; the prisoners; the Pope objects to "we will never surrender South Vietnam to aggression or attack" in the draft release and Johnson strikes it; read here only in part, 286–89 by search); [[w.valenti-very-human-president]], 286–87, 291; [[w.branch-at-canaans-edge]], 665; [[w.valenti-very-human-president]], 291; [[w.branch-at-canaans-edge]], 665–66. To check: transcript of the meeting with the Pope, Dec. 23, 1967, LBJ Library (cited by [[w.berman-lyndon-johnsons-war]], 137 n.11); Notes, "Meeting of the Pope and the President," Dec. 23, 1967, Meeting Notes File, Box 2, p. 2, LBJ (cited by [[w.branch-at-canaans-edge]], 665); Notes, "Meeting of the Pope and the President," Dec. 23, 1967, Meeting Notes File, Box 2, p. 2, LBJ (cited by [[w.branch-at-canaans-edge]], 665); Valenti, *Norton, 1975; Pocket Books, 1977, 1976.* (n.d.), 228–32 (cited by [[w.branch-at-canaans-edge]], 665); "Johnson Confers with Pope Paul on Vietnam War," [*New York Times*, Dec. 24, 1967](https://timesmachine.nytimes.com/timesmachine/1967/12/24/issue.html), at 1 (cited by [[w.branch-at-canaans-edge]], 666); Valenti, *Norton, 1975; Pocket Books, 1977, 1976.* (n.d.), 232–38 (cited by [[w.branch-at-canaans-edge]], 666). Check: Berman''s epigraph dates the meeting Dec. 22, the text the day before Christmas. See [[cal.1967-12-19.vietnam]]. Names: Johnson, Paul VI, Nguyễn Văn Thiệu, Valenti, Rostow.'
     src:
-      c: de1eac73
+      c: c8ea4d3c
       rows:
         - 'w.berman-lyndon-johnsons-war 114, 124–25, 137: 1, 2'
         - 'via x.1967-12-23.meeting-of-the-pope-and-the: 1, 2'
-        - 'w.branch-at-canaans-edge 665–66: ?'
         - 'via x.1967-12-23.notes-meeting-of-the-pope-and: 1, 2'
         - 'via x.1967-12-23.notes-meeting-of-the-pope-and-2: 1, 2'
         - 'via x.undated.valenti-jack-avery-human-president-norton: 1, 2'
         - 'via x.1967-12-24.johnson-confers-with-pope-paul-on: 1, 2'
         - 'w.valenti-very-human-president 286–91: 1'
-    tags: [name:johnson-lyndon-b, name:paul-vi, name:nguyen-van-thieu]
+        - 'w.valenti-very-human-president 286–87, 291: 3'
+        - 'w.branch-at-canaans-edge 665: 4'
+        - 'w.valenti-very-human-president 291: 5'
+        - 'w.branch-at-canaans-edge 665–66: 5'
+    tags: [name:johnson-lyndon-b, name:paul-vi, name:nguyen-van-thieu, name:valenti-jack, name:rostow-walt-w, ok:note-substance]
+    time_zone: Europe/Rome
   - id: cal.1967-12-23.vietnam-air-war
     when: Dec. 23
     date: '1967-12-23'
@@ -3486,7 +3529,7 @@ entries:
     also: [vietnam-johnson-asia]
     c: 'Karachi, the tarmac, Johnson with Ayub Khan. Hugh Sidey of *Time* to Valenti: "This is a flying circus"; "It is Rome, isn''t it?" Valenti will not say. Aboard, Johnson to Valenti: "As of now, I am running the president''s airplane, not Sidey"; he will give the press no notice, showing him a top secret message from Rome: the Secret Service advises another landing place, Communist crowds planning to meet him. By Valenti''s account.'
     n: '[[w.valenti-very-human-president]], 281–83 (Valenti''s account). See [[cal.1967-12-19.vietnam]]. Names: Ayub Khan, Sidey, Valenti, Johnson.'
-    tags: [name:ayub-khan-mohammad, name:sidey-hugh, name:valenti-jack, name:johnson-lyndon-b, polity:italy]
+    tags: [name:ayub-khan-mohammad, name:sidey-hugh, name:valenti-jack, name:johnson-lyndon-b, polity:it]
   - id: cal.1967-12-23.china-leadership
     when: Dec. 23
     date: '1967-12-23'
@@ -3500,16 +3543,20 @@ entries:
     date: '1967-12-23'
     thread: china-zhou
     also: [china-economy, china-army]
+    follows:
+      - cal.1967-12-23.china-leadership
     c: Zhou Enlai calls the State Council business group meeting, having his secretary ask beforehand for the defence industry's 1967 output and 1968 plan, the coal brief and the daily railway report, and for the Second to Seventh Ministries of Machine Building each to send a control-committee head and a minister or vice-minister running business.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 204 (Dec. 23, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 204 (Dec. 23, 1967, the item after). Made public: 2020. The order: after [[cal.1967-12-23.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 204, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-12-23.china-leadership-3
     when: Dec. 23
     date: '1967-12-23'
     thread: china-wuhan
     also: [china-zhou-cr, china-economy]
+    follows:
+      - cal.1967-12-23.china-leadership-2
     c: 'Zhou Enlai receives the delegates of the three Northeast provinces and tells those who go to factories to stir armed fights and stop production to stop: let the working class settle its own questions; no new factions, no more linking up. To judge Mao Zedong Thought by "plant and plant great" and "absolute authority" is unserious. Chen Boda, Kang Sheng, Yao Wenyuan and others are at the reception.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 204 (Dec. 23, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Chen Boda, Kang Sheng, Yao Wenyuan.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 204 (Dec. 23, 1967, the item after). Made public: 2020. The order: after [[cal.1967-12-23.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 204, its order on the page). Names: Zhou Enlai, Chen Boda, Kang Sheng, Yao Wenyuan.'
     tags: [name:zhou-enlai, name:chen-boda, name:kang-sheng, name:yao-wenyuan, name:chen-xilian, polity:prc, vis:only:prc]
   - id: cal.1967-12-23.china-leadership-4
     when: Dec. 23
@@ -3552,8 +3599,10 @@ entries:
     date: '1967-12-24'
     place: washington
     thread: program
+    follows:
+      - cal.1967-12-24.vietnam-johnson-asia
     c: 'Afternoon, in the White House theater, televised: Johnson''s résumé of the trip combined with a Christmas message to the nation. Harry McPherson, the Valentis and Rusk are with him; Christmas pictures follow.'
-    n: '[[w.johnson-white-house-diary]], 606. To check: the Public Papers, 1967, Dec. 24. Names: Johnson, McPherson, Rusk.'
+    n: '[[w.johnson-white-house-diary]], 606. The order: after [[cal.1967-12-24.vietnam-johnson-asia]], the diary''s order alone ([[w.johnson-white-house-diary]], 605–06, 606, under the day''s heading). To check: the Public Papers, 1967, Dec. 24. Names: Johnson, McPherson, Rusk.'
     tags: [name:johnson-lyndon-b, name:mcpherson-harry, name:rusk-dean]
   - id: cal.1967-12-25.vietnam
     when: Dec. 25
@@ -3915,7 +3964,7 @@ entries:
     thread: middle-east
     c: Tel Aviv. The United States submits to Israel a bill for $3.3 million in compensation for the families of the 34 Navy men killed in the attack on the *Liberty*, June 8.
     n: '"U.S. Asks Israel to Pay $3.3-Million for Attack" (AP), [*New York Times*, Jan. 6, 1968](https://timesmachine.nytimes.com/timesmachine/1968/01/06/issue.html), at 4. See [[cal.1967-06-08.middle-east]]. Made public: McCloskey, Jan. 5, 1968. Check: the bill''s form and who presented it.'
-    tags: [polity:us, polity:israel]
+    tags: [polity:us, polity:il]
   - id: cal.1967-12-29.china-leadership-3
     when: Dec. 29
     date: '1967-12-29'
@@ -3989,7 +4038,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 186: all'
         - 'w.chen-yi-nianpu 1198: ?'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    tags: [polity:prc, polity:jp, name:chen-yi]
     time_range:
       - 1967-12-30T04:00Z
       - 1967-12-30T10:00Z
@@ -4686,13 +4735,13 @@ entries:
     also: [soviet-union, comecon]
     c: Prague. The Czechoslovak party's Central Committee asks Novotný to resign as its head.
     n: '[[w.khoo-collateral-damage]], 46. To check: [[w.ouimet-rise-and-fall-of]], 20 (cited by [[w.khoo-collateral-damage]], 46 n.9). Check: the day. Names: Novotný.'
-    tags: [polity:czechoslovakia, name:novotny-antonin, vis:only:czechoslovakia]
+    tags: [polity:cs, name:novotny-antonin, vis:only:cs]
   - id: cal.1967-12.china-leadership-10
     when: Dec., after the 26th
     date: 1967-12
     at: after 1967-12-26
     thread: china-leadership
-    c: Chen Yi 陈毅, told of his father's death, has his wife Zhang Qian 张茜 write for him to his brother Chen Jirang 陈季让 at Chengdu 成都, mourning their father, thanking Chen Jirang and his wife, their sister 杨三姐 and the nephews for their care of him, asking that the house and furniture their parents rented from the state be returned, and enclosing 100 yuan for the burial.
+    c: Chen Yi 陈毅, told of his father's death, has his wife Zhang Qian 张茜 write for him to his brother Chen Jirang 陈季让 at Chengdu 成都, mourning their father, thanking Chen Jirang and his wife, their sister Yang Sanjie 杨三姐 and the nephews for their care of him, asking that the house and furniture their parents rented from the state be returned, and enclosing 100 yuan for the burial.
     n: '[[w.chen-yi-nianpu]], 1198. Made public: 1995. Names: Chen Yi, Zhang Qian.'
     tags: [polity:prc, name:chen-yi, ok:fields-place, vis:only:prc, name:zhang-qian]
   - id: cal.1967-12.china

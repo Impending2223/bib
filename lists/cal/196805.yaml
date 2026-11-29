@@ -78,8 +78,9 @@ entries:
   - id: cal.1968-05-01.robert-kennedy-2
     when: May 1
     date: '1968-05-01'
+    place: south-dakota
     thread: robert-kennedy-campaign-primaries
-    also: [elections-1968]
+    also: [elections-1968, american-indians]
     c: 'South Dakota, a meeting of the campaign, by its notes, on the Indian reservations: Kennedy''s remarks in the Senate on their conditions to be given out; Indians to be registered (nearly a thousand by the primary, by Palermo).'
     n: '[[w.palermo-in-his-own-right]], 209. To check: notes of a meeting, May 1, 1968, RFK Papers, JFK Library (cited by [[w.palermo-in-his-own-right]], 209 n.99). Names: Robert Kennedy. Check: the notes'' matter (Palermo, 209, cites them with the release for the campaign among the Indians).'
     src:
@@ -510,7 +511,7 @@ entries:
       c: e00bdd4a
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 194: all'
-    tags: [polity:prc, polity:gdr]
+    tags: [polity:prc, polity:ddr]
   - id: cal.1968-05-04.governors-nc
     when: May 4
     date: '1968-05-04'
@@ -581,7 +582,7 @@ entries:
       rows:
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 256: ?'
         - 'w.schattenberg-brezhnev 274: 2'
-    tags: [name:brezhnev-leonid, name:dubcek-alexander, name:podgorny-nikolai-v, name:kosygin-aleksei, name:katushev-konstantin-f, polity:ussr, polity:czechoslovakia, name:bilak, name:cernik, name:rusakov, name:smrkovsky]
+    tags: [name:brezhnev-leonid, name:dubcek-alexander, name:podgorny-nikolai-v, name:kosygin-aleksei, name:katushev-konstantin-f, polity:ussr, polity:cs, name:bilak, name:cernik, name:rusakov, name:smrkovsky]
   - id: cal.1968-05-04.china-leadership
     when: May 4
     date: '1968-05-04'
@@ -602,7 +603,7 @@ entries:
       c: ba9c9daf
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 194: all'
-    tags: [polity:prc, polity:hungary]
+    tags: [polity:prc, polity:hu]
   - id: cal.1968-05-04.vietnam-may-offensive
     when: May 4–8
     date: '1968-05-04'
@@ -971,24 +972,32 @@ entries:
     date: '1968-05-06'
     thread: china-zhou
     also: [india-and-china-cultural-revolution]
+    follows:
+      - cal.1968-05-06.china-leadership
     c: Zhou Enlai has his secretary ask Yu Qiuli about output at Ningxia's Shizuishan coal mine.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 228 (May 6, 1968). Made public: 2020. Names: Zhou Enlai, Yu Qiuli.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 228 (May 6, 1968). Made public: 2020. The order: after [[cal.1968-05-06.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 227–228, 228). Names: Zhou Enlai, Yu Qiuli.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:yu-qiuli]
   - id: cal.1968-05-06.china-leadership-3
     when: May 6
     date: '1968-05-06'
     thread: china-class-ranks
     also: [china-zhou-cr, china-army]
+    follows:
+      - cal.1968-05-06.china-leadership
+      - cal.1968-05-06.china-leadership-2
     c: 'Zhou Enlai talks with Wang Xiaoyu and Yang Dezhi and, on their draft report on the Xuzhou and Haizhou question, writes Zhao Jun and Liang Jiwei of the Jiangsu Military District: five points in it bear on the District and the provincial revolutionary committee; they are to call the District''s standing committee members in the study class and the people of the Xuzhou-Haizhou sub-districts and armed forces departments and give their views in writing, for discussion at tomorrow night''s liaison meeting, then Xu Shiyou''s view, then the Center. The report proposes dissolving the "Northern Jiangsu Joint Committee" at Guanyun, a cross-province, cross-trade secret body and a main source of the long fighting at Lianyungang, handing Xu-Hai''s farm, industrial and civil affairs to the Jiangsu committee, and relieving the Xuzhou sub-district and the eight counties'' armed forces departments of the support-the-left task.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 228 (May 6, 1968). Made public: 2020. Names: Zhou Enlai, Xu Shiyou, Wang Xiaoyu, Yang Dezhi.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 228 (May 6, 1968). Made public: 2020. The order: after [[cal.1968-05-06.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 227–228, 228). The order: after [[cal.1968-05-06.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 228, its order on the page). Names: Zhou Enlai, Xu Shiyou, Wang Xiaoyu, Yang Dezhi.'
     tags: [polity:prc, name:zhou-enlai, name:xu-shiyou, vis:only:prc, name:wang-xiaoyu, name:yang-dezhi]
   - id: cal.1968-05-06.china-leadership-4
     when: May 6
     date: '1968-05-06'
     thread: china-class-ranks
     also: [china-zhou-cr]
+    follows:
+      - cal.1968-05-06.china-leadership
+      - cal.1968-05-06.china-leadership-3
     c: 'Zhou Enlai, answering Li Fuchun and Li Xiannian on whether the foreign-dealing units of the Ministry of Communications'' ports and other departments are to use their revolutionary committees'' names or the old: outward dealings are all to use the old names, with no documents issued or signed in the committees'' names.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 228 (May 6, 1968). Made public: 2020. Names: Zhou Enlai, Li Fuchun, Li Xiannian.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 228 (May 6, 1968). Made public: 2020. The order: after [[cal.1968-05-06.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 227–228, 228). The order: after [[cal.1968-05-06.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 228, its order on the page). Names: Zhou Enlai, Li Fuchun, Li Xiannian.'
     tags: [polity:prc, name:zhou-enlai, name:li-fuchun, name:li-xiannian, vis:only:prc]
   - id: cal.1968-05-06.vietnam-may-offensive-2
     when: May 6–9
@@ -1302,6 +1311,7 @@ entries:
   - id: cal.1968-05-08.war-opposition
     when: May 8
     date: '1968-05-08'
+    place: michigan
     thread: war-opposition
     c: Michigan. Clergy and Laymen Concerned pickets Dow Chemical's annual stockholders' meeting; several inside hold a "teach-in" before the 1,500; Dow's chairman calls Fernandez a "fascist."
     n: '[[w.wells-war-within]], 263. Check: the place.'
@@ -1347,15 +1357,17 @@ entries:
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 257: ?'
         - 'w.schattenberg-brezhnev 275: 2'
         - 'w.khoo-collateral-damage 47: ?'
-    tags: [name:brezhnev-leonid, name:gomu-ka-w-adys-aw, name:kadar-janos, name:ulbricht-walter, name:zhivkov-todor, name:podgorny-nikolai-v, name:kosygin-aleksei, polity:ussr, polity:poland, polity:gdr, polity:bulgaria, polity:hungary, vis:only:ussr+bulgaria+gdr+hungary+poland]
+    tags: [name:brezhnev-leonid, name:gomu-ka-w-adys-aw, name:kadar-janos, name:ulbricht-walter, name:zhivkov-todor, name:podgorny-nikolai-v, name:kosygin-aleksei, polity:ussr, polity:pl, polity:ddr, polity:bg, polity:hu, vis:only:ussr+bg+ddr+hu+pl]
   - id: cal.1968-05-08.china-leadership
     when: May 8
     date: '1968-05-08'
     place: peking
     thread: china-class-ranks
     also: [china-mao-cr]
+    follows:
+      - cal.1968-05-08.china-leadership-2
     c: 'Mao with the Cultural Revolution Group''s members, Peking: wants Chen Yi, Li Xiannian, Nie Rongzhen, Ye Jianying, Liu Bocheng, Xu Xiangqian and other vice premiers and marshals called in to talk.{1} On the cadres attacked: 95 percent good;{2} no forced confessions, weigh evidence; the Yan''an rule of no killing, few arrests;{3} the "Wu Hao notice" a fake.{4}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 8, 1968; [[w.zhou-enlai-nianpu-1949-2020]], III, 229 (May 8, 1968; the reception and the talk on the Wu Hao notice); [[w.mao-zedong-zhuan]], VI, ch. 77 nn.11, 49 (May 8, in a talk with the members of the Cultural Revolution Group''s liaison meeting 中央文革碰头会, Mao: we fixed one rule at Yan''an, no killing, most not arrested; go by evidence and corroboration, not confession, since pressed men confess and the pressing grows; the Party''s history has its lessons, the AB Corps in Jiangxi, the arrests of Social Democrats in Fujian, the Reorganization Clique and the Third Party in E-Yu-Wan, n.11; the same record, n.49: the materials gathered on Liu Shaoqi are not all to be believed (his plotting with the Americans in the winter of 1946 and the sending of Shen Qizhen 沈其震 to Truman and Acheson through Stuart is a fabrication), Zhou doubts the account of Liu''s visit to Nanjing before the war, and no killing is best, the survivors can work and can testify; the book says nothing of the marshals, the cadres ''ninety-five percent good'' or the ''Wu Hao notice''). Made public: 2013. Check: [[w.zhou-enlai-nianpu-1949-2020]], III, 229 (May 8, 1968), puts the talk in a break of the reception of the study classes'' and the railway conference''s delegates, has Mao say that even Xu Shiyou, past sixty, did not know the "Wu Hao notice" was the enemy''s forgery, and has Zhou tell the notice''s origin and say he has had the papers and his report photocopied and will write an account. Check: Made public: the *Mao Zedong zhuan* prints the act in its 2011 text ([[w.mao-zedong-zhuan]], VI, ch. 77), by its postscript first in 2003 ([[w.xianzhi-mao-zedong-zhuan-1949]]), earlier than the year given; earlier still if the 1997 edition of the Zhou chronology ([[w.zhou-enlai-nianpu-1949]]), cited here, prints it. To check: Mao Zedong 毛泽东, talk with the members of the Cultural Revolution Group''s liaison meeting 中央文革碰头会 (record 谈话记录), May 8, 1968 (cited by [[w.mao-zedong-zhuan]], VI, ch. 77 n.11). Names: Mao Zedong, Chen Yi, Li Xiannian, Nie Rongzhen, Ye Jianying, Liu Bocheng, Xu Xiangqian, Liu Bocheng.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 8, 1968; [[w.zhou-enlai-nianpu-1949-2020]], III, 229 (May 8, 1968; the reception and the talk on the Wu Hao notice); [[w.mao-zedong-zhuan]], VI, ch. 77 nn.11, 49 (May 8, in a talk with the members of the Cultural Revolution Group''s liaison meeting 中央文革碰头会, Mao: we fixed one rule at Yan''an, no killing, most not arrested; go by evidence and corroboration, not confession, since pressed men confess and the pressing grows; the Party''s history has its lessons, the AB Corps in Jiangxi, the arrests of Social Democrats in Fujian, the Reorganization Clique and the Third Party in E-Yu-Wan, n.11; the same record, n.49: the materials gathered on Liu Shaoqi are not all to be believed (his plotting with the Americans in the winter of 1946 and the sending of Shen Qizhen 沈其震 to Truman and Acheson through Stuart is a fabrication), Zhou doubts the account of Liu''s visit to Nanjing before the war, and no killing is best, the survivors can work and can testify; the book says nothing of the marshals, the cadres ''ninety-five percent good'' or the ''Wu Hao notice''). Made public: 2013. Check: [[w.zhou-enlai-nianpu-1949-2020]], III, 229 (May 8, 1968), puts the talk in a break of the reception of the study classes'' and the railway conference''s delegates, has Mao say that even Xu Shiyou, past sixty, did not know the "Wu Hao notice" was the enemy''s forgery, and has Zhou tell the notice''s origin and say he has had the papers and his report photocopied and will write an account. Check: Made public: the *Mao Zedong zhuan* prints the act in its 2011 text ([[w.mao-zedong-zhuan]], VI, ch. 77), by its postscript first in 2003 ([[w.xianzhi-mao-zedong-zhuan-1949]]), earlier than the year given; earlier still if the 1997 edition of the Zhou chronology ([[w.zhou-enlai-nianpu-1949]]), cited here, prints it. The order: after [[cal.1968-05-08.china-leadership-2]], the page''s own words in one item (接见间歇, in a break of the reception) ([[w.zhou-enlai-nianpu-1949-2020]], III, 229). To check: Mao Zedong 毛泽东, talk with the members of the Cultural Revolution Group''s liaison meeting 中央文革碰头会 (record 谈话记录), May 8, 1968 (cited by [[w.mao-zedong-zhuan]], VI, ch. 77 n.11). Names: Mao Zedong, Chen Yi, Li Xiannian, Nie Rongzhen, Ye Jianying, Liu Bocheng, Xu Xiangqian, Liu Bocheng.'
     src:
       c: f223efe4
       rows:
@@ -1636,6 +1648,7 @@ entries:
   - id: cal.1968-05-10.vietnam-operations
     when: May 10
     date: '1968-05-10'
+    place: kham-duc
     thread: vietnam-operations
     c: Khâm Đức.{1} The 2d North Vietnamese Division's assault on Ngok Tavak, the smaller camp seven kilometers southwest of the Special Forces camp at Khâm Đức, Quảng Tín; its defenders abandon it. The Americal Division sends reinforcements to Khâm Đức (Golden Valley).{2}
     n: '[[w.villard-united-states-army-in]], 539–543; [[w.cosmas-joint-chiefs-of-staff]], 208 (the assault, May 10). To check: [[w.mcleroy-bait]]. Check: Cosmas, 208, has the division assault the Khâm Đức camp itself May 10.'
@@ -1903,8 +1916,10 @@ entries:
     date: '1968-05-11'
     thread: china-class-ranks
     also: [china-zhou-cr]
+    follows:
+      - cal.1968-05-11.china-leadership-2
     c: 'Zhou Enlai tells Li Xiannian, Wen Yucheng, Yang Jie and the Railway Ministry''s military representatives to meet and go over the national railway and communications conference''s papers: criticism by name in them is to be fitting, taking the lesson of Liu Peishan''s suicide; a short outline may be written setting out the questions that need the Center''s position.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 229–230 (May 11, 1968). Made public: 2020. Names: Zhou Enlai, Li Xiannian, Wen Yucheng, Liu Peishan.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 229–230 (May 11, 1968). Made public: 2020. The order: after [[cal.1968-05-11.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 229, 229–230, its order on the pages). Names: Zhou Enlai, Li Xiannian, Wen Yucheng, Liu Peishan.'
     tags: [polity:prc, name:zhou-enlai, name:li-xiannian, vis:only:prc, name:liu-peishan, name:wen-yucheng]
   - id: cal.1968-05-11.vietnam-may-offensive
     when: May 11–13
@@ -2117,7 +2132,7 @@ entries:
       c: f46bfa1a
       rows:
         - 'w.zhou-enlai-waijiao-huodong 524: all'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc+albania]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc+al]
     time_zone: Asia/Shanghai
   - id: cal.1968-05-13.china
     when: May 13
@@ -2131,7 +2146,7 @@ entries:
       c: a65222ad
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 195: all'
-    tags: [polity:prc, polity:mongolia]
+    tags: [polity:prc, polity:mn]
   - id: cal.1968-05-13.china-leadership-3
     when: May 13
     date: '1968-05-13'
@@ -2375,7 +2390,7 @@ entries:
       c: a7b45693
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 195: all'
-    tags: [polity:prc, polity:guinea]
+    tags: [polity:prc, polity:gn]
   - id: cal.1968-05-14.china-leadership-2
     when: May 14
     date: '1968-05-14'
@@ -2699,8 +2714,10 @@ entries:
     date: '1968-05-16'
     thread: china-mao
     also: [china-propaganda]
+    follows:
+      - cal.1968-05-16.china-leadership
     c: 'Mao 毛泽东, on the draft editorial of the *Renmin ribao* 人民日报, *Hongqi* 红旗 and *Jiefangjun bao* 解放军报, ''An epoch-making document'' (Huashidai de wenxian 划时代的文献), for the second anniversary of the publication of the Circular of May 16, sent by Chen Boda 陈伯达 and Yao Wenyuan 姚文元 the morning of May 16: ''Can be issued.'''
-    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 250 (May 16, 1968). The article was printed May 17 (XIX, 250 n.1). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. To check: Chen Boda and Yao Wenyuan, draft of the editorial of the Renmin ribao, Hongqi and Jiefangjun bao ''An epoch-making document'', for the second anniversary of the Circular of May 16, sent to Mao the morning of May 16, 1968; printed May 17 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 250 n.1). Names: Mao Zedong, Chen Boda, Yao Wenyuan.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 250 (May 16, 1968). The article was printed May 17 (XIX, 250 n.1). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. The order: after [[cal.1968-05-16.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 4, 16, 250). To check: Chen Boda and Yao Wenyuan, draft of the editorial of the Renmin ribao, Hongqi and Jiefangjun bao ''An epoch-making document'', for the second anniversary of the Circular of May 16, sent to Mao the morning of May 16, 1968; printed May 17 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 250 n.1). Names: Mao Zedong, Chen Boda, Yao Wenyuan.'
     src:
       c: 7dfe087a
       rows:
@@ -2735,7 +2752,7 @@ entries:
     also: [latin-america]
     c: Chen Yi 陈毅 receives the Brazilian friend *Gandidu Da Gesida Alagong* 甘迪度·达·哥斯达·阿拉贡, visiting Peking 北京.
     n: '[[w.chen-yi-nianpu]], 1202. The words: 下午 (1202). Names: Chen Yi.'
-    tags: [polity:prc, polity:brazil, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:br, name:chen-yi, ok:fields-place]
     time_range:
       - 1968-05-16T04:00Z
       - 1968-05-16T10:00Z
@@ -2783,6 +2800,7 @@ entries:
   - id: cal.1968-05-17.robert-kennedy-2
     when: May 17
     date: '1968-05-17'
+    place: south-dakota
     thread: robert-kennedy-campaign-primaries
     also: [elections-1968]
     c: 'South Dakota, a report of a meeting of the campaign: COPE''s people in several primary States acting as Humphrey''s advance men to get out the labor vote.'
@@ -3097,7 +3115,7 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 at the Capital Airport 首都机场, Peking 北京, to welcome the joint Guinea–Mali friendship delegation led by Mali's Foreign Minister Ousmane Ba 乌斯曼·巴 and Guinea's Foreign Minister Lansana Béavogui 兰萨纳·贝阿沃吉.
     n: '[[w.chen-yi-nianpu]], 1202–1203. Names: Chen Yi.'
-    tags: [polity:prc, polity:mali, polity:guinea, name:chen-yi]
+    tags: [polity:prc, polity:ml, polity:gn, name:chen-yi]
   - id: cal.1968-05-18.china-leadership-5
     when: May 18
     date: '1968-05-18'
@@ -3107,7 +3125,7 @@ entries:
       - cal.1968-05-18.china-leadership-4
     c: 'Chen Yi 陈毅 and Li Xiannian 李先念 give a banquet welcoming the Guinea–Mali delegation led by Ousmane Ba and Lansana Béavogui. Chen Yi''s speech: relations grown since diplomatic ties; Mao''s statement for the American Negroes'' fight is support for the Africans'' too; Vietnam will win in a protracted war, and the American and Israeli aggressors will fail before the Arabs; the modern revisionists'' double-dealing condemned.'
     n: '[[w.chen-yi-nianpu]], 1203. The words: 晚上 (1203). Names: Chen Yi, Li Xiannian, Mao Zedong.'
-    tags: [polity:prc, polity:mali, polity:guinea, name:chen-yi, name:li-xiannian, name:mao-zedong, ok:fields-place]
+    tags: [polity:prc, polity:ml, polity:gn, name:chen-yi, name:li-xiannian, name:mao-zedong, ok:fields-place]
     time_range:
       - 1968-05-18T11:00Z
       - 1968-05-18T14:00Z
@@ -3176,7 +3194,7 @@ entries:
     thread: china-class-ranks
     also: [china-mao-cr, china-economy]
     c: 'Mao, Peking: reads Yao Wenyuan''s Xinhua report on the Peking Xinhua Printing Works'' military control committee''s way of dealing with enemies in the plant, and proposes it for all China: read it to the Group, revise, add a comment.{1} "Best of its kind I have seen."{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 19, 1968; [[w.jianguo-yilai-mao-zedong]], XIX, 251–252 (May 19, 1968; Mao''s note to Yao Wenyuan: print a few thousand copies for the comrades concerned, read it once at the liaison meeting, revise and add a comment before sending it out; he has twice heard of the situation from individual comrades and asks Yao to go and look and ask there; the material is Quick-news special issue *Wenhua geming dongtai* no. 1220 of May 12, sent by Yao May 13); [[w.macfarquhar-maos-last-revolution]], 255 (Mao to Yao Wenyuan on the report: "Of this kind of written documents that I have seen, this is the best one"); [[w.mao-zedong-zhuan]], VI, ch. 77 n.12 (a few days after the talks of May 8 and 11 Mao writes on the Xinhua internal special issue of *Wenhua geming dongtai* 《文化革命动向》, no. 1220, carrying ''The experience of the military control commission of the Peking Xinhua Printing Works in rousing the masses to struggle against the enemy'': ''suggest this be sent out to the whole country'' and ''of the like materials I have seen, this is the best written''; he underlines passages (policy and tactics are the life of the Party; follow behind the masses or lead them; hold to a strict line yet unite with those who made serious errors) and double-underlines ''push and he falls, pull and he stands''; the Center and the Cultural Revolution Group send it out; the manuscript dated May 19, 1968; the book does not name Yao Wenyuan, n.12). [[w.yang-jisheng-tiandi-fanfu]], II, 595 (Mao: "of the materials of this kind I have read, this is the best written"); [[w.dikotter-cultural-revolution]], 184 n.3 (Mao reads the report on a Peking printing plant where troops of the Central Guard Unit, following the circular of Feb. 5, uncovered more than twenty enemy agents: "Of all the material of this kind that I have read, this one is the best written"). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 77). To check: Xinhua News Agency, internal reference special issue Cultural Revolution Trends (Wenhua geming dongtai 文化革命动向) no. 1220, May 12, 1968: ''The experience of the military control committee of the Peking Xinhua Printing Works in rousing the masses to struggle against the enemy'' (Beijing Xinhua yinshuachang junguanhui fadong qunzhong kaizhan dui di douzheng de jingyan 北京新华印刷厂军管会发动群众开展对敌斗争的经验), sent to Mao by Yao Wenyuan May 13; the Center and the Group forwarded it to the whole country May 25 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 251 n.1); Zhongfa [1968] 74, May 25, 1968, in [[w.wenhua-dageming-yanjiu-ziliao]], II, 126 (cited by [[w.macfarquhar-maos-last-revolution]], 255 n.8); Mao Zedong 毛泽东, comment on the Xinhua *Wenhua geming dongtai* 《文化革命动向》 no. 1220 (manuscript 手稿), May 19, 1968 (cited by [[w.mao-zedong-zhuan]], VI, ch. 77 n.12); Mao Zedong, "Guanyu ''Beijing Xinhua yinshuachang junguanhui fadong qunzhong kaizhan duidi douzheng de jingyan'' de pishi," May 25, 1968, Cultural Revolution Database (cited by [[w.dikotter-cultural-revolution]], 184 n.3). Names: Mao Zedong, Yao Wenyuan.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 19, 1968; [[w.jianguo-yilai-mao-zedong]], XIX, 251–252 (May 19, 1968; Mao''s note to Yao Wenyuan: print a few thousand copies for the comrades concerned, read it once at the liaison meeting, revise and add a comment before sending it out; he has twice heard of the situation from individual comrades and asks Yao to go and look and ask there; the material is Quick-news special issue *Wenhua geming dongtai* no. 1220 of May 12, sent by Yao May 13); [[w.macfarquhar-maos-last-revolution]], 255 (Mao to Yao Wenyuan on the report: "Of this kind of written documents that I have seen, this is the best one"); [[w.mao-zedong-zhuan]], VI, ch. 77 n.12 (a few days after the talks of May 8 and 11 Mao writes on the Xinhua internal special issue of *Wenhua geming dongtai* 《文化革命动向》, no. 1220, carrying ''The experience of the military control commission of the Peking Xinhua Printing Works in rousing the masses to struggle against the enemy'': ''suggest this be sent out to the whole country'' and ''of the like materials I have seen, this is the best written''; he underlines passages (policy and tactics are the life of the Party; follow behind the masses or lead them; hold to a strict line yet unite with those who made serious errors) and double-underlines ''push and he falls, pull and he stands''; the Center and the Cultural Revolution Group send it out; the manuscript dated May 19, 1968; the book does not name Yao Wenyuan, n.12). [[w.yang-jisheng-tiandi-fanfu]], II, 595 (Mao: "of the materials of this kind I have read, this is the best written"); [[w.dikotter-cultural-revolution]], 184 n.3 (Mao reads the report on a Peking printing plant where troops of the Central Guard Unit, following the circular of Feb. 5, uncovered more than twenty enemy agents: "Of all the material of this kind that I have read, this one is the best written"). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003; marking not seen), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 77 n.12). Printed for internal circulation: Zhongfa [1968] 74 itself, as the Center issued it, May 25, 1968, which sent Mao''s comment out to the whole country; reprinted in [[w.wenhua-dageming-yanjiu-ziliao]], II, 126 (1988; cited by [[w.macfarquhar-maos-last-revolution]], 255 n.8). Check: the year of the Cultural Revolution Database that [[w.dikotter-cultural-revolution]], 184 n.3, cites for Mao''s comment; if before 2003, Made public: in Hong Kong, the Database (its year); on the mainland, [[w.xianzhi-mao-zedong-zhuan-1949]] (2003). To check: Xinhua News Agency, internal reference special issue Cultural Revolution Trends (Wenhua geming dongtai 文化革命动向) no. 1220, May 12, 1968: ''The experience of the military control committee of the Peking Xinhua Printing Works in rousing the masses to struggle against the enemy'' (Beijing Xinhua yinshuachang junguanhui fadong qunzhong kaizhan dui di douzheng de jingyan 北京新华印刷厂军管会发动群众开展对敌斗争的经验), sent to Mao by Yao Wenyuan May 13; the Center and the Group forwarded it to the whole country May 25 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 251 n.1); Zhongfa [1968] 74, May 25, 1968, in [[w.wenhua-dageming-yanjiu-ziliao]], II, 126 (cited by [[w.macfarquhar-maos-last-revolution]], 255 n.8); Mao Zedong 毛泽东, comment on the Xinhua *Wenhua geming dongtai* 《文化革命动向》 no. 1220 (manuscript 手稿), May 19, 1968 (cited by [[w.mao-zedong-zhuan]], VI, ch. 77 n.12); Mao Zedong, "Guanyu ''Beijing Xinhua yinshuachang junguanhui fadong qunzhong kaizhan duidi douzheng de jingyan'' de pishi," May 25, 1968, Cultural Revolution Database (cited by [[w.dikotter-cultural-revolution]], 184 n.3). Names: Mao Zedong, Yao Wenyuan.'
     src:
       c: 99b8c893
       rows:
@@ -3215,7 +3233,7 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 and Li Xiannian 李先念 hold talks with Mali's Foreign Minister Ousmane Ba 乌斯曼·巴 and Guinea's Foreign Minister Lansana Béavogui 兰萨纳·贝阿沃吉.
     n: '[[w.chen-yi-nianpu]], 1203. Made public: 1995. Names: Chen Yi, Li Xiannian.'
-    tags: [polity:prc, polity:mali, polity:guinea, name:chen-yi, name:li-xiannian, ok:fields-place, vis:only:prc+mali+guinea]
+    tags: [polity:prc, polity:ml, polity:gn, name:chen-yi, name:li-xiannian, ok:fields-place, vis:only:prc+ml+gn]
   - id: cal.1968-05-20.court
     when: May 20
     date: '1968-05-20'
@@ -3375,8 +3393,10 @@ entries:
     place: peking
     thread: china-class-ranks
     also: [china-mao-cr, china-organization, china-foreign]
+    follows:
+      - cal.1968-05-20.china-leadership-2
     c: 'Mao, evening, with the Cultural Revolution Group and Dong Biwu, Li Fuchun, Li Xiannian, Chen Yi, Ye Jianying, Nie Rongzhen, Xu Xiangqian: old cadres cannot all be overthrown (Ye Jianying, Su Yu, Wang Shusheng, Zhong Qiguang, Song Shilun; Yang Yong, Yao Yilin, Huang Zhen, Geng Biao, Peng Shaohui);{1} Deng Xiaoping''s errors an internal matter; do not fear the masses; the army cannot resist "wrong leadership". On France: a strike of two million, 16 of 18 universities taken; "world revolution should go back to France".{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 20, 1968; [[w.zhou-enlai-nianpu-1949-2020]], III, 231 (May 20, 1968; the reception and Mao''s talk, criticism of attacks on Ye Jianying and the military leaders); [[w.mao-zedong-zhuan]], VI, ch. 77 n.50 (May 20, on the Liu Shaoqi case, Mao says: ''this case is about done now''; the note gives the record of his talk with the members of the Cultural Revolution Group''s liaison meeting, May 20, 1968; none of this is among the entry''s units, n.50). [[w.liu-jixian-ye-jianying-nianpu]], II, 976–977 (May 20, 1968; in an interval of the afternoon''s reception, Mao to the members of the Cultural Revolution Group''s liaison meeting and Li Fuchun, Li Xiannian, Chen Yi, Ye Jianying 叶剑英, Nie Rongzhen and Xu Xiangqian: the rebels wrong to aim at Ye Jianying and the Military Commission''s other leaders; all cadres overthrown, how could that do? All not renegades, agents or unrepentant to be used). Made public: 2013. Check: [[w.zhou-enlai-nianpu-1949-2020]], III, 231 (May 20, 1968), puts the talk in a break of the reception of the study classes'' and the coal conference''s delegates and has Mao criticize the rebels'' aim at Ye Jianying and the Military Commission''s leaders: cadres all overthrown will not do; all but renegades, agents and the unrepentant are to be used. Check: Made public: the *Mao Zedong zhuan* prints the act in its 2011 text ([[w.mao-zedong-zhuan]], VI, ch. 77), by its postscript first in 2003 ([[w.xianzhi-mao-zedong-zhuan-1949]]), earlier than the year given; earlier still if the 1997 edition of the Zhou chronology ([[w.zhou-enlai-nianpu-1949]]), cited here, prints it. To check: Mao Zedong 毛泽东, talk with the members of the Cultural Revolution Group''s liaison meeting 中央文革碰头会 (record 谈话记录), May 20, 1968 (cited by [[w.mao-zedong-zhuan]], VI, ch. 77 n.50). Names: Mao Zedong, Dong Biwu, Li Fuchun, Li Xiannian, Chen Yi, Ye Jianying, Nie Rongzhen, Xu Xiangqian, Deng Xiaoping, Su Yu, Wang Shusheng, Zhong Qiguang, Song Shilun, Yang Yong, Yao Yilin, Huang Zhen, Geng Biao, Peng Shaohui, Chen Zaidao.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, May 20, 1968; [[w.zhou-enlai-nianpu-1949-2020]], III, 231 (May 20, 1968; the reception and Mao''s talk, criticism of attacks on Ye Jianying and the military leaders); [[w.mao-zedong-zhuan]], VI, ch. 77 n.50 (May 20, on the Liu Shaoqi case, Mao says: ''this case is about done now''; the note gives the record of his talk with the members of the Cultural Revolution Group''s liaison meeting, May 20, 1968; none of this is among the entry''s units, n.50). [[w.liu-jixian-ye-jianying-nianpu]], II, 976–977 (May 20, 1968; in an interval of the afternoon''s reception, Mao to the members of the Cultural Revolution Group''s liaison meeting and Li Fuchun, Li Xiannian, Chen Yi, Ye Jianying 叶剑英, Nie Rongzhen and Xu Xiangqian: the rebels wrong to aim at Ye Jianying and the Military Commission''s other leaders; all cadres overthrown, how could that do? All not renegades, agents or unrepentant to be used). Made public: 2013. Check: [[w.zhou-enlai-nianpu-1949-2020]], III, 231 (May 20, 1968), puts the talk in a break of the reception of the study classes'' and the coal conference''s delegates and has Mao criticize the rebels'' aim at Ye Jianying and the Military Commission''s leaders: cadres all overthrown will not do; all but renegades, agents and the unrepentant are to be used. Check: Made public: the *Mao Zedong zhuan* prints the act in its 2011 text ([[w.mao-zedong-zhuan]], VI, ch. 77), by its postscript first in 2003 ([[w.xianzhi-mao-zedong-zhuan-1949]]), earlier than the year given; earlier still if the 1997 edition of the Zhou chronology ([[w.zhou-enlai-nianpu-1949]]), cited here, prints it. The order: after [[cal.1968-05-20.china-leadership-2]], the page''s own words in one item (接见间歇中, in a break of the reception) ([[w.zhou-enlai-nianpu-1949-2020]], III, 231). To check: Mao Zedong 毛泽东, talk with the members of the Cultural Revolution Group''s liaison meeting 中央文革碰头会 (record 谈话记录), May 20, 1968 (cited by [[w.mao-zedong-zhuan]], VI, ch. 77 n.50). Names: Mao Zedong, Dong Biwu, Li Fuchun, Li Xiannian, Chen Yi, Ye Jianying, Nie Rongzhen, Xu Xiangqian, Deng Xiaoping, Su Yu, Wang Shusheng, Zhong Qiguang, Song Shilun, Yang Yong, Yao Yilin, Huang Zhen, Geng Biao, Peng Shaohui, Chen Zaidao.'
     src:
       c: 70516a88
       rows:
@@ -3757,7 +3777,7 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 at the Foreign Ministry's 外交部 arts evening for the Guinea–Mali delegation, seeing the Peking opera *Taking Tiger Mountain by Strategy* 《智取威虎山》 with the guests and going on the stage with them after it.
     n: '[[w.chen-yi-nianpu]], 1203. The words: 晚上 (1203). Names: Chen Yi.'
-    tags: [polity:prc, polity:mali, polity:guinea, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:ml, polity:gn, name:chen-yi, ok:fields-place]
     time_range:
       - 1968-05-21T11:00Z
       - 1968-05-21T14:00Z
@@ -3932,8 +3952,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1968-05-22.china-leadership
     c: Zhou Enlai receives Mali's Foreign Minister Ousmane Ba and Guinea's Foreign Minister Béavogui and the joint Guinea-Mali friendship delegation they lead.{1}
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 232 (May 22, 1968); [[w.zhou-enlai-waijiao-huodong]], 524 (May 22, 1968; 3:30 p.m., Jiangsu Hall, Great Hall of the People); [[w.zhou-enlai-waijiao-huodong]], 524–25 (May 22, 1968; the book names Mali''s foreign minister 乌斯曼·巴 and Guinea''s 贝阿沃吉); [[w.zhonghua-renmin-gongheguo-waijiao]], 196 (May 18–25, 1968; the joint delegation of Guinea and Mali, May 18 to 25; Mao and Zhou each receive it; Chen Yi''s and Li Xiannian''s talks). Made public: 1993. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 232 (May 22, 1968); [[w.zhou-enlai-waijiao-huodong]], 524 (May 22, 1968; 3:30 p.m., Jiangsu Hall, Great Hall of the People); [[w.zhou-enlai-waijiao-huodong]], 524–25 (May 22, 1968; the book names Mali''s foreign minister 乌斯曼·巴 and Guinea''s 贝阿沃吉); [[w.zhonghua-renmin-gongheguo-waijiao]], 196 (May 18–25, 1968; the joint delegation of Guinea and Mali, May 18 to 25; Mao and Zhou each receive it; Chen Yi''s and Li Xiannian''s talks). Made public: 1993. The order: after [[cal.1968-05-22.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 231–232, 232). Names: Zhou Enlai.'
     src:
       c: 3ecffa9f
       rows:
@@ -3941,7 +3963,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 524: 1'
         - 'w.zhou-enlai-waijiao-huodong 524–25: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 196: 1'
-    tags: [polity:prc, polity:guinea, polity:mali, name:zhou-enlai, vis:only:prc+guinea+mali]
+    tags: [polity:prc, polity:gn, polity:ml, name:zhou-enlai, vis:only:prc+gn+ml]
     time_zone: Asia/Shanghai
   - id: cal.1968-05-22.china-leadership-3
     when: May 22, 23, 25
@@ -4148,6 +4170,7 @@ entries:
   - id: cal.1968-05-23.robert-kennedy-campaign-primaries
     when: May 23
     date: '1968-05-23'
+    place: portland
     thread: robert-kennedy-campaign-primaries
     c: 'Portland, the Willamette River on a sightseeing boat, hearing of harbor problems. Kennedy, to Witcover on how Oregon is going: "I''ve got a problem here. ... You''re a political writer. You can look around and see what it is." "I don''t want to play games. I have my own analysis, but I don''t think it would be useful to me to go into it." By Witcover''s account, his own.'
     n: '[[w.witcover-85-days]], 211–12. Names: Robert Kennedy.'
@@ -4301,15 +4324,18 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 232: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 525: 1'
         - 'w.chen-yi-nianpu 1203: ?'
-    tags: [polity:prc, polity:guinea, polity:mali, name:mao-zedong, name:lin-biao, name:zhou-enlai, name:chen-yi, name:li-xiannian, vis:only:prc+guinea+mali@3]
+    tags: [polity:prc, polity:gn, polity:ml, name:mao-zedong, name:lin-biao, name:zhou-enlai, name:chen-yi, name:li-xiannian, vis:only:prc+gn+ml@3]
     time_zone: Asia/Shanghai
   - id: cal.1968-05-24.china-leadership-2
     when: May 24
     date: '1968-05-24'
     thread: china-zhou-foreign
     also: [africa]
+    follows:
+      - cal.1968-05-24.china-leadership-3
+      - cal.1968-05-24.china-leadership-4
     c: Zhou Enlai attends in the evening the signing of the agreement of China, Guinea and Mali on building the Guinea-Mali railway.{1}
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 232 (May 24, 1968); [[w.zhou-enlai-waijiao-huodong]], 525 (May 24, 1968; evening; the signing of the agreement among China, Guinea and Mali on building the Guinea–Mali railway); [[w.friedman-shadow-cold-war]], 177 (the railroad to give Mali an outlet to the sea not through Senegal; never built after Keita''s fall); [[w.chen-yi-nianpu]], 1204 (under May 25, 1968, evening; Chen Yi at the signing). To check: [[w.ogunsanwo-chinas-policy-in-africa]], 216 (cited by [[w.friedman-shadow-cold-war]], 177 n.137). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 232 (May 24, 1968); [[w.zhou-enlai-waijiao-huodong]], 525 (May 24, 1968; evening; the signing of the agreement among China, Guinea and Mali on building the Guinea–Mali railway); [[w.friedman-shadow-cold-war]], 177 (the railroad to give Mali an outlet to the sea not through Senegal; never built after Keita''s fall); [[w.chen-yi-nianpu]], 1204 (under May 25, 1968, evening; Chen Yi at the signing). The order: after [[cal.1968-05-24.china-leadership-3]] and [[cal.1968-05-24.china-leadership-4]], the printed order alone ([[w.chen-yi-nianpu]], 1203, 1204). To check: [[w.ogunsanwo-chinas-policy-in-africa]], 216 (cited by [[w.friedman-shadow-cold-war]], 177 n.137). Names: Zhou Enlai.'
     src:
       c: 8612fb65
       rows:
@@ -4359,7 +4385,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 at the airport to welcome Kirti Nidhi Bista 基尔提·尼迪·比斯塔, Nepal's Deputy Prime Minister and Minister of Foreign Affairs and Economic Planning.
     n: '[[w.chen-yi-nianpu]], 1203. Names: Chen Yi, Kirti Nidhi Bista.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, ok:fields-place, name:kirti-nidhi-bista]
+    tags: [polity:prc, polity:np, name:chen-yi, ok:fields-place, name:kirti-nidhi-bista]
   - id: cal.1968-05-24.china-leadership-4
     when: May 24
     date: '1968-05-24'
@@ -4369,7 +4395,7 @@ entries:
       - cal.1968-05-24.china-leadership-3
     c: 'Chen Yi 陈毅 gives a banquet welcoming Kirti Nidhi Bista 基尔提·尼迪·比斯塔 and his party; his speech: the new growth of China–Nepal friendship and the meaning of the China–Nepal highway''s completion; the world situation.'
     n: '[[w.chen-yi-nianpu]], 1203. The words: 晚上 (1203). Names: Chen Yi, Kirti Nidhi Bista.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, ok:fields-place, name:kirti-nidhi-bista]
+    tags: [polity:prc, polity:np, name:chen-yi, ok:fields-place, name:kirti-nidhi-bista]
     time_range:
       - 1968-05-24T11:00Z
       - 1968-05-24T14:00Z
@@ -4538,13 +4564,13 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 196: all'
         - 'w.chen-yi-nianpu 1204: ?'
-    tags: [polity:prc, polity:mali, polity:guinea]
+    tags: [polity:prc, polity:ml, polity:gn]
   - id: cal.1968-05-25.china-leadership
     when: May 25
     date: '1968-05-25'
     thread: china-class-ranks
     c: The Center and the Cultural Revolution Group send the whole country the experience of the military control committee of the Peking Xinhua Printing Works in the struggle against the enemy, to be carried out accordingly.
-    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 252 (May 25, 1968); [[w.macfarquhar-maos-last-revolution]], 255 (Zhongfa [1968] 74, the Center''s first circular on the cleansing, with Mao''s endorsement: the report from Xinhua''s classified *Cultural Revolution Trends* on the Xinhua Printing Plant''s military control committee of PLA Unit 8341; mass rallies, small meetings, leniency for confession, life terms for those who ought to be shot; next, to dig for "more deeply entrenched spy elements"); [[w.mao-zedong-zhuan]], VI, ch. 77 n.12 (after Mao''s comment on the Peking Xinhua Printing Works'' experience paper the Center and the Cultural Revolution Group send it out to the whole country; the book gives no day for the forwarding, n.12). The book''s note: the movement to ''clean up the class ranks'' (qingli jieji duiwu 清理阶级队伍) followed in the country. [[w.yang-jisheng-tiandi-fanfu]], II, 595 (the Center and the Group forward 〈北京新華印刷廠軍管會發動群眾開展對敵鬥爭的經驗〉, Zhongfa [68] 74 中發〔68〕74號; after it the cleansing of the class ranks is raised across the country; "boldly rouse the masses, keep the two kinds of contradictions apart ... isolate to the utmost and strike hard the handful"); [[w.yang-jisheng-tiandi-fanfu]], II, 1146 (May 1968: the cleansing of the class ranks formally begins over the country); [[w.dikotter-cultural-revolution]], 184 n.3 (in May Mao gives the campaign his seal of approval, the printing plant''s report his example). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 77); the text in full, 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. To check: Zhongfa [1968] 74, May 25, 1968, in [[w.wenhua-dageming-yanjiu-ziliao]], II, 126 (cited by [[w.macfarquhar-maos-last-revolution]], 255 n.8); Zhongfa [1968] 74, in [[w.wenhua-dageming-yanjiu-ziliao]], II, 126–130 (cited by [[w.macfarquhar-maos-last-revolution]], 255 n.9); Mao Zedong, "Guanyu ''Beijing Xinhua yinshuachang junguanhui fadong qunzhong kaizhan duidi douzheng de jingyan'' de pishi," May 25, 1968, Cultural Revolution Database (cited by [[w.dikotter-cultural-revolution]], 184 n.3). See [[cal.1968-05-19.china-leadership]].'
+    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 252 (May 25, 1968); [[w.macfarquhar-maos-last-revolution]], 255 (Zhongfa [1968] 74, the Center''s first circular on the cleansing, with Mao''s endorsement: the report from Xinhua''s classified *Cultural Revolution Trends* on the Xinhua Printing Plant''s military control committee of PLA Unit 8341; mass rallies, small meetings, leniency for confession, life terms for those who ought to be shot; next, to dig for "more deeply entrenched spy elements"); [[w.mao-zedong-zhuan]], VI, ch. 77 n.12 (after Mao''s comment on the Peking Xinhua Printing Works'' experience paper the Center and the Cultural Revolution Group send it out to the whole country; the book gives no day for the forwarding, n.12). The book''s note: the movement to ''clean up the class ranks'' (qingli jieji duiwu 清理阶级队伍) followed in the country. [[w.yang-jisheng-tiandi-fanfu]], II, 595 (the Center and the Group forward 〈北京新華印刷廠軍管會發動群眾開展對敵鬥爭的經驗〉, Zhongfa [68] 74 中發〔68〕74號; after it the cleansing of the class ranks is raised across the country; "boldly rouse the masses, keep the two kinds of contradictions apart ... isolate to the utmost and strike hard the handful"); [[w.yang-jisheng-tiandi-fanfu]], II, 1146 (May 1968: the cleansing of the class ranks formally begins over the country); [[w.dikotter-cultural-revolution]], 184 n.3 (in May Mao gives the campaign his seal of approval, the printing plant''s report his example). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003; marking not seen), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 77 n.12); the text in full, [[w.jianguo-yilai-mao-zedong]], XIX, 252 (2023, the first open printing). Printed for internal circulation: Zhongfa [1968] 74 itself, as the Center issued it, May 25, 1968; reprinted in [[w.wenhua-dageming-yanjiu-ziliao]], II, 126–130 (1988; cited by [[w.macfarquhar-maos-last-revolution]], 255 n.8–9). Check: the year of the Cultural Revolution Database that [[w.dikotter-cultural-revolution]], 184 n.3, cites; if before 2003, Made public: in Hong Kong, the Database (its year); on the mainland, [[w.xianzhi-mao-zedong-zhuan-1949]] (2003). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. To check: Zhongfa [1968] 74, May 25, 1968, in [[w.wenhua-dageming-yanjiu-ziliao]], II, 126 (cited by [[w.macfarquhar-maos-last-revolution]], 255 n.8); Zhongfa [1968] 74, in [[w.wenhua-dageming-yanjiu-ziliao]], II, 126–130 (cited by [[w.macfarquhar-maos-last-revolution]], 255 n.9); Mao Zedong, "Guanyu ''Beijing Xinhua yinshuachang junguanhui fadong qunzhong kaizhan duidi douzheng de jingyan'' de pishi," May 25, 1968, Cultural Revolution Database (cited by [[w.dikotter-cultural-revolution]], 184 n.3). See [[cal.1968-05-19.china-leadership]].'
     src:
       c: 185c4420
       rows:
@@ -4584,7 +4610,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 holds talks with Kirti Nidhi Bista 基尔提·尼迪·比斯塔.
     n: '[[w.chen-yi-nianpu]], 1203. Made public: 1995. Names: Chen Yi, Kirti Nidhi Bista.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, ok:fields-place, vis:only:prc+nepal, name:kirti-nidhi-bista]
+    tags: [polity:prc, polity:np, name:chen-yi, ok:fields-place, vis:only:prc+np, name:kirti-nidhi-bista]
   - id: cal.1968-05-25.china-leadership-4
     when: May 25
     date: '1968-05-25'
@@ -4594,7 +4620,7 @@ entries:
       - cal.1968-05-25.china-leadership-3
     c: Chen Yi 陈毅 at the reception of Randhir Subba, Nepal's Ambassador, welcoming Kirti Nidhi Bista 基尔提·尼迪·比斯塔.
     n: '[[w.chen-yi-nianpu]], 1204. The words: 晚上 (1204). The order: after [[cal.1968-05-25.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1203–04). Names: Chen Yi, Kirti Nidhi Bista.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, ok:fields-place, name:kirti-nidhi-bista]
+    tags: [polity:prc, polity:np, name:chen-yi, ok:fields-place, name:kirti-nidhi-bista]
     time_range:
       - 1968-05-25T11:00Z
       - 1968-05-25T14:00Z
@@ -4609,7 +4635,7 @@ entries:
       - cal.1968-05-25.china
     c: Chen Yi 陈毅 at the farewell banquet of the Guinea–Mali delegation led by Ousmane Ba 乌斯曼·巴 and Lansana Béavogui 兰萨纳·贝阿沃吉.
     n: '[[w.chen-yi-nianpu]], 1204. The words: 晚上 (1204). The order: after [[cal.1968-05-25.china]], the printed order alone ([[w.chen-yi-nianpu]], 1204). Names: Chen Yi.'
-    tags: [polity:prc, polity:mali, polity:guinea, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:ml, polity:gn, name:chen-yi, ok:fields-place]
     time_range:
       - 1968-05-25T11:00Z
       - 1968-05-25T14:00Z
@@ -4624,7 +4650,7 @@ entries:
       - cal.1968-05-25.china-leadership-6
     c: Chen Yi 陈毅 at the airport to see off the Guinea–Mali delegation led by Ousmane Ba 乌斯曼·巴 and Lansana Béavogui 兰萨纳·贝阿沃吉, going home.
     n: '[[w.chen-yi-nianpu]], 1204. The order: after [[cal.1968-05-25.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 1204). Names: Chen Yi.'
-    tags: [polity:prc, polity:mali, polity:guinea, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:ml, polity:gn, name:chen-yi, ok:fields-place]
   - id: cal.1968-05-26.opinion
     when: May 26
     date: '1968-05-26'
@@ -4698,7 +4724,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 takes Kirti Nidhi Bista 基尔提·尼迪·比斯塔 to the Shashiyu 沙石峪 production brigade of the Yuegezhuang 岳各庄 people's commune, Zunhua county 遵化县, Hebei 河北.
     n: '[[w.chen-yi-nianpu]], 1204. Names: Chen Yi, Kirti Nidhi Bista.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, ok:fields-place, name:kirti-nidhi-bista]
+    tags: [polity:prc, polity:np, name:chen-yi, ok:fields-place, name:kirti-nidhi-bista]
   - id: cal.1968-05-27.desegregation-schools
     when: May 27
     date: '1968-05-27'
@@ -4752,6 +4778,7 @@ entries:
   - id: cal.1968-05-27.elections-1968
     when: May 27
     date: '1968-05-27'
+    place: arizona
     thread: elections-1968-congress
     c: Arizona. Goldwater announces for Hayden's seat in the Senate.{1}
     n: '[[w.cq-weekly-report]], July 26, 1968, 1862; [[w.cq-weekly-report]], June 7, 1968, 1402. Names: Goldwater.'
@@ -4770,6 +4797,7 @@ entries:
   - id: cal.1968-05-27.elections-1968-2
     when: May 27
     date: '1968-05-27'
+    place: missouri
     thread: elections-1968-humphrey
     c: Missouri. Governor Hearnes withdraws as favorite son; for Humphrey, unofficially.
     n: '[[w.cq-weekly-report]], June 7, 1968, 1382. Names: Hearnes, Humphrey.'
@@ -4944,7 +4972,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 232: ?'
         - 'w.zhou-enlai-waijiao-huodong 525: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 196: 1'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai, vis:only:prc+nepal]
+    tags: [polity:prc, polity:np, name:zhou-enlai, vis:only:prc+np]
   - id: cal.1968-05-27.china
     when: May 27
     date: '1968-05-27'
@@ -4973,7 +5001,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 at the reception of Suhail, Afghanistan's Ambassador, for the anniversary of Afghanistan's independence ("tenth," so printed), and speaks for the growth of China–Afghanistan friendship and on the world situation.
     n: '[[w.chen-yi-nianpu]], 1204. The words: 晚上 (1204). Names: Chen Yi.'
-    tags: [polity:prc, polity:afghanistan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:af, name:chen-yi, ok:fields-place]
     time_range:
       - 1968-05-27T11:00Z
       - 1968-05-27T14:00Z
@@ -4997,6 +5025,7 @@ entries:
     date: '1968-05-27'
     place: washington
     thread: court
+    also: [american-indians]
     c: '*Puyallup Tribe v. Department of Game of Washington*, [391 U.S. 392](https://tile.loc.gov/storage-services/service/ll/usrep/usrep391/usrep391392/usrep391392.pdf): the Indians'' treaty right to fish at "all usual and accustomed" places, "in common with" others, may not be qualified by the State, but the manner of fishing, the size of the take and commercial fishing may be regulated for conservation, if the regulation does not discriminate against the Indians. The Puyallup and Nisqually rivers, set nets for salmon and steelhead; whether Washington''s ban on set nets is reasonable and necessary left to the State courts, their judgments affirmed. Douglas for a unanimous Court, with *Kautz v. Department of Game*.'
     n: 'Opinion, Nos. 247 and 319, 391 U.S. at 395–96, 398, 401–03. "Supreme Court Curbs Free-Choice Schools," *Washington Evening Star*, May 27, 1968, as printed in [114 Cong. Rec. 16,021](https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt12/pdf/GPO-CRECB-1968-pt12-5-3.pdf#page=53) (1968) (the vote, 9–0). See [[cal.1968-03-25.court]]. Check: the *Star* prints the Indians'' right as "subject to Wisconsin conservation laws."'
     tags: [name:douglas-william-o, state:wa]
@@ -5011,6 +5040,7 @@ entries:
     date: '1968-05-27'
     place: washington
     thread: court
+    also: [american-indians]
     c: '*Menominee Tribe of Indians v. United States*, [391 U.S. 404](https://tile.loc.gov/storage-services/service/ll/usrep/usrep391/usrep391404/usrep391404.pdf): the tribe''s hunting and fishing rights under the Treaty of Wolf River, 1854, survived the Menominee Termination Act of 1954; the Court of Claims affirmed. Douglas for the Court, 6–2; Stewart, with Black, dissenting; Marshall took no part.'
     n: Opinion. "Supreme Court Curbs Free-Choice Schools," *Washington Evening Star*, May 27, 1968, as printed in [114 Cong. Rec. 16,021](https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt12/pdf/GPO-CRECB-1968-pt12-5-3.pdf#page=53) (1968) (the decision, 6–2). See [[cal.1968-04-25.court]].
     tags: [name:douglas-william-o, name:stewart-potter, name:black-hugo-l, name:marshall-thurgood, state:wi, ok:state-tag]
@@ -5160,6 +5190,7 @@ entries:
   - id: cal.1968-05-28.elections-1968-3
     when: May 28
     date: '1968-05-28'
+    place: arizona
     thread: elections-1968-nixon
     c: Arizona. Governor Williams endorses Nixon for President and Reagan for Vice President.{1}
     n: '[[w.cq-weekly-report]], July 26, 1968, 1979; [[w.cq-weekly-report]], June 7, 1968, 1383. Names: Williams, Nixon, Reagan.'
@@ -5341,14 +5372,16 @@ entries:
     date: '1968-05-28'
     thread: robert-kennedy-campaign-primaries
     also: [elections-1968]
-    c: 'Aboard the plane from Los Angeles to Portland, late on the day of Oregon''s primary, as the polls close; Kennedy, Goodwin, staff and family.{1} Reports radioed to the plane: defeat almost certain.{2} The cabin falls silent. Kennedy, near Goodwin: "We frightened them."{3}'
-    n: '[[w.goodwin-remembering-america]], 533 (Goodwin''s account); [[w.witcover-85-days]], 220–21 (Oregon''s primary day in the Santa Barbara–Ventura area; a CBS sampling of 400 key precincts late in the day; shortly before 8:30, at the plane''s stairway, Dougherty of the *Los Angeles Times*: "Bad news, Bob"; Kennedy: "Oh. That''s too bad." On the flight back to Oregon, to a reporter: "I''ve lost. I''m not one of those who think that coming in second or third is winning"; Humphrey, not McCarthy, the big gainer; "I think what he [McCarthy] wanted most was to knock me off. I guess he may hate me that much"; "They will use Oregon as an excuse for not supporting me"; Dutton writes the telegram of congratulation to McCarthy, at Kennedy''s insistence; not Goodwin, the silence or "We frightened them"). See [[cal.1968-05-28.elections-1968-2]]. Names: Robert Kennedy, Goodwin.'
+    follows:
+      - cal.1968-05-28.robert-kennedy-campaign-primaries-10
+    c: 'Aboard the plane from Los Angeles to Portland, late on the day of Oregon''s primary, as the polls close; Kennedy, Goodwin, staff and family.{1} Reports radioed to the plane: defeat almost certain.{2} The cabin falls silent. Kennedy, near Goodwin: "We frightened them."{3} On the flight, collar open, he tells a reporter: "I''ve lost. I''m not one of those who think that coming in second or third is winning." Humphrey, not McCarthy, was the big gainer; of McCarthy: "I guess he may hate me that much." "They will use Oregon as an excuse for not supporting me."{4} Dutton writes out a telegram of congratulation to McCarthy; Kennedy had insisted on it.{5}'
+    n: '[[w.goodwin-remembering-america]], 533 (Goodwin''s account); [[w.witcover-85-days]], 220–21 (Oregon''s primary day in the Santa Barbara–Ventura area; a CBS sampling of 400 key precincts late in the day; shortly before 8:30, at the plane''s stairway, Dougherty of the *Los Angeles Times*: "Bad news, Bob"; Kennedy: "Oh. That''s too bad." On the flight back to Oregon, to a reporter: "I''ve lost. I''m not one of those who think that coming in second or third is winning"; Humphrey, not McCarthy, the big gainer; "I think what he [McCarthy] wanted most was to knock me off. I guess he may hate me that much"; "They will use Oregon as an excuse for not supporting me"; Dutton writes the telegram of congratulation to McCarthy, at Kennedy''s insistence; not Goodwin, the silence or "We frightened them"). The order: after [[cal.1968-05-28.robert-kennedy-campaign-primaries-10]], [[w.witcover-85-days]], 220 ("Just before his plane took off"). See [[cal.1968-05-28.elections-1968-2]]. Names: Robert Kennedy, Goodwin, Humphrey, Dutton, McCarthy.'
     src:
-      c: f8db07ac
+      c: 6a0b93e9
       rows:
         - 'w.goodwin-remembering-america 533: ?'
-        - 'w.witcover-85-days 220–21: ?'
-    tags: [name:kennedy-robert-f, name:goodwin-richard-n, state:or]
+        - 'w.witcover-85-days 220–21: 4, 5'
+    tags: [name:kennedy-robert-f, name:goodwin-richard-n, state:or, name:humphrey-hubert-h, name:dutton-frederick-g, name:mccarthy-eugene-j, ok:note-substance]
     variants:
       - unit: '2'
         witness: w.witcover-85-days
@@ -5405,7 +5438,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 232: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 525: 1'
         - 'w.chen-yi-nianpu 1204: ?'
-    tags: [polity:prc, name:mao-zedong, name:lin-biao, name:zhou-enlai, name:chen-yi, polity:nepal, vis:only:prc+nepal@3, name:kirti-nidhi-bista]
+    tags: [polity:prc, name:mao-zedong, name:lin-biao, name:zhou-enlai, name:chen-yi, polity:np, vis:only:prc+np@3, name:kirti-nidhi-bista]
     time_zone: Asia/Shanghai
   - id: cal.1968-05-28.china-leadership-2
     when: May 28
@@ -5431,7 +5464,7 @@ entries:
     thread: china-class-ranks
     also: [china-zhou-cr]
     c: 'Zhou Enlai at the reception of the delegates of Sichuan''s congress in Peking: after the Center''s instruction approving Sichuan''s revolutionary committee is announced, he says Sichuan is the homeland''s great rear; Third Front building is almost stopped in many places because the two factions'' fights hit production. Sichuan''s strategic place is very important in farming, industry, defense industry, transport and the Third Front.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 232–233 (May 28, 1968). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 232–233 (May 28, 1968). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 232–233 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen).'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1968-05-28.china-leadership-4
     when: May 28
@@ -5468,7 +5501,7 @@ entries:
     place: shanghai
     thread: china-class-ranks
     c: 'Shanghai 上海, East China Normal University 華東師範大學. Zhang Chunqiao 張春橋 on the cleansing of the class ranks: hold to the Party''s policy, or "one after another jump from buildings"; the university has taken so many at once that it will be complained of; do not strike too wide among the students.'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 596. Made public: 2006 (the *Wenku*). To check: Zhang Chunqiao at East China Normal University, May 28, 1968, in the *Wenku* (2006) (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 596 n.9). Names: Zhang Chunqiao.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 596. Made public: [[w.song-yongyi-zhongguo-wenhua-dageming-wenku]] (2006, as Yang gives it; cited by [[w.yang-jisheng-tiandi-fanfu]], II, 596 n.9). To check: Zhang Chunqiao at East China Normal University, May 28, 1968, in the *Wenku* (2006) (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 596 n.9). Names: Zhang Chunqiao.'
     src:
       c: 5a6356cb
       rows:
@@ -5484,7 +5517,7 @@ entries:
       - cal.1968-05-28.china-leadership-4
     c: Chen Yi 陈毅 at the airport to see off Kirti Nidhi Bista 基尔提·尼迪·比斯塔, going home.
     n: '[[w.chen-yi-nianpu]], 1204. The order: after [[cal.1968-05-28.china-leadership-4]], the printed order alone ([[w.chen-yi-nianpu]], 1204). Names: Chen Yi, Kirti Nidhi Bista.'
-    tags: [polity:prc, polity:nepal, name:chen-yi, ok:fields-place, name:kirti-nidhi-bista]
+    tags: [polity:prc, polity:np, name:chen-yi, ok:fields-place, name:kirti-nidhi-bista]
   - id: cal.1968-05-28.robert-kennedy-campaign-primaries-9
     when: May 28, night
     date: '1968-05-28'
@@ -5504,6 +5537,17 @@ entries:
     c: 'Atlanta, the Capitol lawn. Maddox drapes the Constitution in black and lowers the flags to half-staff against the Court''s school ruling of May 27: "another attack by the U.S. Supreme Court."'
     n: '"Maddox Lowers Flag in Protest," *Washington Evening Star*, May 29, 1968, as printed in [114 Cong. Rec. 16,021](https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt12/pdf/GPO-CRECB-1968-pt12-5-3.pdf#page=53) (1968). See [[cal.1968-05-27.desegregation-schools]]. Names: Maddox.'
     tags: [name:maddox-lester, state:ga, city:atlanta]
+  - id: cal.1968-05-28.robert-kennedy-campaign-primaries-10
+    when: May 28
+    date: '1968-05-28'
+    time: 1968-05-29T03:30Z
+    time_approx: true
+    place: los-angeles
+    thread: robert-kennedy-campaign-primaries
+    c: 'Los Angeles, shortly before 8:30 p.m., before the plane takes off for Oregon. Dougherty of the *Los Angeles Times*, back with the network projections, meets Kennedy on the stairway: "Bad news, Bob." Kennedy: "Oh. That''s too bad." He goes back into the plane.'
+    n: '[[w.witcover-85-days]], 220. See [[cal.1968-05-28.robert-kennedy-campaign-primaries-2]]. Names: Robert Kennedy.'
+    tags: [name:kennedy-robert-f, ok:fields-place]
+    time_zone: America/Los_Angeles
   - id: cal.1968-05-29.consumers
     when: May 29
     date: '1968-05-29'
@@ -5592,6 +5636,7 @@ entries:
   - id: cal.1968-05-29.elections-1968-2
     when: May 29
     date: '1968-05-29'
+    place: california
     thread: elections-1968-mccarthy
     also: [robert-kennedy-campaign]
     c: 'California. McCarthy''s spokesmen put his outlays in the State at $850,000, $250,000 of it given after Oregon; a Kennedy aide, Kennedy''s at $900,000, "within $20,000 one way or the other." Printed in the *Los Angeles Times*, May 30. The *New York Times*, June 3: McCarthy near $1 million, Kennedy probably over $2 million.'
@@ -5646,7 +5691,7 @@ entries:
     date: '1968-05-29'
     place: washington
     thread: king-poor-peoples
-    also: [court]
+    also: [court, american-indians]
     c: Eight arrested outside the Supreme Court after five of its windows are broken. The Campaign's members protest, for its Indian contingent, the ruling of May 27 on the Indians' net fishing for salmon in Washington, *Puyallup Tribe v. Department of Game*, [391 U.S. 392](https://tile.loc.gov/storage-services/service/ll/usrep/usrep391/usrep391392/usrep391392.pdf).
     n: '[[w.cq-weekly-report]], June 7, 1968, 1384; [[w.mcknight-last-crusade]], 131 (the demonstration, the five windows, the ruling on net fishing). Neither names the case. The opinion of May 27 settles which ruling it was: Washington, salmon, nets, the Indians'' treaty right (391 U.S. at 395–96, 398, 401–03); it holds that the State may regulate the Indians'' fishing in the interest of conservation, and leaves the ban on set nets to the State courts. CQ has a ruling "that Washington state could prohibit salmon fishing with nets"; McKnight, one upholding a State decision "prohibiting Indians from net fishing." To check: [[w.kotz-let-them-eat-promises]], 171–73; *Washington Evening Star*, May 31, 1968, A-1; *Washington Post*, May 31, 1968 (cited by [[w.mcknight-last-crusade]], 173 n.67). See [[cal.1968-05-27.court]]. Check: the day (CQ gives May 29, twice; McKnight puts the news stories of the demonstration on May 31, citing the papers of that day; the *Evening Star* of June 3, as printed in [114 Cong. Rec. 15,785](https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt12/pdf/GPO-CRECB-1968-pt12-4-1.pdf#page=33) (1968), has it "last week"). Check: the hour. Check: who broke the windows (McKnight: "brick-throwing teenagers who may or may not have been from Resurrection City"). Check: Abernathy writes of going with some 25 Indians to the Court to be heard, undated, and tells of no windows broken and no arrests ([[w.abernathy-and-the-walls-came]], 518–20).'
     tags: [state:wa]
@@ -6450,6 +6495,7 @@ entries:
   - id: cal.1968-05.robert-kennedy-campaign-primaries
     when: May
     date: 1968-05
+    place: nebraska
     thread: robert-kennedy-campaign-primaries
     c: Nebraska. Walter Sheridan follows some of McCarthy's money back to a Teamster-controlled bank.
     n: '[[w.thomas-robert-kennedy]], 374. Check: the day. To check: J. B. Martin Campaign Journal, 30, John Bartlow Martin Papers, Library of Congress (cited by [[w.thomas-robert-kennedy]], 473). Names: Sheridan, Eugene McCarthy.'
@@ -6741,6 +6787,7 @@ entries:
   - id: cal.1968-05.vietnam-may-offensive-2
     when: May
     date: 1968-05
+    place: saigon
     thread: vietnam-may-offensive
     c: Saigon. An enemy battalion works its way by night near Tân Sơn Nhứt and is destroyed by South Vietnamese units in a French military cemetery nearby. By Westmoreland's account.
     n: '[[w.westmoreland-soldier-reports]], 360. Check: the day; the book gives none. See [[cal.1968-05-05.vietnam]]. Names: Westmoreland.'

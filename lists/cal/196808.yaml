@@ -863,7 +863,7 @@ entries:
     c: 'Miami Beach.{1} The *New York Times*, from Leonard Hall, Rockefeller''s floor manager: "Rockefeller Aides Fear Reagan Is Gaining Rapidly," up to 300 votes for Reagan on the first ballot.{2}'
     n: '[[w.chester-american-melodrama]], 454–55 (Saturday, Aug. 3). Chester, 449, puts Reagan''s television interview after his return "by Saturday night"; it is an entry of its own. Names: Hall, Rockefeller.'
     src:
-      c: 00a872c8
+      c: d747a9f8
       rows:
         - 'w.chester-american-melodrama 454–55: 1, 2'
     tags: [name:hall-leonard-w, name:rockefeller-nelson]
@@ -911,7 +911,7 @@ entries:
     also: [soviet-union-czechoslovakia, comecon]
     c: Bratislava. Biľak hands Shelest the "letter of invitation," in which eleven party leaders go behind Dubček's back and call on Moscow to come to the rescue of socialism in Czechoslovakia.
     n: '[[w.schattenberg-brezhnev]], 281 (n.141). To check: original of the letter in P. Pauer, *Prag 1968*, 196–97; Shelest, *Da ne sudimy budete*, 385 (cited by [[w.schattenberg-brezhnev]], 281 n.141). Made public: 2021 at the latest. Names: Biľak, Shelest, Dubček. Check: the day (the work: "on 3 August in Bratislava").'
-    tags: [name:shelest-pyotr-y, name:dubcek-alexander, polity:ussr, vis:only:ussr+czechoslovakia, name:bilak]
+    tags: [name:shelest-pyotr-y, name:dubcek-alexander, polity:ussr, vis:only:ussr+cs, name:bilak]
   - id: cal.1968-08-03.china-leadership
     when: Aug. 3
     date: '1968-08-03'
@@ -927,14 +927,16 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 246: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 528: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao 199: 1'
-    tags: [polity:prc, polity:guinea, name:mao-zedong, name:zhou-enlai, name:chen-boda, name:huang-yongsheng, vis:only:prc+guinea@4, name:diabi, name:wang-xinting]
+    tags: [polity:prc, polity:gn, name:mao-zedong, name:zhou-enlai, name:chen-boda, name:huang-yongsheng, vis:only:prc+gn@4, name:diabi, name:wang-xinting]
   - id: cal.1968-08-03.china-leadership-2
     when: Aug. 3
     date: '1968-08-03'
     thread: china-class-ranks
     also: [vietnam-hanoi, china-zhou-cr, china-army]
+    follows:
+      - cal.1968-08-03.china-leadership
     c: Zhou Enlai at the Cultural Revolution Group's liaison meeting on Guangxi's problem. On Aug. 5 the Guangxi Military District's chief leaders jointly write the Center a request on handling Guangxi; on Aug. 6 Zhou reviews and revises it and sends it to Mao, who approves.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 246 (Aug. 3, 1968). Made public: 2020. Names: Zhou Enlai, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 246 (Aug. 3, 1968). Made public: 2020. The order: after [[cal.1968-08-03.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 246, its order on the page). Names: Zhou Enlai, Mao Zedong.'
     tags: [polity:prc, name:zhou-enlai, name:mao-zedong, vis:only:prc]
   - id: cal.1968-08-03.china-leadership-3
     when: Aug. 3
@@ -943,7 +945,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 at the airport to welcome Pakistan's Foreign Minister, Arshad Husain 阿沙德·侯赛因, on his visit.
     n: '[[w.chen-yi-nianpu]], 1206. Names: Chen Yi, Arshad Husain.'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, name:husain-m-arshad, ok:fields-place, name:arshad-husain]
+    tags: [polity:prc, polity:pk, name:chen-yi, name:husain-m-arshad, ok:fields-place, name:arshad-husain]
   - id: cal.1968-08-03.elections-1968-miami-7
     when: Aug. 3
     date: '1968-08-03'
@@ -1091,6 +1093,7 @@ entries:
   - id: cal.1968-08-04.elections-1968-miami-14
     when: Aug. 4
     date: '1968-08-04'
+    place: texas
     thread: elections-1968-miami
     c: 'Texas, 56 delegates. Tower, after its caucus: the delegates "officially released" from him as favorite son. He endorsed Nixon July 1.'
     n: '[[w.cq-weekly-report]], Aug. 9, 1968, 2104. Names: Tower, Nixon.'
@@ -1215,7 +1218,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 holds talks with Arshad Husain 阿沙德·侯赛因.
     n: '[[w.chen-yi-nianpu]], 1206. Made public: 1995. Names: Chen Yi, Arshad Husain.'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, name:husain-m-arshad, ok:fields-place, vis:only:prc+pakistan, name:arshad-husain]
+    tags: [polity:prc, polity:pk, name:chen-yi, name:husain-m-arshad, ok:fields-place, vis:only:prc+pk, name:arshad-husain]
   - id: cal.1968-08-04.china-leadership-4
     when: Aug. 4
     date: '1968-08-04'
@@ -1225,7 +1228,7 @@ entries:
       - cal.1968-08-04.china-leadership-3
     c: 'Chen Yi 陈毅 gives a banquet welcoming Arshad Husain 阿沙德·侯赛因, his wife and party; his speech: welcome; for the growth of China–Pakistan friendship; the world situation.'
     n: '[[w.chen-yi-nianpu]], 1206. The words: 晚上 (1206). The order: after [[cal.1968-08-04.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1206). Names: Chen Yi, Arshad Husain.'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, name:husain-m-arshad, ok:fields-place, name:arshad-husain]
+    tags: [polity:prc, polity:pk, name:chen-yi, name:husain-m-arshad, ok:fields-place, name:arshad-husain]
     time_range:
       - 1968-08-04T11:00Z
       - 1968-08-04T14:00Z
@@ -1515,7 +1518,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 246: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 528: 1'
         - 'w.chen-yi-nianpu 1206: ?'
-    tags: [polity:prc, polity:pakistan, name:mao-zedong, name:zhou-enlai, name:kang-sheng, name:jiang-qing, name:husain-m-arshad, name:ho-chi-minh, vis:only:prc+pakistan@3, name:arshad-husain, name:han-nianlong]
+    tags: [polity:prc, polity:pk, name:mao-zedong, name:zhou-enlai, name:kang-sheng, name:jiang-qing, name:husain-m-arshad, name:ho-chi-minh, vis:only:prc+pk@3, name:arshad-husain, name:han-nianlong]
     time_zone: Asia/Shanghai
   - id: cal.1968-08-05.china-leadership-2
     when: Aug. 5
@@ -1533,7 +1536,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 528: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao 200: 1'
         - 'w.chen-yi-nianpu 1206: ?'
-    tags: [polity:prc, polity:pakistan, name:zhou-enlai, name:mao-zedong, vis:only:prc+pakistan]
+    tags: [polity:prc, polity:pk, name:zhou-enlai, name:mao-zedong, vis:only:prc+pk]
     time_zone: Asia/Shanghai
   - id: cal.1968-08-05.china-leadership-3
     when: Aug. 5
@@ -1593,8 +1596,10 @@ entries:
     time: '1968-08-05T13:00:00Z'
     thread: china-class-ranks
     also: [china-mao-cr, china-propaganda]
+    follows:
+      - cal.1968-08-05.china-leadership-6
     c: 'Mao 毛泽东, at 9 p.m., on the Peking Revolutionary Committee''s and Peking Garrison''s arrangement of Aug. 4, as Zhou Enlai 周恩来 revised it, for further propaganda of his latest instruction and the two notices: (1) wholly agreed; (2) Zheng Weishan 郑维山 should take part in the leading group; (3) the leading group is to meet often, sum up experience and correct errors. The arrangement draws on the experience of Guangxi 广西, Shandong 山东, Anhui 安徽 and Hunan 湖南; in it his latest instruction is his talk of July 28 with the five university leaders.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 276–278 (Aug. 5, 1968). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. See [[cal.1968-07-28.china-leadership]]. To check: Peking Revolutionary Committee and Peking Garrison, arrangement of Aug. 4, 1968 for further propagating and carrying out Mao''s latest instruction and the two notices (Guanyu jin yi bu xuanchuan guanche Mao Zedong zui xin zhishi he liang ge bugao de anpai yijian 关于进一步宣传贯彻毛泽东最新指示和两个布告的安排意见), as revised by Zhou Enlai: six points, with a leading group of the committee and the garrison (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 276 n.1). Names: Mao Zedong, Zhou Enlai, Zheng Weishan.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 276–278 (Aug. 5, 1968). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. The order: after [[cal.1968-08-05.china-leadership-6]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 274–275, 276–278). See [[cal.1968-07-28.china-leadership]]. To check: Peking Revolutionary Committee and Peking Garrison, arrangement of Aug. 4, 1968 for further propagating and carrying out Mao''s latest instruction and the two notices (Guanyu jin yi bu xuanchuan guanche Mao Zedong zui xin zhishi he liang ge bugao de anpai yijian 关于进一步宣传贯彻毛泽东最新指示和两个布告的安排意见), as revised by Zhou Enlai: six points, with a leading group of the committee and the garrison (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 276 n.1). Names: Mao Zedong, Zhou Enlai, Zheng Weishan.'
     src:
       c: c7f36cdb
       rows:
@@ -2010,7 +2015,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 at Arshad Husain's 阿沙德·侯赛因 farewell banquet, and speaks for the strengthening of China–Pakistan friendship.
     n: '[[w.chen-yi-nianpu]], 1206–1207. The words: 晚上 (1206–1207). Names: Chen Yi, Arshad Husain.'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, name:husain-m-arshad, ok:fields-place, name:arshad-husain]
+    tags: [polity:prc, polity:pk, name:chen-yi, name:husain-m-arshad, ok:fields-place, name:arshad-husain]
     time_range:
       - 1968-08-06T11:00Z
       - 1968-08-06T14:00Z
@@ -2313,7 +2318,7 @@ entries:
     also: [south-asia]
     c: Chen Yi 陈毅 at the airport to see off Arshad Husain 阿沙德·侯赛因 and his wife.
     n: '[[w.chen-yi-nianpu]], 1207. Names: Chen Yi, Arshad Husain.'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, name:husain-m-arshad, ok:fields-place, name:arshad-husain]
+    tags: [polity:prc, polity:pk, name:chen-yi, name:husain-m-arshad, ok:fields-place, name:arshad-husain]
   - id: cal.1968-08-07.elections-1968-miami-11
     when: Aug. 7
     date: '1968-08-07'
@@ -2369,7 +2374,7 @@ entries:
     c: Miami Beach.{1} Nixon names Agnew.{2}
     n: '[[w.nixon-rn]], 311–14 (Agnew chosen); [[w.cq-weekly-report]], Aug. 9, 1968, 2096–97, 2141 (Nixon''s call to Agnew, 12:29 p.m.; Agnew named, 12:39 p.m.); [[w.chester-american-melodrama]], 490, 493 (Agnew named, 12:40 p.m.); [[w.kabaservice-rule-and-ruin]], 244–45 (Agnew''s choice); [[w.bernstein-guns-or-butter]], 508 (Ball: "a fourth-rate political hack"). Order: the choice named after the night''s and the morning''s meetings (White, 250–53). To check: [[w.witcover-white-knight]]; [[w.coffey-spiro-agnew-and-the]]. The Proceedings (409–31) and CQ''s chronology (2141) give the nomination, the seconding, the roll call and the acceptance their own hours or places, and the Miller Center Johnson''s call (4:09 p.m.); each is an entry of its own. See [[cal.1968-08-07.elections-1968]]. Names: Nixon, Agnew.'
     src:
-      c: e57abb6f
+      c: 0ea1eb64
       rows:
         - 'w.nixon-rn 311–14: 2'
         - 'w.cq-weekly-report Aug. 9, 1968, 2096–97, 2141: 2'
@@ -2809,8 +2814,11 @@ entries:
     date: '1968-08-09'
     place: lbj-ranch
     thread: court-fortas
+    follows:
+      - cal.1968-08-09.cities-and-housing-2
+      - cal.1968-08-09.elections-1968-johnson
     c: 'Eastland, in San Antonio, with Johnson at the Ranch, by Johnson''s account: "He would not give one inch." Fortas would not be confirmed as Chief Justice, so there would be no vacancy for Thornberry. Johnson concludes the votes are not there.'
-    n: '[[w.longley-lbjs-1968]], 178; [[w.johnson-white-house-diary]], 702 (Aug. 9: Eastland''s visit; "Lyndon was back greeting the Senator and his friends warmly"; "I think Lyndon was trying to blunt Eastland''s hostility to Abe Fortas, if not to win him over ... to explain Fortas as we know him," her inference; "the raillery, reminiscences, play of their two personalities"; the plane landed at the Ranch; nothing of what Eastland said, no "inch," no vote count). To check: [[w.johnson-vantage-point]], 547. See [[cal.1968-06-26.court]]. Names: Eastland, Fortas, Thornberry, Johnson.'
+    n: '[[w.longley-lbjs-1968]], 178; [[w.johnson-white-house-diary]], 702 (Aug. 9: Eastland''s visit; "Lyndon was back greeting the Senator and his friends warmly"; "I think Lyndon was trying to blunt Eastland''s hostility to Abe Fortas, if not to win him over ... to explain Fortas as we know him," her inference; "the raillery, reminiscences, play of their two personalities"; the plane landed at the Ranch; nothing of what Eastland said, no "inch," no vote count). The order: after [[cal.1968-08-09.cities-and-housing-2]] and [[cal.1968-08-09.elections-1968-johnson]], the diary''s order alone ([[w.johnson-white-house-diary]], 701–02, 702, under the day''s heading). To check: [[w.johnson-vantage-point]], 547. See [[cal.1968-06-26.court]]. Names: Eastland, Fortas, Thornberry, Johnson.'
     src:
       c: 84d0a4e0
       rows:
@@ -3077,24 +3085,30 @@ entries:
     date: '1968-08-09'
     place: lbj-ranch
     thread: elections-1968
+    follows:
+      - cal.1968-08-09.elections-1968
     c: 'LBJ Ranch. Muriel Humphrey, to Mrs. Johnson, on her plans for the campaign: she will travel mostly with the Vice President; when she goes alone, in each town a lunch or reception with Democratic women and talks on child health, retarded children especially, and a press meeting, not a "press conference." The Vice President and Mrs. Johnson discuss "with happy frankness" their opinions of Senators McGovern and McCarthy. The Humphreys leave about 3.'
-    n: '[[w.johnson-white-house-diary]], 700–01 (Lady Bird Johnson''s account). What was said of the two Senators is not given. The Humphreys came on "the first plane" of the day. See [[cal.1968-08-09.elections-1968]]. Made public: 1970. Names: Humphrey, Lady Bird Johnson, McGovern, McCarthy.'
+    n: '[[w.johnson-white-house-diary]], 700–01 (Lady Bird Johnson''s account). What was said of the two Senators is not given. The Humphreys came on "the first plane" of the day. The order: after [[cal.1968-08-09.elections-1968]], the diary''s order alone ([[w.johnson-white-house-diary]], 700–01, its order on the pages, under the day''s heading). See [[cal.1968-08-09.elections-1968]]. Made public: 1970. Names: Humphrey, Lady Bird Johnson, McGovern, McCarthy.'
     tags: [name:humphrey-hubert-h, name:johnson-lady-bird, name:mcgovern-george, name:mccarthy-eugene-j, state:tx]
   - id: cal.1968-08-09.elections-1968-johnson
     when: Aug. 9
     date: '1968-08-09'
     place: lbj-ranch
     thread: elections-1968-johnson
+    follows:
+      - cal.1968-08-09.elections-1968-8
     c: 'LBJ Ranch. Senator Eastland, driven about by Mrs. Johnson with two Mississippi friends, D. A. Biglane and W. O. Schurden: "You know your husband is going to be nominated, don''t you?" She: "No, sir, not at all. There is not going to be any movement of that sort ... And if he were, he wouldn''t accept." Eastland "somehow, taken aback—a little disbelieving." Mrs. Johnson thinks he would rather see Johnson nominated than anyone now considered. His two friends, "ardent LBJ supporters," say Johnson is "the only man for the Democratic Party."'
-    n: '[[w.johnson-white-house-diary]], 701–02 (Lady Bird Johnson''s account). Her judgments of Eastland''s preference and of his friends are her own. See [[cal.1968-08-09.court-fortas]]. Made public: 1970. Names: Eastland, Lady Bird Johnson, Johnson.'
+    n: '[[w.johnson-white-house-diary]], 701–02 (Lady Bird Johnson''s account). Her judgments of Eastland''s preference and of his friends are her own. The order: after [[cal.1968-08-09.elections-1968-8]], the diary''s order alone ([[w.johnson-white-house-diary]], 700–01, 701–02, under the day''s heading). See [[cal.1968-08-09.court-fortas]]. Made public: 1970. Names: Eastland, Lady Bird Johnson, Johnson.'
     tags: [name:eastland-james-o, name:johnson-lady-bird, name:johnson-lyndon-b, state:tx, state:ms]
   - id: cal.1968-08-09.cities-and-housing-2
     when: Aug. 9
     date: '1968-08-09'
     place: lbj-ranch
     thread: cities-and-housing
+    follows:
+      - cal.1968-08-09.elections-1968-8
     c: 'LBJ Ranch. Secretary Weaver, Joseph Califano and Edgar Kaiser, with his son and an assistant, fly in on the "Washington shuttle" for a meeting with Johnson. Mrs. Johnson learns later of "an effort to get started some inexpensive housing": Johnson has challenged Kaiser and about ten builders to produce a prototype of small houses to sell for five thousand dollars or less, to be built in Austin before he leaves office.'
-    n: '[[w.johnson-white-house-diary]], 701–02 (Lady Bird Johnson''s account). She was not at the meeting; she learned of it later. The $5,000 figure and the builders are her account. Names: Weaver, Califano, Kaiser, Johnson, Lady Bird Johnson.'
+    n: '[[w.johnson-white-house-diary]], 701–02 (Lady Bird Johnson''s account). She was not at the meeting; she learned of it later. The $5,000 figure and the builders are her account. The order: after [[cal.1968-08-09.elections-1968-8]], the diary''s order alone ([[w.johnson-white-house-diary]], 700–01, 701–02, under the day''s heading). Names: Weaver, Califano, Kaiser, Johnson, Lady Bird Johnson.'
     tags: [name:weaver-robert-c, name:califano-joseph-a-jr, name:kaiser-edgar-f, name:johnson-lyndon-b, name:johnson-lady-bird, state:tx, city:austin]
   - id: cal.1968-08-09.china-leadership
     when: Aug. 9
@@ -3776,7 +3790,7 @@ entries:
     also: [soviet-union-czechoslovakia, comecon]
     c: Crimea. Brezhnev discusses Czechoslovakia with the Politburo and Kádár, Aug. 13–15.
     n: '[[w.schattenberg-brezhnev]], 279 (n.124). To check: Shelest, *Da ne sudimy budete*, 390; A. Pikhoya, *Moskva, Kreml'', vlast''*, 79 (cited by [[w.schattenberg-brezhnev]], 279 n.124). Made public: 2021 at the latest. Names: Brezhnev, Kádár. Check: the days; the place.'
-    tags: [name:brezhnev-leonid, name:kadar-janos, polity:ussr, polity:hungary, vis:only:ussr+hungary]
+    tags: [name:brezhnev-leonid, name:kadar-janos, polity:ussr, polity:hu, vis:only:ussr+hu]
   - id: cal.1968-08-13.soviet-union-leadership-2
     when: Aug. 13
     date: '1968-08-13'
@@ -3784,7 +3798,7 @@ entries:
     also: [soviet-union-czechoslovakia, comecon]
     c: 'Brezhnev''s eighty-minute telephone call to Dubček, evening, as to a friend ("Sasha"); Dubček keeps to "Comrade Brezhnev." Brezhnev: the cadre issues can be settled in the Presidium today, not at an extraordinary plenum; does Dubček stand personally behind the obligation of Čierna? Dubček: only a plenum can decide; he is considering giving up his post. Brezhnev: then the Presidium has no power, and the conversation was not to be taken seriously.'
     n: '[[w.schattenberg-brezhnev]], 279–80 (n.124–32: "the evening of 13 August," Brezhnev in the Crimea); [[w.khoo-collateral-damage]], 47 (Brezhnev and Dubček by telephone, Aug. 13: Dubček admits the Aug. 3 stipulations unlikely to be kept). The evening is taken on Brezhnev''s clock, Moscow time. To check: telephone conversation of Brezhnev and Dubček, Aug. 13, 1968, in S. Karner et al. eds., *Prager Frühling* (2008), II, doc. 57, 329–43 (cited by [[w.schattenberg-brezhnev]], 279–80 nn.125, 127–32); [[w.ouimet-rise-and-fall-of]], 31–32 (cited by [[w.khoo-collateral-damage]], 47 n.15). Names: Brezhnev, Dubček. Check: the places; Schattenberg has Brezhnev in the Crimea, and names no place for Dubček.'
-    tags: [name:brezhnev-leonid, name:dubcek-alexander, polity:czechoslovakia, polity:ussr, vis:only:ussr+czechoslovakia]
+    tags: [name:brezhnev-leonid, name:dubcek-alexander, polity:cs, polity:ussr, vis:only:ussr+cs]
     time_range:
       - 1968-08-13T16:00Z
       - 1968-08-13T19:00Z
@@ -4214,8 +4228,10 @@ entries:
     date: '1968-08-16'
     thread: china-class-ranks
     also: [china-mao-cr]
+    follows:
+      - cal.1968-08-16.china-leadership-2
     c: 'Mao 毛泽东, on the draft editorial of the *Renmin ribao* 人民日报, ''Firmly take the road of union with the workers, peasants and soldiers'' (Jianding de zouShang tong gong nong bing xiangjiehe de daolu 坚定地走上同工农兵相结合的道路), for the second anniversary of his first review of the Red Guards, sent by Chen Boda 陈伯达 and Yao Wenyuan 姚文元 Aug. 16: ''Issue; a few changes.'' He adds a passage defending the editors'' note of July 22, that university students who look down on workers and peasants and think themselves great are urged to put down their airs: it is quite right; it is aimed at the small number who despise workers and peasants and put on airs, not at the majority who value them; and he changes ''stirring workers and peasants to fight students'' to ''stirring masses to fight masses''.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 285–286 (Aug. 16, 1968). The editorial was printed Aug. 18 (XIX, 286 n.1). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. To check: Chen Boda and Yao Wenyuan, draft of the Renmin ribao editorial ''Firmly take the road of union with the workers, peasants and soldiers'', for the second anniversary of Mao''s first review of the Red Guards, sent to Mao Aug. 16, 1968; printed Aug. 18 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 286 n.1). Names: Mao Zedong, Chen Boda, Yao Wenyuan.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 285–286 (Aug. 16, 1968). The editorial was printed Aug. 18 (XIX, 286 n.1). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. The order: after [[cal.1968-08-16.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 283–284, 285–286). To check: Chen Boda and Yao Wenyuan, draft of the Renmin ribao editorial ''Firmly take the road of union with the workers, peasants and soldiers'', for the second anniversary of Mao''s first review of the Red Guards, sent to Mao Aug. 16, 1968; printed Aug. 18 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 286 n.1). Names: Mao Zedong, Chen Boda, Yao Wenyuan.'
     src:
       c: 3b667cd6
       rows:
@@ -4355,7 +4371,7 @@ entries:
       rows:
         - 'w.brezhnev-rabochie-i-dnevnikovye II, 276: ?'
         - 'w.schattenberg-brezhnev 281: 2'
-    tags: [name:brezhnev-leonid, name:gomu-ka-w-adys-aw, name:abrasimov-pyotr-a, polity:ussr, polity:czechoslovakia, vis:only:ussr, name:puzanov]
+    tags: [name:brezhnev-leonid, name:gomu-ka-w-adys-aw, name:abrasimov-pyotr-a, polity:ussr, polity:cs, vis:only:ussr, name:puzanov]
     time_range:
       - 1968-08-17T10:40Z
       - 1968-08-17T18:00Z
@@ -4516,7 +4532,7 @@ entries:
     also: [soviet-union-czechoslovakia, comecon]
     c: Moscow. Brezhnev directs the talks of the Soviet delegation with the leaders of the delegations of Bulgaria, Hungary, the GDR and Poland (Zhivkov, Kádár, Ulbricht, Gomułka), 2 to 6 p.m., at the Lenin Hills reception house, after the Politburo there, 11 to 2:30; a dinner for them, 6 to 7.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 277 (Aug. 18). Made public: 2016. Names: Brezhnev, Zhivkov, Kádár, Ulbricht, Gomułka. Check: Hungary and Bulgaria were also present; the polities file has no entry for either. The record names no business.'
-    tags: [name:brezhnev-leonid, name:zhivkov-todor, name:kadar-janos, name:ulbricht-walter, name:gomu-ka-w-adys-aw, polity:ussr, polity:poland, polity:gdr, polity:bulgaria, polity:hungary, vis:only:ussr+bulgaria+gdr+hungary+poland]
+    tags: [name:brezhnev-leonid, name:zhivkov-todor, name:kadar-janos, name:ulbricht-walter, name:gomu-ka-w-adys-aw, polity:ussr, polity:pl, polity:ddr, polity:bg, polity:hu, vis:only:ussr+bg+ddr+hu+pl]
     time_range:
       - 1968-08-18T11:00Z
       - 1968-08-18T15:00Z
@@ -4693,6 +4709,7 @@ entries:
   - id: cal.1968-08-19.elections-1968
     when: Aug. 19
     date: '1968-08-19'
+    place: detroit
     thread: elections-1968-nixon
     also: [republican-party]
     c: 'Detroit, the Veterans of Foreign Wars. Nixon, passing Johnson''s car on the road from the airport, telephones him: he has given the veterans "a real hard line" on Vietnam. Johnson: "Congratulations"; he means to do the same. By Westmoreland''s account, riding with Johnson.'
@@ -4723,7 +4740,7 @@ entries:
     also: [soviet-union-czechoslovakia]
     c: Moscow. Brezhnev's meeting at 10, in the old meeting hall, with the Politburo's members and candidates, the Central Committee's secretaries, and the republics' party secretaries and the chairmen of their presidia and councils of ministers; then the Politburo, 11 to 2.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 277 (Aug. 19). Made public: 2016. Names: Brezhnev. Check: The record gives no agenda. He telephones Gomułka that day.'
-    tags: [name:brezhnev-leonid, polity:ussr, polity:czechoslovakia, vis:only:ussr]
+    tags: [name:brezhnev-leonid, polity:ussr, polity:cs, vis:only:ussr]
   - id: cal.1968-08-19.china-leadership
     when: Aug. 19
     date: '1968-08-19'
@@ -5125,7 +5142,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 247: ?'
         - 'w.zhou-enlai-waijiao-huodong 528: 1'
-    tags: [polity:prc, polity:albania, name:zhou-enlai, vis:only:prc+albania]
+    tags: [polity:prc, polity:al, name:zhou-enlai, vis:only:prc+al]
     time_zone: Asia/Shanghai
   - id: cal.1968-08-20.china-leadership-2
     when: Aug. 20
@@ -5217,6 +5234,7 @@ entries:
   - id: cal.1968-08-21.elections-1968
     when: Aug. 21
     date: '1968-08-21'
+    place: worcester
     thread: elections-1968-chicago-kennedy
     also: [vietnam, war-opposition]
     c: 'Worcester, Mass.{1} Edward Kennedy, his first speech since his brother''s death: an end to the bombing of the North without conditions;{2} the withdrawal of American and North Vietnamese forces from the South to be negotiated (Check the place and the terms).{3}'
@@ -5433,7 +5451,7 @@ entries:
     also: [soviet-union-czechoslovakia]
     c: 'Moscow. In the night of the invasion, at 2:30 a.m., Brezhnev goes to the Defense Ministry and is back at the Central Committee at 5:30; the Politburo sits in his office, he presiding, 5 to 9 a.m.: Kosygin, Podgorny, Kirilenko, Polyansky, Voronov, Shelepin, Mazurov, Suslov, Pelshe, Andropov, Grishin, Demichev, Ustinov, Kapitonov, Katushev, Kulakov, Ponomarev, Solomentsev, Chernenko, Aleksandrov, Rusakov and Gromyko present.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 277 (Aug. 20–21). Made public: 2016. See [[cal.1968-08-20.soviet-union]]. Names: Brezhnev, Kosygin, Podgorny, Kirilenko, Polyansky, Voronov, Shelepin, Mazurov, Suslov, Pelshe, Andropov, Grishin, Demichev, Ustinov, Kapitonov, Katushev, Kulakov, Ponomarev, Solomentsev, Chernenko, Aleksandrov, Rusakov, Gromyko. Check: The record files the 2:30 and 5 a.m. lines under Aug. 20, after the evening''s callers; the Aug. 21 sheet opens with the list of those present. They read as the early morning of Aug. 21.'
-    tags: [name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:kirilenko-andrei-p, name:polyansky-dmitri-s, name:voronov-gennady-i, name:shelepin-aleksandr-n, name:mazurov-kirill-t, name:suslov-mikhail-a, name:andropov-yuriy-vladimirovich, name:ustinov-dmitriy-f, name:katushev-konstantin-f, name:ponomarev-boris-n, name:chernenko-konstantin-u, name:gromyko-andrei, polity:ussr, polity:czechoslovakia, name:demichev-pyotr-n, vis:only:ussr, name:grishin, name:kapitonov, name:kulakov, name:rusakov, name:solomentsev]
+    tags: [name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:kirilenko-andrei-p, name:polyansky-dmitri-s, name:voronov-gennady-i, name:shelepin-aleksandr-n, name:mazurov-kirill-t, name:suslov-mikhail-a, name:andropov-yuriy-vladimirovich, name:ustinov-dmitriy-f, name:katushev-konstantin-f, name:ponomarev-boris-n, name:chernenko-konstantin-u, name:gromyko-andrei, polity:ussr, polity:cs, name:demichev-pyotr-n, vis:only:ussr, name:grishin, name:kapitonov, name:kulakov, name:rusakov, name:solomentsev]
     time_range:
       - 1968-08-20T23:30Z
       - 1968-08-21T02:30Z
@@ -5714,8 +5732,10 @@ entries:
     place: peking
     thread: china-mao-foreign
     also: [soviet-union, soviet-union-czechoslovakia, china-foreign]
+    follows:
+      - cal.1968-08-22.china-leadership-3
     c: 'Mao, Great Hall, with the Cultural Revolution Group and Chen Yi, Li Xiannian, Xu Xiangqian, Nie Rongzhen, Ye Jianying, on the Soviet occupation of Czechoslovakia: imperialists and revisionists both oppose it;{1} Czechoslovakia depends on Soviet oil, grain and ore; Daqing could be lost to an invader, so the oil of Sichuan and western Hubei to be tried at once (Li Xiannian and Li Fuchun); China sides with peoples.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Aug. 22, 1968. [[w.zhou-enlai-nianpu-1949-2020]], III, 248 (Aug. 22, 1968; the meeting, its attendants and decision to print a report and commentary); [[w.jian-zhou-enlai]], 587 (Mao''s meeting with Zhou and other top leaders: the invasion shows Moscow facing "an extremely difficult time"; he fears a Soviet invasion of China; decided: condemn it in the strongest terms and back the "anti-aggression efforts" of Romania and Albania); [[w.liu-jixian-ye-jianying-nianpu]], II, 977 (Aug. 22, 1968; afternoon; in the Great Hall of the People 人民大会堂, Ye Jianying 叶剑英 with Zhou, the members of the Cultural Revolution Group''s liaison meeting, Chen Yi, Li Xiannian, Xu Xiangqian and Nie Rongzhen at the meeting Mao chairs on the Soviet armed occupation of Czechoslovakia 捷克斯洛伐克; a report and a commentary to be printed condemning it). Made public: 2013. To check: [[w.zhou-enlai-nianpu-1949]], III, 252 (cited by [[w.jian-zhou-enlai]], 587 n.85b). Names: Mao Zedong, Chen Yi, Li Xiannian, Xu Xiangqian, Nie Rongzhen, Ye Jianying, Li Fuchun.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Aug. 22, 1968. [[w.zhou-enlai-nianpu-1949-2020]], III, 248 (Aug. 22, 1968; the meeting, its attendants and decision to print a report and commentary); [[w.jian-zhou-enlai]], 587 (Mao''s meeting with Zhou and other top leaders: the invasion shows Moscow facing "an extremely difficult time"; he fears a Soviet invasion of China; decided: condemn it in the strongest terms and back the "anti-aggression efforts" of Romania and Albania); [[w.liu-jixian-ye-jianying-nianpu]], II, 977 (Aug. 22, 1968; afternoon; in the Great Hall of the People 人民大会堂, Ye Jianying 叶剑英 with Zhou, the members of the Cultural Revolution Group''s liaison meeting, Chen Yi, Li Xiannian, Xu Xiangqian and Nie Rongzhen at the meeting Mao chairs on the Soviet armed occupation of Czechoslovakia 捷克斯洛伐克; a report and a commentary to be printed condemning it). Made public: 2013. The order: after [[cal.1968-08-22.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 247–248, 248). To check: [[w.zhou-enlai-nianpu-1949]], III, 252 (cited by [[w.jian-zhou-enlai]], 587 n.85b). Names: Mao Zedong, Chen Yi, Li Xiannian, Xu Xiangqian, Nie Rongzhen, Ye Jianying, Li Fuchun.'
     src:
       c: 8d288bae
       rows:
@@ -5842,7 +5862,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 receives Romania's Ambassador, Duma 杜马.
     n: '[[w.chen-yi-nianpu]], 1207. The words: 晚上 (1207). Names: Chen Yi.'
-    tags: [polity:prc, polity:romania, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:ro, name:chen-yi, ok:fields-place]
     time_range:
       - 1968-08-22T11:00Z
       - 1968-08-22T14:00Z
@@ -6094,7 +6114,7 @@ entries:
     also: [soviet-union-czechoslovakia, comecon]
     c: Moscow. The Moscow talks open. After the Politburo, 9 to 11:20, Brezhnev, with Kosygin, Podgorny and Voronov, negotiates with Dubček and Černík in the new hall, 11:20 to 2:50; at 3, with the Politburo, meets Svoboda at Vnukovo, and with Podgorny, Kosygin and others negotiates with his government delegation in the Kremlin, 4 to 9; again with Dubček and Černík, 10 to 11 p.m. Aug. 24, after a meeting of the Politburo and the secretaries, 10 to 12, the talks with the Czechoslovaks go on, 1 to 3, 4 to 5 and from 6 in the Kremlin.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 278–79 (Aug. 23–24). Made public: 2016. Names: Brezhnev, Kosygin, Podgorny, Voronov, Dubček, Černík, Svoboda. Check: A ruling for what Czechoslovakia knew of the talks, and when, is wanted.'
-    tags: [name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:voronov-gennady-i, name:dubcek-alexander, name:svoboda-ludvik, polity:ussr, polity:czechoslovakia, vis:only:ussr+czechoslovakia, name:cernik]
+    tags: [name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:voronov-gennady-i, name:dubcek-alexander, name:svoboda-ludvik, polity:ussr, polity:cs, vis:only:ussr+cs, name:cernik]
     time_range:
       - 1968-08-23T06:00Z
       - 1968-08-23T08:20Z
@@ -6104,8 +6124,10 @@ entries:
     date: '1968-08-23'
     thread: china-foreign
     also: [soviet-union, soviet-union-czechoslovakia]
+    follows:
+      - cal.1968-08-23.china-leadership-4
     c: At Mao's direction *Renmin ribao* prints a commentator's article condemning in strong terms the Soviet armed occupation of Czechoslovakia.{1}
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Aug. 23, 1968. [[w.zhou-enlai-nianpu-1949-2020]], III, 248 (Aug. 23, 1968); [[w.khoo-collateral-damage]], 48 (the *Renmin ribao* of Aug. 23 calls the Soviet Union "social-imperialist"); [[w.jian-zhou-enlai]], 587 (printed as an editorial essay: "the Soviet renegade clique has long since degenerated into a gang of social-imperialists"; "Soviet social-imperialism" as dangerous to the world as US imperialism). To check: [[w.lawson-sino-vietnamese-conflict]], 169 (cited by [[w.khoo-collateral-damage]], 48 n.20); "Total Bankruptcy of Soviet Modern Revisionism," Foreign Broadcast Information Service (China), Aug. 23, 1968, A5–8 (cited by [[w.khoo-collateral-damage]], 48 n.21); [[w.renmin-ribao]], Aug. 23, 1968, 1 (cited by [[w.jian-zhou-enlai]], 587 n.87). Names: Mao Zedong.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Aug. 23, 1968. [[w.zhou-enlai-nianpu-1949-2020]], III, 248 (Aug. 23, 1968); [[w.khoo-collateral-damage]], 48 (the *Renmin ribao* of Aug. 23 calls the Soviet Union "social-imperialist"); [[w.jian-zhou-enlai]], 587 (printed as an editorial essay: "the Soviet renegade clique has long since degenerated into a gang of social-imperialists"; "Soviet social-imperialism" as dangerous to the world as US imperialism). The order: after [[cal.1968-08-23.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 247, 248). To check: [[w.lawson-sino-vietnamese-conflict]], 169 (cited by [[w.khoo-collateral-damage]], 48 n.20); "Total Bankruptcy of Soviet Modern Revisionism," Foreign Broadcast Information Service (China), Aug. 23, 1968, A5–8 (cited by [[w.khoo-collateral-damage]], 48 n.21); [[w.renmin-ribao]], Aug. 23, 1968, 1 (cited by [[w.jian-zhou-enlai]], 587 n.87). Names: Mao Zedong.'
     src:
       c: 134fb786
       rows:
@@ -6120,8 +6142,11 @@ entries:
     date: '1968-08-23'
     thread: china-zhou-foreign
     also: [soviet-union-czechoslovakia, soviet-union, china-foreign, comecon]
+    follows:
+      - cal.1968-08-23.china-leadership-4
+      - cal.1968-08-23.china-leadership
     c: Zhou Enlai, at the national day reception given by Romania's ambassador Duma, condemns the Soviet armed occupation of Czechoslovakia and expresses firm support for the Czechoslovak people's heroic resistance to the Soviet occupation.{1}
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 248 (Aug. 23, 1968); [[w.zhou-enlai-waijiao-huodong]], 529 (Aug. 23, 1968; evening, the National Day reception given by Romania''s ambassador Duma, Zhou speaking); [[w.zhonghua-renmin-gongheguo-waijiao]], 200 (Aug. 23, 1968; Zhou''s speech at the Romanian ambassador Duma''s National Day reception: the Soviet armed attack on Czechoslovakia, the bluntest case of power politics toward a so-called ally; China strongly condemns); [[w.macfarquhar-maos-last-revolution]], 308 (Peking''s first major condemnation of the invasion, made at the Romanian embassy''s National Day; the Chinese call the Soviet acts and doctrine "social imperialism"); [[w.khoo-collateral-damage]], 48 (Zhou at the Romanian national day: the Soviet leaders "degenerated into social-imperialism and social-fascism"; no illusions about U.S. imperialism and Soviet revisionism); [[w.jian-zhou-enlai]], 587 (that evening at Duma''s reception Zhou likens the invasion to Hitler''s against Czechoslovakia and to US imperialism''s in Vietnam and calls the Soviet Union "a country of social-imperialism and social-fascism"); [[w.chen-yi-nianpu]], 1207 (Aug. 23, 1968; Chen Yi at Duma''s reception for Romania''s national day). Check: [[w.jian-zhou-enlai]], 587 n.88b, gives the *Peking Review*''s text of the speech as of Aug. 22, 1968; the text has it Aug. 23. To check: [[w.benliang-kangke-shijian-yu-zhou]], 36–44 (cited by [[w.macfarquhar-maos-last-revolution]], 308 n.2); [[w.zhou-enlai-nianpu-1949]], III, 252–253 (cited by [[w.khoo-collateral-damage]], 48 n.23b); [[w.wich-sino-soviet-crisis-politics]], 56 (cited by [[w.khoo-collateral-damage]], 48 n.23c); "Chinese Government and People Strongly Condemn Soviet Revisionist Clique''s Armed Occupation of Czechoslovakia," Peking Review Supp. to no. 34, Aug. 23, 1968, 3–4; FBIS (China), Aug. 26, 1968, A1–3 (cited by [[w.khoo-collateral-damage]], 48 nn.24a, 25); Foreign Broadcast Information Service (China), Aug. 26, 1968, A1–3 (the Chinese government''s and people''s condemnation of the occupation of Czechoslovakia) (cited by [[w.khoo-collateral-damage]], 48 n.24b). See [[cal.1968-08-23.china-leadership]]. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 248 (Aug. 23, 1968); [[w.zhou-enlai-waijiao-huodong]], 529 (Aug. 23, 1968; evening, the National Day reception given by Romania''s ambassador Duma, Zhou speaking); [[w.zhonghua-renmin-gongheguo-waijiao]], 200 (Aug. 23, 1968; Zhou''s speech at the Romanian ambassador Duma''s National Day reception: the Soviet armed attack on Czechoslovakia, the bluntest case of power politics toward a so-called ally; China strongly condemns); [[w.macfarquhar-maos-last-revolution]], 308 (Peking''s first major condemnation of the invasion, made at the Romanian embassy''s National Day; the Chinese call the Soviet acts and doctrine "social imperialism"); [[w.khoo-collateral-damage]], 48 (Zhou at the Romanian national day: the Soviet leaders "degenerated into social-imperialism and social-fascism"; no illusions about U.S. imperialism and Soviet revisionism); [[w.jian-zhou-enlai]], 587 (that evening at Duma''s reception Zhou likens the invasion to Hitler''s against Czechoslovakia and to US imperialism''s in Vietnam and calls the Soviet Union "a country of social-imperialism and social-fascism"); [[w.chen-yi-nianpu]], 1207 (Aug. 23, 1968; Chen Yi at Duma''s reception for Romania''s national day). Check: [[w.jian-zhou-enlai]], 587 n.88b, gives the *Peking Review*''s text of the speech as of Aug. 22, 1968; the text has it Aug. 23. The order: after [[cal.1968-08-23.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 247, 248). The order: after [[cal.1968-08-23.china-leadership]], the page''s own words in one item (the day''s article, then 同日晚, that evening) ([[w.zhou-enlai-nianpu-1949-2020]], III, 248). To check: [[w.benliang-kangke-shijian-yu-zhou]], 36–44 (cited by [[w.macfarquhar-maos-last-revolution]], 308 n.2); [[w.zhou-enlai-nianpu-1949]], III, 252–253 (cited by [[w.khoo-collateral-damage]], 48 n.23b); [[w.wich-sino-soviet-crisis-politics]], 56 (cited by [[w.khoo-collateral-damage]], 48 n.23c); "Chinese Government and People Strongly Condemn Soviet Revisionist Clique''s Armed Occupation of Czechoslovakia," Peking Review Supp. to no. 34, Aug. 23, 1968, 3–4; FBIS (China), Aug. 26, 1968, A1–3 (cited by [[w.khoo-collateral-damage]], 48 nn.24a, 25); Foreign Broadcast Information Service (China), Aug. 26, 1968, A1–3 (the Chinese government''s and people''s condemnation of the occupation of Czechoslovakia) (cited by [[w.khoo-collateral-damage]], 48 n.24b). See [[cal.1968-08-23.china-leadership]]. Names: Zhou Enlai.'
     src:
       c: 98f8ca20
       rows:
@@ -6145,8 +6170,11 @@ entries:
     date: '1968-08-23'
     thread: china-class-ranks
     also: [china-zhou-cr]
+    follows:
+      - cal.1968-08-23.china-leadership-4
+      - cal.1968-08-23.china-leadership-2
     c: Zhou Enlai at the Cultural Revolution Group's liaison meeting, which discusses the article "The working class must lead everything", drafted by Yao Wenyuan and revised by Mao; it is printed in Hongqi Aug. 25.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 248 (Aug. 23, 1968). Made public: 2020. See [[cal.1968-08-22.china-leadership-2]]. Names: Zhou Enlai, Yao Wenyuan, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 248 (Aug. 23, 1968). Made public: 2020. The order: after [[cal.1968-08-23.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 247, 248). The order: after [[cal.1968-08-23.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 248, its order on the page). See [[cal.1968-08-22.china-leadership-2]]. Names: Zhou Enlai, Yao Wenyuan, Mao Zedong.'
     tags: [polity:prc, name:zhou-enlai, name:yao-wenyuan, name:mao-zedong, vis:only:prc]
   - id: cal.1968-08-23.china-leadership-4
     when: Aug. 23
@@ -6169,7 +6197,7 @@ entries:
       c: 8eb167b3
       rows:
         - 'w.zhou-enlai-waijiao-huodong 528–29: all'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc+romania]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc+ro]
     time_zone: Asia/Shanghai
   - id: cal.1968-08-23.china-leadership-6
     when: Aug. 23
@@ -6195,7 +6223,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 and Guo Moruo 郭沫若 receive all the members of Japan's fourth students' friendship delegation and fourth teachers' and staff friendship delegation, visiting China.
     n: '[[w.chen-yi-nianpu]], 1207. Names: Chen Yi, Guo Moruo.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place, name:guo-moruo]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place, name:guo-moruo]
   - id: cal.1968-08-24.specials
     when: Aug. 24
     date: '1968-08-24'
@@ -6366,6 +6394,7 @@ entries:
   - id: cal.1968-08-24.elections-1968-chicago-5
     when: Aug. 24
     date: '1968-08-24'
+    place: chicago
     thread: elections-1968-chicago
     also: [vietnam-paris]
     c: Chicago and Washington, by Humphrey's account.{1} Ginsburg, Humphrey's man on the platform, agrees language on Vietnam with Charles Murphy for Johnson;{2} Sorensen sounds the McCarthy people.{3} Humphrey, at his office, takes the text down by telephone and reads it to Rusk ("We can live with this"), Rostow and Meany;{4} none objects. "Go ahead."{5}
@@ -6484,7 +6513,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 at the reception of the Chinese People's Association for Friendship with Foreign Countries 对外友协 and the China–Romania Friendship Association 中国罗马尼亚友好协会 for Romania's national day.
     n: '[[w.chen-yi-nianpu]], 1207. Names: Chen Yi.'
-    tags: [polity:prc, polity:romania, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:ro, name:chen-yi, ok:fields-place]
   - id: cal.1968-08-24.elections-1968-chicago-streets
     when: Aug. 24
     date: '1968-08-24'
@@ -6607,9 +6636,11 @@ entries:
     time: 1968-08-25T18:25Z
     place: chicago
     thread: elections-1968-chicago
+    follows:
+      - cal.1968-08-25.elections-1968-chicago-15
     c: Chicago, 1:25 p.m. McCarthy at Midway Airport, to a crowd of about 7,000.
-    n: '[[w.cq-weekly-report]], Aug. 30, 1968, 2293. [[w.white-making-of-the-president-1969]], 269 (the flight, Lowell, Styron and Shana Alexander; "Who would want the job?"). Names: McCarthy.'
-    tags: [name:mccarthy-eugene-j, state:il, city:chicago]
+    n: '[[w.cq-weekly-report]], Aug. 30, 1968, 2293. [[w.white-making-of-the-president-1969]], 269 (the flight, Lowell, Styron and Shana Alexander; "Who would want the job?"). The order: after [[cal.1968-08-25.elections-1968-chicago-15]], [[w.white-making-of-the-president-1969]], 269 (arrived "in his chartered airliner"). Names: McCarthy.'
+    tags: [name:mccarthy-eugene-j, state:il, city:chicago, ok:note-substance]
   - id: cal.1968-08-25.elections-1968-chicago-6
     when: Aug. 25
     date: '1968-08-25'
@@ -6790,8 +6821,10 @@ entries:
     date: '1968-08-25'
     thread: china-class-ranks
     also: [china-mao-cr, china-army, china-propaganda]
+    follows:
+      - cal.1968-08-25.china-leadership-3
     c: Mao approves the Center, State Council, Military Commission and Cultural Revolution Group's notice on sending workers' propaganda teams into the schools, drafted by Yao Wenyuan.{1} He adds that the workers drawn should be about a tenth of the local industrial workers, "or fewer".{2} Issued the same day;{3} teams follow in colleges and in middle and primary schools of counties and towns.{4}
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Aug. 25, 1968. [[w.zhou-enlai-nianpu-1949-2020]], III, 244 (July 27, 1968, note; the notice and the teams that followed); [[w.jianguo-yilai-mao-zedong]], XIX, 301–302 (Aug. 25, 1968; Mao''s note ''Issue as it is'' on the draft notice sent by Zhou, Chen Boda, Kang Sheng and Jiang Qing, drafted by Yao Wenyuan and revised at the Group''s liaison meeting, and his added passage: about a tenth of the local industrial workers, or a little fewer; the teams carry no arms; workers of factories without the great alliance and three-in-one and without the clean-up of the class ranks are not to take part; the notice went out that day). Made public: 2013. To check: Draft notice of the Central Committee, State Council, Military Commission and Cultural Revolution Group on sending workers'' propaganda teams into the schools (Guanyu pai gongren xuanchuandui jin xuexiao de tongzhi 关于派工人宣传队进学校的通知), drafted by Yao Wenyuan and revised at the Group''s liaison meeting, sent to Mao Aug. 25, 1968 by Zhou Enlai, Chen Boda, Kang Sheng and Jiang Qing; issued the same day (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 301 n.1). Names: Mao Zedong, Yao Wenyuan.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Aug. 25, 1968. [[w.zhou-enlai-nianpu-1949-2020]], III, 244 (July 27, 1968, note; the notice and the teams that followed); [[w.jianguo-yilai-mao-zedong]], XIX, 301–302 (Aug. 25, 1968; Mao''s note ''Issue as it is'' on the draft notice sent by Zhou, Chen Boda, Kang Sheng and Jiang Qing, drafted by Yao Wenyuan and revised at the Group''s liaison meeting, and his added passage: about a tenth of the local industrial workers, or a little fewer; the teams carry no arms; workers of factories without the great alliance and three-in-one and without the clean-up of the class ranks are not to take part; the notice went out that day). Made public: 2013. The order: after [[cal.1968-08-25.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 299–300, 301–302). To check: Draft notice of the Central Committee, State Council, Military Commission and Cultural Revolution Group on sending workers'' propaganda teams into the schools (Guanyu pai gongren xuanchuandui jin xuexiao de tongzhi 关于派工人宣传队进学校的通知), drafted by Yao Wenyuan and revised at the Group''s liaison meeting, sent to Mao Aug. 25, 1968 by Zhou Enlai, Chen Boda, Kang Sheng and Jiang Qing; issued the same day (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 301 n.1). Names: Mao Zedong, Yao Wenyuan.'
     src:
       c: 01658545
       rows:
@@ -6846,6 +6879,13 @@ entries:
       - 1968-08-25T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1968-08-25.elections-1968-chicago-15
+    when: Aug. 25
+    date: '1968-08-25'
+    thread: elections-1968-chicago
+    c: 'McCarthy flies from Washington to Chicago in his chartered airliner, with television crews, twelve of the press and his staff, no politicians; in his first-class compartment Robert Lowell, William Styron, Shana Alexander and three European correspondents. He talks of his students, the Czechoslovak crisis and the Kennedys. Asked whether he could get the Presidency: "Who would want the job?"'
+    n: '[[w.white-making-of-the-president-1969]], 269. See [[cal.1968-08-25.elections-1968-chicago-5]]. Names: McCarthy, Lowell.'
+    tags: [name:mccarthy-eugene-j, name:lowell-robert, ok:fields-place]
   - id: cal.1968-08-26.soviet-union-czechoslovakia
     when: Aug. 26
     date: '1968-08-26'
@@ -7394,7 +7434,7 @@ entries:
       c: 5a930d2f
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 200: all'
-    tags: [polity:prc, polity:ussr, polity:czechoslovakia]
+    tags: [polity:prc, polity:ussr, polity:cs]
   - id: cal.1968-08-26.china-2
     when: Aug. 26
     date: '1968-08-26'
@@ -7469,6 +7509,8 @@ entries:
       c: ac88286c
       rows:
         - 'w.chester-american-melodrama 558: 1'
+        - 'w.cq-weekly-report Aug. 30, 1968, 2287, 2293: 1'
+        - 'w.cq-weekly-report Aug. 30, 1968, 2293: time'
     tags: [ok:result-form]
   - id: cal.1968-08-27.elections-1968-ak
     when: Aug. 27
@@ -7864,8 +7906,10 @@ entries:
     time_approx: true
     place: austin
     thread: elections-1968-chicago
+    follows:
+      - cal.1968-08-27.elections-1968-chicago-23
     c: 'Austin, about 5 p.m. Johnson''s birthday party at Luci Nugent''s house: the press sing "Happy Birthday";{1} he answers their questions at length.{2} By Mrs. Johnson''s diary.{3}'
-    n: '[[w.longley-lbjs-1968]], 222; [[w.johnson-white-house-diary]], 706 (Aug. 27: by helicopter from the Ranch "about 5" to Camp Mabry and Luci''s house; the press "rather subdued," "asked Lyndon a few questions. He talked at length and in mild good humor"; he cut his cake with Patrick Lyn on his lap; "very low-key"; not the song or the hour at the house). See [[cal.1968-08-27.elections-1968-chicago-2]]. Names: Johnson, Luci Baines Johnson Nugent, Lady Bird Johnson.'
+    n: '[[w.longley-lbjs-1968]], 222; [[w.johnson-white-house-diary]], 706 (Aug. 27: by helicopter from the Ranch "about 5" to Camp Mabry and Luci''s house; the press "rather subdued," "asked Lyndon a few questions. He talked at length and in mild good humor"; he cut his cake with Patrick Lyn on his lap; "very low-key"; not the song or the hour at the house). The order: after [[cal.1968-08-27.elections-1968-chicago-23]], the diary''s order alone ([[w.johnson-white-house-diary]], 705, 706, under the day''s heading). See [[cal.1968-08-27.elections-1968-chicago-2]]. Names: Johnson, Luci Baines Johnson Nugent, Lady Bird Johnson.'
     src:
       c: 763ed18f
       rows:
@@ -7932,16 +7976,20 @@ entries:
     when: Aug. 27
     date: '1968-08-27'
     thread: elections-1968-chicago
+    follows:
+      - cal.1968-08-27.elections-1968-chicago-20
     c: 'The convention, the night of Aug. 27, by Mrs. Johnsons account from television at the Ranch: "favorite son delegations began releasing their delegates for Humphrey . . . first Texas, then South Carolina, and then Tennessee."'
-    n: '[[w.johnson-white-house-diary]], 706 (Lady Bird Johnson''s account, as she watched; then the convention moves "toward the bitterest fight of all, the crucial Vietnam plank"). See [[cal.1968-08-27.elections-1968-chicago-20]]. Names: Humphrey, Lady Bird Johnson.'
+    n: '[[w.johnson-white-house-diary]], 706 (Lady Bird Johnson''s account, as she watched; then the convention moves "toward the bitterest fight of all, the crucial Vietnam plank"). The order: after [[cal.1968-08-27.elections-1968-chicago-20]], the diary''s order alone ([[w.johnson-white-house-diary]], 706, its order on the page, under the day''s heading). See [[cal.1968-08-27.elections-1968-chicago-20]]. Names: Humphrey, Lady Bird Johnson.'
     tags: [name:humphrey-hubert-h, name:johnson-lady-bird, state:tx, state:sc, state:tn]
   - id: cal.1968-08-27.elections-1968-chicago-23
     when: Aug. 27
     date: '1968-08-27'
     place: chicago
     thread: elections-1968-chicago
+    follows:
+      - cal.1968-08-27.elections-1968-chicago-11
     c: 'Chicago. The convention''s women''s luncheon and style show: Abigail McCarthy, Muriel Humphrey and Mrs. McGovern at the head table; Bess Abell as Dolley Madison. By Liz Carpenter''s report by telephone to Mrs. Johnson, "a wonderful women''s luncheon."'
-    n: '[[w.johnson-white-house-diary]], 705 (Lady Bird Johnson''s account; the hour not given). Names: Carpenter, Lady Bird Johnson, Abell.'
+    n: '[[w.johnson-white-house-diary]], 705 (Lady Bird Johnson''s account; the hour not given). The order: after [[cal.1968-08-27.elections-1968-chicago-11]], the diary''s order alone ([[w.johnson-white-house-diary]], 705, its order on the page, under the day''s heading). Names: Carpenter, Lady Bird Johnson, Abell.'
     tags: [name:carpenter-liz, name:johnson-lady-bird, city:chicago, name:abell-bess]
   - id: cal.1968-08-27.china-leadership
     when: Aug. 27
@@ -8019,18 +8067,28 @@ entries:
     place: chicago
     thread: elections-1968-chicago-streets
     also: [war-opposition, civil-disorders]
-    c: 'Chicago. From Grant Park, the march stopped;{1} at Michigan Avenue and Balbo, in front of the Conrad Hilton, the police club demonstrators, onlookers and reporters, on television: "The whole world is watching."{2} Some 668 arrests in the week.{3}'
+    c: 'Chicago. From Grant Park, the march stopped;{1} at Michigan Avenue and Balbo, in front of the Conrad Hilton, the police club demonstrators, onlookers and reporters, on television: "The whole world is watching."{2} Some 668 arrests in the week.{3} White, from the Blackstone''s third floor, counts between 2,000 and 3,000 people; the police charge at about 7:55, the first melee lasts until 8:05, more police arrive at 8:10, and by 8:30 the violence has cooled.{4}'
     n: '[[w.rights-in-conflict-convention-week]], 2, 8, 233, 236, 255, 261, 356 (the march stopped; the clash at 7:57 p.m., nearly 20 minutes, the chant; the arrests in the week, 668); [[w.white-making-of-the-president-1969]], 295–99 (from the Blackstone''s third floor: 2,000 to 3,000; the charge, about 7:55 to 8:05; "The Whole World is Watching"); [[w.cohen-american-pharaoh]], 476–77; [[w.nixon-rn]], 317 (the clashes with the police "a pitched battle on the night of Humphrey''s nomination"); [[w.zaroulis-who-spoke-up]], 193–94 (Balbo and Michigan, in front of the Hilton: the "police riot"; "The Whole World Is Watching!"; the battle over in twenty minutes, at 8:15). Check: DeBenedetti, 228, puts Humphrey''s nomination and the night at the Hilton on Aug. 29; over 1,000 hurt, 192 of them police, and 662 arrested in the four days. To check: Raymond R. Coffey, *Chicago Daily News*, Sept. 7, 1968 (cited by [[w.white-making-of-the-president-1969]], 299 n.7); Thomas Whiteside, "Corridor of Mirrors: The Television Editorial Process, Chicago," *Columbia Journalism Review*, Winter 1969 (cited by [[w.white-making-of-the-president-1969]], 299 n.8). See [[cal.1968-08-22.elections-1968]].'
     src:
-      c: 4a46565a
+      c: c78f9de6
       rows:
         - 'w.rights-in-conflict-convention-week 2, 8, 233, 236, 255, 261, 356: 1, 2, 3'
-        - 'w.white-making-of-the-president-1969 295–99: ?'
         - 'via w.white-making-of-the-president-1969 299 n.7: ?'
         - 'w.cohen-american-pharaoh 476–77: 1, 2'
         - 'w.nixon-rn 317: 2'
         - 'w.zaroulis-who-spoke-up 193–94: ?'
-    tags: [state:il, city:chicago]
+        - 'w.white-making-of-the-president-1969 295–99: 4'
+    gloss:
+      title: Commentary
+      text:
+        - 'Nixon (1978): the clashes with the police "erupted into a pitched battle on the night of Humphrey''s nomination"; watching on television, "I did not want to believe my eyes" ([[w.nixon-rn]], 317).'
+    tags: [state:il, city:chicago, ok:note-substance]
+    variants:
+      - field: time
+        value: 1968-08-29T00:55Z
+        witness: w.white-making-of-the-president-1969
+        reads: the chant and the charge at "about 7:55 in my notes"
+        at: '298'
   - id: cal.1968-08-28.latin-america
     when: Aug. 28
     date: '1968-08-28'
@@ -8419,7 +8477,7 @@ entries:
     also: [soviet-union-czechoslovakia]
     c: 'Moscow. Brezhnev, with Podgorny and Kosygin, meets the Defense Ministry''s leadership and the members of the military councils, 5 to 6 p.m.: Marshals Grechko, Zakharov, Krylov, Moskalenko and Batitsky, Admirals Gorshkov and Grishanov, Epishev, Margelov, Ivashutin and others.'
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 280 (Aug. 28). Made public: 2016. Names: Brezhnev, Podgorny, Kosygin, Grechko, Zakharov, Krylov, Moskalenko, Batitsky, Gorshkov, Epishev, Margelov, Ivashutin.'
-    tags: [name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:grechko-andrei-a, name:zakharov-matvei-vasileevich, name:yepishev-a-a, polity:ussr, polity:czechoslovakia, name:batitsky-pavel, vis:only:ussr, name:epishev, name:gorshkov, name:ivashutin, name:krylov, name:margelov, name:moskalenko]
+    tags: [name:brezhnev-leonid, name:kosygin-aleksei, name:podgorny-nikolai-v, name:grechko-andrei-a, name:zakharov-matvei-vasileevich, name:yepishev-a-a, polity:ussr, polity:cs, name:batitsky-pavel, vis:only:ussr, name:epishev, name:gorshkov, name:ivashutin, name:krylov, name:margelov, name:moskalenko]
     time_range:
       - 1968-08-28T14:00Z
       - 1968-08-28T15:00Z
@@ -8454,7 +8512,7 @@ entries:
     c: Chicago.{1} Muskie nominated for Vice President, Humphrey's choice, 1,942½;{2} Bond, nominated, too young to serve, 48½.{3}
     n: '[[w.cq-weekly-report]], Aug. 30, 1968, 2284, 2338, 2340 (Harris of Oklahoma nominates Muskie, 8:29 p.m.; Bond nominated 9:10 and withdraws, below the constitutional age; the roll call begun 9:22 p.m.; Muskie''s majority 9:39, when Ohio voted; Daley moves the acclamation 9:54, carried). Check: CQ gives Muskie 1,944½ before he was declared the nominee by acclamation on Daley''s motion, 9:54 p.m.; the majority his at 9:39 when Ohio voted ([[w.cq-weekly-report]], Aug. 30, 1968, 2284, 2338). Check: the vote''s record; the Proceedings are not found (not on archive.org), and the figures stand from the entry''s earlier cite, now out of the note. [[w.nixon-rn]], 317 (Muskie, Humphrey''s choice). Order: the nomination after Humphrey named Muskie. To check: [[w.lippman-muskie]]; [[w.muskie-journeys]]. CQ''s chronology (2338) and the Miller Center give Humphrey''s acceptance, Johnson''s calls and the choice of the running mate their own hours; each is an entry of its own. See [[cal.1968-08-28.elections-1968]]. Names: Muskie, Humphrey, Bond, Daley.'
     src:
-      c: fca027f2
+      c: 973b2ff3
       rows:
         - 'w.cq-weekly-report Aug. 30, 1968, 2284, 2338, 2340: 1, 2, 3'
         - 'w.nixon-rn 317: 2'
@@ -8745,8 +8803,10 @@ entries:
     date: '1968-08-29'
     thread: china-class-ranks
     also: [china-zhou-cr]
+    follows:
+      - cal.1968-08-29.china-leadership
     c: 'Zhou Enlai receives Xinjiang''s delegates and presses the mass organizations to take Wang Enmao into the Xinjiang Uighur Autonomous Region''s revolutionary committee: nineteen years in Xinjiang he did something for the Party and people; he has not reached the line of the enemy, it is still a contradiction among the people, and he will go on working in Xinjiang. On students: they led at the start, but it cannot go on so; "you stop classes to make revolution, for how many years?" Next evening he calls several Xinjiang leaders to talk.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 249 (Aug. 29, 1968). Made public: 2020. Names: Zhou Enlai, Wang Enmao.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 249 (Aug. 29, 1968). Made public: 2020. The order: after [[cal.1968-08-29.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 248–249, 249). Names: Zhou Enlai, Wang Enmao.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:wang-enmao]
   - id: cal.1968-08-29.elections-1968-chicago-16
     when: Aug. 29
@@ -9094,8 +9154,10 @@ entries:
     date: '1968-08-30'
     thread: china-class-ranks
     also: [china-zhou-cr, china-propaganda]
+    follows:
+      - cal.1968-08-30.china-leadership-2
     c: Zhou Enlai attends the forum called by Peking's revolutionary committee of delegates of the workers' and PLA Mao Zedong Thought propaganda teams stationed at Peking University, Tsinghua, the Aeronautics Institute, the Geology Institute and other colleges, hears the report and gives instructions. On Aug. 31 the committee calls the heads of the teams at 59 colleges, and asks that the two teams be under unified, collective leadership, that the majority of the masses be trusted and the Red Guards' merits and faults rightly weighed, that great alliance come through great criticism by classes and offices, and that investigation be strengthened.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 250 (Aug. 30, 1968). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 250 (Aug. 30, 1968). Made public: 2020. The order: after [[cal.1968-08-30.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 249, 250). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1968-08-30.china-leadership-2
     when: Aug. 30
@@ -9532,13 +9594,13 @@ entries:
     also: [soviet-union-leadership, comecon]
     c: Brezhnev cables Ambassador Chervonenko in Prague to see Dubček; no positive answer.
     n: '[[w.khoo-collateral-damage]], 47. Made public: 1998 ([[w.kramer-czechoslovak-crisis-and-the]], 153, the earliest printing the note names). To check: [[w.kramer-czechoslovak-crisis-and-the]], 153 (cited by [[w.khoo-collateral-damage]], 47 n.16). See [[cal.1968-08-13.soviet-union-leadership-2]]. Check: the day. Names: Brezhnev, Chervonenko, Dubček.'
-    tags: [polity:ussr, polity:czechoslovakia, vis:only:ussr+czechoslovakia, name:brezhnev-leonid, name:chervonenko-stepan-v, name:dubcek-alexander, ok:fields-place]
+    tags: [polity:ussr, polity:cs, vis:only:ussr+cs, name:brezhnev-leonid, name:chervonenko-stepan-v, name:dubcek-alexander, ok:fields-place]
   - id: cal.1968-08.china-leadership-7
     when: Aug.
     date: 1968-08
     thread: china-economy
     c: Su Jing, an army representative, sent to the State Planning Commission.
-    n: '[[w.teiwes-tragedy-of-lin-biao]], 121. Made public: 1987 ([[w.zhonghua-renmin-gongheguo-guomin]]). To check: [[w.zhonghua-renmin-gongheguo-guomin]], 276–277, 284–286 (cited by [[w.teiwes-tragedy-of-lin-biao]], 122 n.35a); [[w.zhonggong-dangshi-renwuzhuan]], XLIV, 108 (cited by [[w.teiwes-tragedy-of-lin-biao]], 122 n.35b); [[w.zhao-desheng-jingji-zhuanti-dashiji-3]], 45 (cited by [[w.teiwes-tragedy-of-lin-biao]], 122 n.35c); [[w.weizhong-zhonghua-renmin-gongheguo-jingji]], 460–463 (cited by [[w.teiwes-tragedy-of-lin-biao]], 122 n.35d); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], II, 1216–1217 (cited by [[w.teiwes-tragedy-of-lin-biao]], 122 n.35e). Names: Su Jing.'
+    n: '[[w.teiwes-tragedy-of-lin-biao]], 121. Made public: [[w.zhonghua-renmin-gongheguo-guomin]], 276–277, 284–286 (1987; marking not seen). Printed for internal circulation: [[w.weizhong-zhonghua-renmin-gongheguo-jingji]], 460–463 (1984; marked 内部发行; cited by [[w.teiwes-tragedy-of-lin-biao]], 122 n.35d). To check: [[w.zhonghua-renmin-gongheguo-guomin]], 276–277, 284–286 (cited by [[w.teiwes-tragedy-of-lin-biao]], 122 n.35a); [[w.zhonggong-dangshi-renwuzhuan]], XLIV, 108 (cited by [[w.teiwes-tragedy-of-lin-biao]], 122 n.35b); [[w.zhao-desheng-jingji-zhuanti-dashiji-3]], 45 (cited by [[w.teiwes-tragedy-of-lin-biao]], 122 n.35c); [[w.weizhong-zhonghua-renmin-gongheguo-jingji]], 460–463 (cited by [[w.teiwes-tragedy-of-lin-biao]], 122 n.35d); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], II, 1216–1217 (cited by [[w.teiwes-tragedy-of-lin-biao]], 122 n.35e). Names: Su Jing.'
     src:
       c: a8ddb40b
       rows:
@@ -9559,7 +9621,7 @@ entries:
     place: jiangxi
     thread: china-class-ranks
     c: Within a week or two of the "three checks" 三查 in Jiangxi 江西 (decided Aug. 5–10) more than 5,000 people in the province kill themselves; at an engineering team of the Ministry of Water Conservancy and Power there, two suicides.
-    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 604. Made public: 1999. To check: 汝其:《支左日記(1967-1968)》,原載《天涯》1999年,第1期 (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 604 n.46). See [[cal.1968-08-05.china-leadership-8]]. Check: the day.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 604. Made public: Ru Qi 汝其, "Zhizuo riji (1967–1968)," *Tianya*, 1999, no. 1 (marking not seen; cited by [[w.yang-jisheng-tiandi-fanfu]], II, 604 n.46). To check: 汝其:《支左日記(1967-1968)》,原載《天涯》1999年,第1期 (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 604 n.46). See [[cal.1968-08-05.china-leadership-8]]. Check: the day.'
     src:
       c: e1d8a229
       rows:

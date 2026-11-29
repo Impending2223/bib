@@ -235,20 +235,22 @@ entries:
       c: ac61e853
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 201: all'
-    tags: [polity:prc, polity:congo, name:gizenga-antoine, name:chen-yi, name:zhou-enlai, name:zhang-tong]
+    tags: [polity:prc, polity:zr, name:gizenga-antoine, name:chen-yi, name:zhou-enlai, name:zhang-tong]
   - id: cal.1961-08-01.china-leadership-4
     when: Aug. 1
     date: '1961-08-01'
     thread: china-foreign
     also: [laos]
+    follows:
+      - cal.1961-08-01.china-leadership-7
     c: 'Chen Yi, at the Swiss ambassador''s reception for Switzerland''s national day: he praises Switzerland''s efforts for international peace and restates China''s stand on settling the Laotian question peacefully.'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 201 (Aug. 1, 1961); [[w.chen-yi-nianpu]], 883 (Aug. 1, 1961, evening; the reception of 纳维义, the Swiss Ambassador, for the 670th anniversary of the Confederation; Chen Yi speaks and restates China''s stand on the Geneva conference and Laos). Names: Chen Yi. Check: the ambassador is 纳维义 in the book.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 201 (Aug. 1, 1961); [[w.chen-yi-nianpu]], 883 (Aug. 1, 1961, evening; the reception of 纳维义, the Swiss Ambassador, for the 670th anniversary of the Confederation; Chen Yi speaks and restates China''s stand on the Geneva conference and Laos). The order: after [[cal.1961-08-01.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 883, its order on the page). Names: Chen Yi. Check: the ambassador is 纳维义 in the book.'
     src:
       c: '46786702'
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 201: all'
         - 'w.chen-yi-nianpu 883: ?'
-    tags: [polity:prc, polity:switzerland, name:chen-yi]
+    tags: [polity:prc, polity:ch, name:chen-yi]
     time_range:
       - 1961-08-01T11:00Z
       - 1961-08-01T14:00Z
@@ -491,11 +493,12 @@ entries:
     date: '1961-08-02'
     thread: vietnam-hanoi
     c: 'Foreign Office minute: the North Vietnamese army''s military role given more weight since March.'
-    n: '[[w.guan-vietnamese-communists-relations-with]], 186. Made public: 1997. To check: FO 371/160123, DV 1016/22, Aug. 2, 1961, Foreign Office minutes (cited by [[w.guan-vietnamese-communists-relations-with]], 186 n.27).'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 186 & n.27. Made public: 1997. To check: FO 371/160123, DV 1016/22, Aug. 2, 1961, Foreign Office minutes (cited by [[w.guan-vietnamese-communists-relations-with]], 186 n.27).'
     src:
       c: 2973852f
       rows:
         - 'via x.1961-08-02.fo-160123-dv-1016-22-fo-minutes: ?'
+        - 'w.guan-vietnamese-communists-relations-with 186 & n.27: all'
     tags: [polity:uk, polity:drv, vis:only:uk, ok:fields-place]
   - id: cal.1961-08-03.crime-and-hijacking
     when: Aug. 3
@@ -551,7 +554,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 379–80: all'
         - 'via w.fursenko-khrushchevs-cold-war 380 n.61: all'
-    tags: [name:khrushchev-nikita-s, name:ulbricht-walter, vis:only:ussr+gdr]
+    tags: [name:khrushchev-nikita-s, name:ulbricht-walter, vis:only:ussr+ddr]
     time_range:
       - 1961-08-03T06:00Z
       - 1961-08-03T14:00Z
@@ -614,8 +617,10 @@ entries:
     date: '1961-08-03'
     thread: china-zhou
     also: [economy]
+    follows:
+      - cal.1961-08-03.china-leadership-3
     c: 'Zhou Enlai, told by Yang Shangkun by telephone of the list of those for the Central Work Conference fixed by the Secretariat, makes two points: since the meeting chiefly concerns grain, Tan Zhenlin is needed but Chen Yi better stay in Peking to direct the Geneva delegation''s work;{1} and, on Mao''s proposal that each province send two as each level, that each provincial committee send one more secretary besides the first, chosen by themselves. That day he cables both to Mao, who agrees.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 425 (Aug. 3, 1961); [[w.yang-shangkun-riji]], II, 56 (Aug. 3, 1961; Yang''s call to Zhou, at Xiangshan, on the time, agenda and members of the Center''s August work conference). Made public: 1997. Names: Zhou Enlai, Mao Zedong, Chen Yi, Tan Zhenlin, Yang Shangkun.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 425 (Aug. 3, 1961); [[w.yang-shangkun-riji]], II, 56 (Aug. 3, 1961; Yang''s call to Zhou, at Xiangshan, on the time, agenda and members of the Center''s August work conference). Made public: 1997. The order: after [[cal.1961-08-03.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 56, its order on the page). Names: Zhou Enlai, Mao Zedong, Chen Yi, Tan Zhenlin, Yang Shangkun.'
     src:
       c: 9220d78c
       rows:
@@ -650,8 +655,10 @@ entries:
     date: '1961-08-03'
     place: beidaihe
     thread: china-center
+    follows:
+      - cal.1961-08-03.china-leadership
     c: Beidaihe 北戴河. Tian Jiaying 田家英 comes to Yang Shangkun 杨尚昆 to talk.
-    n: '[[w.yang-shangkun-riji]], II, 56 (Aug. 3, 1961). The words: 晚间 (II, 56). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Tian Jiaying, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 56 (Aug. 3, 1961). The words: 晚间 (II, 56). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-08-03.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 56, its order on the page). Names: Tian Jiaying, Yang Shangkun.'
     src:
       c: c74a3f22
       rows:
@@ -683,9 +690,9 @@ entries:
     when: Aug. 3
     date: '1961-08-03'
     thread: china-foreign
-    c: Chen Yi 陈毅 receives *Hulie* 胡列, former Speaker of the Chilean Chamber of Deputies, a Radical deputy, and *Madingneisi* 马丁内斯, president of the Chile–China Cultural Institute, also a Radical deputy, and his wife.
+    c: Chen Yi 陈毅 receives "Hulie" 胡列, former Speaker of the Chilean Chamber of Deputies, a Radical deputy, and "Madingneisi" 马丁内斯, president of the Chile–China Cultural Institute, also a Radical deputy, and his wife.
     n: '[[w.chen-yi-nianpu]], 883–884. The words: 晚上 (883–884). Names: Chen Yi.'
-    tags: [polity:prc, polity:chile, name:chen-yi]
+    tags: [polity:prc, polity:cl, name:chen-yi]
     time_range:
       - 1961-08-03T11:00Z
       - 1961-08-03T14:00Z
@@ -810,8 +817,10 @@ entries:
     date: '1961-08-04'
     thread: china-zhou-foreign
     also: [soviet-union, comecon]
+    follows:
+      - cal.1961-08-04.china-leadership-3
     c: Zhou Enlai 周恩来 proposes that Liu Xiao 刘晓, China's observer at the Moscow meeting, speak against the meeting's refusal on Aug. 3 to seat the Albanian Alia 阿利雅 as not his party's first secretary.
-    n: '[[w.yang-shangkun-riji]], II, 56 (Aug. 4, 1961; note 1: Alia, of the Albanian Party''s Politburo and Secretariat). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). See [[cal.1961-08-03.soviet-union]]. See [[cal.1961-08-04.china-leadership]]. Names: Zhou Enlai, Liu Xiao, Alia.'
+    n: '[[w.yang-shangkun-riji]], II, 56 (Aug. 4, 1961; note 1: Alia, of the Albanian Party''s Politburo and Secretariat). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-08-04.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 56, its order on the page). See [[cal.1961-08-03.soviet-union]]. See [[cal.1961-08-04.china-leadership]]. Names: Zhou Enlai, Liu Xiao, Alia.'
     src:
       c: 935622ae
       rows:
@@ -825,8 +834,9 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1961-08-04.china-leadership-4
+      - cal.1961-08-04.china-leadership-3
     c: 'Beidaihe 北戴河. Yang Shangkun 杨尚昆 goes to Deng Xiaoping 邓小平, with Peng Zhen 彭真: they agree to Zhou Enlai''s 周恩来 proposal on Liu Xiao''s 刘晓 speech; Yang telephones Zhou so.'
-    n: '[[w.yang-shangkun-riji]], II, 56 (Aug. 4, 1961). The words: 去小平同志处，并约彭真同志一起谈了一下 (II, 56). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Deng Xiaoping, Peng Zhen, Zhou Enlai, Liu Xiao.'
+    n: '[[w.yang-shangkun-riji]], II, 56 (Aug. 4, 1961). The words: 去小平同志处，并约彭真同志一起谈了一下 (II, 56). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-08-04.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 56, its order on the page). Names: Yang Shangkun, Deng Xiaoping, Peng Zhen, Zhou Enlai, Liu Xiao.'
     src:
       c: d7844506
       rows:
@@ -944,21 +954,25 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [laos, vietnam-hanoi, china-foreign]
+    follows:
+      - cal.1961-08-05.china-leadership-2
     c: Zhou Enlai receives Hoàng Văn Hoan and Kaysone, analyzing the five contradictions America faces and the position they make;{1} a nation or state wins only by relying on its people, foreign aid secondary; self-reliance first, foreign help second.{2}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 426 (Aug. 5, 1961); [[w.zhou-enlai-waijiao-huodong]], 317 (Aug. 5, 1961; 中南海); [[w.guan-vietnamese-communists-relations-with]], 199–200 (Zhongnanhai; victory to rest on the masses, foreign help secondary; Laos near China and North Vietnam may count on some help from both, but in the end on itself). Made public: 1993. Names: Zhou Enlai, Hoàng Văn Hoan.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 426 (Aug. 5, 1961); [[w.zhou-enlai-waijiao-huodong]], 317 (Aug. 5, 1961; 中南海); [[w.guan-vietnamese-communists-relations-with]], 199–200 (Zhongnanhai; victory to rest on the masses, foreign help secondary; Laos near China and North Vietnam may count on some help from both, but in the end on itself). Made public: 1993. The order: after [[cal.1961-08-05.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 426, its order on the page). Names: Zhou Enlai, Hoàng Văn Hoan.'
     src:
       c: 7cf9ac2a
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 426: ?'
         - 'w.zhou-enlai-waijiao-huodong 317: 1'
         - 'w.guan-vietnamese-communists-relations-with 199–200: ?'
-    tags: [polity:prc, polity:drv, polity:laos, name:zhou-enlai, vis:only:prc+drv, name:hoang-van-hoan]
+    tags: [polity:prc, polity:drv, polity:la, name:zhou-enlai, vis:only:prc+drv, name:hoang-van-hoan]
   - id: cal.1961-08-05.china-leadership
     when: Aug. 5
     date: '1961-08-05'
     thread: china-propaganda
+    follows:
+      - cal.1961-08-05.china-leadership-5
     c: The Secretariat agrees that Lu Dingyi present the final draft of the Sixty Articles on Higher Education to the coming work conference;{1} work teams go to Peking, Tianjin and Fudan universities; Deng Xiaoping co-signs a letter to Mao and the Standing Committee on the draft and a directive authorizing experimental use.{2}
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 107; [[w.yang-shangkun-riji]], II, 56 (Aug. 5, 1961; the Secretariat at 3:30 p.m. on the education regulations'' final draft). Made public: 1997. To check: [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 987–88 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 107 n.94). Names: Deng Xiaoping, Mao Zedong, Lu Dingyi.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 107; [[w.yang-shangkun-riji]], II, 56 (Aug. 5, 1961; the Secretariat at 3:30 p.m. on the education regulations'' final draft). Made public: 1997. The order: after [[cal.1961-08-05.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 56, its order on the page). To check: [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 987–88 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 107 n.94). Names: Deng Xiaoping, Mao Zedong, Lu Dingyi.'
     src:
       c: f74987e1
       rows:
@@ -1011,7 +1025,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives the whole delegation of the Tokyo Council of Trade Unions 日本东京地方工会评议会, led by "Jinjiujing Zhongnan" 津久井重男.
     n: '[[w.chen-yi-nianpu]], 884. The words: 下午 (884). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1961-08-05T04:00Z
       - 1961-08-05T10:00Z
@@ -1037,8 +1051,10 @@ entries:
     date: '1961-08-06'
     place: beidaihe
     thread: china-zhou
+    follows:
+      - cal.1961-08-06.china-leadership-4
     c: Zhou Enlai goes to Beidaihe.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 426 (Aug. 6, 1961); [[w.yang-shangkun-riji]], II, 57 (Aug. 6, 1961; Zhou at Beidaihe that day). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 426 (Aug. 6, 1961); [[w.yang-shangkun-riji]], II, 57 (Aug. 6, 1961; Zhou at Beidaihe that day). Made public: 1997. The order: after [[cal.1961-08-06.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 56–57, 57). Names: Zhou Enlai.'
     src:
       c: 9d4d0dee
       rows:
@@ -1057,7 +1073,7 @@ entries:
       c: 8bd239fb
       rows:
         - 'w.zhou-enlai-waijiao-huodong 317–18: all'
-    tags: [polity:prc, polity:chile, name:zhou-enlai]
+    tags: [polity:prc, polity:cl, name:zhou-enlai]
     time_range:
       - 1961-08-05T22:00Z
       - 1961-08-06T04:00Z
@@ -1070,7 +1086,7 @@ entries:
     thread: china-liu
     also: [china-agriculture]
     c: Hailar. Liu Shaoqi speaks to the Hulunbuir League's forestry cadres. The line is to use forest resources fully and meet the needs of state and people in many ways; relations of production that do not fit hinder productive forces and are to be adjusted. Rules once abolished are to be restored; every forestry bureau is to have a mechanical and a forestry engineer, with an engineer responsibility system; a bureau's vice-chiefs must include a forestry college graduate and each farm a vice-head who is a secondary forestry school graduate. Regeneration is to be mainly artificial, "two legs walking," with specialist teams and contracting for planting, tending and forest. The talk is in his Selected Works as "Speech at the Hulunbuir League forestry cadres' meeting."
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 535 (Aug. 6, 1961). Made public: 1996. To check: [[w.shaoqi-liu-shaoqi-xuanji-selected]], "Speech at the Hulunbuir League forestry cadres'' meeting" (在呼伦贝尔盟林业干部会上的讲话) (cited by [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 535). Names: Liu Shaoqi.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 535 (Aug. 6, 1961). Made public: [[w.shaoqi-liu-shaoqi-xuanji-selected]], "Speech at the Hulunbuir League forestry cadres'' meeting" (1985; marking not seen; cited by [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 535). To check: [[w.shaoqi-liu-shaoqi-xuanji-selected]], "Speech at the Hulunbuir League forestry cadres'' meeting" (在呼伦贝尔盟林业干部会上的讲话) (cited by [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 535). Names: Liu Shaoqi.'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1961-08-06.china-leadership-4
     when: Aug. 6
@@ -1161,7 +1177,7 @@ entries:
       c: 77ccb582
       rows:
         - 'w.fursenko-khrushchevs-cold-war 381: all'
-    tags: [name:ulbricht-walter, vis:only:gdr]
+    tags: [name:ulbricht-walter, vis:only:ddr]
     time_range:
       - 1961-08-07T08:00Z
       - 1961-08-07T16:00Z
@@ -1300,7 +1316,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 at the Japanese chorus's performance; in the interval receives its head, "Jingshang Laifeng" 井上赖丰, the secretary-general "Xiaochu Xiao" 小出孝 and others.
     n: '[[w.chen-yi-nianpu]], 884. The words: 晚上 (884). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    tags: [polity:prc, polity:jp, name:chen-yi]
     time_range:
       - 1961-08-07T11:00Z
       - 1961-08-07T14:00Z
@@ -1452,8 +1468,10 @@ entries:
     time: 1961-08-08T03:00Z
     place: beidaihe
     thread: china-leadership
+    follows:
+      - cal.1961-08-08.china-leadership-3
     c: Beidaihe 北戴河. Yang Shangkun 杨尚昆 swims a short way, at 11.
-    n: '[[w.yang-shangkun-riji]], II, 57 (Aug. 8, 1961). The words: 到11时才下海短游 (II, 57). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 57 (Aug. 8, 1961). The words: 到11时才下海短游 (II, 57). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-08-08.china-leadership-3]], the diary''s 到11时才, "only at 11" ([[w.yang-shangkun-riji]], II, 57): the talk, then the swim at 11. Names: Yang Shangkun.'
     src:
       c: 3dc1ffb2
       rows:
@@ -1467,7 +1485,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 at the Czechoslovak Embassy in condolence on the death of Václav Kopecký 瓦·柯别茨基, member of the Czechoslovak Politburo and Deputy Prime Minister.
     n: '[[w.chen-yi-nianpu]], 884. The words: 上午 (884). Names: Chen Yi.'
-    tags: [polity:prc, polity:czechoslovakia, name:chen-yi]
+    tags: [polity:prc, polity:cs, name:chen-yi]
     time_range:
       - 1961-08-07T22:00Z
       - 1961-08-08T04:00Z
@@ -1478,8 +1496,10 @@ entries:
     date: '1961-08-08'
     place: peking
     thread: china-propaganda
+    follows:
+      - cal.1961-08-08.china-leadership-7
     c: Mei Lanfang 梅兰芳, the opera artist, president of the Chinese Academy of Traditional Opera 中国戏曲学院 and of the Peking Opera Theater 中国京剧院, dies in Peking 北京, aged 67.
-    n: '[[w.chen-yi-nianpu]], 884.'
+    n: '[[w.chen-yi-nianpu]], 884. The order: after [[cal.1961-08-08.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 884, its order on the page).'
     tags: [polity:prc]
   - id: cal.1961-08-08.china-leadership-9
     when: Aug. 8
@@ -1596,7 +1616,7 @@ entries:
       rows:
         - 'w.jianguo-yilai-mao-zedong XVI, 84–85: all'
         - 'via x.1961-08-03.liu-ningyi-request-for-mao-to-receive-major-sanchez: all'
-    tags: [polity:prc, name:mao-zedong, polity:cuba, vis:only:prc, name:liu-ningyi, name:xu-yefu]
+    tags: [polity:prc, name:mao-zedong, polity:cu, vis:only:prc, name:liu-ningyi, name:xu-yefu]
     time_range:
       - 1961-08-08T22:00Z
       - 1961-08-09T04:00Z
@@ -1607,8 +1627,10 @@ entries:
     date: '1961-08-09'
     thread: china-mao-foreign
     also: [soviet-union, china-foreign]
+    follows:
+      - cal.1961-08-09.china-leadership-2
     c: 'Mao cables Khrushchev, for the Party and the Chinese people, on the Soviet Union''s second manned space flight, less than four months after the first: "a new miracle" in mankind''s conquest of space.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 86 (Aug. 9, 1961). Names: Mao Zedong, Khrushchev.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 86 (Aug. 9, 1961). The order: after [[cal.1961-08-09.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVI, 84–85, 86). Names: Mao Zedong, Khrushchev.'
     src:
       c: 9a4e2911
       rows:
@@ -1911,7 +1933,7 @@ entries:
       c: b01174eb
       rows:
         - 'w.fursenko-khrushchevs-cold-war 382: all'
-    tags: [vis:only:gdr]
+    tags: [vis:only:ddr]
     time_range:
       - 1961-08-11T08:00Z
       - 1961-08-11T16:00Z
@@ -1982,7 +2004,7 @@ entries:
       c: '21505031'
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 201: all'
-    tags: [polity:prc, polity:bolivia, name:dong-biwu]
+    tags: [polity:prc, polity:bo, name:dong-biwu]
   - id: cal.1961-08-11.china-leadership-3
     when: Aug. 11
     date: '1961-08-11'
@@ -2017,7 +2039,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 at the cocktail party of the Chinese People's Association for Cultural Relations with Foreign Countries, the Federation of Literary and Art Circles and the Peking Musicians' Association seeing off the Japanese chorus on tour.
     n: '[[w.chen-yi-nianpu]], 884. The words: 中午 (884). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1961-08-11T04:00Z
       - 1961-08-11T06:00Z
@@ -2027,8 +2049,10 @@ entries:
     when: Aug. 11
     date: '1961-08-11'
     thread: china-foreign
+    follows:
+      - cal.1961-08-11.china-leadership-5
     c: Chen Yi 陈毅 receives the British writer James Aldridge 阿尔德里奇 and his wife.
-    n: '[[w.chen-yi-nianpu]], 884. The words: 下午 (884). Names: Chen Yi.'
+    n: '[[w.chen-yi-nianpu]], 884. The words: 下午 (884). The order: after [[cal.1961-08-11.china-leadership-5]], the parts of the day on the page, noon and then the afternoon ([[w.chen-yi-nianpu]], 884). Names: Chen Yi.'
     tags: [polity:prc, polity:uk, name:chen-yi]
     time_range:
       - 1961-08-11T04:00Z
@@ -2075,8 +2099,10 @@ entries:
     date: '1961-08-12'
     thread: china-zhou
     also: [economy]
+    follows:
+      - cal.1961-08-12.china-leadership
     c: Zhou Enlai with Li Xiannian and others on cutting staff; back in Peking the next day.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 427 (Aug. 12, 1961). Made public: 1997. Names: Zhou Enlai, Li Xiannian.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 427 (Aug. 12, 1961). Made public: 1997. The order: after [[cal.1961-08-12.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 426, 427). Names: Zhou Enlai, Li Xiannian.'
     tags: [polity:prc, name:zhou-enlai, name:li-xiannian, vis:only:prc]
   - id: cal.1961-08-12.china-leadership-3
     when: Aug. 12
@@ -2161,7 +2187,7 @@ entries:
     date: '1961-08-12'
     thread: china-famine
     c: A prefectural committee's 地委 disease-and-pest-elimination office 除害滅病辦公室 issues a brief on the investigation of illness in some communes of Fuling 涪陵 and Wulong 武隆 counties 《關於涪陵、武隆部份公社當前疾病調查情況簡報》. In ten communes of Pingqiao 平橋 and Yajiang 鴨江 districts of Wulong, January to June, four communes had death rates of 4 to 5 percent, three of 5 to 6, two of 6 to 7, and Shunxing 順興 commune, the highest, 8.28 percent; the ten lost 3,362 people, 6.23 percent of their population. At Wuma 五馬 commune's hospital in Fuling grain is short, cooking often stops, salt water stands for vegetables, and a patient dies every day; patients in hospital earn few work points and draw little grain, and live worse on leaving.
-    n: '[[w.yang-jisheng-mubei]], I, 208, 216. Made public: 2008. To check: Prefectural disease-and-pest-elimination office 地委除害滅病辦公室, "Guanyu Fuling, Wulong bufen gongshe jibing diaocha qingkuang jianbao" 《關於涪陵、武隆部份公社疾病調查情況簡報》, Aug. 12, 1961 (cited by [[w.yang-jisheng-mubei]], I, 208 n.42; I, 216 n.66).'
+    n: '[[w.yang-jisheng-mubei]], I, 208, 216. Made public: [[w.yang-jisheng-mubei]], I, 208, 216 (2008). Printed for internal circulation: the prefectural office''s brief of Aug. 12, 1961 itself (cited by [[w.yang-jisheng-mubei]], I, 208 n.42; I, 216 n.66). To check: Prefectural disease-and-pest-elimination office 地委除害滅病辦公室, "Guanyu Fuling, Wulong bufen gongshe jibing diaocha qingkuang jianbao" 《關於涪陵、武隆部份公社疾病調查情況簡報》, Aug. 12, 1961 (cited by [[w.yang-jisheng-mubei]], I, 208 n.42; I, 216 n.66).'
     src:
       c: d84771df
       rows:
@@ -2192,8 +2218,11 @@ entries:
     when: Aug. 12
     date: '1961-08-12'
     thread: china-foreign
+    follows:
+      - cal.1961-08-12.china-leadership-9
+      - cal.1961-08-12.china-leadership-10
     c: Chen Yi 陈毅 at the airport to welcome Phạm Văn Đồng, the DRV's Prime Minister.
-    n: '[[w.chen-yi-nianpu]], 885. See [[cal.1961-08-12.china-leadership-3]]. The words: 下午 (885). Names: Chen Yi, Phạm Văn Đồng.'
+    n: '[[w.chen-yi-nianpu]], 885. The order: after [[cal.1961-08-12.china-leadership-9]], the printed order alone ([[w.chen-yi-nianpu]], 885, its order on the page). The order: after [[cal.1961-08-12.china-leadership-10]], the printed order alone ([[w.chen-yi-nianpu]], 885, its order on the page). See [[cal.1961-08-12.china-leadership-3]]. The words: 下午 (885). Names: Chen Yi, Phạm Văn Đồng.'
     tags: [polity:prc, polity:drv, name:chen-yi, name:pham-van-dong]
     time_range:
       - 1961-08-12T04:00Z
@@ -2306,7 +2335,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 201–202: 2'
         - 'w.chen-yi-nianpu 885: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1811: ?'
-    tags: [polity:prc, polity:brazil, name:zhou-enlai, name:dong-biwu, name:goulart-joao]
+    tags: [polity:prc, polity:br, name:zhou-enlai, name:dong-biwu, name:goulart-joao]
     time_zone: Asia/Shanghai
   - id: cal.1961-08-13.china-leadership-3
     when: Aug. 13
@@ -2322,7 +2351,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 318: all'
         - 'w.chen-yi-nianpu 885: ?'
-    tags: [polity:prc, polity:brazil, name:zhou-enlai, name:dong-biwu, name:goulart-joao]
+    tags: [polity:prc, polity:br, name:zhou-enlai, name:dong-biwu, name:goulart-joao]
     time_zone: Asia/Shanghai
   - id: cal.1961-08-13.china-leadership-4
     when: Aug. 13
@@ -2333,14 +2362,16 @@ entries:
       - cal.1961-08-13.china-leadership-9
     c: Liu Shaoqi receives the credentials of Ceylon's new ambassador (阿尔温·伯纳德·佩雷拉 in the chronology, Perera).{1} Ceylon is not large but can play a part in world affairs; China welcomes a conference of nonaligned states, which may help world peace and national liberation; Western states, who want the contrary, will find it hard to oppose either; national liberation and independence can be won by different means.{2}
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 536 (Aug. 13, 1961). Made public: 1996. Names: Liu Shaoqi.'
-    tags: [polity:prc, polity:ceylon, vis:only:prc+ceylon@2, name:liu-shaoqi]
+    tags: [polity:prc, polity:lk, vis:only:prc+lk@2, name:liu-shaoqi]
   - id: cal.1961-08-13.china-leadership-5
     when: Aug. 13
     date: '1961-08-13'
     thread: china-liu
     also: [vietnam-hanoi, china-zhou-foreign, china-foreign]
+    follows:
+      - cal.1961-08-13.china-leadership-4
     c: Liu Shaoqi, with Zhou Enlai, receives Hồ Chí Minh, chairman of the Vietnam Workers' Party Central Committee, and Phạm Văn Đồng, premier of the DRV.{1}
-    n: '"[Record of Conversation between Premier Zhou Enlai and Comrade Foreign Minister Ung Van Khiem](https://digitalarchive.umd.edu/document/176892)" (Aug. 21, 1961), PRC FMA 109-03747-02, 85–94, trans. Stephen Mercado, Wilson Center Digital Archive (Zhou''s account on Aug. 21 of the talk on the 13th: he and Liu Shaoqi asked Hồ whether he had taken the mediation between Albania and Moscow on his own initiative, and he said he had, with the CPSU''s assent; they told him his intent was good, his method needed examination and mediation would be very hard. Phạm Văn Đồng arriving in the morning and Hồ in the afternoon, the day not given; the record gives no hour or place for the talk). [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 536 (Aug. 13, 1961). The chronology marks it as a second item of the day (△). Made public: 1996. Names: Liu Shaoqi, Zhou Enlai, Hồ Chí Minh, Phạm Văn Đồng.'
+    n: '"[Record of Conversation between Premier Zhou Enlai and Comrade Foreign Minister Ung Van Khiem](https://digitalarchive.umd.edu/document/176892)" (Aug. 21, 1961), PRC FMA 109-03747-02, 85–94, trans. Stephen Mercado, Wilson Center Digital Archive (Zhou''s account on Aug. 21 of the talk on the 13th: he and Liu Shaoqi asked Hồ whether he had taken the mediation between Albania and Moscow on his own initiative, and he said he had, with the CPSU''s assent; they told him his intent was good, his method needed examination and mediation would be very hard. Phạm Văn Đồng arriving in the morning and Hồ in the afternoon, the day not given; the record gives no hour or place for the talk). [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 536 (Aug. 13, 1961). The chronology marks it as a second item of the day (△). Made public: 1996. The order: after [[cal.1961-08-13.china-leadership-4]], the printed order alone ([[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 536, its order on the page). Names: Liu Shaoqi, Zhou Enlai, Hồ Chí Minh, Phạm Văn Đồng.'
     src:
       c: cab44605
       rows:
@@ -2399,14 +2430,14 @@ entries:
     also: [vietnam-hanoi, comecon]
     c: 'The Albanian Party of Labor''s Central Committee cables the Vietnam Workers'' Party: it agrees to Hồ Chí Minh''s mediation with Moscow and will invite him to Tirana after mid-November, as Zhou tells Ung Văn Khiêm on Aug. 21, from what the Albanians had told China. Ung''s account in the same talk: Tirana''s reply to the Workers'' Party''s cable finds the Soviet attitude not Marxist-Leninist and the fault the Soviet Union''s, and asks Hồ to lead a party and government delegation to Albania in November.'
     n: '"[Record of Conversation between Premier Zhou Enlai and Comrade Foreign Minister Ung Van Khiem](https://digitalarchive.umd.edu/document/176892)" (Aug. 21, 1961), PRC FMA 109-03747-02, 85–94, trans. Stephen Mercado, Wilson Center Digital Archive (Zhou''s account: the telegram "was sent on the 13th"; "according to what the Albanian Party has made known to us". Ung''s account: when Hồ went to Moscow no reply had come, the DRV''s ambassador having called on Albania''s chargé d''affaires; "The next day, we finally received Tirana''s reply"). Names: Hồ Chí Minh, Zhou Enlai, Ung Văn Khiêm. Check: the day the reply reached the Vietnamese; Ung has it the day after Hồ went to Moscow, Zhou has Hồ see it on arriving, Aug. 14. Check: the year the Archive posted the document.'
-    tags: [polity:albania, polity:drv, name:ho-chi-minh, name:zhou-enlai, name:ung-van-khiem, vis:only:albania+drv, vis:from:prc:1961-08-21, ok:fields-place]
+    tags: [polity:al, polity:drv, name:ho-chi-minh, name:zhou-enlai, name:ung-van-khiem, vis:only:al+drv, vis:from:prc:1961-08-21, ok:fields-place]
   - id: cal.1961-08-13.china-leadership-9
     when: Aug. 13
     date: '1961-08-13'
     thread: china-foreign
     c: Alwin Bernard Perera 阿尔温·伯纳德·佩雷拉, Ceylon's new Ambassador, calls on Chen Yi 陈毅 to arrange the presenting of his credentials.
     n: '[[w.chen-yi-nianpu]], 885. The words: 上午 (885). Names: Chen Yi.'
-    tags: [polity:prc, polity:ceylon, name:chen-yi]
+    tags: [polity:prc, polity:lk, name:chen-yi]
     time_range:
       - 1961-08-12T22:00Z
       - 1961-08-13T04:00Z
@@ -2417,8 +2448,10 @@ entries:
     date: '1961-08-13'
     thread: china-foreign
     also: [africa]
+    follows:
+      - cal.1961-08-13.china-leadership-9
     c: Chen Yi 陈毅 receives the members of the East African trade union delegation.
-    n: '[[w.chen-yi-nianpu]], 885. The words: 上午 (885). Names: Chen Yi.'
+    n: '[[w.chen-yi-nianpu]], 885. The words: 上午 (885). The order: after [[cal.1961-08-13.china-leadership-9]], the printed order alone ([[w.chen-yi-nianpu]], 885, its order on the page). Names: Chen Yi.'
     tags: [polity:prc, name:chen-yi]
     time_range:
       - 1961-08-12T22:00Z
@@ -2456,7 +2489,7 @@ entries:
     also: [latin-america]
     c: Peking, the airport. Chen Yi 陈毅 welcomes João Goulart, Vice President of Brazil, who arrives to visit China.
     n: '[[w.chen-yi-nianpu]], 885 (Aug. 13, 1961; 下午2时25分, at the airport to welcome 若奥·贝尔希奥·古拉特, Vice President of Brazil, to visit China). The words: 下午2时25分 (885). Names: Chen Yi, Goulart.'
-    tags: [polity:prc, polity:brazil, name:chen-yi, name:goulart-joao]
+    tags: [polity:prc, polity:br, name:chen-yi, name:goulart-joao]
     time_zone: Asia/Shanghai
   - id: cal.1961-08-14.berlin-and-vienna
     when: Aug. 14
@@ -2591,7 +2624,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 202: 1'
         - 'w.chen-yi-nianpu 885: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1811: ?'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:nkrumah-kwame, name:liu-shaoqi, vis:only:prc+ghana, name:sun-yat-sen]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:nkrumah-kwame, name:liu-shaoqi, vis:only:prc+gh, name:sun-yat-sen]
     time_range:
       - 1961-08-13T22:00Z
       - 1961-08-14T04:00Z
@@ -2611,21 +2644,24 @@ entries:
       c: 9a9c2da6
       rows:
         - 'w.zhou-enlai-waijiao-huodong 318: all'
-    tags: [polity:prc, polity:congo, name:zhou-enlai, name:nkrumah-kwame, vis:only:prc+congo]
+    tags: [polity:prc, polity:zr, name:zhou-enlai, name:nkrumah-kwame, vis:only:prc+zr]
   - id: cal.1961-08-14.china-leadership-6
     when: Aug. 14
     date: '1961-08-14'
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1961-08-14.china-leadership-11
+      - cal.1961-08-14.china-leadership-5
     c: Peking, the Great Hall of the People. Zhou Enlai attends the state banquet given by Liu Shaoqi for Nkrumah.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 318 (Aug. 14, 1961; 晚上); [[w.chen-yi-nianpu]], 886 (Aug. 14, 1961, evening; Chen Yi at Liu Shaoqi''s banquet for Nkrumah). Names: Zhou Enlai, Liu Shaoqi, Nkrumah.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 318 (Aug. 14, 1961; 晚上); [[w.chen-yi-nianpu]], 886 (Aug. 14, 1961, evening; Chen Yi at Liu Shaoqi''s banquet for Nkrumah). The order: after [[cal.1961-08-14.china-leadership-11]], the printed order alone ([[w.chen-yi-nianpu]], 885, 886). The order: after [[cal.1961-08-14.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 318, its order on the page). Names: Zhou Enlai, Liu Shaoqi, Nkrumah.'
     src:
       c: 04ecadef
       rows:
         - 'w.zhou-enlai-waijiao-huodong 318: all'
         - 'w.chen-yi-nianpu 886: ?'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:liu-shaoqi, name:nkrumah-kwame]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:liu-shaoqi, name:nkrumah-kwame]
     time_range:
       - 1961-08-14T11:00Z
       - 1961-08-14T14:00Z
@@ -2643,7 +2679,7 @@ entries:
       rows:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 537: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 201–202: all'
-    tags: [polity:prc, polity:brazil, name:liu-shaoqi, name:goulart-joao, name:dong-biwu]
+    tags: [polity:prc, polity:br, name:liu-shaoqi, name:goulart-joao, name:dong-biwu]
   - id: cal.1961-08-14.china
     when: Aug. 14
     date: '1961-08-14'
@@ -2655,7 +2691,7 @@ entries:
       c: 63b119a7
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 202: all'
-    tags: [polity:prc, polity:indonesia, name:sukarno, name:guo-moruo]
+    tags: [polity:prc, polity:id, name:sukarno, name:guo-moruo]
   - id: cal.1961-08-14.china-leadership-8
     when: Aug. 14
     date: '1961-08-14'
@@ -2711,7 +2747,7 @@ entries:
     also: [soviet-union, comecon]
     c: 'Moscow. Hồ Chí Minh arrives, sees the Albanian Central Committee''s telegram and seeks out Albania''s envoy: he will go, and to Tirana first; the settlement lies with the Albanian side. So Zhou tells Ung Văn Khiêm on Aug. 21. Ung''s account in the same talk: Hồ asks Albania''s chargé d''affaires to his residence and tells him his purpose; he never meant to go to Tirana first.'
     n: '"[Record of Conversation between Premier Zhou Enlai and Comrade Foreign Minister Ung Van Khiem](https://digitalarchive.umd.edu/document/176892)" (Aug. 21, 1961), PRC FMA 109-03747-02, 85–94, trans. Stephen Mercado, Wilson Center Digital Archive (Zhou''s account: "Ho, arriving on the 14th in Moscow, saw this telegram, sought out Albania''s envoy". Ung''s account: "After receiving Albania''s telegram", Hồ asked the chargé d''affaires to his residence; his intent was to see Khrushchev first). See [[cal.1961-08-13.soviet-union]]. Names: Hồ Chí Minh, Zhou Enlai, Ung Văn Khiêm. Check: the day of the call on Albania''s envoy (the record''s 14th is the arrival''s). Check: the year the Archive posted the document.'
-    tags: [polity:drv, polity:albania, name:ho-chi-minh, name:zhou-enlai, name:ung-van-khiem, vis:only:drv+albania, vis:from:prc:1961-08-21]
+    tags: [polity:drv, polity:al, name:ho-chi-minh, name:zhou-enlai, name:ung-van-khiem, vis:only:drv+al, vis:from:prc:1961-08-21]
   - id: cal.1961-08-14.vietnam-hanoi-2
     when: Aug. 14
     date: '1961-08-14'
@@ -2722,7 +2758,7 @@ entries:
       - cal.1961-08-14.vietnam-hanoi
     c: 'Moscow. Hồ Chí Minh, after calling in Albania''s chargé d''affaires, cables the Albanian Party again: may he go to Tirana? So Ung Văn Khiêm tells Zhou, Aug. 21.'
     n: '"[Record of Conversation between Premier Zhou Enlai and Comrade Foreign Minister Ung Van Khiem](https://digitalarchive.umd.edu/document/176892)" (Aug. 21, 1961), PRC FMA 109-03747-02, 85–94, trans. Stephen Mercado, Wilson Center Digital Archive (Ung''s account: "Chairman Ho wrote another telegram", after the chargé''s call; the day by Ung''s sequence: the Albanian answer "the next day", Hồ''s going to Khrushchev the day after it, "five days ago" on Aug. 21). See [[cal.1961-08-14.vietnam-hanoi]]. Names: Hồ Chí Minh, Ung Văn Khiêm, Zhou Enlai. Check: the year the Archive posted the document.'
-    tags: [polity:drv, polity:albania, name:ho-chi-minh, name:ung-van-khiem, name:zhou-enlai, vis:only:drv+albania, vis:from:prc:1961-08-21]
+    tags: [polity:drv, polity:al, name:ho-chi-minh, name:ung-van-khiem, name:zhou-enlai, vis:only:drv+al, vis:from:prc:1961-08-21]
   - id: cal.1961-08-14.china-leadership-11
     when: Aug. 14
     date: '1961-08-14'
@@ -2735,9 +2771,11 @@ entries:
     date: '1961-08-14'
     thread: china-foreign
     also: [africa]
+    follows:
+      - cal.1961-08-14.china-leadership-11
     c: Chen Yi 陈毅 at the airport to welcome Kwame Nkrumah, President of Ghana, and his party.
-    n: '[[w.chen-yi-nianpu]], 885; [[w.zhu-de-nianpu-xinbian]], III, 1811 (Aug. 14, 1961; Zhu De 朱德, with Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来 and others, at the airport to welcome Nkrumah 恩克鲁玛, President of Ghana). The words: 中午 (885). Check: the hour: the activities chronology (318) has Zhou at the airport 上午 ([[cal.1961-08-14.china-leadership-2]]); the Chen Yi chronology (885) has 中午 (the range set); Zhu De''s nianpu (III, 1811) gives no hour. Names: Chen Yi, Nkrumah.'
-    tags: [polity:prc, polity:ghana, name:chen-yi, name:nkrumah-kwame]
+    n: '[[w.chen-yi-nianpu]], 885; [[w.zhu-de-nianpu-xinbian]], III, 1811 (Aug. 14, 1961; Zhu De 朱德, with Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来 and others, at the airport to welcome Nkrumah 恩克鲁玛, President of Ghana). The words: 中午 (885). Check: the hour: the activities chronology (318) has Zhou at the airport 上午 ([[cal.1961-08-14.china-leadership-2]]); the Chen Yi chronology (885) has 中午 (the range set); Zhu De''s nianpu (III, 1811) gives no hour. The order: after [[cal.1961-08-14.china-leadership-11]], the printed order alone ([[w.chen-yi-nianpu]], 885, its order on the page). Names: Chen Yi, Nkrumah.'
+    tags: [polity:prc, polity:gh, name:chen-yi, name:nkrumah-kwame]
     time_range:
       - 1961-08-14T04:00Z
       - 1961-08-14T06:00Z
@@ -2857,7 +2895,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 428: ?'
         - 'w.zhou-enlai-waijiao-huodong 319: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 201–202: 1'
-    tags: [polity:prc, polity:brazil, polity:roc, name:zhou-enlai, name:goulart-joao, vis:only:prc+brazil]
+    tags: [polity:prc, polity:br, polity:roc, name:zhou-enlai, name:goulart-joao, vis:only:prc+br]
     time_zone: Asia/Shanghai
   - id: cal.1961-08-15.china-leadership-2
     when: Aug. 15
@@ -2914,14 +2952,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [latin-america, china-foreign]
+    follows:
+      - cal.1961-08-15.china-leadership-5
     c: Peking. Zhou Enlai meets Goulart and dines with him.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 319 (Aug. 15, 1961; 晚上); [[w.chen-yi-nianpu]], 886 (Aug. 15, 1961, evening; Chen Yi present when Zhou Enlai meets Goulart). See [[cal.1961-08-15.china-leadership]]. Names: Zhou Enlai, Goulart.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 319 (Aug. 15, 1961; 晚上); [[w.chen-yi-nianpu]], 886 (Aug. 15, 1961, evening; Chen Yi present when Zhou Enlai meets Goulart). The order: after [[cal.1961-08-15.china-leadership-5]], the printed order alone ([[w.chen-yi-nianpu]], 886, its order on the page). See [[cal.1961-08-15.china-leadership]]. Names: Zhou Enlai, Goulart.'
     src:
       c: aeaf75b4
       rows:
         - 'w.zhou-enlai-waijiao-huodong 319: all'
         - 'w.chen-yi-nianpu 886: ?'
-    tags: [polity:prc, polity:brazil, name:zhou-enlai, name:goulart-joao]
+    tags: [polity:prc, polity:br, name:zhou-enlai, name:goulart-joao]
     time_range:
       - 1961-08-15T11:00Z
       - 1961-08-15T14:00Z
@@ -2933,8 +2973,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, latin-america, china-foreign]
+    follows:
+      - cal.1961-08-15.china-leadership-6
     c: Peking. Zhou Enlai attends the evening of arts given by the Ministry of Culture for Nkrumah and Goulart.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 319 (Aug. 15, 1961; 晚上). Names: Zhou Enlai, Nkrumah, Goulart.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 319 (Aug. 15, 1961; 晚上). The order: after [[cal.1961-08-15.china-leadership-6]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 319, its order on the page). Names: Zhou Enlai, Nkrumah, Goulart.'
     src:
       c: fc68b708
       rows:
@@ -2958,7 +3000,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 202: all'
         - 'w.chen-yi-nianpu 886: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1811–1812: ?'
-    tags: [polity:prc, polity:dprk, polity:us, polity:gdr, name:chen-yi]
+    tags: [polity:prc, polity:dprk, polity:us, polity:ddr, name:chen-yi]
   - id: cal.1961-08-15.china-leadership-8
     when: Aug. 15
     date: '1961-08-15'
@@ -2999,8 +3041,10 @@ entries:
     date: '1961-08-15'
     place: beidaihe
     thread: china-economy
+    follows:
+      - cal.1961-08-15.china-leadership-8
     c: 'Beidaihe 北戴河. Deng Xiaoping 邓小平, Peng Zhen 彭真, Li Fuchun 李富春 and Bo Yibo 薄一波 to Mao Zedong 毛泽东 and the Standing Committee on the draft working regulations for state industrial enterprises: the "five fixings" 五定 by the state and "five guarantees" 五保 by the enterprise; responsibility, a single chain of command under the director; policy toward technicians and old workers; fixed cooperation and economic contracts; one administrative master only. Proposed: discussed at the work conference, then tried as a draft in the main enterprises.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1655 (Aug. 15, 1961); [[w.peng-zhen-nianpu-1902]], IV, 146–147 (Aug. 15, 1961; the letter: the regulations deal with enterprises'' internal problems, made by eleven work groups of the Secretariat and the Planning and Economic Commissions in plants at Peking, Shanghai, Tianjin, Taiyuan, Jilin and elsewhere, two months mostly, some four or five; eight main problems, the worst targets too high, tasks unsettled and materials short, responsibility gone and equipment damaged, science and the old workers slighted, management too dispersed; eighty articles; to be revised at the conference, then tried in the key enterprises as a draft). Footnote 1: the five fixings, of products and scale, staff and organs, main materials, fixed and working capital, cooperation; footnote 2: the five guarantees, of variety, quality and quantity, the wage bill, the cost plan, profits paid in, the life of the main plant (III, 1655). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Peng Zhen, Li Fuchun, Bo Yibo, Mao Zedong.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1655 (Aug. 15, 1961); [[w.peng-zhen-nianpu-1902]], IV, 146–147 (Aug. 15, 1961; the letter: the regulations deal with enterprises'' internal problems, made by eleven work groups of the Secretariat and the Planning and Economic Commissions in plants at Peking, Shanghai, Tianjin, Taiyuan, Jilin and elsewhere, two months mostly, some four or five; eight main problems, the worst targets too high, tasks unsettled and materials short, responsibility gone and equipment damaged, science and the old workers slighted, management too dispersed; eighty articles; to be revised at the conference, then tried in the key enterprises as a draft). Footnote 1: the five fixings, of products and scale, staff and organs, main materials, fixed and working capital, cooperation; footnote 2: the five guarantees, of variety, quality and quantity, the wage bill, the cost plan, profits paid in, the life of the main plant (III, 1655). Made public: 2009 (the nianpu). The order: after [[cal.1961-08-15.china-leadership-8]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 146–147, its order on the page). Names: Deng Xiaoping, Peng Zhen, Li Fuchun, Bo Yibo, Mao Zedong.'
     src:
       c: d4f8bdb5
       rows:
@@ -3026,13 +3070,16 @@ entries:
     also: [vietnam-hanoi, comecon]
     c: The Albanian Party answers Hồ Chí Minh's second cable. By Ung Văn Khiêm's account to Zhou, Aug. 21, it repeats the invitation for November and suggests he first talk with the fraternal parties of Eastern Europe; by Zhou's, in the same talk, from the Albanians, it cables in haste that it does not want him to come.
     n: '"[Record of Conversation between Premier Zhou Enlai and Comrade Foreign Minister Ung Van Khiem](https://digitalarchive.umd.edu/document/176892)" (Aug. 21, 1961), PRC FMA 109-03747-02, 85–94, trans. Stephen Mercado, Wilson Center Digital Archive (Ung: "The next day, the Albanian Party reiterated", the day after Hồ''s second cable; Zhou: Albania, "very nervous, quickly responded by telegram", Hồ "having received the second telegram" going to Sochi; the record names no place). See [[cal.1961-08-14.vietnam-hanoi-2]]. Names: Hồ Chí Minh, Ung Văn Khiêm, Zhou Enlai. Check: the day (Ung''s "the next day"). Check: the year the Archive posted the document.'
-    tags: [polity:albania, polity:drv, name:ho-chi-minh, name:ung-van-khiem, name:zhou-enlai, vis:only:albania+drv, vis:from:prc:1961-08-21]
+    tags: [polity:al, polity:drv, name:ho-chi-minh, name:ung-van-khiem, name:zhou-enlai, vis:only:al+drv, vis:from:prc:1961-08-21]
   - id: cal.1961-08-15.china-leadership-12
     when: Aug. 15
     date: '1961-08-15'
     thread: china-economy
+    follows:
+      - cal.1961-08-15.china-leadership-10
+      - cal.1961-08-15.china-leadership-8
     c: 'Peng Zhen 彭真 talks with cadres of the Kailuan 开滦 coal mines on production: equipment and tools worse and unmatched (the old "Fushun lamp" lasted six or seven years, the new two or three months; a compressor drove five drills, now two); the workers physically weak; a paper on repairs, supply, livelihood and political work asked; a vice-minister of metallurgy for mine equipment proposed.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 147. Made public: 2012. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 147. Made public: 2012. The order: after [[cal.1961-08-15.china-leadership-10]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 146–147, 147). The order: after [[cal.1961-08-15.china-leadership-8]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 146, 147). Names: Peng Zhen.'
     src:
       c: 228107e6
       rows:
@@ -3126,7 +3173,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 428, Aug. 16, 1961: 3'
         - 'w.zhou-enlai-waijiao-huodong 319: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 202: 2'
-    tags: [polity:prc, polity:ghana, name:mao-zedong, name:nkrumah-kwame, name:zhou-enlai, vis:only:prc+ghana, name:zhou-jianren]
+    tags: [polity:prc, polity:gh, name:mao-zedong, name:nkrumah-kwame, name:zhou-enlai, vis:only:prc+gh, name:zhou-jianren]
     time_zone: Asia/Shanghai
   - id: cal.1961-08-16.china-leadership-3
     when: Aug. 16
@@ -3163,7 +3210,7 @@ entries:
       c: aa61de11
       rows:
         - 'w.zhou-enlai-waijiao-huodong 319: all'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:nkrumah-kwame]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:nkrumah-kwame]
     time_range:
       - 1961-08-15T22:00Z
       - 1961-08-16T04:00Z
@@ -3181,7 +3228,7 @@ entries:
       c: d478c8f8
       rows:
         - 'w.zhou-enlai-waijiao-huodong 319: all'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:nkrumah-kwame, name:zhou-jianren]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:nkrumah-kwame, name:zhou-jianren]
     time_range:
       - 1961-08-16T04:00Z
       - 1961-08-16T06:00Z
@@ -3203,7 +3250,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 319: 1'
         - 'w.zedong-mao-zedong-nianpu V, Aug. 16, 1961: 1, 2, 3'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:mao-zedong, name:nkrumah-kwame]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:mao-zedong, name:nkrumah-kwame]
     time_zone: Asia/Shanghai
   - id: cal.1961-08-16.china-leadership-7
     when: Aug. 16
@@ -3216,14 +3263,16 @@ entries:
       c: cafefcab
       rows:
         - 'w.jianguo-yilai-mao-zedong XVI, 90: all'
-    tags: [polity:prc, name:mao-zedong, name:sukarno, polity:indonesia]
+    tags: [polity:prc, name:mao-zedong, name:sukarno, polity:id]
   - id: cal.1961-08-16.china-leadership-8
     when: Aug. 16
     date: '1961-08-16'
     place: beidaihe
     thread: china-center
+    follows:
+      - cal.1961-08-16.china-leadership-10
     c: Beidaihe 北戴河. Yang Shangkun 杨尚昆 talks with Hou Weiyu 侯维煜.
-    n: '[[w.yang-shangkun-riji]], II, 59 (Aug. 16, 1961; note 3: Hou, a vice-president of the Central Party School). The words: 上午 (II, 59). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Hou Weiyu.'
+    n: '[[w.yang-shangkun-riji]], II, 59 (Aug. 16, 1961; note 3: Hou, a vice-president of the Central Party School). The words: 上午 (II, 59). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-08-16.china-leadership-10]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 59, its order in the item). Names: Yang Shangkun, Hou Weiyu.'
     src:
       c: 0c84754a
       rows:
@@ -3322,7 +3371,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 telegraphs Subandrio on the sixteenth anniversary of Indonesia's independence.
     n: '[[w.chen-yi-nianpu]], 886. Names: Chen Yi, Subandrio.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, name:subandrio]
+    tags: [polity:prc, polity:id, name:chen-yi, name:subandrio]
   - id: cal.1961-08-16.vietnam
     when: Aug. 16
     date: '1961-08-16'
@@ -3381,6 +3430,7 @@ entries:
   - id: cal.1961-08-18.welfare-ny
     when: Aug. 17
     date: '1961-08-17'
+    place: newburgh
     thread: welfare
     also: [court]
     c: Newburgh. The State Supreme Court for Orange County, on the State Board of Social Welfare's suit, grants a temporary injunction against twelve of the thirteen points, the monthly report to the welfare department excepted; orders to be submitted. Rockefeller orders an inquiry under the Moreland Act (Check the date). Dec. 19, the injunction made permanent.
@@ -3539,7 +3589,7 @@ entries:
       c: d0e819ea
       rows:
         - 'w.zhou-enlai-waijiao-huodong 319: all'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:nkrumah-kwame]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:nkrumah-kwame]
     time_range:
       - 1961-08-16T22:00Z
       - 1961-08-17T04:00Z
@@ -3557,7 +3607,7 @@ entries:
       c: bc5123ee
       rows:
         - 'w.zhou-enlai-waijiao-huodong 319: all'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:ke-qingshi, name:nkrumah-kwame]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:ke-qingshi, name:nkrumah-kwame]
     time_range:
       - 1961-08-17T11:00Z
       - 1961-08-17T14:00Z
@@ -3578,7 +3628,7 @@ entries:
         - 'w.chen-yi-nianpu 886: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 148: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1812: ?'
-    tags: [polity:prc, polity:indonesia, name:chen-yi]
+    tags: [polity:prc, polity:id, name:chen-yi]
     time_range:
       - 1961-08-17T11:00Z
       - 1961-08-17T14:00Z
@@ -3624,8 +3674,10 @@ entries:
     date: '1961-08-17'
     place: beidaihe
     thread: china-leadership
+    follows:
+      - cal.1961-08-17.china-leadership-4
     c: Beidaihe 北戴河. Yang Shangkun 杨尚昆 swims in the sea.
-    n: '[[w.yang-shangkun-riji]], II, 60 (Aug. 17, 1961). The words: 上午……下海游泳 (II, 60). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 60 (Aug. 17, 1961). The words: 上午……下海游泳 (II, 60). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-08-17.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 60, its order in the item). Names: Yang Shangkun.'
     src:
       c: e2f96a25
       rows:
@@ -3681,8 +3733,11 @@ entries:
     place: peking
     thread: china-foreign
     also: [latin-america]
+    follows:
+      - cal.1961-08-17.china-leadership-8
+      - cal.1961-08-17.china-leadership-11
     c: 'The Great Hall of the People 人民大会堂, Peking. Peng Zhen 彭真 at the rally of the capital and the China–Latin America Friendship Association welcoming João Belchior Goulart 若奥·贝尔希奥·古拉特, Vice President of Brazil, and speaks: Brazil''s people defend their sovereignty and resources; American imperialism''s crude interference in Latin America condemned; Dong Biwu 董必武, Zhu De 朱德 and others there.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 148; [[w.zhu-de-nianpu-xinbian]], III, 1812 (Aug. 17, 1961; Zhu De 朱德 at the rally of the capital and the China–Latin America Friendship Association 中国拉丁美洲友好协会 welcoming Goulart 古拉特, Vice President of Brazil). The words: 下午 (IV, 148). Names: Peng Zhen, Dong Biwu, Zhu De, Goulart.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 148; [[w.zhu-de-nianpu-xinbian]], III, 1812 (Aug. 17, 1961; Zhu De 朱德 at the rally of the capital and the China–Latin America Friendship Association 中国拉丁美洲友好协会 welcoming Goulart 古拉特, Vice President of Brazil). The words: 下午 (IV, 148). The order: after [[cal.1961-08-17.china-leadership-8]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 148, its order on the page). The order: after [[cal.1961-08-17.china-leadership-11]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1812, its order on the page). Names: Peng Zhen, Dong Biwu, Zhu De, Goulart.'
     src:
       c: 476673c4
       rows:
@@ -3714,7 +3769,7 @@ entries:
     thread: china-foreign
     c: Peking 北京. Zhu De 朱德 presides at the forty-first session of the Second National People's Congress Standing Committee 第二届全国人大常委会第四十一次会议, which names Zhou Enlai 周恩来 plenipotentiary to sign the Treaty of Friendship between China and Ghana 《中华人民共和国和加纳共和国友好条约》.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1812. Names: Zhu De, Zhou Enlai.'
-    tags: [polity:prc, polity:ghana, name:zhu-de, name:zhou-enlai]
+    tags: [polity:prc, polity:gh, name:zhu-de, name:zhou-enlai]
   - id: cal.1961-08-17.china-leadership-12
     when: Aug. 17
     date: '1961-08-17'
@@ -3776,7 +3831,7 @@ entries:
     follows:
       - cal.1961-08-18.china-leadership-10
     c: 'Hangzhou, evening.{1} Mao receives João Goulart, Vice President of Brazil, and his party;{2} Chen Yi present. Goulart: Brazil''s policy changing, he heads a mission to begin trade, the first Latin American leader in office to visit. Mao: the obstacle only American imperialism, its government and monopolies, not its people; trade first, then political relations.{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 18, 1961. [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 201 (Aug. 13–23, 1961; Mao receives Goulart, the day not given); [[w.chen-yi-nianpu]], 886 (Aug. 18, 1961, afternoon (下午); Chen Yi present when Mao receives Goulart at Hangzhou); [[w.peng-zhen-nianpu-1902]], IV, 148 (Aug. 18, 1961, afternoon; Mao receives Goulart at Hangzhou). Made public: 2001. Names: Mao Zedong, Goulart, Chen Yi.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 18, 1961. [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 201 (Aug. 13–23, 1961; Mao receives Goulart, the day not given); [[w.chen-yi-nianpu]], 886 (Aug. 18, 1961, afternoon (下午); Chen Yi present when Mao receives Goulart at Hangzhou); [[w.peng-zhen-nianpu-1902]], IV, 148 (Aug. 18, 1961, afternoon; Mao receives Goulart at Hangzhou). Made public: [[w.chen-yi-nianpu]], 886 (1995; copyright page seen: no 内部 mark). Names: Mao Zedong, Goulart, Chen Yi.'
     src:
       c: 920a73d8
       rows:
@@ -3784,7 +3839,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 201: 2'
         - 'w.chen-yi-nianpu 886: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 148: ?'
-    tags: [polity:prc, polity:brazil, name:mao-zedong, name:goulart-joao, name:chen-yi, vis:only:prc+brazil]
+    tags: [polity:prc, polity:br, name:mao-zedong, name:goulart-joao, name:chen-yi, vis:only:prc+br]
     variants:
       - unit: '1'
         witness: w.chen-yi-nianpu
@@ -3808,7 +3863,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 428: ?'
         - 'w.zhou-enlai-waijiao-huodong 319: 1'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:nkrumah-kwame]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:nkrumah-kwame]
     time_range:
       - 1961-08-18T04:00Z
       - 1961-08-18T06:00Z
@@ -3832,7 +3887,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 148: ?'
         - 'w.friedman-shadow-cold-war 94: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1812: ?'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:nkrumah-kwame]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:nkrumah-kwame]
     time_range:
       - 1961-08-18T04:00Z
       - 1961-08-18T10:00Z
@@ -3852,7 +3907,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 319: all'
         - 'w.peng-zhen-nianpu-1902 IV, 148: ?'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:nkrumah-kwame]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:nkrumah-kwame]
     time_zone: Asia/Shanghai
   - id: cal.1961-08-18.china-leadership-5
     when: Aug. 18
@@ -3866,7 +3921,7 @@ entries:
       c: 5cc60180
       rows:
         - 'w.zhou-enlai-waijiao-huodong 320: all'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:nkrumah-kwame]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:nkrumah-kwame]
     time_range:
       - 1961-08-18T11:00Z
       - 1961-08-18T14:00Z
@@ -3953,8 +4008,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [latin-america]
+    follows:
+      - cal.1961-08-18.china-leadership-3
     c: Peking 北京. Peng Zhen 彭真, with Dong Biwu 董必武 and others, at the airport to see Vice President João Goulart 若奥·贝尔希奥·古拉特 off to the provinces.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 148; [[w.chen-yi-nianpu]], 886 (Aug. 18, 1961, morning; Chen Yi leaves Peking with Goulart and part of the Brazilian party; at Hangzhou at noon). The words: 十八日上午 (IV, 148). See [[cal.1961-08-18.china-leadership]]. Names: Peng Zhen, Dong Biwu, Goulart.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 148; [[w.chen-yi-nianpu]], 886 (Aug. 18, 1961, morning; Chen Yi leaves Peking with Goulart and part of the Brazilian party; at Hangzhou at noon). The words: 十八日上午 (IV, 148). The order: after [[cal.1961-08-18.china-leadership-3]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 148, its order on the page). See [[cal.1961-08-18.china-leadership]]. Names: Peng Zhen, Dong Biwu, Goulart.'
     src:
       c: a0b0e9db
       rows:
@@ -3978,7 +4035,7 @@ entries:
       c: d357dfd4
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 149: all'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc+albania]
+    tags: [polity:prc, name:peng-zhen, vis:only:prc+al]
     time_range:
       - 1961-08-18T11:00Z
       - 1961-08-18T14:00Z
@@ -4019,7 +4076,7 @@ entries:
       - cal.1961-08-18.china-leadership-2
     c: Peking. Zhou Enlai visits Soong Ching-ling 宋庆龄 and goes with her to meet Nkrumah.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 428 (Aug. 18, 1961; 返回北京, then 看望宋庆龄，并陪同她会见恩克鲁玛). Split from [[cal.1961-08-18.china-leadership-2]] under R25b and R17. The order: after [[cal.1961-08-18.china-leadership-2]], the visit in Peking after the flight back to it (the nianpu, II, 428: 返回北京, then 看望宋庆龄). See [[cal.1961-08-18.china-leadership-2]]. Names: Zhou Enlai, Song Qingling, Nkrumah.'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:song-qingling, name:nkrumah-kwame]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:song-qingling, name:nkrumah-kwame]
   - id: cal.1961-08-19.berlin-and-vienna
     when: Aug. 19–20
     date: '1961-08-19'
@@ -4075,7 +4132,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 320: all'
         - 'w.peng-zhen-nianpu-1902 IV, 148–149: ?'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:nkrumah-kwame]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:nkrumah-kwame]
     time_zone: Asia/Shanghai
   - id: cal.1961-08-19.china-leadership-2
     when: Aug. 19
@@ -4090,7 +4147,7 @@ entries:
       c: 05cf4588
       rows:
         - 'w.zhou-enlai-waijiao-huodong 320: all'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai, vis:only:prc+nepal]
+    tags: [polity:prc, polity:np, name:zhou-enlai, vis:only:prc+np]
     time_zone: Asia/Shanghai
   - id: cal.1961-08-19.china-leadership-3
     when: Aug. 19
@@ -4098,13 +4155,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1961-08-19.china-leadership-2
     c: Peking. Zhou Enlai receives the Ceylonese doctors' delegation headed by Jayasuriya, Minister of Health.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 320 (Aug. 19, 1961; 晚上). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 320 (Aug. 19, 1961; 晚上). The order: after [[cal.1961-08-19.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 320, its order on the page). Names: Zhou Enlai.'
     src:
       c: ee6bc79b
       rows:
         - 'w.zhou-enlai-waijiao-huodong 320: all'
-    tags: [polity:prc, polity:ceylon, name:zhou-enlai]
+    tags: [polity:prc, polity:lk, name:zhou-enlai]
     time_range:
       - 1961-08-19T11:00Z
       - 1961-08-19T14:00Z
@@ -4117,13 +4176,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1961-08-19.china-leadership-3
     c: Peking, Xihuating. Zhou Enlai receives the new Ceylonese Ambassador and talks of the preparatory meeting of the nonaligned states.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 320 (Aug. 19, 1961; 晚9时30分). Made public: 1993. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 320 (Aug. 19, 1961; 晚9时30分). Made public: 1993. The order: after [[cal.1961-08-19.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 320, its order on the page). Names: Zhou Enlai.'
     src:
       c: 9e2e7726
       rows:
         - 'w.zhou-enlai-waijiao-huodong 320: all'
-    tags: [polity:prc, polity:ceylon, name:zhou-enlai, vis:only:prc+ceylon]
+    tags: [polity:prc, polity:lk, name:zhou-enlai, vis:only:prc+lk]
     time_zone: Asia/Shanghai
   - id: cal.1961-08-19.china-leadership-5
     when: Aug. 19
@@ -4175,7 +4236,7 @@ entries:
     thread: china-foreign
     c: Hangzhou 杭州. Chen Yi 陈毅 with Goulart at the Meijiawu 梅家坞 brigade of the West Lake commune, the Pingfengshan workers' sanatorium and the Dujinsheng silk mill.
     n: '[[w.chen-yi-nianpu]], 886. Names: Chen Yi, Goulart.'
-    tags: [polity:prc, polity:brazil, name:chen-yi, name:goulart-joao]
+    tags: [polity:prc, polity:br, name:chen-yi, name:goulart-joao]
   - id: cal.1961-08-19.china-leadership-8
     when: Aug. 19
     date: '1961-08-19'
@@ -4185,7 +4246,7 @@ entries:
       - cal.1961-08-19.china-leadership-7
     c: Hangzhou 杭州. Chen Yi 陈毅 at Zhou Jianren's 周建人 banquet for Goulart; writes and recites "Impromptu at Meijiawu" 《梅家坞即兴》 and "Up Pingfeng Hill" 《上屏风山》 for his visit.
     n: '[[w.chen-yi-nianpu]], 886. After [[cal.1961-08-19.china-leadership-7|the visits]]: the poems recited at the banquet, written for Goulart''s visit, are on Meijiawu and Pingfeng Hill, two of the day''s visits ([[w.chen-yi-nianpu]], 886). The words: 晚上 (886). Names: Chen Yi, Goulart, Zhou Jianren.'
-    tags: [polity:prc, polity:brazil, name:chen-yi, name:goulart-joao, name:zhou-jianren]
+    tags: [polity:prc, polity:br, name:chen-yi, name:goulart-joao, name:zhou-jianren]
     time_range:
       - 1961-08-19T11:00Z
       - 1961-08-19T14:00Z
@@ -4196,9 +4257,12 @@ entries:
     date: '1961-08-19'
     place: hangzhou
     thread: china-mao-foreign
+    follows:
+      - cal.1961-08-19.china-leadership-7
+      - cal.1961-08-19.china-leadership-8
     c: Hangzhou 杭州. Mao Zedong 毛泽东 returns Goulart's call at the guesthouse; Chen Yi 陈毅 present.
-    n: '[[w.chen-yi-nianpu]], 886. See [[cal.1961-08-18.china-leadership]]. The words: 晚上 (886). Names: Mao Zedong, Chen Yi, Goulart.'
-    tags: [polity:prc, polity:brazil, name:chen-yi, name:mao-zedong, name:goulart-joao]
+    n: '[[w.chen-yi-nianpu]], 886. The order: after [[cal.1961-08-19.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 886, its order on the page). The order: after [[cal.1961-08-19.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 886, its order on the page). See [[cal.1961-08-18.china-leadership]]. The words: 晚上 (886). Names: Mao Zedong, Chen Yi, Goulart.'
+    tags: [polity:prc, polity:br, name:chen-yi, name:mao-zedong, name:goulart-joao]
     time_range:
       - 1961-08-19T11:00Z
       - 1961-08-19T14:00Z
@@ -4296,7 +4360,7 @@ entries:
       c: 50bab0bc
       rows:
         - 'w.zhou-enlai-waijiao-huodong 320: all'
-    tags: [polity:prc, polity:ethiopia, name:zhou-enlai, name:liu-shaoqi]
+    tags: [polity:prc, polity:et, name:zhou-enlai, name:liu-shaoqi]
     time_range:
       - 1961-08-20T11:00Z
       - 1961-08-20T14:00Z
@@ -4399,7 +4463,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 with Goulart from Hangzhou 杭州 to Shanghai 上海.
     n: '[[w.chen-yi-nianpu]], 886–887. The words: 上午 (886–887). Names: Chen Yi, Goulart.'
-    tags: [polity:prc, polity:brazil, name:chen-yi, name:goulart-joao]
+    tags: [polity:prc, polity:br, name:chen-yi, name:goulart-joao]
     time_range:
       - 1961-08-19T22:00Z
       - 1961-08-20T04:00Z
@@ -4414,7 +4478,7 @@ entries:
       - cal.1961-08-20.china-leadership-7
     c: Shanghai 上海. Chen Yi 陈毅 at the luncheon of Ke Qingshi 柯庆施, mayor, welcoming Goulart and the Brazilian guests.
     n: '[[w.chen-yi-nianpu]], 887. See [[cal.1961-08-20.china-leadership-7]]. The words: 中午 (887). Names: Chen Yi, Ke Qingshi, Goulart.'
-    tags: [polity:prc, polity:brazil, name:chen-yi, name:ke-qingshi, name:goulart-joao]
+    tags: [polity:prc, polity:br, name:chen-yi, name:ke-qingshi, name:goulart-joao]
     time_range:
       - 1961-08-20T04:00Z
       - 1961-08-20T06:00Z
@@ -4537,7 +4601,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 320: 1'
         - 'https://digitalarchive.umd.edu/document/176892: 1'
         - 'w.guan-vietnamese-communists-relations-with 200: 1'
-    tags: [polity:prc, polity:drv, polity:ussr, polity:albania, name:zhou-enlai, name:ho-chi-minh, vis:only:prc+drv, name:ung-van-khiem, name:ji-pengfei]
+    tags: [polity:prc, polity:drv, polity:ussr, polity:al, name:zhou-enlai, name:ho-chi-minh, vis:only:prc+drv, name:ung-van-khiem, name:ji-pengfei]
     time_zone: Asia/Shanghai
     variants:
       - unit: '1'
@@ -4557,7 +4621,7 @@ entries:
       c: 096207db
       rows:
         - 'w.zhou-enlai-waijiao-huodong 320: all'
-    tags: [polity:prc, polity:cuba, name:zhou-enlai]
+    tags: [polity:prc, polity:cu, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1961-08-21.china-leadership-4
     when: Aug. 21
@@ -4572,7 +4636,7 @@ entries:
       c: e2aa8a93
       rows:
         - 'w.zhou-enlai-waijiao-huodong 320: all'
-    tags: [polity:prc, polity:albania, name:zhou-enlai]
+    tags: [polity:prc, polity:al, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1961-08-21.china-leadership
     when: Aug. 21
@@ -4580,7 +4644,7 @@ entries:
     place: tianjin
     thread: china-leadership
     c: Tianjin. The city party's secretariat calls for the 1961 target to be met as soon as possible.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 33. Made public: 1997. To check: [[w.tianjin-jingji-jianshe-dashiji]], 164–65, 168 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 33 n.62).'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 33. Made public: [[w.tianjin-jingji-jianshe-dashiji]], 164–65, 168 (1989; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 33 n.62). To check: [[w.tianjin-jingji-jianshe-dashiji]], 164–65, 168 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 33 n.62). Check: the year of [[w.tianjin-jingji-jianshe-dashiji]]: MacFarquhar''s bibliography gives "1989(?)", its place and publisher queried too.'
     src:
       c: 96ff6974
       rows:
@@ -4598,7 +4662,7 @@ entries:
       c: 430856c1
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 202: all'
-    tags: [polity:prc, polity:brazil]
+    tags: [polity:prc, polity:br]
   - id: cal.1961-08-21.china-leadership-5
     when: Aug. 21
     date: '1961-08-21'
@@ -4620,7 +4684,7 @@ entries:
     thread: china-foreign
     c: Shanghai 上海. Chen Yi 陈毅 takes Goulart to the Shanghai museum of revolutionary history and the industrial exhibition.
     n: '[[w.chen-yi-nianpu]], 887. The words: 上午 (887). Names: Chen Yi, Goulart.'
-    tags: [polity:prc, polity:brazil, name:chen-yi, name:goulart-joao]
+    tags: [polity:prc, polity:br, name:chen-yi, name:goulart-joao]
     time_range:
       - 1961-08-20T22:00Z
       - 1961-08-21T04:00Z
@@ -4633,7 +4697,7 @@ entries:
     thread: china-foreign
     c: Shanghai 上海. Chen Yi 陈毅 gives a farewell banquet for Goulart and the Brazilian guests, and goes with them to the theater.
     n: '[[w.chen-yi-nianpu]], 887. See [[cal.1961-08-21.china-leadership-7]]. The words: 晚上 (887). Names: Chen Yi, Goulart.'
-    tags: [polity:prc, polity:brazil, name:chen-yi, name:goulart-joao]
+    tags: [polity:prc, polity:br, name:chen-yi, name:goulart-joao]
     time_range:
       - 1961-08-21T11:00Z
       - 1961-08-21T14:00Z
@@ -4757,7 +4821,7 @@ entries:
     also: [laos, china-foreign]
     c: 'Zhou Enlai to Prince Souvanna Phouma: the Chinese government agrees that the Royal Laotian government set up a consulate general at Kunming, and hopes to set up one in Laos at Phong Saly or Xieng Khouang, to strengthen the two countries'' ties.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 428 (Aug. 22, 1961). Made public: 1997. Names: Zhou Enlai, Souvanna Phouma.'
-    tags: [polity:prc, polity:laos, name:zhou-enlai, name:souvanna-phouma, vis:only:prc+laos]
+    tags: [polity:prc, polity:la, name:zhou-enlai, name:souvanna-phouma, vis:only:prc+la]
   - id: cal.1961-08-22.china-leadership-2
     when: Aug. 22
     date: '1961-08-22'
@@ -4809,10 +4873,12 @@ entries:
     when: Aug. 22
     date: '1961-08-22'
     thread: china-leadership
-    c: Yang Shangkun's 杨尚昆 son 小二 admitted to the history department of Peking University 北京大学.
-    n: '[[w.yang-shangkun-riji]], II, 61 (Aug. 22, 1961). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    follows:
+      - cal.1961-08-22.china-leadership-4
+    c: Yang Shangkun's 杨尚昆 son Xiao'er 小二 admitted to the history department of Peking University 北京大学.
+    n: '[[w.yang-shangkun-riji]], II, 61 (Aug. 22, 1961). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-08-22.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 61, its order on the page). Names: Yang Shangkun.'
     src:
-      c: 25cd0efe
+      c: 6fe32fbe
       rows:
         - 'w.yang-shangkun-riji II, 61: all'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun]
@@ -4823,15 +4889,17 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 telegraphs Corneliu Mănescu 科·曼日斯库, the Romanian Foreign Minister, on the seventeenth anniversary of Romania's liberation.
     n: '[[w.chen-yi-nianpu]], 887. Names: Chen Yi, Manescu.'
-    tags: [polity:prc, polity:romania, name:chen-yi, name:manescu-corneliu]
+    tags: [polity:prc, polity:ro, name:chen-yi, name:manescu-corneliu]
   - id: cal.1961-08-22.china-leadership-7
     when: Aug. 22
     date: '1961-08-22'
     place: shanghai
     thread: china-foreign
+    follows:
+      - cal.1961-08-22.china-leadership-6
     c: Shanghai 上海. Chen Yi 陈毅 at the airport to see Goulart and the Brazilian guests off to Guangzhou 广州.
-    n: '[[w.chen-yi-nianpu]], 887. The words: 上午 (887). Names: Chen Yi, Goulart.'
-    tags: [polity:prc, polity:brazil, name:chen-yi, name:goulart-joao]
+    n: '[[w.chen-yi-nianpu]], 887. The words: 上午 (887). The order: after [[cal.1961-08-22.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 887, its order on the page). Names: Chen Yi, Goulart.'
+    tags: [polity:prc, polity:br, name:chen-yi, name:goulart-joao]
     time_range:
       - 1961-08-21T22:00Z
       - 1961-08-22T04:00Z
@@ -4968,7 +5036,7 @@ entries:
     thread: china-sixty-articles
     also: [china-mao, china-economy]
     c: 'Lushan.{1} The Central Work Conference, Mao presiding (its order set by the enlarged Standing Committee with the regional first secretaries, Aug. 23): grain, markets, the plans for 1961–62 and industry, the regulations for state enterprises and the higher schools, the training of cadres.{2} Adopted: the Center''s directive on industry ("retreat where we must, and enough"; seven years of "adjust, consolidate, fill out, raise," three with adjustment first); the "Seventy Articles" on industry;{3} the "Sixty Articles" on the higher schools; the decision on training cadres. Coal over 500 million and steel over 15 million tons for the two years; 1961''s steel from 11 to 8.5 million.{4} Zhu De and Peng Zhen attend; Chen Yun, ill, only to Sept. 1.{5} Mao, Aug. 23: socialism not yet understood, the Sixty Articles no final answer; "we shall hit more nails" for three years. To the enlarged Standing Committee later: the economy has reached bottom and rises day by day.{6} Reports: Zhou on grain, Li Xiannian on markets and prices, Li Fuchun on industry, Bo Yibo on the Seventy Articles, Lu Dingyi on the Sixty; Deng''s speech the summing-up.{7} The directive is the "Instruction on current industrial problems."{8} 99.6 billion yuan spent on capital construction in the three years to September 1961, 9.2 billion more on housing.{9}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 23, 1961 (the entries for Aug. 23–Sept. 16 and Aug. 23). [[w.zhou-enlai-nianpu-1949]], II, 429, Aug. 23–Sept. 16, 1961 (the conference''s decisions as Zhou''s chronology lists them). [[w.macfarquhar-origins-of-the-cultural]], III, 67 (Mao''s opening remarks; the Rural Work Department''s report); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 538 (Aug. 23–Sept. 16, 1961; Liu attends the Central Work Conference at Lushan: industry, grain, finance and education; it makes the "Instruction on current industrial problems" and passes the Education Ministry''s directly run colleges'' work regulations (draft), the "Sixty Articles on Higher Education," and the work regulations of state industrial enterprises (draft), the "Seventy Articles on Industry"); [[w.deng-xiaoping-nianpu-1904]], III, 1656 (Aug. 23–Sept. 5, 1961; Deng attends; industry, grain, finance and trade, education; adopted, the draft regulations for state industrial enterprises and for the higher schools, the directive on current industrial problems, the decision on training cadres in rotation; seven years of readjustment, consolidation, filling out and raising standards; coal and steel the center; Deng sums up on Sept. 5 and leaves early for Korea; the conference ends Sept. 16. Aug. 23, Deng at Mao''s meeting of the Standing Committee and the regional first secretaries); [[w.mao-zedong-zhuan]], V, ch. 68 nn.20, 21 (Aug. 23, Lushan: Mao convenes the Standing Committee and the regional leaders to set the conference''s agenda, asks of the harvests and the sixty articles; socialist construction not yet understood, "we shall hit more nails"; the economy, he says, has reached bottom (Wang Renzhong''s diary); the conference runs Aug. 23 to Sept. 16). [[w.yang-jisheng-mubei]], II, 1174 (the second Lushan conference, Aug. 23–Sept. 16, 1961: grain, markets, the two-year plan, industry and its management; Mao holds the economy hit bottom in 1961 and is improving daily); [[w.dikotter-maos-great-famine]], 122 (Li Fuchun, the month after his July speech at Beidaihe, gives a similar report at a top-level party meeting at Lushan, again exempting Mao from responsibility; Mao praises it); [[w.jian-zhou-enlai]], 459 (Lushan, August: Zhou stresses the difficulties; Mao: the mistakes few, the low ebb reached, things to improve day by day); [[w.peng-zhen-nianpu-1902]], IV, 149 (Aug. 23–Sept. 16, 1961; Peng Zhen attends; industry, grain, finance and trade, education; the directive on present industrial questions revised under Deng; the draft regulations for state industrial enterprises; Zhou''s rules for grain in 1961–62; the provisional regulations for the colleges; the decision on retraining cadres); [[w.dikotter-maos-great-famine]], 166 n.13 (a report to the conference: 99.6 billion yuan spent on capital construction in the three years to September 1961, a further 9.2 billion on housing); [[w.zhu-de-nianpu-xinbian]], III, 1812–1813 (Aug. 23, 1961, morning, Zhu De 朱德 goes to Mao Zedong''s 毛泽东 for a meeting (上午); Aug. 23–Sept. 16, 1961, Zhu De at the Central Work Conference 中共中央工作会议 at Lushan 庐山 on industry, grain, finance and trade, education and the world, which adopts the draft Work Regulations for State Industrial Enterprises 《国营工业企业工作条例（草案）》 (the "Seventy Articles on industry" 工业七十条), the Center''s rules on grain work for 1961–62 《中共中央关于一九六一年到一九六二年度粮食工作的几项规定》, the draft provisional Work Regulations for the Higher Schools under the Ministry of Education 《教育部直属高等院校暂行工作条例（草案）》 (the "Sixty Articles on higher education" 高教六十条) and the decision on training cadres in rotation 《中共中央关于轮训干部的决定》, and the directive on present industrial questions 《关于当前工业问题的指示》, the eight-character policy of "adjustment, consolidation, filling out and raising standards" to be carried out unwaveringly for seven years); [[w.chen-yun-nianpu-xiuding]], III, 104 (Chen Yun attends, Aug. 23–Sept. 1, only the first half for illness; the conference ends Sept. 16; its directive on industry 《关于当前工业问题的指示》: the eight-character policy a year old without targets lowered to the facts, a year lost; three years with adjustment at the center, targets cut to safe levels, retreat where we must, and enough; Mao: we have retreated to the valley floor and now rise day by day; the Seventy Articles on industry and the Sixty on the higher schools adopted); [[w.chen-yun-nianpu-xiuding]], III, 104; [[w.zhu-de-nianpu-xinbian]], III, 1812–13 (Zhu De); [[w.peng-zhen-nianpu-1902]], IV, 149 (Peng Zhen); [[w.mao-zedong-zhuan]], V, ch. 68 at nn.20, 21. [[w.mao-zedong-zhuan]], V, ch. 68 at n.21. [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 538; [[w.zhu-de-nianpu-xinbian]], III, 1813; [[w.dikotter-maos-great-famine]], 166; [[w.dikotter-maos-great-famine]], 166 n.13 (a report at the Lushan conference). Made public: 1996. Check: Yang Shangkun''s diary heads Aug. 24 "the work conference begins," its first plenary that afternoon ([[w.yang-shangkun-riji]], II, 62). Check: the day of Li Fuchun''s report at Lushan: [[w.dikotter-maos-great-famine]], 122, gives only "the following month" after July; Li Fuchun on the plan, Aug. 31: [[cal.1961-08-31.china-leadership]]. To check: the Working Regulations for State Industrial Enterprises (draft), Sept. 1961; [[w.bian-mao-zedong-he-tade]], 57–58 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154a); [[w.zedong-jianguo-yilai-mao-zedong]], 9, 548–49 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154b); [[w.rui-lushan-huiyi-shilu]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154c); Relayed record of Mao Zedong''s 毛泽东 speech to the Standing Committee and the regional leaders 中央常委和大区负责人会议, Lushan, Aug. 23, 1961 (传达记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 68 n.20); Wang Renzhong 王任重, diary, Aug. 23, 1961 (王任重日记) (cited by [[w.mao-zedong-zhuan]], V, ch. 68 n.21); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], II, 1073 (cited by [[w.jian-zhou-enlai]], 459 n.76). Names: Mao Zedong, Zhu De, Peng Zhen, Chen Yun, Zhou Enlai, Li Xiannian, Li Fuchun, Bo Yibo, Lu Dingyi, Deng Xiaoping.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 23, 1961 (the entries for Aug. 23–Sept. 16 and Aug. 23). [[w.zhou-enlai-nianpu-1949]], II, 429, Aug. 23–Sept. 16, 1961 (the conference''s decisions as Zhou''s chronology lists them). [[w.macfarquhar-origins-of-the-cultural]], III, 67 (Mao''s opening remarks; the Rural Work Department''s report); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 538 (Aug. 23–Sept. 16, 1961; Liu attends the Central Work Conference at Lushan: industry, grain, finance and education; it makes the "Instruction on current industrial problems" and passes the Education Ministry''s directly run colleges'' work regulations (draft), the "Sixty Articles on Higher Education," and the work regulations of state industrial enterprises (draft), the "Seventy Articles on Industry"); [[w.deng-xiaoping-nianpu-1904]], III, 1656 (Aug. 23–Sept. 5, 1961; Deng attends; industry, grain, finance and trade, education; adopted, the draft regulations for state industrial enterprises and for the higher schools, the directive on current industrial problems, the decision on training cadres in rotation; seven years of readjustment, consolidation, filling out and raising standards; coal and steel the center; Deng sums up on Sept. 5 and leaves early for Korea; the conference ends Sept. 16. Aug. 23, Deng at Mao''s meeting of the Standing Committee and the regional first secretaries); [[w.mao-zedong-zhuan]], V, ch. 68 nn.20, 21 (Aug. 23, Lushan: Mao convenes the Standing Committee and the regional leaders to set the conference''s agenda, asks of the harvests and the sixty articles; socialist construction not yet understood, "we shall hit more nails"; the economy, he says, has reached bottom (Wang Renzhong''s diary); the conference runs Aug. 23 to Sept. 16). [[w.yang-jisheng-mubei]], II, 1174 (the second Lushan conference, Aug. 23–Sept. 16, 1961: grain, markets, the two-year plan, industry and its management; Mao holds the economy hit bottom in 1961 and is improving daily); [[w.dikotter-maos-great-famine]], 122 (Li Fuchun, the month after his July speech at Beidaihe, gives a similar report at a top-level party meeting at Lushan, again exempting Mao from responsibility; Mao praises it); [[w.jian-zhou-enlai]], 459 (Lushan, August: Zhou stresses the difficulties; Mao: the mistakes few, the low ebb reached, things to improve day by day); [[w.peng-zhen-nianpu-1902]], IV, 149 (Aug. 23–Sept. 16, 1961; Peng Zhen attends; industry, grain, finance and trade, education; the directive on present industrial questions revised under Deng; the draft regulations for state industrial enterprises; Zhou''s rules for grain in 1961–62; the provisional regulations for the colleges; the decision on retraining cadres); [[w.dikotter-maos-great-famine]], 166 n.13 (a report to the conference: 99.6 billion yuan spent on capital construction in the three years to September 1961, a further 9.2 billion on housing); [[w.zhu-de-nianpu-xinbian]], III, 1812–1813 (Aug. 23, 1961, morning, Zhu De 朱德 goes to Mao Zedong''s 毛泽东 for a meeting (上午); Aug. 23–Sept. 16, 1961, Zhu De at the Central Work Conference 中共中央工作会议 at Lushan 庐山 on industry, grain, finance and trade, education and the world, which adopts the draft Work Regulations for State Industrial Enterprises 《国营工业企业工作条例（草案）》 (the "Seventy Articles on industry" 工业七十条), the Center''s rules on grain work for 1961–62 《中共中央关于一九六一年到一九六二年度粮食工作的几项规定》, the draft provisional Work Regulations for the Higher Schools under the Ministry of Education 《教育部直属高等院校暂行工作条例（草案）》 (the "Sixty Articles on higher education" 高教六十条) and the decision on training cadres in rotation 《中共中央关于轮训干部的决定》, and the directive on present industrial questions 《关于当前工业问题的指示》, the eight-character policy of "adjustment, consolidation, filling out and raising standards" to be carried out unwaveringly for seven years); [[w.chen-yun-nianpu-xiuding]], III, 104 (Chen Yun attends, Aug. 23–Sept. 1, only the first half for illness; the conference ends Sept. 16; its directive on industry 《关于当前工业问题的指示》: the eight-character policy a year old without targets lowered to the facts, a year lost; three years with adjustment at the center, targets cut to safe levels, retreat where we must, and enough; Mao: we have retreated to the valley floor and now rise day by day; the Seventy Articles on industry and the Sixty on the higher schools adopted); [[w.chen-yun-nianpu-xiuding]], III, 104; [[w.zhu-de-nianpu-xinbian]], III, 1812–13 (Zhu De); [[w.peng-zhen-nianpu-1902]], IV, 149 (Peng Zhen); [[w.mao-zedong-zhuan]], V, ch. 68 at nn.20, 21. [[w.mao-zedong-zhuan]], V, ch. 68 at n.21. [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 538; [[w.zhu-de-nianpu-xinbian]], III, 1813; [[w.dikotter-maos-great-famine]], 166; [[w.dikotter-maos-great-famine]], 166 n.13 (a report at the Lushan conference). Made public: [[w.bian-mao-zedong-he-tade]], 57–58 (1989, the first edition; marking not seen; the second edition, 1990, read: open, no marking; Mao''s caution on the Sixty Articles, cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154a). Check: Yang Shangkun''s diary heads Aug. 24 "the work conference begins," its first plenary that afternoon ([[w.yang-shangkun-riji]], II, 62). Check: the day of Li Fuchun''s report at Lushan: [[w.dikotter-maos-great-famine]], 122, gives only "the following month" after July; Li Fuchun on the plan, Aug. 31: [[cal.1961-08-31.china-leadership]]. To check: the Working Regulations for State Industrial Enterprises (draft), Sept. 1961; [[w.bian-mao-zedong-he-tade]], 57–58 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154a); [[w.zedong-jianguo-yilai-mao-zedong]], 9, 548–49 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154b); [[w.rui-lushan-huiyi-shilu]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154c); Relayed record of Mao Zedong''s 毛泽东 speech to the Standing Committee and the regional leaders 中央常委和大区负责人会议, Lushan, Aug. 23, 1961 (传达记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 68 n.20); Wang Renzhong 王任重, diary, Aug. 23, 1961 (王任重日记) (cited by [[w.mao-zedong-zhuan]], V, ch. 68 n.21); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], II, 1073 (cited by [[w.jian-zhou-enlai]], 459 n.76). Names: Mao Zedong, Zhu De, Peng Zhen, Chen Yun, Zhou Enlai, Li Xiannian, Li Fuchun, Bo Yibo, Lu Dingyi, Deng Xiaoping.'
     src:
       c: 78c31d32
       rows:
@@ -5020,7 +5088,7 @@ entries:
     follows:
       - cal.1961-08-23.china-leadership
     c: 'Lushan.{1} The Rural Work Department''s report for the work conference, put by Mao, who reads it after his opening remarks, to the conference as "very good": ten improvements and ten problems;{2} the number of units grown by the year''s end (Table 3.1);{3} 2.5 billion yuan of compensation distributed, only 20 per cent of it in the peasants'' hands.{4}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 67–68; [[w.jianguo-yilai-mao-zedong]], XVI, 98–100 (Sept. 6, 1961; the ten improvements and ten problems, in *Nongcun jianxun* no. 175 of Aug. 24; Mao''s comment on it is dated Sept. 6). Made public: 1997. To check: [[w.bian-mao-zedong-he-tade]], 57–58 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154a); [[w.zedong-jianguo-yilai-mao-zedong]], 9, 548–49 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154b); [[w.rui-lushan-huiyi-shilu]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154c); [[w.macfarquhar-origins-of-the-cultural]], II, 188–251 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154d); [[w.nongye-jitihua-zhongyao-wenjian]], xia, 492–97 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.155); [[w.nongye-jitihua-zhongyao-wenjian]], xia, 492–93 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.156a); [[w.chan-chen-village]], 31–35 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.156b); [[w.nongye-jitihua-zhongyao-wenjian]], xia, 492–93 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.157); [[w.nongye-jitihua-zhongyao-wenjian]], xia, 494–96 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 68 n.158). Names: Mao Zedong. Check: the book prints 25 billion yuan at p. 67, 2.5 billion at p. 13.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 67–68; [[w.jianguo-yilai-mao-zedong]], XVI, 98–100 (Sept. 6, 1961; the ten improvements and ten problems, in *Nongcun jianxun* no. 175 of Aug. 24; Mao''s comment on it is dated Sept. 6). Made public: abroad, [[w.macfarquhar-origins-of-the-cultural]], III, 67–68 (1997); in China, [[w.jianguo-yilai-mao-zedong]], XVI, 98–100 (2023; open by its 出版说明). Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]], xia, 492–97 (1981; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.155); [[w.zedong-jianguo-yilai-mao-zedong]], 9, 548–49 (1996; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154b); *Nongcun jianxun* no. 175, Aug. 24, 1961 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 98). To check: [[w.bian-mao-zedong-he-tade]], 57–58 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154a); [[w.zedong-jianguo-yilai-mao-zedong]], 9, 548–49 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154b); [[w.rui-lushan-huiyi-shilu]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154c); [[w.macfarquhar-origins-of-the-cultural]], II, 188–251 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.154d); [[w.nongye-jitihua-zhongyao-wenjian]], xia, 492–97 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.155); [[w.nongye-jitihua-zhongyao-wenjian]], xia, 492–93 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.156a); [[w.chan-chen-village]], 31–35 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.156b); [[w.nongye-jitihua-zhongyao-wenjian]], xia, 492–93 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 67 n.157); [[w.nongye-jitihua-zhongyao-wenjian]], xia, 494–96 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 68 n.158). Names: Mao Zedong. Check: the book prints 25 billion yuan at p. 67, 2.5 billion at p. 13.'
     src:
       c: e44e1a6e
       rows:
@@ -5053,7 +5121,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 203: all'
         - 'w.zhu-de-nianpu-xinbian III, 1812: ?'
-    tags: [polity:prc, polity:tunisia, polity:fr, name:zhu-de]
+    tags: [polity:prc, polity:tn, polity:fr, name:zhu-de]
   - id: cal.1961-08-23.china-leadership-8
     when: Aug. 23
     date: '1961-08-23'
@@ -5090,7 +5158,7 @@ entries:
     thread: china-foreign
     c: Peking 北京. Chen Yi 陈毅 receives *Bei Tesaima* 贝·特塞玛, head of the Ethiopian cultural delegation, and its deputy head.
     n: '[[w.chen-yi-nianpu]], 887. The words: 上午 (887). Names: Chen Yi.'
-    tags: [polity:prc, polity:ethiopia, name:chen-yi]
+    tags: [polity:prc, polity:et, name:chen-yi]
     time_range:
       - 1961-08-22T22:00Z
       - 1961-08-23T04:00Z
@@ -5101,9 +5169,9 @@ entries:
     date: '1961-08-23'
     thread: china-foreign
     also: [comecon]
-    c: Chen Yi 陈毅 at the reception of *Bashijiluo* 巴什基洛, the Romanian chargé, at the Embassy, for the liberation's seventeenth anniversary.
+    c: Chen Yi 陈毅 at the reception of "Bashijiluo" 巴什基洛, the Romanian chargé, at the Embassy, for the liberation's seventeenth anniversary.
     n: '[[w.chen-yi-nianpu]], 887. The words: 下午 (887). Names: Chen Yi.'
-    tags: [polity:prc, polity:romania, name:chen-yi]
+    tags: [polity:prc, polity:ro, name:chen-yi]
     time_range:
       - 1961-08-23T04:00Z
       - 1961-08-23T10:00Z
@@ -5416,7 +5484,7 @@ entries:
     date: '1961-08-25'
     thread: china-mao
     c: 'Mao to Hu Qiaomu, ill since June: his letter of Aug. 17 received; he must rest for a year or two, not months, in a change of place, reading only non-orthodox books and no current affairs; his illness is like those of Chen Yun, Lin Biao and Kang Sheng, whom long rests cured or improved. His wife Gu Yu to go with him. Mao himself is well in body and mind.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 91–92 (Aug. 25, 1961); [[w.chen-yun-nianpu-xiuding]], III, 104 (Mao to Hu Qiaomu 胡乔木: rest, no haste to work; "your illness is like Comrades Chen Yun''s, Lin Biao''s and Kang Sheng''s"; Lin and Kang recovered with long rest, Chen is better). Made public: 2023. To check: Hu Qiaomu to Mao, Aug. 17, 1961 (cited at [[w.jianguo-yilai-mao-zedong]], XVI, 91 n.2). Names: Mao Zedong, Hu Qiaomu, Chen Yun, Lin Biao, Kang Sheng. Check: the first edition, [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996), may have printed it before 2023.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 91–92 (Aug. 25, 1961); [[w.chen-yun-nianpu-xiuding]], III, 104 (Mao to Hu Qiaomu 胡乔木: rest, no haste to work; "your illness is like Comrades Chen Yun''s, Lin Biao''s and Kang Sheng''s"; Lin and Kang recovered with long rest, Chen is better). Made public: [[w.chen-yun-nianpu-xiuding]], III, 104 (2015; copyright page seen: no 内部 mark). To check: Hu Qiaomu to Mao, Aug. 17, 1961 (cited at [[w.jianguo-yilai-mao-zedong]], XVI, 91 n.2); [[w.chen-yun-nianpu-1905]] (the 2000 first edition). Names: Mao Zedong, Hu Qiaomu, Chen Yun, Lin Biao, Kang Sheng. Check: whether the 2000 first edition of the Chen Yun nianpu prints it; if so, Made public: [[w.chen-yun-nianpu-1905]] (2000; marking not seen). Check: whether the first edition, [[w.zedong-jianguo-yilai-mao-zedong]], vol. 9 (1996), printed it for internal circulation; if so, Printed for internal circulation: that edition.'
     src:
       c: 838215de
       rows:
@@ -5446,8 +5514,10 @@ entries:
     date: '1961-08-25'
     place: lushan
     thread: china-center
+    follows:
+      - cal.1961-08-25.china-leadership-3
     c: Lushan 庐山. Wang Dongxing 汪东兴 comes to Yang Shangkun 杨尚昆 to talk.
-    n: '[[w.yang-shangkun-riji]], II, 62 (Aug. 25, 1961). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Wang Dongxing, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 62 (Aug. 25, 1961). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-08-25.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 62, its order on the page). Names: Wang Dongxing, Yang Shangkun.'
     src:
       c: f0d0613b
       rows:
@@ -5458,8 +5528,10 @@ entries:
     date: '1961-08-25'
     thread: china-zhou-foreign
     also: [vietnam-hanoi]
+    follows:
+      - cal.1961-08-25.china-leadership-4
     c: 'Zhou Enlai 周恩来 telephones Yang Shangkun 杨尚昆: two things to tell the groups next morning; and Hồ Chí Minh 胡志明 is in Peking.'
-    n: '[[w.yang-shangkun-riji]], II, 62 (Aug. 25, 1961). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Zhou Enlai, Yang Shangkun, Hồ Chí Minh.'
+    n: '[[w.yang-shangkun-riji]], II, 62 (Aug. 25, 1961). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1961-08-25.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 62, its order on the page). Names: Zhou Enlai, Yang Shangkun, Hồ Chí Minh.'
     src:
       c: 2a226cc3
       rows:
@@ -5483,7 +5555,7 @@ entries:
     thread: china-foreign
     c: João Goulart telegraphs Chen Yi 陈毅 his thanks.
     n: '[[w.chen-yi-nianpu]], 887. Names: Chen Yi, Goulart.'
-    tags: [polity:prc, polity:brazil, name:chen-yi, name:goulart-joao]
+    tags: [polity:prc, polity:br, name:chen-yi, name:goulart-joao]
   - id: cal.1961-08-25.vietnam-diplomacy
     when: Aug. 25–27
     date: '1961-08-25'
@@ -5496,7 +5568,7 @@ entries:
       c: 6fc5901f
       rows:
         - 'via x.1961-08-25.fo-159867-df-1015-1105: ?'
-    tags: [polity:laos, polity:drv, name:souvanna-phouma]
+    tags: [polity:la, polity:drv, name:souvanna-phouma]
   - id: cal.1961-08-25.china-leadership-8
     when: Aug. 25
     date: '1961-08-25'
@@ -5577,8 +5649,10 @@ entries:
     time: 1961-08-26T09:30Z
     place: lushan
     thread: china-leadership
+    follows:
+      - cal.1961-08-26.china-leadership-4
     c: Lushan 庐山. Zhu De 朱德 goes to Mao Zedong's 毛泽东 for a meeting.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1813. The words: 下午五时半 (1813). Made public: 2016. Names: Zhu De, Mao Zedong.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1813. The words: 下午五时半 (1813). Made public: 2016. The order: after [[cal.1961-08-26.china-leadership-4]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1813, its order on the page). Names: Zhu De, Mao Zedong.'
     tags: [polity:prc, name:zhu-de, name:mao-zedong, vis:only:prc]
     time_zone: Asia/Shanghai
   - id: cal.1961-08-27.opinion-5
@@ -5614,7 +5688,7 @@ entries:
       c: d1fb01b7
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 203: all'
-    tags: [polity:prc, polity:burma, name:guo-moruo]
+    tags: [polity:prc, polity:bu, name:guo-moruo]
   - id: cal.1961-08-27.vietnam-hanoi
     when: Aug. 27
     date: '1961-08-27'
@@ -5781,7 +5855,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 389–90: all'
         - 'via w.fursenko-khrushchevs-cold-war 389 n.10: all'
-    tags: [name:adenauer-konrad, name:khrushchev-nikita-s, name:kroll-hans-s, name:kuznetsov-vasily-v, vis:only:ussr+frg]
+    tags: [name:adenauer-konrad, name:khrushchev-nikita-s, name:kroll-hans-s, name:kuznetsov-vasily-v, vis:only:ussr+de]
     time_range:
       - 1961-08-29T06:00Z
       - 1961-08-29T14:00Z
@@ -6053,8 +6127,10 @@ entries:
     date: '1961-08-30'
     thread: china-zhou-foreign
     also: [testing, soviet-union, china-foreign]
+    follows:
+      - cal.1961-08-30.china-leadership
     c: Zhou Enlai, on the Soviet government's coming statement of Aug. 31 that it will test nuclear weapons, studies with Chen Yi and drafts the Chinese government's statement supporting the Soviet decision to make test explosions to defend world peace.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 431 (Aug. 30, 1961). Made public: 1997. Names: Zhou Enlai, Chen Yi, Khrushchev.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 431 (Aug. 30, 1961). Made public: 1997. The order: after [[cal.1961-08-30.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 430, 431). Names: Zhou Enlai, Chen Yi, Khrushchev.'
     tags: [polity:prc, polity:ussr, name:zhou-enlai, name:chen-yi, name:khrushchev-nikita-s, vis:only:prc]
   - id: cal.1961-08-30.china-leadership-3
     when: Aug. 30
@@ -6130,9 +6206,11 @@ entries:
     when: Aug. 30
     date: '1961-08-30'
     thread: china-foreign
+    follows:
+      - cal.1961-08-30.china-leadership-6
     c: Chen Yi 陈毅 receives Major Faustino Pérez 福斯蒂诺·佩雷兹 of Cuba and gives a banquet for him after.
-    n: '[[w.chen-yi-nianpu]], 887. The words: 下午 (887). Names: Chen Yi.'
-    tags: [polity:prc, polity:cuba, name:chen-yi]
+    n: '[[w.chen-yi-nianpu]], 887. The words: 下午 (887). The order: after [[cal.1961-08-30.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 887, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:cu, name:chen-yi]
     time_range:
       - 1961-08-30T04:00Z
       - 1961-08-30T10:00Z
@@ -6143,11 +6221,12 @@ entries:
     date: '1961-08-30'
     thread: laos
     c: 'British officials at Geneva to the Foreign Office: in the last week of August the first signs that the Communist states may be ready to negotiate seriously.'
-    n: '[[w.guan-vietnamese-communists-relations-with]], 201. Made public: 1997. To check: FO 371/159947, DF 2231/397(A), 30 August 1961, from Geneva to Foreign Office (Secret) (cited by [[w.guan-vietnamese-communists-relations-with]], 201 n.87).'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 201 & n.87. Made public: 1997. To check: FO 371/159947, DF 2231/397(A), 30 August 1961, from Geneva to Foreign Office (Secret) (cited by [[w.guan-vietnamese-communists-relations-with]], 201 n.87).'
     src:
       c: 5779902d
       rows:
         - 'via x.1961-08-30.fo-159947-df-2231-397-a: ?'
+        - 'w.guan-vietnamese-communists-relations-with 201 & n.87: all'
     tags: [polity:uk, vis:only:uk, ok:fields-place]
   - id: cal.1961-08-30.testing-2
     when: Aug. 30
@@ -6826,7 +6905,7 @@ entries:
     thread: china-sixty-articles
     also: [china-economy]
     c: 'Lushan. The enlarged Standing Committee, Mao presiding. Deng Xiaoping on industry: the plans mostly no plans; output and building "mostly paralyzed"; adjustment the center of the eight characters, two or three years, "only a full retreat lets us adjust." Li Fuchun on the plan.'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 31, 1961. [[w.deng-xiaoping-nianpu-1904]], III, 1657 (Aug. 31, 1961; afternoon; Deng: the former plans mostly no plans; industrial output and building half paralysed; the eight characters centered on readjustment, two or three years, a new balance; only a retreat far enough allows readjustment). Made public: 2013. Names: Mao Zedong, Deng Xiaoping, Li Fuchun.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 31, 1961. [[w.deng-xiaoping-nianpu-1904]], III, 1657 (Aug. 31, 1961; afternoon; Deng: the former plans mostly no plans; industrial output and building half paralysed; the eight characters centered on readjustment, two or three years, a new balance; only a retreat far enough allows readjustment). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1657 (2009; copyright page seen: no 内部 mark). Names: Mao Zedong, Deng Xiaoping, Li Fuchun.'
     tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:li-fuchun, vis:only:prc]
   - id: cal.1961-08-31.china-leadership-2
     when: Aug. 31
@@ -6841,7 +6920,7 @@ entries:
     date: 1961-08
     thread: china-famine
     c: The Hunan party leadership circulates a notice allowing idle winter land, up to 6 million mou and another 1 million of calamity-struck land, to be lent to peasants, up to three strips a head, five in famine areas; the produce is theirs and outside procurement; "absolutely not dividing the fields"; the land is to return to the collective for the 1962 spring sowing.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 223. Made public: 1997. To check: [[w.nongye-jitihua-zhongyao-wenjian]], 515 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 223 n.70). Check: the day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 223. Made public: [[w.macfarquhar-origins-of-the-cultural]], III, 223 (1997). Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]], xia, 515 (1981; the notice, cited by [[w.macfarquhar-origins-of-the-cultural]], III, 223 n.70). To check: [[w.nongye-jitihua-zhongyao-wenjian]], 515 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 223 n.70). Check: the day.'
     src:
       c: b1b824d4
       rows:
@@ -6854,7 +6933,7 @@ entries:
     place: peking
     thread: china-propaganda
     c: 'Chen Yi tells the graduating seniors of Peking''s colleges that red and expert are not opposed: most of a student''s time should go to professional study;{1} against "thoroughly red and specialized" and the epithet "white specialist."{2} He speaks for himself, not for the organization.{3}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 100–101; [[w.chen-yi-nianpu]], 884 (Aug. 10, 1961, afternoon; Chen Yi''s report "On red and expert, ideological remolding and ideological criticism" 《关于红与专及思想改造和思想批判问题》 to more than 20,000 graduating students of the capital''s colleges and specialized schools, at the Peking committee''s meeting in the Great Hall of the People; "there has never been empty politics; politics shows itself through professional work"). Made public: 1997. Check: The Chen Yi chronology dates the report Aug. 10, 1961, afternoon, at the Great Hall of the People ([[w.chen-yi-nianpu]], 884). To check: [[w.chen-yi-tan-hong]], 13–24 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 100 n.65); [[w.chen-yi-tan-hong]], 13–15 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 100 n.66); [[w.chen-yi-tan-hong]], 15–18 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 101 n.67); [[w.chen-yi-tan-hong]], 17 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 101 n.68); [[w.chen-yi-tan-hong]], 18–19 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 101 n.69). Names: Chen Yi. Check: the day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 100–101; [[w.chen-yi-nianpu]], 884 (Aug. 10, 1961, afternoon; Chen Yi''s report "On red and expert, ideological remolding and ideological criticism" 《关于红与专及思想改造和思想批判问题》 to more than 20,000 graduating students of the capital''s colleges and specialized schools, at the Peking committee''s meeting in the Great Hall of the People; "there has never been empty politics; politics shows itself through professional work"). Made public: [[w.chen-yi-tan-hong]], 13–24 (1979; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 100 n.65). Circulated in China: [[w.wenge-fengyun]], no. 5, 1967, 12–13 (a Cultural Revolution paper quoting the speech; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 101 n.70). Check: whether the press of August 1961 reported the speech, given to some 20,000 students; if so, it was done in the open and takes no "Made public". Check: The Chen Yi chronology dates the report Aug. 10, 1961, afternoon, at the Great Hall of the People ([[w.chen-yi-nianpu]], 884). To check: [[w.chen-yi-tan-hong]], 13–24 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 100 n.65); [[w.chen-yi-tan-hong]], 13–15 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 100 n.66); [[w.chen-yi-tan-hong]], 15–18 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 101 n.67); [[w.chen-yi-tan-hong]], 17 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 101 n.68); [[w.chen-yi-tan-hong]], 18–19 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 101 n.69); [[w.wenge-fengyun]], no. 5, 1967, 12–13 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 101 n.70). Names: Chen Yi. Check: the day.'
     src:
       c: 15fbd3ef
       rows:
@@ -6890,7 +6969,7 @@ entries:
     thread: china-famine
     also: [china-mao]
     c: Lushan. Chen Yun consults Mao and gets his agreement to import American grain, laundered through France.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 27, 489 n.29; [[w.chen-yun-nianpu-xiuding]], III, 104 (during the Central Work Conference, which Chen Yun attends Aug. 23–Sept. 1, he asks Mao whether American grain may be bought through France; Mao agrees). Made public: 1997. To check: [[w.chen-yun-wenxuan-1956]], 212 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 27 n.29). Names: Chen Yun, Mao Zedong. Check: the day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 27, 489 n.29; [[w.chen-yun-nianpu-xiuding]], III, 104 (during the Central Work Conference, which Chen Yun attends Aug. 23–Sept. 1, he asks Mao whether American grain may be bought through France; Mao agrees). Made public: [[w.chen-yun-wenxuan-1956]], 212 (1986; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 27 n.29). To check: [[w.chen-yun-wenxuan-1956]], 212 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 27 n.29). Names: Chen Yun, Mao Zedong. Check: the day.'
     src:
       c: 98225a12
       rows:
@@ -6978,7 +7057,7 @@ entries:
       c: e1334f4a
       rows:
         - 'w.dikotter-maos-great-famine 109: all'
-    tags: [polity:gdr, polity:ussr, vis:only:gdr+ussr, name:ulbricht-walter]
+    tags: [polity:ddr, polity:ussr, vis:only:ddr+ussr, name:ulbricht-walter]
   - id: cal.1961-08.china-2
     when: Aug.
     date: 1961-08
@@ -7040,7 +7119,7 @@ entries:
     place: taiyuan
     thread: china-famine
     c: Taiyuan 太原. A gale strips the roof of the Taiyuan Art College's 太原藝術學院 new canteen of 2,600 square meters, halted with only the tiles wanting, and brings down its walls. Three are killed, two hurt.
-    n: '[[w.yang-jisheng-mubei]], II, 1036 n.44, 1037 (the work groups'' report the note gives, which the book follows to the Taiyuan canteen). Made public: 2008. To check: Center, 《批轉建築工程部黨組關於停建緩建工程中存在問題的調查報告》, Jan. 6, 1962, Zhongfa [62] 110 (cited by [[w.yang-jisheng-mubei]], II, 1036 n.44).'
+    n: '[[w.yang-jisheng-mubei]], II, 1036 n.44, 1037 (the work groups'' report the note gives, which the book follows to the Taiyuan canteen). Made public: [[w.yang-jisheng-mubei]], II, 1036 n.44, 1037 (2008). Printed for internal circulation: the Center''s circular of Jan. 6, 1962 (Zhongfa [62] 10, as the note gives it, read on the image), sending down the Ministry of Construction''s party group''s report (cited by [[w.yang-jisheng-mubei]], II, 1036 n.44). To check: Center, 《批轉建築工程部黨組關於停建緩建工程中存在問題的調查報告》, Jan. 6, 1962, Zhongfa [62] 10 (cited by [[w.yang-jisheng-mubei]], II, 1036 n.44).'
     src:
       c: 8dd79ce4
       rows:
@@ -7061,7 +7140,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives *Muhanmode Fade'er* 穆罕默德·法德尔, director of the Sudan Railways.
     n: '[[w.chen-yi-nianpu]], 887. The words: 上午 (887). Names: Chen Yi.'
-    tags: [polity:prc, polity:sudan, name:chen-yi]
+    tags: [polity:prc, polity:sd, name:chen-yi]
     time_range:
       - 1961-08-30T22:00Z
       - 1961-08-31T04:00Z

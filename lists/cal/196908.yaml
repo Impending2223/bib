@@ -36,7 +36,7 @@ entries:
     also: [soviet-union-czechoslovakia, comecon]
     c: Crimea. On leave at Yalta, Brezhnev meets in the afternoon Svoboda, President of Czechoslovakia, and Husák, First Secretary of its party, on their arrival.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 354 (Aug. 2). Names: Brezhnev, Svoboda, Husák.'
-    tags: [name:brezhnev-leonid, name:svoboda-ludvik, name:husak-gustav, polity:ussr, polity:czechoslovakia]
+    tags: [name:brezhnev-leonid, name:svoboda-ludvik, name:husak-gustav, polity:ussr, polity:cs]
   - id: cal.1969-08-02.vietnam-hanoi
     when: Aug. 2
     date: '1969-08-02'
@@ -45,20 +45,20 @@ entries:
     also: [comecon]
     c: 'The Central Committee''s letter to the tenth congress of the Romanian Communist Party: greetings on Romania''s industry and agriculture; thanks for its support.'
     n: '*Thư của Ban chấp hành Trung ương Đảng Lao động Việt Nam, ngày 2 tháng 8 năm 1969, gửi Đại hội lần thứ X Đảng Cộng sản Rumani* (the appendix). [[w.van-kien-dang-toan]], XXX, appendix (the copy''s pages unnumbered). Made public: 2004. Check: where the congress met and whether the greeting was read there; whether *Nhân Dân* printed it at the time; the volume prints it from the Party archive, signed by the Central Committee.'
-    tags: [polity:drv, polity:romania, vis:only:drv+romania]
+    tags: [polity:drv, polity:ro, vis:only:drv+ro]
   - id: cal.1969-08-02.china
     when: Aug. 2
     date: '1969-08-02'
     thread: china
     also: [comecon]
     c: Nixon, on his world tour, asks Romania's Ceaușescu to convey the same belief to the Chinese leaders.
-    n: '[FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20) (the editorial note, the volume''s p. 52, the book''s n.44: on Aug. 2 Nixon tells Ceausescu that "we would welcome your playing a mediating role between us and China," citing the memorandum of conversation of Aug. 2–3; not the book''s words); [[w.jian-zhou-enlai]], 625 ("During his world tour in summer 1969"). Made public: Check (FRUS XVII''s editorial note, the earliest printing named; its year not on the card). To check: Memorandum of conversation, Nixon and Ceausescu, Aug. 2–3, 1969, Nixon Presidential Materials, NSC Files, Box 1023 (cited by [FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20)). See [[cal.1969-08.china]]. Names: Nixon, Ceaușescu.'
+    n: '[FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20) (the editorial note, the volume''s p. 52, the book''s n.44: on Aug. 2 Nixon tells Ceausescu that "we would welcome your playing a mediating role between us and China," citing the memorandum of conversation of Aug. 2–3; not the book''s words); [[w.jian-zhou-enlai]], 625 ("During his world tour in summer 1969"). Made public: [FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20), the editorial note (2006). To check: Memorandum of conversation, Nixon and Ceausescu, Aug. 2–3, 1969, Nixon Presidential Materials, NSC Files, Box 1023 (cited by [FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20)). See [[cal.1969-08.china]]. Names: Nixon, Ceaușescu.'
     src:
       c: 4a77af80
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1969-76v17/d20: ?'
         - 'w.jian-zhou-enlai 625: all'
-    tags: [polity:us, polity:romania, name:nixon-richard-m, name:ceausescu-nicolae, vis:only:us+romania, ok:fields-place]
+    tags: [polity:us, polity:ro, name:nixon-richard-m, name:ceausescu-nicolae, vis:only:us+ro, ok:fields-place]
   - id: cal.1969-08-03.china-leadership
     when: Aug. 3, 6
     date: '1969-08-03'
@@ -95,7 +95,7 @@ entries:
       c: 30f06eb5
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 219: all'
-    tags: [polity:prc, polity:hungary]
+    tags: [polity:prc, polity:hu]
   - id: cal.1969-08-07.china
     when: Aug. 7
     date: '1969-08-07'
@@ -108,7 +108,7 @@ entries:
       c: a5f890b0
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 219: all'
-    tags: [polity:prc, polity:poland]
+    tags: [polity:prc, polity:pl]
   - id: cal.1969-08-08.china-leadership
     when: Aug. 8
     date: '1969-08-08'
@@ -167,8 +167,11 @@ entries:
     date: '1969-08-09'
     thread: china-propaganda
     also: [china-zhou, india-and-china-cultural-revolution]
+    follows:
+      - cal.1969-08-09.china-leadership
+      - cal.1969-08-09.china-leadership-2
     c: Jiang Qing writes Lin Biao on the present literary and art work and on popularizing the "revolutionary model operas", asking that her views be sent to all places. The Politburo members in Peking agree to forward it, on Lin's note of Aug. 15; Zhou Enlai and Jiang Qing then agree to ask Mao first, and the paper is shelved.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 308 (Aug. 9, 1969). Made public: 2020. Names: Zhou Enlai, Jiang Qing, Lin Biao, Mao Zedong. Check: the day; the nianpu places the item at Aug. 9 yet cites Lin''s note of the 15th.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 308 (Aug. 9, 1969). Made public: 2020. The order: after [[cal.1969-08-09.china-leadership]] and [[cal.1969-08-09.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 307, 308). Names: Zhou Enlai, Jiang Qing, Lin Biao, Mao Zedong. Check: the day; the nianpu places the item at Aug. 9 yet cites Lin''s note of the 15th.'
     tags: [polity:prc, name:zhou-enlai, name:jiang-qing, name:lin-biao, name:mao-zedong, vis:only:prc]
   - id: cal.1969-08-11.vietnam-hanoi-2
     when: Aug. 11
@@ -222,8 +225,10 @@ entries:
     date: '1969-08-12'
     thread: china-zhou
     also: [india-and-china-cultural-revolution]
+    follows:
+      - cal.1969-08-12.china-leadership
     c: 'Zhou Enlai, on a paper on street propaganda at Guiyang, notes: some loudspeakers disturbing the propaganda of the July 23 notice are to be stopped, and factional acts excluded when the Center''s notice is propagated.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 308 (Aug. 12, 1969). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 308 (Aug. 12, 1969). Made public: 2020. The order: after [[cal.1969-08-12.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 308, its order on the page). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1969-08-12.vietnam-hanoi
     when: Aug. 12
@@ -344,8 +349,10 @@ entries:
     date: '1969-08-15'
     thread: china-zhou
     also: [india-and-china-cultural-revolution, china-army]
+    follows:
+      - cal.1969-08-15.china-leadership
     c: 'Zhou Enlai, on Guizhou''s armed fights, has the Military Commission''s Office Group wire Guizhou''s leaders: first political work, then persuasion to hand in arms and education; on no account to open fire; only after surrounding and splitting them may arms be taken by force from the bad ringleaders.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 309 (Aug. 15, 1969). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 309 (Aug. 15, 1969). Made public: 2020. The order: after [[cal.1969-08-15.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 308, 309). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, name:wu-faxian, vis:only:prc]
   - id: cal.1969-08-16.china-leadership
     when: Aug. 16
@@ -397,8 +404,10 @@ entries:
     when: Aug. 18
     date: '1969-08-18'
     thread: china-zhou
+    follows:
+      - cal.1969-08-18.china-leadership
     c: Zhou Enlai meets Edgar Snow and his wife.{1}
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 309 (Aug. 18, 1969); [[w.zhou-enlai-waijiao-huodong]], 537 (Aug. 18, 1969; evening, Capital Gymnasium; Edgar Snow and his wife). Made public: 1993. The nianpu files the meeting under 1969; Snow''s visit to China is elsewhere dated August 1970 to February 1971 (a lead, not read), which would put it outside the span. Names: Zhou Enlai, Edgar Snow. Check: the year.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 309 (Aug. 18, 1969); [[w.zhou-enlai-waijiao-huodong]], 537 (Aug. 18, 1969; evening, Capital Gymnasium; Edgar Snow and his wife). Made public: 1993. The nianpu files the meeting under 1969; Snow''s visit to China is elsewhere dated August 1970 to February 1971 (a lead, not read), which would put it outside the span. The order: after [[cal.1969-08-18.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 309, its order on the page). Names: Zhou Enlai, Edgar Snow. Check: the year.'
     src:
       c: 68976b71
       rows:
@@ -577,8 +586,10 @@ entries:
     date: '1969-08-26'
     thread: china-propaganda
     also: [india-and-china-cultural-revolution]
+    follows:
+      - cal.1969-08-26.china-leadership
     c: 'Liu Qingtang, deputy head of the core group of the Central Ballet Troupe, writes Jiang Qing: class struggle in the literary and art world is in essence still the struggle of the two headquarters, between carrying out her instructions and resisting them, and power there is not yet truly in the proletariat''s hands. The nianpu notes that she had told him that summer: criticism in the literary world has one difficulty, there is the Premier, and some things were the Premier''s proposals.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 310 (Aug. 26, 1969). Made public: 2020. Names: Jiang Qing.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 310 (Aug. 26, 1969). Made public: 2020. The order: after [[cal.1969-08-26.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 310, its order on the page). Names: Jiang Qing.'
     tags: [polity:prc, name:zhou-enlai, name:jiang-qing, vis:only:prc]
   - id: cal.1969-08-26.china-leadership-3
     when: Aug. 26
@@ -591,7 +602,7 @@ entries:
       c: d868c008
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 221: all'
-    tags: [polity:prc, polity:zambia, name:zhou-enlai]
+    tags: [polity:prc, polity:zm, name:zhou-enlai]
   - id: cal.1969-08-26.china-leadership-4
     when: Aug. 26
     date: '1969-08-26'
@@ -643,8 +654,10 @@ entries:
     date: '1969-08-28'
     thread: china-zhou
     also: [india-and-china-cultural-revolution]
+    follows:
+      - cal.1969-08-28.china-leadership
     c: 'Zhou Enlai receives all the delegates to the national health work conference: in China medicine was by herbs, and herbs and chemical drugs are to be joined; every good folk method handed down is to be gathered, analyzed and raised, the people''s wisdom pooled, the essence taken and the dross dropped.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 311 (Aug. 28, 1969). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 311 (Aug. 28, 1969). Made public: 2020. The order: after [[cal.1969-08-28.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 310, 311). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1969-08-28.china-leadership-3
     when: Aug. 28
@@ -703,7 +716,7 @@ entries:
     thread: china-bomb
     also: [soviet-union]
     c: '*Cankao ziliao* prints the *Washington Star*''s report of Aug. 28 that Moscow is preparing a preemptive nuclear strike on China.'
-    n: '[[w.jian-zhou-enlai]], 596 n.12c (the note: a report "which Mao and Zhou could not have failed to note"). Made public: 2024 ([[w.jian-zhou-enlai]], the first printing named). To check: *Cankao ziliao*, Aug. 30, 1969 (cited by [[w.jian-zhou-enlai]], 596 n.12c). See [[cal.1969-08.china-leadership-7]].'
+    n: '[[w.jian-zhou-enlai]], 596 n.12c (the note: a report "which Mao and Zhou could not have failed to note"). Made public: [[w.jian-zhou-enlai]], 596 n.12c (2024). To check: *Cankao ziliao*, Aug. 30, 1969 (cited by [[w.jian-zhou-enlai]], 596 n.12c). See [[cal.1969-08.china-leadership-7]].'
     src:
       c: bdfabb78
       rows:
@@ -717,7 +730,7 @@ entries:
     thread: china-mao
     also: [india-and-china-cultural-revolution]
     c: 'Mao, Peking: Jiang Qing''s letter of Aug. 28 asks to rename the model opera *Taking Tiger Mountain by Strategy* (*Zhiqu Weihushan*) *Zhiqu Feigushan* and its hero Yang Zirong Liang Zhitong, as the author wrote of himself, true persons and facts.{1} Mao: too much trouble; at least for now do not change the opera''s name or leading characters or place names; criticism of the novel''s author put off.{2} Also approves 10,000 delegates for the twentieth National Day.{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Aug. 31, 1969. [[w.jianguo-yilai-mao-zedong]], XIX, 464 (Aug. 31, 1969; Mao''s note, signed, on Jiang Qing''s letter of Aug. 28: too much is pulled along; for now the opera''s name, its chief characters'' names and the place names not to be changed; criticism of the novel''s author, Qu Bo 曲波, also to wait; the book gives no place). Made public: 2013. To check: Jiang Qing, letter of Aug. 28, 1969 asking to rename *Zhiqu Weihushan* 智取威虎山 *Zhiqu Feigushan* 智取飞谷山 and Yang Zirong 杨子荣 Liang Zhitong 梁志彤, and criticizing the novel *Linhai xueyuan* 林海雪原 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 464 n.1). Names: Mao Zedong, Jiang Qing.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Aug. 31, 1969. [[w.jianguo-yilai-mao-zedong]], XIX, 464 (Aug. 31, 1969; Mao''s note, signed, on Jiang Qing''s letter of Aug. 28: too much is pulled along; for now the opera''s name, its chief characters'' names and the place names not to be changed; criticism of the novel''s author, Qu Bo 曲波, also to wait; the book gives no place). Made public: [[w.zedong-mao-zedong-nianpu]], VI, Aug. 31, 1969 (2013; marking not seen). To check: Jiang Qing, letter of Aug. 28, 1969 asking to rename *Zhiqu Weihushan* 智取威虎山 *Zhiqu Feigushan* 智取飞谷山 and Yang Zirong 杨子荣 Liang Zhitong 梁志彤, and criticizing the novel *Linhai xueyuan* 林海雪原 (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 464 n.1). Names: Mao Zedong, Jiang Qing. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
     src:
       c: 893f02d6
       rows:
@@ -731,7 +744,7 @@ entries:
     thread: china-foreign
     also: [vietnam-hanoi]
     c: The Chinese side sends another medical expert, the noted Wu Jieping, to Vietnam. Before he leaves Zhou Enlai tells him to be back in Peking the same day, as he will hear the report overnight.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 311 (Aug. 31, 1969). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 311 (Aug. 31, 1969). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 311 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen).'
     tags: [polity:prc, polity:drv, name:zhou-enlai, vis:only:prc+drv]
   - id: cal.1969-08-31.china-leadership-3
     when: Aug. 31
@@ -739,14 +752,14 @@ entries:
     thread: china-zhou
     also: [india-and-china-cultural-revolution]
     c: 'Zhou Enlai, on the report of the Center''s production and disaster relief group in Hubei on the floods, writes: the State Council''s business group is to talk it over tonight and help settle what Hubei raised; the "absenteeism" in heavy industry in Hubei and Henan, above all at Wuhan (the Wuhan Steel works, the heavy machinery works and shipbuilding), and on the Zhengzhou Railway Bureau, is to be put on the agenda for a discussion. The report says heavy rains brought floods and dykes burst, with over 15 million mu hit and 5.52 million people in Huanggang and Jingzhou districts and elsewhere.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 311 (Aug. 31, 1969). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 311 (Aug. 31, 1969). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 311 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen).'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1969-08.china-leadership
     when: Aug.
     date: 1969-08
     thread: china-zhou
     c: Zhou Enlai, with the third Pacific typhoon about to strike the southeast coast, orders its strength, speed and probable landfall time and place wired in detail to Guangdong and other provinces, and says that in future when typhoons and other great disasters of weather may strike Taiwan, forecasts and warnings are to be issued in time to tell the Taiwan compatriots to guard against them. He himself revises and passes the text of the first typhoon warning broadcast to them.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 311 (Aug. 1969). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 311 (Aug. 1969). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 311 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen).'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1969-08.china-leadership-2
     when: Aug.
@@ -849,10 +862,10 @@ entries:
     thread: china
     also: [south-asia]
     c: Nixon, on his world tour, asks Pakistan's President Yahya Khan to convey to the Chinese leaders his belief that Asia could not "move forward" while a nation as large as China remained isolated.
-    n: '[FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20) (the editorial note, the volume''s pp. 51–52, the book''s n.44: on the trip of July 24–Aug. 3 "the most serious discussion occurred in Pakistan," Nixon agreeing with Yahya that China should be engaged in the international community; Haldeman''s diary of Aug. 2 on Nixon''s impression of Yahya; not the book''s words, not the day); [[w.jian-zhou-enlai]], 625 ("During his world tour in summer 1969"). Made public: Check (FRUS XVII''s editorial note, the earliest printing named; its year not on the card). Names: Nixon, Yahya Khan. Check: the day; the note gives the trip and Haldeman''s entry of Aug. 2, not the day of the talk.'
+    n: '[FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20) (the editorial note, the volume''s pp. 51–52, the book''s n.44: on the trip of July 24–Aug. 3 "the most serious discussion occurred in Pakistan," Nixon agreeing with Yahya that China should be engaged in the international community; Haldeman''s diary of Aug. 2 on Nixon''s impression of Yahya; not the book''s words, not the day); [[w.jian-zhou-enlai]], 625 ("During his world tour in summer 1969"). Made public: [FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20), the editorial note (2006). Names: Nixon, Yahya Khan. Check: the day; the note gives the trip and Haldeman''s entry of Aug. 2, not the day of the talk.'
     src:
       c: c7c12f88
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1969-76v17/d20: ?'
         - 'w.jian-zhou-enlai 625: all'
-    tags: [polity:us, polity:pakistan, name:nixon-richard-m, vis:only:us+pakistan, ok:fields-place, name:yahya-khan]
+    tags: [polity:us, polity:pk, name:nixon-richard-m, vis:only:us+pk, ok:fields-place, name:yahya-khan]

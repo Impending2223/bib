@@ -67,8 +67,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [cuba, latin-america, china-foreign]
+    follows:
+      - cal.1966-01-01.china-leadership
     c: Zhou telegraphs congratulations on the opening on Jan. 3 at Havana of the Asian, African and Latin American Peoples' Solidarity Conference.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 489 (Jan. 1, 1966; Beijing; the time not given); [[w.zhonghua-renmin-gongheguo-waijiao]], 77 (Jan. 1, 1966; the cable to the Havana conference). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 489 (Jan. 1, 1966; Beijing; the time not given); [[w.zhonghua-renmin-gongheguo-waijiao]], 77 (Jan. 1, 1966; the cable to the Havana conference). The order: after [[cal.1966-01-01.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 489, its order on the page). Names: Zhou Enlai.'
     src:
       c: 642ed747
       rows:
@@ -89,7 +91,7 @@ entries:
     thread: china-foreign
     c: Prince Sihanouk cables Chen Yi 陈毅 his thanks for the Chinese government's and people's support for Cambodia's decision to strike back at any violation of its territory by the American imperialists and their lackeys.
     n: '[[w.chen-yi-nianpu]], 1137. Names: Sihanouk, Chen Yi.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:norodom-sihanouk, ok:fields-place]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:norodom-sihanouk, ok:fields-place]
   - id: cal.1966-01-01.china-leadership-4
     when: Jan. 1
     date: '1966-01-01'
@@ -153,19 +155,21 @@ entries:
       c: 68d5da49
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 77–78: all'
-    tags: [polity:prc, polity:india, polity:us]
+    tags: [polity:prc, polity:in, polity:us]
   - id: cal.1966-01-02.china-leadership
     when: Jan. 2
     date: '1966-01-02'
     thread: china-foreign
     also: [latin-america]
+    follows:
+      - cal.1966-01-02.china
     c: 'Li Xiannian, at the Cuban embassy''s reception for the seventh anniversary of Cuba''s liberation: the Cuban victory was that of armed revolution over armed counter-revolution and of the readiness to meet imperialism point for point; the two Havana Declarations set out the path of mutual support and anti-imperialist unity between Cuba and the peoples of Latin America. China wishes Cuba success along it.'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 78 (Jan. 2, 1966). Names: Li Xiannian.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 78 (Jan. 2, 1966). The order: after [[cal.1966-01-02.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 77–78, 78). Names: Li Xiannian.'
     src:
       c: 1e4230d6
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 78: all'
-    tags: [polity:prc, polity:cuba, name:li-xiannian]
+    tags: [polity:prc, polity:cu, name:li-xiannian]
   - id: cal.1966-01-02.china-leadership-2
     when: Jan. 2
     date: '1966-01-02'
@@ -189,8 +193,10 @@ entries:
     date: '1966-01-02'
     place: peking
     thread: china-hai-rui
+    follows:
+      - cal.1966-01-02.china-leadership-2
     c: 'Peking 北京, the Hebei Hall of the Great Hall of the People. Peng Zhen 彭真 calls over thirty heads of culture and education, the press, the Peking committee and the army to hear Hu Sheng 胡绳 relay Mao''s 毛泽东 talk with Chen Boda 陈伯达 and others at Hangzhou on Dec. 21; to the differing views of Yao Wenyuan''s 姚文元 article: a policy of "letting go," the political question in two months; the criticism only begun, the struggle of ideas long; the wider the discussion the better, no labels, facts and reasoning; for Mao''s call to shorten university study, two departments chosen at Peking 北京大学 and People''s 中国人民大学 universities for three-year half-work, half-study, in the villages or factories.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 458. Made public: 2012. See [[cal.1965-12-21.china-leadership]]. Names: Peng Zhen, Mao Zedong, Chen Boda, Yao Wenyuan, Hu Sheng.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 458. Made public: 2012. The order: after [[cal.1966-01-02.china-leadership-2]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 458, its order on the page). See [[cal.1965-12-21.china-leadership]]. Names: Peng Zhen, Mao Zedong, Chen Boda, Yao Wenyuan, Hu Sheng.'
     src:
       c: e0386f83
       rows:
@@ -334,6 +340,7 @@ entries:
   - id: cal.1966-01-03.republican-party
     when: Jan. 3
     date: '1966-01-03'
+    place: michigan
     thread: republican-party
     c: Michigan. The Fifth District Republican Committee (Grand Rapids) presents a thirty-nine-page itemized budget, with estimates for 1967 and 1968; eight full-time employees.
     n: '[[w.hess-republican-establishment]], 64.'
@@ -361,7 +368,7 @@ entries:
       c: 237f5d7f
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 78: all'
-    tags: [polity:prc, polity:cambodia, polity:us]
+    tags: [polity:prc, polity:kh, polity:us]
   - id: cal.1966-01-03.vietnam-diplomacy
     when: Jan. 3–15
     date: '1966-01-03'
@@ -376,7 +383,7 @@ entries:
         - 'w.lich-su-khang-chien-chong-my V, 297: 1, 2'
         - 'w.lich-su-khang-chien-chong-my V, 297–98: 1'
         - 'w.friedman-shadow-cold-war 147–48: ?'
-    tags: [polity:drv, polity:cuba]
+    tags: [polity:drv, polity:cu]
   - id: cal.1966-01-03.vietnam-diplomacy-2
     when: Jan. 3
     date: '1966-01-03'
@@ -384,7 +391,7 @@ entries:
     also: [vietnam-hanoi, comecon]
     c: 'Lê Thanh Nghị, DRV Vice-Premier, tells Ceaușescu and Maurer that the DRV will strike back in the South, answer the bombing of the North and press the political and diplomatic struggle abroad, where he asks the Soviet Union and the other socialist countries for their part. Ceaușescu fears public polemics may start again; Nghị shares the worry. Ceaușescu on the Americans'' peace talk: it must be unmasked.'
     n: '"[Transcript of Discussions of a Governmental Economic Delegation from the Democratic Republic of Vietnam with Nicolae Ceausescu and Ion Gheorghe Maurer](https://digitalarchive.umd.edu/document/122558)" (Jan. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, dosar 1/1966, nr. 1, 15/01/1966, trans. Larry L. Watts, Wilson Center Digital Archive. The Archive calls it a lunchtime conversation; the transcript marks the later part ''(during lunch)''. The hour is not given, and the midday band is taken from the lunch. Names: Ceaușescu, Maurer, Lê Thanh Nghị. Check: the place; the transcript names none. Check: the year the document was first printed or posted; the Archive page gives none.'
-    tags: [polity:romania, polity:drv, name:ceausescu-nicolae, name:maurer-ion-gheorghe, vis:only:romania+drv, name:le-thanh-nghi]
+    tags: [polity:ro, polity:drv, name:ceausescu-nicolae, name:maurer-ion-gheorghe, vis:only:ro+drv, name:le-thanh-nghi]
     time_range:
       - 1966-01-03T10:00Z
       - 1966-01-03T12:00Z
@@ -402,6 +409,14 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 458: all'
     tags: [polity:prc, name:peng-zhen, name:li-fuchun, name:luo-ruiqing, vis:only:prc, ok:fields-place]
+  - id: cal.1966-01-03.china-polemic
+    when: Jan. 3
+    date: '1966-01-03'
+    thread: china-polemic
+    also: [soviet-union]
+    c: Kang Sheng 康生 and Wu Lengxi 吴冷西 send Mao the Center's draft reply to the CPSU Central Committee's letter of Nov. 28, 1965, which attacked the editorial departments' article of Nov. 11 on "united action."
+    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 199 n.1. To check: Kang Sheng and Wu Lengxi, letter to Mao Zedong of Jan. 3, 1966 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 199 n.1a). See [[cal.1966-01-06.china-leadership]]. Names: Kang Sheng, Wu Lengxi, Mao Zedong.'
+    tags: [polity:prc, name:kang-sheng, name:wu-lengxi, name:mao-zedong, vis:only:prc]
   - id: cal.1966-01-04.states-and-cities
     when: Jan. 4
     date: '1966-01-04'
@@ -436,7 +451,7 @@ entries:
       c: 724cb6ad
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v28/d217: 1, 2, 3'
-        - 'w.gibbons-u-s-government-and IV, 142: 2, 3'
+        - 'w.gibbons-u-s-government-and IV, 142 n.86: 2, 3'
         - 'via w.gibbons-u-s-government-and IV, 142 n.86b: 2'
         - 'via w.gibbons-u-s-government-and IV, 142 n.86c: 3'
     tags: [name:symington-william-s, name:sullivan-william-h, name:bundy-mcgeorge, name:johnson-lyndon-b]
@@ -670,7 +685,7 @@ entries:
     thread: china-zhou
     also: [china-economy]
     c: 'Zhou Enlai approves the State Planning Commission''s report (Song Shaowen) on opposing waste, practising thrift, the "three inspections" of stocks and the recovery of scrap metal: a nationwide output-and-thrift drive; scrap steel to furnaces first, handicrafts second, others third. Song to draft the note of the Center and the State Council; a State Council leading group is set up, and units and provinces are to set up theirs.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 1 (Jan. 5, 1966). Made public: 2020. To check: the report *Guanyu fandui langfei, lixing jieyue, kaizhan "sancha" he fei jinshu huishou gongzuo de baogao* (关于反对浪费、厉行节约、开展“三查”和废金属回收工作的报告) and the Center''s and State Council''s notice of Jan. 16, 1966 (named by the chronology, not printed in it). Names: Zhou Enlai, Song Shaowen.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 1 (Jan. 5, 1966). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 1 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition); the report *Guanyu fandui langfei, lixing jieyue, kaizhan "sancha" he fei jinshu huishou gongzuo de baogao* (关于反对浪费、厉行节约、开展“三查”和废金属回收工作的报告) and the Center''s and State Council''s notice of Jan. 16, 1966 (named by the chronology, not printed in it). Names: Zhou Enlai, Song Shaowen. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:song-shaowen]
   - id: cal.1966-01-05.china-leadership-3
     when: Jan. 5
@@ -716,15 +731,15 @@ entries:
       c: 5889aee0
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 79: all'
-    tags: [polity:prc, polity:dahomey]
+    tags: [polity:prc, polity:dy]
   - id: cal.1966-01-05.vietnam-diplomacy
     when: Jan. 5
     date: '1966-01-05'
     thread: vietnam-diplomacy
     also: [china, soviet-union, comecon]
     c: 'Gomułka, for the Polish party''s Central Committee, writes Ceaușescu: the Poles have proposed to the Chinese party a conference of the Warsaw Pact parties and the Asian socialist parties on coordinating aid to the DRV and the National Liberation Front, with a copy of their letter, and ask the RCP to examine and support it.'
-    n: '"[Letter from the Central Committee of the Polish United Workers Party to Comrade Nicolae Ceausescu, General Secretary of the Central Committee of the Romanian Communist Party](https://digitalarchive.umd.edu/document/122560)" (Jan. 5, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, dosar 5/P Ceausescu, January 5, 1966, f. 6–7, trans. Larry L. Watts, Wilson Center Digital Archive. The enclosed copy is of the Polish letter to the Chinese Communist Party of Dec. 28, 1965 (as Ceaușescu''s reply dates it). Names: Gomułka, Ceaușescu. Check: the year the document was first printed or posted; the Archive page gives none.'
-    tags: [polity:poland, polity:romania, name:gomulka-wladyslaw, name:ceausescu-nicolae, vis:only:poland+romania, ok:fields-place]
+    n: '"[Letter from the Central Committee of the Polish United Workers Party to Comrade Nicolae Ceausescu, General Secretary of the Central Committee of the Romanian Communist Party](https://digitalarchive.umd.edu/document/122560)" (Jan. 5, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, dosar 5/P Ceausescu, January 5, 1966, f. 6–7, trans. Larry L. Watts, Wilson Center Digital Archive. The enclosed copy is of the Polish letter to the Chinese Communist Party of Dec. 28, 1965 (as Ceaușescu''s reply dates it). Made public: the letter, in the Wilson Center Digital Archive (year posted not found; see Check). Names: Gomułka, Ceaușescu. Check: the year the document was first printed or posted; the Archive page gives none.'
+    tags: [polity:pl, polity:ro, name:gomulka-wladyslaw, name:ceausescu-nicolae, vis:only:pl+ro, ok:fields-place]
   - id: cal.1966-01-05.china-leadership-5
     when: Jan. 5
     date: '1966-01-05'
@@ -863,20 +878,22 @@ entries:
   - id: cal.1966-01-06.china-leadership
     when: Jan. 6
     date: '1966-01-06'
+    time: 1966-01-06T03:00Z
     thread: china-mao-foreign
     also: [soviet-union]
-    c: 'Mao reads the Center''s draft reply to the CPSU Central Committee''s letter of Nov. 28, 1965, which attacked the *Renmin ribao*–*Hongqi* editorial of Nov. 11 against the CPSU leaders'' "united action": "Very good." Best handed to the Soviet ambassador soon. The reply is sent Jan. 7.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 6, 1966. [[w.jianguo-yilai-mao-zedong]], XVIII, 199 (Jan. 6, 1966; Mao''s note of 11 a.m., Jan. 6, on Kang Sheng''s and Wu Lengxi''s letter of Jan. 3 sending the Center''s draft reply to the CPSU letter of Nov. 28, 1965 (which attacked the *Renmin ribao*–*Hongqi* article of Nov. 11 on "united action"): "Very good. Best to hand it to the Soviet ambassador soon"; note 1: sent Jan. 7). Made public: 2013. To check: the CPSU letter of Nov. 28, 1965 and the Center''s reply of Jan. 7, 1966 (named by the nianpu, not printed in it); Kang Sheng and Wu Lengxi, letter to Mao Zedong of Jan. 3, 1966 sending the Center''s draft reply to the CPSU Central Committee''s letter of Nov. 28, 1965 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 199 n.1a); CPSU Central Committee, letter to the Chinese Central Committee of Nov. 28, 1965, attacking the *Renmin ribao*–*Hongqi* editorial of Nov. 11 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 199 n.1b); Central Committee of the Chinese Communist Party, reply to the CPSU Central Committee, Jan. 7, 1966 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 199 n.1d). Names: Mao Zedong.'
+    c: 'Mao reads the Center''s draft reply to the CPSU Central Committee''s letter of Nov. 28, 1965, which attacked the *Renmin ribao*–*Hongqi* editorial of Nov. 11 against the CPSU leaders'' "united action": "Very good." Best handed to the Soviet ambassador soon.{1} He writes it at 11 a.m., on the letter of Kang Sheng 康生 and Wu Lengxi 吴冷西 that sent him the draft.{2}'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 6, 1966. [[w.jianguo-yilai-mao-zedong]], XVIII, 199 (Jan. 6, 1966; Mao''s note of 11 a.m., Jan. 6, on Kang Sheng''s and Wu Lengxi''s letter of Jan. 3 sending the Center''s draft reply to the CPSU letter of Nov. 28, 1965 (which attacked the *Renmin ribao*–*Hongqi* article of Nov. 11 on "united action"): "Very good. Best to hand it to the Soviet ambassador soon"; note 1: sent Jan. 7); [[w.jianguo-yilai-mao-zedong]], XVIII, 199. Made public: 2013. To check: the CPSU letter of Nov. 28, 1965 and the Center''s reply of Jan. 7, 1966 (named by the nianpu, not printed in it); Kang Sheng and Wu Lengxi, letter to Mao Zedong of Jan. 3, 1966 sending the Center''s draft reply to the CPSU Central Committee''s letter of Nov. 28, 1965 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 199 n.1a); CPSU Central Committee, letter to the Chinese Central Committee of Nov. 28, 1965, attacking the *Renmin ribao*–*Hongqi* editorial of Nov. 11 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 199 n.1b); Central Committee of the Chinese Communist Party, reply to the CPSU Central Committee, Jan. 7, 1966 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 199 n.1d). Split under R17: the reply''s sending, Jan. 7, and Kang Sheng''s and Wu Lengxi''s letter of Jan. 3 are entries of their own (Wengao, XVIII, 199 n.1). The hour: "一月六日上午十一时" (Wengao, XVIII, 199), 11 a.m., Peking''s clock. Names: Mao Zedong, Kang Sheng, Wu Lengxi.'
     src:
-      c: 44ff3f43
+      c: e383a5c4
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Jan. 6, 1966: 1'
-        - 'w.jianguo-yilai-mao-zedong XVIII, 199: 1'
         - 'via w.jianguo-yilai-mao-zedong XVIII, 199 n.1a: 1'
         - 'via w.jianguo-yilai-mao-zedong XVIII, 199 n.1b: 1'
         - 'via w.jianguo-yilai-mao-zedong XVIII, 199 n.1c: 1'
         - 'via w.jianguo-yilai-mao-zedong XVIII, 199 n.1d: 1'
-    tags: [name:mao-zedong, polity:prc, vis:only:prc]
+        - 'w.jianguo-yilai-mao-zedong XVIII, 199: 1, 2'
+    tags: [name:mao-zedong, polity:prc, vis:only:prc, name:kang-sheng, name:wu-lengxi, ok:note-substance]
+    time_zone: Asia/Shanghai
   - id: cal.1966-01-06.china-leadership-2
     when: Jan. 6
     date: '1966-01-06'
@@ -896,7 +913,7 @@ entries:
       c: f636574e
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 79: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1966-01-06.china-leadership-3
     when: Jan. 6
     date: '1966-01-06'
@@ -1151,7 +1168,7 @@ entries:
     thread: soviet-union-leadership
     c: Brezhnev leads the party-government delegation to the Mongolian People's Republic on an official visit, leaving Moscow by train Jan. 7, 3 p.m.; welcomed at the Ulan Bator station Jan. 12, in Mongolia to Jan. 16 (the record gives no day-by-day).
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 102–103 (Jan. 7–16); [[w.dikotter-cultural-revolution]], 209 n.8 (in January 1966 the Soviet Union concludes a treaty of mutual assistance with Mongolia and stations an army there, on Xinjiang''s border). Names: Brezhnev. Check: The record gives the delegation''s presence only; the treaty and the talks are not in it.'
-    tags: [name:brezhnev-leonid, polity:ussr, polity:mongolia]
+    tags: [name:brezhnev-leonid, polity:ussr, polity:mn]
   - id: cal.1966-01-07.china-leadership
     when: Jan. 7
     date: '1966-01-07'
@@ -1164,7 +1181,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 2: ?'
         - 'w.zhou-enlai-waijiao-huodong 489: 1'
-    tags: [name:zhou-enlai, polity:prc, vis:only:prc+japan, name:okada-haruo, name:tsukada-shohei]
+    tags: [name:zhou-enlai, polity:prc, vis:only:prc+jp, name:okada-haruo, name:tsukada-shohei]
     time_range:
       - 1966-01-07T04:00Z
       - 1966-01-07T10:00Z
@@ -1181,7 +1198,7 @@ entries:
       c: 8e5695d0
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 79: all'
-    tags: [polity:prc, polity:central-african-republic]
+    tags: [polity:prc, polity:cf]
   - id: cal.1966-01-07.china-2
     when: '1966'
     date: '1966'
@@ -1191,14 +1208,14 @@ entries:
     src:
       c: f14bbeef
       rows:
-        - 'w.zhonghua-renmin-gongheguo-waijiao 80: 1'
+        - 'w.zhonghua-renmin-gongheguo-waijiao 80: 1, 2'
     tags: [polity:prc, polity:us]
   - id: cal.1966-01-07.china-leadership-2
     when: Jan. 7
     date: '1966-01-07'
     thread: china-propaganda
     c: The *Cankao xiaoxi*, Xinhua's daily Reference News, gives extended coverage to the Students for a Democratic Society.
-    n: '[[w.macfarquhar-maos-last-revolution]], 250 n.45 (the SDS reported regularly for years). Made public: 2006. To check: *Cankao xiaoxi*, Jan. 7, 1966 (cited by [[w.macfarquhar-maos-last-revolution]], 250 n.45b).'
+    n: '[[w.macfarquhar-maos-last-revolution]], 250 n.45 (the SDS reported regularly for years). Made public: [[w.macfarquhar-maos-last-revolution]], 250 n.45 (2006). Printed for internal circulation: *Cankao xiaoxi*, Jan. 7, 1966 (Xinhua''s Reference News, an internal publication: [[w.macfarquhar-maos-last-revolution]], 139; cited by [[w.macfarquhar-maos-last-revolution]], 250 n.45b). To check: *Cankao xiaoxi*, Jan. 7, 1966 (cited by [[w.macfarquhar-maos-last-revolution]], 250 n.45b).'
     src:
       c: 4582815d
       rows:
@@ -1212,8 +1229,8 @@ entries:
     thread: vietnam-diplomacy
     also: [china, soviet-union, comecon]
     c: Ceaușescu receives Czesak of the Polish Central Committee, who brings Gomułka's letter and the Polish plan for a conference on aid to Vietnam, and tells of Harriman's visit to Warsaw before the New Year and the Polish emissary sent on to Hanoi with the American view. Ceaușescu asks whether the Chinese and the Vietnamese have answered.
-    n: '"[Transcript of the Discussions on the Occasion of the Reception by Comrade N. Ceausescu of I. Czesak, Member of the Central Committee of the Polish United Workers Party (P.U.W.P.)](https://digitalarchive.umd.edu/document/122559)" (Jan. 7, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, dosar 2/1966, file 1–8, trans. Larry L. Watts, Wilson Center Digital Archive. The discussions began at 1800 hrs. See [[cal.1966-01-05.vietnam-diplomacy]]. Names: Ceaușescu, Gomułka, Harriman. Check: the place; the transcript names none. Check: the year the document was first printed or posted; the Archive page gives none.'
-    tags: [polity:poland, polity:romania, name:ceausescu-nicolae, name:gomulka-wladyslaw, name:harriman-w-averell, vis:only:poland+romania, ok:fields-place]
+    n: '"[Transcript of the Discussions on the Occasion of the Reception by Comrade N. Ceausescu of I. Czesak, Member of the Central Committee of the Polish United Workers Party (P.U.W.P.)](https://digitalarchive.umd.edu/document/122559)" (Jan. 7, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, dosar 2/1966, file 1–8, trans. Larry L. Watts, Wilson Center Digital Archive. The discussions began at 1800 hrs. Made public: the transcript, in the Wilson Center Digital Archive (year posted not found; see Check). See [[cal.1966-01-05.vietnam-diplomacy]]. Names: Ceaușescu, Gomułka, Harriman. Check: the place; the transcript names none. Check: the year the document was first printed or posted; the Archive page gives none.'
+    tags: [polity:pl, polity:ro, name:ceausescu-nicolae, name:gomulka-wladyslaw, name:harriman-w-averell, vis:only:pl+ro, ok:fields-place]
     time_zone: Europe/Bucharest
   - id: cal.1966-01-07.china-leadership-3
     when: Jan. 7
@@ -1237,8 +1254,10 @@ entries:
     date: '1966-01-07'
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1966-01-07.china-leadership-3
     c: Peking 北京. Peng Zhen 彭真 talks with Xiao Hua 萧华, Yang Chengwu 杨成武 and Liu Zhijian 刘志坚.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 459. The words: 随后 (IV, 459). Made public: 2012. Names: Peng Zhen, Xiao Hua, Yang Chengwu, Liu Zhijian.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 459. The words: 随后 (IV, 459). Made public: 2012. The order: after [[cal.1966-01-07.china-leadership-3]], the page''s own word 随后 (afterwards) ([[w.peng-zhen-nianpu-1902]], IV, 459). Names: Peng Zhen, Xiao Hua, Yang Chengwu, Liu Zhijian.'
     src:
       c: 4b79f7c9
       rows:
@@ -1253,13 +1272,24 @@ entries:
     when: Jan. 7
     date: '1966-01-07'
     thread: china-center
+    follows:
+      - cal.1966-01-07.china-leadership-3
+      - cal.1966-01-07.china-leadership-4
     c: 'Peng Zhen 彭真 asks Li Fuchun 李富春, for readiness for war, to approve a central archive store in the rear: only what is truly important and needed to be moved there.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 459. Made public: 2012. Names: Peng Zhen, Li Fuchun.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 459. Made public: 2012. The order: after [[cal.1966-01-07.china-leadership-3]] and [[cal.1966-01-07.china-leadership-4]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 459, its order on the page). Names: Peng Zhen, Li Fuchun.'
     src:
       c: fa4bb9fc
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 459: all'
     tags: [polity:prc, name:peng-zhen, name:li-fuchun, vis:only:prc, ok:fields-place]
+  - id: cal.1966-01-07.china-polemic
+    when: Jan. 7
+    date: '1966-01-07'
+    thread: china-polemic
+    also: [soviet-union]
+    c: 'The Center''s reply to the CPSU Central Committee''s letter of Nov. 28, 1965 goes out: the Nov. 11 article had shown up the "united action" as a swindle and raised a series of major questions of principle.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVIII, 199 n.1 (the reply sent Jan. 7; the words: 揭穿了你们玩弄的所谓''联合行动''的骗局，提出了一系列重大的原则性问题). To check: Central Committee of the Chinese Communist Party, reply to the CPSU Central Committee, Jan. 7, 1966 (cited by [[w.jianguo-yilai-mao-zedong]], XVIII, 199 n.1d). See [[cal.1966-01-06.china-leadership]].'
+    tags: [polity:prc, polity:ussr, vis:only:prc]
   - id: cal.1966-01-08.vietnam-operations
     when: Jan. 8
     date: '1966-01-08'
@@ -1396,8 +1426,10 @@ entries:
     date: '1966-01-08'
     thread: china-luo-ruiqing
     also: [china-zhou]
+    follows:
+      - cal.1966-01-08.china-leadership-2
     c: 'Deng Xiaoping 邓小平, with Zhou Enlai 周恩来, hears Peng Zhen''s 彭真 report on the two talks he and Li Fuchun had with Luo Ruiqing 罗瑞卿, on Dec. 31 last year and Jan. 3, with Yang Chengwu 杨成武 (footnote 1: then deputy secretary-general of the Central Military Commission and acting chief of the General Staff).{1}'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1891 (Jan. 8, 1966); [[w.peng-zhen-nianpu-1902]], IV, 460 (Jan. 8, 1966; Peng Zhen reports to Zhou Enlai and Deng Xiaoping on his two talks with Luo Ruiqing, Dec. 31 and Jan. 3). The nianpu gives it after the Secretariat session. Made public: 2009 (the nianpu). See [[cal.1965-12-08.china-leadership]]. Names: Deng Xiaoping, Zhou Enlai, Peng Zhen, Luo Ruiqing, Li Fuchun, Yang Chengwu.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1891 (Jan. 8, 1966); [[w.peng-zhen-nianpu-1902]], IV, 460 (Jan. 8, 1966; Peng Zhen reports to Zhou Enlai and Deng Xiaoping on his two talks with Luo Ruiqing, Dec. 31 and Jan. 3). The nianpu gives it after the Secretariat session. Made public: 2009 (the nianpu). The order: after [[cal.1966-01-08.china-leadership-2]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1890, 1891; [[w.peng-zhen-nianpu-1902]], IV, 459–460, 460). See [[cal.1965-12-08.china-leadership]]. Names: Deng Xiaoping, Zhou Enlai, Peng Zhen, Luo Ruiqing, Li Fuchun, Yang Chengwu.'
     src:
       c: e95c0b6f
       rows:
@@ -1428,8 +1460,11 @@ entries:
     when: Jan. 8
     date: '1966-01-08'
     thread: china-economy
+    follows:
+      - cal.1966-01-08.china-leadership-2
+      - cal.1966-01-08.china-leadership-3
     c: 'Peng Zhen 彭真 tells Wang Zhenwu 王镇武 and Han Boping 韩伯平 of the Peking committee''s industrial production commission, and Zheng Tianxiang 郑天翔, that his Peking-brand watch and others'' have broken down, not alike: the quality not yet sound; all broken ones to be repaired free.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 460. Made public: 2012. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 460. Made public: 2012. The order: after [[cal.1966-01-08.china-leadership-2]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 459–460, 460). The order: after [[cal.1966-01-08.china-leadership-3]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 460, its order on the page). Names: Peng Zhen.'
     src:
       c: '83543708'
       rows:
@@ -1882,6 +1917,7 @@ entries:
   - id: cal.1966-01.state-and-city-finance
     when: Jan.–Apr.
     date: 1966-01
+    place: nyc
     thread: state-and-city-finance
     c: New York. Lindsay, "a receiver in bankruptcy," asks Rockefeller for nearly $600 million in new State aid and taxing power, the city's first income tax and a tax on commuters among it.
     n: '[[w.smith-on-his-own-terms]], 477. Check: the day. See [[cal.1966-01.state-and-city-finance-nyc]]. Names: Lindsay, Rockefeller.'
@@ -1923,14 +1959,14 @@ entries:
     at: before 1966-01-11
     thread: china-zhou
     c: 'Zhou Enlai revises the Center''s and State Council''s notice forwarding Zhejiang''s report on hog trading: the 1965 national loss on hogs was 4.4 billion yuan; commercial departments to follow Zhejiang''s experience. Zhou adds a line: buy in time within the province, push sales, face the countryside.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 4 (Jan., mid, 1966). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 4 (Jan., mid, 1966). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 4 (2020). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen).'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1966-01.china-leadership-2
     when: Jan.
     date: 1966-01
     thread: china-luo-ruiqing
     c: Ye Jianying replaces Luo Ruiqing as secretary general of the Military Commission.{1}
-    n: '[[w.macfarquhar-maos-last-revolution]], 26. Made public: 2006. To check: [[w.yao-san-ci-da-nan]], 292–293 (cited by [[w.macfarquhar-maos-last-revolution]], 26 n.55a); [[w.nianyi-da-dongluande-niandai-revised]], 94 (cited by [[w.macfarquhar-maos-last-revolution]], 26 n.55b). See [[cal.1965-12-08.china-leadership]]. Names: Ye Jianying, Luo Ruiqing. Check: the day.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 26. Made public: [[w.yao-san-ci-da-nan]], 292–293 (1994; marking not seen; cited by [[w.macfarquhar-maos-last-revolution]], 26 n.55a). To check: [[w.yao-san-ci-da-nan]], 292–293 (cited by [[w.macfarquhar-maos-last-revolution]], 26 n.55a); [[w.nianyi-da-dongluande-niandai-revised]], 94 (cited by [[w.macfarquhar-maos-last-revolution]], 26 n.55b). See [[cal.1965-12-08.china-leadership]]. Names: Ye Jianying, Luo Ruiqing. Check: the day.'
     src:
       c: cc5cd7e3
       rows:
@@ -1961,7 +1997,7 @@ entries:
     date: 1966-01
     thread: china-hai-rui
     c: The Propaganda Department holds back two harsh pieces on Wu Han's play by Guan Feng and Qi Benyu, then of *Red Flag*.{1} Mao later counts them among the young leftists suppressed.{2}
-    n: '[[w.macfarquhar-maos-last-revolution]], 28–29; [[w.pu-weihua-zalan-jiu-shijie]], 55 (Xu Liqun, not daring to publish the "crux" pieces at once, Fang Qiu''s, Qi Benyu''s on *Hai Rui scolds the emperor* and *Hai Rui baguan*, Guan Feng''s with Lin Jie, and Guan Feng''s on moral inheritance, has excerpts made and sends them to the Five-Man Group for instructions, with a letter to Peng Zhen, Lu Dingyi, Kang Sheng and Wu Lengxi; Guan Feng had refused to cut his likening of Wu Han to Chiang Kai-shek''s New Life Movement, and the Department sent up his earlier essay on moral inheritance, signed He Ming 何明). Made public: 2006. To check: [[w.xin-ban-guangming-ribao-shinian]], 245–247 (cited by [[w.macfarquhar-maos-last-revolution]], 29 n.64). Names: Mao Zedong, Wu Han, Guan Feng, Qi Benyu. Check: the day.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 28–29; [[w.pu-weihua-zalan-jiu-shijie]], 55 (Xu Liqun, not daring to publish the "crux" pieces at once, Fang Qiu''s, Qi Benyu''s on *Hai Rui scolds the emperor* and *Hai Rui baguan*, Guan Feng''s with Lin Jie, and Guan Feng''s on moral inheritance, has excerpts made and sends them to the Five-Man Group for instructions, with a letter to Peng Zhen, Lu Dingyi, Kang Sheng and Wu Lengxi; Guan Feng had refused to cut his likening of Wu Han to Chiang Kai-shek''s New Life Movement, and the Department sent up his earlier essay on moral inheritance, signed He Ming 何明). Made public: [[w.xin-ban-guangming-ribao-shinian]], 245–247 (1994; marking not seen; cited by [[w.macfarquhar-maos-last-revolution]], 29 n.64). To check: [[w.xin-ban-guangming-ribao-shinian]], 245–247 (cited by [[w.macfarquhar-maos-last-revolution]], 29 n.64). Names: Mao Zedong, Wu Han, Guan Feng, Qi Benyu. Check: the day.'
     src:
       c: c5c09af9
       rows:
@@ -1974,7 +2010,7 @@ entries:
     at: before 1966-01
     thread: china-luo-ruiqing
     c: 'Ye Qun finds out who wrote the anonymous letters to her: Yan Weibing, the wife of Lu Dingyi. She decides to make a case of it.'
-    n: '[[w.macfarquhar-maos-last-revolution]], 35. Made public: 2006. To check: [[w.xingxing-sese-de-anjian]], 18–33 (cited by [[w.macfarquhar-maos-last-revolution]], 35 n.15). See [[cal.1960.china-leadership-3]]. Names: Ye Qun, Lu Dingyi. Check: the day; MacFarquhar (35) has it "in early 1966", before Lu''s exile from Peking in March.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 35. Made public: [[w.macfarquhar-maos-last-revolution]], 35 (2006). To check: [[w.xingxing-sese-de-anjian]], 18–33 (a compilation of 1968; cited by [[w.macfarquhar-maos-last-revolution]], 35 n.15, for an earlier chronology of the Yan case, not for this act). See [[cal.1960.china-leadership-3]]. Names: Ye Qun, Lu Dingyi. Check: the day; MacFarquhar (35) has it "in early 1966", before Lu''s exile from Peking in March.'
     src:
       c: 610f1de3
       rows:
@@ -1986,7 +2022,7 @@ entries:
     thread: china-may-sixteenth
     also: [china-four-cleanups, china-army]
     c: Major General Fu Chongbi, a deputy commander of the Peking Military Region and a member of the Capital Work Team, replaces Major General Li Jiayi as commander of the Peking Garrison.
-    n: '[[w.macfarquhar-maos-last-revolution]], 50. Made public: 2006. To check: [[w.zheng-zhongguo-renmin-zhiyuanjun-renwu]], 263–264, 653 (cited by [[w.macfarquhar-maos-last-revolution]], 50 n.81). Check: the day; MacFarquhar (50) has the change "at this point", after the garrison''s reinforcement of June. Names: Fu Chongbi.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 50. Made public: [[w.zheng-zhongguo-renmin-zhiyuanjun-renwu]], 263–264, 653 (1992; marking not seen; cited by [[w.macfarquhar-maos-last-revolution]], 50 n.81). To check: [[w.zheng-zhongguo-renmin-zhiyuanjun-renwu]], 263–264, 653 (cited by [[w.macfarquhar-maos-last-revolution]], 50 n.81). Check: the day; MacFarquhar (50) has the change "at this point", after the garrison''s reinforcement of June. Names: Fu Chongbi.'
     src:
       c: 58305c50
       rows:
@@ -2013,7 +2049,7 @@ entries:
     thread: china-red-guards
     also: [china-may-sixteenth]
     c: 'Wang Dongxing, Yang Shangkun''s successor, carries out a major shakeup of the CC''s General Office: staff with possible links to Yang removed from the part of Zhongnanhai where Mao and his colleagues live.'
-    n: '[[w.macfarquhar-maos-last-revolution]], 51. Made public: 2006. To check: Dongtai (Current Intelligence), no. 74, June 13, 1967, 1 (cited by [[w.macfarquhar-maos-last-revolution]], 51 n.90a); [[w.wuchanjieji-wenhua-dageming-ziliao-1967]], I, 329 (cited by [[w.macfarquhar-maos-last-revolution]], 51 n.90b). Names: Mao Zedong, Wang Dongxing, Yang Shangkun. Check: the day; before Mao''s return to Zhongnanhai, by Zhou Enlai''s account of June 1967.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 51. Made public: [[w.macfarquhar-maos-last-revolution]], 51 (2006). Circulated in China: *Dongtai* (Current Intelligence), no. 74, June 13, 1967, 1 (a Red Guard newsletter of Tsinghua University''s Jinggangshan group; cited by [[w.macfarquhar-maos-last-revolution]], 51 n.90a); [[w.wuchanjieji-wenhua-dageming-ziliao-1967]], I, 329 (a Red Guard compilation, June 1967; cited by n.90b). To check: Dongtai (Current Intelligence), no. 74, June 13, 1967, 1 (cited by [[w.macfarquhar-maos-last-revolution]], 51 n.90a); [[w.wuchanjieji-wenhua-dageming-ziliao-1967]], I, 329 (cited by [[w.macfarquhar-maos-last-revolution]], 51 n.90b). Names: Mao Zedong, Wang Dongxing, Yang Shangkun. Check: the day; before Mao''s return to Zhongnanhai, by Zhou Enlai''s account of June 1967.'
     src:
       c: 88b1e173
       rows:
@@ -2038,7 +2074,7 @@ entries:
     date: '1966'
     thread: china-luo-ruiqing
     c: Luo Ruiqing's wife, a PLA officer, is imprisoned.
-    n: '[[w.macfarquhar-maos-last-revolution]], 42. Made public: 2006. To check: [[w.qingquan-yuanan-bu-ping-ju]], 26 (cited by [[w.macfarquhar-maos-last-revolution]], 42 n.46). Names: Luo Ruiqing. Check: the day; MacFarquhar (42) has it "before the end of the year".'
+    n: '[[w.macfarquhar-maos-last-revolution]], 42. Made public: [[w.macfarquhar-maos-last-revolution]], 42 (2006). To check: [[w.yao-luo-ruiqing]], 65 (cited by [[w.macfarquhar-maos-last-revolution]], 42 n.45, for her standing in for Luo at the rallies); [[w.qingquan-yuanan-bu-ping-ju]], 26 (cited by [[w.macfarquhar-maos-last-revolution]], 42 n.46, for Lu Dingyi''s wife, not for this). Names: Luo Ruiqing. Check: the day; MacFarquhar (42) has it "before the end of the year". Check: whether [[w.yao-luo-ruiqing]], 65 (1991; marking not seen) prints her imprisonment; if so, Made public: 1991.'
     src:
       c: 7bc9cd9c
       rows:
@@ -2186,9 +2222,10 @@ entries:
   - id: cal.1966.china-leadership-18
     when: '1966'
     date: '1966'
+    place: shanghai
     thread: china-red-guards
     c: 'Shanghai: the Red Guards'' haul turned over to the Bank of China, besides gold and jewelry, comes to US$3.34 million, 3.3 million yuan in other foreign currency, 2.4 million pre-Communist silver dollars and 370 million yuan in cash and bonds.'
-    n: '[[w.macfarquhar-maos-last-revolution]], 117. Made public: 1997. To check: [[w.perry-proletarian-power]], 12 (cited by [[w.macfarquhar-maos-last-revolution]], 117 n.5a); [[w.shaoguang-failure-of-charisma]], 72 (cited by [[w.macfarquhar-maos-last-revolution]], 117 n.5b). Check: the dates; the figures cover only what was turned over to the Bank of China and are probably a small fraction of the total (117 n.5).'
+    n: '[[w.macfarquhar-maos-last-revolution]], 117. Made public: [[w.perry-proletarian-power]], 12 (1997). To check: [[w.perry-proletarian-power]], 12 (cited by [[w.macfarquhar-maos-last-revolution]], 117 n.5a); [[w.shaoguang-failure-of-charisma]], 72 (cited by [[w.macfarquhar-maos-last-revolution]], 117 n.5b, for the Wuhan figures, not for this). Check: the dates; the figures cover only what was turned over to the Bank of China and are probably a small fraction of the total (117 n.5).'
     src:
       c: b5a44bbd
       rows:
@@ -2484,7 +2521,7 @@ entries:
     also: [vietnam-diplomacy]
     c: 'Tito visits Romania, returning Gheorghiu-Dej''s visit of 1963. By Bodnăraş''s account to the Vietnamese, May 7 and 10: Ceaușescu tells him of the delegation going to Vietnam; Tito condemns the American aggression in a speech, the American ambassador upset as he shakes his hand; the communiqué affirms both sides'' solidarity with the Vietnamese people.'
     n: '"[Transcript of Discussions Held On the Occasion of the Visit to the Democratic Republic of Vietnam of the Party and Government Delegation from the Socialist Republic of Romania](https://digitalarchive.umd.edu/document/122568)" (May 20, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, dosar 70/1966, f. 1–146, trans. Larry L. Watts, Wilson Center Digital Archive. 2nd Meeting, May 7: ''We recently received Tito''; Note on the Second Restricted Meeting, May 10. See [[cal.1963.europe-and-the-alliance]]. Names: Tito, Gheorghiu-Dej, Ceaușescu. Check: the days of the visit. Check: the year the document was first printed or posted; the Archive page gives none.'
-    tags: [polity:yugoslavia, polity:romania, name:tito-josip-broz, name:gheorghiu-dej-gheorghe, name:ceausescu-nicolae]
+    tags: [polity:yu, polity:ro, name:tito-josip-broz, name:gheorghiu-dej-gheorghe, name:ceausescu-nicolae]
   - id: cal.1966.soviet-union
     when: 1966, before May
     date: '1966'
@@ -2493,7 +2530,7 @@ entries:
     also: [europe-and-the-alliance, comecon]
     c: Preparing the July meeting at Bucharest, the Warsaw Pact states' deputy foreign and defense ministers meet; proposals come for supranational bodies to coordinate the socialist states' foreign policy and to direct military affairs, and the Romanians refuse them. Niculescu-Mizil's and Bodnăraş's account to the Vietnamese, May 7 and 9.
     n: '"[Transcript of Discussions Held On the Occasion of the Visit to the Democratic Republic of Vietnam of the Party and Government Delegation from the Socialist Republic of Romania](https://digitalarchive.umd.edu/document/122568)" (May 20, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, dosar 70/1966, f. 1–146, trans. Larry L. Watts, Wilson Center Digital Archive. 2nd Meeting, May 7 (Bodnăraş: a Foreign Ministers'' Council, a single command); Note of First Restricted Meeting, May 9 (Niculescu-Mizil: ''Meetings at the level of deputy ministers''). Check: the days and the places. Check: the year the document was first printed or posted; the Archive page gives none.'
-    tags: [ok:fields-place, polity:romania, polity:ussr, vis:from:drv:1966-05-07]
+    tags: [ok:fields-place, polity:ro, polity:ussr, vis:from:drv:1966-05-07]
   - id: cal.1966.china
     when: 1966, before October
     date: '1966'
@@ -2501,8 +2538,8 @@ entries:
     thread: china
     also: [vietnam-diplomacy, comecon]
     c: The Romanians ask the Chinese for an exchange of views on what they mean to raise with the Vietnamese; the Chinese answer coolly that a talk would be neither useful nor opportune, and the Romanians ask only to fly over China. Maurer's account to Phạm Văn Đồng, Oct. 3, and to Kosygin.
-    n: '"[Transcript of Discussions Held by Comrades Ion Gheorghe Maurer and Paul Niculescu-Mizil With the Delegation in The Democratic Republic of Vietnam](https://digitalarchive.umd.edu/document/122581)" (Oct. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, 127/1966, dosar nr. 3345, 31.XII.1966, f. 1–110, trans. Larry L. Watts, Wilson Center Digital Archive. Maurer: ''The response of the Chinese was a little cool''. "[Transcript of Discussions with Representatives of the Chinese People''s Republic and The Communist Party of the Soviet Union on the Return of the Romanian Delegation from Vietnam (Moscow)](https://digitalarchive.umd.edu/document/122584)" (Oct. 5, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, Dosar 129/1966, file 22–32, trans. Larry L. Watts, Wilson Center Digital Archive. Maurer: ''the Chinese comrades said that we have talked enough''. See [[cal.1966-10-01.china]]. Names: Maurer, Phạm Văn Đồng. Check: the days. Check: the year the document was first printed or posted; the Archive page gives none.'
-    tags: [polity:romania, polity:prc, vis:only:romania+prc, vis:from:drv:1966-10-03, name:pham-van-dong]
+    n: '"[Transcript of Discussions Held by Comrades Ion Gheorghe Maurer and Paul Niculescu-Mizil With the Delegation in The Democratic Republic of Vietnam](https://digitalarchive.umd.edu/document/122581)" (Oct. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, 127/1966, dosar nr. 3345, 31.XII.1966, f. 1–110, trans. Larry L. Watts, Wilson Center Digital Archive. Maurer: ''The response of the Chinese was a little cool''. "[Transcript of Discussions with Representatives of the Chinese People''s Republic and The Communist Party of the Soviet Union on the Return of the Romanian Delegation from Vietnam (Moscow)](https://digitalarchive.umd.edu/document/122584)" (Oct. 5, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, Dosar 129/1966, file 22–32, trans. Larry L. Watts, Wilson Center Digital Archive. Maurer: ''the Chinese comrades said that we have talked enough''. Made public: the transcripts, in the Wilson Center Digital Archive (year posted not found; see Check). See [[cal.1966-10-01.china]]. Names: Maurer, Phạm Văn Đồng. Check: the days. Check: the year the document was first printed or posted; the Archive page gives none.'
+    tags: [polity:ro, polity:prc, vis:only:ro+prc, vis:from:drv:1966-10-03, name:pham-van-dong]
   - id: cal.1966.europe-and-the-alliance-2
     when: 1966, before October
     date: '1966'
@@ -2511,7 +2548,7 @@ entries:
     also: [vietnam-diplomacy]
     c: 'Maurer, on a visit to Yugoslavia, talks with Tito and Koča Popović: to aid Vietnam and at the same time foretell negotiations in public is to support Johnson''s policy; Tito asks who does so. Maurer''s account to Phạm Văn Đồng, Oct. 3 and 4.'
     n: '"[Transcript of Discussions Held by Comrades Ion Gheorghe Maurer and Paul Niculescu-Mizil With the Delegation in The Democratic Republic of Vietnam](https://digitalarchive.umd.edu/document/122581)" (Oct. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, 127/1966, dosar nr. 3345, 31.XII.1966, f. 1–110, trans. Larry L. Watts, Wilson Center Digital Archive. Maurer: ''several months ago, on the occasion of a visit there''; and Oct. 4: ''He asked me: "But who is doing this?"''. Names: Maurer, Tito, Popović, Johnson, Phạm Văn Đồng. Check: the days. Check: the year the document was first printed or posted; the Archive page gives none.'
-    tags: [polity:romania, polity:yugoslavia, name:maurer-ion-gheorghe, name:tito-josip-broz, name:popovic-koca, name:johnson-lyndon-b, vis:only:romania+yugoslavia, vis:from:drv:1966-10-03, name:pham-van-dong]
+    tags: [polity:ro, polity:yu, name:maurer-ion-gheorghe, name:tito-josip-broz, name:popovic-koca, name:johnson-lyndon-b, vis:only:ro+yu, vis:from:drv:1966-10-03, name:pham-van-dong]
   - id: cal.1966.europe-and-the-alliance-3
     when: 1966, before October
     date: '1966'
@@ -2521,7 +2558,7 @@ entries:
     also: [vietnam-diplomacy]
     c: Copenhagen. Maurer on a visit to Denmark; in his speech at the banquet he gives, Krag asks why the Vietnamese refuse to talk. Maurer answers him in private, not in public; Krag, by Maurer's account to Phạm Văn Đồng, Oct. 3 and 4, does not spare the Americans, but fears a world war.
     n: '"[Transcript of Discussions Held by Comrades Ion Gheorghe Maurer and Paul Niculescu-Mizil With the Delegation in The Democratic Republic of Vietnam](https://digitalarchive.umd.edu/document/122581)" (Oct. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, 127/1966, dosar nr. 3345, 31.XII.1966, f. 1–110, trans. Larry L. Watts, Wilson Center Digital Archive. Maurer: ''during his speech at the banquet that he offered''. Names: Maurer, Krag, Phạm Văn Đồng. Check: the days. Check: the year the document was first printed or posted; the Archive page gives none.'
-    tags: [polity:romania, polity:denmark, name:maurer-ion-gheorghe, name:krag-jens-otto, name:pham-van-dong]
+    tags: [polity:ro, polity:dk, name:maurer-ion-gheorghe, name:krag-jens-otto, name:pham-van-dong]
   - id: cal.1966.europe-and-the-alliance-turkey
     when: 1966, before October
     date: '1966'
@@ -2530,7 +2567,7 @@ entries:
     also: [vietnam-diplomacy]
     c: 'Maurer talks with Demirel, Turkey''s prime minister, on Vietnam. Demirel: the Americans are tired of the war and see their errors but do not know how to get out; he asks whether the Vietnamese rigidity serves a plan for a world war to hasten Communist takeover. Maurer''s account to Phạm Văn Đồng, Oct. 3.'
     n: '"[Transcript of Discussions Held by Comrades Ion Gheorghe Maurer and Paul Niculescu-Mizil With the Delegation in The Democratic Republic of Vietnam](https://digitalarchive.umd.edu/document/122581)" (Oct. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, 127/1966, dosar nr. 3345, 31.XII.1966, f. 1–110, trans. Larry L. Watts, Wilson Center Digital Archive. Maurer: ''Demirel, for instance, said: "I know the Americans very well and they are tired of this."''; on May 7, 1966, Bodnăraş said Maurer had been invited to Turkey; see [[cal.1966.europe-and-the-alliance-turkey-2]]. Names: Maurer, Demirel, Phạm Văn Đồng. Check: the day and the place. Check: the year the document was first printed or posted; the Archive page gives none.'
-    tags: [polity:romania, polity:turkey, name:maurer-ion-gheorghe, name:demirel-suleyman, vis:only:romania+turkey, vis:from:drv:1966-10-03, name:pham-van-dong]
+    tags: [polity:ro, polity:tr, name:maurer-ion-gheorghe, name:demirel-suleyman, vis:only:ro+tr, vis:from:drv:1966-10-03, name:pham-van-dong]
   - id: cal.1966.vietnam-diplomacy
     when: 1966, before October
     date: '1966'
@@ -2539,7 +2576,7 @@ entries:
     also: [comecon]
     c: Maurer, in Switzerland for medical treatment, breakfasts with the President of the Federal Council and several of his friends; he raises Vietnam, and they answer that the Americans have done no more than reply to North Vietnam's aggressions. Maurer's account to Phạm Văn Đồng, Oct. 3.
     n: '"[Transcript of Discussions Held by Comrades Ion Gheorghe Maurer and Paul Niculescu-Mizil With the Delegation in The Democratic Republic of Vietnam](https://digitalarchive.umd.edu/document/122581)" (Oct. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, 127/1966, dosar nr. 3345, 31.XII.1966, f. 1–110, trans. Larry L. Watts, Wilson Center Digital Archive. Maurer: ''invited to breakfast by the president of the Federal Council''. Names: Maurer, Phạm Văn Đồng. Check: the day and the President''s name. Check: the year the document was first printed or posted; the Archive page gives none.'
-    tags: [polity:romania, polity:switzerland, name:maurer-ion-gheorghe, vis:only:romania+switzerland, vis:from:drv:1966-10-03, name:pham-van-dong]
+    tags: [polity:ro, polity:ch, name:maurer-ion-gheorghe, vis:only:ro+ch, vis:from:drv:1966-10-03, name:pham-van-dong]
   - id: cal.1966.vietnam-diplomacy-2
     when: 1966, before October
     date: '1966'
@@ -2548,7 +2585,7 @@ entries:
     also: [comecon]
     c: Komócsin, for the Hungarian party, writes the RCP proposing that the Romanian, Bulgarian, Czechoslovak, East German, Polish and Soviet parties meet at Budapest to coordinate aid to Vietnam. Niculescu-Mizil's account to Phạm Văn Đồng, Oct. 3.
     n: '"[Transcript of Discussions Held by Comrades Ion Gheorghe Maurer and Paul Niculescu-Mizil With the Delegation in The Democratic Republic of Vietnam](https://digitalarchive.umd.edu/document/122581)" (Oct. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, 127/1966, dosar nr. 3345, 31.XII.1966, f. 1–110, trans. Larry L. Watts, Wilson Center Digital Archive. Niculescu-Mizil: ''The Hungarians wrote us a letter, signed by Zoltan Komocsin''. See [[cal.1966-05-10.vietnam-diplomacy-3]]. Check: the day. Check: the year the document was first printed or posted; the Archive page gives none. Names: Phạm Văn Đồng.'
-    tags: [ok:fields-place, polity:hungary, polity:romania, vis:only:hungary+romania, vis:from:drv:1966-10-03, name:pham-van-dong]
+    tags: [ok:fields-place, polity:hu, polity:ro, vis:only:hu+ro, vis:from:drv:1966-10-03, name:pham-van-dong]
   - id: cal.1966.vietnam-diplomacy-3
     when: 1966, before October
     date: '1966'
@@ -2557,7 +2594,7 @@ entries:
     also: [comecon]
     c: 'The RCP answers the Hungarians by letter: Romania gives and will give aid to Vietnam, but any coordination must start with the Vietnamese and take in all the socialist states that aid them; it sees no such meeting as opportune. Niculescu-Mizil''s account to Phạm Văn Đồng, Oct. 3.'
     n: '"[Transcript of Discussions Held by Comrades Ion Gheorghe Maurer and Paul Niculescu-Mizil With the Delegation in The Democratic Republic of Vietnam](https://digitalarchive.umd.edu/document/122581)" (Oct. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, 127/1966, dosar nr. 3345, 31.XII.1966, f. 1–110, trans. Larry L. Watts, Wilson Center Digital Archive. Niculescu-Mizil: ''We responded to them through a letter''. See [[cal.1966.vietnam-diplomacy-2]]. Check: the day. Check: the year the document was first printed or posted; the Archive page gives none. Names: Phạm Văn Đồng.'
-    tags: [polity:romania, polity:hungary, vis:only:romania+hungary, vis:from:drv:1966-10-03, name:pham-van-dong]
+    tags: [polity:ro, polity:hu, vis:only:ro+hu, vis:from:drv:1966-10-03, name:pham-van-dong]
   - id: cal.1966.vietnam-diplomacy-4
     when: 1966, before October
     date: '1966'
@@ -2567,7 +2604,7 @@ entries:
     also: [comecon]
     c: 'Hanoi. János Péter, Hungary''s foreign minister, comes on the American move expected at the UN: he would have the socialist states submit a counter-resolution, and proposes a conference of foreign ministers to hear the DRV''s view. Phạm Văn Đồng and Nguyễn Duy Trinh talk him out of the counter-resolution, by their account to Maurer, Oct. 3.'
     n: '"[Transcript of Discussions Held by Comrades Ion Gheorghe Maurer and Paul Niculescu-Mizil With the Delegation in The Democratic Republic of Vietnam](https://digitalarchive.umd.edu/document/122581)" (Oct. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, 127/1966, dosar nr. 3345, 31.XII.1966, f. 1–110, trans. Larry L. Watts, Wilson Center Digital Archive. Đồng: Péter ''came especially for this problem''; Trinh: he ''was in agreement with us''. Names: Péter, Phạm Văn Đồng, Nguyễn Duy Trinh. Check: the day. Check: the year the document was first printed or posted; the Archive page gives none.'
-    tags: [polity:hungary, polity:drv, name:peter-janos, name:pham-van-dong, name:nguyen-duy-trinh, vis:only:hungary+drv, vis:from:romania:1966-10-03]
+    tags: [polity:hu, polity:drv, name:peter-janos, name:pham-van-dong, name:nguyen-duy-trinh, vis:only:hu+drv, vis:from:ro:1966-10-03]
   - id: cal.1966.china-leadership-35
     when: 1966, before October
     date: '1966'
@@ -2575,7 +2612,7 @@ entries:
     thread: china-liu
     also: [vietnam-diplomacy]
     c: Liu Shaoqi declares, as Maurer has it, that the Geneva Accords have lost all value. The Chinese, by Phạm Văn Đồng's account to Maurer, Oct. 4, tell the Vietnamese they hold to the Accords and take such liberties for propaganda alone.
-    n: '"[Transcript of Discussions Held by Comrades Ion Gheorghe Maurer and Paul Niculescu-Mizil With the Delegation in The Democratic Republic of Vietnam](https://digitalarchive.umd.edu/document/122581)" (Oct. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, 127/1966, dosar nr. 3345, 31.XII.1966, f. 1–110, trans. Larry L. Watts, Wilson Center Digital Archive. Maurer, Oct. 4: ''the Geneva Accords have lost any value''. Names: Liu Shaoqi, Maurer, Phạm Văn Đồng. Check: the day and Liu''s words.'
+    n: '"[Transcript of Discussions Held by Comrades Ion Gheorghe Maurer and Paul Niculescu-Mizil With the Delegation in The Democratic Republic of Vietnam](https://digitalarchive.umd.edu/document/122581)" (Oct. 3, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, 127/1966, dosar nr. 3345, 31.XII.1966, f. 1–110, trans. Larry L. Watts, Wilson Center Digital Archive. Maurer, Oct. 4: ''the Geneva Accords have lost any value''. Made public: the transcript, in the Wilson Center Digital Archive (year posted not found; see Check). Names: Liu Shaoqi, Maurer, Phạm Văn Đồng. Check: the day and Liu''s words. Check: the year the Archive posted the transcript.'
     tags: [ok:fields-place, polity:prc, name:liu-shaoqi, name:maurer-ion-gheorghe, name:pham-van-dong]
   - id: cal.1966.vietnam-hanoi-4
     when: 1966, before October
@@ -2594,7 +2631,7 @@ entries:
     also: [comecon]
     c: Ceaușescu, visiting the Argeș region, declares in a speech for the DRV's four points and the Front's five, the end of the American aggression and of the bombing of the North, and the withdrawal of American and allied troops, as Zhou has it at the official talks of June 1966.
     n: '"[Transcript of Official Conversations Between the Romanian Delegation led by Nicolae Ceausescu, and the Party and Government Delegation of the Chinese P.R. led by Zhou Enlai on the Occasion of their Visit to Romania](https://digitalarchive.umd.edu/document/122577)" (June 15, 1966), Document 294 in Budura, Relaţiile Româno-Chineze, 1880–1974: Documente (2005), pp. 788–872; ANR, fond C.C. al P.C.R., Secţia Relaţii Externe, dosar 87/1966, f. 12–42; 51–144, trans. Larry L. Watts, Wilson Center Digital Archive. Zhou: ''the recent speech of comrade Ceausescu''; the same position, he says, ''jointly expressed and signed'' with a delegation of the Japanese Communist Party. Made public: 2005 ([[w.relatiile-romano-chineze-1880]], Document 294, 788–872). Names: Ceaușescu, Zhou Enlai. Check: the day and the place of the speech.'
-    tags: [polity:romania, name:ceausescu-nicolae, name:zhou-enlai]
+    tags: [polity:ro, name:ceausescu-nicolae, name:zhou-enlai]
   - id: cal.1966.vietnam-diplomacy-6
     when: 1966, before June
     date: '1966'
@@ -2603,7 +2640,7 @@ entries:
     also: [soviet-union, china]
     c: The Soviets tell the Vietnamese that the war may end in their victory, but that when the victory is celebrated they will no longer exist, by Zhou's account to the Romanian leaders at the official talks of June 1966.
     n: '"[Transcript of Official Conversations Between the Romanian Delegation led by Nicolae Ceausescu, and the Party and Government Delegation of the Chinese P.R. led by Zhou Enlai on the Occasion of their Visit to Romania](https://digitalarchive.umd.edu/document/122577)" (June 15, 1966), Document 294 in Budura, Relaţiile Româno-Chineze, 1880–1974: Documente (2005), pp. 788–872; ANR, fond C.C. al P.C.R., Secţia Relaţii Externe, dosar 87/1966, f. 12–42; 51–144, trans. Larry L. Watts, Wilson Center Digital Archive. Zhou: ''Such words cannot only come from the mouths of enemies''. Made public: 2005 ([[w.relatiile-romano-chineze-1880]], Document 294, 788–872). Names: Zhou Enlai. Check: the day, and a Soviet or Vietnamese record.'
-    tags: [polity:ussr, polity:drv, name:zhou-enlai, vis:only:ussr+drv, vis:from:prc:1966-06-17, vis:from:romania:1966-06-17]
+    tags: [polity:ussr, polity:drv, name:zhou-enlai, vis:only:ussr+drv, vis:from:prc:1966-06-17, vis:from:ro:1966-06-17]
   - id: cal.1966.europe-and-the-alliance-turkey-2
     when: 1966, before May
     date: '1966'
@@ -2611,7 +2648,7 @@ entries:
     thread: comecon
     c: A Turkish parliamentary delegation visits Romania; Maurer is invited to Turkey, by Bodnăraş's account to the Vietnamese, May 7, 1966.
     n: '"[Transcript of Discussions Held On the Occasion of the Visit to the Democratic Republic of Vietnam of the Party and Government Delegation from the Socialist Republic of Romania](https://digitalarchive.umd.edu/document/122568)" (May 20, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, dosar 70/1966, f. 1–146, trans. Larry L. Watts, Wilson Center Digital Archive. 2nd Meeting, May 7, 1966. Bodnăraş: ''Just now we had a visit from a parliamentary delegation from Turkey''. Names: Maurer, Bodnăraş. Check: the days. Check: the year the document was first printed or posted; the Archive page gives none.'
-    tags: [polity:turkey, polity:romania, name:maurer-ion-gheorghe, name:bodnaras-emil]
+    tags: [polity:tr, polity:ro, name:maurer-ion-gheorghe, name:bodnaras-emil]
   - id: cal.1966.china-leadership-36
     when: '1966'
     date: '1966'
@@ -2695,8 +2732,10 @@ entries:
     date: '1966-01-09'
     place: peking
     thread: china-zhou
+    follows:
+      - cal.1966-01-09.china-leadership-3
     c: Peking 北京. Peng Zhen 彭真, with Zhou Enlai 周恩来, Zhu De 朱德, Deng Xiaoping 邓小平 and others, receives those at meetings of the PLA, the public security forces, the ministries of Agriculture, Building Materials, Building, Chemical Industry and Higher Education, and the Jinan forces' Vanguard song and dance troupe.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 460; [[w.liu-jixian-ye-jianying-nianpu]], II, 934 (Jan. 9, 1966; Ye Jianying 叶剑英 with Zhou Enlai 周恩来, Zhu De 朱德, Deng Xiaoping 邓小平 and others at the reception); [[w.zhu-de-nianpu-xinbian]], III, 1946 (Jan. 9, 1966; Zhu De 朱德, with Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真, Li Fuchun 李富春, Li Xiannian 李先念, Tan Zhenlin 谭震林, Lu Dingyi 陆定一, Bo Yibo 薄一波, Ye Jianying 叶剑英 and others, receives all those at the meetings in Peking of the PLA 中国人民解放军, the Chinese People''s Public Security Forces 中国人民公安部队, the Ministries of Agriculture, Building Materials, Building, the Chemical Industry and Higher Education 农业部、建筑材料工业部、建筑工程部、化学工业部、高等教育部, and the Vanguard troupe 前卫文工团 of the Jinan forces 济南部队 come to Peking to perform). The words: 下午 (IV, 460). Names: Peng Zhen, Zhou Enlai, Zhu De, Deng Xiaoping.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 460; [[w.liu-jixian-ye-jianying-nianpu]], II, 934 (Jan. 9, 1966; Ye Jianying 叶剑英 with Zhou Enlai 周恩来, Zhu De 朱德, Deng Xiaoping 邓小平 and others at the reception); [[w.zhu-de-nianpu-xinbian]], III, 1946 (Jan. 9, 1966; Zhu De 朱德, with Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真, Li Fuchun 李富春, Li Xiannian 李先念, Tan Zhenlin 谭震林, Lu Dingyi 陆定一, Bo Yibo 薄一波, Ye Jianying 叶剑英 and others, receives all those at the meetings in Peking of the PLA 中国人民解放军, the Chinese People''s Public Security Forces 中国人民公安部队, the Ministries of Agriculture, Building Materials, Building, the Chemical Industry and Higher Education 农业部、建筑材料工业部、建筑工程部、化学工业部、高等教育部, and the Vanguard troupe 前卫文工团 of the Jinan forces 济南部队 come to Peking to perform). The words: 下午 (IV, 460). The order: after [[cal.1966-01-09.china-leadership-3]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 460, its order on the page). Names: Peng Zhen, Zhou Enlai, Zhu De, Deng Xiaoping.'
     src:
       c: 86bb98e4
       rows:
@@ -2750,7 +2789,7 @@ entries:
     thread: china-may-sixteenth
     also: [china-army]
     c: Qiu Huizuo 邱會作, the four generals' chief target among the army's rebel groups backed by the Cultural Revolution Group, is protected by Lin Biao 林彪, Zhou Enlai 周恩来, Xu Xiangqian 徐向前 and Chen Boda 陈伯达.
-    n: '[[w.teiwes-tragedy-of-lin-biao]], 42 (Lin''s help allegedly delayed to let the pressure build). Made public: 1988 ([[w.nianyi-da-dongluande-niandai]]). To check: [[w.nianyi-da-dongluande-niandai]], 379–380 (cited by [[w.teiwes-tragedy-of-lin-biao]], 42 n.83a); [[w.zhonggong-dangshi-jiaoxue-cankao]], XXV, 250 (cited by [[w.teiwes-tragedy-of-lin-biao]], 42 n.83b); [[w.huang-zheng-zai-lishi-de-danganli]], 31 (cited by [[w.teiwes-tragedy-of-lin-biao]], 42 n.83c). Names: Qiu Huizuo, Lin Biao, Zhou Enlai, Xu Xiangqian, Chen Boda.'
+    n: '[[w.teiwes-tragedy-of-lin-biao]], 42 (Lin''s help allegedly delayed to let the pressure build). Made public: [[w.nianyi-da-dongluande-niandai]], 379–380 (1988; copyright page seen: no 内部 mark). Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao]], XXV, 250 (Oct. 1988, by Teiwes and Sun''s bibliography; cited by [[w.teiwes-tragedy-of-lin-biao]], 42 n.83b). To check: [[w.nianyi-da-dongluande-niandai]], 379–380 (cited by [[w.teiwes-tragedy-of-lin-biao]], 42 n.83a); [[w.zhonggong-dangshi-jiaoxue-cankao]], XXV, 250 (cited by [[w.teiwes-tragedy-of-lin-biao]], 42 n.83b); [[w.huang-zheng-zai-lishi-de-danganli]], 31 (cited by [[w.teiwes-tragedy-of-lin-biao]], 42 n.83c). Names: Qiu Huizuo, Lin Biao, Zhou Enlai, Xu Xiangqian, Chen Boda.'
     src:
       c: 8ac05ce4
       rows:
@@ -2811,7 +2850,7 @@ entries:
     thread: vietnam-hanoi
     also: [china]
     c: The DRV orders its 4,000 students in the PRC home, to keep them out of the Cultural Revolution.
-    n: '[[w.friedman-shadow-cold-war]], 169. To check: Report of Soviet embassy DRV "On Relations between PRC and DRV," September 20, 1967, AVPRF f.079 o.22 papka 60 d.27, 229 (cited by [[w.friedman-shadow-cold-war]], 169 n.93). Check: the date; the text has it "as the Cultural Revolution progressed," by the Soviet Embassy''s report of Sept. 20, 1967 (169 n.93).'
+    n: '[[w.friedman-shadow-cold-war]], 169. Made public: [[w.friedman-shadow-cold-war]], 169 (2015). To check: Report of Soviet embassy DRV "On Relations between PRC and DRV," September 20, 1967, AVPRF f.079 o.22 papka 60 d.27, 229 (cited by [[w.friedman-shadow-cold-war]], 169 n.93). Check: the date; the text has it "as the Cultural Revolution progressed," by the Soviet Embassy''s report of Sept. 20, 1967 (169 n.93).'
     src:
       c: 9470b807
       rows:
@@ -2893,7 +2932,7 @@ entries:
     thread: china-red-guards
     also: [china-may-sixteenth]
     c: Jinan 濟南. In 1966 the city drives 7,400 households, 22,197 people, to the villages, 1.38 per cent of its population.
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 263. To check: 中共山東省委黨史研究室、山東省檔案館編著:《山東「文化大革命」時期大事記(1966年5月-1976年10月)》,2001年3月 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 263 n.46). Check: the day.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 263. Made public: *Shandong "Wenhua dageming" shiqi dashiji (1966.5–1976.10)* (Mar. 2001; marking not seen; cited by [[w.yang-jisheng-tiandi-fanfu]], I, 263 n.46). To check: 中共山東省委黨史研究室、山東省檔案館編著:《山東「文化大革命」時期大事記(1966年5月-1976年10月)》,2001年3月 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 263 n.46). Check: the day.'
     src:
       c: 0a19eafd
       rows:
@@ -3302,7 +3341,7 @@ entries:
     thread: china-red-guards
     also: [china-may-sixteenth]
     c: The Guizhou committee 贵州省委 names Qin Tianzhen 秦天真, director of the provincial culture and education office 贵州省文教办公室, a traitor, criticizes him publicly and holds him in isolation for examination; Xu Jiansheng 徐健生, a secretary of its Secretariat, is drawn in on a charge of "betrayal and surrender."
-    n: '[[w.pu-weihua-zalan-jiu-shijie]], 100.'
+    n: '[[w.pu-weihua-zalan-jiu-shijie]], 100. Made public: the isolation for examination, [[w.pu-weihua-zalan-jiu-shijie]], 100 (2008).'
     src:
       c: 2a7f9106
       rows:
@@ -3551,6 +3590,10 @@ entries:
       rows:
         - 'w.pu-weihua-zalan-jiu-shijie 104–105: all'
         - 'via x.2002.li-danlin-feichang-suiyue-zhong-de-fuqin-li-xuefeng: all'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Xuefeng, writing in his last years, as his daughter Li Danlin printed it (2002) and Pu Weihua gives it: the North China meeting ran from May 23 to July 20; the Bureau kept reporting to the Center, and "two leading comrades of the Center" together talked one by one with Ulanhu and Lin Tie, under criticism, pointing to their "problems" and criticizing their "errors"; the Bureau answers for the meeting''s errors ([[w.pu-weihua-zalan-jiu-shijie]], 105, 106 n.33).'
     tags: [polity:prc, vis:only:prc, name:liu-shaoqi, name:deng-xiaoping, ok:fields-place, name:lin-tie]
   - id: cal.1966.china-leadership-91
     when: 1966, after July 15
@@ -3838,7 +3881,7 @@ entries:
     place: hangzhou
     thread: china-four-cleanups
     c: Hangzhou 杭州. Zhu De 朱德 keeps the Spring Festival with his wife Kang Keqing 康克清, then in the Four Cleanups 四清 at Yanshan county 铅山县, Jiangxi 江西省.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1947. Made public: 2016. Names: Zhu De, Kang Keqing.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1947. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1947 (2016). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Zhu De, Kang Keqing. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     tags: [polity:prc, name:zhu-de, vis:only:prc, name:kang-keqing]
   - id: cal.1966.china-leadership-110
     when: 1966, June–July
@@ -3886,7 +3929,7 @@ entries:
     at: before 1966-08
     thread: china-red-guards
     c: Chen Boda 陈伯达 rounds on Hu Yaobang 胡耀邦 for "false reports of the military situation" over the beating of the work groups. A Red Guard tabloid of the time has it that Hu reported the beating of the Central League School's teachers to Deng Xiaoping 邓小平 at the door of the Great Hall of the People 人民大会堂, Deng told Mao 毛泽东, Jiang Qing 江青 had it checked and found "nothing," and Mao lost his temper at Deng.
-    n: '[[w.pu-weihua-zalan-jiu-shijie]], 180, 180 n.129. Made public: 2002 ([[w.yong-huo-xie-zai]], 74–75). To check: [[w.yong-huo-xie-zai]], 74–75 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 180 n.129b). See [[cal.1966-07.china-leadership-40]]. Names: Chen Boda, Deng Xiaoping, Mao Zedong, Jiang Qing, Hu Yaobang.'
+    n: '[[w.pu-weihua-zalan-jiu-shijie]], 180, 180 n.129. Made public: [[w.yong-huo-xie-zai]], 74–75 (2002; marking not seen; cited by [[w.pu-weihua-zalan-jiu-shijie]], 180 n.129, for the tabloid''s account). Circulated in China: a Red Guard tabloid of the time, unnamed ([[w.pu-weihua-zalan-jiu-shijie]], 180 n.129). To check: [[w.yong-huo-xie-zai]], 74–75 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 180 n.129b). See [[cal.1966-07.china-leadership-40]]. Names: Chen Boda, Deng Xiaoping, Mao Zedong, Jiang Qing, Hu Yaobang. Check: the name of the Red Guard tabloid (180 n.129 does not name it).'
     src:
       c: 5f45a0ea
       rows:

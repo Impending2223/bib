@@ -75,6 +75,18 @@ STYLE
     in Washington or at a convention about a State or a city the line names.
  9. What a place tag names (tag_name), for `./bib patch-check` (patchcheck.py, STYLE 15): a polity's register name, a
     State's name, a city's or place's gazetteer name, a province's on either map.
+10. A nation's old id (ruling 67: the nations' tags moved to ISO 3166-1's codes of 1974, the old names kept as
+    aliases, sources/polities.yaml `aliases`; tools/places/recode.py made the change): read as its polity wherever a
+    tag or a row names it (vis.canon; a patch's `polity:cuba` is `polity:cu`), its words still support its tag
+    (nation_words), a city that bears it is still the nation's (Singapore: STYLE 1), and its page's old address
+    (`places-cuba.html`) is a page that forwards to the new one (`places-cu.html`), the anchor kept (moved).
+11. The places a line names (ruling 88; the owner, Nov. 28, 2026: "can we do this programmatically? ... it certainly
+    shouldn't take 100 million readers given that it's already had 100 million readers"): every gazetteer place an
+    entry's `c` names, as whole words, the longest name first, titles and links not read (named_places), is a place
+    the entry concerns, beside its place field and its tags, with no cap; a name that is also a person's the
+    calendar tags (NAMED_PEOPLE) or shorter than four letters is left to a stored tag. A place with no page of its
+    own (a city of fewer than CITY_MIN entries, a province of Vietnam) is written in the "Places:" sentence as plain
+    text in its tier (STYLE 7; _no_page), whether the line, the place field or a tag gives it.
 """
 import datetime
 import html
@@ -87,7 +99,7 @@ from . import store
 PREFIX = "t-"                    # the anchors of a thread's page (threads STYLE 3): the place pages are thread pages
 PAGE = "places-"
 CITY_MIN = 50                    # a city with this many entries or more has a page (ruling 66)
-FOLD = {"nlf": ("drv", "rvn"), "pathet-lao": ("laos",)}   # a polity on others' pages (STYLE 1)
+FOLD = {"nlf": ("drv", "rvn"), "pathet-lao": ("la",)}   # a polity on others' pages (STYLE 1)
 KINDS = [("nation", "Nations"), ("state", "States"), ("province", "Provinces of China, 1966"), ("city", "Cities")]
 _C = {}
 
@@ -111,7 +123,9 @@ def _cal(series):
 
 
 def _fold(p):
-    """The pages a polity's entries go on: its own, or those FOLD names."""
+    """The pages a polity's entries go on: its own, or those FOLD names (an old id read as its polity's: ruling 67)."""
+    from . import vis
+    p = vis.canon(p)
     return FOLD.get(p, (p,))
 
 
@@ -208,6 +222,61 @@ def named_provinces(text):
     return {pid for pid, pat in _PATS[1] if pat.search(text)}
 
 
+# The gazetteer's names that are also the names of people the calendar tags (STYLE 11; ruling 88): the `name:` tags'
+# surnames and given names held against the gazetteer's names on Nov. 28, 2026, and read by eye. A line's "Scranton"
+# is the governor, its "Eugene" McCarthy. An entry about one of these places needs a stored `city:` tag.
+NAMED_PEOPLE = {
+    "Washington", "Scranton", "Lincoln", "Cleveland", "Houston", "Montgomery", "Lawrence", "Gary", "Eugene",
+    "Clifton", "Manchester", "Salisbury", "Whiting", "Laurel", "Charlotte", "Sydney", "Richmond", "Quincy",
+}
+NAMED_MIN = 4                           # a shorter name is left out (STYLE 11)
+_NAMED = {}
+
+
+def _named_index():
+    """(pattern, {name: gazetteer key}): every gazetteer name (a row's `name`, its dated `names`, its aliases of more
+    than three letters as words) of four letters or more, no State's (a row `kind: state`), no name in NAMED_PEOPLE,
+    the longest first; built once, and again when the gazetteer changes (places.GEN,
+    a patch's own rows: fields._place_index)."""
+    from . import fields, places
+    gen = (places.GEN, tuple(sorted(places.PENDING)), id(places._load()[0]))
+    if _NAMED.get("gen") != gen:
+        rows, idx = places._load()
+        names = {}
+        for r in list(rows) + [r for k, r in places.PENDING.items() if k not in idx and r.get("key")]:
+            if r.get("kind") == "state":
+                continue
+            forms = [r.get("name")] + [n.get("name") for n in store.as_list(r.get("names")) if isinstance(n, dict)]
+            forms += [fields._alias_words(a) for a in store.as_list(r.get("aliases")) if len(str(a)) > 3]
+            for f in forms:
+                f = re.sub(r"^the ", "", str(f or "")).strip()
+                if len(f) < NAMED_MIN or f in NAMED_PEOPLE:
+                    continue
+                names.setdefault(f, r["key"])
+        alts = "|".join(re.escape(a) for a in sorted(names, key=len, reverse=True))
+        rx = re.compile(rf"(?<![\w-])(?:{alts})(?![\w-])") if names else None
+        _NAMED.update(gen=gen, rx=rx, of=names)
+    return _NAMED["rx"], _NAMED["of"]
+
+
+def named_places(text):
+    """[(name, gazetteer key)]: the gazetteer places a line names (STYLE 11), each once, in the order met: whole
+    words, case kept, a hyphenated word whole ("Winston-Salem" is not Salem), the longest name first ("West Berlin"
+    is not also Berlin); a title's words (italics) and links' addresses are not read."""
+    from . import fields
+    rx, of = _named_index()
+    if rx is None or not text:
+        return []
+    s = re.sub(r"\*[^*\n]+\*", " ", fields._strip_markup(str(text)))
+    out, seen = [], set()
+    for m in rx.finditer(s):
+        k = of[m.group(0)]
+        if k not in seen:
+            seen.add(k)
+            out.append((m.group(0), k))
+    return out
+
+
 def where(series, lst, e):
     """What an entry is in (STYLE 2): {"there": {kind: set of slugs}, "tagged": {kind: set of slugs}}, kind one of
     nation, state, province, city; a nation's "tagged" its concern by the register."""
@@ -244,13 +313,35 @@ def where(series, lst, e):
                 tagged["city"].add(r["key"])
                 if str(r.get("st") or "").upper() in codes:
                     tagged["state"].add(str(r["st"]).upper())
-        elif ns == "province" and k in prov:
+        elif ns == "province" and (k in prov or k in _vn_units()):   # a province of Vietnam has no page (STYLE 7)
             tagged["province"].add(k)
     tagged["province"] |= named_provinces(e.get("c") or "")      # the line names it (the owner, Nov. 27, 2026)
+    named = set()
+    for _, k in named_places(e.get("c") or ""):                  # the places the line names (STYLE 11; ruling 88)
+        r = places.get(k)
+        if r is None:
+            continue
+        p = G.get(r["key"])
+        if p and p.get("unit") in prov:
+            tagged["province"].add(p["unit"])
+            if p.get("area"):                                    # a province named as a place: the province
+                continue
+        named.add(r["key"])
+        if str(r.get("st") or "").upper() in codes:
+            tagged["state"].add(str(r["st"]).upper())
+    tagged["city"] |= named
     date = vis.iso(e.get("date")) or "1960-01-01"
     addr = vis.address(lst, e, None, date)[0]
     tagged["nation"] = {q for p in addr if not vis.is_org(p) for q in _fold(p)}
-    return {"there": there, "tagged": tagged}
+    return {"there": there, "tagged": tagged, "named": named}
+
+
+def _vn_units():
+    """{unit id: name}: the provinces of Vietnam of 1966 on the map of Indochina (vnmap.units), which have no page."""
+    if "vn-units" not in _C:
+        from . import vnmap
+        _C["vn-units"] = {k: str(u.get("name") or k) for k, u in vnmap.units().items()}
+    return _C["vn-units"]
 
 
 def gather(series):
@@ -260,7 +351,7 @@ def gather(series):
     key = id(series)
     if _C.get("key") == key:
         return _C["got"]
-    from . import chron, places
+    from . import chron, places, vis
     lst = _cal(series)
     got = {}
     if lst is None:
@@ -278,7 +369,7 @@ def gather(series):
                 a[0].append(e)
                 if slug in w["there"][kind]:
                     a[1].add(e["id"])
-    taken = set(N) | set(P)
+    taken = set(N) | set(P) | {a for a, p in vis.aliases().items() if p in N}   # Singapore by its old id too
     for (kind, slug), (ents, there) in acc.items():
         if kind == "city":
             r = places.get(slug)
@@ -345,7 +436,7 @@ def _map(pl):
     k, s = pl["kind"], pl["slug"]
     if k == "province" or (k == "nation" and s in ("prc", "roc")):
         return cnmap
-    if k == "nation" and s in ("rvn", "drv", "laos", "cambodia"):
+    if k == "nation" and s in ("rvn", "drv", "la", "kh"):
         return vnmap
     if k == "city":
         p = cnmap.gazetteer().get(s)
@@ -462,7 +553,7 @@ def plan(page_html, pl):
 def pages_(series, linker, template, only=None, save=True):
     """(file name, html), one page at a time: every place's page (a split place's index and parts), and a part a
     later plan dropped (pages.yaml `retired`) as a page that forwards. only: these pages' slugs alone (a test, the
-    preview: "laos", "alabama", "shaanxi", "chicago"). save: keep a plan made at the build in .cache (STYLE 4)."""
+    preview: "la", "alabama", "shaanxi", "chicago"). save: keep a plan made at the build in .cache (STYLE 4)."""
     from . import pages, threads
     got = gather(series)
     for pl in got.values():
@@ -492,6 +583,30 @@ def pages_(series, linker, template, only=None, save=True):
             ps = parts(pl["page"]) or pl.get("planned") or [{"from": "", "page": pl["page"]}]
             yield f"{old}.html", pages.stub("Places", pl["page"], {}, old).replace(
                 pages.forward_script({}, old), threads.forward(ps, old))
+    taken = {p["page"] for p in got.values()} | live
+    for old, pl in moved(got).items():               # a nation's page under its old id (STYLE 10)
+        if old in taken or (only and pl["page"][len(PAGE):] not in only):
+            continue
+        ps = parts(pl["page"]) or pl.get("planned") or [{"from": "", "page": pl["page"]}]
+        lead = MOVED_LEAD.format(page=pl["page"], name=esc(pl["name"]))
+        yield f"{old}.html", pages.stub("Places", pl["page"], {}, old, lead=lead).replace(
+            pages.forward_script({}, old), threads.forward(ps, old))
+
+
+MOVED_LEAD = ('The page of {name} is now at <a href="{page}.html">{page}.html</a>, under the nation\'s code. This '
+              'address forwards to it.')
+
+
+def moved(got):
+    """{old page: place}: each nation's page under each of its polity's old ids (sources/polities.yaml `aliases`;
+    ruling 67), so that a link to `places-cuba.html` goes on to `places-cu.html`, its anchor kept."""
+    from . import vis
+    out = {}
+    for a, p in vis.aliases().items():
+        pl = got.get(("nation", p))
+        if pl:
+            out[page_of(a)] = pl
+    return out
 
 
 def retired_of(got, old):
@@ -607,9 +722,11 @@ def line(e, series=None):
     if _C.get("pos_of") is not got:
         _C.update(pos_of=got, pos={k: i for i, k in enumerate(got)})
     pos = _C["pos"]                     # the index's order: the nations as the register lists them, the rest by name
-    keys = [(kind, slug) for kind, _ in KINDS for slug in w["there"][kind] | w["tagged"][kind] if (kind, slug) in pos]
+    keys = {(kind, slug) for kind, _ in KINDS for slug in w["there"][kind] | w["tagged"][kind] if (kind, slug) in pos}
+    plain = _no_page(w, got, keys)                                    # a place with no page: its name, not linked
     here = {("nation", s) for s in w["there"]["nation"]}              # the nations it took place in, before the others
-    out = [got[k] for k in sorted(keys, key=lambda k: _line_order(k, got[k], pos, k in here))]
+    allp = {**plain, **{k: got[k] for k in keys}}
+    out = [allp[k] for k in sorted(allp, key=lambda k: _line_order(k, allp[k], pos, k in here))]
     if not out:
         return ""
     shown = [(pl, LINE_NAME.get((pl["kind"], pl["slug"]), pl["name"])) for pl in out]
@@ -620,8 +737,39 @@ def line(e, series=None):
         shown = [x for pl, n in shown for x in ([(pl, p) for p in uk if p not in listed]
                                                 if (pl["kind"], pl["slug"]) == ("nation", "uk") else [(pl, n)])]
     names = [(pl, f"{n} City" if pl["kind"] == "city" and n in states else n) for pl, n in shown]
-    return "Places: " + ", ".join(f'<a href="{pl["page"]}.html">{esc(n)}</a>' for pl, n in names) + (
-        "" if names[-1][1].endswith(".") else ".")
+    return "Places: " + ", ".join(f'<a href="{pl["page"]}.html">{esc(n)}</a>' if pl["page"] else esc(n)
+                                  for pl, n in names) + ("" if names[-1][1].endswith(".") else ".")
+
+
+def _no_page(w, got, keys):
+    """{(kind, slug): place} for the places an entry took place in, is tagged for or names that have no page of their
+    own (STYLE 7, 11; ruling 88): a city of the gazetteer (by its name there), a province of Vietnam (by the map's);
+    each "page" None. A place shown already under another tier (a city whose key is a nation's or a province's page,
+    Singapore, Peking; a province named as a place) is not written again; keys gains the page it is shown by."""
+    from . import places
+    out = {}
+    for slug in sorted(w["there"]["city"] | w["tagged"]["city"]):
+        if ("city", slug) in got:
+            continue
+        other = next((k for k in (("nation", slug), ("province", slug)) if k in got), None)
+        if other:
+            keys.add(other)
+            continue
+        r = places.get(slug)
+        if r is None or r.get("kind") == "state" or cnmap_area(slug):
+            continue
+        out[("city", slug)] = {"kind": "city", "slug": slug, "name": places.name_on(r, None), "page": None}
+    vn = _vn_units()
+    for slug in sorted(w["there"]["province"] | w["tagged"]["province"]):
+        if ("province", slug) not in got and slug in vn:
+            out[("province", slug)] = {"kind": "province", "slug": slug, "name": vn[slug], "page": None}
+    seen = {LINE_NAME.get(k, got[k]["name"]) for k in keys}
+    for k in list(out):
+        if out[k]["name"] in seen:
+            del out[k]                                                # a name shown already: once
+        else:
+            seen.add(out[k]["name"])
+    return out
 
 
 LINE_AS = {("city", "washington"): "state"}   # the federal district goes with the States (the owner, Nov. 27, 2026)
@@ -673,26 +821,26 @@ NATION_WORDS = {
     "ussr": ["Soviet", "Russian", "Russia", "Moscow", "Kremlin"],
     "prc": ["Chinese", "Peking", "Beijing", "Sino"],
     "uk": ["Britain", "British", "English", "England", "London", "Scottish"],
-    "frg": ["West German", "German", "Bonn", "Federal Republic"], "gdr": ["East German", "German", "DDR", "Pankow"],
+    "de": ["West German", "German", "Bonn", "Federal Republic"], "ddr": ["East German", "German", "DDR", "Pankow"],
     "fr": ["French", "Paris"],
     "drv": ["North Vietnam", "Hanoi", "Vietnam", "Vietnamese"], "rvn": ["South Vietnam", "Saigon", "Vietnam", "Vietnamese"],
     "nlf": ["Front", "Viet Cong", "Liberation"], "pathet-lao": ["Neo Lao"],
     "roc": ["Taiwan", "Formosa", "Nationalist", "Kuomintang", "Chiang", "Taipei", "GRC"],
     "rok": ["South Korea", "Korea", "Korean", "Seoul"], "dprk": ["Korea", "Korean", "Pyongyang"],
     "uar": ["Egypt", "Egyptian", "Cairo", "Nasser", "Syria", "Syrian"],
-    "laos": ["Lao", "Laotian", "Vientiane"], "cambodia": ["Khmer", "Sihanouk", "Phnom Penh"], "thailand": ["Thai"],
-    "cuba": ["Castro", "Havana"], "indonesia": ["Sukarno", "Djakarta", "Jakarta"], "japan": ["Tokyo"], "india": ["Delhi"],
-    "netherlands": ["Dutch", "Holland", "Hague"], "switzerland": ["Swiss", "Geneva", "Bern"],
-    "philippines": ["Filipino", "Philippine", "Manila"], "el-salvador": ["Salvadoran"], "norway": ["Norwegian"],
-    "denmark": ["Danish", "Dane"], "finland": ["Finnish", "Finn"], "poland": ["Polish", "Pole", "Warsaw"],
-    "ireland": ["Irish"], "greece": ["Greek"], "turkey": ["Turkish", "Turk"], "cyprus": ["Cypriot"],
-    "sweden": ["Swedish", "Swede"], "portugal": ["Portuguese"], "iceland": ["Icelandic"],
-    "vatican": ["Pope", "Holy See", "Paul VI", "John XXIII"], "saudi-arabia": ["Saudi"],
-    "yugoslavia": ["Yugoslav", "Tito", "Belgrade"], "czechoslovakia": ["Czechoslovak", "Czech", "Slovak", "Prague"],
-    "afghanistan": ["Afghan"], "congo": ["Congolese", "Leopoldville", "Léopoldville", "Kinshasa"],
-    "congo-brazzaville": ["Brazzaville"], "ivory-coast": ["Ivorian"], "upper-volta": ["Voltaic"],
-    "western-samoa": ["Samoan"], "south-yemen": ["Aden", "Southern Yemen"], "dominican-republic": ["Dominican"],
-    "central-african-republic": ["Central African"], "malaysia": ["Malaya", "Malayan"], "tanzania": ["Tanganyika", "Zanzibar"],
+    "la": ["Lao", "Laotian", "Vientiane"], "kh": ["Khmer", "Sihanouk", "Phnom Penh"], "th": ["Thai"],
+    "cu": ["Castro", "Havana"], "id": ["Sukarno", "Djakarta", "Jakarta"], "jp": ["Tokyo"], "in": ["Delhi"],
+    "nl": ["Dutch", "Holland", "Hague"], "ch": ["Swiss", "Geneva", "Bern"],
+    "ph": ["Filipino", "Philippine", "Manila"], "sv": ["Salvadoran"], "no": ["Norwegian"],
+    "dk": ["Danish", "Dane"], "fi": ["Finnish", "Finn"], "pl": ["Polish", "Pole", "Warsaw"],
+    "ie": ["Irish"], "gr": ["Greek"], "tr": ["Turkish", "Turk"], "cy": ["Cypriot"],
+    "se": ["Swedish", "Swede"], "pt": ["Portuguese"], "is": ["Icelandic"],
+    "va": ["Pope", "Holy See", "Paul VI", "John XXIII"], "sa": ["Saudi"],
+    "yu": ["Yugoslav", "Tito", "Belgrade"], "cs": ["Czechoslovak", "Czech", "Slovak", "Prague"],
+    "af": ["Afghan"], "zr": ["Congolese", "Leopoldville", "Léopoldville", "Kinshasa"],
+    "cg": ["Brazzaville"], "ci": ["Ivorian"], "hv": ["Voltaic"],
+    "ws": ["Samoan"], "yd": ["Aden", "Southern Yemen"], "do": ["Dominican"],
+    "cf": ["Central African"], "my": ["Malaya", "Malayan"], "tz": ["Tanganyika", "Zanzibar"],
 }
 SUFFIX = r"(?:|e|n|an|ian|nian|ean|ese|lese|i|ish|ic|s|ns|ans|ians)(?:'s|’s)?"   # Cuban, Ghanaian, Nepalese, Iraqi
 STATE_WORDS = {"CA": ["Calif."], "KS": ["Kans."], "NE": ["Nebr."], "OR": ["Ore.", "Oreg."], "NM": ["N.Mex.", "N. Mex."],
@@ -712,26 +860,34 @@ def _alts(forms):
     return "|".join(sorted(set(out), key=len, reverse=True))
 
 
+WRITTEN_CODES = {"US", "UK", "FR", "NZ"}   # the two-letter codes the register had before ruling 67, read as words
+
+
 def nation_words(pid):
     """The pattern of the words a line writes for a polity (STYLE 8): its register name, its name without its gloss,
-    its key's words and its code (of five letters or fewer), each with an adjective's suffix and, past four letters,
-    without its last vowel (Bulgaria, Bulgarian); and NATION_WORDS."""
+    its key's and its old ids' words (ruling 67: `cu`, once `cuba`) and its code and old codes (of three to five
+    letters, or WRITTEN_CODES: a new two-letter code, IN, IS, NO, IT, is a common word in capitals), each with an
+    adjective's suffix and, past four letters, without its last vowel (Bulgaria, Bulgarian); and NATION_WORDS."""
     from . import vis
     reg = vis.polities()["polities"]
+    pid = vis.canon(pid)
     key = ("words", pid, id(reg))
     if key not in _C:
         v = reg.get(pid) or {}
+        old = [a for a, p in vis.aliases().items() if p == pid]
         forms = set(NATION_WORDS.get(pid, []))
         name = str(v.get("name") or pid)
-        for f in {name, short_name(name), re.sub(r"\s*\(.*\)", "", name), pid.replace("-", " ")}:
+        for f in {name, short_name(name), re.sub(r"\s*\(.*\)", "", name), pid.replace("-", " ")} | \
+                {a.replace("-", " ") for a in old}:
             f = f.strip()
             if len(f) < 3:
                 continue
             forms.add(f.lower())
             if f[-1] in "aeiouy" and len(f) >= 5:
                 forms.add(f[:-1].lower())
-        if v.get("tag") and len(str(v["tag"])) <= 5:
-            forms.add(str(v["tag"]).upper())
+        for code in [str(v.get("tag") or "")] + [a.upper() for a in old]:
+            if 3 <= len(code) <= 5 or code in WRITTEN_CODES:
+                forms.add(code.upper())
         _C[key] = re.compile(_WORD.format(_alts(forms)))
     return _C[key]
 
@@ -753,6 +909,7 @@ def tag_name(tag):
     from . import congress, vis, vnmap
     ns, _, k = str(tag).partition(":")
     if ns == "polity":
+        k = vis.canon(k)                         # an old id names its polity (ruling 67)
         v = vis.polities()["polities"].get(k)
         return str(v.get("name") or k) + (" (an organization)" if v.get("org") else "") if isinstance(v, dict) else None
     if ns == "state":
@@ -796,7 +953,7 @@ def tag_errors(e):
             fix = k.lower() if k.upper() in sources.STATES else (st_keys.get(k.lower()) or "").lower()
             out.append(f"{g}: not a State's postal code in lower case (state:al; state:dc for D.C.)"
                        + (f"; write state:{fix}" if fix else ""))
-        elif ns == "polity" and reg and k not in reg:
+        elif ns == "polity" and reg and vis.canon(k) not in reg:
             by_tag = {str((v or {}).get("tag") or "").lower(): p for p, v in reg.items()}
             near = by_tag.get(k.lower()) or next(iter(difflib.get_close_matches(k, list(reg), n=1, cutoff=0.75)), None)
             out.append(f"{g}: no such polity in sources/polities.yaml"
@@ -805,7 +962,8 @@ def tag_errors(e):
 
 
 def _nations_of_row(r):
-    return set(_row_polities(r)) | {str(p) for p in store.as_list(r.get("in")) if p and p != "?"}
+    from . import vis
+    return set(_row_polities(r)) | {vis.canon(p) for p in store.as_list(r.get("in")) if p and p != "?"}
 
 
 def support(lst, e, named=True):
@@ -844,7 +1002,7 @@ def support(lst, e, named=True):
         elif ns == "vis":
             m = vis.RULE_RX.match(g)
             if m:
-                nations |= set(m.group(2).split("+"))
+                nations |= {vis.canon(p) for p in m.group(2).split("+")}
     for slug in [e.get("thread")] + store.as_list(e.get("also")):
         if not slug:
             continue
@@ -920,10 +1078,13 @@ def _supported(ns, k, sup, text, rows):
 def _tag_findings(lst, e, tags, reg, places):
     rows = [r for r in (places.get(k) for k in places.keys(e)) if r is not None]
     sup, text, out = None, None, []
+    from . import vis
     for g in tags:
         ns, _, k = g.partition(":")
         if ns not in TAG_RULES or f"ok:{TAG_RULES[ns]}" in tags:
             continue
+        if ns == "polity":
+            k = vis.canon(k)                      # an old id is its polity's (ruling 67)
         if ns == "polity" and (k not in reg or (reg.get(k) or {}).get("org")):
             continue                              # an unknown polity is an error (tag_errors); an organization no nation
         if ns != "polity" and not rows:

@@ -189,8 +189,10 @@ entries:
     when: Apr. 1
     date: '1964-04-01'
     thread: china-zhou
+    follows:
+      - cal.1964-04-01.china-leadership
     c: Zhou receives Han Suyin and talks on the situation in several Asian countries.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 631 (Apr. 1, 1964). Names: Zhou Enlai, Han Suyin.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 631 (Apr. 1, 1964). The order: after [[cal.1964-04-01.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 629, 631). Names: Zhou Enlai, Han Suyin.'
     tags: [name:zhou-enlai, polity:prc, name:han-suyin]
   - id: cal.1964-04-01.china-leadership-3
     when: Apr. 1
@@ -222,7 +224,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 gives a banquet for the Cambodian military delegation led by General Lon Nol.
     n: '[[w.chen-yi-nianpu]], 1020. The words: 中午 (1020). Names: Chen Yi, Lon Nol.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:lon-nol, ok:fields-place]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:lon-nol, ok:fields-place]
     time_range:
       - 1964-04-01T04:00Z
       - 1964-04-01T06:00Z
@@ -233,9 +235,11 @@ entries:
     date: '1964-04-01'
     thread: china-foreign
     also: [indonesia]
+    follows:
+      - cal.1964-04-01.china-leadership-4
     c: Chen Yi 陈毅 toasts at the China–Indonesia Friendship Association's cocktail party for the third anniversary of the treaty of friendship and the cultural agreement, to the Indonesian people's smashing of the "Malaysia" plan.
-    n: '[[w.chen-yi-nianpu]], 1020. The words: 下午 (1020). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 1020. The words: 下午 (1020). The order: after [[cal.1964-04-01.china-leadership-4]], the printed order alone ([[w.chen-yi-nianpu]], 1020, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:id, name:chen-yi, ok:fields-place]
     time_range:
       - 1964-04-01T04:00Z
       - 1964-04-01T10:00Z
@@ -353,7 +357,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 400: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 328: 2'
-    tags: [polity:prc, polity:belgium, name:zhou-enlai]
+    tags: [polity:prc, polity:be, name:zhou-enlai]
     time_range:
       - 1964-04-02T04:00Z
       - 1964-04-02T10:00Z
@@ -427,9 +431,9 @@ entries:
     when: Apr. 2
     date: '1964-04-02'
     thread: china-foreign
-    c: Chen Yi 陈毅 receives *Shali* 沙里 of the Danish *Berlingske Tidende* 《贝林时报》 and answers his questions.
+    c: Chen Yi 陈毅 receives "Shali" 沙里 of the Danish *Berlingske Tidende* 《贝林时报》 and answers his questions.
     n: '[[w.chen-yi-nianpu]], 1020. The words: 晚上 (1020). Names: Chen Yi.'
-    tags: [polity:prc, polity:denmark, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:dk, name:chen-yi, ok:fields-place]
     time_range:
       - 1964-04-02T11:00Z
       - 1964-04-02T14:00Z
@@ -619,6 +623,7 @@ entries:
   - id: cal.1964-04-03.soviet-union
     when: Apr. 3
     date: '1964-04-03'
+    place: moscow
     thread: soviet-union
     also: [china-leadership]
     c: Moscow.{1} The CPSU publishes together Suslov's report to its February plenum, some 80,000 characters in eight parts, the plenum's resolution of Feb. 15, and a *Pravda* editorial.{2} The report charges the Chinese leaders with petty-bourgeois, nationalist and neo-Trotskyist tendencies and with splitting, takes up the test-ban treaty, the Caribbean crisis, the Indian border and the Sino-Soviet trade, and asks a conference of the parties to fix "ways and means" of unity; the resolution calls for a public, decisive rebuff to the Chinese stand and says the CPSU will not leave the line of its Twentieth and Twenty-second Congresses; the editorial gives over 200 anti-Soviet articles in the *Renmin ribao* since Nov. 1963, and Feb. 12 for the letter to the parties.{3}
@@ -663,7 +668,7 @@ entries:
       c: eed79333
       rows:
         - 'w.jianguo-yilai-mao-zedong XVII, 229–230: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:kadar-janos, polity:hungary, name:dobi]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:kadar-janos, polity:hu, name:dobi]
   - id: cal.1964-04-03.china-leadership-5
     when: Apr. 3
     date: '1964-04-03'
@@ -687,8 +692,10 @@ entries:
     time: 1964-04-03T10:30Z
     place: peking
     thread: china-foreign
+    follows:
+      - cal.1964-04-03.soviet-union
     c: Peking 北京, Diaoyutai 钓鱼台, 6:30 p.m. The Foreign Ministry's dinner for the staff who backed the leaders' journeys abroad 慰劳出访后方同志; Zhou Enlai 周恩来 and Chen Yi 陈毅 present; Yang Shangkun 杨尚昆 there.
-    n: '[[w.yang-shangkun-riji]], II, 365 (Apr. 3, 1964). The words: 6时半去钓鱼台参加外交部举办的慰劳出访后方同志宴会，周、陈均出席 (II, 365). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Zhou Enlai, Chen Yi, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 365 (Apr. 3, 1964). The words: 6时半去钓鱼台参加外交部举办的慰劳出访后方同志宴会，周、陈均出席 (II, 365). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-03.soviet-union]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 365, its order on the page). Names: Zhou Enlai, Chen Yi, Yang Shangkun.'
     src:
       c: df95af4a
       rows:
@@ -728,14 +735,14 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 cables Péter János 彼得·亚诺什, Hungary's Foreign Minister, on the nineteenth anniversary of Hungary's liberation.
     n: '[[w.chen-yi-nianpu]], 1020. Names: Chen Yi.'
-    tags: [polity:prc, polity:hungary, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:hu, name:chen-yi, ok:fields-place]
   - id: cal.1964-04-03.china-leadership-9
     when: Apr. 3
     date: '1964-04-03'
     thread: china-foreign
     c: Alex 阿列克斯·拉博伊里, the new Dutch chargé d'affaires, presents his letter of introduction to Chen Yi 陈毅.
     n: '[[w.chen-yi-nianpu]], 1020. The words: 上午 (1020). Names: Chen Yi.'
-    tags: [polity:prc, polity:netherlands, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:nl, name:chen-yi, ok:fields-place]
     time_range:
       - 1964-04-02T22:00Z
       - 1964-04-03T04:00Z
@@ -878,7 +885,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 631–32: ?'
         - 'w.zhou-enlai-waijiao-huodong 400: 1'
         - 'w.chen-yi-nianpu 1020: ?'
-    tags: [name:zhou-enlai, name:souvanna-phouma, polity:prc, polity:laos, vis:only:prc+laos]
+    tags: [name:zhou-enlai, name:souvanna-phouma, polity:prc, polity:la, vis:only:prc+la]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-04.china-leadership-2
     when: Apr. 4
@@ -894,7 +901,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 632: ?'
         - 'w.zhou-enlai-waijiao-huodong 400: 1'
         - 'w.chen-yi-nianpu 1020: ?'
-    tags: [name:zhou-enlai, name:souvanna-phouma, polity:prc, polity:laos]
+    tags: [name:zhou-enlai, name:souvanna-phouma, polity:prc, polity:la]
     time_range:
       - 1964-04-04T11:00Z
       - 1964-04-04T14:00Z
@@ -913,7 +920,7 @@ entries:
       c: 3757403e
       rows:
         - 'w.zhou-enlai-waijiao-huodong 400: all'
-    tags: [polity:prc, polity:congo-brazzaville, name:zhou-enlai]
+    tags: [polity:prc, polity:cg, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-04.china-leadership-4
     when: Apr. 4
@@ -930,7 +937,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 400: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 328: 2'
         - 'w.chen-yi-nianpu 1020: ?'
-    tags: [polity:prc, polity:laos, name:zhou-enlai, name:souvanna-phouma]
+    tags: [polity:prc, polity:la, name:zhou-enlai, name:souvanna-phouma]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-04.china-leadership-5
     when: Apr. 4
@@ -980,7 +987,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 toasts at the reception of Horváth József 郝拉思·尤若夫, the Hungarian Ambassador, for the nineteenth anniversary of Hungary's liberation.
     n: '[[w.chen-yi-nianpu]], 1020. The words: 晚上 (1020). Names: Chen Yi.'
-    tags: [polity:prc, polity:hungary, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:hu, name:chen-yi, ok:fields-place]
     time_range:
       - 1964-04-04T11:00Z
       - 1964-04-04T14:00Z
@@ -1085,7 +1092,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 632: ?'
         - 'w.zhou-enlai-waijiao-huodong 400: 1'
         - 'w.chen-yi-nianpu 1020: ?'
-    tags: [name:zhou-enlai, name:souvanna-phouma, polity:prc, polity:laos, vis:only:prc+laos]
+    tags: [name:zhou-enlai, name:souvanna-phouma, polity:prc, polity:la, vis:only:prc+la]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-05.china-leadership-2
     when: Apr. 5
@@ -1100,7 +1107,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 400: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 589: 2'
-    tags: [polity:prc, polity:laos, name:zhou-enlai, name:liu-shaoqi, name:souvanna-phouma]
+    tags: [polity:prc, polity:la, name:zhou-enlai, name:liu-shaoqi, name:souvanna-phouma]
     time_range:
       - 1964-04-05T04:00Z
       - 1964-04-05T10:00Z
@@ -1119,7 +1126,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 400: all'
         - 'w.chen-yi-nianpu 1020: ?'
-    tags: [polity:prc, polity:laos, name:zhou-enlai, name:souvanna-phouma]
+    tags: [polity:prc, polity:la, name:zhou-enlai, name:souvanna-phouma]
     time_range:
       - 1964-04-05T11:00Z
       - 1964-04-05T14:00Z
@@ -1276,8 +1283,10 @@ entries:
     date: '1964-04-05'
     place: handan
     thread: china-leadership
+    follows:
+      - cal.1964-04-05.china-leadership-12
     c: Zhu De 朱德 reaches Handan 邯郸, Hebei 河北省.{1} He hears the heads of the Handan prefectural committee 中共邯郸地委.{2}
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1905. Made public: 2016. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1905. Made public: 2016. The order: after [[cal.1964-04-05.china-leadership-12]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1905, its order on the page). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, vis:only:prc@2]
   - id: cal.1964-04-06.mississippi
     when: Apr. 6
@@ -1383,7 +1392,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 400: all'
         - 'w.chen-yi-nianpu 1021: ?'
-    tags: [polity:prc, polity:laos, name:zhou-enlai, name:souvanna-phouma]
+    tags: [polity:prc, polity:la, name:zhou-enlai, name:souvanna-phouma]
     time_range:
       - 1964-04-06T11:00Z
       - 1964-04-06T14:00Z
@@ -1412,7 +1421,7 @@ entries:
       c: 297a42f2
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 328: all'
-    tags: [polity:prc, polity:belgium, name:li-xiannian]
+    tags: [polity:prc, polity:be, name:li-xiannian]
   - id: cal.1964-04-06.china
     when: Apr. 6
     date: '1964-04-06'
@@ -1424,7 +1433,7 @@ entries:
       c: 6af26765
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 329: all'
-    tags: [polity:prc, polity:japan]
+    tags: [polity:prc, polity:jp]
   - id: cal.1964-04-06.china-leadership-3
     when: Apr. 6
     date: '1964-04-06'
@@ -1476,7 +1485,7 @@ entries:
     also: [laos]
     c: Chen Yi 陈毅 gives a luncheon for Prince Souvanna Phouma and the Laotian government delegation.
     n: '[[w.chen-yi-nianpu]], 1020–1021. The words: 午宴 (1020–1021). Names: Chen Yi, Souvanna Phouma.'
-    tags: [polity:prc, polity:laos, name:chen-yi, name:souvanna-phouma, ok:fields-place]
+    tags: [polity:prc, polity:la, name:chen-yi, name:souvanna-phouma, ok:fields-place]
     time_range:
       - 1964-04-06T04:00Z
       - 1964-04-06T06:00Z
@@ -1795,7 +1804,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 632: ?'
         - 'w.zhou-enlai-waijiao-huodong 400: 1'
         - 'w.chen-yi-nianpu 1021: ?'
-    tags: [name:zhou-enlai, name:souvanna-phouma, polity:prc, polity:laos]
+    tags: [name:zhou-enlai, name:souvanna-phouma, polity:prc, polity:la]
     time_range:
       - 1964-04-06T22:00Z
       - 1964-04-07T04:00Z
@@ -1835,7 +1844,7 @@ entries:
       c: c1b1e2d9
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 329: all'
-    tags: [polity:prc, polity:tanzania, name:karume-abeid]
+    tags: [polity:prc, polity:tz, name:karume-abeid]
   - id: cal.1964-04-07.china-leadership-3
     when: Apr. 7
     date: '1964-04-07'
@@ -1905,9 +1914,11 @@ entries:
     date: '1964-04-07'
     thread: china-foreign
     also: [comecon]
+    follows:
+      - cal.1964-04-07.china-leadership
     c: Günther Kohrt 君特·柯尔特, the GDR's new Ambassador, calls on Chen Yi 陈毅 about presenting his credentials.
-    n: '[[w.chen-yi-nianpu]], 1021. The words: 上午 (1021). Names: Chen Yi.'
-    tags: [polity:prc, polity:gdr, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 1021. The words: 上午 (1021). The order: after [[cal.1964-04-07.china-leadership]], the printed order alone ([[w.chen-yi-nianpu]], 1021, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:ddr, name:chen-yi, ok:fields-place]
     time_range:
       - 1964-04-06T22:00Z
       - 1964-04-07T04:00Z
@@ -2066,7 +2077,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 632: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 328: 1'
-    tags: [name:zhou-enlai, polity:prc, polity:laos]
+    tags: [name:zhou-enlai, polity:prc, polity:la]
   - id: cal.1964-04-08.china-leadership-2
     when: Apr. 8
     date: '1964-04-08'
@@ -2080,8 +2091,10 @@ entries:
     date: '1964-04-08'
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1964-04-08.china-leadership-2
     c: Zhou wires King Jigme Dorji Wangchuck of Bhutan, condoling the death of Prime Minister Jigme Dorji by assassination.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 632 (Apr. 8, 1964). Names: Zhou Enlai, Jigme Dorji Wangchuck.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 632 (Apr. 8, 1964). The order: after [[cal.1964-04-08.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 632, its order on the page). Names: Zhou Enlai, Jigme Dorji Wangchuck.'
     tags: [name:zhou-enlai, polity:prc, name:jigme-dorji-wangchuck]
   - id: cal.1964-04-08.china-leadership-4
     when: Apr. 8
@@ -2156,7 +2169,7 @@ entries:
     also: [indonesia]
     c: Chen Yi 陈毅 receives the Indonesia–China Friendship Association's delegation led by *A A Halahapu* 阿·阿·哈拉哈普.
     n: '[[w.chen-yi-nianpu]], 1021. The words: 下午 (1021). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:id, name:chen-yi, ok:fields-place]
     time_range:
       - 1964-04-08T04:00Z
       - 1964-04-08T10:00Z
@@ -2457,7 +2470,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 632: ?'
         - 'w.zhou-enlai-waijiao-huodong 401: 1'
         - 'w.yang-shangkun-riji II, 367: ?'
-    tags: [name:zhou-enlai, polity:prc, polity:japan, vis:only:prc+japan, name:hakamada-satomi]
+    tags: [name:zhou-enlai, polity:prc, polity:jp, vis:only:prc+jp, name:hakamada-satomi]
     time_range:
       - 1964-04-09T11:00Z
       - 1964-04-09T14:00Z
@@ -2476,7 +2489,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 401: all'
         - 'w.chen-yi-nianpu 1021: ?'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai, name:chen-yi]
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:chen-yi]
     time_range:
       - 1964-04-09T04:00Z
       - 1964-04-09T10:00Z
@@ -2489,8 +2502,10 @@ entries:
       - yinchuan
       - peking
     thread: china-center
+    follows:
+      - cal.1964-04-09.china-leadership-2
     c: Kang Sheng 康生 telephones Yang Shangkun 杨尚昆 from Yinchuan 银川.
-    n: '[[w.yang-shangkun-riji]], II, 367 (Apr. 9, 1964). The words: 处理文电到2时才睡。康生同志由银川市来电话 (II, 367). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Kang Sheng, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 367 (Apr. 9, 1964). The words: 处理文电到2时才睡。康生同志由银川市来电话 (II, 367). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-09.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 367, its order on the page). Names: Kang Sheng, Yang Shangkun.'
     src:
       c: 613c6e26
       rows:
@@ -2529,7 +2544,7 @@ entries:
     thread: china-foreign
     c: Zhu De 朱德 at the dinner Liu Shaoqi 刘少奇 gives to welcome the delegation of the Japanese Communist Party 日本共产党 under Hakamada Satomi 袴田里见.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1905. The words: 晚宴 (1905). Names: Zhu De, Liu Shaoqi, Hakamada Satomi.'
-    tags: [polity:prc, polity:japan, name:zhu-de, name:liu-shaoqi, name:hakamada-satomi]
+    tags: [polity:prc, polity:jp, name:zhu-de, name:liu-shaoqi, name:hakamada-satomi]
     time_range:
       - 1964-04-09T11:00Z
       - 1964-04-09T14:00Z
@@ -2719,7 +2734,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 401: all'
         - 'w.yang-shangkun-riji II, 367: time'
-    tags: [polity:prc, polity:japan, name:zhou-enlai]
+    tags: [polity:prc, polity:jp, name:zhou-enlai]
     time_range:
       - 1964-04-09T22:00Z
       - 1964-04-10T04:00Z
@@ -2740,7 +2755,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 401: all'
         - 'w.yang-shangkun-riji II, 367: time'
-    tags: [polity:prc, polity:australia, name:zhou-enlai, name:e-f-hill]
+    tags: [polity:prc, polity:au, name:zhou-enlai, name:e-f-hill]
     time_range:
       - 1964-04-09T22:00Z
       - 1964-04-10T04:00Z
@@ -2758,7 +2773,7 @@ entries:
       c: 1bf298ab
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 329: all'
-    tags: [polity:prc, polity:japan]
+    tags: [polity:prc, polity:jp]
   - id: cal.1964-04-10.china-2
     when: Apr. 10
     date: '1964-04-10'
@@ -2773,7 +2788,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 329: all'
         - 'w.chen-yi-nianpu 1021: ?'
-    tags: [polity:prc, polity:indonesia, name:chen-yi]
+    tags: [polity:prc, polity:id, name:chen-yi]
     time_zone: Asia/Jakarta
   - id: cal.1964-04-10.china-leadership-4
     when: Apr. 10
@@ -2789,7 +2804,7 @@ entries:
       c: d4bd1290
       rows:
         - 'w.jianguo-yilai-mao-zedong XVII, 233: all'
-    tags: [polity:prc, name:mao-zedong, polity:japan, vis:only:prc+japan, name:hakamada-satomi]
+    tags: [polity:prc, name:mao-zedong, polity:jp, vis:only:prc+jp, name:hakamada-satomi]
   - id: cal.1964-04-10.china-leadership-5
     when: Apr. 10
     date: '1964-04-10'
@@ -2831,7 +2846,7 @@ entries:
     also: [indonesia]
     c: Jakarta 雅加达. Chen Yi 陈毅 at President Sukarno's reception for all the delegations to the preparatory meeting.
     n: '[[w.chen-yi-nianpu]], 1021. The words: 晚上 (1021). Names: Chen Yi, Sukarno.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, name:sukarno]
+    tags: [polity:prc, polity:id, name:chen-yi, name:sukarno]
     time_range:
       - 1964-04-10T12:00Z
       - 1964-04-10T15:00Z
@@ -2930,7 +2945,7 @@ entries:
     thread: china-bomb
     also: [testing, china-zhou]
     c: 'Zhou chairs the eighth meeting of the Special Commission of the Central Committee. Since the uranium enrichment plant produced highly enriched uranium fit for a bomb on Jan. 14, the key test is solved. Proposes: all preparations for the atomic test by Sept. 10, then wait for the Standing Committee to send its cadres to the site and fix the date; the weather service to forecast exactly; guard against accidents, join revolutionary drive to scientific spirit.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 633 (Apr. 11, 1964); [[w.jian-zhou-enlai]], 516 (Apr. 11: the special commission under Zhou: preparations for the first test done by Sept. 10, "in one test"). Made public: 1997. To check: [[w.li-jue-dangdai-zhongguo-de-hegongye]], 54 (cited by [[w.jian-zhou-enlai]], 516 n.107a); [[w.zhou-enlai-zhuan-1949]], 796 (cited by [[w.jian-zhou-enlai]], 516 n.107b). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 633 (Apr. 11, 1964); [[w.jian-zhou-enlai]], 516 (Apr. 11: the special commission under Zhou: preparations for the first test done by Sept. 10, "in one test"). Made public: [[w.li-jue-dangdai-zhongguo-de-hegongye]], 54 (1987; marking not seen; cited by [[w.jian-zhou-enlai]], 516 n.107a). To check: [[w.li-jue-dangdai-zhongguo-de-hegongye]], 54 (cited by [[w.jian-zhou-enlai]], 516 n.107a); [[w.zhou-enlai-zhuan-1949]], 796 (cited by [[w.jian-zhou-enlai]], 516 n.107b). Names: Zhou Enlai. Check: whether Li Jue, 54, dates the meeting Apr. 11.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1964-04-11.china-leadership-2
     when: Apr. 11
@@ -2953,7 +2968,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 329: all'
         - 'w.chen-yi-nianpu 1021: ?'
-    tags: [polity:prc, polity:indonesia, name:chen-yi]
+    tags: [polity:prc, polity:id, name:chen-yi]
     time_range:
       - 1964-04-11T05:00Z
       - 1964-04-11T11:00Z
@@ -2984,7 +2999,7 @@ entries:
     also: [indonesia]
     c: Jakarta 雅加达. Chen Yi 陈毅 at President Sukarno's state banquet for the heads of the 22 delegations to the preparatory meeting.
     n: '[[w.chen-yi-nianpu]], 1021. The words: 晚上 (1021). Names: Chen Yi, Sukarno.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, name:sukarno]
+    tags: [polity:prc, polity:id, name:chen-yi, name:sukarno]
     time_range:
       - 1964-04-11T12:00Z
       - 1964-04-11T15:00Z
@@ -3043,8 +3058,10 @@ entries:
     date: '1964-04-12'
     thread: china-zhou-foreign
     also: [china-liu, china-foreign]
+    follows:
+      - cal.1964-04-12.china-leadership
     c: Zhou and Liu Shaoqi talk with E. F. Hill, chairman of the Central Committee of the Communist Party of Australia (Marxist-Leninist).{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 634 (Apr. 12, 1964); [[w.zhou-enlai-waijiao-huodong]], 401 (Apr. 12, 1964; 下午, 和刘少奇会见); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 590 (Apr. 12, 1964; Liu, with Zhou Enlai, receives Edward F. Hill, chairman of the Central Committee of the Communist Party of Australia (Marxist-Leninist)); [[w.yang-shangkun-riji]], II, 368 (Apr. 12, 1964; a dinner and talk, 4 to 8 p.m.; Yang there). Made public: 1993. Names: Zhou Enlai, Liu Shaoqi, Hill.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 634 (Apr. 12, 1964); [[w.zhou-enlai-waijiao-huodong]], 401 (Apr. 12, 1964; 下午, 和刘少奇会见); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 590 (Apr. 12, 1964; Liu, with Zhou Enlai, receives Edward F. Hill, chairman of the Central Committee of the Communist Party of Australia (Marxist-Leninist)); [[w.yang-shangkun-riji]], II, 368 (Apr. 12, 1964; a dinner and talk, 4 to 8 p.m.; Yang there). Made public: 1993. The order: after [[cal.1964-04-12.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 633–34, 634). Names: Zhou Enlai, Liu Shaoqi, Hill.'
     src:
       c: 595b3ae0
       rows:
@@ -3052,7 +3069,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 401: 1'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 590: ?'
         - 'w.yang-shangkun-riji II, 368: ?'
-    tags: [name:zhou-enlai, name:liu-shaoqi, polity:prc, polity:australia, vis:only:prc+australia]
+    tags: [name:zhou-enlai, name:liu-shaoqi, polity:prc, polity:au, vis:only:prc+au]
     time_range:
       - 1964-04-12T04:00Z
       - 1964-04-12T10:00Z
@@ -3063,8 +3080,11 @@ entries:
     date: '1964-04-12'
     thread: china-zhou-foreign
     also: [congo]
+    follows:
+      - cal.1964-04-12.china-leadership
+      - cal.1964-04-12.china-leadership-2
     c: Zhou calls those concerned to discuss aid to the Congo.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 634 (Apr. 12, 1964). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 634 (Apr. 12, 1964). Made public: 1997. The order: after [[cal.1964-04-12.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 633–34, 634). The order: after [[cal.1964-04-12.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 634, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1964-04-12.china-leadership-4
     when: Apr. 12
@@ -3095,7 +3115,7 @@ entries:
       c: ddbe0c60
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 329–330: all'
-    tags: [polity:prc, polity:brazil]
+    tags: [polity:prc, polity:br]
   - id: cal.1964-04-12.china-leadership-7
     when: Apr. 12
     date: '1964-04-12'
@@ -3144,7 +3164,7 @@ entries:
     also: [indonesia]
     c: Jakarta 雅加达. Chen Yi 陈毅 calls on President Sukarno.
     n: '[[w.chen-yi-nianpu]], 1021. The words: 上午 (1021). Names: Chen Yi, Sukarno.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, name:sukarno]
+    tags: [polity:prc, polity:id, name:chen-yi, name:sukarno]
     time_range:
       - 1964-04-11T23:00Z
       - 1964-04-12T05:00Z
@@ -3324,7 +3344,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 634: ?'
         - 'w.zhou-enlai-waijiao-huodong 401: 1'
         - 'w.zhou-enlai-waijiao-huodong 402: 1'
-    tags: [name:zhou-enlai, polity:prc, polity:congo-brazzaville, polity:congo, vis:only:prc+congo-brazzaville+congo, name:antoine, name:leonard-mitudidi]
+    tags: [name:zhou-enlai, polity:prc, polity:cg, polity:zr, vis:only:prc+cg+zr, name:antoine, name:leonard-mitudidi]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-13.china-leadership-3
     when: Apr. 13
@@ -3340,7 +3360,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 634: ?'
         - 'w.zhou-enlai-waijiao-huodong 401: 1'
-    tags: [name:zhou-enlai, polity:prc, polity:algeria, name:ben-nabi]
+    tags: [name:zhou-enlai, polity:prc, polity:dz, name:ben-nabi]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-13.china-leadership-4
     when: Apr. 13
@@ -3355,7 +3375,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 634: ?'
         - 'w.zhou-enlai-waijiao-huodong 401–02: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 330: 1'
-    tags: [name:zhou-enlai, polity:prc, polity:japan, name:matsumura-kenzo]
+    tags: [name:zhou-enlai, polity:prc, polity:jp, name:matsumura-kenzo]
     time_range:
       - 1964-04-13T11:00Z
       - 1964-04-13T14:00Z
@@ -3467,7 +3487,7 @@ entries:
     thread: china-foreign
     also: [soviet-union]
     c: Deng Xiaoping 邓小平, with Kang Sheng 康生 and Wu Lengxi 吴冷西, flies to Changsha 长沙.{1} By way of the military airfield at Wugong, they reach Changsha at noon. Peng Zhen takes the rest of the group on to Xi'an.{2}
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 13, 1964); [[w.lengxi-shinian-lunzhan-1956-1966]], 745. The words: 上午 (III, 1809). Made public: 2009 (the nianpu). Check: Wu (745) dates the flight Apr. 12. See [[cal.1964-04-13.china-leadership]]. Names: Deng Xiaoping, Kang Sheng, Wu Lengxi, Peng Zhen.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1809 (Apr. 13, 1964); [[w.lengxi-shinian-lunzhan-1956-1966]], 745. The words: 上午 (III, 1809). Made public: [[w.lengxi-shinian-lunzhan-1956-1966]], 745 (1999; copyright page seen: no 内部 mark), the flight (dated Apr. 12 there); [[w.deng-xiaoping-nianpu-1904]], III, 1809 (2009; copyright page seen: no 内部 mark), the day and the hour. Check: Wu (745) dates the flight Apr. 12. See [[cal.1964-04-13.china-leadership]]. Names: Deng Xiaoping, Kang Sheng, Wu Lengxi, Peng Zhen.'
     src:
       c: bb166084
       rows:
@@ -3500,7 +3520,7 @@ entries:
     also: [indonesia]
     c: Jakarta 雅加达. Chen Yi 陈毅 gives a banquet for the heads and members of the Asian and African delegations to the preparatory meeting for the second Asian–African conference.
     n: '[[w.chen-yi-nianpu]], 1022. See [[cal.1964-04-10.china-2]]. The words: 下午 (1022). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi]
+    tags: [polity:prc, polity:id, name:chen-yi]
     time_range:
       - 1964-04-13T05:00Z
       - 1964-04-13T11:00Z
@@ -3801,7 +3821,7 @@ entries:
       c: f4b9aa4b
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 330: all'
-    tags: [polity:prc, polity:brazil]
+    tags: [polity:prc, polity:br]
   - id: cal.1964-04-14.china-leadership-3
     when: Apr. 14
     date: '1964-04-14'
@@ -3909,8 +3929,10 @@ entries:
     date: '1964-04-14'
     place: peking
     thread: china-foreign
+    follows:
+      - cal.1964-04-14.china-leadership-9
     c: Peking 北京. Zhu De 朱德 receives the members of the delegation of the Central Committee of the Korean Workers' Party 朝鲜劳动党中央代表团.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1905. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1905. The order: after [[cal.1964-04-14.china-leadership-9]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1905, its order on the page). Names: Zhu De.'
     tags: [polity:prc, polity:dprk, name:zhu-de]
   - id: cal.1964-04-15.vietnam-congress
     when: Apr. 15
@@ -4011,8 +4033,10 @@ entries:
     date: '1964-04-15'
     thread: china-zhou
     also: [china-organization]
+    follows:
+      - cal.1964-04-15.china-leadership
     c: 'Zhou, on the All-China Federation of Trade Unions party group''s request on who directs the railway and coal-mine song-and-dance troupes: they may go under the Ministry of Culture, but with a fixed establishment, a system of tours, of life and labor among the workers, of study and training, strict time allotment, no reliance on bursts that hinder steady growth.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 635 (Apr. 15, 1964). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 635 (Apr. 15, 1964). Made public: 1997. The order: after [[cal.1964-04-15.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 634, 635). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1964-04-15.soviet-union
     when: Apr. 15
@@ -4026,7 +4050,7 @@ entries:
       c: a9e5d0db
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 765–767: all'
-    tags: [polity:ussr, polity:prc, polity:poland, name:khrushchev-nikita-s]
+    tags: [polity:ussr, polity:prc, polity:pl, name:khrushchev-nikita-s]
   - id: cal.1964-04-15.china-leadership-3
     when: Apr. 15
     date: '1964-04-15'
@@ -4038,7 +4062,7 @@ entries:
       c: f6e7805e
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 331: all'
-    tags: [polity:prc, polity:algeria, vis:only:prc+algeria, name:mao-zedong]
+    tags: [polity:prc, polity:dz, vis:only:prc+dz, name:mao-zedong]
   - id: cal.1964-04-15.china-leadership-4
     when: Apr. 15
     date: '1964-04-15'
@@ -4111,8 +4135,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [soviet-union]
+    follows:
+      - cal.1964-04-15.china-leadership-15
     c: Peking 北京, Liu Shaoqi's 刘少奇 home, 8 p.m. A meeting on the telegram to Khrushchev, Ke Qingshi's 柯庆施 illness and other matters; Yang Shangkun 杨尚昆 there.
-    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 15, 1964); [[w.zhu-de-nianpu-xinbian]], III, 1905 (Apr. 15, 1964, 8 p.m.; Zhu De 朱德 goes to Liu Shaoqi''s 刘少奇 for a meeting). The words: 晚8时去少奇同志处开会，讨论给赫电、柯病状等问题 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Liu Shaoqi, Ke Qingshi, Yang Shangkun, Khrushchev.'
+    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 15, 1964); [[w.zhu-de-nianpu-xinbian]], III, 1905 (Apr. 15, 1964, 8 p.m.; Zhu De 朱德 goes to Liu Shaoqi''s 刘少奇 for a meeting). The words: 晚8时去少奇同志处开会，讨论给赫电、柯病状等问题 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-15.china-leadership-15]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1905, its order on the page). Names: Liu Shaoqi, Ke Qingshi, Yang Shangkun, Khrushchev.'
     src:
       c: 0abfd133
       rows:
@@ -4126,8 +4152,10 @@ entries:
     thread: china-center
     follows:
       - cal.1964-04-15.china-leadership-7
+      - cal.1964-04-15.china-leadership-11
+      - cal.1964-04-15.china-leadership-5
     c: Yang Shangkun 杨尚昆 reports the meeting's conclusions to Mao 毛泽东 and Deng Xiaoping 邓小平.
-    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 15, 1964). The words: 随即向主席、小平同志处报告了讨论的结果 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Mao Zedong, Deng Xiaoping. Check: how: the diary says only "to Mao''s and Deng''s"; both then in the south.'
+    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 15, 1964). The words: 随即向主席、小平同志处报告了讨论的结果 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-15.china-leadership-11]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 368–369, 369). The order: after [[cal.1964-04-15.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 368, 369). Names: Yang Shangkun, Mao Zedong, Deng Xiaoping. Check: how: the diary says only "to Mao''s and Deng''s"; both then in the south.'
     src:
       c: 99f2fbbe
       rows:
@@ -4140,8 +4168,10 @@ entries:
     thread: china-center
     follows:
       - cal.1964-04-15.china-leadership-8
+      - cal.1964-04-15.china-leadership-11
+      - cal.1964-04-15.china-leadership-5
     c: Peking 北京. The comrades from Shanghai 上海 report to Yang Shangkun 杨尚昆; he gives them the Standing Committee's decision; they fly back to Shanghai the next day.
-    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 15, 1964). The words: 约上海来的同志汇报，传达常委的决定，明天他们即飞回上海 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). See [[cal.1964-04-14.china-leadership-4]]. Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 15, 1964). The words: 约上海来的同志汇报，传达常委的决定，明天他们即飞回上海 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-15.china-leadership-11]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 368–369, 369). The order: after [[cal.1964-04-15.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 368, 369). See [[cal.1964-04-14.china-leadership-4]]. Names: Yang Shangkun.'
     src:
       c: 72b460ec
       rows:
@@ -4154,8 +4184,10 @@ entries:
     thread: china-center
     follows:
       - cal.1964-04-15.china-leadership-9
+      - cal.1964-04-15.china-leadership-11
+      - cal.1964-04-15.china-leadership-5
     c: Peking 北京. Tian Jiaying 田家英, leaving the next day, with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 15, 1964). The words: 田家英同志明天出发，来谈话。2时回家睡 (II, 369). After [[cal.1964-04-15.china-leadership-9|the report of the comrades from Shanghai]]: the diary writes the talk after the 8 p.m. meeting, the report to Mao and Deng and the Shanghai comrades'' report, and before going home at 2 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Tian Jiaying, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 15, 1964). The words: 田家英同志明天出发，来谈话。2时回家睡 (II, 369). After [[cal.1964-04-15.china-leadership-9|the report of the comrades from Shanghai]]: the diary writes the talk after the 8 p.m. meeting, the report to Mao and Deng and the Shanghai comrades'' report, and before going home at 2 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-15.china-leadership-11]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 368–369, 369). The order: after [[cal.1964-04-15.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 368, 369). Names: Tian Jiaying, Yang Shangkun.'
     src:
       c: b7f21415
       rows:
@@ -4191,7 +4223,7 @@ entries:
     also: [indonesia]
     c: Jakarta 雅加达. Chen Yi 陈毅 at the closing session of the preparatory meeting for the second Asian–African conference.
     n: '[[w.chen-yi-nianpu]], 1022. See [[cal.1964-04-10.china-2]]. The words: 下午5时30分 (1022). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi]
+    tags: [polity:prc, polity:id, name:chen-yi]
     time_zone: Asia/Jakarta
   - id: cal.1964-04-15.china-leadership-14
     when: Apr. 15
@@ -4204,8 +4236,10 @@ entries:
     when: Apr. 15
     date: '1964-04-15'
     thread: china-leadership
+    follows:
+      - cal.1964-04-15.china-leadership-14
     c: 'Zhu De 朱德 writes an inscription for the Seventh Ministry of Machine Building 第七机械工业部: "Catch up headlong" 迎头赶上.'
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1905. Made public: 2016. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1905. Made public: 2016. The order: after [[cal.1964-04-15.china-leadership-14]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1905, its order on the page). Names: Zhu De.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc]
   - id: cal.1964-04-16.republican-party-congress
     when: Apr. 16
@@ -4409,7 +4443,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 635: 1'
         - 'w.zhou-enlai-waijiao-huodong 402: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 331–332: 1, 3'
-    tags: [name:mao-zedong, name:zhou-enlai, name:lumumba-patrice, polity:congo-brazzaville, polity:prc, vis:only:prc+congo-brazzaville, name:antoine, name:leonard-mitudidi]
+    tags: [name:mao-zedong, name:zhou-enlai, name:lumumba-patrice, polity:cg, polity:prc, vis:only:prc+cg, name:antoine, name:leonard-mitudidi]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-16.china-leadership-3
     when: Apr. 16
@@ -4423,7 +4457,7 @@ entries:
       c: 239b2b94
       rows:
         - 'w.zhou-enlai-waijiao-huodong 402: all'
-    tags: [polity:prc, polity:congo-brazzaville, name:zhou-enlai]
+    tags: [polity:prc, polity:cg, name:zhou-enlai]
   - id: cal.1964-04-16.china-leadership-4
     when: Apr. 16
     date: '1964-04-16'
@@ -4447,8 +4481,9 @@ entries:
     thread: china-zhou
     follows:
       - cal.1964-04-16.china-leadership-3
+      - cal.1964-04-16.china-leadership-4
     c: Yang Shangkun 杨尚昆 and Zhou Enlai 周恩来, at Changsha 长沙, by telephone.
-    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 16, 1964). The words: 与总理(在长沙)通话 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Zhou Enlai.'
+    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 16, 1964). The words: 与总理(在长沙)通话 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-16.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 369, its order on the page). Names: Yang Shangkun, Zhou Enlai.'
     src:
       c: 484cca8a
       rows:
@@ -4460,8 +4495,9 @@ entries:
     thread: china-center
     follows:
       - cal.1964-04-16.china-leadership-5
+      - cal.1964-04-16.china-leadership-4
     c: Yang Shangkun 杨尚昆 and Chen Pixian 陈丕显 by telephone.
-    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 16, 1964). The words: 与丕显同志通电话 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Chen Pixian.'
+    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 16, 1964). The words: 与丕显同志通电话 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-16.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 369, its order on the page). Names: Yang Shangkun, Chen Pixian.'
     src:
       c: 3d3ca399
       rows:
@@ -4485,7 +4521,7 @@ entries:
     also: [indonesia]
     c: President Sukarno receives Chen Yi 陈毅.
     n: '[[w.chen-yi-nianpu]], 1022. Names: Chen Yi, Sukarno.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, name:sukarno, ok:fields-place]
+    tags: [polity:prc, polity:id, name:chen-yi, name:sukarno, ok:fields-place]
   - id: cal.1964-04-17.mississippi
     when: Apr. 17
     date: '1964-04-17'
@@ -4607,10 +4643,11 @@ entries:
       c: c5c54bf8
       rows:
         - 'w.zhou-enlai-waijiao-huodong 402: all'
-    tags: [polity:prc, polity:congo-brazzaville, name:zhou-enlai]
+    tags: [polity:prc, polity:cg, name:zhou-enlai]
   - id: cal.1964-04-17.china-leadership-2
     when: Apr. 17
     date: '1964-04-17'
+    place: peking
     thread: china-polemic
     also: [soviet-union, china-propaganda]
     c: Peking.{1} The *Renmin ribao* prints in full the telegram of Mao, Liu Shaoqi, Zhu De and Zhou Enlai to Khrushchev on his seventieth birthday, which Xinhua broadcast the evening before.{2}
@@ -4640,8 +4677,10 @@ entries:
     date: '1964-04-17'
     place: peking
     thread: china-center
+    follows:
+      - cal.1964-04-17.china-leadership-2
     c: Peking 北京. Wang Yuming 王愈明 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 17, 1964). The words: 上午王愈明同志来谈话 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Wang Yuming, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 17, 1964). The words: 上午王愈明同志来谈话 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-17.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 369, its order on the page). Names: Wang Yuming, Yang Shangkun.'
     src:
       c: 534ce6ce
       rows:
@@ -4657,8 +4696,10 @@ entries:
     date: '1964-04-17'
     place: peking
     thread: china-economy
+    follows:
+      - cal.1964-04-17.china-leadership-3
     c: Peking 北京. Yang Shangkun 杨尚昆 with Zhou Rongxin 周荣鑫, Zhao Pengfei 赵鹏飞, deputy mayor of Peking (the editors' note), Gao Dengbang 高登榜 and others on the plan for building in Zhongnanhai 中南海.
-    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 17, 1964). The words: 晚间约周荣鑫、赵鹏飞、高登榜等同志谈中南海修建规划 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Zhou Rongxin, Zhao Pengfei, Gao Dengbang.'
+    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 17, 1964). The words: 晚间约周荣鑫、赵鹏飞、高登榜等同志谈中南海修建规划 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-17.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 369, its order on the page). Names: Yang Shangkun, Zhou Rongxin, Zhao Pengfei, Gao Dengbang.'
     src:
       c: 5cdac572
       rows:
@@ -4677,8 +4718,9 @@ entries:
     thread: china-zhou
     follows:
       - cal.1964-04-17.china-leadership
+      - cal.1964-04-17.china-leadership-5
     c: Peking 北京, Liu Shaoqi's 刘少奇, 9 to 10 p.m. Zhou Enlai 周恩来 reports on his journey to Changsha 长沙 and Shanghai 上海; Yang Shangkun 杨尚昆 there.
-    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 17, 1964). The words: 9时到10时在少奇同志处，周汇报去长沙、上海情况 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Liu Shaoqi, Zhou Enlai, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 369 (Apr. 17, 1964). The words: 9时到10时在少奇同志处，周汇报去长沙、上海情况 (II, 369). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-17.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 369, its order on the page). Names: Liu Shaoqi, Zhou Enlai, Yang Shangkun.'
     src:
       c: f6c1bddd
       rows:
@@ -4729,7 +4771,7 @@ entries:
     also: [indonesia]
     c: 'Jakarta 雅加达. Chen Yi 陈毅 leads the delegation home; at the airport a written statement: the preparatory meeting a success, its joint communiqué unanimously adopted, the second conference set for March next year; vigilance against imperialism''s sabotage.'
     n: '[[w.chen-yi-nianpu]], 1022. See [[cal.1964-04-10.china-2]]. The words: 早晨 (1022). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi]
+    tags: [polity:prc, polity:id, name:chen-yi]
     time_range:
       - 1964-04-16T22:00Z
       - 1964-04-17T01:00Z
@@ -4742,7 +4784,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 stops at Rangoon 仰光 on the way home.
     n: '[[w.chen-yi-nianpu]], 1022. The words: 上午 (1022). Names: Chen Yi.'
-    tags: [polity:prc, polity:burma, name:chen-yi]
+    tags: [polity:prc, polity:bu, name:chen-yi]
     time_range:
       - 1964-04-16T23:30Z
       - 1964-04-17T05:30Z
@@ -4755,7 +4797,7 @@ entries:
     thread: china-foreign
     c: Rangoon 仰光. Chen Yi 陈毅 calls on General Ne Win, Chairman of the Revolutionary Council.
     n: '[[w.chen-yi-nianpu]], 1022. The words: 下午 (1022). Names: Chen Yi, Ne Win.'
-    tags: [polity:prc, polity:burma, name:chen-yi, name:ne-win]
+    tags: [polity:prc, polity:bu, name:chen-yi, name:ne-win]
     time_range:
       - 1964-04-17T05:30Z
       - 1964-04-17T11:30Z
@@ -4768,7 +4810,7 @@ entries:
     thread: china-foreign
     c: Rangoon 仰光. General Ne Win and his wife give a banquet for Chen Yi 陈毅.
     n: '[[w.chen-yi-nianpu]], 1022. The words: 晚上 (1022). Names: Chen Yi, Ne Win.'
-    tags: [polity:prc, polity:burma, name:chen-yi, name:ne-win]
+    tags: [polity:prc, polity:bu, name:chen-yi, name:ne-win]
     time_range:
       - 1964-04-17T12:30Z
       - 1964-04-17T15:30Z
@@ -4780,21 +4822,23 @@ entries:
     thread: china-foreign
     c: Zhu De 朱德 meets Matsumura Kenzō 松村谦三, adviser of the Liberal Democratic Party 日本自由民主党 and Diet member, and his party.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1905–1906. Names: Zhu De, Matsumura Kenzō.'
-    tags: [polity:prc, polity:japan, name:zhu-de, name:matsumura-kenzo]
+    tags: [polity:prc, polity:jp, name:zhu-de, name:matsumura-kenzo]
   - id: cal.1964-04-17.china-leadership-14
     when: Apr. 17
     date: '1964-04-17'
     thread: china-foreign
-    c: Zhu De 朱德, with Tan Zhenlin 谭震林, Zhang Zhizhong 张治中 and others, at the reception of the Syrian chargé d'affaires 叙利亚驻中国大使馆临时代办, *Hede* 赫德, for Syria's national day.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1906. Names: Zhu De, Tan Zhenlin, Zhang Zhizhong.'
-    tags: [polity:prc, polity:syria, name:zhu-de, name:tan-zhenlin, name:zhang-zhizhong]
+    follows:
+      - cal.1964-04-17.china-leadership-13
+    c: Zhu De 朱德, with Tan Zhenlin 谭震林, Zhang Zhizhong 张治中 and others, at the reception of the Syrian chargé d'affaires 叙利亚驻中国大使馆临时代办, "Hede" 赫德, for Syria's national day.
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1906. The order: after [[cal.1964-04-17.china-leadership-13]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1905–1906, 1906). Names: Zhu De, Tan Zhenlin, Zhang Zhizhong.'
+    tags: [polity:prc, polity:sy, name:zhu-de, name:tan-zhenlin, name:zhang-zhizhong]
   - id: cal.1964-04-17.china-leadership-15
     when: Apr. 17
     date: '1964-04-17'
     place: suzhou
     thread: china-propaganda
     c: 'Suzhou 苏州. Chen Yun 陈云, by letter to Wu Zongxi 吴宗锡, on raising the new pingtan 评弹 stories: the new long pieces seldom use the Yu tune 俞调 (Yu Xiushan''s 俞秀山, lyrical, for women''s parts), which should be kept; the Chen tune 陈调 (Chen Yuqian''s 陈遇乾, for old men) is used widely and well; turning roles from Peking and Kun opera 京、昆剧 into spoken-drama roles takes time; one or two long pieces first, done well. He asks how the audiences changed with the new stories, what the old players do now, and how the collectively owned troupes divide their income.'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 145. Made public: 1997 ([[w.chen-yun-tongzhi-guanyu-1997]], where the nianpu says it is printed). To check: [[w.chen-yun-tongzhi-guanyu-1997]] (as 《关于新书的提高问题》); [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition, which may print it earlier). Names: Chen Yun.'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 145. Made public: [[w.chen-yun-tongzhi-guanyu-1997]] (1997; marking not seen), where the nianpu says it is printed. To check: [[w.chen-yun-tongzhi-guanyu-1997]] (as 《关于新书的提高问题》); [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition, which may print it earlier). Names: Chen Yun. Check: whether the 1983 first edition prints it (as 《关于新书的提高问题》); if so, Made public: [[w.chen-yun-tongzhi-guanyu]] (1983; marking not seen).'
     tags: [polity:prc, name:chen-yun, vis:only:prc]
   - id: cal.1964-04-18.defense
     when: Apr. 18
@@ -4992,15 +5036,17 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [japan, china-foreign]
+    follows:
+      - cal.1964-04-18.china-leadership
     c: 'Zhou receives Matsumura Kenzō and other Japanese guests.{1} Independence without alliance with the bloc makes a satellite; independence does not shut out cooperation with truly friendly states;{2} China treats friends more warmly and an enemy in kind, but never hostile first. Matsumura need not fear China''s spirit of independence will start a world war with the U.S. Complains Ikeda''s government has said Taiwan''s status is undetermined; told this is not its meaning and a remedy is coming: "we shall see". China favors improving relations by accumulation, working toward diplomatic ties.{3}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 636 (Apr. 18, 1964); [[w.zhou-enlai-waijiao-huodong]], 403 (Apr. 18, 1964; 下午, 人民大会堂福建厅); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 330 (Apr. 12–May 5, 1964; Zhou and Chen Yi receive Matsumura Kenzō and his party; on the policy of independence and self-reliance Zhou says that if one does not firmly carry it out one becomes a satellite and the lackey of imperialism, a dependent state; independence does not exclude cooperation, for no country today can shut itself up and stand alone; true independence does not exclude international cooperation, that is, cooperation among truly friendly countries; China opposes the use of war and nuclear weapons by a few to deceive the world''s peoples and bully the weak; the book dates this to the visit, not to a day). Names: Zhou Enlai, Matsumura Kenzō.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 636 (Apr. 18, 1964); [[w.zhou-enlai-waijiao-huodong]], 403 (Apr. 18, 1964; 下午, 人民大会堂福建厅); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 330 (Apr. 12–May 5, 1964; Zhou and Chen Yi receive Matsumura Kenzō and his party; on the policy of independence and self-reliance Zhou says that if one does not firmly carry it out one becomes a satellite and the lackey of imperialism, a dependent state; independence does not exclude cooperation, for no country today can shut itself up and stand alone; true independence does not exclude international cooperation, that is, cooperation among truly friendly countries; China opposes the use of war and nuclear weapons by a few to deceive the world''s peoples and bully the weak; the book dates this to the visit, not to a day). The order: after [[cal.1964-04-18.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 635, 636; [[w.zhou-enlai-waijiao-huodong]], 402–03, 403). Names: Zhou Enlai, Matsumura Kenzō.'
     src:
       c: 270cd1a2
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 636: ?'
         - 'w.zhou-enlai-waijiao-huodong 403: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 330: 1, 2'
-    tags: [name:zhou-enlai, polity:prc, polity:japan, name:matsumura-kenzo]
+    tags: [name:zhou-enlai, polity:prc, polity:jp, name:matsumura-kenzo]
     time_range:
       - 1964-04-18T04:00Z
       - 1964-04-18T10:00Z
@@ -5117,7 +5163,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 leaves Rangoon 仰光 for Kunming 昆明.
     n: '[[w.chen-yi-nianpu]], 1022. The words: 上午 (1022). Names: Chen Yi.'
-    tags: [polity:prc, polity:burma, name:chen-yi]
+    tags: [polity:prc, polity:bu, name:chen-yi]
     time_range:
       - 1964-04-17T23:30Z
       - 1964-04-18T05:30Z
@@ -5130,7 +5176,7 @@ entries:
     also: [china-economy]
     c: Zhu De 朱德 meets the Kansai economic friendship delegation 关西经济友好访华代表团 under Sugano Watarō 菅野和太郎, Diet member and adviser to the Kansai head office of the Japan Association for the Promotion of International Trade 日本国际贸易促进协会关西本部.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1906. Names: Zhu De, Sugano Watarō.'
-    tags: [polity:prc, polity:japan, name:zhu-de, name:sugano-wataro]
+    tags: [polity:prc, polity:jp, name:zhu-de, name:sugano-wataro]
   - id: cal.1964-04-19.laos
     when: Apr. 19
     date: '1964-04-19'
@@ -5218,7 +5264,7 @@ entries:
       c: 102b2c2a
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 330: all'
-    tags: [polity:prc, polity:japan, name:takasaki-tatsunosuke, name:matsumura-kenzo]
+    tags: [polity:prc, polity:jp, name:takasaki-tatsunosuke, name:matsumura-kenzo]
   - id: cal.1964-04-19.china-leadership-2
     when: Apr. 19
     date: '1964-04-19'
@@ -5239,8 +5285,10 @@ entries:
       - peking
       - shanghai
     thread: china-zhou
+    follows:
+      - cal.1964-04-19.china-leadership-2
     c: Zhou Enlai 周恩来 flies to Shanghai 上海 at 12:30 p.m.
-    n: '[[w.yang-shangkun-riji]], II, 370 (Apr. 19, 1964). The words: 恩来同志于12时半飞上海 (II, 370). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Zhou Enlai.'
+    n: '[[w.yang-shangkun-riji]], II, 370 (Apr. 19, 1964). The words: 恩来同志于12时半飞上海 (II, 370). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-19.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 370, its order in the item). Names: Zhou Enlai.'
     src:
       c: 0500ff4f
       rows:
@@ -5325,8 +5373,10 @@ entries:
     time: 1964-04-19T09:00Z
     thread: china-liu
     also: [laos]
+    follows:
+      - cal.1964-04-19.china-leadership-8
     c: Zhu De 朱德 goes to a meeting at Liu Shaoqi's 刘少奇, at 5 p.m., on Laos 老挝.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1906. The words: 下午五时，到刘少奇处开会，讨论老挝问题 (1906). Made public: 2016. Names: Zhu De, Liu Shaoqi.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1906. The words: 下午五时，到刘少奇处开会，讨论老挝问题 (1906). Made public: 2016. The order: after [[cal.1964-04-19.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1906, its order on the page). Names: Zhu De, Liu Shaoqi.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, name:liu-shaoqi, vis:only:prc]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-20.testing
@@ -5537,20 +5587,22 @@ entries:
       c: d97d0b12
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 332: all'
-    tags: [polity:prc, polity:ceylon, polity:guinea, polity:argentina, polity:chile, name:zhu-de]
+    tags: [polity:prc, polity:lk, polity:gn, polity:ar, polity:cl, name:zhu-de]
   - id: cal.1964-04-20.china
     when: Apr. 20
     date: '1964-04-20'
     place: nairobi
     thread: china
     also: [africa]
+    follows:
+      - cal.1964-04-20.china-leadership-3
     c: China's first ambassador to Kenya, Wang Yutian, presents his credentials to Kenya's Governor-General, Malcolm MacDonald. He reached Nairobi on Apr. 18.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 332 (Apr. 20, 1964). Check: the ambassador is 王雨田 in the book; the Governor-General is 麦克唐纳; no name entry for the ambassador.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 332 (Apr. 20, 1964). Check: the ambassador is 王雨田 in the book; the Governor-General is 麦克唐纳; no name entry for the ambassador. The order: after [[cal.1964-04-20.china-leadership-3]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 332, its order on the page).'
     src:
       c: c1a25d32
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 332: all'
-    tags: [polity:prc, polity:kenya]
+    tags: [polity:prc, polity:ke]
   - id: cal.1964-04-20.china-leadership-5
     when: Apr. 20
     date: '1964-04-20'
@@ -5605,8 +5657,10 @@ entries:
     when: Apr. 20
     date: '1964-04-20'
     thread: china-center
+    follows:
+      - cal.1964-04-20.china-leadership-4
     c: Peng Zhen 彭真 sends Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and Li Fuchun 李富春 eight bulletins of the Peking committee on too many meetings and forms, typical material from its exhibition of Mar. 6 on the "three manys" (meetings, papers, forms), showing how grave bureaucracy and paper-shuffling are.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 328. Made public: 2012. Names: Peng Zhen, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Li Fuchun.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 328. Made public: 2012. The order: after [[cal.1964-04-20.china-leadership-4]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 328, its order on the page). Names: Peng Zhen, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Li Fuchun.'
     src:
       c: cb4aa3df
       rows:
@@ -6082,8 +6136,10 @@ entries:
     time: 1964-04-22T21:00Z
     place: washington
     thread: white-house
+    follows:
+      - cal.1964-04-22.civil-rights-organizations-nyc
     c: The White House, 4 p.m. Mrs. Johnson receives about 200 Daughters of the American Revolution, the State Regents and national officers, the first First Lady's reception for them in eleven years; Mrs. Duncan, the president, brings two pairs of white gloves.
-    n: '[[w.johnson-white-house-diary]], 115–16 (Lady Bird Johnson''s account). Names: Lady Bird Johnson.'
+    n: '[[w.johnson-white-house-diary]], 115–16 (Lady Bird Johnson''s account). The order: after [[cal.1964-04-22.civil-rights-organizations-nyc]], the diary''s order alone ([[w.johnson-white-house-diary]], 115, 115–16, its order on the pages, under the day''s heading). Names: Lady Bird Johnson.'
     tags: [name:johnson-lady-bird]
   - id: cal.1964-04-22.china-leadership-3
     when: Apr. 22
@@ -6107,7 +6163,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 637: ?'
         - 'w.zhou-enlai-waijiao-huodong 403: 1'
         - 'w.zhu-de-nianpu-xinbian III, 1906: ?'
-    tags: [name:zhou-enlai, name:liu-shaoqi, name:zhu-de, polity:prc, polity:bulgaria, name:ganev]
+    tags: [name:zhou-enlai, name:liu-shaoqi, name:zhu-de, polity:prc, polity:bg, name:ganev]
     time_range:
       - 1964-04-22T04:00Z
       - 1964-04-22T10:00Z
@@ -6131,7 +6187,7 @@ entries:
       c: 32121ff4
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 332: all'
-    tags: [polity:prc, polity:laos, polity:us, polity:drv, name:souphanouvong, name:souvanna-phouma]
+    tags: [polity:prc, polity:la, polity:us, polity:drv, name:souphanouvong, name:souvanna-phouma]
   - id: cal.1964-04-22.china-leadership-4
     when: Apr. 22
     date: '1964-04-22'
@@ -6156,15 +6212,17 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 cables Ivan Bashev, Bulgaria's Foreign Minister, his condolences on the death of Dimitar Ganev 迪·加涅夫, Chairman of the Presidium of the National Assembly.
     n: '[[w.chen-yi-nianpu]], 1022. Names: Chen Yi, Bashev.'
-    tags: [polity:prc, polity:bulgaria, name:chen-yi, name:bashev-ivan, ok:fields-place]
+    tags: [polity:prc, polity:bg, name:chen-yi, name:bashev-ivan, ok:fields-place]
   - id: cal.1964-04-22.china-leadership-6
     when: Apr. 22
     date: '1964-04-22'
     place: peking
     thread: china-foreign
+    follows:
+      - cal.1964-04-22.china-leadership
     c: Peking 北京. Zhu De 朱德 meets Djawoto 查禾多, Indonesia's new Ambassador.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1906. Names: Zhu De.'
-    tags: [polity:prc, polity:indonesia, name:zhu-de]
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1906. The order: after [[cal.1964-04-22.china-leadership]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1906, its order on the page). Names: Zhu De.'
+    tags: [polity:prc, polity:id, name:zhu-de]
   - id: cal.1964-04-23.king
     when: Apr. 23
     date: '1964-04-23'
@@ -6310,7 +6368,7 @@ entries:
     thread: soviet-union-leadership
     c: 'The Presidium on buying complete plants in Italy on long-term credit, on Kosygin''s report of his delegation''s visit, Mar. 17–27, for the Soviet exhibition at Genoa: the balance of payments to match; ships to be built at home rather than ordered abroad; "Невероятный бюрократизм в проектировании" (incredible bureaucracy in design) holds up the purchases; whoever alters a bought plant to be tried. Fertilizers and plant protection for 1965–70 adopted, with Kosygin''s addition.'
     n: 'Protocol 140, items IV and V. [[w.prezidium-tsk-kpss-1954]], I, 821–22 (doc. 309, Malin''s notes); III, 644–77 (P 140/IV and V, the drafts, the delegation''s report of Apr. 8, signed by Kosygin, Kostandov, Fedorov, Lebedev, Tarasov and Semichastnov, and Ustinov''s note). Made public: 2003. Names: Kosygin.'
-    tags: [name:kosygin-aleksei, polity:ussr, polity:italy]
+    tags: [name:kosygin-aleksei, polity:ussr, polity:it]
   - id: cal.1964-04-23.china-leadership
     when: Apr. 23
     date: '1964-04-23'
@@ -6326,7 +6384,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 637: ?'
         - 'w.zhou-enlai-waijiao-huodong 403: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 332–333: 1, 3'
-    tags: [name:zhou-enlai, polity:prc, polity:japan, name:sugano-wataro]
+    tags: [name:zhou-enlai, polity:prc, polity:jp, name:sugano-wataro]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-23.china-leadership-2
     when: Apr. 23
@@ -6416,8 +6474,10 @@ entries:
       - peking
       - taiyuan
     thread: china-leadership
+    follows:
+      - cal.1964-04-23.china-leadership-5
     c: Peng Zhen 彭真 leaves Peking 北京 for Taiyuan 太原.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 329. Made public: 2012. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 329. Made public: 2012. The order: after [[cal.1964-04-23.china-leadership-5]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 328–329, 329). Names: Peng Zhen.'
     src:
       c: 3c353bfc
       rows:
@@ -6590,8 +6650,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, latin-america, china-foreign]
+    follows:
+      - cal.1964-04-24.china-leadership
     c: Peking.{1} Zhou Enlai attends the reception given by the Youth League's Central Committee, the National Youth Federation and the National Students' Federation for the Asian, African and Latin American youth and student delegations.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 403 (Apr. 24, 1964); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 333 (Apr. 24, 1964; Zhou receives the youth and student representatives and friends of Korea, Vietnam, Japan, Mali, Senegal, Panama, Bolivia, Colombia, Mexico and other Asian, African and Latin American countries). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 403 (Apr. 24, 1964); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 333 (Apr. 24, 1964; Zhou receives the youth and student representatives and friends of Korea, Vietnam, Japan, Mali, Senegal, Panama, Bolivia, Colombia, Mexico and other Asian, African and Latin American countries). The order: after [[cal.1964-04-24.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 403, its order on the page). Names: Zhou Enlai.'
     src:
       c: dacc5387
       rows:
@@ -6795,7 +6857,7 @@ entries:
       c: a8de9a7b
       rows:
         - 'w.zhou-enlai-waijiao-huodong 403: all'
-    tags: [polity:prc, polity:tanzania, name:zhou-enlai]
+    tags: [polity:prc, polity:tz, name:zhou-enlai]
     time_range:
       - 1964-04-24T22:00Z
       - 1964-04-25T04:00Z
@@ -6819,8 +6881,10 @@ entries:
     time: 1964-04-25T01:00Z
     place: peking
     thread: china-center
+    follows:
+      - cal.1964-04-25.china-leadership-4
     c: Peking 北京, the auditorium of the organs directly under the Center 中直礼堂, 9 a.m. to 12:30 p.m. Yang Shangkun 杨尚昆 reports.
-    n: '[[w.yang-shangkun-riji]], II, 371 (Apr. 25, 1964). The words: 上午9时到12时半在中直礼堂作报告 (II, 371). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). See [[cal.1964-04-24.china-leadership-6]]. Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 371 (Apr. 25, 1964). The words: 上午9时到12时半在中直礼堂作报告 (II, 371). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-25.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 371, its order on the page). See [[cal.1964-04-24.china-leadership-6]]. Names: Yang Shangkun.'
     src:
       c: 4ed87274
       rows:
@@ -6847,7 +6911,7 @@ entries:
     also: [japan]
     c: Chengdu 成都. Chen Yi 陈毅 receives Matsumura Kenzō 松村谦三, adviser of the Liberal Democratic Party and Diet member, and his party, Takeyama Yūtarō 竹山祐太郎 among them; then an informal dinner for them, Matsumura's daughter Kobori Haruko 小堀治子, "Dajiubao Renqing" 大久保任晴, "Shanben Zhongnan" 山本重男 and the seven Japanese journalists with them.
     n: '[[w.chen-yi-nianpu]], 1022. The words: 下午 (1022). Names: Chen Yi, Matsumura Kenzō.'
-    tags: [polity:prc, polity:japan, name:chen-yi, name:matsumura-kenzo]
+    tags: [polity:prc, polity:jp, name:chen-yi, name:matsumura-kenzo]
     time_range:
       - 1964-04-25T04:00Z
       - 1964-04-25T10:00Z
@@ -6861,7 +6925,7 @@ entries:
     also: [japan]
     c: Chengdu 成都. Chen Yi 陈毅 receives the seven Japanese journalists travelling with Matsumura Kenzō 松村谦三.
     n: '[[w.chen-yi-nianpu]], 1022. The words: 晚上 (1022). Names: Chen Yi, Matsumura Kenzō.'
-    tags: [polity:prc, polity:japan, name:chen-yi, name:matsumura-kenzo]
+    tags: [polity:prc, polity:jp, name:chen-yi, name:matsumura-kenzo]
     time_range:
       - 1964-04-25T11:00Z
       - 1964-04-25T14:00Z
@@ -6950,7 +7014,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 403: all'
         - 'w.chen-yi-nianpu 1022: ?'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai, name:chen-yi]
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:chen-yi]
     time_range:
       - 1964-04-26T04:00Z
       - 1964-04-26T06:00Z
@@ -6988,7 +7052,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 333–334: all'
         - 'w.friedman-shadow-cold-war 123: ?'
-    tags: [polity:prc, polity:tanzania]
+    tags: [polity:prc, polity:tz]
   - id: cal.1964-04-26.china-leadership-4
     when: Apr. 26
     date: '1964-04-26'
@@ -7024,8 +7088,10 @@ entries:
     date: '1964-04-26'
     time: 1964-04-26T09:00Z
     thread: china-liu
+    follows:
+      - cal.1964-04-26.china-leadership-5
     c: Zhu De 朱德 goes to a meeting at Liu Shaoqi's 刘少奇, at 5 p.m.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1907. The words: 下午五时，到刘少奇处开会 (1907). Made public: 2016. Names: Zhu De, Liu Shaoqi.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1907. The words: 下午五时，到刘少奇处开会 (1907). Made public: 2016. The order: after [[cal.1964-04-26.china-leadership-5]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1907, its order on the page). Names: Zhu De, Liu Shaoqi.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, name:liu-shaoqi, vis:only:prc]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-27.europe-and-the-alliance
@@ -7156,14 +7222,16 @@ entries:
     also: [china-foreign]
     c: 'Zhou writes Prince Sihanouk thanking Cambodia for its support against the Brazilian coup regime''s illegal arrest and persecution of nine Chinese; admires Cambodia''s justice and friendly concern. (The chronology''s note: nine Chinese trade staff and correspondents arrested Apr. 3, tortured and sentenced to ten years; home Apr. 21, 1965, and received by Liu Shaoqi and Zhou.)'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 638 (Apr. 27, 1964). Names: Zhou Enlai, Sihanouk, Liu Shaoqi.'
-    tags: [name:zhou-enlai, name:norodom-sihanouk, polity:prc, polity:cambodia, name:liu-shaoqi]
+    tags: [name:zhou-enlai, name:norodom-sihanouk, polity:prc, polity:kh, name:liu-shaoqi]
   - id: cal.1964-04-27.china-leadership-2
     when: Apr. 27
     date: '1964-04-27'
     thread: china-zhou
     also: [china-army]
+    follows:
+      - cal.1964-04-27.china-leadership
     c: 'Zhou revises the Central Committee and State Council''s note forwarding Yang Chengwu''s Apr. 10 report on protecting the fisheries. After "a long, hard, complex task" adds: this struggle gives the navy the best chance of real combat training; the navy must show marked results.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 638–39 (Apr. 27, 1964). Made public: 1997. Names: Zhou Enlai, Yang Chengwu.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 638–39 (Apr. 27, 1964). Made public: 1997. The order: after [[cal.1964-04-27.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 638–39, its order on the page). Names: Zhou Enlai, Yang Chengwu.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:yang-chengwu]
   - id: cal.1964-04-27.china-leadership-3
     when: Apr. 27
@@ -7178,15 +7246,18 @@ entries:
       c: 1cae8735
       rows:
         - 'w.zhou-enlai-waijiao-huodong 403: all'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai, vis:only:prc+indonesia]
+    tags: [polity:prc, polity:id, name:zhou-enlai, vis:only:prc+id]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-27.china-leadership-4
     when: Apr. 27
     date: '1964-04-27'
+    place: peking
     thread: china-polemic
     also: [soviet-union]
+    follows:
+      - cal.1964-04-27.china-leadership-5
     c: 'Peking.{1} The *Renmin ribao* begins to print the CPSU''s three documents of Apr. 3: Suslov''s report of 80,000 characters, in five pages, the plenum''s resolution, and the *Pravda* editorial.{2} An editors'' note says the CPSU leaders shout for a stop while setting up a campaign; counts 140 or 150 places of distortion; says China will print every anti-Chinese word of theirs and asks whether they dare print China''s eight commentaries;{3} and that each text will be answered once the Open Letter is.{4} It names Mao as the leaders'' chief target, "ants shaking a tree". Provincial papers print summaries, and Xinhua broadcasts in many languages.{5}'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 754, 767–769 (Apr. 27; the editors'' note, "written on Mao''s opinion"; the plan for the provincial papers and for broadcasts); [[w.jianguo-yilai-mao-zedong]], XVII, 242–243 (Apr. 26, 1964; note 1: the note printed Apr. 27 over Suslov''s report, the plenum''s resolution and *Pravda*''s Apr. 3 editorial, and Apr. 28 over Khrushchev''s latest remarks); [[w.yang-shangkun-riji]], II, 372 (Apr. 27, 1964; Suslov''s report printed in full "today," with an editors'' note); [[w.mao-zedong-zhuan]], V, ch. 71 (Apr. 27, with Mao''s approval, the Renmin ribao prints the CPSU plenum papers in digest, with a note that each anti-Chinese text will be answered after the Open Letter is). To check: the *Renmin ribao*, Apr. 27, 1964 (the three texts and the note); *Renmin ribao* 《人民日报》, Apr. 27, 1964 (editors'' note to the digest of the CPSU documents) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.40). See [[cal.1964-04-26.china-leadership-3]], [[cal.1964-04-03.soviet-union]]. Names: Suslov, Mao Zedong.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 754, 767–769 (Apr. 27; the editors'' note, "written on Mao''s opinion"; the plan for the provincial papers and for broadcasts); [[w.jianguo-yilai-mao-zedong]], XVII, 242–243 (Apr. 26, 1964; note 1: the note printed Apr. 27 over Suslov''s report, the plenum''s resolution and *Pravda*''s Apr. 3 editorial, and Apr. 28 over Khrushchev''s latest remarks); [[w.yang-shangkun-riji]], II, 372 (Apr. 27, 1964; Suslov''s report printed in full "today," with an editors'' note); [[w.mao-zedong-zhuan]], V, ch. 71 (Apr. 27, with Mao''s approval, the Renmin ribao prints the CPSU plenum papers in digest, with a note that each anti-Chinese text will be answered after the Open Letter is). The order: after [[cal.1964-04-27.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 372, its order on the page). To check: the *Renmin ribao*, Apr. 27, 1964 (the three texts and the note); *Renmin ribao* 《人民日报》, Apr. 27, 1964 (editors'' note to the digest of the CPSU documents) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.40). See [[cal.1964-04-26.china-leadership-3]], [[cal.1964-04-03.soviet-union]]. Names: Suslov, Mao Zedong.'
     src:
       c: 756efd5f
       rows:
@@ -7236,7 +7307,7 @@ entries:
     also: [indonesia]
     c: Djawoto 查禾多, Indonesia's new Ambassador, calls on Chen Yi 陈毅.
     n: '[[w.chen-yi-nianpu]], 1022. The words: 上午 (1022). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:id, name:chen-yi, ok:fields-place]
     time_range:
       - 1964-04-26T22:00Z
       - 1964-04-27T04:00Z
@@ -7509,14 +7580,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign, china-economy, comecon]
+    follows:
+      - cal.1964-04-28.china-leadership
     c: 'Zhou receives Albania''s plenipotentiary design-approval experts: wanting industry quickly is well meant but too hasty;{1} Albania has 1.7 million people and that must count; population is the start of every task. A small country should concentrate on the necessary and the most needed: its own raw materials processed, for use and export; the most advanced technique first. Tie industry to farming, herding, forestry and fishing, to sidelines in the villages; use oil and gas fully.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 639 (Apr. 28, 1964); [[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 28, 1964; 下午5时, 中南海西花厅, 阿尔巴尼亚审批设计全权专家组). Made public: 1993. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 639 (Apr. 28, 1964); [[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 28, 1964; 下午5时, 中南海西花厅, 阿尔巴尼亚审批设计全权专家组). Made public: 1993. The order: after [[cal.1964-04-28.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 639, its order in the item). Names: Zhou Enlai.'
     src:
       c: e980ed41
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 639: ?'
         - 'w.zhou-enlai-waijiao-huodong 404: 1'
-    tags: [name:zhou-enlai, polity:prc, polity:albania, vis:only:prc+albania]
+    tags: [name:zhou-enlai, polity:prc, polity:al, vis:only:prc+al]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-28.china-leadership-3
     when: Apr. 28
@@ -7525,8 +7598,10 @@ entries:
     place: peking
     thread: china-afro-asian
     also: [korea, china-zhou-foreign]
+    follows:
+      - cal.1964-04-28.china-leadership
     c: 'Zhou receives the new North Korean ambassador, Pak Se-chang, and Chon Du-hwan, who heads the Academy of Sciences delegation: on a Sino-Korean scientific agreement and preparations for the second Asian-African conference.{1}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 639 (Apr. 28, 1964); [[w.zhou-enlai-waijiao-huodong]], 403 (Apr. 28, 1964; 下午4时, 中南海西花厅, 朝鲜新任驻华大使朴世昌). Made public: 1993. Names: Zhou Enlai, Pak Se-chang, Chon Du-hwan.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 639 (Apr. 28, 1964); [[w.zhou-enlai-waijiao-huodong]], 403 (Apr. 28, 1964; 下午4时, 中南海西花厅, 朝鲜新任驻华大使朴世昌). Made public: 1993. The order: after [[cal.1964-04-28.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 639, its order on the page). Names: Zhou Enlai, Pak Se-chang, Chon Du-hwan.'
     src:
       c: de27775f
       rows:
@@ -7537,6 +7612,7 @@ entries:
   - id: cal.1964-04-28.china-leadership-4
     when: Apr. 28
     date: '1964-04-28'
+    place: peking
     thread: china-polemic
     also: [soviet-union]
     c: Peking. The *Renmin ribao* prints the anti-Chinese passages of twelve speeches Khrushchev made between Apr. 3 and Apr. 18.{1}
@@ -7554,8 +7630,10 @@ entries:
     time: 1964-04-28T08:00Z
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1964-04-28.china-leadership-4
     c: Peking 北京, Peking Hospital 北京医院, 4 p.m. Yang Shangkun 杨尚昆 examined; his teeth treated.
-    n: '[[w.yang-shangkun-riji]], II, 372 (Apr. 28, 1964). The words: 下午4时去北京医院检查身体并治牙 (II, 372). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 372 (Apr. 28, 1964). The words: 下午4时去北京医院检查身体并治牙 (II, 372). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-28.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 372, its order on the page). Names: Yang Shangkun.'
     src:
       c: '49893035'
       rows:
@@ -7608,7 +7686,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives the Japanese jurists' delegation led by Kazahaya Yasoji 风早八十二, with "Weiqi Sheng" 尾崎升 its deputy.
     n: '[[w.chen-yi-nianpu]], 1023. The words: 上午 (1023). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1964-04-27T22:00Z
       - 1964-04-28T04:00Z
@@ -7620,7 +7698,7 @@ entries:
     thread: china-foreign
     c: Zhu De 朱德 meets and gives a banquet for Tadée Siryuyumunsi 塔德·西里乌尤蒙西, Speaker of Burundi's National Assembly 布隆迪国民议会议长, and the Assembly's delegation he leads.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1907. Names: Zhu De.'
-    tags: [polity:prc, polity:burundi, name:zhu-de]
+    tags: [polity:prc, polity:bi, name:zhu-de]
   - id: cal.1964-04-29.opinion
     when: Apr. 29
     date: '1964-04-29'
@@ -7892,14 +7970,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [indonesia, china-foreign]
+    follows:
+      - cal.1964-04-29.china-leadership-2
     c: Peking, the Great Hall of the People, Fujian Hall. Zhou Enlai and his wife receive Maladi, Indonesia's Minister of Sports and head of the Games of the New Emerging Forces federation.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 29, 1964; 下午5时); [[w.chen-yi-nianpu]], 1023 (Apr. 29, 1964, afternoon; Chen Yi with Zhou receives Maladi and his wife and the other Indonesian guests). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 29, 1964; 下午5时); [[w.chen-yi-nianpu]], 1023 (Apr. 29, 1964, afternoon; Chen Yi with Zhou receives Maladi and his wife and the other Indonesian guests). The order: after [[cal.1964-04-29.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 404, its order on the page). Names: Zhou Enlai.'
     src:
       c: 07b9ffe1
       rows:
         - 'w.zhou-enlai-waijiao-huodong 404: all'
         - 'w.chen-yi-nianpu 1023: ?'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai]
+    tags: [polity:prc, polity:id, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1964-04-29.china-leadership-4
     when: Apr. 29
@@ -7907,14 +7987,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [indonesia, china-foreign]
+    follows:
+      - cal.1964-04-29.china-leadership-3
     c: Peking. Zhou Enlai receives the Indonesian science delegation headed by the Minister of Scientific Research, and its whole staff.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 29, 1964); [[w.chen-yi-nianpu]], 1023 (Apr. 29, 1964, afternoon; Chen Yi with Zhou receives the head of the Indonesian science delegation, the Minister of National Research, his wife and the delegation). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 29, 1964); [[w.chen-yi-nianpu]], 1023 (Apr. 29, 1964, afternoon; Chen Yi with Zhou receives the head of the Indonesian science delegation, the Minister of National Research, his wife and the delegation). The order: after [[cal.1964-04-29.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1023, its order on the page). Names: Zhou Enlai.'
     src:
       c: 812ad267
       rows:
         - 'w.zhou-enlai-waijiao-huodong 404: all'
         - 'w.chen-yi-nianpu 1023: ?'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai]
+    tags: [polity:prc, polity:id, name:zhou-enlai]
     time_range:
       - 1964-04-29T04:00Z
       - 1964-04-29T10:00Z
@@ -7927,8 +8009,10 @@ entries:
     place: peking
     thread: china-liu
     also: [china-foreign]
+    follows:
+      - cal.1964-04-29.china-leadership
     c: Peking 北京, 4 to 7 p.m. Liu Shaoqi 刘少奇 talks with E. F. Hill 希尔 and Oke 奥克, of the Communist Party of Australia (Marxist-Leninist) (the editors' note); Yang Shangkun 杨尚昆 there.
-    n: '[[w.yang-shangkun-riji]], II, 372 (Apr. 29, 1964). The words: 下午4时到7时，参加少奇同志与希尔、奥克同志的谈话 (II, 372). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Liu Shaoqi, Hill, Oke, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 372 (Apr. 29, 1964). The words: 下午4时到7时，参加少奇同志与希尔、奥克同志的谈话 (II, 372). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1964-04-29.china-leadership]], the diary''s parts of the day and hours ([[w.yang-shangkun-riji]], II, 372: the Secretariat 上午, 10 to 12:30, in the morning; the talk with Hill and Oke 下午, 4 to 7). Names: Liu Shaoqi, Hill, Oke, Yang Shangkun.'
     src:
       c: 6d840793
       rows:
@@ -7942,15 +8026,17 @@ entries:
     also: [south-asia]
     c: As the China–Pakistan direct air service opens, Chen Yi 陈毅 and Bhutto, Pakistan's Foreign Minister, exchange cables of congratulation, sent on its eve.
     n: '[[w.chen-yi-nianpu]], 1023. Names: Chen Yi, Bhutto.'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, name:bhutto-zulfikar-ali, ok:fields-place]
+    tags: [polity:prc, polity:pk, name:chen-yi, name:bhutto-zulfikar-ali, ok:fields-place]
   - id: cal.1964-04-29.china-leadership-7
     when: Apr. 29
     date: '1964-04-29'
     thread: china-foreign
     also: [comecon]
+    follows:
+      - cal.1964-04-29.china-leadership-6
     c: Czechoslovakia's new Ambassador, *Wacilafu Kerisiteke* 瓦茨拉夫·克日斯特克, calls on Chen Yi 陈毅.
-    n: '[[w.chen-yi-nianpu]], 1023. The words: 上午 (1023). Names: Chen Yi.'
-    tags: [polity:prc, polity:czechoslovakia, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 1023. The words: 上午 (1023). The order: after [[cal.1964-04-29.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 1023, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:cs, name:chen-yi, ok:fields-place]
     time_range:
       - 1964-04-28T22:00Z
       - 1964-04-29T04:00Z
@@ -7961,8 +8047,10 @@ entries:
     date: '1964-04-29'
     thread: china-foreign
     also: [korea]
+    follows:
+      - cal.1964-04-29.china-leadership-7
     c: The DPRK's new Ambassador, Pak Se-chang 朴世昌, calls on Chen Yi 陈毅.
-    n: '[[w.chen-yi-nianpu]], 1023. The words: 上午 (1023). Names: Chen Yi, Pak Se-chang.'
+    n: '[[w.chen-yi-nianpu]], 1023. The words: 上午 (1023). The order: after [[cal.1964-04-29.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 1023, its order on the page). Names: Chen Yi, Pak Se-chang.'
     tags: [polity:prc, polity:dprk, name:chen-yi, ok:fields-place, name:pak-se-chang]
     time_range:
       - 1964-04-28T22:00Z
@@ -8665,8 +8753,10 @@ entries:
     date: '1964-04-30'
     place: winchester-va
     thread: program
+    follows:
+      - cal.1964-04-30.white-house
     c: 'Winchester, Va. Johnson drives to the Shenandoah Apple Blossom Festival for the crowning of Luci Johnson as queen by General LeMay on the steps of the high school: "She''s always been a Queen to me." His telegram to the festival''s officials warns the city of Winchester "is in danger of being taken over by a new monarch."'
-    n: '[[w.johnson-white-house-diary]], 129–30 (Lady Bird Johnson''s account; she saw the photograph and read the telegram). Names: Johnson, Lady Bird Johnson, LeMay.'
+    n: '[[w.johnson-white-house-diary]], 129–30 (Lady Bird Johnson''s account; she saw the photograph and read the telegram). The order: after [[cal.1964-04-30.white-house]], the diary''s order alone ([[w.johnson-white-house-diary]], 128–29, 129–30, under the day''s heading). Names: Johnson, Lady Bird Johnson, LeMay.'
     tags: [name:johnson-lyndon-b, name:johnson-lady-bird, name:lemay-curtis-e]
   - id: cal.1964-04-30.japan-and-korea-far-east
     when: Apr. 30
@@ -8685,8 +8775,9 @@ entries:
     thread: democratic-party
     follows:
       - cal.1964-04-30.japan-and-korea-far-east
+      - cal.1964-04-30.program-2
     c: 'The Sheraton Park, evening. Johnson addresses the Democratic Women''s Conference, 3,000, Margaret Price introducing him; jokes, then women in government jobs: "I promise this tonight not because you need jobs but because the country needs you." Mrs. Johnson takes a bow.'
-    n: '[[w.johnson-white-house-diary]], 130 (Lady Bird Johnson''s account). After [[cal.1964-04-30.japan-and-korea-far-east|the reception for the Japanese Governors]]: "Finally Lyndon and I and Jack Valenti sat down to dinner. Later we returned to the Sheraton Park" (130). Names: Johnson, Lady Bird Johnson.'
+    n: '[[w.johnson-white-house-diary]], 130 (Lady Bird Johnson''s account). After [[cal.1964-04-30.japan-and-korea-far-east|the reception for the Japanese Governors]]: "Finally Lyndon and I and Jack Valenti sat down to dinner. Later we returned to the Sheraton Park" (130). The order: after [[cal.1964-04-30.program-2]], the diary''s order alone ([[w.johnson-white-house-diary]], 129–30, 130, under the day''s heading). Names: Johnson, Lady Bird Johnson.'
     tags: [name:johnson-lyndon-b, name:johnson-lady-bird]
   - id: cal.1964-04.civil-rights-organizations
     when: Apr., mid
@@ -8725,7 +8816,7 @@ entries:
     also: [soviet-union, china-mao-foreign, comecon]
     c: 'Mao approves the Central Committee''s letter to the Romanian Workers'' Party in reply to its letter of Mar. 25 (draft of Kang Sheng and Wu Lengxi): China will not join the Romanian appeal to end the open polemic, since the Romanian party, calling for an end, itself names China in public attack.'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Apr. 30, 1964. Made public: 2013. To check: the Romanian letter of Mar. 25, 1964 and China''s reply (named by [[w.zedong-mao-zedong-nianpu]], V, Apr. 30, 1964). Names: Mao Zedong, Kang Sheng, Wu Lengxi.'
-    tags: [name:mao-zedong, name:kang-sheng, polity:prc, polity:romania, vis:only:prc, name:wu-lengxi]
+    tags: [name:mao-zedong, name:kang-sheng, polity:prc, polity:ro, vis:only:prc, name:wu-lengxi]
   - id: cal.1964-04-30.china-leadership-3
     when: Apr. 30
     date: '1964-04-30'
@@ -8739,7 +8830,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 639–40: ?'
         - 'w.zhou-enlai-waijiao-huodong 404: 1'
-    tags: [name:zhou-enlai, polity:prc, polity:gdr, polity:czechoslovakia, vis:only:prc+gdr+czechoslovakia]
+    tags: [name:zhou-enlai, polity:prc, polity:ddr, polity:cs, vis:only:prc+ddr+cs]
   - id: cal.1964-04.china-leadership
     when: Apr.–May
     date: 1964-04
@@ -8762,7 +8853,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 404: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 334: 2'
-    tags: [polity:burundi, polity:prc, name:zhou-enlai]
+    tags: [polity:bi, polity:prc, name:zhou-enlai]
     time_range:
       - 1964-04-30T04:00Z
       - 1964-04-30T06:00Z
@@ -8775,8 +8866,11 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [soviet-union, south-asia, china-foreign, comecon]
+    follows:
+      - cal.1964-04-30.china-leadership-9
+      - cal.1964-04-30.china-leadership-4
     c: Peking, the Great Hall of the People, Fujian Hall.{1} Zhou Enlai and Deng Yingchao receive the Albanian women's delegation headed by Vito Kapo, president of the Albanian Women's Union, and the Ceylon Freedom Party's women's delegations.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 30, 1964; 下午3时30分); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 334 (Apr. 30, 1964; Zhou receives all the members of the delegation of the Ceylon Freedom Party''s women''s organization led by its vice-chairman, and of the Ceylon Progressive Women''s Association led by its treasurer). Names: Zhou Enlai, Deng Yingchao.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 30, 1964; 下午3时30分); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 334 (Apr. 30, 1964; Zhou receives all the members of the delegation of the Ceylon Freedom Party''s women''s organization led by its vice-chairman, and of the Ceylon Progressive Women''s Association led by its treasurer). The order: after [[cal.1964-04-30.china-leadership-9]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 334, its order on the page). The order: after [[cal.1964-04-30.china-leadership-4]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 404, its order on the page). Names: Zhou Enlai, Deng Yingchao.'
     src:
       c: 6f95452b
       rows:
@@ -8789,8 +8883,10 @@ entries:
     date: '1964-04-30'
     place: peking
     thread: china-zhou
+    follows:
+      - cal.1964-04-30.china-leadership-5
     c: Peking. Zhou Enlai attends the May Day reception given by the national federation of trade unions and 11 other bodies.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 30, 1964); [[w.peng-zhen-nianpu-1902]], IV, 330 (Apr. 30, 1964, evening; Peng Zhen at the reception of the All-China Federation of Trade Unions and eleven other people''s bodies for the foreign friends in Peking on May Day); [[w.chen-yi-nianpu]], 1024 (Apr. 30, 1964, evening; Chen Yi at the reception of the All-China Federation of Trade Unions and eleven other people''s bodies at the Great Hall of the People). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 30, 1964); [[w.peng-zhen-nianpu-1902]], IV, 330 (Apr. 30, 1964, evening; Peng Zhen at the reception of the All-China Federation of Trade Unions and eleven other people''s bodies for the foreign friends in Peking on May Day); [[w.chen-yi-nianpu]], 1024 (Apr. 30, 1964, evening; Chen Yi at the reception of the All-China Federation of Trade Unions and eleven other people''s bodies at the Great Hall of the People). The order: after [[cal.1964-04-30.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 404, its order on the page). Names: Zhou Enlai.'
     src:
       c: 9de638b2
       rows:
@@ -8843,20 +8939,22 @@ entries:
       c: 195dab19
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 334: all'
-    tags: [polity:prc, polity:tanzania, name:liu-shaoqi, name:nyerere-julius-k]
+    tags: [polity:prc, polity:tz, name:liu-shaoqi, name:nyerere-julius-k]
   - id: cal.1964-04-30.china-leadership-9
     when: Apr. 30
     date: '1964-04-30'
     thread: china-foreign
     also: [cuba]
+    follows:
+      - cal.1964-04-30.china-leadership-8
     c: Zhu De receives the delegation of the Cuban Committees for the Defense of the Revolution, led by a member of the executive committee of the Committees' national committee.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 334 (Apr. 30, 1964); [[w.zhu-de-nianpu-xinbian]], III, 1907 (Apr. 30, 1964; Zhu De 朱德 meets the members of the delegation of the Cuban Committees for the Defense of the Revolution 古巴全国保卫革命委员会, led by Rodríguez 罗德里格斯, of the executive committee of its national committee). Names: Zhu De. Check: the head is 安赫尔·瓦连特·罗德里格斯 in the book; the Latin form is back-converted.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 334 (Apr. 30, 1964); [[w.zhu-de-nianpu-xinbian]], III, 1907 (Apr. 30, 1964; Zhu De 朱德 meets the members of the delegation of the Cuban Committees for the Defense of the Revolution 古巴全国保卫革命委员会, led by Rodríguez 罗德里格斯, of the executive committee of its national committee). The order: after [[cal.1964-04-30.china-leadership-8]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 334, its order on the page). Names: Zhu De. Check: the head is 安赫尔·瓦连特·罗德里格斯 in the book; the Latin form is back-converted.'
     src:
       c: 150cd3b8
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 334: all'
         - 'w.zhu-de-nianpu-xinbian III, 1907: ?'
-    tags: [polity:prc, polity:cuba, name:zhu-de]
+    tags: [polity:prc, polity:cu, name:zhu-de]
   - id: cal.1964-04-30.china-leadership-11
     when: Apr. 30
     date: '1964-04-30'
@@ -8868,7 +8966,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 334: all'
         - 'w.chen-yi-nianpu 1023: ?'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    tags: [polity:prc, polity:jp, name:chen-yi]
     time_range:
       - 1964-04-29T22:00Z
       - 1964-04-30T04:00Z
@@ -8977,7 +9075,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives the trade union, youth and women's delegations and representatives of Asian, African and Latin American countries in China for May Day, among them those of Ceylon, Indonesia, Japan, Pakistan, South Vietnam, the Arab trade unions, Algeria, the UAR, Ghana, Guinea, Mali, Morocco, Tanganyika, Senegal and Panama.
     n: '[[w.chen-yi-nianpu]], 1023–1024. The words: 下午 (1023–1024). Names: Chen Yi.'
-    tags: [polity:prc, polity:ceylon, polity:indonesia, polity:japan, polity:pakistan, polity:uar, polity:algeria, polity:ghana, polity:guinea, polity:mali, polity:morocco, polity:tanzania, polity:senegal, polity:panama, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:lk, polity:id, polity:jp, polity:pk, polity:uar, polity:dz, polity:gh, polity:gn, polity:ml, polity:ma, polity:tz, polity:sn, polity:pa, name:chen-yi, ok:fields-place]
     time_range:
       - 1964-04-30T04:00Z
       - 1964-04-30T10:00Z
@@ -8994,7 +9092,7 @@ entries:
       c: 2b75cda1
       rows:
         - 'w.friedman-shadow-cold-war 135: all'
-    tags: [polity:algeria]
+    tags: [polity:dz]
   - id: cal.1964-04-30.china-leadership-12
     when: Apr. 30
     date: '1964-04-30'

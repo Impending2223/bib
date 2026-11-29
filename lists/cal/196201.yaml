@@ -161,7 +161,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 328: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 215: 2'
         - 'w.chen-yi-nianpu 905: ?'
-    tags: [polity:prc, polity:cuba, name:zhou-enlai]
+    tags: [polity:prc, polity:cu, name:zhou-enlai]
     time_range:
       - 1962-01-02T11:00Z
       - 1962-01-02T14:00Z
@@ -205,11 +205,12 @@ entries:
     date: '1962-01-02'
     thread: vietnam
     c: 'British embassy in Saigon to the Foreign Office, its annual report for 1961: by the end of 1961 travel not safe even by day away from the large towns, far worse by night; Communist strength up in the Central Highlands; not yet able to hold towns or raid to the coast, but their hold tighter north and northeast of Saigon, with bases for supply, training and light arms; security worse in the Mekong Delta.'
-    n: '[[w.guan-vietnamese-communists-relations-with]], 215. Made public: 1997. To check: FO 371/166697, DV 1011/1, 2 January 1962, from Saigon to Foreign Office: annual report for 1961 (cited by [[w.guan-vietnamese-communists-relations-with]], 215 n.49).'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 215 & n.49. Made public: 1997. To check: FO 371/166697, DV 1011/1, 2 January 1962, from Saigon to Foreign Office: annual report for 1961 (cited by [[w.guan-vietnamese-communists-relations-with]], 215 n.49).'
     src:
       c: 09cde9c4
       rows:
         - 'via x.1962-01-02.fo-166697-dv-1011-1: ?'
+        - 'w.guan-vietnamese-communists-relations-with 215 & n.49: all'
     tags: [polity:uk, polity:rvn, vis:only:uk, ok:fields-place]
   - id: cal.1962-01-02.china
     when: Jan. 2
@@ -304,7 +305,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Jan. 3, 1962: 1, 2, 3, 4, 5'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 215–216: 2, 4'
-    tags: [polity:prc, polity:japan, name:mao-zedong, vis:only:prc+japan, name:liao-chengzhi, name:liu-ningyi, name:yasui-kaoru]
+    tags: [polity:prc, polity:jp, name:mao-zedong, vis:only:prc+jp, name:liao-chengzhi, name:liu-ningyi, name:yasui-kaoru]
     time_range:
       - 1962-01-03T11:00Z
       - 1962-01-03T14:00Z
@@ -379,14 +380,16 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 cables Sao Hkun Hkio 藻昆卓, the Burmese Foreign Minister, on the fourteenth anniversary of Burma's independence.
     n: '[[w.chen-yi-nianpu]], 905–906. Names: Chen Yi, Sao Hkun Hkio.'
-    tags: [polity:prc, polity:burma, name:chen-yi, name:hkun-hkio-sao]
+    tags: [polity:prc, polity:bu, name:chen-yi, name:hkun-hkio-sao]
   - id: cal.1962-01-03.china-leadership-8
     when: Jan. 3
     date: '1962-01-03'
     thread: china-foreign
+    follows:
+      - cal.1962-01-03.china-leadership-7
     c: Chen Yi 陈毅 receives *Aidi Abudulaheman Mataluojiawa* 埃迪·阿卜杜拉赫曼·马塔洛加瓦, vice-chairman of the Indonesian Peace Committee and of the foreign affairs subcommittee of the Gotong Royong parliament.
-    n: '[[w.chen-yi-nianpu]], 906. The words: 下午 (906). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 906. The words: 下午 (906). The order: after [[cal.1962-01-03.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 905–906, 906). Names: Chen Yi.'
+    tags: [polity:prc, polity:id, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-01-03T04:00Z
       - 1962-01-03T10:00Z
@@ -411,11 +414,12 @@ entries:
     thread: china-foreign
     also: [china-economy]
     c: 'British embassy in Peking to the Foreign Office: China''s state at the end of 1961 very bad; drought and floods a third year; feeding the people in question, much of light industry crippled, exports and foreign exchange hit.'
-    n: '[[w.guan-vietnamese-communists-relations-with]], 214–215. Made public: 1997. To check: FO 371/158386, FC 1011/1, 3 January 1962, from Beijing to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 215 n.46).'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 214–215 & n.46. Made public: 1997. To check: FO 371/158386, FC 1011/1, 3 January 1962, from Beijing to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 215 n.46).'
     src:
       c: f3afa60b
       rows:
         - 'via x.1962-01-03.fo-158386-fc-1011-1: ?'
+        - 'w.guan-vietnamese-communists-relations-with 214–215 & n.46: all'
     tags: [polity:uk, polity:prc, vis:only:uk, ok:fields-place]
   - id: cal.1962-01-04.vietnam-operations
     when: Jan. 4–27
@@ -432,8 +436,10 @@ entries:
     date: '1962-01-04'
     place: peking
     thread: china-mao
+    follows:
+      - cal.1962-01-04.china-leadership-4
     c: Zhongnanhai, the Yinian Tang.{1} Mao presides at an enlarged meeting of the Politburo Standing Committee on streamlining (精简) of staff.{2}
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 4, 1962. [[w.yang-shangkun-riji]], II, 107 (Jan. 4, 1962; 9:30 to 11:30 p.m., the meeting at Mao''s at the Yinian Tang 颐年堂; the groups'' discussions reported). Made public: 2013. Check: the year made public: the diary''s day ([[w.yang-shangkun-riji]], II, 107) stands, by the 2017 edition''s front matter, in its first edition, [[w.shangkun-yang-shangkun-riji-2]] (2001), not seen. Names: Mao Zedong.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 4, 1962. [[w.yang-shangkun-riji]], II, 107 (Jan. 4, 1962; 9:30 to 11:30 p.m., the meeting at Mao''s at the Yinian Tang 颐年堂; the groups'' discussions reported). Made public: 2013. Check: the year made public: the diary''s day ([[w.yang-shangkun-riji]], II, 107) stands, by the 2017 edition''s front matter, in its first edition, [[w.shangkun-yang-shangkun-riji-2]] (2001), not seen. The order: after [[cal.1962-01-04.china-leadership-4]], the diary''s hours ([[w.yang-shangkun-riji]], II, 107: the group 3 to 6:30 p.m.; Mao''s meeting 9:30 to 11:30). Names: Mao Zedong.'
     src:
       c: 554102f3
       rows:
@@ -453,7 +459,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 328: all'
         - 'w.chen-yi-nianpu 906: ?'
-    tags: [polity:prc, polity:burma, name:zhou-enlai]
+    tags: [polity:prc, polity:bu, name:zhou-enlai]
     time_range:
       - 1962-01-04T11:00Z
       - 1962-01-04T14:00Z
@@ -671,8 +677,10 @@ entries:
     when: Jan. 5
     date: '1962-01-05'
     thread: china-leadership
+    follows:
+      - cal.1962-01-05.china-leadership
     c: Chen Yi 陈毅, after reading "The falcon tamer" 《驯鹰人》 in *Renmin ribao* 人民日报, writes the *ci* "Taming the falcon" 《驯鹰词》.
-    n: '[[w.chen-yi-nianpu]], 906. Names: Chen Yi.'
+    n: '[[w.chen-yi-nianpu]], 906. The order: after [[cal.1962-01-05.china-leadership]], the printed order alone ([[w.chen-yi-nianpu]], 906, its order on the page). Names: Chen Yi.'
     tags: [polity:prc, name:chen-yi]
   - id: cal.1962-01-05.china
     when: Jan. 5
@@ -710,15 +718,19 @@ entries:
     date: '1962-01-06'
     thread: china-zhou
     also: [china-economy]
+    follows:
+      - cal.1962-01-06.china-leadership
     c: 'Zhou Enlai to Deng Xiaoping and the Secretariat, by letter, on the 1962 economic plan, for the Secretariat to take up. Grain, cotton, oil: to settle at the conference a procurement of 82 billion jin of grain, 18 million dan of cotton from at least 63 million mu, 200 million jin of edible oil. The letter sets out the streamlining measures.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 450 (Jan. 6, 1962). Made public: 1997. To check: the letter''s text. Names: Zhou Enlai, Deng Xiaoping.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 450 (Jan. 6, 1962). Made public: 1997. The order: after [[cal.1962-01-06.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 450, its order on the page). To check: the letter''s text. Names: Zhou Enlai, Deng Xiaoping.'
     tags: [polity:prc, name:zhou-enlai, name:deng-xiaoping, vis:only:prc]
   - id: cal.1962-01-06.china-leadership-3
     when: Jan. 6
     date: '1962-01-06'
     thread: china-zhou
+    follows:
+      - cal.1962-01-06.china-leadership-2
     c: Zhou Enlai, with Soong Ching-ling, Chen Yi and Deng Yingchao, visits the exhibition for the tenth anniversary of *China Reconstructs*. The January issue prints his inscription of Nov. 23, 1961.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 450 (Jan. 6, 1962); [[w.chen-yi-nianpu]], 906–907 (Jan. 6, 1962; Chen Yi with Soong Ching-ling and Zhou Enlai at the exhibition; earlier he had written an inscription for the magazine''s tenth anniversary). Names: Zhou Enlai, Soong Ching-ling, Chen Yi, Deng Yingchao.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 450 (Jan. 6, 1962); [[w.chen-yi-nianpu]], 906–907 (Jan. 6, 1962; Chen Yi with Soong Ching-ling and Zhou Enlai at the exhibition; earlier he had written an inscription for the magazine''s tenth anniversary). The order: after [[cal.1962-01-06.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 450, its order on the page). Names: Zhou Enlai, Soong Ching-ling, Chen Yi, Deng Yingchao.'
     tags: [polity:prc, name:zhou-enlai, name:chen-yi, name:deng-yingchao, name:song-qingling]
   - id: cal.1962-01-06.china-leadership-4
     when: Jan. 6
@@ -785,7 +797,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Jan. 7, 1962: 1'
         - 'w.jianguo-yilai-mao-zedong XVI, 194–195: 1'
-    tags: [polity:prc, polity:brazil, name:mao-zedong, name:goulart-joao, vis:only:prc+brazil]
+    tags: [polity:prc, polity:br, name:mao-zedong, name:goulart-joao, vis:only:prc+br]
   - id: cal.1962-01-07.china-leadership-2
     when: Jan. 7
     date: '1962-01-07'
@@ -800,8 +812,10 @@ entries:
     place: peking
     thread: china-polemic
     also: [china-zhou-foreign]
+    follows:
+      - cal.1962-01-07.china-leadership-2
     c: Zhou Enlai visits Manya Reiss (玛尼亚·吕思), an American Communist Party member ill in Peking, for Deng Yingchao; tells her how to convalesce and asks about the American Party members working in China; hopes they will offer their views on the Chinese Party's work. She praises his words at the CPSU's 22nd Congress; he says the Party decided and he carried it out.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 450 (Jan. 7, 1962). Made public: 1997. Names: Zhou Enlai, Deng Yingchao, Manya Reiss.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 450 (Jan. 7, 1962). Made public: 1997. The order: after [[cal.1962-01-07.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 450, its order on the page). Names: Zhou Enlai, Deng Yingchao, Manya Reiss.'
     tags: [polity:prc, polity:us, name:zhou-enlai, vis:only:prc+us, name:deng-yingchao, name:manya-reiss]
   - id: cal.1962-01-07.china-leadership-4
     when: Jan. 7
@@ -942,7 +956,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 451: ?'
         - 'w.zhou-enlai-waijiao-huodong 328: 1'
-    tags: [polity:prc, polity:albania, name:zhou-enlai, name:mao-zedong, vis:only:prc+albania, name:abdyl-kellezi]
+    tags: [polity:prc, polity:al, name:zhou-enlai, name:mao-zedong, vis:only:prc+al, name:abdyl-kellezi]
   - id: cal.1962-01-08.china-leadership-3
     when: Jan. 8
     date: '1962-01-08'
@@ -976,8 +990,10 @@ entries:
     when: Jan. 8
     date: '1962-01-08'
     thread: china-foreign
+    follows:
+      - cal.1962-01-08.china-leadership-7
     c: 'The Secretariat 书记处: the statement in support of the American Communist Party 美共.{1} Yang Shangkun 杨尚昆 reports on the conference''s arrangements; approved.{2}'
-    n: '[[w.yang-shangkun-riji]], II, 109 (Jan. 8, 1962; note 3: the Center''s statement, printed in *Renmin ribao*, Jan. 15, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1682 (Jan. 8, 1962; afternoon; Deng presides; the Center''s draft statement condemning the American government''s anti-communist outrages and backing the American Communist Party (footnote 1: the American government''s order that the party register as a "foreign agent" from Feb. 1, 1962, which the party refused); the arrangements for the enlarged work conference approved); [[w.peng-zhen-nianpu-1902]], IV, 166 (Jan. 8, 1962; the 311th meeting; Peng Zhen there; Yang Shangkun''s arrangements for the enlarged work conference opening on the 11th agreed; the Center''s statement condemning the American government''s anti-Communist outrages and backing the American Communist Party (the page''s note: the Supreme Court''s ruling of June 1961 that the party is a "foreign agent," to register from Feb. 1, 1962, which it refuses)). The words: 下午 (II, 109). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). To check: *Renmin ribao*, Jan. 15, 1962 (cited by [[w.yang-shangkun-riji]], II, 109 n.3). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 109 (Jan. 8, 1962; note 3: the Center''s statement, printed in *Renmin ribao*, Jan. 15, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1682 (Jan. 8, 1962; afternoon; Deng presides; the Center''s draft statement condemning the American government''s anti-communist outrages and backing the American Communist Party (footnote 1: the American government''s order that the party register as a "foreign agent" from Feb. 1, 1962, which the party refused); the arrangements for the enlarged work conference approved); [[w.peng-zhen-nianpu-1902]], IV, 166 (Jan. 8, 1962; the 311th meeting; Peng Zhen there; Yang Shangkun''s arrangements for the enlarged work conference opening on the 11th agreed; the Center''s statement condemning the American government''s anti-Communist outrages and backing the American Communist Party (the page''s note: the Supreme Court''s ruling of June 1961 that the party is a "foreign agent," to register from Feb. 1, 1962, which it refuses)). The words: 下午 (II, 109). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-08.china-leadership-7]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 109, its order on the page). To check: *Renmin ribao*, Jan. 15, 1962 (cited by [[w.yang-shangkun-riji]], II, 109 n.3). Names: Yang Shangkun.'
     src:
       c: c45c7a6d
       rows:
@@ -1009,8 +1025,13 @@ entries:
     when: Jan. 8
     date: '1962-01-08'
     thread: china-leadership
+    follows:
+      - cal.1962-01-08.china-leadership-3
+      - cal.1962-01-08.china-leadership-4
+      - cal.1962-01-08.china-leadership-7
+      - cal.1962-01-08.china-leadership-5
     c: Yang Shangkun 杨尚昆, his left arm painful again, takes electrotherapy 烤电.
-    n: '[[w.yang-shangkun-riji]], II, 110 (Jan. 8, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 110 (Jan. 8, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-08.china-leadership-3]] and [[cal.1962-01-08.china-leadership-4]] and [[cal.1962-01-08.china-leadership-7]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 109, 110). The order: after [[cal.1962-01-08.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 109–110, 110). Names: Yang Shangkun.'
     src:
       c: ba47b86f
       rows:
@@ -1020,8 +1041,10 @@ entries:
     when: Jan. 8
     date: '1962-01-08'
     thread: china-economy
+    follows:
+      - cal.1962-01-08.china-leadership-4
     c: 'Deng Xiaoping 邓小平, on the Finance and Trade Office''s report on the 1961 budget and credit and on the Center''s line for 1962, "balance in the year, some currency withdrawn", sent by Zhou Enlai 周恩来 on Jan. 7 with a letter asking whether the Secretariat or the conference should see it first: "print it first for the work conference, for the provinces'' views."'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1682 (Jan. 8, 1962). The chronology gives it under the 8th, a second item of the day. Made public: 2009 (the nianpu). Names: Deng Xiaoping, Zhou Enlai.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1682 (Jan. 8, 1962). The chronology gives it under the 8th, a second item of the day. Made public: 2009 (the nianpu). The order: after [[cal.1962-01-08.china-leadership-4]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1682, its order on the page). Names: Deng Xiaoping, Zhou Enlai.'
     src:
       c: 225c0cf3
       rows:
@@ -1103,7 +1126,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 328: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 216: 2'
-    tags: [polity:prc, polity:syria, name:zhou-enlai]
+    tags: [polity:prc, polity:sy, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1962-01-09.china-leadership-3
     when: Jan. 9
@@ -1149,8 +1172,10 @@ entries:
     when: Jan. 9
     date: '1962-01-09'
     thread: china-center
+    follows:
+      - cal.1962-01-09.china-leadership-5
     c: Li Runmin 李润民 and Wang Zhaoguang 王兆光 with Yang Shangkun 杨尚昆, to prepare a briefing meeting for the next morning.
-    n: '[[w.yang-shangkun-riji]], II, 110 (Jan. 9, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Li Runmin, Wang Zhaoguang, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 110 (Jan. 9, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-09.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 110, its order on the page). Names: Li Runmin, Wang Zhaoguang, Yang Shangkun.'
     src:
       c: abf7adf8
       rows:
@@ -1160,8 +1185,10 @@ entries:
     when: Jan. 9
     date: '1962-01-09'
     thread: china-center
+    follows:
+      - cal.1962-01-09.china-leadership-6
     c: Tian Jiaying 田家英 to Yang Shangkun 杨尚昆 on the groups' views of the first draft of Liu Shaoqi's 刘少奇 report.
-    n: '[[w.yang-shangkun-riji]], II, 110 (Jan. 9, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Tian Jiaying, Yang Shangkun, Liu Shaoqi.'
+    n: '[[w.yang-shangkun-riji]], II, 110 (Jan. 9, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-09.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 110, its order on the page). Names: Tian Jiaying, Yang Shangkun, Liu Shaoqi.'
     src:
       c: ddadfa3e
       rows:
@@ -1282,7 +1309,7 @@ entries:
     thread: china-seven-thousand
     also: [china-mao]
     c: 'Mao on the draft report to the enlarged Central Work Conference, which Liu Shaoqi and Deng Xiaoping drafted: reads parts one and two (Jan. 9–10);{1} at 10 a.m. tells Tian Jiaying, with word to Liu, Deng and Chen Boda, to put the report back three days, the delegates to discuss in groups meanwhile;{2} then to Deng, Chen and Tian: the report''s center (against "dispersionism") stands, but it goes to the delegates now, for comment, before the Politburo takes it up.{3} "You make me a sage in this report."{4} The General Office sends out the draft the same day.{5}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 9, 1962 (the entry for Jan. 9–10). [[w.macfarquhar-origins-of-the-cultural]], III, 142–143 (Mao on the draft report: to be issued to the conferees before the Politburo discusses it); [[w.jianguo-yilai-mao-zedong]], XVI, 197–201 (Jan. 10, 1962; Mao''s note of 10 a.m. on parts one and two of the draft: put the report back three days, the groups to discuss the rural accounting unit and Zhou''s report on the CPSU congress meanwhile; the General Office issues the draft that day, note 1); [[w.yang-shangkun-riji]], II, 110 (Jan. 10, 1962; noon, Chen Boda and Tian Jiaying to Yang Shangkun on the talk at Mao''s: the center stands; the report to the conference at once, three days in groups); [[w.mao-zedong-zhuan]], V, ch. 69 n.9 (Jan. 10, 10 a.m.: Mao has read the first two parts of Liu Shaoqi''s report: good, but not yet thought through, to be read a second time; the third part unread; then with Deng Xiaoping, Chen Boda and Tian Jiaying he holds that its center, against dispersionism, stands and must be held to, and has the draft printed for the delegates, three days of group discussion, comments invited). [[w.yang-jisheng-mubei]], II, 1111 n.2 (Liu sends the first draft on Jan. 8 and 9, the second draft''s first two parts at 11 p.m. on the 9th; Mao reads through the night and at 10 a.m. on the 10th proposes putting the report back three days, for talk on the rural basic accounting unit and other questions; he then changes his mind, leaves the third part unread, and has the report printed for three days'' group discussion before the Politburo takes it up); [[w.yang-jisheng-tiandi-fanfu]], I, 65 (Mao, up all night of the 9th, reads the first two parts; at 10 a.m. proposes putting the report back three days, then will not read part three: the report printed at once for the conference, three days in groups, revised on their views, then to the Politburo). Made public: 2013. Check: the year made public: the diary''s day ([[w.yang-shangkun-riji]], II, 110) stands, by the 2017 edition''s front matter, in its first edition, [[w.shangkun-yang-shangkun-riji-2]] (2001), not seen. Check: Made public: the *Mao Zedong zhuan* prints the act in its 2011 text ([[w.mao-zedong-zhuan]], V, ch. 69), by its postscript first in 2003 ([[w.xianzhi-mao-zedong-zhuan-1949]]), earlier than the year given; earlier still if [[w.macfarquhar-origins-of-the-cultural]], cited here, prints it. To check: the draft report (first draft), Jan. 10, 1962; [[w.schram-mao-tse-tung-unrehearsed]], 158–87 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 143 n.17a); [[w.zedong-mao-zedong-zhuzuo-xuandu]], xia, 814–38 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 143 n.17b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 1–12 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 143 n.17c); Mao Zedong 毛泽东, comment to Tian Jiaying 田家英 with word to Liu Shaoqi, Deng Xiaoping and Chen Boda on the draft report (manuscript 手稿), Jan. 10, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 69 n.9). Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping, Chen Boda, Tian Jiaying.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 9, 1962 (the entry for Jan. 9–10). [[w.macfarquhar-origins-of-the-cultural]], III, 142–143 (Mao on the draft report: to be issued to the conferees before the Politburo discusses it); [[w.jianguo-yilai-mao-zedong]], XVI, 197–201 (Jan. 10, 1962; Mao''s note of 10 a.m. on parts one and two of the draft: put the report back three days, the groups to discuss the rural accounting unit and Zhou''s report on the CPSU congress meanwhile; the General Office issues the draft that day, note 1); [[w.yang-shangkun-riji]], II, 110 (Jan. 10, 1962; noon, Chen Boda and Tian Jiaying to Yang Shangkun on the talk at Mao''s: the center stands; the report to the conference at once, three days in groups); [[w.mao-zedong-zhuan]], V, ch. 69 n.9 (Jan. 10, 10 a.m.: Mao has read the first two parts of Liu Shaoqi''s report: good, but not yet thought through, to be read a second time; the third part unread; then with Deng Xiaoping, Chen Boda and Tian Jiaying he holds that its center, against dispersionism, stands and must be held to, and has the draft printed for the delegates, three days of group discussion, comments invited). [[w.yang-jisheng-mubei]], II, 1111 n.2 (Liu sends the first draft on Jan. 8 and 9, the second draft''s first two parts at 11 p.m. on the 9th; Mao reads through the night and at 10 a.m. on the 10th proposes putting the report back three days, for talk on the rural basic accounting unit and other questions; he then changes his mind, leaves the third part unread, and has the report printed for three days'' group discussion before the Politburo takes it up); [[w.yang-jisheng-tiandi-fanfu]], I, 65 (Mao, up all night of the 9th, reads the first two parts; at 10 a.m. proposes putting the report back three days, then will not read part three: the report printed at once for the conference, three days in groups, revised on their views, then to the Politburo). Made public: abroad, [[w.schram-mao-tse-tung-unrehearsed]], 158 (1974), Mao''s own account, in his speech of Jan. 30, 1962, of his proposal that the draft go to the conferees before the Politburo took it up, cited by [[w.macfarquhar-origins-of-the-cultural]], III, 143 n.17a; in China, [[w.zedong-mao-zedong-zhuzuo-xuandu]], xia, 814 (1986; marking not seen), the same passage, cited by III, 143 n.17b. Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 1–12 (the speech in full; cited by III, 143 n.17c). The day''s own acts (the 10 a.m. note, the talk at Mao''s): first in [[w.shangkun-yang-shangkun-riji-2]], II, 110 (2001; marking not seen). To check: the draft report (first draft), Jan. 10, 1962; [[w.schram-mao-tse-tung-unrehearsed]], 158–87 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 143 n.17a); [[w.zedong-mao-zedong-zhuzuo-xuandu]], xia, 814–38 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 143 n.17b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 1–12 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 143 n.17c); Mao Zedong 毛泽东, comment to Tian Jiaying 田家英 with word to Liu Shaoqi, Deng Xiaoping and Chen Boda on the draft report (manuscript 手稿), Jan. 10, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 69 n.9). Names: Mao Zedong, Liu Shaoqi, Deng Xiaoping, Chen Boda, Tian Jiaying.'
     src:
       c: 6a9c08a6
       rows:
@@ -1354,8 +1381,10 @@ entries:
     when: Jan. 10
     date: '1962-01-10'
     thread: china-center
+    follows:
+      - cal.1962-01-10.china-leadership-5
     c: Yang Shangkun 杨尚昆 convenes a meeting to go on collecting material on decentralism 分散主义.
-    n: '[[w.yang-shangkun-riji]], II, 110 (Jan. 10, 1962). The words: 午后 (II, 110). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 110 (Jan. 10, 1962). The words: 午后 (II, 110). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-10.china-leadership-5]], [[w.yang-shangkun-riji]], II, 110 (the talk with Liu at lunch, 吃中饭时; the meeting 午后). Names: Yang Shangkun.'
     src:
       c: 2cd90581
       rows:
@@ -1373,8 +1402,9 @@ entries:
     thread: china-center
     follows:
       - cal.1962-01-10.china-leadership-6
+      - cal.1962-01-10.china-leadership-5
     c: Yang Shangkun 杨尚昆, 5:30 p.m., tells the General Office's regional staff how the conference will proceed.
-    n: '[[w.yang-shangkun-riji]], II, 111 (Jan. 10, 1962). The words: 5时半 (II, 111). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 111 (Jan. 10, 1962). The words: 5时半 (II, 111). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-10.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 110, 111). Names: Yang Shangkun.'
     src:
       c: bb875113
       rows:
@@ -1386,8 +1416,10 @@ entries:
     date: '1962-01-10'
     time: 1962-01-10T14:00Z
     thread: china-center
+    follows:
+      - cal.1962-01-10.china-leadership-5
     c: Liu Lantao 刘澜涛 to Yang Shangkun 杨尚昆, 10 p.m. to 1 a.m.
-    n: '[[w.yang-shangkun-riji]], II, 111 (Jan. 10, 1962). The words: 10时到1时 (II, 111). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Liu Lantao, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 111 (Jan. 10, 1962). The words: 10时到1时 (II, 111). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-10.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 110, 111). Names: Liu Lantao, Yang Shangkun.'
     src:
       c: fff6e997
       rows:
@@ -1509,7 +1541,7 @@ entries:
     thread: china-seven-thousand
     also: [china-mao, china-organization]
     c: 'The enlarged Central Work Conference (the "Seven Thousand Cadres" conference) opens in Peking, Mao presiding;{1} over 7,000 leading cadres of the center, the regional bureaus, the provinces, prefectures, counties, major factories and the army.{2} Its stated aim: sum up twelve years, especially four, strengthen unity, discipline and democratic centralism, and carry out the policy of adjusting the economy.{3} It runs to Feb. 7.{4} 7,118 attend, the county level added at Mao''s proposal.{5} The groups take up Liu Shaoqi''s draft report.{6} Liu, Zhou Enlai, Zhu De, Deng Xiaoping, Chen Yun, Chen Yi, Peng Zhen and Ye Jianying attend.{7}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 11, 1962. [[w.zhou-enlai-nianpu-1949]], II, 451 (Jan. 11–Feb. 7, 1962: Zhou Enlai attends); [[w.macfarquhar-maos-last-revolution]], 8 (January–February; some 7,000 cadres); [[w.macfarquhar-origins-of-the-cultural]], III, 137, 143–144 (the conference: the Seven Thousand Cadres; Liu''s first draft presented); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 545 (Jan. 11–Feb. 7, 1962; Liu attends the enlarged Central Work Conference, "the Seven Thousand Cadres Conference": 7,118 leading cadres of the Center, the bureaus, the provincial, prefectural and county committees, major plants and mines and the army; its aim to sum up experience, unify understanding, strengthen democratic centralism and carry out the policy of adjusting the national economy; Jan. 11–24 the Center''s draft report is given out for discussion and views, and the Center decides to set up a 21-man drafting committee under Liu); [[w.deng-xiaoping-nianpu-1904]], III, 1683 (Jan. 11–Feb. 7, 1962; the enlarged Central Work Conference (the Seven Thousand Cadres conference): twelve years, the last four above all, summed up; thought, unity, discipline, democratic centralism; first phase on Liu''s written report, the Center taking responsibility; from the afternoon of Jan. 29, at Mao''s call, a "venting" meeting of criticism and self-criticism; Mao''s speech Jan. 30; Deng''s Feb. 6; Zhou, Zhu De, Lin Biao and others also speak); [[w.mao-zedong-zhuan]], V, ch. 69 (Jan. 11 to Feb. 7, the enlarged Central Work Conference at Peking, called by the Center''s notice of Nov. 16, 1961, "the Seven Thousand Cadres"; the largest work conference the Party had held; the agenda opens with Liu Shaoqi''s written report; Mao agrees on Jan. 13 to lengthen the session). [[w.yang-jisheng-mubei]], II, 1174 (the enlarged Central work conference, the "Seven Thousand Cadres" conference, Jan. 11–Feb. 7, 1962, in Peking); [[w.yang-jisheng-mubei]], II, 1111 n.3 (the conference opens Jan. 11, with 7,118 attending; planned at four levels, it is widened at Mao''s suggestion to five by adding the county heads and those of equal rank in factories and mines); [[w.yang-jisheng-tiandi-fanfu]], II, 1142 (the Seven Thousand Cadres Conference, Jan. 11 to Feb. 7; the leaders divided on the famine''s lessons); [[w.chen-yi-nianpu]], 907 (Jan. 11–Feb. 7, 1962; Chen Yi attends); [[w.jian-zhou-enlai]], 461 (Jan. 11 to Feb. 7: the Seven Thousand Cadres Conference; Mao''s theme, opposition to separatism); [[w.yang-jisheng-tiandi-fanfu]], I, 65 (planned for four levels, five at Mao''s proposal, the county added; 7,118 attending; opens Jan. 11, the groups discussing Liu''s draft, first on "opposing dispersionism"); [[w.peng-zhen-nianpu-1902]], IV, 166–167 (Jan. 11–Feb. 7, 1962; Peng Zhen attends; 7,118 present from the regional bureaus, the central departments, the provincial, prefectural and county committees, key enterprises and the army (the "Seven Thousand"); Liu Shaoqi''s written report of Jan. 27, the Center taking responsibility; Mao speaks on the 30th; Liu, Lin Biao, Mao, Zhou, Zhu De, Deng and Chen Yun speak in plenary or in the provincial groups; Peng at the Secretariat, the drafting committee and the Zhejiang group); [[w.friedman-shadow-cold-war]], 92 (the 7,000-Cadres Conference, late December 1961 to early February 1962, a political defeat for Mao, who withdraws to Wuhan after it); [[w.guan-vietnamese-communists-relations-with]], 215 (Jan. 11–Feb. 7, over 7,000; Liu Shaoqi: 1962 "the most crucial year for readjustment of the national economy"); [[w.zhu-de-nianpu-xinbian]], III, 1823–1825 (Jan. 11–Feb. 7, 1962; Zhu De 朱德 at the enlarged Central Work Conference 中共中央扩大的工作会议 (the "Seven Thousand Cadres Conference" 七千人大会) at Peking 北京, 7,118 leading cadres of the bureaus, the Center''s departments, the provinces, prefectures, counties, key works and the army, to sum up experience, unify thinking, strengthen democratic centralism, correct the errors since the Great Leap Forward and readjust the economy); [[w.liu-jixian-ye-jianying-nianpu]], II, 894 (Jan. 11–Feb. 7, 1962; Ye Jianying 叶剑英 at the Center''s enlarged work conference 扩大的工作会议 in Peking 北京, the "Seven Thousand Cadres Conference" 七千人大会: the work of twelve years summed up, above all of the four since 1958; unity, discipline, democratic centralism; measures to turn round the economy''s difficulties); [[w.chen-yun-nianpu-xiuding]], III, 119–120 (Chen Yun attends, Jan. 11–Feb. 7; the leading cadres of the Center, the regional bureaus, the provincial, prefectural and county committees, the key works and the army; first stage, Liu Shaoqi''s written report discussed and revised, Liu: three fingers to seven, in places "three parts natural disaster, seven parts man-made"; second, at Mao''s call, a meeting to vent grievances, Zhou and Deng examining themselves for the State Council and the Secretariat, Lin Biao: the difficulties came of not doing as Mao said; Chen Yun does not speak); [[w.peng-dehuai-nianpu]], 771 (Jan. 11–Feb. 7, 1962: the enlarged work conference 扩大的工作会议, the "Seven Thousand Cadres conference" 七千人大会; about it the Center rehabilitated Party members wrongly criticized in the campaigns of past years, but not Peng Dehuai 彭德怀, whose charges were raised). Made public: 1995. To check: [[w.zhonggong-dangshi-dashi-nianbiao]], 277 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 137 n.2a); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1014 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 137 n.2b); [[w.zhongguo-gongchan-dang-jianshi]], 315 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 137 n.3); [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a); [[w.jin-1949-1989-niande-zhongguo]], 399–413 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-b); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-c); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-d); [[w.zhou-enlai-zhuan-1949]], 659 (cited by [[w.jian-zhou-enlai]], 461 n.81b); [[w.yang-shangkun-riji]], II, 112 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 65 n.56); [[w.jian-maos-china-and-the]], 83 (cited by [[w.friedman-shadow-cold-war]], 92 n.150a); [[w.luthi-sino-soviet-split]], 219–45 (cited by [[w.friedman-shadow-cold-war]], 92 n.150b); [[w.luthi-sino-soviet-split]], 211 (cited by [[w.friedman-shadow-cold-war]], 92 n.151); [[w.committee-history-of-the-chinese]], 296 (cited by [[w.guan-vietnamese-communists-relations-with]], 215 n.48). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Chen Yun, Chen Yi, Peng Zhen, Ye Jianying.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 11, 1962. [[w.zhou-enlai-nianpu-1949]], II, 451 (Jan. 11–Feb. 7, 1962: Zhou Enlai attends); [[w.macfarquhar-maos-last-revolution]], 8 (January–February; some 7,000 cadres); [[w.macfarquhar-origins-of-the-cultural]], III, 137, 143–144 (the conference: the Seven Thousand Cadres; Liu''s first draft presented); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 545 (Jan. 11–Feb. 7, 1962; Liu attends the enlarged Central Work Conference, "the Seven Thousand Cadres Conference": 7,118 leading cadres of the Center, the bureaus, the provincial, prefectural and county committees, major plants and mines and the army; its aim to sum up experience, unify understanding, strengthen democratic centralism and carry out the policy of adjusting the national economy; Jan. 11–24 the Center''s draft report is given out for discussion and views, and the Center decides to set up a 21-man drafting committee under Liu); [[w.deng-xiaoping-nianpu-1904]], III, 1683 (Jan. 11–Feb. 7, 1962; the enlarged Central Work Conference (the Seven Thousand Cadres conference): twelve years, the last four above all, summed up; thought, unity, discipline, democratic centralism; first phase on Liu''s written report, the Center taking responsibility; from the afternoon of Jan. 29, at Mao''s call, a "venting" meeting of criticism and self-criticism; Mao''s speech Jan. 30; Deng''s Feb. 6; Zhou, Zhu De, Lin Biao and others also speak); [[w.mao-zedong-zhuan]], V, ch. 69 (Jan. 11 to Feb. 7, the enlarged Central Work Conference at Peking, called by the Center''s notice of Nov. 16, 1961, "the Seven Thousand Cadres"; the largest work conference the Party had held; the agenda opens with Liu Shaoqi''s written report; Mao agrees on Jan. 13 to lengthen the session). [[w.yang-jisheng-mubei]], II, 1174 (the enlarged Central work conference, the "Seven Thousand Cadres" conference, Jan. 11–Feb. 7, 1962, in Peking); [[w.yang-jisheng-mubei]], II, 1111 n.3 (the conference opens Jan. 11, with 7,118 attending; planned at four levels, it is widened at Mao''s suggestion to five by adding the county heads and those of equal rank in factories and mines); [[w.yang-jisheng-tiandi-fanfu]], II, 1142 (the Seven Thousand Cadres Conference, Jan. 11 to Feb. 7; the leaders divided on the famine''s lessons); [[w.chen-yi-nianpu]], 907 (Jan. 11–Feb. 7, 1962; Chen Yi attends); [[w.jian-zhou-enlai]], 461 (Jan. 11 to Feb. 7: the Seven Thousand Cadres Conference; Mao''s theme, opposition to separatism); [[w.yang-jisheng-tiandi-fanfu]], I, 65 (planned for four levels, five at Mao''s proposal, the county added; 7,118 attending; opens Jan. 11, the groups discussing Liu''s draft, first on "opposing dispersionism"); [[w.peng-zhen-nianpu-1902]], IV, 166–167 (Jan. 11–Feb. 7, 1962; Peng Zhen attends; 7,118 present from the regional bureaus, the central departments, the provincial, prefectural and county committees, key enterprises and the army (the "Seven Thousand"); Liu Shaoqi''s written report of Jan. 27, the Center taking responsibility; Mao speaks on the 30th; Liu, Lin Biao, Mao, Zhou, Zhu De, Deng and Chen Yun speak in plenary or in the provincial groups; Peng at the Secretariat, the drafting committee and the Zhejiang group); [[w.friedman-shadow-cold-war]], 92 (the 7,000-Cadres Conference, late December 1961 to early February 1962, a political defeat for Mao, who withdraws to Wuhan after it); [[w.guan-vietnamese-communists-relations-with]], 215 (Jan. 11–Feb. 7, over 7,000; Liu Shaoqi: 1962 "the most crucial year for readjustment of the national economy"); [[w.zhu-de-nianpu-xinbian]], III, 1823–1825 (Jan. 11–Feb. 7, 1962; Zhu De 朱德 at the enlarged Central Work Conference 中共中央扩大的工作会议 (the "Seven Thousand Cadres Conference" 七千人大会) at Peking 北京, 7,118 leading cadres of the bureaus, the Center''s departments, the provinces, prefectures, counties, key works and the army, to sum up experience, unify thinking, strengthen democratic centralism, correct the errors since the Great Leap Forward and readjust the economy); [[w.liu-jixian-ye-jianying-nianpu]], II, 894 (Jan. 11–Feb. 7, 1962; Ye Jianying 叶剑英 at the Center''s enlarged work conference 扩大的工作会议 in Peking 北京, the "Seven Thousand Cadres Conference" 七千人大会: the work of twelve years summed up, above all of the four since 1958; unity, discipline, democratic centralism; measures to turn round the economy''s difficulties); [[w.chen-yun-nianpu-xiuding]], III, 119–120 (Chen Yun attends, Jan. 11–Feb. 7; the leading cadres of the Center, the regional bureaus, the provincial, prefectural and county committees, the key works and the army; first stage, Liu Shaoqi''s written report discussed and revised, Liu: three fingers to seven, in places "three parts natural disaster, seven parts man-made"; second, at Mao''s call, a meeting to vent grievances, Zhou and Deng examining themselves for the State Council and the Secretariat, Lin Biao: the difficulties came of not doing as Mao said; Chen Yun does not speak); [[w.peng-dehuai-nianpu]], 771 (Jan. 11–Feb. 7, 1962: the enlarged work conference 扩大的工作会议, the "Seven Thousand Cadres conference" 七千人大会; about it the Center rehabilitated Party members wrongly criticized in the campaigns of past years, but not Peng Dehuai 彭德怀, whose charges were raised). Made public: [[w.zhongguo-gongchan-dang-jianshi]], 315 (1985; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 137 n.3). Printed for internal circulation: [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (the mimeographed text of May 12, 1981, circulated for opinions; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a; on the text, 141 n.14). To check: [[w.zhonggong-dangshi-dashi-nianbiao]], 277 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 137 n.2a); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1014 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 137 n.2b); [[w.zhongguo-gongchan-dang-jianshi]], 315 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 137 n.3); [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a); [[w.jin-1949-1989-niande-zhongguo]], 399–413 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-b); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-c); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-d); [[w.zhou-enlai-zhuan-1949]], 659 (cited by [[w.jian-zhou-enlai]], 461 n.81b); [[w.yang-shangkun-riji]], II, 112 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 65 n.56); [[w.jian-maos-china-and-the]], 83 (cited by [[w.friedman-shadow-cold-war]], 92 n.150a); [[w.luthi-sino-soviet-split]], 219–45 (cited by [[w.friedman-shadow-cold-war]], 92 n.150b); [[w.luthi-sino-soviet-split]], 211 (cited by [[w.friedman-shadow-cold-war]], 92 n.151); [[w.committee-history-of-the-chinese]], 296 (cited by [[w.guan-vietnamese-communists-relations-with]], 215 n.48). Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Chen Yun, Chen Yi, Peng Zhen, Ye Jianying. Check: the 1985 *Jianshi jiangyi* is teaching material; whether it was marked for internal circulation.'
     src:
       c: 875d1601
       rows:
@@ -1566,7 +1598,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 328: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 214: 1'
         - 'w.chen-yi-nianpu 907: ?'
-    tags: [polity:prc, polity:japan, name:zhou-enlai, name:chen-yi, name:suzuki-mosaburo]
+    tags: [polity:prc, polity:jp, name:zhou-enlai, name:chen-yi, name:suzuki-mosaburo]
     time_range:
       - 1962-01-11T04:00Z
       - 1962-01-11T10:00Z
@@ -1578,7 +1610,7 @@ entries:
     place: peking
     thread: china-seven-thousand
     c: 'Seven Thousand Cadres Conference, Peking, group discussions of Liu Shaoqi''s written report: the Southwest and North China groups back Liu''s May 1961 finding that the catastrophe was mainly man-made (70 percent, "ren huo"); others hold natural calamities the chief cause.{1} A minority asks whether the failures are errors of line, not of implementation; one speaker says the losses are no less than those of the third left line and need a clear reckoning;{2} others say the three red banners are correct in principle but hard in practice;{3} a Northwest group cadre names "blind leftist empiricism" the chief error.{4} One speaker calls speed the soul (linghun) of the general line; another says "dislocation" (shitiao), not lack of coordination, is the word for Liu''s report; others ask why the first Five-Year Plan, with less experience, made fewer errors;{5} one calls subjectivism the source of high targets, and says the conference succeeds only if the three red banners are aired.{6}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 152–54; [[w.dikotter-cultural-revolution]], 13 n.16 (in the small groups a few provincial leaders hold the whole famine man-made; others compare their provinces'' dead; one: "Chairman Mao should assume responsibility"; one points out that the communes were the Chairman''s idea). Made public: 1997. To check: [[w.gang-60-niandai-qianqi-dangnei]], 1–2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 153 n.64); [[w.gang-60-niandai-qianqi-dangnei]], 2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 153 n.66a); [[w.gang-60-niandai-qianqi-dangnei]], 2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 153 n.67); [[w.gang-60-niandai-qianqi-dangnei]], 2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 153 n.68a); Informant S, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 153 n.68b); Informant S, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 154 n.70); [[w.macfarquhar-origins-of-the-cultural]], I, 111–14 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 154 n.73); [[w.gang-60-niandai-qianqi-dangnei]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 154 n.74a); Informant S, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 154 n.74b); [[w.zhang-suhua-bianju-qiqian-ren-dahui-shimo]], 71 (cited by [[w.dikotter-cultural-revolution]], 13 n.16). Names: Liu Shaoqi. Check: the days; the book dates the discussions only from the conference''s opening to Jan. 25 and names none of the speakers.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 152–54; [[w.dikotter-cultural-revolution]], 13 n.16 (in the small groups a few provincial leaders hold the whole famine man-made; others compare their provinces'' dead; one: "Chairman Mao should assume responsibility"; one points out that the communes were the Chairman''s idea). Made public: abroad, [[w.macfarquhar-origins-of-the-cultural]], III, 152–54 (1997); in China, [[w.zhang-suhua-bianju-qiqian-ren-dahui-shimo]], 71 (2006; marking not seen; cited by [[w.dikotter-cultural-revolution]], 13 n.16). To check: [[w.gang-60-niandai-qianqi-dangnei]], 1–2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 153 n.64); [[w.gang-60-niandai-qianqi-dangnei]], 2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 153 n.66a); [[w.gang-60-niandai-qianqi-dangnei]], 2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 153 n.67); [[w.gang-60-niandai-qianqi-dangnei]], 2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 153 n.68a); Informant S, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 153 n.68b); Informant S, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 154 n.70); [[w.macfarquhar-origins-of-the-cultural]], I, 111–14 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 154 n.73); [[w.gang-60-niandai-qianqi-dangnei]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 154 n.74a); Informant S, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 154 n.74b); [[w.zhang-suhua-bianju-qiqian-ren-dahui-shimo]], 71 (cited by [[w.dikotter-cultural-revolution]], 13 n.16). Names: Liu Shaoqi. Check: the days; the book dates the discussions only from the conference''s opening to Jan. 25 and names none of the speakers. Check: the year of [[w.gang-60-niandai-qianqi-dangnei]], MacFarquhar''s source (III, 153 n.64), which neither its card nor his bibliography gives; if before 2006, it is the printing in China, and if before 1997, one year serves for all.'
     src:
       c: d0f6f456
       rows:
@@ -1652,8 +1684,11 @@ entries:
     when: Jan. 11
     date: '1962-01-11'
     thread: china-seven-thousand
+    follows:
+      - cal.1962-01-11.china-leadership-5
+      - cal.1962-01-11.china-leadership-7
     c: Yang Shangkun 杨尚昆 and Gong Zirong 龚子荣 settle on sending 35 people into the groups, to report the conference's mood to the Standing Committee.
-    n: '[[w.yang-shangkun-riji]], II, 111 (Jan. 11, 1962; note 1: Gong Zirong). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Gong Zirong.'
+    n: '[[w.yang-shangkun-riji]], II, 111 (Jan. 11, 1962; note 1: Gong Zirong). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-11.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 111, its order on the page). The order: after [[cal.1962-01-11.china-leadership-7]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 111, its order in the item). Names: Yang Shangkun, Gong Zirong.'
     src:
       c: 305095a6
       rows:
@@ -1663,8 +1698,10 @@ entries:
     when: Jan. 11
     date: '1962-01-11'
     thread: china-center
+    follows:
+      - cal.1962-01-11.china-leadership-9
     c: Yang Shangkun 杨尚昆 reads part one of Liu Shaoqi's 刘少奇 report.
-    n: '[[w.yang-shangkun-riji]], II, 111 (Jan. 11, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Liu Shaoqi.'
+    n: '[[w.yang-shangkun-riji]], II, 111 (Jan. 11, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-11.china-leadership-9]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 111, its order on the page). Names: Yang Shangkun, Liu Shaoqi.'
     src:
       c: 47a44621
       rows:
@@ -1790,7 +1827,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Jan. 12, 1962: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 214: 1'
-    tags: [polity:prc, polity:japan, name:mao-zedong, vis:only:prc+japan, name:ishibashi-masashi, name:liao-chengzhi, name:suzuki-mosaburo]
+    tags: [polity:prc, polity:jp, name:mao-zedong, vis:only:prc+jp, name:ishibashi-masashi, name:liao-chengzhi, name:suzuki-mosaburo]
   - id: cal.1962-01-12.china-leadership-2
     when: Jan. 12
     date: '1962-01-12'
@@ -1806,8 +1843,10 @@ entries:
     when: Jan. 12
     date: '1962-01-12'
     thread: china-mao
+    follows:
+      - cal.1962-01-12.china-leadership-2
     c: 'Mao to Kang Sheng: his letter of Jan. 8 received. Tell Guo Moruo his reply poem is good, no more "a thousand knives for the Tang priest''s flesh," now that the policy toward the middle forces is united-front. Mao sends his recent plum poem, against revisionism, with Lu You''s and his own note, whose date and theme await research; for Kang and Guo to read.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 203–204 (Jan. 12, 1962). Made public: 2023. To check: Guo Moruo''s poem of Jan. 6, 1962 (cited at [[w.jianguo-yilai-mao-zedong]], XVI, 204 n.3). Names: Mao Zedong, Kang Sheng, Guo Moruo. Check: the first edition, [[w.zedong-jianguo-yilai-mao-zedong]], vol. 10 (1996), may have printed it before 2023.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 203–204 (Jan. 12, 1962). Made public: 2023. The order: after [[cal.1962-01-12.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVI, 202, 203–204). To check: Guo Moruo''s poem of Jan. 6, 1962 (cited at [[w.jianguo-yilai-mao-zedong]], XVI, 204 n.3). Names: Mao Zedong, Kang Sheng, Guo Moruo. Check: the first edition, [[w.zedong-jianguo-yilai-mao-zedong]], vol. 10 (1996), may have printed it before 2023.'
     src:
       c: '21844856'
       rows:
@@ -1820,8 +1859,10 @@ entries:
     time: 1962-01-12T01:00Z
     thread: china-mao-foreign
     also: [soviet-union, china-propaganda]
+    follows:
+      - cal.1962-01-12.china-leadership-3
     c: '9 a.m. Mao to Jiang Qing on a Propaganda Department bulletin of Jan. 10, "Some materials on Lenin''s ''testament''": she can look at it, to understand the history of the question.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 205–207 (Jan. 12, 1962). Made public: 2023. To check: the bulletin of Jan. 10, 1962 and Lenin''s letter to the congress (cited at [[w.jianguo-yilai-mao-zedong]], XVI, 205–206 n.1). Names: Mao Zedong, Jiang Qing. Check: the first edition, [[w.zedong-jianguo-yilai-mao-zedong]], vol. 10 (1996), may have printed it before 2023.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 205–207 (Jan. 12, 1962). Made public: 2023. The order: after [[cal.1962-01-12.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVI, 203–204, 205–207). To check: the bulletin of Jan. 10, 1962 and Lenin''s letter to the congress (cited at [[w.jianguo-yilai-mao-zedong]], XVI, 205–206 n.1). Names: Mao Zedong, Jiang Qing. Check: the first edition, [[w.zedong-jianguo-yilai-mao-zedong]], vol. 10 (1996), may have printed it before 2023.'
     src:
       c: 53cb219d
       rows:
@@ -1970,7 +2011,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 328: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 216: 2'
-    tags: [polity:prc, polity:albania, name:zhou-enlai]
+    tags: [polity:prc, polity:al, name:zhou-enlai]
     time_range:
       - 1962-01-13T11:00Z
       - 1962-01-13T14:00Z
@@ -1995,14 +2036,17 @@ entries:
     place: khang-khay
     thread: china
     also: [laos]
+    follows:
+      - cal.1962-01-13.china
+      - cal.1962-01-13.china-leadership
     c: Khang Khay. China and Laos sign an air transport agreement and an agreement on building a highway from Mengla in Yunnan to Phongsaly in Laos.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 217 (Jan. 13, 1962); [[w.guan-vietnamese-communists-relations-with]], 216–217 (He Wei and Tiao Sisoumang Sisaleumsak, Interior and National Economy minister; the road from Mengla in Yunnan to Phong Saly, built and paid for by China, the first direct road between them; by air China could now drop supplies into Laos, till then Hanoi''s task). Check: the book''s 康开 is read as Khang Khay, 孟腊 as Mengla and 丰沙里 as Phongsaly. To check: NCNA, 13 January 1962, SWB/FE/845/C/1-3 (cited by [[w.guan-vietnamese-communists-relations-with]], 217 n.56).'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 217 (Jan. 13, 1962); [[w.guan-vietnamese-communists-relations-with]], 216–217 (He Wei and Tiao Sisoumang Sisaleumsak, Interior and National Economy minister; the road from Mengla in Yunnan to Phong Saly, built and paid for by China, the first direct road between them; by air China could now drop supplies into Laos, till then Hanoi''s task). Check: the book''s 康开 is read as Khang Khay, 孟腊 as Mengla and 丰沙里 as Phongsaly. The order: after [[cal.1962-01-13.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 216–217, 217). The order: after [[cal.1962-01-13.china-leadership]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 216, 217). To check: NCNA, 13 January 1962, SWB/FE/845/C/1-3 (cited by [[w.guan-vietnamese-communists-relations-with]], 217 n.56).'
     src:
       c: 42c54dd8
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 217: all'
         - 'w.guan-vietnamese-communists-relations-with 216–217: ?'
-    tags: [polity:prc, polity:laos]
+    tags: [polity:prc, polity:la]
   - id: cal.1962-01-13.china-leadership-2
     when: Jan. 13
     date: '1962-01-13'
@@ -2054,8 +2098,10 @@ entries:
     when: Jan. 13
     date: '1962-01-13'
     thread: china-foreign
+    follows:
+      - cal.1962-01-13.china
     c: Chen Yi 陈毅 speaks at the founding of the Oriental Song and Dance Ensemble 东方歌舞团; it is to learn the song and dance of Asia, Africa and Latin America, for the friendship of the world's peoples.
-    n: '[[w.chen-yi-nianpu]], 907. The words: 下午 (907). Names: Chen Yi.'
+    n: '[[w.chen-yi-nianpu]], 907. The words: 下午 (907). The order: after [[cal.1962-01-13.china]], the printed order alone ([[w.chen-yi-nianpu]], 907, its order on the page). Names: Chen Yi.'
     tags: [polity:prc, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-01-13T04:00Z
@@ -2068,9 +2114,11 @@ entries:
     place: peking
     thread: china-foreign
     also: [japan]
+    follows:
+      - cal.1962-01-13.china-leadership-5
     c: Chen Yi 陈毅 at the reception in the Great Hall of the People 人民大会堂 of six bodies, the Chinese People's Institute of Foreign Affairs 中国人民外交学会 among them, for the Japan Socialist Party delegation led by Suzuki Mosaburo 铃木茂三郎, on its leaving.
-    n: '[[w.chen-yi-nianpu]], 907–908. The words: 晚上 (907–908). Names: Chen Yi, Suzuki Mosaburo.'
-    tags: [polity:prc, polity:japan, name:chen-yi, name:suzuki-mosaburo]
+    n: '[[w.chen-yi-nianpu]], 907–908. The words: 晚上 (907–908). The order: after [[cal.1962-01-13.china-leadership-5]], the parts of the day on the page, the afternoon and then the evening ([[w.chen-yi-nianpu]], 907–908). Names: Chen Yi, Suzuki Mosaburo.'
+    tags: [polity:prc, polity:jp, name:chen-yi, name:suzuki-mosaburo]
     time_range:
       - 1962-01-13T11:00Z
       - 1962-01-13T14:00Z
@@ -2082,9 +2130,12 @@ entries:
     place: peking
     thread: china-foreign
     also: [japan]
+    follows:
+      - cal.1962-01-13.china
+      - cal.1962-01-13.china-leadership-6
     c: Chen Yi 陈毅 at the Japan Socialist Party delegation's farewell banquet at the Xinqiao Hotel 新侨饭店.
-    n: '[[w.chen-yi-nianpu]], 908. The words: 晚上 (908). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    n: '[[w.chen-yi-nianpu]], 908. The words: 晚上 (908). The order: after [[cal.1962-01-13.china]], the printed order alone ([[w.chen-yi-nianpu]], 907, 908). The order: after [[cal.1962-01-13.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 907–908, 908). Names: Chen Yi.'
+    tags: [polity:prc, polity:jp, name:chen-yi]
     time_range:
       - 1962-01-13T11:00Z
       - 1962-01-13T14:00Z
@@ -2107,7 +2158,7 @@ entries:
     also: [soviet-union, china-foreign, comecon]
     c: 'Qinzheng Hall, evening. Mao receives Albania''s government economic delegation under Kellezi, Vice-Chairman of the Council of Ministers; Liu Shaoqi, Li Xiannian and Luo Ruiqing present. On the trouble in the international communist movement: the sky will not fall (the man of Qi who feared it); "hold on, and that is victory."'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 14, 1962. [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 545 (Jan. 14, 1962; Liu, with Mao, meets the Albanian government economic delegation and talks with its head, Abdyl Këllezi, vice-chairman of the Council of Ministers). The words: 晚上 (the Mao nianpu, V, Jan. 14, 1962). Made public: 1996. Names: Mao Zedong, Liu Shaoqi, Li Xiannian, Luo Ruiqing, Kellezi.'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:li-xiannian, name:luo-ruiqing, polity:albania, vis:only:prc+albania, name:kellezi]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:li-xiannian, name:luo-ruiqing, polity:al, vis:only:prc+al, name:kellezi]
     time_range:
       - 1962-01-14T11:00Z
       - 1962-01-14T14:00Z
@@ -2164,7 +2215,7 @@ entries:
     also: [laos]
     c: Chen Yi 陈毅 at the airport welcomes Prince Souphanouvong, chairman of the Lao Patriotic Front's Central Committee, in Peking 北京 on his way to Geneva.
     n: '[[w.chen-yi-nianpu]], 908. The words: 上午 (908). Names: Chen Yi, Souphanouvong.'
-    tags: [polity:prc, polity:laos, name:chen-yi, name:souphanouvong, ok:fields-place]
+    tags: [polity:prc, polity:la, name:chen-yi, name:souphanouvong, ok:fields-place]
     time_range:
       - 1962-01-13T22:00Z
       - 1962-01-14T04:00Z
@@ -2175,8 +2226,10 @@ entries:
     date: '1962-01-14'
     thread: china-foreign
     also: [vietnam-hanoi]
+    follows:
+      - cal.1962-01-14.china-leadership-5
     c: Chen Yi 陈毅 at the airport welcomes Hoàng Văn Hoan 黄文欢, special adviser to the Vietnamese delegation, in Peking 北京 on his way to the enlarged Geneva conference.
-    n: '[[w.chen-yi-nianpu]], 908. The words: 上午 (908). Names: Chen Yi, Hoàng Văn Hoan.'
+    n: '[[w.chen-yi-nianpu]], 908. The words: 上午 (908). The order: after [[cal.1962-01-14.china-leadership-5]], the printed order alone ([[w.chen-yi-nianpu]], 908, its order on the page). Names: Chen Yi, Hoàng Văn Hoan.'
     tags: [polity:prc, polity:drv, name:chen-yi, ok:fields-place, name:hoang-van-hoan]
     time_range:
       - 1962-01-13T22:00Z
@@ -2289,14 +2342,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1962-01-15.china-leadership-9
     c: Peking. Zhou Enlai receives the Afghan Ambassador, Abdul Samad.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 329 (Jan. 15, 1962); [[w.chen-yi-nianpu]], 908 (Jan. 15, 1962; Chen Yi with Zhou receives the Afghan Ambassador, Abdul Samad 阿卜杜勒·萨马德). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 329 (Jan. 15, 1962); [[w.chen-yi-nianpu]], 908 (Jan. 15, 1962; Chen Yi with Zhou receives the Afghan Ambassador, Abdul Samad 阿卜杜勒·萨马德). The order: after [[cal.1962-01-15.china-leadership-9]], the printed order alone ([[w.chen-yi-nianpu]], 908, its order on the page). Names: Zhou Enlai.'
     src:
       c: 4dde5be0
       rows:
         - 'w.zhou-enlai-waijiao-huodong 329: all'
         - 'w.chen-yi-nianpu 908: ?'
-    tags: [polity:prc, polity:afghanistan, name:zhou-enlai]
+    tags: [polity:prc, polity:af, name:zhou-enlai]
   - id: cal.1962-01-15.china-leadership-2
     when: Jan. 15
     date: '1962-01-15'
@@ -2304,13 +2359,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1962-01-15.china-leadership
     c: Peking, Xihuating. Zhou Enlai receives the Danish Ambassador, Batson, soon to leave his post.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 329 (Jan. 15, 1962; 下午5时30分). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 329 (Jan. 15, 1962; 下午5时30分). The order: after [[cal.1962-01-15.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 329, its order on the page). Names: Zhou Enlai.'
     src:
       c: 445edb3d
       rows:
         - 'w.zhou-enlai-waijiao-huodong 329: all'
-    tags: [polity:prc, polity:denmark, name:zhou-enlai]
+    tags: [polity:prc, polity:dk, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1962-01-15.china-leadership-3
     when: Jan. 15
@@ -2328,8 +2385,10 @@ entries:
     date: '1962-01-15'
     time: 1962-01-15T12:30Z
     thread: china-seven-thousand
+    follows:
+      - cal.1962-01-15.china-leadership-3
     c: Yang Shangkun's 杨尚昆 briefing meeting, 8:30 p.m. to midnight. The Hubei 湖北 committee asks whether there is decentralism at all; Wang Renzhong's 王任重 speech says no. County cadres still doubt the communes.
-    n: '[[w.yang-shangkun-riji]], II, 113 (Jan. 15, 1962). The words: 晚间8时半到12时 (II, 113). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Wang Renzhong.'
+    n: '[[w.yang-shangkun-riji]], II, 113 (Jan. 15, 1962). The words: 晚间8时半到12时 (II, 113). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-15.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 112, 113). Names: Yang Shangkun, Wang Renzhong.'
     src:
       c: dfd78e42
       rows:
@@ -2367,9 +2426,11 @@ entries:
     place: peking
     thread: china-foreign
     also: [laos]
+    follows:
+      - cal.1962-01-15.china-leadership-7
     c: Chen Yi 陈毅 at the airport sees Prince Souphanouvong off from Peking 北京 to Geneva.
-    n: '[[w.chen-yi-nianpu]], 908. The words: 上午 (908). Names: Chen Yi, Souphanouvong.'
-    tags: [polity:prc, polity:laos, name:chen-yi, name:souphanouvong]
+    n: '[[w.chen-yi-nianpu]], 908. The words: 上午 (908). The order: after [[cal.1962-01-15.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 908, its order on the page). Names: Chen Yi, Souphanouvong.'
+    tags: [polity:prc, polity:la, name:chen-yi, name:souphanouvong]
     time_range:
       - 1962-01-14T22:00Z
       - 1962-01-15T04:00Z
@@ -2381,8 +2442,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [vietnam-hanoi]
+    follows:
+      - cal.1962-01-15.china-leadership-8
     c: Chen Yi 陈毅 at the airport sees Hoàng Văn Hoan 黄文欢 off from Peking 北京 to Geneva.
-    n: '[[w.chen-yi-nianpu]], 908. The words: 上午 (908). Names: Chen Yi, Hoàng Văn Hoan.'
+    n: '[[w.chen-yi-nianpu]], 908. The words: 上午 (908). The order: after [[cal.1962-01-15.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 908, its order on the page). Names: Chen Yi, Hoàng Văn Hoan.'
     tags: [polity:prc, polity:drv, name:chen-yi, name:hoang-van-hoan]
     time_range:
       - 1962-01-14T22:00Z
@@ -2599,8 +2662,10 @@ entries:
     date: '1962-01-16'
     time: 1962-01-16T12:30Z
     thread: china-center
+    follows:
+      - cal.1962-01-16.china-leadership-6
     c: Yang Shangkun 杨尚昆, 8:30 p.m. to 12:30 a.m., hears the groups' reports.
-    n: '[[w.yang-shangkun-riji]], II, 113 (Jan. 16, 1962). The words: 晚饭后，8时半到12时半 (II, 113). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 113 (Jan. 16, 1962). The words: 晚饭后，8时半到12时半 (II, 113). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-16.china-leadership-6]], [[w.yang-shangkun-riji]], II, 113 (Tian Jiaying seen in the afternoon, on the way back from Deng''s; the reports from 8:30 p.m., 晚饭后). Names: Yang Shangkun.'
     src:
       c: d44ca257
       rows:
@@ -2707,7 +2772,7 @@ entries:
     thread: china-seven-thousand
     also: [china-zhou, china-foreign]
     c: 'Zhou Enlai joins the drafting committee the Center forms to discuss and revise the report Liu Shaoqi is to give the enlarged Central Work Conference;{1} Jan. 17, the Huairen Tang''s back hall, 3 to 6:30 p.m.: Liu Shaoqi, Deng Xiaoping, Chen Boda, Li Fuchun, Bo Yibo, Li Jingquan, Tao Zhu, Wang Renzhong and others speak first.{3} Chen Yun is at the first meeting; the members include Liu, Zhou, Deng Xiaoping, Chen Yun, Li Fuchun, Li Xiannian and Bo Yibo.{4} Zhou, after Peng Zhen: seek the causes in ourselves; the Chairman saw the problems early; listen to the "boatman."{5} Peng Zhen attends.{6} Ke Qingshi asks whether the Twelve-Year Agricultural Program still stands;{7} says 300 million tons of grain is not possible but 250 million is, and that East China alone could produce 200 million by 1967; asks whether Britain is still to be overtaken in fifteen years and whether to go all out.{8} Liu Shaoqi, Zhou Enlai and others reply that the Program was not properly researched and its grain targets not scientific;{9} Deng Xiaoping, that the higher the figures, the harder to reach them.{10}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 452 (Jan. 17–22, 1962); [[w.macfarquhar-origins-of-the-cultural]], III, 155 (the committee of twenty-one, its members, eight days of sessions from Jan. 17, Mao aloof); [[w.macfarquhar-origins-of-the-cultural]], III, 144, 149 (the redrafting committee for Liu''s written report meets eight days to prepare the second draft); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 545 (Jan. 17–24, 1962; Liu presides at eight meetings of the report drafting committee, which revises the report on the views of the conference''s groups); [[w.yang-jisheng-tiandi-fanfu]], I, 66–67 (Zhou in the drafting committee, after Peng Zhen: seek the causes in ourselves; the errors to be stressed as breaches of Mao Zedong Thought; the Chairman saw the problems early; "listen to the helmsman"); [[w.peng-zhen-nianpu-1902]], IV, 168 (Jan. 17–24, 1962; Peng Zhen at the drafting committee revising Liu''s report); [[w.chen-yun-nianpu-xiuding]], III, 120 (Jan. 17: Chen Yun at the first meeting of the drafting committee, called by Liu Shaoqi; its nineteen members Liu, Zhou, Deng, Chen Yun, Li Fuchun, Li Xiannian, Bo Yibo and others); [[w.macfarquhar-origins-of-the-cultural]], III, 155–56; [[w.yang-shangkun-riji]], II, 114 (Jan. 17, 1962; the drafting committee 起草委员会, 3 to 6:30 p.m., the back hall of Huairen Hall 怀仁堂; the first speakers; the words: 下午3时到6时半); [[w.deng-xiaoping-nianpu-1904]], III, 1684 (Jan. 17, 1962; Deng at the drafting committee, Liu presiding). The first speakers as the diary has them (II, 114: 任重, Wang Renzhong); the line had Song Renqiong. Made public: 1996; 1997. The later sittings, Jan. 18 to 22, and Zhou''s revising of the draft have entries of their own. Check: [[w.macfarquhar-origins-of-the-cultural]], III, 144, 149 has the redrafting committee meet for eight days, Jan. 17 to 24. Check: Chen Yun''s chronology has nineteen members of the drafting committee (III, 120); [[w.peng-zhen-nianpu-1902]], IV, 168, [[w.yang-jisheng-tiandi-fanfu]], I, 66 and MacFarquhar (III, 155) twenty-one. To check: [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 155 n.75, n.78a); [[w.schram-mao-tse-tung-unrehearsed]], 159 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 155 n.77); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 155 n.76, n.78b, n.81; III, 156 n.82a); [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a); [[w.jin-1949-1989-niande-zhongguo]], 399–413 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-b); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1017, 1019–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-e); [[w.zhang-suhua-bianju-qiqian-ren-dahui-shimo]], 110 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 67 n.59). Names: Zhou Enlai, Liu Shaoqi, Chen Yun, Deng Xiaoping, Li Fuchun, Li Xiannian, Bo Yibo, Peng Zhen, Chen Boda, Li Jingquan, Tao Zhu, Wang Renzhong, Ke Qingshi. Check: the day of the replies.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 452 (Jan. 17–22, 1962); [[w.macfarquhar-origins-of-the-cultural]], III, 155 (the committee of twenty-one, its members, eight days of sessions from Jan. 17, Mao aloof); [[w.macfarquhar-origins-of-the-cultural]], III, 144, 149 (the redrafting committee for Liu''s written report meets eight days to prepare the second draft); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 545 (Jan. 17–24, 1962; Liu presides at eight meetings of the report drafting committee, which revises the report on the views of the conference''s groups); [[w.yang-jisheng-tiandi-fanfu]], I, 66–67 (Zhou in the drafting committee, after Peng Zhen: seek the causes in ourselves; the errors to be stressed as breaches of Mao Zedong Thought; the Chairman saw the problems early; "listen to the helmsman"); [[w.peng-zhen-nianpu-1902]], IV, 168 (Jan. 17–24, 1962; Peng Zhen at the drafting committee revising Liu''s report); [[w.chen-yun-nianpu-xiuding]], III, 120 (Jan. 17: Chen Yun at the first meeting of the drafting committee, called by Liu Shaoqi; its nineteen members Liu, Zhou, Deng, Chen Yun, Li Fuchun, Li Xiannian, Bo Yibo and others); [[w.macfarquhar-origins-of-the-cultural]], III, 155–56; [[w.yang-shangkun-riji]], II, 114 (Jan. 17, 1962; the drafting committee 起草委员会, 3 to 6:30 p.m., the back hall of Huairen Hall 怀仁堂; the first speakers; the words: 下午3时到6时半); [[w.deng-xiaoping-nianpu-1904]], III, 1684 (Jan. 17, 1962; Deng at the drafting committee, Liu presiding). The first speakers as the diary has them (II, 114: 任重, Wang Renzhong); the line had Song Renqiong. Made public: abroad, [[w.schram-mao-tse-tung-unrehearsed]], 159 (1974; Mao''s speech of Jan. 30, translated, names the committee and its eight days of sittings; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 155 n.77); in China, [[w.jin-1949-1989-niande-zhongguo]], 399–413 (1989; copyright page seen: no 内部 mark; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-b, for the conference''s course). Printed for internal circulation: [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (the mimeographed text of May 12, 1981, circulated for opinions; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a; on the text, 141 n.14). The later sittings, Jan. 18 to 22, and Zhou''s revising of the draft have entries of their own. Check: [[w.macfarquhar-origins-of-the-cultural]], III, 144, 149 has the redrafting committee meet for eight days, Jan. 17 to 24. Check: Chen Yun''s chronology has nineteen members of the drafting committee (III, 120); [[w.peng-zhen-nianpu-1902]], IV, 168, [[w.yang-jisheng-tiandi-fanfu]], I, 66 and MacFarquhar (III, 155) twenty-one. To check: [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 155 n.75, n.78a); [[w.schram-mao-tse-tung-unrehearsed]], 159 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 155 n.77); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 155 n.76, n.78b, n.81; III, 156 n.82a); [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a); [[w.jin-1949-1989-niande-zhongguo]], 399–413 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-b); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1017, 1019–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-e); [[w.zhang-suhua-bianju-qiqian-ren-dahui-shimo]], 110 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 67 n.59). Names: Zhou Enlai, Liu Shaoqi, Chen Yun, Deng Xiaoping, Li Fuchun, Li Xiannian, Bo Yibo, Peng Zhen, Chen Boda, Li Jingquan, Tao Zhu, Wang Renzhong, Ke Qingshi. Check: the day of the replies. Check: whether Cong Jin, 399–413 gives the drafting committee''s sittings of Jan. 17.'
     src:
       c: 59ad37cf
       rows:
@@ -2775,7 +2840,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives the Japanese trade union delegation led by "Xijing Zongyi" 细井宗一, and "Yanjing Qiujie" 烟井求介, representative of Sōhyō 日本工会总评议会.
     n: '[[w.chen-yi-nianpu]], 908. The words: 下午 (908). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-01-17T04:00Z
       - 1962-01-17T10:00Z
@@ -3057,7 +3122,7 @@ entries:
     thread: china-seven-thousand
     also: [china-agriculture]
     c: 'Redrafting committee: Peng Zhen says the general line is easy to explain, the Great Leap Forward not; that in 1960 the agricultural disaster and the growth of the urban population were underestimated; that the eight-character program was empty talk for want of a directive, with no adjustment until the 1961 Lushan conference. Bo Yibo agrees the general line is the easier to defend. Liu Shaoqi closes the discussion: the Leap may still be named, but looked at in a new, historical way.{1} Peng Zhen says the Center''s blame falls on the Secretariat and, if they deserve it, the Chairman, Liu Shaoqi and the other Standing Committee members;{2} that Mao suggested a transition to communism in three to five years, and advocated universal mess-halls.{3} Deng Xiaoping interrupts, citing Mao''s remark of Dec. 16 on the Secretariat''s report that no one is a sage and his shortcomings may be named.{4} Peng adds that Mao should self-criticize for even a one percent error.{5} The committee sits 3 to 7 p.m.; Song Renqiong, Ulanhu, Liu Lantao and Peng Zhen speak.{6} Peng: Mao''s prestige is "if not Everest, Mount Tai."{7} Zhou at once: it is we, not the chairman, who should take responsibility.{8}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 155–58; [[w.yang-shangkun-riji]], II, 114 (Jan. 18, 1962; the drafting committee, 3 to 7 p.m., the words: 由3时开到7时; Song Renqiong, Ulanhu, Liu Lantao and Peng Zhen 彭真 speak; what they said not given); [[w.deng-xiaoping-nianpu-1904]], III, 1684–1685 (Jan. 18, 1962; Deng at the drafting committee: the fight against decentralism a question to the whole Party; those below see only their small worlds, not their fault; to be led by right thinking to the whole and the long aim); [[w.yang-jisheng-mubei]], II, 1112–1113 n.6 (Peng Zhen on Jan. 18: the Secretariat is first to answer for the errors, and the Chairman, Liu Shaoqi and the Standing Committee too if they should; the transition in three to five years and the mess halls were Mao''s approvals; Deng Xiaoping breaks in with Mao''s saying that the report makes him a sage and that no sage exists; Peng: Mao''s prestige is Everest or Taishan, and those who fear to criticize fall at once); [[w.jian-zhou-enlai]], 461–462 (Peng Zhen: Mao''s prestige like the Himalayas, his mistakes a few tons of earth, yet to be examined; Zhou at once: it is we, not the chairman, who should take responsibility); [[w.yang-jisheng-tiandi-fanfu]], I, 66 (Peng Zhen: the errors first the Secretariat''s; Mao not without error, the transition in three to five years and the mess halls his; his prestige "if not Everest, Mount Tai"; Deng Xiaoping''s interjection: Mao has said the report makes him a sage); [[w.peng-zhen-nianpu-1902]], IV, 168–169 (Jan. 18, 1962; Peng: the gains told fully, the errors thoroughly; "dispersionism" first the Center''s, its departments'' many kinds, then the localities''; not all bourgeois, as Peking''s processing for others (the page''s note: the Peking No. 1 Machine Tool Works'' work on others'' materials, wrongly called "bourgeois thinking" in the draft); 1960 a year of high targets, estimates, procurement and exports; the eight-character line of early 1961 without measures, a year late; the Secretariat first responsible; the errors of Chairman Mao, Shaoqi and the Standing Committee included where due; the three-to-five-year transition and the mess halls approved by Mao; Mao''s prestige if not Everest then Mount Tai, a few tons of earth taken away it is as high; not to examine even one percent, one thousandth, of his errors would leave a bad mark); [[w.yang-shangkun-riji]], II, 114; [[w.yang-jisheng-tiandi-fanfu]], I, 66; [[w.jian-zhou-enlai]], 462; [[w.zhou-enlai-nianpu-1949]], II, 452 (Jan. 18, 1962: Zhou at the drafting committee again). Made public: 1997. To check: [[w.wenzao-guanyu-qiqian-ren-dahuide]], 2–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 156 n.84a); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 156 n.84b); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1026 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 156 n.85); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 157 n.87a); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 157 n.87b); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1026–27 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 157 n.87c); [[w.macfarquhar-origins-of-the-cultural]], II, 130 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 157 n.87d); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 157 n.90a); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 157 n.90b); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 158 n.91a); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 158 n.91b); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 5 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 158 n.92); [[w.peng-zhen-zhuan]], III, 1063 (cited by [[w.jian-zhou-enlai]], 462 n.84b); [[w.wang-haiguang-shiguo-jing-weiqian]], 197 (cited by [[w.jian-zhou-enlai]], 462 n.85). Names: Peng Zhen, Bo Yibo, Liu Shaoqi, Mao Zedong, Deng Xiaoping, Song Renqiong, Liu Lantao, Ulanhu, Zhou Enlai. Check: the day of Bo Yibo''s and Liu''s remarks; the book gives only Peng''s two interventions as the 18th.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 155–58; [[w.yang-shangkun-riji]], II, 114 (Jan. 18, 1962; the drafting committee, 3 to 7 p.m., the words: 由3时开到7时; Song Renqiong, Ulanhu, Liu Lantao and Peng Zhen 彭真 speak; what they said not given); [[w.deng-xiaoping-nianpu-1904]], III, 1684–1685 (Jan. 18, 1962; Deng at the drafting committee: the fight against decentralism a question to the whole Party; those below see only their small worlds, not their fault; to be led by right thinking to the whole and the long aim); [[w.yang-jisheng-mubei]], II, 1112–1113 n.6 (Peng Zhen on Jan. 18: the Secretariat is first to answer for the errors, and the Chairman, Liu Shaoqi and the Standing Committee too if they should; the transition in three to five years and the mess halls were Mao''s approvals; Deng Xiaoping breaks in with Mao''s saying that the report makes him a sage and that no sage exists; Peng: Mao''s prestige is Everest or Taishan, and those who fear to criticize fall at once); [[w.jian-zhou-enlai]], 461–462 (Peng Zhen: Mao''s prestige like the Himalayas, his mistakes a few tons of earth, yet to be examined; Zhou at once: it is we, not the chairman, who should take responsibility); [[w.yang-jisheng-tiandi-fanfu]], I, 66 (Peng Zhen: the errors first the Secretariat''s; Mao not without error, the transition in three to five years and the mess halls his; his prestige "if not Everest, Mount Tai"; Deng Xiaoping''s interjection: Mao has said the report makes him a sage); [[w.peng-zhen-nianpu-1902]], IV, 168–169 (Jan. 18, 1962; Peng: the gains told fully, the errors thoroughly; "dispersionism" first the Center''s, its departments'' many kinds, then the localities''; not all bourgeois, as Peking''s processing for others (the page''s note: the Peking No. 1 Machine Tool Works'' work on others'' materials, wrongly called "bourgeois thinking" in the draft); 1960 a year of high targets, estimates, procurement and exports; the eight-character line of early 1961 without measures, a year late; the Secretariat first responsible; the errors of Chairman Mao, Shaoqi and the Standing Committee included where due; the three-to-five-year transition and the mess halls approved by Mao; Mao''s prestige if not Everest then Mount Tai, a few tons of earth taken away it is as high; not to examine even one percent, one thousandth, of his errors would leave a bad mark); [[w.yang-shangkun-riji]], II, 114; [[w.yang-jisheng-tiandi-fanfu]], I, 66; [[w.jian-zhou-enlai]], 462; [[w.zhou-enlai-nianpu-1949]], II, 452 (Jan. 18, 1962: Zhou at the drafting committee again). Made public: [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (1992; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 156 n.84b). To check: [[w.wenzao-guanyu-qiqian-ren-dahuide]], 2–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 156 n.84a); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 156 n.84b); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1026 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 156 n.85); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 157 n.87a); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 157 n.87b); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1026–27 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 157 n.87c); [[w.macfarquhar-origins-of-the-cultural]], II, 130 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 157 n.87d); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 157 n.90a); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 157 n.90b); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 158 n.91a); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 158 n.91b); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 5 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 158 n.92); [[w.peng-zhen-zhuan]], III, 1063 (cited by [[w.jian-zhou-enlai]], 462 n.84b); [[w.wang-haiguang-shiguo-jing-weiqian]], 197 (cited by [[w.jian-zhou-enlai]], 462 n.85). Names: Peng Zhen, Bo Yibo, Liu Shaoqi, Mao Zedong, Deng Xiaoping, Song Renqiong, Liu Lantao, Ulanhu, Zhou Enlai. Check: the day of Bo Yibo''s and Liu''s remarks; the book gives only Peng''s two interventions as the 18th.'
     src:
       c: 14e11ad0
       rows:
@@ -3330,8 +3395,10 @@ entries:
     date: '1962-01-20'
     thread: china-seven-thousand
     also: [china-zhou]
+    follows:
+      - cal.1962-01-20.china-leadership-4
     c: 'Zhou Enlai sees Li Ruishan, Party secretary of Nangong County, Xingtai prefecture, Hebei, a delegate to the conference: asks about the county''s work, living, population, land and grain yield; tells him to grow more cotton for the state; on summing up work, better short than over; on inspecting it, better over than short.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 453 (Jan. 20, 1962). Made public: 1997. Names: Zhou Enlai, Li Ruishan.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 453 (Jan. 20, 1962). Made public: 1997. The order: after [[cal.1962-01-20.china-leadership-4]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 452, 453). Names: Zhou Enlai, Li Ruishan.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:li-ruishan]
   - id: cal.1962-01-20.china-leadership-3
     when: Jan. 20
@@ -3352,7 +3419,7 @@ entries:
     time: 1962-01-20T07:00Z
     thread: china-seven-thousand
     c: The drafting committee, 3 to 7 p.m., revises the second draft together; part one only, on the lessons of experience.{1} Zhou Enlai attends.{2}
-    n: '[[w.yang-shangkun-riji]], II, 114 (Jan. 20, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1685 (Jan. 20, 1962; Deng at the drafting committee); [[w.zhou-enlai-nianpu-1949]], II, 452 (Jan. 20, 1962). The words: 下午3时到7时 (II, 114). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). See [[cal.1962-01-17.china-leadership]]. Names: Zhou Enlai.'
+    n: '[[w.yang-shangkun-riji]], II, 114 (Jan. 20, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1685 (Jan. 20, 1962; Deng at the drafting committee); [[w.zhou-enlai-nianpu-1949]], II, 452 (Jan. 20, 1962). The words: 下午3时到7时 (II, 114). Made public: [[w.zhou-enlai-nianpu-1949]], II, 452 (1997; marking not seen). See [[cal.1962-01-17.china-leadership]]. Names: Zhou Enlai.'
     src:
       c: 7d946743
       rows:
@@ -3440,7 +3507,7 @@ entries:
       c: 71cfe7e8
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 217: all'
-    tags: [polity:prc, polity:cuba, polity:us, name:zhou-enlai]
+    tags: [polity:prc, polity:cu, polity:us, name:zhou-enlai]
   - id: cal.1962-01-21.china-leadership
     when: Jan. 21
     date: '1962-01-21'
@@ -3473,7 +3540,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 cables the Cuban Foreign Minister firm support for the Cuban government's struggle for its sovereignty and condemns the American plot to use the meeting of American foreign ministers to intervene in Cuba.
     n: '[[w.chen-yi-nianpu]], 908. Names: Chen Yi.'
-    tags: [polity:prc, polity:cuba, name:chen-yi]
+    tags: [polity:prc, polity:cu, name:chen-yi]
   - id: cal.1962-01-21.china-leadership-4
     when: Jan. 21
     date: '1962-01-21'
@@ -3547,8 +3614,10 @@ entries:
     date: '1962-01-22'
     thread: china-seven-thousand
     also: [china-zhou, china-economy]
+    follows:
+      - cal.1962-01-22.china-leadership-3
     c: Zhou Enlai, revising the report's part on centralism, cuts the share of capital investment the state hands down to the localities from 15–20 percent to 10–15; for the key industrial enterprises already handed down, the line "must be taken back in the first quarter of 1962" becomes "arranged within 1962 and taken back by stages."
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 453 (Jan. 22, 1962). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 453 (Jan. 22, 1962). Made public: 1997. The order: after [[cal.1962-01-22.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 452, 453). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1962-01-22.china-leadership-2
     when: Jan. 22
@@ -3568,7 +3637,7 @@ entries:
     time: 1962-01-22T07:00Z
     thread: china-seven-thousand
     c: The drafting committee, 3 to 7 p.m. A little of part three, then the revised part one, in the main settled; Liu Shaoqi 刘少奇 has it printed for the Politburo's members, an enlarged Politburo to take it up within days.{1} Zhou Enlai attends.{2}
-    n: '[[w.yang-shangkun-riji]], II, 115 (Jan. 22, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1685 (Jan. 22–24, 1962; Deng at the drafting committee, which in the main adopts the report); [[w.zhou-enlai-nianpu-1949]], II, 452 (Jan. 22, 1962). The words: 下午3时到7时 (II, 115). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). See [[cal.1962-01-17.china-leadership]]. Names: Liu Shaoqi, Zhou Enlai.'
+    n: '[[w.yang-shangkun-riji]], II, 115 (Jan. 22, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1685 (Jan. 22–24, 1962; Deng at the drafting committee, which in the main adopts the report); [[w.zhou-enlai-nianpu-1949]], II, 452 (Jan. 22, 1962). The words: 下午3时到7时 (II, 115). Made public: [[w.zhou-enlai-nianpu-1949]], II, 452 (1997; marking not seen). See [[cal.1962-01-17.china-leadership]]. Names: Liu Shaoqi, Zhou Enlai.'
     src:
       c: a0e00dd0
       rows:
@@ -3601,8 +3670,9 @@ entries:
     thread: china-center
     follows:
       - cal.1962-01-22.china-leadership-3
+      - cal.1962-01-22.china-leadership-6
     c: Yang Shangkun 杨尚昆 to Mao 毛泽东, by letter, on Liu Shaoqi's 刘少奇 views.
-    n: '[[w.yang-shangkun-riji]], II, 115 (Jan. 22, 1962). The words: 晚间 (II, 115). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Mao Zedong, Liu Shaoqi.'
+    n: '[[w.yang-shangkun-riji]], II, 115 (Jan. 22, 1962). The words: 晚间 (II, 115). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-22.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 115, its order in the item). Names: Yang Shangkun, Mao Zedong, Liu Shaoqi.'
     src:
       c: cd2ce57a
       rows:
@@ -3631,11 +3701,12 @@ entries:
     date: '1962-01-22'
     thread: laos
     c: 'Foreign Office minute: no more work at Geneva but to wait for a united Laotian delegation.'
-    n: '[[w.guan-vietnamese-communists-relations-with]], 216. Made public: 1997. To check: FO 371/166497, DF 2231/21, Jan. 22, 1962, Foreign Office minute (cited by [[w.guan-vietnamese-communists-relations-with]], 216 n.55).'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 216 & n.55. Made public: 1997. To check: FO 371/166497, DF 2231/21, Jan. 22, 1962, Foreign Office minute (cited by [[w.guan-vietnamese-communists-relations-with]], 216 n.55).'
     src:
       c: 460c5aff
       rows:
         - 'via x.1962-01-22.fo-166497-df-2231-21-fo-minute: ?'
+        - 'w.guan-vietnamese-communists-relations-with 216 & n.55: all'
     tags: [polity:uk, vis:only:uk, ok:fields-place]
   - id: cal.1962-01-23.right-and-the-military
     when: Jan. 23
@@ -3714,7 +3785,7 @@ entries:
       c: b7b1ca63
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 217–218: all'
-    tags: [polity:prc, polity:laos, polity:us, name:zhang-hanfu]
+    tags: [polity:prc, polity:la, polity:us, name:zhang-hanfu]
   - id: cal.1962-01-23.china-leadership
     when: Jan. 23
     date: '1962-01-23'
@@ -3768,8 +3839,10 @@ entries:
     date: '1962-01-23'
     time: 1962-01-23T12:30Z
     thread: china-center
+    follows:
+      - cal.1962-01-23.china-leadership-4
     c: Yang Shangkun 杨尚昆, 8:30 p.m. to midnight, hears the reports; to be shortened from the next day.
-    n: '[[w.yang-shangkun-riji]], II, 116 (Jan. 23, 1962). The words: 8时半到12时 (II, 116). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 116 (Jan. 23, 1962). The words: 8时半到12时 (II, 116). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-23.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 116, its order on the page). Names: Yang Shangkun.'
     src:
       c: 20d1c719
       rows:
@@ -3877,7 +3950,7 @@ entries:
     date: '1962-01-24'
     thread: china-mao
     c: Mao accepts the second draft of Liu Shaoqi's written report.{1}
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 144; [[w.macfarquhar-origins-of-the-cultural]], III, 158 (Mao accepts the second draft on Jan. 24); [[w.jianguo-yilai-mao-zedong]], XVI, 198–199 (Jan. 24, 1962; Mao''s note on the General Office''s notice sending the revised first part, and his changes in it); [[w.yang-jisheng-mubei]], II, 1113 (the second draft is out on Jan. 22; on the 24th Mao, having read it, approves its direction); [[w.yang-jisheng-tiandi-fanfu]], I, 67 (the second draft out Jan. 22; Mao on the 24th "approves this direction"). Made public: 1997. To check: [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a); [[w.jin-1949-1989-niande-zhongguo]], 399–413 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-b); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-c); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-d); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1017, 1019–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-e). Names: Mao Zedong, Liu Shaoqi.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 144; [[w.macfarquhar-origins-of-the-cultural]], III, 158 (Mao accepts the second draft on Jan. 24); [[w.jianguo-yilai-mao-zedong]], XVI, 198–199 (Jan. 24, 1962; Mao''s note on the General Office''s notice sending the revised first part, and his changes in it); [[w.yang-jisheng-mubei]], II, 1113 (the second draft is out on Jan. 22; on the 24th Mao, having read it, approves its direction); [[w.yang-jisheng-tiandi-fanfu]], I, 67 (the second draft out Jan. 22; Mao on the 24th "approves this direction"). Made public: [[w.jin-1949-1989-niande-zhongguo]], 399–413 (1989; copyright page seen: no 内部 mark; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-b). Printed for internal circulation: [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (the mimeographed text of May 12, 1981, circulated for opinions; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a; on the text, 141 n.14). To check: [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a); [[w.jin-1949-1989-niande-zhongguo]], 399–413 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-b); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-c); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-d); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1017, 1019–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-e). Names: Mao Zedong, Liu Shaoqi.'
     src:
       c: c1d1245a
       rows:
@@ -3908,7 +3981,7 @@ entries:
       c: d003b36b
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 218: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-01-24.china-leadership-2
     when: Jan. 24
     date: '1962-01-24'
@@ -3944,8 +4017,10 @@ entries:
     when: Jan. 24
     date: '1962-01-24'
     thread: china-center
+    follows:
+      - cal.1962-01-24.china-leadership-3
     c: Wang Dongxing 汪东兴, Chen Boda 陈伯达 and Tian Jiaying 田家英 to Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 116 (Jan. 24, 1962). The words: 晚间 (II, 116). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Wang Dongxing, Chen Boda, Tian Jiaying, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 116 (Jan. 24, 1962). The words: 晚间 (II, 116). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-01-24.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 116, its order on the page). Names: Wang Dongxing, Chen Boda, Tian Jiaying, Yang Shangkun.'
     src:
       c: 2ad2494c
       rows:
@@ -3963,7 +4038,7 @@ entries:
     thread: china-foreign
     c: Peking 北京. Zhu De 朱德 meets Liao Guanning 廖关宁, secretary of a Peruvian market trade union organization 秘鲁市场工会组织.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1825. Names: Zhu De.'
-    tags: [polity:prc, polity:peru, name:zhu-de]
+    tags: [polity:prc, polity:pe, name:zhu-de]
   - id: cal.1962-01-24.cities-and-housing
     when: Jan. 24
     date: '1962-01-24'
@@ -4058,7 +4133,7 @@ entries:
     thread: china-seven-thousand
     also: [china-liu]
     c: 'Huairen Hall.{1} The enlarged Politburo, Liu Shaoqi presiding, in the main adopts the report''s second draft: three parts, the present situation and tasks, centralization and unity, the Party''s problems.{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 25, 1962. [[w.zhou-enlai-nianpu-1949]], II, 454 (Jan. 25, 1962: Zhou Enlai attends the enlarged Politburo); [[w.macfarquhar-origins-of-the-cultural]], III, 144–145 (the Politburo meeting, Jan. 25; the second draft); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 545–546 (Jan. 25, 1962; Liu presides at the enlarged Politburo meeting, which discusses and in the main passes the report drafted under him; in discussion Liu: here is a conference of seven thousand, county first and second secretaries and men of every plant and department; so many must unify thinking and understanding; since 1958 so many problems have arisen, with many successes and many faults and errors, and how to see them is the great question; unified understanding and thinking, so later also a unified plan and action, is the key question of this critical time for the Party); [[w.yang-shangkun-riji]], II, 116 (Jan. 25, 1962; 3 to 6:30 p.m., Huairen Hall: the enlarged Politburo in the main adopts Liu Shaoqi''s report; the chair not named); [[w.deng-xiaoping-nianpu-1904]], III, 1685–1686 (Jan. 25, 1962; afternoon; Deng at the enlarged Politburo: the report sums up twelve years, the last four chiefly; names the chief contradiction; treats the Party; its direction and its summing-up matter greatly to the whole Party); [[w.mao-zedong-zhuan]], V, ch. 69 n.14 (Jan. 25, afternoon, Huairen Tang: Liu Shaoqi presides over the enlarged Politburo on the revised draft, which they in the main approve for the conference). [[w.yang-jisheng-mubei]], II, 1113 (on Jan. 25 Liu presides at Huairen Hall over the enlarged Politburo, which passes the report); [[w.yang-jisheng-tiandi-fanfu]], I, 67 (Liu presides, the Huairen Tang; the report adopted); [[w.peng-zhen-nianpu-1902]], IV, 169 (Jan. 25, 1962, afternoon; Peng Zhen at the enlarged Politburo, Liu Shaoqi presiding, which in the main approves the revised report; Mao: "赞成这个方向"); [[w.zhu-de-nianpu-xinbian]], III, 1825 (Jan. 25, 1962; Zhu De 朱德 at the enlarged Politburo 中共中央政治局扩大会议). Made public: 1996. To check: [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a); [[w.jin-1949-1989-niande-zhongguo]], 399–413 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-b); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-c); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-d); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1017, 1019–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-e); Liu Shaoqi 刘少奇, speech at the enlarged Politburo meeting 中共中央政治局扩大会议, Jan. 25, 1962 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 69 n.14). See [[cal.1962-01-16.china-leadership]]. Names: Liu Shaoqi.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 25, 1962. [[w.zhou-enlai-nianpu-1949]], II, 454 (Jan. 25, 1962: Zhou Enlai attends the enlarged Politburo); [[w.macfarquhar-origins-of-the-cultural]], III, 144–145 (the Politburo meeting, Jan. 25; the second draft); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 545–546 (Jan. 25, 1962; Liu presides at the enlarged Politburo meeting, which discusses and in the main passes the report drafted under him; in discussion Liu: here is a conference of seven thousand, county first and second secretaries and men of every plant and department; so many must unify thinking and understanding; since 1958 so many problems have arisen, with many successes and many faults and errors, and how to see them is the great question; unified understanding and thinking, so later also a unified plan and action, is the key question of this critical time for the Party); [[w.yang-shangkun-riji]], II, 116 (Jan. 25, 1962; 3 to 6:30 p.m., Huairen Hall: the enlarged Politburo in the main adopts Liu Shaoqi''s report; the chair not named); [[w.deng-xiaoping-nianpu-1904]], III, 1685–1686 (Jan. 25, 1962; afternoon; Deng at the enlarged Politburo: the report sums up twelve years, the last four chiefly; names the chief contradiction; treats the Party; its direction and its summing-up matter greatly to the whole Party); [[w.mao-zedong-zhuan]], V, ch. 69 n.14 (Jan. 25, afternoon, Huairen Tang: Liu Shaoqi presides over the enlarged Politburo on the revised draft, which they in the main approve for the conference). [[w.yang-jisheng-mubei]], II, 1113 (on Jan. 25 Liu presides at Huairen Hall over the enlarged Politburo, which passes the report); [[w.yang-jisheng-tiandi-fanfu]], I, 67 (Liu presides, the Huairen Tang; the report adopted); [[w.peng-zhen-nianpu-1902]], IV, 169 (Jan. 25, 1962, afternoon; Peng Zhen at the enlarged Politburo, Liu Shaoqi presiding, which in the main approves the revised report; Mao: "赞成这个方向"); [[w.zhu-de-nianpu-xinbian]], III, 1825 (Jan. 25, 1962; Zhu De 朱德 at the enlarged Politburo 中共中央政治局扩大会议). Made public: [[w.jin-1949-1989-niande-zhongguo]], 399–413 (1989; copyright page seen: no 内部 mark; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-b). Printed for internal circulation: [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (the mimeographed text of May 12, 1981, circulated for opinions; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a; on the text, 141 n.14). To check: [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a); [[w.jin-1949-1989-niande-zhongguo]], 399–413 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-b); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-c); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-d); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1017, 1019–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-e); Liu Shaoqi 刘少奇, speech at the enlarged Politburo meeting 中共中央政治局扩大会议, Jan. 25, 1962 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 69 n.14). See [[cal.1962-01-16.china-leadership]]. Names: Liu Shaoqi.'
     src:
       c: e2f58d5a
       rows:
@@ -4197,7 +4272,7 @@ entries:
     date: '1962-01-26'
     thread: china-leadership
     c: The second draft of Liu Shaoqi's written report, revised for the conferees' criticisms, is presented to them.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 144–145; [[w.macfarquhar-origins-of-the-cultural]], III, 151–52 (the revised report circulated Jan. 26; its demands on discipline, the 3/8 rules). Made public: 1997. To check: [[w.shaoqi-liu-shaoqi-xuanji-selected]], 349–417 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 145 n.27a); [[w.selected-works-of-liu]], 2, 328–96 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 145 n.27b); [[w.qi-qian-ren-dahui]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 145 n.27c); [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a); [[w.jin-1949-1989-niande-zhongguo]], 399–413 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-b); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-c); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-d); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1017, 1019–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-e). Names: Liu Shaoqi.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 144–145; [[w.macfarquhar-origins-of-the-cultural]], III, 151–52 (the revised report circulated Jan. 26; its demands on discipline, the 3/8 rules). Made public: [[w.shaoqi-liu-shaoqi-xuanji-selected]], 349–417 (1985; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 145 n.27a). Printed for internal circulation: the report as issued to the conference, Jan. 26, 1962. To check: [[w.shaoqi-liu-shaoqi-xuanji-selected]], 349–417 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 145 n.27a); [[w.selected-works-of-liu]], 2, 328–96 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 145 n.27b); [[w.qi-qian-ren-dahui]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 145 n.27c); [[w.tianrong-guanyu-yijiuliuer-nian-qiqian]], 6–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-a); [[w.jin-1949-1989-niande-zhongguo]], 399–413 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-b); [[w.wenzao-guanyu-qiqian-ren-dahuide]], 4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-c); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-d); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1017, 1019–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-e). Names: Liu Shaoqi.'
     src:
       c: dcdeaca6
       rows:
@@ -4224,7 +4299,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 218: all'
         - 'w.chen-yi-nianpu 908: ?'
-    tags: [polity:prc, polity:india, name:chen-yi]
+    tags: [polity:prc, polity:in, name:chen-yi]
     time_range:
       - 1962-01-26T11:00Z
       - 1962-01-26T14:00Z
@@ -4341,8 +4416,10 @@ entries:
     place: peking
     thread: china-seven-thousand
     also: [china-mao]
+    follows:
+      - cal.1962-01-27.china-leadership-2
     c: 'The Great Hall, 2 p.m.{1} Mao presides over the Work Conference''s plenary session.{2} Liu Shaoqi''s oral report: nationally the errors and the successes stand not as one finger to nine but as three to seven;{3} in some regions the errors the greater;{4} the peasants'' phrase, "three parts natural calamity, seven parts man-made";{5} the center first to answer for the errors, the State Council included;{6} the ten-year goals of 1963–72 may be thought too low.{7} Mao interjects: the center''s own improper things included;{8} the slogans yet to be cleared up;{9} the goals may not be reached;{10} local interests to be looked after.{11} Three hours, to 5:10 p.m.{12} Industry down 40 percent or more, "a great saddle."{13} Of Peng Dehuai: particulars of his letter fit the facts, but he long had a small clique in the Party, a remnant of the Gao–Rao group, with foreign backing;{14} all may be rehabilitated but he. Mao: "so long as it is not illicit relations with foreign countries."{15} Zhou Enlai, Deng Xiaoping and Peng Zhen attend.{16} Liu heard the peasants'' saying in Hunan; the slogans to clear up include "as bold as the man, as high the yield."{17} Some 7,000 cadres hear him.{18} The oral report held a passage on Peng Dehuai of about 1,100 characters, cut from Liu''s *Selected Works*.{19}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 27, 1962. [[w.zhou-enlai-nianpu-1949]], II, 454 (Jan. 27, 1962: Zhou Enlai attends the plenary); [[w.macfarquhar-origins-of-the-cultural]], III, 158–66 (the speech: natural and human causes, seven fingers to three, Xinyang and Tianshui, the three red banners, Peng Dehuai, trade; Mao''s interruptions at 159, 160, 163); [[w.lengxi-shinian-lunzhan-1956-1966]], 482–486 (Liu, in his speech explaining the written report, takes the international matter first: Moscow-type revisionism from the Twentieth Congress, now a fair system after the Twenty-second, the "four antis"; the 1957 and 1960 meetings checked but did not bind; the Soviet break with Albania; the Soviets as bad to friends, mild to foes; division of the movement unavoidable, good in a sense; for Sino-Soviet relations three possibilities, as now, worse without a break, an open break, cadres to prepare for the worst; self-reliance, trade with imperialism if Soviet trade stops); [[w.macfarquhar-origins-of-the-cultural]], III, 144–145 (Liu''s plenary address on the second draft); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 547–548 (Jan. 27, 1962; Liu''s supplementary talk to the enlarged conference: shortcomings and successes were once spoken of as one finger to nine, but for the country as a whole they are three fingers to seven, and in some places more than three fingers; in Hunan the peasants say "three parts natural calamity, seven parts man-made"; in a part of the country faults and errors are the main thing, not successes; to admit faults, sum up experience and learn; to clear up the slogans of recent years, "as bold as the man, as high the yield" and the labelling of attention to objective conditions as the "theory of conditions," and the claim that "left" is better than right; the Party is to take up again the tradition of seeking truth from facts, investigate, and develop democracy within the Party and among the people; the talk is in his Selected Works); [[w.yang-shangkun-riji]], II, 117 (Jan. 27, 1962; the Great Hall, 2 p.m.; Liu Shaoqi''s report three hours, to 5:10; Mao, presiding, announces group discussion the next day); [[w.deng-xiaoping-nianpu-1904]], III, 1686 (Jan. 27, 1962; afternoon; Deng at the plenary: Liu, errors and successes perhaps three fingers to seven nationally, more in some regions; "three parts natural disaster, seven parts man-made" in some places; Mao sets the following days); [[w.mao-zedong-zhuan]], V, ch. 69 nn.16, 18 (Jan. 27, afternoon plenary, Mao presiding: Liu''s oral report on four matters, the international and domestic situation, centralized unity and Party style; the account of the faults, three parts to seven, no longer one finger to nine; Mao fixes the days left, to end by Jan. 30 or 31). [[w.dikotter-maos-great-famine]], 335–336 n.1 (Liu speaks three hours to the 7,000 cadres: successes to errors seven to three, not nine fingers to one; in places the errors greater, as in Xinyang and Tianshui; the Hunan saying of 30 per cent natural calamities, 70 per cent man-made; Mao interrupts him on the number of regions with falling output); [[w.yang-jisheng-mubei]], II, 1113–1115 n.9 (2 p.m., Mao presiding; Liu speaks three hours: the successes and the faults no longer one finger to nine but three to seven, in some regions the faults the larger; the peasants'' phrase, three parts natural calamity, seven parts man-made; the Center first to answer, then the provincial committees; the three red banners to be tried by practice; Mao puts in that quite a few have had edema); [[w.yang-jisheng-mubei]], II, 1125–1126 n.29 (Liu''s oral report held a passage on Peng Dehuai of about 1,100 characters, cut from his *Selected Works*: the struggle against Peng at Lushan was wholly necessary, not because of his letter, some of whose particulars fit the facts, but because for long he had had a small clique in the Party, a remnant of the Gao–Rao group and its main member, with an international background, its anti-Party acts tied to subversion by certain foreigners in China, and plotting to usurp the Party); [[w.yang-jisheng-mubei]], II, 648 ("three parts natural disaster, seven parts man-made"); [[w.jian-zhou-enlai]], 461 (Liu: 30 percent natural disasters, 70 percent human mistakes; the peasants will not be convinced otherwise); [[w.yang-jisheng-tiandi-fanfu]], I, 67–68 (the outline circulated beforehand to Mao and the Standing Committee and agreed; 2 p.m., Mao presiding; three hours; the output of industry down by 40 percent or more, "a saddle"; "three parts natural disaster, seven parts man-made"; three fingers to seven; the Center first responsible; the three red flags still to be tested in practice; Liu also on Peng Dehuai and Gao Gang); [[w.yang-jisheng-tiandi-fanfu]], I, 77 (Liu: Peng Dehuai has long had a small clique in the Party, took part in the Gao–Rao clique, used Gao Gang; both had foreign backing; Peng wanted to usurp the Party); [[w.peng-zhen-nianpu-1902]], IV, 169 (Jan. 27, 1962, afternoon; Peng Zhen at the plenary, Mao presiding; on Mao''s view Liu''s written report printed and Liu explains it orally: three years'' fall in farm output large, industry down over 40 percent in 1961, "a great saddle"; natural disasters and errors since 1958, in some areas the errors chief); [[w.peng-zhen-nianpu-1902]], IV, 169–170 (Jan. 27, 1962; Liu: "三分天灾，七分人祸" as Hunan peasants say of some places; the "three red banners" kept, to be judged after five or ten years; wrong slogans such as "人有多大胆，地有多高产" and "conditions-only theory" corrected; Mao arranges the coming days); [[w.dikotter-cultural-revolution]], 11–12 n.13 (Liu, before a packed audience: the farmers of Hunan hold the disaster 70 percent man-made, 30 percent natural; "man-made disaster" (renhuo); successes to setbacks seven to three, not nine fingers to one; Mao interrupts: not a small number of regions at all, in Hebei only 20 percent of regions fell in output, in Jiangsu 30 percent rose year after year); [[w.pu-weihua-zalan-jiu-shijie]], 5 (Liu: the economy''s grave difficulties "three parts natural calamity, seven parts man-made"; of the Three Red Banners, some questions not yet clear; after five or ten years more can be concluded); [[w.peng-dehuai-nianpu]], 771 (Liu Shaoqi 刘少奇, in the written report and his speech, on Peng Dehuai 彭德怀: many of the concrete matters in his letter fitted the facts, and a Politburo member writing to the Chairman commits no error even if some of his views are wrong; but he long had a small group in the Party, took part in the Gao Gang–Rao Shushi 高岗、饶漱石 anti-Party group as a chief member, had "international backing," and carried on factional activity behind the Center''s back; all may be rehabilitated but Peng. Mao Zedong 毛泽东 interjects: "So long as it is not illicit relations with foreign countries" 里通外国); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 547–548; [[w.dikotter-maos-great-famine]], 335; [[w.yang-jisheng-mubei]], II, 1125; [[w.peng-dehuai-nianpu]], 771. Made public: 1996. To check: Liu''s oral report and the written report as adopted (the nianpu gives the oral report''s words and Mao''s interjections); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 418–43 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 158 n.96a); Liu Shaoqi, speech of Jan. 27, 1962, mimeographed version (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 158 n.96b); [[w.qi-qian-ren-dahui]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 158 n.96c); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 159 n.99a); Liu Shaoqi, speech of Jan. 27, 1962, mimeographed version (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 159 n.99b); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 420–21 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 160 n.104); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 160 n.106); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 421 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 160 n.107); Liu Shaoqi, speech of Jan. 27, 1962, mimeographed version, 13–14 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 162 n.119); [[w.selected-works-of-liu]], 2, 328–96 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 145 n.27b); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1017, 1019–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-e); Liu Shaoqi 刘少奇, oral report to the enlarged Central Work Conference, Jan. 27, 1962; [[w.shaoqi-liu-shaoqi-xuanji-selected]], 418–443 (cited by [[w.mao-zedong-zhuan]], V, ch. 69 n.16); Record of the enlarged Central Work Conference 扩大的中央工作会议记录, Jan. 27, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 69 n.18); Liu Shaoqi, speech of Jan. 27, 1962, Gansu Provincial Archives, 91-18-493, pp. 58–60 and 62 (cited by [[w.dikotter-maos-great-famine]], 336 n.1); Wang Nianyi 王年一, 〈漫談文革〉, *Ershiyi shiji* 《二十一世紀》, Oct. 2006 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 77 n.87); [[w.sheng-zhongguo-gongchan-dangde-qishi]], 442 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 5 n.9). See [[cal.1962-01-26.china-leadership]]. Names: Mao Zedong, Liu Shaoqi, Peng Dehuai, Zhou Enlai, Deng Xiaoping, Peng Zhen.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 27, 1962. [[w.zhou-enlai-nianpu-1949]], II, 454 (Jan. 27, 1962: Zhou Enlai attends the plenary); [[w.macfarquhar-origins-of-the-cultural]], III, 158–66 (the speech: natural and human causes, seven fingers to three, Xinyang and Tianshui, the three red banners, Peng Dehuai, trade; Mao''s interruptions at 159, 160, 163); [[w.lengxi-shinian-lunzhan-1956-1966]], 482–486 (Liu, in his speech explaining the written report, takes the international matter first: Moscow-type revisionism from the Twentieth Congress, now a fair system after the Twenty-second, the "four antis"; the 1957 and 1960 meetings checked but did not bind; the Soviet break with Albania; the Soviets as bad to friends, mild to foes; division of the movement unavoidable, good in a sense; for Sino-Soviet relations three possibilities, as now, worse without a break, an open break, cadres to prepare for the worst; self-reliance, trade with imperialism if Soviet trade stops); [[w.macfarquhar-origins-of-the-cultural]], III, 144–145 (Liu''s plenary address on the second draft); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 547–548 (Jan. 27, 1962; Liu''s supplementary talk to the enlarged conference: shortcomings and successes were once spoken of as one finger to nine, but for the country as a whole they are three fingers to seven, and in some places more than three fingers; in Hunan the peasants say "three parts natural calamity, seven parts man-made"; in a part of the country faults and errors are the main thing, not successes; to admit faults, sum up experience and learn; to clear up the slogans of recent years, "as bold as the man, as high the yield" and the labelling of attention to objective conditions as the "theory of conditions," and the claim that "left" is better than right; the Party is to take up again the tradition of seeking truth from facts, investigate, and develop democracy within the Party and among the people; the talk is in his Selected Works); [[w.yang-shangkun-riji]], II, 117 (Jan. 27, 1962; the Great Hall, 2 p.m.; Liu Shaoqi''s report three hours, to 5:10; Mao, presiding, announces group discussion the next day); [[w.deng-xiaoping-nianpu-1904]], III, 1686 (Jan. 27, 1962; afternoon; Deng at the plenary: Liu, errors and successes perhaps three fingers to seven nationally, more in some regions; "three parts natural disaster, seven parts man-made" in some places; Mao sets the following days); [[w.mao-zedong-zhuan]], V, ch. 69 nn.16, 18 (Jan. 27, afternoon plenary, Mao presiding: Liu''s oral report on four matters, the international and domestic situation, centralized unity and Party style; the account of the faults, three parts to seven, no longer one finger to nine; Mao fixes the days left, to end by Jan. 30 or 31). [[w.dikotter-maos-great-famine]], 335–336 n.1 (Liu speaks three hours to the 7,000 cadres: successes to errors seven to three, not nine fingers to one; in places the errors greater, as in Xinyang and Tianshui; the Hunan saying of 30 per cent natural calamities, 70 per cent man-made; Mao interrupts him on the number of regions with falling output); [[w.yang-jisheng-mubei]], II, 1113–1115 n.9 (2 p.m., Mao presiding; Liu speaks three hours: the successes and the faults no longer one finger to nine but three to seven, in some regions the faults the larger; the peasants'' phrase, three parts natural calamity, seven parts man-made; the Center first to answer, then the provincial committees; the three red banners to be tried by practice; Mao puts in that quite a few have had edema); [[w.yang-jisheng-mubei]], II, 1125–1126 n.29 (Liu''s oral report held a passage on Peng Dehuai of about 1,100 characters, cut from his *Selected Works*: the struggle against Peng at Lushan was wholly necessary, not because of his letter, some of whose particulars fit the facts, but because for long he had had a small clique in the Party, a remnant of the Gao–Rao group and its main member, with an international background, its anti-Party acts tied to subversion by certain foreigners in China, and plotting to usurp the Party); [[w.yang-jisheng-mubei]], II, 648 ("three parts natural disaster, seven parts man-made"); [[w.jian-zhou-enlai]], 461 (Liu: 30 percent natural disasters, 70 percent human mistakes; the peasants will not be convinced otherwise); [[w.yang-jisheng-tiandi-fanfu]], I, 67–68 (the outline circulated beforehand to Mao and the Standing Committee and agreed; 2 p.m., Mao presiding; three hours; the output of industry down by 40 percent or more, "a saddle"; "three parts natural disaster, seven parts man-made"; three fingers to seven; the Center first responsible; the three red flags still to be tested in practice; Liu also on Peng Dehuai and Gao Gang); [[w.yang-jisheng-tiandi-fanfu]], I, 77 (Liu: Peng Dehuai has long had a small clique in the Party, took part in the Gao–Rao clique, used Gao Gang; both had foreign backing; Peng wanted to usurp the Party); [[w.peng-zhen-nianpu-1902]], IV, 169 (Jan. 27, 1962, afternoon; Peng Zhen at the plenary, Mao presiding; on Mao''s view Liu''s written report printed and Liu explains it orally: three years'' fall in farm output large, industry down over 40 percent in 1961, "a great saddle"; natural disasters and errors since 1958, in some areas the errors chief); [[w.peng-zhen-nianpu-1902]], IV, 169–170 (Jan. 27, 1962; Liu: "三分天灾，七分人祸" as Hunan peasants say of some places; the "three red banners" kept, to be judged after five or ten years; wrong slogans such as "人有多大胆，地有多高产" and "conditions-only theory" corrected; Mao arranges the coming days); [[w.dikotter-cultural-revolution]], 11–12 n.13 (Liu, before a packed audience: the farmers of Hunan hold the disaster 70 percent man-made, 30 percent natural; "man-made disaster" (renhuo); successes to setbacks seven to three, not nine fingers to one; Mao interrupts: not a small number of regions at all, in Hebei only 20 percent of regions fell in output, in Jiangsu 30 percent rose year after year); [[w.pu-weihua-zalan-jiu-shijie]], 5 (Liu: the economy''s grave difficulties "three parts natural calamity, seven parts man-made"; of the Three Red Banners, some questions not yet clear; after five or ten years more can be concluded); [[w.peng-dehuai-nianpu]], 771 (Liu Shaoqi 刘少奇, in the written report and his speech, on Peng Dehuai 彭德怀: many of the concrete matters in his letter fitted the facts, and a Politburo member writing to the Chairman commits no error even if some of his views are wrong; but he long had a small group in the Party, took part in the Gao Gang–Rao Shushi 高岗、饶漱石 anti-Party group as a chief member, had "international backing," and carried on factional activity behind the Center''s back; all may be rehabilitated but Peng. Mao Zedong 毛泽东 interjects: "So long as it is not illicit relations with foreign countries" 里通外国); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 547–548; [[w.dikotter-maos-great-famine]], 335; [[w.yang-jisheng-mubei]], II, 1125; [[w.peng-dehuai-nianpu]], 771. Made public: the oral report, [[w.shaoqi-liu-shaoqi-xuanji-selected]], 418–443 (1985; marking not seen; without the passage on Peng Dehuai; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 158 n.96a). The order: after [[cal.1962-01-27.china-leadership-2]], the printed order alone ([[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 546–547, 547–548). To check: Liu''s oral report and the written report as adopted (the nianpu gives the oral report''s words and Mao''s interjections); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 418–43 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 158 n.96a); [[w.jin-1949-1989-niande-zhongguo]], 494 (Mao''s and Zhou''s interjection on Peng Dehuai; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 163 n.126); Liu Shaoqi, speech of Jan. 27, 1962, mimeographed version (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 158 n.96b); [[w.qi-qian-ren-dahui]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 158 n.96c); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 159 n.99a); Liu Shaoqi, speech of Jan. 27, 1962, mimeographed version (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 159 n.99b); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 420–21 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 160 n.104); [[w.xiangqian-qiqian-ren-dahui-shimo]], 28 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 160 n.106); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 421 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 160 n.107); Liu Shaoqi, speech of Jan. 27, 1962, mimeographed version, 13–14 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 162 n.119); [[w.selected-works-of-liu]], 2, 328–96 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 145 n.27b); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1017, 1019–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 144 n.sources-e); Liu Shaoqi 刘少奇, oral report to the enlarged Central Work Conference, Jan. 27, 1962; [[w.shaoqi-liu-shaoqi-xuanji-selected]], 418–443 (cited by [[w.mao-zedong-zhuan]], V, ch. 69 n.16); Record of the enlarged Central Work Conference 扩大的中央工作会议记录, Jan. 27, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 69 n.18); Liu Shaoqi, speech of Jan. 27, 1962, Gansu Provincial Archives, 91-18-493, pp. 58–60 and 62 (cited by [[w.dikotter-maos-great-famine]], 336 n.1); Wang Nianyi 王年一, 〈漫談文革〉, *Ershiyi shiji* 《二十一世紀》, Oct. 2006 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 77 n.87); [[w.sheng-zhongguo-gongchan-dangde-qishi]], 442 (cited by [[w.pu-weihua-zalan-jiu-shijie]], 5 n.9). See [[cal.1962-01-26.china-leadership]]. Names: Mao Zedong, Liu Shaoqi, Peng Dehuai, Zhou Enlai, Deng Xiaoping, Peng Zhen.'
     src:
       c: b4ef2115
       rows:
@@ -4401,7 +4478,7 @@ entries:
     thread: china-seven-thousand
     also: [china-liu, china-economy]
     c: 'Liu Shaoqi, for the Central Committee, presents the written report to the enlarged Central Work Conference, formally issued to the participants. It analyzes the economy''s present state and the causes of the difficulties, sums up the lessons of socialist construction since 1958 and takes the Central Committee''s responsibility. The main faults and errors since 1958: plan targets for industry and agriculture too high and the capital construction line too long, so the national economy''s proportions, consumption and accumulation, fell badly out of balance; in the communes many places for a time blurred the line between collective and whole-people ownership, broke the rules of pay by work and exchange at equal value, and did the "communist wind" and other egalitarianism; many complete industrial systems set up everywhere and too much power sent down, so decentralism grew; the speed of farm growth overestimated and construction demanded too fast, so the town population grew wrongly large. The causes: the Party''s inexperience in building, and many leading comrades not modest and careful enough, against the Party''s tradition of seeking truth and the mass line, and in some degree weakening democratic centralism. The present difficulties are fairly serious and must be reckoned fully; adjustment begun in agriculture a year before is to go on for a time. The report is in his Selected Works.'
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 546–547 (Jan. 27, 1962). Made public: 1996. To check: [[w.shaoqi-liu-shaoqi-xuanji-selected]], the report to the enlarged Central Work Conference (cited by [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 547). Names: Liu Shaoqi.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 546–547 (Jan. 27, 1962). Made public: [[w.shaoqi-liu-shaoqi-xuanji-selected]], the report to the enlarged Central Work Conference (1985; marking not seen; cited by [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 547). Printed for internal circulation: the report as issued to the conference, Jan. 1962. To check: [[w.shaoqi-liu-shaoqi-xuanji-selected]], the report to the enlarged Central Work Conference (cited by [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 547). Names: Liu Shaoqi.'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1962-01-27.china-leadership-3
     when: Jan. 27
@@ -4566,9 +4643,11 @@ entries:
     date: '1962-01-28'
     thread: china-foreign
     also: [laos]
+    follows:
+      - cal.1962-01-28.china-leadership-6
     c: Chen Yi 陈毅 at the airport welcomes Prince Souphanouvong in Peking 北京 on his way home from Geneva.
-    n: '[[w.chen-yi-nianpu]], 908–909. The words: 下午 (908–909). Names: Chen Yi, Souphanouvong.'
-    tags: [polity:prc, polity:laos, name:chen-yi, name:souphanouvong, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 908–909. The words: 下午 (908–909). The order: after [[cal.1962-01-28.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 908–909, its order on the page). Names: Chen Yi, Souphanouvong.'
+    tags: [polity:prc, polity:la, name:chen-yi, name:souphanouvong, ok:fields-place]
     time_range:
       - 1962-01-28T04:00Z
       - 1962-01-28T10:00Z
@@ -4579,8 +4658,11 @@ entries:
     date: '1962-01-28'
     thread: china-foreign
     also: [vietnam-hanoi]
+    follows:
+      - cal.1962-01-28.china-leadership-6
+      - cal.1962-01-28.china-leadership-7
     c: Chen Yi 陈毅 at the airport welcomes Hoàng Văn Hoan 黄文欢, special adviser to the Vietnamese government delegation, in Peking 北京 on his way home from Geneva.
-    n: '[[w.chen-yi-nianpu]], 909. The words: 下午 (909). Names: Chen Yi, Hoàng Văn Hoan.'
+    n: '[[w.chen-yi-nianpu]], 909. The words: 下午 (909). The order: after [[cal.1962-01-28.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 908, 909). The order: after [[cal.1962-01-28.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 908–909, 909). Names: Chen Yi, Hoàng Văn Hoan.'
     tags: [polity:prc, polity:drv, name:chen-yi, ok:fields-place, name:hoang-van-hoan]
     time_range:
       - 1962-01-28T04:00Z
@@ -4679,7 +4761,7 @@ entries:
     follows:
       - cal.1962-01-29.china-leadership
     c: After Lin Biao's speech Mao asks the Chief of the General Staff, Luo Ruiqing, whether he could make such a speech;{1} Luo says he could not.{2}
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 168–69; [[w.jin-1949-1989-niande-zhongguo]], 413 (毛泽东对罗瑞卿说：林彪同志的讲话水平很高，这样的讲话你们作得出来吗？（大意）; Luo: he cannot; no day given, after Mao''s praise of the speech "at the time"); [[w.teiwes-tragedy-of-lin-biao]], 196 (Mao''s question to Luo, "Can you write anything as good as Lin Biao''s speech?", dated Apr. 29, 1962). Made public: 1997. To check: [[w.yao-luo-ruiqing]], 207 (cited by [[w.teiwes-tragedy-of-lin-biao]], 196 n.62). Names: Mao Zedong, Luo Ruiqing, Lin Biao. Check: the day; Huang Yao ([[w.yao-san-ci-danan-buside]], 206–7, read) puts the question in two talks with Luo at Wuhan on Apr. 29 and 30, 1962, Luo answering that he could never give such a speech, and Teiwes (196) follows it; Cong Jin (413), MacFarquhar''s source (III, 169 n.150), gives no day; the Mao nianpu has no item for Apr. 28–30; if the day moves, the link to the plenary goes. Check: Cong Jin (413) printed the exchange in 1989, before the year made public here, if that printing was open (marking not seen).'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 168–69; [[w.jin-1949-1989-niande-zhongguo]], 413 (毛泽东对罗瑞卿说：林彪同志的讲话水平很高，这样的讲话你们作得出来吗？（大意）; Luo: he cannot; no day given, after Mao''s praise of the speech "at the time"); [[w.teiwes-tragedy-of-lin-biao]], 196 (Mao''s question to Luo, "Can you write anything as good as Lin Biao''s speech?", dated Apr. 29, 1962). Made public: [[w.jin-1949-1989-niande-zhongguo]], 413 (1989; copyright page seen: no 内部 mark). To check: [[w.yao-luo-ruiqing]], 207 (cited by [[w.teiwes-tragedy-of-lin-biao]], 196 n.62). Names: Mao Zedong, Luo Ruiqing, Lin Biao. Check: the day; Huang Yao ([[w.yao-san-ci-danan-buside]], 206–7, read) puts the question in two talks with Luo at Wuhan on Apr. 29 and 30, 1962, Luo answering that he could never give such a speech, and Teiwes (196) follows it; Cong Jin (413), MacFarquhar''s source (III, 169 n.150), gives no day; the Mao nianpu has no item for Apr. 28–30; if the day moves, the link to the plenary goes.'
     src:
       c: 36d752a0
       rows:
@@ -4897,7 +4979,7 @@ entries:
     thread: china-seven-thousand
     also: [china-polemic, china-mao-foreign]
     c: 'The Great Hall, 4 p.m.{1} Mao''s long speech to the plenary, six parts: how the conference is run;{2} democratic centralism;{3} which classes to unite and which to oppress;{4} knowledge of the objective world;{5} the international communist movement;{6} unity.{7} Center: democracy in and out of the Party;{8} no secret factions, but open dissent allowed and none to be punished;{9} the mistakes of these years: the first account the center''s, and the center''s his first;{10} then the provincial, prefectural and county committees in turn.{11} On socialist construction: "we lack experience";{12} he told Montgomery it would take over a hundred years.{13} Zhou Enlai attends.{14} Mao: comrades are to "unleash their anger"; for the Center''s mistakes he is directly or indirectly responsible; without frustration released, no unity, without democracy, no centralization.{15} On the Soviet relation: not necessarily Albania''s way; even if Moscow splits, China will not; no counter-polemics. The Seven Thousand stand for 650 million people and fear no isolation; 90 percent of the world will in the end stand with China.{16} On industry and commerce: Liu Shaoqi, Zhou Enlai and Deng Xiaoping understand more than he, Chen Yun most.{17}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 30, 1962. [[w.zhou-enlai-nianpu-1949]], II, 454 (Jan. 30, 1962: Zhou Enlai attends the afternoon plenary); [[w.macfarquhar-origins-of-the-cultural]], III, 169–71 (Mao''s speech: his self-criticism, the "tigers", the Standing Committee, inexperience, Engels, class struggle); [[w.macfarquhar-maos-last-revolution]], 8 (Mao''s self-criticism); [[w.lengxi-shinian-lunzhan-1956-1966]], 488–489 (Mao on the Soviet relation: not necessarily Albania''s way; if the USSR breaks, China need not; it asks talks and proposes a conference of the 81 parties; break to be avoided or put off even for a bad appearance of none; no counter-articles now, let them curse; the Seven Thousand stand for 650 million people and fear no isolation; 90 percent of the world will in the end stand with China; the page opening the passage, 487, is missing from the scan); [[w.macfarquhar-origins-of-the-cultural]], III, 133–134 (Mao on the Soviet Union and isolation); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 548 (Jan. 30, 1962; Liu attends the conference''s plenary meeting at which Mao speaks: the democratic centralism of the Party must be strengthened; the understanding of the laws of socialist construction is to be deepened on the sum of experience positive and negative; Mao takes responsibility for the faults and errors of recent years); [[w.jianguo-yilai-mao-zedong]], XVI, 210–241 (Jan. 30, 1962; the speech as revised in Feb. 1966 and printed in *Renmin ribao*, July 1, 1978, not the oral text: six points, the way the conference is run, democratic centralism (211), classes to unite and to oppress (219), knowledge of the objective world (220), the international communist movement (228), unity (229); notes 1–31 give the wording of the version circulated Apr. 10, 1962, which differs); [[w.yang-shangkun-riji]], II, 118–119 (Jan. 30, 1962; 4 p.m., two hours; six questions by the diary: the conference''s method, democracy first, then centralism; democratic centralism; overcoming difficulties; knowing the world; Sino-Soviet relations and world revolution; uniting the great majority; its center democracy); [[w.deng-xiaoping-nianpu-1904]], III, 1687 (Jan. 30, 1962; afternoon; Deng at the plenary; Mao on democratic centralism and his self-criticism); [[w.mao-zedong-zhuan]], V, ch. 69 n.24 (Jan. 30, plenary: Mao''s speech on six questions, how the conference is run, democratic centralism, which classes to unite and which to oppress, knowledge of the objective world, the communist movement, unity; the most on democratic centralism; he criticizes himself for the speech of June 12, 1961 not being passed on). [[w.yang-jisheng-mubei]], II, 1116–1117 n.15 (the book puts Mao''s speech to the conference on the morning of Jan. 30; it does not take up the famine but democratic centralism, with no high centralism without high democracy, or Yugoslavia''s course); [[w.jian-zhou-enlai]], 461 (Mao: comrades to "unleash their anger"; for the Center''s mistakes he is directly or indirectly responsible; without democracy no centralization); [[w.yang-jisheng-tiandi-fanfu]], I, 70 (on democratic centralism: without broad people''s democracy the dictatorship cannot be firm; without high democracy no high centralism, and without high centralism no socialist economy); [[w.peng-zhen-nianpu-1902]], IV, 170 (Jan. 30, 1962, afternoon; Mao''s speech on democratic centralism and the laws of socialist construction, taking responsibility for the errors; Peng Zhen there); [[w.dikotter-cultural-revolution]], 13 (Mao''s token apology: as Chairman of the Party he is at least in part accountable); [[w.dikotter-cultural-revolution]], 16 n.6 (Mao hints at class struggle: some who wear the guise of Party members represent the bourgeoisie; all is not pure within the Party); [[w.chen-yun-nianpu-xiuding]], III, 119–120 (Mao: in socialist construction still much blindness, a realm of necessity not yet known; he does not understand much of industry and commerce; Liu Shaoqi, Zhou Enlai and Deng Xiaoping understand more; "Comrade Chen Yun understands more"; his method is inquiry, and till he has looked into a thing he will not speak: "This time I asked him to speak, and he said he would not. I asked, what year will you speak? He said, in half a year"; over a hundred years to catch up with the most advanced capitalist countries); [[w.zhou-enlai-nianpu-1949]], II, 454; [[w.jian-zhou-enlai]], 461; [[w.lengxi-shinian-lunzhan-1956-1966]], 488; [[w.chen-yun-nianpu-xiuding]], III, 119–20. Made public: 1996. To check: Mao''s speech of Jan. 30, 1962, as printed in his *Selected Works*, if included, and the nianpu''s note on the revised record (Feb. 24, Mar. 10); [[w.schram-mao-tse-tung-unrehearsed]], 166–67 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 169 n.154); [[w.schram-mao-tse-tung-unrehearsed]], 167 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 169 n.155); [[w.schram-mao-tse-tung-unrehearsed]], 170–76, 173 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 170 n.159a); [[w.zedong-mao-zedong-zhuzuo-xuandu]], 2, 833 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 170 n.160a); [[w.schram-mao-tse-tung-unrehearsed]], 180 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 170 n.160b); [[w.macfarquhar-origins-of-the-cultural]], II, 164 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 170 n.160c); [[w.schram-mao-tse-tung-unrehearsed]], 168 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 171 n.162); Mao Zedong 毛泽东, speech at the enlarged Central Work Conference, Jan. 30, 1962; in [[w.mao-zedong-wenji]], VIII, 289–304 (cited by [[w.mao-zedong-zhuan]], V, ch. 69 n.24); [[w.zhou-enlai-zhuan-1949]], 659 (cited by [[w.jian-zhou-enlai]], 461 n.81b); *Mao Zedong sixiang wansui* 《毛澤東思想萬歲》 (1961–1968), 17 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 70 n.70). See [[cal.1962-01-29.china-leadership]]. Names: Mao Zedong, Zhou Enlai, Liu Shaoqi, Deng Xiaoping, Chen Yun.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 30, 1962. [[w.zhou-enlai-nianpu-1949]], II, 454 (Jan. 30, 1962: Zhou Enlai attends the afternoon plenary); [[w.macfarquhar-origins-of-the-cultural]], III, 169–71 (Mao''s speech: his self-criticism, the "tigers", the Standing Committee, inexperience, Engels, class struggle); [[w.macfarquhar-maos-last-revolution]], 8 (Mao''s self-criticism); [[w.lengxi-shinian-lunzhan-1956-1966]], 488–489 (Mao on the Soviet relation: not necessarily Albania''s way; if the USSR breaks, China need not; it asks talks and proposes a conference of the 81 parties; break to be avoided or put off even for a bad appearance of none; no counter-articles now, let them curse; the Seven Thousand stand for 650 million people and fear no isolation; 90 percent of the world will in the end stand with China; the page opening the passage, 487, is missing from the scan); [[w.macfarquhar-origins-of-the-cultural]], III, 133–134 (Mao on the Soviet Union and isolation); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 548 (Jan. 30, 1962; Liu attends the conference''s plenary meeting at which Mao speaks: the democratic centralism of the Party must be strengthened; the understanding of the laws of socialist construction is to be deepened on the sum of experience positive and negative; Mao takes responsibility for the faults and errors of recent years); [[w.jianguo-yilai-mao-zedong]], XVI, 210–241 (Jan. 30, 1962; the speech as revised in Feb. 1966 and printed in *Renmin ribao*, July 1, 1978, not the oral text: six points, the way the conference is run, democratic centralism (211), classes to unite and to oppress (219), knowledge of the objective world (220), the international communist movement (228), unity (229); notes 1–31 give the wording of the version circulated Apr. 10, 1962, which differs); [[w.yang-shangkun-riji]], II, 118–119 (Jan. 30, 1962; 4 p.m., two hours; six questions by the diary: the conference''s method, democracy first, then centralism; democratic centralism; overcoming difficulties; knowing the world; Sino-Soviet relations and world revolution; uniting the great majority; its center democracy); [[w.deng-xiaoping-nianpu-1904]], III, 1687 (Jan. 30, 1962; afternoon; Deng at the plenary; Mao on democratic centralism and his self-criticism); [[w.mao-zedong-zhuan]], V, ch. 69 n.24 (Jan. 30, plenary: Mao''s speech on six questions, how the conference is run, democratic centralism, which classes to unite and which to oppress, knowledge of the objective world, the communist movement, unity; the most on democratic centralism; he criticizes himself for the speech of June 12, 1961 not being passed on). [[w.yang-jisheng-mubei]], II, 1116–1117 n.15 (the book puts Mao''s speech to the conference on the morning of Jan. 30; it does not take up the famine but democratic centralism, with no high centralism without high democracy, or Yugoslavia''s course); [[w.jian-zhou-enlai]], 461 (Mao: comrades to "unleash their anger"; for the Center''s mistakes he is directly or indirectly responsible; without democracy no centralization); [[w.yang-jisheng-tiandi-fanfu]], I, 70 (on democratic centralism: without broad people''s democracy the dictatorship cannot be firm; without high democracy no high centralism, and without high centralism no socialist economy); [[w.peng-zhen-nianpu-1902]], IV, 170 (Jan. 30, 1962, afternoon; Mao''s speech on democratic centralism and the laws of socialist construction, taking responsibility for the errors; Peng Zhen there); [[w.dikotter-cultural-revolution]], 13 (Mao''s token apology: as Chairman of the Party he is at least in part accountable); [[w.dikotter-cultural-revolution]], 16 n.6 (Mao hints at class struggle: some who wear the guise of Party members represent the bourgeoisie; all is not pure within the Party); [[w.chen-yun-nianpu-xiuding]], III, 119–120 (Mao: in socialist construction still much blindness, a realm of necessity not yet known; he does not understand much of industry and commerce; Liu Shaoqi, Zhou Enlai and Deng Xiaoping understand more; "Comrade Chen Yun understands more"; his method is inquiry, and till he has looked into a thing he will not speak: "This time I asked him to speak, and he said he would not. I asked, what year will you speak? He said, in half a year"; over a hundred years to catch up with the most advanced capitalist countries); [[w.zhou-enlai-nianpu-1949]], II, 454; [[w.jian-zhou-enlai]], 461; [[w.lengxi-shinian-lunzhan-1956-1966]], 488; [[w.chen-yun-nianpu-xiuding]], III, 119–20. Made public: abroad, [[w.schram-mao-tse-tung-unrehearsed]], 166–67, 170–76 (1974; a translation of the speech; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 169 n.154, 159; not read); in China, [[w.renmin-ribao]], July 1, 1978 (the speech as revised in Feb. 1966, named in the note on [[w.jianguo-yilai-mao-zedong]], XVI, 210–241, above). Printed for internal circulation: the speech as released to lower-level cadres on Apr. 10, 1962 ([[w.macfarquhar-origins-of-the-cultural]], III, 171 n.164). Circulated in China: *Mao Zedong sixiang wansui* 《毛澤東思想萬歲》 (1961–1968), 17 (a Red Guard compilation; cited by [[w.yang-jisheng-tiandi-fanfu]], I, 70 n.70). To check: Mao''s speech of Jan. 30, 1962, as printed in his *Selected Works*, if included, and the nianpu''s note on the revised record (Feb. 24, Mar. 10); [[w.schram-mao-tse-tung-unrehearsed]], 166–67 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 169 n.154); [[w.schram-mao-tse-tung-unrehearsed]], 167 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 169 n.155); [[w.schram-mao-tse-tung-unrehearsed]], 170–76, 173 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 170 n.159a); [[w.zedong-mao-zedong-zhuzuo-xuandu]], 2, 833 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 170 n.160a); [[w.schram-mao-tse-tung-unrehearsed]], 180 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 170 n.160b); [[w.macfarquhar-origins-of-the-cultural]], II, 164 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 170 n.160c); [[w.schram-mao-tse-tung-unrehearsed]], 168 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 171 n.162); Mao Zedong 毛泽东, speech at the enlarged Central Work Conference, Jan. 30, 1962; in [[w.mao-zedong-wenji]], VIII, 289–304 (cited by [[w.mao-zedong-zhuan]], V, ch. 69 n.24); [[w.zhou-enlai-zhuan-1949]], 659 (cited by [[w.jian-zhou-enlai]], 461 n.81b); *Mao Zedong sixiang wansui* 《毛澤東思想萬歲》 (1961–1968), 17 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 70 n.70). See [[cal.1962-01-29.china-leadership]]. Names: Mao Zedong, Zhou Enlai, Liu Shaoqi, Deng Xiaoping, Chen Yun. Check: whether Schram prints the speech of Jan. 30 in the oral text or the Red Guard text, and whether the Renmin ribao of July 1, 1978 printed it first in China.'
     src:
       c: 868bee8f
       rows:
@@ -5014,7 +5096,7 @@ entries:
     also: [laos]
     c: Chen Yi 陈毅 at the airport sees off Prince Souphanouvong.
     n: '[[w.chen-yi-nianpu]], 909. The words: 上午 (909). Names: Chen Yi, Souphanouvong.'
-    tags: [polity:prc, polity:laos, name:chen-yi, name:souphanouvong, ok:fields-place]
+    tags: [polity:prc, polity:la, name:chen-yi, name:souphanouvong, ok:fields-place]
     time_range:
       - 1962-01-29T22:00Z
       - 1962-01-30T04:00Z
@@ -5025,8 +5107,10 @@ entries:
     date: '1962-01-30'
     thread: china-foreign
     also: [vietnam-hanoi]
+    follows:
+      - cal.1962-01-30.china-leadership-6
     c: Chen Yi 陈毅 at the airport sees off Hoàng Văn Hoan 黄文欢.
-    n: '[[w.chen-yi-nianpu]], 909. The words: 上午 (909). Names: Chen Yi, Hoàng Văn Hoan.'
+    n: '[[w.chen-yi-nianpu]], 909. The words: 上午 (909). The order: after [[cal.1962-01-30.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 909, its order on the page). Names: Chen Yi, Hoàng Văn Hoan.'
     tags: [polity:prc, polity:drv, name:chen-yi, ok:fields-place, name:hoang-van-hoan]
     time_range:
       - 1962-01-29T22:00Z
@@ -5623,7 +5707,7 @@ entries:
     thread: china-seven-thousand
     also: [china-organization]
     c: After the conference's self-criticisms, the cases of Pan Fusheng, former Henan first secretary displaced by Wu Zhipu, of the Fujian officials Jiang Yizhen and Wei Jinshui, and of Li Zhongyun of the northeast, whose letter Mao attacked at Lushan, are re-examined and overturned.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 173. Made public: 1997. To check: [[w.xiangqian-qiqian-ren-dahui-shimo]], 26 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 173 n.171a); [[w.mao-zhuxi-dui-peng]], 12–14 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 173 n.171b). Check: the day. Names: Pan Fusheng, Wu Zhipu, Jiang Yizhen.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 173. Made public: [[w.xiangqian-qiqian-ren-dahui-shimo]], 26 (1992; marking not seen), cited by [[w.macfarquhar-origins-of-the-cultural]], III, 173 n.171a. To check: [[w.xiangqian-qiqian-ren-dahui-shimo]], 26 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 173 n.171a); [[w.mao-zhuxi-dui-peng]], 12–14 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 173 n.171b). Check: the day. Names: Pan Fusheng, Wu Zhipu, Jiang Yizhen.'
     src:
       c: 148e0346
       rows:
@@ -5638,7 +5722,7 @@ entries:
     thread: china-retreat-1962
     also: [china-tenth-plenum]
     c: 'The Center receives a report from Guangxi on independent operation (dan''gan): a quarter of the cadres attending rural conferences favor it; it runs to 15 percent of teams in well-off areas, 60 percent in the badly hit; in Liucheng xian 65 percent of cadres favor it, in Longsheng xian 42 percent of teams use household responsibility.'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 221–22. Made public: 1997. To check: [[w.nongye-jitihua-zhongyao-wenjian]], 555–57 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 222 n.66). Check: the day; the book places it before the Anhui decision of Mar. 20, 1962.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 221–22. Made public: [[w.macfarquhar-origins-of-the-cultural]], III, 221–22 (1997). Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]], xia, 555–57 (1981; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 222 n.66). To check: [[w.nongye-jitihua-zhongyao-wenjian]], 555–57 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 222 n.66). Check: the day; the book places it before the Anhui decision of Mar. 20, 1962.'
     src:
       c: 342ea54c
       rows:
@@ -5651,7 +5735,7 @@ entries:
     thread: china-retreat-1962
     also: [china-tenth-plenum]
     c: Li Fuchun, chairman of the State Planning Commission, endorses the system of responsibility fields after a visit to Anhui.{1}
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 233; [[w.macfarquhar-origins-of-the-cultural]], III, 266 (Li Fuchun reports to Liu Shaoqi and Deng Xiaoping that the Anhui masses still want the system). Made public: 1997. To check: [[w.renqiong-fendou-buxide-jianqiang-zhanshi]], 35 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 233 n.98); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1081 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 266 n.21). Names: Li Fuchun, Deng Xiaoping, Liu Shaoqi. Check: the day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 233; [[w.macfarquhar-origins-of-the-cultural]], III, 266 (Li Fuchun reports to Liu Shaoqi and Deng Xiaoping that the Anhui masses still want the system). Made public: [[w.renqiong-fendou-buxide-jianqiang-zhanshi]], 35 (1988; marking not seen), cited by [[w.macfarquhar-origins-of-the-cultural]], III, 233 n.98; [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1081 (1993; marking not seen), cited by III, 266 n.21 for Li Fuchun''s report. To check: [[w.renqiong-fendou-buxide-jianqiang-zhanshi]], 35 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 233 n.98); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1081 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 266 n.21). Names: Li Fuchun, Deng Xiaoping, Liu Shaoqi. Check: the day.'
     src:
       c: 8ddcc9cc
       rows:
@@ -5665,7 +5749,7 @@ entries:
     date: '1962'
     thread: china-mao
     c: Mao calls the Tao Zhu–Wang Renzhong analysis of Guangxi's independent operation Marxist and at one point wants a Central Committee decision based on it;{1} he drops the idea after objections, probably including Ke Qingshi's.{2}
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 226; [[w.jianguo-yilai-mao-zedong]], XVI, 316–318 (July 22, 1962; Mao''s note on the record of the Longsheng forum of Tao Zhu and Wang Renzhong, June 6–7: print it for the comrades of the Central Work Conference; its analysis Marxist, its proposals Marxist; whether anything is open to question, for them to study; it may go to the provinces and prefectures for discussion; printed from the manuscript; note 2: the record printed in *Zhongnan tongxun* 中南通讯 1962 no. 5 and the General Office''s *Qingkuang jianbao* 情况简报 no. 265 of July 19). Made public: 1997. Check: the Wengao (XVI, 316–318) dates Mao''s note on the analysis July 22, 1962; the entry may take that day by edit, the decision he wanted and dropped left to its own source. To check: [[w.renzhong-songshude-fengge-changcun-the]], 50 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 226 n.74a); [[w.zedong-jianguo-yilai-mao-zedong]], 10, 114–16 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 226 n.74b); Record of the forum on consolidating the production teams'' collective economy held by Tao Zhu and Wang Renzhong at Longsheng, Guangxi, June 6–7, 1962 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 316 n.2a); Center General Office, Qingkuang jianbao no. 265, July 19, 1962, printing the record of the Longsheng forum (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 316 n.2c). Names: Mao Zedong, Tao Zhu, Ke Qingshi, Wang Renzhong. Check: the day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 226; [[w.jianguo-yilai-mao-zedong]], XVI, 316–318 (July 22, 1962; Mao''s note on the record of the Longsheng forum of Tao Zhu and Wang Renzhong, June 6–7: print it for the comrades of the Central Work Conference; its analysis Marxist, its proposals Marxist; whether anything is open to question, for them to study; it may go to the provinces and prefectures for discussion; printed from the manuscript; note 2: the record printed in *Zhongnan tongxun* 中南通讯 1962 no. 5 and the General Office''s *Qingkuang jianbao* 情况简报 no. 265 of July 19). Made public: [[w.renzhong-songshude-fengge-changcun-the]], 50 (1989; marking not seen), cited by [[w.macfarquhar-origins-of-the-cultural]], III, 226 n.74. Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], 10, 114–16 (1996; cited by III, 226 n.74b). Check: the Wengao (XVI, 316–318) dates Mao''s note on the analysis July 22, 1962; the entry may take that day by edit, the decision he wanted and dropped left to its own source. To check: [[w.renzhong-songshude-fengge-changcun-the]], 50 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 226 n.74a); [[w.zedong-jianguo-yilai-mao-zedong]], 10, 114–16 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 226 n.74b); Record of the forum on consolidating the production teams'' collective economy held by Tao Zhu and Wang Renzhong at Longsheng, Guangxi, June 6–7, 1962 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 316 n.2a); Center General Office, Qingkuang jianbao no. 265, July 19, 1962, printing the record of the Longsheng forum (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 316 n.2c). Names: Mao Zedong, Tao Zhu, Ke Qingshi, Wang Renzhong. Check: the day.'
     src:
       c: f83cf587
       rows:
@@ -5807,7 +5891,7 @@ entries:
     date: '1962'
     thread: china
     c: Nationalist agents are being infiltrated into the mainland on sabotage missions. The American commander-in-chief in the Pacific and the CIA's station chief in Taipei urge American support.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 272; [[w.chang-friends-and-enemies]], 225–26 (in the early summer of 1962 Chiang orders immediate, extensive efforts to put agents on the mainland and presses for American backing; the CIA''s top man in Taiwan flies to Washington to argue for an expanded Bay of Pigs-type operation; Felt favors Chiang''s plans). Made public: 1990. To check: [[w.zeng-sheng-huiyi-lu]], 674 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 272 n.63a); Burris to Johnson, June 5, 1962, Johnson Papers, VPSF, Col. Burris, box 5; Bundy, Weekend Reading 4/20/62, Kennedy Papers, NSF, box 318; [[w.hilsman-to-move-a-nation]], 314, 317–18 (cited by [[w.chang-friends-and-enemies]], 226 n.52). Check: the day; the book gives none.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 272; [[w.chang-friends-and-enemies]], 225–26 (in the early summer of 1962 Chiang orders immediate, extensive efforts to put agents on the mainland and presses for American backing; the CIA''s top man in Taiwan flies to Washington to argue for an expanded Bay of Pigs-type operation; Felt favors Chiang''s plans). Made public: [[w.hilsman-to-move-a-nation]], 314, 317–18 (1967), cited with the archive papers by [[w.chang-friends-and-enemies]], 226 n.52 for the passage. To check: [[w.zeng-sheng-huiyi-lu]], 674 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 272 n.63a); Burris to Johnson, June 5, 1962, Johnson Papers, VPSF, Col. Burris, box 5; Bundy, Weekend Reading 4/20/62, Kennedy Papers, NSF, box 318; [[w.hilsman-to-move-a-nation]], 314, 317–18 (cited by [[w.chang-friends-and-enemies]], 226 n.52). Check: the day; the book gives none. Check: whether Hilsman''s pages print Chiang''s efforts of 1962 and Felt''s view; if not, Made public: [[w.chang-friends-and-enemies]], 225–26 (1990).'
     src:
       c: 5d387435
       rows:
@@ -5862,7 +5946,7 @@ entries:
     at: after 1962-09-27
     thread: china-united-front
     c: Li Weihan, head of the Central Committee's United Front Work Department, has to self-criticize for allegedly wanting to transform the democratic parties into socialist parties and part of the core of socialist leadership.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 280. Made public: 1997. To check: Li Weihan, self-criticism after the Tenth Plenum, in [[w.weihan-huiyi-yu-yanjiu-vol]], xia, 875–7 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 280 n.110). Check: the day. Names: Li Weihan.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 280. Made public: [[w.weihan-huiyi-yu-yanjiu-vol]], xia, 875–77 (1986; marking not seen), cited by [[w.macfarquhar-origins-of-the-cultural]], III, 280 n.110. To check: Li Weihan, self-criticism after the Tenth Plenum, in [[w.weihan-huiyi-yu-yanjiu-vol]], xia, 875–7 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 280 n.110). Check: the day. Names: Li Weihan.'
     src:
       c: fa24a130
       rows:
@@ -5999,7 +6083,7 @@ entries:
     thread: south-asia
     also: [china]
     c: Indian forces in Ladakh reinforced to four battalions in sixty posts and patrols, still outnumbered five to one and outgunned; in NEFA new posts higher up, nearer the border. Both at the insistence of B. M. Kaul, the Chief of the General Staff, without adequate supply.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 299. Made public: 1970. To check: [[w.palit-war-in-high-himalaya]], 156–60, 170, 173–4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.13a); [[w.affairs-white-papers]], VI, i, 37–9 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.13b); [[w.maxwell-indias-china-war]], 250–1 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.13c); [[w.gopal-jawaharlal-nehru]], 211 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.13d). Check: the days. Names: Kaul.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 299. Made public: in India, [[w.affairs-white-papers]], VI, i, 37–9 (1962); abroad, [[w.maxwell-indias-china-war]], 250–1 (1970); both cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.13. To check: [[w.palit-war-in-high-himalaya]], 156–60, 170, 173–4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.13a); [[w.affairs-white-papers]], VI, i, 37–9 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.13b); [[w.maxwell-indias-china-war]], 250–1 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.13c); [[w.gopal-jawaharlal-nehru]], 211 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 299 n.13d). Check: the days. Names: Kaul. Check: whether the White Paper''s pages print the posts and patrols and not only the notes exchanged; if not, Made public: [[w.maxwell-indias-china-war]], 250–1 (1970) alone.'
     src:
       c: 31bc7b2f
       rows:
@@ -6008,7 +6092,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.13b: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.13c: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.13d: all'
-    tags: [polity:india, vis:only:india, name:kaul-b-m]
+    tags: [polity:in, vis:only:in, name:kaul-b-m]
   - id: cal.1962.china-leadership-14
     when: 1962, after the Tenth Plenum
     date: '1962'
@@ -6026,6 +6110,7 @@ entries:
     when: 1962, after the Tenth Plenum
     date: '1962'
     at: after 1962-09-27
+    place: fujian
     thread: china-four-cleanups
     c: Fujian. The provincial small group opens socialist education at Lianjiang, Xiamen and Nan'an, against cadres' misconduct. The Lianjiang papers list houses built for cadres with collective brick and timber, feasts, gifts at weddings and birthdays, collective funds wasted, 'superstition' let be.
     n: '[[w.macfarquhar-origins-of-the-cultural]], III, 335. Made public: 1964. To check: [[w.baum-prelude-to-revolution]], 12 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 335 n.4a); [[w.roc-fangong-youjidui-tuji-fujian]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 335 n.4b); [[w.chen-rural-peoples-communes-in]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 335 n.4c); [[w.bianjibu-dangdai-zhongguode-fujian-contemporary]], 1, 133 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 335 n.4d); [[w.chen-rural-peoples-communes-in]], 109–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 335 n.5). Check: the month; the book says only ''before the end of 1962''. The Lianjiang documents were captured by the Nationalists in 1964.'
@@ -6043,6 +6128,10 @@ entries:
     when: 1962, after the Tenth Plenum
     date: '1962'
     at: after 1962-09-27
+    place:
+      - heilongjiang
+      - shandong
+      - sichuan
     thread: china-four-cleanups
     also: [china-agriculture]
     c: Heilongjiang, Shandong and Sichuan act as Fujian does against cadres' misconduct and to re-educate the peasants.
@@ -6407,7 +6496,7 @@ entries:
       rows:
         - 'w.yang-jisheng-mubei II, 669: all'
         - 'via w.yang-jisheng-mubei II, 669 n.35: all'
-    tags: [polity:prc, vis:only:prc+albania, name:liu-shaoqi, name:li-qiang]
+    tags: [polity:prc, vis:only:prc+al, name:liu-shaoqi, name:li-qiang]
   - id: cal.1962.china-leadership-44
     when: '1962'
     date: '1962'
@@ -6473,7 +6562,7 @@ entries:
     also: [europe-and-the-alliance, comecon]
     c: 'Kosygin, pressing economic integration in the CMEA on the Romanians, offers the Common Market as his example: why should Communists not do what the capitalists have done? The Romanians: that is a capitalist business arrangement. Bodnăraş''s account to the Vietnamese, May 7, 1966.'
     n: '"[Transcript of Discussions Held On the Occasion of the Visit to the Democratic Republic of Vietnam of the Party and Government Delegation from the Socialist Republic of Romania](https://digitalarchive.umd.edu/document/122568)" (May 20, 1966), ANR, Fond CC al PCR, Secţia Relaţii Externe, dosar 70/1966, f. 1–146, trans. Larry L. Watts, Wilson Center Digital Archive. 2nd Meeting, May 7, 1966. Bodnăraş: ''The same argument was used also by cde. Kosygin in 1962''. Names: Kosygin, Bodnăraş. Check: the day and the occasion. Check: the year the document was first printed or posted; the Archive page gives none.'
-    tags: [polity:ussr, polity:romania, name:kosygin-aleksei, name:bodnaras-emil, vis:only:romania+ussr, vis:from:drv:1966-05-07]
+    tags: [polity:ussr, polity:ro, name:kosygin-aleksei, name:bodnaras-emil, vis:only:ro+ussr, vis:from:drv:1966-05-07]
   - id: cal.1962.china-leadership-48
     when: '1962'
     date: '1962'
@@ -6539,7 +6628,7 @@ entries:
       rows:
         - 'w.dikotter-maos-great-famine 138: all'
         - 'via w.dikotter-maos-great-famine 138 n.39: all'
-    tags: [polity:prc, vis:only:gdr, polity:gdr, ok:fields-place]
+    tags: [polity:prc, vis:only:ddr, polity:ddr, ok:fields-place]
   - id: cal.1962.china-leadership-51
     when: '1962'
     date: '1962'
@@ -6558,7 +6647,7 @@ entries:
     place: daoxian
     thread: china-united-front
     c: Daoxian 道縣, Hunan 湖南, picks up leaflets air-dropped from Taiwan, at the time of Chiang Kai-shek's plans to counter-attack the mainland.
-    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 669. To check: Tan Hecheng 譚合成, *Xue de shenhua: gongyuan 1967 nian Hunan Daoxian da tusha jishi* 《血的神話——公元1967年湖南道縣大屠殺紀實》 (Tiandi tushu, Hong Kong) (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 667 n.t1). Names: Chiang Kai-shek.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 669. Made public: [[w.yang-jisheng-tiandi-fanfu]], II, 669 (2016). To check: Tan Hecheng 譚合成, *Xue de shenhua: gongyuan 1967 nian Hunan Daoxian da tusha jishi* 《血的神話——公元1967年湖南道縣大屠殺紀實》 (Tiandi tushu, Hong Kong) (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 667 n.t1). Names: Chiang Kai-shek. Check: Yang names Tan Hecheng''s book as the source of the whole section (II, 667); its year is not on record; if before 2016, Made public: Tan''s book.'
     src:
       c: 2b400a6f
       rows:
@@ -6613,7 +6702,7 @@ entries:
     thread: china-zhou-foreign
     also: [vietnam-hanoi]
     c: Zhou Enlai tells Hồ Chí Minh and Nguyễn Chí Thanh, secretary of the Lao Động Party's Southern Bureau, that China fully supports the Southern Revolution. They speak of the rising likelihood of American intervention by air or ground forces, or an attack on the North.
-    n: '[[w.jian-zhou-enlai]], 494; [[w.guan-vietnamese-communists-relations-with]], 228–229 (by Chinese sources, summer 1962, Hồ and Nguyễn Chí Thanh in Peking to ask Chinese military aid). Made public: 1992. To check: [[w.ming-zhong-yue-guanxi-yanbian]], 67 (cited by [[w.jian-zhou-enlai]], 494 n.9a); [[w.qu-aiguo-yuanyue-kangmei]], 8 (cited by [[w.jian-zhou-enlai]], 494 n.9b); [[w.guoan-zhongyue-guanxi-jianbian]], 209 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115a); [[w.xiangen-yuanyue-kangmei-shilu]], 18 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115c); [[w.bianjibu-dangdai-zhongguo-waijiao]], 159 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115d); "On Hanoi''s White Book," Beijing Review no. 47, Nov. 23, 1979 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115e). Names: Zhou Enlai, Hồ Chí Minh, Nguyễn Chí Thanh.'
+    n: '[[w.jian-zhou-enlai]], 494; [[w.guan-vietnamese-communists-relations-with]], 228–229 (by Chinese sources, summer 1962, Hồ and Nguyễn Chí Thanh in Peking to ask Chinese military aid). Made public: "On Hanoi''s White Book," *Beijing Review*, no. 47, Nov. 23, 1979 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115e). To check: [[w.ming-zhong-yue-guanxi-yanbian]], 67 (cited by [[w.jian-zhou-enlai]], 494 n.9a); [[w.qu-aiguo-yuanyue-kangmei]], 8 (cited by [[w.jian-zhou-enlai]], 494 n.9b); [[w.guoan-zhongyue-guanxi-jianbian]], 209 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115a); [[w.xiangen-yuanyue-kangmei-shilu]], 18 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115c); [[w.bianjibu-dangdai-zhongguo-waijiao]], 159 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115d); "On Hanoi''s White Book," Beijing Review no. 47, Nov. 23, 1979 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115e). Names: Zhou Enlai, Hồ Chí Minh, Nguyễn Chí Thanh. Check: whether the Beijing Review article prints the Zhou talk; if not, Made public: [[w.guoan-zhongyue-guanxi-jianbian]], 209 (1986; marking not seen).'
     src:
       c: 076f11eb
       rows:
@@ -6632,7 +6721,7 @@ entries:
       rows:
         - 'w.jian-zhou-enlai 498: all'
         - 'via x.1963-04-27.liu-shaoqi-to-sukarno: all'
-    tags: [polity:prc, vis:only:prc+indonesia]
+    tags: [polity:prc, vis:only:prc+id]
   - id: cal.1962-01.china-leadership-6
     when: Jan., after the 27th
     date: 1962-01
@@ -6665,7 +6754,7 @@ entries:
       c: 34c86487
       rows:
         - 'w.pleshakov-nikita-khrushchev-and-sino 239: all'
-    tags: [polity:ussr, polity:india, name:khrushchev-nikita-s]
+    tags: [polity:ussr, polity:in, name:khrushchev-nikita-s]
   - id: cal.1962.africa
     when: '1962'
     date: '1962'
@@ -6677,7 +6766,7 @@ entries:
       c: 1cae61ae
       rows:
         - 'w.friedman-shadow-cold-war 77: all'
-    tags: [polity:ussr, polity:ghana, name:nkrumah-kwame]
+    tags: [polity:ussr, polity:gh, name:nkrumah-kwame]
   - id: cal.1962-01.africa-2
     when: Jan.
     date: 1962-01
@@ -6691,7 +6780,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 80–81: all'
         - 'via x.1963-03-21.prc-embassy-conakry-mfa-march-21-1963: ?'
-    tags: [polity:ussr, polity:guinea, name:mikoyan-anastas]
+    tags: [polity:ussr, polity:gn, name:mikoyan-anastas]
   - id: cal.1962-01.africa-3
     when: Jan.
     date: 1962-01
@@ -6705,7 +6794,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 81: all'
         - 'via x.1963-08-21.letter-ccp-liaison-department-soviet-policy-guinea: ?'
-    tags: [polity:ussr, polity:mali, name:mikoyan-anastas]
+    tags: [polity:ussr, polity:ml, name:mikoyan-anastas]
   - id: cal.1962-01.africa-4
     when: Jan.
     date: 1962-01
@@ -6717,7 +6806,7 @@ entries:
       c: 958565a8
       rows:
         - 'w.friedman-shadow-cold-war 81: all'
-    tags: [polity:ussr, polity:ghana, name:mikoyan-anastas, name:nkrumah-kwame]
+    tags: [polity:ussr, polity:gh, name:mikoyan-anastas, name:nkrumah-kwame]
   - id: cal.1962.africa-2
     when: 1962, end
     date: '1962'
@@ -6731,7 +6820,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 81: all'
         - 'via x.1963-03-23.prc-embassy-accra-mfa-march-23-1963: ?'
-    tags: [polity:ussr, polity:ghana, vis:only:ussr+prc, ok:fields-at, name:nkrumah-kwame]
+    tags: [polity:ussr, polity:gh, vis:only:ussr+prc, ok:fields-at, name:nkrumah-kwame]
   - id: cal.1962.africa-3
     when: '1962'
     date: '1962'
@@ -6743,7 +6832,7 @@ entries:
       c: 45d55842
       rows:
         - 'w.friedman-shadow-cold-war 82: all'
-    tags: [polity:ghana, name:nkrumah-kwame]
+    tags: [polity:gh, name:nkrumah-kwame]
   - id: cal.1962.africa-4
     when: 1962, shortly before independence
     date: '1962'
@@ -6758,7 +6847,7 @@ entries:
         - 'w.friedman-shadow-cold-war 135: all'
         - 'via x.1963.i-genin-ekonomicheskie-meropriiatie-alzhirskogo-pravitel-stva-mirovaia: ?'
         - 'via x.undated.jeffrey-james-byrne-our-own-special-brand: ?'
-    tags: [polity:algeria, name:ben-bella-ahmed, name:boumediene-houari]
+    tags: [polity:dz, name:ben-bella-ahmed, name:boumediene-houari]
   - id: cal.1962.vietnam-diplomacy
     when: 1962, early
     date: '1962'
@@ -6823,7 +6912,7 @@ entries:
     place: changshou
     thread: china-famine
     c: 'Sichuan 四川: in Changshou 長壽 county people barter all they have, the clothes on their backs among it.'
-    n: '[[w.dikotter-maos-great-famine]], 206. To check: Sichuan Provincial Archives, 1962, JC1-3047, pp. 37–8 (cited by [[w.dikotter-maos-great-famine]], 206 n.47). Check: the day.'
+    n: '[[w.dikotter-maos-great-famine]], 206. Made public: [[w.dikotter-maos-great-famine]], 206 (2010, the first edition). To check: Sichuan Provincial Archives, 1962, JC1-3047, pp. 37–8 (cited by [[w.dikotter-maos-great-famine]], 206 n.47). Check: the day.'
     src:
       c: 3176fba2
       rows:
@@ -6863,7 +6952,7 @@ entries:
       title: Estimates
       text:
         - 'Dikötter: close to 6 million tonnes of grain bought in 1960–61 at a cost of US$367 million, about half paid in 1961 ([[w.dikotter-maos-great-famine]], 109); the wheat sent to Albania, a country of some 1.4 million, as much as a fifth of its needs (113).'
-    tags: [polity:prc, vis:only:prc+gdr, ok:fields-place]
+    tags: [polity:prc, vis:only:prc+ddr, ok:fields-place]
   - id: cal.1962.china-10
     when: '1962'
     date: '1962'
@@ -6994,7 +7083,7 @@ entries:
     thread: china-army
     also: [china-mao]
     c: Ye Qun 叶群, head of Lin Biao's 林彪 office 林办, reports to the Center that Lin, worn out from his command, is ill and must rest.{1} Mao Zedong 毛泽东 decides that He Long 贺龙 run the Military Commission's 中央军委 daily work while Lin convalesces, and tells Luo Ruiqing 罗瑞卿 more than once to seek He's instructions.{2}
-    n: '[[w.pu-weihua-zalan-jiu-shijie]], 22; [[w.teiwes-tragedy-of-lin-biao]], 197 (by the Party histories: Ye Qun asks the Center for sick leave for Lin, "in a state of exhaustion after directing the deployment of troops to Fujian"; Mao has He Long take charge of the Military Commission''s daily work). Made public: 2008. To check: [[w.yao-luo-ruiqing]], 209 (cited by [[w.teiwes-tragedy-of-lin-biao]], 197 n.63a). Names: Ye Qun, Lin Biao, Mao Zedong, He Long, Luo Ruiqing.'
+    n: '[[w.pu-weihua-zalan-jiu-shijie]], 22; [[w.teiwes-tragedy-of-lin-biao]], 197 (by the Party histories: Ye Qun asks the Center for sick leave for Lin, "in a state of exhaustion after directing the deployment of troops to Fujian"; Mao has He Long take charge of the Military Commission''s daily work). Made public: [[w.yao-luo-ruiqing]], 209 (1991; marking not seen), cited by [[w.teiwes-tragedy-of-lin-biao]], 197 n.63a. To check: [[w.yao-luo-ruiqing]], 209 (cited by [[w.teiwes-tragedy-of-lin-biao]], 197 n.63a). Names: Ye Qun, Lin Biao, Mao Zedong, He Long, Luo Ruiqing.'
     src:
       c: 0d30ff60
       rows:
@@ -7007,7 +7096,7 @@ entries:
     at: before 1962-09-23
     thread: china-army
     c: 'Lin Biao 林彪 has Luo Ruiqing 罗瑞卿 told by telephone: his health poor, he cannot attend to the Military Commission''s 中央军委 affairs;{1} those in the first line to work freely: daily work to the general departments, larger matters to the office meeting, larger still to the Commission''s Standing Committee, the largest straight to Mao and the Center.{2}'
-    n: '[[w.pu-weihua-zalan-jiu-shijie]], 22; [[w.teiwes-tragedy-of-lin-biao]], 198 (Lin''s message, conveyed to Luo through his secretary, dated May 7, 1963: "Let those on the first front feel free to do their work"). Made public: 2008. To check: [[w.yao-luo-ruiqing]], 209 (cited by [[w.teiwes-tragedy-of-lin-biao]], 198 n.67). See [[cal.1962.china-leadership-65]]. Names: Lin Biao, Luo Ruiqing.'
+    n: '[[w.pu-weihua-zalan-jiu-shijie]], 22; [[w.teiwes-tragedy-of-lin-biao]], 198 (Lin''s message, conveyed to Luo through his secretary, dated May 7, 1963: "Let those on the first front feel free to do their work"). Made public: [[w.yao-luo-ruiqing]], 209 (1991; marking not seen), cited by [[w.teiwes-tragedy-of-lin-biao]], 198 n.67. To check: [[w.yao-luo-ruiqing]], 209 (cited by [[w.teiwes-tragedy-of-lin-biao]], 198 n.67). See [[cal.1962.china-leadership-65]]. Names: Lin Biao, Luo Ruiqing.'
     src:
       c: c89fa7b1
       rows:
@@ -7070,7 +7159,7 @@ entries:
     thread: china-bomb
     also: [china-army]
     c: 'Lin Biao 林彪 lays down principles for the high-technology defense industry: the two bombs, atomic and hydrogen, the primary objective; long-range missiles the first priority.'
-    n: '[[w.teiwes-tragedy-of-lin-biao]], 195. Made public: 1991 ([[w.zhonggong-dangshi-renwuzhuan-49]]). To check: [[w.zhonggong-dangshi-renwuzhuan-49]], 130 (cited by [[w.teiwes-tragedy-of-lin-biao]], 195 n.60). Names: Lin Biao. Check: the month.'
+    n: '[[w.teiwes-tragedy-of-lin-biao]], 195. Made public: [[w.zhonggong-dangshi-renwuzhuan-49]], 130 (1991; marking not seen), cited by [[w.teiwes-tragedy-of-lin-biao]], 195 n.60. To check: [[w.zhonggong-dangshi-renwuzhuan-49]], 130 (cited by [[w.teiwes-tragedy-of-lin-biao]], 195 n.60). Names: Lin Biao. Check: the month.'
     src:
       c: 8c1a6a5f
       rows:

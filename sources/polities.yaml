@@ -4,15 +4,15 @@
 # changes); places: a tag -> its polities (`state:*` every State); threads: a slug -> its polities (a subthread
 # not listed takes its parent's). `?`: not known; `doubtful`: a ruling wanted.
 
-# Top level (§2): us, ussr, prc, fr, frg, uk; the rest under Other; org: an organization (§2: no polity by default).
+# Top level (§2): us, ussr, prc, fr, de, uk; the rest under Other; org: an organization (§2: no polity by default).
 polities:
   us: {name: 'United States', tag: 'US', top: true}
   ussr: {name: 'Soviet Union', tag: 'USSR', top: true, until: '1991-12-26'}
   prc: {name: 'China (the People''s Republic)', tag: 'PRC', top: true}
   fr: {name: 'France', tag: 'FR', top: true}
-  frg: {name: 'Germany (the Federal Republic)', tag: 'FRG', top: true}
+  de: {name: 'Germany (the Federal Republic)', tag: 'DE', aliases: [frg], top: true}
   uk: {name: 'United Kingdom', tag: 'UK', top: true}
-  gdr: {name: 'German Democratic Republic', tag: 'GDR', until: '1990-10-03'}
+  ddr: {name: 'German Democratic Republic', tag: 'DDR', aliases: [gdr], until: '1990-10-03'}
   drv: {name: 'Democratic Republic of Vietnam', tag: 'DRV', until: '1976-07-02', then: srv}
   srv: {name: 'Socialist Republic of Vietnam', tag: 'SRV', from: '1976-07-02'}
   rvn: {name: 'Republic of Vietnam', tag: 'RVN', until: '1975-04-30'}
@@ -20,10 +20,10 @@ polities:
   roc: {name: 'Republic of China', tag: 'ROC'}
   rok: {name: 'Republic of Korea', tag: 'ROK'}
   dprk: {name: 'North Korea', tag: 'DPRK'}
-  cuba: {name: 'Cuba', tag: 'CUBA'}
-  laos: {name: 'Laos', tag: 'LAOS'}
+  cu: {name: 'Cuba', tag: 'CU', aliases: [cuba]}
+  la: {name: 'Laos', tag: 'LA', aliases: [laos]}
   pathet-lao: {name: 'Pathet Lao (the Neo Lao Hak Sat)', tag: 'PATHET-LAO', ruling: 'the owner, Nov. 13, 2026: "Date Souphanouvong''s polity" (laos is the Royal Lao state; the Pathet Lao outside it, a polity of its own)'}
-  cambodia: {name: 'Cambodia', tag: 'CAMBODIA'}
+  kh: {name: 'Cambodia', tag: 'KH', aliases: [cambodia]}
   uar: {name: 'United Arab Republic (Egypt)', tag: 'UAR'}
   un: {name: 'United Nations', tag: 'UN', org: true}
   nato: {name: 'NATO', tag: 'NATO', org: true}
@@ -31,123 +31,123 @@ polities:
   eec: {name: 'European Economic Community', tag: 'EEC', org: true}
   oecd: {name: 'OEEC and OECD', tag: 'OECD', org: true}
   imf: {name: 'the IMF and the World Bank', tag: 'IMF', org: true}
-  afghanistan: {name: 'Afghanistan', tag: 'AFGHANISTAN'}
-  albania: {name: 'Albania', tag: 'ALBANIA'}
-  algeria: {name: 'Algeria', tag: 'ALGERIA'}
-  argentina: {name: 'Argentina', tag: 'ARGENTINA'}
-  australia: {name: 'Australia', tag: 'AUSTRALIA'}
-  austria: {name: 'Austria', tag: 'AUSTRIA'}
-  belgium: {name: 'Belgium', tag: 'BELGIUM'}
-  bolivia: {name: 'Bolivia', tag: 'BOLIVIA'}
-  brazil: {name: 'Brazil', tag: 'BRAZIL'}
-  bulgaria: {name: 'Bulgaria', tag: 'BULGARIA'}
-  burma: {name: 'Burma', tag: 'BURMA'}
-  burundi: {name: 'Burundi', tag: 'BURUNDI', hand: true}
-  cameroon: {name: 'Cameroon', tag: 'CAMEROON', hand: true}
-  canada: {name: 'Canada', tag: 'CANADA'}
-  central-african-republic: {name: 'Central African Republic', tag: 'CENTRAL-AFRICAN-REPUBLIC', hand: true}
-  ceylon: {name: 'Ceylon', tag: 'CEYLON'}
-  chad: {name: 'Chad', tag: 'CHAD', hand: true}
-  chile: {name: 'Chile', tag: 'CHILE'}
-  colombia: {name: 'Colombia', tag: 'COLOMBIA'}
-  congo: {name: 'Congo', tag: 'CONGO'}
-  congo-brazzaville: {name: 'Congo (Brazzaville)', tag: 'CONGO-BRAZZAVILLE'}
-  costa-rica: {name: 'Costa Rica', tag: 'COSTA-RICA'}
-  cyprus: {name: 'Cyprus', tag: 'CYPRUS'}
-  czechoslovakia: {name: 'Czechoslovakia', tag: 'CZECHOSLOVAKIA'}
-  dahomey: {name: 'Dahomey', tag: 'DAHOMEY', hand: true}
-  denmark: {name: 'Denmark', tag: 'DENMARK'}
-  dominican-republic: {name: 'Dominican Republic', tag: 'DOMINICAN-REPUBLIC'}
-  ecuador: {name: 'Ecuador', tag: 'ECUADOR'}
-  el-salvador: {name: 'El Salvador', tag: 'EL-SALVADOR'}
-  ethiopia: {name: 'Ethiopia', tag: 'ETHIOPIA'}
-  finland: {name: 'Finland', tag: 'FINLAND'}
-  gabon: {name: 'Gabon', tag: 'GABON', hand: true}
-  ghana: {name: 'Ghana', tag: 'GHANA'}
-  greece: {name: 'Greece', tag: 'GREECE'}
-  guatemala: {name: 'Guatemala', tag: 'GUATEMALA'}
-  guinea: {name: 'Guinea', tag: 'GUINEA'}
-  guyana: {name: 'Guyana', tag: 'GUYANA'}
-  honduras: {name: 'Honduras', tag: 'HONDURAS'}
-  hungary: {name: 'Hungary', tag: 'HUNGARY'}
-  iceland: {name: 'Iceland', tag: 'ICELAND', hand: true}
-  india: {name: 'India', tag: 'INDIA'}
-  indonesia: {name: 'Indonesia', tag: 'INDONESIA'}
-  iran: {name: 'Iran', tag: 'IRAN'}
-  iraq: {name: 'Iraq', tag: 'IRAQ'}
-  ireland: {name: 'Ireland', tag: 'IRELAND'}
-  israel: {name: 'Israel', tag: 'ISRAEL'}
-  italy: {name: 'Italy', tag: 'ITALY'}
-  ivory-coast: {name: 'Ivory Coast', tag: 'IVORY-COAST'}
-  japan: {name: 'Japan', tag: 'JAPAN'}
-  jordan: {name: 'Jordan', tag: 'JORDAN'}
-  kenya: {name: 'Kenya', tag: 'KENYA', hand: true}
-  kuwait: {name: 'Kuwait', tag: 'KUWAIT'}
-  lebanon: {name: 'Lebanon', tag: 'LEBANON'}
-  liberia: {name: 'Liberia', tag: 'LIBERIA'}
-  libya: {name: 'Libya', tag: 'LIBYA'}
-  luxembourg: {name: 'Luxembourg', tag: 'LUXEMBOURG'}
-  malaysia: {name: 'Malaysia', tag: 'MALAYSIA'}
-  mali: {name: 'Mali', tag: 'MALI'}
-  mauritania: {name: 'Mauritania', tag: 'MAURITANIA'}
-  mexico: {name: 'Mexico', tag: 'MEXICO'}
-  mongolia: {name: 'Mongolia', tag: 'MONGOLIA'}
-  morocco: {name: 'Morocco', tag: 'MOROCCO'}
-  nepal: {name: 'Nepal', tag: 'NEPAL'}
-  netherlands: {name: 'Netherlands', tag: 'NETHERLANDS'}
-  nicaragua: {name: 'Nicaragua', tag: 'NICARAGUA'}
-  niger: {name: 'Niger', tag: 'NIGER', hand: true}
-  nigeria: {name: 'Nigeria', tag: 'NIGERIA'}
-  norway: {name: 'Norway', tag: 'NORWAY'}
+  af: {name: 'Afghanistan', tag: 'AF', aliases: [afghanistan]}
+  al: {name: 'Albania', tag: 'AL', aliases: [albania]}
+  dz: {name: 'Algeria', tag: 'DZ', aliases: [algeria]}
+  ar: {name: 'Argentina', tag: 'AR', aliases: [argentina]}
+  au: {name: 'Australia', tag: 'AU', aliases: [australia]}
+  at: {name: 'Austria', tag: 'AT', aliases: [austria]}
+  be: {name: 'Belgium', tag: 'BE', aliases: [belgium]}
+  bo: {name: 'Bolivia', tag: 'BO', aliases: [bolivia]}
+  br: {name: 'Brazil', tag: 'BR', aliases: [brazil]}
+  bg: {name: 'Bulgaria', tag: 'BG', aliases: [bulgaria]}
+  bu: {name: 'Burma', tag: 'BU', aliases: [burma]}
+  bi: {name: 'Burundi', tag: 'BI', aliases: [burundi], hand: true}
+  cm: {name: 'Cameroon', tag: 'CM', aliases: [cameroon], hand: true}
+  ca: {name: 'Canada', tag: 'CA', aliases: [canada]}
+  cf: {name: 'Central African Republic', tag: 'CF', aliases: [central-african-republic], hand: true}
+  lk: {name: 'Ceylon', tag: 'LK', aliases: [ceylon]}
+  td: {name: 'Chad', tag: 'TD', aliases: [chad], hand: true}
+  cl: {name: 'Chile', tag: 'CL', aliases: [chile]}
+  co: {name: 'Colombia', tag: 'CO', aliases: [colombia]}
+  zr: {name: 'Congo', tag: 'ZR', aliases: [congo]}
+  cg: {name: 'Congo (Brazzaville)', tag: 'CG', aliases: [congo-brazzaville]}
+  cr: {name: 'Costa Rica', tag: 'CR', aliases: [costa-rica]}
+  cy: {name: 'Cyprus', tag: 'CY', aliases: [cyprus]}
+  cs: {name: 'Czechoslovakia', tag: 'CS', aliases: [czechoslovakia]}
+  dy: {name: 'Dahomey', tag: 'DY', aliases: [dahomey], hand: true}
+  dk: {name: 'Denmark', tag: 'DK', aliases: [denmark]}
+  do: {name: 'Dominican Republic', tag: 'DO', aliases: [dominican-republic]}
+  ec: {name: 'Ecuador', tag: 'EC', aliases: [ecuador]}
+  sv: {name: 'El Salvador', tag: 'SV', aliases: [el-salvador]}
+  et: {name: 'Ethiopia', tag: 'ET', aliases: [ethiopia]}
+  fi: {name: 'Finland', tag: 'FI', aliases: [finland]}
+  ga: {name: 'Gabon', tag: 'GA', aliases: [gabon], hand: true}
+  gh: {name: 'Ghana', tag: 'GH', aliases: [ghana]}
+  gr: {name: 'Greece', tag: 'GR', aliases: [greece]}
+  gt: {name: 'Guatemala', tag: 'GT', aliases: [guatemala]}
+  gn: {name: 'Guinea', tag: 'GN', aliases: [guinea]}
+  gy: {name: 'Guyana', tag: 'GY', aliases: [guyana]}
+  hn: {name: 'Honduras', tag: 'HN', aliases: [honduras]}
+  hu: {name: 'Hungary', tag: 'HU', aliases: [hungary]}
+  is: {name: 'Iceland', tag: 'IS', aliases: [iceland], hand: true}
+  in: {name: 'India', tag: 'IN', aliases: [india]}
+  id: {name: 'Indonesia', tag: 'ID', aliases: [indonesia]}
+  ir: {name: 'Iran', tag: 'IR', aliases: [iran]}
+  iq: {name: 'Iraq', tag: 'IQ', aliases: [iraq]}
+  ie: {name: 'Ireland', tag: 'IE', aliases: [ireland]}
+  il: {name: 'Israel', tag: 'IL', aliases: [israel]}
+  it: {name: 'Italy', tag: 'IT', aliases: [italy]}
+  ci: {name: 'Ivory Coast', tag: 'CI', aliases: [ivory-coast]}
+  jp: {name: 'Japan', tag: 'JP', aliases: [japan]}
+  jo: {name: 'Jordan', tag: 'JO', aliases: [jordan]}
+  ke: {name: 'Kenya', tag: 'KE', aliases: [kenya], hand: true}
+  kw: {name: 'Kuwait', tag: 'KW', aliases: [kuwait]}
+  lb: {name: 'Lebanon', tag: 'LB', aliases: [lebanon]}
+  lr: {name: 'Liberia', tag: 'LR', aliases: [liberia]}
+  ly: {name: 'Libya', tag: 'LY', aliases: [libya]}
+  lu: {name: 'Luxembourg', tag: 'LU', aliases: [luxembourg]}
+  my: {name: 'Malaysia', tag: 'MY', aliases: [malaysia]}
+  ml: {name: 'Mali', tag: 'ML', aliases: [mali]}
+  mr: {name: 'Mauritania', tag: 'MR', aliases: [mauritania]}
+  mx: {name: 'Mexico', tag: 'MX', aliases: [mexico]}
+  mn: {name: 'Mongolia', tag: 'MN', aliases: [mongolia]}
+  ma: {name: 'Morocco', tag: 'MA', aliases: [morocco]}
+  np: {name: 'Nepal', tag: 'NP', aliases: [nepal]}
+  nl: {name: 'Netherlands', tag: 'NL', aliases: [netherlands]}
+  ni: {name: 'Nicaragua', tag: 'NI', aliases: [nicaragua]}
+  ne: {name: 'Niger', tag: 'NE', aliases: [niger], hand: true}
+  ng: {name: 'Nigeria', tag: 'NG', aliases: [nigeria]}
+  'no': {name: 'Norway', tag: 'NO', aliases: [norway]}
   nz: {name: 'New Zealand', tag: 'NZ'}
-  pakistan: {name: 'Pakistan', tag: 'PAKISTAN'}
-  panama: {name: 'Panama', tag: 'PANAMA'}
-  paraguay: {name: 'Paraguay', tag: 'PARAGUAY'}
-  peru: {name: 'Peru', tag: 'PERU'}
-  philippines: {name: 'Philippines', tag: 'PHILIPPINES'}
-  poland: {name: 'Poland', tag: 'POLAND'}
-  portugal: {name: 'Portugal', tag: 'PORTUGAL'}
-  rhodesia: {name: 'Rhodesia', tag: 'RHODESIA'}
-  romania: {name: 'Romania', tag: 'ROMANIA'}
-  saudi-arabia: {name: 'Saudi Arabia', tag: 'SAUDI-ARABIA'}
-  senegal: {name: 'Senegal', tag: 'SENEGAL'}
-  sierra-leone: {name: 'Sierra Leone', tag: 'SIERRA-LEONE', hand: true}
-  singapore: {name: 'Singapore', tag: 'SINGAPORE'}
-  somalia: {name: 'Somalia', tag: 'SOMALIA'}
-  south-africa: {name: 'South Africa', tag: 'SOUTH-AFRICA'}
-  south-yemen: {name: 'South Yemen (the People''s Republic of Southern Yemen)', tag: 'SOUTH-YEMEN', from: '1967-11-30', hand: true}
-  sudan: {name: 'Sudan', tag: 'SUDAN'}
-  spain: {name: 'Spain', tag: 'SPAIN', hand: true}
-  sweden: {name: 'Sweden', tag: 'SWEDEN'}
-  switzerland: {name: 'Switzerland', tag: 'SWITZERLAND', hand: true}
-  syria: {name: 'Syria', tag: 'SYRIA'}
-  tanzania: {name: 'Tanzania', tag: 'TANZANIA'}
-  thailand: {name: 'Thailand', tag: 'THAILAND'}
-  togo: {name: 'Togo', tag: 'TOGO'}
-  tunisia: {name: 'Tunisia', tag: 'TUNISIA'}
-  turkey: {name: 'Turkey', tag: 'TURKEY'}
-  uganda: {name: 'Uganda', tag: 'UGANDA'}
-  upper-volta: {name: 'Upper Volta', tag: 'UPPER-VOLTA', hand: true}
-  uruguay: {name: 'Uruguay', tag: 'URUGUAY'}
-  vatican: {name: 'Vatican', tag: 'VATICAN'}
-  venezuela: {name: 'Venezuela', tag: 'VENEZUELA'}
-  western-samoa: {name: 'Western Samoa', tag: 'WESTERN-SAMOA', hand: true}
-  yemen: {name: 'Yemen', tag: 'YEMEN'}
-  yugoslavia: {name: 'Yugoslavia', tag: 'YUGOSLAVIA'}
-  zambia: {name: 'Zambia', tag: 'ZAMBIA'}
+  pk: {name: 'Pakistan', tag: 'PK', aliases: [pakistan]}
+  pa: {name: 'Panama', tag: 'PA', aliases: [panama]}
+  py: {name: 'Paraguay', tag: 'PY', aliases: [paraguay]}
+  pe: {name: 'Peru', tag: 'PE', aliases: [peru]}
+  ph: {name: 'Philippines', tag: 'PH', aliases: [philippines]}
+  pl: {name: 'Poland', tag: 'PL', aliases: [poland]}
+  pt: {name: 'Portugal', tag: 'PT', aliases: [portugal]}
+  rh: {name: 'Rhodesia', tag: 'RH', aliases: [rhodesia]}
+  ro: {name: 'Romania', tag: 'RO', aliases: [romania]}
+  sa: {name: 'Saudi Arabia', tag: 'SA', aliases: [saudi-arabia]}
+  sn: {name: 'Senegal', tag: 'SN', aliases: [senegal]}
+  sl: {name: 'Sierra Leone', tag: 'SL', aliases: [sierra-leone], hand: true}
+  sg: {name: 'Singapore', tag: 'SG', aliases: [singapore]}
+  so: {name: 'Somalia', tag: 'SO', aliases: [somalia]}
+  za: {name: 'South Africa', tag: 'ZA', aliases: [south-africa]}
+  yd: {name: 'South Yemen (the People''s Republic of Southern Yemen)', tag: 'YD', aliases: [south-yemen], from: '1967-11-30', hand: true}
+  sd: {name: 'Sudan', tag: 'SD', aliases: [sudan]}
+  es: {name: 'Spain', tag: 'ES', aliases: [spain], hand: true}
+  se: {name: 'Sweden', tag: 'SE', aliases: [sweden]}
+  ch: {name: 'Switzerland', tag: 'CH', aliases: [switzerland], hand: true}
+  sy: {name: 'Syria', tag: 'SY', aliases: [syria]}
+  tz: {name: 'Tanzania', tag: 'TZ', aliases: [tanzania]}
+  th: {name: 'Thailand', tag: 'TH', aliases: [thailand]}
+  tg: {name: 'Togo', tag: 'TG', aliases: [togo]}
+  tn: {name: 'Tunisia', tag: 'TN', aliases: [tunisia]}
+  tr: {name: 'Turkey', tag: 'TR', aliases: [turkey]}
+  ug: {name: 'Uganda', tag: 'UG', aliases: [uganda]}
+  hv: {name: 'Upper Volta', tag: 'HV', aliases: [upper-volta], hand: true}
+  uy: {name: 'Uruguay', tag: 'UY', aliases: [uruguay]}
+  va: {name: 'Vatican', tag: 'VA', aliases: [vatican]}
+  ve: {name: 'Venezuela', tag: 'VE', aliases: [venezuela]}
+  ws: {name: 'Western Samoa', tag: 'WS', aliases: [western-samoa], hand: true}
+  ye: {name: 'Yemen', tag: 'YE', aliases: [yemen]}
+  yu: {name: 'Yugoslavia', tag: 'YU', aliases: [yugoslavia]}
+  zm: {name: 'Zambia', tag: 'ZM', aliases: [zambia]}
 
 threads:
   africa: {polities: [us], doubtful: 'Africa apart from the Congo: many states; to re-pot by state'}
-  africa-algeria-morocco: [algeria, morocco, us]
-  africa-rhodesia: [uk, rhodesia, us]
-  africa-wheelus: [libya, us]
+  africa-algeria-morocco: [dz, ma, us]
+  africa-rhodesia: [uk, rh, us]
+  africa-wheelus: [ly, us]
   alabama: [us]
   antisubversion: [us]
   testing: [us, ussr, uk]
   testing-missile-talks: [us, ussr]
   assassination: [us]
   baker: [us]
-  berlin-and-vienna: [us, ussr, frg, gdr, uk, fr]
+  berlin-and-vienna: [us, ussr, de, ddr, uk, fr]
   black-nationalism: [us]
   china: {polities: [prc, us, roc], doubtful: 'the Republic of China with the PRC'}
   china-leadership: [prc]
@@ -157,20 +157,20 @@ threads:
   civil-rights-organizations: [us]
   civil-rights-the-executive: [us]
   confirmations: [us]
-  congo: [congo, belgium, us]
-  congo-lumumba: [congo, us]
+  congo: [zr, be, us]
+  congo-lumumba: [zr, us]
   congress: [us]
   conservation: [us]
   conservative-movement: [us]
   amendments: [us]
   consumers: [us]
   crime-and-hijacking: [us]
-  cuba: [cuba, us]
-  missile-crisis: [us, ussr, cuba]
-  cyprus: [cyprus, greece, turkey, uk, us]
+  cuba: [cu, us]
+  missile-crisis: [us, ussr, cu]
+  cyprus: [cy, gr, tr, uk, us]
   defense: [us]
   defense-soviet-forces: [us, ussr]
-  defense-thule: [us, denmark]
+  defense-thule: [us, dk]
   democratic-party: [us]
   desegregation-public-places: [us]
   desegregation-schools-old-name: [us]
@@ -192,14 +192,14 @@ threads:
   elections-1976: [us]
   specials: [us]
   electoral-college: [us]
-  europe-and-the-alliance: {polities: [us, uk, fr, frg], doubtful: 'the Western Alliance, to be re-potted (the spec §4: a proposal follows)'}
+  europe-and-the-alliance: {polities: [us, uk, fr, de], doubtful: 'the Western Alliance, to be re-potted (the spec §4: a proposal follows)'}
   europe-and-the-alliance-britain: [uk]
-  europe-and-the-alliance-federal-republic: [frg]
+  europe-and-the-alliance-federal-republic: [de]
   europe-and-the-alliance-france: [fr, us]
-  europe-and-the-alliance-jupiters: [us, turkey, italy]
-  europe-and-the-alliance-kennedy-in-europe: [us, frg, ireland, uk, italy]
-  europe-and-the-alliance-turkey: [turkey, us]
-  european-community: [us, fr, frg, italy, belgium, netherlands, luxembourg, uk]
+  europe-and-the-alliance-jupiters: [us, tr, it]
+  europe-and-the-alliance-kennedy-in-europe: [us, de, ie, uk, it]
+  europe-and-the-alliance-turkey: [tr, us]
+  european-community: [us, fr, de, it, be, nl, lu, uk]
   farm: [us]
   foreign-aid: [us]
   freedom-rides: [us]
@@ -208,10 +208,10 @@ threads:
   governors: [us]
   health: [us]
   immigration: [us]
-  indonesia: [indonesia, us]
+  indonesia: [id, us]
   intelligence: [us]
-  japan: [japan, us]
-  japan-and-korea-far-east: [japan, rok, roc, philippines, us]
+  japan: [jp, us]
+  japan-and-korea-far-east: [jp, rok, roc, ph, us]
   jobs-and-wages: [us]
   robert-kennedy: [us]
   king: [us]
@@ -220,30 +220,30 @@ threads:
   japan-and-korea-blue-house: [dprk, rok, us]
   japan-and-korea-korean-troops: [rok, rvn, us]
   japan-and-korea-pueblo: [dprk, us]
-  japan-and-korea-normalization: [rok, japan, us]
+  japan-and-korea-normalization: [rok, jp, us]
   labor: [us]
   labor-disputes: [us]
-  laos: [laos, us, drv]
+  laos: [la, us, drv]
   latin-america: {polities: [us], doubtful: 'the hemisphere: many states; to re-pot by state'}
-  latin-america-dominican-republic: [dominican-republic, us]
-  latin-america-trip: [us, brazil, argentina, chile, uruguay]
-  latin-america-panama: [panama, us]
-  latin-america-peru: [peru, us]
+  latin-america-dominican-republic: [do, us]
+  latin-america-trip: [us, br, ar, cl, uy]
+  latin-america-panama: [pa, us]
+  latin-america-peru: [pe, us]
   legislatures-old-name: [us]
   march-on-washington: [us]
   mayors: [us]
   medicare: [us]
-  middle-east: {polities: [us, israel, uar], doubtful: 'the region: to re-pot by state'}
-  middle-east-dimona: [israel, us]
-  middle-east-iran-arms: [iran, us]
-  middle-east-iran-oil: [iran, us]
-  middle-east-johnson-plan: {polities: [israel, uar, jordan, syria, lebanon, us], doubtful: 'the refugees'' plan: the Arab hosts and Israel'}
-  middle-east-kuwait: [kuwait, iraq, uk, us]
+  middle-east: {polities: [us, il, uar], doubtful: 'the region: to re-pot by state'}
+  middle-east-dimona: [il, us]
+  middle-east-iran-arms: [ir, us]
+  middle-east-iran-oil: [ir, us]
+  middle-east-johnson-plan: {polities: [il, uar, jo, sy, lb, us], doubtful: 'the refugees'' plan: the Arab hosts and Israel'}
+  middle-east-kuwait: [kw, iq, uk, us]
   middle-east-johnson-trip: [us]
-  middle-east-samu: [israel, jordan, us]
-  middle-east-six-day-war: [israel, uar, syria, jordan, ussr, us]
-  middle-east-syria: [syria, uar, us]
-  middle-east-yemen: [yemen, uar, saudi-arabia, uk, us]
+  middle-east-samu: [il, jo, us]
+  middle-east-six-day-war: [il, uar, sy, jo, ussr, us]
+  middle-east-syria: [sy, uar, us]
+  middle-east-yemen: [ye, uar, sa, uk, us]
   mississippi: [us]
   oil: [us]
   open-housing: [us]
@@ -259,11 +259,11 @@ threads:
   school-aid: [us]
   desegregation-schools: [us]
   sit-ins: [us]
-  south-asia: [india, pakistan, us]
+  south-asia: [in, pk, us]
   south-carolina: [us]
   soviet-union: [ussr, us]
   soviet-union-leadership: [ussr]
-  soviet-union-czechoslovakia: [czechoslovakia, ussr, us]
+  soviet-union-czechoslovakia: [cs, ussr, us]
   space: [us]
   specials-old-place: [us]
   state-and-city-finance: [us]
@@ -278,7 +278,7 @@ threads:
   transition-and-staff: [us]
   transportation: [us]
   vietnam: [us, rvn, drv]
-  vietnam-asian-trip: [us, rvn, philippines, thailand, malaysia, rok, australia, nz]
+  vietnam-asian-trip: [us, rvn, ph, th, my, rok, au, nz]
   vietnam-struggle: [rvn, us]
   vietnam-congress: {polities: [us, rvn, drv], doubtful: 'Congress and the President on the war: the address may be the US alone'}
   vietnam-hanoi: [drv, us]
@@ -395,13 +395,13 @@ places:
   'place:viet-tri': [drv]
   'place:dong-anh': [drv]
   'place:phuc-yen': [drv]
-  'place:vientiane': [laos]
-  'place:luang-prabang': [laos]
-  'place:savannakhet': [laos]
-  'place:plain-of-jars': [laos]
-  'place:xieng-khouang': [laos]
-  'place:nam-tha': [laos]
-  'place:phnom-penh': [cambodia]
+  'place:vientiane': [la]
+  'place:luang-prabang': [la]
+  'place:savannakhet': [la]
+  'place:plain-of-jars': [la]
+  'place:xieng-khouang': [la]
+  'place:nam-tha': [la]
+  'place:phnom-penh': [kh]
   'place:mekong-delta': [rvn]
   'place:cholon': [rvn]
   'place:ben-cat': [rvn]
@@ -416,7 +416,7 @@ places:
   'place:tuy-hoa': [rvn]
 
 names:
-  abdullah-al-salim-al-sabah: {polity: kuwait, basis: 'kja III.J: Ruler of Kuwait from 1950; Amir, 1961–65'}
+  abdullah-al-salim-al-sabah: {polity: kw, basis: 'kja III.J: Ruler of Kuwait from 1950; Amir, 1961–65'}
   abel-hazel: {polity: us, basis: 'kjc III.K'}
   abel-i-w: {polity: us, basis: 'kjc III.K'}
   abel-rudolf: {polity: ussr, basis: 'kja III.J: Soviet intelligence officer (William Fisher); convicted 1957; exchange'}
@@ -438,25 +438,25 @@ names:
   adams-thomas-boylston: {polity: us, basis: 'kjc III.K'}
   addabbo-joseph-p: {polity: us, basis: congress}
   addonizio-hugh-j: {polity: us, basis: 'kjc III.F'}
-  adenauer-konrad: {polity: frg, basis: 'kja III.J: Chancellor of West Germany to Oct. 1963'}
+  adenauer-konrad: {polity: de, basis: 'kja III.J: Chancellor of West Germany to Oct. 1963'}
   adkins-bertha-s: {polity: us, basis: roster}
-  adoula-cyrille: {polity: congo, basis: 'kja III.J: Prime Minister of the Congo, 1961–64'}
+  adoula-cyrille: {polity: zr, basis: 'kja III.J: Prime Minister of the Congo, 1961–64'}
   adzhubei-aleksei: {polity: ussr, basis: 'kja III.J: Editor of *Izvestia*; Khrushchev''s son-in-law'}
   agger-donald-g: {polity: us, basis: roster}
   agnew-spiro-t: {polity: us, basis: 'opp III.H'}
-  ahlers-conrad: {polity: frg, private: true, hand: true, basis: 'kja III.J: Deputy editor of *Der Spiegel*; arrested in Spain, Oct. 27, 1962; deputy head of'}
-  aidit-dipa-nusantara: [{polity: indonesia, private: true, until: '1959-07-05'}, {polity: indonesia, from: '1959-07-05', until: '1965-10-01'}, {polity: indonesia, private: true, from: '1965-10-01'}]
+  ahlers-conrad: {polity: de, private: true, hand: true, basis: 'kja III.J: Deputy editor of *Der Spiegel*; arrested in Spain, Oct. 27, 1962; deputy head of'}
+  aidit-dipa-nusantara: [{polity: id, private: true, until: '1959-07-05'}, {polity: id, from: '1959-07-05', until: '1965-10-01'}, {polity: id, private: true, from: '1965-10-01'}]
   aiken-george-d: {polity: us, basis: 'kjc III.E'}
   ailes-stephen: {polity: us, basis: roster}
-  akihito: {polity: japan, basis: 'kjc III.K: Crown Prince of Japan; Emperor, 1989–2019', doubtful: 'a foreign role in an American section'}
-  al-azm-khalid-pasha: {polity: syria, basis: 'frus frus1951v05: Syrian Prime Minister, March–August 1951'}
-  al-badr-mohammed: {polity: yemen, basis: 'kja III.J: Imam of Yemen from Sept. 1962; led the royalists'}
-  alam-assadollah: {polity: iran, basis: 'kja III.J: Prime Minister of Iran, 1962–64'}
+  akihito: {polity: jp, basis: 'kjc III.K: Crown Prince of Japan; Emperor, 1989–2019', doubtful: 'a foreign role in an American section'}
+  al-azm-khalid-pasha: {polity: sy, basis: 'frus frus1951v05: Syrian Prime Minister, March–August 1951'}
+  al-badr-mohammed: {polity: ye, basis: 'kja III.J: Imam of Yemen from Sept. 1962; led the royalists'}
+  alam-assadollah: {polity: ir, basis: 'kja III.J: Prime Minister of Iran, 1962–64'}
   albert-carl: {polity: us, basis: 'kjc III.C'}
   alcorn-h-meade: {polity: us, basis: 'kjc III.K'}
   aldrin-edwin-e-jr: {polity: us, basis: 'kjc III.K'}
   alekseyev-aleksandr-i: {polity: ussr, hand: true, basis: 'kja III.J: KGB officer in Havana from 1959; Soviet Ambassador to Cuba, 1962–67'}
-  alessandri-rodriguez-jorge: {polity: chile, basis: 'kja III.J: President of Chile, 1958–64'}
+  alessandri-rodriguez-jorge: {polity: cl, basis: 'kja III.J: President of Chile, 1958–64'}
   alexander-clifford-l-jr: {polity: us, basis: 'kja III.C'}
   alexander-fred-d: {polity: us, basis: 'kjc III.K'}
   alexander-kelly-m-sr: {polity: us, basis: 'kjc III.K'}
@@ -470,9 +470,9 @@ names:
   allen-james-e-jr: {polity: us, basis: roster}
   allen-louis: {polity: us, basis: 'kjc III.K'}
   allen-richard-v: {polity: us, basis: roster}
-  allende-gossens-salvador: {polity: chile, basis: 'kja III.J: Popular Action Front''s candidate for President of Chile, 1958 and 1964'}
+  allende-gossens-salvador: {polity: cl, basis: 'kja III.J: Popular Action Front''s candidate for President of Chile, 1958 and 1964'}
   alliluyeva-svetlana: {polity: '?', basis: 'frus: no role'}
-  allon-yigal: {polity: israel, basis: 'frus frus1964-68v20: Deputy Prime Minister of Israel and Minister for Immigrant A'}
+  allon-yigal: {polity: il, basis: 'frus frus1964-68v20: Deputy Prime Minister of Israel and Minister for Immigrant A'}
   allott-gordon-l: {polity: us, basis: congress}
   alphand-herve: {polity: fr, basis: 'frus frus1951v03p1: French Deputy Representative on the North Atlantic Council; '}
   alsop-joseph: {polity: us, basis: 'kjc III.J'}
@@ -481,8 +481,8 @@ names:
   altvater-h-g: {polity: us, basis: 'kjc III.K'}
   alvarez-everett-jr: {polity: us, basis: 'kjc III.K'}
   amer-abdel-hakim: {polity: uar, basis: 'frus frus1952-54v09p1: Commander in Chief of the Egyptian Armed Forces as of June 1'}
-  amini-ali: {polity: iran, basis: 'kja III.J: Prime Minister of Iran, 1961–62'}
-  amit-meir: {polity: israel, basis: 'frus frus1964-68v19: Chief of Israeli Intelligence'}
+  amini-ali: {polity: ir, basis: 'kja III.J: Prime Minister of Iran, 1961–62'}
+  amit-meir: {polity: il, basis: 'frus frus1964-68v19: Chief of Israeli Intelligence'}
   amory-robert-jr: {polity: us, basis: roster}
   anders-william-a: {polity: us, basis: roster}
   andersen-elmer-l: {polity: us, basis: 'kjc III.F'}
@@ -509,22 +509,22 @@ names:
   andropov-yuriy-vladimirovich: {polity: ussr, basis: 'frus frus1969-76v15: Chairman of the Committee for State Security (KGB)'}
   andrus-cecil-d: {polity: us, basis: 'kjc III.K'}
   angelos-peter-g: {polity: us, basis: 'kjc III.K'}
-  ankrah-joseph-a: {polity: ghana, basis: 'kja III.J: Chairman, National Liberation Council, Ghana, 1966–69'}
+  ankrah-joseph-a: {polity: gh, basis: 'kja III.J: Chairman, National Liberation Council, Ghana, 1966–69'}
   annis-edward-r: {polity: us, basis: 'kjc III.K'}
   ansel-julius: {polity: us, basis: 'kjc III.K'}
   anthis-rollen-h: {polity: us, basis: roster}
   anthony-robert-n: {polity: us, basis: roster}
   apple-r-w-jr: {polity: us, basis: 'kjc III.J'}
-  aref-abdul-rahman-muhammad: {polity: iraq, basis: 'kja III.J: President of Iraq, 1966–68; Abdul Salam Arif''s brother'}
+  aref-abdul-rahman-muhammad: {polity: iq, basis: 'kja III.J: President of Iraq, 1966–68; Abdul Salam Arif''s brother'}
   arends-leslie-c: {polity: us, basis: 'opp III.C'}
-  arias-madrid-arnulfo: {polity: panama, basis: 'frus frus1964-68v31: former President of Panama; leader of the Panameñista Party;'}
-  arif-abdul-salam-muhammad: {polity: iraq, basis: 'kja III.J: President of Iraq, 1963–66; killed Apr. 13, 1966'}
+  arias-madrid-arnulfo: {polity: pa, basis: 'frus frus1964-68v31: former President of Panama; leader of the Panameñista Party;'}
+  arif-abdul-salam-muhammad: {polity: iq, basis: 'kja III.J: President of Iraq, 1963–66; killed Apr. 13, 1966'}
   aristov-averky-b: {polity: ussr, hand: true, basis: 'kja III.J: Member of the Soviet party Presidium, 1957–61; Secretary of the Central Committe'}
   armstrong-neil-a: {polity: us, basis: 'kjc III.K'}
   arnall-ellis: {polity: us, basis: 'kjc III.K'}
   arnett-peter: {polity: us, basis: 'vn III.F'}
-  arosemena-gomez-otto: {polity: ecuador, basis: 'frus frus1964-68v31: President of Ecuador November 16, 1966–September 1,1968'}
-  artime-manuel: {polity: cuba, basis: 'frus frus1964-68v32: autonomous Cuban exile group leader, 1964–1965'}
+  arosemena-gomez-otto: {polity: ec, basis: 'frus frus1964-68v31: President of Ecuador November 16, 1966–September 1,1968'}
+  artime-manuel: {polity: cu, basis: 'frus frus1964-68v32: autonomous Cuban exile group leader, 1964–1965'}
   ascoli-max: {polity: us, basis: 'kjc III.J'}
   ashbrook-john-m: {polity: us, basis: 'opp III.D'}
   ashmore-harry: {polity: '?', basis: 'frus: no role'}
@@ -533,10 +533,10 @@ names:
   attwood-william: {polity: us, basis: 'kja III.E'}
   au-truong-thanh: {polity: rvn, basis: 'frus frus1964-68v05: former Vietnamese Economic Minister and Presidential candida'}
   aubrac-raymond: {polity: un, basis: 'frus frus1964-68v05: Director of the United Nations Food and Agriculture Organiza'}
-  augstein-rudolf: {polity: frg, private: true, hand: true, basis: 'kja III.J: Publisher of *Der Spiegel*; held 103 days in the Spiegel affair, Oct. 1962–Feb. '}
+  augstein-rudolf: {polity: de, private: true, hand: true, basis: 'kja III.J: Publisher of *Der Spiegel*; held 103 days in the Spiegel affair, Oct. 1962–Feb. '}
   avery-william-h: {polity: us, basis: 'opp III.H'}
   ayres-william-h: {polity: us, basis: 'opp III.D'}
-  ayub-khan-mohammad: {polity: pakistan, basis: 'kja III.J: President of Pakistan, 1958–69'}
+  ayub-khan-mohammad: {polity: pk, basis: 'kja III.J: President of Pakistan, 1958–69'}
   babcock-robert-s: {polity: us, basis: 'kjc III.F'}
   babcock-tim-m: {polity: us, basis: 'kjc III.F'}
   badeau-john-s: {polity: us, basis: 'kja III.E'}
@@ -552,14 +552,14 @@ names:
   baker-irene-bailey: {polity: us, basis: 'kjc III.K'}
   baker-robert-g: {polity: us, basis: 'kjc III.K'}
   baker-wilson: {polity: us, basis: 'kjc III.K'}
-  balaguer-joaquin-videla: {polity: dominican-republic, basis: 'kja III.J: President of the Dominican Republic, 1960–62 and 1966–78'}
+  balaguer-joaquin-videla: {polity: do, basis: 'kja III.J: President of the Dominican Republic, 1960–62 and 1966–78'}
   balderston-c-canby: {polity: us, basis: 'kja III.H'}
   baldrige-letitia: {polity: us, basis: roster}
   baldwin-hanson-w: {polity: us, private: true, basis: 'frus frus1951v03p1: military correspondent for the New York Times'}
   baldwin-james: {polity: us, basis: 'kjc III.K'}
   baldwin-john-f-jr: {polity: us, basis: 'opp III.D'}
   baldwin-raymond-e: {polity: us, basis: 'kjc III.K'}
-  balewa-abubakar-tafawa: {polity: nigeria, basis: 'kja III.J: Prime Minister of Nigeria, 1960–66; killed Jan. 1966'}
+  balewa-abubakar-tafawa: {polity: ng, basis: 'kja III.J: Prime Minister of Nigeria, 1960–66; killed Jan. 1966'}
   ball-george-w: {polity: us, basis: 'kja III.E'}
   ball-robert-m: {polity: us, basis: roster}
   bannerman-graeme-c: {polity: us, basis: roster}
@@ -576,7 +576,7 @@ names:
   barr-joseph-w: {polity: us, basis: roster}
   barrett-ashton-c: {polity: us, basis: roster}
   barrett-william-a: {polity: us, basis: congress}
-  barrientos-ortuno-rene: {polity: bolivia, basis: 'frus frus1964-68v31: Vice President of Bolivia August–November 1964; leader of th'}
+  barrientos-ortuno-rene: {polity: bo, basis: 'frus frus1964-68v31: Vice President of Bolivia August–November 1964; leader of th'}
   barron-w-w: {polity: us, basis: 'kjc III.F'}
   barry-james-j: {polity: us, basis: 'kjc III.F'}
   barry-marion-s-jr: {polity: us, basis: 'kjc III.K'}
@@ -586,19 +586,19 @@ names:
   bartlett-joseph-w: {polity: us, basis: roster}
   bartlett-robert-g: {polity: us, basis: 'kjc III.K'}
   barton-john-j: {polity: us, basis: 'kjc III.F'}
-  barzani-mustafa: {polity: iraq, basis: 'kja III.J: Leader of the Kurdish revolt in Iraq, from 1961'}
-  barzel-rainer: {polity: frg, basis: 'frus frus1964-68v15: Deputy Chairman of the CDU/CSU Bundestag Fraction until Nove'}
+  barzani-mustafa: {polity: iq, basis: 'kja III.J: Leader of the Kurdish revolt in Iraq, from 1961'}
+  barzel-rainer: {polity: de, basis: 'frus frus1964-68v15: Deputy Chairman of the CDU/CSU Bundestag Fraction until Nove'}
   basinger-john-l: {polity: us, basis: 'kjc III.K'}
   bass-ross: {polity: us, basis: 'kjc III.B'}
   bassett-charles-a-ii: {polity: us, basis: 'kjc III.K'}
   bates-william-h: {polity: us, basis: congress}
-  batista-y-zaldivar-fulgencio: {polity: cuba, basis: 'frus frus1952-54v04: President of Cuba from April 4, 1952 until January 1, 1959'}
+  batista-y-zaldivar-fulgencio: {polity: cu, basis: 'frus frus1952-54v04: President of Cuba from April 4, 1952 until January 1, 1959'}
   bator-francis-m: {polity: us, basis: 'kja III.E'}
   batson-ruth: {polity: us, basis: 'kjc III.K'}
   batt-william-l-jr: {polity: us, basis: roster}
   battin-james-f: {polity: us, basis: congress}
   battle-lucius-d: {polity: us, basis: 'kja III.E'}
-  baudouin: {polity: belgium, basis: 'kjc III.K: King of the Belgians, 1951–93', doubtful: 'a foreign role in an American section'}
+  baudouin: {polity: be, basis: 'kjc III.K: King of the Belgians, 1951–93', doubtful: 'a foreign role in an American section'}
   baughman-u-e: {polity: us, basis: roster}
   bayh-birch: {polity: us, basis: 'cong III.B'}
   beall-james-g: {polity: us, basis: 'opp III.B'}
@@ -612,7 +612,7 @@ names:
   beeching-richard: {polity: uk, hand: true, basis: 'kja III.J: Chairman of the British Transport Commission, 1961–62, and of the British Railwa'}
   beerli-stanley-w: {polity: us, basis: roster}
   beilenson-anthony-c: {polity: us, basis: 'kjc III.K'}
-  belaunde-terry-fernando: {polity: peru, basis: 'frus frus1961-63v12: President of Peru from July 28, 1963'}
+  belaunde-terry-fernando: {polity: pe, basis: 'frus frus1961-63v12: President of Peru from July 28, 1963'}
   belieu-kenneth-e: {polity: us, basis: roster}
   bell-alphonzo: {polity: us, basis: congress}
   bell-david-e: {polity: us, basis: 'kja III.H'}
@@ -621,9 +621,9 @@ names:
   bellotti-francis-x: {polity: us, basis: 'kjc III.F'}
   belmont-alan-h: {polity: us, basis: roster}
   belyayev-nikolai-i: {polity: ussr, hand: true, basis: 'kja III.J: Member of the Soviet party Presidium, 1957–60; First Secretary in Kazakhstan, 19'}
-  ben-barka-mehdi: {polity: morocco, basis: 'kja III.J: Moroccan opposition leader, in exile; abducted in Paris, Oct. 1965'}
-  ben-bella-ahmed: {polity: algeria, basis: 'kja III.J: Prime Minister, then President, of Algeria, 1962–65'}
-  ben-gurion-david: {polity: israel, basis: 'kja III.J: Prime Minister of Israel to June 1963'}
+  ben-barka-mehdi: {polity: ma, basis: 'kja III.J: Moroccan opposition leader, in exile; abducted in Paris, Oct. 1965'}
+  ben-bella-ahmed: {polity: dz, basis: 'kja III.J: Prime Minister, then President, of Algeria, 1962–65'}
+  ben-gurion-david: {polity: il, basis: 'kja III.J: Prime Minister of Israel to June 1963'}
   benediktov-ivan-a: {polity: ussr, hand: true, basis: 'kja III.J: Soviet Ambassador to India, 1959–67'}
   bennett-bruce: {polity: us, basis: 'kjc III.K'}
   bennett-ivan-l-jr: {polity: us, basis: roster}
@@ -639,10 +639,10 @@ names:
   berrigan-philip: {polity: us, basis: 'vn III.E'}
   berry-ellis-y: {polity: us, basis: congress}
   berry-james-a: {polity: us, basis: 'kjc III.K'}
-  betancourt-romulo: {polity: venezuela, basis: 'kja III.J: President of Venezuela, 1959–64'}
+  betancourt-romulo: {polity: ve, basis: 'kja III.J: President of Venezuela, 1959–64'}
   betts-jackson-e: {polity: us, basis: congress}
   bevill-tom: {polity: us, basis: 'kjc III.D'}
-  bhutto-zulfikar-ali: {polity: pakistan, basis: 'kja III.J: Foreign Minister of Pakistan, 1963–66'}
+  bhutto-zulfikar-ali: {polity: pk, basis: 'kja III.J: Foreign Minister of Pakistan, 1963–66'}
   bible-alan-h: {polity: us, basis: congress}
   biddle-anthony-j-drexel-jr: {polity: us, basis: roster}
   biemiller-andrew-j: {polity: us, basis: 'kjc III.I'}
@@ -663,7 +663,7 @@ names:
   blankenship-g-t: {polity: us, basis: 'kjc III.K'}
   blanton-leonard-r: {polity: us, basis: congress}
   blatnik-john-a: {polity: us, basis: 'kjc III.D'}
-  blessing-karl: {polity: frg, basis: 'frus frus1958-60v08: President of the Bundesbank'}
+  blessing-karl: {polity: de, basis: 'frus frus1958-60v08: President of the Bundesbank'}
   bliss-ray-c: {polity: us, basis: 'opp III.E'}
   blough-roger-m: {polity: us, basis: 'kja III.H'}
   blount-winton-m: {polity: us, basis: roster}
@@ -682,18 +682,18 @@ names:
   bolton-frances-p: {polity: us, basis: congress}
   bond-julian: {polity: us, basis: 'kjc III.K'}
   bonesteel-charles-h-iii: {polity: us, basis: roster}
-  bonnelly-rafael-f: {polity: dominican-republic, basis: 'kja III.J: President of the Council of State, Dominican Republic, 1962–63; candid'}
+  bonnelly-rafael-f: {polity: do, basis: 'kja III.J: President of the Council of State, Dominican Republic, 1962–63; candid'}
   bonner-herbert-c: {polity: us, basis: 'kjc III.D'}
   bonsal-philip-w: {polity: us, basis: 'opp III.E'}
   boothe-armistead-l: {polity: us, basis: 'kjc III.K'}
   bootle-william-a: {polity: us, basis: 'kjc III.G'}
   borman-frank: {polity: us, basis: 'kjc III.K'}
-  bosch-juan: {polity: dominican-republic, basis: 'kja III.J: President of the Dominican Republic, 1963'}
+  bosch-juan: {polity: do, basis: 'kja III.J: President of the Dominican Republic, 1963'}
   boswell-ted: {polity: us, basis: 'kjc III.K'}
-  boumediene-houari: {polity: algeria, basis: 'kja III.J: Defense Minister of Algeria; head of its government from June 1965'}
-  boun-oum-na-champassak: {polity: laos, basis: 'vn III.I: Prince; Prime Minister of Laos, Dec. 1960–62'}
-  bourguiba-habib-ben-ali: {polity: tunisia, basis: 'kja III.J: President of Tunisia'}
-  bourguiba-habib-jr: {polity: tunisia, basis: 'kja III.J: Foreign Minister of Tunisia, 1964–70'}
+  boumediene-houari: {polity: dz, basis: 'kja III.J: Defense Minister of Algeria; head of its government from June 1965'}
+  boun-oum-na-champassak: {polity: la, basis: 'vn III.I: Prince; Prime Minister of Laos, Dec. 1960–62'}
+  bourguiba-habib-ben-ali: {polity: tn, basis: 'kja III.J: President of Tunisia'}
+  bourguiba-habib-jr: {polity: tn, basis: 'kja III.J: Foreign Minister of Tunisia, 1964–70'}
   boutin-bernard-l: {polity: us, basis: 'kja III.G'}
   boutwell-albert: {polity: us, basis: 'kjc III.K'}
   bow-frank-t: {polity: us, basis: congress}
@@ -713,13 +713,13 @@ names:
   bradley-omar-n: {polity: us, basis: roster}
   bradley-tom: {polity: us, basis: 'kjc III.K'}
   braman-james-dorma: {polity: us, basis: 'kjc III.F'}
-  brandt-willy: {polity: frg, basis: 'kja III.J: Mayor of West Berlin'}
+  brandt-willy: {polity: de, basis: 'kja III.J: Mayor of West Berlin'}
   branigin-roger-d: {polity: us, basis: 'kjc III.F'}
   brasco-frank-j: {polity: us, basis: congress}
   bray-william-g: {polity: us, basis: 'opp III.D'}
   breathitt-edward-t: {polity: us, basis: 'kjc III.K'}
   brennan-william-j-jr: {polity: us, basis: 'kjc III.G'}
-  brentano-heinrich-von: {polity: frg, basis: 'kja III.J: Foreign Minister of West Germany, 1955–61'}
+  brentano-heinrich-von: {polity: de, basis: 'kja III.J: Foreign Minister of West Germany, 1955–61'}
   brewer-albert-p: {polity: us, basis: 'kjc III.F'}
   brewster-daniel-b: {polity: us, basis: 'kjc III.B'}
   brewton-charles-s: {polity: us, basis: roster}
@@ -740,7 +740,7 @@ names:
   brooks-jack-b: {polity: us, basis: congress}
   brooks-overton: {polity: us, basis: congress}
   broomfield-william-s: {polity: us, basis: congress}
-  brosio-manlio-g: {polity: italy, basis: 'frus frus1952-54v05p1: Italian Ambassador in the United Kingdom after March 18, 195'}
+  brosio-manlio-g: {polity: it, basis: 'frus frus1952-54v05p1: Italian Ambassador in the United Kingdom after March 18, 195'}
   broughton-j-melville-jr: {polity: us, basis: 'kjc III.K'}
   brown-aaron-s: {polity: us, basis: roster}
   brown-ben: {polity: us, basis: 'kjc III.K'}
@@ -779,7 +779,7 @@ names:
   bunker-ellsworth: {polity: us, basis: 'l68 III.F'}
   burbach-julius-w: {polity: us, basis: 'kjc III.K'}
   burch-dean: {polity: us, basis: 'opp III.E'}
-  burchett-wilfred: {polity: australia, private: true, basis: 'kjc III.K: Australian journalist in Hanoi; his interview with Nguyễn Duy Trinh, J', doubtful: 'a foreign role in an American section'}
+  burchett-wilfred: {polity: au, private: true, basis: 'kjc III.K: Australian journalist in Hanoi; his interview with Nguyễn Duy Trinh, J', doubtful: 'a foreign role in an American section'}
   burchinal-david-a: {polity: us, basis: roster}
   burden-william-a-m: {polity: us, basis: roster}
   burdick-quentin-n: {polity: us, basis: 'kjc III.B'}
@@ -814,7 +814,7 @@ names:
   byrnes-james-f: {polity: us, basis: 'frus frus1964-68v04: Secretary of State, 1945–1947'}
   byrnes-john-w: {polity: us, basis: 'opp III.C'}
   byroade-henry-a: {polity: us, basis: 'kja III.E'}
-  caamano-deno-francisco: {polity: dominican-republic, basis: 'kja III.J: Colonel; head of the Dominican Constitutionalist rebels, 1965'}
+  caamano-deno-francisco: {polity: do, basis: 'kja III.J: Colonel; head of the Dominican Constitutionalist rebels, 1965'}
   cabell-charles-p: {polity: us, basis: roster}
   cabell-earle: {polity: us, basis: 'kjc III.F'}
   cabot-john-m: {polity: us, basis: roster}
@@ -844,7 +844,7 @@ names:
   carey-william-d: {polity: us, basis: roster}
   cargo-david-f: {polity: us, basis: 'kjc III.F'}
   carley-david: {polity: us, basis: 'kjc III.K'}
-  carli-guido: {polity: italy, basis: 'frus frus1969-76v03: Governor for Italy, International Bank for Reconstruction an'}
+  carli-guido: {polity: it, basis: 'frus frus1969-76v03: Governor for Italy, International Bank for Reconstruction an'}
   carlin-leo-p: {polity: us, basis: 'kjc III.F'}
   carlos-john: {polity: us, basis: 'kjc III.K'}
   carlson-frank: {polity: us, basis: congress}
@@ -857,7 +857,7 @@ names:
   carr-waggoner: {polity: us, basis: 'kjc III.K'}
   carroll-joseph-f: {polity: us, basis: roster}
   carson-rachel: {polity: us, basis: 'kjc III.K'}
-  carstens-karl: {polity: frg, basis: 'frus frus1958-60v08: Head of the Political Section, German Foreign Ministry, from'}
+  carstens-karl: {polity: de, basis: 'frus frus1958-60v08: Head of the Political Section, German Foreign Ministry, from'}
   carter-hodding-iii: {polity: us, basis: 'kjc III.K'}
   carter-jimmy: {polity: us, basis: 'cong III.H'}
   carter-marshall-s: {polity: us, basis: roster}
@@ -871,13 +871,13 @@ names:
   casey-robert-p: {polity: us, basis: 'kjc III.K'}
   casey-william-j: {polity: us, basis: roster}
   cassese-john: {polity: us, basis: 'kjc III.K'}
-  castello-branco-humberto-de-alencar: {polity: brazil, basis: 'kja III.J: Marshal; President of Brazil, 1964–67'}
-  castro-fidel: {polity: cuba, basis: 'kja III.J: Prime Minister of Cuba'}
-  castro-raul: {polity: cuba, basis: 'kja III.J: Cuban Minister of the Revolutionary Armed Forces'}
+  castello-branco-humberto-de-alencar: {polity: br, basis: 'kja III.J: Marshal; President of Brazil, 1964–67'}
+  castro-fidel: {polity: cu, basis: 'kja III.J: Prime Minister of Cuba'}
+  castro-raul: {polity: cu, basis: 'kja III.J: Cuban Minister of the Revolutionary Armed Forces'}
   castro-sal: {polity: us, basis: 'kjc III.K'}
   cater-s-douglass: {polity: us, basis: 'kja III.C'}
   cavanagh-jerome-p: {polity: us, basis: 'kjc III.F'}
-  ceausescu-nicolae: {polity: romania, basis: 'frus frus1964-68v06: President of the State Council of Romania'}
+  ceausescu-nicolae: {polity: ro, basis: 'frus frus1964-68v06: President of the State Council of Romania'}
   cederberg-elford-a: {polity: us, basis: congress}
   celebrezze-anthony-j: {polity: us, basis: 'kja III.G'}
   celler-emanuel: {polity: us, basis: 'kjc III.D'}
@@ -902,7 +902,7 @@ names:
   chavez-dennis: {polity: us, basis: 'kjc III.B'}
   chavez-fabian-jr: {polity: us, basis: 'kjc III.K'}
   chayes-abram: {polity: us, basis: roster}
-  chehab-fuad: {polity: lebanon, basis: 'kja III.J: President of Lebanon, 1958–64'}
+  chehab-fuad: {polity: lb, basis: 'kja III.J: President of Lebanon, 1958–64'}
   chelf-frank-l: {polity: us, basis: congress}
   chen-boda: {polity: prc, hand: true, basis: 'kja III.J: Mao''s political secretary; editor of *Hongqi* from 1958; head of the Cultural Re'}
   chen-xilian: {polity: prc, hand: true, basis: 'kja III.J: General; commander of the Shenyang Military Region, 1959–73; member of the Chine'}
@@ -914,7 +914,7 @@ names:
   chervonenko-stepan-v: {polity: ussr, hand: true, basis: 'kja III.J: Soviet Ambassador to China, 1959–65; to Czechoslovakia, 1965–73'}
   chessman-caryl: {polity: us, basis: 'kjc III.K'}
   chiang-kai-shek: {polity: roc, basis: 'kja III.J: President of the Republic of China'}
-  chiari-roberto-f: {polity: panama, basis: 'kja III.J: President of Panama, 1960–64'}
+  chiari-roberto-f: {polity: pa, basis: 'kja III.J: President of Panama, 1960–64'}
   childs-dana: {polity: us, basis: 'kjc III.F'}
   childs-marquis: {polity: us, basis: 'kjc III.J'}
   chisholm-shirley: {polity: us, basis: 'cong III.E'}
@@ -968,7 +968,7 @@ names:
   collins-leroy: {polity: us, basis: 'kjc III.F'}
   collins-michael: {polity: us, basis: 'kjc III.K'}
   colmer-william-m: {polity: us, basis: 'kjc III.D'}
-  comay-michael-s: {polity: israel, basis: 'frus frus1951v05: Israeli Ministry of Foreign Affairs'}
+  comay-michael-s: {polity: il, basis: 'frus frus1951v05: Israeli Ministry of Foreign Affairs'}
   combs-bert-t: {polity: us, basis: 'kjc III.F'}
   conant-james-b: {polity: us, basis: roster}
   conein-lucien: {polity: us, basis: 'vn III.C'}
@@ -978,7 +978,7 @@ names:
   connor-john-t: {polity: us, basis: 'kja III.G'}
   conrad-charles-jr: {polity: us, basis: 'kjc III.K'}
   conrad-robert-b: {polity: us, basis: 'kjc III.K'}
-  constantine-ii: {polity: greece, basis: 'frus frus1964-68v16: King of Greece from February 1964'}
+  constantine-ii: {polity: gr, basis: 'frus frus1964-68v16: King of Greece from February 1964'}
   conte-silvio-o: {polity: us, basis: congress}
   conway-jack-t: {polity: us, basis: roster}
   conyers-john-jr: {polity: us, basis: congress}
@@ -998,7 +998,7 @@ names:
   corn-n-s: {polity: us, basis: 'kjc III.K'}
   cornejo-juan: {polity: us, basis: 'kjc III.F'}
   corning-erastus: {polity: us, basis: 'kjc III.F'}
-  costa-e-silva-arturo-da: {polity: brazil, basis: 'frus frus1964-68v31: Chief of the Brazilian Army Department of Production and Wor'}
+  costa-e-silva-arturo-da: {polity: br, basis: 'frus frus1964-68v31: Chief of the Brazilian Army Department of Production and Wor'}
   cote-armand-h: {polity: us, basis: 'kjc III.F'}
   cotton-norris-h: {polity: us, basis: congress}
   cottrell-sterling-j: {polity: us, basis: 'kja III.E'}
@@ -1055,7 +1055,7 @@ names:
   dawson-william-l: {polity: us, basis: 'kjc III.D'}
   day-j-edward: {polity: us, basis: 'kja III.G'}
   day-william-s: {polity: us, basis: 'kjc III.K'}
-  dayan-moshe: {polity: israel, basis: 'frus frus1952-54v09p1: Israeli Chief of General Staff, South Command, 1952; Chief o'}
+  dayan-moshe: {polity: il, basis: 'frus frus1952-54v09p1: Israeli Chief of General Staff, South Command, 1952; Chief o'}
   de-gaulle-charles: {polity: fr, basis: 'kja III.J: President of France'}
   de-la-garza-eligio-i: {polity: us, basis: congress}
   de-vries-walter: {polity: us, basis: 'opp III.G'}
@@ -1078,7 +1078,7 @@ names:
   deloach-cartha: {polity: us, basis: 'l68 III.H'}
   demichev-pyotr-n: {polity: ussr, hand: true, basis: 'kja III.J: First Secretary of the Moscow city party committee, 1959–62; Secretary of the So'}
   deming-frederick-l: {polity: us, basis: roster}
-  demirel-suleyman: {polity: turkey, basis: 'kja III.J: Prime Minister of Turkey, 1965–71'}
+  demirel-suleyman: {polity: tr, basis: 'kja III.J: Prime Minister of Turkey, 1965–71'}
   dempsey-john-n: {polity: us, basis: 'kjc III.F'}
   deng-xiaoping: {polity: prc, hand: true, basis: 'kja III.J: General Secretary of the Chinese Communist Party, 1956–66; Vice Premier; member '}
   dennison-robert-l: {polity: us, basis: roster}
@@ -1086,16 +1086,16 @@ names:
   depuy-william-e: {polity: us, basis: roster}
   derounian-steven-b: {polity: us, basis: congress}
   derwinski-edward-j: {polity: us, basis: congress}
-  desai-morarji-ranchhodji: {polity: india, basis: 'kja III.J: Finance Minister of India, 1958–63; Deputy Prime Minister, 1967–69'}
+  desai-morarji-ranchhodji: {polity: in, basis: 'kja III.J: Finance Minister of India, 1958–63; Deputy Prime Minister, 1967–69'}
   desapio-carmine: {polity: us, basis: 'kjc III.K'}
   devine-annie: {polity: us, basis: 'kjc III.K'}
   devine-samuel-l: {polity: us, basis: congress}
   devlin-lawrence-r: {polity: us, basis: 'kja III.I'}
   dewart-wesley-a: {polity: us, basis: 'kjc III.K'}
   dewey-thomas-e: {polity: us, basis: 'frus frus1969-76v13: Governor of New York from 1943 until 1955'}
-  diaz-ordaz-gustavo: {polity: mexico, basis: 'frus frus1964-68v04: President of Mexico'}
+  diaz-ordaz-gustavo: {polity: mx, basis: 'frus frus1964-68v04: President of Mexico'}
   dickinson-william-l: {polity: us, basis: 'opp III.D'}
-  diefenbaker-john-g: {polity: canada, basis: 'kja III.J: Prime Minister of Canada, 1957–63'}
+  diefenbaker-john-g: {polity: ca, basis: 'kja III.J: Prime Minister of Canada, 1957–63'}
   diggs-charles-c-jr: {polity: us, basis: 'kjc III.D'}
   dillon-c-douglas: {polity: us, basis: 'kja III.H'}
   dilworth-richardson: {polity: us, basis: 'kjc III.F'}
@@ -1121,8 +1121,8 @@ names:
   donohue-harold-d: {polity: us, basis: congress}
   donovan-james-b: {polity: us, basis: 'kja III.I'}
   doorley-joseph-a-jr: {polity: us, basis: 'kjc III.F'}
-  dorlandi-giovanni: {polity: italy, basis: 'vn III.I: Italian Ambassador to South Vietnam; in the Marigold contacts, 1966'}
-  dorticos-torrado-osvaldo: {polity: cuba, basis: 'frus frus1958-60v06: Cuban Minister Charged with Drafting and Study of Revolution'}
+  dorlandi-giovanni: {polity: it, basis: 'vn III.I: Italian Ambassador to South Vietnam; in the Marigold contacts, 1966'}
+  dorticos-torrado-osvaldo: {polity: cu, basis: 'frus frus1958-60v06: Cuban Minister Charged with Drafting and Study of Revolution'}
   doster-robert-m: {polity: us, basis: 'kjc III.K'}
   doty-jules-v: {polity: us, basis: 'kjc III.K'}
   douglas-home-alec: {polity: uk, basis: 'kja III.J: Earl of Home; British Foreign Secretary, 1960–63; Prime Minister, 1963'}
@@ -1139,9 +1139,9 @@ names:
   drummond-roscoe: {polity: us, basis: 'kjc III.J'}
   dryden-hugh-l: {polity: us, basis: 'kja III.G'}
   duan-junyi: {polity: prc, hand: true, basis: 'kja III.J: Chinese Minister of the First Ministry of Machine Building, 1960–66'}
-  dubcek-alexander: {polity: czechoslovakia, basis: 'frus frus1964-68v14: First Secretary of the Czechoslovak Communist Party from Jan'}
+  dubcek-alexander: {polity: cs, basis: 'frus frus1964-68v14: First Secretary of the Czechoslovak Communist Party from Jan'}
   dubord-richard: {polity: us, basis: 'kjc III.F'}
-  duckwitz-georg-ferdinand: {polity: frg, basis: 'frus frus1958-60v08: Head of the Eastern Department, German Foreign Ministry'}
+  duckwitz-georg-ferdinand: {polity: de, basis: 'frus frus1958-60v08: Head of the Eastern Department, German Foreign Ministry'}
   dudley-edward-r: {polity: us, basis: 'kjc III.F'}
   duesenberry-james-s: {polity: us, basis: roster}
   duke-angier-b: {polity: us, basis: roster}
@@ -1168,7 +1168,7 @@ names:
   earman-j-s: {polity: us, basis: roster}
   eastland-james-o: {polity: us, basis: 'kjc III.B'}
   eaton-frederick-m: {polity: us, basis: 'opp III.E'}
-  eban-abba-s: {polity: israel, basis: 'frus frus1951v05: Israeli Ambassador to the United States'}
+  eban-abba-s: {polity: il, basis: 'frus frus1951v05: Israeli Ambassador to the United States'}
   eckstein-otto: {polity: us, basis: roster}
   eden-anthony: {polity: uk, basis: 'frus frus1950-55Intel: Foreign Secretary of the United Kingdom from 1951 to 1955; P'}
   edmondson-edmond-a: {polity: us, basis: congress}
@@ -1195,20 +1195,20 @@ names:
   ellsworth-robert: {polity: us, basis: roster}
   elsey-george-m: {polity: us, basis: roster}
   elson-roy-l: {polity: us, basis: 'kjc III.K'}
-  emminger-otmar: {polity: frg, basis: 'frus frus1969-76v03: Director, Bundesbank'}
+  emminger-otmar: {polity: de, basis: 'frus frus1969-76v03: Director, Bundesbank'}
   eney-h-vernon: {polity: us, basis: 'kjc III.K'}
   engle-clair: {polity: us, basis: 'kjc III.B'}
   enthoven-alain-c: {polity: us, basis: 'kja III.F'}
-  eqbal-manuchehr: {polity: iran, basis: 'kja III.J: Prime Minister of Iran, 1957–60'}
+  eqbal-manuchehr: {polity: ir, basis: 'kja III.J: Prime Minister of Iran, 1957–60'}
   erbe-norman-a: {polity: us, basis: 'kjc III.F'}
-  erhard-ludwig: {polity: frg, basis: 'kja III.J: Chancellor of West Germany, 1963–66'}
-  erkin-feridun-c: {polity: turkey, basis: 'frus frus1951v03p1: Turkish Ambassador in the United States'}
-  erlander-tage: {polity: sweden, basis: 'frus frus1951v03p1: Swedish Prime Minister'}
-  erler-fritz: {polity: frg, hand: true, basis: 'kja III.J: Deputy Chairman of the West German SPD and chairman of its Bundestag group, 1964'}
+  erhard-ludwig: {polity: de, basis: 'kja III.J: Chancellor of West Germany, 1963–66'}
+  erkin-feridun-c: {polity: tr, basis: 'frus frus1951v03p1: Turkish Ambassador in the United States'}
+  erlander-tage: {polity: se, basis: 'frus frus1951v03p1: Swedish Prime Minister'}
+  erler-fritz: {polity: de, hand: true, basis: 'kja III.J: Deputy Chairman of the West German SPD and chairman of its Bundestag group, 1964'}
   erroll-frederick-j: {polity: uk, hand: true, basis: 'kja III.J: President of the British Board of Trade, 1961–63; Minister of Power, 1963–64'}
   ervin-sam-j-jr: {polity: us, basis: 'kjc III.B'}
   erwin-james-s: {polity: us, basis: 'kjc III.F'}
-  eshkol-levi: {polity: israel, basis: 'kja III.J: Prime Minister of Israel, 1963–69'}
+  eshkol-levi: {polity: il, basis: 'kja III.J: Prime Minister of Israel, 1963–69'}
   esterline-j-d: {polity: us, basis: roster}
   evans-courtney-a: {polity: us, basis: roster}
   evans-daniel-j: {polity: us, basis: 'opp III.H'}
@@ -1220,10 +1220,10 @@ names:
   evins-joseph-l: {polity: us, basis: congress}
   fahy-charles: {polity: us, basis: 'kjc III.K'}
   fairbank-john-k: {polity: us, basis: 'kjc III.K'}
-  faisal-ibn-abd-al-aziz-al-saud: {polity: saudi-arabia, basis: 'kja III.J: Crown Prince of Saudi Arabia; Prime Minister from Oct. 1962; King from'}
+  faisal-ibn-abd-al-aziz-al-saud: {polity: sa, basis: 'kja III.J: Crown Prince of Saudi Arabia; Prime Minister from Oct. 1962; King from'}
   fall-bernard-b: {polity: us, basis: 'vn III.F'}
   fallon-george-h: {polity: us, basis: congress}
-  fanfani-amintore: {polity: italy, hand: true, basis: 'kja III.J: Prime Minister of Italy, 1958–59 and 1960–63; Foreign Minister, 1965 and 1966–68'}
+  fanfani-amintore: {polity: it, hand: true, basis: 'kja III.J: Prime Minister of Italy, 1958–59 and 1960–63; Foreign Minister, 1965 and 1966–68'}
   fannin-paul-j: {polity: us, basis: 'opp III.H'}
   farbstein-leonard: {polity: us, basis: congress}
   farmer-edward-g: {polity: us, basis: 'kjc III.K'}
@@ -1235,11 +1235,11 @@ names:
   favulli-michael: {polity: us, basis: 'kjc III.K'}
   fawzi-mohammed: {polity: uar, basis: 'frus frus1964-68v19: Chief of Staff, United Arab Republic armed forces until June'}
   fay-paul-b-jr: {polity: us, basis: roster}
-  fechter-peter: {polity: gdr, basis: 'kja III.J: East Berlin bricklayer; shot at the wall, Aug. 17, 1962'}
+  fechter-peter: {polity: ddr, basis: 'kja III.J: East Berlin bricklayer; shot at the wall, Aug. 17, 1962'}
   fedorenko-nikolai-t: {polity: ussr, basis: 'kja III.J: Soviet Permanent Representative to the United Nations, 1963–68'}
   feighan-michael-a: {polity: us, basis: congress}
   feinberg-abraham: {polity: us, basis: 'frus: israel frus1951v05, us frus1964-68v19', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
-  fekini-mohieddine: {polity: libya, basis: 'kja III.J: Prime Minister of Libya, 1963–64'}
+  fekini-mohieddine: {polity: ly, basis: 'kja III.J: Prime Minister of Libya, 1963–64'}
   feklisov-aleksandr: {polity: ussr, basis: 'kja III.J: KGB resident in Washington ("Fomin")'}
   feldman-myer: {polity: us, basis: 'kja III.B'}
   felt-harry-d: {polity: us, basis: 'vn III.D'}
@@ -1263,7 +1263,7 @@ names:
   flemming-arthur-s: {polity: us, basis: 'opp III.E'}
   flood-daniel-j: {polity: us, basis: congress}
   flowers-richmond-m: {polity: us, basis: 'kjc III.K'}
-  foertsch-friedrich: {polity: frg, hand: true, basis: 'kja III.J: General; Inspector General of the Bundeswehr, 1961–63'}
+  foertsch-friedrich: {polity: de, hand: true, basis: 'kja III.J: General; Inspector General of the Bundeswehr, 1961–63'}
   fogarty-john-e: {polity: us, basis: 'kjc III.D'}
   foley-eugene-p: {polity: us, basis: 'kja III.G'}
   foley-thomas-s: {polity: us, basis: congress}
@@ -1291,22 +1291,22 @@ names:
   frankel-max: {polity: us, basis: 'kjc III.J'}
   frankfurter-felix: {polity: us, basis: 'kjc III.G'}
   franklin-c-l: {polity: us, basis: 'kjc III.K'}
-  franqui-carlos: {polity: cuba, basis: 'frus frus1958-60v06: Editor of the Cuban newspaper Revolución until January 1959'}
+  franqui-carlos: {polity: cu, basis: 'frus frus1958-60v06: Editor of the Cuban newspaper Revolución until January 1959'}
   franzenburg-paul: {polity: us, basis: 'kjc III.F'}
   fraser-donald-m: {polity: us, basis: congress}
   freeman-orville-l: {polity: us, basis: 'kja III.G'}
-  frei-montalva-eduardo: {polity: chile, basis: 'kja III.J: Christian Democrat; President of Chile, 1964–70'}
+  frei-montalva-eduardo: {polity: cl, basis: 'kja III.J: Christian Democrat; President of Chile, 1964–70'}
   frelinghuysen-peter-h-jr: {polity: us, basis: 'opp III.D'}
   fried-edward-r: {polity: us, basis: roster}
   friedan-betty: {polity: us, basis: 'kjc III.H'}
   friedel-samuel-n: {polity: us, basis: congress}
   friendly-fred-w: {polity: us, basis: 'kjc III.K'}
   frinzi-dominic-h: {polity: us, basis: 'kjc III.K'}
-  frondizi-arturo: {polity: argentina, basis: 'kja III.J: President of Argentina, 1958–62'}
+  frondizi-arturo: {polity: ar, basis: 'kja III.J: President of Argentina, 1958–62'}
   frost-robert: {polity: us, basis: 'kjc III.K'}
   frye-marquette: {polity: us, basis: 'kjc III.K'}
   fubini-eugene-g: {polity: us, basis: roster}
-  fujiyama-aiichiro: {polity: japan, basis: 'frus frus1955-57v23p1: Japanese Foreign Minister from July 1957'}
+  fujiyama-aiichiro: {polity: jp, basis: 'frus frus1955-57v23p1: Japanese Foreign Minister from July 1957'}
   fulbright-j-william: {polity: us, basis: 'kjc III.B'}
   fulton-james-g: {polity: us, basis: congress}
   fulton-richard-h: {polity: us, basis: congress}
@@ -1326,13 +1326,13 @@ names:
   gallup-george-h: {polity: us, basis: 'kjc III.J'}
   galvin-thomas-f: {polity: us, basis: 'kjc III.K'}
   gamser-howard-g: {polity: us, basis: roster}
-  gandhi-indira: {polity: india, basis: 'kja III.J: Minister of Information and Broadcasting, 1964–66; Prime Minister of I'}
+  gandhi-indira: {polity: in, basis: 'kja III.J: Minister of Information and Broadcasting, 1964–66; Prime Minister of I'}
   gangemi-thomas: {polity: us, basis: 'kjc III.F'}
   gans-curtis: {polity: us, basis: 'l68 III.J'}
   gantt-harvey-b: {polity: us, basis: 'kjc III.K'}
   gao-yang: {polity: prc, hand: true, basis: 'kja III.J: Chinese Minister of Chemical Industry, 1961–66'}
-  garcia-carlos-p: {polity: philippines, basis: 'kja III.J: President of the Philippines, 1957–61'}
-  garcia-godoy-hector: {polity: dominican-republic, basis: 'kja III.J: Provisional President of the Dominican Republic, 1965–66'}
+  garcia-carlos-p: {polity: ph, basis: 'kja III.J: President of the Philippines, 1957–61'}
+  garcia-godoy-hector: {polity: do, basis: 'kja III.J: Provisional President of the Dominican Republic, 1965–66'}
   gardner-james-c: {polity: us, basis: congress}
   gardner-john-w: {polity: us, basis: 'kja III.G'}
   garmatz-edward-a: {polity: us, basis: congress}
@@ -1364,11 +1364,11 @@ names:
   ginzburg-ralph: {polity: us, basis: 'kjc III.K'}
   giordano-henry-l: {polity: us, basis: roster}
   giscard-destaing-valery: {polity: fr, basis: 'frus frus1961-63v07-09mSupp: French Finance Minister from January 18, 1962'}
-  gizenga-antoine: {polity: congo, basis: 'frus frus1958-60v14: Deputy Prime Minister of the Republic of the Congo, June–Sep'}
+  gizenga-antoine: {polity: zr, basis: 'frus frus1958-60v14: Deputy Prime Minister of the Republic of the Congo, June–Sep'}
   glenn-john-h-jr: {polity: us, basis: 'kja III.F'}
   glennan-thomas-k-jr: {polity: us, basis: roster}
   glickstein-howard-a: {polity: us, basis: roster}
-  globke-hans: {polity: frg, hand: true, basis: 'kja III.J: State Secretary of the West German Federal Chancellery, 1953–63'}
+  globke-hans: {polity: de, hand: true, basis: 'kja III.J: State Secretary of the West German Federal Chancellery, 1953–63'}
   goddard-james-l: {polity: us, basis: roster}
   goddard-samuel-p-jr: {polity: us, basis: 'kjc III.F'}
   godley-g-mcmurtrie-ii: {polity: us, basis: roster}
@@ -1394,11 +1394,11 @@ names:
   gordon-walter-a: {polity: us, basis: roster}
   gore-albert-sr: {polity: us, basis: 'kjc III.B'}
   gorham-william: {polity: us, basis: roster}
-  gorton-john-g: {polity: australia, basis: 'frus frus1964-68v06: Australian Prime Minister'}
+  gorton-john-g: {polity: au, basis: 'frus frus1964-68v06: Australian Prime Minister'}
   gottlieb-sidney: {polity: us, basis: 'kjc III.K'}
-  goulart-joao: {polity: brazil, basis: 'kja III.J: President of Brazil, 1961–64'}
+  goulart-joao: {polity: br, basis: 'kja III.J: President of Brazil, 1961–64'}
   goulding-phil-g: {polity: us, basis: roster}
-  gowon-yakubu: {polity: nigeria, basis: 'kja III.J: Head of the military government of Nigeria from Aug. 1966'}
+  gowon-yakubu: {polity: ng, basis: 'kja III.J: Head of the military government of Nigeria from Aug. 1966'}
   grader-william-f: {polity: us, basis: 'kjc III.K'}
   gragson-oran-k: {polity: us, basis: 'kjc III.F'}
   graham-billy: {polity: '?', basis: 'frus: no role'}
@@ -1431,7 +1431,7 @@ names:
   gregory-dick: {polity: us, basis: 'kjc III.K'}
   grenier-john: {polity: us, basis: 'kjc III.K'}
   grevemberg-francis: {polity: us, basis: 'kjc III.K'}
-  grewe-wilhelm: {polity: frg, basis: 'frus frus1951v03p1: Head of the Office for Changing the Occupation Statute Throu'}
+  grewe-wilhelm: {polity: de, basis: 'frus frus1951v03p1: Head of the Office for Changing the Occupation Statute Throu'}
   griffin-charles-h: {polity: us, basis: congress}
   griffin-marvin: {polity: us, basis: 'kjc III.F'}
   griffin-robert-p: {polity: us, basis: 'opp III.B'}
@@ -1440,10 +1440,10 @@ names:
   grissom-virgil-i: {polity: us, basis: 'kja III.F'}
   griswold-erwin-n: {polity: us, basis: roster}
   griswold-estelle: {polity: us, basis: 'kjc III.K'}
-  grivas-george: {polity: cyprus, basis: 'frus frus1964-68v16: Cyprus National Guard'}
-  groepper-horst: {polity: frg, hand: true, basis: 'kja III.J: West German Ambassador to the Soviet Union, 1962–66'}
+  grivas-george: {polity: cy, basis: 'frus frus1964-68v16: Cyprus National Guard'}
+  groepper-horst: {polity: de, hand: true, basis: 'kja III.J: West German Ambassador to the Soviet Union, 1962–66'}
   gromyko-andrei: {polity: ussr, basis: 'kja III.J: Soviet Foreign Minister'}
-  gronchi-giovanni: {polity: italy, basis: 'frus frus1955-57v04: President of Italy from April 1955'}
+  gronchi-giovanni: {polity: it, basis: 'frus frus1955-57v04: President of Italy from April 1955'}
   gronouski-john-a: {polity: us, basis: 'kja III.G'}
   groppi-james: {polity: us, basis: 'kjc III.K'}
   gross-h-r: {polity: us, basis: 'opp III.D'}
@@ -1455,28 +1455,28 @@ names:
   gude-gilbert: {polity: us, basis: congress}
   gudeman-edward: {polity: us, basis: roster}
   guest-raymond-r: {polity: us, basis: roster}
-  guevara-ernesto: {polity: cuba, basis: 'kja III.J: Cuban Minister of Industries'}
+  guevara-ernesto: {polity: cu, basis: 'kja III.J: Cuban Minister of Industries'}
   guihard-paul: {polity: fr, private: true, basis: 'kjc III.J: Agence France-Presse reporter; killed at Oxford, Sept. 30, 1962', doubtful: 'a foreign role in an American section'}
   guillaumat-pierre: {polity: fr, hand: true, basis: 'kja III.J: French Minister of the Armies, 1959–60'}
   gullion-edmund-a: {polity: us, basis: 'kja III.E'}
   gunderson-lamont-b: {polity: us, basis: 'kjc III.K'}
   gunter-ray: {polity: us, basis: 'kjc III.K'}
   gurney-edward-j: {polity: us, basis: 'wg III.F'}
-  gursel-cemal: {polity: turkey, basis: 'kja III.J: Head of the Committee of National Unity, Turkey, 1960–61; President of'}
+  gursel-cemal: {polity: tr, basis: 'kja III.J: Head of the Committee of National Unity, Turkey, 1960–61; President of'}
   guthman-edwin-o: {polity: us, basis: roster}
   guthrie-john-c: {polity: us, basis: roster}
   guy-william-l: {polity: us, basis: 'kjc III.F'}
   guyot-lawrence: {polity: us, basis: 'kjc III.K'}
-  guzman-fernandez-silvestre-antonio: {polity: dominican-republic, basis: 'kja III.J: Bosch''s minister of agriculture; proposed as constitutional president,'}
+  guzman-fernandez-silvestre-antonio: {polity: do, basis: 'kja III.J: Bosch''s minister of agriculture; proposed as constitutional president,'}
   ha-van-lau: {polity: drv, basis: 'frus frus1952-54v16: Member of the Military Delegation of the Democratic Republic'}
   haar-charles-m: {polity: us, basis: roster}
   habib-philip-c: {polity: us, basis: roster}
   hagerty-james-c: {polity: us, basis: 'opp III.E'}
   hagerty-william-t: {polity: us, basis: 'kjc III.K'}
   haig-alexander-m-jr: {polity: us, basis: 'adm III.B'}
-  haile-selassie-i: {polity: ethiopia, basis: 'kja III.J: Emperor of Ethiopia, 1930–74'}
+  haile-selassie-i: {polity: et, basis: 'kja III.J: Emperor of Ethiopia, 1930–74'}
   hailsham-quinton-m-h: {polity: uk, basis: 'kja III.J: Viscount Hailsham; Lord President of the Council and Minister for Scie'}
-  hajek-jiri: {polity: czechoslovakia, basis: 'frus frus1961-63v16: Czechoslovak Vice Minister of Foreign Affairs'}
+  hajek-jiri: {polity: cs, basis: 'frus frus1961-63v16: Czechoslovak Vice Minister of Foreign Affairs'}
   halberstam-david: {polity: us, basis: 'vn III.F'}
   halcrow-donald-m: {polity: us, basis: 'kjc III.K'}
   haldeman-h-r: {polity: us, basis: 'adm III.B'}
@@ -1496,7 +1496,7 @@ names:
   hansen-carl-f: {polity: us, basis: 'kjc III.K'}
   hansen-clifford-p: {polity: us, basis: 'opp III.H'}
   hansen-george-v: {polity: us, basis: congress}
-  hansen-hans-c-s: {polity: denmark, basis: 'frus frus1952-54v05p1: Danish Minister of Foreign Affairs, September 30, 1953–Octob'}
+  hansen-hans-c-s: {polity: dk, basis: 'frus frus1952-54v05p1: Danish Minister of Foreign Affairs, September 30, 1953–Octob'}
   hansen-orval-h: {polity: us, basis: congress}
   hardesty-robert: {polity: us, basis: 'l68 III.A'}
   hardin-clifford-m: {polity: us, basis: roster}
@@ -1511,9 +1511,9 @@ names:
   harlan-john-marshall: {polity: us, basis: 'kjc III.G'}
   harlan-neil-e: {polity: us, basis: roster}
   harlow-bryce-n: {polity: us, basis: 'adm III.B'}
-  harman-avraham: {polity: israel, basis: 'kja III.J: Israeli Ambassador to the United States, 1959–68'}
+  harman-avraham: {polity: il, basis: 'kja III.J: Israeli Ambassador to the United States, 1959–68'}
   harman-rick: {polity: us, basis: 'kjc III.F'}
-  harmel-pierre-c-j-m: {polity: belgium, basis: 'kja III.J: Foreign Minister of Belgium, 1966–73'}
+  harmel-pierre-c-j-m: {polity: be, basis: 'kja III.J: Foreign Minister of Belgium, 1966–73'}
   harriman-w-averell: {polity: us, basis: 'kja III.E'}
   harrington-michael-j: {polity: us, basis: congress}
   harris-fred-r: {polity: us, basis: 'l68 III.I'}
@@ -1526,8 +1526,8 @@ names:
   hartke-rupert-v: {polity: us, basis: 'kjc III.B'}
   hartsfield-william-b: {polity: us, basis: 'kjc III.F'}
   harvey-william-k: {polity: us, basis: 'kja III.I'}
-  hasan-al-rida-al-sanusi: {polity: libya, basis: 'kja III.J: Crown Prince of Libya'}
-  hassan-ii: {polity: morocco, basis: 'kja III.J: King of Morocco from 1961'}
+  hasan-al-rida-al-sanusi: {polity: ly, basis: 'kja III.J: Crown Prince of Libya'}
+  hassan-ii: {polity: ma, basis: 'kja III.J: King of Morocco from 1961'}
   hatcher-andrew-t: {polity: us, basis: roster}
   hatcher-richard-g: {polity: us, basis: 'kjc III.F'}
   hatfield-mark-o: {polity: us, basis: 'opp III.B'}
@@ -1554,9 +1554,9 @@ names:
   heath-edward-r-g: {polity: uk, basis: 'kja III.J: Lord Privy Seal, 1960–63, Britain''s negotiator with the Six; Leader of'}
   hebert-felix-e: {polity: us, basis: congress}
   heckler-margaret-m: {polity: us, basis: congress}
-  heeney-arnold-d-p: {polity: canada, basis: 'frus frus1952-54v02p1: Canadian Ambassador in the United States after August 3, 195'}
+  heeney-arnold-d-p: {polity: ca, basis: 'frus frus1952-54v02p1: Canadian Ambassador in the United States after August 3, 195'}
   heineman-ben-w: {polity: us, basis: 'kjc III.K'}
-  heinemann-gustav-w: {polity: frg, hand: true, basis: 'kja III.J: West German Minister of Justice, 1966–69; President of the Federal Republic from'}
+  heinemann-gustav-w: {polity: de, hand: true, basis: 'kja III.J: West German Minister of Justice, 1966–69; President of the Federal Republic from'}
   heintges-john-a: {polity: us, basis: roster}
   helble-john-j: {polity: us, basis: 'vn III.C'}
   heller-walter-w: {polity: us, basis: 'kja III.H'}
@@ -1621,7 +1621,7 @@ names:
   holmes-hamilton-e: {polity: us, basis: 'kjc III.K'}
   holmes-julius-c: {polity: us, basis: 'kja III.E'}
   holt-frank: {polity: us, basis: 'kjc III.K'}
-  holt-harold-e: {polity: australia, basis: 'kja III.J: Prime Minister of Australia, 1966–67'}
+  holt-harold-e: {polity: au, basis: 'kja III.J: Prime Minister of Australia, 1966–67'}
   holton-linwood: {polity: us, basis: 'cong III.H'}
   holton-richard-h: {polity: us, basis: roster}
   holtzman-lester: {polity: us, basis: 'kjc III.K'}
@@ -1631,7 +1631,7 @@ names:
   hooker-john-jay: {polity: us, basis: 'kjc III.K'}
   hoopes-townsend-w: {polity: us, basis: 'kja III.E'}
   hoover-j-edgar: {polity: us, basis: 'kja III.I'}
-  hopf-volkmar: {polity: frg, hand: true, basis: 'kja III.J: State Secretary of the West German Ministry of Defense, 1959–64'}
+  hopf-volkmar: {polity: de, hand: true, basis: 'kja III.J: State Secretary of the West German Ministry of Defense, 1959–64'}
   hopkins-william-j: {polity: us, basis: roster}
   hopson-clint: {polity: us, basis: 'kjc III.K'}
   horn-stephen: {polity: us, basis: roster}
@@ -1639,11 +1639,11 @@ names:
   hornig-donald-f: {polity: us, basis: 'kja III.C'}
   horton-frank-j: {polity: us, basis: congress}
   horwin-leonard: {polity: us, basis: 'kjc III.K'}
-  houphouet-boigny-felix: {polity: ivory-coast, basis: 'frus frus1961-63v21: President of Ivory Coast and Minister of Defense, the Interi'}
+  houphouet-boigny-felix: {polity: ci, basis: 'frus frus1961-63v21: President of Ivory Coast and Minister of Defense, the Interi'}
   houser-thomas-j: {polity: us, basis: roster}
   houston-lawrence: {polity: us, basis: 'kjc III.K'}
   hove-john: {polity: us, basis: 'kjc III.K'}
-  hoveyda-amir-abbas: {polity: iran, basis: 'kja III.J: Prime Minister of Iran, 1965–77'}
+  hoveyda-amir-abbas: {polity: ir, basis: 'kja III.J: Prime Minister of Iran, 1965–77'}
   howard-lisa: {polity: us, basis: 'kjc III.J'}
   howe-harold-ii: {polity: us, basis: 'kja III.G'}
   howe-quincy: {polity: us, basis: 'kjc III.K'}
@@ -1672,30 +1672,30 @@ names:
   huntington-samuel: {polity: us, basis: 'frus frus1969-76v37: Member of the National Security Council Staff'}
   huntley-chet: {polity: us, basis: 'kjc III.J'}
   hurst-e-h: {polity: us, basis: 'kjc III.K'}
-  husak-gustav: {polity: czechoslovakia, basis: 'frus frus1969-76v29: First Secretary of the Communist Party of Czechoslovakia fro'}
-  hussein-ibn-talal: {polity: jordan, basis: 'kja III.J: King of Jordan, 1952–99'}
+  husak-gustav: {polity: cs, basis: 'frus frus1969-76v29: First Secretary of the Communist Party of Czechoslovakia fro'}
+  hussein-ibn-talal: {polity: jo, basis: 'kja III.J: King of Jordan, 1952–99'}
   huston-tom-charles: {polity: us, basis: 'adm III.B'}
   hutar-patricia: {polity: us, basis: 'frus frus1969-76ve14p1: U.S. Representative to the United Nations Commission on the '}
   hutchinson-everett: {polity: us, basis: roster}
   huynh-van-cao: {polity: rvn, basis: 'vn III.G: Commander, ARVN 7th Division, 1962; then of IV Corps'}
   hyland-william-g: {polity: us, basis: roster}
   ichord-richard-h-ii: {polity: us, basis: congress}
-  idris-i: {polity: libya, basis: 'kja III.J: King of Libya, 1951–69'}
-  ignatieff-george: {polity: canada, basis: 'frus frus1952-54v06p1: Counselor of the Canadian Embassy in the United States, 1949'}
+  idris-i: {polity: ly, basis: 'kja III.J: King of Libya, 1951–69'}
+  ignatieff-george: {polity: ca, basis: 'frus frus1952-54v06p1: Counselor of the Canadian Embassy in the United States, 1949'}
   ignatius-paul-r: {polity: us, basis: roster}
   ignatov-nikolai-g: {polity: ussr, hand: true, basis: 'kja III.J: Member of the Soviet party Presidium, 1957–61; Secretary of the Central Committe'}
   ikard-frank-n: {polity: us, basis: 'kjc III.K'}
-  ikeda-hayato: {polity: japan, basis: 'kja III.J: Prime Minister of Japan, 1960–64'}
-  ileo-joseph: {polity: congo, basis: 'kja III.J: Named Prime Minister of the Congo, Sept. 1960; Prime Minister, Feb.–Au'}
-  illia-arturo-umberto: {polity: argentina, basis: 'kja III.J: President of Argentina, 1963–66'}
-  imbert-barrera-antonio: {polity: dominican-republic, basis: 'kja III.J: General; head of the Dominican Government of National Reconstruction, '}
+  ikeda-hayato: {polity: jp, basis: 'kja III.J: Prime Minister of Japan, 1960–64'}
+  ileo-joseph: {polity: zr, basis: 'kja III.J: Named Prime Minister of the Congo, Sept. 1960; Prime Minister, Feb.–Au'}
+  illia-arturo-umberto: {polity: ar, basis: 'kja III.J: President of Argentina, 1963–66'}
+  imbert-barrera-antonio: {polity: do, basis: 'kja III.J: General; head of the Dominican Government of National Reconstruction, '}
   imirie-joseph-s: {polity: us, basis: roster}
   ingraham-joe-mcdonald: {polity: us, basis: 'kjc III.K'}
   ingram-william-b: {polity: us, basis: 'kjc III.F'}
   ink-dwight-a: {polity: us, basis: roster}
-  inonu-ismet: {polity: turkey, basis: 'kja III.J: Prime Minister of Turkey, 1961–65'}
+  inonu-ismet: {polity: tr, basis: 'kja III.J: Prime Minister of Turkey, 1961–65'}
   inouye-daniel-k: {polity: us, basis: 'wg III.F'}
-  ironsi-johnson-aguiyi: {polity: nigeria, basis: 'kja III.J: Head of the military government of Nigeria, Jan.–July 1966'}
+  ironsi-johnson-aguiyi: {polity: ng, basis: 'kja III.J: Head of the military government of Nigeria, Jan.–July 1966'}
   irwin-henry-d: {polity: us, basis: 'kjc III.K'}
   irwin-john-n-ii: {polity: us, basis: 'opp III.E'}
   jack-william-m: {polity: us, basis: 'kjc III.K'}
@@ -1710,12 +1710,12 @@ names:
   jacobs-jane: {polity: us, basis: 'kjc III.K'}
   jacobsen-jake: {polity: us, basis: 'l68 III.C'}
   jaffa-harry-v: {polity: us, basis: 'opp III.F'}
-  jagan-cheddi-b: {polity: guyana, basis: 'frus frus1961-63v12: Prime Minister of British Guiana from September 5, 1961'}
+  jagan-cheddi-b: {polity: gy, basis: 'frus frus1961-63v12: Prime Minister of British Guiana from September 5, 1961'}
   james-ted: {polity: us, basis: 'kjc III.K'}
   jamieson-ronald-b: {polity: us, basis: 'kjc III.K'}
   jaquith-david-h: {polity: us, basis: 'kjc III.K'}
   jarman-john: {polity: us, basis: congress}
-  jarring-gunnar-v: {polity: sweden, basis: 'frus frus1955-57v08: Swedish Representative at the United Nations, 1956–1957'}
+  jarring-gunnar-v: {polity: se, basis: 'frus frus1955-57v08: Swedish Representative at the United Nations, 1956–1957'}
   javits-jacob-k: {polity: us, basis: 'kjc III.E'}
   jenkins-herbert: {polity: us, basis: 'kjc III.K'}
   jenkins-roy-h: {polity: uk, basis: 'frus frus1964-68v08: British Home Secretary, December 22, 1965–November 29, 1967;'}
@@ -1774,13 +1774,13 @@ names:
   kalischer-peter: {polity: us, private: true, basis: 'frus frus1961-63v03: CBS News correspondent'}
   kampelman-max-m: {polity: us, basis: 'l68 III.I'}
   kanba-michiko: {polity: us, basis: 'kjc III.K'}
-  kanellopoulos-panayotis: {polity: greece, basis: 'frus frus1951v05: joint leader of the Populist-Unionist (LEK) Party in Greece'}
+  kanellopoulos-panayotis: {polity: gr, basis: 'frus frus1951v05: joint leader of the Populist-Unionist (LEK) Party in Greece'}
   kang-sheng: {polity: prc, hand: true, basis: 'kja III.J: Secretary of the Chinese Communist Party''s Secretariat from 1962; adviser to the'}
   kaplan-harold: {polity: us, basis: 'frus frus1964-68v06: Member, U.S. Delegation to the Paris Peace Talks'}
   kappel-frederick-r: {polity: us, basis: roster}
   karth-joseph-e: {polity: us, basis: congress}
-  karume-abeid: {polity: tanzania, basis: 'kja III.J: President of Zanzibar from Jan. 1964; First Vice President of Tanzania'}
-  kasavubu-joseph: {polity: congo, basis: 'kja III.J: President of the Congo, 1960–65'}
+  karume-abeid: {polity: tz, basis: 'kja III.J: President of Zanzibar from Jan. 1964; First Vice President of Tanzania'}
+  kasavubu-joseph: {polity: zr, basis: 'kja III.J: President of the Congo, 1960–65'}
   kastenmeier-robert-w: {polity: us, basis: congress}
   kattenburg-paul-m: {polity: us, basis: 'vn III.A'}
   katz-a-martin: {polity: us, basis: 'kjc III.F'}
@@ -1790,7 +1790,7 @@ names:
   kealoha-james-k: {polity: us, basis: 'kjc III.K'}
   keating-kenneth-b: {polity: us, basis: 'opp III.B'}
   kefauver-estes: {polity: us, basis: 'kjc III.B'}
-  keita-modibo: {polity: mali, basis: 'kja III.J: President of Mali'}
+  keita-modibo: {polity: ml, basis: 'kja III.J: President of Mali'}
   keith-alexander-m: {polity: us, basis: 'kjc III.K'}
   kelly-edna-f: {polity: us, basis: congress}
   kelly-francis-e: {polity: us, basis: 'kjc III.K'}
@@ -1814,20 +1814,20 @@ names:
   kerr-robert-s: {polity: us, basis: 'kjc III.B'}
   keyser-f-ray-jr: {polity: us, basis: 'kjc III.F'}
   keyserling-leon-h: {polity: us, basis: roster}
-  khammash-amer: {polity: jordan, basis: 'frus frus1964-68v18: Director of Plans and Organization, Jordan Arab Army, until '}
+  khammash-amer: {polity: jo, basis: 'frus frus1964-68v18: Director of Plans and Organization, Jordan Arab Army, until '}
   kharlamov-mikhail-a: {polity: us, basis: 'frus: us frus1958-60v08, ussr frus1961-63v05', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
-  khomeini-ruhollah: {polity: iran, basis: 'kja III.J: Ayatollah; exiled from Iran, 1964'}
+  khomeini-ruhollah: {polity: ir, basis: 'kja III.J: Ayatollah; exiled from Iran, 1964'}
   khrushchev-nikita-s: {polity: ussr, basis: 'kja III.J: First Secretary to Oct. 1964'}
   kidd-mae-street: {polity: us, basis: 'kjc III.K'}
   kiernan-owen-b: {polity: us, basis: 'kjc III.K'}
-  kiesinger-kurt-georg: {polity: frg, basis: 'kja III.J: Minister-President of Baden-Württemberg, 1958–66; Chancellor of the Fe'}
+  kiesinger-kurt-georg: {polity: de, basis: 'kja III.J: Minister-President of Baden-Württemberg, 1958–66; Chancellor of the Fe'}
   kilberg-william-j: {polity: us, basis: roster}
   kilday-paul-j: {polity: us, basis: congress}
   kilgarlin-william-w: {polity: us, basis: 'kjc III.K'}
   killen-edgar-ray: {polity: us, basis: 'kjc III.K'}
   killian-james-r-jr: {polity: us, basis: roster}
   kim-chong-pil: {polity: rok, basis: 'kja III.J: Director, Korean Central Intelligence Agency, 1961–63; chairman, Democ'}
-  kimba-evariste: {polity: congo, basis: 'kja III.J: Prime Minister of the Congo, Oct.–Nov. 1965'}
+  kimba-evariste: {polity: zr, basis: 'kja III.J: Prime Minister of the Congo, Oct.–Nov. 1965'}
   king-cecil-r: {polity: us, basis: 'kjc III.D'}
   king-coretta-scott: {polity: us, basis: 'kjc III.K'}
   king-edwin: {polity: us, basis: 'kjc III.K'}
@@ -1843,7 +1843,7 @@ names:
   kirilenko-andrei-p: {polity: ussr, hand: true, basis: 'kja III.J: Member of the Soviet party Presidium (the Politburo from 1966) from 1962; Secret'}
   kirk-claude-r-jr: {polity: us, basis: 'opp III.H'}
   kirk-grayson: {polity: us, basis: 'kjc III.K'}
-  kishi-nobusuke: {polity: japan, basis: 'kja III.J: Prime Minister of Japan, 1957–60'}
+  kishi-nobusuke: {polity: jp, basis: 'kja III.J: Prime Minister of Japan, 1957–60'}
   kissinger-henry-a: {polity: us, basis: 'opp III.G'}
   kistiakowsky-george-b: {polity: us, basis: 'opp III.E'}
   kitchel-denison: {polity: us, basis: 'opp III.E'}
@@ -1858,47 +1858,47 @@ names:
   kluczynski-john-c: {polity: us, basis: congress}
   klunder-bruce-w: {polity: us, basis: 'kjc III.K'}
   klusmann-charles-f: {polity: us, basis: 'kjc III.K'}
-  knappstein-heinrich-k: {polity: frg, hand: true, basis: 'kja III.J: West German Ambassador to the United States, 1962–69'}
+  knappstein-heinrich-k: {polity: de, hand: true, basis: 'kja III.J: West German Ambassador to the United States, 1962–69'}
   knott-lawson-b-jr: {polity: us, basis: roster}
   knowland-william-f: {polity: us, basis: 'frus frus1952-54v02p1: (R–California), Member of the Appropriations Committee and t'}
   knowles-warren-p: {polity: us, basis: 'kjc III.F'}
   knutson-milo-g: {polity: us, basis: 'kjc III.K'}
   koch-edward-i: {polity: us, basis: congress}
   kohler-foy-d: {polity: us, basis: 'kja III.E'}
-  kollias-constantine: {polity: greece, basis: 'frus frus1964-68v16: Greek Prime Minister, April–December 1967'}
+  kollias-constantine: {polity: gr, basis: 'frus frus1964-68v16: Greek Prime Minister, April–December 1967'}
   komarov-nikolai-d: {polity: ussr, basis: 'frus frus1969-76v13: Deputy Soviet Minister of Foreign Trade'}
   komer-robert-w: {polity: us, basis: 'kja III.E'}
   konev-ivan-stepanovich: {polity: '?', basis: 'frus: no role'}
-  kong-le: {polity: laos, basis: 'vn III.I: Captain, then general; Laotian paratroop commander'}
+  kong-le: {polity: la, basis: 'vn III.I: Captain, then general; Laotian paratroop commander'}
   kornienko-georgi-m: {polity: ussr, basis: 'frus frus1961-63v15: Counselor of the Soviet Embassy in the United States'}
   korry-edward-m: {polity: us, basis: 'kja III.E'}
   korth-fred: {polity: us, basis: 'kja III.F'}
   kosygin-aleksei: {polity: ussr, basis: 'kja III.J: Soviet Premier from 1964'}
-  kouprasith-abhay: {polity: laos, basis: 'vn III.I: General; commander of the Vientiane military region'}
+  kouprasith-abhay: {polity: la, basis: 'vn III.I: General; commander of the Vientiane military region'}
   kovac-frank: {polity: us, basis: 'opp III.F'}
   kowal-chester: {polity: us, basis: 'kjc III.F'}
   kozlov-frol-r: {polity: ussr, hand: true, basis: 'kja III.J: Soviet First Deputy Premier, 1958–60; Secretary of the Central Committee, 1960–6'}
   kraft-joseph: {polity: us, basis: 'kjc III.J'}
   kramer-robert: {polity: us, basis: roster}
   kraslow-david: {polity: us, basis: 'frus frus1969-76v08: Washington Bureau Chief, Los Angeles Times'}
-  kreisky-bruno: {polity: austria, basis: 'frus frus1952-54v07p1: Secretary of State in the Austrian Ministry of Foreign Affai'}
+  kreisky-bruno: {polity: at, basis: 'frus frus1952-54v07p1: Secretary of State in the Austrian Ministry of Foreign Affai'}
   krock-arthur: {polity: us, basis: 'kjc III.J'}
-  kroll-hans-s: {polity: frg, basis: 'frus frus1958-60v08: German Ambassador to the Soviet Union from May 1958'}
+  kroll-hans-s: {polity: de, basis: 'frus frus1958-60v08: German Ambassador to the Soviet Union from May 1958'}
   krulak-victor-h: {polity: us, basis: 'vn III.D'}
   krupa-john-g: {polity: us, basis: 'kjc III.K'}
-  kubitschek-juscelino: {polity: brazil, basis: 'kja III.J: President of Brazil, 1956–61'}
+  kubitschek-juscelino: {polity: br, basis: 'kja III.J: President of Brazil, 1956–61'}
   kuchel-thomas-h: {polity: us, basis: 'kjc III.A'}
   kuchera-mike: {polity: us, basis: 'kjc III.K'}
   kuehn-philip-g: {polity: us, basis: 'kjc III.K'}
   kunkel-john-c: {polity: us, basis: 'kjc III.K'}
   kupferman-theodore-r: {polity: us, basis: 'opp III.D'}
-  kutchuk-fazil: {polity: cyprus, basis: 'kja III.J: Vice President of Cyprus, 1960–73'}
+  kutchuk-fazil: {polity: cy, basis: 'kja III.J: Vice President of Cyprus, 1960–73'}
   kuter-laurence-s: {polity: us, basis: roster}
   kuusinen-otto-v: {polity: ussr, hand: true, basis: 'kja III.J: Secretary of the Soviet Central Committee and member of the Presidium, 1957–64; '}
   kuykendall-jerome-k: {polity: us, basis: roster}
   kuznetsov-vasily-v: {polity: ussr, basis: 'kja III.J: First Deputy Foreign Minister of the Soviet Union, 1955–77; negotiator'}
   kyl-john-h: {polity: us, basis: roster}
-  kyprianou-spyros: {polity: cyprus, basis: 'frus frus1961-63v16: Cypriot Foreign Minister'}
+  kyprianou-spyros: {polity: cy, basis: 'frus frus1961-63v16: Cypriot Foreign Minister'}
   kyros-peter-n: {polity: us, basis: congress}
   la-follette-bronson-c: {polity: us, basis: 'kjc III.F'}
   labouisse-henry-r-jr: {polity: us, basis: roster}
@@ -1930,11 +1930,11 @@ names:
   leacock-richard: {polity: us, basis: 'kjc III.K'}
   leary-howard-r: {polity: us, basis: 'kjc III.K'}
   lecanuet-jean: {polity: fr, hand: true, basis: 'kja III.J: President of the French MRP, 1963–65; centrist candidate for President, 1965'}
-  lechuga-carlos: {polity: cuba, basis: 'kjc III.K: Cuba''s ambassador to the UN; Attwood''s contact, Sept. 1963', doubtful: 'a foreign role in an American section'}
+  lechuga-carlos: {polity: cu, basis: 'kjc III.K: Cuba''s ambassador to the UN; Attwood''s contact, Sept. 1963', doubtful: 'a foreign role in an American section'}
   leddy-john-m: {polity: us, basis: roster}
   lee-frank: {polity: uk, basis: 'frus frus1952-54v06p1: Permanent Secretary of the British Board of Trade'}
   lee-herbert: {polity: us, basis: 'kjc III.H'}
-  lee-kuan-yew: {polity: singapore, basis: 'frus frus1961-63v23: Singapore Prime Minister'}
+  lee-kuan-yew: {polity: sg, basis: 'frus frus1961-63v23: Singapore Prime Minister'}
   lee-richard-c: {polity: us, basis: 'kjc III.F'}
   lefkowitz-louis-j: {polity: us, basis: 'opp III.I'}
   leggett-robert-l: {polity: us, basis: congress}
@@ -1949,7 +1949,7 @@ names:
   levinson-lawrence-e: {polity: us, basis: roster}
   levison-stanley-d: {polity: us, basis: 'kjc III.K'}
   levitt-arthur: {polity: us, basis: 'kjc III.K'}
-  lewandowski-janusz: {polity: poland, basis: 'vn III.I: Polish member of the International Control Commission'}
+  lewandowski-janusz: {polity: pl, basis: 'vn III.I: Polish member of the International Control Commission'}
   lewis-anthony: {polity: us, basis: 'kjc III.J'}
   lewis-geoffrey-w: {polity: us, basis: roster}
   lewis-ike: {polity: us, basis: 'kjc III.K'}
@@ -1980,7 +1980,7 @@ names:
   liu-shao-chi: {polity: prc, basis: 'frus frus1952-54v14p1: Vice Chairman, Central People’s Government Council, People’s'}
   liu-shaoqi: {polity: prc, hand: true, basis: 'kja III.J: Chairman of the People''s Republic of China, 1959–68; first Vice Chairman of the '}
   liuzzo-viola: {polity: us, basis: 'kjc III.K'}
-  lleras-camargo-alberto: {polity: colombia, basis: 'frus frus1955-57v06: President of Colombia, 1945–1946; Secretary General of the O'}
+  lleras-camargo-alberto: {polity: co, basis: 'frus frus1955-57v06: President of Colombia, 1945–1946; Secretary General of the O'}
   lloyd-selwyn: {polity: uk, hand: true, basis: 'kja III.J: British Foreign Secretary, 1955–60; Chancellor of the Exchequer, 1960–62; Leader'}
   locher-ralph-s: {polity: us, basis: 'kjc III.K'}
   locke-eugene-m: {polity: us, basis: roster}
@@ -1998,8 +1998,8 @@ names:
   long-worth: {polity: us, basis: 'kjc III.K'}
   looby-z-alexander: {polity: us, basis: 'kjc III.K'}
   loomis-henry: {polity: us, basis: roster}
-  lopez-arellano-oswaldo: {polity: honduras, basis: 'kja III.J: Chief of the Honduran armed forces; head of the government after the c'}
-  lopez-mateos-adolfo: {polity: mexico, basis: 'kja III.J: President of Mexico, 1958–64'}
+  lopez-arellano-oswaldo: {polity: hn, basis: 'kja III.J: Chief of the Honduran armed forces; head of the government after the c'}
+  lopez-mateos-adolfo: {polity: mx, basis: 'kja III.J: President of Mexico, 1958–64'}
   love-john-a: {polity: us, basis: 'opp III.H'}
   loveless-herschel-c: {polity: us, basis: 'kjc III.F'}
   lovell-james-a-jr: {polity: us, basis: 'kjc III.K'}
@@ -2007,7 +2007,7 @@ names:
   lowell-robert: {polity: us, basis: 'l68 III.J'}
   lowenstein-allard: {polity: us, basis: 'l68 III.J'}
   lu-dingyi: {polity: prc, hand: true, basis: 'kja III.J: Head of the Chinese Communist Party''s Propaganda Department to 1966; Vice Premie'}
-  lubke-heinrich: {polity: frg, basis: 'kja III.J: President of West Germany, 1959–69'}
+  lubke-heinrich: {polity: de, basis: 'kja III.J: President of West Germany, 1959–69'}
   lucas-robert: {polity: us, basis: 'kjc III.K'}
   luce-clare-boothe: {polity: us, basis: roster}
   luce-henry-r: {polity: us, basis: 'kjc III.J'}
@@ -2016,11 +2016,11 @@ names:
   lugar-richard-g: {polity: us, basis: 'kjc III.F'}
   lujan-manuel-jr: {polity: us, basis: congress}
   lukens-donald-e: {polity: us, basis: congress}
-  lumumba-patrice: {polity: congo, basis: 'kja III.J: Prime Minister of the Congo, June–Sept. 1960'}
+  lumumba-patrice: {polity: zr, basis: 'kja III.J: Prime Minister of the Congo, June–Sept. 1960'}
   luo-ronghuan: {polity: prc, hand: true, basis: 'kja III.J: Marshal; Director of the PLA''s General Political Department; member of the Chine'}
   luo-ruiqing: {polity: prc, hand: true, basis: 'kja III.J: General; Chief of the General Staff of the PLA, 1959–65; Chinese Vice Premier; m'}
   lusk-gene: {polity: us, basis: 'kjc III.K'}
-  luthuli-albert-john: {polity: south-africa, basis: 'kja III.J: President-general of the African National Congress, 1952–67; banned'}
+  luthuli-albert-john: {polity: za, basis: 'kja III.J: President-general of the African National Congress, 1952–67; banned'}
   lynd-staughton: {polity: '?', basis: 'frus: no role'}
   lynd-theron-c: {polity: us, basis: 'kjc III.K'}
   lyons-charlton-h-sr: {polity: us, basis: 'kjc III.K'}
@@ -2034,7 +2034,7 @@ names:
   macmillan-harold: {polity: uk, basis: 'kja III.J: Prime Minister to Oct. 1963'}
   macneil-robert: {polity: uk, private: true, basis: 'frus frus1969-76ve14p2: correspondent, British Broadcasting Corporation'}
   macomber-william-b-jr: {polity: us, basis: roster}
-  macovescu-gheorghe: {polity: romania, basis: 'frus frus1964-68v06: First Deputy Foreign Minister of RomaniaMai Van Bo, Democrat'}
+  macovescu-gheorghe: {polity: ro, basis: 'frus frus1964-68v06: First Deputy Foreign Minister of RomaniaMai Van Bo, Democrat'}
   macy-john-w-jr: {polity: us, basis: roster}
   madden-ray-j: {polity: us, basis: 'kjc III.D'}
   maddox-lester: {polity: us, basis: 'kjc III.F'}
@@ -2051,10 +2051,10 @@ names:
   mailer-norman: {polity: us, basis: 'l68 III.O'}
   mailliard-william-s: {polity: us, basis: roster}
   maisel-sherman-j: {polity: us, basis: 'kja III.H'}
-  makarezos-nicholas: {polity: greece, basis: 'frus frus1964-68v16: organizer of the 1967 military coup in Greece; Minister of E'}
-  makarios-iii: {polity: cyprus, basis: 'kja III.J: Archbishop; President of Cyprus, 1960–77'}
+  makarezos-nicholas: {polity: gr, basis: 'frus frus1964-68v16: organizer of the 1967 military coup in Greece; Minister of E'}
+  makarios-iii: {polity: cy, basis: 'kja III.J: Archbishop; President of Cyprus, 1960–77'}
   malcolm-x: {polity: us, basis: 'kjc III.H'}
-  malik-adam: {polity: indonesia, basis: 'kja III.J: Foreign Minister of Indonesia, 1966–77'}
+  malik-adam: {polity: id, basis: 'kja III.J: Foreign Minister of Indonesia, 1966–77'}
   malik-yakov-aleksandrovich: {polity: ussr, basis: 'frus frus1951v03p1: Soviet Deputy Foreign Minister; Permanent Representative to '}
   malinovsky-rodion-y: {polity: ussr, hand: true, basis: 'kja III.J: Marshal; Soviet Minister of Defense, 1957–67; died Mar. 31, 1967'}
   malinovsky-rodion-yakovlevich: {polity: ussr, basis: 'frus frus1958-60v09: Soviet Minister of Defense'}
@@ -2064,18 +2064,18 @@ names:
   manatos-mike-n: {polity: us, basis: roster}
   manchester-william: {polity: us, basis: 'kjc III.K'}
   mandel-marvin: {polity: us, basis: 'cong III.H'}
-  mandela-nelson: {polity: south-africa, basis: 'kja III.J: Of the African National Congress; sentenced to life imprisonment, June'}
-  maneli-mieczyslaw: {polity: poland, basis: 'frus frus1961-63v04: Polish member of the International Control Commission'}
+  mandela-nelson: {polity: za, basis: 'kja III.J: Of the African National Congress; sentenced to life imprisonment, June'}
+  maneli-mieczyslaw: {polity: pl, basis: 'frus frus1961-63v04: Polish member of the International Control Commission'}
   manion-clarence: {polity: us, basis: 'opp III.F'}
   mankiewicz-frank: {polity: us, basis: 'l68 III.K'}
   mann-thomas-c: {polity: us, basis: 'kja III.E'}
   manning-robert-j: {polity: us, basis: roster}
   mansfield-mike: {polity: us, basis: 'kjc III.A'}
   mansholt-sicco-l: {polity: eec, basis: 'kja III.J: Vice President of the Commission of the European Economic Community, f'}
-  mansur-hasan-ali: {polity: iran, basis: 'kja III.J: Prime Minister of Iran, 1964–65'}
+  mansur-hasan-ali: {polity: ir, basis: 'kja III.J: Prime Minister of Iran, 1964–65'}
   mao-zedong: {polity: prc, basis: 'adm III.J: Chairman'}
   marchais-georges: {polity: fr, private: true, hand: true, basis: 'PCF Secretariat from 1961; the PCF not in government (the owner, Nov. 14, 2026)'}
-  marcos-ferdinand-e: {polity: philippines, basis: 'kja III.J: President of the Philippines, 1965–86'}
+  marcos-ferdinand-e: {polity: ph, basis: 'kja III.J: President of the Philippines, 1965–86'}
   marcovich-hebert: {polity: fr, basis: 'frus frus1964-68v05: French professor and intermediary in Pennsylvania'}
   marcy-carl: {polity: us, basis: 'frus frus1958-60v01: Chief of Staff of the Senate Foreign Relations Committee'}
   mardian-robert-c: {polity: us, basis: 'wg III.B'}
@@ -2100,10 +2100,10 @@ names:
   matheson-mac-c: {polity: us, basis: 'kjc III.K'}
   mathias-charles-mcc-jr: {polity: us, basis: 'cong III.C'}
   maudling-reginald: {polity: uk, hand: true, basis: 'kja III.J: British Colonial Secretary, 1961–62; Chancellor of the Exchequer, 1962–64; Deput'}
-  maurer-ion-gheorghe: {polity: romania, basis: 'frus frus1964-68v06: President of the Council of Ministers of Romania'}
+  maurer-ion-gheorghe: {polity: ro, basis: 'frus frus1964-68v06: President of the Council of Ministers of Romania'}
   maybank-burnet-r-jr: {polity: us, basis: 'kjc III.K'}
   mazurov-kirill-t: {polity: ussr, hand: true, basis: 'kja III.J: First Secretary in Belorussia, 1956–65; Soviet First Deputy Premier and member o'}
-  mazzilli-pascoal-ranieri: {polity: brazil, basis: 'kja III.J: President of the Brazilian Chamber of Deputies; acting President of Br'}
+  mazzilli-pascoal-ranieri: {polity: br, basis: 'kja III.J: President of the Brazilian Chamber of Deputies; acting President of Br'}
   mcadams-francis-h: {polity: us, basis: roster}
   mcateer-j-eugene: {polity: us, basis: 'kjc III.K'}
   mcbride-robert-h: {polity: us, basis: roster}
@@ -2133,7 +2133,7 @@ names:
   mcdonough-patrick-f: {polity: us, basis: 'kjc III.F'}
   mcelroy-mark: {polity: us, basis: 'kjc III.F'}
   mcelroy-neil-h: {polity: us, basis: roster}
-  mcewen-john: {polity: australia, basis: 'kjc III.K: Prime Minister of Australia after Holt''s death, Dec. 19, 1967–Jan. 10,', doubtful: 'a foreign role in an American section'}
+  mcewen-john: {polity: au, basis: 'kjc III.K: Prime Minister of Australia after Holt''s death, Dec. 19, 1967–Jan. 10,', doubtful: 'a foreign role in an American section'}
   mcgarr-lionel-c: {polity: us, basis: 'vn III.D'}
   mcgarry-lawrence-p: {polity: us, basis: 'kjc III.K'}
   mcgee-frank: {polity: us, basis: 'kjc III.K'}
@@ -2175,32 +2175,32 @@ names:
   mechem-edwin-l: {polity: us, basis: 'opp III.H'}
   mecklin-john: {polity: us, basis: 'vn III.C'}
   meeker-leonard-c: {polity: us, basis: roster}
-  mehta-asoka: {polity: india, basis: 'kja III.J: Deputy Chairman of India''s Planning Commission, 1966'}
+  mehta-asoka: {polity: in, basis: 'kja III.J: Deputy Chairman of India''s Planning Commission, 1966'}
   mein-john-g: {polity: us, basis: roster}
-  meir-golda: {polity: israel, basis: 'adm III.J: Prime Minister of Israel'}
+  meir-golda: {polity: il, basis: 'adm III.J: Prime Minister of Israel'}
   meissner-joe: {polity: us, basis: 'kjc III.K'}
   melich-mitchell: {polity: us, basis: 'kjc III.K'}
-  mende-erich: {polity: frg, hand: true, basis: 'kja III.J: Chairman of the West German FDP, 1960–68; Vice Chancellor and Minister for All-G'}
+  mende-erich: {polity: de, hand: true, basis: 'kja III.J: Chairman of the West German FDP, 1960–68; Vice Chancellor and Minister for All-G'}
   mendenhall-joseph-a: {polity: us, basis: 'vn III.A'}
-  menderes-adnan: {polity: turkey, basis: 'kja III.J: Prime Minister of Turkey, 1950–60; hanged, 1961'}
-  mendez-montenegro-julio-cesar: {polity: guatemala, basis: 'frus frus1964-68v31: PR candidate for President, March 1966; President of Guatema'}
+  menderes-adnan: {polity: tr, basis: 'kja III.J: Prime Minister of Turkey, 1950–60; hanged, 1961'}
+  mendez-montenegro-julio-cesar: {polity: gt, basis: 'frus frus1964-68v31: PR candidate for President, March 1966; President of Guatema'}
   menshikov-mikhail: {polity: ussr, basis: 'kja III.J: Soviet Ambassador to 1962'}
-  menzies-robert-g: {polity: australia, hand: true, basis: 'kja III.J: Prime Minister of Australia, 1949–66'}
+  menzies-robert-g: {polity: au, hand: true, basis: 'kja III.J: Prime Minister of Australia, 1949–66'}
   merchant-livingston-t: {polity: us, basis: 'kja III.E'}
-  mercouri-melina: {polity: greece, basis: 'frus frus1964-68v16: actress, proponent of democracy in Greece'}
+  mercouri-melina: {polity: gr, basis: 'frus frus1964-68v16: actress, proponent of democracy in Greece'}
   meredith-james-h: {polity: us, basis: 'kjc III.H'}
   meriwether-charles-m: {polity: us, basis: 'kjc III.K'}
-  meron-gershon: {polity: israel, basis: 'frus frus1951v05: Director, Economic Division, Israeli Foreign Ministry'}
+  meron-gershon: {polity: il, basis: 'frus frus1951v05: Director, Economic Division, Israeli Foreign Ministry'}
   meskill-thomas-j: {polity: us, basis: congress}
   messmer-pierre-a: {polity: fr, hand: true, basis: 'kja III.J: French Minister of the Armed Forces, 1960–69'}
   metcalf-george: {polity: us, basis: 'kjc III.K'}
   metcalf-lee-w: {polity: us, basis: 'kjc III.B'}
   meyer-armin-h: {polity: us, basis: 'kja III.E'}
-  michalowski-jerzy: {polity: poland, basis: 'frus frus1964-68v02: Director-General, Polish Foreign Ministry'}
+  michalowski-jerzy: {polity: pl, basis: 'frus frus1964-68v02: Director-General, Polish Foreign Ministry'}
   michel-robert-h: {polity: us, basis: 'opp III.D'}
-  micunovic-veljko: {polity: yugoslavia, basis: 'frus frus1955-57v24: Yugoslav Ambassador to the Soviet Union from March 1956'}
+  micunovic-veljko: {polity: yu, basis: 'frus frus1955-57v24: Yugoslav Ambassador to the Soviet Union from March 1956'}
   middendorf-j-william-ii: {polity: us, basis: roster}
-  miki-takeo: {polity: japan, basis: 'frus frus1958-60v18: Japanese politican and member of the Liberal Democratic Part'}
+  miki-takeo: {polity: jp, basis: 'frus frus1958-60v18: Japanese politican and member of the Liberal Democratic Part'}
   mikoyan-anastas: {polity: ussr, basis: 'kja III.J: First Deputy Premier of the Soviet Union'}
   miller-clement-w: {polity: us, basis: 'kjc III.K'}
   miller-david-j: {polity: us, basis: 'kjc III.K'}
@@ -2217,7 +2217,7 @@ names:
   minshall-william-e-jr: {polity: us, basis: congress}
   mintz-morton: {polity: us, basis: 'kjc III.J'}
   miriani-louis-c: {polity: us, basis: 'kjc III.F'}
-  miro-cardona-jose: {polity: cuba, basis: 'frus frus1958-60v06: Prime Minister of Cuba, January–February 1959'}
+  miro-cardona-jose: {polity: cu, basis: 'frus frus1958-60v06: Prime Minister of Cuba, January–February 1959'}
   mitchell-aaron: {polity: us, basis: 'kjc III.K'}
   mitchell-clarence-jr: {polity: us, basis: 'kjc III.H'}
   mitchell-derek: {polity: uk, basis: 'frus frus1969-76v31: Second Permanent Secretary (Overseas Finance), British Treas'}
@@ -2231,9 +2231,9 @@ names:
   mitchell-stephen-a: {polity: us, basis: 'kjc III.F'}
   mitterrand-francois: {polity: fr, hand: true, basis: 'kja III.J: Candidate of the French left for President, 1965; President of the Federation of'}
   mize-sidney-c: {polity: us, basis: 'kjc III.K'}
-  mobutu-joseph-d: {polity: congo, basis: 'kja III.J: Colonel; chief of staff of the Congolese army; took power, Sept. 14, 1'}
+  mobutu-joseph-d: {polity: zr, basis: 'kja III.J: Colonel; chief of staff of the Congolese army; took power, Sept. 14, 1'}
   mock-vernon-p: {polity: us, basis: roster}
-  mohamed-v: {polity: morocco, basis: 'kja III.J: King of Morocco, 1957–61'}
+  mohamed-v: {polity: ma, basis: 'kja III.J: King of Morocco, 1957–61'}
   mohieddin-zakaria: {polity: uar, basis: 'frus frus1964-68v19: Vice President of the United Arab Republic until June 1967; '}
   molina-urena-jose-rafael: {polity: us, basis: 'kjc III.K'}
   mollenhoff-clark-r: {polity: us, basis: roster}
@@ -2262,13 +2262,13 @@ names:
   moorer-thomas: {polity: us, basis: 'l68 III.G'}
   moose-richard-m: {polity: us, basis: roster}
   morales-carrion-arturo: {polity: us, basis: roster}
-  moreno-miguel-j-jr: {polity: panama, basis: 'kja III.J: Panama''s Ambassador to the OAS; signed the joint declaration of Apr. 3'}
+  moreno-miguel-j-jr: {polity: pa, basis: 'kja III.J: Panama''s Ambassador to the OAS; signed the joint declaration of Apr. 3'}
   morgan-howard: {polity: us, basis: 'kjc III.K'}
   morgan-thomas-e: {polity: us, basis: 'kjc III.D'}
   morgenthau-robert-m: {polity: us, basis: 'kjc III.K'}
   morhouse-l-judson: {polity: us, basis: 'kjc III.K'}
   morial-ernest-n: {polity: us, basis: 'kjc III.K'}
-  moro-aldo: {polity: italy, basis: 'frus frus1961-63v13: Secretary of Italian Christian Democratic Party, 1961–1963; '}
+  moro-aldo: {polity: it, basis: 'frus frus1961-63v13: Secretary of Italian Christian Democratic Party, 1961–1963; '}
   morris-thomas-d: {polity: us, basis: roster}
   morris-thomas-g: {polity: us, basis: congress}
   morrison-delesseps-s: {polity: us, basis: 'kjc III.F'}
@@ -2297,7 +2297,7 @@ names:
   multer-abraham-j: {polity: us, basis: 'kjc III.D'}
   mumma-walter-m: {polity: us, basis: congress}
   mundt-karl-e: {polity: us, basis: 'opp III.B'}
-  muntasser-mahmoud: {polity: libya, basis: 'kja III.J: Prime Minister of Libya, 1964–65'}
+  muntasser-mahmoud: {polity: ly, basis: 'kja III.J: Prime Minister of Libya, 1964–65'}
   murphy-charles-s: {polity: us, basis: 'l68 III.A'}
   murphy-george: {polity: us, basis: 'opp III.B'}
   murphy-john-m: {polity: us, basis: congress}
@@ -2318,14 +2318,14 @@ names:
   napolitan-joseph: {polity: us, basis: 'l68 III.I'}
   nash-diane: {polity: us, basis: 'kjc III.H'}
   nasser-gamal-abdel: {polity: uar, basis: 'kja III.J: President of the United Arab Republic, 1958–70'}
-  nasution-abdul-haris: {polity: indonesia, basis: 'kja III.J: General; Indonesian Minister of Defense to Feb. 1966'}
+  nasution-abdul-haris: {polity: id, basis: 'kja III.J: General; Indonesian Minister of Defense to Feb. 1966'}
   nathan-richard-p: {polity: us, basis: roster}
   nation-bill: {polity: us, basis: 'kjc III.K'}
-  ne-win: {polity: burma, basis: 'frus frus1964-68v27: Chairman of the Revolutionary Council of the Union of Burma'}
+  ne-win: {polity: bu, basis: 'frus frus1964-68v27: Chairman of the Revolutionary Council of the Union of Burma'}
   nedzi-lucien-n: {polity: us, basis: 'kjc III.K'}
   neely-harold-e: {polity: us, basis: 'kjc III.K'}
   negroponte-john-d: {polity: us, basis: roster}
-  nehru-jawaharlal: {polity: india, basis: 'kja III.J: Prime Minister of India'}
+  nehru-jawaharlal: {polity: in, basis: 'kja III.J: Prime Minister of India'}
   nelsen-ancher: {polity: us, basis: roster}
   nelson-gaylord-a: {polity: us, basis: 'kjc III.B'}
   neuberger-maurine-b: {polity: us, basis: 'kjc III.B'}
@@ -2360,10 +2360,10 @@ names:
   nitze-paul: {polity: us, basis: 'l68 III.F'}
   nixon-pat: {polity: us, basis: 'adm III.A'}
   nixon-richard-m: {polity: us, basis: 'opp III.E'}
-  nkrumah-kwame: {polity: ghana, basis: 'kja III.J: Prime Minister, then President, of Ghana, 1957–66'}
+  nkrumah-kwame: {polity: gh, basis: 'kja III.J: Prime Minister, then President, of Ghana, 1957–66'}
   nolting-frederick-e-jr: {polity: us, basis: 'kja III.E'}
   norblad-albin-w-jr: {polity: us, basis: 'opp III.D'}
-  norodom-sihanouk: {polity: cambodia, basis: 'vn III.I: Head of state of Cambodia to March 1970'}
+  norodom-sihanouk: {polity: kh, basis: 'vn III.I: Head of state of Cambodia to March 1970'}
   norrell-catherine-dorris: {polity: us, basis: 'kjc III.K'}
   norrell-william-f: {polity: us, basis: congress}
   norstad-lauris: {polity: us, basis: roster}
@@ -2372,17 +2372,17 @@ names:
   nosser-john: {polity: us, basis: 'kjc III.K'}
   notte-john-a-jr: {polity: us, basis: 'kjc III.F'}
   novak-robert-d: {polity: us, basis: 'opp III.J'}
-  novotny-antonin: {polity: czechoslovakia, basis: 'frus frus1958-60v10p1: President of the Republic of Czechoslovakia and President of'}
+  novotny-antonin: {polity: cs, basis: 'frus frus1958-60v10p1: President of the Republic of Czechoslovakia and President of'}
   nugent-luci-baines-johnson: {polity: us, basis: 'l68 III.Q'}
   nugent-patrick: {polity: us, basis: 'l68 III.Q'}
   nunn-louie-b: {polity: us, basis: 'kjc III.K'}
   nutter-donald-g: {polity: us, basis: 'kjc III.F'}
-  nyerere-julius-k: {polity: tanzania, basis: 'kja III.J: Prime Minister, then President, of Tanganyika; President of Tanzania f'}
+  nyerere-julius-k: {polity: tz, basis: 'kja III.J: Prime Minister, then President, of Tanganyika; President of Tanzania f'}
   nygaard-hjalmar-c: {polity: us, basis: 'kjc III.K'}
   oakes-james-l: {polity: us, basis: 'kjc III.F'}
   oberdorfer-louis-f: {polity: us, basis: roster}
   oberemko-valentin: {polity: ussr, basis: 'frus frus1964-68v06: Political Officer of the Soviet Embassy in Paris'}
-  obote-a-milton: {polity: uganda, basis: 'frus frus1961-63v21: Prime Minister of Uganda'}
+  obote-a-milton: {polity: ug, basis: 'frus frus1961-63v21: Prime Minister of Uganda'}
   obrien-john-l: {polity: us, basis: 'kjc III.K'}
   obrien-lawrence-f: {polity: us, basis: 'kja III.B'}
   oconnell-john-j: {polity: us, basis: 'kjc III.K'}
@@ -2400,55 +2400,55 @@ names:
   oglesby-carl: {polity: us, basis: 'kjc III.K'}
   ohara-barratt: {polity: us, basis: congress}
   ohara-james-g: {polity: us, basis: congress}
-  ohira-masayoshi: {polity: japan, basis: 'kja III.J: Foreign Minister of Japan, 1962–64'}
-  ojukwu-chukwuemeka-odumegwu: {polity: nigeria, basis: 'frus frus1964-68v24: Military Governor of the Eastern Region of Nigeria from Janu'}
-  okito-joseph: {polity: congo, basis: 'kja III.J: Vice President of the Congolese Senate; killed with Lumumba, Jan. 17, '}
+  ohira-masayoshi: {polity: jp, basis: 'kja III.J: Foreign Minister of Japan, 1962–64'}
+  ojukwu-chukwuemeka-odumegwu: {polity: ng, basis: 'frus frus1964-68v24: Military Governor of the Eastern Region of Nigeria from Janu'}
+  okito-joseph: {polity: zr, basis: 'kja III.J: Vice President of the Congolese Senate; killed with Lumumba, Jan. 17, '}
   okun-arthur-m: {polity: us, basis: 'kja III.H'}
   olgiati-p-r: {polity: us, basis: 'kjc III.F'}
   oliver-covey-t: {polity: us, basis: roster}
-  ollenhauer-erich: {polity: frg, hand: true, basis: 'kja III.J: Chairman of the West German SPD, 1952–63; died Dec. 14, 1963'}
+  ollenhauer-erich: {polity: de, hand: true, basis: 'kja III.J: Chairman of the West German SPD, 1952–63; died Dec. 14, 1963'}
   olmstead-freeman-b: {polity: us, basis: 'kjc III.K'}
   olsen-arnold: {polity: us, basis: congress}
   olson-alec-g: {polity: us, basis: congress}
-  olympio-sylvanus: {polity: togo, basis: 'kja III.J: President of Togo; killed Jan. 13, 1963'}
+  olympio-sylvanus: {polity: tg, basis: 'kja III.J: President of Togo; killed Jan. 13, 1963'}
   oneal-russell-d: {polity: us, basis: roster}
   oneill-thomas-p-jr: {polity: us, basis: 'cong III.D'}
-  ongania-juan-carlos: {polity: argentina, basis: 'kja III.J: President of Argentina, 1966–70'}
+  ongania-juan-carlos: {polity: ar, basis: 'kja III.J: President of Argentina, 1966–70'}
   oppenheimer-j-robert: {polity: us, basis: 'frus frus1952-54v02p1: Director of the Institute for Advanced Study, Princeton, New'}
   ormsby-gore-david: {polity: uk, basis: 'frus frus1961-63v01: British Ambassador to the United States from October 1961'}
   orrick-william-h-jr: {polity: us, basis: roster}
-  osterheld-horst: {polity: frg, hand: true, basis: 'kja III.J: Head of the foreign-policy office of the West German Federal Chancellery, 1960–6'}
+  osterheld-horst: {polity: de, hand: true, basis: 'kja III.J: Head of the foreign-policy office of the West German Federal Chancellery, 1960–6'}
   oswald-lee-harvey: {polity: us, basis: 'kjc III.K'}
   oswald-marina: {polity: us, basis: 'kjc III.K'}
   oswald-robert: {polity: us, basis: 'kjc III.K'}
   otepka-otto-f: {polity: us, basis: roster}
   ottinger-richard-l: {polity: us, basis: congress}
   packwood-robert-w: {polity: us, basis: congress}
-  pahlavi-mohammed-reza: {polity: iran, basis: 'kja III.J: Shah of Iran, 1941–79'}
+  pahlavi-mohammed-reza: {polity: ir, basis: 'kja III.J: Shah of Iran, 1941–79'}
   paine-thomas-o: {polity: us, basis: roster}
   pak-chung-kuk: {polity: rok, basis: 'frus frus1964-68v29p1: Korean People’s Army, North Korean Senior Member of the Mili'}
   palewski-gaston: {polity: fr, basis: 'frus frus1952-54v05p1: Vice President of the French National Assembly, 1951–1955'}
   paley-william-s: {polity: us, basis: 'kjc III.J'}
   palmby-clarence-d: {polity: us, basis: roster}
   palmer-bruce-jr: {polity: us, basis: 'kja III.F'}
-  pandit-vijaya-l: {polity: india, basis: 'frus frus1952-54v03: Indian Delegations to the 7th and 8th Regular Sessions of th'}
-  papadopoulos-george: {polity: greece, basis: 'frus frus1964-68v16: organizer of the 1967 Greek military coup; Minister to the G'}
+  pandit-vijaya-l: {polity: in, basis: 'frus frus1952-54v03: Indian Delegations to the 7th and 8th Regular Sessions of th'}
+  papadopoulos-george: {polity: gr, basis: 'frus frus1964-68v16: organizer of the 1967 Greek military coup; Minister to the G'}
   papandreou-andreas: {polity: us, basis: 'frus: us frus1964-68v16, greece frus1969-76v29', doubtful: 'the volumes'' descriptions differ: dated ranges wanted'}
-  papandreou-george: {polity: greece, basis: 'kja III.J: Prime Minister of Greece, 1963, 1964–65'}
-  paraskevopoulos-john: {polity: greece, basis: 'frus frus1964-68v16: Greek Prime Minister, December 1966–March 1967'}
+  papandreou-george: {polity: gr, basis: 'kja III.J: Prime Minister of Greece, 1963, 1964–65'}
+  paraskevopoulos-john: {polity: gr, basis: 'frus frus1964-68v16: Greek Prime Minister, December 1966–March 1967'}
   park-chung-hee: {polity: rok, basis: 'kja III.J: Chairman, Supreme Council for National Reconstruction, Korea, 1961–63;'}
   parker-marshall-j: {polity: us, basis: 'kjc III.K'}
   parker-william-h: {polity: us, basis: 'kjc III.K'}
   parsons-j-graham: {polity: us, basis: 'opp III.E'}
-  parthasarathi-gopalaswami: {polity: india, basis: 'frus frus1955-57v01: Indian Chairman of the International Commission for Supervis'}
+  parthasarathi-gopalaswami: {polity: in, basis: 'frus frus1955-57v01: Indian Chairman of the International Commission for Supervis'}
   partin-edward-grady: {polity: us, basis: 'kjc III.K'}
   passman-otto-e: {polity: us, basis: 'kjc III.D'}
   pastore-john-o: {polity: us, basis: 'kjc III.B'}
   patman-wright: {polity: us, basis: 'kjc III.D'}
   patridge-earl: {polity: us, basis: 'kjc III.K'}
-  pattakos-stylianos: {polity: greece, basis: 'frus frus1964-68v16: organizer of the April 1967 Greek military coup; Greek Minis'}
+  pattakos-stylianos: {polity: gr, basis: 'frus frus1964-68v16: organizer of the April 1967 Greek military coup; Greek Minis'}
   patterson-john: {polity: us, basis: 'kjc III.F'}
-  paul-vi: {polity: vatican, basis: 'kja III.J: Pope, 1963–78'}
+  paul-vi: {polity: va, basis: 'kja III.J: Pope, 1963–78'}
   pawley-william: {polity: us, basis: 'kjc III.K'}
   peabody-endicott: {polity: us, basis: 'kjc III.F'}
   peabody-mary-parkman: {polity: us, basis: 'kjc III.K'}
@@ -2456,7 +2456,7 @@ names:
   pearson-drew: {polity: us, basis: 'kjc III.J'}
   pearson-h-clyde: {polity: us, basis: 'kjc III.K'}
   pearson-james-b: {polity: us, basis: congress}
-  pearson-lester-b: {polity: canada, basis: 'kja III.J: Prime Minister of Canada, 1963–68'}
+  pearson-lester-b: {polity: ca, basis: 'kja III.J: Prime Minister of Canada, 1963–68'}
   pearson-walter-j: {polity: us, basis: 'kjc III.K'}
   peck-merton-j: {polity: us, basis: roster}
   peden-katherine-graham: {polity: us, basis: 'kjc III.K'}
@@ -2490,8 +2490,8 @@ names:
   phillips-samuel-c: {polity: us, basis: roster}
   phillips-vel: {polity: us, basis: 'kjc III.K'}
   phillips-walter-m: {polity: us, basis: 'kjc III.K'}
-  phoumi-nosavan: {polity: laos, basis: 'vn III.I: General; the American-backed strongman in Laos'}
-  piccioni-attilio: {polity: italy, basis: 'frus frus1952-54v05p1: Italian Deputy Prime Minister until July 1953; Minister of F'}
+  phoumi-nosavan: {polity: la, basis: 'vn III.I: General; the American-backed strongman in Laos'}
+  piccioni-attilio: {polity: it, basis: 'frus frus1952-54v05p1: Italian Deputy Prime Minister until July 1953; Minister of F'}
   pickard-cyril-stanley: {polity: uk, basis: 'frus frus1964-68v25: Superintending Under-Secretary, Asia and Atlantic Division, '}
   pickle-james-j: {polity: us, basis: 'kjc III.K'}
   pickrell-robert: {polity: us, basis: 'kjc III.K'}
@@ -2501,7 +2501,7 @@ names:
   pilcher-john-l: {polity: us, basis: congress}
   pillion-john-r: {polity: us, basis: congress}
   pillsbury-john: {polity: us, basis: 'kjc III.F'}
-  pistarini-pascual-angel: {polity: argentina, basis: 'kja III.J: Commander in chief of the Argentine army, 1966'}
+  pistarini-pascual-angel: {polity: ar, basis: 'kja III.J: Commander in chief of the Argentine army, 1966'}
   pliyev-issa-a: {polity: ussr, hand: true, basis: 'kja III.J: General; commander of the Soviet forces in Cuba, 1962 ("Pavlov"); commander of t'}
   poage-william-r: {polity: us, basis: 'kjc III.D'}
   poats-rutherford-m: {polity: us, basis: roster}
@@ -2531,7 +2531,7 @@ names:
   powers-david-f: {polity: us, basis: 'kja III.B'}
   powers-francis-gary: {polity: us, basis: 'kja III.I'}
   powers-georgia-davis: {polity: us, basis: 'kjc III.K'}
-  praphat-charusthein-rta: {polity: thailand, basis: 'frus frus1964-68v27: Deputy Prime Minister of Thailand'}
+  praphat-charusthein-rta: {polity: th, basis: 'frus frus1964-68v27: Deputy Prime Minister of Thailand'}
   prather-harold: {polity: us, basis: 'kjc III.K'}
   pressman-hyman-a: {polity: us, basis: 'kjc III.K'}
   preyer-lunsford-r: {polity: us, basis: 'kjc III.K'}
@@ -2547,24 +2547,24 @@ names:
   purcell-graham-b-jr: {polity: us, basis: 'kjc III.K'}
   pursley-robert-e: {polity: us, basis: 'frus frus1964-68v06: Military Assistant to the Secretary of Defense'}
   pushkin-georgiyi-maksimovich: {polity: ussr, basis: 'frus frus1952-54v07p1: Soviet High Commissioner for Germany and Ambassador in the G'}
-  qassim-abdul-karim: {polity: iraq, basis: 'kja III.J: Prime Minister of Iraq, 1958–63'}
+  qassim-abdul-karim: {polity: iq, basis: 'kja III.J: Prime Minister of Iraq, 1958–63'}
   qiu-huizuo: {polity: prc, hand: true, basis: 'kja III.J: General; Director of the PLA''s General Logistics Department, 1959–71; member of '}
-  quadros-janio: {polity: brazil, basis: 'kja III.J: President of Brazil, Jan.–Aug. 1961'}
+  quadros-janio: {polity: br, basis: 'kja III.J: President of Brazil, Jan.–Aug. 1961'}
   quang-lien: {polity: '?', basis: 'frus: no role'}
   quie-albert-h: {polity: us, basis: 'opp III.D'}
   quigley-james-m: {polity: us, basis: roster}
   quill-michael-j: {polity: us, basis: 'kjc III.K'}
   quin-aylene: {polity: us, basis: 'kjc III.K'}
-  quinim-pholsena: {polity: laos, basis: 'vn III.I: Foreign Minister of Laos, 1962–63; assassinated Apr. 1, 1963'}
+  quinim-pholsena: {polity: la, basis: 'vn III.I: Foreign Minister of Laos, 1962–63; assassinated Apr. 1, 1963'}
   quinn-william-f: {polity: us, basis: 'kjc III.F'}
   quinn-william-w: {polity: us, basis: roster}
   rabaut-louis-c: {polity: us, basis: 'kjc III.K'}
   rabb-maxwell-m: {polity: us, basis: roster}
-  rabin-yitzhak: {polity: israel, basis: 'adm III.J: Israeli Ambassador, to 1973'}
+  rabin-yitzhak: {polity: il, basis: 'adm III.J: Israeli Ambassador, to 1973'}
   raborn-william-f-jr: {polity: us, basis: 'kja III.I'}
   raby-albert: {polity: us, basis: 'kjc III.K'}
   radford-arthur-w: {polity: us, basis: roster}
-  radhakrishnan-sarvepalli: {polity: india, basis: 'frus frus1952-54v11p1: Indian Ambassador to the Soviet Union until 1952; Vice Presi'}
+  radhakrishnan-sarvepalli: {polity: in, basis: 'frus frus1952-54v11p1: Indian Ambassador to the Soviet Union until 1952; Vice Presi'}
   radigan-joseph-b: {polity: us, basis: 'kjc III.K'}
   rafferty-max: {polity: us, basis: 'opp III.I'}
   railsback-tom: {polity: us, basis: 'wg III.G'}
@@ -2579,17 +2579,17 @@ names:
   randolph-jennings: {polity: us, basis: 'kjc III.B'}
   rankin-j-lee: {polity: us, basis: 'kjc III.K'}
   rankin-jeannette: {polity: us, basis: 'kjc III.K'}
-  rapacki-adam: {polity: poland, basis: 'vn III.I: Foreign Minister of Poland, 1956–68'}
+  rapacki-adam: {polity: pl, basis: 'vn III.I: Foreign Minister of Poland, 1956–68'}
   rarick-john-r: {polity: us, basis: congress}
   raskin-marcus: {polity: us, basis: roster}
   rasmuson-elmer-e: {polity: us, basis: 'kjc III.K'}
   rauh-joseph-l-jr: {polity: us, basis: 'kjc III.H'}
   rawlings-george-c-jr: {polity: us, basis: 'kjc III.K'}
   ray-james-earl: {polity: us, basis: 'kjc III.K'}
-  ray-manuel-antonio: {polity: cuba, basis: 'frus frus1958-60v06: Cuban Minister of Public Works, January–November 1959'}
+  ray-manuel-antonio: {polity: cu, basis: 'frus frus1958-60v06: Cuban Minister of Public Works, January–November 1959'}
   ray-robert-d: {polity: us, basis: 'kjc III.F'}
   rayburn-sam: {polity: us, basis: 'kjc III.C'}
-  razak-tun-abdul: {polity: malaysia, basis: 'kja III.J: Deputy Prime Minister of Malaysia, 1959–70'}
+  razak-tun-abdul: {polity: my, basis: 'kja III.J: Deputy Prime Minister of Malaysia, 1959–70'}
   read-benjamin-h: {polity: us, basis: roster}
   reagan-ronald: {polity: us, basis: 'opp III.F'}
   reams-frazier-jr: {polity: us, basis: 'kjc III.F'}
@@ -2605,13 +2605,13 @@ names:
   rees-thomas-m: {polity: us, basis: 'kjc III.D'}
   reeves-frank-d: {polity: us, basis: roster}
   rehnquist-william-h: {polity: us, basis: 'adm III.H'}
-  reid-cabral-donald: {polity: dominican-republic, basis: 'kja III.J: Head of the Dominican triumvirate, 1963–65'}
+  reid-cabral-donald: {polity: do, basis: 'kja III.J: Head of the Dominican triumvirate, 1963–65'}
   reid-charlotte-t: {polity: us, basis: roster}
   reid-ogden-r: {polity: us, basis: roster}
   reid-william-ferguson: {polity: us, basis: 'kjc III.K'}
   reifel-benjamin: {polity: us, basis: congress}
   reilly-john-r: {polity: us, basis: roster}
-  reimann-max: {polity: gdr, hand: true, basis: 'kja III.J: Chairman of the German Communist Party (KPD), banned in the Federal Republic in ', doubtful: 'a West German Communist, in the GDR, 1954–68: his acts the SED''s, as the NLF''s the DRV''s, or the FRG''s by citizenship? A ruling wanted'}
+  reimann-max: {polity: ddr, hand: true, basis: 'kja III.J: Chairman of the German Communist Party (KPD), banned in the Federal Republic in ', doubtful: 'a West German Communist, in the GDR, 1954–68: his acts the SED''s, as the NLF''s the DRV''s, or the FRG''s by citizenship? A ruling wanted'}
   reinecke-edwin: {polity: us, basis: congress}
   reischauer-edwin-o: {polity: us, basis: 'kja III.E'}
   renk-wilbur-n: {polity: us, basis: 'kjc III.K'}
@@ -2649,12 +2649,12 @@ names:
   riley-herbert-d: {polity: us, basis: 'kja III.F'}
   riley-john-j: {polity: us, basis: 'kjc III.K'}
   ristine-richard-o: {polity: us, basis: 'kjc III.F'}
-  ritchie-charles-s-a: {polity: canada, basis: 'frus frus1961-63v13: Canadian Ambassador to the United States from May 1962'}
+  ritchie-charles-s-a: {polity: ca, basis: 'frus frus1961-63v13: Canadian Ambassador to the United States from May 1962'}
   rivers-l-mendel: {polity: us, basis: 'kjc III.D'}
   rives-richard-t: {polity: us, basis: 'kjc III.K'}
   rivlin-alice-m: {polity: us, basis: roster}
   rizzo-frank-l: {polity: us, basis: 'kjc III.K'}
-  roa-y-garcia-raul: {polity: cuba, basis: 'frus frus1958-60v05: Cuban Representative to the Organization of American States '}
+  roa-y-garcia-raul: {polity: cu, basis: 'frus frus1958-60v05: Cuban Representative to the Organization of American States '}
   robb-lynda-bird-johnson: {polity: us, basis: 'l68 III.Q'}
   roberts-alton-wayne: {polity: us, basis: 'kjc III.K'}
   roberts-chalmers-m: {polity: us, basis: 'kjc III.J'}
@@ -2664,13 +2664,13 @@ names:
   robertson-absalom-w: {polity: us, basis: 'kjc III.B'}
   robertson-carole: {polity: us, basis: 'kjc III.K'}
   robertson-hayes: {polity: us, basis: 'kjc III.F'}
-  robertson-ian: {polity: south-africa, basis: 'kja III.J: President of the National Union of South African Students, 1966; banne'}
+  robertson-ian: {polity: za, basis: 'kja III.J: President of the National Union of South African Students, 1966; banne'}
   robertson-j-l: {polity: us, basis: 'kja III.H'}
   robinson-jackie: {polity: us, basis: 'kjc III.K'}
   robinson-paul-w: {polity: us, basis: 'kjc III.K'}
   robinson-ruby-doris-smith: {polity: us, basis: 'kjc III.K'}
   robinson-spottswood-w-iii: {polity: us, basis: 'kjc III.G'}
-  robles-mendez-marco-aurelio: {polity: panama, basis: 'kja III.J: President of Panama, 1964–68'}
+  robles-mendez-marco-aurelio: {polity: pa, basis: 'kja III.J: President of Panama, 1964–68'}
   robson-john-e: {polity: us, basis: roster}
   roche-james-m: {polity: us, basis: 'kjc III.K'}
   roche-john-p: {polity: us, basis: 'l68 III.A'}
@@ -2693,8 +2693,8 @@ names:
   romanovsky-s-k: {polity: ussr, basis: 'kja III.J: Deputy Chairman, Soviet Committee for Cultural Relations with Foreign '}
   romans-jack: {polity: us, basis: 'kjc III.K'}
   romney-george-w: {polity: us, basis: 'opp III.H'}
-  ronne-torben: {polity: denmark, basis: 'frus frus1964-68v12: Danish Ambassador to the United States from April 1965'}
-  ronning-chester: {polity: canada, basis: 'vn III.I: Canadian diplomat; emissary to Hanoi, March and June 1966'}
+  ronne-torben: {polity: dk, basis: 'frus frus1964-68v12: Danish Ambassador to the United States from April 1965'}
+  ronning-chester: {polity: ca, basis: 'vn III.I: Canadian diplomat; emissary to Hanoi, March and June 1966'}
   rooney-frederick-b: {polity: us, basis: 'kjc III.K'}
   rooney-john-j: {polity: us, basis: 'kjc III.D'}
   roos-lawrence-k: {polity: us, basis: 'kjc III.F'}
@@ -2742,30 +2742,30 @@ names:
   safire-william: {polity: us, basis: 'l68 III.M'}
   sainteny-jean: {polity: fr, basis: 'vn III.I: French envoy to Hồ'}
   sakharov-andrei-d: {polity: ussr, basis: 'frus frus1969-76v13: Soviet physicist, dissident, and human rights activist; rese'}
-  salazar-antonio-de-oliveira: {polity: portugal, basis: 'frus frus1951v03p1: Portuguese Prime Minister'}
+  salazar-antonio-de-oliveira: {polity: pt, basis: 'frus frus1951v03p1: Portuguese Prime Minister'}
   salinger-pierre: {polity: us, basis: 'kja III.B'}
   salisbury-harrison-e: {polity: us, private: true, basis: 'vn III.F'}
-  sallal-abdullah-al: {polity: yemen, basis: 'kja III.J: President of the Yemen Arab Republic, 1962–67'}
+  sallal-abdullah-al: {polity: ye, basis: 'kja III.J: President of the Yemen Arab Republic, 1962–67'}
   saloma-john-s-iii: {polity: us, basis: 'opp III.G'}
   salter-john: {polity: us, basis: 'kjc III.K'}
   saltonstall-leverett: {polity: us, basis: 'opp III.A'}
   samuels-howard-j: {polity: us, basis: 'kjc III.K'}
   samuelson-don: {polity: us, basis: 'kjc III.F'}
   samuelson-paul-a: {polity: us, basis: 'kja III.H'}
-  san-roman-jose-perez: {polity: cuba, basis: 'frus frus1961-63v10-12mSupp: Commander of the Cuban Expeditionary Force Brigade'}
-  sanchez-hernandez-fidel: {polity: el-salvador, basis: 'kjc III.K: President of El Salvador, 1967–72; host of the meeting of the Central ', doubtful: 'a foreign role in an American section'}
+  san-roman-jose-perez: {polity: cu, basis: 'frus frus1961-63v10-12mSupp: Commander of the Cuban Expeditionary Force Brigade'}
+  sanchez-hernandez-fidel: {polity: sv, basis: 'kjc III.K: President of El Salvador, 1967–72; host of the meeting of the Central ', doubtful: 'a foreign role in an American section'}
   sanders-carl-e: {polity: us, basis: 'kjc III.K'}
   sanders-h-barefoot-jr: {polity: us, basis: roster}
   sandman-charles-w-jr: {polity: us, basis: 'wg III.G'}
   sandys-duncan-e: {polity: uk, basis: 'frus frus1952-54v05p1: British Minister of Supply, October 1951–October 1954'}
   sanford-terry: {polity: us, basis: 'kjc III.F'}
-  saragat-giuseppe: {polity: italy, basis: 'frus frus1952-54v06p1: Secretary of the Italian Social Democratic Party, 1949–1958;'}
-  sarit-thanarat: {polity: thailand, basis: 'frus frus1955-57v22: Commander in Chief of the Thai Army'}
-  sato-eisaku: {polity: japan, basis: 'adm III.J: Prime Minister of Japan to 1972'}
-  saud-ibn-abd-al-aziz-al-saud: {polity: saudi-arabia, basis: 'kja III.J: King of Saudi Arabia, 1953–64'}
+  saragat-giuseppe: {polity: it, basis: 'frus frus1952-54v06p1: Secretary of the Italian Social Democratic Party, 1949–1958;'}
+  sarit-thanarat: {polity: th, basis: 'frus frus1955-57v22: Commander in Chief of the Thai Army'}
+  sato-eisaku: {polity: jp, basis: 'adm III.J: Prime Minister of Japan to 1972'}
+  saud-ibn-abd-al-aziz-al-saud: {polity: sa, basis: 'kja III.J: King of Saudi Arabia, 1953–64'}
   saulnier-raymond-j: {polity: us, basis: roster}
   saunders-harold-h: {polity: us, basis: roster}
-  savang-vatthana: {polity: laos, basis: 'vn III.I: King of Laos, 1959–75'}
+  savang-vatthana: {polity: la, basis: 'vn III.I: King of Laos, 1959–75'}
   savio-mario: {polity: us, basis: 'kjc III.H'}
   sawyer-grant: {polity: us, basis: 'kjc III.F'}
   saxbe-william-b: {polity: us, basis: roster}
@@ -2773,10 +2773,10 @@ names:
   scali-john-a: {polity: us, basis: 'kjc III.J'}
   scammon-richard-m: {polity: us, basis: 'kja III.G'}
   schaub-william-f: {polity: us, basis: roster}
-  scheel-walter: {polity: frg, hand: true, basis: 'kja III.J: West German Minister for Economic Cooperation, 1961–66; Chairman of the FDP from'}
+  scheel-walter: {polity: de, hand: true, basis: 'kja III.J: West German Minister for Economic Cooperation, 1961–66; Chairman of the FDP from'}
   scherle-william-j: {polity: us, basis: congress}
   scheuer-james-h: {polity: us, basis: congress}
-  schiller-karl: {polity: frg, basis: 'frus frus1964-68v08: West German Economic Minister from December 1, 1966'}
+  schiller-karl: {polity: de, basis: 'frus frus1964-68v08: West German Economic Minister from December 1, 1966'}
   schiro-victor-h: {polity: us, basis: 'kjc III.F'}
   schirra-walter-m-jr: {polity: us, basis: 'kja III.F'}
   schlafly-phyllis: {polity: us, basis: 'opp III.F'}
@@ -2788,14 +2788,14 @@ names:
   schoech-william-a: {polity: us, basis: roster}
   schoeppel-andrew-f: {polity: us, basis: congress}
   schorr-daniel: {polity: us, basis: 'cong III.M'}
-  schramme-jean: {polity: belgium, basis: 'kjc III.K: Belgian commander of the mercenaries who mutinied against Mobutu and h', doubtful: 'a foreign role in an American section'}
+  schramme-jean: {polity: be, basis: 'kjc III.K: Belgian commander of the mercenaries who mutinied against Mobutu and h', doubtful: 'a foreign role in an American section'}
   schriever-bernard-a: {polity: us, basis: roster}
-  schroder-gerhard: {polity: frg, basis: 'kja III.J: Foreign Minister of West Germany, 1961–66'}
+  schroder-gerhard: {polity: de, basis: 'kja III.J: Foreign Minister of West Germany, 1961–66'}
   schroeder-anthony-c: {polity: us, basis: 'kjc III.K'}
   schroeder-jack: {polity: us, basis: 'kjc III.K'}
   schultze-charles-l: {polity: us, basis: 'kja III.H'}
   schwartz-abba-p: {polity: us, basis: roster}
-  schwarz-fred: {polity: australia, basis: 'kjc III.K: Australian physician; Christian Anti-Communism Crusade', doubtful: 'a foreign role in an American section'}
+  schwarz-fred: {polity: au, basis: 'kjc III.K: Australian physician; Christian Anti-Communism Crusade', doubtful: 'a foreign role in an American section'}
   schweiker-richard-s: {polity: us, basis: congress}
   schweitzer-pierre-paul: {polity: imf, basis: 'frus frus1961-63v07-09mSupp: Managing Director of the International Monetary Fund from Se'}
   schwengel-frederick-d: {polity: us, basis: congress}
@@ -2808,7 +2808,7 @@ names:
   screvane-paul-r: {polity: us, basis: 'kjc III.F'}
   scribner-fred-c-jr: {polity: us, basis: roster}
   seaborg-glenn-t: {polity: us, basis: roster}
-  seaborn-j-blair: {polity: canada, basis: 'vn III.I: Canadian member of the International Control Commission'}
+  seaborn-j-blair: {polity: ca, basis: 'vn III.I: Canadian member of the International Control Commission'}
   seale-bobby: {polity: us, basis: 'kjc III.K'}
   seamans-robert-c-jr: {polity: us, basis: roster}
   sears-john-p: {polity: us, basis: roster}
@@ -2823,7 +2823,7 @@ names:
   seigenthaler-john: {polity: us, basis: 'kja III.I'}
   selden-armistead-i-jr: {polity: us, basis: 'kjc III.D'}
   semenov-vladimir-s: {polity: ussr, hand: true, basis: 'kja III.J: Soviet Deputy Foreign Minister, 1955–78'}
-  senghor-leopold-sedar: {polity: senegal, basis: 'kja III.J: President of Senegal'}
+  senghor-leopold-sedar: {polity: sn, basis: 'kja III.J: President of Senegal'}
   senner-george-f-jr: {polity: us, basis: congress}
   sevareid-eric: {polity: us, basis: 'kjc III.J'}
   shackley-theodore-g: {polity: us, basis: roster}
@@ -2834,10 +2834,10 @@ names:
   shanker-albert: {polity: us, basis: 'kjc III.K'}
   shapiro-samuel-h: {polity: us, basis: 'kjc III.F'}
   shapp-milton-j: {polity: us, basis: 'kjc III.K'}
-  sharif-emami-jafar: {polity: iran, basis: 'kja III.J: Prime Minister of Iran, 1960–61'}
-  sharp-mitchell-w: {polity: canada, basis: 'frus frus1955-57v09: Canadian Assistant Deputy Minister for Trade and Commerce'}
+  sharif-emami-jafar: {polity: ir, basis: 'kja III.J: Prime Minister of Iran, 1960–61'}
+  sharp-mitchell-w: {polity: ca, basis: 'frus frus1955-57v09: Canadian Assistant Deputy Minister for Trade and Commerce'}
   sharp-u-s-grant: {polity: us, basis: 'kja III.F'}
-  shastri-lal-bahadur: {polity: india, basis: 'kja III.J: Prime Minister of India, 1964–66'}
+  shastri-lal-bahadur: {polity: in, basis: 'kja III.J: Prime Minister of India, 1964–66'}
   shaw-clay: {polity: us, basis: 'kjc III.K'}
   shaw-john: {polity: us, basis: 'kjc III.K'}
   sheehan-neil: {polity: us, basis: 'cong III.M'}
@@ -2852,13 +2852,13 @@ names:
   sheridan-walter: {polity: us, basis: 'kjc III.K'}
   sherman-norman: {polity: us, basis: 'l68 III.I'}
   sherrill-william-w: {polity: us, basis: roster}
-  shiina-etsusaburo: {polity: japan, basis: 'kja III.J: Foreign Minister of Japan, 1964–66'}
+  shiina-etsusaburo: {polity: jp, basis: 'kja III.J: Foreign Minister of Japan, 1964–66'}
   shinwell-emanuel: {polity: uk, hand: true, basis: 'kja III.J: Labour Member for Easington; Chairman of the Parliamentary Labour Party, 1964–67'}
   shores-arthur-d: {polity: us, basis: 'kjc III.K'}
   shoup-david-m: {polity: us, basis: 'kja III.F'}
   shriver-garner-e: {polity: us, basis: congress}
   shriver-r-sargent: {polity: us, basis: 'kja III.G'}
-  shukairy-ahmad: {polity: saudi-arabia, basis: 'kja III.J: Chairman of the Palestine Liberation Organization''s executive committe'}
+  shukairy-ahmad: {polity: sa, basis: 'kja III.J: Chairman of the Palestine Liberation Organization''s executive committe'}
   shultz-george-p: {polity: us, basis: 'adm III.G'}
   shuttlesworth-fred: {polity: us, basis: 'kjc III.H'}
   shvernik-nikolai-m: {polity: ussr, hand: true, basis: 'kja III.J: Chairman of the Soviet Party Control Committee, 1956–66; member of the Presidium'}
@@ -2868,7 +2868,7 @@ names:
   sidey-hugh: {polity: us, basis: 'kjc III.J'}
   sidle-winant: {polity: us, basis: 'frus frus1964-68v06: Chief, Office of Information, Military Assistance Command, V'}
   siemiller-p-l: {polity: us, basis: 'kjc III.I'}
-  siho-lamphouthacoul: {polity: laos, basis: 'vn III.I: General; head of the Lao national police; with Kouprasith in the coup '}
+  siho-lamphouthacoul: {polity: la, basis: 'vn III.I: General; head of the Lao national police; with Kouprasith in the coup '}
   sikes-robert-l: {polity: us, basis: congress}
   siler-eugene: {polity: us, basis: congress}
   silverman-samuel-j: {polity: us, basis: 'kjc III.K'}
@@ -2898,7 +2898,7 @@ names:
   smith-howard-k: {polity: us, basis: 'kjc III.J'}
   smith-howard-w: {polity: us, basis: 'kjc III.D'}
   smith-hulett-c: {polity: us, basis: 'kjc III.F'}
-  smith-ian-douglas: {polity: rhodesia, basis: 'kja III.J: Prime Minister of Southern Rhodesia from Apr. 1964'}
+  smith-ian-douglas: {polity: rh, basis: 'kja III.J: Prime Minister of Southern Rhodesia from Apr. 1964'}
   smith-james-v: {polity: us, basis: roster}
   smith-john-v: {polity: us, basis: 'frus frus1964-68v29p1: USN, Senior Member of the Military Armistice Commission, Uni'}
   smith-margaret-chase: {polity: us, basis: 'opp III.A'}
@@ -2912,18 +2912,18 @@ names:
   smylie-robert-e: {polity: us, basis: 'kjc III.F'}
   snelling-richard-a: {polity: us, basis: 'kjc III.F'}
   snyder-howard-mcc: {polity: us, basis: roster}
-  somoza-debayle-anastasio: {polity: nicaragua, basis: 'frus frus1958-60v05: Director of the Nicaraguan National Guard and Chief of the A'}
-  somsanith: {polity: laos, basis: 'vn III.I: Prince; Prime Minister of Laos, June–Aug. 1960'}
-  son-sann: {polity: cambodia, basis: 'frus frus1952-54v16: former Deputy Prime Minister and Vice President of the Cambo'}
+  somoza-debayle-anastasio: {polity: ni, basis: 'frus frus1958-60v05: Director of the Nicaraguan National Guard and Chief of the A'}
+  somsanith: {polity: la, basis: 'vn III.I: Prince; Prime Minister of Laos, June–Aug. 1960'}
+  son-sann: {polity: kh, basis: 'frus frus1952-54v16: former Deputy Prime Minister and Vice President of the Cambo'}
   sorensen-a-v: {polity: us, basis: 'kjc III.F'}
   sorensen-philip-c: {polity: us, basis: 'kjc III.K'}
   sorensen-theodore-c: {polity: us, basis: 'kja III.B'}
   souphanouvong:                     # dated (the owner, Nov. 13, 2026: "Date Souphanouvong's polity"); hand
     - {polity: pathet-lao, until: '1962-06-23', hand: true, basis: 'vn III.I: Prince; leader of the Pathet Lao'}
-    - {polity: laos, from: '1962-06-23', until: '1963-04-08', hand: true, basis: 'Deputy Premier of the coalition (cal.1962-06-23); leaves Vientiane for the Pathet Lao''s zone, the coalition split (cal.1963-04-08.laos)'}
+    - {polity: la, from: '1962-06-23', until: '1963-04-08', hand: true, basis: 'Deputy Premier of the coalition (cal.1962-06-23); leaves Vientiane for the Pathet Lao''s zone, the coalition split (cal.1963-04-08.laos)'}
     - {polity: pathet-lao, from: '1963-04-08', hand: true, basis: 'the Pathet Lao''s zone, from cal.1963-04-08.laos'}
-  souvanna-phouma: {polity: laos, basis: 'vn III.I: Prime minister of Laos'}
-  spaak-paul-henri: {polity: belgium, basis: 'kja III.J: Foreign Minister of Belgium, 1961–66'}
+  souvanna-phouma: {polity: la, basis: 'vn III.I: Prime minister of Laos'}
+  spaak-paul-henri: {polity: be, basis: 'kja III.J: Foreign Minister of Belgium, 1961–66'}
   sparkman-john: {polity: us, basis: 'kjc III.B'}
   specter-arlen: {polity: us, basis: 'kjc III.K'}
   spellman-francis: {polity: us, basis: 'kjc III.K'}
@@ -2943,7 +2943,7 @@ names:
   stahr-elvis-j-jr: {polity: us, basis: roster}
   staley-eugene: {polity: us, basis: 'kja III.E'}
   stalin-joseph: {polity: ussr, basis: 'frus frus1969-76v15: General Secretary, Central Committee of the Communist Party '}
-  stammberger-wolfgang: {polity: frg, hand: true, basis: 'kja III.J: West German Minister of Justice (FDP), 1961–62'}
+  stammberger-wolfgang: {polity: de, hand: true, basis: 'kja III.J: West German Minister of Justice (FDP), 1961–62'}
   stans-maurice-h: {polity: us, basis: 'wg III.B'}
   stanton-frank: {polity: us, basis: 'cong III.M'}
   starbird-alfred-d: {polity: us, basis: roster}
@@ -2973,31 +2973,31 @@ names:
   stratton-samuel-s: {polity: us, basis: 'kjc III.K'}
   stratton-william-g: {polity: us, basis: 'kjc III.F'}
   straub-robert-w: {polity: us, basis: 'kjc III.K'}
-  strauss-franz-josef: {polity: frg, hand: true, basis: 'kja III.J: West German Minister of Defense, 1956–62; Chairman of the CSU from 1961; Ministe'}
+  strauss-franz-josef: {polity: de, hand: true, basis: 'kja III.J: West German Minister of Defense, 1956–62; Chairman of the CSU from 1961; Ministe'}
   strauss-lewis-l: {polity: us, basis: roster}
-  strauss-walter: {polity: frg, hand: true, basis: 'kja III.J: State Secretary of the West German Ministry of Justice, 1949–63; judge of the Eu'}
+  strauss-walter: {polity: de, hand: true, basis: 'kja III.J: State Secretary of the West German Ministry of Justice, 1949–63; judge of the Eu'}
   strong-robert-c: {polity: us, basis: roster}
   studds-gerry-e: {polity: us, basis: congress}
-  subandrio: {polity: indonesia, basis: 'kja III.J: Foreign Minister of Indonesia, 1957–66'}
-  suharto: {polity: indonesia, basis: 'kja III.J: Commander of the Indonesian army from Oct. 1965; acting President, 196'}
-  sukarno: {polity: indonesia, basis: 'kja III.J: President of Indonesia, 1945–67'}
+  subandrio: {polity: id, basis: 'kja III.J: Foreign Minister of Indonesia, 1957–66'}
+  suharto: {polity: id, basis: 'kja III.J: Commander of the Indonesian army from Oct. 1965; acting President, 196'}
+  sukarno: {polity: id, basis: 'kja III.J: President of Indonesia, 1945–67'}
   sullivan-charles-l: {polity: us, basis: 'kjc III.K'}
   sullivan-leonor-k: {polity: us, basis: congress}
   sullivan-neil-v: {polity: us, basis: 'kjc III.K'}
   sullivan-raymond-f: {polity: us, basis: 'kjc III.K'}
   sullivan-william-c: {polity: us, basis: 'kja III.I'}
   sullivan-william-h: {polity: rvn, basis: 'vn III.A: Chairman of the interagency Vietnam committee, 1964; Ambassador to Lao', doubtful: 'a foreign role in an American section'}
-  sultan-ibn-abd-al-aziz-al-saud: {polity: saudi-arabia, basis: 'kja III.J: Saudi Minister of Defense and Aviation from 1962'}
+  sultan-ibn-abd-al-aziz-al-saud: {polity: sa, basis: 'kja III.J: Saudi Minister of Defense and Aviation from 1962'}
   sulzberger-arthur-ochs: {polity: us, basis: 'kjc III.J'}
   sulzberger-c-l: {polity: us, private: true, basis: 'frus frus1951v03p1: chief foreign correspondent for the New York Times'}
   summerfield-arthur-e: {polity: us, basis: roster}
-  sumulong-lorenzo: {polity: philippines, basis: 'kjc III.K: Philippine delegate to the UN General Assembly, 1960', doubtful: 'a foreign role in an American section'}
+  sumulong-lorenzo: {polity: ph, basis: 'kjc III.K: Philippine delegate to the UN General Assembly, 1960', doubtful: 'a foreign role in an American section'}
   sun-zhiyuan: {polity: prc, hand: true, basis: 'kja III.J: Chinese Minister of the Third Ministry of Machine Building (aviation) from 1963'}
   surrey-stanley-s: {polity: us, basis: roster}
   suslov-mikhail-a: {polity: ussr, hand: true, basis: 'kja III.J: Secretary of the Soviet Central Committee from 1947; member of the Presidium (th'}
   sutton-hirst: {polity: us, basis: roster}
   sutton-percy-e: {polity: us, basis: 'kjc III.F'}
-  svoboda-ludvik: {polity: czechoslovakia, basis: 'frus frus1969-76v29: President of Czechoslovakia'}
+  svoboda-ludvik: {polity: cs, basis: 'frus frus1969-76v29: President of Czechoslovakia'}
   swainson-john-b: {polity: us, basis: 'kjc III.F'}
   swan-jimmy: {polity: us, basis: 'kjc III.K'}
   swank-emory-c: {polity: us, basis: roster}
@@ -3012,12 +3012,12 @@ names:
   taft-charles-p: {polity: us, basis: 'opp III.G'}
   taft-robert-jr: {polity: us, basis: 'opp III.D'}
   taft-seth-c: {polity: us, basis: 'kjc III.K'}
-  takeuchi-ryuji: {polity: japan, basis: 'frus frus1952-54v03: Japanese Permanent Observer at the United Nations, 1952–1953'}
+  takeuchi-ryuji: {polity: jp, basis: 'frus frus1952-54v03: Japanese Permanent Observer at the United Nations, 1952–1953'}
   talbot-phillips: {polity: us, basis: 'kja III.E'}
   talmadge-herman-e: {polity: us, basis: 'wg III.F'}
   tam-chau: {polity: rvn, basis: 'vn III.G: Thích Tâm Châu, Buddhist monk; a leader of the Unified Buddhist Church'}
   tan-zhenlin: {polity: prc, hand: true, basis: 'kja III.J: Chinese Vice Premier, for agriculture; member of the Politburo from 1958; purged'}
-  tanaka-kakeui: {polity: japan, basis: 'frus frus1964-68v29p2: Japanese Minister of Finance from July 18, 1962 to June 3, 1'}
+  tanaka-kakeui: {polity: jp, basis: 'frus frus1964-68v29p2: Japanese Minister of Finance from July 18, 1962 to June 3, 1'}
   tanzler-hans-g-jr: {polity: us, basis: 'kjc III.F'}
   tao-zhu: {polity: prc, hand: true, basis: 'kja III.J: First Secretary of the Chinese Communist Party''s Central-South Bureau; Vice Prem'}
   tate-james-h-j: {polity: us, basis: 'kjc III.K'}
@@ -3035,8 +3035,8 @@ names:
   tenzer-herbert: {polity: us, basis: congress}
   terry-charles-l-jr: {polity: us, basis: 'kjc III.F'}
   terry-luther-l: {polity: us, basis: 'kja III.G'}
-  thanat-khoman: {polity: thailand, basis: 'frus frus1952-54v03: Deputy Permanent Representative of Thailand to the United Na'}
-  thanom-kittikachorn: {polity: thailand, basis: 'kja III.J: Prime Minister of Thailand, 1963–73'}
+  thanat-khoman: {polity: th, basis: 'frus frus1952-54v03: Deputy Permanent Representative of Thailand to the United Na'}
+  thanom-kittikachorn: {polity: th, basis: 'kja III.J: Prime Minister of Thailand, 1963–73'}
   thich-quang-duc: {polity: rvn, basis: 'vn III.G: Buddhist monk'}
   thich-tri-quang: {polity: rvn, basis: 'vn III.G: Buddhist leader in Huế'}
   thomas-albert: {polity: us, basis: 'kjc III.D'}
@@ -3068,18 +3068,18 @@ names:
   tiernan-robert-o: {polity: us, basis: congress}
   tijerina-reies-lopez: {polity: us, basis: 'kjc III.K'}
   tippit-j-d: {polity: us, basis: 'kjc III.K'}
-  tito-josip-broz: {polity: yugoslavia, basis: 'kja III.J: President of Yugoslavia'}
+  tito-josip-broz: {polity: yu, basis: 'kja III.J: President of Yugoslavia'}
   titov-gherman: {polity: ussr, basis: 'kja III.J: Soviet cosmonaut; a day in orbit, Aug. 6–7, 1961'}
   tobin-james: {polity: us, basis: 'kja III.H'}
-  togliatti-palmiro: {polity: italy, private: true, hand: true, basis: 'Secretary-General of the PCI to 1964; the PCI not in government (the owner, Nov. 14, 2026)'}
+  togliatti-palmiro: {polity: it, private: true, hand: true, basis: 'Secretary-General of the PCI to 1964; the PCI not in government (the owner, Nov. 14, 2026)'}
   toll-herman: {polity: us, basis: congress}
   tolson-clyde-a: {polity: us, basis: roster}
   ton-duc-thang: {polity: drv, basis: 'vn III.H: Chairman of the National Assembly''s Standing Committee to 1960; Vice P'}
   ton-that-dinh: {polity: rvn, basis: 'vn III.G: General; in the coup of Nov. 1, 1963; I Corps commander, 1966'}
   ton-that-thien: {polity: rvn, basis: 'frus frus1964-68v06: Minister of Information, Republic of Vietnam'}
   toole-jack: {polity: us, basis: 'kjc III.K'}
-  torrijos-herrera-omar-efrain: {polity: panama, basis: 'frus frus1964-68v31: Secretary of the General Staff of the Panamanian National Gu'}
-  toure-ahmed-sekou: {polity: guinea, basis: 'kja III.J: President of Guinea'}
+  torrijos-herrera-omar-efrain: {polity: pa, basis: 'frus frus1964-68v31: Secretary of the General Staff of the Panamanian National Gu'}
+  toure-ahmed-sekou: {polity: gn, basis: 'kja III.J: President of Guinea'}
   tower-john-g: {polity: us, basis: 'kjc III.E'}
   tran-buu-kiem: {polity: drv, hand: true, folded_from: nlf, basis: 'frus frus1964-68v06: Member, National Liberation Front delegation to the Paris pe'}
   tran-chanh-thanh: {polity: rvn, basis: 'frus frus1958-60v01: Secretary of State for Information, Republic of Vietnam'}
@@ -3096,7 +3096,7 @@ names:
   travis-brenda: {polity: us, basis: 'kjc III.K'}
   travis-james: {polity: us, basis: 'kjc III.K'}
   treen-david-c: {polity: us, basis: 'opp III.D'}
-  trejos-fernandez-jose-joaquin: {polity: costa-rica, basis: 'frus frus1964-68v31: National Unification Party candidate for President, February'}
+  trejos-fernandez-jose-joaquin: {polity: cr, basis: 'frus frus1964-68v31: National Unification Party candidate for President, February'}
   trend-burke: {polity: uk, basis: 'frus frus1964-68v12: British Secretary of the Cabinet'}
   trevelyan-humphrey: {polity: uk, basis: 'kja III.J: British Ambassador to the Soviet Union, 1962–65'}
   trezise-philip-h: {polity: us, basis: roster}
@@ -3105,18 +3105,18 @@ names:
   trued-merlyn-n: {polity: us, basis: roster}
   trueheart-william-c: {polity: us, basis: 'vn III.C'}
   trujillo-arismendi: {polity: '?', basis: 'frus: no role'}
-  trujillo-molina-hector-b: {polity: dominican-republic, basis: 'frus frus1952-54v04: Generalissimo, President of the Dominican Republic after Aug'}
-  trujillo-rafael: {polity: dominican-republic, basis: 'kja III.J: Dictator of the Dominican Republic'}
+  trujillo-molina-hector-b: {polity: do, basis: 'frus frus1952-54v04: Generalissimo, President of the Dominican Republic after Aug'}
+  trujillo-rafael: {polity: do, basis: 'kja III.J: Dictator of the Dominican Republic'}
   truman-harry-s: {polity: us, basis: 'kjc III.K'}
   truong-chinh: {polity: drv, basis: 'vn III.H: Politburo; chairman of the National Assembly''s standing committee'}
   truong-dinh-dzu: {polity: rvn, basis: 'frus frus1964-68v05: South Vietnamese presidential candidate'}
   tsarapkin-semen-k: {polity: ussr, basis: 'kja III.J: Soviet delegate to the Geneva conference on a test ban, 1958–62'}
-  tshombe-moise: {polity: congo, basis: 'kja III.J: President of Katanga'}
-  tubman-william-v-s: {polity: liberia, basis: 'frus frus1951v05: President of Liberia'}
+  tshombe-moise: {polity: zr, basis: 'kja III.J: President of Katanga'}
+  tubman-william-v-s: {polity: lr, basis: 'frus frus1951v05: President of Liberia'}
   tuck-william-m: {polity: us, basis: 'kjc III.D'}
   tucker-raymond-r: {polity: us, basis: 'kjc III.F'}
   tunney-john-v: {polity: us, basis: 'cong III.B'}
-  tuomioja-sakari-severi: {polity: cyprus, basis: 'frus frus1964-68v16: UN mediator on Cyprus, March–July 1964'}
+  tuomioja-sakari-severi: {polity: cy, basis: 'frus frus1964-68v16: UN mediator on Cyprus, March–July 1964'}
   turnbow-hartman: {polity: us, basis: 'kjc III.K'}
   turton-robin: {polity: uk, hand: true, basis: 'kja III.J: Conservative Member for Thirsk and Malton, 1929–74; British Minister of Health, '}
   tuten-james-r: {polity: us, basis: congress}
@@ -3129,13 +3129,13 @@ names:
   u-thant: {polity: un, basis: 'kja III.J: UN Secretary-General, acting from Nov. 1961; 1962–71'}
   udall-morris-k: {polity: us, basis: 'kjc III.D'}
   udall-stewart-l: {polity: us, basis: 'kja III.G'}
-  ulbricht-walter: {polity: gdr, hand: true, basis: 'kja III.J: Head of the East German Socialist Unity Party (the SED), 1950–71; Chairman of th'}
+  ulbricht-walter: {polity: ddr, hand: true, basis: 'kja III.J: Head of the East German Socialist Unity Party (the SED), 1950–71; Chairman of th'}
   ullman-albert-c: {polity: us, basis: congress}
   underwood-cecil-h: {polity: us, basis: 'kjc III.F'}
   ung-van-khiem: {polity: drv, basis: 'vn III.H: Foreign Minister of the Democratic Republic of Vietnam, 1961–63'}
   unger-leonard: {polity: us, basis: 'kja III.E'}
   unruh-jesse-m: {polity: us, basis: 'cong III.I'}
-  untung: {polity: indonesia, basis: 'kja III.J: Lieutenant colonel of the Indonesian palace guard; led the September 3'}
+  untung: {polity: id, basis: 'kja III.J: Lieutenant colonel of the Indonesian palace guard; led the September 3'}
   utt-james-b: {polity: us, basis: congress}
   vagnozzi-egidio: {polity: us, basis: 'frus frus1961-63v16: Aposotolic Delegate to the United States'}
   valachi-joseph: {polity: us, basis: 'kjc III.K'}
@@ -3149,17 +3149,17 @@ names:
   vanden-heuvel-william-j: {polity: us, basis: 'kjc III.K'}
   vander-jagt-guy-a: {polity: us, basis: 'opp III.D'}
   vandiver-s-ernest-jr: {polity: us, basis: 'kjc III.F'}
-  vang-pao: {polity: laos, basis: 'vn III.I: General; commander of the CIA''s Hmong army in Laos'}
+  vang-pao: {polity: la, basis: 'vn III.I: General; commander of the CIA''s Hmong army in Laos'}
   vanik-charles-a: {polity: us, basis: congress}
   vann-john-paul: {polity: us, basis: 'vn III.C'}
   varona-manuel-antonio-de: {polity: '?', basis: 'frus: no role'}
   vaughn-jack-h: {polity: us, basis: 'kja III.E'}
-  velasco-alvarado-juan: {polity: peru, basis: 'frus frus1964-68v31: Commanding General of the Army and Chief of the Armed Forces'}
+  velasco-alvarado-juan: {polity: pe, basis: 'frus frus1964-68v31: Commanding General of the Army and Chief of the Armed Forces'}
   verreos-nick-a: {polity: us, basis: 'kjc III.K'}
   vettel-thelma-e: {polity: us, basis: roster}
   vidal-gore: {polity: us, basis: 'l68 III.O'}
   vigorito-joseph-p: {polity: us, basis: congress}
-  villeda-morales-jose-ramon: {polity: honduras, basis: 'kja III.J: President of Honduras, 1957–63'}
+  villeda-morales-jose-ramon: {polity: hn, basis: 'kja III.J: President of Honduras, 1957–63'}
   vinson-carl: {polity: us, basis: 'kjc III.D'}
   vivian-weston-e: {polity: us, basis: congress}
   vo-nguyen-giap: {polity: drv, basis: 'vn III.H: Defense minister and commander of the People''s Army'}
@@ -3167,7 +3167,7 @@ names:
   volcker-paul-a: {polity: us, basis: 'adm III.G'}
   volpe-john-a: {polity: us, basis: 'opp III.H'}
   von-braun-wernher: {polity: us, basis: 'kjc III.K'}
-  von-hassel-kai-uwe: {polity: frg, basis: 'kja III.J: Defense Minister of West Germany, 1963–66'}
+  von-hassel-kai-uwe: {polity: de, basis: 'kja III.J: Defense Minister of West Germany, 1963–66'}
   voorhees-tracy-s: {polity: us, basis: 'opp III.E'}
   voronov-gennady-i: {polity: ussr, hand: true, basis: 'kja III.J: Member of the Soviet party Presidium (the Politburo) from 1961; Chairman of the '}
   voroshilov-kliment-e: {polity: ussr, hand: true, basis: 'kja III.J: Marshal; Chairman of the Presidium of the Soviet Supreme Soviet, 1953–May 1960; '}
@@ -3218,7 +3218,7 @@ names:
   weaver-george-l-p: {polity: us, basis: roster}
   weaver-robert-c: {polity: us, basis: 'kja III.G'}
   webb-james-e: {polity: us, basis: 'kja III.G'}
-  wehner-herbert: {polity: frg, hand: true, basis: 'kja III.J: Deputy Chairman of the West German SPD, 1958–73; Minister for All-German Affairs'}
+  wehner-herbert: {polity: de, hand: true, basis: 'kja III.J: Deputy Chairman of the West German SPD, 1958–73; Minister for All-German Affairs'}
   wehrle-leroy-s: {polity: us, basis: 'frus frus1964-68v04: Associate Director and Economic Counselor, USAID Mission in '}
   weinberg-jack: {polity: us, basis: 'kjc III.K'}
   weinberger-caspar-w: {polity: us, basis: 'adm III.F'}
@@ -3228,11 +3228,11 @@ names:
   welch-robert: {polity: us, basis: 'opp III.F'}
   welsh-matthew-e: {polity: us, basis: 'kjc III.F'}
   wesley-cynthia: {polity: us, basis: 'kjc III.K'}
-  wessin-y-wessin-elias: {polity: dominican-republic, basis: 'kja III.J: Dominican general; a leader of the coup against Bosch, Sept. 25, 1963'}
+  wessin-y-wessin-elias: {polity: do, basis: 'kja III.J: Dominican general; a leader of the coup against Bosch, Sept. 25, 1963'}
   west-ben: {polity: us, basis: 'kjc III.K'}
   west-e-gordon: {polity: us, basis: 'kjc III.K'}
   westmoreland-william: {polity: us, basis: 'l68 III.G'}
-  westrick-ludger: {polity: frg, basis: 'frus frus1951v03p1: State Secretary, Ministry of Economics, Federal Republic of '}
+  westrick-ludger: {polity: de, basis: 'frus frus1951v03p1: State Secretary, Ministry of Economics, Federal Republic of '}
   weyand-frederick-c: {polity: us, basis: 'vn III.D'}
   whalen-charles-w-jr: {polity: us, basis: congress}
   whalen-richard-j: {polity: us, basis: 'l68 III.M'}
@@ -3327,7 +3327,7 @@ names:
   yarborough-ralph: {polity: us, basis: 'cong III.G'}
   yarmolinsky-adam: {polity: us, basis: 'kja III.G'}
   yates-sidney-r: {polity: us, basis: congress}
-  ydigoras-fuentes-miguel: {polity: guatemala, basis: 'kja III.J: President of Guatemala, 1958–63'}
+  ydigoras-fuentes-miguel: {polity: gt, basis: 'kja III.J: President of Guatemala, 1958–63'}
   ye-jianying: {polity: prc, hand: true, basis: 'kja III.J: Marshal; Vice Chairman of the Chinese Central Military Commission and member of '}
   ye-qun: {polity: prc, hand: true, basis: 'kja III.J: Lin Biao''s wife; head of his office; member of the Chinese Politburo from 1969'}
   yeagley-j-walter: {polity: us, basis: roster}

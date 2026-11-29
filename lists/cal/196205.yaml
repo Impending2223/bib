@@ -64,10 +64,11 @@ entries:
     c: 'Marguerite Higgins, in the *Herald Tribune*, reads Ball''s speech of Apr. 30 as a commitment now "irrevocable."{2} Kennedy asks how it was cleared;{3} Bundy to Kennedy: "a tone and content that we would not have cleared."{4}'
     n: '[[w.schlesinger-robert-kennedy-and-his]], 709 ("A few days later" than Lemnitzer''s reply, Ball''s speech: Higgins leads her *Herald Tribune* story, "The American commitment, moreover, is now irrevocable"; Kennedy asks Bundy how it had slipped by; Bundy: "a tone and content that we would not have cleared"; no day or place); [[w.schlesinger-robert-kennedy-and-his]], 709 ("A few days later" than Lemnitzer''s reply, Ball''s speech: Higgins leads her *Herald Tribune* story, "The American commitment, moreover, is now irrevocable"; Kennedy asks Bundy how it had slipped by; Bundy: "a tone and content that we would not have cleared"; no day or place). [[w.selverstone-kennedy-withdrawal]], 69–70 (the Herald Tribune''s reading; Kennedy disturbed). Selverstone, 69, dates the speech Apr. 30, at the Economic Club of Detroit: [[cal.1962-04-30.vietnam]]. Names: Ball, John F. Kennedy, Bundy, Higgins.'
     src:
+      c: b5f36a94
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 709: 2, 3, 4'
-        - 'via w.schlesinger-robert-kennedy-and-his 709 n.42: 3'
-        - 'w.selverstone-kennedy-withdrawal 69–70: 2, 3'
+        - 'via w.schlesinger-robert-kennedy-and-his 709 n.42: 3, 4'
+        - 'w.selverstone-kennedy-withdrawal 69–70: 2'
         - 'via w.selverstone-kennedy-withdrawal 70 n.85: 3'
     tags: [name:ball-george-w, name:kennedy-john-f, name:bundy-mcgeorge, name:higgins-marguerite, ok:note-substance]
   - id: cal.1962-05-01.congress
@@ -193,14 +194,16 @@ entries:
     date: '1962-05-01'
     thread: china-mao-foreign
     also: [laos, china-liu, china-foreign]
+    follows:
+      - cal.1962-05-01.china-leadership-7
     c: Mao Zedong, Liu Shaoqi and Zhu De receive Quinim Pholsena, head of the Laotian government's delegation to the enlarged Geneva conference, and his wife.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 225–226 (May 1, 1962); [[w.chen-yi-nianpu]], 916 (May 1, 1962, evening; Quinim Pholsena and his wife; Chen Yi with them). Names: Mao Zedong, Liu Shaoqi, Zhu De, Quinim Pholsena. Check: the book gives no place.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 225–226 (May 1, 1962); [[w.chen-yi-nianpu]], 916 (May 1, 1962, evening; Quinim Pholsena and his wife; Chen Yi with them). The order: after [[cal.1962-05-01.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 916, its order on the page). Names: Mao Zedong, Liu Shaoqi, Zhu De, Quinim Pholsena. Check: the book gives no place.'
     src:
       c: 19de33a3
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 225–226: all'
         - 'w.chen-yi-nianpu 916: ?'
-    tags: [polity:prc, polity:laos, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:quinim-pholsena]
+    tags: [polity:prc, polity:la, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:quinim-pholsena]
     time_range:
       - 1962-05-01T11:00Z
       - 1962-05-01T14:00Z
@@ -273,9 +276,11 @@ entries:
     date: '1962-05-01'
     thread: china-mao-foreign
     also: [china-liu, china-foreign]
-    c: Mao Zedong 毛泽东, Liu Shaoqi 刘少奇 and Zhu De 朱德 receive a group of first and new ambassadors and chargés, Chen Yi 陈毅 with them, Perera of Ceylon, Toivola of Finland, *Guli* 雇利 of Syria, Miskinyar of Afghanistan, Han Ik-su 韩益洙 of the DPRK, Zniber of Morocco and *Bajiadi* 巴嘉迪, the Dutch chargé, with their wives.
-    n: '[[w.chen-yi-nianpu]], 916. The words: 晚上 (916). Names: Mao Zedong, Liu Shaoqi, Zhu De, Chen Yi.'
-    tags: [polity:prc, polity:ceylon, polity:finland, polity:syria, polity:afghanistan, polity:dprk, polity:morocco, polity:netherlands, name:chen-yi, name:mao-zedong, name:liu-shaoqi, name:zhu-de, ok:fields-place]
+    follows:
+      - cal.1962-05-01.china-leadership-6
+    c: Mao Zedong 毛泽东, Liu Shaoqi 刘少奇 and Zhu De 朱德 receive a group of first and new ambassadors and chargés, Chen Yi 陈毅 with them, Perera of Ceylon, Toivola of Finland, "Guli" 雇利 of Syria, Miskinyar of Afghanistan, Han Ik-su 韩益洙 of the DPRK, Zniber of Morocco and "Bajiadi" 巴嘉迪, the Dutch chargé, with their wives.
+    n: '[[w.chen-yi-nianpu]], 916. The words: 晚上 (916). The order: after [[cal.1962-05-01.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 916, its order on the page). Names: Mao Zedong, Liu Shaoqi, Zhu De, Chen Yi.'
+    tags: [polity:prc, polity:lk, polity:fi, polity:sy, polity:af, polity:dprk, polity:ma, polity:nl, name:chen-yi, name:mao-zedong, name:liu-shaoqi, name:zhu-de, ok:fields-place]
     time_range:
       - 1962-05-01T11:00Z
       - 1962-05-01T14:00Z
@@ -286,9 +291,11 @@ entries:
     date: '1962-05-01'
     thread: china-mao-foreign
     also: [china-liu, china-foreign]
+    follows:
+      - cal.1962-05-01.china-leadership-2
     c: Mao Zedong 毛泽东, Liu Shaoqi 刘少奇 and Zhu De 朱德 receive the Malian women's delegation led by Mrs. *Awu'a Kaita* 阿乌阿·凯塔, Chen Yi 陈毅 with them.
-    n: '[[w.chen-yi-nianpu]], 916. The words: 晚上 (916). Names: Mao Zedong, Liu Shaoqi, Zhu De, Chen Yi.'
-    tags: [polity:prc, polity:mali, name:chen-yi, name:mao-zedong, name:liu-shaoqi, name:zhu-de, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 916. The words: 晚上 (916). The order: after [[cal.1962-05-01.china-leadership-2]], the printed order alone ([[w.chen-yi-nianpu]], 916, its order on the page). Names: Mao Zedong, Liu Shaoqi, Zhu De, Chen Yi.'
+    tags: [polity:prc, polity:ml, name:chen-yi, name:mao-zedong, name:liu-shaoqi, name:zhu-de, ok:fields-place]
     time_range:
       - 1962-05-01T11:00Z
       - 1962-05-01T14:00Z
@@ -572,7 +579,7 @@ entries:
       c: fa338d17
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 226: all'
-    tags: [polity:prc, polity:pakistan, polity:india]
+    tags: [polity:prc, polity:pk, polity:in]
   - id: cal.1962-05-03.china-leadership-2
     when: May 3
     date: '1962-05-03'
@@ -609,8 +616,10 @@ entries:
     when: May 3
     date: '1962-05-03'
     thread: china-center
+    follows:
+      - cal.1962-05-03.china-leadership-3
     c: Yang Shangkun 杨尚昆 prepares the Central Work Conference's agenda and groups.
-    n: '[[w.yang-shangkun-riji]], II, 156 (May 3, 1962). The words: 下午……准备中央工作会议的日程、编组等事项 (II, 156). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 156 (May 3, 1962). The words: 下午……准备中央工作会议的日程、编组等事项 (II, 156). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-05-03.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 156, its order on the page). Names: Yang Shangkun.'
     src:
       c: '75039473'
       rows:
@@ -628,7 +637,7 @@ entries:
     also: [japan]
     c: 'Chen Yi 陈毅 receives twenty-five Japanese visiting Peking 北京: Inomata Kōzō 猪俣浩三, Socialist member of the Diet, and his wife; the delegations of the Japan–China Friendship Association, Sōhyō, the telecommunications workers and the Red Cross; and "Liuze Gongxiong" 柳泽恭雄 of the *Denpa Shimbun* 日本电波新闻社. He praises the Japanese people''s patriotic struggle against America; the friendship of two thousand years will be restored.'
     n: '[[w.chen-yi-nianpu]], 916. The words: 上午 (916). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-05-02T22:00Z
       - 1962-05-03T04:00Z
@@ -718,7 +727,7 @@ entries:
       c: 4af57d1b
       rows:
         - 'w.zhou-enlai-waijiao-huodong 330: all'
-    tags: [polity:prc, polity:mongolia, name:zhou-enlai]
+    tags: [polity:prc, polity:mn, name:zhou-enlai]
   - id: cal.1962-05-04.china-leadership-3
     when: May 4
     date: '1962-05-04'
@@ -730,7 +739,7 @@ entries:
       c: 32489e78
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 226: all'
-    tags: [polity:prc, polity:mongolia, vis:only:prc+mongolia, name:chen-yi]
+    tags: [polity:prc, polity:mn, vis:only:prc+mn, name:chen-yi]
   - id: cal.1962-05-04.vietnam-hanoi-2
     when: May 4–7
     date: '1962-05-04'
@@ -847,7 +856,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 speaks at the banquet of Martin Ferenc, the Hungarian Ambassador, at the embassy for the third anniversary of the Hungarian–Chinese treaty of friendship and cooperation.
     n: '[[w.chen-yi-nianpu]], 916. The words: 中午 (916). Names: Chen Yi.'
-    tags: [polity:prc, polity:hungary, name:chen-yi]
+    tags: [polity:prc, polity:hu, name:chen-yi]
     time_range:
       - 1962-05-05T04:00Z
       - 1962-05-05T06:00Z
@@ -933,7 +942,7 @@ entries:
       rows:
         - 'w.fursenko-one-hell-of-a 178: all'
         - 'via w.fursenko-one-hell-of-a 178 n.36: all'
-    tags: [vis:only:ussr+cuba]
+    tags: [vis:only:ussr+cu]
   - id: cal.1962-05-06.china-leadership
     when: May 6
     date: '1962-05-06'
@@ -956,7 +965,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 330: 1, 2'
         - 'w.jianguo-yilai-mao-zedong XVI, 288: 2'
         - 'via w.jianguo-yilai-mao-zedong XVI, 288 n.1b: 1, 2'
-    tags: [polity:prc, polity:poland, name:zhou-enlai, name:mao-zedong, vis:only:prc+poland]
+    tags: [polity:prc, polity:pl, name:zhou-enlai, name:mao-zedong, vis:only:prc+pl]
     time_zone: Asia/Shanghai
   - id: cal.1962-05-06.china-leadership-3
     when: May 6
@@ -1106,7 +1115,7 @@ entries:
     thread: china-retreat-1962
     also: [china-liu]
     c: 'Peking.{1} The Huairen Tang 怀仁堂.{10} The Central Work Conference, Liu Shaoqi presiding, May 7–11, on the Central Finance Group''s draft report: the hardest period not past in some regions and branches;{2} a great, broad adjustment of the economy;{3} agriculture, light industry, heavy industry in that order; cut the industrial front, cut workers and town population, raise farm inputs and consumer goods, stop inflation.{4} Zhou Enlai then drafts the Central Committee''s covering directive.{5} May 7, the plenary, 3:30 to 6:50 p.m., 102 present; Li Fuchun and Li Xiannian report.{6} Liu: without measures this year, next year worse; the economy may collapse.{7} Zhou Enlai, Zhu De, Deng Xiaoping, Chen Yi and Peng Zhen attend;{8} Liu, Zhou, Zhu De, Deng, Li Fuchun, Li Xiannian, Yao Yilin and Deng Zihui speak.{9}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, May 7, 1962 (the entry for May 7–11); [[w.zhou-enlai-nianpu-1949]], II, 476–77 (May 7–11, 1962: Zhou Enlai arranges the agenda and the list of those attending; joins the industry and transport and other groups; speaks May 11); [[w.macfarquhar-origins-of-the-cultural]], III, 199–200, 208 (May 7–11: 105 officials; two days on the small group''s report, five groups; four Standing Committee members speak on the last day); [[w.macfarquhar-origins-of-the-cultural]], III, 209 (no conclusion was reached on further changes to rural collectivization); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 554–555 (May 7–11, 1962; Liu presides at the Central Work Conference (the "May conference"), chiefly on the Finance and Economics Small Group''s report on the 1962 adjustment plan; May 7, after Li Fuchun and Li Xiannian on further reducing the town population, cutting staff, shortening the industrial front, grain and foreign exchange, Liu: if no measures are taken this year, next year''s situation will be worse; the trend, if not turned, is a very bad one and the economy will collapse); [[w.yang-shangkun-riji]], II, 158 (May 7, 1962; the plenary, 3:30 to 6:50 p.m., 102 present, Liu Shaoqi presiding; Li Fuchun and Li Xiannian report); [[w.deng-xiaoping-nianpu-1904]], III, 1703–1704 (May 7–11, 1962; Deng attends and speaks at its close; the Finance and Economics Group''s draft report; the eight characters carried out fully, a broad readjustment, farming, light, heavy industry in order, the industrial front shortened, workers and townspeople cut, farming strengthened, the market supplied, inflation checked); [[w.mao-zedong-zhuan]], V, ch. 69 (May 7–11, the Central Work Conference at Peking, Liu Shaoqi presiding: the Politburo members in Peking and Secretariat members, the bureaus'' first secretaries, the Center''s and State Council''s officials; the plan for 1962 adjusted further). [[w.yang-jisheng-mubei]], II, 1175 (the May meeting, May 7–11, 1962, Liu Shaoqi presiding: the Xilou and State Council papers carried out; "retreat enough"; Chen Yun''s advice; "extraordinary measures for an extraordinary time"); [[w.chen-yi-nianpu]], 917 (May 7–11, 1962; Chen Yi attends); [[w.yang-jisheng-tiandi-fanfu]], I, 73 (May 7–11; Liu: "not a fine situation ... a difficult one"; the political situation may turn worse); [[w.peng-zhen-nianpu-1902]], IV, 194–195 (May 7–11, 1962 (the "May conference"); Peng Zhen attends; the Central Finance and Economics Group''s draft report on the 1962 adjustment plan; the decision to carry out the eight-character line by a sweeping adjustment, agriculture, light and heavy industry in order, the industrial front shortened, town population and staff cut, the market supplied, inflation stopped; Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Li Fuchun, Li Xiannian, Yao Yilin and Deng Zihui speak); [[w.dikotter-cultural-revolution]], 17 n.9 (in May Liu presses for the right of some villagers to leave the collectives: "if we don''t allow 20 per cent of the peasants to go it alone, I don''t think we can keep the collective economy"); [[w.zhu-de-nianpu-xinbian]], III, 1836–1837 (May 7–11, 1962; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 (the "May conference" 五月会议) Liu Shaoqi 刘少奇 holds at the Huairen Tang 怀仁堂, Peking 北京, on the Central Finance and Economics Group''s draft report on the 1962 readjustment plan: the conference agrees with the Center''s view of the economic situation; Liu in his summing-up: not a fine situation but a difficult one, to be made plain to the cadres); [[w.chen-yun-nianpu-xiuding]], III, 133 (May 7–11: the conference agrees with the group''s analysis and decides on an all-round, sweeping adjustment, agriculture, light and heavy industry in order, the industrial front shortened, workers and townspeople cut, the market supplied, inflation stopped; Deng Xiaoping at the close: two central tasks, 20 million fewer townspeople and better work in the teams; the group revises the report after, and with Mao''s approval it goes out May 26); [[w.zhu-de-nianpu-xinbian]], III, 1836. Made public: 1995. To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 62 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 199 n.55a); [[w.huaxuan-zhongguo-gongchan-dang-huiyi]], 481 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 199 n.55b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 63–77 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 200 n.58a); [[w.enlai-zhou-enlai-xuanji-selected]], 2, 416–26 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 200 n.58b); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 444–49 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 200 n.58c); [[w.xiaoping-deng-xiaoping-wenxuan-1938]], 300–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 200 n.58d); [[w.zedong-jianguo-yilai-mao-zedong]], 10, 94–96 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.92); Extracts of the minutes of the May meeting and the Beidaihe meeting, Oct. 1967, Shanghai Municipal Archives, B104-3-41, pp. 7–10 (cited by [[w.dikotter-cultural-revolution]], 17 n.9). Names: Liu Shaoqi, Zhou Enlai, Mao Zedong, Li Fuchun, Li Xiannian, Zhu De, Deng Xiaoping, Chen Yi, Peng Zhen, Yao Yilin, Deng Zihui.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, May 7, 1962 (the entry for May 7–11); [[w.zhou-enlai-nianpu-1949]], II, 476–77 (May 7–11, 1962: Zhou Enlai arranges the agenda and the list of those attending; joins the industry and transport and other groups; speaks May 11); [[w.macfarquhar-origins-of-the-cultural]], III, 199–200, 208 (May 7–11: 105 officials; two days on the small group''s report, five groups; four Standing Committee members speak on the last day); [[w.macfarquhar-origins-of-the-cultural]], III, 209 (no conclusion was reached on further changes to rural collectivization); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 554–555 (May 7–11, 1962; Liu presides at the Central Work Conference (the "May conference"), chiefly on the Finance and Economics Small Group''s report on the 1962 adjustment plan; May 7, after Li Fuchun and Li Xiannian on further reducing the town population, cutting staff, shortening the industrial front, grain and foreign exchange, Liu: if no measures are taken this year, next year''s situation will be worse; the trend, if not turned, is a very bad one and the economy will collapse); [[w.yang-shangkun-riji]], II, 158 (May 7, 1962; the plenary, 3:30 to 6:50 p.m., 102 present, Liu Shaoqi presiding; Li Fuchun and Li Xiannian report); [[w.deng-xiaoping-nianpu-1904]], III, 1703–1704 (May 7–11, 1962; Deng attends and speaks at its close; the Finance and Economics Group''s draft report; the eight characters carried out fully, a broad readjustment, farming, light, heavy industry in order, the industrial front shortened, workers and townspeople cut, farming strengthened, the market supplied, inflation checked); [[w.mao-zedong-zhuan]], V, ch. 69 (May 7–11, the Central Work Conference at Peking, Liu Shaoqi presiding: the Politburo members in Peking and Secretariat members, the bureaus'' first secretaries, the Center''s and State Council''s officials; the plan for 1962 adjusted further). [[w.yang-jisheng-mubei]], II, 1175 (the May meeting, May 7–11, 1962, Liu Shaoqi presiding: the Xilou and State Council papers carried out; "retreat enough"; Chen Yun''s advice; "extraordinary measures for an extraordinary time"); [[w.chen-yi-nianpu]], 917 (May 7–11, 1962; Chen Yi attends); [[w.yang-jisheng-tiandi-fanfu]], I, 73 (May 7–11; Liu: "not a fine situation ... a difficult one"; the political situation may turn worse); [[w.peng-zhen-nianpu-1902]], IV, 194–195 (May 7–11, 1962 (the "May conference"); Peng Zhen attends; the Central Finance and Economics Group''s draft report on the 1962 adjustment plan; the decision to carry out the eight-character line by a sweeping adjustment, agriculture, light and heavy industry in order, the industrial front shortened, town population and staff cut, the market supplied, inflation stopped; Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Li Fuchun, Li Xiannian, Yao Yilin and Deng Zihui speak); [[w.dikotter-cultural-revolution]], 17 n.9 (in May Liu presses for the right of some villagers to leave the collectives: "if we don''t allow 20 per cent of the peasants to go it alone, I don''t think we can keep the collective economy"); [[w.zhu-de-nianpu-xinbian]], III, 1836–1837 (May 7–11, 1962; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 (the "May conference" 五月会议) Liu Shaoqi 刘少奇 holds at the Huairen Tang 怀仁堂, Peking 北京, on the Central Finance and Economics Group''s draft report on the 1962 readjustment plan: the conference agrees with the Center''s view of the economic situation; Liu in his summing-up: not a fine situation but a difficult one, to be made plain to the cadres); [[w.chen-yun-nianpu-xiuding]], III, 133 (May 7–11: the conference agrees with the group''s analysis and decides on an all-round, sweeping adjustment, agriculture, light and heavy industry in order, the industrial front shortened, workers and townspeople cut, the market supplied, inflation stopped; Deng Xiaoping at the close: two central tasks, 20 million fewer townspeople and better work in the teams; the group revises the report after, and with Mao''s approval it goes out May 26); [[w.zhu-de-nianpu-xinbian]], III, 1836. Made public: [[w.shaoqi-liu-shaoqi-xuanji-selected]], xia, 444–49 (1985; marking not seen), Liu''s talk at the conference, cited by [[w.macfarquhar-origins-of-the-cultural]], III, 200 n.58c. Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 62, 63–77; [[w.zedong-jianguo-yilai-mao-zedong]], 10, 94–96 (1996); cited by [[w.macfarquhar-origins-of-the-cultural]], III, 199 n.55a, 200 n.58a, 208 n.92. To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 62 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 199 n.55a); [[w.huaxuan-zhongguo-gongchan-dang-huiyi]], 481 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 199 n.55b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 63–77 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 200 n.58a); [[w.enlai-zhou-enlai-xuanji-selected]], 2, 416–26 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 200 n.58b); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 444–49 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 200 n.58c); [[w.xiaoping-deng-xiaoping-wenxuan-1938]], 300–3 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 200 n.58d); [[w.zedong-jianguo-yilai-mao-zedong]], 10, 94–96 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.92); Extracts of the minutes of the May meeting and the Beidaihe meeting, Oct. 1967, Shanghai Municipal Archives, B104-3-41, pp. 7–10 (cited by [[w.dikotter-cultural-revolution]], 17 n.9). Names: Liu Shaoqi, Zhou Enlai, Mao Zedong, Li Fuchun, Li Xiannian, Zhu De, Deng Xiaoping, Chen Yi, Peng Zhen, Yao Yilin, Deng Zihui. Check: whether Liu''s Xuanji pages print the opening of the conference as well as his closing talk; if not, Made public: [[w.huaxuan-zhongguo-gongchan-dang-huiyi]], 481 (1991; marking not seen). Check: the card [[w.enlai-zhou-enlai-xuanji-selected]] (the Chinese *Zhou Enlai xuanji*, 2) has no year; MacFarquhar''s n.58 cites the English *Selected Works* (1989); whether the Chinese volume prints Zhou''s speech of May 11, and in what year; if before 1985, Made public: it.'
     src:
       c: cd3a9687
       rows:
@@ -1148,7 +1157,7 @@ entries:
     date: '1962-05-07'
     thread: china-retreat-1962
     c: The Finance and Economics Small Group's report to the work conference puts 1961 grain output at 142.5 million tons, 42.5 million below 1957, and rural grain per head at 150 kg;{1} finds a four-year deficit of over 25 billion yuan and 41.7 million urban workers, 17.2 million above 1957;{2} and holds that Sichuan and Heilongjiang are now deficit provinces, with 4 million tons of grain to be imported.{3} It proposes overall balance, a cut in industry to help agriculture, and a revised 1962 plan with capital construction down almost a quarter, to 4.6 billion yuan.{4}
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 200–04. Made public: 1997. To check: [[w.zhongguo-tongji-nianjian-1983]], 158 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 201 n.59); [[w.zhongguo-tongji-nianjian-1983]], 158 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 201 n.60); [[w.walker-food-grain-procurement-and]], 30, 276 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 201 n.61); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 65–67 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 202 n.63); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 66–68 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 202 n.66); [[w.lardy-chen-yuns-strategy-for]], xv–xviii (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 203 n.67a); [[w.renmin-shouce-peoples-handbook]], 100–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 203 n.67b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 72–73 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 204 n.70). Check: the day of the report; the book says the officials read it for the first two days.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 200–04. Made public: [[w.macfarquhar-origins-of-the-cultural]], III, 200–04 (1997). Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 65–67, 66–68, 72–73 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 202 nn.63, 66, 204 n.70). To check: [[w.zhongguo-tongji-nianjian-1983]], 158 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 201 n.59); [[w.zhongguo-tongji-nianjian-1983]], 158 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 201 n.60); [[w.walker-food-grain-procurement-and]], 30, 276 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 201 n.61); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 65–67 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 202 n.63); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 66–68 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 202 n.66); [[w.lardy-chen-yuns-strategy-for]], xv–xviii (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 203 n.67a); [[w.renmin-shouce-peoples-handbook]], 100–10 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 203 n.67b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 72–73 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 204 n.70). Check: the day of the report; the book says the officials read it for the first two days.'
     src:
       c: b012ea17
       rows:
@@ -1183,8 +1192,10 @@ entries:
     date: '1962-05-07'
     time: 1962-05-07T07:30Z
     thread: china-retreat-1962
+    follows:
+      - cal.1962-05-07.china-leadership
     c: 'Li Fuchun 李富春 to the work conference''s plenary, by Yang''s notes: the economy''s balance broken; 1962 grain put at 320 billion jin, enough after rural needs for 35.3 million town people, 52.3 million with imports, so the towns must fall below 107 million; workers at most 11 million of the present 16 million; 2.3 million off construction; 61,671 industrial enterprises in 1961, far too many.'
-    n: '[[w.yang-shangkun-riji]], II, 158–163 (May 7, 1962; note 3: the work notes, in 仿宋, 158–163); [[w.deng-xiaoping-nianpu-1904]], III, 1704 (May 7, 1962; afternoon; Deng at the plenary hearing Li Fuchun and Li Xiannian on readjusting the 1962 plan). The words: 下午3时半 (II, 158–163). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). See [[cal.1962-05-07.china-leadership-2]]. Names: Li Fuchun.'
+    n: '[[w.yang-shangkun-riji]], II, 158–163 (May 7, 1962; note 3: the work notes, in 仿宋, 158–163); [[w.deng-xiaoping-nianpu-1904]], III, 1704 (May 7, 1962; afternoon; Deng at the plenary hearing Li Fuchun and Li Xiannian on readjusting the 1962 plan). The words: 下午3时半 (II, 158–163). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-05-07.china-leadership]], an act done during the plenary its line names (owner-rulings 56; [[w.yang-shangkun-riji]], II, 158: the plenary of 3:30 to 6:50 p.m. heard Li Fuchun and Li Xiannian). See [[cal.1962-05-07.china-leadership-2]]. Names: Li Fuchun.'
     src:
       c: 3b7cf56c
       rows:
@@ -1199,8 +1210,9 @@ entries:
     thread: china-retreat-1962
     follows:
       - cal.1962-05-07.china-leadership-4
+      - cal.1962-05-07.china-leadership
     c: 'Li Xiannian 李先念 to the work conference''s plenary, on grain, by Yang''s notes: 68 billion jin to be bought, 6.6 billion short; spending 79.6 billion, met mostly by imports; 120 million people on less grain than the year before; cash crops down 60 percent; the coming year''s output put at 300 billion jin, purchases unlikely to reach 70 billion.'
-    n: '[[w.yang-shangkun-riji]], II, 160 (May 7, 1962). The words: 下午3时半 (II, 160). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Li Xiannian.'
+    n: '[[w.yang-shangkun-riji]], II, 160 (May 7, 1962). The words: 下午3时半 (II, 160). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-05-07.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 158, 160). Names: Li Xiannian.'
     src:
       c: 579f7466
       rows:
@@ -1211,8 +1223,10 @@ entries:
     when: May 7
     date: '1962-05-07'
     thread: china-leadership
+    follows:
+      - cal.1962-05-07.china-leadership
     c: Yang Shangkun 杨尚昆 unwell, with a cold coming on.
-    n: '[[w.yang-shangkun-riji]], II, 158 (May 7, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 158 (May 7, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-05-07.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 158, its order on the page). Names: Yang Shangkun.'
     src:
       c: 016db559
       rows:
@@ -1343,14 +1357,14 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 477: ?'
         - 'w.zhou-enlai-waijiao-huodong 330: 1'
-    tags: [polity:prc, polity:mongolia, name:zhou-enlai, vis:only:prc+mongolia]
+    tags: [polity:prc, polity:mn, name:zhou-enlai, vis:only:prc+mn]
     time_zone: Asia/Shanghai
   - id: cal.1962-05-08.china-leadership-2
     when: May 8–10
     date: '1962-05-08'
     thread: china-retreat-1962
     c: Work conference discussion groups welcome the small group's report for its frankness; they say the Seven Thousand Cadres Conference failed to give a true picture, that blind optimism and trust to luck persisted, and that half a year was lost; one speaker asks that leaders say clearly why retrenchment is needed.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 207–08; [[w.yang-shangkun-riji]], II, 163–164 (May 8, 1962; 9 a.m. to 12:30 p.m., Yang Shangkun''s group; by his notes: the difficulties and the slowness of farm recovery underrated; private plots to be enlarged, land lent in the stricken areas; cadres to lead the cuts and go down). Made public: 1997. To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 63 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.88). Check: the days; the groups'' days are inferred from the conference''s May 7–11.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 207–08; [[w.yang-shangkun-riji]], II, 163–164 (May 8, 1962; 9 a.m. to 12:30 p.m., Yang Shangkun''s group; by his notes: the difficulties and the slowness of farm recovery underrated; private plots to be enlarged, land lent in the stricken areas; cadres to lead the cuts and go down). Made public: abroad, [[w.macfarquhar-origins-of-the-cultural]], III, 207–08 (1997); in China, [[w.shangkun-yang-shangkun-riji-2]], II, 163–164 (2001; marking not seen). Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 63 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.88). To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 63 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.88). Check: the days; the groups'' days are inferred from the conference''s May 7–11.'
     src:
       c: 8b2530a3
       rows:
@@ -1369,7 +1383,7 @@ entries:
       c: 6dc4a743
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 226–227: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-05-08.china-leadership-3
     when: May 8
     date: '1962-05-08'
@@ -1383,7 +1397,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVI, 284–286: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 285 n.1a: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 285 n.1b: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:novotny-antonin, polity:czechoslovakia, name:fierlinger]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:novotny-antonin, polity:cs, name:fierlinger]
   - id: cal.1962-05-08.china-leadership-4
     when: May 8
     date: '1962-05-08'
@@ -1405,8 +1419,10 @@ entries:
     date: '1962-05-08'
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1962-05-08.china-leadership-4
     c: Yang Shangkun's 杨尚昆 cold worse.
-    n: '[[w.yang-shangkun-riji]], II, 164 (May 8, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). See [[cal.1962-05-07.china-leadership-6]]. Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 164 (May 8, 1962). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-05-08.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 164, its order on the page). See [[cal.1962-05-07.china-leadership-6]]. Names: Yang Shangkun.'
     src:
       c: f1b7d72e
       rows:
@@ -1428,15 +1444,17 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 cables Václav David, the Czechoslovak Foreign Minister, on the seventeenth anniversary of Czechoslovakia's liberation.
     n: '[[w.chen-yi-nianpu]], 917. Names: Chen Yi, David.'
-    tags: [polity:prc, polity:czechoslovakia, name:chen-yi, name:david-vaclav]
+    tags: [polity:prc, polity:cs, name:chen-yi, name:david-vaclav]
   - id: cal.1962-05-08.china-leadership-6
     when: May 8
     date: '1962-05-08'
     place: peking
     thread: china-retreat-1962
     also: [china-liu, china-zhou]
+    follows:
+      - cal.1962-05-08.china-leadership-8
     c: Peking 北京. Peng Zhen 彭真, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德, Deng Xiaoping 邓小平 and others, receives the nationality visiting groups of Yunnan, Sichuan, Qinghai, Guizhou and Gansu come for May Day, the members of the nationalities work conference and the year's graduates of the Xinjiang class of the Central Nationalities Institute.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 195; [[w.chen-yi-nianpu]], 917 (May 8, 1962, afternoon; Chen Yi with them). The words: 下午 (IV, 195). Names: Peng Zhen, Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 195; [[w.chen-yi-nianpu]], 917 (May 8, 1962, afternoon; Chen Yi with them). The words: 下午 (IV, 195). The order: after [[cal.1962-05-08.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 917, its order on the page). Names: Peng Zhen, Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping.'
     src:
       c: 401f2b68
       rows:
@@ -1471,7 +1489,7 @@ entries:
     place: peking
     thread: china-retreat-1962
     c: 'Peking 北京. Zhu De 朱德, at the Central Work Conference''s 中共中央工作会议 industry and communications group 工交小组: the heart of the readjustment is cutting workers and the town population, the chief means of getting past the present difficulties, and the ministries and commissions to act at once; in the villages farming and sidelines, more grain and produce in the spirit of Nanniwan 南泥湾精神; without this resolve it will not do.'
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1836. Made public: 2016. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1836. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1836 (2016; copyright page seen: no 内部 mark). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Zhu De. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     tags: [polity:prc, name:zhu-de, vis:only:prc]
   - id: cal.1962-05-09.voting-rights
     when: May 9
@@ -1586,15 +1604,17 @@ entries:
     date: '1962-05-09'
     thread: china-foreign
     also: [soviet-union, comecon]
+    follows:
+      - cal.1962-05-09.china-leadership-10
     c: Zhu De and Chen Yi attend the reception given by Czechoslovakia's ambassador, Josef Sedivy, for the 17th anniversary of the country's liberation. Chen Yi, in his speech, stresses the new U.S. atmospheric nuclear tests over the Pacific as a provocation. The Chinese people will work with the Czechoslovak people to oppose and stop the new war danger of a revived West German militarism.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 227 (May 9, 1962); [[w.chen-yi-nianpu]], 917 (May 9, 1962, evening; Chen Yi speaks at 赛迪维''s reception, praising Czechoslovakia''s fight against West German militarists and revanchists, and condemns the American atmospheric nuclear tests in the Pacific); [[w.zhu-de-nianpu-xinbian]], III, 1837 (printed under May 8, 1962; Zhu De 朱德 at the reception of Sedivy 塞迪维, the Czechoslovak Ambassador, for the seventeenth anniversary of Czechoslovakia''s liberation). Names: Zhu De, Chen Yi.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 227 (May 9, 1962); [[w.chen-yi-nianpu]], 917 (May 9, 1962, evening; Chen Yi speaks at 赛迪维''s reception, praising Czechoslovakia''s fight against West German militarists and revanchists, and condemns the American atmospheric nuclear tests in the Pacific); [[w.zhu-de-nianpu-xinbian]], III, 1837 (printed under May 8, 1962; Zhu De 朱德 at the reception of Sedivy 塞迪维, the Czechoslovak Ambassador, for the seventeenth anniversary of Czechoslovakia''s liberation). The order: after [[cal.1962-05-09.china-leadership-10]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1836–1837, 1837). Names: Zhu De, Chen Yi.'
     src:
       c: a0c2a019
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 227: all'
         - 'w.chen-yi-nianpu 917: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1837: ?'
-    tags: [polity:prc, polity:czechoslovakia, polity:us, polity:frg, name:zhu-de, name:chen-yi]
+    tags: [polity:prc, polity:cs, polity:us, polity:de, name:zhu-de, name:chen-yi]
     time_range:
       - 1962-05-09T11:00Z
       - 1962-05-09T14:00Z
@@ -1619,8 +1639,10 @@ entries:
     date: '1962-05-09'
     time: 1962-05-09T07:30Z
     thread: china-retreat-1962
+    follows:
+      - cal.1962-05-09.china-leadership-6
     c: The work conference's plenary, 3:30 to 7:30 p.m. Yao Yilin 姚依林 on commerce and prices; Deng Zihui 邓子恢 on consolidating the collective economy.
-    n: '[[w.yang-shangkun-riji]], II, 165 (May 9, 1962; note 1: Deng Zihui); [[w.deng-xiaoping-nianpu-1904]], III, 1704 (May 9, 1962; afternoon; Deng at the plenary hearing Yao Yilin and Deng Zihui). The words: 下午3时半到7时半 (II, 165). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yao Yilin, Deng Zihui.'
+    n: '[[w.yang-shangkun-riji]], II, 165 (May 9, 1962; note 1: Deng Zihui); [[w.deng-xiaoping-nianpu-1904]], III, 1704 (May 9, 1962; afternoon; Deng at the plenary hearing Yao Yilin and Deng Zihui). The words: 下午3时半到7时半 (II, 165). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-05-09.china-leadership-6]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1701, 1704). Names: Yao Yilin, Deng Zihui.'
     src:
       c: 28a83b65
       rows:
@@ -1683,7 +1705,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives Djawoto, chairman of the Indonesian Journalists' Association and of the Indonesia–China Friendship Association, editor-in-chief of Antara 安塔拉通讯社.
     n: '[[w.chen-yi-nianpu]], 917. The words: 上午 (917). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:id, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-05-08T22:00Z
       - 1962-05-09T04:00Z
@@ -1816,8 +1838,10 @@ entries:
     place: peking
     thread: china-retreat-1962
     also: [china-famine]
+    follows:
+      - cal.1962-05-10.china-leadership
     c: Peking Hotel 北京饭店, 11:30 a.m. to 2 p.m. A meeting on grain; Yang Shangkun 杨尚昆 attends.
-    n: '[[w.yang-shangkun-riji]], II, 166 (May 10, 1962). The words: 11时半到2时 (II, 166). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 166 (May 10, 1962). The words: 11时半到2时 (II, 166). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-05-10.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 165–166, 166). Names: Yang Shangkun.'
     src:
       c: c6ff1517
       rows:
@@ -1831,8 +1855,11 @@ entries:
     place: peking
     thread: china-retreat-1962
     also: [china-liu]
+    follows:
+      - cal.1962-05-10.china-leadership
+      - cal.1962-05-10.china-leadership-4
     c: 'The Xilou 西楼, 3:30 to 7:30 p.m.{1} Liu Shaoqi''s 刘少奇 meeting of the regions on grain and streamlining.{2} By Yang''s notes: East China''s summer crop put at 11.03 billion jin; Zhou Enlai 周恩来: the difficulties not yet fully gauged, resolve short; an economic emergency; 20 million to go. Liu: not a fine situation, the difficulties underrated, not overrated; the retreat must be enough.{3}'
-    n: '[[w.yang-shangkun-riji]], II, 166–169 (May 10, 1962; note 1: the work notes, in 仿宋, 166–169); [[w.deng-xiaoping-nianpu-1904]], III, 1704 (May 10, 1962; afternoon; Deng at Liu''s meeting on grain and streamlining). The words: 下午3时半到7时半 (II, 166–169). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Liu Shaoqi, Zhou Enlai.'
+    n: '[[w.yang-shangkun-riji]], II, 166–169 (May 10, 1962; note 1: the work notes, in 仿宋, 166–169); [[w.deng-xiaoping-nianpu-1904]], III, 1704 (May 10, 1962; afternoon; Deng at Liu''s meeting on grain and streamlining). The words: 下午3时半到7时半 (II, 166–169). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-05-10.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 165–166, 166–169). The order: after [[cal.1962-05-10.china-leadership-4]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1701, 1704). Names: Liu Shaoqi, Zhou Enlai.'
     src:
       c: c9088ee7
       rows:
@@ -1881,12 +1908,13 @@ entries:
     when: May 10
     date: '1962-05-10'
     thread: laos
-    c: 'Commonwealth Relations Office to the Foreign Office: Peking believed to have let the Pathet Lao–Viet forces through a salient of Chinese territory to attack Muong Sing.'
-    n: '[[w.guan-vietnamese-communists-relations-with]], 224. Made public: 1997. To check: FO 371/166439, DF 1015/282, 10 May 1962, from the Commonwealth Relations Office to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 223 n.91).'
+    c: 'Commonwealth Relations Office to the Foreign Office: no evidence of Chinese participation in the Pathet Lao–Viet capture of Muong Sing and Nam Tha.'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 223 (the capture of Muong Sing, May 3, and of Nam Tha, May 6; "no evidence of Chinese participation", on which Guan''s note 91 is this dispatch). Made public: 1997. The line once had Peking believed to have let the Pathet Lao–Viet forces through a salient of Chinese territory: that is Guan''s sentence on 224, with note 92, SNIE 58-3-62 of May 9 ([[cal.1962-05-09.laos]]), and the SNIE as FRUS prints it has those words, with "no evidence that Chinese Communist troops participated" ([FRUS 1961–63, XXIV, doc. 350](https://history.state.gov/historicaldocuments/frus1961-63v24/d350), read). Check: the dispatch''s own words; it is not in hand, and Guan''s note 91 stands on the sentence about Chinese participation alone. To check: FO 371/166439, DF 1015/282, 10 May 1962, from the Commonwealth Relations Office to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 223 n.91).'
     src:
-      c: 21cf7c6e
+      c: 7978ff83
       rows:
-        - 'via x.1962-05-10.fo-166439-df-1015-282: ?'
+        - 'w.guan-vietnamese-communists-relations-with 223: all'
+        - 'via w.guan-vietnamese-communists-relations-with 223 n.91: all'
     tags: [polity:uk, vis:only:uk, ok:fields-place]
   - id: cal.1962-05-10.china-leadership-6
     when: May 10
@@ -2037,7 +2065,7 @@ entries:
     also: [berlin-and-vienna]
     c: 'The Presidium, the same session as defense, approves the reply note to the United States, Britain and France, on Gromyko''s note of May 5: West Berlin never part of the Federal Republic, its customs law not to be extended there; the note of Feb. 26 confirmed; the responsibility for the consequences of Bonn''s "provocative" acts on the three governments.'
     n: '[[w.prezidium-tsk-kpss-1954]], III, 279–82 (P 30/XII, dated May 11; doc. 248.0, the draft note, Gromyko''s note of May 5, the American note of Mar. 10 and the Soviet note to France of Feb. 26; no note of the item in vol. I). The session''s defense item (P 30/XXXIX, the same day): See [[cal.1962-05-11.soviet-union-3]]; Protocol 30''s sitting of May 9, [[cal.1962-05-09.berlin-and-vienna-2]]. Made public: 2008. Check: the sitting; vol. III''s notes file P 30/XII with the sitting of May 9 and give Malin''s heading for it as item XXXIII, the KGB''s note (III, 999–1000 nn.1–2; I, 554); the resolution bears the protocol''s date, May 11. Names: Gromyko.'
-    tags: [name:gromyko-andrei, polity:ussr, polity:us, polity:uk, polity:fr, polity:frg]
+    tags: [name:gromyko-andrei, polity:ussr, polity:us, polity:uk, polity:fr, polity:de]
   - id: cal.1962-05-11.vietnam-hanoi
     when: May 11
     date: '1962-05-11'
@@ -2069,7 +2097,7 @@ entries:
     follows:
       - cal.1962-05-11.china-leadership-6
     c: 'Zhou Enlai''s speech at the Central Work Conference on why the situation is still called very grave: the unbalance caused by "our subjective errors" will clear only by degrees, and the famine''s effects are not quickly turned.{1} Work well needs clear facts, great resolve, right methods;{2} to close so many factories, cut so many staff, no other regime in China could, only this one with its base in the masses;{3} "fear in the face of the task," no pride or carelessness.{4} He explains the streamlining plan by sector, policy limits and placing.{5} The conference decides to carry out the eight-character line and adjust by a wide margin, and broadly agrees with the Finance Group''s report that Zhou and Li Xiannian submitted; his main points go to delegates to take home.{6} He sends Li Fuchun to Mao at Hangzhou with the draft directive.{7} By Yang''s notes of the speech, from 3:30 p.m.: cutting 20 million is like moving a country; the Seven Thousand conference''s long-range targets cannot stand; the summer harvest is poor; imports are to be held within 700 million dollars; staff are to be cut by 10 to 10.7 million and the towns by 10 million, mostly within a year.{8}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 476–77 (May 11, 1962); [[w.macfarquhar-origins-of-the-cultural]], III, 204–05, 208 (Zhou on the move of 10 million workers, 20 million city people in two years; Zhou informs Mao and secures his agreement); [[w.macfarquhar-origins-of-the-cultural]], III, 282 (Zhou tells his colleagues that, except for a few regions, agricultural production in most of the country has stopped declining and taken an upward turn); [[w.yang-shangkun-riji]], II, 169–171 (May 11, 1962; the plenary, from 3:30 p.m.; by Yang''s notes: cutting 20 million like moving a country; the Seven Thousand conference''s long-range targets untenable; the summer harvest poor; imports held within 700 million dollars; workers down 10–10.7 million, town people 10 million); [[w.mao-zedong-zhuan]], V, ch. 69 n.47 (May 11: Zhou Enlai, repeating Liu Shaoqi''s estimate at the Seven Thousand Cadres Conference, that the hardest time is mostly past but is still a severe one, the adjustment to be long, in general the third five-year plan; Deng Xiaoping and Liu Shaoqi also speak). [[w.yang-shangkun-riji]], II, 169–171. Made public: 1997. The order: after [[cal.1962-05-11.china-leadership-6]], [[w.yang-shangkun-riji]], II, 169 (the plenary 10 a.m. to 1 p.m., then from 3:30 p.m. Zhou''s report). To check: the main points of the speech as sent to the delegates; [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 70 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 204 n.72a); [[w.enlai-zhou-enlai-xuanji-selected]], 2, 421 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 204 n.72b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 70 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.73a); [[w.enlai-zhou-enlai-xuanji-selected]], 2, 421–22 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.73b); [[w.enlai-zhou-enlai-xuanji-selected]], 2, 419–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.90); [[w.zedong-jianguo-yilai-mao-zedong]], 10, 94–96 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.92); Zhou Enlai, statement of May 11, 1962, to colleagues on agricultural production, in [[w.selected-works-of-zhou]], 417 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 282 n.118); Record of the Central Work Conference 中央工作会议记录, May 11, 1962 (Zhou Enlai''s speech) (cited by [[w.mao-zedong-zhuan]], V, ch. 69 n.47). See [[cal.1962-05-07.china-leadership]]. Names: Zhou Enlai, Li Xiannian, Li Fuchun, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 476–77 (May 11, 1962); [[w.macfarquhar-origins-of-the-cultural]], III, 204–05, 208 (Zhou on the move of 10 million workers, 20 million city people in two years; Zhou informs Mao and secures his agreement); [[w.macfarquhar-origins-of-the-cultural]], III, 282 (Zhou tells his colleagues that, except for a few regions, agricultural production in most of the country has stopped declining and taken an upward turn); [[w.yang-shangkun-riji]], II, 169–171 (May 11, 1962; the plenary, from 3:30 p.m.; by Yang''s notes: cutting 20 million like moving a country; the Seven Thousand conference''s long-range targets untenable; the summer harvest poor; imports held within 700 million dollars; workers down 10–10.7 million, town people 10 million); [[w.mao-zedong-zhuan]], V, ch. 69 n.47 (May 11: Zhou Enlai, repeating Liu Shaoqi''s estimate at the Seven Thousand Cadres Conference, that the hardest time is mostly past but is still a severe one, the adjustment to be long, in general the third five-year plan; Deng Xiaoping and Liu Shaoqi also speak). [[w.yang-shangkun-riji]], II, 169–171. Made public: [[w.selected-works-of-zhou]], 2, 419–22 (1989), cited by [[w.macfarquhar-origins-of-the-cultural]], III, 204–05 nn.72–73, 208 n.90. Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 70 (cited by III, 204 n.72a, 205 n.73a); [[w.zedong-jianguo-yilai-mao-zedong]], 10, 94–96 (1996; III, 208 n.92). The order: after [[cal.1962-05-11.china-leadership-6]], [[w.yang-shangkun-riji]], II, 169 (the plenary 10 a.m. to 1 p.m., then from 3:30 p.m. Zhou''s report). To check: the main points of the speech as sent to the delegates; [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 70 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 204 n.72a); [[w.enlai-zhou-enlai-xuanji-selected]], 2, 421 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 204 n.72b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 70 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.73a); [[w.enlai-zhou-enlai-xuanji-selected]], 2, 421–22 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.73b); [[w.enlai-zhou-enlai-xuanji-selected]], 2, 419–20 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.90); [[w.zedong-jianguo-yilai-mao-zedong]], 10, 94–96 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.92); Zhou Enlai, statement of May 11, 1962, to colleagues on agricultural production, in [[w.selected-works-of-zhou]], 417 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 282 n.118); Record of the Central Work Conference 中央工作会议记录, May 11, 1962 (Zhou Enlai''s speech) (cited by [[w.mao-zedong-zhuan]], V, ch. 69 n.47). See [[cal.1962-05-07.china-leadership]]. Names: Zhou Enlai, Li Xiannian, Li Fuchun, Mao Zedong. Check: the card [[w.enlai-zhou-enlai-xuanji-selected]] (Zhou Enlai xuanji, 2) is cited under To check for the pages MacFarquhar gives to the English Selected Works of Zhou Enlai, 2; whether the Chinese volume has the speech on the same pages.'
     src:
       c: ca8b2f59
       rows:
@@ -2096,7 +2124,7 @@ entries:
     follows:
       - cal.1962-05-11.china-leadership-3
     c: 'Liu Shaoqi to the work conference: every year since the Leap but one has ended with lower targets, the party has been leftist for years and should be rightist for a while;{1} sending the cities'' people to the countryside is harder than the Leap;{2} student riots are to be kept few and small, martial law and cut transport links if they come, and no shooting;{3} the most difficult period is past only in a few areas, not in the cities and industry.{4}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 204–05, 208; [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 555 (May 11, 1962; Liu''s closing talk: how stands the economic situation? a very difficult one, not a great one; the most difficult period has not passed in the cities and in industry; the main danger is still underestimating the difficulties; the town population is to be cut by more than twenty million, and the national economy adjusted at once; the talk is in his Selected Works as "What after all is the present economic situation?"); [[w.yang-shangkun-riji]], II, 171–172 (May 11, 1962; Liu sums up, the conference ends; by Yang''s notes: the targets lowered every year since 1958; the hardest time not past, save in places; trouble to be prepared for, martial law among the means; the heroes of adjustment above those of the Leap). Made public: 1996. The order: after [[cal.1962-05-11.china-leadership-3]], [[w.yang-shangkun-riji]], II, 169 (Liu sums up last, and the conference ends). To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 72–73 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 204 n.70); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 70–71 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.74a); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 446–47 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.74b); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 444–46, 445 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.89). Names: Liu Shaoqi. Check: the day; the book gives the four Standing Committee members'' speeches as the last day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 204–05, 208; [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 555 (May 11, 1962; Liu''s closing talk: how stands the economic situation? a very difficult one, not a great one; the most difficult period has not passed in the cities and in industry; the main danger is still underestimating the difficulties; the town population is to be cut by more than twenty million, and the national economy adjusted at once; the talk is in his Selected Works as "What after all is the present economic situation?"); [[w.yang-shangkun-riji]], II, 171–172 (May 11, 1962; Liu sums up, the conference ends; by Yang''s notes: the targets lowered every year since 1958; the hardest time not past, save in places; trouble to be prepared for, martial law among the means; the heroes of adjustment above those of the Leap). Made public: [[w.shaoqi-liu-shaoqi-xuanji-selected]], xia, 444–47 (1985; marking not seen; a shorter text, without the words on martial law, by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.74). Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 70–71, 72–73 (the fuller text; cited by III, 204 n.70, 205 n.74a). The order: after [[cal.1962-05-11.china-leadership-3]], [[w.yang-shangkun-riji]], II, 169 (Liu sums up last, and the conference ends). To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 72–73 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 204 n.70); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 70–71 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.74a); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 446–47 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.74b); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 444–46, 445 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.89). Names: Liu Shaoqi. Check: the day; the book gives the four Standing Committee members'' speeches as the last day.'
     src:
       c: 9fe67069
       rows:
@@ -2115,7 +2143,7 @@ entries:
     follows:
       - cal.1962-05-11.china-leadership
     c: 'Deng Xiaoping to the work conference: rehabilitation of those hit in 1959–60 is too slow;{1} perhaps 10 million cases need review, 400,000 so far in Henan;{2} he urges the Sichuan method, complete and en masse, with no stain on records.{3} He says those who fear the charge of rightism and hide problems are themselves rightist.{4} Two central tasks: 20 million fewer townspeople, and better work in the production teams.{5}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 207–08; [[w.yang-shangkun-riji]], II, 171 (May 11, 1962; by Yang''s notes: two centers, streamlining and the production team; rehabilitation to go faster; the county committees'' core to be built); [[w.deng-xiaoping-nianpu-1904]], III, 1704–1705 (May 11, 1962; afternoon; Deng''s speech: two central tasks, 20 million fewer townspeople and stronger production teams; rehabilitation below the county, the villages first, in one sweep, caps off, no tails, an admission we were wrong; leading cores of committees, the county above all, the danger lack of confidence; printed in *Deng Xiaoping wenxuan*, vol. 1, as "Ways to overcome the present difficulties"); [[w.yang-jisheng-mubei]], II, 917 n.146 (in his speech of May 11 Deng says that for the places that have rehabilitated, the number is known: 400,000 in Henan, and in fact more; in the whole country perhaps 10 million; the number was cut from his Selected Works); [[w.yang-jisheng-mubei]], II, 1121 n.21 (Deng at the May conference: one package settlement, all hats off); [[w.yang-jisheng-tiandi-fanfu]], I, 63 (Deng: Henan 400,000 and more; the nation perhaps 10 million, those affected tens of millions; the figure struck from the text in *Deng Xiaoping wenxuan*); [[w.deng-xiaoping-nianpu-1904]], III, 1704; [[w.chen-yun-nianpu-xiuding]], III, 133. Made public: 1997. The order: after [[cal.1962-05-11.china-leadership]], [[w.yang-shangkun-riji]], II, 169 ("由恩来同志报告，小平发言，少奇同志做了总结"). To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 75 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.86a); [[w.xiaoping-deng-xiaoping-wenxuan-1938]], 300 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.86b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 75 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.87a); [[w.xiaoping-deng-xiaoping-wenxuan-1938]], 301 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.87b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 63 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.91); Deng Xiaoping, "Ways to overcome the present difficulties" 《克服当前困难的办法》, this speech, in [[w.xiaoping-deng-xiaoping-wenxuan-1938]] (the nianpu''s vol. 1; cited by [[w.deng-xiaoping-nianpu-1904]], III, 1705). Names: Deng Xiaoping. Check: the day; the book has the four Standing Committee members speak on the last day.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 207–08; [[w.yang-shangkun-riji]], II, 171 (May 11, 1962; by Yang''s notes: two centers, streamlining and the production team; rehabilitation to go faster; the county committees'' core to be built); [[w.deng-xiaoping-nianpu-1904]], III, 1704–1705 (May 11, 1962; afternoon; Deng''s speech: two central tasks, 20 million fewer townspeople and stronger production teams; rehabilitation below the county, the villages first, in one sweep, caps off, no tails, an admission we were wrong; leading cores of committees, the county above all, the danger lack of confidence; printed in *Deng Xiaoping wenxuan*, vol. 1, as "Ways to overcome the present difficulties"); [[w.yang-jisheng-mubei]], II, 917 n.146 (in his speech of May 11 Deng says that for the places that have rehabilitated, the number is known: 400,000 in Henan, and in fact more; in the whole country perhaps 10 million; the number was cut from his Selected Works); [[w.yang-jisheng-mubei]], II, 1121 n.21 (Deng at the May conference: one package settlement, all hats off); [[w.yang-jisheng-tiandi-fanfu]], I, 63 (Deng: Henan 400,000 and more; the nation perhaps 10 million, those affected tens of millions; the figure struck from the text in *Deng Xiaoping wenxuan*); [[w.deng-xiaoping-nianpu-1904]], III, 1704; [[w.chen-yun-nianpu-xiuding]], III, 133. Made public: [[w.xiaoping-deng-xiaoping-wenxuan-1938]], 300–301 (1989; open by its catalogue record), the speech without the numbers; [[w.macfarquhar-origins-of-the-cultural]], III, 207 (1997), the numbers (10 million cases, 400,000 in Henan). Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 75, the numbers (cited by III, 207 nn.86a, 87a). The order: after [[cal.1962-05-11.china-leadership]], [[w.yang-shangkun-riji]], II, 169 ("由恩来同志报告，小平发言，少奇同志做了总结"). To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 75 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.86a); [[w.xiaoping-deng-xiaoping-wenxuan-1938]], 300 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.86b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 75 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.87a); [[w.xiaoping-deng-xiaoping-wenxuan-1938]], 301 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.87b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 63 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.91); Deng Xiaoping, "Ways to overcome the present difficulties" 《克服当前困难的办法》, this speech, in [[w.xiaoping-deng-xiaoping-wenxuan-1938]] (the nianpu''s vol. 1; cited by [[w.deng-xiaoping-nianpu-1904]], III, 1705). Names: Deng Xiaoping. Check: the day; the book has the four Standing Committee members speak on the last day.'
     src:
       c: 93a76a5b
       rows:
@@ -2157,7 +2185,7 @@ entries:
       c: a70d90f7
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 227: 1'
-    tags: [polity:prc, polity:italy, name:chen-yi]
+    tags: [polity:prc, polity:it, name:chen-yi]
     variants:
       - unit: '1'
         witness: w.chen-yi-nianpu
@@ -2174,7 +2202,7 @@ entries:
       c: b3785105
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 227: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-05-11.china-2
     when: May 11
     date: '1962-05-11'
@@ -2186,7 +2214,7 @@ entries:
       c: 19530eee
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 227–228: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-05-11.china-leadership-6
     when: May 11
     date: '1962-05-11'
@@ -2231,7 +2259,7 @@ entries:
     thread: china-retreat-1962
     also: [china-agriculture]
     c: 'Peking 北京. Zhu De 朱德, at the Central Work Conference''s 中共中央工作会议 plenary, on village work: the whole Party to be roused to develop farming, the economy''s base; though the order agriculture, light, heavy industry was long proclaimed, building followed heavy, light, agriculture, a road that does not go through, and must now be turned round; in the villages two legs, the main work and sidelines both; the peasants'' food, clothing, housing and travel cannot be met by grain shared out from the main work alone, but by household sidelines.'
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1837. Made public: 2016. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1837. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1837 (2016; copyright page seen: no 内部 mark). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Zhu De. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     tags: [polity:prc, name:zhu-de, vis:only:prc]
   - id: cal.1962-05-12.laos
     when: May 12
@@ -2328,7 +2356,7 @@ entries:
       c: 7988e5c7
       rows:
         - 'via x.1962-06-06.fo-166667-du-1022-5-sihanouk-conversation: ?'
-    tags: [polity:uk, polity:cambodia, name:macdonald-malcolm-john, name:norodom-sihanouk, name:souvanna-phouma, vis:only:uk+cambodia, ok:fields-place]
+    tags: [polity:uk, polity:kh, name:macdonald-malcolm-john, name:norodom-sihanouk, name:souvanna-phouma, vis:only:uk+kh, ok:fields-place]
   - id: cal.1962-05-13.opinion-5
     when: May 13
     date: '1962-05-13'
@@ -2378,8 +2406,10 @@ entries:
     time: 1962-05-13T13:00Z
     place: peking
     thread: china-center
+    follows:
+      - cal.1962-05-13.china-leadership
     c: At Liu Shaoqi's 刘少奇, 9 p.m. to midnight, on recent questions; Yang Shangkun 杨尚昆 there.
-    n: '[[w.yang-shangkun-riji]], II, 173 (May 13, 1962); [[w.zhu-de-nianpu-xinbian]], III, 1837 (May 13, 1962; Zhu De 朱德 at the meeting of the Politburo Standing Committee and the Secretariat 中共中央政治局常委和中央书记处会议 Liu Shaoqi 刘少奇 chairs, no hour given). The words: 晚间9时到12时 (II, 173). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Liu Shaoqi, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 173 (May 13, 1962); [[w.zhu-de-nianpu-xinbian]], III, 1837 (May 13, 1962; Zhu De 朱德 at the meeting of the Politburo Standing Committee and the Secretariat 中共中央政治局常委和中央书记处会议 Liu Shaoqi 刘少奇 chairs, no hour given). The words: 晚间9时到12时 (II, 173). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-05-13.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 173, its order on the page). Names: Liu Shaoqi, Yang Shangkun.'
     src:
       c: f39c81d2
       rows:
@@ -2466,8 +2496,10 @@ entries:
     date: '1962-05-14'
     thread: china-zhou
     also: [china-army]
+    follows:
+      - cal.1962-05-14.china-leadership
     c: 'Zhou Enlai signs the State Council''s order on summer conscription for 1962: to fill the army and ease the cities'' population, 190,000 men are to be drafted in the large and medium cities in June, July and August.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 477 (May 14, 1962). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 477 (May 14, 1962). The order: after [[cal.1962-05-14.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 477, its order on the page). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai]
   - id: cal.1962-05-14.china-leadership-3
     when: May 14
@@ -2745,7 +2777,7 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XVI, 288 n.1a: 1'
         - 'via w.jianguo-yilai-mao-zedong XVI, 288 n.1b: 1'
         - 'via w.jianguo-yilai-mao-zedong XVI, 289 n.2: 1'
-    tags: [polity:prc, polity:ussr, polity:poland, name:mao-zedong, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, polity:ussr, polity:pl, name:mao-zedong, name:zhou-enlai, vis:only:prc]
   - id: cal.1962-05-15.china-leadership-2
     when: May 15
     date: '1962-05-15'
@@ -2821,7 +2853,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives the trade union delegations of Algeria (the General Union of Algerian Workers, led by *Musitafa Wuyi Aihamaide* 穆斯塔法·乌伊·艾哈迈德), of Guinea (led by *Wula'er Ansuman* 乌拉尔·安苏曼), of Tanganyika (led by *Hasani Xinba Ka'erfanni* 哈萨尼·辛巴·卡尔范尼, of the mine workers), and *Baduonuo Rang Mali* 巴多诺·让·马利 of Dahomey's farm and forest workers.
     n: '[[w.chen-yi-nianpu]], 918. The words: 上午 (918). Names: Chen Yi.'
-    tags: [polity:prc, polity:algeria, polity:guinea, polity:tanzania, polity:dahomey, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:dz, polity:gn, polity:tz, polity:dy, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-05-14T22:00Z
       - 1962-05-15T04:00Z
@@ -3069,9 +3101,9 @@ entries:
     when: May 17
     date: '1962-05-17'
     thread: china-foreign
-    c: Chen Yi 陈毅 speaks at the national-day reception of *Tangsi* 唐斯, the Norwegian Ambassador.
+    c: Chen Yi 陈毅 speaks at the national-day reception of "Tangsi" 唐斯, the Norwegian Ambassador.
     n: '[[w.chen-yi-nianpu]], 918. The words: 晚上 (918). Names: Chen Yi.'
-    tags: [polity:prc, polity:norway, name:chen-yi]
+    tags: [polity:prc, polity:no, name:chen-yi]
     time_range:
       - 1962-05-17T11:00Z
       - 1962-05-17T14:00Z
@@ -3090,8 +3122,10 @@ entries:
     date: '1962-05-17'
     place: chengdu
     thread: china-leadership
+    follows:
+      - cal.1962-05-17.china-leadership-6
     c: Chengdu 成都. Zhu De 朱德 visits Du Fu's Thatched Cottage 杜甫草堂 and writes the poem "The Shrine of the Thatched Cottage of the Board of Works" 《工部草堂祠》.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1838. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1838. The order: after [[cal.1962-05-17.china-leadership-6]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1837, 1838). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
   - id: cal.1962-05-18.opinion
     when: May 18
@@ -3142,7 +3176,7 @@ entries:
       rows:
         - 'w.fursenko-one-hell-of-a 178–79: all'
         - 'via w.fursenko-one-hell-of-a 179 n.37: all'
-    tags: [name:castro-fidel, vis:only:ussr+cuba]
+    tags: [name:castro-fidel, vis:only:ussr+cu]
     time_range:
       - 1962-05-18T14:00Z
       - 1962-05-18T22:00Z
@@ -3183,21 +3217,25 @@ entries:
     date: '1962-05-18'
     thread: china-zhou-foreign
     also: [china-foreign, china-economy]
+    follows:
+      - cal.1962-05-18.china-leadership-2
     c: 'Zhou Enlai''s comment on the talks on economic aid to Mongolia: eight principles, among them to do what strength allows and take on nothing uncertain. He asks Li Xiannian, Wang Guangwei and Gu Mu to report on the talks at the Finance Group''s meeting of May 19.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 478 (May 18, 1962). Made public: 1997. Names: Zhou Enlai, Li Xiannian, Wang Guangwei, Gu Mu.'
-    tags: [polity:prc, polity:mongolia, name:zhou-enlai, name:li-xiannian, vis:only:prc, name:gu-mu, name:wang-guangwei]
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 478 (May 18, 1962). Made public: 1997. The order: after [[cal.1962-05-18.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 478, its order on the page). Names: Zhou Enlai, Li Xiannian, Wang Guangwei, Gu Mu.'
+    tags: [polity:prc, polity:mn, name:zhou-enlai, name:li-xiannian, vis:only:prc, name:gu-mu, name:wang-guangwei]
   - id: cal.1962-05-18.china-leadership-4
     when: May 18
     date: '1962-05-18'
     thread: china-foreign
+    follows:
+      - cal.1962-05-18.china-leadership-7
     c: 'Chen Yi, Vice-Premier, with a Swiss National Council member: Switzerland keeps its political and military neutrality, which does no harm to the socialist camp. On the Sino-Soviet differences he says that, as Confucius said, brothers quarrel at home but together resist insult from outside. China has its independent views and the Soviet Union has its own; neither can force them on the other.'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 228 (May 18, 1962); [[w.chen-yi-nianpu]], 918 (May 18, 1962, morning; 福雷耳·阿曼特; lunch after). Made public: 2001. Names: Chen Yi. Check: the councillor is 福雷耳·阿曼特 in the book (the Latin form not recovered). Whether the talk was reported then.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 228 (May 18, 1962); [[w.chen-yi-nianpu]], 918 (May 18, 1962, morning; 福雷耳·阿曼特; lunch after). Made public: [[w.chen-yi-nianpu]], 918 (1995; copyright page seen: no 内部 mark). The order: after [[cal.1962-05-18.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 918, its order on the page). Names: Chen Yi. Check: the councillor is 福雷耳·阿曼特 in the book (the Latin form not recovered). Whether the talk was reported then.'
     src:
       c: 6e877577
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 228: all'
         - 'w.chen-yi-nianpu 918: ?'
-    tags: [polity:prc, polity:switzerland, polity:ussr, vis:only:prc+switzerland, name:chen-yi]
+    tags: [polity:prc, polity:ch, polity:ussr, vis:only:prc+ch, name:chen-yi]
     time_range:
       - 1962-05-17T22:00Z
       - 1962-05-18T04:00Z
@@ -3242,7 +3280,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives the trade union delegations of Cuba (the sugar workers, led by *Gangsaleisi Malini'ao* 冈萨雷斯·马里尼奥), Ghana, Mali, Cameroon and Togo, and *Musitafa Ti'amu* 穆斯塔法·提阿姆 of Senegal.
     n: '[[w.chen-yi-nianpu]], 918. The words: 上午 (918). Names: Chen Yi.'
-    tags: [polity:prc, polity:cuba, polity:ghana, polity:mali, polity:cameroon, polity:senegal, polity:togo, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:cu, polity:gh, polity:ml, polity:cm, polity:sn, polity:tg, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-05-17T22:00Z
       - 1962-05-18T04:00Z
@@ -3255,7 +3293,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives "Gangtian Chunfu" 冈田春夫, Socialist member of the Diet, and Miyazaki Seimin and "Changguchuan Minsan" 长谷川敏三 of the Japan–China Friendship Association.
     n: '[[w.chen-yi-nianpu]], 918. The words: 下午 (918). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-05-18T04:00Z
       - 1962-05-18T10:00Z
@@ -3280,7 +3318,7 @@ entries:
     place: chengdu
     thread: china-retreat-1962
     c: Chengdu 成都. Zhu De 朱德 hears the heads of the Sichuan planning commission 四川省计划委员会 and labor bureau 劳动局 on streamlining the organs and sending cadres down.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1838. Made public: 2016. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1838. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1838 (2016; copyright page seen: no 内部 mark). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Zhu De. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     tags: [polity:prc, name:zhu-de, vis:only:prc]
   - id: cal.1962-05-19.democratic-party
     when: May 19
@@ -3332,7 +3370,7 @@ entries:
       c: cb48c755
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 228: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-05-19.china-2
     when: May 19
     date: '1962-05-19'
@@ -3381,9 +3419,9 @@ entries:
     when: May 19
     date: '1962-05-19'
     thread: china-foreign
-    c: Chen Yi 陈毅 receives *Lubiyuenuo* 鲁比约诺, a senior Indonesian Foreign Ministry official, and the doctors 胡永良 and *Situ Meisheng* 司徒眉生, who brought the Chinese medical team to Peking 北京; gives them Mao's 毛泽东 greetings to Sukarno, and replies of Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and his own to the President on his health.
+    c: Chen Yi 陈毅 receives "Lubiyuenuo" 鲁比约诺, a senior Indonesian Foreign Ministry official, and the doctors Hu Yongliang 胡永良 and Situ Meisheng 司徒眉生, who brought the Chinese medical team to Peking 北京; gives them Mao's 毛泽东 greetings to Sukarno, and replies of Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and his own to the President on his health.
     n: '[[w.chen-yi-nianpu]], 918. The words: 中午 (918). Made public: 1995. Names: Chen Yi, Mao Zedong, Sukarno, Liu Shaoqi, Zhou Enlai.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, name:mao-zedong, name:sukarno, name:liu-shaoqi, name:zhou-enlai, ok:fields-place, vis:only:prc+indonesia]
+    tags: [polity:prc, polity:id, name:chen-yi, name:mao-zedong, name:sukarno, name:liu-shaoqi, name:zhou-enlai, ok:fields-place, vis:only:prc+id]
     time_range:
       - 1962-05-19T04:00Z
       - 1962-05-19T06:00Z
@@ -3456,7 +3494,7 @@ entries:
       c: b5ef878a
       rows:
         - 'w.zhou-enlai-waijiao-huodong 330–31: all'
-    tags: [polity:prc, polity:finland, name:zhou-enlai]
+    tags: [polity:prc, polity:fi, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1962-05-20.china-leadership-2
     when: May 20
@@ -3471,7 +3509,7 @@ entries:
       c: cfe56744
       rows:
         - 'w.zhou-enlai-waijiao-huodong 331: all'
-    tags: [polity:prc, polity:afghanistan, name:zhou-enlai]
+    tags: [polity:prc, polity:af, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1962-05-20.china-leadership-3
     when: May 20–23
@@ -3508,16 +3546,22 @@ entries:
       - chengdu
       - xichang
     thread: china-leadership
+    follows:
+      - cal.1962-05-20.china-leadership-4
+      - cal.1962-05-20.china-leadership-5
     c: Zhu De 朱德 flies to Xichang 西昌, Sichuan 四川.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1839. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1839. The order: after [[cal.1962-05-20.china-leadership-4]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1838, 1839). The order: after [[cal.1962-05-20.china-leadership-5]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1838–1839, 1839). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
   - id: cal.1962-05-20.china-leadership-7
     when: May 20
     date: '1962-05-20'
     place: xichang
     thread: china-economy
+    follows:
+      - cal.1962-05-20.china-leadership-4
+      - cal.1962-05-20.china-leadership-5
     c: 'Xichang 西昌. Zhu De 朱德 hears the heads of the Xichang prefectural committee 中共西昌地委 and of its construction, industry, and finance and trade departments. In his notebook: the prefecture has much land and few people, rich in farming, forest, herds, sidelines, fish and minerals, with great promise; gold, silver, copper, iron, nickel, aluminum and other ores all to be mined.'
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1839. Made public: 2016. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1839. Made public: 2016. The order: after [[cal.1962-05-20.china-leadership-4]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1838, 1839). The order: after [[cal.1962-05-20.china-leadership-5]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1838–1839, 1839). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, vis:only:prc]
   - id: cal.1962-05-21.soviet-union
     when: May 21
@@ -3630,7 +3674,7 @@ entries:
     thread: china-foreign
     c: James Mercer, Ghana's new Ambassador, calls on Chen Yi 陈毅 on the presentation of his credentials.
     n: '[[w.chen-yi-nianpu]], 918. The words: 上午 (918). Names: Chen Yi.'
-    tags: [polity:prc, polity:ghana, name:chen-yi]
+    tags: [polity:prc, polity:gh, name:chen-yi]
     time_range:
       - 1962-05-20T22:00Z
       - 1962-05-21T04:00Z
@@ -3649,8 +3693,10 @@ entries:
     date: '1962-05-21'
     place: xichang
     thread: china-agriculture
+    follows:
+      - cal.1962-05-21.china-leadership-6
     c: Xichang 西昌. Zhu De 朱德 inspects the seventh production team of the Minquan brigade 民权大队 of the Haibin commune 海滨公社.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1840. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1840. The order: after [[cal.1962-05-21.china-leadership-6]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1839–1840, 1840). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
   - id: cal.1962-05-21.china-leadership-8
     when: May 21
@@ -3735,7 +3781,7 @@ entries:
       c: 0a77d3cd
       rows:
         - 'w.zhou-enlai-waijiao-huodong 331: all'
-    tags: [polity:prc, polity:morocco, name:zhou-enlai]
+    tags: [polity:prc, polity:ma, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1962-05-22.china-leadership-2
     when: May 22
@@ -3750,7 +3796,7 @@ entries:
       c: a9793944
       rows:
         - 'w.zhou-enlai-waijiao-huodong 331: all'
-    tags: [polity:prc, polity:syria, name:zhou-enlai]
+    tags: [polity:prc, polity:sy, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1962-05-22.china-leadership-3
     when: May 22
@@ -3810,8 +3856,10 @@ entries:
     date: '1962-05-22'
     place: peking
     thread: china-zhou
+    follows:
+      - cal.1962-05-22.china-leadership-6
     c: Chen Yi 陈毅 and Zhou Enlai 周恩来 at the Chinese Film Workers' Association's 中国电影工作者协会 Hundred Flowers awards for 1960–61 in the auditorium of the CPPCC 政协礼堂, and the film workers' evening; they receive the winners.
-    n: '[[w.chen-yi-nianpu]], 919. The words: 晚上 (919). Names: Chen Yi, Zhou Enlai.'
+    n: '[[w.chen-yi-nianpu]], 919. The words: 晚上 (919). The order: after [[cal.1962-05-22.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 919, its order on the page). Names: Chen Yi, Zhou Enlai.'
     tags: [polity:prc, name:chen-yi, name:zhou-enlai]
     time_range:
       - 1962-05-22T11:00Z
@@ -3862,13 +3910,17 @@ entries:
       - xichang
       - kunming
     thread: china-leadership
+    follows:
+      - cal.1962-05-22.china-leadership-10
+      - cal.1962-05-22.china-leadership-9
     c: Zhu De 朱德 flies to Kunming 昆明, Yunnan 云南省.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1840. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1840. The order: after [[cal.1962-05-22.china-leadership-10]] and [[cal.1962-05-22.china-leadership-9]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1840, its order on the page). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
   - id: cal.1962-05-23.immigration
     when: May 23
     date: '1962-05-23'
     time: 1962-05-23T20:00Z
+    place: hong-kong
     thread: immigration
     also: [china]
     part_of: cal.1962-05-23.press-and-broadcasting
@@ -3958,7 +4010,7 @@ entries:
       c: 55dea595
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 228: all'
-    tags: [polity:prc, polity:sudan]
+    tags: [polity:prc, polity:sd]
   - id: cal.1962-05-23.china-leadership-3
     when: May 23
     date: '1962-05-23'
@@ -3979,8 +4031,10 @@ entries:
     when: May 23
     date: '1962-05-23'
     thread: china-center
+    follows:
+      - cal.1962-05-23.china-leadership-3
     c: Yang Shangkun 杨尚昆 with Tian Jiaying 田家英 by telephone; the result passed to Xu Ming 许明 of the Premier's office, for Zhou Enlai 周恩来.
-    n: '[[w.yang-shangkun-riji]], II, 175 (May 23, 1962; note 4: Xu Ming). The words: 上午 (II, 175). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Tian Jiaying, Xu Ming, Zhou Enlai.'
+    n: '[[w.yang-shangkun-riji]], II, 175 (May 23, 1962; note 4: Xu Ming). The words: 上午 (II, 175). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-05-23.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 175, its order in the item). Names: Yang Shangkun, Tian Jiaying, Xu Ming, Zhou Enlai.'
     src:
       c: fa5b7bdb
       rows:
@@ -4023,7 +4077,7 @@ entries:
     also: [china-economy]
     c: Chen Yi 陈毅 receives the Sudanese trade and cotton delegation led by *Saiyide Mansu'er Mahagubu* 赛义德·曼苏尔·马哈古卜 of the Ministry of Commerce, Industry and Supply.
     n: '[[w.chen-yi-nianpu]], 919. See [[cal.1962-05-23.china]]. The words: 上午 (919). Names: Chen Yi.'
-    tags: [polity:prc, polity:sudan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:sd, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-05-22T22:00Z
       - 1962-05-23T04:00Z
@@ -4173,7 +4227,7 @@ entries:
     date: '1962-05-24'
     thread: china-famine
     c: 'Deng Zihui, director of the Central Committee''s Rural Work Department, reports to the Center and Mao on problems in the communes: low attendance and efficiency, egalitarianism, cadre privileges; individual operation, in some form, is practised by 20 percent of peasant households, 60 percent in some xian.{1} He asks that the land-reform settlement be the baseline for returning property, a law holding the rural settlement for thirty years, and a national grain procurement target of 35 million tons for three to five years.{2}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 226–29, 231–32. Made public: 1997. To check: [[w.nongye-jitihua-zhongyao-wenjian]], 567–76 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 227 n.79a); [[w.nongye-jitihua-zhongyao-wenjian]], 567 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 227 n.81a); [[w.nongye-jitihua-zhongyao-wenjian]], 567–69 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 228 n.82a); [[w.nongye-jitihua-zhongyao-wenjian]], 574–75 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 231 n.91a). Names: Mao Zedong, Deng Zihui.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 226–29, 231–32. Made public: [[w.macfarquhar-origins-of-the-cultural]], III, 226–29, 231–32 (1997). Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]], xia, 567–76 (1981; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 227 n.79). To check: [[w.nongye-jitihua-zhongyao-wenjian]], 567–76 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 227 n.79a); [[w.nongye-jitihua-zhongyao-wenjian]], 567 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 227 n.81a); [[w.nongye-jitihua-zhongyao-wenjian]], 567–69 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 228 n.82a); [[w.nongye-jitihua-zhongyao-wenjian]], 574–75 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 231 n.91a). Names: Mao Zedong, Deng Zihui.'
     src:
       c: 4580fd58
       rows:
@@ -4282,7 +4336,7 @@ entries:
     place: kunming
     thread: china-economy
     c: Kunming 昆明. Zhu De 朱德 hears the heads of the Yunnan foreign trade bureau 云南省外贸局 and the commerce department 商业厅 on foreign trade and the markets.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1840. Made public: 2016. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1840. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1840 (2016; copyright page seen: no 内部 mark). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Zhu De. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     tags: [polity:prc, name:zhu-de, vis:only:prc]
   - id: cal.1962-05-24.china-leadership-10
     when: May 24
@@ -4297,8 +4351,10 @@ entries:
     date: '1962-05-24'
     place: kunming
     thread: china-leadership
+    follows:
+      - cal.1962-05-24.china-leadership-9
     c: 'Kunming 昆明. Zhu De 朱德 visits the Black Dragon Pool park 黑龙潭公园 at the foot of Longquan Hill 龙泉山 in the northern suburbs and writes the poem "Revisiting the Black Dragon Pool" 《重游黑龙潭》, recalling his quarters in its old temple at the Double Ninth restoration 重阳光复 (the nianpu''s note: the Yunnan rising 云南起义 of Oct. 30, 1911, led by Cai E 蔡锷 and others in answer to the Wuchang 武昌 rising, in which Zhu De took part, his troops quartered in the park''s temple).'
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1840. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1840. The order: after [[cal.1962-05-24.china-leadership-9]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1840, its order on the page). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
   - id: cal.1962-05-25.legislatures-md
     when: May 25–31
@@ -4397,9 +4453,9 @@ entries:
     date: '1962-05-25'
     thread: china-foreign
     also: [laos]
-    c: Chen Yi 陈毅 receives, and gives an informal lunch for, *Fang Fengsawan* 方·丰萨万, adviser to the Royal Laotian government, and *Zhanbao* 占保, governor of 川塘 province.
+    c: Chen Yi 陈毅 receives, and gives an informal lunch for, *Fang Fengsawan* 方·丰萨万, adviser to the Royal Laotian government, and "Zhanbao" 占保, governor of 川塘 province.
     n: '[[w.chen-yi-nianpu]], 919. The words: 下午 (919). Names: Chen Yi.'
-    tags: [polity:prc, polity:laos, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:la, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-05-25T04:00Z
       - 1962-05-25T10:00Z
@@ -4410,9 +4466,11 @@ entries:
     date: '1962-05-25'
     thread: china-foreign
     also: [japan]
+    follows:
+      - cal.1962-05-25.china-leadership-4
     c: Chen Yi 陈毅 receives the delegation of the Japanese metal workers' joint struggle council led by "Jitian Ming" 吉田明 of the National Metal Workers' Union.
-    n: '[[w.chen-yi-nianpu]], 919. The words: 下午 (919). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 919. The words: 下午 (919). The order: after [[cal.1962-05-25.china-leadership-4]], the printed order alone ([[w.chen-yi-nianpu]], 919, its order on the page). Names: Chen Yi.'
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-05-25T04:00Z
       - 1962-05-25T10:00Z
@@ -4433,7 +4491,7 @@ entries:
     thread: laos
     c: Paris. Souvanna Phouma, there when Nam Tha fell, announces he is ready to go back to Laos for new negotiations.
     n: '[[w.guan-vietnamese-communists-relations-with]], 225. Names: Souvanna Phouma.'
-    tags: [polity:laos, name:souvanna-phouma]
+    tags: [polity:la, name:souvanna-phouma]
   - id: cal.1962-05-25.china-leadership-6
     when: May 25
     date: '1962-05-25'
@@ -4493,7 +4551,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 cables Naim, Afghanistan's Deputy Prime Minister and Foreign Minister, on the Afghan national day.
     n: '[[w.chen-yi-nianpu]], 919. Names: Chen Yi, Naim.'
-    tags: [polity:prc, polity:afghanistan, name:chen-yi, name:naim-sardar-mohammad]
+    tags: [polity:prc, polity:af, name:chen-yi, name:naim-sardar-mohammad]
   - id: cal.1962-05-26.china-leadership-5
     when: May 26
     date: '1962-05-26'
@@ -4574,7 +4632,7 @@ entries:
     date: '1962-05-27'
     thread: china-retreat-1962
     c: The Center and the State Council 中共中央、國務院 issue the "Decision on further streamlining staff and reducing the urban population" 〈關於進一步精簡職工和減少城鎮人口的決定〉, pressing the sending of townspeople to the villages.
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 369; [[w.chen-yun-nianpu-xiuding]], III, 133 (the decision: the nation''s workers and staff to be cut by a further 10.56 to 10.72 million from the end of last year, the town population by 20 million). Made public: 2016.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 369; [[w.chen-yun-nianpu-xiuding]], III, 133 (the decision: the nation''s workers and staff to be cut by a further 10.56 to 10.72 million from the end of last year, the town population by 20 million). Made public: [[w.chen-yun-nianpu-xiuding]], III, 133 (2015; copyright page seen: no 内部 mark). Printed for internal circulation: the decision as the Center and the State Council issued it, May 27, 1962. To check: [[w.chen-yun-nianpu-1905]] (the 2000 first edition). Check: whether the 2000 first edition of the Chen Yun nianpu prints it; if so, Made public: [[w.chen-yun-nianpu-1905]] (2000; marking not seen).'
     src:
       c: 41a961b4
       rows:
@@ -4588,7 +4646,7 @@ entries:
     place: kunming
     thread: china-leadership
     c: Kunming 昆明. Zhu De 朱德 hears the heads of the Yunnan supply and marketing cooperatives 云南省供销社.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1841. Made public: 2016. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1841. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1841 (2016; copyright page seen: no 内部 mark). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Zhu De. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     tags: [polity:prc, name:zhu-de, vis:only:prc]
   - id: cal.1962-05-28.economy
     when: May 28
@@ -4643,7 +4701,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 331: all'
         - 'w.chen-yi-nianpu 919: ?'
-    tags: [polity:prc, polity:afghanistan, name:zhou-enlai]
+    tags: [polity:prc, polity:af, name:zhou-enlai]
     time_range:
       - 1962-05-28T09:00Z
       - 1962-05-28T11:00Z
@@ -4660,7 +4718,7 @@ entries:
       c: 2d5b25a4
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 229: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-05-28.china-leadership-3
     when: May 28
     date: '1962-05-28'
@@ -4879,7 +4937,7 @@ entries:
       rows:
         - 'w.fursenko-one-hell-of-a 186–87: all'
         - 'via w.fursenko-one-hell-of-a 186 n.9: all'
-    tags: [name:castro-raul, name:castro-fidel, vis:only:ussr+cuba, name:rashidov]
+    tags: [name:castro-raul, name:castro-fidel, vis:only:ussr+cu, name:rashidov]
     time_range:
       - 1962-05-29T14:00Z
       - 1962-05-29T22:00Z
@@ -4916,7 +4974,7 @@ entries:
       c: 1fae4b7e
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 229: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-05-29.china-leadership-2
     when: May 29
     date: '1962-05-29'
@@ -4956,7 +5014,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives the Japanese press, broadcasting and publishing delegation led by "Motian Chunyan" 末田春彦.
     n: '[[w.chen-yi-nianpu]], 919. The words: 下午 (919). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1962-05-29T04:00Z
       - 1962-05-29T10:00Z
@@ -4984,7 +5042,7 @@ entries:
       c: 2d4a6691
       rows:
         - 'via x.1962-05-29.radio-laotian-kingdom-fe-958: ?'
-    tags: [polity:laos, name:souvanna-phouma, name:souphanouvong, name:boun-oum-na-champassak, ok:fields-place]
+    tags: [polity:la, name:souvanna-phouma, name:souphanouvong, name:boun-oum-na-champassak, ok:fields-place]
   - id: cal.1962-05-30.opinion
     when: May 30
     date: '1962-05-30'
@@ -5194,7 +5252,7 @@ entries:
       c: '76676765'
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 229: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1962-05-30.china-leadership-2
     when: May 30
     date: '1962-05-30'
@@ -5231,8 +5289,9 @@ entries:
     thread: china-center
     follows:
       - cal.1962-05-30.china-leadership-3
+      - cal.1962-05-30.china-leadership-2
     c: Hu Jianqing 胡剑青 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 177 (May 30, 1962). The words: 后又约胡剑青来谈 (II, 177). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Hu Jianqing, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 177 (May 30, 1962). The words: 后又约胡剑青来谈 (II, 177). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-05-30.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 177, its order on the page). Names: Hu Jianqing, Yang Shangkun.'
     src:
       c: f433b2ce
       rows:
@@ -5242,8 +5301,10 @@ entries:
     when: May 30
     date: '1962-05-30'
     thread: china-center
+    follows:
+      - cal.1962-05-30.china-leadership-4
     c: Kong Yuan 孔原 with Yang Shangkun 杨尚昆, to midnight.
-    n: '[[w.yang-shangkun-riji]], II, 177 (May 30, 1962). The words: 晚间……到12时 (II, 177). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Kong Yuan, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 177 (May 30, 1962). The words: 晚间……到12时 (II, 177). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1962-05-30.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 177, its order on the page). Names: Kong Yuan, Yang Shangkun.'
     src:
       c: 8df651cd
       rows:
@@ -5338,6 +5399,7 @@ entries:
   - id: cal.1962-05.governors
     when: May
     date: 1962-05
+    place: new-york-state
     thread: governors
     also: [democratic-party]
     c: New York. Wagner, hoping for the Senate in 1964, takes himself out of the race for governor.
@@ -5524,6 +5586,7 @@ entries:
   - id: cal.1962-05.elections-1964
     when: May, on a trip through the West
     date: 1962-05
+    place: colorado
     thread: elections-1964
     c: 'Colorado. Rockefeller to the State''s Republican women: atomic weapons have ensured democracy''s survival against the numbers of China, "which otherwise would have given the balance of power to the Soviet bloc. Let us not fear to use this reserve force of power if necessary."'
     n: '[[w.smith-on-his-own-terms]], 373. To check: *New York Mirror*, May 13, 1962 (cited by [[w.smith-on-his-own-terms]], 373). Check: the day and the place. Names: Rockefeller.'
@@ -5585,7 +5648,7 @@ entries:
     thread: laos
     c: 'McNamara urges Prime Minister Sarit to raise an airborne regiment, a reserve to be moved quickly, as Lemnitzer advised. Sarit agrees if the United States furnishes the equipment and the money; McNamara: the Thais can pay for it themselves. No agreement.'
     n: '[[w.poole-joint-chiefs-of-staff]], 135 & n.49 (no day; on the same visit). Check: the day. To check: "Visit to SEA by the Secretary of Defense, 8–11 May 1962," JMF 9150/5420 (14 May 62) sec. 1 (cited by [[w.poole-joint-chiefs-of-staff]], 135 n.49). See [[cal.1962-05.laos-2]]. Names: McNamara, Sarit, Lemnitzer.'
-    tags: [name:mcnamara-robert-s, name:sarit-thanarat, name:lemnitzer-lyman-l, polity:thailand]
+    tags: [name:mcnamara-robert-s, name:sarit-thanarat, name:lemnitzer-lyman-l, polity:th]
   - id: cal.1962-05.berlin-and-vienna
     when: May, after the 5th
     date: 1962-05
@@ -5636,7 +5699,7 @@ entries:
     date: 1962-05
     thread: china-zhou
     c: 'Zhou Enlai, in May or June, asks Yang Shangkun to telephone Tian Jiaying in Shanghai: whether the private part of the rural economy might be loosened. Tian, Mao''s secretary, had made a country survey in Hunan on Mao''s word and then reported to Mao at Shanghai.{1}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 481 (May–June, 1962); [[w.macfarquhar-origins-of-the-cultural]], III, 265 (Yang Shangkun telephones Tian in Shanghai: Zhou wants to know whether the portion of private land may be enlarged somewhat; Tian agrees at once, without consulting Mao); [[w.jian-zhou-enlai]], 467 (Zhou asks Tian whether more room might be given to private endeavor in the countryside). Made public: 1997. Check: the day. Check: the book reads the question as of private plots rather than baochan daohu, and says its source (Tian''s biography) states that Tian did not seek Mao''s opinion (III, 265 n.19). To check: [[w.bian-mao-zedong-he-tade]], 66 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 265 n.19); [[w.chen-yun-nianpu-1905]], III, 119 (cited by [[w.jian-zhou-enlai]], 467 n.4); [[w.bian-mao-zedong-he-tade-1996]], 91 (cited by [[w.jian-zhou-enlai]], 467 n.5b). Names: Zhou Enlai, Yang Shangkun, Tian Jiaying, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 481 (May–June, 1962); [[w.macfarquhar-origins-of-the-cultural]], III, 265 (Yang Shangkun telephones Tian in Shanghai: Zhou wants to know whether the portion of private land may be enlarged somewhat; Tian agrees at once, without consulting Mao); [[w.jian-zhou-enlai]], 467 (Zhou asks Tian whether more room might be given to private endeavor in the countryside). Made public: [[w.bian-mao-zedong-he-tade]], 66 (1989; marking not seen; the second edition of 1990 is open), cited by [[w.macfarquhar-origins-of-the-cultural]], III, 265 n.19. Check: the day. Check: the book reads the question as of private plots rather than baochan daohu, and says its source (Tian''s biography) states that Tian did not seek Mao''s opinion (III, 265 n.19). To check: [[w.bian-mao-zedong-he-tade]], 66 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 265 n.19); [[w.chen-yun-nianpu-1905]], III, 119 (cited by [[w.jian-zhou-enlai]], 467 n.4); [[w.bian-mao-zedong-he-tade-1996]], 91 (cited by [[w.jian-zhou-enlai]], 467 n.5b). Names: Zhou Enlai, Yang Shangkun, Tian Jiaying, Mao Zedong.'
     src:
       c: 8dd52eb6
       rows:
@@ -5685,7 +5748,7 @@ entries:
     thread: china-retreat-1962
     also: [china-agriculture]
     c: 'Qian Rangneng, a propaganda official of Taihu xian, southwest Anhui, writes to Mao: the responsibility field system, a peasant creation, has lifted the poorest area''s 1961 grain output 81 percent, oil crops 750 percent and cotton 1,100 percent over 1960;{1} he says 80 to 90 percent of peasants support it, not 70 percent neutral as the Anhui decision claims, and invites Mao to send someone to Anhui.{2}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 218–20. Made public: 1997. To check: [[w.nongye-jitihua-zhongyao-wenjian]], 599–608 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 218 n.49a); [[w.baochan-daohu-ziliao-xuan]], 4, 317 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 218 n.49b); [[w.nongye-jitihua-zhongyao-wenjian]], 599 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 218 n.49c); [[w.nongye-jitihua-zhongyao-wenjian]], 599–608 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 219 n.50); [[w.nongye-jitihua-zhongyao-wenjian]], 599–600 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 219 n.51); [[w.nongye-jitihua-zhongyao-wenjian]], 607–8 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 220 n.56). Names: Mao Zedong. Check: the day; one source dates the letter May 1962, another leaves it undated.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 218–20. Made public: [[w.jin-1949-1989-niande-zhongguo]], 490–92 (1989; copyright page read: open), which quotes the letter at length by [[w.macfarquhar-origins-of-the-cultural]], III, 220 n.57. Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]], xia, 599–608 (1981; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 218 n.49a). To check: [[w.nongye-jitihua-zhongyao-wenjian]], 599–608 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 218 n.49a); [[w.baochan-daohu-ziliao-xuan]], 4, 317 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 218 n.49b); [[w.nongye-jitihua-zhongyao-wenjian]], 599 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 218 n.49c); [[w.nongye-jitihua-zhongyao-wenjian]], 599–608 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 219 n.50); [[w.nongye-jitihua-zhongyao-wenjian]], 599–600 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 219 n.51); [[w.nongye-jitihua-zhongyao-wenjian]], 607–8 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 220 n.56); [[w.jin-1949-1989-niande-zhongguo]], 490–92 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 220 n.57). Names: Mao Zedong. Check: the day; one source dates the letter May 1962, another leaves it undated. Check: whether Cong Jin''s pp. 490–92 quote the letter; if not, Made public: [[w.macfarquhar-origins-of-the-cultural]], III, 218–20 (1997).'
     src:
       c: ba0e7c97
       rows:
@@ -5700,9 +5763,10 @@ entries:
   - id: cal.1962-05.china-2
     when: May
     date: 1962-05
+    place: henan
     thread: china
     c: Henan, short of food, lends early autumn-harvest land for sweet potatoes with the agreement of the Central-South Bureau; the demand spreads to every area, and the provincial committee limits lent land with private plots to 15 to 20 percent of arable land and the loan to three to five years, then to a flat five.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 224–25. Made public: 1997. To check: [[w.nongye-jitihua-zhongyao-wenjian]], 596–97, 598 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 225 n.71). Check: the days.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 224–25. Made public: [[w.macfarquhar-origins-of-the-cultural]], III, 224–25 (1997). Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]], xia, 596–97, 598 (1981; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 225 n.71). To check: [[w.nongye-jitihua-zhongyao-wenjian]], 596–97, 598 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 225 n.71). Check: the days.'
     src:
       c: 7134cad0
       rows:
@@ -5732,7 +5796,7 @@ entries:
       c: 8a8ce61d
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 229–230: all'
-    tags: [polity:prc, polity:india, polity:pakistan]
+    tags: [polity:prc, polity:in, polity:pk]
   - id: cal.1962-05.china-leadership-6
     when: May–June
     date: 1962-05
@@ -5777,7 +5841,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.13b: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.13c: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 299 n.13d: all'
-    tags: [polity:prc, polity:india, name:nehru-jawaharlal]
+    tags: [polity:prc, polity:in, name:nehru-jawaharlal]
   - id: cal.1962-05.china-leadership-9
     when: May
     date: 1962-05
@@ -5807,7 +5871,7 @@ entries:
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 303: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 303 n.39c: all'
-    tags: [polity:prc, polity:india, vis:only:prc+india]
+    tags: [polity:prc, polity:in, vis:only:prc+in]
   - id: cal.1962-05.china-3
     when: May–June
     date: 1962-05
@@ -5906,7 +5970,7 @@ entries:
     thread: china-retreat-1962
     also: [china-liu]
     c: Liu Shaoqi 劉少奇 and Deng Xiaoping 鄧小平 both judge that at least 20 percent of the households in the country have household contracting 包產到戶.
-    n: '[[w.yang-jisheng-mubei]], II, 827. Made public: 2008. To check: [[w.zhijun-lishi-buzai-paihuai-history]], 84 (cited by [[w.yang-jisheng-mubei]], II, 827 n.39). Names: Liu Shaoqi, Deng Xiaoping. Check: the day; the book gives "May 1962" and no occasion.'
+    n: '[[w.yang-jisheng-mubei]], II, 827. Made public: [[w.zhijun-lishi-buzai-paihuai-history]], 84 (1996; marking not seen), cited by [[w.yang-jisheng-mubei]], II, 827 n.39. To check: [[w.zhijun-lishi-buzai-paihuai-history]], 84 (cited by [[w.yang-jisheng-mubei]], II, 827 n.39). Names: Liu Shaoqi, Deng Xiaoping. Check: the day; the book gives "May 1962" and no occasion. Check: whether Ling Zhijun''s p. 84 gives the estimate; if not, Made public: [[w.yang-jisheng-mubei]], II, 827 (2008).'
     src:
       c: cd0975f6
       rows:
@@ -5990,7 +6054,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 and Shagdarsüren, the Mongolian Foreign Minister, exchange cables on the second anniversary of the Sino-Mongolian treaty of friendship.
     n: '[[w.chen-yi-nianpu]], 919. Names: Chen Yi.'
-    tags: [polity:prc, polity:mongolia, name:chen-yi]
+    tags: [polity:prc, polity:mn, name:chen-yi]
   - id: cal.1962-05.china-leadership-16
     when: May, early
     date: 1962-05
@@ -6028,7 +6092,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 81, 83: all'
         - 'via x.1963-08-21.letter-ccp-liaison-department-soviet-policy-guinea: ?'
-    tags: [polity:ussr, polity:mali, name:keita-modibo, name:khrushchev-nikita-s]
+    tags: [polity:ussr, polity:ml, name:keita-modibo, name:khrushchev-nikita-s]
   - id: cal.1962-05-31.china-leadership-6
     when: May 31
     date: '1962-05-31'
@@ -6043,5 +6107,5 @@ entries:
     place: shanghai
     thread: china-propaganda
     c: 'Shanghai 上海. Chen Yun 陈云 talks with the heads of the Shanghai People''s Pingtan Troupe 上海市人民评弹团 on revising the long traditional tanci 弹词 *The Jade Dragonfly* 《玉蜻蜓》: the old repertoire is not to be revised apart from its times, nor the ancients asked to be moderns; the feudal, superstitious and lewd have been well cut these years, but what is "feudal" needs thought, and class views narrowly used would cut the work off from the people.'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 133. Made public: 1997 ([[w.chen-yun-tongzhi-guanyu-1997]], where the nianpu says it is printed). To check: [[w.chen-yun-tongzhi-guanyu-1997]] (as 《关于〈玉蜻蜓〉》); [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition, which may print it earlier). Names: Chen Yun.'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 133. Made public: [[w.chen-yun-tongzhi-guanyu-1997]] (1997; marking not seen), where the nianpu says it is printed. To check: [[w.chen-yun-tongzhi-guanyu-1997]] (as 《关于〈玉蜻蜓〉》); [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition, which may print it earlier). Names: Chen Yun. Check: whether the 1983 first edition prints it; if so, Made public: [[w.chen-yun-tongzhi-guanyu]] (1983; marking not seen).'
     tags: [polity:prc, name:chen-yun, vis:only:prc]

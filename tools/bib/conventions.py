@@ -52,7 +52,7 @@ METHODS = [("primary", "q1", "In a primary"),
            (None, "qU", "Not found")]
 FILL = {m: f for m, f, _ in METHODS}
 LABEL = {m: t for m, _, t in METHODS}
-EXTRA = {"DC": "District of Columbia", "PR": "Puerto Rico", "VI": "Virgin Islands"}
+EXTRA = {"DC": "District of Columbia", "PR": "Puerto Rico", "VI": "Virgin Islands", "CZ": "Canal Zone"}
 NOT_A_PERSON = ("Not voting",)
 FILLS = 9
 STYLE = """<style id="cv-css">
@@ -177,6 +177,8 @@ def chosen_html(C, s, links):
 
 
 def apport(s):
+    if s.get("apportion"):               # a Call that gives the votes by State, not at large and by district (1960-D)
+        return s["apportion"]
     if s["districts"]:
         return f'{s["at_large"]} at large, 2 from each of {s["districts"]} districts.'
     return f'{s["at_large"]} at large.'
@@ -253,13 +255,13 @@ def block(key, links=None):
         rows.append(f'<tr id="{rid(key, st)}"><td><span title="{esc(state_name(st))}">{esc(st)}</span></td>'
                     f'<td class="ecs">{cands_html(C, B, v, leader(B, v))}</td><td class="em">{s["votes"]}</td>'
                     f'<td class="eno">{note}</td></tr>')
-    M = C["methods"]
+    M = C.get("methods")                 # none until a reader has read how the delegations were chosen
     src = (f'The Call ({fmt_date(C["call"]["issued"])}), {proc_cite(C, C["call"]["pages"])}; the apportionment '
            f'{page_link(C, C["call"]["table"])}, its total {C["call"]["total"]:,}'
            + (", the sum of the States'" if C["call"]["total"] == total else f"; the States add to {total:,}")
-           + f'. {esc(B["title"])}: {page_link(C, B["table"])}. How and when chosen: '
-           f'<a href="{esc(M["url"])}">{txt(M["cite"])}</a>, read {fmt_date(M["read"])}. '
-           f'Check: {re.sub(r"[*]([^*]+)[*]", r"<i>\1</i>", txt(M["check"]))}.')
+           + f'. {esc(B["title"])}: {page_link(C, B["table"])}.'
+           + (f' How and when chosen: <a href="{esc(M["url"])}">{txt(M["cite"])}</a>, read {fmt_date(M["read"])}. '
+              f'Check: {re.sub(r"[*]([^*]+)[*]", r"<i>\1</i>", txt(M["check"]))}.' if M else ''))
     name = f'{PARTY[p]} National Convention, {y}'
     return (f'<div class="cv">'
             f'<div class="cg el pq" data-cg="pqcv{y}{p}" id="pqcv{y}{p}">'
@@ -395,8 +397,11 @@ def problems(series=None):
                 if not C.get("hughes"):
                     out.append((where, f"{key} {st}: no votes"))
                 continue
-            if s.get("at_large", 0) + 2 * s.get("districts", 0) != s.get("votes"):
+            if not s.get("apportion") and s.get("at_large", 0) + 2 * s.get("districts", 0) != s.get("votes"):
                 out.append((where, f"{key} {st}: {s.get('at_large')} at large + 2 x {s.get('districts')} is not {s.get('votes')}"))
+            m = re.match(r"(\d+) basic votes, one for the national committee members", str(s.get("apportion") or ""))
+            if m and int(m.group(1)) + 1 != s.get("votes"):     # the apportion line held to the State's votes too
+                out.append((where, f"{key} {st}: {m.group(1)} basic votes + 1 is not {s.get('votes')}"))
             if s.get("method") not in methods:
                 out.append((where, f"{key} {st}: method {s.get('method')!r} not in the list"))
             for x in s.get("chosen") or []:

@@ -18,7 +18,7 @@ entries:
     also: [south-asia, china-foreign]
     c: Zhou Enlai at Soong Ching-ling's, to talk over the invitation to visit Ceylon.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 576 (Sept. 1, 1963). Made public: 1997. Names: Zhou Enlai, Soong Ching-ling.'
-    tags: [polity:prc, polity:ceylon, name:zhou-enlai, vis:only:prc, name:song-qingling]
+    tags: [polity:prc, polity:lk, name:zhou-enlai, vis:only:prc, name:song-qingling]
   - id: cal.1963-09-01.china-leadership-2
     when: Sept. 1–20
     date: '1963-09-01'
@@ -269,13 +269,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [cuba, china-foreign]
+    follows:
+      - cal.1963-09-02.china-leadership
     c: Peking. Zhou Enlai receives the Cuban agricultural trainees.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Sept. 2, 1963). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Sept. 2, 1963). The order: after [[cal.1963-09-02.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 370, its order on the page). Names: Zhou Enlai.'
     src:
       c: 1306cebe
       rows:
         - 'w.zhou-enlai-waijiao-huodong 370: all'
-    tags: [polity:prc, polity:cuba, name:zhou-enlai]
+    tags: [polity:prc, polity:cu, name:zhou-enlai]
   - id: cal.1963-09-02.china-leadership-3
     when: Sept. 2
     date: '1963-09-02'
@@ -436,15 +438,17 @@ entries:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 580: 2'
         - 'w.peng-zhen-nianpu-1902 IV, 289: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1881: ?'
-    tags: [polity:prc, polity:indonesia, polity:ussr, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:aidit-dipa-nusantara, name:peng-zhen, name:kang-sheng, name:khrushchev-nikita-s, vis:only:prc+indonesia, name:liu-ningyi]
+    tags: [polity:prc, polity:id, polity:ussr, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:aidit-dipa-nusantara, name:peng-zhen, name:kang-sheng, name:khrushchev-nikita-s, vis:only:prc+id, name:liu-ningyi]
   - id: cal.1963-09-03.china-leadership-2
     when: Sept. 3
     date: '1963-09-03'
     place: peking
     thread: china-zhou-foreign
     also: [korea, china-foreign]
+    follows:
+      - cal.1963-09-03.china-leadership
     c: Peking. Zhou Enlai receives the Korean drama observation group.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Sept. 3, 1963). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Sept. 3, 1963). The order: after [[cal.1963-09-03.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 370, its order on the page). Names: Zhou Enlai.'
     src:
       c: 400b320f
       rows:
@@ -455,8 +459,10 @@ entries:
     date: '1963-09-03'
     place: peking
     thread: china-zhou
+    follows:
+      - cal.1963-09-03.china-leadership-2
     c: Peking. Zhou Enlai receives the team leaders of the national teams at the 1963 championships of socialist countries' armies.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Sept. 3, 1963). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Sept. 3, 1963). The order: after [[cal.1963-09-03.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 370, its order on the page). Names: Zhou Enlai.'
     src:
       c: a40c363f
       rows:
@@ -614,7 +620,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 370: all'
         - 'w.peng-zhen-nianpu-1902 IV, 289: ?'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai, name:aidit-dipa-nusantara]
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:aidit-dipa-nusantara]
     time_range:
       - 1963-09-03T22:00Z
       - 1963-09-04T04:00Z
@@ -626,13 +632,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1963-09-04.china-leadership-2
     c: Peking. Zhou Enlai receives the delegation of the African National Congress of South Africa.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 4, 1963). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 4, 1963). The order: after [[cal.1963-09-04.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 370, 371). Names: Zhou Enlai.'
     src:
       c: 79d3f9b7
       rows:
         - 'w.zhou-enlai-waijiao-huodong 371: all'
-    tags: [polity:prc, polity:south-africa, name:zhou-enlai]
+    tags: [polity:prc, polity:za, name:zhou-enlai]
   - id: cal.1963-09-04.china-leadership-4
     when: Sept. 4
     date: '1963-09-04'
@@ -673,9 +681,9 @@ entries:
     when: Sept. 4
     date: '1963-09-04'
     thread: china-foreign
-    c: Chen Yi 陈毅 receives *Shixia* 史夏, chief of police of Phnom Penh 金边, and his party.
+    c: Chen Yi 陈毅 receives "Shixia" 史夏, chief of police of Phnom Penh 金边, and his party.
     n: '[[w.chen-yi-nianpu]], 983. The words: 上午 (983). Names: Chen Yi.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:kh, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-09-03T22:00Z
       - 1963-09-04T04:00Z
@@ -688,7 +696,7 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 receives John David Kali 约翰·戴维·卡利, Kenya's chief government whip in the House of Representatives, and the Kenya African National Union's delegation he leads, and gives them a dinner.
     n: '[[w.chen-yi-nianpu]], 984. The words: 下午……接见后 (984). Names: Chen Yi.'
-    tags: [polity:prc, polity:kenya, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:ke, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-09-04T04:00Z
       - 1963-09-04T10:00Z
@@ -700,7 +708,7 @@ entries:
     thread: china-foreign
     c: Zhu De 朱德 meets the delegation of the Kenya African National Union 肯尼亚非洲民族联盟 under John David Kali 约翰·戴维·卡利, member of Kenya's House of Representatives 肯尼亚下院议员 and chief whip of the governing party in the House.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1882. Names: Zhu De.'
-    tags: [polity:prc, polity:kenya, ok:fields-place, name:zhu-de]
+    tags: [polity:prc, polity:ke, ok:fields-place, name:zhu-de]
   - id: cal.1963-09-05.vietnam-congress
     when: Sept. 5
     date: '1963-09-05'
@@ -901,8 +909,10 @@ entries:
     date: '1963-09-05'
     place: peking
     thread: china-foreign
+    follows:
+      - cal.1963-09-05.china-leadership-2
     c: Peking 北京. Peng Zhen 彭真 at the airport meets the Indonesian Gotong Royong Parliament's delegation under Lukman, its deputy speaker and first deputy chairman of the Indonesian Communist Party, passing through to Korea.
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 289. The words: 下午 (IV, 289). Names: Peng Zhen, Lukman.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 289. The words: 下午 (IV, 289). The order: after [[cal.1963-09-05.china-leadership-2]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 289, its order on the page). Names: Peng Zhen, Lukman.'
     src:
       c: fa6fea1c
       rows:
@@ -1083,7 +1093,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 371: 1, 2'
         - 'w.peng-zhen-nianpu-1902 IV, 289: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1881–1882: ?'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:aidit-dipa-nusantara]
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:aidit-dipa-nusantara]
     variants:
       - unit: '2'
         witness: w.peng-zhen-nianpu-1902
@@ -1099,16 +1109,19 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [latin-america, china-foreign]
+    follows:
+      - cal.1963-09-06.china-leadership-3
     c: Peking. Zhou Enlai receives the wife and daughter of the Chilean senator Allende.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 6, 1963). Names: Zhou Enlai, Allende.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 6, 1963). The order: after [[cal.1963-09-06.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 371, its order on the page). Names: Zhou Enlai, Allende.'
     src:
       c: b1c03e9d
       rows:
         - 'w.zhou-enlai-waijiao-huodong 371: all'
-    tags: [polity:prc, polity:chile, name:zhou-enlai, name:allende-gossens-salvador]
+    tags: [polity:prc, polity:cl, name:zhou-enlai, name:allende-gossens-salvador]
   - id: cal.1963-09-06.china-leadership-5
     when: Sept. 6
     date: '1963-09-06'
+    place: peking
     thread: china-polemic
     also: [soviet-union, china-bomb]
     c: 'Peking.{1} The editorial departments of the *Renmin ribao* and *Hongqi* print the first commentary on the CPSU Open Letter, "The origin and development of the differences between the leadership of the CPSU and ourselves."{2} It puts the parting at the Twentieth Congress, not in 1960 as the Letter has it.{3} On Mao''s wish it makes public for the first time the Soviet proposal of 1958 for a joint fleet and the Soviet tearing up in June 1959 of the agreement to give China an atomic bomb sample and its technical data. Three annexes go with it: the Chinese outline on peaceful transition of Jan. 10, 1957, the delegation''s statement at Bucharest of June 26, 1960, and the five proposals of the Reply of Sept. 10, 1960.{4}'
@@ -1147,8 +1160,9 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1963-09-06.china-leadership-5
+      - cal.1963-09-06.china-leadership
     c: Peking 北京. Yang Shangkun 杨尚昆 hears the whole broadcast of "The origin and development of the differences between the leadership of the CPSU and ourselves" 苏共领导同我们分歧的由来和发展, four hours.
-    n: '[[w.yang-shangkun-riji]], II, 312 (Sept. 6, 1963). See [[cal.1963-09-05.china-leadership-5]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 312 (Sept. 6, 1963). The order: after [[cal.1963-09-06.china-leadership]], the diary''s parts of the day ([[w.yang-shangkun-riji]], II, 312: the conference''s opening session 上午, the morning; the four-hour broadcast 下午, the afternoon). See [[cal.1963-09-05.china-leadership-5]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
     src:
       c: 4c552b62
       rows:
@@ -1187,7 +1201,7 @@ entries:
       c: b08a6bfd
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 290: all'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc+kenya]
+    tags: [polity:prc, name:peng-zhen, vis:only:prc+ke]
     time_range:
       - 1963-09-06T04:00Z
       - 1963-09-06T06:00Z
@@ -1287,8 +1301,10 @@ entries:
     date: '1963-09-07'
     thread: china-zhou
     also: [china-economy]
+    follows:
+      - cal.1963-09-07.china-leadership
     c: Zhou Enlai reads the Finance and Trade Office's report on some grain policy questions and has it printed for the Central work conference to discuss further.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 578 (Sept. 7, 1963). Continues 579. Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 578 (Sept. 7, 1963). Continues 579. Made public: 1997. The order: after [[cal.1963-09-07.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 578, its order on the page). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1963-09-07.china-leadership-3
     when: Sept. 7
@@ -1470,15 +1486,17 @@ entries:
     date: '1963-09-08'
     thread: china-mao-foreign
     also: [china-liu, china-zhou-foreign, china-foreign, comecon]
+    follows:
+      - cal.1963-09-08.china-leadership-2
     c: 'Mao, Liu Shaoqi, Zhu De and Zhou Enlai telegraph Todor Zhivkov and Dimitar Ganev on the 19th anniversary of Bulgaria''s socialist revolution: friendship, mutual support, and joint effort on the 1957 Declaration and the 1960 Statement.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 61–62 (Sept. 8, 1963; printed from *Renmin ribao*, Sept. 9, 1963). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Zhivkov.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 61–62 (Sept. 8, 1963; printed from *Renmin ribao*, Sept. 9, 1963). The order: after [[cal.1963-09-08.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVII, 58–60, 61–62). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Zhivkov.'
     src:
       c: 343f4435
       rows:
         - 'w.jianguo-yilai-mao-zedong XVII, 61–62: all'
         - 'via w.jianguo-yilai-mao-zedong XVII, 62 n.1a: all'
         - 'via w.jianguo-yilai-mao-zedong XVII, 62 n.1b: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:zhivkov-todor, polity:bulgaria]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:zhivkov-todor, polity:bg]
   - id: cal.1963-09-08.china-leadership-4
     when: Sept. 8
     date: '1963-09-08'
@@ -1525,7 +1543,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 cables Ivan Bashev 伊·巴谢夫, Bulgaria's Foreign Minister, on the nineteenth anniversary of Bulgaria's socialist revolution.
     n: '[[w.chen-yi-nianpu]], 984. Names: Chen Yi, Bashev.'
-    tags: [polity:prc, polity:bulgaria, name:chen-yi, name:bashev-ivan, ok:fields-place]
+    tags: [polity:prc, polity:bg, name:chen-yi, name:bashev-ivan, ok:fields-place]
   - id: cal.1963-09-08.china-leadership-8
     when: Sept. 8
     date: '1963-09-08'
@@ -1533,7 +1551,7 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 cables Abdelaziz Bouteflika 阿卜杜勒·阿齐兹·布特弗利卡, congratulating him on becoming Algeria's Foreign Minister.
     n: '[[w.chen-yi-nianpu]], 984. Names: Chen Yi, Bouteflika.'
-    tags: [polity:prc, polity:algeria, name:chen-yi, name:bouteflika-abdel-aziz, ok:fields-place]
+    tags: [polity:prc, polity:dz, name:chen-yi, name:bouteflika-abdel-aziz, ok:fields-place]
   - id: cal.1963-09-08.china-leadership-5
     when: Sept. 8
     date: '1963-09-08'
@@ -1811,7 +1829,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 toasts at the reception of Stoychev 斯托伊切夫, the Bulgarian Ambassador, for the nineteenth anniversary of the socialist revolution.
     n: '[[w.chen-yi-nianpu]], 984. The words: 下午 (984). Names: Chen Yi.'
-    tags: [polity:prc, polity:bulgaria, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:bg, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-09-09T04:00Z
       - 1963-09-09T10:00Z
@@ -2132,7 +2150,7 @@ entries:
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1772: all'
         - 'w.peng-zhen-nianpu-1902 IV, 290: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, vis:only:prc+albania]
+    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, vis:only:prc+al]
   - id: cal.1963-09-10.china-leadership-8
     when: Sept. 10
     date: '1963-09-10'
@@ -2419,7 +2437,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives the delegation of the Japanese "Heimin Gakuren" 平民学联 led by Kawakami Tōru 川上彻.
     n: '[[w.chen-yi-nianpu]], 985. The words: 上午 (985). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-09-10T22:00Z
       - 1963-09-11T04:00Z
@@ -2625,7 +2643,7 @@ entries:
       c: 31012f92
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 299: all'
-    tags: [polity:prc, polity:cambodia, polity:rvn]
+    tags: [polity:prc, polity:kh, polity:rvn]
   - id: cal.1963-09-12.china-leadership-2
     when: Sept. 12
     date: '1963-09-12'
@@ -2654,7 +2672,7 @@ entries:
       c: f4e9fa55
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1772: all'
-    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, vis:only:prc+albania]
+    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, vis:only:prc+al]
   - id: cal.1963-09-12.china-leadership-4
     when: Sept. 12
     date: '1963-09-12'
@@ -2668,8 +2686,10 @@ entries:
     date: '1963-09-12'
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1963-09-12.china-leadership-4
     c: Peking 北京. Zhu De 朱德 goes to Mao Zedong's 毛泽东 for a meeting.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1883. The words: 晚，到毛泽东处开会 (1883). Made public: 2016. Names: Zhu De, Mao Zedong.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1883. The words: 晚，到毛泽东处开会 (1883). Made public: 2016. The order: after [[cal.1963-09-12.china-leadership-4]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1883, its order on the page). Names: Zhu De, Mao Zedong.'
     tags: [polity:prc, name:zhu-de, name:mao-zedong, vis:only:prc]
     time_range:
       - 1963-09-12T11:00Z
@@ -2729,7 +2749,7 @@ entries:
       c: 48a70767
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v04/d105: 1, 2'
-        - 'w.moyar-triumph-forsaken 250: 1'
+        - 'w.moyar-triumph-forsaken 250: 1, 2'
         - 'via w.moyar-triumph-forsaken 250 n.26: 1, 2'
     tags: [name:mccone-john-a, name:lodge-henry-cabot, name:trueheart-william-c, name:tran-van-don]
     time_range:
@@ -2778,6 +2798,7 @@ entries:
     date: '1963-09-13'
     place: bismarck
     thread: robert-kennedy
+    also: [american-indians]
     c: 'Bismarck, N.D. Robert Kennedy to a gathering of Indian tribes: their treatment by the federal government a "national disgrace." They give him a war bonnet and the name Brave Heart.'
     n: '[[w.thomas-robert-kennedy]], 261. To check: [*New York Times*, Sept. 14, 1963](https://timesmachine.nytimes.com/timesmachine/1963/09/14/issue.html) (cited by [[w.thomas-robert-kennedy]], 446). Names: Robert Kennedy.'
     src:
@@ -2843,7 +2864,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 371: all'
         - 'w.chen-yi-nianpu 985: ?'
-    tags: [polity:prc, polity:guinea, name:zhou-enlai]
+    tags: [polity:prc, polity:gn, name:zhou-enlai]
     time_range:
       - 1963-09-13T11:00Z
       - 1963-09-13T14:00Z
@@ -2852,6 +2873,7 @@ entries:
   - id: cal.1963-09-13.china-leadership-3
     when: Sept. 13
     date: '1963-09-13'
+    place: peking
     thread: china-polemic
     also: [soviet-union]
     c: Peking.{1} The *Renmin ribao* and *Hongqi* print the second commentary on the CPSU Open Letter, "On the question of Stalin."{2} Built on a speech of the delegation at the Moscow talks in July, it weighs Stalin's merits and faults, the merits the greater, and says China defends Stalin against Khrushchev's wholesale negation, quoting Khrushchev's own past praise of him.{3}
@@ -2875,7 +2897,7 @@ entries:
       c: f8dc8293
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 299: all'
-    tags: [polity:prc, polity:laos, polity:us, name:souphanouvong, name:souvanna-phouma]
+    tags: [polity:prc, polity:la, polity:us, name:souphanouvong, name:souvanna-phouma]
   - id: cal.1963-09-13.china-2
     when: Sept. 13
     date: '1963-09-13'
@@ -2887,7 +2909,7 @@ entries:
       c: 33434d75
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 300: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1963-09-13.china-leadership-4
     when: Sept. 13
     date: '1963-09-13'
@@ -2995,7 +3017,7 @@ entries:
     also: [indonesia]
     c: Chen Yi 陈毅 at the banquet of Wu Defeng 吴德峰, Vice-President of the Supreme People's Court, and his wife for Wirjono Prodjodikoro 维尔约诺·普罗佐迪科罗, President of Indonesia's Supreme Court, Soesanto Tirtoprodjo 苏山多·蒂托普罗佐, chairman of its national law commission, their wives and the Indonesian guests.
     n: '[[w.chen-yi-nianpu]], 985. The words: 晚上 (985). Names: Chen Yi.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:id, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-09-14T11:00Z
       - 1963-09-14T14:00Z
@@ -3093,7 +3115,7 @@ entries:
     also: [south-asia]
     c: Zhou Enlai with persons concerned on the distribution of agricultural funds and on the airports for the China–Pakistan air service.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 579 (Sept. 15, 1963). Made public: 1997. Names: Zhou Enlai.'
-    tags: [polity:prc, polity:pakistan, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, polity:pk, name:zhou-enlai, vis:only:prc]
   - id: cal.1963-09-15.china-leadership-2
     when: Sept. 15
     date: '1963-09-15'
@@ -3591,6 +3613,7 @@ entries:
   - id: cal.1963-09-18.desegregation-public-places
     when: Sept. 18
     date: '1963-09-18'
+    place: st-augustine
     thread: desegregation-public-places
     c: 'St. Augustine. A Klan rally outside the town, Connie Lynch speaking: kill Hayling "before sunup." Hayling and three companions, scouting the rally, seized and beaten before the sheriff''s men take them away. Hayling later convicted of assault on the Klansmen; their own charges dismissed.'
     n: '[[w.branch-pillar-of-fire]], 141–43. To check: SAC, Jacksonville, to Director, Sept. 19, 1963, FSA-888 (cited by [[w.branch-pillar-of-fire]], 141); Cheney account, HI-H-213, NAACP (cited by [[w.branch-pillar-of-fire]], 142); SAC,Jacksonville, to Director, 11:49 p.m., Sept. 18, 1963, FSA-879 (cited by [[w.branch-pillar-of-fire]], 142); *Miami Herald*, Sept. 21, 1963, at 1 (cited by [[w.branch-pillar-of-fire]], 141). See [[cal.1963-09-02.desegregation-public-places]]. Names: Hayling.'
@@ -3732,7 +3755,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 580: ?'
         - 'w.zhou-enlai-waijiao-huodong 371: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 300: 1'
-    tags: [polity:prc, polity:japan, name:zhou-enlai, vis:only:prc+japan]
+    tags: [polity:prc, polity:jp, name:zhou-enlai, vis:only:prc+jp]
   - id: cal.1963-09-18.china-leadership-2
     when: Sept. 18, 26, 27
     date: '1963-09-18'
@@ -3762,7 +3785,7 @@ entries:
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1773: all'
         - 'w.peng-zhen-nianpu-1902 IV, 290: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, name:aidit-dipa-nusantara, vis:only:prc+indonesia]
+    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, name:aidit-dipa-nusantara, vis:only:prc+id]
   - id: cal.1963-09-18.china-leadership-5
     when: Sept. 18
     date: '1963-09-18'
@@ -3917,9 +3940,11 @@ entries:
     date: '1963-09-19'
     thread: china-zhou-foreign
     also: [japan, china-foreign]
+    follows:
+      - cal.1963-09-19.china-leadership
     c: 'Zhou Enlai to Mao Zedong, Liu Shaoqi and Wang Jiaxiang, by letter, on the practical questions of inviting delegations of the Japan–China Friendship Association and of the Japan–China Trade Promotion League: although the government (the nianpu says the Yoshida government) approved only the second and refused passports to the first, the line is to try to have both come.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 581 (Sept. 19, 1963). Made public: 1997. Check: the nianpu names the "Yoshida government." To check: the letter. Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Wang Jiaxiang.'
-    tags: [polity:prc, polity:japan, name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, vis:only:prc, name:wang-jiaxiang]
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 581 (Sept. 19, 1963). Made public: 1997. Check: the nianpu names the "Yoshida government." To check: the letter. The order: after [[cal.1963-09-19.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 580, 581). Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Wang Jiaxiang.'
+    tags: [polity:prc, polity:jp, name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, vis:only:prc, name:wang-jiaxiang]
   - id: cal.1963-09-19.china-leadership-3
     when: Sept. 19
     date: '1963-09-19'
@@ -4048,7 +4073,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 581: ?'
         - 'w.zhou-enlai-waijiao-huodong 371: 1'
-    tags: [polity:prc, polity:indonesia, polity:un, name:zhou-enlai, vis:only:prc+indonesia]
+    tags: [polity:prc, polity:id, polity:un, name:zhou-enlai, vis:only:prc+id]
     variants:
       - unit: '1'
         witness: w.zhou-enlai-waijiao-huodong
@@ -4068,8 +4093,10 @@ entries:
     date: '1963-09-20'
     thread: china-four-cleanups
     also: [china-foreign]
+    follows:
+      - cal.1963-09-20.china-leadership-4
     c: 'Deng Xiaoping 邓小平, with Peng Zhen 彭真, meets and dines the Japanese Communist Party delegation under Takenaka Tsunesaburo 竹中恒三郎, member of its Central Committee 中央. On copying others'' experience: a dogmatism hard to avoid; it cannot be called an error, there being no other choice, as a child learning to walk must be held; looking back there are many mistakes in practical work; the thing is to sum up experience, in revolution and in construction. On the communes: in the first stage of communization there was too little experience, with equalitarianism, communes and production teams too large; the Center saw and noted these; at the end of 1958 Mao proposed opposing equalitarianism, but poor and lower-middle peasants like it and so do cadres; it violates distribution by labor; the social guarantee system was always kept, good for poor peasants short of labor.'
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1773–1774 (Sept. 20, 1963); [[w.peng-zhen-nianpu-1902]], IV, 291 (Sept. 20, 1963; Peng Zhen, with Deng Xiaoping, meets and gives a dinner for the Japanese party''s delegation under Takenaka Tsunesaburō of its Central Committee). Deng: 一个娃娃开始走路的时候，总是要有人扶着走的 (III, 1773). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Peng Zhen, Takenaka Tsunesaburo.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1773–1774 (Sept. 20, 1963); [[w.peng-zhen-nianpu-1902]], IV, 291 (Sept. 20, 1963; Peng Zhen, with Deng Xiaoping, meets and gives a dinner for the Japanese party''s delegation under Takenaka Tsunesaburō of its Central Committee). Deng: 一个娃娃开始走路的时候，总是要有人扶着走的 (III, 1773). Made public: 2009 (the nianpu). The order: after [[cal.1963-09-20.china-leadership-4]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 291, its order on the page). Names: Deng Xiaoping, Peng Zhen, Takenaka Tsunesaburo.'
     src:
       c: 36c3c22f
       rows:
@@ -4117,12 +4144,13 @@ entries:
     thread: vietnam-diplomacy
     also: [vietnam]
     c: 'Foreign Office minute: Sihanouk, in a private conversation with a "delicate source," on his call of March and April 1962 for a conference on South Vietnam: the Chinese encouraged him to take it up, the Russians said they would back him.'
-    n: '[[w.guan-vietnamese-communists-relations-with]], 223. Made public: 1997. To check: FO 371/170153, DV 2231/1, Sept. 20, 1963, Foreign Office minutes (cited by [[w.guan-vietnamese-communists-relations-with]], 223 n.86). See [[cal.1962-04-05.vietnam-diplomacy]]. Names: Sihanouk.'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 223 & n.86. Made public: 1997. To check: FO 371/170153, DV 2231/1, Sept. 20, 1963, Foreign Office minutes (cited by [[w.guan-vietnamese-communists-relations-with]], 223 n.86). See [[cal.1962-04-05.vietnam-diplomacy]]. Names: Sihanouk.'
     src:
       c: 68df5f8a
       rows:
         - 'via x.1963-09-20.fo-170153-dv-2231-1-fo-minutes: ?'
-    tags: [polity:uk, polity:cambodia, name:norodom-sihanouk, vis:only:uk+cambodia, ok:fields-place]
+        - 'w.guan-vietnamese-communists-relations-with 223 & n.86: all'
+    tags: [polity:uk, polity:kh, name:norodom-sihanouk, vis:only:uk+kh, ok:fields-place]
   - id: cal.1963-09-21.vietnam
     when: Sept. 21
     date: '1963-09-21'
@@ -4203,7 +4231,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 581: ?'
         - 'w.zhou-enlai-waijiao-huodong 371: 1'
         - 'w.jian-zhou-enlai 494–495: ?'
-    tags: [polity:prc, polity:drv, polity:laos, name:zhou-enlai, vis:only:prc+drv+laos]
+    tags: [polity:prc, polity:drv, polity:la, name:zhou-enlai, vis:only:prc+drv+la]
     time_range:
       - 1963-09-20T22:00Z
       - 1963-09-21T04:00Z
@@ -4240,7 +4268,7 @@ entries:
         - 'w.yang-shangkun-riji II, 315: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1773: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 290–291: ?'
-    tags: [polity:prc, name:aidit-dipa-nusantara, name:zhou-enlai, vis:only:prc+indonesia, name:yang-shangkun]
+    tags: [polity:prc, name:aidit-dipa-nusantara, name:zhou-enlai, vis:only:prc+id, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1963-09-21.china-leadership-6
     when: Sept. 21
@@ -4249,16 +4277,18 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 cables *Modibo Kaita* 莫迪博·凯塔, Mali's Foreign Minister as the book prints it, on Mali's national day.
     n: '[[w.chen-yi-nianpu]], 985–986. Names: Chen Yi.'
-    tags: [polity:prc, polity:mali, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:ml, name:chen-yi, ok:fields-place]
   - id: cal.1963-09-21.china-leadership-7
     when: Sept. 21
     date: '1963-09-21'
     place: canton
     thread: china-foreign
     also: [indonesia]
+    follows:
+      - cal.1963-09-21.china-leadership-6
     c: Guangzhou 广州, the airport. Chen Yi 陈毅 welcomes the PKI delegation led by D. N. Aidit 迪·努·艾地, chairman of its Central Committee.
-    n: '[[w.chen-yi-nianpu]], 986. The words: 中午 (986). Names: Chen Yi, Aidit.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, name:aidit-dipa-nusantara]
+    n: '[[w.chen-yi-nianpu]], 986. The words: 中午 (986). The order: after [[cal.1963-09-21.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 985–986, 986). Names: Chen Yi, Aidit.'
+    tags: [polity:prc, polity:id, name:chen-yi, name:aidit-dipa-nusantara]
     time_range:
       - 1963-09-21T04:00Z
       - 1963-09-21T06:00Z
@@ -4282,15 +4312,17 @@ entries:
     thread: china-foreign
     c: Peking 北京. Zhu De 朱德 at the reception of Birama Traoré 比特拉奥雷 (so printed), Mali's Ambassador 马里驻中国大使, for the third anniversary of the Republic of Mali 马里共和国.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1883. Names: Zhu De.'
-    tags: [polity:prc, polity:mali, name:zhu-de]
+    tags: [polity:prc, polity:ml, name:zhu-de]
   - id: cal.1963-09-21.china-leadership-9
     when: Sept. 21
     date: '1963-09-21'
     time: 1963-09-21T13:00Z
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1963-09-21.china-leadership-8
     c: Peking 北京, the Chunou Zhai 春耦斋. Zhu De 朱德 talks with Mao Zedong 毛泽东.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1883. The words: 晚九时，到春耦斋和毛泽东谈话 (1883). Made public: 2016. Names: Zhu De, Mao Zedong.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1883. The words: 晚九时，到春耦斋和毛泽东谈话 (1883). Made public: 2016. The order: after [[cal.1963-09-21.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1883, its order on the page). Names: Zhu De, Mao Zedong.'
     tags: [polity:prc, name:zhu-de, name:mao-zedong, vis:only:prc]
     time_zone: Asia/Shanghai
   - id: cal.1963-09-22.press-and-broadcasting
@@ -4466,7 +4498,7 @@ entries:
     thread: china-polemic
     also: [soviet-union, china-mao-foreign]
     c: 'Huairen Hall. Mao presides at the Work Conference''s plenary: Deng Xiaoping reports on the struggle against revisionism since the Sino-Soviet talks: the Soviet plenum''s resolution of June 21, naming the Chinese party, and the open letter of July 14 begin a new stage;{1} ten articles to be published, two already (the origin of the differences; on Stalin).{2}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 23, 1963. [[w.yang-shangkun-riji]], II, 315 (Sept. 23, 1963; the plenary, 3:30 to 6 p.m., Deng''s report on the fight against revisionism, Mao there; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1774 (Sept. 23, 1963; Deng at the Central Work Conference''s plenary gives ''Report on international questions'' 《关于国际问题的报告》, with some of the Sino-Soviet party talks; says the CPSU Central Committee''s plenum resolution of June 21 and the open letter of July 14 mark a new stage; the line stays: hold to principle, hold to unity, fight resolutely, leave room, strike after the other, oppose a split; prepare for a final break in the relations of the two parties and states); [[w.peng-zhen-nianpu-1902]], IV, 292 (Sept. 23, 1963, afternoon; Peng Zhen at the Central Work Conference''s plenary, Mao presiding, 331 there, the Central Committee and Control Commission members in Peking, those at the city and planning conferences and others; Deng Xiaoping reports on international questions). Made public: 2013. See [[cal.1963-09-06.china-leadership]]. Names: Mao Zedong, Deng Xiaoping.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 23, 1963. [[w.yang-shangkun-riji]], II, 315 (Sept. 23, 1963; the plenary, 3:30 to 6 p.m., Deng''s report on the fight against revisionism, Mao there; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1774 (Sept. 23, 1963; Deng at the Central Work Conference''s plenary gives ''Report on international questions'' 《关于国际问题的报告》, with some of the Sino-Soviet party talks; says the CPSU Central Committee''s plenum resolution of June 21 and the open letter of July 14 mark a new stage; the line stays: hold to principle, hold to unity, fight resolutely, leave room, strike after the other, oppose a split; prepare for a final break in the relations of the two parties and states); [[w.peng-zhen-nianpu-1902]], IV, 292 (Sept. 23, 1963, afternoon; Peng Zhen at the Central Work Conference''s plenary, Mao presiding, 331 there, the Central Committee and Control Commission members in Peking, those at the city and planning conferences and others; Deng Xiaoping reports on international questions). Made public: [[w.shangkun-yang-shangkun-riji-2]], II, 315 (2001, the first edition; marking not seen), the plenary and Deng''s report, as the 2017 edition''s page gives it ([[w.yang-shangkun-riji]], II, 315); [[w.zedong-mao-zedong-nianpu]], V, Sept. 23, 1963 (2013; marking not seen), the rest of the line. See [[cal.1963-09-06.china-leadership]]. Names: Mao Zedong, Deng Xiaoping.'
     src:
       c: f599e5b1
       rows:
@@ -4499,7 +4531,7 @@ entries:
       c: 14691d6e
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 300: all'
-    tags: [polity:prc, polity:japan, name:takasaki-tatsunosuke, name:lu-xuzhang]
+    tags: [polity:prc, polity:jp, name:takasaki-tatsunosuke, name:lu-xuzhang]
   - id: cal.1963-09-23.china-leadership-3
     when: Sept. 23
     date: '1963-09-23'
@@ -4554,8 +4586,10 @@ entries:
     place: peking
     thread: china-four-cleanups
     also: [china-foreign]
+    follows:
+      - cal.1963-09-23.china-leadership
     c: 'Peking 北京. At the Peking committee 中共北京市委, Feng Jiping 冯基平 and Xiang Ziming 项子明 relay Peng Zhen''s 彭真 latest instructions: the foreign guests at National Day, left, center and right, met with a great power''s manners, no quarrels over small things, no sly digs in the entertainments; with the struggle against revisionism, the "five antis" and the disasters, vigilance, warehouses and key points guarded against fire and explosion; the districts to teach the street residents, officials their families.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 292. The page''s note: Feng Jiping, secretary of the Peking committee''s Secretariat; Xiang Ziming, its deputy secretary-general and head of its office (IV, 292). Made public: 2012. Names: Peng Zhen, Feng Jiping.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 292. The page''s note: Feng Jiping, secretary of the Peking committee''s Secretariat; Xiang Ziming, its deputy secretary-general and head of its office (IV, 292). Made public: 2012. The order: after [[cal.1963-09-23.china-leadership]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 292, its order on the page). Names: Peng Zhen, Feng Jiping.'
     src:
       c: ff85bfb4
       rows:
@@ -4565,8 +4599,10 @@ entries:
     when: Sept. 23
     date: '1963-09-23'
     thread: china-center
+    follows:
+      - cal.1963-09-23.china-leadership-5
     c: 'Peng Zhen 彭真, on the bulletin on comrades from Yunnan 云南, Guizhou 贵州 and Sichuan 四川 visiting Peking''s model Yiduhe 一渡河 team at Huairou 怀柔: to Liu Ren 刘仁, Zheng Tianxiang 郑天翔 and Zhao Fan 赵凡, show them good and poor cases grown under common conditions; a team of "special conditions" like Yiduhe may be seen, but not chiefly.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 292. Made public: 2012. Names: Peng Zhen, Liu Ren.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 292. Made public: 2012. The order: after [[cal.1963-09-23.china-leadership-5]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 292, its order on the page). Names: Peng Zhen, Liu Ren.'
     src:
       c: 64de0d8b
       rows:
@@ -4854,8 +4890,10 @@ entries:
     date: '1963-09-24'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-09-24.china-leadership-5
     c: Peking 北京. Zeng San 曾三 with Yang Shangkun 杨尚昆.
-    n: '[[w.yang-shangkun-riji]], II, 316 (Sept. 24, 1963). The words: 晚间休息、打球后，曾三同志来谈话，办公到2时回家睡 (II, 316). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Zeng San, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 316 (Sept. 24, 1963). The words: 晚间休息、打球后，曾三同志来谈话，办公到2时回家睡 (II, 316). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-09-24.china-leadership-5]], the diary''s "after" ([[w.yang-shangkun-riji]], II, 316: 打球后, after playing ball, Zeng San came). Names: Zeng San, Yang Shangkun.'
     src:
       c: 0bfb4542
       rows:
@@ -4908,7 +4946,7 @@ entries:
       c: 19a2032f
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1772: all'
-    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, vis:only:prc+albania]
+    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, vis:only:prc+al]
   - id: cal.1963-09-24.china-leadership-7
     when: Sept. 24
     date: '1963-09-24'
@@ -5124,8 +5162,10 @@ entries:
     place: pyongyang
     thread: china-liu
     also: [china-foreign]
+    follows:
+      - cal.1963-09-25.china-leadership
     c: Liu Shaoqi receives the staff of the Chinese embassy in Korea and the Chinese experts and students in Pyongyang.
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 581 (Sept. 25, 1963); [[w.liu-jixian-ye-jianying-nianpu]], II, 903 (Sept. 25, 1963; Ye Jianying 叶剑英 with Liu Shaoqi 刘少奇 at the embassy). Names: Liu Shaoqi.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 581 (Sept. 25, 1963); [[w.liu-jixian-ye-jianying-nianpu]], II, 903 (Sept. 25, 1963; Ye Jianying 叶剑英 with Liu Shaoqi 刘少奇 at the embassy). The order: after [[cal.1963-09-25.china-leadership]], the printed order alone ([[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 581, its order on the page; [[w.liu-jixian-ye-jianying-nianpu]], II, 903, its order on the page). Names: Liu Shaoqi.'
     tags: [polity:prc, polity:dprk, name:liu-shaoqi]
   - id: cal.1963-09-25.china-leadership-3
     when: Sept. 25
@@ -5181,15 +5221,17 @@ entries:
     also: [china-foreign]
     c: Chen Yi 陈毅 and Zhou Enlai 周恩来 cable Mrs. Sirimavo Bandaranaike, Ceylon's Prime Minister, their condolences on the death of A. B. Perera 阿·伯·佩雷拉, Minister of Justice and former Ambassador to China.
     n: '[[w.chen-yi-nianpu]], 986. Names: Chen Yi, Zhou Enlai, Bandaranaike, A. B. Perera.'
-    tags: [polity:prc, polity:ceylon, name:chen-yi, name:zhou-enlai, name:bandaranaike-srimavo, ok:fields-place, name:a-b-perera]
+    tags: [polity:prc, polity:lk, name:chen-yi, name:zhou-enlai, name:bandaranaike-srimavo, ok:fields-place, name:a-b-perera]
   - id: cal.1963-09-25.china-leadership-7
     when: Sept. 25
     date: '1963-09-25'
     place: canton
     thread: china-foreign
-    c: Guangzhou 广州. Chen Yu 陈郁, Governor of Guangdong, gives a farewell banquet for the PKI delegation under Aidit, the Japanese Communist Party's delegation under Takenaka Tsunesaburō 竹中恒三郎 and the New Zealand Communist Party's under *Tailuo'er* 泰罗尔; Chen Yi 陈毅, Zhou Enlai 周恩来, Luo Ruiqing 罗瑞卿 and others present.
-    n: '[[w.chen-yi-nianpu]], 986. The words: 晚上 (986). Names: Aidit, Chen Yi, Zhou Enlai, Luo Ruiqing, Chen Yu, Takenaka Tsunesaburo.'
-    tags: [polity:prc, polity:indonesia, polity:japan, polity:nz, name:chen-yi, name:aidit-dipa-nusantara, name:zhou-enlai, name:luo-ruiqing, name:chen-yu, name:takenaka-tsunesaburo]
+    follows:
+      - cal.1963-09-25.china-leadership-6
+    c: Guangzhou 广州. Chen Yu 陈郁, Governor of Guangdong, gives a farewell banquet for the PKI delegation under Aidit, the Japanese Communist Party's delegation under Takenaka Tsunesaburō 竹中恒三郎 and the New Zealand Communist Party's under "Tailuo'er" 泰罗尔; Chen Yi 陈毅, Zhou Enlai 周恩来, Luo Ruiqing 罗瑞卿 and others present.
+    n: '[[w.chen-yi-nianpu]], 986. The words: 晚上 (986). The order: after [[cal.1963-09-25.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 986, its order on the page). Names: Aidit, Chen Yi, Zhou Enlai, Luo Ruiqing, Chen Yu, Takenaka Tsunesaburo.'
+    tags: [polity:prc, polity:id, polity:jp, polity:nz, name:chen-yi, name:aidit-dipa-nusantara, name:zhou-enlai, name:luo-ruiqing, name:chen-yu, name:takenaka-tsunesaburo]
     time_range:
       - 1963-09-25T11:00Z
       - 1963-09-25T14:00Z
@@ -5296,6 +5338,7 @@ entries:
   - id: cal.1963-09-26.china-leadership-4
     when: Sept. 26
     date: '1963-09-26'
+    place: peking
     thread: china-polemic
     also: [soviet-union]
     c: Peking.{1} The *Renmin ribao* and *Hongqi* print the third commentary, "Is Yugoslavia a socialist country?"{2} It says Yugoslavia's leaders, having taken part in the Moscow meeting of 1957, then issued a programme against its Declaration; and that Khrushchev takes Yugoslavia as the model for his own revisionist line.{3}
@@ -5483,7 +5526,7 @@ entries:
     also: [indonesia]
     c: Guangzhou 广州, the station. Chen Yi 陈毅 sees Aidit's PKI delegation off home.
     n: '[[w.chen-yi-nianpu]], 986. The words: 上午 (986). Names: Chen Yi, Aidit.'
-    tags: [polity:prc, polity:indonesia, name:chen-yi, name:aidit-dipa-nusantara]
+    tags: [polity:prc, polity:id, name:chen-yi, name:aidit-dipa-nusantara]
     time_range:
       - 1963-09-26T22:00Z
       - 1963-09-27T04:00Z
@@ -5497,7 +5540,7 @@ entries:
     also: [japan]
     c: Peking 北京. Chen Yi 陈毅 accepts the honorary seventh dan in go 围棋名誉7段 conferred by the Nihon Ki-in 日本围棋院 and the Kansai Ki-in 日本关西围棋院.
     n: '[[w.chen-yi-nianpu]], 986. The words: 晚上 (986). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    tags: [polity:prc, polity:jp, name:chen-yi]
     time_range:
       - 1963-09-27T11:00Z
       - 1963-09-27T14:00Z
@@ -5510,7 +5553,7 @@ entries:
     also: [africa]
     c: Kofi Baako 科菲·巴科, Ghana's acting Foreign Minister, cables Chen Yi 陈毅 on the PRC's fourteenth anniversary.
     n: '[[w.chen-yi-nianpu]], 986. Names: Chen Yi.'
-    tags: [polity:prc, polity:ghana, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:gh, name:chen-yi, ok:fields-place]
   - id: cal.1963-09-27.china-leadership-6
     when: Sept. 27
     date: '1963-09-27'
@@ -5627,8 +5670,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [vietnam-hanoi]
+    follows:
+      - cal.1963-09-28.china-leadership-4
     c: Peking 北京, the Great Hall of the People 人民大会堂, Fujian Room 福建厅, 11 a.m. to 1 p.m. Yang Shangkun 杨尚昆 receives Vietnamese workers in confidential communications, and gives them lunch.
-    n: '[[w.yang-shangkun-riji]], II, 316 (Sept. 28, 1963). The words: 11时到1时，在福建厅接见越南机要工作同志，并午餐 (II, 316). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 316 (Sept. 28, 1963). The words: 11时到1时，在福建厅接见越南机要工作同志，并午餐 (II, 316). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-09-28.china-leadership-4]], the diary''s parts of the day ([[w.yang-shangkun-riji]], II, 316: Xiao Guang 上午, the morning, after the haircut; the Vietnamese workers 11 to 1). Names: Yang Shangkun.'
     src:
       c: e954a06d
       rows:
@@ -5762,14 +5807,16 @@ entries:
     date: '1963-09-29'
     thread: china-zhou-foreign
     also: [japan, china-foreign]
+    follows:
+      - cal.1963-09-29.china-leadership-3
     c: Zhou Enlai receives Ishibashi Tanzan, Diet member of the Liberal Democratic Party, who leads a Japanese industrial exhibition to China.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 582 (Sept. 29, 1963); [[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 29, 1963). Names: Zhou Enlai, Ishibashi Tanzan.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 582 (Sept. 29, 1963); [[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 29, 1963). The order: after [[cal.1963-09-29.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). Names: Zhou Enlai, Ishibashi Tanzan.'
     src:
       c: cfd7b885
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 582: ?'
         - 'w.zhou-enlai-waijiao-huodong 372: 1'
-    tags: [polity:prc, polity:japan, name:zhou-enlai]
+    tags: [polity:prc, polity:jp, name:zhou-enlai]
   - id: cal.1963-09-29.china-leadership-2
     when: Sept. 29
     date: '1963-09-29'
@@ -5777,14 +5824,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1963-09-29.china-leadership
     c: 'Zhou Enlai receives Ghana''s Deputy Minister of Agriculture, Okanse (奥坎塞): after the bomb incidents of some days ago in Ghana China is anxious for President Nkrumah''s safety;{1} a state with a firm farm base and grain growth has what its quick industrial growth needs.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 582 (Sept. 29, 1963); [[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 29, 1963; 下午2时, 人民大会堂浙江厅). Made public: 1993. Check: the Deputy Minister''s name in Roman letters. Names: Zhou Enlai, Nkrumah.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 582 (Sept. 29, 1963); [[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 29, 1963; 下午2时, 人民大会堂浙江厅). Made public: 1993. Check: the Deputy Minister''s name in Roman letters. The order: after [[cal.1963-09-29.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 582, its order on the page; [[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). Names: Zhou Enlai, Nkrumah.'
     src:
       c: cafdac23
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 582: ?'
         - 'w.zhou-enlai-waijiao-huodong 372: 1'
-    tags: [polity:prc, polity:ghana, name:zhou-enlai, name:nkrumah-kwame, vis:only:prc+ghana]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, name:nkrumah-kwame, vis:only:prc+gh]
     time_zone: Asia/Shanghai
   - id: cal.1963-09-29.china-leadership-3
     when: Sept. 29
@@ -5799,7 +5848,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 372: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 300–301: 2'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai]
+    tags: [polity:prc, polity:id, name:zhou-enlai]
   - id: cal.1963-09-29.china-leadership-4
     when: Sept. 29
     date: '1963-09-29'
@@ -5823,7 +5872,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 receives the Australia–China Society's travel group.
     n: '[[w.chen-yi-nianpu]], 986. The words: 上午 (986). Names: Chen Yi.'
-    tags: [polity:prc, polity:australia, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:au, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-09-28T22:00Z
       - 1963-09-29T04:00Z
@@ -5833,9 +5882,9 @@ entries:
     when: Sept. 29
     date: '1963-09-29'
     thread: china-foreign
-    c: Chen Yi 陈毅 receives the delegation of a Dutch continental engineering company led by *Nahaosilaisi* 纳豪斯莱斯.
+    c: Chen Yi 陈毅 receives the delegation of a Dutch continental engineering company led by "Nahaosilaisi" 纳豪斯莱斯.
     n: '[[w.chen-yi-nianpu]], 986–987. The words: 中午 (986–987). Names: Chen Yi.'
-    tags: [polity:prc, polity:netherlands, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:nl, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-09-29T04:00Z
       - 1963-09-29T06:00Z
@@ -5849,16 +5898,18 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 at the airport welcomes the Algerian government delegation, come for National Day and a friendly visit.
     n: '[[w.chen-yi-nianpu]], 987. The words: 晚上9时 (987). Names: Chen Yi.'
-    tags: [polity:prc, polity:algeria, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:dz, name:chen-yi, ok:fields-place]
     time_zone: Asia/Shanghai
   - id: cal.1963-09-29.china-leadership-8
     when: Sept. 29
     date: '1963-09-29'
     thread: china-foreign
     also: [south-asia]
+    follows:
+      - cal.1963-09-29.china-leadership-7
     c: Chen Yi 陈毅 at the airport welcomes Maulana Bhashani 巴沙尼, Pakistan's noted public leader, head of its delegation to the National Day celebrations.
-    n: '[[w.chen-yi-nianpu]], 987. The words: 晚上 (987). Names: Chen Yi, Bhashani.'
-    tags: [polity:prc, polity:pakistan, name:chen-yi, name:bhashani-maulana-abdul-hamid, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 987. The words: 晚上 (987). The order: after [[cal.1963-09-29.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 987, its order on the page). Names: Chen Yi, Bhashani.'
+    tags: [polity:prc, polity:pk, name:chen-yi, name:bhashani-maulana-abdul-hamid, ok:fields-place]
     time_range:
       - 1963-09-29T11:00Z
       - 1963-09-29T14:00Z
@@ -6462,7 +6513,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 582: ?'
         - 'w.zhou-enlai-waijiao-huodong 372: 1'
         - 'w.chen-yi-nianpu 987: ?'
-    tags: [polity:prc, polity:algeria, polity:cambodia, name:zhou-enlai, name:norodom-sihanouk, name:son-sann, vis:only:prc+algeria+cambodia]
+    tags: [polity:prc, polity:dz, polity:kh, name:zhou-enlai, name:norodom-sihanouk, name:son-sann, vis:only:prc+dz+kh]
     time_zone: Asia/Shanghai
   - id: cal.1963-09.china-leadership
     when: Sept.
@@ -6490,15 +6541,18 @@ entries:
       c: e9a70edd
       rows:
         - 'w.zhou-enlai-waijiao-huodong 372: all'
-    tags: [polity:prc, polity:albania, name:zhou-enlai, name:beqir-balluku]
+    tags: [polity:prc, polity:al, name:zhou-enlai, name:beqir-balluku]
     time_zone: Asia/Shanghai
   - id: cal.1963-09-30.china-leadership-5
     when: Sept. 30
     date: '1963-09-30'
     place: peking
     thread: china-zhou
+    follows:
+      - cal.1963-09-30.china-leadership-3
+      - cal.1963-09-30.china-leadership-2
     c: Peking. Zhou Enlai receives the scientists of 21 countries invited to the preparatory meeting for the 1964 science symposium.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963). The order: after [[cal.1963-09-30.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). The order: after [[cal.1963-09-30.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). Names: Zhou Enlai.'
     src:
       c: 93492cc4
       rows:
@@ -6509,8 +6563,10 @@ entries:
     date: '1963-09-30'
     place: peking
     thread: china-zhou
+    follows:
+      - cal.1963-09-30.china-leadership-5
     c: Peking. Zhou Enlai receives the surgeons of 11 countries attending the eighth national surgical conference of the Chinese Medical Association.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963). The order: after [[cal.1963-09-30.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). Names: Zhou Enlai.'
     src:
       c: 651f883d
       rows:
@@ -6524,8 +6580,9 @@ entries:
     follows:
       - cal.1963-09-30.china-leadership
       - cal.1963-09-30.china-leadership-8
+      - cal.1963-09-30.china-leadership-6
     c: 'Peking, the Great Hall of the People.{1} Zhou Enlai speaks at the National Day reception: China firmly holds that all states, large or small, are equal, each country''s affairs are for its own people to decide, and it opposes the oppression of small countries by large, the manipulation of international affairs by a few great powers, and great-power chauvinism in every form.{2}'
-    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 301 (Sept. 30, 1963; Zhou at the National Day reception: in international affairs China firmly holds that all countries, large or small, should be equal and each country''s affairs decided by its own people; it opposes big-power oppression of small countries, the manipulation of international affairs by a few big powers and big-power chauvinism of every kind; it gives its utmost support to the national and democratic movements of Asia, Africa and Latin America and actively develops friendly relations with those countries on the five principles of peaceful coexistence); [[w.yang-shangkun-riji]], II, 317 (Sept. 30, 1963; the National Day reception at the Great Hall from 7 p.m., more than 1,800 foreign guests; Mao comes after the banquet to the hall''s cheers; over at 8:45; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1775 (Sept. 30, 1963; Deng at the reception celebrating the fourteenth anniversary of the People''s Republic, at which Zhou Enlai speaks); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, evening, the banquet hall of the Great Hall of the People; Chen Yi at the reception); [[w.liu-jixian-ye-jianying-nianpu]], II, 904 (Sept. 30, 1963; Ye Jianying 叶剑英 at Zhou Enlai''s 周恩来 National Day reception). The order: after [[cal.1963-09-30.china-leadership-8]], [[w.peng-zhen-nianpu-1902]], IV, 293 (晚, the meetings with Mao, Liu, Zhou and others; 随后, "then," Zhou''s National Day banquet); [[w.yang-shangkun-riji]], II, 317, has Mao come to the hall after the banquet had begun (主席宴会后到了场); the dashiji prints the reception before the meetings (372), the printed order alone, which the Peng Zhen nianpu''s word defeats. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 301 (Sept. 30, 1963; Zhou at the National Day reception: in international affairs China firmly holds that all countries, large or small, should be equal and each country''s affairs decided by its own people; it opposes big-power oppression of small countries, the manipulation of international affairs by a few big powers and big-power chauvinism of every kind; it gives its utmost support to the national and democratic movements of Asia, Africa and Latin America and actively develops friendly relations with those countries on the five principles of peaceful coexistence); [[w.yang-shangkun-riji]], II, 317 (Sept. 30, 1963; the National Day reception at the Great Hall from 7 p.m., more than 1,800 foreign guests; Mao comes after the banquet to the hall''s cheers; over at 8:45; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1775 (Sept. 30, 1963; Deng at the reception celebrating the fourteenth anniversary of the People''s Republic, at which Zhou Enlai speaks); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, evening, the banquet hall of the Great Hall of the People; Chen Yi at the reception); [[w.liu-jixian-ye-jianying-nianpu]], II, 904 (Sept. 30, 1963; Ye Jianying 叶剑英 at Zhou Enlai''s 周恩来 National Day reception). The order: after [[cal.1963-09-30.china-leadership-8]], [[w.peng-zhen-nianpu-1902]], IV, 293 (晚, the meetings with Mao, Liu, Zhou and others; 随后, "then," Zhou''s National Day banquet); [[w.yang-shangkun-riji]], II, 317, has Mao come to the hall after the banquet had begun (主席宴会后到了场); the dashiji prints the reception before the meetings (372), the printed order alone, which the Peng Zhen nianpu''s word defeats. The order: after [[cal.1963-09-30.china-leadership-6]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). Names: Zhou Enlai.'
     src:
       c: acb6d8c8
       rows:
@@ -6688,7 +6745,7 @@ entries:
     thread: china-foreign
     c: The Foreign Ministers of the Soviet Union, Albania, Bulgaria, Hungary, the GDR, the DPRK, Poland, Romania, Czechoslovakia, Afghanistan and Cambodia cable Chen Yi 陈毅 on the PRC's fourteenth anniversary.
     n: '[[w.chen-yi-nianpu]], 987. Names: Chen Yi.'
-    tags: [polity:prc, polity:ussr, polity:albania, polity:bulgaria, polity:hungary, polity:gdr, polity:dprk, polity:poland, polity:romania, polity:czechoslovakia, polity:afghanistan, polity:cambodia, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:ussr, polity:al, polity:bg, polity:hu, polity:ddr, polity:dprk, polity:pl, polity:ro, polity:cs, polity:af, polity:kh, name:chen-yi, ok:fields-place]
   - id: cal.1963-09-30.china-leadership-10
     when: Sept. 30
     date: '1963-09-30'
@@ -6696,7 +6753,7 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 receives Amar Ouzegane 阿马尔·乌兹加尼, Algeria's Minister of State, and the government delegation he leads.
     n: '[[w.chen-yi-nianpu]], 987. The words: 上午 (987). Names: Chen Yi, Amar Ouzegane.'
-    tags: [polity:prc, polity:algeria, name:chen-yi, ok:fields-place, name:amar-ouzegane]
+    tags: [polity:prc, polity:dz, name:chen-yi, ok:fields-place, name:amar-ouzegane]
     time_range:
       - 1963-09-29T22:00Z
       - 1963-09-30T04:00Z
@@ -6710,7 +6767,7 @@ entries:
     also: [africa]
     c: 'Peking 北京, the Great Hall of the People 人民大会堂. Chen Yi 陈毅 gives a banquet for Ouzegane''s delegation and speaks: the visit a sign of the new development of relations; praises Algeria''s building and its help to African brother countries.'
     n: '[[w.chen-yi-nianpu]], 987. The words: 中午 (987). Names: Chen Yi.'
-    tags: [polity:prc, polity:algeria, name:chen-yi]
+    tags: [polity:prc, polity:dz, name:chen-yi]
     time_range:
       - 1963-09-30T04:00Z
       - 1963-09-30T06:00Z
@@ -6721,9 +6778,9 @@ entries:
     date: 1963-09
     at: before 1963-09-21
     thread: china-foreign
-    c: Dugersuren 杜格尔苏伦, Mongolia's Foreign Minister, and *Su Min* 苏敏, Burma's acting Foreign Minister, cable Chen Yi 陈毅 on the PRC's fourteenth anniversary.
+    c: Dugersuren 杜格尔苏伦, Mongolia's Foreign Minister, and "Su Min" 苏敏, Burma's acting Foreign Minister, cable Chen Yi 陈毅 on the PRC's fourteenth anniversary.
     n: '[[w.chen-yi-nianpu]], 987. The words: 9月底10月初 (987). Names: Chen Yi.'
-    tags: [polity:prc, polity:mongolia, polity:burma, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:mn, polity:bu, name:chen-yi, ok:fields-place]
   - id: cal.1963-09.africa-2
     when: Sept.
     date: 1963-09
@@ -6737,7 +6794,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 111: all'
         - 'via x.1963-09-24.scscaa-presidium-session-september-24-1963: ?'
-    tags: [polity:cyprus, polity:ussr, polity:prc]
+    tags: [polity:cy, polity:ussr, polity:prc]
   - id: cal.1963-09.africa-3
     when: Sept.
     date: 1963-09
@@ -6749,7 +6806,7 @@ entries:
       c: 0c389e4b
       rows:
         - 'w.friedman-shadow-cold-war 135: all'
-    tags: [polity:algeria]
+    tags: [polity:dz]
   - id: cal.1963-09.china-2
     when: Sept.
     date: 1963-09
@@ -6763,7 +6820,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 136: all'
         - 'via x.1963.shao-he-algeria-midst-construction-shijie-zhishi-24: ?'
-    tags: [polity:prc, polity:algeria]
+    tags: [polity:prc, polity:dz]
   - id: cal.1963-09-30.china-leadership-12
     when: Sept. 30
     date: '1963-09-30'

@@ -15,13 +15,13 @@ LI = re.compile(r'<li (?:class="[^"]*" )?id="t-([^"]+)"')
 
 REGISTER = {
     "polities": {"us": {"name": "United States"}, "prc": {"name": "China (the People's Republic)"},
-                 "laos": {"name": "Laos"}, "pathet-lao": {"name": "Pathet Lao"},
+                 "la": {"aliases": ["laos"], "name": "Laos"}, "pathet-lao": {"name": "Pathet Lao"},
                  "drv": {"name": "Democratic Republic of Vietnam"}, "nlf": {"name": "NLF", "folded": "drv"},
-                 "congo-brazzaville": {"name": "Congo (Brazzaville)"}, "un": {"name": "United Nations", "org": True}},
-    "names": {"souvanna-phouma": {"polity": "laos"}, "souphanouvong": {"polity": "pathet-lao"},
+                 "cg": {"aliases": ["congo-brazzaville"], "name": "Congo (Brazzaville)"}, "un": {"name": "United Nations", "org": True}},
+    "names": {"souvanna-phouma": {"polity": "la"}, "souphanouvong": {"polity": "pathet-lao"},
               "thant-u": {"polity": "un"}},
     "places": {"state:*": ["us"], "city:*": ["us"]},
-    "threads": {"laos": ["laos", "us", "drv"]},
+    "threads": {"laos": ["la", "us", "drv"]},
 }
 UNITS = {"shaanxi": {"id": "shaanxi", "name": "Shaanxi", "c": "prc"},
          "fujian-roc": {"id": "fujian-roc", "name": "Fujian (Republic of China)", "c": "roc"}}
@@ -71,22 +71,22 @@ def test_nation_there_by_place(series, cal, register):
 
 def test_nation_about_by_people_tags_and_thread(series, cal, register):
     w = W(series, cal, E(tags=["name:souvanna-phouma"]))
-    assert w["tagged"]["nation"] == {"laos"} and w["there"]["nation"] == set()
-    w = W(series, cal, E(tags=["polity:congo-brazzaville"]))
-    assert w["tagged"]["nation"] == {"congo-brazzaville"}
+    assert w["tagged"]["nation"] == {"la"} and w["there"]["nation"] == set()
+    w = W(series, cal, E(tags=["polity:cg"]))
+    assert w["tagged"]["nation"] == {"cg"}
     w = W(series, cal, E(thread="laos"))                     # no tag that names a nation: the thread's (vis.address)
-    assert w["tagged"]["nation"] == {"laos", "us", "drv"}
+    assert w["tagged"]["nation"] == {"la", "us", "drv"}
     w = W(series, cal, E(thread="laos", tags=["name:souvanna-phouma"]))   # the tags first, as the register's address
-    assert w["tagged"]["nation"] == {"laos"}
+    assert w["tagged"]["nation"] == {"la"}
     w = W(series, cal, E(tags=["name:thant-u"]))             # an organization is no nation
     assert w["tagged"]["nation"] == set()
 
 
 def test_folded_polities(series, cal, register):
     assert W(series, cal, E(tags=["polity:nlf"]))["tagged"]["nation"] == {"drv", "rvn"}   # both Vietnams (the owner, Nov. 26, 2026)
-    assert W(series, cal, E(tags=["name:souphanouvong"]))["tagged"]["nation"] == {"laos"}
-    assert set(pp.nations()) == {"us", "prc", "laos", "drv", "congo-brazzaville"}
-    assert pp.nations()["prc"] == "China" and pp.nations()["congo-brazzaville"] == "Congo (Brazzaville)"
+    assert W(series, cal, E(tags=["name:souphanouvong"]))["tagged"]["nation"] == {"la"}
+    assert set(pp.nations()) == {"us", "prc", "la", "drv", "cg"}
+    assert pp.nations()["prc"] == "China" and pp.nations()["cg"] == "Congo (Brazzaville)"
 
 
 def test_state_by_place_and_tags(series, cal):
@@ -230,8 +230,9 @@ def test_places_line_new_york_state(series, cal, monkeypatch):
     assert ("city", "nyc") in pp.gather(series)
     ent = next(e for _, e in cal.entries() if "when" in e and e.get("place") in ("nyc", "new-york"))
     got = pp.line(ent, series)
-    assert '<a href="places-nyc.html">New York City</a>, <a href="places-new-york-state.html">New York</a>' in got
-    pp.reset()
+    city, state = '<a href="places-nyc.html">New York City</a>', '<a href="places-new-york-state.html">New York</a>'
+    assert city in got and state in got and got.index(city) < got.index(state)   # the city's tier before the State's
+    pp.reset()                          # (the line may name other places too: ruling 88, the places a line names)
 
 
 def test_places_line_short_names(series, cal, register, monkeypatch):

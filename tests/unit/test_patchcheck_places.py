@@ -42,8 +42,8 @@ def test_edit_list_with_an_unknown_key(tmp_path):
 
 
 def test_edit_three_keys(tmp_path):
-    assert run(tmp_path, edit("[washington, moscow, washington]")) == \
-        [f"{EID}: place: a gazetteer key, or a list of two [place]"]
+    # no cap on the list (ruling 88 as amended, Nov. 28, 2026: a run across places, in the line's order)
+    assert run(tmp_path, UPPERVILLE + edit("[washington, moscow, upperville-va]")) == []
 
 
 def test_edit_key_the_patch_adds(tmp_path):
@@ -65,8 +65,8 @@ ENTRY_PROBLEMS = [
     ({"place": "washington"}, []),
     ({"place": ["washington", "moscow"]}, []),
     ({"place": "nowhere-zz"}, [UNKNOWN[:-len(" [place]")]]),
-    ({"place": []}, ["place: a gazetteer key, or a list of two"]),
-    ({"place": ["washington", "moscow", "washington"]}, ["place: a gazetteer key, or a list of two"]),
+    ({"place": []}, ["place: a gazetteer key, or a list of them"]),
+    ({"place": ["washington", "moscow", "nowhere-zz"]}, [UNKNOWN[:-len(" [place]")]]),
 ]
 
 

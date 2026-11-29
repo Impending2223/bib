@@ -108,7 +108,7 @@ entries:
     also: [japan]
     c: 'Zhou Enlai, told that China''s first home-built ocean freighter, the *Yuejin*, sank suddenly on her first voyage from Qingdao to Japan, at once orders the Navy to send warships to the place to rescue; he does not sleep that night. At dawn on May 2 he writes to Mao and Peng Zhen in Hangzhou: by the crew''s report the *Yuejin* sank from three torpedo hits; to be prudent, make no formal statement until the facts are clear; and he sets up a special group to investigate.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 551 (May 1–2, 1963); [[w.peng-zhen-nianpu-1902]], IV, 261–262 (May 2, 1963, early morning; Peng Zhen receives Zhou Enlai''s letter to Mao and himself: the *Yuejin* 跃进号, China''s first ocean freighter, sunk on her first voyage from Qingdao to Japan; no formal statement until the facts are clear; on June 3 Xinhua, on instruction, states she sank on a reef). Made public: 1997. Names: Zhou Enlai, Mao Zedong, Peng Zhen.'
-    tags: [polity:prc, polity:japan, name:zhou-enlai, name:mao-zedong, name:peng-zhen, vis:only:prc]
+    tags: [polity:prc, polity:jp, name:zhou-enlai, name:mao-zedong, name:peng-zhen, vis:only:prc]
   - id: cal.1963-05-01.china-leadership-2
     when: May 1
     date: '1963-05-01'
@@ -133,8 +133,10 @@ entries:
     place: peking
     thread: china-zhou
     also: [china-united-front]
+    follows:
+      - cal.1963-05-01.china-leadership-2
     c: Peking. Zhou Enlai attends the May Day celebration of 3 million of the capital's people, and spends the holiday with international friends from the five continents, delegates of the brother nationalities and returned overseas Chinese.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 359 (May 1, 1963). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 359 (May 1, 1963). The order: after [[cal.1963-05-01.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 358–59, 359). Names: Zhou Enlai.'
     src:
       c: 4657117a
       rows:
@@ -145,8 +147,10 @@ entries:
     date: '1963-05-01'
     place: peking
     thread: china-zhou-foreign
+    follows:
+      - cal.1963-05-01.china-leadership-3
     c: Peking. Zhou Enlai spends May Day night with the capital's people and the foreign guests.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 359 (May 1, 1963; 晚上). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 359 (May 1, 1963; 晚上). The order: after [[cal.1963-05-01.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 359, its order on the page). Names: Zhou Enlai.'
     src:
       c: dcb78dfb
       rows:
@@ -180,14 +184,14 @@ entries:
       - phnom-penh
     thread: china-foreign
     c: Liu Shaoqi, with Chen Yi and others, leaves Kunming for a friendly visit to Cambodia;{1} about noon they reach Phnom Penh, where Sihanouk welcomes them.{2}
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 575–576 (May 1, 1963); [[w.yang-shangkun-riji]], II, 275 (May 1, 1963; Liu Shaoqi''s party reaches Phnom Penh at noon, safely); [[w.chen-yi-nianpu]], 964 (May 1, 1963; Chen Yi with Liu and Wang Guangmei leaves Kunming for Cambodia, in the morning after the May Day rally, and reaches Phnom Penh 金边). The hour is the arrival''s: Yang''s diary has the party in Phnom Penh at midday, May 1, which the Liu nianpu''s "noon" for the departure (中午, II, 575–576) cannot be, and Chen Yi''s nianpu has the departure in the morning, after the May Day rally at Kunming (964). Names: Liu Shaoqi, Chen Yi, Sihanouk.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 575–576 (May 1, 1963; at noon, with Chen Yi and others, leaves Kunming for Phnom Penh on a friendly visit to Cambodia, and is welcomed there by Sihanouk); [[w.yang-shangkun-riji]], II, 275 (May 1, 1963; Liu Shaoqi''s party reaches Phnom Penh at noon, safely); [[w.chen-yi-nianpu]], 964 (May 1, 1963; Chen Yi with Liu and Wang Guangmei leaves Kunming for Cambodia, in the morning after the May Day rally, and reaches Phnom Penh 金边, no hour given, no welcome named). The hour is the arrival''s: Yang''s diary has the party in Phnom Penh at midday, May 1, which the Liu nianpu''s "noon" for the departure (中午, II, 575–576) cannot be, and Chen Yi''s nianpu has the departure in the morning, after the May Day rally at Kunming (964). Names: Liu Shaoqi, Chen Yi, Sihanouk.'
     src:
-      c: 9d7133a6
+      c: 1e8c4b1b
       rows:
-        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 575–576: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 575–576: 1, 2'
         - 'w.yang-shangkun-riji II, 275: 2'
-        - 'w.chen-yi-nianpu 964: ?'
-    tags: [polity:prc, polity:cambodia, name:liu-shaoqi, name:chen-yi, name:norodom-sihanouk]
+        - 'w.chen-yi-nianpu 964: 1'
+    tags: [polity:prc, polity:kh, name:liu-shaoqi, name:chen-yi, name:norodom-sihanouk]
     time_zone: Asia/Phnom_Penh
   - id: cal.1963-05-01.china-leadership-7
     when: May 1
@@ -230,8 +234,10 @@ entries:
     date: '1963-05-01'
     place: xian
     thread: china-center
+    follows:
+      - cal.1963-05-01.china-leadership-9
     c: Xi'an 西安. Zhu De 朱德 hears Wang Lin 王林, alternate secretary of the Center's Northwest Bureau 中共中央西北局, and Zhao Shouyi 赵守一, a secretary of the Shaanxi committee's Secretariat 中共陕西省委书记处.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1874. Made public: 2016. Names: Zhu De, Wang Lin, Zhao Shouyi.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1874. Made public: 2016. The order: after [[cal.1963-05-01.china-leadership-9]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1874, its order on the page). Names: Zhu De, Wang Lin, Zhao Shouyi.'
     tags: [polity:prc, name:zhu-de, vis:only:prc, name:wang-lin, name:zhao-shouyi]
   - id: cal.1963-05-01.china-liu
     when: May 1
@@ -252,7 +258,7 @@ entries:
       rows:
         - 'w.chen-yi-nianpu 964: ?'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 576: ?'
-    tags: [polity:prc, polity:cambodia, name:liu-shaoqi, name:wang-guangmei, name:chen-yi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:liu-shaoqi, name:wang-guangmei, name:chen-yi, name:norodom-sihanouk]
     time_zone: Asia/Phnom_Penh
     variants:
       - unit: '3'
@@ -443,7 +449,7 @@ entries:
       c: 8d4e80e7
       rows:
         - 'w.zhou-enlai-waijiao-huodong 359: all'
-    tags: [polity:prc, polity:guinea, name:zhou-enlai]
+    tags: [polity:prc, polity:gn, name:zhou-enlai]
     time_range:
       - 1963-05-02T04:00Z
       - 1963-05-02T10:00Z
@@ -461,7 +467,7 @@ entries:
       c: 9da6dfad
       rows:
         - 'w.zhou-enlai-waijiao-huodong 359: all'
-    tags: [polity:prc, polity:guinea, name:zhou-enlai, name:camara-mamadi]
+    tags: [polity:prc, polity:gn, name:zhou-enlai, name:camara-mamadi]
     time_range:
       - 1963-05-02T11:00Z
       - 1963-05-02T14:00Z
@@ -478,7 +484,7 @@ entries:
     c: Peking to Hangzhou.{1} By Wu Lengxi's account Deng Xiaoping, Peng Zhen, Lu Dingyi and Kang Sheng, with Wu, Yao Zhen and Fan Ruoyu, leave in the morning for the enlarged Standing Committee Mao has called at Hangzhou.{2} The weather puts them down at Nanjing for a short stay. At Hangzhou, where the day's heat is 34 degrees, they lodge at the new Xiling Hotel with the regional bureaus' secretaries and Tan Zhenlin, Li Fuchun, Bo Yibo and Liao Luyan; Chen Boda, there before them, is in a villa by the West Lake.{3}
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 561–562 ("on the morning of May 2, after May Day"; the first modern hotel in Hangzhou; Liu Shaoqi, abroad on a state visit, not at the meeting); [[w.peng-zhen-nianpu-1902]], IV, 261 (May 2, 1963; Peng Zhen to Hangzhou for Mao''s small meeting on socialist education in the villages). Made public: 1999. Names: Deng Xiaoping, Peng Zhen, Lu Dingyi, Kang Sheng, Tan Zhenlin, Li Fuchun, Bo Yibo, Chen Boda, Mao Zedong, Wu Lengxi, Yao Zhen, Fan Ruoyu, Liao Luyan. Check: Wu''s days cannot stand as he has them: Yang''s diary and Deng''s nianpu have Deng, Kang Sheng and Wu Xiuquan at Pyongyang May 2–4, Deng back in Peking May 4, at Zhou Enlai''s meeting there May 8, and on the train to Hangzhou only on May 10 ([[w.yang-shangkun-riji]], II, 275–277; [[w.deng-xiaoping-nianpu-1904]], III, 1756–1757), and the Mao nianpu has Mao at Shanghai May 3 to 5 and at Hangzhou from May 6 ([[w.zedong-mao-zedong-nianpu]], V). Wu''s own days of the Hangzhou meetings are not settled by a record. Peng Zhen''s nianpu has Peng Zhen at Hangzhou May 2 to 12 (IV, 261), and Yang''s diary of May 2 has him telephone, asking three secretaries to Hangzhou (II, 275). Yang''s diary has Deng and Kang Sheng''s party go to Hangzhou by train on May 10 at 3:30 p.m., the weather being bad (II, 277), and Deng''s nianpu has him at Mao''s meetings there from that day (III, 1757).'
     src:
-      c: 30b307f7
+      c: dbe4294e
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 561–562: 1, 2, 3'
         - 'w.peng-zhen-nianpu-1902 IV, 261: ?'
@@ -526,7 +532,7 @@ entries:
     also: [china-foreign]
     c: Liu Shaoqi, with Sihanouk, visits Siem Reap, sees the Angkor ruins and tours the town.
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 576 (May 2, 1963); [[w.chen-yi-nianpu]], 964 (May 2, 1963; Chen Yi with Liu and Wang Guangmei at Siem Reap 暹粒, at the permanent exhibition on the Sangkum''s achievements and at Angkor 吴哥). Names: Liu Shaoqi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:liu-shaoqi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:liu-shaoqi, name:norodom-sihanouk]
   - id: cal.1963-05-02.china-leadership-7
     when: May 2
     date: '1963-05-02'
@@ -843,7 +849,7 @@ entries:
     also: [cuba, china]
     c: 'The Presidium on Castro''s stay. The Chinese Ambassador''s conduct at the May Day reception: Kuznetsov to summon him. The treaty with Cuba, Alekseyev reporting: the positions settled in the exchange of views. The sugar price, 120 rubles a ton, openly; a confidential letter to the people''s democracies. Pliyev recalled, for illness. Castro''s program: Irkutsk to Bratsk by train, Moscow to Kiev by car, a gun for him in Tashkent. The plenum moved to June 18; Demichev to Bulgaria, Podgorny to Romania.'
     n: 'Protocol 95. [[w.prezidium-tsk-kpss-1954]], I, 715–16 (doc. 289, Malin''s notes; Gromyko, Kuznetsov, Alekseyev and Malinovsky present); III, 513 (the headings; P 95/I, the plenum). Made public: 2003. Names: Castro, Kuznetsov, Alekseyev, Pliyev, Demichev, Podgorny.'
-    tags: [name:castro-fidel, name:kuznetsov-vasily-v, name:alekseyev-aleksandr-i, name:pliyev-issa-a, name:demichev-pyotr-n, name:podgorny-nikolai-v, polity:ussr, polity:cuba, polity:prc, polity:romania]
+    tags: [name:castro-fidel, name:kuznetsov-vasily-v, name:alekseyev-aleksandr-i, name:pliyev-issa-a, name:demichev-pyotr-n, name:podgorny-nikolai-v, polity:ussr, polity:cu, polity:prc, polity:ro]
   - id: cal.1963-05-03.china-leadership
     when: May 3
     date: '1963-05-03'
@@ -857,7 +863,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, May 3, 1963: 1, 2, 3, 4'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 281–282: 2, 4'
-    tags: [polity:prc, polity:guinea, name:mao-zedong, name:ke-qingshi, vis:only:prc+guinea, name:ye-jizhuang]
+    tags: [polity:prc, polity:gn, name:mao-zedong, name:ke-qingshi, vis:only:prc+gn, name:ye-jizhuang]
     time_range:
       - 1963-05-03T04:00Z
       - 1963-05-03T10:00Z
@@ -877,7 +883,7 @@ entries:
       c: 396c15f4
       rows:
         - 'w.zhou-enlai-waijiao-huodong 359: all'
-    tags: [polity:prc, polity:ceylon, name:zhou-enlai, vis:only:prc+ceylon, name:sabri-ali]
+    tags: [polity:prc, polity:lk, name:zhou-enlai, vis:only:prc+lk, name:sabri-ali]
     time_zone: Asia/Shanghai
   - id: cal.1963-05-03.china-leadership-4
     when: May 3–5
@@ -888,7 +894,7 @@ entries:
     c: 'Hangzhou, the eighth floor of the Xiling Hotel, west end.{1} By Wu Lengxi''s account Deng Xiaoping, three mornings, May 3 to 5, chairs the exchange of views on the Peking and Hangzhou drafts: Peng Zhen, Lu Dingyi, Chen Boda and Kang Sheng, the drafters Wu Lengxi, Yao Zhen, Fan Ruoyu and Wang Li, and Kang Sheng''s secretary, Li Xin;{2} Lin Ke sits the three days and takes both sides'' views to Mao. Wu opens: Peking''s drafters find Chen''s draft short on practice and on the Soviet views, long on general principle, a textbook; Chen answers that Mao asked it to begin from contradictions. Lu Dingyi faults both; Deng and Peng Zhen fault Peking''s draft and ask that Chen''s be tied closer to the open polemic.{3}'
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 563–565 (the meeting "at first cold," Wu speaking first; Chen Boda, "who held himself high," displeased at the manner of discussion, in which the drafters call out and answer at once; Deng: all views may be said, anyone''s may be refuted; Peking''s draft strong on the real situation and the actual contradictions, short on theory; Deng asks Lin Ke, as the sessions end, whether he has told Mao all; Lin Ke has, and Mao will talk after the meeting). Made public: 1999. Names: Deng Xiaoping, Peng Zhen, Lu Dingyi, Chen Boda, Kang Sheng, Mao Zedong, Wu Lengxi, Yao Zhen, Fan Ruoyu, Wang Li, Li Xin, Lin Ke. Check: Wu''s days cannot stand as he has them: Yang''s diary and Deng''s nianpu have Deng, Kang Sheng and Wu Xiuquan at Pyongyang May 2–4, Deng back in Peking May 4, at Zhou Enlai''s meeting there May 8, and on the train to Hangzhou only on May 10 ([[w.yang-shangkun-riji]], II, 275–277; [[w.deng-xiaoping-nianpu-1904]], III, 1756–1757), and the Mao nianpu has Mao at Shanghai May 3 to 5 and at Hangzhou from May 6 ([[w.zedong-mao-zedong-nianpu]], V). Wu''s own days of the Hangzhou meetings are not settled by a record.'
     src:
-      c: 5278e1f9
+      c: '99074841'
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 563–565: 1, 2, 3'
     tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, name:lu-dingyi, name:chen-boda, name:kang-sheng, name:mao-zedong, vis:only:prc, name:fan-ruoyu, name:li-xin, name:lin-ke, name:wang-li, name:wu-lengxi, name:yao-zhen]
@@ -905,7 +911,7 @@ entries:
     also: [china-foreign]
     c: Liu Shaoqi visits Kompong Cham, tours the China-built Cambodia-China Friendship Textile Mill and watches traditional boat races on the Mekong; in the afternoon he is back in Phnom Penh and at Sihanouk's state banquet speaks.
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 576 (May 3, 1963); [[w.chen-yi-nianpu]], 964–965 (May 3, 1963, morning, Chen Yi with Liu and Wang Guangmei from Siem Reap to Kompong Cham 磅湛 and the Cambodia–China Friendship Textile Mill, where they are given the mill''s and Kompong Cham''s products and sign the visitors'' book; 8:30 p.m., Sihanouk''s state banquet in the guesthouse of the Prince''s villa, the performance after it, and flowers to Princess Bopha Devi 帕花·德维 and the artists). Names: Liu Shaoqi, Sihanouk.'
-    tags: [polity:prc, polity:cambodia, name:liu-shaoqi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:liu-shaoqi, name:norodom-sihanouk]
     time_range:
       - 1963-05-02T23:00Z
       - 1963-05-03T05:00Z
@@ -1075,11 +1081,11 @@ entries:
     follows:
       - cal.1963-05-04.elections-1964
     c: 'The afternoon of the wedding, some three hours after it, before the press is told. Rockefeller telephones Goldwater at the Westchester Apartments: sorry to miss a coming dinner at which he was to pay him tribute.{1} Goldwater to his wife: "Rockefeller just got married." Peggy Goldwater: "Bully for him!"{2} David Rockefeller calls Javits; Hinman, Representatives Morse, Sibal and Mathias among others, to sound and reassure them.{3}'
-    n: '[[w.novak-agony-of-the-g]], 140–41 & n.1 (the calls; some three hours after the wedding); [[w.smith-on-his-own-terms]], 407 (the call to Goldwater after the wedding and lunch; the dinner; Peggy Goldwater). See [[cal.1963-05-04.elections-1964]]. Names: Rockefeller, Goldwater, David Rockefeller, Javits, Hinman, Morse, Sibal, Mathias.'
+    n: '[[w.novak-agony-of-the-g]], 140–41 (the calls; some three hours after the wedding); [[w.smith-on-his-own-terms]], 407 (the call to Goldwater after the wedding and lunch; the dinner; Peggy Goldwater). See [[cal.1963-05-04.elections-1964]]. Names: Rockefeller, Goldwater, David Rockefeller, Javits, Hinman, Morse, Sibal, Mathias.'
     src:
       c: 2b415760
       rows:
-        - 'w.novak-agony-of-the-g 140–41 & n.1: 1, 3'
+        - 'w.novak-agony-of-the-g 140–41: 1, 3'
     tags: [name:rockefeller-nelson, name:goldwater-barry-m, name:rockefeller-david, name:javits-jacob-k, name:hinman-george-l, name:morse-frank-b, name:sibal-abner-w, name:mathias-charles-mcc-jr]
     aliases: [cal.1963-05-04.elections-1964-3]
     time_range:
@@ -1108,7 +1114,7 @@ entries:
       c: 6b84cf26
       rows:
         - 'w.zhou-enlai-waijiao-huodong 359: all'
-    tags: [polity:prc, polity:algeria, name:zhou-enlai]
+    tags: [polity:prc, polity:dz, name:zhou-enlai]
     time_range:
       - 1963-05-04T04:00Z
       - 1963-05-04T10:00Z
@@ -1121,13 +1127,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1963-05-04.china-leadership-2
     c: Peking, Xihuating. Zhou Enlai receives the Mali government's cultural delegation headed by the High Commissioner for Youth and Sports.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 359 (May 4, 1963; 下午3时30分). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 359 (May 4, 1963; 下午3时30分). The order: after [[cal.1963-05-04.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 359, its order on the page). Names: Zhou Enlai.'
     src:
       c: 7410b0d7
       rows:
         - 'w.zhou-enlai-waijiao-huodong 359: all'
-    tags: [polity:prc, polity:mali, name:zhou-enlai]
+    tags: [polity:prc, polity:ml, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1963-05-04.china-leadership-4
     when: May 4
@@ -1137,7 +1145,7 @@ entries:
     also: [china-foreign]
     c: Liu Shaoqi talks with Sihanouk at Kirirom, a resort 100 kilometers southwest of Phnom Penh.
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 576 (May 4, 1963); [[w.chen-yi-nianpu]], 965 (May 4, 1963, 9:30 a.m., Chen Yi with Liu and Wang Guangmei leaves Phnom Penh for Kirirom 基里隆; afternoon, in the talks). Names: Liu Shaoqi, Sihanouk. Check: the book prints 基里隆.'
-    tags: [polity:prc, polity:cambodia, name:liu-shaoqi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:liu-shaoqi, name:norodom-sihanouk]
     time_range:
       - 1963-05-04T05:00Z
       - 1963-05-04T11:00Z
@@ -1284,7 +1292,7 @@ entries:
         - 'via x.2006.kcw-p526-27-1963-05-05: 1'
         - 'w.prezidium-tsk-kpss-1954 I, 720: 1'
         - 'via x.1963-06-07.presidium-stenogram-june-7: 1'
-    tags: [name:khrushchev-nikita-s, name:castro-fidel, vis:only:ussr+cuba]
+    tags: [name:khrushchev-nikita-s, name:castro-fidel, vis:only:ussr+cu]
   - id: cal.1963-05-05.elections-1964
     when: May 5
     date: '1963-05-05'
@@ -1340,7 +1348,7 @@ entries:
     also: [china-foreign]
     c: Liu Shaoqi, at the farewell banquet in Phnom Penh, says the two countries will, as before, support each other closely in the struggle against imperialist aggression and interference and for national sovereignty and territorial integrity, and their peoples will live in amity through the generations.
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 576 (May 5, 1963); [[w.chen-yi-nianpu]], 965 (May 5, 1963, noon, the government hotel 政府饭店; Chen Yi present). Names: Liu Shaoqi.'
-    tags: [polity:prc, polity:cambodia, name:liu-shaoqi]
+    tags: [polity:prc, polity:kh, name:liu-shaoqi]
     time_range:
       - 1963-05-05T05:00Z
       - 1963-05-05T07:00Z
@@ -1361,7 +1369,7 @@ entries:
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 576: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 282: all'
         - 'w.chen-yi-nianpu 965: ?'
-    tags: [polity:prc, polity:cambodia, name:liu-shaoqi, name:norodom-sihanouk]
+    tags: [polity:prc, polity:kh, name:liu-shaoqi, name:norodom-sihanouk]
     time_zone: Asia/Phnom_Penh
   - id: cal.1963-05-05.china-leadership-6
     when: May 5
@@ -1388,7 +1396,7 @@ entries:
     also: [china-foreign]
     c: Chen Yi 陈毅 with Liu Shaoqi 刘少奇 back from Kirirom to Phnom Penh 金边; calls on Prince Norodom Kantol 诺罗敦·康托尔, Cambodia's Prime Minister.
     n: '[[w.chen-yi-nianpu]], 965. The words: 上午 (965). Names: Chen Yi, Liu Shaoqi, Kantol.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:liu-shaoqi, name:norodom-kantol]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:liu-shaoqi, name:norodom-kantol]
     time_range:
       - 1963-05-04T23:00Z
       - 1963-05-05T05:00Z
@@ -1400,9 +1408,11 @@ entries:
     place: phnom-penh
     thread: china-four-cleanups
     also: [china-liu, china-foreign]
+    follows:
+      - cal.1963-05-05.china-leadership-4
     c: Phnom Penh 金边, the royal palace. Chen Yi 陈毅 with Liu Shaoqi 刘少奇 and Wang Guangmei 王光美 takes leave of the Queen.
-    n: '[[w.chen-yi-nianpu]], 965. Names: Chen Yi, Liu Shaoqi, Wang Guangmei.'
-    tags: [polity:prc, polity:cambodia, name:chen-yi, name:liu-shaoqi, ok:fields-time, name:wang-guangmei]
+    n: '[[w.chen-yi-nianpu]], 965. The order: after [[cal.1963-05-05.china-leadership-4]], the printed order alone ([[w.chen-yi-nianpu]], 965, its order on the page). Names: Chen Yi, Liu Shaoqi, Wang Guangmei.'
+    tags: [polity:prc, polity:kh, name:chen-yi, name:liu-shaoqi, ok:fields-time, name:wang-guangmei]
   - id: cal.1963-05-05.china-leadership-9
     when: May 5
     date: '1963-05-05'
@@ -1607,7 +1617,7 @@ entries:
     also: [cuba]
     c: 'The Presidium at lunch, Protocol 95 continued. Khrushchev: plants to be bought abroad, for 50,000 tons of lavsan, for film, for transistors; substitutes for rubber and fats. Castro to be shown a launch position of an intercontinental missile. Adopted: Cuba''s raw sugar for 1963 at 120 rubles a ton, 6 cents a pound, against 79.37, the difference of some 50 million rubles off Cuba''s credit; Khrushchev''s letter on it to the leaders of six socialist countries.'
     n: 'Protocol 95, continued. [[w.prezidium-tsk-kpss-1954]], I, 716 (doc. 289, Malin''s notes); III, 513–17 (P 95/IX, Khrushchev''s letter, and Kosygin and Dymshits''s note). See [[cal.1963-05-03.soviet-union-leadership]]. Made public: 2003. Names: Khrushchev, Castro.'
-    tags: [name:khrushchev-nikita-s, name:castro-fidel, polity:ussr, polity:cuba, polity:poland, polity:gdr, polity:czechoslovakia, polity:romania]
+    tags: [name:khrushchev-nikita-s, name:castro-fidel, polity:ussr, polity:cu, polity:pl, polity:ddr, polity:cs, polity:ro]
   - id: cal.1963-05-06.china-leadership
     when: May 6
     date: '1963-05-06'
@@ -1627,8 +1637,10 @@ entries:
     date: '1963-05-06'
     place: kunming
     thread: china-liu
+    follows:
+      - cal.1963-05-06.china-leadership-4
     c: Liu Shaoqi returns to Kunming.{1}
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 576 (May 6, 1963); [[w.yang-shangkun-riji]], II, 276 (May 6, 1963; Liu Shaoqi''s party safely back at Kunming); [[w.chen-yi-nianpu]], 965 (May 6, 1963; Chen Yi leaves Phnom Penh with Liu and Wang Guangmei at 8:30 a.m. and reaches Kunming at noon). Names: Liu Shaoqi.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 576 (May 6, 1963); [[w.yang-shangkun-riji]], II, 276 (May 6, 1963; Liu Shaoqi''s party safely back at Kunming); [[w.chen-yi-nianpu]], 965 (May 6, 1963; Chen Yi leaves Phnom Penh with Liu and Wang Guangmei at 8:30 a.m. and reaches Kunming at noon). The order: after [[cal.1963-05-06.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 276, its order on the page). Names: Liu Shaoqi.'
     src:
       c: 42cca581
       rows:
@@ -1659,8 +1671,10 @@ entries:
     date: '1963-05-06'
     place: peking
     thread: china-economy
+    follows:
+      - cal.1963-05-06.china-leadership
     c: Peking 北京. Yang Shangkun 杨尚昆 with Xi Zhanyuan 郗占元 on streamlining in the provinces.
-    n: '[[w.yang-shangkun-riji]], II, 276 (May 6, 1963). The words: 下午找郗占元同志谈各省精简工作的情况 (II, 276). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Xi Zhanyuan.'
+    n: '[[w.yang-shangkun-riji]], II, 276 (May 6, 1963). The words: 下午找郗占元同志谈各省精简工作的情况 (II, 276). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-05-06.china-leadership]], [[w.yang-shangkun-riji]], II, 276 (the Secretariat 上午; Xi Zhanyuan 下午). Names: Yang Shangkun, Xi Zhanyuan.'
     src:
       c: cd4bc95d
       rows:
@@ -1688,7 +1702,7 @@ entries:
     also: [africa]
     c: Chen Yi 陈毅 cables Ahmed Ben Bella, Algeria's Prime Minister, his condolences on the death of the Foreign Minister, Mohamed Khemisti 穆罕默德·赫米斯提.
     n: '[[w.chen-yi-nianpu]], 965. Names: Chen Yi, Ben Bella.'
-    tags: [polity:prc, polity:algeria, name:chen-yi, name:ben-bella-ahmed, ok:fields-place]
+    tags: [polity:prc, polity:dz, name:chen-yi, name:ben-bella-ahmed, ok:fields-place]
   - id: cal.1963-05-06.china-leadership-5
     when: May 6
     date: '1963-05-06'
@@ -1749,7 +1763,7 @@ entries:
     c: Birmingham.{1} The jails full.{2}
     n: '[[w.mann-walls-of-jericho]], 349 (twenty-five hundred into Kelly Ingram Park and downtown; Shuttlesworth hosed; the negotiations that night); [[w.branch-parting-the-waters]], 775–80. Check: Branch, 775–80: decoy lines from the Sixteenth Street Baptist Church at noon, six hundred pickets downtown, then Walker''s "general charge," Bevel''s "freedom dash"; more than three thousand in the business district, no arrests, the jails full; Walker''s false fire alarms and dog whistles; by three a riot of rocks and hoses at the park; a monitor gun pins Shuttlesworth to the church wall, hospitalized; Connor: "I wish they had carried him away in a hearse". To check: *Birmingham News*, May 7, 1963, at 1; [*New York Times*, May 8, 1963](https://timesmachine.nytimes.com/timesmachine/1963/05/08/issue.html), at 1, 28, 29 (cited by [[w.garrow-bearing-the-cross]], 254 n.27). Check: the record. [[w.garrow-bearing-the-cross]], 253–55 (the jails full; not the troopers). See [[cal.1963-05-02.alabama]].'
     src:
-      c: f06a0363
+      c: 844750b2
       rows:
         - 'w.garrow-bearing-the-cross 253–55: 1, 2'
         - 'via w.garrow-bearing-the-cross 254 n.27a: 1, 2'
@@ -1775,7 +1789,7 @@ entries:
     c: 'Birmingham.{1} The Senior Citizens Committee, some eighty, called by Smyer: Sheriff Bailey, the police at the breaking point;{2} Marshall, for a negotiated peace.{3} They authorize the merchants'' negotiators, two or three dissenting.{4}'
     n: '[[w.garrow-bearing-the-cross]], 253–55; [[w.branch-parting-the-waters]], 775–81. Check: Branch, 775–80: seventy of the "big mules" at the Chamber of Commerce before noon; an old ex-governor, the industrial committee''s chairman, for martial law under Wallace; Burke Marshall against it, the "root of the demonstrations" a denial of constitutional rights; recessed for lunch amid the demonstrators, reassembled in the afternoon; "only a handful of dissenting votes". To check: *Birmingham News*, May 7, 1963, at 1; [*New York Times*, May 8, 1963](https://timesmachine.nytimes.com/timesmachine/1963/05/08/issue.html), at 1, 28, 29 (cited by [[w.garrow-bearing-the-cross]], 254 n.27); Allison et al. to Moore, May 8 and 9, 1963 (on May 7), Eugene "Bull" Connor Papers, Birmingham Public Library Archives (cited by [[w.garrow-bearing-the-cross]], 255 n.28). See [[cal.1963-04-03.alabama]]. Names: Marshall.'
     src:
-      c: 2d11df18
+      c: 8b7f0e94
       rows:
         - 'w.garrow-bearing-the-cross 253–55: 1, 2, 3, 4'
         - 'via w.garrow-bearing-the-cross 254 n.27b: 2, 3, 4'
@@ -2086,6 +2100,7 @@ entries:
   - id: cal.1963-05-08.vietnam
     when: May 8
     date: '1963-05-08'
+    place: hue
     thread: vietnam
     c: Huế, the Buddha's birthday.{1} Buddhist flags banned;{2} a crowd at the radio station for Trí Quang's address, refused.{3} Troops and armored cars fire;{4} eight killed by the consul's first count.{5} The government blames the Viet Cong.{6}
     n: 'FRUS 1961–63, III, docs. [112](https://history.state.gov/historicaldocuments/frus1961-63v03/d112), [117](https://history.state.gov/historicaldocuments/frus1961-63v03/d117), [118](https://history.state.gov/historicaldocuments/frus1961-63v03/d118); doc. [116](https://history.state.gov/historicaldocuments/frus1961-63v03/d116) (Helble, May 10: the order on the flags; the Civil Guard''s unit fired; the government''s line). [Report of the United Nations Fact-Finding Mission to South Viet-Nam](https://digitallibrary.un.org/record/729703), U.N. Doc. A/5630 (Dec. 7, 1963) (Viet. II.I.3). [[w.miller-misalliance]], 260–68 (260–61: the crowd, the tape refused, the armored car, the explosion and the shots, the government''s line; 266–67: the ban of May 6, the flags torn down May 7, Trí Quang''s remarks); [[w.schulimson-joint-chiefs-of-staff]], 304–305 (not the count); [[w.futrell-united-states-air-force]], 185 (the flag rule; the troops sent to break up the rally); [[w.moyar-triumph-forsaken]], 212–13 (the order enforced after the Catholic celebrations; the crowd at Từ Đàm and the radio station; the tape refused; hoses, blanks, then the deaths; the government''s line); [[w.bernstein-guns-or-butter]], 327 (two armored cars of Nhu''s special forces fire; the Nhus blame the Viet Cong); [[w.sorensen-kennedy]], 657 (troops broke up a demonstration against a ban on the Buddhists'' banner); [[w.kaplan-mcnamara-ascendancy-1961-1965]], 285; [[w.selverstone-kennedy-withdrawal]], 118 (the Huế radio station crowd, the Buddhist flag against the decree on flags, troops, Diệm blames the Communists; 126, 133 refer back to the May 8 incident); [[w.ball-past-has-another-pattern]], 370 (in May, a demonstration at which Vietnamese soldiers kill nine Buddhists; no day; the entry has eight by the consul''s first count); [[w.sen-church-alleged-assassination-plots]], 217 (troops in Huế fired on Buddhists celebrating the Buddha''s birthday and carrying the Buddhist flag against edicts banning religious flags, "killing nine and wounding fourteen"; not the radio station, Trí Quang, armored cars or the consul''s count); [[w.lich-su-khang-chien-chong-my]], III, 305–09 (the Buddha''s birthday at Huế; the night of May 8 a crowd of thousands of monks, nuns and believers at the radio station). Check: Bernstein, 327, gives nine killed and fourteen wounded. Check: Selverstone, 118, gives "killed and injured over twenty"; the entry counts eight killed. To check: [[w.schecter-new-face-of-buddha]]; [[w.luu-buddhist-crises-in-vietnam]]; [[w.mau-sau-thang-phap-nan]]; [[w.moyar-political-monks]]; [[w.mcallister-only-religions-count-in]]; [[w.miller-religious-revival-and-the]]; [[w.hammer-death-in-november]]; [[w.jacobs-cold-war-mandarin]]; [[w.winters-year-of-the-hare]]; [[w.jones-death-of-a-generation]]; [[w.shaw-lost-mandate-of-heaven-2015]]; [[w.cung-phong-trao-phat-giao]]; [[w.luan-ben-giong-lich-su]]; [[w.gheddo-cross-and-the-bo]]; [[w.tue-cong-cuoc-tranh-dau]]; Diệm''s telegram no. 9195, May 6, 1963, the ban, printed in Lê Cung, *Phong Trào Phật Giáo Miền Nam Việt Nam 1963* (2005), 355 (cited by [[w.miller-misalliance]], 266 n.66); the Huế police chief''s telegram no. 249-VP/M, May 10, 1963, quoted in Lê Cung, 150 (cited by [[w.miller-misalliance]], 267 n.69); [[w.minh-vietnamese-engaged-buddhism]]; [[w.ford-cold-war-monks]]; [[w.hanh-vietnam]]; [[w.halberstam-making-of-a-quagmire]]; [[w.browne-new-face-of-war]]; [[w.higgins-our-vietnam-nightmare-1965]]; [[w.prochnau-once-upon-a-distant]]; [[w.blair-lodge-in-vietnam]]; Hearings before a Subcommittee of the Committee on Appropriations, House of Representatives, Foreign Operations Appropriations for 1964, 88th Cong, 1st sess (Washington, 1963), pt 3, pp 264–65 (cited by [[w.futrell-united-states-air-force]], 185 n.2); Diệm''s order to the province chiefs and mayors, quoted in Lê Cung, Phong Trào Phật Giáo Miền Nam Việt Nam, Năm 1963 (1999), 298 (cited by [[w.moyar-triumph-forsaken]], 212 n.36). Names: Thích Trí Quang, Helble. Check: Miller, 261, gives nine dead, seven at the scene and two within hours, and an explosion with the gunfire. Check: Futrell, 185, places the rally in Saigon and has an explosion kill several when the Civil Guard moved to break it up; the consul''s reports are from Huế (doc. 112). Check: Moyar, 213, gives nine dead and fourteen wounded, from troops'' fire, an agitator''s explosives, or both, "in a sequence that cannot be inferred from the existing evidence."'
@@ -2380,7 +2395,7 @@ entries:
     also: [comecon]
     c: 'The Presidium at lunch, Khrushchev presiding. Comecon: no advances on goods for hard currency; the GDR''s industry to be loaded, with the Czechs, Poles, Hungarians, Bulgarians and Romanians on mutual benefit; "выступаем как плохие торговцы" (we come forward as poor traders) with the capitalist and Afro-Asian countries. Investment for 1964: 18 billion rubles, up to 3 for chemistry, no more for defense than this year, 300 million more for farming.'
     n: 'Protocol 96. [[w.prezidium-tsk-kpss-1954]], I, 717–18 (doc. 290, Malin''s notes); III, 517–20 (the protocol dated May 9: P 96/16 of May 7, on the Comecon Executive Committee''s meeting in Warsaw, May 10–13, and Lesechko''s note). Check: the day; vol. III''s editors have the session on May 9 (III, 518 n.б), Malin''s notes May 8, at lunch. Made public: 2003. Names: Khrushchev.'
-    tags: [name:khrushchev-nikita-s, polity:ussr, polity:gdr]
+    tags: [name:khrushchev-nikita-s, polity:ussr, polity:ddr]
   - id: cal.1963-05-08.china-leadership
     when: May 8
     date: '1963-05-08'
@@ -2405,8 +2420,10 @@ entries:
     date: '1963-05-08'
     place: peking
     thread: china-zhou
+    follows:
+      - cal.1963-05-08.china-leadership
     c: Zhou Enlai tours the switchboard of the Zhongnanhai telecommunications office.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 552 (May 8, 1963); [[w.yang-shangkun-riji]], II, 276 (May 8, 1963; 3 p.m., at Huairen Tang, a photograph with Zhou at its center of the staff of the 39th Bureau 39局 (the Zhongnanhai telephone bureau), the confidential bureau and offices; then the visit to the 39th Bureau; Yang there). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 552 (May 8, 1963); [[w.yang-shangkun-riji]], II, 276 (May 8, 1963; 3 p.m., at Huairen Tang, a photograph with Zhou at its center of the staff of the 39th Bureau 39局 (the Zhongnanhai telephone bureau), the confidential bureau and offices; then the visit to the 39th Bureau; Yang there). Made public: 1997. The order: after [[cal.1963-05-08.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 552, its order on the page). Names: Zhou Enlai.'
     src:
       c: bb2f77b9
       rows:
@@ -2436,8 +2453,10 @@ entries:
     place: hangzhou
     thread: china-four-cleanups
     also: [china-mao]
+    follows:
+      - cal.1963-05-08.china-leadership-3
     c: 'Mao, on the *Zhongnan tongxun* 中南通讯 special number on the chief methods of the rural socialist education movement, picks four of its six documents (the three-level cadres'' meeting of Yanshi 偃师, Henan 河南; Wulijie 五里界 district, Wuchang 武昌, Hubei 湖北; Julingdian 巨陵店 district, Linying 临颍, Henan; Huaminglou 花明楼 commune, Ningxiang 宁乡, Hunan 湖南), titles them "Four good documents," and writes: they saw the problems, took up the work, rightly settled many contradictions among the people and with the enemy, and pushed farm output;{1} a model for every province, prefecture, county and commune; such documents "with names, events, stages, course and conclusions" to be gathered.{2}'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 525–526 (May 8, 1963; Mao''s note of May 8; printed from the manuscript; notes 1–2: issued as annex four of the "Former Ten Points" (the Center''s draft decision on some questions of present rural work, issued May 20, 1963)); [[w.mao-zedong-zhuan]], VI, ch. 72 (May 8, at the Hangzhou meeting, the comment on the four documents of the Zhongnan tongxun special number (two of Henan, one each of Hubei and Hunan): a model for every province; documents with names, events, stages, course, conclusion to be gathered (n.9)). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72); the text in full, 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Zhongnan tongxun, special number on the chief methods of the rural socialist education movement (six documents), 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 525 n.1); Mao Zedong 毛泽东, comment on the four documents of the special number 《农村社会主义教育运动主要做法特辑》 of the *Zhongnan tongxun* 《中南通讯》 (manuscript 手稿), May 8, 1963 (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.9). Names: Mao Zedong. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 525–526 (May 8, 1963; Mao''s note of May 8; printed from the manuscript; notes 1–2: issued as annex four of the "Former Ten Points" (the Center''s draft decision on some questions of present rural work, issued May 20, 1963)); [[w.mao-zedong-zhuan]], VI, ch. 72 (May 8, at the Hangzhou meeting, the comment on the four documents of the Zhongnan tongxun special number (two of Henan, one each of Hubei and Hunan): a model for every province; documents with names, events, stages, course, conclusion to be gathered (n.9)). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72); the text in full, 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). The order: after [[cal.1963-05-08.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVI, 522–524, 525–526). To check: Zhongnan tongxun, special number on the chief methods of the rural socialist education movement (six documents), 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVI, 525 n.1); Mao Zedong 毛泽东, comment on the four documents of the special number 《农村社会主义教育运动主要做法特辑》 of the *Zhongnan tongxun* 《中南通讯》 (manuscript 手稿), May 8, 1963 (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.9). Names: Mao Zedong. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
     src:
       c: 47f247ba
       rows:
@@ -2451,15 +2470,17 @@ entries:
     date: '1963-05-08'
     thread: china-polemic
     also: [china-mao-foreign, china-liu, china-zhou-foreign, comecon]
+    follows:
+      - cal.1963-05-08.china-leadership-4
     c: 'Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhu De 朱德 and Zhou Enlai 周恩来 cable Novotný, Široký and Fierlinger on the 18th anniversary of Czechoslovakia''s liberation: China glad of its gains in building socialism; the friendship to be kept on Marxism-Leninism, proletarian internationalism and the Moscow Declaration and Statement.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 527–529 (May 8, 1963; printed from *Renmin ribao* 人民日报, May 9, 1963; note 1). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Novotný, Široký, Fierlinger.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 527–529 (May 8, 1963; printed from *Renmin ribao* 人民日报, May 9, 1963; note 1). The order: after [[cal.1963-05-08.china-leadership-4]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVI, 525–526, 527–529). Names: Mao Zedong, Liu Shaoqi, Zhu De, Zhou Enlai, Novotný, Široký, Fierlinger.'
     src:
       c: 85700dfd
       rows:
         - 'w.jianguo-yilai-mao-zedong XVI, 527–529: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 528 n.1a: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 529 n.1b: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:novotny-antonin, polity:czechoslovakia, name:fierlinger]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:novotny-antonin, polity:cs, name:fierlinger]
   - id: cal.1963-05-08.china-leadership-6
     when: May 8
     date: '1963-05-08'
@@ -2496,8 +2517,10 @@ entries:
     date: '1963-05-08'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-05-08.china-leadership-7
     c: Peking 北京. Tian Jiaying 田家英 with Yang Shangkun 杨尚昆, to 3 a.m.
-    n: '[[w.yang-shangkun-riji]], II, 276 (May 8, 1963). The words: 晚间在小礼堂参加联欢会后，田家英来谈，3时才睡 (II, 276). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Tian Jiaying, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 276 (May 8, 1963). The words: 晚间在小礼堂参加联欢会后，田家英来谈，3时才睡 (II, 276). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-05-08.china-leadership-7]], [[w.yang-shangkun-riji]], II, 276 (Xiao Guang and Chen Cong''ying after the 3 p.m. photograph and the visit; Tian Jiaying 晚间). Names: Tian Jiaying, Yang Shangkun.'
     src:
       c: 26d8be23
       rows:
@@ -2514,8 +2537,10 @@ entries:
     place: hangzhou
     thread: china-four-cleanups
     also: [china-mao]
+    follows:
+      - cal.1963-05-08.china-leadership-3
     c: 'Hangzhou 杭州, evening, at his residence. Mao 毛泽东 calls the meeting again; Peng Zhen 彭真 reports the group''s discussion of the night before and says the drafts are poor, the group not keeping up with the Chairman since the Beidaihe meeting of last year. Mao: flat, not logical enough; the Henan papers, Xiyang and the seven Zhejiang papers show how; the range of inquiry is production, class struggle and scientific experiment; wound no more than a few; party rectification next year. He ends the meeting: "go."'
-    n: '[[w.mao-zedong-zhuan]], VI, ch. 72 (that evening 当天晚上, at his residence 住地). [[w.peng-zhen-nianpu-1902]], IV, 263–264 (May 8, 1963, evening; at Mao''s residence; Peng Zhen reports on revising the paper: not well written; self-criticism, since last year''s Beidaihe meeting not keeping up with the Chairman or the advanced units below, the inquiry into class struggle shallow; Mao: flat, short of logic; the range of inquiry production, class struggle and scientific experiment; no Party rectification without class struggle, production, the "five antis," the "four clean-ups" and the poor peasants'' organizations). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72). To check: Mao Zedong 毛泽东, talk at the Hangzhou meeting 杭州会议, May 8, 1963 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.10); [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. See [[cal.1963-05-07.china-leadership]]. Names: Mao Zedong, Peng Zhen.'
+    n: '[[w.mao-zedong-zhuan]], VI, ch. 72 (that evening 当天晚上, at his residence 住地). [[w.peng-zhen-nianpu-1902]], IV, 263–264 (May 8, 1963, evening; at Mao''s residence; Peng Zhen reports on revising the paper: not well written; self-criticism, since last year''s Beidaihe meeting not keeping up with the Chairman or the advanced units below, the inquiry into class struggle shallow; Mao: flat, short of logic; the range of inquiry production, class struggle and scientific experiment; no Party rectification without class struggle, production, the "five antis," the "four clean-ups" and the poor peasants'' organizations). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72). The order: after [[cal.1963-05-08.china-leadership-3]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 263, its order in the item). To check: Mao Zedong 毛泽东, talk at the Hangzhou meeting 杭州会议, May 8, 1963 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.10); [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. See [[cal.1963-05-07.china-leadership]]. Names: Mao Zedong, Peng Zhen.'
     src:
       c: b0278102
       rows:
@@ -2535,7 +2560,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 cables Václav David, Czechoslovakia's Foreign Minister, on the eighteenth anniversary of the country's liberation.
     n: '[[w.chen-yi-nianpu]], 965. Names: Chen Yi, David.'
-    tags: [polity:prc, polity:czechoslovakia, name:chen-yi, name:david-vaclav, ok:fields-place]
+    tags: [polity:prc, polity:cs, name:chen-yi, name:david-vaclav, ok:fields-place]
   - id: cal.1963-05-08.china-leadership-12
     when: May 8
     date: '1963-05-08'
@@ -2814,7 +2839,7 @@ entries:
       c: d803a9b5
       rows:
         - 'w.zhou-enlai-waijiao-huodong 359: all'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai]
+    tags: [polity:prc, polity:so, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1963-05-09.china-leadership-4
     when: May 9
@@ -3146,8 +3171,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [soviet-union]
+    follows:
+      - cal.1963-05-10.china-leadership-5
     c: Peking 北京. The papers print the news of Zhou Enlai's 周恩来 reception of the Soviet Ambassador the day before.
-    n: '[[w.yang-shangkun-riji]], II, 277 (May 10, 1963). The words: 今天报纸发表了昨日周见苏大使的消息 (II, 277). See [[cal.1963-05-09.china-leadership]]. Names: Zhou Enlai.'
+    n: '[[w.yang-shangkun-riji]], II, 277 (May 10, 1963). The words: 今天报纸发表了昨日周见苏大使的消息 (II, 277). The order: after [[cal.1963-05-10.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 277, its order on the page). See [[cal.1963-05-09.china-leadership]]. Names: Zhou Enlai.'
     src:
       c: 072419e7
       rows:
@@ -3159,8 +3186,10 @@ entries:
     time: 1963-05-10T07:30Z
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1963-05-10.china-leadership-6
     c: Peking 北京, 3:30 p.m. Deng Xiaoping 邓小平, Kang Sheng 康生 and their party leave by train for Hangzhou 杭州, the weather being bad for flying.
-    n: '[[w.yang-shangkun-riji]], II, 277 (May 10, 1963); [[w.deng-xiaoping-nianpu-1904]], III, 1757 (May 10, 1963; afternoon, 下午; Deng leaves by train for Hangzhou for Mao''s meeting of some Politburo members and the regional bureaus'' secretaries, to draft the Central Committee''s ''Decision on some problems in current rural work (draft)'', later called the ''Former Ten Points'' 前十条). The words: 小平、康生同志等一行，因气候不好，下午3时半乘火车去杭州 (II, 277). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Deng Xiaoping, Kang Sheng. Check: Wu Lengxi has Deng and Kang Sheng at Hangzhou from May 2 ([[cal.1963-05-02.china-leadership-5]], [[cal.1963-05-03.china-leadership-4]]).'
+    n: '[[w.yang-shangkun-riji]], II, 277 (May 10, 1963); [[w.deng-xiaoping-nianpu-1904]], III, 1757 (May 10, 1963; afternoon, 下午; Deng leaves by train for Hangzhou for Mao''s meeting of some Politburo members and the regional bureaus'' secretaries, to draft the Central Committee''s ''Decision on some problems in current rural work (draft)'', later called the ''Former Ten Points'' 前十条). The words: 小平、康生同志等一行，因气候不好，下午3时半乘火车去杭州 (II, 277). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-05-10.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 277, its order on the page). Names: Deng Xiaoping, Kang Sheng. Check: Wu Lengxi has Deng and Kang Sheng at Hangzhou from May 2 ([[cal.1963-05-02.china-leadership-5]], [[cal.1963-05-03.china-leadership-4]]).'
     src:
       c: 5d7e5af7
       rows:
@@ -3257,7 +3286,7 @@ entries:
     c: Bombs at the house of King's brother and at the Gaston Motel, the night of the 11th.{1} Rioting till morning.{2}
     n: '[[w.garrow-bearing-the-cross]], 259–61 (the bombings and the rioting); [[w.mann-walls-of-jericho]], 350–51 (the bombings; the rioting); [[w.branch-parting-the-waters]], 793–96; [[w.thomas-robert-kennedy]], 243 (the next night, dynamite at the house of King''s brother and the motel; fires); [[w.white-making-of-the-president-1965]], 170 (the bombing of the home of King''s brother and of a Negro motel; the rioting); [[w.young-easy-burden]], 249–50; [[w.purdum-idea-whose-time-has-2014]], 32–33 (the bombs of the night of May 11 at A. D. King''s house and the Gaston Motel; the riots; Wallace''s deputies). After [[cal.1963-05-11.alabama-birmingham-2|the commanders at the park]] and [[cal.1963-05-11.alabama-birmingham|the Klan rally]]: the park "nearly empty" by the time the Riverside reporters came back from the rally, and the first bomb "at about 10:45 p.m." ([[w.branch-parting-the-waters]], 793). Check: Branch, 793–96: the first bomb at A. D. King''s parsonage about 10:45 p.m., the second blowing out the front; the Gaston Motel just before midnight, four hurt; the riots near both; Lingo''s 250 troopers and irregulars charge at the motel, Chief Moore protesting; by dawn six businesses, several houses and an apartment building burned, nearly seventy to the hospital. To check: [[w.rosenberg-kennedy-johnson-and-the]] ("Protest in Birmingham"); Watkins to Moore, May 15, 1963 (on May 10); Whitehouse to Moore, May 13, 1963 (on May 11), Eugene "Bull" Connor Papers, Birmingham Public Library Archives; *Birmingham News*, May 12, 1963, at 1; [*New York Times*, May 12, 1963](https://timesmachine.nytimes.com/timesmachine/1963/05/12/issue.html), at 1; SAC Birmingham to Director, "Unsubs, Bombing of Gaston Motel . . .," May 24, 1963, FBI file 157-881-NR (cited by [[w.garrow-bearing-the-cross]], 260 n.33); [Jack Rosenthal], "Some Sketchy Notes on Birmingham," May 12, 1963, Victor Navasky Papers, Kennedy Library; *New York Times*, [May 13 at 1, 24, 25](https://timesmachine.nytimes.com/timesmachine/1963/05/13/issue.html) and [May 14, 1963, at 1, 26, 27](https://timesmachine.nytimes.com/timesmachine/1963/05/14/issue.html); Donald R. Coppock, "Birmingham Detail," May 29, 1963, Civil Rights Division FOIA (DOJ microfilm, reel 120) (cited by [[w.garrow-bearing-the-cross]], 261 n.34). See [[cal.1963-04-03.alabama]]. Names: Martin Luther King.'
     src:
-      c: 61860cc0
+      c: a1688c59
       rows:
         - 'w.garrow-bearing-the-cross 259–61: 1, 2'
         - 'via w.garrow-bearing-the-cross 260 n.33a: 1, 2'
@@ -3315,7 +3344,7 @@ entries:
     thread: china-liu
     also: [vietnam-hanoi, china-foreign]
     c: Liu Shaoqi holds talks with Hồ Chí Minh, Lê Duẩn (First Secretary of the Vietnam Workers' Party), Trường Chinh, Phạm Văn Đồng, Phạm Hùng, Võ Nguyên Giáp, Lê Đức Thọ, Nguyễn Duy Trinh and Hoàng Văn Hoan, May 11, 12, 14 and 15, chiefly on their views of the international communist movement.
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 577 (May 11, 12, 14 and 15, 1963); [[w.jian-zhou-enlai]], 494 (May 1963, Liu to Hồ in Hanoi: "you can count China as your rear area"); [[w.chen-yi-nianpu]], 966–967 (May 11 and 14, 1963, the Presidential Palace, Hanoi; Chen Yi in the talks). Made public: 1996. To check: [[w.qu-aiguo-yuanyue-kangmei]], 8–9 (cited by [[w.jian-zhou-enlai]], 494 n.13b). Names: Liu Shaoqi, Hồ Chí Minh, Lê Duẩn, Trường Chinh, Phạm Văn Đồng, Võ Nguyên Giáp, Lê Đức Thọ, Nguyễn Duy Trinh, Phạm Hùng, Hoàng Văn Hoan. Check: the Vietnamese names are the Chinese (黎笋, 长征, 范文同, 范雄, 武元甲, 黎德寿, 阮维桢, 黄文欢) read back.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 577 (May 11, 12, 14 and 15, 1963); [[w.jian-zhou-enlai]], 494 (May 1963, Liu to Hồ in Hanoi: "you can count China as your rear area"); [[w.chen-yi-nianpu]], 966–967 (May 11 and 14, 1963, the Presidential Palace, Hanoi; Chen Yi in the talks). Made public: [[w.chen-yi-nianpu]], 966–967 (1995; copyright page seen: no 内部 mark), the talks of May 11 and 14. To check: [[w.qu-aiguo-yuanyue-kangmei]], 8–9 (cited by [[w.jian-zhou-enlai]], 494 n.13b). Names: Liu Shaoqi, Hồ Chí Minh, Lê Duẩn, Trường Chinh, Phạm Văn Đồng, Võ Nguyên Giáp, Lê Đức Thọ, Nguyễn Duy Trinh, Phạm Hùng, Hoàng Văn Hoan. Check: the Vietnamese names are the Chinese (黎笋, 长征, 范文同, 范雄, 武元甲, 黎德寿, 阮维桢, 黄文欢) read back.'
     tags: [polity:prc, polity:drv, name:liu-shaoqi, name:ho-chi-minh, name:le-duan, name:truong-chinh, name:pham-van-dong, name:vo-nguyen-giap, name:le-duc-tho, name:nguyen-duy-trinh, vis:only:prc+drv, name:hoang-van-hoan, name:pham-hung]
   - id: cal.1963-05-11.china
     when: May 11
@@ -3328,7 +3357,7 @@ entries:
       c: 3109463f
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 284: all'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1963-05-11.china-leadership-2
     when: May 11
     date: '1963-05-11'
@@ -3392,8 +3421,10 @@ entries:
     date: '1963-05-11'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-05-11.china-leadership-6
     c: Peking 北京. Kong Yuan 孔原 with Yang Shangkun 杨尚昆, to 1 a.m.
-    n: '[[w.yang-shangkun-riji]], II, 277 (May 11, 1963). The words: 与小二谈话，孔原来谈到1时，2时始睡 (II, 277). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Kong Yuan, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 277 (May 11, 1963). The words: 与小二谈话，孔原来谈到1时，2时始睡 (II, 277). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-05-11.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 277, its order on the page). Names: Kong Yuan, Yang Shangkun.'
     src:
       c: 804fba6d
       rows:
@@ -3627,8 +3658,10 @@ entries:
     when: May 12
     date: '1963-05-12'
     thread: china-center
+    follows:
+      - cal.1963-05-12.china-leadership-3
     c: Peng Zhen 彭真 telephones Yang Shangkun 杨尚昆 in Peking 北京.
-    n: '[[w.yang-shangkun-riji]], II, 278 (May 12, 1963). The words: 晚间彭真同志来电话 (II, 278). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Peng Zhen, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 278 (May 12, 1963). The words: 晚间彭真同志来电话 (II, 278). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-05-12.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 278, its order on the page). Names: Peng Zhen, Yang Shangkun.'
     src:
       c: f6f987e3
       rows:
@@ -3947,8 +3980,10 @@ entries:
     date: '1963-05-14'
     place: peking
     thread: china-zhou
+    follows:
+      - cal.1963-05-14.china-leadership-2
     c: Zhou Enlai back in Peking by way of Xuzhou.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 554 (May 14, 1963); [[w.yang-shangkun-riji]], II, 278 (May 14, 1963; the Premier back from Shanghai). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 554 (May 14, 1963); [[w.yang-shangkun-riji]], II, 278 (May 14, 1963; the Premier back from Shanghai). Made public: 1997. The order: after [[cal.1963-05-14.china-leadership-2]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 278, its order in the item). Names: Zhou Enlai.'
     src:
       c: 271d456d
       rows:
@@ -3977,8 +4012,10 @@ entries:
     date: '1963-05-14'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-05-14.china-leadership
     c: Peking 北京. Yang Shangkun 杨尚昆 with Tian Chou 田畴 and Zhang Yaoci 张耀祠.
-    n: '[[w.yang-shangkun-riji]], II, 278 (May 14, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Tian Chou, Zhang Yaoci.'
+    n: '[[w.yang-shangkun-riji]], II, 278 (May 14, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-05-14.china-leadership]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 278, its order on the page: the morning paragraph, then 下午). Names: Yang Shangkun, Tian Chou, Zhang Yaoci.'
     src:
       c: e9eca386
       rows:
@@ -4159,15 +4196,17 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 554: ?'
         - 'w.zhou-enlai-waijiao-huodong 359–60: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 283: 1'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai, vis:only:prc+somalia, name:ali-muhammad-hirawi]
+    tags: [polity:prc, polity:so, name:zhou-enlai, vis:only:prc+so, name:ali-muhammad-hirawi]
     time_zone: Asia/Shanghai
   - id: cal.1963-05-15.china-leadership-2
     when: May 15
     date: '1963-05-15'
     thread: china-four-cleanups
     also: [china-zhou]
+    follows:
+      - cal.1963-05-15.china-leadership
     c: Zhou Enlai tells the State Council's departments, on the "five-antis" movement, that ministers and vice-ministers, heads and deputy heads of commissions and the heads of the directly attached bodies are all to join in actively and "take a bath."
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 554 (May 15, 1963). Made public: 1997. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 554 (May 15, 1963). Made public: 1997. The order: after [[cal.1963-05-15.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 554, its order on the page). Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1963-05-15.china-leadership-3
     when: May 15
@@ -4181,7 +4220,7 @@ entries:
       c: e31cf195
       rows:
         - 'w.zhou-enlai-waijiao-huodong 360: all'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai]
+    tags: [polity:prc, polity:so, name:zhou-enlai]
     time_range:
       - 1963-05-15T04:00Z
       - 1963-05-15T10:00Z
@@ -4193,13 +4232,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa]
+    follows:
+      - cal.1963-05-15.china-leadership-3
     c: Peking. Zhou Enlai attends the signing of the China–Mali cultural cooperation agreement.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 360 (May 15, 1963; 下午). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 360 (May 15, 1963; 下午). The order: after [[cal.1963-05-15.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 360, its order on the page). Names: Zhou Enlai.'
     src:
       c: 0971052f
       rows:
         - 'w.zhou-enlai-waijiao-huodong 360: all'
-    tags: [polity:prc, polity:mali, name:zhou-enlai]
+    tags: [polity:prc, polity:ml, name:zhou-enlai]
     time_range:
       - 1963-05-15T04:00Z
       - 1963-05-15T10:00Z
@@ -4217,7 +4258,7 @@ entries:
       c: f6fee1f9
       rows:
         - 'w.zhou-enlai-waijiao-huodong 360: all'
-    tags: [polity:prc, polity:mali, name:zhou-enlai]
+    tags: [polity:prc, polity:ml, name:zhou-enlai]
     time_range:
       - 1963-05-15T11:00Z
       - 1963-05-15T14:00Z
@@ -4229,13 +4270,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1963-05-15.china-leadership-5
     c: Peking. Zhou Enlai attends the farewell cocktail party given by the head of the Somali government delegation.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 360 (May 15, 1963; 晚上). See [[cal.1963-05-15.china-leadership]]. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 360 (May 15, 1963; 晚上). The order: after [[cal.1963-05-15.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 360, its order on the page). See [[cal.1963-05-15.china-leadership]]. Names: Zhou Enlai.'
     src:
       c: 2d1ba064
       rows:
         - 'w.zhou-enlai-waijiao-huodong 360: all'
-    tags: [polity:prc, polity:somalia, name:zhou-enlai]
+    tags: [polity:prc, polity:so, name:zhou-enlai]
     time_range:
       - 1963-05-15T11:00Z
       - 1963-05-15T14:00Z
@@ -4275,7 +4318,7 @@ entries:
       c: 283ce8e0
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 283: all'
-    tags: [polity:prc, polity:somalia]
+    tags: [polity:prc, polity:so]
   - id: cal.1963-05-15.china-leadership-9
     when: May 15
     date: '1963-05-15'
@@ -4448,7 +4491,7 @@ entries:
       c: 30f5cf2a
       rows:
         - 'w.zhou-enlai-waijiao-huodong 360: all'
-    tags: [polity:prc, polity:pakistan, name:zhou-enlai, vis:only:prc+pakistan]
+    tags: [polity:prc, polity:pk, name:zhou-enlai, vis:only:prc+pk]
     time_range:
       - 1963-05-16T04:00Z
       - 1963-05-16T10:00Z
@@ -4460,13 +4503,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [south-asia, trade, china-foreign, china-economy]
+    follows:
+      - cal.1963-05-16.china-leadership
     c: Peking. Zhou Enlai receives the Pakistani business delegation headed by Ahad, president of the Federation of Pakistan Chambers of Commerce and Industry.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 360 (May 16, 1963; 下午). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 360 (May 16, 1963; 下午). The order: after [[cal.1963-05-16.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 360, its order on the page). Names: Zhou Enlai.'
     src:
       c: 6af10455
       rows:
         - 'w.zhou-enlai-waijiao-huodong 360: all'
-    tags: [polity:prc, polity:pakistan, name:zhou-enlai]
+    tags: [polity:prc, polity:pk, name:zhou-enlai]
     time_range:
       - 1963-05-16T04:00Z
       - 1963-05-16T10:00Z
@@ -4478,13 +4523,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1963-05-16.china-leadership-2
     c: Peking. Zhou Enlai receives the Nepalese information delegation headed by Basukota, director of the Department of Information, Publications and Broadcasting.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 360 (May 16, 1963; 下午). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 360 (May 16, 1963; 下午). The order: after [[cal.1963-05-16.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 360, its order on the page). Names: Zhou Enlai.'
     src:
       c: 3f2d9e09
       rows:
         - 'w.zhou-enlai-waijiao-huodong 360: all'
-    tags: [polity:prc, polity:nepal, name:zhou-enlai]
+    tags: [polity:prc, polity:np, name:zhou-enlai]
     time_range:
       - 1963-05-16T04:00Z
       - 1963-05-16T10:00Z
@@ -4565,8 +4612,9 @@ entries:
     also: [soviet-union]
     follows:
       - cal.1963-05-16.china-leadership-5
+      - cal.1963-05-16.china-leadership-7
     c: Peking 北京. The Chinese papers print the names of the Soviet delegation to the talks.
-    n: '[[w.yang-shangkun-riji]], II, 279 (May 16, 1963). The words: 今天我各报已公布苏方代表团的名单 (II, 279). After [[cal.1963-05-16.china-leadership-5|Chervonenko''s call at 1 a.m.]]: he told Yang the Soviet side would publish the news and name its delegation; the diary then has the Chinese papers print the names that day (II, 279). See [[cal.1963-05-16.china-leadership-5]].'
+    n: '[[w.yang-shangkun-riji]], II, 279 (May 16, 1963). The words: 今天我各报已公布苏方代表团的名单 (II, 279). After [[cal.1963-05-16.china-leadership-5|Chervonenko''s call at 1 a.m.]]: he told Yang the Soviet side would publish the news and name its delegation; the diary then has the Chinese papers print the names that day (II, 279). The order: after [[cal.1963-05-16.china-leadership-7]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 279, its order on the page). See [[cal.1963-05-16.china-leadership-5]].'
     src:
       c: 119321c5
       rows:
@@ -4578,8 +4626,10 @@ entries:
     time: 1963-05-16T07:30Z
     place: peking
     thread: china-economy
+    follows:
+      - cal.1963-05-16.china-leadership-8
     c: Peking 北京, 3:30 to 6 p.m. Li Fuchun 李富春 presides at a meeting hearing Ma Wenrui 马文瑞 on the labor and wages conference; Yang Shangkun 杨尚昆 there.
-    n: '[[w.yang-shangkun-riji]], II, 279 (May 16, 1963). The words: 下午3时半到6时富春主持开会，听马文瑞同志关于劳动工资会议的汇报 (II, 279). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Li Fuchun, Ma Wenrui, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 279 (May 16, 1963). The words: 下午3时半到6时富春主持开会，听马文瑞同志关于劳动工资会议的汇报 (II, 279). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-05-16.china-leadership-8]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 279, its order on the page). Names: Li Fuchun, Ma Wenrui, Yang Shangkun.'
     src:
       c: c6564407
       rows:
@@ -4752,7 +4802,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 522–23: all'
         - 'via x.2006.kcw-p522-23-1963-05-17: all'
-    tags: [name:kroll-hans-s, name:smirnov-andrei-a, name:adenauer-konrad, vis:only:ussr+frg]
+    tags: [name:kroll-hans-s, name:smirnov-andrei-a, name:adenauer-konrad, vis:only:ussr+de]
     time_range:
       - 1963-05-17T08:00Z
       - 1963-05-17T16:00Z
@@ -4972,8 +5022,10 @@ entries:
     date: '1963-05-18'
     place: peking
     thread: china-four-cleanups
+    follows:
+      - cal.1963-05-18.china-leadership
     c: Peking 北京. Yang Shangkun 杨尚昆 talks with his sons Xiao Er 小二 and Xiao Zhong 小中 of the five-antis 五反.
-    n: '[[w.yang-shangkun-riji]], II, 280 (May 18, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 280 (May 18, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-05-18.china-leadership]], [[w.yang-shangkun-riji]], II, 280 (the Politburo 3 to 7 p.m.; the talk with the sons after supper, 晚饭后). Names: Yang Shangkun.'
     src:
       c: 08390352
       rows:
@@ -5035,7 +5087,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 554: ?'
         - 'w.zhou-enlai-waijiao-huodong 360: 1'
-    tags: [polity:prc, polity:brazil, name:zhou-enlai, vis:only:prc+brazil, name:dante-pelacani]
+    tags: [polity:prc, polity:br, name:zhou-enlai, vis:only:prc+br, name:dante-pelacani]
     time_range:
       - 1963-05-19T04:00Z
       - 1963-05-19T10:00Z
@@ -5092,8 +5144,10 @@ entries:
     date: '1963-05-19'
     thread: china-foreign
     also: [vietnam-hanoi]
+    follows:
+      - cal.1963-05-19.china-leadership-5
     c: Deng Xiaoping 邓小平 meets Li Ping 黎平, secretary of the Vietnam Working Youth League's Central Committee 中央.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1757–1758 (May 19, 1963). The nianpu gives the name in characters only (黎平). Made public: 2009 (the nianpu). Names: Deng Xiaoping. Check: the Vietnamese form of the name.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1757–1758 (May 19, 1963). The nianpu gives the name in characters only (黎平). Made public: 2009 (the nianpu). The order: after [[cal.1963-05-19.china-leadership-5]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1757, 1757–1758, its order on the pages). Names: Deng Xiaoping. Check: the Vietnamese form of the name.'
     src:
       c: a66300c1
       rows:
@@ -5253,7 +5307,7 @@ entries:
       c: 970c8659
       rows:
         - 'w.zhou-enlai-waijiao-huodong 361: all'
-    tags: [polity:prc, polity:cuba, name:zhou-enlai]
+    tags: [polity:prc, polity:cu, name:zhou-enlai]
     time_range:
       - 1963-05-20T04:00Z
       - 1963-05-20T10:00Z
@@ -5270,7 +5324,7 @@ entries:
       c: 4cc01118
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 284–285: all'
-    tags: [polity:prc, polity:laos, polity:us, polity:drv, name:souphanouvong]
+    tags: [polity:prc, polity:la, polity:us, polity:drv, name:souphanouvong]
   - id: cal.1963-05-20.china-leadership-2
     when: May 20
     date: '1963-05-20'
@@ -5318,7 +5372,7 @@ entries:
     date: '1963-05-20'
     thread: china-four-cleanups
     c: 'The Center 中共中央 issues the decision on some current questions in rural work (draft) 《关于目前农村工作中若干问题的决定（草案）》, the "First Ten Points" 前十条: grave and sharp class struggle in society, capitalist and feudal forces attacking madly; the revolutionary class ranks to be reorganized and a great mass movement to beat them back.{1} The Hebei committee''s report of Feb. 17 and the Hunan committee''s of Feb. 8, with Mao''s comment on Hunan''s, go out as its annexes.{2}'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 264; [[w.jian-zhou-enlai]], 488 (May: the Center''s document: socialist education throughout the countryside; Zhou''s change, Mao agreeing: unite with more than 95 percent, not 90); [[w.teiwes-tragedy-of-lin-biao]], 199 (the "first ten points," May 20); [[w.jianguo-yilai-mao-zedong]], XVI, 491 n.3. Made public: 2012. To check: [[w.nongye-jitihua-zhongyao-wenjian]], II, 692 (cited by [[w.jian-zhou-enlai]], 488 n.107); [[w.qian-xiangli-lishi-de-bianju]], 299 (cited by [[w.jian-zhou-enlai]], 488 n.109). See [[cal.1963-05-18.china-leadership]]. Names: Peng Zhen.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 264; [[w.jian-zhou-enlai]], 488 (May: the Center''s document: socialist education throughout the countryside; Zhou''s change, Mao agreeing: unite with more than 95 percent, not 90); [[w.teiwes-tragedy-of-lin-biao]], 199 (the "first ten points," May 20); [[w.jianguo-yilai-mao-zedong]], XVI, 491 n.3. Made public: abroad, [[w.teiwes-tragedy-of-lin-biao]], 199 (1996); in China, [[w.peng-zhen-nianpu-1902]], IV, 264 (2012; marking not seen). Printed for internal circulation: the decision (draft) as the Center issued it, May 20, 1963 ([[w.teiwes-tragedy-of-lin-biao]], 199); [[w.nongye-jitihua-zhongyao-wenjian]], II, 692 (1981; cited by [[w.jian-zhou-enlai]], 488 n.107). To check: [[w.nongye-jitihua-zhongyao-wenjian]], II, 692 (cited by [[w.jian-zhou-enlai]], 488 n.107); [[w.qian-xiangli-lishi-de-bianju]], 299 (cited by [[w.jian-zhou-enlai]], 488 n.109). See [[cal.1963-05-18.china-leadership]]. Names: Peng Zhen.'
     src:
       c: 6e452346
       rows:
@@ -5387,7 +5441,7 @@ entries:
     c: 'Stennis in the Senate: "None of us should be content to sit idly by in the face of this direct assault upon and threat to historic constitutional principles"; Alabama''s authorities functioned "fully and effectively."{1}'
     n: 'The Senate sat from noon to 6:28 p.m.: [Daily Digest, D219](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=217). [109 Cong. Rec. 9115](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt7/pdf/GPO-CRECB-1963-pt7-6-1.pdf#page=51) (1963) (May 21, 1963). Morse, later the same day, puts Stennis''s speech "earlier this afternoon" ([109 Cong. Rec. 9140](https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt7/pdf/GPO-CRECB-1963-pt7-6-1.pdf#page=76)); Morse''s answer is entered on its own. [[w.mann-walls-of-jericho]], 350–51. The Record (9115) reads "this direct assault upon and threat to"; Mann, 351, drops "assault upon and." See [[cal.1963-04-03.alabama]]. Names: Stennis.'
     src:
-      c: 5bc74020
+      c: 9880ad75
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt7/pdf/GPO-CRECB-1963-pt7-6-1.pdf#page=51: 1'
         - 'w.mann-walls-of-jericho 350–51: 1'
@@ -5399,6 +5453,11 @@ entries:
     time_zone: America/New_York
     range_basis: record
     time_band: afternoon
+    variants:
+      - unit: '1'
+        witness: w.mann-walls-of-jericho
+        reads: '"this direct threat to historic constitutional principles"'
+        at: '350'
   - id: cal.1963-05-21.civil-rights-the-executive
     when: May 21
     date: '1963-05-21'
@@ -5470,9 +5529,11 @@ entries:
     date: '1963-05-21'
     thread: china-zhou-foreign
     also: [africa, china-foreign]
+    follows:
+      - cal.1963-05-21.china-leadership
     c: 'Zhou Enlai telegraphs the summit conference of African states at Addis Ababa: may it add to friendly cooperation among African states, to their peoples'' struggle against old and new colonialism for national independence, and to Afro-Asian unity and the defense of peace. (A note: May 25 the conference adopted the Charter of the Organization of African Unity.)'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 555 (May 21, 1963). Names: Zhou Enlai.'
-    tags: [polity:prc, polity:ethiopia, name:zhou-enlai]
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 555 (May 21, 1963). The order: after [[cal.1963-05-21.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 555, its order on the page). Names: Zhou Enlai.'
+    tags: [polity:prc, polity:et, name:zhou-enlai]
   - id: cal.1963-05-21.china-leadership-4
     when: May 21
     date: '1963-05-21'
@@ -5487,7 +5548,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 361: 1'
         - 'w.yang-shangkun-riji II, 280: 1'
-    tags: [polity:prc, polity:indonesia, name:zhou-enlai, vis:only:prc+indonesia]
+    tags: [polity:prc, polity:id, name:zhou-enlai, vis:only:prc+id]
     time_zone: Asia/Shanghai
   - id: cal.1963-05-21.china-leadership-5
     when: May 21
@@ -5589,13 +5650,13 @@ entries:
     thread: vietnam-force-levels
     also: [civil-rights-bill, testing]
     c: 'News conference, on Nhu''s "too many American troops": troops would go home the day after Saigon asked.{1} "We are hopeful that the situation in South Viet-Nam would permit some withdrawal in any case by the end of the year, but we can''t possibly make that judgment at the present time."{2} "A long, hard struggle to go."{3} On civil rights: "we are considering whether any additional proposals will be made to the Congress. And the final decision should be made in the next few days";{4} a legal remedy, so that the aggrieved need not "take to the streets."{5} Other things might "provide a legal outlet for a desire for a remedy other than having to engage in demonstrations"; "We hope to see if we can develop a legal remedy."{6} On the test ban: the Soviet position on the number of inspections unchanged.{7} Asked where the genie is: "neither in nor out right now."{8}'
-    n: 'The President''s News Conference of May 22, 1963, [1963 Pub. Papers 418](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=476) (the note, 424: held in the State Department Auditorium at 4 o''clock). [[w.selverstone-kennedy-withdrawal]], 128; [[w.mann-walls-of-jericho]], 353 (on civil rights); [[w.sorensen-kennedy]], 657; [[w.reeves-president-kennedy]], 496; [[w.schlesinger-robert-kennedy-and-his]], 717 (his press conference "in May 1963": "We would withdraw the troops . . . any time the government of South Vietnam would suggest it" (n.80: Public Papers, 1963, 421); not Nhu''s words, the withdrawal by the end of the year or civil rights). [[w.sundquist-politics-and-policy]], 260 (civil rights); [[w.chang-friends-and-enemies]], 239 (no Soviet interest in a ban, their position unchanged for five months). See [[cal.1963-05-12.vietnam]]. Names: Kennedy, Ngô Đình Nhu. Check: the "genie" Chang gives as Kennedy''s words of May 22 is Kennedy''s of May 8 ([1963 Pub. Papers 377–78](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=435)) and the questioner''s on May 22.'
+    n: 'The President''s News Conference of May 22, 1963, [1963 Pub. Papers 418](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=476) (the note, 424: held in the State Department Auditorium at 4 o''clock). [[w.selverstone-kennedy-withdrawal]], 128; [[w.mann-walls-of-jericho]], 353 (on civil rights); [[w.sorensen-kennedy]], 657; [[w.reeves-president-kennedy]], 496; [[w.schlesinger-robert-kennedy-and-his]], 717 (his press conference "in May 1963": "We would withdraw the troops . . . any time the government of South Vietnam would suggest it" (n.80: Public Papers, 1963, 421); not Nhu''s words, the withdrawal by the end of the year or civil rights). [[w.sundquist-politics-and-policy]], 260 (additional proposals under consideration); [[w.chang-friends-and-enemies]], 239 (no Soviet interest in a ban, their position unchanged for five months). See [[cal.1963-05-12.vietnam]]. Names: Kennedy, Ngô Đình Nhu. Check: the "genie" Chang gives as Kennedy''s words of May 22 is Kennedy''s of May 8 ([1963 Pub. Papers 377–78](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=435)) and the questioner''s on May 22.'
     src:
       c: 2e27bc56
       rows:
-        - 'w.selverstone-kennedy-withdrawal 128: 2, 3'
+        - 'w.selverstone-kennedy-withdrawal 128: 1, 2, 3'
         - 'via w.selverstone-kennedy-withdrawal 128 n.41: 2, 3'
-        - 'w.sundquist-politics-and-policy 260: 4, 5'
+        - 'w.sundquist-politics-and-policy 260: 4'
         - 'via w.sundquist-politics-and-policy 260 n.127: 4'
         - 'w.mann-walls-of-jericho 353: 6'
         - 'w.sorensen-kennedy 657: 1'
@@ -5666,13 +5727,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [soviet-union, china-foreign, comecon]
+    follows:
+      - cal.1963-05-22.china-leadership-2
     c: Peking. Zhou Enlai attends the reception given by the Albanian Ambassador, Malile, for the Albanian press, youth, trade union and film delegations visiting China.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 361 (May 22, 1963; 下午). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 361 (May 22, 1963; 下午). The order: after [[cal.1963-05-22.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 361, its order on the page). Names: Zhou Enlai.'
     src:
       c: e498f743
       rows:
         - 'w.zhou-enlai-waijiao-huodong 361: all'
-    tags: [polity:prc, polity:albania, name:zhou-enlai]
+    tags: [polity:prc, polity:al, name:zhou-enlai]
     time_range:
       - 1963-05-22T04:00Z
       - 1963-05-22T10:00Z
@@ -5831,7 +5894,7 @@ entries:
       c: 7f7f4d1b
       rows:
         - 'w.zhou-enlai-waijiao-huodong 361: all'
-    tags: [polity:prc, polity:uganda, name:zhou-enlai]
+    tags: [polity:prc, polity:ug, name:zhou-enlai]
     time_zone: Asia/Shanghai
   - id: cal.1963-05-23.china-leadership-2
     when: May 23
@@ -5839,13 +5902,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [soviet-union, china-foreign, comecon]
+    follows:
+      - cal.1963-05-23.china-leadership
     c: Peking. Zhou Enlai receives Albanian guests visiting Peking.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 361 (May 23, 1963; 下午). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 361 (May 23, 1963; 下午). The order: after [[cal.1963-05-23.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 361, its order on the page). Names: Zhou Enlai.'
     src:
       c: 5b31ebb1
       rows:
         - 'w.zhou-enlai-waijiao-huodong 361: all'
-    tags: [polity:prc, polity:albania, name:zhou-enlai]
+    tags: [polity:prc, polity:al, name:zhou-enlai]
     time_range:
       - 1963-05-23T04:00Z
       - 1963-05-23T10:00Z
@@ -5873,8 +5938,10 @@ entries:
     date: '1963-05-23'
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1963-05-23.china-leadership-3
     c: Deng Xiaoping 邓小平 and others back in Peking 北京.{1}
-    n: '[[w.yang-shangkun-riji]], II, 281 (May 23, 1963); [[w.deng-xiaoping-nianpu-1904]], III, 1758 (May 23, 1963; morning, 上午; Deng back in Peking from Hangzhou). The words: 小平等同志回京 (II, 281). See [[cal.1963-05-10.china-leadership-7]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Deng Xiaoping.'
+    n: '[[w.yang-shangkun-riji]], II, 281 (May 23, 1963); [[w.deng-xiaoping-nianpu-1904]], III, 1758 (May 23, 1963; morning, 上午; Deng back in Peking from Hangzhou). The words: 小平等同志回京 (II, 281). The order: after [[cal.1963-05-23.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 281, its order in the item). See [[cal.1963-05-10.china-leadership-7]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Deng Xiaoping.'
     src:
       c: 20bf2f24
       rows:
@@ -6312,8 +6379,10 @@ entries:
     date: '1963-05-25'
     place: peking
     thread: china-leadership
+    follows:
+      - cal.1963-05-25.china-leadership-2
     c: Peking 北京. Yang Shangkun 杨尚昆 plays badminton 羽毛球 with all his family.
-    n: '[[w.yang-shangkun-riji]], II, 282 (May 25, 1963). The words: 与全家一同打羽毛球 (II, 282). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 282 (May 25, 1963). The words: 与全家一同打羽毛球 (II, 282). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-05-25.china-leadership-2]], [[w.yang-shangkun-riji]], II, 282 (the meeting with Wilcox to 7:30 p.m.; the badminton after a film). Names: Yang Shangkun.'
     src:
       c: a708689d
       rows:
@@ -6478,7 +6547,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 556: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 285: 1, 3'
-    tags: [polity:prc, polity:india]
+    tags: [polity:prc, polity:in]
   - id: cal.1963-05-26.china-leadership-2
     when: May 26–29
     date: '1963-05-26'
@@ -6522,8 +6591,10 @@ entries:
     when: May 26
     date: '1963-05-26'
     thread: china-mao
+    follows:
+      - cal.1963-05-26.china-leadership-3
     c: 'Mao to Zhang Gan 张干 (Cilun 次崙): two letters received, many thanks; Zhou Shizhao 周世钊 has told him of his illness; a small gift toward medicine; wishes for recovery.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 550 (May 26, 1963; Mao''s letter of May 26; printed from the manuscript; note 3: the gift, 2,000 yuan through Zhou Shizhao). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Names: Mao Zedong, Zhang Gan, Zhou Shizhao. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 550 (May 26, 1963; Mao''s letter of May 26; printed from the manuscript; note 3: the gift, 2,000 yuan through Zhou Shizhao). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). The order: after [[cal.1963-05-26.china-leadership-3]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVI, 548, 550). Names: Mao Zedong, Zhang Gan, Zhou Shizhao. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
     src:
       c: b1e66439
       rows:
@@ -6553,7 +6624,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 cables Mohammad Yusuf 穆罕默德·优素福, Afghanistan's Prime Minister and Foreign Minister, on Afghanistan's national day.
     n: '[[w.chen-yi-nianpu]], 967–968. Names: Chen Yi.'
-    tags: [polity:prc, polity:afghanistan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:af, name:chen-yi, ok:fields-place]
   - id: cal.1963-05-26.china-leadership-7
     when: May 26
     date: '1963-05-26'
@@ -6675,7 +6746,7 @@ entries:
       c: e6763f58
       rows:
         - 'w.zhou-enlai-waijiao-huodong 361: all'
-    tags: [polity:prc, polity:finland, name:zhou-enlai]
+    tags: [polity:prc, polity:fi, name:zhou-enlai]
     time_range:
       - 1963-05-27T04:00Z
       - 1963-05-27T06:00Z
@@ -6694,7 +6765,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 361: all'
         - 'w.chen-yi-nianpu 968: ?'
-    tags: [polity:prc, polity:afghanistan, name:zhou-enlai]
+    tags: [polity:prc, polity:af, name:zhou-enlai]
     time_range:
       - 1963-05-27T11:00Z
       - 1963-05-27T14:00Z
@@ -6706,8 +6777,10 @@ entries:
     place: peking
     thread: china-liu
     also: [china-zhou-foreign, china-foreign]
+    follows:
+      - cal.1963-05-27.china-leadership-4
     c: Liu Shaoqi, with Zhou Enlai, Zhu De and Deng Xiaoping, holds talks with Kim Il Sung, general secretary of the Korean Workers' Party.{1}
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 578 (May 27, 1963); [[w.yang-shangkun-riji]], II, 282 (May 27, 1963; the Great Hall of the People, Fujian Room, 4 to 6 p.m.; dinner on the third floor at 6:30; then *Sentinels under the Neon Lights* in the small auditorium, to midnight; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1758 (May 27, 1963; afternoon, 下午; Deng with Liu Shaoqi, Zhou Enlai and Zhu De in talks with Kim Il Sung); [[w.zhu-de-nianpu-xinbian]], III, 1878 (May 27, 1963; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and Deng Xiaoping 邓小平, in talks with Kim Il Sung 金日成, general secretary of the Korean Workers'' Party 朝鲜劳动党, in the Fujian Room of the Great Hall of the People 人民大会堂福建厅). Made public: 1996. Names: Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Kim Il Sung.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 578 (May 27, 1963); [[w.yang-shangkun-riji]], II, 282 (May 27, 1963; the Great Hall of the People, Fujian Room, 4 to 6 p.m.; dinner on the third floor at 6:30; then *Sentinels under the Neon Lights* in the small auditorium, to midnight; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1758 (May 27, 1963; afternoon, 下午; Deng with Liu Shaoqi, Zhou Enlai and Zhu De in talks with Kim Il Sung); [[w.zhu-de-nianpu-xinbian]], III, 1878 (May 27, 1963; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and Deng Xiaoping 邓小平, in talks with Kim Il Sung 金日成, general secretary of the Korean Workers'' Party 朝鲜劳动党, in the Fujian Room of the Great Hall of the People 人民大会堂福建厅). Made public: 1996. The order: after [[cal.1963-05-27.china-leadership-4]], [[w.yang-shangkun-riji]], II, 282 (the discussion at 10 a.m.; the talks with Kim Il Sung 4 to 6 p.m.). Names: Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, Kim Il Sung.'
     src:
       c: bdc785c3
       rows:
@@ -6738,7 +6811,7 @@ entries:
     also: [africa]
     c: Camara Mamadi, Guinea's new Ambassador, calls on Chen Yi 陈毅.
     n: '[[w.chen-yi-nianpu]], 968. The words: 下午 (968). Names: Chen Yi, Camara Mamadi.'
-    tags: [polity:prc, polity:guinea, name:chen-yi, ok:fields-place, name:camara-mamadi]
+    tags: [polity:prc, polity:gn, name:chen-yi, ok:fields-place, name:camara-mamadi]
     time_range:
       - 1963-05-27T04:00Z
       - 1963-05-27T10:00Z
@@ -6964,7 +7037,7 @@ entries:
     thread: china-foreign
     c: Amin, Iraq's new Ambassador, calls on Chen Yi 陈毅.
     n: '[[w.chen-yi-nianpu]], 968. The words: 下午 (968). Names: Chen Yi.'
-    tags: [polity:prc, polity:iraq, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:iq, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-05-28T04:00Z
       - 1963-05-28T10:00Z
@@ -6976,7 +7049,7 @@ entries:
     thread: china-foreign
     c: Hans Keller, Switzerland's new Ambassador, calls on Chen Yi 陈毅.
     n: '[[w.chen-yi-nianpu]], 968. The words: 下午 (968). Names: Chen Yi.'
-    tags: [polity:prc, polity:switzerland, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:ch, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-05-28T04:00Z
       - 1963-05-28T10:00Z
@@ -7154,8 +7227,10 @@ entries:
     date: '1963-05-29'
     place: peking
     thread: china-center
+    follows:
+      - cal.1963-05-29.china-leadership-5
     c: Peking 北京. Kong Yuan 孔原 with Yang Shangkun 杨尚昆, to 1 a.m.
-    n: '[[w.yang-shangkun-riji]], II, 283 (May 29, 1963). The words: 晚间约肖光、小鹏谈机要工作会议，孔原同志来谈到1时才走 (II, 283). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Kong Yuan, Yang Shangkun.'
+    n: '[[w.yang-shangkun-riji]], II, 283 (May 29, 1963). The words: 晚间约肖光、小鹏谈机要工作会议，孔原同志来谈到1时才走 (II, 283). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). The order: after [[cal.1963-05-29.china-leadership-5]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 283, its order in the item). Names: Kong Yuan, Yang Shangkun.'
     src:
       c: 804fba6d
       rows:
@@ -7358,8 +7433,10 @@ entries:
     place: wuhan
     thread: china-foreign
     also: [korea-leadership, vietnam-hanoi]
+    follows:
+      - cal.1963-05-30.china-leadership-3
     c: Yao Zhen 姚溱 reports from Hankou 汉口 on the talks there; Yang Shangkun 杨尚昆 passes it on to Zhou Enlai 周恩来. Kim Il Sung's 金日成 party to go home the next day; the Vietnamese comrades to reach Hankou the next day.
-    n: '[[w.yang-shangkun-riji]], II, 283 (May 30, 1963). The words: 金日成等一行定明天回国，越南同志明天到达汉口 (II, 283). See [[cal.1963-05-30.china-leadership-2]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yao Zhen, Yang Shangkun, Zhou Enlai, Kim Il Sung.'
+    n: '[[w.yang-shangkun-riji]], II, 283 (May 30, 1963). The words: 金日成等一行定明天回国，越南同志明天到达汉口 (II, 283). The order: after [[cal.1963-05-30.china-leadership-3]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 283, its order on the page). See [[cal.1963-05-30.china-leadership-2]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yao Zhen, Yang Shangkun, Zhou Enlai, Kim Il Sung.'
     src:
       c: e0b0d704
       rows:
@@ -7370,9 +7447,9 @@ entries:
     date: '1963-05-30'
     thread: china-foreign
     also: [africa]
-    c: Chen Yi 陈毅 receives *Aojiepa* 奥杰帕, chairman of the railway branch of Uganda's transport and general workers' union, and *Aomangjin* 奥芒金 of the Uganda People's Congress youth organization.
+    c: Chen Yi 陈毅 receives "Aojiepa" 奥杰帕, chairman of the railway branch of Uganda's transport and general workers' union, and "Aomangjin" 奥芒金 of the Uganda People's Congress youth organization.
     n: '[[w.chen-yi-nianpu]], 968. The words: 下午 (968). Names: Chen Yi.'
-    tags: [polity:prc, polity:uganda, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:ug, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-05-30T04:00Z
       - 1963-05-30T10:00Z
@@ -7680,7 +7757,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 522: all'
         - 'via x.2006.kcw-p522-1963-05: all'
-    tags: [name:adenauer-konrad, name:smirnov-andrei-a, name:kroll-hans-s, name:brentano-heinrich-von, name:hallstein-walter, vis:only:ussr+frg]
+    tags: [name:adenauer-konrad, name:smirnov-andrei-a, name:kroll-hans-s, name:brentano-heinrich-von, name:hallstein-walter, vis:only:ussr+de]
   - id: cal.1963-05.testing
     when: May, early
     date: 1963-05
@@ -8243,7 +8320,7 @@ entries:
     also: [japan]
     c: Chen Yi 陈毅 receives three Japanese delegations, the Japan People's Relief Association's third, led by Saitō Kisaku 斋滕喜作 (so printed), the young jurists', led by Miyauchi Yutaka 宫内裕, and the Japan Peace Committee's.
     n: '[[w.chen-yi-nianpu]], 968. The words: 上午 (968). Names: Chen Yi.'
-    tags: [polity:prc, polity:japan, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
     time_range:
       - 1963-05-30T22:00Z
       - 1963-05-31T04:00Z
@@ -8256,7 +8333,7 @@ entries:
     also: [china-foreign]
     c: 'Chen Yi 陈毅 and his wife Zhang Qian 张茜 give a banquet for the envoys of Indonesia, Burma, Cambodia and the DRV, thanking the four countries for their welcome of Liu Shaoqi 刘少奇 and Wang Guangmei 王光美; he speaks: the joint statements and communique are important international documents; the five countries back the Laotian people and the people of South Vietnam against the United States, and Sukarno''s call for a second Asian-African conference; thanks them for their support on Taiwan, the UN seat and the Sino-Indian boundary.'
     n: '[[w.chen-yi-nianpu]], 968–969. The words: 晚上 (968–969). Names: Chen Yi, Liu Shaoqi, Sukarno, Zhang Qian, Wang Guangmei.'
-    tags: [polity:prc, polity:indonesia, polity:burma, polity:cambodia, polity:drv, name:chen-yi, name:liu-shaoqi, name:sukarno, ok:fields-place, name:wang-guangmei, name:zhang-qian]
+    tags: [polity:prc, polity:id, polity:bu, polity:kh, polity:drv, name:chen-yi, name:liu-shaoqi, name:sukarno, ok:fields-place, name:wang-guangmei, name:zhang-qian]
     time_range:
       - 1963-05-31T11:00Z
       - 1963-05-31T14:00Z

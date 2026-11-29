@@ -38,7 +38,7 @@ entries:
         - 'w.shesol-mutual-contempt 392: ?'
         - 'w.zaroulis-who-spoke-up 144–45: 2, 3, 4'
         - 'w.dallek-flawed-giant 494–95: 4'
-    tags: [name:mcnamara-robert-s, name:johnson-lyndon-b, name:rusk-dean, name:rostow-walt-w, name:wheeler-earle, name:clifford-clark]
+    tags: [name:mcnamara-robert-s, name:johnson-lyndon-b, name:rusk-dean, name:rostow-walt-w, name:wheeler-earle, name:clifford-clark, ok:note-substance]
     short: McNamara's November memorandum
     time_range:
       - 1967-11-01T14:00Z
@@ -296,10 +296,10 @@ entries:
     time: 1967-11-02T21:40Z
     place: washington
     thread: vietnam
-    c: 'Rostow''s comments on McNamara''s memorandum: with him on points 1 to 5 and 9 of the nine;{1} "with a little luck and reasonable performance by the South Vietnamese under the new government, the evidence of solid progress will become increasingly clear to one and all."{2}'
-    n: '[FRUS 1964–68, V, doc. 378](https://history.state.gov/historicaldocuments/frus1964-68v05/d378). [[w.gibbons-u-s-government-and]], IV, 883–84, 908; [[w.berman-lyndon-johnsons-war]], 104–5 (dated the day after McNamara''s; the Gallup poll, 67 percent for the bombing; "If we shift unilaterally towards de-escalation, the Republicans will move in"). Made public: FRUS 1964–68, V (2002). See [[cal.1967-11-01.vietnam]]. Names: Rostow, McNamara.'
+    c: 'Rostow''s comments on McNamara''s memorandum: with him on points 1 to 5 and 9 of the nine;{1} "with a little luck and reasonable performance by the South Vietnamese under the new government, the evidence of solid progress will become increasingly clear to one and all."{2} Berman: stopping the bombing would push the President off his "middle ground at home"; Rostow cites a Gallup poll, 67 percent for continuing it: "If we shift unilaterally towards de-escalation, the Republicans will move in and crystallize a majority around a stronger policy."{3}'
+    n: '[FRUS 1964–68, V, doc. 378](https://history.state.gov/historicaldocuments/frus1964-68v05/d378). [[w.gibbons-u-s-government-and]], IV, 883–84, 908; [[w.berman-lyndon-johnsons-war]], 104–5 (dated the day after McNamara''s; the Gallup poll, 67 percent for the bombing; "If we shift unilaterally towards de-escalation, the Republicans will move in"); [[w.berman-lyndon-johnsons-war]], 104. Made public: FRUS 1964–68, V (2002). See [[cal.1967-11-01.vietnam]]. Names: Rostow, McNamara.'
     src:
-      c: 80fbb366
+      c: 443ec636
       rows:
         - 'w.gibbons-u-s-government-and IV, 883: 1'
         - 'w.gibbons-u-s-government-and IV, 884: 2'
@@ -309,7 +309,8 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v05/d378: 1, 2'
         - 'w.berman-lyndon-johnsons-war 104–5: 2'
         - 'via x.1967-11-02.rostow-to-johnson-nov-2-1967: 2'
-    tags: [name:rostow-walt-w, name:mcnamara-robert-s]
+        - 'w.berman-lyndon-johnsons-war 104: 3'
+    tags: [name:rostow-walt-w, name:mcnamara-robert-s, ok:note-substance]
   - id: cal.1967-11-02.vietnam-congress
     when: Nov. 2
     date: '1967-11-02'
@@ -633,7 +634,7 @@ entries:
     thread: soviet-union-leadership
     c: Moscow. The fiftieth anniversary of the Revolution. Brezhnev reports, "Fifty Years of Great Victories of Socialism," to the joint ceremonial session of the Central Committee and the Supreme Soviets of the USSR and the RSFSR in the Kremlin Palace of Congresses, the foreign party-government delegations in Moscow for the anniversary.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 219–20 (Nov. 1–5). Names: Brezhnev.'
-    tags: [name:brezhnev-leonid, polity:ussr, polity:italy, polity:czechoslovakia, polity:poland, polity:romania, polity:yugoslavia, polity:gdr, polity:dprk]
+    tags: [name:brezhnev-leonid, polity:ussr, polity:it, polity:cs, polity:pl, polity:ro, polity:yu, polity:ddr, polity:dprk]
   - id: cal.1967-11-03.china-leadership
     when: Nov. 3
     date: '1967-11-03'
@@ -653,8 +654,10 @@ entries:
     date: '1967-11-03'
     thread: china-wuhan
     also: [china-propaganda]
+    follows:
+      - cal.1967-11-03.china-leadership
     c: 'The *Renmin ribao* 人民日报 prints three plans for the revolution in education (Tongji University, the Peking Forestry Institute, the Peking Normal University''s reform group) with an editors'' note that sets in bold type a passage of Mao''s 毛泽东, undated in the book: the proletarian educational revolution is to rely on the broad mass of revolutionary students, revolutionary teachers and revolutionary workers in the schools, and on their activists, the proletarian revolutionaries resolved to carry the Cultural Revolution through.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 182 (Nov. 3, 1967). Check: when Mao said it; the book dates it ''1967'' and prints it from the *Renmin ribao* of Nov. 3. Names: Mao Zedong.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 182 (Nov. 3, 1967). Check: when Mao said it; the book dates it ''1967'' and prints it from the *Renmin ribao* of Nov. 3. The order: after [[cal.1967-11-03.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 179–181, 182). Names: Mao Zedong.'
     src:
       c: af0d3f4a
       rows:
@@ -761,8 +764,10 @@ entries:
     date: '1967-11-04'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-11-04.china-leadership
     c: Zhou Enlai forwards the agreement of the two Tongchuan factions.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 193 (under Oct. 29, 1967). Made public: 2020. See [[cal.1967-10-29.china-leadership-2]]. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 193 (under Oct. 29, 1967). Made public: 2020. The order: after [[cal.1967-11-04.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 191, 193). See [[cal.1967-10-29.china-leadership-2]]. Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-11-04.vietnam-hanoi
     when: Nov. 4
@@ -801,26 +806,26 @@ entries:
     date: '1967-11-05'
     thread: china-wuhan
     also: [china-mao-cr]
-    c: Mao to the Group's liaison meeting on the Ninth Congress and rectification.{1} First reports on it can be put together and sent round for more; the views on rectification too.{2} A year and more of fighting has brought out many bad men;{3} "we must fight out a party." Rectification cannot be finished before the Congress; after it, by the new program and rules, rectify and build further.{4} Members must be lively; the lifeless need not apply.{5} Admit workers, poor peasants, Red Guard activists;{6} "the old blood has too much carbon dioxide."{7}
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Nov. 5, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 194 (Nov. 5, 1967; Zhou at the Group''s small liaison meeting at Mao''s); [[w.jianguo-yilai-mao-zedong]], XIX, 183 (Nov. 5, 1967; the passage on a proletarian party''s need to breathe out the old and take in the new, said to members of the Group''s liaison meeting on the Ninth Congress and Party rectification; printed from the *Renmin ribao* of Oct. 16, 1968, which reprinted the *Hongqi* editorial of Oct. 14, 1968 quoting it); [[w.macfarquhar-maos-last-revolution]], 287 (Mao to the Group on the congress: a party must "get rid of the stale and take in the fresh"; recruit activists among workers, poor peasants and Red Guards; the Military Commission to prepare a paper criticizing Deng Xiaoping, kept apart from Liu Shaoqi); [[w.deng-xiaoping-nianpu-1904]], III, 1941 (Nov. 5, 1967; the nianpu: Mao, in talk with the members of the Cultural Revolution Group''s liaison meeting on the Ninth Congress and rectification, says Deng Xiaoping is to be criticized; my view is still to tell him apart from Liu Shaoqi; how to pull Liu and Deng apart); [[w.mao-zedong-zhuan]], VI, ch. 76 n.81 (Nov. 5 Mao''s talk with the members of the Cultural Revolution Group''s liaison meeting, n.81: ''in fact this cultural revolution is rectifying the Party, the Youth League, the army, also workers, youth, women, students''; ''after fighting for more than a year, many bad men have come out; now a party is to be fought out''; ''bad men cannot be cleared out at one stroke; rectification of the Party cannot be wholly done before the Ninth Congress; after it, on the new program and rules, rectify and build the Party afresh''; ''our Party takes in new blood; workers, poor peasants, Red Guard activists to be taken in; too much carbon dioxide in the old blood''; he asks for several articles to canvass opinions on the Ninth Congress, to go out in Nov., the views to be gathered in Dec. and a directive issued; the Center and the Group issue three documents on it). Made public: 2013. Check: Made public: the *Mao Zedong zhuan* prints the act in its 2011 text ([[w.mao-zedong-zhuan]], VI, ch. 76), by its postscript first in 2003 ([[w.xianzhi-mao-zedong-zhuan-1949]]), earlier than the year given; earlier still if the 1997 edition of the Zhou chronology ([[w.zhou-enlai-nianpu-1949]]), cited here, prints it. To check: [[w.zedong-jianguo-yilai-mao-zedong]], XII, 436 (cited by [[w.macfarquhar-maos-last-revolution]], 287 n.9); [[w.nianyi-da-dongluande-niandai]], 310 (cited by [[w.macfarquhar-maos-last-revolution]], 287 n.10); [[w.qibin-zhongguo-gongchandang-zhizheng-sishinian]], 302 (cited by [[w.macfarquhar-maos-last-revolution]], 287 n.11); Mao Zedong 毛泽东, talk with the members of the Cultural Revolution Group''s liaison meeting 中央文革碰头会 (record 谈话记录), Nov. 5, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.81). Names: Mao Zedong.'
+    c: 'Mao to the Group''s liaison meeting on the Ninth Congress and rectification.{1} First reports on it can be put together and sent round for more; the views on rectification too.{2} A year and more of fighting has brought out many bad men;{3} "we must fight out a party." Rectification cannot be finished before the Congress; after it, by the new program and rules, rectify and build further.{4} Members must be lively; the lifeless need not apply.{5} Admit workers, poor peasants, Red Guard activists;{6} "the old blood has too much carbon dioxide."{7} Deng Xiaoping is to be criticized, but told apart from Liu Shaoqi: "how to pull Liu and Deng apart."{8} The Military Commission to prepare a paper criticizing Deng. A proletarian party must "get rid of the stale and take in the fresh."{9}'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Nov. 5, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 194 (Nov. 5, 1967; Zhou at the Group''s small liaison meeting at Mao''s); [[w.jianguo-yilai-mao-zedong]], XIX, 183 (Nov. 5, 1967; the passage on a proletarian party''s need to breathe out the old and take in the new, said to members of the Group''s liaison meeting on the Ninth Congress and Party rectification; printed from the *Renmin ribao* of Oct. 16, 1968, which reprinted the *Hongqi* editorial of Oct. 14, 1968 quoting it); [[w.macfarquhar-maos-last-revolution]], 287 (Mao to the Group on the congress: a party must "get rid of the stale and take in the fresh"; recruit activists among workers, poor peasants and Red Guards; the Military Commission to prepare a paper criticizing Deng Xiaoping, kept apart from Liu Shaoqi); [[w.deng-xiaoping-nianpu-1904]], III, 1941 (Nov. 5, 1967; the nianpu: Mao, in talk with the members of the Cultural Revolution Group''s liaison meeting on the Ninth Congress and rectification, says Deng Xiaoping is to be criticized; my view is still to tell him apart from Liu Shaoqi; how to pull Liu and Deng apart); [[w.mao-zedong-zhuan]], VI, ch. 76 n.81 (Nov. 5 Mao''s talk with the members of the Cultural Revolution Group''s liaison meeting, n.81: ''in fact this cultural revolution is rectifying the Party, the Youth League, the army, also workers, youth, women, students''; ''after fighting for more than a year, many bad men have come out; now a party is to be fought out''; ''bad men cannot be cleared out at one stroke; rectification of the Party cannot be wholly done before the Ninth Congress; after it, on the new program and rules, rectify and build the Party afresh''; ''our Party takes in new blood; workers, poor peasants, Red Guard activists to be taken in; too much carbon dioxide in the old blood''; he asks for several articles to canvass opinions on the Ninth Congress, to go out in Nov., the views to be gathered in Dec. and a directive issued; the Center and the Group issue three documents on it). [[w.deng-xiaoping-nianpu-1904]], III, 1941; [[w.macfarquhar-maos-last-revolution]], 287. Made public: the *Hongqi* editorial of Oct. 14, 1968, reprinted in the *Renmin ribao*, Oct. 16, which quotes Mao''s passage on breathing out the old and taking in the new ([[w.jianguo-yilai-mao-zedong]], XIX, 183); the talk as a whole, [[w.nianyi-da-dongluande-niandai]], 310 (1988; copyright page seen: no 内部 mark; cited by [[w.macfarquhar-maos-last-revolution]], 287 n.10). To check: [[w.zedong-jianguo-yilai-mao-zedong]], XII, 436 (cited by [[w.macfarquhar-maos-last-revolution]], 287 n.9); [[w.nianyi-da-dongluande-niandai]], 310 (cited by [[w.macfarquhar-maos-last-revolution]], 287 n.10); [[w.qibin-zhongguo-gongchandang-zhizheng-sishinian]], 302 (cited by [[w.macfarquhar-maos-last-revolution]], 287 n.11); Mao Zedong 毛泽东, talk with the members of the Cultural Revolution Group''s liaison meeting 中央文革碰头会 (record 谈话记录), Nov. 5, 1967 (cited by [[w.mao-zedong-zhuan]], VI, ch. 76 n.81). Names: Mao Zedong, Deng Xiaoping, Liu Shaoqi.'
     src:
-      c: c2be7fdf
+      c: 7d577fbc
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, Nov. 5, 1967: 1, 2, 3, 4, 5, 6, 7'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 194: ?'
         - 'w.jianguo-yilai-mao-zedong XIX, 183: 1, 7'
         - 'via w.jianguo-yilai-mao-zedong XIX, 183 n.1: 1, 2, 3, 4, 5, 6, 7'
-        - 'w.macfarquhar-maos-last-revolution 287: 1, 3, 6, 7'
-        - 'w.deng-xiaoping-nianpu-1904 III, 1941: 1'
         - 'w.mao-zedong-zhuan VI, ch. 76 n.81: 1, 3, 4, 6, 7'
         - 'via w.mao-zedong-zhuan VI, ch.76 n.81: 1, 3, 4, 6, 7'
-    tags: [name:mao-zedong, polity:prc, vis:only:prc]
+        - 'w.deng-xiaoping-nianpu-1904 III, 1941: 1, 8'
+        - 'w.macfarquhar-maos-last-revolution 287: 1, 3, 6, 7, 8, 9'
+    tags: [name:mao-zedong, polity:prc, vis:only:prc, name:deng-xiaoping, name:liu-shaoqi, ok:note-substance]
   - id: cal.1967-11-05.china-leadership-2
     when: Nov. 5
     date: '1967-11-05'
     thread: china-mao
     c: 'Mao to Kang Sheng and Yang Chengwu: on the article printed Nov. 3 in the *Renmin ribao* over Yang''s name, "Raise High the Absolute Authority of the Great Commander Chairman Mao..." He read the headline only; by it the article is wrong, metaphysical; Chen Boda''s affair, not Yang''s. Kang and Yang tell the Group''s liaison meeting. The article was written by the "General Staff''s proletarian revolutionaries" and revised by Chen Boda.'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Nov. 5, 1967. [[w.yang-jisheng-tiandi-fanfu]], I, 436 (on the article under Yang Chengwu''s name, "Greatly and especially establish the absolute authority of the great commander Chairman Mao ...," Mao: "I read only the title; the title is wrong, metaphysical"; his comment: "absolute authority" improper, all authority relative; authority grows of itself in struggle, not by "great establishing"); [[w.teiwes-tragedy-of-lin-biao]], 100 (Mao objects to the "absolute authority" notion several times in the second half of 1967, absolving Yang, who only lent his name to the article; Chen Boda in his eyes the chief culprit). Made public: 2013. To check: [[w.zedong-mao-zedong-nianpu]], VI, 146 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 436 n.45); Dong Baocun 董保存, *Yang Yu Fu shijian zhenxiang* 《楊余傅事件真相》 (Jiefangjun chubanshe 解放軍出版社, 1988), 91–97 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 436 n.44b); [[w.kau-lin-piao-affair]], 489, 497–499 (cited by [[w.teiwes-tragedy-of-lin-biao]], 100 n.93). Names: Mao Zedong, Kang Sheng, Yang Chengwu, Chen Boda.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Nov. 5, 1967. [[w.yang-jisheng-tiandi-fanfu]], I, 436 (on the article under Yang Chengwu''s name, "Greatly and especially establish the absolute authority of the great commander Chairman Mao ...," Mao: "I read only the title; the title is wrong, metaphysical"; his comment: "absolute authority" improper, all authority relative; authority grows of itself in struggle, not by "great establishing"); [[w.teiwes-tragedy-of-lin-biao]], 100 (Mao objects to the "absolute authority" notion several times in the second half of 1967, absolving Yang, who only lent his name to the article; Chen Boda in his eyes the chief culprit). Made public: Dong Baocun 董保存, *Yang Yu Fu shijian zhenxiang* (Jiefangjun chubanshe, 1988), 95–97 (marking not seen; cited by [[w.teiwes-tragedy-of-lin-biao]], 101 n.95, for Mao''s clearing Yang and blaming Chen Boda). Check: [[w.kau-lin-piao-affair]], 489, 497–499 (1975), which Teiwes''s 100 n.93 cites for Mao''s criticism of the theory in December 1967, may print this remark too; if it does, Made public: abroad, Kau (1975); in China, Dong Baocun (1988). To check: [[w.zedong-mao-zedong-nianpu]], VI, 146 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 436 n.45); Dong Baocun 董保存, *Yang Yu Fu shijian zhenxiang* 《楊余傅事件真相》 (Jiefangjun chubanshe 解放軍出版社, 1988), 91–97 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 436 n.44b, for Yang''s later account; at 95–97 by [[w.teiwes-tragedy-of-lin-biao]], 101 n.95); [[w.kau-lin-piao-affair]], 489, 497–499 (cited by [[w.teiwes-tragedy-of-lin-biao]], 100 n.93). Names: Mao Zedong, Kang Sheng, Yang Chengwu, Chen Boda.'
     src:
       c: 50f178a3
       rows:
@@ -1034,8 +1039,10 @@ entries:
     date: '1967-11-06'
     place: peking
     thread: china-zhou-foreign
+    follows:
+      - cal.1967-11-06.china-leadership
     c: Zhou goes to the airport to welcome 412 Chinese aid experts and technicians who return to Peking from Burma on five special planes.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 520 (Nov. 6, 1967; afternoon; Beijing airport); [[w.chen-yi-nianpu]], 1195 (under Oct. 6, 1967 (so printed), afternoon; Chen Yi at the airport to welcome the 412 aid experts and technicians back from Burma). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 520 (Nov. 6, 1967; afternoon; Beijing airport); [[w.chen-yi-nianpu]], 1195 (under Oct. 6, 1967 (so printed), afternoon; Chen Yi at the airport to welcome the 412 aid experts and technicians back from Burma). The order: after [[cal.1967-11-06.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 520, its order on the page). Names: Zhou Enlai.'
     src:
       c: 2d0cff32
       rows:
@@ -1054,8 +1061,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
+    follows:
+      - cal.1967-11-06.china-leadership-2
     c: Zhou receives Ceylon's minister of commerce and trade and the government trade delegation he leads in the Fujian Hall of the Great Hall of the People.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 520 (Nov. 6, 1967; 4 p.m., Fujian Hall, Great Hall of the People); [[w.zhonghua-renmin-gongheguo-waijiao]], 182 (Nov. 6, 1967; Zhou and Li Xiannian receive the delegation under Pieris; Zhou: in or out of the U.N. all the same to China). The book names the minister 佩里斯. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 520 (Nov. 6, 1967; 4 p.m., Fujian Hall, Great Hall of the People); [[w.zhonghua-renmin-gongheguo-waijiao]], 182 (Nov. 6, 1967; Zhou and Li Xiannian receive the delegation under Pieris; Zhou: in or out of the U.N. all the same to China). The book names the minister 佩里斯. The order: after [[cal.1967-11-06.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 520, its order on the page). Names: Zhou Enlai.'
     src:
       c: 2197446c
       rows:
@@ -1074,7 +1083,7 @@ entries:
       c: 99ea1eb8
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 182: all'
-    tags: [polity:prc, polity:ceylon]
+    tags: [polity:prc, polity:lk]
   - id: cal.1967-11-06.china-leadership-4
     when: Nov. 6
     date: '1967-11-06'
@@ -1236,6 +1245,9 @@ entries:
   - id: cal.1967-11-07.governors
     when: Nov. 7
     date: '1967-11-07'
+    place:
+      - kentucky
+      - mississippi
     thread: governors
     also: [elections-1967]
     c: 'Two governors elected. Kentucky: Nunn (R) over Ward (D), 454,123 to 425,674, 51.2 percent, the State''s first Republican governor since 1943; a Republican gain. Mississippi: John Bell Williams (D) over Phillips (R), 315,318 to 133,379, 70.3 percent. Governorships after the election: Republicans 26, Democrats 24.'
@@ -1528,8 +1540,10 @@ entries:
     date: '1967-11-07'
     thread: china-wuhan
     also: [china-mao-cr]
+    follows:
+      - cal.1967-11-07.china-leadership
     c: 'Mao 毛泽东 to Yao Wenyuan 姚文元, on Yao''s report of Nov. 6 sending *Dangtuanyuan qingkuang* 党团员情况 no. 15, compiled Nov. 3 by the revolutionary committee of the Shanghai 上海 *Zhibu shenghuo* 支部生活, on the recent thinking of Shanghai''s Party members, which asks for new rules for taking in new members: this may be sent to Lin Biao 林彪, Zhou Enlai 周恩来 and the Group''s members to read.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 186 (Nov. 7, 1967). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. To check: Yao Wenyuan, report of Nov. 6, 1967 sending Mao ''Party and Youth League members'' conditions'' (Dangtuanyuan qingkuang 党团员情况) no. 15, compiled Nov. 3 by the revolutionary committee of the Shanghai *Zhibu shenghuo* 支部生活, on Shanghai Party members'' recent thinking; he asks Mao''s instruction on new rules for admitting new members (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 186 n.1). Names: Mao Zedong, Yao Wenyuan, Lin Biao, Zhou Enlai.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 186 (Nov. 7, 1967). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. The order: after [[cal.1967-11-07.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 184–185, 186). To check: Yao Wenyuan, report of Nov. 6, 1967 sending Mao ''Party and Youth League members'' conditions'' (Dangtuanyuan qingkuang 党团员情况) no. 15, compiled Nov. 3 by the revolutionary committee of the Shanghai *Zhibu shenghuo* 支部生活, on Shanghai Party members'' recent thinking; he asks Mao''s instruction on new rules for admitting new members (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 186 n.1). Names: Mao Zedong, Yao Wenyuan, Lin Biao, Zhou Enlai.'
     src:
       c: 8a734997
       rows:
@@ -1739,8 +1753,10 @@ entries:
     place: peking
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-11-08.china-leadership
     c: 'Zhou Enlai, in the evening, receives the Guangzhou delegates in Peking and criticizes bodies that go to the military control committees Mao Zedong Thought classes to seize cadres: telephone home at once and release them; cadres in the classes are protected by the committee. Cadres are not to be met with factionalism but with Party spirit; being rebels is no license. Asked whether democratic persons are to take part in the "four bigs": no.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 194–195 (Nov. 8, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 194–195 (Nov. 8, 1967, the item after). Made public: 2020. The order: after [[cal.1967-11-08.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 194–195, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-11-08.china-leadership-4
     when: Nov. 8
@@ -1919,7 +1935,7 @@ entries:
     also: [comecon]
     c: Moscow. Brezhnev, with Kosygin and others, receives the party-government delegations of Poland, Bulgaria, Czechoslovakia, Hungary, the GDR and the DPRK, Yugoslavia's joining, 10 to 1, after the anniversary; then sees them off.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 221 (Nov. 9). Names: Brezhnev. Check: The record''s list of the Soviet side is cut off.'
-    tags: [name:brezhnev-leonid, polity:ussr, polity:poland, polity:czechoslovakia, polity:gdr, polity:dprk, polity:yugoslavia]
+    tags: [name:brezhnev-leonid, polity:ussr, polity:pl, polity:cs, polity:ddr, polity:dprk, polity:yu]
   - id: cal.1967-11-09.china-leadership
     when: Nov. 9
     date: '1967-11-09'
@@ -1947,8 +1963,10 @@ entries:
     date: '1967-11-09'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-11-09.china-leadership-3
     c: 'Zhou Enlai, on Henan''s request to seize power and form a revolutionary committee: first the great revolutionary alliance and the three-in-one, then talk of power and a committee; one faction may not seize power or set up a committee.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 195 (Nov. 9, 1967). Made public: 2020. See [[cal.1967-11-09.china-leadership]]. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 195 (Nov. 9, 1967). Made public: 2020. The order: after [[cal.1967-11-09.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 193, 195). See [[cal.1967-11-09.china-leadership]]. Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-11-09.china-leadership-4
     when: Nov. 9
@@ -1961,7 +1979,7 @@ entries:
       c: 3723c7fc
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 182: all'
-    tags: [polity:prc, polity:japan, name:guo-moruo]
+    tags: [polity:prc, polity:jp, name:guo-moruo]
   - id: cal.1967-11-10.governors-tx
     when: Nov. 10
     date: '1967-11-10'
@@ -2076,7 +2094,7 @@ entries:
     also: [middle-east]
     c: Moscow. Brezhnev, with Ponomarev, receives Ali Sabri of the Arab Socialist Union.
     n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 221 (Nov. 10). Names: Brezhnev, Ponomarev, Sabri.'
-    tags: [name:brezhnev-leonid, name:ponomarev-boris-n, polity:ussr, polity:uar, polity:gdr, name:sabri-ali]
+    tags: [name:brezhnev-leonid, name:ponomarev-boris-n, polity:ussr, polity:uar, polity:ddr, name:sabri-ali]
   - id: cal.1967-11-10.china-leadership
     when: Nov. 10
     date: '1967-11-10'
@@ -2101,7 +2119,7 @@ entries:
       c: a12a1920
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 183: all'
-    tags: [polity:prc, polity:japan, polity:us]
+    tags: [polity:prc, polity:jp, polity:us]
   - id: cal.1967-11-10.china-leadership-2
     when: Nov. 10
     date: '1967-11-10'
@@ -2213,8 +2231,10 @@ entries:
     date: '1967-11-11'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-11-11.china-leadership
     c: Zhou Enlai chairs the enlarged liaison meeting of the Cultural Revolution Group, which adopts papers on the Guangdong and Guangxi questions.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 195 (Nov. 11, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 195 (Nov. 11, 1967, the item after). Made public: 2020. The order: after [[cal.1967-11-11.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 195, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-11-11.vietnam-hanoi
     when: Nov. 11
@@ -2613,8 +2633,10 @@ entries:
     date: '1967-11-14'
     thread: china-wuhan
     also: [china-army]
+    follows:
+      - cal.1967-11-14.china-leadership
     c: The Center, State Council, Military Commission and Cultural Revolution Group issue the Notice that army-level and higher offices of all military regions are not for now to hold the "four bigs" and that units below army keep to positive education, drawn up under Zhou Enlai.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 195 (Nov. 14, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 245 (in November the PLA is ordered to stop holding debates and putting up posters and to restore discipline among its officers); [[w.mao-zedong-zhuan]], VI, ch. 76 (Nov. 14, with Mao''s approval, the Center, State Council, Military Commission and Group issue the notice that for the present the organs of the military regions at every level do not hold the ''four bigs'' and units below the army keep to positive education; the book names no drafter and gives the title and day only). To check: [[w.qibin-zhongguo-gongchandang-zhizheng-sishinian]], 301 (cited by [[w.macfarquhar-maos-last-revolution]], 245 n.26). See [[cal.1967-11-12.china-leadership]]. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 195 (Nov. 14, 1967, the item after); [[w.macfarquhar-maos-last-revolution]], 245 (in November the PLA is ordered to stop holding debates and putting up posters and to restore discipline among its officers); [[w.mao-zedong-zhuan]], VI, ch. 76 (Nov. 14, with Mao''s approval, the Center, State Council, Military Commission and Group issue the notice that for the present the organs of the military regions at every level do not hold the ''four bigs'' and units below the army keep to positive education; the book names no drafter and gives the title and day only). The order: after [[cal.1967-11-14.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 195, its order on the page). To check: [[w.qibin-zhongguo-gongchandang-zhizheng-sishinian]], 301 (cited by [[w.macfarquhar-maos-last-revolution]], 245 n.26). See [[cal.1967-11-12.china-leadership]]. Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc]
   - id: cal.1967-11-14.china-leadership-3
     when: Nov. 14
@@ -2802,7 +2824,7 @@ entries:
     thread: china-wuhan
     also: [china-mao-cr]
     c: 'Mao reads the Beijing Knitting Mill revolutionary committee''s notice of Nov. 11 on its founding, and the Unit 8341''s report of the 13th on its support of industry: "seen, very good; thanks, comrades!" The Center sends them round on Nov. 17.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], VI, Nov. 15, 1967. [[w.jianguo-yilai-mao-zedong]], XIX, 103–104 (Nov. 15, 1967; Mao''s note ''Seen, very good, thank you, comrades!'' on the mill''s letter of Nov. 11 and the unit''s report of Nov. 13; the Center sent them to all regions Nov. 17); [[w.macfarquhar-maos-last-revolution]], 263 (the officers and men of Unit 8341 on the Peking General Knitting Mill''s military control committee write Mao in November 1967; among the report''s matters, the mill''s roughly 2,000 mostly women workers'' rite of "asking for instructions in the morning and reporting back in the evening" before Mao''s portrait; Mao: "I''ve read this, and it is very good. Thank you, comrades!"; sent out at once for implementation); [[w.yang-jisheng-tiandi-fanfu]], II, 646–647 n.30 (Unit 8341''s report of Nov. 13 on its support of industry at the Peking General Knitwear Mill 北京市針織總廠 ("ask Chairman Mao for instructions before work, report to him after"), and the mill revolutionary committee''s letter of Nov. 11; Mao: "read, very good, thank you, comrades!"; the Center forwards the two and Mao''s comment to the whole Party). Made public: 2013. Check: the year made public; [[w.wuchanjieji-wenhua-dageming-wenjian]] (Kunming, 1969), I, 645–671, cited by [[w.macfarquhar-maos-last-revolution]], 263 n.42, prints the report and Mao''s comment, if it was not printed for internal circulation; [[w.zhisui-private-life-of-chairman]] (1994), 483–487, the operation. To check: Peking Knitting General Mill revolutionary committee, letter of good news to Mao Zedong, Nov. 11, 1967: with the help of the left-supporting troops the mill quickly achieved the great alliance and the three-in-one and set up its revolutionary committee (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 103 n.1b); Unit 8341 of the PLA, report of Nov. 13, 1967 to Mao Zedong on the support of industry at the Peking Knitting General Mill: the three points of Mao carried out, a medical team that treated nearly 2,000 persons (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 103 n.1c); the mill''s report and Mao''s comment, in [[w.wuchanjieji-wenhua-dageming-wenjian]], I, 645–671 (cited by [[w.macfarquhar-maos-last-revolution]], 263 n.42a); [[w.zhisui-private-life-of-chairman]], 483–487 (cited by [[w.macfarquhar-maos-last-revolution]], 263 n.42b). Names: Mao Zedong.'
+    n: '[[w.zedong-mao-zedong-nianpu]], VI, Nov. 15, 1967. [[w.jianguo-yilai-mao-zedong]], XIX, 103–104 (Nov. 15, 1967; Mao''s note ''Seen, very good, thank you, comrades!'' on the mill''s letter of Nov. 11 and the unit''s report of Nov. 13; the Center sent them to all regions Nov. 17); [[w.macfarquhar-maos-last-revolution]], 263 (the officers and men of Unit 8341 on the Peking General Knitting Mill''s military control committee write Mao in November 1967; among the report''s matters, the mill''s roughly 2,000 mostly women workers'' rite of "asking for instructions in the morning and reporting back in the evening" before Mao''s portrait; Mao: "I''ve read this, and it is very good. Thank you, comrades!"; sent out at once for implementation); [[w.yang-jisheng-tiandi-fanfu]], II, 646–647 n.30 (Unit 8341''s report of Nov. 13 on its support of industry at the Peking General Knitwear Mill 北京市針織總廠 ("ask Chairman Mao for instructions before work, report to him after"), and the mill revolutionary committee''s letter of Nov. 11; Mao: "read, very good, thank you, comrades!"; the Center forwards the two and Mao''s comment to the whole Party). Made public: abroad, [[w.macfarquhar-maos-last-revolution]], 263 (2006); in China, [[w.zedong-mao-zedong-nianpu]], VI, Nov. 15, 1967 (2013; marking not seen). Printed for internal circulation: the Center''s circular of Nov. 17, 1967 forwarding the report, the letter and Mao''s comment to the whole Party ([[w.yang-jisheng-tiandi-fanfu]], II, 646–647 n.30; [[w.macfarquhar-maos-last-revolution]], 263). Circulated in China: [[w.wuchanjieji-wenhua-dageming-wenjian]], I, 645–671 (Kunming, 1969; a provincial revolutionary committee''s compilation, which prints the mill''s report and Mao''s comment; cited by [[w.macfarquhar-maos-last-revolution]], 263 n.42a). Check: whether an open Chinese printing came before 2013; [[w.zhisui-private-life-of-chairman]] (1994), 483–487, is cited with the compilation for the operation, not for Mao''s note. To check: Peking Knitting General Mill revolutionary committee, letter of good news to Mao Zedong, Nov. 11, 1967: with the help of the left-supporting troops the mill quickly achieved the great alliance and the three-in-one and set up its revolutionary committee (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 103 n.1b); Unit 8341 of the PLA, report of Nov. 13, 1967 to Mao Zedong on the support of industry at the Peking Knitting General Mill: the three points of Mao carried out, a medical team that treated nearly 2,000 persons (cited by [[w.jianguo-yilai-mao-zedong]], XIX, 103 n.1c); the mill''s report and Mao''s comment, in [[w.wuchanjieji-wenhua-dageming-wenjian]], I, 645–671 (cited by [[w.macfarquhar-maos-last-revolution]], 263 n.42a); [[w.zhisui-private-life-of-chairman]], 483–487 (cited by [[w.macfarquhar-maos-last-revolution]], 263 n.42b). Names: Mao Zedong.'
     src:
       c: 376bd2e2
       rows:
@@ -2881,7 +2903,7 @@ entries:
     place: washington
     thread: vietnam-commitments
     c: 'The Foreign Relations Committee approves the National Commitments Resolution, S. Res. 187, the staff''s draft and Hickenlooper''s combined, 16–0, 19–0 with the absent polled: the commitment of the forces to hostilities abroad, but to repel an attack or protect citizens, requires "affirmative action by Congress specifically intended."{1} Reported Nov. 20, S. Rept. 90–797.{2}'
-    n: 'Daily Digest, [113 Cong. Rec. D594](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt29/pdf/GPO-CRECB-1967-pt29-1.pdf#page=592) (the committee "in executive session, ordered favorably reported an original resolution (S. Res. 187)," its text); [113 Cong. Rec. D599](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt29/pdf/GPO-CRECB-1967-pt29-1.pdf#page=597) (reported Nov. 20, S. Rept. 797). [[w.gibbons-u-s-government-and]], IV, 822–23. To check: Senate Comm. on Foreign Relations, *National Commitments*, S. Rep. No. 90-797 (1967) (cited by [[w.gibbons-u-s-government-and]], IV, 823 n.77); the committee''s executive session transcript, Nov. 16, 1967 (cited by [[w.gibbons-u-s-government-and]], IV, 822 n.75). See [[cal.1967-11-01.vietnam-commitments]]. Names: Hickenlooper.'
+    n: 'Daily Digest, [113 Cong. Rec. D594](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt29/pdf/GPO-CRECB-1967-pt29-1.pdf#page=592) (the committee "in executive session, ordered favorably reported an original resolution (S. Res. 187)," its text); [113 Cong. Rec. D599](https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt29/pdf/GPO-CRECB-1967-pt29-1.pdf#page=597) (reported Nov. 20, S. Rept. 797). [[w.gibbons-u-s-government-and]], IV, 822–23; [[w.gibbons-u-s-government-and]], IV, 823 n.77 (S. Rept. 90-797). To check: Senate Comm. on Foreign Relations, *National Commitments*, S. Rep. No. 90-797 (1967) (cited by [[w.gibbons-u-s-government-and]], IV, 823 n.77); the committee''s executive session transcript, Nov. 16, 1967 (cited by [[w.gibbons-u-s-government-and]], IV, 822 n.75). See [[cal.1967-11-01.vietnam-commitments]]. Names: Hickenlooper.'
     src:
       c: be121f7e
       rows:
@@ -2891,6 +2913,7 @@ entries:
         - 'via w.gibbons-u-s-government-and IV, 823 n.77: 2'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt29/pdf/GPO-CRECB-1967-pt29-1.pdf#page=597: 2'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt29/pdf/GPO-CRECB-1967-pt29-1.pdf#page=592: 1'
+        - 'w.gibbons-u-s-government-and IV, 823 n.77: 2'
     tags: [name:hickenlooper-bourke-b, name:fulbright-j-william]
     time_range:
       - 1967-11-16T14:00Z
@@ -3023,8 +3046,10 @@ entries:
     date: '1967-11-16'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-11-16.china-leadership-2
     c: Zhou Enlai tells the Party's United Front Work Department "great alliance" headquarters to agree whether they can answer for Zhang Jingwu's protection; if so, they may take him back to the Department; if not, the Peking garrison will keep him in custody.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 196 (Nov. 16, 1967, the item after). Made public: 2020. Names: Zhou Enlai, Zhang Jingwu.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 196 (Nov. 16, 1967, the item after). Made public: 2020. The order: after [[cal.1967-11-16.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 195–196, 196). Names: Zhou Enlai, Zhang Jingwu.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc, name:zhang-jingwu]
   - id: cal.1967-11-16.china-leadership-4
     when: Nov. 16–17
@@ -3237,8 +3262,10 @@ entries:
     place: peking
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-11-18.china-leadership-2
     c: 'Zhou Enlai receives delegates of the Jiangsu "Old Workers'' General", "New Workers'' General" and other bodies and gets the two to agree in Peking to unite and settle the Changzhou railway matter: trains on the Shanghai–Nanjing line often stop there, and Henan''s coal cannot pass. To the rebels from the army: the army is not to meddle in the localities or join local armed fights.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 196 (Nov. 18, 1967, the item after). Made public: 2020. See [[cal.1967-11-18.china-leadership]]. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 196 (Nov. 18, 1967, the item after). Made public: 2020. The order: after [[cal.1967-11-18.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 196, its order on the page). See [[cal.1967-11-18.china-leadership]]. Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-11-18.china-leadership-4
     when: Nov. 18
@@ -3631,8 +3658,10 @@ entries:
     date: '1967-11-20'
     thread: china-wuhan
     also: [china-zhou-cr]
+    follows:
+      - cal.1967-11-20.china-leadership-2
     c: Zhou Enlai chairs the enlarged liaison meeting of the Cultural Revolution Group to discuss and revise the Center's Circular on Seeking Views on Convening the Ninth Congress.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 197 (Nov. 20, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 197 (Nov. 20, 1967, the item after). Made public: 2020. The order: after [[cal.1967-11-20.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 197, its order on the page). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-11-21.conservation
     when: Nov. 21
@@ -4047,7 +4076,7 @@ entries:
       c: da34bd39
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 183: all'
-    tags: [polity:prc, polity:japan, name:li-xiannian, name:kawase-ikkan]
+    tags: [polity:prc, polity:jp, name:li-xiannian, name:kawase-ikkan]
   - id: cal.1967-11-22.china-leadership-3
     when: Nov. 22
     date: '1967-11-22'
@@ -4246,8 +4275,10 @@ entries:
     when: Nov. 25
     date: '1967-11-25'
     thread: china-zhou
+    follows:
+      - cal.1967-11-25.china-leadership
     c: Zhou Enlai calls the State Council business group meeting.
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 198 (Nov. 25, 1967, the item after). Made public: 2020. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 198 (Nov. 25, 1967, the item after). Made public: 2020. The order: after [[cal.1967-11-25.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 197–198, 198). Names: Zhou Enlai.'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1967-11-25.china-leadership-3
     when: Nov. 25
@@ -4260,7 +4291,7 @@ entries:
       c: 857cab43
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 183: all'
-    tags: [polity:prc, polity:somalia, name:li-xiannian]
+    tags: [polity:prc, polity:so, name:li-xiannian]
   - id: cal.1967-11-25.china-leadership-4
     when: Nov. 25
     date: '1967-11-25'
@@ -4416,7 +4447,7 @@ entries:
       c: e8b89eb4
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 183: all'
-    tags: [polity:prc, polity:cambodia, polity:us, polity:rvn]
+    tags: [polity:prc, polity:kh, polity:us, polity:rvn]
   - id: cal.1967-11-26.vietnam-hanoi
     when: Nov. 26
     date: '1967-11-26'
@@ -4658,27 +4689,31 @@ entries:
     date: '1967-11-27'
     thread: china-foreign
     also: [japan]
+    follows:
+      - cal.1967-11-27.china
     c: Chen Yi receives the delegation of the Japan Committee for Afro-Asian Peoples' Solidarity, led by Hayashi, in friendly talk.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 184 (Nov. 27, 1967); [[w.chen-yi-nianpu]], 1196 (under Oct. 27, 1967 (so printed); Chen Yi receives all the members of the delegation led by 林毅 (so printed)). Names: Chen Yi. Check: the leader''s name, from the Chinese 林才.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 184 (Nov. 27, 1967); [[w.chen-yi-nianpu]], 1196 (under Oct. 27, 1967 (so printed); Chen Yi receives all the members of the delegation led by 林毅 (so printed)). The order: after [[cal.1967-11-27.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao]], 183, 184). Names: Chen Yi. Check: the leader''s name, from the Chinese 林才.'
     src:
       c: 53a0dd58
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 184: all'
         - 'w.chen-yi-nianpu 1196: ?'
-    tags: [polity:prc, polity:japan, name:chen-yi]
+    tags: [polity:prc, polity:jp, name:chen-yi]
   - id: cal.1967-11-27.china-leadership-2
     when: Nov. 27
     date: '1967-11-27'
     thread: china-ninth-congress
-    c: 'The Center issues the circular gathering the first opinions on the Ninth Congress received after its notice seeking them: the Congress''s basic task;{1} building the Party on Mao Zedong Thought 毛泽东思想 and revising its program and constitution; summing up the line struggle and teaching it; rectifying the Party''s organization and reforming its leading organs; the conditions and standard for electing the Central Committee; the time, size, choice of delegates and way of holding the Congress.{2}'
-    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 197 (Nov. 27, 1967); [[w.macfarquhar-maos-last-revolution]], 287 (Zhongfa [1967] 358: "one hundred percent of the grass roots" will not accept the fallen leaders as delegates; a chief aim of the congress, the raising of Lin Biao''s status); [[w.peng-zhen-nianpu-1902]], IV, 498 (Nov. 27, 1967; the Center''s circular on the views sought on the Ninth Congress: Peng Zhen and others "must not stay in the Central Committee," "cannot be chosen delegates to the Ninth Congress"). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. Check: the book (287) gives Zhongfa [1967] 358 by late November 1967, without a day; taken here as this circular (Lin Biao had asked on Nov. 25 that a paragraph rating him too high be struck: [[cal.1967-11-25.china-leadership-4]]). To check: Zhongfa [1967] 358, in [[w.wenhua-dageming-yanjiu-ziliao]], I, 638 (cited by [[w.macfarquhar-maos-last-revolution]], 287 n.8). See [[cal.1967-10-21.china-leadership]]. Names: Mao Zedong.'
+    follows:
+      - cal.1967-11-27.china-leadership
+    c: 'The Center issues the circular gathering the first opinions on the Ninth Congress received after its notice seeking them: the Congress''s basic task;{1} building the Party on Mao Zedong Thought 毛泽东思想 and revising its program and constitution; summing up the line struggle and teaching it; rectifying the Party''s organization and reforming its leading organs; the conditions and standard for electing the Central Committee; the time, size, choice of delegates and way of holding the Congress.{2} The circular: Peng Zhen and others "must not stay in the Central Committee" and "cannot be chosen delegates to the Ninth Congress."{3} By MacFarquhar, Zhongfa [1967] 358 claims "one hundred percent of the grass roots" will not accept the fallen leaders as delegates; a prime goal of the Congress, by it, is to raise Lin Biao''s status.{4}'
+    n: '[[w.jianguo-yilai-mao-zedong]], XIX, 197 (Nov. 27, 1967); [[w.macfarquhar-maos-last-revolution]], 287 (Zhongfa [1967] 358: "one hundred percent of the grass roots" will not accept the fallen leaders as delegates; a chief aim of the congress, the raising of Lin Biao''s status); [[w.peng-zhen-nianpu-1902]], IV, 498 (Nov. 27, 1967; the Center''s circular on the views sought on the Ninth Congress: Peng Zhen and others "must not stay in the Central Committee," "cannot be chosen delegates to the Ninth Congress"); [[w.peng-zhen-nianpu-1902]], IV, 498; [[w.macfarquhar-maos-last-revolution]], 287. Made public: abroad, [[w.macfarquhar-maos-last-revolution]], 287 (2006); in China, [[w.peng-zhen-nianpu-1902]], IV, 498 (2012; no copyright page in the scan; cover and catalogue show an open sale). Printed for internal circulation: Zhongfa [1967] 358 itself, as the Center issued it, late Nov. 1967; reprinted in [[w.wenhua-dageming-yanjiu-ziliao]], I, 638 (1988; cited by [[w.macfarquhar-maos-last-revolution]], 287 n.8). Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it. Check: the book (287) gives Zhongfa [1967] 358 by late November 1967, without a day; taken here as this circular (Lin Biao had asked on Nov. 25 that a paragraph rating him too high be struck: [[cal.1967-11-25.china-leadership-4]]). The order: after [[cal.1967-11-27.china-leadership]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XIX, 2, 13–14, 197). To check: Zhongfa [1967] 358, in [[w.wenhua-dageming-yanjiu-ziliao]], I, 638 (cited by [[w.macfarquhar-maos-last-revolution]], 287 n.8). See [[cal.1967-10-21.china-leadership]]. Names: Mao Zedong, Peng Zhen, Lin Biao.'
     src:
-      c: 710851e3
+      c: ce3b0b6e
       rows:
         - 'w.jianguo-yilai-mao-zedong XIX, 197: 1, 2'
-        - 'w.macfarquhar-maos-last-revolution 287: 1'
-        - 'w.peng-zhen-nianpu-1902 IV, 498: ?'
-    tags: [polity:prc, name:mao-zedong, vis:only:prc]
+        - 'w.peng-zhen-nianpu-1902 IV, 498: 3'
+        - 'w.macfarquhar-maos-last-revolution 287: 1, 4'
+    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:peng-zhen, name:lin-biao, ok:note-substance]
   - id: cal.1967-11-27.china-leadership-4
     when: Nov. 27
     date: '1967-11-27'
@@ -4909,7 +4944,7 @@ entries:
       c: 86b42a33
       rows:
         - 'w.jianguo-yilai-mao-zedong XIX, 199–201: all'
-    tags: [polity:prc, name:mao-zedong, name:lin-biao, name:zhou-enlai, polity:albania, name:mehmet-shehu]
+    tags: [polity:prc, name:mao-zedong, name:lin-biao, name:zhou-enlai, polity:al, name:mehmet-shehu]
   - id: cal.1967-11-28.vietnam-hanoi
     when: Nov. 28–29
     date: '1967-11-28'
@@ -5108,8 +5143,10 @@ entries:
     date: '1967-11-29'
     place: washington
     thread: defense-clifford
+    follows:
+      - cal.1967-11-29.defense
     c: 'Late evening, West Hall, with Governor and Mrs. Connally, until nearly 2 a.m.: Johnson relays the sequence of McNamara''s leaving. In what she thinks was August McNamara "stayed behind after a meeting" to say that the World Bank presidency would fall vacant and he was interested, and that Defense might gain from "a fresh person"; Johnson "had listened and said nothing." Of McNamara''s call an hour before, near tears: "Except for one, this is the hardest day I have spent in this job."'
-    n: '[[w.johnson-white-house-diary]], 592–93 (Mrs. Johnson''s account). Made public: 1970. Names: Johnson, Lady Bird Johnson, Connally, McNamara.'
+    n: '[[w.johnson-white-house-diary]], 592–93 (Mrs. Johnson''s account). Made public: 1970. The order: after [[cal.1967-11-29.defense]], the diary''s order alone ([[w.johnson-white-house-diary]], 591–92, 592–93, under the day''s heading). Names: Johnson, Lady Bird Johnson, Connally, McNamara.'
     tags: [name:johnson-lyndon-b, name:johnson-lady-bird, name:connally-john, name:mcnamara-robert-s]
     time_range:
       - 1967-11-30T00:00Z
@@ -5130,15 +5167,17 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 199: ?'
         - 'w.zhou-enlai-waijiao-huodong 521: 1'
-    tags: [name:zhou-enlai, name:khan-malik-nur, polity:prc, vis:only:prc+pakistan, name:khan-nur]
+    tags: [name:zhou-enlai, name:khan-malik-nur, polity:prc, vis:only:prc+pk, name:khan-nur]
   - id: cal.1967-11-29.china-leadership-3
     when: Nov. 29
     date: '1967-11-29'
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign]
+    follows:
+      - cal.1967-11-29.china-leadership
     c: Zhou goes to the airport to see off Hill, chairman of the Communist Party of Australia (Marxist-Leninist).
-    n: '[[w.zhou-enlai-waijiao-huodong]], 521 (Nov. 29, 1967; Beijing airport; the time not given). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 521 (Nov. 29, 1967; Beijing airport; the time not given). The order: after [[cal.1967-11-29.china-leadership]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 521, its order on the page). Names: Zhou Enlai.'
     src:
       c: 94a3edbc
       rows:
@@ -5150,8 +5189,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [china-foreign, comecon]
+    follows:
+      - cal.1967-11-29.china-leadership-3
     c: Zhou attends the reception given by Albania's ambassador for the twenty-third anniversary of Albania's liberation.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 521 (Nov. 29, 1967; evening; Beijing). The book names the ambassador 纳塔奈利. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 521 (Nov. 29, 1967; evening; Beijing). The book names the ambassador 纳塔奈利. The order: after [[cal.1967-11-29.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 521, its order on the page). Names: Zhou Enlai.'
     src:
       c: 40393d76
       rows:
@@ -5889,7 +5930,7 @@ entries:
     at: after 1967-11-01
     thread: china-wuhan
     c: 'Guo Yiqing 郭以清 to Teng Haiqing 滕海清, chairman of the Inner Mongolia revolutionary committee: the "Inner Mongolian People''s Party" has a long history of national splitting.'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 622. Made public: Alatengdelihai, *Neimenggu wasu zainan shilu* (self-printed, no year). To check: Alatengdelihai 阿拉滕德力海, *Neimenggu wasu zainan shilu* 《內蒙古挖肅災難實錄》 (self-printed), 7, 10 (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 622 n.92). Check: the month (the page: 1967, after Teng became chairman, Nov. 1). Names: Teng Haiqing.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 622. Made public: [[w.yang-jisheng-tiandi-fanfu]], II, 622 (2016). Circulated in China: Alatengdelihai, *Neimenggu wasu zainan shilu* (a self-printed book, a small batch; year not given by Yang, whose note of the sequel dates that to Sept. 2008). To check: Alatengdelihai 阿拉滕德力海, *Neimenggu wasu zainan shilu* 《內蒙古挖肅災難實錄》 (self-printed), 7, 10 (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 622 n.92). Check: the month (the page: 1967, after Teng became chairman, Nov. 1). Names: Teng Haiqing. Check: the year of the self-printed *Shilu*, and whether it was held in open libraries; if so, Made public is that year.'
     src:
       c: 33e0e876
       rows:
@@ -5906,7 +5947,7 @@ entries:
       c: 61827b52
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 1100: all'
-    tags: [polity:prc, polity:zambia, ok:fields-place, name:kaunda-kenneth-d]
+    tags: [polity:prc, polity:zm, ok:fields-place, name:kaunda-kenneth-d]
   - id: cal.1967-11.china-leadership-11
     when: Nov., late
     date: 1967-11
@@ -5929,7 +5970,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 163: all'
         - 'via x.1967-11-30.gdr-sed-department-international-ties-aiv-proposal-politburo: ?'
-    tags: [polity:gdr, vis:only:gdr, ok:fields-place]
+    tags: [polity:ddr, vis:only:ddr, ok:fields-place]
   - id: cal.1967-11.china-leadership-12
     when: Nov.
     date: 1967-11
@@ -5964,5 +6005,13 @@ entries:
     date: 1967-11
     thread: china-economy
     c: Zhu De 朱德 studies Engels's *Dialectics of Nature* 《自然辩证法》, Lenin's *Philosophical Notebooks* 《哲学笔记》 and other works, and takes notes.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1964. Made public: 2016. Names: Zhu De.'
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1964. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1964 (2016; copyright page seen: no 内部 mark). To check: [[w.zhu-de-nianpu]] (the 1986 edition). Names: Zhu De. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
     tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc]
+  - id: cal.1967-11.vietnam-9
+    when: Nov., after the 1st
+    date: 1967-11
+    at: after 1967-11-01
+    thread: vietnam
+    c: 'Johnson''s notes on McNamara''s memorandum: "How do we get this conclusion?" where it predicts that a halt in the bombing would lead to talks; "Why believe this?" where it sees a "strong possibility" that the North would stop its military activity across the DMZ after a halt.'
+    n: '[[w.herring-lbj-and-vietnam]], 59. Made public: [[w.herring-lbj-and-vietnam]] (1994). To check: Johnson''s notes on McNamara''s memorandum, NSF Country File, Vietnam, box 75, LBJ Library (cited by [[w.herring-lbj-and-vietnam]], 59 n.130). See [[cal.1967-11-01.vietnam]]. Names: Johnson, McNamara.'
+    tags: [name:johnson-lyndon-b, name:mcnamara-robert-s, ok:fields-place]
