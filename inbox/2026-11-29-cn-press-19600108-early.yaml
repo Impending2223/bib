@@ -1,31 +1,11 @@
 patch: 2026-11-29-cn-press-19600108
-by: Claude (reader, Renmin Ribao and Cankao Xiaoxi of Jan. 8, 1960, from cn.govopendata.com), Nov. 29, 2026
+by: Claude (reader, Renmin ribao and Cankao xiaoxi of Jan. 8, 1960, from cn.govopendata.com), Nov. 29, 2026; audited by Claude (Opus), Nov. 29, 2026 (notes/nyt/audit-cn-press-19600108.md)
 ops:
 - place-key:
-    key: osaka
-    name: Osaka
-    zone: Asia/Tokyo
-    in: jp
-- place-key:
-    key: beirut
-    name: Beirut
-    zone: Asia/Beirut
-    in: lb
-- place-key:
-    key: gongtan-guizhou
+    key: gongtan
     name: Gongtan
     zone: Asia/Shanghai
     in: prc
-- place-key:
-    key: ulaanbaatar
-    name: Ulaanbaatar
-    zone: Asia/Ulaanbaatar
-    in: mn
-- place-key:
-    key: madras
-    name: Madras
-    zone: Asia/Kolkata
-    in: in
 - place-key:
     key: ise
     name: Ise
@@ -36,11 +16,6 @@ ops:
     name: Monrovia
     zone: Africa/Monrovia
     in: lr
-- place-key:
-    key: binxian-shaanxi
-    name: Bin County, Shaanxi
-    zone: Asia/Shanghai
-    in: prc
 - add:
     entry:
       id: cal.1960-01-01.china-economy-8
@@ -49,7 +24,7 @@ ops:
       place: jinan
       thread: china-economy
       c: 'Ma Lizhen 马丽珍, a woman lathe operator at the Jinan 济南 No. 1 Machine Tool Plant 第一机床厂, tries out her semi-automatic thread-rolling machine at 12:20 a.m.: output rises from 40 screws an hour to 10,800. The shop celebrates with applause and gongs and drums; she had learned the method from the Shanghai worker Wang Bingxiang 王秉祥 at the national heroes'' meeting.'
-      n: Xinhua, "马丽珍一天干完十三个月的活" ("Ma Lizhen does thirteen months of work in a day"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/2/), at 2.
+      n: Xinhua, "马丽珍一天干完十三个月的活" ("Ma Lizhen does thirteen months of work in a day"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/2/), at 2.
       time: 1959-12-31T16:20Z
       time_zone: Asia/Shanghai
     section: II
@@ -58,10 +33,10 @@ ops:
       id: cal.1960-01-01.china-economy-9
       when: Jan. 1
       date: '1960-01-01'
-      place: gongtan-guizhou
+      place: gongtan
       thread: china-economy
       c: The Gongtan 龚滩 rapids on the Wu 乌 River, Guizhou 贵州, the last rapids closed to navigation, are opened after a month and a half of blasting, 18,500 cu m of rock in all. On New Year's Day the steamer "Wujiang No. 3" and a ten-ton wooden boat pass for the first time, opening 593 km of the middle and lower river to traffic.
-      n: Xinhua, "乌江最大的险滩打通" ("The biggest rapids of the Wu River are cleared"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/1/), at 1.
+      n: 'Xinhua, "乌江最大的险滩打通" ("The biggest rapids of the Wu River are cleared"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/1/), at 1. Check: the province; the item puts Gongtan in Guizhou.'
     section: II
 - add:
     entry:
@@ -71,7 +46,7 @@ ops:
       place: shanghai
       thread: china-economy
       c: The Shanghai Optical Instrument Plant 上海光学仪器厂 assembles on the first working day 30 microscopes of 1,500 magnifications, 30 levels, five 311 theodolites and five metallurgical microscopes, all passing; in other years it began assembling about the 10th of the month.
-      n: Xinhua, "上海机电工业撕掉“老皇历”新年开门红" ("Shanghai machinery industry tears up the old almanac"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/2/), at 2.
+      n: Zhang Jiachi 张家炽 and He Changhua 贺昌华, Xinhua, "上海机电工业撕掉“老皇历”新年开门红" ("Shanghai machinery industry tears up the old almanac"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/2/), at 2.
     section: II
 - add:
     entry:
@@ -81,7 +56,7 @@ ops:
       place: shanghai
       thread: china-economy
       c: The Shanghai Boiler Works 上海锅炉厂 turns out two more 65-ton boilers, for 12,000-kw generators, after two on its first working day; in four days it assembles more than in the whole of December.
-      n: Xinhua, "上海机电工业撕掉“老皇历”新年开门红" ("Shanghai machinery industry tears up the old almanac"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/2/), at 2.
+      n: Zhang Jiachi 张家炽 and He Changhua 贺昌华, Xinhua, "上海机电工业撕掉“老皇历”新年开门红" ("Shanghai machinery industry tears up the old almanac"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/2/), at 2.
     section: II
 - add:
     entry:
@@ -90,7 +65,7 @@ ops:
       date: '1960-01-01'
       thread: china-agriculture
       c: In the half-month from Dec. 15 to Jan. 1 Jiangxi 江西 adds 800,000 pigs, more than 50,000 a day, in the drive 'learn from Yushan 玉山, catch Yushan, pass Yushan' set off when Yushan County reached a pig to the mu in mid-December. Xinhan 新干 County builds 440 pig farms in twelve days; Yichun 宜春 County builds over 5,000 pigsties in half a month; Gan 赣 County adds 13,000 sows.
-      n: '"江西日增猪五万头" ("Jiangxi adds 50,000 pigs a day"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/3/), at 3. Check: the day.'
+      n: '"江西日增猪五万头" ("Jiangxi adds 50,000 pigs a day"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/3/), at 3. Check: the day.'
       tags:
       - ok:fields-place
     section: II
@@ -101,8 +76,8 @@ ops:
       date: '1960-01-04'
       place: shaoshan
       thread: china-united-front
-      c: The Panchen Erdeni 班禅额尔德尼 and Phagpalha Geleg Namgyal 帕巴拉·格列朗杰, with Wang Feng 汪锋 and Zhou Renshan 周仁山, arrive at Shaoshan 韶山 by special train from Nanning 南宁 in the morning and are welcomed by the commune's members. Both write inscriptions after the visit; in the afternoon they leave for Changsha 长沙.
-      n: 'Xinhua, "班禅等在湖南访问后去武汉" ("Panchen and party leave Hunan for Wuhan"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/4/), at 4. Names: Wang Feng, Zhou Renshan, Panchen Erdeni.'
+      c: The Panchen Erdeni 班禅额尔德尼 and Phagpalha Geleg Namgyal 帕巴拉·卓列朗杰, with Wang Feng 汪锋 and Zhou Renshan 周仁山, arrive at Shaoshan 韶山 by special train from Nanning 南宁 in the morning and are welcomed by the commune's members. Both write inscriptions after the visit; in the afternoon they leave for Changsha 长沙.
+      n: 'Xinhua, "班禅等在湖南访问后去武汉" ("Panchen and party leave Hunan for Wuhan"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/4/), at 4. Names: Wang Feng, Zhou Renshan, Panchen Erdeni. Check: the page prints 卓列朗杰 for 格列朗杰.'
       tags:
       - name:wang-feng
       - name:zhou-renshan
@@ -122,7 +97,7 @@ ops:
       place: changsha
       thread: china-united-front
       c: At Changsha 长沙 the Panchen Erdeni and Phagpalha Geleg Namgyal visit Qingshuitang 清水塘, where Mao Zedong 毛泽东 worked as a revolutionary, lay a wreath at the Martyrs' Park monument, tour Tianxin Pavilion 天心阁 and see the Jianxiang porcelain works and the embroidery plant. In the evening Hunan 湖南's Party committee, People's Council and CPPCC give a banquet, and they leave for Wuhan 武汉 by special train that night.
-      n: 'Xinhua, "班禅等在湖南访问后去武汉" ("Panchen and party leave Hunan for Wuhan"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/4/), at 4. Names: Mao Zedong, Panchen Erdeni.'
+      n: 'Xinhua, "班禅等在湖南访问后去武汉" ("Panchen and party leave Hunan for Wuhan"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/4/), at 4. Names: Mao Zedong, Panchen Erdeni.'
       tags:
       - name:mao-zedong
       - name:panchen-erdeni
@@ -137,7 +112,7 @@ ops:
       place: moscow
       thread: soviet-union
       c: '*Pravda* 真理报 publishes the editorial ''The second year of the seven-year plan'' 七年计划的第二年. It sets 1960''s industrial output at +8.1 percent, steel at 65 million tons, grain at about 9.3 billion poods, meat at 10.6 million tons, capital investment at 255.5 billion rubles, 40 percent of it for the east, and a six- to seven-hour day for all workers.'
-      n: 'Xinhua, "“真理报”社论说 苏联今年将迈出新的巨大的一步" ("Pravda editorial: the Soviet Union takes a great new step this year"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.'
+      n: 'Xinhua, "“真理报”社论说 苏联今年将迈出新的巨大的一步" ("Pravda editorial: the Soviet Union takes a great new step this year"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.'
       tags:
       - polity:ussr
     section: II
@@ -149,7 +124,7 @@ ops:
       place: pyongyang
       thread: korea
       c: '*Rodong Sinmun* 劳动新闻 of Pyongyang says in a New Year editorial that 1959 saw the Chollima movement rise to a higher stage; the task for the year is farm mechanization, with the Party''s slogan of more output from the same labor and equipment, and the struggle for peaceful reunification.'
-      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
+      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
       tags:
       - polity:dprk
     section: II
@@ -161,7 +136,7 @@ ops:
       place: hanoi
       thread: vietnam-hanoi
       c: '*Nhan Dan* 人民报 of Hanoi says in a New Year editorial that 1959 was the key year of the three-year plan: over 28,000 farm cooperatives hold 44 percent of farm households, nearly 200,000 handicraftsmen are co-operatized, 45 percent of private trade has been transformed; paddy 5.2 million tons, up 600,000; industry and handicrafts up 30 percent.'
-      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
+      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
       tags:
       - polity:drv
     section: II
@@ -170,10 +145,10 @@ ops:
       id: cal.1960-01-01.mongolia
       when: Jan. 1
       date: '1960-01-01'
-      place: ulaanbaatar
+      place: ulan-bator
       thread: mongolia
       c: The Mongolian *Unen* 真理报 says in its New Year editorial that the herdsmen added over 452,000 head of livestock in 1959, the harvest was a major event, and the three-year plan's targets will be met early in 1960, 'the last year'.
-      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
+      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
       tags:
       - polity:mn
     section: II
@@ -185,7 +160,7 @@ ops:
       place: tirana
       thread: comecon
       c: '*Zëri i Popullit* 人民之声报 of Tirana says in a New Year editorial that industry reached in 1959 the level set for 1960 by the Third Party Congress, that 1960 is to bring industrial output up 11 percent and farm output up 33 percent, and that Yugoslav revisionists will go on being exposed.'
-      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
+      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
       tags:
       - polity:al
     section: II
@@ -197,7 +172,7 @@ ops:
       place: prague
       thread: comecon
       c: '*Rudé právo* 红色权利报 of Prague says in a New Year editorial, ''On the threshold of the fifteenth year'', that 1960 is the fifteenth anniversary of liberation by the Soviet army, that farming must catch up with industry, and that wage reform, a reform of local government and elections to the national committees and the National Assembly are due this year.'
-      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
+      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
       tags:
       - polity:cs
     section: II
@@ -209,7 +184,7 @@ ops:
       place: bucharest
       thread: comecon
       c: '*Scînteia* 火花报 of Bucharest says in the editorial ''The start of a year'' that 1960 industrial output is to rise 14 percent and steel to 1.7 million tons, that socialist farming holds 72 percent of the arable land, that 1959 savings were 1.5 billion lei against a pledge of one billion, and that the Workers'' Party''s Third Congress and the 1960–65 plan fall in this year.'
-      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
+      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
       tags:
       - polity:ro
     section: II
@@ -221,7 +196,7 @@ ops:
       place: budapest
       thread: comecon
       c: '*Népszabadság* 人民自由报 of Budapest says in a New Year editorial that Hungary''s three-year plan was met early, that the world balance has shifted toward the socialist camp, and that in the new decade the socialist system will pass the capitalist world in economic strength.'
-      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
+      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
       tags:
       - polity:hu
     section: II
@@ -233,7 +208,7 @@ ops:
       place: sofia
       thread: comecon
       c: '*Rabotnichesko Delo* 工人事业报 of Sofia says in the editorial ''Celebrating a good year'' that Bulgaria''s development ran twice as fast in 1959 as the third five-year plan set, industrial output up about 25 percent and farm output 26 percent.'
-      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
+      n: Xinhua, "兄弟国家党报发表社论展望新的一年" ("Fraternal papers look to the new year"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
       tags:
       - polity:bg
     section: II
@@ -244,7 +219,7 @@ ops:
       date: '1960-01-05'
       thread: soviet-union
       c: A seven-man Soviet Antarctic party under the geophysicist Shcheglov 谢格洛夫 reaches Komsomolskaya 共青团 station after 191 days and 870 km of survey, having measured for the first time the height of the ice in the middle of the continent; aircraft supplied it on the way.
-      n: 'Xinhua, "苏联南极考察队新年再传捷报" ("Soviet Antarctic party sends fresh news of success"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5. Check: the name.'
+      n: 'Xinhua, "苏联南极考察队新年再传捷报" ("Soviet Antarctic party sends fresh news of success"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5. Check: the name.'
       tags:
       - polity:ussr
     section: II
@@ -256,7 +231,7 @@ ops:
       place: prague
       thread: china-foreign
       c: 'Czechoslovak radio, in a commentary that evening, praises China''s 1959: the main targets of the second five-year plan met in two years, steel and coal targets for 1962 far exceeded, grain above the 1962 target despite natural disasters, which ''under another regime would mean hunger'', and the communes strengthened.'
-      n: Xinhua, "捷克斯洛伐克电台发表评论 赞扬我国去年大跃进" ("Czechoslovak radio praises our last year's Great Leap"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
+      n: Xinhua, "捷克斯洛伐克电台发表评论 赞扬我国去年大跃进" ("Czechoslovak radio praises our last year's Great Leap"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
       tags:
       - polity:cs
       - polity:prc
@@ -274,7 +249,7 @@ ops:
       place: tokyo
       thread: japan
       c: Hiratsuka Tsunejiro 平塚常次郎, chairman of the Nichiro Fisheries Company, writes in the organ of the Japan Association for the Promotion of International Trade that the unsettled questions between Japan and China must be settled within the year, and that restoring relations with China is Japan's own question, not one to settle by following the United States.
-      n: Xinhua, "松村谦三说日本应以亚洲一员的立场同中国携手" ("Matsumura Kenzo says Japan should join hands with China as one of Asia"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
+      n: Xinhua, "松村谦三说日本应以亚洲一员的立场同中国携手" ("Matsumura Kenzo says Japan should join hands with China as one of Asia"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
       tags:
       - ok:name-untagged
     section: II
@@ -286,7 +261,7 @@ ops:
       place: tokyo
       thread: japan
       c: Sakakibara 榊原二郎, a director of Toko Bussan 东工物产, writes in the organ of the Japan–China Trade Promotion Association that the Kishi Government should drop its hostile China policy at once, and charges it with blocking the resumption of trade.
-      n: 'Xinhua, "松村谦三说日本应以亚洲一员的立场同中国携手" ("Matsumura Kenzo says Japan should join hands with China as one of Asia"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5. Names: Kishi.'
+      n: 'Xinhua, "松村谦三说日本应以亚洲一员的立场同中国携手" ("Matsumura Kenzo says Japan should join hands with China as one of Asia"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5. Names: Kishi.'
       tags:
       - name:kishi-nobusuke
     section: II
@@ -298,31 +273,11 @@ ops:
       place: tokyo
       thread: japan
       c: Takahashi Shogoro 高桥庄五郎, a director of Wako Trading 和光交易, tells the Japan–China Trade Promotion Association's organ that Japan's Government should work for normal relations with China on the basis of peaceful coexistence, and that business men should press on to clear the obstacles.
-      n: Xinhua, "松村谦三说日本应以亚洲一员的立场同中国携手" ("Matsumura Kenzo says Japan should join hands with China as one of Asia"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
+      n: Xinhua, "松村谦三说日本应以亚洲一员的立场同中国携手" ("Matsumura Kenzo says Japan should join hands with China as one of Asia"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5.
     section: II
-- add:
-    entry:
-      id: cal.1960-01-01.japan-3
-      when: Jan. 1
-      date: '1960-01-01'
-      place: tokyo
-      thread: japan
-      c: Twenty-seven well-known Japanese business men give their views in the organ of the Japan–China Trade Promotion Association, all asking the Government to act quickly to normalize relations with China and resume trade.
-      n: 'Xinhua, "松村谦三说日本应以亚洲一员的立场同中国携手" ("Matsumura Kenzo says Japan should join hands with China as one of Asia"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/5/), at 5. Check: the day.'
-    section: II
-- add:
-    entry:
-      id: cal.1960-01-02.laos
-      when: Jan. 2
-      date: '1960-01-02'
-      thread: laos
-      c: The Neo Lao Hak Xat 老挝爱国战线党 issues a statement that military dictatorship endangers the life and property of all Laotians, and calls for ending the generals' power, restoring the National Assembly, the Government and the King's authority, lifting the state of emergency, freeing Souphanouvong 苏发努冯 and the other leaders, observing the constitution and stopping the civil war.
-      n: 'Xinhua, "老挝的严重局势" ("The grave situation in Laos (Observer commentary)"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6. Names: Souphanouvong.'
-      tags:
-      - name:souphanouvong
-      - polity:pathet-lao
-      - polity:la
-    section: II
+- primary:
+    id: cal.1960-01-02.laos-2
+    text: Xinhua, "老挝的严重局势" ("The grave situation in Laos (Observer commentary)"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6 (the statement of Jan. 2 and its demands)
 - add:
     entry:
       id: cal.1960-01-05.laos
@@ -330,7 +285,7 @@ ops:
       date: '1960-01-05'
       thread: laos
       c: A spokesman of the Foreign Ministry of the Democratic Republic of Vietnam says that the Laotian militarists' tension is part of a U.S. plan to make South Vietnam and Laos war bases, threaten Cambodia's neutrality and the DRV's security, and prepare a new war in Indochina.
-      n: Xinhua, "老挝的严重局势" ("The grave situation in Laos (Observer commentary)"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6.
+      n: Xinhua, "老挝的严重局势" ("The grave situation in Laos (Observer commentary)"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6.
       tags:
       - polity:drv
       - polity:us
@@ -343,7 +298,7 @@ ops:
       place: london
       thread: laos
       c: British Foreign Office circles welcome with relief the Laotian high command's handing of power to the King, which they see as in line with British policy for Laos; London had feared a militantly anti-Communist regime. British and French delegates continue talks begun the day before, with the U.S. Assistant Secretary Parsons to join.
-      n: '"老挝军队声称把政权“移交”给国王" ("The Laotian army says it "hands over" power to the King"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2.'
+      n: '"老挝军队声称把政权“移交”给国王" ("The Laotian army says it "hands over" power to the King"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2.'
       tags:
       - polity:uk
     section: II
@@ -354,8 +309,8 @@ ops:
       date: '1960-01-05'
       place: paris
       thread: laos
-      c: Paris welcomes the Laotian high command's handing of power to the King, which it takes to end two days of confusion; AFP at Vientiane reports talk of a mixed civil and military government with politically neutral members, because the army has one division commander and four brigade generals and a purely military government would leave it no commander.
-      n: '"老挝军队声称把政权“移交”给国王" ("The Laotian army says it "hands over" power to the King"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2.'
+      c: Paris welcomes the Laotian high command's handing of power to the King, which it takes to end two days of confusion.
+      n: '"老挝军队声称把政权“移交”给国王" ("The Laotian army says it "hands over" power to the King"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2.'
       tags:
       - polity:fr
     section: II
@@ -368,10 +323,9 @@ ops:
       thread: south-asia
       also:
       - china-foreign
-      c: China's Ambassador, Pan Zili 潘自力, meets the Indian Foreign Secretary, Dutt, on the border dispute, his first call at the Ministry in three months. The *Hindustan Times* thinks it may begin a series of diplomatic moves, perhaps a return to secret diplomacy of the kind Nehru praised at his last news conference.
-      n: 'Xinhua, "潘自力大使同印外交秘书会谈" ("Ambassador Pan Zili meets the Indian Foreign Secretary"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1. Names: Nehru, Pan Zili.'
+      c: China's Ambassador, Pan Zili 潘自力, meets the Indian Foreign Secretary, Dutt, on the border dispute, his first call at the Ministry in three months. The *Hindustan Times* reports it on Jan. 6.
+      n: 'Xinhua, "潘自力大使同印外交秘书会谈" ("Ambassador Pan Zili meets the Indian Foreign Secretary"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1. Names: Pan Zili.'
       tags:
-      - name:nehru-jawaharlal
       - name:pan-zili
     section: II
 - add:
@@ -379,10 +333,9 @@ ops:
       id: cal.1960-01-04.south-asia
       when: Jan. 4
       date: '1960-01-04'
-      place: calcutta
       thread: south-asia
       c: The Bengali daily *Anandabazar* 欢喜市场报 says in an editorial that China's new note spreads confused thinking, that its proposal for a Nehru–Zhou Enlai talk is a trick to make India accept China's claims, and that the note is an insult not worth considering.
-      n: '"印度一些报刊继续诋毁我国的照会" ("Some Indian papers go on slandering our note"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1. Names: Nehru, Zhou Enlai.'
+      n: '"印度一些报刊继续诋毁我国的照会" ("Some Indian papers go on slandering our note"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1. Names: Nehru, Zhou Enlai.'
       tags:
       - name:nehru-jawaharlal
       - name:zhou-enlai
@@ -393,13 +346,10 @@ ops:
       id: cal.1960-01-05.south-asia-2
       when: Jan. 5
       date: '1960-01-05'
-      place: new-delhi
       thread: south-asia
-      c: 'The Bengali weekly *Yugantar* 划时代, the *Free Press Journal* 自由新闻 and *The Hindu* 印度教徒报 comment on China''s note: *Yugantar* finds it skilfully drafted and moderate; the *Free Press* that it clarifies nothing and deepens doubt of Peking''s good faith, and that a Nehru–Zhou meeting is a smoke screen; *The Hindu* welcomes its wish to negotiate but says China must create the conditions.'
-      n: '"印度一些报刊继续诋毁我国的照会" ("Some Indian papers go on slandering our note"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1. Names: Nehru, Zhou Enlai.'
+      c: 'The Bengali weekly *Yugantar* 划时代 says in an editorial that China''s note was skilfully drafted, moderate in wording and full of words to please India, stressing the two countries'' lasting friendship, imperialism''s oppression of both peoples and the need for long peace.'
+      n: '"印度一些报刊继续诋毁我国的照会" ("Some Indian papers go on slandering our note"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1. Check: the day; the item says "yesterday" of a weekly.'
       tags:
-      - name:nehru-jawaharlal
-      - name:zhou-enlai
       - polity:prc
     section: II
 - add:
@@ -407,10 +357,9 @@ ops:
       id: cal.1960-01-05.south-asia-3
       when: Jan. 5
       date: '1960-01-05'
-      place: madras
       thread: south-asia
       c: '*The Hindu* 印度教徒报 reports on its front page that one group holds Nehru should agree to talk with Zhou Enlai, since refusing would harm India abroad, while officials hide their disappointment at Peking''s stand; the reporter says China has given way on nothing.'
-      n: '"“印度教徒报”说印有人认识到无理拒绝同我会谈将受国际舆论谴责" ("The Hindu says some in India see that unreasonable refusal of talks will be condemned abroad"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1. Names: Nehru, Zhou Enlai.'
+      n: '"“印度教徒报”说印有人认识到无理拒绝同我会谈将受国际舆论谴责" ("The Hindu says some in India see that unreasonable refusal of talks will be condemned abroad"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1. Names: Nehru, Zhou Enlai.'
       tags:
       - name:nehru-jawaharlal
       - name:zhou-enlai
@@ -423,21 +372,24 @@ ops:
       place: caracas
       thread: china-foreign
       c: '*El Universal* of Caracas reports on its front page that Rómulo Gallegos, former President of Venezuela and novelist, has been invited to visit China in September.'
-      n: '"委内瑞拉前总统加莱戈斯将访华" ("Former Venezuelan President Gallegos to visit China"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1. Check: the paper''s name.'
+      n: '"委内瑞拉前总统加莱戈斯将访华" ("Former Venezuelan President Gallegos to visit China"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1. Check: the paper''s name.'
     section: II
-- add:
-    entry:
-      id: cal.1960-01-05.japan-2
-      when: Jan. 5
-      date: '1960-01-05'
-      place: tokyo
-      thread: japan
-      c: Ikeda Hayato 池田勇人, Minister of International Trade and Industry, calls in dramatic terms for reconciliation with Peking, saying Japan's part in the East–West thaw should be to pave the way to an understanding with the Peking Government. AFP takes it as a tactic to rally conservatives against Kishi 岸信介, whom some faction leaders are said to plan to ask to resign at the coming party convention.
-      n: '"法新社认为：池田关于中日关系的谈话是为了纠集反岸力量" ("AFP thinks Ikeda''s talk on Sino-Japanese relations is to rally forces against Kishi"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1. Names: Ikeda, Kishi.'
-      tags:
-      - name:ikeda-hayato
-      - name:kishi-nobusuke
-    section: II
+- primary:
+    id: cal.1960-01-05.japan-4
+    text: '"法新社认为：池田关于中日关系的谈话是为了纠集反岸力量" ("AFP thinks Ikeda''s talk on Sino-Japanese relations is to rally forces against Kishi"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1 (Ikeda''s call for an understanding with Peking)'
+- add-words:
+    id: cal.1960-01-05.japan-4
+    after: end
+    words: AFP takes the statement as a tactic to rally conservatives behind him against Kishi, whom some faction leaders, Ishibashi and Matsumura among them, are said to plan to ask to resign at the party convention due in some weeks.
+    text: '"法新社认为：池田关于中日关系的谈话是为了纠集反岸力量" ("AFP thinks Ikeda''s talk on Sino-Japanese relations is to rally forces against Kishi"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1'
+- names:
+    id: cal.1960-01-05.japan-4
+    add:
+    - Kishi
+    - Matsumura
+    tags:
+    - name:kishi-nobusuke
+    - name:matsumura-kenzo
 - add:
     entry:
       id: cal.1960-01-04.japan
@@ -446,7 +398,7 @@ ops:
       place: ise
       thread: japan
       c: Kono Ichiro 河野一郎 of the Liberal Democratic Party says at Ise in the afternoon that Prime Minister Kishi should resign after the Diet approves the new security treaty, and that the party needs a thorough reform of its machinery and personnel to fit a world turning to economic competition.
-      n: '"河野也催岸信介下台" ("Kono also urges Kishi to step down"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2. Names: Kishi.'
+      n: '"河野也催岸信介下台" ("Kono also urges Kishi to step down"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2. Names: Kishi.'
       tags:
       - name:kishi-nobusuke
       time_range:
@@ -462,12 +414,13 @@ ops:
       date: '1960-01-05'
       place: jakarta
       thread: indonesia
+      also:
+      - thailand
       c: Foreign Minister Subandrio tells the Diet that the visitors to Indonesia in 1960 will include Lee Kuan Yew of Singapore, the King and Queen of Thailand and Khrushchev; Nasser, the President of Brazil, President Garcia of the Philippines and the chief of staff of India's forces are also named, and the Thai and Philippine foreign ministers invited.
-      n: '"苏班德里约宣布：一些国家首脑今年将访问印尼" ("Subandrio announces heads of state to visit Indonesia this year"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2. Names: Subandrio, Khrushchev.'
+      n: '"苏班德里约宣布：一些国家首脑今年将访问印尼" ("Subandrio announces heads of state to visit Indonesia this year"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2. Names: Subandrio, Khrushchev.'
       tags:
       - name:subandrio
       - name:khrushchev-nikita-s
-      - name:subandrio
       - ok:name-untagged
     section: II
 - add:
@@ -478,7 +431,7 @@ ops:
       place: jakarta
       thread: indonesia
       c: First Minister Djuanda 朱安达 says that President Sukarno will visit newly independent African countries this year, Ghana among them.
-      n: '"苏加诺将访非洲" ("Sukarno to visit Africa"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2. Names: Sukarno.'
+      n: '"苏加诺将访非洲" ("Sukarno to visit Africa"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2. Names: Sukarno.'
       tags:
       - name:sukarno
     section: II
@@ -490,7 +443,7 @@ ops:
       place: jakarta
       thread: indonesia
       c: The Indonesian *Harian Rakjat* 人民日报 says in a commentary, 'Imperialism's policy toward Asia', that the United States seeks to put Asian states into military hands and so into SEATO, and to spread pessimism over Asian unity to wipe out the Bandung spirit; it takes Subandrio's remark that China's attitude is a riddle as serving that aim.
-      n: '"印尼「人民日报」揭露美国在亚洲的罪恶阴谋" ("Indonesian Harian Rakjat exposes U.S. plots in Asia"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2. Names: Subandrio.'
+      n: '"印尼「人民日报」揭露美国在亚洲的罪恶阴谋" ("Indonesian Harian Rakjat exposes U.S. plots in Asia"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2. Names: Subandrio.'
       tags:
       - name:subandrio
       - polity:us
@@ -502,24 +455,20 @@ ops:
       date: '1960-01-05'
       place: baghdad
       thread: middle-east
-      c: Iraq's transitional period ends at night on the eve of Army Day, and with it the toleration of unlicensed parties; the Communists can have legal existence for the first time. A paper reports that ten signers will ask leave to form an Iraqi National Democratic Party, and *Principle*'s owner Daud Asena (达伍德·阿塞纳) says he will work with those asking to form an Iraqi Communist Party.
-      n: '"伊拉克共产党等要求合法化" ("Iraqi communists and others ask for legal status"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2. Check: the name.'
+      c: Iraq's transitional period ends at night on the eve of Army Day, and with it the toleration of unlicensed parties; the Communists can have legal existence for the first time.
+      n: '"伊拉克共产党等要求合法化" ("Iraqi communists and others ask for legal status"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2.'
       tags:
       - polity:iq
       - ok:fields-time
     section: II
-- add:
-    entry:
-      id: cal.1960-01-05.africa
-      when: Jan. 5
-      date: '1960-01-05'
-      thread: africa
-      c: 'Macmillan begins a six-week tour of Africa: Ghana and Nigeria, Rhodesia and Nyasaland, the Union of South Africa and the High Commission territories of Bechuanaland, Basutoland and Swaziland; the first British Prime Minister to visit the continent. Colonial Secretary Macleod visited East Africa last month, and a commission under Monckton is to go to Central Africa a month after Macmillan''s tour.'
-      n: 'Xinhua, "麦克米伦访问非洲目的何在" ("What is Macmillan''s purpose in visiting Africa"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6. Names: Macmillan.'
-      tags:
-      - name:macmillan-harold
-      - polity:uk
-    section: II
+- primary:
+    id: cal.1960-01-05.africa-2
+    text: Xinhua, "麦克米伦访问非洲目的何在" ("What is Macmillan's purpose in visiting Africa"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6 (the start of the six-week tour on Jan. 5)
+- add-words:
+    id: cal.1960-01-05.africa-2
+    after: end
+    words: He is to visit Ghana and Nigeria, Rhodesia and Nyasaland, the Union of South Africa, and Bechuanaland, Basutoland and Swaziland; he will be the first British Prime Minister to visit Africa.
+    text: Xinhua, "麦克米伦访问非洲目的何在" ("What is Macmillan's purpose in visiting Africa"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6
 - add:
     entry:
       id: cal.1960-01-03.press-and-broadcasting
@@ -528,7 +477,7 @@ ops:
       place: nyc
       thread: press-and-broadcasting
       c: The *New York Times* editorial 'Between two decades' says that Soviet successes, from the hydrogen bomb of August 1953 to the moon hit of three and a half months ago, warn of a new great competitor; it holds that Americans must face the challenge, in the belief that the nation will produce leadership to meet it.
-      n: '"“纽约时报”新年展望大唱低调" ("NYT''s New Year outlook in a low key"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/), at 3.'
+      n: '"“纽约时报”新年展望大唱低调" ("NYT''s New Year outlook in a low key"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/), at 3.'
       tags:
       - polity:us
       - polity:ussr
@@ -541,7 +490,7 @@ ops:
       place: monrovia
       thread: africa
       c: 'President Tubman 杜伯曼 and Vice President Tolbert take the oath at Monrovia 蒙罗维亚 with great ceremony, Tubman for a fourth term. In his speech he calls the self-determination and independence of African and all peoples the most urgent question in the world, and offers a five-point African cultural and economic plan: friendship, trade and navigation treaties, open doors for investment, regional markets and African education. He says talks have begun on a national shipping company with foreign capital.'
-      n: '"杜伯曼就任利比里亚第四任总统" ("Tubman takes office as Liberia''s fourth President"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/), at 3. Names: Tubman.'
+      n: '"杜伯曼就任利比里亚第四任总统" ("Tubman takes office as Liberia''s fourth President"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/), at 3. Names: Tubman.'
       tags:
       - name:tubman-william-v-s
       - polity:lr
@@ -554,7 +503,7 @@ ops:
       place: chicago
       thread: latin-america
       c: Stevenson says at Chicago that he will begin on Feb. 9 a two-month tour of eleven Central and South American countries, with former Senator Benton and Smith of New York University; Mexico, Costa Rica, Panama, Colombia, Ecuador, Peru, Chile, Argentina, Uruguay, Brazil and Venezuela, and perhaps Bolivia.
-      n: '"艾森豪威尔下月将访南美四国" ("Eisenhower to visit four South American countries next month"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/), at 3. Names: Stevenson.'
+      n: '"艾森豪威尔下月将访南美四国" ("Eisenhower to visit four South American countries next month"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/3/), at 3. Names: Stevenson.'
       tags:
       - name:stevenson-adlai-e
       - state:il
@@ -568,7 +517,7 @@ ops:
       place: manila
       thread: china-foreign
       c: A typhoon that entered the Philippines on New Year's Eve has by Jan. 3 left 37 dead or missing, the *Philippines Herald* of Manila reports on Jan. 4.
-      n: Xinhua, "国际简讯" ("International briefs"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6.
+      n: Xinhua, "国际简讯" ("International briefs"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6.
     section: II
 - add:
     entry:
@@ -578,7 +527,7 @@ ops:
       place: london
       thread: economy
       c: The British Treasury announces that the country's gold and foreign-exchange reserves fell by 119 million pounds in 1959, from 1,096 million at the start of the year to 977 million at its end.
-      n: Xinhua, "国际简讯" ("International briefs"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6.
+      n: Xinhua, "国际简讯" ("International briefs"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6.
       tags:
       - polity:uk
     section: II
@@ -590,7 +539,7 @@ ops:
       place: seoul
       thread: korea
       c: 'South Korea is to bring back wartime electricity rationing because low water in the hydroelectric plants has caused a seasonal shortage: neon and advertising lights banned, homes supplied four hours a night.'
-      n: '"南朝鲜电力不足" ("South Korea short of power"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/4/), at 4.'
+      n: '"南朝鲜电力不足" ("South Korea short of power"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/4/), at 4.'
       tags:
       - polity:rok
     section: II
@@ -602,7 +551,7 @@ ops:
       place: washington
       thread: china-economy
       c: The International Cotton Advisory Committee announces at Washington that world cotton consumption this year will set a record; of China it says the textile industry's state is important, its entry into other markets has eased, but its potential calls for close watch of the growth of Chinese textile output.
-      n: '"“国际棉花咨询委员会”叫嚷应“密切注意”我棉纺织业的发展" ("ICAC cries that the growth of our cotton textiles needs close watch"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/4/), at 4.'
+      n: '"“国际棉花咨询委员会”叫嚷应“密切注意”我棉纺织业的发展" ("ICAC cries that the growth of our cotton textiles needs close watch"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/4/), at 4.'
     section: II
 - add:
     entry:
@@ -612,7 +561,7 @@ ops:
       place: washington
       thread: china
       c: The Associated Press reports from Washington that Communist China is expected to keep an uncompromising line toward its Asian neighbours and the United States in 1960, according to diplomats there; it cites the Tibet rising, the border quarrels with India, Pakistan, Nepal and Burma, the Indonesian dispute and the trade pressure on Japan.
-      n: '"美联社歪曲评述我今年外交动向" ("AP distorts its account of our diplomacy this year"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/4/), at 4.'
+      n: '"美联社歪曲评述我今年外交动向" ("AP distorts its account of our diplomacy this year"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/4/), at 4.'
       tags:
       - polity:prc
       - polity:us
@@ -625,7 +574,7 @@ ops:
       place: frankfurt
       thread: china-economy
       c: The *Frankfurter Allgemeine Zeitung* says in a short comment that China's 13 million tons of steel in 1959, a million over the last published plan, was five million below the original; that food output is no longer published, the plan having been almost halved in summer; and that population grows by a million a month.
-      n: '"西德报纸妄图诋毁我去年大跃进成绩" ("A West German paper tries to slander last year''s Great Leap"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/4/), at 4.'
+      n: '"西德报纸妄图诋毁我去年大跃进成绩" ("A West German paper tries to slander last year''s Great Leap"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/4/), at 4.'
       tags:
       - polity:prc
       - polity:de
@@ -638,7 +587,7 @@ ops:
       place: calcutta
       thread: foreign-aid
       c: Brand, managing director of the U.S. Development Loan Fund, says at Calcutta on arriving from Tokyo for a ten-day visit that the Fund is much interested in India and that many Americans have proposed investing in India in joint ventures.
-      n: '"美基金会负责人到印活动" ("U.S. fund head active in India"), [*Cankao Xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/4/), at 4.'
+      n: '"美基金会负责人到印活动" ("U.S. fund head active in India"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/4/), at 4.'
     section: II
 - add:
     entry:
@@ -646,8 +595,8 @@ ops:
       when: Jan. 5
       date: '1960-01-05'
       thread: china-agriculture
-      c: Gejiu 个旧 city, Yunnan 云南, opens its second short training class, of half a month, for pig feeders, breeders and disease-prevention men; the first class of 210 graduated on Dec. 4. Graduates serve as the mainstay of pig raising, as feeders, breeders and vaccinators in one.
-      n: '"云南楚雄彝族自治州层层建立“十五养”办公室" ("Chuxiong Yi Autonomous Prefecture sets up "fifteen raisings" offices at every level"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/3/), at 3. Check: the item is the paper''s brief on Gejiu under the Chuxiong report.'
+      c: Gejiu 个旧 city, Yunnan 云南, sees the second intake of its half-month training classes begin to register, for pig feeders, breeders and disease-prevention men; the first class of 210 graduated on Dec. 4. Graduates serve as the mainstay of pig raising, as feeders, breeders and vaccinators in one.
+      n: '"云南楚雄彝族自治州层层建立“十五养”办公室" ("Chuxiong Yi Autonomous Prefecture sets up "fifteen raisings" offices at every level"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/3/), at 3.'
     section: II
 - add:
     entry:
@@ -655,8 +604,8 @@ ops:
       when: Jan. 4
       date: '1960-01-04'
       thread: china-propaganda
-      c: The PLA's *Jiefangjun Bao* 解放军报 prints Liu Quankai 刘全开's 'A model of scientific foresight' 科学预见的典范, on Mao Zedong 毛泽东's 'A single spark can start a prairie fire' 星星之火，可以燎原, written when the enemy was strong and the revolution weak; it holds that the article armed the Party in thought and set the line for base areas. Extracted in *Renmin Ribao* of Jan. 8.
-      n: '"光华四射的毛泽东思想" ("The radiance of Mao Zedong Thought (extract)"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/7/), at 7. Names: Mao Zedong.'
+      c: The PLA's *Jiefangjun Bao* 解放军报 prints Liu Quankai 刘全开's 'A model of scientific foresight' 科学预见的典范, on Mao Zedong 毛泽东's 'A single spark can start a prairie fire' 星星之火，可以燎原, written when the enemy was strong and the revolution weak; it holds that the article armed the Party in thought and set the line for base areas. Extracted in *Renmin ribao* of Jan. 8.
+      n: '"光华四射的毛泽东思想" ("The radiance of Mao Zedong Thought (extract)"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/7/), at 7. Names: Mao Zedong.'
       tags:
       - name:mao-zedong
     section: II
@@ -666,8 +615,100 @@ ops:
       when: Jan. 5
       date: '1960-01-05'
       thread: china-propaganda
-      c: 'The *Hubei Daily* 湖北日报 prints Cai Rong 蔡荣''s ''Raise high the banner of Mao Zedong Thought and advance to victory'' on Mao Zedong 毛泽东''s ''A single spark can start a prairie fire'' 星星之火，可以燎原: it praises Mao''s courage and revolutionary optimism in founding the Jinggangshan base. Extracted in *Renmin Ribao* of Jan. 8.'
-      n: '"光华四射的毛泽东思想" ("The radiance of Mao Zedong Thought (extract)"), [*Renmin Ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/7/), at 7. Names: Mao Zedong.'
+      c: 'The *Hubei Daily* 湖北日报 prints Cai Rong 蔡荣''s ''Raise high the banner of Mao Zedong Thought and advance to victory'' on Mao Zedong 毛泽东''s ''A single spark can start a prairie fire'' 星星之火，可以燎原: it praises Mao''s courage and revolutionary optimism in founding the Jinggangshan base. Extracted in *Renmin ribao* of Jan. 8.'
+      n: '"光华四射的毛泽东思想" ("The radiance of Mao Zedong Thought (extract)"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/7/), at 7. Names: Mao Zedong.'
       tags:
       - name:mao-zedong
     section: II
+- add:
+    entry:
+      id: cal.1960-01-02.laos-4
+      when: Jan. 2
+      date: '1960-01-02'
+      place: saigon
+      thread: laos
+      c: A United Press International dispatch from Saigon says the direct cause of the Laotian army's seizure of power was the setbacks the Sananikone Government had met in its war on the people in the "jungle villages".
+      n: 'Xinhua, "老挝的严重局势" ("The grave situation in Laos (Observer commentary)"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6.'
+      tags:
+      - polity:la
+      section: II
+- add:
+    entry:
+      id: cal.1960-01-04.laos-4
+      when: Jan. 4
+      date: '1960-01-04'
+      place: vientiane
+      thread: laos
+      c: A spokesman of the Royal Lao Army's high command tells a press conference at Vientiane that "this is not a military dictatorship".
+      n: 'Xinhua, "老挝政变是美国好战分子的阴谋" ("The Laotian coup is a plot of U.S. warmongers"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6.'
+      tags:
+      - polity:la
+      section: II
+- add:
+    entry:
+      id: cal.1960-01-04.laos-5
+      when: Jan. 4
+      date: '1960-01-04'
+      place: washington
+      thread: laos
+      c: A State Department spokesman, at his press conference, speaks on the Laotian army's taking of power; *Nhan Dan* of Hanoi says on Jan. 7 that he glosses over it.
+      n: 'Xinhua, "老挝政变是美国好战分子的阴谋" ("The Laotian coup is a plot of U.S. warmongers"), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6. Check: the spokesman''s words.'
+      tags:
+      - polity:us
+      - polity:la
+      section: II
+- add:
+    entry:
+      id: cal.1960-01-05.south-asia-13
+      when: Jan. 5
+      date: '1960-01-05'
+      thread: south-asia
+      also:
+      - china-foreign
+      c: 'The *Free Press Journal* 自由新闻 says in its "Delhi Diary" that China''s latest note clarifies nothing, causes much confusion and deepens the doubt of Peking''s good faith; China''s renewed proposal of a Nehru–Zhou Enlai meeting is "only a smoke screen".'
+      n: '"印度一些报刊继续诋毁我国的照会" ("Some Indian papers go on slandering our note"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1. Names: Nehru, Zhou Enlai.'
+      tags:
+      - name:nehru-jawaharlal
+      - name:zhou-enlai
+      - polity:prc
+      section: II
+- add:
+    entry:
+      id: cal.1960-01-05.south-asia-14
+      when: Jan. 5
+      date: '1960-01-05'
+      thread: south-asia
+      also:
+      - china-foreign
+      c: '*The Hindu* 印度教徒报 says in an editorial that China''s note shows a wish to negotiate and to stir no more bloodshed on the border, which is welcome and is the spirit of India''s policy under Nehru, who has made proposals for a good climate for a face-to-face meeting; "it is for China to create the conditions" for fruitful talks.'
+      n: '"印度一些报刊继续诋毁我国的照会" ("Some Indian papers go on slandering our note"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/1/), at 1. Names: Nehru.'
+      tags:
+      - name:nehru-jawaharlal
+      - polity:prc
+      section: II
+- add:
+    entry:
+      id: cal.1960-01-05.laos-5
+      when: Jan. 5
+      date: '1960-01-05'
+      place: vientiane
+      thread: laos
+      c: 'AFP reports from Vientiane that a purely military government, taken as settled, has given way to talk of a mixed civil and military one open to political neutrals: the army has one division commander and four brigade generals, and would have no one to command it if the five ran the state; the King and some new leaders see a too military and anti-Communist government as a danger, with Western capitals cool toward the change.'
+      n: '"老挝军队声称把政权“移交”给国王" ("The Laotian army says it hands over power to the King"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2.'
+      tags:
+      - polity:la
+      section: II
+- add:
+    entry:
+      id: cal.1960-01-05.middle-east-3
+      when: Jan. 5
+      date: '1960-01-05'
+      place: baghdad
+      thread: middle-east
+      c: 'A Baghdad paper, given in the Chinese as 消息报, reports from *Al-Ahali* 国民报 that an application signed by ten persons to found an Iraqi National Democratic Party will be put to the authorities, and from *Ittihad al-Shaab* 人民团结报 that others will ask leave to found an Iraqi Communist Party. Daud Asena 达伍德·阿塞纳, owner and editor of *Principle* 原则报, tells it he will not found a party alone but will work with those seeking an Iraqi Communist Party; he counts himself a member, and there must be only one communist party.'
+      n: '"伊拉克共产党等要求合法化" ("Iraqi communists and others ask for legal status"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2. Check: the names of the papers and of Daud Asena.'
+      tags:
+      - polity:iq
+      follows:
+      - cal.1960-01-05.middle-east
+      section: II
