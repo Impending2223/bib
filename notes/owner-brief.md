@@ -1642,3 +1642,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Nov. 28, 2026, 11:27 p.m. PT.** "What's going on with the places line here?" (a screenshot: "Four Polish chemistry students jailed for smuggling dollars, Czarist gold rubles and platinum between Warsaw and Moscow", Comecon · Europe and the Alliance, NYT July 3, 1960; "Places: Moscow, Warsaw, Poland, United States, France, Germany, United Kingdom.")
 
 **Nov. 28, 2026, 11:37 p.m. PT.** "More generally, are all these units going to be on **all* the "Europe and the alliance" items? I've never been a fan of "Europe and the alliance" as originally implemented, and this seems to point up how inappropriate it is as a thread for merely "European" entries, rather than true "European Alliance" entries. I'd be wary of doing the same for Comecon, either. They're just regional groupings, not "matters that concern all member nations.""
+
+**Nov. 29, 2026, 1:19 a.m. PT.** "R27 readers? I thought we stopped those."
