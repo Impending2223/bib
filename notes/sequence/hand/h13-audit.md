@@ -52,4 +52,4 @@ All 40 were read on their pages. The reader's reasons hold: a retelling under an
 
 - Possible duplicates (R25b): `cal.1965-05-19.china-leadership` and `-5` (one reception of the operations conference, printed once); `cal.1961-10-03.china-leadership-6` (the delegation settled) is the Secretariat's own decision in `-4`.
 - `cal.1965-04-30.china-leadership-3` has a time of afternoon from the Zhou chronology, but the Deng page prints the New Zealand delegation "晚". The entry's note could say so (the reader's point, confirmed).
-- The rule the reader asked about: an act told under another day's heading has no place in its own day. The audit took that as ruling 97's "a retelling". If the owner wants the printed place of such an item to count, the two links struck above go back, and the reader's 27 days of that kind are read again.
+- The rule the reader asked about: an act told under another day's heading has no place in its own day. The audit took that as ruling 97's "a retelling". If the owner wants the printed place of such an item to count, the two links struck above go back, and the reader's days of that kind (its note's first list) are read again.
