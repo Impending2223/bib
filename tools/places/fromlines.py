@@ -285,6 +285,7 @@ class Ctx:
         self.place_tag_pol = place_tag_pol        # tag -> [polities]
         self.gaz = gaz
         self.surnames = people_surnames
+        self.unique_counties = set()             # the Census's county names that one State alone has
 
     def pol_of_thread(self, slug):
         seen = set()
@@ -343,8 +344,9 @@ def choose(rows, form, ev, strong, ctx, e):
     if form in _named_people() and not strong and not tagged:
         return None, "a name that is also a person's, with nothing else to place it"
     root = ctx.root_title(e.get("thread"))
-    rows = [r for r in rows if (form, r["key"]) not in ctx.gaz.bare or f1 not in ctx.surnames and (
-            r["key"] in ev["keys"] or r.get("st") in ev["states"] or STATE_NAME.get(r.get("st")) == root)]
+    rows = [r for r in rows if (form, r["key"]) not in ctx.gaz.bare or f1 in ctx.unique_counties or
+            f1 not in ctx.surnames and (r["key"] in ev["keys"] or r.get("st") in ev["states"] or
+                                        STATE_NAME.get(r.get("st")) == root)]
     if not rows:
         return None, "a town's name without its State, with nothing else to place it"
     if ev["has_place_tags"]:                       # a U.S. name over tags abroad, or the reverse: an operation's name
@@ -715,15 +717,18 @@ class World:
                                         "pop": pop.get(r["GEOID"]), "lsad": r["NAME"][len(base):].strip(),
                                         "src": "Census places"})
         f = self._open_zip("2023_Gaz_counties_national.zip")
+        counties = collections.Counter()
         if f:
             for r in csv.DictReader(f, delimiter="\t"):
                 r = {k.strip(): v.strip() for k, v in r.items() if k}
                 fb = ffold(r["NAME"])
+                counties[fb] += 1
                 if fb in self.want:
                     self.us[fb].append({"name": r["NAME"], "st": r["USPS"], "nation": "us", "kind": "county",
                                         "lat": float(r["INTPTLAT"]), "lon": float(r["INTPTLONG"]), "pop": None,
                                         "src": "Census counties"})
         self.us_names = {k: len(v) for k, v in seen_st.items()}
+        self.unique_counties = {k for k, n in counties.items() if n == 1}
 
     def _geonames(self):
         p = os.path.join(self.data, "admin1CodesASCII.txt")
@@ -1115,6 +1120,7 @@ def main(argv=None):
     rows, ambiguous, variants, why = new_rows(cands, world, gaz, zones, polities, prov_admin)
     gaz2 = Gaz(gaz_rows + [{k: v for k, v in r.items() if not k.startswith("_")} for r in rows])
     ctx2 = Ctx(threads, thread_pol, place_tag_pol, gaz2, people)
+    ctx2.unique_counties = world.unique_counties
     ops, stopped = place_ops(entries, gaz2, ctx2, list(provinces.values()), list(nations))
     used = {k for o in ops for k in ([o["place"]["at"]] if isinstance(o["place"]["at"], str) else o["place"]["at"])}
     keys = [{k: v for k, v in r.items() if not k.startswith("_")} for r in rows]
