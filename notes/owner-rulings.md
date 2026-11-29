@@ -936,6 +936,7 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The question: what to do with the trial's two patches, and by which method to run the comprehensive notes pass (ruling 96; `notes/proposals/notes-trial-2-comparison-2026-11-28.md`).
 - Defaults taken: (1) merge side A's May 1962 work (reading allowed), checked again against the present tree, with the Liu Shaoqi figure of May 11 ("twenty million", not "more than twenty million") fixed in the same patch; (2) leave side B unmerged, and list by script any change of B's that A lacks, for a Sonnet reading and an Opus audit; (3) run the comprehensive pass by method A (readers read every page; full audits), month by month, in its place in the queue.
 - Applies to: the trial's patches; the comprehensive notes pass. To undo: by the owner's word; the merged patch is `notes-trial-A2` and its parts.
+- **Ruled (the owner, Nov. 28, 2026, about 10:40 p.m.): "Alright. I think we need the reading pass. But put it at the very end of the queue."** Default (3) is now the owner's ruling: method A, and the pass is the queue's last item (the hand-off, item 24). Defaults (1), done (merged Nov. 28), and (2) stand.
 
 ## 100. A link to a span entry on the printed order (Nov. 28, 2026; a default)
 
