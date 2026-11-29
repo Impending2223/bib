@@ -1,0 +1,110 @@
+patch: 2026-11-29-notes-1962-05-b
+by: 'Claude (Sonnet), notes pass May 1962, the 17 leads of notes/notes-pass/trial-2/B-not-in-A.tsv read against the pages (Zhou Enlai waijiao huodong dashiji 330-31; Yang Shangkun riji II 156, 172-74; Zhu De nianpu III 1836; Deng nianpu III 1705; Peng Zhen nianpu IV 195-96; Wofford 166-67; Poole 135-36; Anderson 92; each page read as an image or its text); no second reader; audited on Opus (notes/notes-pass/1962-05-b.md, notes/notes-pass/1962-05-b-audit.md)'
+ops:
+- variant:
+    id: cal.1962-05.civil-rights-the-executive-2
+    'on': he abolishes the post and gives the duties to Lee White of Sorensen's staff.
+    witness: w.wofford-of-kennedys-and-kings
+    reads: in April Kennedy tells Wofford that Lee White of Sorensen's staff will take over the civil rights portfolio when Wofford leaves
+    at: '167'
+- add-words:
+    id: cal.1962-05.desegregation-schools
+    after: end
+    words: The school is Carnegie.
+    item: '[[w.anderson-confronting-the-color-line]], 92'
+- add-words:
+    id: cal.1962-05-02.china-leadership
+    after: end
+    words: The conference meets May 7–11.
+    item: '[[w.yang-shangkun-riji]], II, 156 n.1'
+- add-words:
+    id: cal.1962-05-02.china-leadership
+    after: end
+    words: Zhu De 朱德 attends.
+    item: '[[w.zhu-de-nianpu-xinbian]], III, 1836'
+- names:
+    id: cal.1962-05-02.china-leadership
+    add: [Zhu De]
+    tags: [name:zhu-de]
+- add-words:
+    id: cal.1962-05-06.china-leadership-2
+    after: 'Peking, Xihuating.'
+    words: 8:15 p.m.
+    item: '[[w.zhou-enlai-waijiao-huodong]], 330'
+- add-words:
+    id: cal.1962-05-08.china-leadership
+    after: end
+    words: At Xihuating, 8:30 p.m.
+    item: '[[w.zhou-enlai-waijiao-huodong]], 330'
+- add-words:
+    id: cal.1962-05-12.china-leadership
+    after: end
+    words: The sitting, 3 to 5 p.m.
+    item: '[[w.yang-shangkun-riji]], II, 172'
+- add-words:
+    id: cal.1962-05-12.china-leadership
+    after: end
+    words: The 320th meeting.
+    item: '[[w.peng-zhen-nianpu-1902]], IV, 195'
+- edit:
+    id: cal.1962-05-12.china-leadership
+    base: 2546bebc
+    set: {time: '1962-05-12T07:00Z'}
+    unset: [time_range, time_band]
+- add-words:
+    id: cal.1962-05-15.china-leadership-2
+    after: end
+    words: Peng Zhen 彭真 is there; the 321st meeting.
+    item: '[[w.peng-zhen-nianpu-1902]], IV, 196'
+- names:
+    id: cal.1962-05-15.china-leadership-2
+    add: [Peng Zhen]
+    tags: [name:peng-zhen]
+- variant:
+    id: cal.1962-05-15.china-leadership-2
+    'on': The Secretariat 书记处 on the state farms, the fishing cooperatives and other questions.
+    witness: w.peng-zhen-nianpu-1902
+    reads: state farms, supply and marketing cooperatives, fishing production (渔业生产)
+    at: '196'
+- add-words:
+    id: cal.1962-05-18.china-leadership-5
+    after: end
+    words: Zhang Qiong is then deputy head of Shanghai's Hongkou district.
+    item: '[[w.yang-shangkun-riji]], II, 174 n.4'
+- add-words:
+    id: cal.1962-05-20.china-leadership
+    after: 'Peking, Xihuating.'
+    words: 10:40 a.m.
+    item: '[[w.zhou-enlai-waijiao-huodong]], 330'
+- add-words:
+    id: cal.1962-05-20.china-leadership-2
+    after: 'Peking, Xihuating.'
+    words: 1:30 p.m.
+    item: '[[w.zhou-enlai-waijiao-huodong]], 331'
+- add-words:
+    id: cal.1962-05-22.china-leadership
+    after: 'Peking, Xihuating.'
+    words: 6:30 p.m.
+    item: '[[w.zhou-enlai-waijiao-huodong]], 331'
+- add-words:
+    id: cal.1962-05-22.china-leadership-2
+    after: 'Peking, Xihuating.'
+    words: 7:45 p.m.
+    item: '[[w.zhou-enlai-waijiao-huodong]], 331'
+- add-words:
+    id: cal.1962-05-22.china-leadership-2
+    after: end
+    words: The Ambassador is 易卜拉欣·扈利.
+    item: '[[w.zhou-enlai-waijiao-huodong]], 331'
+- check:
+    id: cal.1962-05-22.china-leadership-2
+    text: 'Check: the ambassador''s name in Roman letters.'
+- variant:
+    id: cal.1962-05-24.laos
+    'on': 5,000 American troops in Thailand during May.
+    witness: w.poole-joint-chiefs-of-staff
+    reads: by May 22, six of the nine thousand troops ordered to Thailand there
+    at: '136'
+- check:
+    id: cal.1962-05-24.laos
+    text: 'Check: Kaplan has 5,000 American troops arrive in Thailand during May (254); Poole, six of the nine thousand ordered there by May 22 (136).'

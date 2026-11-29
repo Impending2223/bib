@@ -151,3 +151,9 @@ How made: every dated event the pages treat within the brief and its span, liste
 The Wednesday Group's founding; Scott's California speech; the House Republicans' "State of the Union" of Jan. 1967; Nixon's letter on extremism, Aug. 1964; Reagan on *Meet the Press* on Rumford; Florida's special legislative election, Apr. 1967; Wallace to Knap; Hatfield's "Prelude to Manila" and Harvard speech; Reagan's 1967 budget and tuition acts.
 
 Batch 6 (Nov. 6, 2026), National: Nixon's humorous speech to the Gridiron Club (Hess and Broder 195), undated; Rhodes's toast to Johnson at a White House dinner after the Governors' Vietnam briefing of 1967 and Johnson's note on his place card (366), the day not given; the Gridiron Club's spring dinners of 1966 and 1967, their days (the Club's records; the *Post*'s and *Star*'s society pages).
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1965-12-13.vietnam`: "(the copy read is damaged at the gutter)".

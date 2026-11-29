@@ -841,3 +841,61 @@ Foreign
 - 1968 vol., Ch. XI: New Castle, the prisoner study, the 142-page report, the cease-fire and verification studies, POSEC, the Long Range Planning Task Group (783-95): their days and subjects in J-5's monthly histories (the notes).
 - 1968 vol., Ch. XII: the ICRC's telegram to Hanoi on 40 sick and wounded prisoners, Jan. 16 (859); Sgt. Buddy Wright's escape, Sept. 22 (849).
 - The 1968 volume's unread chapters and annexes (above, "Where I stopped").
+
+## The copy's condition, taken out of the calendar's notes (Nov. 29, 2026)
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
+
+- `cal.1964-08-13.vietnam` (1964 vol., 162): the day OPLAN SK-1-64 was finished, under a stamp in the copy read.
+- `cal.1964-10-22.vietnam` (1964 vol., 99 n.125): the message's cite, "?094", garbled in the copy read.
+- `cal.1965-02-25.japan-and-korea-korean-troops` (1965 vol., 478): the figure, 600 or 630 in the copy read.
+- `cal.1967-01-31.vietnam-operations` (1967 vol., 356–57): the figure 14,228 read off the page image; the copy carries the page twice, the second's text layer reading 4,228.
+- `cal.1967-05-12.vietnam-program-5` (1967 vol., 146 n.22): the note's message, its time garbled in the copy.
+- `cal.1967-11-14.press-and-broadcasting` (1967 vol., 963): the copy's page 963 skewed in the scan; read off the text.
+- `cal.1968-02-03.vietnam` (1968 vol., 782): the History's opening sentences on Pacific Grove not read in the copy.
+- `cal.1968-02-20.vietnam-tet-2` (1968 vol., 462 n.203): the message's title garbled in the copy.
+- `cal.1968-02-22.vietnam-tet` (1968 vol., 1034): the drive's length, the copy's "43" or "45".
+- `cal.1968-03-05.vietnam-force-levels-2` (1968 vol., 479): the page garbled in the copy.
+- `cal.1968-03-21.vietnam` (1968 vol., 48 n.20): the DIA INTBUL's number garbled in the copy.
+- `cal.1968-06-19.vietnam-saigon` (1968 vol., 1050): the days, the copy's text layer garbled.
+- `cal.1968-06-24.vietnam-air-war` (1968 vol., 407–08): the page's columns garbled in the copy, not read for the day Turnpike began.
+- `cal.1968-09-05.vietnam` (1968 vol., 84 n.90): the title not legible in the copy.
+- `cal.1968-10-16.elections-1968-3` (1968 vol., 1060): the day, the copy's text layer garbled.
+- `cal.1968-11-03.vietnam` (1968 vol., 44 n.9): the day of the embassy's message garbled in the copy.
+- `cal.1968-11.vietnam-paris` (1968 vol., 44 n.12): the time of the DIA message garbled in the copy.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- [w.macv-command-history-1964] `cal.1964-01.vietnam-5`: "; the OCR reads "January 1965", the paragraph treating 1964".
+- [w.macv-command-history-1964] `cal.1964-03.vietnam-3`: ", as the OCR reads "Chatman of the Military"".
+- [w.macv-command-history-1964] `cal.1964-05.vietnam-force-levels`: "or "the H6th" (OCR)".
+- [w.macv-command-history-1964] `cal.1964-07-20.vietnam-operations`: "Check: the chronology's entry is queried in the margin of the copy read.".
+- [w.macv-command-history-1964] `cal.1964-07.vietnam-4`: "(the OCR reads "July 1966")".
+- [w.macv-command-history-1964] `cal.1964-09-26.vietnam-air-war`: ". Check: "AGM-12B" (the OCR reads "AGM-128")".
+- [w.macv-command-history-1964] `cal.1964-11.vietnam-saigon-4`: "(the OCR reads "November 1")".
+- [w.macv-command-history-1964] `cal.1964-12-26.vietnam`: "Check: "Đức Hòa" (the OCR garbled).".
+- [w.macv-command-history-1965] `cal.1965-06.vietnam-force-levels-3`: "(the copy reads "&taluna")".
+- [w.macv-command-history-1965] `cal.1965-09-16.vietnam-force-levels`: "the copy:".
+- [w.macv-command-history-1967] `cal.1967-01-13.vietnam-2`: "read off the page image".
+- [w.macv-command-history-1967] `cal.1967-02-07.vietnam-saigon`: "read off the page image".
+- [w.macv-command-history-1967] `cal.1967-04-02.vietnam-elections`: ", the copy reading "3!"".
+- [w.macv-command-history-1967] `cal.1967-07-17.vietnam-prisoners`: "(read off the page image)".
+- [w.macv-command-history-1967] `cal.1967-11-15.vietnam-saigon`: "(read off the page image)".
+- [w.macv-command-history-1968] `cal.1968-01-15.vietnam`: "(read off the page image)".
+- [w.macv-command-history-1968] `cal.1968-01-15.vietnam-saigon`: "(read off the page image)".
+- [w.macv-command-history-1968] `cal.1968-01-19.vietnam`: "(read off the page image)".
+- [w.macv-command-history-1968] `cal.1968-01-21.vietnam-operations`: "(read off the page image)".
+- [w.macv-command-history-1968] `cal.1968-02-27.vietnam-saigon`: ", the OCR's "I CTZ"".
+- [w.macv-command-history-1968] `cal.1968-02-29.vietnam-tet`: ", the OCR's "$99, 858"".
+- [w.macv-command-history-1968] `cal.1968-03-10.vietnam-operations`: ", the copy reading "3, BoZ"".
+- [w.macv-command-history-1968] `cal.1968-03-16.vietnam`: "; read off the page image".
+- [w.macv-command-history-1968] `cal.1968-04-08.vietnam-khe-sanh-2`: ", the OCR's "2, 948"".
+- [w.macv-command-history-1968] `cal.1968-05-25.vietnam-operations`: ", the copy reading "ZS May"".
+- [w.macv-command-history-1968] `cal.1968-05-30.vietnam-saigon`: "(read off the page image)".
+- [w.macv-command-history-1968] `cal.1968-06-10.vietnam-operations`: ", the copy reading "I, U9"".
+- [w.macv-command-history-1968] `cal.1968-07-20.vietnam`: "(the copy reads "Million Weekly")".
+- [w.macv-command-history-1968] `cal.1968-07-27.press-and-broadcasting`: "(read off the page image)".
+- [w.macv-command-history-1968] `cal.1968-09.vietnam-operations-2`: ", read by OCR".
+- [w.macv-command-history-1968] `cal.1968-12-31.vietnam`: ", the OCR's "$16"".

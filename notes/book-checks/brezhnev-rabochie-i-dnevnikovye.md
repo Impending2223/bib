@@ -86,3 +86,53 @@ What an entry is, here: a visit or a negotiation with a head of state, of a part
 ## Names with no name entry in the calendar (Names: only, not tagged)
 
 Czechoslovakia: Černík, Smrkovský, Biľak, Lenárt, Kempný, Erban, Dzúr, Poláček, Piller, Koucký, Pavlovsky. USSR: Rusakov, Pelshe, Grishin, Kapitonov, Kulakov, Solomentsev, Semichastny, Lesechko, Tolkunov, Mesyatsev, Tsukanov, Aleksandrov (several in FRUS), Skachkov, Kuzmin, Rakhmanin, Blatov, Krylov, Moskalenko, Leonov, Gorshkov, Margelov, Ivashutin, Yakubovsky, Shchelokov, Chazov, Lukomsky, Tkachev, Kozyrev, Malik, Georgadze, Konotop. Foreign: Tsedenbal, Traykov, Longo, Rochet, Duclos, Kanapa, Ibárruri, Bakdash, Zuayyin, Makhus, Salat, Choe Yong-gon, Pak Song-chol, Lê Thanh Nghị, Lê Đức Thọ, Đặng Quang Minh, Hart Dávalos, Benyahia, Mazilu, Stoica, Vilner, Eberlein.
+
+## The copy's condition, taken out of the calendar's notes (Nov. 29, 2026)
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
+
+- `cal.1968-05-06.soviet-union-leadership` (II, 256): the times read in the text layer.
+- `cal.1968-07-03.soviet-union-leadership-2` (II, 269): 9:30 to 11:50 read on the page image, where the text layer drops the minutes.
+- `cal.1969-04-22.soviet-union-leadership` (II, 332): 13:30 read on the page image, where the text layer drops the minutes.
+- `cal.1969-04-24.soviet-union-leadership` (II, 332): 18:45 for Apr. 24 read on the page image, where the text layer drops the minutes.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1966-05-23.soviet-union-leadership`: ", read on the image".
+- `cal.1967-01-28.soviet-union-leadership`: ", read on the page image".
+- `cal.1967-01-28.soviet-union-leadership-2`: ", read on the page image".
+- `cal.1967-01-28.soviet-union-leadership-3`: ", read on the page image".
+- `cal.1967-01-29.soviet-union-leadership`: ", read on the page image".
+- `cal.1967-01-30.soviet-union-leadership`: ", read on the page image".
+- `cal.1967-01-31.soviet-union-leadership`: ", read on the page image".
+- `cal.1967-01-31.soviet-union-leadership-2`: ", read on the page image".
+- `cal.1967-05-09.soviet-union-leadership`: "; read on the page image".
+- `cal.1967-05-09.soviet-union-leadership-2`: "; read on the page image".
+- `cal.1967-05-12.soviet-union-leadership`: "e, read on the page imag".
+- `cal.1967-05-12.soviet-union-leadership-2`: ", read on the page image".
+- `cal.1967-05-12.soviet-union-leadership-3`: "; read on the page image".
+- `cal.1967-05-13.soviet-union-leadership`: ", read on the page image".
+- `cal.1968-07-03.soviet-union-leadership-3`: "; read on the page image".
+- `cal.1968-07-03.soviet-union-leadership-4`: "; read on the page image".
+- `cal.1968-07-04.soviet-union-leadership-3`: "; read on the page image".
+- `cal.1968-12-16.soviet-union-leadership`: "; read on the page image".
+- `cal.1968-12-17.soviet-union-leadership`: "; read on the page image".
+- `cal.1968-12-18.soviet-union-leadership`: "; read on the page image".
+- `cal.1969-04-22.soviet-union-leadership-2`: "; read on the page image".
+- `cal.1969-04-23.soviet-union-leadership`: "; read on the page image".
+- `cal.1969-04-23.soviet-union-leadership-2`: "; read on the page image".
+- `cal.1969-04-25.soviet-union-leadership`: "; read on the page image"; ". The page image gives 22:30, where the entry had 10 p.m".
+- `cal.1969-04-25.soviet-union-leadership-2`: "; read on the page image".
+- `cal.1969-04-26.soviet-union-leadership`: "; read on the page image".
+- `cal.1969-04-26.soviet-union-leadership-2`: "; read on the page image".
+- `cal.1969-04-26.soviet-union-leadership-3`: "; read on the page image".
+- `cal.1969-04-27.soviet-union-leadership`: "; read on the page image".
+- `cal.1969-04-27.soviet-union-leadership-2`: "; read on the page image".
+- `cal.1969-06-03.soviet-union-leadership`: "; read on the page image at 200 dpi".
+- `cal.1969-06-03.soviet-union-leadership-2`: "; read on the page image at 200 dpi".
+- `cal.1969-06-04.soviet-union-leadership`: "; read on the page image at 200 dpi".
+- `cal.1969-06-04.soviet-union-leadership-2`: "; read on the page image at 200 dpi".
+- `cal.1969-06-04.soviet-union-leadership-3`: "; read on the page image at 200 dpi".
+- `cal.1969-06-04.soviet-union-leadership-4`: "; read on the page image at 200 dpi".

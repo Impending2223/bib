@@ -732,3 +732,14 @@ National: the Hirshhorn act's Statutes cite (Nov. 7, 1966); Reuss's guidepost he
 - National: Johnson's nights, "especially early in 1968," and his remark to Fulbright in 1965, "what have you been doing today to damage the Republic?" (Bernstein 488–89): the days (Kearns, *Lyndon Johnson and the American Dream*).
 - National: Romain Gary to Salinger, "your guy will be killed," spring 1968 (Bernstein 501): the day (Schlesinger, *Robert Kennedy and His Times*, 900).
 
+## The copy's condition, taken out of the calendar's notes (Nov. 29, 2026)
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
+
+- `cal.1964-02.program` (445): read off the page image; the text layer drops the line.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1967-11-17.vietnam`: ", as the scan's text reads," became ":".

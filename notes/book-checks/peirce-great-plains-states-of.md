@@ -262,3 +262,15 @@ None by day: the book gives no day's coverage. Its press events (*Life* on Long,
 
 - Six new entries draw `patch-check`'s duplicate warning (cal.1964-06-07.republican-party-2, cal.1966-06.states-and-cities-dallas, cal.1966-06.states-and-cities-minneapolis, cal.1966-06.states-and-cities-topeka, cal.1966-11.elections-1966-2, cal.1968-06-04.robert-kennedy-campaign-california): each is distinct from the entries named; `--take keep`.
 - Two `edit` ops (with base) add `variants` to cal.1963-12-03.legislatures-ia and cal.1963-07-17.state-constitutions-nd; everything else is additive.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1960-06-06.governors-ia`: "(the canvass's scan illegible there)".
+- `cal.1960-11-08.governors-sd`: added "figure"; "can".
+- `cal.1964-06-02.governors-sd`: added "figure"; "can".
+- `cal.1964-06-30.governors-nd`: "on the scan".
+- `cal.1964-08-04.governors-mo`: ", as the scan's text reads it,".
+- `cal.1966-11-08.state-constitutions-ne`: ", read from the scan's text".
+- `cal.1968-09-03.governors-ia`: "scan's".

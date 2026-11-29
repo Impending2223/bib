@@ -118,3 +118,13 @@ Opus audit of patch `2026-11-19-b15c-deng-1` (printed III, 1525–1740, Jan. 6, 
 So the reader passed over little; as in run 2, the loss was acts folded into notes, not acts dropped.
 
 **After the audit.** 332 new entries (335 less 3 that were the calendar's events), 110 with `place` (none with more than two keys), 7 with `at`; 714 cites (64 with units); 18 variants; 7 checks (one reworded); 7 to-checks; 3 `place-key`; 15 witness rows (two ids renamed: the Yingxi row above, and the Sichuan bulletin `x.1961.sichuan-committee-bulletin-three-level-cadre-conference`, the note giving no month); 15 edges (the two renamed under `# run 1`). Ledger: 332 claims under the patch, matching the adds. `./bib patch-check`: 0 errors (warnings of the same-day and duplicate kind only). Fit to merge.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1961-03-09.china-leadership-2`: "(Yan's name read on the image)".
+- `cal.1961-04-21.china-leadership-10`: "The village's name read on the image.".
+- `cal.1961-06-09.china-leadership-5`: ", read on the image".
+- `cal.1965-07-18.china-leadership-6`: "(the page image read in the audit)".
+- `cal.1969-10-19.china-leadership-2`: "is an OCR reading".

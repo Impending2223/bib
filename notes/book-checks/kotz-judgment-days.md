@@ -482,3 +482,9 @@ National:
 ### What remains
 
 The three E rows of the canvass (l. 55, p. 4–5, the calls of Nov. 22, 1963; l. 178, the Lady Bird Special, cited above; l. 300, p. 357, the appointments of 1965–66) were not part of this run's B, C and D, but for l. 178 (cited under `cal.1964-10-06.elections-1964`). The stop: the rows done.
+
+## The copy's condition, taken out of the calendar's notes (Nov. 29, 2026)
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
+
+- `cal.1967-11-30.king` (386 n.4): Kotz's source not legible in the copy read.

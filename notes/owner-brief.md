@@ -1622,3 +1622,17 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Nov. 28, 2026, about 6:30 pm PT (Saturday), of the sequence pass (the default that two acts printed in one item get no link).** "The order within an item counts as a sequence. Another weakest presumption." Then: "Explain the \"things that happened to Chen Yi\" and \"acts abroad\" links defaults. What are these? What do they look little?" and "*look like".
 
 **Nov. 28, 2026, about 6:50 pm PT (Saturday).** "The ellipsis tap to expand thread titles doesn't appear to work on Names entries. Is that true everywhere outside the calendar? Can we fix that?"
+
+**Nov. 28, 2026, about 8:20 pm PT (Saturday), of the notes-pass trial.** "Claude........... it seems like you fucked up the blind trial..."
+
+**Nov. 28, 2026, about 8:35 pm PT (Saturday), of the notes-pass trial.** "I'm not even sure how you fucked it up as bad as you did. but it seems like you fucked it up pretty comprehensively. what were you even trying to do? you certainly didn't compare \"reading allowed\" to \"reading not allowed.\""
+
+**Nov. 28, 2026, about 8:45 pm PT (Saturday), of the notes-pass trial.** "Are they at least reading a different month?"
+
+**Nov. 28, 2026, about 9:05 pm PT (Saturday), of the notes-pass trial.** "Do the auditors need to read pages in the \"no-read\" check? I thought that was the point here."
+
+**Nov. 28, 2026, 10:38 p.m. PT.** "What's the count of "material in the notes that's not in the entry" entries outstanding? How many entries? How many months?"
+
+**Nov. 28, 2026, 10:41 p.m. PT.** "Alright. I think we need the reading pass. But put it at the very end of the queue."
+
+**Nov. 28, 2026, 11:12 p.m. PT.** "You know what's going on with the places line here?" (a screenshot: the calendar entry "Canada's three-day Dominion Day holiday, 122 accidental deaths, a record", Canada · Europe and the Alliance, July 1–3 [1960]; its note ends "Places: United States, France, Germany, United Kingdom.")

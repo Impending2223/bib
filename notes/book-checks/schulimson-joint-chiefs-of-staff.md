@@ -136,3 +136,9 @@ Patch `inbox/2026-11-05-mil2-shulimson.yaml` (patch `mil2-shulimson`): 37 ops, 3
 - National: the "lead" rows above.
 - National: the witnesses of the second run's 27 entries without one (the endnotes, pp. 404–477, by the page images) and the first run's 25.
 - National: McGarr's national operation plan of November 1961 and its day (Shulimson 163–64; the notes there).
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1962-06-01.vietnam-operations`: "OCR's".

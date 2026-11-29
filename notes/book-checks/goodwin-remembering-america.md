@@ -109,3 +109,9 @@ Prelude (pp. 3–10); Part II, *The Kennedy Years* (pp. 69–238, the whole); Pa
 ## Where batch 11 stopped
 
 The whole book from p. 69 to the end read in order, apart from Part I (1941–59). Rows not settled: (1) the day of each event Goodwin leaves loose (about twenty entries carry "Check: the day"); (2) the Peru–Brazil tour of Nov. 1965 (a lead); (3) the 1961 Cuba task-force days (Apr. 22–May) read only as Goodwin summarizes them, pp. 187–89; (4) the Jan. 1964 calls from the LBJ tapes (pp. 262–65), cited as one row and not entered call by call; (5) the ledger's duplicate warnings (69, all advisory: same day and thread as other entries; the new entries are distinct events).
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1966-01.vietnam-2`: "(the note's scan unreadable)".

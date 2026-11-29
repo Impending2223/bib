@@ -155,3 +155,9 @@ Opus audit, Saturday, Nov. 21, 2026, from about 4 a.m. Pacific. The reader's pat
 **For the merger.** Fold run 1's witness file (`inbox/witnesses/2026-11-21-b15b-chang-1.yaml`, still in the inbox) before this one: five amendment rows here amend or absorb run 1's rows. Keep (`--take keep`) the 29 warnings patch-check raises (the same-thread "one event?" and duplicate flags of the day or month: each read, all other acts, both of Jan. 8, 1962 this patch's own). No Check to strike by hand.
 
 **For the owner.** The class of articles above. The Hilsman notes' year (1963 as printed, 1962 probable). The convention, run 1's and kept here, that a paper Chang only names in a note is "Made public: 1990": naming is not printing, and the owner may prefer "Named: 1990" for papers whose text no work prints. FRUS leads met: Komer to Johnson, Aug. 16, 1966, covering Reischauer's telegram with his support, and Johnson's note on it, "Ask Rostow to contact Rusk & comment" (XXX, doc. 174 n.1); Rusk to Harriman, telegram 320, July 24, 1963 (VII, doc. 350); the other four Stackhouse memoranda of July 15, 1963 (XXI, doc. 185 n.1).
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1963-03-14.china`: "(the page image read)".

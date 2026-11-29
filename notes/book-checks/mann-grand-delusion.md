@@ -160,3 +160,9 @@ Read again from the owner's copy (the same Drive file, 852 PDF pages with an OCR
 - Undated in the book, the day to find: Kennedy's spring 1963 meeting with the leaders and his words to Mansfield on withdrawal after the election (O'Donnell's account); Morse's "McNamara's war" (spring 1964), his speech at Utah State (1964) and his "I blame nobody but Johnson" to the *New York Times* (spring 1966); Kuchel for the resumption of the bombing, Jan.–Feb. 1966 (Dietz, 150–51); Johnson to Moyers, "a hitchhiker caught in a hailstorm" (June 1965?; PBS, *Vietnam: A Television History*, "LBJ Goes to War"); Russell's recollection of Johnson in tears, Mar. 1968; Humphrey's softened draft and Johnson's promise of a development in Paris, late July 1968 (Solberg, 346–50).
 - Nixon's statement of February 1964 (in, as `cal.1964-01-31.republican-party`, from Mann and Beschloss): check the day.
 - Thomas Mann before Foreign Relations in "early May" 1965 (entered as `cal.1965-05.latin-america-dominican-republic`): the Daily Digest shows no such session; the committee's *Executive Sessions*, 1965 (Historical Series, XVII), would give it.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1968-03-01.vietnam`: ", which the scan's text read here lacks".

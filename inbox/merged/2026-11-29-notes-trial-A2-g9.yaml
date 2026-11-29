@@ -1,0 +1,162 @@
+patch: 2026-11-29-notes-trial-A2-g9
+by: Claude (Sonnet), notes pass, trial A2 group 9, May 1962 entries May 1-14; page images read of Thomas 171, Schlesinger 493, Reeves 292 and 308 (text layer), Bird 217, Mann 324-25, McPherson 193-94, Wolff 912-13, Ritchie 598, Peirce 258 and 292, Bissell 227 and n.2; Church Committee interim report 98, 104, 132-34 (text); 108 Cong. Rec. 7365; FRUS XXIV docs. 343-44; Voteview rolls 238-40. Audited (Opus, audit 4, Nov. 29, 2026), corrected in place; each op headed by its ruling; note notes/notes-pass/trial-A2-1962-05-audit-4.md
+ops:
+# Corrected: the hour held (Thomas, 171: "At four o'clock that afternoon", 4 p.m. EDT, 20:00Z); the place added, the Attorney General's office in Washington (Thomas, 171), which the reader left unset.
+- edit:
+    id: cal.1962-05-07.robert-kennedy
+    base: 765f72b6
+    set:
+      time: '1962-05-07T20:00Z'
+      place: washington
+    unset: [time_range, time_band, range_basis]
+# Corrected: the $150,000 of the reader's own parenthetical (Thomas, 171) added; "by Thomas" for the account.
+- add-words:
+    id: cal.1962-05-07.robert-kennedy
+    after: end
+    words: 'Four o''clock, at his office. Edwards tells of the $150,000 contract offered the mob; he does not tell Kennedy the Mafia channel was revived weeks before. Kennedy, by Thomas, makes no comment on the operation itself.'
+    item: '[[w.thomas-robert-kennedy]], 171'
+# Held (Schlesinger, 493).
+- add-words:
+    id: cal.1962-05-07.robert-kennedy
+    after: end
+    words: 'The Agency''s purpose is to head off the Justice Department''s prosecution in the Giancana wiretap case. Houston did not know the plan had been revived; he recalls Kennedy upset at the use of Giancana.'
+    item: '[[w.schlesinger-robert-kennedy-and-his]], 493'
+# Held (Wolff, 913).
+- add-words:
+    id: cal.1962-05-02.republican-party-congress
+    after: end
+    words: 'Saltonstall in the chair; the meeting called with the Leadership''s approval. Javits is willing to approve any sound plan. Saltonstall: another conference is likely when specific legislation is before the Senate.'
+    item: '[[w.wolff-minutes-of-the-senate]], 913'
+- names:
+    id: cal.1962-05-02.republican-party-congress
+    tags: [name:saltonstall-leverett]
+# Audit: added. Who took part (R33a): the minutes name the senators who questioned Javits (913).
+- add-words:
+    id: cal.1962-05-02.republican-party-congress
+    after: end
+    words: 'Questions from Cotton, Curtis, Bennett, Miller, Hickenlooper, Mundt, Bush, Dworshak and Allott.'
+    item: '[[w.wolff-minutes-of-the-senate]], 913'
+- names:
+    id: cal.1962-05-02.republican-party-congress
+    tags: [name:cotton-norris-h, name:curtis-carl-t, name:bennett-wallace-f, name:miller-jack-r, name:hickenlooper-bourke-b, name:mundt-karl-e, name:bush-prescott-s, name:dworshak-henry-c, name:allott-gordon-l]
+# Audit: the split. The Record of May 1 (7365) and Mann's tabling vote now stand on the new entries cal.1962-05-01.voting-rights and cal.1962-05-09.voting-rights-2; the May 1 page does not bear this line's vote, and its map row goes with it. Placed before the additive op on this entry.
+- edit:
+    id: cal.1962-05-09.voting-rights
+    base: 92c21ef6
+    set:
+      n: 'Senate cloture table, 87th Cong. ([senate.gov](https://www.senate.gov/legislative/cloture/87.htm)). [[w.mann-walls-of-jericho]], 324–25 (cloture refused, 43–53). See [[cal.1962-03-27.voting-rights]]. Names: Mansfield, Russell. Check: Mann, 324–25, gives May 10.'
+      src:
+        c: 6a73906a
+        rows:
+          - 'https://www.senate.gov/legislative/cloture/87.htm: 1'
+          - 'https://voteview.com/rollcall/RS0870238: 1'
+          - 'w.mann-walls-of-jericho 324–25: 1'
+          - 'via w.mann-walls-of-jericho 324 n.mansfields-legislative-judgment.a: 1'
+# Held (Mann, 325; Voteview 238: Republicans 13 for, 23 against; Democrats 30 and 30).
+- add-words:
+    id: cal.1962-05-09.voting-rights
+    after: end
+    words: Twenty-three Republicans, twenty-three southern Democrats and seven northern Democrats vote against.
+    item: '[[w.mann-walls-of-jericho]], 325'
+# Held (McPherson, 194).
+- add-words:
+    id: cal.1962-05-14.voting-rights
+    after: end
+    words: Mansfield will not force round-the-clock sessions to break the filibuster.
+    item: '[[w.mcpherson-political-education]], 194'
+# Held (Mann, 324).
+- add-words:
+    id: cal.1962-05-14.voting-rights
+    after: end
+    words: The Senate has sat no more than six hours a day for the two weeks, with no weekend sessions.
+    item: '[[w.mann-walls-of-jericho]], 324'
+- names:
+    id: cal.1962-05-14.voting-rights
+    tags: [name:mansfield-mike]
+# Audit: the note's pinpoints for the testimony corrected (Church, 134: Harvey, 6/25/75, pp. 97, 100, 101, 102; p. 109 is Helms's, 6/13/75), as the reader's own note found and left; and Helms's later word, which says nothing of the day, put in the gloss (R19b), not the line. Placed before the add-words on this entry.
+- edit:
+    id: cal.1962-05-14.cuba
+    base: 57442c43
+    set:
+      n: '[[w.sen-church-alleged-assassination-plots]], 134 (Memorandum for the Record, Edwards, May 14, 1962; Harvey, testimony, June 25, 1975, 97, 100–102; Helms, testimony, June 13, 1975, 109). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Memorandum for the Record, Edwards, May 14, 1962 (cited by [[w.sen-church-alleged-assassination-plots]], 98 n.1, 134). See [[cal.1962-05-14.crime-and-hijacking-maheu]]. Names: Edwards, Harvey, Rosselli.'
+      gloss:
+        title: Commentary
+        text:
+          - 'Helms (testimony, June 13, 1975): he is "not able to tell you" whether the operation "had really been stopped" ([[w.sen-church-alleged-assassination-plots]], 134).'
+# Held, the words nearer the page (Church, 134). The reader's second add-words (Helms) is moved to the gloss above.
+- add-words:
+    id: cal.1962-05-14.cuba
+    after: end
+    words: 'Harvey, 1975: so that the file would show Edwards advised on that date and "no longer chargeable." Edwards, 1975: aware then that Harvey was "trying" to take over the operation.'
+    item: '[[w.sen-church-alleged-assassination-plots]], 134'
+# Audit: Helms's "does not recall" (testimony, 1975), a later word on the day, put in the gloss (R19b). Placed before the add-words on this entry.
+- edit:
+    id: cal.1962-05-14.cuba-2
+    base: 0cfec173
+    set:
+      gloss:
+        title: Commentary
+        text:
+          - 'Helms (testimony, June 13, 1975): he does not recall the conversation; it "seems odd" to him that the Director was not briefed ([[w.sen-church-alleged-assassination-plots]], 104).'
+# Corrected: Harvey's account kept in the line; Helms's struck from it (to the gloss above).
+- add-words:
+    id: cal.1962-05-14.cuba-2
+    after: end
+    words: 'Harvey, 1975: he probably told Helms that any briefing of the Director on it should come from Edwards and Houston, not the Deputy Director for Plans unless asked.'
+    item: '[[w.sen-church-alleged-assassination-plots]], 104'
+# Audit: added. Doc. 344 gives what the reader said could not go in for want of a card; add-words takes a linked record as `text`.
+- add-words:
+    id: cal.1962-05-06.laos-3
+    after: end
+    words: Kennedy will be back in Washington that afternoon.
+    text: '[FRUS 1961–63, XXIV, doc. 344](https://history.state.gov/historicaldocuments/frus1961-63v24/d344)'
+# Corrected: the rest of Mansfield's plan (a second cloture try, then other business) added from the same page (7365).
+- add:
+    entry:
+      id: cal.1962-05-01.voting-rights
+      when: May 1
+      date: '1962-05-01'
+      place: washington
+      thread: voting-rights
+      c: 'Mansfield in the Senate, after Russell objects to a limit on debate on the literacy-test bill: the leadership will file a cloture motion Monday, the vote an hour after the Senate meets Wednesday. If cloture wins a majority but not two-thirds, it will move to table its own bill and vote against tabling; then, if need be, a second cloture try; if that fails, other business. Javits will sign the petition.'
+      n: '[108 Cong. Rec. 7365](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt6/pdf/GPO-CRECB-1962-pt6-5-1.pdf#page=4) (1962) (May 1, 1962). See [[cal.1962-03-27.voting-rights]]. Names: Mansfield, Russell, Javits.'
+      tags: [name:mansfield-mike, name:russell-richard-b, name:javits-jacob-k]
+# Corrected: the note's sentences in R26's order ("To check:" before "See").
+- add:
+    entry:
+      id: cal.1962-05-09.voting-rights-2
+      when: May 9
+      date: '1962-05-09'
+      place: washington
+      thread: voting-rights
+      c: 'Senate rejects Mansfield''s motion to table the literacy-test bill, [33–64](https://voteview.com/rollcall/RS0870239). Mansfield votes against his own motion.'
+      n: 'Senate roll call 239, May 9, 1962: [Voteview](https://voteview.com/rollcall/RS0870239). [[w.mann-walls-of-jericho]], 325 (Mansfield himself voting against it; Mann has the cloture vote May 10). To check: 108 Cong. Rec., May 9, 1962. See [[cal.1962-05-09.voting-rights]]. Names: Mansfield.'
+      tags: [name:mansfield-mike]
+# Held (McPherson, 193).
+- add:
+    entry:
+      id: cal.1962.voting-rights
+      when: '1962'
+      date: '1962'
+      thread: voting-rights
+      c: 'McPherson, O''Brien, Burke Marshall, Katzenbach and Harold Reis meet several evenings to work out the language of the literacy-test bill: a sixth-grade education to meet a literacy test for voting.'
+      n: '[[w.mcpherson-political-education]], 193. Names: McPherson, O''Brien, Marshall, Katzenbach. Check: the days.'
+      tags: [name:mcpherson-harry, name:obrien-lawrence-f, name:marshall-burke, name:katzenbach-nicholas]
+# Audit: a new entry, claimed in the ledger. Ball's call to Harriman at 11:15 a.m. is an act of its own (R17) in doc. 344's note 2, which the reader read.
+- add:
+    entry:
+      id: cal.1962-05-06.laos-4
+      when: May 6
+      date: '1962-05-06'
+      time: '1962-05-06T15:15Z'
+      time_zone: America/New_York
+      place: washington
+      thread: laos
+      c: '11:15 a.m. Ball to Harriman, by telephone: the President''s questions, whether there was any real fighting and whether the "Communists" were in the attack on Muong Sing. Harriman: few Americans there, a handful of defenders; "anybody could have gone in and taken it."'
+      n: '[FRUS 1961–63, XXIV, doc. 344](https://history.state.gov/historicaldocuments/frus1961-63v24/d344), n.2. To check: memorandum of telephone conversation between Ball and Harriman, May 6, 1962, 11:15 a.m., Ball Papers, Laos, Kennedy Library (cited by FRUS 1961–63, XXIV, doc. 344 n.2). See [[cal.1962-05-06.laos-3]]. Names: Ball, Harriman.'
+      tags: [name:ball-george-w, name:harriman-w-averell]
+# Held (Voteview 238 and 239, in that order).
+- follows:
+    id: cal.1962-05-09.voting-rights-2
+    add: [cal.1962-05-09.voting-rights]
+    basis: 'Voteview roll calls 238 and 239, in that order'

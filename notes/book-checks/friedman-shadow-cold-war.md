@@ -204,3 +204,9 @@ Opus audit, the night of Nov. 20–21, 2026 (Friday into Saturday, Pacific), sto
 **Ledger.** Released: cal.1966.china-leadership-44, cal.1967-02.china-leadership-44, cal.1968.china-leadership-108 (the duplicates), and the sixteen figure entries first claimed in the stopped part and then made glosses. Claimed: cal.1965.soviet-union, cal.1968.africa-2, cal.1969-05-08.africa (the stopped part); cal.1963.africa-7, cal.1965.indonesia-2, cal.1965.indonesia-3, cal.1965-08.indonesia, cal.1966.china-leadership-46, cal.1967.china-leadership-148, cal.1967.africa, cal.1966-08.vietnam-hanoi-5, cal.1966-10.vietnam-hanoi-4, cal.1969.soviet-union-3.
 
 **For the merger.** Merge after Chen Yi run 5 (three cites stand on its entries). Keep (`--take keep`) the 45 duplicate flags patch-check raises (same-thread entries of the day, month or year, distinct by the sweep) and the one-event warnings. The amendment row joins run 2's description to run 1's pending row `x.1964-08-02.soviet-embassy-indonesia-august-2-1964-5`: fold run 1's witness file first. Sweep the rest of the conditions-restore patch (it was still being written, through 1965) against this one: Khoo's restored figures may meet the gloss on [[cal.1968.vietnam-hanoi]] (the 320,000 troops). For the catalogue: the Burlatskii/Burlatsky spellings; Arbatov's year.
+
+## The copy's condition, taken out of the calendar's notes (Nov. 29, 2026)
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
+
+- `cal.1964-01-15.china-leadership` (118 n.70): the characters of the *Shijie Zhishi* article's title unreadable in the copy.

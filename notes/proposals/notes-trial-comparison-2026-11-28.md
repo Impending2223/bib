@@ -1,5 +1,7 @@
 # The notes-pass trial: reading allowed against reading not allowed
 
+**Withdrawn, Nov. 28, 2026, about 8:20 p.m.** The trial was not run as asked, and its figures do not answer the question. The two readers were not kept apart in fact: their copies lacked the briefs and the list, so both read them from the one shared checkout, where both briefs sat side by side. Their copies were also of an older tree. Reader A was allowed to read and hardly did, so reading was never tested. The two audits did not read to the same depth. The trial is being run again with these fixed (`notes/briefs/notes-trial-A2.md`, `-B2.md`). The text below is kept as it was.
+
 The owner asked on Nov. 28, 2026: "Can we do two trials, blind to one another, to compare the 'fetching and reading allowed' to the 'fetching and reading disallowed' passes?" (ruling 96).
 
 ## How it was run

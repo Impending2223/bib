@@ -175,3 +175,9 @@ The same copy fetched again from Drive (the direct download, 24 MB, 584 PDF page
 
 Rows not re-ruled here: the undated rows, the leads and the rows ruled out of the brief as organized interests (several since entered, "Second run"), as written above. The balanced-budget amendment of Bridges, Cotton, Carl Curtis and Byrd (41–42) read again: Sundquist gives it no date (the note, 42 n.86, dates the Texas legislature's memorial, Jan. 26, 1961, 107 Cong. Rec. 1292), so it stays a lead.
 
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1962-05-29.economy-3`: "; the page is not in the file read".

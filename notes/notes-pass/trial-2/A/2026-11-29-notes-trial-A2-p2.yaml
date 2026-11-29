@@ -1,0 +1,105 @@
+patch: 2026-11-29-notes-trial-A2-p2
+by: Claude (Sonnet), notes pass, trial A2 part 2, May 1962 month-dated rows and May 1–9; Sen. Church Committee, Alleged Assassination Plots, 84, 131–33, 154 (page images); Kaplan, McNamara Ascendancy, 279, 297 (page images); Dikötter, Mao's Great Famine, 240 (page image); Novak, Agony of the G.O.P., 85 (page image). Audited by Claude (Opus), Nov. 29, 2026, against the page images of the same pages and Novak, 84 (notes/notes-pass/trial-A2-1962-05-audit-1.md)
+ops:
+- add-words:
+    id: cal.1962-05-03.cuba
+    after: end
+    words: The minutes make no mention of Harvey's assassination activities; Harvey testified in 1975 that he did not tell the Group, or anyone outside the Agency, of the pills given Rosselli.
+    item: '[[w.sen-church-alleged-assassination-plots]], 154'
+- add-words:
+    id: cal.1962-05-07.cuba-2
+    after: end
+    words: Taylor's memorandum of May 7 makes no reference to Harvey's contacts with Rosselli or the delivery of pills and guns; Taylor testified in 1975 that he had never heard of Harvey's delivering pills to poison Castro, or of any assassination attempt.
+    item: '[[w.sen-church-alleged-assassination-plots]], 154'
+- add-words:
+    id: cal.1962-05.cuba-2
+    after: end
+    words: 'The arms, bought by Harvey with the Miami station''s help for about $5,000: explosives, detonators, rifles, handguns, radios, boat radar; Harvey and the station''s chief rent the truck under an assumed name. By Rosselli''s testimony, he tells Harvey the Cubans mean to use the pills on Che Guevara and Raúl Castro as well as Fidel; Harvey approves.'
+    item: '[[w.sen-church-alleged-assassination-plots]], 84'
+- names:
+    id: cal.1962-05.cuba-2
+    add: [Guevara, Raúl Castro, Castro]
+    tags: [name:guevara-ernesto, name:castro-raul, name:castro-fidel]
+- add-words:
+    id: cal.1962-05-09.crime-and-hijacking-maheu
+    after: end
+    words: 'By the memorandum, Kennedy: the CIA "admitted that they had assisted Maheu in making this installation," and so could not afford action against Giancana and Maheu. Hoover expresses "great astonishment," given Maheu''s bad reputation and the use of a man of Giancana''s background; the Attorney General shares his views.'
+    item: '[[w.sen-church-alleged-assassination-plots]], 133'
+- add-words:
+    id: cal.1962-05-07.defense
+    after: end
+    words: Rostow, chairman of State's Policy Planning Council, has revised the drafts since December 1961; this, the last, is 166 pages, for Rusk, the President and the NSC members.
+    item: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 297'
+- names:
+    id: cal.1962-05-07.defense
+    add: [Rostow, Rusk]
+    tags: [name:rostow-walt-w, name:rusk-dean]
+- add-words:
+    id: cal.1962-05-09.vietnam
+    after: end
+    words: 'At the end of the trip, in Saigon, McNamara: the fortified hamlet and strategic village concept very sound; attacks down in those areas; the training of the Self-Defense Corps effective; progress good.'
+    item: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 279'
+- add-words:
+    id: cal.1962-05.china
+    after: end
+    words: The mainland relaxes its border controls for a time; the flow peaks at over 5,000 a day. The crossers tend to be young urban residents lately sent to the countryside after factory closures.
+    item: '[[w.dikotter-maos-great-famine]], 240'
+- add:
+    entry:
+      id: cal.1962-04-21.cuba
+      when: Apr. 21
+      date: '1962-04-21'
+      place: miami
+      thread: cuba
+      c: Harvey arrives in Miami and finds Rosselli already in touch with the Cuban who had a part in the pill passage before the Bay of Pigs.
+      n: '[[w.sen-church-alleged-assassination-plots]], 84 (I.G. Report, 47). Made public: the Church Committee''s interim report, Nov. 20, 1975. See [[cal.1962-04-18.cuba]]. Names: Harvey, Rosselli.'
+      tags: [name:harvey-william-k, name:rosselli-john]
+- add:
+    entry:
+      id: cal.1962-05.cuba-3
+      when: May
+      date: 1962-05
+      thread: cuba
+      c: Rosselli reports to Harvey that the pills and guns have arrived in Cuba.
+      n: '[[w.sen-church-alleged-assassination-plots]], 84 (Harvey, testimony, June 25, 1975, 64; Rosselli, testimony, June 24, 1975, 34, 42–43). Made public: the Church Committee''s interim report, Nov. 20, 1975. See [[cal.1962-05.cuba-2]]. Names: Rosselli, Harvey. Check: the day.'
+      tags: [name:rosselli-john, name:harvey-william-k]
+- add:
+    entry:
+      id: cal.1962-05-07.robert-kennedy-2
+      when: May 7
+      date: '1962-05-07'
+      time: '1962-05-07T17:00Z'
+      time_zone: America/New_York
+      thread: robert-kennedy
+      also: [cuba]
+      c: 'Robert Kennedy''s calendar for the day: "1:00—Richard Helms." Helms testified in 1975 that he did not recall meeting him that day; his desk book shows no such meeting.'
+      n: '[[w.sen-church-alleged-assassination-plots]], 131 and n.3 (Kennedy''s calendar, May 7, 1962; Helms, testimony, Sept. 16, 1975, 8). Made public: the Church Committee''s interim report, Nov. 20, 1975. See [[cal.1962-05-07.robert-kennedy]]. Names: Robert Kennedy, Helms. Check: whether the meeting took place.'
+      tags: [name:kennedy-robert-f, name:helms-richard]
+- cite:
+    id: cal.1962-05-07.robert-kennedy
+    item: '[[w.sen-church-alleged-assassination-plots]], 131 ("At 4:00 the Attorney General met with Houston and Edwards")'
+    on: time
+- edit:
+    id: cal.1962-05-07.robert-kennedy
+    base: 765f72b6
+    set: {time: '1962-05-07T20:00Z', time_zone: America/New_York}
+    unset: [time_range, time_band, range_basis]
+- add:
+    entry:
+      id: cal.1962-05.elections-1962-3
+      when: May
+      date: 1962-05
+      place: california
+      thread: elections-1962
+      also: [governors]
+      c: The Field Poll, published in California newspapers, shows Brown passing Nixon for the first time.
+      n: '[[w.novak-agony-of-the-g]], 85. See [[cal.1962-05.elections-1962]]. Names: Brown, Nixon. Check: the day.'
+      tags: [name:brown-edmund-g, name:nixon-richard-m, state:ca]
+- edit:
+    id: cal.1962-05.elections-1962
+    base: 1904e3a3
+    set:
+      n: '[[w.novak-agony-of-the-g]], 84–85. Names: Nixon. Check: the day.'
+- tag:
+    id: cal.1962-05.elections-1962
+    remove: [name:brown-edmund-g]
