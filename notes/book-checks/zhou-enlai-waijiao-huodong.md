@@ -10,9 +10,9 @@ Read Nov. 28, 2026, on the page images (reader of `notes/briefs/r27-copyright-pa
 
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
-- `cal.1963-05-02.china-leadership-2`: "(OCR)".
-- `cal.1963-07-04.china-leadership-4`: "(OCR)".
-- `cal.1963-08-09.china-leadership-5`: "OCR" became "book".
-- `cal.1964-05-04.china-leadership-2`: "(OCR)".
+- `cal.1963-05-02.china-leadership-2`: "(OCR)" became "(uncertain)" (the audit, Nov. 29, 2026).
+- `cal.1963-07-04.china-leadership-4`: "(OCR)" became "(uncertain)" (the audit, Nov. 29, 2026).
+- `cal.1963-08-09.china-leadership-5`: "in the OCR" became "(uncertain) in the book" (the audit, Nov. 29, 2026).
+- `cal.1964-05-04.china-leadership-2`: "(OCR)" became "(uncertain)" (the audit, Nov. 29, 2026).
 - `cal.1965-07-21.china-leadership-2`: "; the OCR's 7月31日 is July 21 on the page image".
-- `cal.1967-06-26.china-leadership-2`: "h" became "uncert"; "rd to read o" became "i"; "the page image".
+- `cal.1967-06-26.china-leadership-2`: "hard to read on the page image" became "uncertain".

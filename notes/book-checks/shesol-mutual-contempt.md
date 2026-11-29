@@ -84,6 +84,7 @@ No day's coverage listed by Shesol for pp. 300–475; the press items he dates a
 
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
+- `cal.1966-01.vietnam-2`: "(the note's scan unreadable)" (the note of Shesol, 389, that gives Goodwin's page; moved here by the audit, Nov. 29, 2026, from the Goodwin book check).
 - `cal.1967-02-27.robert-kennedy-3`: "; the scan's text is damaged here".
 - `cal.1967-03-05.robert-kennedy`: ", read off the note's scan".
 - `cal.1968-06-09.crime-and-hijacking-guns`: "; the note's scan breaks off".

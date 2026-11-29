@@ -737,9 +737,3 @@ National: the Hirshhorn act's Statutes cite (Nov. 7, 1966); Reuss's guidepost he
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
 
 - `cal.1964-02.program` (445): read off the page image; the text layer drops the line.
-
-## Copy details moved from entry notes, Nov. 28–29, 2026
-
-The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
-
-- `cal.1967-11-17.vietnam`: ", as the scan's text reads," became ":".

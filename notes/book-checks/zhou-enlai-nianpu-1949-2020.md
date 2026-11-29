@@ -13,13 +13,17 @@ Read Nov. 28, 2026, on the page images (reader of `notes/briefs/r27-copyright-pa
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
 - `cal.1967-05-08.china-leadership`: ", read on the page image".
+- `cal.1967-05-13.china-leadership-3`: ", read on the page image" (the nianpu, III, 150; moved here by the audit, Nov. 29, 2026, from the yang-jisheng-tiandi-fanfu book check).
 - `cal.1967-05-13.china-wuhan`: "; read on the page image".
 - `cal.1967-05-31.china-leadership`: ", read on the page image"; ", read on the page image".
 - `cal.1967-06-01.china-wuhan`: "; read on the page image".
+- `cal.1967-07-22.china-leadership-4`: ", read on the page image" (the nianpu, III, 168; moved here by the audit, Nov. 29, 2026, from the macfarquhar-maos-last-revolution book check).
 - `cal.1967-07-22.china-wuhan`: ","; "read on the page image".
 - `cal.1967-08-26.china-leadership`: ", read on the page image".
 - `cal.1967-08-26.china-wuhan`: "; read on the page image".
 - `cal.1968-01-18.china-leadership`: "; read on the page image".
 - `cal.1968-01-19.china-class-ranks`: ","; "read on the page image".
+- `cal.1968-02-07.china-leadership-2`: ", read on the page image" (the nianpu, III, 213; moved here by the audit, Nov. 29, 2026, from the 77-conversations book check).
+- `cal.1969-10-19.china-leadership-2`: "is an OCR reading" became "(uncertain)", on the nianpu's "Xinzhou" (III, 323; moved here by the audit, Nov. 29, 2026, from the Deng nianpu book check).
 - `cal.1969-11-13.china-leadership`: ", read by OCR".
 - `cal.1969-12-23.china-leadership`: "read by OCR".

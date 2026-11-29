@@ -123,8 +123,8 @@ So the reader passed over little; as in run 2, the loss was acts folded into not
 
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
+- `cal.1960-07-06.china-leadership-6`: ", read on the image" (the nianpu, III, 1568; moved here by the audit, Nov. 29, 2026, from the Brothers in Arms book check).
 - `cal.1961-03-09.china-leadership-2`: "(Yan's name read on the image)".
 - `cal.1961-04-21.china-leadership-10`: "The village's name read on the image.".
 - `cal.1961-06-09.china-leadership-5`: ", read on the image".
 - `cal.1965-07-18.china-leadership-6`: "(the page image read in the audit)".
-- `cal.1969-10-19.china-leadership-2`: "is an OCR reading".

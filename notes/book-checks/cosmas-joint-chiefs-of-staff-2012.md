@@ -215,4 +215,4 @@ The five rows the first pass (Oct. 29) passed over as "already in" without citin
 
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
-- `cal.1965-06-04.vietnam-macv`: "; the scan reads "261,15s"; """.
+- `cal.1965-06-04.vietnam-macv`: "; the scan reads "261,15s."" (from the Check on the strength).

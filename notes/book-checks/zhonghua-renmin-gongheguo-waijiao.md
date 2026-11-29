@@ -10,6 +10,6 @@ Read Nov. 28, 2026, on the page images (reader of `notes/briefs/r27-copyright-pa
 
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
 
-- `cal.1966-07-22.china-leadership-6`: "; the country is not clear in the OCR".
+- `cal.1966-07-22.china-leadership-6`: "; the country is not clear in the OCR" became "; and the country" (the audit, Nov. 29, 2026).
 - `cal.1967-01-17.china-leadership-4`: ", which the OCR gives as "1月了日"".
-- `cal.1969-01-07.china`: "(OCR)".
+- `cal.1969-01-07.china`: "(OCR) is not clear" became "(uncertain)" (the audit, Nov. 29, 2026).

@@ -110,7 +110,7 @@ The calendar's notes said these things about the copy read; by the rule against 
 - `cal.1967-01-31.soviet-union-leadership-2`: ", read on the page image".
 - `cal.1967-05-09.soviet-union-leadership`: "; read on the page image".
 - `cal.1967-05-09.soviet-union-leadership-2`: "; read on the page image".
-- `cal.1967-05-12.soviet-union-leadership`: "e, read on the page imag".
+- `cal.1967-05-12.soviet-union-leadership`: ", read on the page image".
 - `cal.1967-05-12.soviet-union-leadership-2`: ", read on the page image".
 - `cal.1967-05-12.soviet-union-leadership-3`: "; read on the page image".
 - `cal.1967-05-13.soviet-union-leadership`: ", read on the page image".

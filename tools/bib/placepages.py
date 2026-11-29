@@ -20,7 +20,10 @@ STYLE
     a nation's: those that took place there (a `place:` key whose gazetteer row is `in` the nation, or has a State's
     `st` for the United States) and those that concern it (the visibility register's address, vis.address: the
     polities of the entry's name, place, State, city, province and `polity:` tags; where its tags give none, its
-    threads'). Each line marked which in its rubric, before the threads: "In Laos", "About Laos" (MARK).
+    threads', but only where it has no place of its own; and the nations of the places its line names). The owner,
+    Nov. 28, 2026, of a Polish trial listed under the United States, France, Germany and the United Kingdom: "What's
+    going on with the places line here?" (owner-rulings 101). Each line marked which in its rubric, before the
+    threads: "In Laos", "About Laos" (MARK).
     a State's: those that took place in it (a `place:` row whose `st` is the State's) and those tagged for it: its
     `state:` tag (its postal code, or its gazetteer key), or the `city:` or `place:` tag of a place in it.
     a province's: those that took place in it (a `place:` key the map of China puts in the province: cnmap.placed's
@@ -331,9 +334,16 @@ def where(series, lst, e):
         if str(r.get("st") or "").upper() in codes:
             tagged["state"].add(str(r["st"]).upper())
     tagged["city"] |= named
+    named_nations = set()                                        # the nations of the places the line names
+    for k in named:
+        r = places.get(k)
+        if r is not None:
+            named_nations |= set(_row_polities(r))
     date = vis.iso(e.get("date")) or "1960-01-01"
-    addr = vis.address(lst, e, None, date)[0]
-    tagged["nation"] = {q for p in addr if not vis.is_org(p) for q in _fold(p)}
+    addr, _, _, basis = vis.address(lst, e, None, date)
+    if basis == "thread":
+        addr = [] if (there["nation"] or named_nations) else lent(lst, e)   # a place of its own says where it is (STYLE 2)
+    tagged["nation"] = {q for p in addr if not vis.is_org(p) for q in _fold(p)} | named_nations
     return {"there": there, "tagged": tagged, "named": named}
 
 
@@ -343,6 +353,28 @@ def _vn_units():
         from . import vnmap
         _C["vn-units"] = {k: str(u.get("name") or k) for k, u in vnmap.units().items()}
     return _C["vn-units"]
+
+
+def lent(lst, e):
+    """The nations an entry's threads lend it (STYLE 2): each thread's register row, or its nearest ancestor's, as
+    vis.thread_polities finds it; a row marked `region: true` (Europe and the Alliance, Comecon, Latin America ...)
+    lends none, nor does a subthread with no row of its own under it. The owner, Nov. 28, 2026: "They're just regional
+    groupings, not 'matters that concern all member nations.'" (owner-rulings 102)."""
+    from . import vis
+    T = vis.polities()["threads"]
+    out = []
+    for slug in [e.get("thread")] + store.as_list(e.get("also")):
+        for s in (lst.thread_line(slug) if lst is not None else [slug]):
+            v = T.get(s)
+            if v is None:
+                continue
+            if isinstance(v, dict) and v.get("region"):
+                break
+            pol = v.get("polities") if isinstance(v, dict) else v
+            if pol:
+                out += [p for p in store.as_list(pol) if p != "?" and not vis.is_org(p)]
+                break
+    return out
 
 
 def gather(series):
