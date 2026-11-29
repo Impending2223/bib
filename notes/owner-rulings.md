@@ -907,3 +907,9 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - From `notes/sequence/page-order-2026-11-29.md` (`tools/sequence/page_order.py`; ruling 93).
 - Defaults taken: (1) the 67 held links (ruling 56, the owner's "Hold the 171 links until they have a second reader") whose order the page's own text confirms go in, the script taken as that second reader; (2) for a pair whose text has no date of its own, a day's heading up to three pages back, with no other heading between, counts ("under the day's heading"); (3) two entries in one item of a chronology get no link, while in a diary the order of the sentences counts; (4) a heading of two dates ("9月29日至10月4日") is not the day's.
 - To overrule: (1) the 67 taken out again until a reader reads them (they are found by their pairs in `inbox/held/2026-11-25-rerule-printed-c-sweep.yaml`); (2) only a heading on the page itself.
+
+## 96. The comprehensive notes pass: full audits; a blind trial of two methods (the owner, Nov. 29, 2026)
+
+- The owner's words: "We're not dropping the full audit pass. Can we do two trials, blind to one another, to compare the \"fetching and reading allowed\" to the \"fetching and reading disallowed\" passes?"
+- Settled: every reader's work in the comprehensive notes pass gets a full Opus audit.
+- The trial, as set up: one month (February 1960), the same script-made rows for both. Reader A may fetch and read the pages; reader B may not, and works from the tree alone. Each works in its own copy of the repository (a git worktree), told nothing of the other and unable to see the other's files. Each gets its own full Opus audit, also in its own copy and blind to the other. Then a comparison, made from the two patches and the two audits: what each changed, what each audit struck or corrected, what each missed that the other found, and the tokens each spent. The comparison goes to the owner as a note; neither patch is merged until the owner chooses.
