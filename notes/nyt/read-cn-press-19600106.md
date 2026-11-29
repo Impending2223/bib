@@ -137,3 +137,94 @@ Jan. 6 | Cankao Xiaoxi | page 1: the Jackson subcommittee's study of Chinese Com
 - `patch-check`'s duplicate warnings on the new entries are only that entries of one thread and day share a day; none duplicates another. Each is a distinct item.
 - Names: Tunchang (屯长县) and Xili (西礼县) are written as the page prints them; Pinyin identification is open.
 - Times, places and fields: no hour or part of the day is given for any item; places are set from the dateline where there is one (Lanzhou, Dar es Salaam, Taipei) or the paper's seat for the paper's own act; the articles with no dateline have no place.
+
+## Jan. 1–5, by the owner's ruling of Nov. 29
+
+The owner, Nov. 29, 2026: "An exception for this batch. Include events from January 1, 1960 on." Every event of Jan. 1–5 that the two papers of Jan. 6 report, and that the first reading set aside as before the span, is now an entry, in a second patch, `inbox/2026-11-29-cn-press-19600106-early.yaml` (70 new entries, 4 place keys, no cites, checks or variants; the first patch is untouched). Events of Dec. 31 and earlier stay out (R18); where an item reports one, it is named below. Dating rows are added to the same tsv. The long items first read in part (the Hanoi rally, the Kishi conference, the Cankao reports of Dillon, Mansfield, Jackson, Nehru and others) were read whole.
+
+Entries, by paper and page, each of the item's own day ("By" where the paper gives no day of its own):
+
+- RMRB p. 1: Central Committee's telegram to the Vietnam Workers' Party (Jan. 5): `cal.1960-01-05.china-foreign`.
+- RMRB p. 1: truck-transport drive results (by Jan. 5): `cal.1960-01-05.china-economy`.
+- RMRB p. 1: East German delegation leaves Berlin (Jan. 5): `cal.1960-01-05.china-foreign-2`.
+- RMRB p. 1: Jianxi power station begins work (by Jan. 5): `cal.1960-01-05.china-economy-2`.
+- RMRB p. 1: Xin'an River second generator (by Jan. 5): `cal.1960-01-05.china-economy-3`.
+- RMRB p. 2: Tianjin hauling mechanization (by Jan. 5): `cal.1960-01-05.china-economy-4`.
+- RMRB p. 2: Baotou No. 1 blast furnace, Jan. 1–3: `cal.1960-01-01.china-economy`.
+- RMRB p. 2: Heilongjiang coal mines, Jan. 1–2: `cal.1960-01-01.china-economy-2`.
+- RMRB p. 2: Maanshan steel, Jan. 1–2: `cal.1960-01-01.china-economy-3`.
+- RMRB p. 2: Dalian Chemical Plant, Jan. 1–2: `cal.1960-01-01.china-economy-4`.
+- RMRB p. 8: Beijing Electron Tube Plant, Jan. 1: `cal.1960-01-01.china-economy-7`.
+- RMRB p. 4: Liaoning correspondence teacher training (by Jan. 5): `cal.1960-01-05.china-propaganda`.
+- RMRB p. 4: Qinghai literacy teachers (by Jan. 5): `cal.1960-01-05.china-propaganda-2`.
+- RMRB p. 4: Changge county teachers (by Jan. 5): `cal.1960-01-05.china-propaganda-3`.
+- RMRB p. 4: Mongolian art exhibition closes (Jan. 2): `cal.1960-01-02.china-propaganda`.
+- RMRB p. 4: Korean art exhibition closes (Jan. 2): `cal.1960-01-02.china-propaganda-2`.
+- RMRB p. 5: Hanoi rally (Jan. 5, evening): `cal.1960-01-05.vietnam-hanoi-2`.
+- RMRB p. 5: Hồ Chí Minh's speech: `cal.1960-01-05.vietnam-hanoi-3`.
+- RMRB p. 5: Trường Chinh's report and the fraternal parties' telegrams: `cal.1960-01-05.vietnam-hanoi-4`.
+- RMRB p. 5: the North's celebrations and gifts to the party (by Jan. 5): `cal.1960-01-05.vietnam-hanoi-5`.
+- RMRB p. 5: new members admitted (by Jan. 5): `cal.1960-01-05.vietnam-hanoi-6`.
+- RMRB p. 5: volume 1 of the party history published (Jan. 5): `cal.1960-01-05.vietnam-hanoi-7`.
+- RMRB p. 5: Antwerp exhibition opens (Jan. 2): `cal.1960-01-02.china-foreign`.
+- RMRB p. 5: trade-union delegation leaves Venezuela (Jan. 2): `cal.1960-01-02.china-foreign-2`.
+- RMRB p. 6: Afro-Asian Solidarity Council on the Central African Federation (Jan. 4): `cal.1960-01-04.africa-rhodesia`.
+- RMRB p. 6: its telegrams to Ahidjo and Moumié (Jan. 4): `cal.1960-01-04.africa-2`.
+- RMRB p. 6: Madagascar names a Malagasy security chief (by Jan. 4): `cal.1960-01-04.africa-3`.
+- RMRB p. 6: Nyerere on NBC (Jan. 3): `cal.1960-01-03.africa`.
+- RMRB p. 6: Zanzibar party secretary-general at Peking (Jan. 5): `cal.1960-01-05.china-foreign-5`.
+- RMRB p. 6: DRV spokesman on Laos (Jan. 5): `cal.1960-01-05.vietnam-hanoi-8`.
+- RMRB p. 6: Lao army secretariat over the ministries (Jan. 4): `cal.1960-01-04.laos`.
+- RMRB p. 6: Kishi's press conference (Jan. 2): `cal.1960-01-02.japan`.
+- RMRB p. 6: India–Pakistan talks open at Lahore (Jan. 4): `cal.1960-01-04.south-asia-2`.
+- Cankao Xiaoxi p. 1: Jackson subcommittee's study of China (Jan. 3): `cal.1960-01-03.china-2`.
+- Cankao Xiaoxi p. 1: Peking New Year's eve (Jan. 1): `cal.1960-01-01.china`.
+- Cankao Xiaoxi p. 1: British traders' steel deal (Jan. 2): `cal.1960-01-02.trade`.
+- Cankao Xiaoxi p. 1: Ceylon–China rice-rubber extension (Jan. 2): `cal.1960-01-02.trade-2`.
+- Cankao Xiaoxi p. 1: Liao Chengzhi on returned overseas Chinese (by Jan. 3): `cal.1960-01-03.china-foreign-3`.
+- Cankao Xiaoxi p. 1: Nehru on BBC (Jan. 4): `cal.1960-01-04.south-asia-3`.
+- Cankao Xiaoxi p. 1: Brooke at Hong Kong (Jan. 4): `cal.1960-01-04.china-foreign`.
+- Cankao Xiaoxi p. 1: Lemena on alien traders (Jan. 4): `cal.1960-01-04.indonesia-2`.
+- Cankao Xiaoxi p. 1: Bangka council chairman (by Jan. 3): `cal.1960-01-03.indonesia`.
+- Cankao Xiaoxi p. 2: Nasser accepts Kallas's resignation (Jan. 3): `cal.1960-01-03.middle-east-syria`.
+- Cankao Xiaoxi p. 2: Nehru at Bombay (Jan. 3): `cal.1960-01-03.south-asia`.
+- Cankao Xiaoxi p. 2: Iraq refuses the Baath legal standing (Jan. 4): `cal.1960-01-04.middle-east`.
+- Cankao Xiaoxi p. 2: Menon on Khrushchev and Nehru (Jan. 4): `cal.1960-01-04.soviet-union-2`.
+- Cankao Xiaoxi p. 2: Kandahar quiet (by Jan. 4): `cal.1960-01-04.south-asia-4`.
+- Cankao Xiaoxi p. 2: Iran's white paper (Jan. 3): `cal.1960-01-03.middle-east-2`.
+- Cankao Xiaoxi p. 2: Nasution on the rebels (Jan. 2): `cal.1960-01-02.indonesia`.
+- Cankao Xiaoxi p. 2: Diệm's visit announced (Jan. 4): `cal.1960-01-04.vietnam-saigon`.
+- Cankao Xiaoxi p. 2: *China Post* on an Asian summit (Jan. 4): `cal.1960-01-04.vietnam-saigon-2`.
+- Cankao Xiaoxi p. 2: *Sunday Times* on aid terms (Jan. 3): `cal.1960-01-03.foreign-aid`.
+- Cankao Xiaoxi p. 3: Fujiyama's planned visit (Jan. 2): `cal.1960-01-02.japan-2`.
+- Cankao Xiaoxi p. 3: Indian aircraft crash (Jan. 3): `cal.1960-01-03.south-asia-2`.
+- Cankao Xiaoxi p. 3: Shoaib's planned U.S. visit (Jan. 2): `cal.1960-01-02.foreign-aid`.
+- Cankao Xiaoxi p. 3: U.S. population estimate (Jan. 1): `cal.1960-01-01.economy`.
+- Cankao Xiaoxi p. 3: new franc quotations (Jan. 4): `cal.1960-01-04.economy-franc`.
+- Cankao Xiaoxi p. 3: Hull in India (by Jan. 6): `cal.1960-01-06.south-asia-5`.
+- Cankao Xiaoxi p. 3: Dillon's interview (Jan. 4): `cal.1960-01-04.foreign-aid`.
+- Cankao Xiaoxi p. 3: Baghdad parade committee (Jan. 4): `cal.1960-01-04.middle-east-2`.
+- Cankao Xiaoxi p. 3: Mansfield's statement (Jan. 3): `cal.1960-01-03.congress`.
+- Cankao Xiaoxi p. 3: Brucker at Rangoon (Jan. 3): `cal.1960-01-03.defense`.
+- Cankao Xiaoxi p. 3: Brucker at Bangkok (Jan. 4): `cal.1960-01-04.defense-2`.
+- Cankao Xiaoxi p. 3: Moscow's New Year (Jan. 1): `cal.1960-01-01.soviet-union`.
+- Cankao Xiaoxi p. 3: Ahidjo's press conference (Jan. 4): `cal.1960-01-04.africa-4`.
+- Cankao Xiaoxi p. 3: Bonn spokesman on anti-Jewish incidents (Jan. 2): `cal.1960-01-02.europe-and-the-alliance-federal-republic`.
+- Cankao Xiaoxi p. 3: *Sunday Pictorial*'s charge (Jan. 3): `cal.1960-01-03.jewish-diaspora`.
+- Cankao Xiaoxi p. 3: anti-Jewish acts spread (by Jan. 3): `cal.1960-01-03.jewish-diaspora-2`.
+- Cankao Xiaoxi p. 4: Soviet lead in peaceful explosions (Jan. 2): `cal.1960-01-02.testing`.
+- Cankao Xiaoxi p. 4: Hoover on obscene books (Jan. 1): `cal.1960-01-01.crime-and-hijacking`.
+
+Still out, with the ground (events of Dec. 31 or earlier, or sport):
+
+- Renmin Ribao p. 1: the kitchen-equipment reports of Tunchang county (Nov. 1959) and Zhenning county (to Dec. 10); p. 2: the Tianjin derrick (early Dec. 1959); p. 4: the Tibetan tractor driver's sketch (1958–59 dates); p. 4: the ice-sports meet's opening on Jan. 5 (a sport with no trace in politics, R18); p. 5: the Secretariat's call of Oct. 1959 and the party's history to 1959 (history before the span); p. 6: the Soviet letter of Dec. 30 and the Oman statement of Dec. 31.
+- Cankao Xiaoxi p. 1: the *Political Review* (Dec. 26), the closing of the British firm at Shanghai (Dec. 28), Cuba's sugar sale (Dec. 31), Radford at Taipei (Dec. 25–26), Yoshida at Taipei (Dec. 28–29); p. 2: the Beirut press and the first Baath resignations (Dec. 31), the UPI review of 1959 (Dec. 31), the Burmese report of a new Nationalist base (Dec. 14); p. 3: the Yugoslav population (Dec. 31), the *New York Times* of Dec. 27, the satellite wing (Dec. 20–22), AP's review of the 1950s (Dec. 27), the Cologne synagogue (Dec. 24, in the first patch's variant); p. 4: the medical, science and film reports and the acupuncture article (Oct.–Dec. 1959), Thayer's address (Dec. 29).
+
+Doubtful:
+
+- The Hanoi rally is three entries (the rally, Hồ Chí Minh's speech, Trường Chinh's report) because the page gives each its own act; the order is the page's (the speech, the report, the telegrams), and the page puts the rally in the evening of Jan. 5, Hanoi time.
+- Items with no day of their own are dated by the dateline's day ("By Jan. 5", "By Jan. 4", "By Jan. 3"), each with "Check: the day" where the page leaves it open; the Hull item (Cankao p. 3) is printed "the 8th" and is dated "By Jan. 6".
+- Plans (Fujiyama's August visit, Shoaib's February visit, Menon's departure, Rau's tour) are entries of the day they were announced; the visits themselves are the later readers'.
+- The entry for Jan. 3 on Nasser and Kallas carries a place of Cairo and an evening band from the page's "tonight" (Reuters, Cairo, Jan. 3).
+- Names with no name entry (Thanom Kittikachorn, Swaran Singh, Phoui Sananikone, Lê Thanh Nghị, Hull, Lemena and others) are tagged `ok:name-untagged` or left out of "Names:".
+- Entries of the first patch are not linked from these (a link to a pending entry fails the check); the merger can add the "See" lines.
