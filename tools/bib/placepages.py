@@ -20,7 +20,10 @@ STYLE
     a nation's: those that took place there (a `place:` key whose gazetteer row is `in` the nation, or has a State's
     `st` for the United States) and those that concern it (the visibility register's address, vis.address: the
     polities of the entry's name, place, State, city, province and `polity:` tags; where its tags give none, its
-    threads'). Each line marked which in its rubric, before the threads: "In Laos", "About Laos" (MARK).
+    threads', but only where it has no place of its own; and the nations of the places its line names). The owner,
+    Nov. 28, 2026, of a Polish trial listed under the United States, France, Germany and the United Kingdom: "What's
+    going on with the places line here?" (owner-rulings 101). Each line marked which in its rubric, before the
+    threads: "In Laos", "About Laos" (MARK).
     a State's: those that took place in it (a `place:` row whose `st` is the State's) and those tagged for it: its
     `state:` tag (its postal code, or its gazetteer key), or the `city:` or `place:` tag of a place in it.
     a province's: those that took place in it (a `place:` key the map of China puts in the province: cnmap.placed's
@@ -331,9 +334,16 @@ def where(series, lst, e):
         if str(r.get("st") or "").upper() in codes:
             tagged["state"].add(str(r["st"]).upper())
     tagged["city"] |= named
+    named_nations = set()                                        # the nations of the places the line names
+    for k in named:
+        r = places.get(k)
+        if r is not None:
+            named_nations |= set(_row_polities(r))
     date = vis.iso(e.get("date")) or "1960-01-01"
-    addr = vis.address(lst, e, None, date)[0]
-    tagged["nation"] = {q for p in addr if not vis.is_org(p) for q in _fold(p)}
+    addr, _, _, basis = vis.address(lst, e, None, date)
+    if basis == "thread" and (there["nation"] or named_nations):
+        addr = []                       # a place of its own says where it is; its threads' nations do not (STYLE 2)
+    tagged["nation"] = {q for p in addr if not vis.is_org(p) for q in _fold(p)} | named_nations
     return {"there": there, "tagged": tagged, "named": named}
 
 
