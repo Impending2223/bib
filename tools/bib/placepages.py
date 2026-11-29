@@ -143,6 +143,7 @@ def nations():
 LINE_NAME = {                           # the "Places:" line's short names (the owner, Nov. 27, 2026), pages keeping theirs
     ("nation", "rvn"): "South Vietnam", ("nation", "drv"): "North Vietnam",
     ("nation", "rok"): "South Korea", ("nation", "dprk"): "North Korea",
+    ("nation", "de"): "West Germany", ("nation", "ddr"): "East Germany",   # the owner, Nov. 28, 2026: "Shouldn't its short title be West Germany?"
     ("city", "washington"): "D.C.",
 }
 
