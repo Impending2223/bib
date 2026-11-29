@@ -705,16 +705,18 @@ entries:
   - id: cal.1962-05-04.china-leadership
     when: May 4
     date: '1962-05-04'
+    time: 1962-05-04T02:00Z
     thread: china-retreat-1962
     also: [china-zhou]
-    c: Zhou Enlai at the Central Streamlining Group's meeting.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 476 (May 4, 1962); [[w.yang-shangkun-riji]], II, 156–157 (May 4, 1962; 10 a.m. to 2 p.m., at Zhou''s; by Yang''s notes: the Central-South to cut a fifth of the national figure; factories closed or halted, those laid off on 70 percent of their wages; 10.54 to 10.70 million to go, by sector). Made public: 1997. Names: Zhou Enlai.'
+    c: 'Zhou Enlai at the Central Streamlining Group''s meeting.{1} By Yang''s notes: the Central-South to cut a fifth of the national figure; factories closed or halted, those laid off on 70 percent of their wages, their grain ration a little above town residents''; 10.54 to 10.70 million to go, among them 5 million from industry, 2 to 2.3 million from construction, 0.9 to 1.2 million from state offices.{2}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 476 (May 4, 1962); [[w.yang-shangkun-riji]], II, 156–157 (May 4, 1962; 10 a.m. to 2 p.m., at Zhou''s; by Yang''s notes: the Central-South to cut a fifth of the national figure; factories closed or halted, those laid off on 70 percent of their wages; 10.54 to 10.70 million to go, by sector); [[w.yang-shangkun-riji]], II, 156–157. Made public: 1997. Names: Zhou Enlai.'
     src:
-      c: 078f8775
+      c: a3b2e746
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 476: ?'
-        - 'w.yang-shangkun-riji II, 156–157: 1'
+        - 'w.yang-shangkun-riji II, 156–157: 1, 2'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    time_zone: Asia/Shanghai
   - id: cal.1962-05-04.china-leadership-2
     when: May 4
     date: '1962-05-04'
@@ -833,16 +835,20 @@ entries:
   - id: cal.1962-05-05.china-leadership
     when: May 5
     date: '1962-05-05'
+    time: 1962-05-05T07:30Z
     place: peking
     thread: china-zhou
     also: [china-economy]
-    c: Zhou Enlai at the Secretariat, which hears Gu Mu and the regional economic commission directors.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 476 (May 5, 1962); [[w.yang-shangkun-riji]], II, 158 (May 5, 1962; 3:30 to 7 p.m., Liu Shaoqi''s meeting at the Xilou: Gu Mu on the regional economic commission directors'' meeting; its outline and the paper on materials control to go to the work conference; note 1: Gu Mu); [[w.deng-xiaoping-nianpu-1904]], III, 1703 (May 5, 1962; afternoon; Deng at the meeting hearing Gu Mu on the regional economic commission directors'' meeting); [[w.peng-zhen-nianpu-1902]], IV, 194 (May 5, 1962, afternoon; Peng Zhen at the meeting hearing Gu Mu on the regional economic commission directors'' meeting; his outline and the views on materials management to be printed for the coming work conference). Made public: 1997. Check: the chronology says only that he attends; the hearing is from his letter of May 3. Check: the Deng nianpu (III, 1703) calls the meeting of May 5, 1962, an enlarged Politburo, Liu Shaoqi presiding. Names: Zhou Enlai, Gu Mu.'
+    c: 'Zhou Enlai at the Secretariat, which hears Gu Mu and the regional economic commission directors.{1} By Yang''s diary, Liu Shaoqi''s meeting at the Xilou 西楼: Gu Mu reports on the regional economic commission directors'' meeting; his outline and the views on materials management to be printed for the work conference.{2}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 476 (May 5, 1962); [[w.yang-shangkun-riji]], II, 158 (May 5, 1962; 3:30 to 7 p.m., Liu Shaoqi''s meeting at the Xilou: Gu Mu on the regional economic commission directors'' meeting; its outline and the paper on materials control to go to the work conference; note 1: Gu Mu); [[w.deng-xiaoping-nianpu-1904]], III, 1703 (May 5, 1962; afternoon; Deng at the meeting hearing Gu Mu on the regional economic commission directors'' meeting); [[w.peng-zhen-nianpu-1902]], IV, 194 (May 5, 1962, afternoon; Peng Zhen at the meeting hearing Gu Mu on the regional economic commission directors'' meeting; his outline and the views on materials management to be printed for the coming work conference); [[w.yang-shangkun-riji]], II, 158. Made public: 1997. Check: the chronology says only that he attends; the hearing is from his letter of May 3. Check: the Deng nianpu (III, 1703) calls the meeting of May 5, 1962, an enlarged Politburo, Liu Shaoqi presiding. Names: Zhou Enlai, Gu Mu, Liu Shaoqi.'
+    src:
+      c: 7d30b007
+      rows:
+        - 'w.zhou-enlai-nianpu-1949 II, 476: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1703: ?'
+        - 'w.peng-zhen-nianpu-1902 IV, 194: ?'
+        - 'w.yang-shangkun-riji II, 158: 2'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:gu-mu, name:liu-shaoqi, name:peng-zhen]
-    time_range:
-      - 1962-05-05T04:00Z
-      - 1962-05-05T10:00Z
-    time_band: afternoon
     time_zone: Asia/Shanghai
     variants:
       - unit: '1'
@@ -1364,14 +1370,15 @@ entries:
     when: May 8–10
     date: '1962-05-08'
     thread: china-retreat-1962
-    c: Work conference discussion groups welcome the small group's report for its frankness; they say the Seven Thousand Cadres Conference failed to give a true picture, that blind optimism and trust to luck persisted, and that half a year was lost; one speaker asks that leaders say clearly why retrenchment is needed.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 207–08; [[w.yang-shangkun-riji]], II, 163–164 (May 8, 1962; 9 a.m. to 12:30 p.m., Yang Shangkun''s group; by his notes: the difficulties and the slowness of farm recovery underrated; private plots to be enlarged, land lent in the stricken areas; cadres to lead the cuts and go down). Made public: abroad, [[w.macfarquhar-origins-of-the-cultural]], III, 207–08 (1997); in China, [[w.shangkun-yang-shangkun-riji-2]], II, 163–164 (2001; marking not seen). Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 63 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.88). To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 63 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.88). Check: the days; the groups'' days are inferred from the conference''s May 7–11.'
+    c: 'Work conference discussion groups welcome the small group''s report for its frankness; they say the Seven Thousand Cadres Conference failed to give a true picture, that blind optimism and trust to luck persisted, and that half a year was lost; one speaker asks that leaders say clearly why retrenchment is needed.{1} In Yang Shangkun''s group, May 8, by his notes: the difficulties, and how hard farm recovery will be, underrated; private plots to be enlarged somewhat, land lent in the stricken areas; cadres to lead the cuts, many sent down to the grassroots; distribution by work in the communes.{2}'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 207–08; [[w.yang-shangkun-riji]], II, 163–164 (May 8, 1962; 9 a.m. to 12:30 p.m., Yang Shangkun''s group; by his notes: the difficulties and the slowness of farm recovery underrated; private plots to be enlarged, land lent in the stricken areas; cadres to lead the cuts and go down); [[w.yang-shangkun-riji]], II, 164. Made public: abroad, [[w.macfarquhar-origins-of-the-cultural]], III, 207–08 (1997); in China, [[w.shangkun-yang-shangkun-riji-2]], II, 163–164 (2001; marking not seen). Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 63 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.88). To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 63 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.88). Check: the days; the groups'' days are inferred from the conference''s May 7–11. Names: Yang Shangkun.'
     src:
-      c: 8b2530a3
+      c: 00d4e6f2
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 207–08: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 208 n.88: all'
+        - 'w.macfarquhar-origins-of-the-cultural III, 207–08: 1'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 208 n.88: 1'
         - 'w.yang-shangkun-riji II, 163–164: ?'
+        - 'w.yang-shangkun-riji II, 164: 2'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun]
   - id: cal.1962-05-08.china
     when: May 8
@@ -1821,17 +1828,19 @@ entries:
   - id: cal.1962-05-10.china-leadership
     when: May 10
     date: '1962-05-10'
+    time: 1962-05-10T01:00Z
     place: peking
     thread: china-retreat-1962
     also: [china-zhou]
-    c: Zhou Enlai at the Central Streamlining Group's meeting.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 477 (May 10, 1962); [[w.yang-shangkun-riji]], II, 165–166 (May 10, 1962; 9 to 11 a.m., at Xihuating; Zhou''s instruction to cut 20 million; by Yang''s notes: workers 10.54 to 10.70 million, town population 20 million, over two years; commune industry cut; the local Party and government to wait a step). Made public: 1997. Names: Zhou Enlai.'
+    c: 'Zhou Enlai at the Central Streamlining Group''s meeting.{1} Zhou instructs a cut of 20 million. By Yang''s notes: staff down by 10.54 to 10.70 million and the town population by 20 million, over two years; commune industry cut; local Party and government to wait a step.{2}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 477 (May 10, 1962); [[w.yang-shangkun-riji]], II, 165–166 (May 10, 1962; 9 to 11 a.m., at Xihuating; Zhou''s instruction to cut 20 million; by Yang''s notes: workers 10.54 to 10.70 million, town population 20 million, over two years; commune industry cut; the local Party and government to wait a step); [[w.yang-shangkun-riji]], II, 165–166. Made public: 1997. Names: Zhou Enlai.'
     src:
-      c: 078f8775
+      c: 09338f53
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 477: ?'
-        - 'w.yang-shangkun-riji II, 165–166: 1'
+        - 'w.yang-shangkun-riji II, 165–166: 1, 2'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    time_zone: Asia/Shanghai
   - id: cal.1962-05-10.china-leadership-2
     when: May 10
     date: '1962-05-10'
@@ -2124,10 +2133,10 @@ entries:
     also: [china-liu]
     follows:
       - cal.1962-05-11.china-leadership-3
-    c: 'Liu Shaoqi to the work conference: every year since the Leap but one has ended with lower targets, the party has been leftist for years and should be rightist for a while;{1} sending the cities'' people to the countryside is harder than the Leap;{2} student riots are to be kept few and small, martial law and cut transport links if they come, and no shooting;{3} the most difficult period is past only in a few areas, not in the cities and industry.{4}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 204–05, 208; [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 555 (May 11, 1962; Liu''s closing talk: how stands the economic situation? a very difficult one, not a great one; the most difficult period has not passed in the cities and in industry; the main danger is still underestimating the difficulties; the town population is to be cut by more than twenty million, and the national economy adjusted at once; the talk is in his Selected Works as "What after all is the present economic situation?"); [[w.yang-shangkun-riji]], II, 171–172 (May 11, 1962; Liu sums up, the conference ends; by Yang''s notes: the targets lowered every year since 1958; the hardest time not past, save in places; trouble to be prepared for, martial law among the means; the heroes of adjustment above those of the Leap). Made public: [[w.shaoqi-liu-shaoqi-xuanji-selected]], xia, 444–47 (1985; marking not seen; a shorter text, without the words on martial law, by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.74). Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 70–71, 72–73 (the fuller text; cited by III, 204 n.70, 205 n.74a). The order: after [[cal.1962-05-11.china-leadership-3]], [[w.yang-shangkun-riji]], II, 169 (Liu sums up last, and the conference ends). To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 72–73 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 204 n.70); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 70–71 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.74a); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 446–47 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.74b); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 444–46, 445 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.89). Names: Liu Shaoqi. Check: the day; the book gives the four Standing Committee members'' speeches as the last day.'
+    c: 'Liu Shaoqi to the work conference: every year since the Leap but one has ended with lower targets, the party has been leftist for years and should be rightist for a while;{1} sending the cities'' people to the countryside is harder than the Leap;{2} student riots are to be kept few and small, martial law and cut transport links if they come, and no shooting;{3} the most difficult period is past only in a few areas, not in the cities and industry.{4} By Yang''s notes, also: the Finance and Economic Group''s report to go out, to the first secretaries of the prefecture and county committees; the cut of 20 million a great decision, the cities to shed a few million more each year after it; the heroes of the adjustment to be prized above those of the Leap.{5}'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 204–05, 208; [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 555 (May 11, 1962; Liu''s closing talk: how stands the economic situation? a very difficult one, not a great one; the most difficult period has not passed in the cities and in industry; the main danger is still underestimating the difficulties; the town population is to be cut by more than twenty million, and the national economy adjusted at once; the talk is in his Selected Works as "What after all is the present economic situation?"); [[w.yang-shangkun-riji]], II, 171–172 (May 11, 1962; Liu sums up, the conference ends; by Yang''s notes: the targets lowered every year since 1958; the hardest time not past, save in places; trouble to be prepared for, martial law among the means; the heroes of adjustment above those of the Leap); [[w.yang-shangkun-riji]], II, 171–172. Made public: [[w.shaoqi-liu-shaoqi-xuanji-selected]], xia, 444–47 (1985; marking not seen; a shorter text, without the words on martial law, by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.74). Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 70–71, 72–73 (the fuller text; cited by III, 204 n.70, 205 n.74a). The order: after [[cal.1962-05-11.china-leadership-3]], [[w.yang-shangkun-riji]], II, 169 (Liu sums up last, and the conference ends). To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 72–73 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 204 n.70); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 70–71 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.74a); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 446–47 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 205 n.74b); [[w.shaoqi-liu-shaoqi-xuanji-selected]], 444–46, 445 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.89). Names: Liu Shaoqi. Check: the day; the book gives the four Standing Committee members'' speeches as the last day.'
     src:
-      c: 9fe67069
+      c: 1c284aee
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 204–05, 208: 1, 2, 3, 4'
         - 'via w.macfarquhar-origins-of-the-cultural III, 204 n.70: 1'
@@ -2135,7 +2144,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 205 n.74b: 2, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 208 n.89: 4'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 555: 2, 4'
-        - 'w.yang-shangkun-riji II, 171–172: 1, 3, 4'
+        - 'w.yang-shangkun-riji II, 171–172: 1, 3, 4, 5'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1962-05-11.china-leadership-3
     when: May 11
@@ -2143,10 +2152,10 @@ entries:
     thread: china-retreat-1962
     follows:
       - cal.1962-05-11.china-leadership
-    c: 'Deng Xiaoping to the work conference: rehabilitation of those hit in 1959–60 is too slow;{1} perhaps 10 million cases need review, 400,000 so far in Henan;{2} he urges the Sichuan method, complete and en masse, with no stain on records.{3} He says those who fear the charge of rightism and hide problems are themselves rightist.{4} Two central tasks: 20 million fewer townspeople, and better work in the production teams.{5}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 207–08; [[w.yang-shangkun-riji]], II, 171 (May 11, 1962; by Yang''s notes: two centers, streamlining and the production team; rehabilitation to go faster; the county committees'' core to be built); [[w.deng-xiaoping-nianpu-1904]], III, 1704–1705 (May 11, 1962; afternoon; Deng''s speech: two central tasks, 20 million fewer townspeople and stronger production teams; rehabilitation below the county, the villages first, in one sweep, caps off, no tails, an admission we were wrong; leading cores of committees, the county above all, the danger lack of confidence; printed in *Deng Xiaoping wenxuan*, vol. 1, as "Ways to overcome the present difficulties"); [[w.yang-jisheng-mubei]], II, 917 n.146 (in his speech of May 11 Deng says that for the places that have rehabilitated, the number is known: 400,000 in Henan, and in fact more; in the whole country perhaps 10 million; the number was cut from his Selected Works); [[w.yang-jisheng-mubei]], II, 1121 n.21 (Deng at the May conference: one package settlement, all hats off); [[w.yang-jisheng-tiandi-fanfu]], I, 63 (Deng: Henan 400,000 and more; the nation perhaps 10 million, those affected tens of millions; the figure struck from the text in *Deng Xiaoping wenxuan*); [[w.deng-xiaoping-nianpu-1904]], III, 1704; [[w.chen-yun-nianpu-xiuding]], III, 133. Made public: [[w.xiaoping-deng-xiaoping-wenxuan-1938]], 300–301 (1989; open by its catalogue record), the speech without the numbers; [[w.macfarquhar-origins-of-the-cultural]], III, 207 (1997), the numbers (10 million cases, 400,000 in Henan). Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 75, the numbers (cited by III, 207 nn.86a, 87a). The order: after [[cal.1962-05-11.china-leadership]], [[w.yang-shangkun-riji]], II, 169 ("由恩来同志报告，小平发言，少奇同志做了总结"). To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 75 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.86a); [[w.xiaoping-deng-xiaoping-wenxuan-1938]], 300 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.86b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 75 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.87a); [[w.xiaoping-deng-xiaoping-wenxuan-1938]], 301 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.87b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 63 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.91); Deng Xiaoping, "Ways to overcome the present difficulties" 《克服当前困难的办法》, this speech, in [[w.xiaoping-deng-xiaoping-wenxuan-1938]] (the nianpu''s vol. 1; cited by [[w.deng-xiaoping-nianpu-1904]], III, 1705). Names: Deng Xiaoping. Check: the day; the book has the four Standing Committee members speak on the last day.'
+    c: 'Deng Xiaoping to the work conference: rehabilitation of those hit in 1959–60 is too slow;{1} perhaps 10 million cases need review, 400,000 so far in Henan;{2} he urges the Sichuan method, complete and en masse, with no stain on records.{3} He says those who fear the charge of rightism and hide problems are themselves rightist.{4} Two central tasks: 20 million fewer townspeople, and better work in the production teams.{5} By Yang''s notes, also: the leading core of the Party committees to be built, chiefly at the county and below: trust the cadres in place, choose on the spot, send people down, a group drawn from the enterprises.{6}'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 207–08; [[w.yang-shangkun-riji]], II, 171 (May 11, 1962; by Yang''s notes: two centers, streamlining and the production team; rehabilitation to go faster; the county committees'' core to be built); [[w.deng-xiaoping-nianpu-1904]], III, 1704–1705 (May 11, 1962; afternoon; Deng''s speech: two central tasks, 20 million fewer townspeople and stronger production teams; rehabilitation below the county, the villages first, in one sweep, caps off, no tails, an admission we were wrong; leading cores of committees, the county above all, the danger lack of confidence; printed in *Deng Xiaoping wenxuan*, vol. 1, as "Ways to overcome the present difficulties"); [[w.yang-jisheng-mubei]], II, 917 n.146 (in his speech of May 11 Deng says that for the places that have rehabilitated, the number is known: 400,000 in Henan, and in fact more; in the whole country perhaps 10 million; the number was cut from his Selected Works); [[w.yang-jisheng-mubei]], II, 1121 n.21 (Deng at the May conference: one package settlement, all hats off); [[w.yang-jisheng-tiandi-fanfu]], I, 63 (Deng: Henan 400,000 and more; the nation perhaps 10 million, those affected tens of millions; the figure struck from the text in *Deng Xiaoping wenxuan*); [[w.deng-xiaoping-nianpu-1904]], III, 1704; [[w.chen-yun-nianpu-xiuding]], III, 133; [[w.yang-shangkun-riji]], II, 171. Made public: [[w.xiaoping-deng-xiaoping-wenxuan-1938]], 300–301 (1989; open by its catalogue record), the speech without the numbers; [[w.macfarquhar-origins-of-the-cultural]], III, 207 (1997), the numbers (10 million cases, 400,000 in Henan). Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 75, the numbers (cited by III, 207 nn.86a, 87a). The order: after [[cal.1962-05-11.china-leadership]], [[w.yang-shangkun-riji]], II, 169 ("由恩来同志报告，小平发言，少奇同志做了总结"). To check: [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 75 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.86a); [[w.xiaoping-deng-xiaoping-wenxuan-1938]], 300 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.86b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 75 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.87a); [[w.xiaoping-deng-xiaoping-wenxuan-1938]], 301 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 207 n.87b); [[w.zhonggong-dangshi-jiaoxue-cankao-n-d]], 63 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 208 n.91); Deng Xiaoping, "Ways to overcome the present difficulties" 《克服当前困难的办法》, this speech, in [[w.xiaoping-deng-xiaoping-wenxuan-1938]] (the nianpu''s vol. 1; cited by [[w.deng-xiaoping-nianpu-1904]], III, 1705). Names: Deng Xiaoping. Check: the day; the book has the four Standing Committee members speak on the last day.'
     src:
-      c: 93a76a5b
+      c: f26d5849
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 207–08: 1, 2, 3, 4'
         - 'via w.macfarquhar-origins-of-the-cultural III, 207 n.86a: 1'
@@ -2154,7 +2163,6 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 207 n.87a: 2, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 207 n.87b: 2, 3'
         - 'via w.macfarquhar-origins-of-the-cultural III, 208 n.91: 4'
-        - 'w.yang-shangkun-riji II, 171: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1704–1705: ?'
         - 'w.yang-jisheng-mubei II, 917 n.146: 2'
         - 'via w.yang-jisheng-mubei II, 917 n.146: 2'
@@ -2163,6 +2171,7 @@ entries:
         - 'w.yang-jisheng-tiandi-fanfu I, 63: ?'
         - 'w.deng-xiaoping-nianpu-1904 III, 1704: 5'
         - 'w.chen-yun-nianpu-xiuding III, 133: 5'
+        - 'w.yang-shangkun-riji II, 171: 1, 6'
     tags: [polity:prc, name:deng-xiaoping, vis:only:prc]
   - id: cal.1962-05-11.china-leadership-4
     when: May 11
@@ -2397,16 +2406,18 @@ entries:
   - id: cal.1962-05-13.china-leadership
     when: May 13
     date: '1962-05-13'
+    time: 1962-05-13T07:00Z
     thread: china-zhou
     also: [china-economy]
-    c: Zhou Enlai at the Central Finance and Economic Group's meeting.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 477 (May 13, 1962); [[w.yang-shangkun-riji]], II, 173 (May 13, 1962; 3 to 7 p.m., Zhou presiding; Yang Shangkun attends). Made public: 1997. Names: Zhou Enlai.'
+    c: Zhou Enlai at the Central Finance and Economic Group's meeting.{1} Zhou presides; Yang Shangkun attends.{2}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 477 (May 13, 1962); [[w.yang-shangkun-riji]], II, 173 (May 13, 1962; 3 to 7 p.m., Zhou presiding; Yang Shangkun attends); [[w.yang-shangkun-riji]], II, 173. Made public: 1997. Names: Zhou Enlai, Yang Shangkun.'
     src:
-      c: 9a076f40
+      c: e043196d
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 477: ?'
-        - 'w.yang-shangkun-riji II, 173: 1'
+        - 'w.yang-shangkun-riji II, 173: 1, 2'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:yang-shangkun]
+    time_zone: Asia/Shanghai
   - id: cal.1962-05-13.china-leadership-2
     when: May 13
     date: '1962-05-13'
@@ -5386,16 +5397,17 @@ entries:
     date: 1962-05
     thread: civil-rights-the-executive
     also: [transition-and-staff]
-    c: 'Wofford resigns from the White House for the Peace Corps in Ethiopia.{1} To the President: "The spirit of your administration and your spirit make me want to go and work on a frontier of my own."{2} Kennedy will not name Louis Martin, as Wofford, King and Wilkins ask;{3} he abolishes the post and gives the duties to Lee White of Sorensen''s staff.{4}'
-    n: '[[w.branch-parting-the-waters]], 586–87; [[w.wofford-of-kennedys-and-kings]], 166–67 (Wofford''s letters of January and March asking leave for the Peace Corps, Louis Martin urged in his place; the President, in April: Lee White to take civil rights; warm letters in May). Check: Wofford gives the words from his letter of March 1962 (167). To check: interviews: Harris Wofford, June 26, 1984 (cited by [[w.branch-parting-the-waters]], 586 n.3); [*New York Times*, May 13, 1962](https://timesmachine.nytimes.com/timesmachine/1962/05/13/issue.html), at 46; Lee White, oral history, JFK Library; interviews: Lee White, Dec. 13, 1983; Burke Marshall, oral history (cited by [[w.branch-parting-the-waters]], 587 nn.1–2). Check: the day. Names: Wofford, Kennedy, Martin Luther King, Wilkins, Lee White.'
+    c: 'Wofford resigns from the White House for the Peace Corps in Ethiopia.{1} To the President: "The spirit of your administration and your spirit make me want to go and work on a frontier of my own."{2} Kennedy will not name Louis Martin, as Wofford, King and Wilkins ask;{3} he abolishes the post and gives the duties to Lee White of Sorensen''s staff.{4} Wofford and Kennedy exchange warm letters; Wofford: confident Kennedy will "continue to make history in civil rights."{5}'
+    n: '[[w.branch-parting-the-waters]], 586–87; [[w.wofford-of-kennedys-and-kings]], 166–67 (Wofford''s letters of January and March asking leave for the Peace Corps, Louis Martin urged in his place; the President, in April: Lee White to take civil rights; warm letters in May); [[w.wofford-of-kennedys-and-kings]], 167. Check: Wofford gives the words from his letter of March 1962 (167). To check: interviews: Harris Wofford, June 26, 1984 (cited by [[w.branch-parting-the-waters]], 586 n.3); [*New York Times*, May 13, 1962](https://timesmachine.nytimes.com/timesmachine/1962/05/13/issue.html), at 46; Lee White, oral history, JFK Library; interviews: Lee White, Dec. 13, 1983; Burke Marshall, oral history (cited by [[w.branch-parting-the-waters]], 587 nn.1–2). Check: the day. Names: Wofford, Kennedy, Martin Luther King, Wilkins, Lee White.'
     src:
-      c: 74672b74
+      c: 727d0dc7
       rows:
         - 'w.branch-parting-the-waters 586–87: 1, 2, 3, 4'
         - 'via w.branch-parting-the-waters 586 n.3b: 1'
         - 'via w.branch-parting-the-waters 587 n.1c: 1, 2'
         - 'via w.branch-parting-the-waters 587 n.2a: 3'
         - 'w.wofford-of-kennedys-and-kings 166–67: 1, 2, 3'
+        - 'w.wofford-of-kennedys-and-kings 167: 5'
     tags: [name:wofford-harris, name:kennedy-john-f, name:king-martin-luther-jr, name:wilkins-roy, name:white-lee-c]
   - id: cal.1962-05-31.king
     when: May 31
@@ -5836,15 +5848,15 @@ entries:
     date: 1962-05
     place: shanghai
     thread: china-leadership
-    c: Shanghai. Tian Jiaying shows his report to Chen Yun, who is there too. Chen, who had disagreed with Tian at the Guangzhou conference, is very supportive.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 265; [[w.jian-zhou-enlai]], 466 (Tian reports to Mao, Liu and Chen Yun; Liu and Chen excited, Mao indifferent); [[w.chen-yun-nianpu-xiuding]], III, 132 (during his rest at Shanghai, Apr. 18–June 23, Chen Yun receives Tian Jiaying''s report on the villages of Shaoshan 韶山 and elsewhere in Hunan, with the cadres'' and the people''s call for fixing output by household and dividing the fields to households, and praises its "clear-cut views"). Made public: 1989. To check: [[w.bian-mao-zedong-he-tade]], 64–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 265 n.17); [[w.bian-mao-zedong-he-tade-1996]], 90–91 (cited by [[w.jian-zhou-enlai]], 466 n.2a); [[w.deng-liqun-guoshi-jiangtan]], VI, 364 (cited by [[w.jian-zhou-enlai]], 466 n.2b); [[w.chen-yun-nianpu-1905]], III, 118 (cited by [[w.jian-zhou-enlai]], 466 n.2c). See [[cal.1962-05.china-leadership-6]]. Names: Chen Yun, Tian Jiaying. Check: the day; the book gives none.'
+    c: Shanghai. Tian Jiaying shows his report to Chen Yun, who is there too. Chen, who had disagreed with Tian at the Guangzhou conference, is very supportive.{1} The report, on Shaoshan 韶山 and other villages of Hunan 湖南, gives the grassroots cadres' and the masses' call to fix output by household and divide the fields to households. Chen calls its views clear-cut.{2}
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 265; [[w.jian-zhou-enlai]], 466 (Tian reports to Mao, Liu and Chen Yun; Liu and Chen excited, Mao indifferent); [[w.chen-yun-nianpu-xiuding]], III, 132 (during his rest at Shanghai, Apr. 18–June 23, Chen Yun receives Tian Jiaying''s report on the villages of Shaoshan 韶山 and elsewhere in Hunan, with the cadres'' and the people''s call for fixing output by household and dividing the fields to households, and praises its "clear-cut views"); [[w.chen-yun-nianpu-xiuding]], III, 132. Made public: 1989. To check: [[w.bian-mao-zedong-he-tade]], 64–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 265 n.17); [[w.bian-mao-zedong-he-tade-1996]], 90–91 (cited by [[w.jian-zhou-enlai]], 466 n.2a); [[w.deng-liqun-guoshi-jiangtan]], VI, 364 (cited by [[w.jian-zhou-enlai]], 466 n.2b); [[w.chen-yun-nianpu-1905]], III, 118 (cited by [[w.jian-zhou-enlai]], 466 n.2c). See [[cal.1962-05.china-leadership-6]]. Names: Chen Yun, Tian Jiaying. Check: the day; the book gives none.'
     src:
-      c: c078b9c7
+      c: 5944f0e6
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 265: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 265 n.17: all'
+        - 'w.macfarquhar-origins-of-the-cultural III, 265: 1'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 265 n.17: 1'
         - 'w.jian-zhou-enlai 466: ?'
-        - 'w.chen-yun-nianpu-xiuding III, 132: ?'
+        - 'w.chen-yun-nianpu-xiuding III, 132: 2'
     tags: [polity:prc, vis:only:prc, name:chen-yun, name:tian-jiaying, name:mao-zedong]
   - id: cal.1962-05.south-asia
     when: May
