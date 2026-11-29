@@ -11,19 +11,14 @@ Auditor: Claude (Opus). The patch: `inbox/2026-11-29-sequence-h06.yaml`, correct
 
 ## The counts
 
-- The reader wrote 145 links. I kept 115 as written, corrected the basis of 23, struck 7 and added 1. The patch now holds 139 links.
-- 116 rest on the printed order alone (5 of them on the order within one item), 18 on the parts of the day the page gives, and 5 on the item's own words.
+- The reader wrote 145 links. I kept 119 as written, corrected the basis of 23, struck 3 and added 1. The patch now holds 143 links.
+- 120 rest on the printed order alone (5 of them on the order within one item), 18 on the parts of the day the page gives, and 5 on the item's own words.
 
 ## Struck
 
 - Dec. 31, 1964 (pp. 1076–77): `-3` after `-9`. `-3` holds two cables: the reply to Xuân Thủy, printed first in the day, and the cable to Souphanouvong, printed after the cable to Roa (`-9`). The entry's acts stand on both sides of `-9`, so neither order holds for the entry as a whole. The entry wants splitting (R25b).
 - Mar. 28, 1966 (p. 1140): `-5` (Liu Shaoqi receives the embassy staff) after `-4`. `-4` holds the Islamabad visit, printed before `-5`, and the afternoon flight to Lahore, printed after it. The same straddle. `-6` keeps its links after `-4` and `-5`.
 - Sept. 5, 1965 (p. 1118): `china-leadership` (the morning arrival at Damascus) after `-7` (Naji Talib's reply). The reply stands inside the item of Chen Yi's cable over Iraq, as a note that Talib answered "the same day". It names no hour and is a retelling, not a step in the day (ruling 97's exception). The arrival keeps its tree link after the cable (`-6`), and `-7` keeps its link after `-6`.
-- Four links on a superior's reception printed first (ruling 56, reading 6, which the brief names as governing). The volume prints Mao's reception first even when it came later (Aug. 5, 1968, p. 1206), and on each of these days nothing but the print orders the pair:
-  - Sept. 30, 1965 (p. 1125): `-5` (Zhou receives the Pakistani delegation, 9:15 a.m.) after `-17` (Mao and Liu receive the same delegation, morning). This is the same pattern as Aug. 5, 1968.
-  - Feb. 15, 1967 (p. 1186): `-3` (the Mauritanian farewell banquet) after Mao's reception (`china-leadership`). This is the pattern of Feb. 19, 1968, where the audit of group h wrote no link.
-  - Aug. 31, 1964 (p. 1046): `-4` (Chen Yi's evening banquet for the scientists) after Liu Shaoqi's evening reception of the presidium (`china-leadership`).
-  - Dec. 21, 1967 (p. 1197, printed under Nov. 21): `-4` (the evening of arts) after Zhou's reception of Ahmad's delegation (`china-leadership`), which heads the day with no part of the day.
 
 ## Added
 
@@ -37,11 +32,17 @@ Auditor: Claude (Opus). The patch: `inbox/2026-11-29-sequence-h06.yaml`, correct
 
 ## The reader's other links, checked
 
-- Each of the other 115 links stands on the page as the reader read it: the later entry is printed after the earlier, nothing on the page or in the entries' times goes against it, and the earlier is the item directly before it or the reader said why another was skipped (Apr. 9, 1965, Ke Qingshi's death after the morning visit, not after the banquet; Apr. 17, 1965, `-8` after `-2`, the talks `-3` being out of the chain).
+- Each of the other 119 links stands on the page as the reader read it: the later entry is printed after the earlier, nothing on the page or in the entries' times goes against it, and the earlier is the item directly before it or the reader said why another was skipped (Apr. 9, 1965, Ke Qingshi's death after the morning visit, not after the banquet; Apr. 17, 1965, `-8` after `-2`, the talks `-3` being out of the chain).
 - The five links on the order within an item agree with the page: Nov. 1, 1964 (one item names the luncheon, the reception and the gala in that order); July 5, 1965 (the inspection, then the poems, 并作); Apr. 4, 1966 (the arrival, then the Prime Minister's call); Aug. 31, 1967 (Zhou's rebuke, then the power back with the Center).
 - The three on the item's own words agree: Feb. 13, 1965 (会前, before the meeting); Aug. 30, 1965 (之后, afterwards); Sept. 5, 1965, `-7` after `-6` (Talib's reply to the cable).
 
 ## Kept, with a remark
+
+- Four links where a superior's reception is printed first. A first draft of this audit struck them on ruling 56, reading 6. The coordinator pointed to the owner's ruling of Nov. 25, 2026 (ruling 56, the afternoon): "Keep the presumption ... for chronologies that put the day's chief item first", defeasible only by evidence on the pair itself. I looked again for such evidence on each pair and found none, so all four are restored as the reader wrote them:
+  - Sept. 30, 1965 (p. 1125): `-5` (Zhou receives the Pakistani delegation, 9:15 a.m.) after `-17` (Mao and Liu receive it, morning). Both are in the morning, and Mao's reception has no hour.
+  - Feb. 15, 1967 (p. 1186): `-3` (the farewell banquet) after Mao's reception. The page gives Mao's reception in the afternoon and the Mao source gives 6:30 p.m. Neither goes against the order: the banquet has no hour, and either hour leaves it after the reception.
+  - Aug. 31, 1964 (p. 1046): `-4` (Chen Yi's banquet) after Liu Shaoqi's reception. Both are in the evening, and neither has an hour.
+  - Dec. 21, 1967 (p. 1197): `-4` (the evening of arts) after Zhou's reception, which has no part of the day.
 
 - Aug. 30, 1965 (p. 1117): `-10` (Bitat's afternoon cable) after `-9` (the poem written after the afternoon banquet). The poem's hour is not given; the link rests on the printed order alone.
 - Mar. 7, 1965 (p. 1089): `china-leadership` is a span, Mar. 7–9. The link puts it after the communiqué signed that day; its first act, the morning flight to Hangzhou, is printed after the signing under the single day's heading.
@@ -54,7 +55,7 @@ Auditor: Claude (Opus). The patch: `inbox/2026-11-29-sequence-h06.yaml`, correct
 
 - Agreed: Oct. 4, 1964 (`-9` and `-6`: the Zhou volume's chain the other way); Oct. 18, 1964 (the dashiji the other way); Dec. 20, 1964 and Feb. 16, 1967 (headings of two dates); Feb. 5, Apr. 17 and July 23, 1965 (another volume the other way); Sept. 13, 1965 (the 8 a.m. rally named after the visits in one item, the item's hour against its order); Nov. 6, 1965 (the Huaihai tower printed under Oct. 1, p. 1126); Aug. 7, 1967 (Wang Li's evening talk printed before Zhou's noon visit); Mar. 22, 1968 (the Center's order under "March"); Dec. 19, 1967 and June 18, 1968 (another volume the other way; on June 18 the page prints the 9:15 p.m. talks before Zhou's banquet).
 - Oct. 4, 1964, `-9` against `-14`: the page prints the journalists' party first, but on this day the two volumes disagree about `-9`, so I wrote no link.
-- Now left by this audit: Dec. 31, 1964 (`-3` against `-9`); Mar. 28, 1966 (`-5` against `-4`); Sept. 5, 1965 (`-7` against the day's items after the cable); and the four pairs of reading 6 above.
+- Now left by this audit: Dec. 31, 1964 (`-3` against `-9`); Mar. 28, 1966 (`-5` against `-4`); Sept. 5, 1965 (`-7` against the day's items after the cable).
 
 ## Entries the page shows wrong (not changed)
 
@@ -66,5 +67,4 @@ Auditor: Claude (Opus). The patch: `inbox/2026-11-29-sequence-h06.yaml`, correct
 
 ## For the owner
 
-- Reading 6 of ruling 56 was applied to four links, as the brief directs. The owner's ruling of Nov. 25 ("Keep the presumption ... for chronologies that put the day's chief item first") may mean the presumption holds on these pairs too. If so, they go back by rule: `cal.1964-08-31.china-leadership-4` after `cal.1964-08-31.china-leadership`; `cal.1965-09-30.china-leadership-5` after `cal.1965-09-30.china-leadership-17`; `cal.1967-02-15.china-leadership-3` after `cal.1967-02-15.china-leadership`; `cal.1967-12-21.china-leadership-4` after `cal.1967-12-21.china-leadership`, each "the printed order alone ([[w.chen-yi-nianpu]], page, its order on the page)". I applied it to Liu's and Zhou's receptions as well as Mao's, because the reading says "a superior's reception"; the volume's proven habit is shown for Mao's alone. If the owner limits it to Mao, the Aug. 31, 1964 and Dec. 21, 1967 links go back.
 - Two entries want splitting so their acts can be ordered: `cal.1964-12-31.china-leadership-3` (two cables) and `cal.1966-03-28.china-leadership-4` (Islamabad, then Lahore).
