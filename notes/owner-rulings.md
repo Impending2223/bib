@@ -884,3 +884,9 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Defaults taken: (1) a ministry's document issued to its own system (the Commerce Ministry's draft Hundred Articles, Dec. 25, 1961) counts as "Printed for internal circulation" in its year, as the Party's documents do (rulings 80, 85, 89); (2) a scholar's text mimeographed and "circulated for opinions" (Zhang Tianrong on the Seven Thousand Cadres Conference, May 12, 1981) counts as "Printed for internal circulation"; (3) an act the press reported at the time stays an open act, even where the only printing cited for it is a compilation of those reports printed for internal circulation (Guo Ming, *Xiandai Zhong Yue guanxi ziliao xuanbian*, 1986).
 - Where it applies: the entries of batch v; any R27 work still to be done by script.
 - To overrule: name the kind to move.
+
+## 92. What is done by script, and what keeps its readers (the owner, Nov. 29, 2026)
+
+- The owner's words: "The sequence pass seems valuable, at least in principle, and perhaps also in practice, and hard to do mechanically. The place, time-of-day, transliterated names, and the like should be done by script."
+- Settled: the sequence pass (item 22a, the 56 months unread) keeps its Sonnet readers and Opus audits. The place work (ruling 88 as amended), the time-of-day pass (item 19), the italics of transliterated names (item 4) and work of that kind are done by script, with no readers.
+- Items 22b and 3a: set out for the owner in the session's reply of this hour; no default taken on them yet beyond their place in the queue.
