@@ -32,11 +32,14 @@ STYLE
     form followed by a word that makes it a thing named for him (nametags.NAMED_FOR: "Zhou Enlai Nianpu").
  6. Who it is. A full name points to the keys whose two first words it is; a surname to every key with that first
     word. Of those, the persons on the entry's day and thread: keys the calendar tags on entries of that thread (its
-    `thread` or `also`), the span of those entries' dates taking in the entry's day. Exactly one, and not already
+    `thread` or `also`), the span of those entries' dates taking in the entry's day; where none, coming within a year
+    of it (WINDOW: a thread's first entries, early 1960, would otherwise find no one yet tagged; a bare "Winston" in
+    the sit-ins is the city, and the welfare commissioner is in no sit-ins entry). Exactly one, and not already
     tagged on the entry: the patch adds its `name:` tag (a `names` op with tags alone: the "Names:" line is for the
     persons of `c`, and a reader moving a person into `c` adds him there). A form any of whose keys the entry already
     tags is left. Otherwise the form is listed in names-unmatched-<month>.tsv (id, the form, the keys it points to,
-    why: none on the day and thread, several, or the cited work's own author, a card whose id opens with the surname).
+    why: none on the day and thread, or several). A card's own subject (w.deng-xiaoping-nianpu-1904) does not decide:
+    the column of keys shows it to the reader.
  7. Nothing is merged: the patch goes to patch-check, then to the merge. Run again on a tree that has the tags, the
     script finds nothing to add for them.
 """
@@ -55,9 +58,17 @@ SMALL = set("""a an the of and or in on at to by for from with as is was are wer
 they them him this that these those which who whom not no but than then into over under after before about also
 there here has had have do did""".split())
 WITNESS = re.compile(r"^\s*(?:cited by|citing|quoted by|quoting)\b", re.I)
-WORD = re.compile(r"[⺀-鿿豈-﫿　-〿]+|[\w’'.,-]*\w")
-CJK = re.compile(r"[⺀-鿿豈-﫿]")
+WORD = re.compile("[\u2e80-\u9fff\uf900-\ufaff\u3000-\u303f]+|[\\w\u2019'.,-]*\\w")
+CJK = re.compile("[\u2e80-\u9fff\uf900-\ufaff]")
 ITAL = re.compile(r"\*[^*]+\*")
+BREAK = re.compile(r"[;:\"“”()⟨⟩]")       # a run of marked words ends at these (STYLE 4)
+MONTHS = {"Jan", "Feb", "Mar", "Apr", "May", "June", "July", "Aug", "Sept", "Oct", "Nov", "Dec", "January", "February",
+          "March", "April", "August", "September", "October", "November", "December"}
+# a document's heading at a part's head, its writer and addressee the record's, not the act's: "Lodge to Herter, Feb. 9:"
+HEADING = re.compile(r"^\s*[A-Z][\w.'’ -]{1,40}? to (?:the )?[A-Z][\w.'’ -]{1,40}?(?:, [A-Z][a-z]{2,4}\.? \d{1,2}(?:, \d{4})?)?:")
+NAMED_FOR_BEFORE = re.compile(r"\b(?:named|renamed) (?:for|after) $|\bfor whom $")
+NOT_NAMED = re.compile(r"(?:'s?)? (?:is |are )?not (?:named|mentioned|listed|there|present)\b")
+WINDOW = 1                  # years either side of the entry's day within which a person's thread span must reach (STYLE 6)
 
 
 # --- the parentheticals (STYLE 2, 3) -------------------------------------------------------------------------------
@@ -119,7 +130,8 @@ def mark(p, line):
         w = m.group(0)
         if CJK.search(w):
             state.append(w not in line)
-        elif w.startswith("w.") or not _norm(w):
+        elif w.startswith("w.") or not _norm(w) or w in MONTHS or re.fullmatch(r"19\d\d", w) or \
+                (state and re.fullmatch(r"\d{1,2}", w) and toks[len(state) - 1].group(0) in MONTHS):
             state.append(False)
         elif _norm(w) in SMALL:
             state.append(None)
@@ -127,14 +139,16 @@ def mark(p, line):
             state.append(_norm(w) not in have)
     for i, s in enumerate(state):   # a small word inside a run of lacking words joins it
         if s is None:
-            left = next((x for x in reversed(state[:i]) if x is not None), False)
-            right = next((x for x in state[i + 1:] if x is not None), False)
+            left = state[i - 1] if i and not BREAK.search(p[toks[i - 1].end():toks[i].start()]) else False
+            right = state[i + 1] if i + 1 < len(toks) and not BREAK.search(p[toks[i].end():toks[i + 1].start()]) else False
+            left, right = left is True or left == "join", right is True or right is None
             state[i] = "join" if left is True and right is True else False
     out, last, i = [], 0, 0
     while i < len(toks):
         if state[i] is True:
             j = i
-            while j + 1 < len(toks) and state[j + 1] in (True, "join"):
+            while j + 1 < len(toks) and state[j + 1] in (True, "join") and \
+                    not BREAK.search(p[toks[j].end():toks[j + 1].start()]):
                 j += 1
             while state[j] == "join":
                 j -= 1
@@ -192,30 +206,54 @@ class Index:
                             lo, hi = sp.get(th, r)
                             sp[th] = (min(lo, r[0]), max(hi, r[1]))
 
-    def persons(self, p):
-        """[(form, its keys)] a parenthetical names (STYLE 5), in order, each form once."""
-        bare = ITAL.sub(" ", notesub.QUOTE.sub(" ", p))
-        caps = list(re.finditer(r"\b[A-Z][a-z]+\b", bare))
-        out, used = [], set()
-        for a, b in zip(caps, caps[1:]):
-            f = f"{a.group(0)} {b.group(0)}"
-            if f in self.full and bare[a.start():b.end()] == f and not nametags.NAMED_FOR.match(bare[b.end():]):
-                used |= {a.start(), b.start()}
-                if f not in [x for x, _ in out]:
-                    out.append((f, set(self.full[f])))
-        for m in caps:
-            w = m.group(0)
-            if m.start() in used or w not in self.sur or nametags.NAMED_FOR.match(bare[m.end():]):
-                continue
-            if w not in [x for x, _ in out] and not any(w in x.split() for x, _ in out):
-                out.append((w, set(self.first[w])))
+    def persons(self, p, year=None):
+        """[(form, its keys, why it is left or None)] a parenthetical names (STYLE 5, 6), in order, each form once."""
+        out, forms = [], set()
+        for seg in p.split(";"):
+            seg = HEADING.sub(" ", seg)
+            bare = ITAL.sub(" ", notesub.QUOTE.sub(" ", seg))
+            other = year and any(y != year for y in re.findall(r"\b(19[4-9]\d)\b", bare))
+            caps = list(re.finditer(r"\b[A-Z][a-z]+\b", bare))
+            hits, used = [], set()
+            for a, b in zip(caps, caps[1:]):
+                f = f"{a.group(0)} {b.group(0)}"
+                if f in self.full and bare[a.start():b.end()] == f:
+                    used |= {a.start(), b.start()}
+                    hits.append((f, set(self.full[f]), a.start(), b.end()))
+            for i, m in enumerate(caps):
+                w = m.group(0)
+                if m.start() in used or w not in self.sur:
+                    continue
+                if any(w in h[0].split() for h in hits):
+                    continue
+                nxt = caps[i + 1] if i + 1 < len(caps) else None
+                prv = caps[i - 1] if i else None
+                longer = (nxt is not None and bare[m.end():nxt.start()] == " " and nxt.group(0) not in MONTHS) or \
+                         (prv is not None and bare[prv.end():m.start()] == " " and prv.group(0) not in nametags.TITLES)
+                hits.append((w, set(self.first[w]), m.start(), m.end(), "part of another name" if longer else None))
+            for h in sorted(hits, key=lambda h: h[2]):
+                form, keys, i, j = h[:4]
+                why = h[4] if len(h) > 4 else None
+                if form in forms:
+                    continue
+                forms.add(form)
+                if NAMED_FOR_BEFORE.search(bare[:i]) or nametags.NAMED_FOR.match(bare[j:]):
+                    why = "a thing named for him"
+                elif NOT_NAMED.match(bare[j:]):
+                    why = "the source does not name him"
+                elif other and not why:
+                    why = "in an account of another year"
+                out.append((form, keys, why))
         return out
 
-    def on(self, keys, e):
-        """The keys tagged on the entry's thread over a span taking in its day (STYLE 6)."""
+    def on(self, keys, e, years=WINDOW):
+        """The keys tagged on the entry's thread over a span that takes in its day, or comes within `years` of it
+        (STYLE 6)."""
         r = _range(e.get("date"))
         th = e.get("thread")
         out = set()
+        if r:
+            r = (f"{int(r[0][:4]) - years:04d}{r[0][4:]}", f"{int(r[1][:4]) + years:04d}{r[1][4:]}")
         for k in keys:
             s = self.span.get(k, {}).get(th)
             if r and s and s[0] <= r[1] and r[0] <= s[1]:
@@ -226,27 +264,21 @@ class Index:
 def names_for(index, e):
     """(tags to add, [(form, keys, why)] left) for an entry (STYLE 5, 6)."""
     tags = {str(t) for t in e.get("tags") or []}
+    year = str(e.get("date") or "")[:4] or None
     add, left, seen = [], [], set()
     for head, p, card in parentheticals(e.get("n") or ""):
         if not qualifies(p, 3):
             continue
-        author = card[2:].split("-")[0].capitalize() if card else None
-        for form, keys in index.persons(p):
-            if form in seen:
+        for form, keys, why in index.persons(p, year):
+            if form in seen or any(f"name:{k}" in tags or f"name:{k}" in add for k in keys):
                 continue
             seen.add(form)
-            if any(f"name:{k}" in tags for k in keys):
-                continue
-            if author and form.split()[0] == author or author and form == author:
-                left.append((form, sorted(keys), "the cited work's author"))
-                continue
-            here = index.on(keys, e)
+            here = set() if why else (index.on(keys, e, 0) or index.on(keys, e))
             if len(here) == 1:
-                t = f"name:{next(iter(here))}"
-                if t not in add:
-                    add.append(t)
+                add.append(f"name:{next(iter(here))}")
             else:
-                left.append((form, sorted(keys), "several on the day and thread" if here else "none on the day and thread"))
+                left.append((form, sorted(keys), why or ("several on the day and thread" if here else
+                                                         "none on the day and thread")))
     return add, left
 
 
