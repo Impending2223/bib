@@ -1,0 +1,21 @@
+Tokens by run (from the task notifications), May 1962 (147 rows):
+- A2 reader 1: 170,540 (ran out of room after about 47 rows; Yang diary, Chen Yun, Wofford)
+- A2 p2 (month + May 1-9): 141,999
+- A2 p3 (May 10-17): 138,110 (Chinese rows only)
+- A2 p4 (May 18-31): 145,263
+- A2 g5-g10 (the 96 entries no one reached, by book): pending
+- B2 reader: 173,487 (all 147 rows, one run)
+- B2 audit (no-read): 286,951
+- A2 g7 (chronologies): 130,054
+- A2 g8 (Laos/Vietnam): 189,557
+- A2 g6 (Mao/central): 245,399
+- A2 g9 (US/Cuba 1): 203,197
+- A2 g10 (US 2): 192,915 at its first report; 122,825 at its final notice (the two figures disagree; the notices may not count the same way)
+- A2 g5 (Soviet): 341,567
+- A2 audit-2 (p3, p4, g7): 226,569
+- A2 audit-1 (A2, p2): 284,164
+- A2 audit-4 (g8, g9, g10): not known (its notice was lost in a container restart)
+- A2 audit-3: first run lost in the restart (cost not known); rerun pending
+- A2 audit-3 (restart, g5+g6): 445,152. Its pre-restart run had already edited both patches (8 g5 entries added); that run's cost unknown.
+- Judge 1 (Opus, 40 items): 219,915.
+- Judge 2 (Opus, 40 items): 255,113.
