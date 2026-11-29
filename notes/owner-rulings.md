@@ -901,3 +901,9 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - From `notes/places/script-2026-11-29.md` (the script `tools/places/fromlines.py`, ruling 88 as amended, ruling 93).
 - Defaults taken: the place field takes every place a line opens with, no cap (the tools' two-place cap removed; the dateline still prints the first); a name that is both a city and a State is the State only where the State is tagged and the city is not; a U.S. place's State is written where the place had under 75,000 people by the 2020 census base (1960 not checked); a Chinese county is named "X county"; a name more than one gazetteer place fits gets no row and goes to the owner's list (`notes/places/script-ambiguous-2026-11-29.tsv`, 281 names); an opening name that is a person's (Harriman, Mansfield) is not a place.
 - To overrule: name the case.
+
+## 95. The page-order script's defaults (Nov. 29, 2026)
+
+- From `notes/sequence/page-order-2026-11-29.md` (`tools/sequence/page_order.py`; ruling 93).
+- Defaults taken: (1) the 67 held links (ruling 56, the owner's "Hold the 171 links until they have a second reader") whose order the page's own text confirms go in, the script taken as that second reader; (2) for a pair whose text has no date of its own, a day's heading up to three pages back, with no other heading between, counts ("under the day's heading"); (3) two entries in one item of a chronology get no link, while in a diary the order of the sentences counts; (4) a heading of two dates ("9月29日至10月4日") is not the day's.
+- To overrule: (1) the 67 taken out again until a reader reads them (they are found by their pairs in `inbox/held/2026-11-25-rerule-printed-c-sweep.yaml`); (2) only a heading on the page itself.

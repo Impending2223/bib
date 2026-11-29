@@ -235,5 +235,27 @@ def test_the_texts_date_shown_by_its_heading():
         e["when"] = "Jan. 23"
     links, hand, r = run(es, {("lbj", 59): page})
     assert pairs(links) == {("leadership-2", "leadership")}
+    assert pg.basis(links[0], r.promoted) == ("the diary's order alone ([[w.johnson-white-house-diary]], 59, its order "
+                                              "on the page, under the day's heading)")
     links, hand, r = run(es, {("lbj", 59): page.replace("Thursday, January 23\n", "")})
     assert not links and hand[0].reason == "the text's date not given"
+
+
+def test_a_heading_of_two_dates_closes_the_day():
+    p = pg.build([(300, "9月29日 甲国建交。\n9月29日至10月4日 乙国代表团访华。\n")], "zh")
+    lo, hi = pg.section(p, 9, 29)
+    assert "甲国" in p.s[lo:hi] and "乙国" not in p.s[lo:hi]
+
+
+def test_a_date_opening_a_sentence_ends_the_day():
+    p = pg.build([(300, "8月5日 下午，接见代表团。晚上，观看京剧。8月6绅上午，出席大会。\n")], "zh")
+    lo, hi = pg.section(p, 8, 5)
+    assert "出席大会" not in p.s[lo:hi]
+
+
+def test_pinyin_names():
+    assert pg.split_pinyin("Xuefeng") == ["xue", "feng"]
+    assert pg.split_pinyin("Malile") is None or len(pg.split_pinyin("Malile")) >= 2
+    assert "py:zhou ke" in pg.pinyin_terms("Zhou Enlai with Zhou Ke, Zhao Qing and others.")
+    p = pg.build([(300, "9月22日 与周克、赵青等人谈话。\n")], "zh")
+    assert pg.find_py(p, "py:zhou ke", 0, len(p.s)) == [p.s.index("周克")]

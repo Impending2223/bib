@@ -75,7 +75,9 @@ STYLE
    hand list, marked `held`; one the times or the tree already place is counted.
 7. The op. `follows: {id: B, add: [A], basis: 'the printed order alone ([[w.card]], II, 482, 483)'}`, both pages as
    the two entries cite them, A's first; two works, both, by a semicolon ("([[w.a]], 269, 270; [[w.b]], 800, 801)");
-   a diary, "the diary's order alone (...)". Two entries directly before B on the same basis: one op, both added. A
+   a diary, "the diary's order alone (...)"; a pair of one page that the page's text orders (the second script,
+   tools/sequence/page_order.py, through day()'s hooks), "([[w.card]], II, 482, its order on the page)". Two entries
+   directly before B on the same basis: one op, both added. A
    link is added only where it closes no cycle with the tree's links and the patch's, and puts no entry after one
    that the records' clocks place later.
 8. The hand list: a row a pair, tab-separated: the entry, the entry it might follow (for a pair of one page, the
@@ -740,7 +742,7 @@ def _with_text(o, extra, ids):
                     changed = True
     if any((b, a) in rel for (a, b) in rel):
         return o
-    return {p: True for p in rel}
+    return {p: True for p in sorted(rel)}
 
 
 def _clock_broken(graph, es, later, earlier):

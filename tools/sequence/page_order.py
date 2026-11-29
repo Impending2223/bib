@@ -108,6 +108,7 @@ VOLUMES = {
 KEYS = {v[0]: k for k, v in VOLUMES.items()}
 SETTLE = ("same page", "pages overlap", "the text's date not given")
 MAXSPAN = 3          # the most pages one pair's text may run to
+BACK = 3             # the most pages before a cited page read back for the day's heading (STYLE 3)
 
 # --------------------------------------------------------------------------------------------------------------------
 # STYLE 1-2: the pages and their text
@@ -267,7 +268,9 @@ class Texts:
 CJK = "㐀-䶿一-鿿"
 NOTE_LINE = re.compile(r"^\s*[\[〔【(（{]\s*\d{1,2}\s*[\]〕】)）}]")
 END = "。”！？）)」』\"'：:；;"
-ZH_HEAD = re.compile(r"^[\"“”'‘’\s]*(?:([\dSsOolIZB]{1,2})\s*[月目]\s*)?([\dSsOolIZB]{1,3})\s*[日曰目晶白]")
+ZH_HEAD = re.compile(r"^[\"“”'‘’\s\-—_.,，、*]{0,3}(?:([\dSsOolIZB]{1,2})\s*[月目]\s*)?([\dSsOolIZB]{1,3})\s*[日曰目晶白旦]")
+SPAN = -1            # a heading of two dates ("9月29日至10月4日"): its items are not the day's (STYLE 3)
+LOOSE_DATE = re.compile(r"(?<=[。”！？])[^\w]{0,2}(\d{1,2})月(\d{1,2})[\u4e00-\u9fff]")   # a date opening a sentence
 DIGITISH = str.maketrans("SsOolIZB", "55001128")
 ZH_MARK = re.compile(r"^(?:[会人△▲◆◇○●□■◎※][\s，,”\"、:：]|同日|当日|同月|是日|这天|本日)")
 NOTE_LINE2 = re.compile(r"^\s*\S{0,3}\s*[，,]?\s*[" + "\u3400-\u4dbf\u4e00-\u9fff" + r"·]{2,8}[，,]\s*(?:时任|当时任|曾任|后任|即|指)")
@@ -321,7 +324,8 @@ def build(pages_text, lang):
                 m = ZH_HEAD.match(line)
                 if m and (prev_end or blank):
                     mo = int(m.group(1).translate(DIGITISH)) if m.group(1) else None
-                    heads.append((pos, mo, int(m.group(2).translate(DIGITISH))))
+                    span = re.match(r"\s*(?:至|到|—|－|-|～|~)\s*[\d一二三四五六七八九十]", line[m.end():])
+                    heads.append((pos, mo, SPAN if span else int(m.group(2).translate(DIGITISH))))
                     starts.append(pos)
                 elif prev_end and (blank or ZH_MARK.match(line)):   # a new paragraph, or a mark: a new item
                     starts.append(pos)
@@ -357,7 +361,8 @@ def en_heading(line):
 
 
 def _month_ok(read, month):
-    return read is None or read == month or str(read) in str(month)
+    """A heading's month as read agrees with the entry's: the same, or the OCR's slip ("1" for 11, "55" for 5)."""
+    return read is None or read == month or str(read) in str(month) or (read > 12 and str(month) in str(read))
 
 
 def fix_heads(heads):
@@ -366,6 +371,8 @@ def fix_heads(heads):
     is not known (None)."""
     out = list(heads)
     for i, (pos, mo, d) in enumerate(out):
+        if d == SPAN:
+            continue
         prev = next((h[2] for h in reversed(out[:i]) if h[2] and 1 <= h[2] <= 31), None)
         nxt = next((h[2] for h in out[i + 1:] if 1 <= h[2] <= 31), None)
         if 1 <= d <= 31 and not (prev is not None and nxt is not None and prev <= nxt and not prev <= d <= nxt):
@@ -387,22 +394,35 @@ def section(pg, month, day, need_head=False):
     if not mine:                                 # a heading not read, between the day before and the day after
         for i, h in enumerate(hs):
             if h[2] is None and _month_ok(h[1], month):
-                prev = next((x[2] for x in reversed(hs[:i]) if x[2]), 0)
-                nxt = next((x[2] for x in hs[i + 1:] if x[2]), 32)
+                prev = next((x[2] for x in reversed(hs[:i]) if x[2] and x[2] > 0), 0)
+                nxt = next((x[2] for x in hs[i + 1:] if x[2] and x[2] > 0), 32)
                 if prev < day < nxt:
                     mine.append(h)
         mine = mine[:1] if len(mine) == 1 else []
     if mine:
         start = mine[0][0]
         end = next((h[0] for h in hs if h[0] > start and h[2] != day), len(pg.s))
-        return start, end
-    if need_head or not hs or hs[0][2] is None:
+        return start, _loose_end(pg, start, end, month, day)
+    if need_head or not hs or hs[0][2] in (None, SPAN):
         return None
     first = hs[0]
     later = first[2] > day if first[1] in (None, month) else first[1] > month
     if first[1] is not None and first[1] < month and month - first[1] > 6:   # December to January
         later = True
-    return (0, first[0]) if later else None
+    if not later or _loose_end(pg, 0, first[0], month, day) != first[0]:   # a heading the OCR broke: not sure
+        return None
+    return 0, first[0]
+
+
+def _loose_end(pg, lo, hi, month, day):
+    """Where a date of another day opens a sentence between lo and hi (a heading the OCR did not set on its own line),
+    or hi."""
+    if pg.lang != "zh":
+        return hi
+    for m in LOOSE_DATE.finditer(pg.s, lo, hi):
+        if int(m.group(1)) == month and int(m.group(2)) != day:
+            return m.start()
+    return hi
 
 
 def units(pg, lo, hi, diary):
@@ -481,6 +501,12 @@ VOCAB = {   # common English words of the lines and the characters a chronology 
     r"Li Bozhao": ["伯钊"], r"wedding": ["婚礼", "结婚"], r"funeral|memorial": ["追悼", "灵"], r"dies|died": ["逝世", "病故"],
     r"exhibition": ["展览"], r"factory": ["工厂"], r"university": ["大学"], r"commune": ["公社"],
     r"dinner": ["晚饭", "晚餐"], r"lunch": ["午饭", "午餐"], r"documents": ["文件"],
+    r"econom(?:y|ic|ics)": ["经济"], r"responsible persons|officials": ["负责人"], r"Planning Commission": ["计委"],
+    r"agricultur(?:e|al)|farming": ["农业"], r"industr(?:y|ial)": ["工业"], r"education(?:al)?": ["教育"],
+    r"students": ["学生", "学员"], r"foreign affairs": ["外事"], r"Bandung": ["万隆"], r"Geneva": ["日内瓦"],
+    r"Afro-Asian": ["亚非"], r"Moscow": ["莫斯科"], r"Hanoi": ["河内"], r"Peking|Beijing": ["北京"],
+    r"Shanghai": ["上海"], r"Hangzhou": ["杭州"], r"Guangzhou|Canton": ["广州"], r"Wuhan": ["武汉"],
+    r"Chengdu": ["成都"], r"Tianjin": ["天津"], r"Lushan": ["庐山"], r"Zhengzhou": ["郑州"], r"Changsha": ["长沙"],
 }
 VOCAB_RX = [(re.compile(rf"\b(?:{k})\b", re.I if k[0].islower() else 0), v) for k, v in VOCAB.items()]
 PARTS = {"morning": ["上午"], "noon": ["中午"], "afternoon": ["下午"], "evening": ["晚上"], "night": ["晚上"]}
@@ -538,6 +564,63 @@ def _pieces(run):
         if len(re.findall("[" + CJK + "]", p)) >= 1 and len(p) >= 2:
             out.append(p)
     return out
+
+
+_PY = {}
+
+
+def syllables():
+    """Every pinyin syllable (without tones) of the characters in common use."""
+    if "set" not in _PY:
+        from pypinyin import lazy_pinyin
+        _PY["set"] = {x for x in lazy_pinyin([chr(c) for c in range(0x4E00, 0x9FA6)]) if x.isalpha()}
+    return _PY["set"]
+
+
+def split_pinyin(word):
+    """A romanized word as pinyin syllables ("Xuefeng": ["xue", "feng"]), or None where it is not pinyin."""
+    w = re.sub(r"['’\-]", "", word.lower())
+    if not w.isascii() or not w.isalpha():
+        return None
+    syl, best = syllables(), {0: []}
+    for i in range(1, len(w) + 1):
+        for j in range(max(0, i - 6), i):
+            if j in best and w[j:i] in syl and (i not in best or len(best[j]) + 1 < len(best[i])):
+                best[i] = best[j] + [w[j:i]]
+    return best.get(len(w))
+
+
+ENGLISH = set("""He She It An A I Long Men Run Pan Tang Ban Hang Fang Gang Chang Ming Wan Man Hong Kong Bin Lai Sun
+Sang Song Ding Dong China Chinese Mali Congo Peru Che Laos Jiang Nan Zhong""".split())
+
+
+def pinyin_terms(text):
+    """'py:' terms for the romanized Chinese names of a line (STYLE 4): two or three capitalized words, each pinyin,
+    the first of one or two syllables, two to four syllables in all ("Zhou Ke": py:zhou ke)."""
+    out = set()
+    words = re.findall(r"[A-Za-z'’\-]+", text)
+    for n in (3, 2):
+        for i in range(len(words) - n + 1):
+            ws = words[i:i + n]
+            if not all(w[:1].isupper() for w in ws) or any(w in STOP for w in ws):
+                continue
+            parts = [split_pinyin(w) for w in ws]
+            if not all(parts) or len(parts[0]) > 2:
+                continue
+            flat = [x for q in parts for x in q]
+            if 2 <= len(flat) <= 4 and not all(w in ENGLISH for w in ws):
+                out.add("py:" + " ".join(flat))
+    return out
+
+
+def page_pinyin(pg):
+    """The pinyin of each character of the page's string (None for any other character), computed once a page."""
+    k = id(pg)
+    if _PY.get("pg") is not pg:
+        from pypinyin import lazy_pinyin
+        _PY["pg"], _PY["syl"] = pg, [lazy_pinyin(ch)[0] if re.match("[" + CJK + "]", ch) else None for ch in pg.s]
+    del k
+    return _PY["syl"]
 
 
 def _clean(x):
@@ -618,6 +701,7 @@ def _terms_zh(text, ct, date):
     for m in re.finditer(r"(?<![\d:,.])(\d{2,4})(?![\d:])", re.sub(MONTHS_RX + r" \d{1,2}", "", text)):
         if m.group(1) != date[:4] and not (ct and ct.first - 2 <= int(m.group(1)) <= ct.last + 2):
             out.setdefault(m.group(1), 1)
+    out.update({t: 1 for t in pinyin_terms(text)})
     for rx, zh in VOCAB_RX:
         if rx.search(text):
             for z in zh:
@@ -653,6 +737,13 @@ def _terms_en(text, ct, date):
 
 
 NUMCH = "0-9〇一二三四五六七八九十百千两"
+
+
+def find_py(pg, t, lo, hi):
+    """Where the pinyin term ('py:zhou ke') stands in the page's string between lo and hi: its syllables in a row."""
+    syl, want = page_pinyin(pg), t[3:].split()
+    n = len(want)
+    return [i for i in range(lo, hi - n + 1) if syl[i] == want[0] and syl[i:i + n] == want]
 
 
 def find_all(s, t, lo, hi):
@@ -696,14 +787,19 @@ def locate(pg, lo, hi, terms, diary):
     for i, ts in terms.items():
         hit = []
         for t, tier in ts.items():
-            occ = find_all(pg.s, t, lo, hi)
+            occ = find_py(pg, t, lo, hi) if t.startswith("py:") else find_all(pg.s, t, lo, hi)
             us = {bisect.bisect_right(bounds, p) - 1 for p in occ}
             if len(us) == 1:
                 hit.append((us.pop(), t, tier))
         names = {t for _, t, _ in hit}
         kinds = {t for t in names if not any(t != u and t in u for u in names)}
+        firsts = {}
+        for t in kinds:                         # a name and its pinyin at one place count once
+            occ = find_py(pg, t, lo, hi) if t.startswith("py:") else find_all(pg.s, t, lo, hi)
+            firsts.setdefault(occ[0], t)
+        kinds = set(firsts.values())
         strong = any((n >= 4 or (n >= 3 and tier == 1)) for _, t, tier in hit
-                     for n in [len(re.findall("[" + CJK + "]", t))]) or any(
+                     for n in [len(re.findall("[" + CJK + "]", t)) or (t.count(" ") + 1 if t[:3] == "py:" else 0)]) or any(
             pg.lang == "en" and t.count(" ") >= 2 for _, t, _ in hit)
         if len(kinds) >= 2 or strong:
             out[i] = sorted({u for u, _, _ in hit})
@@ -732,10 +828,14 @@ class Reader:
         self.texts = texts
         self.why = {}
         self.settled = collections.Counter()
+        self.want = set()
+        self.promoted = set()                      # (card, id): a cite dated by the heading on its page (STYLE 6)
 
     def _page(self, card, vol, first, last):
         v = VOLUMES.get((card, vol))
-        if not v or last - first >= MAXSPAN:
+        if not v:
+            return None, "the copy not read"
+        if last - first >= MAXSPAN:
             return None, "no text"
         key, _, lang = v
         got = []
@@ -745,6 +845,32 @@ class Reader:
                 return None, "no text"
             got.append((p, t))
         return build(got, lang), lang
+
+    def _carried(self, card, vol, first, last, month, day):
+        """(page, (from, to)) where the cited pages carry no heading before their first and the last heading on the
+        pages before (BACK at most) is the entry's day (STYLE 3: the day carried over); (None, None) otherwise. A page
+        before that has not been read is asked for (self.want)."""
+        key, _, lang = VOLUMES[(card, vol)]
+        prior = []
+        for q in range(first - 1, max(0, first - 1 - BACK), -1):
+            t = self.texts.page(key, q)
+            if t is None:
+                self.want.add((key, q))
+                return None, None
+            prior.insert(0, (q, t))
+            if build([(q, t)], lang).heads:
+                break
+        else:
+            return None, None
+        cited = [(q, self.texts.page(key, q)) for q in range(first, last + 1)]
+        before, pg = build(prior, lang), build(prior + cited, lang)
+        hs = fix_heads(pg.heads)
+        k = len(before.s)
+        last_before = [h for h in hs if h[0] < k]
+        if not last_before or last_before[-1][2] != day or not _month_ok(last_before[-1][1], month):
+            return None, None
+        end = next((h[0] for h in hs if h[0] >= k), len(pg.s))
+        return pg, (k, end)
 
     def text_order(self, card, got, es, date):
         """{(a, b): True} for the pairs of one page the text orders (STYLE 5)."""
@@ -764,9 +890,12 @@ class Reader:
             pg, lang = self._page(card, vol, first, last)
             if pg is None:
                 for a, b in prs:
-                    self.why[(card, frozenset((a, b)))] = "one page: no text"
+                    self.why[(card, frozenset((a, b)))] = "one page: " + lang
                 continue
             sec = section(pg, mo, dd)
+            if sec is None and not pg.heads:
+                pg2, sec = self._carried(card, vol, first, last, mo, dd)
+                pg = pg2 or pg
             if sec is None:
                 for a, b in prs:
                     self.why[(card, frozenset((a, b)))] = "one page: the day's heading not found"
@@ -798,6 +927,9 @@ class Reader:
         date = str(e["date"])
         sec = section(pg, int(date[5:7]), int(date[8:10]), need_head=True)
         if sec is None:
+            pg2, sec = self._carried(card, ct.vol, ct.first, ct.last, int(date[5:7]), int(date[8:10]))
+            pg = pg2 or pg
+        if sec is None:
             return False
         tf = terms_zh if lang == "zh" else terms_en
         group = {}
@@ -809,6 +941,7 @@ class Reader:
         found = locate(pg, sec[0], sec[1], distinct(group), po.WORKS.get(card) == "diary")
         if e["id"] in found:
             self.settled["dated"] += 1
+            self.promoted.add((card, e["id"]))
             return True
         return False
 
@@ -844,10 +977,12 @@ def sweep(texts_root, hand_in=HAND_IN, patch=PATCH, hand_out=HAND_OUT, stats=Fal
         hand += hs
         counts.update(c)
     hand = [label(h, reader) for h in hand]
+    with open(os.path.join(texts_root, "want.txt"), "w") as f:
+        f.write("".join(f"{k} {q}\n" for k, q in sorted(reader.want)))
     old = old_pairs(os.path.join(ROOT, hand_in))
     kept = [h for h in hand if (frozenset((h.later, h.earlier)), h.card) in old]
     new_rows = [h for h in hand if (frozenset((h.later, h.earlier)), h.card) not in old]
-    all_ops = po.ops(links)
+    all_ops = ops(links, reader.promoted)
     with open(os.path.join(ROOT, patch), "w", encoding="utf-8") as f:
         f.write(render_patch(all_ops))
     with open(os.path.join(ROOT, hand_out), "w", encoding="utf-8") as f:
@@ -859,6 +994,31 @@ def sweep(texts_root, hand_in=HAND_IN, patch=PATCH, hand_out=HAND_OUT, stats=Fal
         print("new rows:", collections.Counter(re.sub(r" \(.*", "", h.reason) for h in new_rows).most_common())
         print("dated:", dict(reader.settled), "counts:", dict(counts))
     return links, kept + new_rows, all_ops, reader
+
+
+def basis(links, promoted):
+    """The op's basis (STYLE 7): the first script's (printed_order.basis), and where a cite takes part by the heading
+    on its page (STYLE 6), its work's pinpoints followed by "under the day's heading"."""
+    b = po.basis(links)
+    for l in links:
+        if (l.card, l.later) in promoted or (l.card, l.earlier) in promoted:
+            vol = l.pa.vol + ", " if l.pa.vol else ""
+            head = f"[[{l.card}]], {vol}"
+            i = b.find(head)
+            j = b.find(")", i) if i >= 0 else -1
+            semi = b.find(";", i) if i >= 0 else -1
+            end = min(x for x in (j, semi) if x >= 0) if j >= 0 or semi >= 0 else -1
+            if end >= 0 and "under the day's heading" not in b[i:end]:
+                b = b[:end] + ", under the day's heading" + b[end:]
+    return b
+
+
+def ops(links, promoted=()):
+    """The patch's ops (printed_order.ops, with basis above)."""
+    by = collections.OrderedDict()
+    for ls in links:
+        by.setdefault((ls[0].later, basis(ls, promoted)), []).append(ls[0].earlier)
+    return [{"id": later, "add": earlier, "basis": b} for (later, b), earlier in by.items()]
 
 
 def label(h, reader):
@@ -920,6 +1080,9 @@ def main(argv=None):
             print(k, len(v), v[0], v[-1])
     elif a.cmd == "ocr":
         pages = needed(os.path.join(ROOT, a.hand)).get(a.key, [])
+        want = os.path.join(a.texts, "want.txt")
+        if os.path.exists(want):               # the pages before, asked for by the sweep (STYLE 3)
+            pages = sorted(set(pages) | {int(q) for k, q in (x.split() for x in open(want) if x.strip()) if k == a.key})
         r = subprocess.run(["pdfinfo", a.pdf], capture_output=True, text=True)
         m = re.search(r"Pages:\s+(\d+)", r.stdout)
         ix = ocr(a.key, a.pdf, a.texts, pages, a.jobs, int(m.group(1)) if m else None)
