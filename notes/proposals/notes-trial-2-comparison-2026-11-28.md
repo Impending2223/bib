@@ -50,6 +50,8 @@ The figures are of the final work, after the audits.
 
 **B's audit listed 14 entries it could not make.** Each needed a page it was not allowed to read. A made most of them: the Krim party, the Carnegie boycott, the May 22 meeting, Harvey and Rosselli, and Wofford's letter.
 
+**B has 17 changes A lacks** (`notes/notes-pass/trial-2/B-not-in-A.tsv`). Most are hours of the day that the notes already held and A's readers passed over: Zhou's of May 6, 20 and 22, the Mongolian Ambassador's call on May 8. The rest are two variants, a Check, and a few small facts such as Zhu De at the May 1 meeting. So reading did not catch everything the notes hold.
+
 **B left the hours its notes did not hold.** Where an hour would need a field set by the page, B's reader left it. Its audit added some from the notes.
 
 ## What the audits found in the readers' work
