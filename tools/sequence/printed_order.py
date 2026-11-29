@@ -269,7 +269,7 @@ BANDS = [
 ]
 CLOCK = re.compile(r"\b(\d{1,2})(?::(\d\d))?\s*([ap])\.m\.")
 CN_CLOCK = re.compile(r"(上午|中午|下午|晚上|晚)?(\d{1,2})[时點点]")
-OTHER_DAY = re.compile(r"\b(?:next|following|previous|day before|day after|that night|of the \d|\d{1,2}(?:st|nd|rd|th)\b)", re.I)
+OTHER_DAY = re.compile(r"\b(?:next|following|previous|day before|day after|of the \d|\d{1,2}(?:st|nd|rd|th)\b)", re.I)
 
 
 def day_parts(text):
@@ -424,7 +424,7 @@ def day(entries, existing, held=()):
                 counts["another day's heading"] += 1
                 continue
             by_card[c][e["id"]] = ct
-    cand, hand, stopped = [], [], set()
+    cand, hand, settled = [], [], set()
     orders = {}                                   # card -> {(a, b): True where a printed before b}
     for c, got in by_card.items():
         ids = sorted(got)
@@ -463,7 +463,7 @@ def day(entries, existing, held=()):
                 reason = "volumes disagree"
             elif reach(existing, b, a):
                 counts["settled already"] += 1
-                stopped.add((b, a))
+                settled.add((b, a))
                 continue
             elif reach(existing, a, b):
                 reason = "an existing link bears on it"
@@ -471,13 +471,12 @@ def day(entries, existing, held=()):
                 reason = "a note bears on it"
             elif times_agree(es[a], es[b]):
                 counts["times already place them"] += 1
-                stopped.add((b, a))
+                settled.add((b, a))
                 continue
             else:
                 cand.append(Link(*row))
                 continue
             hand.append(Hand(b, a, date, c, got[a], got[b], reason, "sweep"))
-            stopped.add((b, a))
         for i, a in enumerate(ids):                # the pairs the pages leave open
             for b in ids[i + 1:]:
                 if (a, b) in o or (b, a) in o:
@@ -512,7 +511,7 @@ def day(entries, existing, held=()):
             hand.remove(prior[0])
             hand.append(prior[0]._replace(source="held"))
             continue
-        if (later, earlier) in stopped or reach(existing, later, earlier):
+        if (later, earlier) in settled or reach(existing, later, earlier):
             counts["held, settled already"] += 1
             continue
         o = orders[c]
@@ -695,7 +694,6 @@ def _stats(links, hand, counts, all_ops):
     print(f"links {len(links)}  ops {len(all_ops)}  hand {len(hand)}")
     print("by month:", dict(sorted(collections.Counter(ls[0].later.split('.')[1][:7] for ls in links).items())))
     print("by work:", collections.Counter(l.card for ls in links for l in ls).most_common())
-    print("held in patch:", sum(1 for ls in links if any(True for _ in ls)) and None)
     print("hand by reason:", collections.Counter(re.sub(r" \(.*", "", h.reason) for h in hand).most_common())
     print("hand by source:", collections.Counter(h.source for h in hand).most_common())
     print("hand held by reason:", collections.Counter(re.sub(r" \(.*", "", h.reason) for h in hand if h.source == "held").most_common())
