@@ -1636,3 +1636,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Nov. 28, 2026, 10:41 p.m. PT.** "Alright. I think we need the reading pass. But put it at the very end of the queue."
 
 **Nov. 28, 2026, 11:12 p.m. PT.** "You know what's going on with the places line here?" (a screenshot: the calendar entry "Canada's three-day Dominion Day holiday, 122 accidental deaths, a record", Canada · Europe and the Alliance, July 1–3 [1960]; its note ends "Places: United States, France, Germany, United Kingdom.")
+
+**Nov. 28, 2026, 11:19 p.m. PT.** "Is that Germany West Germany?  Shouldn't its short title be West Germany?"
