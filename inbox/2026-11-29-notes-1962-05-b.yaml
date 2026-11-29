@@ -1,17 +1,12 @@
 patch: 2026-11-29-notes-1962-05-b
-by: 'Claude (Sonnet), notes pass May 1962, the 17 leads of notes/notes-pass/trial-2/B-not-in-A.tsv read against the pages (Zhou Enlai waijiao huodong dashiji 330-31; Yang Shangkun riji II 156, 172-74; Zhu De nianpu III 1836; Deng nianpu III 1705; Peng Zhen nianpu IV 195-96; Wofford 166-67; Poole 135-36; Anderson 92; each page read as an image or its text); no second reader; to be audited on Opus (notes/notes-pass/1962-05-b.md)'
+by: 'Claude (Sonnet), notes pass May 1962, the 17 leads of notes/notes-pass/trial-2/B-not-in-A.tsv read against the pages (Zhou Enlai waijiao huodong dashiji 330-31; Yang Shangkun riji II 156, 172-74; Zhu De nianpu III 1836; Deng nianpu III 1705; Peng Zhen nianpu IV 195-96; Wofford 166-67; Poole 135-36; Anderson 92; each page read as an image or its text); no second reader; audited on Opus (notes/notes-pass/1962-05-b.md, notes/notes-pass/1962-05-b-audit.md)'
 ops:
 - variant:
     id: cal.1962-05.civil-rights-the-executive-2
     'on': he abolishes the post and gives the duties to Lee White of Sorensen's staff.
     witness: w.wofford-of-kennedys-and-kings
-    reads: in April Kennedy tells Wofford that Lee White will take over the civil rights portfolio when Wofford leaves; no abolition of the post
+    reads: in April Kennedy tells Wofford that Lee White of Sorensen's staff will take over the civil rights portfolio when Wofford leaves
     at: '167'
-- add-words:
-    id: cal.1962-05.laos-2
-    after: end
-    words: They return to Washington May 12.
-    item: '[[w.poole-joint-chiefs-of-staff]], 135'
 - add-words:
     id: cal.1962-05.desegregation-schools
     after: end
@@ -96,3 +91,20 @@ ops:
     after: 'Peking, Xihuating.'
     words: 7:45 p.m.
     item: '[[w.zhou-enlai-waijiao-huodong]], 331'
+- add-words:
+    id: cal.1962-05-22.china-leadership-2
+    after: end
+    words: The Ambassador is 易卜拉欣·扈利.
+    item: '[[w.zhou-enlai-waijiao-huodong]], 331'
+- check:
+    id: cal.1962-05-22.china-leadership-2
+    text: 'Check: the ambassador''s name in Roman letters.'
+- variant:
+    id: cal.1962-05-24.laos
+    'on': 5,000 American troops in Thailand during May.
+    witness: w.poole-joint-chiefs-of-staff
+    reads: by May 22, six of the nine thousand troops ordered to Thailand there
+    at: '136'
+- check:
+    id: cal.1962-05-24.laos
+    text: 'Check: Kaplan has 5,000 American troops arrive in Thailand during May (254); Poole, six of the nine thousand ordered there by May 22 (136).'
