@@ -8,10 +8,10 @@ The script found no name left in italics. The patch holds no edits. The italic-n
 
 ## Counts
 
-The hand-off's 832 was counted on Nov. 25, before the Nov. 28 pass. Today the calendar's lines (`c`) hold 1,077 italic phrases followed by characters with no name dot. In 397 of them the characters stand in a book's marks (《》 or 〈〉). The other 680 are the 832 less the names taken out since, counted a little differently.
+The hand-off's 832 was counted on Nov. 25, before the Nov. 28 pass. Today the calendar's lines (`c`) hold 1,077 italic phrases followed by characters with no name dot. In 397 of them the characters stand in a book's marks (《》 or 〈〉). The other 680 are what the Nov. 28 reader's own count of 865 leaves once its 185 names are out (that count and the 832 were made by two scripts that count a little differently).
 
 - Titles, kept in italics: 1,033.
-- Foreign words for a kind of thing, in lower case, kept in italics: 7 (*ci*, *weiqi*, *go*, *xiangqi*, *longju*, *sanqu*).
+- Foreign words for a kind of thing, in lower case, kept in italics: 7 (*ci* twice, *weiqi*, *go*, *xiangqi*, *longju*, *sanqu*).
 - Ships, kept in italics: 7 (*Yuejin*, *Youyi*, *Guanghua*, *Jiangping*, *Kunlun* twice).
 - Names: 0.
 - Unsettled, sent to the hand list: 30. In 28 the tree gives no evidence either way. In 2 it gives evidence both ways.
@@ -25,7 +25,7 @@ The script reads the line itself first, then the rest of the tree. Each phrase i
 - A word for a work beside the phrase in the same line: 115 titles. The word is a noun or verb such as "film", "editorial", "journal", "prints" or "masthead", or an issue number or date follows the characters.
 - The same characters printed inside 《》 somewhere else in the tree (a note, a card, another list): 60 titles.
 - A calendar note that cites the italic words as a work, with a date, number or year after them: 15 titles.
-- A work's card whose characters or title match: 5 titles (*The East Is Red*, *Daodejing* and the like).
+- A work's card whose characters or title match: 5 titles (*The East Is Red* 东方红, *Yanshan yehua* 燕山夜话, *Beijing wenyi* 北京文艺 and two more).
 - The same words sorted as a title in another line, every such line agreeing: 7 titles and 1 ship.
 - Lower case: 7 terms. A ship's word before the phrase or 号 after it: 6 ships.
 
