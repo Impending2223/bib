@@ -552,3 +552,4 @@ Batch 7 (already in):
 - 10:20 p.m.: all ten A2 readers done; four Opus audits of A2 running in trial2-A (audit-1: A2, p2; audit-2: p3, p4, g7; audit-3: g5, g6; audit-4: g8, g9, g10). Then the blind judge: a sample of 40 final changes from each arm, unlabelled, pages read. Then the comparison.
 - Deploy of #241 succeeded (04:46 UTC): the Names tap fix is live. h18 merged; h19 reader running.
 - 9:40 p.m.: container restart; lost and restarted: A2 audit-3, h19 audit, h20 reader. A2 audit-4 finished before it (note saved; its token count lost).
+- 10:00 p.m.: h19 audit done (326,839 tokens): reader's 15 links held, 13 added on the printed order (ruling 56 pair by pair; three on Oct. 12, a reading-3 day, strikable by rule per the note); unlinked pairs and three entry-line flags (Commodore Nov. 5, Paderewski date Nov. 6, Ohio flight Oct. 16) in notes/sequence/hand/h19-audit.md; Aug. 14 (O'Donnell 227–28) waits for a Sonnet reader. Merging.
