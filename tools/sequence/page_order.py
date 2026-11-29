@@ -267,8 +267,8 @@ class Texts:
 CJK = "㐀-䶿一-鿿"
 NOTE_LINE = re.compile(r"^\s*[\[〔【(（{]\s*\d{1,2}\s*[\]〕】)）}]")
 END = "。”！？）)」』\"'：:；;"
-ZH_HEAD = re.compile(r"^[\"“”'‘’\s]*(?:([\dSOolIZB]{1,2})\s*[月目]\s*)?([\dSOolIZB]{1,3})\s*[日曰目晶白]")
-DIGITISH = str.maketrans("SOolIZB", "5001128")
+ZH_HEAD = re.compile(r"^[\"“”'‘’\s]*(?:([\dSsOolIZB]{1,2})\s*[月目]\s*)?([\dSsOolIZB]{1,3})\s*[日曰目晶白]")
+DIGITISH = str.maketrans("SsOolIZB", "55001128")
 ZH_MARK = re.compile(r"^(?:[会人△▲◆◇○●□■◎※][\s，,”\"、:：]|同日|当日|同月|是日|这天|本日)")
 NOTE_LINE2 = re.compile(r"^\s*\S{0,3}\s*[，,]?\s*[" + "\u3400-\u4dbf\u4e00-\u9fff" + r"·]{2,8}[，,]\s*(?:时任|当时任|曾任|后任|即|指)")
 EN_MONTHS = {m: i + 1 for i, m in enumerate(["january", "february", "march", "april", "may", "june", "july",
