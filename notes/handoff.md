@@ -548,3 +548,4 @@ Batch 7 (already in):
 - 9:45 p.m.: A2 parts 2–4 done, 96 entries still unread; split by book into scratchpad/trial2-A/notes/notes-pass/trial-A2-left-g5..g10.tsv, six readers launched (patches -g5..-g10). Then A2's audit (copy notes/briefs/notes-trial-A2-audit.md into trial2-A first). Tokens: scratchpad/trial2-tokens.md.
 - Waiting for a Sonnet reader: Apr. 25, 1963 -leadership-2 against china (h15 list, not read); cal.1967-01.vietnam, the thirteenth plenum's reports (XXVIII, 88, 116) after the Jan. 23 cable (84) (h16 audit). 37 calendar notes describe a copy ('in the copy, folios', 'the copy's') against CLAUDE.md: a cleanup agent.
 - h17 audited (48 ops), merge after the copy-notes cleanup reports (no merge while it edits lists/).
+- Copy-details cleanup done (63 entries). A second pass waits: notes saying 'page image', 'the scan' (Mubei 1961 entries; the Korean gazette), and Văn kiện Đảng XXIX–XXX cites giving the copy's folios as pages.
