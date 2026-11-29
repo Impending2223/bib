@@ -28,8 +28,13 @@ STYLE
  5. Persons, matched as notesub matches them (notesub.surnames; STYLE 1 there): in a parenthetical of three words or
     more that is no variant, its quotations and italic titles aside, a calendar `name:` key's two first words in
     either order ("Chen Yi", "Dean Rusk"), or its first word alone where six letters or more and no common word, or a
-    Chinese surname of three letters or more ("Deng"); the full name tried first, its surname then not again. Not a
-    form followed by a word that makes it a thing named for him (nametags.NAMED_FOR: "Zhou Enlai Nianpu").
+    Chinese surname of three letters or more ("Deng"); the full name tried first, its surname then not again. Each
+    part between semicolons read alone. Left, and listed (6): a thing named for him (nametags.NAMED_FOR after it,
+    "the Rogers plan"; "named for" before it); a person the part says the source does not name ("Yang Shangkun not
+    named"); a bare surname next to another capitalized word, part of a name the calendar does not tag ("Wang
+    Bingxiang", "West Guangdong"; a title before it, "President Gronchi", is no name); a person in a part that names
+    a year not the entry's ("Deng Xiaoping's speech of July 8, 1963"), a later account. Not read at all: a
+    document's heading at a part's head, its writer and addressee the record's ("Lodge to Herter, Feb. 9:", HEADING).
  6. Who it is. A full name points to the keys whose two first words it is; a surname to every key with that first
     word. Of those, the persons on the entry's day and thread: keys the calendar tags on entries of that thread (its
     `thread` or `also`), the span of those entries' dates taking in the entry's day; where none, coming within a year
@@ -38,7 +43,7 @@ STYLE
     tagged on the entry: the patch adds its `name:` tag (a `names` op with tags alone: the "Names:" line is for the
     persons of `c`, and a reader moving a person into `c` adds him there). A form any of whose keys the entry already
     tags is left. Otherwise the form is listed in names-unmatched-<month>.tsv (id, the form, the keys it points to,
-    why: none on the day and thread, or several). A card's own subject (w.deng-xiaoping-nianpu-1904) does not decide:
+    why: none on the day and thread, several, or the reason of 5). A card's own subject (w.deng-xiaoping-nianpu-1904) does not decide:
     the column of keys shows it to the reader.
  7. Nothing is merged: the patch goes to patch-check, then to the merge. Run again on a tree that has the tags, the
     script finds nothing to add for them.
