@@ -1,6 +1,6 @@
 # Audit of R27 batch w (Nov. 28, 2026)
 
-The patch audited: `inbox/2026-11-28-r27-w.yaml` (the reader's note: `notes/r27/rest-w.md`). Corrected in place. It now holds 61 edits: the reader's 60, of which 33 are changed, and 1 new edit on the entry the reader left as it stood. Every edit sets `n` only. `./bib patch-check` ends at 0 errors and 61 warnings; each warning is the standing notice that an edit sets only `n`. Not merged, built or committed.
+The patch audited: `inbox/2026-11-28-r27-w.yaml` (the reader's note: `notes/r27/rest-w.md`). Corrected in place. It now holds 61 edits: the reader's 60, of which 32 are changed, and 1 new edit on the entry the reader left as it stood. Every edit sets `n` only. `./bib patch-check` ends at 0 errors and 61 warnings; each warning is the standing notice that an edit sets only `n`. Not merged, built or committed.
 
 ## What I checked
 
