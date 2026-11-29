@@ -890,3 +890,8 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The owner's words: "The sequence pass seems valuable, at least in principle, and perhaps also in practice, and hard to do mechanically. The place, time-of-day, transliterated names, and the like should be done by script."
 - Settled: the sequence pass (item 22a, the 56 months unread) keeps its Sonnet readers and Opus audits. The place work (ruling 88 as amended), the time-of-day pass (item 19), the italics of transliterated names (item 4) and work of that kind are done by script, with no readers.
 - Items 22b and 3a: set out for the owner in the session's reply of this hour; no default taken on them yet beyond their place in the queue.
+
+## 93. Item 22b: by script first, then by hand (the owner, Nov. 29, 2026)
+
+- The owner's words: "No, that's alright. I don't need the diagnostic first. Do everything by script that can be done by script. Then do the rest by hand."
+- Taken as: item 22b starts now. A script writes every "printed order alone" link it can settle from the record (two entries of a day citing the same chronology on different pages; the 171 held links where their pages differ), over every month. The pairs the script cannot settle (both on one page, two volumes that disagree, a time or a note that bears on the pair) go to Sonnet readers and then Opus audits. The same holds for any other item: a script first wherever it can do the work.

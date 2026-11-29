@@ -1610,3 +1610,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Nov. 28–29, 2026, about 4:13 pm PT.** "Claude, the experience of running this R27 check has taught me that \"Made public:\" is simply not important enough to consume this many readers or resources. How much of this is left? Is there anything else like this in the queue?"
 
 **Nov. 29, 2026, about 4:17 pm PT.** "The sequence pass seems valuable, at least in principle, and perhaps also in practice, and hard to do mechanically. The place, time-of-day, transliterated names, and the like should be done by script. What's in Item 22b? And Item 3a? You haven't given me enough to go on here."
+
+**Nov. 29, 2026, about 4:23 pm PT, of item 22b.** "No, that's alright. I don't need the diagnostic first. Do everything by script that can be done by script. Then do the rest by hand."
