@@ -1628,3 +1628,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Nov. 28, 2026, about 8:35 pm PT (Saturday), of the notes-pass trial.** "I'm not even sure how you fucked it up as bad as you did. but it seems like you fucked it up pretty comprehensively. what were you even trying to do? you certainly didn't compare \"reading allowed\" to \"reading not allowed.\""
 
 **Nov. 28, 2026, about 8:45 pm PT (Saturday), of the notes-pass trial.** "Are they at least reading a different month?"
+
+**Nov. 28, 2026, about 9:05 pm PT (Saturday), of the notes-pass trial.** "Do the auditors need to read pages in the \"no-read\" check? I thought that was the point here."
