@@ -9,3 +9,6 @@ iniconfig==2.3.1
 packaging==26.3
 pluggy==1.7.0
 Pygments==2.21.0
+# The sequence tools' tests (tools/sequence/page_order.py; tools/cnmap/counties.py) read pinyin, at the version the
+# session's tools were written against (Nov. 28, 2026)
+pypinyin==0.55.0
