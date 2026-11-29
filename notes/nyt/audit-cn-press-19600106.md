@@ -213,3 +213,9 @@ patch-check warns that these edits set only `n`. No additive op adds a "See".
 ### Fit to merge
 
 Yes. `./bib patch-check` shows 0 errors and 128 warnings. The warnings are the per-day duplicate flags, the polity notices and the "sets only n" notes on the "See" edits. I read every flagged pair against the tree, which now holds the Jan. 7 patches. All are distinct events except the three cleared above.
+
+### The new threads (the owner, Nov. 29, 2026: "New threads for Thailand and Malaya. North Korea is part of the Korea thread.")
+
+- Thailand: the patch adds no Thai entry of its own. Brucker's visit to Bangkok is the tree's `cal.1960-01-04.defense`, and an `also` op adds `thailand` to it; `defense` stays its chief thread.
+- Malaya: the two papers of Jan. 6 have no Malayan item.
+- North Korea: the DPRK art exhibition (`cal.1960-01-02.china-propaganda-2`) already lists `korea` in `also`. Rau's departure (`cal.1960-01-05.china-foreign-2`, a tour that takes in the DPRK) and the ambassadors' farewell party (`cal.1960-01-04.china-foreign-4`, the Korean ambassador among the hosts) now list `korea` in `also`. China's foreign relations stay the chief thread of all three.
