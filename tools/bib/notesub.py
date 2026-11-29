@@ -10,7 +10,9 @@ STYLE
  1. The test reads each parenthetical of the note's sources (the works read and the records; not "To check:", "See",
     "Names:", "Check:", "Made public:") and looks for three things the line (`c`) lacks:
       persons    a person the calendar tags somewhere (a `name:` tag), by his full name in either order ("Chen
-                 Yi", "Dean Rusk"), or by a surname of six letters or more that is no common word, not in the line;
+                 Yi", "Dean Rusk"), or by a surname of six letters or more that is no common word, or a Chinese
+                 surname of three letters or more ("Deng": the owner, Nov. 29, 2026, of an entry whose cite told of
+                 Deng Xiaoping's journey and whose line named only Yang Shangkun), not in the line;
       words      a quotation of three words or more, not in the line; a title in quotation marks ("Kennedy's
                  Reply to Truman," the comma inside) is no quotation;
       figures    a number in thousands, or a number with its unit (percent, million, tons, votes, troops, a dollar
@@ -38,6 +40,18 @@ COMMON = {"Washington", "Lawrence", "Morris", "Church", "Bishop", "Marshall", "M
 NOT_FIG = re.compile(rf"{MONTH} \d{{1,2}}|\b(?:19|20)\d\d\b|\b(?:doc|docs|no|nos|p|pp|n|nn|at|vol|box|file|folder|tape|"
                      r"conversation|reel|item)\.? ?\d[\d–-]*|\d+ (?:Stat|U\.S|F\.\d?d?|Cong\. Rec)\b|\d+:\d\d")
 VARIANT = re.compile(r"\b(?:gives|dates it|has it|puts it|reads|prints|misdates|not the|so printed|sic)\b")
+# Capitalized short words that are no one's surname here: a Chinese surname of three to five letters counts (STYLE 1)
+SHORT_WORDS = {"The", "And", "For", "But", "Her", "His", "Its", "Not", "May", "June", "July", "Day", "New", "Red", "Old",
+               "Sun", "Long", "Song", "Hong", "Kong", "Han", "Tang", "Ming", "Qing", "Wang"} - {"Wang"}
+
+
+def _chinese_key(w):
+    """A name tag's words read as a Chinese name, family name first: two or three words, the given name a syllable or
+    two of Pinyin ("deng-xiaoping", "chen-yi", "liu-shaoqi")."""
+    return 2 <= len(w) <= 3 and all(re.fullmatch(r"[A-Z][a-z]{1,6}", x) for x in w) and \
+        re.fullmatch(r"(?:[bcdfghjklmnpqrstwxyz]?h?[aeiouü]+n?g?r?){1,2}", w[1].lower()) is not None
+
+
 _PARENS = re.compile(r"\(([^()]*(?:\([^()]*\)[^()]*)*)\)")
 
 
@@ -55,6 +69,8 @@ def surnames(series):
                         full.add(f"{w[1]} {w[0]}")
                     if w and len(w[0]) >= 6 and w[0] not in COMMON:
                         sur.add(w[0])
+                    elif w and len(w[0]) >= 3 and w[0] not in COMMON and w[0] not in SHORT_WORDS and _chinese_key(w):
+                        sur.add(w[0])           # a Chinese surname of any length ("Deng"; the owner, Nov. 29, 2026)
         series._notesub_names = (full, sur)
     return series._notesub_names
 
