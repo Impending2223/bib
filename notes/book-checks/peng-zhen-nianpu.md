@@ -285,3 +285,10 @@ Three of the 38 carry a variant of the day: the Secretariat's 341st meeting (Nov
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
 
 - `cal.1960-04-07.china-leadership-3` and `cal.1960-06.china` (IV, 16, 33): no copyright page in the copy; cover and catalogue show an open printing.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- [w.peng-zhen-nianpu-1902] `cal.1964-02-21.china-leadership-4`: ", read on the image".
+- [w.peng-zhen-nianpu-1902] `cal.1967-11-27.china-leadership-2`: "; no copyright page in the scan".

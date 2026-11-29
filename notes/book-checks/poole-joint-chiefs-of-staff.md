@@ -265,3 +265,9 @@ National
 - FRUS 1961–63, VIII and XIII, and 1964–68, X, print many of the papers entered here by Poole alone (his notes give "Also in FRUS" with pages, not documents): the documents to find and read, and cite first.
 - p. 32 n.52: McNamara's "damage-limiting" testimony of January 1964, cited to "Hearings on Military Posture, Senate Com on Armed Services," 88th Cong., 2d sess., 6920: the committee (House or Senate) and the day.
 - The undated rows above marked "lead": FRUS, the Public Papers and Kaplan, *McNamara Ascendancy*, to date them.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1962-10-01.missile-crisis-warnings`: ", as the scan's text reads them".

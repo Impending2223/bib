@@ -985,3 +985,9 @@ Rules looked up: the card's test and examples (the Humphrey ride, Libonati, the 
 ## Where batch 11 stopped (1968–69)
 
 The share is finished: Book Five read whole, Jan. 4, 1968 through Jan. 20, 1969 (printed pp. 611–782, PDF 657–836). Not done: the image check of every quoted word and number outside pp. 615, 680 and 782 (the text layer, matched by script, above); the Public Papers volumes for the speeches, toasts and arrival remarks, left as "To check" on each entry; the claim-map units of the cited entries (all `?`, with a parenthetical saying what the page bears), which the auditor may letter; the event of the Jan. 14, 1969 gallery scene, passed over as family. The auditor's blind pass is still to come.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1968-03-31.soviet-union`: "copy read Nov. 4, 2026 ("; ","; ")".

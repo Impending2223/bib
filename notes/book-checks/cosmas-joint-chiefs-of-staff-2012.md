@@ -211,3 +211,8 @@ The five rows the first pass (Oct. 29) passed over as "already in" without citin
 | 121 | Sept. 19–20, 1964 | the Montagnard CIDG revolt at four camps | cited under `cal.1964-09-20.vietnam` (B); variant and Check on A: Cosmas gives about forty Vietnamese killed, the entry seventy-three; note 5's three Saigon telegrams by `via` rows (B) and To check, its MACV history an edge to the card |
 | 134–35 | Sept. 30, 1964 | the Joint Chiefs for T-28 strikes in Laos | the "lead" was a paper of government (R8), in no entry: entered as `cal.1964-09-30.laos` (JCSM-835-64: the air strike plan and the ground incursions); the October strikes cited under `cal.1964-10-13.laos` (135, A) |
 | 189–90 | Dec. 12, 1964 | the principals approve the first Barrel Roll missions, napalm excluded | cited under `cal.1964-12-12.laos` (A-C; the first mission Dec. 14 in the parenthetical, as the entry's Check gives it from Anthony); note 12's record of the meeting and JCS 2883 by `via` rows and To check |
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1965-06-04.vietnam-macv`: "; the scan reads "261,15s"; """.

@@ -1649,3 +1649,9 @@ The calendar's notes said these things about the copy read; by the rule against 
 - `cal.1967-10.vietnam-congress-2`, `-3`, `-4`, `-5` (IV, 834): Gibbons's notes (n.112, n.113) not legible in the copy.
 - `cal.1967-11-10.vietnam-2` (IV, 933): Gibbons's record of the directive not read in the copy.
 - `cal.1967-12.vietnam-3` (IV, 940 n.112): the day cut off in the copy's note.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1966-10-10.soviet-union`: "copy read Nov. 4, 2026 ("; ","; ")".

@@ -79,3 +79,11 @@ No day's coverage listed by Shesol for pp. 300–475; the press items he dates a
 - National: the rows above marked "lead," each with its page; chief among them the days of Feinberg's nomination (1966), Goldman's resignation and Roche's appointment (1966), the Senate doves' meetings (1967), McNamara's memorandum given Kennedy (1967), Christian's memorandum on Wilson (1968), "The People Left Behind" (Sept. 1967), and Johnson at the National Press Club (Jan. 1969).
 - Press: propose Part III entries for Hayes Redmon (Moyers's press office), Fred Panzer, William Connell (Humphrey's aide), Jerry Bruno, Peter Edelman, Jack Newfield (*Village Voice*), Peter Lisagor (*Chicago Daily News*), Richard Harwood (*Washington Post*), Robert Scheer (*Ramparts*), Penn Kimball, Michael Janeway and Elizabeth Drew (*Atlantic*), each with Shesol's pages.
 - The calendar's bundled entries: `cal.1968-03-14.robert-kennedy` holds the meeting with Clifford (Mar. 14) and the announcement (Mar. 16) in one; `cal.1968-04-24.elections-1968` holds Freeman's endorsement and the next day's. A reader should part them (R17).
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1967-02-27.robert-kennedy-3`: "; the scan's text is damaged here".
+- `cal.1967-03-05.robert-kennedy`: ", read off the note's scan".
+- `cal.1968-06-09.crime-and-hijacking-guns`: "; the note's scan breaks off".

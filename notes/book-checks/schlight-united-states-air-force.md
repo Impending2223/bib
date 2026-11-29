@@ -88,3 +88,9 @@ Foreign:
 - Schlight's endnotes for the 14 new entries: unmapped (above).
 - The events the pages treat without a month or day (the TASS in each corps, McConnell at Hawaii, the F-4 squadrons of late 1965, the U-10s by the *Breton*, the 460th Reconnaissance Wing, the munitions figures, the Hueys): the endnotes (pp. 353–) by the page images, for their days.
 - Schlight's endnotes for the second run's 27 entries: unmapped.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1967-04-10.vietnam-air-war`: ", read off the page image".

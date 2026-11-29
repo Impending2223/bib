@@ -634,3 +634,10 @@ Yes, as fixed: 0 errors, `fields` 0 findings. The merger drops the 4 claims abov
 The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
 
 - `cal.1966-06-20.vietnam-hanoi` (IV, 198–99): the text layer prints the day "20-6-1966" across a line break.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1964-12-10.vietnam-operations`: "; the copy read drops words".
+- `cal.1967-03-14.vietnam-operations`: ", the copy garbled".

@@ -1187,3 +1187,32 @@ Opus audit of patch `2026-11-19-b15c-yang-1965` (printed II, 501–695, Jan. 22�
 **Edges.** One of the 9 edges (682 n.1) points to a row only in `inbox/witnesses/2026-11-18-b15b-mlr-1.yaml`: merge that first.
 
 **After the audit.** 931 new entries (none dropped or split), 882 with `place:`, 304 with a clock `time`, 511 with a `time_range`, 122 with `follows`; 34 cites (3 with units), 3 variants, 5 checks, 17 `place-key`; witness rows (8) and edges (9) unchanged. Ledger: 931 claims under the patch, matching the adds. `./bib patch-check`: 0 errors (warnings of the same-day and duplicate kind only). Fit to merge, after the MLR run 1 witness file.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1961-01-06.china-leadership-8`: "; the OCR's 陈鹿章 read 陈麒章 on the page".
+- `cal.1961-01-19.china-leadership-3`: "; the OCR's 李颜伯 read 李颉伯 on the page".
+- `cal.1961-02-03.china-leadership-5`: "; the line opening p. 651 dropped by the OCR, read on the page".
+- `cal.1961-02-07.china-leadership-3`: "; the OCR's 荣夷 read 荣臻 on the page".
+- `cal.1961-02-18.china-leadership-3`: "; the day's heading lost in the OCR, read on the page".
+- `cal.1961-02-27.china-leadership-7`: "; the OCR's 暗中 for the title's first characters".
+- `cal.1961-03-10.china-leadership-4`: "; the OCR's 子薪, 疲人 read 子荣, 波人 on the page".
+- `cal.1961-03-29.china-leadership-5`: "; the day's heading lost in the OCR, read on the page".
+- `cal.1961-05-15.china-leadership-5`: "; the OCR's 刘着春 for the name".
+- `cal.1961-05-19.china-leadership-4`: "; the OCR's 漳涛 read 澜涛 on the page".
+- `cal.1961-07-10.china-leadership-9`: "; the OCR's 汉久 read 冯铉 on the page".
+- `cal.1961-07-12.china-leadership-6`: "; the OCR's 贰钢 read 鞍钢 on the page".
+- `cal.1961-08-10.china-leadership-4`: "; the OCR's 李颜人 read 李颉伯 on the page".
+- `cal.1961-08-20.china-leadership-4`: "; the OCR's 蛮章 read 麒章 on the page".
+- `cal.1961-08-28.china-leadership-4`: "; the OCR's 小净".
+- `cal.1961-09-02.china-leadership-4`: "; the OCR's 杨尚硅 read 杨尚奎 on the page".
+- `cal.1961-09-12.china-leadership-2`: "; the line dropped by the OCR, read on the page".
+- `cal.1961-10-09.china-leadership-8`: "(the OCR's 萍老, 犹老)".
+- `cal.1961-11-03.china-leadership-5`: "; the OCR's 奈劳 read 慰劳 on the page".
+- `cal.1961-11-13.china-leadership-3`: "; the OCR's 张萌寿 read 张荫吾 on the page".
+- `cal.1961-11-29.china-leadership-3`: "; the OCR's 替 for 赫 here and elsewhere".
+- `cal.1962-12-07.china-leadership-2`: ", read on the image".
+- `cal.1963-05-21.china-leadership-4`: "(the OCR's number and character are doubtful)".
+- `cal.1965-12-05.china-leadership-5`: "; the OCR reads 小向, the page 小阎".

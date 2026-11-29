@@ -150,3 +150,9 @@ The rows of "Passed over (the re-read)" above marked "not entered" or "lead" wer
 | 228–36 | June 25–Sept. 17, 1964 | the Tonkin Gulf and the deployments after it | in the calendar (and the Gradual Failure run's entries of Aug. 5–9) |
 | 254–57 | Nov. 1, Dec. 18, 1964; Barrel Roll's missions | the Chiefs' recommendations; Barrel Roll | in the calendar (Barrel Roll), the Chiefs' of Dec. 18 not checked |
 | 263 | Jan. 12–13, 1965 | PACAF on air assets; a briefing | not entered |
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1963-08.vietnam-diplomacy-2`: "; the copy read drops them".

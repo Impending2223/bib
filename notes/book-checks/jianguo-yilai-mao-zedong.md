@@ -14,3 +14,19 @@ The calendar's notes said these things about the copy read; by the rule against 
 
 - `cal.1967-09-16.china-leadership-4` (XIX, 159): the book's date for Lin Biao's request garbled in the copy read.
 - `cal.1967-10-29.china-leadership-5` (XIX, 178): the name's last character read as 芬 in the copy read.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1965-01-12.china-leadership-3`: "and not read here from the image".
+- `cal.1965-12-07.china-leadership-2`: "; the names read from the page image only for Qu Qiyu and the first group".
+- `cal.1967-02-09.china-leadership`: "; read on the page image"; ", read on the page image".
+- `cal.1967-02-09.china-seizures`: "; read on the page image".
+- `cal.1967-02-11.china-leadership`: "; read on the page image".
+- `cal.1967-02-11.china-seizures`: ", read on the page image".
+- `cal.1967-02-20.china-leadership-2`: "on the page image".
+- `cal.1967-02-27.china-leadership-3`: ", read on the page image".
+- `cal.1967-02-28.china-leadership`: ", read on the page image".
+- `cal.1967-05-31.china-wuhan`: "; read on the page image".
+- `cal.1967-06-01.china-wuhan`: "; read on the page image".

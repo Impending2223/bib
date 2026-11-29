@@ -1198,3 +1198,10 @@ The calendar's notes said these things about the copy read; by the rule against 
 - `cal.1968-12-12.vietnam-hanoi-2`: XXIX, 1167–70, the copy's folios running on from 1026 to 1167 between documents. A "Check: the printed page" added.
 - `cal.1969-07.vietnam-hanoi`: XXX, 365 by the editors' reference; the copy's appendix pages unnumbered, the note at PDF 183.
 - `cal.1969-02-12.vietnam-hanoi`, `cal.1969-04.vietnam-hanoi`, `cal.1969-04.vietnam-hanoi-2`, `cal.1969-08-02.vietnam-hanoi`, `cal.1969-10-05.vietnam-hanoi`, `cal.1969-10-30.vietnam-hanoi`, `cal.1969-11-12.vietnam-hanoi`: XXX, appendix, the copy's pages unnumbered. A "Check: the printed page" added to each.
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- `cal.1965-08-05.vietnam-hanoi`: "; the volume's text, as the PDF holds it, ends at 710"; "C" became "To c"; "the PDF ends at p. 710, mid-document;"; "not read".
+- `cal.1968-02-04.vietnam-hanoi`: "(folios as the copy prints them)".

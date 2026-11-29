@@ -29,3 +29,9 @@ Kennedy to the congressional leadership in the transition, "Now, I'd like to tal
 ## Where batch 11 stopped
 
 At the end of the 1968 chapter (printed p. 306) and the opening of chapter 8 (to p. 313), with the whip's years of 1955-59 (pp. 222-234) and the Speakership (pp. 314-380) not read. Rows not settled: the loose dates marked "Check: the day" on the new entries (the four calls of Nov. 1961, the caucus and Boggs of Jan. 1962, July 1964, Feb. 1968, the Atlantic City crack, the Chicago address and the plank rule); the day of Kennedy at Big Cedar, taken from `cal.1961-10-29.elections-1962-2` (the book says "that fall," 1961); the hour of Colmer's quorum (Albert's 7 a.m. in Rules against the calendar's House at 7 a.m.); whether the 128-118 teller vote and the 259-157 roll call of p. 300 belong to Sept. 29, 1966 (the cite and variant on `cal.1966-09-29.poverty` assume so); and the "Dec. 29" adjournment against Dec. 30 (variant left for the auditor).
+
+## Copy details moved from entry notes, Nov. 28–29, 2026
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note (CLAUDE.md, Do not), they were taken out and kept here. Each line: the entry, then the words removed (and what stood in their place).
+
+- [w.albert-little-giant-1990] `cal.1961-11.congress-5`: "read off the page image".
