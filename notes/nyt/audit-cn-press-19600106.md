@@ -75,7 +75,7 @@ Yes. `./bib patch-check` shows 0 errors. The 48 warnings are the per-day duplica
 - p. 1: Zhenning county's canteens: tool reform; staff now 4,907 (Guiyang, Jan. 5; figures to Dec. 10, 1959, and "now").
 - p. 1: the truck-transport competition results (Xinhua, Jan. 5).
 - p. 1: Rau's GDR government delegation leaves Berlin for Asia on the morning of Jan. 5. The Chinese, Korean and Vietnamese ambassadors and the Mongolian chargé gave it a farewell party on the evening of Jan. 4.
-- p. 1: work begins on the Jianxi hydropower station "recently" (Fuzhou, Jan. 5), with speeches by Zhang Hanying, Xu Ya and the Soviet expert Rosipov.
+- p. 1: work begins on the Jianxi hydropower station "recently" (Fuzhou, Jan. 5), with speeches by Zhang Hanying, Xu Ya and the Soviet expert 罗西包夫 (the name to be checked).
 - p. 1: the first Xin'an River generator installed "recently"; the second being installed (Hangzhou, Jan. 5).
 - p. 2: Tianjin factories' hauling mechanized, and the Aluminum Ware Plant's three conveyor belts (Tianjin, Jan. 5).
 - p. 2: Baotou No. 1 blast furnace record, Jan. 1–3, and the record of Jan. 3 (Baotou, Jan. 4).
@@ -95,9 +95,9 @@ Yes. `./bib patch-check` shows 0 errors. The 48 warnings are the per-day duplica
 - p. 5: the Chinese trade-union delegation leaves Venezuela, Jan. 2, with a letter to the Venezuelan people.
 - p. 6: the AAPSO secretariat's statement on the Central African Federation, and its telegrams to Ahidjo and Moumié, Jan. 4.
 - p. 6: Tass's report of Jan. 4 on Sobolev's letter of Dec. 30.
-- p. 6: Madagascar names Victor Remanitra acting head of national security "recently" (Jan. 4).
+- p. 6: Madagascar names a Malagasy, 维克多·勒马尼特腊 (the name to be checked), acting head of national security "recently" (Jan. 4).
 - p. 6: Nyerere on NBC television, Jan. 3.
-- p. 6: the Zanzibar Nationalist Party's secretary-general, Abdul Rahman Mohammed (Babu), speaks to Xinhua in Peking, Jan. 5, during his visit to China.
+- p. 6: the Zanzibar Nationalist Party's secretary-general, Abdul Rahman Mohammed, speaks to Xinhua in Peking, Jan. 5, during his visit to China.
 - p. 6: the DRV Foreign Ministry spokesman on Laos, Jan. 5.
 - p. 6: the Laotian army's general secretariat over the ministries, announced by Phoumi Nosavan on Jan. 4 and broadcast by Vientiane radio on Jan. 5.
 - p. 6: Kishi's press conference at Atami, Jan. 2.
