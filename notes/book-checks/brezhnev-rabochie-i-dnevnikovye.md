@@ -86,3 +86,12 @@ What an entry is, here: a visit or a negotiation with a head of state, of a part
 ## Names with no name entry in the calendar (Names: only, not tagged)
 
 Czechoslovakia: Černík, Smrkovský, Biľak, Lenárt, Kempný, Erban, Dzúr, Poláček, Piller, Koucký, Pavlovsky. USSR: Rusakov, Pelshe, Grishin, Kapitonov, Kulakov, Solomentsev, Semichastny, Lesechko, Tolkunov, Mesyatsev, Tsukanov, Aleksandrov (several in FRUS), Skachkov, Kuzmin, Rakhmanin, Blatov, Krylov, Moskalenko, Leonov, Gorshkov, Margelov, Ivashutin, Yakubovsky, Shchelokov, Chazov, Lukomsky, Tkachev, Kozyrev, Malik, Georgadze, Konotop. Foreign: Tsedenbal, Traykov, Longo, Rochet, Duclos, Kanapa, Ibárruri, Bakdash, Zuayyin, Makhus, Salat, Choe Yong-gon, Pak Song-chol, Lê Thanh Nghị, Lê Đức Thọ, Đặng Quang Minh, Hart Dávalos, Benyahia, Mazilu, Stoica, Vilner, Eberlein.
+
+## The copy's condition, taken out of the calendar's notes (Nov. 29, 2026)
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
+
+- `cal.1968-05-06.soviet-union-leadership` (II, 256): the times read in the text layer.
+- `cal.1968-07-03.soviet-union-leadership-2` (II, 269): 9:30 to 11:50 read on the page image, where the text layer drops the minutes.
+- `cal.1969-04-22.soviet-union-leadership` (II, 332): 13:30 read on the page image, where the text layer drops the minutes.
+- `cal.1969-04-24.soviet-union-leadership` (II, 332): 18:45 for Apr. 24 read on the page image, where the text layer drops the minutes.

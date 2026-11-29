@@ -279,3 +279,9 @@ Three of the 38 carry a variant of the day: the Secretariat's 341st meeting (Nov
 - (2) `cal.1964-09-08.china-leadership-5` (Peng at the airport for Li Xiannian's delegation) and Chen Yi run 4's pending add `cal.1964-09-08.china-leadership-9` are one event. This patch keeps its add. Chen Yi run 4's auditor or the merger should make theirs a cite here.
 - (3) The edit on `cal.1963-05.china-leadership-5` re-dates it to May 15, 1963 (`when: May 15–June 14`, `at` unset). Check that the merge files it on the new day.
 - (4) 8 edits on entries that Chen Yi run 4 also edits set the same values or different fields (Apr. 30, June 4, June 11, July 14, Oct. 5, 1964; Dec. 20, 1964; Feb. 4, Apr. 6, 1965). They should merge clean; if the merge flags them, take either.
+
+## The copy's condition, taken out of the calendar's notes (Nov. 29, 2026)
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
+
+- `cal.1960-04-07.china-leadership-3` and `cal.1960-06.china` (IV, 16, 33): no copyright page in the copy; cover and catalogue show an open printing.

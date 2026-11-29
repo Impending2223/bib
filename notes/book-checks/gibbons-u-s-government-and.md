@@ -1637,3 +1637,15 @@ Made by reading the pages of each item above for every dated event on them; none
 
 **Gibbons against the record, found in the run:** Rostow's memorandum to Rusk urging the letter to Hồ, Jan. 5 in Gibbons's note (IV, 502 n.70), Jan. 6 in FRUS 1964–68, V, doc. 10, which speaks of the draft sent "yesterday" (a Check in cal.1967-01-06.vietnam-diplomacy).
 
+## The copy's condition, taken out of the calendar's notes (Nov. 29, 2026)
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
+
+- `cal.1965-07-12.vietnam-support` (IV, 29 n.88): the memorandum's words not quoted in the copy read.
+- `cal.1965-08-26.vietnam-operations` (IV, 68) and `cal.1966-02-03.japan-and-korea-korean-troops` (IV, 139 n.75): the end of the quotation cut in the copy.
+- `cal.1966-06-19.opinion-2` (IV, 338–39): the copy's columns not read for the remaining figures.
+- `cal.1967-02-23.vietnam-air-war-2` (IV, 568): Gibbons's note not legible in the copy.
+- `cal.1967-08-23.vietnam-3` (IV, 748 n.105): the cable's number cut off in the copy.
+- `cal.1967-10.vietnam-congress-2`, `-3`, `-4`, `-5` (IV, 834): Gibbons's notes (n.112, n.113) not legible in the copy.
+- `cal.1967-11-10.vietnam-2` (IV, 933): Gibbons's record of the directive not read in the copy.
+- `cal.1967-12.vietnam-3` (IV, 940 n.112): the day cut off in the copy's note.

@@ -59,3 +59,9 @@ page | date | event | why ---|---|---|--- 1–4 | 1964 | the Senate race of 1964
 - The Conference of Concerned Democrats, Chicago: Palermo gives Nov. 30, 1967 and "two days," the rally "of the weekend"; the days.
 - The FBI File on Robert F. Kennedy (microform, series 1–4): when it was released, for the entries' "Made public".
 - Guthman and Allen, *RFK: Collected Speeches* (1993), and Dooley, *Robert Kennedy: The Final Years* (1995), cited by the book and by the new entries' To check: no cards yet.
+
+## The copy's condition, taken out of the calendar's notes (Nov. 29, 2026)
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
+
+- `cal.1967-10-19.elections-1968` (80 n.20): Palermo's note cut short in the copy read.

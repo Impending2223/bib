@@ -628,3 +628,9 @@ cal.1966-01.vietnam-hanoi-2, cal.1967-03-20.vietnam-hanoi-2, cal.1968-02-24.viet
 ### Fit to merge
 
 Yes, as fixed: 0 errors, `fields` 0 findings. The merger drops the 4 claims above and answers the duplicate prompts "keep"; the lead rules the three doubtful pairs (their Checks) and the date of Logistics Command 5 (L4).
+
+## The copy's condition, taken out of the calendar's notes (Nov. 29, 2026)
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
+
+- `cal.1966-06-20.vietnam-hanoi` (IV, 198–99): the text layer prints the day "20-6-1966" across a line break.

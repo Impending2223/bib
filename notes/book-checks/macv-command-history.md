@@ -841,3 +841,25 @@ Foreign
 - 1968 vol., Ch. XI: New Castle, the prisoner study, the 142-page report, the cease-fire and verification studies, POSEC, the Long Range Planning Task Group (783-95): their days and subjects in J-5's monthly histories (the notes).
 - 1968 vol., Ch. XII: the ICRC's telegram to Hanoi on 40 sick and wounded prisoners, Jan. 16 (859); Sgt. Buddy Wright's escape, Sept. 22 (849).
 - The 1968 volume's unread chapters and annexes (above, "Where I stopped").
+
+## The copy's condition, taken out of the calendar's notes (Nov. 29, 2026)
+
+The calendar's notes said these things about the copy read; by the rule against writing anything about a copy into a note, they were taken out and kept here. Each line: the entry, then what its note had said.
+
+- `cal.1964-08-13.vietnam` (1964 vol., 162): the day OPLAN SK-1-64 was finished, under a stamp in the copy read.
+- `cal.1964-10-22.vietnam` (1964 vol., 99 n.125): the message's cite, "?094", garbled in the copy read.
+- `cal.1965-02-25.japan-and-korea-korean-troops` (1965 vol., 478): the figure, 600 or 630 in the copy read.
+- `cal.1967-01-31.vietnam-operations` (1967 vol., 356–57): the figure 14,228 read off the page image; the copy carries the page twice, the second's text layer reading 4,228.
+- `cal.1967-05-12.vietnam-program-5` (1967 vol., 146 n.22): the note's message, its time garbled in the copy.
+- `cal.1967-11-14.press-and-broadcasting` (1967 vol., 963): the copy's page 963 skewed in the scan; read off the text.
+- `cal.1968-02-03.vietnam` (1968 vol., 782): the History's opening sentences on Pacific Grove not read in the copy.
+- `cal.1968-02-20.vietnam-tet-2` (1968 vol., 462 n.203): the message's title garbled in the copy.
+- `cal.1968-02-22.vietnam-tet` (1968 vol., 1034): the drive's length, the copy's "43" or "45".
+- `cal.1968-03-05.vietnam-force-levels-2` (1968 vol., 479): the page garbled in the copy.
+- `cal.1968-03-21.vietnam` (1968 vol., 48 n.20): the DIA INTBUL's number garbled in the copy.
+- `cal.1968-06-19.vietnam-saigon` (1968 vol., 1050): the days, the copy's text layer garbled.
+- `cal.1968-06-24.vietnam-air-war` (1968 vol., 407–08): the page's columns garbled in the copy, not read for the day Turnpike began.
+- `cal.1968-09-05.vietnam` (1968 vol., 84 n.90): the title not legible in the copy.
+- `cal.1968-10-16.elections-1968-3` (1968 vol., 1060): the day, the copy's text layer garbled.
+- `cal.1968-11-03.vietnam` (1968 vol., 44 n.9): the day of the embassy's message garbled in the copy.
+- `cal.1968-11.vietnam-paris` (1968 vol., 44 n.12): the time of the DIA message garbled in the copy.
