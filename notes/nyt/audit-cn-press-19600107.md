@@ -97,3 +97,61 @@ Cankao xiaoxi:
 ## Fit to merge?
 
 Yes. `./bib patch-check` shows 0 errors and 59 warnings. The warnings are the same-day, same-thread flags, and I read every one. At the merge each flagged entry takes `./bib resolve ID --take keep`. The one real duplicate, `cal.1960-01-06.japan-5` in the Jan. 8 patch, is for that patch's audit or its merger to fold into this patch's `cal.1960-01-06.japan-and-korea-treaty`.
+
+# Audit of the second patch: Jan. 1–5
+
+The patch is `inbox/2026-11-29-cn-press-19600107-early.yaml`, written by the reader under the owner's ruling of Nov. 29, 2026 ("An exception for this batch. Include events from January 1, 1960 on"). It came with 90 new entries and one place key, `hull`. I set it against my list of Jan. 1–5 events above and against the pages, entry by entry. Its dating rows are in the same tsv.
+
+## Checked against my list
+
+The reader entered every Jan. 1–5 event on my list but four. I added three of them, and the fourth needs no entry:
+
+- `cal.1960-01-03.testing-2`: the Hyde Park meeting of Jan. 3, afternoon, which adopted the letter to Eisenhower. Mrs. Joyce Butler, Roberts and Mikardo speak (Mikardo was left out). The reader had the meeting and the handing-in at the Embassy in one entry. The afternoon on that entry was the meeting's. By R25b the two are split: the meeting keeps the afternoon, and the Embassy entry (`cal.1960-01-03.testing`) loses the hour and follows the meeting.
+- `cal.1960-01-05.china-foreign-8`: the first phase of Cambodia's Royal Radio, Zhou Enlai's gift, finished "recently", by Jan. 5.
+- `cal.1960-01-05.soviet-union-3`: TASS's report of the Zaporozhstal furnace's world record for 1959, by Jan. 5. The reader passed it over as "the year 1959". But the report is of Jan. 5, and the patch enters other reports of figures for 1959 the same way (*Steel* magazine, Jan. 2; the coal association, Jan. 3).
+- Chayashan's first five days are already in the first patch's entry on the commune's 1960 plan, as background. I did not make a second entry.
+
+## The reader's doubts
+
+**Taylor's book.** The AP dispatch is from Washington, Jan. 2 (a Saturday), and says the book is published "Sunday", which is Jan. 3. The tree's `cal.1960-01-06.defense-7` has the book on sale Jan. 6, from the *New York Times*. The two days are not one fact against another: Sunday's release was for the press, and the sale came on Jan. 6. I kept Jan. 3. The line now says the AP gives the publication as Sunday, Jan. 3. The note says "Check: the day; the *New York Times* has the book on sale Jan. 6."
+
+**The Jan. 3 London letter.** It is a letter to Eisenhower, signed by about fifty, adopted at Hyde Park and handed in that day. The tree's `cal.1960-01-06.testing` is an appeal of fifty-eight Britons, issued by CND and reported Jan. 7. Nothing on the page settles whether they are one document. Both stay, each with a Check. The forward "See" from the Jan. 3 entry to the Jan. 6 entry is struck: a note points back, not forward. The Check now names the Jan. 7 report in words.
+
+**Single days' production figures.** These are the Korean, Romanian, GDR and Czechoslovak figures for Jan. 1 to 4, and Anshan, Benxi and Peking. Each is an act the paper dates (a day's output, a pledge, a shift change). They are entries by R5, and only R18 takes anything out. I kept them, with three mends (below).
+
+**The duplicate flags.** `patch-check` flags 21 pairs inside the patch. All are distinct acts of the same day and thread: two Krupp acts (the press talk and the calls), the Indian papers, the Laos papers, and so on. Each needs `--take keep` at the merge. There are four real duplicates, but they are with other readers' claims in the ledger, not inside this patch:
+- `cal.1960-01-02.laos-2` (the Neo Lao Hak Xat statement) and `cal.1960-01-02.laos` (the Jan. 8 reader). The Jan. 8 claim is earlier.
+- `cal.1960-01-05.africa-2` (Macmillan leaves London) and `cal.1960-01-05.africa` (the Jan. 8 reader). The Jan. 8 claim is earlier.
+- `cal.1960-01-05.japan-4` (Ikeda's press conference) and `cal.1960-01-05.japan-2`, `-3` and `-5` (the readers of Jan. 8, 10 and 9). Theirs are earlier.
+- `cal.1960-01-04.defense` (Brucker at Bangkok) and `cal.1960-01-04.defense-2` (the Jan. 6 reader). This patch's claim is earlier.
+Those patches are not yet in the inbox. Each pair should be folded at the merge with `./bib combine KEEP DROP`, keeping the earlier claim.
+
+## Mends to the patch
+
+- The papers written as the tree writes them, *Renmin ribao* and *Cankao xiaoxi*.
+- The Pakistan price entry (`cal.1960-01-06.south-asia-4`) is struck, and its ledger claim and dating row with it. The same item is in the first patch as `cal.1960-01-07.south-asia-4`. That entry is dated by the paper's day, because the Karachi item has no day.
+- Five forward "See" links are struck (Jan. 2, 3 and 5 entries pointing to Jan. 6 or Jan. 7 entries).
+- The Vietnamese names with their diacritics: Tôn Đức Thắng, Phạm Văn Đồng, Nguyễn Duy Trinh 阮维桢, Phạm Hùng 范雄, Hồ Chí Minh.
+- Hunedoara: "9.39 tons a square meter" became "a utilization coefficient of 9.39 tons". The page gives no unit.
+- "At Zilina" became "At Žiar 日亚尔". The page's 日亚尔城 is Žiar, not Žilina.
+- "the Svetlo 光明 shoe works" became "the 'Light' 光明 shoe works". The page gives only the characters.
+- The Czechoslovak cadres sent to the villages: `when` "Jan. 1–31" became "Jan. 1". The act is the sending; the month is in the line.
+- The Hull march: the marchers heard of the test decision "in the march's last days", not at the end. The feature's byline is added, Li Yichuan 李一川, and its doubled quotation marks are mended.
+- *Izvestia*: the Geneva conference is "about to resume" (即将复会), not resuming.
+- The Hindustan Standard's line: "A Hindustan-named paper" struck.
+- The New York school fire: the paper's word "Fascists" is out of the line (R19). The line says "Xinhua says".
+- The Bonn church entry: the sentence on other West German towns is struck. It is an undated act, and it is now the first patch's `cal.1960-01-06.jewish-diaspora-3`.
+- The Mitchell announcement: "the strike of eight months (sic)" became "the eight-month steel dispute", as the AP has it (争端, the dispute, not the strike). AFP's remark, that higher steel prices are a defeat for Eisenhower and a trump card for Nixon, is moved here from the financial experts' entry, where it did not belong. Eisenhower is tagged here and untagged there.
+- Abdulgani and the Jakarta *Independent*: neither item gives the day of its own act. Both are now "By Jan. 3", by the dispatch, with "Check: the day."
+- Ikeda is tagged and named (`name:ikeda-hayato` exists). The `ok:name-untagged` tag on that entry is gone.
+- The Sihanouk dinner: the commercial counselor Ye Jinghao 叶景灏 and Long Boret 龙波雷 are added; the page names them as present (R33a).
+
+The rest checked out against the pages: the dates and the time words, the places, the times (Phnom Penh UTC+7, Hanoi UTC+7, New Delhi UTC+5:30, London UTC), the names and the cites. One `fields-place` warning is left on the Czechoslovak pledges (`cal.1960-01-01.comecon-10`). Its acts are in many places, of which Prague is one. The warning does not stop the patch.
+
+## Counts
+
+There are now 92 new entries: 90, less the Pakistan duplicate, plus three. There is one place key. `./bib patch-check` shows 0 errors and 121 warnings. All are same-day flags, read and ruled above, apart from the one `fields-place`. The reader's note, under its Jan. 1–5 heading, says 90 entries and puts Pakistan in this patch. Both statements are out of date, and I did not change the note.
+
+## Fit to merge?
+
+Both patches are fit to merge. The first patch: 0 errors. The second: 0 errors. At the merge, the flagged entries inside each patch take `--take keep`. The four duplicates with other readers' claims (above), and the Jan. 8 reader's `cal.1960-01-06.japan-5` with the first patch's `japan-and-korea-treaty`, should be combined, keeping the earlier claim.
