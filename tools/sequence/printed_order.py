@@ -11,9 +11,11 @@ nothing: the patch goes through `./bib patch-check` and the merge like any other
 STYLE
 1. The works (WORKS). A work has the presumption of "the printed order alone" (the reader's brief, R25c; owner-rulings
    56) where it is a chronology (a nianpu, a dashiji), a diary, or a collection its editors sort by time, and its cites
-   in the calendar give a page. Decided by the card's title and kind, read from the catalogue (`./bib works show`) for
-   every card that two or more entries of one day cite with a page: a card titled as a nianpu, a dashiji or a diary,
-   or a volume of documents or texts printed by date. A diary's link says "the diary's order alone", the words of
+   in the calendar give a page. Decided by the card's title, read in the catalogue (`./bib works show`), for every
+   card that two or more entries of one day cite with a page: a nianpu or a dashiji (`printed`); a diary or journal
+   (`diary`); a volume of documents, texts or recordings printed by their dates (`documents`: Mao's *Wengao*, the
+   *Jianguo yilai zhongyao wenxian xuanbian*, *Văn kiện Đảng toàn tập*, AAPD 1962, the Khrushchev 1964 volume,
+   Brezhnev's working notes, *Taking Charge*). A diary's link says "the diary's order alone", the words of
    owner-rulings 55, the third default; every other, "the printed order alone". Not given it: a narrative book (56,
    reading 5: its pages count only where it tells the day through, which a script cannot see), a history or a memoir
    (*Lich su khang chien*, Wu Lengxi, Bu Weihua), the command histories, a weekly (*CQ Weekly Report*), the Gallup
@@ -22,40 +24,65 @@ STYLE
    (55, the fifth default), and the cards cited by date and not by page (the Mao nianpu, the *Ilchi*). The Public Papers
    and FRUS are cited as links, not cards, and are not swept.
 2. A cite. Every item of the note's sentences that opens with the card, outside "To check:", "Check:" and the note's
-   own sentences ("The order:", "See", "Made public"): its volume (a Roman numeral), its pages (the first and the last
-   of every page and range given: "919–20" is 919 to 920), and the date that opens its parenthetical, if any. A cite
-   with no page (a date, a document number alone, front matter in Roman) gives no order.
+   own sentences ("The order:", "See", "Made public"): its volume (a Roman numeral), its pages (each page and range
+   given: "919–20" is 919 to 920; a note on a page, its page), and the date that opens its parenthetical, if any. A
+   cite with no page (a date, a document number alone, front matter in Roman) gives no order.
 3. Who takes part. An entry of one day (`date` a day, `when` not a span: "June 1–2", "June 1 and 3", "By June 1");
    its cite's parenthetical, where it opens with a date, of the entry's own day (an item under a heading of two dates
    or printed inside another day's item is not among the day's items: the audit of group c, `audit-printed-c.md`).
+   In a collection of `documents` and in a `diary` a text's place is its own date, not the event's (a memorandum of
+   the 12th on a talk of the 10th; a diary's account "the next day"): a cite takes part only where its parenthetical
+   dates the text to the entry's day; without one, its pairs go to the hand list (`the text's date not given`). A
+   cite of an editor's note in such a collection ("Aug. 26, 1962; note 1 to Mao's note of Aug. 22") stands with the
+   text it annotates, whatever its date: its pairs go to the hand list (`a note to another text`).
 4. The pages' order. A is printed before B where A's first page is before B's and A's last is not after B's last
-   (A on 482–83, B on 483: B begins where A ends). Two cites of one first page, or one inside the other's pages, or in
-   two volumes, give no order: the pair goes to the hand list. A link names the entry directly before in that order
-   (the order's covering pairs), never one further back: B on 484 after A on 483, not after Z on 482.
+   (A on 482–83, B on 483: B begins where A ends); an entry citing the work at two places, each of them so. Two cites
+   of one first page (`same page`), or one inside the other's pages (`pages overlap`), or in two volumes, give no
+   order: the pair goes to the hand list. A link names the entry directly before in that order (the order's covering
+   pairs), never one further back: B on 484 after A on 483, not after Z on 482.
 5. What stops a link, each sending the pair to the hand list with its reason:
-   - `out of order that day`: the volume is shown out of the order of time on that day, by an audit's note (OUT_OF_ORDER,
-     with the note it comes from; *Freedom of Communications*, Part 1, on the days of 56, reading 3), or by two
-     entries of the day whose times (`time`, a record `time_range`) or parts of the day (in `when`, `c` or the
-     cite's parenthetical: "morning", "下午", "4 p.m.") stand against the pages (56, reading 3: no presumption on
-     that day). The entries' own pair says `a time bears on it`.
+   - `out of order that day`: the volume is shown out of the order of time on that day, by an audit's note
+     (OUT_OF_ORDER, with the note it comes from; *Freedom of Communications*, Part 1, on the days of 56, reading 3), or
+     by two entries of the day whose times (`time`, a record `time_range`) or parts of the day (in `when`, `c` or the
+     cite's parenthetical: "morning", "下午", "4 p.m."; a line naming another day, "the next morning", gives none)
+     stand against the pages (56, reading 3: no presumption on that day). The entries' own pair says `a time bears on
+     it`.
    - `volumes disagree`: a second work of WORKS cited by both prints them the other way; every link on the pages
      between them in either work goes too.
    - `an existing link bears on it`: the tree's `follows` already put B before A (directly or through others), or the
      link would close a cycle with them.
-   - `a note bears on it`: a "Check:" of either entry speaks of the order ("before", "after", "first", "order",
-     "printed"), or either note names the other in a sentence of its own that is not "See [[id]]".
+   - `a subentry`: one of the two is a part of an entry (`part_of`) and the other not its sibling: a subentry follows
+     only its siblings, and the day's order places its parent (subentries.py, STYLE 4).
+   - `the cite says out of order` ("printed out of order" in its parenthetical), `an appendix, out of order`
+     (APPENDIX: *Freedom of Communications* from p. 962), `a paper, printed among the day's releases` (PAPERS: in
+     *Freedom of Communications* a statement, letter, telegram or message stands with the day's releases, not at its
+     hour; audit-printed-a.md, Sept. 6, 1960), `pages far apart` (a chronology's or a diary's two cites more
+     than GAP pages apart, GAPS for a volume whose day runs longer: one day's items do not run so far, and the later is
+     likely a note or a retelling).
+   - `an audit read the page and wrote no link`: in the ten months the audit of group c swept page by page (SWEPT),
+     a pair that is neither in the tree nor among its held links is one it read and left (an item abroad, an entry of
+     two acts to be split first, a list "separately"): its reading stands until a reader takes it up. The same for
+     a day that a note of the other groups of the re-ruling names in a line leaving a pair unlinked (noted_days:
+     "No link", "no presumption"), whichever pair the line means: `a note of the re-ruling leaves a pair of the day
+     unlinked`.
+   - `a note bears on it`: a "Check:" of either entry speaks of the order ("order", "came first", "before or after",
+     "printed before"), or either note names the other in a sentence of its own that is not "See [[id]]".
    Not listed, counted: a pair the tree's `follows` already settle; a pair whose two record times already place them
-   the same way (a clock already places an entry: R25c).
+   the same way (a clock already places an entry: R25c); an entry of a span or a cite under another date's heading.
 6. The held links (inbox/held/2026-11-25-rerule-printed-c-sweep.yaml; the owner, Nov. 25, 2026: "Hold the 171 links
    until they have a second reader."). Each is held to 3–5 on its own basis's card: one whose two pages are in order
    and that nothing stops goes into the patch, the same op as the sweep's where the sweep found it; the rest go to the
-   hand list, marked `held`.
+   hand list, marked `held`; one the times or the tree already place is counted.
 7. The op. `follows: {id: B, add: [A], basis: 'the printed order alone ([[w.card]], II, 482, 483)'}`, both pages as
    the two entries cite them, A's first; two works, both, by a semicolon ("([[w.a]], 269, 270; [[w.b]], 800, 801)");
-   a diary, "the diary's order alone (...)". Two entries directly before B on the same basis: one op, both added.
+   a diary, "the diary's order alone (...)". Two entries directly before B on the same basis: one op, both added. A
+   link is added only where it closes no cycle with the tree's links and the patch's, and puts no entry after one
+   that the records' clocks place later.
 8. The hand list: a row a pair, tab-separated: the entry, the entry it might follow (for a pair of one page, the
    order is not known: the second named is the other), the day, the work and both pages, the reason (5), and where
-   the pair came from (`sweep`, `held`). A pair ordered in the end by the tree's links and the patch's is not listed.
+   the pair came from (`sweep`, `held`). A pair whose work gives no order (same page, pages overlap or far apart, a
+   text undated, a note, a paper) and that the tree's links and the patch's order in the end is not listed; a pair
+   with a reason against the order (a time, a volume, a link, a note, a reading) is, so that a reader sees it.
 """
 import argparse
 import collections
@@ -66,7 +93,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-# STYLE 1: card -> "printed" (a chronology or a collection sorted by time) or "diary".
+# STYLE 1: card -> "printed" (a chronology), "documents" (a collection of texts sorted by their dates) or "diary".
 WORKS = {
     # chronologies: nianpu
     "w.zhou-enlai-nianpu-1949": "printed",
@@ -84,14 +111,14 @@ WORKS = {
     "w.zhonghua-renmin-gongheguo-waijiao-2001": "printed",
     "w.zhonghua-renmin-gongheguo-waijiao": "printed",
     # collections sorted by time
-    "w.jianguo-yilai-mao-zedong": "printed",                   # Mao's *Wengao*
-    "w.jianguo-yilai-zhongyao-wenxian": "printed",             # *Jianguo yilai zhongyao wenxian xuanbian*
-    "w.van-kien-dang-toan": "printed",                         # *Văn kiện Đảng toàn tập*
+    "w.jianguo-yilai-mao-zedong": "documents",                   # Mao's *Wengao*
+    "w.jianguo-yilai-zhongyao-wenxian": "documents",             # *Jianguo yilai zhongyao wenxian xuanbian*
+    "w.van-kien-dang-toan": "documents",                         # *Văn kiện Đảng toàn tập*
     "w.communications-freedom-of-communications-part": "printed",   # Kennedy's speeches, "day by day"
-    "w.taking-charge": "printed",                              # the Johnson tapes, by time
-    "w.akten-zur-auswartigen-politik": "printed",              # AAPD 1962, documents by date
-    "w.khrushchev-1964-stenogrammy": "printed",                # documents by date
-    "w.brezhnev-rabochie-i-dnevnikovye": "printed",            # working notes, by date
+    "w.taking-charge": "documents",                              # the Johnson tapes, by time
+    "w.akten-zur-auswartigen-politik": "documents",              # AAPD 1962, documents by date
+    "w.khrushchev-1964-stenogrammy": "documents",                # documents by date
+    "w.brezhnev-rabochie-i-dnevnikovye": "documents",            # working notes, by date
     # diaries
     "w.yang-shangkun-riji": "diary",
     "w.johnson-white-house-diary": "diary",
@@ -129,6 +156,11 @@ for _c, _d, _n in [
         (YANG, "1965-02-22", "notes/owner-rulings.md, ruling 55 (audit-1965-02.md)")]:
     OUT_OF_ORDER[(_c, _d)] = _n if _n.startswith("notes/") else RR + _n
 
+# STYLE 5: the ten months the audit of group c swept page by page (audit-printed-c.md): a pair it read and left unlinked
+# is its reading of the page, not a gap; the script does not write over it.
+SWEPT = {"1962-06", "1962-07", "1962-10", "1962-11", "1963-01", "1963-04", "1963-05", "1963-06", "1963-07", "1963-09"}
+SWEPT_WHY = "an audit read the page and wrote no link (notes/sequence/rerule/audit-printed-c.md)"
+
 HELD = os.path.join("inbox", "held", "2026-11-25-rerule-printed-c-sweep.yaml")
 PATCH = os.path.join("inbox", "2026-11-29-sequence-printed-script.yaml")
 HAND = os.path.join("notes", "sequence", "printed-hand-2026-11-29.tsv")
@@ -141,10 +173,11 @@ PAGE = re.compile(r"^(\d+)(?:\s*[–-]\s*(\d+))?(?:\s*(?:&\s*)?nn?\b.*|\s*n\.\S*
 PAREN_DATE = re.compile(r"^(" + MONTHS + r") (\d{1,2})(\s*(?:[–-]|and |to )\s*(?:" + MONTHS + r" )?\d{1,2})?,? (\d{4})")
 SPAN_WHEN = re.compile(r"[–-]|\band\b|\bor\b|\?|^By |, \d{1,2}(?:,|$| and)")
 SEE_ONLY = re.compile(r"^See (?:\[\[[^\]]+\]\](?:,? (?:and )?)?)+\.?$")
-ORDER_WORDS = re.compile(r"\b(?:before|after|first|order|printed|earlier|later)\b", re.I)
+ORDER_WORDS = re.compile(r"\border\b|\b(?:came|comes|was|is) (?:first|before|after)\b|\bbefore or after\b|\bprinted "
+                         r"(?:before|after|first|second)\b|\bwhich (?:was|came) first\b", re.I)
 OWN = ("To check: ", "Check: ", "The order: ", "See ", "Made public", "Names: ", "Reply: ", "Bibliography: ")
 
-Cite = collections.namedtuple("Cite", "card vol first last text paren")
+Cite = collections.namedtuple("Cite", "card vol first last text paren spans")
 
 
 def _end(a, b):
@@ -157,8 +190,8 @@ def _end(a, b):
 
 
 def pages(rest):
-    """(vol, first, last, text) from what follows the card in an item (', II, 482–83'), or None where no page is given
-    (STYLE 2). text is the pinpoint as written, without the volume."""
+    """(vol, first, last, text, spans) from what follows the card in an item (', II, 482–83'), or None where no page is
+    given (STYLE 2). text is the pinpoint as written, without the volume; spans, each page or range as (from, to)."""
     rest = rest.strip()
     if not rest.startswith(","):
         return None
@@ -183,7 +216,7 @@ def pages(rest):
         kept.append(t)
     if not spans:
         return None
-    return vol, min(a for a, _ in spans), max(b for _, b in spans), ", ".join(kept)
+    return vol, min(a for a, _ in spans), max(b for _, b in spans), ", ".join(kept), tuple(spans)
 
 
 def _split_paren(x):
@@ -215,15 +248,17 @@ def cites(n):
             p = pages(head[head.index("]]") + 2:])
             if not p:
                 continue
-            vol, a, b, text = p
+            vol, a, b, text, spans = p
             if c in out:
                 o = out[c]
                 if o.vol != vol:
                     out[c] = o._replace(vol="?")
                     continue
-                out[c] = Cite(c, vol, min(o.first, a), max(o.last, b), o.text + ", " + text, o.paren + "; " + paren)
+                more = [t for t in text.split(", ") if t not in o.text.split(", ")]
+                out[c] = Cite(c, vol, min(o.first, a), max(o.last, b), ", ".join([o.text] + more),
+                              o.paren + "; " + paren, tuple(sorted(set(o.spans) | set(spans))))
             else:
-                out[c] = Cite(c, vol, a, b, text, paren)
+                out[c] = Cite(c, vol, a, b, text, paren, spans)
     return out
 
 
@@ -322,9 +357,10 @@ def before(a, b):
     """True where Cite a is printed before Cite b (STYLE 4), False where after, None where the pages give no order."""
     if a.vol != b.vol or a.vol == "?":
         return None
-    if a.first < b.first and a.last <= b.last:
+    sa, sb = a.spans or ((a.first, a.last),), b.spans or ((b.first, b.last),)
+    if all(x[0] < y[0] and x[1] <= y[1] for x in sa for y in sb):
         return True
-    if b.first < a.first and b.last <= a.last:
+    if all(y[0] < x[0] and y[1] <= x[1] for x in sa for y in sb):
         return False
     return None
 
@@ -350,10 +386,39 @@ def against(ea, eb, ca, cb):
     return None
 
 
+NOTE_CITE = re.compile(r"notes? \d")   # "Aug. 26, 1962; note 1 to Mao's note of Aug. 22": the cite is an editor's note
+DATED = ("documents", "diary")   # STYLE 3: the kinds whose cites take part only where the text is dated to the day
+GAP = 4     # STYLE 5: the most pages between two items of one day's heading in a chronology or a diary
+GAPS = {FOC: 30}            # a day of Kennedy's speeches runs to thirty pages
+APPENDIX = {FOC: 960}       # from p. 962 the texts are printed out of order (notes/sequence/1960-10.md)
+# Kennedy's statements, letters, telegrams and messages: the volume prints them among the day's releases, not at their
+# hour (audit-printed-a.md: "the Sept. 6 statement sits among releases printed at the day's end").
+PAPERS = {FOC: re.compile(r"\b(?:statements?|letters?|telegrams?|messages?|releases?|released|advertisement|by wire)\b", re.I)}
+
+
+def placed(card, ca, cb, date, ents=()):
+    """A reason the pages may not be the day's items, or None (STYLE 5): a cite that says it is printed out of order, or
+    in an appendix printed out of order (APPENDIX); two cites of a chronology or a diary further apart than one day's
+    items run (GAP, GAPS: the later is likely a note or a retelling). A collection of documents is held to its texts'
+    dates instead (day: `undated`)."""
+    if any("out of order" in x.paren for x in (ca, cb)):
+        return "the cite says out of order"
+    if card in APPENDIX and max(ca.last, cb.last) >= APPENDIX[card]:
+        return "an appendix, out of order"
+    if card in PAPERS and any(PAPERS[card].search(str(e.get("c") or "")) for e in ents):
+        return "a paper, printed among the day's releases"
+    if WORKS.get(card) not in DATED and cb.first - ca.last > GAPS.get(card, GAP):
+        return "pages far apart"
+    return None
+
+
 def times_agree(ea, eb):
-    """The two record places already put a before b (STYLE 5: counted, no link)."""
+    """The two record places already put a before b (STYLE 5: counted, no link): a's ends where b's begins or before,
+    two equal instants aside (there the link breaks the tie)."""
     ta, tb = clock(ea), clock(eb)
-    return bool(ta and tb and ta[1] < tb[0])
+    if not (ta and tb):
+        return False
+    return ta[1] < tb[0] or (ta[1] == tb[0] and not (ta[0] == ta[1] and tb[0] == tb[1]))
 
 
 def note_bears(ea, eb):
@@ -390,7 +455,7 @@ Hand = collections.namedtuple("Hand", "later earlier date card pa pb reason sour
 
 def basis(links):
     """The op's basis for one follower's links on the same works (STYLE 7): each work's pinpoints, both pages."""
-    parts = {"printed": [], "diary": []}
+    parts = {"printed": [], "documents": [], "diary": []}
     seen = set()
     for l in links:
         if l.card in seen:
@@ -399,20 +464,54 @@ def basis(links):
         vol = l.pa.vol + ", " if l.pa.vol else ""
         parts[WORKS[l.card]].append(f"[[{l.card}]], {vol}{l.pa.text}, {l.pb.text}")
     out = []
-    if parts["printed"]:
-        out.append("the printed order alone (" + "; ".join(parts["printed"]) + ")")
+    if parts["printed"] or parts["documents"]:
+        out.append("the printed order alone (" + "; ".join(parts["printed"] + parts["documents"]) + ")")
     if parts["diary"]:
         out.append("the diary's order alone (" + "; ".join(parts["diary"]) + ")")
     return "; ".join(out)
 
 
-def day(entries, existing, held=()):
+NOTED_RX = re.compile(r"(?i)\bno link\b|\bwrote no link|\bno presumption\b|\bunlinked\b|\bwrote none\b")
+DATE_RX = re.compile(r"\b(" + MONTHS + r") (\d{1,2})(?:, (19\d\d))?")
+
+
+def noted_days(root=ROOT):
+    """{day: note}: the days a note of the re-ruling (notes/sequence/rerule/, groups a to h but c, which SWEPT covers)
+    names in a line that leaves a pair unlinked ("No link", "no presumption", "unlinked"); STYLE 5. A date without its
+    year takes the year last named in the note."""
+    import glob
+    out = {}
+    for f in sorted(glob.glob(os.path.join(root, "notes", "sequence", "rerule", "*printed-*.md"))):
+        if f.endswith("-c.md"):
+            continue
+        text = open(f, encoding="utf-8").read()
+        first = re.search(r"\b19[67]\d\b", text)
+        yr = first.group(0) if first else None
+        for line in text.splitlines():
+            hit = NOTED_RX.search(line)
+            for m in DATE_RX.finditer(line):
+                yr = m.group(3) or yr
+                if hit and yr:
+                    out.setdefault(f"{yr}-{MONTH_NO[m.group(1)]:02d}-{int(m.group(2)):02d}", os.path.relpath(f, root))
+    return out
+
+
+# STYLE 8: the reasons that say only that the work gives no order; a pair of these that the links order is not listed
+NO_ORDER = ("same page", "pages overlap", "two volumes", "pages far apart", "the text's date not given",
+            "a note to another text", "a span", "a paper", "an appendix", "the cite says", "the work gives no page")
+
+
+def day(entries, existing, held=(), noted=None):
     """One day's sweep: (links, hand rows, counts). entries: the day's entries (dicts); existing: id -> the ids it
-    follows in the tree (aliases resolved); held: [(later, earlier, card)] of the held patch on this day."""
+    follows in the tree (aliases resolved); held: [(later, earlier, card)] of the held patch on this day; noted: the
+    days the re-ruling's notes leave a pair unlinked (noted_days)."""
+    noted = noted or {}
     counts = collections.Counter()
     es = {e["id"]: e for e in entries}
     date = str(entries[0].get("date"))
     by_card = collections.defaultdict(dict)        # card -> id -> Cite
+    undated = collections.defaultdict(dict)        # card -> id -> Cite: a text cited without the day's date
+    aside = {}                                     # (card, id) -> the reason, where it is not the date
     for e in entries:
         if not one_day(e):
             if cites(e.get("n")):
@@ -422,6 +521,13 @@ def day(entries, existing, held=()):
             pd = paren_day(ct.paren.split("; ")[0], date[:4])
             if pd == "span" or (pd and pd != date):
                 counts["another day's heading"] += 1
+                continue
+            if WORKS[c] in DATED and pd != date:   # STYLE 3: a text's place is its own date
+                undated[c][e["id"]] = ct
+                continue
+            if WORKS[c] == "documents" and NOTE_CITE.match((ct.paren.split("; ") + [""])[1]):
+                undated[c][e["id"]] = ct          # STYLE 3: a note stands with the text it annotates
+                aside[(c, e["id"])] = "a note to another text"
                 continue
             by_card[c][e["id"]] = ct
     cand, hand, settled = [], [], set()
@@ -457,22 +563,26 @@ def day(entries, existing, held=()):
                     disagree.add((a, b))
         for (a, b) in cover:
             row = (b, a, c, got[a], got[b])
+            if reach(existing, b, a):
+                counts["settled already"] += 1
+                settled.add((b, a))
+                continue
+            if times_agree(es[a], es[b]):
+                counts["times already place them"] += 1
+                settled.add((b, a))
+                continue
             if bad_day:
                 reason = bad_pairs.get((a, b)) or f"out of order that day ({bad_day})"
             elif any((x == a or (x, a) in o) and (y == b or (b, y) in o) for (x, y) in disagree):
                 reason = "volumes disagree"
-            elif reach(existing, b, a):
-                counts["settled already"] += 1
-                settled.add((b, a))
-                continue
             elif reach(existing, a, b):
                 reason = "an existing link bears on it"
+            elif es[a].get("part_of") != es[b].get("part_of"):
+                reason = "a subentry"
+            elif placed(c, got[a], got[b], date, (es[a], es[b])):
+                reason = placed(c, got[a], got[b], date, (es[a], es[b]))
             elif note_bears(es[a], es[b]):
                 reason = "a note bears on it"
-            elif times_agree(es[a], es[b]):
-                counts["times already place them"] += 1
-                settled.add((b, a))
-                continue
             else:
                 cand.append(Link(*row))
                 continue
@@ -488,15 +598,40 @@ def day(entries, existing, held=()):
                     counts["times already place them"] += 1
                     continue
                 hand.append(Hand(b, a, date, c, got[a], got[b], why_no_order(got[a], got[b]), "sweep"))
+    for c, und in undated.items():                # a document without its date: no order from its page
+        both = dict(by_card.get(c, {}), **und)
+        ids = sorted(both)
+        for i, a in enumerate(ids):
+            for b in ids[i + 1:]:
+                if a not in und and b not in und:
+                    continue
+                if reach(existing, a, b) or reach(existing, b, a):
+                    counts["settled already"] += 1
+                    continue
+                if times_agree(es[a], es[b]) or times_agree(es[b], es[a]):
+                    counts["times already place them"] += 1
+                    continue
+                x, y = (a, b) if before(both[a], both[b]) is not False else (b, a)
+                why = aside.get((c, a)) or aside.get((c, b)) or "the text's date not given"
+                hand.append(Hand(y, x, date, c, both[x], both[y], why, "sweep"))
     for (later, earlier, c) in held:              # STYLE 6
         got = by_card.get(c, {})
+        if c in undated and (later in undated[c] or earlier in undated[c]):
+            u = dict(got, **undated[c])
+            why = aside.get((c, later)) or aside.get((c, earlier)) or "the text's date not given"
+            hand.append(Hand(later, earlier, date, c, u.get(earlier), u.get(later), why, "held"))
+            continue
         if later not in got or earlier not in got:
             ca, cb = cites(es.get(earlier, {}).get("n")).get(c), cites(es.get(later, {}).get("n")).get(c)
-            why = ("not of one day, or printed under another date" if ca and cb else "the work gives no page for one of them")
+            why = ("a span, or under another date's heading" if ca and cb else "the work gives no page for one of them")
             hand.append(Hand(later, earlier, date, c, ca, cb, why, "held"))
             continue
         ca, cb = got[earlier], got[later]
         b = before(ca, cb)
+        if b is None and (times_agree(es[earlier], es[later]) or times_agree(es[later], es[earlier])
+                          or reach(existing, later, earlier) or reach(existing, earlier, later)):
+            counts["held, one page, placed by the times or the tree"] += 1
+            continue
         if b is None:
             hand.append(Hand(later, earlier, date, c, ca, cb, why_no_order(ca, cb), "held"))
             continue
@@ -524,6 +659,10 @@ def day(entries, existing, held=()):
             reason = "volumes disagree"
         elif reach(existing, earlier, later):
             reason = "an existing link bears on it"
+        elif es[earlier].get("part_of") != es[later].get("part_of"):
+            reason = "a subentry"
+        elif placed(c, ca, cb, date, (es[earlier], es[later])):
+            reason = placed(c, ca, cb, date, (es[earlier], es[later]))
         elif note_bears(es[earlier], es[later]):
             reason = "a note bears on it"
         else:
@@ -537,7 +676,14 @@ def day(entries, existing, held=()):
         pairs.setdefault((l.later, l.earlier), []).append(l)
     graph = {k: set(v) for k, v in existing.items()}
     links = []
+    held_pairs = {(l, e) for l, e, _ in held}
     for (later, earlier), ls in pairs.items():
+        why = (SWEPT_WHY if date[:7] in SWEPT else
+               f"a note of the re-ruling leaves a pair of the day unlinked ({noted[date]})" if date in noted else None)
+        if why and (later, earlier) not in held_pairs:
+            for l in ls:
+                hand.append(Hand(later, earlier, date, l.card, l.pa, l.pb, why, "sweep"))
+            continue
         if reach(graph, earlier, later):
             for l in ls:
                 hand.append(Hand(later, earlier, date, l.card, l.pa, l.pb, "an existing link bears on it", "sweep"))
@@ -549,16 +695,19 @@ def day(entries, existing, held=()):
                 hand.append(Hand(later, earlier, date, l.card, l.pa, l.pb, "a time bears on it", "sweep"))
             continue
         links.append(ls)
-    final = graph
-    hand = [h for h in hand if not (h.reason in ("same page", "pages overlap", "two volumes")
-                                    and (reach(final, h.later, h.earlier) or reach(final, h.earlier, h.later)))]
-    seen, uniq = set(), []
+    kept = []
+    for h in hand:                                # a pair the links now order needs no reader (STYLE 8)
+        if h.reason.startswith(NO_ORDER) and (reach(graph, h.later, h.earlier) or reach(graph, h.earlier, h.later)):
+            counts["held, one page, ordered by the other links" if h.source == "held" else "open, ordered by the links"] += 1
+        else:
+            kept.append(h)
+    hand = kept
+    uniq = collections.OrderedDict()              # a pair once a work, the held row's reading where there is one
     for h in hand:
-        k = (h.later, h.earlier, h.card)
-        if k not in seen:
-            seen.add(k)
-            uniq.append(h)
-    return links, uniq, counts
+        k = (frozenset((h.later, h.earlier)), h.card)
+        if k not in uniq or (h.source == "held" and uniq[k].source != "held"):
+            uniq[k] = h
+    return links, list(uniq.values()), counts
 
 
 def _clock_broken(graph, es, later, earlier):
@@ -669,13 +818,14 @@ def main(argv=None):
     for later, earlier, c in load_held(os.path.join(ROOT, a.held)):
         held[later.split(".")[1]].append((later, alias.get(earlier, earlier), c))
     all_links, all_hand, counts = [], [], collections.Counter()
+    noted = noted_days(ROOT)
     for d in sorted(days):
         es = days[d]
         if len(es) < 2:
             continue
         ids = {e["id"] for e in es}
         existing = {e["id"]: {alias.get(f, f) for f in store.as_list(e.get("follows"))} & ids for e in es}
-        links, hand, c = day(es, existing, held.get(d, ()))
+        links, hand, c = day(es, existing, held.get(d, ()), noted)
         all_links += links
         all_hand += hand
         counts.update(c)
