@@ -10,6 +10,8 @@ The owner, Nov. 28, 2026: "The order within an item counts as a sequence. Anothe
 
 An item of another's act printed among the leader's own (a cable or gift sent to the leader, a broadcast abroad, a joint communiqué, a death notice) takes the same weakest presumption on its printed place (ruling 98). Where the reader left such a pair for that reason alone, write the link.
 
+A superior's reception printed first does not by itself defeat the printed order (the owner, Nov. 25, 2026: "Keep the presumption—still our \"weakest\" presumption, defeasible whenever any better evidence or reasoning bears on a specific pairwise sort—for chronologies that put the day's chief item first"): strike such a link only on evidence bearing on that pair.
+
 Sources: the reader's patch `inbox/2026-11-29-sequence-h14.yaml` and note `notes/sequence/hand/h14.md`; its list `notes/sequence/hand/h14.tsv`; the pages.
 
 Assignment:
