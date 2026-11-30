@@ -1,5 +1,5 @@
 patch: 2026-11-29-threads-thailand
-by: Claude (Sonnet), thread refile for the Thailand thread (notes/threads/thailand-refile.md)
+by: Claude (Sonnet), thread refile for the Thailand thread (notes/threads/thailand-refile.md); audited and corrected by Claude (Opus), Nov. 30, 2026 (notes/threads/thailand-refile-audit.md)
 ops:
 # Refiled: Thailand is the entry's chief matter.
 - edit:
@@ -63,10 +63,6 @@ ops:
     base: b9ccc394
     set: {thread: thailand, also: [laos]}
 - edit:
-    id: cal.1964-06-19.laos
-    base: 9ad5167f
-    set: {thread: thailand, also: [laos]}
-- edit:
     id: cal.1964-08-07.vietnam-air-war-2
     base: fe3c09f4
     set: {thread: thailand, also: [vietnam-air-war]}
@@ -106,7 +102,27 @@ ops:
     id: cal.1967-12-05.vietnam-congress
     base: e205014b
     set: {thread: thailand, also: [vietnam-congress, civil-rights-bill]}
+# Refiled by the audit (notes/threads/thailand-refile-audit.md).
+- edit:
+    id: cal.1966-06-16.laos-2
+    base: c27bf450
+    set: {thread: thailand, also: [laos]}
+- edit:
+    id: cal.1966-08-08.laos
+    base: 4c434832
+    set: {thread: thailand, also: [laos]}
+- edit:
+    id: cal.1966-08-22.vietnam-congress
+    base: 7b782c49
+    set: {thread: thailand, also: [vietnam-congress-foreign-relations]}
+- edit:
+    id: cal.1966-10-22.laos
+    base: 54fa9f74
+    set: {thread: thailand, also: [laos]}
 # Thailand a second matter: also op.
+- also:
+    id: cal.1964-06-19.laos
+    add: [thailand]
 - also:
     id: cal.1960-01-04.vietnam-hanoi
     add: [thailand]
@@ -243,19 +259,7 @@ ops:
     id: cal.1966-02-14.vietnam-humphrey-2
     add: [thailand]
 - also:
-    id: cal.1966-06-16.laos-2
-    add: [thailand]
-- also:
     id: cal.1966-08-03.vietnam-diplomacy
-    add: [thailand]
-- also:
-    id: cal.1966-08-08.laos
-    add: [thailand]
-- also:
-    id: cal.1966-08-22.vietnam-congress
-    add: [thailand]
-- also:
-    id: cal.1966-10-22.laos
     add: [thailand]
 - also:
     id: cal.1966-10-28.vietnam-asian-trip
@@ -307,4 +311,77 @@ ops:
     add: [thailand]
 - also:
     id: cal.1969-09-30.vietnam-force-levels
+    add: [thailand]
+# Added by the audit: Thailand a second matter.
+- also:
+    id: cal.1960-12-14.china
+    add: [thailand]
+- also:
+    id: cal.1960-12-27.laos
+    add: [thailand]
+- also:
+    id: cal.1961-01-04.laos
+    add: [thailand]
+- also:
+    id: cal.1961-03-13.laos
+    add: [thailand]
+- also:
+    id: cal.1962-05-07.laos
+    add: [thailand]
+- also:
+    id: cal.1962-05-11.laos-2
+    add: [thailand]
+- also:
+    id: cal.1962-05-11.laos-3
+    add: [thailand]
+- also:
+    id: cal.1962-05-12.laos
+    add: [thailand]
+- also:
+    id: cal.1962-05-12.laos-2
+    add: [thailand]
+- also:
+    id: cal.1962-05-13.laos
+    add: [thailand]
+- also:
+    id: cal.1962-06-11.laos
+    add: [thailand]
+- also:
+    id: cal.1962-07-02.laos
+    add: [thailand]
+- also:
+    id: cal.1964-03.vietnam
+    add: [thailand]
+- also:
+    id: cal.1964-09.vietnam-3
+    add: [thailand]
+- also:
+    id: cal.1964-12.vietnam-3
+    add: [thailand]
+- also:
+    id: cal.1965-02-11.vietnam-force-levels
+    add: [thailand]
+- also:
+    id: cal.1965-05-27.vietnam-force-levels
+    add: [thailand]
+- also:
+    id: cal.1965-07-10.vietnam-force-levels
+    add: [thailand]
+- also:
+    id: cal.1966-03-02.vietnam-congress
+    add: [thailand]
+- also:
+    id: cal.1966-08-08.vietnam-congress
+    add: [thailand]
+- also:
+    id: cal.1966-10-24.vietnam-asian-trip
+    add: [thailand]
+- also:
+    id: cal.1967-10-18.vietnam-barrier
+    add: [thailand]
+- also:
+    id: cal.1967-12-19.vietnam
+    add: [thailand]
+- also:
+    id: cal.1968-06-22.vietnam-air-war
     add: [thailand]
