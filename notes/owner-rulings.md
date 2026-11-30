@@ -956,3 +956,49 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The owner (Nov. 28, 2026, about 11:37 p.m.): "More generally, are all these units going to be on **all* the "Europe and the alliance" items? I've never been a fan of "Europe and the alliance" as originally implemented, and this seems to point up how inappropriate it is as a thread for merely "European" entries, rather than true "European Alliance" entries. I'd be wary of doing the same for Comecon, either. They're just regional groupings, not "matters that concern all member nations.""
 - Taken from the owner's words: a thread marked `region: true` in `sources/polities.yaml` (Europe and the Alliance, Comecon, Latin America, Africa, the Middle East, South Asia, Japan and Korea: Far East) lends no nations to the "Places:" line or the nation pages (`tools/bib/placepages.py`, `lent`); a subthread with its own row lends its own. 88 entries change beyond ruling 101. Comecon is given no nations.
 - Default taken: the visibility record still reads these rows as before (a separate question, in the proposal). The re-filing of the regional threads' entries is queued at item 5a (`notes/proposals/regional-threads-2026-11-28.md`).
+
+## 103. Poems, stories and films in the Chinese press (Nov. 29, 2026; a default)
+
+- The question: is a poem, story or film synopsis the paper prints an entry of the paper's day (R13, the press's own items), or a work of art with no political trace, passed over (R18)?
+- The audits disagreed. The Jan. 10 audit entered the poem "Homeward Dream" and the synopsis of *Five Red Clouds* (*Renmin ribao*, Jan. 10, 1960, p. 8). The Jan. 8 audit passed over Wang Kunlun's poem on the play "Kumu feng chun". The Jan. 12 audit passed over a paper-cut and a Mongolian painting.
+- Default taken: each stands as its audit left it. No rule is drawn yet.
+- Settled by the owner (Nov. 29, 2026): "Enter the omitted poem and the play. (We take a more permissive approach to the art and culture of the socialist states than we do for rest of the world.)" The rule: a poem, story, play, film, picture or other work of art or culture of a socialist state, or printed in its press, is an entry (R13), not passed over under R18; elsewhere R18 holds as written. Done: Wang Kunlun's poem and the play *Kumu feng chun* entered (`cal.1960-01-08.china-propaganda-12`, `-13`). Still to do by the rule, through a Sonnet reader and an Opus audit: the other works of art the batch passed over (each day's p. 8 verse, stories, sketches, pictures and cartoons; the paper-cut and the Mongolian painting of Jan. 12), listed in `notes/nyt/read-cn-press-196001*.md` and the audit notes.
+- Applies to: the Chinese press readings, Jan. 1–12, 1960 (`notes/nyt/audit-cn-press-196001*.md`). To undo: the entries are on p. 8 of each day, thread `china-propaganda`, found by `./bib find -l cal --since 1960-01 --until 1960-01 -t thread:china-propaganda`.
+
+## 104. News photographs (Nov. 29, 2026; a default)
+
+- Approved by the owner (Nov. 29, 2026): "I approve the other defaults."
+
+- The question: is a news photograph's caption an entry?
+- Default taken: a caption that reports a dated act or a present condition is an entry, dated by its report (R5, R15a). A photograph of a work of art, or of recreation with no political trace, is passed over (R18).
+- Applies to: the Chinese press readings of Jan. 1960; later newspaper readings. To undo: the entries' cites name the caption ("(photograph)"); the audit notes list them.
+
+## 105. Factory, farm and city reports (Nov. 29, 2026; a default)
+
+- Approved by the owner (Nov. 29, 2026): "I approve the other defaults."
+
+- The question: is a plant's, a commune's or a city's report of its output, its campaign or its new tools an entry, when it gives no day of its own?
+- Default taken: yes, each a dated report (R15a), dated "By" the report's day, with "Check: the day". Totals for 1959 alone, with no act in 1960, stay out (R1, R18). A plan or target with no date of its own is not entered; a planned act with a date is its own entry, with "Check: that it took place as announced".
+- They are many: most of the China economy and agriculture entries of the batch (232 of 971).
+- Applies to: the Chinese press readings, and the like matter in any later reading.
+
+## 106. An audit entering an item the reader read and ruled out (Nov. 29, 2026; a default)
+
+- Approved by the owner (Nov. 29, 2026): "I approve the other defaults."
+
+- The question: the owner's rule (Nov. 28, 2026) is that an audit never makes the first reading of anything. Does an audit break it by entering an item the reader read but passed over?
+- Default taken: no. The reader made the first reading; the audit corrects its ruling. An item the reader did not reach, or left for an auditor, went back to the Sonnet reader first (Jan. 8: six items; Jan. 12: the Franco–Tomás talks).
+- Applies to: the audits of Jan. 6–12, 1960, and later audits. To undo: each audit note lists the entries it added; they go to a Sonnet reader, then back to an audit.
+
+## 107. Two county names printed in 1960 (Nov. 29, 2026; a default)
+
+- Approved by the owner (Nov. 29, 2026): "I approve the other defaults."
+
+- The question: *Renmin ribao*, Jan. 6, 1960, prints 屯长县 (Shanxi) and 西礼县 (Gansu), names in no gazetteer of the tree.
+- Default taken: written as the page prints them, Tunchang and Xili, each with a Check. The Jan. 6 audit reads them as counties merged in 1958–61: Tunliu with Zhangzi, Xihe with Li.
+- Applies to: `cal.1960-01-06.*` and `cal.1960-01-05.*` entries naming them.
+
+## 108. The span for the Chinese press batch (Nov. 29, 2026; the owner's ruling)
+
+- The owner (Nov. 29, 2026, 1:39 p.m.): "An exception for this batch. Include events from January 1, 1960 on".
+- Done: events of Jan. 1–5, 1960, entered from the papers of Jan. 6–12; the January 1960 section of the calendar (`lists/cal/list.yaml`) opens on Jan. 1. Three tools still name Jan. 6 as the span's first day (`tools/bib/committees.py`, `hearings.py`, `executive_sources.py`) and were left as they are, the exception being for this batch.
