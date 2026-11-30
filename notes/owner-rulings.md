@@ -1003,7 +1003,13 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The owner (Nov. 29, 2026, 1:39 p.m.): "An exception for this batch. Include events from January 1, 1960 on".
 - Done: events of Jan. 1–5, 1960, entered from the papers of Jan. 6–12; the January 1960 section of the calendar (`lists/cal/list.yaml`) opens on Jan. 1. Three tools still name Jan. 6 as the span's first day (`tools/bib/committees.py`, `hearings.py`, `executive_sources.py`) and were left as they are, the exception being for this batch.
 
-## 109. Threads for Italy and Yugoslavia (Nov. 29, 2026)
+## 109. Sport in the socialist states (Nov. 30, 2026; a default)
+
+- The question: does the owner's Nov. 29 rule on the art and culture of the socialist states (item 103) take in their sport?
+- Default taken: no. The owner's words name art and culture; R18's sport clause stands. Passed over in the Chinese press, Jan. 6–12, 1960: the national ice-sports meet (opening Jan. 5), the Peking Spring Festival race, Sun Hongxia's skating records. The art pass also entered the papers' "Little Knowledge" science notes as culture.
+- Applies to: the Chinese press art pass (`notes/nyt/read-cn-press-art.md`) and later readings. To undo: the three items are listed there under "Still out".
+
+## 110. Threads for Italy and Yugoslavia (Nov. 29, 2026)
 
 - The owner's words: "Do create threads for Yugoslavia and Italy. Another session has created a Thailand thread that will be on main after its PR and merge has run." (In answer to the July 1–8, 1960 FRUS reader's proposal of threads for Thailand, Yugoslavia and Italy.)
 - Done: `cal.thread.italy` ("Italy: the governments and the parties.") and `cal.thread.yugoslavia` ("Yugoslavia: Tito, the party and the government, between the blocs.") in `lists/cal/th.yaml`; their nations (`it`, `yu`) in `sources/polities.yaml`, not regions.

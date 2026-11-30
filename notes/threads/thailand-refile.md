@@ -1,6 +1,6 @@
 # Thailand: the refile
 
-The pass over the entries that name Thailand, under `notes/owner-rulings.md`, ruling 109, and the owner's words of Nov. 29, 2026. The patch is `inbox/2026-11-29-threads-thailand.yaml`; `./bib patch-check`: 0 errors, 0 warnings. Each line: the entry, its old thread, the change, a few words why.
+The pass over the entries that name Thailand, under `notes/owner-rulings.md`, ruling 110, and the owner's words of Nov. 29, 2026. The patch is `inbox/2026-11-29-threads-thailand.yaml`; `./bib patch-check`: 0 errors, 0 warnings. Each line: the entry, its old thread, the change, a few words why.
 
 - cal.1960-07-04.japan-and-korea-far-east: japan-and-korea-far-east to thailand, no also; King Bhumibol lands in New York.
 - cal.1960-07-05.japan-and-korea-far-east: japan-and-korea-far-east to thailand, no also; King Bhumibol parade and reception.
