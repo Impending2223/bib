@@ -6,7 +6,7 @@ Work in /home/user/bib (branch `ccr-0624e205-azmdic`). Read `CLAUDE.md` and `not
 The owner's words, Nov. 29, 2026: "Do create threads for Yugoslavia and Italy." And Nov. 28, 2026, of Europe and the Alliance: "I've never been a fan of "Europe and the alliance" as originally implemented, and this seems to point up how inappropriate it is as a thread for merely "European" entries, rather than true "European Alliance" entries."
 
 Sources:
-- The pass's brief `notes/briefs/threads-italy-yugoslavia.md`, its patch `inbox/2026-11-29-threads-italy-yugoslavia.yaml` (33 refiled by `edit`, 51 given `also:`) and its note `notes/threads/italy-yugoslavia-refile.md`; `notes/owner-rulings.md`, ruling 103.
+- The pass's brief `notes/briefs/threads-italy-yugoslavia.md`, its patch `inbox/2026-11-29-threads-italy-yugoslavia.yaml` (33 refiled by `edit`, 51 given `also:`) and its note `notes/threads/italy-yugoslavia-refile.md`; `notes/owner-rulings.md`, ruling 109.
 - The candidate lists `notes/frus-reading/refile-italy-candidates.txt` and `refile-yugoslavia-candidates.txt`, and `./bib find` / `./bib show` for every entry.
 
 Assignment:
