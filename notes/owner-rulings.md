@@ -1008,3 +1008,9 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The question: does the owner's Nov. 29 rule on the art and culture of the socialist states (item 103) take in their sport?
 - Default taken: no. The owner's words name art and culture; R18's sport clause stands. Passed over in the Chinese press, Jan. 6–12, 1960: the national ice-sports meet (opening Jan. 5), the Peking Spring Festival race, Sun Hongxia's skating records. The art pass also entered the papers' "Little Knowledge" science notes as culture.
 - Applies to: the Chinese press art pass (`notes/nyt/read-cn-press-art.md`) and later readings. To undo: the three items are listed there under "Still out".
+
+## 110. Song Yongyi's databases as a source (Nov. 30, 2026; a default)
+
+- The question: Song Yongyi's *Great Leap Forward–Great Famine Database* 中国大跃进-大饥荒数据库, and its companions, give each document's text and date, but name its source at most as a kind of place ("a Gansu provincial archive", "a library in the United States", "typed from a reprint of the document"), with no file number or page. Can the calendar cite them?
+- Default taken: yes. The cite is to the database, by the document's title and date (a database has no pages). The source line is carried in the note as the document's stated provenance, in the database's words, translated; where it gives none, "Check: the document's source". Where a book in the tree prints the same document, the book is cited first and the database after it. "Made public:" is the database's first durable open edition, once its year is found; until then, "Check: the database's edition".
+- Applies to: the Banned Historical Archives' copies of the databases, and the databases however reached (`notes/briefs/bha-session.md`). To undo: the entries cite the database's card.
