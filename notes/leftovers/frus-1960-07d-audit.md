@@ -13,7 +13,7 @@ I read all 53 documents on `notes/frus-reading/1960-07d.tsv` in `sources/frus-te
 - 119 ops were corrected, by the kinds of fault listed below.
 - One add was moved to another date. The Rambouillet meeting was dated July 20–30. It is now `cal.1960-07-29.europe-and-the-alliance-france`, July 29–30. The editorial note (VII, pt. 1, doc. 120) prints "July 20–30", but docs. 119 n.4 and VII, pt. 2, doc. 192 n.4 both give July 29–30. The old id's claim was dropped from the ledger.
 - No op was struck.
-- New: 68 adds, each claimed in the ledger first. Also 10 primary ops, 4 check ops and 3 follows ops on entries already in the tree or in this patch, and 6 place-key ops (dhahran, idlewild, cojimar, coban, quemoy, montebello).
+- New: 68 adds, each claimed in the ledger first. Also 1 edit (`part_of` on 07c's Iran item), 10 primary ops, 4 check ops and 3 follows ops on entries already in the tree or in this patch, and 6 place-key ops (dhahran, idlewild, cojimar, coban, quemoy, montebello).
 
 ## What was corrected, by kind
 
@@ -99,9 +99,9 @@ New links:
 
 The two July 27 Hawk entries now have a link. Herter's approval of Merchant's memorandum against the Hawks (`cal.1960-07-27.middle-east`) follows the meeting (`cal.1960-07-27.middle-east-3`). The basis is the record of the meeting, doc. 161: Herter opens for selling the Hawks and the meeting concludes against. Pairs left unlinked, with the pages read: on July 25, Lumumba at the UN lunch and the 453d meeting (docs. 147 and 148: Herter's "after being entertained by the UN at lunch today" gives no order); on July 28, the Herter–Green call and the "By July 28" talk with Eisenhower and note to Green (doc. 568: those two may be of earlier days); on May 13, Lange's protest and his Storting statement (doc. 301: the protest may be of an earlier day).
 
-## Ops on entries that only patch frus-1960-07c adds
+## Ops on entries that patch frus-1960-07c added
 
-`primary` and `add-words` on `cal.1960-07-25.transition-and-staff-nsc`, and `primary` on `cal.1960-07-21.vietnam`. Both carry NSC 6012 (XVI, doc. 65), which was checked against its page. Patch frus-1960-07c must merge first. 07c's `cal.1960-07-25.middle-east` (Dulles on Iran at the 453d meeting) is an item of this patch's parent, `cal.1960-07-25.transition-and-staff-nsc-2`. No additive op sets `part_of`, so after both merges the merger should set `part_of: cal.1960-07-25.transition-and-staff-nsc-2` on it by an edit. The parent's note already cites XII, doc. 295 for the Iran item. No other event is entered in both patches. The entries of 07c on these days (the Tehran telegram of July 27, the Philippine air talks of July 25, Korea of July 22 and 29) are distinct events.
+While this audit ran, frus-1960-07c was merged (commit a4c6a4d), so its entries are now in the tree. The ops on them are `primary` and `add-words` on `cal.1960-07-25.transition-and-staff-nsc`, and `primary` on `cal.1960-07-21.vietnam`. Both carry NSC 6012 (XVI, doc. 65), which was checked against its page. patch-check now tests these ops against the tree, and they pass. 07c's `cal.1960-07-25.middle-east` (Dulles on Iran at the 453d meeting) is an item of this patch's parent meeting. An `edit` (base e1bf62fe, read after 07c's merge) now sets its `part_of: cal.1960-07-25.transition-and-staff-nsc-2`. The parent's note cites XII, doc. 295 for the Iran item. No other event is entered in both patches. The 07c entries of these days (the Tehran telegram of July 27, the Philippine air talks of July 25, Korea of July 22 and 29) are distinct events.
 
 ## Duplicate flags for the merge
 
