@@ -1,6 +1,6 @@
 # FRUS 1960-07c: style redraft against the comparables
 
-Written for the owner. The patch is `inbox/2026-11-29-frus-1960-07c-style.yaml`. `./bib patch-check` shows 0 errors (53 warnings, all "sets only n", which only say a reword of the note is not an addition). It is not merged, built or audited.
+Written for the owner. The audit, `notes/leftovers/frus-1960-07c-style-audit.md`, corrects three points of the account below (marked) and the patch itself. The patch is `inbox/2026-11-29-frus-1960-07c-style.yaml`. `./bib patch-check` shows 0 errors (53 warnings, all "sets only n", which only say a reword of the note is not an addition). It is not merged, built or audited.
 
 ## The norm the comparables show
 
@@ -14,11 +14,11 @@ How a telegram or memorandum is given: by its number or kind, then a colon, then
 
 Length of `c`: the median is 195 characters; 74 of the 82 are under 400 characters and one is over 800. Before this redraft the 210 entries had a median of 215, 60 over 400 and 19 over 800.
 
-How the note gives the FRUS document: "FRUS 1958–60, XIV, doc. [157](link)", the link on the number; several documents of one volume as "docs. [570](link), [571](link)" (cal.1960-08-06.cuba); after the number a short parenthetical saying what the document is or what it is cited for: "(MacArthur to Goodpaster)" (cal.1960-06-10.japan-and-korea), "(editorial note: ...)" (cal.1960-08-12.japan-and-korea), "(the synopsis; Sarit a relative of Phoumi's)" (cal.1960-08-15.laos-3). A pinpoint is "n.3" after the number (cal.1960-08-15.laos-7).
+How the note gives the FRUS document (corrected by the audit): a single document is linked whole, "[FRUS 1958–60, XIV, doc. 157](link)", as in about 2,000 places in the calendar; several documents of one volume as "docs. [570](link), [571](link)", the numbers alone linked (cal.1960-08-06.cuba). A few comparables link only the number of a single document; they depart from the calendar's form. After the cite comes a short parenthetical saying what the document is or what it is cited for: "(MacArthur to Goodpaster)" (cal.1960-06-10.japan-and-korea), "(editorial note: ...)" (cal.1960-08-12.japan-and-korea), "(the synopsis; Sarit a relative of Phoumi's)" (cal.1960-08-15.laos-3). A pinpoint is "n.3" after the number (cal.1960-08-15.laos-7).
 
-Order of the note's parts: the record, then the works, then "The order:", then "See [[id]]", then "To check:", then "Names:", then "Check:". Examples: cal.1960-08-14.laos (record, works, To check, See, Names); cal.1960-08-15.laos-2 (record, The order, To check, See, Names); cal.1960-08-15.laos-4 (record, See, Names, Check, Check).
+Order of the note's parts (corrected by the audit): the record, then the works, then "The order:", then "To check:", then "See [[id]]", then "Names:", then "Check:". Examples: cal.1960-08-14.laos (record, works, To check, See, Names); cal.1960-08-15.laos-2 (record, The order, To check, See, Names); cal.1960-08-15.laos-4 (record, See, Names, Check, Check).
 
-How the unread archival document is given in "To check:": in lower case, without the year, with the archive and file, then "(cited by FRUS 1958–60, XVI, doc. 363 n.3)", the document number not linked: cal.1960-08-15.laos-7, cal.1960-08-14.laos, cal.1960-07-10.cuba, cal.1960-07-11.cuba, cal.1960-07-09.cuba-4. The same unlinked form is used for the repeat of a document in "The order:" (cal.1960-08-15.laos-2).
+How the unread archival document is given in "To check:": in lower case, without the year, with the archive and file, then "(cited by FRUS 1958–60, XVI, doc. 363 n.3)", the document number not linked: cal.1960-08-15.laos-7, cal.1960-08-14.laos, cal.1960-07-10.cuba, cal.1960-07-11.cuba, cal.1960-07-09.cuba-4. The same unlinked form is used for the repeat of a document in "The order:" (cal.1960-08-15.laos-2). (Added by the audit:) Where a FRUS note or editorial note cites a document FRUS does not print, its file goes behind "To check:" whole; only the file of the printed document itself leaves the note. Where "cited by" names a document not linked earlier in the note, its cite is linked (cal.1960-06-30.congo).
 
 ## What I changed
 
