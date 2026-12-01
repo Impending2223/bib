@@ -956,3 +956,79 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The owner (Nov. 28, 2026, about 11:37 p.m.): "More generally, are all these units going to be on **all* the "Europe and the alliance" items? I've never been a fan of "Europe and the alliance" as originally implemented, and this seems to point up how inappropriate it is as a thread for merely "European" entries, rather than true "European Alliance" entries. I'd be wary of doing the same for Comecon, either. They're just regional groupings, not "matters that concern all member nations.""
 - Taken from the owner's words: a thread marked `region: true` in `sources/polities.yaml` (Europe and the Alliance, Comecon, Latin America, Africa, the Middle East, South Asia, Japan and Korea: Far East) lends no nations to the "Places:" line or the nation pages (`tools/bib/placepages.py`, `lent`); a subthread with its own row lends its own. 88 entries change beyond ruling 101. Comecon is given no nations.
 - Default taken: the visibility record still reads these rows as before (a separate question, in the proposal). The re-filing of the regional threads' entries is queued at item 5a (`notes/proposals/regional-threads-2026-11-28.md`).
+
+## 103. Poems, stories and films in the Chinese press (Nov. 29, 2026; a default)
+
+- The question: is a poem, story or film synopsis the paper prints an entry of the paper's day (R13, the press's own items), or a work of art with no political trace, passed over (R18)?
+- The audits disagreed. The Jan. 10 audit entered the poem "Homeward Dream" and the synopsis of *Five Red Clouds* (*Renmin ribao*, Jan. 10, 1960, p. 8). The Jan. 8 audit passed over Wang Kunlun's poem on the play "Kumu feng chun". The Jan. 12 audit passed over a paper-cut and a Mongolian painting.
+- Default taken: each stands as its audit left it. No rule is drawn yet.
+- Settled by the owner (Nov. 29, 2026): "Enter the omitted poem and the play. (We take a more permissive approach to the art and culture of the socialist states than we do for rest of the world.)" The rule: a poem, story, play, film, picture or other work of art or culture of a socialist state, or printed in its press, is an entry (R13), not passed over under R18; elsewhere R18 holds as written. Done: Wang Kunlun's poem and the play *Kumu feng chun* entered (`cal.1960-01-08.china-propaganda-12`, `-13`). Still to do by the rule, through a Sonnet reader and an Opus audit: the other works of art the batch passed over (each day's p. 8 verse, stories, sketches, pictures and cartoons; the paper-cut and the Mongolian painting of Jan. 12), listed in `notes/nyt/read-cn-press-196001*.md` and the audit notes.
+- Applies to: the Chinese press readings, Jan. 1–12, 1960 (`notes/nyt/audit-cn-press-196001*.md`). To undo: the entries are on p. 8 of each day, thread `china-propaganda`, found by `./bib find -l cal --since 1960-01 --until 1960-01 -t thread:china-propaganda`.
+
+## 104. News photographs (Nov. 29, 2026; a default)
+
+- Approved by the owner (Nov. 29, 2026): "I approve the other defaults."
+
+- The question: is a news photograph's caption an entry?
+- Default taken: a caption that reports a dated act or a present condition is an entry, dated by its report (R5, R15a). A photograph of a work of art, or of recreation with no political trace, is passed over (R18).
+- Applies to: the Chinese press readings of Jan. 1960; later newspaper readings. To undo: the entries' cites name the caption ("(photograph)"); the audit notes list them.
+
+## 105. Factory, farm and city reports (Nov. 29, 2026; a default)
+
+- Approved by the owner (Nov. 29, 2026): "I approve the other defaults."
+
+- The question: is a plant's, a commune's or a city's report of its output, its campaign or its new tools an entry, when it gives no day of its own?
+- Default taken: yes, each a dated report (R15a), dated "By" the report's day, with "Check: the day". Totals for 1959 alone, with no act in 1960, stay out (R1, R18). A plan or target with no date of its own is not entered; a planned act with a date is its own entry, with "Check: that it took place as announced".
+- They are many: most of the China economy and agriculture entries of the batch (232 of 971).
+- Applies to: the Chinese press readings, and the like matter in any later reading.
+
+## 106. An audit entering an item the reader read and ruled out (Nov. 29, 2026; a default)
+
+- Approved by the owner (Nov. 29, 2026): "I approve the other defaults."
+
+- The question: the owner's rule (Nov. 28, 2026) is that an audit never makes the first reading of anything. Does an audit break it by entering an item the reader read but passed over?
+- Default taken: no. The reader made the first reading; the audit corrects its ruling. An item the reader did not reach, or left for an auditor, went back to the Sonnet reader first (Jan. 8: six items; Jan. 12: the Franco–Tomás talks).
+- Applies to: the audits of Jan. 6–12, 1960, and later audits. To undo: each audit note lists the entries it added; they go to a Sonnet reader, then back to an audit.
+
+## 107. Two county names printed in 1960 (Nov. 29, 2026; a default)
+
+- Approved by the owner (Nov. 29, 2026): "I approve the other defaults."
+
+- The question: *Renmin ribao*, Jan. 6, 1960, prints 屯长县 (Shanxi) and 西礼县 (Gansu), names in no gazetteer of the tree.
+- Default taken: written as the page prints them, Tunchang and Xili, each with a Check. The Jan. 6 audit reads them as counties merged in 1958–61: Tunliu with Zhangzi, Xihe with Li.
+- Applies to: `cal.1960-01-06.*` and `cal.1960-01-05.*` entries naming them.
+
+## 108. The span for the Chinese press batch (Nov. 29, 2026; the owner's ruling)
+
+- The owner (Nov. 29, 2026, 1:39 p.m.): "An exception for this batch. Include events from January 1, 1960 on".
+- Done: events of Jan. 1–5, 1960, entered from the papers of Jan. 6–12; the January 1960 section of the calendar (`lists/cal/list.yaml`) opens on Jan. 1. Three tools still name Jan. 6 as the span's first day (`tools/bib/committees.py`, `hearings.py`, `executive_sources.py`) and were left as they are, the exception being for this batch.
+
+## 109. Sport in the socialist states (Nov. 30, 2026; a default)
+
+- The question: does the owner's Nov. 29 rule on the art and culture of the socialist states (item 103) take in their sport?
+- Default taken: no. The owner's words name art and culture; R18's sport clause stands. Passed over in the Chinese press, Jan. 6–12, 1960: the national ice-sports meet (opening Jan. 5), the Peking Spring Festival race, Sun Hongxia's skating records. The art pass also entered the papers' "Little Knowledge" science notes as culture.
+- Applies to: the Chinese press art pass (`notes/nyt/read-cn-press-art.md`) and later readings. To undo: the three items are listed there under "Still out".
+
+## 110. Threads for Italy and Yugoslavia (Nov. 29, 2026)
+
+- The owner's words: "Do create threads for Yugoslavia and Italy. Another session has created a Thailand thread that will be on main after its PR and merge has run." (In answer to the July 1–8, 1960 FRUS reader's proposal of threads for Thailand, Yugoslavia and Italy.)
+- Done: `cal.thread.italy` ("Italy: the governments and the parties.") and `cal.thread.yugoslavia` ("Yugoslavia: Tito, the party and the government, between the blocs.") in `lists/cal/th.yaml`; their nations (`it`, `yu`) in `sources/polities.yaml`, not regions.
+- Defaults taken: the statements' wording, as above. An entry whose chief matter is the country (its own politics and government, or its dealings with another power where the country is the matter) is refiled there, its old thread into `also:` where it still holds it; one where the country is a second matter takes the thread in `also:`; a passing mention stays. Sonnet refiling pass (`notes/briefs/threads-italy-yugoslavia.md`), then an Opus audit. The two FRUS patches of July 1960 refile their own entries in their audits. Thailand's entries wait for the other session's thread to reach main.
+- To overrule: other statements; a narrower refiling (only the entries now under Europe and the Alliance); or subthreads of Europe and the Alliance instead of threads of their own.
+- Amended, the refiling's Opus audit (Nov. 29, 2026; `notes/threads/italy-yugoslavia-refile-audit.md`). Defaults taken: Brezhnev's receptions and visits with a foreign leader stay under Soviet Union: Leadership, the visitor's country in `also:` (the tree's practice for all 27 such entries); a leg of a trip that is an event of its own (Kennedy in Europe, Nixon at Rome) stays under the trip, the country in `also:`; Europe and the Alliance stays only where an entry holds Alliance matter (dropped from ten Italian entries; kept on Humphrey with Saragat, Apr. 1, 1967); the drafting of a text about a country takes that country's thread; the Holy See is not Italy and has no thread. Result: 18 entries refiled (Italy 13, Yugoslavia 5), 96 given the thread in `also:`. Not swept: other entries holding Europe and the Alliance only for an Italian or Yugoslav mention. Missing, for a source reading: Gronchi in Moscow (Feb. 1960), Fanfani in Moscow (Aug. 1961), Khrushchev in Yugoslavia (Aug. 1963), the Italian Communist congress (Jan. 1966), the Skopje earthquake (July 1963).
+- Amended, the July 9–15, 1960 FRUS audit (Nov. 29, 2026): a National Security Council meeting of several items is one entry (`cal.1960-07-15.transition-and-staff-nsc`, filed under the NSC thread), each item a part of it (`part_of`). To overrule: each item its own entry under its matter's thread, or the meeting under another thread.
+- Amended, Thailand (the owner, Nov. 29, 2026: "I believe Thailand has landed. If it hasn't, then my claim that the other session was adding a Thailand thread is mistaken, and you should add one in this one."). The thread, made on main by another session, held 13 entries. The same rules refiled the calendar to it (`notes/briefs/threads-thailand.md`, Sonnet then Opus; `notes/threads/thailand-refile-audit.md`): 29 entries refiled (a Thai act or consent the matter: the King's visit of July 1960, Sarit's and Thanat's statements, aid to Thailand, the Rusk–Thanat guarantee, Thai consent to American aircraft and bases, the hearings on the commitment), 88 given it in `also:` (receptions and trip legs, SEATO meetings at Bangkok, Chinese statements on Thai acts, the May 1962 forces under Laos). The air war flown from Thai bases stays with the war. Waits for a source reading: three entries holding two events (`cal.1967-01-06.vietnam-operations`, `cal.1964-06-19.laos`, `cal.1967-11-13.vietnam-air-war`); a possible duplicate (`cal.1962-03.laos`, `cal.1962-03-06.laos`); events with no entry (the Thai announcement of May 3, 1966; the offer of Dec. 30, 1966; the announcement of Jan. 18, 1967 on the bases; the O Smach and Battambang incidents).
+
+## 111. The FRUS July 1960 entries redrafted to the calendar's style (Nov. 29, 2026)
+
+- The owner's words: "The style of these entries seems to depart from the calendar norm. Could you assign an agent to audit and redraft these against a prior and/or post-July batch of comparables?"
+- Done: the 369 entries of the July 1–15, 1960 FRUS run held to the 82 FRUS-cited entries of June–Aug. 1960 written before it, Sonnet then Opus, a half each (`notes/leftovers/frus-1960-07{a,b}-style{,-audit}.md`, which set out the norm with the comparables that show it): 303 entries reworded (`kind: reword`), no fact changed; where a redraft had shifted a fact, the audit put it back against the document.
+- Defaults taken: a single FRUS document is cited linked whole ("[FRUS 1958–60, XIV, doc. 127](…)", the calendar's form in about 2,200 places), the numbers alone linked where one cite names several documents ("FRUS 1958–60, XII, docs. [297](…), [298](…)"); classification markings and archive files out of the line, a file a FRUS note cites behind "To check: … (cited by FRUS …, doc. N n.M)"; the note's parts in CLAUDE.md's order, "Check:" last (the comparables are split on it); no place or hour added at the head of a line where the comparables keep it in the fields (about a dozen of 82 open with a place, one with an hour).
+- To overrule: another cite form, "Check:" after the record, or the hour at the head of a line.
+
+## 112. A FRUS entry that sums up a long telegram: its length (Nov. 29, 2026)
+
+- The question: many FRUS entries of July 16–31, 1960 sum up a whole telegram or memorandum, six to twenty facts each. The style redraft clipped their words but kept every fact, as its brief asked, and cut their length by about 3 percent: 60 lines are still over 400 characters and 15 over 800, where the older FRUS entries of June–Aug. 1960 run to a median of about 195 and few pass 400 (`notes/leftovers/frus-1960-07c-style.md`, which names the six longest).
+- Default taken: every fact the document gives stays in the line; the line is clipped in its words only, as ruling 111 did for July 1–15. A long line stays long.
+- Where it applies: the FRUS entries of July 1960 (the runs 07a–07d) and later FRUS runs.
+- To overrule: a line that sums up a telegram keeps its chief points only, the rest dropped (the document stays cited for them), and the long lines are redone by rule.
