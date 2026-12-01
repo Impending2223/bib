@@ -1032,3 +1032,9 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Default taken: every fact the document gives stays in the line; the line is clipped in its words only, as ruling 111 did for July 1–15. A long line stays long.
 - Where it applies: the FRUS entries of July 1960 (the runs 07a–07d) and later FRUS runs.
 - To overrule: a line that sums up a telegram keeps its chief points only, the rest dropped (the document stays cited for them), and the long lines are redone by rule.
+
+## 103. R8a: a record's entry gives its substance (Nov. 30, 2026)
+
+- The owner (Nov. 30, 2026, of the FRUS entries of July 1960): "They left interesting material in the document, unused ... What are the considerations??? What's the initiative??? ... What paragraph??? What action??? What are the stakes here??? ... "telegram 18," "airgram A–2"! Who cares???"
+- Written into the reader's brief as R8a (from the owner's words): the line gives the act and its substance; a document's form, number and transmission go in the cite; a covering memorandum is no entry where what it covers is entered; a meeting's housekeeping stays out; a rich record may take several entries or a longer line. Added to the FRUS reading and audit templates. The diagnosis: `notes/proposals/frus-july-1960-what-went-wrong-2026-11-30.md`.
+- Default taken: the repair of July 1960, a trial on July 1–8 first (two Sonnet readers, then an Opus audit), shown to the owner before July 9–31 and the 70 older lines with telegram numbers. Its place: first in the queue, since it repairs entries on the site.
