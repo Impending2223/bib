@@ -721,3 +721,13 @@ Batch 7 (already in):
 - Wed. Dec. 2 (6 a.m. PT): FRUS May list 2 audited (72 adds; 13 added; the NATO edit corrected) and merged. Open: docs. 342, 343 and 516 not checked word by word.
 - Wed. Dec. 2 (6:06 a.m. PT): FRUS May list 5 read (48 adds; the Paris summit's May 17–18 meetings as parents); its audit launched (to save at 6:45 and resume after 5 p.m. if unfinished).
 - Wed. Dec. 2 (early a.m. PT): FRUS May list 4 read (61 adds); its audit waits for 5 p.m. (too little time before the pause).
+- Wed. Dec. 2 (6:30 a.m. PT): FRUS May list 5 audit stopped early for the pause, partly done (17 of 27 documents re-read; patch passes patch-check). To resume after 5 p.m.: SendMessage to its agent (or a fresh Opus audit from notes/leftovers/frus-1960-05-5-audit.md "Still to do").
+
+**To resume at 5 p.m. Pacific, Wed. Dec. 2:**
+1. FRUS May list 5 audit: finish (IX 181–183, 186, 188, 189; VII pt. 2 172; XIX 332; V supp. ETA-32; VII pt. 1 117 second half; the I 164 acts; day order), then merge after list 4.
+2. FRUS May list 4 audit: if unfinished at the pause, finish; then merge list 4, then list 5. Combine cal.1960-05-16.indonesia-3 into list 4's cal.1960-05-15.indonesia if one act.
+3. FRUS May lists 6–8: readers, then audits. Then June 1960 (survey re-run, lists, briefs from $S/mkmonth.py).
+4. The Center's documents: July 1960 (vol. 34; brief from notes/briefs/cc-wenjian-TEMPLATE.md as done for June).
+5. Waiting items 3 (notes/frus-reading/waiting-for-a-reader.md, the unmarked lines): a Sonnet reader, then an audit.
+6. Follow-ups in the hand-off above (frus-joins row for amery-julian; Watson claim rows on cal.1960-04-01.defense; Check on cal.1960-03-23.latin-america; 'To check: the memoranda.' on cal.1960-04-11.transition-and-staff-nsc; See links from Macmillan/de Gaulle replies).
+7. PR #253's deploy check fires at 7:35 a.m. PT (in the pause: record only).
