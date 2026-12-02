@@ -630,3 +630,4 @@ Batch 7 (already in):
 - Tue. Dec. 1, 8:23 p.m.: CKXX Jan. 13 audited (381,511 tokens: 42 → 66 new entries, 11 missed items and splits, 13 planned acts, 3 ops on tree entries; RMRB left alone); its merge queued behind the build. Cost so far for one CKXX day: reader ~312,000 (with RMRB's 8 pages read) + audit ~382,000. A clean CKXX-only reader figure still to come.
 - Tue. Dec. 1, 8:28 p.m.: full build passed (the July FRUS repair, the document numbers, the Drive cards); CKXX Jan. 13 merged (66 entries); check 0 errors. PR to main.
 - Tue. Dec. 1, 8:28 p.m.: PR #250 merged to main (the July FRUS repair, document numbers, CKXX Jan. 13, the Drive cards); deploy to verify.
+- Tue. Dec. 1, 8:33 p.m.: CKXX Jan. 14 audited (343,201 tokens: 7 new entries, Francis Case not Clifford, Newsweek re-dated, the Figaro article out of the span, a Cambodia thread, ruling 119) and merged; the register given cambodia: [kh].

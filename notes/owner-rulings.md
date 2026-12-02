@@ -1066,3 +1066,9 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The owner: "I'll take your recommendation on RMRB. Put the removed RMRB entries somewhere in the bowels of the repository. Have the readers/auditors keep a "passed over by Rule XYZ" log for the excluded RMRB entries."
 - Ruled: way 3 of `notes/proposals/renmin-ribao-domestic-reports-2026-12-01.md`, written into the reader's brief as R26b; it replaces ruling 105 for *Renmin ribao*. The trial's entries that fail R26b are removed from the calendar and kept whole in `notes/archive/rmrb-passed-over-1960-01.yaml`, each with the clause it fails; every later reading logs what it passes over under R26b in `notes/nyt/passed-over-rmrb-YYYY-MM.tsv`.
 - Default taken: an entry that also cites another source than *Renmin ribao* stays, the paper's cite kept; only an entry resting on the paper alone is removed. *Renmin ribao* reading resumes, after FRUS and *Cankao xiaoxi* in the owner's order (ruling 117), once the trial's entries are re-ruled.
+
+## 119. A thread for Cambodia (Dec. 1, 2026; a default)
+
+- The question (the reader of *Cankao xiaoxi*, Jan. 14, 1960): Sihanouk's article on Yugoslavia, filed under Yugoslavia for want of a Cambodia thread.
+- Default taken (its audit, on R2 and the precedent of Canada, Mongolia and Singapore): a thread for Cambodia, `cal.thread.cambodia`, after Burma; the article filed there with Yugoslavia in `also`; the thread given its nation in the register (`sources/polities.yaml`, `cambodia: [kh]`). No existing entry moves now: about 400 entries tagged as Cambodian stay in their threads until the regional threads' re-filing (queue item 5a) takes them up.
+- To overrule: say so, and the one entry goes back to Yugoslavia.
