@@ -718,3 +718,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (6 a.m. PT): FRUS May list 3 audited (75 ops; 20 added; 'TC' is the Trusteeship Council, with a Check on the U.S. vote) and merged. Left under R18 by its audit: McCloy's forwarding of Brandt's letter (May 2) and the Mission's copy (Apr. 29).
 - Wed. Dec. 2 (6 a.m. PT): FRUS May list 1 audited (63 ops; 18 added; the three May 1 'set for' entries borne out) and merged.
 - Wed. Dec. 2 (5:45 a.m. PT): FRUS May readers 4 and 5 launched (save by 6:45; their audits after 5 p.m.).
+- Wed. Dec. 2 (6 a.m. PT): FRUS May list 2 audited (72 adds; 13 added; the NATO edit corrected) and merged. Open: docs. 342, 343 and 516 not checked word by word.
