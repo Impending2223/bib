@@ -8,7 +8,7 @@ The list itself is `notes/archives/bha-catalogue-2026-12-02.tsv`, one row per bo
 
 - The Hugging Face copy is out of date. It holds 5,258 config files. The archive's GitHub repos hold 7,163.
 - The GitHub repos are `banned-historical-archives/banned-historical-archives0` to `…30`. Each has a branch called `config` that holds only the config files. Those are what the script reads.
-- Archives 13 and 26 hold no config files. They hold plain-text files only.
+- Archives 13 and 26 have no config files, only a README.
 - Two config files carry one id (`fb28741c-…`, archives1, the same speech by Zhang Chunqiao). The catalogue keeps the first. So 7,163 files make 7,162 books.
 - The first look said about 2,580 books. That was the Hugging Face copy at that time. The archive has grown, and the first look missed the GitHub branches.
 
@@ -59,7 +59,7 @@ These twenty hold 11,891 of the 14,374 articles. The two databases and the eight
 - In the span, only three books match outright: *Xuexi wenjian* (two volumes) and the Cultural Revolution database. Thirty-one more match doubtfully.
 - The Cultural Revolution database is on the card `w.song-yongyi-zhongguo-wenhua-dageming-wenku`. The archive's copy is a second copy of a work we have.
 - The famine and anti-rightist databases have no card.
-- *Mao Zedong quanji* has no card. A search for the title finds none. Its volumes 43 to 50 (1959 to 1970) hold 1,494 articles in the span.
+- *Mao Zedong quanji* has no card. A search for the title finds none. Its volumes 43 to 50 (1959 to 1970) hold 1,514 articles in the span.
 - *Zhonggong dangshi jiaoxue cankao ziliao* has a card (`w.zhonggong-dangshi-jiaoxue-cankao`, "24 vols."). The archive holds volumes 25 and 26. The card is the same series, but it counts 24 volumes, so these two volumes may not be on it.
 - *Wuchanjieji wenhua dageming cankao ziliao* (1966) has doubtful matches to cards `w.wuchanjieji-wenhua-dageming-cankao` and its 1967 sibling. The years and the volume have not been compared.
 
