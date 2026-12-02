@@ -161,8 +161,6 @@ ops:
       date: '1960-04-22'
       place: washington
       thread: united-nations
-      follows:
-      - cal.1960-04-21.united-nations-3
       c: The Department telegraphs Dean authority for the action in Geneva 1709, support of the TAB–FAO technical assistance resolution, agreed at the Apr. 21 meeting.
       n: '[FRUS 1958–60, II, doc. 425](https://history.state.gov/historicaldocuments/frus1958-60v02/d425) (n.4: the telegram "has not been identified further"; telegram 1709, Apr. 19, sent the resolution''s text; adopted Apr. 26). Made public: FRUS 1958–60, II (1991). See [[cal.1960-04-21.united-nations-2]]. To check: the telegram. Check: the day and the text. Names: Dean.'
       tags:
@@ -251,8 +249,6 @@ ops:
       date: '1960-04-19'
       place: washington
       thread: europe-and-the-alliance-britain
-      follows:
-      - cal.1960-04-18.europe-and-the-alliance-britain
       c: 'Caccia to Herter, from Macmillan and Lloyd, four points on summit procedure. Avoid a repeat of the last Geneva summit, with crowds at the meetings and the heads making speeches for the public. The heads may in the end have to negotiate as well as discuss. The usual pattern: a morning meeting of three or four a side, the heads and Foreign Ministers with one or two note takers each, then meetings of Foreign Ministers or advisers, so the Ministers know what the heads decided; final decisions at heads'' meetings alone. Central interpretation, and a record of the heads'' private meetings. If the French agree, a letter to Khrushchev in advance, from Eisenhower or de Gaulle as host, to head off propaganda sessions.'
       n: '[FRUS 1958–60, IX, doc. 129](https://history.state.gov/historicaldocuments/frus1958-60v09/d129) (message, Washington, Apr. 19; Personal and Secret; Presidential Correspondence: Lot 66 D 204; answers the draft shown the British in Washington "last week"). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-18.europe-and-the-alliance-britain]]. Names: Caccia, Herter, Macmillan, Lloyd, Khrushchev, Eisenhower, de Gaulle.'
       tags:
@@ -263,6 +259,7 @@ ops:
       - name:khrushchev-nikita-s
       - name:eisenhower-dwight-d
       - name:de-gaulle-charles
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-04-19.europe-and-the-alliance-britain-2
@@ -318,6 +315,8 @@ ops:
       thread: testing
       also:
       - berlin-and-vienna
+      follows:
+      - cal.1960-04-21.testing
       c: A copy of Norstad's views is given to the British, French and West Germans at a meeting of the Four-Power Working Group on Germany including Berlin.
       n: '[FRUS 1958–60, IX, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v09/d132) (n.1). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-21.testing]]. Names: Norstad.'
       tags:
@@ -335,7 +334,7 @@ ops:
       place: washington
       thread: testing
       c: 'Herter and Dillon, with Dwinell and Farley, meet William C. Foster, Gruenther and McCloy on disarmament, 1–3 p.m.: the organization for policy and negotiation, and the Geneva talks.'
-      n: '[FRUS 1958–60, III, microfiche supp., doc. 560](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d560) (memorandum of conversation, Washington, 1–3 p.m.; Confidential; NARA, RG 59, Secretary''s Memoranda of Conversation: Lot 64 D 199). Made public: FRUS 1958–60, III, microfiche supp. (1998). Names: Herter, Dillon, Farley, Foster, McCloy.'
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 560](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d560) (memorandum of conversation, Washington, 1–3 p.m.; Confidential; NARA, RG 59, Secretary''s Memoranda of Conversation: Lot 64 D 199). Made public: FRUS 1958–60, III, microfiche supp. (1998). Check: that Foster is William C. Foster. Names: Herter, Dillon, Farley, Foster, McCloy.'
       tags:
       - name:herter-christian-a
       - name:dillon-c-douglas
@@ -392,10 +391,8 @@ ops:
       date: '1960-04-22'
       place: washington
       thread: europe-and-the-alliance
-      follows:
-      - cal.1960-04-21.europe-and-the-alliance-2
       c: Herter sends copies of "Our Summit Purposes" to Couve de Murville, Lloyd, Brentano and de Gaulle, with a note saying it is the paper he mentioned at the Apr. 14 meeting and that the President has read it.
-      n: '[FRUS 1958–60, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1958-60v09/d133) (n.0). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-21.europe-and-the-alliance-2]]; [[cal.1960-04-14.europe-and-the-alliance]]. Names: Herter, Couve de Murville, Lloyd, Brentano, de Gaulle.'
+      n: '[FRUS 1958–60, IX, doc. 133](https://history.state.gov/historicaldocuments/frus1958-60v09/d133) (n.0). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-04-21.europe-and-the-alliance-2]]. Names: Herter, Couve de Murville, Lloyd, Brentano, de Gaulle.'
       tags:
       - name:herter-christian-a
       - name:couve-de-murville-maurice
@@ -507,6 +504,9 @@ ops:
       id: cal.1960-04-18.europe-and-the-alliance
       when: Apr. 18
       date: '1960-04-18'
+      time: 1960-04-18T11:00Z
+      time_approx: true
+      time_zone: Europe/Athens
       place: athens
       thread: europe-and-the-alliance
       also:
@@ -605,12 +605,11 @@ ops:
       time_zone: Europe/Istanbul
       place: ankara
       thread: europe-and-the-alliance-turkey
-      follows:
-      - cal.1960-04-18.europe-and-the-alliance-turkey
       c: The new committee suspends all political activity for three months and bans publicity of its work. Ulus, the RPP paper, prints Inonu's and the Assembly speeches anyway, and its whole Apr. 19 issue is confiscated. The committee is weighted toward jurists and men known for extreme views on the opposition, press and judiciary.
       n: '[FRUS 1958–60, X, pt. 2, doc. 355](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d355) (telegram 2266, Ankara, Apr. 19, 3 p.m.; Confidential; Priority; Central Files 782.00/4–1960). See [[cal.1960-04-18.europe-and-the-alliance-turkey]]. Check: the day of the committee''s measures. Names: Inonu.'
       tags:
       - name:inonu-ismet
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-04-19.europe-and-the-alliance-turkey-2
@@ -750,8 +749,6 @@ ops:
       date: '1960-04-21'
       place: washington
       thread: vietnam
-      follows:
-      - cal.1960-04-18.vietnam-3
       c: 'State''s memorandum for the President, drafted by Askew at his request, on Vietnam: a marked intensification of Hanoi-directed subversion, with larger guerrilla attacks and more assassinations, probably a reaction to Diệm''s progress. Diệm is giving urgent attention to internal security; U.S. representatives are helping prepare plans to streamline the chain of command and win the civilian population, which may call for more U.S. counter-guerrilla training and specialized equipment. The ICC''s Polish member, backed by the Indian chairman, refuses to cite subversion as a Geneva violation; the Indians now take the view that the proposed MAAG expansion does not violate the Agreements. Eisenhower initials it as prepared at his request.'
       n: '[FRUS 1958–60, I, doc. 144](https://history.state.gov/historicaldocuments/frus1958-60v01/d144) (memorandum, Washington, Apr. 21; Confidential; Central Files 751K.00/4–2160). Made public: FRUS 1958–60, I (1986). See [[cal.1960-04-18.vietnam-3]]. Names: Eisenhower, Diệm.'
       tags:
