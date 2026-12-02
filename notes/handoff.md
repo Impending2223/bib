@@ -711,3 +711,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (4:50 a.m. PT): the Center's June audit launched; a full build started for the next PR (FRUS Mar.–Apr. 1960, the Center's Mar.–May, the waiting items). Before 7 a.m.: commit WIP, list running agents for resuming after 5 p.m.
 - Wed. Dec. 2 (5:10 a.m. PT): the Center's June audited (55 ops; 7 added; 2 duplicates of Dikötter entries folded) — merge after the build and the PR. Open: 'Zhongfa [60] 522' still in the tree's June 8 line (a reword edit that drops a number is refused).
 - Wed. Dec. 2 (5:15 a.m. PT): FRUS May 1960: survey re-run; 213 documents in eight lists; readers 1–3 launched (told to save by 6:45).
+- Wed. Dec. 2: FRUS May list 3 read (51 adds; the 444th NSC parent); its audit launched.
