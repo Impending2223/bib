@@ -629,3 +629,4 @@ Batch 7 (already in):
 - Tue. Dec. 1, 8:19 p.m.: FRUS Aug. 1960 list 3 read: 84 new entries (the 455th NSC meeting, Aug. 12, place in conflict: Newport or Washington, a Check), 6 ops; lines to 180 words, for the audit. Lists 5–6 wait for slots.
 - Tue. Dec. 1, 8:23 p.m.: CKXX Jan. 13 audited (381,511 tokens: 42 → 66 new entries, 11 missed items and splits, 13 planned acts, 3 ops on tree entries; RMRB left alone); its merge queued behind the build. Cost so far for one CKXX day: reader ~312,000 (with RMRB's 8 pages read) + audit ~382,000. A clean CKXX-only reader figure still to come.
 - Tue. Dec. 1, 8:28 p.m.: full build passed (the July FRUS repair, the document numbers, the Drive cards); CKXX Jan. 13 merged (66 entries); check 0 errors. PR to main.
+- Tue. Dec. 1, 8:28 p.m.: PR #250 merged to main (the July FRUS repair, document numbers, CKXX Jan. 13, the Drive cards); deploy to verify.
