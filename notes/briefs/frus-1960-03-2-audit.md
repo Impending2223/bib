@@ -7,8 +7,8 @@ The owner's words, Dec. 1, 2026: "Can we bring forward all-FRUS and Chinese pres
 
 Sources:
 - The reader's patch `inbox/2026-12-02-frus-1960-03-2.yaml`, its note `notes/leftovers/frus-1960-03-2.md`, and its brief `notes/briefs/frus-1960-03-2.md`.
-- The 37 documents of `notes/frus-reading/1960-03-2.tsv`, their source notes and footnotes, and the records their notes name.
-- The calendar's entries of every day the patch's entries fall on, the ledger (`inbox/new-entries.tsv`), and the other patches open now: `inbox/2026-12-02-frus-1960-03-1.yaml`, `inbox/2026-12-02-frus-1960-03-3.yaml`, `inbox/2026-12-02-frus-1960-03-4.yaml`, `inbox/2026-12-02-frus-1960-03-5.yaml`, `inbox/2026-12-02-frus-1960-03-6.yaml` (those that exist now).
+- The 28 documents of `notes/frus-reading/1960-03-2.tsv`, their source notes and footnotes, and the records their notes name.
+- The calendar's entries of every day the patch's entries fall on, the ledger (`inbox/new-entries.tsv`), and the other patches open now: `inbox/2026-12-02-frus-1960-03-1.yaml`, `inbox/2026-12-02-frus-1960-03-3.yaml`, `inbox/2026-12-02-frus-1960-03-4.yaml`, `inbox/2026-12-02-frus-1960-03-5.yaml`, `inbox/2026-12-02-frus-1960-03-6.yaml`, `inbox/2026-12-02-frus-1960-03-7.yaml`, `inbox/2026-12-02-frus-1960-03-8.yaml` (those that exist now).
 
 Assignment:
 0. R8a and ruling 114 govern every line (the owner, Nov. 30 and Dec. 1, 2026: the substance, what was proposed, argued or decided and the figures, in the record's terms; about 100 words for a rich record, the color and the asides cut; no document's form or number in a line; a split only where the acts were really separate; a single sitting not split by speaker). Readers have let rich lines run to 125–150 words: bring each to about 100, or say why its record will not bear it. Ask of every line: does it give what the record says that matters, so that a reader of the calendar learns it from the line?
