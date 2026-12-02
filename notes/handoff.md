@@ -701,3 +701,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (early a.m. PT): FRUS Apr. list 2 audited (119 ops; 29 added; the Polaris edit holds; Lleras's visit corrected) and merged. Follow-ups: remove the answered Check on cal.1960-03-23.latin-america (settles:); list 4's audit to add NSC Action 2212 as a part of cal.1960-04-07.transition-and-staff-nsc.
 - Wed. Dec. 2 (3:45 a.m. PT): FRUS Apr. readers 6–8 launched (told to save and report by 6:45 a.m. PT). Running: Apr. list 4 audit, list 5 reader, the Center's May audit.
 - Wed. Dec. 2 (4 a.m. PT): FRUS Apr. list 5 read (89 adds; 10 patch-check errors are links and part_of to list 4's entries: merge list 4 first); its audit launched.
+- Wed. Dec. 2 (4:20 a.m. PT): the Center's documents, May 1960, audited (144 ops; 6 added; many figures misread by the reader at 85 dpi and corrected at 100 dpi; the Shandong head 刘季平 untagged) and merged. Cost ~406k reader + ~480k audit. June 1960 reader launched.
