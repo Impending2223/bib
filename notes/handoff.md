@@ -47,7 +47,21 @@ For the owner: the report on the sequence pass (`notes/sequence/report-2026-11-2
 
 ## The queue, reconciled (Nov. 24, 2026, 5:40 p.m. PT)
 
-**Pruned, Nov. 29, 2026** (the owner: "Can we actually prune the queue?"; `notes/proposals/queue-pruned-2026-11-29.md`). Struck below: the items done, stopped (R27, ruling 90) or folded into item 24. Of what is left, the session works only on the script jobs (items 4, 11's "Mrs."/"Col.", 19) and the small readings (3a; 7's and 8's leftovers; the waiting sequence pairs; the h20 audit's flagged entries) until the owner rules on the proposal's recommended cuts (11's *Wenxian* run 2 and the register's leftovers, 13, 3's step 11, 23, R27's script remainder) and moves (12, 17, 18, 21 into item 9's plan).
+**The queue as the owner ruled it, Dec. 1, 2026** (owner-rulings 105; the owner: "I'll also adopt your recommendations on the queue, except that no "large, reading" tasks should be dropped besides "Wenxian run 2; the register's leftovers," "The page cites of the Văn kiện Đảng volumes," "The display previews for the claims model," and "The atomic-claims trial, February 1960," which stay cut."; the proposal: `notes/proposals/queue-pruned-2026-11-29.md`). This order governs; the numbered items below keep their text, and the struck ones are done, stopped or cut.
+
+0. Now: the FRUS repair of July 1960 under R8a and ruling 104 (July 1–8 merged; July 9–15 in reading; then July 16–31; then the 70 older lines with telegram numbers).
+1. The script jobs, no readers: italic transliterated names (item 4); "Mrs."/"Col." with a remap (item 11, part); the time-of-day pass (item 19).
+2. The small readings, each a Sonnet read and an Opus audit: the claims leftovers (3a); the dozen persons named only in characters (7's leftover); the about 70 entries holding more than one event (8's leftover); the sequence pairs waiting on a page and the h20 audit's flagged entries.
+3. The regional threads re-filed (5a).
+4. The Fursenko and Naftali quotation re-check (item 11, part).
+5. The reading plan for the owner's approval (item 9), holding as kept items the China reading order (12), Pollack (17), King and the FBI (18), and the French and German pilots (21).
+6. The re-read of the rows passed over on the grounds struck Nov. 15 (item 15): kept.
+7. Batch 18 (item 20).
+8. The foreign indicators and the 1969 foundations (item 22): both kept.
+9. The sequence pass's 56 unread months (22a).
+10. The comprehensive notes pass by reading (24), last.
+
+Cut by the owner (Dec. 1): *Wenxian* run 2 and the register's leftovers (item 11, part); the page cites of the *Văn kiện Đảng* volumes (13); the display previews for the claims model (item 3, step 11); the atomic-claims trial (23). Cut on the session's recommendation, adopted: what was left of R27 by script (ruling 90). Struck Nov. 29 as done, stopped or folded into 24: items 1, 2, 3b, 3c, 5, 6, 7, 8, 10, 14, 16, 22b.
 
 The owner, Nov. 24: "That's not what the handoff says, is it? Can you reconcile the two?" This file had grown in layers (the queue of Nov. 13, C0's numbered items, the dated items 4a–4aw, today's 1a–1i); a summary given to the owner that evening named only part of it. This list is the whole queue in the owner's order, each item with where it is set out below. It replaces every earlier statement of the order; the items' own text below still governs their content. An item marked "confirm" is to be checked against the tree before work starts, since this file does not record it done.
 
@@ -70,7 +84,7 @@ The owner, Nov. 24: "That's not what the handoff says, is it? Can you reconcile 
 10. **[Struck Nov. 29: done.]** The 1960 conventions, a comprehensive pass: the Democratic (1e) and, by the owner's word of Nov. 24 ("DNC/RNC"), the Republican (Chicago, July 25–28, and the days before: the platform, the Nixon–Rockefeller meeting of July 22–23, the nominations), to the same standards: dates, times of day, places, `follows:`, substance in `c`, one event an entry, the sequence in order.
 11. The rest of the Nov. 21–22 queue (4aw.4): the Fursenko and Naftali quotation re-check (4as); "Mrs."/"Col." with a remap; *Wenxian* run 2; the register's leftovers (4au).
 12. The China reading order (4i, with 10a the Peking Automobile compilation), and with it: *Origins* III run 1's notes pass to redo (4b); *77 Conversations*, the rest (4d); the *wansui* (4h); the memoirs (4g); the PRC leftovers of batch 15 (C0 item 4).
-13. Batch 16, the DRV: the page cites (C0 item 6; "No ruling on the page cites yet": a default to be taken under "Nothing blocks"). (C0 item 5, the 63 *Văn kiện* documents: done, 79d9847, 67 entered.)
+13. **[Struck: cut by the owner, Dec. 1.]** Batch 16, the DRV: the page cites (C0 item 6; "No ruling on the page cites yet": a default to be taken under "Nothing blocks"). (C0 item 5, the 63 *Văn kiện* documents: done, 79d9847, 67 entered.)
 14. **[Struck Nov. 29: done.]** Batch 17, the Wilson Center's documents, about 107 files (C0 item 7): done (read and merged Nov. 20; `notes/book-checks/cwihp-2026-11.md`), as the review of the reading plan found on Nov. 26; this line had said "not started".
 15. The re-read pass: every "Passed over" row ruled on a ground struck Nov. 15, the principals' family, health and drinking rows first (C0 item 8). Now also under R0 and R15a.
 16. **[Struck Nov. 29: folded into item 24.]** The notes pass re-run for the works furthest behind (C0 item 9; `./bib notes-coverage`).
@@ -82,7 +96,7 @@ The owner, Nov. 24: "That's not what the handoff says, is it? Can you reconcile 
 22. Indicators for the other sovereigns (C0 item 16); then the 1969 foundations (C0 item 17).
 22a. The sequence pass's 56 unread months (R25c; owner-rulings 55 and 56; `notes/sequence/status.md`), placed here by the owner on Nov. 25, about 11:20 a.m.: "Put the 56 unread months at the very end, after the 1969 foundations and before the atomic-claims trial." Before it starts, the reader's brief for a month takes R25c as it now stands (the page read before a pair is left; a reception after its transmission; the printed order the weakest of presumptions).
 22b. **[Struck Nov. 29: done (by script, then h01–h20 and w01).]** The sweep of the 70 months read that no auditor swept, for every pair of same-day entries a chronology prints in order (owner-rulings 56; `notes/sequence/rerule/summary.md`, "What is not done"), placed here by the owner on Nov. 25, about 1:35 p.m.: "Put the sweep at the bottom of the list, after the 1969 foundations and before the atomic-claims trial." With it, by the session's default, the second reader for the 171 links of group c's sweep, which the owner holds until then ("Hold the 171 links until they have a second reader").
-23. The atomic-claims trial, February 1960 (owner-rulings 35g; notes/proposals/claims-atomic.md, section 8).
+23. **[Struck: cut by the owner, Dec. 1.]** The atomic-claims trial, February 1960 (owner-rulings 35g; notes/proposals/claims-atomic.md, section 8).
 24. The comprehensive notes pass, by reading (method A: Sonnet readers read every cited page; Opus audits read every page a change rests on; owner-rulings 96, 99), month by month: about 18,440 entries in 123 months and the year-dated ones (May 1962 done; `tools/notes/rows.py`; `notes/proposals/notes-trial-2-comparison-2026-11-28.md`). The owner, Nov. 28, 2026, about 10:40 p.m.: "Alright. I think we need the reading pass. But put it at the very end of the queue." Last.
 
 **For the owner to procure, R27 (Nov. 28; `notes/r27/copyright-pages.md`):** the first edition of *Yang Shangkun riji* (2001), on which "Made public" rests in about 4,600 entries (only the 2017 edition is on the Drive); the 1997 *Zhou Enlai nianpu, 1949–1976*, vols. 上 and 下 with their copyright pages (only a re-scan of vol. 中 is held; 1,312 entries); a copy of the 2013 *Mao Zedong nianpu* with its copyright page (643 entries); the front matter of Bo Yibo's *Ruogan zhongda juece* and of Zhang Yunsheng's *Maojiawan jishi*; and *Zhonggong dangshi renwu zhuan*, vol. 46 (the *Luo Ruiqing* chapter). Until then those entries take "(marking not seen)".

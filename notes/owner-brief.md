@@ -1659,3 +1659,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 1, 2026, 6:03 p.m. PT.** "Give me a sample comparison of the three." (the three ways to go on with the FRUS repair: one long line; split; compress to about 100 words)
 
 **Dec. 1, 2026, 6:05 p.m. PT.** "I'll adopt your recommendation." (of the three ways for a rich FRUS record: way 3, one entry of about 100 words, with way 2, a split, where the acts were really separate)
+
+**Dec. 1, 2026, 6:11 p.m. PT.** "I'll also adopt your recommendations on the queue, except that no "large, reading" tasks should be dropped besides "Wenxian run 2; the register's leftovers," "The page cites of the Văn kiện Đảng volumes," "The display previews for the claims model," and "The atomic-claims trial, February 1960," which stay cut."

@@ -1044,3 +1044,8 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The question (`notes/proposals/frus-july-1960-repair-trial-2026-12-01.md`, `frus-three-ways-sample-2026-12-01.md`): under R8a, does a rich record take one long line, a split into several entries, or one entry held to about 100 words?
 - The owner (Dec. 1, 2026, 6:05 p.m.): "I'll adopt your recommendation." Ruled: one entry of about 100 words, the considerations and the decision kept, the color and the asides cut; split into entries (R17) where the record's acts were really separate (a call, and a comment written after it). A single sitting is not split by speaker.
 - Applies to: R8a (reader.md, written in), the FRUS repair of July 1960 and every reading of records from now on.
+
+## 105. The queue, pruned (the owner, Dec. 1, 2026)
+
+- The owner: "I'll also adopt your recommendations on the queue, except that no "large, reading" tasks should be dropped besides "Wenxian run 2; the register's leftovers," "The page cites of the Văn kiện Đảng volumes," "The display previews for the claims model," and "The atomic-claims trial, February 1960," which stay cut."
+- Ruled: the order of `notes/proposals/queue-pruned-2026-11-29.md`, as written into the hand-off's queue section. Cut: those four, and (on the session's recommendation) R27's script remainder. Kept, though the proposal offered to cut or move them: the China reading order, Pollack, King and the FBI, and the French and German pilots (as items within the reading plan, item 9); the re-read of passed-over rows; the foreign indicators beside the 1969 foundations.
