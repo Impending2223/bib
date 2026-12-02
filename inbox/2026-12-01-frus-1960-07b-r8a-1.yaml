@@ -1,12 +1,28 @@
 patch: frus-1960-07b-r8a-1
 by: Sonnet reader (R8a repair, July 9-15, 1960, first half of the documents)
 ops:
+- add:
+    entry:
+      id: cal.1960-07-04.congo-5
+      when: July 4
+      date: '1960-07-04'
+      time: 1960-07-04T08:00Z
+      time_zone: Africa/Kinshasa
+      place: leopoldville
+      thread: congo
+      c: 'Tomlinson, for the Embassy at Léopoldville, on Lumumba''s talk with Murphy: his quick switch from neutrality to pro-American, pro-Western words is typical of a man who suits his words to his audience. His bid for aid is no sign he would refuse Communist aid; the meaning is that if the United States is not there soon with enough, the Communists will be. So too his invitation to Eisenhower, with Khrushchev''s visit to Guinea and Ghana reported in the press.'
+      n: '[FRUS 1958–60, XIV, doc. 107](https://history.state.gov/historicaldocuments/frus1958-60v14/d107) (Embassy telegram 9, Léopoldville, July 4, 9 a.m., the comment signed by Tomlinson). The time is the telegram''s. See [[cal.1960-07-03.congo]]. Names: Lumumba, Murphy, Eisenhower, Khrushchev.'
+      tags:
+      - name:lumumba-patrice
+      - name:murphy-robert-d
+      - name:eisenhower-dwight-d
+      - name:khrushchev-nikita-s
 - edit:
     id: cal.1960-07-09.testing-2
     base: c8ee4329
     kind: expand
     set:
-      c: 'Eisenhower to Macmillan, by letter: the seismic research program, with its nuclear detonations, is essential to an agreement ending tests and to a moratorium that answers the underground detection problem. The United States will first propose a pool of British, American and Soviet devices used reciprocally; the Soviets will probably reject it, but it shows a cooperative wish and helps win Congress for the second proposal; no warning of unilateral action. If they reject it, the United States will offer to open its devices to British and Soviet inspection, needing congressional authorization, which he could ask in August. If they reject that or delay, it will announce it is going ahead and invite UN or other international observation. All in August; the second proposal known to the smallest group.{1} Drafted by Farley, approved in draft by Herter and Goodpaster.{2}'
+      c: 'Eisenhower to Macmillan, by letter: the seismic research program and its nuclear detonations are essential to a test-ban agreement and to a moratorium that answers the underground detection problem. First, a pool of British, American and Soviet devices used reciprocally: the Soviets will probably refuse it, but the offer shows a wish to cooperate and meets Congress''s call for reciprocity. Then, an offer to open American devices to British and Soviet inspection, congressional authority to be asked in August. If both fail or stall, an announcement in August that the United States goes ahead, under UN or other international observation. No warning of unilateral action.{1} Drafted by Farley, approved in draft by Herter and Goodpaster.{2}'
 - edit:
     id: cal.1960-07-08.cuba-3
     base: 6a900b9b
@@ -24,7 +40,7 @@ ops:
     base: 92f5b7c4
     kind: expand
     set:
-      c: Léopoldville, 4 a.m. Timberlake to the Department, on what lies ahead. The government is trying to hold the Force Publique's loyalty, but some of its men have roughed up Americans without provocation, robbing one, so whom to trust is unclear. If it breaks down, Africans, harangued over wage gaps, may start sacking; fast, strong action would be needed, but it would risk making matters boil over and endanger isolated people, the more if Belgian troops are used. He will strongly recommend evacuating women, children and nonessential Embassy staff, preferably by boat, to return only when the Force Publique is reliable and the unrest has subsided; told permission would be refused, he will warn the government the United States would take a very serious view. Helicopters would do harm without its approval. Curfew ended at 6 a.m.
+      c: 'Léopoldville, 4 a.m. Timberlake to the Department: the government is trying to hold the Force Publique''s loyalty, but some of its men have roughed up Americans unprovoked, robbing one; whom to trust is unclear. If it breaks down, Africans, harangued over wage gaps, may start sacking; fast, strong action would then be needed, but would risk making matters boil over and endanger isolated people, the more if Belgian troops are used. He will strongly recommend evacuating women, children and nonessential Embassy staff, by boat if possible, until the Force Publique is reliable and the unrest past, and will protest if the government refuses. Helicopters would do harm without its approval.'
 - edit:
     id: cal.1960-07-09.congo-2
     base: 7d0dd716
@@ -36,7 +52,7 @@ ops:
     base: 77d5cb13
     kind: expand
     set:
-      c: Penfield, for the Department, and Freund, Economic Counselor of the Embassy at Brussels, by telephone, the evening. The Department fears a wide adverse world reaction to the planned Belgian military intervention in the Congo and asks that Belgian public relations be handled with great care; Burden is to see Wigny, giving this as his own view, and to make clear that the United States does not ask Belgium to reverse its decisions.
+      c: 'Penfield, for the Department, and Freund, Economic Counselor of the Embassy at Brussels, by telephone, the evening: the Department fears a wide adverse world reaction to the planned Belgian military intervention in the Congo, and the problems it would make for the West; Burden is to put this concern to Wigny, making clear that the United States does not ask Belgium to reverse its decisions.'
 - edit:
     id: cal.1960-07-08.congo-3
     base: 337d8dca
@@ -60,7 +76,13 @@ ops:
     base: e636abfe
     kind: expand
     set:
-      c: 'Léopoldville. Timberlake, without instructions, tells Joseph Yumbu, vice president of the provincial council: the Belgians'' leaving would turn the Congo to jungle, and neither Congolese nor Belgians want Belgian rule restored; the Force Publique is not under effective command nor its loyalty assured. Kasavubu should ask the UN, through Bunche, to intervene "as next friend of Congo" to reorganize the Force Publique and police and restore order, at once, if he is to be believed to act on his own initiative. A UN commander in chief would take command of the Belgian forces already there as part of a UN force; Belgians could later be replaced. Timberlake means to find Kasavubu that day; reports by Telex to Burden in the morning.'
+      c: 'Léopoldville. Timberlake, without instructions, to Joseph Yumbu, vice president of the provincial council: the Belgians'' leaving would turn the Congo to jungle; neither Congolese nor Belgians want Belgian rule back; the Force Publique is under no effective command, its loyalty unsure. Kasavubu should ask the UN at once, through Bunche, to intervene "as next friend of Congo," reorganize the Force Publique and police and restore order, if he is to be believed acting on his own initiative; the principal powers to be kept out, as in the UN''s Middle East action. A UN commander would take the Belgian troops already there into a UN force, to be replaced later.'
+      n: '[FRUS 1958–60, XIV, doc. 111](https://history.state.gov/historicaldocuments/frus1958-60v14/d111) (Timberlake''s message on Telex, passed by Burden: "I have already talked"). See [[cal.1960-07-10.congo]]. Names: Timberlake, Bunche, Kasavubu. Check: the day; the talk came before the morning''s Telex.'
+      tags:
+      - name:timberlake-clare-h
+      - name:bunche-ralph-j
+      - name:kasavubu-joseph
+      - ok:fields-time
 - edit:
     id: cal.1960-07-10.congo-3
     base: '10764477'
@@ -84,7 +106,7 @@ ops:
     base: 6975b1ca
     kind: expand
     set:
-      c: 'State to the American mission at the UN, guidance for its talks with Hammarskjöld and Cordier. The UN can restore order and keep the Congo whole; the Secretary-General should lead, the United States supporting. The Africans may now back UN measures; he should consult them and Belgium, and might ask Belgium to say it welcomes the UN and will withdraw once order is restored. First problem: discipline in the Force Publique; African officers and technicians to train the army, such as Malian Colonels Abdoulaye Somare or Mamadou Fall, Moroccan General Kettani, or General Gyani. Belgium to be urged to head off Katanga''s secession. He has authority under General Assembly resolution 1415 (XIV) and the African States'' letter, but Africans and Belgians must agree; if they do, the Council meeting tentatively set for Wednesday would be a formality. Suggestions held in strictest confidence.'
+      c: 'State to the American mission at the UN, for its talks with Hammarskjöld and Cordier: the UN can restore order and keep the Congo whole; the Secretary-General to lead, the United States supporting. The Africans may now back UN measures; he might ask Belgium to say it welcomes the UN and will withdraw once order is restored. First, discipline in the Force Publique: officers to train the army, African where possible, such as the Malian colonels Somare or Fall, Morocco''s General Kettani, or Gyani, India''s commander of UNEF. Belgium to be urged to head off Katanga''s secession. Resolution 1415 (XIV) and the African States'' letter give him authority; with Africans and Belgians agreed, Wednesday''s Council meeting a formality.'
 - edit:
     id: cal.1960-07-11.congo-4
     base: 02c4d70c
@@ -96,7 +118,7 @@ ops:
     base: 11da4fc7
     kind: expand
     set:
-      c: 'Willauer, San José, to the Department: Echandi''s resentment at what he takes for American neglect has hardened and bears on his refusal of the joint break with Cuba that the other Central American countries ask, with American support. Costa Rican opinion, in all parties, thinks Castro means communism but demands attention to Costa Rica''s own needs: what has friendship with the United States got it? He urges favorable action at once, to win Costa Rica for the showdown over Castro: a grant of $150,000–$200,000 for engineering studies of San José''s water supply, first stage of $3.5 million, for its effect on opinion in the capital; the two-year-old application for $5 million of DLF money for rural credit; help with the Plan Vial roads, to win goodwill in the Assembly; more purchases of Costa Rican sugar.'
+      c: 'Willauer, San José, to the Department: Echandi''s resentment at American neglect has hardened and bears on his refusal of the joint break with Cuba that the other Central American countries ask, with American support. Costa Ricans of all parties think Castro means communism, but ask what friendship with the United States has got them. To win Costa Rica for the showdown over Castro he urges action at once: $150,000–$200,000 for engineering studies of San José''s water supply, a $3.5 million first stage; the two-year-old application for $5 million of DLF money for rural credit; help with the Plan Vial roads, for goodwill in the Assembly; more purchases of Costa Rican sugar.'
 - edit:
     id: cal.1960-07-11.latin-america-3
     base: 010495ec
@@ -114,25 +136,30 @@ ops:
     base: f4e3d5e9
     kind: expand
     set:
-      c: 'Eisenhower to Macmillan, from Newport, a long letter on Cuba, answering his of July 2. Policy has run in three phases: a test of Castro that failed within six months, a year of "restraint" to show the breakdown was his doing, and now an active phase, since his government is fully committed to the Soviet bloc. Aim: make Cubans feel the cost of that course and let democratic, Western-minded Cubans regain control. The week''s sugar quota cut is the start; more economic measures, and OAS action, which most Latin American governments hold back from, to follow. He asks British help at the UN, where Cuba will probably bring a charge; in discouraging Free World tankers from carrying Soviet oil to Cuba; in tightening arms exports, with NATO''s concurrence. He endorses Macmillan''s planned trip to Latin America.'
+      c: 'Eisenhower to Macmillan, from Newport, answering his of July 2. Policy toward Castro has run in three phases: a test, failed within six months; a year of "restraint," to show the breakdown his doing; now an active phase, his government being fully committed to the Soviet bloc. Aim: make Cubans feel the cost and let democratic, Western-minded Cubans regain control. The sugar quota cut is the start; more economic measures and OAS action, from which most Latin American governments still hold back, to follow. He asks British help at the UN against an expected Cuban charge, against Free World tankers carrying Soviet oil to Cuba, and in tightening arms exports; endorses Macmillan''s trip to Latin America.'
 - edit:
     id: cal.1960-07-11.cuba-3
     base: 06e9c8aa
     kind: expand
     set:
-      c: 'State to the missions in the American Republics (not Havana or Ciudad Trujillo): Khrushchev''s threat that missiles can reach the United States if it acts against Cuba has put an early solution among the imperatives of American policy and is the inter-American system''s most fundamental challenge. The United States looks for a solution within the system, but if Latin Americans fail to share in it, will not give up its duty to protect its security, nor delay for fear of Soviet power. Hesitation over domestic politics and the Dominican problem cannot be waited out. Posts to report at once how far their governments would go toward convoking the Foreign Ministers, or the OAS Council as Organ of Consultation, for a firm statement against Communist intervention, and to press leaders, the military among them, with evidence of Communist infiltration and of Castro''s dictatorship.'
+      c: 'State to the missions in the American Republics: Khrushchev''s threat that missiles can reach the United States if it acts against Cuba makes an early solution an imperative of American policy. The United States seeks a solution within the system, but will not give up its duty to protect its security if the Latin Americans fail to share in it, nor delay for fear of Soviet power; their hesitation over domestic politics and the Dominican problem cannot be waited out. Posts to report how far their governments would go toward a Foreign Ministers'' meeting, or the OAS Council, for a firm statement against Communist intervention, and to press leaders, military included, with the evidence on Castro''s regime.'
 - edit:
     id: cal.1960-07-11.korea
     base: 066858c0
     kind: expand
     set:
-      c: State to Seoul, for the Ambassador from Parsons. Agrees with the Embassy that the Korean problem is long-range, that injecting the United States into Korean affairs risks much and its power over short-term events is limited; but prolonged instability might lose the chance for long-term growth. Proposes that the Ambassador meet informally the leaders of both Democratic Party factions, to stress unity and national over factional interests, and within days other groups, the Social Masses Party included, to avoid a charge of favoritism; privately suggest Chang Myon accept the Presidency; and, as he sees fit, suggest Yun Po-sun of the "old faction" as Prime Minister with a Cabinet of younger men. Keep close touch with the party through the election campaign, hinting at tacit support if the advice is heeded. Long-range, top priority to an effective, adequately paid bureaucracy. The risk of a charge of intervention is accepted.
+      c: 'State to Seoul, Parsons to the Ambassador: the Korean problem is long-range, intervention risky and American influence on short-term events limited; but prolonged instability could lose the chance of long-term growth. The Ambassador to meet informally the leaders of both Democratic Party factions, urging unity and national over factional interests, then other groups, the Social Masses Party included, against a charge of favoritism; privately to urge Chang Myon to accept the Presidency, and perhaps Yun Po-sun of the "old faction" as Prime Minister, with younger men in the Cabinet; to hint at tacit support if the advice is heeded. Long-range, top priority to an effective, adequately paid bureaucracy. The risk of a charge of intervention accepted.'
+      n: '[FRUS 1958–60, XVIII, doc. 325](https://history.state.gov/historicaldocuments/frus1958-60v18/d325) (drafted by Macdonald; cleared by Bane, Steeves and Parsons; the Embassy''s telegram 8 of July 3, [doc. 324](https://history.state.gov/historicaldocuments/frus1958-60v18/d324), and Deptel 1160 of June 11, [doc. 321](https://history.state.gov/historicaldocuments/frus1958-60v18/d321); the volume prints the telegrams'' numbers with their footnote figures run on, "Embtel 81"). The time is Washington''s. Names: Parsons, Chang Myon, Yun Po-sun.'
+      tags:
+      - name:parsons-j-graham
+      - name:chang-myon
+      - name:yun-po-sun
 - edit:
     id: cal.1960-07-12.congo-4
     base: cfcf7564
     kind: expand
     set:
-      c: 'State to Léopoldville, confirming a message to Timberlake: the United States cannot send troops to the Congo under purely American auspices; the matter is with the Secretary-General, and the United States will help within the UN. It doubts the advisability of troops, chiefly for language and color, and of sending two companies of the 24th Infantry to Brazzaville on standby. Hammarskjöld''s meeting with the Africans went well and he has a formula for Bunche''s request; but Kasavubu and Lumumba have since asked the UN to stop "Belgian aggression," and Bomboko means to ask Belgian intervention if the United States declines. Who speaks for the Congo? Timberlake to find where Kasavubu and Lumumba are, whether they may disavow the request of the Vice Premier and the Foreign and Defense Ministers, and clarify.'
+      c: 'State to Léopoldville, confirming a message to Timberlake: the United States will send no troops to the Congo under purely American auspices; the matter is with the Secretary-General, and it will help within the UN. It doubts sending troops, chiefly for language and color, and sending two companies of the 24th Infantry to Brazzaville on standby. Hammarskjöld has a formula for Bunche''s request; but Kasavubu and Lumumba have since asked the UN to stop "Belgian aggression," and Bomboko may ask Belgian intervention if the United States declines. Who speaks for the Congo? Will Kasavubu and Lumumba disavow the request of the Vice Premier and the Foreign and Defense Ministers?'
 - edit:
     id: cal.1960-07-12.congo-5
     base: 5e454c72
@@ -144,32 +171,43 @@ ops:
     base: 41bec0d4
     kind: expand
     set:
-      c: 'Herter and Eisenhower, at Newport, by telephone, 1 p.m. Herter reads the Kasavubu–Lumumba message. Hammarskjöld will call a formal Council meeting that night and say the UN takes responsibility for order, passing over the charge of Belgian aggression; he wants a Suez-style UN force and a phased Belgian withdrawal. Offers: a Tunisian battalion, 300 from Ghana; Senegal, Sudan and Yugoslavia possible. Eisenhower asks about a Soviet veto; Herter: the offers come from Africans, so the Soviets may hesitate, but a veto would call for a serious look at the whole situation. Eisenhower asks why Hammarskjöld does not take the offers and command; Herter: money needs a UN vote; the United States, Britain and France could guarantee expenses, but UN funds are better. Food: Eisenhower offers three or four C–130s; Herter says it is moving from Lomé.'
+      c: 'Herter and Eisenhower, at Newport, by telephone, 1 p.m. Hammarskjöld will call a Council meeting that night and say the UN takes responsibility for order, passing over the charge of Belgian aggression; he wants a Suez-style UN force and a phased Belgian withdrawal. Offers: a Tunisian battalion, 300 from Ghana. A Soviet veto? The offers are African, so the Soviets may hesitate; a veto would call for a serious look at the whole situation. Why not take the offers and command? Money needs a UN vote. Eisenhower: the United States, Britain and France could guarantee costs; Herter: so it was done before, with complications; UN funds better. Eisenhower offers C–130s for food.'
 - edit:
     id: cal.1960-07-13.defense
     base: b29ea4d1
     kind: expand
     set:
-      c: 'Smith, Policy Planning, to Herter on paragraph 13 of NSC 5906/1: the United States to be prepared to use chemical and biological weapons where this adds to military effectiveness, the President to decide. The Budget Bureau had asked why research costs so much if they are not to be used, or whether too few are bought if they are effective; it now agrees to continue the policy if Defense reports fully. The United States has no substantial capability beyond World War II and Korea agents and new riot control agents. The draft NSC action continues the policy, stresses non-lethal agents, and excepts some cases from the President''s prior approval, in words that could cover napalm in civil disturbances; Smith says that was not intended. He asks concurrence subject to the understanding that prior approval is not needed for existing smoke and incendiary agents and riot control agents in military operations, or riot control agents against civil disturbances.'
+      c: Smith, Policy Planning, to Herter on paragraph 13 of NSC 5906/1, which has the United States ready to use chemical and biological weapons where they add to military effectiveness, the President deciding. The Budget Bureau, which doubted the cost of research on weapons not to be used, now agrees to continue the policy if Defense reports fully. There is no substantial capability beyond the agents of World War II and Korea and new riot control agents. The draft action could be read to free napalm against civil disturbances from the President's approval; Herter to concur on the reading that only existing smoke, incendiary and riot control agents in military operations, and riot control agents against civil disturbances, need none.
 - edit:
     id: cal.1960-07-13.cuba
     base: e51abe7b
     kind: expand
     set:
-      c: 'Bonsal to Rubottom. A rumor from two or three sources: Castro was caught off base by Khrushchev''s July 9 statement, which puts Cuba wholly under the Soviet wing; his illness and absence from the July 10 demonstration came from anger at the Russians; Guevara and other Communists threatened him and brought him to his sick-bed talk on the evening of July 10 thanking Khrushchev; Fidel is now Guevara''s pawn. Bonsal cannot verify it. He thinks Guevara the actual ruler, though not for long without Fidel; Raúl''s return will answer questions on Soviet relations. Rumors of rockets and MiGs have something in them; he doubts the weapons would threaten the United States. He is "quite encouraged": Khrushchev''s statement may have offset the reaction to the quota cut. Several have asked whether the American attempt to "clarify" the Mexican legislators'' statements could have been handled more discreetly.'
+      c: 'Bonsal to Rubottom: a rumor from two or three sources that Castro, furious at Khrushchev''s July 9 statement for putting Cuba wholly under the Soviet wing, fell ill and missed the July 10 rally; that Guevara and other Communists threatened him into his sick-bed talk thanking Khrushchev; that he is now Guevara''s pawn. Bonsal cannot verify it, but thinks Guevara the actual ruler, though not for long without Fidel. Rumors of rockets and MiGs have something in them; he doubts the weapons could threaten the United States. He is "quite encouraged": Khrushchev''s statement may have offset the reaction to the quota cut.'
+      n: '[FRUS 1958–60, VI, doc. 554](https://history.state.gov/historicaldocuments/frus1958-60v06/d554) (no telegram of Castro''s talk found, n.3; Bonsal''s handwritten footnote: "Fidel may, of course, wake up to this"). See [[cal.1960-07-11.cuba]]. Names: Bonsal, Rubottom, Fidel Castro, Khrushchev, Guevara.'
+      tags:
+      - name:bonsal-philip-w
+      - name:rubottom-roy-r-jr
+      - name:castro-fidel
+      - name:khrushchev-nikita-s
+      - name:guevara-ernesto
 - edit:
     id: cal.1960-07-13.cuba-2
     base: f0fcce8e
     kind: expand
     set:
-      c: 'Smith, Policy Planning, to Herter, "Personal Thoughts on Cuba": resist domestic pressure for "action"; the Castro regime lives on emotional upsurges, and a great power gains nothing by giving way to emotion; economic pressure seldom changes intense political situations and can boomerang in Cuba, so do not turn the screws too tight; Castro and the bloc hope for American intervention, which these points argue against. American rhetoric sorrowful, not angry, favoring the "poor Cubans"; Cuban refugees to be received as Austria received the Hungarians, in camps in Florida if need be, with immigration law revised, to show that people flee communism, pictures of Castro''s men shooting refugees hurting him more than sanctions; photographs of the early executions given renewed circulation; public use of Castro''s name cut, the government spoken of as a "Moscow oriented junta."'
-      n: '[FRUS 1958–60, VI, doc. 555](https://history.state.gov/historicaldocuments/frus1958-60v06/d555) (Department of State, S/P Files: Lot 67 D 548, Chron File; copies to Dillon, Merchant, Rubottom and six other officers; a note on the source text says Herter saw it). See [[cal.1960-07-09.cuba]]. Names: Smith, Herter, Dillon, Merchant, Rubottom, Fidel Castro.'
+      c: 'Smith, Policy Planning, to Herter, "Personal Thoughts on Cuba": resist domestic pressure for "action"; the regime lives on emotional upsurges, and a great power that gives way to emotion only harms itself; economic pressure seldom moves intense political situations and can boomerang, so the screws not too tight; Castro and the bloc hope for intervention, which argues against it. Rhetoric sorrowful, not angry, for the "poor Cubans"; refugees received as Austria received the Hungarians, in Florida camps if need be, the immigration law revised, to show that people flee communism; the photographs of the early executions recirculated; Castro''s name kept out of official use, his government the "Moscow oriented junta."'
+      n: '[FRUS 1958–60, VI, doc. 555](https://history.state.gov/historicaldocuments/frus1958-60v06/d555) (Department of State, S/P Files: Lot 67 D 548, Chron File; copies to Dillon, Merchant, Rubottom and six other officers; a note on the source text says Herter saw it). See [[cal.1960-07-09.cuba]]. Names: Smith, Herter, Fidel Castro.'
+      tags:
+      - name:smith-gerard-c
+      - name:herter-christian-a
+      - name:castro-fidel
 - edit:
     id: cal.1960-07-13.cuba-3
     base: a8b364cb
     kind: expand
     set:
-      c: 'Freers, for the Embassy at Moscow: Khrushchev''s qualified threat to aid Cuban revolutionaries in a hypothetical conflict follows his boasts that Soviet power saved Egypt at Suez and kept the United States out of Iraq; Soviets will claim credit if no intervention comes. It adds a risk to Soviet prestige, since Soviet security interests in Cuba are less engaged than in the Near East. Motives: to recreate the image of Soviet military superiority damaged by the U–2 incident; to develop a corollary to "peaceful coexistence" that encourages Communist parties outside the bloc and answers Chinese criticism. Suggests the American reply say no country can be intimidated by Soviet rocket threats, that the Soviet aim is to build on its claim to have stopped Suez, and that the United States too has long-range missiles.'
+      c: 'Freers, for the Embassy at Moscow: Khrushchev''s qualified threat to aid Cuba in a hypothetical conflict follows his boasts that Soviet power saved Egypt at Suez and kept the United States out of Iraq; the Soviets will claim credit if no intervention comes. It risks Soviet prestige where Soviet security is less engaged than in the Near East. Motives: to restore the image of Soviet military superiority hurt by the U–2 incident, and to give Communist parties outside the bloc a corollary to "peaceful coexistence," answering Chinese criticism. The American reply might say no country can be intimidated by Soviet rocket threats, and that the United States too has long-range missiles.'
 - edit:
     id: cal.1960-06-27.soviet-union
     base: 5a70abed
@@ -181,7 +219,7 @@ ops:
     base: b83e8380
     kind: expand
     set:
-      c: 'Warren, Ankara, 5 p.m., reports on the talk with Gürsel: the three Americans impressed by his simplicity, sincerity and stubbornness of purpose; Warren deeply doubts he understands the political implications of his plan. Further comment to follow after consulting General Morin, JUSMMAT and USOM.'
+      c: 'Warren, Ankara, 5 p.m., on the talk with Gürsel: the three Americans impressed by his simplicity, sincerity and stubbornness of purpose; Warren deeply doubts he understands the political implications of his plan.'
 - edit:
     id: cal.1960-07-13.europe-and-the-alliance-turkey
     base: d406ce9f
@@ -199,16 +237,77 @@ ops:
     base: a0e9d687
     kind: expand
     set:
-      c: 'Murphy, with Tomlinson, calls on Lumumba for his policies and programs. Lumumba: a unitary Congo, since federalism in Africa would become tribalism, with substantial provincial autonomy; neutral, so as not to lose its independence to another power; Communism not for the Congolese, who look to the United States, Belgium and the Western democracies. He wants development capital, guarantees for private property, aid at once, training in the United States, and a visit by Eisenhower. Murphy: 300 study grants and an I.C.A. program once an agreement is made. Tomlinson: Lumumba suits his words to his audience; his bid for aid warns that the Communists will come if American aid does not come soon and in enough.'
+      c: 'Murphy, with Tomlinson of the Embassy, calls on Lumumba, the Prime Minister, for his policies and programs. Lumumba: a unitary Congo, since federalism in Africa would become tribalism, with substantial provincial autonomy; neutral, so as not to lose its independence to another power; Communism not for the Congolese, who look to the United States, Belgium and the Western democracies. He wants development capital, guarantees for private property, aid at once, training in the United States, and a visit by Eisenhower, the first. Murphy: 300 study grants and an I.C.A. program once an agreement is made.'
+      n: '[FRUS 1958–60, XIV, doc. 107](https://history.state.gov/historicaldocuments/frus1958-60v14/d107) (Embassy telegram 9, Léopoldville, July 4, 9 a.m.; the call "late yesterday"). To check: Murphy''s account, *Diplomat Among Warriors*, 409 (cited by FRUS 1958–60, XIV, doc. 107 n.1). Names: Murphy, Lumumba, Eisenhower. Check: the hour of the call; the cable says only "late yesterday."'
+      tags:
+      - name:murphy-robert-d
+      - name:lumumba-patrice
+      - name:eisenhower-dwight-d
 - edit:
     id: cal.1960-07-06.defense
     base: b8149ad5
     kind: expand
     set:
-      c: 'Gates with Eisenhower: strategic targeting to SAC, the Hickey study the basis of the target list; SAC, as the Chiefs'' agent and with officers of the other services, to prepare a single operational plan.{1} Gates: the Air Force wants a unified strategic command; Joint Staff targeting is slow, the Navy with some weapons not planning to put warheads on target until some fifteen days into a war, while SAC has an integrated set-up; the other Chiefs would keep targeting with the unified commanders, with no referee. He wants no new command but one operational plan, which only SAC can make, as the Chiefs'' agent. Eisenhower: a single command is not feasible now; the Chiefs to produce an integrated plan within six months or be replaced; SAC may draft it for the Joint Staff, with officers of the other services.{2}'
+      c: 'Gates with Eisenhower: strategic targeting to SAC, the Hickey study the basis of the target list; SAC, as the Chiefs'' agent and with officers of the other services, to prepare a single operational plan.{1} The Air Force wants a unified strategic command: Joint Staff targeting slow, the Navy with some weapons not planning to put warheads on target until some fifteen days into a war; the other Chiefs would keep targeting with the unified commanders, with no referee. Gates: no new command, but one operational plan, which only SAC can make. Eisenhower: a single strategic command not feasible now; the Chiefs to produce an integrated plan within six months or all be replaced.{2}'
+      n: '[FRUS 1958–60, III, doc. 107](https://history.state.gov/historicaldocuments/frus1958-60v03/d107) (Colonel Eisenhower''s memorandum of conference with the President, 12:30 p.m.; Whitman File, Eisenhower Library; the parts on personnel and on press leaks not printed). [[w.watson-into-the-missile-age]], 485. Bibliography: [[cal.1960-08-11.defense]]. Names: Gates, Eisenhower.'
+      tags:
+      - name:gates-thomas-s-jr
+      - name:eisenhower-dwight-d
 - edit:
     id: cal.1960-07-11.latin-america
     base: e29db1f1
     kind: expand
     set:
       c: 'Eisenhower, at Newport, R.I.: a new program for Latin America, the United States committed to cooperative action to help governments reach "soundly based" social and economic progress, to speed the trend toward respect for human rights and democratic government, and to widen the share of the bulk of the people in an expanding national product.{2} Land, housing, schools, public health; funds to be asked of Congress; the plan to the economic conference at Bogotá in September.{3}'
+- edit:
+    id: cal.1960-07-10.europe-and-the-alliance
+    base: 357e4b71
+    kind: expand
+    set:
+      c: Dillon at Geneva, on his tour of Europe.
+      n: '[FRUS 1958–60, XIV, doc. 111](https://history.state.gov/historicaldocuments/frus1958-60v14/d111) ("Geneva Eyes Only for Dillon"); [FRUS 1958–60, XIV, doc. 112](https://history.state.gov/historicaldocuments/frus1958-60v14/d112). See [[cal.1960-07-09.europe-and-the-alliance]]. Names: Dillon.'
+      tags:
+      - name:dillon-c-douglas
+- edit:
+    id: cal.1960-07-10.congo-7
+    base: f5852042
+    kind: expand
+    set:
+      c: 'Brussels. Burden to Wigny, on the instruction of the Freund–Penfield call and as his own view: if Belgium announces, unasked, that it takes over the keeping of order in the Congo, it will be widely accused of reimposing colonial rule; the statement should say the troops act to save lives. Wigny agrees and will make it clear; Van Den Bosch urges the same, the troops back to base once lives are safe. De Schrijver and Ganshof go to Léopoldville to seek a Congolese request, but the statement to Parliament at 2 p.m. Monday will be made regardless. Wigny asks room on American planes for refugees, and help with fuel at Kamina.'
+- edit:
+    id: cal.1960-07-08.latin-america-2
+    base: 0d0c8ff5
+    kind: expand
+    set:
+      c: Nicaragua's ambassador in San José cables Somoza on Costa Rica and the break with Cuba.
+- edit:
+    id: cal.1960-07-05.defense-4
+    base: fbc6f025
+    kind: expand
+    set:
+      c: 'The draft NSC action on paragraph 13 of NSC 5906/1, the use of chemical and biological weapons, goes to the Council for its members'' vote: the policy continued, Defense to report on its programs, non-lethal agents to be stressed in research, and certain uses excepted from the President''s prior approval.'
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 256](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d256) (Smith to Herter, July 13, describing the draft action, Tab B; Tab A, Herter''s vote slip, July 21: "Memo for NSC from Executive Secretary, same subject, dated July 5, 1960"). To check: Memo for NSC from the Executive Secretary, July 5, 1960 (cited by [FRUS 1958–60, III, microfiche supp., doc. 256](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d256)).'
+- edit:
+    id: cal.1960-07-12.europe-and-the-alliance-turkey
+    base: 23d6a3f2
+    kind: expand
+    set:
+      c: 'Ankara, the Prime Ministry, 11 a.m. Gürsel, with Sarper and Col. Türkeş, receives Warren. The armed forces are top-heavy: he would retire compulsorily 10 to 15 percent of colonels and above, some 2,900, chosen without regard to politics, at 100 million lire to make up their pay. Officers to come through the ranks, 600, 800 and over 1,000 more in three years. The MC–70 goals cannot be met: they would cost 7 billion lire, the whole national budget; past governments hid this from NATO, and he will tell Norstad. Warren: only 60 percent of authorized officers now; American funds limited, their legal use here unsure, Congress cutting aid; he will report.'
+- names:
+    id: cal.1960-07-09.congo-6
+    add:
+    - Burden
+    tags:
+    - name:burden-william-a-m
+- names:
+    id: cal.1960-07-10.congo-4
+    add:
+    - Burden
+    - Kasavubu
+    tags:
+    - name:burden-william-a-m
+    - name:kasavubu-joseph
+- follows:
+    id: cal.1960-07-10.congo-11
+    add:
+    - cal.1960-07-10.congo-10
