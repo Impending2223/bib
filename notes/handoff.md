@@ -648,3 +648,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (Tue. night PT): owner asked (9:55 p.m.) whether to bring forward 'the CC records' and 'the agricultural records'. Ruling 123: yes; sample months (Jan. 1960) once the archive catalogue reports, then month by month beside FRUS; proposal sent.
 - Wed. Dec. 2 (Tue. night PT): Jan. list 5 read (51 entries; an edit on cal.1960-01-21.soviet-union with base 3a0003b9); its audit launched.
 - Wed. Dec. 2 (Tue. night PT): Jan. list 6 read (49 entries, some dated Feb.–Apr. by notes; the Bolivia heading-only doc passed over, the audit to judge); its audit launched. All six January lists now read.
+- Wed. Dec. 2 (Tue. night PT): Jan. list 3 audited (77 ops; 26 added; the 432d NSC and the Jan. 15 State–JCS meeting made parents with parts). For the merger: list 2 before list 3; reset the on: words of list 3's two primary ops on list 2's testing entries. Ruling 124: a heading-only FRUS document is an entry.

@@ -1,6 +1,6 @@
 # The audit of FRUS, Jan. 13–18, 1960, list 3 (patch inbox/2026-12-02-frus-1960-01-3.yaml)
 
-Opus audit, Dec. 2, 2026, of the Sonnet reader's patch and its note (`notes/leftovers/frus-1960-01-3.md`). The reader's patch as handed in had 46 ops: 43 adds, 1 `follows`, 2 `primary`. The patch now has 76 ops: 68 adds, 4 `follows`, 2 `edit`s, 2 `primary`. `./bib patch-check` gives 0 errors and 48 warnings, all of them the merge's duplicate flags (below).
+Opus audit, Dec. 2, 2026, of the Sonnet reader's patch and its note (`notes/leftovers/frus-1960-01-3.md`). The reader's patch as handed in had 46 ops: 43 adds, 1 `follows`, 2 `primary`. The patch now has 77 ops: 69 adds, 4 `follows`, 2 `edit`s, 2 `primary`. `./bib patch-check` gives 0 errors and 50 warnings, all of them the merge's duplicate flags (below).
 
 ## What was read
 
@@ -21,14 +21,14 @@ None was struck. Every one was corrected in some part. The main corrections:
 - Unger is named as the Chargé who saw Thanat on Jan. 14; Berrigan as the World's editor. Bunker's talk with Pillai is now "By Jan. 19", the day of his report.
 - R17. Beam's Warsaw meeting of Jan. 7 is out of Kohler's memorandum into an entry of its own; Kohler's points back to it. The talk between Knight and Merchant that Knight's letter confirms is an entry; the letter follows it.
 - The ten-nation meeting of Jan. 18 now names the four ambassadors in the line (Brosio and Alphand were in "Names:" only).
-- Lines held to about 100 words (ruling 114). Fifteen lines ran 105 to 120 words; all were cut. Nine now run 101 to 112: the 432d items on Africa and the Dominican Republic, Merchant to Hood, Kistiakowsky, Brosio, the Nhouy talk, Keeny, Rubottom to Cabot, and Herter with the ambassadors. Each of these records gives several separate points that the line keeps.
+- Lines held to about 100 words (ruling 114). Fifteen lines ran 105 to 120 words; all were cut. Nineteen now run 101 to 112 words, six of them over 106: the Nhouy talk, Merchant to Hood, Brosio, Kistiakowsky, and the 432d items on Africa and the Dominican Republic. Each of these records gives several separate points that the line keeps.
 
 ## Meetings of several items (`part_of`)
 
 - The NSC, 432d meeting, Jan. 14. A parent entry, `cal.1960-01-14.transition-and-staff-nsc` (9 a.m.; the six items), as ruling 110's amendment has it. The three items the reader entered (Africa, the Dominican Republic, Iraq) are its parts. The two items already in the tree (`cal.1960-01-14.soviet-union-2`, `cal.1960-01-14.cuba`) become parts by `edit`. Their `follows` link to Khrushchev's speech moves to the parent, because a part may follow only another part of the same meeting (patch-check's subentry rule). The items keep the agenda's order: Africa, then world developments, Cuba, the Dominican Republic, Iraq.
 - The State–Joint Chiefs meeting, Jan. 15. A parent entry, `cal.1960-01-15.defense` (11:30 a.m.); the summit item and the Berlin item are its parts, Berlin after the summit.
 
-## The 25 entries added
+## The 26 entries added
 
 1. Jan. 10, Kou Abhay's radio address (doc. 324 n.5).
 2. Jan. 4, Winckler proposes to Hillenbrand that Berlin planning be centered in Paris (doc. 66 n.3).
@@ -55,8 +55,9 @@ None was struck. Every one was corrected in some part. The main corrections:
 23. Feb. 6–11, Gronchi in the Soviet Union (doc. 68 n.2).
 24. Dec. 9, 1960, the U.S.–Brazil surplus commodities agreement extended (doc. 280 n.10).
 25. Dec. 29, 1960, the same agreement extended again (doc. 280 n.10).
+26. Jan. 15, State's telegram to Nicosia, not declassified (doc. 343). The reader passed it over. List 2's audit enters doc. 340, the Nicosia telegram of Jan. 12 that is likewise not declassified, as an entry of its own, and this entry follows that practice.
 
-All 25 are claimed in the ledger.
+All 26 are claimed in the ledger.
 
 ## Ops on entries only another open patch adds
 
@@ -75,16 +76,17 @@ All 25 are claimed in the ledger.
   - list 4's `cal.1960-01-15.trade` (Japan briefed at Paris);
   - list 4's `cal.1960-01-19.testing` (Lloyd's letter to be answered);
   - list 2's `cal.1960-01-11.european-community` (Dillon and Heathcoat Amory on Jan. 11, another meeting than the dinner).
-- The 48 warnings are the merge's duplicate flags (`one event?`, `a duplicate of`). Each pair was read, and every one is a distinct act: resolve each with `--take keep`. The pairs are:
+- The 50 warnings are the merge's duplicate flags (`one event?`, `a duplicate of`). Each pair was read, and every one is a distinct act: resolve each with `--take keep`. The pairs are:
   - entries of this patch on one day and thread: Laos, Cyprus, the United Nations, Canada, Europe and the Alliance, Panama, the Middle East, the European Community, Thailand, South Asia;
   - entries of this patch against tree entries of the same day and thread, each of another matter: `cal.1960-01-06.cyprus`, `cal.1960-01-07.comecon` and `-2`, `cal.1960-01-10.laos`, `cal.1960-01-12.laos`, `cal.1960-01-13.laos`, `cal.1960-01-15.cuba-2` (list 4);
-  - entries of this patch against list 4's UN entries of Jan. 19 and 20 (`-2`).
+  - entries of this patch against list 4's UN entries of Jan. 18, 19 and 20 (`-2`, on Cameroon, the Law of the Sea and Cameroon, Korea and Vietnam), list 4's `cal.1960-01-15.testing-2` (the British delegate at Geneva), and list 1's `cal.1960-01-06.united-nations` (Mestiri on Cameroun);
+  - `cal.1960-01-12.cyprus-2` (Makarios signs the letter) against list 2's `cal.1960-01-12.cyprus` (Nicosia's telegram 296, not declassified). They are two acts: the signing, and the report of it. Doc. 341 cites Nicosia's 296 at its head, which suggests that the telegram reported the signing. Once both have merged, the merger may point the signing entry to the telegram.
 - For list 2's audit: list 2's patch dates FRUS III's microfiche supplement 1996 (it is 1998). Its Jan. 8 Principals' meeting was first printed in Kistiakowsky's diary (1976, pp. 222–23, cited by III, doc. 239 n.1), then in III (1996).
 
 ## What waits, and on what
 
 - `cal.1960-01-01.cuba` is dated Jan. 1, before the span's Jan. 6 (R1). Ruling 108 opened January at Jan. 1 for the Chinese press batch only. The FRUS survey for January takes in Jan. 1–5, and list 1 enters FRUS events of those days, so the entry is kept. Whether ruling 108 covers FRUS is the owner's question; the session should record the default.
-- Doc. 343 (State to Nicosia, Jan. 15, 6:47 p.m.) is not declassified. Its heading gives no act but the sending, so there is nothing to put in a line (R8a). It is passed over, for the owner to rule on.
+- Doc. 343 (State to Nicosia, Jan. 15, 6:47 p.m.) is entered from its heading alone, as list 2's audit entered doc. 340. If the owner rules that a document with no declassified text is no entry (R8a), both entries go.
 - Not read, behind "To check": the telegrams and memoranda the notes cite (Rountree's 1680, Bunker's 2421, USUN's 559, 566 and 614, London's 3372, 3434 and 3570, Rome's 2612, Warsaw's 1091, Vientiane's 1978, 2002 and 2004, Polto 1315, Unsec 8, Bangkok's 1834 and despatch 402); Kistiakowsky's diary, pp. 227–28; the Export-Import Bank's report, p. 118; 11 U.S.T. 2532 and 2559.
 - The year of the Brazil agreement "of December 9" (doc. 280 n.10) is taken from the U.S.T. volume, and the entry carries a Check on it.
 - Rubottom's talking papers of Jan. 13: FRUS VI addresses the covering memorandum to "Acting Secretary Dillon", but Dillon was in Paris that day and Merchant was acting. The entry names no addressee and carries a Check.

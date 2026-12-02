@@ -1098,3 +1098,10 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The owner (Dec. 1, 2026, 9:55 p.m.): "Should we bring the CC records forward? The agricultural records?" Read as: the Central Committee's documents (the 中发 series and the Center's other directives), and Song Yongyi's database of the Great Leap Forward and the famine. The answer: `notes/proposals/central-documents-and-famine-records-2026-12-02.md`.
 - Defaults taken: yes to both. Each gets a sample month (January 1960; a Sonnet reader, then an Opus audit) once the archive's catalogue reports, then runs month by month beside FRUS from January 1960. Under the weekly limit the order is FRUS, the Center's documents, the famine records, *Cankao xiaoxi*, *Renmin ribao*. This amends ruling 122 (the famine records had been put beside *Renmin ribao*) and puts both ahead of *Cankao xiaoxi* in ruling 117's order.
 - To overrule: keep ruling 117's order and put these after it, or say what "the CC records" and "the agricultural records" mean if not these.
+
+## 124. A FRUS document whose text is not declassified (Dec. 2, 2026; a default)
+
+- The question (the FRUS January 1960 readers and audits): FRUS prints some documents as a heading only, the text "not declassified". Is such a document an entry?
+- Default taken: yes, as the July 1960 audits did. The heading gives a dated act (a telegram sent, a meeting held, a memorandum written) and its parties. R5 makes every dated event an entry; R8a governs what a line holds, not whether there is one. The line gives what the heading gives, and says the text is withheld.
+- Applies to: the FRUS runs from January 1960 on (in January, docs. 340, 343 and 212 of their volumes, and the Bolivian document of list 6, for its audit to settle).
+- To overrule: such documents are passed over, and their entries struck.
