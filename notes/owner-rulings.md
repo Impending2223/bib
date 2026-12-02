@@ -1038,3 +1038,9 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The owner (Nov. 30, 2026, of the FRUS entries of July 1960): "They left interesting material in the document, unused ... What are the considerations??? What's the initiative??? ... What paragraph??? What action??? What are the stakes here??? ... "telegram 18," "airgram A–2"! Who cares???"
 - Written into the reader's brief as R8a (from the owner's words): the line gives the act and its substance; a document's form, number and transmission go in the cite; a covering memorandum is no entry where what it covers is entered; a meeting's housekeeping stays out; a rich record may take several entries or a longer line. Added to the FRUS reading and audit templates. The diagnosis: `notes/proposals/frus-july-1960-what-went-wrong-2026-11-30.md`.
 - Default taken: the repair of July 1960, a trial on July 1–8 first (two Sonnet readers, then an Opus audit), shown to the owner before July 9–31 and the 70 older lines with telegram numbers. Its place: first in the queue, since it repairs entries on the site.
+
+## 104. A rich record: about 100 words, split where the acts are separate (the owner, Dec. 1, 2026)
+
+- The question (`notes/proposals/frus-july-1960-repair-trial-2026-12-01.md`, `frus-three-ways-sample-2026-12-01.md`): under R8a, does a rich record take one long line, a split into several entries, or one entry held to about 100 words?
+- The owner (Dec. 1, 2026, 6:05 p.m.): "I'll adopt your recommendation." Ruled: one entry of about 100 words, the considerations and the decision kept, the color and the asides cut; split into entries (R17) where the record's acts were really separate (a call, and a comment written after it). A single sitting is not split by speaker.
+- Applies to: R8a (reader.md, written in), the FRUS repair of July 1960 and every reading of records from now on.

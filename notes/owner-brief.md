@@ -1657,3 +1657,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Nov. 29, 2026, evening.** "Enter the omitted poem and the play. (We take a more permissive approach to the art and culture of the socialist states than we do for rest of the world.) I approve the other defaults. PR and merge." (of owner-rulings 103–107: the poem was Wang Kunlun's on the play *Kumu feng chun*, *Renmin ribao*, Jan. 8, 1960, p. 8.)
 
 **Dec. 1, 2026, 6:03 p.m. PT.** "Give me a sample comparison of the three." (the three ways to go on with the FRUS repair: one long line; split; compress to about 100 words)
+
+**Dec. 1, 2026, 6:05 p.m. PT.** "I'll adopt your recommendation." (of the three ways for a rich FRUS record: way 3, one entry of about 100 words, with way 2, a split, where the acts were really separate)
