@@ -714,3 +714,4 @@ Batch 7 (already in):
 - Wed. Dec. 2: FRUS May list 3 read (51 adds; the 444th NSC parent); its audit launched.
 - Wed. Dec. 2 (5:30 a.m. PT): FRUS May list 1 read (38 adds; three May 1 'set for' entries made the meetings by edit); its audit launched.
 - Wed. Dec. 2 (5:40 a.m. PT): PR #253 merged (FRUS Mar.–Apr. 1960, the Center's Mar.–May, the waiting items); deploy check scheduled. The Center's June merged after it.
+- Wed. Dec. 2 (5:45 a.m. PT): FRUS May list 2 read (60 adds; the 443d NSC at High Point); its audit launched.
