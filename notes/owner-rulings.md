@@ -1049,3 +1049,9 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 
 - The owner: "I'll also adopt your recommendations on the queue, except that no "large, reading" tasks should be dropped besides "Wenxian run 2; the register's leftovers," "The page cites of the Văn kiện Đảng volumes," "The display previews for the claims model," and "The atomic-claims trial, February 1960," which stay cut."
 - Ruled: the order of `notes/proposals/queue-pruned-2026-11-29.md`, as written into the hand-off's queue section. Cut: those four, and (on the session's recommendation) R27's script remainder. Kept, though the proposal offered to cut or move them: the China reading order, Pollack, King and the FBI, and the French and German pilots (as items within the reading plan, item 9); the re-read of passed-over rows; the foreign indicators beside the 1969 foundations.
+
+## 106. FRUS and the Chinese press for the whole span, brought forward (the owner, Dec. 1, 2026)
+
+- The owner (Dec. 1, 2026, about 7:45 p.m.): "Can we bring forward all-FRUS and Chinese press runs for the rest of the span?"
+- Ruled: both runs to the head of the queue, beside the script jobs (`notes/proposals/frus-and-chinese-press-forward-2026-12-01.md`): FRUS's 21,681 uncited documents month by month from August 1960, under R8a and ruling 104; *Renmin ribao* and *Cankao xiaoxi* day by day from Jan. 13, 1960, as the January trial read them.
+- Defaults taken: a measured start (FRUS August 1960, 156 documents; the press of Jan. 13 and 14, 1960), its real cost reported before the pace is set; then the two side by side, each kept to about half of the weekly usage limit. Open for the owner: every day of the press, or fewer; which goes first if the limit forces a choice.
