@@ -31,7 +31,7 @@ On Monday evening the account's weekly usage limit stopped two readers. At full 
 
 ## Defaults taken
 
-1. Both runs move to the head of the queue (ruling 106), beside the script jobs, which use no readers. The rest of the queue keeps its order behind them.
+1. Both runs move to the head of the queue (ruling 116), beside the script jobs, which use no readers. The rest of the queue keeps its order behind them.
 2. I have started one measured piece of each: FRUS for August 1960 (156 documents), and the Chinese press for Jan. 13 and 14, 1960. Their real costs will replace the estimates above, and I will send them to you.
 3. After that, FRUS goes month by month and the press week by week. The two run side by side, each kept to about half of what the weekly limit allows. I will tell you when the limit stops work.
 

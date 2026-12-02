@@ -1665,3 +1665,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 1, 2026, 6:32 p.m. PT.** "Assign an agent to do an inventory of everything added to the drive since last we spoke. Then have it, or another agent, sort the new entries into the queued and proposed batches. (This isn't what I understand to be a reading job, so it doesn't take a Sonnet reader and Opus audit unless you think it worthwhile. (It might be worthwhile!))"
 
 **Dec. 1, 2026, 7:43 p.m. PT.** "Can we bring forward all-FRUS and Chinese press runs for the rest of the span?"
+
+**Dec. 1, 2026, 7:50 p.m. PT.** "FRUS goes first, then Cankao xiaoxi, then the Renmin ribao. Before taking the RMRB any further, though, we need to figure out the outstanding issue from the last RMRB run—how to deal with the RMRB's reports (or just earliest reports?) on the Chinese in China itself (i.e., economic and social affairs). (The CKXX doesn't wait on this.)"
