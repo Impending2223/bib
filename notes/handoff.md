@@ -706,3 +706,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (4 a.m. PT): FRUS Apr. lists 6 (54 adds) and 8 (49 adds) read; their audits launched. List 7 reader still at work. The Center's June 1960 reader launched.
 - Wed. Dec. 2 (4:10 a.m. PT): FRUS Apr. list 7 read (52 adds; de Gaulle's visit as three parents); its audit launched. All eight April lists read.
 - Wed. Dec. 2 (4:20 a.m. PT): FRUS Apr. list 5 audited (117 ops; the Apr. 15 Africa meeting is the tree's cal.1960-04-15.africa, made the meeting by edit, six parts under it) and merged.
+- Wed. Dec. 2 (4:35 a.m. PT): FRUS Apr. lists 6 (31 added; Saigon UTC+8) and 7 (39 added; de Gaulle's visit as separate meetings) audited and merged; check 0 errors. The Center's June read (32 adds); its audit launched.
