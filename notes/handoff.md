@@ -656,3 +656,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (Tue. night PT): Nongye jitihua 1960–69 read (about 90 documents, pp. 285–881; 202 ops: 23 adds, 92 cites, 66 add-words, 5 edits kind: correct, 6 checks); its Opus audit launched.
 - Wed. Dec. 2 (Tue. night PT): Wuhan wansui sample read (41 items: 28 of 1960, 13 of 1961; 3 adds, 41 cites, 39 add-words, 7 Checks; card w.mao-zedong-sixiang-wansui made with --force past the Beijing 1967 card); reader used about 418k tokens; its Opus audit launched.
 - Wed. Dec. 2 (Tue. night PT): the Center's documents, January 1960 (中共中央文件选集 vol. 33, pp. 1–50, 24 documents) read: 21 adds, 9 cites, 1 edit; reader about 345k tokens. Its Opus audit launched (told to enter the planned Feb. 2 conference).
+- Wed. Dec. 2 (Tue. night PT): FRUS Feb. 1960: survey re-run; 166 uncited documents (a, b) in six lists (frus-reading/1960-02-1..6, briefs frus-1960-02-*.md with a 1b of January's lessons); readers 1–3 launched (Sonnet); 4–6 as slots free.
