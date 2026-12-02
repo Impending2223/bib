@@ -704,3 +704,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (4:20 a.m. PT): the Center's documents, May 1960, audited (144 ops; 6 added; many figures misread by the reader at 85 dpi and corrected at 100 dpi; the Shandong head 刘季平 untagged) and merged. Cost ~406k reader + ~480k audit. June 1960 reader launched.
 - Wed. Dec. 2 (4 a.m. PT): FRUS Apr. list 4 audited (111 ops; 46 added; NSC Action 2212 a part of the 440th meeting) and merged; list 5 can now merge after its audit.
 - Wed. Dec. 2 (4 a.m. PT): FRUS Apr. lists 6 (54 adds) and 8 (49 adds) read; their audits launched. List 7 reader still at work. The Center's June 1960 reader launched.
+- Wed. Dec. 2 (4:10 a.m. PT): FRUS Apr. list 7 read (52 adds; de Gaulle's visit as three parents); its audit launched. All eight April lists read.
