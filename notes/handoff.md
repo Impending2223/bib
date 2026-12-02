@@ -626,3 +626,4 @@ Batch 7 (already in):
 - Tue. Dec. 1, 8:08 p.m.: FRUS Aug. 1960 list 1 read: 62 new entries, 2 ops (lines 125–145 words in places, for the audit); list 4 reader launched. Audit of lists 1–2 together when list 2 reports.
 - Tue. Dec. 1, 8:11 p.m.: FRUS Aug. 1960 list 2 read (404,388 tokens: 65 new entries); one Opus audit for lists 1 and 2 (notes/briefs/frus-1960-08-1-audit.md, -2-audit.md; all six audit briefs written, with R8a and ruling 114 at their head).
 - Tue. Dec. 1, 8:18 p.m.: RMRB trial re-ruled under R26b: 136 of the 370 domestic entries to go (129 (g), 7 (h)), archived whole in notes/archive/rmrb-passed-over-1960-01.yaml and logged; its Opus audit running.
+- Tue. Dec. 1, 8:19 p.m.: FRUS Aug. 1960 list 3 read: 84 new entries (the 455th NSC meeting, Aug. 12, place in conflict: Newport or Washington, a Check), 6 ops; lines to 180 words, for the audit. Lists 5–6 wait for slots.
