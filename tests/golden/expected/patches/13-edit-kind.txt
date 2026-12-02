@@ -1,6 +1,6 @@
 $ ./bib patch-check inbox/13-edit-kind-1.yaml
 == 13-edit-kind-1.yaml: 1 errors, 0 warnings
-  error  edit cal.1961-04-30.cuba-bay-of-pigs: the edit changes words already in the line: state kind: reword (the same facts in other words) or kind: correct (a record settles it; R22). New words alone need neither: add them with add-words
+  error  edit cal.1961-04-30.cuba-bay-of-pigs: the edit changes words already in the line: state kind: reword (the same facts in other words), kind: correct (a record settles it; R22) or kind: expand (the line rewritten fuller from the record its note cites first; R8a). New words alone need neither: add them with add-words
 
 --- exit 1
 
@@ -23,7 +23,7 @@ $ ./bib patch-check inbox/13-edit-kind-4.yaml
 
 $ ./bib merge --auto inbox/13-edit-kind-1.yaml inbox/13-edit-kind-2.yaml inbox/13-edit-kind-3.yaml inbox/13-edit-kind-4.yaml
 == 13-edit-kind-1.yaml: 1 errors, 0 warnings
-  error  edit cal.1961-04-30.cuba-bay-of-pigs: the edit changes words already in the line: state kind: reword (the same facts in other words) or kind: correct (a record settles it; R22). New words alone need neither: add them with add-words
+  error  edit cal.1961-04-30.cuba-bay-of-pigs: the edit changes words already in the line: state kind: reword (the same facts in other words), kind: correct (a record settles it; R22) or kind: expand (the line rewritten fuller from the record its note cites first; R8a). New words alone need neither: add them with add-words
   refused: 13-edit-kind-1.yaml left in the inbox
 
 --- exit 1
