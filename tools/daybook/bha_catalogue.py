@@ -11,9 +11,8 @@ real configs are the `config` branch of the GitHub repos banned-historical-archi
       DIR/ccrd/docsK.jsonl (K = 0 Cultural Revolution, 1 anti-rightist, 2 Great Leap Forward and famine,
       3 campaigns of the 1950s).  The document text is read and dropped, not kept.
   python3 -I tools/daybook/bha_catalogue.py build DIR [OUT.tsv]
-      writes the catalogue (default notes/archives/bha-catalogue-2026-12-02.tsv), and
-      DIR/../ccrd-by-year.tsv beside it is NOT written: the by-year counts go to OUT's sibling
-      notes/archives/bha-ccrd-by-year-2026-12-02.tsv.
+      writes the catalogue (default notes/archives/bha-catalogue-2026-12-02.tsv) and, beside it,
+      bha-ccrd-by-year-2026-12-02.tsv: the databases' documents by year.
 
 Article dates: a config article has `dates`, a list of {year, month, day}; a range has two.  A date with no month or
 day counts as the first of the month or year; a month or day outside its range counts as missing.  The span is
@@ -22,9 +21,9 @@ config (the database holds the articles); the four Song Yongyi databases are cou
 
 Card matching: titles and authors on works/*.yaml, compared as toneless pinyin (so simplified and traditional
 characters and the cards' romanization meet).  Exact match of the title with a card's title or script is a match;
-one title inside the other (shorter one at least 10 letters) is marked "?".
+one title inside the other (shorter at least 10 letters and half the longer) is marked "?".  Parenthetical groups (volume, year, printing) are left out of the comparison; a title and card that both name years which do not overlap are different volumes; a title with a year range matching a card without one, or the reverse, is marked "?".
 """
-import sys, os, re, json, glob, subprocess, collections, urllib.request, urllib.parse
+import sys, os, re, json, glob, time, subprocess, collections, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -59,18 +58,29 @@ def fetch(d):
             m = re.search(r'<([^>]+)>;\s*rel="next"', r.headers.get('Link') or '')
             url = m.group(1) if m else None
 
+        path = f'{d}/ccrd/docs{k}.jsonl'
+        done = {}
+        if os.path.exists(path):
+            for line in open(path, encoding='utf8'):
+                r = json.loads(line)
+                if 'err' not in r:
+                    done[r['p']] = r
+        todo = [p for p in files if p.split('/CCRD/')[1] not in done]
+
         def one(p):
             err = ''
-            for _ in range(5):
+            for i in range(8):
                 try:
                     j = json.loads(urllib.request.urlopen(raw + urllib.parse.quote(p), timeout=60).read())
                     return {'p': p.split('/CCRD/')[1], 'title': j.get('title'), 'date': j.get('date')}
                 except Exception as e:
                     err = str(e)
+                    time.sleep(2 * (i + 1))
             return {'p': p, 'err': err}
-        with ThreadPoolExecutor(24) as ex:
-            res = list(ex.map(one, files))
-        with open(f'{d}/ccrd/docs{k}.jsonl', 'w') as f:
+        with ThreadPoolExecutor(8) as ex:
+            res = list(ex.map(one, todo))
+        res += list(done.values())
+        with open(path, 'w', encoding='utf8') as f:
             for r in res:
                 f.write(json.dumps(r, ensure_ascii=False) + '\n')
         print('ccrd', k, len(res), 'errors', sum('err' in r for r in res))
@@ -134,8 +144,10 @@ class JS:
         assert m, 'value at %d' % self.i
         self.i = m.end()
         t = m.group(0)
-        return {'true': True, 'false': False, 'null': None, 'undefined': None}.get(
-            t, float(t) if re.search(r'[.eE]', t) else int(t))
+        lit = {'true': True, 'false': False, 'null': None, 'undefined': None}
+        if t in lit:
+            return lit[t]
+        return float(t) if re.search(r'[.eE]', t) else int(t)
 
     def key(self):
         if self.s[self.i] in '"\'':
@@ -230,9 +242,17 @@ def pykey(s):
     return re.sub(r'[^a-z0-9]', '', s)
 
 
-def strip_title(t):
-    t = re.sub(r'[（(\[【][^）)\]】]*[）)\]】]\s*$', '', t or '').strip()
-    return t
+PAREN = re.compile(r'[（(\[【][^）)\]】]*[）)\]】]')
+
+
+def base_title(t):
+    """The title without its parenthetical groups (volume, year, printing)."""
+    return PAREN.sub('', t or '').strip()
+
+
+def year_range(t):
+    ys = [int(y) for g in PAREN.findall(t or '') for y in re.findall(r'(?<!\d)(19\d\d|20\d\d)(?!\d)', g)]
+    return (min(ys), max(ys)) if ys else None
 
 
 def load_cards():
@@ -243,35 +263,38 @@ def load_cards():
         for c in d.get('cards', []):
             keys = set()
             for t in (c.get('title'), c.get('script')):
-                if isinstance(t, str) and len(pykey(t)) >= 6:
-                    keys.add(pykey(strip_title(t)))
-            if not keys:
-                continue
-            names = []
-            for fld in ('author', 'editor'):
-                for a in c.get(fld) or []:
-                    names.append(pykey(a) if isinstance(a, str) else '')
-            cards.append((c['id'], keys, names))
+                if isinstance(t, str) and len(pykey(base_title(t))) >= 6:
+                    keys.add(pykey(base_title(t)))
+            if keys:
+                cards.append((c['id'], keys, year_range(c.get('title')) or year_range(c.get('script'))))
     return cards
 
 
-def match(book_title, book_author, cards):
-    t = pykey(strip_title(book_title))
+def overlap(a, b):
+    return a[0] <= b[1] and b[0] <= a[1]
+
+
+def match(book_title, cards):
+    """Card ids matching the title; "?" first where the match is doubtful."""
+    t = pykey(base_title(book_title))
     if len(t) < 6:
         return ''
-    exact, loose = [], []
-    for cid, keys, names in cards:
+    yr = year_range(book_title)
+    sure, doubt = [], []
+    for cid, keys, cyr in cards:
         for k in keys:
-            if k == t:
-                exact.append(cid)
-                break
-            if min(len(k), len(t)) >= 10 and (k in t or t in k):
-                loose.append(cid)
-                break
-    if exact:
-        return ' '.join(sorted(set(exact)))
-    if loose:
-        return '? ' + ' '.join(sorted(set(loose))[:4])
+            exact = k == t
+            loose = min(len(k), len(t)) >= 10 and (k in t or t in k) and min(len(k), len(t)) / max(len(k), len(t)) >= 0.5
+            if not (exact or loose):
+                continue
+            if yr and cyr and not overlap(yr, cyr):
+                break                      # both name years and they differ: another volume
+            (sure if exact and not (yr or cyr) else doubt).append(cid)
+            break
+    if sure:
+        return ' '.join(sorted(set(sure)))
+    if doubt:
+        return '? ' + ' '.join(sorted(set(doubt)))
     return ''
 
 
@@ -294,6 +317,9 @@ def build(d, out):
                 continue
             bid = e.get('id') or os.path.basename(p)[:-3]
             seen[bid] += 1
+            if seen[bid] > 1:
+                print('duplicate id (second config file skipped)', bid, os.path.basename(p), file=sys.stderr)
+                continue
             arts = (c.get('parser_option') or {}).get('articles') or []
             dates = [first_date(a) for a in arts]
             counted, note = len(arts), ''
@@ -313,11 +339,8 @@ def build(d, out):
                 bid, title, auth, f'archives{n}', 'internal' if e.get('internal') else '',
                 'official' if e.get('official') else '', counted,
                 iso(min(dd, key=key)) if dd else '', iso(max(dd, key=key)) if dd else '',
-                sum(1 for t in dd if in_span(t)), match(title, auth, cards),
+                sum(1 for t in dd if in_span(t)), match(title, cards),
                 e.get('type') or '', note])
-    for bid, c in seen.items():
-        if c > 1:
-            print('duplicate id', bid, c, file=sys.stderr)
     hdr = ['id', 'title', 'authors_or_editor', 'folder', 'internal', 'official', 'articles', 'first_date',
            'last_date', 'articles_1960-01-01_to_1970-01-20', 'card', 'type', 'note']
     os.makedirs(os.path.dirname(out), exist_ok=True)
