@@ -1,4 +1,4 @@
-patch: frus-1960-01-6
+patch: inbox/2026-12-02-frus-1960-01-6.yaml
 by: Sonnet reader (FRUS survey, Jan. 24-31, 1960)
 ops:
 - place-key:
@@ -172,6 +172,7 @@ ops:
       tags:
       - name:leitao-da-cunha-vasco
       - name:bonsal-philip-w
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-01-26.united-nations
@@ -187,6 +188,7 @@ ops:
       - name:aiken-frank
       - name:pella-giuseppe
       - name:couve-de-murville-maurice
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-01-26.united-nations-2
@@ -233,6 +235,12 @@ ops:
       - name:nosek-jiri
       - name:boland-frederick-h
       - name:pella-giuseppe
+      time_range:
+      - 1960-01-27T17:00Z
+      - 1960-01-27T23:00Z
+      time_band: afternoon
+      time_zone: America/New_York
+      range_basis: record
 - add:
     entry:
       id: cal.1960-01-29.united-nations
@@ -366,6 +374,7 @@ ops:
       n: '[FRUS 1958–60, VII, pt. 1, doc. 251](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d251) (letter and postscript; n.7) Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-01-22.africa-algeria-morocco]]. Check: the day the revolt began. Names: Norstad, Massu.'
       tags:
       - name:norstad-lauris
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-01-27.soviet-union
@@ -376,11 +385,12 @@ ops:
       also:
       - trade
       c: 'The fourth and last lend-lease meeting, in Washington. Menshikov reads a statement "clarifying" the Soviet position as on Jan. 11: a settlement would long ago have come but for the U.S. suspension in 1951; the Soviet war effort far outweighed the cost; Article VII looks to trade normalization; Khrushchev at Camp David urged ending trade discrimination and a settlement no less favorable than Britain''s, with credits. He urges linking it with a most-favored-nation trade agreement and long-term credit. Bohlen: the impasse lies in the Soviet refusal to discuss lend-lease alone and the U.S. inability to take up the two added subjects; the U.S. position has not changed since Dec. 7. Menshikov: one indivisible whole.'
-      n: '[FRUS 1958–60, X, pt. 1, doc. 145](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d145) (telegram 1618, 7:46 p.m.; Confidential; drafted by Isham, approved by Bohlen) Made public: FRUS 1958–60, X, pt. 1 (1993). See [[cal.1960-01-11.soviet-union-11]], [[cal.1960-01-19.soviet-union-3]]. Names: Menshikov, Bohlen, Khrushchev.'
+      n: '[FRUS 1958–60, X, pt. 1, doc. 145](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d145) (telegram 1618, 7:46 p.m.; Confidential; drafted by Isham, approved by Bohlen) Made public: FRUS 1958–60, X, pt. 1 (1993). Names: Menshikov, Bohlen, Khrushchev.'
       tags:
       - name:menshikov-mikhail
       - name:bohlen-charles-e
       - name:khrushchev-nikita-s
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-01-27.soviet-union-2
@@ -560,6 +570,12 @@ ops:
       - name:smith-horace-h
       - name:phoui-sananikone
       - name:katay-don-sasorith
+      time_range:
+      - 1960-01-27T12:00Z
+      - 1960-01-27T15:00Z
+      time_band: evening
+      time_zone: Asia/Vientiane
+      range_basis: kind
 - add:
     entry:
       id: cal.1960-01-29.testing
@@ -568,7 +584,7 @@ ops:
       place: london
       thread: testing
       c: 'Lloyd, by Ormsby-Gore, to Herter on the nuclear tests conference, answering his letter of Jan. 23 and the instructions to Wadsworth: Britain differs. Tests below a threshold would be unacceptable to the Russians, who want an end to all tests, and might end the talks; the gaps on high-altitude and below-threshold tests will give them propaganda; if the West resumed small underground tests and the Russians atmospheric ones, the West would be blamed for fallout. His moratorium is a suspension of fixed duration for uncontrolled tests, with some inspection, while joint research lowers the threshold. Failure would doom the ten-power disarmament talks and spread weapons. He asks that Wadsworth be told to propose it.'
-      n: '[FRUS 1958–60, III, microfiche supplement, doc. 523](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d523) (message; Confidential; 4 pp.; Lot 66 D 204). See [[cal.1960-01-14.testing]]. Check: the date it was sent. Names: Lloyd, Ormsby-Gore, Herter, Wadsworth, Tsarapkin.'
+      n: '[FRUS 1958–60, III, microfiche supplement, doc. 523](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d523) (message; Confidential; 4 pp.; Lot 66 D 204). Check: the date it was sent. Names: Lloyd, Ormsby-Gore, Herter, Wadsworth, Tsarapkin.'
       tags:
       - name:lloyd-selwyn
       - name:ormsby-gore-william-david
@@ -610,11 +626,12 @@ ops:
       place: london
       thread: cyprus
       c: 'Watkinson to Barbour: optimistic. The meetings have decided "everything" but the extent of the sovereign areas, on which Britain will stand firm; no further concession is possible on defense grounds. Makarios''s main concern is to avoid agreements on British facilities outside them that seem to give up Cypriot sovereignty. Watkinson thinks he can sell the arrangements.'
-      n: '[FRUS 1958–60, X, pt. 1, doc. 345](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d345) (telegram 3795, 8 p.m.; Secret; Priority; Noforn; two sections) Made public: FRUS 1958–60, X, pt. 1 (1993). See [[cal.1960-01-18.cyprus]]. Names: Watkinson, Barbour, Makarios.'
+      n: '[FRUS 1958–60, X, pt. 1, doc. 345](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d345) (telegram 3795, 8 p.m.; Secret; Priority; Noforn; two sections) Made public: FRUS 1958–60, X, pt. 1 (1993). Names: Watkinson, Barbour, Makarios.'
       tags:
       - name:watkinson-harold
       - name:barbour-walworth
       - name:makarios-iii
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-01-29.cyprus-2
