@@ -732,3 +732,4 @@ Batch 7 (already in):
 6. Follow-ups in the hand-off above (frus-joins row for amery-julian; Watson claim rows on cal.1960-04-01.defense; Check on cal.1960-03-23.latin-america; 'To check: the memoranda.' on cal.1960-04-11.transition-and-staff-nsc; See links from Macmillan/de Gaulle replies).
 7. PR #253's deploy check fires at 7:35 a.m. PT (in the pause: record only).
 - Wed. Dec. 2 (6:37 a.m. PT): PR #253's Pages deploy succeeded (run 46892870604).
+- Wed. Dec. 2 (6:46 a.m. PT): weekday pause begun. No agents running; nothing uncommitted. Resume at 5 p.m. from the list above.
