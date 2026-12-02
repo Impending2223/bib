@@ -1671,3 +1671,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 1, 2026, 8:04 p.m. PT.** "I'll take your recommendation on RMRB. Put the removed RMRB entries somewhere in the bowls [the owner's correction, the next message: "bowels"] of the repository. Have the readers/auditors keep a "passed over by Rule XYZ" log for the excluded RMRB entries."
 
 **Dec. 1, 2026, 8:05 p.m. PT.** "no no correct my slip" (of "bowls" in the message before, for "bowels": quoted corrected from now on)
+
+**Dec. 1, 2026, 8:53 p.m. PT.** "Could we start the next full-FRUS run from January 1960? (I started the first in July to avoid stepping on the PRC press run.)"
