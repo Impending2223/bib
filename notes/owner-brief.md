@@ -1661,3 +1661,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 1, 2026, 6:05 p.m. PT.** "I'll adopt your recommendation." (of the three ways for a rich FRUS record: way 3, one entry of about 100 words, with way 2, a split, where the acts were really separate)
 
 **Dec. 1, 2026, 6:11 p.m. PT.** "I'll also adopt your recommendations on the queue, except that no "large, reading" tasks should be dropped besides "Wenxian run 2; the register's leftovers," "The page cites of the Văn kiện Đảng volumes," "The display previews for the claims model," and "The atomic-claims trial, February 1960," which stay cut."
+
+**Dec. 1, 2026, 6:32 p.m. PT.** "Assign an agent to do an inventory of everything added to the drive since last we spoke. Then have it, or another agent, sort the new entries into the queued and proposed batches. (This isn't what I understand to be a reading job, so it doesn't take a Sonnet reader and Opus audit unless you think it worthwhile. (It might be worthwhile!))"
