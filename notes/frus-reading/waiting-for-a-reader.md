@@ -10,3 +10,4 @@ The standing rule (CLAUDE.md, "Models for reading and auditing"): an item that m
 - Kistiakowsky, *A Scientist at the White House*, pp. 242–44, and the *Department of State Bulletin*, Mar. 7, 1960, 363–64 (from the FRUS Feb. 1960 list 1 audit).
 - De Gaulle's address of Jan. 29, 1960 (*Discours et messages*, card `w.gaulle-memoires-de-guerre-et`), and the Congressional Record Daily Digest rows of Feb. 16–17, 1960 on the Joint Committee's hearings: read first by the FRUS Feb. 1960 list 3 audit, against the rule; a Sonnet reader, then an Opus audit, to confirm `cal.1960-01-29` (de Gaulle), `cal.1960-02-16.congress` and `cal.1960-02-17.congress`.
 - Kistiakowsky, *A Scientist at the White House*, pp. 253–54 (from the FRUS Feb. 1960 list 3 audit).
+- FRUS 1958–60, VI, editorial note 467: dates the Cuban note of Feb. 22, the U.S. reply of Feb. 29 and other items, none in the tree (from the FRUS Mar. 1960 list 1 audit).
