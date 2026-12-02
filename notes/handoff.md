@@ -725,7 +725,7 @@ Batch 7 (already in):
 
 **To resume at 5 p.m. Pacific, Wed. Dec. 2:**
 1. FRUS May list 5 audit: finish (IX 181–183, 186, 188, 189; VII pt. 2 172; XIX 332; V supp. ETA-32; VII pt. 1 117 second half; the I 164 acts; day order), then merge after list 4.
-2. FRUS May list 4 audit: if unfinished at the pause, finish; then merge list 4, then list 5. Combine cal.1960-05-16.indonesia-3 into list 4's cal.1960-05-15.indonesia if one act.
+2. FRUS May list 4 audit: done but for the name tags one by one and a second reading of the docs. other than I 160–162 and IX 162–176 (notes/leftovers/frus-1960-05-4-audit.md). Merge list 5 first, then list 4, then add a `follows` putting cal.1960-05-17.soviet-union-u2-11 (foreign ministers, 11 a.m.) after list 5's cal.1960-05-17.soviet-union-u2-7 (heads, 10 a.m.). Cut list 5's cal.1960-05-16.indonesia-3 to the aide-mémoire alone (list 4's cal.1960-05-15.indonesia is the talk). List 5 dates FRUS 1958–60, V, microfiche supplement 1998: it is 1991 (the tree's 202 entries and the title page): fix in list 5.
 3. FRUS May lists 6–8: readers, then audits. Then June 1960 (survey re-run, lists, briefs from $S/mkmonth.py).
 4. The Center's documents: July 1960 (vol. 34; brief from notes/briefs/cc-wenjian-TEMPLATE.md as done for June).
 5. Waiting items 3 (notes/frus-reading/waiting-for-a-reader.md, the unmarked lines): a Sonnet reader, then an audit.

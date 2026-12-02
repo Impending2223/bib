@@ -1,21 +1,20 @@
 # Audit of patch frus-1960-05-4 (FRUS, May 13–16, 1960)
 
-Opus audit of `inbox/2026-12-02-frus-1960-05-4.yaml`, Dec. 2, 2026, stopped at 6:45 a.m. Pacific for the weekday pause. The patch passes patch-check: 0 errors.
+Opus audit of `inbox/2026-12-02-frus-1960-05-4.yaml`, Dec. 2, 2026, finished before the weekday pause at 7 a.m. Pacific. The patch passes patch-check: 0 errors.
 
 ## Counts
 
 - Ops read in: 65 (61 adds; 1 edit, 2 `primary`, 1 `names`).
 - Ops after the audit: 70 (65 adds; 1 edit, 2 `primary`, 1 `names`, 1 `add-words`).
-- Held as written, checked against the page: 29 adds and the `names` op.
-- Not yet audited against the page: 7 adds and the `primary` on cal.1960-05-14.berlin-and-vienna (listed at the end).
-- Corrected: 26 ops, the edit and 25 adds (listed below).
+- Held as written, checked against the page: 31 adds, the `names` op, and the `primary` on cal.1960-05-14.berlin-and-vienna.
+- Corrected: 31 ops, the edit and 30 adds (listed below).
 - Struck: 1 op. The `primary` on cal.1960-05-13.latin-america-trip is folded into the edit, which now puts the airgram first in the note.
 - Added: 6 ops. Four new entries, an `add-words`, and a `primary`. The grain agreement entry was also re-claimed under a new id; it is counted as a correction.
 
 ## Corrections
 
 - The Chile copper entry, cal.1960-05-13.latin-america-trip. The airgram (CH–35) is dated Washington, May 13, and is the instruction itself. The edit (kind: expand) now sets `when: May 13`. It rewrites the line from the airgram, puts the airgram first in the note, and settles "To check: the instruction." and "Check: the day." with `settles:`. The line also says that removal "is not practicable now", as the airgram does, not "will not now seek".
-- The document's form or number came out of the line in nine entries: telegrams 2069, 4821, 1461, 349, 1975, 1640, 3251, 1466 and 1674, and Cahto 3. Each stays in the note.
+- The document's form or number came out of the line in ten entries: telegrams 2069, 4821, 1461, 349, 1975, 1640, 3251, 1466 and 1674, and Cahto 3. Each stays in the note.
 - Brought to about 100 words: cal.1960-05-13.vietnam-4 (from 116), cal.1960-05-13.japan-and-korea-rhee (from 111) and cal.1960-05-14.indonesia-2 (from 107).
 - cal.1960-05-15.indonesia now gives the four points in words, not by telegram number.
 - cal.1960-05-04.thailand is re-claimed as cal.1960-05-04.south-asia-2. It records the U.S.–India grain agreement, so its chief thread is South Asia, with Thailand and foreign aid under `also`. Its place, New Delhi, came out, because the record does not give one. "Check: the terms and the place" takes its place. The ledger claim was dropped and the new id claimed with `./bib ledger`.
@@ -29,6 +28,11 @@ Opus audit of `inbox/2026-12-02-frus-1960-05-4.yaml`, Dec. 2, 2026, stopped at 6
 - cal.1960-05-13.cuba: the Cuban Government made no official request for more aid; unofficial requests were made. Added three points: no aid for fiscal 1961, the relief freight goes on, and the basic agreements stay in force.
 - cal.1960-05-13.south-asia: the papers are on Afghanistan; added Byroade's doubt about the timing of Afghanistan's second five-year plan.
 - cal.1960-05-13.thailand: Thanat "reportedly" threatened, as the note has it.
+- cal.1960-05-14.berlin-and-vienna-2: it was Brentano, not Couve, who said the new Soviet paper follows the proposal of July 28, 1959.
+- cal.1960-05-15.soviet-union-u2-5: added Merchant's view that it is better for Khrushchev to walk out than the President, and de Gaulle's word to Khrushchev that France would stand with the United States.
+- cal.1960-05-14.europe-and-the-alliance-france: Herter said the proposal leaps from stage 1 of the Western plan to stage 3. It was Couve who said the United States could call the points stage 3 measures. Herter said a new plan would have to be told to the Italians, Canadians and NATO.
+- cal.1960-05-13.europe-and-the-alliance-france: the line now says plainly that Farley and Lucet go over the French proposal.
+- cal.1960-05-14.latin-america: the officers have learned from 1952 to act only as agents of the political authority. Added that the Embassy gives little credence to rumors of a junta under Siles.
 - cal.1960-05-10.testing-2 takes a Check. Gotzlinger's memorandum of the Rand briefing may record the briefing Latter gave the principals that day. The tree's entry for that meeting, cal.1960-05-10.testing, already notes Latter's briefing.
 
 ## Added
@@ -51,14 +55,9 @@ Opus audit of `inbox/2026-12-02-frus-1960-05-4.yaml`, Dec. 2, 2026, stopped at 6
 
 ## What was read
 
-These documents were read whole, with their notes: CH–35, DR–22, HO–13 and BL–31 (heading and notes), and FRUS I, docs. 160, 161 and 162; III, doc. 253 (notes); VI, doc. 518; IX, docs. 155 (heading and notes), 157, 162, 166, 167, 169, 170, 171, 172 and 176; XV, docs. 167 and 549; XVI, doc. 135; XVII, docs. 254 and 255, and doc. 256 (its first paragraph). The President's statement of May 16 was read in the Public Papers.
+All 27 documents on the list were read against their entries, with their notes. FRUS XVII, doc. 256 (patch 5's document) was read for its first paragraph only. The President's statement of May 16 was read in the Public Papers.
 
 ## Left unaudited (to resume after 5 p.m.)
 
-- FRUS IX, doc. 156 (cal.1960-05-14.berlin-and-vienna-2 and the `primary` on cal.1960-05-14.berlin-and-vienna). The hour was checked; the text was not.
-- FRUS IX, doc. 158 (cal.1960-05-14.europe-and-the-alliance, the withheld text).
-- FRUS IX, doc. 164 (cal.1960-05-15.soviet-union-u2-5). The hour was checked; the text was not.
-- The body of FRUS IX, doc. 155 (cal.1960-05-14.europe-and-the-alliance-france and -2, and cal.1960-05-13.europe-and-the-alliance-france). Only the heading, the hour and the notes were read.
-- The body of BL–31 (cal.1960-05-14.latin-america).
 - The `name:` tags and `Names:` of every entry were not checked one by one.
-- The second reading of every document for events the reader missed covered FRUS I, docs. 160–162, and IX, docs. 162–176. The other documents had their notes read for dated acts, but were not read again in full.
+- Every document was searched again, notes included, for dated acts the reader missed. Only FRUS I, docs. 160–162, and IX, docs. 162–176 were read again in full for that purpose.
