@@ -1,50 +1,6 @@
 patch: 2026-12-02-frus-1960-03-2
-by: 'Sonnet reader (FRUS, Mar. 8–12, 1960: the 28 documents no entry cited), Dec. 2, 2026'
+by: 'Sonnet reader (FRUS, Mar. 8–12, 1960: the 28 documents no entry cited), Dec. 2, 2026; audited by Opus, Dec. 2, 2026 (notes/leftovers/frus-1960-03-2-audit.md)'
 ops:
-- add:
-    entry:
-      id: cal.1960-03-08.testing
-      when: Mar. 8
-      date: '1960-03-08'
-      thread: testing
-      also:
-      - latin-america-panama
-      place: washington
-      c: Herter reports briefly to Eisenhower, Goodpaster present, on the flags in the Canal Zone and on a letter from Lloyd on disarmament.
-      n: '[FRUS 1958–60, III, microfiche supp., doc. 538](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d538) (Goodpaster''s memorandum for the record, Mar. 8; Secret; Eisenhower Library, White House Office, Staff Secretary, State Department) Made public: FRUS 1958–60, III, microfiche supp. (1998). The day is the memorandum''s, which also says Herter met the President "on February 28th", when Eisenhower was in South America. Names: Herter, Eisenhower, Goodpaster. Check: the day of the meeting.'
-      tags:
-      - name:herter-christian-a
-      - name:eisenhower-dwight-d
-      - name:goodpaster-andrew-j
-- add:
-    entry:
-      id: cal.1960-03-08.latin-america-panama
-      when: Mar. 8
-      date: '1960-03-08'
-      thread: latin-america-panama
-      part_of: cal.1960-03-08.testing
-      place: washington
-      c: Herter tells Eisenhower that Potter, Governor of the Canal Zone, has decided to fly the American and Panamanian flags, crossed, on Mar. 1, and thinks this a helpful forward step.
-      n: '[FRUS 1958–60, III, microfiche supp., doc. 538](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d538) (Goodpaster''s memorandum for the record; Herter reporting) Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-08.testing]]. Names: Herter, Potter.'
-      tags:
-      - name:herter-christian-a
-- add:
-    entry:
-      id: cal.1960-03-08.testing-2
-      when: Mar. 8
-      date: '1960-03-08'
-      thread: testing
-      part_of: cal.1960-03-08.testing
-      follows:
-      - cal.1960-03-08.latin-america-panama
-      place: washington
-      c: 'Herter has a long letter from Lloyd on disarmament. Eisenhower agrees with Lloyd that to condition everything on eliminating nuclear weapons is to make no progress, since they could be hidden beyond policing. The United States should not refuse to negotiate "stage three" items (limits on missiles, cuts in weapons and forces) until "stage two" is fully in effect; it can say it will not sign on stage three until the earlier stages are. Study may start early where there is need, the sequence of implementation held. Herter: Defense, which fears that world pressure would break the sequence, is the problem; language can fit the British and U.S. positions.'
-      n: '[FRUS 1958–60, III, microfiche supp., doc. 538](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d538) (Goodpaster''s memorandum for the record; Eisenhower, Herter and Goodpaster on Defense''s fear) Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-08.testing]]. The order: after [[cal.1960-03-08.latin-america-panama]], the printed order alone. Names: Herter, Lloyd, Eisenhower, Goodpaster.'
-      tags:
-      - name:herter-christian-a
-      - name:lloyd-selwyn
-      - name:eisenhower-dwight-d
-      - name:goodpaster-andrew-j
 - add:
     entry:
       id: cal.1960-03-03.soviet-union
@@ -54,13 +10,13 @@ ops:
       also:
       - europe-and-the-alliance
       - testing
-      place: moscow
-      c: Khrushchev writes Eisenhower a personal letter on nuclear arms for NATO. It voices uneasiness at a situation it describes; makes remarks on the Federal Republic of Germany; and takes statements of Eisenhower and Herter in February as a change in U.S. policy on transferring nuclear weapons, or information on making them, to allies. It asks Eisenhower's own statement of views.
-      n: '[FRUS 1958–60, III, microfiche supp., doc. 539](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d539) (Menshikov reads the letter of Mar. 3 to Eisenhower, Mar. 8); [doc. 541](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d541) (Eisenhower''s reply, which answers its points) Made public: FRUS 1958–60, III, microfiche supp. (1998). To check: the text of the letter, not printed in these documents. Names: Khrushchev, Eisenhower, Herter.'
+      c: Khrushchev writes Eisenhower a personal letter on nuclear arms for NATO.
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 539](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d539) (Menshikov reads the letter of Mar. 3 to Eisenhower, Mar. 8); [doc. 541](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d541) (Eisenhower''s reply to "your letter of March third"). Made public: FRUS 1958–60, III, microfiche supp. (1998). Names: Khrushchev, Eisenhower, Herter, Adenauer.'
       tags:
       - name:khrushchev-nikita-s
       - name:eisenhower-dwight-d
       - name:herter-christian-a
+      - name:adenauer-konrad
 - add:
     entry:
       id: cal.1960-03-08.soviet-union
@@ -70,16 +26,32 @@ ops:
       also:
       - europe-and-the-alliance
       place: washington
-      c: 'Menshikov, instructed by Khrushchev, reads Eisenhower, from his own translation, the personal letter of Mar. 3 on nuclear arms for NATO. Eisenhower will study it and reply. His preliminary thoughts: he shares the uneasiness, if not dismay, should such a situation arise; the United States offered its atomic monopoly to the United Nations in 1947; it does not know what the Soviet Union has given Warsaw Pact members; four nations now have nuclear weapons, and the knowledge spreads. Agreement on reliable controlled disarmament comes first. Menshikov hopes for progress in the ten-nation committee and at the summit. If the Soviets publish the letter, Eisenhower asks notice; Goodpaster has the Department hold it closely.'
-      n: '[FRUS 1958–60, III, microfiche supp., doc. 539](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d539) (Davis''s memorandum of conversation, 2:30 p.m.; Secret; Presidential Handling; NARA, RG 59, Central Files, 600.0012/3–860) Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-03.soviet-union]]. Names: Menshikov, Khrushchev, Eisenhower, Davis, Goodpaster.'
+      c: 'Menshikov, on Khrushchev''s instructions, reads Eisenhower his own translation of Khrushchev''s letter of Mar. 3, Davis present. Eisenhower will reply after study; for now he shares the uneasiness, if not dismay, should such a situation arise, but in 1947 the U.S. offered its atomic monopoly to the UN, and its policy has not changed; it does not know how the Soviets have armed the Warsaw Pact; four nations have the bomb and the knowledge spreads. Reliable controlled disarmament comes first. Menshikov hopes for progress in the ten-nation committee and at the summit. He will tell the press only that he delivered a message; Eisenhower asks notice before any publication.'
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 539](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d539) (Davis''s memorandum of conversation, 2:30 p.m.; Secret; Presidential Handling; NARA, RG 59, Central Files, 600.0012/3–860). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-03.soviet-union]]. Names: Menshikov, Khrushchev, Eisenhower, Davis.'
       tags:
       - name:menshikov-mikhail
       - name:khrushchev-nikita-s
       - name:eisenhower-dwight-d
       - name:davis-richard-h
-      - name:goodpaster-andrew-j
       time: 1960-03-08T19:30Z
       time_zone: America/New_York
+- add:
+    entry:
+      id: cal.1960-03-08.soviet-union-2
+      when: Mar. 8
+      date: '1960-03-08'
+      thread: soviet-union
+      place: washington
+      follows:
+      - cal.1960-03-08.soviet-union
+      c: After Menshikov leaves, Goodpaster tells Davis that the President wants the Department to hold Khrushchev's letter closely, on a need-to-know basis.
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 539](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d539) (the note at the end of Davis''s memorandum). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-08.soviet-union]]. The order: after [[cal.1960-03-08.soviet-union]], the memorandum ("after Ambassador Menshikov departed"). Names: Menshikov, Goodpaster, Davis, Khrushchev.'
+      tags:
+      - name:menshikov-mikhail
+      - name:goodpaster-andrew-j
+      - name:davis-richard-h
+      - name:khrushchev-nikita-s
+      - name:eisenhower-dwight-d
 - add:
     entry:
       id: cal.1960-03-12.soviet-union
@@ -90,12 +62,22 @@ ops:
       - testing
       - europe-and-the-alliance
       place: washington
-      c: 'Eisenhower replies to Khrushchev''s letter of Mar. 3. The Federal Republic is no aggressive threat. U.S. policy is to avoid widening the circle of nuclear powers: it gives its allies no custody of nuclear weapons in peacetime and, Britain apart, no design information; his and Herter''s February remarks implied none. NATO''s stockpile leaves warheads in U.S. custody. Three steps would halt proliferation now: stop all controllable tests at Geneva, where the Soviet delegate has said no to the U.S. proposal of Feb. 11; adopt IAEA safeguards at the April Board; and agree, in the talks opening Mar. 15, to stop making fissionable material for weapons once inspection works. Little can come at the summit without progress at Geneva.'
-      n: '[FRUS 1958–60, III, microfiche supp., doc. 541](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d541) (letter; Confidential; Presidential Handling; 6 pp.; NARA, RG 59, Presidential Correspondence: Lot 66 D 204, Eisenhower–Khrushchev) Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-03.soviet-union]], [[cal.1960-03-08.soviet-union]]. Names: Eisenhower, Khrushchev, Herter.'
+      c: 'Eisenhower answers Khrushchev''s letter of Mar. 3. The Federal Republic threatens no one. His and Herter''s February remarks implied no change in policy: the U.S. avoids widening the circle of nuclear powers, puts no weapons in allies'' custody in peacetime and gives no design information, Britain apart; NATO''s stockpile keeps the warheads in U.S. custody. Three steps now: stop all controllable tests at Geneva, where the Soviets have so far refused the U.S. proposal of Feb. 11; adopt IAEA safeguards at the April Board; and agree, in the talks opening Mar. 15, to end production of fissionable material for weapons once inspection works. The summit needs progress at Geneva first.'
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 541](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d541) (letter; Confidential; Presidential Handling; 6 pp.; NARA, RG 59, Presidential Correspondence: Lot 66 D 204, Eisenhower–Khrushchev). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-03.soviet-union]], [[cal.1960-03-08.soviet-union]]. Names: Eisenhower, Khrushchev, Herter.'
       tags:
       - name:eisenhower-dwight-d
       - name:khrushchev-nikita-s
       - name:herter-christian-a
+- add:
+    entry:
+      id: cal.1960-03-09.testing
+      when: Mar. 9
+      date: '1960-03-09'
+      thread: testing
+      place: geneva
+      c: The Soviets tell the U.S. negotiators at Geneva, by direct telegraph from Moscow, that they cannot meet their obligation to the IAEA on safeguarding reactors unless a test suspension has been agreed.
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 540](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d540) (McCone to Eisenhower, Mar. 10: "Only yesterday"); [FRUS 1958–60, III, doc. 246](https://history.state.gov/historicaldocuments/frus1958-60v03/d246) n.1. Made public: FRUS 1958–60, III (1996). Check: the day, McCone''s "yesterday".'
+      tags: []
 - add:
     entry:
       id: cal.1960-03-10.testing
@@ -103,8 +85,8 @@ ops:
       date: '1960-03-10'
       thread: testing
       place: washington
-      c: Eisenhower with Dillon, McCone and John Eisenhower, 8:35 a.m.
-      n: '[FRUS 1958–60, III, microfiche supp., doc. 540](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d540) (John Eisenhower''s memorandum of conference with the President, 8:35 a.m.; Secret; Eisenhower Library, Whitman File, DDE Diaries); [FRUS 1958–60, III, doc. 246](https://history.state.gov/historicaldocuments/frus1958-60v03/d246) (McCone''s notes for the files; Eisenhower Library, McCone Papers, Sealed File No. 5) Made public: FRUS 1958–60, III, microfiche supp. (1998). To check: Goodpaster''s memorandum of the conversation, Mar. 10 (cited by [doc. 246](https://history.state.gov/historicaldocuments/frus1958-60v03/d246) n.1). Names: Eisenhower, Dillon, McCone.'
+      c: 'Eisenhower with Dillon, McCone and John Eisenhower, 8:35 a.m.: Project Gnome, and the disarmament plan at NATO.'
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 540](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d540) (memorandum of conference with the President, signed by John Eisenhower, 8:35 a.m.; Secret; Eisenhower Library, Whitman File, DDE Diaries); [FRUS 1958–60, III, doc. 246](https://history.state.gov/historicaldocuments/frus1958-60v03/d246) (McCone''s notes for the files; Eisenhower Library, McCone Papers, Sealed File No. 5). Made public: FRUS 1958–60, III (1996). Names: Eisenhower, Dillon, McCone, John Eisenhower. Check: the memorandum''s author; doc. 246 n.1 quotes it as Goodpaster''s and points to the supplement, which prints it over John Eisenhower''s name.'
       tags:
       - name:eisenhower-dwight-d
       - name:dillon-c-douglas
@@ -120,8 +102,8 @@ ops:
       thread: testing
       part_of: cal.1960-03-10.testing
       place: washington
-      c: 'McCone: Project Gnome, a 10-kiloton test under Plowshare, needs a year''s preparation and construction contracts, so an announcement is due soon. Eisenhower: it almost serves notice that no overall test ban is hoped for within a year; he does not object, but the announcement should welcome observers from the UN or any member, say the principle of peaceful use has been agreed with the Soviets, and reserve the order to detonate to him. Dillon is to tell the British ambassador, giving no veto. McCone: the Soviets have told U.S. negotiators at Geneva they cannot meet their IAEA safeguards duty without a test suspension, which shows no wish for progress. The release is cleared, with changes McCone is to settle with Starbird.'
-      n: '[FRUS 1958–60, III, microfiche supp., doc. 540](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d540) (the announcement, the conditions, the Soviet position); [doc. 246](https://history.state.gov/historicaldocuments/frus1958-60v03/d246) (the release authorized subject to changes; Allies, the British above all, to be told; the test a 10-kiloton device, n.1) Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-10.testing]]. Names: McCone, Eisenhower, Dillon, Starbird.'
+      c: 'Gnome. McCone: Project Gnome, a 10-kiloton Plowshare shot, needs a year''s preparation and construction contracts, so an announcement is due soon. Eisenhower: it almost serves notice that no test ban is expected within a year; still he does not object, if the announcement welcomes UN observers, says the Soviets have agreed the principle of peaceful use, and reserves the order to detonate to him. Dillon is to tell the British ambassador, giving no veto. McCone: the Soviets have just tied their IAEA safeguards duty to a test suspension; the Canadians hold back a like shot. The release is cleared, with changes McCone is to settle with Starbird.'
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 540](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d540) (the announcement, the conditions, the Soviet position, the Canadians); [FRUS 1958–60, III, doc. 246](https://history.state.gov/historicaldocuments/frus1958-60v03/d246) (the release authorized subject to changes; the Allies, the British above all, to be told) and n.1 (the 10-kiloton device). Made public: FRUS 1958–60, III (1996). See [[cal.1960-03-10.testing]]. Names: McCone, Eisenhower, Dillon, Starbird.'
       tags:
       - name:mccone-john-a
       - name:eisenhower-dwight-d
@@ -139,12 +121,11 @@ ops:
       follows:
       - cal.1960-03-10.testing-2
       place: washington
-      c: 'Eisenhower tells McCone and Dillon that the development of weapons of mass destruction must be arrested and in the end ended; he fears an ultimate catastrophe for civilization and says nothing of Soviet aggression. Everything possible should be done for agreement on test suspension, weapons material and weapons determination, to free the world of its fear. McCone says men have armed against one another throughout history; Eisenhower: in past wars there was a victor, now there would be none. He wishes nuclear weapons eliminated, which is impossible; his one qualm about Gnome is that it may worry people.'
-      n: '[FRUS 1958–60, III, doc. 246](https://history.state.gov/historicaldocuments/frus1958-60v03/d246) (McCone''s notes for the files); [doc. 540](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d540) (Eisenhower''s wish, as a sidelight) Made public: FRUS 1958–60, III (1996). See [[cal.1960-03-10.testing]]. The order: after [[cal.1960-03-10.testing-2]], McCone''s notes ("then"). Names: Eisenhower, McCone, Dillon.'
+      c: 'Eisenhower on armaments: the development of weapons of mass destruction must be arrested and in the end ended; he fears a final catastrophe for civilization and says nothing of Soviet aggression. Everything possible should be done for agreement on test suspension, weapons material and weapons determination, to free the world of its fear. McCone: men have always armed; Eisenhower: past wars had a victor, the next would have none. He wishes nuclear weapons gone, which is impossible; his one qualm about Gnome is that it may frighten people.'
+      n: '[FRUS 1958–60, III, doc. 246](https://history.state.gov/historicaldocuments/frus1958-60v03/d246) (McCone''s notes for the files); [FRUS 1958–60, III, microfiche supp., doc. 540](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d540) (the wish and the qualm, "as another sidelight"). Made public: FRUS 1958–60, III (1996). See [[cal.1960-03-10.testing]]. The order: after [[cal.1960-03-10.testing-2]], McCone''s notes ("then"). Names: Eisenhower, McCone.'
       tags:
       - name:eisenhower-dwight-d
       - name:mccone-john-a
-      - name:dillon-c-douglas
       time: 1960-03-10T13:35Z
       time_zone: America/New_York
 - add:
@@ -157,10 +138,10 @@ ops:
       - europe-and-the-alliance
       part_of: cal.1960-03-10.testing
       follows:
-      - cal.1960-03-10.testing-2
+      - cal.1960-03-10.testing-3
       place: washington
-      c: Dillon tells Eisenhower that Eaton has put the U.S. disarmament plan to NATO; it was well received, another meeting on it is set for Saturday, Mar. 12, and the plan may be made public Monday, Mar. 14.
-      n: '[FRUS 1958–60, III, microfiche supp., doc. 540](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d540) (the last item, "Finally") Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-10.testing]]. The order: after [[cal.1960-03-10.testing-2]], the printed order alone. Names: Dillon, Eisenhower, Eaton.'
+      c: Dillon tells Eisenhower that Eaton has put the U.S. disarmament plan to NATO; it was well received, another meeting on it is set for Saturday, Mar. 12, and it may be made public Monday, Mar. 14.
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 540](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d540) (the last item). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-10.testing]]. The order: after [[cal.1960-03-10.testing-3]], the memorandum ("Finally"). Names: Dillon, Eisenhower, Eaton.'
       tags:
       - name:dillon-c-douglas
       - name:eisenhower-dwight-d
@@ -174,12 +155,11 @@ ops:
       date: '1960-03-12'
       thread: defense
       place: washington
-      c: 'Burke to Gates: nearly all studies of the survival of soft U.S. bases (aircraft bases, soft missile sites) after a Soviet missile attack, which differ on missile numbers, accuracy, reliability, submarines used and the damage sought, find that a few Soviet missiles could destroy them. U.S. retaliation then depends on Polaris submarines and hardened ICBM sites being operational before 1963. The studies leave out the attack carriers: some 200 attack aircraft in the 6th and 7th Fleets, safe from ballistic missiles at sea. He proposes keeping the older attack carriers in commission to 1963 or 1964 and adding attack aircraft, as a cheap gain in retaliatory power, until Polaris and hardened sites arrive.'
-      n: '[FRUS 1958–60, III, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d243) (memorandum, "Survivability of soft bases in United States after Russian missile attack"; Top Secret; 3 pp.; Naval Historical Center, Burke Papers, Originator File; notes on the copies send it to Kistiakowsky and to State) Made public: FRUS 1958–60, III, microfiche supp. (1998). Names: Burke, Gates, Kistiakowsky.'
+      c: 'Burke to Gates: nearly all recent studies, whatever they assume of Soviet missile numbers, accuracy, reliability, submarines and the damage sought, find that a few Soviet missiles could destroy all soft U.S. targets, aircraft bases and soft missile sites; retaliation then rests on Polaris and hardened ICBM sites, needed before 1963. The studies leave out the attack carriers: some 200 attack aircraft of the 6th and 7th Fleets, safe at sea from ballistic missiles, and as many carriers again at home. He proposes keeping the older attack carriers in commission to 1963 or 1964 and adding attack aircraft, a cheap gain in retaliatory power.'
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 243](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d243) (memorandum, "Survivability of soft bases in United States after Russian missile attack"; Top Secret; 3 pp.; Naval Historical Center, Burke Papers, Originator File; notes on two copies send it to Kistiakowsky and to State). Made public: FRUS 1958–60, III, microfiche supp. (1998). Names: Burke, Gates.'
       tags:
       - name:burke-arleigh-a
       - name:gates-thomas-s-jr
-      - name:kistiakowsky-george-b
 - add:
     entry:
       id: cal.1960-03-09.united-nations
@@ -187,11 +167,23 @@ ops:
       date: '1960-03-09'
       thread: united-nations
       place: paris
-      c: The North Atlantic Council discusses the coming Law of the Sea Conference. The United States argues a six-mile territorial sea is vital to NATO security and members should confer at Geneva. Canada, Norway, Denmark and Iceland favor "six plus plain six"; Norway counts 25 states with twelve-mile fishing limits, enough to block a third, and Iceland wants special treatment. All but Portugal and Turkey (no instructions) and Luxembourg (silent) favor six plus six with historic rights; France rejects six plus plain six, and Germany wants certain uses kept in the outer zone for good. The Council agrees to no further discussion now, reserving the right to return to it if Geneva demands.
-      n: '[FRUS 1958–60, II, doc. 393](https://history.state.gov/historicaldocuments/frus1958-60v02/d393) (telegram, 9 p.m.; Confidential; repeated to Geneva and the NATO capitals; Burgess''s statement, from CA–5339 of Dec. 31, 1959, pouched separately, not found) Made public: FRUS 1958–60, II (1991). Names: Burgess.'
+      c: 'The North Atlantic Council on the coming Law of the Sea Conference. Burgess puts the U.S. view that a six-mile territorial sea matters to NATO security; all agree, and agree to keep in touch at Geneva. Canada, Norway, Denmark and Iceland favor six plus plain six; Norway counts 25 states with twelve-mile fishing limits, enough to block, and Iceland wants special treatment. The rest, Portugal and Turkey lacking instructions and Luxembourg silent, favor six plus six with historic rights; France rejects plain six, Germany wants some uses of the outer zone kept for good. No further Council discussion unless Geneva requires it.'
+      n: '[FRUS 1958–60, II, doc. 393](https://history.state.gov/historicaldocuments/frus1958-60v02/d393) (Polto 1785, 9 p.m.; Confidential; repeated to Geneva and the NATO capitals; Burgess''s statement, from CA–5339 of Dec. 31, 1959, pouched separately, not found). Made public: FRUS 1958–60, II (1991). Names: Burgess.'
       tags:
       - name:burgess-w-randolph
       - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-02-19.united-nations
+      when: Feb. 19
+      date: '1960-02-19'
+      thread: united-nations
+      place: washington
+      c: Herter and Magnuson by telephone on the Law of the Sea Conference; Herter offers to discuss the question further.
+      n: '[FRUS 1958–60, II, doc. 394](https://history.state.gov/historicaldocuments/frus1958-60v02/d394) ("our telephone conversation on February 19") and n.1 (a memorandum of the conversation attached to the source text, not printed). Made public: FRUS 1958–60, II (1991). To check: the memorandum of the telephone conversation, Feb. 19 (Central Files 399.731/2–1160). See [[cal.1960-02-11.united-nations-2]]. Names: Herter, Magnuson.'
+      tags:
+      - name:herter-christian-a
+      - name:magnuson-warren-g
 - add:
     entry:
       id: cal.1960-03-10.united-nations
@@ -199,12 +191,22 @@ ops:
       date: '1960-03-10'
       thread: united-nations
       place: washington
-      c: Herter answers Magnuson's letter of Feb. 11 on the Law of the Sea Conference. Defense's case for a narrow territorial sea makes agreement on no more than six miles the overriding aim, which could not be had without concessions on fisheries in an adjoining zone. The United States favors six miles plus six of coastal fishery jurisdiction, those who fished the outer zone in the five years before 1958 keeping their level, and has urged others to come flexible, so is flexible itself. The Seattle statements told other governments nothing new. No understanding with Canada, which holds to twelve miles of exclusive jurisdiction, has been reached; he expects separate fishing arrangements to be allowed.
-      n: '[FRUS 1958–60, II, doc. 394](https://history.state.gov/historicaldocuments/frus1958-60v02/d394) (letter; drafted by Herrington Feb. 25; a nearly identical letter went to Jackson) Made public: FRUS 1958–60, II (1991). See [[cal.1960-02-11.united-nations-2]], [[cal.1960-02-11.united-nations]]. Names: Herter, Magnuson, Jackson.'
+      c: 'Herter answers Magnuson''s letter of Feb. 11 on the Law of the Sea Conference. Defense''s case makes a territorial sea of no more than six miles the overriding aim, not to be had without fishery concessions in an adjoining zone. The U.S. favors six miles plus six of coastal fishery jurisdiction, those who fished the outer zone in the five years before 1958 keeping their level; having urged others to come flexible, it must be flexible too. Canada holds to twelve miles of exclusive jurisdiction; no understanding yet, but separate fishing arrangements will likely be allowed. A nearly identical letter goes to Jackson.'
+      n: '[FRUS 1958–60, II, doc. 394](https://history.state.gov/historicaldocuments/frus1958-60v02/d394) (letter; drafted by Herrington Feb. 25; the letter to Jackson attached, n.1). Made public: FRUS 1958–60, II (1991). See [[cal.1960-02-11.united-nations-2]], [[cal.1960-02-19.united-nations]]. Names: Herter, Magnuson, Jackson.'
       tags:
       - name:herter-christian-a
       - name:magnuson-warren-g
       - name:jackson-henry-m
+- add:
+    entry:
+      id: cal.1960-03-02.trade
+      when: Mar. 2
+      date: '1960-03-02'
+      thread: trade
+      place: washington
+      c: Dobrosielski, Counselor of the Polish Embassy, and Professor Iwaszkiewicz, at the Department's Office of Eastern European Affairs on current Polish problems, press for most-favored-nation treatment for Poland at once.
+      n: '[FRUS 1958–60, X, pt. 2, doc. 96](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d96) and n.1 (the memorandum of conversation of Mar. 2, "Current Polish Problems", not printed; Central Files 411.4841/3–260). Made public: FRUS 1958–60, X, pt. 2 (1993). To check: the memorandum of Mar. 2.'
+      tags: []
 - add:
     entry:
       id: cal.1960-03-09.trade
@@ -212,10 +214,14 @@ ops:
       date: '1960-03-09'
       thread: trade
       place: washington
-      c: At luncheon Lychowski, Economic Minister of the Polish Embassy, repeats the case for most-favored-nation treatment for Poland at once. He says Beale told the Poles in May 1959 that MFN would follow "substantial progress" in the claims talks in Warsaw, meaning a lump sum agreed. Sherer answers that the Department has always taken the signing of a claims agreement to come first, and regrets the misunderstanding. Lychowski will take it up with Adair.
-      n: '[FRUS 1958–60, X, pt. 2, doc. 96](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d96) (memorandum of conversation; Official Use Only; drafted by Johnson; Beale''s statement not found; no record that Lychowski saw Adair) Made public: FRUS 1958–60, X, pt. 2 (1993). Names: Lychowski, Dobrosielski, Sherer, Johnson, Beale, Adair.'
+      c: 'At luncheon with Sherer, Lychowski, Economic Minister of the Polish Embassy, repeats the case for most-favored-nation treatment for Poland at once. He says Beale told the Poles in May 1959 that MFN would follow "substantial progress" in the claims talks in Warsaw, meaning a lump sum agreed. Sherer answers that the Department has always taken the signing of a claims agreement to come first, and regrets the misunderstanding. Lychowski will take it up with Adair.'
+      n: '[FRUS 1958–60, X, pt. 2, doc. 96](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d96) (memorandum of conversation; Official Use Only; drafted by Johnson; Dobrosielski also present; Beale''s statement not found; no record that Lychowski saw Adair). Made public: FRUS 1958–60, X, pt. 2 (1993). See [[cal.1960-03-02.trade]]. Names: Sherer, Lychowski, Beale, Adair.'
       tags:
       - name:sherer-albert-w-jr
+      - name:lychowski-tadeusz
+      - name:beale-wilson-t-m-jr
+      - name:adair-charles-w-jr
+      - name:johnson-richard-e
       time_range:
       - 1960-03-09T17:00Z
       - 1960-03-09T19:00Z
@@ -230,7 +236,7 @@ ops:
       thread: vietnam
       place: washington
       c: 'Lansdale telegraphs Williams: recent Viet Cong guerrilla operations have drawn much attention in Washington; before the subject sets he wants Williams''s current thoughts, plans and programs to improve Vietnamese counterguerrilla capability, and what to raise in discussions outside Defense, such as State.'
-      n: '[FRUS 1958–60, I, doc. 113](https://history.state.gov/historicaldocuments/frus1958-60v01/d113) n.2 (the unnumbered telegram, text in the note) Made public: FRUS 1958–60, I (1986). See [[cal.1960-03-10.vietnam]]. Names: Lansdale, Williams.'
+      n: '[FRUS 1958–60, I, doc. 113](https://history.state.gov/historicaldocuments/frus1958-60v01/d113) n.2 (the unnumbered telegram, its text in the note). Made public: FRUS 1958–60, I (1986). Names: Lansdale, Williams.'
       tags:
       - name:lansdale-edward-g
       - name:williams-samuel-t
@@ -241,11 +247,24 @@ ops:
       date: '1960-03-08'
       thread: vietnam
       place: saigon
-      c: 'Thuan sets out to Williams the plans for commando units. Williams answers with arguments like those Durbrow puts to Diem the next day: the ARVN would be drained of volunteers, equipping and training take time, and the forces at hand should be used now.'
-      n: '[FRUS 1958–60, I, doc. 114](https://history.state.gov/historicaldocuments/frus1958-60v01/d114) (Durbrow: Williams, "after reading draft this message", said he had used similar arguments on Mar. 8) Made public: FRUS 1958–60, I (1986). See [[cal.1960-03-09.vietnam]]. Names: Williams, Durbrow. Check: the day and the arguments, which Durbrow gives only as similar to his own.'
+      c: Thuận sets out to Williams the plans for commando units; Williams answers with arguments like those Durbrow uses with Ngô Đình Diệm the next day, by Durbrow's report.
+      n: '[FRUS 1958–60, I, doc. 114](https://history.state.gov/historicaldocuments/frus1958-60v01/d114) (Williams, "after reading draft this message", said he had used similar arguments "on March 8th"). Made public: FRUS 1958–60, I (1986). Names: Thuận, Williams, Durbrow, Ngô Đình Diệm.'
       tags:
+      - name:nguyen-dinh-thuan
       - name:williams-samuel-t
       - name:durbrow-elbridge
+      - name:ngo-dinh-diem
+- add:
+    entry:
+      id: cal.1960-03-09.vietnam-4
+      when: By Mar. 9
+      date: '1960-03-09'
+      thread: vietnam
+      place: saigon
+      c: Thuận urges the U.S. to furnish more naval coastal patrol craft.
+      n: '[FRUS 1958–60, I, doc. 114](https://history.state.gov/historicaldocuments/frus1958-60v01/d114) (Durbrow: "Thuan few days before had urged"). Made public: FRUS 1958–60, I (1986). Names: Thuận. Check: the day, "a few days" before Mar. 9.'
+      tags:
+      - name:nguyen-dinh-thuan
 - add:
     entry:
       id: cal.1960-03-09.vietnam
@@ -253,13 +272,16 @@ ops:
       date: '1960-03-09'
       thread: vietnam
       place: saigon
-      c: 'Durbrow sees Diem, Thuan present, before leaving for the Baguio conference. Diem, grave, calls the security problem "war" and lists his needs: helicopters, C–47s, L–19s, faster AD4 deliveries, amphibious "alligators", communications gear, automatic weapons and 60 mm mortars for the commandos. Durbrow objects that drawing 4,500 ARVN volunteers hurts morale, equipment and training take months, and MAP funds are cut and programmed; Diem wants more than the 150,000 ceiling and the Okinawa instructors for the commandos. Durbrow: win the peasants; officials are arbitrary and conscript thousands for agrovilles at harvest. Diem admits some excesses and will slow the agrovilles. Durbrow will report the request.'
-      n: '[FRUS 1958–60, I, doc. 114](https://history.state.gov/historicaldocuments/frus1958-60v01/d114) (telegram from Saigon, Mar. 10, 11 p.m.; Secret; repeated to Manila for Durbrow at the Far Eastern chiefs of mission conference at Baguio, and to Phnom Penh, Vientiane, Bangkok and CINCPAC PolAd) Made public: FRUS 1958–60, I (1986). Names: Durbrow, Diem, Thuan.'
+      c: 'Durbrow sees Diệm, Thuận present, before leaving for Baguio. Diệm, grave, calls the security problem "war" and asks for helicopters, C–47s, L–19s, faster AD4 deliveries, amphibious "alligators", communications gear, and automatic weapons and 60 mm mortars for the commandos, for whom he has 4,500 ARVN volunteers. Durbrow: drawing volunteers hurts morale, training takes months, use the forces at hand. Diệm, past the 150,000 ceiling, wants the Okinawa special forces instructors for the commandos and more MAP equipment, which Durbrow doubts. Win the peasants, Durbrow urges: officials conscript thousands for agrovilles at harvest. Diệm admits excesses and will slow the agrovilles; against coastal infiltration he wants "Vedettes", not coast watchers.'
+      n: '[FRUS 1958–60, I, doc. 114](https://history.state.gov/historicaldocuments/frus1958-60v01/d114) (telegram 2622 from Saigon, Mar. 10, 11 p.m.; Secret; repeated to Manila for Durbrow at the Far Eastern chiefs of mission conference at Baguio, and to Phnom Penh, Vientiane, Bangkok and CINCPAC PolAd; "morning 9th"). Made public: FRUS 1958–60, I (1986). See [[cal.1960-03-08.vietnam]]. Names: Durbrow, Ngô Đình Diệm, Thuận.'
       tags:
       - name:durbrow-elbridge
+      - name:ngo-dinh-diem
+      - name:nguyen-dinh-thuan
+      - ok:fields-place
       time_range:
-      - 1960-03-08T23:00Z
-      - 1960-03-09T05:00Z
+      - 1960-03-08T22:00Z
+      - 1960-03-09T04:00Z
       time_band: morning
       range_basis: record
       time_zone: Asia/Ho_Chi_Minh
@@ -272,28 +294,18 @@ ops:
       follows:
       - cal.1960-03-09.vietnam
       place: saigon
-      c: After the call, Durbrow presses Thuan on the peasants' attitude. Thuan allows provincial officials may have been overzealous and says it can be brought under control. Durbrow suggests fireside chats by Diem to explain the sacrifices, and ministers and deputies going to the provinces; Thuan says Diem plans one talk, doubts more. Thuan says in confidence that the Government has growing confirmation of Viet Cong infiltration of the military.
-      n: '[FRUS 1958–60, I, doc. 114](https://history.state.gov/historicaldocuments/frus1958-60v01/d114) (Durbrow''s telegram) Made public: FRUS 1958–60, I (1986). See [[cal.1960-03-09.vietnam]]. The order: after [[cal.1960-03-09.vietnam]], "after leaving Diem''s office". Names: Durbrow, Thuan.'
+      c: 'After the call Durbrow presses Thuận on the peasants'' mood. Thuận allows that provincial officials may have been overzealous; it can be brought under control. Durbrow suggests fireside chats by Diệm explaining the sacrifices, and ministers and deputies going to the provinces; Thuận says Diệm plans one talk, doubts more. In confidence, Thuận says the Government has growing confirmation that the Viet Cong have infiltrated the military.'
+      n: '[FRUS 1958–60, I, doc. 114](https://history.state.gov/historicaldocuments/frus1958-60v01/d114) (Durbrow''s telegram). Made public: FRUS 1958–60, I (1986). See [[cal.1960-03-09.vietnam]]. The order: after [[cal.1960-03-09.vietnam]], the telegram ("After leaving Diem''s office"). Names: Durbrow, Thuận, Ngô Đình Diệm.'
       tags:
       - name:durbrow-elbridge
+      - name:nguyen-dinh-thuan
+      - name:ngo-dinh-diem
       time_range:
-      - 1960-03-08T23:00Z
-      - 1960-03-09T05:00Z
+      - 1960-03-08T22:00Z
+      - 1960-03-09T04:00Z
       time_band: morning
       range_basis: record
       time_zone: Asia/Ho_Chi_Minh
-- add:
-    entry:
-      id: cal.1960-03-09.vietnam-3
-      when: By Mar. 9
-      date: '1960-03-09'
-      thread: vietnam
-      place: saigon
-      c: 'Diem has ordered the immediate organization of a Commando Force of 10,000: seventy-five companies of 131 men, a command group and support units, fifty companies for the Delta, from volunteers among regular officers and soldiers and the Civil Guard. By Mar. 9 he has 4,500 ARVN volunteers, to be replaced by reservists. Williams: the force is not MAP-eligible beyond a possible 6,000 spaces, which would cut the planned reserve; its use is undefined.'
-      n: '[FRUS 1958–60, I, doc. 113](https://history.state.gov/historicaldocuments/frus1958-60v01/d113) (Williams, section A, para. 5); [doc. 114](https://history.state.gov/historicaldocuments/frus1958-60v01/d114) (Diem to Durbrow, Mar. 9) Made public: FRUS 1958–60, I (1986). See [[cal.1960-03-10.vietnam]]. Names: Diem, Williams, Durbrow.'
-      tags:
-      - name:williams-samuel-t
-      - name:durbrow-elbridge
 - add:
     entry:
       id: cal.1960-03-10.vietnam
@@ -301,11 +313,43 @@ ops:
       date: '1960-03-10'
       thread: vietnam
       place: saigon
-      c: 'Williams answers Lansdale. Since July''s Delta sweeps the Viet Cong, 3,000 to 5,000, have formed bands of thirty to a hundred, with attacks up to three or four companies (Tay Ninh, Jan. 26). ARVN units serve piecemeal under province chiefs answering to Diem; Col. Khanh, ten days in charge in the Delta, still answers to him; twelve of 21 infantry regiments missed training. Intelligence and psywar are poor; the 48,000-man Civil Guard lacks 1,136 radios and over 800 vehicles. The Commando Force is, he fears, "anything but the panacea" Diem thinks it. Needed: one military commander over all means under a civil emergency council; regiments rotated through anti-guerrilla training; policies the peasants can bear.'
-      n: '[FRUS 1958–60, I, doc. 113](https://history.state.gov/historicaldocuments/frus1958-60v01/d113) (telegram from Saigon, in three parts; Secret; Operational Immediate; Noforn; not numbered; Williams Papers, Center of Military History; in reply to [[cal.1960-03-04.vietnam]]) Made public: FRUS 1958–60, I (1986). Names: Williams, Lansdale, Diem.'
+      c: 'Williams answers Lansdale. Since last July''s Delta sweeps the Viet Cong, 3,000 to 5,000, raid in bands of thirty to a hundred, up to three or four companies at Tây Ninh, Jan. 26. ARVN units serve piecemeal under province chiefs answering to Diệm; Col. Khánh, now in charge in the Delta, does too; twelve of 21 regiments missed training. The 48,000-man Civil Guard lacks 1,136 radios and over 800 vehicles. Diệm''s 10,000-man Commando Force, seventy-five 131-man companies, is not MAP-eligible beyond some 6,000 spaces, and "anything but the panacea" he thinks it. Needed: one military commander under a civil emergency council; regiments rotated through anti-guerrilla training; policies the peasants can bear.'
+      n: '[FRUS 1958–60, I, doc. 113](https://history.state.gov/historicaldocuments/frus1958-60v01/d113) (telegram from Saigon, in three parts; Secret; Operational Immediate; Noforn; not numbered; Center of Military History, Williams Papers; in reply to [[cal.1960-03-04.vietnam]]). Made public: FRUS 1958–60, I (1986). Names: Williams, Lansdale, Ngô Đình Diệm, Nguyễn Khánh.'
       tags:
       - name:williams-samuel-t
       - name:lansdale-edward-g
+      - name:ngo-dinh-diem
+      - name:nguyen-khanh
+- add:
+    entry:
+      id: cal.1960-03-10.vietnam-2
+      when: By Mar. 10
+      date: '1960-03-10'
+      thread: vietnam
+      place: saigon
+      c: Durbrow asks Williams to give the country team a critical analysis of the commando concept and its pitfalls, with the arguments Durbrow put to Diệm, for all its members to use with Vietnamese officials to bring their thinking in line with reality.
+      n: '[FRUS 1958–60, I, doc. 114](https://history.state.gov/historicaldocuments/frus1958-60v01/d114) (Durbrow''s telegram, Mar. 10, 11 p.m.; the analysis not found, n.3). Made public: FRUS 1958–60, I (1986). See [[cal.1960-03-09.vietnam]]. Names: Durbrow, Williams, Ngô Đình Diệm. Check: the day.'
+      tags:
+      - name:durbrow-elbridge
+      - name:williams-samuel-t
+      - name:ngo-dinh-diem
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-03-10.vietnam-3
+      when: Mar. 10
+      date: '1960-03-10'
+      thread: vietnam
+      place: saigon
+      c: 'Durbrow reports his talk with Diệm. Diệm, displeased, is moving in all directions with no plan to use what he has, and probably hopes the worsening situation will force U.S. agreement to his long-sought 170,000 force level. With Thuận present Durbrow did not raise Cần Lao corruption; he doubted more equipment could be had but promised to report the request. Williams, reading the draft, says he used like arguments with Thuận on Mar. 8, and has not been asked for the equipment.'
+      n: '[FRUS 1958–60, I, doc. 114](https://history.state.gov/historicaldocuments/frus1958-60v01/d114) (telegram 2622, 11 p.m.; Secret; Central Files 751K.00/3–1060; its comments). Made public: FRUS 1958–60, I (1986). See [[cal.1960-03-09.vietnam]]. Names: Durbrow, Ngô Đình Diệm, Thuận, Williams.'
+      tags:
+      - name:durbrow-elbridge
+      - name:ngo-dinh-diem
+      - name:nguyen-dinh-thuan
+      - name:williams-samuel-t
+      time: 1960-03-10T15:00Z
+      time_zone: Asia/Ho_Chi_Minh
 - add:
     entry:
       id: cal.1960-03-18.vietnam
@@ -314,7 +358,7 @@ ops:
       thread: vietnam
       place: washington
       c: Lansdale writes Williams that his details were extremely helpful; he has handled the remarks so as to protect Williams; and the views have been given "topside all around", the Army and Felt's own boss among them.
-      n: '[FRUS 1958–60, I, doc. 113](https://history.state.gov/historicaldocuments/frus1958-60v01/d113) n.3 (the letter reads "in part"; attachments Documents 119 and 102; CINCPAC reported to Burke) Made public: FRUS 1958–60, I (1986). See [[cal.1960-03-10.vietnam]]. Names: Lansdale, Williams, Felt, Burke.'
+      n: '[FRUS 1958–60, I, doc. 113](https://history.state.gov/historicaldocuments/frus1958-60v01/d113) n.3 (the letter, "in part"; its attachments FRUS 1958–60, I, docs. 119 and 102; Felt, as CINCPAC, reported to Burke). Made public: FRUS 1958–60, I (1986). See [[cal.1960-03-10.vietnam]]. Names: Lansdale, Williams, Felt.'
       tags:
       - name:lansdale-edward-g
       - name:williams-samuel-t
@@ -322,29 +366,42 @@ ops:
       - name:burke-arleigh-a
 - add:
     entry:
-      id: cal.1960-03-10.vietnam-2
-      when: By Mar. 10
-      date: '1960-03-10'
-      thread: vietnam
-      place: saigon
-      c: Durbrow asks Williams for a critical analysis of the commando concept and its pitfalls, so that the whole country team can use it, with the arguments Durbrow put to Diem, in talks with Vietnamese officials to bring their thinking in line with reality. Williams has not been asked, officially or otherwise, for the equipment Diem named.
-      n: '[FRUS 1958–60, I, doc. 114](https://history.state.gov/historicaldocuments/frus1958-60v01/d114) (Durbrow''s telegram, Mar. 10, 11 p.m.; the analysis not found, n.3) Made public: FRUS 1958–60, I (1986). See [[cal.1960-03-09.vietnam]]. Names: Durbrow, Williams, Diem. Check: the day.'
-      tags:
-      - name:durbrow-elbridge
-      - name:williams-samuel-t
-      - ok:fields-time
-- add:
-    entry:
       id: cal.1960-03-10.middle-east-2
       when: Mar. 10
       date: '1960-03-10'
       thread: middle-east
       place: washington
-      c: 'Jones to Merchant, for the State–JCS meeting of Mar. 11: Iran, Pakistan and Turkey want a CENTO command structure and will press it at the Military Committee, Mar. 28–30, and the Ministerial meeting, Apr. 28–30; CENTO''s Secretary General has asked how the United States would take a request for a commander in chief. The United States opposes it as a political and economic liability that would raise demands for aid and earmarked forces; the JCS find it warranted once that objection goes. Britain agreed last summer it was premature, but its Foreign Office thinks the United States must give way later in 1960. Jones recommends Merchant propose early talks with the Chiefs.'
-      n: '[FRUS 1958–60, XII, doc. 78](https://history.state.gov/historicaldocuments/frus1958-60v12/d78) (memorandum; Secret; drafted by Gannett; NEA Regional Files: Lot 66 D 8) Made public: FRUS 1958–60, XII (1993). Names: Jones, Merchant.'
+      c: 'Jones to Merchant, for the State–JCS meeting of Mar. 11: Iran, Pakistan and Turkey will press for a CENTO command structure at the Military Committee, Mar. 28–30, and the Ministerial meeting, Apr. 28–30, and CENTO''s Secretary General has asked the U.S. Ambassador how the U.S. would take a request for a commander in chief. State opposes one as a political and economic liability, inviting demands for aid, infrastructure and earmarked U.S. forces; the JCS find it warranted once that objection goes. Britain agreed last summer it was premature, but its Foreign Office expects the U.S. to give way later in 1960. Jones recommends early talks with the Chiefs.'
+      n: '[FRUS 1958–60, XII, doc. 78](https://history.state.gov/historicaldocuments/frus1958-60v12/d78) (memorandum; Secret; drafted by Gannett; NEA Regional Files: Lot 66 D 8). Made public: FRUS 1958–60, XII (1993). Names: Jones, Merchant.'
       tags:
       - name:jones-g-lewis
       - name:merchant-livingston-t
+- add:
+    entry:
+      id: cal.1960-03-05.middle-east-2
+      when: By Mar. 5
+      date: '1960-03-05'
+      thread: middle-east
+      also:
+      - europe-and-the-alliance-britain
+      place: london
+      c: The Embassy at London reports that the Foreign Office is "not advocating command structure" for CENTO, "only examining how question should be handled tactically".
+      n: '[FRUS 1958–60, XII, doc. 78](https://history.state.gov/historicaldocuments/frus1958-60v12/d78) (Jones, Mar. 10: "reported last week"). Made public: FRUS 1958–60, XII (1993). To check: the Embassy''s report. Check: the day, "last week" from Mar. 10.'
+      tags: []
+- add:
+    entry:
+      id: cal.1960-03-10.middle-east-8
+      when: By Mar. 10
+      date: '1960-03-10'
+      thread: middle-east
+      also:
+      - europe-and-the-alliance-britain
+      place: washington
+      c: The Counselor of the British Embassy tells Jones that the Foreign Office thinks the U.S. and Britain will have to give in to the regional states on a CENTO command structure later in 1960, and might better do so gracefully now, so as to limit its scope.
+      n: '[FRUS 1958–60, XII, doc. 78](https://history.state.gov/historicaldocuments/frus1958-60v12/d78) (Jones to Merchant, Mar. 10). Made public: FRUS 1958–60, XII (1993). See [[cal.1960-03-05.middle-east-2]]. Names: Jones. Check: the day.'
+      tags:
+      - name:jones-g-lewis
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-03-10.middle-east-3
@@ -352,16 +409,19 @@ ops:
       date: '1960-03-10'
       thread: middle-east
       place: washington
-      c: 'Ben-Gurion, with Harman, Herzog and Manor, at the State Department, 3:45 p.m., after his meeting with Eisenhower: Dillon, Merchant, Wilcox, Jones and Meyer for the United States.'
-      n: '[FRUS 1958–60, XIII, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v13/d132); [doc. 133](https://history.state.gov/historicaldocuments/frus1958-60v13/d133); [doc. 134](https://history.state.gov/historicaldocuments/frus1958-60v13/d134); [doc. 135](https://history.state.gov/historicaldocuments/frus1958-60v13/d135) (four memoranda of conversation, 3:45 p.m.; Secret; drafted by Meyer, approved by the Under Secretary Mar. 11) Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-10.middle-east]]. Names: Ben-Gurion, Dillon, Merchant, Wilcox, Jones, Meyer, Harman.'
+      c: 'Ben Gurion, with Harman, Herzog and Manor, at the State Department, 3:45 p.m., after his meeting with Eisenhower: Dillon, Merchant, Wilcox, Jones and Meyer for the United States. Four matters: Israel''s security, the refugees, the European groupings, the thanks for aid.'
+      n: '[FRUS 1958–60, XIII, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v13/d132); [doc. 133](https://history.state.gov/historicaldocuments/frus1958-60v13/d133); [doc. 134](https://history.state.gov/historicaldocuments/frus1958-60v13/d134); [doc. 135](https://history.state.gov/historicaldocuments/frus1958-60v13/d135) (four memoranda of conversation, 3:45 p.m.; Secret; drafted by Meyer, approved by the Under Secretary Mar. 11). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-10.middle-east]]. Names: Ben Gurion, Harman, Herzog, Manor, Eisenhower, Dillon, Merchant, Wilcox, Jones, Meyer.'
       tags:
       - name:ben-gurion-david
+      - name:harman-avraham
+      - name:herzog-yaacov
+      - name:manor-aryeh
+      - name:eisenhower-dwight-d
       - name:dillon-c-douglas
       - name:merchant-livingston-t
       - name:wilcox-francis-o
       - name:jones-g-lewis
       - name:meyer-armin-h
-      - name:harman-avraham
       time: 1960-03-10T20:45Z
       time_zone: America/New_York
 - add:
@@ -372,8 +432,8 @@ ops:
       thread: middle-east
       part_of: cal.1960-03-10.middle-east-3
       place: washington
-      c: 'Ben-Gurion: Israel''s chief worry is a surprise air raid by the UAR, with 27 airfields and bombers carrying ten tons; Tel Aviv, 600,000 people, could be destroyed in two or three days and mobilization stopped. Israel needs anti-aircraft missiles and electronic aviation equipment, only available in the United States; supply could be kept secret. He fears Khrushchev may signal Nasser to attack. France and Britain supply other arms; he sees Macmillan next week. Dillon: Defense is studying the arms list and the missiles head the priorities Ben-Gurion gave Eisenhower. Ben-Gurion: Israel''s financial burden is heavy and time is of the essence.'
-      n: '[FRUS 1958–60, XIII, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v13/d132) (memorandum of conversation, "Israel''s Security") Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-10.middle-east-3]]. Names: Ben-Gurion, Dillon, Khrushchev, Nasser, Macmillan, Eisenhower.'
+      c: 'Israel''s security. Ben Gurion: the chief worry is a surprise UAR air raid; with 27 airfields and bombers carrying ten tons, the UAR could destroy Tel Aviv, 600,000 people, in two or three days and stop mobilization. Israel needs anti-aircraft missiles and electronic aviation equipment, to be had only from the U.S.; supply could be kept secret. Khrushchev may one day signal Nasser to attack. France and Britain supply other arms; he sees Macmillan next week. Dillon: Defense is studying the arms list, the missiles first among the priorities Ben Gurion gave Eisenhower. Ben Gurion: Israel''s financial burden is heavy; time is of the essence.'
+      n: '[FRUS 1958–60, XIII, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v13/d132) (memorandum of conversation, "Israel''s Security"). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-10.middle-east-3]]. Names: Ben Gurion, Khrushchev, Nasser, Macmillan, Dillon, Eisenhower.'
       tags:
       - name:ben-gurion-david
       - name:dillon-c-douglas
@@ -393,8 +453,8 @@ ops:
       follows:
       - cal.1960-03-10.middle-east-4
       place: washington
-      c: 'Dillon proposes a phased repatriation of Arab refugees by Israel, explored in secret, as the key to a general settlement. Ben-Gurion: none is possible; the refugees fled of their own will, Israel took 300,000 German displaced persons, 100,000 Iraqi and 50,000 Yemeni Jews, and even a few Arabs from states at war with it would be "poison". The answer is resettlement in the empty Arab lands in a general peace, Israel helping with compensation. Egypt is the key; he sees hope if Nasser learns that all the great powers favor the status quo. Jordan is easing settlement, and Israel works in strict secrecy with its high leaders.'
-      n: '[FRUS 1958–60, XIII, doc. 133](https://history.state.gov/historicaldocuments/frus1958-60v13/d133) (memorandum of conversation, "Refugees") Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-10.middle-east-3]]. The order: after [[cal.1960-03-10.middle-east-4]], the printed order alone. Names: Dillon, Ben-Gurion, Nasser, Wilcox.'
+      c: 'Refugees. Dillon proposes a phased, secret repatriation of Arab refugees by Israel as the key to a general settlement. Ben Gurion: none is possible; the refugees fled of their own will, Israel has taken 300,000 German displaced persons, 100,000 Iraqi and 50,000 Yemeni Jews, and even a few Arabs from states at war with it would be "poison". The answer is resettlement in the empty Arab lands, Israel helping with compensation. Egypt is the key; there is hope if Nasser learns that all the great powers favor the status quo. To Wilcox: Jordan is easing settlement, and Israel works in strict secrecy with its high leaders.'
+      n: '[FRUS 1958–60, XIII, doc. 133](https://history.state.gov/historicaldocuments/frus1958-60v13/d133) (memorandum of conversation, "Refugees"). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-10.middle-east-3]]. The order: after [[cal.1960-03-10.middle-east-4]], the printed order alone (FRUS 1958–60, XIII, docs. 132–133). Names: Dillon, Ben Gurion, Nasser, Wilcox.'
       tags:
       - name:dillon-c-douglas
       - name:ben-gurion-david
@@ -412,8 +472,8 @@ ops:
       follows:
       - cal.1960-03-10.middle-east-5
       place: washington
-      c: 'Ben-Gurion asks that Israel be associated with the European economic groupings forming. Dillon: the United States has pressed the two rival groups to talk, and to weigh the interests of outsiders, as in the January OEEC committee with the United States and Canada, where GATT''s Secretary General sat as a full member; Israel in a "bigger Europe" is not in sight, members decide membership, and an Arab–Israel settlement would ease Europe''s fear of special ties. Ben-Gurion stresses close economic collaboration between Europe and Africa, Israel a partner in self-help.'
-      n: '[FRUS 1958–60, XIII, doc. 134](https://history.state.gov/historicaldocuments/frus1958-60v13/d134) (memorandum of conversation, "Israeli Association with European Economic Groupings") Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-10.middle-east-3]]. The order: after [[cal.1960-03-10.middle-east-5]], the printed order alone. Names: Ben-Gurion, Dillon.'
+      c: 'Europe. Ben Gurion asks that Israel be associated with the European economic groupings now forming. Dillon: the U.S. has pressed the two rival groups to talk and to weigh outsiders'' interests, as in January''s OEEC committee with the U.S. and Canada, where GATT''s Secretary General sat as a full member; Israel in a "bigger Europe" is not in sight, members decide membership, and an Arab–Israel settlement would ease Europe''s fear of special ties. Ben Gurion stresses economic collaboration between Europe and Africa, Israel a partner in self-help.'
+      n: '[FRUS 1958–60, XIII, doc. 134](https://history.state.gov/historicaldocuments/frus1958-60v13/d134) (memorandum of conversation, "Israeli Association with European Economic Groupings"). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-10.middle-east-3]]. The order: after [[cal.1960-03-10.middle-east-5]], the printed order alone (FRUS 1958–60, XIII, docs. 133–134). Names: Ben Gurion, Dillon.'
       tags:
       - name:ben-gurion-david
       - name:dillon-c-douglas
@@ -429,12 +489,27 @@ ops:
       follows:
       - cal.1960-03-10.middle-east-6
       place: washington
-      c: At the end of the talks Ben-Gurion, urged by his advisers, thanks the United States for its extensive aid to Israel, and says Americans working in Israel do not resemble the characters of *The Ugly American*.
-      n: '[FRUS 1958–60, XIII, doc. 135](https://history.state.gov/historicaldocuments/frus1958-60v13/d135) (memorandum of conversation, "Aid to Israel") Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-10.middle-east-3]]. The order: after [[cal.1960-03-10.middle-east-6]], "at the conclusion of a conversation on other subjects". Names: Ben-Gurion.'
+      c: At the end of the talks Ben Gurion, pressed by his advisers, thanks the U.S. for its extensive aid to Israel, and says Americans working in Israel do not resemble the characters of *The Ugly American*.
+      n: '[FRUS 1958–60, XIII, doc. 135](https://history.state.gov/historicaldocuments/frus1958-60v13/d135) (memorandum of conversation, "Aid to Israel"). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-10.middle-east-3]]. The order: after [[cal.1960-03-10.middle-east-6]], the memorandum ("At the conclusion of a conversation on other subjects"). Names: Ben Gurion.'
       tags:
       - name:ben-gurion-david
       time: 1960-03-10T20:45Z
       time_zone: America/New_York
+- add:
+    entry:
+      id: cal.1960-03-08.cuba-2
+      when: Mar. 8
+      date: '1960-03-08'
+      thread: cuba
+      place: washington
+      c: 'Gerard Smith to Rubottom, on a closing paragraph for Merchant''s reply to Burke: if the Chiefs are not satisfied with the Cuban policy, Herter should offer to review it, and its execution, with their Chairman at a meeting with the President, since the President approved it and Herter reviewed it at the NSC on Jan. 14.'
+      n: '[FRUS 1958–60, VI, doc. 475](https://history.state.gov/historicaldocuments/frus1958-60v06/d475) n.7 (Smith''s memorandum of Mar. 8, quoted; S/P Files: Lot 67 D 548, Cuba 1959–1961). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-02-26.cuba]]. Names: Smith, Rubottom, Merchant, Burke, Herter.'
+      tags:
+      - name:smith-gerard-c
+      - name:rubottom-roy-r-jr
+      - name:merchant-livingston-t
+      - name:burke-arleigh-a
+      - name:herter-christian-a
 - add:
     entry:
       id: cal.1960-03-09.cuba-2
@@ -442,8 +517,8 @@ ops:
       date: '1960-03-09'
       thread: cuba
       place: washington
-      c: 'Rubottom briefs Herter for the NSC of Mar. 10. Gray, it is understood, will ask Dulles to cover Cuba and put questions on U.S. action, after Burke''s letter urging OAS action, covert support of anti-Castro elements and, should these fail, military measures, which the Chiefs endorsed; Gray has agreed the Planning Board not take them up. The Department: the President''s basic paper stands; what is needed is execution by State, CIA and USIA, not rigid NSC–OCB guidelines; papers implying a U.S. wish for change stay need-to-know. Herter should offer the Chiefs a talk with the President, or refer operational suggestions to the agencies. Attached are suggested answers: Guantanamo will not be evacuated; reprisals need the OAS and Congress first.'
-      n: '[FRUS 1958–60, VI, doc. 473](https://history.state.gov/historicaldocuments/frus1958-60v06/d473) (memorandum with Tabs; Top Secret; drafted by Hill; the source text unsigned by Rubottom; S/P–NSC Files: Lot 62 D 1) Made public: FRUS 1958–60, VI (1991). See [[cal.1960-03-10.cuba]], [[cal.1960-02-26.cuba]]. Names: Rubottom, Herter, Gray, Dulles, Burke.'
+      c: 'Rubottom briefs Herter for the NSC of Mar. 10. Gray will have Allen Dulles cover Cuba and then put questions, after Burke''s letter urging OAS action, covert support of anti-Castro elements and, failing these, military measures, which the Chiefs endorsed; Gray has agreed the Planning Board not take it up. The Department: the President''s basic paper stands and needs execution by State, CIA and USIA, not rigid NSC–OCB guidelines. Should the Chiefs or Gray want new policy, Herter might invite them to see the President with him. The attached answers: Guantanamo will not be evacuated; reprisals need OAS support and Congress''s authority first.'
+      n: '[FRUS 1958–60, VI, doc. 473](https://history.state.gov/historicaldocuments/frus1958-60v06/d473) (memorandum with Tabs; Top Secret; drafted by Hill, concurred in by Gerard Smith; the source text unsigned by Rubottom; S/P–NSC Files: Lot 62 D 1). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-02-26.cuba]], [[cal.1960-03-08.cuba-2]]. Names: Rubottom, Herter, Gray, Dulles, Burke.'
       tags:
       - name:rubottom-roy-r-jr
       - name:herter-christian-a
@@ -452,67 +527,64 @@ ops:
       - name:burke-arleigh-a
 - add:
     entry:
-      id: cal.1960-03-10.cuba-2
-      when: Mar. 10
+      id: cal.1960-03-10.cuba-3
+      when: By Mar. 10
       date: '1960-03-10'
       thread: cuba
-      follows:
-      - cal.1960-03-10.defense
       place: washington
-      c: 'Merchant answers Burke''s letter of Feb. 26: most of the Navy''s proposals were begun long ago. Short of occupation the only solution is a Cuban leadership the Cuban people and U.S. policy can accept, which takes months; the aim is a friendly, patriotic movement in Cuba and among exiles, without turning Cubans'' discontent with Castro into a quarrel with the United States. OAS action is to strengthen the opposition at the right moment, not to quarantine Cuba; the latest estimate does not find Cuba Communist-dominated. The Administration will seek discretion over the sugar quota. Armed intervention is a last resort. The NSC found the policy right this morning, so no new paper is needed.'
-      n: '[FRUS 1958–60, VI, doc. 475](https://history.state.gov/historicaldocuments/frus1958-60v06/d475) (letter; Secret; drafted by Hill; the last paragraph revised by ARA at Merchant''s request) Made public: FRUS 1958–60, VI (1991). See [[cal.1960-02-26.cuba]], [[cal.1960-03-10.cuba]]. The order: after [[cal.1960-03-10.defense]], the letter''s "this morning" (the NSC''s meeting). Names: Merchant, Burke.'
+      c: The Department asks for an urgent review of the latest Special National Intelligence Estimate, SNIE 80/1–59 of Dec. 29, 1959, which does not find the Cuban Government Communist-dominated.
+      n: '[FRUS 1958–60, VI, doc. 475](https://history.state.gov/historicaldocuments/frus1958-60v06/d475) ("which we have asked to be reviewed") and n.4; [FRUS 1958–60, VI, doc. 476](https://history.state.gov/historicaldocuments/frus1958-60v06/d476) (Mallory, Mar. 11: an urgent reassessment, "promised for next week"). Made public: FRUS 1958–60, VI (1991). Check: the day.'
       tags:
-      - name:merchant-livingston-t
-      - name:burke-arleigh-a
       - ok:fields-time
 - add:
     entry:
-      id: cal.1960-03-11.cuba
-      when: Mar. 11
-      date: '1960-03-11'
-      thread: cuba
-      place: washington
-      c: 'State–JCS meeting, the Pentagon. Capt. Cresap briefs on Cuba: about 10,000 Americans to evacuate; JCS-approved plans to support or restore a friendly Cuban government and protect citizens, by Navy and Marines or by all services, ready in hours; a blockade, CINCLANT needing 24 hours; Guantanamo''s water supply four miles outside, eight to ten days stored, tankers to haul. The Chiefs'' plan of Mar. 1: document and publicize the Communist timetable, covert support, protection of nationals, OAS consultation. Burke: a blockade need not be belligerent, and propaganda should grow; Merchant: the International Court would hold it so. Mallory: the current estimate, under review, finds Cuba not Communist-dominated. Burke asks what the Chiefs can do.'
-      n: '[FRUS 1958–60, VI, doc. 476](https://history.state.gov/historicaldocuments/frus1958-60v06/d476) (memorandum of discussion, 11:30 a.m., item I; Top Secret; drafted by Long; not cleared with Defense; State–JCS Meetings: Lot 70 D 328; the other items not printed) Made public: FRUS 1958–60, VI (1991). See [[cal.1960-03-10.cuba]]. Names: Burke, Merchant, Mallory, Achilles, Decker, Smith.'
-      tags:
-      - name:burke-arleigh-a
-      - name:merchant-livingston-t
-      - name:mallory-lester-d
-      - name:achilles-theodore-c
-      - name:decker-george-h
-      - name:smith-gerard-c
-      time: 1960-03-11T16:30Z
-      time_zone: America/New_York
-- add:
-    entry:
-      id: cal.1960-03-10.defense
+      id: cal.1960-03-10.cuba-4
       when: Mar. 10
       date: '1960-03-10'
-      thread: defense
+      thread: cuba
+      place: washington
+      c: 'Mau of the Executive Secretariat to Lamberty of ARA: Merchant wants a new closing paragraph for his letter to Burke, saying the NSC should keep Cuba under constant scrutiny, and that Burke''s memorandum, now approved by the Chiefs, with Merchant''s comments, should help prepare its discussions.'
+      n: '[FRUS 1958–60, VI, doc. 475](https://history.state.gov/historicaldocuments/frus1958-60v06/d475) n.7 (Mau''s memorandum of Mar. 10; Central Files 737.00/3–1060). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-03-08.cuba-2]]. Names: Mau, Lamberty, Merchant, Burke.'
+      tags:
+      - name:mau-frank-a
+      - name:lamberty-gerald-p
+      - name:merchant-livingston-t
+      - name:burke-arleigh-a
+- add:
+    entry:
+      id: cal.1960-03-10.transition-and-staff-nsc
+      when: Mar. 10
+      date: '1960-03-10'
+      thread: transition-and-staff-nsc
       also:
       - cuba
       - africa-wheelus
       - laos
+      - cambodia
       place: washington
-      c: 'The 436th meeting of the National Security Council: Cuba, Libya, mainland Southeast Asia.'
-      n: '[doc. 474](https://history.state.gov/historicaldocuments/frus1958-60v06/d474) (Cuba); [doc. 338](https://history.state.gov/historicaldocuments/frus1958-60v13/d338) (Libya); [doc. 57](https://history.state.gov/historicaldocuments/frus1958-60v16/d57) (Southeast Asia) (memoranda of discussion drafted by Boggs Mar. 14; Top Secret; Eisenhower Library, Whitman File, NSC Records) Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-10.cuba]]. Names: Eisenhower.'
+      c: 'The 436th meeting of the National Security Council: Cuba, in Allen Dulles''s briefing; Libya; mainland Southeast Asia, taken up after Eisenhower and Dillon leave.'
+      n: '[FRUS 1958–60, VI, doc. 474](https://history.state.gov/historicaldocuments/frus1958-60v06/d474) (Cuba); [FRUS 1958–60, XIII, doc. 338](https://history.state.gov/historicaldocuments/frus1958-60v13/d338) (Libya, item 3; Eisenhower and Dillon leave after it); [FRUS 1958–60, XVI, doc. 57](https://history.state.gov/historicaldocuments/frus1958-60v16/d57) (Southeast Asia, item 4) (memoranda of discussion drafted by Boggs Mar. 14; Top Secret; Eisenhower Library, Whitman File, NSC Records; items 1 and 2 not printed). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-03-09.cuba-2]]. Names: Dulles, Eisenhower, Dillon.'
       tags:
+      - name:dulles-allen-w
       - name:eisenhower-dwight-d
+      - name:dillon-c-douglas
 - add:
     entry:
       id: cal.1960-03-10.africa-wheelus
       when: Mar. 10
       date: '1960-03-10'
       thread: africa-wheelus
-      part_of: cal.1960-03-10.defense
+      part_of: cal.1960-03-10.transition-and-staff-nsc
       place: washington
-      c: 'NSC, on Libya (NSC 6004). Anderson: aid buys goodwill for bases; $100 million of oil spending will inflate Libya; Britain should bear more. Dillon: more British aid would not cut U.S. aid; Libya asks $45 million, 2½ times the $19 million now paid for Wheelus. Eisenhower: why not give Britain the base; but it alone reaches the Middle East with land forces, so it stays; grants should become loans, the rent as low as may be; "predominant" British interest is out. Stans: Libya ranks low. Adopted: seek an understanding with Britain on aid and facilities reflecting its strategic interests; State and Defense study rent for bases; development aid continues, grants shifting to loans.'
-      n: '[FRUS 1958–60, XIII, doc. 338](https://history.state.gov/historicaldocuments/frus1958-60v13/d338) (item 3; NSC Action No. 2192; Top Secret; part of the text not declassified; Gray''s briefing note not attached) Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-10.defense]], [[cal.1960-03-10.cuba]]. Names: Anderson, Dillon, Stans, Eisenhower.'
+      c: 'Libya (NSC 6004). Anderson: aid buys a climate for bases; $100 million of oil spending will inflate Libya; Britain should help. Dillon: more British aid would not cut Libya''s demands on the U.S., which pays some $19 million a year for Wheelus; Libya asks $45 million. Eisenhower asks why not give the base to Britain; Douglas: it alone lets U.S. land-based forces reach the Middle East. Stans: Libya ranks low. Eisenhower: keep Wheelus, shift from grants to loans, pay as little as possible, consult Britain. Adopted: seek an understanding with Britain on aid and facilities reflecting its strategic interests; a State–Defense study of base rents; development aid continues, shifting to loans.'
+      n: '[FRUS 1958–60, XIII, doc. 338](https://history.state.gov/historicaldocuments/frus1958-60v13/d338) (item 3; NSC Action No. 2192; Top Secret; part of the text not declassified; Gray''s briefing note not attached). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-03-10.transition-and-staff-nsc]]. Names: Anderson, Dillon, Eisenhower, Douglas, Stans.'
       tags:
       - name:anderson-robert-b
       - name:dillon-c-douglas
-      - name:stans-maurice-h
       - name:eisenhower-dwight-d
+      - name:douglas-james-h-jr
+      - name:stans-maurice-h
+      - name:gray-gordon
 - add:
     entry:
       id: cal.1960-03-10.laos
@@ -521,13 +593,133 @@ ops:
       thread: laos
       also:
       - cambodia
-      part_of: cal.1960-03-10.defense
+      part_of: cal.1960-03-10.transition-and-staff-nsc
       follows:
       - cal.1960-03-10.africa-wheelus
       place: washington
-      c: 'NSC, on mainland Southeast Asia (NSC 5809), from the OCB''s special report of Feb. 10. Harr: Sihanouk is a more astute and secure politician than the policy assumed, and policy should aim at getting along with him. Laos has taken the pro-West, anti-Communist, SEATO course and so thinks its basic problems solved; the task is to keep it from excesses that might draw North Vietnamese intervention or lose world sympathy, and to improve links between countryside and capital. The Council directs the Planning Board to review the parts of NSC 5809 on Cambodia and Laos.'
-      n: '[FRUS 1958–60, XVI, doc. 57](https://history.state.gov/historicaldocuments/frus1958-60v16/d57) (item 4; NSC Action No. 2193, approved by Eisenhower Mar. 15; Top Secret; the OCB report in the microfiche supplement) Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-03-10.defense]], [[cal.1960-03-10.cuba]]. The order: after [[cal.1960-03-10.africa-wheelus]], item 4 after item 3. Names: Harr, Sihanouk.'
+      c: 'Mainland Southeast Asia (NSC 5809), from the OCB''s special report of Feb. 10. Harr: Sihanouk is a more astute and secure politician than the policy assumed, and policy should aim at getting along with him. Laos has taken the pro-West, anti-Communist, SEATO course and so thinks its basic problems solved; the task is to keep it from excesses that might draw North Vietnamese intervention or lose world sympathy, and to link countryside and capital. The Council directs the Planning Board to review the parts of NSC 5809 on Cambodia and Laos.'
+      n: '[FRUS 1958–60, XVI, doc. 57](https://history.state.gov/historicaldocuments/frus1958-60v16/d57) (item 4; NSC Action No. 2193, approved by Eisenhower Mar. 15; Top Secret). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-02-10.laos]], [[cal.1960-03-10.transition-and-staff-nsc]]. The order: after [[cal.1960-03-10.africa-wheelus]], FRUS 1958–60, XIII, doc. 338 (item 4 after item 3, once Eisenhower and Dillon had left). Names: Harr, Sihanouk.'
+      tags:
+      - name:harr-karl-g-jr
+      - name:norodom-sihanouk
+- add:
+    entry:
+      id: cal.1960-02-10.laos
+      when: Feb. 10
+      date: '1960-02-10'
+      thread: laos
+      also:
+      - cambodia
+      place: washington
+      c: The Operations Coordinating Board's special report on NSC 5809, U.S. policy in mainland Southeast Asia. By Harr's account at the NSC on Mar. 10, it finds Sihanouk stronger than the policy assumed and Laos set on a pro-Western course, and recommends review of the parts on Cambodia and Laos.
+      n: '[FRUS 1958–60, XVI, doc. 57](https://history.state.gov/historicaldocuments/frus1958-60v16/d57) and n.3 (the report, dated Feb. 10, in the microfiche supplement; OCB Files: Lot 62 D 480, SEA 4). Made public: FRUS 1958–60, XVI (1992). To check: the report (FRUS 1958–60, XV–XVI, microfiche supp.). Names: Harr, Sihanouk.'
+      tags:
+      - name:harr-karl-g-jr
+      - name:norodom-sihanouk
+- add:
+    entry:
+      id: cal.1960-03-10.cuba-2
+      when: Mar. 10
+      date: '1960-03-10'
+      thread: cuba
+      follows:
+      - cal.1960-03-10.transition-and-staff-nsc
+      - cal.1960-03-10.cuba-4
+      place: washington
+      c: 'Merchant answers Burke''s letter of Feb. 26: most of the Navy''s proposals were begun long ago. Short of occupying Cuba, the only solution is a Cuban leadership acceptable to Cubans and to U.S. policy, which will take months; the aim is a friendly patriotic movement in Cuba and in exile, without turning Cubans'' discontent with Castro into a quarrel with the United States. OAS action should strengthen the opposition at the right moment, not quarantine Cuba; the latest estimate does not find Cuba Communist-dominated. The Administration will seek discretion over sugar quotas; armed intervention is a last resort. This morning''s NSC found the policy right; no new paper is needed.'
+      n: '[FRUS 1958–60, VI, doc. 475](https://history.state.gov/historicaldocuments/frus1958-60v06/d475) (letter; Secret; drafted by Hill; the last paragraph revised by ARA at Merchant''s request, n.7). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-02-26.cuba]], [[cal.1960-03-08.cuba-2]]. The order: after [[cal.1960-03-10.transition-and-staff-nsc]], the letter''s "this morning"; after [[cal.1960-03-10.cuba-4]], the letter''s last paragraph, revised at Merchant''s request. Names: Merchant, Burke, Castro.'
+      tags:
+      - name:merchant-livingston-t
+      - name:burke-arleigh-a
+      - name:castro-fidel
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-02-29.cuba
+      when: Feb. 29
+      date: '1960-02-29'
+      thread: cuba
+      place: havana
+      c: The Embassy at Havana reports some 10,000 U.S. citizens in Cuba.
+      n: '[FRUS 1958–60, VI, doc. 476](https://history.state.gov/historicaldocuments/frus1958-60v06/d476) (Cresap''s briefing, Mar. 11: "report from American Embassy Habana of February 29"). Made public: FRUS 1958–60, VI (1991). To check: the Embassy''s report of Feb. 29.'
       tags: []
+- add:
+    entry:
+      id: cal.1960-03-11.defense
+      when: Mar. 11
+      date: '1960-03-11'
+      thread: defense
+      also:
+      - cuba
+      - middle-east
+      place: washington
+      c: 'State–Joint Chiefs meeting at the Pentagon, 11:30 a.m., some 29 from State, Defense, the Chiefs, CIA and the NSC staff: Cuba, then a CENTO command among other matters.'
+      n: '[FRUS 1958–60, VI, doc. 476](https://history.state.gov/historicaldocuments/frus1958-60v06/d476) (memorandum of discussion drafted by Long, 11:30 a.m.; Top Secret; not cleared with Defense; State–JCS Meetings: Lot 70 D 328; Cuba item I, the other items not printed); [FRUS 1958–60, XII, doc. 79](https://history.state.gov/historicaldocuments/frus1958-60v12/d79) (editorial note on the CENTO item; PPS Files: Lot 67 D 548, State–JCS Meetings). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-03-10.middle-east-2]].'
+      tags: []
+      time: 1960-03-11T16:30Z
+      time_zone: America/New_York
+- add:
+    entry:
+      id: cal.1960-03-11.cuba
+      when: Mar. 11
+      date: '1960-03-11'
+      thread: cuba
+      part_of: cal.1960-03-11.defense
+      place: washington
+      c: 'Cuba. Capt. Cresap briefs: about 10,000 Americans may need evacuating; the Chiefs have approved plans to support or restore a friendly Cuban government and protect citizens, by Navy and Marines or by all services, ready in hours, with a blockade if need be, CINCLANT needing 24 hours; Guantanamo''s water, four miles outside, is 8 to 10 days stored, tankers to haul more. Burke: a blockade need not be belligerent; Merchant: the World Court would hold it so. Mallory: the current estimate, under urgent review, finds Cuba not Communist-dominated. Burke wants more propaganda and asks what the Chiefs can do; Achilles and Decker: stress Castro the dictator, which takes time.'
+      n: '[FRUS 1958–60, VI, doc. 476](https://history.state.gov/historicaldocuments/frus1958-60v06/d476) (item I, "Cuban Situation—(JCS Initiative)"). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-03-10.cuba]], [[cal.1960-03-11.defense]]. Names: Burke, Merchant, Mallory, Achilles, Decker, Castro.'
+      tags:
+      - name:burke-arleigh-a
+      - name:merchant-livingston-t
+      - name:mallory-lester-d
+      - name:achilles-theodore-c
+      - name:decker-george-h
+      - name:castro-fidel
+      time: 1960-03-11T16:30Z
+      time_zone: America/New_York
+- add:
+    entry:
+      id: cal.1960-03-11.middle-east-2
+      when: Mar. 11
+      date: '1960-03-11'
+      thread: middle-east
+      part_of: cal.1960-03-11.defense
+      follows:
+      - cal.1960-03-11.cuba
+      place: washington
+      c: 'CENTO. Merchant: a U.S. part in a CENTO command structure is "premature", would be misunderstood and would bring more financial demands. Picher, for the Chiefs: as a military problem it is theirs to consider; Burke: "if we have CENTO we ought to have a command structure", and is State''s opposition "anchored in hard concrete"? Merchant: "soft concrete". The Chiefs see a command as keeping CENTO alive. To Decker, Merchant says full U.S. membership would bring "unfulfillable expectations", a weaker NATO and Soviet pressure on Iran; associate "only a little bit at a time".'
+      n: '[FRUS 1958–60, XII, doc. 79](https://history.state.gov/historicaldocuments/frus1958-60v12/d79) (editorial note). Made public: FRUS 1958–60, XII (1993). See [[cal.1960-03-10.middle-east-2]], [[cal.1960-03-11.defense]]. The order: after [[cal.1960-03-11.cuba]], FRUS 1958–60, VI, doc. 476 (Cuba item I, the other matters after it). Names: Merchant, Picher, Burke, Decker.'
+      tags:
+      - name:merchant-livingston-t
+      - name:picher-oliver-s
+      - name:burke-arleigh-a
+      - name:decker-george-h
+      time: 1960-03-11T16:30Z
+      time_zone: America/New_York
+- add:
+    entry:
+      id: cal.1960-03-11.cuba-3
+      when: Mar. 11
+      date: '1960-03-11'
+      thread: cuba
+      also:
+      - press-and-broadcasting
+      c: The Alsop column of the day. Merchant, at the State–JCS meeting, cites it on Cuba as showing that responsible American reporters still do not face the situation's realities.
+      n: '[FRUS 1958–60, VI, doc. 476](https://history.state.gov/historicaldocuments/frus1958-60v06/d476) ("the Alsop column of today"). Made public: FRUS 1958–60, VI (1991). To check: the column. Names: Merchant. Check: which Alsop, the paper and the text.'
+      tags:
+      - name:merchant-livingston-t
+- add:
+    entry:
+      id: cal.1960-03-11.latin-america
+      when: By Mar. 11
+      date: '1960-03-11'
+      thread: latin-america
+      also:
+      - cuba
+      c: 'Burke meets Ecuador''s Defense Minister, who says the basic problem in South America is teaching the common people the difference between democracy and communism, and that something must be done in Cuba, and quickly.'
+      n: '[FRUS 1958–60, VI, doc. 476](https://history.state.gov/historicaldocuments/frus1958-60v06/d476) (Burke, Mar. 11: "early this week"). Made public: FRUS 1958–60, VI (1991). Names: Burke. Check: the day, early in the week of Mar. 7.'
+      tags:
+      - name:burke-arleigh-a
 - add:
     entry:
       id: cal.1960-03-08.south-asia
@@ -535,11 +727,12 @@ ops:
       date: '1960-03-08'
       thread: south-asia
       place: kabul
-      c: Byroade reports that Daud, in their last talk, just after Khrushchev left, pleaded impassioned for more U.S. aid; Naim has done the same. Their worry is getting neither yes nor no on the projects Naim listed orally in Washington. Daud wants a U.S. commitment to a share of the aid the second five-year plan needs, as given India, so projects can be chosen within a total; the Afghans would take U.S. advice on any project. Byroade urges definite answers after his return, several negative, and asks what has been done for India or others.
-      n: '[FRUS 1958–60, XV, doc. 160](https://history.state.gov/historicaldocuments/frus1958-60v15/d160) (telegram from Kabul, 8 p.m.; Confidential; Central Files 789.5–MSP/3–860; Byroade due in Washington Apr. 3) Made public: FRUS 1958–60, XV (1992). Names: Byroade, Daud.'
+      c: 'Byroade reports that Daud, at their last talk, made an impassioned plea for more U.S. aid; Naim has done the same. Their worry is getting neither yes nor no on the projects Naim listed orally in Washington, which they take as a request. Daud wants a U.S. commitment to a share of the aid the second five-year plan needs, as India has, the projects then chosen within the total on U.S. advice. Byroade urges definite answers after his consultations in Washington, several negative, and asks what devices have served India.'
+      n: '[FRUS 1958–60, XV, doc. 160](https://history.state.gov/historicaldocuments/frus1958-60v15/d160) (telegram 848 from Kabul, 8 p.m.; Confidential; Central Files 789.5–MSP/3–860; Byroade due in Washington Apr. 3). Made public: FRUS 1958–60, XV (1992). See [[cal.1960-03-06.south-asia]]. Names: Byroade, Daud, Naim.'
       tags:
       - name:byroade-henry-a
-      - name:daud-sardar-mohammad-khan
+      - name:daud-mohammed
+      - name:naim-sardar-mohammad
       time: 1960-03-08T15:30Z
       time_zone: Asia/Kabul
 - add:
@@ -550,16 +743,32 @@ ops:
       thread: laos
       also:
       - united-nations
-      c: 'Hammarskjold and Huertematte present to Herter, Lodge, Riddleberger, Wilcox and Steeves the UN''s plan for a technical mission to Laos: about thirty people in the capital under Hammarskjold''s personal representative, Dr. Zellweger of Switzerland, advising the ministries, rural development, agriculture and education above all, with specialized agencies'' staff; four rural teams on health, education, agriculture, development and local administration. The aim is "integration" of the tribes, the countryside and the capital, by trade among them. They imply mild criticism of U.S. six-man teams. Herter promises cooperation and liaison; Hammarskjold declines to coordinate all aid. No talk of security or U.S. military training. Huertematte leaves Mar. 13 for ECAFE at Bangkok.'
-      n: '[FRUS 1958–60, XVI, doc. 332](https://history.state.gov/historicaldocuments/frus1958-60v16/d332) (memorandum of conversation drafted by Steeves; Secret; the source text does not say where it took place; PPS Files: Lot 67 D 548) Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-03-04.laos]]. Names: Hammarskjold, Herter, Lodge, Riddleberger, Wilcox, Steeves.'
+      c: 'Hammarskjöld and Huertematte put to Herter, Lodge, Riddleberger, Wilcox and Steeves the UN''s plan for a technical mission to Laos: some thirty advisers to the ministries, rural development, agriculture and education above all, under Hammarskjöld''s personal representative, Zellweger of Switzerland, and four rural teams; the aim the "integration" of tribes, countryside and capital, partly through trade. They imply mild criticism of U.S. six-man teams. Herter promises cooperation and liaison; Hammarskjöld will not coordinate all aid. Nothing on security or U.S. military training. Huertematte leaves Mar. 13 for ECAFE at Bangkok.'
+      n: '[FRUS 1958–60, XVI, doc. 332](https://history.state.gov/historicaldocuments/frus1958-60v16/d332) (memorandum of conversation drafted by Steeves; Secret; the source text does not say where it took place; PPS Files: Lot 67 D 548). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-03-04.laos]]. Names: Hammarskjöld, Huertematte, Herter, Lodge, Riddleberger, Wilcox, Steeves.'
       tags:
       - name:hammarskjold-dag
+      - name:huertematte-roberto-m
       - name:herter-christian-a
       - name:lodge-henry-cabot
       - name:riddleberger-james-w
       - name:wilcox-francis-o
       - name:steeves-john-m
       - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-03-08.laos-3
+      when: By Mar. 8
+      date: '1960-03-08'
+      thread: laos
+      also:
+      - south-asia
+      c: King Savang Vatthana has accepted Nehru's invitation to visit India later in the year, a visit Hammarskjöld arranged through Narasimhan to raise the King's standing in Asia.
+      n: '[FRUS 1958–60, XVI, doc. 332](https://history.state.gov/historicaldocuments/frus1958-60v16/d332) (Hammarskjöld to Herter, Mar. 8). Made public: FRUS 1958–60, XVI (1992). Names: Savang Vatthana, Nehru, Hammarskjöld, Narasimhan. Check: the day.'
+      tags:
+      - name:savang-vatthana
+      - name:nehru-jawaharlal
+      - name:hammarskjold-dag
+      - name:narasimhan-c-v
 - add:
     entry:
       id: cal.1960-03-04.laos
@@ -570,10 +779,11 @@ ops:
       - united-nations
       place: washington
       c: Dillon sends Herter a memorandum briefing him on a possible expansion of UN economic and technical assistance to Laos and summarizing Tuomioja's report on Laos's economic conditions.
-      n: '[FRUS 1958–60, XVI, doc. 332](https://history.state.gov/historicaldocuments/frus1958-60v16/d332) n.1 (the memorandum, Central Files 851J.00/3–460, not read) Made public: FRUS 1958–60, XVI (1992). To check: the memorandum. Names: Dillon, Herter.'
+      n: '[FRUS 1958–60, XVI, doc. 332](https://history.state.gov/historicaldocuments/frus1958-60v16/d332) n.1 (the memorandum, Central Files 851J.00/3–460, not read). Made public: FRUS 1958–60, XVI (1992). To check: the memorandum. Names: Dillon, Herter, Tuomioja.'
       tags:
       - name:dillon-c-douglas
       - name:herter-christian-a
+      - name:tuomioja-sakari-severi
 - add:
     entry:
       id: cal.1960-02-12.cambodia
@@ -581,11 +791,12 @@ ops:
       date: '1960-02-12'
       thread: cambodia
       place: phnom-penh
-      c: 'The Embassy''s year-end assessment of 1959: "a Year of Troubles", relations with the United States, Thailand and Viet-Nam strained; the low point in March, on Cambodian belief in Thai and Vietnamese support for the dissident plots and suspicion of U.S. complicity; Parsons''s visit in April the turning point, Seaton''s visit for the Port Highway the peak, the September testimony of Slat Peau against Matsui the new fall. No move toward the bloc; Sihanouk sought closer ties with other neutrals, on his trip to the UAR, Yugoslavia and India. It recommends restraining Thailand and Viet-Nam, patience, and occasional "disciplinary measures". Sihanouk''s power is firm; the opposition is leaderless.'
-      n: '[FRUS 1958–60, XVI, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v16/d132) (Usher''s summary of despatch 255, Feb. 12, not attached; the note gives its post as Saigon, the text as Phnom Penh; Central Files 611.51H/2–1260) Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-03-11.cambodia]]. Names: Parsons, Seaton, Sihanouk. Check: the post of the despatch.'
+      c: 'The Embassy''s year-end assessment of 1959, "a Year of Troubles": relations with the U.S., Thailand and Vietnam strained; the low point in March, on Cambodian belief in Thai and Vietnamese support for the plots and suspicion of U.S. complicity; Parsons''s April visit the turning point, Seaton''s for the Port Highway the peak, Slat Peau''s September testimony against Matsui the new fall. No move to the bloc: Sihanouk sought ties with other neutrals. It recommends restraining Thailand and Vietnam, patience, and occasional "disciplinary measures". Sihanouk''s power is firm; the opposition is leaderless.'
+      n: '[FRUS 1958–60, XVI, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v16/d132) (Usher''s summary of despatch 255, Feb. 12, not attached; Central Files 611.51H/2–1260). Made public: FRUS 1958–60, XVI (1992). Names: Parsons, Seaton, Sihanouk. Check: the post; the note gives the despatch as from Saigon, the text as from Phnom Penh.'
       tags:
       - name:parsons-j-graham
       - name:seaton-fred-a
+      - name:norodom-sihanouk
 - add:
     entry:
       id: cal.1960-03-11.cambodia
@@ -593,8 +804,8 @@ ops:
       date: '1960-03-11'
       thread: cambodia
       place: washington
-      c: 'Usher sends Steeves the Embassy''s assessment. Southeast Asia''s comment: an excellent analysis, objective; it concurs in the recommendations if the "educative role" means above all dignity, respectability and trustworthiness; the Embassy might have given more attention to the importance of U.S. friendship to Cambodia.'
-      n: '[FRUS 1958–60, XVI, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v16/d132) (memorandum; Secret; drafted by Askew; FE/SEA Files: Lot 63 D 73) Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-02-12.cambodia]]. Names: Usher, Steeves.'
+      c: 'Usher sends Steeves the Embassy''s assessment. Southeast Asian Affairs'' comment: an excellent, objective analysis; it concurs in the recommendations if the "educative role" means above all dignity, respectability and trustworthiness; the Embassy might have said more of the importance of U.S. friendship to Cambodia.'
+      n: '[FRUS 1958–60, XVI, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v16/d132) (memorandum; Secret; drafted by Askew; FE/SEA Files: Lot 63 D 73). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-02-12.cambodia]]. Names: Usher, Steeves.'
       tags:
       - name:usher-richard-e
       - name:steeves-john-m
@@ -605,8 +816,8 @@ ops:
       date: '1960-03-11'
       thread: philippines
       place: manila
-      c: 'The Embassy''s economic assessment: the economy moderately better than a year ago; GNP up 7 percent in 1959 on the NEC''s figure (1.9 in 1958; perhaps high); farm output up nearly 4 percent, mining 14, manufacturing about 10; exports a record, a $5 million merchandise surplus. The peso has recovered; reserves partly. Import and exchange controls, graft-ridden, are untouched, the 25 percent margin a partial devaluation the Administration denies; a retention scheme and a fragmented rate are likely. The FY 1961 budget, 1,243 million pesos, has a 91 million deficit. "Filipino First" raises barriers to foreign capital, which will stay negligible; Americans will feel it. Easing credit and exchange could undo the year''s gains.'
-      n: '[FRUS 1958–60, XV, doc. 449](https://history.state.gov/historicaldocuments/frus1958-60v15/d449) (despatch 486, summary section; Confidential; Air Priority; approved by Drodie; the rest of the despatch not printed) Made public: FRUS 1958–60, XV (1992). Names: Brewster.'
+      c: 'The Embassy''s economic assessment: the economy moderately better than a year ago. GNP up 7 percent in 1959 by the NEC''s perhaps high figure (1.9 in 1958); farm output up nearly 4 percent, mining 14, manufacturing about 10; record exports and a $5 million merchandise surplus. The peso has recovered, the reserves partly, but the graft-ridden import and exchange controls stand, the 25 percent margin a partial devaluation the Administration denies. The FY 1961 budget: 1,243 million pesos, 91 million borrowed. "Filipino First" bars foreign capital. Easing credit and exchange could undo the year''s gains.'
+      n: '[FRUS 1958–60, XV, doc. 449](https://history.state.gov/historicaldocuments/frus1958-60v15/d449) (despatch 486, its summary; Confidential; Air Priority; signed for the Ambassador by Brewster, approved by Drodie; the rest of the despatch not printed). Made public: FRUS 1958–60, XV (1992).'
       tags: []
 - add:
     entry:
@@ -615,29 +826,22 @@ ops:
       date: '1960-03-11'
       thread: thailand
       place: washington
-      c: 'The Department and the Development Loan Fund answer the Embassy on the Bangkok–Nakorn Pathom highway. Thailand accepts dollars for U.S. capital goods: recent DLF loans have the central bank covenant that dollars received for local currency go only to U.S. capital goods, the terms settled at the loan agreement. The $4 million local-currency figure was illustrative only; the borrower''s share is fixed when the DLF Board reviews the application. Thailand has not chosen a route or applied, and has hired Charles Upham and Associates for preliminary engineering; the DLF awaits plans and costs.'
-      n: '[FRUS 1958–60, XV, doc. 546](https://history.state.gov/historicaldocuments/frus1958-60v15/d546) (telegram, 11:27 p.m.; Confidential; drafted in DLF; Central Files 792.5–MSP/3–1160; signed Herter) Made public: FRUS 1958–60, XV (1992). Names: Herter.'
+      c: 'The Department and the Development Loan Fund, Herter signing, answer the Embassy on the Bangkok–Nakorn Pathom highway. Thailand accepts dollars for U.S. capital goods: recent DLF loans carry the central bank''s covenant that dollars received for local currency go only to U.S. capital goods, the terms settled with the loan agreement. The $4 million local-currency figure was illustrative only; the borrower''s share is fixed when the DLF Board reviews the application. Thailand has chosen no route and not applied, and has hired Charles Upham and Associates for preliminary engineering; the DLF awaits plans and costs.'
+      n: '[FRUS 1958–60, XV, doc. 546](https://history.state.gov/historicaldocuments/frus1958-60v15/d546) (telegram 2454, 11:27 p.m.; Confidential; drafted in DLF; Central Files 792.5–MSP/3–1160). Made public: FRUS 1958–60, XV (1992). Names: Herter.'
       tags:
       - name:herter-christian-a
       time: 1960-03-12T04:27Z
       time_zone: America/New_York
 - add:
     entry:
-      id: cal.1960-03-10.japan-and-korea-rhee
-      when: Mar. 10
-      date: '1960-03-10'
+      id: cal.1960-01-19.japan-and-korea-rhee
+      when: By Jan. 19
+      date: '1960-01-19'
       thread: japan-and-korea-rhee
-      place: washington
-      c: 'Steeves briefs Herter on the Mar. 15 elections. Rhee, unopposed since Cho''s death, needs a third of the vote; the contest is for vice president, Chang Myon against Yi Ki-pung. The Liberal Party spares nothing: the security law, the closing of the *Kyonghyang Sinmun*, Cho Bong-am''s execution, a plan to sway the military vote, police and officials at the re-elections, students kept at school during a Democratic rally, posters smearing Chang. The Democrats'' charge of fraud, with an 85 percent target, may be authentic, an Eighth Army report suggests. Observers will not deter. Expected: a setback to democratic institutions, a fall in the ROK''s standing at the UN, less support in Congress, a harder Rhee.'
-      n: '[FRUS 1958–60, XVIII, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v18/d288) (memorandum; Confidential; drafted by Klemstine Mar. 8; copies to Merchant, H and IO) Made public: FRUS 1958–60, XVIII (1994). See [[cal.1960-03-15.japan-and-korea]], [[cal.1960-03-01.japan-and-korea-rhee]]. Names: Steeves, Herter, Rhee, Cho Pyong-ok, Chang Myon, Yi Ki-pung, Cho Bong-am.'
+      c: U.S. Army surgeons in Korea, in a preliminary examination of Cho Pyong-ok, the Democratic Party's presidential candidate, find an advanced stomach cancer.
+      n: '[FRUS 1958–60, XVIII, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v18/d288) n.1 (telegram 523 from Seoul, Jan. 19, Central Files 795B.00/1–1960, not read). Made public: FRUS 1958–60, XVIII (1994). To check: telegram 523. Names: Cho Pyong-ok. Check: the day.'
       tags:
-      - name:cho-bong-am
-      - name:steeves-john-m
-      - name:herter-christian-a
-      - name:rhee-syngman
       - name:cho-pyong-ok
-      - name:chang-myon
-      - name:yi-ki-pung
 - add:
     entry:
       id: cal.1960-01-22.japan-and-korea-rhee
@@ -646,21 +850,9 @@ ops:
       thread: japan-and-korea-rhee
       place: seoul
       c: Cho Pyong-ok, the Democratic Party's presidential candidate, announces he will go to the United States for diagnosis and possible treatment of an unspecified illness.
-      n: '[FRUS 1958–60, XVIII, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v18/d288) n.1 (telegram 551 from Seoul, Jan. 27, not read; an Army examination in Korea had found advanced stomach cancer, telegram 523, Jan. 19) Made public: FRUS 1958–60, XVIII (1994). To check: telegrams 551 and 523. Names: Cho Pyong-ok.'
+      n: '[FRUS 1958–60, XVIII, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v18/d288) n.1 (telegram 551 from Seoul, Jan. 27, not read). Made public: FRUS 1958–60, XVIII (1994). To check: telegram 551. See [[cal.1960-01-19.japan-and-korea-rhee]]. Names: Cho Pyong-ok.'
       tags:
       - name:cho-pyong-ok
-- add:
-    entry:
-      id: cal.1960-02-15.japan-and-korea-rhee
-      when: Feb. 15
-      date: '1960-02-15'
-      thread: japan-and-korea-rhee
-      place: washington
-      c: Cho Pyong-ok dies at Walter Reed Army Hospital, in Washington, after surgery. Rhee is left without an opponent for the presidency.
-      n: '[FRUS 1958–60, XVIII, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v18/d288) n.1 (telegram 575 to Seoul, Feb. 15, not read) Made public: FRUS 1958–60, XVIII (1994). To check: telegram 575. Names: Cho Pyong-ok, Rhee.'
-      tags:
-      - name:cho-pyong-ok
-      - name:rhee-syngman
 - add:
     entry:
       id: cal.1960-03-01.japan-and-korea-rhee
@@ -669,7 +861,16 @@ ops:
       thread: japan-and-korea-rhee
       place: seoul
       c: 'The Democratic Party discloses what it says are details of the Liberal Party''s plans for massive fraud on Mar. 15, aiming at 85 percent of the vote: stuffed ballot boxes, double votes by government supporters, open voting, known opposition voters barred from the polls, limits on the opposition''s observers, the Anti-Communist Youth Corps mobilized. The Home Minister denies it.'
-      n: '[FRUS 1958–60, XVIII, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v18/d288) (memorandum; the Eighth Army G2 report, not found, suggests the information may be authentic) Made public: FRUS 1958–60, XVIII (1994). See [[cal.1960-03-10.japan-and-korea-rhee]]. Names: none.'
+      n: '[FRUS 1958–60, XVIII, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v18/d288) (Steeves to Herter, Mar. 10; an Eighth Army G2 report, not found, suggests the information may be authentic). Made public: FRUS 1958–60, XVIII (1994). See [[cal.1960-02-03.japan-and-korea-rhee]].'
+      tags: []
+- add:
+    entry:
+      id: cal.1960-03-06.japan-and-korea-rhee
+      when: Mar. 6
+      date: '1960-03-06'
+      thread: japan-and-korea-rhee
+      c: Students are made to attend school on a Sunday, during a Democratic Party rally in a major city.
+      n: '[FRUS 1958–60, XVIII, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v18/d288) (Steeves to Herter, Mar. 10, drafted Mar. 8: "last Sunday"). Made public: FRUS 1958–60, XVIII (1994). Check: the day and the city; "last Sunday" in a memorandum drafted Mar. 8 and sent Mar. 10.'
       tags: []
 - add:
     entry:
@@ -678,10 +879,37 @@ ops:
       date: '1960-03-07'
       thread: japan-and-korea-rhee
       place: seoul
-      c: Embassy Seoul reports, from its officers' tour of the two southern provinces, Mar. 1–6, that the opposition is not given a fair chance in a campaign in which the Liberal Party and the Rhee Administration are making every effort to settle the outcome before the voting.
-      n: '[FRUS 1958–60, XVIII, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v18/d288) n.3 (telegram 695 from Seoul, Mar. 7, Central Files 795B.00/3–760, not read) Made public: FRUS 1958–60, XVIII (1994). To check: telegram 695. See [[cal.1960-03-10.japan-and-korea-rhee]]. Names: Rhee.'
+      c: The Embassy at Seoul reports, from its officers' tour of the two southern provinces, Mar. 1–6, that the opposition is not given a fair chance in a campaign in which the Liberal Party and the Rhee Administration are making every effort to settle the outcome before the voting.
+      n: '[FRUS 1958–60, XVIII, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v18/d288) n.3 (telegram 695 from Seoul, Mar. 7, Central Files 795B.00/3–760, not read). Made public: FRUS 1958–60, XVIII (1994). To check: telegram 695. See [[cal.1960-03-01.japan-and-korea-rhee]]. Names: Rhee.'
       tags:
       - name:rhee-syngman
+- add:
+    entry:
+      id: cal.1960-03-08.japan-and-korea-rhee
+      when: By Mar. 8
+      date: '1960-03-08'
+      thread: japan-and-korea-rhee
+      c: The National Police are apparently used to post pictures of Chang Myon smearing him as a former Japanese collaborator.
+      n: '[FRUS 1958–60, XVIII, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v18/d288) (Steeves to Herter, Mar. 10, drafted Mar. 8: "During the past two weeks"). Made public: FRUS 1958–60, XVIII (1994). Names: Chang Myon. Check: the day.'
+      tags:
+      - name:chang-myon
+- add:
+    entry:
+      id: cal.1960-03-10.japan-and-korea-rhee
+      when: Mar. 10
+      date: '1960-03-10'
+      thread: japan-and-korea-rhee
+      place: washington
+      c: 'Steeves briefs Herter on the Mar. 15 elections. Rhee, unopposed since Cho Pyong-ok''s death, needs a third of the vote; the contest is for Vice President, Chang Myon against Yi Ki-pung. The Liberal Party spares nothing: the security law, the closing of the *Kyonghyang Sinmun*, Cho Bong-am''s execution, a plan to sway the military vote, pressure at the re-elections. The Democrats'' charge of planned fraud may be authentic, an Eighth Army report suggests. UNCURK and the Embassy will observe, to no effect. Expected: a setback to democratic institutions, a fall in the ROK''s standing at the UN and in Congress''s support, a harder Rhee.'
+      n: '[FRUS 1958–60, XVIII, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v18/d288) (memorandum; Confidential; drafted by Klemstine Mar. 8; copies to Merchant, H and IO). Made public: FRUS 1958–60, XVIII (1994). See [[cal.1960-02-03.japan-and-korea-rhee]], [[cal.1960-03-01.japan-and-korea-rhee]]. Names: Steeves, Herter, Rhee, Cho Pyong-ok, Chang Myon, Yi Ki-pung, Cho Bong-am.'
+      tags:
+      - name:steeves-john-m
+      - name:herter-christian-a
+      - name:rhee-syngman
+      - name:cho-pyong-ok
+      - name:chang-myon
+      - name:yi-ki-pung
+      - name:cho-bong-am
 - add:
     entry:
       id: cal.1960-03-11.europe-and-the-alliance
@@ -691,8 +919,8 @@ ops:
       also:
       - testing
       place: washington
-      c: 'Norstad urges Eisenhower to put to Adenauer a system of control and inspection for part of West and Central Europe: about 1,500 men in mobile groups, open-skies photography, overlapping radar nets, in an area of at least Poland, Czechoslovakia, the two Germanys, Belgium, Holland and Denmark, with each side first announcing its force levels and positions; thinning out after twelve to eighteen months. Herter, Eaton and the British favor it, Strauss personally; Adenauer, who wants the whole bloc and NATO covered, is the problem; French technicians may call it neutralism. Eisenhower: the value is starting inspection; Adenauer may read it as Americans tiring of Europe; stress added security; take it to the summit.'
-      n: '[FRUS 1958–60, IX, doc. 85](https://history.state.gov/historicaldocuments/frus1958-60v09/d85) (memorandum of conference, drafted by Goodpaster Mar. 15; Secret; Eisenhower Library, Whitman File, DDE Diaries) Made public: FRUS 1958–60, IX (1993). Names: Norstad, Eisenhower, Adenauer, Herter, Eaton, Strauss, Goodpaster.'
+      c: 'Norstad urges Eisenhower to put to Adenauer a control and inspection system for part of West and Central Europe, at least Poland, Czechoslovakia, the two Germanys, Belgium, Holland and Denmark: some 1,500 men in mobile joint teams, Open Skies photography, overlapping radar nets, each side first announcing its forces and their positions; thinning out after twelve to eighteen months. Herter, Eaton and the British favor it, Strauss personally; Adenauer, who wants all the bloc and NATO covered, is the problem, and French technicians may call it neutralism. Norstad would take it to the summit. Eisenhower: its value is starting inspection; Adenauer may read it as Americans tiring of Europe.'
+      n: '[FRUS 1958–60, IX, doc. 85](https://history.state.gov/historicaldocuments/frus1958-60v09/d85) (memorandum of conference, drafted by Goodpaster Mar. 15; Secret; Eisenhower Library, Whitman File, DDE Diaries; other matters not printed). Made public: FRUS 1958–60, IX (1993). Names: Norstad, Eisenhower, Adenauer, Herter, Eaton, Strauss.'
       tags:
       - name:norstad-lauris
       - name:eisenhower-dwight-d
@@ -707,34 +935,26 @@ ops:
       when: Mar. 8
       date: '1960-03-08'
       thread: berlin-and-vienna
+      also:
+      - europe-and-the-alliance-federal-republic
       place: bonn
-      c: 'Dowling asks Adenauer whether the German people can face a summit failure on Berlin and a separate Soviet peace treaty with East Germany endangering access. Adenauer: Dulles once set out the steps the Allies might take to keep access, and he assured him the Federal Republic''s support, up to military force; the assurances stand. He wants the summit moved from Berlin to disarmament; Dowling suggests the order Berlin, German unification, disarmament, and he agrees, but evades Dowling''s idea of a bolder all-German talks proposal.'
-      n: '[FRUS 1958–60, IX, doc. 86](https://history.state.gov/historicaldocuments/frus1958-60v09/d86) (Dowling''s telegram of Mar. 11, noon, reporting "conversation March 8"; n.1 puts a conversation of Mar. 9) Made public: FRUS 1958–60, IX (1993). See [[cal.1960-03-11.berlin-and-vienna]]. Names: Dowling, Adenauer, Dulles. Check: the day of the conversation.'
+      c: 'Dowling with Adenauer. Asked whether Germans can face a summit failure on Berlin and a separate Soviet treaty with East Germany endangering access, Adenauer recalls the steps Dulles once set out for keeping access, and his own pledge of the Federal Republic''s support, up to military force: still valid. He wants the summit moved from Berlin to disarmament; he agrees to Dowling''s order of Berlin, unification, disarmament, but evades a bolder all-German proposal. In Washington he wants to discuss the summit, German assets, his Japan trip and anti-German propaganda during his U.S. visit.'
+      n: '[FRUS 1958–60, IX, doc. 86](https://history.state.gov/historicaldocuments/frus1958-60v09/d86) (Dowling''s telegram of Mar. 11, noon: "conversation March 8") and n.1 (telegram 1716 from Bonn, Mar. 9, on the conversation: the subjects for Washington; Dowling guesses Adenauer will also raise the "parlous state" of the alliance). Made public: FRUS 1958–60, IX (1993). To check: telegram 1716 (cited by FRUS 1958–60, IX, doc. 86 n.1). Names: Dowling, Adenauer, Dulles. Check: the day; Dowling gives Mar. 8, the note to doc. 86 a conversation of Mar. 9 reported in telegram 1716.'
       tags:
       - name:dowling-walter-c
       - name:adenauer-konrad
       - name:dulles-john-foster
 - add:
     entry:
-      id: cal.1960-03-09.europe-and-the-alliance-federal-republic
-      when: Mar. 9
-      date: '1960-03-09'
-      thread: europe-and-the-alliance-federal-republic
-      place: bonn
-      c: Dowling talks with Adenauer, who says he wishes to discuss the summit, German assets, his trip to Japan and anti-West German propaganda during his visit to the United States. Dowling guesses he also wants to speak of the "parlous state" of the Western alliance.
-      n: '[FRUS 1958–60, IX, doc. 86](https://history.state.gov/historicaldocuments/frus1958-60v09/d86) n.1 (telegram 1716 from Bonn, Mar. 9, not read) Made public: FRUS 1958–60, IX (1993). To check: telegram 1716. See [[cal.1960-03-11.berlin-and-vienna]]. Names: Dowling, Adenauer. Check: whether this is the conversation the telegram of Mar. 11 dates Mar. 8.'
-      tags:
-      - name:dowling-walter-c
-      - name:adenauer-konrad
-- add:
-    entry:
       id: cal.1960-03-11.berlin-and-vienna
       when: Mar. 11
       date: '1960-03-11'
       thread: berlin-and-vienna
+      also:
+      - europe-and-the-alliance-federal-republic
       place: bonn
       c: 'Dowling reports Adenauer rigid on Berlin for the summit, unchanged since Geneva. German opinion has moved: all parties united on Berlin, a first in foreign policy; the Germans, taking unification as distant, see Berlin as the symbol of their frustration and any change in its status as for the worse, Brandt agreeing. He ties the stiffer mood to nationalism fed by the British press, Western criticism of antisemitic incidents and the outcry over German–Spanish military talks: why are Germans, fifteen years on, second-class members? The era of German dependence is ending; independence not guided to U.S. interest may be dangerous.'
-      n: '[FRUS 1958–60, IX, doc. 86](https://history.state.gov/historicaldocuments/frus1958-60v09/d86) (telegram from Bonn, noon; Secret; Eisenhower Library, Whitman File, International File) Made public: FRUS 1958–60, IX (1993). Names: Dowling, Adenauer, Brandt.'
+      n: '[FRUS 1958–60, IX, doc. 86](https://history.state.gov/historicaldocuments/frus1958-60v09/d86) (telegram 1743 from Bonn, noon; Secret; Eisenhower Library, Whitman File, International File). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-03-08.berlin-and-vienna-2]]. Names: Dowling, Adenauer, Brandt.'
       tags:
       - name:dowling-walter-c
       - name:adenauer-konrad
@@ -745,4 +965,30 @@ ops:
     id: cal.1960-03-10.cuba
     base: 0264d768
     set:
-      part_of: cal.1960-03-10.defense
+      part_of: cal.1960-03-10.transition-and-staff-nsc
+      n: '[FRUS 1958–60, VI, doc. 474](https://history.state.gov/historicaldocuments/frus1958-60v06/d474). [[w.fursenko-khrushchevs-cold-war]], 303; [[w.watson-into-the-missile-age]], 764 (the meeting; Dulles on Guantanamo; contingency plans ordered); [[w.sen-church-alleged-assassination-plots]], 93, 114 (the NSC''s meeting of Mar. 10, 1960, from its minutes: Eisenhower, "we might have another Black Hole of Calcutta in Cuba"; Burke, any plan for the removal of Cuban leaders "should be a package deal"; not the rest of C–E). See [[cal.1960-03-08.cuba]], [[cal.1960-03-10.transition-and-staff-nsc]]. Rubottom''s brief for the meeting: [[cal.1960-03-09.cuba-2]]. Names: Burke, Eisenhower.'
+- edit:
+    id: cal.1960-02-17.japan-and-korea-rhee-2
+    base: 882e13b0
+    kind: correct
+    settles:
+    - 'Check: the day and the place.'
+    set:
+      when: Feb. 15
+      date: '1960-02-15'
+      place: washington
+      c: Cho Pyong-ok, the Democratic Party's candidate for President, dies at Walter Reed Hospital, Washington, after surgery.
+      n: '[FRUS 1958–60, XVIII, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v18/d288) n.1 (telegram 575 to Seoul, Feb. 15, not read; Central Files 895B.41/2–1560); [FRUS 1958–60, XVIII, doc. 287](https://history.state.gov/historicaldocuments/frus1958-60v18/d287) n.1. Made public: FRUS 1958–60, XVIII (1994). The day and the place: FRUS 1958–60, XVIII, doc. 288 n.1 (Feb. 15, at Walter Reed, after surgery). To check: telegram 575 to Seoul, Feb. 15, 1960. See [[cal.1960-02-03.japan-and-korea-rhee]], [[cal.1960-01-22.japan-and-korea-rhee]]. Names: Cho Pyong-ok.'
+- follows:
+    id: cal.1960-02-17.japan-and-korea-rhee
+    remove:
+    - cal.1960-02-17.japan-and-korea-rhee-2
+    why: 'FRUS 1958–60, XVIII, doc. 288 n.1 dates Cho''s death Feb. 15; a link across two days is none.'
+- add-words:
+    id: cal.1960-03-06.south-asia
+    after: end
+    words: Daud also pleads, impassioned, for more U.S. aid.
+    text: '[FRUS 1958–60, XV, doc. 160](https://history.state.gov/historicaldocuments/frus1958-60v15/d160) (Byroade''s telegram of Mar. 8: "my last conversation with Daud", just after Khrushchev''s departure, when he left the aide-mémoire)'
+- check:
+    id: cal.1960-03-02.cuba
+    text: 'Check: Cresap, briefing the State–JCS meeting of Mar. 11, says the Chiefs submitted their plan on Mar. 1 ([FRUS 1958–60, VI, doc. 476](https://history.state.gov/historicaldocuments/frus1958-60v06/d476)).'
