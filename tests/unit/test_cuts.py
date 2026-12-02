@@ -277,3 +277,17 @@ def test_follows_basis_writes_the_order_sentence_once():
     assert addops.follows(e, {"basis": "a page"})[1]
     plain, err = addops.follows(e, {"add": ["cal.1961-01-01.a"]})
     assert err is None and plain["n"] == e["n"]
+
+
+def test_expand_from_the_record_cited_first():
+    """R8a (the owner, Nov. 30, 2026): a line rewritten fuller from the record its note cites first needs no sentence."""
+    from tools.bib import cuts
+    old = {"c": "Hare and Nkrumah talk briefly.",
+           "n": "[FRUS 1958–60, XIV, doc. 297](https://history.state.gov/historicaldocuments/frus1958-60v14/d297)."}
+    new = "Hare and Nkrumah, 40 minutes: Hare asks about the Volta dam; Nkrumah wants $100 million."
+    assert cuts.edit_problems(old, new, {"kind": "expand"}) == []
+    assert cuts.edit_problems(old, new, {"kind": "reword"})          # a number changes: refused as a reword
+    lost = {"kind": "expand", "set": {"n": "Names: Hare."}}
+    assert cuts.edit_problems(old, new, lost)                         # the record cited first must stay
+    bare = {"c": old["c"], "n": "Names: Hare."}
+    assert cuts.edit_problems(bare, new, {"kind": "expand"})          # no record to expand from

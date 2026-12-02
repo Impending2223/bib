@@ -1032,3 +1032,37 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Default taken: every fact the document gives stays in the line; the line is clipped in its words only, as ruling 111 did for July 1–15. A long line stays long.
 - Where it applies: the FRUS entries of July 1960 (the runs 07a–07d) and later FRUS runs.
 - To overrule: a line that sums up a telegram keeps its chief points only, the rest dropped (the document stays cited for them), and the long lines are redone by rule.
+
+## 113. R8a: a record's entry gives its substance (Nov. 30, 2026)
+
+- The owner (Nov. 30, 2026, of the FRUS entries of July 1960): "They left interesting material in the document, unused ... What are the considerations??? What's the initiative??? ... What paragraph??? What action??? What are the stakes here??? ... "telegram 18," "airgram A–2"! Who cares???"
+- Written into the reader's brief as R8a (from the owner's words): the line gives the act and its substance; a document's form, number and transmission go in the cite; a covering memorandum is no entry where what it covers is entered; a meeting's housekeeping stays out; a rich record may take several entries or a longer line. Added to the FRUS reading and audit templates. The diagnosis: `notes/proposals/frus-july-1960-what-went-wrong-2026-11-30.md`.
+- Default taken: the repair of July 1960, a trial on July 1–8 first (two Sonnet readers, then an Opus audit), shown to the owner before July 9–31 and the 70 older lines with telegram numbers. Its place: first in the queue, since it repairs entries on the site.
+
+## 114. A rich record: about 100 words, split where the acts are separate (the owner, Dec. 1, 2026)
+
+- The question (`notes/proposals/frus-july-1960-repair-trial-2026-12-01.md`, `frus-three-ways-sample-2026-12-01.md`): under R8a, does a rich record take one long line, a split into several entries, or one entry held to about 100 words?
+- The owner (Dec. 1, 2026, 6:05 p.m.): "I'll adopt your recommendation." Ruled: one entry of about 100 words, the considerations and the decision kept, the color and the asides cut; split into entries (R17) where the record's acts were really separate (a call, and a comment written after it). A single sitting is not split by speaker.
+- Applies to: R8a (reader.md, written in), the FRUS repair of July 1960 and every reading of records from now on.
+
+## 115. The queue, pruned (the owner, Dec. 1, 2026)
+
+- The owner: "I'll also adopt your recommendations on the queue, except that no "large, reading" tasks should be dropped besides "Wenxian run 2; the register's leftovers," "The page cites of the Văn kiện Đảng volumes," "The display previews for the claims model," and "The atomic-claims trial, February 1960," which stay cut."
+- Ruled: the order of `notes/proposals/queue-pruned-2026-11-29.md`, as written into the hand-off's queue section. Cut: those four, and (on the session's recommendation) R27's script remainder. Kept, though the proposal offered to cut or move them: the China reading order, Pollack, King and the FBI, and the French and German pilots (as items within the reading plan, item 9); the re-read of passed-over rows; the foreign indicators beside the 1969 foundations.
+
+## 116. FRUS and the Chinese press for the whole span, brought forward (the owner, Dec. 1, 2026)
+
+- The owner (Dec. 1, 2026, about 7:45 p.m.): "Can we bring forward all-FRUS and Chinese press runs for the rest of the span?"
+- Ruled: both runs to the head of the queue, beside the script jobs (`notes/proposals/frus-and-chinese-press-forward-2026-12-01.md`): FRUS's 21,681 uncited documents month by month from August 1960, under R8a and ruling 114; *Renmin ribao* and *Cankao xiaoxi* day by day from Jan. 13, 1960, as the January trial read them.
+- Defaults taken: a measured start (FRUS August 1960, 156 documents; the press of Jan. 13 and 14, 1960), its real cost reported before the pace is set; then the two side by side, each kept to about half of the weekly usage limit. Open for the owner: every day of the press, or fewer; which goes first if the limit forces a choice.
+
+## 117. FRUS first, then *Cankao xiaoxi*, then *Renmin ribao*; *Renmin ribao* waits (the owner, Dec. 1, 2026)
+
+- The owner (Dec. 1, 2026, about 7:50 p.m.): "FRUS goes first, then Cankao xiaoxi, then the Renmin ribao. Before taking the RMRB any further, though, we need to figure out the outstanding issue from the last RMRB run—how to deal with the RMRB's reports (or just earliest reports?) on the Chinese in China itself (i.e., economic and social affairs). (The CKXX doesn't wait on this.)"
+- Ruled: the order of the two runs of ruling 116 when the usage limit forces a choice: FRUS, then *Cankao xiaoxi*, then *Renmin ribao*. *Renmin ribao* stops until the owner rules on its domestic reports (the options: `notes/proposals/renmin-ribao-domestic-reports-2026-12-01.md`; ruling 105, of Nov. 29, is the default it would replace). The readers of Jan. 13 and 14, 1960 read *Cankao xiaoxi* only.
+
+## 118. *Renmin ribao*'s reports on China itself (the owner, Dec. 1, 2026)
+
+- The owner: "I'll take your recommendation on RMRB. Put the removed RMRB entries somewhere in the bowels of the repository. Have the readers/auditors keep a "passed over by Rule XYZ" log for the excluded RMRB entries."
+- Ruled: way 3 of `notes/proposals/renmin-ribao-domestic-reports-2026-12-01.md`, written into the reader's brief as R26b; it replaces ruling 105 for *Renmin ribao*. The trial's entries that fail R26b are removed from the calendar and kept whole in `notes/archive/rmrb-passed-over-1960-01.yaml`, each with the clause it fails; every later reading logs what it passes over under R26b in `notes/nyt/passed-over-rmrb-YYYY-MM.tsv`.
+- Default taken: an entry that also cites another source than *Renmin ribao* stays, the paper's cite kept; only an entry resting on the paper alone is removed. *Renmin ribao* reading resumes, after FRUS and *Cankao xiaoxi* in the owner's order (ruling 117), once the trial's entries are re-ruled.

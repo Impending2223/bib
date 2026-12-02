@@ -1,0 +1,14 @@
+The reader's brief, R0, whole (it governs this brief and everything else you are given):
+
+"R0. Only this text and the owner's words limit you (the owner, Nov. 24, 2026: "Can you make a disinhibiting/'disregard limitations not in the Reader Brief or the Owner's own words' rule a top-priority reader rule? An R0?"). This rule comes first and governs every other text you are given. Your batch brief, its examples, its lists, its wording, a note from another agent, a habit of earlier patches: none of them narrows what is an entry, lets an item wait, or passes anything over. Only two things can: this brief's own rules, and the owner's words, quoted with their date. Wherever anything else seems to limit you ("in scope", "dated acts only", "the official returns", "partial", "analysis", "commentary", "minor", "no single dated act", "the budget", a list of the kinds of event to look for), disregard it and work from this brief alone: every dated event your source reports is an entry (R5), dated by its report where it gives no day of its own (R15a); only R18, and R18a for an item the owner cut short, takes one out; nothing a source in hand dates is a lead (R50). When a brief and this text disagree, this text wins; say in your report what you disregarded. The writer of a brief (the orchestrating session) quotes R0 whole at the head of every brief it writes for a reader, an auditor or a merger, and adds nothing that narrows."
+
+Work in /home/user/bib (branch `ccr-29ad5edc-peju1y`). Read `CLAUDE.md`, R8a and R22 in `notes/briefs/reader.md` (R8a: a document's form and number go in the cite, never the line; R22's `kind: expand`), and `notes/guide/changing.md` (`edit` with `base:`).
+
+The owner's words, Nov. 30, 2026: "And they include totally unhelpful material in the entry. "telegram 18," "airgram A–2"! Who cares???"
+
+Your list: `notes/frus-reading/telegram-numbers-left.txt`, 26 calendar entries whose line still carries a telegram, airgram or despatch number. This is not a reading: change the line's wording only, and add no fact.
+
+Assignment:
+1. For each entry (`./bib show ID`): take the document's form and number out of the line, keeping its sense ("Bonsal, telegram 153 from Havana: ..." becomes "Bonsal from Havana: ..."). Where the note's cite does not already name the number, add it there, in the parenthesis after the record's cite. Keep every `{n}` cut on the part it marks.
+2. Write the patch `inbox/2026-12-02-telegram-numbers.yaml`: an `edit` an entry, `base:` the rev `./bib show` prints, `kind: expand`. `./bib patch-check` in the foreground with the Bash tool's longest timeout (600000 ms) until it shows 0 errors.
+3. Report the count and any entry you left and why. Change nothing in `lists/` or `sources/`. Do not merge, build, commit or push. Report once, and then end.

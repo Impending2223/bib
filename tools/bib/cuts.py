@@ -35,8 +35,10 @@ STYLE
     source is made to support them, and two readers adding to one entry do not conflict.
 11. R22 from the difference (edit_problems; patch-check): an `edit` that only adds sentences or clauses states
     nothing. One that changes or removes words already in the line states `kind: reword` (no number, no date and no
-    tagged person's name changes) or `kind: correct` (the same edit adds to the note the sentence that names the
-    settling record). The comparison is unit by unit: a sentence or clause found word for word in the new line is
+    tagged person's name changes), `kind: correct` (the same edit adds to the note the sentence that names the
+    settling record), or `kind: expand` (R8a: the line rewritten fuller from the record the note cites first, which
+    stays in the note; numbers, dates and names may change, and no sentence is added: the owner, Nov. 30, 2026, of
+    the FRUS entries of July 1960, "What are the considerations???"). The comparison is unit by unit: a sentence or clause found word for word in the new line is
     unchanged.
 12. A map's hash (`src.c`) is renewed when an edit changes the line and the map names its parts by number, all of them
     still in the line (renew; merge.op_edit; tools/claims/renew_hash.py for maps left stale before Nov. 25, 2026).
@@ -394,9 +396,20 @@ def edit_problems(old, new_line, body, names=()):
     if not was:
         return []                                         # only new words: an addition (R33a), free
     kind = body.get("kind")
-    if kind not in ("reword", "correct"):
-        return ["the edit changes words already in the line: state kind: reword (the same facts in other words) or "
-                "kind: correct (a record settles it; R22). New words alone need neither: add them with add-words"]
+    if kind not in ("reword", "correct", "expand"):
+        return ["the edit changes words already in the line: state kind: reword (the same facts in other words), "
+                "kind: correct (a record settles it; R22) or kind: expand (the line rewritten fuller from the record "
+                "its note cites first; R8a). New words alone need neither: add them with add-words"]
+    if kind == "expand":                                  # R8a: the record cited first is the settling record
+        n_old = old.get("n") or ""
+        n_new = (body.get("set") or {}).get("n")
+        first = re.search(r"\[[^\]]+\]\(https?://[^)\s]+\)|\[\[w\.[^\]]+\]\]", n_old)
+        if not first:
+            return ["kind: expand: the note cites no record to expand from (a linked record or a card first); "
+                    "use kind: correct (R22)"]
+        if isinstance(n_new, str) and first.group(0) not in n_new:
+            return [f"kind: expand: the note's first record ({first.group(0)[:60]}) must stay in the note (R8a)"]
+        return []
     if kind == "reword":
         a, b = _facts(was, names), _facts(now, names)
         if a != b:

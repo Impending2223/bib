@@ -1643,6 +1643,11 @@ Default each calendar page to its range. Could we have a span filter, with two t
 
 **Nov. 28, 2026, 11:37 p.m. PT.** "More generally, are all these units going to be on **all* the "Europe and the alliance" items? I've never been a fan of "Europe and the alliance" as originally implemented, and this seems to point up how inappropriate it is as a thread for merely "European" entries, rather than true "European Alliance" entries. I'd be wary of doing the same for Comecon, either. They're just regional groupings, not "matters that concern all member nations.""
 
+**Nov. 29, 2026, 1:19 a.m. PT.** "R27 readers? I thought we stopped those."
+
+**Nov. 29, 2026, 1:21 a.m. PT.** "Can we actually prune the queue?"
+
+**Nov. 30, 2026, 3:29 p.m. PT (Monday; in the weekday pause; answered "Queued.").** "Claude, I got separate sessions to write additions, first, from Chinese periodical sources for the first week of January 1960 in the calendar, and second, from uncited FRUS items for July 1960, in two separate sessions. The Chinese-sources pass did well, but the FRUS passes did not. I don't know what they were missing, but the FRUS sessions made misjudgments on reading and writing for the calendar even after a second, "style" pass. They left interesting material in the document, unused. There's a meeting with Nkrumah where they give a single, nianpu-pro-forma line for a rich source. That sort of thing happens again and again: "Herter writes Gates on the foreign policy considerations bearing on the defense posture." "Herter has mentioned to Eisenhower that the Policy Planning staff is at work on a new political initiative." What are the considerations??? What's the initiative??? But then they fill the entries with totally vacuous material: "the handling of applications and the repayments to be studied further; no DLF officer at the Bank's meetings. The DLF paper on Latin America (Appendix B) accepted for Latin America, to apply elsewhere where it fits (Anderson). The Deputies to keep meeting." "The NSC Executive Secretary to the Council, memorandum on paragraph 13 of NSC 5906/1, on chemical and biological weapons, with a draft NSC action for the members' vote." What paragraph??? What action??? What are the stakes here??? And they include totally unhelpful material in the entry. "telegram 18," "airgram A–2"! Who cares??? Claude. Do you know what the hell happened here?"
 **Nov. 29, 2026, 1:39 p.m. PT.** "An exception for this batch. Include events from January 1, 1960 on" (of the Chinese press readings, *Renmin Ribao* and *Cankao Xiaoxi*, Jan. 6–12, 1960).
 
 **Nov. 29, 2026, about 3:30 p.m. PT.** "New threads for Thailand and Malaya. North Korea is part of the Korea thread. If we don't have a Korea thread, make one." (of the Chinese press readings, Jan. 6–12, 1960; a Jan. 9 reader had filed Thai and Malayan items under Singapore and asked for threads.)
@@ -1650,3 +1655,19 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Nov. 29, 2026, evening.** "Create new threads for Burma and the Philippines." (on the Jan. 10 audit's proposal; their items had been filed under South Asia.)
 
 **Nov. 29, 2026, evening.** "Enter the omitted poem and the play. (We take a more permissive approach to the art and culture of the socialist states than we do for rest of the world.) I approve the other defaults. PR and merge." (of owner-rulings 103–107: the poem was Wang Kunlun's on the play *Kumu feng chun*, *Renmin ribao*, Jan. 8, 1960, p. 8.)
+
+**Dec. 1, 2026, 6:03 p.m. PT.** "Give me a sample comparison of the three." (the three ways to go on with the FRUS repair: one long line; split; compress to about 100 words)
+
+**Dec. 1, 2026, 6:05 p.m. PT.** "I'll adopt your recommendation." (of the three ways for a rich FRUS record: way 3, one entry of about 100 words, with way 2, a split, where the acts were really separate)
+
+**Dec. 1, 2026, 6:11 p.m. PT.** "I'll also adopt your recommendations on the queue, except that no "large, reading" tasks should be dropped besides "Wenxian run 2; the register's leftovers," "The page cites of the Văn kiện Đảng volumes," "The display previews for the claims model," and "The atomic-claims trial, February 1960," which stay cut."
+
+**Dec. 1, 2026, 6:32 p.m. PT.** "Assign an agent to do an inventory of everything added to the drive since last we spoke. Then have it, or another agent, sort the new entries into the queued and proposed batches. (This isn't what I understand to be a reading job, so it doesn't take a Sonnet reader and Opus audit unless you think it worthwhile. (It might be worthwhile!))"
+
+**Dec. 1, 2026, 7:43 p.m. PT.** "Can we bring forward all-FRUS and Chinese press runs for the rest of the span?"
+
+**Dec. 1, 2026, 7:50 p.m. PT.** "FRUS goes first, then Cankao xiaoxi, then the Renmin ribao. Before taking the RMRB any further, though, we need to figure out the outstanding issue from the last RMRB run—how to deal with the RMRB's reports (or just earliest reports?) on the Chinese in China itself (i.e., economic and social affairs). (The CKXX doesn't wait on this.)"
+
+**Dec. 1, 2026, 8:04 p.m. PT.** "I'll take your recommendation on RMRB. Put the removed RMRB entries somewhere in the bowls [the owner's correction, the next message: "bowels"] of the repository. Have the readers/auditors keep a "passed over by Rule XYZ" log for the excluded RMRB entries."
+
+**Dec. 1, 2026, 8:05 p.m. PT.** "no no correct my slip" (of "bowls" in the message before, for "bowels": quoted corrected from now on)
