@@ -632,3 +632,4 @@ Batch 7 (already in):
 - Tue. Dec. 1, 8:28 p.m.: PR #250 merged to main (the July FRUS repair, document numbers, CKXX Jan. 13, the Drive cards); deploy to verify.
 - Tue. Dec. 1, 8:33 p.m.: CKXX Jan. 14 audited (343,201 tokens: 7 new entries, Francis Case not Clifford, Newsweek re-dated, the Figaro article out of the span, a Cambodia thread, ruling 119) and merged; the register given cambodia: [kh].
 - Tue. Dec. 1, 8:36 p.m.: the RMRB trial's re-ruling audited (295,662 tokens: 24 restored, 6 more removed) and merged: 118 entries out of the calendar, archived and logged; counties kept as levels of government (ruling 120, a default); check 0 errors.
+- Tue. Dec. 1, 8:40 p.m.: FRUS Aug. 1960 list 5 read (364,612 tokens: 54 new entries, lines near 100 words); list 6 reader and an audit of lists 3 and 5 launched. Running: list 4 reader, list 6 reader, audits of 1–2 and 3–5.
