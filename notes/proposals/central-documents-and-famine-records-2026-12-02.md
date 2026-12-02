@@ -25,3 +25,13 @@ I take "the CC records" to be the Central Committee's documents (the 中发 seri
 ## Defaults taken
 
 Recorded as ruling 123 in `notes/owner-rulings.md`: both are brought forward to run beside FRUS; the sample months run once the catalogue reports; under the limit, the order is as above, which puts both ahead of *Cankao xiaoxi*. This changes ruling 122, which had put the famine records beside *Renmin ribao*. To overrule: keep your order of Dec. 1 (FRUS, *Cankao xiaoxi*, *Renmin ribao*) and put these after it, or put either where you choose.
+
+## Corrected, Dec. 1, 2026, late evening
+
+The owner: "I wasn't thinking of the famine records, actually. I had a vague recollection of an early (internal-circulation?) (pre-1989?) compilation of agricultural (policy?) documents?"
+
+- That compilation is *Nongye jitihua zhongyao wenjian huibian* 农业集体化重要文件汇编, made by the State Agricultural Commission's office and printed by the Central Party School press in 1981 for circulation inside the Party only. It has two volumes, 1949–57 and 1958–81. Both are on the Drive. Only the second falls in the span.
+- The calendar already has a card for it. It is cited, or named behind "To check:", in about 30 entries, but it has never been read through.
+- It is now brought forward: a Sonnet reader is reading its documents of 1960–69 tonight, and an Opus audit will follow.
+- The famine database goes back to where ruling 122 put it: read beside *Renmin ribao* for 1960–62.
+- "The CC records" I still read as the Center's documents. The catalogue found one more internal compilation that may be what you have in mind: *Zhonggong dangshi jiaoxue cankao ziliao* 中共党史教学参考资料, the National Defense University's teaching materials (1986–88). We have a card for its 24 volumes; the archive also holds volumes 25–27, on the Cultural Revolution, with about 480 documents of 1966–69.
