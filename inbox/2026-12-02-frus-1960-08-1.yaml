@@ -1,4 +1,4 @@
-patch: frus-1960-08-1
+patch: 2026-12-02-frus-1960-08-1
 by: Sonnet reader (FRUS survey, documents of Aug. 1–4, 1960)
 ops:
 - add:
@@ -17,7 +17,7 @@ ops:
       - cuba
       - africa
       c: 'NSC, 454th meeting, Newport, 2:30 p.m., Eisenhower attending. Items: U.S. force commitments to NATO; grant military assistance to five allies; U.S. policy toward the Congo, with Timberlake; Dulles''s briefing on Cuba, the Congo and southern Africa. Eisenhower leaves during the Congo item.'
-      n: '[FRUS 1958–60, XIV, doc. 156](https://history.state.gov/historicaldocuments/frus1958-60v14/d156) (item 3; "2:30 p.m."; the Memorandum of Discussion, drafted by Boggs Aug. 4); [FRUS 1958–60, VII, pt. 1, doc. 261](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d261) (item 1; NSC Action No. 2274, approved Aug. 12); [FRUS 1958–60, IV, doc. 261](https://history.state.gov/historicaldocuments/frus1958-60v04/d261) (item 2; NSC Action No. 2275); [FRUS 1958–60, VI, doc. 569](https://history.state.gov/historicaldocuments/frus1958-60v06/d569) (the briefing; NSC Action No. 2277). Gray says early in item 2 that Eisenhower must leave at 4:15; the Congo minutes have him leave during item 3. Eisenhower''s approval of Actions 2274 and 2276: [[cal.1960-08-12.transition-and-staff-nsc]]. Names: Eisenhower, Gray.'
+      n: '[FRUS 1958–60, XIV, doc. 156](https://history.state.gov/historicaldocuments/frus1958-60v14/d156) (item 3; "2:30 p.m."; the Memorandum of Discussion, drafted by Boggs Aug. 4); [FRUS 1958–60, VII, pt. 1, doc. 261](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d261) (item 1; NSC Action No. 2274, approved Aug. 12); [FRUS 1958–60, IV, doc. 261](https://history.state.gov/historicaldocuments/frus1958-60v04/d261) (item 2; NSC Action No. 2275); [FRUS 1958–60, VI, doc. 569](https://history.state.gov/historicaldocuments/frus1958-60v06/d569) (the briefing; NSC Action No. 2277). Gray notes during item 2 that Eisenhower must leave at 4:15; the Congo minutes have him leave during item 3. Eisenhower''s approval of Actions 2274 and 2276: [[cal.1960-08-12.transition-and-staff-nsc]]. Names: Eisenhower, Gray.'
       tags:
       - name:eisenhower-dwight-d
       - name:gray-gordon
@@ -300,6 +300,10 @@ ops:
       date: '1960-07-31'
       time_band: morning
       time_zone: Asia/Jakarta
+      time_range:
+      - 1960-07-30T22:30Z
+      - 1960-07-31T04:30Z
+      range_basis: record
       place: jakarta
       thread: indonesia
       c: 'Jones, the Ambassador, on a half-hour courtesy call on Sukarno, Sunday morning: the American people show greater interest in and understanding of Indonesia''s problems; whatever the result of the U.S. election, there will be no fundamental change in U.S. policy toward Asia in general or Indonesia in particular.'
@@ -313,12 +317,14 @@ ops:
       date: '1960-08-01'
       time_band: morning
       time_zone: Asia/Jakarta
+      time_range:
+      - 1960-07-31T22:30Z
+      - 1960-08-01T04:30Z
+      range_basis: record
       place: jakarta
       thread: indonesia
-      follows:
-      - cal.1960-07-31.indonesia
       c: Jones, the Ambassador, calls on Subandrio. The Foreign Minister predicts a more acute phase of confrontation between the Communist party and the government within months; the army's arrests and questioning of party leaders had Sukarno's specific approval. The party is split between lip service to Sukarno and open opposition, and the second school prevailed in its statement attacking the government. Sukarno, a Marxist but no Communist, is nearly convinced that Eisenhower's not visiting Indonesia, the Karel Doorman's voyage, attacks in U.S. publications and Burke's Hollandia statement are one package tied to a coup. Jones denies each; Subandrio thinks Sukarno's wish for a serious talk before Aug. 17 may be about West Irian, where the Doorman's move has made demands for action nearly irresistible.
-      n: '[FRUS 1958–60, XVII, doc. 270](https://history.state.gov/historicaldocuments/frus1958-60v17/d270) (Embassy telegram 287, Aug. 1, 6 p.m., Djakarta; "this morning"). The order: after [[cal.1960-07-31.indonesia]]. Check: whether this call and the one on Shell ([[cal.1960-08-01.indonesia-2]]) are one. Names: Subandrio, Sukarno, Eisenhower, Jones, Burke.'
+      n: '[FRUS 1958–60, XVII, doc. 270](https://history.state.gov/historicaldocuments/frus1958-60v17/d270) (Embassy telegram 287, Aug. 1, 6 p.m., Djakarta; "this morning"). Check: whether this call and the one on Shell ([[cal.1960-08-01.indonesia-2]]) are one. Names: Subandrio, Sukarno, Eisenhower, Jones, Burke.'
       tags:
       - name:subandrio
       - name:sukarno
@@ -330,6 +336,10 @@ ops:
       date: '1960-08-01'
       time_band: morning
       time_zone: Asia/Jakarta
+      time_range:
+      - 1960-07-31T22:30Z
+      - 1960-08-01T04:30Z
+      range_basis: record
       place: jakarta
       thread: indonesia
       also:
@@ -357,10 +367,8 @@ ops:
       date: '1960-08-15'
       place: jakarta
       thread: indonesia
-      follows:
-      - cal.1960-08-10.indonesia
       c: 'Jones to the Department: the U.S.–British position on the Shell question has been made amply clear to the Indonesians; the army, which has gone to bat vigorously, is the strongest ally, and further U.S. pressure would be resented as interference and could draw Sukarno''s "I''ll show ''em" response.'
-      n: '[FRUS 1958–60, XVII, doc. 271](https://history.state.gov/historicaldocuments/frus1958-60v17/d271) n.3 (Embassy telegram 418, Aug. 15; Central Files, 898.2553/8–160). To check: that telegram. The order: after [[cal.1960-08-10.indonesia]]. See [[cal.1960-08-01.indonesia-2]]. Names: Sukarno, Jones.'
+      n: '[FRUS 1958–60, XVII, doc. 271](https://history.state.gov/historicaldocuments/frus1958-60v17/d271) n.3 (Embassy telegram 418, Aug. 15; Central Files, 898.2553/8–160). To check: that telegram. See [[cal.1960-08-01.indonesia-2]]. Names: Sukarno, Jones.'
       tags:
       - name:sukarno
 - add:
@@ -393,10 +401,8 @@ ops:
       thread: congo
       also:
       - africa
-      follows:
-      - cal.1960-08-02.congo-3
       c: Accra reports Eisenhower's message delivered to Nkrumah, who agrees to receive Timberlake, says he shares the views it states and will so inform Lumumba.
-      n: '[FRUS 1958–60, XIV, doc. 159](https://history.state.gov/historicaldocuments/frus1958-60v14/d159) n.1 (Accra telegram 164, Aug. 3; Central Files, 770G.00/8–360). To check: that telegram. The order: after [[cal.1960-08-02.congo-3]], the reply. Names: Nkrumah, Eisenhower, Timberlake, Lumumba.'
+      n: '[FRUS 1958–60, XIV, doc. 159](https://history.state.gov/historicaldocuments/frus1958-60v14/d159) n.1 (Accra telegram 164, Aug. 3; Central Files, 770G.00/8–360). To check: that telegram. Names: Nkrumah, Eisenhower, Timberlake, Lumumba.'
       tags:
       - name:nkrumah-kwame
       - name:eisenhower-dwight-d
@@ -458,6 +464,10 @@ ops:
       date: '1960-08-02'
       time_band: evening
       time_zone: America/New_York
+      time_range:
+      - 1960-08-02T23:00Z
+      - 1960-08-03T02:00Z
+      range_basis: record
       place: washington
       thread: congo
       also:
@@ -477,14 +487,16 @@ ops:
       date: '1960-08-04'
       time_band: morning
       time_zone: Europe/Brussels
+      time_range:
+      - 1960-08-04T05:00Z
+      - 1960-08-04T11:00Z
+      range_basis: record
       place: brussels
       thread: congo
       also:
       - europe-and-the-alliance
-      follows:
-      - cal.1960-08-02.congo-4
       c: Burden puts the U.S. position to Wigny, by the talking paper; Wigny takes no issue with any of its points.
-      n: '[FRUS 1958–60, XIV, doc. 160](https://history.state.gov/historicaldocuments/frus1958-60v14/d160) n.7 (Brussels telegrams 394 and 395, Aug. 4; Central Files, 770G.00/8–460). To check: those telegrams. The order: after [[cal.1960-08-02.congo-4]]. See [[cal.1960-08-02.congo-4]]. Names: Burden, Wigny.'
+      n: '[FRUS 1958–60, XIV, doc. 160](https://history.state.gov/historicaldocuments/frus1958-60v14/d160) n.7 (Brussels telegrams 394 and 395, Aug. 4; Central Files, 770G.00/8–460). To check: those telegrams. See [[cal.1960-08-02.congo-4]]. Names: Burden, Wigny.'
       tags:
       - name:burden-william-a-m
       - name:wigny-pierre
@@ -651,8 +663,6 @@ ops:
       thread: berlin-and-vienna
       also:
       - europe-and-the-alliance-federal-republic
-      follows:
-      - cal.1960-07-27.berlin-and-vienna
       c: Lebel, of the French Embassy, tells White the French support the British formula on the Bundestag meeting in Berlin; he has no information whether Adenauer and de Gaulle discussed it at Rambouillet.
       n: '[FRUS 1958–60, IX, doc. 204](https://history.state.gov/historicaldocuments/frus1958-60v09/d204) n.1 and n.3 (Central Files, 762.00/8–160). See [[cal.1960-07-27.berlin-and-vienna]]. Names: White, Adenauer, de Gaulle, Lebel.'
       tags:
@@ -668,8 +678,6 @@ ops:
       thread: berlin-and-vienna
       also:
       - europe-and-the-alliance-federal-republic
-      follows:
-      - cal.1960-08-01.berlin-and-vienna
       c: 'White, Acting Assistant Secretary for European Affairs, to Herter: the British formula does not face the basic issue and would seem a retreat before Soviet threats. He proposes the three Powers say that a Berlin meeting is for the Germans to decide; that holding it would not be incompatible with Berlin''s status or call for Allied intervention; and that the Occupying Powers would keep public order for it; falling back on the first point alone. If the British and French refuse, differing advice may do less harm; Adenauer is disposed against a Berlin meeting, Brandt''s Berliners for it. The Germans, French and British probably overrate the U.S.''s incapacity in an election year. Herter initials approval.'
       n: '[FRUS 1958–60, IX, doc. 204](https://history.state.gov/historicaldocuments/frus1958-60v09/d204) (memorandum, drafted by Hillenbrand; Herter''s approval, n.4). Names: White, Herter, Adenauer, Brandt, de Gaulle.'
       tags:
@@ -687,8 +695,6 @@ ops:
       thread: berlin-and-vienna
       also:
       - europe-and-the-alliance-federal-republic
-      follows:
-      - cal.1960-08-02.berlin-and-vienna
       c: State tells the British and French Embassies that the British formula does not face up to the basic issue on the Bundestag meeting in Berlin; the Embassy at Bonn is told to inform the British and French there.
       n: '[FRUS 1958–60, IX, doc. 204](https://history.state.gov/historicaldocuments/frus1958-60v09/d204) n.4 (telegram 297 to Bonn, Aug. 11; Central Files, 762A.00/8–1160). To check: that telegram. See [[cal.1960-08-02.berlin-and-vienna]].'
 - add:
@@ -714,10 +720,8 @@ ops:
       date: '1960-08-04'
       place: washington
       thread: berlin-and-vienna
-      follows:
-      - cal.1960-08-02.berlin-and-vienna-2
       c: Herter approves Bohlen's proposals on the Powers case and Berlin and charges Merchant with setting up a committee to re-examine the Berlin contingency plans; Calhoun suggests the interdepartmental committee as the vehicle.
-      n: '[FRUS 1958–60, IX, doc. 205](https://history.state.gov/historicaldocuments/frus1958-60v09/d205) (the source note: Calhoun to Merchant, Aug. 4). The order: after [[cal.1960-08-02.berlin-and-vienna-2]]. See [[cal.1960-08-02.berlin-and-vienna-2]]. Names: Herter, Merchant, Bohlen, Calhoun.'
+      n: '[FRUS 1958–60, IX, doc. 205](https://history.state.gov/historicaldocuments/frus1958-60v09/d205) (the source note: Calhoun to Merchant, Aug. 4). See [[cal.1960-08-02.berlin-and-vienna-2]]. Names: Herter, Merchant, Bohlen, Calhoun.'
       tags:
       - name:herter-christian-a
       - name:merchant-livingston-t
@@ -749,10 +753,8 @@ ops:
       thread: europe-and-the-alliance-france
       also:
       - europe-and-the-alliance-britain
-      follows:
-      - cal.1960-07-28.europe-and-the-alliance-france
       c: 'Eisenhower to de Gaulle, replying to his letter of June 10 on tripartite consultation: agreed on the political method; representatives are to plan the next tripartite Foreign Ministers'' meeting, normally at New York in early fall, earlier if an emergency arises, with occasional meetings at the highest level. On strategy, tripartite military talks in Washington, mainly outside the NATO area, with no formal combined staff planning; a high-ranking U.S. officer, not the Standing Group representative, for de Gaulle''s senior officer in Washington, acting in a national capacity. The soundest base for European military cooperation is a viable NATO. Macmillan has been told.'
-      n: '[FRUS 1958–60, VII, pt. 2, doc. 190](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d190) (letter, Newport; transmitted in telegram 482 to Paris, Aug. 2; Central Files, 396.1/8–260). The order: after [[cal.1960-07-28.europe-and-the-alliance-france]]. See [[cal.1960-07-28.europe-and-the-alliance-france]]. Names: Eisenhower, de Gaulle, Macmillan.'
+      n: '[FRUS 1958–60, VII, pt. 2, doc. 190](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d190) (letter, Newport; transmitted in telegram 482 to Paris, Aug. 2; Central Files, 396.1/8–260). See [[cal.1960-07-28.europe-and-the-alliance-france]]. Names: Eisenhower, de Gaulle, Macmillan.'
       tags:
       - name:eisenhower-dwight-d
       - name:de-gaulle-charles
@@ -778,10 +780,8 @@ ops:
       date: '1960-08-04'
       place: london
       thread: europe-and-the-alliance-britain
-      follows:
-      - cal.1960-08-01.europe-and-the-alliance-britain
       c: 'Macmillan to Eisenhower: thanks him for his letter of Aug. 1 and his comments, which he has built into the final version of his letter to de Gaulle of the same day, a copy enclosed.'
-      n: '[FRUS 1958–60, VII, pt. 2, doc. 190](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d190) n.4. The order: after [[cal.1960-08-01.europe-and-the-alliance-britain]]. See [[cal.1960-08-01.europe-and-the-alliance-britain]]. Names: Macmillan, Eisenhower, de Gaulle.'
+      n: '[FRUS 1958–60, VII, pt. 2, doc. 190](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d190) n.4. See [[cal.1960-08-01.europe-and-the-alliance-britain]]. Names: Macmillan, Eisenhower, de Gaulle.'
       tags:
       - name:macmillan-harold
       - name:eisenhower-dwight-d
@@ -873,10 +873,8 @@ ops:
       date: '1960-08-04'
       place: warsaw
       thread: comecon
-      follows:
-      - cal.1960-07-06.comecon-2
       c: 'The Embassy at Warsaw (Beam), on Poland''s summer: post-summit tension makes the regime wary of Western contacts while keeping up business as usual; after Bucharest, Gomułka at Katowice and Rapacki, who ranks "constructive co-existence" third, harden the line toward the West, though Poland stays closer to Moscow than Peking on coexistence and fears a sharpening of the Berlin conflict by year''s end. At home, deflation has brought discipline and output gains, but also stocks, some unemployment, falling living standards and brief first-quarter strikes. The 1961–65 plans raise heavy industry and investment and cut housing; church and state still tug; the Central Committee debates dogmatic planners against pragmatists.'
-      n: '[FRUS 1958–60, X, pt. 2, doc. 106](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d106) (airgram G–38, Aug. 4; drafted by Beam and Stull). The order: after [[cal.1960-07-06.comecon-2]]. Names: Beam, Khrushchev, Gomułka, Rapacki.'
+      n: '[FRUS 1958–60, X, pt. 2, doc. 106](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d106) (airgram G–38, Aug. 4; drafted by Beam and Stull). Names: Beam, Khrushchev, Gomułka, Rapacki.'
       tags:
       - name:beam-jacob-d
       - name:khrushchev-nikita-s
