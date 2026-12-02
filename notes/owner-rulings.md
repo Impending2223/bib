@@ -1072,3 +1072,10 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The question (the reader of *Cankao xiaoxi*, Jan. 14, 1960): Sihanouk's article on Yugoslavia, filed under Yugoslavia for want of a Cambodia thread.
 - Default taken (its audit, on R2 and the precedent of Canada, Mongolia and Singapore): a thread for Cambodia, `cal.thread.cambodia`, after Burma; the article filed there with Yugoslavia in `also`; the thread given its nation in the register (`sources/polities.yaml`, `cambodia: [kh]`). No existing entry moves now: about 400 entries tagged as Cambodian stay in their threads until the regional threads' re-filing (queue item 5a) takes them up.
 - To overrule: say so, and the one entry goes back to Yugoslavia.
+
+## 120. R26b: counties, small cities, big enterprises (Dec. 1, 2026; defaults)
+
+- The questions (the audit of the trial's re-ruling, `notes/nyt/rmrb-r26b-1960-01-audit.md`): does R26b(g), "one workshop, one worker or one commune", take out a county's, a small city's or a prefecture's report, which R26b(a) does not name? And a big enterprise's (Anshan, Baotou, Karamay)?
+- Defaults taken (the audit's): a county, a small city or a prefecture is a level of government, not a unit of work, so (g) does not take its report out; it stays. A big enterprise is one workplace, so its records go under (g) unless a clause keeps them (a national first, the paper's own voice, a sign of strain). Anshan's first joint contest week stays as a first of its kind.
+- The result: 118 of the trial's 370 domestic entries removed (113 under (g), 5 under (h)), archived whole in `notes/archive/rmrb-passed-over-1960-01.yaml` and logged in `notes/nyt/passed-over-rmrb-1960-01.tsv`.
+- To overrule: if (g) is meant to take out counties and small cities too, 24 more of the trial's entries go (17 county and city items the audit restored, and 7 the reader kept); if big enterprises' records are wanted in, about 20 come back.
