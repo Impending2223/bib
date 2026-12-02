@@ -720,3 +720,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (5:45 a.m. PT): FRUS May readers 4 and 5 launched (save by 6:45; their audits after 5 p.m.).
 - Wed. Dec. 2 (6 a.m. PT): FRUS May list 2 audited (72 adds; 13 added; the NATO edit corrected) and merged. Open: docs. 342, 343 and 516 not checked word by word.
 - Wed. Dec. 2 (6:06 a.m. PT): FRUS May list 5 read (48 adds; the Paris summit's May 17–18 meetings as parents); its audit launched (to save at 6:45 and resume after 5 p.m. if unfinished).
+- Wed. Dec. 2 (early a.m. PT): FRUS May list 4 read (61 adds); its audit waits for 5 p.m. (too little time before the pause).
