@@ -691,3 +691,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (early a.m. PT): FRUS Mar. list 7 audited (122 adds; the 438th NSC parent with list 6's testing item joined) and merged: FRUS March 1960 done; check 0 errors.
 - Wed. Dec. 2 (early a.m. PT): waiting items 2 read (33 entries: Cuba notes of Feb. 1960 from VI ed. note 467; the NSC of Mar. 17 from doc. 483; Bonsal's 11 a.m. conference from doc. 484; eleven Algiers days from de Gaulle's memoir; the JEC hearings; the Jan. 29 address, the Feb. 16–17 hearings and the Mar. 22 principals confirmed and expanded); its audit launched (to make the 11 a.m. Mar. 17 conference a parent).
 - Wed. Dec. 2 (3 a.m. PT): the Center's documents, April 1960, audited (93 ops; 15 added; Weishan's 320 m left as printed with a Check) and merged; vol. 33 done.
+- Wed. Dec. 2 (2:40 a.m. PT): PR #252's Pages deploy succeeded (run 46853358758).
