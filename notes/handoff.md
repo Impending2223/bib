@@ -683,3 +683,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (early a.m. PT): the Center's documents, March 1960, audited (156 ops; 26 added; net, not gross, livestock gains; 2 true duplicates made cites) . Ruling 127: R26b does not reach the Center's documents.
 - Wed. Dec. 2 (early a.m. PT): PR #252 merged (Jan.–Feb. FRUS, the Center's Jan.–Feb., the agricultural documents, the wansui sample); deploy check scheduled. Merged: FRUS Mar. lists 2, 1, 4; list 3 and the Center's March merging. Mar. list 6 read (77 adds; Spain's talks as parents; the 438th NSC testing item to join list 7's parent); its audit launched. Mar. list 7 read (64 adds); its audit launched. March merge order now: 5, 6, 7, 8.
 - Wed. Dec. 2 (early a.m. PT): merged FRUS Mar. lists 2, 1, 4, 3 and the Center's March; check 0 errors; no deferred ops left.
+- Wed. Dec. 2 (early a.m. PT): FRUS Mar. list 8 read (100 adds; read FRUS VII pt. 2 doc. 370 too); its audit launched. All eight March lists read.

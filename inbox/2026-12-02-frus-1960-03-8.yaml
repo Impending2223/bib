@@ -1,6 +1,11 @@
 patch: 2026-12-02-frus-1960-03-8
 by: 'Sonnet reader (FRUS, Mar. 27–31, 1960: the 26 documents no entry cited), Dec. 2, 2026'
 ops:
+- place-key:
+    key: managua
+    name: Managua
+    zone: America/Managua
+    in: ni
 - add:
     entry:
       id: cal.1960-03-27.europe-and-the-alliance-britain
@@ -159,7 +164,7 @@ ops:
       - trade
       - europe-and-the-alliance-britain
       place: washington
-      c: 'Macmillan, with Herter and Dillon, on the Six and the Seven. The Eisenhower–Adenauer communiqué''s support for Hallstein''s acceleration alarms him: 14 percent of British exports, some $1.25 billion, go to the Six; the July 1 cut would raise discrimination to 20 percent on $560 million of that trade, and Hallstein''s full plan would hit 94 percent of it. Discrimination of 30 to 40 percent would pressure sterling and end British willingness to pay £50 to 60 million a year for troops in Germany. He asks no acceleration on July 1. Dillon: the U.S. backed the Six on political grounds; any acceleration needs a real cut, perhaps 20 percent, in the common external tariff, which GATT could not yield; the trade meeting should only compare facts, with another in May.'
+      c: 'Macmillan, with Herter and Dillon, on the Six and the Seven. The Eisenhower–Adenauer communiqué''s support for Hallstein''s acceleration alarms him: 14 percent of British exports, some $1.25 billion, go to the Six; the July 1 cut would raise discrimination to 20 percent on $560 million of it, and Hallstein''s full plan would hit 94 percent. Discrimination of 30 to 40 percent would pressure sterling and end British willingness to pay £50 to 60 million a year for troops in Germany. He asks no acceleration on July 1. Dillon: the U.S. backed the Six on political grounds; acceleration needs a real cut, perhaps 20 percent, in the common external tariff, which GATT could not yield; the trade meeting should only compare facts.'
       n: '[FRUS 1958–60, VII, pt. 1, doc. 113](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d113) (memorandum of conversation, drafted by Martin on Apr. 5, approved in U on Apr. 13 and in S on Apr. 15; Confidential; also present Hoyer-Millar, Caccia, Hood, Cromer, de Zulueta, Kohler and Martin; the hour and place not given, the Prime Minister''s Monday meetings being at the British Embassy, doc. 369). Made public: FRUS 1958–60, VII, pt. 1 (1993). To check: the passages not declassified. See [[cal.1960-03-28.testing]]; [[cal.1960-03-17.european-community]]. Names: Macmillan, Herter, Dillon, Hallstein, Eisenhower, Adenauer.'
       tags:
       - name:macmillan-harold
@@ -182,6 +187,7 @@ ops:
       tags:
       - name:heathcoat-amory-derick
       - name:dillon-c-douglas
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-03-29.european-community
@@ -205,7 +211,8 @@ ops:
       - defense
       c: A paper, "The Need for Nuclear Detonations in a Seismic Research Program," holds nuclear shots necessary though the signal from high explosive and nuclear explosions may differ only by a factor of 2 to 5. No experiment ties the two; no accepted theory links signal to source; deep nuclear shots have been fired only in Nevada tuff, and other media and crustal paths matter; checking Geneva stations needs more than 5 kilotons, the most a 60-to-75-foot cavity of high explosive allows; there have been no nuclear "big hole" decoupled shots; and a wave characteristic better for detection could be found only with nuclear sources.
       n: '[FRUS 1958–60, III, microfiche supp., doc. 553](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d553) (paper; Confidential; 1 p.; Eisenhower Library, Whitman File, Miscellaneous Series, Macmillan, Vol. II; author and recipient not given). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-28.testing]]. Check: who wrote it and to whom it was given.'
-      tags: []
+      tags:
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-03-29.testing
@@ -247,6 +254,8 @@ ops:
       - defense
       place: washington
       part_of: cal.1960-03-30.testing
+      time: 1960-03-30T19:45Z
+      time_zone: America/New_York
       c: McCone, Herter and Douglas, acting Secretary of Defense, have asked Kistiakowsky to prepare a plan for coordinated research in seismic detection for nuclear testing. Eisenhower approves, on Kistiakowsky's saying he would prepare a plan, not conduct operations.
       n: '[FRUS 1958–60, III, microfiche supp., doc. 556](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d556) (memorandum of conference, Mar. 30, 2:45 p.m.). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-30.testing]]. Names: Kistiakowsky, McCone, Herter, Douglas, Eisenhower. See [[cal.1960-03-29.testing]].'
       tags:
@@ -265,6 +274,8 @@ ops:
       part_of: cal.1960-03-30.testing
       follows:
       - cal.1960-03-30.testing-2
+      time: 1960-03-30T19:45Z
+      time_zone: America/New_York
       c: 'Kistiakowsky: the idea of assuring against clandestine tests by technical monitoring is getting out of hand, its techniques so elaborate as to be impractical; the U.S. may be proposing what cannot be done. He suggests putting the effort rather into breaking down the Soviet iron curtain and getting information that way.'
       n: '[FRUS 1958–60, III, microfiche supp., doc. 556](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d556) (memorandum of conference, Mar. 30, 2:45 p.m.). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-30.testing]]. Names: Kistiakowsky.'
       tags:
@@ -281,6 +292,8 @@ ops:
       part_of: cal.1960-03-30.testing
       follows:
       - cal.1960-03-30.testing-3
+      time: 1960-03-30T19:45Z
+      time_zone: America/New_York
       c: 'Kistiakowsky and Killian have told Herter that an arms-limitation organization in the Executive Branch cannot be a staff office in State, and Herter agrees. Eisenhower: his "First Secretary" concept has the virtue that such an organization could be put directly under him.'
       n: '[FRUS 1958–60, III, microfiche supp., doc. 556](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d556) (memorandum of conference, Mar. 30, 2:45 p.m.). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-30.testing]]. Names: Kistiakowsky, Killian, Herter, Eisenhower.'
       tags:
@@ -298,6 +311,8 @@ ops:
       part_of: cal.1960-03-30.testing
       follows:
       - cal.1960-03-30.testing-4
+      time: 1960-03-30T19:45Z
+      time_zone: America/New_York
       c: Kistiakowsky asks what time objectives Eisenhower wants for a definite program of technical research on arms limitation, and high priority for it. Eisenhower approves high priority, expects the work to fall into steps, thinks the planning phase cheap enough for his emergency fund, and will send a supplemental if more is needed. York can raise two-thirds of the money, about $20 million, and wants help on the last $10 million. Kistiakowsky is to check with the Budget Bureau.
       n: '[FRUS 1958–60, III, microfiche supp., doc. 556](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d556) (memorandum of conference, Mar. 30, 2:45 p.m.). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-30.testing]]. Names: Kistiakowsky, Eisenhower, York.'
       tags:
@@ -316,6 +331,8 @@ ops:
       part_of: cal.1960-03-30.testing
       follows:
       - cal.1960-03-30.testing-5
+      time: 1960-03-30T19:45Z
+      time_zone: America/New_York
       c: Kistiakowsky's group and the AEC want to continue small hydrodynamic nuclear experiments, which are not weapons tests; he proposes telling the Joint Committee on Atomic Energy and preparing a standby statement. Eisenhower, worried by the Committee's failures to guard secrets and doubtful of any statement, lets the experiments go ahead and does not object to a secret standby statement. He is very dubious of Kistiakowsky's idea of discussing with Khrushchev what a weapons test is.
       n: '[FRUS 1958–60, III, microfiche supp., doc. 556](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d556) (memorandum of conference, Mar. 30, 2:45 p.m.). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-30.testing]]. Names: Kistiakowsky, Eisenhower, Khrushchev.'
       tags:
@@ -332,6 +349,8 @@ ops:
       part_of: cal.1960-03-30.testing
       follows:
       - cal.1960-03-30.testing-6
+      time: 1960-03-30T19:45Z
+      time_zone: America/New_York
       c: Kistiakowsky has an excellent report on carcinogens in food, with the cranberry problem of last fall, and plans to show it to Flemming and Benson. Eisenhower agrees; the administration can then decide whether to release it.
       n: '[FRUS 1958–60, III, microfiche supp., doc. 556](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d556) (memorandum of conference, Mar. 30, 2:45 p.m.). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-30.testing]]. Names: Kistiakowsky, Flemming, Benson, Eisenhower.'
       tags:
@@ -352,6 +371,8 @@ ops:
       part_of: cal.1960-03-30.testing
       follows:
       - cal.1960-03-30.health
+      time: 1960-03-30T19:45Z
+      time_zone: America/New_York
       c: 'Kistiakowsky: wheat and wheat products in some nine States, the bran especially, hold radioactive strontium in a range that warrants concern, though with no immediate health hazard. It is not public, and could be presented sensationally; large-scale dislocation of farm States is a danger. Eisenhower: it means no more large fission explosions in the atmosphere. He asks Persons to give personal attention, and later asks Kistiakowsky for the results of samples taken in Argentina and Australia.'
       n: '[FRUS 1958–60, III, microfiche supp., doc. 556](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d556) (memorandum of conference, Mar. 30, 2:45 p.m.). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-30.testing]]. Names: Kistiakowsky, Eisenhower, Persons.'
       tags:
@@ -368,6 +389,8 @@ ops:
       part_of: cal.1960-03-30.testing
       follows:
       - cal.1960-03-30.health-2
+      time: 1960-03-30T19:45Z
+      time_zone: America/New_York
       c: Kistiakowsky, answering an earlier question, says most radioactive wastes are held a few years in huge underground concrete tanks until radioactivity falls, then put into rivers, deep wells or the sea, often in sealed containers. Eisenhower recalls his 1953 statement that if the world were free of nuclear weapons the U.S. would be better off; because of them, for the first time, it has reason to fear for its safety.
       n: '[FRUS 1958–60, III, microfiche supp., doc. 556](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d556) (memorandum of conference, Mar. 30, 2:45 p.m.). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-30.testing]]. Names: Kistiakowsky, Eisenhower.'
       tags:
@@ -385,6 +408,8 @@ ops:
       part_of: cal.1960-03-30.testing
       follows:
       - cal.1960-03-30.testing-7
+      time: 1960-03-30T19:45Z
+      time_zone: America/New_York
       c: 'Kistiakowsky on Project Discoverer: design and engineering are good, but Lockheed''s management is extremely poor, and the Air Force is acting to tighten it after a great number of stupid mistakes, such as foam rubber that swelled in a vacuum and stopped an instrument.'
       n: '[FRUS 1958–60, III, microfiche supp., doc. 556](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d556) (memorandum of conference, Mar. 30, 2:45 p.m.). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-03-30.testing]]. Names: Kistiakowsky.'
       tags:
@@ -400,7 +425,7 @@ ops:
       - comecon
       place: washington
       c: The Operations Coordinating Board meets, Gray in the chair. Arneson briefs it on the Law of the Sea Conference; it concurs that U.S. policy on Poland stands; its discussion of the Philippines and of Pioneer V is not printed.
-      n: '[FRUS 1958–60, II, doc. 405](https://history.state.gov/historicaldocuments/frus1958-60v02/d405) (preliminary notes on the meeting; Confidential; no drafting information). Made public: FRUS 1958–60, II (1991). See [[cal.1960-03-23.transition-and-staff-nsc]]. Names: Gray, Merchant.'
+      n: '[FRUS 1958–60, II, doc. 405](https://history.state.gov/historicaldocuments/frus1958-60v02/d405) (preliminary notes on the meeting; Confidential; no drafting information). Made public: FRUS 1958–60, II (1991). Names: Gray, Merchant.'
       tags:
       - name:gray-gordon
       - name:merchant-livingston-t
@@ -483,7 +508,7 @@ ops:
       time: 1960-03-31T20:00Z
       time_zone: Europe/Zurich
       c: 'The U.S. delegation to the Department. Voting in the Committee of the Whole starts Apr. 6, and under the amended rules a proposal defeated there can be reintroduced only by two-thirds. The Soviet proposal for a possible 12-mile fishing zone may draw 40 to 43 votes, perhaps a majority; the U.S. proposal stands near 23 to 34, the Canadian near 23 to 28. The delegation is negotiating a joint U.S.–Canadian proposal: it seeks a phase-out of 15 years, Drew of Canada will not pass 10; Ghana may offer six plus six. It may recommend withdrawing the U.S. proposal and tabling the joint one, by Apr. 5 at the latest.'
-      n: '[FRUS 1958–60, II, doc. 406](https://history.state.gov/historicaldocuments/frus1958-60v02/d406) (telegram 1478, Geneva, 9 p.m.; Confidential; Central Files 399.731/3–3160). Made public: FRUS 1958–60, II (1991). See [[cal.1960-03-30.united-nations]]; [[cal.1960-03-24.united-nations]]; [[cal.1960-03-23.united-nations-2]].'
+      n: '[FRUS 1958–60, II, doc. 406](https://history.state.gov/historicaldocuments/frus1958-60v02/d406) (telegram 1478, Geneva, 9 p.m.; Confidential; Central Files 399.731/3–3160). Made public: FRUS 1958–60, II (1991). See [[cal.1960-03-30.united-nations]]; [[cal.1960-03-24.united-nations]].'
       tags: []
 - add:
     entry:
@@ -495,7 +520,7 @@ ops:
       - canada
       place: geneva
       c: Canada introduces its proposal at the Second UN Conference on the Law of the Sea.
-      n: '[FRUS 1958–60, II, doc. 406](https://history.state.gov/historicaldocuments/frus1958-60v02/d406) (n.3: the Canadian proposal, introduced Mar. 24, U.N. doc. A/CONF.19/8, p. 167). To check: the text and its terms, A/CONF.19/8. See [[cal.1960-03-23.united-nations-2]]. Check: the body before which it was introduced.'
+      n: '[FRUS 1958–60, II, doc. 406](https://history.state.gov/historicaldocuments/frus1958-60v02/d406) (n.3: the Canadian proposal, introduced Mar. 24, U.N. doc. A/CONF.19/8, p. 167). To check: the text and its terms, A/CONF.19/8. Check: the body before which it was introduced.'
       tags: []
 - add:
     entry:
@@ -834,8 +859,8 @@ ops:
       also:
       - foreign-aid
       place: washington
-      c: 'Satterthwaite to Dillon, for a meeting with him: events in Africa have outrun Washington''s ability to cope, and the Executive Branch must treat it as a major policy area. The one deep split is with Treasury and the Budget Bureau, whose draft NSC paper for West Africa leans on other Western capital; he holds that the old metropoles cannot be relied on and asks a Presidential decision for a positive policy. No new money for fiscal 1961; draw from the contingency fund up to $2.5 million more technical aid and $15 million grant special assistance. He urges a major speech by Herter on Africa; DLF and Export-Import Bank priority for Tropical Africa; ICA officers in countries nearing independence; and committees on single-commodity markets, aid methods, multilateral aid, African membership in the IMF and World Bank, and exchanges of persons, to report in three months.'
-      n: '[FRUS 1958–60, XIV, doc. 24](https://history.state.gov/historicaldocuments/frus1958-60v14/d24) (memorandum, United States Assistance to Sub-Sahara Africa; Confidential; drafted by Dolgin and Penfield; S/P–NSC Files: Lot 62 D 1; n.0, its attachments were for the meeting of Apr. 7). Made public: FRUS 1958–60, XIV (1992). See [[cal.1960-03-01.africa]]; [[cal.1960-03-25.africa]]; [[cal.1960-03-11.foreign-aid]]. Names: Satterthwaite, Dillon, Herter, Mann, Riddleberger.'
+      c: 'Satterthwaite to Dillon, for a meeting with him: Africa''s events have outrun Washington, and the Executive Branch must treat it as a major policy area. The one deep split is with Treasury and the Budget Bureau, whose draft NSC paper for West Africa leans on other Western capital; he holds the old metropoles cannot be relied on, and asks a Presidential decision for a positive policy. No new money for fiscal 1961 beyond the contingency fund: up to $2.5 million for technical aid and $15 million in grant special assistance. He asks a major speech by Herter on Africa, priority for DLF and Export-Import Bank loans, ICA officers in countries nearing independence, and committees on commodity markets, aid methods, multilateral aid, African membership in the IMF and World Bank, and exchanges of persons.'
+      n: '[FRUS 1958–60, XIV, doc. 24](https://history.state.gov/historicaldocuments/frus1958-60v14/d24) (memorandum, United States Assistance to Sub-Sahara Africa; Confidential; drafted by Dolgin and Penfield; S/P–NSC Files: Lot 62 D 1; n.0, its attachments were for the meeting of Apr. 7). Made public: FRUS 1958–60, XIV (1992). See [[cal.1960-03-01.africa]]; [[cal.1960-03-25.africa]]. Names: Satterthwaite, Dillon, Herter, Mann, Riddleberger.'
       tags:
       - name:satterthwaite-joseph-c
       - name:dillon-c-douglas
@@ -895,6 +920,7 @@ ops:
       n: '[FRUS 1958–60, XIV, doc. 24](https://history.state.gov/historicaldocuments/frus1958-60v14/d24) (Martin to Dolgin, Mar. 18; n.5). Made public: FRUS 1958–60, XIV (1992). To check: the paper. Names: Satterthwaite.'
       tags:
       - name:satterthwaite-joseph-c
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1960-03-19.africa-2
@@ -932,9 +958,10 @@ ops:
       - foreign-aid
       place: washington
       c: Edwin M. Martin sends Satterthwaite a paper, "Economic Development Policy in Africa," prepared in the Office of Development Finance and Economic Development. The paper is not printed.
-      n: '[FRUS 1958–60, XIV, doc. 24](https://history.state.gov/historicaldocuments/frus1958-60v14/d24) (Martin to Satterthwaite, Mar. 22; n.5). Made public: FRUS 1958–60, XIV (1992). To check: the paper. Names: Satterthwaite.'
+      n: '[FRUS 1958–60, XIV, doc. 24](https://history.state.gov/historicaldocuments/frus1958-60v14/d24) (Martin to Satterthwaite, Mar. 22; n.5). Made public: FRUS 1958–60, XIV (1992). To check: the paper. Names: Satterthwaite, Martin.'
       tags:
       - name:satterthwaite-joseph-c
+      - name:martin-edwin-m
 - add:
     entry:
       id: cal.1960-03-23.africa-2
@@ -1143,7 +1170,7 @@ ops:
       - latin-america
       place: washington
       c: 'Rubottom to Herter, before a meeting with Army Secretary Brucker: support the Army''s ten-point program for the Zone and press for more. A State representative, in effect a voting political adviser, should sit on the Panama Canal Company''s board; a civilian governor of the Zone, answerable through State to the Ambassador, whose stock in the Company State would hold; the Ambassador to have primacy over the governor and CINCARIB in relations with Panama. The Panamanian flag should fly in the Zone, Congress being sounded before adjournment. The President should decide in principle for a sea-level canal, to be done by 1980; a State–Army group would draft the policy.'
-      n: '[FRUS 1958–60, V, microfiche supp., doc. PM–37](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/pm_d37) (memorandum, Policy Recommendations for Discussion with Secretary of the Army Brucker; Secret; drafted by Sharp between Mar. 25 and 28; ARA/OAP Files, Lot 63 D 127). Made public: FRUS 1958–60, V, microfiche supp. (1991). See [[cal.1960-03-21.latin-america-panama]]; [[cal.1960-03-11.latin-america-panama]]; [[cal.1960-02-16.latin-america-panama]]; [[cal.1960-04-06.latin-america-panama]]. Names: Rubottom, Herter, Brucker. Check: the date of the Policy Planning Staff''s study, Mar. 14 here and Mar. 11 in [[cal.1960-03-11.latin-america-panama]].'
+      n: '[FRUS 1958–60, V, microfiche supp., doc. PM–37](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/pm_d37) (memorandum, Policy Recommendations for Discussion with Secretary of the Army Brucker; Secret; drafted by Sharp between Mar. 25 and 28; ARA/OAP Files, Lot 63 D 127). Made public: FRUS 1958–60, V, microfiche supp. (1991). See [[cal.1960-04-06.latin-america-panama]]. Names: Rubottom, Herter, Brucker. Check: the date of the Policy Planning Staff''s study, given here as Mar. 14.'
       tags:
       - name:rubottom-roy-r-jr
       - name:herter-christian-a
@@ -1418,4 +1445,4 @@ ops:
 - primary:
     id: cal.1960-04-01.africa
     text: '[FRUS 1958–60, XIV, doc. 349](https://history.state.gov/historicaldocuments/frus1958-60v14/d349) n.5 (Lodge''s statement in the Council, Apr. 1, extracts sent to Salisbury in telegram 255, Apr. 4; text in *American Foreign Policy: Current Documents, 1960*, 633–635)'
-    'on': 'Security Council, on Sharpeville:'
+    'on': 'Security Council, on Sharpeville: Resolution 134, the United States for; Britain and France abstain.'
