@@ -1086,3 +1086,9 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Default taken: yes. The owner asked for the run "from January 1960" (Dec. 1, 2026, 8:53 p.m.), the calendar's January page already opens on Jan. 1, and the Chinese press entries of those days are there. Acts of December 1959 or earlier stay out (R1, R18); each stays named in the January entry that recounts it.
 - Applies to: the FRUS lists of January 1960 (about 40 entries of Jan. 1–5, most in list 1, Hosmer's statement of Jan. 3 in list 2).
 - To overrule: the entries dated Jan. 1–5 in those patches are struck, or their acts folded into the Jan. 6 entries that follow them.
+
+## 122. The Banned Historical Archives in the queue (Dec. 2, 2026; defaults, at the owner's request)
+
+- The owner (Dec. 1, 2026, 9:47 p.m.): "Could you or an agent take a look at what they briefed and decide where we should put it in our queue?" The other session's first look: `notes/proposals/banned-historical-archives.md`. The decision: `notes/proposals/banned-historical-archives-queue-2026-12-02.md`.
+- Defaults taken: (1) a catalogue of the whole archive now, as a script job (`notes/archives/bha-catalogue-2026-12-02.*`); (2) the *wansui* of 1961–68 into the China reading order (queue item 12); (3) Song Yongyi's famine database a reading of its own, after *Cankao xiaoxi*, read month by month beside *Renmin ribao* for 1960–62, after a sample month to give its cost; (4) the Cultural Revolution database in item 12 with the Drive's copy; (5) the rest of the archive, once catalogued, into the reading plan (item 9).
+- To overrule: name another place for any part.

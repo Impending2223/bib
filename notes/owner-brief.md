@@ -1673,3 +1673,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 1, 2026, 8:05 p.m. PT.** "no no correct my slip" (of "bowls" in the message before, for "bowels": quoted corrected from now on)
 
 **Dec. 1, 2026, 8:53 p.m. PT.** "Could we start the next full-FRUS run from January 1960? (I started the first in July to avoid stepping on the PRC press run.)"
+
+**Dec. 1, 2026, 9:47 p.m. PT.** "Two questions. First, will our readers know how to open and manipulate the ZIP files in the inventory and the drive? I understand they're compressed bundles of individual text files. Could you have an agent check to confirm? Second, I believe another session took a peek at a GitHub/HuggingFace archive of Chinese sources. Could you or an agent take a look at what they briefed and decide where we should put it in our queue?"
