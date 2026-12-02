@@ -1,0 +1,13 @@
+# Items that missed a first reading, waiting for a Sonnet reader and then an Opus audit
+
+The standing rule (CLAUDE.md, "Models for reading and auditing"): an item that misses the first Sonnet pass goes to a Sonnet reader first, then an Opus audit. One line an item; strike it when read.
+
+- FRUS 1958–60, VI, doc. 440: Dorticós's statement of Jan. 27, 1960 (from the FRUS Jan. 1960 list 6 audit). Read and audited Dec. 2; merged.
+- FRUS 1958–60, XIX, doc. 346: Dulles's Sino-Soviet briefing at the 456th NSC meeting, Aug. 18, 1960 (from the FRUS Aug. 1960 list 5 audit). Read and audited Dec. 2; merged.
+- FRUS 1958–60, III, doc. 86: the President's approval of the MATS recommendations, Jan. 26, 1960 (from the FRUS Jan. 1960 list 4 reader). Read and audited Dec. 2; merged.
+- Kistiakowsky, *A Scientist at the White House*, pp. 222–23 and 226 (from the FRUS Jan. 1960 list 2 audit). No copy on the Drive (Dec. 2): waits for one.
+- *Nongye jitihua zhongyao wenjian huibian*, vol. 2: Hebei's drawing of 100,000-odd cadres (Nov. 1964); Hubei's six key counties (from autumn 1964); the Tonghaikou work team's arrival (Sept. 4, 1960); the Mianyang county cadre meeting (Sept. 16, 1960) (from its audit, `notes/leftovers/nongye-jitihua-1960-69-audit.md`). Read and audited Dec. 2; merged.
+- Kistiakowsky, *A Scientist at the White House*, pp. 242–44, and the *Department of State Bulletin*, Mar. 7, 1960, 363–64 (from the FRUS Feb. 1960 list 1 audit).
+- De Gaulle's address of Jan. 29, 1960 (*Discours et messages*, card `w.gaulle-memoires-de-guerre-et`), and the Congressional Record Daily Digest rows of Feb. 16–17, 1960 on the Joint Committee's hearings: read first by the FRUS Feb. 1960 list 3 audit, against the rule; a Sonnet reader, then an Opus audit, to confirm `cal.1960-01-29` (de Gaulle), `cal.1960-02-16.congress` and `cal.1960-02-17.congress`.
+- Kistiakowsky, *A Scientist at the White House*, pp. 253–54 (from the FRUS Feb. 1960 list 3 audit).
+- FRUS 1958–60, VI, editorial note 467: dates the Cuban note of Feb. 22, the U.S. reply of Feb. 29 and other items, none in the tree (from the FRUS Mar. 1960 list 1 audit).

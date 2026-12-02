@@ -1106,3 +1106,23 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Applies to: the FRUS runs from January 1960 on (in January, docs. 340, 343 and 212 of their volumes, and the Bolivian document of list 6, for its audit to settle).
 - To overrule: such documents are passed over, and their entries struck.
 - Amended, the owner (Dec. 1, 2026, about 10:40 p.m.): "I wasn't thinking of the famine records, actually. I had a vague recollection of an early (internal-circulation?) (pre-1989?) compilation of agricultural (policy?) documents?" That is *Nongye jitihua zhongyao wenjian huibian* (国家农业委员会办公厅, Zhonggong zhongyang dangxiao chubanshe, 1981, printed for internal circulation), card `w.nongye-jitihua-zhongyao-wenjian`; both volumes are on the Drive, vol. 2 (1958–81) inside the span. Done: its 1960–69 documents brought forward now, a Sonnet reader (`notes/briefs/nongye-jitihua-1960-69.md`), then an Opus audit. The famine database goes back where ruling 122 put it, beside *Renmin ribao*. "The CC records" stays read as the Center's documents, until the owner says otherwise.
+
+## 125. The Center's documents, the Wuhan *wansui*, and the archive (Dec. 2, 2026; defaults)
+
+- The owner (Dec. 1, 2026, about 10:30 p.m.): "Yes, I did mean the Central Committee's own documents. Should we bring any of the archive forward into our queue? Is the fifth volume of the wansui valuable? It sounds like it might be, right?" The answer: `notes/proposals/archive-forward-and-wansui-2026-12-02.md`.
+- Defaults taken: (1) the Center's documents are read from *Zhonggong Zhongyang wenjian xuanji* (card `w.zhonggong-zhongyang-wenjian-xuanji`), vols. 33–50 on the Drive (Jan. 1960–May 1966), month by month beside FRUS, after a sample month (January 1960, `notes/briefs/cc-wenjian-1960-01.md`); for June 1966–69, the Cultural Revolution database's Central documents and the archive's internal teaching collections. The cut of *Wenxian* run 2 (ruling 115) stands: this set covers its years more fully. (2) The Wuhan *wansui* (1968), vols. 4 (1960 items) and 5, brought forward, after a sample (1960–61, `notes/briefs/wansui-wuhan-1960-61.md`), its card made by the reader. (3) Nothing else from the archive forward now; *Mao Zedong quanji* stays in the reading plan. (4) Under the weekly limit: FRUS; the Center's documents; the *wansui*; the agricultural documents; *Cankao xiaoxi*; *Renmin ribao* with the famine records.
+- To overrule: another order, another source, or more of the archive forward.
+
+## 126. The Center's documents: forwarded reports (Dec. 2, 2026; defaults, from the audit of January 1960)
+
+- The questions (`notes/leftovers/cc-wenjian-1960-01-audit.md`): the reader's brief said a report the Center forwarded is one entry with the Center's act. That was the session's wording, not the owner's; the audit disregarded it under R0.
+- Defaults taken: a forwarded report that carries its own date is an entry of its own on its own day, and the Center's forwarding another, pointing back to it (R17; the binding ruling of the *Wenxian* vol. 13 audit). A forwarded report the volume neither prints nor dates is told in the Center's line, the report behind "To check:", not entered "By" the forwarding's day. A ministry's report with no place takes Peking, the ministry's seat, with "Check: the place".
+- Applies to: the run of *Zhonggong Zhongyang wenjian xuanji* (template `notes/briefs/cc-wenjian-TEMPLATE.md`), and the agricultural documents' audit, told the same.
+- To overrule: undated forwarded reports become entries dated "By" the forwarding; or a forwarded report goes back into the Center's line.
+
+## 127. R26b and the Center's documents (Dec. 2, 2026; a default)
+
+- The question (the audit of the Center's documents, March 1960, `notes/leftovers/cc-wenjian-1960-03-audit.md`): R26b(g) takes out *Renmin ribao*'s reports of one workshop, worker or commune. Does it reach the county and commune acts that the Center's documents print or forward (a Hunan report's county meetings, a Harbin district's survey)?
+- Default taken: no. R26b answers the owner's question about the paper's reports on China itself; the Center's documents are the Center's own record, and a local act it prints or forwards is one the Center read and acted on. Such acts stay entries under R5.
+- Applies to: the run of *Zhonggong Zhongyang wenjian xuanji* and the agricultural documents (March 1960: five Hunan and two Xiangfang entries).
+- To overrule: R26b's tests apply to the Center's documents too, and those entries go.

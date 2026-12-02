@@ -1,0 +1,41 @@
+# Audit of the Nongye jitihua patch, 1960–69 (vol. 2, pp. 285–881)
+
+Patch audited and corrected in place: `inbox/2026-12-02-nongye-jitihua-1960-69.yaml`. The reader's note: `notes/leftovers/nongye-jitihua-1960-69.md`. Page numbers are the printed ones; the copy's PDF page is the printed page plus 21 throughout the span (checked at pp. 279, 287, 300, 579 and on every page image read).
+
+## What was read
+
+- The contents pages, for every document of 1960–1970. The volume has nothing dated Jan. 1 to Mar. 5, 1960: its last document before the span is the four-province forum of Dec. 25, 1959 (p. 275), and the next is the Guizhou notice of Mar. 6, 1960 (p. 285). After the Dazhai papers of 1966–68 the next document is of Nov. 6, 1970 (p. 882), outside the span. So the reader's start at p. 285 skipped nothing.
+- Every page from 285 to 881 was OCR'd. The pages each op rests on were read in the OCR text. Where a figure, a name or a date depended on it, the page image was read as well (pp. 287, 300, 395, 411, 443, 527, 556, 613, 853, 881 and others). The figures in the ops were compared with the page text. Pages no op rests on were searched for dated events, not read line by line; the items this search found and the audit did not enter are listed below.
+- The tree's entries of every day the patch adds an entry on, and of the days of the new entries, the ledger, and the two other open patches (Center's documents of January 1960; Wuhan wansui 1960–61), which do not touch these documents.
+
+## Counts
+
+The patch had 203 ops: 23 adds, 92 cites, 66 add-words, 8 names, 6 checks, 5 edits, 3 follows. It now has 227.
+
+- Held as written: 130 (79 cites, 35 add-words, 6 names, 3 follows, 3 edits, 3 checks, 1 add).
+- Corrected: 65 (22 adds, 26 add-words, 12 cites, 3 checks, 2 edits). Of the 22 adds, 13 needed only the internal-circulation sentence (below); 9 had their lines changed.
+- Struck: 7 (5 add-words, 2 names ops), all moved into new entries or found to repeat what a new entry now holds.
+- Added: 31 (23 new entries, 4 add-words, 1 cite, 1 names, 1 edit, 1 follows).
+- `./bib patch-check`: 0 errors.
+
+## The main corrections
+
+- Dated reports folded into the Center's line. The reader's brief told the reader that a forwarded report goes into the Center's entry. That line was the session's wording, not the owner's, and it narrowed what is an entry (the coordinator's correction, Dec. 2). Under R17 a forwarded report with its own date is its own entry, and the Center's entry points back. New entries for: the Hubei ten measures (Aug. 28, 1960); the five provinces' conference under Tan Zhenlin (Sept. 20–22, 1960); the Hubei three-level meeting (Nov. 11, 1960); Wang Renzhong's report (Nov. 12, 1960); Ma Jie's Tonghaikou report (Nov. 9, 1960); the Sichuan conference (Mar. 28, 1961) and bulletin (Apr. 5, 1961); the Xingtai meeting (Sept. 29, 1961), the Nangong meeting (Sept. 30, 1961), Nangong's telephone report (Oct. 5, 1961) and the Xingtai circular (Oct. 6, 1961); the Shanxi comment on Xiyang (Jan. 29, 1963); Song Renqiong's report (Apr. 10, 1963); the forum minutes on rural work outside the pilot points (Nov. 30, 1964); the Henan report on work teams (Nov. 30, 1964); the Hebei meeting (Apr. 25–May 7, 1965) and reports of Hubei (May 8) and Hebei (May 10, 1965); the Hubei mechanization plan (Feb. 5, 1966) and Wang Renzhong's letter to Liu (Feb. 20, 1966); the Dazhai conference's two sessions (Sept. 1967, Jan. 1968). The Center's lines of Sept. 24 and Oct. 7, 1960, Oct. 23, 1962, Dec. 10, 1964 and May 17, 1965 now hold the Center's own words. The add-words of Nov. 15, 1960, Apr. 19 and Oct. 23, 1961, Mar. 23, 1963 and Feb. 19, 1966 were struck, their matter now in those entries. A new cite puts the volume on Liu's letter of Feb. 23, 1966.
+- The Guangxi bulletin of 1962 (`cal.1962.china-leadership-2`). The reader's edit re-dated MacFarquhar's entry to the Center's forwarding of Mar. 11. The volume dates the bulletin Feb. 28, so the edit now dates the entry Feb. 28 as the bulletin. The Center's forwarding is a new entry of Mar. 11. The bulletin gives the 15 and 60 percent as shares of the cadres, not of the teams; the line is corrected on that record.
+- Henan's report of 1963 (`cal.1963-04.china-leadership-7`): a new edit dates it Apr. 15, from the volume, and settles its Check on the date and the author.
+- Figures and words the pages do not bear: Liu Jianxun's 6,000-odd teams are the teams that did not borrow land, not those that did. Chen Yun's second gain is the low fields raised by silt, not better yields. Wang Renzhong in 1966 asked that local plants not be folded into a "trust" (托拉斯), not that they not run "tractors." In 1964 Hebei's cadres sorted themselves six-three-one or seven-two-one; that is not a ratio for the instruction. The commune is Dongyaozi (东窑子), not Dongzhuangzi. The note-taker is Liu Zhilan 刘志兰, not 刘致兰. The ministry of 1968 is the Ministry of Agriculture. Dazhai's 137 quotas were the method it gave up. The Hebei report of May 10, 1965 is printed (833–35); the reader said it was not. The Mianyang 25 billion yuan is at p. 493, not 494–96. Yancheng is 岩城, the town of Longyan, where Deng Zihui wrote.
+- The Mao comment of Mar. 4, 1960: the volume does say Mao drafted it for the Center (285); the reader's cite said it did not.
+- `on:` of the cite on Apr. 10, 1960 narrowed to the Program's adoption; p. 298 does not bear the plan's figures.
+- Rich lines brought toward 100 words by cutting the add-words, the forwarded reports' matter going to their own entries. Some lines already in the tree run long without the patch's words (Liu Shaoqi's report and speech of Jan. 27, 1962; the Later Ten Points of Nov. 14, 1963; the five winds of Nov. 15, 1960). The audit added little or nothing to them and left their own words, which only an edit could cut.
+- R27: every add and new entry printed only in this volume now says "Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]] (1981)" with "Check: the first open printing." The exception is Tan Zhenlin's report to the National People's Congress of Apr. 6, 1960, which was public.
+- Apostrophes: no line of the patch had lost one. Five of the reader's ledger lines had ("Hubei committees", "An Ziwens", "Dazhais"); they were released and claimed again with the words corrected.
+
+## Duplicates for the merge
+
+Every add was tested against the day's entries in the tree, the ledger and the open patches. Every one of patch-check's duplicate flags is distinct, so the merger settles each with `--take keep`. They are the adds of Apr. 6, 1960; Sept. 20, 1960; Oct. 7, 1960 (a Check asks whether the Center's approval of Tan Zhenlin's report in `cal.1960-10-07.china-leadership-5` is the same paper); Mar. 22, 1961 (Zhou's revision of the letter is another act); Mar. 28, 1961; Oct. 5, 1961; Nov. 22, 1962 (both); Nov. 30, 1964; Dec. 10, 1964 (Zhou's review of the draft is another act, and the add follows it); Dec. 17, 1964; May 8, May 10 and May 17, 1965; Feb. 20, 1966; and Mar. 7, 1967. No add is a true duplicate. The nearest is Nov. 13, 1961, the directive on rural socialist education. The tree holds Mao's approval of it on Nov. 14 (`cal.1961-11-14.china-leadership-2`), whose note cites the full text. The add is the directive as issued under its own date, and its note carries a Check on the day.
+
+## What waits, and on what
+
+- The Hebei report of May 10, 1965 dates the drawing of 100,000-odd cadres for the movement to November 1964, and the Hubei report of May 8 dates the start of its six key counties to autumn 1964. Both are loose-dated events still to be entered. So are the Mianyang county cadre meeting of Sept. 16, 1960 (p. 372) and the Tonghaikou work team's arrival of Sept. 4, 1960 (p. 364), both named in Wang Yanchun's report. They are items not yet entered for want of time, not leads.
+- The day's order (R25c) was settled only for the pairs the lines show. Dec. 10, 1964 follows Zhou's review of the draft. The other new entries stand on days apart from their reports. The reader's printed-order links of May 15, 1960 and Nov. 22, 1962 are kept.
+- Shu Tong was named and tagged on the Shandong entry of Mar. 23, 1960. Ma Jie, Chang Dengbang, Jia Chengrang, Zhao Suheng, Fang Ji and Liu Zhilan have no name entries.
