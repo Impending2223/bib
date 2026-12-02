@@ -13,3 +13,4 @@ The standing rule (CLAUDE.md, "Models for reading and auditing"): an item that m
 - FRUS 1958–60, VI, editorial note 467: dates the Cuban note of Feb. 22, the U.S. reply of Feb. 29 and other items, none in the tree (from the FRUS Mar. 1960 list 1 audit).
 - FRUS 1958–60, VI, docs. 483 (the NSC's Cuba items, Mar. 17, 1960) and 484 (the 11 a.m. conference of Mar. 17 at which Eisenhower agreed Bonsal should return); FRUS 1958–60, III, microfiche supplement, doc. 547 (the principals' discussion of Mar. 22) (from the FRUS Mar. 1960 list 5 audit).
 - FRUS 1958–60, VII, pt. 1, doc. 107 (an editorial note not in the month's text file; from the FRUS Mar. 1960 list 7 audit).
+- *Zhonggong Zhongyang wenjian xuanji*, vol. 33: the undated acts of the foreign experts', Shanghai and Shanxi reports of April 1960, left by its audit for want of time (listed in `notes/leftovers/cc-wenjian-1960-04-audit.md`).
