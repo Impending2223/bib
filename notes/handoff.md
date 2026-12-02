@@ -672,3 +672,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (Tue. night PT): FRUS Mar. list 2 read (50 adds; the 436th NSC a new parent cal.1960-03-10.defense, the tree's cal.1960-03-10.cuba made its part by edit); its audit launched; Mar. list 4 reader launched.
 - Wed. Dec. 2 (Tue. night PT): FRUS Mar. list 1 read (52 adds; primary and add-words on list 2's cal.1960-03-03.soviet-union: merge list 2 before list 1); its audit launched.
 - Wed. Dec. 2 (Tue. night PT): FRUS Feb. list 6 audited (8 added; held follows and list 5's deferred check folded in; CH–30 follows CH–29) and merged; FRUS February 1960 done. March list 2's audit told that doc. 538 (Feb. 28) is now cal.1960-02-28.testing and -latin-america-panama.
+- Wed. Dec. 2 (early a.m. PT): the Center's documents, March 1960, read (54 documents, pp. 180–414, from OCR with images for first pages and figures; 59 adds, 24 cites); its audit launched (told to read every op's page and figure from the image).
