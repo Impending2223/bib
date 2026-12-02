@@ -1,0 +1,9 @@
+# Items that missed a first reading, waiting for a Sonnet reader and then an Opus audit
+
+The standing rule (CLAUDE.md, "Models for reading and auditing"): an item that misses the first Sonnet pass goes to a Sonnet reader first, then an Opus audit. One line an item; strike it when read.
+
+- FRUS 1958–60, VI, doc. 440: Dorticós's statement of Jan. 27, 1960 (from the FRUS Jan. 1960 list 6 audit).
+- FRUS 1958–60, XIX, doc. 346: Dulles's Sino-Soviet briefing at the 456th NSC meeting, Aug. 18, 1960 (from the FRUS Aug. 1960 list 5 audit).
+- FRUS 1958–60, III, doc. 86: the President's approval of the MATS recommendations, Jan. 26, 1960 (from the FRUS Jan. 1960 list 4 reader).
+- Kistiakowsky, *A Scientist at the White House*, pp. 222–23 and 226 (from the FRUS Jan. 1960 list 2 audit).
+- *Nongye jitihua zhongyao wenjian huibian*, vol. 2: Hebei's drawing of 100,000-odd cadres (Nov. 1964); Hubei's six key counties (from autumn 1964); the Tonghaikou work team's arrival (Sept. 4, 1960); the Mianyang county cadre meeting (Sept. 16, 1960) (from its audit, `notes/leftovers/nongye-jitihua-1960-69-audit.md`).
