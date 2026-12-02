@@ -1655,3 +1655,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Nov. 29, 2026, evening.** "Create new threads for Burma and the Philippines." (on the Jan. 10 audit's proposal; their items had been filed under South Asia.)
 
 **Nov. 29, 2026, evening.** "Enter the omitted poem and the play. (We take a more permissive approach to the art and culture of the socialist states than we do for rest of the world.) I approve the other defaults. PR and merge." (of owner-rulings 103–107: the poem was Wang Kunlun's on the play *Kumu feng chun*, *Renmin ribao*, Jan. 8, 1960, p. 8.)
+
+**Dec. 1, 2026, 6:03 p.m. PT.** "Give me a sample comparison of the three." (the three ways to go on with the FRUS repair: one long line; split; compress to about 100 words)
