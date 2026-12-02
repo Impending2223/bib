@@ -1671,3 +1671,11 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 1, 2026, 8:04 p.m. PT.** "I'll take your recommendation on RMRB. Put the removed RMRB entries somewhere in the bowls [the owner's correction, the next message: "bowels"] of the repository. Have the readers/auditors keep a "passed over by Rule XYZ" log for the excluded RMRB entries."
 
 **Dec. 1, 2026, 8:05 p.m. PT.** "no no correct my slip" (of "bowls" in the message before, for "bowels": quoted corrected from now on)
+
+**Dec. 1, 2026, 8:53 p.m. PT.** "Could we start the next full-FRUS run from January 1960? (I started the first in July to avoid stepping on the PRC press run.)"
+
+**Dec. 1, 2026, 9:47 p.m. PT.** "Two questions. First, will our readers know how to open and manipulate the ZIP files in the inventory and the drive? I understand they're compressed bundles of individual text files. Could you have an agent check to confirm? Second, I believe another session took a peek at a GitHub/HuggingFace archive of Chinese sources. Could you or an agent take a look at what they briefed and decide where we should put it in our queue?"
+
+**Dec. 1, 2026, 9:55 p.m. PT.** "Should we bring the CC records forward? The agricultural records?"
+
+**Dec. 1, 2026, about 10:40 p.m. PT.** "I wasn't thinking of the famine records, actually. I had a vague recollection of an early (internal-circulation?) (pre-1989?) compilation of agricultural (policy?) documents?"

@@ -1066,3 +1066,43 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - The owner: "I'll take your recommendation on RMRB. Put the removed RMRB entries somewhere in the bowels of the repository. Have the readers/auditors keep a "passed over by Rule XYZ" log for the excluded RMRB entries."
 - Ruled: way 3 of `notes/proposals/renmin-ribao-domestic-reports-2026-12-01.md`, written into the reader's brief as R26b; it replaces ruling 105 for *Renmin ribao*. The trial's entries that fail R26b are removed from the calendar and kept whole in `notes/archive/rmrb-passed-over-1960-01.yaml`, each with the clause it fails; every later reading logs what it passes over under R26b in `notes/nyt/passed-over-rmrb-YYYY-MM.tsv`.
 - Default taken: an entry that also cites another source than *Renmin ribao* stays, the paper's cite kept; only an entry resting on the paper alone is removed. *Renmin ribao* reading resumes, after FRUS and *Cankao xiaoxi* in the owner's order (ruling 117), once the trial's entries are re-ruled.
+
+## 119. A thread for Cambodia (Dec. 1, 2026; a default)
+
+- The question (the reader of *Cankao xiaoxi*, Jan. 14, 1960): Sihanouk's article on Yugoslavia, filed under Yugoslavia for want of a Cambodia thread.
+- Default taken (its audit, on R2 and the precedent of Canada, Mongolia and Singapore): a thread for Cambodia, `cal.thread.cambodia`, after Burma; the article filed there with Yugoslavia in `also`; the thread given its nation in the register (`sources/polities.yaml`, `cambodia: [kh]`). No existing entry moves now: about 400 entries tagged as Cambodian stay in their threads until the regional threads' re-filing (queue item 5a) takes them up.
+- To overrule: say so, and the one entry goes back to Yugoslavia.
+
+## 120. R26b: counties, small cities, big enterprises (Dec. 1, 2026; defaults)
+
+- The questions (the audit of the trial's re-ruling, `notes/nyt/rmrb-r26b-1960-01-audit.md`): does R26b(g), "one workshop, one worker or one commune", take out a county's, a small city's or a prefecture's report, which R26b(a) does not name? And a big enterprise's (Anshan, Baotou, Karamay)?
+- Defaults taken (the audit's): a county, a small city or a prefecture is a level of government, not a unit of work, so (g) does not take its report out; it stays. A big enterprise is one workplace, so its records go under (g) unless a clause keeps them (a national first, the paper's own voice, a sign of strain). Anshan's first joint contest week stays as a first of its kind.
+- The result: 118 of the trial's 370 domestic entries removed (113 under (g), 5 under (h)), archived whole in `notes/archive/rmrb-passed-over-1960-01.yaml` and logged in `notes/nyt/passed-over-rmrb-1960-01.tsv`.
+- To overrule: if (g) is meant to take out counties and small cities too, 24 more of the trial's entries go (17 county and city items the audit restored, and 7 the reader kept); if big enterprises' records are wanted in, about 20 come back.
+
+## 121. FRUS for January 1960: the days before Jan. 6 (Dec. 2, 2026; a default)
+
+- The question (the audits of FRUS Jan. 1960 lists 1 and 2, `notes/leftovers/frus-1960-01-1-audit.md`, `-2-audit.md`): R1 opens the span on Jan. 6, 1960, and ruling 108 opened Jan. 1–5 "for this batch", the Chinese press. Are the FRUS documents' acts of Jan. 1–5 entries?
+- Default taken: yes. The owner asked for the run "from January 1960" (Dec. 1, 2026, 8:53 p.m.), the calendar's January page already opens on Jan. 1, and the Chinese press entries of those days are there. Acts of December 1959 or earlier stay out (R1, R18); each stays named in the January entry that recounts it.
+- Applies to: the FRUS lists of January 1960 (about 40 entries of Jan. 1–5, most in list 1, Hosmer's statement of Jan. 3 in list 2).
+- To overrule: the entries dated Jan. 1–5 in those patches are struck, or their acts folded into the Jan. 6 entries that follow them.
+
+## 122. The Banned Historical Archives in the queue (Dec. 2, 2026; defaults, at the owner's request)
+
+- The owner (Dec. 1, 2026, 9:47 p.m.): "Could you or an agent take a look at what they briefed and decide where we should put it in our queue?" The other session's first look: `notes/proposals/banned-historical-archives.md`. The decision: `notes/proposals/banned-historical-archives-queue-2026-12-02.md`.
+- Defaults taken: (1) a catalogue of the whole archive now, as a script job (`notes/archives/bha-catalogue-2026-12-02.*`); (2) the *wansui* of 1961–68 into the China reading order (queue item 12); (3) Song Yongyi's famine database a reading of its own, after *Cankao xiaoxi*, read month by month beside *Renmin ribao* for 1960–62, after a sample month to give its cost; (4) the Cultural Revolution database in item 12 with the Drive's copy; (5) the rest of the archive, once catalogued, into the reading plan (item 9).
+- To overrule: name another place for any part.
+
+## 123. The Central Committee's documents and the famine records brought forward (Dec. 2, 2026; defaults)
+
+- The owner (Dec. 1, 2026, 9:55 p.m.): "Should we bring the CC records forward? The agricultural records?" Read as: the Central Committee's documents (the 中发 series and the Center's other directives), and Song Yongyi's database of the Great Leap Forward and the famine. The answer: `notes/proposals/central-documents-and-famine-records-2026-12-02.md`.
+- Defaults taken: yes to both. Each gets a sample month (January 1960; a Sonnet reader, then an Opus audit) once the archive's catalogue reports, then runs month by month beside FRUS from January 1960. Under the weekly limit the order is FRUS, the Center's documents, the famine records, *Cankao xiaoxi*, *Renmin ribao*. This amends ruling 122 (the famine records had been put beside *Renmin ribao*) and puts both ahead of *Cankao xiaoxi* in ruling 117's order.
+- To overrule: keep ruling 117's order and put these after it, or say what "the CC records" and "the agricultural records" mean if not these.
+
+## 124. A FRUS document whose text is not declassified (Dec. 2, 2026; a default)
+
+- The question (the FRUS January 1960 readers and audits): FRUS prints some documents as a heading only, the text "not declassified". Is such a document an entry?
+- Default taken: yes, as the July 1960 audits did. The heading gives a dated act (a telegram sent, a meeting held, a memorandum written) and its parties. R5 makes every dated event an entry; R8a governs what a line holds, not whether there is one. The line gives what the heading gives, and says the text is withheld.
+- Applies to: the FRUS runs from January 1960 on (in January, docs. 340, 343 and 212 of their volumes, and the Bolivian document of list 6, for its audit to settle).
+- To overrule: such documents are passed over, and their entries struck.
+- Amended, the owner (Dec. 1, 2026, about 10:40 p.m.): "I wasn't thinking of the famine records, actually. I had a vague recollection of an early (internal-circulation?) (pre-1989?) compilation of agricultural (policy?) documents?" That is *Nongye jitihua zhongyao wenjian huibian* (国家农业委员会办公厅, Zhonggong zhongyang dangxiao chubanshe, 1981, printed for internal circulation), card `w.nongye-jitihua-zhongyao-wenjian`; both volumes are on the Drive, vol. 2 (1958–81) inside the span. Done: its 1960–69 documents brought forward now, a Sonnet reader (`notes/briefs/nongye-jitihua-1960-69.md`), then an Opus audit. The famine database goes back where ruling 122 put it, beside *Renmin ribao*. "The CC records" stays read as the Center's documents, until the owner says otherwise.

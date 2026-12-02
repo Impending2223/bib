@@ -79,7 +79,7 @@ pdftoppm -f $((p+off)) -l $((p+off)) -r 90 -png book.pdf page
 
 Read the image. That is the reading. A file's size, a missing text layer and poor OCR are never grounds to take a page's content from an earlier reader's parenthetical (R54a).
 
-## 6. Find a passage: text layers, OCR, EPUBs
+## 6. Find a passage: text layers, OCR, EPUBs, ZIPs
 
 A PDF with a text layer:
 
@@ -110,6 +110,22 @@ python3 -I -c "import re,sys; t=open(sys.argv[1],encoding='utf-8').read(); t=re.
 ```
 
 An EPUB has no printed pages. Cite it as the card or its book-check file says (by date, chapter or section).
+
+A ZIP (the Drive's five: a text-file archive of a whole collection, page-text archives from library scans, a page-image archive from Duxiu). List it before you extract it, in a directory of your own (recipe 1), and run no file from it:
+
+```
+unzip -l book.zip | tail -1                      # file count; a name shows as #U4e2d... under the default locale, which is only how unzip prints it
+python3 -I -m zipfile -l book.zip | head         # lists Chinese names correctly (a closed pipe prints a harmless BrokenPipeError)
+mkdir x && LC_ALL=C.UTF-8 unzip -q book.zip -d x # or: python3 -I -m zipfile -e book.zip x
+```
+
+Extract with `LC_ALL=C.UTF-8`, or with Python: under the default locale `unzip` writes each name as `#U...` escapes, they overrun the file-name limit, and most files of a large ZIP are not written (8,271 files became 158). "mismatching local filename" warnings are harmless. The names are UTF-8, so `-O GB18030` is not needed; a ZIP whose names do come out garbled is re-decoded with `python3 -I -c "import zipfile,sys; [print(i.filename.encode('cp437').decode('gbk')) for i in zipfile.ZipFile(sys.argv[1]).infolist()]" book.zip`. Check the text with `file` (UTF-8 here; for GBK use `iconv -f GB18030 -t UTF-8`). Do not use a `[一-龥]` range in `grep`: it hangs on a large set; use `grep -F` on a word.
+
+- A collection of documents (the Wenku, third edition: 8,271 UTF-8 files of 1 KB to 790 KB, no extension, each name ending in a `[hash]`). Each file opens with `标题：`, `日期：` (written 1967-7-20, no zero padding, a range or a year only in some), `作者：`, `来源：`, then the text. Find a day with `grep -l "^日期：1967-7-2" *`; a title with `ls | grep -F 大事记`; a name or place with `grep -lF 广西 *`. Cite the document by its title and date.
+- A page-text archive from a library scan (HathiTrust or the like: `00000001.txt` and on, one file a page, 100 to 600 files). The file's number is not the printed page: the printed number is on the first line (the 1960 Republican proceedings: file number minus 6; the Democratic program: minus 4), so read the first line of the file you land on and step. Find a passage with `grep -il "word" *.txt`, then `sed -n '1,40p' <file>`. The text is OCR: read the page as printed through a scan (recipe 5) where the exact words matter, and know that a file can be empty (a plate or blank page). An OCR that lost Chinese (the Chinese-language one on the Drive reads as Cyrillic and Latin letters) cannot be used as a source; take the Chinese copy of the work as a PDF where the Drive has one.
+- A Duxiu (SuperStar) page-image archive (`.pdg` files, `Bookinfo.dat`). `Bookinfo.dat` is GB18030 (`iconv -f GB18030 -t UTF-8`): title, author, page count, date. The cover, front matter and back pages (`cov`, `fow`, `leg`, `bok`, `!`) are JPEG: `convert x.pdg -resize 700x page.png`, then read the image. The body pages (`000001.pdg` and on; the files that start with the two letters `HH`) are SuperStar's own compressed format, and nothing installed here opens them. Say so in the report; do not cite their pages. Read the work from another copy on the Drive if there is one (a PDF of the same series), or ask the owner to convert the file on a computer with SSReader or pdg2pic.
+
+A ZIP has no printed pages of its own. Delete the ZIP and the extracted files when you finish (section 8).
 
 ## 7. Records online and in the repository
 
