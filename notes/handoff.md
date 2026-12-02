@@ -707,3 +707,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (4:10 a.m. PT): FRUS Apr. list 7 read (52 adds; de Gaulle's visit as three parents); its audit launched. All eight April lists read.
 - Wed. Dec. 2 (4:20 a.m. PT): FRUS Apr. list 5 audited (117 ops; the Apr. 15 Africa meeting is the tree's cal.1960-04-15.africa, made the meeting by edit, six parts under it) and merged.
 - Wed. Dec. 2 (4:35 a.m. PT): FRUS Apr. lists 6 (31 added; Saigon UTC+8) and 7 (39 added; de Gaulle's visit as separate meetings) audited and merged; check 0 errors. The Center's June read (32 adds); its audit launched.
+- Wed. Dec. 2 (4:45 a.m. PT): after list 7's merge, check found two parts of cal.1960-04-25.soviet-union-4 following non-siblings (-8, -9): the follows dropped by hand. FRUS Apr. list 8 audited (106 ops; 49 added; the OCB Apr. 20 parent cal.1960-04-20.transition-and-staff-nsc; Antarctica under testing) and merged: FRUS April 1960 done.

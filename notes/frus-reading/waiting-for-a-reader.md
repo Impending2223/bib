@@ -15,3 +15,4 @@ The standing rule (CLAUDE.md, "Models for reading and auditing"): an item that m
 - FRUS 1958–60, VII, pt. 1, doc. 107 (an editorial note not in the month's text file; from the FRUS Mar. 1960 list 7 audit).
 - *Zhonggong Zhongyang wenjian xuanji*, vol. 33: the undated acts of the foreign experts', Shanghai and Shanxi reports of April 1960, left by its audit for want of time (listed in `notes/leftovers/cc-wenjian-1960-04-audit.md`).
 - FRUS 1958–60, the items the FRUS Apr. 1960 list 6 audit left for later: Geneva telegrams 1704, 1714 and 1727 (Apr. 19–21), the French fleet proposal of late February, the Lansdale–Thuận talk, the Korean leaflets (`notes/leftovers/frus-1960-04-6-audit.md`).
+- FRUS 1958–60, XVII, doc. 250 and XIX, doc. 331 (the 442d NSC's Indonesia and Sino-Soviet/Taiwan matters, to be parts of its parent); X, pt. 2, doc. 357 (the OCB on Turkey, Apr. 27) and doc. 103 (the Polish claims talks opening, Apr. 27) (from the FRUS Apr. 1960 list 8 audit).
