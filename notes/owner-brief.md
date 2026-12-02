@@ -1667,3 +1667,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 1, 2026, 7:43 p.m. PT.** "Can we bring forward all-FRUS and Chinese press runs for the rest of the span?"
 
 **Dec. 1, 2026, 7:50 p.m. PT.** "FRUS goes first, then Cankao xiaoxi, then the Renmin ribao. Before taking the RMRB any further, though, we need to figure out the outstanding issue from the last RMRB run—how to deal with the RMRB's reports (or just earliest reports?) on the Chinese in China itself (i.e., economic and social affairs). (The CKXX doesn't wait on this.)"
+
+**Dec. 1, 2026, 8:04 p.m. PT.** "I'll take your recommendation on RMRB. Put the removed RMRB entries somewhere in the bowls of the repository. Have the readers/auditors keep a "passed over by Rule XYZ" log for the excluded RMRB entries."

@@ -1060,3 +1060,9 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 
 - The owner (Dec. 1, 2026, about 7:50 p.m.): "FRUS goes first, then Cankao xiaoxi, then the Renmin ribao. Before taking the RMRB any further, though, we need to figure out the outstanding issue from the last RMRB run—how to deal with the RMRB's reports (or just earliest reports?) on the Chinese in China itself (i.e., economic and social affairs). (The CKXX doesn't wait on this.)"
 - Ruled: the order of the two runs of ruling 116 when the usage limit forces a choice: FRUS, then *Cankao xiaoxi*, then *Renmin ribao*. *Renmin ribao* stops until the owner rules on its domestic reports (the options: `notes/proposals/renmin-ribao-domestic-reports-2026-12-01.md`; ruling 105, of Nov. 29, is the default it would replace). The readers of Jan. 13 and 14, 1960 read *Cankao xiaoxi* only.
+
+## 118. *Renmin ribao*'s reports on China itself (the owner, Dec. 1, 2026)
+
+- The owner: "I'll take your recommendation on RMRB. Put the removed RMRB entries somewhere in the bowls of the repository. Have the readers/auditors keep a "passed over by Rule XYZ" log for the excluded RMRB entries."
+- Ruled: way 3 of `notes/proposals/renmin-ribao-domestic-reports-2026-12-01.md`, written into the reader's brief as R26b; it replaces ruling 105 for *Renmin ribao*. The trial's entries that fail R26b are removed from the calendar and kept whole in `notes/archive/rmrb-passed-over-1960-01.yaml`, each with the clause it fails; every later reading logs what it passes over under R26b in `notes/nyt/passed-over-rmrb-YYYY-MM.tsv`.
+- Default taken: an entry that also cites another source than *Renmin ribao* stays, the paper's cite kept; only an entry resting on the paper alone is removed. *Renmin ribao* reading resumes, after FRUS and *Cankao xiaoxi* in the owner's order (ruling 117), once the trial's entries are re-ruled.
