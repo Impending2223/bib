@@ -21,7 +21,7 @@ config (the database holds the articles); the four Song Yongyi databases are cou
 
 Card matching: titles and authors on works/*.yaml, compared as toneless pinyin (so simplified and traditional
 characters and the cards' romanization meet).  Exact match of the title with a card's title or script is a match;
-one title inside the other (shorter at least 10 letters and half the longer) is marked "?".  Parenthetical groups (volume, year, printing) are left out of the comparison; a title and card that both name years which do not overlap are different volumes; a title with a year range matching a card without one, or the reverse, is marked "?".
+one title inside the other (shorter at least 10 letters and three fifths of the longer) is marked "?".  Parenthetical groups (volume, year, printing) are left out of the comparison; a title and card that both name years which do not overlap are different volumes; a title with a year range matching a card without one, or the reverse, is marked "?".
 """
 import sys, os, re, json, glob, time, subprocess, collections, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
@@ -284,7 +284,7 @@ def match(book_title, cards):
     for cid, keys, cyr in cards:
         for k in keys:
             exact = k == t
-            loose = min(len(k), len(t)) >= 10 and (k in t or t in k) and min(len(k), len(t)) / max(len(k), len(t)) >= 0.5
+            loose = min(len(k), len(t)) >= 10 and (k in t or t in k) and min(len(k), len(t)) / max(len(k), len(t)) >= 0.6
             if not (exact or loose):
                 continue
             if yr and cyr and not overlap(yr, cyr):
