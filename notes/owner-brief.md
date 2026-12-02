@@ -1679,3 +1679,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 1, 2026, 9:55 p.m. PT.** "Should we bring the CC records forward? The agricultural records?"
 
 **Dec. 1, 2026, about 10:40 p.m. PT.** "I wasn't thinking of the famine records, actually. I had a vague recollection of an early (internal-circulation?) (pre-1989?) compilation of agricultural (policy?) documents?"
+
+**Dec. 1, 2026, about 10:30 p.m. PT.** "Yes, I did mean the Central Committee's own documents. Should we bring any of the archive forward into our queue? Is the fifth volume of the wansui valuable? It sounds like it might be, right?"
