@@ -1119,3 +1119,10 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Defaults taken: a forwarded report that carries its own date is an entry of its own on its own day, and the Center's forwarding another, pointing back to it (R17; the binding ruling of the *Wenxian* vol. 13 audit). A forwarded report the volume neither prints nor dates is told in the Center's line, the report behind "To check:", not entered "By" the forwarding's day. A ministry's report with no place takes Peking, the ministry's seat, with "Check: the place".
 - Applies to: the run of *Zhonggong Zhongyang wenjian xuanji* (template `notes/briefs/cc-wenjian-TEMPLATE.md`), and the agricultural documents' audit, told the same.
 - To overrule: undated forwarded reports become entries dated "By" the forwarding; or a forwarded report goes back into the Center's line.
+
+## 127. R26b and the Center's documents (Dec. 2, 2026; a default)
+
+- The question (the audit of the Center's documents, March 1960, `notes/leftovers/cc-wenjian-1960-03-audit.md`): R26b(g) takes out *Renmin ribao*'s reports of one workshop, worker or commune. Does it reach the county and commune acts that the Center's documents print or forward (a Hunan report's county meetings, a Harbin district's survey)?
+- Default taken: no. R26b answers the owner's question about the paper's reports on China itself; the Center's documents are the Center's own record, and a local act it prints or forwards is one the Center read and acted on. Such acts stay entries under R5.
+- Applies to: the run of *Zhonggong Zhongyang wenjian xuanji* and the agricultural documents (March 1960: five Hunan and two Xiangfang entries).
+- To overrule: R26b's tests apply to the Center's documents too, and those entries go.
