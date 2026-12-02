@@ -1079,3 +1079,10 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Defaults taken (the audit's): a county, a small city or a prefecture is a level of government, not a unit of work, so (g) does not take its report out; it stays. A big enterprise is one workplace, so its records go under (g) unless a clause keeps them (a national first, the paper's own voice, a sign of strain). Anshan's first joint contest week stays as a first of its kind.
 - The result: 118 of the trial's 370 domestic entries removed (113 under (g), 5 under (h)), archived whole in `notes/archive/rmrb-passed-over-1960-01.yaml` and logged in `notes/nyt/passed-over-rmrb-1960-01.tsv`.
 - To overrule: if (g) is meant to take out counties and small cities too, 24 more of the trial's entries go (17 county and city items the audit restored, and 7 the reader kept); if big enterprises' records are wanted in, about 20 come back.
+
+## 121. FRUS for January 1960: the days before Jan. 6 (Dec. 2, 2026; a default)
+
+- The question (the audits of FRUS Jan. 1960 lists 1 and 2, `notes/leftovers/frus-1960-01-1-audit.md`, `-2-audit.md`): R1 opens the span on Jan. 6, 1960, and ruling 108 opened Jan. 1–5 "for this batch", the Chinese press. Are the FRUS documents' acts of Jan. 1–5 entries?
+- Default taken: yes. The owner asked for the run "from January 1960" (Dec. 1, 2026, 8:53 p.m.), the calendar's January page already opens on Jan. 1, and the Chinese press entries of those days are there. Acts of December 1959 or earlier stay out (R1, R18); each stays named in the January entry that recounts it.
+- Applies to: the FRUS lists of January 1960 (about 40 entries of Jan. 1–5, most in list 1, Hosmer's statement of Jan. 3 in list 2).
+- To overrule: the entries dated Jan. 1–5 in those patches are struck, or their acts folded into the Jan. 6 entries that follow them.

@@ -1,6 +1,11 @@
 patch: inbox/2026-12-02-frus-1960-01-2.yaml
-by: 'Sonnet reader (FRUS, Jan. 8–13, 1960: the 26 documents no entry cited)'
+by: 'Sonnet reader (FRUS, Jan. 8–13, 1960: the 26 documents no entry cited); audited by Opus (Dec. 2, 2026)'
 ops:
+- place-key:
+    key: offutt
+    name: Offutt Air Force Base, Neb.
+    zone: America/Chicago
+    st: NE
 - add:
     entry:
       id: cal.1960-01-08.united-nations
@@ -8,8 +13,8 @@ ops:
       date: '1960-01-08'
       thread: united-nations
       place: washington
-      c: Wilcox, Assistant Secretary for International Organization Affairs, to Merchant, before Merchant's appointment with Sir Leslie Munro, the UN Special Representative on Hungary, set for 11 a.m. Jan. 9. Munro will likely ask the U.S. position on recognizing the status quo in Eastern Europe without Communist concessions, and on UN action on Hungary and the length of his mission. He was disturbed by Hungary's seat on the Outer Space Committee. Wilcox recommends Merchant say the U.S. will not recognize the status quo, sees no sign the summit will change Hungary, and holds the seat to have no political significance. If asked, no objection to Munro's public appeal to Hungary for leave to visit.
-      n: '[FRUS 1958–60, II, doc. 122](https://history.state.gov/historicaldocuments/frus1958-60v02/d122) (Secret; drafted by Newlin, concurred in by Nunley and Vedeler; Tabs A and B not attached; Central Files 320/1–860). Made public: FRUS 1958–60, II (1991). Names: Wilcox, Merchant, Munro. Check: the meeting of Jan. 9; no record found (n.3).'
+      c: 'Wilcox, Assistant Secretary for International Organization Affairs, to Merchant, before Merchant sees Sir Leslie Munro, the UN Special Representative on Hungary, at 11 a.m. Jan. 9. Munro will likely ask the U.S. position on recognizing the status quo in Eastern Europe without real Communist concessions, and on UN action on Hungary and the length of his mission; Hungary''s seat on the Outer Space Committee troubled him. Wilcox recommends Merchant say the U.S. will not recognize the status quo, sees no sign the summit will change Hungary, and gives the seat no political meaning; and no objection if Munro appeals publicly to Hungary for leave to visit.'
+      n: '[FRUS 1958–60, II, doc. 122](https://history.state.gov/historicaldocuments/frus1958-60v02/d122) (drafted by Newlin; Tab A not found). Made public: FRUS 1958–60, II (1991). Names: Wilcox, Merchant, Munro. Check: whether the meeting of Jan. 9 took place; FRUS found no record of it (n.3).'
       tags:
       - name:wilcox-francis-o
       - name:merchant-livingston-t
@@ -17,18 +22,31 @@ ops:
       - ok:fields-time
 - add:
     entry:
+      id: cal.1960-01-06.testing-7
+      when: Jan. 6
+      date: '1960-01-06'
+      thread: testing
+      c: 'Kistiakowsky''s scientific advisers, who had worked in California and in Washington, meet on a threshold for the Geneva test talks. Their conclusions: a threshold can be defined by the magnitude of seismic events the control system detects, readily so above 4.25; above 4.5 a test of about half the corresponding yield would be safe. They recommend, not on purely technical grounds, magnitude 4.75, that of the Hardtack Blanca shot. Harold Brown of Livermore joins in the recommendation.'
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 515](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d515) (Kistiakowsky''s report to the principals, Jan. 8: the group "had met on Wednesday"). Made public: FRUS 1958–60, III, microfiche supp. (1998). Names: Kistiakowsky, Brown.'
+      tags:
+      - name:kistiakowsky-george-b
+      - name:brown-harold
+      - ok:fields-place
+- add:
+    entry:
       id: cal.1960-01-08.testing
       when: Jan. 8
       date: '1960-01-08'
       thread: testing
       place: washington
-      c: 'Principals on the Geneva test talks, Dillon presiding, before they resume Jan. 12. Kistiakowsky''s group recommends a seismic threshold at magnitude 4.75, the Blanca shot of Hardtack, and sets out three ways to fix inspections: 10 percent of located events above it, 20 percent of those the U.S. criteria make eligible, or 10 a year. Gates: the JCS are strongly against an underwater ban, which should not be offered early. McCone prefers 5.0 but can live with 4.75, and warns that the talks give Tsarapkin room to maneuver the U.S. into a bad position. Dillon: no figures in Geneva unless the Soviets accept a threshold in principle. Agreed: defer the announcement of the decoupling-shot preparations and go on selecting sites.'
-      n: '[FRUS 1958–60, III, microfiche supp., doc. 515](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d515) (Secret; Secretary''s Memoranda of Conversation: Lot 64 D 199; with the table of events by magnitude). Made public: FRUS 1958–60, III, microfiche supp. (1996). Names: Dillon, Kistiakowsky, Gates, McCone.'
+      c: 'Principals on the Geneva test talks, resuming Jan. 12, Dillon presiding. Kistiakowsky recommends a seismic threshold at magnitude 4.75 and three ways to set inspections: 10 percent of located events above it, 20 percent of those U.S. criteria make eligible, or 10 a year. Gates: strong JCS concern over an underwater ban; not to be offered at the start. McCone: the AEC prefers 5.0, can live with 4.75; the threshold gives Tsarapkin room to maneuver. Dillon: a phased treaty, the atmosphere and underground tests above the threshold; no figures at Geneva until the Soviets accept the principle. Agreed: defer announcing the decoupling-shot preparations; go on choosing sites.'
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 515](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d515) (with the table of events by magnitude). Made public: FRUS 1958–60, III, microfiche supp. (1998). To check: [[w.kistiakowsky-scientist-at-the-white]], 222–23 (cited by FRUS 1958–60, III, doc. 239 n.1). See [[cal.1960-01-06.testing-7]]. Names: Dillon, Kistiakowsky, Gates, McCone, Tsarapkin.'
       tags:
       - name:dillon-c-douglas
       - name:kistiakowsky-george-b
       - name:gates-thomas-s-jr
       - name:mccone-john-a
+      - name:tsarapkin-semen-k
 - add:
     entry:
       id: cal.1960-01-08.latin-america
@@ -40,8 +58,8 @@ ops:
       place: washington
       follows:
       - cal.1960-01-08.cuba
-      c: 'At the close of the State–JCS meeting Burke says the British are unloading their Navy on Latin American countries. Merchant: there is a limit to what the U.S. can ask Britain to do; perhaps a regional arms limitation could be pursued, and Admiral Dudley asked to think about it. Burke: that would help even if limited to the types of ship; he will see that one of Dudley''s staff calls State. Smith of State will represent the Department.'
-      n: '[FRUS 1958–60, V, doc. 29](https://history.state.gov/historicaldocuments/frus1958-60v05/d29) (item V, "Raised at JCS initiative"; Top Secret; a State draft not cleared with Defense; 31 present). Made public: FRUS 1958–60, V (1991). See [[cal.1960-01-08.cuba]] (the same meeting, 11:30 a.m.). Names: Burke, Merchant.'
+      c: 'As the State–JCS meeting breaks up, Burke says the British are unloading their Navy on the Latin American countries. Merchant: there is a limit to what the U.S. can ask Britain; perhaps something toward regional arms limitation, Admiral Dudley to be asked to think on it. Burke: the U.S. ought to find more of its own ships; limitation would help even if only for the types of ship concerned; one of Dudley''s staff will call State. Smith of State will take part.'
+      n: '[FRUS 1958–60, V, doc. 29](https://history.state.gov/historicaldocuments/frus1958-60v05/d29) (item V, raised by the JCS; a State draft not cleared with Defense; 31 present, Merchant heading State''s ten). Made public: FRUS 1958–60, V (1991). See [[cal.1960-01-08.cuba]] (the same meeting, 11:30 a.m.). The order: after [[cal.1960-01-08.cuba]], the item raised "as the meeting was breaking up" (FRUS 1958–60, V, doc. 29). Names: Burke, Merchant.'
       tags:
       - name:burke-arleigh-a
       - name:merchant-livingston-t
@@ -52,9 +70,10 @@ ops:
       date: '1960-01-08'
       thread: latin-america
       place: santiago
-      c: 'Howe, Ambassador at Santiago, sends the Embassy''s plan for Chile. First aim: the success of Alessandri''s government, elected with less than a third of the vote on a coalition that could break; Eisenhower should visit Chile and Alessandri be invited to Washington. The swing right will turn in the 1961 congressional and 1964 presidential elections, so keep ties with the center and left. Help against inflation with aid, farm output and private investment. Reach intellectuals and labor, where the U.S. is weakest. Keep the military aid program: the armed forces press the government for equipment after Peru''s British cruisers and Argentina''s F-86s. Asks stable embassy staffing and prompt cost-of-living allowances.'
-      n: '[FRUS 1958–60, V, microfiche supp., doc. CH–27](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ch_d27) (despatch 489; Secret; Central Files 611.25/1–860; reply to CA-1486, Aug. 14, 1959). Made public: FRUS 1958–60, V, microfiche supp. (1991). Names: Alessandri, Eisenhower.'
+      c: 'Howe, Ambassador at Santiago, sends the Embassy''s plan for Chile. First aim: the success of Alessandri''s government, elected with under a third of the vote and resting on a coalition that could break; Eisenhower should visit Chile and Alessandri be invited to the United States. The swing to the right will turn by the congressional elections of 1961 and the presidential of 1964, so keep ties with the non-Communist center and left. Aid against inflation; stress farm output and private investment; reach intellectuals and labor, where the U.S. is weakest. Keep military aid: Peru''s British cruisers and Argentina''s F-86Fs press Chile''s forces to buy.'
+      n: '[FRUS 1958–60, V, microfiche supp., doc. CH–27](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ch_d27) (drafted by Krieg; in reply to the instruction of Aug. 14, 1959, on the Regional Operations Plan for Latin America; also asks steady staffing and prompt cost-of-living allowances). Made public: FRUS 1958–60, V, microfiche supp. (1991). Names: Howe, Alessandri, Eisenhower.'
       tags:
+      - name:howe-walter
       - name:alessandri-rodriguez-jorge
       - name:eisenhower-dwight-d
 - add:
@@ -64,12 +83,28 @@ ops:
       date: '1960-01-08'
       thread: cuba
       place: washington
-      c: 'Beale and Rubottom to Dillon, Acting Secretary: a seven-step course on compensation for Cuba''s expropriations, following Rubottom''s memorandum of Dec. 28, approved Dec. 30. Bonsal reopens the compensation talks and proposes arbitration. If they fail, a review of economic relations aimed at ending the 1902 Reciprocity Convention and the 1934 Trade Agreement, with notice of unilateral termination if Cuba will not agree; U.S. complaints of Cuban violations of the GATT; a request for a GATT waiver. Then a request for legislation: a claims commission, and a tax on Cuban sugar, with the revenue from ending preferences, to pay the claims. Withdrawing the preferences or a sugar fee now would break U.S. commitments. They recommend approval.'
-      n: '[FRUS 1958–60, VI, doc. 418](https://history.state.gov/historicaldocuments/frus1958-60v06/d418) (Confidential; CCA Files: Lot 70 D 149; drafted by Hollis, Propps and Kallis; Rubottom to Dillon, and Wieland to Rubottom, memoranda of Jan. 8 attached). Made public: FRUS 1958–60, VI (1991). Names: Rubottom, Dillon, Bonsal.'
+      c: 'Beale and Rubottom to Dillon, Acting Secretary: a seven-step course on compensation for Cuba''s expropriations, under Rubottom''s plan approved Dec. 30. Bonsal to reopen the compensation talks, then propose arbitration. If no settlement: a review of economic relations aimed at ending the 1902 Reciprocity Convention and the 1934 Trade Agreement, with notice of termination if Cuba will not agree; the U.S. complaints of Cuban GATT violations pressed; a GATT waiver sought. Then legislation: a claims commission, and a tax on Cuban sugar, with the revenue from ending the preferences, to pay the claims. Withdrawing the preferences or a sugar fee now would break U.S. commitments.'
+      n: '[FRUS 1958–60, VI, doc. 418](https://history.state.gov/historicaldocuments/frus1958-60v06/d418) (drafted by Hollis, Propps and Kallis). Made public: FRUS 1958–60, VI (1991). Names: Beale, Rubottom, Dillon, Bonsal.'
       tags:
+      - name:beale-wilson-t-m-jr
       - name:rubottom-roy-r-jr
       - name:dillon-c-douglas
       - name:bonsal-philip-w
+- add:
+    entry:
+      id: cal.1960-01-08.cuba-7
+      when: Jan. 8
+      date: '1960-01-08'
+      thread: cuba
+      place: washington
+      follows:
+      - cal.1960-01-08.cuba-5
+      c: 'Wieland, for the Office of Caribbean and Mexican Affairs, to Rubottom on the compensation program: strike its bar on a fee on other Cuban products, so that a tax on selected ones stays open; "and," not "or," for ending the preferences and a sugar fee, since ending the preferences alone would compensate no one; the trade review only once steps 1 and 2 fail; no objection to a GATT waiver if Article I requires one. Rubottom sends the program on to Dillon the same day, concurring subject to these reservations.'
+      n: '[FRUS 1958–60, VI, doc. 418](https://history.state.gov/historicaldocuments/frus1958-60v06/d418) nn.1, 3–5, 7 (Wieland to Rubottom and Rubottom to Dillon, Jan. 8, attached to the memorandum; not printed). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-01-08.cuba-5]]. The order: after [[cal.1960-01-08.cuba-5]], the memorandum the reservations amend (FRUS 1958–60, VI, doc. 418 nn.1, 3). Names: Wieland, Rubottom, Dillon.'
+      tags:
+      - name:wieland-william-a
+      - name:rubottom-roy-r-jr
+      - name:dillon-c-douglas
 - add:
     entry:
       id: cal.1960-01-08.cuba-6
@@ -80,12 +115,58 @@ ops:
       - latin-america
       place: washington
       c: Belk of the NSC staff gives Gray ten questions for Rubottom's briefing of the NSC Planning Board on Jan. 11. How strong is Communist influence in Castro's regime? Could it fall, and would a successor be as unfavorable? What would the U.S. do if Castro asked it to leave Guantánamo? What of Hosmer's proposed resolution reaffirming the Monroe Doctrine? Could renewal of the sugar law serve a more active policy, and will Congress take the sugar problem from the executive? Are any moderates left? Is Trujillo still secure, and can Castro invade the Dominican Republic?
-      n: '[FRUS 1958–60, VI, doc. 420](https://history.state.gov/historicaldocuments/frus1958-60v06/d420) (Secret; Eisenhower Library, Project "Clean Up" Records; n.3, H.R. 9313 and H.R. 9376 of Jan. 6). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-01-08.cuba]]. Names: Gray, Rubottom, Castro, Trujillo.'
+      n: '[FRUS 1958–60, VI, doc. 420](https://history.state.gov/historicaldocuments/frus1958-60v06/d420). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-01-08.cuba]]; [[cal.1960-01-03.latin-america]]; [[cal.1960-01-06.cuba-6]]; [[cal.1960-01-06.cuba-7]]. Names: Belk, Gray, Rubottom, Castro, Hosmer, Trujillo.'
       tags:
+      - name:belk-samuel-e
       - name:gray-gordon
       - name:rubottom-roy-r-jr
       - name:castro-fidel
+      - name:hosmer-craig
       - name:trujillo-rafael
+- add:
+    entry:
+      id: cal.1960-01-03.latin-america
+      when: Jan. 3
+      date: '1960-01-03'
+      thread: latin-america
+      also:
+      - republican-party-congress
+      - cuba
+      c: Hosmer, Republican of California, says he will introduce a resolution that the United States reaffirm the Monroe Doctrine and tell the Communists to keep their hands off Latin America, and that he has written the President asking his support.
+      n: '[FRUS 1958–60, VI, doc. 420](https://history.state.gov/historicaldocuments/frus1958-60v06/d420) (Belk''s question 4; n.2, the letter not identified). Names: Hosmer. Check: where and in what form Hosmer said it.'
+      tags:
+      - name:hosmer-craig
+      - state:ca
+- add:
+    entry:
+      id: cal.1960-01-06.cuba-6
+      when: Jan. 6
+      date: '1960-01-06'
+      thread: cuba
+      also:
+      - farm
+      - congress
+      place: washington
+      c: Budge, Republican of Idaho, introduces H.R. 9313, amending the Sugar Act of 1948 to raise the 1960 quota of the domestic sugar-producing areas by 350,000 short tons and cut Cuba's by as much. To the Agriculture Committee.
+      n: '[FRUS 1958–60, VI, doc. 420](https://history.state.gov/historicaldocuments/frus1958-60v06/d420) n.3 (from the Congressional Record of Jan. 6). To check: the Congressional Record, Jan. 6, 1960, the House''s bills introduced (cited by FRUS 1958–60, VI, doc. 420 n.3). Names: Budge.'
+      tags:
+      - name:budge-hamer-h
+      - state:id
+- add:
+    entry:
+      id: cal.1960-01-06.cuba-7
+      when: Jan. 6
+      date: '1960-01-06'
+      thread: cuba
+      also:
+      - farm
+      - congress
+      place: washington
+      c: St. George, Republican of New York, introduces H.R. 9376, barring Cuban sugar while U.S. importers must pay more than the world price for it. To the Agriculture Committee.
+      n: '[FRUS 1958–60, VI, doc. 420](https://history.state.gov/historicaldocuments/frus1958-60v06/d420) n.3 (from the Congressional Record of Jan. 6). To check: the Congressional Record, Jan. 6, 1960, the House''s bills introduced (cited by FRUS 1958–60, VI, doc. 420 n.3). See [[cal.1960-01-06.cuba-6]]. Names: St. George.'
+      tags:
+      - name:st-george-katharine-p
+      - state:ny
 - add:
     entry:
       id: cal.1960-01-08.european-community
@@ -95,9 +176,10 @@ ops:
       also:
       - trade
       place: washington
-      c: 'Morse, Under Secretary of Agriculture, to Dillon, for the informal Paris meeting of Jan. 14: farm interests have backed the trade agreements on the promise that barriers would go. Restrictions on dollar-area farm goods now come from protectionism, not payments difficulties: West Germany refuses to liberalize, and France, Italy, Austria and Japan leave farm goods off their lists. The U.S. should not hold back for its own import limits. The EEC''s draft common agricultural policy joins the most restrictive national rules, wheat and feed grains on the German model, and List F raises tariffs. Deals between outside countries and the Six worry Agriculture.'
-      n: '[FRUS 1958–60, VII, pt. 1, doc. 94](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d94) (Letter; no classification; EUR/RPE Files: Lot 65 D 265). Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-01-10.european-community]]. Names: Dillon.'
+      c: 'Morse, Under Secretary of Agriculture, to Dillon, for the informal Paris meeting of Jan. 14: farmers backed the trade agreements on the promise that farm barriers would go; if they do not, demands for protection at home will grow. Restrictions on dollar-area farm goods now stem from protectionism, not payments: West Germany will not liberalize; France, Italy, Austria and Japan leave farm goods off their lists. The U.S. should not hold back for its own import limits. The EEC''s draft farm policy joins the most restrictive national systems, the German for wheat and feed grains, and List F raises tariffs. Deals with the Six worry Agriculture.'
+      n: '[FRUS 1958–60, VII, pt. 1, doc. 94](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d94). Made public: FRUS 1958–60, VII, pt. 1 (1993). Names: Morse, Dillon.'
       tags:
+      - name:morse-true-d
       - name:dillon-c-douglas
 - add:
     entry:
@@ -108,10 +190,21 @@ ops:
       place: washington
       time: 1960-01-09T00:09Z
       time_zone: America/New_York
-      c: 'Dillon instructs Ambassador Burden at Brussels to open talks with Belgian officials on the Congo: the timing of the stages of independence, a federal system rather than a unitary state, the strength of the Congolese leaders, Belgian plans for economic and technical aid. If asked, Burden may say the U.S. wants political stability and the area aligned with the Free World, finds Belgian aims laudable, and has little aid money. The need is training in public administration. Cooperation with Belgium is the best, if not the only, means of influencing an independent Congo, though too close an identification with Belgian colonial policy is a danger.'
-      n: '[FRUS 1958–60, XIV, doc. 94](https://history.state.gov/historicaldocuments/frus1958-60v14/d94) (telegram 796 to Brussels, Jan. 8, 7:09 p.m.; Confidential; drafted by Ferguson and Sherman; n.1, despatch 566 of Dec. 10, 1959; n.3, the Kisantu conference). Made public: FRUS 1958–60, XIV (1992). Names: Dillon, Burden.'
+      c: 'Dillon instructs Ambassador Burden at Brussels to open talks with Belgian officials on the Congo: the timing of the stages of independence, a federal rather than a unitary state, the strength of the Congolese leaders and parties, Belgian plans for economic and technical aid. If asked, Burden may say the U.S. wants political stability and the area aligned with the Free World and finds Belgian aims laudable; aid funds are very limited. The pressing need: training in public administration. Cooperation with Belgium is the best, if not the only, means of influencing an independent Congo, though too close an identification with Belgian colonial policy is a danger.'
+      n: '[FRUS 1958–60, XIV, doc. 94](https://history.state.gov/historicaldocuments/frus1958-60v14/d94) (7:09 p.m.; drafted by Ferguson and Sherman, approved by Penfield; n.1, the Embassy''s despatch of Dec. 10, 1959, urging a more active U.S. role; n.3, the Kisantu conference, Dec. 24–27, 1959). Made public: FRUS 1958–60, XIV (1992). Names: Dillon, Burden.'
       tags:
       - name:dillon-c-douglas
+      - name:burden-william-a-m
+- add:
+    entry:
+      id: cal.1960-01-26.congo
+      when: Jan. 26
+      date: '1960-01-26'
+      thread: congo
+      place: brussels
+      c: Burden calls on De Schrijver, Minister for the Congo, to open the series of talks with Belgian officials on the Congo. He would like to begin quiet meetings with Congolese leaders; De Schrijver does not respond.
+      n: '[FRUS 1958–60, XIV, doc. 94](https://history.state.gov/historicaldocuments/frus1958-60v14/d94) n.4 (the Embassy''s despatch of Feb. 2). Made public: FRUS 1958–60, XIV (1992). To check: despatch 817 from Brussels, Feb. 2, 1960, Central Files 755A.03/2–260 (cited by FRUS 1958–60, XIV, doc. 94 n.4). See [[cal.1960-01-08.congo]]. Names: Burden.'
+      tags:
       - name:burden-william-a-m
 - add:
     entry:
@@ -122,13 +215,33 @@ ops:
       also:
       - europe-and-the-alliance-britain
       place: london
-      c: 'Parsons, in London, with Lloyd on SEATO contingency planning for Laos. Lloyd: Britain will act through SEATO to keep Laos from falling to insurgency, but only as a last resort, and fears the Laotians may appeal irresponsibly to SEATO to escape troubles of their own making. Planning may go ahead informally, the plan "sound militarily but not unduly provocative." Britain takes on no commitment by approving it and will not respond automatically to an appeal. Nash can probably be brought around; Couve still opposes SEATO planning for Laos.'
-      n: '[FRUS 1958–60, XVI, doc. 55](https://history.state.gov/historicaldocuments/frus1958-60v16/d55) (telegram 3398 from London, Jan. 8, 11 a.m.; Secret, Priority; ¶¶1–2; n.1, Ballantyne''s memorandum of the talk, in the supplement). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-01-07.europe-and-the-alliance-britain]]. Names: Parsons, Lloyd, Couve de Murville.'
+      c: 'Parsons, with Ambassador Barbour, sees Lloyd on SEATO contingency planning for Laos. Lloyd: Britain will act through SEATO to keep Laos from falling to insurgency, but only as a last resort, and fears the Laotians may appeal to SEATO to escape troubles of their own making. Planning may go ahead informally, the plan "sound militarily but not unduly provocative," in wording the military find acceptable. Britain takes on no commitment by approving it and will not respond automatically to an appeal. Nash can probably be brought around; Couve still opposes SEATO planning for Laos.'
+      n: '[FRUS 1958–60, XVI, doc. 55](https://history.state.gov/historicaldocuments/frus1958-60v16/d55) (from Parsons, signed by Barbour, Jan. 8; n.1, Ballantyne''s memorandum of the talk, in the supplement). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-01-07.europe-and-the-alliance-britain]]. Names: Parsons, Barbour, Lloyd, Nash, Couve de Murville.'
       tags:
       - name:parsons-j-graham
+      - name:barbour-walworth
       - name:lloyd-selwyn
+      - name:nash-walter
       - name:couve-de-murville-maurice
       - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-01-07.china-foreign-6
+      when: Jan. 7
+      date: '1960-01-07'
+      thread: china-foreign
+      also:
+      - united-nations
+      - europe-and-the-alliance-britain
+      place: london
+      time: 1960-01-07T15:00Z
+      time_zone: Europe/London
+      follows:
+      - cal.1960-01-07.laos-8
+      c: Parsons, at a Foreign Office meeting, urges early joint talks on how to win a favorable vote of the new African states on the UN moratorium on seating Peking.
+      n: '[FRUS 1958–60, XIX, doc. 324](https://history.state.gov/historicaldocuments/frus1958-60v19/d324) n.3 (the meeting of Jan. 7 at 3 p.m.). Made public: FRUS 1958–60, XIX (1996). To check: Ballantyne''s memorandum of conversation, Jan. 7, 1960, Central Files 793.02/1–760 (cited by FRUS 1958–60, XIX, doc. 324 n.3). See [[cal.1960-01-07.europe-and-the-alliance-britain]]. The order: after [[cal.1960-01-07.laos-8]], the call on Lloyd, who "asked us come back in afternoon" (FRUS 1958–60, XIX, doc. 324). Names: Parsons.'
+      tags:
+      - name:parsons-j-graham
 - add:
     entry:
       id: cal.1960-01-07.china-foreign-3
@@ -140,18 +253,18 @@ ops:
       - united-nations
       place: london
       follows:
-      - cal.1960-01-07.laos-8
+      - cal.1960-01-07.china-foreign-6
       time_range:
       - 1960-01-07T12:00Z
       - 1960-01-07T18:00Z
       time_band: afternoon
       time_zone: Europe/London
-      c: 'Parsons and Barbour with Lloyd on China. Parsons: no change in the U.S. position; asks Britain to go on backing the UN moratorium on seating Peking, on political grounds, and to support the U.S. in the specialized agencies. Lloyd: no new differences; the U.S. carries the main burden of containing Communist China; British policy will go on as it is, in the hope that something will improve. He asks how long the moratorium can hold as African states join: "You must continue to threaten to walk out." With Peking outside, he is not greatly concerned.'
-      n: '[FRUS 1958–60, XIX, doc. 324](https://history.state.gov/historicaldocuments/frus1958-60v19/d324) (telegram 3399 from London, Jan. 8, 11 a.m.; Secret, Priority; Parsons in London Jan. 5–7, n.0; Lloyd''s answer given "this afternoon," after the morning call). Made public: FRUS 1958–60, XIX (1996). See [[cal.1960-01-07.europe-and-the-alliance-britain]]. Names: Parsons, Barbour, Lloyd.'
+      c: 'Parsons and Barbour with Lloyd on China, Dalton and MacDermot present. Parsons: no change in U.S. policy, the GRC recognized and Peking not, long-term too; he asks continued British support for the UN moratorium on seating Peking, and in the specialized agencies, on political grounds, not legalisms. Lloyd: no new differences; the U.S. carries the main burden of containing Communist China; British policy will go on as it is. How long can the moratorium hold as African states join? "You must continue to threaten to walk out." Excluding a government of 650 million is in theory "a nonsense," but does not much concern him.'
+      n: '[FRUS 1958–60, XIX, doc. 324](https://history.state.gov/historicaldocuments/frus1958-60v19/d324) (from Parsons, signed by Barbour, Jan. 8: Lloyd''s answer "this afternoon," after the morning call; Parsons in London Jan. 5–7, n.0). Made public: FRUS 1958–60, XIX (1996). To check: Ballantyne''s memorandum of the conversation, Central Files 611.93/1–760 (cited by FRUS 1958–60, XIX, doc. 324 n.0; in the supplement). See [[cal.1960-01-07.europe-and-the-alliance-britain]]. The order: after [[cal.1960-01-07.china-foreign-6]], the Foreign Office meeting: "I had previously in FonOff meeting urged" (FRUS 1958–60, XIX, doc. 324). Names: Parsons, Barbour, Lloyd.'
       tags:
       - name:parsons-j-graham
-      - name:lloyd-selwyn
       - name:barbour-walworth
+      - name:lloyd-selwyn
 - add:
     entry:
       id: cal.1960-01-08.laos-3
@@ -162,7 +275,7 @@ ops:
       - europe-and-the-alliance-france
       place: paris
       c: 'Pierre Millet, Director of Asian and Oceanic Affairs at the French Foreign Ministry, tells Parsons that Couve de Murville has agreed to accept the British compromise: the SEATO contingency plan 5B/59 to be completed on an informal understanding.'
-      n: '[FRUS 1958–60, XVI, doc. 55](https://history.state.gov/historicaldocuments/frus1958-60v16/d55) (n.2: Barbour''s memorandum of the Paris conversation of Jan. 8, Central Files 379/1–860, in the supplement). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-01-07.laos-8]]. Names: Millet, Parsons, Couve de Murville.'
+      n: '[FRUS 1958–60, XVI, doc. 55](https://history.state.gov/historicaldocuments/frus1958-60v16/d55) n.2 (Robert E. Barbour''s memorandum of the Paris conversation, in the supplement). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-01-07.laos-8]]. Names: Millet, Parsons, Couve de Murville.'
       tags:
       - name:millet-pierre
       - name:parsons-j-graham
@@ -179,10 +292,13 @@ ops:
       - 1960-01-07T10:00Z
       time_band: afternoon
       time_zone: Asia/Taipei
-      c: 'Yen, Yin and Li report to Chiang Kai-shek, Vice President Chen and Chang Chun on the proposed program of accelerated economic development. Chiang, briefed orally and in writing on the eight points Chen accepted on Dec. 30, confirms Chen''s agreement and supports the program. On the first point, a limit on resources for the military, he accepts a formula: the military budget fixed at the present level, raised only for price rises; U.S. military local-currency programs stay subject to mutual agreement and may rise with the cost of modernization.'
-      n: '[FRUS 1958–60, XIX, doc. 325](https://history.state.gov/historicaldocuments/frus1958-60v19/d325) (telegram 553 from Taipei, Jan. 8, noon; Confidential; as reported "earlier that afternoon" of Jan. 7; n.1, Document 323). Made public: FRUS 1958–60, XIX (1996). Names: Chiang Kai-shek. Check: whether "present level" means the current year''s budget or the Executive Yuan''s ceiling for FY 1961; the Chinese were to find out.'
+      c: 'Yen Chia-kan, K. Y. Yin and Li Kwoh-ting report to Chiang Kai-shek, Vice President Chen Cheng and Chang Chun on the proposed program of accelerated economic development. Chiang, told orally and in writing of the eight points Chen accepted Dec. 30, confirms Chen''s agreement to all eight and supports the program. On the first, a limit on resources for the military, he agrees a formula: the military budget held at the "present level," barring a change in the overall situation, and raised only for price rises; U.S. military local-currency programs to stay subject to mutual agreement, so that they may rise with the cost of modernization.'
+      n: '[FRUS 1958–60, XIX, doc. 325](https://history.state.gov/historicaldocuments/frus1958-60v19/d325) (Yager, Jan. 8, noon: the conference "earlier that afternoon" of Jan. 7; n.1, Document 323). Made public: FRUS 1958–60, XIX (1996). Names: Yen Chia-kan, Li Kwoh-ting, Chiang Kai-shek, Chen Cheng.'
       tags:
       - name:chiang-kai-shek
+      - name:yen-chia-kan
+      - name:li-kwoh-ting
+      - name:chen-cheng
 - add:
     entry:
       id: cal.1960-01-07.china-foreign-5
@@ -194,21 +310,57 @@ ops:
       place: taipei
       follows:
       - cal.1960-01-07.china-foreign-4
-      c: Yager of the U.S. Embassy and Haraldson of ICA hear Yen, Yin and Li's report of the talk with Chiang. They tell the Chinese the military-budget formula may be workable, but details must be worked out with the MAAG before a firm proposal goes to Washington. Yin is willing to exchange letters with Haraldson. Their telegram of Jan. 8 asks Washington for early instructions on the content of the exchange, to keep the momentum.
-      n: '[FRUS 1958–60, XIX, doc. 325](https://history.state.gov/historicaldocuments/frus1958-60v19/d325) (telegram 553, Jan. 8, noon; "late yesterday"). Made public: FRUS 1958–60, XIX (1996). See [[cal.1960-01-07.china-foreign-4]].'
+      c: Yager of the Embassy and Haraldson of ICA hear Yen, Yin and Li report their talk with Chiang, and congratulate them. The Chinese cannot say whether Chiang's "present level" means this year's military budget or the Executive Yuan's ceiling for fiscal 1961; they will find out. The Americans say the formula may well be workable, but its details must be settled with the MAAG before a firm proposal goes to Washington.
+      n: '[FRUS 1958–60, XIX, doc. 325](https://history.state.gov/historicaldocuments/frus1958-60v19/d325) ("late yesterday"). Made public: FRUS 1958–60, XIX (1996). See [[cal.1960-01-07.china-foreign-4]]. Names: Yager, Haraldson, Yen Chia-kan, Li Kwoh-ting, Chiang Kai-shek.'
       tags:
+      - name:yager-joseph-a
+      - name:haraldson-wesley-c
+      - name:yen-chia-kan
+      - name:li-kwoh-ting
+      - name:chiang-kai-shek
       - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-01-08.china-foreign-2
+      when: Jan. 8
+      date: '1960-01-08'
+      thread: china-foreign
+      also:
+      - foreign-aid
+      place: taipei
+      time: 1960-01-08T04:00Z
+      time_zone: Asia/Taipei
+      c: 'Yager and Haraldson report Chiang''s support for the accelerated program: it clears the way for the early exchange of letters between Haraldson and Yin, who has said officially that he is willing. They ask early instructions on what the letters should say, so as not to lose the momentum behind the program.'
+      n: '[FRUS 1958–60, XIX, doc. 325](https://history.state.gov/historicaldocuments/frus1958-60v19/d325) (noon). Made public: FRUS 1958–60, XIX (1996). See [[cal.1960-01-07.china-foreign-4]]. Names: Yager, Haraldson, Chiang Kai-shek.'
+      tags:
+      - name:yager-joseph-a
+      - name:haraldson-wesley-c
+      - name:chiang-kai-shek
 - add:
     entry:
       id: cal.1960-01-14.china-foreign
       when: Jan. 14
       date: '1960-01-14'
       thread: china-foreign
+      also:
+      - foreign-aid
       place: taipei
-      c: 'Yin writes Haraldson that the cabinet has approved the Accelerated Economic Growth Program and Chiang approved in principle its 19 measures: to encourage savings, set up a capital market, improve the climate for private investment, and reform taxes, the budget and banking. One item holds defense spending at the current level, with allowance for inflation.'
-      n: '[FRUS 1958–60, XIX, doc. 325](https://history.state.gov/historicaldocuments/frus1958-60v19/d325) (n.2: telegram 581 from Taipei, Jan. 16, Central Files 793.5–MSP/1–1660, and the program, RG 84, FRC 66 A 878). Made public: FRUS 1958–60, XIX (1996). See [[cal.1960-01-07.china-foreign-5]]. Names: Chiang Kai-shek.'
+      c: 'Yin writes Haraldson that the cabinet has approved the Accelerated Economic Growth Program and Chiang approved in principle its 19 measures: to encourage savings, set up a capital market, improve the climate for private investment, and reform taxes, the budget and banking. One holds defense spending at the current level, with allowance for inflation.'
+      n: '[FRUS 1958–60, XIX, doc. 325](https://history.state.gov/historicaldocuments/frus1958-60v19/d325) n.2 (the Embassy''s telegram of Jan. 16 reporting the letter). Made public: FRUS 1958–60, XIX (1996). To check: telegram 581 from Taipei, Jan. 16, 1960, Central Files 793.5–MSP/1–1660, and the program, RG 84, Taipei Embassy Files, FRC 66 A 878 (cited by FRUS 1958–60, XIX, doc. 325 n.2). See [[cal.1960-01-08.china-foreign-2]]. Names: Haraldson, Chiang Kai-shek.'
       tags:
+      - name:haraldson-wesley-c
       - name:chiang-kai-shek
+- add:
+    entry:
+      id: cal.1960-01-09.thailand-2
+      when: Jan. 9
+      date: '1960-01-09'
+      thread: thailand
+      place: bangkok
+      c: The Governor of the Bank of Thailand, also Director of the Budget, advises the National Economic Development Council that the higher baht spending projected in the new budget will not be met by deficit financing through the Bank. The 1959 budget was 7.2 billion baht.
+      n: '[FRUS 1958–60, XV, doc. 540](https://history.state.gov/historicaldocuments/frus1958-60v15/d540) (Johnson: "today"). Made public: FRUS 1958–60, XV (1992). Check: the day; Johnson''s telegram, of 8 a.m. Jan. 9, says "today."'
+      tags:
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-01-09.thailand
@@ -220,11 +372,40 @@ ops:
       place: bangkok
       time: 1960-01-09T01:00Z
       time_zone: Asia/Bangkok
-      c: Johnson, Ambassador at Bangkok, with the country team, urges DLF loans to Thailand covering local-currency as well as foreign-exchange costs of road and irrigation projects, the Department, ICA and DLF having sent no policy. Thailand's sound currency should not be penalized. Roads and irrigation are mostly local cost, so without such loans the DLF has little role. Without U.S. help, the Thais will turn to deficit financing or their reserves. Thais already resent the favor shown uncommitted nations; denial would cast doubt on Dillon's assurances and on their share of the defense burden. Private loans will mostly be under $500,000, too small for the DLF.
-      n: '[FRUS 1958–60, XV, doc. 540](https://history.state.gov/historicaldocuments/frus1958-60v15/d540) (telegram 1835 from Bangkok, Jan. 9, 8 a.m.; Confidential; ¶¶1–9; n.2, telegrams 1535 and 1615). Made public: FRUS 1958–60, XV (1992). Names: Johnson, Dillon. Check: the day; the cable is dated Jan. 9, 8 a.m. Bangkok time, which is the evening of Jan. 8 in Washington.'
+      follows:
+      - cal.1960-01-09.thailand-2
+      c: Johnson, Ambassador at Bangkok, the country team concurring, urges DLF loans to Thailand covering local as well as foreign-exchange costs of road and irrigation projects, State, ICA and the DLF having sent no policy; the issue is as important as any in U.S.–Thai relations since his arrival. Thailand's sound currency should not be penalized. Roads and irrigation are mostly local cost, so without such loans the DLF has almost no role. Denied, the Thais will turn to deficit financing or their reserves; they already resent the favor shown uncommitted nations, and Dillon's assurances to Thanat would be put in doubt.
+      n: '[FRUS 1958–60, XV, doc. 540](https://history.state.gov/historicaldocuments/frus1958-60v15/d540) (8 a.m.; n.2, the telegrams of Dec. 10 and 30, 1959, on the delay; n.3, Dillon''s talks with Thanat at Wellington, Apr. 8, 1959, and in Washington, Sept. 29, 1959). Made public: FRUS 1958–60, XV (1992). See [[cal.1960-01-09.thailand-2]]. The order: after [[cal.1960-01-09.thailand-2]], which the telegram reports. Names: Johnson, Dillon, Thanat Khoman.'
       tags:
       - name:johnson-u-alexis
       - name:dillon-c-douglas
+      - name:thanat-khoman
+- add:
+    entry:
+      id: cal.1960-01-09.thailand-3
+      when: By Jan. 9
+      date: '1960-01-09'
+      thread: thailand
+      also:
+      - foreign-aid
+      c: Johnson explains to Edwin Kirby, Deputy Managing Director of the DLF, the economic implications of the DLF's loan policy for Thailand.
+      n: '[FRUS 1958–60, XV, doc. 540](https://history.state.gov/historicaldocuments/frus1958-60v15/d540). Made public: FRUS 1958–60, XV (1992). See [[cal.1960-01-09.thailand]]. Names: Johnson, Kirby. Check: the day and the place.'
+      tags:
+      - name:johnson-u-alexis
+      - name:kirby-edwin-l
+- add:
+    entry:
+      id: cal.1960-01-06.cambodia
+      when: Jan. 6
+      date: '1960-01-06'
+      thread: cambodia
+      also:
+      - thailand
+      place: bangkok
+      c: 'The Embassy at Bangkok answers the Department''s suggestion of a full démarche to the Thai on Sihanouk: the cart before the horse; Thai cooperation can be sought only once a definite improvement in Cambodia can be shown.'
+      n: '[FRUS 1958–60, XVI, doc. 130](https://history.state.gov/historicaldocuments/frus1958-60v16/d130) (Askew''s account; n.2, dated Jan. 6). Made public: FRUS 1958–60, XVI (1992). To check: telegram 1801 from Bangkok, Jan. 6, 1960, Central Files 651H.92/1–660 (cited by FRUS 1958–60, XVI, doc. 130 n.2). Names: Sihanouk.'
+      tags:
+      - name:norodom-sihanouk
 - add:
     entry:
       id: cal.1960-01-08.cambodia
@@ -234,12 +415,32 @@ ops:
       also:
       - thailand
       place: washington
-      c: 'Askew, Officer in Charge of Cambodian Affairs, to Anderson: Bangkok''s reply quashes the proposed full démarche to the Thai on Sihanouk, holding that improvement in Cambodia must come first. Askew thinks Thai and Vietnamese cooperation would bring it, and that Sihanouk may hide any improvement until surer of Western protection. Another line: the Preah Vihear temple case. Son Sann could return Thanat Khoman''s visit to Phnom Penh with headway on the dispute: an interim agreement for joint administration, each side reserving its sovereignty claim, the International Court proceedings suspended. Salans to examine the law.'
-      n: '[FRUS 1958–60, XVI, doc. 130](https://history.state.gov/historicaldocuments/frus1958-60v16/d130) (Secret; FE/SEA (Cambodia) Files: Lot 63 D 73; n.5, Usher''s notes: Trimble has suggested the visit to Son Sann, who seemed receptive, and Trimble should pursue it first; Anderson approved). Made public: FRUS 1958–60, XVI (1992). Names: Sihanouk, Son Sann, Thanat Khoman. Check: the day of Usher''s notes and Anderson''s approval.'
+      c: 'Askew, Officer in Charge of Cambodian Affairs, to Anderson: Bangkok''s reply quashes for now the proposed full démarche to the Thai on Sihanouk. Askew thinks Thai and Vietnamese cooperation would itself bring the improvement in Cambodia that Bangkok wants first, and that Sihanouk may hide any improvement until surer of Western protection. Another line: the Preah Vihear temple case. Son Sann could return Thanat''s visit to Phnom Penh with headway on it: an interim agreement for joint administration, each side reserving its claim to sovereignty, the International Court proceedings suspended. Salans is to look at the law.'
+      n: '[FRUS 1958–60, XVI, doc. 130](https://history.state.gov/historicaldocuments/frus1958-60v16/d130) (drafted by Askew, cleared by Swezey, sent through Usher). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-01-06.cambodia]]. Names: Askew, Anderson, Sihanouk, Son Sann, Thanat Khoman, Salans.'
       tags:
+      - name:askew-laurin-b
+      - name:anderson-daniel-v
       - name:norodom-sihanouk
       - name:son-sann
       - name:thanat-khoman
+      - name:salans-carl-f
+- add:
+    entry:
+      id: cal.1960-01.cambodia
+      when: Jan., after the 8th
+      date: '1960-01'
+      at: after 1960-01-08
+      thread: cambodia
+      also:
+      - thailand
+      c: 'Usher, on Askew''s memorandum: Phnom Penh has reported, by a telegram of "Sunday," that Trimble has suggested the return visit to Son Sann, who seemed receptive; Trimble should pursue it before more detailed instructions go out. Anderson approves.'
+      n: '[FRUS 1958–60, XVI, doc. 130](https://history.state.gov/historicaldocuments/frus1958-60v16/d130) n.5 (Usher''s notes on the source text). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-01-08.cambodia]]. Names: Usher, Trimble, Son Sann, Anderson. Check: the day of Usher''s notes and Anderson''s approval, and of the Phnom Penh telegram of "Sunday" (Jan. 3 or Jan. 10).'
+      tags:
+      - name:usher-richard-e
+      - name:trimble-william-c
+      - name:son-sann
+      - name:anderson-daniel-v
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-01-08.middle-east-4
@@ -249,8 +450,8 @@ ops:
       also:
       - foreign-aid
       place: washington
-      c: 'Dillon, Acting Secretary, tells Israeli Ambassador Harman that the Department has no further political objection to financing the $15 million foreign-exchange cost of the Central Israel Water Conduit; means are under study: perhaps an intermediate lender, in two stages, $10 million then $5 million. A DLF application goes first to the Export–Import Bank. He hands Harman a note reaffirming that unified development of the Jordan River system best serves the riparians, noting Israel''s depletion figures from the November talks and its assurance that it will do nothing against the Johnston Plan. He hopes the loan will not be publicized; Harman has no interest in publicity.'
-      n: '[FRUS 1958–60, XIII, doc. 114](https://history.state.gov/historicaldocuments/frus1958-60v13/d114) (telegram to Tel Aviv, Jan. 9, 6:11 p.m., from an uncleared memorandum of conversation; Secret, Limit Distribution; n.2, memorandum of Jan. 8, Central Files 884A.2614/1–860). Made public: FRUS 1958–60, XIII (1992). Names: Dillon, Harman.'
+      c: 'Dillon, Acting Secretary, tells Israeli Ambassador Harman the Department has no further political objection to financing the $15 million foreign-exchange cost of the Central Israel Water Conduit; the means are under study, perhaps an intermediate lender, perhaps two stages, $10 million then $5 million. A DLF application goes first to the Export–Import Bank. He hands Harman a note: unified development of the Jordan system serves the riparians best; Israel''s depletion figures of the November talks are noted; its assurance welcomed that it will do nothing against the Johnston Plan. He hopes the aid will not be publicized; Harman: Israel has no interest in that.'
+      n: '[FRUS 1958–60, XIII, doc. 114](https://history.state.gov/historicaldocuments/frus1958-60v13/d114) (the Department''s telegram to Tel Aviv, Jan. 9, from an uncleared memorandum of conversation). Made public: FRUS 1958–60, XIII (1992). To check: the memorandum of Dillon''s conversation with Harman, Jan. 8, 1960, Central Files 884A.2614/1–860 (cited by FRUS 1958–60, XIII, doc. 114 n.2). Names: Dillon, Harman.'
       tags:
       - name:dillon-c-douglas
       - name:harman-avraham
@@ -261,44 +462,45 @@ ops:
       date: '1960-01-09'
       thread: cuba
       place: washington
-      c: 'Dillon initials his approval of steps 1–7 of the Cuban compensation program. On Wieland''s reservations: he refuses to drop the reference to other Cuban products, so that a tax on selected ones could be considered ("No on other Cuban products"); he makes it "and/or" for the tariff preferences and a sugar fee; he accepts that the trade review follows only if steps 1 and 2 reach no solution. No comment on whether the GATT requires a waiver.'
-      n: '[FRUS 1958–60, VI, doc. 418](https://history.state.gov/historicaldocuments/frus1958-60v06/d418) (n.8; nn.3–5, 7, Dunnigan''s memorandum of Jan. 9 to Devine). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-01-08.cuba-5]]. Names: Dillon, Wieland.'
+      c: 'Dillon initials his approval of steps 1–7 of the Cuban compensation program. On Wieland''s reservations: to freeing a tax on other Cuban products, "No on other Cuban products"; "and/or," not "and," for ending the preferences and a sugar fee; the trade review only if steps 1 and 2 fail, as Wieland asked. No word on whether the GATT requires a waiver.'
+      n: '[FRUS 1958–60, VI, doc. 418](https://history.state.gov/historicaldocuments/frus1958-60v06/d418) n.8 (the approval); nn.3–5, 7 (Dunnigan to Devine, Jan. 9, on Dillon''s answers). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-01-08.cuba-5]]; [[cal.1960-01-08.cuba-7]]. Names: Dillon, Wieland.'
       tags:
       - name:dillon-c-douglas
       - name:wieland-william-a
-      - ok:fields-time
 - add:
     entry:
       id: cal.1960-01-11.defense
       when: Jan. 11
       date: '1960-01-11'
       thread: defense
+      place: offutt
       c: 'Power, SAC commander, to White, Air Force Chief of Staff, on the B-70''s flexibility. It delivers high-yield weapons against hardened targets, carries air-launched ballistic missiles, and uses B-52 runways. Beyond other aircraft: side-looking radar reconnaissance; airlift of its own ground equipment in a pod, to disperse from non-military fields; a three-minute ground alert; loitering in air alert with Mach 3 speed on the go-code; restrike sooner than any other system; a strike close behind the missiles. Power estimates it would cost the Soviet Union about $40 billion to build defenses against it. A modified B-70 could launch satellites.'
-      n: '[FRUS 1958–60, III, microfiche supp., doc. 230](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d230) (No classification marking; 2 pp.; Library of Congress, Thomas D. White Papers; written at Offutt Air Force Base, Nebraska). Made public: FRUS 1958–60, III, microfiche supp. (1996). Names: Power, White.'
+      n: '[FRUS 1958–60, III, microfiche supp., doc. 230](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d230) (Library of Congress, Thomas D. White Papers). Made public: FRUS 1958–60, III, microfiche supp. (1998). Names: Power, White.'
       tags:
       - name:power-thomas-s
       - name:white-thomas-d
 - add:
     entry:
-      id: cal.1960-01-11.europe-and-the-alliance-federal-republic-3
-      when: Jan. 11
-      date: '1960-01-11'
-      thread: europe-and-the-alliance-federal-republic
-      also:
-      - berlin-and-vienna
-      place: west-berlin
-      follows:
-      - cal.1960-01-11.europe-and-the-alliance-federal-republic
-      time_range:
-      - 1960-01-11T11:00Z
-      - 1960-01-11T17:00Z
-      time_band: afternoon
-      time_zone: Europe/Berlin
-      c: 'Adenauer addresses a specially convened House of Representatives, his first speech to the Berlin deputies since 1949. Berlin has used well the DM 12 billion from Bonn. West Germans should criticize the Western allies less. He doubts the summit can improve Berlin''s status: any change would be for the worse, and the Western proposals of July 28 at Geneva are void, the Soviets having rejected them; talks must not resume where they broke off. He endorses Brandt''s five-point declaration of Jan. 7. Brandt replies that some improvement in access should be sought in negotiations.'
-      n: '[FRUS 1958–60, IX, doc. 65](https://history.state.gov/historicaldocuments/frus1958-60v09/d65) (telegram 564 from Berlin, Jan. 11, 8 p.m.; Official Use Only; n.2, Dokumente, Band 4, 1960, 48–52; n.6, Brandt''s reply, 53–55). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-01-11.europe-and-the-alliance-federal-republic]]. Names: Adenauer, Brandt.'
+      id: cal.1960-01-07.cuba-3
+      when: Jan. 7
+      date: '1960-01-07'
+      thread: cuba
+      place: washington
+      c: The Department instructs Bonsal to deliver to the Cuban Government a note, prepared during his consultation in Washington, protesting the illegal acts and abuses of INRA against American property.
+      n: '[FRUS 1958–60, VI, doc. 422](https://history.state.gov/historicaldocuments/frus1958-60v06/d422) n.3 (telegram 963 of Jan. 7). Made public: FRUS 1958–60, VI (1991). To check: telegram 963 to Havana, Jan. 7, 1960, Central Files 837.16/1–760 (cited by FRUS 1958–60, VI, doc. 422 n.3). Names: Bonsal.'
       tags:
-      - name:adenauer-konrad
-      - name:brandt-willy
+      - name:bonsal-philip-w
+- add:
+    entry:
+      id: cal.1960-01-10.cuba
+      when: Jan. 10
+      date: '1960-01-10'
+      thread: cuba
+      place: havana
+      c: Bonsal returns to Havana from consultation in Washington.
+      n: '[FRUS 1958–60, VI, doc. 422](https://history.state.gov/historicaldocuments/frus1958-60v06/d422) n.1. Department statement, [[w.department-of-state-bulletin]], [Feb. 1, 1960, 158](https://archive.org/details/departmentofstat421960unit/page/158/mode/1up) ("returned to Habana on Sunday"). See [[cal.1960-01-07.cuba-3]]. Names: Bonsal.'
+      tags:
+      - name:bonsal-philip-w
 - add:
     entry:
       id: cal.1960-01-11.cuba-3
@@ -306,12 +508,27 @@ ops:
       date: '1960-01-11'
       thread: cuba
       place: havana
-      c: 'Bonsal gives Acting Foreign Minister Fernández Font the U.S. note protesting illegal acts and abuses of INRA against American property, with the U.S. press release, five memoranda on specific cases and three on new ones. American owners who aided Cuba''s development, he says, are treated as enemies; he suggests Cuba name an official to deal full time with such cases. Fernández: the Agrarian Reform Law pays Cubans and aliens alike, in bonds; Cuba will resume compensation talks at any time; some errors may have been made. He will tell President Dorticós and reply. The U.S. will not publish the note.'
-      n: '[FRUS 1958–60, VI, doc. 422](https://history.state.gov/historicaldocuments/frus1958-60v06/d422) (telegram 1605 from Havana, Jan. 11, 5 p.m.; Confidential, Priority; n.2, note 203; n.3, telegram 963 of Jan. 7). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-01-08.cuba-5]]. Names: Bonsal, Dorticós.'
+      c: 'Bonsal gives Acting Foreign Minister Fernández Font the U.S. note protesting illegal acts and abuses of INRA against American property, a copy of the U.S. press release, five memoranda on cases already raised and three on new ones. American owners who aided Cuba''s development, he says, are treated as enemies; he suggests Cuba name an official to deal full time with such cases. Fernández: the Agrarian Reform Law pays Cubans and aliens alike, in bonds; Cuba will resume compensation talks at any time; some errors may have been made. He will tell President Dorticós and reply. The note itself will not be published.'
+      n: '[FRUS 1958–60, VI, doc. 422](https://history.state.gov/historicaldocuments/frus1958-60v06/d422) (Bonsal, Jan. 11, 5 p.m.; n.2, note 203). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-01-07.cuba-3]]; [[cal.1960-01-10.cuba]]; [[cal.1960-01-08.cuba-5]]. Names: Bonsal, Dorticós.'
       tags:
       - name:bonsal-philip-w
       - name:dorticos-torrado-osvaldo
       - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-01-11.cuba-5
+      when: Jan. 11
+      date: '1960-01-11'
+      thread: cuba
+      place:
+      - washington
+      - havana
+      follows:
+      - cal.1960-01-11.cuba-3
+      c: 'The Department, in a statement, says Bonsal has delivered that day a note protesting Cuban officials'' denial of U.S. citizens'' rights of ownership under Cuban and international law: land and buildings seized and occupied without court orders, often without written authority; equipment, cattle and timber taken, pastures plowed under, without the owners'' consent, inventories or receipts, in the name of the National Agrarian Reform Institute; a U.S.-registered dredge and tug, worth about half a million dollars, seized. The U.S. backs sound land reform, but Cuba must recognize the rights of Americans who invested in reliance on it. Bonsal gives the release out in Havana.'
+      n: 'Department statement, press release 7, [[w.department-of-state-bulletin]], [Feb. 1, 1960, 158](https://archive.org/details/departmentofstat421960unit/page/158/mode/1up). [FRUS 1958–60, VI, doc. 422](https://history.state.gov/historicaldocuments/frus1958-60v06/d422) (Bonsal: "Have given out press release here as agreed"). See [[cal.1960-01-11.cuba-3]]. The order: after [[cal.1960-01-11.cuba-3]], the note the statement says was "delivered today." Names: Bonsal.'
+      tags:
+      - name:bonsal-philip-w
 - add:
     entry:
       id: cal.1960-01-11.europe-and-the-alliance-france
@@ -321,12 +538,35 @@ ops:
       also:
       - defense
       place: washington
-      c: 'Eisenhower to Norstad, in reply to his of Jan. 7, on his talk with De Gaulle. They spoke longest of coordinating NATO air defense: without single control, forces cannot be massed at the point of greatest danger. De Gaulle: if Italy were attacked, French aircraft sent there would leave France defenseless; the defense of France is a French responsibility; no soldier can feel enthusiasm for an "Allied command." He would leave the present arrangement as it is but objects to further integration of French forces in NATO. De Gaulle cannot see Norstad before mid-January. Eisenhower: if each nation goes its own way, NATO is destroyed.'
-      n: '[FRUS 1958–60, VII, pt. 1, doc. 248](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d248) (Secret; Whitman File, ACW Diary; unsigned copy; n.1, Document 247). Made public: FRUS 1958–60, VII, pt. 1 (1993). Names: Eisenhower, Norstad, De Gaulle. Check: the day of the talk with De Gaulle; the letter does not date it.'
+      c: 'Eisenhower to Norstad, answering his of Jan. 7, on his talk with de Gaulle. They spoke longest of air defense in NATO: Eisenhower argued that only single control can mass forces at the point of greatest danger. De Gaulle: if Italy were attacked, French aircraft sent there would leave France defenseless; the "defense of France is a French responsibility"; no soldier can feel enthusiasm for an "Allied command"; he will leave present arrangements but objects to any further integration of French forces. Eisenhower urged equal footing for all and nothing centrifugal. De Gaulle cannot see Norstad before mid-January. If each nation goes its own way, NATO is destroyed.'
+      n: '[FRUS 1958–60, VII, pt. 1, doc. 248](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d248) (unsigned copy). The talk: alone at the Élysée, the morning of Dec. 19, 1959 ([FRUS 1958–60, VII, pt. 2, doc. 150](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d150), the date). Made public: FRUS 1958–60, VII, pt. 1 (1993). Names: Eisenhower, Norstad, de Gaulle.'
       tags:
       - name:eisenhower-dwight-d
       - name:norstad-lauris
       - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1960-01-10.european-community-2
+      when: Jan. 10
+      date: '1960-01-10'
+      thread: european-community
+      also:
+      - italy
+      place: washington
+      c: Perrone Capano, the Italian Chargé, tells Dillon his Government fears the United States will make large concessions to the British over the EEC to win unanimity on other issues.
+      n: '[FRUS 1958–60, VII, pt. 1, doc. 96](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d96) n.4. Made public: FRUS 1958–60, VII, pt. 1 (1993). To check: the memorandum of conversation, Jan. 10, 1960, Secretary''s Memoranda of Conversation, Lot 64 D 199 (cited by FRUS 1958–60, VII, pt. 1, doc. 96 n.4). See [[cal.1960-01-10.european-community]]. Names: Dillon.'
+      tags:
+      - name:dillon-c-douglas
+- add:
+    entry:
+      id: cal.1960-01-11.european-community-2
+      when: By Jan. 11
+      date: '1960-01-11'
+      thread: european-community
+      c: The Swedish and Swiss Governments have expressed fears that the Paris meeting was called in haste and will harm both the OEEC and EFTA.
+      n: '[FRUS 1958–60, VII, pt. 1, doc. 96](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d96) n.3 (and Heathcoat-Amory to Dillon, Jan. 11: the Swedes and Swiss "worried about the US proposals"). Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-01-10.european-community]]. Check: the day.'
+      tags:
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-01-11.european-community
@@ -338,12 +578,27 @@ ops:
       place: paris
       time: 1960-01-11T16:00Z
       time_zone: Europe/Paris
-      c: 'Dillon and Heathcoat-Amory, at the British Embassy, on remaking the OEEC. Dillon refines his proposal: officials of the twenty governments meet in the spring; a working group of three, one each from EFTA, the EEC and the other OEEC states, an American the third, drafts papers for them, not for ministers; the OEEC staff does not do the study; those who agree proceed and others may join. A restricted group is needed for trade, and one for aid, which is no new pool. Lee would end the "13 plus" group this week and form a trade group of eight. Amory calls the plan "a great advance."'
-      n: '[FRUS 1958–60, VII, pt. 1, doc. 96](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d96) (memorandum of conversation MC/1, 5 p.m.; Limited Official Use; drafted by Tuthill Jan. 13; held at the British Embassy; also present Burgess, Upton, Leddy, Lee and Gore-Booth). Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-01-10.european-community]]. Names: Dillon, Heathcoat-Amory, Burgess.'
+      c: 'Dillon and Heathcoat-Amory, at the British Embassy, on remaking the OEEC. Amory: Britain welcomes the U.S. initiative. Dillon refines his proposal: officials of the twenty governments meet in the spring, working from papers by a group of three, one each from EFTA, the EEC and the other OEEC states, an American the third, Burgess the U.S. nominee; those who agree go ahead, others may join; no study by the OEEC staff; no new aid pool. Amory: "a great advance." Restricted groups are needed for trade and for aid. Lee: end the "13 plus" this week; a trade group of eight.'
+      n: '[FRUS 1958–60, VII, pt. 1, doc. 96](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d96) (5 p.m.; drafted by Tuthill Jan. 13; also present Upton, Leddy and Gore-Booth). Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-01-10.european-community]]. Names: Dillon, Heathcoat-Amory, Burgess, Lee.'
       tags:
       - name:dillon-c-douglas
       - name:heathcoat-amory-derick
       - name:burgess-w-randolph
+      - name:lee-frank
+- add:
+    entry:
+      id: cal.1960-01-12.european-community-4
+      when: Jan. 12
+      date: '1960-01-12'
+      thread: european-community
+      also:
+      - trade
+      place: paris
+      c: The first ministerial meeting of the European Free Trade Association, in Paris. Lee had hoped the day before that it might accept Dillon's proposal in principle.
+      n: '[FRUS 1958–60, VII, pt. 1, doc. 96](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d96), n.2 (the meeting) and text (Lee). See [[cal.1960-01-11.european-community]]. Names: Lee, Dillon.'
+      tags:
+      - name:lee-frank
+      - name:dillon-c-douglas
 - add:
     entry:
       id: cal.1960-01-11.laos-2
@@ -353,10 +608,13 @@ ops:
       place: vientiane
       time: 1960-01-11T12:00Z
       time_zone: Asia/Vientiane
-      c: 'Smith, Ambassador at Vientiane, to Cumming and Parsons: conservatives can still win a majority against the NLHX in the elections, probably mid-May, only if the rift from the crisis is healed and one list, acceptable to the King, Phoumi and Phoui, is formed. He doubts it without strong U.S. intervention. He asks leave to sound out a U.S. political action program: a joint national committee, with Phoui and Phoumi, Pheng Phongsavan chairman, to choose a single list; an electoral law changed to single-seat Muong districts, or two-stage voting. The army''s psychological warfare units and six-man teams already help local branches of the Committee for the Defense of National Interests.'
-      n: '[FRUS 1958–60, XVI, doc. 323](https://history.state.gov/historicaldocuments/frus1958-60v16/d323) (telegram 1980 from Vientiane, Jan. 11, 7 p.m.; Top Secret, Priority; partly not declassified; n.2, the editorial note). Made public: FRUS 1958–60, XVI (1992). Names: Parsons, Phoumi Nosavan, Phoui Sananikone, Pheng Phongsavan.'
+      c: 'Smith, Ambassador at Vientiane, to Cumming and Parsons: the conservatives can still win a majority against the NLHX in the elections, likely mid-May, only if the rift of the crisis is healed and a single list agreeable to the King, Phoumi and Phoui is formed soon; he doubts it without strong U.S. intervention. The army''s psychological warfare units and six-man teams already help local CDNI branches. He asks leave to sound out a U.S. political action program: a joint national committee, Phoui and Phoumi on it, Pheng Phongsavan chairman, to choose one list; the electoral law changed to single-seat Muong districts, or two-stage voting.'
+      n: '[FRUS 1958–60, XVI, doc. 323](https://history.state.gov/historicaldocuments/frus1958-60v16/d323) (7 p.m.; partly not declassified; n.2, the editorial note). Made public: FRUS 1958–60, XVI (1992). Names: Smith, Cumming, Parsons, Savang Vatthana, Phoumi Nosavan, Phoui Sananikone, Pheng Phongsavan.'
       tags:
+      - name:smith-horace-h
+      - name:cumming-hugh-s-jr
       - name:parsons-j-graham
+      - name:savang-vatthana
       - name:phoumi-nosavan
       - name:phoui-sananikone
       - name:pheng-phongsavan
@@ -367,12 +625,12 @@ ops:
       date: '1960-01-11'
       thread: cuba
       place: washington
-      c: Belk to Lay, three more questions from the NSC staff for the Planning Board's talk on Cuba. Could a situation arise in which U.S. military intervention in Cuba would be in the national interest? Should the U.S. close its eyes to Cuban and Dominican exile groups working from the mainland, or take strict measures, the question Attorney General Rogers put in the Council? The Board is to consider the paper on Cuban nickel, and the size of the U.S. nickel stockpile.
-      n: '[FRUS 1958–60, VI, doc. 420](https://history.state.gov/historicaldocuments/frus1958-60v06/d420) (n.4, Belk to Lay, Jan. 11; Eisenhower Library, Project "Clean Up" Records). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-01-08.cuba-6]], [[cal.1960-01-11.cuba]]. Names: Lay, Rogers.'
+      c: Belk to Lay, three more questions from the NSC staff for the Planning Board's talk on Cuba. Could a situation arise in which U.S. military intervention in Cuba would serve the national interest? Should the U.S. close its eyes to anti-Castro activity by Cuban and Dominican exile groups on the mainland, or take strict measures, as Attorney General Rogers asked in the Council? And the paper on Cuban nickel, with the size of the U.S. nickel stockpile.
+      n: '[FRUS 1958–60, VI, doc. 420](https://history.state.gov/historicaldocuments/frus1958-60v06/d420) n.4 (Belk to Lay, Jan. 11). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-01-08.cuba-6]]. Names: Belk, Lay, Rogers.'
       tags:
+      - name:belk-samuel-e
       - name:lay-james-s-jr
       - name:rogers-william-p
-      - ok:fields-time
 - add:
     entry:
       id: cal.1960-01-11.middle-east-4
@@ -380,8 +638,8 @@ ops:
       date: '1960-01-11'
       thread: middle-east
       place: beirut
-      c: Lebanon's Foreign Minister Oueini summons the French Ambassador over a report that Mrs. Meir, in Paris a month earlier, said Israel could count on French support for its plan to divert the Jordan's waters. If true, he says, Lebanese friendship for France, the only Arab state besides the Maghreb's that keeps relations with it, is at an end.
-      n: '[FRUS 1958–60, XIII, doc. 115](https://history.state.gov/historicaldocuments/frus1958-60v13/d115) (telegram 2209 from Beirut, Jan. 12, 2 p.m.; Oueini''s account to McClintock, "yesterday"). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-01-08.middle-east-4]]. Names: Oueini, Meir.'
+      c: Lebanon's Foreign Minister Oueini summons the French Ambassador over a report that Mrs. Meir, in Paris a month earlier, said Israel could count on French support for its plan to divert the Jordan's waters. If true, he says, Lebanese friendship for France, which Lebanon alone among Arab states but those of the Maghreb has kept, is at an end.
+      n: '[FRUS 1958–60, XIII, doc. 115](https://history.state.gov/historicaldocuments/frus1958-60v13/d115) (Oueini''s account to McClintock: "yesterday"). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-01-08.middle-east-4]]. Names: Oueini, Meir.'
       tags:
       - name:oueini-hussein
       - name:meir-golda
@@ -397,11 +655,50 @@ ops:
       - 1960-01-12T10:00Z
       time_band: morning
       time_zone: Asia/Beirut
-      c: 'Oueini calls in U.S. Ambassador McClintock. After seeing Nasser at Cairo and the UAR–Jordan–Lebanon committee on the Jordan waters, he warns that if Israel''s plan to divert the Jordan to the Negev goes on without safeguards, Arab governments will take military action in self-defense: the UAR and Jordan, Iraq going along, Saudi Arabia supporting, Lebanon passing Syrian troops and joining in. He asks the U.S. to restrain Israel, and some sign of it before the Arab League council meets at Cairo after the first week of February. McClintock will urge study of ways to exert a moderating influence.'
-      n: '[FRUS 1958–60, XIII, doc. 115](https://history.state.gov/historicaldocuments/frus1958-60v13/d115) (telegram 2209 from Beirut, Jan. 12, 2 p.m.; Secret, Limited Distribution; "this morning"; n.2, telegram 2088 of Dec. 31, 1959). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-01-08.middle-east-4]]. Names: Oueini, McClintock, Nasser.'
+      c: 'Oueini calls in McClintock. Back from Cairo, where he saw Nasser and sat with the UAR–Jordan–Lebanon committee on the Jordan waters, he warns that if Israel''s plan to divert the Jordan to the Negev goes on without safeguards, the Arab governments will act militarily in self-defense: the UAR and Jordan, Iraq going along, Saudi Arabia in support, Lebanon passing Syrian troops and fighting. Desalting would not stir the same feeling: "The Jordan is our river." He asks a sign of U.S. restraint on Israel before the Arab League council at Cairo in February. McClintock will urge study of it, and advises him to see the British Ambassador.'
+      n: '[FRUS 1958–60, XIII, doc. 115](https://history.state.gov/historicaldocuments/frus1958-60v13/d115) (McClintock, Jan. 12, 2 p.m.: "this morning"; n.2, his telegram of Dec. 31, 1959, on the censoring of Israeli desalting news). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-01-08.middle-east-4]]. Names: Oueini, McClintock, Nasser.'
       tags:
       - name:oueini-hussein
+      - name:mcclintock-robert
       - name:nasser-gamal-abdel
+- add:
+    entry:
+      id: cal.1960-01-12.middle-east-2
+      when: Jan. 12
+      date: '1960-01-12'
+      thread: middle-east
+      place: beirut
+      follows:
+      - cal.1960-01-12.middle-east
+      c: Oueini goes from McClintock to Parliament's Foreign Affairs Commission, free to tell it he has discussed the threat of the Jordan diversion with the American Ambassador, as McClintock agreed, provided he says why, their shared wish to keep the peace.
+      n: '[FRUS 1958–60, XIII, doc. 115](https://history.state.gov/historicaldocuments/frus1958-60v13/d115) ("going from this interview with me"). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-01-12.middle-east]]. Names: Oueini, McClintock. Check: that the meeting took place as he said.'
+      tags:
+      - name:oueini-hussein
+      - name:mcclintock-robert
+- add:
+    entry:
+      id: cal.1960-01-12.cyprus
+      when: Jan. 12
+      date: '1960-01-12'
+      thread: cyprus
+      place: nicosia
+      time: 1960-01-12T11:00Z
+      time_zone: Asia/Nicosia
+      c: The Consulate General at Nicosia reports to the Department; its one page is not declassified.
+      n: '[FRUS 1958–60, X, pt. 1, doc. 340](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d340) (telegram 296, 1 p.m.; Secret; the heading alone printed). Made public: FRUS 1958–60, X, pt. 1 (1993).'
+      tags: []
+- add:
+    entry:
+      id: cal.1960-01-12.middle-east-3
+      when: Jan. 12
+      date: '1960-01-12'
+      thread: middle-east
+      place: washington
+      time: 1960-01-12T19:30Z
+      time_zone: America/New_York
+      c: A record made at 2:30 p.m., kept in the White House's Project Clean Up files and printed among FRUS's documents on Iraq; its four and a half pages are not declassified, and what it records is not given.
+      n: '[FRUS 1958–60, XII, doc. 212](https://history.state.gov/historicaldocuments/frus1958-60v12/d212) (memorandum for the record; Top Secret; the heading alone printed). Made public: FRUS 1958–60, XII (1993).'
+      tags: []
 - add:
     entry:
       id: cal.1960-01-12.indonesia-3
@@ -412,7 +709,7 @@ ops:
       - defense
       place: washington
       c: 'Felt, CINCPAC, to the JCS on U.S. relations with the Indonesian services. U.S. military aid has had a salutary effect on the Army; its high command now seems staunchly pro-American and anti-Communist; the Navy is swinging the same way despite Soviet bloc aid. The Air Force has accepted no offer: training for 100 students, $1.5 million of communications equipment, search and rescue help, visits to USAF bases. Its chief of staff, deputy and intelligence chief are called Communist sympathizers. MILTAG''s chief and the Embassy recommend leaving the USAF representative''s billet vacant until the Air Force leaders show interest.'
-      n: '[FRUS 1958–60, XVII, doc. 238](https://history.state.gov/historicaldocuments/frus1958-60v17/d238) (Secret; OASD/ISA Records: FRC 64 A 2170; based on a report by Lt. Col. McKenzie of MILTAG). Made public: FRUS 1958–60, XVII (1994). Names: Felt.'
+      n: '[FRUS 1958–60, XVII, doc. 238](https://history.state.gov/historicaldocuments/frus1958-60v17/d238) (based on a report by Lt. Col. McKenzie, late of MILTAG). Made public: FRUS 1958–60, XVII (1994). Names: Felt.'
       tags:
       - name:felt-harry-d
 - add:
@@ -422,8 +719,8 @@ ops:
       date: '1960-01-12'
       thread: testing
       place: washington
-      c: 'Principals again on the threshold, Merchant presiding. Gates: Defense questions the idea; if political reasons require it, 5.0, with no details in the first presentation; it needs research first. McCone, for the AEC, accepts 4.75 if the U.S. first reaffirms it will agree to a ban only where monitoring is adequate; keep the moratorium day to day, and if no threshold is adopted, table the phased treaty of April 13, atmosphere first. Gray doubts the President should propose a threshold the Soviets will refuse. Kistiakowsky: a threshold is unavoidable in practice. Merchant: Herter leans to it; to be checked with him.'
-      n: '[FRUS 1958–60, III, doc. 239](https://history.state.gov/historicaldocuments/frus1958-60v03/d239) (memorandum of conversation; Secret; Lot 64 D 199; drafted by Baker, approved by M Jan. 20; attached, the Defense paper and the AEC paper). Made public: FRUS 1958–60, III (1996). See [[cal.1960-01-08.testing]]. Names: Merchant, Gates, McCone, Gray, Kistiakowsky, Herter.'
+      c: 'Principals again on the threshold, Merchant presiding. Gates: Defense questions the idea; if politics requires it, 5.0, no details at first; much research is needed; why not table a phased atmospheric treaty? McCone: the AEC accepts 4.75 if the U.S. first reaffirms it will ban tests only where monitoring is adequate; keep the moratorium day to day; failing a threshold, table the phased treaty of April 13, atmosphere first. Gray doubts the President should propose a threshold the Soviets will refuse. Kistiakowsky: a threshold is unavoidable in practice. Merchant: Herter leans to it; he will be consulted. The AEC caveat agreed as consistent with policy.'
+      n: '[FRUS 1958–60, III, doc. 239](https://history.state.gov/historicaldocuments/frus1958-60v03/d239) (drafted by Baker; with the Defense and AEC papers). Made public: FRUS 1958–60, III (1996). To check: [[w.kistiakowsky-scientist-at-the-white]], 226 (cited by FRUS 1958–60, III, doc. 239 n.0). See [[cal.1960-01-08.testing]]. Names: Merchant, Gates, McCone, Gray, Kistiakowsky, Herter.'
       tags:
       - name:merchant-livingston-t
       - name:gates-thomas-s-jr
@@ -441,10 +738,23 @@ ops:
       - economy
       place: paris
       c: Pinay resigns as Finance Minister from Debré's cabinet. Baumgartner, Governor of the Bank of France, replaces him.
-      n: '[FRUS 1958–60, VII, pt. 2, doc. 154](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d154) (n.1, the editors; telegram 3115 from Paris, Jan. 13, with the text of Pinay''s statement). Made public: FRUS 1958–60, VII, pt. 2 (1993). See [[cal.1960-01-08.europe-and-the-alliance-france-2]]. Names: Pinay, Debré. Check: the day of Baumgartner''s appointment; the Embassy that evening calls him the likely successor.'
+      n: '[FRUS 1958–60, VII, pt. 2, doc. 154](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d154) n.1 (the editors; the Embassy''s telegram of Jan. 13 with Pinay''s statement). See [[cal.1960-01-06.europe-and-the-alliance-france-2]]; [[cal.1960-01-08.europe-and-the-alliance-france-2]]. Names: Pinay, Debré. Check: the day of Baumgartner''s appointment; the Embassy that evening calls him the likely successor.'
       tags:
       - name:pinay-antoine
       - name:debre-michel
+- add:
+    entry:
+      id: cal.1960-01-13.europe-and-the-alliance-france-3
+      when: By Jan. 13
+      date: '1960-01-13'
+      thread: europe-and-the-alliance-france
+      also:
+      - europe-and-the-alliance
+      c: De Gaulle tells Pinay the government will go on favoring the Atlantic Alliance but will insist that the United States and France take part on an equal footing in its development and modernization; he knows of Pinay's public criticisms and cannot countenance them.
+      n: '[FRUS 1958–60, VII, pt. 2, doc. 154](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d154) (Houghton: "reliably reported"). Made public: FRUS 1958–60, VII, pt. 2 (1993). See [[cal.1960-01-13.europe-and-the-alliance-france]]. Names: de Gaulle, Pinay. Check: the day.'
+      tags:
+      - name:de-gaulle-charles
+      - name:pinay-antoine
 - add:
     entry:
       id: cal.1960-01-13.europe-and-the-alliance-france-2
@@ -454,16 +764,17 @@ ops:
       also:
       - europe-and-the-alliance
       place: paris
+      time: 1960-01-13T18:00Z
+      time_zone: Europe/Paris
       follows:
       - cal.1960-01-13.europe-and-the-alliance-france
-      c: Houghton, for the Embassy, on Pinay's resignation. Pinay left from unhappiness over NATO, European integration, economic policy and De Gaulle's way of governing, and to be placed to succeed him; De Gaulle and Debré were irritated by his independence. De Gaulle told Pinay the government would favor the Atlantic Alliance but require the U.S. and France to take part on an equal footing, and that he would not countenance Pinay's public criticism. The Independents, hostile to the government for six months, will try to profit; the MRP gains weight. No change in De Gaulle's policy. Baumgartner, the likely successor, is a symbol of financial conservatism. The first test is the 1961 budget.
-      n: '[FRUS 1958–60, VII, pt. 2, doc. 154](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d154) (telegram 3124 from Paris, Jan. 13, 7 p.m.; Confidential, Priority; ¶¶1–9). Made public: FRUS 1958–60, VII, pt. 2 (1993). See [[cal.1960-01-13.europe-and-the-alliance-france]]. Names: Houghton, Pinay, De Gaulle, Debré.'
+      c: 'Houghton, for the Embassy, on Pinay''s resignation. Pinay left unhappy over NATO, European integration, economic policy and de Gaulle''s way of governing, and placed to succeed him; de Gaulle and Debré were irritated by his independence. The Independents, hostile to the government for six months, will try to profit, and the MRP gains weight. His going removes the chief advocate of close cooperation with the U.S. in NATO but signals no change in de Gaulle''s policy. Baumgartner, the likely successor, is a symbol of financial conservatism; the first test of policy is the 1961 budget.'
+      n: '[FRUS 1958–60, VII, pt. 2, doc. 154](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d154) (7 p.m.). Made public: FRUS 1958–60, VII, pt. 2 (1993). See [[cal.1960-01-13.europe-and-the-alliance-france]]. Names: Houghton, Pinay, de Gaulle, Debré.'
       tags:
+      - name:houghton-amory
       - name:pinay-antoine
       - name:de-gaulle-charles
       - name:debre-michel
-      - name:houghton-robert-b
-      - ok:fields-time
 - add:
     entry:
       id: cal.1960-01-22.european-community
@@ -473,9 +784,11 @@ ops:
       also:
       - trade
       place: washington
-      c: 'Beale replies to Morse''s letter of Jan. 8: the Department of State is committed to the EEC''s liberalization of agricultural tariffs.'
-      n: '[FRUS 1958–60, VII, pt. 1, doc. 94](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d94) (n.5; the reply not printed; EUR/RPE Files: Lot 65 D 265). Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-01-08.european-community]].'
-      tags: []
+      c: 'Beale answers Morse''s letter of Jan. 8: the Department of State is committed to the liberalization of agricultural tariffs by the EEC.'
+      n: '[FRUS 1958–60, VII, pt. 1, doc. 94](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d94) n.5 (the reply not printed). Made public: FRUS 1958–60, VII, pt. 1 (1993). See [[cal.1960-01-08.european-community]]. Names: Beale, Morse.'
+      tags:
+      - name:beale-wilson-t-m-jr
+      - name:morse-true-d
 - add:
     entry:
       id: cal.1960-01-07.berlin-and-vienna
@@ -486,22 +799,57 @@ ops:
       - europe-and-the-alliance-federal-republic
       place: west-berlin
       c: Brandt, Mayor of West Berlin, makes a five-point declaration on Berlin policy.
-      n: '[FRUS 1958–60, IX, doc. 65](https://history.state.gov/historicaldocuments/frus1958-60v09/d65) (n.5: the Mission''s dispatch of Jan. 8, Central Files 762.00/1–860, and the text in Dokumente, Band 4, 1960, Erster Halbband, 22–24; Adenauer endorses it Jan. 11). Made public: FRUS 1958–60, IX (1993). Names: Brandt. Check: the five points; the text is not read.'
+      n: '[FRUS 1958–60, IX, doc. 65](https://history.state.gov/historicaldocuments/frus1958-60v09/d65) n.5 (Adenauer endorses it Jan. 11; the Mission''s report of Jan. 8). Made public: FRUS 1958–60, IX (1993). To check: Berlin''s G–188 to the Department, Jan. 8, 1960, Central Files 762.00/1–860, and the text in *Dokumente*, Band 4, 1960, Erster Halbband, 22–24 (cited by FRUS 1958–60, IX, doc. 65 n.5). Names: Brandt. Check: the five points; the text is not read.'
       tags:
       - name:brandt-willy
+- edit:
+    id: cal.1960-01-11.europe-and-the-alliance-federal-republic-2
+    base: 09217fd5
+    settles:
+    - 'Check: that the Geneva remark was made in the assembly.'
+    set:
+      time_range:
+      - 1960-01-11T11:00Z
+      - 1960-01-11T17:00Z
+      time_band: afternoon
+      time_zone: Europe/Berlin
+      n: '[FRUS 1958–60, IX, doc. 65](https://history.state.gov/historicaldocuments/frus1958-60v09/d65) (Lightner, Jan. 11, 8 p.m.: "this afternoon addressed specially convened House of Representatives"; n.2, the text in *Dokumente*, Band 4, 1960, 48–52; n.6, Brandt''s reply, 53–55). "英国官方人士说：英国西德对西柏林问题观点不同" ("British Officials Say: Britain and West Germany Differ on West Berlin"), [*Cankao xiaoxi* 参考消息, Jan. 14, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/14/3/), at 3. "阿登纳叫嚷“西柏林地位不能触动”," [*Cankao xiaoxi* 参考消息, Jan. 13, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/13/3/), at 3. See [[cal.1960-01-11.europe-and-the-alliance-federal-republic]]. Names: Adenauer.'
+- primary:
+    id: cal.1960-01-11.europe-and-the-alliance-federal-republic-2
+    text: '[FRUS 1958–60, IX, doc. 65](https://history.state.gov/historicaldocuments/frus1958-60v09/d65)'
+    'on': 'Adenauer, at a special session … compromise on Berlin.'
+- add-words:
+    id: cal.1960-01-11.europe-and-the-alliance-federal-republic-2
+    after: end
+    words: 'His first address to Berlin''s deputies since 1949: Berlin has used well DM 12 billion of Federal aid; West Germans should criticize the allies less; he endorses Brandt''s five-point declaration of Jan. 7. Brandt, replying, asks that some improvement in access be sought.'
+    text: '[FRUS 1958–60, IX, doc. 65](https://history.state.gov/historicaldocuments/frus1958-60v09/d65)'
+- names:
+    id: cal.1960-01-11.europe-and-the-alliance-federal-republic-2
+    add:
+    - Brandt
+    tags:
+    - name:brandt-willy
 - primary:
     id: cal.1960-01-07.europe-and-the-alliance-britain
-    text: '[FRUS 1958–60, XIX, doc. 324](https://history.state.gov/historicaldocuments/frus1958-60v19/d324) (telegram 3399 from London, Jan. 8; Parsons in London Jan. 5–7, n.0). Made public: FRUS 1958–60, XIX (1996).'
+    text: '[FRUS 1958–60, XIX, doc. 324](https://history.state.gov/historicaldocuments/frus1958-60v19/d324) (Parsons in London Jan. 5–7, n.0).'
     'on': J. Graham Parsons of the State Department ends two days of talks in London with British Foreign Office officials, China being one of the main items;
 - primary:
     id: cal.1960-01-07.europe-and-the-alliance-britain
-    text: '[FRUS 1958–60, XVI, doc. 55](https://history.state.gov/historicaldocuments/frus1958-60v16/d55) (telegram 3398 from London, Jan. 8, on Laos and SEATO). Made public: FRUS 1958–60, XVI (1992).'
+    text: '[FRUS 1958–60, XVI, doc. 55](https://history.state.gov/historicaldocuments/frus1958-60v16/d55) (the talk with Lloyd on Laos and SEATO, Jan. 7; n.2, Parsons in Paris Jan. 8).'
     'on': Laos is also taken up.
 - check:
     id: cal.1960-01-07.europe-and-the-alliance-britain
-    text: 'Check: FRUS dates Parsons''s talks in London Jan. 5–7 (XIX, doc. 324 n.0), not two days; his talks with Lloyd on Laos and on China are on Jan. 7: [[cal.1960-01-07.laos-8]], [[cal.1960-01-07.china-foreign-3]].'
+    text: 'Check: FRUS dates Parsons''s talks in London Jan. 5–7 (XIX, doc. 324 n.0), three days, not two; his talks with Lloyd on Laos and on China are on Jan. 7, and he is in Paris Jan. 8 (XVI, doc. 55 n.2): [[cal.1960-01-07.laos-8]], [[cal.1960-01-07.china-foreign-3]], [[cal.1960-01-08.laos-3]].'
+- check:
+    id: cal.1960-01-13.european-community
+    text: 'Check: FRUS dates the first ministerial meeting of EFTA at Paris Jan. 12 (VII, pt. 1, doc. 96 n.2): [[cal.1960-01-12.european-community-4]].'
 - follows:
     id: cal.1960-01-11.cuba
     add:
     - cal.1960-01-11.cuba-4
     basis: 'FRUS 1958–60, VI, doc. 420 n.4: Belk''s three further questions of Jan. 11 are offered "for the Planning Board''s discussion"'
+- follows:
+    id: cal.1960-01-10.european-community
+    add:
+    - cal.1960-01-10.european-community-2
+    basis: 'FRUS 1958–60, VII, pt. 1, doc. 96 n.4 (Perrone Capano''s talk with Dillon "in Washington," the day Dillon flew to Paris)'
