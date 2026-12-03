@@ -5916,14 +5916,18 @@ entries:
     date: '1960-08-16'
     place: san-jose-cr
     thread: latin-america
-    c: Foreign ministers of the American republics at San José, Costa Rica. Trujillo's government condemned for the attempt on Betancourt's life, June 24; members to break relations with it and stop selling it arms.
-    n: 'FRUS 1958–60, V, microfiche supp., doc. [DR–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d26) (the ministers meet at San José, Aug. 16–21; Aug. 20 a resolution condemns the Dominican Republic and calls on all members to break relations). [FRUS 1958–60, V, doc. 340](https://history.state.gov/historicaldocuments/frus1958-60v05/d340) (Herter and Tello, Aug. 16); [FRUS 1958–60, VI, doc. 578](https://history.state.gov/historicaldocuments/frus1958-60v06/d578) (editorial note). [[w.sen-church-alleged-assassination-plots]], 194 (the OAS, after the attempt on Betancourt, "censured the Trujillo government"; not the day, the place or the measures). To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.diederich-trujillo]]. Names: Trujillo, Betancourt.'
+    c: Foreign ministers of the American republics at San José, Costa Rica.{2} Trujillo's government condemned for the attempt on Betancourt's life, June 24; members to break relations with it and stop selling it arms.{3} Venezuela charges the Dominican Government with aggression and intervention; seven Latin American states, Venezuela among them, have already broken relations.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1958–60, V, microfiche supp., doc. VE–43](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ve_d43) (editorial note: the Sixth Meeting of Consultation of the American Foreign Ministers convenes Aug. 16 at San José). FRUS 1958–60, V, microfiche supp., doc. [DR–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d26) (the ministers meet at San José, Aug. 16–21; Aug. 20 a resolution condemns the Dominican Republic and calls on all members to break relations). [FRUS 1958–60, V, doc. 340](https://history.state.gov/historicaldocuments/frus1958-60v05/d340) (Herter and Tello, Aug. 16); [FRUS 1958–60, VI, doc. 578](https://history.state.gov/historicaldocuments/frus1958-60v06/d578) (editorial note). [[w.sen-church-alleged-assassination-plots]], 194 (the OAS, after the attempt on Betancourt, "censured the Trujillo government"; not the day, the place or the measures). To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.diederich-trujillo]]. Names: Trujillo, Betancourt.'
     src:
-      c: 70016bf9
+      c: 02928257
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v05/d340: all'
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d578: all'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v05/d340: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d578: 2, 3'
         - 'w.sen-church-alleged-assassination-plots 194: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ve_d43: 2, 4'
     tags: [name:betancourt-romulo, name:trujillo-rafael, name:herter-christian-a]
     short: San José, the break with Trujillo
   - id: cal.1960-08-16.europe-and-the-alliance
@@ -8223,6 +8227,13 @@ entries:
     c: The First Machine Industry Ministry's Tenth Bureau reports to the Center that local construction levies investment on central enterprises.
     n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIV, 573 (told in the Center''s notice of Aug. 20, 1960; printed from the Central Archives'' holdings). Made public: 2013. To check: the report (not printed in the volume). Check: the day.'
     tags: [polity:prc, vis:only:prc, ok:fields-place]
+  - id: cal.1960-08-20.latin-america-dominican-republic
+    when: Aug. 20
+    date: '1960-08-20'
+    place: san-jose-cr
+    thread: latin-america-dominican-republic
+    c: The American Foreign Ministers at San José vote unanimously to condemn the Dominican acts, to break diplomatic relations with the Dominican Republic and to interrupt economic relations with it in part.
+    n: '[FRUS 1958–60, V, microfiche supp., doc. VE–43](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ve_d43). See [[cal.1960-08-16.latin-america]]. To check: the documents the editors cite: ETA–44, CO–32, DR–27, DR–28, DR–30, ES–18 (FRUS 1958–60, V, microfiche supp., doc. VE–43).'
   - id: cal.1960-08-21.elections-1960-kennedy
     when: Aug. 21
     date: '1960-08-21'
@@ -9453,6 +9464,12 @@ entries:
     c: 'The Center 中共中央 agrees in the main to the Hubei committee''s request to draw part of the cadres and skilled workers of organs and of industrial and transport enterprises to support the villages, and sends it to the provincial, city and regional committees and the Party groups of the State Council''s industrial and transport ministries. On drawing from central enterprises the numbers are small and may be agreed, but the Hubei committee is to settle them with the State Council departments. Other places follow Hubei: draw first from organs and institutions, then from industry and transport, without harm to production. Provinces with many local enterprises draw nothing from central ones; defense industry and its key departments give none.'
     n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIV, 583–84 (《中共中央批转湖北省委关于从中央直属企业中抽调少数干部和技工支援农村的请示报告》, Aug. 24, 1960; printed from the Central Archives'' holdings). Made public: 2013. The order: after [[cal.1960-08-24.china-agriculture]], the printed order alone ([[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIV, 580, 583).'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1960-08-24.canada
+    when: Aug. 24–25
+    date: '1960-08-24'
+    thread: canada
+    c: The Canada–United States Permanent Joint Board on Defense meets at Camp Gagetown, N.B., Aug. 24–25. It takes up the third meeting of the Joint Defense Committee, storage of nuclear weapons, Pepperrell Air Force Base, air defense programs, Sky Shield, standardization, taxation of BMEWS communications, and progress reports on joint service projects.
+    n: '[FRUS 1958–60, VII, pt. 1, doc. 321](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d321). Made public: FRUS 1958–60, VII, pt. 1 (1993). To check: the 21-page journal of the meeting, Eisenhower Library, White House Central Files (cited by FRUS 1958–60, VII, pt. 1, doc. 321).'
   - id: cal.1960-08-25.middle-east
     when: Aug. 25
     date: '1960-08-25'
