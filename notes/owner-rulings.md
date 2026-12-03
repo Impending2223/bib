@@ -1180,3 +1180,10 @@ The question (the name-tags sweep 4 audit): ruling 130 tags every person a line 
 - A class of persons the record does not list ("the exiled kings", "the German princes", "the pretenders"): no tags; a "Check: who" on the entry, so that a reader with the record can name them.
 - Where it applies: every name-tag reader and auditor, and the entries of the sweep (patches name-tags 1 to 5).
 - To overrule: say which of the three should be tagged.
+
+## 132. The Operations Coordinating Board's country reviews: which thread (Dec. 3, 2026; a default)
+
+The question (the audit of FRUS patch 10-7): the Board's review of U.S. policy toward Australia and New Zealand (FRUS 1958–60, XVI, doc. 66 and its notes: the reports of Mar. 2, the Embassy's despatch of Sept. 9, the working group and the Board Assistants, Steeves to Hare on Oct. 24, the Board's decision of Oct. 26, the paper of Nov. 2) has no thread of its own, and none for Australia and New Zealand exists.
+- Default taken: the seven entries go on `transition-and-staff-nsc`, the thread that holds the Board's and the Council's other business, as the reader put them. No new thread is made.
+- Where it applies: those seven entries, and any later entry on an Operations Coordinating Board country review whose country has no thread.
+- To overrule: name a thread (one for Australia and New Zealand, or one for the Board's policy reviews), and the entries are moved by `./bib` with their ids kept.
