@@ -87,4 +87,4 @@ All 29 documents on `notes/frus-reading/1960-10-2.tsv`, whole, with their source
 
 ## R0
 
-The audit brief contained nothing that narrows what is an entry, so nothing in it was disregarded. The reader's note passed over Palmer's October visit because it might be entered elsewhere. That is no ground under R0, so the visit is entered (`cal.1960-10.vietnam`) with a Check.
+The audit brief contained nothing that narrows what is an entry, so nothing in it was disregarded. Palmer's October visit, which the reader's note had left to another patch, is now entered as `cal.1960-10.vietnam`, with a Check.
