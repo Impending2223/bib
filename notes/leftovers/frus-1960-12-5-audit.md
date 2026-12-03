@@ -110,6 +110,7 @@ Entries in other patches that look close but are distinct:
 - patch 12-6's `cal.1960-12-20.congo` and `-12`, against the seven "By Dec. 20" events;
 - patch 12-1's `cal.1960-12-15.europe-and-the-alliance-8` and `-9`, Herter and Couve at dinner, which are other talks than the Congo dinner;
 - patch 12-7's `cal.1960-12-16.laos-9`.
+- entries patch 12-4 and patch 12-2 claimed while this audit ran: `cal.1960-12-08.congo-5`, `cal.1960-12-09.congo-4`, `cal.1960-12-14.congo-13` to `-16`, `cal.1960-12-20.congo-15` and `cal.1960-12-14.latin-america-2`. None of them is an event this patch adds.
 
 ## The reader's four points
 

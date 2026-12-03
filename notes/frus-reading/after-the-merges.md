@@ -53,3 +53,5 @@
 - Dec. list 7: the See links its audit could not write (to entries of other patches) are listed in `notes/leftovers/frus-1960-12-7-audit.md`.
 - Dec. lists 7 and 8 each put ops on the other's entries; the later merge applies the deferred ops. Merge 12-7 before 12-8 if convenient (12-8's add-words and names on 12-7's `cal.1960-12-29.congo-3`). Then the 472d combine above (keep 12-8's parent).
 - Dec. list 8 (audit): the Peru statute is P.L. 85-532 of July 18, 1958 (FRUS's "1960" a misprint). The three Vientiane telegrams in the XVI microfiche supplement wait for a reader (add to `waiting-for-a-reader.md`).
+- Dec. list 5 (audit): merge after 12-3 and 12-4 (ops on `cal.1960-12-07.latin-america-4` and `cal.1960-12-15.africa-algeria-morocco-4`). After 11-2 and 12-4 merge, link the doc. 282 briefing to `cal.1960-11-07.space` and the Dec. 17 U.S. note on Laos to `cal.1960-12-17.laos`.
+- Dec. merge order so far: 12-1, 12-2, 12-3, 12-4, 12-6, 12-5, 12-7, 12-8 (deferred ops cover any other order).
