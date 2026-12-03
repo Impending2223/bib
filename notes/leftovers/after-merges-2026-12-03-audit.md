@@ -1,6 +1,6 @@
 # After the merges, audited (Dec. 3, 2026)
 
-The patch is `inbox/2026-12-03-after-merges.yaml`, corrected in place. It now holds 90 ops: 4 adds, 63 edits, 10 `follows`, 4 `tag`, 2 `add-words`, 2 `names`, 2 `check`, 2 `primary`, 1 `cite`. The reader's patch held 4 adds, 59 edits and 18 other ops. `./bib patch-check` shows 0 errors. Its warnings are "sets only n" on the See edits, "one event?" and "duplicate?" on same-day entries of one thread (each a different act, below), and "sets only src" on `cal.1960-09-10.laos` (the rebuilt claim map; its hash matches the line as it stands).
+The patch is `inbox/2026-12-03-after-merges.yaml`, corrected in place. It now holds 91 ops: 4 adds, 63 edits, 10 `follows`, 4 `tag`, 2 `add-words`, 3 `names`, 2 `check`, 2 `primary`, 1 `cite`. The reader's patch held 4 adds, 59 edits and 18 other ops. `./bib patch-check` shows 0 errors. Its warnings are "sets only n" on the See edits, "one event?" and "duplicate?" on same-day entries of one thread (each a different act, below), and "sets only src" on `cal.1960-09-10.laos` (the rebuilt claim map; its hash matches the line as it stands).
 
 Every edit's base was checked against the rev the entry has now. All match.
 
@@ -76,6 +76,8 @@ The reader's brief and note; `notes/frus-reading/after-the-merges.md`; the audit
 
 - `mamie-eisenhower` (Mamie Eisenhower): right. No other source holds her.
 - `mrs-walter-p-mcconaughy` (Mrs. Walter P. McConaughy): corrected to `mrs-walter-p-mcconaughy-jr` (Mrs. Walter P. McConaughy Jr.). Her husband is Walter P. McConaughy, Jr. (Part III, `mcconaughy-walter-p-jr`). The register does not allow a comma in a name, so the row writes Jr. without one, as `norman-armour-jr` does. FRUS (XVIII, docs. 319, 331) gives her no forename. The two `tag` ops now carry the new key.
+- Both rows now carry `polity: us`.
+- A `names` op tags Mamie Eisenhower on `cal.1960-10-31.elections-1960`, whose line names her (`./bib check` warned of it).
 - On `cal.1960-09-19.korea`, doc. 331 says the call "has been arranged for Monday, September 19th". The Check "whether it took place" rightly stays.
 
 ## The joins
