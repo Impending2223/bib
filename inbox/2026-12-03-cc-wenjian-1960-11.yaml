@@ -116,13 +116,33 @@ ops:
     name: Xili
     zone: Asia/Shanghai
     in: prc
+- place-key:
+    key: shucheng
+    name: Shucheng
+    zone: Asia/Shanghai
+    in: prc
+- place-key:
+    key: lujiang
+    name: Lujiang
+    zone: Asia/Shanghai
+    in: prc
+- place-key:
+    key: guangde
+    name: Guangde
+    zone: Asia/Shanghai
+    in: prc
+- place-key:
+    key: xiao-county
+    name: Xiao county
+    zone: Asia/Shanghai
+    in: prc
 - add:
     entry:
       id: cal.1960-10-28.china-agriculture
       when: Oct. 28
       date: '1960-10-28'
       thread: china-agriculture
-      c: 'The Anhui committee 中共安徽省委 to the Center, Mao Zedong, the East China Bureau, Ke Qingshi and Zeng Xisheng, on the five-level cadre meetings 五级干部大会 the counties have each held since early October, to check how the Center''s and Mao''s directives since the Zhengzhou conference 郑州会议 were carried out, as Zeng arranged at Hefei: 265,353 present, among them 76,514 production-team heads, 125,445 group heads and 21,881 members'' delegates. The county committee reports on the year; the province''s two proclamations are explained, with ten policies (group responsibility with fixed labor, land, cattle and tools, output quotas and prizes; care of cattle and tools; workpoints; private plots, not over 0.1 mu a head in the Huai area; payment for private manure; vegetables; hogs; cadres to work; an eight-hour day for men, six for women). Good cadres are praised and bad ones dealt with, a few to a dozen at each meeting arrested. Five prefectural committees and Hefei report 14.16 million taught, 46.8 percent of the rural population. Faults left: the "communist wind" 共产风 not dug out in some communes and brigades, prizes and repayments put off; poor teams'' cadres low in heart; some cadres afraid to strike landlords and rich peasants; labor short where much was drawn off, every branch but steel to be combed for it; members fear the policy will not hold. Committees and working groups to re-check.'
+      c: 'The Anhui committee 中共安徽省委 to the Center, Mao Zedong, the East China Bureau, Ke Qingshi and Zeng Xisheng, on the five-level cadre meetings 五级干部大会 held county by county since early October, as Zeng arranged at Hefei, to check how the directives since the Zhengzhou conference 郑州会议 were carried out: 265,353 present, among them 76,514 team heads, 125,445 group heads and 21,881 members'' delegates. The province''s two proclamations explained: group responsibility with fixed labor, land, cattle and tools, quotas and prizes; private plots up to 0.1 mu a head along the Huai; cash for private manure; cadres to labor; an eight-hour day for men, six for women. Good cadres praised, a few to a dozen offenders arrested at each meeting; 14.16 million, 46.8 percent of the rural people, taught. Faults left: the "communist wind" 共产风 not rooted out, prizes and repayments put off; poor teams'' cadres disheartened; labor short, every branch but steel to give more back. Committees and working groups to re-check.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 335–343 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Names: Mao Zedong, Ke Qingshi, Zeng Xisheng. Check: the place.'
       place: hefei
       tags:
@@ -159,8 +179,20 @@ ops:
       when: By Oct. 28
       date: '1960-10-28'
       thread: china-agriculture
-      c: 'Tongcheng county 桐城县, five-level meeting: the teams of Daguan commune''s central brigade 大关公社中心大队 recall five members from county offices, and 17 more in the three days after; the commune has 90 laborers back. At Shihe commune 石河公社 Hedong team 河东生产队 takes back 19.5 mu it had given the county civil affairs office for tea.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 339 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-28.china-agriculture]]. Check: the day.'
+      c: 'Tongcheng county 桐城县, five-level meeting: the team cadres of Daguan commune''s central brigade 大关公社中心大队 get five members back from county offices, and 17 more in the three days after; the commune has 90 laborers back.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 339 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+      place: tongcheng-anhui
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-10-28.china-agriculture-13
+      when: By Oct. 28
+      date: '1960-10-28'
+      thread: china-agriculture
+      c: 'Tongcheng county 桐城县, Shihe commune 石河公社: the Hedong team 河东生产队, which had found itself with too much land and given 19.5 mu to the county civil affairs section, cigarettes and tea thrown in, takes it back.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 339 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: tongcheng-anhui
       tags:
       - polity:prc
@@ -171,8 +203,8 @@ ops:
       when: By Oct. 28
       date: '1960-10-28'
       thread: china-agriculture
-      c: 'Wuwei county 无为县, Xiangshan commune 响山公社: daily attendance rises from about 6,000 to 9,000, all its labor; Pingding brigade 平定大队 raises autumn sowing from 23 mu a day to 75.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 339 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-28.china-agriculture]]. Check: the day.'
+      c: 'Wuwei county 无为县, Xiangshan commune 响山公社: daily attendance rises from about 7,000 to 9,000, all its labor; Pingding brigade 平定大队 raises autumn sowing from 23 mu a day to 75.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 339 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: wuwei-anhui
       tags:
       - polity:prc
@@ -183,8 +215,8 @@ ops:
       when: By Oct. 28
       date: '1960-10-28'
       thread: china-agriculture
-      c: 'Tongcheng county, Guazhen commune 挂镇公社, Xincheng brigade 新城大队, Gaohao team 高濠生产队: 10 percent of the seed on a wheat field is found uncovered; group head Zhang Quanfa 张权发 turns out the members that night to cover it with manure.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 339 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-28.china-agriculture]]. Names: Zhang Quanfa. Check: the day.'
+      c: 'Tongcheng county, Guazhen commune 挂镇公社, Xincheng brigade 新城大队, Gaohao team 高濠生产队: 15 percent of the seed on a wheat field is found uncovered; group head Zhang Quanfa 张权发 turns out the members that night to cover it with manure.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 339 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Names: Zhang Quanfa. Check: the day. The words: 连夜 (that night).'
       place: tongcheng-anhui
       tags:
       - polity:prc
@@ -201,9 +233,21 @@ ops:
       when: By Oct. 28
       date: '1960-10-28'
       thread: china-agriculture
-      c: 'Feidong county 肥东县, Sanpu commune 三十铺公社, Zhaizhai team 厖寨生产队: members carry manure by night to the provincial finance and trade steel plant, up to three loads a man, under the cash-purchase rule for private manure. Shucheng county 舒城县, Zhangmuqiao commune 张母桥公社, 50 li from town: members carry night soil from the town for the first time, for autumn sowing.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 340 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-28.china-agriculture]]. Check: the day.'
+      c: 'Feidong county 肥东县, Sanshipu commune 三十铺公社, Qunsheng brigade 群生大队, Pangzhai team 厖寨生产队: under the rule that members'' own manure is bought for cash, members spend their evenings fetching night soil from the provincial finance and trade steel plant, up to three loads a man a night.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 340 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: feidong
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-10-28.china-agriculture-14
+      when: By Oct. 28
+      date: '1960-10-28'
+      thread: china-agriculture
+      c: 'Shucheng county 舒城县, Zhangmuqiao commune 张母桥公社, 50 li from the town: members go to the town for night soil for the first time, for the autumn sowing.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 340 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+      place: shucheng
       tags:
       - polity:prc
       - vis:only:prc
@@ -213,9 +257,21 @@ ops:
       when: By Oct. 28
       date: '1960-10-28'
       thread: china-agriculture
-      c: 'Tongcheng county, Kongcheng commune 孔城公社: 245 mu of lake flats cleared in two days after the meeting. She county 歙县, Xianglian commune 骧联公社: 1,000 mu cleared and sown to wheat after the meeting, still being extended.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 340 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-28.china-agriculture]]. Check: the day.'
+      c: 'Tongcheng county, Kongcheng commune 孔城公社: 245 mu of lake flats cleared in the two days after the meeting.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 340 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: tongcheng-anhui
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-10-28.china-agriculture-15
+      when: By Oct. 28
+      date: '1960-10-28'
+      thread: china-agriculture
+      c: 'She county 歙县, Xianglian commune 骧联公社: 1,000 mu cleared and sown to wheat since the meeting, the work going on.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 340 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+      place: she-county
       tags:
       - polity:prc
       - vis:only:prc
@@ -225,9 +281,21 @@ ops:
       when: By Oct. 28
       date: '1960-10-28'
       thread: china-agriculture
-      c: 'Tongcheng county, Daguan commune central brigade: the day after the meeting nine sheds are put up to watch the sweet potatoes, against theft. Xiao county 萧县, Huangzang commune 皇藏公社, Miaojie brigade 庙街大队, Dushantou team 杜山头生产队: of 130 households 50 had pilfered; after the policy talks 48 give back 1,440 jin of sweet potatoes of their own accord and pledge not to repeat it.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 340 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-28.china-agriculture]]. Check: the day.'
+      c: 'Tongcheng county, Daguan commune central brigade: the day after the meeting nine sheds put up to guard the sweet potatoes against theft.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 340 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: tongcheng-anhui
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-10-28.china-agriculture-16
+      when: By Oct. 28
+      date: '1960-10-28'
+      thread: china-agriculture
+      c: 'Xiao county 萧县, Huangzang commune 皇藏公社, Miaojie brigade 庙街大队, Dushantou team 杜山头生产队: of 130 households 50 had pilfered; after the policy talks 48 give back 1,440 jin of sweet potatoes of their own accord and pledge not to do it again.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 340 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+      place: xiao-county
       tags:
       - polity:prc
       - vis:only:prc
@@ -237,8 +305,8 @@ ops:
       when: By Oct. 28
       date: '1960-10-28'
       thread: china-agriculture
-      c: 'Wuwei county, Xinhe commune 新河公社, Gonglu brigade 公路大队, first team: 24 members had left the commune, and 11 have come back since the policy was carried out. Member Liu Yihai 刘以海 had taken his family to Liuzhou commune 六洲公社; he came back to ask for his things, heard the report at the mess hall that evening, and went next morning to fetch his wife and children home.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 340–341 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-28.china-agriculture]]. Names: Liu Yihai. Check: the day.'
+      c: 'Wuwei county, Xinhe commune 新河公社, Gonglu brigade 公路大队, first team: of 24 who had left, 11 come back of their own accord after the policy is carried out. Member Liu Yihai 刘以海, who had taken his family to Liuzhou commune 六洲公社, comes back for his things, hears the report at the mess hall meeting that evening, and early next morning goes to fetch his wife and children home.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 340–341 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Names: Liu Yihai. Check: the day.'
       place: wuwei-anhui
       tags:
       - polity:prc
@@ -256,7 +324,7 @@ ops:
       date: '1960-10-28'
       thread: china-agriculture
       c: 'Wuwei county, Tanggou commune 汤沟公社: Liu Yiping 刘义平, a poor peasant, says at the members'' meeting that cadres used to talk and not do, and now lead in self-criticism and act at once; he adds that the poor output was not the cadres'' fault alone, and members too did not listen or work well.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 341 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-28.china-agriculture]]. Names: Liu Yiping. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 341 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Names: Liu Yiping. Check: the day.'
       place: wuwei-anhui
       tags:
       - polity:prc
@@ -268,9 +336,45 @@ ops:
       when: By Oct. 28
       date: '1960-10-28'
       thread: china-agriculture
-      c: 'Zongyang county 枞阳县, five-level meeting: people not notified come to listen once they hear what it is, and the audience grows; a group head who came with money to buy cloth buys 28 manure baskets instead. Lujiang county 庐江县: a member carrying night soil in the street stops to hear the report at the open-air meeting. Shucheng and Lujiang group heads say the proclamations'' "five articles" and "eight articles" are what they will cite if the commune or brigade again levels and transfers; a Guangde county 广德县 cadre calls the meeting early and to the point.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 337–338 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-28.china-agriculture]]. Check: the day.'
+      c: 'Zongyang county 枞阳县, five-level meeting: people not notified come to listen once they hear of it, and the meeting grows; a group head who came with money for cloth buys 28 manure baskets with it instead.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 337–338 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: zongyang
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-10-28.china-agriculture-17
+      when: By Oct. 28
+      date: '1960-10-28'
+      thread: china-agriculture
+      c: 'Lujiang county 庐江县: the report to the five-level meeting is given in the square, and members carrying night soil in the street stop to hear it. A group head: the proclamations'' "five articles" and "eight articles" set their minds at rest; if commune or brigade levels and transfers again, they will take the proclamation to the governor.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 337 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+      place: lujiang
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-10-28.china-agriculture-18
+      when: By Oct. 28
+      date: '1960-10-28'
+      thread: china-agriculture
+      c: 'Shucheng county 舒城县, five-level meeting: a group head says he was once a cadre with no power, no responsibility and no say, who only blew the whistle to call members out; now he has all three and means to work.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 337 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+      place: shucheng
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-10-28.china-agriculture-19
+      when: By Oct. 28
+      date: '1960-10-28'
+      thread: china-agriculture
+      c: 'Guangde county 广德县, five-level meeting: cadres say it came early, went well and spoke to the heart, like rain at transplanting.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 338 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+      place: guangde
       tags:
       - polity:prc
       - vis:only:prc
@@ -280,8 +384,20 @@ ops:
       when: By Oct. 28
       date: '1960-10-28'
       thread: china-agriculture
-      c: 'Feixi county 肥西县: the county committee had taken two tractors, one each from Hechao and Luozhu communes 合巢、罗祝公社, without pay in March; after the meeting its first secretary takes them back to the communes himself with a letter of self-criticism, to bring the commune and team cadres to do the same.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 338 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-28.china-agriculture]]. Check: the day.'
+      c: 'Feixi county 肥西县: after the five-level meeting the county committee''s first secretary takes back to Hechao and Luozhu communes 合巢、罗祝公社 the two tractors the committee took from them without pay in March, with a letter of self-criticism, for the commune and team cadres to do the same.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 338 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+      place: feixi
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-03.china-agriculture-5
+      when: Mar.
+      date: 1960-03
+      thread: china-agriculture
+      c: 'Feixi county 肥西县: the county committee takes a tractor each from Hechao and Luozhu communes 合巢、罗祝公社 without pay.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 338 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013.'
       place: feixi
       tags:
       - polity:prc
@@ -292,8 +408,8 @@ ops:
       when: By Oct. 28
       date: '1960-10-28'
       thread: china-agriculture
-      c: 'Fuyang special district 阜阳专区: about 90 percent of the adults are reached by the policy talks after the county meetings.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 338 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-28.china-agriculture]]. Check: the day.'
+      c: 'Fuyang special district 阜阳专区: about 90 percent of the adults reached by the policy talks after the county meetings.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 338 (《中共安徽省委关于各县召开五级干部大会贯彻政策情况的报告》, Oct. 28, 1960, printed with the Center''s forwarding of Nov. 2; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: fuyang-anhui
       tags:
       - polity:prc
@@ -301,10 +417,15 @@ ops:
 - cite:
     id: cal.1960-11-03.china-leadership
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 344–357 (《中共中央关于农村人民公社当前政策问题的紧急指示信》, Nov. 3, 1960; printed from the Central Archives'' holdings)'
+    'on': pay by work … three winters running.
+- cite:
+    id: cal.1960-11-03.china-leadership
+    item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 344–357 (《中共中央关于农村人民公社当前政策问题的紧急指示信》, Nov. 3, 1960; printed from the Central Archives'' holdings)'
+    'on': Private plots with … by spring plowing.
 - add-words:
     id: cal.1960-11-03.china-leadership
     after: end
-    words: 'Labor: whole and half labor in the villages to stand at about 40 percent of the rural population, two-thirds of it whole; commune and brigade to hold at most 5 percent of it, 80 percent on the farm in the busy season, at most 20 percent in commune works, short hauls, forestry, welfare and schools; no office above the county to draw labor from the villages for five years. Mess halls run by elected managers, accounts posted monthly; twelve months'' grain spread over thirteen. A winter campaign of rectification of the communes against corruption, waste and bureaucracy; no punishing members by withholding meals or grain.'
+    words: Whole and half labor in the villages to be about 40 percent of the rural people; commune and brigade to use at most 5 percent of it, 80 percent on the farm in the busy season; no office above the county to draw village labor for five years. Mess halls under elected managers, accounts posted monthly; twelve months' grain spread over thirteen. A winter rectification of the communes against corruption, waste and bureaucracy; no withholding of meals or grain as punishment.
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 352–356'
 - cite:
     id: cal.1960-11-03.china-leadership-15
@@ -312,7 +433,7 @@ ops:
 - add-words:
     id: cal.1960-11-03.china-leadership-15
     after: end
-    words: The cadres are to restudy the Beidaihe, Zhengzhou, Wuhan and Shanghai decisions of 1958–59 and Mao's six points of May 1959. Most cadres are good; those too weak are moved, those who defy the policy criticised or disciplined, the worst removed; landlord and bad elements who use the wind are expelled from the Party, some tried. No right-deviation task to be set from the start. The Center's own ministries and organs to examine their share in the levelling wind and clear their own transfers first. Provinces, prefectures and counties to report on the transmission as they go.
+    words: Cadres to restudy the decisions of Beidaihe, Zhengzhou, Wuhan and Shanghai, 1958–59, and Mao's six points of May 1959. Weak cadres moved, defiant ones disciplined, landlord and bad elements who used the wind expelled, the worst tried; no task against the right set at the start. The Center's ministries and organs to clear their own levelling and transfers first.
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 358–362'
 - cite:
     id: cal.1960-11-03.china-leadership-8
@@ -320,7 +441,7 @@ ops:
 - add-words:
     id: cal.1960-11-03.china-leadership-8
     after: end
-    words: Gifts to foreign guests and embassies only as the foreign affairs departments rule or approve. Visitors pay for meals at the rates, with grain coupons. Meetings that need not be held are not; like ones are merged, with fewer people and shorter time. The notice goes down to the communes, firms and schools; breaches dealt with seriously.
+    words: Gifts to foreign guests and embassies only as the foreign affairs departments rule or approve; visitors pay for their meals at the rates, with grain coupons. The notice goes down to the communes, firms and schools; breaches dealt with seriously.
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 364–365'
 - add:
     entry:
@@ -328,8 +449,8 @@ ops:
       when: By Nov. 3
       date: '1960-11-03'
       thread: china-center
-      c: The Qinghai committee 青海省委 sends 500,000 jin of fresh fish to the Center's organs, from far off, as a gift, at a time of tight market supply and busy transport; the Center pays for it at the price.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 363 (《中共中央关于不准请客送礼和停止新建招待所的通知》, Nov. 3, 1960, which names it as an error; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-03.china-leadership-8]]. Check: the day.'
+      c: The Qinghai committee 青海省委 sends 50,000 jin of fresh fish a long way to the Center's organs as a gift, at a time of tight market supply and busy transport; the Center pays for it at the price.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 363 (《中共中央关于不准请客送礼和停止新建招待所的通知》, Nov. 3, 1960, which names it as an error; printed from the Central Archives'' holdings). Made public: 2013. Check: the day. Check: the place.'
       place: xining
       tags:
       - polity:prc
@@ -342,7 +463,7 @@ ops:
     base: 5a4ff602
     kind: expand
     set:
-      c: 'The Center 中共中央 forwards Mao Zedong''s comment, Hu Qiaomu''s 胡乔木 letter to Mao and six papers Hu recommends, on spreading the output of chlorella 小球藻, leaf protein, artificial meat and acorn starch as grain substitutes, to the bureaus, the provincial, city and regional committees, the Center''s ministries and Party groups, the PLA''s General Political and General Logistics Departments: all are to study, trial, promote and push it as Mao directs; every committee at every level to set up a special group under a secretary, take real measures and arrange it quickly.'
+      c: 'The Center 中共中央 forwards Mao Zedong''s comment, Hu Qiaomu''s 胡乔木 letter to Mao and six papers Hu recommends, on spreading the output of chlorella 小球藻, leaf protein, artificial meat extract and acorn starch as grain substitutes, to the bureaus, the provincial, city and regional committees, the Center''s ministries and Party groups, the PLA''s General Political and General Logistics Departments: all are to study, trial, promote and push it as Mao directs; every committee at every level to set up a special group under a secretary, take real measures and arrange it quickly.'
 - names:
     id: cal.1960-11-03.china-leadership-7
     add:
@@ -355,64 +476,69 @@ ops:
       when: Nov. 8
       date: '1960-11-08'
       thread: china-economy
-      c: 'The Center 中共中央, second notice on shipping coal and pig iron out of the provinces, to the bureaus and the provincial committees and the Party groups of the Economic Commission and the Metallurgy, Coal, First, Third and Farm Machinery, Railway and Communications Ministries: steel output in October averaged 16.2 percent a day above September''s, over 60,000 tons a day since late October, so the plan can be passed. But since the notice of Oct. 11 coal and iron transfers have not improved: 13 provinces owing coal filled 89.7 percent of their plan, 10 provinces and five central enterprises owing pig iron 74.4 percent. With some fifty days left the provinces are to finish the transfers first, and may cut local steel to do it; none to stop foundry iron: for two months it comes first, supplied 100 percent to the machinery and railway branches. Adjustments to the National Economic Commission.'
+      c: 'The Center 中共中央, second notice on shipping coal and pig iron out of the provinces, to the bureaus, 17 provincial and city committees and the Party groups of the Economic Commission and seven ministries: October''s steel output averaged 16.2 percent a day above September''s, over 60,000 tons a day since late October, and the year''s plan can be passed. But coal and iron transfers have not improved since the notice of Oct. 11: 13 provinces owing coal filled 89.7 percent of the plan, 10 provinces and five central enterprises owing pig iron 74.4 percent. With some fifty days left, transfers come first, local steel may be cut for them; foundry iron to the machinery and railway branches in full for two months.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 367–369 (《中共中央关于确保完成煤炭、生铁调运计划的第二次通知》, Nov. 8, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-11.china-economy]].'
       tags:
       - polity:prc
       - vis:only:prc
 - add:
     entry:
-      id: cal.1960-11-08.china-economy-2
-      when: By Nov. 8
-      date: '1960-11-08'
+      id: cal.1960-10.china-economy
+      when: Oct.
+      date: 1960-10
       thread: china-economy
-      c: Beijing, Hunan, Jiangxi and Liaoning filled their October coal and pig-iron transfer plans well, by the rule of outside before inside, the Center before the locality, and by many measures.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 368 (《中共中央关于确保完成煤炭、生铁调运计划的第二次通知》, Nov. 8, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-08.china-economy]]. Check: the day.'
+      c: Peking, Hunan, Jiangxi and Liaoning fill their October plans for shipping coal and pig iron out well, holding to outside before inside and the Center before the locality, by many measures.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 368 (《中共中央关于确保完成煤炭、生铁调运计划的第二次通知》, Nov. 8, 1960; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place:
+      - peking
+      - hunan
+      - jiangxi
+      - liaoning
 - add:
     entry:
-      id: cal.1960-11-08.china-economy-3
-      when: By Nov. 8
-      date: '1960-11-08'
+      id: cal.1960-10.china-economy-2
+      when: Oct.
+      date: 1960-10
       thread: china-economy
-      c: 'Shandong and Henan fell short of their October coal and pig-iron transfers: severe disaster, short hauls not keeping up, and poor coal and iron output.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 368 (《中共中央关于确保完成煤炭、生铁调运计划的第二次通知》, Nov. 8, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-08.china-economy]]. Check: the day.'
+      c: 'Shandong and Henan fall short of their October plans for shipping coal and pig iron out: severe disaster, short hauls not keeping up, poor coal and iron output.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 368 (《中共中央关于确保完成煤炭、生铁调运计划的第二次通知》, Nov. 8, 1960; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place:
+      - shandong
+      - henan
 - add:
     entry:
-      id: cal.1960-11-08.china-economy-4
-      when: By Nov. 8
-      date: '1960-11-08'
+      id: cal.1960-10.china-economy-3
+      when: Oct.
+      date: 1960-10
       thread: china-economy
-      c: Shanxi and Anhui produced steel, coal and iron well in October but fell short of their pig-iron transfer plan.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 368 (《中共中央关于确保完成煤炭、生铁调运计划的第二次通知》, Nov. 8, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-08.china-economy]]. Check: the day.'
+      c: Shanxi and Anhui produce steel, coal and iron well in October but fall short of their plan for shipping pig iron out.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 368 (《中共中央关于确保完成煤炭、生铁调运计划的第二次通知》, Nov. 8, 1960; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place:
+      - shanxi
+      - anhui
 - edit:
     id: cal.1960-10-16.china-leadership-6
     base: 4cf19ebd
     kind: expand
     set:
-      c: 'Li Xiannian 李先念, outline of his summing-up at the national conference of the provincial Party secretaries for finance and trade 全國財貿書記會議, held under the Center: the grain crop is put near 400 billion jin, about 1957''s, while needs are 60–80 billion jin above 1957''s; 650 million people to be fed on "low standards" and "melon and vegetable substitutes"; the fourth quarter decides, "eat little in slack time." Grain plan for the year to June: purchase 99.6 billion jin, sales 88.8, army 1.5, export 4.0, loss 2.0, stocks up 3.3. July–September purchases were 29.5 billion, 11.7 below a year before; sales 24.0, up 1.2; stocks 33.6 at September''s end, 16.7 below. Only 64.8 billion jin of sales left for the nine months, 7.2 a month against 9.8 a year before: monthly sales to fall 2.6 billion. The 18.8 billion jin due the Center to be handed up. Cotton about 30 million dan, purchase set at 26.11 million, 27 million to be sought. Budget revenue set at 78 billion yuan, 51.6 billion by early October. A prize for grain sold over quota, about 400 million yuan on nearly 60 billion jin; six oils'' purchase price up about 14 percent, fats'' sale price about 13.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 370–381 (《李先念同志在全国财贸书记会议的总结发言提纲》, Oct. 16, 1960, printed with the Center''s forwarding of Nov. 8; printed from the Central Archives'' holdings). [[w.yang-jisheng-mubei]], II, 955–956 (the nine months'' sales). Made public: 2008 ([[w.yang-jisheng-mubei]]); the whole outline, 2013. To check: Li Xiannian, report to the national conference of finance and trade secretaries, Oct. 16, 1960 (named by [[w.yang-jisheng-mubei]], II, 955; no note). Names: Li Xiannian. See [[cal.1960-10.china-leadership-13]]. See [[cal.1960-11-08.china-leadership-13]].'
-- cite:
-    id: cal.1960-11-08.china-leadership-13
-    item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 370 (《中共中央批转李先念在全国财贸书记会议的总结发言提纲》, Nov. 8, 1960, with the outline of Oct. 16, 370–381; printed from the Central Archives'' holdings)'
+      c: 'Li Xiannian 李先念, outline of his summing-up at the national conference of finance and trade secretaries 全國財貿書記會議, held under the Center: the grain crop near 400 billion jin, about 1957''s, while needs run 60–80 billion above it; 650 million to be fed on "low standards" and "melon and vegetable substitutes", the fourth quarter decisive. Grain plan to June: purchase 99.6 billion jin, sales 88.8, stocks up 3.3. July–September purchases 29.5 billion, 11.7 below a year before; sales 24.0, up 1.2; stocks 33.6, 16.7 below. Only 64.8 billion of sales left for nine months, 7.2 a month against 9.8 the year before: monthly sales to fall 2.6 billion. 18.8 billion jin due the Center. Cotton purchase set at 26.11 million dan. Revenue 51.6 of 78 billion yuan by early October. A 10 percent prize on grain sold over quota, about 400 million yuan; six oils'' purchase price up about 14 percent, fats'' sale price 13.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 370–381 (《李先念同志在全国财贸书记会议的总结发言提纲》, Oct. 16, 1960, printed with the Center''s forwarding of Nov. 8; printed from the Central Archives'' holdings). [[w.yang-jisheng-mubei]], II, 955–956 (the nine months'' sales). Made public: 2008 ([[w.yang-jisheng-mubei]]); the whole outline, 2013. To check: Li Xiannian, report to the national conference of finance and trade secretaries, Oct. 16, 1960 (named by [[w.yang-jisheng-mubei]], II, 955; no note). Names: Li Xiannian. See [[cal.1960-10.china-leadership-13]].'
 - edit:
     id: cal.1960-11-08.china-leadership-13
     base: c4712d6b
     kind: expand
     set:
-      c: 'The Center 中共中央 approves Li Xiannian''s 李先念 outline of his summing-up at the conference of finance and trade secretaries of October and sends it to the bureaus and the provincial, city and regional committees, to study and carry out: arranging the people''s livelihood soundly and finishing the purchase of farm produce in full are a condition of next year''s big harvest and the economy''s continued leap; the policies and the work style to be carried down to every commune, team, mess hall and member.'
-      n: '[[w.chen-yun-nianpu-xiuding]], III, 47. See [[cal.1960-10-18.china-leadership-13]]. Made public: 2013. Names: Li Xiannian. See [[cal.1960-10-16.china-leadership-6]].'
-- cite:
-    id: cal.1960-11-09.china-leadership-6
-    item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 382–383 (《中共中央转发齐燕铭关于对在京高级干部和高级知识分子特需供应报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings)'
+      c: 'The Center 中共中央 approves Li Xiannian''s 李先念 outline of his summing-up at the October conference of finance and trade secretaries and sends it to the bureaus and the provincial, city and regional committees to study and carry out: arranging the people''s livelihood soundly and finishing the purchase of farm produce in full are a condition of next year''s big harvest; the work to reach every commune, team, mess hall and member.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 370 (《中共中央批转李先念在全国财贸书记会议的总结发言提纲》, Nov. 8, 1960, with the outline of Oct. 16, 370–381; printed from the Central Archives'' holdings). [[w.chen-yun-nianpu-xiuding]], III, 47. Made public: 2013. See [[cal.1960-10-16.china-leadership-6]]. See [[cal.1960-10-18.china-leadership-13]]. Names: Li Xiannian.'
 - edit:
     id: cal.1960-11-09.china-leadership-6
     base: e6c9cfed
@@ -438,41 +564,34 @@ ops:
       when: Nov. 9
       date: '1960-11-09'
       thread: china-economy
-      c: 'The Center 中共中央 forwards the People''s Bank Party group''s report to the bureaus and the provincial, city and regional committees: the bad practices in farm produce purchase and loan recovery must be taken seriously or they will wreck the state''s purchase; the four measures are right, the banks of every level to carry them out. Every committee to make a general check at once; commune and county committees have no power to withhold the price due a basic accounting unit for its produce, and loans are to be recalled only by a uniform rule of the committees of each level, down to province, none below it; the report and check results to go to the Center.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 384 (《中共中央转发人民银行党组关于坚决纠正收购农产品结算付款中违犯政策现象报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-09.china-economy]].'
+      c: 'The Center 中共中央 forwards the People''s Bank Party group''s report to the bureaus and the provincial, city and regional committees: the bad practices in farm produce purchase and loan recovery must be taken seriously or they will wreck the state''s purchase; the four measures are right, the banks of every level to carry them out. Every committee to make a general check at once; commune and county committees have no power to withhold the price due a basic accounting unit for its produce, and loans are recalled only under a uniform rule of the provincial committee, none below it having that power; the results to the Center.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 384 (《中共中央转发人民银行党组关于坚决纠正收购农产品结算付款中违犯政策现象报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
       - vis:only:prc
-- add:
-    entry:
-      id: cal.1960-09-13.china-army
-      when: Sept. 13
-      date: '1960-09-13'
-      thread: china-army
-      c: A telephone conference of the Center on the defense industry 国防工业电话会议 holds that the products of the military factories must be checked for quality.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960, which names the conference of Sept. 13; printed from the Central Archives'' holdings). Made public: 2013. Check: the substance of the conference; the volume names it only.'
-      tags:
-      - polity:prc
-      - vis:only:prc
+- cite:
+    id: cal.1960-09-13.china-leadership-11
+    item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (the Center''s defense-industry telephone conference of Sept. 13, named in its forwarding of Shanxi''s report, Nov. 9, 1960, 《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》; quality first, its instruction)'
 - add:
     entry:
       id: cal.1960-11-09.china-army
       when: By Nov. 9
       date: '1960-11-09'
       thread: china-army
-      c: The Shanxi committee 山西省委 reports on the quality-inspection campaign it has run in the defense industry since the telephone conference of Sept. 13, the measures it has set to keep quality.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960, with the Center''s forwarding of the same day; the report is not printed; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-army]]. To check: Shanxi committee, report on the quality-inspection campaign in the defense industry (not printed in the volume). Check: the day.'
+      c: The Shanxi committee 山西省委 reports on the quality-inspection campaign it has run in the military factories since the Center's defense-industry telephone conference of Sept. 13, and the measures it has set to keep quality.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960, with the Center''s forwarding of the same day; the report is not printed; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-leadership-11]]. To check: Shanxi committee, report on the quality-inspection campaign in the defense industry (not printed in the volume). Check: the day. Check: the place.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: taiyuan
 - add:
     entry:
       id: cal.1960-11-09.china-army-2
       when: Nov. 9
       date: '1960-11-09'
       thread: china-army
-      c: 'The Center 中共中央 forwards the Shanxi committee''s report: after the telephone conference of Sept. 13, Shanxi, Beijing, Hunan, Jilin, Gansu, Liaoning, Jiangsu, Heilongjiang, Henan and other provinces and cities each checked the quality of their military factories'' products and set many measures. Where the committee grips hard and keeps at it, poor quality of military goods can be turned round, and the state plan met with quality assured; quality first, then quantity, to be a long-term rule, checked always and to the end, quality the main test of a factory''s work.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385–386 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-09.china-army]].'
+      c: 'The Center 中共中央 forwards the Shanxi committee''s report: since the telephone conference of Sept. 13, Shanxi, Peking, Hunan, Jilin, Gansu, Liaoning, Jiangsu, Heilongjiang, Henan and others have checked their military factories'' products and set many measures. Where the committee grips hard and keeps at it, poor quality in military goods can be turned round and the state plan met; quality first, then quantity, a lasting rule, checked always and to the end, quality the main test of a factory''s work.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385–386 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -482,95 +601,103 @@ ops:
       when: By Nov. 9
       date: '1960-11-09'
       thread: china-army
-      c: The Beijing committee makes a careful check of the quality of the products of the military factories of its area after the telephone conference of Sept. 13, and sets down many measures to keep quality up.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-army]]. Check: the day.'
+      c: The Peking committee checks the quality of its military factories' products after the telephone conference of Sept. 13, and sets many measures to keep quality.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-leadership-11]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: peking
 - add:
     entry:
       id: cal.1960-11-09.china-army-4
       when: By Nov. 9
       date: '1960-11-09'
       thread: china-army
-      c: The Hunan committee makes a careful check of the quality of the products of the military factories of its area after the telephone conference of Sept. 13, and sets down many measures to keep quality up.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-army]]. Check: the day.'
+      c: The Hunan committee checks the quality of its military factories' products after the telephone conference of Sept. 13, and sets many measures to keep quality.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-leadership-11]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: hunan
 - add:
     entry:
       id: cal.1960-11-09.china-army-5
       when: By Nov. 9
       date: '1960-11-09'
       thread: china-army
-      c: The Jilin committee makes a careful check of the quality of the products of the military factories of its area after the telephone conference of Sept. 13, and sets down many measures to keep quality up.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-army]]. Check: the day.'
+      c: The Jilin committee checks the quality of its military factories' products after the telephone conference of Sept. 13, and sets many measures to keep quality.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-leadership-11]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: jilin
 - add:
     entry:
       id: cal.1960-11-09.china-army-6
       when: By Nov. 9
       date: '1960-11-09'
       thread: china-army
-      c: The Gansu committee makes a careful check of the quality of the products of the military factories of its area after the telephone conference of Sept. 13, and sets down many measures to keep quality up.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-army]]. Check: the day.'
+      c: The Gansu committee checks the quality of its military factories' products after the telephone conference of Sept. 13, and sets many measures to keep quality.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-leadership-11]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: gansu
 - add:
     entry:
       id: cal.1960-11-09.china-army-7
       when: By Nov. 9
       date: '1960-11-09'
       thread: china-army
-      c: The Liaoning committee makes a careful check of the quality of the products of the military factories of its area after the telephone conference of Sept. 13, and sets down many measures to keep quality up.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-army]]. Check: the day.'
+      c: The Liaoning committee checks the quality of its military factories' products after the telephone conference of Sept. 13, and sets many measures to keep quality.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-leadership-11]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: liaoning
 - add:
     entry:
       id: cal.1960-11-09.china-army-8
       when: By Nov. 9
       date: '1960-11-09'
       thread: china-army
-      c: The Jiangsu committee makes a careful check of the quality of the products of the military factories of its area after the telephone conference of Sept. 13, and sets down many measures to keep quality up.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-army]]. Check: the day.'
+      c: The Jiangsu committee checks the quality of its military factories' products after the telephone conference of Sept. 13, and sets many measures to keep quality.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-leadership-11]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: jiangsu
 - add:
     entry:
       id: cal.1960-11-09.china-army-9
       when: By Nov. 9
       date: '1960-11-09'
       thread: china-army
-      c: The Heilongjiang committee makes a careful check of the quality of the products of the military factories of its area after the telephone conference of Sept. 13, and sets down many measures to keep quality up.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-army]]. Check: the day.'
+      c: The Heilongjiang committee checks the quality of its military factories' products after the telephone conference of Sept. 13, and sets many measures to keep quality.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-leadership-11]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: heilongjiang
 - add:
     entry:
       id: cal.1960-11-09.china-army-10
       when: By Nov. 9
       date: '1960-11-09'
       thread: china-army
-      c: The Henan committee makes a careful check of the quality of the products of the military factories of its area after the telephone conference of Sept. 13, and sets down many measures to keep quality up.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-army]]. Check: the day.'
+      c: The Henan committee checks the quality of its military factories' products after the telephone conference of Sept. 13, and sets many measures to keep quality.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 385 (《中共中央批转山西省委关于在国防工业中开展质量检查运动情况报告的指示》, Nov. 9, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-13.china-leadership-11]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: henan
 - add:
     entry:
       id: cal.1960-11-10.china-twelve-articles
       when: By Nov. 10
       date: '1960-11-10'
       thread: china-twelve-articles
-      c: 'The Jiangsu committee 江苏省委 issues an urgent notice on convening an enlarged meeting of the provincial committee 省委扩大会议 and on arranging the next forty days'' work: the autumn work to be finished first, before the meeting.'
+      c: The Jiangsu committee 江苏省委 issues an urgent notice on convening an enlarged meeting of the provincial committee 省委扩大会议 and on arranging the next forty days' work beforehand.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 387 (《中共中央转发江苏省委关于召开省委扩大会议和对当前四十天工作部署紧急通知的指示》, Nov. 10, 1960, with the Center''s forwarding of the same day; the notice is not printed; printed from the Central Archives'' holdings). Made public: 2013. To check: Jiangsu committee, urgent notice on convening an enlarged provincial committee meeting and on arranging the next forty days'' work (not printed in the volume). Check: the day, and the place.'
       place: nanjing
       tags:
@@ -582,8 +709,8 @@ ops:
       when: By Nov. 10
       date: '1960-11-10'
       thread: china-twelve-articles
-      c: The Jiangsu committee's enlarged provincial committee meeting, set by its urgent notice to follow the forty days' work.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 387 (《中共中央转发江苏省委关于召开省委扩大会议和对当前四十天工作部署紧急通知的指示》, Nov. 10, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-10.china-twelve-articles]]. Check: whether it met, and when.'
+      c: The Jiangsu committee's enlarged meeting 省委扩大会议, set by its urgent notice for after the next forty days' work.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 387 (《中共中央转发江苏省委关于召开省委扩大会议和对当前四十天工作部署紧急通知的指示》, Nov. 10, 1960; printed from the Central Archives'' holdings). Made public: 2013. Check: whether it met, and when.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -593,29 +720,24 @@ ops:
       when: Nov. 10
       date: '1960-11-10'
       thread: china-twelve-articles
-      c: 'The Center 中共中央 forwards the Jiangsu committee''s urgent notice to the bureaus and the provincial, city and regional committees: arranging the next forty days before the enlarged meeting is important and right; each place to do likewise, after its own conditions: grip the autumn work, bring in and store the whole of this year''s produce, sow the winter crops, arrange the year''s livelihood, and only then meet in peace. Where not arranged, the lesson is to be made up at once and the meeting held after; the secretary left at home must be fully able; arranging without a commander to press and check cannot be carried out.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 387 (《中共中央转发江苏省委关于召开省委扩大会议和对当前四十天工作部署紧急通知的指示》, Nov. 10, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-10.china-twelve-articles]].'
+      c: 'The Center 中共中央 forwards the Jiangsu committee''s urgent notice to the bureaus and the provincial, city and regional committees: arranging the next forty days before the enlarged meeting is important and right. Each place to do the same first: the autumn work gripped, this year''s produce brought in and bought, the winter crops sown, the year''s livelihood arranged, and only then the meeting. Where this is not done, it is to be made up at once; the secretary left in charge must be fully able, since arrangements no one presses and checks are not carried out.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 387 (《中共中央转发江苏省委关于召开省委扩大会议和对当前四十天工作部署紧急通知的指示》, Nov. 10, 1960; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
       - vis:only:prc
-- cite:
-    id: cal.1960-11-11.china-leadership-6
-    item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 388–389 (《中共中央关于中央政法机关精简机构和改变管理体制的批复》, Nov. 11, 1960; printed from the Central Archives'' holdings)'
 - edit:
     id: cal.1960-11-11.china-leadership-6
     base: 9ce280e1
     kind: expand
     set:
-      c: 'The Center''s Secretariat 中央书记处, in reply to Xie Fuzhi''s 谢富治 report of Oct. 21, decides: the Public Security Ministry 公安部, the Supreme People''s Procuratorate 最高人民检察院 and the Supreme People''s Court 最高人民法院 are to work as one office; outwardly three names, three signboards and three gates kept, inside led by the ministry''s Party group, to which the procuratorate and the court each send one member. After the merger the procuratorate keeps 20–30 staff and the court about 50, each with an office for its own business; the procuratorate''s and court''s committees and the titles of procurator, judge and clerk are kept for use when needed. The Interior Ministry 内务部 is put directly under the State Council; with the Nationalities Commission and the State Council''s direct bureaus it is run as one by Xi Zhongxun 习仲勋, answerable to the Center. The State Council''s political-legal office is abolished; Wu Defeng 吴德峰 goes to be a vice-president of the Supreme People''s Court, to be appointed by the NPC Standing Committee. The Center''s political-legal group is hereafter to handle policy and guide research alone, Xie to name its members; the Academy of Sciences'' Institute of Law is led by it in its work.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 388–389 (《中共中央关于中央政法机关精简机构和改变管理体制的批复》, Nov. 11, 1960; printed from the Central Archives'' holdings). [[w.peng-zhen-nianpu-1902]], IV, 93. The page''s note (IV, 93 n.1). Made public: 2012 ([[w.peng-zhen-nianpu-1902]]); the whole reply, 2013. Names: Xie Fuzhi. See [[cal.1960-10-21.china-political-legal]]. Check: the day the Center issued the reply.'
-- names:
-    id: cal.1960-11-11.china-leadership-6
-    add:
-    - Xi Zhongxun
-    - Wu Defeng
-    tags:
-    - name:xi-zhongxun
-    - name:wu-defeng
+      c: 'The Center''s Secretariat 中央书记处, answering Xie Fuzhi''s 谢富治 report of Oct. 21, decides: the Public Security Ministry 公安部, the Supreme People''s Procuratorate 最高人民检察院 and the Supreme People''s Court 最高人民法院 to work as one office, their three names and signboards kept outwardly, led inside by the ministry''s Party group, to which the procuratorate and the court each send one member; the procuratorate to keep 20–30 staff, the court about 50. The Interior Ministry 内务部 put directly under the State Council, and with the Nationalities Commission and the State Council''s bureaus run as one by Xi Zhongxun 习仲勋. The State Council''s political-legal office abolished; Wu Defeng 吴德峰 to the Supreme Court as a vice-president. The Center''s political-legal group to handle policy and research only.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 388–389 (《中共中央关于中央政法机关精简机构和改变管理体制的批复》, Nov. 11, 1960; printed from the Central Archives'' holdings). [[w.peng-zhen-nianpu-1902]], IV, 93. The page''s note (IV, 93 n.1). Made public: 2012 ([[w.peng-zhen-nianpu-1902]]); the whole reply, 2013. Names: Xie Fuzhi, Xi Zhongxun, Wu Defeng. See [[cal.1960-10-21.china-political-legal]]. Check: the day the Center issued the reply.'
+      tags:
+      - polity:prc
+      - name:xie-fuzhi
+      - vis:only:prc
+      - name:xi-zhongxun
+      - name:wu-defeng
 - add:
     entry:
       id: cal.1960-10-21.china-political-legal
@@ -635,7 +757,7 @@ ops:
       when: Oct. 29
       date: '1960-10-29'
       thread: china-organization
-      c: The Center's five-man group on cutting cadres and arranging labor 中央五人小组 issues a notice on fixing targets for cutting staff and strengthening farm production.
+      c: The Center's five-man group 中央五人小组 issues its notice on fixing targets for cutting staff and strengthening farm production.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 391 (《中共中央关于妥善安排精简下来的职工的通知》, Nov. 12, 1960, which names the notice of Oct. 29; the notice is not printed; printed from the Central Archives'' holdings). Made public: 2013. To check: five-man group, notice of Oct. 29, 1960 on fixing targets for cutting staff and strengthening farm production (not printed in the volume). Check: the substance of the notice.'
       tags:
       - polity:prc
@@ -646,7 +768,7 @@ ops:
       when: Nov. 12
       date: '1960-11-12'
       thread: china-organization
-      c: 'The Center 中共中央 to the bureaus, the provincial, city and regional committees, the ministries and Party groups: in many places the cut staff have begun to strengthen the farm front, which shows that labor is wasted generally in state firms, institutions and offices, and can and must be pressed out; but making state-paid staff into farm laborers of their own will is not easy, and mishandled may bring unrest. The work is to adjust labor inside the communes, cut the civil labor, and move to the villages the unsettled labor of the cities (temporary workers, wandering peasants, the "black" people); the cut state-paid staff to be arranged with care, four ways: some newly taken on no longer paid by the state, to farm; some staff of enterprises above the county sent to county and commune works in place of unskilled labor, to farm; some older staff to state farms, not to compete with peasants; some older staff, on the pattern of the cadres sent down, keeping their wage, to eat, live and work with the peasants, recalled if need be with provincial approval; the first two not many. Each place is to fix targets and plans by Nov. 20 for the five-man group.'
+      c: 'The Center 中共中央 to the bureaus, committees, ministries and Party groups: the staff cut in many places to strengthen the farm front show that labor is wasted throughout state firms, institutions and offices and can be pressed out; but turning state-paid staff into willing peasants is not easy, and mishandled may stir unrest. The work to center on adjusting labor inside the communes, cutting civil labor, and sending the cities'' unsettled labor (temporary workers, wandering peasants, the "black" people) back to the villages. Cut staff placed four ways: new hands off the state payroll to farm; staff of firms above the county to replace unskilled labor in county and commune works; older staff to state farms; older staff sent down at their wages to live with the peasants. Targets and plans to the five-man group by Nov. 20.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 390–391 (《中共中央关于妥善安排精简下来的职工的通知》, Nov. 12, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-29.china-organization]].'
       tags:
       - polity:prc
@@ -657,7 +779,7 @@ ops:
       when: Nov. 6
       date: '1960-11-06'
       thread: china-twelve-articles
-      c: 'The Gansu committee 甘肃省委 to the Center, the Northwest Bureau and Liu Lantao, its first report on carrying out the Emergency Directive Letter: the committee told the provincial telephone conference of Oct. 28 that the provincial committee is first to answer for the "levelling and transfers"; the draft letter has gone to every prefecture, city, autonomous prefecture and county, which tell it to cadres by three-dry and four-dry meetings down to the teams, and check the key communes and teams, returning goods and settling accounts. About a third of the cases of levelling found so far are 1958 old accounts, over two thirds new since last year''s settling of accounts. The committee will hold a three-level cadre meeting of province, prefecture and county from Nov. 6, for eight to ten days, to study the Center''s papers, check and debate, and set right the key communes and teams in trial first: what is plainly levelled goes back first, goods in kind in kind, otherwise at a fair price.'
+      c: 'The Gansu committee 甘肃省委 to the Center, the Northwest Bureau and Liu Lantao, its first report on carrying out the Emergency Directive Letter: it told the province''s telephone conference of Oct. 28 that it is first answerable for the "levelling and transfers"; the draft letter has gone to the counties and been told to cadres at meetings down to the teams, with checks in key communes and teams and goods returned. A third of the levelling found is 1958''s old accounts, over two-thirds new since last year''s settling of accounts. A three-level meeting of province, prefecture and county has sat since Nov. 6; what is plainly levelled goes back first, in kind where it still exists, else at a fair price.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 392–397 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Names: Liu Lantao. Check: the place.'
       place: lanzhou
       tags:
@@ -671,7 +793,7 @@ ops:
       date: '1960-10-26'
       thread: china-twelve-articles
       c: Zhang Zhongliang 张仲良, at a meeting in Peking, tells his home committee by telephone the spirit of correcting the "communist wind".
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Names: Zhang Zhongliang.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Names: Zhang Zhongliang.'
       place:
       - peking
       - lanzhou
@@ -681,12 +803,12 @@ ops:
       - name:zhang-zhongliang
 - add:
     entry:
-      id: cal.1960-11-06.china-twelve-articles-2
-      when: By Nov. 6
-      date: '1960-11-06'
+      id: cal.1960-10-26.china-twelve-articles-2
+      when: Oct. 26
+      date: '1960-10-26'
       thread: china-twelve-articles
-      c: The Gansu committee's standing committee meets at once on Zhang Zhongliang's telephone call, and makes a first check.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Names: Zhang Zhongliang. Check: the day.'
+      c: The Gansu committee's standing committee meets at once on Zhang Zhongliang's 张仲良 telephone call, discusses it and makes a first check.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Names: Zhang Zhongliang. Check: the day; the report says only that it met at once after the call of Oct. 26.'
       place: lanzhou
       tags:
       - polity:prc
@@ -699,7 +821,7 @@ ops:
       date: '1960-10-28'
       thread: china-twelve-articles
       c: 'The Gansu committee holds a telephone conference of the whole province, conveying the Center''s spirit: the provincial committee is first answerable for the "levelling and transfers" that have occurred; province, prefecture and county are to lead the check at once, stop it, check it, and return the goods.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]].'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013.'
       place: lanzhou
       tags:
       - polity:prc
@@ -711,7 +833,7 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: The prefectural and city committees and autonomous-prefecture committees of Gansu, at the cadre meetings then held on the international situation, convey the spirit of the telephone conference and discuss it; the Zhangye area's meeting had ended early and missed it. The cadres hold that two years of the "communist wind" have wrecked farm output and cost much, and that the Center's directives must be carried out and the wind corrected to the root.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -722,8 +844,8 @@ ops:
       when: By Nov. 6
       date: '1960-11-06'
       thread: china-twelve-articles
-      c: After the telephone conference, the Gansu committee sends the draft emergency directive down to every place; prefectures, cities and counties pass it round to the cadres, mostly by three-dry and four-dry meetings reaching the teams, and press the check in key communes and teams, the return of levelled goods and the carrying out of policy. In the checked communes and teams it has reached the members, who are airing views, settling accounts and clearing goods. The draft is to give way to the Center's formal text issued Nov. 3.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      c: After the telephone conference the Gansu committee sends the draft emergency directive down to every county; prefectures, cities and counties pass it to the cadres, mostly at three-dry and four-dry meetings reaching the teams, and press the check in key communes and teams, the return of levelled goods and the carrying out of policy; in the checked communes and teams it has reached the members, who are airing views, settling accounts and clearing goods.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -734,7 +856,7 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: 'Jiuquan city 酒泉市: thirteen communes have returned over 120,000 yuan of levelled goods.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: jiuquan
       tags:
       - polity:prc
@@ -745,8 +867,8 @@ ops:
       when: By Nov. 6
       date: '1960-11-06'
       thread: china-twelve-articles
-      c: 'Shandan county 山丹县, Chengbao commune 三堡公社, Liuba team 六坝生产队: Wu Shaosheng 武绍生, the secretary of its Chengnan branch, says there is much to do but it feels light: formerly meetings handed out tasks, now he is learning policy, studying the tasks and discussing methods, bolder and with more ways.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Names: Wu Shaosheng. Check: the day.'
+      c: 'Shandan county 山丹县, Sanbao commune 三堡公社, Liuba team 六坝生产队: Wu Shaosheng 武绍生, secretary of its Chengnan branch, says there is much to do but it feels light: meetings once only handed down tasks; now he learns the policy, studies the tasks and discusses methods, and is bolder, with more ways.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Names: Wu Shaosheng. Check: the day.'
       place: shandan
       tags:
       - polity:prc
@@ -759,7 +881,7 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: 'Tianshui city 天水市, Lü''ergou commune 吕二沟公社, Yuquan team 玉泉生产队: branch secretary Cao Zhide 曹志德 says the policy gives them rights and next year they will find ways to grow more grain; his winter-wheat sowing plan is done and he means to sow more. The commune''s Simaping team 司马坪生产队 leader says they had no say even in arranging farm work and now policy gives it them.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393–394 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Names: Cao Zhide. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 393–394 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Names: Cao Zhide. Check: the day.'
       place: tianshui
       tags:
       - polity:prc
@@ -771,9 +893,21 @@ ops:
       when: By Nov. 6
       date: '1960-11-06'
       thread: china-twelve-articles
-      c: 'Yuzhong county 榆中县, Gaoya commune 高崖公社, Qingshui team 清水生产队: a group head says the Center''s directive is good and lights the spot. At Xifeng commune 西峰公社, Jiuquan, a cadre says the twelve articles are like a mirror that shows the error of the "levelling" at the first prick.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 394 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      c: 'Yuzhong county 榆中县, Gaoya commune 高崖公社, Qingshui team 清水生产队: a small-team head says the Center''s directive is good and hits the spot.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 394 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: yuzhong-gansu
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-11-06.china-twelve-articles-27
+      when: By Nov. 6
+      date: '1960-11-06'
+      thread: china-twelve-articles
+      c: 'Jiuquan 酒泉, Xifeng commune 西峰公社: a cadre says the twelve articles are like a mirror, showing the error of the "levelling" at the first prick.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 394 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+      place: jiuquan
       tags:
       - polity:prc
       - vis:only:prc
@@ -783,20 +917,20 @@ ops:
       when: By Nov. 6
       date: '1960-11-06'
       thread: china-twelve-articles
-      c: Shandan county, seven communes in expanding commune-run enterprise levelled from their production teams 68,900 labor days, 663 draught animals, over 19,000 sheep, 185 pigs, 36 rooms, over 5,000 cartloads of manure, over 2,700 timbers, 289 tons of lime and over 40,000 bricks, 248,700 yuan in all.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 394 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      c: 'Shandan county: its seven communes, expanding commune-run enterprise, have levelled from their production teams 68,900 labor days, 763 draught animals, over 19,000 sheep, 185 pigs, 36 rooms, over 5,000 cartloads of manure, over 2,700 timbers, 289 tons of lime and over 40,000 bricks, 248,700 yuan in all, by the county''s count.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 394 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: shandan
       tags:
       - polity:prc
       - vis:only:prc
 - add:
     entry:
-      id: cal.1960-11-06.china-twelve-articles-10
-      when: By Nov. 6
-      date: '1960-11-06'
-      thread: china-twelve-articles
-      c: Linxia city, Beiyuan commune, a Party committee meeting in March levelled nine factories of five brigades, five wood and four brick, with 150 laborers and all their property; such cases are very common.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 394 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      id: cal.1960-03.china-agriculture-6
+      when: Mar.
+      date: 1960-03
+      thread: china-agriculture
+      c: 'Linxia city 临夏市, Beiyuan commune 北塬公社: a meeting of the commune''s Party committee levels nine factories of five production brigades, five wood and four brick, with 150 laborers and all their property.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 394 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. The report: such cases very common.'
       place: linxia
       tags:
       - polity:prc
@@ -808,7 +942,7 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: Tianshui special district's offices levelled for their Yunwushan farm 云雾山农场 from the communes 471 cattle, 3 mules, over 800 sheep and over 200 pigs.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 394 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 394 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: tianshui
       tags:
       - polity:prc
@@ -820,7 +954,7 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: 'Yumen city 玉门市: 21 units, city offices, mines, firms and schools, levelled over 2,000 mu from two communes.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 394 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 394 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: yumen
       tags:
       - polity:prc
@@ -832,7 +966,7 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: Linxia city, under the name of a garden farm, levelled 1,073 mu of watered land from Songlin team 松林生产队 of Beiyuan commune; the prefectural committee found it and the city committee reported it returned, but this check found only over 300 mu returned, 500 still a garden farm and 300 given to city units for vegetables.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 394–395 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 394–395 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: linxia
       tags:
       - polity:prc
@@ -844,7 +978,7 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: The Gansu Farm Machinery Manufacturing Plant, after linking with Sanlei and Yanglu communes in Minqin county 民勤县, levelled from them, as the price of supporting their tools, 50 mu of watered land, 21 farm tools, 96 labor days and two donkeys.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 395 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 395 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: minqin
       tags:
       - polity:prc
@@ -856,7 +990,7 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: 'Yumen city: the Petroleum Administration''s hydroelectric plant and Changma commune 昌马公社 agreed to swap a generator for 352 sheep; the sheep were driven off and the generator not given, the commune getting only a motor that could not be used.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 395 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 395 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: yumen
       tags:
       - polity:prc
@@ -867,9 +1001,21 @@ ops:
       when: By Nov. 6
       date: '1960-11-06'
       thread: china-twelve-articles
-      c: 'Yuzhong county, Qingcheng commune 青城公社: since last year its teams have helped one another with over 211,000 labor days, unsettled to this day. Jiuquan city, Yongfeng commune 永丰公社: over 500 cartloads of manure of thirteen small teams went free to another team, leaving over 90 mu sown unmanured, and labor was moved off to help there; at summer distribution the team was made to pay 68 yuan for output lost, its members saying the brigade should pay.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 395 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      c: 'Yuzhong county, Qingcheng commune 青城公社: the 211,000-odd labor days its teams have lent one another since last year are still unsettled; advanced teams'' members lose heart and backward ones wait for help.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 395 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: yuzhong-gansu
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-11-06.china-twelve-articles-28
+      when: By Nov. 6
+      date: '1960-11-06'
+      thread: china-twelve-articles
+      c: 'Jiuquan 酒泉, Yongfeng commune 永丰公社: small team no. 13''s 500-odd cartloads of manure are moved to another team without pay, leaving its 90-odd mu sown unmanured, and its labor is moved to help others at weeding; output falls, and at the summer distribution the team is made to pay 68 yuan for the loss. Members: the brigade should pay.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 395 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+      place: jiuquan
       tags:
       - polity:prc
       - vis:only:prc
@@ -880,7 +1026,7 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: 'Linxia city, Beiyuan commune: its production teams take the "unified harvest, threshing, weighing and storing", mixing the small teams'' crops so that over- or under-quota cannot be reckoned, and ruining the "three guarantees, one prize"; the better small teams object.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 395 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 395 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: linxia
       tags:
       - polity:prc
@@ -892,7 +1038,7 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: 'Zhangye city 张掖市, Liangjiadun commune 梁家墩公社, Sangong team 三工生产队: marked off 1,290 mu from nine small teams into five "bumper squares", and levelled much labor and many draught animals, upsetting the four fixes and the production plans.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 395 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 395 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: zhangye
       tags:
       - polity:prc
@@ -904,20 +1050,8 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: 'Jiuquan city: some communes take public accumulation from the teams at too high a rate and, when a team cannot pay, take livestock, tools and the equipment of its factories at a set price.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 396 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 396 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: jiuquan
-      tags:
-      - polity:prc
-      - vis:only:prc
-- add:
-    entry:
-      id: cal.1960-11-06.china-twelve-articles-20
-      when: By Nov. 6
-      date: '1960-11-06'
-      thread: china-twelve-articles
-      c: 'Min county 岷县, Mayan commune 马沿公社: in October last year it took 1,000 jin of grain of Linpan team 林畔生产队 as the commune''s reserve grain. At Puma commune 蒲麻公社, at last year''s National Day, the teams were forced to "give gifts" to the commune: 197 cattle, 16 horses and 250 sheep.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 396 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
-      place: minxian
       tags:
       - polity:prc
       - vis:only:prc
@@ -928,7 +1062,7 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: Shandan county, 61 production teams levelled from members over 6,900 private sheep, over 190,000 jin of grain grown on private plots, over 10,000 jin of saved grain and over 15,600 timbers.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 396 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 396 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: shandan
       tags:
       - polity:prc
@@ -940,7 +1074,7 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: 'Hezheng county 和政县: the People''s Bank, to complete its savings task, converted without the members'' consent over 864,000 yuan of wage deposits of the teams of fifteen communes into members'' savings.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 396 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 396 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: hezheng
       tags:
       - polity:prc
@@ -952,20 +1086,8 @@ ops:
       date: '1960-11-06'
       thread: china-twelve-articles
       c: 'Lintao county 临洮县, Chengguan commune 城关公社, Muchang team 木厂生产队: of 27 cadres of small-team head and above, 17 are found in corruption and waste, embezzling 3,785 yuan of cash due the members; seven have bicycles and watches, several sets of good clothes and silk quilts, and invite one another to feasts and gifts.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 396 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 396 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: lintao
-      tags:
-      - polity:prc
-      - vis:only:prc
-- add:
-    entry:
-      id: cal.1960-11-06.china-twelve-articles-24
-      when: By Nov. 6
-      date: '1960-11-06'
-      thread: china-twelve-articles
-      c: Linxia autonomous prefecture, last November, levelled over 5,000 laborers of the teams to build the Hongyuan artificial lake 红园人工湖, for fourteen days.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 396 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
-      place: linxia
       tags:
       - polity:prc
       - vis:only:prc
@@ -975,8 +1097,20 @@ ops:
       when: By Nov. 6
       date: '1960-11-06'
       thread: china-twelve-articles
-      c: The provincial construction bureau, by a "performance contest", drew skilled builders from the special districts to put up a large building; the method has spread. Huicheng county 徽成县 drew builders from the communes and held a contest of over twenty days on the spot, putting up an auditorium.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 396–397 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: the day.'
+      c: The Gansu construction bureau 省建工局 has drawn skilled builders from the special districts by a "performance contest" to put up a large building, a method since handed on.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 396 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day. Check: the place.'
+      place: lanzhou
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-11-06.china-twelve-articles-29
+      when: By Nov. 6
+      date: '1960-11-06'
+      thread: china-twelve-articles
+      c: Huicheng county 徽成县 draws builders from its communes and, after more than twenty days' contest on the spot, puts up an auditorium.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 396–397 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: huicheng-gansu
       tags:
       - polity:prc
@@ -984,11 +1118,11 @@ ops:
 - add:
     entry:
       id: cal.1960-11-06.china-twelve-articles-26
-      when: By Nov. 6
+      when: Nov. 6
       date: '1960-11-06'
       thread: china-twelve-articles
-      c: The Gansu committee's three-level cadre meeting of province, prefecture and county, set to open Nov. 6 and run eight to ten days, to study the Center's papers, check, debate and sum up, with no other business; the key communes and teams to be set right as trials meanwhile.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 397 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]]. Check: whether it met, and when.'
+      c: The Gansu committee's three-level cadre meeting of province, prefecture and county opens, set for eight to ten days, to study the Center's papers, check, debate and sum up, with no other business; meanwhile trials in the key communes and teams.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 397 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 6, 1960, forwarded by the Center Nov. 12; printed from the Central Archives'' holdings). Made public: 2013. Check: the place.'
       place: lanzhou
       tags:
       - polity:prc
@@ -1000,7 +1134,7 @@ ops:
       date: '1960-11-12'
       thread: china-twelve-articles
       c: 'The Center 中共中央 forwards the Gansu committee''s first report to the bureaus and the provincial, city and regional committees: Gansu does well, holding its provincial meeting while it passes the letter quickly to the masses, so that cadres and masses all know it fast, and at the same time making typical trials in key communes and teams, finding the facts and causes, and firmly returning what was levelled, so the Party''s policy is quickly carried out; each committee is to consider the method and follow it if it suits.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 392 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 12, 1960, with the committee''s report of Nov. 6, 392–397; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-06.china-twelve-articles]].'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 392 (《甘肃省委关于贯彻中央紧急指示信的第一次报告》, Nov. 12, 1960, with the committee''s report of Nov. 6, 392–397; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -2388,3 +2522,34 @@ ops:
     add:
     - cal.1960-11-16.china-famine
     basis: the forwarding or reply follows the report it answers or sends on (R25c)
+- follows:
+    id: cal.1960-10-28.china-agriculture
+    add:
+    - cal.1960-10-28.china-agriculture-2
+    - cal.1960-10-28.china-agriculture-3
+    - cal.1960-10-28.china-agriculture-4
+    - cal.1960-10-28.china-agriculture-5
+    - cal.1960-10-28.china-agriculture-6
+    - cal.1960-10-28.china-agriculture-7
+    - cal.1960-10-28.china-agriculture-8
+    - cal.1960-10-28.china-agriculture-9
+    - cal.1960-10-28.china-agriculture-10
+    - cal.1960-10-28.china-agriculture-11
+    - cal.1960-10-28.china-agriculture-12
+    - cal.1960-10-28.china-agriculture-13
+    - cal.1960-10-28.china-agriculture-14
+    - cal.1960-10-28.china-agriculture-15
+    - cal.1960-10-28.china-agriculture-16
+    - cal.1960-10-28.china-agriculture-17
+    - cal.1960-10-28.china-agriculture-18
+    - cal.1960-10-28.china-agriculture-19
+    basis: the report tells the items it follows ([[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 337–341)
+- follows:
+    id: cal.1960-10-26.china-twelve-articles-2
+    add:
+    - cal.1960-10-26.china-twelve-articles
+- follows:
+    id: cal.1960-11-06.china-twelve-articles
+    add:
+    - cal.1960-11-06.china-twelve-articles-26
+    basis: the report says the meeting is sitting ([[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 397)
