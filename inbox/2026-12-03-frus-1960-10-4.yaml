@@ -99,6 +99,7 @@ ops:
       - name:brosio-manlio-g
       - name:herter-christian-a
       - city:nyc
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-11.italy-3
@@ -111,6 +112,7 @@ ops:
       - name:brosio-manlio-g
       - name:herter-christian-a
       - ok:fields-place
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-09-29.cyprus
@@ -158,6 +160,7 @@ ops:
       n: '[FRUS 1958–60, XIII, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v13/d265) (Jones to Reinhardt, Oct. 11; Secret). Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-09-26.middle-east]]. Names: Nasser. Check: the day.'
       tags:
       - name:nasser-gamal-abdel
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-10-11.middle-east-2
@@ -211,6 +214,8 @@ ops:
       tags:
       - name:dayal-rajeshwar
       - name:lumumba-patrice
+      - ok:fields-time
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1960-10-10.congo-2
@@ -232,6 +237,7 @@ ops:
       - name:dayal-rajeshwar
       - name:lumumba-patrice
       - name:bomboko-justin-marie
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1960-10-10.congo-3
@@ -265,6 +271,7 @@ ops:
       - name:mobutu-joseph-d
       - name:bomboko-justin-marie
       - name:lumumba-patrice
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-10.congo-5
@@ -323,6 +330,7 @@ ops:
       - name:timberlake-clare-h
       - name:bomboko-justin-marie
       - name:lumumba-patrice
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-11.congo-2
@@ -353,6 +361,7 @@ ops:
       tags:
       - name:bomboko-justin-marie
       - name:lumumba-patrice
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-11.congo-4
@@ -580,6 +589,7 @@ ops:
       tags:
       - name:goodpaster-andrew-j
       - name:dillon-c-douglas
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-11.laos
@@ -590,7 +600,7 @@ ops:
       place: washington
       thread: laos
       c: 'Eisenhower is briefed on Laos. Lemnitzer: Phoumi''s forces near Savannakhet are supplied by air, Kong Le''s ring Vientiane, the military situation is "not at all satisfactory"; two more parachute companies have gone south and arms aid to Phoumi resumes. Dulles: the Soviet Ambassador to Cambodia goes to Vientiane tomorrow; Souvanna Phouma is dealing with the Pathet Lao, perhaps waiting for Soviet aid to play the powers off. Dillon: Souvanna Phouma heads the legal government, to which Phoumi, whom the U.S. backs, is in rebellion, and its U.N. delegates can call in the U.N. against the U.S.; aid, chiefly troop pay, is cut off until Souvanna moves the government and treasury to Luang Prabang; the French and British support this reluctantly and the SEATO is split. Gates is pessimistic; funds go to Phoumi for his troops, though Vientiane holds the Laotian currency. Merchant: Sarit, Phoumi''s relative, is deeply disturbed. Eisenhower: try to win Souvanna with funds in escrow at Bangkok and get him to ask U.S. help.'
-      n: '[FRUS 1958–60, XVI, doc. 424](https://history.state.gov/historicaldocuments/frus1958-60v16/d424) (memorandum of a conference with the President, Oct. 11, by Goodpaster, Oct. 12; Top Secret). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-10-08.laos]]. Names: Eisenhower, Lemnitzer, Dulles, Dillon, Gates, Merchant, Steeves, Goodpaster, Souvanna Phouma, Phoumi Nosavan, Sarit, Parsons, Irwin, Riley. Check: the day of the call-back, Oct. 8, is from the note.'
+      n: '[FRUS 1958–60, XVI, doc. 424](https://history.state.gov/historicaldocuments/frus1958-60v16/d424) (memorandum of a conference with the President, Oct. 11, by Goodpaster, Oct. 12; Top Secret). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-10-08.laos]]. Names: Eisenhower, Lemnitzer, Dulles, Dillon, Gates, Merchant, Steeves, Goodpaster, Souvanna Phouma, Phoumi Nosavan, Sarit, Parsons, Irwin, Riley, Kong Le. Check: the day of the call-back, Oct. 8, is from the note.'
       tags:
       - name:eisenhower-dwight-d
       - name:lemnitzer-lyman-l
@@ -606,6 +616,7 @@ ops:
       - name:parsons-j-graham
       - name:irwin-john-n-ii
       - name:riley-herbert-d
+      - name:kong-le
 - add:
     entry:
       id: cal.1960-10-13.laos-4
@@ -624,6 +635,7 @@ ops:
       - name:phoumi-nosavan
       - name:dillon-c-douglas
       - name:herter-christian-a
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-09-13.defense
@@ -678,6 +690,12 @@ ops:
       id: cal.1960-10-12.soviet-union-un
       when: Oct. 12
       date: '1960-10-12'
+      time_range:
+      - 1960-10-12T14:05Z
+      - 1960-10-12T15:05Z
+      time_band: morning
+      range_basis: record
+      time_zone: America/New_York
       place: washington
       thread: soviet-union-un
       also:
@@ -697,6 +715,12 @@ ops:
       id: cal.1960-10-12.italy-2
       when: Oct. 12
       date: '1960-10-12'
+      time_range:
+      - 1960-10-12T14:05Z
+      - 1960-10-12T15:05Z
+      time_band: morning
+      range_basis: record
+      time_zone: America/New_York
       place: washington
       thread: italy
       also:
@@ -714,6 +738,12 @@ ops:
       id: cal.1960-10-12.africa
       when: Oct. 12
       date: '1960-10-12'
+      time_range:
+      - 1960-10-12T14:05Z
+      - 1960-10-12T15:05Z
+      time_band: morning
+      range_basis: record
+      time_zone: America/New_York
       place: washington
       thread: africa
       also:
@@ -729,6 +759,12 @@ ops:
       id: cal.1960-10-12.europe-and-the-alliance
       when: Oct. 12
       date: '1960-10-12'
+      time_range:
+      - 1960-10-12T14:05Z
+      - 1960-10-12T15:05Z
+      time_band: morning
+      range_basis: record
+      time_zone: America/New_York
       place: washington
       thread: europe-and-the-alliance
       also:
@@ -846,6 +882,7 @@ ops:
       - name:herter-christian-a
       - name:abdullahi-issa
       - city:nyc
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-12.africa-2
@@ -862,6 +899,7 @@ ops:
       - name:straneo-carlo-alberto
       - name:merchant-livingston-t
       - name:abdullahi-issa
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-13.africa-3
@@ -874,6 +912,7 @@ ops:
       tags:
       - name:abdullahi-issa
       - name:dillon-c-douglas
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-06.africa-7
@@ -890,6 +929,7 @@ ops:
       - name:satterthwaite-joseph-c
       - name:telli-boubacar-diallo
       - city:nyc
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-12.africa-3
@@ -922,6 +962,7 @@ ops:
       - name:toure-ahmed-sekou
       - name:satterthwaite-joseph-c
       - city:nyc
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-17.africa-2
@@ -935,6 +976,7 @@ ops:
       tags:
       - name:dillon-c-douglas
       - name:toure-ahmed-sekou
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-12.indonesia
@@ -1026,6 +1068,7 @@ ops:
       - name:bernbaum-maurice-m
       - name:boonstra-clarence-a
       - name:frondizi-arturo
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-12.latin-america
@@ -1037,6 +1080,7 @@ ops:
       n: '[FRUS 1958–60, V, doc. 226](https://history.state.gov/historicaldocuments/frus1958-60v05/d226) (telegram 436 from Buenos Aires, Oct. 13, 5 p.m., by Bernbaum; Confidential; Niact) (the night of Oct. 12–13, by "late last night"). Made public: FRUS 1958–60, V (1991). See [[cal.1960-10-11.latin-america]]. Names: Frondizi. Check: the hour; the telegram says "late last night" and the Embassy writes on Oct. 13.'
       tags:
       - name:frondizi-arturo
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-13.latin-america
@@ -1051,6 +1095,7 @@ ops:
       - name:frondizi-arturo
       - name:aramburu-pedro-eugenio
       - name:frigerio-rogelio
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-20.latin-america-3
@@ -1138,6 +1183,7 @@ ops:
       - name:penfield-james-k
       - name:dillon-c-douglas
       - name:eisenhower-dwight-d
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-12.africa-algeria-morocco-3
@@ -1150,6 +1196,7 @@ ops:
       tags:
       - name:hassan-ii
       - name:gates-thomas-s-jr
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-13.africa-algeria-morocco
@@ -1161,6 +1208,7 @@ ops:
       n: '[FRUS 1958–60, XIII, doc. 368](https://history.state.gov/historicaldocuments/frus1958-60v13/d368) (telegram 515 to Rabat, Oct. 13, 8:40 p.m., based on uncleared memoranda of conversation; Secret) n.3. Made public: FRUS 1958–60, XIII (1992). See [[cal.1960-10-12.africa-algeria-morocco-3]]. Names: Herter. Check: whether and when the memorandum was given.'
       tags:
       - name:herter-christian-a
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-08-20.africa-algeria-morocco
@@ -1171,6 +1219,8 @@ ops:
       - united-nations
       c: Morocco proposes that the General Assembly discuss Mauritania, which it claims in part (A/4445).
       n: '[FRUS 1958–60, XIV, doc. 79](https://history.state.gov/historicaldocuments/frus1958-60v14/d79) (telegram 260 from Dakar, Oct. 13, 11 a.m., by McClelland; Confidential) n.1. Made public: FRUS 1958–60, XIV (1992).'
+      tags:
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-08-30.africa-algeria-morocco
@@ -1184,22 +1234,29 @@ ops:
       - name:ben-aboud-el-mehdi
       - name:hare-raymond-a
       - name:root-john-f
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-07.africa-algeria-morocco
       when: Oct. 7
       date: '1960-10-07'
+      place: rabat
       thread: africa-algeria-morocco
       c: The Embassy at Rabat, in telegram 651, counsels delaying a decision on U.S. recognition of Mauritania until after the U.N. discussion.
       n: '[FRUS 1958–60, XIV, doc. 79](https://history.state.gov/historicaldocuments/frus1958-60v14/d79) (telegram 260 from Dakar, Oct. 13, 11 a.m., by McClelland; Confidential) n.1 (Department of State, Central Files, 751T.02/10–760). Made public: FRUS 1958–60, XIV (1992). See [[cal.1960-08-30.africa-algeria-morocco]].'
+      tags:
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-10.africa-algeria-morocco
       when: Oct. 10
       date: '1960-10-10'
+      place: paris
       thread: africa-algeria-morocco
       c: The Embassy at Paris, in telegram 1438, recommends accepting the invitation to Mauritania's independence ceremonies of Nov. 28 if more African states do so.
       n: '[FRUS 1958–60, XIV, doc. 79](https://history.state.gov/historicaldocuments/frus1958-60v14/d79) (telegram 260 from Dakar, Oct. 13, 11 a.m., by McClelland; Confidential) n.1 (Department of State, Central Files, 771.022/10–1060). Made public: FRUS 1958–60, XIV (1992). See [[cal.1960-10-07.africa-algeria-morocco]].'
+      tags:
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-13.africa-algeria-morocco-2
@@ -1213,17 +1270,21 @@ ops:
       tags:
       - name:mcclelland-roswell-d
       - name:villard-henry-s
+      - ok:fields-time
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-10-26.africa-algeria-morocco
       when: Oct. 26
       date: '1960-10-26'
+      place: dakar
       thread: africa-algeria-morocco
       c: Eisenhower sends Mocktar Ould Daddah, Mauritania's Prime Minister, a message accepting the invitation to send a delegation to the independence ceremonies, by telegram 322 to Dakar for delivery.
       n: '[FRUS 1958–60, XIV, doc. 79](https://history.state.gov/historicaldocuments/frus1958-60v14/d79) (telegram 260 from Dakar, Oct. 13, 11 a.m., by McClelland; Confidential) n.2 (Department of State, Central Files, 751T.02/10–2660). Made public: FRUS 1958–60, XIV (1992). See [[cal.1960-10-13.africa-algeria-morocco-2]]. Names: Eisenhower, Mocktar Ould Daddah.'
       tags:
       - name:eisenhower-dwight-d
       - name:daddah-moktar-ould
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-11-28.africa-algeria-morocco
@@ -1232,6 +1293,8 @@ ops:
       thread: africa-algeria-morocco
       c: Mauritania's independence ceremonies at Nouakchott, to which the U.S. sends a delegation.
       n: '[FRUS 1958–60, XIV, doc. 79](https://history.state.gov/historicaldocuments/frus1958-60v14/d79) (telegram 260 from Dakar, Oct. 13, 11 a.m., by McClelland; Confidential) and n.2. Made public: FRUS 1958–60, XIV (1992). See [[cal.1960-10-26.africa-algeria-morocco]]. Check: who led the U.S. delegation; the record gives the plan, not the ceremonies.'
+      tags:
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-05.africa-2
@@ -1242,6 +1305,8 @@ ops:
       n: '[FRUS 1958–60, XIV, doc. 304](https://history.state.gov/historicaldocuments/frus1958-60v14/d304) (telegram 372 to Accra, Oct. 13, 7:43 p.m., by Ferguson and Toomey; Confidential) n.1. Made public: FRUS 1958–60, XIV (1992). Names: Nkrumah. Check: the day of the Ambassador''s talk with Nkrumah; the telegram of Oct. 5 is placed before his return, the instruction of Oct. 13 speaks of it as done.'
       tags:
       - name:nkrumah-kwame
+      - ok:fields-time
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-10-13.africa-5
@@ -1254,6 +1319,8 @@ ops:
       - name:herter-christian-a
       - name:nkrumah-kwame
       - name:hare-raymond-a
+      - ok:fields-time
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-08-28.south-asia
@@ -1320,6 +1387,7 @@ ops:
       - name:passman-otto-e
       - name:johnson-u-alexis
       - name:parsons-j-graham
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-13.thailand-2
@@ -1332,6 +1400,7 @@ ops:
       tags:
       - name:johnson-u-alexis
       - name:sarit-thanarat
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-09.thailand-2
@@ -1346,6 +1415,7 @@ ops:
       tags:
       - name:herter-christian-a
       - name:sarit-thanarat
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-13.thailand-3
@@ -1360,6 +1430,7 @@ ops:
       tags:
       - name:johnson-u-alexis
       - name:sarit-thanarat
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-08.korea
@@ -1373,6 +1444,7 @@ ops:
       n: '[FRUS 1958–60, XVIII, doc. 332](https://history.state.gov/historicaldocuments/frus1958-60v18/d332) (telegram 457 from Seoul, Oct. 13, 10 p.m., by Green; Secret; Priority) n.1 (telegram 453 from Seoul; Department of State, Central Files, 795B.00/10–1260). Made public: FRUS 1958–60, XVIII (1994). Names: Chang.'
       tags:
       - name:chang-myon
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-11.korea
@@ -1385,6 +1457,7 @@ ops:
       tags:
       - name:chang-myon
       - name:kwak-sang-hun
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-12.korea
@@ -1395,6 +1468,7 @@ ops:
       n: '[FRUS 1958–60, XVIII, doc. 332](https://history.state.gov/historicaldocuments/frus1958-60v18/d332) (telegram 457 from Seoul, Oct. 13, 10 p.m., by Green; Secret; Priority) (Chang is "highly pleased by Department''s October 12 statement"). Made public: FRUS 1958–60, XVIII (1994). See [[cal.1960-10-11.korea]]. Names: Chang. Check: the text of the statement.'
       tags:
       - name:chang-myon
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-12.korea-2
@@ -1407,6 +1481,7 @@ ops:
       tags:
       - name:green-marshall
       - name:chang-myon
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-12.korea-3
@@ -1431,6 +1506,7 @@ ops:
       tags:
       - name:kwak-sang-hun
       - name:chang-myon
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-13.korea-2
@@ -1443,6 +1519,7 @@ ops:
       tags:
       - name:sides-john-h
       - name:chang-myon
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-13.korea-3
@@ -1456,6 +1533,7 @@ ops:
       - name:green-marshall
       - name:chang-myon
       - name:mcconaughy-walter-p-jr
+      - ok:fields-time
 - primary:
     id: cal.1960-09-26.economy
     text: '[FRUS 1958–60, IV, doc. 206](https://history.state.gov/historicaldocuments/frus1958-60v04/d206) (Current Economic Developments, issue 608, Oct. 11; Official Use Only).'
@@ -1505,10 +1583,6 @@ ops:
     words: The King asks that Eisenhower send a special political mission to Nepal, to study the working of democratic processes and institutions and recommend improvements.
     text: '[FRUS 1958–60, XV, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v15/d288) (the King''s request).'
 - follows:
-    id: cal.1960-10-10.congo-2
-    add:
-    - cal.1960-10-06.congo
-- follows:
     id: cal.1960-10-10.congo-3
     add:
     - cal.1960-10-10.congo-2
@@ -1533,17 +1607,9 @@ ops:
     add:
     - cal.1960-10-11.congo-3
 - follows:
-    id: cal.1960-10-08.laos-2
-    add:
-    - cal.1960-10-07.laos-2
-- follows:
     id: cal.1960-10-08.laos-3
     add:
     - cal.1960-10-08.laos-2
-- follows:
-    id: cal.1960-10-11.laos
-    add:
-    - cal.1960-10-08.laos-3
 - follows:
     id: cal.1960-10-12.italy-2
     add:
@@ -1574,14 +1640,6 @@ ops:
     add:
     - cal.1960-10-12.europe-and-the-alliance-2
 - follows:
-    id: cal.1960-10-12.latin-america
-    add:
-    - cal.1960-10-11.latin-america
-- follows:
-    id: cal.1960-10-13.latin-america
-    add:
-    - cal.1960-10-12.latin-america
-- follows:
     id: cal.1960-10-13.middle-east-2
     add:
     - cal.1960-10-13.middle-east
@@ -1590,34 +1648,6 @@ ops:
     add:
     - cal.1960-10-12.africa-algeria-morocco-2
     basis: the morning and afternoon of the telegram ([FRUS 1958–60, XIII, doc. 368](https://history.state.gov/historicaldocuments/frus1958-60v13/d368))
-- follows:
-    id: cal.1960-10-13.africa-algeria-morocco
-    add:
-    - cal.1960-10-12.africa-algeria-morocco-3
-- follows:
-    id: cal.1960-10-10.africa-algeria-morocco
-    add:
-    - cal.1960-10-07.africa-algeria-morocco
-- follows:
-    id: cal.1960-10-13.africa-algeria-morocco-2
-    add:
-    - cal.1960-10-10.africa-algeria-morocco
-- follows:
-    id: cal.1960-10-13.africa-5
-    add:
-    - cal.1960-10-05.africa-2
-- follows:
-    id: cal.1960-10-13.south-asia
-    add:
-    - cal.1960-10-10.south-asia
-- follows:
-    id: cal.1960-10-13.thailand-3
-    add:
-    - cal.1960-10-09.thailand-2
-- follows:
-    id: cal.1960-10-12.korea
-    add:
-    - cal.1960-10-11.korea
 - follows:
     id: cal.1960-10-12.korea-2
     add:
