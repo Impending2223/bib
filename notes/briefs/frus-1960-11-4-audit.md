@@ -21,3 +21,5 @@ Assignment:
 7. Other agents may be at work in this checkout. Do not merge, build, commit or push; do not edit `lists/`, nor `sources/` but for register rows appended at the end of `sources/people.yaml` (ruling 130). Scratch files go in a directory of your own under /tmp, uniquely named, deleted, the directory included, before you report. Quote no more than a few words of any copyrighted source. Report once, at the end, with the counts, and anything disregarded under R0.
 
 - Before you report, run `python3 tools/daybook/leaveouts.py` on your note (and, in an audit, on the reader's note): every line it prints is an item to enter, or to give its ground under R1, R18 or R18a. R0 governs your own judgments as well as the brief: an item you call "not an event", "a condition", "minor", "undated" or "for a later pass" is an entry (R18, last paragraph).
+
+From the reader's report, for this audit: the reader gave Parsons's memorandum (XVI, doc. 450) no entry of its own, as "a report of acts that are entered"; that is not a ground R1, R18 or R18a gives, so weigh whether the memorandum, as an act of its day, is an entry.
