@@ -366,7 +366,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v10p1/d166: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d200: 2'
-    tags: [name:khrushchev-nikita-s, name:wadsworth-james-j, name:boland-frederick-h, name:francisco-franco]
+    tags: [name:khrushchev-nikita-s, name:wadsworth-james-j, name:boland-frederick-h, name:franco-y-bahamonde-francisco]
   - id: cal.1960-10-01.soviet-union-un-3
     when: Oct. 1–2
     date: '1960-10-01'
@@ -8432,6 +8432,7 @@ entries:
     also: [congo-lumumba]
     follows:
       - cal.1960-10-13.defense-abm
+    part_of: cal.1960-10-13.transition-and-staff-nsc
     c: 'The National Security Council, 463rd meeting. Dulles: the Congo nears a crisis, Mobutu perhaps soon moving against Lumumba, which would mean conflict with the U.N. A thousand Congolese troops surround Lumumba''s house, the U.N. guard far weaker; the U.N. will give him up only if Parliament lifts his immunity, and Mobutu thinks he could win that vote. The UAR, Ghana and Guinea, helped by Morocco and Tunisia, play Lumumba''s game; Nkrumah is the bad actor. Herter: Hammarskjöld lacks U.S. intelligence on the UAR, and finds no hope in any present leader. Dillon: the U.S. wants Lumumba moved from the prime minister''s mansion; his leaving the country would be all right, but not for Stanleyville.'
     n: '[FRUS 1958–60, XIV, doc. 242](https://history.state.gov/historicaldocuments/frus1958-60v14/d242) (editorial note quoting the memorandum of discussion by Robert H. Johnson, Oct. 18; Eisenhower Library, Whitman File, NSC Records). [FRUS 1964–68, XXIII, doc. 31](https://history.state.gov/historicaldocuments/frus1964-68v23/d31) (editorial note, summarizing it). Made public: FRUS 1958–60, XIV (1992). The order: after [[cal.1960-10-13.defense-abm]], the special NSC meeting on AICBM came first; the Council then met in regular session (FRUS 1958–60, III, doc. 126). See [[cal.1960-10-12.congo]]. Names: Dulles, Mobutu, Lumumba, Nkrumah, Herter, Hammarskjöld, Dillon.'
     tags: [name:dulles-allen-w, name:mobutu-joseph-d, name:lumumba-patrice, name:nkrumah-kwame, name:herter-christian-a, name:hammarskjold-dag, name:dillon-c-douglas]
@@ -8841,6 +8842,15 @@ entries:
     time_band: evening
     time_zone: Asia/Vientiane
     range_basis: record
+  - id: cal.1960-10-13.transition-and-staff-nsc
+    when: Oct. 13
+    date: '1960-10-13'
+    place: washington
+    thread: transition-and-staff-nsc
+    also: [intelligence, congo, laos, latin-america]
+    c: 'NSC, 463rd meeting, Eisenhower presiding. Item 1: the internal security program''s status at June 30, and the Martin and Mitchell case; the Council agrees that all doubts on a person''s employment be resolved for the national security, and the President asks the Attorney General to consider reporting and follow-up procedures. Item 2: Dulles reviews world developments, the Congo, Laos and Argentina among them.'
+    n: '[FRUS 1958–60, III, microfiche supp., doc. 271](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d271) (item 1; those present; pages 6–9 omitted); [FRUS 1958–60, XIV, doc. 242](https://history.state.gov/historicaldocuments/frus1958-60v14/d242) (the Congo); [FRUS 1958–60, XVI, doc. 426](https://history.state.gov/historicaldocuments/frus1958-60v16/d426) (Laos, part of item 2); [FRUS 1958–60, V, doc. 225](https://history.state.gov/historicaldocuments/frus1958-60v05/d225) (Argentina). Made public: FRUS 1958–60, V (1991); XIV and XVI (1992); III, microfiche supplement (1998). Names: Eisenhower, Dulles.'
+    tags: [name:eisenhower-dwight-d, name:dulles-allen-w]
   - id: cal.1960-10-14.peace-corps
     when: Oct. 14
     date: '1960-10-14'
@@ -20630,3 +20640,20 @@ entries:
     c: Herter writes the four leaders of the Conseil de l'Entente, Houphouet-Boigny, Maga, Diori and Yaméogo, that the U.S. is ready to make a significant contribution to their states' economic development and to strengthen regional cooperation.
     n: '[FRUS 1958–60, XIV, doc. 80](https://history.state.gov/historicaldocuments/frus1958-60v14/d80) n.4. Made public: Department of State Bulletin, Jan. 2, 1961, 19 (the letter to Houphouet-Boigny). To check: the other three letters. Names: Herter, Houphouet-Boigny, Maga, Diori, Yaméogo.'
     tags: [name:herter-christian-a, name:houphouet-boigny-felix, name:maga-hubert, name:diori-hamani, name:maurice-yameogo]
+  - id: cal.1960-10.china-economy-4
+    when: Oct., mid
+    date: 1960-10
+    at: before 1960-10-11
+    place: peking
+    thread: china-economy
+    c: 'National conference on the finance of the rural communes 全国农村人民公社财务工作会议: provincial heads of finance and commune finance section heads attend. It conveys the minutes of the meeting of the agricultural secretaries of four provinces and Peking.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 502–510 (《中共中央批转财政部党组关于全国农村人民公社财务工作会议情况的报告》, Dec. 4, 1960, with the Party group''s report of Nov. 22; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-07.china-famine]]. Check: the place and the days of the conference, held in mid-October.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1960-10.china-agriculture
+    when: Oct.
+    date: 1960-10
+    place: chifeng
+    thread: china-agriculture
+    c: 'Hongshan reservoir 红山水库, Chifeng county 赤峰县, Inner Mongolia 内蒙古: the river is closed.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 557–562 (《中共中央批转水电部党组关于今冬明春和明年汛期前水利建设问题的报告》, Dec. 28, 1960, with the Party group''s report of Dec. 21; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]

@@ -39,3 +39,9 @@
 - The ledger, `inbox/new-entries.tsv`: a broken fragment row with an empty id ("er meets Wigny ...", patch 11-4), left by two writers at once. The proper claim for `cal.1960-11-11.congo-3` stands. The fragment needs a ledger-tool fix, not a hand edit.
 - Nov. lists 3 and 4: the President's call to Gray from Augusta, Nov. 11, is in both: 11-3's `cal.1960-11-11.cambodia-11` and 11-4's `cal.1960-11-11.cambodia-4`. After both merge (11-3 first), `./bib combine cal.1960-11-11.cambodia-11 cal.1960-11-11.cambodia-4`, then settle the hour (11-3: 11 a.m.–noon range; 11-4: about noon) and keep 11-4's follows (cambodia-2 after the call; the alias resolves).
 - Nov. list 3 (audit): `./bib combine cal.1960-11-10.congo-2 cal.1960-11-11.congo` once 11-5 is merged (doc. 246 dates the vote Nov. 10). This settles the Credentials Committee item above.
+- Nov. merge order: 11-2 before 11-4 (11-4 puts a primary on 11-2's `cal.1960-11-17.economy`). Full order after the build: 11-2, 11-3, 11-5, then 11-4, 11-6, 11-8; 11-1 and 11-7 anywhere.
+- Nov. lists 2 and 6: `./bib combine cal.1960-11-07.latin-america-5 cal.1960.latin-america-3` once both are merged (the Soviet offer to Bolivia; 11-2's entry has the date).
+- `cal.1960-11-07.china` as part of the 466th meeting: done by 11-2's edit (base fd3bf330). Strike the earlier item.
+- Nov. list 2: the cross-links its reader dropped, to be added once 10-8 (merged), 11-1 and 11-6 merge; the audit note lists them.
+- Nov. merge order, revised for list 7's audit (its ops wait on entries of 11-2, 11-4, 11-5, 11-6): 11-2, 11-3, 11-5, 11-1, 11-4, 11-6, 11-8, then 11-7 last.
+- Nov. lists 5 and 8: Eisenhower to Ydígoras, Nov. 28, is in both (`cal.1960-11-28.latin-america-3` of 11-5, `cal.1960-11-28.latin-america` of 11-8). After both merge, read both and combine, keeping the fuller.
