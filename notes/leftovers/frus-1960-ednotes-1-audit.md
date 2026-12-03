@@ -1,10 +1,10 @@
 # Audit of patch 2026-12-03-frus-1960-ednotes-1 (FRUS 1958–60 editorial notes, Jan. 5–Mar. 11, 1960)
 
-Opus audit of the Sonnet reader's patch. All 37 editorial notes were read again whole, with every op checked against its page. Also read: the Department of State Bulletin, Mar. 21, 1960, 440–44 (the Development Assistance Group invitations, the Indus statements, the Tibet letters) and Apr. 4, 1960, 529–31 (Dillon on the International Development Association); 11 U.S.T. 99 and 186 in the Library of Congress scan (the Polish and Peruvian agreements); the Public Papers, 1960–61, 360–64 (the news conference of Apr. 27). The patch was corrected in place. Patch-check: 0 errors, 95 warnings. Of these, 47 are duplicate flags and 48 are "one event?" flags for the same thread on the same day. Every flagged tree entry was read; each is a distinct act (`--take keep` for all 47). The edit bases (b3abb780, ee49576a) are current.
+Opus audit of the Sonnet reader's patch. All 37 editorial notes were read again whole, with every op checked against its page. Also read: the Department of State Bulletin, Mar. 21, 1960, 440–44 (the Development Assistance Group invitations, the Indus statements, the Tibet letters) and Apr. 4, 1960, 529–31 (Dillon on the International Development Association); 11 U.S.T. 99 and 186 in the Library of Congress scan (the Polish and Peruvian agreements); the Public Papers, 1960–61, 360–64 (the news conference of Apr. 27). The patch was corrected in place. Patch-check: 15 errors, all [name-tag] for the eight keys listed under "Keys with no name entry", and 95 warnings. Of these, 47 are duplicate flags and 48 are "one event?" flags for the same thread on the same day. Every flagged tree entry was read; each is a distinct act (`--take keep` for all 47). The edit bases (b3abb780, ee49576a) are current.
 
 ## Counts
 
-Before the audit: 88 adds and 33 other ops. After: 94 adds and 54 other ops (25 primary, 12 add-words, 8 names, 5 check, 2 edit, 1 to-check, 1 follows). Three adds were struck and their ledger claims dropped. Nine adds were new, claimed under the patch's file name. All 85 adds that remain from the reader were changed in some way. For many, the change is only to the note's form (a period, a quotation mark, or a "Made public" struck). The larger changes are listed below.
+Before the audit: 88 adds and 33 other ops. After: 94 adds and 56 other ops (25 primary, 12 add-words, 10 names, 5 check, 2 edit, 1 to-check, 1 follows). Three adds were struck and their ledger claims dropped. Nine adds were new, claimed under the patch's file name. All 85 adds that remain from the reader were changed in some way. For many, the change is only to the note's form (a period, a quotation mark, or a "Made public" struck). The larger changes are listed below.
 
 ## Struck
 
@@ -48,7 +48,22 @@ Before the audit: 88 adds and 33 other ops. After: 94 adds and 54 other ops (25 
 - Laos, Jan. 7. An edit (`kind: correct`) on the tree entry gives the finance minister's name as Leaum Rajosombat, from doc. 322, and settles the entry's Check on the two names. The edit comes before the add-words in the op order, so that the add-words adds to the corrected line. The add-words now lists only the ministers the line does not already name.
 - The Jan. 26 statement on Cuba. Add-words for the release (10:31 a.m., Executive Office Building) and for the statement's three other points, and a names op for Castro.
 - New add-words or primaries on tree entries: Jan. 23 testing-2 (Goodpaster to get State's paper and the British proposals of Jan. 18); Feb. 8 testing (the later draft that Eisenhower initialed); Feb. 18 defense (Eisenhower, Kistiakowsky and Dulles, Twining); Mar. 11 DAG (the countries represented; a Check that the days differ in three sources; the Bulletin's p. 577 under To check); July 5 DAG (the Netherlands joins; forms of credit); Mar. 31 NATO (the delegation; a Check that doc. 252 puts Gates's MRBM statement at the morning session of Apr. 1).
-- Names and tags. Names lines now carry only persons with a name entry. The tags `name:corse-carl-d`, `name:spengler-william-f` and `name:czyzak-john-j` are struck, because those persons have no name entry (the reader's brief, line 90). The coordinator first told me to restore `name:dalai-lama` and `name:kotlicki-jan`, then withdrew that instruction. Neither tag is in the patch, and neither is any other tag I had added for a person with no entry (Zanini, Donovan, Vergara, two Lao ministers).
+- Names and tags (ruling 130, Dec. 3, 2026). Every person a line names, or whose act it records, now has a `name:` tag and appears in the entry's "Names:" line, whether or not he has a name entry yet. Restored: the Dalai Lama, Kotlicki, Corse, Spengler, Czyzak, Zanini, Donovan, Vergara Donoso and the three Lao ministers. Also tagged: Foot (the Governor of Cyprus, Feb. 8); Eisenhower, as the President, on Jan. 25 (the draft statement), on the Feb. 18 Panama part and on the Mar. 10 synopsis; Braddock and Roa on the delivery of the note, Feb. 10; Trujillo on the two Dominican tree entries that have new words about him. "'easy money'" on Aug. 12 now takes double quotes.
+
+## Keys with no name entry, for the register
+
+Patch-check gives 15 errors, all of the kind [name-tag]. They come from these eight keys, which no name entry, register row or FRUS list of persons holds. They will clear once the register (`sources/people.yaml`) has a row for each; this audit may not edit `sources/`. Each is given with the name in full as the record writes it.
+
+- `dalai-lama`: "the Dalai Lama" ("His Holiness the Dalai Lama"; he signs "Dalai Lama"). FRUS 1958–60, XIX, doc. 401; Department of State Bulletin, Mar. 21, 1960, 443–44.
+- `kotlicki-jan`: "Kotlicki". FRUS 1958–60, X, pt. 2, doc. 95 gives no forename; the forename in the key is the coordinator's.
+- `zanini-lino`: "Papal Nuncio Lino Zanini". FRUS 1958–60, V, microfiche supp., doc. DR–11.
+- `donovan-robert-j`: "Robert J. Donovan, New York Herald Tribune". Public Papers, 1960–61, 363.
+- `vergara-donoso-german`: "Germán Vergar Donoso, Chilean Minister of Foreign Affairs" (so spelled in doc. CH–28; the tree's Mar. 1 entry has "Vergara Donoso").
+- `leaum-rajosombat`: "Thao Leaum Rajosombat, Minister of Finance, National Economy and Agriculture". FRUS 1958–60, XVI, doc. 322.
+- `souvath-sayavong`: "Chao Souvath Sayavong, Minister of Health". The same document.
+- `oudong-souvannavong`: "Oudong Souvannavong, Minister of Public Works, Plan, Transportation and Communications". The same document.
+
+The keys `corse-carl-d`, `spengler-william-f` and `czyzak-john-j` pass patch-check, because the FRUS lists of persons hold them. They need no row.
 
 ## The order of the Council parts (R25c)
 
