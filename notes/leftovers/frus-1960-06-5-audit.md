@@ -1,6 +1,6 @@
 # FRUS run 1960-06-5: the audit
 
-The Opus audit of `inbox/2026-12-02-frus-1960-06-5.yaml`, under the audit brief `notes/briefs/frus-1960-06-5-audit.md`. The patch was corrected in place. It now passes `./bib patch-check` with 0 errors and 209 warnings.
+The Opus audit of `inbox/2026-12-02-frus-1960-06-5.yaml`, under the audit brief `notes/briefs/frus-1960-06-5-audit.md`. The patch was corrected in place. It now passes `./bib patch-check` with 0 errors and 210 warnings.
 
 ## Counts
 
