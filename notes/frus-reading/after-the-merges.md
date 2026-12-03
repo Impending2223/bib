@@ -45,3 +45,6 @@
 - Nov. list 2: the cross-links its reader dropped, to be added once 10-8 (merged), 11-1 and 11-6 merge; the audit note lists them.
 - Nov. merge order, revised for list 7's audit (its ops wait on entries of 11-2, 11-4, 11-5, 11-6): 11-2, 11-3, 11-5, 11-1, 11-4, 11-6, 11-8, then 11-7 last.
 - Nov. lists 5 and 8: Eisenhower to Ydígoras, Nov. 28, is in both (`cal.1960-11-28.latin-america-3` of 11-5, `cal.1960-11-28.latin-america` of 11-8). After both merge, read both and combine, keeping the fuller.
+- Nov. merge order, revised for list 1's audit (11-3 and 11-4 put ops on 11-1's entries): 11-2, 11-1, 11-3, 11-5, 11-4, 11-6, 11-8, 11-7.
+- Nov. lists 1 and 6: 11-6's `cal.1960-11-18.latin-america-9` (Dillon approves $10 million) may be the same act as 11-1's Dec. 19 approval of $10 million for Guatemala. Both kept, flagged; read both after the merges.
+- Nov. list 1: 11-4's primary for telegram 223 on `cal.1960-11-13.latin-america-2` may belong also on `-4` (the seizures moved there).

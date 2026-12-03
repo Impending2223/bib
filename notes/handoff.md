@@ -751,3 +751,4 @@ Batch 7 (already in):
 - November audits back: lists 3, 4, 5, 6, 8. Still out: 1, 2, 7. Merge order after the build: 11-3 and 11-5 first, then 11-4, 11-6, 11-8; 11-1, 11-2, 11-7 anywhere. Cross-patch combines are in `notes/frus-reading/after-the-merges.md`.
 - December 1960 FRUS: lists and briefs made by `mkdec.py` (8 lists, 255 documents); eight Sonnet readers started. Their Opus audits follow, from `notes/briefs/frus-1960-12-N-audit.md`.
 - The Center's documents, Jan. 1961: the Sonnet reader is out; the Opus audit brief is written.
+- `tools/vis/seed.py` fails on the dated polity rows (aidit-dipa-nusantara, souphanouvong: a list of {polity, from, until}); and run now it would rewrite about 4,000 lines of `sources/polities.yaml`, the hand header (`region: true`, "de") among them. Not run; register rows dropped from `polities.yaml` by hand (chazov, lukomsky, tkachev). The seed wants a fix that keeps hand rows and the header before it is run again.
