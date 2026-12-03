@@ -199,7 +199,7 @@ def main():
             if not listed or not day:
                 continue
             cands = {k: surnames.get(k, set()) for k in listed}
-            for k in sorted(F.heading_persons(c, cands, day) - tagged - seen):
+            for k in sorted((F.heading_persons(c, cands, day) & set(listed)) - tagged - seen):
                 seen.add(k)
                 lk, role = listed[k]
                 who = (pj.get(lk) or {}).get("name") or name_of.get(k) or lk
