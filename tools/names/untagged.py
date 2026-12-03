@@ -29,7 +29,9 @@ STYLE
  3. names-unknown.tsv: check's own test, called as check calls it (tools/bib/check.py, the 'Names:' lines): each
     token of a calendar entry's 'Names:' line (build.names_line, names_tokens) that Linker.names_resolved leaves
     unsettled and Linker._named_hits finds no one for. One row a token: the entry id, the token, its kind
-    (unknown_kind: not a name; tagged, the person tagged under a form the token does not fit; untagged), the entry's
+    (unknown_kind: not a name; tagged, the person tagged under a form the token does not fit; untagged), the keys of
+    the persons with a name entry the token could name were he tagged (Linker._token_fits over every name entry,
+    five at most: one key, the tag to add; none, a register row to make; several, the reader chooses), the entry's
     tags.
  4. frus-untagged.tsv: an entry cites a FRUS document where any of its fields links its address at
     history.state.gov (historicaldocuments/<volume>/<id>; frus_survey.LINK). The document's persons are those
@@ -164,6 +166,19 @@ def main():
 
     # 2. check's names-unknown
     linker = Linker(series)
+    tn = linker._tag_names()
+    by_word = defaultdict(set)                  # a folded word of any of a person's names -> his keys
+    for k, (_, ns) in tn.items():
+        for n in ns:
+            for w in store.fold(n).replace(",", " ").split():
+                by_word[w.strip(".")].add(k)
+
+    def fits(token):
+        """STYLE 3: the keys of the persons with a name entry the token can name (Linker._token_fits), five at most."""
+        ws = [w.strip(".") for w in store.fold(re.sub(r"\s*\([^)]*\)", "", token)).split()]
+        pool = set().union(*(by_word.get(w, set()) for w in ws)) if ws else set()
+        got = sorted(k for k in pool if any(Linker._token_fits(token, n) for n in tn[k][1]))
+        return got[:5] + (["..."] if len(got) > 5 else [])
     rows2 = []
     for lst in series.lists.values():
         if lst.kind != "calendar":
@@ -176,7 +191,9 @@ def main():
             toks = [t for t, _ in names_tokens(parts[1])]
             for t, h in zip(toks, linker.names_resolved(toks, ntags)):
                 if not h and not linker._named_hits(t):
-                    rows2.append([e["id"], t, unknown_kind(t, ntags), " ".join(str(x) for x in e.get("tags") or [])])
+                    kind = unknown_kind(t, ntags)
+                    rows2.append([e["id"], t, kind, " ".join(fits(t)) if kind != "not a name" else "",
+                                  " ".join(str(x) for x in e.get("tags") or [])])
 
     # 3. FRUS's persons the line writes and the tags leave out
     surnames = {}
@@ -243,7 +260,7 @@ def main():
             for r in rows:
                 fh.write("\t".join(str(x).replace("\t", " ").replace("\n", " ") for x in r) + "\n")
     write("tags-without-entries.tsv", ["key", "entries", "entry", "name", "chars"], rows1)
-    write("names-unknown.tsv", ["entry", "token", "kind", "tags"], rows2)
+    write("names-unknown.tsv", ["entry", "token", "kind", "fits", "tags"], rows2)
     write("frus-untagged.tsv", ["entry", "document", "person", "key", "register_key", "frus_role", "tags_of_surname"], rows3)
 
     print(f"calendar entries: {len(entries)}")
@@ -252,12 +269,15 @@ def main():
     print(f"2. names-unknown tokens: {len(rows2)} in {len({r[0] for r in rows2})} entries; "
           f"{len({r[1] for r in rows2})} distinct tokens; by kind:",
           {k: sum(1 for r in rows2 if r[2] == k) for k in ("not a name", "tagged", "untagged")},
-          "distinct untagged:", len({r[1] for r in rows2 if r[2] == "untagged"}))
-    print(f"3. of the FRUS rows, with no tag of the surname: {sum(1 for r in rows3 if not r[6])} rows, "
-          f"{len({r[0] for r in rows3 if not r[6]})} entries, {len({r[2] for r in rows3 if not r[6]})} persons")
+          "distinct untagged:", len({r[1] for r in rows2 if r[2] == "untagged"}),
+          "untagged rows fitting no entry / one / several:",
+          [sum(1 for r in rows2 if r[2] == "untagged" and (len(r[3].split()) == n if n < 2 else len(r[3].split()) >= 2))
+           for n in (0, 1, 2)])
     print(f"3. FRUS persons untagged: {len(rows3)} rows in {len({r[0] for r in rows3})} entries; "
           f"{len({r[2] for r in rows3})} persons; with no entry: {sum(1 for r in rows3 if not r[3])} rows, "
           f"{len({r[2] for r in rows3 if not r[3]})} persons; a tag of the surname: {sum(1 for r in rows3 if r[6])}")
+    print(f"   of the FRUS rows, with no tag of the surname: {sum(1 for r in rows3 if not r[6])} rows, "
+          f"{len({r[0] for r in rows3 if not r[6]})} entries, {len({r[2] for r in rows3 if not r[6]})} persons")
     print(f"   entries citing FRUS: {len(frus_ids)}; citing none: {len(rest)}; of those, with no name tag: {no_tag}; "
           f"whose Names line names a person not tagged: {names_untagged}")
 
