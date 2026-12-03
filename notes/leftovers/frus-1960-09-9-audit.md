@@ -8,13 +8,13 @@ All 30 documents of the reader's brief, each whole, with their notes: FRUS 1958�
 
 ## Counts
 
-The reader's patch had 99 ops: 93 adds and 6 ops on tree entries. The audited patch has 153: 136 adds and 17 other ops.
+The reader's patch had 99 ops: 93 adds and 6 ops on tree entries. The audited patch has 154: 137 adds and 17 other ops.
 
 - Checked: all 99.
 - Unchanged: 25 adds.
 - Changed: 66 adds, and the reader's 6 ops on the tree kept.
 - Struck: 2 adds. `cal.1960-09-26.soviet-union-un-5` was folded into `-4` (one item of the staff meeting, not two). `cal.1960-09-26.soviet-union-un-6` (Eisenhower and Nehru, II, doc. 191) is the meeting patch 10 adds as `cal.1960-09-26.south-asia-2`. Both claims were dropped from the ledger.
-- Added: 45 new entries, and 11 new ops on entries already in the tree or in patch 10.
+- Added: 46 new entries, and 11 new ops on entries already in the tree or in patch 10.
 
 ## What changed, and why
 
@@ -64,7 +64,7 @@ Four register rows were appended to `sources/people.yaml`: `trenou`, `ako-adjei`
 - XXIII, doc. 27 n.2: Mobutu's arrest of two plotters.
 - XIV, doc. 230: Hammarskjöld's order to the U.N. troops; the Ghanaian and Guinean troops' order to keep Lumumba in Léopoldville; Dayal's view as the U.S. paper gives it.
 - XIV, doc. 242: the U.S. request to the U.N. on Lumumba's residence, the refusal, and the renewed request of Wednesday night, Oct. 12; the Accra plane; the Soviet plane; Mme. Blouin; Mobutu's statements; the UAR diplomats; the five Ghanaian IL-14s.
-- XV, docs. 171 and 172: Daud's visit to Tehran; Pakistani air operations near the border; the fighting in Bajaur.
+- XV, docs. 171 and 172: Daud's visit to Tehran; the Iranian Prime Minister's visit to Kabul, put off by Iran's elections; Pakistani air operations near the border; the fighting in Bajaur.
 - XVI, doc. 405: Phoumi's warning to civilians and embassies to leave Vientiane.
 - XVII, doc. 279: Luns and Parsons, Sept. 15; Luns and Allen Dulles; Luns and Hammarskjöld; the Dutch battalion; Sukarno and Subandrio.
 - XII, doc. 359: the Muscat treaty in force June 11; de Ribbing's mission.
@@ -77,7 +77,6 @@ Four register rows were appended to `sources/people.yaml`: `trenou`, `ako-adjei`
 ## What waits, and on what
 
 - The October run should add the NSC meeting of Oct. 13 as a parent, with `cal.1960-10-13.congo` as its Congo part. That line now rests on XIV, doc. 242, read here.
-- The Iran–Afghanistan water talks and Iran's election troubles (XV, doc. 171) were not entered. Naim gives no date or act beyond Daud's visit, which is entered, and the Iranian elections are in the tree (`cal.1960-08-25.middle-east`).
 - Novotný's Assembly speech of Sept. 26 (IX, doc. 219) is a forecast in the record, not a report of the speech. It waits on the Assembly's record.
 - Hammarskjöld's Assembly speech of the morning of Sept. 26, mentioned in II, doc. 191, is in the tree (`cal.1960-09-26.soviet-union-un`) from its own record.
 - X, pt. 2, doc. 44 (Feb. 15, 1958) is before the calendar's span. The reader's ground was R18; the right ground is R1.

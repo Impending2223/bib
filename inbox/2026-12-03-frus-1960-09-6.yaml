@@ -1808,7 +1808,7 @@ ops:
       text: '[FRUS 1958–60, II, doc. 164](https://history.state.gov/historicaldocuments/frus1958-60v02/d164)'
   - edit:
       id: cal.1960-09-16.soviet-union-un
-      base: fc48acfc
+      base: 4cbff5f7
       kind: expand
       set:
         time_range:
@@ -1847,30 +1847,18 @@ ops:
       set:
         time: 1960-09-18T22:15Z
         time_zone: America/New_York
-  - primary:
-      id: cal.1960-09-19.united-nations
-      text: '[FRUS 1958–60, II, doc. 174](https://history.state.gov/historicaldocuments/frus1958-60v02/d174) (editorial note: the meeting of 9 a.m., quoting the memorandum of conference with the President; Eisenhower Library, Whitman Files, DDE Diary, Staff Notes, September 1960 (3)))'
   - add-words:
-      id: cal.1960-09-19.united-nations
+      id: cal.1960-09-19.united-nations-4
       after: end
-      words: 'Caccia and John Eisenhower also present. Eisenhower explains why he will speak at the session''s start, and says the Joint Chiefs object to parts of his address. Herter and Home doubt de Gaulle will come; Home thinks Macmillan should come after Khrushchev''s group leaves, about Oct. 1, and that Khrushchev may stay to foul up U.N. procedures. Eisenhower: pressing the American press to play Khrushchev down would be fruitless; he offers to telegraph Home the speech the next day if it is ready.'
+      words: 'Eisenhower will speak at the session''s start; the Joint Chiefs object to parts of his address. Herter and Home doubt de Gaulle will come; Home would have Macmillan come after Khrushchev''s group leaves, about Oct. 1, and thinks Khrushchev may stay to foul up U.N. procedures. Eisenhower: no use pressing the American press to play Khrushchev down; he will telegraph Home the speech when ready.'
       text: '[FRUS 1958–60, II, doc. 174](https://history.state.gov/historicaldocuments/frus1958-60v02/d174)'
   - names:
-      id: cal.1960-09-19.united-nations
+      id: cal.1960-09-19.united-nations-4
       add:
-        - Caccia
-        - John S. D. Eisenhower
         - de Gaulle
         - Macmillan
         - Khrushchev
-      tags: [name:caccia-harold-a, name:eisenhower-john-s-d, name:de-gaulle-charles, name:macmillan-harold, name:khrushchev-nikita-s]
-  - edit:
-      id: cal.1960-09-19.united-nations
-      base: 6f794280
-      kind: expand
-      set:
-        time: 1960-09-19T13:00Z
-        time_zone: America/New_York
+      tags: [name:de-gaulle-charles, name:macmillan-harold, name:khrushchev-nikita-s]
   - edit:
       id: cal.1960-09-18.congo
       base: a857dd29
