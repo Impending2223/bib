@@ -37,7 +37,7 @@ ops:
       id: cal.1960-01-11.cuba-3
       tags: [name:font-marcelo-fernandez]
       add:
-        - Fernández Font
+        - Marcelo Fernández Font
   - names:
       id: cal.1960-01-11.indonesia
       tags: [name:huang-chen]
@@ -146,6 +146,7 @@ ops:
       id: cal.1960-01-19.south-asia
       add:
         - Pillai
+      tags: [name:pillai-narayana-ragnavan]
   - names:
       id: cal.1960-01-19.testing
       add:
@@ -179,8 +180,6 @@ ops:
   - names:
       id: cal.1960-01-22.cuba
       tags: [name:roa-y-garcia-raul, name:mrs-bonsal]
-      add:
-        - Mrs. Bonsal
   - names:
       id: cal.1960-01-22.south-asia
       add:
@@ -691,7 +690,7 @@ ops:
       id: cal.1960-03-23.europe-and-the-alliance-3
       add:
         - Franco
-      tags: [name:franco-y-bahamonde-francisco]
+      tags: [name:francisco-franco]
   - names:
       id: cal.1960-03-24.berlin-and-vienna-2
       add:
@@ -876,13 +875,13 @@ ops:
       base: 50776ce4
       kind: correct
       set:
-        n: '[FRUS 1958–60, VI, doc. 494](https://history.state.gov/historicaldocuments/frus1958-60v06/d494) (telegram 2530 from Havana, Mar. 25, 9 p.m.; Confidential; Priority; Central Files 110.11–HE/3–2560; the texts cabled or sent Mar. 26). See [[cal.1960-03-22.cuba-2]]; [[cal.1960-03-25.cuba]]. Names: Fernández Font, Bonsal, Roa, Herter, Figueras, Batista. Check: the hour of the call; the telegram is of 9 p.m.'
+        n: '[FRUS 1958–60, VI, doc. 494](https://history.state.gov/historicaldocuments/frus1958-60v06/d494) (telegram 2530 from Havana, Mar. 25, 9 p.m.; Confidential; Priority; Central Files 110.11–HE/3–2560; the texts cabled or sent Mar. 26). See [[cal.1960-03-22.cuba-2]]; [[cal.1960-03-25.cuba]]. Names: Marcelo Fernández Font, Bonsal, Roa, Herter, Federico Figueras Larrazabal, Batista. Check: the hour of the call; the telegram is of 9 p.m.'
   - edit:
       id: cal.1960-03-25.cuba-4
       base: 3d65b1ca
       kind: correct
       set:
-        n: '[FRUS 1958–60, VI, doc. 494](https://history.state.gov/historicaldocuments/frus1958-60v06/d494) ("Fernandez later telephoned"). See [[cal.1960-03-25.cuba-3]]. The order: after [[cal.1960-03-25.cuba-3]], doc. 494 ("later telephoned"). Names: Fernández Font, Bonsal, Herter.'
+        n: '[FRUS 1958–60, VI, doc. 494](https://history.state.gov/historicaldocuments/frus1958-60v06/d494) ("Fernandez later telephoned"). See [[cal.1960-03-25.cuba-3]]. The order: after [[cal.1960-03-25.cuba-3]], doc. 494 ("later telephoned"). Names: Marcelo Fernández Font, Bonsal, Herter.'
   - edit:
       id: cal.1960-01-07.cambodia
       base: 1b7c7572
@@ -937,3 +936,9 @@ ops:
   - check:
       id: cal.1960-03-24.middle-east-5
       text: 'Check: Moe''s forename: FRUS 1958–60 writes "Sherwood Moe"; FRUS 1961–63, XVII, lists Sherrington G. Moe of the UN, taken as the same man.'
+  - edit:
+      id: cal.1960-01-22.cuba
+      base: cdfec088
+      kind: correct
+      set:
+        n: '[FRUS 1958–60, VI, doc. 432](https://history.state.gov/historicaldocuments/frus1958-60v06/d432) (Bonsal''s despatch: "this afternoon at 3:30"). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-01-11.cuba-3]]; [[cal.1960-01-20.cuba]]. Names: Bonsal, Marcelo Fernández Font, Mrs. Bonsal, Dorticós, Castro, Roa.'
