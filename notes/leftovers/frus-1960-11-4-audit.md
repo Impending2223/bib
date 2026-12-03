@@ -40,7 +40,7 @@ The patch is `inbox/2026-12-03-frus-1960-11-4.yaml`; the reader's note is `notes
 
 ## Laos
 
-- Parsons's memorandum to Herter (XVI, doc. 450): the reader gave it no entry, as "a report of acts that are entered". That is no ground R1, R18 or R18a gives, and the memorandum is the Assistant Secretary's act of Nov. 11, with judgments of its own (Bountheng's sole aim, the King's sympathy, the doubt about Ouane and Houmphan, Brown's fear for Vientiane). Entered as `cal.1960-11-11.laos-7`.
+- Parsons's memorandum to Herter (XVI, doc. 450): the reader did not make it an entry, calling it "a report of acts that are entered". That is no ground R1, R18 or R18a gives, and the memorandum is the Assistant Secretary's act of Nov. 11, with judgments of its own (Bountheng's sole aim, the King's sympathy, the doubt about Ouane and Houmphan, Brown's fear for Vientiane). Entered as `cal.1960-11-11.laos-7`.
 - The edit on the tree's `cal.1960-11-11.laos` kept as `kind: correct` (Parsons gives the coup to Bountheng, about 5 p.m. Nov. 10; Poole and Guan give it to Phoumi), with these changes: base refreshed (0478e9d4, unchanged); the line carries cut marks, the claim map rows set (doc. 450 for all four parts, Poole and Guan for the first), the King's sympathy and the other officers' concurrence added; parentheticals on Poole and Guan say what each gives; a Check that they give the coup to Phoumi and another that "bloodless" is Poole's alone; a sentence names the record that settles the day. The names op that added Bountheng was folded into the edit's tags.
 - `cal.1960-11-10.laos-7`, `cal.1960-11-11.laos-2`: "See [[cal.1960-11-11.laos]]" added.
 - `cal.1960-11-11.laos-6`: "is said to have told that" made "is reported to have said"; Bountheng's tag added.
@@ -63,10 +63,10 @@ The patch is `inbox/2026-12-03-frus-1960-11-4.yaml`; the reader's note is `notes
 
 ## Congo and Africa
 
-- The Herter–Wigny meeting was a parent and four topic parts (`cal.1960-11-11.congo-3` to `-7`). One sitting (ruling 114): joined in `cal.1960-11-11.congo-3`, about 115 words, with the figures the reader left out (about 2,100 technicians: 700 teachers, 300 with OTRACO, 500 with Sabena, a third in Katanga; Belgium paying a third of salaries); `-4` to `-7` struck. The record will not bear much less: the thanks, the technicians, Katanga, Sendwe's plan, the chiefs of state and the seating each carry a decision or a proposal.
+- The Herter–Wigny meeting was a parent and four topic parts (`cal.1960-11-11.congo-3` to `-7`). One sitting (ruling 114): joined in `cal.1960-11-11.congo-3`, about 115 words, with the figures the reader's parts did not give (about 2,100 technicians: 700 teachers, 300 with OTRACO, 500 with Sabena, a third in Katanga; Belgium paying a third of salaries); `-4` to `-7` struck. The record will not bear much less: the thanks, the technicians, Katanga, Sendwe's plan, the chiefs of state and the seating each carry a decision or a proposal.
 - `cal.1960-11-10.congo-4`: Wigny's view that Hammarskjöld, shaken by Khrushchev's attack, wants Afro-Asian support at all costs, even for Lumumba's return, added; the forward link to Nov. 11 dropped (a note points back).
 - `cal.1960-11-09.congo-4`: the Bohlen clause dropped from the Check.
-- `cal.1960-11-10.congo-5`: "haggard" and the heart condition (color) cut; a Check on the day of the talk added.
+- `cal.1960-11-10.congo-5`: "haggard" and the heart complaint (color) cut; a Check on the day of the talk added.
 - New: `cal.1960-11-12.congo-2`, Canup's own comment in the telegram of Nov. 12, 10 a.m. (Tshombe's fears; advisers turning him against the United States; the bids of American companies; the small courtesies withheld). The reader entered only the talk the telegram reports.
 - `cal.1960-11-12.congo`: Cordier's tag dropped (he is not in the line); the repeat addresses moved to the note.
 - `cal.1960-11-13.africa`: Ferguson is Director of the Office of West African Affairs, traveling with Henderson (n.1); corrected, Henderson's tag added; the Barrows Check and tag dropped.

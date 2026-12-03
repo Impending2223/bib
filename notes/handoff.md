@@ -744,3 +744,10 @@ Batch 7 (already in):
 - The full build of 0bab4d7f was stopped at the one-hour limit for a background job; it never reported. The October merges are now running in this order under the tree lock: the Center's November, FRUS Oct. lists 5, 7, 8, 4, 3, 2, 6, after-merges-2, list 1. When they finish, commit, run `./bib check`, then run the build under the lock (`$S/withlock.sh`) as its own background job with a two-hour limit, then open the PR. Disk is too short (3 GB free) for a second checkout.
 - FRUS Nov. 1960: eight Sonnet readers at work (briefs `notes/briefs/frus-1960-11-{1..8}.md`); each takes its Opus audit (`-audit.md`) when it reports. The Center's December: Opus audit at work.
 - A reader rewrote `notes/proposals/frus-survey.tsv` (731 rows to 55); restored from git. Watch for it again.
+
+## Dec. 3, 2:35 a.m. Pacific
+
+- October FRUS list 1 is merging; after it, after-merges-2 (fixed: the Oct. 13 Congo entry drops its follows as it becomes part of the 463rd meeting) and the Center's December 1960 documents merge (job bfy4cj04v), each committed. Then `./bib check`, the build under the lock as its own two-hour job, the PR.
+- November audits back: lists 3, 4, 5, 6, 8. Still out: 1, 2, 7. Merge order after the build: 11-3 and 11-5 first, then 11-4, 11-6, 11-8; 11-1, 11-2, 11-7 anywhere. Cross-patch combines are in `notes/frus-reading/after-the-merges.md`.
+- December 1960 FRUS: lists and briefs made by `mkdec.py` (8 lists, 255 documents); eight Sonnet readers started. Their Opus audits follow, from `notes/briefs/frus-1960-12-N-audit.md`.
+- The Center's documents, Jan. 1961: the Sonnet reader is out; the Opus audit brief is written.
