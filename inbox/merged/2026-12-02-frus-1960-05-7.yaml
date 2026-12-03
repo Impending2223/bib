@@ -106,7 +106,7 @@ ops:
       date: '1960-05-25'
       place: tokyo
       thread: japan-and-korea-far-east
-      c: The idea of postponing the President's visit appears in the Japanese press, by a press ticker from Japan that morning.
+      c: The idea of postponing the President's visit appears in the Japanese press.
       n: '[FRUS 1958–60, XVIII, doc. 163](https://history.state.gov/historicaldocuments/frus1958-60v18/d163) (Herter, May 25: "Press ticker from Japan this morning indicates this idea is already leaking"). Made public: FRUS 1958–60, XVIII (1994). Check: the day and the papers.'
       tags: []
 - add:
@@ -159,10 +159,10 @@ ops:
 - add:
     entry:
       id: cal.1960-05-16.soviet-union-u2-13
-      when: Week of May 16, early
+      when: May 16
       date: '1960-05-16'
       thread: soviet-union-u2
-      c: The Soviet Union begins massive jamming of the Voice of America.
+      c: Early in the week of May 16, the Soviet Union begins massive jamming of the Voice of America.
       n: '[FRUS 1958–60, IX, doc. 193](https://history.state.gov/historicaldocuments/frus1958-60v09/d193) (item 2: Dulles to the NSC, May 24, "which began early last week"). Made public: FRUS 1958–60, IX (1993). Check: the day.'
       tags: []
 - add:
@@ -182,8 +182,6 @@ ops:
       when: By May 24
       date: '1960-05-24'
       thread: soviet-union-u2
-      follows:
-      - cal.1960-05-16.soviet-union-u2-13
       c: The Soviet Union turns from massive to selective jamming of the Voice of America, cutting it from about 80 percent of the broadcasts to about 20.
       n: '[FRUS 1958–60, IX, doc. 193](https://history.state.gov/historicaldocuments/frus1958-60v09/d193) (item 2: Dulles to the NSC, May 24). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-05-16.soviet-union-u2-13]]. Check: the day.'
       tags: []
@@ -218,6 +216,7 @@ ops:
       n: '[FRUS 1958–60, IX, doc. 193](https://history.state.gov/historicaldocuments/frus1958-60v09/d193) (n.8). Made public: FRUS 1958–60, IX (1993). Names: Kosygin. Check: the day of the cancellation; the NSC of May 24 took the visit as set.'
       tags:
       - name:kosygin-aleksei
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-05-25.berlin-and-vienna-2
@@ -657,7 +656,7 @@ ops:
 - add:
     entry:
       id: cal.1960-01.foreign-aid
-      when: January
+      when: Jan.
       date: '1960-01'
       place: washington
       thread: foreign-aid
@@ -971,6 +970,7 @@ ops:
       tags:
       - name:castro-fidel
       - name:miro-cardona-jose
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-05-26.cuba-3
@@ -1026,7 +1026,6 @@ ops:
       c: Drew Middleton, from London, "Macmillan's Summit Role," in the *New York Times*, of a rift between Macmillan and Eisenhower or their associates.
       n: '[FRUS 1958–60, VII, pt. 2, doc. 374](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d374) (n.1; Eisenhower, May 24). Made public: FRUS 1958–60, VII, pt. 2 (1993). To check: the article. See [[cal.1960-05-23.europe-and-the-alliance-britain]]. Names: Macmillan, Eisenhower.'
       tags:
-      - name:middleton-drew
       - name:macmillan-harold
       - name:eisenhower-dwight-d
 - add:
@@ -1051,7 +1050,6 @@ ops:
       - name:macmillan-harold
       - name:herter-christian-a
       - name:don-cook
-      - name:middleton-drew
       - name:khrushchev-nikita-s
       - name:de-gaulle-charles
 - add:
@@ -1140,6 +1138,7 @@ ops:
       n: '[FRUS 1958–60, XVII, doc. 260](https://history.state.gov/historicaldocuments/frus1958-60v17/d260) (Henderson, May 25, by Sukendro''s account: "Letter from President previous day"). Made public: FRUS 1958–60, XVII (1994). Names: Sukarno. Check: where, and to whom.'
       tags:
       - name:sukarno
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-05-25.indonesia-2
@@ -1518,6 +1517,7 @@ ops:
       - name:eisenhower-dwight-d
       - name:hagerty-james-c
       - name:harlow-bryce-n
+      - ok:fields-time
 - edit:
     id: cal.1960-05-24.soviet-union-u2
     base: a66a30ad
