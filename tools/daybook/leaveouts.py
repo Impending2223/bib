@@ -21,7 +21,8 @@ STYLE
 import re, sys
 
 LEAVE = re.compile(r"not entered|left out|passed over|not added|left for|later pass|for want of|condition|"
-                   r"only in the (report's )?line|told (only )?in the|no day|not an event|lacking|no entry can|without a day|omitted|skipped", re.I)
+                   r"only in the (report's )?line|told (only )?in the|no day|not an event|lacking|no entry can|without a day|omitted|skipped|"
+                   r"(?:is|are|was|were) not dated|none (?:is |are )?dated|undated|no date\b", re.I)
 GROUND = re.compile(r"\bR1\b|\bR18a?\b|1959|before Jan\. 1, 1960|ruling 121|Sonnet reader|no copy|"
                     r"not on the Drive|already (entered|in the tree)|is entered|cited in", re.I)
 
