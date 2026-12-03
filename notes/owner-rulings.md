@@ -1153,3 +1153,10 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Applies to: every reading and audit from now on; the templates `notes/briefs/frus-1960-01-1.md`, `-audit.md` and `cc-wenjian-TEMPLATE.md`.
 - To overrule: name a word that is a ground after all, or drop the check.
 - Shown to the owner: `notes/proposals/why-agents-pass-over-r0-2026-12-02.md`.
+
+## 126, amended (Dec. 2, 2026, late evening; a default)
+
+- The audit of the Center's left-out items (`notes/leftovers/cc-wenjian-leftouts-audit.md`) set aside the second half of ruling 126 under R0: an undated forwarded report the volume does not print was to be told in the Center's line, behind "To check:", not entered. That half was the session's own default, not the owner's words, and it narrowed what is an entry, as the owner's questions of this evening about "a condition" and R0 make plain.
+- Now: a report the Center forwards is an act of the body that made it, and an entry, whether or not the volume prints it. Where it has no date of its own it is dated by the forwarding: "By" the Center's day, with "Check: the day". The Center's line names it and points to it. The report's text, where unprinted, stays behind "To check:" in its own entry.
+- Applies to: the Center's documents from January 1960 on (the undated forwarded reports already told only in the Center's lines go to a Sonnet reader, then an Opus audit) and the August audit now running.
+- To overrule: undated forwarded reports go back into the Center's line.
