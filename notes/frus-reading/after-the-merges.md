@@ -56,3 +56,5 @@
 - Dec. list 5 (audit): merge after 12-3 and 12-4 (ops on `cal.1960-12-07.latin-america-4` and `cal.1960-12-15.africa-algeria-morocco-4`). After 11-2 and 12-4 merge, link the doc. 282 briefing to `cal.1960-11-07.space` and the Dec. 17 U.S. note on Laos to `cal.1960-12-17.laos`.
 - Dec. merge order so far: 12-1, 12-2, 12-3, 12-4, 12-6, 12-5, 12-7, 12-8 (deferred ops cover any other order).
 - CC Jan. 1961 (audit): drop the register row `niu-peizong` (a misreading of Niu Peicong, `niu-peicong` appended) after the build, if nothing tags it. The tree line `cal.1961-01-03.china-leadership-9` still holds Wu Zhipu's call and the Central-South Bureau's comment, both now separate entries in the patch: trim the tree line after the merge.
+- Dec. list 6 (audit): merge after 11-1 and 12-5 (ops on their entries). Revised December order: 12-1, 12-2, 12-3, 12-4, 12-5, 12-6, 12-7, 12-8.
+- Dec. list 6's audit flags in patch 12-5 (audited already): `cal.1960-12-19.defense-2` may repeat the tree's `cal.1960-09-15.defense-2` (read both; combine if one act); `cal.1960-12-17.laos-3` folds in a transmittal (R8a): trim after the merge.
