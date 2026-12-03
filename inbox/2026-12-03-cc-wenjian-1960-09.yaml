@@ -1,6 +1,26 @@
 patch: 2026-12-03-cc-wenjian-1960-09
 by: cc-wenjian-1960-09 reader
 ops:
+- place-key:
+    key: xinle
+    name: Xinle
+    zone: Asia/Shanghai
+    in: prc
+- place-key:
+    key: pucheng-shaanxi
+    name: Pucheng (Shaanxi)
+    zone: Asia/Shanghai
+    in: prc
+- place-key:
+    key: liaocheng
+    name: Liaocheng
+    zone: Asia/Shanghai
+    in: prc
+- place-key:
+    key: yunxiao
+    name: Yunxiao
+    zone: Asia/Shanghai
+    in: prc
 - add:
     entry:
       id: cal.1960-05-07.china-economy-7
@@ -100,7 +120,7 @@ ops:
       date: 1960-05
       thread: china-economy
       c: The national meeting of textile industry department and bureau heads 全国纺织工业厅局长会议 adjusts this year's production plan and capital construction items and takes up the course of the industry. Li Xiannian 李先念 reports to it. The meeting backs the Center's directive to adjust the year's textile plan and to open new raw-material sources.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 6 (the Textile Ministry Party group''s request of Aug. 23, 1960, printed with the Center''s approval of Sept. 1; printed from the Central Archives'' holdings). Made public: 2013. Names: Li Xiannian. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 6 (the Textile Ministry Party group''s request of Aug. 23, 1960, printed with the Center''s approval of Sept. 1; printed from the Central Archives'' holdings). Made public: 2013. Names: Li Xiannian. Check: the day. Check: whether the Center''s directive on adjusting the year''s textile plan is [[cal.1960-04-16.china-economy]].'
       tags:
       - polity:prc
       - vis:only:prc
@@ -124,7 +144,7 @@ ops:
       thread: china-famine
       also:
       - china-agriculture
-      c: 'The Center 中共中央 to the provincial, city and regional committees, on completing the grain shipping plan 《关于继续抓紧完成粮食调运计划的指示》: on the Grain Ministry Party group''s report, the August plan is again unmet, as in June and July; too little is shipped in the first half of the month, then a rush in the second. The committees of the exporting provinces and regions are to act at once: shipping to be pressed from the start of the month to its end, planned by ten-day periods, checked each period, sent early, with no delay.'
+      c: 'The Center 中共中央 to the provincial, city and regional committees, on the Grain Ministry Party group''s report: the August grain shipping plan is again unmet, as in June and July, and Peking, Tianjin, Shanghai and Liaoning still take in less than they give out. The committees of the exporting provinces and regions are to change this at once: shipping pressed from the first of the month to its end, planned and checked by ten-day periods, sent early, with no delay.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 12 (《中共中央关于继续抓紧完成粮食调运计划的指示》, Sept. 2, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-02.china-famine]].'
       tags:
       - polity:prc
@@ -135,12 +155,16 @@ ops:
       when: By Sept. 2
       date: '1960-09-02'
       thread: china-famine
-      c: Grain in Peking, Tianjin, Shanghai and Liaoning still falls short of what goes out. Exports have stopped; in some places grain is sold once in two or three days, and the stocks at the bottom of the stores are dug out.
+      c: Peking, Tianjin, Shanghai and Liaoning still take in less grain than they give out. Exports have stopped; in some places grain is sold once in two or three days, and the stocks at the bottom of the stores are dug out.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 12 (the Grain Ministry Party group''s report, told in the Center''s directive of Sept. 2, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-02.china-famine]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
-      - ok:fields-place
+      place:
+      - peking
+      - tianjin
+      - shanghai
+      - liaoning
 - cite:
     id: cal.1960-08-23.china-leadership-8
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 6–11 (《纺织工业部党组关于纺织工业发展方针的请示报告》, Aug. 23, 1960, printed with the Center''s approval of Sept. 1; printed from the Central Archives'' holdings)'
@@ -149,7 +173,18 @@ ops:
     base: d934fc65
     kind: expand
     set:
-      c: 'The Textile Industry Ministry''s Party group 纺织工业部党组 to the Center 中共中央 and Mao 毛泽东, a request on the course of the textile industry 《关于纺织工业发展方针的请示报告》, after the national meeting of textile department and bureau heads in May, at which Li Xiannian 李先念 spoke. The course: natural and chemical fibers, home-grown and wild fibers, specialized and varied production, new sources and saving of raw materials, all together. Chemical fibers were 22 percent of the world''s textile materials in 1958 and 0.3 percent of China''s in 1959; a new man-made fiber industry of 200,000 tons is to be built in 1960–62, about thirteen times the present 14,000 tons, for 1.2 billion meters of cloth, 5 billion yuan of purchasing power drawn back and 2.5 billion of accumulation, on 1 billion yuan and 220,000 tons of steel. By May the textile departments had sent over 12,000 people to the hills and collected over 1.13 million dan of wild fibers and made 36.37 million meters of substitute cloth; this year''s aim 350,000 pieces of substitute yarn and 200 million meters of cloth.'
+      c: 'The Textile Industry Ministry''s Party group 纺织工业部党组 to the Center 中共中央 and Mao 毛泽东, a request on the course of the textile industry 《关于纺织工业发展方针的请示报告》, after the national meeting of textile department and bureau heads in May, at which Li Xiannian 李先念 spoke. The course: natural and chemical fibers, home-grown and wild fibers, specialized and varied production, new sources and saving of raw materials, all together. Chemical fibers were 0.3 percent of China''s textile materials in 1959; a man-made fiber industry of 200,000 tons, to be built in 1960–62 on 1 billion yuan and 220,000 tons of steel, for 1.2 billion meters of cloth. Wild fibers: by May over 12,000 people sent to the hills, over 1.13 million dan bought, 36.37 million meters of substitute cloth made.'
+- add:
+    entry:
+      id: cal.1960-08-23.china-economy
+      when: By Aug. 23
+      date: '1960-08-23'
+      thread: china-economy
+      c: The Center 中共中央 decides that the textile departments manage man-made fibers 人造纤维; synthetic fibers 合成纤维 stay with the chemical industry departments.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 8 (the Textile Ministry Party group''s request of Aug. 23, 1960, printed with the Center''s approval of Sept. 1; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-23.china-leadership-8]]. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
 - cite:
     id: cal.1960-09-01.china-leadership-10
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 5–6 (《中共中央批转纺织工业部党组关于纺织工业发展方针的请示报告》, Sept. 1, 1960; printed from the Central Archives'' holdings)'
@@ -170,14 +205,14 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
-      - ok:fields-place
+      place: guizhou
 - add:
     entry:
       id: cal.1960-09-02.china-famine-5
       when: Sept. 2
       date: '1960-09-02'
       thread: china-famine
-      c: 'The Center 中共中央 sends the Guizhou committee''s instruction on the autumn grain of 1960 to all committees for reference: very good. Guizhou''s arrangement of village rations is in the spirit of the Beidaihe working conference. Twelve months'' grain is to be spread over thirteen months, with a month''s reserve kept: with the village mess halls, the Center and the committees answer for 500 million peasants'' eating and cannot go without a reserve. Staff of the communes'' enterprises and institutions to be put on the village ration standard, as Guizhou has it.'
+      c: 'The Center 中共中央 sends the Guizhou committee''s instruction on the autumn grain of 1960 to all committees for reference: very good. Guizhou''s arrangement of village rations is in the spirit of the Beidaihe working conference. Twelve months'' grain is to be spread over thirteen months, with a month''s reserve kept: with the village mess halls, the Center and the committees answer for over 500 million peasants'' eating and cannot go without a reserve. Staff of the communes'' enterprises and institutions to be put on the village ration standard, as Guizhou has it.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 13 (《中共中央转发贵州省委关于一九六〇年秋粮分配征购工作指示的批示》, Sept. 2, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-02.china-famine-4]].'
       tags:
       - polity:prc
@@ -189,33 +224,40 @@ ops:
       when: By Sept. 7
       date: '1960-09-07'
       thread: china-famine
-      c: In the disaster area of Xinle county 新乐县, Hebei, the summer grain was estimated too high, and after the purchase too little grain is left to the people.
+      c: The Central Finance and Trade Department 中央财贸部 reports in its work bulletin that in the disaster area of Xinle county 新乐县, Hebei, the summer grain was estimated too high, and after the purchase too little grain is left to the people.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 14 (the Center''s directive of Sept. 7, 1960, on the Central Finance and Trade Department''s bulletin no. 25; printed from the Central Archives'' holdings). Made public: 2013. To check: the Central Finance and Trade Department''s work bulletin no. 25 (not printed in the volume). See [[cal.1960-09-07.china-leadership-8]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: xinle
 - add:
     entry:
       id: cal.1960-08-31.china-famine
       when: By Aug. 31
       date: '1960-08-31'
       thread: china-famine
-      c: In some places in Shandong, after the wheat harvest, edema, unnatural deaths and the flight of people go on, and the stealing and eating of green crops is very serious, by the Xinhua internal reference of Aug. 31 and Sept. 2.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 14 (the Center''s directive of Sept. 7, 1960, on the Xinhua internal reference of Aug. 31 and Sept. 2; printed from the Central Archives'' holdings). Made public: 2013. To check: the Xinhua internal reference of Aug. 31 and of Sept. 2 (not printed in the volume). See [[cal.1960-09-07.china-leadership-8]]. Check: the day.'
+      c: Xinhua's internal reference 内部参考 of Aug. 31 and Sept. 2 reports that in some places in Shandong, after the wheat harvest, edema, unnatural deaths and the flight of people go on, and the stealing and eating of green crops is very serious.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 14 (the Center''s directive of Sept. 7, 1960, on the Xinhua internal reference of Aug. 31 and Sept. 2; printed from the Central Archives'' holdings). Made public: 2013. To check: the Xinhua internal reference of Aug. 31 and of Sept. 2 (not printed in the volume). See [[cal.1960-09-07.china-leadership-8]]. Check: the day, and which of the two reports gives what.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: shandong
 - add:
     entry:
       id: cal.1960-09-07.china-famine-2
       when: By Sept. 7
       date: '1960-09-07'
       thread: china-famine
-      c: In Henan, Shanxi, Anhui and Jiangsu too the summer grain was estimated too high and too little was kept, green crops are stolen and eaten, and people leave; edema and unnatural deaths have occurred in a few places. The Center puts the cause as underrating the disaster losses, estimating high, not keeping the grain, and eating too much when the summer harvest began.
+      c: In Henan, Shanxi, Anhui and Jiangsu too the summer grain was estimated too high and too little was kept, green crops are stolen and eaten, and people leave; edema and unnatural deaths have occurred in a few places.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 14–15 (the Center''s directive of Sept. 7, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-07.china-leadership-8]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place:
+      - henan
+      - shanxi
+      - anhui
+      - jiangsu
 - add:
     entry:
       id: cal.1960-09-07.china-famine-3
@@ -227,17 +269,19 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      place: liaoning
 - add:
     entry:
       id: cal.1960-09-07.china-famine-4
       when: By Sept. 7
       date: '1960-09-07'
       thread: china-famine
-      c: 'The Hebei committee 河北省委 surveys the villages: each person has on average 0.8 jin of raw grain a day (290 jin a year), with 2 to 2.5 jin of vegetables; adults and children share it out, and labor can keep up the usual work. The Center asks every committee to make such a survey.'
+      c: 'The Hebei committee 河北省委 surveys the villages: each person has on average 0.8 jin of raw grain a day (290 jin a year), with 2 to 2.5 jin of vegetables; adults and children share it out, and labor can keep up the usual work.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 17 (the Center''s directive of Sept. 7, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-07.china-leadership-8]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: hebei
 - add:
     entry:
       id: cal.1960-09-07.china-famine-5
@@ -251,17 +295,30 @@ ops:
       - vis:only:prc
 - add:
     entry:
+      id: cal.1960-09-07.china-famine-6
+      when: By Sept. 7
+      date: '1960-09-07'
+      thread: china-famine
+      place: hunan
+      c: Hunan 湖南 divides a year's grain to be eaten over thirteen months, against a shortage before the next harvest.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 16 (the Center''s directive of Sept. 7, 1960, which tells the other provinces to take up Hunan''s practice; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-07.china-leadership-8]]. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
       id: cal.1960-09-08.china-agriculture-2
       when: By Sept. 8
       date: '1960-09-08'
       thread: china-agriculture
       also:
       - china-famine
-      c: 'The Guangxi autonomous region people''s committee 广西壮族自治区人民委员会 sets out ten rural policies 《关于农村的十项政策》: a basic ration of 400 to 460 jin of paddy a head a year, the state making up what falls under 360; grain saved is the saver''s; teams'' contract output near last year''s, with 40 percent of any excess to the team, 40 to the state and 20 to the brigade; canteen vegetable plots for 1 to 2 jin a head a day; 20 to 30 jin more beans and coarse grain a head from fallow land; 60 to 80 jin of fodder grain a pig and one pig to a household; an ounce of oil a head a day; wages by season or month from autumn; the brigade holds the output and distributes it, summer shares within half a month, autumn within one.'
+      c: 'The Guangxi autonomous region people''s committee 广西壮族自治区人民委员会 sets out ten rural policies 《关于农村的十项政策》: a basic ration of 400 to 460 jin of paddy a head a year, the state making up what falls under 360; grain saved is the saver''s; teams'' contract output near last year''s, 40 percent of any excess to the team, 40 to the state, 20 to the brigade; canteen vegetable plots for 1 to 2 jin a head a day; 60 to 80 jin of fodder grain a pig, one pig to a household; one qian of oil a head a day; wages by season or month from autumn; the brigade holds the output, sharing the summer''s within half a month, the autumn''s within one.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 20–25 (the region''s ten policies, printed with the Center''s forwarding of Sept. 8, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-08.china-agriculture]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: guangxi
 - add:
     entry:
       id: cal.1960-09-08.china-agriculture-3
@@ -308,20 +365,15 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
-- add:
-    entry:
-      id: cal.1960-09-10.china-moscow-1960
-      when: Sept. 10
-      date: '1960-09-10'
-      thread: china-moscow-1960
-      also:
-      - soviet-union
-      c: 'The Central Committee''s Reply 答复信 to the CPSU''s notice ends in five proposals to settle the differences and reach unity: Marxism-Leninism and the two declarations of the Moscow meeting of 1957 the common basis, and all words and acts loyal to them; relations between socialist states and brother parties to keep the Declaration''s equal, comradely, internationalist principles; every dispute to be settled by comradely discussion, with the two parties consulting on all great common questions and, failing agreement, going on discussing, and giving both sides'' views fully to the other parties; the line between enemy and us to be kept clear, with no word or act that breaks the unity; and the November meeting of the communist and workers'' parties in Moscow to be prepared together, and to draw up a document on those principles as a common program.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 28–29 (《中共中央对苏共中央通知书的答复信中关于解决分歧、达到团结的五项建议》, Sept. 10, 1960; printed from *Renmin ribao*, Sept. 6, 1963; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-12.china-leadership]].'
-      tags:
-      - polity:prc
-      - polity:ussr
-      - ok:fields-place
+      place:
+      - hebei
+      - shandong
+      - henan
+- add-words:
+    id: cal.1960-09-10.china-leadership-2
+    after: end
+    words: 'The Reply ends in five proposals: Marxism-Leninism and the two Moscow declarations of 1957 the basis of unity and the test of right and wrong; relations between socialist states and brother parties on the Declaration''s equal, comradely, internationalist principles; every dispute settled by comradely, unhurried discussion, the two parties consulting on all great common questions, and, failing agreement, both sides'' views put fully to the other parties; the line between enemy and us kept clear, no word or act that harms the two parties'' unity; and the November meeting of the parties in Moscow prepared together, to adopt a document on these principles as a common program.'
+    item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 28–29 (《中共中央对苏共中央通知书的答复信中关于解决分歧、达到团结的五项建议》, the Reply''s five proposals, Sept. 10, 1960; printed from *Renmin ribao*, Sept. 6, 1963)'
 - add:
     entry:
       id: cal.1960-08-17.china-united-front
@@ -355,13 +407,8 @@ ops:
 - add-words:
     id: cal.1960-09-07.china-leadership-8
     after: end
-    words: The year's floods, drought, pests and wind have struck about 900 million mu, over 300 million of them with a loss of three-tenths or more; the year's grain may fall short of the 450 billion jin reckoned at Beidaihe. From July 1 to Aug. 25 grain bought into store was 13.9 billion jin against 19.0 billion a year before, sales 15.2 billion against 13.9, and stocks 10 billion jin lower. The study and discussion of the international questions may be put off until after the autumn harvest, plowing and sowing.
-    item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 14–16 (《中共中央关于压低农村和城市的口粮标准的指示》, Sept. 7, 1960; printed from the Central Archives'' holdings)'
-- add-words:
-    id: cal.1960-09-07.china-leadership-8
-    after: end
-    words: 'Peasants to eat less and townspeople less, the harvest areas less and the disaster areas least; harvest provinces to send out more than their share of the 19 billion jin transferred, as set at Beidaihe. Rural ration, raw grain a head a year: 360 jin from the Huai south to the Pearl River basin, lower in disaster places, up to 380 and never over 400 in harvest places; about 300 north of the Huai, under 300 in the heavy-disaster areas; staff of commune enterprises at the commune rate. Town rations down by about 2 jin a month, heavy workers apart; the Grain Ministry to draft the rule; the ''black population'' to be struck off. Cadres to eat what peasants eat.'
-    item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 16–18 (《中共中央关于压低农村和城市的口粮标准的指示》, Sept. 7, 1960; printed from the Central Archives'' holdings)'
+    words: 'Disaster has struck about 900 million mu, over 300 million losing three-tenths or more; from July 1 to Aug. 25, 13.9 billion jin bought into store against 19.0 billion a year before, 15.2 billion sold against 13.9, stocks 10 billion lower. Harvest provinces to send out more than their share of the 19 billion jin. Rural rations of raw grain a head a year: 360 jin south of the Huai, 400 at most; about 300 north of it, under 300 in heavy-disaster areas. Town rations down about 2 jin a month, heavy workers apart. Cadres to eat what peasants eat.'
+    item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 14–18 (《中共中央关于压低农村和城市的口粮标准的指示》, Sept. 7, 1960; printed from the Central Archives'' holdings)'
 - cite:
     id: cal.1960-09-08.china-agriculture
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 19–20 (《中共中央批转广西壮族自治区人民委员会关于农村的十项政策》, Sept. 8, 1960; printed from the Central Archives'' holdings)'
@@ -373,13 +420,103 @@ ops:
     base: d4f02f31
     kind: expand
     set:
-      c: 'Xi Zhongxun 习仲勋 to Deng Xiaoping 邓小平 and the Center 中共中央, a report on the organs and staff of the Center''s departments and their streamlining 《关于中央各部门机构编制情况和精简意见的报告》: the departments, parties and bodies 401,000 staff, 241,000 of them in Peking 北京, up 147,000, 58 percent, since the streamlining of 1957; he and the departments concerned formed a streamlining group of the central state organs 中央国家机关精简小组; to finish early in October. The report proposes cutting 15 to 20 percent of the administrative staff (9,200 to 12,380) and 30 to 50 percent of the institutions'' (101,800 to 169,700), the most in the institutions; surplus organs to be closed, like ones merged, some moved out of Peking; the song-and-dance troupes, sports teams and printing plants cut or sent down, large exhibitions stopped for two or three years; the men let go to be placed by the Organization Department, most at the grass roots with their families; no organ or post added without State Council approval. The agriculture and forestry departments under Tan Zhenlin 谭震林 have cut administrative staff over 40 percent and institutions over 60; the report asks 20 and 35 at least of the rest.'
-- names:
-    id: cal.1960-09-03.china-leadership-7
-    add:
-    - Tan Zhenlin
-    tags:
-    - name:tan-zhenlin
+      c: 'Xi Zhongxun 习仲勋 to Deng Xiaoping 邓小平 and the Center 中共中央, a report on the organs and staff of the Center''s departments and their streamlining 《关于中央各部门机构编制情况和精简意见的报告》: the departments, parties and bodies 401,000 staff, 241,000 of them in Peking 北京, up 147,000, 58 percent, since the streamlining of 1957; he and the departments concerned formed a streamlining group of the central state organs 中央国家机关精简小组; to finish early in October. Proposed: cut 15 to 20 percent of administrative staff (9,200 to 12,380) and 30 to 50 percent in the institutions (101,800 to 169,700), the institutions first; surplus organs closed, like ones merged; those let go placed by the Organization Department, most at the grass roots, families with them; no new organ or post without State Council approval.'
+- add:
+    entry:
+      id: cal.1960-07.china-organization
+      when: July, early
+      date: 1960-07
+      thread: china-organization
+      c: On the Center's 中共中央 decision to cut organs and staff through the anti-bureaucracy campaign, the central departments begin streamlining; in the campaign's later stage their staffs air and debate it at large.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 32, 36 (Xi Zhongxun''s report of Sept. 3, 1960, printed with the Center''s forwarding of Sept. 14; printed from *Jianguo yilai zhongyao wenxian xuanbian*). Made public: 1996 ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 572–580). See [[cal.1960-09-03.china-leadership-7]]. Check: the day, and the day of the Center''s decision.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-09-03.china-organization
+      when: By Sept. 3
+      date: '1960-09-03'
+      thread: china-organization
+      c: The Center 中共中央 decides that large national exhibitions are to stop for the next two or three years.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 37–38 (Xi Zhongxun''s report of Sept. 3, 1960, printed with the Center''s forwarding of Sept. 14; printed from *Jianguo yilai zhongyao wenxian xuanbian*). Made public: 1996 ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 572–580). See [[cal.1960-09-03.china-leadership-7]]. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-09-03.china-organization-2
+      when: By Sept. 3
+      date: '1960-09-03'
+      thread: china-organization
+      place: peking
+      c: 'The Textile Industry Ministry''s 纺织工业部 staff, in big-character posters, expose its production and technical departments: "one task, two organs," double staff on trips and at meetings, work repeated and no decisions.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 33 (Xi Zhongxun''s report of Sept. 3, 1960, printed with the Center''s forwarding of Sept. 14; printed from *Jianguo yilai zhongyao wenxian xuanbian*). Made public: 1996 ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 572–580). See [[cal.1960-09-03.china-leadership-7]]. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-09-03.china-organization-3
+      when: By Sept. 3
+      date: '1960-09-03'
+      thread: china-organization
+      place: peking
+      c: The Foreign Trade Ministry 对外贸易部 runs the same business through its import and export bureaus, four regional bureaus and sixteen national corporations, and has long had wrangling at work.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 33 (Xi Zhongxun''s report of Sept. 3, 1960, printed with the Center''s forwarding of Sept. 14; printed from *Jianguo yilai zhongyao wenxian xuanbian*). Made public: 1996 ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 572–580). See [[cal.1960-09-03.china-leadership-7]]. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-09-03.china-organization-4
+      when: By Sept. 3
+      date: '1960-09-03'
+      thread: china-organization
+      place: peking
+      c: The Academy of Sciences' 中国科学院 institutes of metallurgy, building, machinery, geology, drugs and genetics duplicate the State Council departments'. Its research staff has grown from 5,248 in 1957 to 7,388, 40.8 percent; its managers and service staff from 8,578 to 28,883, 236.7 percent; in two years it has taken in over 17,900 demobilized soldiers.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 33, 35 (Xi Zhongxun''s report of Sept. 3, 1960, printed with the Center''s forwarding of Sept. 14; printed from *Jianguo yilai zhongyao wenxian xuanbian*). Made public: 1996 ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 572–580). See [[cal.1960-09-03.china-leadership-7]]. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-09-03.china-organization-5
+      when: By Sept. 3
+      date: '1960-09-03'
+      thread: china-organization
+      place: peking
+      c: The Agriculture Ministry 农业部 and the Agricultural Machinery Ministry 农业机械部 each keep an institute of farm mechanization, a wall apart. The Agriculture Ministry's Academy of Agricultural Sciences has 39 institutes, among them seven for animal husbandry (pigs, sheep, cattle, buffalo, fur animals) and three for oil crops.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 33–34 (Xi Zhongxun''s report of Sept. 3, 1960, printed with the Center''s forwarding of Sept. 14; printed from *Jianguo yilai zhongyao wenxian xuanbian*). Made public: 1996 ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 572–580). See [[cal.1960-09-03.china-leadership-7]]. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-09-03.china-organization-6
+      when: By Sept. 3
+      date: '1960-09-03'
+      thread: china-organization
+      c: 'Twelve central departments have over 10,000 staff each: the First Machine Industry Ministry over 62,000, the Academy of Sciences over 57,000, Metallurgy, Railways and Water Conservancy and Electric Power about 25,600 each, Building and Chemical Industry over 20,000, Coal, the Second Machine Industry, Agriculture, Foreign Trade and Health over 10,000; 298,188 in all, 74.3 percent of the central departments'' staff.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 35 (Xi Zhongxun''s report of Sept. 3, 1960, printed with the Center''s forwarding of Sept. 14; printed from *Jianguo yilai zhongyao wenxian xuanbian*). Made public: 1996 ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 572–580). See [[cal.1960-09-03.china-leadership-7]]. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-09-03.china-organization-7
+      when: By Sept. 3
+      date: '1960-09-03'
+      thread: china-organization
+      c: The agriculture and forestry departments, under Tan Zhenlin 谭震林, cut their administrative staff by over 40 percent and their institutions' by over 60.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 39 (Xi Zhongxun''s report of Sept. 3, 1960, printed with the Center''s forwarding of Sept. 14; printed from *Jianguo yilai zhongyao wenxian xuanbian*). Made public: 1996 ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 572–580). See [[cal.1960-09-03.china-leadership-7]]. Names: Tan Zhenlin. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:tan-zhenlin
+      - ok:fields-place
 - cite:
     id: cal.1960-09-14.china-leadership-7
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 31–32 (《中共中央转发习仲勋关于中央各部门机构编制情况和精简意见的报告》, Sept. 14, 1960; printed from the Central Archives'' holdings)'
@@ -395,7 +532,7 @@ ops:
       when: Sept. 14
       date: '1960-09-14'
       thread: china-famine
-      c: 'The Center 中共中央 to the central bureaus and the provincial, city and regional committees, on straightening urban grain supply and lowering the town ration 《关于整顿城市粮食统销和降低城市口粮标准的指示》. Urban grain sales rose from 42.3 billion jin in 1957–58 to 59.1 billion in 1959–60; the quota for 1960–61 is to be held within 55 billion, 4 billion under last year''s actual sales. Every city and mining district but Tibet is to straighten its supply: rations down by about 2 jin a head a month, hot, high-altitude, underground and heavy workers excepted; 3 million townspeople on average over the year sent to the villages; households and trades checked, the ''black'' households struck off, subsidy grain cut, restaurants and bakeries put on grain tickets; the far suburbs'' ration level with the villages''. Each mess unit''s grain fixed and held by its Party organization, not raised without approval. Melons and vegetables to be increased. Every office, unit and school to name a Party secretary or head for living and mess. The mass campaign is not to be advertised in the press.'
+      c: 'The Center 中共中央 to the central bureaus and the provincial, city and regional committees, on straightening urban grain supply and lowering the town ration. Town sales rose from 42.3 billion jin in 1957–58 to 59.1 billion in 1959–60; the 1960–61 quota to be held within 55 billion, 4 billion under last year''s. Every city and mining district but Tibet''s to straighten its supply: rations down about 2 jin a head a month, heavy work excepted; 3 million townspeople sent to the villages on the year''s average; "black" households struck off; restaurants and bakeries on grain tickets; each mess unit''s grain fixed and held by its Party organization. Vegetables to be grown more. The campaign is not to be put in the press.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 41–44 (《中共中央关于整顿城市粮食统销和降低城市口粮标准的指示》, Sept. 14, 1960; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
@@ -431,7 +568,7 @@ ops:
       date: '1960-09-14'
       thread: china-economy
       place: shanghai
-      c: Shanghai does best at digging out scrap iron and steel to hold up the day's steel output of about 52,000 tons.
+      c: Shanghai does best of all places at digging out scrap iron and steel for steelmaking.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 45 (the Center''s forwarding of Sept. 14, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-14.china-economy]]. Check: the day.'
       tags:
       - polity:prc
@@ -442,8 +579,45 @@ ops:
       when: Aug. 13
       date: '1960-08-13'
       thread: china-famine
-      c: 'The Pucheng county committee 蒲城县委 reports on the Caojiazhuang production team 曹家庄生产队 of Xingzhen commune 兴镇公社, Shaanxi: 226 households, 1,185 people, five mess halls. After the summer purchase and the seed and fodder, the summer ration is only 112 jin of raw grain a head. The team planted 364 mu of melons and vegetables, 0.3 mu a head, and in the four days Aug. 1–4 gathered 10,500 jin of wild vegetables and dried 1,100 jin, so that each person has 2 jin of vegetables a day; with the ration unchanged an adult saves 1.5 liang of grain a day and a child 1 liang, and all eat their fill. A gathering team of 132 works in five groups; the cooks are taught over ten mixed grain-and-vegetable dishes.'
+      c: 'The Pucheng county committee 蒲城县委, Shaanxi, reports on the mess halls of the Caojiazhuang production team 曹家庄生产队 of Xingzhen commune 兴镇公社: 226 households, 1,185 people, five halls. After the summer purchase, seed and fodder, the ration is only 112 jin of raw grain a head. The team has 364 mu of melons and vegetables, over 0.3 mu a head, and has gathered 10,500 jin of wild vegetables and dried 1,100, so that each eats 2 jin of vegetables a day; on the old ration an adult saves 1.5 liang of grain a day and a child 1, and all eat their fill. The cooks are taught ten mixed grain-and-vegetable dishes.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 47–49 (《曹家庄生产队食堂实行粮菜混吃，节约粮食的经验》, Aug. 13, 1960, printed with the Center''s forwarding of Sept. 15; printed from the Central Archives'' holdings). Made public: 2013.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      place: pucheng-shaanxi
+- add:
+    entry:
+      id: cal.1960-08-01.china-famine
+      when: Aug. 1–4
+      date: '1960-08-01'
+      thread: china-famine
+      place: pucheng-shaanxi
+      c: The Caojiazhuang production team 曹家庄生产队, Pucheng county 蒲城县, Shaanxi, in four days gathers 10,500 jin of wild vegetables and dries 1,100 jin, the gatherers paid by kind and amount.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 49 (the Pucheng county committee''s report of Aug. 13, 1960, printed with the Center''s forwarding of Sept. 15; printed from the Central Archives'' holdings). Made public: 2013.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-08-13.china-famine-2
+      when: By Aug. 13
+      date: '1960-08-13'
+      thread: china-famine
+      place: pucheng-shaanxi
+      c: The Pucheng county committee 蒲城县委, Shaanxi, calls on each person to plant another 0.2 mu of vegetables; the Caojiazhuang team plants over ten kinds of high-yield melons and vegetables on 364 mu more than meeting its task.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 48 (the Pucheng county committee''s report of Aug. 13, 1960, printed with the Center''s forwarding of Sept. 15; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-08-13.china-famine-3
+      when: By Aug. 13
+      date: '1960-08-13'
+      thread: china-famine
+      place: pucheng-shaanxi
+      c: The Caojiazhuang team's Party branch 党支部, Pucheng county, Shaanxi, calls a forum of old peasants who know how to save grain, and finds the wild vegetables of each season; it forms a gathering team of 132 auxiliary workers and students back from school, in five groups.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 48 (the Pucheng county committee''s report of Aug. 13, 1960, printed with the Center''s forwarding of Sept. 15; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -458,7 +632,7 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
-      - ok:fields-place
+      place: shaanxi
 - add:
     entry:
       id: cal.1960-09-15.china-famine
@@ -478,7 +652,7 @@ ops:
       thread: china-propaganda
       also:
       - china-economy
-      c: 'The Railway Ministry''s Party group 铁道部党组 asks the Center to bar the public reporting of new trunk railways. The July *People''s Pictorial* 人民画报 printed photographs of the building of the Neijiang–Kunming line with a caption that the day of through trains would be greatly advanced; the ministry''s men and other offices passed it with no care, and it is untrue. The line serves military more than economic need and should not be reported even if it could open early. Proposed: from survey and design to opening, no new railway to be reported or its opening celebrated, save as the Center announces; breach to count as leaking state secrets; the ministry to tell the news agencies and papers, and the railway bureaus, engineering bureaus and railway corps the local ones, that nothing goes out without its consent.'
+      c: 'The Railway Ministry''s Party group 铁道部党组 to its design institutes, railway and engineering bureaus and the railway corps, and to the Center, on the public reporting of new trunk railways. The July *People''s Pictorial* 人民画报 photographs of the Neijiang–Kunming line, captioned that through trains would come much earlier, were passed with no care and are untrue; the line serves military more than economic need and should not be reported even if it opened early. Proposed: no new railway reported, from survey to opening, nor its opening celebrated, save as the Center announces; a breach to count as leaking state secrets; the press told nothing goes out without the ministry''s consent.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 50–51 (the Railway Ministry Party group''s opinion of Aug. 8, 1960, printed with the Center''s forwarding of Sept. 15; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
@@ -530,7 +704,7 @@ ops:
       when: Sept. 16
       date: '1960-09-16'
       thread: china-propaganda
-      c: 'The Center 中共中央, to the committees, the Party groups of the central bodies, the PLA General Political Department, *Renmin ribao*, Xinhua and the broadcasting service, on marking National Day 《关于一九六〇年国庆节纪念办法的通知》: on Oct. 1 Peking, the provincial capitals and other large cities hold only a mass parade, small and medium towns celebration rallies, the villages as the local committees decide; hereafter a large parade only on National Day, none on May Day. Publicity at home: the great situation, the campaign of increased output and economy centered on grain and steel, farming and grain first, self-reliance; abroad: the east wind prevailing over the west, support for the peoples of Asia, Africa and Latin America, the exposure of U.S. war policy and of the revisionists headed by the Tito group. Mao''s *Selected Works* 《毛泽东选集》, vol. IV, to be publicised around the holiday. Forty slogans, among them the liberation of Taiwan, support for Laos, Cuba, Algeria, Congo and the Japanese people, and the unbreakable friendship of the Chinese and Soviet peoples.'
+      c: 'The Center 中共中央 to the committees, the central bodies, the PLA General Political Department, *Renmin ribao*, Xinhua and the broadcasting service, on National Day: on Oct. 1 Peking, the provincial capitals and other large cities hold only a mass parade, smaller towns rallies; hereafter a large parade only on National Day, none on May Day. At home, publicity for the campaign of increased output and economy centered on grain and steel, agriculture first, self-reliance; abroad, the east wind prevailing over the west, the national movements of Asia, Africa and Latin America, the exposure of U.S. war policy and of the Tito group''s revisionism. Mao''s *Selected Works* 《毛泽东选集》, vol. IV, to be publicized. Forty slogans, among them Taiwan''s liberation and Sino-Soviet friendship.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 52–56 (《中共中央关于一九六〇年国庆节纪念办法的通知》, Sept. 16, 1960; printed from the Central Archives'' holdings). Made public: 2013. Names: Mao Zedong.'
       tags:
       - polity:prc
@@ -543,7 +717,7 @@ ops:
       when: Sept. 5
       date: '1960-09-05'
       thread: china-agriculture
-      c: 'The Agriculture Ministry''s Party group 农业部党组 reports to the Central Rural Work Department 中央农村工作部 and the Center on the pressing problems of seed 《关于当前种子工作问题的报告》. Cotton: in Hebei, Henan, Shandong, Shanxi, Jiangsu, Anhui, Shaanxi, Sichuan and Xinjiang the teams are to pick, select and keep seed cotton, and the gins are to gin it apart and return it to the unit that chose it. Peanuts: seed was kept short and poor in 1959 and 1960; arrange it early, the grain and agriculture departments sharing charge. All crops are to be self-bred, self-chosen, self-kept and self-used; a good many communes kept too little, at most 80 percent of need, at least 50, a few teams none. Wheat seed is short in Hubei, Anhui and Hebei by 600 million jin; counties are to send people to check every team, and any shortfall is to be made up by exchange. Seed is to be exchanged at equal value, with its price a little higher.'
+      c: 'The Agriculture Ministry''s Party group 农业部党组 to the Central Rural Work Department 中央农村工作部 and the Center, on seed. Cotton: in Hebei, Henan, Shandong, Shanxi, Jiangsu, Anhui, Shaanxi, Sichuan and Xinjiang the teams to select seed cotton by plot, plant and boll, the gins to gin it apart and return it to the team that chose it. Peanut seed, short and poor in 1959 and 1960, to be kept first, the grain and agriculture departments together. All crops'' seed mainly self-bred and self-kept; many communes kept only 50 to 80 percent of need, a few teams none. Counties to check every team''s wheat seed and make up shortfalls by exchange, at equal value, seed priced a little higher.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 58–60 (《农业部党组关于当前种子工作问题的报告》, Sept. 5, 1960, printed with the Center''s forwarding of Sept. 16; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
@@ -559,6 +733,7 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      place: liaocheng
 - add:
     entry:
       id: cal.1960-09-05.china-agriculture-4
@@ -570,6 +745,10 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      place:
+      - hubei
+      - anhui
+      - hebei
 - add:
     entry:
       id: cal.1960-09-16.china-agriculture
@@ -603,6 +782,7 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      place: fujian
 - add:
     entry:
       id: cal.1960-08-29.china-organization-2
@@ -614,18 +794,37 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      place: yunxiao
+- add:
+    entry:
+      id: cal.1960-08-29.china-organization-6
+      when: By Aug. 29
+      date: '1960-08-29'
+      thread: china-organization
+      place:
+      - fujian
+      - yunxiao
+      c: The Fujian committee 福建省委 and the prefectural committee issue an instruction on improving cadres' style and methods of work 《关于改进干部工作作风与工作方法》; in Yunxiao the cadres at every level pack their bedding and leave their offices for the front of production.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 62 (the Yunxiao county committee''s report, printed with the Fujian committee Organization Department''s note of Aug. 29 and the Center''s forwarding of Sept. 16, 1960; printed from the Central Archives'' holdings). Made public: 2013. To check: the provincial and prefectural committees'' instruction (not printed in the volume). Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
 - add:
     entry:
       id: cal.1960-08-29.china-organization-3
       when: By Aug. 29
       date: '1960-08-29'
       thread: china-organization
-      c: Of the 23 members of the Yunxiao county committee, 22, led by the first secretary Du Jinzhi, go to the most backward and hardest districts and to the front line; the deputy secretary in charge stays home. In three days all the cadres approved to go are down; 850 'five good' cadres are praised and those who did badly criticized.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 63–64 (the Yunxiao county committee''s report, printed with the Fujian committee''s note of Aug. 29 and the Center''s forwarding of Sept. 16, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-29.china-organization-2]]. Names: Du Jinzhi. Check: the day.'
+      c: Of the 23 members of the Yunxiao county committee, 22, led by the first secretary Du Jinzhi 杜进智, who moves his office down, go to the most backward and hardest places; one deputy secretary stays to run the house. In three days all the cadres approved to go are down. The cadres study the style of Zhao Dingliang 赵顶良, Jiangle 将乐 county committee secretary, Ye Yang 叶养 of Guangdong, and Zhang Shunqian 张顺前, branch secretary of the county's Pumei 莆美 brigade; 850 "five good" cadres are praised and those who did badly criticized.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 63–64 (the Yunxiao county committee''s report, printed with the Fujian committee''s note of Aug. 29 and the Center''s forwarding of Sept. 16, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-29.china-organization-2]]. Names: Du Jinzhi, Zhao Dingliang, Ye Yang, Zhang Shunqian. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
       - name:du-jinzhi
+      - name:zhao-dingliang
+      - name:ye-yang
+      - name:zhang-shunqian
+      place: yunxiao
 - add:
     entry:
       id: cal.1960-08-29.china-organization-4
@@ -633,10 +832,11 @@ ops:
       date: '1960-08-29'
       thread: china-organization
       c: 'The Yunxiao county committee gives posts to 313 county-organ cadres who went down: seven county-level cadres as deputy secretaries or deputy directors of communes, 63 district cadres as deputy branch secretaries or deputy heads of brigades, 134 as deputy team leaders, 16 as canteen accountants, 34 as canteen managers, 11 as cooks, and 28 others on livestock farms and as feeders; no cadre may be drawn off without the county committee''s approval.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 64 (the Yunxiao county committee''s report, printed with the Fujian committee''s note of Aug. 29 and the Center''s forwarding of Sept. 16, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-29.china-organization-2]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 64 (the Yunxiao county committee''s report, printed with the Fujian committee''s note of Aug. 29 and the Center''s forwarding of Sept. 16, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-29.china-organization-2]]. Check: the day. Check: the posts listed add to 293, not 313 (XXXV, 64).'
       tags:
       - polity:prc
       - vis:only:prc
+      place: yunxiao
 - add:
     entry:
       id: cal.1960-08-29.china-organization-5
@@ -648,6 +848,7 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      place: yunxiao
 - add:
     entry:
       id: cal.1960-08-29.china-agriculture
@@ -656,11 +857,13 @@ ops:
       thread: china-agriculture
       also:
       - china-organization
-      c: 'In Yunxiao 305 people are trained to run rice-transplanting machines, and a county-wide match is held: 99 marksmen plant over 4 mu a day, the champion 9.44 mu, and the county''s 1,176 machines are brought into use.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 65 (the Yunxiao county committee''s report, printed with the Fujian committee''s note of Aug. 29 and the Center''s forwarding of Sept. 16, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-29.china-organization-2]]. Check: the day.'
+      c: 'In Yunxiao the industry and transport system sends eight groups, 80 people, to the communes and brigades to help make native fertilizer, and, led by Liu Jinghe 刘景和, the county committee''s deputy secretary for industry, 305 people to train rice-transplanting machine hands and repair the machines. A county-wide transplanting match follows: 99 marksmen plant over 4 mu a day, the champion 9.44 mu; the county''s 1,176 machines are brought into use.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 65 (the Yunxiao county committee''s report, printed with the Fujian committee''s note of Aug. 29 and the Center''s forwarding of Sept. 16, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-29.china-organization-2]]. Names: Liu Jinghe. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      - name:liu-jinghe
+      place: yunxiao
 - add:
     entry:
       id: cal.1960-08-29.china-agriculture-2
@@ -669,11 +872,12 @@ ops:
       thread: china-agriculture
       also:
       - china-organization
-      c: In Yunxiao the first secretary takes charge of the ten-thousand-mu high-yield square and the county starts a late-season campaign for high yields on 'a hundred thousand ten-thousand mu'; 21 other committee members take each a point on 'one contract, one special'; 70 bureau heads form work groups in 29 backward points.
+      c: In Yunxiao the first secretary takes charge of the ten-thousand-mu high-yield square and the county starts a late-season campaign for high yields on fields of a hundred, a thousand and ten thousand mu; 21 other committee members take each a point on 'one contract, one special'; 70 bureau heads form work groups in 29 backward points.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 65–66 (the Yunxiao county committee''s report, printed with the Fujian committee''s note of Aug. 29 and the Center''s forwarding of Sept. 16, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-29.china-organization-2]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: yunxiao
 - add:
     entry:
       id: cal.1960-08-29.china-agriculture-3
@@ -687,6 +891,7 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      place: yunxiao
 - add:
     entry:
       id: cal.1960-09-04.china-economy
