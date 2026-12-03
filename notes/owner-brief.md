@@ -1687,3 +1687,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 2, 2026, late evening:** "One of the agents dropped something because it was "a condition"? Is that in our rules?"
 
 **Dec. 2, 2026, late evening:** "Why are the agents ignoring R0? Is it still going in at the top of every brief?"
+
+**Dec. 3, 2026, evening:** "Claude, I like your take on name tags better. Can't we just give everyone with a name tag a name entry?"

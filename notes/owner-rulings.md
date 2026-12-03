@@ -1160,3 +1160,13 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Now: a report the Center forwards is an act of the body that made it, and an entry, whether or not the volume prints it. Where it has no date of its own it is dated by the forwarding: "By" the Center's day, with "Check: the day". The Center's line names it and points to it. The report's text, where unprinted, stays behind "To check:" in its own entry.
 - Applies to: the Center's documents from January 1960 on (the undated forwarded reports already told only in the Center's lines go to a Sonnet reader, then an Opus audit) and the August audit now running.
 - To overrule: undated forwarded reports go back into the Center's line.
+
+## 130. Every person named is tagged; everyone tagged gets a name entry (Dec. 3, 2026; the owner's words)
+
+- The owner, Dec. 3, 2026, evening: "Claude, I like your take on name tags better. Can't we just give everyone with a name tag a name entry?" (The session had told two audits to tag persons with no name entry, then withdrawn it because the reader's brief tagged only persons with one.)
+- Now: an entry tags `name:<key>` every person it names or whose act it records, whether or not he has a name entry yet. A person with no entry gets a row in the register, `sources/people.yaml`, the fourth source of name entries (`notes/guide/names.md`); the register's row makes his entry, and the "Names:" line names him like anyone else.
+- Who writes the rows: readers and auditors do not edit `sources/`; each lists in its note the keys it used that have no entry, with the name in full as the record writes it. The session adds the rows at the merge, from those lists and from `check`'s names-unknown warnings.
+- The entries already merged: a sweep gives the persons their lines name but their tags leave out a tag and, where needed, a row. Default taken: the tags taken off under the old rule tonight (the editorial notes 1 audit) go back first; then a script lists every merged entry's untagged persons that it can find (FRUS's lists of persons for the documents an entry cites; the names in "Names:" lines that fit no entry), for a Sonnet reader to confirm and an Opus audit.
+- Applies to: `notes/briefs/reader.md` (the tags line), every brief from now on, the agents at work tonight.
+- To overrule: keep tags to persons with a name entry.
+
