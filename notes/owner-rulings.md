@@ -1126,3 +1126,14 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Default taken: no. R26b answers the owner's question about the paper's reports on China itself; the Center's documents are the Center's own record, and a local act it prints or forwards is one the Center read and acted on. Such acts stay entries under R5.
 - Applies to: the run of *Zhonggong Zhongyang wenjian xuanji* and the agricultural documents (March 1960: five Hunan and two Xiangfang entries).
 - To overrule: R26b's tests apply to the Center's documents too, and those entries go.
+
+## 128. What the Center's reports tell: acts, plans and conditions (Dec. 2, 2026; a default)
+
+- The question (the owner, Dec. 2, 2026, evening: "I see one of the agents reported 'Conditions and averages without an act of their own are not entered.' What happened there?"): readers and audits of the Center's documents, April to July 1960, left out things the reports tell without a day of their own. Some were called "conditions and averages", put under R18. Others were planned conferences and meetings "with no day", a telegram "for want of a day", and plants and communes named as examples. Are these entries?
+- Default taken:
+  - R18 names three grounds only, and none covers these. R15a says a report is never undated.
+  - Every act of any body, and every happening at a named place, that a report tells is an entry. Where it has no day of its own it is dated by the report: "By" the report's day, with "Check: the day". This covers a survey made, an office or conference set up, a count taken, a dam that cracked or seeped, a telegram, a plan adopted.
+  - A meeting or conference the report says was set is an entry too, dated by the report, with "Check: whether it met, and when" (1b of the FRUS briefs: a scheduled act the record says was set).
+  - A state of things or a figure that is neither an act nor a happening is told in the report's own line, as its substance (R8a), not as an entry of its own: hours worked, stocks on hand, an average wage, a reservoir's water level. It is never passed over.
+- What it changes: the items the audits of January to July 1960 left out on these grounds go to a Sonnet reader and then an Opus audit (`notes/briefs/cc-wenjian-leftouts-1960-01-07.md`). The August reader was told the same while at work. The template `notes/briefs/cc-wenjian-TEMPLATE.md` now says it.
+- To overrule: a condition the report tells at a named place becomes an entry of its own, "By" the report's day; or planned meetings go back into their report's line.
