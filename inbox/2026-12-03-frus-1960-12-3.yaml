@@ -404,6 +404,27 @@ ops:
       time_zone: Africa/Kinshasa
 - add:
     entry:
+      id: cal.1960-12-08.congo-6
+      when: By Dec. 8
+      date: '1960-12-08'
+      thread: congo
+      also:
+      - united-nations
+      c: The U.A.R. and some other countries are considering withdrawing their troops from the U.N. operation in the Congo.
+      n: '[FRUS 1958–60, XIV, doc. 279](https://history.state.gov/historicaldocuments/frus1958-60v14/d279) (Herter to Wadsworth, Dec. 8, point 1: "clearly considering removal"). Made public: FRUS 1958–60, XIV (1992). Check: the day.'
+      tags: []
+- add:
+    entry:
+      id: cal.1960-12-08.congo-7
+      when: By Dec. 8
+      date: '1960-12-08'
+      thread: congo
+      c: The Belgians are reported to intend withdrawing all their technicians from the Kamina, Kitona and Banana bases by the end of February 1961.
+      n: '[FRUS 1958–60, XIV, doc. 279](https://history.state.gov/historicaldocuments/frus1958-60v14/d279) (Herter to Wadsworth, Dec. 8, point 3: the "report that Belgians intend"). Made public: FRUS 1958–60, XIV (1992). Check: the day, and whose report; Lucet, Dec. 15, has the technicians leaving Kamina and Kitona Jan. 1 (FRUS 1958–60, XIV, doc. 285).'
+      tags:
+      - ok:fields-place
+- add:
+    entry:
       id: cal.1960-12-08.congo-4
       when: Dec. 8
       date: '1960-12-08'
@@ -414,6 +435,9 @@ ops:
       also:
       - united-nations
       - europe-and-the-alliance
+      follows:
+      - cal.1960-12-08.congo-6
+      - cal.1960-12-08.congo-7
       c: 'Herter to Wadsworth: he agrees a new crisis nears in the Congo and a joint British–U.S. approach to Hammarskjöld is needed. As he cannot go to New York, Wadsworth is first to give Hammarskjöld his personal note: their aims in the Congo the same, their tactics to be kept in step. The British should lead, Dayal''s replacement being central. Three points to add: Hammarskjöld to seek troops from French Community states and Latin America, the U.A.R. and others considering withdrawal; Von Horn to be replaced, McKeown or Bull welcome, Thimayya or Cariappa perhaps; the reported Belgian withdrawal of technicians from Kamina, Kitona and Banana by the end of February.'
       n: '[FRUS 1958–60, XIV, doc. 279](https://history.state.gov/historicaldocuments/frus1958-60v14/d279) (telegram 1106, 9:29 p.m.; Central Files 770G.00/12–660; Secret; Priority; repeated to London and Léopoldville). Made public: FRUS 1958–60, XIV (1992). Names: Herter, Wadsworth, Hammarskjöld, Dayal, Von Horn, Bull, Thimayya.'
       tags:
@@ -2077,3 +2101,6 @@ ops:
 - check:
     id: cal.1960-12-01.defense
     text: 'Check: the day the plan takes effect: Apr. 1, 1961, by Douglas to the NSC, Dec. 8 (FRUS 1958–60, III, doc. 129); Apr. 15, by FRUS 1958–60, III, doc. 127 n.5.'
+- primary:
+    id: cal.1960-12-16.cuba
+    text: '[FRUS 1958–60, V, microfiche supp., doc. DR–30](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d30) (Herter to Eisenhower, Dec. 8: purchases from the Dominican Republic legally required for the first quarter of 1961, about 28,000 tons under quota and some 200,000 extra-quota; Agriculture to estimate consumption within days)'
