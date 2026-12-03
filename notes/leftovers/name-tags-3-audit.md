@@ -81,7 +81,7 @@ Eleven rows that keep a bare surname, because the record gives nothing more, wer
 
 Added: `owen-w-roberts`, `albert-nyembo`, `mrs-thompson`, `v-n-novikov`.
 
-Checked and kept as the reader made them: Dempster McIntosh (FRUS XIV, doc. 37 n.5), Higgins and Click (doc. 36 n.5), Takia Oda (doc. 275), Thomas F. Hickey, Thor Thors, and the two Escalantes (the Costa Rican on 07-26 and 08-01; Aníbal Escalante in the Moscow entries). Sweep 2's audit asked whether Sylla's row should read "Lamine Sylla": FRUS XIV, doc. 166 has "Sylla Lamine", so the row stands.
+Checked and kept as the reader made them: Dempster McIntosh (FRUS XIV, doc. 37 n.5), Higgins and Click (doc. 36 n.5), Takia Oda (doc. 275), Thomas F. Hickey, Thor Thors, and the two Escalantes (the Costa Rican on 07-26 and 08-01; Aníbal Escalante in the Moscow entries). Sweep 2's audit asked whether Sylla's row should read "Lamine Sylla". FRUS XIV writes the name both ways: "Sylla Lamine" in doc. 166, the record of this sweep's entry, and "Lamine Sylla" in docs. 326 and 327. I left the row as it is (see the last section).
 
 ## Persons left untagged, with the ground
 
@@ -99,4 +99,5 @@ Not tagged and given no Check: Woodrow Wilson in "since Wilson", which names a p
 - Hedayat (07-01.middle-east-2): FRUS XII, doc. 305 n.1 has Khosro Hedayat, Deputy Prime Minister, leading Iran's financial talks in Washington in Dec. 1960. FRUS's index files both him and Gen. Abdollah Hedayat under `hedayat-abdollah`. A record of the June–July delegation would settle which man it was.
 - Munro and Mathews stay in their entries' Names lines but fit no name entry. A record that gives their full names would let each have a row.
 - Several persons have two keys, and the reader tagged both: Gomułka (`gomulka-wladyslaw`, `gomu-ka-w-adys-aw`), B. K. Nehru, Huang Zhen, Sékou Touré, Roeslan Abdulgani, Ormsby-Gore and Lloyd. So do `savang-vathana` and `savang-vatthana`. The names tools should join each pair. I kept the double tags, so that the token resolves under either key.
+- The row `sylla-lamine` writes "Sylla Lamine". Docs. 326 and 327 give "Lamine Sylla" with his post, and doc. 166 gives "Sylla Lamine" without it. The order of his names is still open.
 - Some entries already carry tags for persons that `c` does not name, for example Khrushchev on cal.1960-07-15.middle-east-4. I did not take these out.
