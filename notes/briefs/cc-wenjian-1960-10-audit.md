@@ -7,7 +7,7 @@ The owner's words, Dec. 1, 2026: "Should we bring the CC records forward?" and "
 
 Sources:
 - The reader's patch `inbox/2026-12-03-cc-wenjian-1960-10.yaml`, its note `notes/leftovers/cc-wenjian-1960-10.md`, and its brief `notes/briefs/cc-wenjian-1960-10.md`.
-- *Zhonggong Zhongyang wenjian xuanji* 中共中央文件选集, vol. 35 (Sept.–Dec. 1960), card `w.zhonggong-zhongyang-wenjian-xuanji`, the Drive's copy id `1Y4SA7i3i_Nu2M67sLXIXjG_F_RGMi8G7` (image only, 606 pages; the reader gives the printed page as the file page less 26 and the contents at file pp. 13–23: check it). The reader's part: the 34 documents dated in October 1960, printed pp. 1–178, read as images at 105 dpi, figures at 130–150.
+- *Zhonggong Zhongyang wenjian xuanji* 中共中央文件选集, vol. 35 (Sept.–Dec. 1960), card `w.zhonggong-zhongyang-wenjian-xuanji`, the Drive's copy id `1Y4SA7i3i_Nu2M67sLXIXjG_F_RGMi8G7` (image only, 606 pages; the reader gives the printed page as the file page less 26 and the contents at file pp. 13–23: check it). The reader's part: the 30 documents dated in October 1960, printed pp. 179–332, read as images at 105 dpi, figures at 130–150.
 - The calendar's entries of every day the patch's entries fall on (the month is full of entries on China from the chronologies, *Jianguo yilai zhongyao wenxian xuanbian* vols. 13–14, the Chinese press and FRUS), the ledger (`inbox/new-entries.tsv`), and the patches open now in `inbox/` (the FRUS readings of October 1960).
 
 Assignment:
