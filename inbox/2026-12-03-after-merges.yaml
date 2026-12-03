@@ -26,11 +26,13 @@ ops:
         id: cal.1960-09-19.united-nations-4
         when: Sept. 19
         date: '1960-09-19'
+        time: 1960-09-19T13:00Z
+        time_zone: America/New_York
         thread: united-nations
         also: [congo-lumumba, china]
-        c: 'Eisenhower and Lord Home, with Herter, Kohler and Ambassador Whitney, in a wide-ranging conversation: the Congo, the President''s address to the Assembly, closing nuclear plants, Chinese representation.'
-        n: '[FRUS 1958–60, XIV, doc. 221](https://history.state.gov/historicaldocuments/frus1958-60v14/d221) (editorial note, quoting the memorandum of conversation by John S. D. Eisenhower, Sept. 19; Whitman File, DDE Diaries). [FRUS 1958–60, XIX, doc. 353](https://history.state.gov/historicaldocuments/frus1958-60v19/d353) (editorial note). Made public: FRUS 1958–60, XIV (1992). Names: Eisenhower, Douglas-Home, Herter, Kohler, Whitney.'
-        tags: [name:eisenhower-dwight-d, name:douglas-home-alec, name:herter-christian-a, name:kohler-foy-d, name:whitney-john-h]
+        c: 'Eisenhower meets Lord Home, with Caccia, Herter, Whitney, Kohler and John Eisenhower, in a wide-ranging conversation: the coming General Assembly and the President''s address, disarmament, closing nuclear plants, Chinese representation, Macmillan''s coming, Berlin; at the end, the Congo.'
+        n: '[FRUS 1958–60, II, doc. 174](https://history.state.gov/historicaldocuments/frus1958-60v02/d174) (editorial note, quoting the memorandum of conference with the President: 9 a.m.; those present; the subjects in their order, the Congo last; Eisenhower Library, Whitman Files, DDE Diary, Staff Notes, September 1960 (3)). [FRUS 1958–60, XIV, doc. 221](https://history.state.gov/historicaldocuments/frus1958-60v14/d221) (editorial note, quoting the memorandum of conversation by John S. D. Eisenhower, Sept. 19; Whitman File, DDE Diaries). [FRUS 1958–60, XIX, doc. 353](https://history.state.gov/historicaldocuments/frus1958-60v19/d353) (editorial note). Made public: FRUS 1958–60, II (1991). Names: Eisenhower, Douglas-Home, Caccia, Herter, Whitney, Kohler, John S. D. Eisenhower.'
+        tags: [name:eisenhower-dwight-d, name:douglas-home-alec, name:caccia-harold-a, name:herter-christian-a, name:whitney-john-h, name:kohler-foy-d, name:eisenhower-john-s-d, ok:fields-place]
   - add:
       entry:
         id: cal.1960-09-19.congo-lumumba-2
@@ -122,7 +124,7 @@ ops:
       id: cal.1960-06-17.europe-and-the-alliance-france
       base: f2e0f993
       set:
-        n: '[FRUS 1958–60, VII, pt. 2, doc. 183](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d183) (telegram 5366 to Paris, June 17, 11:06 a.m.; Secret; drafted by McBride June 13, approved by Dillon). See [[cal.1960-06-10.europe-and-the-alliance-france]]; [[cal.1960-06-13.europe-and-the-alliance-5]]; [[cal.1960-06-13.europe-and-the-alliance-7]]; [[cal.1960-06-08.europe-and-the-alliance-2]]. Made public: FRUS 1958–60, VII, pt. 2 (1993). Names: Dillon, Spaak, Couve, Lloyd.'
+        n: '[FRUS 1958–60, VII, pt. 2, doc. 183](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d183) (telegram 5366 to Paris, June 17, 11:06 a.m.; Secret; drafted by McBride June 13, approved by Dillon). Made public: FRUS 1958–60, VII, pt. 2 (1993). See [[cal.1960-06-08.europe-and-the-alliance-2]]; [[cal.1960-06-10.europe-and-the-alliance-france]]; [[cal.1960-06-13.europe-and-the-alliance-5]]; [[cal.1960-06-13.europe-and-the-alliance-7]]. Names: Dillon, Spaak, Couve, Lloyd.'
   - edit:
       id: cal.1960-06-18.europe-and-the-alliance-britain
       base: 9eb42eb3
@@ -198,6 +200,26 @@ ops:
       base: a6e0b87e
       set:
         n: '[FRUS 1958–60, X, pt. 2, doc. 104](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d104) (editorial note: ¶33 of NSC 5808/1, under NSC Action 2215–c; NSC Action 2250). [FRUS 1958–60, III, doc. 105](https://history.state.gov/historicaldocuments/frus1958-60v03/d105) (editorial note: the Council discussed and noted the adoption of revisions to ¶19, port security, of NSC 5802/1, "Continental Defense," Feb. 19, 1958; memorandum of discussion by Boggs, June 23; NSC Action 2249). [FRUS 1958–60, III, microfiche supp., doc. 255](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d255) (memorandum of discussion by Boggs, extracts; Top Secret, Eyes Only; Eisenhower Library, Whitman File, NSC Records). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-06-22.transition-and-staff-nsc]]; [[cal.1960-06-11.defense]]; [[cal.1960-06-21.defense]]. Names: Gray, Robert Anderson, McCone, Gates, White.'
+  - edit:
+      id: cal.1960-06-09.africa-2
+      base: 1c890672
+      set:
+        n: '[FRUS 1958–60, VII, pt. 2, doc. 185](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d185) (n.4: summary in despatch 1926 from Paris, June 15; Central Files 770.00/6–1560, not read). Made public: FRUS 1958–60, VII, pt. 2 (1993). Check: whose talks; FRUS 1958–60, VII, pt. 2, doc. 183 n.4, calls the talks at Paris of June 9 the semiannual bilateral U.K.–French discussions on Africa, noted in despatch 1926 of June 15. To check: the despatch. See [[cal.1960-06-01.europe-and-the-alliance-2]].'
+  - edit:
+      id: cal.1960-06-17.testing
+      base: 08569d53
+      set:
+        n: '[FRUS 1958–60, III, microfiche supp., doc. 570](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d570) (memorandum of conversation; Confidential). Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-06-15.testing-2]]. Names: Hood, Wiggin, Spiers.'
+  - edit:
+      id: cal.1960-06-22.cuba-3
+      base: 2b32a950
+      set:
+        n: '[FRUS 1958–60, VI, doc. 535](https://history.state.gov/historicaldocuments/frus1958-60v06/d535) (n.4: Herter''s testimony, June 22; *Extension of the Sugar Act of 1948 as Amended*, hearings before the House Committee on Agriculture, 86th Cong., 2d sess.). Made public: FRUS 1958–60, VI (1991). To check: the hearings. See [[cal.1960-06-08.cuba-8]]. Names: Herter.'
+  - edit:
+      id: cal.1960-06-27.cuba-16
+      base: f16a28aa
+      set:
+        n: '[FRUS 1958–60, VI, doc. 536](https://history.state.gov/historicaldocuments/frus1958-60v06/d536) (Rubottom at Herter''s meeting). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-05-05.cuba-2]]; [[cal.1960-06-27.cuba-7]]. Names: Rubottom. Check: the reports and their days.'
   - edit:
       id: cal.1960-06-02.thailand
       base: ec6d98b7
@@ -376,14 +398,14 @@ ops:
       kind: correct
       set:
         c: Foreign ministers of the American republics at San José, Costa Rica.{2} Venezuela charges the Dominican Government with aggression and intervention; seven Latin American states, Venezuela among them, have already broken relations.{4}
-        n: '[FRUS 1958–60, V, microfiche supp., doc. VE–43](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ve_d43) (editorial note: the Sixth Meeting of Consultation of the American Foreign Ministers convenes Aug. 16 at San José). FRUS 1958–60, V, microfiche supp., doc. [DR–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d26) (the ministers meet at San José, Aug. 16–21; Aug. 20 a resolution condemns the Dominican Republic and calls on all members to break relations). [FRUS 1958–60, V, doc. 340](https://history.state.gov/historicaldocuments/frus1958-60v05/d340) (Herter and Tello, Aug. 16); [FRUS 1958–60, VI, doc. 578](https://history.state.gov/historicaldocuments/frus1958-60v06/d578) (editorial note). [[w.sen-church-alleged-assassination-plots]], 194 (the OAS, after the attempt on Betancourt, "censured the Trujillo government"; not the day, the place or the measures). The Aug. 20 vote: [[cal.1960-08-20.latin-america-dominican-republic]]. To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.diederich-trujillo]]. Names: Trujillo, Betancourt.'
+        n: '[FRUS 1958–60, V, microfiche supp., doc. VE–43](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ve_d43) (editorial note: the Sixth Meeting of Consultation of the American Foreign Ministers convenes Aug. 16 at San José). FRUS 1958–60, V, microfiche supp., doc. [DR–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d26) (the ministers meet at San José, Aug. 16–21; Aug. 20 a resolution condemns the Dominican Republic and calls on all members to break relations). [FRUS 1958–60, V, doc. 340](https://history.state.gov/historicaldocuments/frus1958-60v05/d340) (Herter and Tello, Aug. 16); [FRUS 1958–60, VI, doc. 578](https://history.state.gov/historicaldocuments/frus1958-60v06/d578) (editorial note). FRUS 1958–60, V, microfiche supp., doc. DR–26 dates the condemnation of the Dominican Republic and the call to break relations Aug. 20, the day of the vote, not of the meeting''s opening. To check: [[w.rabe-eisenhower-and-latin-america]]; [[w.diederich-trujillo]].'
         src:
           c: 809f9d21
           rows:
             - 'https://history.state.gov/historicaldocuments/frus1958-60v05/d340: 2'
             - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d578: 2'
-            - 'w.sen-church-alleged-assassination-plots 194: ?'
             - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ve_d43: 2, 4'
+            - 'https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d26: 2'
         cut_from:
           '2': '1'
   - edit:
@@ -391,6 +413,24 @@ ops:
       base: e7f9e4d3
       set:
         n: '[FRUS 1958–60, XVII, doc. 261](https://history.state.gov/historicaldocuments/frus1958-60v17/d261) (nn.2–3: Deptel 1674 to The Hague; Deptel 2022 to Djakarta, not printed). Made public: FRUS 1958–60, XVII (1994). The order: after [[cal.1960-05-26.indonesia-3]], doc. 261: "After speaking about another subject". See [[cal.1960-05-14.indonesia-3]]; [[cal.1960-05-19.indonesia-2]]. Names: Hare, Van Roijen, Dillon, Subandrio.'
+  - tag:
+      id: cal.1960-08-16.latin-america
+      remove:
+        - name:trujillo-rafael
+        - name:betancourt-romulo
+  - add-words:
+      id: cal.1960-08-20.latin-america-dominican-republic
+      after: end
+      words: Venezuela's charge was Dominican complicity in the attempt on President Betancourt's life; the resolution condemns the Dominican Republic for acts of aggression against Venezuela.
+      text: 'FRUS 1958–60, V, microfiche supp., doc. [DR–26](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d26); [FRUS 1958–60, V, doc. 340](https://history.state.gov/historicaldocuments/frus1958-60v05/d340) nn.2–3'
+  - cite:
+      id: cal.1960-08-20.latin-america-dominican-republic
+      item: '[[w.sen-church-alleged-assassination-plots]], 194 (the condemnation: after the attempt on Betancourt, the OAS "censured the Trujillo government")'
+  - names:
+      id: cal.1960-08-20.latin-america-dominican-republic
+      add:
+        - Betancourt
+      tags: [name:betancourt-romulo]
   - add-words:
       id: cal.1960-05-31.cuba-2
       after: end
@@ -470,10 +510,15 @@ ops:
         - name:mrs-mcconaughy
       add:
         - name:mamie-eisenhower
-        - name:mrs-walter-p-mcconaughy
+        - name:mrs-walter-p-mcconaughy-jr
   - tag:
       id: cal.1960-05-25.japan-and-korea-rhee
       remove:
         - name:mrs-mcconaughy
       add:
-        - name:mrs-walter-p-mcconaughy
+        - name:mrs-walter-p-mcconaughy-jr
+  - follows:
+      id: cal.1960-09-19.congo
+      add:
+        - cal.1960-09-19.united-nations
+      basis: '"The meeting ended with brief comments on the situation in the Congo" (FRUS 1958–60, II, doc. 174)'
