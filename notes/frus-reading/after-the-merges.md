@@ -51,3 +51,5 @@
 - Dec. list 7 (audit): 37 ops on entries of patches 11-1 to 11-8, 12-1, 12-3, 12-5, 12-6, 12-8; merge 12-7 last of the December lists. After 12-7 and 12-8 merge: `./bib combine cal.1960-12-29.transition-and-staff-nsc cal.1960-12-29.transition-and-staff-nsc-2` (the NSC's 472d meeting in both).
 - Register rows `juan-lechin-oquendo` and `myer-rashish` (Dec. list 7's reader) are unused after its audit; drop them once 12-7 merges, if nothing tags them.
 - Dec. list 7: the See links its audit could not write (to entries of other patches) are listed in `notes/leftovers/frus-1960-12-7-audit.md`.
+- Dec. lists 7 and 8 each put ops on the other's entries; the later merge applies the deferred ops. Merge 12-7 before 12-8 if convenient (12-8's add-words and names on 12-7's `cal.1960-12-29.congo-3`). Then the 472d combine above (keep 12-8's parent).
+- Dec. list 8 (audit): the Peru statute is P.L. 85-532 of July 18, 1958 (FRUS's "1960" a misprint). The three Vientiane telegrams in the XVI microfiche supplement wait for a reader (add to `waiting-for-a-reader.md`).
