@@ -55,3 +55,4 @@
 - Dec. list 8 (audit): the Peru statute is P.L. 85-532 of July 18, 1958 (FRUS's "1960" a misprint). The three Vientiane telegrams in the XVI microfiche supplement wait for a reader (add to `waiting-for-a-reader.md`).
 - Dec. list 5 (audit): merge after 12-3 and 12-4 (ops on `cal.1960-12-07.latin-america-4` and `cal.1960-12-15.africa-algeria-morocco-4`). After 11-2 and 12-4 merge, link the doc. 282 briefing to `cal.1960-11-07.space` and the Dec. 17 U.S. note on Laos to `cal.1960-12-17.laos`.
 - Dec. merge order so far: 12-1, 12-2, 12-3, 12-4, 12-6, 12-5, 12-7, 12-8 (deferred ops cover any other order).
+- CC Jan. 1961 (audit): drop the register row `niu-peizong` (a misreading of Niu Peicong, `niu-peicong` appended) after the build, if nothing tags it. The tree line `cal.1961-01-03.china-leadership-9` still holds Wu Zhipu's call and the Central-South Bureau's comment, both now separate entries in the patch: trim the tree line after the merge.
