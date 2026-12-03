@@ -13,21 +13,40 @@ STYLE
  2. A ground R0 allows: "R1", "R18", "R18a", "1959", "before Jan. 1, 1960", "ruling 121", "ruling 126" (an undated
     forwarded report told in the Center's line), "waits for a Sonnet reader", "no copy", "not on the Drive",
     "already entered", "already in the tree", "is entered", "cited in".
+ 3. Each clause is tested on its own (a line split at ". " and "; "), so a ground in one clause does not excuse a
+    leave-out in another (Dec. 3, 2026: a note excused "no day: not entered" by "cited in" earlier in its line).
+    Ruling 126's old ground (an undated forwarded report told in the Center's line) was struck when it was amended
+    (Dec. 2, 2026): such a report is an entry.
 """
 import re, sys
 
 LEAVE = re.compile(r"not entered|left out|passed over|not added|left for|later pass|for want of|condition|"
-                   r"only in the (report's )?line|told (only )?in the|no day|not an event|lacking", re.I)
-GROUND = re.compile(r"\bR1\b|\bR18a?\b|1959|before Jan\. 1, 1960|ruling 12[16]|Sonnet reader|no copy|"
+                   r"only in the (report's )?line|told (only )?in the|no day|not an event|lacking|no entry can|without a day|omitted|skipped|"
+                   r"(?:is|are|was|were) not dated|none (?:is |are )?dated|undated|no date\b|\bno entr(?:y|ies)\b|without (?:an |its own )?entr(?:y|ies)\b|have no entries", re.I)
+GROUND = re.compile(r"\bR1\b|\bR18a?\b|1959|before Jan\. 1, 1960|ruling 121|Sonnet reader|no copy|"
                     r"not on the Drive|already (entered|in the tree)|is entered|cited in", re.I)
+
+ABBR = re.compile(r"(?:\b(?:Jan|Feb|Mar|Apr|Aug|Sept?|Oct|Nov|Dec|docs?|nn?|pp?|vols?|pt|No|nos?|Mr|Mrs|Dr|Gen|Col|Adm|"
+                  r"Lt|Sen|Rep|Gov|St|Jr|Sr|cf|ca|Stat|Cong|Rec|Doc|Pub|Papers)|\b[A-Z]|\d)\.$")
+
+def clauses(line):
+    """The line split at "; " and at ". " where the period ends a sentence, not an abbreviation or an initial."""
+    out = []
+    for piece in re.split(r"(?<=[.;])\s+", line):
+        if out and ABBR.search(out[-1]):
+            out[-1] += " " + piece
+        else:
+            out.append(piece)
+    return out
 
 def main(paths):
     n = 0
     for p in paths:
         for i, line in enumerate(open(p, encoding='utf-8'), 1):
-            if LEAVE.search(line) and not GROUND.search(line):
-                n += 1
-                print(f"{p}:{i}: {line.strip()[:300]}")
+            for clause in clauses(line.strip()):
+                if LEAVE.search(clause) and not GROUND.search(clause):
+                    n += 1
+                    print(f"{p}:{i}: {clause[:300]}")
     print(f"{n} leave-out lines with no ground R0 allows", file=sys.stderr)
 
 if __name__ == '__main__':

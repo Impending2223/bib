@@ -1160,3 +1160,30 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Now: a report the Center forwards is an act of the body that made it, and an entry, whether or not the volume prints it. Where it has no date of its own it is dated by the forwarding: "By" the Center's day, with "Check: the day". The Center's line names it and points to it. The report's text, where unprinted, stays behind "To check:" in its own entry.
 - Applies to: the Center's documents from January 1960 on (the undated forwarded reports already told only in the Center's lines go to a Sonnet reader, then an Opus audit) and the August audit now running.
 - To overrule: undated forwarded reports go back into the Center's line.
+
+## 130. Every person named is tagged; everyone tagged gets a name entry (Dec. 3, 2026; the owner's words)
+
+- The owner, Dec. 3, 2026, evening: "Claude, I like your take on name tags better. Can't we just give everyone with a name tag a name entry?" (The session had told two audits to tag persons with no name entry, then withdrawn it because the reader's brief tagged only persons with one.)
+- Now: an entry tags `name:<key>` every person it names or whose act it records, whether or not he has a name entry yet. A person with no entry gets a row in the register, `sources/people.yaml`, the fourth source of name entries (`notes/guide/names.md`); the register's row makes his entry, and the "Names:" line names him like anyone else.
+- A title that stands for a person ("the President", "the Secretary", "the Pope", "the Shah", "the Legal Adviser") names that person: the entry records that person's act or names him, so the tag goes on, and the "Names:" line gives the surname (default taken Dec. 3, 2026, on the name-tags sweep's question; the rule's own words, "every person a calendar entry names, or whose act it records"). Where the record does not say who held the office, the tag waits on a "Check: who" rather than a guess.
+- Who writes the rows: the reader or auditor who tags the person, at the end of `sources/people.yaml` (the one file of `sources/` an agent may edit), since `patch-check` refuses a tag no source holds; each lists in its note the rows it added. The key is the name in its own order as the record writes it, lowercased with hyphens ("Jan Kotlicki", `jan-kotlicki`; `check` holds the form). The session checks the rows at the merge.
+- The entries already merged: a sweep gives the persons their lines name but their tags leave out a tag and, where needed, a row. Default taken: the tags taken off under the old rule tonight (the editorial notes 1 audit) go back first; then a script lists every merged entry's untagged persons that it can find (FRUS's lists of persons for the documents an entry cites; the names in "Names:" lines that fit no entry), for a Sonnet reader to confirm and an Opus audit.
+- Applies to: `notes/briefs/reader.md` (the tags line), every brief from now on, the agents at work tonight.
+- To overrule: keep tags to persons with a name entry.
+
+
+## 131. Who a line names without naming a person in it (Dec. 3, 2026; a default)
+
+The question (the name-tags sweep 4 audit): ruling 130 tags every person a line names or whose act it records. Three kinds of name in a line are not plainly that.
+- An author named as the source of an account ("Risen gives", "by Perlstein's account"): no tag. The line records the event, not the writing of the book; the author goes in the note's bibliography as a card. The same reading as R21's on justices. An author whose own act the line records (a reporter's question at a press conference, a dispatch that was itself the event) is tagged like anyone else.
+- An eponym ("the Dillon Round", "the Warren Court", "the Monroe Doctrine"): no tag, unless the line also records that person's act.
+- A class of persons the record does not list ("the exiled kings", "the German princes", "the pretenders"): no tags; a "Check: who" on the entry, so that a reader with the record can name them.
+- Where it applies: every name-tag reader and auditor, and the entries of the sweep (patches name-tags 1 to 5).
+- To overrule: say which of the three should be tagged.
+
+## 132. The Operations Coordinating Board's country reviews: which thread (Dec. 3, 2026; a default)
+
+The question (the audit of FRUS patch 10-7): the Board's review of U.S. policy toward Australia and New Zealand (FRUS 1958–60, XVI, doc. 66 and its notes: the reports of Mar. 2, the Embassy's despatch of Sept. 9, the working group and the Board Assistants, Steeves to Hare on Oct. 24, the Board's decision of Oct. 26, the paper of Nov. 2) has no thread of its own, and none for Australia and New Zealand exists.
+- Default taken: the seven entries go on `transition-and-staff-nsc`, the thread that holds the Board's and the Council's other business, as the reader put them. No new thread is made.
+- Where it applies: those seven entries, and any later entry on an Operations Coordinating Board country review whose country has no thread.
+- To overrule: name a thread (one for Australia and New Zealand, or one for the Board's policy reviews), and the entries are moved by `./bib` with their ids kept.
