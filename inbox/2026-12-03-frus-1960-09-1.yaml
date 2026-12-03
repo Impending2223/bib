@@ -35,19 +35,6 @@ ops:
       time_zone: America/New_York
 - add:
     entry:
-      id: cal.1960-09-07.vietnam
-      when: Sept. 7
-      date: '1960-09-07'
-      place: washington
-      thread: vietnam
-      c: Preliminary discussions in the Pentagon, 9 a.m., with the CINCPAC and MAAG Vietnam representatives the Joint Chiefs asked for, before the special meeting of the collateral activities coordinating group on Sept. 14. The record gives only the arrangement.
-      n: '[FRUS 1958–60, I, doc. 189](https://history.state.gov/historicaldocuments/frus1958-60v01/d189) (the arrangement, telegram JCS 982211, Sept. 1: to begin at 0900, Pentagon, room 2E972). Made public: FRUS 1958–60, I (1986). See [[cal.1960-09-01.vietnam-2]]. Check: that the discussions were held.'
-      tags:
-      - ok:fields-time
-      time: 1960-09-07T13:00Z
-      time_zone: America/New_York
-- add:
-    entry:
       id: cal.1960-09-14.vietnam
       when: Sept. 14
       date: '1960-09-14'
@@ -136,6 +123,7 @@ ops:
       tags:
       - name:dowling-walter-c
       - name:brandt-willy
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-09-01.berlin-and-vienna-2
@@ -662,6 +650,9 @@ ops:
       - name:goodpaster-andrew-j
       - name:khrushchev-nikita-s
       - name:herter-christian-a
+      time: 1960-09-03T02:00Z
+      time_approx: true
+      time_zone: America/New_York
 - add:
     entry:
       id: cal.1960-09-03.soviet-union-un
@@ -705,7 +696,7 @@ ops:
       time_zone: America/New_York
 - add:
     entry:
-      id: cal.1960-09-07.trade
+      id: cal.1960-09-07.trade-2
       when: Sept. 7
       date: '1960-09-07'
       place: geneva
@@ -722,7 +713,7 @@ ops:
       place: geneva
       thread: trade
       c: The GATT Council meets, Sept. 19–23. Wyndham White is to make a statement on the OECD's functions in trade.
-      n: '[FRUS 1958–60, IV, doc. 131](https://history.state.gov/historicaldocuments/frus1958-60v04/d131) (the Council meeting set for Sept. 19–23; n.2: Wyndham White''s intended statement). Made public: FRUS 1958–60, IV (1992). See [[cal.1960-09-07.trade]]. Names: Wyndham White. Names: Wyndham White. Check: that the Council met and what he said.'
+      n: '[FRUS 1958–60, IV, doc. 131](https://history.state.gov/historicaldocuments/frus1958-60v04/d131) (the Council meeting set for Sept. 19–23; n.2: Wyndham White''s intended statement). Made public: FRUS 1958–60, IV (1992). See [[cal.1960-09-07.trade-2]]. Names: Wyndham White. Names: Wyndham White. Check: that the Council met and what he said.'
       tags:
       - name:wyndham-white-eric
 - add:
@@ -736,43 +727,6 @@ ops:
       n: '[FRUS 1958–60, IV, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v04/d132) (editorial note; CFEP Files, FRC 62 A 624). Made public: FRUS 1958–60, IV (1992). Names: Galbreath. Names: Galbreath.'
       tags:
       - name:galbreath-c-edward
-- add:
-    entry:
-      id: cal.1960-09-07.transition-and-staff-nsc
-      when: Sept. 7
-      date: '1960-09-07'
-      place: washington
-      thread: transition-and-staff-nsc
-      also:
-      - defense
-      - trade
-      - congo
-      c: NSC, 458th meeting. Items include the Civilian Readiness Base and the CFEP paper on trade competition; the Congo is taken up the same day.
-      n: '[FRUS 1958–60, III, doc. 119](https://history.state.gov/historicaldocuments/frus1958-60v03/d119) (editorial note; memorandum of discussion by Johnson, Sept. 12; Whitman File, NSC Records); [FRUS 1958–60, IV, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v04/d132) (editorial note). Made public: FRUS 1958–60, III (1996). See [[cal.1960-09-07.congo]]; [[cal.1960-06-30.trade]]. Check: the other items, and who presided.'
-- add:
-    entry:
-      id: cal.1960-09-07.defense
-      when: Sept. 7
-      date: '1960-09-07'
-      place: washington
-      thread: defense
-      part_of: cal.1960-09-07.transition-and-staff-nsc
-      c: The NSC takes up an item, "Civilian Readiness Base," given chiefly to fallout shelters and stockpiling. The editorial note gives no more.
-      n: '[FRUS 1958–60, III, doc. 119](https://history.state.gov/historicaldocuments/frus1958-60v03/d119) (editorial note; memorandum of discussion by Johnson, Sept. 12; Whitman File, NSC Records; FRUS 1958–60, III, supplement). Made public: FRUS 1958–60, III (1996). See [[cal.1960-09-07.transition-and-staff-nsc]].'
-- add:
-    entry:
-      id: cal.1960-09-07.trade-2
-      when: Sept. 7
-      date: '1960-09-07'
-      place: washington
-      thread: trade
-      part_of: cal.1960-09-07.transition-and-staff-nsc
-      c: 'The NSC considers CFEP 592/1 on trade competition. Hoegh, OCDM Director, presents the paper. Herter: OCDM''s guidelines are very good and the cases were examined with extraordinary good sense. Mueller, Commerce Secretary: he agrees completely, and a few Section 8 cases should have been brought as escape-clause actions. The Council concurs generally in the OCDM guidelines.'
-      n: '[FRUS 1958–60, IV, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v04/d132) (editorial note, quoting the memorandum of discussion, Sept. 12). Made public: FRUS 1958–60, IV (1992). See [[cal.1960-09-07.transition-and-staff-nsc]]; [[cal.1960-06-30.trade]]. Names: Hoegh, Herter, Mueller. Names: Hoegh, Herter, Mueller.'
-      tags:
-      - name:hoegh-leo-a
-      - name:herter-christian-a
-      - name:mueller-frederick-h
 - add:
     entry:
       id: cal.1960-09-07.trade-3
@@ -833,7 +787,7 @@ ops:
       - name:tshombe-moise
 - add:
     entry:
-      id: cal.1960-09-02.congo
+      id: cal.1960-09-02.congo-2
       when: Sept. 2
       date: '1960-09-02'
       place: washington
@@ -854,7 +808,7 @@ ops:
       place: washington
       thread: congo
       c: 'The Department to the UN Mission, on the Secretary General''s aims. They parallel the U.S.: keep the UN in the Congo over Lumumba''s objection; settle Katanga peacefully; bring the Force Publique under control; give the UN progressive control of airports and ports; minimize Soviet influence. With the African states'' conference urging cooperation with the UN, a demand for UN withdrawal is no longer expected to be the first test; the problems are the Force Publique, Soviet penetration and the loss of Katanga to Lumumba. The Department asks what immediate steps he will take on the Force Publique; urges a greater show of strength, short of disarming; wants reorganization and retraining by the UN in time, and asks about Kettani to head it. Soviet aircraft now at Lumumba''s disposal make UN control of airports, Katanga''s above all, urgent, and UN denial of landings there to Lumumba''s forces. Bunche may have read the mandate too narrowly in saying the UN would not intervene in fighting between Lumumba''s and Tshombe''s forces.'
-      n: '[FRUS 1958–60, XIV, doc. 197](https://history.state.gov/historicaldocuments/frus1958-60v14/d197) (telegram 317, Sept. 3, 4:19 p.m.; Secret; drafted by Buffum and Ferguson; repeated to Brussels, Léopoldville, Moscow, Paris, London). Made public: FRUS 1958–60, XIV (1992). See [[cal.1960-08-22.congo-2]]; [[cal.1960-08-25.congo-5]]; [[cal.1960-09-01.congo-4]]; [[cal.1960-09-02.congo]]. Names: Herter, Hammarskjöld, Lumumba, Bunche, Tshombe. Names: Herter, Hammarskjöld, Lumumba, Bunche, Tshombe.'
+      n: '[FRUS 1958–60, XIV, doc. 197](https://history.state.gov/historicaldocuments/frus1958-60v14/d197) (telegram 317, Sept. 3, 4:19 p.m.; Secret; drafted by Buffum and Ferguson; repeated to Brussels, Léopoldville, Moscow, Paris, London). Made public: FRUS 1958–60, XIV (1992). See [[cal.1960-08-22.congo-2]]; [[cal.1960-08-25.congo-5]]; [[cal.1960-09-01.congo-4]]; [[cal.1960-09-02.congo-2]]. Names: Herter, Hammarskjöld, Lumumba, Bunche, Tshombe. Names: Herter, Hammarskjöld, Lumumba, Bunche, Tshombe.'
       tags:
       - name:herter-christian-a
       - name:hammarskjold-dag
@@ -900,7 +854,7 @@ ops:
       time_zone: Asia/Bangkok
 - add:
     entry:
-      id: cal.1960-09-12.latin-america-2
+      id: cal.1960-09-12.latin-america-6
       when: Sept. 12
       date: '1960-09-12'
       place: washington
@@ -922,6 +876,9 @@ ops:
       n: '[FRUS 1958–60, VI, doc. 581](https://history.state.gov/historicaldocuments/frus1958-60v06/d581) (editorial note; telegram 1247 from Havana, Sept. 14; Central Files, 320/9–1460). Made public: FRUS 1958–60, VI (1991). Names: Castro. Names: Castro.'
       tags:
       - name:castro-fidel
+      time: 1960-09-14T00:00Z
+      time_approx: true
+      time_zone: America/Havana
 - add:
     entry:
       id: cal.1960-09-14.cuba-2
@@ -1026,6 +983,18 @@ ops:
       - name:wyndham-white-eric
       at: before 1960-07-11
 - primary:
+    id: cal.1960-09-07.transition-and-staff-nsc
+    text: '[FRUS 1958–60, III, doc. 119](https://history.state.gov/historicaldocuments/frus1958-60v03/d119) (editorial note; memorandum of discussion by Johnson, Sept. 12; Whitman File, NSC Records)'
+- primary:
+    id: cal.1960-09-07.defense
+    text: '[FRUS 1958–60, III, doc. 119](https://history.state.gov/historicaldocuments/frus1958-60v03/d119) (editorial note: the item "Civilian Readiness Base," given chiefly to fallout shelters and stockpiling)'
+- primary:
+    id: cal.1960-09-07.trade
+    text: '[FRUS 1958–60, IV, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v04/d132) (editorial note, quoting the memorandum of discussion, Sept. 12: CFEP 592/1 on trade competition; Hoegh''s presentation; Herter and Mueller; the NSC concurring generally in the OCDM guidelines)'
+- primary:
+    id: cal.1960-09-07.vietnam
+    text: '[FRUS 1958–60, I, doc. 189](https://history.state.gov/historicaldocuments/frus1958-60v01/d189) (the arrangement for preliminary discussions at 9 a.m. Sept. 7 in the Pentagon, telegram JCS 982211, Sept. 1)'
+- primary:
     id: cal.1960-09-08.latin-america
     text: '[FRUS 1958–60, VI, doc. 580](https://history.state.gov/historicaldocuments/frus1958-60v06/d580) (editorial note: Public Law 735, approved Sept. 8; none of the money for any Latin American country under OAS economic or diplomatic sanctions; text in *American Foreign Policy: Current Documents, 1960*, 290–92); [FRUS 1958–60, V, microfiche supp., doc. CH–40](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ch_d40) n.2 (H. Doc. 105: $500 million for the Inter-American Fund for Social Progress, $100 million for rebuilding southern Chile)'
 - add-words:
@@ -1063,7 +1032,7 @@ ops:
     text: '[FRUS 1958–60, IV, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v04/d132) (editorial note: on the OECD Herter spoke briefly and hoped the next administration could submit an OECD convention to Congress; [[w.department-of-state-bulletin]], Sept. 26, 1960, 467–73)'
 - add-words:
     id: cal.1960-09-08.europe-and-the-alliance
-    after: '"ludicrous in the extreme."'
+    after: He calls Khrushchev's proposal of a summit of the leaders of eighty and more nations at the General Assembly "ludicrous in the extreme."
     words: On the OECD he hopes the next administration can submit an OECD convention to Congress.
     text: '[FRUS 1958–60, IV, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v04/d132) (editorial note)'
 - primary:
