@@ -769,3 +769,4 @@ CC Mar. 1961 merged (2f8c4c71). The CC Apr. 1961 reader (Sonnet) is running from
 ## Dec. 3, 6:46 a.m. Pacific: paused
 
 Stopped for the weekday pause, work committed as WIP: the after-merges-3 Opus audit (mid-work; its note and patch edits so far are in the tree) and the CC Apr. 1961 Sonnet reader (near its start). Resume both after 5:04 p.m. from their briefs, each told to carry on from its files.
+- QUEUED Dec 3 8:51 AM (the owner): "Give Australia and New Zealand a thread!"
