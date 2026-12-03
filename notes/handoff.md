@@ -736,3 +736,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (5:05 p.m. PT): pause over; resuming from the list.
 - Wed. Dec. 2 (5:10 p.m. PT): resumed: FRUS May list 5 audit (resumed agent), May readers 6–8, the Center's July 1960 reader.
 - Dec. 2, 5:30 p.m.: FRUS May 1960 lists 5 and 4 audited and merged (56 and 31 flags settled; 0 conflicts; check 0 errors). Next: the follows op u2-11 after u2-7; audits of list 7 and waiting items 3.
+- Dec. 2, about 6 p.m.: follows u2-11 after u2-7 merged. Running: Opus audits of FRUS May lists 6 and 7, waiting items 3, the Center's July 1960; Sonnet reader of May list 8; Sonnet readers of FRUS June 1960 lists 1–6 (survey re-run: June has 152 a/b documents; lists of 22–26). Next: audit list 8 when its reader reports; merge May 6–8 in order (6's follows needs 7 merged first); the Center's August after July's audit.
