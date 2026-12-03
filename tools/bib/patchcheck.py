@@ -47,7 +47,10 @@ STYLE
 13. The calendar's `name:` tags as the dry run leaves it, held to check's lives rule (lives.problems): each the key
     of a person the series holds (lives.everyone, FRUS's persons among them, and the forms joined in another's
     entry, frus-alias). A tag the patch adds, and a tag the tree has that a patch changing or dropping a name entry
-    leaves unheld; a tag the tree already left unheld is not the patch's. The lives cache is cleared before each
+    leaves unheld; a tag the tree already left unheld is not the patch's. And the register row each tag the patch
+    adds rests on, held to check's register rule (lives.register_problems) [register]: a reader adds the row before
+    the tag (ruling 130), and a row that is a form of another source's person fails check, not the patch (Dec. 3,
+    2026: 47 such errors reached the full check from the name-tag sweep). The lives cache is cleared before each
     build (the series has changed under it); who the series held before is built only for a patch with an op
     outside the calendar.
 14. A person `c` names without his `name:` tag, on each calendar entry the patch adds or edits, as the dry run leaves
@@ -460,8 +463,13 @@ def name_tag_errors(series, lst, before, kbefore=None):
         return []
     kb = keys if kbefore is None else kbefore
     bad = {(i, t) for i, t in after if t[5:] not in keys} - {(i, t) for i, t in before if t[5:] not in kb}
-    return [f"{i}: tag {t} names no person (a name entry's key, or leave the person in c untagged) [name-tag]"
-            for i, t in sorted(bad)]
+    out = [f"{i}: tag {t} names no person (a name entry's key, or leave the person in c untagged) [name-tag]"
+           for i, t in sorted(bad)]
+    from . import lives
+    added = {t[5:] for i, t in after - before}       # a register row a tag the patch adds rests on (Dec. 3, 2026)
+    out += [f"sources/people.yaml: {m} [register]" for w, m in lives.register_problems(series)
+            if str(m).split(":", 1)[0] in added]
+    return out
 
 
 def cal_ids(ops, lst, kinds=("add", "edit")):
