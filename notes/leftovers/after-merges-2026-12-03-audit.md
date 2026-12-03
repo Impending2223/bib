@@ -2,7 +2,9 @@
 
 The patch is `inbox/2026-12-03-after-merges.yaml`, corrected in place. It now holds 91 ops: 4 adds, 63 edits, 10 `follows`, 4 `tag`, 2 `add-words`, 3 `names`, 2 `check`, 2 `primary`, 1 `cite`. The reader's patch held 4 adds, 59 edits and 18 other ops. `./bib patch-check` shows 0 errors. Its warnings are "sets only n" on the See edits, "one event?" and "duplicate?" on same-day entries of one thread (each a different act, below), and "sets only src" on `cal.1960-09-10.laos` (the rebuilt claim map; its hash matches the line as it stands).
 
-Every edit's base was checked against the rev the entry has now. All match.
+Every edit's base was checked against the rev the entry has now, twice, the second time after the 09-11 merge began. All match.
+
+`./bib check` ends with 26 errors, none from this patch or its rows and joins. 25 are unresolved merge conflicts on Sept. 29 entries, from the 09-11 merge under way. One is the register row `jack-c-miklos`, another agent's row: it is a form of `miklos-jack-c`, whom another source holds, so the row should go. The register rows and joins written for this patch raise no error.
 
 ## What I read
 
