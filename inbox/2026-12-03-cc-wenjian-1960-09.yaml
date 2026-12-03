@@ -21,6 +21,16 @@ ops:
     name: Yunxiao
     zone: Asia/Shanghai
     in: prc
+- place-key:
+    key: shashi
+    name: Shashi
+    zone: Asia/Shanghai
+    in: prc
+- place-key:
+    key: nanbu
+    name: Nanbu
+    zone: Asia/Shanghai
+    in: prc
 - add:
     entry:
       id: cal.1960-05-07.china-economy-7
@@ -1146,7 +1156,7 @@ ops:
       when: Sept. 8
       date: '1960-09-08'
       thread: china-economy
-      c: 'The State Economic Commission''s Party group 国家经委党组 reports to the Center and Mao on the movement for technical innovation and technical revolution on the fronts of industry and transport 《关于当前工业交通战线上技术革新、技术革命运动情况的报告》. It ran in two stages: to April the ''four-izations'' 四化 (mechanized, semi-mechanized, automatic, semi-automatic); from May the spread of new techniques, ultrasonics, gasification of coal, pipeline reaction. Mechanization in industry rose from about 30 to about 50 percent by the end of June. Of 90 major projects sampled, 75 spread in some degree; gasification saves about 20 percent of coal, oil-water blending 10 to 20 percent of oil. Many projects are not proved, drop out of use or sit idle. The report proposes picking five or six of the most important for pushing: the rice transplanting machine, the electric rock drill with a new mining method, high-wind high-temperature refined-charge iron making, sliding-chute loading, precision casting. The 203 techniques the April meeting of industrial secretaries fixed to spread are to be sorted into three kinds. Measures: work divided by level and by project, models made, special spread teams, materials found, next year''s plan to carry the spreading. No more workers are to be added in the next two or three years.'
+      c: 'The State Economic Commission''s Party group 国家经委党组 reports to the Center and Mao on technical innovation and technical revolution in industry and transport. To April the movement turned on mechanization and automation, from May on new techniques: ultrasonics, coal gasification, pipeline reaction. Mechanization in industry rose from about 30 percent at the end of 1959 to about 50 by the end of June; first-half labor productivity rose 81.6 percent. Of 90 major projects sampled, 75 have spread. Five or six are to be pushed: the rice transplanter, the electric rock drill, high-wind refined-charge iron making, sliding-chute loading, precision casting. Industry''s leap in the next two or three years is to come from technique, not more workers; next year''s plan is to carry the spreading.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 83–90 (the State Economic Commission Party group''s report of Sept. 8, 1960, printed with the Center''s forwarding of Sept. 19; printed from the Central Archives'' holdings). Made public: 2013. Names: Mao Zedong.'
       tags:
       - polity:prc
@@ -1158,7 +1168,7 @@ ops:
       when: Sept. 19
       date: '1960-09-19'
       thread: china-economy
-      c: The Center 中共中央 forwards the State Economic Commission Party group's report on technical innovation and technical revolution in industry and transport 《中共中央批转国家经委党组关于当前工业交通战线上技术革新、技术革命运动情况的报告》 to the committees of provinces, cities and regions, the central ministries and Party groups, with a line to middle-sized cities and large enterprises. The movement since the fourth quarter of last year is right and has done much; it is to go on, a stage at a time, to break through at the sharp points of national defense, raise technique and raise labor productivity. The Party group's tasks and measures are workable. The committees are to take firm charge of it, as a guarantee for the output-and-economy drive centered on grain and steel, and to check it lately and send the Center a short report.
+      c: The Center 中共中央 forwards the State Economic Commission Party group's report on technical innovation and technical revolution in industry and transport to the committees and the central ministries, down to the committees of middle-sized cities and large enterprises, to be carried out. The movement since the fourth quarter of 1959 is right and has done much; it is to go on stage by stage, to break through at the sharp points of national defense and raise labor productivity, as a guarantee of the output-and-economy drive centered on grain and steel. The committees are to lead it closely, check it soon and send the Center a short report.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 82–83 (《中共中央批转国家经委党组关于当前工业交通战线上技术革新、技术革命运动情况的报告》, Sept. 19, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-08.china-economy]].'
       tags:
       - polity:prc
@@ -1169,30 +1179,49 @@ ops:
       when: By Sept. 8
       date: '1960-09-08'
       thread: china-economy
-      c: In eleven provinces and regions, Hebei, Inner Mongolia, Shanxi, Liaoning, Jilin, Shandong, Hunan, Hubei, Sichuan, Shaanxi and Fujian, in the first half of the year 2.58 million workers moved from hand to mechanized or semi-mechanized work and 240,000 to automatic or semi-automatic production; about 1.37 million workers' labor was saved, 12 percent of all workers at the end of June, 220,000 of them moved out of the original enterprises, 16 percent of those saved. Some enterprises put those saved into non-productive work.
+      c: In eleven provinces and regions, Hebei, Inner Mongolia, Shanxi, Liaoning, Jilin, Shandong, Hunan, Hubei, Sichuan, Shaanxi and Fujian, in the first half of the year 2.58 million workers moved from hand work to mechanized or semi-mechanized work and 240,000 from hand or mechanized work to automatic or semi-automatic production; about 1.37 million workers' labor was saved, 12 percent of all workers at the end of June, 220,000 of them moved out of the original enterprises, 16 percent of those saved. Some enterprises put those saved into non-productive work.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 83–84 (the State Economic Commission Party group''s report of Sept. 8, 1960, printed with the Center''s forwarding of Sept. 19; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-08.china-economy]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+      place:
+      - hebei
+      - inner-mongolia
+      - shanxi
+      - liaoning
+      - jilin
+      - shandong
+      - hunan
+      - hubei
+      - sichuan
+      - shaanxi
+      - fujian
 - add:
     entry:
       id: cal.1960-09-08.china-economy-3
       when: By Sept. 8
       date: '1960-09-08'
       thread: china-economy
-      place: shanghai
+      place:
+      - shanghai
+      - tianjin
       c: Shanghai and Tianjin trial-make 20,288 new products in the first half of the year, among them a 200,000-kilowatt water-cooled steam turbine generator, a 60-ton-an-hour oil-fired boiler, and the main machine of a blooming mill with rolls 1,150 mm across.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 84–85 (the State Economic Commission Party group''s report of Sept. 8, 1960, printed with the Center''s forwarding of Sept. 19; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-08.china-economy]]. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
+- add-words:
+    id: cal.1960-04-24.china-leadership-14
+    after: new techniques
+    words: ', 203 of them fixed to be spread'
+    item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 87 (the State Economic Commission Party group''s report of Sept. 8, 1960; printed from the Central Archives'' holdings)'
 - add:
     entry:
       id: cal.1960-08-27.china-economy-2
       when: Aug. 27
       date: '1960-08-27'
       thread: china-economy
-      c: 'The People''s Bank Party group 中国人民银行党组 reports to the Center on strictly carrying out the cash-control system. Money in circulation at the end of July was over 900 million yuan above a year before, in the main normal; state enterprises and organs keep cash far over the ceilings, and many pay out bank cash or sales receipts to buyers instead of banking it. Four measures: the ceilings to be reckoned again, tight rather than loose, by the banks under the Party committees and approved by the people''s committees; sales receipts of state enterprises to be banked at once; buyers sent out to carry little cash beyond fares, the money to go by bank remittance, not post, into a special account where the buying is done, not into inns and hotels, which are to report buyers with large sums, the local bank tracing and freezing it; the communes'' accounting units and commune enterprises under strict cash control, ceilings fixed with the bank branches and approved by the county people''s committee, dealings within a commune and with state enterprises by transfer, not cash.'
+      c: 'The People''s Bank Party group 中国人民银行党组 reports to the Center on strictly carrying out the cash-control system. Money in circulation at the end of July is over 900 million yuan above the end of 1959, in the main normal, but state enterprises and organs hold cash far over their ceilings, and many send buyers with large sums of cash to snap up goods. Four measures: ceilings fixed again, tight rather than loose; sales cash banked at once; buyers'' money sent by bank remittance into a special local account; inns and hotels to report buyers carrying large sums; strict cash control for the communes'' accounting units and enterprises, their dealings by bank transfer.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 92–94 (the People''s Bank Party group''s report of Aug. 27, 1960, printed with the Center''s forwarding of Sept. 22; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
@@ -1203,7 +1232,7 @@ ops:
       when: Sept. 22
       date: '1960-09-22'
       thread: china-economy
-      c: 'The Center 中共中央 approves and forwards the People''s Bank Party group''s 中国人民银行党组 report on strictly carrying out the cash-control system 《中共中央批转中国人民银行党组关于严格实行现金管理制度的报告》, to the committees, the State Council''s ministries and commissions'' Party groups and the Military Commission''s General Rear Services Department. The system had slackened: state enterprises, communes, organs and bodies keep too much cash and unit after unit sends buyers with large sums to snap up goods. The four measures in the report are to be carried out at once and read to cadres, with notice that breaking them brings Party discipline; after that, those who keep cash over the ceiling are to be disciplined, the cash of buyers found carrying too much frozen, and the sending organs and persons disciplined.'
+      c: 'The Center 中共中央 agrees with the People''s Bank Party group''s 中国人民银行党组 report on strictly carrying out the cash-control system and forwards it to the committees, the State Council''s ministries'' Party groups and the Military Commission''s General Rear Services Department. The system has slackened: state enterprises, communes, organs and bodies keep too much cash, and many send buyers with large sums to snap up goods. The four measures are to be carried out at once and read to cadres, with notice that breaking them brings discipline; after that, units keeping cash over the ceiling are to be disciplined, and buyers'' excess cash frozen and those who sent them disciplined.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 91–92 (《中共中央批转中国人民银行党组关于严格实行现金管理制度的报告》, Sept. 22, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-27.china-economy-2]].'
       tags:
       - polity:prc
@@ -1219,7 +1248,13 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
-      - ok:fields-place
+      place:
+      - heilongjiang
+      - hubei
+      - gansu
+      - jiangxi
+      - shanxi
+      - tianjin
 - add:
     entry:
       id: cal.1960-08-27.china-economy-4
@@ -1227,7 +1262,7 @@ ops:
       date: '1960-08-27'
       thread: china-economy
       place: lanzhou
-      c: At Lanzhou 兰州, Gansu, twenty state enterprises and organs hold cash at the end of June 1.3 times their ceilings, 92.4 percent more than a year before.
+      c: At Lanzhou 兰州, Gansu, twenty state enterprises and organs hold cash at the end of June 1.3 times over their ceilings, 92.4 percent more than a year before.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 92 (the People''s Bank Party group''s report of Aug. 27, 1960, printed with the Center''s forwarding of Sept. 22; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-27.china-economy-2]]. Check: the day.'
       tags:
       - polity:prc
@@ -1267,14 +1302,16 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
-      - ok:fields-place
+      place:
+      - shashi
+      - wuhan
 - add:
     entry:
       id: cal.1960-09-17.china-united-front
       when: Sept. 17
       date: '1960-09-17'
       thread: china-united-front
-      c: 'The Central United Front Work Department 中央统战部 reports to the Center its opinion on the part of private-sector staff of enterprises and non-Party personages of state organs in the ''three antis'' 三反: the movement is in trial in some cities and general in others. The five points are as the Center''s forwarding sets down. It asks the Center to approve and send them down.'
+      c: 'The Central United Front Work Department 中央统战部 sends the Center its opinion, from its August forum, on the ''three antis'' 三反 for private-sector staff of enterprises and non-Party personages in state organs: they take part with their own units'' workers; co-op groups and individual traders do not hold it, offenders dealt with under the market rules; the consultative conferences, democratic parties, federations of industry and commerce and religious bodies do not hold it; upper-level personages only hear the reports, grave offenders criticized only with the approval of the committees'' United Front departments, national figures the Center''s; no heavier punishment for being private staff; property hidden at the joint-ownership high tide and now declared or exposed not reckoned again.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 95–97 (the United Front Work Department''s opinion of Sept. 17, 1960, printed with the Center''s forwarding of Sept. 23; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
@@ -1285,7 +1322,7 @@ ops:
       when: Sept. 23
       date: '1960-09-23'
       thread: china-united-front
-      c: 'The Center 中共中央 agrees with the Central United Front Work Department''s 中央统战部 opinion on the part to be taken in the ''three antis'' 三反 by private-sector staff in enterprises and non-Party personages in state organs 《中共中央批转中央统战部关于企业私方人员和国家机关党外人士参加“三反”运动几个问题的意见》, and tells the committees and the Party groups of the central departments to carry it out. The opinion: private-sector staff of state, joint and cooperative enterprises take part with the workers of their own unit; co-op groups and individual traders do not, and offenders among them are dealt with under the market rules; the political consultative conferences, the democratic parties, the federations of industry and commerce and the religious bodies do not hold it, their Party and League members being handled by the United Front departments; upper-level private personages are only told the reports, not fought, save those with grave and hated offenses, who go up through the Party committee''s united front department; hidden property declared in this movement is not pursued, only taught about.'
+      c: The Center 中共中央 agrees with the Central United Front Work Department's 中央统战部 opinion on private-sector staff of enterprises and non-Party personages in state organs in the 'three antis' 三反, and tells the central bureaus, the committees and the central departments' Party groups to carry it out.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 95–97 (《中共中央批转中央统战部关于企业私方人员和国家机关党外人士参加“三反”运动几个问题的意见》, Sept. 23, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-17.china-united-front]].'
       tags:
       - polity:prc
@@ -1323,6 +1360,7 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      place: nanbu
 - add:
     entry:
       id: cal.1960-09-11.china-economy
@@ -1334,6 +1372,7 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      place: heilongjiang
 - add:
     entry:
       id: cal.1960-09-11.china-economy-2
@@ -1355,7 +1394,7 @@ ops:
       also:
       - china-organization
       c: The Center's Secretariat 中央书记处, at a recent meeting, directs that the pay of Party responsible cadres in state organs above grade 17 be cut, to narrow the gap between high and low pay and bring the leaders closer to the masses.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 125 (the State Planning Commission and Labor Ministry Party groups'' report of Sept. 11, 1960, printed with the Center''s forwarding of Sept. 26; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-11.china-leadership-10]]. Check: the day.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 125 (the State Planning Commission and Labor Ministry Party groups'' report of Sept. 11, 1960, printed with the Center''s forwarding of Sept. 26; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-11.china-leadership-10]]. Check: the day, and whether the meeting is the Secretariat''s of Sept. 4, [[cal.1960-09-04.china-leadership]].'
       tags:
       - polity:prc
       - vis:only:prc
@@ -1365,7 +1404,7 @@ ops:
       when: Sept. 21
       date: '1960-09-21'
       thread: china-economy
-      c: 'The Finance Ministry''s Party group 财政部党组 reports to the Center on the state budget for January to August and on carrying out the Center''s directive on more output and economy in finance 《关于一至八月份国家预算执行情况和在财政工作中贯彻执行中央增产节约指示的报告》. Revenue 45.0 billion yuan, 57.6 percent of the adjusted year''s 78.1 billion and 38.3 percent over last year; spending 43.8 billion, 56 percent of 78.1 billion, 45.8 percent over; surplus 1.22 billion. Revenue rose less than industry, up 79.6 percent. Local budgets spent 2.7 billion more than they took in. Revenue fell in July to 5.3 billion, 17.3 percent below June, and in August by a further 4.3 percent. Local building outlay planned out of extra shares and self-raised funds is 6.6 billion. Five proposals: collect what is due and keep the budget and extra-budget lines; hold spending, grain and steel first, building money following the cut plans; check public funds in organs and enterprises and cut group buying power; keep enterprise accounts and costs strict, no circulating funds used for building; check the 1.5 billion yuan given the communes, and prepare the autumn distribution.'
+      c: 'The Finance Ministry''s Party group 财政部党组 reports to the Center on the budget for January to August and on finance under the output-and-economy directive. Revenue 45.0 billion yuan, 57.6 percent of the adjusted year''s 78.1 billion and 38.3 percent over last year; spending 43.8 billion, 45.8 percent over; surplus 1.22 billion. Revenue rose less than industry, up 79.6 percent; local budgets spent 2.7 billion more than they took in; revenue fell 17.3 percent in July and a further 4.3 percent in August. Five proposals: collect what is due; hold spending, grain and steel first; cut group buying power; keep enterprise accounts strict; check the 1.5 billion yuan given the communes.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 128–133 (the Finance Ministry Party group''s report of Sept. 21, 1960, printed with the Center''s forwarding of Sept. 27; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
@@ -1376,7 +1415,7 @@ ops:
       when: Sept. 27
       date: '1960-09-27'
       thread: china-economy
-      c: 'The Center 中共中央 agrees with the Finance Ministry Party group''s report on the state budget for January to August 《中共中央批准财政部党组关于一至八月份国家预算执行情况和在财政工作中贯彻执行中央增产节约指示的报告》 and sends it to the committees and the State Council Party groups to be studied and carried out. Its points are weighty and its measures right. Local spending over income has not been turned: it shows a building front too long and too much non-productive building, a dangerous sign. Every committee is to take hold of finance at once and hold spending hard, which helps shorten the building front, cut staff, and press down group buying power; to let spending go unchecked and so add to the strain on market supply is a criminal act.'
+      c: 'The Center 中共中央 agrees with the Finance Ministry Party group''s report on the state budget for January to August and sends it to the committees and the State Council''s Party groups to be carried out. Local spending over income has not been turned: it shows a building front too long and too much non-productive building, a dangerous sign. Every committee is to take hold of finance at once and hold spending hard, to help shorten the building front, cut staff and press down group buying power; to let spending go unchecked and so add to the strain on market supply is a criminal act.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 127–128 (《中共中央批转财政部党组关于一至八月份国家预算执行情况和在财政工作中贯彻执行中央增产节约指示的报告》, Sept. 27, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-21.china-economy]].'
       tags:
       - polity:prc
@@ -1387,7 +1426,7 @@ ops:
       when: Sept. 19
       date: '1960-09-19'
       thread: china-economy
-      c: 'The Light Industry Ministry''s Party group 轻工业部党组 reports to the Secretariat on the tasks and measures of light industry in the fourth quarter 《关于轻工业系统第四季度工作任务和措施的报告》. Of 17 main products, all but sugar and alcohol ran 20 to 50 percent over last year in January to August, some doubled; but of the 17, five reached over 60 percent of the year''s plan, nine over 50, three under 40. Exports reached about 40 percent of plan. Paper: the plan is 3 million tons, 53.3 percent done in eight months. Sugar: first-half output was 43 percent of last year''s; 400,000 to 500,000 tons more are sought in the quarter. Tasks for the hundred days: raw materials first, exports first (paper, cans, sewing machines, leather shoes, ceramics, arts and crafts), paper and sugar, small commodities. The 111 building projects over the limit are cut to 47 firm and 22 carried on. Pay no heed to output value alone; open emulation; the leaders to take raw materials and production in hand themselves.'
+      c: 'The Light Industry Ministry''s Party group 轻工业部党组 reports to the Secretariat on light industry''s fourth-quarter tasks. In January to August all 17 main products but sugar and alcohol ran 20 to 50 percent over last year, some doubled; but only five reached 60 percent of the year''s plan, and exports about 40 percent. Paper is 53.3 percent of its 3-million-ton plan; first-half sugar 43 percent of last year''s, 400,000 to 500,000 tons more sought. In the hundred days: exports first, then paper, sugar and small commodities; raw materials gathered at the autumn harvest; the 111 building projects over the limit cut to 47 firm and 22 carried on.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 135–141 (the Light Industry Ministry Party group''s report of Sept. 19, 1960, printed with the Center''s forwarding of Sept. 27; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
@@ -1398,7 +1437,7 @@ ops:
       when: Sept. 27
       date: '1960-09-27'
       thread: china-economy
-      c: The Center 中共中央 agrees with the Light Industry Ministry Party group's report on the fourth quarter's work 《中共中央批转轻工业部党组关于轻工业系统第四季度工作任务和措施的报告》 and sends it to the committees. Food and clothing supply fall short of the buying power; making goods of daily use and, above all, raw materials for light industry is the key. The committees are to arrange the raw materials and materials of light industry, and the chief officers of light industry bureaus and plants are to put raw materials first. The quarter's output goes first to exports, then to small commodities, which are to be on the regular agenda with their plants kept steady. Quality is to be raised; the one-sided pursuit of output value is to be criticized.
+      c: The Center 中共中央 agrees with the Light Industry Ministry Party group's report on the fourth quarter's work and sends it to the committees. Food and clothing fall short of buying power; the key is raw materials for light industry, which the committees are to arrange and the chief officers of light industry bureaus and plants to put first. The quarter's output goes first to exports; small commodities are to be on the regular agenda, their plants kept steady. Quality is to be raised and the one-sided pursuit of output value criticized.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 134–135 (《中共中央批转轻工业部党组关于轻工业系统第四季度工作任务和措施的报告》, Sept. 27, 1960; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-19.china-economy-2]].'
       tags:
       - polity:prc
@@ -1445,7 +1484,7 @@ ops:
       date: '1960-09-16'
       thread: china-economy
       c: The Light Industry Ministry 轻工业部 holds a telephone conference of the heads of the provincial light industry departments and bureaus and gives a full layout of the fourth quarter's work.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 141 (the Light Industry Ministry Party group''s report of Sept. 19, 1960, printed with the Center''s forwarding of Sept. 27; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-19.china-economy-2]]. Check: the day, and whether the conference is that of Sept. 16 alone.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 141 (the Light Industry Ministry Party group''s report of Sept. 19, 1960, printed with the Center''s forwarding of Sept. 27; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-09-19.china-economy-2]].'
       tags:
       - polity:prc
       - vis:only:prc
@@ -1462,6 +1501,7 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      place: heilongjiang
 - cite:
     id: cal.1960-09-23.china-leadership-5
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 98–101 (《中共中央关于压缩食油销量和加强油脂收购的指示》, Sept. 23, 1960; printed from the Central Archives'' holdings)'
@@ -1470,7 +1510,7 @@ ops:
     base: 6032ee93
     kind: expand
     set:
-      c: 'The Center''s directive on cutting the sale of edible oil and strengthening its purchase 《中共中央关于压缩食油销量和加强油脂收购的指示》: after grave natural disasters and less peanut sown, oil output about 3.8 billion jin, over 20 percent below last year; over 400 million jin drawn from the working stocks in two years, which on Sept. 10 stood at 670 million jin, the lowest since unified purchase and sale; sales in town and country to be cut hard. The year''s sales are held to 1.95 billion jin, 380 million below last year, 280 million of it in the towns and 100 million in the country. The monthly ration a head falls from 10 liang to 7 in the centrally ruled cities and provincial seats, from 7 to 5 in provincial cities and prefectural seats, and from 4.4 to 3 in county seats and market towns; heavy workers and brain workers are not cut. Oil for industry is cut about 20 percent on last year''s sales, for the food trades about 15. The 560 million jin the state is to move this year must be moved. The grain departments set each province''s quotas.'
+      c: 'The Center''s directive on cutting the sale of edible oil and strengthening its purchase 《中共中央关于压缩食油销量和加强油脂收购的指示》: after grave natural disasters and less peanut sown, oil output about 3.8 billion jin, over 20 percent below last year; over 400 million jin drawn from the working stocks in two years, which on Sept. 10 stood at 670 million jin, the lowest since unified purchase and sale; sales in town and country to be cut hard. Sales are held to 1.95 billion jin, 380 million less than last year; monthly rations a head fall from 10 liang to 7 in the centrally ruled cities and provincial seats, from 7 to 5 and from 4 to 3 elsewhere, heavy and brain workers spared.'
 - cite:
     id: cal.1960-09-24.china-agriculture
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 102–109 (《中共中央批转湖北省委关于调动群众积极性的十项措施》, Sept. 24, 1960, with the measures and the Center''s notes; printed from the Central Archives'' holdings)'
@@ -1485,7 +1525,7 @@ ops:
     base: 4e43cf76
     kind: expand
     set:
-      c: 'The State Planning Commission''s and the Labor Ministry''s Party groups 国家计划委员会党组、劳动部党组 to the Center 中共中央 and Mao 毛泽东, a report on the present arrangement of labor in town and country and on workers'' wages 《关于当前劳动力安排和职工工资问题的报告》: the great fault in the use of labor too little of it in farming, above all in grain. Farm labor in the first half of the year was nearly 40 million below 1957, and in places only 50 to 60 percent of a commune''s labor was on farm work; 10 million and more men were drafted to water works, rail and road, near 20 million a month in the first half; over 25 million country people moved to the towns in two and a half years, 12 million of them recruited workers; over 5 million peasants drifted away in the first half; some 10 million young people from the country study. Staff of enterprises and organs grew by 24.54 million since 1958, to 49.05 million paid by the state at the end of August, the plan for the year''s increase 2 million and the eight months'' 3.44 million. Measures: farm labor in the busy season at least 80 percent of the country''s; no recruiting from the villages for three to five years; non-productive staff in enterprises under 13 percent; organ staff cut over 20 percent and the administrative staff of institutions about 50; the surplus placed or sent home; new staff only graduates and a few discharged soldiers; wage funds and grain rations refused to unauthorized hires. Wages: no promotion this year; the comprehensive bonus kept; the year-end bonus averaged about 10 yuan; the pay of Party cadres above grade 17 cut 12 to 1 percent from October, the sum held to about 25.9 billion yuan; a draft opinion on the wage system for the next two or three years is out to the committees.'
+      c: 'The State Planning Commission''s and the Labor Ministry''s Party groups 国家计划委员会党组、劳动部党组 to the Center 中共中央 and Mao 毛泽东, a report on the present arrangement of labor in town and country and on workers'' wages 《关于当前劳动力安排和职工工资问题的报告》: the great fault in the use of labor too little of it in farming, above all in grain. Farm labor in the first half was nearly 40 million below 1957; state-paid staff grew 24.54 million since 1958, to 49.05 million at the end of August. Measures: no recruiting from the villages for three to five years; organ staff cut over 20 percent; no promotions this year; the pay of Party cadres above grade 17 cut 12 to 1 percent from October.'
 - cite:
     id: cal.1960-09-26.china-leadership-13
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 110–113 (《中共中央批转国家计委党组、劳动部党组关于当前劳动力安排和职工工资问题的报告》, Sept. 26, 1960; printed from the Central Archives'' holdings)'
@@ -1494,7 +1534,7 @@ ops:
     base: c1e39c48
     kind: expand
     set:
-      c: 'The Center 中共中央 forwards the State Planning Commission and Labor Ministry Party groups'' 国家计委党组、劳动部党组 report on the present arrangement of labor and workers'' wages 《关于当前劳动力安排和职工工资问题的报告》, its measures correct, to the committees, the central departments, the General Political Department, Xinhua and the *People''s Daily*, and calls for a mass campaign to save labor on every front: saving labor is a greater saving than saving materials, and waste of labor the greatest waste. The labor saved is to go to direct production, first of grain. No workers are to be recruited from the villages for three to five years; pay is to stay unraised for three to five years and the pay of Party members and leading cadres to come down step by step to narrow the gap; pay is to rise only with consumer goods and with the productivity of farming as of industry. The committees are to arrange town workers'' living as they arrange the villagers''.'
+      c: The Center 中共中央 forwards the State Planning Commission and Labor Ministry Party groups' 国家计委党组、劳动部党组 report on the present arrangement of labor and workers' wages 《关于当前劳动力安排和职工工资问题的报告》, its measures correct, and calls for a mass campaign to save labor on every front. The labor saved is to go to direct production, first of grain. No workers are to be recruited from the villages for three to five years; pay is not to be raised for three to five years, and the pay of Party members and leading cadres is to come down step by step; pay is to rise only with consumer goods and with farm as well as industrial productivity. The committees are to arrange workers' living as they arrange the villagers'.
 - add:
     entry:
       id: cal.1960-09-12.china-economy
@@ -1503,11 +1543,12 @@ ops:
       thread: china-economy
       also:
       - china-agriculture
-      c: 'The Hunan committee 湖南省委 instructs on the points to watch in arranging the economic work of the moment 《关于全面安排当前经济工作中应注意的几个问题的指示》: the campaign for grain and steel stays the center, but circulation and distribution are to be seen to as well. Three points. Farm labor is to be arranged all round: 25 percent of it, 2.5 million people, to go to sideline production and short-haul transport, a part in September and the main body from October. The finance and trade organs are to be slimmed and sent down but kept staffed enough to do their work, no unit to close. Small commodities in kind, number and quality are to exceed last year''s second half, their materials not diverted, and the labor drawn from commune industry for steel is not to squeeze them.'
+      c: 'The Hunan committee 湖南省委 instructs on arranging the economic work of the moment: grain and steel stay the center, but circulation and distribution are to be seen to as well. Farm labor is to be arranged all round: 25 percent of it, 2.5 million people, to go to sideline production and short-haul transport, part in September and the main body from October. Finance and trade organs are to be slimmed but kept staffed, no unit to close. Small commodities are to exceed last year''s second half in kind, number and quality, their materials not diverted and their labor not drawn off for steel.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 142–144 (《中共湖南省委关于全面安排当前经济工作中应注意的几个问题的指示》, Sept. 12, 1960, printed with the Center''s forwarding of Sept. 27; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
       - vis:only:prc
+      place: hunan
 - add:
     entry:
       id: cal.1960-09-12.china-economy-2
@@ -1521,6 +1562,7 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      place: hunan
 - add:
     entry:
       id: cal.1960-09-27.china-economy-3
@@ -1541,7 +1583,7 @@ ops:
       date: '1960-08-31'
       thread: china-economy
       place: tangshan
-      c: 'The Zhaogezhuang colliery 赵各庄煤矿 of the Kailuan 开滦 mines, Hebei, reports on its campaign for more output and economy 《开滦赵各庄煤矿关于开展增产节约运动情况的报告》: output rose again once the Center''s instruction was conveyed to all the workers, the colliery learning from the Tangjiazhuang 唐家庄 mine. The report tells the conveying, the talks with the backward, the workers'' discussion and plans, the contests, the new rules of management, the method of work of the cadres and the care of the workers'' life; it ends that the work was not fine or wide enough and that new thoughts will rise with new difficulties.'
+      c: 'The Zhaogezhuang colliery 赵各庄煤矿 of the Kailuan 开滦 mines, Hebei, reports on its campaign for more output and economy: after a first half of steady gains, learning from the Tangjiazhuang 唐家庄 mine, output fell in July from complacency, strained management and the workers'' complaints over grain, and rose again once the Center''s instruction was conveyed to all. The report tells the conveying, the talks with the backward, the workers'' discussion and plans, the contests, the new rules of management, the cadres'' method of work and the care of the workers'' life; it ends that the work was not fine or wide enough.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 146–153 (the Zhaogezhuang colliery''s report of Aug. 31, 1960, printed with the Coal Ministry Party group''s forwarding of Sept. 19 and the Center''s forwarding of Sept. 27; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
@@ -1588,7 +1630,7 @@ ops:
       date: '1960-08-31'
       thread: china-economy
       place: tangshan
-      c: 'In early August, after the Center''s draft directive on output and economy comes down, the Zhaogezhuang colliery 赵各庄煤矿, under the Tangshan 唐山 city committee, the Kailuan Party committee and the Coal Ministry''s Zhang Linzhi 张霖之, spends eight days conveying it to all the staff: 12,794 hear the Party committee''s report, over 95 percent. Over 1,100 performers give 273 shows; three garden evening parties draw over 30,000. Average daily output reaches 11,868 tons in mid-August, 6.2 percent over early August, and about 12,500 from late August.'
+      c: 'In early August, after the Center''s draft directive on output and economy comes down, the Zhaogezhuang colliery 赵各庄煤矿, under the Tangshan 唐山 city committee, the Kailuan Party committee and the Coal Ministry''s Zhang Linzhi 张霖之, spends eight days conveying it to all the staff: 12,974 hear the Party committee''s report, over 95 percent. Over 1,100 performers give 273 shows; three garden evening parties draw over 30,000. Average daily output reaches 11,868 tons in mid-August, 6.2 percent over early August, and about 12,500 from late August.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 147 (the Zhaogezhuang colliery''s report of Aug. 31, 1960, printed with the Coal Ministry Party group''s forwarding of Sept. 19 and the Center''s forwarding of Sept. 27; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-31.china-economy]]. Names: Zhang Linzhi. Check: the day.'
       tags:
       - polity:prc
@@ -1667,12 +1709,13 @@ ops:
       date: '1960-08-31'
       thread: china-economy
       place: tangshan
-      c: At the Zhaogezhuang colliery a campaign is opened among all the Party members and staff to learn from the model worker Han Dongyue 韩东跃; at the same time the backward remarks of a shift leader are criticized at a gathering of shift leaders.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 149 (the Zhaogezhuang colliery''s report of Aug. 31, 1960, printed with the Coal Ministry Party group''s forwarding of Sept. 19 and the Center''s forwarding of Sept. 27; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-31.china-economy]]. Names: Han Dongyue. Check: the day.'
+      c: At the Zhaogezhuang colliery a campaign is opened among all the Party members and staff to learn from the model worker Han Dongyue 韩东跃; at a gathering of shift leaders the backward words and deeds of Bian Zhu 边助 are criticized.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 149 (the Zhaogezhuang colliery''s report of Aug. 31, 1960, printed with the Coal Ministry Party group''s forwarding of Sept. 19 and the Center''s forwarding of Sept. 27; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-31.china-economy]]. Names: Han Dongyue, Bian Zhu. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
       - name:han-dongyue
+      - name:bian-zhu
 - add:
     entry:
       id: cal.1960-08-31.china-economy-10
@@ -1692,7 +1735,7 @@ ops:
       date: '1960-08-31'
       thread: china-economy
       place: tangshan
-      c: At the Zhaogezhuang colliery the no. 4 district 四一区's forty groups hold a contest between opposite numbers, and efficiency rises 1 to 30 percent over before.
+      c: At the Zhaogezhuang colliery the forty groups of the no. 41 district 四一区 hold a contest between opposite numbers, and efficiency rises 1 to 30 percent over before.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 150 (the Zhaogezhuang colliery''s report of Aug. 31, 1960, printed with the Coal Ministry Party group''s forwarding of Sept. 19 and the Center''s forwarding of Sept. 27; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-31.china-economy]]. Check: the day.'
       tags:
       - polity:prc
@@ -1704,7 +1747,7 @@ ops:
       date: '1960-08-31'
       thread: china-economy
       place: tangshan
-      c: Of the 645 coal-cutting, heading and developing groups in 11 districts of the Zhaogezhuang colliery, 447 beat their plan every day, most by over 10 percent, some by over 50 percent. The ten best marksmen form teams that give 98 shows at the faces, handing on 75 sound methods, and over 40 groups come up to the marksmen's level.
+      c: Of the 645 coal-cutting, heading and developing groups in 11 districts of the Zhaogezhuang colliery, 447 beat their plan every day, most by over 10 percent, some by over 50 percent. The ten best marksmen form teams that demonstrate at 98 groups' faces, handing on 75 sound methods, and over 40 groups come up to the marksmen's level.
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXV, 150–151 (the Zhaogezhuang colliery''s report of Aug. 31, 1960, printed with the Coal Ministry Party group''s forwarding of Sept. 19 and the Center''s forwarding of Sept. 27; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-08-31.china-economy]]. Check: the day.'
       tags:
       - polity:prc
