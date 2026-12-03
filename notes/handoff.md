@@ -733,3 +733,5 @@ Batch 7 (already in):
 7. PR #253's deploy check fires at 7:35 a.m. PT (in the pause: record only).
 - Wed. Dec. 2 (6:37 a.m. PT): PR #253's Pages deploy succeeded (run 46892870604).
 - Wed. Dec. 2 (6:46 a.m. PT): weekday pause begun. No agents running; nothing uncommitted. Resume at 5 p.m. from the list above.
+- Wed. Dec. 2 (5:05 p.m. PT): pause over; resuming from the list.
+- Wed. Dec. 2 (5:10 p.m. PT): resumed: FRUS May list 5 audit (resumed agent), May readers 6–8, the Center's July 1960 reader.
