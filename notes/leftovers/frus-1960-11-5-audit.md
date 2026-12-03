@@ -42,7 +42,7 @@ Latin America:
 - 14.latin-america-2: `place` now Washington and Augusta (the President's end of the call); the Check says between 9:10 a.m. and 2:50 p.m. The line is unchanged, for frus-1960-11-4's op.
 - 14.latin-america-3: trimmed; the carrier goes round the west end of Cuba, as the record has it; tag for Eisenhower, whose approval it records.
 - 14.latin-america-4: the telegram numbers moved to the note.
-- 14.latin-america-6: now the radio address alone; what Somoza told the Embassy of captured Communists is a separate act with no day, now 16.latin-america-11 ("By Nov. 16").
+- 14.latin-america-6: now the radio address alone; what Somoza told the Embassy of captured Communists is a separate act, dated by its report, now 16.latin-america-11 ("By Nov. 16").
 - 14.latin-america-7: the hour set, about 8:55 a.m. at Guatemala City (14:55Z, approximate), five minutes after Herter's 9:50 a.m. call (GT–37 n.2); "of the Department" after Barall dropped (the record does not say it); the Barall–Johnston visit split off as 13.latin-america-9 (Nov. 13–17).
 - 14.latin-america-8: corrected. It was the government that failed to land troops at Barrios to retake the base, not the rebels; and the record says the military are loath to fight brother military, not air force against army. The Ydígoras tag dropped (he is not in the line).
 - 14.latin-america-9 and -10: "Check: who" for the unnamed Foreign Minister. -10 corrected: the Foreign Minister spoke to the Embassy "last evening"; Higdon's telephone conversation "last night" is a separate act, now 14.latin-america-14 (night). -10 is now evening, place Guatemala City.
@@ -72,7 +72,7 @@ Vietnam:
 - 07.vietnam: the garbled sentence fixed (in his Oct. 26 message Diệm did not answer Durbrow's démarche of Oct. 14); trimmed. FitzGerald's cover note of Nov. 11, holding the aid cable, is now 11-11.vietnam-26.
 - 16.vietnam-2: the Colby gloss moved to 11-11.vietnam, the coup itself, which it is about.
 - 17.vietnam-4: French leaves for Manila that day if Lansdale agrees.
-- 17.vietnam-6: now Lansdale's summary for Gates alone; Knight and Dabney seeing the telegram, undated, is 11.vietnam-3 ("Nov., after the 17th"), tagged knight-robert-h and dabney-john-a, with a Check on which Knight.
+- 17.vietnam-6: now Lansdale's summary for Gates alone; Knight and Dabney seeing the telegram, dated by its report, is 11.vietnam-3 ("Nov., after the 17th"), tagged knight-robert-h and dabney-john-a, with a Check on which Knight.
 - 17.vietnam-7: trimmed; Diệm's wish to send Thuận to Washington added, and Thuận tagged.
 - 22.vietnam: now the Country Team meeting alone; the marginal notes, apparently Mendenhall's, are 11.vietnam-2 ("Nov., after the 17th").
 
@@ -105,9 +105,9 @@ Every person named in a line has a tag; all keys were found in the register, so 
 
 - The Guatemala item of the NSC's 467th meeting (FRUS 1958–60, V, doc. 134) is cited in the tree's 11-17.latin-america but has no subentry under the new parent. Doc. 134 is not on this run's list: it waits for a Sonnet reader, then an Opus audit.
 - The two `follows` links above wait for frus-1960-11-4 to merge.
-- Colby's remark to Nhu, in the gloss on 11-11.vietnam, has no day; its report is the 1984 interview, after the calendar's span (R1). It stays in the gloss as a lead (R50).
+- Colby's remark to Nhu, in the gloss on 11-11.vietnam: dated by its report, the 1984 interview, it falls after the calendar's span (R1). It stays in the gloss as a lead (R50).
 
-## Items not entered, with their ground
+## Items given their ground under R1 or R18
 
 - PM–1 (Panamanian students in the Canal Zone, May 2, 1958): before Jan. 1, 1960, outside the span (R1).
 - Kekkonen's public refusal of $5 million in U.S. aid during the Fagerholm cabinet crisis (doc. 227): 1958, before Jan. 1, 1960 (R1).
