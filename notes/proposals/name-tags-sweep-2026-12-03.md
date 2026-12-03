@@ -1,6 +1,6 @@
 # The sweep of name tags (ruling 130)
 
-Dec. 3, 2026. For the owner. Ruling 130: every person a calendar entry names, or whose act it records, takes a hidden `name:` tag, whether or not the person has a name entry yet. A person with no name entry gets a row in the register, `sources/people.yaml`, and the row makes his entry.
+Dec. 3, 2026. For the owner. Ruling 130: every person a calendar entry names, or whose act it records, takes a hidden `name:` tag, whether or not the person has a name entry yet. A person with no name entry gets a row in the register, `sources/people.yaml`, and the row makes that person's entry.
 
 This note measures the work on the entries already merged and sets out the plan. Nothing in the calendar has been changed.
 
