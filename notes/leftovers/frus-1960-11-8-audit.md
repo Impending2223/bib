@@ -1,6 +1,6 @@
 # FRUS, November 1960, list 8: the audit
 
-The Opus audit of the Sonnet reader's patch `inbox/2026-12-03-frus-1960-11-8.yaml` (27 documents dated Nov. 27–30, 1960, `notes/frus-reading/1960-11-8.tsv`), Dec. 3, 2026. The patch was corrected in place. `./bib patch-check` ends with 0 errors and 153 warnings, all of them "one event?" or "a duplicate of" flags, settled below.
+The Opus audit of the Sonnet reader's patch `inbox/2026-12-03-frus-1960-11-8.yaml` (27 documents dated Nov. 27–30, 1960, `notes/frus-reading/1960-11-8.tsv`), Dec. 3, 2026. The patch was corrected in place. `./bib patch-check` ends with 0 errors and 169 warnings, all of them "one event?" or "a duplicate of" flags, settled below.
 
 ## What was read
 
@@ -9,7 +9,7 @@ All 27 documents on the list, each whole, with their source notes and footnotes:
 ## Counts
 
 - The reader's adds: 82. Kept unchanged: 28. Changed: 54. Struck: none. Two were struck on the coordinator's word and then restored (see "Duplicates").
-- New adds: 46. The patch now adds 128 entries.
+- New adds: 52. The patch now adds 134 entries.
 - The reader's other ops: 11 (6 `primary`, 4 `follows`, 1 `edit`). All were kept. The `primary` on `cal.1960-11-17.latin-america` now carries `on: 'Withdrawn Dec. 7.'`.
 - New ops: 20. These are 15 `follows`, 1 `primary`, 1 `names`, 2 `add-words` and 1 `check`.
 - Register rows added at the end of `sources/people.yaml`: george-weber, richard-tenison, alva-r-fitch, luther-f-long, wilfrid-s-baumgartner, thomas-s-dantoni, abdullah-bin-abdel-rahman, isa-sabbagh. A row for Jerry O'Donnell was refused by `check` as a form of `odonnell-j-j` in the FRUS index, so he is tagged by that key.
@@ -48,7 +48,7 @@ All 27 documents on the list, each whole, with their source notes and footnotes:
   - Bérard: `berard-armand`
   - Berendsen, Kibwe, Canup: their existing keys
 - Name tags added from the new register rows: Weber, Tenison, Fitch, Long, Baumgartner, D'Antoni, Abdullah and Sabbagh.
-- Left untagged, because the record gives only a surname, no index holds the man, and no row can be made: Aw (Mali's delegate), Kobbold (as the memorandum spells it; a Check keeps the spelling), Holtrop (now left out of the line, which says "the BIS chairman"), and Iden.
+- Left untagged, because the record gives only a surname, no index holds the man, and no row can be made: Aw (Mali's delegate), Kobbold (as the memorandum spells it; a Check keeps the spelling), Holtrop (the line now says "the BIS chairman" instead), and Iden.
 - Lines cut to about 100 words:
   - the Nov. 28 conference (`cal.1960-11-28.economy-2`)
   - Korea (`cal.1960-11-28.korea`)
@@ -129,7 +129,7 @@ R18 gives "a plan" as no ground for leaving an event out. The proposal of Nov. 2
 
 ## Duplicates
 
-- Ydígoras's message of Nov. 19 and Eisenhower's reply of Nov. 28 were entered by both this patch (`cal.1960-11-19.latin-america-2`, `cal.1960-11-28.latin-america`) and list 5 (`cal.1960-11-19.latin-america-3`, `cal.1960-11-28.latin-america-3`). They are the same acts. On the coordinator's word I struck mine, released their claims and wrote `primary` ops from GT–46 onto list 5's ids. At 10:00 the ledger showed list 5's audit releasing its own two claims, so `patch-check` refused the ops on ids no longer claimed. So that neither event is lost, I restored my two entries and re-claimed their ids. The merge should keep whichever pair is in the patches when it runs. If both pairs are there, run `./bib combine cal.1960-11-19.latin-america-3 cal.1960-11-19.latin-america-2` and `./bib combine cal.1960-11-28.latin-america-3 cal.1960-11-28.latin-america`, in whichever direction list 5's audit chose; list 5's line names Alejos. I did not edit list 5's patch.
+- Ydígoras's message of Nov. 19 and Eisenhower's reply of Nov. 28 were entered by both this patch (`cal.1960-11-19.latin-america-2`, `cal.1960-11-28.latin-america`) and list 5 (`cal.1960-11-19.latin-america-3`, `cal.1960-11-28.latin-america-3`). They are the same acts. On the coordinator's word I struck mine, released their claims and wrote `primary` ops from GT–46 onto list 5's ids. At 10:00 the ledger showed list 5's audit releasing its own two claims, so `patch-check` refused the ops on ids no longer claimed. So that neither event is lost, I restored my two entries and re-claimed their ids. List 5's patch, as last read, no longer adds its pair and carries ops on `cal.1960-11-28.latin-america`, so this patch's pair stands. The merge should keep whichever pair is in the patches when it runs. If both pairs are there, run `./bib combine cal.1960-11-19.latin-america-3 cal.1960-11-19.latin-america-2` and `./bib combine cal.1960-11-28.latin-america-3 cal.1960-11-28.latin-america`, in whichever direction list 5's audit chose; list 5's line names Alejos. I did not edit list 5's patch.
 - I made one op on an entry that only another open patch adds: a `primary` (GT–47) on list 5's `cal.1960-12-07.latin-america`. List 5 merges first, or the op waits in `inbox/deferred.yaml`.
 - Every "a duplicate of" and "one event?" flag that `patch-check` prints names a different act on the same day and thread, so the merge should settle each with `--take keep`. I read each flagged line. The closest pairs:
   - `cal.1960-11-11.vietnam-2` (French diverted) and the tree's coup entry.
@@ -161,16 +161,21 @@ R18 gives "a plan" as no ground for leaving an event out. The proposal of Nov. 2
 
 - The December readers of FRUS 1958–60, X, pt. 2, doc. 175 (Basle), XVIII, doc. 335 (the NSC on Korea, Dec. 8), IV, doc. 317 (NIE 30–60, dated Dec. 13), and III, doc. 135 (the NSC on evacuation, Dec. 29). Each is named in a Check on the entry it bears on.
 - Executive Order 10893: entered from the reference in NSC 6019 only, with the order's text on the Presidency Project under "To check:". The order missed the Sonnet pass, so it goes to a Sonnet reader and then an Opus audit; this audit did not make the first reading of it.
-- Leads with no date in hand, entered nowhere:
-  - Circular 535 (the list of contributors)
-  - USUN telegram 1540
-  - NSC Actions 2280 and 2259–b–(1)
-  - the Record of Action sent with the memorandum of Nov. 29 (the memorandum is a transmittal, R18)
-  - Department telegram 1372
-  - USUN telegrams 1096 and 1188 (1188 is cited in the caretaker entry)
-  - Embassy telegrams 824 and 974
+- References the documents give only by their own date: each is entered, dated "By" that date (R15a):
+  - USUN telegram 1540 on the U.S. objective on Algeria (By Nov. 29)
+  - Circular 535, listing the contributors to Yugoslav aid (By Nov. 29)
+  - NSC Action 2280, directing a new Korea policy (By Nov. 28)
+  - NSC Action 2259–b–(1) on evacuation (By Nov. 29); a Check asks whether it is the Record of Action sent with the memorandum of Nov. 29
+  - Department telegram 1372, point 4 (By Nov. 30)
+  - USUN telegram 1096, Hammarskjöld's view of legality in the Congo (By Nov. 30)
+  - USUN telegram 1188 is cited in the caretaker entry.
+- Entries from their own documents, which the series prints (R5):
+  - Embassy telegrams 824 and 974 are XIV, doc. 229 (in the tree, September) and doc. 241 n.3.
+  - Telegrams 804 and 837 are II, docs. 237 and 239.
+  - XIII, doc. 320 is in list 5's patch.
+  - Each is an entry from its own document.
 - Telegram 374 to Guatemala (Nov. 30) only sent Eisenhower's letter. It is a transmittal (R18) and is named in the Dec. 1 note.
-- Out of the calendar's span (R18): the pro-Western Africans' complaint of 1958 about aid to Guinea (XIV, doc. 87). Malaya's thirteen years against the guerrillas (I, doc. 253) is an analogy MAAG draws, not an event of the span.
+- Out of the calendar's span (R18): the pro-Western Africans' complaint of 1958 about aid to Guinea (XIV, doc. 87), and the 463,000 men and thirteen years of the Malayan campaign that MAAG cites (I, doc. 253). That campaign began in 1948 and the figure dates no act.
 
 ## Disregarded under R0
 
