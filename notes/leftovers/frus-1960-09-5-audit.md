@@ -1,18 +1,18 @@
 # Audit of the FRUS patch for Sept. 13–15, 1960 (patch 2026-12-03-frus-1960-09-5)
 
-Patch: `inbox/2026-12-03-frus-1960-09-5.yaml`, corrected in place. `./bib patch-check`: 0 errors, 132 warnings (all of them duplicate flags, "one event?" notes and two place notes, settled below). Nothing in either brief narrowed what is an entry, so nothing was disregarded under R0. The brief's first instruction on Patterson was withdrawn and then restored by the coordinator under the owner's ruling 130 (Dec. 3, 2026); the final patch follows ruling 130.
+Patch: `inbox/2026-12-03-frus-1960-09-5.yaml`, corrected in place. `./bib patch-check`: 0 errors, 135 warnings (all of them duplicate flags, "one event?" notes and two place notes, settled below). Nothing in either brief narrowed what is an entry, so nothing was disregarded under R0. The brief's first instruction on Patterson was withdrawn and then restored by the coordinator under the owner's ruling 130 (Dec. 3, 2026); the final patch follows ruling 130.
 
 ## Counts
 
 - The reader's patch: 98 ops (95 adds, 1 `primary`, 1 `edit`, 1 `add-words`). All 98 checked against their pages.
-- Now: 127 ops (115 adds, 6 `primary`, 3 `add-words`, 1 `edit`, 1 `follows`, 1 `names`).
+- Now: 128 ops (116 adds, 6 `primary`, 3 `add-words`, 1 `edit`, 1 `follows`, 1 `names`).
 - Struck: 4 of the reader's adds, all duplicates, each turned into a `primary` op on the existing entry (below). A fifth, the AW-12 entry, was moved from Sept. 14 to "By Sept. 15" under a new id (cal.1960-09-15.congo-6). One entry I added during the audit (Herter's news conference) was struck again as a duplicate of 09-4's and folded into it.
-- Added: 24 entries and 9 other ops on existing or other patches' entries (5 `primary`; 2 `add-words`, one on the tree's cal.1960-09-14.congo and one on 09-4's cal.1960-09-14.united-nations-10; 1 `follows`; 1 `names`); the reader's `primary` on cal.1960-09-10.laos was kept and narrowed.
+- Added: 25 entries and 9 other ops on existing or other patches' entries (5 `primary`; 2 `add-words`, one on the tree's cal.1960-09-14.congo and one on 09-4's cal.1960-09-14.united-nations-10; 1 `follows`; 1 `names`); the reader's `primary` on cal.1960-09-10.laos was kept and narrowed.
 - Changed: 78 of the reader's ops, in their line, note, fields, tags or links. Left as they were: 15, namely cal.1960-09-14.congo-2, cal.1960-09-11.laos, cal.1960-09-15.defense-3, cal.1960-09-21.defense and -2, cal.1960-09-14.cuba, cal.1960-09-14.soviet-union-un, cal.1960-09-09.testing-2, cal.1960-09-13.testing-2, cal.1960-09-14.testing, cal.1960-09-15.testing, cal.1960-09-15.europe-and-the-alliance-france, cal.1960-12-22.latin-america-panama, cal.1960-09.latin-america-panama, and the added words on cal.1960-09-13.congo-lumumba.
 
 ## What was read
 
-The 22 documents of `notes/frus-reading/1960-09-5.tsv`, whole, with their notes, from `sources/frus-text/1960-09.json.xz`; FRUS 1958–60, XIV, docs. 215 and 216 and XVI, doc. 396 (which the reader had read and cited); FRUS 1958–60, II, doc. 160, n.4 (for the hour of Herter's news conference); the Public Papers, 1960–61, p. 150 n.1 (the White House announcement of Sept. 17 on the Panamanian flag). The tree's entries of every day the patch touches, the ledger, and the open patches 09-1 to 09-4, ednotes-1 and ednotes-4 (ednotes-2 and ednotes-3 were merged while I worked).
+The 22 documents of `notes/frus-reading/1960-09-5.tsv`, whole, with their notes, from `sources/frus-text/1960-09.json.xz`; FRUS 1958–60, XIV, docs. 215 and 216 and XVI, doc. 396 (which the reader had read and cited); FRUS 1958–60, II, doc. 160, n.4 (for the hour of Herter's news conference); the Public Papers, 1960–61, p. 150 n.1 (the White House announcement of Sept. 17 on the Panamanian flag). The tree's entries of every day the patch touches, the ledger, and the open patches 09-1 to 09-4, ednotes-1 and ednotes-4 (09-1, ednotes-1, ednotes-2 and ednotes-3 were merged while I worked).
 
 ## What was changed, by subject
 
@@ -28,9 +28,9 @@ The 22 documents of `notes/frus-reading/1960-09-5.tsv`, whole, with their notes,
 - Korea: Mrs. McConaughy's meeting no longer carries her husband's tag; it carries the President's (his request), Mrs. Eisenhower's and Mrs. McConaughy's.
 - The edit on cal.1960-09-13.congo-lumumba: its note now says plainly where the cable is (CIA Files, Job 79–00149A, released by Tweedy) and what was made public when (two sentences, Nov. 20, 1975; the whole, 2013). Base refreshed: 77e36018, unchanged. `kind: correct` added.
 
-## Added entries (24)
+## Added entries (25)
 
-cal.1960-09-14.united-nations-5 (the Security Council's evening sitting); cal.1960-09-15.congo-5 (Léopoldville the morning of Sept. 15, everyone reported arrested); cal.1960-09-15.congo-7 (Ileo's cabinet meeting with Mobutu, set for Sept. 15, from Dulles); cal.1960-09-10.laos-3 (Bangkok's report on Sarit); cal.1960-09-15.laos-3 (Souvanna has broken off talks with the Pathet Lao, by Sept. 15; his word to Zellweger); cal.1960-09-05.laos-4 (Souvanna to Brown on 12 more Assembly seats, doc. 395 n.4); cal.1960-04-12.transition-and-staff-nsc (Lay's memorandum on future NSC agenda items, not found); cal.1960-09-15.defense-soviet-forces (Dulles's recent briefing on the Soviet anti-ICBM effort, by Sept. 15); the eight staff-meeting parts above and cal.1960-09-14.united-nations-6; cal.1960-09-05.united-nations (Gromyko's request to inscribe Chinese representation, doc. 163 n.2) and cal.1960-09-05.united-nations-2 (India and other neutrals decline to sponsor it, by Sept. 5); cal.1960-09-15.china (Peking rejects the Nordic formula, by Sept. 15); cal.1960-09-15.united-nations-3 (the instructions to Reykjavik and Lisbon, doc. 163 n.3); cal.1960-09-23.testing (the Soviet declaration and treaty proposals on general disarmament, doc. 262 n.1); cal.1960-09-12.latin-america-panama-5 (Bowles's letter to Herter on trouble on Oct. 3, by Sept. 12); cal.1960-09-17.latin-america-panama-3 (the White House announcement on the flag, from the Public Papers).
+cal.1960-09-14.united-nations-5 (the Security Council's evening sitting); cal.1960-09-15.united-nations-4 (Wadsworth tables the draft resolution on the Congo at the first sitting of Sept. 15, doc. 216); cal.1960-09-15.congo-5 (Léopoldville the morning of Sept. 15, everyone reported arrested); cal.1960-09-15.congo-7 (Ileo's cabinet meeting with Mobutu, set for Sept. 15, from Dulles); cal.1960-09-10.laos-3 (Bangkok's report on Sarit); cal.1960-09-15.laos-3 (Souvanna has broken off talks with the Pathet Lao, by Sept. 15; his word to Zellweger); cal.1960-09-05.laos-4 (Souvanna to Brown on 12 more Assembly seats, doc. 395 n.4); cal.1960-04-12.transition-and-staff-nsc (Lay's memorandum on future NSC agenda items, not found); cal.1960-09-15.defense-soviet-forces (Dulles's recent briefing on the Soviet anti-ICBM effort, by Sept. 15); the eight staff-meeting parts above and cal.1960-09-14.united-nations-6; cal.1960-09-05.united-nations (Gromyko's request to inscribe Chinese representation, doc. 163 n.2) and cal.1960-09-05.united-nations-2 (India and other neutrals decline to sponsor it, by Sept. 5); cal.1960-09-15.china (Peking rejects the Nordic formula, by Sept. 15); cal.1960-09-15.united-nations-3 (the instructions to Reykjavik and Lisbon, doc. 163 n.3); cal.1960-09-23.testing (the Soviet declaration and treaty proposals on general disarmament, doc. 262 n.1); cal.1960-09-12.latin-america-panama-5 (Bowles's letter to Herter on trouble on Oct. 3, by Sept. 12); cal.1960-09-17.latin-america-panama-3 (the White House announcement on the flag, from the Public Papers).
 
 ## Duplicates
 
@@ -39,17 +39,17 @@ cal.1960-09-14.united-nations-5 (the Security Council's evening sitting); cal.19
 - Kept 09-1's, struck the reader's: cal.1960-09-12.latin-america-2 (Herter's report on Bogotá at the Sept. 12 meeting) is 09-1's cal.1960-09-12.latin-america-6 (FRUS VI, doc. 580); a `primary` op cites PM–55 on 09-1's id.
 - Kept 09-3's, struck the reader's: cal.1960-09-12.latin-america-panama-3 (the President directs Brucker) is 09-3's cal.1960-09-12.latin-america-panama-4 (Eisenhower signs the letters); a `primary` op cites PM–56 n.2 on 09-3's id.
 - Kept 09-4's, struck mine: my cal.1960-09-14.united-nations-8 (Herter's news conference, 11 a.m.) is 09-4's cal.1960-09-14.united-nations-10, which 09-4 entered while I worked. An `add-words` op on 09-4's id adds that Herter had planned to say there that Castro would be held to the same limits as Khrushchev and Kadar (doc. 162), and a `names` op adds the three. Claim released.
-- Every duplicate flag patch-check prints is distinct: the merge should settle each with `--take keep`. They are other entries of the same day and thread (the parts of one meeting, two sittings of one Council, separate acts of the same telegram), and the tree's cal.1960-07-14.defense (Gates with the Chiefs), cal.1960-08-29.middle-east to -4 (Iran, Amman), cal.1960-09-05.laos (the Savannakhet radio), cal.1960-09-13.testing (Frank to Fulbright), cal.1960-09-14.congo (Mobutu's radio address), cal.1960-09-13.congo-lumumba (the CIA cable that answers the Station), cal.1960-09-21.africa, -laos, -middle-east and -latin-america-3 (Kennedy's statement, the Soviet statement on Laos, the NSC on OPEC, and the like). No flag is a true duplicate.
+- Every duplicate flag patch-check prints is distinct, cal.1960-09-15.united-nations-4 against the two Chinese representation entries of the same day among them,: the merge should settle each with `--take keep`. They are other entries of the same day and thread (the parts of one meeting, two sittings of one Council, separate acts of the same telegram), and the tree's cal.1960-07-14.defense (Gates with the Chiefs), cal.1960-08-29.middle-east to -4 (Iran, Amman), cal.1960-09-05.laos (the Savannakhet radio), cal.1960-09-13.testing (Frank to Fulbright), cal.1960-09-14.congo (Mobutu's radio address), cal.1960-09-13.congo-lumumba (the CIA cable that answers the Station), cal.1960-09-21.africa, -laos, -middle-east and -latin-america-3 (Kennedy's statement, the Soviet statement on Laos, the NSC on OPEC, and the like). No flag is a true duplicate.
 - The two place warnings are tagged `ok:fields-place`: the AW-12s turned back at Khartoum, but the act was not done there alone; Peking's rejection of the Nordic formula is not known to have been made in Peking.
 
 ## Ops on entries only another open patch adds (patch-check cannot test them; the merge order follows from them)
 
-- `primary` on cal.1960-09-12.latin-america-6 (09-1): PM–55.
+Patch 09-1 was merged while I worked, so the `primary` on cal.1960-09-12.latin-america-6 (PM–55) and the `follows` on cal.1960-09-14.cuba-2 now stand on tree entries and pass patch-check; the `follows` names the staff meeting itself, cal.1960-09-14.united-nations, as check asks of a link to a part. Herter asked Mann to tell the Cuban Embassy "immediately following the staff meeting". The rest:
+
 - `primary` on cal.1960-09-12.latin-america-panama-4 (09-3): PM–56 n.2.
 - `primary` on cal.1960-09-12.congo-3 (09-4): doc. 21, the CIA's reason for the Sept. 12 adjournment.
-- `follows` on cal.1960-09-14.cuba-2 (09-1) after cal.1960-09-14.cuba: Herter asked Mann to tell the Cuban Embassy "immediately following the staff meeting".
 - `add-words` and `names` on cal.1960-09-14.united-nations-10 (09-4).
-- So 09-1, 09-3 and 09-4 merge before this patch.
+- So 09-3 and 09-4 merge before this patch.
 
 ## Links for the merge to set (patch-check refuses a link to an entry only another patch adds)
 
@@ -85,6 +85,6 @@ Keys used that have no name entry but that the series already holds, from the FR
 
 ## What waits, and on what
 
-- The merge of 09-1, 09-3 and 09-4, for the ops and links above.
+- The merge of 09-3 and 09-4, for the ops and links above.
 - The register rows above, for the session to check at the merge.
 - The records not read, each under "To check" in its entry: the Security Council records S/PV.899–903 and American Foreign Policy: Current Documents, 1960, 575–587; the Bulletin of Oct. 3, 1960; Documents on Disarmament, 1960, 229–248; U.N. doc. A/4474; the telegrams and memoranda the notes name and do not print.
