@@ -20,8 +20,6 @@ ops:
       date: '1960-12-07'
       place: washington
       thread: cuba
-      follows:
-      - cal.1960-12-02.cuba-2
       c: 'Hager answers Scott''s four questions to Merchant. A government in exile: recognizing it would break the announced policy and could be argued an intervention under the OAS Charter; no treaty bars it, but aid beyond recognition invites a Cuban complaint to the Security Council or a Rio Treaty meeting. Training Cubans: private training breaks 18 U.S.C. 956–960, which a recognized exile government would escape, and 22 U.S.C. 1812 would then authorize the military''s. A blockade is an act of war, a pacific blockade would not stop arms, and either would be called aggression; Congress holds the war power; existing law already bars arms exports and U.S.-flag carriage to Cuba. Cuban ships carrying an expedition may be kept under surveillance but not stopped on the high seas.'
       n: '[FRUS 1958–60, VI, doc. 619](https://history.state.gov/historicaldocuments/frus1958-60v06/d619) (memorandum, Top Secret; Central Files 737.00/12–260). Made public: FRUS 1958–60, VI (1991). Names: Hager, Merchant.'
       tags:
@@ -65,8 +63,6 @@ ops:
       also:
       - trade
       - europe-and-the-alliance
-      follows:
-      - cal.1960-12-09.foreign-aid-2
       c: Dillon leaves Washington for Paris, for the ministerial meeting that completes the negotiations on the OECD.
       n: '[FRUS 1958–60, IV, doc. 142](https://history.state.gov/historicaldocuments/frus1958-60v04/d142) (editorial note: the Department''s announcement of Dec. 9). Names: Dillon.'
       tags:
@@ -122,8 +118,10 @@ ops:
       place: athens
       thread: europe-and-the-alliance
       c: 'A conversation at Athens, text withheld. FRUS prints only the heading and the source note: the memorandum of conversation, Secret, Limit Distribution, two pages not declassified, sent to the Department with Briggs''s letter to G. Lewis Jones of Dec. 15.'
-      n: '[FRUS 1958–60, X, pt. 2, doc. 300](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d300) (memorandum of conversation, 2 pages not declassified; Greek Desk Files, Lot 61 D 456). Made public: FRUS 1958–60, X, pt. 2 (1993). Check: who took part and the subject; the text is withheld.'
-      tags: []
+      n: '[FRUS 1958–60, X, pt. 2, doc. 300](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d300) (memorandum of conversation, 2 pages not declassified; Greek Desk Files, Lot 61 D 456). Made public: FRUS 1958–60, X, pt. 2 (1993). Names: Briggs, G. Lewis Jones. Check: who took part and the subject; the text is withheld.'
+      tags:
+      - name:briggs-ellis-o
+      - name:jones-g-lewis
 - add:
     entry:
       id: cal.1960-12-07.africa-2
@@ -233,6 +231,12 @@ ops:
       - name:mamadou-dia
       - name:eisenhower-dwight-d
       - name:satterthwaite-joseph-c
+      time_range:
+      - 1960-12-09T14:00Z
+      - 1960-12-09T17:00Z
+      time_band: workday morning
+      time_zone: America/New_York
+      range_basis: record
 - add:
     entry:
       id: cal.1960-12-09.africa-2
@@ -244,12 +248,13 @@ ops:
       - united-nations
       - foreign-aid
       c: 'Herter and Prime Minister Dia of Senegal, 2:30 p.m., with Penfield and Ferguson, Ambassador Diop and two aides. Dia: Senegal wants close relations with the United States and will send technical and financial advisers to follow up with the aid agencies; it will present a long-range plan and proposals in January. On the colonialism resolution he says time limits should be set for preparing the dependent peoples for independence. Herter calls the resolution so badly worded it invites misreading; he notes the operative paragraph refers to the Charter''s period of transition. Dia holds the Belgian Congo''s sudden independence to blame for its troubles.'
-      n: '[FRUS 1958–60, XIV, doc. 88](https://history.state.gov/historicaldocuments/frus1958-60v14/d88) (memorandum of conversation, 2:30 p.m., the Secretary''s office; Central Files 611.70E/12–1360; Confidential). Made public: FRUS 1958–60, XIV (1992). Names: Herter, Dia, Penfield, Ferguson.'
+      n: '[FRUS 1958–60, XIV, doc. 88](https://history.state.gov/historicaldocuments/frus1958-60v14/d88) (memorandum of conversation, 2:30 p.m., the Secretary''s office; Central Files 611.70E/12–1360; Confidential). Made public: FRUS 1958–60, XIV (1992). Names: Herter, Dia, Penfield, Ferguson, Diop.'
       tags:
       - name:herter-christian-a
       - name:mamadou-dia
       - name:penfield-james-k
       - name:ferguson-c-vaughn-jr
+      - name:diop
       time: 1960-12-09T19:30Z
       time_zone: America/New_York
 - add:
@@ -269,6 +274,12 @@ ops:
       - name:herter-christian-a
       - name:eisenhower-dwight-d
       - name:mamadou-dia
+      time_range:
+      - 1960-12-10T00:00Z
+      - 1960-12-10T03:00Z
+      time_band: evening
+      time_zone: America/New_York
+      range_basis: record
 - add:
     entry:
       id: cal.1960-12-09.africa-4
@@ -458,6 +469,12 @@ ops:
       - name:phoui-sananikone
       - name:khamphan-panya
       - name:phoumi-nosavan
+      time_range:
+      - 1960-12-08T03:00Z
+      - 1960-12-08T05:00Z
+      time_band: night
+      time_zone: America/New_York
+      range_basis: record
 - add:
     entry:
       id: cal.1960-12-08.laos-3
@@ -535,10 +552,8 @@ ops:
       - vientiane
       - washington
       thread: laos
-      follows:
-      - cal.1960-12-09.laos-3
       c: 'Brown to the Department, telegram 1102: Vientiane is outwardly in Souvanna Phouma''s hands, with rebels and Kouprasith''s troops on the outskirts; Souvanna has told the British Ambassador he is powerless and will leave at the first clash. Phoumi''s paratroopers are still jumping at Chinaimo from his own aircraft; Souvanna has declared Vientiane an open city; Kouprasith will not attack unless attacked. By nightfall over a quarter of the deputies, Somsanith among them, should be at Savannakhet, and Brown has authorized a CAT lift for them from Udorn; Corcoran goes there to press for Assembly action. Quinim Pholsena left by Beaver, his French pilot said for Hanoi. Brown holds CAT out of Vientiane, but to relieve Phoumi proposes to use CAT to lift reinforcements from Savannakhet to Luang Prabang, replacing his forces sent to Vientiane, as the least risky help; he has told Bangkok to prepare three CAT planes for early Dec. 10, and asks the Department to cable at once if it disagrees.'
-      n: '[FRUS 1958–60, XVI, doc. 482](https://history.state.gov/historicaldocuments/frus1958-60v16/d482) (telegram 1102, 7 p.m.; Central Files 751J.00/12–960; Top Secret; Niact; repeated to Bangkok). Made public: FRUS 1958–60, XVI (1992). Names: Brown, Souvanna Phouma, Phoumi, Kouprasith, Corcoran, Quinim Pholsena.'
+      n: '[FRUS 1958–60, XVI, doc. 482](https://history.state.gov/historicaldocuments/frus1958-60v16/d482) (telegram 1102, 7 p.m.; Central Files 751J.00/12–960; Top Secret; Niact; repeated to Bangkok). Made public: FRUS 1958–60, XVI (1992). Names: Brown, Souvanna Phouma, Phoumi, Kouprasith, Corcoran, Quinim Pholsena, Somsanith.'
       tags:
       - name:brown-winthrop-g
       - name:souvanna-phouma
@@ -546,6 +561,7 @@ ops:
       - name:kouprasith-abhay
       - name:corcoran-charles-a
       - name:quinim-pholsena
+      - name:somsanith
       time: 1960-12-09T12:00Z
       time_zone: Asia/Bangkok
 - add:
@@ -629,10 +645,11 @@ ops:
       also:
       - thailand
       c: Nong Kimny asks the United States for its good offices in the Thai–Cambodian talks, over the extradition from Thailand of two named "convicted criminals," Sam Sary and A Seap. The Department asks Bangkok to see the Thai.
-      n: '[FRUS 1958–60, XVI, doc. 157](https://history.state.gov/historicaldocuments/frus1958-60v16/d157) (Anderson to Parsons, Dec. 9; n.8: telegram 789 to Bangkok, Dec. 3, Central Files 651H.92/12–360). Made public: FRUS 1958–60, XVI (1992). Names: Nong Kimny, Anderson.'
+      n: '[FRUS 1958–60, XVI, doc. 157](https://history.state.gov/historicaldocuments/frus1958-60v16/d157) (Anderson to Parsons, Dec. 9; n.8: telegram 789 to Bangkok, Dec. 3, Central Files 651H.92/12–360). Made public: FRUS 1958–60, XVI (1992). Names: Nong Kimny, Anderson, Sam Sary.'
       tags:
       - name:nong-kimny
       - name:anderson-robert-b
+      - name:sam-sary
 - add:
     entry:
       id: cal.1960-12-06.cambodia
@@ -794,10 +811,16 @@ ops:
       thread: vietnam
       also:
       - vietnam-diplomacy
-      c: 'CIA information report on alternate political leadership for Vietnam, from information of November, a source received Dec. 3. After the coup of Nov. 11–12 the army is the likeliest source: Duong Van Minh is the strongest, with Khanh, Tran Van Don, Thai Quang Hoang and Ton That Dinh; Vice President Tho would be a figurehead; Nhu would count through the Can Lao; Can might hold Central Vietnam; the Caravelle group, the Dai Viets and the exiles are weak; the Can Lao labor group under Tran Quoc Buu and Le Van Dong could join a general. Diem''s death would bring an interregnum; the April 1961 presidential election is the critical date.'
-      n: '[FRUS 1958–60, I, doc. 263](https://history.state.gov/historicaldocuments/frus1958-60v01/d263) (information report, Dec. 9; Saigon Embassy Files, Lot 65 F 115; Confidential; Noforn). Made public: FRUS 1958–60, I (1986). Names: Durbrow. Check: the date of the report; it carries marginal notes in Mendenhall''s and Durbrow''s hands.'
+      c: 'CIA information report on alternate political leadership for Vietnam, from information of November, a source received Dec. 3. After the coup of Nov. 11–12 the army is the likeliest source: Dương Văn Minh is the strongest, with Nguyễn Khánh, Trần Văn Đôn, Thái Quang Hoàng and Tôn Thất Đính; Vice President Thọ would be a figurehead; Nhu would count through the Can Lao; Cẩn might hold Central Vietnam; the Caravelle group, the Dai Viets and the exiles are weak; the Can Lao labor group under Trần Quốc Bửu and Lê Văn Đồng could join a general. Diệm''s death would bring an interregnum; the April 1961 presidential election is the critical date.'
+      n: '[FRUS 1958–60, I, doc. 263](https://history.state.gov/historicaldocuments/frus1958-60v01/d263) (information report, Dec. 9; Saigon Embassy Files, Lot 65 F 115; Confidential; Noforn). Made public: FRUS 1958–60, I (1986). Names: Durbrow, Dương Văn Minh, Nguyễn Khánh, Trần Văn Đôn, Tôn Thất Đính, Trần Quốc Bửu, Lê Văn Đồng. Check: the date of the report; it carries marginal notes in Mendenhall''s and Durbrow''s hands.'
       tags:
       - name:durbrow-elbridge
+      - name:duong-van-minh
+      - name:nguyen-khanh
+      - name:tran-van-don
+      - name:ton-that-dinh
+      - name:tran-quoc-buu
+      - name:le-van-dong
 - add:
     entry:
       id: cal.1960-12-09.vietnam-3
@@ -825,8 +848,6 @@ ops:
       thread: vietnam
       also:
       - defense
-      follows:
-      - cal.1960-12-09.vietnam-3
       c: 'Felt to Lansdale, with Deputy Secretary Douglas informed: they are not in tune on the purpose of the trip. Felt does not want information on the security situation, which he has; he wants Lansdale''s influence used for the national plan that Washington has approved and Durbrow has tried to get Diệm to adopt, to work on him as a trusted confidant to change his fixations. If that takes time to learn what lies beneath the surface, Lansdale should take it; otherwise Felt would not favor a quick trip.'
       n: '[FRUS 1958–60, I, doc. 264](https://history.state.gov/historicaldocuments/frus1958-60v01/d264) (telegram 102203Z, 12:03 p.m.; Lansdale Papers, Hoover Institution; Confidential; Personal). Made public: FRUS 1958–60, I (1986). Names: Felt, Lansdale, Douglas, Durbrow.'
       tags:
@@ -975,8 +996,6 @@ ops:
       date: '1960-12-08'
       place: quito
       thread: latin-america
-      follows:
-      - cal.1960-12-07.latin-america-4
       c: Chiriboga replies to Herter in an eight-page telegram, in Spanish.
       n: '[FRUS 1958–60, V, microfiche supp., doc. EC–22](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ec_d22) (n.4: ARA/EP Files, Lot 67 D 566, "Peru Relations—Peru-Ecuador Boundary"). Made public: FRUS 1958–60, V, microfiche supp. (1991). Names: Chiriboga, Herter. Check: what it says; the text is not printed here.'
       tags:
@@ -989,8 +1008,6 @@ ops:
       date: '1960-12-09'
       place: rio-de-janeiro
       thread: latin-america
-      follows:
-      - cal.1960-12-08.latin-america-2
       c: The Brazilian Foreign Office, for the guarantor countries of the Rio Protocol, appeals to Ecuador and Peru to remove all causes of tension between them and create an atmosphere of goodwill, offering every assistance.
       n: '[FRUS 1958–60, V, microfiche supp., doc. EC–22](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ec_d22) (n.3: telegram 758 from Rio de Janeiro, Dec. 9; Central Files 622.233/12–960). Made public: FRUS 1958–60, V, microfiche supp. (1991).'
       tags: []
@@ -1099,7 +1116,6 @@ ops:
       thread: latin-america
       also:
       - cuba
-      - international-law
       c: Herter asks Eisenhower to authorize him to seek Honduras's agreement to submit the dispute over sovereignty of the Swan Islands to the International Court of Justice. The dispute, inflamed in Honduras, threatens relations and the Villeda Morales government; Cuba is agitating it, partly for the anti-Castro station on one island. Herter holds there is no compromise and that the United States has the better claim and will probably win. Defense and the CIA have no objection.
       n: '[FRUS 1958–60, V, microfiche supp., doc. HO–22](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ho_d22) (memorandum, Confidential; Whitman File, Dulles-Herter Series). Made public: FRUS 1958–60, V, microfiche supp. (1991). Names: Herter, Eisenhower, Villeda Morales.'
       tags:
@@ -1115,8 +1131,6 @@ ops:
       thread: latin-america
       also:
       - cuba
-      follows:
-      - cal.1960-12-08.latin-america-3
       c: The Department of State is authorized to proceed with the approach to Honduras on submitting the Swan Islands dispute to the International Court.
       n: '[FRUS 1958–60, V, microfiche supp., doc. HO–22](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/ho_d22) (n.5: handwritten notation on the carbon copy; Project Clean-Up). Made public: FRUS 1958–60, V, microfiche supp. (1991). Names: Eisenhower. Check: who gave the authority; the notation does not say.'
       tags:
@@ -1147,8 +1161,6 @@ ops:
       thread: latin-america-dominican-republic
       also:
       - latin-america
-      follows:
-      - cal.1960-12-08.latin-america-dominican-republic
       c: State is informed of the President's approval of the proposed U.S. position on extending the embargo on the Dominican Republic to petroleum, trucks and spare parts.
       n: '[FRUS 1958–60, V, microfiche supp., doc. DR–30](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/dr_d30) (n.3: handwritten notation, "9 December 60, State informed of President''s approval"). Made public: FRUS 1958–60, V, microfiche supp. (1991). Names: Eisenhower.'
       tags:
@@ -1395,11 +1407,12 @@ ops:
       id: cal.1960-12-08.defense-7
       when: By Dec. 8
       date: '1960-12-08'
+      place: omaha
       thread: defense
       also:
       - transition-and-staff-nsc
       c: Kennedy is briefed at Omaha, apparently at Strategic Air Command, and is concerned afterward that the United States has an over-kill capability and too many targets.
-      n: '[FRUS 1958–60, III, doc. 129](https://history.state.gov/historicaldocuments/frus1958-60v03/d129) (item 2, Eisenhower''s account to the Council). Made public: FRUS 1958–60, III (1996). Names: Kennedy, Eisenhower. Check: the day, the place and what was briefed; the account is Eisenhower''s alone.'
+      n: '[FRUS 1958–60, III, doc. 129](https://history.state.gov/historicaldocuments/frus1958-60v03/d129) (item 2, Eisenhower''s account to the Council). Made public: FRUS 1958–60, III (1996). Names: Kennedy, Eisenhower. Check: the day and what was briefed; the account is Eisenhower''s alone.'
       tags:
       - name:kennedy-john-f
       - name:eisenhower-dwight-d
@@ -1566,6 +1579,12 @@ ops:
       tags:
       - name:quinim-pholsena
       - name:brown-winthrop-g
+      time_range:
+      - 1960-12-09T05:00Z
+      - 1960-12-09T11:00Z
+      time_band: afternoon
+      time_zone: Asia/Bangkok
+      range_basis: record
 - add:
     entry:
       id: cal.1960-12-09.laos-9
@@ -1574,10 +1593,17 @@ ops:
       place: vientiane
       thread: laos
       c: By nightfall over a quarter of the deputies, Somsanith among them, should be at Savannakhet. Brown authorizes a CAT aircraft to lift them there from Udorn; Corcoran goes to Savannakhet to contact them and press the Assembly to act. The Embassy urges the King to approve openly their meeting outside Vientiane or Luang Prabang.
-      n: '[FRUS 1958–60, XVI, doc. 482](https://history.state.gov/historicaldocuments/frus1958-60v16/d482) (telegram 1102, para. 5). Made public: FRUS 1958–60, XVI (1992). Names: Brown, Corcoran. Check: the number of deputies: the text says over a fourth.'
+      n: '[FRUS 1958–60, XVI, doc. 482](https://history.state.gov/historicaldocuments/frus1958-60v16/d482) (telegram 1102, para. 5). Made public: FRUS 1958–60, XVI (1992). Names: Brown, Corcoran, Somsanith. Check: the number of deputies: the text says over a fourth.'
       tags:
       - name:brown-winthrop-g
       - name:corcoran-charles-a
+      - name:somsanith
+      time_range:
+      - 1960-12-08T23:00Z
+      - 1960-12-09T12:00Z
+      time_band: daytime
+      time_zone: Asia/Bangkok
+      range_basis: record
 - add:
     entry:
       id: cal.1960-12-09.laos-10
@@ -1590,15 +1616,21 @@ ops:
       tags:
       - name:phoumi-nosavan
       - name:brown-winthrop-g
+      time_range:
+      - 1960-12-08T23:00Z
+      - 1960-12-09T12:00Z
+      time_band: daytime
+      time_zone: Asia/Bangkok
+      range_basis: record
 - add:
     entry:
       id: cal.1960-12.cambodia
-      when: Mid-Dec.
+      when: Dec., about the middle
       date: 1960-12
-      at: toward the middle of the month
+      at: after 1960-12-09
       place: peking
       thread: cambodia
-      c: Sihanouk is to visit Communist China toward the middle of December. The Department expects him to sign a friendship and non-aggression pact there, or worse, and perhaps get further aid, possibly for the Phnom Penh–Sihanoukville railroad.
+      c: Sihanouk is to visit Communist China toward the middle of the month. The Department expects him to sign a friendship and non-aggression pact there, or worse, and perhaps get further aid, possibly for the Phnom Penh–Sihanoukville railroad.
       n: '[FRUS 1958–60, XVI, doc. 157](https://history.state.gov/historicaldocuments/frus1958-60v16/d157) (Anderson to Parsons, Dec. 9). Made public: FRUS 1958–60, XVI (1992). Names: Sihanouk, Anderson. Check: that he signed; the memorandum gives expectation only.'
       tags:
       - name:norodom-sihanouk
