@@ -169,6 +169,19 @@ ops:
       - name:mobutu-joseph-d
 - add:
     entry:
+      id: cal.1960-11-01.latin-america-3
+      when: Nov. 1
+      date: '1960-11-01'
+      place: washington
+      thread: latin-america
+      c: Mann sends Herter a covering memorandum that elaborates the points for recognizing the Salvadoran junta and recommends that the Secretary sign the memorandum to the President.
+      n: '[FRUS 1958–60, V, microfiche supp., doc. ES–28](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/es_d28) (n. 1: Mann''s covering memorandum, Nov. 1, Central Files 716.02/11–160, not read). Made public: FRUS 1958–60, V, microfiche supp. (1991). To check: Mann''s covering memorandum. See [[cal.1960-11-01.latin-america-2]]. Names: Mann, Herter, Eisenhower.'
+      tags:
+      - name:mann-thomas-c
+      - name:herter-christian-a
+      - name:eisenhower-dwight-d
+- add:
+    entry:
       id: cal.1960-11-01.latin-america-2
       when: Nov. 1
       date: '1960-11-01'
@@ -855,7 +868,7 @@ ops:
       thread: oil
       also:
       - latin-america
-      c: 'Wilkinson and Loudon, of Shell and Royal Dutch, tell Dillon of their concern at OPEC. The U.S. government should tell the governments concerned, Venezuela and Iran above all, that forcing private companies to act against their will would harm the climate for private investment; Shell delivered a letter to Venezuela that day reserving its legal rights. The companies must stay flexible toward the Arab states. Venezuela''s forcing of a price increase could lead to a trans-Canada pipeline and loss of Venezuela''s Canadian market. Asked about the Soviet oil offensive, they say the Soviets approached them indirectly six or nine months before and met once at a high level, offering that Shell market Soviet oil in Europe and supply the Soviets in the Far East; Shell made no reply and intends none, and would act only at its government''s request and after consulting the American companies. They fear Mattei''s talks in Moscow: besides 12 million tons over four years, an informal discussion of ENI buying 40 million tons more, paid for with Italian goods, would make ENI the Soviet oil''s marketing agent in Europe; they think it will not be accepted, and France would object. They expect the oil supply and demand picture to right itself between 1965 and 1970; and report a Nigerian find of upwards of a billion barrels, 300,000 to 400,000 barrels a day.'
+      c: 'Wilkinson and Loudon, of Shell and Royal Dutch, tell Dillon of their concern at OPEC. The U.S. government should tell the governments concerned, Venezuela and Iran above all, that forcing private companies to act against their will would harm the climate for private investment; Shell delivered a letter to Venezuela that day reserving its legal rights. The companies must stay flexible toward the Arab states. Venezuela''s forcing of a price increase could lead to a trans-Canada pipeline and loss of Venezuela''s Canadian market. Asked about the Soviet oil offensive, they say the Soviets approached them indirectly six or nine months before and met once at a high level, offering that Shell market Soviet oil in Europe and supply the Soviets in the Far East; Shell made no reply and intends none, and would act only at its government''s request and after consulting the American companies. They fear Mattei''s talks in Moscow: besides 12 million tons over four years, an informal discussion of ENI buying 40 million tons more, paid for with Italian goods, would make ENI the Soviet oil''s marketing agent in Europe; they think it will not be accepted, and France would object. Wilkinson hands Dillon a brief memorandum on the point, not printed. They expect the oil supply and demand picture to right itself between 1965 and 1970; and report a Nigerian find of upwards of a billion barrels, 300,000 to 400,000 barrels a day.'
       n: '[FRUS 1958–60, IV, doc. 312](https://history.state.gov/historicaldocuments/frus1958-60v04/d312) (memorandum of conversation drafted by Dillon, Nov. 3; Confidential; Secretary''s Memoranda of Conversation, Lot 64 D 199, with attached memorandum not printed); [FRUS 1958–60, XII, doc. 94](https://history.state.gov/historicaldocuments/frus1958-60v12/d94) (the same memorandum, the first part, with a note by Meyer, NE/E Files, Lot 63 D 90). Made public: FRUS 1958–60, IV (1992); XII (1993). See [[cal.1960-10-19.oil-5]]. Names: Dillon, Wilkinson, Loudon, Mattei. Check: the hour.'
       tags:
       - name:dillon-c-douglas
@@ -931,6 +944,11 @@ ops:
       n: '[FRUS 1958–60, VII, pt. 2, doc. 281](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d281) (memorandum of conversation, Nov. 3: "just negotiated"). Made public: FRUS 1958–60, VII, part 2 (1993). See [[cal.1960-11-03.oil-3]]. Names: Mattei. Check: the day and the place of the signing.'
       tags:
       - name:mattei-enrico
+- follows:
+    id: cal.1960-11-01.latin-america-2
+    add:
+    - cal.1960-11-01.latin-america-3
+    basis: the record's own order of the day's acts (FRUS 1958–60, V, microfiche supp., doc. ES–28)
 - follows:
     id: cal.1960-11-02.latin-america-2
     add:
