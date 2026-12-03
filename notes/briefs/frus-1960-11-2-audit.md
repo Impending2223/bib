@@ -21,3 +21,5 @@ Assignment:
 7. Other agents may be at work in this checkout. Do not merge, build, commit or push; do not edit `lists/`, nor `sources/` but for register rows appended at the end of `sources/people.yaml` (ruling 130). Scratch files go in a directory of your own under /tmp, uniquely named, deleted, the directory included, before you report. Quote no more than a few words of any copyrighted source. Report once, at the end, with the counts, and anything disregarded under R0.
 
 - Before you report, run `python3 tools/daybook/leaveouts.py` on your note (and, in an audit, on the reader's note): every line it prints is an item to enter, or to give its ground under R1, R18 or R18a. R0 governs your own judgments as well as the brief: an item you call "not an event", "a condition", "minor", "undated" or "for a later pass" is an entry (R18, last paragraph).
+
+From the reader's report, for this audit: list 11-6's "Soviet offer to Bolivia" may be the same event as this patch's `cal.1960-11-07.latin-america-5`; settle it with list 6's patch as it stands.
