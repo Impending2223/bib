@@ -13,7 +13,7 @@ ops:
       c: 'Karl Brandt, of the Council of Economic Advisers, to Randall, at his request: the U.S. is in "great straits" to keep the dollar convertible and trade liberal, after $80 billion to Europe and its technology free. Germany should carry more of NATO''s budget, raise wages and lend to underdeveloped countries; the Six must stop agricultural autarchy, a CCC and cartels, the line of de Gaulle and Adenauer; the U.S. must stem protectionism, press GATT and the OECD for freer trade, push exports, cut aid as Europe raises its own, hold wages. Unless the EEC''s farm turn is stopped, U.S. protectionists will win a retreat from liberal trade. He would tell Erhard and Blessing, due for the IMF meeting, bluntly.'
       n: '[FRUS 1958–60, IV, doc. 134](https://history.state.gov/historicaldocuments/frus1958-60v04/d134) (memorandum, Sept. 21; Eisenhower Library, CFEP Records; attached to Randall''s memorandum of Oct. 12 to the Council, which says he had asked for it after a talk with Brandt). Made public: FRUS 1958–60, IV (1992). Names: Karl Brandt, Randall, Erhard, Blessing, de Gaulle, Adenauer.'
       tags:
-      - name:karl-brandt
+      - name:brandt-karl
       - name:randall-clarence-b
       - name:erhard-ludwig
       - name:blessing-karl
@@ -30,7 +30,7 @@ ops:
       c: At a reception Karl Brandt tells Erhard and Blessing that they are playing a "dangerous game" with agricultural protectionism in the common market. By Brandt's account both are much impressed.
       n: '[FRUS 1958–60, IV, doc. 134](https://history.state.gov/historicaldocuments/frus1958-60v04/d134) (n.1: Brandt to Randall, Oct. 12). Made public: FRUS 1958–60, IV (1992). See [[cal.1960-09-21.trade]]. Names: Karl Brandt, Erhard, Blessing.'
       tags:
-      - name:karl-brandt
+      - name:brandt-karl
       - name:erhard-ludwig
       - name:blessing-karl
 - add:
@@ -44,7 +44,7 @@ ops:
       c: 'Karl Brandt to Randall: reports that at the reception of Sept. 26 he put to Erhard and Blessing the "dangerous game" of agricultural protectionism in the common market. He feels his words added a little weight to what the Secretary of the Treasury and the Under Secretary of State, he is sure, had impressed on them.'
       n: '[FRUS 1958–60, IV, doc. 134](https://history.state.gov/historicaldocuments/frus1958-60v04/d134) (n.1: Brandt''s letter of Oct. 12, Eisenhower Library). Made public: FRUS 1958–60, IV (1992). See [[cal.1960-09-26.trade]]. Names: Karl Brandt, Randall, Erhard, Blessing.'
       tags:
-      - name:karl-brandt
+      - name:brandt-karl
       - name:randall-clarence-b
       - name:erhard-ludwig
       - name:blessing-karl
@@ -288,6 +288,12 @@ ops:
       id: cal.1960-09-21.laos-8
       when: Sept. 21–22
       date: '1960-09-21'
+      time_range:
+      - 1960-09-21T15:00Z
+      - 1960-09-21T17:00Z
+      time_band: night
+      time_zone: Asia/Vientiane
+      range_basis: record
       thread: laos
       c: Phoumi's and Kong Le's troops fight a major engagement at Paksane, 90 miles east of Vientiane, in the night of Sept. 21–22. Phoumi's forces, which took the town a month before, scatter and withdraw after little resistance, though stronger.
       n: '[FRUS 1958–60, XVI, doc. 403](https://history.state.gov/historicaldocuments/frus1958-60v16/d403) (n.2: the Laos situation report of Sept. 22, Eisenhower Library, Staff Secretary Records). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-09-21.laos-3]]. Names: Phoumi, Kong Le.'
@@ -309,6 +315,7 @@ ops:
       - name:souvanna-phouma
       - name:boun-oum-na-champassak
       - name:phoumi-nosavan
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-09-22.laos-3
@@ -543,6 +550,12 @@ ops:
       id: cal.1960-09-21.south-asia
       when: Sept. 21
       date: '1960-09-21'
+      time_range:
+      - 1960-09-21T16:00Z
+      - 1960-09-21T18:00Z
+      time_band: workday midday
+      time_zone: America/New_York
+      range_basis: record
       place: washington
       thread: south-asia
       c: Nepal's Prime Minister Koirala visits Washington, and at a luncheon party sees Don K. Price, who was sent to Kathmandu at the King's request to advise on the organization of his government.
@@ -741,6 +754,7 @@ ops:
       n: '[FRUS 1958–60, IX, doc. 218](https://history.state.gov/historicaldocuments/frus1958-60v09/d218) (Herter, at the dinner of Sept. 23). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-09-23.berlin-and-vienna-2]]. Names: Norstad. Check: the day.'
       tags:
       - name:norstad-lauris
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-09-23.africa-algeria-morocco
@@ -958,8 +972,6 @@ ops:
       date: '1960-09-21'
       place: washington
       thread: yugoslavia
-      follows:
-      - cal.1960-09-20.yugoslavia-2
       c: U.S. and Yugoslav officials, in Washington, discuss the dinar exchange rate reform again. The record gives the subject only.
       n: '[FRUS 1958–60, X, pt. 2, doc. 171](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d171) (n.3). Made public: FRUS 1958–60, X, pt. 2 (1993). See [[cal.1960-09-23.yugoslavia-2]].'
       tags: []
@@ -1116,6 +1128,7 @@ ops:
       - name:dillon-c-douglas
       - name:farland-joseph-s
       - name:de-la-guardia-ernesto-jr
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-09-17.latin-america-panama-4
