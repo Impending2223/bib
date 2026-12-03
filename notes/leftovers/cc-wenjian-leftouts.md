@@ -1,6 +1,6 @@
 # Zhonggong Zhongyang wenjian xuanji, vols. XXXIII and XXXIV, January to July 1960: the left-out items
 
-Patch `inbox/2026-12-02-cc-wenjian-leftouts.yaml`: 18 entries added, 5 follows ops on reports, 1 place-key (Macheng). `./bib patch-check`: 0 errors; the warnings are duplicate flags and "one event?" notes (all to be settled `--take keep`) and polity tags. `./bib fields --patch`: 18 entries, 0 findings. R0: nothing in the brief narrowed the work and nothing was disregarded; the brief's "follows the report" is applied the other way round where the report is the same day (the report comes after the incident it tells), which is a point of order, not a limit.
+Patch `inbox/2026-12-02-cc-wenjian-leftouts.yaml`: 39 entries added, 4 add-words, 10 follows ops on reports, 2 place-keys (Macheng, Jining). `./bib patch-check`: 0 errors; the warnings are duplicate flags and "one event?" notes (all to be settled `--take keep`) and polity tags. `./bib fields --patch`: 39 entries, 0 findings. Second pass: the pages named below were read from the images at 110 dpi. R0: nothing in the brief narrowed the work and nothing was disregarded; the brief's "follows the report" is applied the other way round where the report is the same day (the report comes after the incident it tells), which is a point of order, not a limit.
 
 ## Entered
 
@@ -26,13 +26,33 @@ Patch `inbox/2026-12-02-cc-wenjian-leftouts.yaml`: 18 entries added, 5 follows o
 - The Metallurgy Ministry's February meeting of bureau heads (XXXIV, 208): the report's own "See" entry already stands.
 - The Harbin labor bureau's count and the Peking committee's check of four districts, Tianjin's Heping hardware plant (XXXIV, 458–59): in the tree or told in the wage report's line.
 
+## Entered in the second pass
+
+- January, Li Xiannian's report (XXXIII, 20–25) and the attached request (24): the check of December's town grain sales (`cal.1960-01-13.china-famine-2`). The Public Security (26–27), Finance (28–31) and Agriculture (33–35) reports were read whole; every dated or named act in them is already in the tree.
+- February, the ACFTU report of Feb. 6 (XXXIII, 171–75): the Zhengzhou plants' New Year's Day gatherings (`cal.1960-01-01.china-agriculture-3`), the Shanghai service team (`cal.1960-02-06.china-agriculture-2`), the Harbin Power Machinery Plant's help to Taiyang Island (`-3`) and Wuhan's youth workers (`-4`).
+- June, the Shandong labor report (XXXIV, 394–99): Jining's 18 plants, Pingyin, Zibo's Dingfeng kilns, the Jinan transport company's meetings, the Jinan diesel plant's lost hours, the Qingdao carpet plant, Jinan Steel's housing and Yantai's schools and dormitories (`cal.1960-06-10.china-organization-6` to `-14`).
+- July, the outflow report (XXXIV, 436–39): Chongqing's two ore-dressing plants (`cal.1960-07-15.china-economy-10`).
+- July, the water report (XXXIV, 430–33): the piping at Nishan and Moushan, the cracks at Anti and Doushan, the seepage at Yinhe and Fushui (`cal.1960-07-13.china-agriculture-10` to `-15`).
+
+## Told in a report's line by add-words (conditions and figures)
+
+- The State Economic Commission report of May 28 (XXXIV, 303–05): the Anshan open-hearth repair hours and the quality percentages, on `cal.1960-05-28.china-economy-2`.
+- The labor protection report of May 12 (XXXIV, 340): the mines, plant and firms with no deaths, on `cal.1960-05-12.china-economy-2`; the two mines' names are not given, since the print is unclear at 220 dpi.
+- The Education Ministry report of July 12 (XXXIV, 412): Peking's Girls' No. 11 Middle School, on `cal.1960-07-12.china-propaganda`.
+- The outflow report of July 15 (XXXIV, 437): Baoding's 186 and the Harbin cable plant's 423, on `cal.1960-07-15.china-economy`.
+- Already in the lines when checked: the Huaiyin, Cangkou and Jining counts, the Dongfeng mine, Dezhou and Linyi (Shandong report); the eleven tense reservoirs (flood report); the Hunan counts and the Taiyuan wage (statistical and wage reports); the Ningbo tests, the Peking mess managers and Shaanxi's graft (Youth League report).
+
+## Read and found out of span or already told
+
+- The Health Ministry report of Dec. 16, 1959 (XXXIII, 53–66), the canteen summary (94–98, a 1959 plant account with no date of its own) and the Heilongjiang timber report of Dec. 12, 1959: acts before Jan. 1, 1960 (R1, ruling 121); the Center's lines name them.
+- The investment-contracting report (XXXIII, 154–55): its figures are in `cal.1960-02-16.china-economy`.
+- The January to March notes and the January and February audits were read whole; the March audit and reader note were read for their lists of what was left (acts with their own days were entered by that audit), and the March pages 180–415 were not read again.
+- Not found: the `n` of the new entries carries no Chinese for the two Huainan and Hunan mines (see above).
+
 ## Left out, and the rule
 
-- Qiaodunmen's state on Apr. 15 and the other reservoirs' standings in the flood report (XXXIV, 138–39): a condition on the report's day, not an act or happening (R8a); they stay in the report's line, now with the 11 most tense works.
-- Model mines and plants with years without a death, and the year-counts of Hunan Maozhu, Anhui Lixiaozi, Hebei Tangjiazhuang and Heilongjiang Qinghua (XXXIV, 340): a state of things with no act (R8a), told in the labor protection report's line.
-- The Anshan open-hearth overhaul hours (XXXIV, 304) and the quality percentages (305): figures in the report's substance (R8a); the line already runs to its ruling-114 length.
+- Qiaodunmen's state on Apr. 15 (XXXIV, 138): a condition on the report's day, not an act or happening (R8a); the eleven most tense works are in the report's line.
 - The Shandong ten trucks hauling asbestos and graphite, and the Shanghai pool of late 1959 (XXXIV, 364–65): the first has no day within 1960 on the page, the second is before Jan. 1, 1960 (R1, ruling 121).
-- The Hunan survey of forms per plant and commune (XXXIV, 441) and the Tianjin hardware plant's pay before reform (459): figures in the reports' lines (R8a).
 - Reports forwarded but not printed and with no date of their own: left in the Center's lines behind "To check:" (ruling 126).
 - Acts before Jan. 1, 1960: the Dec. 18, 1959 telephone conference and the like (R1, ruling 121); named in the entries that tell of them.
 - The Jan. 19 and Jan. 27 items, the Feb. 2 telephone conference, the Liaoning symposium, enlarged meeting and telephone conference, and the three forest fires: already entered by the January and April audits.
