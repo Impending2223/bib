@@ -703,7 +703,7 @@ ops:
       tags:
       - name:welch-leo
       - name:collado-emilio-g
-      - name:m-a-wright
+      - name:wright-myron-a
       - name:dillon-c-douglas
       - name:mann-thomas-c
 - add:
@@ -872,7 +872,7 @@ ops:
     text: '[FRUS 1958–60, XV, doc. 176](https://history.state.gov/historicaldocuments/frus1958-60v15/d176) (Herter''s memorandum of Oct. 18: Eisenhower said only that he would take a "new look," and "specifically excluded mediation").'
 - add:
     entry:
-      id: cal.1960-10-15.laos-4
+      id: cal.1960-10-15.laos-10
       when: Oct. 15
       date: '1960-10-15'
       time: 1960-10-15T15:00Z
@@ -891,7 +891,7 @@ ops:
       - name:riley-herbert-d
       - name:savang-vatthana
 - follows:
-    id: cal.1960-10-15.laos-4
+    id: cal.1960-10-15.laos-10
     add:
     - cal.1960-10-15.laos-2
     basis: the telegram numbers (667, then 668)
@@ -901,7 +901,6 @@ ops:
     kind: expand
     set:
       c: 'Luang Prabang, 11:15 a.m. Parsons, Irwin, Riley and Brown see King Savang Vatthana: the army is united against the Pathet Lao; in three or four days the First Region commander will declare against the government, with attacks on the Pathet Lao countrywide and, in Vientiane, action against "certain persons" only. Souvanna, isolated, will have to resign; power would revert to the King, who would name a para-military government, with U.S. arms, money and airlift, command at Savannakhet. Parsons: the U.S. needs a legal authority to answer, lest it be arraigned at the U.N. The King: no ordinance on Soviet relations signed; too late for the government to move to Luang Prabang.'
-      n: '[FRUS 1958–60, XVI, doc. 427](https://history.state.gov/historicaldocuments/frus1958-60v16/d427) (telegram 737 from Vientiane, 9 p.m.; Department of State, Central Files, 751J.00/10–1360; Top Secret; Niact; Limit Distribution; the Embassy''s comment: the King''s optimism to be regarded with caution). [FRUS 1958–60, XVI, doc. 429](https://history.state.gov/historicaldocuments/frus1958-60v16/d429) (Oct. 15: "coup contemplated by King"). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-08-09.laos]]. Names: Parsons, Irwin, Riley, Brown, Savang Vatthana, Souvanna Phouma.'
       tags:
       - name:parsons-j-graham
       - name:irwin-john-n-ii
@@ -941,6 +940,8 @@ ops:
       thread: laos
       c: Attacks on the Pathet Lao are to open countrywide at once, by the King's account of Oct. 13, with declarations against the government throughout the country and, in Vientiane, action against "certain persons" only; "by the weekend."
       n: '[FRUS 1958–60, XVI, doc. 427](https://history.state.gov/historicaldocuments/frus1958-60v16/d427). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-10-13.laos]]. Check: whether it happened.'
+      tags:
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-10-13.laos-8
@@ -962,6 +963,8 @@ ops:
       also:
       - soviet-union
       c: Newspapers report that the Soviet Ambassador is coming to Luang Prabang.
+      tags:
+      - ok:fields-place
       n: '[FRUS 1958–60, XVI, doc. 427](https://history.state.gov/historicaldocuments/frus1958-60v16/d427) (Brown, to the King). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-10-06.laos]]. Check: the papers, and the day.'
 - add:
     entry:
@@ -974,18 +977,9 @@ ops:
       n: '[FRUS 1958–60, XVI, doc. 427](https://history.state.gov/historicaldocuments/frus1958-60v16/d427) ("recently"). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-10-13.laos]]. Names: Savang Vatthana. Check: whether it happened.'
       tags:
       - name:savang-vatthana
-- add:
-    entry:
-      id: cal.1960-10-06.laos-14
-      when: Oct. 6
-      date: '1960-10-06'
-      thread: laos
-      c: The King indicates to Brown that he is unwilling to act to supplant Souvanna's government.
-      n: '[FRUS 1958–60, XVI, doc. 427](https://history.state.gov/historicaldocuments/frus1958-60v16/d427) (Parsons to the King, Oct. 13). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-09-22.laos-2]]. Names: Savang Vatthana, Brown, Souvanna Phouma. Check: the place.'
-      tags:
-      - name:savang-vatthana
-      - name:brown-winthrop-g
-      - name:souvanna-phouma
+- primary:
+    id: cal.1960-10-06.laos-5
+    text: '[FRUS 1958–60, XVI, doc. 427](https://history.state.gov/historicaldocuments/frus1958-60v16/d427) (Parsons to the King, Oct. 13: the "indications given Ambassador Brown October 6 that King was unwilling take action supplant Souvanna government")'
 - check:
     id: cal.1960-10-06.laos
     text: 'Check: the King told Parsons on Oct. 13 that, contrary to Radio Vientiane''s announcement, no royal ordinance approving diplomatic relations with the Soviet Union had been signed or even prepared ([FRUS 1958–60, XVI, doc. 427](https://history.state.gov/historicaldocuments/frus1958-60v16/d427)).'
@@ -1084,7 +1078,7 @@ ops:
       n: '[FRUS 1958–60, XVI, doc. 429](https://history.state.gov/historicaldocuments/frus1958-60v16/d429) (Irwin). Made public: FRUS 1958–60, XVI (1992). Check: the day.'
 - add:
     entry:
-      id: cal.1960-10-18.laos-4
+      id: cal.1960-10-18.laos-7
       when: By Oct. 18
       date: '1960-10-18'
       place: vientiane
@@ -1264,6 +1258,7 @@ ops:
       n: '[FRUS 1958–60, XIV, doc. 243](https://history.state.gov/historicaldocuments/frus1958-60v14/d243) ¶11 ("last week"). Made public: FRUS 1958–60, XIV (1992). See [[cal.1960-10-13.congo-3]]. Names: Welbeck. Check: the day; whether this is the plane of [[cal.1960-10-13.congo-3]].'
       tags:
       - name:welbeck
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-10-15.congo-15
@@ -1398,6 +1393,7 @@ ops:
       tags:
       - name:brandt-willy
       - name:adenauer-konrad
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-10-15.berlin-and-vienna-6
@@ -1644,7 +1640,7 @@ ops:
     text: '[FRUS 1958–60, V, doc. 343](https://history.state.gov/historicaldocuments/frus1958-60v05/d343) (Herter to Eisenhower, Oct. 19: the meeting''s aim and the matters that might be raised; Herter and Mann to attend)'
 - add:
     entry:
-      id: cal.1960-10-19.latin-america-2
+      id: cal.1960-10-19.latin-america-10
       when: By Oct. 19
       date: '1960-10-19'
       thread: latin-america
@@ -1678,6 +1674,8 @@ ops:
       - oil
       c: The El Paso Natural Gas Company applies for permits to build a pipeline wholly in the United States to supply southern California.
       n: '[FRUS 1958–60, V, doc. 343](https://history.state.gov/historicaldocuments/frus1958-60v05/d343) (enclosure). Made public: FRUS 1958–60, V (1991). Check: the day.'
+      tags:
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-10-19.latin-america-6
