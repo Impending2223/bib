@@ -763,3 +763,5 @@ Batch 7 (already in):
 ## Dec. 3, 6:05 a.m. Pacific
 
 The after-merges-3 reader (Sonnet) finished: `inbox/2026-12-03-after-merges-3.yaml`, 61 ops, patch-check 0 errors; its note `notes/leftovers/after-merges-3-2026-12-03.md`. Its Opus audit is running from `notes/briefs/after-merges-3-2026-12-03-audit.md` (the reader's caveats appended). The CC Mar. 1961 Opus audit is running too. When both report: run the audit's combine commands, merge cc-wenjian-1961-03 and after-merges-3 with the guarded chain, drop the untagged register rows, `./bib check`, build in the background, PR to main.
+
+CC Mar. 1961 merged (2f8c4c71). The CC Apr. 1961 reader (Sonnet) is running from `notes/briefs/cc-wenjian-1961-04.md`; its audit brief is `cc-wenjian-1961-04-audit.md` (append the reader's caveats before launching it). The after-merges-3 Opus audit is running.
