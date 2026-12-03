@@ -28,7 +28,9 @@ STYLE
     the first. Blank where no entry writes it so.
  3. names-unknown.tsv: check's own test, called as check calls it (tools/bib/check.py, the 'Names:' lines): each
     token of a calendar entry's 'Names:' line (build.names_line, names_tokens) that Linker.names_resolved leaves
-    unsettled and Linker._named_hits finds no one for. One row a token: the entry id, the token, the entry's tags.
+    unsettled and Linker._named_hits finds no one for. One row a token: the entry id, the token, its kind
+    (unknown_kind: not a name; tagged, the person tagged under a form the token does not fit; untagged), the entry's
+    tags.
  4. frus-untagged.tsv: an entry cites a FRUS document where any of its fields links its address at
     history.state.gov (historicaldocuments/<volume>/<id>; frus_survey.LINK). The document's persons are those
     sources/frus-names lists as named in it or its sender, each by his canonical key (frus-alias). Of them, those the
@@ -104,6 +106,18 @@ def find_name(text, key):
     return None
 
 
+def unknown_kind(token, ntags):
+    """STYLE 3: 'not a name' (a digit, a quotation, characters alone, a lower-case word: the line runs on or is
+    broken); 'tagged' (a word of the token is a word of one of the entry's tags: the person is tagged, his form is not
+    the token's); else 'untagged' (no tag, no entry: a register row and a tag)."""
+    if re.search(r"[0-9\"“”《]", token) or not re.search(r"[A-Z]", plain(token)) or not WORD.search(token):
+        return "not a name"
+    words = {w for w in lives._plain_key(token).split("-") if len(w) > 2}
+    if any(words & set(k.split("-")) for k in ntags):
+        return "tagged"
+    return "untagged"
+
+
 def register_key(listed):
     """STYLE 4: the key a register row would give a person FRUS lists ('Kotlicki, Jan'): his name in its own order
     ('Jan Kotlicki'), as lives._plain_key makes it (jan-kotlicki), the suffix last."""
@@ -162,7 +176,7 @@ def main():
             toks = [t for t, _ in names_tokens(parts[1])]
             for t, h in zip(toks, linker.names_resolved(toks, ntags)):
                 if not h and not linker._named_hits(t):
-                    rows2.append([e["id"], t, " ".join(str(x) for x in e.get("tags") or [])])
+                    rows2.append([e["id"], t, unknown_kind(t, ntags), " ".join(str(x) for x in e.get("tags") or [])])
 
     # 3. FRUS's persons the line writes and the tags leave out
     surnames = {}
@@ -229,14 +243,18 @@ def main():
             for r in rows:
                 fh.write("\t".join(str(x).replace("\t", " ").replace("\n", " ") for x in r) + "\n")
     write("tags-without-entries.tsv", ["key", "entries", "entry", "name", "chars"], rows1)
-    write("names-unknown.tsv", ["entry", "token", "tags"], rows2)
+    write("names-unknown.tsv", ["entry", "token", "kind", "tags"], rows2)
     write("frus-untagged.tsv", ["entry", "document", "person", "key", "register_key", "frus_role", "tags_of_surname"], rows3)
 
     print(f"calendar entries: {len(entries)}")
     print(f"1. tags without entries: {len(rows1)} keys on {sum(r[1] for r in rows1)} tags; "
           f"name found for {sum(1 for r in rows1 if r[3])}")
     print(f"2. names-unknown tokens: {len(rows2)} in {len({r[0] for r in rows2})} entries; "
-          f"{len({r[1] for r in rows2})} distinct tokens")
+          f"{len({r[1] for r in rows2})} distinct tokens; by kind:",
+          {k: sum(1 for r in rows2 if r[2] == k) for k in ("not a name", "tagged", "untagged")},
+          "distinct untagged:", len({r[1] for r in rows2 if r[2] == "untagged"}))
+    print(f"3. of the FRUS rows, with no tag of the surname: {sum(1 for r in rows3 if not r[6])} rows, "
+          f"{len({r[0] for r in rows3 if not r[6]})} entries, {len({r[2] for r in rows3 if not r[6]})} persons")
     print(f"3. FRUS persons untagged: {len(rows3)} rows in {len({r[0] for r in rows3})} entries; "
           f"{len({r[2] for r in rows3})} persons; with no entry: {sum(1 for r in rows3 if not r[3])} rows, "
           f"{len({r[2] for r in rows3 if not r[3]})} persons; a tag of the surname: {sum(1 for r in rows3 if r[6])}")
