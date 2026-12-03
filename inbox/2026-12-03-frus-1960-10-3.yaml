@@ -1863,11 +1863,23 @@ ops:
       date: '1960-10-10'
       place: vientiane
       thread: laos
-      c: 'The Souvanna Phouma government and the Pathet Lao hold an opening meeting. Souvanna''s preconditions: arms restored to the soldiers disarmed at Sam Neua, and the government''s authority there restored. The Pathet Lao is to answer on Oct. 12.'
-      n: '[FRUS 1958–60, XVI, doc. 425](https://history.state.gov/historicaldocuments/frus1958-60v16/d425) (Brown, Oct. 11: "opening meeting yesterday"). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-10-11.laos-4]]. Names: Souvanna Phouma, Brown. Check: the place and the Pathet Lao''s answer.'
+      c: 'The Souvanna Phouma government and the Pathet Lao hold an opening meeting. Souvanna''s preconditions: arms restored to the soldiers disarmed at Sam Neua, and the government''s authority there restored.'
+      n: '[FRUS 1958–60, XVI, doc. 425](https://history.state.gov/historicaldocuments/frus1958-60v16/d425) (Brown, Oct. 11: "opening meeting yesterday"). Made public: FRUS 1958–60, XVI (1992). Names: Souvanna Phouma, Brown. Check: the place.'
       tags:
       - name:souvanna-phouma
       - name:brown-winthrop-g
+- add:
+    entry:
+      id: cal.1960-10-12.laos-2
+      when: Oct. 12
+      date: '1960-10-12'
+      place: vientiane
+      thread: laos
+      c: 'The Pathet Lao to answer Souvanna Phouma''s preconditions: arms restored to the soldiers disarmed at Sam Neua, and the government''s authority there.'
+      n: '[FRUS 1958–60, XVI, doc. 425](https://history.state.gov/historicaldocuments/frus1958-60v16/d425) (Souvanna to Brown, Oct. 11: "PL would answer tomorrow"). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-10-10.laos]], [[cal.1960-10-12.laos]]. Names: Souvanna Phouma. Check: whether and how they answered.'
+      tags:
+      - name:souvanna-phouma
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-11.laos-3
@@ -1882,39 +1894,12 @@ ops:
       range_basis: record
       thread: laos
       c: Souvanna's cabinet discusses a move to Luang Prabang; nearly all agree. Inpeng, Finance Minister, is charged with the preparations, and General Ouane Rattikone with the government's security.
-      n: '[FRUS 1958–60, XVI, doc. 425](https://history.state.gov/historicaldocuments/frus1958-60v16/d425) (Souvanna to Parsons, Oct. 11: "this morning"). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-10-11.laos-4]]. Names: Inpeng, Ouane Rattikone, Souvanna Phouma, Parsons. Check: the cabinet''s decision.'
+      n: '[FRUS 1958–60, XVI, doc. 425](https://history.state.gov/historicaldocuments/frus1958-60v16/d425) (Souvanna to Parsons, Oct. 11: "this morning"). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-10-10.laos]]. Names: Inpeng, Ouane Rattikone, Souvanna Phouma, Parsons. Check: the cabinet''s decision.'
       tags:
       - name:inpeng
       - name:ouane-rattikone
       - name:souvanna-phouma
       - name:parsons-j-graham
-- add:
-    entry:
-      id: cal.1960-10-11.laos-4
-      when: Oct. 11
-      date: '1960-10-11'
-      place: vientiane
-      time_range:
-      - 1960-10-11T12:00Z
-      - 1960-10-11T15:00Z
-      time_band: evening
-      time_zone: Asia/Vientiane
-      range_basis: record
-      thread: laos
-      also:
-      - thailand
-      c: 'Brown takes Parsons, John Irwin and Admiral Riley to Souvanna Phouma, a two-hour talk. Parsons: the aim of U.S. aid is to unify the non-Communist Lao to face the Pathet Lao from strength; Moscow''s Ambassador is about to arrive with a large credit of little real value. Souvanna defends his 1956–57 policy, wants talks with the Pathet Lao to carry out the 1957 accords before they ask more, and would contain it by educating the rural people, not by arms. Asked about the proposals, he says the cabinet is nearly agreed to go to Luang Prabang; Phoumi has only to acknowledge the legal government; he suspects a plot between Phoumi and Sarit, which Parsons doubts. He is bitter that friends of Laos help Phoumi set up a base at Pakse. Parsons cannot tell whether he accepts the proposals from the Kong Le and Pathet Lao danger or for the aid.'
-      n: '[FRUS 1958–60, XVI, doc. 425](https://history.state.gov/historicaldocuments/frus1958-60v16/d425) (Brown''s telegram 729, midnight; Top Secret; Niact; received 6:58 p.m. Oct. 12). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-10-09.laos]], [[cal.1960-10-12.laos]]. Names: Brown, Parsons, Irwin, Riley, Souvanna Phouma, Phoumi, Sarit, Abramov, Kong Le. Check: the talk''s hour and place; the conflict with the entry for Oct. 12.'
-      tags:
-      - name:brown-winthrop-g
-      - name:parsons-j-graham
-      - name:irwin-john-n-ii
-      - name:riley-herbert-d
-      - name:souvanna-phouma
-      - name:phoumi-nosavan
-      - name:sarit-thanarat
-      - name:abramov-aleksandr-n
-      - name:kong-le
 - add:
     entry:
       id: cal.1960-10-13.laos-6
@@ -1976,3 +1961,29 @@ ops:
 - check:
     id: cal.1960-08-15.africa-3
     text: 'Check: the Bulletin, Oct. 31, 1960, 702 (press release 596), which FRUS cites for it, has Lukens presenting credentials in the Central African Republic, Chad and Gabon, and does not name the Republic of Congo.'
+- edit:
+    id: cal.1960-10-12.laos
+    base: d6f5860c
+    kind: correct
+    set:
+      when: Oct. 11
+      date: '1960-10-11'
+      place: vientiane
+      time_range:
+      - 1960-10-11T12:00Z
+      - 1960-10-11T15:00Z
+      time_band: evening
+      time_zone: Asia/Vientiane
+      range_basis: record
+      c: 'Brown takes Parsons, Assistant Secretary for Far Eastern Affairs, John Irwin and Admiral Riley to Souvanna Phouma, late in the day, two hours. Parsons: U.S. aid aims to unify the non-Communist Lao to face the Pathet Lao from strength; the Soviet Ambassador, about to arrive, will offer a large credit of little real value. Souvanna defends his 1956–57 policy; talks with the Pathet Lao must carry out the 1957 accords before they ask more; containment by educating the rural people, not by arms. On the conditions: the cabinet nearly agreed to move to Luang Prabang; Phoumi has only to acknowledge the legal government; he suspects a Phoumi–Sarit plot. He resents friends of Laos helping Phoumi build a base at Pakse.'
+      n: '[FRUS 1958–60, XVI, doc. 425](https://history.state.gov/historicaldocuments/frus1958-60v16/d425) (Parsons''s report, Brown''s telegram 729, Oct. 11, midnight: "late today"; Top Secret; Niact; received 6:58 p.m. Oct. 12). [[w.guan-vietnamese-communists-relations-with]], 165–166 (Parsons''s visit). Made public: FRUS 1958–60, XVI (1992). The record dates it Oct. 11: Brown''s telegram 729, sent at midnight that day, has the talk "late today." See [[cal.1960-10-08.laos]], [[cal.1960-10-09.laos]], [[cal.1960-10-10.laos]], [[cal.1960-10-11.laos-2]], [[cal.1960-10-11.laos-3]]. Names: Brown, Parsons, Irwin, Riley, Souvanna Phouma, Phoumi Nosavan, Sarit. Check: Guan gives Oct. 12, and the conditions as the talks with the NLHX suspended, reconciliation with Phoumi''s faction and the capital moved to Luang Prabang, Souvanna finding none acceptable. Check: the Soviet Ambassador, whom the record does not name.'
+      tags:
+      - polity:us
+      - polity:la
+      - name:brown-winthrop-g
+      - name:parsons-j-graham
+      - name:irwin-john-n-ii
+      - name:riley-herbert-d
+      - name:souvanna-phouma
+      - name:phoumi-nosavan
+      - name:sarit-thanarat
