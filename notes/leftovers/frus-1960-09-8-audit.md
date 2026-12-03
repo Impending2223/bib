@@ -1,8 +1,8 @@
 # FRUS Sept. 21–23, 1960, list 8: the audit
 
-Patch: `inbox/2026-12-03-frus-1960-09-8.yaml`. The reader's patch had 106 ops (91 adds, 5 edits, 3 add-words, 3 primary, 2 names, 1 follows, 1 check). After the audit it has 138 ops (118 adds, 5 edits, 3 add-words, 7 primary, 2 check, 2 follows, 1 names). `./bib patch-check`: 0 errors. The ledger holds every new id under the patch's name; the four struck ids are released.
+Patch: `inbox/2026-12-03-frus-1960-09-8.yaml`. The reader's patch had 106 ops (91 adds, 5 edits, 3 add-words, 3 primary, 2 names, 1 follows, 1 check). After the audit it has 138 ops (117 adds, 6 edits, 3 add-words, 7 primary, 2 check, 2 follows, 1 names). `./bib patch-check`: 0 errors. The ledger holds every new id under the patch's name; the five struck ids are released.
 
-What was read: the 30 documents of `notes/frus-reading/1960-09-8.tsv`, whole, with their source notes and footnotes; the reader's patch, note and brief; the calendar's entries of each day the patch touches; the ledger; and the open patches `2026-12-03-frus-1960-09-6`, `-7`, `-9`, `-10`, `-11`, `after-merges`, `name-tags-4` and `name-tags-5`.
+What was read: the 30 documents of `notes/frus-reading/1960-09-8.tsv`, whole, with their source notes and footnotes; the reader's patch, note and brief; the calendar's entries of each day the patch touches; the ledger; and the open patches `2026-12-03-frus-1960-09-6`, `-7`, `-9`, `-10`, `-11`, `after-merges`, `name-tags-4` and `name-tags-5`. Patch 11 merged while this audit ran; its entries were checked again in the tree.
 
 ## The two covering memoranda
 
@@ -34,9 +34,10 @@ What was read: the 30 documents of `notes/frus-reading/1960-09-8.tsv`, whole, wi
 - `cal.1960-09-23.europe-and-the-alliance-2`: Herter's meeting with Luns is already entered in patch 9 (`cal.1960-09-23.indonesia-3`); a `primary` on that entry replaces it.
 - `cal.1960-09-23.berlin-and-vienna`: wrong day; replaced by `cal.1960-09-22.berlin-and-vienna-4`.
 - `cal.1960-09-21.europe-and-the-alliance-turkey-2`: the publication of the letters, dated by Sarper "about a month" after July 8; replaced by `cal.1960-08.europe-and-the-alliance-turkey` (Aug., early).
+- `cal.1960-09-21.laos-8`, the Paksane engagement of the night of Sept. 21–22: patch 11, now merged, entered the same engagement as `cal.1960-09-28.laos-4` ("By Sept. 28", from Dillon's report of Sept. 29). The add is turned into an `edit` (`kind: correct`) of that entry, which gives it the night of Sept. 21–22 from XVI 403 n.2, the range, and both cites.
 - The add-words and names ops on `cal.1960-09-22.berlin-and-vienna` (folded into the edit), and the check on `cal.1960-09-18.congo` (patch 6's edit already moves that entry to Sept. 20).
 
-## Entries added (31)
+## Entries added (31) and edits added (1)
 
 - Trade and economic defense (IV 350, IV 134): the Council's approval of the advisory committee's recommendation, split from it (By July 12); Randall's talk with Burgess on COCOM (By Sept. 21); Mueller's ban on jeeps and crop-dusters for Cuba (By Sept. 21); COCOM's second annual review, due about a week later (Sept., late); Schwarz defeating Mansholt's moderation, and de Gaulle giving in to the farm organizations (By Sept. 21, Brandt's account).
 - Oil (XII 91): Mueller's visit to Libya and its oil experts, Randall's talk with oil experts at the Embassy in Libya, Libya's rule on releasing acreage (all By Sept. 21).
@@ -57,11 +58,10 @@ What was read: the 30 documents of `notes/frus-reading/1960-09-8.tsv`, whole, wi
 
 - `primary` on `cal.1960-09-17.latin-america-panama-8` (patch 6): PM–60, Tab A. That entry holds Farland's report and the Department's same-day reply; under R17 the reply is this patch's `cal.1960-09-17.latin-america-panama-5`, and the merge should cut the reply's sentence from patch 6's line.
 - `primary` on `cal.1960-09-23.indonesia-3` (patch 9): II 184 n.2.
-- For the merger, not in the patch: patch 11's `cal.1960-09-29.europe-and-the-alliance-turkey-2` and `-3` are not in the ledger, so patch-check refuses ops on them. Once claimed, each should take a primary from X pt. 2 377 (Sarper, Sept. 21: the Committee chose its course "some fifteen days ago", about Sept. 6; power to pass by Oct. 29, 1961), and `-2` a check on the day.
 
 ## Events also entered in other open patches
 
-- Patch 11's `cal.1960-09-29.laos-3` (By Sept. 29, Kong Le turns Phoumi back at Paksane) is the engagement of the night of Sept. 21–22, this patch's `cal.1960-09-21.laos-8`, which the record dates. A true duplicate: keep this patch's, `./bib combine cal.1960-09-21.laos-8 cal.1960-09-29.laos-3`. The tree's `cal.1960-09.laos-2` (the offensive's failure, late September) is broader and distinct.
+- Patch 11, now merged, already cites X pt. 2 377 in the Committee of National Union's decision (`cal.1960-09.europe-and-the-alliance-turkey`, Sept., early) and in the postponement of the elections (`cal.1960-09-21.europe-and-the-alliance-turkey-4`), so no op is needed on them. The tree's `cal.1960-09.laos-2` (the offensive's failure, late September) is broader than the Paksane engagement and distinct.
 - Patch 9's `cal.1960-09-23.laos` (embassy officers at Savannakhet, the morning) is the trip Hollis and Fromer put off on Sept. 22; no entry added for it here.
 - Patch 9's `cal.1960-09-23.laos-3` (the three Foreign Ministers on Laos) is probably a part of this patch's dinner, `cal.1960-09-23.europe-and-the-alliance`; the merger should set `part_of` if the memorandum bears it out.
 - Patch 7's `cal.1960-09-21.vietnam-2` and patch 6's `cal.1960-09-21.congo` are matters of the 460th NSC meeting; the merger should make them parts of `cal.1960-09-21.defense-3`.
@@ -69,7 +69,7 @@ What was read: the 30 documents of `notes/frus-reading/1960-09-8.tsv`, whole, wi
 
 ## Duplicate flags
 
-Every "duplicate" and "one event?" flag patch-check prints is distinct: `--take keep`. They are same-day entries of one thread that record separate acts (the parts of the 460th NSC meeting, the Laos entries of Sept. 21 and 22, the Sept. 21 Turkey entries, the Yugoslav entries of Sept. 23, the Nepal and Panama entries), or tree entries of the same day on other matters (Newbegin's appointment of Aug. 27, the Esso price cut of Aug. 9, the continental-defense action of Sept. 21, Tito's call of Sept. 22, the Sino-Soviet talks of Sept. 22, the Soviet statements on Laos). The one true duplicate is the Paksane pair above, which patch-check does not flag because the dates differ.
+Every "duplicate" and "one event?" flag patch-check prints is distinct: `--take keep`. They are same-day entries of one thread that record separate acts (the parts of the 460th NSC meeting, the Laos entries of Sept. 21 and 22, the Sept. 21 Turkey entries, the Yugoslav entries of Sept. 23, the Nepal and Panama entries), or tree entries of the same day on other matters (Newbegin's appointment of Aug. 27, the Esso price cut of Aug. 9, the continental-defense action of Sept. 21, Tito's call of Sept. 22, the Sino-Soviet talks of Sept. 22, the Soviet statements on Laos). The new Sept. 21 Turkey entries and Sarper's call are distinct from the merged postponement, `cal.1960-09-21.europe-and-the-alliance-turkey-4`. The one true duplicate, the Paksane engagement, is settled in the patch by the edit above.
 
 ## What waits
 

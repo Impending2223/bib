@@ -455,24 +455,6 @@ ops:
       - ok:fields-place
 - add:
     entry:
-      id: cal.1960-09-21.laos-8
-      when: Sept. 21–22
-      date: '1960-09-21'
-      time_range:
-      - 1960-09-21T12:00Z
-      - 1960-09-21T23:00Z
-      time_band: night
-      time_zone: Asia/Vientiane
-      range_basis: record
-      thread: laos
-      c: In the night of Sept. 21–22 Phoumi's and Kong Le's troops fight a major engagement at Paksane, 90 miles east of Vientiane. Phoumi's forces, the stronger, scatter and withdraw after little resistance.
-      n: '[FRUS 1958–60, XVI, doc. 403](https://history.state.gov/historicaldocuments/frus1958-60v16/d403) (n.2: the Laos situation report of Sept. 22, Eisenhower Library, Staff Secretary Records). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-09-19.laos]]. Names: Phoumi, Kong Le.'
-      tags:
-      - name:phoumi-nosavan
-      - name:kong-le
-      - ok:fields-place
-- add:
-    entry:
       id: cal.1960-08.laos-5
       when: Aug., about the 21st
       date: 1960-08
@@ -1615,6 +1597,26 @@ ops:
       c: The Embassy at Moscow continues its analysis of the future of Soviet foreign policy and of steps the West might take against Soviet gambits. The text is not printed.
       n: '[FRUS 1958–60, IX, doc. 216](https://history.state.gov/historicaldocuments/frus1958-60v09/d216) (n.1: telegram 575 from Moscow, Aug. 27; Department of State, Central Files, 661.00/8–2760; forwarded to Bonn Sept. 2, Department telegram 410). Made public: FRUS 1958–60, IX (1993). See [[cal.1960-08-26.soviet-union]].'
       tags: []
+- edit:
+    id: cal.1960-09-28.laos-4
+    base: e2d4436c
+    kind: correct
+    set:
+      when: Sept. 21–22
+      date: '1960-09-21'
+      time_range:
+      - 1960-09-21T12:00Z
+      - 1960-09-21T23:00Z
+      time_band: night
+      time_zone: Asia/Vientiane
+      range_basis: record
+      c: In the night of Sept. 21–22 Phoumi's and Kong Le's troops fight a major engagement at Paksane, 90 miles east of Vientiane. Phoumi's forces, the stronger, scatter and withdraw after little resistance, a serious reverse. Some three companies of Pathet Lao troops fought beside the Vientiane troops there, it is admitted by Sept. 29, Dillon tells the NSC.
+      n: '[FRUS 1958–60, XVI, doc. 403](https://history.state.gov/historicaldocuments/frus1958-60v16/d403) (n.2: the Laos situation report of Sept. 22, Eisenhower Library, Staff Secretary Records). Made public: FRUS 1958–60, XVI (1992). [FRUS 1958–60, XVI, doc. 410](https://history.state.gov/historicaldocuments/frus1958-60v16/d410) (Dulles; Dillon, Sept. 29: the Pathet Lao companies). See [[cal.1960-09-19.laos]]. FRUS 1958–60, XVI, doc. 403 n.2 dates the engagement to the night of Sept. 21–22, which the earlier line dated only by Dillon''s report of Sept. 29. Names: Phoumi, Kong Le, Dillon.'
+      tags:
+      - name:kong-le
+      - name:phoumi-nosavan
+      - name:dillon-c-douglas
+      - ok:fields-place
 - edit:
     id: cal.1960-09-21.berlin-and-vienna
     base: 8d1d778b
