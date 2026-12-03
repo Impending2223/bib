@@ -359,12 +359,9 @@ ops:
         thread: soviet-union-un
         follows:
           - cal.1960-09-16.soviet-union-un
-        time: 1960-09-16T19:00Z
-        time_zone: America/New_York
-        time_approx: true
         c: 'McSweeney to Stoessel, for Herter: the Soviet note Kornienko handed Kohler that afternoon differs markedly in tone from the Soviet statement of Sept. 13. It regrets the unfriendly spirit of the restrictions on Khrushchev but accepts them, and reads as a plea for return to the pre-summit relations of the two states, in places like Khrushchev''s letters to Eisenhower before May and perhaps drafted by him: disarmament, the two great atomic powers, "we" and "our." It refers sharply to the U-2 and, where Soviet propaganda would, leaves out the RB-47.'
         n: '[FRUS 1958–60, II, doc. 164](https://history.state.gov/historicaldocuments/frus1958-60v02/d164) (Confidential; drafted by Barnes, initialed for McSweeney by Boster, initialed by Herter; Stoessel brought it to Herter Sept. 17; Washington National Records Center, RG 59, Conference Files: FRC 83–0068, CF 1772). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-16.soviet-union-un]]. The order: after [[cal.1960-09-16.soviet-union-un]], the memorandum reports Kornienko''s call ''this afternoon''. Names: McSweeney, Stoessel, Kornienko, Kohler, Khrushchev, Herter, Eisenhower.'
-        tags: [name:mcsweeney-john-m, name:stoessel-walter-j-jr, name:kornienko-georgi-m, name:kohler-foy-d, name:khrushchev-nikita-s, name:herter-christian-a, name:eisenhower-dwight-d]
+        tags: [name:mcsweeney-john-m, name:stoessel-walter-j-jr, name:kornienko-georgi-m, name:kohler-foy-d, name:khrushchev-nikita-s, name:herter-christian-a, name:eisenhower-dwight-d, ok:fields-time]
   - add:
       entry:
         id: cal.1960-09-17.soviet-union-un-3
@@ -395,9 +392,51 @@ ops:
         also: [soviet-union-un]
         time: 1960-09-18T02:00Z
         time_zone: America/New_York
-        c: 'Wadsworth to the Department, having seen no draft of the President''s address to the General Assembly: the Assembly will turn on a confrontation of Soviet and U.S. policy. Khrushchev will denounce U.S. militarism, pose as peaceful, use disarmament, and court the new African states, who know little of the issues. The address should be a major statement of U.S. policy toward the world and the USSR, setting the tone itself and showing a firm posture; concrete proposals come second. He would include: peace needs world justice under law, and "peaceful coexistence" as the Soviets mean it (subversion and revolution short of attack) is no basis; the open-societies theme; why the U.S. distrusts Soviet word not verified by impartial machinery, and its willingness to be inspected too; inspection with disarmament, in a way no party can frustrate; and a call for Korean unification, since Khrushchev may propose a Korean federation, even a federal solution for Germany, Vietnam and Korea.'
-        n: '[FRUS 1958–60, II, doc. 170](https://history.state.gov/historicaldocuments/frus1958-60v02/d170) (10 p.m., New York; telegram 733; Secret; Niact; received 10:46 p.m.; Department of State, Central Files, 320/9–1760). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-14.united-nations-6]]. Names: Wadsworth, Khrushchev, Eisenhower.'
+        c: 'Wadsworth to the Department, not having seen a draft of Eisenhower''s address to the Assembly: the session will turn on a confrontation of Soviet and U.S. policy; Khrushchev will pose as peaceful, use disarmament, and court the new African states. The address should be a major statement of U.S. policy toward the world and the USSR, setting the tone and showing a firm posture, proposals second: peace needs justice under law, and Soviet "peaceful coexistence" is no basis; a world of open societies; why the U.S. distrusts Soviet word not verified, and will accept the same inspection; inspection with disarmament; a call for Korean unification.'
+        n: '[FRUS 1958–60, II, doc. 170](https://history.state.gov/historicaldocuments/frus1958-60v02/d170) (10 p.m., New York; telegram 733; Secret; Niact; received 10:46 p.m.; Department of State, Central Files, 320/9–1760). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-14.united-nations-6]]; [[cal.1960-09-15.united-nations-5]]. Names: Wadsworth, Eisenhower, Khrushchev.'
         tags: [name:wadsworth-james-j, name:khrushchev-nikita-s, name:eisenhower-dwight-d]
+  - add:
+      entry:
+        id: cal.1960-09-15.united-nations-5
+        when: Sept. 15
+        date: '1960-09-15'
+        place: washington
+        thread: united-nations
+        also: [testing]
+        c: The Department's circular telegram 397 summarizes U.S. disarmament policy for consultations with the African states taking part in the General Assembly for the first time.
+        n: '[FRUS 1958–60, II, doc. 170](https://history.state.gov/historicaldocuments/frus1958-60v02/d170) n.2 (circular telegram 397; Department of State, Central Files, 320/9–1360). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-15.united-nations]]. To check: the telegram.'
+        tags: []
+  - add:
+      entry:
+        id: cal.1960-09-17.soviet-union-un-5
+        when: By Sept. 17
+        date: '1960-09-17'
+        thread: soviet-union-un
+        also: [korea]
+        c: There are indications, USUN reports, that Khrushchev will call for a Korean federation at the General Assembly, perhaps for a federal solution for Germany, Vietnam and Korea too.
+        n: '[FRUS 1958–60, II, doc. 170](https://history.state.gov/historicaldocuments/frus1958-60v02/d170) (Wadsworth: "There are indications"; he "may even propose" the wider federation). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations]]. Names: Khrushchev. Check: the day, and whose indications.'
+        tags: [name:khrushchev-nikita-s, ok:fields-place]
+  - add:
+      entry:
+        id: cal.1960-09-18.united-nations-2
+        when: By Sept. 18
+        date: '1960-09-18'
+        place: nyc
+        thread: united-nations
+        c: Hammarskjöld takes the position that he will set the time of speeches in the general debate by the order in which members inscribe themselves on the list of speakers.
+        n: '[FRUS 1958–60, II, doc. 172](https://history.state.gov/historicaldocuments/frus1958-60v02/d172). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations]]. Names: Hammarskjöld. Check: the day.'
+        tags: [name:hammarskjold-dag]
+  - add:
+      entry:
+        id: cal.1960-09-18.united-nations-3
+        when: By Sept. 18
+        date: '1960-09-18'
+        thread: united-nations
+        follows:
+          - cal.1960-09-18.united-nations-2
+        c: The United States agrees to speak second in the general debate, after Brazil, and, to ease Hammarskjöld's difficulties, to have Eisenhower treated as head of delegation in the scheduling of speakers, not to be made public.
+        n: '[FRUS 1958–60, II, doc. 172](https://history.state.gov/historicaldocuments/frus1958-60v02/d172). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-18.united-nations-2]]. The order: after [[cal.1960-09-18.united-nations-2]], the agreement follows his position on scheduling. Names: Hammarskjöld, Eisenhower. Check: the day.'
+        tags: [name:hammarskjold-dag, name:eisenhower-dwight-d, ok:fields-place]
   - add:
       entry:
         id: cal.1960-09-18.united-nations
@@ -410,9 +449,11 @@ ops:
         also: [soviet-union-un]
         time: 1960-09-18T19:52Z
         time_zone: America/New_York
-        c: 'Herter to USUN on Eisenhower''s appearance before the General Assembly. Hammarskjöld schedules speakers by the order members inscribe; the U.S. has agreed to speak second, after Brazil, and to have the President treated as head of delegation for scheduling only (not to be publicized). It will not have him sit in the U.S. seat through the Brazilian speech: USUN is to arrange that at its end he walk straight to the rostrum, by the rear, front or side, and leave straight from it, so that he does not meet Khrushchev and others face to face.'
-        n: '[FRUS 1958–60, II, doc. 172](https://history.state.gov/historicaldocuments/frus1958-60v02/d172) (3:52 p.m., Washington; telegram 430; Limited Official Use; Priority; drafted by Sisco Sept. 17; Department of State, Central Files, 320/9–1860). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations]]. Names: Herter, Hammarskjöld, Eisenhower, Khrushchev, Sisco.'
-        tags: [name:herter-christian-a, name:hammarskjold-dag, name:eisenhower-dwight-d, name:khrushchev-nikita-s, name:sisco-joseph-j]
+        c: 'Herter to USUN on Eisenhower''s appearance at the General Assembly: the U.S. will not have him sit in the U.S. seat through Brazil''s speech before his own. USUN is to arrange with Hammarskjöld a chief-of-state procedure: at the end of that speech the President walks straight to the rostrum, from rear, front or side, and leaves straight from it, so that he does not meet Khrushchev and others face to face.'
+        n: '[FRUS 1958–60, II, doc. 172](https://history.state.gov/historicaldocuments/frus1958-60v02/d172) (3:52 p.m., Washington; telegram 430; Limited Official Use; Priority; drafted by Sisco Sept. 17; Department of State, Central Files, 320/9–1860). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations]]. The order: after [[cal.1960-09-18.united-nations-3]], the telegram builds on the agreement. Names: Herter, Eisenhower, Hammarskjöld, Khrushchev.'
+        tags: [name:herter-christian-a, name:eisenhower-dwight-d, name:hammarskjold-dag, name:khrushchev-nikita-s]
+        follows:
+          - cal.1960-09-18.united-nations-3
   - add:
       entry:
         id: cal.1960-09-19.united-nations-2
@@ -435,9 +476,11 @@ ops:
         also: [china]
         time: 1960-09-18T01:51Z
         time_zone: America/New_York
-        c: 'Dillon, for the Department, to USUN on Chinese representation: the vote may be closer than U.S. aims require. The new African states are an unknown; India, a traditional sponsor, will not act as one; Soviet sponsorship makes it a cold-war item; Khrushchev and other Communist leaders in New York may press to unseat the Nationalists; some moratorium supporters tire of the impasse. USUN is to seek the best majority, at least last year''s, which would lower Communist prestige. It is to approach Lebanon, Argentina and Bolivia, to keep them firm; the new states and Cyprus (the French to speak for the Nationalists to their former African territories); Iraq, to vote yes, abstain or stay away; Saudi Arabia, Somalia, Tunisia and Laos, who may abstain, to vote yes. Parsons is to see the Malayan delegate Kamil; Yeh will speak with Golda Meir; Libya''s assurance and Ethiopia''s talk in New York are to be sought. The Department has proposed that Herter approach Ireland, Iraq and Tunisia himself, though his time is uncertain.'
-        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169) (9:51 p.m., Washington; telegram 426; Confidential; Priority; drafted by Caprio, cleared by Carson and Penfield, approved by Wallner for Dillon; Department of State, Central Files, 303/9–1760). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations]]. Names: Dillon, Parsons, Yeh, Meir, Wilcox, Herter, Khrushchev, Caprio, Sisco. Check: Kamil is the telegram''s "Dato Nik Kauval [Kamil]," Malaya''s representative.'
-        tags: [name:dillon-c-douglas, name:parsons-j-graham, name:yeh-george-k-c, name:meir-golda, name:wilcox-francis-o, name:herter-christian-a, name:khrushchev-nikita-s, name:caprio-gene-f, name:sisco-joseph-j]
+        c: 'Dillon to USUN on Chinese representation: the vote on the moratorium may be closer than U.S. aims require, the new African states unknown, India declining to sponsor the item, Soviet sponsorship making it a cold-war issue, Khrushchev in New York, some supporters tiring. A majority at least last year''s would lower Communist prestige. USUN is to approach Lebanon, Argentina and Bolivia, to keep them firm; the new African states and Cyprus; Iraq, to vote yes, abstain or stay away; Saudi Arabia, Somalia, Tunisia and Laos, to vote yes. It is to seek Libya''s firm assurance and bring about Aklilu''s talk in New York.'
+        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169) (9:51 p.m., Washington; telegram 426; Confidential; Priority; drafted by Caprio, approved by Wallner for Dillon; Department of State, Central Files, 303/9–1760). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-15.united-nations]]. The order: after [[cal.1960-09-17.united-nations-3]], the telegram says the Department "has proposed" Herter''s approaches (FRUS 1958–60, II, doc. 169 n.3). Names: Dillon, Khrushchev, Aklilu.'
+        tags: [name:dillon-c-douglas, name:khrushchev-nikita-s, name:aklilou-habte-wold]
+        follows:
+          - cal.1960-09-17.united-nations-3
   - add:
       entry:
         id: cal.1960-09-17.united-nations-3
@@ -446,11 +489,92 @@ ops:
         place: washington
         thread: united-nations
         also: [china]
-        follows:
-          - cal.1960-09-17.united-nations-2
         c: 'Wilcox to Herter: he should approach Aiken, Ireland''s Foreign Minister, at the General Assembly about Ireland''s position on Chinese representation.'
-        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169) n.3 (Department of State, Central Files, 303/9–1760). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations-2]]. The order: after [[cal.1960-09-17.united-nations-2]], the memorandum carries out the Department''s proposal in telegram 426 that Herter approach Ireland. Names: Wilcox, Herter, Aiken. Check: the memorandum itself; FRUS gives its recommendation in the note, and finds no record of such a meeting.'
+        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169) n.3 (Department of State, Central Files, 303/9–1760). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations-10]]. To check: the memorandum. Names: Wilcox, Herter, Aiken. Check: FRUS finds no record of a meeting with Aiken.'
         tags: [name:wilcox-francis-o, name:herter-christian-a, name:aiken-frank]
+  - add:
+      entry:
+        id: cal.1960-09-17.united-nations-4
+        when: By Sept. 17
+        date: '1960-09-17'
+        thread: united-nations
+        also: [china]
+        c: The French promise to speak to the delegations of the former French areas of Africa in favor of the Nationalist Government's membership.
+        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations-2]]. Check: the day, and where the promise was given.'
+        tags: [ok:fields-place]
+  - add:
+      entry:
+        id: cal.1960-09-17.united-nations-5
+        when: By Sept. 17
+        date: '1960-09-17'
+        place: addis-ababa
+        thread: united-nations
+        also: [china]
+        c: The Embassy at Addis Ababa reports that Aklilu, Ethiopia's representative, wants to discuss Chinese representation in New York.
+        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations-2]]. To check: the Embassy''s telegram. Names: Aklilu. Check: the day.'
+        tags: [name:aklilou-habte-wold]
+  - add:
+      entry:
+        id: cal.1960-09-17.united-nations-6
+        when: By Sept. 17
+        date: '1960-09-17'
+        place: tripoli
+        thread: united-nations
+        also: [china]
+        c: Libya's responses to the Department's telegrams on Chinese representation are unclear.
+        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations-2]]. To check: the telegrams. Check: the day and the place.'
+        tags: []
+  - add:
+      entry:
+        id: cal.1960-09-17.united-nations-7
+        when: By Sept. 17
+        date: '1960-09-17'
+        thread: united-nations
+        also: [china]
+        c: Yeh, the Nationalist Ambassador, is to speak with Golda Meir on Chinese representation, the Department learns confidentially.
+        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations-2]]. Names: Yeh, Meir. Check: the day, and whether they met.'
+        tags: [name:yeh-george-k-c, name:meir-golda, ok:fields-place]
+  - add:
+      entry:
+        id: cal.1960-09-17.united-nations-8
+        when: By Sept. 17
+        date: '1960-09-17'
+        thread: united-nations
+        also: [china]
+        c: The Israelis suggest that Wilcox talk with Golda Meir on Chinese representation after Yeh does.
+        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169) and n.2 (no record of a Wilcox–Meir conversation found). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations-7]]. Names: Wilcox, Meir, Yeh. Check: the day.'
+        tags: [name:wilcox-francis-o, name:meir-golda, name:yeh-george-k-c, ok:fields-place]
+  - add:
+      entry:
+        id: cal.1960-09-17.united-nations-9
+        when: By Sept. 17
+        date: '1960-09-17'
+        thread: united-nations
+        also: [china]
+        c: Arrangements are made for Parsons to discuss Chinese representation with Malaya's representative, Dato Nik Kamil.
+        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169) ("Dato Nik Kauval [Kamil]"). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations-2]]. Names: Parsons, Kamil. Check: the day.'
+        tags: [name:parsons-j-graham, name:dato-nik-kamil, ok:fields-place]
+  - add:
+      entry:
+        id: cal.1960-09-17.united-nations-10
+        when: By Sept. 17
+        date: '1960-09-17'
+        place: washington
+        thread: united-nations
+        also: [china]
+        c: The Department proposes that Herter himself approach Ireland, Iraq and Tunisia on Chinese representation.
+        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169) and n.3 (no record of a conversation with the Iraqi Delegation found). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations-2]]. Names: Herter. Check: the day; Wilcox''s memorandum of Sept. 17 makes the proposal for Ireland.'
+        tags: [name:herter-christian-a]
+  - add:
+      entry:
+        id: cal.1960-09-17.united-nations-11
+        when: By Sept. 17
+        date: '1960-09-17'
+        thread: united-nations
+        also: [china]
+        c: Reports circulate that Lebanon, Argentina and Bolivia, which voted for the moratorium on Chinese representation in 1959, are growing restive over the issue.
+        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations-2]]. Check: the day, and whose reports.'
+        tags: [ok:fields-place]
   - add:
       entry:
         id: cal.1960-09-20.united-nations-2
@@ -471,8 +595,8 @@ ops:
         thread: united-nations
         also: [china]
         c: Parsons and Kamil, Malaya's representative, talk about Chinese representation.
-        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169) n.2 (memorandum of Parsons''s conversation with Kamil, Sept. 21; Washington National Records Center, RG 59, Conference Files: FRC 83–0068, CF 1766). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations-2]]. Names: Parsons. Check: the memorandum itself, not printed; the place, and what was said.'
-        tags: [name:parsons-j-graham]
+        n: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169) n.2 (memorandum of Parsons''s conversation with Kamil, Sept. 21; Washington National Records Center, RG 59, Conference Files: FRC 83–0068, CF 1766). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-17.united-nations-9]]. To check: the memorandum, for what was said. Names: Parsons, Kamil. Check: the place.'
+        tags: [name:parsons-j-graham, name:dato-nik-kamil]
   - add:
       entry:
         id: cal.1960-10-04.united-nations
@@ -1040,14 +1164,78 @@ ops:
         c: 'The Department to New Delhi, telegram 902, answering Bunker''s proposal: exhaustive study finds no basis on which the civilian package deal could be authorized. Requests for loans for individual items would be considered if India made them, and so weighed against its other loan needs; the U.S. cannot buy rupees for dollars to pay U.S. firms. The Department fears that even if it could compete, India might use Soviet offers of other military items at propaganda prices to press the U.S. to sell below cost, with unpredictable expense.'
         n: '[FRUS 1958–60, XV, doc. 265](https://history.state.gov/historicaldocuments/frus1958-60v15/d265) n.2 (telegram 902, Oct. 5; Department of State, Central Files, 791.5622/8–1260). Made public: FRUS 1958–60, XV (1992). See [[cal.1960-09-17.south-asia]]. Names: Bunker.'
         tags: [name:bunker-ellsworth]
+  - add:
+      entry:
+        id: cal.1960-09-09.soviet-union-un-2
+        when: Sept. 9, evening
+        date: '1960-09-09'
+        place: nyc
+        thread: soviet-union-un
+        also: [united-nations]
+        c: The Mission at the United Nations hands Hammarskjöld a copy of the U.S. aide-mémoire restricting Khrushchev's movements, left with the Soviet Mission the next morning.
+        n: '[FRUS 1958–60, II, doc. 173](https://history.state.gov/historicaldocuments/frus1958-60v02/d173) (the letter to Hammarskjöld). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-10.soviet-union-un]]. Names: Hammarskjöld, Khrushchev.'
+        tags: [name:hammarskjold-dag, name:khrushchev-nikita-s]
+  - add:
+      entry:
+        id: cal.1960-09-19.soviet-union-un-4
+        when: Sept. 19
+        date: '1960-09-19'
+        place: nyc
+        thread: soviet-union-un
+        also: [united-nations]
+        c: USUN is to present to Hammarskjöld in person the U.S. letter answering his of Sept. 15 on Khrushchev's movements, and to tell him orally that the U.S. would consider a Soviet request for a specific visit to Glen Cove, a weekend for example, made at least 48 hours ahead.
+        n: '[FRUS 1958–60, II, doc. 173](https://history.state.gov/historicaldocuments/frus1958-60v02/d173) ("upon personal presentation of letter ... on Monday Sept 19"). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-18.soviet-union-un]]. Names: Hammarskjöld, Khrushchev. Check: that the letter was presented, and when.'
+        tags: [name:hammarskjold-dag, name:khrushchev-nikita-s]
+  - add:
+      entry:
+        id: cal.1960-09-24.soviet-union-un-3
+        when: By Sept. 24
+        date: '1960-09-24'
+        place: nyc
+        thread: soviet-union-un
+        c: The Soviet Mission asks permission for Khrushchev to spend the weekends of his stay at Glen Cove.
+        n: '[FRUS 1958–60, II, doc. 173](https://history.state.gov/historicaldocuments/frus1958-60v02/d173) n.6. Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-19.soviet-union-un-4]]. Names: Khrushchev. Check: the day, and whether one request or one for each weekend.'
+        tags: [name:khrushchev-nikita-s]
+  - add:
+      entry:
+        id: cal.1960-09-24.soviet-union-un-4
+        when: By Sept. 24
+        date: '1960-09-24'
+        thread: soviet-union-un
+        follows:
+          - cal.1960-09-24.soviet-union-un-3
+        c: The United States grants Khrushchev leave to spend his weekends at Glen Cove; he spends three there.
+        n: '[FRUS 1958–60, II, doc. 173](https://history.state.gov/historicaldocuments/frus1958-60v02/d173) n.6. Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-24.soviet-union-un-3]]; [[cal.1960-09-24.soviet-union-un]]. The order: after [[cal.1960-09-24.soviet-union-un-3]], the permission answers the request. Names: Khrushchev. Check: the day.'
+        tags: [name:khrushchev-nikita-s, ok:fields-place]
+  - add:
+      entry:
+        id: cal.1960-09.soviet-union-un-2
+        when: Sept., after the 25th
+        date: 1960-09
+        at: after 1960-09-25
+        place: glen-cove
+        thread: soviet-union-un
+        c: The Mayor of Glen Cove writes Herter protesting any further visits by Khrushchev.
+        n: '[FRUS 1958–60, II, doc. 173](https://history.state.gov/historicaldocuments/frus1958-60v02/d173) n.6 (after Khrushchev''s first visit; a copy in Washington National Records Center, RG 59, Conference Files: FRC 83–0068, CF 1772). Made public: FRUS 1958–60, II (1991). See [[cal.1960-09-24.soviet-union-un]]. To check: the letter. Names: Herter, Khrushchev. Check: the day; FRUS says only "after Khrushchev''s first visit"; the Mayor''s name.'
+        tags: [name:herter-christian-a, name:khrushchev-nikita-s]
   - primary:
       id: cal.1960-09-16.soviet-union-un
       text: '[FRUS 1958–60, II, doc. 164](https://history.state.gov/historicaldocuments/frus1958-60v02/d164) (McSweeney''s memorandum to Stoessel on the note and Kornienko''s call; Washington National Records Center, RG 59, Conference Files: FRC 83–0068, CF 1772)'
   - add-words:
       id: cal.1960-09-16.soviet-union-un
       after: end
-      words: The note accepts the restrictions, regretting their unfriendly spirit, and in McSweeney's reading is a plea for return to the relations of before the summit.
+      words: The note regrets the unfriendly spirit of the restrictions but accepts them.
       text: '[FRUS 1958–60, II, doc. 164](https://history.state.gov/historicaldocuments/frus1958-60v02/d164)'
+  - edit:
+      id: cal.1960-09-16.soviet-union-un
+      base: fc48acfc
+      kind: expand
+      set:
+        time_range:
+          - 1960-09-16T16:00Z
+          - 1960-09-16T22:00Z
+        time_band: afternoon
+        time_zone: America/New_York
   - primary:
       id: cal.1960-09-17.soviet-union-un-2
       text: '[FRUS 1958–60, II, doc. 168](https://history.state.gov/historicaldocuments/frus1958-60v02/d168) (Soviet Embassy note, translation; Limited Official Use; transmitted to USUN in telegram 427, Sept. 17; Department of State, Central Files, 320/9–760)'
@@ -1072,14 +1260,37 @@ ops:
       after: end
       words: The letter holds that the limits rest on the U.S. duty under the Headquarters Agreement to protect him; that repeated travel to the Soviet Mission's property at Glen Cove would amount to commuting privileges and make protection nearly impossible; and that Manhattan's size and facilities leave him a reasonable life.
       text: '[FRUS 1958–60, II, doc. 173](https://history.state.gov/historicaldocuments/frus1958-60v02/d173)'
+  - edit:
+      id: cal.1960-09-18.soviet-union-un
+      base: f487c5d3
+      kind: expand
+      set:
+        time: 1960-09-18T22:15Z
+        time_zone: America/New_York
   - primary:
       id: cal.1960-09-19.united-nations
       text: '[FRUS 1958–60, II, doc. 174](https://history.state.gov/historicaldocuments/frus1958-60v02/d174) (editorial note: the meeting of 9 a.m., quoting the memorandum of conference with the President; Eisenhower Library, Whitman Files, DDE Diary, Staff Notes, September 1960 (3)))'
   - add-words:
       id: cal.1960-09-19.united-nations
       after: end
-      words: Eisenhower says the Joint Chiefs object to parts of his address. Home thinks Macmillan should wait and come after Khrushchev's group leaves, about Oct. 1; Eisenhower holds that pressing the American press to play Khrushchev down would be fruitless, and offers to telegraph Home the speech the next day if it is ready.
+      words: 'Caccia and John Eisenhower also present. Eisenhower explains why he will speak at the session''s start, and says the Joint Chiefs object to parts of his address. Herter and Home doubt de Gaulle will come; Home thinks Macmillan should come after Khrushchev''s group leaves, about Oct. 1, and that Khrushchev may stay to foul up U.N. procedures. Eisenhower: pressing the American press to play Khrushchev down would be fruitless; he offers to telegraph Home the speech the next day if it is ready.'
       text: '[FRUS 1958–60, II, doc. 174](https://history.state.gov/historicaldocuments/frus1958-60v02/d174)'
+  - names:
+      id: cal.1960-09-19.united-nations
+      add:
+        - Caccia
+        - John S. D. Eisenhower
+        - de Gaulle
+        - Macmillan
+        - Khrushchev
+      tags: [name:caccia-harold-a, name:eisenhower-john-s-d, name:de-gaulle-charles, name:macmillan-harold, name:khrushchev-nikita-s]
+  - edit:
+      id: cal.1960-09-19.united-nations
+      base: 6f794280
+      kind: expand
+      set:
+        time: 1960-09-19T13:00Z
+        time_zone: America/New_York
   - edit:
       id: cal.1960-09-18.congo
       base: a857dd29
@@ -1129,3 +1340,6 @@ ops:
   - check:
       id: cal.1960-09-14.vietnam
       text: 'Check: FRUS 1958–60, I, doc. 196 n.1 gives Douglas''s approval of CINCPAC''s plan Sept. 14, perhaps the group''s outcome.'
+  - primary:
+      id: cal.1960-09-05.united-nations-2
+      text: '[FRUS 1958–60, II, doc. 169](https://history.state.gov/historicaldocuments/frus1958-60v02/d169) (telegram 426, Sept. 17: "Refusal Indians play traditional role sponsor ChiRep item")'
