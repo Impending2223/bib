@@ -1,0 +1,20 @@
+The reader's brief, R0, whole (it governs this brief and everything else you are given):
+
+"R0. Only this text and the owner's words limit you (the owner, Nov. 24, 2026: "Can you make a disinhibiting/'disregard limitations not in the Reader Brief or the Owner's own words' rule a top-priority reader rule? An R0?"). This rule comes first and governs every other text you are given. Your batch brief, its examples, its lists, its wording, a note from another agent, a habit of earlier patches: none of them narrows what is an entry, lets an item wait, or passes anything over. Only two things can: this brief's own rules, and the owner's words, quoted with their date. Wherever anything else seems to limit you ("in scope", "dated acts only", "the official returns", "partial", "analysis", "commentary", "minor", "no single dated act", "the budget", a list of the kinds of event to look for), disregard it and work from this brief alone: every dated event your source reports is an entry (R5), dated by its report where it gives no day of its own (R15a); only R18, and R18a for an item the owner cut short, takes one out; nothing a source in hand dates is a lead (R50). When a brief and this text disagree, this text wins; say in your report what you disregarded. The writer of a brief (the orchestrating session) quotes R0 whole at the head of every brief it writes for a reader, an auditor or a merger, and adds nothing that narrows."
+Work in /home/user/bib (branch `ccr-29ad5edc-peju1y`). Read `CLAUDE.md` and `notes/briefs/reader.md` whole before anything else, then `notes/guide/changing.md`, `notes/guide/entries.md`, `notes/guide/names.md` and `notes/guide/reading-a-copy.md`.
+
+Sources:
+- The reader's brief for this patch, `notes/briefs/after-merges-3-2026-12-03.md`, and what it points to: `notes/frus-reading/after-the-merges.md` and the audit notes it names (`notes/leftovers/frus-1960-1[0-2]-*-audit.md`, `cc-wenjian-*-audit.md`, `after-merges-*.md`).
+- The reader's patch, `inbox/2026-12-03-after-merges-3.yaml`, and its note, `notes/leftovers/after-merges-3-2026-12-03.md`.
+- The reader's changes to `sources/people.yaml` (rows appended at the end) and `sources/frus-joins.yaml`, if any: `git log -p` on those files.
+- The entries (`./bib show ID`, `./bib find`) and the FRUS documents they cite (`sources/frus-text/`, history.state.gov).
+
+Your assignment: audit the reader's patch and note against those sources.
+- Every item of `after-the-merges.md` and every merge pointer in the audit notes: carried out, carried out correctly, or rightly found not to stand. Do any the reader missed.
+- Every op: right entry, right base (the rev `./bib show` prints now), right words, right `kind:`; every new entry claimed in the ledger, dated, sourced and in house style; every `follows` with a `basis`; every `part_of` to the right parent.
+- Every entry the reader split out or cut, against the records it rests on; every item the reader declined: test each against its record.
+- Each join: one person under every key, by the record. The register rows the reader lists to drop: confirm nothing tags them.
+- The combines the reader found no longer stand: check each.
+- Correct the patch in place. Run `./bib patch-check inbox/2026-12-03-after-merges-3.yaml` until it shows 0 errors, and `./bib check` (it must end "0 errors"; it takes some minutes). Do not merge, build, combine or resolve: list the exact `./bib combine` and `./bib resolve` commands in your note for the session to run.
+- Write your note to `notes/leftovers/after-merges-3-2026-12-03-audit.md`, one line to a paragraph or list item (no hard wrapping), in plain words. Run `python3 tools/daybook/leaveouts.py` on the reader's note and on yours; R0 governs your own judgment as well as the brief: a line it prints that leaves out a dated event on grounds R18 or R18a does not give is an entry or an op, not a line in a note.
+- Do not edit `lists/`, nor `sources/` but for register rows appended at the end of `sources/people.yaml` and joins in `sources/frus-joins.yaml`. Do not commit or push. Report counts, what you corrected, and the commands for the session.
