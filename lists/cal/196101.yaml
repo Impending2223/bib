@@ -82,15 +82,19 @@ entries:
     thread: china-famine
     follows:
       - cal.1961-01-01.china-leadership
-    c: The Center 中共中央 forwards the Xinyang 信阳 prefectural committee's report of Dec. 22 on rectification and famine relief, with Mao's 毛泽东 rewording.{1} Every third-class commune and team is to follow it; communes and teams are each to form a members' congress with all power in its hands; rectification, relief and livelihood are to be done together.{2}
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 464 (Jan. 1, 1961; note 1); [[w.jianguo-yilai-mao-zedong]], XV, 471 (note 2: the Center forwarded the report Jan. 1); [[w.nongye-jitihua-zhongyao-wenjian]], 418 (the Center''s comment of Jan. 1, 1961; Mao''s rewording not stated); [[w.nongye-jitihua-zhongyao-wenjian]], 418. Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Central Committee, directive of Jan. 1, 1961 forwarding the Xinyang Prefectural Party Committee''s report on rectification and famine relief (cited by [[w.jianguo-yilai-mao-zedong]], XV, 464 n.1). Names: Mao Zedong. Check: whether the first edition''s notes (vol. 9, 1996) give it.'
+    c: 'The Center 中共中央 forwards the Xinyang 信阳 prefectural committee''s report of Dec. 22 on rectification and famine relief, with Mao''s 毛泽东 rewording.{1} Every third-class commune and team is to follow it;{3} where the leaders keep clear heads, carry out the Partys policies and trust and rely on the poor and hired peasants and the lower-middle peasants, and dare to expose conditions, a third-class commune can be turned round fast: the counterrevolutionary restoration forces isolated and overthrown, the "five winds" rooted out, the Partys leadership rebuilt;{5} communes and teams are each to form a members'' congress with all power in its hands; rectification, relief and livelihood are to be done together.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 464 (Jan. 1, 1961; note 1); [[w.jianguo-yilai-mao-zedong]], XV, 471 (note 2: the Center forwarded the report Jan. 1); [[w.nongye-jitihua-zhongyao-wenjian]], 418 (the Center''s comment of Jan. 1, 1961; Mao''s rewording not stated); [[w.nongye-jitihua-zhongyao-wenjian]], 418; [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 1–2 (《中共中央转发信阳地委关于整风整社运动和生产救灾工作情况报告的批示》, Jan. 1, 1961; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 1–2. Made public: 2013 ([[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 1–2, printed from the Central Archives'' holdings). To check: Central Committee, directive of Jan. 1, 1961 forwarding the Xinyang Prefectural Party Committee''s report on rectification and famine relief (cited by [[w.jianguo-yilai-mao-zedong]], XV, 464 n.1). Names: Mao Zedong. Check: whether the first edition''s notes (vol. 9, 1996) give it.'
     src:
-      c: dfb8b7c1
+      c: 130f90e0
       rows:
         - 'w.jianguo-yilai-mao-zedong XV, 464: 1'
         - 'w.jianguo-yilai-mao-zedong XV, 471: 1'
         - 'via w.jianguo-yilai-mao-zedong XV, 464 n.1: 1'
-        - 'w.nongye-jitihua-zhongyao-wenjian 418: 2'
+        - 'w.nongye-jitihua-zhongyao-wenjian 418: 3, 4'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 1–2: 5'
     tags: [polity:prc, name:mao-zedong, vis:only:prc]
   - id: cal.1961-01-01.china-leadership-3
     when: Jan. 1
@@ -205,6 +209,21 @@ entries:
     thread: yugoslavia
     c: The Yugoslav monetary and trade reform takes effect.
     n: '[FRUS 1958–60, X, pt. 2, doc. 178](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d178) (editorial note).'
+  - id: cal.1961-01-01.china-famine
+    when: Jan. 1
+    date: '1961-01-01'
+    place:
+      - peking
+      - henan
+    thread: china-famine
+    c: Wu Zhipu 吴芝圃, at Peking 北京, telephones Mao's 毛泽东 comment on the Xinyang 信阳 prefectural committee's report to the Henan 河南 provincial committee, in the evening.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 5 (the Henan committee''s directive of Jan. 3, printed with the Center''s comment of Jan. 5: 一月一日晚上; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-12-31.china-leadership]]. Names: Wu Zhipu, Mao Zedong.'
+    tags: [polity:prc, vis:only:prc, name:wu-zhipu, name:mao-zedong]
+    time_range:
+      - 1961-01-01T11:00Z
+      - 1961-01-01T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1961-01-02.laos
     when: Jan. 2–3
     date: '1961-01-02'
@@ -459,6 +478,35 @@ entries:
     c: Mobutu's forces defeated at Bukavu.
     n: '[FRUS 1964–68, XXIII, doc. 53](https://history.state.gov/historicaldocuments/frus1964-68v23/d53) n.3 (the Chief of Station, Jan. 2, 1961). Made public: FRUS 1964–68, XXIII (2013). Names: Mobutu. Check: the day.'
     tags: [name:mobutu-joseph-d]
+  - id: cal.1961-01-02.china-famine
+    when: By Jan. 2
+    date: '1961-01-02'
+    thread: china-famine
+    c: The Central-South Bureau 中南局 comments on the Xinyang 信阳 prefectural committee's report; the Henan 河南 committee has the comment the morning of Jan. 2.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 5 (the Henan committee''s directive of Jan. 3, printed with the Center''s comment of Jan. 5: 二日早晨; printed from the Central Archives'' holdings). Made public: 2013. To check: the Central-South Bureau''s comment on the Xinyang report (named by [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 5). See [[cal.1960-12-22.china-leadership-5]]. Check: the day.'
+    tags: [polity:prc, vis:only:prc, ok:fields-time, ok:fields-place]
+  - id: cal.1961-01-02.china-famine-2
+    when: Jan. 2
+    date: '1961-01-02'
+    place: henan
+    thread: china-famine
+    follows:
+      - cal.1961-01-02.china-famine
+    c: 'The Henan 河南 provincial committee''s standing committee meets in special session on Mao''s 毛泽东 and the Central-South Bureau''s 中南局 comments on the Xinyang 信阳 report: agreed that they matter greatly for its rectification, above all in the third-class counties, communes and teams: the masses freed, the lid lifted, leadership seized back fast, the democratic revolution made up.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 5 (the Henan committee''s directive of Jan. 3, printed with the Center''s comment of Jan. 5: 当日上午; printed from the Central Archives'' holdings). Made public: 2013. Names: Mao Zedong.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong]
+    time_range:
+      - 1961-01-01T22:00Z
+      - 1961-01-02T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
+  - id: cal.1961-01-02.china-economy
+    when: Jan. 2
+    date: '1961-01-02'
+    thread: china-economy
+    c: 'The Center 中共中央 sets the order of motor transport from January 1961: grain shipping first, its plan done with forces concentrated; cotton, subsidiary foods and the raw materials and products of daily-use industry second, so that light industry recovers, the market eases, yarn, cloth and knitwear are on the shelves in February and cloth coupons can go out early in March. Steel, coal, export goods and all other haulage yield to grain and the market, except exports to Hong Kong and Macao for the Spring Festival, which go first. First-quarter gasoline somewhat above the fourth quarter of 1960''s, but still tight.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 3 (《中共中央关于一九六一年第一季度石油使用重点的通知》, Jan. 2, 1961; printed from the Central Archives'' holdings). Made public: 2013.'
+    tags: [polity:prc, vis:only:prc, ok:fields-place]
   - id: cal.1961-01-03.rules
     when: Jan. 3
     date: '1961-01-03'
@@ -743,13 +791,17 @@ entries:
     when: Jan. 3
     date: '1961-01-03'
     thread: china-famine
-    c: 'The Henan 河南 provincial committee directs the prefectural committees and the Zhengzhou 郑州 city committee to carry out Mao''s 毛泽东 and the Central-South Bureau''s comments on the Xinyang 信阳 report: every county, commune and team whose leadership the enemy has seized to take it back by Xinyang''s means and make up the democratic revolution to the end. It says Wu Zhipu 吴芝圃, its first secretary, telephoned Mao''s comment from Peking 北京 the evening of Jan. 1, and the bureau''s came the morning of the 2nd.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 469–471 (Jan. 3, 1961; note 1, the directive as the volume gives it). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Henan Provincial Party Committee, directive of Jan. 3, 1961 to the prefectural committees and the Zhengzhou city committee on firmly carrying out Mao Zedong''s and the Central-South Bureau''s comments on the Xinyang report (cited by [[w.jianguo-yilai-mao-zedong]], XV, 470 n.1). Names: Mao Zedong, Wu Zhipu. Check: whether the first edition''s notes (vol. 9, 1996) give it.'
+    c: 'The Henan 河南 provincial committee directs the prefectural committees and the Zhengzhou 郑州 city committee to carry out Mao''s 毛泽东 and the Central-South Bureau''s comments on the Xinyang 信阳 report: every county, commune and team whose leadership the enemy has seized to take it back by Xinyang''s means and make up the democratic revolution to the end.{2} It says Wu Zhipu 吴芝圃, its first secretary, telephoned Mao''s comment from Peking 北京 the evening of Jan. 1, and the bureau''s came the morning of the 2nd.{3} By its count 38 of 104 county committees wholly or partly reorganized; 394 of 1,191 communes (52 of them anti-"five winds" pilots) and 7,985 of 27,936 brigades in rectification, with over 48,000 cadres. Rotten organizations to be swept aside and their people put to rectification, training, suspension, dismissal or arrest; members congresses to hold all power; the anti-"five winds" pilots to study Tonghaikou 通海口 commune, Hubei 湖北.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 469–471 (Jan. 3, 1961; note 1, the directive as the volume gives it); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 4–9 (《关于坚决贯彻执行毛主席和中南局对于信阳地委关于整风运动和生产救灾工作情况的报告的批示的指示》, Jan. 3, 1961, the Henan committee''s directive; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 4–9. Made public: 2013 ([[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 4–9, printed from the Central Archives'' holdings). To check: Henan Provincial Party Committee, directive of Jan. 3, 1961 to the prefectural committees and the Zhengzhou city committee on firmly carrying out Mao Zedong''s and the Central-South Bureau''s comments on the Xinyang report (cited by [[w.jianguo-yilai-mao-zedong]], XV, 470 n.1). Names: Mao Zedong, Wu Zhipu. Check: whether the first edition''s notes (vol. 9, 1996) give it.'
     src:
-      c: ea7f098d
+      c: eee4f761
       rows:
-        - 'w.jianguo-yilai-mao-zedong XV, 469–471: all'
-        - 'via w.jianguo-yilai-mao-zedong XV, 470 n.1: all'
+        - 'w.jianguo-yilai-mao-zedong XV, 469–471: 2, 3'
+        - 'via w.jianguo-yilai-mao-zedong XV, 470 n.1: 2, 3'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 4–9: 3, 4'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:wu-zhipu]
   - id: cal.1961-01-03.china-leadership-10
     when: Jan. 3
@@ -1885,6 +1937,24 @@ entries:
     c: Eisenhower approves Presidential Determination No. 61-14 permitting military assistance to Colombia, by a memorandum to the Secretary of State.
     n: '[FRUS 1958–60, V, microfiche supp., doc. CO–39](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/co_d39) n.3 (typed note: "Approved by the White House; see Memo to the Secretary of State dated 1/5/61 from the President"). Made public: FRUS 1958–60, V, microfiche supp. (1991). See [[cal.1960-12-31.latin-america-3]]. Names: Eisenhower. Check: the memorandum itself.'
     tags: [name:eisenhower-dwight-d]
+  - id: cal.1961-01-05.china-famine-2
+    when: Jan. 5
+    date: '1961-01-05'
+    thread: china-famine
+    follows:
+      - cal.1961-01-05.china-leadership-5
+    c: 'The Center 中共中央 sends the regional bureaus and the provincial, city and regional committees the Henan 河南 committee''s directive of Jan. 3 for reference: tell first- and second-class counties, communes and teams from third-class ones, sum up experience as they go and guide them, and put the weight on the third class. The Xinyang 信阳 report went out some days before. To provincial and army level.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 4 (《中共中央批转河南省委关于贯彻执行毛泽东对信阳地委报告的批示的指示》, Jan. 5, 1961, with the committee''s directive of Jan. 3, 4–9; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-05.china-leadership-5]]. See [[cal.1961-01-03.china-leadership-9]].'
+    tags: [polity:prc, vis:only:prc, ok:fields-place]
+  - id: cal.1961-01-05.china-famine
+    when: Jan. 5
+    date: '1961-01-05'
+    place: gansu
+    thread: china-famine
+    also: [china-economy]
+    c: The Gansu 甘肃 provincial committee reports to the Center on its arrangements for moving people out to eat and to support the building of the brother provinces 关于移人就食支援兄弟省建设安排情况的报告.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 19 (the Center''s reply of Jan. 11, 1961, which names the report of Jan. 5; the report itself is not printed). Made public: 2013. To check: Gansu provincial committee, report of Jan. 5, 1961 on moving people to eat elsewhere.'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-06.berlin-and-vienna
     when: Jan. 6
     date: '1961-01-06'
@@ -2549,16 +2619,66 @@ entries:
     when: Jan. 7
     date: '1961-01-07'
     thread: china-economy
-    c: 'The Center 中共中央 forwards to the regional bureaus and the provincial committees the Ministry of Light Industry Party group''s 轻工业部党组 report of Dec. 30, 1960, "On the urgent arrangement of the production of daily-use industrial goods (chiefly small goods)" 《关于紧急安排日用工业品（主要是小商品）生产的报告》. Its comment: in many places salt, matches, pots, basins, bowls and chopsticks cannot be bought; the shortage comes mainly from the leadership''s failure to arrange, not from the bad harvests. The report: small goods to be written into the state and local plans, their materials supplied, their factories fixed. Sent down to the county and regiment level.'
-    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 11–18 (the Center''s comment, Jan. 7, 1961, and the report, Dec. 30, 1960; printed from the Central Committee''s document). Made public: 1997. See [[cal.1960-12-30.china-leadership-9]].'
+    c: 'The Center 中共中央 forwards to the regional bureaus and the provincial committees the Ministry of Light Industry Party group''s 轻工业部党组 report of Dec. 30, 1960, "On the urgent arrangement of the production of daily-use industrial goods (chiefly small goods)" 《关于紧急安排日用工业品（主要是小商品）生产的报告》. Its comment: in many places salt, matches, pots, basins, bowls and chopsticks cannot be bought; the shortage comes mainly from the leadership''s failure to arrange, not from the bad harvests. The report: small goods to be written into the state and local plans, their materials supplied, their factories fixed. Sent down to the county and regiment level.{1} The Center agrees: with farming hit by disaster year after year and food and clothing short, more daily-use goods are a chief means to meet the masses'' needs and ease the market; every committee to show marked results soon.{2}'
+    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 11–18 (the Center''s comment, Jan. 7, 1961, and the report, Dec. 30, 1960; printed from the Central Committee''s document); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 10–11 (《中共中央批转轻工业部党组关于紧急安排日用工业品生产的报告》, Jan. 7, 1961; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 10–11. Made public: 1997. See [[cal.1960-12-30.china-leadership-9]].'
+    src:
+      c: 322f0070
+      rows:
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 11–18: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 10–11: 2'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-07.china-leadership-16
     when: Jan. 7
     date: '1961-01-07'
     thread: china-propaganda
-    c: 'Nie Rongzhen 聂荣臻 reports to Li Fuchun 李富春, Deng Xiaoping 邓小平 and the Secretariat 中央书记处, "On the arrangement of science and technology work in 1961 and 1962" 《关于一九六一、一九六二年科学技术工作安排的报告》, with his outline: the year''s investment, funds and materials for science to go into each department''s and region''s plan by its line of subordination, the State Science Commission 国家科委 holding no goods or money; little or no building for science in 1961.'
-    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 108–111. Made public: 1997. See [[cal.1960-12-17.china-leadership-10]]. Names: Nie Rongzhen, Li Fuchun, Deng Xiaoping.'
+    c: 'Nie Rongzhen 聂荣臻 reports to Li Fuchun 李富春, Deng Xiaoping 邓小平 and the Secretariat 中央书记处, "On the arrangement of science and technology work in 1961 and 1962" 《关于一九六一、一九六二年科学技术工作安排的报告》, with his outline: the year''s investment, funds and materials for science to go into each department''s and region''s plan by its line of subordination, the State Science Commission 国家科委 holding no goods or money; little or no building for science in 1961.{1} The twelve-year science plan about 60 percent done by the end of 1960 and about 80 percent expected by 1962, to be called abroad fulfilment early, not five years early; over 1,200 institutes against 545 planned, about 300 well founded. Proposed: the provinces'' new-technology institutes merged into academies of the large regions; a national science conference of 300 in 1961; a ten-year plan for 1963–72.{2}'
+    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 108–111; [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 113–123 (《聂荣臻关于一九六一、一九六二年科学技术工作安排的报告》, Jan. 7, 1961; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 114–117, 120–121, 123. Made public: 1997. See [[cal.1960-12-17.china-leadership-10]]. Names: Nie Rongzhen, Li Fuchun, Deng Xiaoping.'
+    src:
+      c: cd356ef2
+      rows:
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 108–111: 1'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 113–123: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 114–117, 120–121, 123: 2'
     tags: [polity:prc, vis:only:prc, name:nie-rongzhen, name:li-fuchun, name:deng-xiaoping]
+  - id: cal.1961-01-07.china-propaganda
+    when: By Jan. 7
+    date: '1961-01-07'
+    place: peking
+    thread: china-propaganda
+    c: An Ziwen 安子文 reports to the Center 中共中央 on cutting back the periodicals of the central organs 中央一级机关精减刊物工作.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 17 (the Center''s reply of Jan. 7, 1961, which approves the report; the report itself is not printed). Made public: 2013. To check: An Ziwen, report on cutting back periodicals of the central organs. Names: An Ziwen. Check: the day. Check: the place.'
+    tags: [polity:prc, vis:only:prc, name:an-ziwen]
+  - id: cal.1961-01-07.china-propaganda-2
+    when: Jan. 7
+    date: '1961-01-07'
+    thread: china-propaganda
+    follows:
+      - cal.1961-01-07.china-propaganda
+    c: 'The Center 中共中央 approves An Ziwen''s 安子文 report on cutting the central organs'' periodicals: Party organizations to lead their periodicals as sharp weapons on the ideological front; each province, city and region to name a secretary or standing member, each central department a deputy minister or Party-group member, to run them and read their important articles; no one politically unreliable or with a grave political past on an editorial staff. New public periodicals need the Propaganda Department''s approval, internal ones the committee''s or the department''s; anything sold, exchanged or given abroad, the State Council Foreign Affairs Office''s. Each province to inspect its periodicals and report. To province and army level.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 17–18 (《中共中央批转安子文关于中央一级机关精减刊物工作报告的指示》, Jan. 7, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-07.china-propaganda]]. Names: An Ziwen.'
+    tags: [polity:prc, vis:only:prc, name:an-ziwen]
+  - id: cal.1961-01-07.china-propaganda-3
+    when: By Jan. 7
+    date: '1961-01-07'
+    thread: china-propaganda
+    c: Zhou Enlai 周恩来 and Li Fuchun 李富春 agree to Nie Rongzhen's 聂荣臻 outline on science and technology work in 1961 and 1962; Zhou revises it, to be printed for the Central Work Conference.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 113 (《聂荣臻关于一九六一、一九六二年科学技术工作安排的报告》, Jan. 7, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-12-10.china-leadership-5]]. Check: the day. Names: Zhou Enlai, Li Fuchun, Nie Rongzhen.'
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:li-fuchun, name:nie-rongzhen]
+  - id: cal.1961-01-07.china-propaganda-4
+    when: By Jan. 7
+    date: '1961-01-07'
+    thread: china-propaganda
+    c: The Central-South merges its provinces' academies of science into one academy of the large region 大区科学分院, the provinces keeping none.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 115, 121 (《聂荣臻关于一九六一、一九六二年科学技术工作安排的报告》, Jan. 7, 1961; printed from the Central Archives'' holdings). Made public: 2013. Check: the day; the place.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-07.china-propaganda-5
+    when: By Jan. 7
+    date: '1961-01-07'
+    place: peking
+    thread: china-propaganda
+    c: The State Science Commission 国家科委 has the Chinese Academy of Sciences 中国科学院 draft a plan for theoretical research, to be carried out by the Academy with the departments and regions once approved; the first draft made.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 120 (Nie Rongzhen''s outline, sent with his report of Jan. 7, 1961; 《聂荣臻关于一九六一、一九六二年科学技术工作安排的报告》, Jan. 7, 1961; printed from the Central Archives'' holdings). Made public: 2013. Check: the day; the place.'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-08.opinion
     when: Jan. 8
     date: '1961-01-08'
@@ -2995,8 +3115,15 @@ entries:
     date: '1961-01-09'
     thread: china-famine
     also: [china-economy]
-    c: 'Chen Yun 陈云 directs the drafting of the Grain Price Small Group''s 中共中央粮价问题小组 report to Mao Zedong 毛泽东 and the Center 中共中央: grain purchase prices to rise 20 percent on average from this year (a billion yuan more for the peasants), of the 2.5 billion yuan of compensation only 1.5 billion paid in cash this year and a billion in People''s Bank 中国人民银行 promissory notes next year; with other farm prices up 25 percent on 26 to 30 billion yuan of sales, the peasants to gain 6.5 to 7 billion; oil, meat, poultry and eggs this year, cotton, tobacco, hemp, tea, sugar, timber and bamboo next; grain sale prices and wages unchanged for a year or two, the sale price in town below the purchase price in the country; state accumulation down over a billion this year, two billion next; townspeople to pay about 2 billion yuan more (6.5 percent of their purchasing power); of 9.5 billion yuan of currency out, institutions hold about 4 billion, townspeople 2.8 billion (21 yuan a head), peasants 2.7 billion (5 yuan a head); a gap of about 3 billion between purchasing power and goods, to be met with 1.5 billion more goods (150,000 tons more of rolled steel and 10 million dollars of light-industry materials).'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 65–67; [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 60–66 (the report, "On raising the purchase price of grain" 《关于提高粮食收购价格问题的报告》, Jan. 9, 1961, to the Chairman and the Center, printed in full with the Center''s comment of Jan. 15). See [[cal.1960-10.china-leadership-3]]. Made public: 1997 ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 60–66). Names: Chen Yun, Mao Zedong.'
+    c: 'Chen Yun 陈云 directs the drafting of the Grain Price Small Group''s 中共中央粮价问题小组 report to Mao Zedong 毛泽东 and the Center 中共中央: grain purchase prices to rise 20 percent on average from this year (a billion yuan more for the peasants), of the 2.5 billion yuan of compensation only 1.5 billion paid in cash this year and a billion in People''s Bank 中国人民银行 promissory notes next year; with other farm prices up 25 percent on 26 to 30 billion yuan of sales, the peasants to gain 6.5 to 7 billion; oil, meat, poultry and eggs this year, cotton, tobacco, hemp, tea, sugar, timber and bamboo next; grain sale prices and wages unchanged for a year or two, the sale price in town below the purchase price in the country; state accumulation down over a billion this year, two billion next; townspeople to pay about 2 billion yuan more (6.5 percent of their purchasing power); of 9.5 billion yuan of currency out, institutions hold about 4 billion, townspeople 2.8 billion (21 yuan a head), peasants 2.7 billion (5 yuan a head); a gap of about 3 billion between purchasing power and goods, to be met with 1.5 billion more goods (150,000 tons more of rolled steel and 10 million dollars of light-industry materials).{1} Steps, if the Center agrees: grain and oil purchase prices up from the summer harvest; meat, poultry and egg purchase and sale prices from March; edible oil''s sale price from May; all announced to town and country before the spring plowing.{2}'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 65–67; [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 60–66 (the report, "On raising the purchase price of grain" 《关于提高粮食收购价格问题的报告》, Jan. 9, 1961, to the Chairman and the Center, printed in full with the Center''s comment of Jan. 15); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 72–77 (《关于提高粮食收购价格问题的报告》, Jan. 9, 1961, the Grain Price Small Group''s report; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 75–77. See [[cal.1960-10.china-leadership-3]]. Made public: 1997 ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 60–66). Names: Chen Yun, Mao Zedong.'
+    src:
+      c: ecf12442
+      rows:
+        - 'w.chen-yun-nianpu-xiuding III, 65–67: 1'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 60–66: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 72–77: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 75–77: 2'
     tags: [polity:prc, name:chen-yun, vis:only:prc, name:mao-zedong]
   - id: cal.1961-01-09.transition-and-staff-2
     when: Jan. 9
@@ -3331,6 +3458,22 @@ entries:
     thread: defense
     c: NSC 6104/1, "Measures To Provide Shelter From Radioactive Fallout," the revised shelter policy the Council asked of OCDM on Dec. 22, is dated, for the meeting of Jan. 12.
     n: '[FRUS 1958–60, III, doc. 133](https://history.state.gov/historicaldocuments/frus1958-60v03/d133) (n.12; Department of State, S/S–NSC Files: Lot 63 D 351, NSC 6104 Series). Made public: FRUS 1958–60, III (1996). See [[cal.1960-12-22.defense-2]]. Check: who issued it and what it proposes; the volume gives the title and the date only.'
+  - id: cal.1961-01-10.china-economy
+    when: Jan. 10
+    date: '1961-01-10'
+    place: peking
+    thread: china-economy
+    c: The Coal Industry Ministry Party group 煤炭工业部党组 reports to the Center 中共中央 on turning round coal output, asking to cut first-quarter output from 650,000 tons a day to 600,000 so as to repair and keep up the mines, and proposing six measures.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 96 (the Center''s reply of Jan. 19, which names the report of Jan. 10; the report itself is not printed). Made public: 2013. To check: Coal Industry Ministry Party group, report of Jan. 10, 1961 on the measures to turn round coal output. Check: the place.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-10.china-twelve-articles
+    when: Jan. 10
+    date: '1961-01-10'
+    place: jiangxi
+    thread: china-twelve-articles
+    c: The Jiangxi 江西 provincial committee reports to the Center 中共中央 on publishing the Twelve Articles, the Center's urgent directive letter of Nov. 3, 1960.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 152 (the Center''s reply of Jan. 27, which names the report of Jan. 10; the report itself is not printed). Made public: 2013. Check: what Jiangxi proposed or did. To check: Jiangxi Provincial Committee, report of Jan. 10, 1961.'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-11.rules
     when: Jan. 11
     date: '1961-01-11'
@@ -3473,6 +3616,14 @@ entries:
         - 'w.friedman-shadow-cold-war 91: all'
         - 'via x.1961-01-11.kgb-proposal-january-11-1961: ?'
     tags: [polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1961-01-11.china-famine
+    when: Jan. 11
+    date: '1961-01-11'
+    thread: china-famine
+    also: [china-economy]
+    c: 'The Center 中共中央 approves the Gansu 甘肃 committee''s report of Jan. 5 and orders it carried out, to Gansu and fifteen other provinces and regions. Two faults noted: the carriages poorly heated and at times nothing to eat or drink on the way; in some receiving provinces nothing yet settled for the workers who arrive. Moving over 100,000 workers, dependents and soldiers in winter is a heavy political task: the provinces on the route to send able cadres to the main stations for political work, meals, water and medical care, the receiving places to settle them at once, and the Railway Ministry to run heated trains.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 19–20 (《中共中央批转甘肃省委关于移人就食支援兄弟省建设安排情况报告的指示》, Jan. 11, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-05.china-famine]].'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-12.program
     when: Jan. 12
     date: '1961-01-12'
@@ -3779,6 +3930,33 @@ entries:
     thread: defense
     c: The NSC considers NSC 6104/1 on fallout shelter and adopts it with modifications as NSC 6104/2.
     n: '[FRUS 1958–60, III, doc. 133](https://history.state.gov/historicaldocuments/frus1958-60v03/d133) (n.12). Made public: FRUS 1958–60, III (1996). See [[cal.1961-01-10.defense]]. Check: the modifications; the volume does not give them.'
+  - id: cal.1961-01-12.china-propaganda
+    when: By Jan. 12
+    date: '1961-01-12'
+    place: peking
+    thread: china-propaganda
+    c: 'Peking 北京: of the new students of the city''s 22 key colleges, 602 have not reported, 2.68 percent of those admitted; at the worst college 9.8 percent.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 127 (《教育部党组关于整顿清理一九六〇年高等学校新生及核实新生人数的报告》, Jan. 12, 1961; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-12.china-propaganda-2
+    when: By Jan. 12
+    date: '1961-01-12'
+    place: hebei
+    thread: china-propaganda
+    c: 'Hebei 河北: by the province''s own estimate about a tenth of the new students of the old and new colleges have not reported.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 127 (《教育部党组关于整顿清理一九六〇年高等学校新生及核实新生人数的报告》, Jan. 12, 1961; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-12.china-propaganda-3
+    when: Jan. 12
+    date: '1961-01-12'
+    place: peking
+    thread: china-propaganda
+    follows:
+      - cal.1961-01-12.china-propaganda
+      - cal.1961-01-12.china-propaganda-2
+    c: 'The Education Ministry Party group 教育部党组 reports to the Center 中央 on the colleges'' new students of 1960. The plan approved 275,800 in the first account, 300,000 in the second; about 343,900 taken, 24.7 percent over the first. The enrolment committees took 306,600, of them 80.75 percent this year''s school-leavers, 13.9 percent cadres, workers, soldiers and students taken early, 5.35 percent overseas Chinese and other youth; 18.6 percent of exploiting-class families. 37,300 more taken by ministries and places outside the examination, many of low schooling or unvetted. Proposed: the unfit sent to vocational schools, training classes or work; numbers verified by the end of February, unpublished meanwhile; all settled by June.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 125–128 (《教育部党组关于整顿清理一九六〇年高等学校新生及核实新生人数的报告》, Jan. 12, 1961, the Education Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the place.'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-13.desegregation-schools-uga
     when: Jan. 13–16
     date: '1961-01-13'
@@ -4037,6 +4215,13 @@ entries:
     c: 'Stoessel reports to Goodpaster the bonus paid at Vientiane: a month''s pay to each soldier of the ten battalions that took the city, $232,000 from counterpart funds.'
     n: '[FRUS 1958–60, XVI, doc. 486](https://history.state.gov/historicaldocuments/frus1958-60v16/d486) (n.6: Stoessel to Goodpaster, Jan. 13, 1961; Eisenhower Library, Whitman File, International Files, Laos). Made public: FRUS 1958–60, XVI (1992). To check: the memorandum. See [[cal.1961-01.laos-2]]. Names: Stoessel, Goodpaster.'
     tags: [name:stoessel-walter-j-jr, name:goodpaster-andrew-j]
+  - id: cal.1961-01-13.china-economy
+    when: Jan. 13
+    date: '1961-01-13'
+    thread: china-economy
+    c: 'The Center 中共中央 decides not to pay workers the 1960 year-end leap-forward bonus 年终跃进奖: with farming hit by grave disasters two years running, the gap between workers'' and peasants'' incomes has widened in some areas and consumer goods are short; purchasing power is to be cut and the workers'' and peasants'' relations looked after. Units that have not paid, even those that announced it, stop; those that paid before the notice need not take it back. The regular composite bonuses stay, more for heavy labor underground and at the furnaces; units that went from piece to time wages to set up bonus systems at once. To county level in the provinces.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 21 (《中共中央关于不发一九六〇年年终跃进奖的通知》, Jan. 13, 1961; printed from the Central Archives'' holdings). Made public: 2013.'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-14.economy
     when: Jan. 14
     date: '1961-01-14'
@@ -4093,7 +4278,7 @@ entries:
     thread: china-twelve-articles
     also: [soviet-union, china-sixty-articles, china-moscow-1960, china-economy]
     c: 'The Huairen Tang.{1} The Ninth Plenum of the Eighth Central Committee, Mao presiding.{2} Deng Xiaoping on the Moscow conference: the delegation approved, the Statement and the Appeal endorsed.{3} Li Fuchun on the plans for 1960 and 1961;{4} Chen Yun on steel and grain.{5} Agriculture first;{6} building cut;{7} "adjust, consolidate, fill out, raise";{8} rural markets revived;{9} rectification by stages;{10} six regional bureaus of the Center set up.{11} Zhu De and Peng Zhen attend.{12} Liu Shaoqi speaks on the Moscow meeting.{13} The plan runs agriculture, light industry, heavy industry, in that order; capital construction in the budget cut 38 percent, steel up 1.6 percent; private plots from 5 to 7 percent, for twenty years at least.{14} Li''s report, Jan. 14: industrial output in 1960 214 billion yuan; for 1961 coal 436 million tons, iron 27.5 million, steel 19 million.{15} Zhu De, the 18th: farming and light industry first, then heavy; railways and shipping.{16} Mao, closing, the 18th: 1961 a year of investigation and study.{17}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Jan. 14, 1961 (the entry for Jan. 14–18). [[w.zhou-enlai-nianpu-1949]], II, 384–85, Jan. 14–18, 1961 (Zhou present; the plenum''s decisions). [[w.lengxi-shinian-lunzhan-1956-1966]], 442–445 (the plenum on Deng''s report on the Moscow meeting: the meeting the largest, longest, fiercest yet, its result fairly good; the open argument from TASS''s statement of Sept. 9, 1959 to the meeting, fifteen months; the CPSU''s means, cold treatment, watching, pressure, siege, fatigue, and its two trumps, pressure and the majority; Deng''s four gains: a good statement, the lid off, the Marxist-Leninist ranks tempered, consultation to agreement set up between the parties; Wu has the plenum decide to put its strength into home adjustment from 1961); [[w.macfarquhar-origins-of-the-cultural]], III, 13–17, 19–21 (the plenum: Mao''s speech; Li Fuchun''s opinions on the 1961 plan; Deng Xiaoping''s report and the resolution on the Moscow conference; the six regional bureaux); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 502 (Jan. 14–18, 1961; Liu attends the Ninth Plenum: the 1960 plan''s fulfillment and the 1961 plan''s main targets; agriculture as the base and big grain; the capital construction line shortened, heavy industry''s pace somewhat lowered; "adjust, consolidate, fill out, raise" adopted; the Twelve Articles and the rectification of the communes to go deep; Mao on a great wind of investigation and study); [[w.yang-shangkun-riji]], I, 643 (Jan. 14–15, 1961; opened 4 p.m. Jan. 14, Deng Xiaoping and Li Fuchun reporting; note 1: Deng on the Moscow meeting of the parties of Nov. 1960, Li on the 1960 plan''s execution and the 1961 plan''s chief targets; Jan. 15 the groups on the two reports); [[w.deng-xiaoping-nianpu-1904]], III, 1612–1613 (Jan. 14–18, 1961; Deng attends; his report on the Moscow meeting and Li Fuchun''s on the 1960 plan and the 1961 targets adopted; "readjustment, consolidation, filling out and raising standards"; agriculture the base; capital construction cut; the twelve articles carried through; the six regional bureaus approved. Deng''s report, the 14th: the meeting unprecedented in size, length and sharpness; the paper on the whole good and revolutionary; the lid lifted; "unanimity through consultation" established; the struggle paused, not ended); [[w.mao-zedong-zhuan]], V, ch. 67 (Jan. 14–18, the Ninth Plenum at Peking: Deng Xiaoping''s report on the Moscow conference, endorsed; Li Fuchun on the plan of 1960 and the main figures of 1961). [[w.yang-jisheng-mubei]], II, 1173 (the Ninth Plenum of the Eighth Central Committee, Jan. 14–18, 1961, in Peking: "adjust, consolidate, fill out, raise"; the real adjustment begins in the second half of 1961); [[w.dikotter-maos-great-famine]], 122 n.22 (Li Fuchun at the plenum, in the Hunan file of Zhongfa [61] 52: the shortages explained as a socialist economy not developing in a straight line, the Soviet Union too having had falls in grain output); [[w.yang-jisheng-mubei]], II, 1032 (the Ninth Plenum in mid-Jan. announces the policy of adjusting, consolidating, filling out and raising to the whole Party and country, with building cut and the pace adjusted, "on the basis of victories already won"); [[w.yang-jisheng-tiandi-fanfu]], I, 63 (the Ninth Plenum adopts the policy of "adjustment, consolidation, filling out and raising standards"); [[w.peng-zhen-nianpu-1902]], IV, 91–92 (Jan. 14–18, 1961; Peng Zhen attends; Deng''s report on the Moscow meeting adopted; Li Fuchun''s report on the 1960 plan and the main 1961 targets; the eight-character line, "adjust, consolidate, fill out, raise"; capital construction cut, heavy industry slowed, agriculture strengthened; the twelve-article letter carried out; the six regional bureaus (so the page''s note) approved; on the 18th Mao calls for investigation, 1961 a year of investigation; Liu Shaoqi on the Moscow meeting, Chen Yun on markets and grain); [[w.friedman-shadow-cold-war]], 62 (the Ninth Plenum, Jan. 14–18, 1961: the end of the Great Leap Forward, "agriculture as base"); [[w.zhu-de-nianpu-xinbian]], III, 1792 (Jan. 14–18, 1961; Zhu De 朱德 at the Ninth Plenum of the Eighth Central Committee 中共八届九中全会, the Huairen Tang 怀仁堂, Zhongnanhai 中南海: the line of "readjustment, consolidation, filling out and raising standards" 调整、巩固、充实、提高; the plan in the order agriculture, light industry, heavy industry; Deng Xiaoping''s report on the Moscow conference and Li Fuchun''s on the 1960 plan and the main targets of 1961; the "Twelve Articles" to be carried through in the villages); [[w.chen-yun-nianpu-xiuding]], III, 67–68 (Chen Yun at the Ninth Plenum; Li Fuchun''s report; "adjust, consolidate, fill out, raise" approved; agriculture, light industry, heavy industry in that order; capital construction in the budget cut 38 percent, steel up 1.6 percent; private plots from 5 to 7 percent for twenty years at least; pigs chiefly private, private sows allowed; the six regional bureaus approved; Mao calls for investigation and study); [[w.peng-dehuai-nianpu]], 763 (Jan. 14–18, 1961: the Ninth Plenum 中共八届九中全会 at Peking 北京 adopts the policy of "readjustment, consolidation, filling out and raising standards" 调整、巩固、充实、提高; Mao Zedong 毛泽东 speaks several times, for seeking truth from facts and investigation); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 19–46 (Li Fuchun''s report of Jan. 14 to the plenum, "Opinions on arranging the national economic plan for 1961" 《关于安排一九六一年国民经济计划的意见》, printed in full: industrial output in 1960 214 billion yuan, 4 billion over the plan, 26 percent over 1959''s actual figure; for 1961 coal 436 million tons, iron 27.5 million, steel 19 million; industrial output about 231 billion yuan, 8 percent up); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 75–77 (the plenum''s resolution of Jan. 18 on setting up the Center''s bureaus 《关于成立中央局的决议》, printed in full: the Politburo''s decision of 1960 approved; six bureaus, North China, the Northeast, East China, the Central-South, the Southwest and the Northwest, each to build a fairly complete economic system for its region; sent to the provincial and municipal committees'' secretariats and the central departments'' Party groups); [[w.zhu-de-nianpu-xinbian]], III, 1792 (Zhu De); [[w.peng-zhen-nianpu-1902]], IV, 91 (Peng Zhen); [[w.peng-zhen-nianpu-1902]], IV, 92; [[w.chen-yun-nianpu-xiuding]], III, 68; [[w.zhu-de-nianpu-xinbian]], III, 1792 (the order); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 19, 35; [[w.zhu-de-nianpu-xinbian]], III, 1792; [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 83 (the communiqué of Jan. 20: the plenum Jan. 14–18, held under Mao''s chairmanship); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 83 (the communiqué: Deng''s report on the Moscow meeting heard, the delegation''s work approved); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 85 (the communiqué: agriculture first in 1961); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 85 (the communiqué: basic construction to be shrunk, the pace adjusted); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 86 (the communiqué: the primary rural markets to be revived); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 87 (the communiqué: rectification in the whole country by stages); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 87 (the communiqué: six regional bureaus set up); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 19–20 (Li Fuchun''s report to the plenum, Jan. 14: the 1960 plan''s results, the 1961 plan). Made public: [[w.peking-review]], No. 4, 1961, 7 (1961, the communiqué only; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.40a; not read); the speeches and reports, [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 502 (1996). Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao]], 23, 434–45 (1986; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 17 n.45). Circulated in China: [[w.mao-zedong-sixiang-wan]], 258–59, 265–66 (a Red Guard compilation, 1967; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.36a). Check: MacFarquhar has Li Fuchun give his opinions on the first day. Check: whether [[w.dangdai-zhongguo-jingji]], 353–61 (1987), a summary of the economic measures of June 1960 to 1962 (III, 16 n.37f), prints the reports before 1996; MacFarquhar cites [[w.xuexi-lishi-jueyi-zhuanji]] for Lushan, [[w.xiaozu-huainian-zhou-enlai]], 38 for Xue Muqiao''s part in the slogan and [[w.renqiong-song-renqiong-huiyilu]] for the bureaux'' secretaries named at Beidaihe, not for the plenum. Check: Yang Shangkun''s diary has the plenum open at 4 p.m. Jan. 14 ([[w.yang-shangkun-riji]], I, 643); a time field. To check: [[w.bank-china]], 71 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 13 n.18a); [[w.mao-zedong-sixiang-wan]], 258–59, 265–66 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.36a); [[w.xuexi-lishi-jueyi-zhuanji]], 121 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.36b); [[w.selections-from-china-mainland]], No. 633, 18 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.37b); [[w.dangshi-yanjiu]], 21–33 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.37d); [[w.xiaozu-huainian-zhou-enlai]], 38 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.37e); [[w.dangdai-zhongguo-jingji]], 353–61 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.37f); [[w.peking-review]], No. 4, 1961, 7 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.40a); [[w.history-of-the-chinese]], 286 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.40b); [[w.renqiong-song-renqiong-huiyilu]], 361–62 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.40c); [[w.schurmann-ideology-and-organization-in]], 147–49 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.40d); [[w.teiwes-politics-at-maos-court]], passim (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.40e); [[w.zhonggong-dangshi-jiaoxue-cankao]], 23, 434–45 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 17 n.45); [[w.zhongguo-nongye-nianjian-1980]], 34–35 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 17 n.49c); [[w.lardy-chen-yuns-strategy-for]], 174 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 19 n.53); [[w.sino-soviet-dispute]], 207–21, 33–34, 206–207 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 21 n.57b); [[w.zagoria-sino-soviet-conflict-1956]], 367–69 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 21 n.57c); [[w.gittings-survey-of-the-sino]], 144–53 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 21 n.57d); Li Fuchun, speech of Jan. 14, 1961, to the Ninth Plenum on the 1961 plan (not published) (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 19 n.55); Deng Xiaoping, report to the Ninth Plenum on the Moscow meeting of the communist and workers'' parties, Jan. 14, 1961 (cited by [[w.yang-shangkun-riji]], I, 643 n.1a); Li Fuchun, speech of Jan. 14, 1961, to the Ninth Plenum on the 1961 plan (not published) (cited by [[w.yang-shangkun-riji]], I, 643 n.1b); Li Fuchun, speech at the Ninth Plenum of the Eighth Central Committee, Jan. 14, 1961 (Zhongfa [61] 52), Hunan Provincial Archives, 186-1-505, pp. 1–28 (cited by [[w.dikotter-maos-great-famine]], 122 n.22); Kenneth Lieberthal, “The Great Leap Forward and the Split in the Yan’an leadership, 1958–1965,” in The Politics of China, ed. Roderick Macfarquhar, 114 (cited by [[w.friedman-shadow-cold-war]], 62 n.4). Names: Mao Zedong, Deng Xiaoping, Li Fuchun, Chen Yun, Liu Shaoqi, Zhu De, Peng Zhen. Check: the communique as printed, *Renmin ribao*, Jan. 21, 1961; the plenum itself secret until then.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Jan. 14, 1961 (the entry for Jan. 14–18). [[w.zhou-enlai-nianpu-1949]], II, 384–85, Jan. 14–18, 1961 (Zhou present; the plenum''s decisions). [[w.lengxi-shinian-lunzhan-1956-1966]], 442–445 (the plenum on Deng''s report on the Moscow meeting: the meeting the largest, longest, fiercest yet, its result fairly good; the open argument from TASS''s statement of Sept. 9, 1959 to the meeting, fifteen months; the CPSU''s means, cold treatment, watching, pressure, siege, fatigue, and its two trumps, pressure and the majority; Deng''s four gains: a good statement, the lid off, the Marxist-Leninist ranks tempered, consultation to agreement set up between the parties; Wu has the plenum decide to put its strength into home adjustment from 1961); [[w.macfarquhar-origins-of-the-cultural]], III, 13–17, 19–21 (the plenum: Mao''s speech; Li Fuchun''s opinions on the 1961 plan; Deng Xiaoping''s report and the resolution on the Moscow conference; the six regional bureaux); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 502 (Jan. 14–18, 1961; Liu attends the Ninth Plenum: the 1960 plan''s fulfillment and the 1961 plan''s main targets; agriculture as the base and big grain; the capital construction line shortened, heavy industry''s pace somewhat lowered; "adjust, consolidate, fill out, raise" adopted; the Twelve Articles and the rectification of the communes to go deep; Mao on a great wind of investigation and study); [[w.yang-shangkun-riji]], I, 643 (Jan. 14–15, 1961; opened 4 p.m. Jan. 14, Deng Xiaoping and Li Fuchun reporting; note 1: Deng on the Moscow meeting of the parties of Nov. 1960, Li on the 1960 plan''s execution and the 1961 plan''s chief targets; Jan. 15 the groups on the two reports); [[w.deng-xiaoping-nianpu-1904]], III, 1612–1613 (Jan. 14–18, 1961; Deng attends; his report on the Moscow meeting and Li Fuchun''s on the 1960 plan and the 1961 targets adopted; "readjustment, consolidation, filling out and raising standards"; agriculture the base; capital construction cut; the twelve articles carried through; the six regional bureaus approved. Deng''s report, the 14th: the meeting unprecedented in size, length and sharpness; the paper on the whole good and revolutionary; the lid lifted; "unanimity through consultation" established; the struggle paused, not ended); [[w.mao-zedong-zhuan]], V, ch. 67 (Jan. 14–18, the Ninth Plenum at Peking: Deng Xiaoping''s report on the Moscow conference, endorsed; Li Fuchun on the plan of 1960 and the main figures of 1961). [[w.yang-jisheng-mubei]], II, 1173 (the Ninth Plenum of the Eighth Central Committee, Jan. 14–18, 1961, in Peking: "adjust, consolidate, fill out, raise"; the real adjustment begins in the second half of 1961); [[w.dikotter-maos-great-famine]], 122 n.22 (Li Fuchun at the plenum, in the Hunan file of Zhongfa [61] 52: the shortages explained as a socialist economy not developing in a straight line, the Soviet Union too having had falls in grain output); [[w.yang-jisheng-mubei]], II, 1032 (the Ninth Plenum in mid-Jan. announces the policy of adjusting, consolidating, filling out and raising to the whole Party and country, with building cut and the pace adjusted, "on the basis of victories already won"); [[w.yang-jisheng-tiandi-fanfu]], I, 63 (the Ninth Plenum adopts the policy of "adjustment, consolidation, filling out and raising standards"); [[w.peng-zhen-nianpu-1902]], IV, 91–92 (Jan. 14–18, 1961; Peng Zhen attends; Deng''s report on the Moscow meeting adopted; Li Fuchun''s report on the 1960 plan and the main 1961 targets; the eight-character line, "adjust, consolidate, fill out, raise"; capital construction cut, heavy industry slowed, agriculture strengthened; the twelve-article letter carried out; the six regional bureaus (so the page''s note) approved; on the 18th Mao calls for investigation, 1961 a year of investigation; Liu Shaoqi on the Moscow meeting, Chen Yun on markets and grain); [[w.friedman-shadow-cold-war]], 62 (the Ninth Plenum, Jan. 14–18, 1961: the end of the Great Leap Forward, "agriculture as base"); [[w.zhu-de-nianpu-xinbian]], III, 1792 (Jan. 14–18, 1961; Zhu De 朱德 at the Ninth Plenum of the Eighth Central Committee 中共八届九中全会, the Huairen Tang 怀仁堂, Zhongnanhai 中南海: the line of "readjustment, consolidation, filling out and raising standards" 调整、巩固、充实、提高; the plan in the order agriculture, light industry, heavy industry; Deng Xiaoping''s report on the Moscow conference and Li Fuchun''s on the 1960 plan and the main targets of 1961; the "Twelve Articles" to be carried through in the villages); [[w.chen-yun-nianpu-xiuding]], III, 67–68 (Chen Yun at the Ninth Plenum; Li Fuchun''s report; "adjust, consolidate, fill out, raise" approved; agriculture, light industry, heavy industry in that order; capital construction in the budget cut 38 percent, steel up 1.6 percent; private plots from 5 to 7 percent for twenty years at least; pigs chiefly private, private sows allowed; the six regional bureaus approved; Mao calls for investigation and study); [[w.peng-dehuai-nianpu]], 763 (Jan. 14–18, 1961: the Ninth Plenum 中共八届九中全会 at Peking 北京 adopts the policy of "readjustment, consolidation, filling out and raising standards" 调整、巩固、充实、提高; Mao Zedong 毛泽东 speaks several times, for seeking truth from facts and investigation); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 19–46 (Li Fuchun''s report of Jan. 14 to the plenum, "Opinions on arranging the national economic plan for 1961" 《关于安排一九六一年国民经济计划的意见》, printed in full: industrial output in 1960 214 billion yuan, 4 billion over the plan, 26 percent over 1959''s actual figure; for 1961 coal 436 million tons, iron 27.5 million, steel 19 million; industrial output about 231 billion yuan, 8 percent up); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 75–77 (the plenum''s resolution of Jan. 18 on setting up the Center''s bureaus 《关于成立中央局的决议》, printed in full: the Politburo''s decision of 1960 approved; six bureaus, North China, the Northeast, East China, the Central-South, the Southwest and the Northwest, each to build a fairly complete economic system for its region; sent to the provincial and municipal committees'' secretariats and the central departments'' Party groups); [[w.zhu-de-nianpu-xinbian]], III, 1792 (Zhu De); [[w.peng-zhen-nianpu-1902]], IV, 91 (Peng Zhen); [[w.peng-zhen-nianpu-1902]], IV, 92; [[w.chen-yun-nianpu-xiuding]], III, 68; [[w.zhu-de-nianpu-xinbian]], III, 1792 (the order); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 19, 35; [[w.zhu-de-nianpu-xinbian]], III, 1792; [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 83 (the communiqué of Jan. 20: the plenum Jan. 14–18, held under Mao''s chairmanship); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 83 (the communiqué: Deng''s report on the Moscow meeting heard, the delegation''s work approved); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 85 (the communiqué: agriculture first in 1961); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 85 (the communiqué: basic construction to be shrunk, the pace adjusted); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 86 (the communiqué: the primary rural markets to be revived); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 87 (the communiqué: rectification in the whole country by stages); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 87 (the communiqué: six regional bureaus set up); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 19–20 (Li Fuchun''s report to the plenum, Jan. 14: the 1960 plan''s results, the 1961 plan); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 25–49 (《关于安排一九六一年国民经济计划的意见》, Jan. 14, 1961, Li Fuchun''s report; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 59–63 (《中国共产党第八届中央委员会第九次全体会议公报》, Jan. 20, 1961, the communiqué; printed from the Central Archives'' holdings). Made public: [[w.peking-review]], No. 4, 1961, 7 (1961, the communiqué only; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.40a; not read); the speeches and reports, [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 502 (1996). Printed for internal circulation: [[w.zhonggong-dangshi-jiaoxue-cankao]], 23, 434–45 (1986; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 17 n.45). Circulated in China: [[w.mao-zedong-sixiang-wan]], 258–59, 265–66 (a Red Guard compilation, 1967; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.36a). Check: MacFarquhar has Li Fuchun give his opinions on the first day. Check: whether [[w.dangdai-zhongguo-jingji]], 353–61 (1987), a summary of the economic measures of June 1960 to 1962 (III, 16 n.37f), prints the reports before 1996; MacFarquhar cites [[w.xuexi-lishi-jueyi-zhuanji]] for Lushan, [[w.xiaozu-huainian-zhou-enlai]], 38 for Xue Muqiao''s part in the slogan and [[w.renqiong-song-renqiong-huiyilu]] for the bureaux'' secretaries named at Beidaihe, not for the plenum. Check: Yang Shangkun''s diary has the plenum open at 4 p.m. Jan. 14 ([[w.yang-shangkun-riji]], I, 643); a time field. To check: [[w.bank-china]], 71 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 13 n.18a); [[w.mao-zedong-sixiang-wan]], 258–59, 265–66 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.36a); [[w.xuexi-lishi-jueyi-zhuanji]], 121 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.36b); [[w.selections-from-china-mainland]], No. 633, 18 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.37b); [[w.dangshi-yanjiu]], 21–33 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.37d); [[w.xiaozu-huainian-zhou-enlai]], 38 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.37e); [[w.dangdai-zhongguo-jingji]], 353–61 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.37f); [[w.peking-review]], No. 4, 1961, 7 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.40a); [[w.history-of-the-chinese]], 286 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.40b); [[w.renqiong-song-renqiong-huiyilu]], 361–62 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.40c); [[w.schurmann-ideology-and-organization-in]], 147–49 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.40d); [[w.teiwes-politics-at-maos-court]], passim (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.40e); [[w.zhonggong-dangshi-jiaoxue-cankao]], 23, 434–45 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 17 n.45); [[w.zhongguo-nongye-nianjian-1980]], 34–35 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 17 n.49c); [[w.lardy-chen-yuns-strategy-for]], 174 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 19 n.53); [[w.sino-soviet-dispute]], 207–21, 33–34, 206–207 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 21 n.57b); [[w.zagoria-sino-soviet-conflict-1956]], 367–69 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 21 n.57c); [[w.gittings-survey-of-the-sino]], 144–53 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 21 n.57d); Li Fuchun, speech of Jan. 14, 1961, to the Ninth Plenum on the 1961 plan (not published) (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 19 n.55); Deng Xiaoping, report to the Ninth Plenum on the Moscow meeting of the communist and workers'' parties, Jan. 14, 1961 (cited by [[w.yang-shangkun-riji]], I, 643 n.1a); Li Fuchun, speech of Jan. 14, 1961, to the Ninth Plenum on the 1961 plan (not published) (cited by [[w.yang-shangkun-riji]], I, 643 n.1b); Li Fuchun, speech at the Ninth Plenum of the Eighth Central Committee, Jan. 14, 1961 (Zhongfa [61] 52), Hunan Provincial Archives, 186-1-505, pp. 1–28 (cited by [[w.dikotter-maos-great-famine]], 122 n.22); Kenneth Lieberthal, “The Great Leap Forward and the Split in the Yan’an leadership, 1958–1965,” in The Politics of China, ed. Roderick Macfarquhar, 114 (cited by [[w.friedman-shadow-cold-war]], 62 n.4). Names: Mao Zedong, Deng Xiaoping, Li Fuchun, Chen Yun, Liu Shaoqi, Zhu De, Peng Zhen. Check: the communique as printed, *Renmin ribao*, Jan. 21, 1961; the plenum itself secret until then.'
     src:
       c: 764f10f0
       rows:
@@ -4161,6 +4346,8 @@ entries:
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 86: 9'
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 87: 10, 11'
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 19–20: 4'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 25–49: 4'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 59–63: 2'
     tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:li-fuchun, name:chen-yun, name:liu-shaoqi, vis:only:prc, name:zhu-de, name:peng-zhen, ok:note-substance]
     variants:
       - unit: '3'
@@ -4316,6 +4503,24 @@ entries:
         - 'w.friedman-shadow-cold-war 65: all'
         - 'via x.1961-01-14.embassy-cairo-prc-peace-committee-january-14: ?'
     tags: [polity:prc, polity:dz, vis:only:prc]
+  - id: cal.1961-01-14.china-economy-2
+    when: By Jan. 14
+    date: '1961-01-14'
+    place: shanghai
+    thread: china-economy
+    c: 'Shanghai 上海: its labor-insurance funds fall short of what it pays out in pensions, the city having many old workers; the shortfall for 1961 is to be made up from the balances of past years, not by saving.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 147 (《全总党组关于一九六一年工会经费和劳动保险金的节约要求的报告》, Jan. 14, 1961; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-14.china-economy-3
+    when: Jan. 14
+    date: '1961-01-14'
+    place: peking
+    thread: china-economy
+    follows:
+      - cal.1961-01-14.china-economy-2
+    c: The Federation Party group 全总党组 reports to the Center 中央 on saving union and labor-insurance funds in 1961. Their balances at the end of 1960, about 300 million *yuan*, frozen for the year; of 1961's income union funds to save 25 percent (0.5 percent of the wage bill), labor insurance a third (1 percent), about 150 million *yuan* in all, at the state's call. Heilongjiang, Liaoning and the railways to save at least 25 percent of labor insurance, other provinces 30 to 40; no union building, province-wide sports meets, shows or tours, or purchases of furniture, vehicles or equipment in 1961. Plans due to the Federation by Feb. 15.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 145–149 (《全国总工会党组关于一九六一年工会经费和劳动保险金的节约要求的报告》, Jan. 14, 1961, the Federation Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the place; whether 黑龙江、辽宁铁路几个单位 is Heilongjiang, Liaoning and the railways, or those provinces'' railway units.'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-15.goldwater
     when: Jan. 15
     date: '1961-01-15'
@@ -4344,17 +4549,18 @@ entries:
     when: Jan. 15
     date: '1961-01-15'
     thread: china-economy
-    c: 'The Center approves the Finance Ministry party group''s report: financial control is recentralized, "the whole country as a chessboard."'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 16; [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 47–58 (the Center''s comment and the Finance Ministry Party group''s report of Dec. 31, 1960, "On improving the financial system and strengthening financial management" 《关于改进财政体制、加强财政管理的报告》, printed in full: financial power gathered to the Center, the regional bureaus and the provinces, "the whole country one chessboard"; no working funds for capital construction, no bank credit for fiscal spending; the measures not to be changed by any region or department on its own). Made public: [[w.zhonghua-renmin-gongheguo-jingji-1986]], 154 (1986; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.39a). Printed for internal circulation: the report as the Center approved and sent it down, Jan. 15, 1961. To check: [[w.zhonghua-renmin-gongheguo-jingji-1986]], 154 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.39a); [[w.zhonghua-renmin-gongheguo-shangye]], 210 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.39b); [[w.zhonghua-renmin-gongheguo-guomin]], 165 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.39c); [[w.macfarquhar-origins-of-the-cultural]], II, 142–44 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.39d).'
+    c: 'The Center approves the Finance Ministry party group''s report: financial control is recentralized, "the whole country as a chessboard."{1} Discipline and supervision tightened, accounting and cost-cutting pressed; funds kept apart: no working capital for capital construction, no bank credit for fiscal spending, no state goods sold on credit or taken. The measures partly old rules, partly revisions, on trial; no region or department to change them, problems to go to the Center and the Ministry. To province and army level.{2}'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 16; [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 47–58 (the Center''s comment and the Finance Ministry Party group''s report of Dec. 31, 1960, "On improving the financial system and strengthening financial management" 《关于改进财政体制、加强财政管理的报告》, printed in full: financial power gathered to the Center, the regional bureaus and the provinces, "the whole country one chessboard"; no working funds for capital construction, no bank credit for fiscal spending; the measures not to be changed by any region or department on its own); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 78–79 (《中共中央批转财政部党组关于改进财政体制、加强财政管理的报告》, Jan. 15, 1961; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 78–79. Made public: [[w.zhonghua-renmin-gongheguo-jingji-1986]], 154 (1986; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.39a). Printed for internal circulation: the report as the Center approved and sent it down, Jan. 15, 1961. To check: [[w.zhonghua-renmin-gongheguo-jingji-1986]], 154 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.39a); [[w.zhonghua-renmin-gongheguo-shangye]], 210 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.39b); [[w.zhonghua-renmin-gongheguo-guomin]], 165 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.39c); [[w.macfarquhar-origins-of-the-cultural]], II, 142–44 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.39d).'
     src:
-      c: 736db6fa
+      c: 0190810e
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 16: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 16 n.39a: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 16 n.39b: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 16 n.39c: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 16 n.39d: all'
+        - 'w.macfarquhar-origins-of-the-cultural III, 16: 1'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 16 n.39a: 1'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 16 n.39b: 1'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 16 n.39c: 1'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 16 n.39d: 1'
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 47–58: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 78–79: 2'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-15.china-leadership-2
     when: Jan. 15
@@ -4477,17 +4683,26 @@ entries:
     also: [china-famine]
     follows:
       - cal.1961-01-15.china-leadership
-    c: 'The Center 中共中央 approves and forwards the Grain Price Small Group''s 中共中央粮价问题小组 report: grain purchase prices to rise 20 percent on average across the country from the summer harvest, the bonus of 5 percent of the average price for the main grain areas of 1960 kept.'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 67; [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 59–66 (the Center''s comment and the Grain Price Small Group''s 粮价问题小组 report of Jan. 9, printed in full: the group set up under Chen Yun during the work conference; purchase prices up 20 percent from the summer harvest and the 5 percent bonus of 1960 kept, 25 percent in all, sale prices not raised for now; meat, eggs, oil, cotton, tobacco, hemp, tea, sugar, timber and bamboo to follow in two years; 150,000 tons more rolled steel and 10 million dollars more foreign exchange for the market; the document not to go down as written, the figures of the currency issued struck out). The order: after [[cal.1961-01-15.china-leadership]], the printed order alone ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 47, 59, its order on the page). See [[cal.1961-01-09.china-leadership-13]]. Made public: 1997 ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 59–66).'
+    c: 'The Center 中共中央 approves and forwards the Grain Price Small Group''s 中共中央粮价问题小组 report: grain purchase prices to rise 20 percent on average across the country from the summer harvest, the bonus of 5 percent of the average price for the main grain areas of 1960 kept.{1} Meat, poultry, eggs, edible oil, cotton, tobacco, hemp, tea, sugar, timber and bamboo to follow by steps within two years, the Finance and Trade Office to set how and when; the market to get 150,000 tons more rolled steel and US$10 million more foreign exchange for light-industry materials. The document not to go down whole: the totals of currency issued and of notes held struck out.{2}'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 67; [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 59–66 (the Center''s comment and the Grain Price Small Group''s 粮价问题小组 report of Jan. 9, printed in full: the group set up under Chen Yun during the work conference; purchase prices up 20 percent from the summer harvest and the 5 percent bonus of 1960 kept, 25 percent in all, sale prices not raised for now; meat, eggs, oil, cotton, tobacco, hemp, tea, sugar, timber and bamboo to follow in two years; 150,000 tons more rolled steel and 10 million dollars more foreign exchange for the market; the document not to go down as written, the figures of the currency issued struck out); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 71–72 (《中共中央批转粮价问题小组关于提高粮食收购价格问题的报告》, Jan. 15, 1961; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 71–72. The order: after [[cal.1961-01-15.china-leadership]], the printed order alone ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 47, 59, its order on the page). See [[cal.1961-01-09.china-leadership-13]]. Made public: 1997 ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 59–66).'
+    src:
+      c: 1b3adb84
+      rows:
+        - 'w.chen-yun-nianpu-xiuding III, 67: 1'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 59–66: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 71–72: 2'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-15.china-leadership-10
     when: Jan. 15
     date: '1961-01-15'
     thread: china-twelve-articles
-    follows:
-      - cal.1961-01-15.china-leadership-9
-    c: 'The Center 中共中央 issues its "Provisions on some questions of policy in the present procurement of farm products" 《关于目前农产品收购工作中几个政策问题的规定》: estimates too high, quotas too big, too much bought and too little left, a root of the "communist wind" and commandism. Farm products in three classes: grain, cotton and edible oil bought and sold by the state alone; a second class bought by contract; the rest bought and sold freely. Surplus over the quota may be sold at the rural markets the state names; the rural markets to be led and managed, no buying to resell.'
-    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 67–74 (printed from the Central Committee''s document, with its table of the three classes). Made public: 1997. The order: after [[cal.1961-01-15.china-leadership-9]], the printed order alone ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 59, 67, its order on the page).'
+    c: 'The Center 中共中央 issues its "Provisions on some questions of policy in the present procurement of farm products" 《关于目前农产品收购工作中几个政策问题的规定》: estimates too high, quotas too big, too much bought and too little left, a root of the "communist wind" and commandism. Farm products in three classes: grain, cotton and edible oil bought and sold by the state alone; a second class bought by contract; the rest bought and sold freely. Surplus over the quota may be sold at the rural markets the state names; the rural markets to be led and managed, no buying to resell.{1} Only state commerce, communes, teams, small teams, members and nearby townspeople may trade at the rural fairs; organs, the army, factories, schools and state farms barred; a team sells a good there only after delivering its quota of it; no long-distance trade, no resale. Exports of grain, cotton and oil to be cut. To county and regiment level.{2}'
+    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 67–74 (printed from the Central Committee''s document, with its table of the three classes); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 64–70 (《中共中央关于目前农产品收购工作中几个政策问题的规定》, Jan. 15, 1961; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 64–70. Made public: 1997.'
+    src:
+      c: 6829ece5
+      rows:
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 67–74: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 64–70: 2'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-16.economy
     when: Jan. 16
@@ -4676,6 +4891,13 @@ entries:
     c: 'Ye Jianying''s 叶剑英 article "The great strategic decisive battles" 《伟大的战略决战》 in *Hongqi* 红旗 no. 2: the victory of the three great campaigns 三大战役 of the civil war a victory of Mao Zedong''s 毛泽东 thought on the strategic decisive battle and of his strategic thought; his art of command under five heads (the moment and direction of the decisive battle seized; a different line for each of the three theaters; the ten military principles; three ways of disposing of the enemy''s troops; soldiers and people the root of victory); the people decide wars, men not things.'
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 884–885. Names: Ye Jianying, Mao Zedong.'
     tags: [polity:prc, ok:fields-place, name:ye-jianying, name:mao-zedong]
+  - id: cal.1961-01-16.china-propaganda
+    when: Jan. 16
+    date: '1961-01-16'
+    thread: china-propaganda
+    c: The Center 中共中央 agrees with the Propaganda Department's proposal on cutting and controlling the paper for newspapers, periodicals and books and sends it on to be carried out at once; any place or department that must depart from it is to ask its regional bureau and the Center. To provincial level.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 89 (《中共中央同意中央宣传部关于压缩和控制报刊书籍用纸方案的建议》, Jan. 16, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-12-31.china-propaganda]].'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-17.congo
     when: Jan. 17
     date: '1961-01-17'
@@ -5282,6 +5504,24 @@ entries:
     c: Eisenhower approves NSC 6028, policy on the Horn of Africa, the members having adopted it by Memorandum Action; Lay's memorandum records both.
     n: '[FRUS 1958–60, XIV, doc. 55](https://history.state.gov/historicaldocuments/frus1958-60v14/d55) n.5 (memorandum from Lay, Jan. 18, 1961; S/P-NSC Files, Lot 62 D 1). Made public: FRUS 1958–60, XIV (1992). See [[cal.1960-12-30.africa]]. Names: Eisenhower, Lay.'
     tags: [name:eisenhower-dwight-d, name:lay-james-s-jr]
+  - id: cal.1961-01-18.china-organization
+    when: Jan. 18
+    date: '1961-01-18'
+    place: peking
+    thread: china-organization
+    also: [china-twelve-articles]
+    c: 'The Ninth Plenum 八届九中全会 approves the Politburo''s decision of September 1960 and resolves to set up six bureaus of the Center 中央局, its representative organs: North China (Peking, Hebei, Inner Mongolia, Shanxi), the Northeast (Heilongjiang, Jilin, Liaoning), East China (Shanghai, Jiangsu, Zhejiang, Jiangxi, Fujian, Anhui, Shandong), the Central-South (Guangdong, Guangxi, Hunan, Hubei, Henan), the Southwest (Sichuan, Yunnan, Guizhou, Tibet), the Northwest (Shaanxi, Gansu, Qinghai, Xinjiang, Ningxia). Each to build a fairly complete economic system in its region and lead its politics, economy, culture, military affairs and Party work. The bureaus abolished in 1954; the cooperation-area committees since 1958 only consultative, with too little power. To the provincial secretariats and the ministries'' Party-group members.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 50–52 (《中国共产党第八届中央委员会第九次全体会议关于成立中央局的决议》, Jan. 18, 1961; printed from the Central Archives'' holdings). Made public: 1997 ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 75–77). To check: [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 75–77. See [[cal.1961-01-14.china-leadership]].'
+    tags: [polity:prc, vis:only:prc, ok:fields-place]
+  - id: cal.1961-01-18.china-moscow-1960
+    when: Jan. 18
+    date: '1961-01-18'
+    place: peking
+    thread: china-moscow-1960
+    also: [china-twelve-articles]
+    c: 'The Ninth Plenum 八届九中全会, having heard Deng Xiaoping''s 邓小平 report on the conference of communist and workers'' parties at Moscow in November 1960, is satisfied with the work of the delegation under Liu Shaoqi 刘少奇 and endorses the Statement and the Appeal to the Peoples of the World: the meeting of 81 parties another great event after 1957''s; the Party will uphold the Statement as it did the 1957 Declaration. The United States the chief enemy of the world''s peoples; a new world war can be prevented. Revisionism, the Yugoslav above all, the main danger; dogmatism and sectarianism opposed too. Sino-Soviet unity of special weight. The year''s treaties with Burma, Nepal, Afghanistan, Guinea and Cambodia named, and the agreement with Indonesia on dual nationality.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 53–58 (《中国共产党第八届中央委员会第九次全体会议关于各国共产党和工人党代表会议的决议》, Jan. 18, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-14.china-leadership]]. Names: Deng Xiaoping, Liu Shaoqi.'
+    tags: [polity:prc, vis:only:prc, name:deng-xiaoping, name:liu-shaoqi]
   - id: cal.1961-01-19.laos
     when: Jan. 19
     date: '1961-01-19'
@@ -5541,6 +5781,20 @@ entries:
     also: [oil]
     c: Peru's petroleum bill on La Brea y Pariñas remains under study by special committees of each house of Congress.
     n: '[FRUS 1958–60, V, microfiche supp., doc. PE–50](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/pe_d50) n.6 ("at the conclusion of the period under review"). Made public: FRUS 1958–60, V, microfiche supp. (1991). See [[cal.1960-10-12.latin-america-peru]]. Check: the day; when the committees were named.'
+  - id: cal.1961-01-19.china-economy
+    when: Jan. 19
+    date: '1961-01-19'
+    thread: china-economy
+    c: 'The Center 中共中央 grants some heavy-labor workers a last comprehensive bonus for 1960, after its notice of Jan. 13 stopped the year-end leap bonus: coal, metal and non-metal miners, shaft-sinkers and underground survey workers, steel and nonferrous smelters, oil workers, fellers and haulers, railway and ship crews, long-haul drivers, and station and dock loaders, their section and team heads among them, to get on average 15 *yuan* a head more than the bonus already fixed, the heaviest and hardest work favored. Cadres, service staff and subsidiary-food workers get none. To be paid before the Spring Festival, inside 1960''s wage total; Railways and Communications to set their own rules. To county level.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 94–95 (《中共中央关于某些重劳动工人一九六〇年最后一次综合奖问题的通知》, Jan. 19, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-13.china-economy]].'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-19.china-economy-2
+    when: Jan. 19
+    date: '1961-01-19'
+    thread: china-economy
+    c: 'The Center 中共中央 replies to the Coal Industry Ministry Party group''s report of Jan. 10: it agrees to lower first-quarter output from 650,000 tons a day to 600,000 for two or three months of upkeep and repair, to rise in the second quarter to about the level of the first quarter of 1960, and approves the six measures, to be carried out at once. The State Economic Commission to arrange industry and the market on this coal: what should stop to stop of itself, above all the small blast furnaces that burn much coal, so as to keep coal for the railways, mining equipment, power, chemicals and the market. Copied to the Economic, Planning, Finance and Trade, and Agriculture and Forestry bodies.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 96 (《中共中央关于扭转当前煤炭生产被动局面的几项主要措施给煤炭工业部党组的批复》, Jan. 19, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-10.china-economy]].'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-20.transition-and-staff
     when: Jan. 20
     date: '1961-01-20'
@@ -5729,14 +5983,16 @@ entries:
     thread: china-economy
     follows:
       - cal.1961-01-20.china-leadership-13
-    c: 'The Center 中共中央 issues its "Provisional regulations on adjusting the system of management" 《关于调整管理体制的若干暂行规定》: for two or three years economic power to be gathered more to the Center and the regional bureaus; powers over men, money, trade and industry wrongly handed down since 1958 to prefectures, counties, communes and enterprises taken back; the central ministries'' enterprises wholly under their ministries; "one chessboard for the whole country, one account from top to bottom", no adding of targets level by level.'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 16; [[w.chen-yun-nianpu-xiuding]], III, 71; [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 102–105 (printed in full: by "great power concentrated, small power dispersed", economic power to the Center, the regional bureaus and the provinces, for two or three years more to the Center and the bureaus; the powers over men, money, trade and industry handed down since 1958 wrongly taken back). Made public: [[w.zhonghua-renmin-gongheguo-jingji-1986]], 154 (1986; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.38c). Printed for internal circulation: the regulations as the Center issued them, Jan. 20, 1961. Later: [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 102–105 (1997) prints them in full. The order: after [[cal.1961-01-20.china-leadership-13]], the printed order alone ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 89, 102, its order on the page). To check: [[w.zhonghua-renmin-gongheguo-guomin]], 165–66 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.38a); [[w.zhonghua-renmin-gongheguo-shangye]], 212 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.38b); [[w.zhonghua-renmin-gongheguo-jingji-1986]], 154 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.38c).'
+    c: 'The Center 中共中央 issues its "Provisional regulations on adjusting the system of management" 《关于调整管理体制的若干暂行规定》: for two or three years economic power to be gathered more to the Center and the regional bureaus; powers over men, money, trade and industry wrongly handed down since 1958 to prefectures, counties, communes and enterprises taken back; the central ministries'' enterprises wholly under their ministries; "one chessboard for the whole country, one account from top to bottom", no adding of targets level by level.{1} Budgets at every level to balance, no deficit; currency issue the Center''s alone; no hiring outside the labor plan; defense industry under the National Defense Industry Commission 国防工业委员会, the railways under the Ministry of Railways. To province and army level.{2}'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 16; [[w.chen-yun-nianpu-xiuding]], III, 71; [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 102–105 (printed in full: by "great power concentrated, small power dispersed", economic power to the Center, the regional bureaus and the provinces, for two or three years more to the Center and the bureaus; the powers over men, money, trade and industry handed down since 1958 wrongly taken back); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 97–100 (《中共中央关于调整管理体制的若干暂行规定》, Jan. 20, 1961; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 98–100. Made public: [[w.zhonghua-renmin-gongheguo-jingji-1986]], 154 (1986; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.38c). Printed for internal circulation: the regulations as the Center issued them, Jan. 20, 1961. Later: [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 102–105 (1997) prints them in full. The order: after [[cal.1961-01-20.china-leadership-13]], the printed order alone ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 89, 102, its order on the page). To check: [[w.zhonghua-renmin-gongheguo-guomin]], 165–66 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.38a); [[w.zhonghua-renmin-gongheguo-shangye]], 212 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.38b); [[w.zhonghua-renmin-gongheguo-jingji-1986]], 154 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 16 n.38c).'
     src:
-      c: 93320d37
+      c: 7e1ad974
       rows:
-        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 102–105: all'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 102–105: 1'
         - 'w.macfarquhar-origins-of-the-cultural III, 16: ?'
         - 'w.chen-yun-nianpu-xiuding III, 71: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 97–100: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 98–100: 2'
     tags: [polity:prc, vis:only:prc]
     aliases: [cal.1961-01-20.china-leadership-12]
   - id: cal.1961-01-20.china-leadership-3
@@ -5902,14 +6158,16 @@ entries:
     date: '1961-01-20'
     thread: china-twelve-articles
     also: [china-famine]
-    c: 'The Center 中共中央 issues the "Minutes of the Central Work Conference''s discussion of rural rectification and some questions of policy" 《中央工作会议关于农村整风整社和若干政策问题的讨论纪要》. The conference, opened at Peking Dec. 24, 1960, finds the rural situation "very good": about 80 percent of counties, communes and brigades good or basically good, about 20 percent with grave problems; over 90 percent of cadres good or basically good, nearly 7 percent with grave or fairly grave errors, about 3 percent "five-category elements" or degenerates. Xinyang''s 信阳 experience shows a bad area can be turned round in a few months.{1} The state gives 2.5 billion yuan to repay "levelling and transfers," 1.5 billion in cash within three or four months and 1 billion in notes payable from Jan. 1, 1962, and 1 billion yuan more to raise the grain purchase price; private plots up from 5 to 7 percent, fixed twenty years; rest days four a month for men, six for women; no militia training this year.{2}'
-    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 89–101 (printed from the Central Committee''s document); [[w.nongye-jitihua-zhongyao-wenjian]], 431–39 (the minutes, dated Jan. 20, 1961, issued to provinces, cities and regions only (439)); [[w.nongye-jitihua-zhongyao-wenjian]], 435–37. Made public: 1997. See [[cal.1961-01-13.china-leadership-4]].'
+    c: 'The Center 中共中央 issues the "Minutes of the Central Work Conference''s discussion of rural rectification and some questions of policy" 《中央工作会议关于农村整风整社和若干政策问题的讨论纪要》. The conference, opened at Peking Dec. 24, 1960, finds the rural situation "very good": about 80 percent of counties, communes and brigades good or basically good, about 20 percent with grave problems; over 90 percent of cadres good or basically good, nearly 7 percent with grave or fairly grave errors, about 3 percent "five-category elements" or degenerates. Xinyang''s 信阳 experience shows a bad area can be turned round in a few months.{1} The state gives 2.5 billion yuan to repay "levelling and transfers," 1.5 billion in cash within three to five months and 1 billion in notes payable from Jan. 1, 1962, and 1 billion yuan more to raise the grain purchase price; private plots up from 5 to 7 percent, fixed twenty years; rest days four a month for men, six for women; no militia training this year.{2} Third-class teams to be rectified first, by work teams from above that form poor and lower-middle peasants'' committees; cadres punished kept under 5 percent, any mass dismissal only with the approval of the Center or its bureau. Handicrafts restored, country markets freed. To provincial level only.{3}'
+    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 89–101 (printed from the Central Committee''s document); [[w.nongye-jitihua-zhongyao-wenjian]], 431–39 (the minutes, dated Jan. 20, 1961, issued to provinces, cities and regions only (439)); [[w.nongye-jitihua-zhongyao-wenjian]], 435–37; [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 101–112 (《中央工作会议关于农村整风整社和若干政策问题的讨论纪要》, Jan. 20, 1961, the minutes; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 103–105, 110, 112. Made public: 1997. See [[cal.1961-01-13.china-leadership-4]]. Vol. XXXVI has the 1.5 billion paid in cash within three to five months (三五个月; [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 108).'
     src:
-      c: a707546d
+      c: 565cd9a5
       rows:
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 89–101: ?'
         - 'w.nongye-jitihua-zhongyao-wenjian 431–39: ?'
         - 'w.nongye-jitihua-zhongyao-wenjian 435–37: 2'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 101–112: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 103–105, 110, 112: 3'
     tags: [polity:prc, vis:only:prc, ok:fields-place]
   - id: cal.1961-01-20.china-leadership-16
     when: Jan. 20
@@ -5918,6 +6176,17 @@ entries:
     c: The Ministry of Health Party group 卫生部党组 reports to the Center 中共中央, "On treating and preventing the main diseases of the day" 《关于防治当前主要疾病的报告》, on its national meeting of Jan. 5–15.
     n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 152–161 (printed after the Center''s comment of Feb. 1). Made public: 1997. See [[cal.1961-01-05.china-leadership-20]]. Sent on: [[cal.1961-02-01.china-leadership-5]].'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-20.china-twelve-articles
+    when: Jan. 20
+    date: '1961-01-20'
+    place: peking
+    thread: china-twelve-articles
+    also: [china-economy]
+    follows:
+      - cal.1961-01-20.china-leadership-4
+    c: 'The Ninth Plenum''s communiqué: the plenum sat at Peking Jan. 14–18 under Mao 毛泽东, with 83 Central Committee members, 87 alternates and 23 others. It heard Deng Xiaoping 邓小平 on the Moscow conference and Li Fuchun 李富春 on the 1960 plan and the main targets for 1961. Steel from ninth in the world in 1957 to sixth, coal from fifth to second; after 1959''s disasters, 1960''s the worst in a century, the farm plan not met. For 1961: agriculture first; capital construction cut and the pace adjusted, heavy industry to consolidate, fill out and raise; rural markets revived. Bad elements a few percent of the people and of the cadres; rectification by stages. Six bureaus of the Center set up.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 59–63 (《中国共产党第八届中央委员会第九次全体会议公报》, Jan. 20, 1961; printed from the Central Archives'' holdings). Made public: *Renmin ribao* 人民日报, Jan. 21, 1961. See [[cal.1961-01-14.china-leadership]]. Names: Mao Zedong, Deng Xiaoping, Li Fuchun.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:deng-xiaoping, name:li-fuchun]
   - id: cal.1961-01-21.governors-ct
     when: Jan. 21
     date: '1961-01-21'
@@ -6116,7 +6385,7 @@ entries:
     thread: china-twelve-articles
     also: [china-mao-foreign]
     c: '*Renmin ribao* 人民日报 prints the communiqué of the Ninth Plenum of the Eighth Central Committee, as revised by Mao 毛泽东: capital construction cut and the pace adjusted in 1961;{1} rectification in stages over the country.{2}'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 481–483 (Jan. 21, 1961; note 2; the text printed from the paper); [[w.yang-shangkun-riji]], I, 645 (Jan. 20, 1961; the communiqué, published that day as Yang dates it: the Moscow delegation under Liu Shaoqi approved; Li Fuchun''s report approved, farming the foundation, heavy industry to "consolidate, fill out and raise"; rectification by stages, a few bad elements cleared out; six central bureaus set up (note 1: Northeast, North China, East China, Central-South, Southwest, Northwest)); [[w.yang-jisheng-mubei]], II, 648 (the communiqué''s stress on natural disasters: after the grave natural disasters of 1959, in 1960 disasters unseen in a century); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 83–88 (the communiqué 《中国共产党第八届中央委员会第九次全体会议公报》, dated Jan. 20, printed from *Renmin ribao* of Jan. 21: the plenum met in Peking Jan. 14–18, Mao presiding; 83 members and 87 alternates; 23 others attended); [[w.jianguo-yilai-mao-zedong]], XV, 482–83 nn.1–3 (the communiqué printed Jan. 21; Mao''s comments and additions to the draft; the passage on capital construction and the pace). Check: Yang Shangkun''s diary has the communiqué published Jan. 20 ([[w.yang-shangkun-riji]], I, 645). See [[cal.1961-01-20.china-leadership-4]]. Names: Mao Zedong.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 481–483 (Jan. 21, 1961; note 2; the text printed from the paper); [[w.yang-shangkun-riji]], I, 645 (Jan. 20, 1961; the communiqué, published that day as Yang dates it: the Moscow delegation under Liu Shaoqi approved; Li Fuchun''s report approved, farming the foundation, heavy industry to "consolidate, fill out and raise"; rectification by stages, a few bad elements cleared out; six central bureaus set up (note 1: Northeast, North China, East China, Central-South, Southwest, Northwest)); [[w.yang-jisheng-mubei]], II, 648 (the communiqué''s stress on natural disasters: after the grave natural disasters of 1959, in 1960 disasters unseen in a century); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 83–88 (the communiqué 《中国共产党第八届中央委员会第九次全体会议公报》, dated Jan. 20, printed from *Renmin ribao* of Jan. 21: the plenum met in Peking Jan. 14–18, Mao presiding; 83 members and 87 alternates; 23 others attended); [[w.jianguo-yilai-mao-zedong]], XV, 482–83 nn.1–3 (the communiqué printed Jan. 21; Mao''s comments and additions to the draft; the passage on capital construction and the pace); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 59–63 (《中国共产党第八届中央委员会第九次全体会议公报》, Jan. 20, 1961, the communiqué; printed from the Central Archives'' holdings). Check: Yang Shangkun''s diary has the communiqué published Jan. 20 ([[w.yang-shangkun-riji]], I, 645). See [[cal.1961-01-20.china-leadership-4]]. Names: Mao Zedong.'
     src:
       c: 8e6781a3
       rows:
@@ -6126,6 +6395,7 @@ entries:
         - 'w.yang-jisheng-mubei II, 648: 1'
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 83–88: 2'
         - 'w.jianguo-yilai-mao-zedong XV, 482–83 nn.1–3: 1'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 59–63: ?'
     tags: [polity:prc, name:mao-zedong]
   - id: cal.1961-01-21.china-leadership-5
     when: Jan. 21
@@ -6224,8 +6494,15 @@ entries:
     date: '1961-01-21'
     thread: china-propaganda
     c: 'The Center 中共中央 forwards Nie Rongzhen''s 聂荣臻 report of Jan. 7, to Li Fuchun 李富春 and Deng Xiaoping 邓小平 and the Secretariat, "On the arrangement of science and technology work in 1961 and 1962" 《关于一九六一、一九六二年科学技术工作安排的报告》, with his outline: the ministries and regions to write science and technology into the economic plan. Sent down to the province and army level.'
-    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 108–120 (the Center''s comment, the report and the outline; printed from the Central Committee''s document). Made public: 1997. See [[cal.1961-01-07.china-leadership-16]]. Names: Nie Rongzhen, Li Fuchun, Deng Xiaoping.'
+    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 108–120 (the Center''s comment, the report and the outline; printed from the Central Committee''s document); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 113–123 (《中共中央批转聂荣臻关于一九六一、一九六二年科学技术工作安排的报告及汇报提纲》, Jan. 21, 1961; printed from the Central Archives'' holdings). Made public: 1997. See [[cal.1961-01-07.china-leadership-16]]. Names: Nie Rongzhen, Li Fuchun, Deng Xiaoping.'
     tags: [polity:prc, vis:only:prc, name:nie-rongzhen, name:li-fuchun, name:deng-xiaoping]
+  - id: cal.1961-01-21.china-propaganda
+    when: Jan. 21
+    date: '1961-01-21'
+    thread: china-propaganda
+    c: The Center 中共中央 approves the Education Ministry Party group's report on the 1960 new students of the colleges and forwards it to the provincial and army level, to be carried out at once. The provincial committees are to lead firmly and act steadily; students truly unfit politically or in schooling are to be cleared out, each case examined, with no quota of numbers and no short cut, and found work or study.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 124 (《中共中央批转教育部党组关于整顿清理一九六〇年高等学校新生及核实新生人数的报告》, Jan. 21, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-12.china-propaganda-3]].'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-22.opinion
     when: Jan. 22
     date: '1961-01-22'
@@ -6496,8 +6773,14 @@ entries:
     date: '1961-01-23'
     thread: china-economy
     also: [economy]
-    c: 'The Center and the State Council decide to cut the purchasing power of social groups: from about 8 billion yuan the year before to 4 to 5 billion in 1961. By the first half''s end, 2.2 billion.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 386 (Jan. 23, 1961); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 121–125 (the decision of the Center and the State Council 《关于进一步压缩社会集团购买力的决定》, printed in full: from about 8 billion yuan in 1960 to about 5 or 4 billion, a cut of 40 to 50 percent; a year''s ban on buying sofas, carpets, cars, motorcycles, bicycles, television sets, cameras, typewriters, fans and other non-productive goods). Made public: 1997. Names: Zhou Enlai.'
+    c: 'The Center and the State Council decide to cut the purchasing power of social groups: from about 8 billion yuan the year before to 4 to 5 billion in 1961. By the first half''s end, 2.2 billion.{1} Equipment, most repairs and part of office, meeting and sundry costs held back from budget grants; a year''s stop to non-productive buying; no banquets or gifts but for foreign guests so approved, and in 1961 no gifts, goods as bonuses or banners; industry and mining, about 60 percent of the whole, to cut costs; main goods by voucher from named shops in the city; warehouses cleared. To county and regiment level.{2}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 386 (Jan. 23, 1961); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 121–125 (the decision of the Center and the State Council 《关于进一步压缩社会集团购买力的决定》, printed in full: from about 8 billion yuan in 1960 to about 5 or 4 billion, a cut of 40 to 50 percent; a year''s ban on buying sofas, carpets, cars, motorcycles, bicycles, television sets, cameras, typewriters, fans and other non-productive goods); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 129–132 (《中共中央、国务院关于进一步压缩社会集团购买力的决定》, Jan. 23, 1961; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 129–132. Made public: 1997. Names: Zhou Enlai.'
+    src:
+      c: 52e24a15
+      rows:
+        - 'w.zhou-enlai-nianpu-1949 II, 386: ?'
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 121–125: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 129–132: 2'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1961-01-23.china-leadership-2
     when: Jan. 23
@@ -6635,6 +6918,68 @@ entries:
     thread: latin-america-peru
     c: The Department, by note to the Peruvian Ambassador, regrets that it cannot approve the sale of the eight B-26s and two B-57s.
     n: '[FRUS 1958–60, V, microfiche supp., doc. PE–51](https://history.state.gov/historicaldocuments/frus1958-60v05mSupp/pe_d51) (n.5: note of Jan. 23, 1961). Made public: FRUS 1958–60, V, microfiche supp. (1991). See [[cal.1960-12-23.latin-america-peru]].'
+  - id: cal.1961-01-23.china-famine-3
+    when: By Jan. 23
+    date: '1961-01-23'
+    place:
+      - hebei
+      - henan
+    thread: china-famine
+    c: 'Materials from Hebei 河北 and Henan 河南 reach the Center: some communes and teams keep "small granaries" 小仓库 of grain outside the brigades'' stores, in places called "black granaries".'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 133 (the Center''s notice, 《中共中央关于正确对待社队“小仓库”问题的通知》, Jan. 23, 1961; printed from the Central Archives'' holdings; the materials not printed). Made public: 2013. Check: the day. To check: the Hebei and Henan materials on the small granaries.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-23.china-famine
+    when: By Jan. 23
+    date: '1961-01-23'
+    place: henan
+    thread: china-famine
+    c: 'Henan 河南: three communes'' "small granaries" 小仓库 found. Their grain from the brigades'' reserves and left-over seed, from canteens'' savings, and from the summer''s over-refunded grain.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 133 (the Center''s notice, 《中共中央关于正确对待社队“小仓库”问题的通知》, Jan. 23, 1961; printed from the Central Archives'' holdings, citing the Henan materials). Made public: 2013. Check: the day; which communes.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-23.china-famine-2
+    when: Jan. 23
+    date: '1961-01-23'
+    thread: china-famine
+    follows:
+      - cal.1961-01-23.china-famine-3
+      - cal.1961-01-23.china-famine
+    c: 'The Center 中共中央 on teams'' "small granaries": some comrades would trace them and take 50 or 60 percent into the state''s stores or purchases; the Center calls for extreme caution. A small granary kept as the members'' food and seed reserve is a good thing: to be made known, put in the books, watched by members'' representatives and used as they decide; the state to declare it will neither call the grain up nor raise the purchase quota. One a few cadres keep for graft, once exposed, treated the same way. Party committees and finance and trade departments not to reach for it, lest a new campaign against hidden output start. To county level.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 133–134 (《中共中央关于正确对待社队“小仓库”问题的通知》, Jan. 23, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-23.china-famine]].'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-23.china-agriculture
+    when: By Jan. 23
+    date: '1961-01-23'
+    place: hunan
+    thread: china-agriculture
+    c: 'Hunan 湖南: the Party group of the provincial Water Conservancy and Power Department 水利电力厅党组 reports on the water works in hand and on bringing the reservoirs safely through the flood season. The province has gone over each work, upper and lower levels together, and fixed for each a way of passing the season safely.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 135 (the Center''s forwarding of Jan. 23, which names the report; the report is not printed). Made public: 2013. Check: the day. To check: Hunan Water Conservancy and Power Department Party group, "On the arrangement of present water works and the reservoirs'' passing the flood season" (the Center''s title for it).'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-23.china-agriculture-3
+    when: By Jan. 23
+    date: '1961-01-23'
+    place: hunan
+    thread: china-agriculture
+    follows:
+      - cal.1961-01-23.china-agriculture
+    c: The Hunan 湖南 provincial committee comments on its Water Conservancy and Power Department Party group's report on the water works and the reservoirs' flood season and sends it on.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 135 (the Center''s forwarding of Jan. 23, which names the comments; they are not printed). Made public: 2013. Check: the day. To check: the Hunan Provincial Committee''s comments on the report.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-23.china-agriculture-2
+    when: Jan. 23
+    date: '1961-01-23'
+    thread: china-agriculture
+    follows:
+      - cal.1961-01-23.china-agriculture-3
+    c: The Center 中共中央 forwards the Hunan report and the provincial committee's comments to the Bureaus and the provincial committees as a good way, and orders every province, city and region to inspect all its water works at once and fix for each, by its state, its labor and its investment, a way of passing the flood season, so that this season is not as tense as last year's and the works take no excess labor from farming. A work that cannot be made safe to have early measures. Reports to the Center by Feb. 10. To the provincial departments concerned.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 135–136 (《对所有水利工程进行一次全面检查,确保汛期安全——中共中央批转湖南省委转发湖南水利电力厅党组的报告的指示》, Jan. 23, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-23.china-agriculture]].'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-23.china-economy
+    when: Jan. 23
+    date: '1961-01-23'
+    thread: china-economy
+    c: The Center 中共中央 approves the Finance Ministry Party group's report of Dec. 20, 1960 on lowering enterprises' share of profit and tightening its use, and sends it to the Bureaus, the provincial committees and the State Council's finance and economy ministries, to be carried out. To county level.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 137 (《中共中央批转财政部党组关于调低企业利润留成比例加强企业利润留成资金管理的报告》, Jan. 23, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-12-20.china-economy-3]].'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-24.states-and-cities-us
     when: Jan. 24
     date: '1961-01-24'
@@ -7018,6 +7363,26 @@ entries:
     c: Chen Yun 陈云, by letter to Wu Zongxi 吴宗锡, sends three books on the Kunming Lake 昆明湖 for the Shanghai storyteller Qin Jiwen 秦纪文; having heard the revised pingtan 评弹 *Zhenzhu ta* 《珍珠塔》 and read four issues of debate in *Jiangsu xiqu* 《江苏戏曲》 on the Xi opera 锡剧 *Zhenzhu ta*, he has talked twice with Zhou Yang 周扬, and they broadly agree.
     n: '[[w.chen-yun-nianpu-xiuding]], III, 71–72. Made public: 2015. Names: Chen Yun, Zhou Yang.'
     tags: [polity:prc, ok:fields-place, name:chen-yun, vis:only:prc, name:zhou-yang]
+  - id: cal.1961-01-24.china-famine
+    when: By Jan. 24
+    date: '1961-01-24'
+    place:
+      - peking
+      - tianjin
+      - shanghai
+    thread: china-famine
+    c: 'Peking 北京, Tianjin 天津 and Shanghai 上海: the grain shipped in falls short of what the three cities draw.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 142 (the Center''s emergency notice of Jan. 24, 《中共中央关于立即扭转粮食调运迟缓现象保证完成调运计划的紧急通知》; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-24.china-famine-4
+    when: Jan. 24
+    date: '1961-01-24'
+    thread: china-famine
+    follows:
+      - cal.1961-01-24.china-famine
+    c: 'The Center 中共中央, in an emergency notice to the Bureaus, the provincial committees and the Grain, Railways and Communications ministries'' Party groups: grain shipping has slowed since late December, from 57 million *jin* a day in mid-December to 36 million in early January and 40 million in mid-January; Jan. 1–20 only 780 million *jin*, 45 percent of January''s 1.72 billion. Some have slackened on hearing of imports, which are not safe until the grain is in hand. The first quarter''s plan sent, 4.09 billion *jin*, below the minimum, still leaves over 700 million to import; each month''s shortfall made up the next; grain first in transport.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 142–143 (《中共中央关于立即扭转粮食调运迟缓现象保证完成调运计划的紧急通知》, Jan. 24, 1961; printed from the Central Archives'' holdings). Made public: 2013. To check: the first quarter''s plan of grain shipped out, annexed and not printed.'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-25.press-and-broadcasting
     when: Jan. 25
     date: '1961-01-25'
@@ -7262,8 +7627,211 @@ entries:
     when: Jan. 25
     date: '1961-01-25'
     thread: china-twelve-articles
-    c: The Hubei 湖北 committee reports to the Central-South Bureau 中南局, the Center 中共中央 and the Chairman on the second stage of rectification at Tonghaikou 通海口 commune, Mianyang 沔阳 county 《关于沔阳县通海口公社整风整社第二阶段的总结报告》.
-    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 126–143 (printed after the Center''s comment of Jan. 31). Made public: 1997. Sent on: [[cal.1961-01-31.china-leadership-8]].'
+    follows:
+      - cal.1961-01-25.china-twelve-articles-2
+      - cal.1961-01-25.china-twelve-articles-3
+      - cal.1961-01-25.china-twelve-articles-4
+      - cal.1961-01-25.china-twelve-articles-5
+      - cal.1961-01-25.china-twelve-articles-6
+      - cal.1961-01-25.china-twelve-articles-7
+      - cal.1961-01-25.china-twelve-articles-8
+      - cal.1961-01-25.china-twelve-articles-9
+      - cal.1961-01-25.china-twelve-articles-10
+      - cal.1961-01-25.china-twelve-articles-11
+      - cal.1961-01-25.china-twelve-articles-12
+      - cal.1961-01-25.china-twelve-articles-14
+      - cal.1961-01-25.china-twelve-articles-15
+      - cal.1961-01-25.china-twelve-articles-16
+      - cal.1961-01-25.china-twelve-articles-17
+      - cal.1961-01-25.china-twelve-articles-18
+      - cal.1961-01-25.china-twelve-articles-19
+      - cal.1961-01-25.china-twelve-articles-20
+      - cal.1961-01-25.china-twelve-articles-21
+      - cal.1961-01-25.china-twelve-articles-22
+      - cal.1961-01-25.china-twelve-articles-23
+    c: 'The Hubei 湖北 committee reports to the Central-South Bureau 中南局, the Center 中共中央 and the Chairman on the second stage of rectification at Tonghaikou 通海口 commune, Mianyang 沔阳 county 《关于沔阳县通海口公社整风整社第二阶段的总结报告》.{1} The second stage, over twenty days from Dec. 20, worked in three waves against cadres'' privilege and coercion: face-to-face criticism and apology; accounts published and privileges reckoned and repaid; poor peasants'' congresses reviewing and choosing cadres. Most errors left without Party punishment; the gravest cases examined by special groups of the county committee and the commune before judgment. A third stage to turn to production.{2}'
+    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 126–143 (printed after the Center''s comment of Jan. 31); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 176–191 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 176–178, 185–191. Made public: 1997. Sent on: [[cal.1961-01-31.china-leadership-8]]. The order: after [[cal.1961-01-25.china-twelve-articles-2]] and [[cal.1961-01-25.china-twelve-articles-3]] and [[cal.1961-01-25.china-twelve-articles-4]] and [[cal.1961-01-25.china-twelve-articles-5]] and [[cal.1961-01-25.china-twelve-articles-6]] and [[cal.1961-01-25.china-twelve-articles-7]] and [[cal.1961-01-25.china-twelve-articles-8]] and [[cal.1961-01-25.china-twelve-articles-9]] and [[cal.1961-01-25.china-twelve-articles-10]] and [[cal.1961-01-25.china-twelve-articles-11]] and [[cal.1961-01-25.china-twelve-articles-12]] and [[cal.1961-01-25.china-twelve-articles-14]] and [[cal.1961-01-25.china-twelve-articles-15]] and [[cal.1961-01-25.china-twelve-articles-16]] and [[cal.1961-01-25.china-twelve-articles-17]] and [[cal.1961-01-25.china-twelve-articles-18]] and [[cal.1961-01-25.china-twelve-articles-19]] and [[cal.1961-01-25.china-twelve-articles-20]] and [[cal.1961-01-25.china-twelve-articles-21]] and [[cal.1961-01-25.china-twelve-articles-22]] and [[cal.1961-01-25.china-twelve-articles-23]], the report''s own items come first ([[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 176–191).'
+    src:
+      c: 79b59653
+      rows:
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 126–143: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 176–191: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 176–178, 185–191: 2'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-economy
+    when: Jan. 25
+    date: '1961-01-25'
+    thread: china-economy
+    c: The Center 中共中央 forwards to the provincial level the Federation Party group's report on saving union funds and labor-insurance funds in 1961, for the Bureaus and committees and the Finance Ministry party group to follow. Union funds are to be strictly saved; labor insurance is to keep paying what is needed, such as medical aid in sickness, but its use to subsidize cadres is to be stopped.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 144 (《中共中央批转全国总工会党组关于一九六一年工会经费和劳动保险金的节约要求的报告》, Jan. 25, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-14.china-economy-3]].'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-twelve-articles-2
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Guanlu 官路 management district, Tonghaikou 通海口 commune: Yang Yuanhui 杨远辉, deputy secretary of the district''s general branch, working in Sihe 四合 brigade, punished 142 people himself, by fines, beating, hanging and the like, and 12 households fled; in the cold he beat a man of 65 into the water, and sentenced a member who exposed his false reports to a month''s "exile" 充军.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 179 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report, printed with the Center''s forwarding of Jan. 31; printed from the Central Archives'' holdings). Made public: 2013. Check: the day. Names: Yang Yuanhui.'
+    tags: [polity:prc, vis:only:prc, name:yang-yuanhui]
+  - id: cal.1961-01-25.china-twelve-articles-20
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Guanlu 官路 management district, Tonghaikou 通海口 commune: by the members'' account the general branch secretary Guo Zhenxiao 郭珍孝 keeps a cook with him and eats from his own small stove, and the deputy director Tan Zhongshun 谭中顺 shirks heavy work, giving orders at the start of a night shift and coming back only for the late meal.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 179 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report, printed with the Center''s forwarding of Jan. 31; printed from the Central Archives'' holdings). Made public: 2013. Check: the day. Names: Guo Zhenxiao, Tan Zhongshun.'
+    tags: [polity:prc, vis:only:prc, name:guo-zhenxiao, name:tan-zhongshun]
+  - id: cal.1961-01-25.china-twelve-articles-21
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Sida 四大 brigade, Tonghaikou 通海口 commune: by the members'' account the branch secretary Deng Jide 邓继德 makes the sideline team his own canteen, the field shed his rest house, the brigade his court and the meeting room his alone to speak in.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 179 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report, printed with the Center''s forwarding of Jan. 31; printed from the Central Archives'' holdings). Made public: 2013. Check: the day. Check: whether 四大 is the brigade''s name or its number. Names: Deng Jide.'
+    tags: [polity:prc, vis:only:prc, name:deng-jide]
+  - id: cal.1961-01-25.china-twelve-articles-3
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune: in two years 920 cadres, 31 percent of the commune''s cadres, are found to have embezzled 26,077 *yuan*; 899, 30 percent, misused public funds of 30,719 *yuan*; 1,111, 38 percent, overspent or borrowed 74,989 *yuan*, 67 *yuan* each; commune and district cadres owe 99 *yuan* each on average, five of the commune''s chief cadres over 400, one 935.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 180 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-twelve-articles-4
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune, Wandi 万堤 brigade: the cadres of its seven teams had last year on average 66 workpoints each from actual labor and 438 from subsidy workpoints, 504 in all; in the commune the cadres of brigades and teams were credited on average 47 workpoints more each than members.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 180 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-twelve-articles-5
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune: in two years the cadres of every level are found to have eaten and taken 36,197 *jin* of grain, 4,178 of pork, 6,859 of fish, 626 of oil and 431 of eggs, and to have taken from the people''s rations 10,941 *jin* of grain coupons, 1,074 of cotton coupons, 892 *zhang* of cloth coupons, 496 of oil coupons and 968 of meat coupons.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 181 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-twelve-articles-6
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune: the commune organs spent in two years on treating, gifts and entertaining 2,673 *jin* of grain, 480 of grain coupons, 85 *zhang* of cloth, 50 of cloth coupons, 280 of oil coupons, 2,323 *jin* of meat, 4,916 of fish, 10,340 eggs, 259 chickens, ducks and rabbits, 1,024 cartons of cigarettes, 140 *jin* of liquor, 156 of sugar and 1,047 of pastry.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 181 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-twelve-articles-7
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune: of 1,100 cartons of cigarettes bought in 1960, the commune organs'' 31 cadres took 412, meetings 314, the district cadres 165; of 2,016 *jin* of sweets the central shop made, the organs'' cadres took 891 by the back door, and 31 of 182 *zhang* of fine cloth; Wang Shidong 王诗栋, deputy secretary of the commune committee, snatched 11 *zhang* of it and over 5 of cotton cloth in October.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 181 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report, printed with the Center''s forwarding of Jan. 31; printed from the Central Archives'' holdings). Made public: 2013. Check: the day. Names: Wang Shidong.'
+    tags: [polity:prc, vis:only:prc, name:wang-shidong]
+  - id: cal.1961-01-25.china-twelve-articles-8
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Buwan 埠湾 management district, Tonghaikou 通海口 commune: the general branch secretary ruled that the cotton by the road grew three inches a night, and dismissed on the spot an accountant who said it could not.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 182 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-twelve-articles-9
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune, Chengguan 城关 management district: its nine brigades changed 40 branch secretaries in two years, Jinhua 金华 brigade alone nine.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 182 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-twelve-articles-10
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Nianpan 碾盘 brigade, Guanlu 官路 management district, Tonghaikou 通海口 commune: five branch secretaries in 1960, some serving two or three months, some a few tens of days.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 182–183 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-twelve-articles-11
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune: the eighth small team, of Nianpan 碾盘 brigade by the context, changed in two years seven team heads, thirteen deputies, four women''s heads, five accountants and six canteen heads; the head came back round to Xia Guangbiao 夏光彪, the women''s head to Xiao Jiuying 肖久英, the accountant to Zhu Shengyan 朱胜炎.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 182–183 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report, printed with the Center''s forwarding of Jan. 31; printed from the Central Archives'' holdings). Made public: 2013. Check: the day. Check: whose eighth team. Names: Xia Guangbiao, Xiao Jiuying, Zhu Shengyan.'
+    tags: [polity:prc, vis:only:prc, name:xia-guangbiao, name:xiao-jiuying, name:zhu-shengyan]
+  - id: cal.1961-01-25.china-twelve-articles-22
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune: since the autumn of 1959 several big transfers of grass-roots cadres between brigades and between teams, lest local men favor their own; the chief cadres of half the brigades moved, team cadres more widely, and the favoritism not lessened.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 183 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report, printed with the Center''s forwarding of Jan. 31; printed from the Central Archives'' holdings). Made public: 2013. Check: the days.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-twelve-articles-12
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune: 268 cadres of brigade rank and above are sorted into six classes. First, good in nature and clear-headed, 57 (21.2 percent); second, with ordinary errors, 108 (40 percent); third, muddled with graver errors, 77 (29 percent); fourth, "well fed all day and with no mind for anything," 15 (5.5 percent); fifth, degenerates, 9 (3.35 percent); sixth, landlords and counterrevolutionaries mixed in, 2 (0.95 percent). Of the commune''s 78 brigades and 442 teams, 5 brigades and 21 teams have landlords or degenerates as their chief leaders, and in 2 brigades and 12 teams the democratic reform was not finished.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 183–184 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-twelve-articles-23
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune: where landlords, rich peasants, counterrevolutionaries, bad elements or degenerates held power in brigades and teams, power is taken back after struggle; one brigade never classed has its classes drawn, landlords and rich peasants missed before are capped again, and the shares they put in at cooperativization declared without value; those who crept in are purged, the worst handed to the law.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 184 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report, printed with the Center''s forwarding of Jan. 31; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-twelve-articles-14
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: zhouling
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune, Zhouling 洲岭 brigade, third small team: its head Qian Xuanfu 钱玄甫, who was a hired hand of a landlord, comes to see in the discussion of accounts that he has learned the landlord''s ways to squeeze the members, and says that these years have been "a nightmare."'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 188 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report, printed with the Center''s forwarding of Jan. 31; printed from the Central Archives'' holdings). Made public: 2013. Check: the day. Names: Qian Xuanfu.'
+    tags: [polity:prc, vis:only:prc, name:qian-xuanfu]
+  - id: cal.1961-01-25.china-twelve-articles-15
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune: of the 7,241 households that had overdrawn, 3,706 are cleared of the debt this time, and the rest have part of it taken off.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 188 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-twelve-articles-16
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: zhouling
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune, Zhouling 洲岭 brigade: the poor peasants'' representatives judge the branch secretary An Yunbing 安运炳 "firm in three things, blurry in two": firm against landlords, against bad deeds and for the orders of his superiors, blurry on the line of organizing and the mass line, with two impure men brought into the Party and much coercion. They refuse him as secretary but keep him as a cadre, choose Gu Shaoxiu 顾绍修 secretary, and bring back Wang Zhenguo 王振国, the technical team head wrongly removed.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 189 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report, printed with the Center''s forwarding of Jan. 31; printed from the Central Archives'' holdings). Made public: 2013. Check: the day. Names: An Yunbing, Gu Shaoxiu, Wang Zhenguo.'
+    tags: [polity:prc, vis:only:prc, name:an-yunbing, name:gu-shaoxiu, name:wang-zhenguo]
+  - id: cal.1961-01-25.china-twelve-articles-17
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune, Guanlu 官路 management district: after days of meetings in which the members told of their wrongs, Yang Yuanhui 杨远辉 repeatedly examines himself, calls on the man he beat, Tang Shaogao 唐少高, and says he is sorry; the old man answers that he is not wholly to blame.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 186 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report, printed with the Center''s forwarding of Jan. 31; printed from the Central Archives'' holdings). Made public: 2013. Check: the day. Names: Yang Yuanhui, Tang Shaogao.'
+    tags: [polity:prc, vis:only:prc, name:yang-yuanhui, name:tang-shaogao]
+  - id: cal.1961-01-25.china-twelve-articles-18
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune: the cadres changed in the campaign, those removed or expelled among them, are 22.5 percent of the small-team cadres, 17.9 percent of the brigade cadres and 14.5 percent of the brigade branch secretaries and heads; 19 chief cadres of the commune and the districts are moved off their work for grave errors and take no part in the election. Gaps are filled from Party and League members and active poor peasants, from cadres moved out earlier, from those wrongly punished and cleared, and from cadres sent down from above.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 190 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-25.china-twelve-articles-19
+    when: By Jan. 25
+    date: '1961-01-25'
+    place: tonghaikou
+    thread: china-twelve-articles
+    c: 'Tonghaikou 通海口 commune: by the work team''s reading about 80 percent of the cadres criticized are content, finding the rectification "painful and itchy," a bath that "saved the cadres and the masses"; about 20 percent are a little sore, saying they cannot be cadres on these terms. The members ask the work team to come twice a year, in spring ploughing and in the autumn harvest.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 190–191 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-26.economy
     when: Jan. 26
@@ -7694,13 +8262,15 @@ entries:
     when: Jan. 27
     date: '1961-01-27'
     thread: china-organization
-    c: 'The Center 中共中央 issues within the Party the ''Three Main Rules and Eight Points for Party and Government Cadres'' 党政干部三大纪律、八项注意, second revised draft. Rules: start from the facts; carry out the Party''s policy correctly; practice democratic centralism. Points: labor and eat with the people; be kind; be fair in business; buy and sell fairly; report truly; raise the political level; work with the masses; no investigation, no right to speak.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 473 (Jan. 27, 1961; note 1). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Central Committee, "Three Main Rules and Eight Points for Party and Government Cadres (second revised draft)", issued Jan. 27, 1961 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 473 n.1b). See [[cal.1961-01-09.china-leadership]]. Check: whether the first edition''s notes (vol. 9, 1996) give it.'
+    c: 'The Center 中共中央 issues within the Party the ''Three Main Rules and Eight Points for Party and Government Cadres'' 党政干部三大纪律、八项注意, second revised draft. Rules: start from the facts; carry out the Party''s policy correctly; practice democratic centralism. Points: labor and eat with the people; be kind; be fair in business; buy and sell fairly; report truly; raise the political level; work with the masses; no investigation, no right to speak.{1} For now published only inside the Party, down to the communes and production brigades, to be carried out at once; comments due by the end of March.{2}'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 473 (Jan. 27, 1961; note 1); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 150–151 (《中共中央关于印发党政干部三大纪律八项注意(草案第二次修正稿)的通知》, Jan. 27, 1961, the notice and the text; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 150. Made public: 2013 ([[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 150–151, printed from the Central Archives'' holdings). To check: Central Committee, "Three Main Rules and Eight Points for Party and Government Cadres (second revised draft)", issued Jan. 27, 1961 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 473 n.1b). See [[cal.1961-01-09.china-leadership]]. Check: whether the first edition''s notes (vol. 9, 1996) give it.'
     src:
-      c: 63c587f5
+      c: d2f9bb6e
       rows:
-        - 'w.jianguo-yilai-mao-zedong XV, 473: all'
-        - 'via w.jianguo-yilai-mao-zedong XV, 473 n.1b: all'
+        - 'w.jianguo-yilai-mao-zedong XV, 473: 1'
+        - 'via w.jianguo-yilai-mao-zedong XV, 473 n.1b: 1'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 150–151: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 150: 2'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-27.china-leadership-7
     when: Jan. 27
@@ -7757,11 +8327,12 @@ entries:
       - cal.1961-01-27.china-leadership-2
       - cal.1961-01-27.china-leadership-9
     c: 'Peng Zhen 彭真, forwarding the Agriculture Ministry 农业部 Party group''s report on the winter crops and preparing for spring sowing, to the regional bureaus and provincial committees: rectification and production, field work on the winter crops and spring sowing, all at once; read by Liu Shaoqi 刘少奇 and Chen Yun 陈云, issued Jan. 29.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 96. Made public: 2012. The order: after [[cal.1961-01-27.china-leadership-2]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 95–96, 96). The order: after [[cal.1961-01-27.china-leadership-9]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 95, 96). To check: 农业部党组《关于越冬作物生长情况和备耕工作的检查报告》 (named by [[w.peng-zhen-nianpu-1902]], IV, 96). Names: Peng Zhen, Liu Shaoqi, Chen Yun.'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 96; [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 170 (the comment''s terms only, as issued, dated Jan. 31, 1961: 《中共中央批转农业部党组关于越冬作物生长情况和春耕准备情况的报告》; printed from the Central Archives'' holdings). Made public: 2012. The order: after [[cal.1961-01-27.china-leadership-2]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 95–96, 96). The order: after [[cal.1961-01-27.china-leadership-9]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 95, 96). To check: 农业部党组《关于越冬作物生长情况和备耕工作的检查报告》 (named by [[w.peng-zhen-nianpu-1902]], IV, 96). Names: Peng Zhen, Liu Shaoqi, Chen Yun.'
     src:
       c: 619e798a
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 96: all'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 170: ?'
     tags: [polity:prc, name:peng-zhen, name:liu-shaoqi, name:chen-yun, vis:only:prc]
   - id: cal.1961-01-27.laos
     when: Jan. 27
@@ -7796,6 +8367,175 @@ entries:
     c: Hangzhou 杭州. Zhu De 朱德 walks in the northern hills of West Lake 西湖 and writes the poem "Climbing the Northern Peak at West Lake" 《登西湖北高峰》 (three hundred and thirty meters; an hour and a half's slow walk; ten years of planting, of road building, of tending; paradise come among men).
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1793. Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
+  - id: cal.1961-01-27.china-twelve-articles
+    when: Jan. 27
+    date: '1961-01-27'
+    thread: china-twelve-articles
+    c: 'The Center 中共中央, answering the Jiangxi committee''s report of Jan. 10, tells it and the Bureaus and provincial committees not to publish the Twelve Articles, its urgent directive letter of Nov. 3, 1960, as a placard in the government''s name: as first laid down, the letter is to be read out and explained to Party members, cadres, peasants and workers and talked over clause by clause, with no separate placard.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 152 (《中共中央关于不要用布告形式公布紧急指示信的通知》, Jan. 27, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-10.china-twelve-articles]].'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-economy
+    when: Jan. 27
+    date: '1961-01-27'
+    thread: china-economy
+    c: 'The Center 中共中央 replies to the Geology Ministry Party group, copy to the party groups of the Ministry of Metallurgy, the State Economic Commission, the State Planning Commission, the Science Commission and the National Defense Industry Commission: it agrees to the report of Oct. 24, 1960 and its five measures, and the work is to be laid out so that a batch of deposits with good resources and conditions is found in a short time and results come in 1961. The Center does not forward the report; the Ministry may send it to its provincial bureaus with a copy to the committees.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 153 (《中共中央关于加强稀有元素地质工作给地质部党组的批复》, Jan. 27, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-24.china-economy]].'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture
+    when: By Jan. 27
+    date: '1961-01-27'
+    place: shandong
+    thread: china-agriculture
+    c: 'Shandong 山东: 60 percent of the wheat fields sown without basal fertilizer.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 171 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-2
+    when: By Jan. 27
+    date: '1961-01-27'
+    place:
+      - henan
+      - jiangsu
+    thread: china-agriculture
+    c: 'Henan 河南 and Jiangsu 江苏: about half the wheat fields sown without basal fertilizer.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 171 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-3
+    when: By Jan. 27
+    date: '1961-01-27'
+    place: jiangsu
+    thread: china-agriculture
+    c: 'Jiangsu 江苏: the digging up of rapeseed for food, usually begun after the spring opens, began in December.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 171 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-4
+    when: By Jan. 27
+    date: '1961-01-27'
+    place: hebei
+    thread: china-agriculture
+    c: 'Hebei 河北: 30 percent of the wheat fields sown without basal fertilizer.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 171 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-5
+    when: By Jan. 27
+    date: '1961-01-27'
+    place:
+      - shanxi
+      - gansu
+      - shaanxi
+    thread: china-agriculture
+    c: 'Shanxi 山西, Gansu 甘肃 and Shaanxi 陕西: 10 to 20 percent of the wheat fields sown without basal fertilizer.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 171 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-6
+    when: By Jan. 27
+    date: '1961-01-27'
+    place:
+      - shandong
+      - hebei
+      - gansu
+    thread: china-agriculture
+    c: 'Shandong 山东, Hebei 河北 and Gansu 甘肃: only about a tenth of the wheat fields topdressed this winter.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 171 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-7
+    when: By Jan. 27
+    date: '1961-01-27'
+    place:
+      - hebei
+      - shandong
+      - henan
+    thread: china-agriculture
+    c: 'Hebei 河北, Shandong 山东 and Henan 河南: nearly half the shortfall of winter ploughing, over 100 million *mu* less than the winter before.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 171 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-8
+    when: By Jan. 27
+    date: '1961-01-27'
+    place:
+      - anhui
+      - hubei
+      - guizhou
+    thread: china-agriculture
+    c: 'Anhui 安徽, Hubei 湖北 and Guizhou 贵州: over 30 percent of the winter rapeseed seedlings third class, against 20 percent last year; for want of fertilizer and thinning, weak and spindly, some bolting and flowering early.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 172 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-11
+    when: By Jan. 27
+    date: '1961-01-27'
+    place: yunnan
+    thread: china-agriculture
+    c: 'Yunnan 云南: the small spring crop taken in hand in earnest; the ministry holds it up as the example.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 172 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-12
+    when: By Jan. 27
+    date: '1961-01-27'
+    place: wuqing
+    thread: china-agriculture
+    c: 'Wuqing 武清 county, Hebei: the Damafang team 大马坊生产队 of Langfang commune 廊坊公社 buys manure for cash by its quality; each full laborer to put up two *fang* before the Spring Festival, each half laborer one and a half; by mid-January some members had handed in three.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 173 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-13
+    when: By Jan. 27
+    date: '1961-01-27'
+    place: sanmenxia
+    thread: china-agriculture
+    c: 'Sanmenxia 三门峡: the reservoir supplies much more water than last year.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 174 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-14
+    when: By Jan. 27
+    date: '1961-01-27'
+    place:
+      - hebei
+      - henan
+      - shandong
+    thread: china-agriculture
+    c: 'Hebei 河北, Henan 河南 and Shandong 山东: the upkeep of water works started late, in many places not yet begun.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 174 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-16
+    when: By Jan. 27
+    date: '1961-01-27'
+    place: shandong
+    thread: china-agriculture
+    c: 'Shandong 山东: the shortage of millet and sorghum seed not yet settled.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 174 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-17
+    when: By Jan. 27
+    date: '1961-01-27'
+    place:
+      - shandong
+      - hebei
+      - liaoning
+    thread: china-agriculture
+    c: 'Shandong 山东, Hebei 河北 and Liaoning 辽宁: short of much seed for spring sowing; they ask 340 million *jin* from other provinces, 250 million settled and being shipped; peanut, spring wheat and potato seed hard to find.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 174 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-27.china-agriculture-20
+    when: Jan. 27
+    date: '1961-01-27'
+    place: peking
+    thread: china-agriculture
+    follows:
+      - cal.1961-01-27.china-agriculture
+      - cal.1961-01-27.china-agriculture-2
+      - cal.1961-01-27.china-agriculture-3
+      - cal.1961-01-27.china-agriculture-4
+      - cal.1961-01-27.china-agriculture-5
+      - cal.1961-01-27.china-agriculture-6
+      - cal.1961-01-27.china-agriculture-7
+      - cal.1961-01-27.china-agriculture-8
+      - cal.1961-01-27.china-agriculture-11
+      - cal.1961-01-27.china-agriculture-12
+      - cal.1961-01-27.china-agriculture-13
+      - cal.1961-01-27.china-agriculture-14
+      - cal.1961-01-27.china-agriculture-16
+      - cal.1961-01-27.china-agriculture-17
+    c: The Agriculture Ministry Party group 农业部党组 reports to the Center 中央 on the winter crops and the preparations for spring ploughing. Winter wheat sown 346 million *mu*, 30 million less than last year and 8 million less than last year's harvested area; winter coarse grains 155 million, rapeseed 31 million (10 million less), green manure 57 million (35 million less). Winter irrigation over 20 million *mu*, against 70 to 80 million. Under 10 millimeters of rain and snow in the north since December, the Huai basin 30 percent short. Winter ploughing 430 million *mu*; spring sowing near 1.1 billion. Over 100 million *mu* of private plots not all handed out. Rectification not to slacken production.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 171–175 (《关于越冬作物播种面积、田间管理和备耕工作的检查报告》, Jan. 27, 1961, the Agriculture Ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-27.china-leadership-10]]. Check: the place. To check: the ministry''s separate report on small farm tools and machinery (named, 174).'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-28.vietnam
     when: Jan. 28
     date: '1961-01-28'
@@ -8088,6 +8828,59 @@ entries:
     c: Hangzhou 杭州. Zhu De 朱德 inspects the Hangzhou chlorophyll plant 杭州叶绿素厂.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1793. Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
+  - id: cal.1961-01-28.china-famine
+    when: By Jan. 28
+    date: '1961-01-28'
+    place: peking
+    thread: china-famine
+    c: The Ministry of Railways Party group 铁道部党组 reports to the Center 中共中央 on grain stolen and robbed in rail transport.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 154 (the Center''s directive of Jan. 28; the report is not printed). Made public: 2013. Check: the day; the place. To check: Ministry of Railways Party group, report on grain stolen and robbed on the railways.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-28.china-famine-2
+    when: By Jan. 28
+    date: '1961-01-28'
+    place: peking
+    thread: china-famine
+    c: The Ministry of Public Security Party group 公安部党组 reports to the Center 中共中央 on grain stolen and robbed in rail transport, with its proposals for handling it.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 154 (the Center''s directive of Jan. 28, which finds the group''s proposals correct; the report is not printed). Made public: 2013. Check: the day; the place. To check: Ministry of Public Security Party group, report on grain stolen and robbed on the railways.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-28.china-famine-3
+    when: Jan. 28
+    date: '1961-01-28'
+    thread: china-famine
+    follows:
+      - cal.1961-01-28.china-famine
+      - cal.1961-01-28.china-famine-2
+    c: 'The Center 中共中央 sends the provincial committees the Railways and Public Security ministries'' Party groups'' reports: grain is often stolen and robbed in rail transport, a habit harder to stop if it spreads. Every place of mass theft and robbery to be a main point of the first batch of rectification, handled strictly but carefully: the people along the lines taught to guard state property and keep the law, the bad elements who use the chance to wreck found by the mass line and dealt with severely. The Public Security group''s proposals correct, to be carried out at once. To county level.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 154 (《中共中央关于即速做好铁路沿线安民工作和治安保卫工作的批示》, Jan. 28, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-28.china-famine]], [[cal.1961-01-28.china-famine-2]].'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-28.china-economy
+    when: By Jan. 28
+    date: '1961-01-28'
+    place: shanghai
+    thread: china-economy
+    c: 'Shanghai 上海: the Finance and Trade Work Department 财贸工作部 of the city committee reports on strengthening the management of the commercial network.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 155 (the Center''s directive of Jan. 28; the report is not printed). Made public: 2013. Check: the day. To check: Shanghai Municipal Committee, Finance and Trade Work Department, report on strengthening the management of the commercial network.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-28.china-economy-2
+    when: By Jan. 28
+    date: '1961-01-28'
+    place: shanghai
+    thread: china-economy
+    follows:
+      - cal.1961-01-28.china-economy
+    c: 'Shanghai 上海: the municipal committee approves its Finance and Trade Work Department''s report on the commercial network and sends it on.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 155 (the Center''s directive of Jan. 28). Made public: 2013. Check: the day. To check: Shanghai Municipal Committee, comment forwarding the report.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-28.china-economy-3
+    when: Jan. 28
+    date: '1961-01-28'
+    thread: china-economy
+    follows:
+      - cal.1961-01-28.china-economy-2
+    c: The Center 中共中央 sends the Bureaus and the provincial committees the Shanghai committee's forwarding of its Finance and Trade Work Department's report on the management of the commercial network, down to the county and regiment level, and asks each to check the network of its cities, catering and service trades included, as Shanghai did. Where outlets or staff have been cut so far as to hurt supply or to put the people to trouble, they are to be restored. Later closing or merging of unreasonable shops in old city districts is to be planned together under the city committee, and decided only after the people talk it over.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 155 (《中共中央关于加强商业网管理工作的批示》, Jan. 28, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-28.china-economy]], [[cal.1961-01-28.china-economy-2]].'
+    tags: [polity:prc, vis:only:prc, ok:fields-place]
   - id: cal.1961-01-29.economy
     when: Jan. 29
     date: '1961-01-29'
@@ -8387,14 +9180,15 @@ entries:
     when: Jan. 30
     date: '1961-01-30'
     thread: china-famine
-    c: The Center's emergency directive sets up the Central Grain Imports Reception and Transportation Work Group, Li Xiannian chairman, Wang Shoudao and Yao Yilin vice-chairmen, for the "entrepot grain."
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 24. Made public: [[w.zhonghua-renmin-gongheguo-shangye]], 206 (1990; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 24 n.16). Printed for internal circulation: the directive as the Center sent it, Jan. 30, 1961. To check: [[w.zhonghua-renmin-gongheguo-shangye]], 206 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 24 n.16). Names: Li Xiannian, Wang Shoudao, Yao Yilin.'
+    c: 'The Center''s emergency directive sets up the Central Grain Imports Reception and Transportation Work Group, Li Xiannian chairman, Wang Shoudao and Yao Yilin vice-chairmen, for the "entrepot grain."{1} Members: Zhang Guojian 张国坚, Yu Mei 于眉, Liu Jianzhang 刘建章, Niu Peicong 牛佩琮, Ma Dingbang 马定邦, Chen Guodong 陈国栋, Yang Shaoqiao 杨少桥, Liang Yao 梁耀, Li Shude 李树德, Jiang Dongping 江东平, Jia Shi 贾石; its office, under Yao, Chen, Ma and Yu, at work that day. Grain bought to arrive from late January, most from March to June; ports already jam. Shanghai, Hebei, Liaoning, Shandong, Jiangsu, Guangdong and the five port cities to form groups under their secretaries; every port used; ships known three days ahead, unloading begun within 24 hours.{2}'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 24; [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 156–157 (《中共中央关于做好接卸、转运进口粮食工作的紧急通知》, Jan. 30, 1961; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 156–157. Made public: [[w.zhonghua-renmin-gongheguo-shangye]], 206 (1990; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 24 n.16). Printed for internal circulation: the directive as the Center sent it, Jan. 30, 1961. To check: [[w.zhonghua-renmin-gongheguo-shangye]], 206 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 24 n.16). Names: Li Xiannian, Wang Shoudao, Yao Yilin, Zhang Guojian, Yu Mei, Liu Jianzhang, Niu Peicong, Ma Dingbang, Chen Guodong, Yang Shaoqiao, Liang Yao, Li Shude, Jiang Dongping, Jia Shi.'
     src:
-      c: 5c6923d1
+      c: 3e3e4560
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 24: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 24 n.16: all'
-    tags: [polity:prc, name:li-xiannian, vis:only:prc, name:wang-shoudao, name:yao-yilin]
+        - 'w.macfarquhar-origins-of-the-cultural III, 24: 1'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 24 n.16: 1'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 156–157: 2'
+    tags: [polity:prc, name:li-xiannian, vis:only:prc, name:wang-shoudao, name:yao-yilin, name:zhang-guojian, name:yu-mei, name:liu-jianzhang, name:niu-peicong, name:ma-dingbang, name:chen-guodong, name:yang-shaoqiao, name:liang-yao, name:li-shude, name:jiang-dongping, name:jia-shi]
   - id: cal.1961-01-30.china
     when: Jan. 30
     date: '1961-01-30'
@@ -8526,6 +9320,21 @@ entries:
       - 1961-01-30T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1961-01-30.china-propaganda
+    when: By Jan. 30
+    date: '1961-01-30'
+    place: shanghai
+    thread: china-propaganda
+    c: 'Shanghai 上海: an article, "*Wenhui bao*''s academic edition is much welcomed by Shanghai''s academic circles" 《〈文汇报〉的学术版很受上海学术界欢迎》, is written.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 158 (the Center''s directive of Jan. 30, which names it and finds it very good). Made public: 2013. Check: the day, the author and where it appeared. To check: "*Wenhui bao*''s academic edition is much welcomed by Shanghai''s academic circles."'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-01-30.china-propaganda-2
+    when: Jan. 30
+    date: '1961-01-30'
+    thread: china-propaganda
+    c: The Center 中共中央 sends the Bureaus and the provincial committees, for the editors of all provincial-level papers and periodicals, the article on the *Wenhui bao* 《文汇报》 academic edition, which it finds very good. While intellectuals are made to labor, "let a hundred flowers bloom, a hundred schools contend" must be kept in learning and the arts, and the cultural heritage met by "study, criticize, study again, criticize again"; of late too little is said of either, and the simple, crude and one-sided has grown in learning and the arts, to be overcome by a series of measures. To provincial and city committees and their departments.
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 158 (《中共中央关于〈文汇报〉的学术版很受上海学术界欢迎一文的批示》, Jan. 30, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-30.china-propaganda]].'
+    tags: [polity:prc, vis:only:prc]
   - id: cal.1961-01-31.georgia-ga
     when: Jan. 31
     date: '1961-01-31'
@@ -9897,7 +10706,7 @@ entries:
     date: '1961-01-31'
     thread: china-twelve-articles
     c: 'The Center forwards the Hubei 湖北 provincial committee''s summary report on the second stage of rectification at Tonghaikou 通海口 commune, Mianyang 沔陽 county. Its comment: every commune where the five winds are serious but the enemy does not hold power should be put in order by Tonghaikou''s method of rectification.'
-    n: '[[w.yang-jisheng-mubei]], II, 1141–1142; [[w.yang-jisheng-tiandi-fanfu]], I, 82 (the case document: the work team in the villages from Dec. 20, 1960; the members call the cadres "local emperors," "living Kings of Hell," "new tyrants," "new landlords," "new baozhang"); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 126–143 (the Center''s comment and the Hubei committee''s report of Jan. 25 to the Central-South Bureau, the Center and the Chairman, printed in full; the comment: the report very good, to be read several times; sent down to the county and regiment level). Made public: 1997 ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 126–143). See [[cal.1961-01-29.china-leadership]].'
+    n: '[[w.yang-jisheng-mubei]], II, 1141–1142; [[w.yang-jisheng-tiandi-fanfu]], I, 82 (the case document: the work team in the villages from Dec. 20, 1960; the members call the cadres "local emperors," "living Kings of Hell," "new tyrants," "new landlords," "new baozhang"); [[w.jianguo-yilai-zhongyao-wenxian]], XIV, 126–143 (the Center''s comment and the Hubei committee''s report of Jan. 25 to the Central-South Bureau, the Center and the Chairman, printed in full; the comment: the report very good, to be read several times; sent down to the county and regiment level); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 176 (《中共中央批转湖北省委关于沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 31, 1961, the Center''s comment and the report; printed from the Central Archives'' holdings). Made public: 1997 ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 126–143). See [[cal.1961-01-29.china-leadership]].'
     src:
       c: 8e812c01
       rows:
@@ -9905,6 +10714,7 @@ entries:
         - 'via w.yang-jisheng-mubei II, 1141 n.64: all'
         - 'w.yang-jisheng-tiandi-fanfu I, 82: ?'
         - 'w.jianguo-yilai-zhongyao-wenxian XIV, 126–143: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 176: ?'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1961.china-leadership-40
     when: 1961, early
@@ -11202,8 +12012,14 @@ entries:
     thread: china-economy
     follows:
       - cal.1961-01-31.china-leadership-8
-    c: 'The Center 中共中央 forwards the report of Nov. 15, 1960 of the Party group of the former State Capital Construction Commission 国家基本建设委员会, "On saving land in capital construction" 《关于基本建设节约用地问题的报告》: from 1953 to 1959 construction took 94.65 million mu of farmland, water conservancy over 64.8 million of it (68 percent); too much taken, too early, good land for bad. Its comment: every building and land department to check its land; land not used, or not used for now, to be given back before the spring ploughing.'
-    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 144–150 (the Center''s comment and the report; printed from the Central Committee''s document; the summary of eight provinces'' reports on wasted land, named in the report, left out, 150 n.1). Made public: 1997. The order: after [[cal.1961-01-31.china-leadership-8]], the printed order alone ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 126, 144, its order on the page). See [[cal.1960-11-15.china-leadership-17]].'
+    c: 'The Center 中共中央 forwards the report of Nov. 15, 1960 of the Party group of the former State Capital Construction Commission 国家基本建设委员会, "On saving land in capital construction" 《关于基本建设节约用地问题的报告》: from 1953 to 1959 construction took 94.65 million mu of farmland, water conservancy over 64.8 million of it (68 percent); too much taken, too early, good land for bad. Its comment: every building and land department to check its land; land not used, or not used for now, to be given back before the spring ploughing.{1} Building, municipal and land departments to carry out the Center''s past instructions and the State Rules for Land Taken for Construction 《国家建设征用土地办法》. To province and army level.{2}'
+    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 144–150 (the Center''s comment and the report; printed from the Central Committee''s document; the summary of eight provinces'' reports on wasted land, named in the report, left out, 150 n.1); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 159–164 (《中共中央批转原国家建委党组关于基本建设节约用地问题的报告》, Jan. 31, 1961, the Center''s comment and the report; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 159. Made public: 1997. The order: after [[cal.1961-01-31.china-leadership-8]], the printed order alone ([[w.jianguo-yilai-zhongyao-wenxian]], XIV, 126, 144, its order on the page). See [[cal.1960-11-15.china-leadership-17]].'
+    src:
+      c: e0ee1f96
+      rows:
+        - 'w.jianguo-yilai-zhongyao-wenxian XIV, 144–150: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 159–164: ?'
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 159: 2'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1961.china-leadership-85
     when: '1961'
@@ -11347,3 +12163,10 @@ entries:
     c: The experimental gas-cooled reactor at Oak Ridge, Tenn., 32,900 kilowatts, is to start up.
     n: '[FRUS 1958–60, III, microfiche supp., doc. 608](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d608) (enclosure, Appendix A, as of Oct. 19, 1960) Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-12-16.foreign-aid]]. Check: whether and when it started up.'
     tags: [ok:fields-place]
+  - id: cal.1961-01-31.china-agriculture
+    when: Jan. 31
+    date: '1961-01-31'
+    thread: china-agriculture
+    c: 'The Center 中共中央 forwards the Agriculture Ministry Party group''s report of Jan. 27 on the winter crops and spring ploughing to the Bureaus and the provincial committees for reference: the provincial and especially the county and commune committees to take rectification and production together, the field care of the winter crops and the preparations for spring ploughing at once, or this year''s harvest cannot be secured. To provincial units; the provinces may send it to the county committees.'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 170 (《中共中央批转农业部党组关于越冬作物生长情况和春耕准备情况的报告》, Jan. 31, 1961; printed from the Central Archives'' holdings). Made public: 2013. Check: the day; [[w.peng-zhen-nianpu-1902]], IV, 96 has it issued Jan. 29, [[cal.1961-01-27.china-leadership-10]]. See [[cal.1961-01-27.china-agriculture-20]].'
+    tags: [polity:prc, vis:only:prc]
