@@ -48,3 +48,6 @@
 - Nov. merge order, revised for list 1's audit (11-3 and 11-4 put ops on 11-1's entries): 11-2, 11-1, 11-3, 11-5, 11-4, 11-6, 11-8, 11-7.
 - Nov. lists 1 and 6: 11-6's `cal.1960-11-18.latin-america-9` (Dillon approves $10 million) may be the same act as 11-1's Dec. 19 approval of $10 million for Guatemala. Both kept, flagged; read both after the merges.
 - Nov. list 1: 11-4's primary for telegram 223 on `cal.1960-11-13.latin-america-2` may belong also on `-4` (the seizures moved there).
+- Dec. list 7 (audit): 37 ops on entries of patches 11-1 to 11-8, 12-1, 12-3, 12-5, 12-6, 12-8; merge 12-7 last of the December lists. After 12-7 and 12-8 merge: `./bib combine cal.1960-12-29.transition-and-staff-nsc cal.1960-12-29.transition-and-staff-nsc-2` (the NSC's 472d meeting in both).
+- Register rows `juan-lechin-oquendo` and `myer-rashish` (Dec. list 7's reader) are unused after its audit; drop them once 12-7 merges, if nothing tags them.
+- Dec. list 7: the See links its audit could not write (to entries of other patches) are listed in `notes/leftovers/frus-1960-12-7-audit.md`.
