@@ -30,3 +30,7 @@ I checked every brief written since Dec. 1: 142 of them. Each opens with R0, wor
 ## Defaults taken
 
 Recorded as ruling 129 in `notes/owner-rulings.md`. To overrule: say which of these words are grounds after all, or drop the check.
+
+## Found Dec. 3, evening
+
+- **My own lists left out the editorial notes.** The FRUS survey script sorts the documents it finds. It puts editorial notes and covering notes in a group it calls "routine". When I made the reading lists for January to August 1960, I gave the readers only the other two groups. So 147 editorial notes were never read. No rule allows that. An editorial note often dates several events. Four Sonnet readers took them up tonight, and an Opus audit will follow. The lists for September and later carry every document. The script now says that its groups are a sort only.

@@ -17,7 +17,8 @@ STYLE
     anywhere in lists/cal/*.yaml. A cited document is left out of the survey.
  2. Routine, sort (c): an editorial note (its title, or the daybook's `placed`), or a covering note or transmittal by
     its heading (R18, notes/briefs/reader.md): "transmitting", "covering", "enclosing", "with attached", "letter of
-    transmittal". Judged before any match.
+    transmittal". Judged before any match. A sort only: every row, of every sort, goes to a reader, who applies R18
+    (R0; Dec. 3, 2026: the lists of Jan.–Aug. 1960 had left out the editorial notes, and four readers took them up).
  3. The document's persons: those its sources list as named in it or as its sender (sources/frus-names), kept only
     where the heading writes one of the person's surnames, whole and capitalized: the title, the lists of persons in
     the head under PARTICIPANTS, PRESENT, TO, FROM and the like (PERSON_LISTS; a list with no such label over it is
