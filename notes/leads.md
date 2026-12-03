@@ -2441,3 +2441,4 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - The Justice Department's Interdivisional Intelligence Unit (Ramsey Clark, Dec. 1967). Book III; Clark's papers.
 - Walter Jenkins's own word on the King material, if any: DeLoach's memoranda, Jan.–Feb. 1964 (Garrow, *The FBI and Martin Luther King, Jr.*).
 
+- Herter and Home, Sept. 18, 1960: were the two matters of that day one sitting? Each printed document (FRUS 1958–60) cites its own memorandum of conversation in the Central Files; neither is reachable here.
