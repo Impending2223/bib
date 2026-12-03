@@ -1171,3 +1171,12 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Applies to: `notes/briefs/reader.md` (the tags line), every brief from now on, the agents at work tonight.
 - To overrule: keep tags to persons with a name entry.
 
+
+## 131. Who a line names without naming a person in it (Dec. 3, 2026; a default)
+
+The question (the name-tags sweep 4 audit): ruling 130 tags every person a line names or whose act it records. Three kinds of name in a line are not plainly that.
+- An author named as the source of an account ("Risen gives", "by Perlstein's account"): no tag. The line records the event, not the writing of the book; the author goes in the note's bibliography as a card. The same reading as R21's on justices. An author whose own act the line records (a reporter's question at a press conference, a dispatch that was itself the event) is tagged like anyone else.
+- An eponym ("the Dillon Round", "the Warren Court", "the Monroe Doctrine"): no tag, unless the line also records that person's act.
+- A class of persons the record does not list ("the exiled kings", "the German princes", "the pretenders"): no tags; a "Check: who" on the entry, so that a reader with the record can name them.
+- Where it applies: every name-tag reader and auditor, and the entries of the sweep (patches name-tags 1 to 5).
+- To overrule: say which of the three should be tagged.

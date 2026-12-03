@@ -574,8 +574,10 @@ ops:
     id: cal.1963-03-08.vietnam
     add:
     - Mansfield
+    - Ngô Đình Diệm
     tags:
     - name:mansfield-mike
+    - name:ngo-dinh-diem
 - names:
     id: cal.1963-08-13.testing-2
     add:
@@ -676,8 +678,10 @@ ops:
     id: cal.1963-12-28.europe-and-the-alliance-5
     add:
     - Erhard
+    - Johnson
     tags:
     - name:erhard-ludwig
+    - name:johnson-lyndon-b
 - names:
     id: cal.1964-02-07.cuba-5
     add:
@@ -840,6 +844,7 @@ ops:
     - Symington
     - Princess Irene
     - Govatos
+    - Rusk
     tags:
     - name:matsas-alexander-a
     - name:fulbright-j-william
@@ -847,6 +852,7 @@ ops:
     - name:frederika
     - name:princess-irene
     - name:john-govatos
+    - name:rusk-dean
 - names:
     id: cal.1964-03.china-leadership-2
     add: []
@@ -886,9 +892,11 @@ ops:
     - name:maurer-ion-gheorghe
 - names:
     id: cal.1964-10-04.china-leadership
-    add: []
+    add:
+    - Mao Zedong
     tags:
     - name:bolz-lothar
+    - name:mao-zedong
 - names:
     id: cal.1964-10-06.china-leadership-6
     add: []
@@ -956,8 +964,12 @@ ops:
     id: cal.1963-12-29.europe-and-the-alliance-6
     add:
     - Krapf
+    - Johnson
+    - Erhard
     tags:
     - name:krapf-franz
+    - name:johnson-lyndon-b
+    - name:erhard-ludwig
 - names:
     id: cal.1961-01-06.china-leadership
     add: []
@@ -1032,9 +1044,11 @@ ops:
     - name:asanuma-inejiro
 - names:
     id: cal.1961-12-11.soviet-union-leadership
-    add: []
+    add:
+    - Lenin
     tags:
     - name:stalin
+    - name:vladimir-lenin
 - names:
     id: cal.1962-01-10.vietnam-hanoi
     add: []
@@ -1146,19 +1160,39 @@ ops:
     add:
     - Prince Philip
     - Prince Rainier
+    - King of Denmark
+    - Queen Ingrid
+    - Gustaf VI Adolf
+    - Olav
+    - Baudouin
+    - Juliana
     tags:
     - name:frederika
     - name:prince-philip
     - name:prince-rainier
+    - name:king-of-denmark
+    - name:queen-ingrid
+    - name:gustaf-vi-adolf
+    - name:olav
+    - name:baudouin
+    - name:juliana
 - names:
     id: cal.1964-02-11.white-house
     add:
     - Ghoussein
     - Lynda Bird Johnson
+    - Bonilla
+    - Abidia
+    - Pastor
+    - Hubert de Besche
     tags:
     - name:sevilla-sacasa-guillermo
     - name:ghoussein-talat-al
     - name:johnson-lynda-bird
+    - name:bonilla-jose-antonio-atiles
+    - name:abidia-fathi
+    - name:pastor-de-la-torre-celso
+    - name:hubert-de-besche
 - names:
     id: cal.1964-02-29.china-leadership
     add: []
@@ -1296,15 +1330,19 @@ ops:
     text: 'Check: who: the Spanish ambassador; the diary does not name him.'
 - check:
     id: cal.1964-03-11.cyprus-3
-    text: 'Check: who: the kings and queens present, the exiled and pretender kings, and the German princes; the line names them by country or not at all.'
+    text: 'Check: the diary (86–88) names the King of Denmark and Queen Ingrid, Gustaf VI Adolf, Olav V, Baudouin and Queen Juliana, and no queen of Sweden, Norway or Belgium; it names the exiled kings and pretenders (Umberto, Michael of Rumania, the Duke of Braganza, the Comte de Paris, Don Juan) and the German princes (Theodora and Ludwig of Baden, Ernst August of Hanover and others), whom the line does not.'
 - names:
     id: cal.1964-03-24.china-leadership-2
-    add: []
+    add:
+    - Zniber
+    - Zakaria Adli Imam
     tags:
     - name:ambassador-amin
+    - name:ambassador-zniber
+    - name:zakaria-adli-imam
 - check:
     id: cal.1964-03-24.china-leadership-2
-    text: 'Check: who: Iraq''s ambassador, Amin; the Chen Yi nianpu (1019) gives the surname alone.'
+    text: 'Check: who: Iraq''s ambassador, Amin, and Morocco''s, Zniber (the Chen Yi nianpu, 1019, gives the surnames alone); the ambassadors of Kenya and Ghana (unnamed); Syria''s envoy, a chargé (哈桑·赫德), whom the line counts among the ambassadors.'
 - check:
     id: cal.1964-05-02.china-leadership
     text: 'Check: who: the air force commander and his deputy whom Zhou took to Shanghai; the record does not name them.'
@@ -1350,3 +1388,23 @@ ops:
 - check:
     id: cal.1961-12-04.china-leadership-3
     text: 'Check: who: Bacon of the Communist Party of Australia; Yang''s diary (II, 75 n.1) gives the surname and "of its Politburo" alone.'
+- names:
+    id: cal.1962-07.china-leadership-5
+    add:
+    - Mao Zedong
+    tags:
+    - name:mao-zedong
+- names:
+    id: cal.1963-08-26.vietnam
+    add:
+    - Ngô Đình Diệm
+    - Ngô Đình Nhu
+    tags:
+    - name:ngo-dinh-diem
+    - name:ngo-dinh-nhu
+- names:
+    id: cal.1963-09-27.vietnam-saigon
+    add:
+    - Kádár
+    tags:
+    - name:kadar-janos
