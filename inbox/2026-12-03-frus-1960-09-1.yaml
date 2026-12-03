@@ -13,7 +13,7 @@ ops:
       date: '1960-08-29'
       place: washington
       thread: vietnam
-      c: 'Douglas, acting for the Secretary of Defense, to the Assistant Secretary (ISA): troubled by SNIE 63–1–60''s finding that the worsening situation "will almost certainly in time cause the collapse of Diem''s regime." He calls a special meeting of the collateral activities coordinating group for 9:30 a.m. Sept. 14. Its aims: courses of action within Defense''s authority to strengthen the stability and effectiveness of the Diem government; recommendations for coordinated inter-agency action to reverse the adverse trends. A CINCPAC and a MAAG Vietnam representative to attend.'
+      c: 'Douglas, acting for the Secretary of Defense, to the Assistant Secretary (ISA): troubled by the intelligence estimate''s finding that the worsening situation "will almost certainly in time cause the collapse of Diem''s regime." He calls a special meeting of the collateral activities coordinating group for 9:30 a.m. Sept. 14. Its aims: courses of action within Defense''s authority to strengthen the stability and effectiveness of the Diem government; recommendations for coordinated inter-agency action to reverse the adverse trends. A CINCPAC and a MAAG Vietnam representative to attend.'
       n: '[FRUS 1958–60, I, doc. 189](https://history.state.gov/historicaldocuments/frus1958-60v01/d189) (telegram JCS 982211, Sept. 1, 2:43 p.m., quoting the memorandum of Aug. 29; Secret; n.2: the brief of SNIE 63–1–60, doc. 185). Made public: FRUS 1958–60, I (1986). See [[cal.1960-08-23.vietnam]]. Names: Douglas, Diệm. Check: FRUS prints the signer as "James N. Douglas, Acting."'
       tags:
       - name:douglas-james-h-jr
@@ -1616,7 +1616,7 @@ ops:
 - primary:
     id: cal.1960-09-01.soviet-union-un
     text: '[FRUS 1958–60, II, doc. 151](https://history.state.gov/historicaldocuments/frus1958-60v02/d151) (the Soviet Government''s official announcement that Khrushchev will head its delegation to the 15th General Assembly)'
-    'on': Khrushchev announces he will attend the General Assembly
+    'on': Khrushchev announces he will attend the General Assembly;
 - primary:
     id: cal.1960-09-08.europe-and-the-alliance
     text: '[FRUS 1958–60, IV, doc. 132](https://history.state.gov/historicaldocuments/frus1958-60v04/d132) (editorial note: on the OECD Herter spoke briefly and hoped the next administration could submit an OECD convention to Congress; [[w.department-of-state-bulletin]], Sept. 26, 1960, 467–73)'
@@ -1637,7 +1637,7 @@ ops:
 - primary:
     id: cal.1960-08-31.berlin-and-vienna
     text: '[FRUS 1958–60, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1958-60v09/d208) n.1 (the East German directive of Aug. 29, for the convention in West Berlin, Sept. 1–4)'
-    'on': East Germany bars West Germans from East Berlin
+    'on': East Germany bars West Germans from East Berlin for five days;
 - to-check:
     id: cal.1960-09-08.latin-america
     add: '[[w.current-documents-1960]], 290–92 (cited by FRUS 1958–60, VI, doc. 580)'
@@ -1659,11 +1659,11 @@ ops:
 - edit:
     id: cal.1960-09-07.congo
     base: d3a2a004
-    kind: expand
+    kind: correct
     set:
       place: leopoldville
-      c: Léopoldville, the Presidential Palace. The CIA station meets Colonel Mobutu, its first contact with him, and pays him. Mobutu complains bitterly that Lumumba is trying to involve the army in politics. He will refuse Camp Léopold II to 15 MNC organizers; orders his troops to avoid fighting in Kasai; hopes to avoid an attack on Katanga, though his troops could easily beat Tshombe's and Kalonji's; has ordered a loyal company to Léopoldville and called the Stanleyville commanders in. Several times he says he needs help.
-      n: '[FRUS 1964–68, XXIII, doc. 19](https://history.state.gov/historicaldocuments/frus1964-68v23/d19) (editorial note: the station''s telegram 0927 of Sept. 13, and the Chief of Station''s recollections, 1967 and 1997). Made public: FRUS 1964–68, XXIII (2013). See [[cal.1960-06-30.congo]]. Names: Mobutu, Lumumba, Tshombe, Kalonji. Check: the day of the first payment; the station''s report of Sept. 13 says only that it was providing financial help.'
+      c: Léopoldville, the Presidential Palace. The CIA station meets Colonel Mobutu, and pays him, its first contact with him. Mobutu complains bitterly that Lumumba is trying to involve the army in politics. He will refuse Camp Léopold II to 15 MNC organizers; orders his troops to avoid fighting in Kasai; hopes to avoid an attack on Katanga, though his troops could easily beat Tshombe's and Kalonji's; has ordered a loyal company to Léopoldville and called the Stanleyville commanders in. Several times he says he needs help.
+      n: '[FRUS 1964–68, XXIII, doc. 19](https://history.state.gov/historicaldocuments/frus1964-68v23/d19) (editorial note: the station''s telegram 0927 of Sept. 13, and the Chief of Station''s recollections, 1967 and 1997). Made public: FRUS 1964–68, XXIII (2013). FRUS 1964–68, XXIII, doc. 19 places the meeting at the Presidential Palace, Léopoldville. See [[cal.1960-06-30.congo]]. Names: Mobutu, Lumumba, Tshombe, Kalonji. Check: the day of the first payment; the station''s report of Sept. 13 says only that it was providing financial help.'
       tags:
       - name:mobutu-joseph-d
       - name:lumumba-patrice
@@ -1671,3 +1671,4 @@ ops:
       - name:kalonji-albert
     unset:
     - src
+    - cuts
