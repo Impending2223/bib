@@ -1,5 +1,5 @@
 patch: 2026-12-03-cc-wenjian-1961-01
-by: Claude (Sonnet), reader of Zhonggong Zhongyang wenjian xuanji, vol. 36, the documents of January 1961, each page an entry rests on read from its page image
+by: Claude (Sonnet), reader of Zhonggong Zhongyang wenjian xuanji, vol. 36, the documents of January 1961, each page an entry rests on read from its page image; audited by Claude (Opus), Dec. 3, 2026, every page read from its image and the patch corrected in place
 ops:
 - place-key:
     key: dingxian
@@ -53,34 +53,128 @@ ops:
     in: prc
 - add:
     entry:
-      id: cal.1961-01-02.china-economy
+      id: cal.1961-01-01.china-famine
+      when: Jan. 1
+      date: '1961-01-01'
+      thread: china-famine
+      c: Wu Zhipu 吴芝圃, at Peking 北京, telephones Mao's 毛泽东 comment on the Xinyang 信阳 prefectural committee's report to the Henan 河南 provincial committee, in the evening.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 5 (the Henan committee''s directive of Jan. 3, printed with the Center''s comment of Jan. 5: 一月一日晚上; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-12-31.china-leadership]]. Names: Wu Zhipu, Mao Zedong.'
+      place:
+      - peking
+      - henan
+      time_range:
+      - 1961-01-01T11:00Z
+      - 1961-01-01T14:00Z
+      time_band: evening
+      time_zone: Asia/Shanghai
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:wu-zhipu
+      - name:mao-zedong
+- add:
+    entry:
+      id: cal.1961-01-02.china-famine
+      when: By Jan. 2
+      date: '1961-01-02'
+      thread: china-famine
+      c: The Central-South Bureau 中南局 comments on the Xinyang 信阳 prefectural committee's report; the Henan 河南 committee has the comment the morning of Jan. 2.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 5 (the Henan committee''s directive of Jan. 3, printed with the Center''s comment of Jan. 5: 二日早晨; printed from the Central Archives'' holdings). Made public: 2013. To check: the Central-South Bureau''s comment on the Xinyang report (named by [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 5). See [[cal.1960-12-22.china-leadership-5]]. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - ok:fields-time
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1961-01-02.china-famine-2
       when: Jan. 2
       date: '1961-01-02'
-      thread: china-economy
-      c: 'The Center 中共中央 sets the first quarter''s order for motor transport: from January grain shipping first; cotton, subsidiary foods and the raw materials and finished goods of daily-use industry second, so that cloth and knitwear are on the shelves in February and cloth coupons can go out early in March. Steel, coal and export goods wait, except supplies for Hong Kong and Macao and the Spring Festival exports. Gasoline supply is to be somewhat above the fourth quarter of 1960''s, but still tight.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 3 (《中共中央关于一九六一年第一季度石油使用重点的通知》, Jan. 2, 1961; printed from the Central Archives'' holdings). Made public: 2013.'
+      thread: china-famine
+      c: 'The Henan 河南 provincial committee''s standing committee meets in special session on Mao''s 毛泽东 and the Central-South Bureau''s 中南局 comments on the Xinyang 信阳 report: agreed that they matter greatly for its rectification, above all in the third-class counties, communes and teams: the masses freed, the lid lifted, leadership seized back fast, the democratic revolution made up.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 5 (the Henan committee''s directive of Jan. 3, printed with the Center''s comment of Jan. 5: 当日上午; printed from the Central Archives'' holdings). Made public: 2013. Names: Mao Zedong.'
+      place: henan
+      time_range:
+      - 1961-01-01T22:00Z
+      - 1961-01-02T04:00Z
+      time_band: morning
+      time_zone: Asia/Shanghai
+      follows:
+      - cal.1961-01-02.china-famine
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:mao-zedong
+- add:
+    entry:
+      id: cal.1961-01-05.china-famine-2
+      when: Jan. 5
+      date: '1961-01-05'
+      thread: china-famine
+      c: 'The Center 中共中央 sends the regional bureaus and the provincial, city and regional committees the Henan 河南 committee''s directive of Jan. 3 for reference: tell first- and second-class counties, communes and teams from third-class ones, sum up experience as they go and guide them, and put the weight on the third class. The Xinyang 信阳 report went out some days before. To provincial and army level.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 4 (《中共中央批转河南省委关于贯彻执行毛泽东对信阳地委报告的批示的指示》, Jan. 5, 1961, with the committee''s directive of Jan. 3, 4–9; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-01-05.china-leadership-5]]. See [[cal.1961-01-03.china-leadership-9]].'
+      follows:
+      - cal.1961-01-05.china-leadership-5
       tags:
       - polity:prc
       - vis:only:prc
 - add:
     entry:
-      id: cal.1960-09.china-economy
-      when: Sept.
-      date: 1960-09
+      id: cal.1961-01-02.china-economy
+      when: Jan. 2
+      date: '1961-01-02'
       thread: china-economy
-      c: The Center 中共中央 forwards a report of the Ministry of Light Industry Party group 轻工业部党组. The ministry says it decided in it to press daily-use light industry and small goods under the rule of grain and steel first.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 11–12 (the ministry''s report of Dec. 30, 1960, which names it; the report''s own words, "this September"). Made public: 2013. Check: the day; the text of the Sept. report, not printed in the volume. To check: Ministry of Light Industry Party group, report forwarded by the Center in Sept. 1960.'
+      c: 'The Center 中共中央 sets the order of motor transport from January 1961: grain shipping first, its plan done with forces concentrated; cotton, subsidiary foods and the raw materials and products of daily-use industry second, so that light industry recovers, the market eases, yarn, cloth and knitwear are on the shelves in February and cloth coupons can go out early in March. Steel, coal, export goods and all other haulage yield to grain and the market, except exports to Hong Kong and Macao for the Spring Festival, which go first. First-quarter gasoline somewhat above the fourth quarter of 1960''s, but still tight.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 3 (《中共中央关于一九六一年第一季度石油使用重点的通知》, Jan. 2, 1961; printed from the Central Archives'' holdings). Made public: 2013.'
       tags:
       - polity:prc
       - vis:only:prc
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-10.china-economy-5
       when: Oct.
       date: 1960-10
       thread: china-economy
-      c: The conference of finance and trade secretaries 财贸书记会议 decides, under the rule of grain and steel first, to press the production of daily-use light industry goods and small goods.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 11 (the Ministry of Light Industry Party group''s report of Dec. 30, 1960). Made public: 2013. Check: the day and the place; whether the Center called it.'
+      c: The national conference of finance and trade secretaries 财贸书记会议 decides that, with grain and steel kept first, daily-use light industrial goods and small goods are to be pushed hard.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 11 (the Ministry of Light Industry Party group''s report of Dec. 30, 1960, printed with the Center''s forwarding of Jan. 7, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-10-10.china-leadership-7]]. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-11.china-economy-4
+      when: Nov.
+      date: 1960-11
+      thread: china-economy
+      c: 'Shenyang 沈阳: the five specialized companies, department store and sundries among them, buy 365 kinds of small goods worth 12.75 million *yuan* in the first third of November, 447 kinds worth 17.94 million in the middle third, and 589 kinds worth 15.12 million in the last.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 13–14 (the Ministry of Light Industry Party group''s report 《关于紧急安排日用工业品（主要是小商品）生产的报告》, Dec. 30, 1960, printed with the Center''s forwarding of Jan. 7, 1961; printed from the Central Archives'' holdings). Made public: 2013.'
+      place: shenyang
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-10.china-economy-6
+      when: Oct.
+      date: 1960-10
+      thread: china-economy
+      c: 'Chongqing 重庆: the Sichuan 四川 provincial committee holds a work conference on small-goods production.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 14 (the Ministry of Light Industry Party group''s report 《关于紧急安排日用工业品（主要是小商品）生产的报告》, Dec. 30, 1960, printed with the Center''s forwarding of Jan. 7, 1961; printed from the Central Archives'' holdings). Made public: 2013. Check: the day; whether the committee called it.'
+      place: chongqing
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-11.china-economy-3
+      when: Nov., late
+      date: 1960-11
+      at: before 1960-11-21
+      thread: china-economy
+      c: 'Sichuan 四川: the provincial committee, by telephone conference, makes emergency arrangements for 27 small goods, among them iron pots, shoe nails, buttons, shoe eyelets, scissors, locks, wooden buckets and pot lids; the localities to finish over half the task before the Spring Festival.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 14 (the Ministry of Light Industry Party group''s report 《关于紧急安排日用工业品（主要是小商品）生产的报告》, Dec. 30, 1960, printed with the Center''s forwarding of Jan. 7, 1961; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
+      place: sichuan
       tags:
       - polity:prc
       - vis:only:prc
@@ -90,8 +184,8 @@ ops:
       when: By Dec. 30
       date: '1960-12-30'
       thread: china-economy
-      c: 'Shenyang 沈阳: the city committee holds two special meetings on small goods and allots 695 tons of steel of all kinds, 38 tons of nonferrous metal, 1,000 tons of pig iron, 400 tons of coke, 550,000 meters of cotton cloth and 1,000 cubic meters of timber; 822 kinds of small goods are arranged. The five specialized wholesale companies'' purchase of small goods is 365 kinds worth 12.75 million *yuan* in the first third of November, 447 kinds and 17.94 million in the middle third, 589 kinds and 15.12 million in the last. Supply on the market has eased.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 13–14 (《关于紧急安排日用工业品（主要是小商品）生产的报告》, Dec. 30, 1960, the ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day; the days of the meetings.'
+      c: 'Shenyang 沈阳: the city committee holds two special meetings on small goods, gathers their materials and allots 695 tons of rolled steel of all kinds, 38 tons of nonferrous metal, 1,000 tons of pig iron, 400 tons of coke, 550,000 meters of cotton cloth and 1,000 cubic meters of timber; 822 kinds of small goods are arranged. Supply on the city''s market has eased.'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 13–14 (the Ministry of Light Industry Party group''s report 《关于紧急安排日用工业品（主要是小商品）生产的报告》, Dec. 30, 1960, printed with the Center''s forwarding of Jan. 7, 1961; printed from the Central Archives'' holdings). Made public: 2013. Check: the day; the days of the meetings.'
       place: shenyang
       tags:
       - polity:prc
@@ -102,21 +196,9 @@ ops:
       when: By Dec. 30
       date: '1960-12-30'
       thread: china-economy
-      c: 'Fushun 抚顺: the city organizes a delivery army of over 800 people and takes 130 kinds of small goods, over 180,000 items, to the retail shops.'
+      c: 'Fushun 抚顺: the city organizes a delivery army of over 800 people and takes 139 kinds of small goods, over 180,000 items, to the retail shops.'
       n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 13–14 (《关于紧急安排日用工业品（主要是小商品）生产的报告》, Dec. 30, 1960, the ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the day.'
       place: fushun
-      tags:
-      - polity:prc
-      - vis:only:prc
-- add:
-    entry:
-      id: cal.1960-12-30.china-economy-3
-      when: By Dec. 30
-      date: '1960-12-30'
-      thread: china-economy
-      c: 'Sichuan 四川: after the small-goods production conference at Chongqing 重庆 in October, the provincial committee holds a telephone conference at the end of November and makes emergency arrangements for 27 small goods, among them iron pots, shoe nails, buttons, eyelets, scissors, locks, wooden buckets and pot lids, to have over half of the task done before the Spring Festival.'
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 13–14 (《关于紧急安排日用工业品（主要是小商品）生产的报告》, Dec. 30, 1960, the ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the days.'
-      place: sichuan
       tags:
       - polity:prc
       - vis:only:prc
@@ -150,9 +232,16 @@ ops:
       when: By Dec. 30
       date: '1960-12-30'
       thread: china-economy
-      c: Liaoning, Anhui, Peking 北京 and Tianjin 天津 each call a special meeting of their committees and make emergency arrangements for small goods, as do Sichuan, Shanghai and Wuhan.
-      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 13–14 (《关于紧急安排日用工业品（主要是小商品）生产的报告》, Dec. 30, 1960, the ministry Party group''s report; printed from the Central Archives'' holdings). Made public: 2013. Check: the days and places of the meetings.'
-      place: peking
+      c: Liaoning, Sichuan, Anhui, Shanghai, Peking 北京, Tianjin 天津, Wuhan 武汉 and most other provinces and cities hold special meetings on small goods and make emergency arrangements, after the Center forwarded the Liaoning 辽宁 committee's urgent directive on the market.
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 13–14 (the Ministry of Light Industry Party group''s report 《关于紧急安排日用工业品（主要是小商品）生产的报告》, Dec. 30, 1960, printed with the Center''s forwarding of Jan. 7, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1960-11-12.china-leadership-8]]. Check: the days of the meetings.'
+      place:
+      - liaoning
+      - sichuan
+      - anhui
+      - shanghai
+      - peking
+      - tianjin
+      - wuhan
       tags:
       - polity:prc
       - vis:only:prc
@@ -293,6 +382,18 @@ ops:
       - name:mao-zedong
       - name:deng-xiaoping
       - name:li-fuchun
+- add:
+    entry:
+      id: cal.1960-12-30.china-economy-7
+      when: By Dec. 30
+      date: '1960-12-30'
+      thread: china-economy
+      c: 'Tianjin 天津, on the state-allocated materials for small goods: "the market is very small, the locality has no outlet; little is needed, but none can be done without."'
+      n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 15 (the Ministry of Light Industry Party group''s report 《关于紧急安排日用工业品（主要是小商品）生产的报告》, Dec. 30, 1960, printed with the Center''s forwarding of Jan. 7, 1961; printed from the Central Archives'' holdings). Made public: 2013. Check: the day; to whom Tianjin said it.'
+      place: tianjin
+      tags:
+      - polity:prc
+      - vis:only:prc
 - add:
     entry:
       id: cal.1960-12-31.china-propaganda
@@ -1740,7 +1841,7 @@ ops:
 - add-words:
     id: cal.1961-01-01.china-leadership-2
     after: Every third-class commune and team is to follow it;
-    words: If leaders keep clear heads, trust and rely on the poor and hired peasants and the lower-middle peasants, and dare to expose conditions, a third-class commune can be turned round fast, the "five winds" rooted out and the Party's leadership rebuilt;
+    words: 'where the leaders keep clear heads, carry out the Partys policies and trust and rely on the poor and hired peasants and the lower-middle peasants, and dare to expose conditions, a third-class commune can be turned round fast: the counterrevolutionary restoration forces isolated and overthrown, the "five winds" rooted out, the Partys leadership rebuilt;'
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 1–2'
 - cite:
     id: cal.1961-01-03.china-leadership-9
@@ -1749,18 +1850,15 @@ ops:
 - add-words:
     id: cal.1961-01-03.china-leadership-9
     after: end
-    words: By its count 38 county committees (36.5 percent of 104 counties and cities) are wholly or partly reorganized, and 394 communes (33.6 percent of 1,191, 52 of them anti-"five winds" pilots) and 7,985 brigades (28.5 percent) are in rectification, with over 48,000 cadres. The old organization's people are to be dealt with by concentrated rectification, training, suspension, dismissal and investigation, or arrest; rectification headquarters and members' assemblies are to be set up.
+    words: By its count 38 of 104 county committees wholly or partly reorganized; 394 of 1,191 communes (52 of them anti-"five winds" pilots) and 7,985 of 27,936 brigades in rectification, with over 48,000 cadres. Rotten organizations to be swept aside and their people put to rectification, training, suspension, dismissal or arrest; members congresses to hold all power; the anti-"five winds" pilots to study Tonghaikou 通海口 commune, Hubei 湖北.
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 4–9'
-- cite:
-    id: cal.1961-01-05.china-leadership-5
-    item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 4 (《中共中央批转河南省委关于贯彻执行毛泽东对信阳地委报告的批示的指示》, Jan. 5, 1961; printed from the Central Archives'' holdings)'
 - cite:
     id: cal.1960-12-30.china-leadership-9
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 11–16 (《关于紧急安排日用工业品（主要是小商品）生产的报告》, Dec. 30, 1960, the ministry Party group''s report; printed from the Central Archives'' holdings)'
 - add-words:
     id: cal.1960-12-30.china-leadership-9
     after: end
-    words: 'Arranged: three rail branches at Nanbao 南堡, Fuzhou Bay 复州湾 and Qingdao 青岛 for hauling sea salt; potassium chlorate for 3.51 million units of matches; 84 million pieces of daily porcelain, 60 million of them rice bowls, rushed out of five key areas, among them Tangshan 唐山 and Jingdezhen 景德镇; 2,000 tons of black iron sheet for 11.66 million enamel basins and mugs; 10,000 tons of pig iron for iron pots; 300 tons of tinplate for bottle caps and cosmetic boxes. Small hardware of 24 kinds, among them 2.2 million dozen locks, 1.3 billion sewing needles, 750 million shoe eyelets and 1.5 million flashlights, is landed at the factories. Proposals: small goods to be a regular item in the state and local plans, with materials in the allocation plans and retail points for tools restored; the producing teams fixed, a change of line needing the finance-trade secretary''s consent; the "five fixes" (factory, staff, product, material supply, partners); an office for daily-use goods under each Party committee and people''s committee.'
+    words: 'Arranged with the Commerce Ministry: three rail branches rushed at Nanbao 南堡, Fuzhou Bay 复州湾 and Qingdao 青岛 for sea salt; over 2,000 tons of potassium chloride for 3.51 million cases of matches; 84 million pieces of porcelain, 60 million of them rice bowls, from Tangshan 唐山, Jingdezhen 景德镇 and three other areas; 11.66 million enamel basins and mugs; 10,000 tons of pig iron for pots; 24 kinds of small hardware, 1.3 billion sewing needles and 2.2 million dozen locks among them, landed at the factories. Proposed: small goods in the state and local plans, their producers fixed, the "five fixes", an office for them under each committee.'
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 12–16'
 - cite:
     id: cal.1961-01-07.china-leadership-15
@@ -1768,7 +1866,7 @@ ops:
 - add-words:
     id: cal.1961-01-07.china-leadership-15
     after: end
-    words: The Center approves the report and asks every Party committee to take it up with care for the people's livelihood and show marked results in a short time; it says bad harvests do not explain the shortage.
+    words: 'The Center agrees: with farming hit by disaster year after year and food and clothing short, more daily-use goods are a chief means to meet the masses'' needs and ease the market; every committee to show marked results soon.'
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 10–11'
 - cite:
     id: cal.1960-12-27.china-leadership-7
@@ -2020,3 +2118,8 @@ ops:
 - cite:
     id: cal.1960-12-20.china-leadership-4
     item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 177–178 (《沔阳县通海口公社整风整社第二阶段的总结报告》, Jan. 25, 1961, the Hubei committee''s report: the work team enters Dec. 20; the "preparatory battle" of six or seven days; printed from the Central Archives'' holdings)'
+- add-words:
+    id: cal.1960-09-27.china-economy-2
+    after: end
+    words: With grain and steel kept first, daily-use light industrial goods and small goods to be pushed hard.
+    item: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 11 (the ministry Party group''s report of Dec. 30, 1960, on the report the Center forwarded in September)'
