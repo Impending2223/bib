@@ -1142,3 +1142,14 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
   - Only a figure tied to no place and no day of its own (a national average, a total) is told in the report's line, and only there. It is never left out.
   - Nothing is left out on any ground but R1, R18 or R18a.
 - Applies to: the left-out items' audit now running, the August reading, the template, and every reading after.
+
+## 129. The words that are no grounds, and a check on every note (Dec. 2, 2026; a default)
+
+- The question (the owner, Dec. 2, 2026, late evening): "Why are the agents ignoring R0? Is it still going in at the top of every brief?" R0 is in every brief (142 since Dec. 1). Agents still left items out by calling them "not an event", "a condition", "no day" or "for a later pass", and reported nothing disregarded under R0. They applied R0 to the brief, not to their own judgment.
+- Default taken:
+  - R18 now names these words as no grounds, quoting the owner's two questions of the evening: "not an event", "a condition", "a figure", "a plan", "minor", "lacking substance", "only referred to", "no day", "for want of a day", "told in the line", "left for a later pass", "left for the audit".
+  - Every reader and auditor runs `tools/daybook/leaveouts.py` on its note (an auditor on the reader's note too) before reporting. The session runs it before each merge.
+  - The notes already merged are swept: the Center's by the audit of the left-out items now running; FRUS's by a Sonnet reader and an Opus audit after June merges; November's after that.
+- Applies to: every reading and audit from now on; the templates `notes/briefs/frus-1960-01-1.md`, `-audit.md` and `cc-wenjian-TEMPLATE.md`.
+- To overrule: name a word that is a ground after all, or drop the check.
+- Shown to the owner: `notes/proposals/why-agents-pass-over-r0-2026-12-02.md`.
