@@ -1,20 +1,20 @@
 # Audit of FRUS, May 16–18, 1960 (reader 5)
 
-Patch: `inbox/2026-12-02-frus-1960-05-5.yaml`. Patch-check: 0 errors (the 102 warnings are all duplicate or same-day flags; see below). The audit stopped at 6:25 a.m. Pacific for the weekday pause; what was not done is listed at the end, to be taken up after 5 p.m.
+Patch: `inbox/2026-12-02-frus-1960-05-5.yaml`. Patch-check: 0 errors (the 120-odd warnings are all duplicate or same-day flags; see below). The audit ran in two sittings: the morning of Dec. 2, stopped at the weekday pause, and the evening of Dec. 2 after 5 p.m., which finished it. This patch merges before patch 4.
 
 ## Counts
 
 - Ops read in: 50 (48 adds, 2 `primary`).
-- Held as written: 32 adds and both `primary` ops.
-- Corrected: 16 adds (below; cal.1960-05-17.south-asia-3 only in its See link, now to the Jones memorandum).
+- Held as written: 19 of the reader's adds and both `primary` ops.
+- Corrected: 29 of the reader's adds (16 in the morning, 13 more in the evening), and 3 of the audit's own morning entries in the evening (cal.1960-05-10.latin-america-2, cal.1960-05-09.latin-america-3, cal.1960-05-17.vietnam-5).
 - Struck: none.
-- Added: 19 new entries, each claimed in the ledger. The patch now holds 69 ops (67 adds, 2 `primary`).
+- Added: 34 new entries (19 in the morning, 15 in the evening), each claimed in the ledger. The patch now holds 84 ops (82 adds, 2 `primary`).
 
 ## Documents read again
 
 Read whole, with their notes: IX 174, 175, 179, 180, 184, 185, 187 (head and n.1), 325 (notes), III 254, I 163, 164, V supp. CH-36, VII pt. 1 117 (first part), VII pt. 2 274, VI 519, X pt. 2 293, XV 285, XVII 256.
 
-Not yet read again: IX 181, 182, 183, 186, 188, 189; VII pt. 2 172; XIX 332; V supp. ETA-32; and the second half of VII pt. 1 117. The reader's lines from these stand as the reader wrote them, checked only for length.
+Read whole in the evening: IX 181, 182, 183, 186, 188, 189; VII pt. 2 172 (its notes against IX 188); XIX 332; V supp. ETA-32; and the second half of VII pt. 1 117. All 27 documents of the list are now read again.
 
 ## Corrections
 
@@ -28,10 +28,21 @@ Not yet read again: IX 181, 182, 183, 186, 188, 189; VII pt. 2 172; XIX 332; V s
 - cal.1960-05-18.berlin-and-vienna-4 and cal.1960-05-17.south-asia-2: trimmed to about 100 words.
 - cal.1960-05-18.testing-4: reworded to the record's terms (no solid technical information). It now points back to Latter's briefing of May 15.
 - cal.1960-05-17.italy: the record does not print the rest of the memorandum; it does not say the rest was withheld. Corrected.
-- cal.1960-05-16.indonesia-3: the U.S. aide-mémoire is dated May 16 and summarizes what Henderson told Leimena orally. Added Henderson's tag. Added a Check: patch 4's cal.1960-05-15.indonesia records Henderson's oral points to Leimena (telegram 3251, May 15); the two may be one event (below).
+- cal.1960-05-16.indonesia-3: cut to the aide-mémoire of May 16 alone (the list 4 audit: patch 4's cal.1960-05-15.indonesia is Henderson's talk with Leimena on May 15). The Check on its relation to that talk is replaced by a Check on the day the aide-mémoire was handed over. Henderson's tag added.
 - cal.1960-05-18.indonesia: added Henderson's tag.
 - cal.1960-05-17.latin-america-2 (Howe and Alessandri): added Ortúzar's tag; trimmed. Its See link now points to the circular of May 10.
 - cal.1960-05-17.soviet-union-u2-10 (Briggs and Karamanlis): the line no longer gives the telegram's number. Its See link now points to Herter's letter of May 11.
+
+### Corrections made in the evening
+
+- No document's form or number in a line (R8a): taken out of cal.1960-05-18.berlin-and-vienna-3 (Secto 40 and the note number), cal.1960-05-18.europe-and-the-alliance-france (Secto 37), cal.1960-05-13.vietnam-5, cal.1960-05-17.vietnam, cal.1960-05-17.vietnam-4 (telegram numbers), cal.1960-04-23.europe-and-the-alliance and cal.1960-05-17.europe-and-the-alliance (circular numbers), and cal.1960-05-17.south-asia-2 (the estimate's number). The numbers stay in the notes.
+- cal.1960-05-17.south-asia-2: added the estimate's point that the climate could change if Nehru leaves the scene before a settlement, with his tag.
+- cal.1960-05-17.vietnam-2 (Williams to Lansdale): cut to the letter's own substance now that its earlier events are entries of their own (below). 82 words.
+- cal.1960-05-17.vietnam-5 (Thuần's account): Durbrow called his démarche, not Diệm's words, a verbal note. Diệm's sending for a copy is now its own entry, and this one `follows` it.
+- cal.1960-05-17.europe-and-the-alliance-2 (White to Hare) and cal.1960-05-17.soviet-union-u2-10 (Briggs and Karamanlis): cut to about 100 words.
+- cal.1960-05-18.europe-and-the-alliance-3 (5 p.m.): now `follows` Eisenhower's hour with Macmillan before it.
+- "Made public:" for FRUS 1958–60, V, microfiche supplement corrected from 1998 to 1991 (its title page, and the tree's 202 entries) on all seven entries that cite it: cal.1960-05-10.latin-america, cal.1960-05-17.latin-america, cal.1960-05-18.latin-america, cal.1960-05-24.latin-america, cal.1960-05-17.latin-america-2, and the audit's cal.1960-05-10.latin-america-2 and cal.1960-05-09.latin-america-3.
+- Read again and held: the lines from IX 181, 182, 183 and 188, VII pt. 2 172, IX 189 (but for the number), XIX 332 (but for the number), V supp. ETA-32 and its three note entries, and VII pt. 1 117 with its two note entries.
 
 ## The questions put to the audit
 
@@ -53,21 +64,37 @@ Not yet read again: IX 181, 182, 183, 186, 188, 189; VII pt. 2 172; XIX 332; V s
 - cal.1960-05-16.south-asia: Jones's briefing memorandum to Dillon for the Subarna meeting (XV 285 n.1).
 - cal.1960-05-15.testing: Latter briefs a group in Paris on the RAND detection report (III 254, "on Sunday").
 
+### Added in the evening
+
+- cal.1960-05-18.europe-and-the-alliance-7: Eisenhower and Macmillan, the hour before 5 p.m., on how the three might be closer at the top (IX 188: "for the past hour").
+- cal.1960-05-19.europe-and-the-alliance: the three ministers report to the North Atlantic Council, 11 a.m. (IX 183, 187); planned, with a Check.
+- cal.1960-05-19.berlin-and-vienna: the Four-Power Working Group on Germany meets in Paris (IX 185); planned, with a Check.
+- cal.1960-05-30.testing: the Western disarmament working group reconvenes at Geneva (IX 182, 187); planned, with a Check.
+- cal.1960-06-07.testing-2: the Ten-Power talks resume at Geneva (IX 182); planned, with a Check. The tree's cal.1960-06-07.testing is the Soviet treaty plan presented that day: a different act, so `--take keep`.
+- cal.1960-05-16.latin-america: Alessandri's address to Congress goes to press, the evening of the 16th (CH-36).
+- cal.1960-05-21.latin-america: Alessandri addresses Congress (CH-36). The tree has no entry for it; planned, with a Check.
+- cal.1960-05-27.europe-and-the-alliance-turkey: the Soviet complaint to Turkey over U-2s' use of Turkish airfields, dated "By May 27" from X pt. 2 293 n.4, which places it before the coup. The tree has nothing on it.
+- cal.1960-04-30.vietnam-2 (dated late April): Williams is shown Durbrow's draft asking leave to threaten Diệm with an aid slowdown; Durbrow and Gardiner discuss it (I 164).
+- cal.1960-05-17.vietnam-6: Durbrow tells a small meeting he has scolded Diệm, "By May 17" (I 164).
+- cal.1960-05-17.vietnam-7: Diệm sends his Foreign Minister for a copy of the verbal note, without success, "By May 17" (I 164).
+- cal.1960-05-17.vietnam-8: State asks Ambassador Trần Văn Chương whether the Lansdale request was taken up with Williams; he says no, "By May 17" (I 164). Patch 4's cal.1960-05-12.vietnam is Chương's call on Douglas of Defense, a different act.
+- cal.1960-05-17.vietnam-9: Williams's nomination for retirement goes to the Senate, "By May 17" (I 164).
+- cal.1960-05-17.latin-america-3 and -4: Dillon raises the Inter-American Bank at the National Advisory Committee on Inter-American Affairs, and earlier with Anderson, both "By May 17" (ETA-32).
+
+Not entered: Macmillan's talk with de Gaulle at Rambouillet, Dec. 20, 1959 (VII pt. 2 172 n.4): outside the calendar's span (R18). The meeting of foreign ministers set for May 31 at Washington (IX 188): the tree has the meeting on June 1 (cal.1960-06-01.europe-and-the-alliance), and IX 188 is not a cite for that day. The cover sheet of IX 325 and the despatch that carried CH-36 are covering notes (R18).
+
 ## Duplicates
 
-- The tree and the other open patches hold none of this patch's events except possibly one. Patch 4's cal.1960-05-15.indonesia (Henderson's oral points to Leimena, May 15) and this patch's cal.1960-05-16.indonesia-3 (the aide-mémoire dated May 16 that summarizes them) may be one act. The record does not settle it. Both are kept, and -3 carries a Check. If the merger finds the aide-mémoire was handed over with the oral points, combine them, keeping patch 4's id.
+- The tree and the other open patches hold none of this patch's events. Patch 4's cal.1960-05-15.indonesia (Henderson's talk with Leimena, May 15) and this patch's cal.1960-05-16.indonesia-3 (the aide-mémoire of May 16) are two acts, as the list 4 audit found; -3 is now the aide-mémoire alone.
 - Patch 4's cal.1960-05-17.soviet-union-u2-11 (the ministers draft the communiqué, IX 176) is a separate meeting. This patch no longer repeats it.
-- The ops whose links point to entries that only patch 4 adds: none. Patch 4's ids are named only in Check sentences (cal.1960-05-15.indonesia, cal.1960-05-13.vietnam-4).
-- Every merge duplicate flag on this patch should be settled with `--take keep`. They are the patch's own same-day siblings, or tree entries of other events: cal.1960-05-09.europe-and-the-alliance (staff meeting), cal.1960-05-09.south-asia (C-119s), cal.1960-05-11.cuba and -2 (Rubottom's economic pressure), cal.1960-05-11.europe-and-the-alliance (Agagianian), cal.1960-05-17.south-asia (Rountree and Ayub), cal.1960-05-17.soviet-union-u2 to -5, cal.1960-05-18.soviet-union-u2 (Kabul), and cal.1960-05-19.soviet-union-u2 (Lleras).
+- The ops whose links point to entries that only patch 4 adds: none. Since this patch merges first, it names none of patch 4's ids in a link or an op; cal.1960-05-17.vietnam-5's Check describes patch 4's démarche of May 13 in words.
+- Every merge duplicate flag on this patch should be settled with `--take keep`. They are the patch's own same-day siblings, or tree entries of other events: cal.1960-05-09.europe-and-the-alliance (staff meeting), cal.1960-05-09.south-asia (C-119s), cal.1960-05-11.cuba and -2 (Rubottom's economic pressure), cal.1960-05-11.europe-and-the-alliance (Agagianian), cal.1960-05-17.south-asia (Rountree and Ayub), cal.1960-05-17.soviet-union-u2 to -5, cal.1960-05-18.soviet-union-u2 (Kabul), cal.1960-05-19.soviet-union-u2 (Lleras), cal.1960-04.vietnam (the Special Forces teams), cal.1960-05-27.europe-and-the-alliance (the coup), and cal.1960-06-07.testing (the Soviet treaty plan).
 
-## Not done, waiting for the audit to resume after 5 p.m.
+## What waits
 
-- Read again IX 181–183, 186, 188, 189, VII pt. 2 172, XIX 332, V supp. ETA-32, and the rest of VII pt. 1 117. Check those lines word by word.
-- I 164 names further acts not yet entered: Durbrow telling a small meeting that he had scolded Diệm; Diệm sending his Foreign Minister for a copy of the note (now inside cal.1960-05-17.vietnam-5, which may need splitting under R17); and State asking the Vietnamese Ambassador whether the Lansdale request had been taken up with Williams. Check these against patch 4's cal.1960-05-12.vietnam and cal.1960-05-13.vietnam-4.
-- X pt. 2 293 n.4: the Soviet complaint to Turkey over the use of Turkish airfields by U-2s. The note gives no day; look for it in the tree and in other records.
-- V supp. CH-36: Alessandri's address to Congress of May 21. Look for it in the tree.
-- The day's order (R25c): `tools/times/day_order.py` was not run for May 9–19.
-- The lines of 106–115 words: the two meeting lines that list those present are left long on purpose (R33b). cal.1960-05-17.vietnam-2, cal.1960-05-17.europe-and-the-alliance-2 and cal.1960-05-17.soviet-union-u2-10 can still be cut.
+- The planned acts entered from these records (May 19, 21, 30 and June 7) carry "Check: confirm from a record of the day." They wait on the Public Papers, the press or the next FRUS lists.
+- The two meeting lines that list those present stay over 100 words on purpose (cal.1960-05-17.soviet-union-u2-9, 115; cal.1960-05-18.berlin-and-vienna-2, 114; R33b). cal.1960-05-17.soviet-union-u2-7 and cal.1960-05-17.south-asia-2 run 105 and 106.
+- The day's order (R25c): `tools/times/day_order.py` was run for May 16–19, but it reads the tree alone, not open patches. The patch's entries were set against the tree's by reading each day's lines together. `follows` was set where one act answers or comes out of another (the letter, the reply and the release of May 17; the 8:45 a.m. meeting after State's message and Lloyd's call; the 4:30 p.m. meeting after Couve's talk with Brentano; the 5 p.m. meeting after Eisenhower's hour with Macmillan; Thuần's account after Diệm's request for a copy). Where the times already show the order, nothing more was set.
 
 ## Disregarded under R0
 

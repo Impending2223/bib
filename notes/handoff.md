@@ -735,3 +735,4 @@ Batch 7 (already in):
 - Wed. Dec. 2 (6:46 a.m. PT): weekday pause begun. No agents running; nothing uncommitted. Resume at 5 p.m. from the list above.
 - Wed. Dec. 2 (5:05 p.m. PT): pause over; resuming from the list.
 - Wed. Dec. 2 (5:10 p.m. PT): resumed: FRUS May list 5 audit (resumed agent), May readers 6–8, the Center's July 1960 reader.
+- Dec. 2, 5:30 p.m.: FRUS May 1960 lists 5 and 4 audited and merged (56 and 31 flags settled; 0 conflicts; check 0 errors). Next: the follows op u2-11 after u2-7; audits of list 7 and waiting items 3.
