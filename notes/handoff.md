@@ -759,3 +759,7 @@ Batch 7 (already in):
 - November 1960 FRUS merging now in order 11-2, 11-1, 11-3, 11-5, 11-4, 11-6, 11-8, 11-7, each committed (`scratchpad/guarded-chain.sh`, which stops before the 7 a.m. pause). Then the December lists in the order in `notes/frus-reading/after-the-merges.md` (12-1, 12-4, 12-3, 12-2, 12-5, 12-6, 12-7, 12-8; 12-2's audit still out), then the Center's January 1961. Then after-merges-3 (the combines, part_of links and See links listed there), check, build, PR.
 - Running: the December list 2 audit; the Center's February 1961 reader.
 - Not to run as it stands: `tools/vis/seed.py` (see the 2:35 a.m. note).
+
+## Dec. 3, 6:05 a.m. Pacific
+
+The after-merges-3 reader (Sonnet) finished: `inbox/2026-12-03-after-merges-3.yaml`, 61 ops, patch-check 0 errors; its note `notes/leftovers/after-merges-3-2026-12-03.md`. Its Opus audit is running from `notes/briefs/after-merges-3-2026-12-03-audit.md` (the reader's caveats appended). The CC Mar. 1961 Opus audit is running too. When both report: run the audit's combine commands, merge cc-wenjian-1961-03 and after-merges-3 with the guarded chain, drop the untagged register rows, `./bib check`, build in the background, PR to main.
