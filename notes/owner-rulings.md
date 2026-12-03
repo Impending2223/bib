@@ -1126,3 +1126,37 @@ Question: the owner said on Nov. 25 that it seems absurd to exclude the famine f
 - Default taken: no. R26b answers the owner's question about the paper's reports on China itself; the Center's documents are the Center's own record, and a local act it prints or forwards is one the Center read and acted on. Such acts stay entries under R5.
 - Applies to: the run of *Zhonggong Zhongyang wenjian xuanji* and the agricultural documents (March 1960: five Hunan and two Xiangfang entries).
 - To overrule: R26b's tests apply to the Center's documents too, and those entries go.
+
+## 128. What the Center's reports tell: acts, plans and conditions (Dec. 2, 2026; a default)
+
+- The question (the owner, Dec. 2, 2026, evening: "I see one of the agents reported 'Conditions and averages without an act of their own are not entered.' What happened there?"): readers and audits of the Center's documents, April to July 1960, left out things the reports tell without a day of their own. Some were called "conditions and averages", put under R18. Others were planned conferences and meetings "with no day", a telegram "for want of a day", and plants and communes named as examples. Are these entries?
+- Default taken:
+  - R18 names three grounds only, and none covers these. R15a says a report is never undated.
+  - Every act of any body, and every happening at a named place, that a report tells is an entry. Where it has no day of its own it is dated by the report: "By" the report's day, with "Check: the day". This covers a survey made, an office or conference set up, a count taken, a dam that cracked or seeped, a telegram, a plan adopted.
+  - A meeting or conference the report says was set is an entry too, dated by the report, with "Check: whether it met, and when" (1b of the FRUS briefs: a scheduled act the record says was set).
+  - A state of things or a figure that is neither an act nor a happening is told in the report's own line, as its substance (R8a), not as an entry of its own: hours worked, stocks on hand, an average wage, a reservoir's water level. It is never passed over.
+- What it changes: the items the audits of January to July 1960 left out on these grounds go to a Sonnet reader and then an Opus audit (`notes/briefs/cc-wenjian-leftouts-1960-01-07.md`). The August reader was told the same while at work. The template `notes/briefs/cc-wenjian-TEMPLATE.md` now says it.
+- To overrule: a condition the report tells at a named place becomes an entry of its own, "By" the report's day; or planned meetings go back into their report's line.
+- Amended, Dec. 2, 2026, late evening. The owner: "One of the agents dropped something because it was "a condition"? Is that in our rules?" It is not. R18 names three grounds only, and "a condition" is none of them. The carve-out above, that a state of things goes in the report's line and is not an entry, was the session's own words, not the owner's, and R0 bars any such narrowing. It is struck. Now:
+  - A state of things the record gives at a named place is an entry: a reservoir in danger, a plant's lost hours, a school's dormitories. It is dated by its own day where it has one (Qiaodunmen reservoir, Apr. 15, 1960), else by the report's ("By" the report's day, "Check: the day").
+  - Only a figure tied to no place and no day of its own (a national average, a total) is told in the report's line, and only there. It is never left out.
+  - Nothing is left out on any ground but R1, R18 or R18a.
+- Applies to: the left-out items' audit now running, the August reading, the template, and every reading after.
+
+## 129. The words that are no grounds, and a check on every note (Dec. 2, 2026; a default)
+
+- The question (the owner, Dec. 2, 2026, late evening): "Why are the agents ignoring R0? Is it still going in at the top of every brief?" R0 is in every brief (142 since Dec. 1). Agents still left items out by calling them "not an event", "a condition", "no day" or "for a later pass", and reported nothing disregarded under R0. They applied R0 to the brief, not to their own judgment.
+- Default taken:
+  - R18 now names these words as no grounds, quoting the owner's two questions of the evening: "not an event", "a condition", "a figure", "a plan", "minor", "lacking substance", "only referred to", "no day", "for want of a day", "told in the line", "left for a later pass", "left for the audit".
+  - Every reader and auditor runs `tools/daybook/leaveouts.py` on its note (an auditor on the reader's note too) before reporting. The session runs it before each merge.
+  - The notes already merged are swept: the Center's by the audit of the left-out items now running; FRUS's by a Sonnet reader and an Opus audit after June merges; November's after that.
+- Applies to: every reading and audit from now on; the templates `notes/briefs/frus-1960-01-1.md`, `-audit.md` and `cc-wenjian-TEMPLATE.md`.
+- To overrule: name a word that is a ground after all, or drop the check.
+- Shown to the owner: `notes/proposals/why-agents-pass-over-r0-2026-12-02.md`.
+
+## 126, amended (Dec. 2, 2026, late evening; a default)
+
+- The audit of the Center's left-out items (`notes/leftovers/cc-wenjian-leftouts-audit.md`) set aside the second half of ruling 126 under R0: an undated forwarded report the volume does not print was to be told in the Center's line, behind "To check:", not entered. That half was the session's own default, not the owner's words, and it narrowed what is an entry, as the owner's questions of this evening about "a condition" and R0 make plain.
+- Now: a report the Center forwards is an act of the body that made it, and an entry, whether or not the volume prints it. Where it has no date of its own it is dated by the forwarding: "By" the Center's day, with "Check: the day". The Center's line names it and points to it. The report's text, where unprinted, stays behind "To check:" in its own entry.
+- Applies to: the Center's documents from January 1960 on (the undated forwarded reports already told only in the Center's lines go to a Sonnet reader, then an Opus audit) and the August audit now running.
+- To overrule: undated forwarded reports go back into the Center's line.

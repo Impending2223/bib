@@ -713,3 +713,29 @@ Batch 7 (already in):
 - Wed. Dec. 2 (5:15 a.m. PT): FRUS May 1960: survey re-run; 213 documents in eight lists; readers 1–3 launched (told to save by 6:45).
 - Wed. Dec. 2: FRUS May list 3 read (51 adds; the 444th NSC parent); its audit launched.
 - Wed. Dec. 2 (5:30 a.m. PT): FRUS May list 1 read (38 adds; three May 1 'set for' entries made the meetings by edit); its audit launched.
+- Wed. Dec. 2 (5:40 a.m. PT): PR #253 merged (FRUS Mar.–Apr. 1960, the Center's Mar.–May, the waiting items); deploy check scheduled. The Center's June merged after it.
+- Wed. Dec. 2 (5:45 a.m. PT): FRUS May list 2 read (60 adds; the 443d NSC at High Point); its audit launched.
+- Wed. Dec. 2 (6 a.m. PT): FRUS May list 3 audited (75 ops; 20 added; 'TC' is the Trusteeship Council, with a Check on the U.S. vote) and merged. Left under R18 by its audit: McCloy's forwarding of Brandt's letter (May 2) and the Mission's copy (Apr. 29).
+- Wed. Dec. 2 (6 a.m. PT): FRUS May list 1 audited (63 ops; 18 added; the three May 1 'set for' entries borne out) and merged.
+- Wed. Dec. 2 (5:45 a.m. PT): FRUS May readers 4 and 5 launched (save by 6:45; their audits after 5 p.m.).
+- Wed. Dec. 2 (6 a.m. PT): FRUS May list 2 audited (72 adds; 13 added; the NATO edit corrected) and merged. Open: docs. 342, 343 and 516 not checked word by word.
+- Wed. Dec. 2 (6:06 a.m. PT): FRUS May list 5 read (48 adds; the Paris summit's May 17–18 meetings as parents); its audit launched (to save at 6:45 and resume after 5 p.m. if unfinished).
+- Wed. Dec. 2 (early a.m. PT): FRUS May list 4 read (61 adds); its audit waits for 5 p.m. (too little time before the pause).
+- Wed. Dec. 2 (6:30 a.m. PT): FRUS May list 5 audit stopped early for the pause, partly done (17 of 27 documents re-read; patch passes patch-check). To resume after 5 p.m.: SendMessage to its agent (or a fresh Opus audit from notes/leftovers/frus-1960-05-5-audit.md "Still to do").
+
+**To resume at 5 p.m. Pacific, Wed. Dec. 2:**
+1. FRUS May list 5 audit: finish (IX 181–183, 186, 188, 189; VII pt. 2 172; XIX 332; V supp. ETA-32; VII pt. 1 117 second half; the I 164 acts; day order), then merge after list 4.
+2. FRUS May list 4 audit: done but for the name tags one by one and a second reading of the docs. other than I 160–162 and IX 162–176 (notes/leftovers/frus-1960-05-4-audit.md). Merge list 5 first, then list 4, then add a `follows` putting cal.1960-05-17.soviet-union-u2-11 (foreign ministers, 11 a.m.) after list 5's cal.1960-05-17.soviet-union-u2-7 (heads, 10 a.m.). Cut list 5's cal.1960-05-16.indonesia-3 to the aide-mémoire alone (list 4's cal.1960-05-15.indonesia is the talk). List 5 dates FRUS 1958–60, V, microfiche supplement 1998: it is 1991 (the tree's 202 entries and the title page): fix in list 5.
+3. FRUS May lists 6–8: readers, then audits. Then June 1960 (survey re-run, lists, briefs from $S/mkmonth.py).
+4. The Center's documents: July 1960 (vol. 34; brief from notes/briefs/cc-wenjian-TEMPLATE.md as done for June).
+5. Waiting items 3 (notes/frus-reading/waiting-for-a-reader.md, the unmarked lines): a Sonnet reader, then an audit.
+6. Follow-ups in the hand-off above (frus-joins row for amery-julian; Watson claim rows on cal.1960-04-01.defense; Check on cal.1960-03-23.latin-america; 'To check: the memoranda.' on cal.1960-04-11.transition-and-staff-nsc; See links from Macmillan/de Gaulle replies).
+7. PR #253's deploy check fires at 7:35 a.m. PT (in the pause: record only).
+- Wed. Dec. 2 (6:37 a.m. PT): PR #253's Pages deploy succeeded (run 46892870604).
+- Wed. Dec. 2 (6:46 a.m. PT): weekday pause begun. No agents running; nothing uncommitted. Resume at 5 p.m. from the list above.
+- Wed. Dec. 2 (5:05 p.m. PT): pause over; resuming from the list.
+- Wed. Dec. 2 (5:10 p.m. PT): resumed: FRUS May list 5 audit (resumed agent), May readers 6–8, the Center's July 1960 reader.
+- Dec. 2, 5:30 p.m.: FRUS May 1960 lists 5 and 4 audited and merged (56 and 31 flags settled; 0 conflicts; check 0 errors). Next: the follows op u2-11 after u2-7; audits of list 7 and waiting items 3.
+- Dec. 2, about 6 p.m.: follows u2-11 after u2-7 merged. Running: Opus audits of FRUS May lists 6 and 7, waiting items 3, the Center's July 1960; Sonnet reader of May list 8; Sonnet readers of FRUS June 1960 lists 1–6 (survey re-run: June has 152 a/b documents; lists of 22–26). Next: audit list 8 when its reader reports; merge May 6–8 in order (6's follows needs 7 merged first); the Center's August after July's audit.
+- Dec. 2, about 8 p.m.: merged the Center's July 1960, FRUS May list 7, waiting items 3. Ruling 128 (what the Center's reports tell) and a Sonnet reader of the left-out items, Jan.–July (`notes/briefs/cc-wenjian-leftouts-1960-01-07.md`). Running: Opus audits of May list 6 and 8, June lists 1, 3, 4, 5, 6; Sonnet readers of June list 2, the Center's August, the left-out items. Merge order: May 6 and 8 (list 8's links to 7 now possible), then June in order; June 4's 448th NSC item goes to list 5's parent. Sprague tag `sprague-mansfield-d` (from May list 7) has no name entry. Waiting list: X pt. 1 doc. 153, the 446th NSC items, VI doc. 509.
+- Dec. 2, about 10 p.m.: FRUS May 1960 lists 6 and 8 audited and merged; May is complete. The list 6 audit read Hansard of May 20, 1960 first, against the rule; its six Hansard ops were held out (`notes/frus-reading/held-hansard-1960-05-20.yaml`), their claims released, and Hansard put on the waiting list.

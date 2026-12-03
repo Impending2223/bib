@@ -1681,3 +1681,9 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 1, 2026, about 10:40 p.m. PT.** "I wasn't thinking of the famine records, actually. I had a vague recollection of an early (internal-circulation?) (pre-1989?) compilation of agricultural (policy?) documents?"
 
 **Dec. 1, 2026, about 10:30 p.m. PT.** "Yes, I did mean the Central Committee's own documents. Should we bring any of the archive forward into our queue? Is the fifth volume of the wansui valuable? It sounds like it might be, right?"
+
+**Dec. 2, 2026, evening:** "Claude, I see one of the agents reported "Conditions and averages without an act of their own are not entered." What happened there?"
+
+**Dec. 2, 2026, late evening:** "One of the agents dropped something because it was "a condition"? Is that in our rules?"
+
+**Dec. 2, 2026, late evening:** "Why are the agents ignoring R0? Is it still going in at the top of every brief?"
