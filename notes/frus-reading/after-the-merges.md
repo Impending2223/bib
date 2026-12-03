@@ -58,3 +58,6 @@
 - CC Jan. 1961 (audit): drop the register row `niu-peizong` (a misreading of Niu Peicong, `niu-peicong` appended) after the build, if nothing tags it. The tree line `cal.1961-01-03.china-leadership-9` still holds Wu Zhipu's call and the Central-South Bureau's comment, both now separate entries in the patch: trim the tree line after the merge.
 - Dec. list 6 (audit): merge after 11-1 and 12-5 (ops on their entries). Revised December order: 12-1, 12-2, 12-3, 12-4, 12-5, 12-6, 12-7, 12-8.
 - Dec. list 6's audit flags in patch 12-5 (audited already): `cal.1960-12-19.defense-2` may repeat the tree's `cal.1960-09-15.defense-2` (read both; combine if one act); `cal.1960-12-17.laos-3` folds in a transmittal (R8a): trim after the merge.
+- Dec. list 4 (audit): merge 12-4 before 12-3 (12-3 puts primaries on 12-4's `cal.1960-12-13.trade` and `cal.1960-12-14.trade-2`). Revised December order: 12-1, 12-2, 12-4, 12-3, 12-5, 12-6, 12-7, 12-8.
+- After 11-8 and 12-4 merge: `./bib combine cal.1960-12-10.yugoslavia cal.1960-12-09.yugoslavia` (the Basel meeting). After 12-3 and 12-4: read `cal.1960-12-09.africa-3` (12-3) and `cal.1960-12-09.africa-7` (12-4, the Eisenhower–Herter call of 6:15 p.m.); combine into 12-4's if one call.
+- Dec. list 4 (audit): the Hammarskjöld–Wadsworth–Ormsby-Gore meeting moved to Dec. 13 (ids `cal.1960-12-13.congo-8` to `-12`).
