@@ -1721,3 +1721,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, during the weekday pause:** "Claude, just to check: Do *none* of the 57% of the notes that cite a work we've read cite works we *haven't* read? Is your \"about 42%\" the lower bound or the upper?"
 
 **Dec. 3, 2026, during the weekday pause:** "Do the official nianpu have citations to works?"
+
+**Dec. 3, 2026, during the weekday pause:** "Did Mao and those working towards the Chairman never take the opportunity to \"mess\" with the Central Archive? It never occurred to them to put together some Veritable Records and pulp the rest?"
