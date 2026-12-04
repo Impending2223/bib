@@ -1707,3 +1707,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, during the weekday pause:** "Do we have any kind of coverage of how the Chinese press and statistical agencies were managed in our period? (And how they \"went off the rails,\" at least from a, you know, \"reality-based\" perspective?)"
 
 **Dec. 3, 2026, during the weekday pause:** "Is that the sum total of the relevant Chinese-language materials?"
+
+**Dec. 3, 2026, during the weekday pause:** "Is there a \"Renmin ribao[] history\"? I found the RMRB memoir collection and a history of Xinhua to 1949, but without the CJK or pinyin of the title of an RMRB official history, I'm not turning up much, and I wouldn't expect to turn up much with bare English keywords. (I don't have any Chinese, so it's hard to riff on your suggestions.)"
