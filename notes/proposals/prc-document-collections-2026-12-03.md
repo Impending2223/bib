@@ -33,7 +33,7 @@ The Center's documents (*Zhonggong Zhongyang wenjian xuanji*, vols. 33–50); th
 
 ## The leaders' works
 
-7. *Deng Xiaoping wenji, 1949–1974* 邓小平文集 (2014, three volumes). Deng ran the Secretariat in our span; this prints his speeches and reports. With his chronology for 1904–74 (2009, wanted since Nov. 18), the best source for the Secretariat's meetings you asked about today.
+7. *Deng Xiaoping wenji, 1949–1974* 邓小平文集 (2014, three volumes). Deng ran the Secretariat in our span; this prints his speeches and reports. His chronology for 1904–74 (2009) is on the Drive and was read on Nov. 19. (Corrected: the three volumes of the *wenji* came to the Drive on Dec. 3.) With the chronology, the best source for the Secretariat's meetings you asked about today.
 8. *Mao Zedong wenji* 毛泽东文集, vols. 7–8 (1999), the public edition of texts the *wengao* prints in part; and *Jianguo yilai Mao Zedong junshi wengao* 建国以来毛泽东军事文稿 (the military manuscripts). Check: the military set's volumes and year.
 9. The selected works of Peng Zhen, Li Fuchun, Li Xiannian, Tan Zhenlin, Bo Yibo and others in the planning and economic posts. Check: which exist and their years.
 

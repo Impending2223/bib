@@ -1713,3 +1713,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, during the weekday pause:** "How far does \"青春岁月\" take us?"
 
 **Dec. 3, 2026, during the weekday pause:** "Are you sure about downgrading the other nianpu volumes? That \"for earlier years they mostly compile books we have read or will read\"? What books?"
+
+**Dec. 3, 2026, during the weekday pause:** "We don't have the Deng nianpu?"

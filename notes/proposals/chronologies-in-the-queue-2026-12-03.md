@@ -26,3 +26,7 @@ This is taken as a default (ruling 133) and the queue is set to it. To change it
 ## Corrected, the same evening
 
 The owner asked what books I meant by "mostly compile books we have read or will read". I had not opened the chronologies. A count of the cites in Kang Sheng's chronology for 1960–65 shows most come from books we have read (the Peng Zhen chronology, Yang Shangkun's diary, the Mao chronology, *Renmin ribao*), but the third most cited is the *Deng Xiaoping nianpu*, which we do not have. So Kang's chronology brings in matter we have no other way to read now, and it moves up, beside Wang Jiaxiang's (ruling 133, amended). The other two were not counted: the Jiang Qing chronology's years could not be found by the script, and the Chen Boda chronology is a scan. The Deng chronology itself is the book to get first.
+
+## Corrected again
+
+The *Deng Xiaoping nianpu* is on the Drive and was read on Nov. 19 for 1960 to Jan. 1970. I said we lacked it; that was wrong. So all of Kang's most-cited sources for 1960–65 are read, and Kang goes back to where ruling 133 first put him (ruling 133, amended again). The Deng *wenji*, 1949–1974 (three volumes), came to the Drive today, with Zhong Yanlin's *Wenge qian de Deng Xiaoping* (2013), on Deng as Mao's deputy, 1956–66.
