@@ -1699,3 +1699,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, during the weekday pause:** "It looks like there are at least 13 volumes, taking us through December 1956, but I haven't seen anything past that. We're currently at 97% of our ceiling, so extend the pause to Monday at 5:00 p.m. Continue talking to me here about the project, though. That's 'immediate.' I've added the Zhou materials. What other document collections are available for these years of the PRC that we don't yet have on hand?"
 
 **Dec. 3, 2026, during the weekday pause:** "Claude... we have the RMRB and the Cankao xiaoxi... do we need Survey of the Mainland Press?"
+
+**Dec. 3, 2026, during the weekday pause:** "We should probably have a RMRB and a CKXX link for each day, as we do for the NYT. What are Hongqi and Xinhua banyuekan? The party theory journal and... what? Anyways. Claude, can you read and access the PDFs [here](https://www.bannedthought.net/China/Magazines/Hongqi/index.htm)? It looks like these fellows also have the [Peking Review](https://www.massline.org/PekingReview/). How useful is that, given everything else we already have?"
