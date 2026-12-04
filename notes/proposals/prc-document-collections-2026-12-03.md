@@ -11,7 +11,18 @@ The Center's documents (*Zhonggong Zhongyang wenjian xuanji*, vols. 33–50); th
 ## The economy (these bear most on the industry tables)
 
 1. *Zhonghua renmin gongheguo jingji dang'an ziliao xuanbian* 中华人民共和国经济档案资料选编, the volumes for 1958–1965 (Chinese Academy of Social Sciences and Central Archives, eds.; one volume to a subject: the plan as a whole, industry, agriculture, finance, banking, capital investment, labor, foreign trade, and others). The archives' own selection of the economic ministries' and planners' papers. For the tables, the first thing to get. Check: the years of publication and which subject volumes exist for 1958–65.
-2. The statistical compilations of the 1980s: the industrial statistics 1949–1984 (*Zhongguo gongye jingji tongji ziliao*), the agricultural statistics 1949–1983, and the fifty-year statistical compilation (*Xin Zhongguo wushi nian tongji ziliao huibian*, 1999). Series of output, prices and investment by year, which the tables need. Check: exact titles and editors.
+2. The statistical compilations of the 1980s (the owner asked, Dec. 3: "Such as?"). The State Statistical Bureau rebuilt its series after the Cultural Revolution and printed them from the early 1980s, mostly through its own press (Zhongguo tongji chubanshe). Each title, editor and year below is from memory and needs a catalogue check:
+   - *Zhongguo gongye jingji tongji ziliao, 1949–1984* 中国工业经济统计资料 (1985): industrial output by branch and by product (steel, coal, oil, power, machinery, chemicals, textiles), and the industrial labor force. The base of the industry tables.
+   - *Zhongguo maoyi wujia tongji ziliao, 1952–1983* 中国贸易物价统计资料 (1984): retail sales and prices, state purchase prices of farm goods, the price gap between industry and agriculture.
+   - *Zhongguo guding zichan touzi tongji ziliao, 1950–1985* 中国固定资产投资统计资料 (1987): capital investment by sector and year, the measure of what the plans gave to heavy industry.
+   - *Guomin shouru tongji ziliao huibian, 1949–1985* 国民收入统计资料汇编 (1987): national income, accumulation and consumption.
+   - *Zhongguo laodong gongzi tongji ziliao, 1949–1985* 中国劳动工资统计资料 (1987): employment and wages, the urban workers sent back to the land in 1961–63.
+   - *Nongye jingji ziliao, 1949–1983* 农业经济资料 (Ministry of Agriculture, 1983): grain output, state procurement and sales, by province.
+   - *Zhonghua renmin gongheguo renkou tongji ziliao huibian, 1949–1985* 中华人民共和国人口统计资料汇编 (1988): births, deaths and population by year and province (the famine's measure).
+   - *Quanguo ge sheng, zizhiqu, zhixiashi lishi tongji ziliao huibian, 1949–1989* 全国各省、自治区、直辖市历史统计资料汇编 (1990): the same series by province.
+   - *Xin Zhongguo wushi nian tongji ziliao huibian* 新中国五十年统计资料汇编 (1999): one volume that gathers most of the above.
+   And from the time itself: *Weida de shinian* 伟大的十年 (1959; in English *Ten Great Years*, 1960), the last official figures before the publication of statistics stopped. The American estimates of the time, which show what Washington believed: the Joint Economic Committee's *An Economic Profile of Mainland China* (1967), and Nai-Ruenn Chen, *Chinese Economic Statistics* (1967).
+   A caution for the tables: the 1980s figures for 1958–62 are later reconstructions; the targets and the figures the leaders saw at the time are in the documents (the Center's papers, the economic archives, the chronologies). A table should give both and say which is which.
 
 ## The state's own published record
 
