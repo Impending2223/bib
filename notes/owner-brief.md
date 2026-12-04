@@ -1717,3 +1717,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, during the weekday pause:** "We don't have the Deng nianpu?"
 
 **Dec. 3, 2026, during the weekday pause:** "Alright, Claude. You haven't run the analysis for Yu's Jiang or his Chen. You've only run it for his Kang. The RMRB should not be read first for the entire calendar span. Nor should the Hongqi. They're too long. Now, I would like you to attempt an analysis of Jiang and Chen, which \"wait . . . until their sources are counted\" (counted by whom?), but even before that, you should be able to estimate what share of the total citations in Yu's Kang belong to the \"long tail\" of 330 other titles, that \"long tail\" plus the RMRB and the Hongqi, right? What's that share?"
+
+**Dec. 3, 2026, during the weekday pause:** "Claude, just to check: Do *none* of the 57% of the notes that cite a work we've read cite works we *haven't* read? Is your \"about 42%\" the lower bound or the upper?"
