@@ -1729,3 +1729,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, during the weekday pause:** "and also, I suppose, why it publishes at the cadence of academic work written without any institutional \"goosing\" (i.e., painfully slowly). What's left to read of the Rossiia. XX vek. Dokumenty series? In hand or otherwise? Are there anything like documentary compilations or comparable authorities (nianpu, official histories, statistical compilations, wengao, wansui) for the other socialist party-states? East Germany, Poland, Yugoslavia, Czechoslovakia, Romania, Hungary? Cuba? The DRV/WPV series we've read seem to have been quite useful."
 
 **Dec. 3, 2026, during the weekday pause:** "I'd like you or your agents to do a more thorough identification and inventory of these once we have enough tokens to do the work. Put it on the queue. What happened to the Yugoslav archives? (We didn't drop a bomb on them, did we?)"
+
+**Dec. 3, 2026, during the weekday pause:** "oh, okay, so all the erstwhile fraternal constituents of the former Federal Republic have a sort of tacit collusion omertà?"
