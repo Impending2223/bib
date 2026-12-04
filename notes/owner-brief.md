@@ -1705,3 +1705,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, during the weekday pause:** "\"... and the statistical collections of the 1980s\"? Such as?"
 
 **Dec. 3, 2026, during the weekday pause:** "Do we have any kind of coverage of how the Chinese press and statistical agencies were managed in our period? (And how they \"went off the rails,\" at least from a, you know, \"reality-based\" perspective?)"
+
+**Dec. 3, 2026, during the weekday pause:** "Is that the sum total of the relevant Chinese-language materials?"
