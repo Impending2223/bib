@@ -1691,3 +1691,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, evening:** "Claude, I like your take on name tags better. Can't we just give everyone with a name tag a name entry?"
 
 **Dec. 3, 2026, during the weekday pause:** "Immediate. Do we have the 建国以来刘少奇文稿? Should we?"
+
+**Dec. 3, 2026, during the weekday pause:** "Claude, I'm adding the 刘少奇文稿 to the shared folder, but my Google sleuthing suggests you're hallucinating on the scope of the 2018 edition of the nianpu" (quoting: the 1996 edition, 2 vols., 1898–1945 and 1946–1969; the 2018 expanded edition, 2 vols., 1898–1949).
