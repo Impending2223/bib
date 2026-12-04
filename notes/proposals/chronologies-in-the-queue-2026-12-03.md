@@ -30,3 +30,11 @@ The owner asked what books I meant by "mostly compile books we have read or will
 ## Corrected again
 
 The *Deng Xiaoping nianpu* is on the Drive and was read on Nov. 19 for 1960 to Jan. 1970. I said we lacked it; that was wrong. So all of Kang's most-cited sources for 1960–65 are read, and Kang goes back to where ruling 133 first put him (ruling 133, amended again). The Deng *wenji*, 1949–1974 (three volumes), came to the Drive today, with Zhong Yanlin's *Wenge qian de Deng Xiaoping* (2013), on Deng as Mao's deputy, 1956–66.
+
+## The count of Kang Sheng's sources, 1960–65 (Dec. 3, evening)
+
+The source notes of Yu Ruxin's *Kang Sheng nianpu*, pp. 311–420 (1960–65), from its text layer. A note can name more than one work; each note is put in one class, the first that fits: a work read, a work on hand but not read, *Renmin ribao*, *Hongqi*, any other work.
+- 562 numbered notes in those pages. About 60 of them are notes that identify a person (his post), not a source; they are left out.
+- Of the about 501 source notes: 285 (57%) cite a work we have read (above all the Peng Zhen chronology, Yang Shangkun's diary, the Deng and Mao chronologies); 156 (31%) cite only "Xinhua report" (新华社讯), the agency's dispatch as printed in the papers; 16 (3%) cite *Renmin ribao*; none cites *Hongqi* (its 22 mentions are in the text, not the notes); 8 (2%) cite a work on hand but not read (the Liu Shaoqi manuscripts); 36 (7%) cite other works, the long tail (Wang Zilin's essays on old books, Zhou Ruchang, Fu Shan, *Wenwu*, Russian archive selections, *Wenge qian de Kang Sheng*, and others, mostly one cite each).
+- So the long tail is about 7%; with *Renmin ribao* about 10%; with the Xinhua dispatches, which are the press too, about 42%.
+- What follows: for 1960–65 Kang's chronology is about two-fifths press. Since *Renmin ribao* is not to be read whole (ruling 134), Yu's chronology is one way to find the days on which the press reported Kang. Jiang Qing's and Chen Boda's are being counted the same way (OCR of their pages, running now).

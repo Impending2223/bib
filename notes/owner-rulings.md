@@ -1206,3 +1206,8 @@ The owner asked: "Are you sure about downgrading the other nianpu volumes? That 
 The owner: "We don't have the Deng nianpu?" We do. The *Deng Xiaoping nianpu, 1904–1974*, vol. 3 (2009), has been on the Drive since Nov. 18 and was read for 1960 to Jan. 1970 on Nov. 19 (`notes/book-checks/deng-xiaoping-nianpu-1904.md`; card `w.deng-xiaoping-nianpu-1904`, about 4,700 cites in the lists). I said otherwise twice today, from a hand-off line of Nov. 18 written before the book came and from a search under the wrong card id. So every one of the top sources of Kang Sheng's chronology for 1960–65 (Peng Zhen, Yang Shangkun, Deng, Mao, *Renmin ribao*) is read, and the ground for moving Kang up is gone.
 - Default taken: the order of ruling 133 as first set: the Liu Shaoqi manuscripts; Wang Jiaxiang; then Yu Ruxin's three, after the official chronologies. A reader of Yu's books looks first for the long tail (some 330 other titles in Kang's 1960–65 pages alone) and for Kang's own work, which the official books leave out.
 - To overrule: say which to move.
+
+## 134. *Renmin ribao* and *Hongqi* are not read first for the whole span (Dec. 3, 2026; the owner's words)
+
+The owner: "The RMRB should not be read first for the entire calendar span. Nor should the Hongqi. They're too long."
+- Where it applies: the reading order (ruling 117 put *Renmin ribao* after FRUS and *Cankao xiaoxi*). Neither paper is read whole, day by day, for the span before the other Chinese sources. How they are read instead (by the days other sources name; by the editorials; by the chronologies' press notes) is to be proposed.
