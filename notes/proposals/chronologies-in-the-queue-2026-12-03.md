@@ -22,3 +22,7 @@ The owner put the FRUS, the Chinese Center's documents and the Chinese press fir
 Every one of them is read whole when its turn comes. The order changes only when, not whether.
 
 This is taken as a default (ruling 133) and the queue is set to it. To change it, say which to move.
+
+## Corrected, the same evening
+
+The owner asked what books I meant by "mostly compile books we have read or will read". I had not opened the chronologies. A count of the cites in Kang Sheng's chronology for 1960–65 shows most come from books we have read (the Peng Zhen chronology, Yang Shangkun's diary, the Mao chronology, *Renmin ribao*), but the third most cited is the *Deng Xiaoping nianpu*, which we do not have. So Kang's chronology brings in matter we have no other way to read now, and it moves up, beside Wang Jiaxiang's (ruling 133, amended). The other two were not counted: the Jiang Qing chronology's years could not be found by the script, and the Chen Boda chronology is a scan. The Deng chronology itself is the book to get first.
