@@ -1731,3 +1731,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, during the weekday pause:** "I'd like you or your agents to do a more thorough identification and inventory of these once we have enough tokens to do the work. Put it on the queue. What happened to the Yugoslav archives? (We didn't drop a bomb on them, did we?)"
 
 **Dec. 3, 2026, during the weekday pause:** "oh, okay, so all the erstwhile fraternal constituents of the former Federal Republic have a sort of tacit collusion omertà?"
+
+**Dec. 3, 2026, during the weekday pause:** "alright, but do we have any great épuration compilations from the folks west of the Curzon Line and left of the Danube? any scar literature? anything? do the Chinese care more about their history? or are there just more of them?"
