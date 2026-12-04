@@ -1695,3 +1695,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, during the weekday pause:** "Claude, I'm adding the 刘少奇文稿 to the shared folder, but my Google sleuthing suggests you're hallucinating on the scope of the 2018 edition of the nianpu" (quoting: the 1996 edition, 2 vols., 1898–1945 and 1946–1969; the 2018 expanded edition, 2 vols., 1898–1949).
 
 **Dec. 3, 2026, during the weekday pause:** "And the 周恩来文稿? Do we have that? Should we?"
+
+**Dec. 3, 2026, during the weekday pause:** "It looks like there are at least 13 volumes, taking us through December 1956, but I haven't seen anything past that. We're currently at 97% of our ceiling, so extend the pause to Monday at 5:00 p.m. Continue talking to me here about the project, though. That's 'immediate.' I've added the Zhou materials. What other document collections are available for these years of the PRC that we don't yet have on hand?"
