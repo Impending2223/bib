@@ -1689,3 +1689,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 2, 2026, late evening:** "Why are the agents ignoring R0? Is it still going in at the top of every brief?"
 
 **Dec. 3, 2026, evening:** "Claude, I like your take on name tags better. Can't we just give everyone with a name tag a name entry?"
+
+"Immediate. Do we have the 建国以来刘少奇文稿? Should we?" (Dec. 3, during the weekday pause; answered at once, by the owner's word "Immediate.")
