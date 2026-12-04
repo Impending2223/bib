@@ -1,0 +1,24 @@
+# The new chronologies and the Liu Shaoqi manuscripts: where they go in the queue
+
+The owner, Dec. 3, 2026: "I *have* added a number of nianpu, some (many? all?) unofficial, to the shared Drive folder. Should those go to the head of the queue?"
+
+## What is on the Drive
+
+Four chronologies came in on Dec. 1 and 2. The inventory of Dec. 2 recorded them and gave each a card (batch A3, the Chinese leaders' lives).
+
+- Wang Jiaxiang, 1906–1974 (Xu Zehao, Zhongyang wenxian chubanshe, 2001). This is the Party's own press, so it is an official chronology, like those of Zhou, Liu and Peng Zhen already read. Wang headed the International Liaison Department until 1962. His proposals of early 1962 to ease the quarrels with Moscow and Washington fall in our span.
+- Kang Sheng (Yu Ruxin, 2023), Chen Boda (Yu Ruxin, 2024) and Jiang Qing, 1914–1991 (Yu Ruxin, 2026). All three are from New Century Press in Hong Kong. They are unofficial. Yu compiles them from published chronologies, memoirs, Red Guard papers and the like, and the weight of each falls in 1966 and after.
+
+Three volumes of the Liu Shaoqi manuscripts came in today. Their file names give their spans: vol. 10, Jan. 1960 to Dec. 1961; vol. 11 (span not in the name; 1962–63 by our notes); vol. 12, Jan. 1964 to Jan. 1967.
+
+## My answer: not the head of the whole queue
+
+The owner put the FRUS, the Chinese Center's documents and the Chinese press first (Dec. 3: the industry tables wait "until after the FRUS/Chinese Center/Chinese press reading for the calendar's span"). The new books fit that order as follows.
+
+1. The Liu Shaoqi manuscripts go to the head of the Chinese reading, right after the Center's documents for April 1961, the month now being read. They are the Center's own record: Liu's speeches, letters and comments, each dated. They run a month at a time, like the Center's documents, Sonnet first and then Opus.
+2. Wang Jiaxiang's chronology goes next. It is official, and short for our years.
+3. Yu Ruxin's three chronologies come after the official chronologies of our span are in. Most of what they give for 1960 to 1965 comes from books we have read or will read. A reader can only tell what is new in them once the official record is in the calendar. Their value is mainly in 1966 and after, and in Kang Sheng's security work, which the official books leave out. Each claim is cited to Yu with the source Yu names, so the reader can see where it came from.
+
+Every one of them is read whole when its turn comes. The order changes only when, not whether.
+
+This is taken as a default (ruling 133) and the queue is set to it. To change it, say which to move.

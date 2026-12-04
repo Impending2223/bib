@@ -1187,3 +1187,10 @@ The question (the audit of FRUS patch 10-7): the Board's review of U.S. policy t
 - Default taken: the seven entries go on `transition-and-staff-nsc`, the thread that holds the Board's and the Council's other business, as the reader put them. No new thread is made.
 - Where it applies: those seven entries, and any later entry on an Operations Coordinating Board country review whose country has no thread.
 - To overrule: name a thread (one for Australia and New Zealand, or one for the Board's policy reviews), and the entries are moved by `./bib` with their ids kept.
+
+## 133. The new chronologies and the Liu Shaoqi manuscripts in the queue (Dec. 3, 2026; a default)
+
+The question (the owner, Dec. 3, 2026: "I *have* added a number of nianpu, some (many? all?) unofficial, to the shared Drive folder. Should those go to the head of the queue?").
+- Default taken: not the head of the whole queue. The *Jianguo yilai Liu Shaoqi wengao*, vols. 10 to 12, go to the head of the Chinese reading, right after the Center's documents for April 1961, read a month at a time. Wang Jiaxiang's chronology (2001, official) follows. Yu Ruxin's chronologies of Kang Sheng, Chen Boda and Jiang Qing (unofficial, Hong Kong) come after the official chronologies of the span; each claim from them is cited to Yu with the source he names. Each is read whole.
+- Where it applies: the Chinese reading order; `notes/proposals/chronologies-in-the-queue-2026-12-03.md`.
+- To overrule: say which to move.
