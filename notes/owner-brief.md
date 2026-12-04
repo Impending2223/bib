@@ -1723,3 +1723,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, during the weekday pause:** "Do the official nianpu have citations to works?"
 
 **Dec. 3, 2026, during the weekday pause:** "Did Mao and those working towards the Chairman never take the opportunity to \"mess\" with the Central Archive? It never occurred to them to put together some Veritable Records and pulp the rest?"
+
+**Dec. 3, 2026, during the weekday pause:** "Are there no postcommunist Communists compiling Khrushchev, Kosygin, or Brezhnev nianpu? Scraping tougher and circulating samizdat wengao or wansui? I suppose that's not the shape of Russian ostalgie? The Secret Speech must have had a sort of \"chilling effect\" here. Perhaps too the want of anything much like the Continuous Revolution or the Mass Line in post-Stalinist Union and Bloc?"
