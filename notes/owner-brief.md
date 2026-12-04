@@ -1697,3 +1697,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, during the weekday pause:** "And the 周恩来文稿? Do we have that? Should we?"
 
 **Dec. 3, 2026, during the weekday pause:** "It looks like there are at least 13 volumes, taking us through December 1956, but I haven't seen anything past that. We're currently at 97% of our ceiling, so extend the pause to Monday at 5:00 p.m. Continue talking to me here about the project, though. That's 'immediate.' I've added the Zhou materials. What other document collections are available for these years of the PRC that we don't yet have on hand?"
+
+**Dec. 3, 2026, during the weekday pause:** "Claude... we have the RMRB and the Cankao xiaoxi... do we need Survey of the Mainland Press?"

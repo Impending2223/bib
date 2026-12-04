@@ -30,10 +30,10 @@ The Center's documents (*Zhonggong Zhongyang wenjian xuanji*, vols. 33–50); th
 
 10. *Zhongguo gongchandang zuzhishi ziliao* 中国共产党组织史资料 (the Party's organization history, 2000, many volumes): every post in the Party, state and army, with the dates of holding it. For the name entries what the FRUS persons lists are for the Americans.
 
-## The press and the American translations of it
+## The press
 
-11. *Renmin ribao* 人民日报 (the full-text database), *Hongqi* 红旗, and *Xinhua banyuekan* 新华半月刊, and in English *Peking Review*.
-12. The U.S. Consulate General in Hong Kong's translations: *Survey of China Mainland Press*, *Extracts from China Mainland Magazines*, *Current Background*; and the Joint Publications Research Service and FBIS translations. The record the Americans read at the time, and so the "trace" in their own papers.
+11. Corrected (the owner, Dec. 3): *Renmin ribao* and *Cankao xiaoxi* are on hand and in the reading order (ruling 117: FRUS, then *Cankao xiaoxi*, then *Renmin ribao*). I listed them wrongly as missing. *Hongqi* and *Xinhua banyuekan*: check whether they are on the Drive.
+12. The U.S. Consulate General in Hong Kong's translations (*Survey of China Mainland Press*, *Extracts from China Mainland Magazines*, *Current Background*) and the JPRS and FBIS translations: not needed for what the Chinese papers say, since we read the papers themselves. They are worth having only for two things: the provincial papers and magazines we do not hold, and a cite where an American paper of the time names one of them. Low in the queue.
 
 ## The Cultural Revolution's own papers
 
@@ -41,4 +41,4 @@ The Center's documents (*Zhonggong Zhongyang wenjian xuanji*, vols. 33–50); th
 
 ## What I would get first
 
-For the calendar as it is read now (1960–61): Deng's works (7), the treaty series (5) and the organization history (10). For the industry tables, when their turn comes: the economic archives (1) and the statistical compilations (2). For the press reading: the Hong Kong translations (12), which are in English and widely held in libraries.
+For the calendar as it is read now (1960–61): Deng's works (7), the treaty series (5) and the organization history (10). For the industry tables, when their turn comes: the economic archives (1) and the statistical compilations (2). For the press: nothing more is needed now; the papers themselves are on hand.
