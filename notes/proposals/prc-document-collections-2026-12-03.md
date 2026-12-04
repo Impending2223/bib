@@ -53,3 +53,7 @@ The Center's documents (*Zhonggong Zhongyang wenjian xuanji*, vols. 33–50); th
 ## What I would get first
 
 For the calendar as it is read now (1960–61): Deng's works (7), the treaty series (5) and the organization history (10). For the industry tables, when their turn comes: the economic archives (1) and the statistical compilations (2). For the press: nothing more is needed now; the papers themselves are on hand.
+
+## How the press and the statistical service were run (the owner, Dec. 3: "Do we have any kind of coverage of how the Chinese press and statistical agencies were managed in our period?")
+
+On the Drive: Wu Lengxi's *Yi Mao Zhuxi* (1995) and *Shinian lunzhan* (Wu headed Xinhua and edited *Renmin ribao* through our span; the first book is his account of Mao's instructions to the press, the Leap's reporting among them); Yang Jisheng's *Mubei* (the false reports of the Leap and the famine, and how the figures were made). Carded but not on the Drive: Choh-Ming Li, *The Statistical System of Communist China* (1962), the study of how the statistical service was handed to the Party committees in 1958 and its figures lost; Timothy Cheek on Deng Tuo, *Renmin ribao*'s editor until 1958 (1986 and 1997). Not carded, from memory, to check: Xue Muqiao's memoir (he headed the Statistical Bureau to 1958); Frederick T. C. Yu, *Mass Persuasion in Communist China* (1964); Alan P. L. Liu, *Communications and National Integration in Communist China* (1971). Wanted first: Choh-Ming Li.

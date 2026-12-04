@@ -1703,3 +1703,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, during the weekday pause:** "We should probably have a RMRB and a CKXX link for each day, as we do for the NYT. What are Hongqi and Xinhua banyuekan? The party theory journal and... what? Anyways. Claude, can you read and access the PDFs [here](https://www.bannedthought.net/China/Magazines/Hongqi/index.htm)? It looks like these fellows also have the [Peking Review](https://www.massline.org/PekingReview/). How useful is that, given everything else we already have?"
 
 **Dec. 3, 2026, during the weekday pause:** "\"... and the statistical collections of the 1980s\"? Such as?"
+
+**Dec. 3, 2026, during the weekday pause:** "Do we have any kind of coverage of how the Chinese press and statistical agencies were managed in our period? (And how they \"went off the rails,\" at least from a, you know, \"reality-based\" perspective?)"
