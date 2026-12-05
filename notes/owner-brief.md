@@ -1737,3 +1737,7 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 3, 2026, during the weekday pause:** "What's the deal with the Finns? They ever have to \"own up\" to anything?"
 
 **Dec. 3, 2026, during the weekday pause:** "The Soviets didn't take much in the peace, did they? A few islands in the Gulf and a bunch of Karelia?  What gives? They didn't have any Lublin Finns on hand?"
+
+**Dec. 5, 2026, during the weekday pause:** "What are the most cited works we have yet to procure?"
+
+**Dec. 5, 2026, during the weekday pause:** "Could you give me the full list in CSV? And could you make refreshing the list part of each build run? (Put that in the queue.)"
