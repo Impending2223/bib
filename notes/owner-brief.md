@@ -1777,3 +1777,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 6, 2026, during the weekday pause:** "Claude... we've already gone over Keesing's... I had trouble finding more than one volume, and after reading that volume? Not a fan."
 
 **Dec. 6, 2026, during the weekday pause:** "Is there anything like CQ Weekly or your other volumes for the, you know, First World? Or the Third? Or any of their members? France, West Germany, Italy, Japan?"
+
+**Dec. 6, 2026, during the weekday pause:** "FBIS has a few runs of individual volumes that can be sourced via HathiTrust and Google Books. But I think you're run into trouble with a number of your parliamentary, cabinet, and Japanese sources? You should search up your notes on those and edit whatever matter you first grepped for to include a (not-human-readable) pointer and warning for yourself. Do that for the Keesing's too."
