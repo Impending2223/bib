@@ -1759,3 +1759,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 6, 2026, during the weekday pause:** "hold up. I don't want to have to click 80,000 entries. multiple times! is that what you're asking me to do?"
 
 **Dec. 6, 2026, during the weekday pause:** "don't give me "mark all as read" or "mark this page read" buttons. do give me unread items counts somewhere. (everywhere? we might reasonably put them with every heading, year, month, day, intercalary day, including those on Names, Places, and Threads pages. right?)"
+
+**Dec. 6, 2026, during the weekday pause:** "Do you know what our repository author meant by "尽管杨继绳先生作为自由派，并且是水准比较低的自由派，"? Particularly "并且是水准比较低的自由派". (What's the opposite? Is there a 高的自由派?)"
