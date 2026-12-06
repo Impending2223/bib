@@ -1757,3 +1757,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 6, 2026, during the weekday pause:** "Here's another possibly-big task for the queue: Could we have a "read" flag on the entries, keyed to the version, pushed and updated somewhere in the browser's user storage? How hard would that be? What's the best/standard practice here? (Remember your instructions about not reinventing the wheel or "rolling your own" versions of standard code.)"
 
 **Dec. 6, 2026, during the weekday pause:** "hold up. I don't want to have to click 80,000 entries. multiple times! is that what you're asking me to do?"
+
+**Dec. 6, 2026, during the weekday pause:** "don't give me "mark all as read" or "mark this page read" buttons. do give me unread items counts somewhere. (everywhere? we might reasonably put them with every heading, year, month, day, intercalary day, including those on Names, Places, and Threads pages. right?)"
