@@ -1765,3 +1765,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 6, 2026, during the weekday pause:** "Is there one axis in China's political-discursive community or two? (That is, do the "hawks" and "doves" sort naturally on the right-left axis, or not?)"
 
 **Dec. 6, 2026, during the weekday pause:** "So the ROC axis is orthogonal to the PRC axis? The KMT is "right" on markets and foreign relations and "left" on authority and values, while the DPP is "left" on markets and foreign relations (from a Formosan standpoint) and "right" on authority and values? That must confuse the Mainlanders."
+
+**Dec. 6, 2026, during the weekday pause:** "Right, that's what I meant by "right" and "left" on foreign relations from a Formosan perspective. The identitarian framing you're putting first seems downstream of the geopolitics to me."
