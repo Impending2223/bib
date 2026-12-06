@@ -17,14 +17,15 @@ The site already does a small version of this: the visibility panel keeps its ch
 
 Each entry already has a version, the `rev` that `./bib show` prints: a hash of the whole entry. It changes when anything in the entry changes, a hidden tag included. For a reader that is too much: an entry would show as changed when nothing they can see has changed. So the build would print, on each entry, a short hash of what the page shows for it (its date, its line and its note as rendered). A changed word, a new cite or a new "Check" clears the mark; a changed hidden tag does not.
 
-## What the reader would see
+## What the reader would see (corrected: no clicking each entry)
 
-- A small "read" box on each entry. Ticked, the entry is marked read at the version shown.
-- An entry that has changed since it was marked shows "changed since read".
-- On the page, a count: read, unread, changed. A choice to hide the read entries, and to mark a whole day read.
-- An entry marked read is not hidden unless the reader asks.
+The owner, Dec. 6: "hold up. I don't want to have to click 80,000 entries. multiple times! is that what you're asking me to do?" No. The first draft put a box on each entry and left it there; that was wrong. Feed readers solved this long ago, and the design takes their way:
+- **Marked by reading.** An entry is marked read when it has been on the screen long enough to read, or scrolled past (Feedly's and Inoreader's "mark as read on scroll"). The browser's standard tool for knowing what is on screen is IntersectionObserver; no library needed. Nothing to click.
+- **Marked in bulk.** "Mark everything read as it stands now" (once, to start: everything on the site today becomes read, and from then on only what is new or changed shows); "mark this page read"; "mark everything above this point read".
+- **What shows.** New entries and entries changed since read are marked on the page; a count of each at the top of the page and in its contents; a choice to show only those. The read ones are not hidden unless asked.
+- **By hand only for exceptions.** An entry can be marked unread again, for coming back to it.
 
-All of this in the site's existing style: the visibility panel's controls and type, no new look. The departures, each with its reason, are listed when the work is shown.
+All in the site's existing style: the visibility panel's controls and type, no new look. The departures, each with its reason, are listed when the work is shown.
 
 ## Other devices
 
