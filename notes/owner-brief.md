@@ -1749,3 +1749,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 6, 2026, during the weekday pause:** "Is there a reason to freely cite the compilations of Maoist enthusiasts of 1969 and treat the compilations of Maoist enthusiasts of 2012 as nullities?"
 
 **Dec. 6, 2026, during the weekday pause** (sending the README of a Cultural Revolution book list): "What in this collection is useful to us? What would be most useful to us?"
+
+**Dec. 6, 2026, during the weekday pause:** "We don't like the local memoirs? Or the Lin Biao books? We're stuck in Zhongnanhai for the span? And here I thought we would be learning from practice. From the masses, to the masses?"

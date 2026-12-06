@@ -18,7 +18,7 @@ The Chinese University of Hong Kong history, the volumes for our span:
 
 Both are the kind of work that has served us best: dated, documented, from the Party's own papers. I would read vol. 4 now, beside the Center's documents for 1960–61, and vol. 5 when the reading reaches 1962. Taken as a default (ruling 135).
 
-## Worth getting, for our span
+## To get first, for the years read soonest
 
 - Guo Dehong, *Siqing yundong shilu* (the Socialist Education Movement, 1963–66): the fullest account of a campaign the calendar must follow; not carded.
 - Ma Shexiang, *Qianzou* (Mao's return to Jinggangshan, May 1965), with interviews: not carded.
@@ -27,9 +27,13 @@ Both are the kind of work that has served us best: dated, documented, from the P
 - Charles Bettelheim, *Cultural Revolution and Industrial Organization in China* (1974): for the industry threads; not carded.
 - Song Yongyi, ed., the Guangxi archives (36 volumes, in the third edition of his database): the Guangxi killings of 1967–68; check whether our copy of the database is that edition.
 
-## Of less use to us
+## Corrected: every book on the list is read, whole, in its turn
 
-The local memoirs (Wuhan, Chongqing, Hunan and the rest), the studies of Red Guard thought, film, poetry and the arts, and most of the Lin Biao books: read when an entry needs them, not whole. Guo Jianbo's web treatise is theory, not record.
+The owner, Dec. 6: "We don't like the local memoirs? Or the Lin Biao books? We're stuck in Zhongnanhai for the span? And here I thought we would be learning from practice. From the masses, to the masses?" I had put the local histories and memoirs, the studies and the Lin Biao books under "of less use", to be read only where an entry needs them. That was a narrowing the brief does not allow (R0). The calendar takes the parties, movements, factions and militias, in power or out of it, and their acts, each dated; the mass organizations of 1966–68 are that. What the local books record is the calendar's matter: the Red Guard and rebel organizations, their alliances and splits, the seizures of power, the armed battles, the army's interventions, the killings (Daoxian, Guangxi, Inner Mongolia), the revolutionary committees, the sent-down youth, the return to the cities. And the Lin Biao books treat the events of 1970–71 inside the span: Lushan, the southern tour, Sept. 13, the purge after it.
+
+So: every book on the list is to be got and read whole, in its turn. The order changes when, not whether (ruling 133). The turn of each is set by its years: the books on 1966 and after come when the reading reaches 1966, a province's books with that province's events, the Lin Biao books at 1970–71. What falls before 1966 in any of them (the Socialist Education Movement in a county, the famine in a commune) is read with those years.
+
+The list's books not on the Drive are to be got, all of them, the local histories and memoirs first among the studies, since they are the only record of most of what they treat. Su Shen's own judgments of the books (Maoist, by their account) are not ours: a book is described, not graded (R40).
 
 ## The second archive
 
