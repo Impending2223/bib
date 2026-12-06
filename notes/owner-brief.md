@@ -1751,3 +1751,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 6, 2026, during the weekday pause** (sending the README of a Cultural Revolution book list): "What in this collection is useful to us? What would be most useful to us?"
 
 **Dec. 6, 2026, during the weekday pause:** "We don't like the local memoirs? Or the Lin Biao books? We're stuck in Zhongnanhai for the span? And here I thought we would be learning from practice. From the masses, to the masses?"
+
+**Dec. 6, 2026, during the weekday pause:** "why do you keep doing that lol" / "it's the best part of Yang Jisheng and Dikötter!"
