@@ -1763,3 +1763,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 6, 2026, during the weekday pause:** "Do you know what our repository author meant by "尽管杨继绳先生作为自由派，并且是水准比较低的自由派，"? Particularly "并且是水准比较低的自由派". (What's the opposite? Is there a 高的自由派?)"
 
 **Dec. 6, 2026, during the weekday pause:** "Is there one axis in China's political-discursive community or two? (That is, do the "hawks" and "doves" sort naturally on the right-left axis, or not?)"
+
+**Dec. 6, 2026, during the weekday pause:** "So the ROC axis is orthogonal to the PRC axis? The KMT is "right" on markets and foreign relations and "left" on authority and values, while the DPP is "left" on markets and foreign relations (from a Formosan standpoint) and "right" on authority and values? That must confuse the Mainlanders."
