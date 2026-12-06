@@ -1211,3 +1211,5 @@ The owner: "We don't have the Deng nianpu?" We do. The *Deng Xiaoping nianpu, 19
 
 The owner: "The RMRB should not be read first for the entire calendar span. Nor should the Hongqi. They're too long."
 - Where it applies: the reading order (ruling 117 put *Renmin ribao* after FRUS and *Cankao xiaoxi*). Neither paper is read whole, day by day, for the span before the other Chinese sources. How they are read instead (by the days other sources name; by the editorials; by the chronologies' press notes) is to be proposed.
+
+**135. The Chinese University of Hong Kong history, vols. 4 and 5** (Dec. 6, 2026). The question: when to read Lin Yunhui's vol. 4 (1958–61) and Qian Xiangli's vol. 5 (1962–65), both on the Drive since Nov. 26 and unread. The default taken: vol. 4 now, beside the Center's documents for 1960–61, after the CC Apr. 1961 reading; vol. 5 when the reading reaches 1962. Sonnet first, an Opus audit. Where it applies: the Chinese reading order (ruling 133). Source: `notes/proposals/cultural-revolution-booklist.md`.
