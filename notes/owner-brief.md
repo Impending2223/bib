@@ -1775,3 +1775,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 6, 2026, during the weekday pause:** "Claude, I've been paging though issues of The Economist from 1962 and 1968 and it seems like... the authors don't really know all that much? It's very smooth, very good-looking, very confident, but... not particularly "information-rich"?"
 
 **Dec. 6, 2026, during the weekday pause:** "Claude... we've already gone over Keesing's... I had trouble finding more than one volume, and after reading that volume? Not a fan."
+
+**Dec. 6, 2026, during the weekday pause:** "Is there anything like CQ Weekly or your other volumes for the, you know, First World? Or the Third? Or any of their members? France, West Germany, Italy, Japan?"
