@@ -1773,3 +1773,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 6, 2026, during the weekday pause:** "I think you're hallucinating/wishcasting a bit re Chinese "liberals." "In the PRC the contested question is the domestic order itself: one-party rule, how far markets go, whether rights are real. Liberals want the American tie largely because they want something like the American model at home." What year is it? Is it 1987?"
 
 **Dec. 6, 2026, during the weekday pause:** "Claude, I've been paging though issues of The Economist from 1962 and 1968 and it seems like... the authors don't really know all that much? It's very smooth, very good-looking, very confident, but... not particularly "information-rich"?"
+
+**Dec. 6, 2026, during the weekday pause:** "Claude... we've already gone over Keesing's... I had trouble finding more than one volume, and after reading that volume? Not a fan."
