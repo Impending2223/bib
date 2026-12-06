@@ -1745,3 +1745,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 6, 2026, during the weekday pause:** "You probably shouldn't write the date into the filename, right? Given the commit system, the monotonic ratchets of books read and books cited, and the virtues of an uncluttered file tree?"
 
 **Dec. 6, 2026, during the weekday pause:** "Claude, I've just added three volumes of 无产阶级文化大革命资料汇编 of recent date and unclear provenance to the shared Drive. What am I looking at?"
+
+**Dec. 6, 2026, during the weekday pause:** "Is there a reason to freely cite the compilations of Maoist enthusiasts of 1969 and treat the compilations of Maoist enthusiasts of 2012 as nullities?"
