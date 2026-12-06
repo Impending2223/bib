@@ -1,5 +1,7 @@
 # The most-cited works we do not yet have
 
+One file, kept current: git holds the earlier versions. Made Dec. 5, 2026.
+
 The owner, Dec. 5, 2026: "What are the most cited works we have yet to procure?"
 
 ## How the list was made
@@ -77,4 +79,4 @@ Three cautions. A work can be on hand under another card, and so show here wrong
 4. For the Cultural Revolution, when the reading reaches 1966: Wang Li's account (*Chinese Law and Government*, 1994), Kau's *The Lin Piao Affair*, and Barnouin and Yu's two books. These four carry 135 "To check" cites between them.
 5. For 1962: the three articles on the 7,000 Cadres Conference (Teng Wenzao, Li Xiangqian, Zhang Tianrong), short and cited 72 times under "To check".
 
-The full list, 2,384 works, is in `most-cited-unprocured-2026-12-05.csv` beside this note, with the first and last date each is cited (the CSV reads only the `c` and `n` fields, which is why it holds 2 fewer than the count above). This is a default, not a ruling; say which to move. Nothing is fetched until the pause ends on Monday, Dec. 7, at 5 p.m.
+The full list, 2,384 works, is in `most-cited-unprocured.csv` beside this note, with the first and last date each is cited (the CSV reads only the `c` and `n` fields, which is why it holds 2 fewer than the count above). This is a default, not a ruling; say which to move. Nothing is fetched until the pause ends on Monday, Dec. 7, at 5 p.m.

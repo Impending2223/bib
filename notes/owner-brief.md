@@ -1741,3 +1741,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 5, 2026, during the weekday pause:** "What are the most cited works we have yet to procure?"
 
 **Dec. 5, 2026, during the weekday pause:** "Could you give me the full list in CSV? And could you make refreshing the list part of each build run? (Put that in the queue.)"
+
+**Dec. 6, 2026, during the weekday pause:** "You probably shouldn't write the date into the filename, right? Given the commit system, the monotonic ratchets of books read and books cited, and the virtues of an uncluttered file tree?"
