@@ -23,7 +23,7 @@ I read all 425 entries of `notes/threads/new/ind-e-ids.tsv`, each whole, line an
 
 A primary move is made only where the present thread was Finance and economy, the Leadership holding thread or a thread that does not fit (the Xilou meeting for a hearing on chemicals; the Daqing campaign thread for the oilfield's win, which keeps `china-models` as secondary). Most of these 48 were entries filed under Finance and economy for want of an industry thread: Zhu De's visits to works and mines, Peng Zhen's hearings of the ministries, the papers on the decision on industrial development.
 
-In 11 rows where the present `also:` held Finance and economy and Industry or Railways and transport fit, I took Finance and economy out and put the new thread in its place, since they are parent and child. In 2 rows (Zhou on the Tanglin and Changlin railway bridges; the State Economic Commission forum of Apr. 13, 1963) the rule forced the swap. In the others the entry's chief business was the industry or transport matter.
+Where the present `also:` held Finance and economy and Industry or Railways and transport fit, I took Finance and economy out and put the new thread in its place, since they are parent and child. The `basis` column says so on each such row.
 
 ## What the words found that is not the threads' business
 
@@ -38,7 +38,7 @@ The 283 entries left out, by kind. The count goes by the entry's present thread 
 
 ## Interpretations I took
 
-- Parent and child. I read the rule as applying to a thread and its direct parent or child. A sector under Finance and economy (two steps) is allowed beside it. 20 rows do this (for example, a Zhu De inspection filed under Finance and economy that gains Iron and steel as secondary). If the owner wants the rule to cover grandparents too, those rows lose Finance and economy or the sector.
+- Parent and child. I read the rule as applying to a thread and its direct parent or child. A sector under Finance and economy (two steps) is allowed beside it. 30 rows do this (for example, a Zhu De inspection filed under Finance and economy that gains Iron and steel as secondary). If the owner wants the rule to cover grandparents too, those rows lose Finance and economy or the sector.
 - Handicrafts go to Light industry and textiles, as its statement names them. Timber goes to Industry, as the brief says. Natural gas goes to Chemicals, where the Ministry of Chemical Industry ran it. The Fifth and Sixth Ministries of Machine Building (set up Sept. 28, 1963) went to both Defense industry and Machine building, since the entry does not say which.
 - A hearing of the Standing Committee of the National People's Congress on a ministry's work took the ministry's sector as secondary, the entry's primary thread staying with the NPC.
 - A visit by Zhu De, Zhou or Peng Zhen to a named works took that works' sector, since the entry says what the works made or did. A guest shown round a works, or a Chinese leader at a foreign works, did not.
@@ -50,4 +50,4 @@ The 283 entries left out, by kind. The count goes by the entry's present thread 
 - `cal.1963-09-06.china-leadership`: the Central Work Conference opens, "the line for industry (the main question)". Same block. Left out.
 - `cal.1962-12-24.china-leadership-2`: Zhou to seven special conferences (metallurgy among them) on the Third Five-Year Plan. Same block. Left out.
 - `cal.1963-12-11.china-leadership`: Mao on the Metallurgy Ministry's report on learning army political work. Given Iron and steel as secondary; Industry as a whole may fit better but Finance and economy is in `also:`.
-- Nine entries that hold a clause on timber, coal or handicrafts among many matters (for example `cal.1962-03-13.china-leadership-6`, `cal.1962-10-25.china-leadership-7`) were left out; a reader who wants every clause could add them as secondary.
+- A number of entries that hold a clause on timber, coal or handicrafts among many matters (for example `cal.1962-03-13.china-leadership-6`, `cal.1962-10-25.china-leadership-7`) were left out; a reader who wants every clause could add them as secondary.

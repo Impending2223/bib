@@ -2,16 +2,16 @@
 
 What I read: all 425 entries of `notes/threads/new/ind-b-ids.tsv`, each one whole, the line and the note, with the statements of the new threads in `lists/cal/th.yaml` and rulings 58 to 62 and 137. All 425 ids were found; none was combined away. The entries are all from May to September 1960, and nearly all are items from the Center's documents, the nianpu (chronologies of the leaders) and the Party groups' reports. The note of a long entry was read in its first part in the working copy; the line was read in full for every entry where it bore on the decision.
 
-The rows are in `notes/threads/new/ind-b.tsv`. Where the list had "Finance and economy" as the present thread and an industry or transport thread is the chief business, the new thread replaces it as primary (the 98 rows of "Industry" and the sectors that were primary there, with "Railways and transport"). Where an entry's present `also:` held "Finance and economy" and I added a sector or "Industry", I took "Finance and economy" out of `also:`, since the three are parent and child down the line (rows for Zhou Enlai's visit to a Guiyang steel plant, Liu Shaoqi's tools plant, his machinery conference, and a few others). One conflict I mended after the first pass: the timber-floating entry of May 1, 1960 is primary "Industry" with no `also:`.
+The rows are in `notes/threads/new/ind-b.tsv`. Where the list had "Finance and economy" as the present thread and an industry or transport thread is the chief business, the new thread replaces it as primary. Where an entry's present `also:` held "Finance and economy" and I added a sector or "Industry", I took "Finance and economy" out of `also:`, since the three are parent and child down the line (rows for Zhou Enlai's visit to a Guiyang steel plant, Liu Shaoqi's tools plant, his machinery conference, and a few others). One conflict I mended after the first pass: the timber-floating entry of May 1, 1960 is primary "Industry" with no `also:`.
 
 ## Counts
 
-Entries in at least one of the new threads: 181. Entries in none: 244. The rows changed in primary thread number 129 of the 181; the rest keep their present thread and take the new one in `also:`.
+Entries in at least one of the new threads: 181. Entries in none: 244. 158 of the 181 take a new thread as primary; the other 23 keep their present thread and take the new one in `also:`.
 
 As primary thread:
 
 - Railways and transport: 40
-- Industry: 39
+- Industry: 40
 - Iron and steel: 22
 - Coal: 18
 - Light industry and textiles: 14
@@ -24,7 +24,7 @@ As primary thread:
 As secondary thread (in `also:`):
 
 - Railways and transport: 23
-- Industry: 9
+- Industry: 8
 - Coal: 5
 - Iron and steel: 5
 - Machine building: 5
