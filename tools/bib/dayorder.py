@@ -352,7 +352,9 @@ def problems(series):
                 out.append((eid, "follows itself"))
             elif g is None:
                 out.append((eid, f"follows {f}: no such entry"))
-            elif str(g.get("date")) != str(e.get("date")) or len(str(e.get("date", ""))) != 10:
+            elif str(g.get("date")) != str(e.get("date")) or len(str(e.get("date", ""))) != 10 and (
+                    not e.get("at") or str(e.get("at")) != str(g.get("at"))):   # two entries of one month or year
+                # placed at one point ('at:') are of one day for this (the owner, Dec. 3, 2026, on Wu Lengxi's entry)
                 out.append((eid, f"follows {f}, an entry of another day ({g.get('date')})"))
             else:
                 a, b = _instant(g.get("time")), _instant(e.get("time"))

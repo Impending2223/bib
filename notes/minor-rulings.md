@@ -1,0 +1,335 @@
+# Minor rulings: one-off defaults and judgments, for the owner to pass on
+
+This file holds the defaults and judgments that settle one case, one entry or one run, and questions of the queue's order; the session records them here for the owner to pass on, and agents do not read it. The owner's words that made it (Dec. 9, 2026): "Might it make sense to have a "minor-rulings" file for judgments that don't qualify for 1, but that should be passed on by me?"
+
+Each entry keeps its number from `notes/owner-rulings.md`, where its number is a one-line pointer here. "Open" means the owner has not passed on it; "passed" gives the date the owner confirmed or amended it. The full text of each, as first written, is in `notes/rulings-archive/owner-rulings-to-2026-12-09.md`.
+
+## 2. Johnson–Udall, Jan. 17 or 18, 1969; four entries of several acts (Nov. 24, 2026). Open.
+
+- The question: was Johnson's call scolding Udall over the stadium one call or two (Bernstein, 305: Jan. 17; Shesol, 463: Jan. 18)? And four entries hold more than one act.
+- The default: one call (both entries quote the same words from the same page; R17). Bernstein's day stands; Shesol's Jan. 18 is a variant. Combine `cal.1969-01-18.conservation-2` into `cal.1969-01-17.conservation`. Split the four (`cal.1968-08-28.elections-1968`, `cal.1968-02-27.vietnam`, `cal.1962-10-01.defense`, `cal.1963-11-22.assassination-8`) by R17, the first part keeping the bibliography. `cal.1965-02-26.vietnam` and `-3` stay apart until the Daily Diary shows a second meeting or not.
+
+## 4. Nguyễn Thọ Chân's tag (Nov. 24, 2026). Open.
+
+- The question: is the Hồng Quảng secretary (`cal.1962-05-31.vietnam-hanoi`) the man FRUS tags `nguyen-tho-chan`, the DRV ambassador to the USSR?
+- The default: not the same man until a source says so (R4; `notes/guide/names.md`). He gets his own name entry; the entry takes "Check: whether the same man as the ambassador to the USSR".
+
+## 5. The Vietnamese official history, Kang Sheng's speech, *Fansi lu*, an April 1966 pair (Nov. 24, 2026). Open; (c) passed Nov. 21.
+
+- (a) *Lịch sử Kháng chiến chống Mỹ*: "Made public: 2013" (the second edition, sold widely) stands; the first edition (1995–2012, mainly within the army) is noted beside as "Circulated in Vietnam". Where a first-edition volume is shown held in open libraries, its year is used.
+- (c) Settled by R27 as the owner endorsed it (Nov. 21): a Red Guard sheet is "Circulated in China"; "Made public:" is the first durable open printing.
+- (d) The 2008 *Fansi lu* gets its own card, joined by `edition_of`.
+- (e) The April 1966 Politburo pair: two entries, with "Check: one session?", until a record dates the sitting.
+
+## 6. The audits of Nov. 20 (Nov. 24, 2026). Open; (a), (b), (g), (h) passed.
+
+- (a) Passed (the owner, Nov. 21): authors' estimates go in the gloss of the most fitting entry, the first or last entry of a thread (now R19b).
+- (b) Passed (Nov. 24, now R15a): an act a file reports without its day takes `date:` the report's day, with "Check: the day". Left: the 42 Dikötter entries.
+- (c) Default: MacFarquhar's March 1967 outlawing is the Wuhan notice of Mar. 21; combine `cal.1967-03.china-leadership-14` into `cal.1967-03-21.china-leadership-8`.
+- (d) Default: Yang Shangkun's receptions of national conferences' delegates are public in China, each with "Check: the *Renmin ribao* report". The same for like receptions in the Yang diary runs.
+- (e) Default: the Tiandeng order given before a crowd is public.
+- (f) Default: Fu Lei's year as Yang prints it, with "Check: the year" and any other year as a variant.
+- (g) Passed (Nov. 21): Gansu's seizures stay.
+- (h) Passed (the owner, Nov. 20: "Heck, just drop it."): R18's crime clause struck. Left: enter Speck and Whitman from Branch, 501, 511, if not in.
+
+## 9. The one-off parts of item 9 (Nov. 13, 2026). Open; (b), (d), (e) passed Nov. 13.
+
+- (a) Default: split three entries of two acts (`cal.1964-07-02.civil-rights-bill`, `cal.1961-08-30.berlin-and-vienna`, `cal.1963-06-13.civil-rights-bill`); the *Time* and school-aid answers of Aug. 30, 1961 stay one news conference, with `also:`.
+- (b) Passed: Powers invisible to the United States until his release. (d) Passed: Souphanouvong's polity dated. (e) Passed: the Hanoi October 1964 entry corrected.
+- (f) Default: the Kasavubu–Lumumba appeal of July 13, 1960 to the UN is public and its own entry; Khrushchev's message of Aug. 5 stays `vis:only:ussr+congo`, with "Check: whether the message was printed at the time".
+- (g) Default: Roman numerals for "Vol." in the long titles of multi-volume works too, as for the short titles.
+- The rule parts, (c) and (h), are ruling 9 in `notes/owner-rulings.md`.
+
+## 11. The round-4 list (Nov. 13–14, 2026). Open.
+
+- The list of some forty duplicates, bundles and misdatings was read, audited and merged (b01d502). What it left is items 2 and 42.
+
+## 12. Batch 6 (Nov. 24, 2026). Open; (d), (g), (h) passed.
+
+- (a) Default: private citizens' letters on politics to an officeholder (Gifford) are entries (R5, R18).
+- (b) Default: re-read the classes Garrow's book-check passed over (R48).
+- (c) Default: the Murphy custody suit is an entry (R18: family events of the principals).
+- (d) Passed (Nov. 15): Humphrey's polyp and Johnson's departure in the blackout stand.
+- (e) Default: re-read Barrett's rows passed over as "below the level".
+- (f) Default: one re-reading batch for the rows R14, R15 and R50 now make entries (Moyar, Longley, Mann, Dobrynin), Sonnet with an Opus audit.
+- (g) Passed (Oct. 30): another country's domestic politics is within the brief; enter Schwartz's three rows.
+- (h) Passed (Nov. 20): Teresa McGovern's arrest stands.
+
+## 13. *Lịch sử Quân đội* (1988) and the FO 371 files (Nov. 24, 2026). Open.
+
+- The default: 1988 stands, marked "(marking not seen)" until the copyright page is read; if it shows lưu hành nội bộ, 1988 moves beside "Made public" as "Printed for internal circulation". FO 371: "Made public: 1997" stands, since an archive's opening is not a printing.
+
+## 14. Two Feb. 1963 entries, *Dangshi tongxun*, the 1986 Zhu De nianpu (Nov. 24, 2026). Open.
+
+- (a) `cal.1963-02.china-leadership-4` and `cal.1963-02-25.china-leadership`: two entries; `-4` takes "Check: whether at the plenary of Feb. 25".
+- (b) `cal.1965-12-31.china-leadership-7`: "Made public: 1984" stands, with its Check on internal circulation; if marked, 2008.
+- (c) Zhu De's closed acts of 1960–61: the later year stands; each adds the 1986 nianpu behind "To check:" with "Check: whether the 1986 nianpu prints it (R27)". Ruling 89 (3) extends this to every entry citing the later Zhu De or Chen Yun nianpu.
+- (d) See 15 (a).
+
+## 15. Scholars' articles in notes, "Named: 1990", the Hilsman notes (Nov. 24, 2026). Open; (a), (b) passed.
+
+- (a) Passed (Nov. 24: "If we know enough to both place an item in our span and say something about it, it makes sense to have it as an entry."): such articles are entries, dated by the note's citation, as well as witness rows; now R13.
+- (b) Passed (Nov. 21: "Notes that name an act count as a printing of it"): "Made public: 1990" stands; now R27.
+- (c) Default: `cal.1963-03-14.china` stays Mar. 14, 1963, as printed, with its Check giving the folder's 1962.
+
+## 16. Zhu De's letter of May 9, 1961 (Nov. 24, 2026). Open.
+
+- The default: "Made public: 1983 (*Zhu De xuanji*, 374–75, as cited; Check: that it prints the letter)". Two small fixes done: the Check on `cal.1961-08-15.china-leadership-5` (Ma Dong-san); the reception days in `cal.1961-09-28.china` and `cal.1961-10-22.china`.
+
+## 17. *Dangshi ziliao* no. 30, Wang Nianyi, a `part_of`, *Huishou "wenge"*, criticism by name (Nov. 24, 2026). Open; (c) passed.
+
+- (a) Default: the years stand, each with "(marking not seen)" and a Check for 内部发行, until the copyright pages are read.
+- (b) Default: the issue takes the series card as `part_of`.
+- (c) Passed (R27: the earliest printing of any work cited): the sweep, 2007 to 2000, on every entry citing `w.huishou-wenge-2-vols`.
+- (d) Default: a provincial criticism by name is public.
+
+## 18. The "three loyalties" campaign (Nov. 24, 2026). Open.
+
+- The default: `cal.1968.china-leadership-40` takes Dikötter's March 1968 (`date: '1968-03'`), cited with his page, keeping "Check: the day".
+
+## 19. The 2020 Zhou nianpu against the 1997 edition (Nov. 24, 2026). Open.
+
+- The default: each 1966 entry with "Made public: 2020" from the 2020 edition adds the 1997 edition behind "To check:", with "Check: whether the 1997 edition prints it; if so, Made public: 1997". A printing in part counts (the owner, Nov. 21). Extended by ruling 89 (3).
+
+## 20. *Dangshi ziliao* no. 70 (1999) (Nov. 24, 2026). Open.
+
+- The default: as 17 (a). The *Guangxi wenge dashi nianbiao* card's 1990 stands.
+
+## 21. May 19, 1965; Sudan's ambassador (Nov. 24, 2026). Open.
+
+- (a) Both May 19, 1965 entries stand (two acts by two speakers), each with a "See" link, the later pointing back.
+- (b) The 1964 ambassador gets his own name entry, with "Check: whether the same man as FRUS's `fakhreddine-mohamed`".
+
+## 22. Kang Sheng's list; Zhu De on Sept. 23, 1965 (Nov. 24, 2026). Open.
+
+- (a) Both counts, 29 and 18, as a variant on `cal.1968-07-21.china-leadership-6`, with "Check: the list's own count".
+- (b) The Check on `cal.1965-09-23.china-leadership` stays until a source names those present.
+
+## 23. The *Chen Yun zhuan* cards, Tan Lifu's father, Mao's words of Aug. 23, 1966 (Nov. 24, 2026). Open.
+
+- (a) Both cards kept, joined by `edition_of`; the 2005 card cited where the pages agree.
+- (b) 譚政文 in `c` of `cal.1966-08-12.china-leadership-6`; 譚正文 a variant.
+- (c) `cal.1966-08.china-leadership-10`: "Made public:" takes the earliest work cited that prints the words, with "Check: an earlier printing".
+
+## 25. Red Guard records and the *Wenku*; the Peking house searches (Nov. 21, 2026). Passed Nov. 21.
+
+- (a) Settled by R27 as endorsed: Red Guard printings are "Circulated in China"; "Made public:" is the first durable open printing. Left: the four adds, in the R27 redo.
+- (b) Settled: 114,000 households leads; 33,695 a variant.
+
+## 26. Sorensen's flight, July 3 or 4, 1960 (Nov. 24, 2026). Open.
+
+- The default: both readings stay in their cites. If the flight gets an entry, it is dated July 3, with July 4 a variant and "Check: the day".
+
+## 27. Threads for Canada, Mongolia, Singapore; the note of July 16, 1960 (Nov. 24, 2026). Open.
+
+- (a) See 34. (b) Not a question: the Soviet reading is queued; `cal.1960-07.china` already reads July 16.
+
+## 34. Threads for Canada, Mongolia and Singapore (Nov. 24, 2026). Open.
+
+- The default: the three threads made at the merge of the NYT July 1960 patches; the entries filed under europe-and-the-alliance, soviet-union and indonesia moved to them, the old thread in `also:`.
+
+## 36. The eight held NYT patches (Nov. 24, 2026). Open.
+
+- The default: merged at the 5:06 p.m. resume (`inbox/2026-11-24-nyt-1960-07-0[3-6]{,-b}.yaml`), the distinct same-day notices kept.
+
+## 37. The sixteen-county reports, football matches, a famine thread, the small-town State check (Nov. 18–19, 2026). Open; (b) passed.
+
+- (a) Default: the Northwest Bureau's sixteen-county reports are subentries of the meeting (`cal.1965-03-28.china-leadership-3`).
+- (b) Passed (R18): the principals' sport is in. Left: enter June 22, 1965, if not in.
+- (c) Default: the famine papers go to the famine thread of the re-threading (now under Agriculture, ruling 59).
+- (d) Default: `check` warns on a small town of an American State without its State at first mention.
+
+## 38. Legislators, the 1968 visits, the NLF telegrams, Xinhua receptions (Nov. 14, 2026). Open; (1), (3) passed.
+
+- (1) Passed (Nov. 14): a legislator is visible to the sovereign as a member of government if his party is in government or is not anti-system; now `tools/bib/vis.py`, STYLE 4. Default: Janet Jagan counts; the letters of Sept. 15, 1964 are ruled party by party.
+- (2) Default: Hồ's visits of Feb. 7 and Apr. 20, 1968 and Phạm Văn Đồng's of Apr. 29 and Nov. 17 stay secret (`prc+drv`), each with "Check: whether reported at the time".
+- (3) Passed (Nov. 11: "Please do fold the NLF into the DRV."). Left: retag the telegrams `polity:drv`.
+- (5) Default: a reception Xinhua reported is public in China (as 6 (d)); its Check stays until read.
+
+## 39. The October 1962 foreign pilot (Nov. 12, 2026). Passed Nov. 12.
+
+- The owner: "Agreed on all except the sequence." The threads and the AAPD, DDF and Kabinettsprotokolle cards stand. DDF 1962 tome II is on the list to procure.
+
+## 40. The press's hours, Li Zhisui, Chang and Halliday, the kind bands (Nov. 11, 2026). Passed Nov. 11.
+
+- Each point records the owner's ruling of Nov. 11 ("I want to hear the nasty stories"). Left: the *Amsterdam News*'s release day, a lead.
+
+## 41. The one-off parts of item 41 (Nov. 11–12, 2026). Open; (c), (d), (e) passed Nov. 12.
+
+- (a) Default: the Hickory Hill drink stays Mar. 15–16, 1968 (no source for Mar. 14).
+- (c) Passed: year pages split. (d) Passed: court-case units fixed. (e) Passed: foreign periodicals given cards.
+- (f) Default: one lunch; combine `cal.1968-11-11.transition-and-staff-2` into `cal.1968-11-11.transition-and-staff`.
+- The rule part, (b), is ruling 41 in `notes/owner-rulings.md`.
+
+## 42. The round-4 leftovers (Nov. 24, 2026). Open.
+
+- (a) Default: one breakfast; combine `cal.1961-01.rules` into `cal.1961-01-24.congress`, with `also: [rules]`.
+- (b) Default: both readings of whom Mills told to "choose guns", as a variant, with "Check: whom Mills addressed"; the memo cited first.
+- (c) See 9 (f).
+
+## 43. The H.R. 7152 audits (Nov. 13, 2026). Passed Nov. 13.
+
+- The owner: "Keep the staff memos. Bring back the selfish bastards." and the re-datings as listed. All done.
+
+## 44. The sit-ins of Feb. 8–13, 1960 (Nov. 13, 2026). Open; in part passed Nov. 13.
+
+- Passed: the old Checks struck. Default: Raleigh's first day, Branch against Carson, as a variant, the entry on the day the record or the next morning's paper gives, with "Check: the day" (`cal.1960-02-08.sit-ins`, `cal.1960-02-10.sit-ins`).
+
+## 45. The Chen Yun audits (Nov. 21, 2026). Open; (a), (d) passed.
+
+- (a) Passed: any work cited counts for R27, read or not.
+- (b) Default: Mao's reception of over 40,000 (`cal.1969-01-25.china-leadership-2`) is public; no `vis` ruling.
+- (c) Default: Tao Zhu's death, "Made public: 1978" (the rehabilitation), with "Check: its printing (*Renmin ribao*)".
+- (d) Settled by work done: nothing to combine.
+
+## 47. The R27 redo (Nov. 21, 2026). Passed Nov. 21.
+
+- The owner: "I endorse your revised R27." The redo was queued and done.
+
+## 50. Fragments struck under R18a (Nov. 24–25, 2026). Passed Nov. 24; the three of Nov. 25 open.
+
+- Passed (Nov. 24, the owner ruling the other way from the default): two fragments of July 4, 1960 struck (`cal.1960-07-04.civil-disorders`, `cal.1960-07-04.cyprus-3`).
+- Default (Nov. 25, the audit of the *Times* cleanup, part b): three more struck, `cal.1960-07-03.states-and-cities`, `cal.1960-07-03.transportation`, `cal.1960-07-03.europe-and-the-alliance`. They are in git, in the commit before the merge of `inbox/merged/2026-11-25-nyt-cleanup-b.yaml`.
+
+## 51. The 69 entries of a page and its note (Nov. 24, 2026). Passed Nov. 24.
+
+- The owner reversed the default that counted a page and its note as one source. The 69 entries that lost a mark are listed in `notes/claims/page-note-one.tsv`, for a reader to check that their rows were entered as meant.
+
+## 56. The links held under ruling 56 (Nov. 25, 2026). Passed Nov. 25; the three links open.
+
+- Passed (the owner, Nov. 25, 1:35 p.m.: "Hold the 171 links until they have a second reader."): the 171 links of group c's sweep came out of the tree, kept as a patch (`inbox/held/2026-11-25-rerule-printed-c-sweep.yaml`). Ruling 95 (1) put back 67 whose page's text confirms them.
+- The sweep of the other 70 months is the queue's item 22b, "at the bottom of the list" by the owner's word.
+- Open: three other links of group c's auditor stay in the tree (June 23, 1962; May 26, 1963; May 8, 1963, Branch), read once only.
+
+## 57. The maps' builder's choices (Nov. 25–26, 2026). Open, except where the owner ruled.
+
+- Defaults as built: the map stands after the day's entries, not under the day's heading; Taiwan's counties show with the Counties box; the Yangmingshan Administrative Bureau is a unit of its own; the dates of the Republic's unit changes are from memory, marked "Check:" in `sources/china/README.md`; the calendar's index lists every map; a divided thread's page carries a map on the whole span as well; the Korean troops' thread carries no Indochina map.
+- The overlays: all eight on the China map. Passed (the owner, Nov. 25–26): the relief sharpened to zoom 6 ("Make the relief sharp!"); the 34 Yearbook cities added to the gazetteer; "Malibo" left unplaced; Lake Baikal mended; the river deltas drawn from SWORD; no tint by regional bureaus or military regions.
+- Defaults left: three readings of the Yearbook's names ("Chuchow" as Zhuzhou, "Taichow" as Taizhou, Jiangsu, "Chinchow" as Jinzhou, Liaoning); the Yellow River's ring kept; six other many-channel mouths not drawn; SWORD's "Hengli River" joined to the Yangtze, with a Check; Macau's gazetteer row named "Macao"; Huainan at Wikidata's point, with a Check.
+
+## 61. The China entries read one by one after the re-threading (Nov. 26, 2026). Open.
+
+- Done: 1,926 entries left `china-leadership`, 108 stayed (`tools/threads/china/apply_read.py`). The Center's daily work taken off 19 rows where the audits left it as a secondary thread. Four entries placed as the last audit found; two statements widened (Hai Rui; Opera reform).
+- Left for the owner: six urban-commune rows in Agriculture (`notes/threads/read/batch-a-audit.md`); Yang Shangkun's Hebei trip of 1961 in Sixty Articles (22 rows); three entries that may want splitting (`batch-b-audit.md`).
+
+## 65. The oral histories read with their subjects (Nov. 26, 2026). Open.
+
+- The default: each JFK and RFK interview is read as the last stage of its chief subject's batch (`notes/proposals/oral-histories-sort.md`); the 268 on the campaigns in three parts by campaign; the 22 with no subject in O1, read last. To overrule: keep O1 whole.
+
+## 69. The reading plan approved (Nov. 26, 2026). Passed Nov. 26 (the owner's question taken as approval).
+
+- The plan's batches appended after the queue's item 23, in the plan's order; each runs as ruling 63 directs. Its other defaults: Britain a covered nation; a card for each uncarded work by its batch's first reader; the 47 Batch 4 books taken as unread; reading rates of 70 and 150 pages; the Zhou Enlai nianpu's edition settled by its first reader.
+
+## 70. The Soviet and Sino-Soviet batches placed earlier (Nov. 26, 2026). Passed Nov. 26 ("I adopt your recommendations in re: the queue.").
+
+- Batch A2 after queue item 12; A1's first stage after item 13; A1's histories and memoirs at the head of the plan's batches.
+
+## 71. The FRUS survey's place in the queue (Nov. 26, 2026). Open.
+
+- The reading volume by volume, Sonnet then Opus, in sequence: Vietnam, China, Cuba and Laos after queue item 13a; every other volume with its subject's batch, before that batch's books. The rule part is ruling 71.
+
+## 75. The Supreme Court protest of May 29, 1968 (Nov. 27–28, 2026). Passed Nov. 28 (reversed).
+
+- The default kept the protest under the Poor People's Campaign and made no thread for American Indians. The owner (Nov. 28: "Did you default to 'no thread for American Indian affairs'? Do you need my approval for that?") reversed it: the thread `american-indians` was made, and its 376 entries placed by a Sonnet reader and an Opus audit. Open: the protest's day and hour, each with its Check.
+
+## 96. The blind trial of the notes pass's two methods (Nov. 28, 2026). Passed Nov. 28 (amended).
+
+- The first run, February 1960, was withdrawn: the readers were not kept apart in fact (the owner: "you certainly didn't compare \"reading allowed\" to \"reading not allowed.\""). The second run read May 1962, each reader in its own copy. Amended by the owner ("Do the auditors need to read pages in the \"no-read\" check?"): the no-read arm's audit read no copy either. Default: two blind Opus judges scored 40 final ops of each arm, drawn at random (seed 19620501). The result is ruling 99.
+
+## 99. The trial's patches; the notes pass's place (Nov. 28, 2026). Passed Nov. 28.
+
+- Defaults: side A's May 1962 work merged, with the Liu Shaoqi figure of May 11 fixed; side B unmerged, its changes A lacks listed by script for a Sonnet reading and an Opus audit.
+- The owner: "put it at the very end of the queue." The notes pass is the queue's last item.
+
+## 103. The works of art of January 1960 left to enter (Nov. 29, 2026). Passed Nov. 29.
+
+- Done: Wang Kunlun's poem and the play *Kumu feng chun* (`cal.1960-01-08.china-propaganda-12`, `-13`). Left, through a Sonnet reader and an Opus audit: the other works of art of the batch (each day's p. 8, the paper-cut and the Mongolian painting of Jan. 12; `notes/nyt/read-cn-press-196001*.md`).
+
+## 107. Two county names printed in 1960 (Nov. 29, 2026). Passed Nov. 29 ("I approve the other defaults.").
+
+- Tunchang and Xili, as *Renmin ribao* of Jan. 6, 1960 prints them, each with a Check (read as Tunliu with Zhangzi, Xihe with Li).
+
+## 108. The span for the Chinese press batch (Nov. 29, 2026). Passed Nov. 29 (the owner's ruling).
+
+- The owner: "An exception for this batch. Include events from January 1, 1960 on". Three tools still name Jan. 6 as the span's first day (`committees.py`, `hearings.py`, `executive_sources.py`), left as they are. Ruling 121 took the same days in for FRUS.
+
+## 110. The refilings to Italy, Yugoslavia and Thailand (Nov. 29, 2026). Open.
+
+- Italy and Yugoslavia: 18 entries refiled, 96 given the thread in `also:`. Thailand: 29 refiled, 88 in `also:`. Not swept: entries holding Europe and the Alliance only for an Italian or Yugoslav mention.
+- Waiting for a reading: Gronchi in Moscow (Feb. 1960), Fanfani in Moscow (Aug. 1961), Khrushchev in Yugoslavia (Aug. 1963), the Italian Communist congress (Jan. 1966), the Skopje earthquake (July 1963); three Thai entries of two events, a possible duplicate (`cal.1962-03.laos`, `cal.1962-03-06.laos`), four Thai events with no entry.
+
+## 113. The repair of July 1960 under R8a (Nov. 30, 2026). Open.
+
+- The default: a trial on July 1–8 first (two Sonnet readers, then an Opus audit), shown to the owner before July 9–31 and the 70 older lines with telegram numbers; first in the queue, since it repairs entries on the site. The owner then ruled the form (ruling 114).
+
+## 115. The queue pruned (Dec. 1, 2026). Passed Dec. 1 (the owner's ruling).
+
+- The order of `notes/proposals/queue-pruned-2026-11-29.md`. Cut: *Wenxian* run 2 and the register's leftovers; the page cites of the *Văn kiện Đảng*; the display previews for the claims model; the atomic-claims trial; R27's script remainder. Kept: the China reading order, Pollack, King and the FBI, the French and German pilots, the re-read of passed-over rows, the foreign indicators.
+
+## 116. FRUS and the Chinese press brought forward (Dec. 1, 2026). Passed Dec. 1; the pace open.
+
+- The owner: "Can we bring forward all-FRUS and Chinese press runs for the rest of the span?" Defaults: a measured start, then the two side by side, each about half the weekly limit. Open: every day of the press or fewer.
+
+## 117. FRUS, then *Cankao xiaoxi*, then *Renmin ribao* (Dec. 1, 2026). Passed Dec. 1 (the owner's ruling).
+
+- The order when the usage limit forces a choice. *Renmin ribao* stopped until R26b (ruling 118). Later orders: rulings 123, 125, 134.
+
+## 119. A thread for Cambodia (Dec. 1, 2026). Open.
+
+- The default: `cal.thread.cambodia`, after Burma; Sihanouk's article of Jan. 14, 1960 filed there, Yugoslavia in `also:`. The 400 entries tagged as Cambodian wait for the regional threads' re-filing.
+
+## 122. The Banned Historical Archives in the queue (Dec. 2, 2026). Open.
+
+- Defaults: a catalogue now, by script; the *wansui* of 1961–68 into the China reading order; Song Yongyi's famine database beside *Renmin ribao* for 1960–62, after a sample month; the Cultural Revolution database with the Drive's copy; the rest into the reading plan once catalogued.
+
+## 123. The Center's documents and the agricultural documents brought forward (Dec. 1–2, 2026). Open; amended by the owner Dec. 1.
+
+- Default: the Center's documents (the 中发 series and the other directives) read month by month beside FRUS from January 1960, after a sample month.
+- Amended (the owner, Dec. 1, about 10:40 p.m.: "I wasn't thinking of the famine records, actually ..."): the owner meant *Nongye jitihua zhongyao wenjian huibian* (1981, internal circulation; `w.nongye-jitihua-zhongyao-wenjian`); its 1960–69 documents brought forward (`notes/briefs/nongye-jitihua-1960-69.md`). The famine database goes back beside *Renmin ribao* (122).
+
+## 125. The Center's documents, the Wuhan *wansui*, the archive (Dec. 2, 2026). Open.
+
+- Defaults: the Center's documents read from *Zhonggong Zhongyang wenjian xuanji*, vols. 33–50 (Jan. 1960–May 1966), month by month beside FRUS; for June 1966–69, the Cultural Revolution database and the archive's teaching collections. The Wuhan *wansui* (1968), vols. 4 and 5, brought forward after a sample. Nothing else from the archive. Under the weekly limit: FRUS; the Center's documents; the *wansui*; the agricultural documents; *Cankao xiaoxi*; *Renmin ribao* with the famine records.
+
+## 133. The new chronologies and the Liu Shaoqi manuscripts (Dec. 3, 2026). Open.
+
+- The default, after two amendments the same day: the *Jianguo yilai Liu Shaoqi wengao*, vols. 10–12, at the head of the Chinese reading after the Center's April 1961, a month at a time; then Wang Jiaxiang's chronology (2001); then Yu Ruxin's chronologies of Kang Sheng, Chen Boda and Jiang Qing, after the official chronologies, each claim cited to Yu with the source he names, each read whole. The *Deng Xiaoping nianpu*, 1904–1974, vol. 3, has been on the Drive since Nov. 18 and was read.
+
+## 135. The Chinese University of Hong Kong history, vols. 4 and 5 (Dec. 6, 2026). Passed Dec. 6 (amended).
+
+- Default: vol. 4 now, beside the Center's documents for 1960–61, after the Center's April 1961; vol. 5 when the reading reaches 1962; Sonnet, then Opus.
+- Amended (the owner: "We don't like the local memoirs? Or the Lin Biao books?"): every book on the list is read whole in its turn; none set aside (now CLAUDE.md).
+
+## 136. A bibliography for the 1960 FRUS pass's entries (Dec. 6, 2026). Open.
+
+- The default: a reading of the works on hand, thread by thread, for their 1959–61 chapters, each cite added with the `cite` op and each new event entered; works not on hand under "To check" and listed for getting; the threads with most entries and thinnest literature first, the official histories first; Sonnet reads, Opus audits (`notes/proposals/frus-1960-literature.md`).
+
+## 138. A trial of Sonnet audits against Opus audits (Dec. 8, 2026). Open (the owner's request; the design a default).
+
+- The design (`notes/proposals/audit-model-trial.md`): four Sonnet reader patches each audited again on Sonnet with the Opus audit's brief; an Opus judge, blind to which audit is which, rules every difference against the source's page; counted: faults found and missed, wrong changes, tokens and minutes. Placed before the next new reading job.
+
+## 140. The queue of Dec. 8 (Dec. 8, 2026). Passed Dec. 8.
+
+- The owner: "Please do put items 1, 2, and 3 first. The layout items and queued requests do, in fact, take priority over current reading. They also take priority over the trial."
+- The order: ruling 115's item 1 (script jobs), the layout items, the queued requests in the order received, the trial, items 2 and 3, the reading passes the requests need, then the current reading. Confirmed by the owner the same day ("Your default answers to questions 1 and 2 are correct.").
+
+## 141. The collections inventory moved up (Dec. 8, 2026). Passed Dec. 8; superseded by 142 and 143.
+
+- The owner: "You should probably put the inventory pass ahead of everything but the audits." Its "wait behind" was withdrawn by ruling 143.
+
+## 142. The inventory meant is the Drive's new additions (Dec. 8, 2026). Passed Dec. 8; superseded in part by 143.
+
+- The owner: "by inventory I meant inventory of the new additions to the shared Drive folder. Don't stop the collections inventory job, but leave the rest of the work for it at the bottom of the queue." The Drive inventory went ahead; the collections inventory's Opus check went to the bottom. Its "wait behind" was withdrawn by ruling 143.
+
+## 145. The read marks held off the site until the preview (Dec. 8, 2026). Superseded by 146.
+
+- The default: the pages took the read marks only when built with `BIB_READMARKS=1`. The owner approved the preview, and the switch was removed (ruling 146).
+
+## 150. Bob Moses and Robert Moses (Dec. 9, 2026). Open.
+
+- They are already two people, with two name entries and two tags, kept apart in `sources/people-apart.yaml`. Default: the Names pages need no new form; Bob Moses's role line opens with "Bob Moses" and gives his COFO posts; `cal.1964-07-16.mississippi-4` given its tag. To overrule: a form that marks two people of one name, to be designed.
+- Corrected, Dec. 9, 2026, after the owner: "The Bob Moses issue wasn't that the two persons didn't have two Names, but that many (? most?) of the entries were mistagged." The tags were right, but the Names pages were wrong. A Names page found a person's entries by surname and first name, so "Moses, Robert" and "Moses, Robert P." each drew the other's: Robert Moses's page showed 72 calendar entries, 66 of them Bob Moses's. The same fault put 1,217 entries on namesakes' pages across the series (Robert B. Anderson's on Robert Anderson's page, Senator Joseph S. Clark's on Joseph J. Clark's, and others). Fixed in `tools/bib/lives.py` (`subjects`: an entry whose subject line is another person's name is that person's); `./bib check` now warns `[names-joined]` where a Names page shows an entry tagged for a namesake and not for him. The first sweep also found Kirilenko held twice, joined in `sources/frus-joins.yaml`. The default above, that the pages need no new form, stands: the fix is in the code and the check, not in the pages' form.
+
+## 153. The thread of the Secretariat and Politburo meetings of Apr. 2–4, 1960 (Dec. 9, 2026). Open.
+
+- The owner, of `cal.1960-04-02.china-leadership-2`: "Do we not have a better thread for this?" Default: Finance and economy (`china-economy`), with Agriculture and Zhou Enlai as its other threads. The split into one entry for each meeting, by Yang Shangkun's diary, is left for a reading.

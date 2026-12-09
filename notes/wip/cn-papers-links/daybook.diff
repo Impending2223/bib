@@ -1,0 +1,65 @@
+diff --git a/tools/bib/daybook.py b/tools/bib/daybook.py
+index 4b25c37b..51af9aee 100644
+--- a/tools/bib/daybook.py
++++ b/tools/bib/daybook.py
+@@ -103,6 +103,7 @@ import calendar
+ import datetime
+ import glob
+ import html
++import json
+ import os
+ import re
+ 
+@@ -119,6 +120,34 @@ MON = ["Jan.", "Feb.", "Mar.", "Apr.", "May", "June", "July", "Aug.", "Sept.", "
+ MON_RE = {m.rstrip("."): i + 1 for i, m in enumerate(MON)}
+ MON_RE["Sept"] = 9
+ TM = "https://timesmachine.nytimes.com/timesmachine/{y}/{m:02d}/{d:02d}/issue.html"
++CN = "https://cn.govopendata.com/{paper}/{y}/{m:02d}/{d:02d}/"
++CN_PAPERS = (("renminribao", "Renmin ribao"), ("cankaoxiaoxi", "Cankao xiaoxi"))   # the owner, Dec. 3, 2026: "We
++# should probably have a RMRB and a CKXX link for each day, as we do for the NYT"; the days the site holds,
++# daybook/cn-papers-days.json (tools/daybook/cn_papers_days.py)
++
++
++def cn_days():
++    """{paper: set of ISO days} that cn.govopendata.com holds; empty where the file is missing."""
++    if "cn" not in _cn:
++        path = os.path.join(DIR, "cn-papers-days.json")
++        data = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
++        _cn["cn"] = {paper: {f"{ym}-{d:02d}" for ym, days in months.items() for d in days}
++                     for paper, months in data.items()}
++    return _cn["cn"]
++
++
++_cn = {}
++
++
++def papers_html(d):
++    """The day's papers under its heading: the *Times* (TimesMachine), and *Renmin ribao* and *Cankao xiaoxi* where
++    cn.govopendata.com holds the day (STYLE 16)."""
++    links = [f'<a href="{TM.format(y=d.year, m=d.month, d=d.day)}"><i>New York Times</i></a>']
++    have = cn_days()
++    for paper, name in CN_PAPERS:
++        if d.isoformat() in have.get(paper, ()):
++            links.append(f'<a href="{CN.format(paper=paper, y=d.year, m=d.month, d=d.day)}"><i>{name}</i></a>')
++    return '<span class="tm">' + " · ".join(links) + "</span>"
+ 
+ 
+ def week_label(n, sun, sat):
+@@ -649,7 +678,7 @@ def section_days(lst, sec, entry_li, thread_name, prefix=""):
+         ix_days([k for k in ix if k[0] == d and k[1] == 0])     # the intercalary days before it, under its week
+         # each day a heading in the scroll and the top bar (STYLE 16)
+         h = [day_open(d, dlv, d.year != lo.year, f"d{iso}")]
+-        h.append(f'<a class="tm" href="{TM.format(y=d.year, m=d.month, d=d.day)}"><i>New York Times</i></a>')
++        h.append(papers_html(d))
+         tv = sorted(programs().get(iso, []), key=lambda r: r["show"] != "Face the Nation")
+         if tv:                               # the day's programs on one line, Face the Nation first
+             h.append('<span class="tv">' + "; ".join(program_html(r) for r in tv) + "</span>")
+@@ -677,7 +706,7 @@ STYLE = """<style>
+ .day .dh{display:flex;flex-direction:column;font-family:var(--sans);line-height:1.3}
+ .day .dn{font-weight:700;font-size:.92rem}
+ .day .tm{font-size:.78rem;color:var(--muted);margin-top:.05rem}
+-.day a.tm{color:var(--muted);text-decoration-color:var(--rule)}
++.day .tm a{color:var(--muted);text-decoration-color:var(--rule)}
+ .day .tv{display:block;font-size:.78rem;color:var(--muted);margin-top:.05rem}
+ .day .tv .tvc{font-style:italic}
+ .day ol.e>li{padding:.8rem 0 .45rem;border-bottom:0}

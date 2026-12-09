@@ -112,7 +112,11 @@ When the owner stops the session to object, every running agent stops with it. R
 
 ## Nothing blocks on the owner (the owner, Nov. 24, 2026: "Nothing should block on 'awaiting my ruling.'")
 
-Where a question is the owner's, take the reading the brief and the owner's past rulings best support, do the work on it, and record both in `notes/owner-rulings.md` (the question, the default taken, where it applies), so the owner can overrule it later and the work be redone by rule. Show a design or a proposal while the work goes on, not before it.
+Where a question is the owner's, take the reading the brief and the owner's past rulings best support, do the work on it, and record both (the question, the default taken, where it applies), so the owner can overrule it later and the work be redone by rule. Show a design or a proposal while the work goes on, not before it.
+
+Where it is recorded (the owner, Dec. 9, 2026: "I'm worried about adding to agents' token burden for one-off rules"; "Yes on all three"; "Might it make sense to have a "minor-rulings" file for judgments that don't qualify for 1, but that should be passed on by me?"):
+- `notes/owner-rulings.md` holds only rules that govern future work. A default that settles one case, one entry or one run goes to `notes/minor-rulings.md`, for the owner to pass on; never into the hand-off. Bookkeeping that settles nothing for the owner (a file's place in an inventory) is recorded in the work's own note and in neither file.
+- A brief names the rulings its task touches, by number; no brief tells an agent to read either file whole. Agents do not read `notes/minor-rulings.md`.
 
 Answers that set out a design, a comparison or a proposal go to an `.md` (`notes/proposals/`), sent to the owner, not into a reply (the owner, Nov. 24, 2026: "I'm not sure you should be writing these to a reply rather than to an MD"). They are written to the prose standard above, as it applies to a note: plain everyday words, one idea a sentence, no coined terms or figures of speech, a term of art said once in plain words and then used the same way (the owner, Nov. 24, 2026: "follow our prose standard, for my sake. The Claudish vocabulary and syntax is strong here, and harder to follow than I'd like"); every brief for an agent that writes for the owner says so.
 

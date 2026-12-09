@@ -36,6 +36,15 @@ def test_follows_between_month_dated_entries(tmp_path):
     assert run(tmp_path, ops) == ["cal.1961-04.fx: follows cal.1961-04.fx-2, an entry of another day (1961-04) [day-order]"]
 
 
+
+def test_follows_between_month_dated_entries_at_one_point(tmp_path):
+    # two entries of one month placed at one point ('at:') are of one day for the order (the owner, Dec. 3, 2026)
+    ops = ("  - add:\n      section: '196104'\n      entry: {id: cal.1961-04.fx, when: Apr., date: '1961-04', "
+           "at: before 1961-04-17, thread: cuba-bay-of-pigs, c: An event., n: A note., follows: [cal.1961-04.fx-2]}\n"
+           "  - add:\n      section: '196104'\n      entry: {id: cal.1961-04.fx-2, when: Apr., date: '1961-04', "
+           "at: before 1961-04-17, thread: cuba-bay-of-pigs, c: Another event., n: A note.}\n")
+    assert run(tmp_path, ops) == []
+
 A, B = "cal.1961-08-04.china-leadership-4", "cal.1961-08-04.china-leadership-5"   # the fixture's: B follows A, untimed
 
 
