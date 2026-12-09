@@ -27,9 +27,15 @@ Held, and the Dec. 3 answer said missing: nine of the ten volumes of 中华人�
 
 Also held, and added by the check because the first pass did not list them as collections: 建国以来毛泽东文稿 (2023 edition, 第15–19册, Jan. 1960 to May 1970); 毛泽东年谱; 建国以来刘少奇文稿 第5, 10, 11, 12册; 周恩来年谱 1949–1976 (3 vols); 邓小平年谱 1904–1974 下 and 1975–1997; 建国以来重要文献选编 第12–20册; 中华人民共和国外交大事记 vols 2 and 3 (1957–71); 陈云年谱 and 陈云文集.
 
-Lacking, with where each can be had: 中华人民共和国法规汇编 (to 1963, and a volume for July–Dec. 1965); 国务院公报 and its 总目; 条约集 第17集 on (1970 to 1976 in the 人民出版社 printing); 对外关系文件集 (第7 to 第10集 cover 1960–63); 毛泽东文集; 建国以来毛泽东军事文稿 (下 covers 1959–76); 周恩来军事文选; 伟大的十年; 新华通讯社史 (vol. 1 only seen); 当代中国的新闻事业; 中国农村经济统计大全 1949–1986; 红旗 (1958–88); the later 固定资产投资 and 劳动工资 volumes; 经济档案资料选编 金融卷. CiNii and NDL hold records of all of these. 红旗 scans are at bannedthought.net and Peking Review at massline.org, per the handoff; neither was tested here. An index of 红旗's contents, 1958–88, is at the ANU repository (link in the TSV).
+Lacking, with where each can be had: 中华人民共和国法规汇编 (to 1963, and a volume for July–Dec. 1965); 国务院公报's 总目 (the Gazette itself is online, below); 条约集 第17集 on (1970 to 1976 in the 人民出版社 printing); 对外关系文件集 (第7 to 第10集 cover 1960–63); 毛泽东文集; 建国以来毛泽东军事文稿 (下 covers 1959–76); 周恩来军事文选; 伟大的十年; 新华通讯社史 (vol. 1 only seen); 当代中国的新闻事业; 中国农村经济统计大全 1949–1986; 红旗 for 1970–88 (1958–69 is online, below); the later 固定资产投资 and 劳动工资 volumes; 经济档案资料选编 金融卷. CiNii and NDL hold records of all of these. 红旗 scans are at bannedthought.net and Peking Review at massline.org, per the handoff; neither was tested here. An index of 红旗's contents, 1958–88, is at the ANU repository (link in the TSV).
 
 Found by the check, though the first pass did not find them: 农业经济资料 1949–1983 (农牧渔业部计划司; a Google Books record); 红旗 (an NDL record); 胡绩伟's memoirs (胡績偉自述, 4 vols, 2006; 青春岁月, 1999). 当代中国的计划工作 has no book record anywhere seen; the office of that name compiled the planning chronology 1949–1985, which is held.
+
+Online, not on the Drive, and readable from here (added Dec. 9 at the owner's word):
+
+- 国务院公报 (State Council Gazette): Wikimedia Commons, one category a year under "State Council Gazette", one PDF per issue. Files by year: 1954 5, 1955 23, 1956 47, 1957 55, 1958 37, 1959 30, 1960 36, 1961 19, 1962 15, 1963 24, 1964 18, 1965 16, 1966 5. None for 1967 to 1979; the run resumes in 1980. Where the issue list could be read, the numbers run from 1 with no gap. Whether each year's last number is that year's last issue is not checked: that needs the 总目, which is not held. No file could be downloaded on Dec. 9 (Commons answered "too many requests"), so whether the scans have a text layer is not yet known.
+- 红旗 (Red Flag), 1958–69: bannedthought.net, China/Magazines/Hongqi/. Files by year: 1960 31, 1961 22, 1962 24, 1963 21, 1964 23, 1965 33, 1966 39, 1967 33, 1968 5, 1969 10. Page scans with no text layer (found Dec. 3).
+- Peking Review, from 1958: massline.org/PekingReview/, with its supplements (1960 54 files, 1961 53, 1962 65, 1969 67). Page scans with no text layer (found Dec. 3).
 
 ## Harmonious History Archive (和谐历史档案馆, Banned Historical Archives)
 
@@ -117,7 +123,7 @@ Main corrections, with the reason for each:
 - Editors: 固定资产投资 (固定资产投资统计司), 国民收入 (国民经济平衡统计司), 劳动工资 (社会统计司, not 劳动工资统计司), 新中国五十年 (国民经济综合统计司), 组织史资料 (组织部, 党史研究室, 中央档案馆). The CiNii records name them so.
 - 条约集: the first pass gave NDL publication years. CiNii gives the years each volume covers, from 第9集 (1960) to 第23集 (1976).
 - 中共中央文件选集: the Drive holds 第33–50册, Jan. 1960 to May 1966, not "33–47 partly".
-- 红旗: an NDL record exists; the journal ran from 1958 to 1988.
+- 红旗: an NDL record exists; the journal ran from 1958 to 1988. 1958–69 is online at bannedthought.net (above).
 - 薛暮桥文集: CiNii gives vol. 15 as 1935–37 and vol. 5 as 1958–61, so the held file named "vol. 15, 1958–1961" needs opening to see which it is.
 - The Presidium volumes and the ideological commissions volume belong to other series (above).
 - Ближневосточный конфликт т. 2 is held.

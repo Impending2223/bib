@@ -1837,3 +1837,5 @@ Now, for Chinese-language periodical items with a "true" named author, I would a
 This is mostly a script job, right, aside from the translation? Or does transliteration demand some amount of reader compute too? (The questions are immediate, but the job is for the queue.)"
 
 **The same morning:** "What are the conventions on the guillemets, double guillemets, and the right-angled brackets? Are your defaults the standard? Standard or not, I would drop the marks from the periodical title component of the citation." Then: "Go with the Taiwan and Hong Kong standard, the periodical title component of the citations excepted."
+
+**The same morning:** "Immediate. I don't know if you have a place to put this, but Wikimedia Commons appears to have a (complete?) run of State Council Gazette PDFs for our period. See, e.g., https://commons.wikimedia.org/wiki/Category:State_Council_Gazette_in_1960 et seq. Do you have access to this? Could you update the document collections and its gloss?" Then: "You should also note that Hongqi and Peking Review are open and accessible to you online, as you found a few days ago."

@@ -60,7 +60,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 17. ~~Mali (and Senegal while the Federation stood) on `cal.1960-04-02.africa`; every entry on a new African state that lacks its tag.~~ Done Dec. 8–9: merged (`notes/proposals/requests-dec-3-6.md`).
 18. The Liu Shaoqi *wengao*: card vols. 10–12 and confirm vol. 11's span from its pages.
 19. The Zhou materials, the Deng *wenji* (3 vols.) and Zhong Yanlin's *Wenge qian de Deng Xiaoping*: inventory and card.
-20. *Hongqi* (bannedthought.net) and *Peking Review* (massline.org): card, and place in the reading.
+20. *Hongqi* (bannedthought.net), *Peking Review* (massline.org) and the State Council Gazette, 国务院公报 (Wikimedia Commons, 1954–66; the owner, Dec. 9): card, and place in the reading. All three are entered in `notes/proposals/document-collections-inventory.md` (Dec. 9).
 21. Moved to the bottom, item 50 (rulings 141, 142).
 22. Moved to the bottom, item 53 (ruling 155).
 23. Moved into item 41, ahead of the reading that waits on it (ruling 155).
