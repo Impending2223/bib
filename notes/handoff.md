@@ -32,7 +32,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 
 **A. Finish what is half done.**
 1. The three thread audits, then the placings applied by `tools/threads/apply_new.py` (thread and `also:` only). Ruling 137 and its amendment.
-2. The audit of the Center's April 1961, then its merge.
+2. ~~The audit of the Center's April 1961, then its merge.~~ Done (below).
 3. `./bib check`, a background build, a PR to main.
 
 **B. Ruling 115's item 1: the script jobs** (no readers; nothing else heavy running beside them).
@@ -114,4 +114,4 @@ None open. The owner confirmed the defaults on items 2 and 3 and on the queued r
 
 ## Done since the rewrite
 
-(none yet)
+- Dec. 8: the Center's April 1961 audited (90 new entries, 16 claims dropped, figures corrected) and merged (65665f16); 68 duplicate flags settled as distinct. To look at after the build: the claim map on `cal.1961-04.china-leadership-15`, whose line the audit corrected.
