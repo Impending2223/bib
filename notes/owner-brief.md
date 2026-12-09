@@ -1823,3 +1823,5 @@ Your default should be to put new items you suggest somewhere at the bottom of t
 Actually, I'm confused as to why the Secretariat numbers are a read job at all. Isn't this just a simple yes/no question? What are they reading?"
 
 **The same evening:** "Weren't we going to bring forward the CUHK histories? That sounded like a good idea to me."
+
+**The same night:** "Could you update the Sonnet reader briefs to caution against the most common Sonnet reader errors?" (R59 written into the reader's brief.)

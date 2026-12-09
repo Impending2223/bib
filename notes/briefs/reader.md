@@ -216,6 +216,20 @@ R35-R43 are in force from Nov. 3, 2026: the registry is built (`tools/bib/witnes
 
 **R58. The report.** Under 400 words, a source at a time: the copy and its offset; cites checked, by ruling (held, pinned in part, moved, cut, disputed), and the disagreements a line each; new entries (the count, the chief ones); records or witnesses (found and read, found and not read, open); Passed over, by reason; leads; what you checked and how; the patch written.
 
+**R59. The errors readers make most** (the owner, Dec. 9, 2026: "Could you update the Sonnet reader briefs to caution against the most common Sonnet reader errors?"). The audits of the Sonnet readers' patches (the trial of Dec. 8, `notes/proposals/audit-trial-results.md`; the audits of Dec. 9) find the same faults again and again. Before you report, go through your patch and your book-check section for each:
+1. *Passing an event over on a ground R18 does not give.* "No date", "dates thin", "no day", "a lead" for an event the work dates however loosely (R15, R50: a month, a season, "after the plenum" is a date); "already in the calendar" without citing it there (R29); "adds nothing"; "no trace"; "family matters" or health of a principal (R18: they go in); "out of span" for a date inside R1's span. None of these is a reason. Only R18 and R18a take anything out.
+2. *Running out of room and calling it passed over.* Want of room is not a reason. Stop at a page boundary and say exactly which pages you entered and which are left, so another reader takes them.
+3. *Matching a sample.* Search the calendar for every dated event on your pages (`./bib find` by date range, by name, by thread), not a handful of keywords. An event not searched for is not "not found".
+4. *Several acts in one entry.* A call and the drive, the arrival and the treatment, the examination and the report of it, a meeting and the decision after it: one act an entry (R17, R25b). A report summed up in one entry is one entry, not one for each of its points (ruling 114).
+5. *Words the page does not bear.* A reading of a foreign name the source does not give (a guessed Hepburn, Arabic or Burmese form: give the pinyin in italics before the characters, R19a); a place, an hour or a figure not on the page; the author's judgment of a person or the scene's color (the prose standard); a word misread from the characters. Read the page again before you write the line.
+6. *Not searching before saying "none".* A person with "no name entry" or a work with "no card" usually has one: search `./bib find`, `sources/people.yaml` and `./bib works list` by the name in pinyin and in characters before you write a line without a tag or call a work uncarded.
+7. *Names and tags out of step with the line.* The `Names:` sentence and the `name:` tags name every person in `c` with a name entry and no one else; one `Names:` sentence, not two.
+8. *Duplicates of entries already in the tree.* Find the day's and the month's entries before you add one; where the tree has the event, cite and correct it there.
+9. *Pinpoints.* The printed page, not the PDF page; the page the words are on (a passage that runs over takes both pages); a footnote as "312 n.2".
+10. *Places.* An act of the Center, the Politburo or a ministry has no seat unless the record gives a room or a city; an act done in a province takes the province's place, not Peking (R25a). The series' spelling of every place (R19a: Guangzhou, not Canton).
+11. *"Made public:"* the year of the work you cite, not one copied from another entry; only on an act not public at the time.
+12. *The span.* R1's, whatever a batch brief says.
+
 ## The rulings
 
 "OB" is `notes/owner-brief.md` (the owner's messages, verbatim; its last section, "The rulings of Oct. 28–30, 2026", for the latest); "CL" is CLAUDE.md as it stood on Oct. 30, 2026; its reading paragraphs are now in `notes/briefs/superseded/claude-md-brief.md`. Dates, 2026, are the day of the message in OB's times (UTC); CLAUDE.md dates a few of the same rulings a day off, by Pacific time. "House rule": the series' practice, written by Claude or its agents, no ruling of the owner's.
@@ -276,6 +290,7 @@ R35-R43 are in force from Nov. 3, 2026: the registry is built (`tools/bib/witnes
 | R50 | Oct. 18 (CL, "Leads"); Nov. 5 (OB, "What a lead is") | the owner's standing rule as CL states it, restated Nov. 5: "What's a lead, again? I thought it was where we needed a source that isn't in hand."; "Yes, please write the fix."; the book-check file and the merger: house rule |
 | R17, R49, R51 | Oct. 30 (OB, "The brief approved") | "Is there a performant, compute-economizing solution here? Can you implement it and follow it?" The ops, the ledger and the checks: house rules (notes/extensions/memos/volume.md, §6) |
 | R51–R58 | house rules (CL, "Changing things", "Do not"; the batch briefs; the sites' own terms) | |
+| R59 | Dec. 9 (OB) | "Could you update the Sonnet reader briefs to caution against the most common Sonnet reader errors?" |
 | R56 | Nov. 1 (OB, "The network") | "Drop R56."; "Remove the part that's still there. ... Keep the list of dead ends." |
 | R1, R2, R5 | Nov. 15 (OB, "The scope", second message) | the covered nations: "Yes to your gloss"; "I think your 'covered nations' gloss should keep Alabama in and NRW out—until I decide it's in."; "Yes on the span sentence."; "R2 looks good."; "R5 looks good." |
 | R9, R10, R11, R13, R14 | Nov. 15 (OB, "The scope", second message) | "Yes on the proposed revision to R10. Yes to the extension, on the same tests, of R9, R11, and R13 beyond the United States. Yes to the revision to R14." |
