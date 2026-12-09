@@ -32,7 +32,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 
 **A. Finish what is half done.**
 1. ~~The three thread audits, then the placings applied by `tools/threads/apply_new.py`.~~ Done Dec. 8: 4,270 entries read, 1,099 primary threads and 1,029 `also:` lists changed, 2,128 entries written in 121 files.
-1a. The inventory of the files added to the shared Drive folder since Dec. 1 (ruling 142): brief `notes/briefs/drive-inventory.md`, a Sonnet agent; then the check, `notes/briefs/drive-inventory-check.md`, an Opus agent. The rows to `notes/drive-inventory.tsv` and `notes/drive-cards.tsv`; the note `notes/proposals/drive-additions.md`, sent to the owner.
+1a. The inventory of the files added to the shared Drive folder since Dec. 1 (ruling 142): brief `notes/briefs/drive-inventory.md`, a Sonnet agent (done Dec. 8: 616 files, 96 new cards, proposed batch S2 for 375 Wilson Center documents); then the check, `notes/briefs/drive-inventory-check.md`, an Opus agent. The rows to `notes/drive-inventory.tsv` and `notes/drive-cards.tsv`; the note `notes/proposals/drive-additions.md`, sent to the owner.
 1b. The 24 entries dated 1960–65 that the e–h audit names as missed by batches a–d (`notes/threads/new/ind-2-audit.md`): a Sonnet reader, then an Opus audit, then their rows applied.
 2. ~~The audit of the Center's April 1961, then its merge.~~ Done (below).
 3. `./bib check`, a background build, a PR to main.
