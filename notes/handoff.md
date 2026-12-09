@@ -38,7 +38,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 3. `./bib check`, a background build, a PR to main, and its merge: running in the background from Dec. 8, 6:15 p.m. (ruling 143; the session's `shipit.sh`, in a worktree at the branch head). Item 7, the read flags, next (ruling 143), then items 4–6.
 
 **B. Ruling 115's item 1: the script jobs** (no readers; nothing else heavy running beside them).
-4. Transliterated names in italics with no dot in their characters (about 832 phrases): mark the names a script can tell from titles. Items 4–6 running from Dec. 8, 6:30 p.m.: one agent, by script; its note `notes/proposals/script-jobs-4-6.md`.
+4. Transliterated names in italics with no dot in their characters (about 832 phrases): mark the names a script can tell from titles. Items 4–6 done Dec. 8 by script (`notes/proposals/script-jobs-4-6.md`): 4 names marked, 24 left for hand work; 53 misplaced cuts after titles removed; 408 entries given times from their own lines, tier 2 (from the sources) left for readers.
 5. "Mrs." and "Col." with a remap.
 6. The time-of-day pass.
 
