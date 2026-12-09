@@ -19,3 +19,5 @@ Passed over: nothing under R18. Appendices E and G (pp. 335–36, 344–46) are 
 R0: I disregarded no limit except any not in the brief or the owner's words; no kind of event was set aside. Fields not set: times (no hour in the pages), `at:` on the month-dated entries (Pfeiffer gives no day within the month); the days in `when` stand as the pages give them. Parts H and I untouched; the Feb. 2 entry and the Pawley-Dominican entry of H were not cited or edited.
 
 R59 self-check: ids claimed in the ledger first; no id renamed; the n field in the order primary record, works, Made public, To check, See, Names, Check; pinpoints are numbers; no Drive ids or file names in any note; no base used (no `edit` op); same-day `follows` only.
+
+Audited (Opus), Dec. 9, 2026: `notes/leftovers/small-readings-j-audit.md` gives every change made to the patch since, with its page; where it differs from this note (the counts, the date conflicts, notes 45–46, `at:`, Phillips's and Kennedy's keys, the year of release in "Made public:"), it is the later word.
