@@ -1689,3 +1689,109 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 2, 2026, late evening:** "Why are the agents ignoring R0? Is it still going in at the top of every brief?"
 
 **Dec. 3, 2026, evening:** "Claude, I like your take on name tags better. Can't we just give everyone with a name tag a name entry?"
+
+**Dec. 3, 2026, during the weekday pause:** "Immediate. Do we have the 建国以来刘少奇文稿? Should we?"
+
+**Dec. 3, 2026, during the weekday pause:** "Claude, I'm adding the 刘少奇文稿 to the shared folder, but my Google sleuthing suggests you're hallucinating on the scope of the 2018 edition of the nianpu" (quoting: the 1996 edition, 2 vols., 1898–1945 and 1946–1969; the 2018 expanded edition, 2 vols., 1898–1949).
+
+**Dec. 3, 2026, during the weekday pause:** "And the 周恩来文稿? Do we have that? Should we?"
+
+**Dec. 3, 2026, during the weekday pause:** "It looks like there are at least 13 volumes, taking us through December 1956, but I haven't seen anything past that. We're currently at 97% of our ceiling, so extend the pause to Monday at 5:00 p.m. Continue talking to me here about the project, though. That's 'immediate.' I've added the Zhou materials. What other document collections are available for these years of the PRC that we don't yet have on hand?"
+
+**Dec. 3, 2026, during the weekday pause:** "Claude... we have the RMRB and the Cankao xiaoxi... do we need Survey of the Mainland Press?"
+
+**Dec. 3, 2026, during the weekday pause:** "We should probably have a RMRB and a CKXX link for each day, as we do for the NYT. What are Hongqi and Xinhua banyuekan? The party theory journal and... what? Anyways. Claude, can you read and access the PDFs [here](https://www.bannedthought.net/China/Magazines/Hongqi/index.htm)? It looks like these fellows also have the [Peking Review](https://www.massline.org/PekingReview/). How useful is that, given everything else we already have?"
+
+**Dec. 3, 2026, during the weekday pause:** "\"... and the statistical collections of the 1980s\"? Such as?"
+
+**Dec. 3, 2026, during the weekday pause:** "Do we have any kind of coverage of how the Chinese press and statistical agencies were managed in our period? (And how they \"went off the rails,\" at least from a, you know, \"reality-based\" perspective?)"
+
+**Dec. 3, 2026, during the weekday pause:** "Is that the sum total of the relevant Chinese-language materials?"
+
+**Dec. 3, 2026, during the weekday pause:** "Is there a \"Renmin ribao[] history\"? I found the RMRB memoir collection and a history of Xinhua to 1949, but without the CJK or pinyin of the title of an RMRB official history, I'm not turning up much, and I wouldn't expect to turn up much with bare English keywords. (I don't have any Chinese, so it's hard to riff on your suggestions.)"
+
+**Dec. 3, 2026, during the weekday pause:** "How far does \"青春岁月\" take us?"
+
+**Dec. 3, 2026, during the weekday pause:** "Are you sure about downgrading the other nianpu volumes? That \"for earlier years they mostly compile books we have read or will read\"? What books?"
+
+**Dec. 3, 2026, during the weekday pause:** "We don't have the Deng nianpu?"
+
+**Dec. 3, 2026, during the weekday pause:** "Alright, Claude. You haven't run the analysis for Yu's Jiang or his Chen. You've only run it for his Kang. The RMRB should not be read first for the entire calendar span. Nor should the Hongqi. They're too long. Now, I would like you to attempt an analysis of Jiang and Chen, which \"wait . . . until their sources are counted\" (counted by whom?), but even before that, you should be able to estimate what share of the total citations in Yu's Kang belong to the \"long tail\" of 330 other titles, that \"long tail\" plus the RMRB and the Hongqi, right? What's that share?"
+
+**Dec. 3, 2026, during the weekday pause:** "Claude, just to check: Do *none* of the 57% of the notes that cite a work we've read cite works we *haven't* read? Is your \"about 42%\" the lower bound or the upper?"
+
+**Dec. 3, 2026, during the weekday pause:** "Do the official nianpu have citations to works?"
+
+**Dec. 3, 2026, during the weekday pause:** "Did Mao and those working towards the Chairman never take the opportunity to \"mess\" with the Central Archive? It never occurred to them to put together some Veritable Records and pulp the rest?"
+
+**Dec. 3, 2026, during the weekday pause:** "Are there no postcommunist Communists compiling Khrushchev, Kosygin, or Brezhnev nianpu? Scraping tougher and circulating samizdat wengao or wansui? I suppose that's not the shape of Russian ostalgie? The Secret Speech must have had a sort of \"chilling effect\" here. Perhaps too the want of anything much like the Continuous Revolution or the Mass Line in post-Stalinist Union and Bloc?"
+
+**Dec. 3, 2026, during the weekday pause:** "and also, I suppose, why it publishes at the cadence of academic work written without any institutional \"goosing\" (i.e., painfully slowly). What's left to read of the Rossiia. XX vek. Dokumenty series? In hand or otherwise? Are there anything like documentary compilations or comparable authorities (nianpu, official histories, statistical compilations, wengao, wansui) for the other socialist party-states? East Germany, Poland, Yugoslavia, Czechoslovakia, Romania, Hungary? Cuba? The DRV/WPV series we've read seem to have been quite useful."
+
+**Dec. 3, 2026, during the weekday pause:** "I'd like you or your agents to do a more thorough identification and inventory of these once we have enough tokens to do the work. Put it on the queue. What happened to the Yugoslav archives? (We didn't drop a bomb on them, did we?)"
+
+**Dec. 3, 2026, during the weekday pause:** "oh, okay, so all the erstwhile fraternal constituents of the former Federal Republic have a sort of tacit collusion omertà?"
+
+**Dec. 3, 2026, during the weekday pause:** "alright, but do we have any great épuration compilations from the folks west of the Curzon Line and left of the Danube? any scar literature? anything? do the Chinese care more about their history? or are there just more of them?"
+
+**Dec. 3, 2026, during the weekday pause:** "What's the deal with the Finns? They ever have to \"own up\" to anything?"
+
+**Dec. 3, 2026, during the weekday pause:** "The Soviets didn't take much in the peace, did they? A few islands in the Gulf and a bunch of Karelia?  What gives? They didn't have any Lublin Finns on hand?"
+
+**Dec. 5, 2026, during the weekday pause:** "What are the most cited works we have yet to procure?"
+
+**Dec. 5, 2026, during the weekday pause:** "Could you give me the full list in CSV? And could you make refreshing the list part of each build run? (Put that in the queue.)"
+
+**Dec. 6, 2026, during the weekday pause:** "You probably shouldn't write the date into the filename, right? Given the commit system, the monotonic ratchets of books read and books cited, and the virtues of an uncluttered file tree?"
+
+**Dec. 6, 2026, during the weekday pause:** "Claude, I've just added three volumes of 无产阶级文化大革命资料汇编 of recent date and unclear provenance to the shared Drive. What am I looking at?"
+
+**Dec. 6, 2026, during the weekday pause:** "Is there a reason to freely cite the compilations of Maoist enthusiasts of 1969 and treat the compilations of Maoist enthusiasts of 2012 as nullities?"
+
+**Dec. 6, 2026, during the weekday pause** (sending the README of a Cultural Revolution book list): "What in this collection is useful to us? What would be most useful to us?"
+
+**Dec. 6, 2026, during the weekday pause:** "We don't like the local memoirs? Or the Lin Biao books? We're stuck in Zhongnanhai for the span? And here I thought we would be learning from practice. From the masses, to the masses?"
+
+**Dec. 6, 2026, during the weekday pause:** "why do you keep doing that lol" / "it's the best part of Yang Jisheng and Dikötter!"
+
+**Dec. 6, 2026, during the weekday pause:** "Here's another possibly-big task for the queue: Could we have a "read" flag on the entries, keyed to the version, pushed and updated somewhere in the browser's user storage? How hard would that be? What's the best/standard practice here? (Remember your instructions about not reinventing the wheel or "rolling your own" versions of standard code.)"
+
+**Dec. 6, 2026, during the weekday pause:** "hold up. I don't want to have to click 80,000 entries. multiple times! is that what you're asking me to do?"
+
+**Dec. 6, 2026, during the weekday pause:** "don't give me "mark all as read" or "mark this page read" buttons. do give me unread items counts somewhere. (everywhere? we might reasonably put them with every heading, year, month, day, intercalary day, including those on Names, Places, and Threads pages. right?)"
+
+**Dec. 6, 2026, during the weekday pause:** "Do you know what our repository author meant by "尽管杨继绳先生作为自由派，并且是水准比较低的自由派，"? Particularly "并且是水准比较低的自由派". (What's the opposite? Is there a 高的自由派?)"
+
+**Dec. 6, 2026, during the weekday pause:** "Is there one axis in China's political-discursive community or two? (That is, do the "hawks" and "doves" sort naturally on the right-left axis, or not?)"
+
+**Dec. 6, 2026, during the weekday pause:** "So the ROC axis is orthogonal to the PRC axis? The KMT is "right" on markets and foreign relations and "left" on authority and values, while the DPP is "left" on markets and foreign relations (from a Formosan standpoint) and "right" on authority and values? That must confuse the Mainlanders."
+
+**Dec. 6, 2026, during the weekday pause:** "Right, that's what I meant by "right" and "left" on foreign relations from a Formosan perspective. The identitarian framing you're putting first seems downstream of the geopolitics to me."
+
+**Dec. 6, 2026, during the weekday pause:** "By the same token, I'm sure PRC rightists and leftists "Both . . . want the [Russian and other US-counterbalancing ties]," and their real divide is on the "softness" or "hardness" of their attitude to their geopolitical adversary in the US and threats/interests in the PRC near abroad."
+
+**Dec. 6, 2026, during the weekday pause:** "I think you're hallucinating/wishcasting a bit re Chinese "liberals." "In the PRC the contested question is the domestic order itself: one-party rule, how far markets go, whether rights are real. Liberals want the American tie largely because they want something like the American model at home." What year is it? Is it 1987?"
+
+**Dec. 6, 2026, during the weekday pause:** "Claude, I've been paging though issues of The Economist from 1962 and 1968 and it seems like... the authors don't really know all that much? It's very smooth, very good-looking, very confident, but... not particularly "information-rich"?"
+
+**Dec. 6, 2026, during the weekday pause:** "Claude... we've already gone over Keesing's... I had trouble finding more than one volume, and after reading that volume? Not a fan."
+
+**Dec. 6, 2026, during the weekday pause:** "Is there anything like CQ Weekly or your other volumes for the, you know, First World? Or the Third? Or any of their members? France, West Germany, Italy, Japan?"
+
+**Dec. 6, 2026, during the weekday pause:** "FBIS has a few runs of individual volumes that can be sourced via HathiTrust and Google Books. But I think you're run into trouble with a number of your parliamentary, cabinet, and Japanese sources? You should search up your notes on those and edit whatever matter you first grepped for to include a (not-human-readable) pointer and warning for yourself. Do that for the Keesing's too."
+
+**Dec. 6, 2026, during the weekday pause:** "What does the literature on the matters we've just added from the 1960 FRUS pass look like?" Then, interrupting: "Claude... use your recall and your thinking here... heck, you can even use "search"! I'm asking you this *because* FRUS is so sparing in its citations to the secondary literature."
+
+**Dec. 8, 2026, about 4:25 p.m. PT, during the weekday pause:** "Claude, what does your current queue look like?" Then: "Could you schedule a trial of "Sonnet reader and Sonnet audit" vs "Sonnet reader and Opus audit" before the first reading job? I can't quite figure out where the first reading job falls on your quoted queue, since *all* the new Chinese reading seems to have been filed ahead of *any* existing reading—which has disappeared?—but the list ends by saying the Chinese industry tables come in "once the FRUS, Center and Chinese press reading covers the span.""
+
+**Dec. 8, 2026, about 4:40 p.m. PT, during the weekday pause:** "But items 1, 2, and 3 go ahead of all these items?"
+
+**Dec. 8, 2026, about 4:50 p.m. PT, during the weekday pause:** "Uh, no, don't do that. Please do put items 1, 2, and 3 first. The layout items and queued requests do, in fact, take priority over current reading. They also take priority over the trial. The trial should be done before future reading batches, but there's no reason to put it ahead of the layout changes or script jobs. I'm skeptical that your script items can be done concurrently with heavy reading jobs without added cost on the backend. You seem to be tripping over yourself a bit here. Is there an issue with the handoff documents? Can you clean them up, your questions by me if anything in them is unclear, but telling me your default position?"
+
+**Dec. 8, 2026, about 5:08 p.m. PT:** "Your default answers to questions 1 and 2 are correct. I'm confused by your question 3. What can't you resume? How does starting a new scheduled task (which you can do) differ from restarting the canceled one (which you can't)? Is there a difference?"
+
+**Dec. 8, 2026, about 5:12 p.m. PT:** "You should probably put the inventory pass ahead of everything but the audits."
+
+**Dec. 8, 2026, about 5:26 p.m. PT:** "Oh, by inventory I meant inventory of the new additions to the shared Drive folder. Don't stop the collections inventory job, but leave the rest of the work for it at the bottom of the queue."
+
+**Dec. 8, 2026, about 6:10 p.m. PT:** "I think you overread my \"ahead\". I don't ordinarily intend it as a blocker or dependency. Context cues. Does it make sense to treat this as a blocker or dependency? Please run the check, build, PR, and merge concurrently. Continue with the rest of the queue. (That shouldn't wait on the check, build, PR, or merge, should it? Those should be running in the background, AIUI, no?) I'd like to get to the read flags."

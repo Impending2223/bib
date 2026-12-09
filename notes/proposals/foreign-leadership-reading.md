@@ -43,9 +43,9 @@ Histories: Chen Jian, *Mao's China and the Cold War* (H, read, `w.jian-maos-chin
 
 | work | mark |
 |---|---|
-| Hansard, both Houses | O: [hansard.parliament.uk](https://hansard.parliament.uk/) |
-| Cabinet conclusions, CAB 128/34–44 (1960–69) | O: free PDFs piece by piece in [Discovery](https://discovery.nationalarchives.gov.uk/) (e.g. CAB 128/37/6), 10 a basket, 100 in 30 days; ? the piece numbers by year to confirm |
-| *Keesing's Contemporary Archives* | P (Keesing's World News Archive, subscription) |
+| Hansard, both Houses | O: [hansard.parliament.uk](https://hansard.parliament.uk/) | <!-- ACCESS: sources/access.yaml#hansard -->
+| Cabinet conclusions, CAB 128/34–44 (1960–69) | O: free PDFs piece by piece in [Discovery](https://discovery.nationalarchives.gov.uk/) (e.g. CAB 128/37/6), 10 a basket, 100 in 30 days; ? the piece numbers by year to confirm | <!-- ACCESS: sources/access.yaml#discovery -->
+| *Keesing's Contemporary Archives* | P (Keesing's World News Archive, subscription) | <!-- ACCESS: sources/access.yaml#keesings -->
 | *The Times* (Gale) | P (subscription) |
 | *The Macmillan Diaries*, vol. II (Catterall ed., 2011) | H, `w.macmillan-diaries` |
 
@@ -55,12 +55,12 @@ Histories and diaries: Horne, *Macmillan 1957–1986* (P, `w.horne-macmillan-195
 
 | work | mark |
 |---|---|
-| *Journal officiel*, Débats, Assemblée nationale | O: [archives.assemblee-nationale.fr](https://archives.assemblee-nationale.fr/1/cri/1958-1959-ordinaire1/001.pdf), every sitting since 1958 by legislature (`/1/` … `/4/cri/`), with the tables |
-| *Journal officiel*, Lois et décrets | P; ? whether Gallica or Légifrance opens 1960–69 |
+| *Journal officiel*, Débats, Assemblée nationale | O: [archives.assemblee-nationale.fr](https://archives.assemblee-nationale.fr/1/cri/1958-1959-ordinaire1/001.pdf), every sitting since 1958 by legislature (`/1/` … `/4/cri/`), with the tables | <!-- ACCESS: sources/access.yaml#assemblee -->
+| *Journal officiel*, Lois et décrets | P; ? whether Gallica or Légifrance opens 1960–69 | <!-- ACCESS: sources/access.yaml#legifrance -->
 | de Gaulle, *Discours et messages*, vols. III–V (Plon, 1970): *Avec le renouveau* (1958–62), *Pour l'effort* (1962–65), *Vers le terme* (1966–69) | P, no card; ? the cut between III and IV |
 | de Gaulle, *Lettres, notes et carnets*: t. 8 (June 1958–Dec. 1960), 9 (Jan. 1961–Dec. 1963; 1986), 10 (Jan. 1964–June 1966), 11 (July 1966–Apr. 1969; 1987) | P, no card; ? t. 8 and 10's years |
 | Peyrefitte, *C'était de Gaulle*, 3 vols. (1994–2000) | P, `w.peyrefitte-cetait-de-gaulle` |
-| *Documents diplomatiques français*, two tomes a year | H: 1960 I and II, 1961 (one tome), 1962 (one tome), 1964 II, and a 1954–61 volume; ? which tome of 1961 and 1962 (the filenames cut it off; they carry Gallica ark ids, `bd6t…`, so Gallica may open the series: ? not reached, 403). The rest of 1961–69 P |
+| *Documents diplomatiques français*, two tomes a year | H: 1960 I and II, 1961 (one tome), 1962 (one tome), 1964 II, and a 1954–61 volume; ? which tome of 1961 and 1962 (the filenames cut it off; they carry Gallica ark ids, `bd6t…`, so Gallica may open the series: ? not reached, 403). The rest of 1961–69 P | <!-- ACCESS: sources/access.yaml#gallica -->
 | *L'Année politique, économique, sociale et diplomatique en France* (annual chronicle) | P, no card |
 | Foccart, *Journal de l'Élysée*, vols. 1–2 (1997–98), 1965–69 | P, no card |
 
@@ -70,10 +70,10 @@ Histories: Lacouture, *De Gaulle*, vol. 3, *Le souverain* (1986) (P, no card); J
 
 | work | mark |
 |---|---|
-| Deutscher Bundestag, *Plenarprotokolle*, 3.–5. Wahlperiode | O: [dserver.bundestag.de/btp/04/04178.pdf](https://dserver.bundestag.de/btp/04/04178.pdf) (pattern `btp/WP/WPNNN.pdf`) |
-| *Die Kabinettsprotokolle der Bundesregierung*, Bände 13–22 (1960–69; Band n = year 1947 + n, from Band 26 = 1973) | O: [kabinettsprotokolle.bundesarchiv.de](https://kabinettsprotokolle.bundesarchiv.de/); ? 1969's volume online |
-| *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* (AAPD), a volume a year | H 1961–68 (8 vols., Drive); also O on De Gruyter, open access per DOAB for [1963](https://www.degruyterbrill.com/document/doi/10.1524/9783486718294/html), 1968, 1969 (? the others); 1969 P or O; ? whether a 1960 volume exists |
-| *Archiv der Gegenwart*; the *Bulletin* of the Presse- und Informationsamt | P, no cards |
+| Deutscher Bundestag, *Plenarprotokolle*, 3.–5. Wahlperiode | O: [dserver.bundestag.de/btp/04/04178.pdf](https://dserver.bundestag.de/btp/04/04178.pdf) (pattern `btp/WP/WPNNN.pdf`) | <!-- ACCESS: sources/access.yaml#bundestag -->
+| *Die Kabinettsprotokolle der Bundesregierung*, Bände 13–22 (1960–69; Band n = year 1947 + n, from Band 26 = 1973) | O: [kabinettsprotokolle.bundesarchiv.de](https://kabinettsprotokolle.bundesarchiv.de/); ? 1969's volume online | <!-- ACCESS: sources/access.yaml#kabinettsprotokolle -->
+| *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* (AAPD), a volume a year | H 1961–68 (8 vols., Drive); also O on De Gruyter, open access per DOAB for [1963](https://www.degruyterbrill.com/document/doi/10.1524/9783486718294/html), 1968, 1969 (? the others); 1969 P or O; ? whether a 1960 volume exists | <!-- ACCESS: sources/access.yaml#degruyter -->
+| *Archiv der Gegenwart*; the *Bulletin* of the Presse- und Informationsamt | P, no cards | <!-- ACCESS: sources/access.yaml#archiv-der-gegenwart -->
 | The CDU Bundesvorstand's protocols (Buchstab ed., 1961–65 and 1965–69 vols.); Krone, *Tagebücher*, vol. 2 (1961–66) | P, no cards; ? the editions' years |
 
 Histories: H.-P. Schwarz, *Adenauer: Der Staatsmann 1952–1967* (1991) (P, no card); Hildebrand, *Von Erhard zur Großen Koalition 1963–1969* (1984) (P, no card); Gassert, *Kurt Georg Kiesinger* (2006) (P, no card); Granieri (P, `w.granieri-ambivalent-alliance`). Memoirs carded, not held: Adenauer, *Erinnerungen 1959–1963*; Brandt, *Begegnungen und Einsichten*.
@@ -87,7 +87,7 @@ Histories: H.-P. Schwarz, *Adenauer: Der Staatsmann 1952–1967* (1991) (P, no c
 | *Học Tập*: JPRS, *Translations from Hoc tap*, 1963–67 | O? ([HathiTrust record](https://catalog.hathitrust.org/Record/103128916): ? full view); `w.serv-translations-from-hoc-tap` |
 | Lê Duẩn, *Thư vào Nam* (1985) | P, `w.duan-thu-vao-nam` |
 | *Hồ Chí Minh toàn tập* (2011), the volumes for 1959–69 | P; card for vol. 3 only (`w.minh-ho-chi-minh-toan`); ? the volume numbers |
-| FBIS, *Daily Report* (Hanoi radio, VNA) | P (Readex) |
+| FBIS, *Daily Report* (Hanoi radio, VNA) | P (Readex) | <!-- ACCESS: sources/access.yaml#fbis -->
 | Lê Mậu Hãn, the Party's congresses and plenums (a reference chronology) | P, `w.han-dang-cong-san-viet` |
 | Lê Thanh Nghị's report on his 1965 talks (VNA Center 3) | H `1Z6xzA91mmdvxxQON7m8O1RMkhphmDYqb` (a witness, not a card) |
 

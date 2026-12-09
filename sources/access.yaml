@@ -1,0 +1,126 @@
+# Source access registry: for the session and its agents, not for the site. Read before proposing, fetching or
+# citing any source below. Each key is the target of an "ACCESS:" marker left where a search for the source lands
+# (a card's `access:` field; a trailing comment in sources/provenance.yaml; an HTML comment in a note).
+# status: ok (answers from the container) | blocked (refused here: the owner fetches) | partial | dead-end.
+# tested: the date of the last test from the container (curl through the proxy, a browser user agent).
+# Made Dec. 6, 2026 (the owner: "search up your notes on those and edit whatever matter you first grepped for to
+# include a (not-human-readable) pointer and warning for yourself").
+
+keesings:
+  names: ["Keesing's Contemporary Archives", "Keesing's", Keesings, "Keesing's World News Archive"]
+  status: dead-end
+  tested: 2026-11-26
+  held: "vol. 14, 1963-64 (Drive; on loan per notes/procurement.md); no other volume found by the owner"
+  warn: "Already ruled: owner-rulings 64 (not read first, not an authority; cited as a newspaper). The owner read vol. 14: 'Not a fan.' (Dec. 6). Do not propose it again as a find or a model."
+  see: [notes/owner-rulings.md#64, notes/owner-brief.md (Dec. 6)]
+
+archiv-der-gegenwart:
+  names: ["Archiv der Gegenwart"]
+  status: dead-end
+  warn: "Keesing's German twin, the same digest form. See keesings."
+
+mofa:
+  names: [mofa.go.jp, "Diplomatic Bluebook", "Gaikō seisho", "Waga gaikō no kinkyō", "Japan's Foreign Ministry"]
+  status: blocked
+  tested: 2026-12-06
+  result: "403 (also refused Nov. 13)"
+  warn: "Do not list the Bluebook as 'online at the Ministry' without this. Another route: NDL Digital Collections (dl.ndl.go.jp answers, 200; holdings untested) or the owner."
+  see: [notes/proposals/east-asia-reading.md]
+
+kokkai:
+  names: [kokkai.ndl.go.jp, "Kokkai kaigiroku", "the Diet's minutes"]
+  status: ok
+  tested: 2026-12-06
+  result: "the API answers (200): /api/meeting_list?nameOfHouse=...&from=...&until=..."
+
+hansard:
+  names: [Hansard, "HC Deb", "HL Deb", hansard.parliament.uk, api.parliament.uk]
+  status: partial
+  tested: 2026-12-06
+  result: "api.parliament.uk/historic-hansard (to 2005) answers, 200; hansard.parliament.uk refuses, 403"
+  warn: "Link and read the historic site only."
+
+discovery:
+  names: [discovery.nationalarchives.gov.uk, "CAB 128", "Cabinet conclusions", "The National Archives Discovery"]
+  status: blocked
+  tested: 2026-12-06
+  result: "202, empty body, x-amzn-waf-action: challenge (a script check a plain fetch cannot pass); a headless browser untested"
+  warn: "Do not plan a CAB 128 reading as 'free PDFs' from here; the owner downloads the pieces."
+
+kabinettsprotokolle:
+  names: [kabinettsprotokolle.bundesarchiv.de, Kabinettsprotokolle, w.kabinettsprotokolle]
+  status: partial
+  tested: 2026-12-06
+  result: "200, but the page is a script application (Angular): a plain fetch gets the shell, no text; its data API not found; a headless browser untested"
+  warn: "0 cites in the calendar (a grep for 'Kabinettsprotokolle' near the card ids also matches w.kabaservice-rule-and-ruin: 643 false hits, Dec. 6)."
+
+bundestag:
+  names: [dserver.bundestag.de, Plenarprotokolle, "Verhandlungen des Deutschen Bundestages"]
+  status: ok
+  tested: 2026-12-06
+  result: "the PDFs answer, 200 (btp/WP/WPNNN.pdf)"
+
+assemblee:
+  names: [archives.assemblee-nationale.fr, "Journal officiel, Débats", "Assemblée nationale"]
+  status: blocked
+  tested: 2026-12-06
+  result: "the connection hangs and times out (25 s) through the proxy"
+  warn: "Listed as 'O' in the foreign-leadership plan; not reachable from here. The owner fetches, or retry once."
+
+legifrance:
+  names: [legifrance.gouv.fr, "Journal officiel, Lois et décrets"]
+  status: blocked
+  tested: 2026-12-06
+  result: "403"
+
+gallica:
+  names: [gallica.bnf.fr, Gallica]
+  status: blocked
+  tested: 2026-12-06
+  result: "403 (also 403 for the DDF's ark ids, Nov. 11-12)"
+
+hathitrust:
+  names: [babel.hathitrust.org, catalog.hathitrust.org, HathiTrust]
+  status: blocked
+  tested: 2026-12-06
+  result: "403, pages and the catalogue API alike"
+  warn: "The owner fetches (notes/procurement.yaml save_as names; reading-a-copy.md, page-text archives). FBIS runs on HathiTrust (the owner, Dec. 6) come this way."
+
+google-books:
+  names: [books.google.com, "Google Books"]
+  status: partial
+  tested: 2026-12-06
+  result: "the search feed answers (200); item pages and full-view downloads untested"
+  warn: "FBIS runs on Google Books (the owner, Dec. 6): test an item before planning on it."
+
+fbis:
+  names: [FBIS, "Daily Report", "Foreign Broadcast Information Service"]
+  status: partial
+  tested: 2026-12-06
+  warn: "Readex is a subscription. Individual volumes are on HathiTrust (blocked here: the owner fetches) and Google Books (see google-books)."
+
+degruyter:
+  names: [degruyterbrill.com, "De Gruyter"]
+  status: blocked
+  tested: 2026-12-06
+  result: "202, empty body (a script check)"
+  warn: "The AAPD open-access volumes there are not reachable from here; the Drive holds 1961-68."
+
+eparlib:
+  names: [eparlib.nic.in, "Lok Sabha Debates", "Rajya Sabha"]
+  status: blocked
+  tested: 2026-12-06
+  result: "the connection times out (25 s)"
+
+camera:
+  names: [storia.camera.it, legislature.camera.it, "Atti parlamentari"]
+  status: ok
+  tested: 2026-12-06
+  result: "storia.camera.it 200; legislature.camera.it 302 (a redirect, untested beyond)"
+
+nato:
+  names: [archives.nato.int]
+  status: blocked
+  tested: 2026-10-23
+  result: "connection reset Oct. 22; 'Verifying you are human' on every path Oct. 23"
+  see: [notes/leads.md]
