@@ -261,6 +261,30 @@ entries:
       - 1968-07-01T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1968-07-01.china-leadership-3
+    when: July 1
+    date: '1968-07-01'
+    place: peking
+    thread: china-leadership
+    c: Jiang Qing, after presiding over a performance of *Shajiabang* in the Great Hall for the party's anniversary, tells Wang Dongxing her teeth have ached for several days and asks for a doctor. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 494–95; [[w.zhisui-mao-zedong-siren-yisheng]], 476 (*Shajiabang*; the teeth). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Jiang Qing, Wang Dongxing, Li Zhisui. Check: the hour; Li has the evening, after the performance.'
+    tags: [polity:prc, vis:only:prc, name:jiang-qing, name:wang-dongxing, name:li-zhisui]
+    time_range:
+      - 1968-07-01T14:00Z
+      - 1968-07-01T16:00Z
+    time_band: night
+    time_zone: Asia/Shanghai
+    range_basis: record
+  - id: cal.1968-07-01.china-leadership-4
+    when: July 1
+    date: '1968-07-01'
+    place: peking
+    thread: china-leadership
+    follows:
+      - cal.1968-07-01.china-leadership-3
+    c: Wang Dongxing sends for Li Zhisui, who says it is a matter for a dentist. Wang tells him to find her one and to use the occasion to ease relations with her; Li agrees. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 495. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Wang Dongxing, Jiang Qing, Li Zhisui.'
+    tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:jiang-qing, name:li-zhisui]
   - id: cal.1968-07-02.defense
     when: July 2
     date: '1968-07-02'
@@ -5527,6 +5551,17 @@ entries:
         - 'w.yang-jisheng-tiandi-fanfu I, 514: all'
         - 'via w.yang-jisheng-tiandi-fanfu I, 514 n.54: all'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1968-07-28.china-mao
+    when: July 28
+    date: '1968-07-28'
+    time: 1968-07-27T20:00Z
+    time_approx: true
+    place: peking
+    thread: china-mao
+    c: Li Zhisui, soaked and exhausted, is brought by Mao's driver Zhang Zhengji to the Great Hall of the People. Mao, sitting reading in Room 118, rises, takes both his hands and asks if he is hurt. Li says three people were hurt by bombs. Wang Dongxing reports one killed and two expected to recover. Mao tells Li to change and rest, and invites him to the meeting with the student leaders. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 501. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1968-07-28.china-leadership]]. Names: Li Zhisui, Mao Zedong, Wang Dongxing. Check: the hour; Li has the driver find him at about four in the morning, before the drive to the Great Hall.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, name:mao-zedong, name:wang-dongxing]
+    time_zone: Asia/Shanghai
   - id: cal.1968-07-29.vietnam
     when: July 29
     date: '1968-07-29'
@@ -7425,9 +7460,9 @@ entries:
     place: peking
     thread: china-leadership
     follows:
-      - cal.1968-07.china-leadership-21
+      - cal.1968-07.china-leadership-24
     c: 'The military''s Academy of Medical Science, to which Lin Biao delivered Jiang Qing''s medicine, reports that the contents match the label: no poison. Shown the report by Ye Qun, Jiang Qing throws the medicine and the report on the floor; the report, she says, is a "bad element''s". Ye Qun leaves both with Wang Dongxing. By Li Zhisui''s account.'
-    n: '[[w.zhisui-private-life-of-chairman]], 497. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1968-07.china-leadership-17]]. Names: Lin Biao, Jiang Qing, Ye Qun, Wang Dongxing, Li Zhisui.'
+    n: '[[w.zhisui-private-life-of-chairman]], 497. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). The order: after [[cal.1968-07.china-leadership-24]], [[w.zhisui-private-life-of-chairman]], 497. See [[cal.1968-07.china-leadership-17]]. Names: Lin Biao, Jiang Qing, Ye Qun, Wang Dongxing, Li Zhisui.'
     tags: [polity:prc, vis:only:prc, name:lin-biao, name:ye-qun, name:jiang-qing, name:wang-dongxing, name:li-zhisui]
   - id: cal.1968-07.china-leadership-22
     when: July, after the 7th
@@ -7446,6 +7481,77 @@ entries:
     at: after 1968-07-20
     place: peking
     thread: china-leadership
-    c: 'Mao, to Zhou Enlai, who has brought him Jiang Qing''s signed statement and defended Li Zhisui: Li is with him day and night; if he were a counterrevolutionary he would harm Mao, not her. Some of Mao''s own sleeping pills are fake, so that he takes fewer real ones. The arrest Jiang Qing asked of Zhou does not go forward. By Li Zhisui''s account.'
-    n: '[[w.zhisui-private-life-of-chairman]], 498. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1968-07.china-leadership-17]]. Names: Mao Zedong, Zhou Enlai, Jiang Qing, Li Zhisui. Check: the day; the book has only "some two weeks after the event".'
+    c: 'Mao, to Zhou Enlai, who has brought him Jiang Qing''s signed statement and defended Li Zhisui: Li is with him day and night; if he were a counterrevolutionary he would harm Mao, not her. Some of Mao''s own sleeping pills are fake, so that he takes fewer real ones. The arrest Jiang Qing asked of Zhou does not go forward.{2} Zhou had told Mao that Li is well known in Zhongnanhai from his long work with Group One; his work may fall short, but he would never do harm on purpose.{4} By Li Zhisui''s account.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.zhisui-private-life-of-chairman]], 498. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Check: the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 479) has Zhou see Mao the same night and Mao agree then; the English (498) has Mao agree some two weeks after. See [[cal.1968-07.china-leadership-17]]. Names: Mao Zedong, Zhou Enlai, Jiang Qing, Li Zhisui. Check: the day; the book has only "some two weeks after the event".'
+    src:
+      c: a3114c16
+      rows:
+        - 'w.zhisui-private-life-of-chairman 498: 2, 4, 3'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:zhou-enlai, name:jiang-qing, name:li-zhisui]
+  - id: cal.1968-07.china-leadership-28
+    when: July, after the 1st
+    date: 1968-07
+    at: after 1968-07-01
+    place: peking
+    thread: china-leadership
+    c: Li Zhisui has Directors Hong and Zhu of the oral department of the PLA General Hospital (301) move into Diaoyutai with him to treat Jiang Qing. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 495; [[w.zhisui-mao-zedong-siren-yisheng]], 476 (the names). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1968-07-01.china-leadership-4]]. Names: Li Zhisui, Jiang Qing. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, name:jiang-qing]
+  - id: cal.1968-07.china-leadership-23
+    when: July, after the 7th
+    date: 1968-07
+    at: after 1968-07-07
+    place: peking
+    thread: china-leadership
+    follows:
+      - cal.1968-07.china-leadership-17
+    c: 'Told by Wang Dongxing to go back to the Beijing Textile Factory, Li Zhisui, finding Lillian out at work, leaves her a note: he must go away a while. He stays at the factory two weeks without news. By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 496. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1968-07.china-leadership-17]]. Names: Wang Dongxing, Li Zhisui. Check: the day. Check: the factory; the English has the Beijing Textile Factory, the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 478) the Beijing General Knitting Mill.'
+    tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:li-zhisui]
+  - id: cal.1968-07.china-leadership-24
+    when: July, after the 7th
+    date: 1968-07
+    at: after 1968-07-07
+    place: peking
+    thread: china-leadership
+    follows:
+      - cal.1968-07.china-leadership-21
+    c: Ye Qun, sure Jiang Qing will take only a report that the medicine is poisonous, telephones Wang Dongxing. Wang tells her to have a genuine analysis made by qualified technicians and to give Jiang the result as it comes. The medicine came from a pharmacy under the Central Garrison Corps, not from Li, so responsibility is Wang's. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 497. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1968-07.china-leadership-21]]. Names: Ye Qun, Wang Dongxing, Jiang Qing, Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:ye-qun, name:wang-dongxing, name:jiang-qing, name:li-zhisui]
+  - id: cal.1968-07.china-leadership-25
+    when: July, after the 7th
+    date: 1968-07
+    at: after 1968-07-07
+    place: peking
+    thread: china-leadership
+    follows:
+      - cal.1968-07.china-leadership-22
+    c: Jiang Qing shows Zhou Enlai her staff's signed statement and asks him to order Li Zhisui's arrest. Zhou answers that Li is Mao's personal physician and the order would have to come from Mao. She urges him to see Mao. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 498. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1968-07.china-leadership-18]]. Names: Jiang Qing, Zhou Enlai, Mao Zedong, Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:jiang-qing, name:zhou-enlai, name:mao-zedong, name:li-zhisui]
+  - id: cal.1968-07.china-leadership-29
+    when: July, after the 7th
+    date: 1968-07
+    at: after 1968-07-07
+    place: peking
+    thread: china-leadership
+    follows:
+      - cal.1968-07.china-leadership-25
+    c: 'Zhou Enlai, back from Jiang Qing, telephones Wang Dongxing. Wang urges him to lay the whole matter before Mao. He will not raise it himself: the medicine came from the Guards'' pharmacy, under his charge. By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 498; [[w.zhisui-mao-zedong-siren-yisheng]], 479 (the telephone call). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Zhou Enlai, Jiang Qing, Wang Dongxing, Mao Zedong, Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:jiang-qing, name:wang-dongxing, name:mao-zedong, name:li-zhisui]
+  - id: cal.1968-07.china-leadership-27
+    when: July, after the 20th
+    date: 1968-07
+    at: after 1968-07-20
+    place: peking
+    thread: china-leadership
+    follows:
+      - cal.1968-07.china-leadership-19
+    c: About two weeks after the extraction Li Zhisui leaves the factory to see Wang Dongxing and learns what has happened. Wang tells him he cannot go home and must stay at the Beijing Textile Factory, sending the medic Li for him if trouble comes. Li stays there more than two months. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 498. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Wang Dongxing, Li Zhisui. Check: the day; Li was at the factory still on July 27.'
+    tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:li-zhisui]

@@ -57,12 +57,13 @@ entries:
     thread: china
     also: [comecon]
     c: Nixon, on his world tour, asks Romania's Ceaușescu to convey the same belief to the Chinese leaders.
-    n: '[FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20) (the editorial note, the volume''s p. 52, the book''s n.44: on Aug. 2 Nixon tells Ceausescu that "we would welcome your playing a mediating role between us and China," citing the memorandum of conversation of Aug. 2–3; not the book''s words); [[w.jian-zhou-enlai]], 625 ("During his world tour in summer 1969"). Made public: [FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20), the editorial note (2006). To check: Memorandum of conversation, Nixon and Ceausescu, Aug. 2–3, 1969, Nixon Presidential Materials, NSC Files, Box 1023 (cited by [FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20)). See [[cal.1969-08.china]]. Names: Nixon, Ceaușescu.'
+    n: '[FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20) (the editorial note, the volume''s p. 52, the book''s n.44: on Aug. 2 Nixon tells Ceausescu that "we would welcome your playing a mediating role between us and China," citing the memorandum of conversation of Aug. 2–3; not the book''s words); [[w.jian-zhou-enlai]], 625 ("During his world tour in summer 1969"). [[w.zhisui-private-life-of-chairman]], 515 (that Nixon sent word through Ceaușescu). Made public: [FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20), the editorial note (2006). To check: Memorandum of conversation, Nixon and Ceausescu, Aug. 2–3, 1969, Nixon Presidential Materials, NSC Files, Box 1023 (cited by [FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20)). See [[cal.1969-08.china]]. Names: Nixon, Ceaușescu.'
     src:
       c: 4a77af80
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1969-76v17/d20: ?'
         - 'w.jian-zhou-enlai 625: all'
+        - 'w.zhisui-private-life-of-chairman 515: ?'
     tags: [polity:us, polity:ro, name:nixon-richard-m, name:ceausescu-nicolae, vis:only:us+ro, ok:fields-place]
   - id: cal.1969-08-03.china-leadership
     when: Aug. 3, 6
@@ -867,10 +868,29 @@ entries:
     thread: china
     also: [south-asia]
     c: Nixon, on his world tour, asks Pakistan's President Yahya Khan to convey to the Chinese leaders his belief that Asia could not "move forward" while a nation as large as China remained isolated.
-    n: '[FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20) (the editorial note, the volume''s pp. 51–52, the book''s n.44: on the trip of July 24–Aug. 3 "the most serious discussion occurred in Pakistan," Nixon agreeing with Yahya that China should be engaged in the international community; Haldeman''s diary of Aug. 2 on Nixon''s impression of Yahya; not the book''s words, not the day); [[w.jian-zhou-enlai]], 625 ("During his world tour in summer 1969"). Made public: [FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20), the editorial note (2006). Names: Nixon, Yahya Khan. Check: the day; the note gives the trip and Haldeman''s entry of Aug. 2, not the day of the talk.'
+    n: '[FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20) (the editorial note, the volume''s pp. 51–52, the book''s n.44: on the trip of July 24–Aug. 3 "the most serious discussion occurred in Pakistan," Nixon agreeing with Yahya that China should be engaged in the international community; Haldeman''s diary of Aug. 2 on Nixon''s impression of Yahya; not the book''s words, not the day); [[w.jian-zhou-enlai]], 625 ("During his world tour in summer 1969"). [[w.zhisui-private-life-of-chairman]], 515 (that Nixon sent word through Yahya Khan). Made public: [FRUS 1969–76, XVII, doc. 20](https://history.state.gov/historicaldocuments/frus1969-76v17/d20), the editorial note (2006). Check: Li Zhisui (515) gives the message, through Yahya Khan and Ceaușescu, as no support for the Soviet plan of collective Asian security and opposition to a surgical strike on China. Names: Nixon, Yahya Khan. Check: the day; the note gives the trip and Haldeman''s entry of Aug. 2, not the day of the talk.'
     src:
       c: c7c12f88
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1969-76v17/d20: ?'
         - 'w.jian-zhou-enlai 625: all'
+        - 'w.zhisui-private-life-of-chairman 515: ?'
     tags: [polity:us, polity:pk, name:nixon-richard-m, vis:only:us+pk, ok:fields-place, name:yahya-khan]
+  - id: cal.1969-08.china-mao
+    when: Aug., after the 2nd
+    date: 1969-08
+    at: after 1969-08-02
+    thread: china-mao
+    c: 'Mao, told of Nixon''s assurances: what collective Asian security system? It is an Asian war system, meant to attack China. By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 515. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1969-08-02.china]]. Names: Mao Zedong, Richard Nixon, Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:nixon-richard-m, name:li-zhisui]
+  - id: cal.1969-08.china-mao-2
+    when: Aug., after the 2nd
+    date: 1969-08
+    at: after 1969-08-02
+    thread: china-mao
+    follows:
+      - cal.1969-08.china-mao
+    c: 'Mao, of the Soviet Union: China''s atom bombs and missiles may not reach the United States, but they easily reach the Soviet Union. By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 515. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui]
