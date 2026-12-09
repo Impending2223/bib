@@ -1801,3 +1801,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 8, 2026, evening:** "Could you preview your alternatives for me? And could we indicate which entries have been "read" or not by changing the permalink icon from an empty box (read) to a full box (unread)?"
 
 **Dec. 8, 2026, evening:** "Go with A, with the permalink read marks. Push, check, build, PR and merge in the background. Are we ready for the Sonnet/Sonnet trial?"
+
+**Dec. 8, 2026, evening:** "Could you start the Opus check on the, uh, other inventory?"
