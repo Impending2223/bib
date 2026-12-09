@@ -18,28 +18,6 @@ ops:
       - name:chervonenko-stepan-v
 - add:
     entry:
-      id: cal.1961-05.soviet-union-5
-      when: May
-      date: 1961-05
-      thread: soviet-union
-      c: The Soviet Union withdraws the eight submarines stationed off Albania's coast, leaving its defense exposed.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 252 (May); 253 (puts the withdrawal from the Vlorë naval base in March). Check: the day.'
-      tags:
-      - polity:prc
-      - vis:only:prc
-- add:
-    entry:
-      id: cal.1961-05.soviet-union-6
-      when: May
-      date: 1961-05
-      thread: soviet-union
-      c: The Soviet Union announces that it stops all aid to Albania.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 253. Check: the day. See [[cal.1961-05.soviet-union-5]].'
-      tags:
-      - polity:prc
-      - vis:only:prc
-- add:
-    entry:
       id: cal.1961-11-19.china-polemic
       when: Nov. 19
       date: '1961-11-19'
@@ -103,7 +81,7 @@ ops:
       when: July 28–Aug. 4
       date: '1962-07-28'
       thread: china-propaganda
-      c: '*Gongren ribao* 工人日報 prints in installments, July 28 to Aug. 4, the novel "Liu Zhidan" 《劉志丹》 by Li Jiantong 李建彤, the wife of Liu Zhidan''s brother Liu Jingfan 劉景范. *Zhongguo qingnian* 中國青年 prints it too. The Workers'' Publishing House prints sample copies of the book.'
+      c: '*Gongren ribao* 工人日報 prints in installments, July 28 to Aug. 4, the novel "Liu Zhidan" 《劉志丹》 by Li Jiantong 李建彤, the wife of Liu Zhidan''s brother Liu Jingfan 劉景范. *Zhongguo qingnian* 中國青年 prints it too.'
       n: '[[w.qian-xiangli-lishi-de-bianju]], 278. See [[cal.1962-08-24.china-leadership-3]].'
       tags:
       - polity:prc
@@ -488,7 +466,10 @@ ops:
     item: '[[w.qian-xiangli-lishi-de-bianju]], 271 (the conference ends Aug. 24)'
 - cite:
     id: cal.1962-08-24.china-leadership-3
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 278 (the letter, to Yang Shangkun); 279 (the phrase, on a note passed to Mao at the plenum, Sept. 24)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 278 (the letter, to Yang Shangkun)'
+- cite:
+    id: cal.1962-08-24.china-leadership-3
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 279 (the phrase, on a note passed to Mao at the plenum, Sept. 24)'
 - cite:
     id: cal.1962-08-26.china-leadership
     item: '[[w.qian-xiangli-lishi-de-bianju]], 271, 277'
@@ -536,8 +517,14 @@ ops:
 - add-words:
     id: cal.1962-09-24.china
     after: end
-    words: ' During Mao''s speech Kang Sheng passes him a note: to use novels for anti-Party activity is a great invention. Mao reads it out and adds that whoever would overthrow a regime first makes opinion.'
+    words: ' During Mao''s speech Kang Sheng passes him a note: to use novels for anti-Party activity is a great invention.'
     item: '[[w.qian-xiangli-lishi-de-bianju]], 279'
+- cite:
+    id: cal.1962-09.china-leadership-4
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 279 (Mao''s words, added to Kang Sheng''s note during his speech of Sept. 24)'
+- check:
+    id: cal.1962-09.china-leadership-4
+    text: 'Check: Qian Xiangli, 279, puts the words on Sept. 24, Mao''s addition to a note Kang Sheng passed him during his speech.'
 - check:
     id: cal.1962-09-24.china
     text: 'Check: Qian Xiangli, 287, puts Chen Boda''s speech, with an interjection by Mao, in the afternoon of Sept. 24; the entry has no afternoon sitting.'
@@ -776,3 +763,24 @@ ops:
 - cite:
     id: cal.1963-02-08.china-four-cleanups
     item: '[[w.qian-xiangli-lishi-de-bianju]], 293'
+- cite:
+    id: cal.1961-05.soviet-union
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 252 (May; the submarines)'
+- add-words:
+    id: cal.1961-05.soviet-union
+    after: end
+    words: ' Eight Soviet submarines stationed off Albania''s coast are withdrawn, leaving its defense exposed.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 252'
+- check:
+    id: cal.1961-05.soviet-union
+    text: 'Check: Qian Xiangli, 253, puts the withdrawal from the Vlorë base in March.'
+- cite:
+    id: cal.1961-05.soviet-union-2
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 253'
+- cite:
+    id: cal.1962-09.china-leadership-10
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 277'
+- cite:
+    id: cal.1962.china-leadership-16
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 275 (the department abolished; Deng Zihui to the State Planning Commission as a vice-chairman)'
+    'on': The Central Committee's Rural Work Department is abolished and its functions go to the State Council Office for Agriculture and Forestry.
