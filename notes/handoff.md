@@ -44,7 +44,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 
 **C. Layout** (the owner, Dec. 8: the layout items and queued requests take priority over current reading and over the trial).
 7. ~~Read flags.~~ Done Dec. 8: approved by the owner with alternative A and the permalink box (ruling 146); to the site with the PR of that evening.
-8. A *Renmin ribao* and a *Cankao xiaoxi* link for each day, as for the *Times* (the owner, Dec. 3).
+8. ~~A *Renmin ribao* and a *Cankao xiaoxi* link for each day, as for the *Times* (the owner, Dec. 3).~~ Skipped Dec. 9 at the owner's word ("Just skip it for now. I'd rather you not get on the site's shit list."): the code is kept in `notes/wip/cn-papers-links/`; no crawl of cn.govopendata.com's month pages.
 
 **D. The queued requests, in the order received** (all in `notes/owner-brief.md`, Dec. 3–6). Six of them need a reading pass (12, 16, 21, 22, 23, 30, each marked *reading after the trial*): their scripted and cataloguing parts are done here, their reading pass in F.
 9. Give `cal.1960-04.china-leadership-6` (Wu Lengxi, the Standing Committee at Mao's house) its `follows:` after the Secretariat entry, and answer whether an intercalary-day follows fits. Held: `inbox/held/2026-12-08-requests-09.yaml` waits on a fix to the day-order rule (`tools/bib/dayorder.py`), which treats an entry without a full date as one of another day.

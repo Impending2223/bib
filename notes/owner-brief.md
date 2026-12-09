@@ -1807,3 +1807,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 9, 2026, early morning (UTC), Dec. 8 evening PT:** "Claude, who reads these rulings? I'm worried about adding to agents' token burden for one-off rules. I'm not sure it makes sense for the Drive pass to have a ruling at all. Why did you feel the need to "write it up as ruling 154"? What's the "ruling"?"
 
 **The same evening:** "Yes on all three. You might want to trim down the balance of the rules too, as you did for the handoff. I'm very wary of your suggestion that the rulings go in the handoff. Might it make sense to have a "minor-rulings" file for judgments that don't qualify for 1, but that should be passed on by me?"
+
+**Dec. 9, 2026, evening** (on the daily *Renmin ribao* and *Cankao xiaoxi* links, after the permission check refused the crawl of the site's month pages): "Just skip it for now. I'd rather you not get on the site's shit list."
