@@ -1,0 +1,53 @@
+# People rows owed (Dec. 9 night), to add to sources/people.yaml and tag, after the merges
+- CUHK v4-1960 audit: wang-wenzhong 王文忠 (prc); li-shaofeng 李少峰 (prc) — Fengxian county officials.
+- Li 1b audit: He Zizhen; Zhang Yufeng; Li Min; Jia Tuofu 贾拓夫; Bai Jian 白坚; Ge Man 葛曼; Liu Xiaoyan; Wang Shengrong.
+- Li 1c audit: Wu Xujun 吴旭君; Xu Tao 徐涛; Xue Bangqi 薛邦祺; Su Zonghua 粟宗华; Zeng Zhi 曾志; Wu Jianhua 武建华; Li Xiang 李祥; Sun Yong 孙勇; Xiao Tian. Tao Zhu, Ke Qingshi tagged but no row.
+- Li 3b audit: Su Mei 苏枚; Zhang Xiaolou 张晓楼; Hu Xudong; Lillian (Li's wife).
+- Li 3c: Zhang Bingchang 张炳常; Li Zhen (apart from li-zhen 李贞); Liu Xiangping 刘湘屏; Xu Jing 徐静; Yang Chun 杨纯.
+- Li 2b: check list in its report (Zhou Fuming, Fang Zhichun, Shi Shuhan, Li Wenpu, Mao Yuanxin, Fu Lianzhang, Wang Hairong, Tang Wensheng, Zhong Hanhua, Xu Yefu, Han Aijing, Wang Dabin, Tan Houlan, Nie Yuanzi, Lin Ke, Pang Xianzhi, Lu Ping, Li Na, Qian Xinzhong, Yang Dezhong, Zhuo Lin).
+- Small D audit: Pu Guizhong 普贵忠; Han Feng 寒峰; Fu Tiguang 傅体广; Yang Xianwen 杨先文; Cheng Xinquan 程信泉; Huang Xiaokang 黄小康; Wang Zhonglong 王仲龙.
+- CUHK v5-1963 audit: Beqir Balluku; V. G. Wilcox (not wilcox-francis-o); Williams 威廉斯 (NZ CP); Fedor Burlatsky; Liu Shunyuan 刘顺元; Wu Chen 吴臣; Su Changji; Sun Yefang 孙冶方.
+- CUHK v5-1964-65: Brezhnev (no name entry); Hu Jintao? (check the reading first).
+- Characters: use only those the audits read from a page; script as the page prints it.
+- v5-1963c: Liu Shunyuan 刘顺元 (tag on the Jiangsu standing-committee entry, beside Jiang Weiqing).
+- Combine settle (bugging, 1961): Zhang Yufeng 張玉鳳 (no key; now in a Check on cal.1961.china-leadership-8). Card owed: Usov's 2012 article (Dikötter 45 n.8).
+- Li 3d: once li-zhen-2 exists, tag it on cal.1968-05-29.china-leadership-2, cal.1969-07-03.china-leadership, cal.1976.china-political-legal and -2, and drop ok:name-untagged on the first. Wang Dongxing: Li's Chinese prints 汪東興.
+- Li 2c: Qu Qiyu 曲琪玉 and Wang Hui 王鬍子 ("Big Beard Wang") (entries carry ok:name-untagged); zhou-fuming has no characters (周福明, Chinese 423–25), and the key is also on the Apr. 7, 1969 locomotive-works entry, perhaps a namesake; Pang Xianzhi 逄先知.
+- v5-1962 audit: li-guisheng 李桂生 (p. 32; on the May 2, 1961 entry's new words); zhang-yunsheng 張雲生 (p. 116).
+- v5-1964-65 audit: Liao Mosha, Yu Minghuang, Li Xifan, Sun Yefang, Shao Quanlin, Xiao Jinguang, Wu Chen, Yang Kexian, Zhang Fanghai, Guo Shouming.
+- v5-1964-65e audit: Yan Xiufeng 閻秀峰, An Zhiwen 安志文, Robert H. Johnson (tag name:johnson-robert-h has no row), Donald Chamberlain, Donald S. Zagoria.
+- v5-1963b/c audit: Liu Shunyuan 劉順元, Wu Chen 吳臣, Sun Yefang 孫冶方, Beqir Balluku, Williams 威廉斯, Fedor Burlatsky; the fifteen of the "two bombs" commission (p. 358) to check by key. Varna has no gazetteer key.
+- v5-1964-65c/d audit: Hu Jintao 胡锦涛 (a Tsinghua student, 1964; Check whether the later leader), Hao Zhiping 郝治平, Zhai Yunying 翟云英.
+- v4-1960d/e audit: Ma Longshan 馬龍山, Zhang Fuhong 張福洪, Liu Wencai 劉文彩, Yang Shouxu 楊守績 (entries carry ok:name-untagged). Card to check: w.zhang-shufan-xinyang-shijian gives Bainian chao no. 12; Lin cites no. 6 (611 n.188). Card owed: Deng Xiaoping wenxuan II.
+- small H: Milo Perkins, Alfred T. Cox, Richard D. Drain, Ramón Barquín, David Phillips, James Flannery, Joseph Scott, Ambassador Hill.
+- v5-1962 audit pp. 151–293: Ding Yi, Chen Liting, Shen Fu, Huang Zongying, Ge Qi, Gao Gang (rows suggested in notes/leftovers/cuhk-v5-1962-audit.md). Card owed: Zhu De nianpu 2006 edition.
+- v5-1964-65g (after merge): name rows/tags owed for Chamberlain, R. Johnson (Robert H. Johnson, State Dept.), Kang Keqing 康克清, Wang Guangmei 王光美, Hao Zhiping, Xiao Xiangrong 蕭向榮. Uncarded works: Luo Diandian, *Hongse jiazu dang'an*; Zhang Shaoshu, *Diyu? Youhu?*; Liao Hansheng memoir; Li Xuefeng 2000 essay in *Huishou "wenge"*; Nathan and Ross; Sulzberger.
+- v5-1963d: second Pajetta brother (two rows once a source gives forenames); Wu Chen, Liu Shunyuan still owed.
+- small K (after merge): name rows owed for García Kohly, Diggs, Pulley, Gomez, Cadick and others in notes/leftovers/small-readings-k.md. Uncarded: Hunt, *Give Us This Day*; Nixon, Reader's Digest, Nov. 1964; Washington Star, Aug. 2, 1976; Esterline, Drain, Bissell oral histories; WH/4 Prop Notes; L. K. White diary notes.
+- small I (after merge): name rows owed for Oberst, Stanulis, Papich, Spore, Eisemann, Woolnough, Mallard, Droller, Imler, Juul, Cox, Garcia Kohly, Diggs, Pulley, Lemon, Savilion Chapman, Frank Egan, Evans, Thomas, Anderson; Holcomb, Millard, Baird, Sparks, Haider untagged (same-surname keys unmatched). Uncarded: Chapman, "The Cuban Invasion: Maritime Aspects, 1961" (CSHP 86); Newsday, Sept. 10, 1965; Gordon Gray Columbia interview, July 19, 1967; Office of Logistics, Agency Engineering Activity, 1947–1966.
+- v5-1962e: uncarded Chen Yun, *Chen Yun wenxuan* 陳雲文選, vol. 3 (Renmin, 1995); Huang Kecheng, *Huang Kecheng huiyilu* 黃克誠回憶錄 (Jiefangjun, 1989). Check w.wu-faxian-suiyue-jianan year (2007 vs Sept. 2006 printing). After merge: if gloss edits refused stale, rebase per notes/leftovers/cuhk-v5-1962e-audit.md.
+- small L: name rows owed for Bruce Cheever, E. Scott (unidentified).
+- v5-1962g: uncarded Yang Jinsheng, *Yanhuang chunqiu* 2002, no. 7; Yang Jian 2004 paper (also in 1962d audit).
+- v4-1960f: add characters to existing rows yang-yichen 楊易辰 and chen-guodong 陳國棟. Uncarded: Xiong Huayuan and Liao Xinwen, *Zhou Enlai zongli shengya* 周恩來總理生涯 (1997); Chen Rulong, ed., *Dangdai Zhongguo caizheng* 當代中國財政 (1988); Wang Yizhi 王毅之, ed., *Dangdai Zhongguo de qinggongye* 當代中國的輕工業 (1986).
+- small L audit: rows owed for Cheever, E. Scott, Wiecha. Card maybe: Hugh Thomas, *Cuba: The Pursuit of Freedom*.
+- v5-1964-65f: name keys owed Zeng Zhi, Yan Jinsheng, Wu Xujun, Weng Dujian, Li Duokui, André Malraux. Uncarded still: Luo Diandian, Li Danhui, Tao Wenzhao, Shen Rong.
+- v4-1960g: uncarded Red Guard compilation *Pipan ziliao: Zhongguo Heluxiaofu Liu Shaoqi fangeming xiuzhengzhuyi yanlun ji* 批判資料——中國赫魯曉夫劉少奇反革命修正主義言論集 (distinct from w.zhongguo-heluxiaofu-liu-shaoqi).
+- v4-1961c: name keys owed (characters in notes/leftovers/cuhk-v4-1961c-audit.md): Lei Renmin, Zhu Lizhi, Jin Ming, Zhang Zuoyin, Qian Rangneng, Duan Shucheng, Peng Xiumei, Li Yanxiao, Li Guilan, Tong Ruobin, Peng Tengkui, Liu Qinglan, Dong Bian, Lü Ji, Cai Ruohong, Guo Xiaochuan, Yi Bing, Li Zhi, Zhang Ziyi, Chen Yinke, Jiang Lifu, Sun Yefang. Uncarded: Jin Chongji, *Zhu De zhuan* (1993); Qiu Shi, *Gongheguo zhongda juece chutai qianhou* (1998); *Jianguo yilai nongye hezuohua shiliao huibian* (1992); Lu Jiandong, *Chen Yinke de zuihou ershi nian* (1995); *Dangdai Zhongguo jiaoyu*; *Zhang Wentian wenji*; *Neibu cankao*; Li Zhaojun, *Suiyue yisi lu* (1998).
+- v5-1962g: uncarded Yao Jin, *Yao Yilin baixitan*.
+- v5-1964-65g audit: name rows chamberlain-donald {name: Donald Chamberlain}; hao-zhiping {name: Hao Zhiping, chars: 郝治平, polity: prc}. Uncarded: Luo Diandian, *Hongse jiazu dang'an*; Zhang Shaoshu, *Diyu? Youhu?*; *Liao Hansheng huiyilu*; *Huishou "wenge"* (eds. Zhang Hua, Su Caiqing); Bo Yibo in *Dang de wenxian* 1998 no. 4.
+- v5-1964-65h: zhai-yunying row has simplified 翟云英; Qian prints 翟雲英 (fix to the source's form). Card w.xiao-donglian-qiusuo-zhongguo writes 蕭東連 where Qian has 蕭冬連: check the card. Uncarded: Li Danhui, *Dangdai Zhongguo shi yanjiu* 1996 no. 3; Liu Zhinan, same journal 1999 no. 3; Chen Xiaolu in *Huanqiu tongci liangre* (1993); *Dang de wenxian* 1995 no. 3; *Zhongguo tongji nianjian* 1993, 1984; *Zhengzhi gongzuo xuexi wenjian* (1965).
+- v5-1962i: uncarded *Zhongguo zhongda ziran zaihai yu shehui tuji* (2004), the disaster atlas.
+- small M: name rows owed for Frank Egan (not egan-william-a), Mallard, Michael King the finance officer (not king-j-c), Michael Haider, Reingruber, Droller, Stanulis. Uncarded: Newsday, Sept. 10, 1965; Gray interview July 19, 1967; Chapman, CSHP 86; Coffin, *Development of Economic Intelligence in the Office of Research and Reports*; Eisenhower Library oral histories OH-14, -57, -117, -183, -206, -288. Witness edges for M are comments at the head of inbox/witnesses/2026-12-09-small-readings-m.yaml (append after merge, as for F).
+- v5-1963f: name key owed Løvlien (Emil Løvlien, Norwegian CP chairman).
+- phillips-david-atlee: NO row exists, though part I tags name:phillips-david-atlee. Add the row (David Atlee Phillips, CIA propaganda chief). Also L. K. White (Lawrence K. White, CIA DDS) no row. Uncarded: Halperin (Maurice Halperin?) per small-readings-k-audit.
+- emil-lovlien: {name: Emil Løvlien, chars: 洛夫林}; tag + Names on cal.1962-12-02.china-mao-foreign, cal.1962-11-05.china-leadership-5, cal.1962-11-29.china-leadership-2.
+- v5-1964-65i: name keys owed Ai Hengwu, Lin Qingshan, Lin Yushi, Wu Chuanqi, Lin Jie, Li Duokui. Uncarded also *Chen Yun zhuan* (check; may exist).
+- small J: 13 people for the register listed in notes/leftovers/small-readings-j-audit.md (John S. Warner, Dana Latham first). Uncarded: Draper, *Castro's Revolution*; López-Fresquet, *My Fourteen Months with Castro*; Nixon, Reader's Digest, Nov. 1964.
+- small O: sources not held (searched Drive and web): *Playa Girón* (vols. I, III), Halperin, *The Rise and Decline of Fidel Castro* (1972) — for the days of Castro's broadcast and Roa's charge (Pfeiffer III, Part VIII). Uncarded: Halperin. Andrews memoranda on William Jackson Powell (Pfeiffer III, 268 n.22) to add to To check on K's García Kohly entries (Sept. 26 or Oct. 13) after K merges.
+- v5-1964-65k: row owed Li Jiefu 李劫夫 (composer). Uncarded: Chen Wenbin, *Zhongguo gongchandang zhizheng wushinian* (1999); Zhang Aiping, ed., *Zhongguo renmin jiefangjun* (1994).
+- v4-1961d: uncarded Liu Suinian and Wu Qungan, eds., *Zhongguo shehuizhuyi jingji jianshi* (1985); Li Zhaojun, *Suiyue yisi lu* (1998). Rows owed: Li Zhaojun, Li Zhi 黎之.
+- v5-1964-65i audit: name keys owed (chars): Ai Hengwu 艾恒武, Lin Qingshan 林青山, Lin Yushi 林聿時, Wu Chuanqi 吳傳啟, Lin Jie 林杰, Li Duokui 李多奎, Cai Xitao 蔡希陶. Uncarded: Red Guard pamphlet *Wenhua geming de weida qishou*.
+- li-jiefu: {name: Li Jiefu, chars: 李劫夫, polity: prc}; tag the 1964 song entry and Names. Cards: Chen Wenbin et al., *Zhongguo gongchandang zhizheng wushinian* (1999); Zhang Aiping, ed., *Zhongguo renmin jiefangjun* (1994) — both plain text under To check in run k.
+- roosevelt-franklin-d: {name: Franklin D. Roosevelt, polity: us} (v5-1962j audit)
+- cai-xitao: {name: Cai Xitao, chars: 蔡希陶, polity: prc}; tag + Names on cal.1960-11-13.china-leadership-3 and cal.1961-04-14.china-leadership (1964-65l audit)
+- yang-zhenning: {name: Yang Zhenning, chars: 楊振寧} (v5-1964-65o)
