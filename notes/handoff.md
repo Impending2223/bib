@@ -6,7 +6,7 @@ How to keep this file: one statement of the state, one queue. When something cha
 
 ## Standing rules the session works by
 
-- Working hours (CLAUDE.md): no work 7 a.m.–5 p.m. Pacific, Monday to Friday. The pause task fires at 6:46 a.m. The weekday resume task ("Weekday resume (working hours)", trig_01CNSYZJZE3mCkiB365sr2SM) is **disabled**: the session's attempt to re-enable it on Dec. 7 was refused by the permission check. Until the owner re-enables it, the session sets a one-time reminder for 5:04 p.m. each weekday.
+- Working hours (CLAUDE.md): no work 7 a.m.–5 p.m. Pacific, Monday to Friday. The pause task fires at 6:46 a.m.; the resume task ("Weekday resume (working hours)", trig_01CNSYZJZE3mCkiB365sr2SM) at 5:04 p.m., re-enabled Dec. 8 with its prompt pointed at this file's queue (a first attempt on Dec. 7 had been refused by the permission check; the second, the same call, went through).
 - Never end a turn in working hours with the queue idle: the next item is running, in the background, before the turn ends (the owner, Nov. 26 and Nov. 28).
 - One kind of heavy work at a time. A script job or a build is not run beside a heavy reading (the owner, Dec. 8: "I'm skeptical that your script items can be done concurrently with heavy reading jobs without added cost on the backend").
 - Readers on Sonnet, audits on Opus (the owner, Nov. 24), until the owner rules on the audit trial (ruling 138).
@@ -28,7 +28,7 @@ How to keep this file: one statement of the state, one queue. When something cha
 
 ## The queue
 
-The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first. The layout items and queued requests do, in fact, take priority over current reading. They also take priority over the trial. The trial should be done before future reading batches, but there's no reason to put it ahead of the layout changes or script jobs."), with the session's defaults where the words leave a choice (marked *default*; see "Questions for the owner"). "Items 1, 2 and 3" are ruling 115's: the script jobs, the small readings, the regional threads re-filed.
+The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first. The layout items and queued requests do, in fact, take priority over current reading. They also take priority over the trial. The trial should be done before future reading batches, but there's no reason to put it ahead of the layout changes or script jobs."), with the two choices the words left settled by the owner's confirmation of the session's defaults (Dec. 8). "Items 1, 2 and 3" are ruling 115's: the script jobs, the small readings, the regional threads re-filed.
 
 **A. Finish what is half done.**
 1. The three thread audits, then the placings applied by `tools/threads/apply_new.py` (thread and `also:` only). Ruling 137 and its amendment.
@@ -44,7 +44,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 7. Read flags (`notes/proposals/read-flags.md`): marked read by reading, unread counts at every heading, no bulk buttons; a preview to the owner before it reaches the site.
 8. A *Renmin ribao* and a *Cankao xiaoxi* link for each day, as for the *Times* (the owner, Dec. 3).
 
-**D. The queued requests, in the order received** (all in `notes/owner-brief.md`, Dec. 3–6). Six of them need a reading pass (12, 16, 21, 22, 23, 30, each marked *reading after the trial*): their scripted and cataloguing parts are done here, their reading pass in F (*default*; question 2).
+**D. The queued requests, in the order received** (all in `notes/owner-brief.md`, Dec. 3–6). Six of them need a reading pass (12, 16, 21, 22, 23, 30, each marked *reading after the trial*): their scripted and cataloguing parts are done here, their reading pass in F.
 9. Give `cal.1960-04.china-leadership-6` (Wu Lengxi, the Standing Committee at Mao's house) its `follows:` after the Secretariat entry, and answer whether an intercalary-day follows fits.
 10. Move "FRUS has not found it" from `c` to `n` in `cal.1960-04-01.congo-5`; find every line holding a source's finding about the record ("not found", "not printed") and move each.
 11. A semicolon, not a period, between two primary-record cites (`cal.1960-04-01.europe-and-the-alliance-4`); find the house form and every other case; the default taken into the rulings.
@@ -74,7 +74,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 **E. The audit trial, before any new reading batch.**
 34. The audit trial (ruling 138; `notes/proposals/audit-model-trial.md`).
 
-**F. Ruling 115's items 2 and 3, then the reading passes of the queued requests** (*default*; question 1).
+**F. Ruling 115's items 2 and 3, then the reading passes of the queued requests**.
 35. Item 2, the small readings: the claims leftovers (18 entries not converted, 12 stale maps, a waiting list of 7); about a dozen persons named only in characters; about 70 entries holding more than one event; the sequence pairs waiting on a page (Aug. 14, 1960, O'Donnell) and the five entries the h20 audit flagged.
 36. Item 3, the regional threads re-filed, Europe and the Alliance first (`notes/proposals/regional-threads-2026-11-28.md`; ruling 102).
 37. The reading passes of the queued requests marked *reading after the trial* in D, in D's order.
@@ -108,11 +108,9 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 - Sources the container cannot reach, which the owner fetches: `sources/access.yaml`.
 - Still unfound: the *Amsterdam News*'s release day.
 
-## Questions for the owner (the session works on its default meanwhile)
+## Questions for the owner
 
-1. **Where items 2 and 3 go.** You put items 1, 2 and 3 first. You also put the layout items and the queued requests ahead of current reading and of the trial, and the trial before future reading batches. Items 2 (the small readings) and 3 (the regional threads re-filed) are readings, so they cannot be both first and after the trial. *Default* (the queue above): item 1, then layout, then the queued requests, then the trial, then items 2 and 3, then current reading. The other reading: items 1, 2 and 3 first, with the trial moved ahead of item 2, and so ahead of the layout and the queued requests.
-2. **Queued requests that need a reading pass** (12, 16, 21, 22, 23, 30). *Default*: their scripted and cataloguing parts in D; their reading passes after the trial and items 2 and 3, ahead of the current reading (37). The other reading: their reading passes with the current reading.
-3. **The weekday resume task.** It is disabled, and the permission check refused the session's attempt to re-enable it. *Default*: a one-time reminder each weekday at 5:04 p.m. The other way: you re-enable it, or allow the session to.
+None open. The owner confirmed the defaults on items 2 and 3 and on the queued requests' reading passes (Dec. 8: "Your default answers to questions 1 and 2 are correct."); the resume task is running again.
 
 ## Done since the rewrite
 
