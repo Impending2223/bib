@@ -816,3 +816,11 @@ The owner: at 97% of the usage ceiling, "extend the pause to Monday at 5:00 p.m.
 - After-merges-3: audited (78 ops) and merged (3a39e06f). An agent is running the audit's steps 2–11 (the nine combines and their hand edits; three register rows), then check.
 - The new threads (ruling 137; `notes/proposals/new-threads-2026-12.md`): `australia-new-zealand`, `law-of-the-sea`, `china-industry` with eight sectors, `china-transport`, in th.yaml (3b188ad9). Ten Sonnet readers placing the candidates (`notes/briefs/threads-new-anz.md`, `-los.md`, `-ind-a.md` to `-h.md`; TSVs in `notes/threads/new/`). Next: Opus audits (anz with los; ind in groups), then `tools/threads/apply_new.py`, check, a background build, a PR.
 - Left by the after-merges-3 audit: `cal.1960-12.laos-3` (a covering note? the session decides); `cal.1960-10-05.africa-4` (a first reading of its record: Sonnet, then Opus); Thuận/Thuần spelling pass; Naim and "the Shah" (code); `lives.fold`; the Wilson Center's Romanian transcripts (host unreachable).
+
+## Dec. 8, 4:21 p.m. Pacific: stopped by the weekly usage limit, in the weekday pause
+
+All four Opus audits stopped at about the same time on Dec. 7–8 with "You've hit your weekly limit" (reset 12 a.m. UTC); the worker was restarted. Their state:
+- `notes/briefs/threads-new-audit-anz-los.md`: had just begun (reading the readers' notes); no tsv mended yet.
+- `notes/briefs/threads-new-audit-ind-1.md` (ind-a to -d) and `-ind-2.md` (ind-e to -h): had just begun; no tsv mended yet.
+- `notes/briefs/cc-wenjian-1961-04-audit.md`: mid-work; it claimed 27 new ids in the ledger and added three register rows (jiao-guonai, chi-biqing, du-xiyun), committed as WIP; the patch file itself is not yet changed. Resume it (SendMessage to the agent, or a fresh Opus audit told to carry on from the ledger claims of 2026-12-03-cc-wenjian-1961-04 and its own note).
+To resume after 5 p.m. Pacific: the four audits; then apply the thread tsvs (`tools/threads/apply_new.py`), merge CC Apr. 1961 with `$S/mergeone.sh`, `./bib check`, a background build in a clean copy, a PR. Merge scripts: `$S/withlock.sh`, `$S/mergeone.sh`, `$S/keepall.py` (scratchpad, rebuilt Dec. 7; their text is in this hand-off's Dec. 7 paragraph). The weekday resume task is still disabled (the re-enable was refused by the permission check on Dec. 7).
