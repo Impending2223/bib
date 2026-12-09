@@ -1,0 +1,3333 @@
+# The time-of-day pass, tier 1: the time fields from what each entry's own line and note say, by script
+# (queue item 6; owner-rulings 92): tools/times/from_lines.py, its STYLE. Nothing in c or n changes.
+patch: 2026-12-08-times-from-lines
+by: the script tools/times/from_lines.py (owner-rulings 92), Dec. 8, 2026
+ops:
+  - edit:
+      id: cal.1960-01-01.china
+      base: f34c9050
+      set:
+        time: 1959-12-31T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-01-05.middle-east
+      base: 93cd658c
+      set:
+        time_range:
+          - 1960-01-05T15:00Z
+          - 1960-01-06T00:00Z
+        time_zone: Asia/Baghdad
+  - edit:
+      id: cal.1960-01-17.soviet-union
+      base: 27fd340c
+      set:
+        time_range:
+          - 1960-01-17T08:00Z
+          - 1960-01-17T13:00Z
+        time_zone: Europe/Moscow
+  - edit:
+      id: cal.1960-02-02.china-leadership
+      base: 3fa569c4
+      set:
+        time_range:
+          - 1960-02-01T22:00Z
+          - 1960-02-02T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1960-02-11.china-leadership
+      base: 8040ad79
+      set:
+        time: 1960-02-11T02:30Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-02-12.china-leadership-8
+      base: '90412204'
+      set:
+        time_range:
+          - 1960-02-12T09:00Z
+          - 1960-02-12T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-02-17.elections-1960-primaries
+      base: a3ffa4ee
+      set:
+        time_range:
+          - 1960-02-17T12:00Z
+          - 1960-02-17T18:00Z
+        time_zone: America/Chicago
+        time_band: morning
+  - edit:
+      id: cal.1960-02-25.europe-and-the-alliance
+      base: 832decd2
+      set:
+        time_range:
+          - 1960-02-25T09:00Z
+          - 1960-02-25T14:00Z
+        time_zone: Europe/Athens
+  - edit:
+      id: cal.1960-03-02.china-leadership-5
+      base: f9191720
+      set:
+        time_range:
+          - 1960-03-02T09:00Z
+          - 1960-03-02T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-03-19.united-nations-2
+      base: abd9225e
+      set:
+        time_range:
+          - 1960-03-19T10:00Z
+          - 1960-03-19T15:00Z
+        time_zone: Europe/Zurich
+  - edit:
+      id: cal.1960-03-23.soviet-union
+      base: 2a6a5d1b
+      set:
+        time_range:
+          - 1960-03-23T16:00Z
+          - 1960-03-23T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-03-24.china-leadership
+      base: 23a82439
+      set:
+        time: 1960-03-24T04:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-03-25.china-leadership
+      base: e12660a5
+      set:
+        time_range:
+          - 1960-03-25T09:00Z
+          - 1960-03-25T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-04-18.china-leadership-5
+      base: 33da6ece
+      set:
+        time: 1960-04-18T07:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-04-22.china-leadership-6
+      base: 1bb9d3af
+      set:
+        time_range:
+          - 1960-04-22T11:30Z
+          - 1960-04-22T18:30Z
+        time_zone: Asia/Kolkata
+  - edit:
+      id: cal.1960-04-29.china-leadership
+      base: 507e77d7
+      set:
+        time_range:
+          - 1960-04-29T04:00Z
+          - 1960-04-29T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1960-04-30.china-leadership
+      base: 897736cc
+      set:
+        time: 1960-04-30T05:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-05-04.king
+      base: b54d860e
+      set:
+        time_range:
+          - 1960-05-04T22:00Z
+          - 1960-05-05T08:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-05-05.china-leadership-2
+      base: 991b3395
+      set:
+        time: 1960-05-05T02:00Z
+        time_zone: Asia/Phnom_Penh
+  - edit:
+      id: cal.1960-05-06.china-leadership
+      base: 5af40ae1
+      set:
+        time: 1960-05-06T01:00Z
+        time_zone: Asia/Phnom_Penh
+  - edit:
+      id: cal.1960-05-08.china-leadership-3
+      base: 0d34bc15
+      set:
+        time_range:
+          - 1960-05-07T23:00Z
+          - 1960-05-08T05:00Z
+        time_zone: Asia/Phnom_Penh
+        time_band: morning
+  - edit:
+      id: cal.1960-05-15.elections-1960-nomination
+      base: 381e2ef3
+      set:
+        time_range:
+          - 1960-05-15T11:00Z
+          - 1960-05-15T17:00Z
+        time_zone: America/Chicago
+        time_band: morning
+  - edit:
+      id: cal.1960-05-17.middle-east
+      base: a8b22cdb
+      set:
+        time_range:
+          - 1960-05-17T15:00Z
+          - 1960-05-17T22:00Z
+        time_zone: Asia/Jerusalem
+  - edit:
+      id: cal.1960-05-19.europe-and-the-alliance-11
+      base: bfef2b5b
+      set:
+        time_range:
+          - 1960-05-19T10:00Z
+          - 1960-05-19T15:00Z
+        time_zone: Europe/Lisbon
+  - edit:
+      id: cal.1960-05-21.china-leadership-2
+      base: 3c9752c5
+      set:
+        time_range:
+          - 1960-05-21T04:00Z
+          - 1960-05-21T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1960-05-23.china-leadership
+      base: fe3fc41e
+      set:
+        time_range:
+          - 1960-05-22T22:00Z
+          - 1960-05-23T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1960-05-27.china-leadership
+      base: 533dfc05
+      set:
+        time_range:
+          - 1960-05-27T09:00Z
+          - 1960-05-27T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-05-30.china-leadership-2
+      base: c7db0afc
+      set:
+        time_range:
+          - 1960-05-29T23:00Z
+          - 1960-05-30T05:00Z
+        time_zone: Asia/Ulaanbaatar
+        time_band: morning
+  - edit:
+      id: cal.1960-05-31.china-leadership
+      base: ee9d92bb
+      set:
+        time_range:
+          - 1960-05-30T23:00Z
+          - 1960-05-31T05:00Z
+        time_zone: Asia/Ulaanbaatar
+        time_band: morning
+  - edit:
+      id: cal.1960-06-05.china-leadership
+      base: 561cc4a0
+      set:
+        time_range:
+          - 1960-06-05T09:00Z
+          - 1960-06-05T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-06-06.china-leadership
+      base: 2e6f88cc
+      set:
+        time_range:
+          - 1960-06-06T04:00Z
+          - 1960-06-06T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1960-06-10.china-leadership-2
+      base: 5f716b93
+      set:
+        time_range:
+          - 1960-06-09T22:00Z
+          - 1960-06-10T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1960-06-11.china-leadership
+      base: f0bbbd04
+      set:
+        time: 1960-06-11T09:30Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-06-13.china-leadership
+      base: d4a4d8d2
+      set:
+        time_range:
+          - 1960-06-13T04:00Z
+          - 1960-06-13T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1960-07-01.cuba
+      base: 4347218c
+      set:
+        time_range:
+          - 1960-07-01T11:00Z
+          - 1960-07-01T17:00Z
+        time_zone: America/Havana
+        time_band: morning
+  - edit:
+      id: cal.1960-07-02.republican-party-4
+      base: a4fa01ab
+      set:
+        time_range:
+          - 1960-07-02T15:00Z
+          - 1960-07-02T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-07-04.elections-1960-rockefeller
+      base: c213e19a
+      set:
+        time_range:
+          - 1960-07-04T21:00Z
+          - 1960-07-05T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-07-11.elections-1960-3
+      base: e80f2595
+      set:
+        time: 1960-07-11T18:30Z
+        time_zone: America/Los_Angeles
+      unset:
+        - range_basis
+        - time_band
+        - time_range
+  - edit:
+      id: cal.1960-07-17.europe-and-the-alliance
+      base: ad42f73e
+      set:
+        time_range:
+          - 1960-07-17T16:00Z
+          - 1960-07-17T23:00Z
+        time_zone: Europe/Vienna
+  - edit:
+      id: cal.1960-08-03.elections-1960-kennedy
+      base: 20db78f4
+      set:
+        time_range:
+          - 1960-08-03T16:00Z
+          - 1960-08-03T21:00Z
+        time_zone: America/Chicago
+  - edit:
+      id: cal.1960-08-06.elections-1960-kennedy-3
+      base: 9530ac32
+      set:
+        time_range:
+          - 1960-08-06T15:00Z
+          - 1960-08-06T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-08-11.china-leadership
+      base: a0451679
+      set:
+        time: 1960-08-11T07:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-08-11.china-leadership-5
+      base: ff8cf1ca
+      set:
+        time_range:
+          - 1960-08-11T03:00Z
+          - 1960-08-11T08:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-09-06.congo-2
+      base: d8f3ca02
+      set:
+        time_range:
+          - 1960-09-06T17:00Z
+          - 1960-09-07T02:00Z
+        time_zone: Africa/Brazzaville
+  - edit:
+      id: cal.1960-09-07.elections-1960-kennedy-3
+      base: fe5b4531
+      set:
+        time_range:
+          - 1960-09-08T00:00Z
+          - 1960-09-08T08:00Z
+        time_zone: America/Los_Angeles
+  - edit:
+      id: cal.1960-09-08.elections-1960-kennedy-17
+      base: 56cb3ac0
+      set:
+        time_range:
+          - 1960-09-08T10:00Z
+          - 1960-09-08T17:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1960-09-09.elections-1960-kennedy-10
+      base: 95629bed
+      set:
+        time_range:
+          - 1960-09-09T22:00Z
+          - 1960-09-10T05:00Z
+        time_zone: America/Chicago
+  - edit:
+      id: cal.1960-09-14.elections-1960-kennedy
+      base: ceccfcc5
+      set:
+        time_range:
+          - 1960-09-14T15:00Z
+          - 1960-09-14T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-09-21.china-leadership-3
+      base: 9bacf538
+      set:
+        time_range:
+          - 1960-09-21T14:00Z
+          - 1960-09-21T21:00Z
+        time_zone: Europe/Moscow
+  - edit:
+      id: cal.1960-09-23.elections-1960-kennedy-3
+      base: 7c1eb8ea
+      set:
+        time_range:
+          - 1960-09-23T17:00Z
+          - 1960-09-23T23:00Z
+        time_zone: America/Denver
+  - edit:
+      id: cal.1960-09-24.congo-3
+      base: 6725b04f
+      set:
+        time_range:
+          - 1960-09-24T15:00Z
+          - 1960-09-24T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-09-27.vietnam-hanoi
+      base: beca7f1d
+      set:
+        time_range:
+          - 1960-09-27T05:00Z
+          - 1960-09-27T11:00Z
+        time_zone: Asia/Bangkok
+        time_band: afternoon
+  - edit:
+      id: cal.1960-09-29.elections-1960-kennedy-5
+      base: 99bc9724
+      set:
+        time_range:
+          - 1960-09-29T21:00Z
+          - 1960-09-30T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-10-03.elections-1960-kennedy-5
+      base: cbeaa137
+      set:
+        time_range:
+          - 1960-10-03T16:00Z
+          - 1960-10-03T21:00Z
+        time_zone: America/Chicago
+  - edit:
+      id: cal.1960-10-08.united-nations-10
+      base: f3628374
+      set:
+        time_range:
+          - 1960-10-08T21:00Z
+          - 1960-10-09T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-10-09.china-leadership-7
+      base: d072c2fe
+      set:
+        time_range:
+          - 1960-10-09T14:00Z
+          - 1960-10-09T21:00Z
+        time_zone: Europe/Moscow
+  - edit:
+      id: cal.1960-10-11.elections-1960-kennedy
+      base: dd140e64
+      set:
+        time_range:
+          - 1960-10-11T15:00Z
+          - 1960-10-11T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-10-13.elections-1960-kennedy-2
+      base: 72f52d53
+      set:
+        time_range:
+          - 1960-10-13T15:00Z
+          - 1960-10-13T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-10-14.china-leadership-7
+      base: 7b8ee238
+      set:
+        time_range:
+          - 1960-10-14T09:00Z
+          - 1960-10-14T15:00Z
+        time_zone: Europe/Moscow
+        time_band: afternoon
+  - edit:
+      id: cal.1960-10-15.china-leadership
+      base: 14b0bf10
+      set:
+        time: 1960-10-15T09:10Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-10-17.elections-1960-kennedy-4
+      base: ba5d6ac1
+      set:
+        time_range:
+          - 1960-10-17T15:00Z
+          - 1960-10-17T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-10-18.elections-1960-kennedy-4
+      base: d8e2b941
+      set:
+        time_range:
+          - 1960-10-18T21:00Z
+          - 1960-10-19T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-10-19.elections-1960-kennedy
+      base: 05babd31
+      set:
+        time_range:
+          - 1960-10-19T21:00Z
+          - 1960-10-20T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-10-20.elections-1960-kennedy-7
+      base: 1dccc036
+      set:
+        time_range:
+          - 1960-10-20T21:00Z
+          - 1960-10-21T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-10-22.elections-1960-kennedy-3
+      base: 0827bc83
+      set:
+        time_range:
+          - 1960-10-22T11:00Z
+          - 1960-10-22T18:00Z
+        time_zone: America/Chicago
+  - edit:
+      id: cal.1960-10-22.china-leadership
+      base: ab81feb7
+      set:
+        time_range:
+          - 1960-10-22T09:00Z
+          - 1960-10-22T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1960-10-26.elections-1960-kennedy-7
+      base: a9472cf9
+      set:
+        time_range:
+          - 1960-10-26T16:00Z
+          - 1960-10-26T22:00Z
+        time_zone: America/New_York
+        time_band: afternoon
+  - edit:
+      id: cal.1960-11-02.elections-1960-3
+      base: 0b9e13fa
+      set:
+        time_range:
+          - 1960-11-02T23:00Z
+          - 1960-11-03T08:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-11-05.elections-1960-kennedy-4
+      base: e9cfc721
+      set:
+        time_range:
+          - 1960-11-05T16:00Z
+          - 1960-11-05T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-11-06.soviet-union
+      base: 4fb4d445
+      set:
+        time: 1960-11-06T09:00Z
+        time_zone: Europe/Moscow
+  - edit:
+      id: cal.1960-11-09.elections-1960-count-7
+      base: aaf64b67
+      set:
+        time_range:
+          - 1960-11-09T14:00Z
+          - 1960-11-09T17:00Z
+        time_zone: America/New_York
+        time_band: workday morning
+  - edit:
+      id: cal.1960-11-09.latin-america
+      base: 166c2526
+      set:
+        time_range:
+          - 1960-11-09T16:00Z
+          - 1960-11-09T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1960-11-11.soviet-union
+      base: dc9d3b74
+      set:
+        time: 1960-11-11T07:00Z
+        time_zone: Europe/Moscow
+  - edit:
+      id: cal.1960-11-25.china-leadership-5
+      base: '34091816'
+      set:
+        time_range:
+          - 1960-11-25T14:00Z
+          - 1960-11-25T21:00Z
+        time_zone: Europe/Moscow
+  - edit:
+      id: cal.1960-11.transition-and-staff-cabinet-5
+      base: 4525d9b7
+      set:
+        time_range:
+          - 1960-11-30T11:00Z
+          - 1960-11-30T17:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1960-12-15.laos-4
+      base: d7084ffe
+      set:
+        time_range:
+          - 1960-12-15T16:00Z
+          - 1960-12-15T23:00Z
+        time_zone: Europe/Paris
+  - edit:
+      id: cal.1960-12-18.congo
+      base: 5d8a7363
+      set:
+        time_range:
+          - 1960-12-18T20:00Z
+          - 1960-12-19T00:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1961-01-04.congress-2
+      base: 9393de3e
+      set:
+        time: 1961-01-04T15:10Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1961-01-09.china-leadership-10
+      base: 8f1977cf
+      set:
+        time_range:
+          - 1961-01-09T04:00Z
+          - 1961-01-09T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1961-01-18.china-leadership
+      base: 6505bea0
+      set:
+        time: 1961-01-18T07:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1961-01-19.transition-and-staff
+      base: d78507df
+      set:
+        time_range:
+          - 1961-01-19T20:00Z
+          - 1961-01-20T00:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1961-01-21.transition-and-staff
+      base: a3dee16d
+      set:
+        time_range:
+          - 1961-01-21T22:00Z
+          - 1961-01-22T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1961-02-05.china-leadership-6
+      base: d971c6e2
+      set:
+        time_range:
+          - 1961-02-05T04:00Z
+          - 1961-02-05T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1961-03-09.program-2
+      base: 7742669a
+      set:
+        time_range:
+          - 1961-03-09T17:00Z
+          - 1961-03-09T23:00Z
+        time_zone: America/New_York
+        time_band: afternoon
+  - edit:
+      id: cal.1961-03-09.transition-and-staff
+      base: edbbdf5a
+      set:
+        time_range:
+          - 1961-03-09T17:00Z
+          - 1961-03-09T23:00Z
+        time_zone: America/New_York
+        time_band: afternoon
+  - edit:
+      id: cal.1961-03-10.china-leadership
+      base: c3cc2dbe
+      set:
+        time_range:
+          - 1961-03-09T22:00Z
+          - 1961-03-10T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1961-03-22.vietnam-hanoi
+      base: 581a6dec
+      set:
+        time_range:
+          - 1961-03-22T05:00Z
+          - 1961-03-22T11:00Z
+        time_zone: Asia/Bangkok
+        time_band: afternoon
+  - edit:
+      id: cal.1961-04-07.cuba-bay-of-pigs
+      base: 5f496d5a
+      set:
+        time_range:
+          - 1961-04-07T11:00Z
+          - 1961-04-07T17:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1961-04-08.china-leadership
+      base: e9a8fd15
+      set:
+        time_range:
+          - 1961-04-07T22:00Z
+          - 1961-04-08T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1961-04-09.china-leadership
+      base: f80e999d
+      set:
+        time_range:
+          - 1961-04-08T22:00Z
+          - 1961-04-09T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1961-04-14.china-leadership-3
+      base: 9fb34a25
+      set:
+        time_range:
+          - 1961-04-13T22:00Z
+          - 1961-04-14T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1961-04-15.china-leadership-4
+      base: ab35eda6
+      set:
+        time_range:
+          - 1961-04-14T22:00Z
+          - 1961-04-15T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1961-04-19.china-leadership-7
+      base: c85fb9fc
+      set:
+        time_range:
+          - 1961-04-18T22:00Z
+          - 1961-04-19T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1961-04-21.cuba-bay-of-pigs-3
+      base: 2f1b70df
+      set:
+        time_range:
+          - 1961-04-21T11:00Z
+          - 1961-04-21T17:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1961-04-25.china-leadership-5
+      base: ca8aeaf3
+      set:
+        time_range:
+          - 1961-04-24T22:00Z
+          - 1961-04-25T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1961-05-05.china-leadership-2
+      base: 736a799e
+      set:
+        time_range:
+          - 1961-05-04T22:00Z
+          - 1961-05-05T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1961-05.space
+      base: 3b7fefd8
+      set:
+        time_range:
+          - 1961-05-06T21:00Z
+          - 1961-05-07T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1961-05-16.japan-and-korea
+      base: 50b7e0ac
+      set:
+        time_range:
+          - 1961-05-15T15:30Z
+          - 1961-05-15T22:30Z
+        time_zone: Asia/Seoul
+  - edit:
+      id: cal.1961-05-23.china-leadership
+      base: b275372e
+      set:
+        time_range:
+          - 1961-05-23T04:00Z
+          - 1961-05-23T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1961-06-01.berlin-and-vienna
+      base: 181f4742
+      set:
+        time_range:
+          - 1961-06-01T16:00Z
+          - 1961-06-01T23:00Z
+        time_zone: Europe/Paris
+  - edit:
+      id: cal.1961-06-03.berlin-and-vienna-3
+      base: e2190495
+      set:
+        time_range:
+          - 1961-06-03T10:00Z
+          - 1961-06-03T15:00Z
+        time_zone: Europe/Vienna
+  - edit:
+      id: cal.1961-06-15.china-leadership
+      base: 6ae96421
+      set:
+        time_range:
+          - 1961-06-14T22:00Z
+          - 1961-06-15T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1961-06-24.soviet-union
+      base: 371e5984
+      set:
+        time_range:
+          - 1961-06-24T15:00Z
+          - 1961-06-24T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1961-07-24.china-leadership-5
+      base: e0716639
+      set:
+        time: 1961-07-24T04:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1961-07-25.berlin-and-vienna-2
+      base: '59210839'
+      set:
+        time_range:
+          - 1961-07-25T22:00Z
+          - 1961-07-26T07:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1961-07-26.china-leadership
+      base: 155a8213
+      set:
+        time: 1961-07-26T08:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1961-08-07.china-leadership
+      base: cf5fbad8
+      set:
+        time_range:
+          - 1961-08-07T04:00Z
+          - 1961-08-07T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1961-08-31.china-leadership
+      base: a6d80da7
+      set:
+        time_range:
+          - 1961-08-31T04:00Z
+          - 1961-08-31T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1961-09-05.china-leadership
+      base: 693d4cc5
+      set:
+        time_range:
+          - 1961-09-04T22:00Z
+          - 1961-09-05T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1961-09-07.goldwater
+      base: 1e19d939
+      set:
+        time_range:
+          - 1961-09-07T15:00Z
+          - 1961-09-07T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1961-09-20.program
+      base: 0f891a82
+      set:
+        time_range:
+          - 1961-09-20T21:00Z
+          - 1961-09-21T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1961-09-23.china-leadership
+      base: 485fb49b
+      set:
+        time_range:
+          - 1961-09-23T09:00Z
+          - 1961-09-23T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1961-09-25.soviet-union
+      base: 794f0ca7
+      set:
+        time_range:
+          - 1961-09-25T10:00Z
+          - 1961-09-25T16:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1961-09-29.elections-1962
+      base: 74fb9c68
+      set:
+        time_range:
+          - 1961-09-29T10:00Z
+          - 1961-09-29T17:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1961-10-17.program
+      base: 85622c4f
+      set:
+        time_range:
+          - 1961-10-17T21:00Z
+          - 1961-10-18T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1961-10-18.china-leadership
+      base: 22f16482
+      set:
+        time_range:
+          - 1961-10-18T09:00Z
+          - 1961-10-18T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1961-10-20.china-leadership
+      base: '94561060'
+      set:
+        time: 1961-10-20T07:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1961-10-22.berlin-and-vienna
+      base: 83e784b6
+      set:
+        time: 1961-10-22T18:15Z
+        time_zone: Europe/Berlin
+  - edit:
+      id: cal.1961-10-30.china-leadership
+      base: 3dae7904
+      set:
+        time: 1961-10-30T14:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1961-11-06.vietnam-hanoi
+      base: b270ab23
+      set:
+        time_range:
+          - 1961-11-05T23:00Z
+          - 1961-11-06T05:00Z
+        time_zone: Asia/Bangkok
+        time_band: morning
+  - edit:
+      id: cal.1961-11-16.china-leadership
+      base: a1caf934
+      set:
+        time: 1961-11-16T01:30Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1961-11-18.china-leadership-2
+      base: 342f0fa9
+      set:
+        time: 1961-11-17T22:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1961-11-20.soviet-union
+      base: 8cc1d67d
+      set:
+        time_range:
+          - 1961-11-20T22:00Z
+          - 1961-11-21T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1961-11-21.china-leadership
+      base: 51f56551
+      set:
+        time: 1961-11-21T14:30Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1961-11-27.china-leadership
+      base: 581d71ba
+      set:
+        time_range:
+          - 1961-11-27T04:00Z
+          - 1961-11-27T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1961-11-30.china-leadership
+      base: 9647a167
+      set:
+        time_range:
+          - 1961-11-30T09:00Z
+          - 1961-11-30T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1961-12-15.latin-america-dominican-republic
+      base: 23ff05ed
+      set:
+        time_range:
+          - 1961-12-15T21:00Z
+          - 1961-12-16T04:00Z
+        time_zone: America/Puerto_Rico
+  - edit:
+      id: cal.1961-12-17.china-leadership
+      base: 3d5ac18c
+      set:
+        time_range:
+          - 1961-12-17T08:00Z
+          - 1961-12-17T13:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1961-12-26.china-leadership
+      base: 0e767af2
+      set:
+        time: 1961-12-26T13:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1962-01-04.china-leadership
+      base: f6428e13
+      set:
+        time: 1962-01-04T13:30Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1962-01-12.program
+      base: 70c9fb1b
+      set:
+        time_range:
+          - 1962-01-12T22:00Z
+          - 1962-01-13T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1962-01-18.program
+      base: 85d8aa68
+      set:
+        time_range:
+          - 1962-01-18T22:00Z
+          - 1962-01-19T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1962-01-27.vietnam-hanoi
+      base: 3ee70bab
+      set:
+        time_range:
+          - 1962-01-26T23:00Z
+          - 1962-01-27T05:00Z
+        time_zone: Asia/Bangkok
+        time_band: morning
+  - edit:
+      id: cal.1962-01-30.soviet-union-2
+      base: 704aef6f
+      set:
+        time_range:
+          - 1962-01-30T23:00Z
+          - 1962-01-31T08:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1962-02-12.vietnam-hanoi
+      base: a1b238fa
+      set:
+        time_range:
+          - 1962-02-11T23:00Z
+          - 1962-02-12T05:00Z
+        time_zone: Asia/Bangkok
+        time_band: morning
+  - edit:
+      id: cal.1962-02-22.robert-kennedy
+      base: 1cb37356
+      set:
+        time_range:
+          - 1962-02-22T16:00Z
+          - 1962-02-22T23:00Z
+        time_zone: Europe/Berlin
+  - edit:
+      id: cal.1962-03-05.testing
+      base: 530139f4
+      set:
+        time_range:
+          - 1962-03-05T22:00Z
+          - 1962-03-06T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1962-03-07.cuba-bay-of-pigs
+      base: db280db3
+      set:
+        time_range:
+          - 1962-03-07T22:00Z
+          - 1962-03-08T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1962-03-13.republican-party-congress
+      base: f800a2e9
+      set:
+        time: 1962-03-13T14:38Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1962-04-01.program
+      base: f404782a
+      set:
+        time_range:
+          - 1962-04-01T21:00Z
+          - 1962-04-02T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1962-04-03.china-leadership
+      base: e978c670
+      set:
+        time: 1962-04-03T08:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1962-04-30.china-leadership-3
+      base: 2c822f8d
+      set:
+        time: 1962-04-30T05:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1962-06-03.china-leadership-2
+      base: 3215fd27
+      set:
+        time: 1962-06-03T07:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1962-06-20.goldwater
+      base: 3d62fe35
+      set:
+        time_range:
+          - 1962-06-20T15:00Z
+          - 1962-06-20T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1962-06-25.republican-party-congress
+      base: 7b5f9035
+      set:
+        time: 1962-06-25T13:48Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1962-07-08.china-leadership
+      base: 5cf0f2f1
+      set:
+        time: 1962-07-08T04:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1962-07-25.china-leadership-2
+      base: 2318247b
+      set:
+        time_range:
+          - 1962-07-25T09:00Z
+          - 1962-07-25T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1962-08-15.china-leadership
+      base: f0a13297
+      set:
+        time_range:
+          - 1962-08-15T04:00Z
+          - 1962-08-15T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1962-09-08.vietnam-hanoi
+      base: ea1970ed
+      set:
+        time_range:
+          - 1962-09-08T05:00Z
+          - 1962-09-08T11:00Z
+        time_zone: Asia/Bangkok
+        time_band: afternoon
+  - edit:
+      id: cal.1962-09-25.china-leadership
+      base: ecac6bb9
+      set:
+        time: 1962-09-25T01:30Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1962-09-30.mississippi-ole-miss-5
+      base: ce019bba
+      set:
+        time_range:
+          - 1962-09-30T16:00Z
+          - 1962-09-30T22:00Z
+        time_zone: America/New_York
+        time_band: afternoon
+  - edit:
+      id: cal.1962-10-05.vietnam-hanoi
+      base: 2e9e6f4a
+      set:
+        time_range:
+          - 1962-10-05T04:00Z
+          - 1962-10-05T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1962-10-15.berlin-and-vienna
+      base: f942cd5d
+      set:
+        time_range:
+          - 1962-10-15T16:00Z
+          - 1962-10-15T22:00Z
+        time_zone: America/New_York
+        time_band: afternoon
+  - edit:
+      id: cal.1962-10-17.china-leadership
+      base: a96414b9
+      set:
+        time_range:
+          - 1962-10-17T04:00Z
+          - 1962-10-17T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1962-10-19.elections-1962
+      base: c96f5902
+      set:
+        time_range:
+          - 1962-10-19T22:00Z
+          - 1962-10-20T05:00Z
+        time_zone: America/Chicago
+  - edit:
+      id: cal.1962-10-22.missile-crisis-diplomacy-3
+      base: 67aadf3c
+      set:
+        time_range:
+          - 1962-10-22T16:00Z
+          - 1962-10-22T23:00Z
+        time_zone: Europe/London
+  - edit:
+      id: cal.1962-10-23.missile-crisis-diplomacy-5
+      base: 1a0259c7
+      set:
+        time_range:
+          - 1962-10-23T20:00Z
+          - 1962-10-24T02:00Z
+        time_zone: Europe/London
+  - edit:
+      id: cal.1962-10-27.missile-crisis-excomm-4
+      base: ac9b6b87
+      set:
+        time_range:
+          - 1962-10-27T15:00Z
+          - 1962-10-27T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1962-10-27.missile-crisis-excomm-5
+      base: e29a7578
+      set:
+        time_range:
+          - 1962-10-27T15:00Z
+          - 1962-10-27T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1962-10-31.europe-and-the-alliance-2
+      base: fe9a4dff
+      set:
+        time_range:
+          - 1962-10-31T05:00Z
+          - 1962-10-31T11:00Z
+        time_zone: Europe/Berlin
+        time_band: morning
+  - edit:
+      id: cal.1962-11-07.china
+      base: 6048d9ed
+      set:
+        time_range:
+          - 1962-11-07T09:00Z
+          - 1962-11-07T16:00Z
+        time_zone: Asia/Shanghai
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1962-12-26.china-leadership-2
+      base: 92b87481
+      set:
+        time_range:
+          - 1962-12-26T09:00Z
+          - 1962-12-26T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1962-12-31.states-and-cities
+      base: 91861cf0
+      set:
+        time_range:
+          - 1962-12-31T22:00Z
+          - 1963-01-01T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1963-01-10.program
+      base: 3945dba4
+      set:
+        time_range:
+          - 1963-01-10T22:00Z
+          - 1963-01-11T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1963-02-05.china-leadership
+      base: f2edbf7d
+      set:
+        time: 1963-02-05T13:30Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1963-02-22.soviet-union
+      base: f87a00eb
+      set:
+        time: 1963-02-22T12:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1963-03-06.china-leadership
+      base: 3bb8cadf
+      set:
+        time_range:
+          - 1963-03-06T04:00Z
+          - 1963-03-06T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1963-03-06.china-leadership-3
+      base: a384fe06
+      set:
+        time_range:
+          - 1963-03-06T04:00Z
+          - 1963-03-06T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1963-03-07.soviet-union-2
+      base: '99675775'
+      set:
+        time_range:
+          - 1963-03-07T22:00Z
+          - 1963-03-08T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1963-03-07.china-leadership
+      base: e203449a
+      set:
+        time_range:
+          - 1963-03-06T22:00Z
+          - 1963-03-07T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1963-03-10.china-leadership
+      base: 51805fd0
+      set:
+        time: 1963-03-10T06:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1963-03-15.china-leadership-2
+      base: 0e11e838
+      set:
+        time: 1963-03-15T07:30Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1963-04-03.china-leadership
+      base: dbe1ee7b
+      set:
+        time_range:
+          - 1963-04-03T04:00Z
+          - 1963-04-03T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1963-05-06.soviet-union-leadership
+      base: fa12c42c
+      set:
+        time_range:
+          - 1963-05-06T08:00Z
+          - 1963-05-06T13:00Z
+        time_zone: Europe/Moscow
+  - edit:
+      id: cal.1963-05-08.soviet-union-leadership
+      base: b0ff2650
+      set:
+        time_range:
+          - 1963-05-08T08:00Z
+          - 1963-05-08T13:00Z
+        time_zone: Europe/Moscow
+  - edit:
+      id: cal.1963-05-08.china-leadership-2
+      base: d87858c2
+      set:
+        time: 1963-05-08T07:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1963-05-18.china-leadership
+      base: 5b267bb8
+      set:
+        time: 1963-05-18T07:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1963-05-27.china-leadership-3
+      base: f46c9d50
+      set:
+        time_range:
+          - 1963-05-27T04:00Z
+          - 1963-05-27T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1963-06-07.china-leadership-6
+      base: 464764d2
+      set:
+        time: 1963-06-07T01:30Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1963-06-09.testing
+      base: 0ff2aa55
+      set:
+        time_range:
+          - 1963-06-09T04:00Z
+          - 1963-06-10T16:00Z
+        time_zone: Pacific/Honolulu
+  - edit:
+      id: cal.1963-06-11.civil-rights-bill-6
+      base: ca979f6e
+      set:
+        time_range:
+          - 1963-06-11T21:00Z
+          - 1963-06-12T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1963-06-26.berlin-and-vienna-5
+      base: e288c7a8
+      set:
+        time_range:
+          - 1963-06-26T10:00Z
+          - 1963-06-26T15:00Z
+        time_zone: Europe/Berlin
+  - edit:
+      id: cal.1963-06-27.europe-and-the-alliance-kennedy-in-2
+      base: a7f34efb
+      set:
+        time_range:
+          - 1963-06-27T05:00Z
+          - 1963-06-27T11:00Z
+        time_zone: Europe/Dublin
+        time_band: morning
+  - edit:
+      id: cal.1963-06-28.europe-and-the-alliance-kennedy-in-2
+      base: ed781cc5
+      set:
+        time_range:
+          - 1963-06-28T10:00Z
+          - 1963-06-28T15:00Z
+        time_zone: Europe/Dublin
+  - edit:
+      id: cal.1963-07-03.china-leadership
+      base: 6ca0102a
+      set:
+        time_range:
+          - 1963-07-03T09:00Z
+          - 1963-07-03T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1963-07-11.civil-rights-bill
+      base: 147dfc44
+      set:
+        time_range:
+          - 1963-07-11T10:00Z
+          - 1963-07-11T16:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1963-07-20.china-leadership-3
+      base: ee93a12d
+      set:
+        time_range:
+          - 1963-07-20T03:00Z
+          - 1963-07-20T09:00Z
+        time_zone: Europe/Moscow
+        time_band: morning
+  - edit:
+      id: cal.1963-07-23.china-leadership
+      base: ba4c1935
+      set:
+        time: 1963-07-23T04:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1963-10-15.civil-rights-bill
+      base: 824d9e0b
+      set:
+        time: 1963-10-15T14:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+        - time_range
+  - edit:
+      id: cal.1963-10-21.soviet-union-leadership
+      base: '74856038'
+      set:
+        time_range:
+          - 1963-10-21T08:00Z
+          - 1963-10-21T13:00Z
+        time_zone: Europe/Moscow
+  - edit:
+      id: cal.1963-11-01.china-leadership-6
+      base: 3f462e8b
+      set:
+        time_range:
+          - 1963-11-01T09:00Z
+          - 1963-11-01T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1963-11-12.elections-1964
+      base: f8a3c1ab
+      set:
+        time_range:
+          - 1963-11-12T20:00Z
+          - 1963-11-13T00:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1963-11-14.china-leadership
+      base: b1985034
+      set:
+        time_range:
+          - 1963-11-14T09:00Z
+          - 1963-11-14T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1963-11-20.latin-america-2
+      base: bfc9c15c
+      set:
+        time_range:
+          - 1963-11-20T17:00Z
+          - 1963-11-20T23:00Z
+        time_zone: America/New_York
+        time_band: afternoon
+  - edit:
+      id: cal.1963-11-22.cuba-2
+      base: 70fa2463
+      set:
+        time_range:
+          - 1963-11-22T16:00Z
+          - 1963-11-22T21:00Z
+        time_zone: America/Havana
+  - edit:
+      id: cal.1963-11-22.soviet-union-2
+      base: 2be13feb
+      set:
+        time_range:
+          - 1963-11-22T14:00Z
+          - 1963-11-22T21:00Z
+        time_zone: Europe/Moscow
+  - edit:
+      id: cal.1963-11-22.assassination-11
+      base: f46b7b54
+      set:
+        time_range:
+          - 1963-11-22T22:00Z
+          - 1963-11-23T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1963-11-22.succession-16
+      base: 46c3502f
+      set:
+        time_range:
+          - 1963-11-22T23:00Z
+          - 1963-11-23T08:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1963-11-22.republican-party
+      base: bc7cc843
+      set:
+        time_range:
+          - 1963-11-22T16:00Z
+          - 1963-11-22T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1963-11-22.elections-1964-scranton
+      base: f003c104
+      set:
+        time_range:
+          - 1963-11-22T16:00Z
+          - 1963-11-22T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1963-11-22.democratic-party-2
+      base: 3d868dc2
+      set:
+        time_range:
+          - 1963-11-22T12:00Z
+          - 1963-11-22T18:00Z
+        time_zone: Etc/GMT+6
+        time_band: morning
+  - edit:
+      id: cal.1963-11-22.assassination-14
+      base: d2e05d6d
+      set:
+        time_range:
+          - 1963-11-22T12:00Z
+          - 1963-11-22T18:00Z
+        time_zone: Etc/GMT+6
+        time_band: morning
+  - edit:
+      id: cal.1963-11-22.assassination-16
+      base: 0d713172
+      set:
+        time_range:
+          - 1963-11-22T17:00Z
+          - 1963-11-22T23:00Z
+        time_zone: America/New_York
+        time_band: afternoon
+  - edit:
+      id: cal.1963-12-02.program
+      base: c3144e64
+      set:
+        time_range:
+          - 1963-12-02T20:00Z
+          - 1963-12-03T00:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1963-12-02.succession-2
+      base: a7dd83a3
+      set:
+        time_range:
+          - 1963-12-02T22:00Z
+          - 1963-12-03T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1963-12-05.latin-america
+      base: 2c1cd4ab
+      set:
+        time_range:
+          - 1963-12-05T16:00Z
+          - 1963-12-05T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1963-12-14.congress
+      base: 3c0be32b
+      set:
+        time_range:
+          - 1963-12-14T22:00Z
+          - 1963-12-15T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1963-12-21.press-and-broadcasting
+      base: 21e0a148
+      set:
+        time_range:
+          - 1963-12-21T16:00Z
+          - 1963-12-21T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1963-12-28.europe-and-the-alliance-3
+      base: 851590b4
+      set:
+        time_range:
+          - 1963-12-28T23:00Z
+          - 1963-12-29T06:00Z
+        time_zone: Etc/GMT+6
+  - edit:
+      id: cal.1963-12-29.china-leadership-9
+      base: df58d3cc
+      set:
+        time_range:
+          - 1963-12-29T11:00Z
+          - 1963-12-29T16:00Z
+        time_zone: Africa/Casablanca
+  - edit:
+      id: cal.1964-01-14.europe-and-the-alliance-2
+      base: aa7f5210
+      set:
+        time_range:
+          - 1964-01-14T22:00Z
+          - 1964-01-15T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-01-15.china-leadership-3
+      base: 75a57b01
+      set:
+        time_range:
+          - 1964-01-15T17:00Z
+          - 1964-01-16T00:00Z
+        time_zone: Africa/Accra
+  - edit:
+      id: cal.1964-01-21.economy-2
+      base: 6d5c7295
+      set:
+        time_range:
+          - 1964-01-21T22:00Z
+          - 1964-01-22T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-01-23.congress
+      base: b0270262
+      set:
+        time_range:
+          - 1964-01-23T22:00Z
+          - 1964-01-24T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-02-12.white-house
+      base: e8423706
+      set:
+        time_range:
+          - 1964-02-12T22:00Z
+          - 1964-02-13T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-02-14.soviet-union
+      base: 65f4c715
+      set:
+        time_range:
+          - 1964-02-14T20:00Z
+          - 1964-02-15T00:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-03-03.china-leadership
+      base: e58db7a5
+      set:
+        time: 1964-03-03T01:30Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1964-03-18.elections-1964-primaries
+      base: 9f946bd5
+      set:
+        time_range:
+          - 1964-03-19T16:00Z
+          - 1964-03-19T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-04-09.succession
+      base: c8062280
+      set:
+        time_range:
+          - 1964-04-09T16:00Z
+          - 1964-04-09T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-04-13.civil-rights-bill-3
+      base: 494a0ff0
+      set:
+        time_range:
+          - 1964-04-13T22:00Z
+          - 1964-04-14T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-04-16.program
+      base: 5ad530fa
+      set:
+        time_range:
+          - 1964-04-16T22:00Z
+          - 1964-04-17T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-04-28.program
+      base: aefeae71
+      set:
+        time_range:
+          - 1964-04-28T21:00Z
+          - 1964-04-29T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-04-30.white-house
+      base: 16d95cbc
+      set:
+        time_range:
+          - 1964-04-30T10:00Z
+          - 1964-04-30T16:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1964-04-30.china-leadership-3
+      base: 571ffc82
+      set:
+        time: 1964-04-30T12:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1964-05-05.civil-rights-bill
+      base: '71086518'
+      set:
+        time_range:
+          - 1964-05-05T13:00Z
+          - 1964-05-05T16:00Z
+        time_zone: America/New_York
+        time_band: workday morning
+      unset:
+        - range_basis
+  - edit:
+      id: cal.1964-05-20.republican-party-congress
+      base: 7f6f45e0
+      set:
+        time: 1964-05-20T13:32Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+        - time_range
+  - edit:
+      id: cal.1964-05-22.republican-party-congress
+      base: f413765c
+      set:
+        time: 1964-05-22T13:40Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+        - time_range
+  - edit:
+      id: cal.1964-05-25.civil-rights-bill-2
+      base: 415a5687
+      set:
+        time_range:
+          - 1964-05-25T10:00Z
+          - 1964-05-25T16:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1964-05-27.europe-and-the-alliance-2
+      base: c08be022
+      set:
+        time_range:
+          - 1964-05-27T21:00Z
+          - 1964-05-28T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-06-05.program
+      base: c6fb71de
+      set:
+        time_range:
+          - 1964-06-05T21:00Z
+          - 1964-06-06T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-06-08.elections-1964-scranton
+      base: 3f62fc99
+      set:
+        time_range:
+          - 1964-06-08T21:00Z
+          - 1964-06-09T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-06-09.china-leadership
+      base: 4e05eb12
+      set:
+        time: 1964-06-09T10:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1964-06-11.program
+      base: 213d1e70
+      set:
+        time_range:
+          - 1964-06-11T21:00Z
+          - 1964-06-12T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-06-15.elections-1964-johnson
+      base: d58a3113
+      set:
+        time_range:
+          - 1964-06-15T21:00Z
+          - 1964-06-16T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-06-16.cities-and-housing
+      base: 1e16d8ab
+      set:
+        time_range:
+          - 1964-06-16T15:00Z
+          - 1964-06-16T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-06-16.robert-kennedy
+      base: cb3e41bb
+      set:
+        time_range:
+          - 1964-06-16T21:00Z
+          - 1964-06-17T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-07-16.program
+      base: 44cfe081
+      set:
+        time_range:
+          - 1964-07-16T19:00Z
+          - 1964-07-16T23:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1964-11-07.china-leadership
+      base: a35b58dc
+      set:
+        time: 1964-11-07T07:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1964-11-14.poverty
+      base: 8014a2f9
+      set:
+        time_range:
+          - 1964-11-14T12:00Z
+          - 1964-11-14T18:00Z
+        time_zone: Etc/GMT+6
+        time_band: morning
+  - edit:
+      id: cal.1964-11-14.jobs-and-wages
+      base: 735a65c4
+      set:
+        time_range:
+          - 1964-11-14T12:00Z
+          - 1964-11-14T18:00Z
+        time_zone: Etc/GMT+6
+        time_band: morning
+  - edit:
+      id: cal.1964-11-21.farm-2
+      base: cb6431a8
+      set:
+        time_range:
+          - 1964-11-21T17:00Z
+          - 1964-11-21T22:00Z
+        time_zone: Etc/GMT+6
+  - edit:
+      id: cal.1965-01-20.transition-and-staff-4
+      base: c801fe2f
+      set:
+        time_range:
+          - 1965-01-20T16:00Z
+          - 1965-01-20T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1965-01-21.transition-and-staff-2
+      base: 890eecd0
+      set:
+        time_range:
+          - 1965-01-21T22:00Z
+          - 1965-01-22T05:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1965-02-07.vietnam
+      base: 17b5f279
+      set:
+        time_range:
+          - 1965-02-06T16:00Z
+          - 1965-02-06T23:00Z
+        time_zone: Asia/Ho_Chi_Minh
+  - edit:
+      id: cal.1965-02-12.program
+      base: b6b1e779
+      set:
+        time_range:
+          - 1965-02-12T16:00Z
+          - 1965-02-12T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1965-02-14.vietnam-congress-2
+      base: 19b3a4f1
+      set:
+        time_range:
+          - 1965-02-14T22:00Z
+          - 1965-02-15T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1965-03-02.china-leadership-2
+      base: ccc180eb
+      set:
+        time_range:
+          - 1965-03-02T09:00Z
+          - 1965-03-02T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1965-03-11.latin-america
+      base: cfbc6393
+      set:
+        time_range:
+          - 1965-03-11T16:00Z
+          - 1965-03-11T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1965-03-17.china-leadership
+      base: 5f58649e
+      set:
+        time_range:
+          - 1965-03-16T22:00Z
+          - 1965-03-17T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1965-03-17.china-leadership-3
+      base: 7179b653
+      set:
+        time_range:
+          - 1965-03-17T03:00Z
+          - 1965-03-17T06:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1965-03-18.china-leadership-2
+      base: 7c04d09f
+      set:
+        time: 1965-03-18T10:30Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1965-03-24.china-leadership-2
+      base: d5a6293a
+      set:
+        time_range:
+          - 1965-03-24T04:00Z
+          - 1965-03-24T10:00Z
+        time_zone: Europe/Bucharest
+        time_band: morning
+  - edit:
+      id: cal.1965-03-24.china-leadership-3
+      base: bf70c37f
+      set:
+        time_range:
+          - 1965-03-24T10:00Z
+          - 1965-03-24T16:00Z
+        time_zone: Europe/Bucharest
+        time_band: afternoon
+  - edit:
+      id: cal.1965-03-29.china-leadership
+      base: 2f1356e6
+      set:
+        time_range:
+          - 1965-03-29T11:00Z
+          - 1965-03-29T17:00Z
+        time_zone: Europe/Tirane
+        time_band: afternoon
+  - edit:
+      id: cal.1965-04-01.china-leadership-2
+      base: f50c29d6
+      set:
+        time_range:
+          - 1965-04-01T10:00Z
+          - 1965-04-01T16:00Z
+        time_zone: Africa/Cairo
+        time_band: afternoon
+  - edit:
+      id: cal.1965-04-18.china-leadership-5
+      base: 8e86e89f
+      set:
+        time_range:
+          - 1965-04-18T04:00Z
+          - 1965-04-18T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1965-04-19.china-leadership-7
+      base: eb4105f3
+      set:
+        time_range:
+          - 1965-04-19T09:00Z
+          - 1965-04-19T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1965-04-21.vietnam-support
+      base: e16f79a5
+      set:
+        time_range:
+          - 1965-04-21T22:00Z
+          - 1965-04-22T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1965-04-25.china-leadership-3
+      base: c2df0fb3
+      set:
+        time_range:
+          - 1965-04-25T10:00Z
+          - 1965-04-25T17:00Z
+        time_zone: Asia/Jakarta
+  - edit:
+      id: cal.1965-04-26.china-leadership
+      base: 50246f65
+      set:
+        time_range:
+          - 1965-04-25T23:00Z
+          - 1965-04-26T05:00Z
+        time_zone: Asia/Jakarta
+        time_band: morning
+  - edit:
+      id: cal.1965-04-27.defense
+      base: 6e47c7b7
+      set:
+        time_range:
+          - 1965-04-27T23:00Z
+          - 1965-04-28T06:00Z
+        time_zone: Etc/GMT+6
+  - edit:
+      id: cal.1965-05-07.china-leadership-6
+      base: 5786c4b8
+      set:
+        time_range:
+          - 1965-05-07T09:00Z
+          - 1965-05-07T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1965-05-08.china-leadership-3
+      base: a7f9ad14
+      set:
+        time_range:
+          - 1965-05-07T22:00Z
+          - 1965-05-08T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1965-05-22.latin-america
+      base: caedd36d
+      set:
+        time_range:
+          - 1965-05-22T15:00Z
+          - 1965-05-22T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1965-06-04.civil-rights-the-executive-2
+      base: 4375f738
+      set:
+        time_range:
+          - 1965-06-04T10:00Z
+          - 1965-06-04T16:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1965-06-05.vietnam
+      base: f18f12bd
+      set:
+        time_range:
+          - 1965-06-05T15:00Z
+          - 1965-06-05T20:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1965-06-06.china-leadership
+      base: 1fec5edb
+      set:
+        time_range:
+          - 1965-06-06T03:00Z
+          - 1965-06-06T09:00Z
+        time_zone: Africa/Dar_es_Salaam
+        time_band: morning
+  - edit:
+      id: cal.1965-06-09.china-leadership
+      base: 0a7307cd
+      set:
+        time_range:
+          - 1965-06-08T21:00Z
+          - 1965-06-09T04:00Z
+        time_zone: Asia/Damascus
+  - edit:
+      id: cal.1965-06-17.space-3
+      base: 89e152e3
+      set:
+        time_range:
+          - 1965-06-17T21:00Z
+          - 1965-06-18T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1965-06-17.china-leadership
+      base: a63ae4d3
+      set:
+        time_range:
+          - 1965-06-17T04:00Z
+          - 1965-06-17T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1965-06-26.china-leadership-2
+      base: 8eb696ba
+      set:
+        time_range:
+          - 1965-06-26T14:00Z
+          - 1965-06-26T21:00Z
+        time_zone: Africa/Cairo
+  - edit:
+      id: cal.1965-07-11.china-leadership
+      base: 42804ae0
+      set:
+        time: 1965-07-11T04:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1965-07-17.alabama
+      base: 5994c16f
+      set:
+        time_range:
+          - 1965-07-17T15:00Z
+          - 1965-07-17T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1965-07-21.press-and-broadcasting
+      base: 1f1dcdc1
+      set:
+        time_range:
+          - 1965-07-21T21:00Z
+          - 1965-07-22T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1965-08-03.vietnam-support
+      base: 9ad8bc5c
+      set:
+        time_range:
+          - 1965-08-03T21:00Z
+          - 1965-08-04T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1965-08-12.china-leadership-2
+      base: e96f0e18
+      set:
+        time_range:
+          - 1965-08-12T04:00Z
+          - 1965-08-12T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1965-08-31.laos
+      base: 3aeaa3c4
+      set:
+        time_range:
+          - 1965-08-30T22:00Z
+          - 1965-09-01T10:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1965-09-01.china-leadership-2
+      base: 3cfdf9cf
+      set:
+        time_range:
+          - 1965-09-01T04:00Z
+          - 1965-09-01T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1965-09-07.conservation
+      base: 31f351e8
+      set:
+        time_range:
+          - 1965-09-07T23:00Z
+          - 1965-09-08T07:00Z
+        time_zone: America/Denver
+  - edit:
+      id: cal.1965-09-16.china-leadership-5
+      base: ec5829b5
+      set:
+        time_range:
+          - 1965-09-16T11:00Z
+          - 1965-09-16T16:00Z
+        time_zone: Africa/Conakry
+  - edit:
+      id: cal.1965-09-20.vietnam-air-war-2
+      base: 6ed63a66
+      set:
+        time_range:
+          - 1965-09-19T20:00Z
+          - 1965-09-20T00:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1965-09-29.vietnam
+      base: e730f59b
+      set:
+        time_range:
+          - 1965-09-29T15:00Z
+          - 1965-09-29T20:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1965-10-03.program
+      base: e617151f
+      set:
+        time_range:
+          - 1965-10-03T21:00Z
+          - 1965-10-04T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1965-10-06.health
+      base: 3a5bb4da
+      set:
+        time: 1965-10-06T14:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+        - time_range
+  - edit:
+      id: cal.1965-10-11.succession
+      base: 1dc903aa
+      set:
+        time_range:
+          - 1965-10-11T10:00Z
+          - 1965-10-11T17:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1965-11-03.economy
+      base: 951e3a00
+      set:
+        time_range:
+          - 1965-11-03T23:00Z
+          - 1965-11-04T06:00Z
+        time_zone: Etc/GMT+6
+  - edit:
+      id: cal.1965-11-09.china-leadership
+      base: efaa9b74
+      set:
+        time: 1965-11-09T01:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1965-12-08.china-leadership-5
+      base: e0e08e97
+      set:
+        time_range:
+          - 1965-12-08T09:00Z
+          - 1965-12-08T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1965-12-24.china-leadership-2
+      base: 2defbd8a
+      set:
+        time_range:
+          - 1965-12-23T22:00Z
+          - 1965-12-24T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1966-01-11.conservation
+      base: 457cc285
+      set:
+        time_range:
+          - 1966-01-11T22:00Z
+          - 1966-01-12T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1966-01-13.vietnam-congress
+      base: 1be38a9a
+      set:
+        time_range:
+          - 1966-01-13T16:00Z
+          - 1966-01-13T21:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1966-01-17.vietnam-pause-2
+      base: 23c4c227
+      set:
+        time_range:
+          - 1966-01-17T22:00Z
+          - 1966-01-18T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1966-01-18.china-leadership
+      base: 7b58abad
+      set:
+        time: 1966-01-18T09:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1966-01-23.program
+      base: b107ac7e
+      set:
+        time_range:
+          - 1966-01-23T22:00Z
+          - 1966-01-24T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1966-02-02.china-leadership-4
+      base: 672b09bf
+      set:
+        time_range:
+          - 1966-02-01T22:00Z
+          - 1966-02-02T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1966-02-05.vietnam-honolulu
+      base: f36fea9a
+      set:
+        time_range:
+          - 1966-02-05T22:00Z
+          - 1966-02-06T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1966-02-20.vietnam-support
+      base: 0595e8d7
+      set:
+        time_range:
+          - 1966-02-20T22:00Z
+          - 1966-02-21T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1966-03-27.china-leadership
+      base: e84e1bb2
+      set:
+        time_range:
+          - 1966-03-27T04:00Z
+          - 1966-03-27T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1966-04-06.china-leadership
+      base: 0002864d
+      set:
+        time_range:
+          - 1966-04-05T16:00Z
+          - 1966-04-05T23:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1966-04-10.china-leadership-4
+      base: 65e47588
+      set:
+        time_range:
+          - 1966-04-10T04:00Z
+          - 1966-04-10T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1966-04-22.china-leadership
+      base: eccc6870
+      set:
+        time_range:
+          - 1966-04-22T04:00Z
+          - 1966-04-22T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1966-05-02.vietnam-air-war
+      base: 50ca6ab6
+      set:
+        time_range:
+          - 1966-05-02T15:00Z
+          - 1966-05-02T20:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1966-05-17.china-leadership-4
+      base: 13ecbfd9
+      set:
+        time_range:
+          - 1966-05-17T10:00Z
+          - 1966-05-17T19:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1966-05-27.china-leadership
+      base: 0ddada6f
+      set:
+        time_range:
+          - 1966-05-27T04:00Z
+          - 1966-05-27T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1966-06-14.vietnam-3
+      base: 02ca1e5b
+      set:
+        time_range:
+          - 1966-06-14T21:00Z
+          - 1966-06-15T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1966-06-18.china-leadership
+      base: e0c6c377
+      set:
+        time: 1966-06-18T07:30Z
+        time_zone: Europe/Bucharest
+  - edit:
+      id: cal.1966-06-24.china-leadership
+      base: b06091ea
+      set:
+        time_range:
+          - 1966-06-24T05:00Z
+          - 1966-06-24T11:00Z
+        time_zone: Europe/Tirane
+        time_band: morning
+  - edit:
+      id: cal.1966-06-25.china-leadership-2
+      base: 95c74b53
+      set:
+        time: 1966-06-25T08:00Z
+        time_zone: Europe/Tirane
+  - edit:
+      id: cal.1966-06-27.china-leadership
+      base: 7f9acc1b
+      set:
+        time_range:
+          - 1966-06-27T11:00Z
+          - 1966-06-27T17:00Z
+        time_zone: Europe/Tirane
+        time_band: afternoon
+  - edit:
+      id: cal.1966-06-28.china-leadership
+      base: 9f63372c
+      set:
+        time: 1966-06-28T00:40Z
+        time_zone: Asia/Karachi
+  - edit:
+      id: cal.1966-07-11.china-leadership
+      base: 1129b80d
+      set:
+        time: 1966-07-11T08:30Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1966-07-20.latin-america
+      base: 9cc664b2
+      set:
+        time_range:
+          - 1966-07-20T15:00Z
+          - 1966-07-20T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1966-08-10.china-leadership-5
+      base: b8cf3d78
+      set:
+        time_range:
+          - 1966-08-10T09:00Z
+          - 1966-08-10T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1966-08-18.china-leadership-3
+      base: dbfe59b8
+      set:
+        time_range:
+          - 1966-08-18T09:00Z
+          - 1966-08-18T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1966-08-20.vietnam-support
+      base: 41aba575
+      set:
+        time_range:
+          - 1966-08-20T15:00Z
+          - 1966-08-20T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1966-08-24.vietnam-congress
+      base: 5c7ebfce
+      set:
+        time_range:
+          - 1966-08-24T15:00Z
+          - 1966-08-24T20:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1966-08-25.china-leadership
+      base: 48c94f99
+      set:
+        time_range:
+          - 1966-08-25T04:00Z
+          - 1966-08-25T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1966-09-20.congress
+      base: 03d32542
+      set:
+        time_range:
+          - 1966-09-20T21:00Z
+          - 1966-09-21T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1966-10-20.china-leadership-5
+      base: a4dba46b
+      set:
+        time_range:
+          - 1966-10-20T09:00Z
+          - 1966-10-20T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1966-10-27.succession
+      base: 890df6c2
+      set:
+        time_range:
+          - 1966-10-26T22:00Z
+          - 1966-10-27T04:00Z
+        time_zone: Asia/Manila
+        time_band: morning
+  - edit:
+      id: cal.1966-11-10.china-leadership-2
+      base: a1091ef6
+      set:
+        time_range:
+          - 1966-11-09T16:00Z
+          - 1966-11-09T23:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1966-11-24.laos
+      base: 99a872b8
+      set:
+        time_range:
+          - 1966-11-23T21:00Z
+          - 1966-11-24T01:00Z
+        time_zone: Asia/Vientiane
+  - edit:
+      id: cal.1966-12-16.vietnam-diplomacy
+      base: e348c279
+      set:
+        time_range:
+          - 1966-12-16T22:00Z
+          - 1966-12-17T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1966-12-18.china-leadership-2
+      base: 8ba8e3d9
+      set:
+        time_range:
+          - 1966-12-18T04:00Z
+          - 1966-12-18T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1966-12-21.elections-1966
+      base: 5c7b379d
+      set:
+        time: 1966-12-21T17:30Z
+        time_zone: Etc/GMT+6
+      unset:
+        - range_basis
+        - time_band
+        - time_range
+  - edit:
+      id: cal.1966-12-25.china-leadership-2
+      base: 93b1bd70
+      set:
+        time_range:
+          - 1966-12-24T22:00Z
+          - 1966-12-25T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1966-12-29.transition-and-staff
+      base: 925bbccb
+      set:
+        time_range:
+          - 1966-12-29T21:00Z
+          - 1966-12-30T04:00Z
+        time_zone: America/Puerto_Rico
+  - edit:
+      id: cal.1967-01-08.china-leadership-2
+      base: 89bd3ff6
+      set:
+        time_range:
+          - 1967-01-07T16:00Z
+          - 1967-01-07T23:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-01-23.congress
+      base: 976263b2
+      set:
+        time_range:
+          - 1967-01-23T22:00Z
+          - 1967-01-24T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1967-01-29.china-leadership-2
+      base: 3ebf736c
+      set:
+        time_range:
+          - 1967-01-28T16:00Z
+          - 1967-01-28T23:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-03-21.china-leadership
+      base: 404ea9a9
+      set:
+        time_range:
+          - 1967-03-21T09:00Z
+          - 1967-03-21T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-03-29.china-leadership-2
+      base: d18f786a
+      set:
+        time: 1967-03-29T03:30Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-03-30.china-leadership-4
+      base: f5f310ac
+      set:
+        time_range:
+          - 1967-03-30T09:00Z
+          - 1967-03-30T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-04-03.latin-america
+      base: 2e832bbd
+      set:
+        time_range:
+          - 1967-04-03T22:00Z
+          - 1967-04-04T05:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1967-04-21.europe-and-the-alliance
+      base: 9b4c726b
+      set:
+        time_range:
+          - 1967-04-21T16:00Z
+          - 1967-04-22T01:00Z
+        time_zone: Europe/Athens
+  - edit:
+      id: cal.1967-04-22.program
+      base: 7afb9a25
+      set:
+        time_range:
+          - 1967-04-22T22:00Z
+          - 1967-04-23T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1967-05-16.china-leadership
+      base: 634b0654
+      set:
+        time: 1967-05-16T04:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-05-20.robert-kennedy
+      base: 2bd403db
+      set:
+        time_range:
+          - 1967-05-20T21:00Z
+          - 1967-05-21T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1967-08-05.vietnam-2
+      base: a44e8bb7
+      set:
+        time_range:
+          - 1967-08-05T04:00Z
+          - 1967-08-05T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+      unset:
+        - range_basis
+  - edit:
+      id: cal.1967-08-22.middle-east-3
+      base: a4654d26
+      set:
+        time_range:
+          - 1967-08-22T21:00Z
+          - 1967-08-23T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1967-09-01.china-leadership-2
+      base: 921fabdd
+      set:
+        time_range:
+          - 1967-08-31T16:00Z
+          - 1967-08-31T23:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-09-05.china-leadership-2
+      base: cfa6344c
+      set:
+        time_range:
+          - 1967-09-05T09:00Z
+          - 1967-09-05T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-09-08.china-leadership-2
+      base: 439063ac
+      set:
+        time_range:
+          - 1967-09-08T09:00Z
+          - 1967-09-08T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-09-19.china-leadership
+      base: 70079ee0
+      set:
+        time_range:
+          - 1967-09-18T22:00Z
+          - 1967-09-19T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1967-09-19.china-leadership-2
+      base: 8b35d961
+      set:
+        time_range:
+          - 1967-09-19T09:00Z
+          - 1967-09-19T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-09-20.china-leadership
+      base: dc52b662
+      set:
+        time_range:
+          - 1967-09-20T09:00Z
+          - 1967-09-20T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-10-27.china-leadership
+      base: e455db5d
+      set:
+        time: 1967-10-26T23:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-11-08.china-leadership-2
+      base: 7f5771cb
+      set:
+        time_range:
+          - 1967-11-08T09:00Z
+          - 1967-11-08T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-11-22.war-opposition-4
+      base: 84c5c68a
+      set:
+        time_range:
+          - 1967-11-22T22:00Z
+          - 1967-11-23T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1967-11-29.china-leadership
+      base: 227c509e
+      set:
+        time_range:
+          - 1967-11-28T22:00Z
+          - 1967-11-29T04:00Z
+        time_zone: Asia/Shanghai
+        time_band: morning
+  - edit:
+      id: cal.1967-12-18.china-leadership
+      base: 352bec1f
+      set:
+        time_range:
+          - 1967-12-18T09:00Z
+          - 1967-12-18T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1967-12-24.program
+      base: 1dcf60d9
+      set:
+        time_range:
+          - 1967-12-24T17:00Z
+          - 1967-12-24T23:00Z
+        time_zone: America/New_York
+        time_band: afternoon
+  - edit:
+      id: cal.1968-01-17.conservation-2
+      base: d4cf7cdf
+      set:
+        time_range:
+          - 1968-01-17T17:00Z
+          - 1968-01-17T23:00Z
+        time_zone: America/New_York
+        time_band: afternoon
+  - edit:
+      id: cal.1968-01-25.robert-kennedy-campaign-decision
+      base: 08b3d07e
+      set:
+        time_range:
+          - 1968-01-25T22:00Z
+          - 1968-01-26T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-01-25.japan-and-korea-pueblo-5
+      base: 4b2a3a8c
+      set:
+        time_range:
+          - 1968-01-25T16:00Z
+          - 1968-01-25T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-01-25.white-house
+      base: 3dd63cdd
+      set:
+        time_range:
+          - 1968-01-25T22:00Z
+          - 1968-01-26T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-01-25.robert-kennedy-campaign-decision-2
+      base: 70239d80
+      set:
+        time_range:
+          - 1968-01-25T18:00Z
+          - 1968-01-26T00:00Z
+        time_zone: America/Chicago
+        time_band: afternoon
+  - edit:
+      id: cal.1968-01-28.robert-kennedy-campaign
+      base: b12e5726
+      set:
+        time_range:
+          - 1968-01-28T22:00Z
+          - 1968-01-29T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-01-30.vietnam-tet-2
+      base: 32d4af7a
+      set:
+        time_range:
+          - 1968-01-30T16:00Z
+          - 1968-01-30T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-02-06.vietnam-tet
+      base: a4f06162
+      set:
+        time_range:
+          - 1968-02-06T11:00Z
+          - 1968-02-06T17:00Z
+        time_zone: America/New_York
+        time_band: morning
+      unset:
+        - range_basis
+  - edit:
+      id: cal.1968-02-26.robert-kennedy-campaign-decision
+      base: 93f72dd6
+      set:
+        time_range:
+          - 1968-02-26T16:00Z
+          - 1968-02-26T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-03-01.vietnam
+      base: 2907e58b
+      set:
+        time_range:
+          - 1968-03-01T23:00Z
+          - 1968-03-02T06:00Z
+        time_zone: America/Chicago
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1968-03-02.robert-kennedy-campaign-decision
+      base: 1d563bfc
+      set:
+        time_range:
+          - 1968-03-02T11:00Z
+          - 1968-03-02T17:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1968-03-05.elections-1968-johnson
+      base: ff0e4c64
+      set:
+        time_range:
+          - 1968-03-05T11:00Z
+          - 1968-03-05T17:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1968-03-07.robert-kennedy-campaign-decision
+      base: 50d16693
+      set:
+        time_range:
+          - 1968-03-07T16:00Z
+          - 1968-03-07T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-03-11.robert-kennedy-campaign
+      base: bf2afca1
+      set:
+        time_range:
+          - 1968-03-11T22:00Z
+          - 1968-03-12T05:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1968-03-14.africa
+      base: 52b8d539
+      set:
+        time_range:
+          - 1968-03-14T11:00Z
+          - 1968-03-14T17:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1968-03-14.africa-2
+      base: 41bb9387
+      set:
+        time_range:
+          - 1968-03-14T22:00Z
+          - 1968-03-15T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-03-15.robert-kennedy-campaign-decision
+      base: c3df6f16
+      set:
+        time_range:
+          - 1968-03-15T22:00Z
+          - 1968-03-16T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-03-15.robert-kennedy-campaign-decision-3
+      base: f5fe1600
+      set:
+        time_range:
+          - 1968-03-15T16:00Z
+          - 1968-03-15T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-03-16.robert-kennedy-campaign-2
+      base: c9cb54ba
+      set:
+        time: 1968-03-16T15:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-03-31.elections-1968-johnson-7
+      base: bcf69c19
+      set:
+        time_range:
+          - 1968-03-31T11:00Z
+          - 1968-03-31T17:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1968-04-04.king-memphis-2
+      base: 406819ba
+      set:
+        time_range:
+          - 1968-04-04T18:00Z
+          - 1968-04-05T00:00Z
+        time_zone: America/Chicago
+        time_band: afternoon
+  - edit:
+      id: cal.1968-04-11.vietnam-paris-2
+      base: 5bcf97b9
+      set:
+        time_range:
+          - 1968-04-11T11:00Z
+          - 1968-04-11T17:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1968-04-17.conservation
+      base: c1aa9ae0
+      set:
+        time_range:
+          - 1968-04-17T16:00Z
+          - 1968-04-17T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-04.robert-kennedy-campaign-primaries-2
+      base: e858f644
+      set:
+        time_range:
+          - 1968-04-22T17:00Z
+          - 1968-04-22T22:00Z
+        time_zone: America/Chicago
+  - edit:
+      id: cal.1968-05-10.robert-kennedy-campaign-primaries-3
+      base: 34698e8d
+      set:
+        time_range:
+          - 1968-05-10T22:00Z
+          - 1968-05-11T05:00Z
+        time_zone: America/Chicago
+  - edit:
+      id: cal.1968-05-15.africa-2
+      base: b8656663
+      set:
+        time_range:
+          - 1968-05-15T21:00Z
+          - 1968-05-16T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-05-21.vietnam-paris
+      base: d9a6d065
+      set:
+        time_range:
+          - 1968-05-21T15:00Z
+          - 1968-05-21T20:00Z
+        time_zone: America/New_York
+      unset:
+        - range_basis
+        - time_band
+  - edit:
+      id: cal.1968-05-23.congress-2
+      base: 62c6970e
+      set:
+        time_range:
+          - 1968-05-23T15:00Z
+          - 1968-05-23T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-05-27.china-leadership
+      base: a7e81ea8
+      set:
+        time_range:
+          - 1968-05-27T04:00Z
+          - 1968-05-27T10:00Z
+        time_zone: Asia/Shanghai
+        time_band: afternoon
+  - edit:
+      id: cal.1968-06-01.robert-kennedy-campaign-california-2
+      base: 802ff962
+      set:
+        time_range:
+          - 1968-06-01T13:00Z
+          - 1968-06-01T19:00Z
+        time_zone: America/Los_Angeles
+        time_band: morning
+  - edit:
+      id: cal.1968-06-05.assassination-6
+      base: '39555477'
+      set:
+        time_range:
+          - 1968-06-05T21:00Z
+          - 1968-06-06T04:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-07-06.elections-1968-2
+      base: ef50f3c3
+      set:
+        time_range:
+          - 1968-07-06T23:00Z
+          - 1968-07-07T06:00Z
+        time_zone: America/El_Salvador
+  - edit:
+      id: cal.1968-07-13.elections-1968-3
+      base: bbf73c18
+      set:
+        time_range:
+          - 1968-07-13T10:00Z
+          - 1968-07-13T16:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1968-07-24.china-leadership-3
+      base: 12414e5a
+      set:
+        time_range:
+          - 1968-07-24T09:00Z
+          - 1968-07-24T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1968-08-25.elections-1968-2
+      base: 98f9e920
+      set:
+        time_range:
+          - 1968-08-25T11:00Z
+          - 1968-08-25T17:00Z
+        time_zone: America/Chicago
+        time_band: morning
+      unset:
+        - range_basis
+  - edit:
+      id: cal.1968-08-25.elections-1968-chicago-13
+      base: 6ea1d2ae
+      set:
+        time_range:
+          - 1968-08-26T02:00Z
+          - 1968-08-26T08:00Z
+        time_zone: America/Chicago
+  - edit:
+      id: cal.1968-08-26.elections-1968-chicago-platform
+      base: de20bf2e
+      set:
+        time_range:
+          - 1968-08-26T11:00Z
+          - 1968-08-26T17:00Z
+        time_zone: America/Chicago
+        time_band: morning
+  - edit:
+      id: cal.1968-08-27.elections-1968-chicago-23
+      base: b99fddd6
+      set:
+        time_range:
+          - 1968-08-27T16:00Z
+          - 1968-08-27T21:00Z
+        time_zone: America/Chicago
+  - edit:
+      id: cal.1968-09-24.court-fortas
+      base: 2ec26da2
+      set:
+        time_range:
+          - 1968-09-24T15:00Z
+          - 1968-09-24T20:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-09-30.elections-1968-humphrey
+      base: e7ff4673
+      set:
+        time_range:
+          - 1968-09-30T12:00Z
+          - 1968-09-30T18:00Z
+        time_zone: America/Denver
+        time_band: morning
+  - edit:
+      id: cal.1968-09-30.elections-1968-humphrey-3
+      base: 7b859af4
+      set:
+        time_range:
+          - 1968-09-30T17:00Z
+          - 1968-09-30T22:00Z
+        time_zone: America/Denver
+  - edit:
+      id: cal.1968-11-06.elections-1968-humphrey-3
+      base: cf0a0e63
+      set:
+        time_range:
+          - 1968-11-06T12:00Z
+          - 1968-11-06T18:00Z
+        time_zone: America/Chicago
+        time_band: morning
+  - edit:
+      id: cal.1968-11-06.elections-1968-humphrey-7
+      base: 1517174e
+      set:
+        time: 1968-11-06T08:00Z
+        time_zone: America/Chicago
+        time_approx: true
+  - edit:
+      id: cal.1968-11-06.elections-1968-humphrey-10
+      base: 904a9057
+      set:
+        time_range:
+          - 1968-11-06T12:00Z
+          - 1968-11-06T18:00Z
+        time_zone: America/Chicago
+        time_band: morning
+  - edit:
+      id: cal.1968-11-07.transition-and-staff
+      base: 886808e7
+      set:
+        time_range:
+          - 1968-11-07T11:00Z
+          - 1968-11-07T17:00Z
+        time_zone: America/New_York
+        time_band: morning
+  - edit:
+      id: cal.1968-11-10.china-leadership
+      base: 0d762bd7
+      set:
+        time_range:
+          - 1968-11-10T09:00Z
+          - 1968-11-10T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1968-11-11.transition-and-staff-2
+      base: 498e7453
+      set:
+        time_range:
+          - 1968-11-11T16:00Z
+          - 1968-11-11T21:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-12-11.middle-east-kuwait
+      base: a22e652e
+      set:
+        time_range:
+          - 1968-12-11T22:00Z
+          - 1968-12-12T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1968-12-18.transition-and-staff
+      base: beff8904
+      set:
+        time_range:
+          - 1968-12-18T22:00Z
+          - 1968-12-19T05:00Z
+        time_zone: America/New_York
+  - edit:
+      id: cal.1969-01-06.vietnam-hanoi
+      base: 934f3793
+      set:
+        time_range:
+          - 1969-01-05T23:00Z
+          - 1969-01-06T05:00Z
+        time_zone: Asia/Bangkok
+        time_band: morning
+  - edit:
+      id: cal.1969-01-20.transition-and-staff-6
+      base: d9194b82
+      set:
+        time_range:
+          - 1969-01-20T22:00Z
+          - 1969-01-21T03:00Z
+        time_zone: America/Chicago
+  - edit:
+      id: cal.1969-03-28.china-leadership-2
+      base: 361af88b
+      set:
+        time: 1969-03-28T10:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1969-05-27.china-leadership-2
+      base: fdc26419
+      set:
+        time_range:
+          - 1969-05-27T09:00Z
+          - 1969-05-27T16:00Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1969-08-02.soviet-union-leadership
+      base: 6127bb58
+      set:
+        time_range:
+          - 1969-08-02T09:00Z
+          - 1969-08-02T15:00Z
+        time_zone: Europe/Simferopol
+        time_band: afternoon
+  - edit:
+      id: cal.1969-09-07.china-leadership
+      base: c14657bc
+      set:
+        time: 1969-09-07T15:40Z
+        time_zone: Asia/Shanghai
+  - edit:
+      id: cal.1969-11-29.vietnam-hanoi
+      base: 71f43266
+      set:
+        time_range:
+          - 1969-11-28T23:00Z
+          - 1969-11-29T05:00Z
+        time_zone: Asia/Bangkok
+        time_band: morning

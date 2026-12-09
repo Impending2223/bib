@@ -1,0 +1,12 @@
+/* The read marks (tools/bib/readmarks.py, STYLE 4-5). One file for every page that shows calendar entries or links that
+   count them, written beside them as build/read/readmarks-<hash>.css. Each rule takes its values from one the site has
+   already; the source is named. The panel "Read" is the visibility panel's markup, in vispage.css. */
+/* a count: the visibility panel's count in a cell (.vis .vt .vn), in the sans */
+.rc{font-family:var(--sans);color:var(--muted);font-weight:400;font-size:.72rem;margin-left:.25rem;white-space:nowrap}
+/* "Changed since read": the line the visibility pin puts over an entry (li.vny::before, vispage.css) */
+.rcl{display:block;font-family:var(--sans);font-size:.7rem;font-weight:600;letter-spacing:.03em;color:var(--muted);text-transform:uppercase}
+/* "Mark unread": the visibility panel's "Hide" (.vis .vcol), in the entry's corner left of the permalink mark (permalink.py) */
+.rmu{position:absolute;right:1.6em;bottom:.3rem;font-family:var(--sans);font-size:.74rem;line-height:1;background:var(--bg);border:0;color:var(--accent);cursor:pointer;padding:.25rem .1rem}
+#pv .rmu,#pv .rcl,#pv .rc{display:none}
+/* the panel: its count takes the line, its two buttons at the right (.vis .vfoot) */
+.rd .vfoot .vsum{flex:1}

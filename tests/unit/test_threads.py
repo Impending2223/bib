@@ -85,8 +85,9 @@ def test_rendered_as_calendar(series, cal, built):
 
 def test_index_and_links(cal, built):
     ix = built["threads.html"]
-    assert '<a href="threads-cuba.html">Cuba</a>' in ix
-    assert threads.index_link(cal, "cuba") == '<span class="n tha"><a href="threads-cuba.html">All entries</a>.</span>'
+    assert '<a href="threads-cuba.html" data-rg="th:cuba">Cuba</a>' in ix          # its count (readmarks.py, STYLE 3)
+    assert threads.index_link(cal, "cuba") == ('<span class="n tha"><a href="threads-cuba.html" data-rg="th:cuba">'
+                                               'All entries</a>.</span>')
     assert threads.index_link(cal, "desegregation-schools-old-name") == ""
 
 

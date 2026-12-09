@@ -12,7 +12,7 @@ import json
 import os
 import re
 
-from . import calsplit, daybook, governors, legislatures, loose, maps, primaries, specials, statefin, store, vispage
+from . import calsplit, daybook, governors, legislatures, loose, maps, primaries, readmarks, specials, statefin, store, vispage
 from . import chron
 from . import permalink
 from . import conventions
@@ -366,6 +366,9 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
         elif e.get("thread"):
             from . import subentries    # a parent carries its subentries' threads (subentries.py, STYLE 3)
             extra_attrs += f' data-threads="{attr(" ".join(subentries.threads_of(lst, e, entry_threads(lst, e))))}"'
+    if lst.kind == "calendar" and not is_thread:   # its version, the words the page shows (readmarks.py, STYLE 1)
+        from . import readmarks
+        extra_attrs += f' data-rv="{readmarks.version(series, e)}"'
     if pl:                              # corner: the box's bottom right
         extra_spans += permalink.in_box(e["id"], pl_inlined, site)
     return f'<li id="{attr(anchor)}"{extra_attrs}>' + "".join(parts) + extra_spans + "</li>"
@@ -1341,6 +1344,7 @@ def write_calendar(series, lst, linker, held, routed):
         calsplit.CUR.update(half=half, mode="list")
         page = contents.fill(page, lst, half)
         page = routed(page, half)
+        readmarks.scan(page, half)              # its entries and headings, for the read marks' file (readmarks.py)
         page = lazydays.split(page, name, OUT)   # the days' blocks, a file a month (tools/bib/lazydays.py)
         smart.write(path, page)
         out.append(path)
@@ -1386,6 +1390,7 @@ def retired(fam):
 def run(series, which=None):
     os.makedirs(OUT, exist_ok=True)
     written = []
+    readmarks.reset()                     # the read marks: the versions, the pages' groups (tools/bib/readmarks.py)
     PAGES = ("series", "congress", "executive", "names", "lives", "works", "indochina", "china", "maps", "indicators",
              "ebooks", "feeds", "threads", "places")
     for l in series.lists.values():       # the calendar's later parts are built with its first
@@ -1460,6 +1465,8 @@ def run(series, which=None):
                 held.append((half, name, path, page))
                 continue
             page = routed(page, half) if lst.kind == "calendar" and half else routed(page)
+            if lst.kind == "calendar":
+                readmarks.scan(page, half or 0)     # its entries and headings, for the read marks' file
             calsplit.CUR.update(half=None)
             page = lazydays.split(page, name, OUT)   # the days' blocks, a file a month (tools/bib/lazydays.py)
             smart.write(path, page)
@@ -1585,4 +1592,5 @@ def run(series, which=None):
         path = os.path.join(OUT, feeds.PAGE)
         smart.write(path, routed(feeds.page(series, os.path.join(TEMPLATES, "list.html"))))
         written.append(path)
+    written += readmarks.write(OUT, series)   # every entry's version and the pages' groups (readmarks.py, STYLE 2)
     return written

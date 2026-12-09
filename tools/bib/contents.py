@@ -292,7 +292,8 @@ def nav(lst, sections, half=None):
         yc = str(y)
         if whole and part != half:          # another part's year: its page's top (STYLE 6)
             key = calsplit.page_key(lst, part)
-            yc = f'<a href="{esc(f"#{key}--top" if series else f"{key}.html")}">{y}</a>'
+            yc = (f'<a href="{esc(f"#{key}--top" if series else f"{key}.html")}" '
+                  f'data-id="{esc(_year_id(lst, y))}">{y}</a>')   # the year's count (readmarks.py, STYLE 3)
         elif daybook.year_opened(lst, ms[min(ms)]) == y:    # the year's own heading (daybook.py, STYLE 17)
             yc = (f'<a class="yo" href="{esc(year_href(lst, ms[min(ms)], whole, y))}" '
                   f'data-id="{esc(_year_id(lst, y))}">{y}</a>')

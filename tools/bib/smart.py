@@ -18,6 +18,7 @@ STYLE
  4. Marks already curled in the text are left as they are. An inch or a minute is written as a prime (″ ′) in the
     sources, not as a quotation mark.
 """
+import os
 import re
 
 SKIP = ("script", "style", "pre", "code", "textarea")
@@ -80,7 +81,10 @@ def smarten(page):
 
 
 def write(path, page):
-    """Write a built page, its quotation marks curled; its tags must come out as they went in (STYLE 1)."""
+    """Write a built page, its quotation marks curled; its tags must come out as they went in (STYLE 1). A page that
+    shows calendar entries or links that count them takes the read marks' style and script (readmarks.py)."""
+    from . import readmarks
+    page = readmarks.inject(page, os.path.dirname(path))
     out = smarten(page)
     if TAGS.findall(out) != TAGS.findall(page):
         a, b = TAGS.findall(page), TAGS.findall(out)

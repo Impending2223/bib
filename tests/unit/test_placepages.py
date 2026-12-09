@@ -198,7 +198,7 @@ def test_index_section(series, cal, template):
     page = threads.index_page(series, template, cal)
     assert '<h2 id="places"' in page and '<h3 id="places-state"' in page and '<h3 id="places-city"' in page
     for pl in pp.gather(series).values():
-        assert f'<a href="{pl["page"]}.html">' in page
+        assert f'<a href="{pl["page"]}.html" data-rg="pl:{pl["page"][len(pp.PAGE):]}">' in page   # its count
 
 
 def test_pages_plan_family():

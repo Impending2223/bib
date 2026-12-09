@@ -54,12 +54,14 @@ def test_subthreads_at_the_end_of_the_head(cal, built):
     m = SUBS.search(page)
     assert m and m.group(1) == "1 subthread, on its own page."
     n = len(own(cal, "cuba-bay-of-pigs"))
-    assert m.group(2) == ('<li><span class="s"><a href="threads-cuba-bay-of-pigs.html">Bay of Pigs</a></span>'
+    assert m.group(2) == ('<li><span class="s"><a href="threads-cuba-bay-of-pigs.html" data-rg="th:cuba-bay-of-pigs">'
+                          'Bay of Pigs</a></span>'
                           f'<span class="n">{n} entries, Apr.–Aug. 1961.</span></li>')
     assert page.index('<p class="lede">') < page.index("The thread in the calendar") < m.start() < page.index('<li id="t-')
     assert "Subthreads: " not in page                     # the list in place of the names in the line
     # a ghost as the index marks it; no list on a thread with nothing under it
-    assert '<li class="thg"><span class="s"><a href="threads-vietnam-johnson-asia.html">LBJ in Asia</a>' \
+    assert '<li class="thg"><span class="s"><a href="threads-vietnam-johnson-asia.html" ' \
+        'data-rg="th:vietnam-johnson-asia">LBJ in Asia</a>' \
         in SUBS.search(built["threads-vietnam.html"]).group(2)
     assert not SUBS.search(built["threads-cuba-bay-of-pigs.html"])
 
@@ -84,11 +86,12 @@ def test_parent_with_no_entries_of_its_own_has_a_page(cal, built):
     assert "<h1>1960 elections</h1>" in page and '<p class="lede">' in page
     assert "No entries of its own. Its subthreads hold 1, an entry counted once" in page
     assert not LI.findall(page) and '<ol class="e">' not in page and "<h2 " not in page[page.index("<h1>"):]
-    assert SUBS.search(page).group(2) == ('<li><span class="s"><a href="threads-elections-1960-chicago.html">Chicago</a>'
+    assert SUBS.search(page).group(2) == ('<li><span class="s"><a href="threads-elections-1960-chicago.html" '
+                                         'data-rg="th:elections-1960-chicago">Chicago</a>'
                                          '</span><span class="n">1 entry, Apr. 1961.</span></li>')
     assert 'Part of <a href="threads-elections-1960.html">1960 elections</a>' in built["threads-elections-1960-chicago.html"]
     ix = built["threads.html"]
-    assert '<a href="threads-elections-1960.html">1960 elections</a>' in ix
+    assert '<a href="threads-elections-1960.html" data-rg="th:elections-1960">1960 elections</a>' in ix
     assert '<span class="n">No entries of its own; 1 in its subthreads.</span>' in ix
     assert threads.index_link(cal, "elections-1960") == ""        # the calendar's "All entries": its own entries
 
@@ -165,13 +168,13 @@ def test_order_and_names(tree):
     got = threads.subthreads(tree, "a")
     assert got[0] == '<p class="logic">4 subthreads, each on its own page.</p>'
     assert got[1] == ('<ol class="e thx">'
-                      '<li class="thg"><span class="s"><a href="threads-a-x.html">X</a></span>'
+                      '<li class="thg"><span class="s"><a href="threads-a-x.html" data-rg="th:a-x">X</a></span>'
                       '<span class="n">No entries of its own; 5 in its subthreads, 1960–1962.</span></li>'
-                      '<li><span class="s"><a href="threads-a-x-1.html">X: One</a></span>'
+                      '<li><span class="s"><a href="threads-a-x-1.html" data-rg="th:a-x-1">X: One</a></span>'
                       '<span class="n">4 entries, 1960–1962.</span></li>'
-                      '<li class="thg"><span class="s"><a href="threads-a-x-2.html">X: Two</a></span>'
+                      '<li class="thg"><span class="s"><a href="threads-a-x-2.html" data-rg="th:a-x-2">X: Two</a></span>'
                       '<span class="n">1 entry, Apr. 1961.</span></li>'
-                      '<li><span class="s"><a href="threads-a-y.html">Y</a></span>'
+                      '<li><span class="s"><a href="threads-a-y.html" data-rg="th:a-y">Y</a></span>'
                       '<span class="n">2 entries, Apr. 1961.</span></li></ol>')
     assert threads.subthreads(tree, "b") == []
     assert threads.count(tree, "a") == "3 entries; 10 with its subthreads"

@@ -1255,3 +1255,14 @@ The owner: "I think you overread my \"ahead\". I don't ordinarily intend it as a
 - Ruled: where the owner puts one item "ahead" of another, the first is started first; the second does not wait for it to finish unless it needs its result. Rulings 141 and 142's "wait behind" is withdrawn.
 - The check, build, PR and merge run in the background, in a worktree of their own at the branch's head, and the queue goes on beside them.
 - Default taken: the read flags (item 7) are taken up next, ahead of the script jobs (items 4–6), since the owner asked to get to them and CLAUDE.md puts layout before token-heavy work. The script jobs follow. The Drive inventory's Opus check runs on in the background. Ruling 140's rule stands for heavy reading: no two heavy readings at once.
+
+## 144. The read marks: the defaults taken (Dec. 9, 2026)
+
+The owner, Dec. 6, 2026: "Could we have a "read" flag on the entries, keyed to the version ...?"; "I don't want to have to click 80,000 entries"; "don't give me "mark all as read" or "mark this page read" buttons"; "do give me unread items counts somewhere". The design is `notes/proposals/read-flags.md`; the preview is `notes/proposals/read-flags-preview.md`.
+- Default taken: an entry's version is a hash of the words the pages show for it, made from the entry itself: its date, its line, its note, its "Places:" line and the records behind its "To check:". A work cited in full on one page and by its short form on another counts as the same words. Without this, one entry would have two versions, since a thread's or a place's page prints its own first citations in full. A hidden tag does not change the version.
+- Default taken: only calendar entries carry a mark. The lists' bibliography entries and the threads' statements do not. The owner's counts are all of calendar headings and of the Names, Places and Threads pages, which show calendar entries.
+- Default taken: an entry is read when it has been on the screen for 2 seconds, with six tenths of it or half the screen showing, or when it leaves the screen at the top after a second on it. A fast scroll or a jump marks nothing.
+- Default taken: a count of none is not shown. A count is the number alone. Its tooltip says "12 unread, 3 changed since read".
+- Default taken: an entry marked unread by hand stays unread until the page is left. Coming back to it later marks it read again by reading.
+- Default taken: on import, a mark is taken where this browser has none for the entry, or where the imported mark is the entry's current version.
+- Where it applies: `tools/bib/readmarks.py` (STYLE), `readmarks.js`, `readmarks.css`.
