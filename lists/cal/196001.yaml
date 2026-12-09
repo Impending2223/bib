@@ -6662,15 +6662,16 @@ entries:
     time: 1960-01-08T16:30Z
     place: washington
     thread: cuba
-    c: 'State and the Joint Chiefs at the Pentagon, 11:30 a.m. Merchant: Cuba "extremely grave": the base at Guantanamo; a Soviet satellite at the doorstep; some 8,000 Americans on the island. Castro''s sudden disappearance might bring worse leaders; "a scalpel is called for; not a meat axe."'
-    n: '[FRUS 1958–60, VI, doc. 419](https://history.state.gov/historicaldocuments/frus1958-60v06/d419). Made public: FRUS 1958–60, VI (1991). [[w.jones-bay-of-pigs]], 15–16. Bibliography: [[cal.1960-01-20.cuba]]. Names: Merchant, Castro.'
+    c: 'State and the Joint Chiefs at the Pentagon, 11:30 a.m. Merchant: Cuba "extremely grave": the base at Guantanamo; a Soviet satellite at the doorstep; some 8,000 Americans on the island. Castro''s sudden disappearance might bring worse leaders; "a scalpel is called for; not a meat axe."{1} Cabell, for the CIA, briefs on the Communist hold on Castro''s government and the need for more covert and semi-covert action: psychological, political, economic, paramilitary.{2}'
+    n: '[FRUS 1958–60, VI, doc. 419](https://history.state.gov/historicaldocuments/frus1958-60v06/d419). Made public: FRUS 1958–60, VI (1991). [[w.jones-bay-of-pigs]], 15–16; [[w.pfeiffer-official-history-of-the]], III, 31, 31 n.47. Bibliography: [[cal.1960-01-20.cuba]]. Check: whether Cabell''s briefing, which Pfeiffer calls a joint briefing for State and the Joint Chiefs on Jan. 8, is this meeting: FRUS lists CIA men among the 31 present (doc. 419, n.1) and prints none of Cabell''s words. To check: Office memo, Jan. 11, 1960, "General Cabell''s Briefing of JCS-State, 8 Jan 60" (cited by [[w.pfeiffer-official-history-of-the]], III, 31 n.47). Names: Merchant, Castro, Cabell.'
     src:
-      c: 129f1aef
+      c: c00f5967
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d419: all'
-        - 'w.jones-bay-of-pigs 15–16: all'
-        - 'via w.jones-bay-of-pigs 16 n.15a: all'
-    tags: [name:merchant-livingston-t, name:castro-fidel, ok:thread-first]
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d419: 1'
+        - 'w.jones-bay-of-pigs 15–16: 1'
+        - 'via w.jones-bay-of-pigs 16 n.15a: 1'
+        - 'w.pfeiffer-official-history-of-the III, 31, 31 n.47: 2'
+    tags: [name:merchant-livingston-t, name:castro-fidel, ok:thread-first, name:cabell-charles-p]
   - id: cal.1960-01-08.berlin-and-vienna
     when: Jan. 8
     date: '1960-01-08'
@@ -8352,6 +8353,18 @@ entries:
     c: The Soviet side tells the Chinese leaders that the USSR means to cut its armed forces by 1.2 million men, announcing it alone, so that the four-power summit planned for May may meet as a meeting to ease the international situation.
     n: '[[w.lin-yunhui-wutuobang-yundong]], 572 and 572 n.117 (told Jan. 8, 1960). Made public: 1997 ([[w.zhou-enlai-nianpu-1949]], II, 278, as Lin Yunhui cites it). To check: [[w.zhou-enlai-nianpu-1949]], II, 278 (cited by Lin Yunhui, 572 n.117).'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1960-01-08.cuba-bay-of-pigs
+    when: Jan. 8
+    date: '1960-01-08'
+    thread: cuba-bay-of-pigs
+    c: At the DCI's morning meeting Dulles asks Bissell to organize a special task force, so that the Cuban situation is attacked from all angles.
+    n: '[[w.pfeiffer-official-history-of-the]], III, 32 (the meeting, from Col. L. K. White''s diary note), 32 n.1. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: L. K. White, diary notes, Jan. 8, 1960 (cited by [[w.pfeiffer-official-history-of-the]], III, 32 n.1). See [[cal.1960-01-08.cuba]]. Names: Dulles, Bissell. Check: the hour and place; the zone is taken to be Washington''s, the CIA''s seat.'
+    tags: [name:dulles-allen-w, name:bissell-richard-m-jr]
+    time_range:
+      - 1960-01-08T11:00Z
+      - 1960-01-08T17:00Z
+    time_band: morning
+    time_zone: America/New_York
   - id: cal.1960-01-09.elections-1960
     when: Jan. 9
     date: '1960-01-09'
@@ -12497,15 +12510,20 @@ entries:
     when: Jan. 13
     date: '1960-01-13'
     thread: cuba-bay-of-pigs
-    c: 'The Special Group, in what is apparently its first talk of a covert program to overthrow Castro.{1} Dulles: over the long run the United States may not be able to tolerate the regime; covert contingency planning for its fall "might be in order." To State''s warning on timing: "we do not have in mind a quick elimination of Castro," but actions to give responsible opposition leaders a foothold.{2}'
-    n: '[S. Rep. No. 94-465, 93 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=104). Made public: the Church Committee''s interim report, Nov. 20, 1975. [[w.jones-bay-of-pigs]], 16. Bibliography: [[cal.1960-03-17.cuba]]. Names: Dulles, Castro. Check: Bissell has the Special Group decide formally that the regime "must be overthrown" (Reflections, 153).'
+    c: 'The Special Group, in what is apparently its first talk of a covert program to overthrow Castro.{1} Dulles: over the long run the United States may not be able to tolerate the regime; covert contingency planning for its fall "might be in order."{4} To State''s warning on timing: "we do not have in mind a quick elimination of Castro," but actions to give responsible opposition leaders a foothold.{5} Gray: should a decision be taken to change the attitude toward Castro, it must be kept highly secret, but officials will be in difficulty, in testimony by the Secretaries of Defense and Treasury before Congress and at public gatherings, if they must give the impression that the United States is doing nothing about Cuba.{3}'
+    cut_from:
+      '4': '2'
+      '5': '2'
+    n: '[S. Rep. No. 94-465, 93 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=104). Made public: the Church Committee''s interim report, Nov. 20, 1975. [[w.jones-bay-of-pigs]], 16; [[w.pfeiffer-official-history-of-the]], III, 43–44, 44 n.14; [[w.pfeiffer-official-history-of-the]], III, 43, 43 n.13 (the words of the meeting, as the Church report''s account gives them). Bibliography: [[cal.1960-03-17.cuba]]. To check: Proposed agenda, Special Group meeting, Jan. 12, 1960; Parrott(?), memorandum for the record, Jan. 13, 1960, minutes of the Special Group meeting (cited by [[w.pfeiffer-official-history-of-the]], III, 43 nn.12–14). Names: Dulles, Castro, Gray. Check: Bissell has the Special Group decide formally that the regime "must be overthrown" (Reflections, 153).'
     src:
-      c: 63d2f338
+      c: 4ca7f6a4
       rows:
-        - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=104: 1, 2'
-        - 'w.jones-bay-of-pigs 16: 2'
-        - 'via w.jones-bay-of-pigs 16 n.17a: 2'
-    tags: [name:dulles-allen-w, name:castro-fidel, ok:thread-first]
+        - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=104: 1, 4, 5'
+        - 'w.jones-bay-of-pigs 16: 4, 5'
+        - 'via w.jones-bay-of-pigs 16 n.17a: 4, 5'
+        - 'w.pfeiffer-official-history-of-the III, 43–44, 44 n.14: 3'
+        - 'w.pfeiffer-official-history-of-the III, 43, 43 n.13: 5'
+    tags: [name:dulles-allen-w, name:castro-fidel, ok:thread-first, name:gray-gordon]
     time_range:
       - 1960-01-13T14:00Z
       - 1960-01-13T22:00Z
@@ -14461,6 +14479,13 @@ entries:
     c: 'The Embassy at Tunis: Mokaddem has asked after Tunisia''s request for U.S. help with the work relief program.'
     n: '[FRUS 1958–60, XIII, doc. 427](https://history.state.gov/historicaldocuments/frus1958-60v13/d427) n.5 (telegram 977, Jan. 18; Department of State, Central Files, 611.72/1–1860). Made public: FRUS 1958–60, XIII (1992). Names: Mokaddem. Check: the day of Mokaddem''s request.'
     tags: [name:mokaddem-sadok]
+  - id: cal.1960-01-18.cuba-bay-of-pigs
+    when: Jan. 18
+    date: '1960-01-18'
+    thread: cuba-bay-of-pigs
+    c: 'The Western Hemisphere Division organizes Branch 4 (WH/4) as an expandable task force to run the Cuban operations: 40 persons at the start, 18 at Headquarters, 20 at Havana Station, 2 at Santiago Base. Jacob D. Esterline, who has just returned to the States, becomes its chief.'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 32 (the Branch, from the Inspector General''s survey, 32 n.2); III, 32–33 and 33 nn.3–4 (Esterline''s appointment, by his own recollection: King asked him to come back to Headquarters). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: CIA Inspector General''s Survey of the Bay of Pigs Operation, Oct. 1961, 5 (cited by [[w.pfeiffer-official-history-of-the]], III, 32 n.2); oral history interview, Esterline by Pfeiffer, Nov. 10–11, 1975, tape I, 2–4 (cited by [[w.pfeiffer-official-history-of-the]], III, 33 nn.3–4). See [[cal.1960-01-08.cuba-bay-of-pigs]]. Names: Esterline. Check: the day Esterline was named; Pfeiffer says only that it was shortly after his return to the States in January.'
+    tags: [ok:fields-place, name:esterline-j-d]
   - id: cal.1960-01-19.japan-and-korea
     when: Jan. 19
     date: '1960-01-19'
@@ -16170,6 +16195,13 @@ entries:
     c: Wilcox, Assistant Secretary of State for International Organization Affairs, visits Africa.
     n: '[FRUS 1958–60, XIV, doc. 24](https://history.state.gov/historicaldocuments/frus1958-60v14/d24) (n.12: Wilcox "had visited Africa, January 21–February 19"). To check: the trip''s stops. Names: Wilcox. Check: the places.'
     tags: [name:wilcox-francis-o]
+  - id: cal.1960-01-21.cuba-bay-of-pigs
+    when: Jan. 21
+    date: '1960-01-21'
+    thread: cuba-bay-of-pigs
+    c: 'CIA meeting on the Cuban program: Barnes, King, Esterline and Helms among those present. Discussed: the Cuban leaders (Barquín, Carrillo, Miró Cardona); radio propaganda from a third country or the U.S.; training of communicators and of paramilitary trainers at Fort Randolph in the Canal Zone; aircraft for support; U.S. business as cover for the exile groups, as pressure for sanctions and as a means of raising money; support of the more liberal Latin American governments, Betancourt''s in Venezuela among them.'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 44–45, 45 n.15 (Barnes''s memorandum for the DDP, Jan. 21, "Cuba"). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Barnes, memorandum for the DDP, Jan. 21, 1960, "Cuba" (cited by [[w.pfeiffer-official-history-of-the]], III, 45 n.15). See [[cal.1960-01-13.cuba-bay-of-pigs]]. Names: Barnes, King, Esterline, Helms, Carrillo, Miró Cardona, Betancourt.'
+    tags: [ok:fields-place, name:barnes-c-tracy, name:king-j-c, name:esterline-j-d, name:helms-richard, name:carrillo-justo, name:miro-cardona-jose, name:betancourt-romulo]
   - id: cal.1960-01-22.voting-rights
     when: Jan. 22
     date: '1960-01-22'
@@ -23501,3 +23533,46 @@ entries:
         - 'Jin Hui (1993): by the data of 120 hydrological stations the years 1958, 1959 and 1960 had, if not good weather, at least no large national natural disaster; by the five grades of the meteorological service, these years lie nearer zero than 1954, 1957, 1965, 1970 and 1972 ([[w.lin-yunhui-wutuobang-yundong]], 618 and 618 n.199, citing his memorandum in *Shehui*, Shanghai, 1993, nos. 4–5).'
         - 'Chen Donglin (2004): the figures of the three years, with 1959 at 44.63 million hectares struck and 13.73 million damaged, show that serious natural disasters did occur in 1959–61 and were a direct cause of the three years of economic difficulty ([[w.lin-yunhui-wutuobang-yundong]], 618 and 618 n.200).'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1960-01.cuba-bay-of-pigs
+    when: Jan.
+    date: 1960-01
+    thread: cuba-bay-of-pigs
+    c: 'Special Group 5412 and the agencies begin to discuss the nature of the anti-Castro effort. Among the early questions: whether it should be overt or covert, overt meaning in the end U.S. force. Dulles: contingency planning to be done by the Special Group, without necessarily involving the President or the National Security Council. State fears that Guevara and Raúl Castro would be worse than Fidel.'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 42–43 (put beside the decision to form the Branch; no day given). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: proposed agenda, Special Group meeting, Jan. 12, 1960 (cited by [[w.pfeiffer-official-history-of-the]], III, 42 n.12). Names: Dulles, Castro, Guevara, Raúl Castro. Check: the day; Pfeiffer says only that the questions were raised early, as the Branch was created (Jan. 18). Check: how much of this is the Special Group''s meeting of Jan. 13 ([[cal.1960-01-13.cuba-bay-of-pigs]]), which Pfeiffer goes on to quote, and its agenda of Jan. 12.'
+    tags: [name:dulles-allen-w, name:castro-fidel, name:guevara-ernesto, name:castro-raul]
+  - id: cal.1960.cuba-bay-of-pigs-2
+    when: '1960'
+    date: '1960'
+    thread: cuba-bay-of-pigs
+    c: Lansdale's office in Defense arranges the use of Fort Sherman for training troops, by his account.
+    n: '[[w.operation-zapata]], 194 (Lansdale''s testimony to the Taylor board''s Paramilitary Study Group, Eighth Meeting, May 2, 1961, at the Pentagon: the arrangement named after the first action, of "last March", and before "From then on", to the Willauer Group of December). Made public: [[w.operation-zapata]] (1981). Names: Lansdale. Check: the month, which Lansdale does not give; he names it with the first actions of March. Check: whether the training is the training at Fort Randolph in the Canal Zone that the CIA discussed in January and February ([[w.pfeiffer-official-history-of-the]], III, 45, 47), or the training in Panama Jones has begun in June ([[cal.1960-06.cuba-bay-of-pigs]]).'
+    tags: [name:lansdale-edward-g]
+  - id: cal.1960.cuba-bay-of-pigs-3
+    when: '1960'
+    date: '1960'
+    thread: cuba-bay-of-pigs
+    c: 'Stringent security on JMARC, by Cox''s later account: the Political and Psychological Staff and other components shut out of the project''s cable and dispatch traffic and of its correspondence with the DDP''s office. The A/DDP/P lets the chief of the staff''s paramilitary group read the daily project traffic, with Esterline''s knowledge; Esterline drafts six or seven of that group''s senior officers, its deputy chief among them, for the project.'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 45–46, 46 n.16 (Cox''s history). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Alfred T. Cox, "Paramilitary Ground Activities at the Staff Level, 15 Sep 55–31 Dec 61," II, 384–85 (cited by [[w.pfeiffer-official-history-of-the]], III, 46 n.16). Names: Esterline. Check: the date: Cox gives none; Pfeiffer quotes him after the meeting of Jan. 21, which Cox attended, and the project bore the crypt JMARC until December 1960 (46 n.*).'
+    tags: [name:esterline-j-d]
+  - id: cal.1960.cuba-bay-of-pigs-4
+    when: 1960, after May 1
+    date: '1960'
+    at: after 1960-05-01
+    thread: cuba-bay-of-pigs
+    c: By Drain's account, he spends a long weekend getting an airplane and some Cubans out of Montego Bay, Jamaica, before the British there return from their holiday.
+    n: '[[w.pfeiffer-official-history-of-the]], III, 40–41, 41 n.11 (Drain''s oral history interview). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: oral history interview, Drain by Pfeiffer, Jan. 8, 1976, tape 1, 15–16 (cited by [[w.pfeiffer-official-history-of-the]], III, 41 n.11). Check: the date, which Drain does not give. He places Helms''s telephone call of the Monday after this weekend after the Powers affair ([[cal.1960-05-01.soviet-union]]), and both within the project, which ran to April 1961: the year may be 1961.'
+  - id: cal.1960.cuba-bay-of-pigs-5
+    when: 1960, after May 1
+    date: '1960'
+    at: after 1960-05-01
+    thread: cuba-bay-of-pigs
+    c: Helms, told the project has lost an airplane over the weekend, telephones Drain on the Monday for the details, before the afternoon meeting of the interagency committee on air matters. Three times he says that he has nothing to do with the project.
+    n: '[[w.pfeiffer-official-history-of-the]], III, 40–41, 41 n.11 (Drain''s account). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: oral history interview, Drain by Pfeiffer, Jan. 8, 1976, tape 1, 15–16 (cited by [[w.pfeiffer-official-history-of-the]], III, 41 n.11). See [[cal.1960.cuba-bay-of-pigs-4]]. Names: Helms. Check: the date, as for the weekend before it: after the Powers affair, by Drain''s account, and within the project; the year may be 1961.'
+    tags: [name:helms-richard, ok:fields-time]
+  - id: cal.1960.cuba-bay-of-pigs-6
+    when: '1960'
+    date: '1960'
+    thread: cuba-bay-of-pigs
+    c: Helms, Bissell's deputy as chief of operations, stays out of the Cuban project. By Bissell's account there is a tacit agreement that Helms takes the other business of the DDP's office, since the project takes much of Bissell's time; by Drain's, Helms "completely divorced himself" from it.
+    n: '[[w.pfeiffer-official-history-of-the]], III, 40–42, 41 n.11, 42 n.12 (the interviews). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: oral history interviews, Drain by Pfeiffer, Jan. 8, 1976, tape 1, 15–16, and Bissell by Pfeiffer, Oct. 17, 1975, tape 1, 5–6 (cited by [[w.pfeiffer-official-history-of-the]], III, 41 n.11, 42 n.12). Names: Helms, Bissell. Check: the date: both speak of the project''s whole course, which Pfeiffer''s volume treats from January 1960; Bissell says the understanding was tacit, not explicit.'
+    tags: [name:helms-richard, name:bissell-richard-m-jr]
