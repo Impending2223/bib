@@ -1783,3 +1783,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 6, 2026, during the weekday pause:** "What does the literature on the matters we've just added from the 1960 FRUS pass look like?" Then, interrupting: "Claude... use your recall and your thinking here... heck, you can even use "search"! I'm asking you this *because* FRUS is so sparing in its citations to the secondary literature."
 
 **Dec. 8, 2026, about 4:25 p.m. PT, during the weekday pause:** "Claude, what does your current queue look like?" Then: "Could you schedule a trial of "Sonnet reader and Sonnet audit" vs "Sonnet reader and Opus audit" before the first reading job? I can't quite figure out where the first reading job falls on your quoted queue, since *all* the new Chinese reading seems to have been filed ahead of *any* existing reading—which has disappeared?—but the list ends by saying the Chinese industry tables come in "once the FRUS, Center and Chinese press reading covers the span.""
+
+**Dec. 8, 2026, about 4:40 p.m. PT, during the weekday pause:** "But items 1, 2, and 3 go ahead of all these items?"
