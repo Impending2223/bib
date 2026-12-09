@@ -338,3 +338,11 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 156. A letter dated one day and handed over on another (Dec. 9, 2026). Open.
 
 - The default, taken by the Opus audit of the CUHK vol. 5 reading for 1963: a letter dated one day and handed over on another is one event. Where the tree already enters the handing-over, the letter's content goes into that entry, and no second entry is made for its date. Applied to the CPSU letters of Feb. 21 and Mar. 30, 1963 (`cal.1963-02-22.soviet-union`, `cal.1963-04-02.china-leadership`). To overrule: an entry for the letter's date as well, with `follows:` from the handing-over.
+
+## 157. Tan Furen's killing dated from the tree (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audit of Li Zhisui part 3c: Li gives the killing of Tan Furen only as "during the Cultural Revolution", before a friend's visit of spring 1974 (Chinese ed., 14). The tree has Tan at work on Dec. 25, 1968 (from Yang Jisheng). The entry is dated Dec. 1968, "after the 25th", the first date the two leave open, and its note says the date rests on the tree, not on Li's page. Place: Kunming (Chinese ed., 14). To overrule: another date from a source that dates the killing.
+
+## 158. "Early winter" 初冬 1961 dated December (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audit of the CUHK vol. 4 reading for 1961: Lin Yunhui dates Yang Mushui's letter to Ma Yinchu 初冬, early winter, 1961. The entry (`cal.1961-12.china-agriculture`) is dated "Dec., early winter", by the house's reckoning that winter opens at the December solstice; a Check notes that the Chinese reckoning starts early winter in November. To overrule: November, by the Chinese reckoning.

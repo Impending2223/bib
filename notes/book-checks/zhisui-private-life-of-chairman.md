@@ -267,6 +267,7 @@ Page | date | event | why. The list was made by reading every page of 431–530 
 - 527–29 | Aug.–Sept. 1970 | the Lushan plenum: Ye Qun's approach to Wang Dongxing, Lin Biao's men lobbying, Chen Boda's "On Genius", the enlarged Standing Committee meeting of Aug. 25, Bulletin Two revoked, Chen Boda purged | R1: outside the span
 - 476 | Jan. 1976 | Wang Dongxing retrieves Zhou Enlai's safe and burns the letters | R1: outside the span
 - 476 | 1978 | Pang Xianzhi leaves Jiangxi | R1: outside the span
+- 461 | June 28, 1966, after | at Wuhan Li receives his first letter from his wife in months | R18: private, the routine of a household (struck by the Opus audit, Dec. 9, 2026; the entry had been `cal.1966-06-28.china-mao`)
 
 Nothing was disregarded under R0 in the brief itself, which opened with it. What was disregarded was the first reader's list of reasons for leaving events out: each event of these pages in the span is an entry, or takes a cite where the calendar has it. Events Li dates only as "early in 1970" are entered year-dated with a "Check:" that they may fall after Jan. 19, 1970. Events Li learns of on his return in Nov. 1970 and does not date by day are entered "By Nov. 7", with a "Check:" that the act may fall before the span's November. No page of 431–530 is left unread.
 
@@ -326,3 +327,38 @@ How the list was made: every item the brief named, then each dated or loosely da
 - 15–17 | Sept. 9, 1976 | Li's night calls to Liu Xiangping, Huang Shuze and Yang Chun and the meeting at the Academy | outside the brief (R1)
 
 **Leads (R50).** The day of Tan Furen's death, and the Kunming security chief's name, in a Chinese source; the date of Li Zhen's death and of Zhang Bingchang's release; the dates of the rehabilitations of Yang Chengwu, Yu Lijin, Fu Chongbi and Luo Ruiqing (in 1972, or later); the building of the Gong Garden villa, in a nianpu of Zhou Enlai.
+
+## Reader 1e: the events the audit of part 1c left for a reader (Dec. 9, 2026; Sonnet; patch `inbox/2026-12-09-li-zhisui-1e.yaml`)
+
+**Pages read.** The English edition, printed pp. 340–354, every page, from the text layer (the PDF page is the printed page plus 36; the page head checked at 340, 345, 346, 347, 348). The Chinese edition as page images, two printed pages to an image, read by eye: pp. 320, 326, 330, 331, 332, 333, 337 and 339 (the image of PDF page 170 is printed pp. 278–279, so PDF page = 170 + (printed − 278) / 2 for an even printed page; the odd page is the left half of the spread). Chinese pp. 321–325, 327–329, 334–336 and 338 were not read in this run; the audit and part 1c read them. The characters in the new entries are written in traditional, as the Chinese edition prints them (CLAUDE.md, entries guide, "Characters"). The audit's list was taken as given; each of its nine items was searched for in the calendar by date and by name before an entry was written.
+
+**Entered (14 new entries).** Group One's privileges: the free meals and drinks, the Rolex watches and Leica cameras sold for a few yuan, the scarce goods (English 340–41, Chinese 326; `cal.1960.china-mao-19`, 1960 by October). Jiang Qing's staff unhappy and Li's mediation (English 347, Chinese 332; `cal.1960.china-mao-20`, 1960 by December). Tian Jiaying's "too left" remark to Li (Chinese 320; `cal.1960.china-mao-21`, 1960 early). Wang Dongxing's report to Mao that Ye Zilong should not take part in the rectification (Chinese 326; `cal.1960-10.china-mao-3`) and his talk with Li on why he spares Ye (English 341, Chinese 326; `cal.1960-10.china-mao-4`), both late October 1960. Jiang Qing's daily round with Li at the Islet (English 348, Chinese 333; `cal.1960-12.china-mao-10`, following the audit's `-9`). The Central Garrison Corps grows (English 344–45; `cal.1961.china-mao-19`); Corps cadres moved into the Guards Bureau (Chinese 330–31; `cal.1961.china-mao-20`, following `cal.1961.china-leadership-87`); the Eighth Bureau merger prepared (Chinese 331; `cal.1961.china-mao-21`, following the last). Jan. 18, 1961, Li goes from Mao's bedroom to Wang and asks why he was not told that Ye and Li Yinqiao are to go down (Chinese 337; `cal.1961-01-18.china-mao`, following `cal.1961-01-18.china-leadership-6`: an event the audit's list did not name, found on the page). Late Feb. 1961: the three doctors' plea to Li (English 352, Chinese 337; `cal.1961-02.china-mao-4`) and Li's relaying it, with Jiang Qing's retort that they put on airs (English 352, Chinese 337; `cal.1961-02.china-mao-5`, following the plea; `cal.1961-02.china-leadership-22`, the examinations, now follows it, Chinese 337 "後來"). The Cultural Revolution, year-dated 1966 as part 1c dated the others: Li's letter to the Shanghai Psychiatric Hospital for Su Zonghua (English 354, Chinese 339; `cal.1966.china-mao-12`) and Su's suicide in jail (`cal.1966.china-mao-13`). The two Su entries carry no `follows`: patch-check refuses a link between year-dated entries; the order is in their notes.
+
+**The audit's three entries, read as their first reader.** `cal.1960.china-mao-14` (Li Yinqiao tells Mao and Jiang Qing of Ye Zilong's misdeeds): stands as Chinese 320 has it (Mao says nothing; Jiang Qing abuses Ye to others, in the words 腦滿腸肥，飽暖思淫). `cal.1960-12.china-mao-8` (Li sees Jiang Qing) and `-9` (the nurse tells him of her anger): stand as English 348 and Chinese 333 have them; Chinese 333 adds that Jiang Qing's face darkens and she says nothing, now an `add-words` on `-8`. The three lines took only a change of script (three `edit` ops, `kind: reword`): their characters were simplified, and the Chinese edition prints traditional. The other entries of part 1c keep their simplified forms; that is for the session.
+
+**Cited.** `cal.1960-10.china-leadership-26`: the Chinese edition, 326, on its sentence that Ye is spared public attack (Mao: Ye need not take part, all may give opinions on him, to be passed on to him).
+
+**Disagreements, kept as Checks.** The goods of the privileges: "confiscated from Taiwan spies" (English 340) against watches and cameras smuggled in by Taiwan agents and seized by coastal provinces' public security departments (Chinese 326). Su's letters: "several" (English 354) against three (Chinese 339). The English edition has no Tian Jiaying remark and no question to Wang on Jan. 18; the Chinese has no Garrison Corps growth, only Wang's power growing (331). Li's Jan. 18 talk with Mao is "just after the meetings had concluded" in the English (352) and that night in the Chinese (337); the calendar entry already has the night.
+
+**People with no name key** (`sources/` left as it is): Su Zonghua 粟宗華 (named in the two new Su entries, so not tagged), Xue Bangqi 薛邦祺, Xu Tao, Wu Xujun, Wu Jianhua, Zeng Zhi 曾志, Li Xiang 李祥, Sun Yong 孫勇, Xiao Tian. Ji Suhua 計蘇華, Ke Qingshi, Tao Zhu and Zhang Yaoci have keys or tags; Mao Zedong and Jiang Qing are tagged in the tree but have no row in `sources/people.yaml`.
+
+## Passed over (Reader 1e)
+
+Page | date | event | why. List made by reading each page of the run and searching the calendar by date range and by the names on it.
+
+- 349–50 | Dec. 1960 | Li's reading that Jiang Qing's illness is political ("her neurasthenia was political"); his reading of her rank grievance | the author's judgment of a person, no act; a gloss for the entry of her party rank (`cal.1961-01.china-mao`), not added in this run (R19b)
+- 354 (from "After the doctors left") | Feb.–Mar. 1961 | Jiang Qing tells people Li has changed | the next reader's range: entered by part 1d (`cal.1961-02.china-mao-2`)
+
+Nothing else on the pages read is left out. Nothing was disregarded under R0: the audit's ninth item (Su's suicide), which it marked as perhaps part 1b's, is entered here. Not done: `src` maps, witnesses for Li's notes, a `./bib audit-cal` run.
+
+**Leads (R50).** None.
+
+## Audit of part 3c (Dec. 9, 2026; Opus; note `notes/leftovers/li-zhisui-3c-audit.md`)
+
+The patch `inbox/2026-12-09-li-zhisui-3c.yaml` was corrected in place; the note gives every change with its page. Three statements in the part 3c section above do not hold. The Chinese edition does name Li Zhen and prints his characters, 公安部部長李震 (Chinese 16). The Chinese does have Zhang Bingchang beaten (我們就要被鬥, 打一頓倒沒有什麼, Chinese 16). The Chinese, like the English, has Li only suppose that Jiang Qing backed Liu Xiangping (我想, Chinese 15). The characters in the entries are now in the traditional forms the Taipei edition prints.
+
+Passed over (added by the audit), page | date | event | why:
+
+- 546; Chinese 523 | Jan. 1972, right after the funeral of Jan. 10 (隨即) | Yang Chengwu, Yu Lijin and Fu Chongbi reinstated; Mao's word to Yang by Wang Dongxing | outside the brief (R1)
+- 546; Chinese 523 | Jan. 1972, next after them (亦平反) | Luo Ruiqing reinstated; Mao's self-criticism over him | outside the brief (R1)
+- 546; Chinese 523 | after Sept. 1971 (Chinese), after the funeral (English) | Zhou Enlai ordered to restore the overthrown cadres | outside the brief (R1)

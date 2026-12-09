@@ -16,7 +16,7 @@ Fixes to the two editorials: "Made public: 2008" taken out, since a newspaper ed
 
 ## Duplicates of the tree: adds taken out (v4-1960)
 
-Nine adds repeated an entry already in the tree. Each was taken out, its ledger claim released, and what the book adds went to the tree's entry as a cite, added words or a Check.
+Ten adds repeated an entry already in the tree. Each was taken out, its ledger claim released, and what the book adds went to the tree's entry as a cite, added words or a Check.
 
 - `cal.1960-01-23.china-moscow-1960-2` (Mao's reply naming the three observers) is `cal.1960-02-01.china-leadership`: cite 572.
 - `cal.1960-02.china-army` (Lin Biao at the all-army conference of senior cadres) is `cal.1960-02.china-leadership-13`: cite 590 and 590 n.148.
@@ -26,6 +26,7 @@ Nine adds repeated an entry already in the tree. Each was taken out, its ledger 
 - `cal.1960-07-13.china-moscow-1960` (Kozlov's report) is `cal.1960-07.soviet-union-leadership`: cite 578–79 and 579 n.131, 582 and 582 n.134, with a Check that the book dates the report July 13.
 - `cal.1960-09.china-leadership-17` (the six bureaus) is `cal.1960-09.china-organization`: cite 587 and 587 nn.144–45, with added words for the six first secretaries and their name tags.
 - `cal.1960-09.china-army` (Lin Biao's "four firsts") is `cal.1960-09-12.china-leadership-10`: cite 590, with a Check that the book puts them in a speech to the all-army conference of September.
+- `cal.1960-09-02.china-famine-6` (the Center's grain-shipping directive of Sept. 2) is `cal.1960-09-02.china-famine-2`: cite 601, with the directive's title.
 - `cal.1960-12-02.china-famine` (the Lanzhou meeting) is `cal.1960-12.china-leadership-13`: cite 617–18 and 618 n.198, with added words (Liu Lantao presides; measures to save lives in Gansu) and a Check that the book dates the meeting Dec. 2.
 
 One add of v4-1960c also went: `cal.1960-08-10.china-moscow-1960` (the Beidaihe meeting draws up the notice on Bucharest). The drafting is the tree's `cal.1960-08-04.china-leadership`, where Zhou Enlai presents the three drafts. The book gives no day for the notice's issue. A Check on the Aug. 4 entry now asks for that day.
@@ -44,7 +45,7 @@ v4-1960:
 - Jan. 4, Kang Sheng: characters only.
 - Jan. 8, the Soviet notice of the troop cut: the pinpoint is 572 and 572 n.117. "Made public" is 1997, from the Zhou Enlai nianpu the note cites, not 2008.
 - Mar., early, the Politburo's two decisions: the page is 573, with no note; the add had cited n.118.
-- Mar., early, the Standing Committee's instruction: the add had joined it to Deng Xiaoping's Secretariat meeting. The meeting is now its own entry, `cal.1960-03.china-propaganda-3`, with its seven points from 573 n.118, and follows the instruction.
+- Mar., early, the Standing Committee's instruction: the add had joined it to Deng Xiaoping's Secretariat meeting. The meeting is now its own entry, `cal.1960-03.china-propaganda-3`, with its seven points from 573 n.118. The reader's `follows` between the March entries went: `follows` holds only between entries of one day, and these are dated by the month.
 - Mar. 25, Deng at Tianjin: pinpoint 593–94 and 594 n.154; place Tianjin; "Made public: 1994", from *Deng Xiaoping wenxuan*, I, as the note cites it. A Check asks whether the 1989 edition, which has a card, prints the talk.
 - Apr. 4, Gaochun: the period is 1958 and the spring of 1959, not the spring of 1958 and 1959.
 - Apr. 11, Fengxian: the period (spring ploughing to autumn 1958), the dismissals and suspensions, the houses and storehouses destroyed, and the two officials named in the Center's comment as having usurped the county committee. The poor-scan Check went; the page reads clearly.
@@ -62,7 +63,6 @@ v4-1960:
 - Aug. 24, Jiangsu, and Aug. 29, Heilongjiang: pinpoints 586 and 586 n.142, 586–87 and 587 n.143; the Wengao volume they are printed in was for internal circulation. The Aug. 24 report is a separate act from Mao's comment of Aug. 27 on it (`cal.1960-08-27.china-leadership-3`).
 - Sept. 28: pinpoint 588 and 588 n.146; the report's point (the best textbook against modern revisionism).
 - Sept. 30, the *Renmin ribao* editorial: the page is 589, not 588. The cite on `cal.1960-09-30.china-leadership-9` is 589 as well.
-- Sept. 2: the directive's title from 601.
 - May 10, the urban communes: the page is 545, with no note n.68; the population of the cities and the communes' works added.
 - Cites: `cal.1960-06-16.china-leadership-5` and `cal.1960-06-16.soviet-union` are 579 (n.131 is Kozlov's report); `cal.1960-06-22.soviet-union` 579–80; `cal.1960-05-10.china-leadership-9` 546–47 and 547 n.70; `cal.1960-05-30.china-leadership-11` 547 and 547 n.71.
 
@@ -128,9 +128,10 @@ The Fengxian entry names both without tags until the rows exist.
 Same-day and same-month warnings: keep all (`--take keep`). The audit read each pair; none is the same act.
 
 - v4-1960c: `cal.1962-06-20.china-retreat-1962` against `cal.1962-06-20.china-leadership-9` (Zhu De's report); `cal.1962-07-18.china-retreat-1962` against `cal.1962-07-18.china-leadership-2` and `-5` (Liu Shaoqi's cadres; Peng Zhen on Peking's screenings); `cal.1962-08.china-retreat-1962-2` against the ledger's `cal.1962-08.china-retreat-1962` (Chen Yun's letter); `cal.1960.china-propaganda-3` against `cal.1960.china-propaganda`, `-2` and `-4` (enrolment; Heilongjiang's papers; Ma Yinchu); `cal.1960-07-31.china-moscow-1960` against `cal.1960-07-31.china-leadership-4` (Mao on *Neibu cankao*).
-- v4-1960 and v4-1960b: as patch-check lists them; see "Patch-check".
+- v4-1960b: `cal.1960-01-01.china-economy` against `cal.1960-01-01.china-economy-5` and `-9` (Taiyuan's campaign; the Gongtan rapids); `cal.1960-10-01.china-propaganda` against `cal.1960-10-01.china-leadership` (the fourth volume on sale).
+- v4-1960: every same-day and same-month warning patch-check prints. The audit read each tree entry named. Each is another act of the same day: Jan. 4 (the *Jiefangjun bao* article), Feb. 27 (Shandong's report), Mar. 3 and Mar. 17 (Bo county, Zhejiang, Guan county), Mar. early (the three March entries are three acts), Apr. 4 (Sichuan, Jilin), Apr. 9 (the trade unions' report), Apr. 17 (the Finance and Trade Office), Apr. 20 (Dingxi), Apr. 22 (the Peking meeting and the editorial, against Kuusinen at Moscow), Apr. 25 and 26 (Dayi, the Guizhou conference, Li Xiannian, Lancang, Hebei), June 1 and June 8 (Deng and Chervonenko; the Shanghai meetings; Zhou's week), June (the reply's drafting; the dinner), Aug. 24 (the Shanghai Bureau's letter), Aug. 29 (Chen Yi at Urumqi), Sept. 30 (Lin Biao's article).
 
-No pair is a duplicate to combine.
+No pair left is a duplicate to combine. The one the audit found (Sept. 2) was taken out of the patch before the merge.
 
 ## Waiting, for a Sonnet reader first
 
@@ -152,4 +153,6 @@ Items on the pages that no op covers and no "Passed over" row names on an R18 gr
 
 ## Patch-check
 
-PATCHCHECK
+After the corrections: v4-1960, 0 errors and 41 warnings; v4-1960b, 0 errors and 4 warnings; v4-1960c, 0 errors and 9 warnings. The warnings are the same-day and same-month notices above. Eight v4-1960 adds name a place that is the subject, not where the act was done (Shenyang's station in a Peking report, Bucharest in a Moscow letter). They carry `ok:fields-place`.
+
+No op of one patch depends on another. Where two patches touch one entry, each adds its own words or cites its own part of the line, so the order of merging does not change the result.

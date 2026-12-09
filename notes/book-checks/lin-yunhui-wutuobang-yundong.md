@@ -135,3 +135,49 @@ Every dated event of the pages read was searched in the calendar by date and nam
 Works named in Lin Yunhui's notes on these pages with no card found yet: Philip Short, *Mao: A Life*; Ansley Coale, *Rapid Population Change in China*; Li Chengrui's article of 1997; Jin Hui's memorandum (*Shehui* 1993); Ding Shu on the Leap and the famine; Jiang Zhenghua's study of 1986; Liu Hongkang, ed., *Sichuan renkou* (1991); the Academy of Sciences' *Shengcun yu fazhan* (1989); Liao Bokang's essay in *Dangdai Sichuan yaoshi lu* (2005). No witness rows were registered; works are named in "To check" or in `n`. Search the works list again before carding any.
 
 R0: nothing was set aside under R0. Pages left: none.
+
+## v4-1960d (Claude, Sonnet, Dec. 9, 2026; patch `inbox/2026-12-09-cuhk-v4-1960d.yaml`)
+
+Pages assigned (printed): 521–24, 526–28, 530–34, 545, 553 n.84, 555 n.93, 560–70, 574 n.119, 576, 578. PDF page = printed + 15; the book prints traditional characters. Progress, by group (each group's ops are in the patch once its line is here):
+
+- pp. 521–24, 526–28 read as images: all 1959 matter (the Aug. 7, 1959 directive, the Sept. 1, 1959 editorials, Mao's letter of Sept. 6 and Chen Boda's report of Sept. 8, the provincial reports of Sept. 3–Oct. 3, Zhou Enlai's report of Aug. 26, the Aug. 22 Jiangsu notice, Henan's meeting of Aug. 23–Sept. 25, Hunan's pilot, the Center's notes of Oct. 13 and 15): before the span (R1 begins Jan. 6, 1960, with Jan. 1–5 kept by ruling 121). Nothing in them is dated in 1960.
+
+## v4-1960e (Claude, Sonnet, Dec. 9, 2026; patch `inbox/2026-12-09-cuhk-v4-1960e.yaml`)
+
+Pages left from the Opus audit of the 1960 runs: printed 584, 594–97, 601, 608–11, 614–18 (PDF page = printed + 15; the book prints traditional characters). Each page and footnote read as an image. Work in progress; the lines below are written group by group.
+
+- p. 584: Mao's comment on the embassy's cable (n.136, July 1960): cited on `cal.1960-07.china-leadership-9` (the whole line; the quote is a sentence the tool will not cut). Mao and Zhou's approval of Nie Rongzhen's report: added to Zhou's comments of July 11 (`cal.1960-07-11.china-leadership`) with a Check that the book gives no day. Nie's report of July 3 (`cal.1960-07-03.china-moscow-1960`), the work conference of July 5–Aug. 10 with Peng Zhen's report (`cal.1960-07-05.china-leadership`) and Mao's speech of July 18 (`cal.1960-07-18.china-leadership`, 584 n.138) already cite 584. Zhou's debt reckoning that runs over to p. 585 is not on my pages.
+- pp. 530–34 read as images: the reading group (Mao's, Dec. 10, 1959, to Feb. 9, 1960; Zhou Enlai's at Conghua, Feb. 13 to Mar. 2) and Mao's points from the reading notes. Cited on `cal.1960-02-09.china-leadership` (530, with a variant: the book has Hangzhou, Shanghai and Guangzhou), `cal.1960-02-13.china-leadership` and `cal.1960-02-14.china-leadership` (530; a Check on Feb. 13 against the nianpu's Feb. 14); entered Mao's points (`cal.1960-02-09.china-mao`, 531–34) and the group's end (`cal.1960-03-02.china-zhou`, 530).
+- pp. 545, 553 n.84, 555 n.93: entered the *Renmin ribao* editorial and the Xinhua reports after the directive of Mar. 9 (`cal.1960-03.china-propaganda-4`, `-5`; 545, no title or day given) and Mao's remark on the spring tour (`cal.1960-04.china-mao`, 555 n.93, Apr.–May); cited 553 n.84 (Zhanhua, 500 dead) on `cal.1960-03-22.china-leadership-5`. The page 545 items of Mar. 6, 8, 9, Apr. 9 and May 10 were already in the tree and cited.
+- pp. 560–70 read as images: 1956, 1957, 1958 (the Yudin talks of July 21–22, Khrushchev at Peking July 31–Aug. 3), 1959 (the Soviet letter of June 20, Tass of Sept. 9, Khrushchev's American visit and Peking visit Sept. 30–Oct. 4, his speeches of Oct. 6, Oct. 31, Dec. 1 and Dec. 30, Mao's poem, Mao's talks of Nov. 1959 on Dulles): all before the span.
+- pp. 574 n.119, 576, 578: entered the *Neibu cankao* reports on the Soviet reaction (`cal.1960-04.china-moscow-1960`; nos. 3043, 3046, 3059, 3062, no days), the booklet *Long Live Leninism* (`cal.1960-04.china-moscow-1960-2`), the *Renmin ribao* editorial of May 9 (`cal.1960-05-09.china-foreign`), the WFTU drafting committees and the secretariat's emergency meeting (`cal.1960-06-05.china-moscow-1960`) and Liu Ningyi's report to the Center (`cal.1960-06.china-moscow-1960-2`). Cited 576 on the reception of May 8 (`cal.1960-05-08.china-leadership-2`; May 3, 7, 9, 14 and 20 were cited by the earlier runs). The 576 "May 10" at the Élysée is a Check on `cal.1960-05-16.soviet-union-u2`.
+
+**Summary.** Entries added: 10. Cites added: 7 (one with a variant). Checks added: 2. Corrections: none (no date or fact of the tree was changed). Disagreements: the Feb. 9 reading's places (Hangzhou, Shanghai, Guangzhou in the book; Hangzhou, the train and Guangzhou in the entry); Zhou's group from Feb. 13 (book) against Feb. 14 (nianpu); the four-power meeting at the Élysée "May 10" (576) against May 16. The merger keeps every same-day or same-month warning patch-check prints (`--take keep`): each is another act (the editorial and the Xinhua reports; the *Neibu cankao* reports and the booklet; the May 9 editorial and Mao's reception; the drafting committees and the council's other entries).
+
+## Passed over (R44), v4-1960d
+
+Made by reading each page as an image and searching the calendar by date, name and thread for every dated event in the span. Nothing within the span is passed over. R18's own ground (out of the brief: outside R1's span, the span opening Jan. 6, 1960, with Jan. 1–5 kept by ruling 121; no item of Jan. 1–5 is on these pages) for these rows:
+
+- 521–22: Aug. 7, Aug. 16, Sept. 1, Sept. 6 and Sept. 8, 1959 (the directive, the communique, the two editorials, Mao's letter to Chen Boda, his report): before the span.
+- 523–24: Sept. 3 to Oct. 3, 1959 provincial reports; Aug. 26, 1959 Zhou Enlai's report: before the span.
+- 526–28: Aug. 22, Aug. 23–Sept. 25, Sept. 29, Sept. 30, Oct. 13 and Oct. 15, 1959 (Jiangsu notice, the Henan meeting, the Agriculture Ministry's report, Hunan's pilot, the Center's notes): before the span.
+- 530: Nov. 2–22, 1959, Liu Shaoqi's reading group at Yaxian: before the span. 531 n.22: Mao's outline on the international situation, Dec. 1959: before the span.
+- 532–34: Liu Shaoqi's remarks at his reading group (n.32, n.40: Nov. 1959, the group of Nov. 2–22).
+- 560–70: every item (see above), 1956 to Dec. 30, 1959: before the span.
+
+## Pages not assigned and not read here
+
+pp. 525 and 529 were not in this run's list; the earlier runs' pages begin at 521 and 530 on either side of them. Another reader should confirm that someone has read them.
+
+## Leads (R50)
+
+None: every undated item is entered with a loose date and a "Check:".
+
+R0: nothing was set aside under R0. No people rows added; no cards made. Works named and not found as cards: Liu Ningyi, *Lishi huiyi* (1996; 578 n.130); Shen Zhihua and Li Danhui's interview with Zhu Tingguang (June 5, 2002; 578 n.129); Wu Lengxi, *Shinian lunzhan* is carded.
+- pp. 594–95 (read): Deng's talk of Mar. 25, n.154, is already `cal.1960-03-25.china-propaganda` (cited by an earlier run). Lin Biao's directive of Jan. 1961 and its twenty-one characters: cite and added words on `cal.1961-01.china-leadership-27`, with a Commentary gloss for the book's remark that many Center leaders differed. Luo Ronghuan again head of the General Political Department after the criticism of Oct. 1960: a Check on `cal.1961-01-20.china-leadership-15` (the sentence can be read as the criticism of Tan Zheng, so no entry is made for Lin criticizing Luo). Entered (4): Luo's statements of Jan.–Feb. 1961 (`cal.1961-01.china-army`), his talk at the Changsha First Political Cadre School in March (`cal.1961-03.china-army`), his agreement in late March that the *Jiefangjun bao* print his talks (`cal.1961-03.china-army-2`), his reply on the quotations column (`cal.1961-05.china-army`, 595 n.155). Cited with added words: Lin's instruction of late April (`cal.1961-04.china-leadership-25`), the Apr. 30 Standing Committee meeting (`cal.1961-04-30.china-leadership-12`), the column's opening on May 1 (`cal.1961-05-01.china-leadership-15`). No disagreement of date except the Check on the instruction (the book: last ten days of April; Li Zhisui: May).
+
+## v4-1961c (Claude, Sonnet, Dec. 9, 2026; patch `inbox/2026-12-09-cuhk-v4-1961c.yaml`)
+
+Rows from the Opus audit of the two 1961 runs (`notes/leftovers/cuhk-v4-1961-audit.md`), read as page images (PDF page = printed page + 15; traditional characters). Written group by group.
+
+- Group 1, pp. 644, 645 (nn.31, 33) and 654, read whole: entered Mao's arrival at Guangzhou, Feb. 24 (654); the *Neibu cankao* report of Apr. 27 on restitution, with its figures (644 n.31); the General Office's compilation of letters, Dec. 17, 1960 (645 n.33). The calendar was searched by date and thread; none held them.
