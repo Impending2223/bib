@@ -1,35 +1,38 @@
 patch: small-readings-b
-by: Claude (Sonnet), small readings part B
+by: Claude (Sonnet), small readings part B; audited by Claude (Opus)
 ops:
 - edit:
     id: cal.1960-06-21.china-leadership-5
     base: 212da2a9
-    kind: reword
+    kind: expand
     set:
-      c: Chen Yi 陈毅, with Luo Ruiqing 罗瑞卿 and others, at the hall of the War to Resist America and Aid Korea in the Military Museum of the Chinese People's Revolution 中国人民革命军事博物馆; in a pause, with Luo and Tan Zheng 谭政, meets the former Volunteers' heroes visiting there, Zhang Jihui 张积慧, Wu Shengkai 吴胜凯, the tank commander Li Weibin 李维斌 and others.
+      c: 'Chen Yi 陈毅, with Luo Ruiqing 罗瑞卿 and others, at the hall of the War to Resist America and Aid Korea in the Military Museum of the Chinese People''s Revolution 中国人民革命军事博物馆; in a pause, with Luo and Tan Zheng 谭政, meets former Volunteers visiting there: the first-class hero Zhang Jihui 张积慧, the second-class hero Wu Shengkai 吴胜凯, and, holders of first- and second-class merit citations won in battle, the tank commander Li Weibin 李维斌, the pilot Li Shiying 李世英, the regiment commander Li Shiying 李世英 and the company commander Li Baocheng 李保成, among others.'
+- check:
+    id: cal.1960-06-21.china-leadership-5
+    text: 'Check: the pilot and the regiment commander, both 李世英 on the page ([[w.chen-yi-nianpu]], 822): two men of one name, or a misprint.'
 - edit:
     id: cal.1962-07-31.china-leadership-9
     base: 7a896c44
     kind: correct
     set:
       c: Chen Yi 陈毅 and Luo Ruiqing 罗瑞卿 receive the PLA's special-class combat heroes at the evening, among them Zhi Shunyi 郅顺义, comrade of the late Dong Cunrui 董存瑞, and Zhang Jihui 张积慧, air hero of the Volunteers, and representatives of the "four-good" companies and "five-good" soldiers.
-      n: '[[w.chen-yi-nianpu]], 927. The nianpu dates and names it so: 郅顺义 ([[w.chen-yi-nianpu]], 927); the line had 郭顺义. The words: 晚上 (927). The order: after [[cal.1962-07-31.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 927, its order on the page). Names: Chen Yi, Luo Ruiqing.'
+      n: '[[w.chen-yi-nianpu]], 927. The nianpu prints 郅顺义 ([[w.chen-yi-nianpu]], 927); the line had 郭顺义. The words: 晚上 (927). The order: after [[cal.1962-07-31.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 927, its order on the page). Names: Chen Yi, Luo Ruiqing.'
 - edit:
     id: cal.1963-07-24.china-leadership-4
     base: ca99a920
     kind: correct
     set:
-      c: Chen Yi 陈毅 and Lu Dingyi 陆定一 give an informal dinner for Huang Zhensheng 黄振声, Zhang Yufen 张毓芬 and Lu Haoqing 陆郝庆, sent home at the Czechoslovak government's demand, and for 梅文岗, 鲁培新 and 王耀同 of the embassy in Moscow, the graduate student Liu Daoyu 刘道玉 and 姚毅 of a research institute, sent home at the Soviet government's.
-      n: '[[w.chen-yi-nianpu]], 977. The nianpu prints 张毓芬 for the second name ([[w.chen-yi-nianpu]], 977); the line had 张统芬. The words: 中午 (977). Made public: 1995. Names: Chen Yi, Lu Dingyi.'
+      c: Chen Yi 陈毅 and Lu Dingyi 陆定一 give an informal dinner for Huang Zhensheng 黄振声, head of Xinhua's 新华社 Prague bureau, the reporter Zhang Yufen 张毓芬, both also reporting for *Renmin ribao* 人民日报, and Lu Haoqing 陆郝庆, sent home at the Czechoslovak government's demand, and for Mei Wengang 梅文岗, Lu Peixin 鲁培新 and Wang Yaotong 王耀同 of the embassy in Moscow, the graduate student in the Soviet Union Liu Daoyu 刘道玉 and Yao Yi 姚毅 of a research institute, sent home at the Soviet government's.
+      n: '[[w.chen-yi-nianpu]], 977. The nianpu prints 张毓芬 ([[w.chen-yi-nianpu]], 977); the line had 张统芬. The words: 中午 (977). Made public: 1995. Names: Chen Yi, Lu Dingyi.'
 - edit:
     id: cal.1962-05-22.china-leadership-2
     base: 0551783a
     kind: reword
     set:
-      c: Peking, Xihuating.{2} 7:45 p.m.{4} Zhou Enlai receives the new Syrian Ambassador.{3} The Ambassador is Ibrahim Huri 易卜拉欣·扈利.{5}
-      n: '[[w.zhou-enlai-waijiao-huodong]], 331 (May 22, 1962; 晚7时45分); [[w.zhou-enlai-waijiao-huodong]], 331. Check: the ambassador''s name in Roman letters; "Ibrahim Huri" is the characters'' reading, seen in no Latin source. Names: Zhou Enlai.'
-    settles:
-    - 'Check: the ambassador''s name in Roman letters.'
+      c: Peking, Xihuating.{2} 7:45 p.m.{4} Zhou Enlai receives the new Syrian Ambassador.{3} The Ambassador is *Yibulaxin Huli* 易卜拉欣·扈利.{5}
+- check:
+    id: cal.1962-05-22.china-leadership-2
+    text: 'Check: the Chen Yi nianpu gives the Syrian Ambassador of [[cal.1962-04-17.china-leadership-8]] as 易卜拉欣·雇利: one man or two.'
 - edit:
     id: cal.1963-08-29.china-leadership-6
     base: 17849a96
@@ -59,35 +62,27 @@ ops:
     base: cadf13a4
     kind: reword
     set:
-      c: Zhou receives the South Vietnamese woman combat hero Tạ Thị Kiều 谢氏娇.
+      c: Zhou receives the South Vietnamese woman combat hero Tạ Thị Kiều.
+      n: '[[w.zhou-enlai-waijiao-huodong]], 505 (Sept. 30, 1966; afternoon; Beijing). Names: Zhou Enlai, Tạ Thị Kiều. Check: the hero, 谢氏娇 on the page (505), taken for the Tạ Thị Kiều of [[cal.1962-11.vietnam-hanoi]] by the characters'' Sino-Vietnamese reading; no Vietnamese record of the visit read.'
+- tag:
+    id: cal.1966-09-30.china-leadership-4
+    add:
+    - name:ta-thi-kieu
 - edit:
     id: cal.1960-11-12.china-leadership-7
     base: c189cabb
     kind: reword
     set:
-      c: Chen Yi 陈毅 with Zhou Enlai 周恩来 at the Central Song and Dance Ensemble's Burmese songs and dances, staged under the Burmese dance expert "Youwadi Duqinniu" 幼瓦底-杜钦纽, whom Chen Yi receives before the performance.
+      c: Chen Yi 陈毅 with Zhou Enlai 周恩来 at the Central Song and Dance Ensemble's Burmese songs and dances, staged under the Burmese dance expert *Youwadi Duqinniu* 幼瓦底-杜钦纽, whom Chen Yi receives before the performance.
+- check:
+    id: cal.1960-11-12.china-leadership-7
+    text: 'Check: the Burmese dance expert''s name in Roman letters; the nianpu gives only the characters 幼瓦底—杜钦纽 ([[w.chen-yi-nianpu]], 843).'
 - edit:
     id: cal.1961-04-08.china-leadership-10
     base: a57aa6bf
     kind: reword
     set:
       c: 'Dali 大理. Chen Yi 陈毅 speaks at the banquet of Ou Gen 欧根, head of the Dali Bai Autonomous Prefecture 大理白族自治州, for U Nu and his wife: China and Burma a model of peaceful coexistence; sees the prefecture''s song and dance troupe with them after.'
-- edit:
-    id: cal.1962-12-12.china-leadership
-    base: 75e01628
-    kind: reword
-    set:
-      c: Yangfeng Jiadao 养蜂夹道, 4:30 p.m. Deng Xiaoping 邓小平 talks with Japanese Communists and gives them a dinner, to 7:30; Ii Yashirō 伊井弥四郎 of the Secretariat and four Central Committee members, "Pingwei Xinxing" 平苇信行, Fukaya Susumu 深谷进, Nishidate Hitoshi 西馆仁 and Okamoto Hiroyuki 冈本博之. Yang Shangkun 杨尚昆 there.
 - check:
     id: cal.1962-12-12.china-leadership
-    text: 'Check: the Japanese names are the characters of the diary and its note 1 ([[w.yang-shangkun-riji]], II, 232), read in Hepburn; the given name of Nishidate (Hitoshi or Jin) and the whole reading of 平苇信行, left as the Chinese reading, are not confirmed in a Japanese source.'
-- check:
-    id: cal.1966-09-30.china-leadership-4
-    text: 'Check: the Vietnamese form Tạ Thị Kiều is the characters'' Sino-Vietnamese reading; no Vietnamese record read.'
-- check:
-    id: cal.1960-11-12.china-leadership-7
-    text: 'Check: the Burmese form of 幼瓦底-杜钦纽, printed so on the page ([[w.chen-yi-nianpu]], 843); "Youwadi Duqinniu" is the Chinese reading only.'
-- tag:
-    id: cal.1966-09-30.china-leadership-4
-    add:
-    - ok:name-untagged
+    text: 'Check: the four Central Committee members'' names in Hepburn; the diary and its note 1 give only the characters ([[w.yang-shangkun-riji]], II, 232), and no Japanese source read gives the readings.'
