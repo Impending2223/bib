@@ -61,7 +61,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 20. *Hongqi* (bannedthought.net) and *Peking Review* (massline.org): card, and place in the reading.
 21. Moved to the bottom, item 50 (rulings 141, 142).
 22. Moved to the bottom, item 53 (ruling 155).
-23. The source notes of Yu Ruxin's Chen Boda and Jiang Qing chronologies, 1960–65, counted from the page images, and the Kang Sheng count re-checked; Sonnet, then an Opus check. *Reading after the trial.*
+23. Moved into item 41, ahead of the reading that waits on it (ruling 155).
 24. The list of most-cited works not on hand made a step of every build (`./bib works unprocured`, writing `notes/proposals/most-cited-unprocured.csv`; a test).
 25. The 2012 *Wuchanjieji wenhua dageming ziliao huibian*: card as one work in parts; its copy recorded in its book-check file. Read later in its turn (ruling 133's order).
 26. *Zhongguo gongchandang zuzhishi ziliao*, vol. 6: catalogue.
@@ -85,7 +85,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 38. FRUS's uncited documents from January 1961 (1960 is done; R8a, ruling 114).
 39. The Center's documents from May 1961, with the Liu *wengao* vol. 10 a month at a time beside them (then vols. 11 and 12), and the CUHK history vol. 4 beside 1960–61 (vol. 5 at 1962).
 40. *Cankao xiaoxi* day by day from Jan. 15, 1960 (Jan. 13 and 14 are done). Where the usage limit forces a choice: FRUS, then *Cankao xiaoxi*. *Renmin ribao* and *Hongqi* are not read whole first (ruling 134); how they are read is to be proposed.
-41. After the official chronologies (ruling 133): Wang Jiaxiang's and Kang Sheng's; Yu Ruxin's Chen Boda and Jiang Qing; the 2012 compilation; the Cultural Revolution list's books, each read whole at its years (ruling 135, amended).
+41. After the official chronologies (ruling 133): Wang Jiaxiang's and Kang Sheng's; Yu Ruxin's Chen Boda and Jiang Qing; the 2012 compilation; the Cultural Revolution list's books, each read whole at its years (ruling 135, amended). Before Yu Ruxin's Chen Boda and Jiang Qing (was item 23, the session's own suggestion of Dec. 3, which those two wait on by ruling 133): the source notes of the two chronologies, 1960–65, counted from the page images, and the Kang Sheng count re-checked; Sonnet, then an Opus check.
 
 **H. Ruling 115's items 4 to 10.**
 42. The Fursenko and Naftali quotation re-check.
