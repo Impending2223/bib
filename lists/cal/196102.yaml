@@ -7405,12 +7405,13 @@ entries:
     when: Feb.
     date: 1961-02
     thread: china-mao
-    c: 'Mao 毛泽东 writes a seven-character quatrain, ''Inscribed on a photograph of militia women'' 为女民兵题照: China''s daughters love arms, not silks.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 495 (Feb. 1961; printed from *Mao Zedong shici ji*). Made public: by 2023 (the volume prints it from *Mao Zedong shici ji*). Names: Mao Zedong. Check: the day, and when the poem was first printed; the volume gives no note.'
+    c: 'Mao 毛泽东 writes a seven-character quatrain, ''Inscribed on a photograph of militia women'' 为女民兵题照: China''s daughters love arms, not silks.{1} By the Chinese edition of Li Zhisui he writes it on the back of a photograph of a woman confidential clerk in militia uniform.{2}'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 495 (Feb. 1961; printed from *Mao Zedong shici ji*); [[w.zhisui-mao-zedong-siren-yisheng]], 344. Made public: by 2023 (the volume prints it from *Mao Zedong shici ji*). Names: Mao Zedong. Check: the day, and when the poem was first printed; the volume gives no note.'
     src:
-      c: a83cb91c
+      c: f8a4b94e
       rows:
-        - 'w.jianguo-yilai-mao-zedong XV, 495: all'
+        - 'w.jianguo-yilai-mao-zedong XV, 495: 1'
+        - 'w.zhisui-mao-zedong-siren-yisheng 344: 2'
     tags: [polity:prc, name:mao-zedong, vis:only:prc]
   - id: cal.1961-02-28.china-leadership-4
     when: Feb. 28
@@ -8034,3 +8035,24 @@ entries:
     c: Guangzhou 广州. Li Zhisui 李志绥 quarrels with the three physicians over their report on Jiang Qing 江青. It is pointless to meet her every whim, he tells them; they should report frankly that her health is good. They rewrite the report.
     n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 338 (Li quarrels with them at last, after Wang Dongxing rejects the draft; they rewrite the report). Made public: 1994. The order: after [[cal.1961-02.china-leadership-33]], [[w.zhisui-mao-zedong-siren-yisheng]], 338 (Wang rejects the draft; "终于", at last, Li quarrels with the doctors; the rewritten report then goes to Jiang Qing). See [[cal.1961-02.china-leadership-22]]. Names: Li Zhisui, Jiang Qing. Check: the day.'
     tags: [polity:prc, vis:only:prc, name:li-zhisui, name:jiang-qing]
+  - id: cal.1961-02.china-mao-2
+    when: Feb., late
+    date: 1961-02
+    at: before 1961-02-19
+    thread: china-mao
+    follows:
+      - cal.1961-02.china-leadership-34
+    c: 'After the three doctors leave, Jiang Qing tells people that Li Zhisui has changed and turned against her. Her proof: in 1958 he told Mao she was sick, to excuse her from a distasteful obligation, and now will not. She says he no longer needs her protection, with Wang Dongxing back over Group One and Ye Zilong and Li Yinqiao gone.'
+    n: '[[w.zhisui-private-life-of-chairman]], 354 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 339 (she says 李大夫全變了). Made public: 1994. See [[cal.1961-02.china-leadership-34]]. Names: Jiang Qing, Li Zhisui, Mao Zedong, Wang Dongxing, Ye Zilong, Li Yinqiao. Check: the day; Li puts it after the doctors left, 354.'
+    tags: [polity:prc, vis:only:prc, name:jiang-qing, name:li-zhisui, name:mao-zedong, name:wang-dongxing, name:ye-zilong, name:li-yinqiao]
+  - id: cal.1961-02.china-mao-3
+    when: Feb., late
+    date: 1961-02
+    at: before 1961-02-19
+    place: canton
+    thread: china-mao
+    follows:
+      - cal.1961-02.china-leadership-31
+    c: Guangzhou. While Mao, Jiang Qing and Tao Zhu visit the porcelain works at Foshan, Li Zhisui, keeping away as Mao told him, watches *High Noon* 日正當中 with Zhu De.
+    n: '[[w.zhisui-private-life-of-chairman]], 374 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 360 (in the auditorium 禮堂). Made public: 1994. See [[cal.1961-02.china-leadership-31]]. Names: Li Zhisui, Zhu De, Mao Zedong, Jiang Qing, Tao Zhu. Check: the day; Li puts it within the three days he stayed away, 374.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, name:zhu-de, name:mao-zedong, name:jiang-qing, name:tao-zhu]
