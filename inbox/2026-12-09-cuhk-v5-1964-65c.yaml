@@ -1,126 +1,184 @@
 patch: 2026-12-09-cuhk-v5-1964-65c
-by: Claude (Sonnet), CUHK history vol. 5 (Qian Xiangli), pp. 419-479 of the 1964-65 pages left
+by: Claude (Sonnet), CUHK history vol. 5 (Qian Xiangli), pp. 419-479 of the 1964-65 pages left; audited by Claude (Opus), Dec. 9, 2026 (notes/leftovers/cuhk-v5-1964-65c-audit.md)
 ops:
 - add:
     entry:
-      id: cal.1963-01-22.china-nuclear-diplomacy
-      when: Jan. 22
-      date: '1963-01-22'
+      id: cal.1963-01.china-nuclear-diplomacy
+      when: Jan., after the 22nd
+      date: 1963-01
+      at: after 1963-01-22
       thread: china-nuclear-diplomacy
-      c: 'Kennedy at the National Security Council on the test-ban talks with the Soviets: their basic aim is to stop or delay the Chinese Communists nuclear progress. Harriman writes him afterward: the Soviets dislike West German nuclear armament; the two powers should reach an understanding on Germany and China, with non-proliferation and a test ban at its core.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 446. To check: the NSC record of Jan. 22, 1963; Harrimans letter (no source given by the book). Names: Kennedy, Harriman.'
+      also: [testing]
+      c: 'Harriman, ambassador-at-large, writes Kennedy just after the National Security Council meeting: the Soviets strongly dislike West German nuclear arms; the two powers should reach an "understanding" on Germany and China, its key parts non-proliferation and a test ban.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 446. Made public: [[w.qian-xiangli-lishi-de-bianju]] (2008). See [[cal.1963-01-22.testing]]. Names: Harriman, Kennedy. Check: the letter and its day; the book names no source (446).'
       tags:
-      - name:kennedy-john-f
+      - polity:us
       - name:harriman-w-averell
+      - name:kennedy-john-f
+- cite:
+    id: cal.1963-01-22.testing
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 446 (the treaty''s basic aim to stop or delay Communist China''s nuclear progress)'
+    'on': 'Kennedy on the test ban: important for one reason, "Chicom."'
 - add:
     entry:
       id: cal.1963-04.china-nuclear-diplomacy
       when: Apr.
       date: 1963-04
       thread: china-nuclear-diplomacy
-      c: 'The Joint Chiefs send the Secretary of Defense a long report on stopping Chinas nuclear program, by indirect means (diplomacy, propaganda) and direct (force), the United States alone or with allies. Direct options: Nationalist infiltration, sabotage and attack on the mainland; a naval blockade; a South Korean attack on North Korea; air strikes on nuclear sites with conventional weapons; selective tactical nuclear strikes. LeMay, acting chairman, writes in a memorandum on it that openly using force on China is unrealistic and a treaty forced on China could not be enforced.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 446. To check: the Joint Chiefs report and LeMays memorandum (no source given by the book). Names: LeMay.'
+      c: 'The Joint Chiefs of Staff, at the wish of the highest quarter, send the Secretary of Defense a long report on two ways of striking at China''s nuclear program: indirect, by diplomacy and propaganda; direct, by force; by the United States alone or with its allies, Soviet support, open or tacit, hoped for. The direct options: Nationalist infiltration, sabotage and attack on the mainland; a naval blockade; a South Korean attack on North Korea to press China''s border; conventional air strikes on the nuclear sites; selective tactical nuclear strikes on Chinese targets.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 446. Made public: [[w.qian-xiangli-lishi-de-bianju]] (2008). Check: the day; the report itself; the book names no source (446).'
       tags:
-      - name:lemay-curtis-e
+      - polity:us
 - add:
     entry:
-      id: cal.1963-08-01.china-nuclear-diplomacy
-      when: Aug. 1
-      date: '1963-08-01'
+      id: cal.1963-04.china-nuclear-diplomacy-2
+      when: Apr.
+      date: 1963-04
       thread: china-nuclear-diplomacy
-      c: Kennedy, at a press conference, speaks of a "threatening situation" in Chinas nuclear program. China is some time from being "fully fledged", but "we want to take steps now to lessen" the dangerous prospect.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 448. To check: the press conference, Aug. 1, 1963 (Public Papers). Names: Kennedy.'
+      c: 'LeMay, acting chairman of the Joint Chiefs, in a memorandum on their report: openly forcing China is unrealistic, and a treaty forced on China could not be enforced. Unilateral American action, blockade or force, must reckon with Chinese retaliation and escalation, and making it lawful abroad would be harder still; Soviet cooperation, even tacit, would change this, the Soviets standing as a buffer between escalation and forcing terms on Peking.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 446–447. Made public: [[w.qian-xiangli-lishi-de-bianju]] (2008). See [[cal.1963-04.china-nuclear-diplomacy]]. Names: LeMay. Check: the memorandum''s day; the book names no source (446–447).'
       tags:
-      - name:kennedy-john-f
+      - ok:fields-place
+      - polity:us
+      - name:lemay-curtis-e
+- add-words:
+    id: cal.1963-08-01.civil-rights-the-executive
+    after: end
+    words: 'On China''s nuclear program: a threatening situation; China is some time from a full capacity, but steps should be taken now to lessen the danger.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 448'
+- also:
+    id: cal.1963-08-01.civil-rights-the-executive
+    add: [china-nuclear-diplomacy]
+- check:
+    id: cal.1963-08-01.civil-rights-the-executive
+    text: 'Check: Kennedy''s own words on China''s nuclear program in the transcript ([1963 Pub. Papers 612](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=670)); Qian (448) gives them in Chinese.'
 - add:
     entry:
       id: cal.1963-09-11.china-nuclear-diplomacy
       when: Sept. 11
       date: '1963-09-11'
+      place: washington
       thread: china-nuclear-diplomacy
-      c: 'Chiang Ching-kuo 蒋经国 with Kennedy, a long meeting. Kennedy asks if a raiding party of 300 to 500 could be sent to a place as far as Baotou without the aircraft being shot down. Chiang: he discussed the proposal with CIA officials "yesterday" and they think it feasible. Kennedy: any action must fit the facts; Washington and Taipei need better intelligence on the mainland, as after the Bay of Pigs.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 448. To check: the record of the meeting; FRUS 1961–63, XXII (see [[cal.1963-09-10.china]] for the talk with Bundy). Names: Chiang Ching-kuo, Kennedy.'
+      also: [china]
+      c: 'Chiang Ching-kuo 蒋经国 with Kennedy, a long meeting. Kennedy asks whether a raiding party of 300 to 500 could be sent as far as Baotou 包头 without the aircraft being shot down. Chiang: he discussed the proposal with CIA officials "yesterday" and they think it feasible. Kennedy: any action must fit the facts; Washington and Taipei need better intelligence on the mainland, as the Bay of Pigs showed.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 448 (from the record of the talk). To check: [FRUS 1961–63, XXII, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v22/d186) (memorandum of conversation). See [[cal.1963-09-10.china]]. Names: Chiang Ching-kuo, Kennedy. Check: the length; FRUS heads the record "Washington, September 11, 1963, 10–10:25 a.m."'
       tags:
+      - polity:us
+      - polity:roc
       - name:chiang-ching-kuo
       - name:kennedy-john-f
-      - ok:fields-place
 - add:
     entry:
       id: cal.1963-09.china-nuclear-diplomacy
       when: Sept., after the 11th
       date: 1963-09
+      at: after 1963-09-11
       thread: china-nuclear-diplomacy
-      c: Chiang Ching-kuo meets McCone a few days after his talk with Kennedy. They agree to set up a planning group on sending Nationalist operatives against nuclear sites on the mainland; any action needs approval at the highest level on both sides.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 448. Check: the day, a few days after Sept. 11. See [[cal.1963-09-11.china-nuclear-diplomacy]]. Names: Chiang Ching-kuo, McCone.'
+      c: Chiang Ching-kuo meets McCone a few days after his talk with Kennedy. They agree to set up a planning group on sending Nationalist operatives against the nuclear sites on the mainland; any action needs approval at the highest level on both sides.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 448. See [[cal.1963-09-11.china-nuclear-diplomacy]]. Names: Chiang Ching-kuo, McCone. Check: the day, a few days after Sept. 11.'
       tags:
+      - polity:us
+      - polity:roc
       - name:chiang-ching-kuo
       - name:mccone-john-a
-      at: after 1963-09-11
 - add:
     entry:
       id: cal.1963-09-27.china-polemic
       when: Sept. 27
       date: '1963-09-27'
       thread: china-polemic
-      c: Peking. The Foreign Ministry 外交部 sends the Soviet government a note raising formally the question of the unequal treaties.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 467. To check: the note (cited by Li Danhui, 1969 nian Zhong-Su bianjie chongtu, Dangdai Zhongguoshi yanjiu, 1996, no. 3, 42, per the books n.68).'
+      also: [china-border-war]
+      c: The Foreign Ministry 外交部 sends the Soviet government a note raising formally the question of the unequal treaties.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 467. Made public: 1996 (Li Danhui, cited by [[w.qian-xiangli-lishi-de-bianju]], 467 n.68). To check: Li Danhui 李丹慧, 〈1969年中蘇邊界衝突：緣起和結果〉, *Dangdai Zhongguoshi yanjiu* 《當代中國史研究》, 1996, no. 3, 42 (cited by [[w.qian-xiangli-lishi-de-bianju]], 467 n.68).'
       tags:
       - polity:prc
+      - polity:ussr
 - add:
     entry:
       id: cal.1963-11-19.china-polemic
       when: Nov. 19
       date: '1963-11-19'
       thread: china-polemic
-      c: 'Peking. A second Foreign Ministry note to the Soviet government: the whole Sino-Soviet border has many questions to discuss.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 467 n.68. See [[cal.1963-09-27.china-polemic]]. To check: the note (cited by Li Danhui, Dangdai Zhongguoshi yanjiu, 1996, no. 3, 42).'
+      also: [china-border-war]
+      c: 'A second Foreign Ministry note to the Soviet government: "the whole Sino-Soviet border has many questions needing discussion."'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 467. Made public: 1996 (Li Danhui, cited by [[w.qian-xiangli-lishi-de-bianju]], 467 n.68). To check: Li Danhui 李丹慧, 〈1969年中蘇邊界衝突：緣起和結果〉, *Dangdai Zhongguoshi yanjiu* 《當代中國史研究》, 1996, no. 3, 42 (cited by [[w.qian-xiangli-lishi-de-bianju]], 467 n.68). See [[cal.1963-09-27.china-polemic]].'
       tags:
       - polity:prc
+      - polity:ussr
 - add:
     entry:
-      id: cal.1962-12-31.china-third-front
+      id: cal.1962-12-31.china-economy
       when: Dec. 31
       date: '1962-12-31'
-      thread: china-third-front
-      c: 'Li Fuchun 李富春, chairman of the State Planning Commission, writes Mao on the ten-year plan: agriculture first, industrialization on agriculture, and attention to raising living standards.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 459 n.47 (Li Fuchun, "Guanyu shinian guihua wenti gei Mao Zedong de xin", Dec. 31, 1962, *Li Fuchun xuanji*, 302–304). To check: the letter. Names: Li Fuchun, Mao Zedong.'
+      thread: china-economy
+      c: 'Li Fuchun 李富春, chairman of the State Planning Commission, writes Mao on the ten-year plan, with three proposals: agriculture the first task; industrialization on the basis of agriculture; the stress on improving the people''s livelihood.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 459 and n.47. Made public: [[w.fuchun-li-fuchun-xuanji-selected]] (1992). To check: Li Fuchun 李富春, 〈關於十年規劃問題給毛澤東的信〉, Dec. 31, 1962, [[w.fuchun-li-fuchun-xuanji-selected]], 302–304 (cited by [[w.qian-xiangli-lishi-de-bianju]], 459 n.47). Names: Li Fuchun, Mao Zedong.'
       tags:
       - polity:prc
       - name:li-fuchun
       - name:mao-zedong
-- cite:
+- add-words:
     id: cal.1964-05-28.china-leadership-7
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 466 n.64 (Li Fuchun, May 28: the largest new project of the third five-year plan is the Jiuquan Jingtieshan iron and steel works, a first stage of 1 to 1.5 million tons by 1972–73, over 200 million yuan of 1.1 to 1.2 billion spent; Wu Lengxi, *Shinian lunzhan*, I, 21)'
+    after: end
+    words: 'Li Fuchun''s "Some opinions on the plan''s arrangements" of May 28: the largest new project of the Third Five-Year Plan the Jingtieshan iron and steel works at Jiuquan 酒泉镜铁山钢铁厂, its first stage of 1 to 1.5 million tons by 1972–73, 1.1 to 1.2 billion yuan to be invested, over 200 million spent.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 466'
+- to-check:
+    id: cal.1964-05-28.china-leadership-7
+    add: '[[w.lengxi-shinian-lunzhan-1956-1966]], I, 21 (cited by [[w.qian-xiangli-lishi-de-bianju]], 466 n.64)'
+- check:
+    id: cal.1964-05-28.china-leadership-7
+    text: 'Check: whether Li Fuchun''s opinions of May 28 (Qian, 466) were given at this meeting.'
 - add:
     entry:
-      id: cal.1964-06.china-foreign
-      when: June
-      date: 1964-06
-      thread: china-foreign
-      c: 'Zhou Enlai 周恩来 receives Văn Tiến Dũng, chief of the Vietnamese Peoples Army general staff: if the United States attacks the North and widens the war, China will react most strongly; how far depends on the circumstances.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 452 n.29 (Qu Aiguo, in Li Danhui, ed., *Zhongguo yu Yindu zhina zhanzheng*, 84). Check: the day. To check: the talk. Names: Zhou Enlai, Văn Tiến Dũng.'
+      id: cal.1964-05.china-third-front
+      when: May, after the 27th
+      date: 1964-05
+      at: after 1964-05-27
+      thread: china-third-front
+      c: 'After Mao''s talk of May 27, Li Fuchun 李富春: of the rear areas, the southwest and the northwest, the southwest is now the most dependable. Deng Xiaoping 邓小平, there and then: Jiuquan 酒泉, once a great rear like the southwest, now counts as second line.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 466. Made public: [[w.lengxi-shinian-lunzhan-1956-1966]] (1999; cited by [[w.qian-xiangli-lishi-de-bianju]], 466 nn.65–66). To check: [[w.lengxi-shinian-lunzhan-1956-1966]], I, 21 (cited by [[w.qian-xiangli-lishi-de-bianju]], 466 nn.65–66). See [[cal.1964-05-27.china-leadership]]. Names: Li Fuchun, Deng Xiaoping. Check: the day and the meeting; perhaps the group leaders'' meeting of May 28 ([[cal.1964-05-28.china-leadership-7]]). Check: Qian''s notes cite Wu Lengxi, I, 21; the tree''s cites of the same book for May 1964 are at 777–778.'
       tags:
+      - ok:fields-place
       - polity:prc
-      - name:zhou-enlai
-      - name:van-tien-dung
-- add:
-    entry:
-      id: cal.1964-07.china-foreign
-      when: July
-      date: 1964-07
-      thread: china-foreign
-      c: 'Hanoi 河内. Three-party talks of China, Vietnam and Laos. The Chinese side expects the Vietnam war to go one of two ways: the United States strengthens "special war", or widens it to "local war" with troops in the South and Laos and bombing or attack on the North. China: keep the war within its present bounds, prepare for the second; if it comes, "a step by the United States, a step by China; the United States sends troops, China sends troops."'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 452 n.30 (Tong Xiaopeng, *Fengyu sishi nian*, II, 220–221). Check: the day. To check: the talks.'
-      tags:
-      - polity:prc
+      - name:li-fuchun
+      - name:deng-xiaoping
+- cite:
+    id: cal.1964-05-27.china-leadership
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 466'
+    'on': date
+- add-words:
+    id: cal.1964-06-21.china-leadership-3
+    after: end
+    words: 'Zhou: if the United States attacks the North and widens the war, China will react most strongly, how far depending on the circumstances.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 452'
+- to-check:
+    id: cal.1964-06-21.china-leadership-3
+    add: '[[w.qu-aiguo-zhongguo-zhiyuan-budui-zai]], 84 (cited by [[w.qian-xiangli-lishi-de-bianju]], 452 n.29)'
+- add-words:
+    id: cal.1964-07-05.china-leadership-2
+    after: end
+    words: 'The Chinese side sees two ways for the war: the United States strengthens its "special war", or widens it to "local war", sending troops into South Vietnam and Laos and bombing or attacking the North. China: keep the war within its present bounds while preparing for the second; if it comes, "the United States takes a step, China takes a step; the United States sends troops, China sends troops."'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 452'
 - add:
     entry:
       id: cal.1965-04-14.china-center
       when: Apr. 14
       date: '1965-04-14'
       thread: china-center
-      c: The Center 中共中央 issues a directive on strengthening war preparation, and decides to send anti-aircraft, engineer, railway and logistics support units to Vietnam.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 471. To check: the directive. See [[cal.1965-04-10.china-leadership-5]].'
+      also: [vietnam]
+      c: The Center 中共中央 issues its directive on strengthening war preparation.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 471. Made public: 1991 ([[cal.1965-04-12.china-leadership]]). See [[cal.1965-04-12.china-leadership]]. Check: [[w.zhou-enlai-nianpu-1949]], II, 724, has the directive issued Apr. 12, the day of the enlarged Politburo meeting.'
+      tags:
+      - polity:prc
+- add:
+    entry:
+      id: cal.1965-04-14.china-foreign
+      when: Apr. 14
+      date: '1965-04-14'
+      thread: china-foreign
+      also: [vietnam, vietnam-hanoi]
+      c: The Center decides to send anti-aircraft, engineering, railway and logistics support units to Vietnam.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 471. Made public: [[w.qian-xiangli-lishi-de-bianju]] (2008). See [[cal.1965-04-14.china-center]]. Check: the day; Qian puts the decision "at the same time" as the directive (471).'
       tags:
       - polity:prc
 - add:
@@ -128,54 +186,103 @@ ops:
       id: cal.1966-03-16.china-foreign
       when: Mar. 16
       date: '1966-03-16'
+      place: warsaw
       thread: china-foreign
-      c: Warsaw. At the 129th Sino-American ambassadorial meeting the American representative lets it be known that the United States has no hostility to China, and that reports of a plan to attack the mainland are irresponsible and false.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 453. To check: the meeting record.'
+      also: [china]
+      c: Warsaw. At the 129th Sino-American ambassadorial meeting the American representative lets it be known that the United States has no hostility to China, and that reports of a plan to attack the mainland are irresponsible and wrong.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 453. Check: the meeting''s record; the book names no source (453).'
       tags:
       - polity:prc
+      - polity:us
 - add:
     entry:
       id: cal.1969-06-20.china-border-war
       when: June 20–July 4
       date: '1969-06-20'
       thread: china-border-war
-      c: The Central Military Commissions administrative group 中央军委办事组 holds the "Sanbei" 三北 operations conference. It produces the minutes of the "Sanbei" regional operations conference, for long the guiding document for operations in the north.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 471–472 n.82 (Liu Zhinan, Dangdai Zhongguoshi yanjiu, 1999, no. 3, 44). To check: the minutes.'
+      c: The Central Military Commission's administrative group 中央军委办事组 holds the "Sanbei" 三北 operations conference. It produces the minutes of the "Sanbei" regional operations conference, for long the guiding document for operations in the north.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 471–472. Made public: 1999 (Liu Zhinan, cited by [[w.qian-xiangli-lishi-de-bianju]], 472 n.82). To check: Liu Zhinan 劉志男, 〈1969年，中國戰備與對美蘇關係的研究和調整〉, *Dangdai Zhongguoshi yanjiu* 《當代中國史研究》, 1999, no. 3, 44 (cited by [[w.qian-xiangli-lishi-de-bianju]], 472 n.82); the minutes.'
       tags:
       - polity:prc
 - cite:
-    id: cal.1963-01-09.china-leadership-4
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 454 (Mao reads Guo Moruo''s lyric of Jan. 1 in the *Guangming ribao* and writes his reply, "Man jiang hong: reply to Comrade Guo Moruo"; the book places Mao at Guangzhou, the entry at Hangzhou)'
+    id: cal.1963-01-09.china-leadership-3
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 454 (Mao reads the lyric and writes his answering one on Jan. 9; the book places him at Guangzhou)'
+    'on': 'Guo''s lyric is in the *Guangming ribao* of Jan. 1.'
 - check:
-    id: cal.1963-01-09.china-leadership-4
-    text: 'Check: Qian puts Mao at Guangzhou on Jan. 9, 1963 (454); the entry places him at Hangzhou.'
+    id: cal.1963-01-09.china-leadership-3
+    text: 'Check: Qian (454) puts Mao at Guangzhou on Jan. 9, 1963; the entry places him at Hangzhou.'
+- variant:
+    id: cal.1963-01-09.china-leadership-3
+    field: place
+    value: guangzhou
+    witness: w.qian-xiangli-lishi-de-bianju
+    reads: Mao at Guangzhou on Jan. 9, reading Guo's lyric and writing his answer
+    at: '454'
 - cite:
     id: cal.1960-08-30.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 443 n.23 (Zhou meets Edgar Snow on Aug. 30, 1960; Snow, *The Other Side of the River*, 91)'
-- cite:
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 443 (the withdrawal from Taiwan to be agreed first, its steps later)'
+- check:
+    id: cal.1960-08-30.china-leadership
+    text: 'Check: "Made public"; Snow printed the talk in [[w.snow-other-side-of-the]] (1962), 91 (cited by [[w.qian-xiangli-lishi-de-bianju]], 443 n.23).'
+- add-words:
     id: cal.1960-10-22.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 444 n.24 (Mao meets Snow, Oct. 22, 1960; *Mao Zedong waijiao wenxuan*, 449–450)'
+    after: end
+    words: 'China will bear its part in keeping the peace and will not start a war with America; its policy on Taiwan is to settle it by talks, not by force, which the American government has long known.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 444'
+- to-check:
+    id: cal.1960-10-22.china-leadership
+    add: '[[w.mao-zedong-waijiao-wenxuan]], 449–450 (cited by [[w.qian-xiangli-lishi-de-bianju]], 444 n.24)'
+- check:
+    id: cal.1960-10-22.china-leadership
+    text: 'Check: "Made public"; [[w.mao-zedong-waijiao-wenxuan]] (1994), 449–450, prints the talk (cited by [[w.qian-xiangli-lishi-de-bianju]], 444 n.24); the entry has 2013.'
 - cite:
     id: cal.1965-04-02.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 471 (Zhou conveys through Pakistan''s president China''s position to the United States: no war of China''s own making; China keeps its word and its obligations in aiding Vietnam; China is prepared)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 471 (the three points, through Pakistan''s president; the second as China''s word counting and its international obligation of aid to Vietnam kept)'
+    'on': 'Asks Ayub, on his U.S. visit ... China is prepared.'
 - cite:
     id: cal.1969-03-22.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 459 n.45 and 440 n.15 (Mao: "we are isolated now, no one pays us attention"; Wang Yongqin, Dang de wenxian, 1995, no. 6)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 459'
+    'on': '"Ease a little; we are isolated, nobody pays attention."'
+- cite:
+    id: cal.1969-03-22.china-leadership-2
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 440 (the words "we are isolated now"; the talk''s day in 440 n.15)'
+    'on': '"Ease a little; we are isolated, nobody pays attention."'
+- to-check:
+    id: cal.1969-03-22.china-leadership-2
+    add: 'Wang Yongqin 王永欽, 〈1969年——中美關係的轉折點〉, *Dang de wenxian* 《黨的文獻》, 1995, no. 6 (cited by [[w.qian-xiangli-lishi-de-bianju]], 459 n.45); Wang Yongqin 王永欽, 〈1966–1976年中美蘇關係紀事〉, *Dangdai Zhongguoshi yanjiu* 《當代中國史研究》, 1997, no. 4, 119 (cited by [[w.qian-xiangli-lishi-de-bianju]], 440 n.15)'
+- check:
+    id: cal.1969-03-22.china-leadership-2
+    text: 'Check: "Made public"; Wang Yongqin''s article of 1995 (cited by Qian, 459 n.45) prints the words "we are isolated now, nobody pays attention to us"; if so, Made public (the words): 1995.'
 - cite:
     id: cal.1964-03-07.soviet-union
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 468 n.71 (the reply omits the border question that stood first in the Soviet letter of Nov. 1963; Wu Lengxi, *Shinian lunzhan*, II, 725)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 468 (the border question, first in the Soviet letter of November 1963, not mentioned)'
+    'on': It passes over the trade, experts and border of its earlier letter, and calls the Chinese letter slander.
 - cite:
     id: cal.1964-03-18.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 473 (Mao at the Standing Committee in his home, Mar. 17: his main energy this past year has gone to the struggle with Khrushchev, now to turn to domestic questions)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 473'
+    'on': 'Mao: for a year his time has gone to the struggle with Khrushchev; now back to domestic questions.'
+- variant:
+    id: cal.1964-03-18.china-leadership
+    'on': Mao presides over the Politburo Standing Committee, Zhongnanhai, the Juxiang Shuwu, afternoon, on holding a Central Work Conference.
+    witness: w.qian-xiangli-lishi-de-bianju
+    reads: the Standing Committee at Mao's home on Mar. 17
+    at: '473'
 - check:
     id: cal.1964-03-18.china-leadership
     text: 'Check: Qian dates the Standing Committee meeting at Mao''s home Mar. 17 (473); the entry has Mar. 18.'
 - cite:
     id: cal.1963-09-10.china
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 448 (Chiang Ching-kuo visits the CIA before his talk with Kennedy, then sees Bundy; they discuss attacking the mainland nuclear sites, Bundy supporting but fearing a Sino-Soviet reunion)'
-- cite:
-    id: cal.1964-05-27.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 466 nn.65–66 (after Mao''s talk with the Standing Committee on May 27 Li Fuchun: the rear areas are the southwest and northwest, "the southwest is the most dependable"; Deng Xiaoping: Jiuquan, once a great rear like the southwest, is now second line; Wu Lengxi, *Shinian lunzhan*, I, 21)'
-- cite:
-    id: cal.1966-05-23.china-leadership-8
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 419 (Tian Jiaying, suspended May 20, dies the morning of May 23 at his Zhongnanhai home, aged 44)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 448 (Bundy "supports" Chiang''s idea but fears a renewed Sino-Soviet alliance and a large conflict)'
+- add-words:
+    id: cal.1963-09-10.china
+    after: end
+    words: 'Chiang: with American transport and technical support for the raids, the mainland''s nuclear sites can be struck. Bundy: the strike needs careful planning.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 448'
+- add-words:
+    id: cal.1966-05-23.china-leadership-3
+    after: end
+    words: Suspended on May 20, he dies the morning of May 23 at his home in Zhongnanhai 中南海, aged 44.
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 419'
+- check:
+    id: cal.1966-05-23.china-leadership-3
+    text: 'Check: the place; Qian (419) has Tian die at his own home in Zhongnanhai, [[w.pu-weihua-zalan-jiu-shijie]], 112, behind the screen in Mao''s study.'

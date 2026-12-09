@@ -346,3 +346,7 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 158. "Early winter" 初冬 1961 dated December (Dec. 9, 2026). Open.
 
 - The default, taken by the Opus audit of the CUHK vol. 4 reading for 1961: Lin Yunhui dates Yang Mushui's letter to Ma Yinchu 初冬, early winter, 1961. The entry (`cal.1961-12.china-agriculture`) is dated "Dec., early winter", by the house's reckoning that winter opens at the December solstice; a Check notes that the Chinese reckoning starts early winter in November. To overrule: November, by the Chinese reckoning.
+
+## 159. A condition that began before November 1970 and ran into it is dated to its start (Dec. 9, 2026). Open.
+
+- The default, taken by the second Opus audit of Li Zhisui part 2b (printed pp. 494–530): R1 takes in November 1970, but a state of affairs that began earlier in 1970 and lasted into November (Wang Dongxing's suspension, Zhang Yufeng's service, the rise of Wang Hairong and Tang Wensheng) gets no November entry; each is dated to its start, outside the span, and struck. It settles the six entries of Li p. 530 (Chinese 507–08). To overrule: enter each as "Nov. 1970, continuing", and the six are restored from the audit's note (`notes/leftovers/li-zhisui-2b-audit.md`, "Second audit").

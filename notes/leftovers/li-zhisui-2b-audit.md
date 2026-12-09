@@ -198,3 +198,112 @@ Zhang Yufeng 张玉凤; Wu Xujun 吴旭君; Dong Bian 董边; Gu Yuanxin; Sun Yi
 ## R0
 
 The brief opened with R0, and nothing in it narrowed what is an entry. The only ground used to strike is R18: the household letter. The divorce talk was weighed under the same rule and kept.
+
+# Second audit: printed pp. 494–530 (Dec. 9, 2026; Opus)
+
+The first audit's work on pp. 431–493 is left as it was. This audit took every op on printed pp. 494–530 and corrected the patch in place. `./bib patch-check` shows 0 errors.
+
+## What was checked
+
+- Every op on pp. 494–530 was read against the English page: date, time, place, words, names and tags, pinpoints, `on:`, Checks, `follows`, and "Made public: 1994". This covers the adds, cites and checks on those pages, and the cites and adds the reader placed at the end of the patch (pp. 499, 490, 504–14).
+- The Chinese edition (`[[w.zhisui-mao-zedong-siren-yisheng]]`) was read where a name, a date or a figure turned on it: Chinese pp. 476–79, 492, 496 and 500–08.
+- Mao's dates in the *Mao Zedong nianpu* were used to test the 1970 events and the trip of 1969.
+- Each event was compared with the calendar, to find entries that repeat an event it already holds, and entries that hold more than one act.
+- The patch now holds 180 adds, 50 cites, 17 add-words, 16 checks, 8 names ops, 2 variants and 2 follows ops. Every add is claimed in the ledger under this patch, and no claim is left over.
+
+## Changes by page
+
+**494–98**
+- `cal.1968.china-leadership-122`: "1968, spring", `at: before 1968-03`. The Chinese (476) adds that Kang Sheng raised Lillian's case at the Cultural Revolution liaison meeting and asked that a case be opened. The place is unset: no scene is given.
+- `cal.1968.china-leadership-123` is split. It keeps Jiang Qing's demand and the case handed to Wang. New `cal.1968.china-leadership-124` takes Wang's assurance to Kang and Jiang: both histories were examined by the Bureau of Guards (Chinese 476).
+- `cal.1968-07-01.china-leadership-3`: the Chinese (476) has her preside over a *Shajiabang* performance in the Great Hall, then tell Wang her teeth have ached for days. "Suspects a trap" is cut as comment, with the Zhou tag. The invented hour gives way to a night time range.
+- `cal.1968-07-01.china-leadership-4` is cut to Wang's order and Li's consent. New `cal.1968-07.china-leadership-28` takes the dentists' move into Diaoyutai: Directors Hong and Zhu of the 301 Hospital's oral department (Chinese 476).
+- `cal.1968-07.china-leadership-23` follows the tree's `-17`. A Check gives the Chinese name of the factory, the Beijing General Knitting Mill (478).
+- `cal.1968-07.china-leadership-24` (Ye Qun's call) follows `-21`. A follows op on the tree's `-20` takes out its link to `-21` and puts `-24` in its place (497).
+- `cal.1968-07.china-leadership-25` is split. It keeps Jiang's demand to Zhou and Zhou's answer, and follows `-22`. "Waffles" is cut. New `cal.1968-07.china-leadership-29` takes Zhou's call to Wang and Wang's advice (Chinese 479).
+- `cal.1968-07.china-leadership-26` is dropped with its claim. It repeats the tree's `-19`. Zhou's defense of Li goes into `-19` as add-words (498). A Check on `-19`: the Chinese (479) has Zhou see Mao that night and Mao agree then; the English has "some two weeks after".
+- `cal.1968-07.china-leadership-27` is rewritten to Li's visit to Wang about two weeks on, Wang's order to stay at the factory, and Li's stay. It is "July, after the 20th" and follows `-19`.
+
+**499–503**
+- The cite on `cal.1968-07-27.china-leadership` is dropped. The tree already cites 499–500 for Li's account.
+- `cal.1968-07-28.china-mao`: the time is Li's "about four", approximate; a Check gives the basis.
+- The mango entries are put in order with `follows`, one act each: Wang hands out the mangoes; the first ceremony; the rot and the boiling; the wax replica (new `cal.1968-08.china-class-ranks-4`); Li tells Mao, who laughs (new `cal.1968-08.china-mao`). The first carries the Check on the factory's name.
+- `cal.1968.china-class-ranks` is cut to the student leaders sent down. The millions who follow, and the peasants' reeducation, are a cite of 503 and 514 on the tree's `cal.1968-12-21.china-leadership-3`.
+- The 1967 cites at the end of the patch: `cal.1967-04-10.china-leadership-2` takes the parenthetical "(April 1967, no day; Kuai Dafu leading)" and add-words on the qipao and the Ping-Pong balls; `cal.1963-04-13.china-leadership-9` a shorter parenthetical; `cal.1963-04-12.china-leadership-3` the pinpoint 490, 511, not 510.
+
+**504–08**
+- `cal.1968-10.china-mao` is cut to Mao's recall of Li over the toothache. The lodging, the duty office taken by Mao Yuanxin and Li Na, and the staff's dispersal are one condition, `cal.1968-10.china-mao-2`. A Check: Li has Xie Jingyi made deputy director "soon", not by October.
+- `cal.1968.china-leadership-118` is split. New `cal.1968.china-leadership-125` takes Jiang's charge against Wu Xujun and the order to investigate her. `-119` follows it.
+- `cal.1968.china-mao-2`, `cal.1969.china-mao-8` and `cal.1969.china-leadership-82`: reworded from "Li describes" to the condition itself.
+- The cite on `cal.1968-10-31.china-leadership` carries `on:` the expulsion clause.
+- The cite on `cal.1969.china-leadership-9` is dropped: Li does not bear the refused drugs. Li 508 is cited instead on `cal.1969-10-17.china-leadership-2` (Kaifeng, October, no day) and `cal.1969-11-12.china-leadership` (the death, no day).
+- `cal.1969.china-zhou` takes `-zhou-2` and `-zhou-3` (ruling 114: one sitting, one entry of about 100 words). Both are dropped with their claims. Mao's order for a rally of ten thousand is left for a reader (below).
+
+**509–13**
+- `cal.1969.china-leadership-77` is split. It keeps the ulcer (duodenal: Chinese 492). New `cal.1969.china-leadership-87` takes Zhou's earlier assurance to Wang.
+- `cal.1969.china-mao-4`: Li's reading of Mao's remark is cut. The Chinese (492) names the nurse Liu.
+- `cal.1969.china-leadership-79` is split. It keeps Jiang and Kang winning Zhou. New `cal.1969.china-leadership-88` takes Zhou asking Wang to withdraw.
+- `cal.1969.china-leadership-80` is dropped with its claim and joined to `-78`: the Chinese (492) has one hospital talk, after Zhou's request. A Check says so.
+- A `follows` chain: `-87`, `-77`, `cal.1969.china-mao-3`, `-mao-4`; `-79`, `-88`, `-78`.
+- The Ninth Congress cites are moved to the days they name. Wang as alternate: `cal.1969-04-28.china-leadership`, with `on:`, add-words on Lin's backing and Jiang's objection, and a Check that the Chinese (492) has Huang Yongsheng speak for Wang. Lin named successor: `cal.1969-04-14.china-leadership`.
+- `cal.1969-10.china-leadership-10`: the cite is labeled for the operations post (Li's "War Department" is 作戰部). Its Check is cut to the timing.
+- `cal.1969.china-army`: a Check that the Chinese (492) has the speeches reach Mao through one of his women friends.
+- `cal.1969.china-leadership-83` (Lin calls Zhou a servant, "once") is struck with its claim. It has no date: a lead.
+- `cal.1969.china-leadership-84` is reworded as a condition.
+- `cal.1969.china-border-war-3` takes the evacuation from the borders from `-86`.
+- `cal.1969.china-leadership-85` is dropped with its claim. Its words go as add-words on the tree's `cal.1968.china-leadership-5` (513–14).
+- `cal.1969.china-leadership-86` is dropped with its claim. It repeats the tree's Dec. 21 entry; see 503 above.
+
+**514–19**
+- `cal.1969-08.china-leadership-8` is dropped with its claim. It repeats the tree's `cal.1969.china-border-war-2`, which takes a cite, add-words on the Peking tunnels, and a Check that Li has the residents mobilized in August.
+- `cal.1969.china-mao-5` and `-6`: `at: after 1969-03-02`; place unset; "no answer after a day" moved to `-6`; "Wang aghast" cut; `-6` follows `-5`.
+- The cites on `cal.1969-08.china` and `cal.1969-08-02.china` are cut to the channel. A Check gives Li's version of Nixon's message.
+- `cal.1969-08.china-mao` is split. New `cal.1969-08.china-mao-2` takes the remark on the bombs.
+- `cal.1969-12.china-mao` takes Mao showing Li the Warsaw cable: the Chinese (496) has it on the same occasion as the journals. Place unset on both December entries: Mao was in Wuhan. `-2` follows it.
+- `cal.1969-05.china-mao` repeated the departure, which the tree holds as `cal.1969-05-31.china-leadership-2`; that entry takes a cite of 517. The add is rewritten as the attendants on the trip, `at: after 1969-05-30`. `-mao-2` and `cal.1969-05.china-leadership-7` follow it. Li's reading of Mao's mood is cut from `-7`.
+- The cite on `cal.1969-10-14.china-leadership-3` is cut to "mid-October"; the one on `cal.1969-10-14.china-leadership` is dropped as a repeat.
+
+**519–22**
+- `cal.1969.china-may-sixteenth` is dropped with its claim and replaced by `cal.1969.china-leadership-89`: it is the Ministry of Public Health's own quarrel, not the May 16 thread. The Chinese (501) has the ministers' drivers cut the water and heat, and the other faction take the accounting office's keys.
+- `cal.1969.china-mao-7` follows the Chinese (501): Mao had Li tell Wang to move both Li's and Wu Xujun's files and quarters.
+- `cal.1969.china-leadership-81`: a Check that the Chinese (501) names the county, 肇遠縣.
+
+**526–30**
+- `cal.1970-11-06.china-mao`: two hours of searching and Political Commissar Zhang (Chinese 505). The place is unset: Ningan county has no key.
+- `cal.1970-11-06.china-mao-2` is cut to the arrival. New `cal.1970-11-06.china-mao-4` takes the banquet; `-3` follows it.
+- `cal.1970-11-07.china-mao-2` takes the Chinese (506): Ningan is the old Ningguta, and Mao recalls Gu Zhenguan's line.
+- `cal.1970-11-07.china-army-2` is rewritten as Wu Xujun's news to Li on Nov. 7: "President Li", the order issued, and the split with Lin Biao (Chinese 506). `cal.1970-11-07.china-army` is dropped with its claim and folded in.
+- `cal.1970-11-07.china-leadership-3` is replaced by `cal.1970-11.china-leadership-4`, "Nov., after the 7th", with a Check that it may fall later.
+
+## Passed over (second audit)
+
+Under R1 the span takes in 1970 for Jan. 1–19 and for November. These were struck and their claims released:
+
+- `cal.1970.china-mao` to `-5` and `cal.1970.china-leadership` (519–22): the staff meeting, the complaint, Mao's rebuke on the train, the choice of Heilongjiang, and the 305 Hospital plan. The Chinese (500, 502) has the meeting at Hangzhou in April 1970 and the rest before Li left on June 29. The nianpu has Mao at Hangzhou in April. R1.
+- `cal.1970.china-mao-6` (528): Mao will not again be head of state. The nianpu has his word on it on Mar. 7–8, 1970, at Wuchang. R1.
+- `cal.1970-11-07.china-leadership`, `-2`, `cal.1970-11-07.china-mao-3`, `-4`, `-5`, `-6` (530): Wang's suspension, the new heads of the Guards and the General Office, Wu Xujun's duties, the troupe dismissed, Zhang Yufeng's arrival, and Wang Hairong and Tang Wensheng's rise. The Chinese (507–08) puts them "in this period", after Lushan and before Li's return. R1.
+- `cal.1969.china-leadership-83` (509): "once", no date. A lead.
+- Mao's later remark that the troupe's women "are all unreliable" (530): no date. A lead.
+
+Question and default: does a condition that began before Nov. 1, 1970 and lasted into November (Wang's suspension, Zhang Yufeng's service, the two women's power) take an entry in November? Default taken: no; the act is dated to its start, outside the span. Where it applies: the six struck entries of p. 530 above. Overruled, they would come back as month-dated November entries "by the 7th".
+
+## What the merger must do
+
+- `patch-check` warns of possible duplicates for nearly every add in 1968–70, because Li's entries share months and threads. Within pp. 494–530, every warning that remains is a separate act; keep each with `./bib resolve ID --take keep`. Each real repeat found was turned into a cite or add-words on the calendar's entry.
+- Two follows ops change the tree's `cal.1968-07.china-leadership-20`: one removes `-21`, one adds `-24`. Apply both.
+- The ledger is in order: 180 adds, 180 claims.
+
+## What waits for a Sonnet reader (pp. 494–530)
+
+- 476 (Chinese): Wang tells Li that Jiang Qing is making trouble for him, spring 1968.
+- 509: Mao's order that the Group state at a rally of ten thousand that they do not oppose Zhou, and Jiang, Kang and Chen Boda's wish for a few dozen.
+- 508 (Chinese only): Wu Xujun told to expose Wang Dongxing; Wu Jianhua and Chi Qun tip Wang off. The month needs testing against R1.
+- 528: any of the "early 1970" talk that falls in Jan. 1–19, 1970.
+
+## Persons named with no name key (pp. 494–530)
+
+Wu Xujun 吴旭君; Zhang Yufeng 张玉凤; Lin Liguo 林立果; Zhang Zhengji; Sun Yi; Xie Jingyi; Wu Jieping; Bian Zhiqiang; Wang Liangen; Chi Qun; Wu Jianhua; Commander Zhong; Political Commissar Zhang; Dr. Niu; the nurse Liu (護士劉); Directors Hong 洪 and Zhu 朱 of the 301 Hospital; Lillian, Li's wife. This audit changed nothing in `sources/`.
+
+## R0
+
+The brief opened with R0. The task's words gave R1's span in 1970 as November only. R1 itself also takes in Jan. 1–19, 1970, and under R0 that narrower reading was set aside: each 1970 event was tested against the whole of R1. None of those struck falls in Jan. 1–19. The grounds used to strike are R1 alone, and the lack of a date for the two leads.

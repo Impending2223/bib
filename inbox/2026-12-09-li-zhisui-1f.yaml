@@ -1,5 +1,5 @@
 patch: 2026-12-09-li-zhisui-1f
-by: agent (Sonnet reader, part 1f)
+by: agent (Sonnet reader, part 1f; audited Dec. 9, 2026, Opus, notes/leftovers/li-zhisui-1f-audit.md)
 ops:
 - add:
     entry:
@@ -7,11 +7,21 @@ ops:
       when: '1961'
       date: '1961'
       thread: china-mao
-      c: A young bodyguard of Mao's fondles the behind of one of Mao's women friends, who has come to the guards' duty office to count out Mao's sleeping pills. She calls him a scoundrel 流氓, runs to Mao
-        and tells him; Mao has Wang Dongxing called.
-      n: '[[w.zhisui-private-life-of-chairman]], 359 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 344 (the woman a member of a cultural troupe 文工團團員; 當夜毛將汪東興叫來). Made public: 1994. The words:
-        "one night" (359); 半夜 ([[w.zhisui-mao-zedong-siren-yisheng]], 344). Names: Mao Zedong, Wang Dongxing. Check: the year and the day; neither edition dates it, and the Chinese edition, 344, tells it
-        just before the Jinjiang Hotel stay at Shanghai ([[cal.1961.china-mao-12]]); it stands in Li''s chapter on 1961, 356–64.'
+      c: A young bodyguard of Mao's, in the guards' duty office at night, fondles the behind of one of Mao's women friends, who has come for Mao's sleeping pills. She calls him a scoundrel 流氓 and leaves.
+      n: '[[w.zhisui-private-life-of-chairman]], 359 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 344 (the woman a member of a cultural troupe 文工團團員). The words: "one night" (359); 半夜 ([[w.zhisui-mao-zedong-siren-yisheng]], 344). Made public: 1994. Names: Mao Zedong. Check: the year and the day; neither edition dates it. The Chinese edition, 344, tells it just before the Jinjiang Hotel stay at Shanghai ([[cal.1961.china-mao-12]]), and both editions within Li''s account of 1961 (English 356–64).'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - ok:fields-time
+      - name:mao-zedong
+- add:
+    entry:
+      id: cal.1961.china-mao-35
+      when: '1961'
+      date: '1961'
+      thread: china-mao
+      c: The woman goes to Mao's bedroom and tells him. That night Mao sends for Wang Dongxing.
+      n: '[[w.zhisui-private-life-of-chairman]], 359 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 344 (她回到毛的臥室，向毛全部都說了，當夜毛將汪東興叫來). The words: "ran immediately to Mao" (359); 當夜 ([[w.zhisui-mao-zedong-siren-yisheng]], 344). Made public: 1994. The order: after [[cal.1961.china-mao-9]], [[w.zhisui-private-life-of-chairman]], 359 ("ran immediately"). See [[cal.1961.china-mao-9]]. Names: Mao Zedong, Wang Dongxing. Check: the year and the day; neither edition dates it.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -24,27 +34,34 @@ ops:
       when: '1961'
       date: '1961'
       thread: china-mao
-      c: Wang Dongxing, summoned, shouts at the guard, takes his pistol and stops his duty. Mao, who has ordered the guard jailed, agrees to Wang's proposal of a routine transfer out of Peking instead.
-      n: '[[w.zhisui-private-life-of-chairman]], 359; [[w.zhisui-mao-zedong-siren-yisheng]], 344 (衛士值班停止, the pistol taken; 調出北京). Made public: 1994. The order: after [[cal.1961.china-mao-9]], [[w.zhisui-private-life-of-chairman]],
-        359 (the guard waits while Mao and Wang confer). See [[cal.1961.china-mao-9]]. Names: Wang Dongxing, Mao Zedong. Check: the year and the day; neither edition dates it, and the Chinese edition, 344,
-        tells it just before the Jinjiang Hotel stay at Shanghai ([[cal.1961.china-mao-12]]); it stands in Li''s chapter on 1961, 356–64. The English has Mao order the pistol taken and the guard jailed
-        and Wang demur; the Chinese has Mao want him locked up and Wang urge a milder course.'
+      c: Wang Dongxing, at the guards' duty office, shouts at the guard, stops his duty and takes his pistol.
+      n: '[[w.zhisui-private-life-of-chairman]], 359 (Li''s account; not the duty stopped); [[w.zhisui-mao-zedong-siren-yisheng]], 344 (汪從毛臥室出來後，便衝進值班室; 停止了衛士的值班; 取走了衛士的手槍). Made public: 1994. The order: after [[cal.1961.china-mao-35]], [[w.zhisui-mao-zedong-siren-yisheng]], 344 (Wang comes from Mao''s bedroom). See [[cal.1961.china-mao-9]]. Names: Wang Dongxing. Check: the year and the day; neither edition dates it. Check: the order of this scene and Mao''s talk with Wang ([[cal.1961.china-mao-36]]); the English, 359, has Wang shout at the guard first, then confer with Mao, and take the gun after; the Chinese, 344, has Wang come out of Mao''s bedroom before he goes to the guard.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:wang-dongxing
+- add:
+    entry:
+      id: cal.1961.china-mao-36
+      when: '1961'
+      date: '1961'
+      thread: china-mao
+      c: Mao and Wang Dongxing confer on the guard. Mao wants him jailed; Wang proposes a milder course, a routine transfer out of Peking, and by the Chinese edition Mao agrees.
+      n: '[[w.zhisui-private-life-of-chairman]], 359 (Li''s account; not Mao''s assent); [[w.zhisui-mao-zedong-siren-yisheng]], 344 (毛原本想將衛士關起來; 將衛士作爲正常工作調動，調出北京; 毛同意了汪的意見). Made public: 1994. The order: after [[cal.1961.china-mao-35]], [[w.zhisui-private-life-of-chairman]], 359 (Mao summons Wang; they confer). See [[cal.1961.china-mao-9]]. Names: Mao Zedong, Wang Dongxing. Check: the year and the day; neither edition dates it. Check: the English, 359, has Mao order the guard''s pistol taken and the guard jailed, and Wang demur; the Chinese, 344, has Mao want him locked up, Wang fear a death if it is handled too harshly (怕出人命), and Mao agree to the transfer.'
       tags:
       - polity:prc
       - vis:only:prc
       - ok:fields-place
-      - name:wang-dongxing
       - name:mao-zedong
+      - name:wang-dongxing
 - add:
     entry:
       id: cal.1961.china-mao-29
       when: '1961'
       date: '1961'
       thread: china-mao
-      c: Two days later Wang Dongxing talks with the guard formally and transfers him out of Peking, by the English to work for the public security bureau of a coastal town.
-      n: '[[w.zhisui-private-life-of-chairman]], 359; [[w.zhisui-mao-zedong-siren-yisheng]], 344 (過了兩天...正式談話，將衛士調走). Made public: 1994. The order: after [[cal.1961.china-mao-28]], [[w.zhisui-mao-zedong-siren-yisheng]],
-        344 (two days later). See [[cal.1961.china-mao-9]]. Names: Wang Dongxing. Check: the year and the day; neither edition dates it, and the Chinese edition, 344, tells it just before the Jinjiang Hotel
-        stay at Shanghai ([[cal.1961.china-mao-12]]); it stands in Li''s chapter on 1961, 356–64.'
+      c: Two days later Wang Dongxing talks with the guard formally and transfers him out of Peking; by the English, to work for the public security bureau of a coastal town.
+      n: '[[w.zhisui-mao-zedong-siren-yisheng]], 344 (過了兩天，汪東興找衛士正式談話，將衛士調走; out of Peking, 調出北京); [[w.zhisui-private-life-of-chairman]], 359 (the coastal town''s public security bureau; not the two days or the talk). Made public: 1994. The order: after [[cal.1961.china-mao-36]], [[w.zhisui-mao-zedong-siren-yisheng]], 344 ("two days later", after Mao agrees). See [[cal.1961.china-mao-9]]. Names: Wang Dongxing. Check: the year and the day; neither edition dates it.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -60,10 +77,8 @@ ops:
       place: peking
       follows:
       - cal.1961.china-mao-16
-      c: Peking. When Jiang Qing is out of town, the Railway Corps woman 鐵道兵政治部文工團 often moves in with Mao, sleeping with him and serving his meals and tea, sponging him with hot cloths.
-      n: '[[w.zhisui-private-life-of-chairman]], 361 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 346 (白天晚上都住在一組; 端茶送飯, 完全由她侍候). Made public: 1994. The order: after [[cal.1961.china-mao-16]],
-        [[w.zhisui-private-life-of-chairman]], 361 (the first night, then "often"). See [[cal.1961.china-mao-16]]. Names: Mao Zedong, Jiang Qing. Check: the day and the year; Li gives no date and tells
-        it before the Wuxi visit of Dec. 1961 ([[cal.1961-12.china-leadership-19]]), after the first night ([[cal.1961.china-mao-16]]).'
+      c: Peking. When Jiang Qing is out of town, the Railway Corps woman often moves in with Mao in Group One's quarters, sleeping with him, serving his meals and tea, sponging him with hot cloths.
+      n: '[[w.zhisui-private-life-of-chairman]], 361 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 346 (白天晚上都住在一組; 端茶送飯，完全由她侍候). Made public: 1994. The order: after [[cal.1961.china-mao-16]], [[w.zhisui-private-life-of-chairman]], 361 (the first night, then "often"). See [[cal.1961.china-mao-16]]. Names: Mao Zedong, Jiang Qing. Check: the day and the year; Li gives no date and tells it before the Wuxi visit of Dec. 1961 ([[cal.1961-12.china-leadership-19]]), after the first night ([[cal.1961.china-mao-16]]).'
       tags:
       - polity:prc
       - vis:only:prc
@@ -79,15 +94,13 @@ ops:
       at: before 1961-12
       follows:
       - cal.1961.china-mao-30
-      c: Mao begins taking the Railway Corps woman with him on his trips. They stay together, and the local security forces and hotel attendants know it. At Shanghai, by the Chinese edition, he has her
-        sleep in his room at the Jinjiang Hotel 錦江飯店 south building.
-      n: '[[w.zhisui-private-life-of-chairman]], 361; [[w.zhisui-mao-zedong-siren-yisheng]], 346–47 (夜晚便要她睡在他的房裏; the Shanghai public security people and the guesthouse staff know). Made public: 1994. The
-        order: after [[cal.1961.china-mao-30]], [[w.zhisui-private-life-of-chairman]], 361 ("began taking her"). See [[cal.1961.china-mao-16]]. Names: Mao Zedong. Check: the day and the year; Li gives no
-        date and tells it before the Wuxi visit of Dec. 1961 ([[cal.1961-12.china-leadership-19]]), after the first night ([[cal.1961.china-mao-16]]).'
+      c: Mao begins taking the Railway Corps woman with him on his trips. They stay together, and the local security forces and hotel attendants know it. At Shanghai, by the Chinese edition, he has her sleep in his room at the Jinjiang Hotel 錦江飯店 south building.
+      n: '[[w.zhisui-private-life-of-chairman]], 361; [[w.zhisui-mao-zedong-siren-yisheng]], 346–47 (夜晚便要她睡在他的房裏; the Shanghai public security people, the city''s reception office and the hotel''s heads and staff know). Made public: 1994. The order: after [[cal.1961.china-mao-30]], [[w.zhisui-private-life-of-chairman]], 361 ("began taking her"). See [[cal.1961.china-mao-16]]. Names: Mao Zedong. Check: the day and the year; Li gives no date and tells it before the Wuxi visit of Dec. 1961 ([[cal.1961-12.china-leadership-19]]), after the first night ([[cal.1961.china-mao-16]]).'
       tags:
       - polity:prc
       - vis:only:prc
       - ok:fields-place
+      - ok:fields-time
       - name:mao-zedong
 - add:
     entry:
@@ -98,17 +111,12 @@ ops:
       at: before 1961-12
       follows:
       - cal.1961.china-mao-31
-      c: The Railway Corps woman tells Li Zhisui she is tired of living "half in the dark and half in the open." By the Chinese edition she meant to use the Shanghai trip to bring her "special relationship"
-        with Mao into the open.
-      n: '[[w.zhisui-private-life-of-chairman]], 361–62 (her words); [[w.zhisui-mao-zedong-siren-yisheng]], 347 (不明不暗的生活; 挑明). Made public: 1994. The order: after [[cal.1961.china-mao-31]], [[w.zhisui-private-life-of-chairman]],
-        361–62 (she is delighted that the two stay together). See [[cal.1961.china-mao-16]]. Names: Li Zhisui, Mao Zedong. Check: the day and the year; Li gives no date and tells it before the Wuxi visit
-        of Dec. 1961 ([[cal.1961-12.china-leadership-19]]), after the first night ([[cal.1961.china-mao-16]]).'
+      c: The Railway Corps woman asks Li Zhisui what kind of life it is, "half in the dark and half in the open."
+      n: '[[w.zhisui-private-life-of-chairman]], 362 (her words); [[w.zhisui-mao-zedong-siren-yisheng]], 347 (不明不暗的生活; by Li''s account she had meant to use the trip to bring her relation with Mao into the open, 挑明). Made public: 1994. The order: after [[cal.1961.china-mao-31]], [[w.zhisui-private-life-of-chairman]], 361–62 (the two stay together; she is delighted). See [[cal.1961.china-mao-16]]. Names: Li Zhisui. Check: the day and the year; Li gives no date and tells it before the Wuxi visit of Dec. 1961 ([[cal.1961-12.china-leadership-19]]), after the first night ([[cal.1961.china-mao-16]]).'
       tags:
       - polity:prc
       - vis:only:prc
-      - ok:fields-place
       - name:li-zhisui
-      - name:mao-zedong
 - add:
     entry:
       id: cal.1961.china-mao-33
@@ -116,27 +124,8 @@ ops:
       date: '1961'
       thread: china-mao
       at: before 1961-12
-      c: The Railway Corps woman introduces Mao to her sisters and other female relatives. By the English one is a member of an opera troupe, no longer young or pretty; by the Chinese edition she brings
-        her brother's wife 大嫂 to meet him once, an older woman and plain.
-      n: '[[w.zhisui-private-life-of-chairman]], 362 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 347 (內舉不避親; 大嫂). Made public: 1994. See [[cal.1961.china-mao-16]]. Names: Mao Zedong. Check:
-        the day and the year; Li gives no date and tells it before the Wuxi visit of Dec. 1961 ([[cal.1961-12.china-leadership-19]]), after the first night ([[cal.1961.china-mao-16]]).'
-      tags:
-      - polity:prc
-      - vis:only:prc
-      - name:mao-zedong
-- add:
-    entry:
-      id: cal.1961.china-mao-34
-      when: 1961, before Dec.
-      date: '1961'
-      thread: china-mao
-      at: before 1961-12
-      follows:
-      - cal.1961.china-mao-33
-      c: Mao has relations with the Railway Corps woman's sister, who is married to a military officer.
-      n: '[[w.zhisui-private-life-of-chairman]], 362 ("more successful"); [[w.zhisui-mao-zedong-siren-yisheng]], 347 (二姊 and 二姊夫). Made public: 1994. The order: after [[cal.1961.china-mao-33]], [[w.zhisui-private-life-of-chairman]],
-        362. See [[cal.1961.china-mao-16]]. Names: Mao Zedong. Check: the day and the year; Li gives no date and tells it before the Wuxi visit of Dec. 1961 ([[cal.1961-12.china-leadership-19]]), after
-        the first night ([[cal.1961.china-mao-16]]). The Chinese edition, 347, says she introduced her sisters 姐姐們 to Mao.'
+      c: The Railway Corps woman introduces Mao to other women, her sisters among them. By the English one is a member of an opera troupe; by the Chinese edition Mao has her bring her eldest sister-in-law 大嫂 to see him once.
+      n: '[[w.zhisui-private-life-of-chairman]], 362 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 347 (內舉不避親; 將姐姐們都介紹給毛; 毛曾讓她將大嫂帶來見過一次). Made public: 1994. See [[cal.1961.china-mao-16]]. Names: Mao Zedong. Check: the day and the year; Li gives no date and tells it before the Wuxi visit of Dec. 1961 ([[cal.1961-12.china-leadership-19]]), after the first night ([[cal.1961.china-mao-16]]). Check: the English, 362, does not say how the opera-troupe woman is related to her; the Chinese, 347, has the sister-in-law, and the second sister 二姊 only at Wuxi.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -148,9 +137,7 @@ ops:
       date: 1961-02
       thread: china-mao
       c: The woman confidential clerk 女機要員 on whose militia-uniform photograph Mao wrote his quatrain wants to publish it. Mao stops her.
-      n: '[[w.zhisui-mao-zedong-siren-yisheng]], 344 (她當時就想拿出去發表，被毛阻止了). Made public: 1994. The order: after [[cal.1961-02.china-leadership-7]], [[w.zhisui-mao-zedong-siren-yisheng]], 344 ("at that time").
-        See [[cal.1961-02.china-leadership-7]]. Names: Mao Zedong. Check: the day; the clerk is the woman of the Shanghai stay ([[cal.1961.china-mao-12]]), by the Chinese edition, 344; the English edition
-        does not tell it.'
+      n: '[[w.zhisui-mao-zedong-siren-yisheng]], 344 (她當時就想拿出去發表，被毛阻止了). Made public: 1994. The order: after [[cal.1961-02.china-leadership-7]], [[w.zhisui-mao-zedong-siren-yisheng]], 344 ("at that time"). See [[cal.1961-02.china-leadership-7]]. Names: Mao Zedong. Check: the day; the clerk is the woman who came on the Shanghai stay ([[cal.1961.china-mao-12]]), by the Chinese edition, 344; the English edition does not tell it.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -162,11 +149,8 @@ ops:
       date: '1962'
       thread: china-mao
       at: after 1962-09-29
-      c: Zhang Yufeng 張玉鳳 tells Mao that in 1944 her mother worked as a servant for a Japanese dentist; by the English edition, that she was born of a liaison between them. Mao, taking her to be half Japanese,
-        suspects her of being a Japanese spy. Her "father" is a railway worker in Mudanjiang county 牡丹江, Heilongjiang.
-      n: '[[w.zhisui-private-life-of-chairman]], 408 (Li''s account: he never learned the full story); [[w.zhisui-mao-zedong-siren-yisheng]], 394 (Li has it from Mao; 一九四四年...日本牙醫家裏做女傭). Made public: 1994.
-        See [[cal.1962-10.china-leadership-9]]. Names: Mao Zedong. Check: the year and the day; Li gives none, 408, and has Mao distrust her "at first" after the Changsha dance, which he places less than
-        a month after Sept. 29, 1962, 407.'
+      c: 'Zhang Yufeng 張玉鳳 tells Mao of her parentage: by the English edition, that she was born in 1944 of a liaison between her mother and a Japanese dentist her mother served; by the Chinese, that in 1944 her mother was a servant in a Japanese dentist''s household. Mao, taking her to be half Japanese, suspects her of being a Japanese spy. Her "father" is a railway worker of Mudanjiang 牡丹江, Heilongjiang.'
+      n: '[[w.zhisui-private-life-of-chairman]], 408 (Li''s account; Li never learned the full story); [[w.zhisui-mao-zedong-siren-yisheng]], 394 (Li has it from Mao, 毛告訴我; 一九四四年她母親在一個日本牙醫家裏做女傭; 牡丹江區). Made public: 1994. See [[cal.1962-10.china-leadership-9]]. Names: Mao Zedong. Check: the year and the day; neither edition dates the telling. Li has Mao distrust her "at first" (408; 一開始時, 394), after the Changsha dance, which he places less than a month after Sept. 29, 1962 (407).'
       tags:
       - polity:prc
       - vis:only:prc
@@ -180,8 +164,7 @@ ops:
       thread: china-mao
       at: after 1966-05-16
       c: Some of the young women Mao has cast aside use their past tie to him to rise in the Party and seize power.
-      n: '[[w.zhisui-private-life-of-chairman]], 363 ("when the Cultural Revolution began"); [[w.zhisui-mao-zedong-siren-yisheng]], 348 (文化大革命期間). Made public: 1994. See [[cal.1961.china-mao-16]]. Names:
-        Mao Zedong. Check: the day and the year; the English has it when the Cultural Revolution began, the Chinese during it; Li names none of the women.'
+      n: '[[w.zhisui-private-life-of-chairman]], 363 ("when the Cultural Revolution began"); [[w.zhisui-mao-zedong-siren-yisheng]], 348 (文化大革命期間，許多毛踢開的女人). Made public: 1994. See [[cal.1961.china-mao-16]]. Names: Mao Zedong. Check: the day and the year; the English has "some" of them, when the Cultural Revolution began, the Chinese many (許多), during it (期間); Li names none of the women.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -189,14 +172,12 @@ ops:
 - add:
     entry:
       id: cal.1960.china-mao-15
-      when: '1960'
+      when: 1960, by Dec.
       date: '1960'
       thread: china-mao
       at: before 1960-12
-      c: Since Li Zhisui's return to Group One at the end of 1959, people talk that Jiang Qing is too kind to him; Ye Zilong and Li Yinqiao add fuel. Mao grows suspicious.
-      n: '[[w.zhisui-private-life-of-chairman]], 347 (rumors "again," fueled by Ye and Li Yinqiao); [[w.zhisui-mao-zedong-siren-yisheng]], 332 (自一九五九年底...一直有人議論紛紛). Made public: 1994. See [[cal.1960-12.china-mao-5]].
-        Names: Li Zhisui, Jiang Qing, Ye Zilong, Li Yinqiao, Mao Zedong. Check: the days; the talk runs from the end of 1959, before the span, into Dec. 1960, when Mao answers Jiang Qing''s wish to have
-        Li at Guangzhou.'
+      c: From Li Zhisui's return to Group One at the end of 1959, talk runs in Group One that Jiang Qing is unusually kind to him; Ye Zilong and Li Yinqiao add to it.
+      n: '[[w.zhisui-private-life-of-chairman]], 347 (rumors "again," fueled by Ye and Li Yinqiao); [[w.zhisui-mao-zedong-siren-yisheng]], 332 (自一九五九年底我出院回一組工作以後，一直有人議論紛紛; 葉子龍和李銀橋也在中間加油添醋). Made public: 1994. Names: Li Zhisui, Jiang Qing, Ye Zilong, Li Yinqiao. Check: the days; the talk runs from the end of 1959, before the span, to mid-December 1960, when Mao answers Jiang Qing''s wish to have Li at Guangzhou ([[cal.1960-12.china-mao-5]]).'
       tags:
       - polity:prc
       - vis:only:prc
@@ -204,51 +185,37 @@ ops:
       - name:jiang-qing
       - name:ye-zilong
       - name:li-yinqiao
-      - name:mao-zedong
-- add:
-    entry:
-      id: cal.1960.china-mao-16
-      when: '1960'
-      date: '1960'
-      thread: china-mao
-      c: A bodyguard of Mao's refuses to massage his groin, saying it is a job for a woman, and leaves his service. Li Zhisui learns from this of Mao's nightly massage by the young male attendants.
-      n: '[[w.zhisui-private-life-of-chairman]], 358–59 (Li''s account: "just before he left"). Made public: 1994. Names: Li Zhisui, Mao Zedong. Check: the day; Li gives only "1960"; the Chinese edition,
-        343–44, does not carry the passage.'
-      tags:
-      - polity:prc
-      - vis:only:prc
-      - name:li-zhisui
-      - name:mao-zedong
-- add:
-    entry:
-      id: cal.1964.china-mao-7
-      when: '1964'
-      date: '1964'
-      thread: china-mao
-      c: On Mao's train Li Zhisui sees Mao, while a young guard prepares him for sleep, grab the guard, fondle him and try to pull him into bed.
-      n: '[[w.zhisui-private-life-of-chairman]], 359 (Li''s account: "Later, in 1964"). Made public: 1994. Names: Li Zhisui, Mao Zedong. Check: the day and the trip; Li gives only the year; the Chinese
-        edition, 343–44, does not carry the passage.'
-      tags:
-      - polity:prc
-      - vis:only:prc
-      - name:li-zhisui
-      - name:mao-zedong
+- follows:
+    id: cal.1961.china-mao-17
+    remove:
+    - cal.1961.china-mao-16
+    why: 'cal.1961.china-mao-30 and -31 (this patch) now come between: -17''s own words, the woman "who now travels with Mao", put it after -31 ([[w.zhisui-private-life-of-chairman]], 361–62).'
+- follows:
+    id: cal.1961.china-mao-17
+    add:
+    - cal.1961.china-mao-31
+    basis: '[[w.zhisui-private-life-of-chairman]], 361–62 (she travels with Mao; then Wang''s wish to lodge her apart)'
+- check:
+    id: cal.1960.china-leadership-122
+    text: 'Check: by Li Zhisui, [[w.zhisui-private-life-of-chairman]], 359, the guard says "This is a job for a woman" to Li, just before he leaves, not to Mao; the Chinese edition, [[w.zhisui-mao-zedong-siren-yisheng]], 343–44, does not tell it.'
+- check:
+    id: cal.1964.china-leadership-59
+    text: 'Check: the Chinese edition, [[w.zhisui-mao-zedong-siren-yisheng]], 343–44, does not tell it.'
 - cite:
     id: cal.1962-09.china-leadership-2
-    item: '[[w.zhisui-private-life-of-chairman]], 401 (the photograph of Mao, Jiang Qing and Hartini Sukarno in the People''s Daily the day after the meeting; the first published of Mao''s wife; not its
-      page)'
+    item: '[[w.zhisui-private-life-of-chairman]], 401 (the photograph of Mao, Jiang Qing and Hartini Sukarno, the first of Jiang Qing published; not the pages)'
 - cite:
     id: cal.1962-09.china-leadership-2
-    item: '[[w.zhisui-mao-zedong-siren-yisheng]], 387 (三十日《人民日報》刊出會見時的照片)'
+    item: '[[w.zhisui-mao-zedong-siren-yisheng]], 387 (the photograph of Mao, Jiang Qing and Hartini Sukarno; not the pages, nor that it is the first of Jiang Qing)'
 - add-words:
     id: cal.1962-09.china-leadership-2
     after: end
-    words: By Li Zhisui's account Mao shakes Hartini Sukarno's hand with Jiang Qing, in a Western-style suit, smiling between them; Deng Yingchao is in the background.
+    words: In the photograph, by Li Zhisui's account, Mao shakes Hartini Sukarno's hand, with Jiang Qing, in a Western-style suit, smiling between them, and Deng Yingchao in the background.
     item: '[[w.zhisui-private-life-of-chairman]], 401'
 - add-words:
     id: cal.1962-09.china-leadership-2
     after: end
-    words: By the Chinese edition Deng stands far behind Jiang Qing and Zhou Enlai half seen behind Mao.
+    words: By the Chinese edition Deng Yingchao 鄧穎超 stands far behind Jiang Qing, and Zhou Enlai 周恩來, half his face showing, far behind Mao.
     item: '[[w.zhisui-mao-zedong-siren-yisheng]], 387'
 - names:
     id: cal.1962-09.china-leadership-2
@@ -260,22 +227,21 @@ ops:
     - name:zhou-enlai
 - check:
     id: cal.1962-09.china-leadership-2
-    text: 'Check: Li Zhisui, [[w.zhisui-private-life-of-chairman]], 401 and [[w.zhisui-mao-zedong-siren-yisheng]], 387, put the photograph in the People''s Daily on Sept. 30, the day after Mao received
-      her; the English has Deng Yingchao in the background, the Chinese Deng far behind Jiang Qing and Zhou Enlai half seen behind Mao.'
+    text: 'Check: the day; Li Zhisui has the photograph printed the day after the meeting of Sept. 29, that is, on Sept. 30 ([[w.zhisui-private-life-of-chairman]], 401; [[w.zhisui-mao-zedong-siren-yisheng]], 387).'
 - variant:
     id: cal.1962-09.china-leadership-2
     field: date
     value: '1962-09-30'
     witness: w.zhisui-private-life-of-chairman
-    reads: the People's Daily, Sept. 30 ("the next day" after Sept. 29)
+    reads: the photograph "appeared in the People's Daily the next day," after the meeting of Sept. 29, 1962
     at: '401'
-- cite:
-    id: cal.1960-12-22.china-leadership-5
-    item: '[[w.zhisui-private-life-of-chairman]], 343 (Mao has just received a report from Xinyang county blaming counterrevolutionaries and feudal elements for the economic difficulties, before the dinner
-      of Dec. 26)'
-    'on': The report calls the matter a counterrevolutionary restoration and half a year of class revenge, and aims to finish the democratic revolution by the spring festival and the five winds by the end
-      of May.
+- variant:
+    id: cal.1962-09.china-leadership-2
+    field: date
+    value: '1962-09-30'
+    witness: w.zhisui-mao-zedong-siren-yisheng
+    reads: 三十日《人民日報》刊出會見時的照片 (the 30th, after the meeting of Sept. 29, 1962)
+    at: '387'
 - check:
     id: cal.1960-12-22.china-leadership-5
-    text: 'Check: Li Zhisui, [[w.zhisui-private-life-of-chairman]], 343, has Mao "just" receive a report from Xinyang county, not the prefectural committee, before the dinner of Dec. 26; whether it is this
-      report is not shown, and the Chinese edition, 327–28, does not mention it.'
+    text: 'Check: Li Zhisui, [[w.zhisui-private-life-of-chairman]], 343, has Mao "just" receive a report from Xinyang county blaming counterrevolutionaries and feudal elements, before the dinner of Dec. 26 ([[cal.1960-12-26.china-mao]]); the page does not show whether it is this report, and does not bear out this line''s words. The Chinese edition, 327–28, names no report.'
