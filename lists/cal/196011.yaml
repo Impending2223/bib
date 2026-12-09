@@ -22166,9 +22166,21 @@ entries:
     when: By Nov. 30
     date: '1960-11-30'
     thread: china-leadership
-    c: From September to the end of November, 26 provinces, cities and regions (not Xinjiang, Tibet) move 29.13 million people to the front line of farming 農業第一線. After 15 percent is cut for padding, the gain is about 25 million; the net gain to the communes, about 6 million.
-    n: '[[w.lin-yunhui-wutuobang-yundong]], 722. See [[cal.1960-11.china-economy-5]]. Check: the day; the book gives "to the end of November" and no source.'
+    c: From September to the end of November, 26 provinces, cities and regions (not Xinjiang, Tibet) move 29.13 million people to the front line of farming 農業第一線.{2} After 15 percent is cut for padding, the gain is about 25 million; the net gain to the communes, about 6 million.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 722. Check: Lin Yunhui, 713, gives the same 29.13 million as the new farm labor "by the spring of 1961", since the autumn of 1960: labor squeezed out of the villages themselves, and workers recruited from the villages and people who had drifted into the cities sent back; the entry, from 722, has it to the end of November. See [[cal.1960-11.china-economy-5]]. Check: the day; the book gives "to the end of November" and no source.'
+    src:
+      c: 43a6e16c
+      rows:
+        - 'w.lin-yunhui-wutuobang-yundong 722: 2, 3'
     tags: [polity:prc, vis:only:prc, ok:fields-time, ok:fields-place]
+    variants:
+      - unit: '2'
+        witness: w.lin-yunhui-wutuobang-yundong
+        reads: new farm labor of 29.13 million by the spring of 1961 (到1961年春), from the autumn of 1960
+        at: '713'
   - id: cal.1960-11.china-agriculture-2
     when: Nov.
     date: 1960-11

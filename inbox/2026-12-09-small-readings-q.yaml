@@ -1,6 +1,11 @@
 patch: 2026-12-09-small-readings-q
-by: 'reader q (small readings: Castro''s broadcast of Apr. 23, 1961; Roa at the U.N.; Six Crises, first printing)'
+by: 'reader q (small readings: Castro''s broadcast of Apr. 23, 1961; Roa at the U.N.; Six Crises, first printing); corrected and added to by the audit'
 ops:
+- place-key:
+    key: mesa-az
+    name: Mesa, Ariz.
+    zone: America/Phoenix
+    st: AZ
 - add:
     entry:
       id: cal.1961-04-17.cuba-bay-of-pigs-7
@@ -10,8 +15,9 @@ ops:
       time_zone: America/New_York
       place: nyc
       thread: cuba-bay-of-pigs
-      c: 'The U.N. First Committee, 11 a.m. Roa states that Cuba was invaded that morning by a mercenary force, organized, financed and armed by the United States, from Guatemala and Florida; he charges aggression and asks the U.N. for prompt measures. Cuba had hoped the new Administration would change course; it carried on the plans. Stevenson: the charges are false; U.S. armed forces will not intervene in Cuba. Zorin demands an end to the aggression and proposes that the Committee meet again at 3 p.m.; Stevenson supports it.'
-      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 57–61, paras. 1–31 (Monday, Apr. 17, 1961, "at 11 a.m."). The time is the meeting''s opening. See [[cal.1961-04-15.cuba-2]]. Names: Roa, Stevenson, Zorin.'
+      also: [united-nations]
+      c: 'The U.N. First Committee, 11 a.m. Roa: Cuba invaded that morning by a mercenary force organized, financed and armed by the United States, from Guatemala and Florida; Cuba had hoped the new Administration would change course, and it carried on the plans. He reads out recruiting addresses in New York and cites the American press, and asks the U.N. for prompt measures. Stevenson: the charges false; no attack launched from the United States; U.S. armed forces will not intervene. Castro has betrayed his pledges; Cuba''s ground forces the largest in Latin America, armed by the Soviet bloc; more than 600 executed without due process. Zorin demands an end to the aggression and proposes a meeting at 3 p.m.; Stevenson supports it, and it is so decided.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 57–61, paras. 1–32 (Monday, Apr. 17, 1961, "at 11 a.m."; "The meeting rose at 1.35 p.m."). The time is the meeting''s opening. See [[cal.1961-04-15.cuba-2]]. Names: Roa, Stevenson, Zorin.'
       tags:
       - name:roa-y-garcia-raul
       - name:stevenson-adlai-e
@@ -25,10 +31,11 @@ ops:
       time_zone: America/New_York
       place: nyc
       thread: cuba-bay-of-pigs
+      also: [united-nations]
       follows:
       - cal.1961-04-17.cuba-bay-of-pigs-7
-      c: 'The U.N. First Committee, evening. Roa reports word from the President of Cuba: U.S. Cutlass jets from a carrier off the Bay of Pigs took part that afternoon in an action near Cayo Guano, covering B-26s in distress, and regular U.S. forces from Guantánamo have invaded Oriente. The delegation reserves the right to go to the Security Council. Romania submits a draft resolution (A/C.1/L.274). Zorin asks Stevenson to comment on U.S. forces in the operations; Stevenson says none take part, and Roa denies it.'
-      n: 'U.N. doc. [A/C.1/SR.1152](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1152&l=en&t=pdf), 67, paras. 1–7 (Monday, Apr. 17, 1961, "at 8.30 p.m."). The time is the meeting''s opening. See [[cal.1961-04-17.cuba-bay-of-pigs-7]]. Names: Roa, Dorticós, Zorin, Stevenson. Check: the Romanian delegate, Brucan, has no name entry; the meeting of 3 p.m. (1151st) is not read.'
+      c: 'The U.N. First Committee, evening. Roa reports word from Dorticós: U.S. Cutlass jets, from a carrier cruising off the coast near the Bay of Pigs and used several times to rescue B-26s in distress, took part that afternoon in an action near Cayo Guano, in Cuban waters; regular U.S. forces from Guantánamo have invaded Oriente. Cuba reserves the right to go to the Security Council. Romania submits a draft resolution (A/C.1/L.274). Zorin asks Stevenson to comment on U.S. forces in the operations; Stevenson: none take part. Roa denies it: the United Press and the Associated Press report 400 to 500 recruited in Miami for another invasion force; Cuba invaded at two points, from Florida and Guatemala.'
+      n: 'U.N. doc. [A/C.1/SR.1152](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1152&l=en&t=pdf), 67, paras. 1–7 (Monday, Apr. 17, 1961, "at 8.30 p.m."). The time is the meeting''s opening. See [[cal.1961-04-17.cuba-bay-of-pigs-7]]. Names: Roa, Dorticós, Zorin, Stevenson. Check: the Romanian delegate, Brucan, has no name entry.'
       tags:
       - name:roa-y-garcia-raul
       - name:dorticos-torrado-osvaldo
@@ -40,8 +47,10 @@ ops:
       when: Apr. 22
       date: '1961-04-22'
       thread: cuba-bay-of-pigs
-      c: 'Cuba begins to release those the committees for the defense of the revolution arrested as a precaution during the invasion. Those with counterrevolutionary activity proven against them, or well known, stay held. Castro: the danger remains great, above all of direct aggression from the United States.'
-      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). See the entry of Apr. 23 on Castro''s broadcast (cal.1961-04-23.cuba-bay-of-pigs). Names: Castro. Check: the day; Castro says "since yesterday", on Apr. 23.'
+      follows:
+      - 'cal.1961-04-22.cuba-bay-of-pigs-3'
+      c: 'Cuba begins to release those arrested as a precaution during the invasion. Those with counterrevolutionary activity proven against them, or well known, stay held. By Castro''s account.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). Names: Castro. Check: the day; Castro says "since yesterday", on Apr. 23.'
       tags:
       - name:castro-fidel
 - add:
@@ -49,14 +58,15 @@ ops:
       id: cal.1961-04-23.cuba-bay-of-pigs-2
       when: By Apr. 23
       date: '1961-04-23'
+      place: mesa-az
       thread: cuba-bay-of-pigs
+      also: [goldwater]
       c: 'Goldwater, at Mesa, Ariz.: he had recommended direct intervention in Cuba if all else failed, Castro says.'
-      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). See the entry of Apr. 23 on Castro''s broadcast (cal.1961-04-23.cuba-bay-of-pigs). Names: Goldwater, Castro. Check: the day and the words; only Castro''s report is read.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). See [[cal.1961-04-23.cuba-bay-of-pigs]]. Names: Goldwater, Castro. Check: the day and the words; only Castro''s report is read.'
       tags:
       - name:goldwater-barry-m
       - name:castro-fidel
       - state:az
-      - ok:fields-place
 - add:
     entry:
       id: cal.1961-04-23.cuba-bay-of-pigs-3
@@ -64,7 +74,7 @@ ops:
       date: '1961-04-23'
       thread: cuba-bay-of-pigs
       c: 'Mansfield: the Cuban crisis is very grave, Castro says.'
-      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). See the entry of Apr. 23 on Castro''s broadcast (cal.1961-04-23.cuba-bay-of-pigs). Names: Mansfield, Castro. Check: the day, the place and the words; only Castro''s report is read.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). See [[cal.1961-04-23.cuba-bay-of-pigs]]. Names: Mansfield, Castro. Check: the day, the place and the words; only Castro''s report is read.'
       tags:
       - name:mansfield-mike
       - name:castro-fidel
@@ -74,8 +84,8 @@ ops:
       when: By Apr. 23
       date: '1961-04-23'
       thread: cuba-bay-of-pigs
-      c: 'A Vermont senator: Cuba is a permanent threat to the hemisphere, Castro says.'
-      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). See the entry of Apr. 23 on Castro''s broadcast (cal.1961-04-23.cuba-bay-of-pigs). Names: Castro. Check: the senator, whom the translation does not name; the day, the place and the words.'
+      c: 'A senator from Vermont: Cuba a permanent threat to the hemisphere, Castro says.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). See [[cal.1961-04-23.cuba-bay-of-pigs]]. Names: Castro. Check: the senator, whom the translation does not name; the day, the place and the words.'
       tags:
       - name:castro-fidel
 - add:
@@ -84,49 +94,529 @@ ops:
       when: Apr. 23
       date: '1961-04-23'
       thread: cuba-bay-of-pigs
-      c: 'Two captured members of the invasion force are questioned on Cuban television. The first says he trained two months in Guatemala under American instructors, then went to Nicaragua for a day. The second says he trained at the Helvetia ranch in Guatemala, saw the Guatemalan war minister at the Retalhuleu base in November, and that President Ydigoras visited the camp in December; he joined in Mexico. He says a U.S. destroyer, number 507, escorted the ships from the Cayman strait and Jamaica to near Playa Girón.'
-      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) (the questioning follows Castro''s speech in the text). See the entry of Apr. 23 on Castro''s broadcast (cal.1961-04-23.cuba-bay-of-pigs). Check: the day and the hour; the first prisoner''s name is printed "Anzon Bayon?", the second''s was not heard; the translation is partial.'
+      c: 'Two captured members of the invasion force questioned on Cuban television. The first: two months'' training in Guatemala under American instructors, then a day in Nicaragua. The second: trained at the Helvetia ranch in Guatemala; saw Guatemala''s Minister of War at the Retalhuleu base in November; Ydígoras visited the camp in December; joined in Mexico. Two destroyers, one numbered 507, American, escorted the ships from the strait between Grand Cayman and Jamaica to near Playa Girón.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) (the questioning follows Castro''s speech in the text). See [[cal.1961-04-23.cuba-bay-of-pigs]]. Names: Ydígoras. Check: the day and the hour; the first prisoner''s name is printed "Anzon Bayon?", the second''s was not heard; the translation is partial.'
       tags:
+      - name:ydigoras-fuentes-miguel
       - ok:fields-place
+- add:
+    entry:
+      id: 'cal.1961-04-15.cuba-bay-of-pigs-4'
+      when: Apr. 15–16
+      date: '1961-04-15'
+      thread: cuba-bay-of-pigs
+      time_range: ['1961-04-15T05:00Z', '1961-04-15T11:00Z']
+      time_band: predawn
+      time_zone: America/Havana
+      range_basis: record
+      c: 'Cuba''s alert. Before dawn, on word from Oriente of groups of ships off Baracoa, Cuban forces put on alert; the Baracoa battalion waits, and no landing comes. After the raids all forces alerted, every combat unit mobilized, the planes kept dispersed, the antiaircraft reinforced; Sunday the funerals held under guard of Cuban planes, and no attack. By Castro''s account.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) ("On 15 April ... we had not gone to bed"; "That was Saturday"; "On Sunday nothing happened"). The time is the first day''s. See [[cal.1961-04-15.cuba]]. Names: Castro.'
+      tags:
+      - name:castro-fidel
+- add:
+    entry:
+      id: 'cal.1961-04-23.cuba-bay-of-pigs-6'
+      when: By Apr. 23
+      date: '1961-04-23'
+      thread: cuba-bay-of-pigs
+      c: 'A Cuban craft detains an American ship flying no flag close to the Cuban coast; U.S. planes come over, and the ship is let go to avoid an incident. By Castro''s account.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). Names: Castro. Check: the day; Castro tells it among the events of Apr. 15.'
+      tags:
+      - name:castro-fidel
+- add:
+    entry:
+      id: 'cal.1961-04.cuba-bay-of-pigs-14'
+      when: Apr., before the 17th
+      date: 1961-04
+      at: before 1961-04-17
+      thread: cuba-bay-of-pigs
+      c: 'Cuba fills the Isle of Pines with battalions, cannon and tanks, against a landing to free the prisoners held there; forces placed at the likely landing points and the approaches to the mountains, against several landings. By Castro''s account.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). Names: Castro. Check: the days; Castro says only before the invasion.'
+      tags:
+      - name:castro-fidel
+- add:
+    entry:
+      id: 'cal.1961-04.cuba-bay-of-pigs-15'
+      when: Apr., before the 17th
+      date: 1961-04
+      at: before 1961-04-17
+      thread: cuba-bay-of-pigs
+      also: [press-and-broadcasting]
+      c: 'Many U.S. papers report that the exile force will be split for landings at several points, by Castro''s account.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) ("A few days before the aggression"). Names: Castro. Check: the papers and their days.'
+      tags:
+      - name:castro-fidel
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-10'
+      when: Apr. 17
+      date: '1961-04-17'
+      time: 1961-04-17T08:15Z
+      time_zone: America/Havana
+      thread: cuba-bay-of-pigs
+      c: 'Castro, at 3:15 a.m., is told of fighting at Playa Girón and Playa Larga; confirmed, then word of heavy fire from the two beaches, bazookas and cannon: a landing with heavy equipment. The microwave link and communications cut. By Castro''s account.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) ("On Monday morning at 3:15 I was informed"). See [[cal.1961-04-15.cuba]]. Names: Castro.'
+      tags:
+      - name:castro-fidel
+      - ok:fields-place
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-11'
+      when: Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      follows:
+      - 'cal.1961-04-17.cuba-bay-of-pigs-10'
+      time_range: ['1961-04-17T05:00Z', '1961-04-17T11:00Z']
+      time_band: predawn
+      time_zone: America/Havana
+      range_basis: record
+      c: 'Castro''s orders: all commands and the air force alerted, the planes dispersed; the new battalion at the Australia mill to Playa Larga, there before dawn; the Matanzas militia battalion forward; the air force off before dawn against the ships off Girón and Playa Larga. Seeing the paratroops, he orders two army columns, a tank company, antitank batteries and mortars forward, to move by night. The day by his count: two Cuban planes lost, five of the invaders'' downed, four ships sunk.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) ("before dawn"; "the first day our forces had to wait till night to advance"). The time is the first order''s. See [[cal.1961-04-15.cuba]]. Names: Castro. Check: the hours; ten minutes of the broadcast on the battle plans were lost to poor reception.'
+      tags:
+      - name:castro-fidel
+      - ok:fields-place
+- add:
+    entry:
+      id: 'cal.1961-04-22.cuba-bay-of-pigs-3'
+      when: By Apr. 22
+      date: '1961-04-22'
+      thread: cuba-bay-of-pigs
+      c: 'The committees for the defense of the revolution arrest, as a precaution, anyone who might help the counterrevolution; Castro: some injustice inevitable.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). Names: Castro. Check: the days; Castro places the arrests during the invasion.'
+      tags:
+      - name:castro-fidel
+- add:
+    entry:
+      id: 'cal.1961-04-23.cuba-bay-of-pigs-7'
+      when: By Apr. 23
+      date: '1961-04-23'
+      thread: cuba-bay-of-pigs
+      c: 'Exile leaders whose sons were among the invaders seek clemency for the prisoners, Castro says.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). See [[cal.1961-04-23.cuba-bay-of-pigs]]. Names: Castro. Check: who asks, and the day.'
+      tags:
+      - name:castro-fidel
+- add:
+    entry:
+      id: 'cal.1961-04-23.cuba'
+      when: By Apr. 23
+      date: '1961-04-23'
+      thread: cuba
+      c: 'Cuba''s livestock fair opens, Castro says.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). Names: Castro. Check: the day and the place.'
+      tags:
+      - name:castro-fidel
+- add:
+    entry:
+      id: 'cal.1961-04-23.cuba-2'
+      when: By Apr. 23
+      date: '1961-04-23'
+      thread: cuba
+      c: 'The literacy campaign goes on through the invasion; the Conrado Benítez literacy brigade about to set out, Castro says.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm). Names: Castro. Check: the day the brigade sets out.'
+      tags:
+      - name:castro-fidel
+- add:
+    entry:
+      id: 'cal.1960-11.cuba-bay-of-pigs-5'
+      when: Nov.
+      date: 1960-11
+      place: retalhuleu
+      thread: cuba-bay-of-pigs
+      also: [latin-america]
+      c: 'Guatemala''s Minister of War at the exile brigade''s base at Retalhuleu, by a captured invader''s account on Cuban television, Apr. 23, 1961.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) (the questioning that follows Castro''s speech). Check: the year, which the prisoner does not give, and the day; the minister is not named.'
+- add:
+    entry:
+      id: 'cal.1960-12.cuba-bay-of-pigs-6'
+      when: Dec.
+      date: 1960-12
+      thread: cuba-bay-of-pigs
+      also: [latin-america]
+      c: 'Ydígoras visits the exile brigade''s camp in Guatemala, by a captured invader''s account on Cuban television, Apr. 23, 1961.'
+      n: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) (the questioning that follows Castro''s speech). Names: Ydígoras. Check: the year, which the prisoner does not give, and the day.'
+      tags:
+      - name:ydigoras-fuentes-miguel
+- add:
+    entry:
+      id: 'cal.1961-04-14.cuba-bay-of-pigs-3'
+      when: Apr. 14
+      date: '1961-04-14'
+      place: jacksonville
+      thread: cuba-bay-of-pigs
+      c: 'The chief of Cuba''s air force and his brother land a Cubana Airlines cargo plane at Jacksonville, Fla., and ask political asylum; a hearing before immigration officials in Miami to follow. By Stevenson''s account at the U.N., Apr. 15.'
+      n: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 55, para. 6. Names: Stevenson. Check: the two men''s names, which the record does not give.'
+      tags:
+      - name:stevenson-adlai-e
+- add:
+    entry:
+      id: 'cal.1961-04-15.cuba-bay-of-pigs-5'
+      when: Apr. 15
+      date: '1961-04-15'
+      place: nyc
+      thread: cuba-bay-of-pigs
+      c: 'The exile organization in New York announces it was in contact with the fliers who bombed Cuba and knew their plan from the start; the exiles'' spokesmen announce more bombing of Cuban cities that night. By Roa''s account at the U.N.'
+      n: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 55, para. 4 (again "at 10 p.m. that night"). Names: Roa. Check: the organization and the spokesmen, whom Roa does not name; whether one statement or two.'
+      tags:
+      - name:roa-y-garcia-raul
+      - ok:fields-time
+- add:
+    entry:
+      id: 'cal.1961-04-15.cuba-bay-of-pigs-6'
+      when: Apr. 15
+      date: '1961-04-15'
+      place: havana
+      thread: cuba-bay-of-pigs
+      c: 'Cuba''s Revolutionary Government, in its statement of the day: B-26s struck Havana, San Antonio de los Baños and Santiago de Cuba at once; the antiaircraft fired, one attacker fled in flames, and the air force gave chase. The diplomatic corps in Havana told and shown fragments of the bombs and rockets. By Roa''s account at the U.N.; seven killed and many wounded, he adds.'
+      n: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 55, paras. 2–3. See [[cal.1961-04-15.cuba]]. Names: Roa. Check: the statement''s own text.'
+      tags:
+      - name:roa-y-garcia-raul
+- add:
+    entry:
+      id: 'cal.1960-10-18.united-nations'
+      when: Oct. 18
+      date: '1960-10-18'
+      thread: united-nations
+      also: [cuba]
+      c: 'Cuba, by letter to the President of the General Assembly, asks that its complaint of U.S. plans of aggression and acts of intervention go on the Assembly''s agenda (A/4543). By Roa''s account, Apr. 17, 1961.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 57, para. 2. Names: Roa. Check: the letter''s signer; read only in Roa''s account.'
+      tags:
+      - name:roa-y-garcia-raul
+- add:
+    entry:
+      id: 'cal.1961-02-06.cuba-bay-of-pigs'
+      when: Feb. 6
+      date: '1961-02-06'
+      thread: cuba-bay-of-pigs
+      c: 'Military supplies dropped near Santa Lucía, Cuba, equipment of the U.S. armed services, Roa charges at the U.N., Apr. 17.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 58, para. 7. Names: Roa. Check: the place, the drop and its makers; only Roa''s charge is read.'
+      tags:
+      - name:roa-y-garcia-raul
+- add:
+    entry:
+      id: 'cal.1961-02-13.cuba-bay-of-pigs'
+      when: Feb. 13
+      date: '1961-02-13'
+      thread: cuba-bay-of-pigs
+      c: 'Military supplies dropped near Naranjo, Cuba, equipment of the U.S. armed services, Roa charges at the U.N., Apr. 17.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 58, para. 7. See [[cal.1961-02-06.cuba-bay-of-pigs]]. Names: Roa. Check: the place, the drop and its makers; only Roa''s charge is read.'
+      tags:
+      - name:roa-y-garcia-raul
+- add:
+    entry:
+      id: 'cal.1961-02-23.cuba'
+      when: Feb. 23
+      date: '1961-02-23'
+      thread: cuba
+      also: [united-nations, latin-america]
+      c: 'Roa''s letter to the Latin American foreign ministers (A/4701): the bellicose U.S. policy against Cuba''s patient one, by his account at the U.N., Apr. 17; the United States opposed to the legitimate aspirations of the peoples of Latin America, Africa and Asia, by Stevenson''s the same day.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 57, para. 4 (Roa); 61, para. 25 (Stevenson: "his letter of 23 February 1961"). Names: Roa, Stevenson. Check: the letter''s own text.'
+      tags:
+      - name:roa-y-garcia-raul
+      - name:stevenson-adlai-e
+- add:
+    entry:
+      id: 'cal.1961-04-06.united-nations'
+      when: Apr. 6
+      date: '1961-04-06'
+      place: nyc
+      thread: united-nations
+      also: [cuba-bay-of-pigs]
+      c: 'The U.S. delegation distributes at the U.N. the pamphlet *Cuba* (A/4725). By Roa''s account, Apr. 17.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 57, para. 4. See [[cal.1961-04-03.cuba]]. Names: Roa.'
+      tags:
+      - name:roa-y-garcia-raul
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-12'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      c: 'The Cuban Navy intercepts the ship *Western Union* in Cuban waters. By Roa''s account, she carried 180,000 gallons of high-octane gasoline for a plan to capture Cuban torpedo boats, while said to be repairing a cable; the plan foiled, the plotters taken.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 59, para. 13. Names: Roa. Check: the day; Roa gives none.'
+      tags:
+      - name:roa-y-garcia-raul
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-8'
+      when: By Apr. 17
+      date: '1961-04-17'
+      place: havana
+      thread: cuba
+      follows:
+      - 'cal.1961-04-17.cuba-bay-of-pigs-12'
+      c: 'Cuba protests the *Western Union* incident to the Swiss Embassy, keeper of U.S. interests, and tells it of forty-eight violations of Cuban territory between Feb. 15 and Mar. 15. By Roa''s account.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 59, para. 13. Names: Roa. Check: the day; Roa gives none.'
+      tags:
+      - name:roa-y-garcia-raul
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-13'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      c: 'Since January some fifty flights from Florida over Cuba, dropping literature, weapons and radios, by Roa''s count. Of three he tells: one plane shot down by Cuban aircraft; one landed at Kingston, Jamaica, its fuselage damaged, its crew back to the United States; one from Key West forced down at Havana, its American crew held.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 59, paras. 11–12. Names: Roa. Check: the days; Roa gives none.'
+      tags:
+      - name:roa-y-garcia-raul
+      - ok:fields-place
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-14'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      also: [press-and-broadcasting]
+      c: 'The *Miami Herald* and the *New York Times* report, by Roa''s account: exile recruits in New York and Florida issued Army uniforms without insignia; small craft leave Florida for Cuba with explosives and come back under the authorities'' protection.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 58, para. 9. Names: Roa. Check: the papers'' days and pages.'
+      tags:
+      - name:roa-y-garcia-raul
+      - ok:fields-place
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-15'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      also: [press-and-broadcasting]
+      c: 'The *New York Times* reports, by Roa''s account: subversion inside Cuba to be timed with guerrillas from Guatemala; training in Guatemala since May 1960; the base''s 4,500-foot strip, its transports and bombers of U.S. make; transports with American crews delivering arms in the Escambray; two large camps in Guatemala and a base in Louisiana near New Orleans, with naval, air and paratroop units.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 58, para. 9; 59, para. 14. Names: Roa. Check: whether one report or several, and their days and pages.'
+      tags:
+      - name:roa-y-garcia-raul
+      - ok:fields-place
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-16'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      also: [press-and-broadcasting]
+      c: 'I. F. Stone''s newsletter, by Roa''s account: the CIA shields the exiles training in Florida; FBI officials complain they cannot enforce the neutrality laws; the CIA has directed the plot since November or December 1959, enlarged the force in 1960 and formed the Democratic Revolutionary Front.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 58–59, para. 10. Names: Stone, Roa. Check: the issue and its day.'
+      tags:
+      - name:stone-i-f
+      - name:roa-y-garcia-raul
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-17'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      also: [press-and-broadcasting]
+      c: 'The American press reports, by Roa''s account: an 8,000-foot strip built in Guatemala with U.S. funds; exiles trained on Second World War jet bombers against Havana''s refineries; the field at Retalhuleu run by the CIA; camps in Florida, flights from them to Retalhuleu; the exiles'' disputes, and U.S. orders to form a government in exile.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 59, para. 14. Names: Roa. Check: the papers and their days.'
+      tags:
+      - name:roa-y-garcia-raul
+      - ok:fields-place
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-18'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      also: [press-and-broadcasting]
+      c: 'CBS reports, by Roa''s account: where the exile bases are; the men moving by sea and air to Guatemala and elsewhere in the Caribbean; Cuban doctors and nurses in Miami mobilized for hospital ships; PT boats carrying men to Central American ports; a first wave of 4,000 to 5,000, with landing craft under air and naval cover.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 59, para. 14. Names: Roa. Check: the broadcasts and their days.'
+      tags:
+      - name:roa-y-garcia-raul
+      - ok:fields-place
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-19'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      also: [press-and-broadcasting]
+      c: 'The *Saturday Evening Post*, by Roa''s account: fishing boats carry arms and saboteurs from Florida to Cuba; aircraft from "hidden" Florida airports drop arms, munitions, medicines and food to the Escambray; the problem for State and the CIA, a coalition not hostile to U.S. interests that Cubans would accept.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 59, para. 14. Names: Roa. Check: the issue and its day.'
+      tags:
+      - name:roa-y-garcia-raul
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-20'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      c: 'Rolando Masferrer charged with violating the neutrality laws, preparing an invasion of Cuba from Miami; a reporter asks the judge why Miró Cardona is not charged, and gets no answer. By I. F. Stone''s account, as Roa gives it.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 58, para. 10. Names: Miró Cardona, Stone, Roa. Check: the day and the court; Masferrer has no name entry under that name (the tree tags a "masferrer-rodolfo" on [[cal.1961-04-06.cuba-bay-of-pigs]]).'
+      tags:
+      - name:miro-cardona-jose
+      - name:stone-i-f
+      - name:roa-y-garcia-raul
+      - ok:fields-place
+- add:
+    entry:
+      id: 'cal.1961-04-17.latin-america'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: latin-america
+      also: [cuba-bay-of-pigs]
+      c: 'The Presidents of Brazil, Ecuador and Mexico declare their support for the Cuban revolution and their resolve to oppose any intervention in Cuba''s affairs, by Roa''s account.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 60, para. 19. Castro, Apr. 23, names Mexico, Quadros and Colombia as firm against intervention (Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm)). Names: Roa. Check: the statements and their days.'
+      tags:
+      - name:roa-y-garcia-raul
+      - name:quadros-janio
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-21'
+      when: Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      c: 'Rusk: the United States had no part in the invasion of that morning, but the American people are with the exiles. By Roa''s account at the U.N.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 60, para. 16. Names: Rusk, Roa. Check: the statement''s words, place and hour.'
+      tags:
+      - name:rusk-dean
+      - name:roa-y-garcia-raul
+      - ok:fields-time
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-22'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      c: 'A State Department official: the aircraft landed at Miami and Key West, if they belong to Castro''s air force, will be returned. By Roa''s account.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 60, para. 17. See [[cal.1961-04-15.cuba]]. Names: Roa. Check: the official and the day.'
+      tags:
+      - name:roa-y-garcia-raul
+      - ok:fields-place
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-23'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      c: 'Castro asks the United States to bring before the U.N. the pilots and aircraft said to have left Cuban territory. By Roa''s account.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 60, para. 17. See [[cal.1961-04-15.cuba]]. Names: Castro, Roa. Check: the day, and whether in Castro''s speech of Apr. 16 ([[cal.1961-04-16.cuba-6]]).'
+      tags:
+      - name:castro-fidel
+      - name:roa-y-garcia-raul
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-24'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      c: 'Roa charges at the U.N.: saboteurs slipping into Cuba from the Florida Keys; a yacht fitted as a hospital ship off the Keys, U.S. officials helping; Miami police arresting sympathizers of the revolution on vagrancy charges; port and immigration officials told to pass the shipments of explosives.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 59, para. 14. Names: Roa. Check: the days; Roa gives none, nor his sources.'
+      tags:
+      - name:roa-y-garcia-raul
+      - ok:fields-place
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-25'
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      c: 'The head of the Cuban Revolutionary Council installed in his office with great pomp, high officials of the U.S. Government and the Pentagon helping. By Roa''s account.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 59, para. 15. See [[cal.1961-03-20.cuba]]. Names: Roa. Check: the day and the place; Roa names no one.'
+      tags:
+      - name:roa-y-garcia-raul
+- add:
+    entry:
+      id: 'cal.1961-04-17.cuba-bay-of-pigs-26'
+      when: Apr. 17
+      date: '1961-04-17'
+      thread: cuba-bay-of-pigs
+      also: [press-and-broadcasting]
+      c: 'The United Press and the Associated Press report 400 to 500 persons, some forty of them pilots and technicians, recruited in Miami to go to Cuba with another invasion force. By Roa''s account at the U.N.'
+      n: 'U.N. doc. [A/C.1/SR.1152](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1152&l=en&t=pdf), 67, para. 7 ("had just reported"). Names: Roa. Check: the dispatches.'
+      tags:
+      - name:roa-y-garcia-raul
+      - ok:fields-place
+- add:
+    entry:
+      id: 'cal.1960-08-30.cuba'
+      when: Aug. 30
+      date: '1960-08-30'
+      thread: cuba
+      c: 'Castro: "What happened in Cuba will some day happen also in America," as Stevenson quotes him at the U.N., Apr. 17, 1961.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 60, para. 23. Names: Castro, Stevenson. Check: the occasion, the place and the Spanish words.'
+      tags:
+      - name:castro-fidel
+      - name:stevenson-adlai-e
+- add:
+    entry:
+      id: 'cal.1960-09-01.cuba-3'
+      when: Sept. 1
+      date: '1960-09-01'
+      thread: cuba
+      c: 'Roa: the Cuban revolution will "act as a springboard for all the popular forces in Latin America," as Stevenson quotes him at the U.N., Apr. 17, 1961.'
+      n: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 60, para. 23 ("two days later", after Castro''s words of Aug. 30). Names: Roa, Stevenson. Check: the day and the place; Stevenson gives the speaker as "the present Cuban representative in the First Committee".'
+      tags:
+      - name:roa-y-garcia-raul
+      - name:stevenson-adlai-e
+- edit:
+    id: cal.1961-04-15.cuba-2
+    base: 2c4499a3
+    set:
+      time: 1961-04-15T20:00Z
+      n: '[FRUS 1961–63, X, doc. 104](https://history.state.gov/historicaldocuments/frus1961-63v10/d104); U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 55 (Saturday, Apr. 15, 1961, "at 3 p.m."; read to Stevenson''s reply, para. 7). [[w.jones-bay-of-pigs]], 80–82; [[w.rusk-as-i-saw-it-1990]], 215 (the report of the defections, passed to Stevenson by Rusk, by Rusk''s account); [[w.sorensen-kennedy]], 300 (Stevenson''s denials); [[w.salinger-with-kennedy]], 147 (Stevenson to the UN: "these pilots and certain other crew members have apparently defected from Castro''s tyranny"; not the committee, Roa, Zorin or the press conference cited); [[w.schlesinger-journals]], 111 (Saturday afternoon: Stevenson''s speech in the United Nations, the pilots "not defectors"; the hour). After the dawn strikes: [[w.jones-bay-of-pigs]], 80–82. The time is the meeting''s opening. See [[cal.1961-04-15.cuba]]. Names: Roa, Zorin, Stevenson.'
+    unset: [time_range, time_band, range_basis]
+- primary:
+    id: cal.1961-04-15.cuba-2
+    text: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 55'
+    'on': time
+- add-words:
+    id: cal.1961-04-15.cuba-2
+    after: 'The UN''s Political Committee, called early.'
+    words: 'Roa reads Cuba''s statement of the day on the raids: seven killed, many wounded; the attack the prelude to an invasion organized by the Pentagon and the CIA.'
+    text: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 55'
 - add-words:
     id: cal.1961-04-23.cuba-bay-of-pigs
     after: end
-    words: 'He puts his dead at 87, his wounded at 250, the prisoners at some 450, and the invaders'' planes downed at 10. He says forces were alerted on Apr. 15 and that on Monday, 3:15 a.m., he was told of fighting at Playa Girón and Playa Larga.'
-    text: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm).'
-- add-words:
-    id: cal.1961-04-23.cuba-bay-of-pigs
-    after: end
-    words: 'He says Kennedy, awaited to see if he would do something different, followed Eisenhower''s policy and was more aggressive; Kennedy should fire Dulles. He announces a decoration, "Hero of the Revolution," and a pension law for the kin of the fallen, to pass when the cabinet meets; he proposes Apr. 17 as Cuban Revolutionary Air Force day.'
-    text: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm).'
+    words: 'His count: 87 dead, perhaps 100; 250 wounded; some 450 prisoners; 10 planes downed. Kennedy, awaited to see if he would do something different, followed Eisenhower''s policy and was more aggressive; he should fire Allen Dulles. To come: a decoration, "Hero of the Revolution," and a pension law for the families of the fallen, when the cabinet meets; a monument in the Zapata swamp; Apr. 17 as air force day. The forces stay mobilized.'
+    text: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm)'
 - names:
     id: cal.1961-04-23.cuba-bay-of-pigs
     add: [Kennedy, Eisenhower, Dulles]
     tags: [name:kennedy-john-f, name:eisenhower-dwight-d, name:dulles-allen-w]
+- edit:
+    id: cal.1961-04-23.cuba-bay-of-pigs
+    base: 5716781a
+    set:
+      time: 1961-04-23T18:30Z
+      time_zone: America/Havana
 - check:
     id: cal.1961-04-23.cuba-bay-of-pigs
-    text: 'Check: the words of the end of December and the beginning of January, which Pfeiffer quotes at III, 198, are not in the FBIS translation of Castro''s speech of Apr. 23, 1961 (read whole; it is partial, with "Editor''s Note" gaps and a poor-reception stretch); the same translation has the speech at a rally, with applause, and Pfeiffer says television; the hour is given only as 1830 GMT.'
+    text: 'Check: the words of the end of December and the beginning of January, which Pfeiffer quotes at III, 198, are not in the FBIS translation of the speech (read whole; it is partial, with editor''s gaps and a stretch of poor reception); the translation has applause, as at a rally, where Pfeiffer says television; the time set is the translation''s heading, 1830 GMT.'
 - check:
     id: cal.1961.cuba-bay-of-pigs-2
-    text: 'Check: the FBIS translation of Castro''s speech of Apr. 23, 1961 does not hold these words as Pfeiffer prints them (the "mobilized" clause and the guilt for another''s mistake are not there), but it has the thought: "We awaited his inauguration to see if he would do something different," and that Kennedy began "as of old"; the passage is likely Castro''s broadcast of Apr. 23 in another translation. the entry cal.1961-04-23.cuba-bay-of-pigs holds that broadcast; the merger may combine this into it. Roa told the First Committee on Apr. 17 that Cuba had hoped the new Administration would change course ([[cal.1961-04-17.cuba-bay-of-pigs-7]]); LANIC''s database, which would give the other broadcasts of Apr. 17–30, could not be reached.'
-- cite:
-    id: cal.1961.cuba-bay-of-pigs-2
-    item: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) (the thought only, in other words: Cuba waited for the inauguration to see if Kennedy would do something different)'
-    'on': Cuba, mobilized, waited for Kennedy's inauguration, thinking he would do something different
+    text: 'Check: the FBIS translation of Castro''s speech of Apr. 23, 1961 ([[cal.1961-04-23.cuba-bay-of-pigs]]) lacks these words as Pfeiffer prints them (the "mobilized" clause, the guilt for another''s mistake) but has the thought: "We awaited his inauguration to see if he would do something different" (Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm)); the translation is partial. Roa said as much at the U.N. on Apr. 17 ([[cal.1961-04-17.cuba-bay-of-pigs-7]]).'
 - check:
     id: cal.1961.cuba-bay-of-pigs
-    text: 'Check: the day; the charge is not in the records of the First Committee of Apr. 15–21, 1961 (A/C.1/SR.1149–1161, searched for Nixon, Cabell, the Vice-President and the Marines; the 1151st meeting and the 1162nd were not read whole), so the speech may be elsewhere; Roa''s statement of Apr. 17 is [[cal.1961-04-17.cuba-bay-of-pigs-7]].'
+    text: 'Check: the day; the charge was not found by a search of the First Committee''s records of Apr. 15–21, 1961 (A/C.1/SR.1149–1161, for Nixon, Cabell, the Vice-President and the Marines), of which only the 1149th, 1150th and 1152nd meetings have been read; Roa''s statement of Apr. 17 is [[cal.1961-04-17.cuba-bay-of-pigs-7]].'
 - primary:
     id: cal.1961-04-15.cuba
-    text: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) (Castro''s account of the raid: bombs at Ciudad Libertad, San Antonio and Santiago; at San Antonio one transport and one fighter destroyed, at Santiago one fighter and civilian planes; forces alerted)'
+    text: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) (by Castro''s account, the three fields struck: Ciudad Libertad, San Antonio, Santiago; not the number of planes, which he gives as six)'
     'on': 'At dawn eight B-26s of the exile force, from Puerto Cabezas, Nicaragua, strike three airfields: Campo Libertad, San Antonio de los Baños, Santiago.'
-- primary:
-    id: cal.1961-04-15.cuba-2
-    text: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 55 (the meeting of Saturday, Apr. 15, 1961, "at 3 p.m."; read to Stevenson''s reply, par. 7)'
-    'on': time
-- primary:
+- check:
+    id: cal.1961-04-15.cuba
+    text: 'Check: Castro, Apr. 23, gives six attacking planes and, destroyed, one transport and one fighter at San Antonio, one fighter and several civilian planes at Santiago (Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm)).'
+- check:
     id: cal.1961-04-17.cuba
-    text: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) (Castro''s account: informed at 3:15 a.m. of fighting at Playa Girón and Playa Larga, with heavy equipment; the Cuban side''s times)'
-    'on': Brigade 2506 lands at the Bay of Pigs from 1 a.m., Red Beach and Blue Beach;
+    text: 'Check: Castro, Apr. 23, counts four ships sunk on the first day, five of the invaders'' planes downed and two of his own lost (Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm)).'
+- check:
+    id: cal.1961-04-18.cuba-10
+    text: 'Check: Castro, Apr. 23, tells of an early-morning tank attack on the Playa Larga position, the beach taken and a brigade tank surrendering, and of jets, which he calls American Sabres, striking his column from Playa Larga toward Girón in the afternoon and at dusk on the 18th, with many casualties; the invaders, he says, had B-26s, not jets (Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm)).'
+- check:
+    id: cal.1961-04-19.cuba
+    text: 'Check: Castro, Apr. 23: at dawn on the 19th a plane attacking the Australia mill downed, then two more; ten of the invaders'' planes downed in all, none seen after the 19th (Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm)).'
+- primary:
+    id: cal.1961-04-19.cuba-2
+    text: 'Castro, "We must defend our country," Havana Domestic Service in Spanish, Apr. 23, 1961, 1830 GMT (FBIS translation), [Castro Internet Archive](https://www.marxists.org/history/cuba/archive/castro/1961/04/23.htm) (the last positions taken on the 19th, under heavy mortar and antitank fire, by Castro''s account)'
+    'on': 'The beachhead falls.'
+- check:
+    id: cal.1961-04-15.cuba-bay-of-pigs-3
+    text: 'Check: Roa, at the U.N. on Apr. 17, has the Press Secretary saying it was not known whether the aircraft landed at Miami and Key West would be returned (U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 60, para. 17).'
+- primary:
+    id: cal.1961-01-10.cuba
+    text: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 57, para. 3 (Roa, Apr. 17: the *Times* of Jan. 10 reported the United States helping train an anti-Castro force at a secret base in Guatemala; not the author, the headline or the page)'
+- primary:
+    id: cal.1960-12-31.united-nations
+    text: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 57, para. 2 (Roa, Apr. 17: on Dec. 31, 1960, Cuba complained to the Security Council that U.S. aggression was imminent; not the letter''s words)'
+- primary:
+    id: cal.1960-07-11.cuba-4
+    text: 'U.N. doc. [A/C.1/SR.1150](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1150&l=en&t=pdf), 57, para. 2 (Roa, Apr. 17: the complaint to the Security Council of July 11, 1960; not its terms)'
 - check:
     id: cal.1960-10-20.cuba-bay-of-pigs
-    text: 'Check: the first printing of Six Crises, 1962: a second copy on the Drive (title page 1962, Doubleday; copyright page "Copyright © 1962", no printing line) has pp. 353–54 as the reissue does, offset 22, and on 354 the note that the White House issued its statement "after the publication of the first edition", Mar. 20, 1962; so it is a later printing of 1962, not the first, and the first printing''s own 353–54 are not seen.'
+    text: 'Check: the first printing''s pp. 353–54 are not yet seen; a printing of 1962 whose note on 354 says the White House statement of Mar. 20, 1962 came "after the publication of the first edition" has the same pages, and is a later printing, not the first.'
