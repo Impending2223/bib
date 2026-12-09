@@ -66,7 +66,7 @@ People rows needed: Zhang Kaifan, Qin Chuan, Liao Bokang, Yu Keshu, Liu Xiao. Ca
 
 Pages read: printed 637–783 whole, footnotes included, and the chronology at 796–98 (PDF page = printed + 15). Second pass over the pages of run v4-1961. Every dated event was set against the calendar by date, by name and by thread, not by keyword sample.
 
-Entered (33 new entries, ids claimed in the ledger): Dec. 31, 1960 dinner at the Beijing Hotel (638 n.25); Zhang Wentian's four notes of Aug. 2, 10–11, 15–17 and 17–29 (779–81); the Beijing Evening News exchange of Mar. 9 (Hou Wailu as Chang Tan; 769–70), Wu Han's Aug. preface and Liao Mosha's Aug. 31 article (770–71); *Li Huiniang* in summer (770–71); Deng Tuo's mid-Oct. farewell (776); the literary and art symposium and the film conference: June 1, June 8, Xia Yan's and Zhou Yang's talks, June 16 (Zhou Enlai and Huang Zongying), June 23, June 28 (two), July 2, Aug. 1 (748–52); Ma Yinchu and Yang Mushui, two entries (710–11); the Panchen Lama's tour from Oct. (758); Nie Rongzhen at Hangzhou in Apr. (743); Zhou Yang's visits to professors in spring (760); the State Economic Commission symposium May 3–6 (737); the Xi'an meetings closing in Jan. (757); Xinhua's May 15 report on the "immortals' meetings" (757); Hu Yaobang at Haicheng (731); the June commerce symposium (732); Deng Zihui in Minxi in Apr. (649) and his Oct. 6 report to Mao (697); Chen Yun's advance team at Xiaozheng June 19 (682); the three groups leaving Peking Jan. 21 (653); the Rural Work Department's regulations Jan. 23 (664).
+Entered (36 new entries, ids claimed in the ledger): Dec. 31, 1960 dinner at the Beijing Hotel (638 n.25); Zhang Wentian's four notes of Aug. 2, 10–11, 15–17 and 17–29 (779–81); the Beijing Evening News exchange of Mar. 9 (Hou Wailu as Chang Tan; 769–70), Wu Han's Aug. preface and Liao Mosha's Aug. 31 article (770–71); *Li Huiniang* in summer (770–71); Deng Tuo's mid-Oct. farewell (776); the literary and art symposium and the film conference: June 1, June 8, Xia Yan's and Zhou Yang's talks, June 16 (Zhou Enlai and Huang Zongying), June 23, June 28 (two), July 2, Aug. 1 (748–52); Ma Yinchu and Yang Mushui, two entries (710–11); the Panchen Lama's tour from Oct. (758); Nie Rongzhen at Hangzhou in Apr. (743); Zhou Yang's and Zhou Enlai's visits to professors in spring (760); the Xuanchuan dongtai item of Nov. (765); the Dec. pardon of 68 war criminals (758); the State Economic Commission symposium May 3–6 (737); the Xi'an meetings closing in Jan. (757); Xinhua's May 15 report on the "immortals' meetings" (757); Hu Yaobang at Haicheng (731); the June commerce symposium (732); Deng Zihui in Minxi in Apr. (649) and his Oct. 6 report to Mao (697); Chen Yun's advance team at Xiaozheng June 19 (682); the three groups leaving Peking Jan. 21 (653); the Rural Work Department's regulations Jan. 23 (664).
 
 Cited: about 135 cite ops on entries already in the calendar, with printed-page pinpoints; the 1960 events from the chronology (796) and the 1960 meetings with the democratic parties (756) are among them.
 
@@ -88,10 +88,7 @@ Pages left: none of 637–783.
 
 ## Leads (R50)
 
-760 | spring 1961 | Zhou Enlai's visits to Zhu Guangqian and Qian Zhongshu: the book gives no day; look in Zhou nianpu.
-765 | Nov. 1961 | an item in the Xuanchuan dongtai on intellectuals of the Central-South: not yet found in the calendar, no day given; read where the book cites it.
-758 | Nov. 1960, Dec. 1961 | special pardons of war criminals: the days are not given in the book.
-Zhu Guangqian and the Xuanchuan dongtai item are not entered for want of a day or a text to read, not as passed over.
+None open: every undated item of the book is entered with a loose date and a "Check:" for the day.
 
 ## Uncarded works (author, title, characters, publisher, year, from the book's notes)
 

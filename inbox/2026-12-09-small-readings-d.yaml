@@ -1,5 +1,5 @@
 patch: 2026-12-09-small-readings-d
-by: small-readings reader D (Sonnet), Dec. 9, 2026
+by: small-readings reader D (Sonnet), Dec. 9, 2026; audited (Opus), Dec. 9, 2026
 ops:
 - edit:
     id: cal.1960-03-15.europe-and-the-alliance-federal-republic-3
@@ -18,9 +18,9 @@ ops:
       src:
         c: 9317cd82
         rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d94: all'
-        - 'w.watson-into-the-missile-age 370–71: 1, 3, 5, 9, 10'
-        - 'via x.1960-04-01.memorandum-of-discussion-439th-nsc: 1, 3, 5, 9, 10'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d94: 1, 2, 3, 4, 5, 6, 7, 8, 10'
+        - 'w.watson-into-the-missile-age 370–71: 1, 5, 9, 10'
+        - 'via x.1960-04-01.memorandum-of-discussion-439th-nsc: 1, 3, 5, 10'
 - edit:
     id: cal.1960-04-06.defense
     base: f7fd4115
@@ -93,6 +93,7 @@ ops:
         c: c6d58139
         rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d143: place'
+      n: '[FRUS 1958–60, VII, pt. 1, doc. 321](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d321) (editorial note: the third meeting of the Ministerial Committee on Joint Defense at Montebello, Quebec, July 12–13; Anderson, Gates and Merchant lead the U.S. delegation, Green and Pearkes the Canadian; three regular sessions and one secret); [FRUS 1958–60, II, doc. 143](https://history.state.gov/historicaldocuments/frus1958-60v02/d143) n.2 (the meeting held at Montebello, Quebec, July 12–13); [FRUS 1958–60, VI, doc. 558](https://history.state.gov/historicaldocuments/frus1958-60v06/d558) (Anderson''s report to the NSC, July 15, "a meeting of ministers and ambassadors"); [FRUS 1958–60, VI, doc. 557](https://history.state.gov/historicaldocuments/frus1958-60v06/d557) (Herter and Anderson by telephone, July 14, 10:50 a.m.: the Canadians "rather shocked" at how far things had deteriorated in Cuba; n.2 gives the meeting as at Ottawa). See [[cal.1960-07-09.cuba]]. The editorial note of doc. 321 settles the place, Montebello. Names: Anderson, Gates, Merchant, Green, Pearkes. Check: the place of the Cuba talk within the meeting; the day of it.'
 - src:
     id: cal.1960-07-12.canada
     row: https://history.state.gov/historicaldocuments/frus1958-60v07p1/d321
@@ -115,6 +116,13 @@ ops:
         - 'w.zedong-mao-zedong-nianpu V, May 1, 1962: 1, 2'
         - 'w.mao-zedong-zhuan V, ch. 69 n.46: 2'
         - 'via w.mao-zedong-zhuan V, ch.69 n.46: 2'
+      n: '[[w.zedong-mao-zedong-nianpu]], V, May 1, 1962; [[w.mao-zedong-zhuan]], V, ch. 69 n.46 (May 1: Mao finishes the report''s first part and writes his comment, "closer to the facts", as a base for the small Central meeting of early May; he leaves Peking south the next day, May 2, to return July 6). The words: 晨 (V, May 1, 1962). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 69). To check: Mao Zedong 毛泽东, comment on Zhou Enlai''s letter (manuscript 手稿), May 1, 1962: the report "closer to the facts", a base for the small meeting of early May (cited by [[w.mao-zedong-zhuan]], V, ch. 69 n.46). The Standing Committee''s meeting that afternoon, 5 p.m. by Zhu De''s chronology, is an entry of its own. Names: Mao Zedong, Zhou Enlai.'
+      time_range:
+      - 1962-04-30T21:00Z
+      - 1962-05-01T00:00Z
+      time_band: early morning
+      time_zone: Asia/Shanghai
+      range_basis: record
 - edit:
     id: cal.1962-02-23.china-leadership-5
     base: 85cd6136
@@ -131,13 +139,18 @@ ops:
 - add-words:
     id: cal.1968-02-12.vietnam-tet-2
     after: Clifford asks what has changed in the enemy's strategy.
-    words: 'By Longley: Rusk, "Westmoreland wants to take advantage of an opportunity to exploit the situation"; Clifford asks why the cable has "a much greater sense of urgency"; Wheeler, the general had been conservative before; Johnson: "Today he comes in with an urgent request for them."'
-    item: '[[w.longley-lbjs-1968]], 64 (the meeting of Monday, Feb. 12; Longley''s note 30 gives it as FRUS 1964–68, VI, doc. 70)'
+    words: 'Rusk: Westmoreland wants "to take advantage of an opportunity to exploit the situation"; Clifford: why the cables "much greater sense of urgency"; Wheeler: the general conservative in his requests before; Johnson: "Today he comes in with an urgent request for them."'
+    item: '[[w.longley-lbjs-1968]], 64'
+    text: '[FRUS 1964–68, VI, doc. 70](https://history.state.gov/historicaldocuments/frus1964-68v06/d70)'
 - add-words:
     id: cal.1968-02-13.vietnam-205000-2
     after: Johnson's questions on extending tours and calling reserves.
-    words: 'The Joint Chiefs press Johnson to extend bombing targets in Hanoi and Haiphong harbor; McNamara: the military value is small, the risk and the chances of civilian casualties very high; Johnson tables it.'
-    item: '[[w.longley-lbjs-1968]], 64 n.30 (citing FRUS 1964–68, VI, doc. 74)'
+    words: 'Johnson asks about targets in the Hanoi area. McNamara: 13 authorized, not hit; Rusk ready to hit almost anything; Wheeler: the Joint Chiefs again propose limiting the circle around Hanoi to three miles and around Haiphong to a mile and a half, opening the rest to route reconnaissance; McNamara: the military value small, the risk and the chance of civilian casualties very high. Rusk: consider it later.'
+    item: '[[w.longley-lbjs-1968]], 64 n.30 (the Joint Chiefs'' targets and McNamara''s reply)'
+    text: '[FRUS 1964–68, VI, doc. 74](https://history.state.gov/historicaldocuments/frus1964-68v06/d74)'
+- check:
+    id: cal.1968-02-13.vietnam-205000-2
+    text: 'Check: [[w.longley-lbjs-1968]], 64 n.30, has Johnson table the targets; doc. 74 has Rusk: "We can consider this at a later time."'
 - add:
     entry:
       id: cal.1968-02-12.vietnam-tet-3
@@ -148,7 +161,7 @@ ops:
       place: washington
       thread: vietnam-tet
       c: 'Lincoln Memorial. Johnson at the ceremony for Lincoln''s 159th birthday, 12:40 p.m., sponsored by the Military Order of the Loyal Legion, District of Columbia Commandery. Americans asked to help Lincoln''s ideas flourish far off are sometimes forced to back their beliefs "with steel"; "we must stick it out." Lincoln heard the charge that the war was long and wrong, saw 600,000 die, dissent, riot and rebellion, heavy taxes, inflation, hunger and poverty: "Sad, but steady, so will we." Lincoln held a national election in the midst of the war and did not confuse responsible dissent with disloyalty.'
-      n: '"Remarks at a Ceremony Commemorating the 159th Birthday of Abraham Lincoln," [1968–69 Pub. Papers 218](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=296) (Feb. 12, 1968). [[w.longley-lbjs-1968]], 64 (the sentence "Sad but steady"; Longley dates the speech Monday, Feb. 12, citing the Papers in n.29). The time: 12:40 p.m. (the Papers'' note, 219). See [[cal.1968-02-12.vietnam-tet]]. Names: Johnson.'
+      n: 'Remarks at a Ceremony Commemorating the 159th Birthday of Abraham Lincoln, [1968–69 Pub. Papers 218](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=296) (Feb. 12, 1968). [[w.longley-lbjs-1968]], 64 (the day; "Sad but steady"). The time: 12:40 p.m. (the Papers'' note, 219). See [[cal.1968-02-12.vietnam-tet]]. Names: Johnson.'
       tags:
       - name:johnson-lyndon-b
 - edit:
@@ -162,7 +175,7 @@ ops:
     base: c8a66e2e
     kind: reword
     set:
-      c: 'Prime Minister Dahanayake 达哈纳亚克 dismisses the five Cabinet ministers left from the Sri Lanka Freedom Party, those of commerce and trade (*Sennanayake* 森纳那亚克), industries and fisheries (*Munaxinha* 穆纳辛哈), posts, radio and information (*Malikaer* 马里卡尔), works (*Abeiweikeleima* 阿贝维克雷马) and local government and housing (*Meidiwake* 梅迪瓦克), and names five new ministers: *Lu Yi Jiayadilaka* 鲁·伊·加雅蒂拉卡 (transport and power, and works), *Jiate Mudaliya Kaliyapo* 加特·穆达利亚·卡里亚珀 (culture and social services, posts, radio and information), *Laqike Falide* 拉齐克·法里德 (commerce and trade), *Jie De Weilasekela* 杰·德·韦拉塞克拉 (industries and fisheries) and *Layade Jiayasangdela* 拉亚德·贾亚桑德腊 (local government and housing).'
+      c: 'Prime Minister Dahanayake 达哈纳亚克 dismisses the five Cabinet ministers left from the Sri Lanka Freedom Party, those of commerce and trade (*Sennanayake* 森纳那亚克), industries and fisheries (*Munaxinha* 穆纳辛哈), posts, radio and information (*Malika''er* 马里卡尔), works (*Abeiweikeleima* 阿贝维克雷马) and local government and housing (*Meidiwake* 梅迪瓦克), and names five new ministers: *Lu Yi Jiayadilaka* 鲁·伊·加雅蒂拉卡 (transport and power, and works), *Jiate Mudaliya Kaliyapo* 加特·穆达利亚·卡里亚珀 (culture and social services, posts, radio and information), *Laqike Falide* 拉齐克·法里德 (commerce and trade), *Jie De Weilasaikela* 杰·德·韦拉塞克拉 (industries and fisheries) and *Layade Jiayasangdela* 拉亚德·贾亚桑德腊 (local government and housing).'
 - edit:
     id: cal.1960-01-06.soviet-union-9
     base: b7f3e74e
@@ -172,9 +185,9 @@ ops:
 - edit:
     id: cal.1960-01-07.jewish-diaspora
     base: dae16e09
-    kind: reword
+    kind: expand
     set:
-      c: Paris. The Movement against Racism and Anti-Semitic Violence and for Peace holds a large meeting at the 现代饭店 (the "Modern Hotel"). Its secretary general *Balan* 巴兰 says French opinion firmly opposes anti-Semitism; a Socialist municipal councillor, a Communist councillor, the secretary general of the federation of Jewish societies and a League of the Rights of Man delegate speak, calling for punishment of the fascists.
+      c: Paris. The Movement against Racism and Anti-Semitic Violence and for Peace holds a large meeting at the 现代饭店 (the "Modern Hotel"). Its secretary general *Balan* 巴兰 says French opinion firmly opposes anti-Semitism; the Socialist municipal councillor *Juli'ai'er* 居里埃尔, the Communist councillor *Bodu'an* 博杜安, *Gelang* 格朗, secretary general of the federation of Jewish societies, and *Nuwo* 努沃 of the League of the Rights of Man speak, calling for punishment of the fascists.
 - edit:
     id: cal.1960-01-07.laos-6
     base: b5faa834
@@ -186,7 +199,7 @@ ops:
     base: da62c340
     kind: reword
     set:
-      c: Peking 北京, morning. Two German Democratic Republic writers, Dr. *Manfulite Haikeer* 曼弗里特·海克尔 and *Ailixi Kele* 艾里希·柯勒, who came under the 1959 plan of the China–GDR cultural agreement, leave by air for home.
+      c: Peking 北京, morning. Two German Democratic Republic writers, Dr. *Manfulite Haike'er* 曼弗里特·海克尔 and *Ailixi Kele* 艾里希·柯勒, who came under the 1959 plan of the China–GDR cultural agreement, leave by air for home.
 - edit:
     id: cal.1960-01-07.space
     base: '35498791'
