@@ -1272,7 +1272,12 @@ The owner, Dec. 6, 2026: "Could we have a "read" flag on the entries, keyed to t
 The design (`notes/proposals/read-flags.md`) says the read marks reach the site only after a preview to the owner. The code is in the branch, and other work goes to the site meanwhile.
 - Default taken: the pages take the read marks' script and style only when the build runs with `BIB_READMARKS=1` (`tools/bib/readmarks.py`, `inject`). The site's build does not set it, so the site shows nothing new. The hidden version attributes and the marks file are still built; they change nothing on screen. On the owner's approval the switch is removed and the marks go to the site with the next PR.
 
-## 146. A "follows" between two entries of one month (Dec. 9, 2026; a default)
+## 146. The read marks approved: alternative A, the permalink box (Dec. 8, 2026)
+
+The owner, of the preview (`notes/proposals/read-flags-preview.md`): "Go with A, with the permalink read marks."
+- Ruled: the read marks go to the site as previewed, with no counts in the contents' grid of years and months (the grid of days keeps its counts), and the permalink box full (■) while an entry is unread, empty (□) once read. Ruling 145's switch is removed; the defaults of ruling 144 stand as previewed.
+
+## 147. A "follows" between two entries of one month (Dec. 9, 2026; a default)
 
 The owner, Dec. 3, 2026, of `cal.1960-04.china-leadership-6` (Wu Lengxi, the Standing Committee at Mao's house): "should take a 'Follows:' right? Perhaps an intercalary-day follows?"
 - Default taken: yes. Two entries dated to the same month and given the same place in it (`at: before 1960-04-01`) stand on one day of the calendar, and the build already orders them by `follows:` there. Wu Lengxi says the Standing Committee met "later" than the Secretariat, so `cal.1960-04.china-leadership-6` follows `cal.1960-04.china-leadership-5`.
@@ -1280,7 +1285,7 @@ The owner, Dec. 3, 2026, of `cal.1960-04.china-leadership-6` (Wu Lengxi, the Sta
 - Where it applies: every entry dated to a month or a year, with an `at:`, whose order against another of the same place the record gives.
 - To overrule: such entries take no `follows:`, and the patch is dropped.
 
-## 147. What a source says about the record goes in the note, not the line (Dec. 9, 2026; a default; amends 124)
+## 148. What a source says about the record goes in the note, not the line (Dec. 9, 2026; a default; amends 124)
 
 The owner, Dec. 3, 2026: "'; FRUS has not found it' should be in the citation block, not the text of this entry" (`cal.1960-04-01.congo-5`); then the same fault elsewhere.
 - Default taken: a source's statement about its own record goes in the note, in the parenthesis after that source's cite. This covers "not found", "not printed", "not declassified", "withheld", "the heading only", "the record gives no more", "the subject only", and a name withheld or illegible in the print. The line keeps the event: "A further matter of the meeting." for an item printed as a heading only; "a source" for a source whose name is withheld.
@@ -1289,7 +1294,7 @@ The owner, Dec. 3, 2026: "'; FRUS has not found it' should be in the citation bl
 - Where it applies: every calendar entry. The patch is `inbox/2026-12-08-requests-10.yaml` (251 entries).
 - To overrule: the words go back into the line.
 
-## 148. A semicolon between two cites of one run (Dec. 9, 2026; a default)
+## 149. A semicolon between two cites of one run (Dec. 9, 2026; a default)
 
 The owner, Dec. 3, 2026: a semicolon, not a period, between the first two items of `cal.1960-04-01.europe-and-the-alliance-4`'s note; then find the house form and every other case.
 - The guides set no form. The notes mostly use a semicolon between two cards (31,951 times against 1,231 periods) and are split between the two forms between two linked records (1,006 semicolons, 981 periods).
@@ -1297,14 +1302,14 @@ The owner, Dec. 3, 2026: a semicolon, not a period, between the first two items 
 - Where it applies: every note where a linked record, with its pinpoint and its parenthesis, is followed by a period and another linked record. The patch is `inbox/2026-12-08-requests-11.yaml` (715 entries); the patches for items 10, 14 and 33 make the same change in the entries they edit (25 more).
 - To overrule: the periods go back.
 
-## 149. Bob Moses and Robert Moses (Dec. 9, 2026; a default)
+## 150. Bob Moses and Robert Moses (Dec. 9, 2026; a default)
 
 The owner, Dec. 3, 2026: "Can we figure out how to disambiguate Bob Moses and Robert Moses?"
 - They are already two people: two name entries (`kjc.who.moses-robert-p`, `kjc.who.moses-robert`), two tags (`name:moses-robert-p` on 65 entries, `name:moses-robert` on 6, each checked), and a row in `sources/people-apart.yaml` that keeps the rules from joining them.
 - Default taken: the Names pages need no new form. Bob Moses's role line now opens with "Bob Moses" and gives his COFO posts, from the calendar's own entries. One line that named him had no tag (`cal.1964-07-16.mississippi-4`); it now has one.
 - To overrule: a form that marks two people of one name on the Names pages, to be designed.
 
-## 150. The NSC's meeting numbers and item numbers in its items (Dec. 9, 2026; a default)
+## 151. The NSC's meeting numbers and item numbers in its items (Dec. 9, 2026; a default)
 
 The owner, Dec. 3, 2026: drop "Item 1", "Item 2" from the NSC meeting heads and their items, and the repeated "The NSC, 439th meeting," from the items, "every meeting, by rule".
 - Default taken: an item of a meeting (an entry with `part_of:` the meeting) opens with its subject or speaker: "Minuteman. Gray briefs." The head keeps the meeting's number and drops its item numbers. An entry that stands alone ("NSC, 456th meeting, on Laos.", with no head) keeps its number.
@@ -1312,7 +1317,7 @@ The owner, Dec. 3, 2026: drop "Item 1", "Item 2" from the NSC meeting heads and 
 - These edits change no fact, but `patch-check` counts a number that leaves the line as a changed fact. Where it did, the edit is marked `kind: expand` (the line rewritten from the record its note cites first).
 - Where it applies: the NSC's meetings, 1960 (44 entries in `inbox/2026-12-08-requests-14.yaml`, and the items that item 10's patch also edits).
 
-## 151. A new African state's tag (Dec. 9, 2026; a default)
+## 152. A new African state's tag (Dec. 9, 2026; a default)
 
 The owner, Dec. 3, 2026: "There's no Mali tag on this entry?" (`cal.1960-04-02.africa`); add Mali, and Senegal while the Federation stood if the record bears it; then every entry on a new African state that lacks its tag.
 - Default taken: an entry takes a state's `polity:` tag when its line names the state, or its people ("Ghanaian"), on or after the day of its independence, or before it when the line speaks of independence. An entry whose thread already gives the state is left alone. "New Guinea", "West Guinea", "Portuguese Guinea" and "Equatorial Guinea" are not Guinea; "Congo (Brazzaville)" is not the Congo; "Soudan" and "the Sudanese Republic" are Mali.
@@ -1320,12 +1325,7 @@ The owner, Dec. 3, 2026: "There's no Mali tag on this entry?" (`cal.1960-04-02.a
 - Not done: Madagascar, Dahomey, Upper Volta, Rwanda, Malawi, Gambia, Botswana, Lesotho, Mauritius, Swaziland and Equatorial Guinea have no polity in `sources/polities.yaml`, so no tag can be given them yet.
 - Where it applies: `inbox/2026-12-08-requests-17.yaml` (921 entries, 1,168 tags).
 
-## 152. The thread of the Secretariat and Politburo meetings of Apr. 2–4, 1960 (Dec. 9, 2026; a default)
+## 153. The thread of the Secretariat and Politburo meetings of Apr. 2–4, 1960 (Dec. 9, 2026; a default)
 
 The owner, Dec. 3, 2026, of `cal.1960-04-02.china-leadership-2`, filed under "Zhou Enlai": "Do we not have a better thread for this?"
 - Default taken: Finance and economy (`china-economy`), the thread of the Secretariat's other meetings on the plan that spring; Agriculture and Zhou Enlai as its other threads. The split into one entry for each meeting, by Yang Shangkun's diary, is a reading and is left for it.
-
-## 146. The read marks approved: alternative A, the permalink box (Dec. 8, 2026)
-
-The owner, of the preview (`notes/proposals/read-flags-preview.md`): "Go with A, with the permalink read marks."
-- Ruled: the read marks go to the site as previewed, with no counts in the contents' grid of years and months (the grid of days keeps its counts), and the permalink box full (■) while an entry is unread, empty (□) once read. Ruling 145's switch is removed; the defaults of ruling 144 stand as previewed.
