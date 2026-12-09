@@ -1,17 +1,56 @@
 patch: inbox/2026-12-09-cuhk-v4-1960f.yaml
-by: Claude (Sonnet), CUHK vol. 4, Lin Yunhui, pp. 537, 545 n.68, 570, 600, 602, 610-11, 619, 625, 626, 629 (the pages the audits of runs v4-1960d and e left)
+by: Claude (Sonnet), CUHK vol. 4, Lin Yunhui, pp. 537, 545 n.68, 570, 600, 602, 610-11, 619, 625, 626, 629 (the pages the audits of runs v4-1960d and e left); audited by Claude (Opus), Dec. 9, 2026 (notes/leftovers/cuhk-v4-1960f-audit.md)
 ops:
-# --- p. 537 (and the end of p. 536): Deng Liqun's transmissions of Mao's reading talks
+# --- pp. 536-37: Deng Liqun's account of the reading talks, as Lin quotes his postscript (537 n.52)
+- add:
+    entry:
+      id: cal.1960-01-07.china-shanghai-1960
+      when: Jan. 7–17
+      date: '1960-01-07'
+      place: shanghai
+      thread: china-shanghai-1960
+      also:
+      - china-propaganda
+      c: 'Shanghai 上海, the enlarged Politburo. By Deng Liqun''s 鄧力群 later account, the groups ask the members of Mao Zedong''s 毛澤東 reading group to convey what Mao said in reading the Soviet textbook. Chen Boda 陳伯達, Hu Sheng 胡繩 and Tian Jiaying 田家英 convey it in three of the groups.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 536 (Deng Liqun''s postscript, as the book quotes it). Made public: [[w.lin-yunhui-wutuobang-yundong]] (2008). Circulated in China: Deng Liqun''s postscript to [[w.mao-zedong-du-shehuizhuyi]] (a proof copy 清樣本 printed by the National History Society 國史學會, Jan. 1998, a small-batch printing; cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). To check: Deng Liqun, postscript to [[w.mao-zedong-du-shehuizhuyi]] (proof copy 清樣本, Jan. 1998) (cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). See [[cal.1960-01-07.china-leadership]]. Names: Deng Liqun, Mao Zedong, Chen Boda, Hu Sheng, Tian Jiaying. Check: the day; the book gives only the meeting''s days, Jan. 7–17. Deng''s own conveying, in the group of Zhu De and Deng Xiaoping, is on [[cal.1960-01-12.china-leadership-5]].'
+      tags:
+      - name:deng-liqun
+      - name:mao-zedong
+      - name:chen-boda
+      - name:hu-sheng
+      - name:tian-jiaying
+      - polity:prc
+      - vis:only:prc
 - add:
     entry:
       id: cal.1960-02.china-leadership-14
       when: Jan.–Feb.
       date: '1960-01'
+      at: after 1960-01-17
       thread: china-leadership
       also:
       - china-propaganda
-      c: 'By Deng Liqun''s later account, Zhou Enlai 周恩來 tells Mao Zedong 毛澤東 he has read Mao''s talks on the Soviet *Textbook of Political Economy* and thinks them very good. He wants the heads of the State Council''s ministries and commissions to read and study the record together. Mao agrees. Zhou gives his copy to Hu Sheng 胡繩 to make a selection, which is printed and sent to the ministries and commissions and to the provinces, cities and autonomous regions.'
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 536 (Deng Liqun''s account, 536–37 n.52). Made public: 1998 (Deng Liqun''s postscript, dated Jan. 1998, as Lin cites it). To check: Deng Liqun, postscript to [[w.mao-zedong-du-shehuizhuyi]] (qingyang ben, Jan. 1998) (cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). See [[cal.1960-02-09.china-leadership]]. Names: Zhou Enlai, Mao Zedong, Hu Sheng. Check: the day; the book says only "during this period", the weeks of the reading at Guangzhou, before Feb. 9.'
+      - china-zhou
+      c: 'By Deng Liqun''s 鄧力群 later account, Zhou Enlai 周恩來 tells Mao Zedong 毛澤東 he has read Mao''s talks on the Soviet *Textbook of Political Economy* and thinks them very good. He wants the heads of the State Council''s ministries and commissions to read and study the record together. Mao agrees.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 536 (Deng Liqun''s postscript, as the book quotes it). Made public: [[w.lin-yunhui-wutuobang-yundong]] (2008). Circulated in China: Deng Liqun''s postscript to [[w.mao-zedong-du-shehuizhuyi]] (a proof copy 清樣本 printed by the National History Society 國史學會, Jan. 1998, a small-batch printing; cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). To check: Deng Liqun, postscript to [[w.mao-zedong-du-shehuizhuyi]] (proof copy 清樣本, Jan. 1998) (cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). See [[cal.1960-02-09.china-leadership]]. Names: Deng Liqun, Zhou Enlai, Mao Zedong. Check: the day and the month; the book says only "during this period," the weeks of the reading at Guangzhou after the Shanghai meeting, which ended on Feb. 9. Check: whether Zhou''s plan is the reading group he formed on Feb. 14 ([[cal.1960-02-14.china-leadership]]).'
+      tags:
+      - name:zhou-enlai
+      - name:mao-zedong
+      - name:deng-liqun
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-01.china-propaganda-2
+      when: Jan.–Feb.
+      date: '1960-01'
+      at: after 1960-01-17
+      thread: china-propaganda
+      also:
+      - china-leadership
+      - china-zhou
+      c: 'By Deng Liqun''s 鄧力群 later account, Zhou Enlai 周恩來 gives the copy of the record of Mao Zedong''s 毛澤東 reading talks sent to him to Hu Sheng 胡繩 to make a selection. It is printed and sent to the State Council''s ministries and commissions and to the provinces, cities and autonomous regions.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 536 (Deng Liqun''s postscript, as the book quotes it). Made public: [[w.lin-yunhui-wutuobang-yundong]] (2008). Circulated in China: Deng Liqun''s postscript to [[w.mao-zedong-du-shehuizhuyi]] (a proof copy 清樣本 printed by the National History Society 國史學會, Jan. 1998, a small-batch printing; cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). See [[cal.1960-02.china-leadership-14]]. Names: Deng Liqun, Zhou Enlai, Mao Zedong, Hu Sheng. Check: the day and the month; the book puts it "during this period," with Zhou''s report to Mao. Check: whether this selection is the two notebooks of Hu Sheng''s notes that Zhou sends Mao by the letter of Mar. 7 ([[cal.1960-03-07.china-leadership-2]]), and so printed after Mar. 7. By Deng''s account the selection circulated widely in China and abroad in the Cultural Revolution (536).'
       tags:
       - name:zhou-enlai
       - name:mao-zedong
@@ -22,30 +61,31 @@ ops:
 - add:
     entry:
       id: cal.1960-02.china-leadership-15
-      when: Feb.
+      when: Feb., after the 9th
       date: '1960-02'
+      at: after 1960-02-09
       place: peking
       thread: china-leadership
       also:
       - china-propaganda
-      c: 'Peking 北京. Deng Liqun 鄧力群, back from the south after the Spring Festival, tells the Party group of the Ministry of Public Security 公安部 what Mao Zedong 毛澤東 said in his reading talks at Shanghai and Guangzhou.'
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 536 (Deng Liqun''s account, 536–37 n.52). Made public: 1998 (Deng Liqun''s postscript, as Lin cites it). To check: Deng Liqun, postscript to [[w.mao-zedong-du-shehuizhuyi]] (qingyang ben, Jan. 1998) (cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). Names: Deng Liqun, Mao Zedong. Check: the day; the book says "after the Spring Festival" (Jan. 28) and "back in Peking", so in February.'
+      c: 'Peking 北京. Deng Liqun 鄧力群, back from the south after the Spring Festival, conveys to the Party group of the Ministry of Public Security 公安部 what Mao Zedong 毛澤東 said in his reading talks at Shanghai and Guangzhou.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 536 (Deng Liqun''s postscript, as the book quotes it). Made public: [[w.lin-yunhui-wutuobang-yundong]] (2008). Circulated in China: Deng Liqun''s postscript to [[w.mao-zedong-du-shehuizhuyi]] (a proof copy 清樣本 printed by the National History Society 國史學會, Jan. 1998, a small-batch printing; cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). See [[cal.1960-02.china-leadership-14]]. Names: Deng Liqun, Mao Zedong. Check: the day and the month; Deng was with Mao at Guangzhou until the reading ended on Feb. 9 (536), and the book says only "after the Spring Festival," back in Peking.'
       tags:
       - name:deng-liqun
       - name:mao-zedong
       - polity:prc
       - vis:only:prc
-      - ok:fields-at
 - add:
     entry:
       id: cal.1960-02.china-leadership-16
-      when: Feb.
+      when: Feb., after the 9th
       date: '1960-02'
+      at: after 1960-02-09
       thread: china-leadership
       also:
       - china-propaganda
       c: 'Deng Liqun 鄧力群 and Mei Xing 梅行 go over the record of Mao Zedong''s 毛澤東 talks at Guangzhou once more. With it the record of Mao''s talks on reading political economy is complete.'
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 536 ("then"; Deng Liqun''s account, 536–37 n.52). Made public: 1998 (Deng Liqun''s postscript, as Lin cites it). To check: Deng Liqun, postscript to [[w.mao-zedong-du-shehuizhuyi]] (qingyang ben, Jan. 1998) (cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). See [[cal.1960-02.china-leadership-15]]. Names: Deng Liqun, Mei Xing, Mao Zedong. Check: the day; the book puts it after Deng''s talk to the Public Security Ministry''s Party group.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 536 (Deng Liqun''s postscript, as the book quotes it). Made public: [[w.lin-yunhui-wutuobang-yundong]] (2008). Circulated in China: Deng Liqun''s postscript to [[w.mao-zedong-du-shehuizhuyi]] (a proof copy 清樣本 printed by the National History Society 國史學會, Jan. 1998, a small-batch printing; cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). See [[cal.1960-02.china-leadership-15]]. Names: Deng Liqun, Mei Xing, Mao Zedong. Check: the day and the month; the book puts it "next" (隨後), after Deng''s talk to the Public Security Ministry''s Party group.'
       tags:
       - name:deng-liqun
       - name:mei-xing
@@ -53,7 +93,6 @@ ops:
       - polity:prc
       - vis:only:prc
       - ok:fields-place
-      - ok:fields-at
 - add:
     entry:
       id: cal.1960-03.china-propaganda-8
@@ -62,9 +101,10 @@ ops:
       thread: china-propaganda
       also:
       - china-leadership
-      c: 'After Hu Sheng''s 胡繩 selection of Mao Zedong''s 毛澤東 reading talks is printed and sent out, the Center''s departments and the State Council''s ministries and commissions each have their leading comrades read and study the record.'
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 536 (Deng Liqun''s account, 536–37 n.52). Made public: 1998 (Deng Liqun''s postscript, as Lin cites it). See [[cal.1960-02.china-leadership-14]]. Names: Hu Sheng, Mao Zedong. Check: the day and the month; the book dates only the next sentence, Lu Dingyi''s meeting, to "about March or April".'
+      c: 'By Deng Liqun''s 鄧力群 later account, after Hu Sheng''s 胡繩 selection of Mao Zedong''s 毛澤東 reading talks is printed and sent out, the Center''s departments and the State Council''s ministries and commissions each have their leading comrades read and study the record.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 536 (Deng Liqun''s postscript, as the book quotes it). Made public: [[w.lin-yunhui-wutuobang-yundong]] (2008). Circulated in China: Deng Liqun''s postscript to [[w.mao-zedong-du-shehuizhuyi]] (a proof copy 清樣本 printed by the National History Society 國史學會, Jan. 1998, a small-batch printing; cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). See [[cal.1960-01.china-propaganda-2]]. Names: Deng Liqun, Hu Sheng, Mao Zedong. Check: the day and the month; the book dates only the next sentence, Lu Dingyi''s meeting, to "about March or April".'
       tags:
+      - name:deng-liqun
       - name:hu-sheng
       - name:mao-zedong
       - polity:prc
@@ -79,7 +119,7 @@ ops:
       also:
       - china-leadership
       c: 'Lu Dingyi 陸定一 gathers the heads of the propaganda, culture and education departments to read and study the record of Mao Zedong''s 毛澤東 reading talks. At his request Deng Liqun 鄧力群 conveys it: he gives the contents as set out and adds some that did not go into the notebook. Some of those present take detailed notes.'
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 536–37 (Deng Liqun''s account, 537 n.52). Made public: 1998 (Deng Liqun''s postscript, as Lin cites it). To check: Deng Liqun, postscript to [[w.mao-zedong-du-shehuizhuyi]] (qingyang ben, Jan. 1998) (cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). See [[cal.1960-03.china-propaganda-8]]. Names: Lu Dingyi, Deng Liqun, Mao Zedong. Check: the day; the book gives "about March or April 1960" (大概是1960年3、4月間).'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 536–37 (Deng Liqun''s postscript, as the book quotes it). Made public: [[w.lin-yunhui-wutuobang-yundong]] (2008). Circulated in China: Deng Liqun''s postscript to [[w.mao-zedong-du-shehuizhuyi]] (a proof copy 清樣本 printed by the National History Society 國史學會, Jan. 1998, a small-batch printing; cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). See [[cal.1960-03.china-propaganda-8]]. Names: Lu Dingyi, Deng Liqun, Mao Zedong. Check: the day; the book gives "about March or April 1960" (大概是1960年3、4月間).'
       tags:
       - name:lu-dingyi
       - name:deng-liqun
@@ -91,27 +131,56 @@ ops:
       id: cal.1960-03.china-propaganda-7
       when: Mar.–Apr.
       date: '1960-03'
+      place: peking
       thread: china-propaganda
       also:
       - china-leadership
       c: 'Peking 北京, the Central Party School 中央黨校. Deng Liqun 鄧力群 conveys Mao Zedong''s 毛澤東 reading talks again in detail to all the members of the political-economy textbook writing groups 政治經濟學教科書編寫組 of the provinces, cities and autonomous regions.'
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 537 ("next"; Deng Liqun''s account, 537 n.52). Made public: 1998 (Deng Liqun''s postscript, as Lin cites it). To check: Deng Liqun, postscript to [[w.mao-zedong-du-shehuizhuyi]] (qingyang ben, Jan. 1998) (cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). See [[cal.1960-03.china-propaganda-6]]. Names: Deng Liqun, Mao Zedong. Check: the day; the book says only that it follows the talk at Lu Dingyi''s meeting; the city is not given and is taken from the school''s seat.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 537 (Deng Liqun''s postscript, as the book quotes it). Made public: [[w.lin-yunhui-wutuobang-yundong]] (2008). Circulated in China: Deng Liqun''s postscript to [[w.mao-zedong-du-shehuizhuyi]] (a proof copy 清樣本 printed by the National History Society 國史學會, Jan. 1998, a small-batch printing; cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). See [[cal.1960-03.china-propaganda-6]]. Names: Deng Liqun, Mao Zedong. Check: the day; the book says only "next" (接着), after Lu Dingyi''s meeting; the city is the school''s seat, not given on the page.'
       tags:
       - name:deng-liqun
       - name:mao-zedong
       - polity:prc
       - vis:only:prc
       - ok:fields-place
+      gloss:
+        title: Commentary
+        text:
+        - 'Lin Yunhui (2008): by Deng Liqun''s account Mao''s reading talks were carried fast and wide in the spring of 1960, and their spirit soon "fermented" (發酵): the push to raise the communes'' level of ownership, the forced keeping of the mess halls, the urban communes run on a large scale, and the call to reach the National Program for Agricultural Development ahead of time ([[w.lin-yunhui-wutuobang-yundong]], 537).'
 - cite:
     id: cal.1960-01-12.china-leadership-5
-    item: '[[w.lin-yunhui-wutuobang-yundong]], 536 (Deng Liqun''s account: the groups of the enlarged Politburo ask those in Mao''s reading group to convey his talks; Deng, in the group of Zhu De and Deng Xiaoping, asks Deng Xiaoping, who says he may, and conveys it in detail from the record; Chen Boda, Hu Sheng and Tian Jiaying do the same in the other three groups; no day)'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 536 (the act; no day)'
+- add-words:
+    id: cal.1960-01-12.china-leadership-5
+    after: end
+    words: 'By Deng Liqun''s later account, the groups ask the members of Mao''s reading group to convey his talks; Deng, in the group of Zhu De 朱德 and Deng Xiaoping 鄧小平, asks Deng Xiaoping whether he may, is told he may, and conveys them in detail from the record.'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 536'
+- names:
+    id: cal.1960-01-12.china-leadership-5
+    add:
+    - Mao Zedong
+    - Zhu De
+    - Deng Xiaoping
+    tags:
+    - name:mao-zedong
+    - name:zhu-de
+    - name:deng-xiaoping
 - check:
     id: cal.1960-01-12.china-leadership-5
-    text: 'Check: Lin Yunhui, 536, from Deng Liqun''s account, has Deng convey Mao''s reading talks in the Politburo group of Zhu De and Deng Xiaoping, with no day; whether it is the group meeting of Jan. 12 that Yang Shangkun''s diary records is not shown.'
+    text: 'Check: whether Deng Liqun''s account (Lin Yunhui, 536), which gives no day, tells of this group meeting of Jan. 12 that Yang Shangkun''s diary records.'
 # --- p. 545 n.68
-- cite:
-    id: cal.1960-05-10.china-economy
-    item: '[[w.lin-yunhui-wutuobang-yundong]], 545 n.68 (the note: the urban communes were built on mines, factories and street organizations, not as the rural communes were; from the second half of 1960 they began to break up and disappeared of themselves)'
+- add:
+    entry:
+      id: cal.1960.china-economy-8
+      when: 1960, second half
+      date: '1960'
+      at: before 1960-07
+      thread: china-economy
+      c: 'From the second half of the year the urban people''s communes begin, one by one, to break up and fade away of themselves.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 545 n.68. See [[cal.1960-05-10.china-economy]]. Check: the months; the note gives only "after the second half of 1960."'
+      tags:
+      - polity:prc
+      - vis:only:prc
 - edit:
     id: cal.1960-05-10.china-economy
     base: 4a93efcf
@@ -120,26 +189,17 @@ ops:
       gloss:
         title: Commentary
         text:
-        - 'Lin Yunhui (2008): the urban communes were set up on top of mines, factories and street organizations, so that unlike the rural communes they were not new, independent bodies; as the economy worsened from the second half of 1960 they began to come apart and ended of themselves ([[w.lin-yunhui-wutuobang-yundong]], 545 n.68).'
-# --- p. 570
-- add:
-    entry:
-      id: cal.1960-01.soviet-union
-      when: Jan.
-      date: '1960-01'
-      thread: soviet-union
-      also:
-      - china-moscow-1960
-      c: 'The Soviet press runs article after article on peaceful coexistence, peaceful competition and peaceful transition, on the aim Khrushchev gave in his reply of Dec. 30, 1959 to the editor of *Clarín* 《號角報》 of Argentina: a world with no arms, no armies and no war.'
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 570 (the press campaign; no note). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named for the press). To check: Khrushchev''s reply to the editor of *Clarín*, Dec. 30, 1959 (cited by [[w.lin-yunhui-wutuobang-yundong]], 570 n.113: Wu Lengxi, [[w.lengxi-shinian-lunzhan-1956-1966]], I, 261). Names: Khrushchev. Check: the days and papers; the book says only that the Soviet press followed the interview; whether the first of the articles falls in Jan. 1960 or Dec. 1959.'
-      tags:
-      - name:khrushchev-nikita-s
-      - polity:ussr
+        - 'Lin Yunhui (2008): the urban communes were set up on top of factories, mines and street organizations, so that, unlike the rural communes, they were not new bodies of their own; as the economy worsened they came apart ([[w.lin-yunhui-wutuobang-yundong]], 545 n.68).'
 # --- p. 600
 - cite:
     id: cal.1960-06-15.china-leadership-10
-    item: '[[w.lin-yunhui-wutuobang-yundong]], 600 (by the Grain Ministry''s calculation: 6.03 billion jin to be moved in the third quarter; Peking, Tianjin, Shanghai and Liaoning take 4.253 billion jin in city sales and 237 million to refill stocks, 4.49 billion in all, less 790 million of their own purchase, so 3.7 billion from other provinces; export at least 1.25 billion; Qinghai and Tibet 100 million and the provinces'' seasonal and variety exchanges 980 million, 1.08 billion in all; state stocks only 30 billion; no source named)'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 600'
     'on': 'The third quarter must ship at least 6.03 billion jin out of the provinces: 3.7 billion into Peking, Tianjin, Shanghai and Liaoning, 1.25 billion for export, 1.08 billion for Qinghai, Tibet and the provinces'' balances.'
+- add-words:
+    id: cal.1960-06-15.china-leadership-10
+    after: 'The third quarter must ship at least 6.03 billion jin out of the provinces: 3.7 billion into Peking, Tianjin, Shanghai and Liaoning, 1.25 billion for export, 1.08 billion for Qinghai, Tibet and the provinces'' balances.'
+    words: 'The four cities need 4.253 billion jin for the quarter''s sales and 237 million to refill stocks, less 790 million of their own purchase.'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 600'
 - check:
     id: cal.1960-06-15.china-leadership-10
     text: 'Check: Lin Yunhui, 600, gives the Grain Ministry''s calculation, not the Finance and Trade Office''s report, as the source of the third quarter''s figures, with no day and no note.'
@@ -151,11 +211,12 @@ ops:
       thread: china-economy
       also:
       - china-famine
-      c: 'By the State Statistical Bureau''s analysis report, over thirty kinds of goods are by the end of September sold by ticket and in limited quantity across the country.'
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 600 and 600 n.165 (Wang Yizhi, ed., *Dangdai Zhongguo de qinggongye* 當代中國的輕工業 (Peking: Zhongguo shehui kexue chubanshe, 1986), 199). Made public: 1986. Check: the day of the report; it is after Sept. 30.'
+      c: 'By the State Statistical Bureau''s analysis report, over thirty kinds of goods are by the end of September sold by ticket or certificate, in fixed amounts, across the country.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 600. Made public: 1986. To check: Wang Yizhi 王毅之, ed., *Dangdai Zhongguo de qinggongye* 當代中國的輕工業 (Peking: Zhongguo shehui kexue chubanshe, 1986), 199 (cited by [[w.lin-yunhui-wutuobang-yundong]], 600 n.165). Check: the day of the report; the count is as of the end of September.'
       tags:
       - polity:prc
       - vis:only:prc
+# --- pp. 625-26, 600: the year's figures
 - add:
     entry:
       id: cal.1960.china-economy-6
@@ -165,8 +226,8 @@ ops:
       also:
       - china-agriculture
       - china-famine
-      c: 'Farm and grain figures for 1960, as Lin Yunhui gives them. Grain 287 billion jin, over 26 percent under 1957''s 390.1 billion; cotton 21.26 million dan, against 32.8 million; oil crops 34.05 million dan, against 75.42 million; pigs at the year''s end 82.27 million, against 145.9 million; large livestock 73.36 million, against 83.82 million. Most are back to 1951 levels. State purchase of grain: 117.5 billion jin in 1958 (29.4 percent of the crop), 134.8 billion in 1959 (39.7), 102.1 billion in 1960 (35.6). State grain stocks at the end of 1960: 57.3 billion jin, against 80.4 billion in 1955. The towns hold 31.24 million more people than in 1957.'
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 625 and 625 n.1 (the output and livestock figures; Bo Yibo, [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], II, 884; and Chen Ruhong, ed., *Dangdai Zhongguo caizheng* 當代中國財政, I (Peking: Zhongguo shehui kexue chubanshe, 1988), 185), 625–26 (the purchase and stock figures and the towns; no note). Made public: 1988. Check: the figures are the compendia''s, printed in 1988 and 1993; the day of the first release; the book says the 1960 output is of 1951''s level.'
+      c: 'Farm and grain figures for 1960, as Lin Yunhui gives them. Grain 287 billion jin, over 26 percent under 1957''s 390.1 billion; cotton 21.26 million dan, over 35 percent under 32.8 million; oil crops 34.05 million dan, under half of 75.42 million; pigs at the year''s end 82.27 million, 56 percent under 145.9 million; large livestock 73.36 million, 12.5 percent under 83.82 million. Most are back to 1951 levels, oil crops to half of 1951''s. The towns hold 31.24 million more people than in 1957, nearly double 1951''s. State purchase of grain: 117.5 billion jin in 1958 (29.4 percent of the crop), 134.8 billion in 1959 (39.7), 102.1 billion in 1960 (35.6). State grain stocks at the end of 1960: 57.3 billion jin, 29 percent under 1955''s 80.4 billion.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 625 (the output, the livestock and the towns), 625–26 (the purchase and the stocks; no note). Made public: 1988. To check: [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], II, 884; Chen Rulong 陳如龍, ed., *Dangdai Zhongguo caizheng* 當代中國財政, I (Peking: Zhongguo shehui kexue chubanshe, 1988), 185 (both cited by [[w.lin-yunhui-wutuobang-yundong]], 625 n.1). Check: the day each figure was first released. Check: the editor''s name, blurred on the page (625 n.1); read here as 陳如龍.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -177,40 +238,65 @@ ops:
       when: '1960'
       date: '1960'
       thread: china-economy
-      c: 'Construction and structure figures for 1960, as Lin Yunhui gives them. Capital-construction investment 38.4 billion yuan, 11 percent over 1959 and 1.8 times 1957; productive construction 86.4 percent of it (88 in 1958, 86.8 in 1959). Steel output claimed at 18.66 million tons, with many unfit products (6.67 million in 1962). Large and medium projects under construction 1,815, against 992 in 1957; those completed and in production 9.8 percent of them, 26.4 in 1957. Heavy industry takes 55 to 57 percent of industrial investment in the three years, 51.6 in 1957. Farming falls from 43.3 percent of the total output value of industry and agriculture in 1957 to 21.8; light industry from 55 percent of industrial output to 33.4, heavy industry up from 45 to 66.6. Accumulation rates 33.9, 43.9 and 39.6 percent in 1958–60, against 24.2 a year in the First Five-Year Plan; heavy industry 2.3 times 1957, farming down 22.8 percent.'
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 600 (the accumulation rates and the changes of 1957–60; no note), 626 and 626 nn.2–3 (Chen Ruhong, ed., *Dangdai Zhongguo caizheng* 當代中國財政, I (Peking: Zhongguo shehui kexue chubanshe, 1988), 185–86). Made public: 1988. Check: the day of the first release; the 1962 steel figure is the compendium''s.'
+      c: 'Construction and structure figures for 1960, as Lin Yunhui gives them. Capital-construction investment 38.4 billion yuan, 11 percent over 1959 and up 1.8 times (增加1.8倍) on 1957; productive construction 86.4 percent of it (88 in 1958, 86.8 in 1959). Steel output claimed at 18.66 million tons, with many unfit products (6.67 million in 1962). Large and medium projects under construction 1,815, 83 percent over 1957''s 992; those completed and in production 9.8 percent of them, 26.4 in 1957. Heavy industry takes 55 to 57 percent of industrial investment in the three years, 51.6 in 1957, and over 50 percent of all investment. Farming falls from 43.3 percent of the total output value of industry and agriculture in 1957 to 21.8; light industry from 55 percent of industrial output to 33.4, heavy industry up from 45 to 66.6. Accumulation rates 33.9, 43.9 and 39.6 percent in 1958–60, against 24.2 a year in the First Five-Year Plan; from 1957 to 1960 heavy industry up 2.3 times (增長2.3倍), farming down 22.8 percent.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 600 (the accumulation rates, the changes of 1957–60 and heavy industry''s share of all investment; no note), 626. Made public: 1988. To check: Chen Rulong 陳如龍, ed., *Dangdai Zhongguo caizheng* 當代中國財政, I (Peking: Zhongguo shehui kexue chubanshe, 1988), 185–86 (cited by [[w.lin-yunhui-wutuobang-yundong]], 626 nn.2–3). See [[cal.1960.china-economy-6]]. Check: the day each figure was first released; the 1962 steel figure is the compendium''s.'
       tags:
       - polity:prc
       - vis:only:prc
 # --- p. 602
-- cite:
+- add-words:
     id: cal.1960.china-famine-5
-    item: '[[w.lin-yunhui-wutuobang-yundong]], 602 and 602 nn.168–69 (Chen Guodong''s recollection, from an interview of Dec. 1981: Zhou calls him in several times a week, usually at night, at his office, at nine or ten, or at eleven or twelve, and talks till three or four the next morning; sometimes Chen goes at two or three; Li Yan, Zhou''s secretary, later: every day the provinces and cities cry out to the Center, and Zhou cannot eat or sleep; Zhou works out for himself, on paper, the stocks, the day''s sales and what can be moved)'
+    after: end
+    words: 'Hearing reports, he works the figures himself, pen in hand: each place''s stocks, the day''s sales, what can be moved out, where the grain is kept.'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 602'
 - to-check:
     id: cal.1960.china-famine-5
-    add: 'Li Ping et al., interview with Chen Guodong, Dec. 1981, in Xiong Huayuan and Liao Xinwen, *Zhou Enlai zongli shengya* 周恩來總理生涯 (Peking: Renmin chubanshe, 1997), 335–36 (cited by [[w.lin-yunhui-wutuobang-yundong]], 602 n.168); [[w.zhou-enlai-zhuan-1949]], 1559 (cited by [[w.lin-yunhui-wutuobang-yundong]], 602 n.169, for Li Yan).'
-- names:
-    id: cal.1960.china-famine-5
-    add:
-    - Chen Guodong
-    - Li Yan
-    tags:
-    - name:chen-guodong
-    - name:li-yan
+    add: 'Li Ping 力平 et al., interview with Chen Guodong 陳國棟, Dec. 1981, in Xiong Huayuan 熊華源 and Liao Xinwen 廖心文, *Zhou Enlai zongli shengya* 周恩來總理生涯 (Peking: Renmin chubanshe, 1997), 335–36 (cited by [[w.lin-yunhui-wutuobang-yundong]], 602 n.168); [[w.zhou-enlai-zhuan-1949]], 1559 (cited by [[w.lin-yunhui-wutuobang-yundong]], 602 n.169, for Li Yan).'
 - add:
     entry:
-      id: cal.1960-09.china-famine-2
-      when: Sept., after the 2nd
-      date: '1960-09'
-      at: after 1960-09-02
+      id: cal.1960.china-famine-23
+      when: '1960'
+      date: '1960'
+      thread: china-famine
+      also:
+      - china-agriculture
+      c: 'The Center, having set Heilongjiang 黑龍江 a grain transfer of 2.8 billion jin, asks 200 million more.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 602 (no note). Made public: [[w.lin-yunhui-wutuobang-yundong]] (2008). To check: Yang Yichen 楊易辰, "Shenqing de huainian" 深情的懷念, in [[w.womende-zhou-zongli]], 115 (cited by [[w.lin-yunhui-wutuobang-yundong]], 602 n.170). Check: the months; the book sets it in the grain crisis of the third quarter (600–02), after the directives of Aug. 15 and Sept. 2, and gives no date.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960.china-famine-24
+      when: '1960'
+      date: '1960'
       thread: china-famine
       also:
       - china-zhou
       - china-agriculture
-      c: 'Zhou Enlai 周恩來 and Yang Yichen 楊易辰, secretary of the Heilongjiang 黑龍江 provincial committee. The Center has set the province a grain transfer of 2.8 billion jin and now asks 200 million more. Yang reports that, if the province''s grain fails, he cannot answer to its people. By Yang''s later account, Zhou hears him out without breaking in or ordering, and says other provinces are worse off, with many dead, and the state must find grain for them. Yang carries out the Center''s plan, and the province transfers 3 billion jin.'
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 602 (the transfer, with no note) and 602 n.170 (Yang Yichen''s recollection, [[w.womende-zhou-zongli]], 115). Made public: 1990 ([[w.womende-zhou-zongli]], 115). See [[cal.1960-09-02.china-famine-2]]. Names: Zhou Enlai, Yang Yichen. Check: the day and the month; the book puts it in the grain crisis after the directive of Sept. 2 and gives no date; the book''s "3 billion" is the 2.8 billion and the 200 million added.'
+      c: 'Yang Yichen 楊易辰, secretary of the Heilongjiang 黑龍江 provincial committee, tells Zhou Enlai 周恩來 that if the province''s own grain fails he cannot answer to its people. By Yang''s later account, Zhou hears him out, without breaking in or pressing the order: Heilongjiang has difficulties, other provinces worse, in many of them not a few dead, and the state must bring out grain to help them; every Party cadre, leaders above all, must keep the whole in view.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 602 (the request, no note; Yang''s account, as the book quotes it). Made public: 1990 (Yang''s article, as 602 n.170 cites it). To check: Yang Yichen 楊易辰, "Shenqing de huainian" 深情的懷念, in [[w.womende-zhou-zongli]], 115 (cited by [[w.lin-yunhui-wutuobang-yundong]], 602 n.170). See [[cal.1960.china-famine-23]]. Names: Yang Yichen, Zhou Enlai. Check: the months, as on [[cal.1960.china-famine-23]]; the place is not given.'
       tags:
+      - name:yang-yichen
       - name:zhou-enlai
+      - polity:prc
+      - vis:only:prc
+      gloss:
+        title: Commentary
+        text:
+        - 'Yang Yichen (1990): the Premier showed a "high democratic style," and his words "deeply educated" Yang ([[w.lin-yunhui-wutuobang-yundong]], 602 and 602 n.170, citing [[w.womende-zhou-zongli]], 115).'
+- add:
+    entry:
+      id: cal.1960.china-famine-25
+      when: '1960'
+      date: '1960'
+      place: heilongjiang
+      thread: china-famine
+      also:
+      - china-agriculture
+      c: 'Heilongjiang 黑龍江, by Yang Yichen''s 楊易辰 later account, carries out the Center''s transfer plan and delivers 3 billion jin of grain.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 602 (Yang''s account, as the book quotes it). Made public: 1990 (Yang''s article, as 602 n.170 cites it). See [[cal.1960.china-famine-24]]. Names: Yang Yichen. Check: the months, as on [[cal.1960.china-famine-23]].'
+      tags:
       - name:yang-yichen
       - polity:prc
       - vis:only:prc
@@ -222,56 +308,63 @@ ops:
       date: '1960'
       place: xinyang
       thread: china-famine
-      c: 'Xinyang 信陽 prefecture. Lu Xianwen 路憲文, secretary of the prefectural committee, while the peasants starve or flee: it is not that there is no grain; there is a great deal; 90 percent of the people are in trouble because of their thinking.'
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 610–11 (the sentence runs over the page; no note). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Names: Lu Xianwen. Check: the day and the year; the book sets it "just when" the peasants starve or flee, after the beatings and the roadblocks, and gives no date; whether it falls before Jan. 6, 1960.'
+      c: 'Xinyang 信陽 prefecture. With peasants starving or fleeing in great numbers, Lu Xianwen 路憲文, secretary of the prefectural committee, still shouts that there is no want of grain, there is a great deal; 90 percent of the people are so because of their thinking.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 610–11 (the sentence runs over the page; no note). Made public: [[w.lin-yunhui-wutuobang-yundong]] (2008). Names: Lu Xianwen. Check: the year and the day; the book gives no date, and sets the outburst "just when" the peasants starved or fled, in its account of the arrests of Nov. 1959 to July 1960 and of Lu''s orders of Nov. 1959 to stop the outflow (610–11); it may fall before Jan. 6, 1960.'
       tags:
       - name:lu-xianwen
       - polity:prc
       - vis:only:prc
-# --- p. 619 (the gloss on the entry that carries the estimates)
+# --- pp. 618-19 (the gloss on the entry that carries the estimates)
 - edit:
     id: cal.1961.china-leadership-33
     base: cbdb6eec
     kind: reword
     set:
-    gloss:
-      title: Estimates
-      text:
-      - Estimates of the famine, 1958–62 (the famine has no thread of its own; set here, on the leadership's own national count of its toll, as the most fitting entry, by the owner's rule of Nov. 21, 2026).
-      - 'Dikötter: at least 45 million deaths above the normal rate in 1958–62, Chen Yizi''s 43 to 46 million borne out by the archives; of the victims at least 6 to 8 per cent, some 2.5 million, beaten or tortured to death; 1 to 3 million suicides, 3 to 6 per cent of the avoidable deaths; perhaps half of all cadres regularly beating the people they served; 30 to 40 per cent of all houses turned to rubble ([[w.dikotter-maos-great-famine]], 325, 333; 298; 304; 294; 169). He takes Cao Shuji''s 32.5 million, from the county gazetteers, as a conservative baseline (325, 329).'
-      - 'Yang Jisheng: about 36 million abnormal deaths in the famine, between 35 and 37 million with the 1.81 million of 1958 and 0.42 million of 1962 by the provinces'' official figures; some 40 million births lost; a loss of about 76 million people in all ([[w.yang-jisheng-mubei]], II, 1004–1005; the same 36 million, [[w.yang-jisheng-tiandi-fanfu]], I, 54). Cases of people eating people, by his reckoning, several thousand in the country (I, 55).'
-      - 'Yang Jisheng, by the official figures for Qinghai: 102,900 abnormal deaths there, 5 per cent of the province ([[w.yang-jisheng-tiandi-fanfu]], I, 395).'
-      - 'Lin Yunhui (2008) says no official count or study of the abnormal deaths of 1959–61 exists, and that the semi-official publications and the Chinese and foreign scholars give four ranges: over 10 million, over 20 million, over 30 million, over 40 million ([[w.lin-yunhui-wutuobang-yundong]], 619). Whether the figure is 10 million or 40 million, he writes, the gravity of the catastrophe is not changed (624). His own total for the mainland, 1958–62, is close to 30 million (624).'
-      - 'Bo Yibo: the hard years of 1959–61 came mainly from the Great Leap, the commune movement and the struggle against "Right deviation"; for lack of food and poor nourishment edema was fairly common, in not a few villages deaths from hunger rose, and by the statistics the whole country''s population fell by over 10 million in 1960. In the peace of construction, he writes, "we as Communists truly owe the people," and should never forget the painful lesson ([[w.lin-yunhui-wutuobang-yundong]], 618–19 and 619 n.201, citing Bo Yibo''s memoir of the great decisions, II, 873).'
-      - 'Xu Dixin, ed. (1988): the death rate 25.43 per thousand in 1960, 28.58 in the villages; 675 counties over 20 per thousand, four over 100; for the three years the total population down 1.35 million while natural change shows an increase of 6.22 million, a gap of 7.57 million; a back-count from the census of 1964 puts the population of 1961 at 645.08 million, 14.86 million below the published figure, a figure Lin Yunhui calls hard to take as exact, since the volume says the counts before 1961 were themselves inexact ([[w.lin-yunhui-wutuobang-yundong]], 619–20 and 620 n.202, citing [[w.dangdai-zhongguo-de-renkou]], 8).'
-      - 'A study group of the Chinese Academy of Sciences (1989): by a conservative estimate about 15 million dead of undernourishment in the three hard years ([[w.lin-yunhui-wutuobang-yundong]], 620 n.203, from a 1993 article citing the group).'
-      - 'Jiang Zhenghua (1986): about 17 million abnormal deaths, 1958–63 ([[w.lin-yunhui-wutuobang-yundong]], 620 n.204, from Li Chengrui''s article of 1997).'
-      - 'Coale (1984): about 27 million abnormal deaths, 1958–63 ([[w.lin-yunhui-wutuobang-yundong]], 620 n.205, from the same article).'
-      - 'Philip Short (in the Chinese translation of 2004): about 20 million dead of hunger in 1959 and 1960 and 5 million more in 1961, and so 20 to 30 million; for the 20 million he cites Hu Yaobang''s public acknowledgment of the famine in 1980; the 40 to 60 million some others propose he thinks projections from the worst-hit areas ([[w.lin-yunhui-wutuobang-yundong]], 620 and 620 n.206).'
-      - 'Becker, citing Banister: deaths over the normal number in 1958–61 exceed 30 million, the most reliable estimate to be found ([[w.lin-yunhui-wutuobang-yundong]], 621 and 621 n.207, citing [[w.becker-hungry-ghosts]] and [[w.banister-chinas-changing-population]]).'
-      - 'Cao Shuji (2005): 32.458 million abnormal deaths, built from county units grouped in virtual prefectures; by province, in the table Lin Yunhui prints for 1958–62, Sichuan 9.402 million, Anhui 6.33 million, Henan 2.939 million, Hunan 2.486 million, Shandong 1.806 million, Guizhou 1.746 million, Jiangsu 1.527 million ([[w.lin-yunhui-wutuobang-yundong]], 621 and 621 n.208, citing [[w.cao-shuji-da-jihuang]]).'
-      - 'Ding Shu: by the published population figures, 2.12 million abnormal deaths in 1959, 1.96 million of them peasants; 17.78 million in 1960, 11.90 million in 1961 and 2.91 million in 1962; with 1958, over 35 million for the whole Leap ([[w.lin-yunhui-wutuobang-yundong]], 621 and 621 n.209).'
-      - 'Cong Jin (1989): at the net rate of 20 per thousand the population of 1961 should have been 27 million above that of 1959, which with the 13 million by which the population is said to have fallen puts abnormal deaths and lost births in 1959–61 near 40 million ([[w.lin-yunhui-wutuobang-yundong]], 621–22 and 622 n.210, citing [[w.jin-1949-1989-niande-zhongguo]], 272).'
-      - 'Jin Hui (1993): abnormal deaths in 1959–61 perhaps as many as 40.6 million, that is 27.91 million and a further 12.7 million cut from the published population of 1961; three calculations give 13.24, 12.14 and 12.95 million for the cut ([[w.lin-yunhui-wutuobang-yundong]], 622 and 622 n.211).'
-      - 'Yuan Yongxi, ed. (1991): deaths of 9.70 million in 1959 (14.59 per thousand), 16.93 million in 1960 (25.43) and 9.39 million in 1961 (14.24), 36.02 million in all; less 20.61 million at the rate of 1957 (6.87 million, 10.80 per thousand), 15.41 million abnormal deaths ([[w.lin-yunhui-wutuobang-yundong]], 623 and 623 n.213, citing [[w.zhongguo-renkou-1991]], 148–49). Xu Dixin, ed., adds that the count of 1964 is overstated by 6.03 million, dead never removed from the registers, mostly of 1959–61; with them the abnormal deaths are 21.44 million, and the rate of about 1960 rises by about 10 per thousand ([[w.lin-yunhui-wutuobang-yundong]], 623 and 623 n.214, citing [[w.dangdai-zhongguo-de-renkou]], 48–49).'
-      - 'Liu Hongkang, ed. (1991), for Sichuan: 2.3162 million deaths a year on average for 1958–62, 34.03 per thousand; in 1960 3.6474 million, 59.97 per thousand, against an ordinary rate of 7.02 ([[w.lin-yunhui-wutuobang-yundong]], 624 and 624 n.215). Liao Bokang: at Zhongnanhai on June 28, 1962, he told Yang Shangkun that Sichuan had lost 10 million in 1958–60 (the province had 72.157 million by the household registration of 1957 and 62.36 million at the end of 1960) and about 2.5 million in 1961–62, so 12.5 million starved in 1958–62 ([[w.lin-yunhui-wutuobang-yundong]], 624 n.215; see [[cal.1962-06-28.china-leadership-4]]).'
-    
+      gloss:
+        title: Estimates
+        text:
+        - Estimates of the famine, 1958–62 (the famine has no thread of its own; set here, on the leadership's own national count of its toll, as the most fitting entry, by the owner's rule of Nov. 21, 2026).
+        - 'Dikötter: at least 45 million deaths above the normal rate in 1958–62, Chen Yizi''s 43 to 46 million borne out by the archives; of the victims at least 6 to 8 per cent, some 2.5 million, beaten or tortured to death; 1 to 3 million suicides, 3 to 6 per cent of the avoidable deaths; perhaps half of all cadres regularly beating the people they served; 30 to 40 per cent of all houses turned to rubble ([[w.dikotter-maos-great-famine]], 325, 333; 298; 304; 294; 169). He takes Cao Shuji''s 32.5 million, from the county gazetteers, as a conservative baseline (325, 329).'
+        - 'Yang Jisheng: about 36 million abnormal deaths in the famine, between 35 and 37 million with the 1.81 million of 1958 and 0.42 million of 1962 by the provinces'' official figures; some 40 million births lost; a loss of about 76 million people in all ([[w.yang-jisheng-mubei]], II, 1004–1005; the same 36 million, [[w.yang-jisheng-tiandi-fanfu]], I, 54). Cases of people eating people, by his reckoning, several thousand in the country (I, 55).'
+        - 'Yang Jisheng, by the official figures for Qinghai: 102,900 abnormal deaths there, 5 per cent of the province ([[w.yang-jisheng-tiandi-fanfu]], I, 395).'
+        - 'Lin Yunhui (2008) says no official count or study of the abnormal deaths of 1959–61 exists, and that the semi-official publications and the Chinese and foreign scholars give four ranges: over 10 million, over 20 million, over 30 million, over 40 million ([[w.lin-yunhui-wutuobang-yundong]], 619). Whether the figure is 10 million or 40 million, he writes, the gravity of the catastrophe is not changed (624). His own total for the mainland, 1958–62, is close to 30 million (624).'
+        - 'Bo Yibo (1993), looking back thirty years on: the "three hard years" of 1959–61 came mainly from the Great Leap, the commune movement and the struggle against "Right deviation"; for want of food and nourishment edema was fairly widespread, deaths from hunger rose in not a few villages, and by the statistics the country''s population fell by over 10 million in 1960. That this happened in a time of peaceful construction, he writes, leaves Communists "ashamed before the common people," a painful lesson never to be forgotten ([[w.lin-yunhui-wutuobang-yundong]], 618–19 and 619 n.201, citing [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], II, 873).'
+        - 'Xu Dixin, ed. (1988): the death rate 25.43 per thousand in 1960, 28.58 in the villages; 675 counties over 20 per thousand, four over 100; for the three years the total population down 1.35 million while natural change shows an increase of 6.22 million, a gap of 7.57 million; a back-count from the census of 1964 puts the population of 1961 at 645.08 million, 14.86 million below the published figure, a figure Lin Yunhui calls hard to take as exact, since the volume says the counts before 1961 were themselves inexact ([[w.lin-yunhui-wutuobang-yundong]], 619–20 and 620 n.202, citing [[w.dangdai-zhongguo-de-renkou]], 8).'
+        - 'A study group of the Chinese Academy of Sciences (1989): by a conservative estimate about 15 million dead of undernourishment in the three hard years ([[w.lin-yunhui-wutuobang-yundong]], 620 n.203, from a 1993 article citing the group).'
+        - 'Jiang Zhenghua (1986): about 17 million abnormal deaths, 1958–63 ([[w.lin-yunhui-wutuobang-yundong]], 620 n.204, from Li Chengrui''s article of 1997).'
+        - 'Coale (1984): about 27 million abnormal deaths, 1958–63 ([[w.lin-yunhui-wutuobang-yundong]], 620 n.205, from the same article).'
+        - 'Philip Short (in the Chinese translation of 2004): about 20 million dead of hunger in 1959 and 1960 and 5 million more in 1961, and so 20 to 30 million; for the 20 million he cites Hu Yaobang''s public acknowledgment of the famine in 1980; the 40 to 60 million some others propose he thinks projections from the worst-hit areas ([[w.lin-yunhui-wutuobang-yundong]], 620 and 620 n.206).'
+        - 'Becker, citing Banister: deaths over the normal number in 1958–61 exceed 30 million, the most reliable estimate to be found ([[w.lin-yunhui-wutuobang-yundong]], 621 and 621 n.207, citing [[w.becker-hungry-ghosts]] and [[w.banister-chinas-changing-population]]).'
+        - 'Cao Shuji (2005): 32.458 million abnormal deaths, built from county units grouped in virtual prefectures; by province, in the table Lin Yunhui prints for 1958–62, Sichuan 9.402 million, Anhui 6.33 million, Henan 2.939 million, Hunan 2.486 million, Shandong 1.806 million, Guizhou 1.746 million, Jiangsu 1.527 million ([[w.lin-yunhui-wutuobang-yundong]], 621 and 621 n.208, citing [[w.cao-shuji-da-jihuang]]).'
+        - 'Ding Shu: by the published population figures, 2.12 million abnormal deaths in 1959, 1.96 million of them peasants; 17.78 million in 1960, 11.90 million in 1961 and 2.91 million in 1962; with 1958, over 35 million for the whole Leap ([[w.lin-yunhui-wutuobang-yundong]], 621 and 621 n.209).'
+        - 'Cong Jin (1989): at the net rate of 20 per thousand the population of 1961 should have been 27 million above that of 1959, which with the 13 million by which the population is said to have fallen puts abnormal deaths and lost births in 1959–61 near 40 million ([[w.lin-yunhui-wutuobang-yundong]], 621–22 and 622 n.210, citing [[w.jin-1949-1989-niande-zhongguo]], 272).'
+        - 'Jin Hui (1993): abnormal deaths in 1959–61 perhaps as many as 40.6 million, that is 27.91 million and a further 12.7 million cut from the published population of 1961; three calculations give 13.24, 12.14 and 12.95 million for the cut ([[w.lin-yunhui-wutuobang-yundong]], 622 and 622 n.211).'
+        - 'Yuan Yongxi, ed. (1991): deaths of 9.70 million in 1959 (14.59 per thousand), 16.93 million in 1960 (25.43) and 9.39 million in 1961 (14.24), 36.02 million in all; less 20.61 million at the rate of 1957 (6.87 million, 10.80 per thousand), 15.41 million abnormal deaths ([[w.lin-yunhui-wutuobang-yundong]], 623 and 623 n.213, citing [[w.zhongguo-renkou-1991]], 148–49). Xu Dixin, ed., adds that the count of 1964 is overstated by 6.03 million, dead never removed from the registers, mostly of 1959–61; with them the abnormal deaths are 21.44 million, and the rate of about 1960 rises by about 10 per thousand ([[w.lin-yunhui-wutuobang-yundong]], 623 and 623 n.214, citing [[w.dangdai-zhongguo-de-renkou]], 48–49).'
+        - 'Liu Hongkang, ed. (1991), for Sichuan: 2.3162 million deaths a year on average for 1958–62, 34.03 per thousand; in 1960 3.6474 million, 59.97 per thousand, against an ordinary rate of 7.02 ([[w.lin-yunhui-wutuobang-yundong]], 624 and 624 n.215). Liao Bokang: at Zhongnanhai on June 28, 1962, he told Yang Shangkun that Sichuan had lost 10 million in 1958–60 (the province had 72.157 million by the household registration of 1957 and 62.36 million at the end of 1960) and about 2.5 million in 1961–62, so 12.5 million starved in 1958–62 ([[w.lin-yunhui-wutuobang-yundong]], 624 n.215; see [[cal.1962-06-28.china-leadership-4]]).'
 # --- p. 629
-- cite:
-    id: cal.1960-08-28.china-agriculture
-    item: '[[w.lin-yunhui-wutuobang-yundong]], 629 and 629 n.9 (Hubei''s ten measures on rousing the masses: the three-level accounting with the team as base; forces gathered to the front line of farming; distribution done well, so that over 80 percent of members'' incomes rise that year; strict "three guarantees" rewards and penalties, and the purchase policies; members may farm private plots in moderation; [[w.nongye-jitihua-zhongyao-wenjian]], II, 357–61)'
 - add-words:
     id: cal.1960-08-28.china-agriculture
     after: end
     words: 'Over 80 percent of members'' incomes are to rise that year; members may farm private plots in moderation.'
-    item: '[[w.lin-yunhui-wutuobang-yundong]], 629 and 629 n.9'
-- cite:
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 629'
+- add-words:
     id: cal.1960-09-08.china-agriculture-2
-    item: '[[w.lin-yunhui-wutuobang-yundong]], 629 and 629 n.8 (Guangxi''s ten policies on the countryside: enough basic ration for members; contract output carried out, with rewards for over-output paid; private plots left in full; members'' cash income raised; [[w.nongye-jitihua-zhongyao-wenjian]], II, 353–56)'
+    after: end
+    words: 'Private plots are left in full, and members'' cash income is to rise.'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 629'
+- to-check:
+    id: cal.1960-09-08.china-agriculture-2
+    add: '[[w.nongye-jitihua-zhongyao-wenjian]], 353–56 (cited by [[w.lin-yunhui-wutuobang-yundong]], 629 n.8).'
 - cite:
     id: cal.1960-09-18.china-leadership-5
-    item: '[[w.lin-yunhui-wutuobang-yundong]], 629 (Wang Yanchun, secretary of the Hubei committee''s secretariat, in his report to the provincial committee on the Mianyang trial: the county committee made Tonghaikou commune the point of the policy and fought the "communist wind" twice; the wind blew until the work team entered the village on Sept. 4; the units that blow it run from the province to the small team, and it is deep-rooted)'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 629'
+    'on': 'Wang Yanchun 王延春, secretary … are worst there.'
+- add-words:
+    id: cal.1960-09-18.china-leadership-5
+    after: 'are worst there.'
+    words: 'Since the year before, the county committee has made the commune its point for carrying out policy and has twice fought the "communist wind" there.'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 629'
 - cite:
     id: cal.1960-09-04.china-twelve-articles
-    item: '[[w.lin-yunhui-wutuobang-yundong]], 629 (Wang Yanchun''s report, quoted: the "communist wind" blown "until the work team entered the village, on Sept. 4, when some teams had still not returned members'' private plots")'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 629'
     'on': 'That day some brigades are still taking members'' private plots.'
