@@ -270,6 +270,12 @@ def run(series, only=None):
     from .build import Linker, names_line, names_tokens
     linker = Linker(series)
 
+    # a Names page that shows a namesake's entries (tools/bib/lives.py, joined_problems; the owner, Dec. 9, 2026)
+    if not only:
+        from . import lives as _lives
+        for where, msg in _lives.joined_problems(series, linker):
+            add(WARN, where, msg, _lives.JOINED)
+
     # the calendar's 'Names:' lines: names alone, each settled by the entry's name: tags and the name index
     for lst in series.lists.values():
         if lst.kind != "calendar" or only and lst.key != only:

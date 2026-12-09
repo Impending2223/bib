@@ -1892,14 +1892,39 @@ def series_html(ptrs, text, home, e=None):
 
 def subjects(ptrs, name, ok):
     """[(list, section, entry)]: the series' entries whose subject line ('s') is the person (Part III and the
-    subject entries of Part II), by the name keys, a namesake's suffix left out (ok)."""
+    subject entries of Part II), by the name keys, a namesake's suffix left out (ok). An entry whose subject line is
+    exactly another person's name is that person's, not his: the keys go by surname and first name, so 'Moses,
+    Robert P.' (Bob Moses) and 'Moses, Robert' share one (the owner, Dec. 9, 2026: "many (? most?) of the entries
+    were mistagged"; the sweep in check.py, [names-joined])."""
     out, seen = [], set()
+    by = named_as(ptrs.series)
     for k in ptrs.keys(name)[0]:
         for l, s, e in ptrs.linker.people.get(k, []):
-            if e["id"] not in seen and ok(e.get("s") or ""):
+            if e["id"] not in seen and ok(e.get("s") or "") and mine(by, plain(e.get("s") or ""), name):
                 seen.add(e["id"])
                 out.append((l, s, e))
     return out
+
+
+def named_as(series):
+    """{a name as written: the persons it is a name of}: a subject line that is a name of others only is theirs."""
+    def make():
+        by = defaultdict(set)
+        for p in everyone(series):
+            for n in p["names"] | {p["name"]}:
+                by[n].add(p["name"])
+        return by
+    return cached("names-as-written", make)
+
+
+def mine(by, s, name):
+    """Whether a subject line can be this person's: it is not a name, as written, of others only (with its nickname
+    or without it: 'Butler, Richard A. (Rab)')."""
+    for form in (s, re.sub(r"\s*\([^)]*\)", "", s)):
+        who = by.get(form)
+        if who:
+            return name in who
+    return True
 
 
 def calendar_tagged(series):
@@ -2866,11 +2891,9 @@ def race_people(series):
     return cached("race-people", make)
 
 
-def entry(series, linker, ptrs, p):
-    if isinstance(p, str):
-        p = person_for(series, p)
-    name, names = p["name"], p["names"]
-    sur, given = split_name(name)
+def page_entries(series, ptrs, p):
+    """(Part III and subject entries, calendar entries): what a person's Names page points to."""
+    name = p["name"]
     sfx, strict = person_suffix(series, p)
     # Part III's pointers go by surname and first name: a person Part III does not hold, whose namesake it does
     # (Harry F. Byrd, Jr.; Adlai E. Stevenson III), has none
@@ -2879,6 +2902,45 @@ def entry(series, linker, ptrs, p):
         return es == sfx if es not in ("", "Sr") else not strict
     subs = subjects(ptrs, name, ok)
     cal = calendar_of(ptrs, [x for x in subs if (x[1].code or "").startswith("III")], key_of(name), series)
+    return subs, cal
+
+
+JOINED = "names-joined"
+
+
+def joined_problems(series, linker):
+    """A Names page that shows a namesake's calendar entries (the owner, Dec. 9, 2026, on Bob Moses and Robert Moses:
+    "many (? most?) of the entries were mistagged ... Can we catch it in the future?"). Part III's pointers go by
+    surname and first name, so two persons who share them (Robert P. Moses, Robert Moses) can each draw the other's
+    entries. For each such pair: an entry on one's page that carries the other's name: tag and not his own."""
+    from .congress import Pointers
+    ptrs = Pointers(series, linker)
+    groups = defaultdict(list)
+    for p in everyone(series):
+        ks = ptrs.keys(p["name"])[0]
+        if ks:
+            groups[ks[0]].append(p)
+    out = []
+    for k, ps in groups.items():
+        if len(ps) < 2:
+            continue
+        keys = {key_of(p["name"]) for p in ps}
+        for p in ps:
+            mine = key_of(p["name"])
+            for e in page_entries(series, ptrs, p)[1]:
+                tags = {str(t)[5:] for t in e.get("tags") or [] if str(t).startswith("name:")}
+                theirs = (tags & keys) - {mine}
+                if theirs and mine not in tags:
+                    out.append((e["id"], f"shown on {p['name']}'s Names page, but tagged for {', '.join(sorted(theirs))}"))
+    return out
+
+
+def entry(series, linker, ptrs, p):
+    if isinstance(p, str):
+        p = person_for(series, p)
+    name, names = p["name"], p["names"]
+    sur, given = split_name(name)
+    subs, cal = page_entries(series, ptrs, p)
     if p.get("frus") or p.get("reg"):    # a person FRUS's lists, or the register, alone give: no roster, races or Directory
         rp, e, races = [], None, []
         structured = calendar_sentences(ptrs, cal, key_of(name))
