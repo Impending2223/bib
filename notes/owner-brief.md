@@ -1835,3 +1835,5 @@ One other item is a citation with a named "author," "Xinhua, “乌江最大的�
 Now, for Chinese-language periodical items with a "true" named author, I would ask the author component of the citation be styled "<preferred transliteration, else pinyin> <CJK>, " but I take it that the "Xinhua, " here is merely redundant, and so should be dropped. Right?
 
 This is mostly a script job, right, aside from the translation? Or does transliteration demand some amount of reader compute too? (The questions are immediate, but the job is for the queue.)"
+
+**The same morning:** "What are the conventions on the guillemets, double guillemets, and the right-angled brackets? Are your defaults the standard? Standard or not, I would drop the marks from the periodical title component of the citation." Then: "Go with the Taiwan and Hong Kong standard, the periodical title component of the citations excepted."
