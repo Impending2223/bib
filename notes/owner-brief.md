@@ -1793,3 +1793,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 8, 2026, about 5:12 p.m. PT:** "You should probably put the inventory pass ahead of everything but the audits."
 
 **Dec. 8, 2026, about 5:26 p.m. PT:** "Oh, by inventory I meant inventory of the new additions to the shared Drive folder. Don't stop the collections inventory job, but leave the rest of the work for it at the bottom of the queue."
+
+**Dec. 8, 2026, about 6:10 p.m. PT:** "I think you overread my \"ahead\". I don't ordinarily intend it as a blocker or dependency. Context cues. Does it make sense to treat this as a blocker or dependency? Please run the check, build, PR, and merge concurrently. Continue with the rest of the queue. (That shouldn't wait on the check, build, PR, or merge, should it? Those should be running in the background, AIUI, no?) I'd like to get to the read flags."

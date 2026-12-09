@@ -1248,3 +1248,10 @@ The owner: "Oh, by inventory I meant inventory of the new additions to the share
 - Ruled: the inventory of the files added to the shared folder "1968 series: sources for Claude" since the Dec. 1 inventory goes ahead of everything but the audits, as ruling 141 set the collections inventory. It is made as the Dec. 1 one was: a Sonnet agent lists, cards and sorts into the reading plan; an Opus agent checks the cards and the doubtful items.
 - The collections inventory's Sonnet pass, already running, runs to its end. Its Opus check and anything else it leaves go to the bottom of the queue.
 - Defaults taken: the Drive inventory starts at once, beside the collections pass, since neither is a reading and the owner asked that the running job not be stopped. Its files carry no date in their names (the owner, Dec. 6): the rows go to a running `notes/drive-inventory.tsv` and `notes/drive-cards.tsv`, each row dated, and the note to `notes/proposals/drive-additions.md`. The check, background build and PR wait behind the Drive inventory and its check.
+
+## 143. "Ahead" sets an order, not a wait (Dec. 8, 2026; amends 141 and 142)
+
+The owner: "I think you overread my \"ahead\". I don't ordinarily intend it as a blocker or dependency. Context cues. ... Please run the check, build, PR, and merge concurrently. Continue with the rest of the queue. ... I'd like to get to the read flags."
+- Ruled: where the owner puts one item "ahead" of another, the first is started first; the second does not wait for it to finish unless it needs its result. Rulings 141 and 142's "wait behind" is withdrawn.
+- The check, build, PR and merge run in the background, in a worktree of their own at the branch's head, and the queue goes on beside them.
+- Default taken: the read flags (item 7) are taken up next, ahead of the script jobs (items 4–6), since the owner asked to get to them and CLAUDE.md puts layout before token-heavy work. The script jobs follow. The Drive inventory's Opus check runs on in the background. Ruling 140's rule stands for heavy reading: no two heavy readings at once.

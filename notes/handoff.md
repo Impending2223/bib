@@ -35,7 +35,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 1a. The inventory of the files added to the shared Drive folder since Dec. 1 (ruling 142): brief `notes/briefs/drive-inventory.md`, a Sonnet agent (done Dec. 8: 616 files, 96 new cards, proposed batch S2 for 375 Wilson Center documents); then the check, `notes/briefs/drive-inventory-check.md`, an Opus agent. The rows to `notes/drive-inventory.tsv` and `notes/drive-cards.tsv`; the note `notes/proposals/drive-additions.md`, sent to the owner.
 1b. The 24 entries dated 1960–65 that the e–h audit names as missed by batches a–d (`notes/threads/new/ind-2-audit.md`): a Sonnet reader, then an Opus audit, then their rows applied.
 2. ~~The audit of the Center's April 1961, then its merge.~~ Done (below).
-3. `./bib check`, a background build, a PR to main.
+3. `./bib check`, a background build, a PR to main, and its merge: running in the background from Dec. 8, 6:15 p.m. (ruling 143; the session's `shipit.sh`, in a worktree at the branch head). Item 7, the read flags, next (ruling 143), then items 4–6.
 
 **B. Ruling 115's item 1: the script jobs** (no readers; nothing else heavy running beside them).
 4. Transliterated names in italics with no dot in their characters (about 832 phrases): mark the names a script can tell from titles.
