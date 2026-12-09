@@ -13,10 +13,10 @@ Begun 01:09 UTC Dec. 8. The usage limit stopped the work during the rewrite of t
 
 ## Counts
 
-- The reader's patch: 100 ops: 79 adds, 11 cites, 9 add-words, 1 edit.
+- The reader's patch: 101 ops: 79 adds, 12 cites (its report says 11), 9 add-words, 1 edit.
 - The patch now: 117 ops: 90 adds, 12 cites, 11 add-words, 2 edits, 1 check, 1 `names` op. 38 `follows` links.
 - Adds: 14 of the reader's struck (below), 2 re-claimed under ids that match their dates, the rest kept, most of them changed; 25 new, each claimed in the ledger (27 claims with the 2 re-claimed).
-- Cites: 10 of the 11 kept, 1 struck (Deng's drafting of Apr. 19); 1 new (Gu Mu's inspection, on the tree's entry). Add-words: 9 kept, 4 of them rewritten; 2 new. Edits: the reader's Apr. 9 edit rewritten; 1 new (Gu Mu's inspection).
+- Cites: 11 of the 12 kept, 1 struck (Deng's drafting of Apr. 19); 1 new (Gu Mu's inspection, on the tree's entry). Add-words: 9 kept, 4 of them rewritten; 2 new. Edits: the reader's Apr. 9 edit rewritten; 1 new (Gu Mu's inspection).
 - `./bib patch-check`: 0 errors, 145 warnings (same-day "one event?" notices, which are all distinct events; polity tags). `./bib fields --patch`: 90 entries, 0 findings. `leaveouts.py`: 0 lines on the reader's note and on this one.
 
 ## Struck, and the ledger claims dropped
@@ -82,6 +82,6 @@ All 16 claims were dropped with `./bib ledger drop`.
 
 ## What waits
 
-- The days of the undated reports and states (Checks on the entries), and the places of the ministries (Peking with "Check: the place", ruling 126).
+- Checks on the entries, for other records to settle: the days of the undated reports and states, and the places of the ministries, set at Peking by ruling 126.
 - Whether the national planning conference is the Ninth; whether Deng's instruction is that of Jan. 24; the subject of the telephone conference of Apr. 16.
 - Under R0 nothing was disregarded but what R1 excludes: the 1955 cooperative-fund loans and the Bank's credit system of 1958 stand only as figures in the lines, before the span.
