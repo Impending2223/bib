@@ -245,3 +245,42 @@ Pages left from the Opus audit of the 1960 runs: printed 584, 594–97, 601, 608
 ## Pages left
 
 None of the assigned pages. Pp. 535 and 536 were cited by an earlier run (535–36 n.52) but not read whole by any run before this one; this run read p. 536 only.
+
+## Run v4-1960g (Claude, Sonnet, Dec. 9, 2026; patch `inbox/2026-12-09-cuhk-v4-1960g.yaml`)
+
+**Pages read.** Printed pp. 535, 536 and 537 whole as page images, footnotes included, and p. 534 for where the Mao passages of p. 535 begin. The items were those the audit of run v4-1960f left (`notes/leftovers/cuhk-v4-1960f-audit.md`): p. 535 whole, and Deng Liqun's remark on p. 536 that Hu Sheng's selection circulated widely in the Cultural Revolution.
+
+**Mapping.** PDF page = printed page + 15 (p. 535 is PDF 550), checked on the page numbers printed on the images.
+
+**What p. 535 holds.** Its top is the end of section 2's run of Mao's reading talks: distribution by need comes by steps, the main goods first (nn.47–48); Liu Shaoqi's remarks on distribution by labor, the supply system and distribution by need, with the watch example and half supply, half wages (n.49); Mao on the universality of contradiction, the textbook's failure to admit class struggle at home, and the chief contradiction of socialism as two roads and two classes (nn.50–51). Section 3 then opens with Deng Liqun's recollection of the Hangzhou notes (continued on 536).
+
+**Entered (1).** `cal.1966.china-propaganda`: Deng Liqun's account that Hu Sheng's selection of Mao's reading talks circulated widely in China and abroad in the Cultural Revolution (536). Dated 1966 (the Cultural Revolution's first year), `when` "1966–76, the Cultural Revolution", with a Check on the years and the editions. The pending `cal.1960-01.china-propaganda-2` of run v4-1960f already holds the sentence in its note: once that entry is merged, the merger should point the new entry back to it ("See [[cal.1960-01.china-propaganda-2]]"), which patch-check refused while that entry was unmerged.
+
+**Cited and added to.**
+- `cal.1960-02-09.china-mao`: the two Mao passages of 535 added to the line by `add-words` (distribution by need by steps; social contradiction as the driving force; the textbook's failure to admit class struggle and the struggle of socialism and capitalism; the chief contradiction as two roads and two classes), with the proof copy's pages 121, 283, 474–75 and 800 under "To check:" (the note's own list there already had 800–801).
+- `cal.1960-02-09.china-leadership`: p. 536 cited for the finish on Feb. 9, Tao Zhu and Hu Qiaomu joining, and the earlier reading at Hangzhou and on the train; the entry had cited only "536 n.52", and note 52 (on p. 537) only names the postscript (R35a).
+- `cal.1960-01-07.china-leadership`: p. 536 cited for the Shanghai meeting (Jan. 7 to 17), on its first sentence.
+
+**Disagreement (a variant).** `cal.1960-02-09.china-leadership` places the finish at Jijingkeng, Guangzhou; Deng Liqun's postscript as Lin quotes it says Baiyun Shan, Guangzhou. The entry already carried this variant for the *Mao Zedong zhuan*; the same reading is now added for Lin (536).
+
+**The audit (Claude, Opus, Dec. 9, 2026; `notes/leftovers/cuhk-v4-1960g-audit.md`).** Pp. 530, 534, 535, 536 and 537 read again as images. The new entry `cal.1966.china-propaganda` kept (an event the page dates, loosely), its line reworded and its "Made public" and "Circulated in China" sentences struck (the circulation was public). The two cites on p. 536 replaced by edits that correct the old pinpoints "536 n.52" and "535–36 n.52" (note 52 is on p. 537 and only names the postscript). The Mao add-words now take in the supply-system passage of 534–35 (n.47). Liu Shaoqi's remarks (n.49) moved from a lead to R1, with a reading of the Liu *nianpu* left for a Sonnet reader.
+
+**Looked for in the tree and not added again.** Deng's conveying in the Shanghai groups, Zhou's report to Mao, the Hu Sheng selection, the ministries' reading, Lu Dingyi's meeting, the Party School session and the talk to the Public Security Ministry's Party group are all in run v4-1960f's patch (`cal.1960-01-07.china-shanghai-1960`, `cal.1960-01-12.china-leadership-5`, `cal.1960-02.china-leadership-14`, `-15`, `-16`, `cal.1960-01.china-propaganda-2`, `cal.1960-03.china-propaganda-6`, `-7`, `-8`), not edited here. Mao's Feb. 9 finish and the textbook reading are in `cal.1960-02-09.china-leadership` and `cal.1960-02-09.china-mao`.
+
+## Passed over (R44), run v4-1960g
+
+- p. 535 n.49: Liu Shaoqi's remarks in discussing the textbook (distribution by labor "long live", the supply system as the road to distribution by need, clothing and food first, half supply and half wages). The reader passed them over as a lead for want of a date. The audit changed the ground: the book's only time for Liu's reading of the textbook is his reading group at Yaxian, Hainan, Nov. 2–22, 1959 (530), before the span (R1). A Sonnet reader is to read the Liu Shaoqi *nianpu* for the remarks' date; if it puts them in the span, they are an entry (`notes/leftovers/cuhk-v4-1960g-audit.md`).
+- p. 536: Deng's daily recording at Hangzhou with Mei Xing and the collecting of the notes into a booklet before leaving Hangzhou, which Hu Sheng and Tian Jiaying read through with small changes: before Jan. 4, 1960, so before the span (R1). The page gives no day for the reading by Hu and Tian beyond "before leaving Hangzhou".
+- p. 536: the departure from Hangzhou on Jan. 4 and the handing of the record to the Central Office on the train at Shanghai on the afternoon of Jan. 5, with its printing and distribution to the Politburo Standing Committee, as chapter 33 was finished: before the span (R1), as the audit of v4-1960f ruled.
+
+## Leads (R50), run v4-1960g
+
+- None. (The reader's lead on Liu Shaoqi's remarks, 535 n.49, is now a row of Passed over under R1, with a first reading of the Liu Shaoqi *nianpu*, a source in hand, waiting for a Sonnet reader: the audit's note.)
+
+## Works with no card, run v4-1960g
+
+- *Pipan ziliao: Zhongguo Heluxiaofu Liu Shaoqi fangeming xiuzhengzhuyi yanlun ji* 批判資料——中國赫魯曉夫劉少奇反革命修正主義言論集 (editor, place and year not given on p. 535 n.49; pp. 115, 123 cited). The catalogue's `w.zhongguo-heluxiaofu-liu-shaoqi` is a different title.
+
+## Pages left
+
+None of the assigned items.

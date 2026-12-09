@@ -110,11 +110,10 @@ Mao to his nurse Wu Xujun 吴旭君, on the resistance to him and on whom he can
 
 ## Works cited with no card
 
-- Gong Guzhong et al., eds., *Mao Zedong hui Hunan jishi (1953–1975)* (Changsha: Hunan chubanshe, 1993), cited by Qian 409 n.14. The card `w.guzhong-mao-zedong-hui-hunan` may be this work. I did not check it.
 - *Chen Yun zhuan* (2005), cited by Qian 407 n.11. I did not check for a card, and f no longer cites the passage.
 - The four the first audit named: Luo Diandian, *Hongse jiazu dang'an*; Li Danhui, ed., *Zhongguo yu Yindu zhina zhanzheng*; Tao Wenzhao, *Zhong-Mei guanxi shi 1949–1972*; Shen Rong, *Hongse jiyi*.
 
-Cong Jin, *Quzhe fazhan de suiyue*, is `w.jin-1949-1989-niande-zhongguo` (1989), and the patch now uses that card. Qian's *Mao Zedong zhuan* is `w.xianzhi-mao-zedong-zhuan-1949` (2003).
+Gong Guzhong et al., *Mao Zedong hui Hunan jishi* (Qian 409 n.14), has a card: `w.guzhong-mao-zedong-hui-hunan`. Cong Jin, *Quzhe fazhan de suiyue*, is `w.jin-1949-1989-niande-zhongguo` (1989), and the patch now uses that card. Qian's *Mao Zedong zhuan* is `w.xianzhi-mao-zedong-zhuan-1949` (2003).
 
 ## Rulings
 
