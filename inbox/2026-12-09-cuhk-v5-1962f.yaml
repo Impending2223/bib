@@ -1118,9 +1118,6 @@ ops:
     after: end
     words: ' He quotes the old saying that harmony is precious, and says the Chinese long for peace as the drought for rain. China seeks peaceful coexistence of different social systems under the Five Principles, would settle all international disputes by negotiation and not by force, and is willing to sit down and talk with the Americans; friendship with the Soviet Union and the socialist countries is its highest international duty.'
     item: '[[w.qian-xiangli-lishi-de-bianju]], 263–64'
-- check:
-    id: cal.1962-07-09.china
-    text: 'Check: Qian Xiangli, 264, has the World Peace Council, after the speech, move to give the Chinese delegation a gold medal; the book gives no day.'
 - cite:
     id: cal.1961-12-31.china-leadership
     item: '[[w.qian-xiangli-lishi-de-bianju]], 265 (Qian dates the talk Dec. 25)'
@@ -1314,11 +1311,23 @@ ops:
     text: 'Check: Qian Xiangli, 175, gives over 9.4 million staff and 10.48 million town people cut in 1962, against 8.6 million workers and staff here.'
 - add:
     entry:
-      id: cal.1965.china-economy-4
-      when: '1965'
-      date: '1965'
-      thread: china-economy
-      place: shanghai
-      c: 'Shanghai 上海 prices, a market jin: pork 96 fen, eggs 78 fen, ribbonfish 30 fen.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 287 and n.2. To check: Wang Yanqian 王延謙, ed., *Woguo jin qishi nian wujia jianshi (ziliao)* 《我國近七十年物價簡史（資料）》 (Shanghai: Shanghai shi qiye guanli xiehui caimao fenhui, n.d.), 187 (cited by [[w.qian-xiangli-lishi-de-bianju]], 287 n.2). Check: the month and the day; the book gives the year only.'
-      tags: [polity:prc, vis:only:prc, city:shanghai]
+      id: cal.1962-07.china-foreign
+      when: July, after the 9th
+      date: '1962-07'
+      at: after 1962-07-09
+      thread: china-foreign
+      also: [soviet-union]
+      c: The World Peace Council moves to give the Chinese delegation to the Moscow disarmament congress a gold medal.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 264. See [[cal.1962-07-09.china]]. Check: the day, and whether the medal was given; the book says only that the Council proposed it, after Mao Dun''s speech.'
+      tags: [polity:prc, vis:only:prc, ok:fields-at, ok:fields-place]
+- add:
+    entry:
+      id: cal.1961-02.china-foreign
+      when: Feb., about the 14th
+      date: '1961-02'
+      at: after 1961-02-13
+      thread: china-foreign
+      also: [soviet-union]
+      c: Thirteen large cities hold evening gatherings of a thousand each for the eleventh anniversary of the Sino-Soviet treaty.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 248. See [[cal.1961-02-14.china-leadership-6]]. Check: the day and the cities; the book names none and sets the gatherings after the banquet of Feb. 14.'
+      tags: [polity:prc, vis:only:prc, ok:fields-at, ok:fields-place, ok:fields-time]
