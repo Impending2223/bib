@@ -29,3 +29,7 @@ No work lacks a card. The speech and the U.N. records are linked records, not ca
 ## R59
 
 Passed over: none on an R18 ground. Pinpoints are printed pages (U.N. 57–61, 67; 55). Names and tags match each line's text (the prisoners' entry names no one tagged).
+
+## Audit
+
+Audited Dec. 9, 2026: `notes/leftovers/small-readings-q-audit.md`. The audit corrected the patch in place and added the entries the pages report that this note did not enter.

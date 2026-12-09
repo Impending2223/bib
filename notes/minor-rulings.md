@@ -354,3 +354,19 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 160. A public reaction with no actor of its own goes into the entry of the act it reacts to (Dec. 9, 2026). Open.
 
 - The default, taken by the Opus audit of Li Zhisui part 2e: the wide notice that Jiang Qing's *Renmin ribao* photograph of Sept. 30, 1962 drew (Li, English 401, Chinese 387) is not an entry of its own. Its words go into the photograph's entry (`cal.1962-09.china-leadership-2`), and Li's later judgment of it into a Commentary gloss on `cal.1962-09-29.china-leadership`. To overrule: enter the reaction as its own entry, month-dated, from the reader's version of the patch (`inbox/2026-12-09-li-zhisui-2e.yaml` before the audit; `notes/leftovers/li-zhisui-2e-audit.md`).
+
+## 161. Harriman's meeting with Khrushchev of July 26, 1963 stays one entry past ruling 114's length (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audits of CUHK runs v5-1962j and v5-1962k: the sitting is one event, so its China passages and its Germany passages (FRUS 1961–63 VII doc. 354; XV doc. 201) stay in one entry, `cal.1963-07-26.china-nuclear-diplomacy`, filed also under `berlin-and-vienna`. With runs g, j and k merged its line runs past 300 words, over ruling 114's 100. The question for the owner: should it become a parent entry with a China subentry and a Germany subentry? Where it applies: this entry, and any sitting whose record covers several matters at this length.
+
+## 162. A source's reading set inside a calendar line is taken out of the line (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audit of CUHK run v5-1962f (Qian, pp. 279, 287): words such as "Qian Xiangli has ..." or "Qian Xiangli adds ..." inside `c` are taken out. The words go in as the act's own, and the source's day, where it differs, goes to a variant. Where it applies: any calendar line that names the work it was read from.
+
+## 163. "X has no name entry" is not written in an entry's note (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audits of CUHK runs v5-1962f and v5-1964-65l: the site prints the note, so a sentence saying a person lacks a name entry is cut from it. The person is listed in the audit's note for the session to add to `sources/people.yaml`. Where it applies: every entry note.
+
+## 164. An id the ledger offers that an earlier merge deleted is not used (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audit of CUHK run v5-1962f (p. 250): run e added `cal.1964.china-foreign` and run g's merge deleted it, so the next free number was taken (`cal.1964.china-foreign-3`), since a deleted id is never reused (CLAUDE.md, "Do not"). Where it applies: any claim the ledger offers after a merge deleted that id.
