@@ -1,5 +1,5 @@
 patch: 2026-12-09-small-readings-f
-by: small-readings reader F (Sonnet), Dec. 9, 2026
+by: small-readings reader F (Sonnet), Dec. 9, 2026; audited and corrected in place (Opus), Dec. 9, 2026
 ops:
 - add:
     entry:
@@ -8,53 +8,57 @@ ops:
       date: '1960-09-10'
       thread: laos
       place: washington
-      c: State would regret violence that destroyed unity in Laos, disclaims any desire to intervene, and warns "any other outside power" against intervening.
-      n: '[[w.department-of-state-bulletin]], [Sept. 26, 1960, 499](https://archive.org/details/departmentofstat431960unit/page/499/mode/1up) (Department Statement, press release 527, Sept. 10). See [[cal.1960-09-10.laos]].'
-- add:
-    entry:
-      id: cal.1960-03-15.cuba-bay-of-pigs
-      when: Mar. 15
-      date: '1960-03-15'
-      thread: cuba-bay-of-pigs
-      c: The Special Group meets to consider the CIA's draft plan for the overthrow of the Castro regime.
-      n: See [[cal.1960-03-14.cuba]].
-      tags: &id001
-      - name:castro-fidel
+      c: 'State, on broadcasts of a revolution under Boun Oum and Phoumi: the U.S. has backed Laos''s constituted governments against Communist encroachment and would regret violence that destroyed unity and so raised that danger; it has no desire to intervene; it would be "immediately concerned" were "any other outside power" to intervene. No danger to Americans reported.'
+      n: '[[w.department-of-state-bulletin]], [Sept. 26, 1960, 499](https://archive.org/details/departmentofstat431960unit/page/499/mode/1up) (Department Statement, press release 527, Sept. 10). [FRUS 1958–60, XVI, doc. 392](https://history.state.gov/historicaldocuments/frus1958-60v16/d392) (editorial note: the release of Sept. 10, after Herter''s call to Goodpaster at 12:50 p.m., in which he read the statement out). See [[cal.1960-09-10.laos]]. Names: Boun Oum, Phoumi.'
+      src:
+        c: a027d4f1
+        rows:
+        - 'w.department-of-state-bulletin [Sept. 26, 1960, 499]: all'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d392: date'
+      tags:
+      - name:boun-oum-na-champassak
+      - name:phoumi-nosavan
 - add:
     entry:
       id: cal.1960-03-16.cuba-bay-of-pigs
       when: Mar. 16
       date: '1960-03-16'
       thread: cuba-bay-of-pigs
-      c: 'The 5412 Committee''s paper, "A Program of Covert Action against the Castro Regime": replace the regime with one more devoted to the Cuban people and more acceptable to the U.S., avoiding any appearance of U.S. intervention. Four courses: a unified Cuban opposition outside Cuba; a "gray" radio station, probably on Swan Island; a covert intelligence and action organization in Cuba; a paramilitary force trained outside, six months at least, probably eight. The CIA to be authorized to carry it out. The committee discusses the plans, the first objective the opposition. Fursenko and Naftali: the CIA reported the opposition could be formed in two months.'
-      n: 'Made public: in part, *Declassified Documents*, 1985 (FRUS''s source note); in full, FRUS 1958–60, VI (1991). See [[cal.1960-03-15.cuba-bay-of-pigs]].'
+      c: 'The 5412 Committee''s paper, "A Program of Covert Action Against the Castro Regime": replace the regime with one "more devoted to the true interests of the Cuban people and more acceptable to the U.S.," avoiding any appearance of U.S. intervention. Four courses: a unified Cuban opposition, declared, outside Cuba; a "gray" radio station, probably on Swan Island; a covert intelligence and action organization in Cuba; a paramilitary force outside Cuba, its cadres trained outside the U.S., six months at least, probably eight. The CIA to be authorized to carry it out. The committee discusses the plans, the first objective the opposition. Fursenko and Naftali: the CIA reported the opposition could be formed in two months.'
+      n: 'Made public: in part, *Declassified Documents*, 1985 (FRUS''s source note); FRUS 1958–60, VI (1991), parts still withheld. See [[cal.1960-03-14.cuba]].'
       place: washington
-      tags: *id001
+      tags:
+      - name:castro-fidel
 - add:
     entry:
       id: cal.1960-03-21.cuba-bay-of-pigs
       when: Mar. 21
       date: '1960-03-21'
       thread: cuba-bay-of-pigs
-      c: The 5412 Committee approves the CIA's four-part plan for action against Castro. Eisenhower had approved it in principle four days before.
-      n: See [[cal.1960-03-16.cuba-bay-of-pigs]], [[cal.1960-03-17.cuba]].
-      tags: *id001
+      c: The 5412 Committee approves the CIA's four-part plan for action against Castro.
+      n: 'Made public: [[w.watson-into-the-missile-age]] (1997). See [[cal.1960-03-16.cuba-bay-of-pigs]], [[cal.1960-03-17.cuba]].'
+      tags:
+      - name:castro-fidel
 - add:
     entry:
       id: cal.1960.cuba-bay-of-pigs
       when: 1960, after Mar. 17
       date: '1960'
       thread: cuba-bay-of-pigs
+      also:
+      - latin-america
       c: Guatemala's president secretly agrees that the Cuban exiles may train at remote camps in his country.
       n: See [[cal.1960-03-17.cuba]].
       at: after 1960-03-17
+      tags:
+      - name:ydigoras-fuentes-miguel
 - edit:
     id: cal.1960-09-10.laos
     base: 24a860e2
     kind: reword
     set:
       c: At Savannakhet, Prince Boun Oum and General Phoumi Nosavan proclaim a "revolution" against Souvanna Phouma's government.{1}
-      n: '[FRUS 1958–60, XVI, doc. 394](https://history.state.gov/historicaldocuments/frus1958-60v16/d394) (synopsis, Sept. 13, for the first sentence only: Phoumi''s intention to start a revolution; Boun Oum''s joining). FRUS 1958–60, XVI, docs. [391](https://history.state.gov/historicaldocuments/frus1958-60v16/d391) (Vientiane''s 502: Phoumi on the revolution to be announced at noon in Boun Oum''s name), [392](https://history.state.gov/historicaldocuments/frus1958-60v16/d392), [396](https://history.state.gov/historicaldocuments/frus1958-60v16/d396) (NSC, Sept. 15). [[w.watson-into-the-missile-age]], 651 (Boun Oum''s proclamation, Sept. 10); [[w.poole-joint-chiefs-of-staff]], 122 (Phoumi joined Boun Oum and on Sept. 10 announced a rival government); [[w.ball-past-has-another-pattern]], 362 (Phoumi takes the Royal Laotian Army to Savannakhet in September 1960, proclaims a new government and denounces Souvanna; not Boun Oum or the day); [[w.guan-vietnamese-communists-relations-with]], 164 (Phoumi Nosavan broadcasts from Savannakhet the formation of a Revolutionary Committee under Prince Boun Oum). The hour: FRUS 1958–60, XVI, doc. 391 n.5 (Vientiane''s 501). To check: Vientiane''s telegram 501, Sept. 10, 1960, OSD Hist., and the [*New York Times*, Sept. 12, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/12/issue.html) (cited by [[w.watson-into-the-missile-age]], 651 n.133). See [[cal.1960-08-09.laos]]. Names: Boun Oum na Champassak, Phoumi Nosavan, Souvanna Phouma.'
+      n: '[FRUS 1958–60, XVI, doc. 394](https://history.state.gov/historicaldocuments/frus1958-60v16/d394) (synopsis, Sept. 13: Phoumi''s intention to start a revolution; Boun Oum''s joining). FRUS 1958–60, XVI, docs. [391](https://history.state.gov/historicaldocuments/frus1958-60v16/d391) (Vientiane''s 502: Phoumi on the revolution to be announced at noon in Boun Oum''s name), [392](https://history.state.gov/historicaldocuments/frus1958-60v16/d392) (the Department''s release on a "revolution" by Boun Oum and Phoumi against the Souvanna Phouma government), [396](https://history.state.gov/historicaldocuments/frus1958-60v16/d396) (NSC, Sept. 15). [[w.department-of-state-bulletin]], [Sept. 26, 1960, 499](https://archive.org/details/departmentofstat431960unit/page/499/mode/1up) (State''s statement of Sept. 10: broadcasts report a revolution headed by Boun Oum, Phoumi heading its military committee; not Savannakhet or Souvanna). [[w.watson-into-the-missile-age]], 651 (Boun Oum''s proclamation, Sept. 10); [[w.poole-joint-chiefs-of-staff]], 122 (Phoumi joined Boun Oum and on Sept. 10 announced a rival government); [[w.ball-past-has-another-pattern]], 362 (Phoumi takes the Royal Laotian Army to Savannakhet in September 1960, proclaims a new government and denounces Souvanna; not Boun Oum or the day); [[w.guan-vietnamese-communists-relations-with]], 164 (Phoumi Nosavan broadcasts from Savannakhet the formation of a Revolutionary Committee under Prince Boun Oum). The hour: FRUS 1958–60, XVI, doc. 391 n.5 (Vientiane''s 501). To check: Vientiane''s telegram 501, Sept. 10, 1960, OSD Hist., and the [*New York Times*, Sept. 12, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/12/issue.html) (cited by [[w.watson-into-the-missile-age]], 651 n.133). See [[cal.1960-08-09.laos]]. Names: Boun Oum na Champassak, Phoumi Nosavan, Souvanna Phouma.'
       tags:
       - name:boun-oum-na-champassak
       - name:phoumi-nosavan
@@ -65,6 +69,8 @@ ops:
         rows:
         - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d394: 1'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d391: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d392: 1'
+        - 'w.department-of-state-bulletin [Sept. 26, 1960, 499]: 1, date'
         - 'w.watson-into-the-missile-age 651: 1'
         - 'via w.watson-into-the-missile-age 651 n.133a: 1'
         - 'via w.watson-into-the-missile-age 651 n.133b: 1'
@@ -76,21 +82,26 @@ ops:
     add:
     - cal.1960-09-10.laos
     basis: '[[w.department-of-state-bulletin]], 499 (the statement answers broadcasts that "a revolution has started" under Boun Oum)'
+- add-words:
+    id: cal.1960-03-14.cuba
+    after: end
+    words: The group considers the CIA's draft plan for the overthrow of the Castro regime.
+    item: '[[w.fursenko-one-hell-of-a]], 43 (the Special Group meets on the CIA''s draft plan, dated Mar. 15)'
 - cite:
-    id: cal.1960-03-15.cuba-bay-of-pigs
-    item: '[[w.fursenko-one-hell-of-a]], 43 (the meeting, Mar. 15, on the CIA''s draft plan)'
-- check:
-    id: cal.1960-03-15.cuba-bay-of-pigs
-    text: 'Check: Fursenko and Naftali give Mar. 15 on Jackson''s internal history; the Church Committee''s minutes record a Special Group meeting on Mar. 14, [[cal.1960-03-14.cuba]], on Castro''s disappearance: whether one meeting.'
+    id: cal.1960-03-14.cuba
+    item: '[[w.sen-church-alleged-assassination-plots]], 115–16 (Gray''s testimony, July 9, 1975: the meetings of Mar. 10 and Mar. 14 dealt with plans to overthrow the Castro government; the general covert action plan came out of the March meetings)'
+    'on': The group considers the CIA's draft plan for the overthrow of the Castro regime.
+- variant:
+    id: cal.1960-03-14.cuba
+    field: date
+    value: '1960-03-15'
+    witness: w.fursenko-one-hell-of-a
+    reads: The Special Group "met on March 15 to consider the CIA's draft plan"
+    at: '43'
 - to-check:
-    id: cal.1960-03-15.cuba-bay-of-pigs
+    id: cal.1960-03-14.cuba
     add:
     - Jackson, "Allen Welsh Dulles as Director of Central Intelligence," vol. 3, "Covert Activities," 116, CIA internal history (cited by [[w.fursenko-one-hell-of-a]], 43 n.33)
-- names:
-    id: cal.1960-03-15.cuba-bay-of-pigs
-    add:
-    - Castro
-    tags: *id001
 - primary:
     id: cal.1960-03-16.cuba-bay-of-pigs
     text: '[FRUS 1958–60, VI, doc. 481](https://history.state.gov/historicaldocuments/frus1958-60v06/d481) (the paper, Washington, Mar. 16; Eisenhower Library, Project "Clean Up" Records, Cuba).'
@@ -103,29 +114,35 @@ ops:
     id: cal.1960-03-16.cuba-bay-of-pigs
     item: '[[w.fursenko-one-hell-of-a]], 44 (the CIA''s report: the opposition in two months, the paramilitary group in six to eight)'
     'on': 'Fursenko and Naftali: the CIA reported the opposition could be formed in two months.'
+- check:
+    id: cal.1960-03-16.cuba-bay-of-pigs
+    text: 'Check: the two months. The paper as FRUS prints it gives two months for a small air resupply capability, not for the opposition; at the meeting of Mar. 17 Dulles gives about one month for the opposition ([FRUS 1958–60, VI, doc. 486](https://history.state.gov/historicaldocuments/frus1958-60v06/d486)).'
 - names:
     id: cal.1960-03-16.cuba-bay-of-pigs
     add:
     - Castro
-    tags: *id001
+    tags:
+    - name:castro-fidel
 - cite:
     id: cal.1960-03-21.cuba-bay-of-pigs
     item: '[[w.watson-into-the-missile-age]], 764 (the 5412 Committee approves the plan on Mar. 21, four days after the President''s approval in principle; its four parts)'
 - check:
     id: cal.1960-03-21.cuba-bay-of-pigs
-    text: 'Check: the day; Watson alone dates the approval Mar. 21 among the sources read.'
+    text: 'Check: the day. Watson alone dates the approval Mar. 21 among the sources read; the paper is the committee''s own, of Mar. 16 ([FRUS 1958–60, VI, doc. 481](https://history.state.gov/historicaldocuments/frus1958-60v06/d481)), and the Cuba Study Group has it "indorsed by the Special Group" with no date ([FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), par. 1).'
 - to-check:
     id: cal.1960-03-21.cuba-bay-of-pigs
     add:
     - Burke, memorandum for the record, Mar. 18, 1960, Burke papers, NHC, and Lansdale, memorandum for the record, Mar. 25, 1960, ATSD(SO) files (cited by [[w.watson-into-the-missile-age]], 764 n.147)
+    - '[[w.wyden-bay-of-pigs]], 19–25 (cited by [[w.watson-into-the-missile-age]], 764 n.147)'
 - names:
     id: cal.1960-03-21.cuba-bay-of-pigs
     add:
     - Castro
-    tags: *id001
+    tags:
+    - name:castro-fidel
 - cite:
     id: cal.1960.cuba-bay-of-pigs
-    item: '[[w.poole-joint-chiefs-of-staff]], 108 (after the approval of Mar. 17: "Secretly" the president agrees; not named)'
+    item: '[[w.poole-joint-chiefs-of-staff]], 108 (after the approval of Mar. 17: "Secretly" the president of Guatemala agrees; not named)'
 - check:
     id: cal.1960.cuba-bay-of-pigs
     text: 'Check: the day; Poole gives no date, only the sentence after the approval of Mar. 17.'

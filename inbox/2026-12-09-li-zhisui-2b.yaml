@@ -196,6 +196,7 @@ ops:
 - cite:
     id: cal.1966-02-12.china-leadership-2
     item: '[[w.zhisui-private-life-of-chairman]], 449 (the Outline Report circulated Feb. 12 with the Center''s commentary)'
+    'on': The Center circulates the Outline Report on the academic discussion.
 - add:
     entry:
       id: cal.1966-02-12.china-mao-cr
@@ -205,9 +206,27 @@ ops:
       c: 'Mao, the night the Outline Report goes out, tells Li Zhisui what he said before was right: reactionaries do not fall unless hit hard. By Li Zhisui''s account.'
       n: '[[w.zhisui-private-life-of-chairman]], 449. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966-02-12.china-leadership-2]]. Names: Mao Zedong, Li Zhisui. Check: the hour; Li has "the night".'
       place: wuhan
-      time: 1966-02-12T12:00Z
       time_zone: Asia/Shanghai
-      time_approx: true
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:mao-zedong
+      - name:li-zhisui
+      time_range:
+      - 1966-02-12T14:00Z
+      - 1966-02-12T16:00Z
+      time_band: night
+      follows:
+      - cal.1966-02-12.china-leadership-2
+- add:
+    entry:
+      id: cal.1966-02.china-mao
+      when: Feb., late
+      date: 1966-02
+      thread: china-mao
+      c: At Wuhan Mao hears noises in the attic of the East Lake guesthouse. The guards set traps and catch two wildcats. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 450–51. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui. Check: the day; Li puts it about a week after Feb. 12.'
+      place: wuhan
       tags:
       - polity:prc
       - vis:only:prc
@@ -215,13 +234,15 @@ ops:
       - name:li-zhisui
 - add:
     entry:
-      id: cal.1966-02.china-mao
+      id: cal.1966-02.china-mao-4
       when: Feb., late
       date: 1966-02
       thread: china-mao
-      c: At Wuhan Mao hears noises in the attic of the East Lake guesthouse. The guards trap two wildcats; Mao still wants to leave, and within hours the party sets out for Hangzhou. By Li Zhisui's account.
-      n: '[[w.zhisui-private-life-of-chairman]], 450–51. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui. Check: the day; Li puts it about a week after Feb. 12. The calendar has Mao at Wuchang to Feb. 19 and at Changsha Feb. 21–23.'
+      c: Mao, still uneasy, leaves Wuhan for Hangzhou within hours of the wildcats' capture. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 451. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui. Check: the day; Li puts it about a week after Feb. 12. The calendar has Mao at Wuchang to Feb. 19 and at Changsha Feb. 21–23.'
       place: wuhan
+      follows:
+      - cal.1966-02.china-mao
       tags:
       - polity:prc
       - vis:only:prc
@@ -233,8 +254,8 @@ ops:
       when: Feb., late
       date: 1966-02
       thread: china-mao
-      c: Ye Qun, telephoning from Suzhou, asks to see Mao at once. She flies to Hangzhou the next day, meets Mao alone for three hours, and flies back. Neither says what was said. By Li Zhisui's account.
-      n: '[[w.zhisui-private-life-of-chairman]], 451. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Ye Qun, Mao Zedong, Li Zhisui, Lin Biao. Check: the day; Li gives none.'
+      c: Ye Qun, telephoning from Suzhou, asks to see Mao at once. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 451. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Ye Qun, Mao Zedong, Li Zhisui. Check: the day; Li has it shortly after Mao reaches Hangzhou.'
       place: hangzhou
       tags:
       - polity:prc
@@ -242,15 +263,33 @@ ops:
       - name:ye-qun
       - name:mao-zedong
       - name:li-zhisui
-      - name:lin-biao
+      follows:
+      - cal.1966-02.china-mao-4
+- add:
+    entry:
+      id: cal.1966-02.china-mao-5
+      when: Feb., late, the next day
+      date: 1966-02
+      thread: china-mao
+      c: Ye Qun flies from Suzhou to Hangzhou, meets Mao alone for three hours behind closed doors, and flies back. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 451. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Ye Qun, Mao Zedong, Li Zhisui. Check: the day; Li has it the day after her call.'
+      place: hangzhou
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:ye-qun
+      - name:mao-zedong
+      - name:li-zhisui
+      follows:
+      - cal.1966-02.china-mao-2
 - add:
     entry:
       id: cal.1966-02.china-mao-cr
       when: Feb., late
       date: 1966-02
       thread: china-mao-cr
-      c: 'At dinner with Li Zhisui, Mao says he does not know what kind of secretariat Deng Xiaoping runs: Peng Zhen controls the Peking committee, Lu Dingyi the Propaganda Department, Luo Ruiqing and Yang Shangkun are the others. He holds Yang a spy since the bugging. By Li Zhisui''s account.'
-      n: '[[w.zhisui-private-life-of-chairman]], 451–52. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Deng Xiaoping, Peng Zhen, Lu Dingyi, Luo Ruiqing, Yang Shangkun, Li Zhisui. Check: the day; Li has it the night of Ye Qun''s visit.'
+      c: 'At dinner with Li Zhisui, Mao asks what kind of secretariat Deng Xiaoping thinks he runs: Peng Zhen''s hold on the Peking committee so tight no needle gets through; Lu Dingyi runs the Propaganda Department like the Palace of Hell; Luo Ruiqing blocked "Let politics take command"; Yang Shangkun always gathering information and passing it around. By Li Zhisui''s account.'
+      n: '[[w.zhisui-private-life-of-chairman]], 451. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Deng Xiaoping, Peng Zhen, Lu Dingyi, Luo Ruiqing, Yang Shangkun, Li Zhisui. Check: the day; Li has it the night of Ye Qun''s visit.'
       place: hangzhou
       tags:
       - polity:prc
@@ -263,6 +302,8 @@ ops:
       - name:yang-shangkun
       - name:li-zhisui
       - ok:fields-time
+      follows:
+      - cal.1966-02.china-mao-5
 - add:
     entry:
       id: cal.1966-02.china-mao-3
@@ -297,7 +338,7 @@ ops:
 - add:
     entry:
       id: cal.1966-03.china-mao
-      when: Mar.
+      when: Mar., early
       date: 1966-03
       thread: china-mao
       c: 'Jiang Qing, with a cold, asks for Li Zhisui, who goes to Shanghai. Mao tells him he will be in Shanghai soon: it is not good to stay in one place long. By Li Zhisui''s account.'
@@ -309,10 +350,11 @@ ops:
       - name:jiang-qing
       - name:mao-zedong
       - name:li-zhisui
+      at: before 1966-03-11
 - add:
     entry:
       id: cal.1966-03.china-leadership-21
-      when: Mar.
+      when: Mar., early
       date: 1966-03
       thread: china-leadership
       c: The day after Li Zhisui reaches Shanghai, Lin Biao calls on Jiang Qing, who is ill. They meet three hours behind closed doors, while Li talks with Lin's secretary Li Wenpu. By Li Zhisui's account.
@@ -324,14 +366,17 @@ ops:
       - name:lin-biao
       - name:jiang-qing
       - name:li-zhisui
+      at: before 1966-03-11
+      follows:
+      - cal.1966-03.china-mao
 - add:
     entry:
       id: cal.1966-03.china-leadership-22
-      when: Mar.
+      when: Mar., first half
       date: 1966-03
       thread: china-leadership
-      c: Yao Wenyuan, then Qi Benyu and Guan Feng, each call on Jiang Qing at Shanghai and shut themselves in with her. By Li Zhisui's account.
-      n: '[[w.zhisui-private-life-of-chairman]], 454. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Yao Wenyuan, Qi Benyu, Guan Feng, Jiang Qing, Li Zhisui. Check: the days; Li says only that they came after Lin Biao, one after another, while he stayed on after her recovery.'
+      c: Yao Wenyuan, Qi Benyu and Guan Feng call on Jiang Qing at Shanghai and shut themselves in with her; Zhang Chunqiao comes almost daily. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 454; [[w.zhisui-mao-zedong-siren-yisheng]], 437 (Zhang Chunqiao). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Yao Wenyuan, Qi Benyu, Guan Feng, Zhang Chunqiao, Jiang Qing, Li Zhisui. Check: the days; Li has them after Lin Biao''s visit and before Mao''s arrival on Mar. 15. The English has the three come one after another; the Chinese ([[w.zhisui-mao-zedong-siren-yisheng]], 437) has them come together.'
       place: shanghai
       tags:
       - polity:prc
@@ -339,35 +384,44 @@ ops:
       - name:yao-wenyuan
       - name:qi-benyu
       - name:guan-feng
+      - name:zhang-chunqiao
       - name:jiang-qing
       - name:li-zhisui
+      at: before 1966-03-15
 - cite:
     id: cal.1966-03-17.china-leadership
     item: '[[w.zhisui-private-life-of-chairman]], 454 (Mao convenes the enlarged Standing Committee two days after reaching Shanghai on Mar. 15)'
+    'on': Mao opens an enlarged meeting … department heads;
 - check:
     id: cal.1966-03-17.china-leadership
     text: 'Check: Li Zhisui (454) has Mao reach Shanghai on Mar. 15 and hold the enlarged Standing Committee two days later, in Shanghai; the entry has Hangzhou.'
 - cite:
     id: cal.1966-03-18.china-leadership
-    item: '[[w.zhisui-private-life-of-chairman]], 454–55 (Mao names Wu Han, Jian Bozan, Deng Tuo and Liao Mosha as intellectuals who are Guomindang in thought, and proposes a "Cultural Revolution")'
+    item: '[[w.zhisui-private-life-of-chairman]], 454–55 (Mao names Wu Han, Jian Bozan, Deng Tuo and Liao Mosha; Li has it at Shanghai, the meeting''s first days)'
+    'on': 'On the academic criticism: a batch … not too many;'
 - cite:
     id: cal.1966-03-30.china-leadership
     item: '[[w.zhisui-private-life-of-chairman]], 455 (end of March, Mao meets several times with Jiang Qing, Kang Sheng and Zhang Chunqiao to revoke the Outline Report)'
+    'on': If the Department will not support them, dissolve it.
 - cite:
     id: cal.1966-03-28.china-leadership-2
     item: '[[w.zhisui-private-life-of-chairman]], 455 (Mao with Kang Sheng: the Peking committee and the Propaganda Department to be abolished)'
+    'on': 'Mao to Kang Sheng, Shanghai: the Peking municipal committee and the Propaganda Department shield bad men and should be dissolved;'
 - cite:
     id: cal.1966-04-16.china-leadership
     item: '[[w.zhisui-private-life-of-chairman]], 455 (the enlarged Standing Committee at Hangzhou, Apr. 16–20 by Li''s dating; Mao accuses Peng Zhen and demands the Five-Man Group be dissolved)'
+    'on': Mao presides over an enlarged Standing Committee meeting … new Cultural Revolution Group.
 - cite:
     id: cal.1966-04-24.china-leadership
     item: '[[w.zhisui-private-life-of-chairman]], 457 (the enlarged Standing Committee takes up Chen Boda''s draft circular; the new Central Cultural Revolution Group is formed)'
 - cite:
     id: cal.1966-05-04.china-leadership
     item: '[[w.zhisui-private-life-of-chairman]], 457 (the enlarged Politburo meeting of May 4–26, Mao absent)'
+    'on': Mao absent.
 - cite:
     id: cal.1966-05-16.china-leadership
     item: '[[w.zhisui-private-life-of-chairman]], 457 (the Circular passed May 16)'
+    'on': The enlarged Politburo meeting adopts … under the Standing Committee.
 - add:
     entry:
       id: cal.1966-04.china-zhou
@@ -404,14 +458,16 @@ ops:
       - name:mao-zedong
       - name:wang-dongxing
       - name:zhou-enlai
+      follows:
+      - cal.1966-04.china-zhou
 - add:
     entry:
       id: cal.1966-12.china-may-sixteenth
       when: Dec., late
       date: 1966-12
       thread: china-may-sixteenth
-      c: 'A security guard who saw Li Zhisui at the Xiling Hotel writes Kang Sheng that Li colluded with Wang Dongxing and Zhou Enlai. Kang gives the letter to Mao. Mao hands it to Li, to pass to Wang for safekeeping: Li had told him of the visit. By Li Zhisui''s account.'
-      n: '[[w.zhisui-private-life-of-chairman]], 457. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Kang Sheng, Mao Zedong, Li Zhisui, Wang Dongxing, Zhou Enlai. Check: the day; Li has it at the end of 1966, when the Central Cultural Revolution Group widened its targets to Wang.'
+      c: A security guard who saw Li Zhisui at the Xiling Hotel in April writes Kang Sheng that Li colluded with Wang Dongxing and Zhou Enlai. Kang gives the letter to Mao. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 457. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966-04.china-zhou]]. Names: Kang Sheng, Mao Zedong, Li Zhisui, Wang Dongxing, Zhou Enlai. Check: the day; Li has it at the end of 1966, when the Central Cultural Revolution Group widened its targets to Wang.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -420,6 +476,22 @@ ops:
       - name:li-zhisui
       - name:wang-dongxing
       - name:zhou-enlai
+- add:
+    entry:
+      id: cal.1966-12.china-mao-2
+      when: Dec., late
+      date: 1966-12
+      thread: china-mao
+      c: 'Mao hands Li Zhisui the guard''s letter, to pass to Wang Dongxing for safekeeping: "You told me about the visit." The matter is dropped. By Li Zhisui''s account.'
+      n: '[[w.zhisui-private-life-of-chairman]], 457. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui, Wang Dongxing. Check: the day.'
+      follows:
+      - cal.1966-12.china-may-sixteenth
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:mao-zedong
+      - name:li-zhisui
+      - name:wang-dongxing
 - add:
     entry:
       id: cal.1966-05.china-mao-cr
@@ -450,7 +522,7 @@ ops:
       when: '1966'
       date: '1966'
       thread: china-mao
-      c: Mao Yuanxin, then a student at the Harbin Military Engineering College, writes Mao a letter of apology for his quarrel with Jiang Qing. Mao shows it to her, and urges Li Zhisui to make his own peace with her. By Li Zhisui's account.
+      c: 'Mao Yuanxin, then a student at the Harbin Military Engineering College, writes Mao a letter of apology for his long quarrel with Jiang Qing: she is Mao''s most loyal student. By Li Zhisui''s account.'
       n: '[[w.zhisui-private-life-of-chairman]], 458. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Yuanxin, Mao Zedong, Jiang Qing, Li Zhisui. Check: the day; Li dates it "when the Cultural Revolution began".'
       tags:
       - polity:prc
@@ -460,9 +532,46 @@ ops:
       - name:jiang-qing
       - name:li-zhisui
       - ok:fields-place
+- add:
+    entry:
+      id: cal.1966.china-mao-14
+      when: '1966'
+      date: '1966'
+      thread: china-mao
+      c: Mao, pleased with Mao Yuanxin's letter, shows it to Jiang Qing. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 458. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Mao Yuanxin, Jiang Qing, Li Zhisui. Check: the day, as for [[cal.1966.china-mao]].'
+      follows:
+      - cal.1966.china-mao
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - ok:fields-place
+      - name:mao-zedong
+      - name:mao-yuanxin
+      - name:jiang-qing
+      - name:li-zhisui
+- add:
+    entry:
+      id: cal.1966-05.china-mao
+      when: May
+      date: 1966-05
+      thread: china-mao-cr
+      c: Mao urges Li Zhisui to make his peace with Jiang Qing, as Mao Yuanxin has. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 458. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui, Jiang Qing, Mao Yuanxin. Check: the day; Li has it when Mao shows him the list of the new Group.'
+      place: hangzhou
+      follows:
+      - cal.1966-05.china-mao-cr
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:mao-zedong
+      - name:li-zhisui
+      - name:jiang-qing
+      - name:mao-yuanxin
 - cite:
     id: cal.1966-06-09.china-leadership
     item: '[[w.zhisui-private-life-of-chairman]], 459 (Liu Shaoqi and Deng Xiaoping come to Hangzhou in early June to report on the movement and ask Mao''s advice)'
+    'on': Mao presides over an enlarged Standing Committee meeting that hears Liu Shaoqi, Zhou Enlai, Deng Xiaoping, Kang Sheng and Tao Zhu on the Cultural Revolution.
 - add:
     entry:
       id: cal.1966-05.china-mao-cr-2
@@ -510,43 +619,50 @@ ops:
       - name:tao-zhu
       - name:mao-zedong
       - name:li-zhisui
+- cite:
+    id: cal.1966-09-03.china-leadership
+    item: '[[w.zhisui-private-life-of-chairman]], 460 (Fu''s letter; Mao: a good man, retired, no reason to struggle him, he will protect him)'
+- variant:
+    id: cal.1966-09-03.china-leadership
+    field: date
+    value: 1966-06
+    witness: w.zhisui-private-life-of-chairman
+    reads: at Shaoshan, June 18–28, 1966 (the couriers bring the letter during the stay)
+    at: '460'
+- add-words:
+    id: cal.1966-09-03.china-leadership
+    after: he begs protection.
+    words: Fu, called out of retirement to be struggled against, has tried to kill himself, by Li Zhisui's account.
+    item: '[[w.zhisui-private-life-of-chairman]], 460'
+- names:
+    id: cal.1966-09-03.china-leadership
+    add:
+    - Li Zhisui
+    tags:
+    - name:li-zhisui
 - add:
     entry:
-      id: cal.1966-06-18.china-mao
-      when: June 18–28
-      date: '1966-06-18'
-      thread: china-mao
-      c: The couriers bring Mao a letter from his former doctor Fu Lianzhang, who was called out of retirement to be struggled against and tried to kill himself. Fu asks for Mao's help. Mao tells Li Zhisui that Fu is a good man, retired, with no reason to be struggled against, and that he will do something to protect him. By Li Zhisui's account.
-      n: '[[w.zhisui-private-life-of-chairman]], 460. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Fu Lianzhang, Mao Zedong, Li Zhisui. Check: the day; Li has it during the stay at Shaoshan.'
-      place: shaoshan
+      id: cal.1966.china-leadership-129
+      when: 1966, late
+      date: '1966'
+      thread: china-leadership
+      c: Rebels of the army's General Logistics Department take Fu Lianzhang from his home. He is not heard from again. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 460. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966-09-03.china-leadership]]. Names: Fu Lianzhang, Li Zhisui. Check: the date; Li has "toward the end of 1966", and Mao answers a letter of Fu''s on Dec. 28 ([[cal.1966-12-28.china-leadership-5]]).'
+      at: before 1966-09
       tags:
       - polity:prc
       - vis:only:prc
       - name:fu-lianzhang
-      - name:mao-zedong
       - name:li-zhisui
-- cite:
-    id: cal.1966-12-28.china-leadership-5
-    item: '[[w.zhisui-private-life-of-chairman]], 460 (Li has Fu taken from his home toward the end of 1966 by rebels of the General Logistics Department and never heard from again)'
-- check:
-    id: cal.1966-12-28.china-leadership-5
-    text: 'Check: Li Zhisui (460) has Fu Lianzhang taken from his home toward the end of 1966, dying in the struggles, body never found.'
+      - ok:fields-place
 - cite:
     id: cal.1968-03.china-leadership-3
-    item: '[[w.zhisui-private-life-of-chairman]], 460 (Li has Fu die during the struggles against him, his body never recovered)'
-- add:
-    entry:
-      id: cal.1966-06-28.china-mao
-      when: June 28, after
-      date: '1966-06-28'
-      thread: china-mao
-      c: At Wuhan Li Zhisui receives his first letter from his wife Lillian in months. He has not been in Beijing or seen his family since July 1965. By Li Zhisui's account.
-      n: '[[w.zhisui-private-life-of-chairman]], 461. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui. Check: the day; Li has it at Wuhan after the arrival of June 28.'
-      place: wuhan
-      tags:
-      - polity:prc
-      - vis:only:prc
-      - name:li-zhisui
+    item: '[[w.zhisui-private-life-of-chairman]], 460 (Fu''s death in the struggles, undated)'
+- add-words:
+    id: cal.1968-03.china-leadership-3
+    after: end
+    words: His body never recovered, by Li Zhisui's account.
+    item: '[[w.zhisui-private-life-of-chairman]], 460'
 - cite:
     id: cal.1966-07-08.china-leadership
     item: '[[w.zhisui-private-life-of-chairman]], 461–62 (Mao to Jiang Qing: great chaos, great order; on Lin Biao''s adulation)'
@@ -556,7 +672,7 @@ ops:
       when: July, after the 8th
       date: 1966-07
       thread: china-mao-cr
-      c: Jiang Qing, excited by the letter Mao wrote her on July 8, shares it with members of the inner circle and wants it printed and circulated. Mao finds out and has the copies recalled. Li Zhisui copies the letter into a notebook before returning it to the General Office's Office of Administration. By Li Zhisui's account.
+      c: Jiang Qing, excited by the letter Mao wrote her on July 8, shares it with members of the inner circle and wants it printed and circulated. By Li Zhisui's account.
       n: '[[w.zhisui-private-life-of-chairman]], 462. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966-07-08.china-leadership]]. Names: Jiang Qing, Mao Zedong, Li Zhisui. Check: the day.'
       at: after 1966-07-08
       tags:
@@ -564,6 +680,23 @@ ops:
       - vis:only:prc
       - name:jiang-qing
       - name:mao-zedong
+      - name:li-zhisui
+- add:
+    entry:
+      id: cal.1966-07.china-mao-cr-6
+      when: July, after the 8th
+      date: 1966-07
+      thread: china-mao-cr
+      c: Mao learns that Jiang Qing is showing his letter and has the copies recalled. Li Zhisui copies the letter into a notebook before returning it to the General Office's Office of Administration. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 462. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Jiang Qing, Li Zhisui. Check: the day.'
+      at: after 1966-07-08
+      follows:
+      - cal.1966-07.china-mao-cr
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:mao-zedong
+      - name:jiang-qing
       - name:li-zhisui
 - add:
     entry:
@@ -584,7 +717,7 @@ ops:
       when: July, early
       date: 1966-07
       thread: china-mao-cr
-      c: Mao tells Li Zhisui one evening that he is to go to Peking first, see how the movement stands, and report; he is to see Tao Zhu, whom Mao has made adviser to the Central Cultural Revolution Group, and say that Mao sent him. Li protests he cannot tell good from bad. Mao orders him to leave the next day. By Li Zhisui's account.
+      c: Mao tells Li Zhisui one evening to go to Peking the next day, ahead of him, see the movement for himself and report. Li protests he cannot tell good from bad; Mao tells him to see Tao Zhu, newly adviser to the Central Cultural Revolution Group, and say Mao sent him. By Li Zhisui's account.
       n: '[[w.zhisui-private-life-of-chairman]], 462–63. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui, Tao Zhu. Check: the day.'
       place: wuhan
       tags:
@@ -607,44 +740,45 @@ ops:
       - polity:prc
       - vis:only:prc
       - name:li-zhisui
+      follows:
+      - cal.1966-07.china-mao-cr-2
 - add:
     entry:
       id: cal.1966-07.china-may-sixteenth-2
       when: July, early
       date: 1966-07
       thread: china-may-sixteenth
-      c: On Li Zhisui's first night in Beijing his wife tells him that Tian Jiaying has killed himself. She says Wang Dongxing, newly director of the General Office, had talked with Tian and sent staff to take his papers, and that Tian hanged himself that night. No one on Mao's staff had told Li. By Li Zhisui's account.
-      n: '[[w.zhisui-private-life-of-chairman]], 464–65. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966-05-23.china-leadership-3]]. Names: Tian Jiaying, Wang Dongxing, Li Zhisui. Check: the day.'
+      c: On Li Zhisui's first night back in Peking his wife tells him that Tian Jiaying has killed himself. No one on Mao's staff had told him. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 464–65. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966-05-23.china-leadership-3]]. Names: Tian Jiaying, Li Zhisui. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
-      - name:tian-jiaying
-      - name:wang-dongxing
-      - name:li-zhisui
       - ok:fields-time
-- cite:
-    id: cal.1966-05-23.china-leadership-3
-    item: '[[w.zhisui-private-life-of-chairman]], 464–65 (Li hears of the suicide from his wife in July; the papers had been taken a few days after May 16)'
-- add:
-    entry:
-      id: cal.1966-07.china-may-sixteenth-3
-      when: July, early
-      date: 1966-07
-      thread: china-may-sixteenth
-      c: Li Zhisui tells his wife that the day he is arrested or imprisoned, she is to file for divorce. She asks him not to take his own life. By Li Zhisui's account.
-      n: '[[w.zhisui-private-life-of-chairman]], 465. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui. Check: the day.'
-      tags:
-      - polity:prc
-      - vis:only:prc
+      - name:tian-jiaying
       - name:li-zhisui
+      follows:
+      - cal.1966-07.china-mao-cr-3
+- add-words:
+    id: cal.1966-05-23.china-leadership-3
+    after: end
+    words: A few days after May 16 Wang Dongxing, newly director of the General Office, talks with Tian and sends staff to take his papers; Tian hangs himself that night, by Li Zhisui's account, from his wife.
+    item: '[[w.zhisui-private-life-of-chairman]], 464–65'
+- names:
+    id: cal.1966-05-23.china-leadership-3
+    add:
+    - Wang Dongxing
+    - Li Zhisui
+    tags:
+    - name:wang-dongxing
+    - name:li-zhisui
 - add:
     entry:
       id: cal.1966-07.china-leadership-41
       when: July, early
       date: 1966-07
       thread: china-leadership
-      c: The day after his return, Li Zhisui tells Wang Dongxing that Mao asked him to meet Tao Zhu. Wang asks Li to help with Tao's housing in Zhongnanhai and to go with him to the airport. Li goes, and on the drive tells Tao what Mao ordered. By Li Zhisui's account.
-      n: '[[w.zhisui-private-life-of-chairman]], 465–66. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui, Wang Dongxing, Tao Zhu, Mao Zedong. Check: the day; Li has Tao arriving in Beijing the day after Li''s own arrival, and the calendar has Tao in Peking from June 6–7.'
+      c: The day after his return, Li Zhisui tells Wang Dongxing that Mao asked him to meet Tao Zhu. Wang asks Li to help with Tao's housing in Zhongnanhai and to come with him to the airport. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 465–66. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui, Wang Dongxing, Tao Zhu, Mao Zedong. Check: the day; the calendar has Tao in Peking from June 6–7.'
       place: peking
       tags:
       - polity:prc
@@ -659,8 +793,8 @@ ops:
       when: July, early
       date: 1966-07
       thread: china-leadership
-      c: 'Tao Zhu offers a member of the Central Cultural Revolution Group to go with Li Zhisui to the Chinese Medical University. Li hesitates. Wang Dongxing says Mao asked only that Li talk with Tao, not with the other members. Tao agrees: Li is to go with the minister of public health Qian Xinzhong, with a man from the Propaganda Department. By Li Zhisui''s account.'
-      n: '[[w.zhisui-private-life-of-chairman]], 466. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Tao Zhu, Wang Dongxing, Li Zhisui, Qian Xinzhong. Check: the day.'
+      c: 'Li Zhisui and Wang Dongxing meet Tao Zhu at the airport; on the drive back Li tells Tao of Mao''s order. Tao offers a member of the Central Cultural Revolution Group to go with Li to the Chinese Medical University; Wang objects that Mao asked only that Li talk with Tao. Tao agrees: Li is to go with the minister of public health Qian Xinzhong and a man from the Propaganda Department. By Li Zhisui''s account.'
+      n: '[[w.zhisui-private-life-of-chairman]], 466. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Tao Zhu, Wang Dongxing, Li Zhisui, Qian Xinzhong, Mao Zedong. Check: the day; Li has Tao arriving in Beijing the day after Li''s talk with Wang, and the calendar has Tao in Peking from June 6–7.'
       place: peking
       tags:
       - polity:prc
@@ -669,6 +803,9 @@ ops:
       - name:wang-dongxing
       - name:li-zhisui
       - name:qian-xinzhong
+      - name:mao-zedong
+      follows:
+      - cal.1966-07.china-leadership-41
 - add:
     entry:
       id: cal.1966-07.china-may-sixteenth-4
@@ -676,22 +813,23 @@ ops:
       date: 1966-07
       thread: china-may-sixteenth
       c: Li Zhisui accompanies the minister of public health Qian Xinzhong to the Chinese Medical University, once Peking Union Medical College, with a man of the Propaganda Department. The students are on strike; a poster attacks Qian as a Guomindang remnant. In the auditorium students charge the ministry with serving only the "lords", citing Mao's June 26, 1965 directive. By Li Zhisui's account.
-      n: '[[w.zhisui-private-life-of-chairman]], 466–67. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui, Qian Xinzhong, Tao Zhu, Mao Zedong. Check: the day; Li has it the day after Tao Zhu''s arrival.'
+      n: '[[w.zhisui-private-life-of-chairman]], 466–67. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui, Qian Xinzhong, Mao Zedong. Check: the day; Li has it the day after Tao Zhu''s arrival.'
       place: peking
       tags:
       - polity:prc
       - vis:only:prc
       - name:li-zhisui
       - name:qian-xinzhong
-      - name:tao-zhu
       - name:mao-zedong
+      follows:
+      - cal.1966-07.china-leadership-42
 - add:
     entry:
       id: cal.1966-12.china-may-sixteenth-2
       when: Dec., after the 25th
       date: 1966-12
       thread: china-may-sixteenth
-      c: 'Comrade Xu of the Propaganda Department, who went with Li Zhisui and Qian Xinzhong to the Chinese Medical University, writes Chen Boda that Li allied with the deposed Tao Zhu and went there to defend the Ministry of Public Health. Chen forwards the letter to Mao, who shows it to Li. Mao smiles: if Li is accused of close ties, he is close to Mao. He wants Li to write a poster against Qian; Li does not. By Li Zhisui''s account.'
+      c: Comrade Xu of the Propaganda Department, who went with Li Zhisui and Qian Xinzhong to the Chinese Medical University, writes Chen Boda that Li allied with the deposed Tao Zhu and went there to defend the Ministry of Public Health. Chen forwards the letter to Mao. By Li Zhisui's account.
       n: '[[w.zhisui-private-life-of-chairman]], 467–68. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966-12-26.china-leadership]]. Names: Chen Boda, Mao Zedong, Tao Zhu, Qian Xinzhong, Li Zhisui. Check: the day; Li has Tao Zhu purged in December and the letter after it.'
       at: after 1966-12-25
       tags:
@@ -704,14 +842,30 @@ ops:
       - name:li-zhisui
 - add:
     entry:
-      id: cal.1966-07.china-mao-cr-4
-      when: July, after the 18th
-      date: 1966-07
+      id: cal.1966-12.china-mao-3
+      when: Dec., after the 25th
+      date: 1966-12
+      thread: china-mao
+      c: Mao shows Li Zhisui Xu's letter. If Li is accused of close ties, Mao says, smiling, he is close to Mao. Mao wants Li to write a big-character poster against Qian Xinzhong; Li does not. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 468. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui, Qian Xinzhong. Check: the day.'
+      at: after 1966-12-25
+      follows:
+      - cal.1966-12.china-may-sixteenth-2
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:mao-zedong
+      - name:li-zhisui
+      - name:qian-xinzhong
+- add:
+    entry:
+      id: cal.1966-07-20.china-mao-cr
+      when: July 20
+      date: '1966-07-20'
       thread: china-mao-cr
-      c: Two days after his return to Beijing, Mao calls Li Zhisui and the head nurse Wu Xujun to his bedroom in the Chrysanthemum Fragrance Study. They are to go next day with his daughter Li Na to Peking University, read the big-character posters and ask the students whether they are counterrevolutionaries. Li fears people will think Mao involved; Mao says it is fine, and Li must support the students. By Li Zhisui's account.
+      c: 'Mao calls Li Zhisui and the head nurse Wu Xujun to his bedroom in the Chrysanthemum Fragrance Study. They are to go next day with his daughter Li Na to Peking University, read the big-character posters and see whether the students are counterrevolutionaries. Li fears people will think Mao involved; Mao: fine, and Li must support the students. By Li Zhisui''s account.'
       n: '[[w.zhisui-private-life-of-chairman]], 468. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui, Li Na. Check: the day; Li has it two days after Mao''s return on July 18.'
       place: peking
-      at: after 1966-07-18
       tags:
       - polity:prc
       - vis:only:prc
@@ -720,27 +874,42 @@ ops:
       - name:li-na
 - add:
     entry:
-      id: cal.1966-07.china-may-sixteenth-5
-      when: July, after the 18th
-      date: 1966-07
+      id: cal.1966-07-21.china-may-sixteenth
+      when: July 21
+      date: '1966-07-21'
       thread: china-may-sixteenth
-      c: Li Zhisui, head nurse Wu Xujun and Li Na visit Peking University. Li Na's former schoolmates and professors tell them the university party committee suppressed their revolution and the work team that replaced it accused activists of being counterrevolutionary; the president Lu Ping draws most blame. They read the posters. Mao asks Li if so many students can be counterrevolutionaries; Li says no; Mao says "Right". By Li Zhisui's account.
-      n: '[[w.zhisui-private-life-of-chairman]], 468–69. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui, Li Na, Lu Ping, Mao Zedong. Check: the day.'
+      c: Li Zhisui, head nurse Wu Xujun and Li Na visit Peking University. Li Na's former schoolmates and professors say the university Party committee suppressed their revolution and the work team that replaced it called activists counterrevolutionaries; the president, Lu Ping, draws most blame. They read the posters. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 468–69. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui, Li Na, Lu Ping. Check: the day; Li has it the day after Mao''s order of two days after his return on July 18.'
       place: peking
-      at: after 1966-07-18
       tags:
       - polity:prc
       - vis:only:prc
       - name:li-zhisui
       - name:li-na
       - name:lu-ping
+      follows:
+      - cal.1966-07-20.china-mao-cr
+- add:
+    entry:
+      id: cal.1966-07.china-mao-cr-7
+      when: July, after the 21st
+      date: 1966-07
+      thread: china-mao-cr
+      c: 'Li Zhisui reports on Peking University to Mao: "How could so many students be counterrevolutionaries?" Mao: "Right." By Li Zhisui''s account.'
+      n: '[[w.zhisui-private-life-of-chairman]], 469. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui, Mao Zedong. Check: the day; Li has it after the visit and before the work teams are withdrawn.'
+      place: peking
+      at: after 1966-07-21
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:li-zhisui
       - name:mao-zedong
 - check:
     id: cal.1966-07-16.china-leadership
     text: 'Check: Li Zhisui (463) was in Beijing on July 16, not at Wuhan, and says Mao floated on his back down the current.'
 - cite:
     id: cal.1966-07-16.china-leadership
-    item: '[[w.zhisui-private-life-of-chairman]], 463 (Li, in Beijing, judges the swim a defiance of the party leadership and the end of Mao''s exile)'
+    item: '[[w.zhisui-private-life-of-chairman]], 463 (that Mao swam that day)'
 - cite:
     id: cal.1966-07-29.china-leadership-2
     item: '[[w.zhisui-private-life-of-chairman]], 470–71 (Mao hears Liu Shaoqi''s self-criticism from behind the curtain, then walks on stage to the crowd and back to Room 118; Zhou Enlai speaks after Liu)'
@@ -3161,6 +3330,11 @@ ops:
       - name:luo-ruiqing
       - name:li-zhisui
       - ok:fields-place
-- cite:
+- add-words:
     id: cal.1966-08.china-leadership-94
-    item: '[[w.zhisui-private-life-of-chairman]], 453–54 (Li dates the visit August 1966; Wang wanted an alliance with Lin; Ye Qun then tells Li of Lin''s opium and morphine and his fear of water)'
+    after: end
+    words: While they wait, Ye Qun tells Li of Lin's opium habit, later morphine, his cure in the Soviet Union late in 1949, and his fear of wind, light and water.
+    item: '[[w.zhisui-private-life-of-chairman]], 453–54'
+- check:
+    id: cal.1966-08.china-leadership-94
+    text: 'Check: the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 436) has the visit in mid-August.'

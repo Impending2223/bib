@@ -1,33 +1,31 @@
 - id: x.undated.jackson-dulles-as-dci-vol-3-covert-activities
-  what: Wayne G. Jackson, "Allen Welsh Dulles as Director of Central Intelligence, 26 February 1953–29 November 1961," vol. 3, "Covert Activities," 116, CIA internal history (the Special Group's meeting of Mar. 15, 1960, as Fursenko and Naftali cite it)
+  what: Wayne G. Jackson, "Allen Welsh Dulles as Director of Central Intelligence, 26 February 1953–29 November 1961," vol. 3, "Covert Activities," 116, CIA internal history (the Special Group's meeting on the CIA's draft plan, which Fursenko and Naftali date Mar. 15, 1960)
   kind: study
   date: null
-  where: CIA internal history; cited by Fursenko and Naftali, 43 n.33; not held
+  where: CIA internal history; cited by Fursenko and Naftali, One Hell of a Gamble, 43 n.33, and by Watson, Into the Missile Age, 764 n.149 (vol. 3, 116–18); not held
   agent:
     - Wayne G. Jackson
   made: later
   form: study
   open: not held
   read: false
-- id: x.1961-04-23.first-meeting-of-the-green-study-group
-  what: '"First Meeting of the Green Study Group," Apr. 23, 1961, Cuban Missile Crisis Collection, National Security Archive (as Fursenko and Naftali cite it, 43 n.32; the Board of Inquiry on Cuban Operations, the Taylor committee: its first meeting is x.1961-04-22.memorandum-of-the-first-meeting-of, Operation Zapata, 59–60, a date a day apart: perhaps one record)'
-  kind: minutes
-  date: '1961-04-23'
-  where: Cuban Missile Crisis Collection, National Security Archive; cited by Fursenko and Naftali, 43 n.32
-  made: contemporaneous
-  form: original
-  open: not held
-  read: false
+- amend: x.1961-04-22.memorandum-for-the-record-apr-22
+  absorbs: x.1961-04-22.memorandum-of-the-first-meeting-of
+  why: 'One record: the memorandum for the record of the first meeting of the Taylor board (the Board of Inquiry on Cuban Operations), held Apr. 22, 1961, 2 to 6 p.m., at Quarters Eye. FRUS 1961–63, X, doc. 169 prints it; its source note says it was drafted on Apr. 23 in the CIA, and its n.1 that the original draft''s subject line reads "First Meeting of the Green Study Group". Operation Zapata, 59–60, prints the same memorandum. Fursenko and Naftali, One Hell of a Gamble, 43 n.32, cite it as "First Meeting of the Green Study Group," Apr. 23, 1961, from the National Security Archive: the draft''s title and its day of drafting.'
 
-# edges for w.fursenko-one-hell-of-a (for the merger to append to sources/witnesses/by-work/fursenko-one-hell-of-a.yaml; the card's page and note to the witness; 43 n.32 is cited for the CIA's survey and its men in Central America, not for the meeting of Mar. 15)
-# - {at: '43 n.32', of: x.1961-04-23.first-meeting-of-the-green-study-group, kind: citation}
+# edges for w.fursenko-one-hell-of-a (for the merger to append to sources/witnesses/by-work/fursenko-one-hell-of-a.yaml; 43 n.32 is cited for the CIA's survey and its men sent to Central America, not for the Special Group's meeting)
+# - {at: '43 n.32', of: x.1961-04-22.memorandum-for-the-record-apr-22, kind: citation}
 # - {at: '43 n.33', of: x.undated.jackson-dulles-as-dci-vol-3-covert-activities, kind: citation}
 # - {at: '44 n.34', of: x.1960-03-16.a-program-of-action-against-the, kind: citation}
 #
-# edges for w.fursenko-khrushchevs-cold-war (304 n.51 and n.52 are both the paper of Mar. 16, FRUS 1958-60, VI, 850-51)
+# edges for w.fursenko-khrushchevs-cold-war (304 n.51 and n.52 are both the paper of Mar. 16, FRUS 1958-60, VI, 850-51; n.52 reads "Ibid.")
 # - {at: '304 n.51', of: x.1960-03-16.a-program-of-action-against-the, kind: citation}
 # - {at: '304 n.52', of: x.1960-03-16.a-program-of-action-against-the, kind: citation}
 #
 # edges for w.jones-bay-of-pigs (the lettering a to d stands; Higgins and Wyden are the note's two items the registry skipped, lettered after them)
 # - {at: '19 n.24e', of: w.higgins-perfect-failure, kind: citation, pin: '49'}
 # - {at: '19 n.24f', of: w.wyden-bay-of-pigs, kind: citation, pin: '24'}
+#
+# edges for w.watson-into-the-missile-age (764 n.149: the 5412 Group's meetings at which the plan was considered; the note's items in its order: a, Lansdale's memorandum, registered; b, Lansdale's testimony in Operation Zapata, 194-95, not registered; c, Jackson, vol. 3, 116-18, the row above)
+# - {at: '764 n.149a', of: x.1960-03-25.memrcd-lansdale-25-mar-60-fldr, kind: citation}
+# - {at: '764 n.149c', of: x.undated.jackson-dulles-as-dci-vol-3-covert-activities, kind: citation}

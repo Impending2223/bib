@@ -689,14 +689,41 @@ ops:
       - polity:prc
       - vis:only:prc
       - name:tian-han
+      - ok:fields-place
 - add:
     entry:
       id: cal.1961.china-propaganda
       when: '1961'
       date: '1961'
       thread: china-propaganda
+      place: peking
       c: The Ministry of Education asks Peking University for its views on the draft Sixty Articles for higher education. One member of the faculty says he hopes they will be cut in stone.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 241. Check: the day; the book gives none.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1962-03.china-propaganda-2
+      when: Mar.
+      date: 1962-03
+      thread: china-propaganda
+      place: canton
+      at: after 1962-03-06
+      c: The Guangzhou conference reaffirms the plays criticized earlier, *Dong xiao heng chui* 洞箫横吹, *Tong gan gong ku* 同甘共苦 and *Bugu niao you jiao le* 布谷鸟又叫了.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 240. Check: the day; the book gives only "the Guangzhou conference".'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1963.china-propaganda
+      when: 1963, early
+      date: '1963'
+      thread: china-propaganda
+      at: before 1963-04
+      c: 'The Sixty Articles for higher education are tried out in over 200 colleges: 71 led by ministries and commissions, 127 by provinces, cities and autonomous regions. Other colleges correct their work by their spirit.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 239–40. Check: the day; the book has "early 1963" in the sentence before.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -922,6 +949,9 @@ ops:
 - cite:
     id: cal.1961-04-09.china-leadership
     item: '[[w.qian-xiangli-lishi-de-bianju]], 219 (Liu, in his home village in Apr. 1961, learns of arbitrary arrests and beatings at the base; the book gives no day)'
+- cite:
+    id: cal.1960-02-04.soviet-union
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 245 (the Chinese statement at the Warsaw Treaty states'' meeting that no disarmament agreement without China binds it)'
 - add-words:
     id: cal.1962-06-21.china-leadership
     after: the Soviet people are good.
