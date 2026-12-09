@@ -59,13 +59,13 @@ ops:
 - add:
     entry:
       id: cal.1963-05.china-four-cleanups-4
-      when: May, after the 20th
+      when: May, after the 16th
       date: 1963-05
-      at: after 1963-05-20
+      at: after 1963-05-16
       place: kunming
       thread: china-four-cleanups
-      c: Kunming 昆明. Liu Shaoqi 刘少奇, back from Indonesia, Burma, Cambodia and Vietnam, reads the First Ten Points and agrees with them. After the three years of hardship, he says, there is much bad, in separation from the masses, bureaucratism, graft and decay. It cannot be left alone and must be dealt with.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 301 (he had been abroad Apr. 12–May 16 and missed the Hangzhou meeting). Check: the day; the book says only "after returning to Kunming". See [[cal.1963-05-20.china-leadership-5]]. Names: Liu Shaoqi.'
+      c: Kunming 昆明. Liu Shaoqi 刘少奇, back from Indonesia, Burma, Cambodia and Vietnam, reads the First Ten Points and agrees with them. After the three years of hardship, he holds, there is much bad, in separation from the masses, bureaucratism, graft and decay. It cannot be left alone and must be dealt with.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 301 (he had been abroad Apr. 12–May 16 and missed the Hangzhou meeting). Check: the day; the book says only "after returning to Kunming". See [[cal.1963-05-20.china-leadership-5]], [[cal.1963-05-19.china-leadership-2]]. Names: Liu Shaoqi.'
       tags:
       - polity:prc
       - name:liu-shaoqi
@@ -76,41 +76,23 @@ ops:
       date: 1963-05
       at: after 1963-05-12
       thread: china-leadership
-      c: After the Hangzhou meeting Mao 毛泽东 returns again and again to the usurping of the leadership of a "third" of the units. Many local leaders agree or go along.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 303. Check: the occasions; the book gives none.  Names: Mao Zedong.'
+      c: After the Hangzhou meeting many local leaders agree with, or echo, Mao's 毛泽东 estimate that the leadership of a "third" of the units has been usurped.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 303–304. Check: who, and when; the book names no one and gives no day. See [[cal.1963-06-14.china-leadership-2]]. Names: Mao Zedong.'
       tags:
       - polity:prc
       - name:mao-zedong
+      - ok:fields-place
 - check:
     id: cal.1962-09-26.china-leadership
-    text: 'Check: [[w.qian-xiangli-lishi-de-bianju]], 301, has Liu Shaoqi at the Tenth Plenum say that a few people only should deal with the "reactionary special units" 反动别动队 (the wording to be checked), and Zhou Enlai say "do not run a movement".'
+    text: 'Check: whether this speech is where Liu Shaoqi says, at the Tenth Plenum, that only a few people are to deal with the "reactionary special units" 反动别动队; [[w.qian-xiangli-lishi-de-bianju]], 301, gives the words with no day.'
 - cite:
     id: cal.1963-09.china-leadership-3
     item: '[[w.qian-xiangli-lishi-de-bianju]], 302–303 (the draft of the Later Ten Points: praises the First Ten Points; five points of the movement, class struggle the most basic; rules to narrow the target, 95 percent and more; the work team an adviser to the basic-level cadres; no reclassification, no search for missed landlords or rich peasants)'
-- add:
-    entry:
-      id: cal.1963-09-27.china-four-cleanups
-      when: Sept. 27
-      date: '1963-09-27'
-      thread: china-four-cleanups
-      c: At the last day's plenary of the Central Work Conference Deng Xiaoping 邓小平 tells the whole meeting that the draft policy document is on the whole fairly good.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 303. See [[cal.1963-09-06.china-leadership]]. Names: Deng Xiaoping.'
-      tags:
-      - polity:prc
-      - name:deng-xiaoping
-      - ok:fields-place
-- add:
-    entry:
-      id: cal.1963-10-05.china-four-cleanups
-      when: Oct. 5
-      date: '1963-10-05'
-      thread: china-four-cleanups
-      c: The draft of the Later Ten Points is sent to Mao 毛泽东.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 303. See [[cal.1963-09-27.china-four-cleanups]]. Names: Mao Zedong.'
-      tags:
-      - polity:prc
-      - name:mao-zedong
-      - ok:fields-place
+- add-words:
+    id: cal.1963-09-27.china-leadership
+    after: Deng Xiaoping sums up: the four items done; the documents on socialist education in the villages, on the plan, grain and the like in the main settled.
+    words: ' He tells the whole meeting that the draft on policy in the socialist education movement is on the whole fairly good.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 303'
 - add:
     entry:
       id: cal.1963.china-four-cleanups-2
@@ -118,8 +100,21 @@ ops:
       date: '1963'
       at: after 1963-05-20
       thread: china-four-cleanups
-      c: Tian Jiaying 田家英 says of a passage of the First Ten Points, that reliance on the poor and lower-middle peasants is a class line to be kept until communism, that it does not hold, since class status cannot be inherited. The remark gets out and he is soon criticized. He had not been told of the drafting of the First Ten Points at Hangzhou.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 303. Check: the day and the place of the remark, and of the criticism; the book gives neither. Names: Tian Jiaying.'
+      c: 'Tian Jiaying 田家英 says of a passage of the First Ten Points, that reliance on the poor and lower-middle peasants is a class line to be kept until communism, that it does not hold: "can class status be inherited?"'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 303. Check: the day and the place; the book gives neither, only that it came after the drafting at Hangzhou in May. Names: Tian Jiaying.'
+      tags:
+      - polity:prc
+      - name:tian-jiaying
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1963.china-four-cleanups-3
+      when: 1963, May–Oct.
+      date: '1963'
+      at: after 1963-05-20
+      thread: china-four-cleanups
+      c: Tian Jiaying's 田家英 remark on the First Ten Points gets out, and he is soon criticized for it.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 303. Check: the day, and who criticizes him; the book gives neither. See [[cal.1963.china-four-cleanups-2]]. Names: Tian Jiaying.'
       tags:
       - polity:prc
       - name:tian-jiaying
@@ -132,7 +127,7 @@ ops:
       at: after 1963-10-05
       thread: china-four-cleanups
       c: Word goes round, some of it from senior local leaders, that the Later Ten Points draft leans to the right.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 303. Check: who, and where; the book names no one. See [[cal.1963-10-05.china-four-cleanups]].'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 303. Check: who, and where; the book names no one. See [[cal.1963-10-05.china-leadership-2]].'
       tags:
       - polity:prc
       - ok:fields-place

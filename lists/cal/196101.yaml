@@ -5803,6 +5803,21 @@ entries:
       - 1961-01-18T16:00Z
     time_band: night
     time_zone: Asia/Shanghai
+  - id: cal.1961-01-18.china-mao
+    when: Jan. 18
+    date: '1961-01-18'
+    place: peking
+    thread: china-mao
+    follows:
+      - cal.1961-01-18.china-leadership-6
+    c: Peking 北京. Leaving Mao's 毛澤東 bedroom, Li Zhisui 李志綏 goes at once to Wang Dongxing 汪東興 and asks why he had not told him that Ye Zilong 葉子龍 and Li Yinqiao 李銀橋 are to go down to the lower levels.
+    n: '[[w.zhisui-mao-zedong-siren-yisheng]], 337 (我出了毛的臥室，立刻去找汪，向他問個究竟; Wang explained it to Li later, the page referring to its earlier text); [[w.zhisui-private-life-of-chairman]], 352 ("Even Wang Dongxing had not told me yet"; the question to Wang is not in the English). The words: 一月十八日夜; 立刻 ([[w.zhisui-mao-zedong-siren-yisheng]], 337). Made public: 1994. The order: after [[cal.1961-01-18.china-leadership-6]], [[w.zhisui-mao-zedong-siren-yisheng]], 337 (出了毛的臥室, on leaving Mao''s room). Names: Li Zhisui, Mao Zedong, Wang Dongxing, Ye Zilong, Li Yinqiao.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, name:mao-zedong, name:wang-dongxing, name:ye-zilong, name:li-yinqiao]
+    time_range:
+      - 1961-01-18T14:00Z
+      - 1961-01-18T16:00Z
+    time_band: night
+    time_zone: Asia/Shanghai
   - id: cal.1961-01-19.laos
     when: Jan. 19
     date: '1961-01-19'
@@ -12964,6 +12979,10 @@ entries:
     thread: china-mao
     c: Guangzhou 广州. Jiang Qing 江青 complains to Li Zhisui 李志绥 that her party grade is nine while Ye Zilong 叶子龙 and Wang Dongxing 汪东兴 are seven, and accuses Yang Shangkun 杨尚昆 of making her a nine. Mao 毛泽东 had agreed to her grade.
     n: '[[w.zhisui-private-life-of-chairman]], 349 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 333–34 (she calls Ye and Wang "two big coarse men"; Yang Shangkun "too unfair"). Made public: 1994. Names: Jiang Qing, Li Zhisui, Ye Zilong, Wang Dongxing, Yang Shangkun, Mao Zedong. Check: the day; Li places it between his arrival and Jan. 10, 1961.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): Jiang Qing''s imagined illnesses were tied to her thwarted ambitions; her neurasthenia was "political." Were she well she would have to work, and grade nine would bring her neither power nor respect; she needed to be ill, and needed Mao to believe it ([[w.zhisui-private-life-of-chairman]], 349).'
     tags: [polity:prc, vis:only:prc, name:jiang-qing, name:li-zhisui, name:ye-zilong, name:wang-dongxing, name:yang-shangkun, name:mao-zedong]
   - id: cal.1961-01.china-famine
     when: Jan., after the 12th
@@ -13158,3 +13177,33 @@ entries:
     c: 'Xi''an 西安. The Standing Committee of the Democratic National Construction Association''s 民建 Second Central Committee and the Fourth Standing Committee meeting of the Federation of Industry and Commerce''s 工商联 Third National Committee close. Reports: members are anxious over the world situation and grumble at the economic troubles, but the Center''s "meetings of immortals" 神仙会, the gentle breeze and care "for one head, for one head" cheer them and most settle.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 757 n.75. To check: Neibu cankao 内部参考, Feb. 1, 1961 (the book''s note 75). Check: the day of closing.'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1961.china-mao-19
+    when: '1961'
+    date: '1961'
+    place: peking
+    thread: china-mao
+    c: Peking 北京. The Central Garrison Corps 中央警衛團, over two thousand men who guard Mao 毛澤東 and the other top leaders and key party sites, grows gradually in size and in the scope of its activities under Wang Dongxing 汪東興.
+    n: '[[w.zhisui-private-life-of-chairman]], 344–45 (Li''s account: the Corps "gradually expanded in size and in the scope of its activities" once Wang''s reorganization was done; its size, 344). Made public: 1994. See [[cal.1961.china-leadership-87]]. Names: Mao Zedong, Wang Dongxing. Check: the day and the years; the English gives the growth as running to the Cultural Revolution, "some six years later"; the Chinese edition, 331, says only that Wang''s power keeps growing.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:wang-dongxing, ok:fields-time]
+  - id: cal.1961.china-mao-20
+    when: 1961, early
+    date: '1961'
+    at: before 1961-01
+    place: peking
+    thread: china-mao
+    follows:
+      - cal.1961.china-leadership-87
+    c: Peking 北京. With Group One 一組, the Guards Bureau 警衛局 and the Central Garrison Corps 中央警衛團 all in his hands, Wang Dongxing 汪東興 moves some cadres of the Corps into the Guards Bureau, to prepare a merger of bureau and Corps.
+    n: '[[w.zhisui-mao-zedong-siren-yisheng]], 330–31 (the three key bodies wholly under Wang''s control; 又將一些警衛團的幹部調入警衛局，以作局團合一的準備). Made public: 1994. The order: after [[cal.1961.china-leadership-87]], [[w.zhisui-mao-zedong-siren-yisheng]], 330–31 (the reorganization finished; 又, then further). See [[cal.1961.china-leadership-87]]. Names: Wang Dongxing. Check: the day; the English edition has no such passage.'
+    tags: [polity:prc, vis:only:prc, name:wang-dongxing, ok:fields-time]
+  - id: cal.1961.china-mao-21
+    when: 1961, early
+    date: '1961'
+    at: before 1961-01
+    place: peking
+    thread: china-mao
+    follows:
+      - cal.1961.china-mao-20
+    c: Peking 北京. Wang Dongxing 汪東興 begins, step by step, to prepare the merger of the Public Security Ministry's Eighth Bureau 公安部八局 into the Guards Bureau 警衛局.
+    n: '[[w.zhisui-mao-zedong-siren-yisheng]], 331 (又一步步醞釀將公安部八局合併入警衛局). Made public: 1994. The order: after [[cal.1961.china-mao-20]], [[w.zhisui-mao-zedong-siren-yisheng]], 331 (又, further). Names: Wang Dongxing. Check: the day; the page gives the preparation, not a date for the merger; the English edition has no such passage.'
+    tags: [polity:prc, vis:only:prc, name:wang-dongxing, ok:fields-time]
