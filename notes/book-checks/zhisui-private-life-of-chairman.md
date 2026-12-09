@@ -48,3 +48,58 @@ Under R44, what was read and not entered, each for the reason given. All are R0 
 **People with no name key** (so named in `c` and `Names:` only where the entry's rules allow, and not tagged): Wu Xujun, Zhang Yufeng, Qu Qiyu, Dong Bian, Yu Gang, Cheng Yuangong, Sun Yi, Gu Yuanxin, Li Wenpu, Xu Dianyi, Wu Jieping, Bian Zhiqiang, Zeng Zhi, Lin Liguo, Walter Stoessel, Wang Liangen, Liao Mosha, Zhang Zhengji, Huang Yongsheng, Xie Fuzhi, Wu Faxian. Pang Xianzhi and Lin Ke are in `sources/people.yaml` only. The people file was not edited in this run.
 
 **Leads.** Li dates the Hangzhou and Shanghai meetings of March–April 1966 (pp. 454–5) by a day or two from his own movements; to set against the Mao nianpu. Li on the Tao Zhu appointment and on Wang Dongxing's election to the Politburo (pp. 466, 511) to check against the Ninth Congress lists. The clerk and staff cases at Wuhan (p. 520), early 1970, belong to the next span.
+
+## Part 3: printed pp. 531–638 and 1–30 (Dec. 9, 2026; Sonnet reader; patch `inbox/2026-12-09-li-zhisui-3.yaml`)
+
+**Pages read.** Every page of pp. 531–638 and pp. 1–30 in the English edition, with the notes (pp. 639–650) and the chronology (pp. 651–654). The Chinese edition was read as page images where a name, a date or an hour turned on it: its pp. 546–547 (Su Mei, Kang Sheng's illness in May 1972), 552–553, 574–575, 586–591 (the Tiananmen days, May 11–30, 1976). Its characters for names come from those pages, put into the simplified forms the entries use; the others were not read there and carry no characters.
+
+**Span.** The coordinator's correction of the brief was followed: the span is R1's (to Jan. 19, 1970; Nov. 1970; Mar.–Aug. 1972; Feb.–Aug. 1976). Nothing outside it is in the patch.
+
+**Entered (54 new entries, 86 ops).** Feb. 3, 1976 (Hua Guofeng named acting premier). Mar.–Apr. 1976: the transcripts of Mao's talks with Mao Yuanxin, the wreaths, and the Tiananmen days (Apr. 4: the crowd, the Politburo meeting, Mao's concurrence, the order to clear the square; Apr. 5: Jiang Qing in the Great Hall, the clearing of the square, her report to Mao at 11 p.m.; Apr. 6: the Politburo and Mao's concurrence; Apr. 7: Mao's decision, the Politburo's resolution, the broadcast, Wang Dongxing's meeting with Group One and the medical team). Apr. 30 (Mao's three notes to Hua). May 11–30: Mao and Kaysone, the first infarction, the four Politburo members' decisions, the nasal-tube meeting of May 15, the pearls, the tube tried May 16, the faint of May 30 and the electrocardiogram. June: Hua turned away; the second infarction of June 26 and what followed (shifts, Jiang Qing's move, the nurses' dispute). July: Jiang Qing's attack on Hua; the Politburo meeting of July 17 and Wang Dongxing's talk of arresting Jiang Qing; the earthquake of July 28, Mao's move to Building 202, the second quake. Aug. 28 (Jiang Qing's request for two doctors; her leaving). A year-dated entry on Deng Rong's letter. Mid-May 1972 onward: Kang Sheng's and Zhou Enlai's cancers and Mao's refusals (six entries dated "after mid-month"). Nov. 1970: the diagnosis. May 19, 1969: the decision on the underground project. Oct. 1968: Lin Biao and Jiang Qing urge Deng's expulsion. Feb. 1967: the Military Affairs Commission meeting; Mao calls the Cultural Revolution Group after Tan Zhenlin's letter.
+
+**Cited (7 cites) and varied (2).** Feb. 16, 1967 (p. 544); Tan Zhenlin's letter, Feb. 17, 1967 (p. 544); Mar. 24, 1968 (p. 546); Oct. 31, 1968, twice (p. 575); Mar. 2, 1969 (p. 23). No correction (`edit`) was needed: the tree's lines do not conflict with the book on a fact the book bears on, apart from the two variants.
+
+**Disagreements with other sources (variants).** (1) Tan Zhenlin's letter of Feb. 17, 1967: Li has it go to "the central authorities" and says Tan wrote that he ought not have joined the revolution, the Red Army or Mao's forces at Jinggangshan; the tree (Zhou's nianpu, MacFarquhar, Yang Jisheng) has a letter to Lin Biao with other words. Variant on `cal.1967-02-17.china-leadership-2`. (2) Mao's note on it: Li gives a margin note that he could not imagine Tan so muddled; the tree has "Seen. To Zhou; return to Lin." Variant on `cal.1967-02-19.china-leadership-2`. The two may be different notes.
+
+**The two editions differ (both kept in the entries' Check lines).** Kang Sheng, mid-May 1972: the English has a lung X ray and urinalysis point to bladder cancer; the Chinese (p. 547) has the lung X ray raise a suspicion of lung cancer and a cystoscopy then confirm bladder cancer. The Politburo of Apr. 6, 1976: the English "morning", the Chinese (p. 586) the small hours. The Apr. 7 item for Mao: the English has *People's Daily* articles, the Chinese (p. 586) a reporter's on-the-spot report sent for his review.
+
+**Doubtful days.** The May 11, 1976 decisions (four members, document flow) are put on the day of the attack with the Chinese edition's running-on as the basis; the English only says after. Mao's faint of May 30 and the electrode: the day of the electrode is not certain. The Mao–Kaysone meeting is dated by the attack that followed it, and its place is not given. The 1972 cancer items carry no day beyond "after mid-May". Mao's calling the Cultural Revolution Group (Feb. 1967) may be the meeting of Feb. 18 (`cal.1967-02-18.china-leadership-8`); the merger should compare. The Military Affairs Commission meeting of Feb. 1967 may duplicate a sitting already entered.
+
+**Same-day warnings.** All are distinct acts of one day (R17, R25b) and take `--take keep`; the `follows` ops give their order where the day is the same. Where an order exists between entries of different days or loose months, no `follows` was written (the checker refuses it).
+
+## Passed over (part 3)
+
+How the list was made: I read every page in order and listed each dated event the pages treat that is not in the patch or already cited. All rows below are "outside the brief" (R18; the span is R1's) unless the reason says otherwise. Pages are the English edition's.
+
+- 531 | Aug.–Sept. 1970 | Lushan meetings (as background) | outside the brief
+- 531 | late Oct. 1970 | Zhou Enlai sends three doctors; pneumonia found | outside the brief (Oct. 1970); folded into the Nov. entry's note
+- 532 | Dec. 18, 1970 | Mao receives Edgar Snow | outside the brief (Dec. 1970)
+- 532 | Nov. 1970 | Wang Dongxing brings Li's wife back to Peking | a family matter with no trace on the political record (R5); the owner may rule
+- 533–534 | Aug. 14–Sept. 12, 1971 | Mao's southern tour and talks | outside the brief
+- 536–538 | Sept. 12–16, 1971 | the Fengtai meeting, Lin Biao's flight (Sept. 13), the ambassador's report (Sept. 16) | outside the brief
+- 540 | Mar. 1971 | the "5-7-1 project" | outside the brief
+- 543 | Nov. 20, 1971 | the event Li dates there | outside the brief
+- 544–547 | Jan. 6 and 10, 1972 | Chen Yi's death and funeral; Mao's remarks to Sihanouk and Zhang Qian | outside the brief (Jan. 1972)
+- 547–549 | Jan. 18 and 21, 1972 | Mao's collapse and Li's talk with Zhou | outside the brief
+- 551 | Jan. 1972 | Jiang Qing's accusation against Li (her charge, made in Jan. 1972, refers to 1968) | outside the brief; no 1968 act is dated
+- 557–558 | Feb. 1, Feb. 21 and Mar.–Apr. 1971, 1972 | Mao calls Li; ping-pong team (Mar. 14, 1971); Zhou's report (Apr. 6, 1971) | outside the brief
+- 563 | Feb. 21, 1972 | Nixon arrives | outside the brief (Feb. 1972)
+- 568 | Sept. 1972 | Tanaka in Peking | outside the brief
+- 571 | end of 1972 | Zhang Yufeng's pregnancy | outside the brief
+- 572 | 1967 | Su Mei's suicide and the arrests that followed | a lead: the book gives the year only; the Chinese page (546) names her in characters not read clearly; no entry was made without them
+- 572 | early 1972 | the villa at Gong Garden built on Zhou's instructions (p. 622) | outside the brief if Jan.–Feb.; a lead, no month given
+- 576–578 | Dec. 17, 1972; Mar., July 4, Aug. 24–28, Dec. 1973; Jan. 18, Mar. 20, 1974 | the Lin Biao–Confucius campaign, Deng's return, the Tenth Congress | outside the brief
+- 580–590 | June 1974–Jan. 1975 | Zhou's operation, the Changsha stay, the Fourth Congress | outside the brief
+- 591–609 | Jan. 1975–Nov. 1975 | Zhou's illness, the Politburo of Feb. 15, Mao's attacks on empiricism (Apr., May 3), the eye operations, Deng's campaign | outside the brief
+- 609–610 | Jan. 8, 21 and 28, 1976 | Zhou's death; the Politburo accepts Hua as acting premier | outside the brief (Jan. 1976); the Feb. 3 announcement is entered
+- 611 | late Mar. 1976 | Li's own visit to the square | folded into the wreaths entry; Li's movements are not an act of the record
+- 624–625 | Sept. 2–9, 1976 | Mao's third infarction and death | outside the brief (Sept. 1976)
+- 630–638 | Sept. 23–Oct. 6, 1976 | the doctors and Jiang Qing, the arrest of the Four | outside the brief
+- 636–638 | Dec. 1978–1989 | Li's later life | outside the brief
+- 1–30 | June 26, Sept. 1976; 1971–72; 1974 | the second infarction and the death scenes; Lin Biao's flight; Nixon's visit; Zhang Yufeng's appointment in 1974 | outside the brief (the June 26 infarction is entered, p. 3 and 9 cited there)
+- 29–30 | Sept. 1976 | the Politburo hearing of Sept. 17 and what followed | outside the brief
+- 6 | Aug. 28 and Sept. 5, 1976 | Hua calls Jiang Qing back (Sept. 5) | outside the brief
+
+Leads (R50): Jiang Qing's request to have the doctors examine her, and her bringing Deng documents for Mao to read, both after the earthquake and before Aug. 28 (pp. 623); Li's "formally told" of the gravity (p. 11), before Aug. 28; Zhang Yaoci's film showing; no day is given for any of them.
+
+**Name rows needed** (no name key; not tagged): Zhang Yufeng, Wu Xujun, Yu Yaju, Meng Jinyun, Li Lingshi, Hu Xudong, Nancy Tang, Wang Hairong, Deng Rong, Su Mei. Suggested forms: Zhang Yufeng 张玉凤; Yu Yaju 余雅菊; Meng Jinyun 孟锦云; Li Lingshi 李玲诗; Deng Rong 邓榕. No work without a card was seen.
