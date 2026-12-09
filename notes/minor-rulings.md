@@ -303,6 +303,7 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 136. A bibliography for the 1960 FRUS pass's entries (Dec. 6, 2026). Open.
 
 - The default: a reading of the works on hand, thread by thread, for their 1959–61 chapters, each cite added with the `cite` op and each new event entered; works not on hand under "To check" and listed for getting; the threads with most entries and thinnest literature first, the official histories first; Sonnet reads, Opus audits (`notes/proposals/frus-1960-literature.md`).
+- Dec. 9, the owner: "No, no, put this all the bottom of the queue. I'm not sure how this got such a high position in the queue." Now the queue's last item (52).
 
 ## 138. A trial of Sonnet audits against Opus audits (Dec. 8, 2026). Open (the owner's request; the design a default).
 

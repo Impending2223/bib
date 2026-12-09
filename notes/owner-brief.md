@@ -1809,3 +1809,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **The same evening:** "Yes on all three. You might want to trim down the balance of the rules too, as you did for the handoff. I'm very wary of your suggestion that the rulings go in the handoff. Might it make sense to have a "minor-rulings" file for judgments that don't qualify for 1, but that should be passed on by me?"
 
 **The same evening** (on the daily *Renmin ribao* and *Cankao xiaoxi* links, after the permission check refused the crawl of the site's month pages): "Just skip it for now. I'd rather you not get on the site's shit list."
+
+**The same evening** (on item 30, the bibliography reading for the 1960 FRUS pass's entries): "No, no, put this all the bottom of the queue. I'm not sure how this got such a high position in the queue."
