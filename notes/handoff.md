@@ -31,8 +31,9 @@ How to keep this file: one statement of the state, one queue. When something cha
 The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first. The layout items and queued requests do, in fact, take priority over current reading. They also take priority over the trial. The trial should be done before future reading batches, but there's no reason to put it ahead of the layout changes or script jobs."), with the two choices the words left settled by the owner's confirmation of the session's defaults (Dec. 8). "Items 1, 2 and 3" are ruling 115's: the script jobs, the small readings, the regional threads re-filed.
 
 **A. Finish what is half done.**
-1. The three thread audits, then the placings applied by `tools/threads/apply_new.py` (thread and `also:` only). Ruling 137 and its amendment.
-1a. The inventory, by library catalogue, of the Chinese and the bloc document collections, with the reckonings after 1989, Finland, and the "Harmonious History Archive" (was item 21; ruling 141): brief `notes/briefs/collections-inventory.md`; Sonnet, then an Opus check; the result `notes/proposals/document-collections-inventory.md`, sent to the owner. Starts when the two China industry audits report and the placings are applied; the check, build and PR wait behind it.
+1. ~~The three thread audits, then the placings applied by `tools/threads/apply_new.py`.~~ Done Dec. 8: 4,270 entries read, 1,099 primary threads and 1,029 `also:` lists changed, 2,128 entries written in 121 files.
+1a. The inventory, by library catalogue, of the Chinese and the bloc document collections, with the reckonings after 1989, Finland, and the "Harmonious History Archive" (was item 21; ruling 141): brief `notes/briefs/collections-inventory.md`; Sonnet, then an Opus check; the result `notes/proposals/document-collections-inventory.md`, sent to the owner. Running from Dec. 8, 5:35 p.m. (Sonnet); the Opus check when it reports. The check, build and PR wait behind it.
+1b. The 24 entries dated 1960–65 that the e–h audit names as missed by batches a–d (`notes/threads/new/ind-2-audit.md`): a Sonnet reader, then an Opus audit, then their rows applied.
 2. ~~The audit of the Center's April 1961, then its merge.~~ Done (below).
 3. `./bib check`, a background build, a PR to main.
 
