@@ -1817,3 +1817,7 @@ Default each calendar page to its range. Could we have a span filter, with two t
 Your default should be to put new items you suggest somewhere at the bottom of the queue unless there's some dependency/performance advantage to putting them at the top, or they take priority by some other standing rule (e.g., layout/UI/UX changes,  scripted changes, my queued requests, lightweight fixes and patches)."
 
 **The same evening:** "Claude... do the reading jobs wait on the background ship?" (answered: no; item 16 started at once.) Then: "Could you start someone on Li Zhisui's Private Life of Chairman Mao? For the whole span?"
+
+**The same evening:** "Please continue the readers in batches through the night.
+
+Actually, I'm confused as to why the Secretariat numbers are a read job at all. Isn't this just a simple yes/no question? What are they reading?"
