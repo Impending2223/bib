@@ -334,3 +334,7 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 153. The thread of the Secretariat and Politburo meetings of Apr. 2–4, 1960 (Dec. 9, 2026). Open.
 
 - The owner, of `cal.1960-04-02.china-leadership-2`: "Do we not have a better thread for this?" Default: Finance and economy (`china-economy`), with Agriculture and Zhou Enlai as its other threads. The split into one entry for each meeting, by Yang Shangkun's diary, is left for a reading.
+
+## 156. A letter dated one day and handed over on another (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audit of the CUHK vol. 5 reading for 1963: a letter dated one day and handed over on another is one event. Where the tree already enters the handing-over, the letter's content goes into that entry, and no second entry is made for its date. Applied to the CPSU letters of Feb. 21 and Mar. 30, 1963 (`cal.1963-02-22.soviet-union`, `cal.1963-04-02.china-leadership`). To overrule: an entry for the letter's date as well, with `follows:` from the handing-over.
