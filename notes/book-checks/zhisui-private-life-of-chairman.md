@@ -134,3 +134,35 @@ Page | date | event | why.
 Nothing was disregarded under R0. The coordinator's correction of the calendar's span did not change these pages. Not done: `follows` links beyond the bugging chain, `src` maps, witnesses for Li's notes, a `leaveouts.py` run.
 
 **Leads.** None beyond the works the book names.
+
+## Part 3b: printed pp. 531–638 and 1–30 (Dec. 9, 2026; Sonnet; patch `inbox/2026-12-09-li-zhisui-3b.yaml`)
+
+**Pages read.** Every page of the English, pp. 531–638 and pp. 1–30, from the text layer. The Chinese edition read as images at pp. 542–549, 583–585, 591 and 594–597, for the characters and where the English was unclear. Also read: the Chen Yi nianpu at 1184–1185, MacFarquhar at 195–196 and Yang, vol. I, at 391–392, for the Feb. 18–19, 1967 matter.
+
+**Entered (38 new entries).** Nov. 1970: Lillian's return to Peking, Mao's order on the bronchitis research, Li's telling Zhou, Ye Qun's call, Li's confronting Zhou. By Mar. 15, 1972: Mao's talks on the United States, on Japan and the chili, and on the three worlds. Mar. 1972 (after the 15th): Mao's health and weight, Zhang Xiaolou's eye examination, Li's appeal to Zhou, Zhang Yufeng's control of access, Jiang Qing's gifts, the maotai. May 1972: Wang Dongxing's remark. 1967: Su Mei's suicide and the arrests that followed. 1960, 1961 (two), 1963, 1966 (two), Mar. 1969 (two): items from pp. 1–30 and the Soviet threat and the tunnels. 1976: Wang and Zhang's warning to Li, the Spring Festival firecrackers, the radicals' accusation against Hua, three June entries on Mao's movies and bed, Wang Hongwen's rabbit shooting, Mao's July improvement, five August entries (films restarted, the complaint to Wang, the cord and bell, Jiang's documents, Jiang's examinations).
+
+**Cited and checked on entries already in.** `cal.1967-02-19.china-leadership`: Li p. 545 cited on the Politburo sentence; a Check that Li has Chen Yi forced from office; the nianpu cited on the first sentence; a variant on the time (nianpu: late night of the 18th). `cal.1967-02-18.china-leadership-8`: a Check. `cal.1968-07.china-leadership-17`: a Check on Jiang Qing's Jan. 1972 words (p. 550). `cal.1962-10.china-leadership-9`: cite of p. 6.
+
+**Feb. 18 and 19, 1967.** Not one sitting. The `-8` entry is Zhou's talk with Ye Qun alone (Yang I, 392). The Chen Yi nianpu parenthetical on `-8` belongs to the `-19` meeting. The nianpu dates that meeting late on the 18th; MacFarquhar and Yang put it in the early hours of the 19th. Nothing for the merger to combine.
+
+**Disagreements with other sources, kept as Checks.** (1) Su Mei's fifty: the English has them arrested and charged with her murder, the Chinese "examined and criticized". (2) Mao's weight in Mar. 1972: the English and the Chinese give different figures (Chinese 82 kg to 70 kg). (3) The Chinese (542) has the edema gone by mid-March. (4) Wang Dongxing's remark is at Chinese 549, the English page differs. (5) The nianpu and MacFarquhar on the hour of the Feb. 18–19 meeting.
+
+**Rows for the people register (not added: `sources/` was not touched).** Zhang Yufeng 张玉凤, Wu Xujun, Su Mei 苏枚, Zhang Xiaolou 张晓楼, Hu Xudong, Lillian (Li's wife).
+
+## Passed over (Part 3b)
+
+Page | date | event | why.
+
+- 531–537 | Oct. 1970 | the first days of Li's recall, Mao's pneumonia talk | outside the brief for the reading (already entered by Reader 1)
+- 540–560 | Dec. 1970–Jan.–Feb. 1972 | Lin Biao's circle, the Jan. 1972 funeral and its aftermath | already in the calendar from other works
+- 561–568 | Feb. 21, 1972 | Nixon's visit | already in the calendar
+- 574–579 | Sept. 1972 and the end of 1972 | Mao's health, Zhou's cancer | outside the page's events with a day
+- 580–590 | 1973–Nov. 1975 | Zhou's illness, the Politburo, the eye operations | read in Parts 2 and 3
+- 609–610 | Jan. 1976 | Zhou's death, the doctors' bar | already entered by Reader 1
+- 611–638 | Sept. 1976 on | Mao's death, the arrest of the Four, Li's later life | outside R1's span
+- 611 | not long before Sept. 9, 1976 | Li Zhen's autopsy order | no event on the page beyond the order
+- 8 | Aug. 1976 | hearsay of a friend of Tan Furen, the assassination of Tan Furen and the interrogation of his visitors | the page gives no year or day for the killing and only a friend's recollection of the interrogations; the calendar holds other Tan Furen entries; a lead
+
+Nothing was disregarded under R0. The brief's list of waiting items did not narrow the reading.
+
+**Leads (R50).** The year of Tan Furen's killing; the Zhang Bingchang matter that Li mentions at p. 8, in a Chinese source.

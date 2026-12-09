@@ -44,11 +44,6 @@ ops:
       - name:mao-zedong
       - name:lin-biao
       - vis:only:prc
-- follows:
-    id: cal.1970-11.china-leadership
-    add:
-    - cal.1970-11.china-mao-3
-    basis: '[[w.zhisui-private-life-of-chairman]], 538 ("Mao ordered me to tell Zhou")'
 - add:
     entry:
       id: cal.1970-11.china-leadership-2
@@ -65,11 +60,6 @@ ops:
       - name:lin-biao
       - name:zhou-enlai
       - vis:only:prc
-- follows:
-    id: cal.1970-11.china-leadership-2
-    add:
-    - cal.1970-11.china-leadership
-    basis: '[[w.zhisui-private-life-of-chairman]], 538–539 ("Barely a week later")'
 - add:
     entry:
       id: cal.1970-11.china-leadership-3
@@ -85,11 +75,6 @@ ops:
       - name:ye-qun
       - name:lin-biao
       - vis:only:prc
-- follows:
-    id: cal.1970-11.china-leadership-3
-    add:
-    - cal.1970-11.china-leadership-2
-    basis: '[[w.zhisui-private-life-of-chairman]], 539 ("I went immediately")'
 - add:
     entry:
       id: cal.1972-03-15.china-mao
@@ -269,17 +254,12 @@ ops:
       when: '1967'
       date: '1967'
       thread: china-leadership
-      c: After Su Mei's 苏枚 suicide more than fifty people are arrested and accused of her murder. The Beijing Hospital 北京医院 doctor who tried to save her is accused of putting poison in the stomach pump, and Red Guards are arrested as his fellow conspirators. The doctor is held thirteen years.
+      c: Su Mei 苏枚 kills herself; more than fifty people are arrested and accused of her murder. The Beijing Hospital 北京医院 doctor who tried to save her is accused of putting poison in the stomach pump, and Red Guards are arrested as his fellow conspirators. The doctor is held thirteen years.
       n: '[[w.zhisui-private-life-of-chairman]], 571–572 (arrests, the charge, the thirteen years before he is found innocent); [[w.zhisui-mao-zedong-siren-yisheng]], 547 (more than fifty "examined and criticized" 审查批斗; the doctor jailed thirteen years, freed in 1980). Made public: 1994. Names: Kang Sheng. Check: the day and month, not given; the English has the fifty arrested and charged with her murder, the Chinese examined and criticized.'
       tags:
       - polity:prc
       - name:kang-sheng
       - vis:only:prc
-- follows:
-    id: cal.1967.china-leadership-160
-    add:
-    - cal.1967.china-leadership-159
-    basis: '[[w.zhisui-private-life-of-chairman]], 571 ("When ... Su Mei, committed suicide in 1967, more than fifty people had been arrested")'
 - add:
     entry:
       id: cal.1961.china-famine
@@ -292,7 +272,6 @@ ops:
       - polity:prc
       - name:hua-guofeng
       - vis:only:prc
-      - state:hunan
 - add:
     entry:
       id: cal.1961.china-famine-2
@@ -307,11 +286,6 @@ ops:
       - name:li-zhisui
       - name:hua-guofeng
       - vis:only:prc
-- follows:
-    id: cal.1961.china-famine-2
-    add:
-    - cal.1961.china-famine
-    basis: '[[w.zhisui-private-life-of-chairman]], 4 ("Mao said to me then")'
 - add:
     entry:
       id: cal.1966.china-leadership-127
@@ -425,6 +399,8 @@ ops:
       - name:mao-zedong
       - name:zhou-enlai
       - vis:only:prc
+      - ok:fields-time
+      - ok:fields-at
 - add:
     entry:
       id: cal.1976-04.china-leadership
