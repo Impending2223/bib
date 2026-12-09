@@ -55,3 +55,27 @@ How the list was made: every dated event on the pages read was searched in the c
 | 359–362 | Jan. 17, 1964 on | Mao to Strong; the seventh to ninth commentaries; Maurer | Dated 1964: the 1964–65 reader's |
 
 Leads: the Hunan death toll (76, 97) and the second-batch tallies rest on reports Qian does not cite by number; the provincial and Central documents behind them are to be found.
+
+## Read for 1964–65 (Sonnet reader, Dec. 9, 2026): printed pp.304–305, 310–312, 314–330, 358–526
+
+Patch `inbox/2026-12-09-cuhk-v5-1964-65.yaml`; `patch-check` 0 errors, 4 warnings (two adds the tree's tool flags as near-duplicates of other days' entries; judged distinct events). Printed page = PDF page − 10. Read by page image: pp.304–305, 310–312 and 314–330 (the 1964 items left to this run by the 1963 section), and pp.358–526 (ch. 8 from the turn to 1964, ch. 9–12, the 後記 and the 大事記 chronology, pp.520–526). Entered: 12 new entries, 181 cites, 8 checks. No `edit kind: correct`: where the book differs from an entry in date or place the difference is a "Check:" (below), since the tree's date rests on a record the book does not cite.
+
+Added: `cal.1964-01-01.china-propaganda` (Mao's poems published), `cal.1964-02-01.china-models` (learn from the Liberation Army editorial), `cal.1964-02-09.china-mao-foreign` (Mao and Wilcox), `cal.1964-02.china-mao-foreign` (Kim Il Sung), `cal.1964-03-23.china-mao-foreign`, `cal.1964-04-22.china-foreign` (Dongjiang water to Hong Kong), `cal.1964-06-06.china-third-front` (Mao to the Central Work Conference), `cal.1964-08-18.china-four-cleanups`, `cal.1964-11-09.china-propaganda` (Mao's talk of July 5 with Mao Yuanxin transmitted), `cal.1965-01-25.china-propaganda`, `cal.1965-04-05.china-models` (Red Flag Canal water), `cal.1965-09-19.china-propaganda`.
+
+Cited, by printed page: 304, 305, 310, 316–318, 321–326, 359, 361–366, 368–373, 383, 385–389, 391, 393, 398–401, 403, 405–408, 410, 411, 414, 416–418, 420–422, 425–428, 430–432, 449, 463–465, 469, 470, 474, 477, 485, 486, 488, 490, 493, 495, 496, 503, 505, 515–518, 520–526. Each cite names the entry's own date and thread; the 大事記 (520–526) was matched day by day.
+
+Disagreements, entered as "Check:" on the entries: Mao at Handan on Mar. 28, 1964 (304–305) against Peking to Wuhan that day; Ye Qun's talk with Mao of about five hours (427) against MacFarquhar's seven; Luo Ruiqing summoned to Shanghai Dec. 10, 1965 (422) against Dec. 11; the Third NPC opening Dec. 20, 1964 (525); the Planning Commission group before Mao May 10–11, 1964 (463); Liu's talk of July 1, 1964 at Tianjin to army-level cadres (469) against Hebei's committee; Mao's words on Luo dated Dec. 8 at Shanghai (428); the premiere of *Dongfang hong* Oct. 15, 1964 (493–494) against the entry's evening.
+
+Works cited in Qian's footnotes and not read: Luo Diandian, *Hongse jiazu dang'an*; Huang Yao and Zhang Mingzhe, *Luo Ruiqing zhuan*; Wu Lengxi, *Shinian lunzhan* and *Yi Mao zhuxi*; Bo Yibo, *Ruogan zhongda juece yu shijian de huigu*; Li Danhui, ed., *Zhongguo yu Yindu zhina zhanzheng*; Gordon Chang, *Friends and Enemies*; Tao Wenzhao, *Zhong-Mei guanxi shi 1949–1972*; Li Jie, in Jiang Changbin, ed.; *Mao Zedong zhuan 1949–1976*; *Zhou Enlai zhuan*; *Liu Shaoqi nianpu*; *Dangde wenxian*. Where a card is not yet in the tree, none was made this run.
+
+Pages left. Read by image, not yet matched against the calendar day by day or cited: 311–312, 319–320, 327–330, 358, 360, 367, 374–382, 384, 390, 392, 394–397, 402, 404, 409, 412–413, 415, 419, 423–424, 429, 433–448, 450–462, 466–468, 471–473, 475–476, 478–484, 487, 489, 492, 494, 497–502, 504, 506–514, 519. Another reader takes them. They hold dated events, among them: the Dec. 18, 1963 notice setting up the international research group (360); Mao in Shanghai Dec. 21, 1962 and Jiang Qing and *Hai Rui Dismissed*, July 6, 1962 (378–379); the Dalian conference, Aug. 2–16, 1962 (390); Kang Sheng's nine meetings, June–Sept. 1964, and the Yang Xianzhen report, Mar. 1 and Sept. 24, 1965 (394); Mao's banquet, Dec. 26, 1964, and the Twenty-three Articles, Dec. 24–31 (402, 404); Mao at Wuhan and Jinggangshan, May 1965 (409); Ke Qingshi's death, Apr. 9, 1965 (414); the meeting of Nov. 13, 1965 on reprinting Yao Wenyuan's article (416); Lin Biao's quotation book and Luo's note of Mar. 18, 1966 (430–432); the dated events of ch. 11 (Bucharest, June 1960; Snow, Aug. 30 and Oct. 22, 1960; the NSC of Jan. 22, 1963; the JCS report of Apr. 1963; Sept. 11, 1963; Aug. 5, 1964; Mar. 1965; Mar. 22, 1969 Mao on isolation; Mao to Jiang Qing, July 8, 1966) (433–462); the border notes of Sept. 27 and Nov. 19, 1963 (467); the Third Front commands (478); the ch. 12 events of 1965 (487–519).
+
+## Passed over (R44: only R18's grounds; v5-1964-65)
+
+| Page | Date | Event | Why |
+|---|---|---|---|
+| 437–438 | 1955; 1958; 1959 | The 1955 proposals to the US, the joint fleet, the 1959 Sino-Indian clash and the Soviet withdrawal of atomic aid | Before R1's span (Jan. 6, 1960) |
+| 437, 462, 472, 479 | | Qian's reading of the Soviet and American stance and the summaries of ch. 11 | The author's judgment, not an event (R18) |
+| 492 | Sept. 18, 1999 | The honoring of the 23 scientists | After R1's span |
+
+Leads: the footnote works above for the dates the 大事記 gives without a source (the Dongjiang water works, Apr. 22, 1964; Linxian, Apr. 5, 1965).

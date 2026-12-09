@@ -82,6 +82,9 @@ ops:
       - name:liu-shaoqi
       - name:deng-xiaoping
       - name:hu-sheng
+      time: 1962-01-06T07:00Z
+      time_approx: true
+      time_zone: Asia/Shanghai
 - add:
     entry:
       id: cal.1962-01-08.china-seven-thousand
@@ -111,27 +114,27 @@ ops:
       - name:yang-shangkun
       - name:mao-zedong
       - name:deng-xiaoping
+      time: 1962-01-09T02:00Z
+      time_zone: Asia/Shanghai
 - add:
     entry:
       id: cal.1962-02.china-seven-thousand
       when: Feb.
       date: 1962-02
       thread: china-seven-thousand
-      at: at the conference, day not given
       c: 'Tao Lujia 陶鲁笳, a Shanxi 山西 secretary, at the conference: the provincial committee overdid the struggles against deviation in 1957, 1958, after Lushan, and in the correction of the five winds of 1960–61; the causes, the one-sided view that rightism is the chief danger, confusing thought, politics and work, and too little grasp of Mao''s rule of criticism and self-criticism.'
       n: '[[w.qian-xiangli-lishi-de-bianju]], 145. Names: Tao Lujia. Check: the day, which Qian Xiangli, 145, does not give.'
       tags:
       - polity:prc
       - vis:only:prc
       - name:tao-lujia
-      - state:shanxi
+      - ok:fields-place
 - add:
     entry:
       id: cal.1962-01.china-seven-thousand-2
       when: Jan.
       date: 1962-01
       thread: china-seven-thousand
-      at: at the conference, day not given
       c: Luo Ruiqing 罗瑞卿, Xiao Hua 萧华, Tan Zheng 谭政 and Liu Yalou 刘亚楼 tell the army delegates to keep close to Mao and not join the clamor.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 140 (from Wu Faxian''s memoir). Names: Luo Ruiqing, Xiao Hua, Tan Zheng, Liu Yalou. Check: the day and the place, not given by Qian Xiangli.'
       tags:
@@ -141,6 +144,60 @@ ops:
       - name:xiao-hua
       - name:tan-zheng
       - name:liu-yalou
+- add:
+    entry:
+      id: cal.1960.china-famine-hebei
+      when: '1960'
+      date: '1960'
+      thread: china-famine
+      c: The Hebei 河北 committee rules that each person eat four liang of grain a day, for the whole province, without exception.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 37 and n.27 (from Hu Kaiming''s recollection, in Jia Wenping, *Zhenli yu mingyun: Hu Kaiming zhuanlüe*, 157). To check: Jia Wenping, *Zhenli yu mingyun: Hu Kaiming zhuanlüe*, 157. Names: Hu Kaiming. Check: the day and the month, not given by Qian Xiangli, 37; Hu Kaiming was then secretary of the Zhangjiakou prefectural committee.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:hu-kaiming
+- add:
+    entry:
+      id: cal.1960.china-famine-yuxian
+      when: Spring
+      date: '1960'
+      thread: china-famine
+      c: Hu Kaiming 胡开明 goes to Xiheying 西合营, Yu county 蔚县. Seed grain is dug up and eaten behind the sowers; the production team mixes poison into the seed and tells every member; the hungry dig it up all the same, rub off the earth and eat it.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 37 and n.27 (from Hu Kaiming''s recollection, in Jia Wenping, *Zhenli yu mingyun: Hu Kaiming zhuanlüe*, 157). To check: Jia Wenping, *Zhenli yu mingyun: Hu Kaiming zhuanlüe*, 157. Names: Hu Kaiming. Check: the day, from Qian Xiangli alone.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:hu-kaiming
+- add:
+    entry:
+      id: cal.1961-12-16.china-seven-thousand
+      when: Dec. 16
+      date: '1961-12-16'
+      thread: china-seven-thousand
+      place: peking
+      c: Deng Xiaoping 邓小平 says the report needs an outline.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 69. See [[cal.1961-12-21.china-leadership]]. Names: Deng Xiaoping. Check: Qian Xiangli, 69, does not say to whom or where.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:deng-xiaoping
+- add:
+    entry:
+      id: cal.1961-12-20.china-mao
+      when: Dec. 20
+      date: '1961-12-20'
+      thread: china-mao
+      place: peking
+      c: 'Mao Zedong 毛泽东, evening, talks at length with Deng Xiaoping 邓小平 on the situation at home: the Sixty Articles; responsibility for the faults lies first with the Center, then the provinces; next year to grasp seven things, industry, agriculture, the army, schools, commerce, the government and the Party.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 55–56 and n.5 (citing *Mao Zedong zhuan*, 1190). See [[cal.1961-12-20.china-leadership-11]]. Names: Mao Zedong, Deng Xiaoping. Check: whether this is the meeting of the Standing Committee and the bureaus'' first secretaries at the Yinian Tang that evening.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:mao-zedong
+      - name:deng-xiaoping
+      time: 1961-12-20T11:00Z
+      time_approx: true
+      time_zone: Asia/Shanghai
 - cite:
     id: cal.1960-09-07.china-leadership-8
     item: '[[w.qian-xiangli-lishi-de-bianju]], 36 and n.26'
@@ -297,6 +354,54 @@ ops:
 - cite:
     id: cal.1966-02-12.china-leadership
     item: '[[w.qian-xiangli-lishi-de-bianju]], 127–128'
+- cite:
+    id: cal.1960-03-18.china-leadership-5
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 59 and nn.7–8'
+- cite:
+    id: cal.1960-03-03.china-leadership-5
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 59 and n.9'
+- cite:
+    id: cal.1960-03-23.china-leadership-3
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 60 and n.11'
+- cite:
+    id: cal.1961-09-22.china-leadership-9
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 29 and n.14'
+- cite:
+    id: cal.1961-09-23.china-leadership
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 29 and n.12'
+- cite:
+    id: cal.1961-09-29.china-leadership
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 63 and n.15'
+- cite:
+    id: cal.1961-10-07.china-leadership
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 63 and n.16'
+- cite:
+    id: cal.1962-02-13.china-leadership-3
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 63 and n.17'
+- cite:
+    id: cal.1960-11-03.china-leadership
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 61 and n.12 (Mao reviews the draft in a day; five years become seven)'
+- cite:
+    id: cal.1961-05-02.china-leadership
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 32 and n.17 (the return to Huaminglou, in May 1961, as Wang Guangmei recalled it)'
+- cite:
+    id: cal.1961-12-13.china-leadership-6
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 56 and n.6'
+- cite:
+    id: cal.1961-12-14.china-leadership-7
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 56 and n.6'
+- cite:
+    id: cal.1961-12-19.china-leadership-3
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 68 and n.24'
+- cite:
+    id: cal.1960-11-28.china-leadership-2
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 91 and n.55 (Mao''s comment forwarding Gansu''s fourth report; Qian gives no day)'
+- check:
+    id: cal.1961-12-13.china-leadership-6
+    text: 'Check: Qian Xiangli, 56 and n.5, has Mao leave Peking on the evening of Oct. 30, 1961, for Shanghai and Zhejiang; the entry has Nov. 30. Qian Xiangli, 68, has him leave at the end of November and spend about twenty days at Shanghai, Hangzhou and Wuxi, back in Peking on the evening of Dec. 19.'
+- check:
+    id: cal.1960-03-23.china-leadership-3
+    text: 'Check: Qian Xiangli, 60 and n.11, has this as Mao''s comment on a Shandong six-level cadre conference brief; the entry has Shandong''s bulletin no. 2.'
 - check:
     id: cal.1960-08-01.china-leadership-14
     text: 'Check: Qian Xiangli, 41 and n.38 (citing Yao Jin, *Yao Yilin baiyutan*, 162), has the report as State Council Secretary-General Xi Zhongxun''s, approved and forwarded by the Secretariat; the entry has Qi Yanming''s.'
@@ -326,6 +431,6 @@ ops:
     text: 'Check: Qian Xiangli, 80, says the delegates read the report in their hotels for the first three days.'
 - add-words:
     id: cal.1961-11-13.china-leadership-2
-    after: cities and counties.
+    after: 'The Secretariat, 4 p.m., arranges the work of December and January: the next work conference on Dec. 20; in January 1962 a meeting of the responsible men of the provinces, prefectures, cities and counties.'
     words: Deng's three plans for the 1962 grain transfer, 12, 15 and 18 billion jin; Ke Qingshi questions the 15; Tao Zhu proposes calling the prefectural secretaries to Peking.
     item: '[[w.qian-xiangli-lishi-de-bianju]], 53 and n.2 (citing Zhang Suhua, *Bianju*, 19–21; the Secretariat''s record of Nov. 13)'

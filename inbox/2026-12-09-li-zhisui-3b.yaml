@@ -1,11 +1,12 @@
 patch: 2026-12-09-li-zhisui-3b
-by: Sonnet reader, Li Zhisui, The Private Life of Chairman Mao, pp. 531-638 and 1-30 (part 3b, the items the audit of part 3 left waiting)
+by: Sonnet reader, Li Zhisui, The Private Life of Chairman Mao, pp. 531-638 and 1-30 (part 3b, the items the audit of part 3 left waiting); corrected by the Opus audit of part 3b, Dec. 9, 2026
 ops:
 - add:
     entry:
       id: cal.1970-11.china-mao-2
       when: Nov.
       date: 1970-11
+      place: peking
       thread: china-mao
       c: By Li Zhisui's account, Wang Dongxing 汪东兴 arranges for Li's 李志绥 wife, Lillian, to return to Peking. The family is reunited.
       n: '[[w.zhisui-private-life-of-chairman]], 532 ("A week or so later", after Mao 毛泽东 keeps Li in Peking; the family reunited). Made public: 1994. Names: Wang Dongxing, Li Zhisui. Check: the day, a week or so after Mao keeps Li in Peking; the month, if Mao''s dinner fell late in Nov.'
@@ -21,7 +22,7 @@ ops:
       date: 1970-11
       thread: china-mao
       c: By Li Zhisui's account, Mao 毛泽东 has Li 李志绥 organize medical research toward a cure for his bronchitis. He does not want Lin Biao 林彪 to know of it, or of anything about his health, and fears Lin may poison him. Li is to tell Zhou Enlai 周恩来 to keep the project from Lin.
-      n: '[[w.zhisui-private-life-of-chairman]], 538 ("In 1970"; Mao still takes his earlier pneumonia for a plot of Lin Biao). Made public: 1994. Names: Mao Zedong, Li Zhisui, Lin Biao, Zhou Enlai. Check: the date: Li says "In 1970", after the pneumonia and his recall of Nov. (531–532); the month not given.'
+      n: '[[w.zhisui-private-life-of-chairman]], 538 ("In 1970"; Mao still takes his earlier pneumonia for a plot of Lin Biao). Made public: 1994. Names: Mao Zedong, Li Zhisui, Lin Biao, Zhou Enlai. Check: the month: Li says "In 1970", after the pneumonia and his recall of Nov. (531–532); it may be December.'
       tags:
       - polity:prc
       - name:mao-zedong
@@ -36,7 +37,7 @@ ops:
       date: 1970-11
       thread: china-leadership
       c: By Li Zhisui's account, Li 李志绥 tells Zhou Enlai 周恩来 how wary Mao 毛泽东 is of Lin Biao 林彪 and that the bronchitis project is to be kept from him. Zhou hesitates, then agrees.
-      n: '[[w.zhisui-private-life-of-chairman]], 538. Made public: 1994. Names: Li Zhisui, Zhou Enlai, Mao Zedong, Lin Biao. Check: the day, not given.'
+      n: '[[w.zhisui-private-life-of-chairman]], 538. Made public: 1994. See [[cal.1970-11.china-mao-3]]. Names: Li Zhisui, Zhou Enlai, Mao Zedong, Lin Biao. Check: the day, not given; the month, as the entry of Mao''s order.'
       tags:
       - polity:prc
       - name:li-zhisui
@@ -51,7 +52,7 @@ ops:
       date: 1970-11
       thread: china-leadership
       c: By Li Zhisui's account, Ye Qun 叶群 telephones Li 李志绥, asks after Mao's 毛泽东 health and says her husband Lin Biao 林彪 welcomes a nationwide research project on a cure for bronchitis. Li writes that Zhou Enlai 周恩来 was the only person he had told.
-      n: '[[w.zhisui-private-life-of-chairman]], 538–539 ("Barely a week later"). Made public: 1994. Names: Ye Qun, Li Zhisui, Mao Zedong, Lin Biao, Zhou Enlai. Check: the day, not given.'
+      n: '[[w.zhisui-private-life-of-chairman]], 538–539 ("Barely a week later" than Li''s word with Zhou). Made public: 1994. See [[cal.1970-11.china-mao-3]]. Names: Ye Qun, Li Zhisui, Mao Zedong, Lin Biao, Zhou Enlai. Check: the day, not given; the month, as the entry of Mao''s order.'
       tags:
       - polity:prc
       - name:ye-qun
@@ -67,7 +68,7 @@ ops:
       date: 1970-11
       thread: china-leadership
       c: 'By Li Zhisui''s account, Li 李志绥 confronts Zhou Enlai 周恩来 over Ye Qun''s 叶群 call. Zhou says he reported the matter to Vice-Chairman Lin Biao 林彪, his superior: everyone works under a superior''s supervision.'
-      n: '[[w.zhisui-private-life-of-chairman]], 539 ("I went immediately to confront him"). Made public: 1994. Names: Li Zhisui, Zhou Enlai, Ye Qun, Lin Biao. Check: the day, not given.'
+      n: '[[w.zhisui-private-life-of-chairman]], 539 ("I went immediately to confront him"). Made public: 1994. See [[cal.1970-11.china-mao-3]]. Names: Li Zhisui, Zhou Enlai, Ye Qun, Lin Biao. Check: the day, not given; the month, as the entry of Mao''s order.'
       tags:
       - polity:prc
       - name:li-zhisui
@@ -75,40 +76,22 @@ ops:
       - name:ye-qun
       - name:lin-biao
       - vis:only:prc
+- follows:
+    id: cal.1970-11.china-leadership-3
+    add:
+    - cal.1970-11.china-leadership-2
+    basis: '[[w.zhisui-private-life-of-chairman]], 539 ("I went immediately to confront him", after Ye Qun''s call)'
 - add:
     entry:
-      id: cal.1972-03-15.china-mao
-      when: By Mar. 15
-      date: '1972-03-15'
+      id: cal.1972-03.china-mao-6
+      when: Mar., early
+      date: 1972-03
+      at: before 1972-03-01
       thread: china-mao
-      c: By Li Zhisui's account, Mao 毛泽东 tells Li 李志绥 that America's intentions in China were always relatively benign, unlike Britain's, Japan's and Russia's. He goes over the wartime American military mission to the Communists and the Chongqing talks of Aug. 1945, and Roosevelt's friendliness; after Roosevelt's death Truman backed the Guomindang 国民党 with money and arms, and so brought on the civil war.
-      n: '[[w.zhisui-private-life-of-chairman]], 566–567 (Mao''s talk with Li after Nixon''s visit, when Li lived in one of the changing rooms); [[w.zhisui-mao-zedong-siren-yisheng]], 542–543 (the Americans'' military mission to the Communists in northern Shaanxi 陕北 in the war; Mao''s trip to Chongqing 重庆 in Aug. 1945; Roosevelt; Truman''s aid to the Guomindang). Made public: 1994. Names: Mao Zedong, Li Zhisui. Check: the day: Li places the talks after Nixon''s visit of Feb. 21 (566), and the Chinese edition (542) puts Mao''s edema gone by mid-March, "this period" Li often saw him; the talks may be of late Feb.'
-      tags:
-      - polity:prc
-      - name:mao-zedong
-      - name:li-zhisui
-      - vis:only:prc
-- add:
-    entry:
-      id: cal.1972-03-15.china-mao-2
-      when: By Mar. 15
-      date: '1972-03-15'
-      thread: china-mao
-      c: 'By Li Zhisui''s account, Mao 毛泽东 tells Li 李志绥 that Japan''s invasion made the Communist victory possible, since without it Communists and Nationalists would not have cooperated. Nixon''s visit, he says, starts a chain reaction of recognition: Europe, Africa and Latin America will follow, as China''s entry to the United Nations in Oct. 1971 did. States of different systems can cooperate; China already exports 300,000 tons of chili peppers a year to South Korea.'
-      n: '[[w.zhisui-private-life-of-chairman]], 567; [[w.zhisui-mao-zedong-siren-yisheng]], 543 (the chili peppers, 三十万吨 a year). Made public: 1994. Names: Mao Zedong, Li Zhisui. Check: the day, as the entry of Mao''s talk on America above.'
-      tags:
-      - polity:prc
-      - name:mao-zedong
-      - name:li-zhisui
-      - vis:only:prc
-- add:
-    entry:
-      id: cal.1972-03-15.china-mao-3
-      when: By Mar. 15
-      date: '1972-03-15'
-      thread: china-mao
-      c: 'By Li Zhisui''s account, Mao 毛泽东 tells Li 李志绥 that the world is in three worlds. The first, the United States and the Soviet Union, is rich, armed with nuclear weapons and bent on world domination. The second is Japan, Europe, Canada and Australia. The third, populous and poor, is the victim of the superpowers: China, Africa, Latin America and most of Asia. Peace is temporary; every generation will see war; relations with the United States will not be smooth.'
-      n: '[[w.zhisui-private-life-of-chairman]], 567; [[w.zhisui-mao-zedong-siren-yisheng]], 543 (第一世界, 第二世界, 第三世界). Made public: 1994. Names: Mao Zedong, Li Zhisui. Check: the day, as above.'
+      also:
+      - china-mao-foreign
+      c: 'By Li Zhisui''s account, Mao 毛泽东, seeing Li 李志绥 daily, talks with him of China and the United States. America''s intentions in China were always relatively benign, unlike Britain''s, Japan''s and Russia''s; the wartime American military mission to the Communists in northern Shaanxi 陕北, the Chongqing 重庆 talks of Aug. 1945 and Roosevelt''s friendliness; after Roosevelt''s death Truman backed the Guomindang 国民党 with money and arms, and so brought on the civil war. Japan''s invasion made the Communist victory possible. Nixon''s visit starts a chain reaction of recognition in Europe, Africa and Latin America, as China''s entry to the United Nations in Oct. 1971 did; states of different systems can cooperate, and China exports 300,000 tons of chili peppers a year to South Korea. The world is in three worlds: the United States and the Soviet Union, rich, nuclear and bent on domination; Japan, Europe, Canada and Australia; and the poor, populous rest, China among them. Peace is temporary; relations with the United States will not be smooth.'
+      n: '[[w.zhisui-private-life-of-chairman]], 566–567 (Li, living in a changing room of the swimming pool, sees Mao daily after Nixon''s visit; their talks); [[w.zhisui-mao-zedong-siren-yisheng]], 542–543 (这期间, the weeks after the visit until the edema is gone in mid-March; the mission to northern Shaanxi 陕北; the chili peppers, 三十万吨 a year; 第一世界, 第二世界, 第三世界). Made public: 1994. Names: Mao Zedong, Li Zhisui. Check: the days: Li has the talks in the weeks after Nixon''s visit of Feb. 21–28, while the edema clears, which the Chinese edition (542) has gone by mid-March; some may be of late February.'
       tags:
       - polity:prc
       - name:mao-zedong
@@ -121,8 +104,8 @@ ops:
       date: 1972-03
       at: after 1972-03-15
       thread: china-mao
-      c: By Li Zhisui's account, with Mao's 毛泽东 edema gone he weighs 154 pounds, down from 180; the muscles of his hands, the right especially, have wasted; he drools, and his arms and legs tremble. His eyesight is hazy and he reads with a magnifying glass. Li 李志绥 asks for a neurologist and an ophthalmologist. Mao refuses, and after repeated urging consents to the ophthalmologist only.
-      n: '[[w.zhisui-private-life-of-chairman]], 569; [[w.zhisui-mao-zedong-siren-yisheng]], 544–545 (weight about 82 kg to 70; the eyes). Made public: 1994. Names: Mao Zedong, Li Zhisui. Check: the day and month: Li places it after the edema cleared (569), which the Chinese edition (542) puts by mid-March.'
+      c: By Li Zhisui's account, Mao's 毛泽东 edema is gone by mid-month, his lung infection cleared and his cough stopped; he has given up smoking. He now weighs 154 pounds, down from 180; the muscles of his hands, the right especially, have wasted; he drools, and his arms and legs tremble. His eyesight is hazy and he reads with a magnifying glass. Li 李志绥 asks for a neurologist and an ophthalmologist. Mao refuses, and after repeated urging consents to the ophthalmologist only.
+      n: '[[w.zhisui-private-life-of-chairman]], 566 (the edema, the lung infection, the cough, the smoking), 569; [[w.zhisui-mao-zedong-siren-yisheng]], 542 (到三月中旬, the edema wholly gone), 545 (the weight, about 82 kg to 70; the eyes). Made public: 1994. Names: Mao Zedong, Li Zhisui. Check: the day: Li places the weight and the eyes after the edema cleared (569), which the Chinese edition (542) puts by mid-March.'
       tags:
       - polity:prc
       - name:mao-zedong
@@ -136,11 +119,12 @@ ops:
       at: after 1972-03-15
       place: peking
       thread: china-mao
-      c: By Li Zhisui's account, Zhang Xiaolou 张晓楼, president of Tongren Hospital 同仁医院, examines Mao's 毛泽东 eyes in his study with an ophthalmoscope and trial lenses; Mao would not have the instruments brought in. Zhang finds a slight corneal nebula in the right eye and suspects cataract. He asks for a fuller examination with better instruments. Mao says it has taken too long and refuses.
-      n: '[[w.zhisui-private-life-of-chairman]], 569–570; [[w.zhisui-mao-zedong-siren-yisheng]], 545 (the exam in the study; 角膜云翳; Mao: "too long"). Made public: 1994. Names: Mao Zedong. Check: the day, as the entry of Mao''s health above.'
+      c: By Li Zhisui's account, Zhang Xiaolou 张晓楼, president of Tongren Hospital 同仁医院, examines Mao's 毛泽东 eyes. Mao will have it done only in his study, which has no room for the hospital's instruments, and Zhang works with an ophthalmoscope and trial lenses. He finds a slight corneal nebula in the right eye and suspects cataract, and asks for a fuller examination with better instruments. Mao says it has taken too long and refuses.
+      n: '[[w.zhisui-private-life-of-chairman]], 569–570; [[w.zhisui-mao-zedong-siren-yisheng]], 545 (the exam in the study, too small for the instruments; 角膜云翳; Mao: "too long"). Made public: 1994. Names: Mao Zedong, Li Zhisui. Check: the day, as the entry of Mao''s health above.'
       tags:
       - polity:prc
       - name:mao-zedong
+      - name:li-zhisui
       - vis:only:prc
 - follows:
     id: cal.1972-03.china-mao-2
@@ -154,8 +138,8 @@ ops:
       date: 1972-03
       at: after 1972-03-15
       thread: china-leadership
-      c: By Li Zhisui's account, Li 李志绥 asks Zhou Enlai 周恩来 to help persuade Mao 毛泽东 to a second eye examination. Zhou, stung by Jiang Qing's 江青 charge against him in Mao's January illness, will not take part; he tells Li to go on reasoning with Mao. Zhang is not called back.
-      n: '[[w.zhisui-private-life-of-chairman]], 570; [[w.zhisui-mao-zedong-siren-yisheng]], 546 (Jiang Qing had turned on Zhou for forcing Mao to hand over power; the eye exam put off). Made public: 1994. Names: Li Zhisui, Zhou Enlai, Mao Zedong, Jiang Qing. Check: the day, as the entries above.'
+      c: By Li Zhisui's account, Li 李志绥 calls Zhou Enlai 周恩来 to help persuade Mao 毛泽东 to a second eye examination. Zhou, whom Jiang Qing 江青 had charged in Mao's January illness with forcing Mao to hand over power, will not take part; he tells Li to go on reasoning with Mao. Zhang Xiaolou is not called back.
+      n: '[[w.zhisui-private-life-of-chairman]], 570; [[w.zhisui-mao-zedong-siren-yisheng]], 546 (Jiang Qing had turned on Zhou, saying he forced Mao to hand over power; the eye exam put off). Made public: 1994. See [[cal.1972-03.china-mao-2]]. Names: Li Zhisui, Zhou Enlai, Mao Zedong, Jiang Qing. Check: the day, as the entries above.'
       tags:
       - polity:prc
       - name:li-zhisui
@@ -176,11 +160,12 @@ ops:
       at: after 1972-03-15
       thread: china-mao
       c: By Li Zhisui's account, Zhang Yufeng 张玉凤 now eats most meals with Mao 毛泽东 and controls access to him, making it hard for Jiang Qing 江青 and the other top leaders to see him. Jiang Qing relies on her to learn what Mao is doing and to carry her messages to him.
-      n: '[[w.zhisui-private-life-of-chairman]], 570 ("Since his illness in January"); [[w.zhisui-mao-zedong-siren-yisheng]], 546. Made public: 1994. Names: Mao Zedong, Jiang Qing. Check: the day and month, not given; Li has it as of the spring after the illness of January.'
+      n: '[[w.zhisui-private-life-of-chairman]], 570 ("Since his illness in January"); [[w.zhisui-mao-zedong-siren-yisheng]], 546. Made public: 1994. Names: Mao Zedong, Jiang Qing, Li Zhisui. Check: the day and month, not given; Li has it as of the spring after the illness of January.'
       tags:
       - polity:prc
       - name:mao-zedong
       - name:jiang-qing
+      - name:li-zhisui
       - vis:only:prc
 - add:
     entry:
@@ -190,11 +175,12 @@ ops:
       at: after 1972-03-15
       thread: china-mao
       c: By Li Zhisui's account, Jiang Qing 江青 courts Zhang Yufeng 张玉凤 with gifts of watches, Western-style clothes and fabrics, so that she will speak well of her to Mao 毛泽东, win his support for her political moves and get him to meet his wife now and then.
-      n: '[[w.zhisui-private-life-of-chairman]], 570; [[w.zhisui-mao-zedong-siren-yisheng]], 546. Made public: 1994. Names: Jiang Qing, Mao Zedong. Check: the day and month, as the entry above.'
+      n: '[[w.zhisui-private-life-of-chairman]], 570, 8 (she courts Zhang to reach Mao); [[w.zhisui-mao-zedong-siren-yisheng]], 546. Made public: 1994. Names: Jiang Qing, Mao Zedong, Li Zhisui. Check: the day and month, as the entry above.'
       tags:
       - polity:prc
       - name:jiang-qing
       - name:mao-zedong
+      - name:li-zhisui
       - vis:only:prc
 - follows:
     id: cal.1972-03.china-mao-4
@@ -222,7 +208,7 @@ ops:
       date: 1972-05
       at: after 1972-05-15
       thread: china-leadership
-      c: 'By Li Zhisui''s account, Wang Dongxing 汪东兴, less concerned than Li 李志绥 about Zhou Enlai''s 周恩来 cancer, tells him not to worry: only Mao 毛泽东 is indispensable, the death of anyone else cannot matter much while Mao lives, and Mao will have no difficulty managing.'
+      c: 'By Li Zhisui''s account, Wang Dongxing 汪东兴 tells Li 李志绥 not to worry about Zhou Enlai''s 周恩来 cancer: only Mao 毛泽东 cannot be spared; anyone else''s death matters little while Mao lives, and Mao will manage.'
       n: '[[w.zhisui-private-life-of-chairman]], 573; [[w.zhisui-mao-zedong-siren-yisheng]], 549 (only Mao cannot die; Wang: do not worry needlessly 杞人忧天). Made public: 1994. Names: Wang Dongxing, Li Zhisui, Zhou Enlai, Mao Zedong. Check: the day, not given.'
       tags:
       - polity:prc
@@ -235,7 +221,7 @@ ops:
     id: cal.1972-05.china-leadership-5
     add:
     - cal.1972-05.china-mao-3
-    basis: '[[w.zhisui-private-life-of-chairman]], 573 (the paragraphs run on from Mao''s refusal)'
+    basis: '[[w.zhisui-mao-zedong-siren-yisheng]], 548–549 (此后, after Mao''s refusal of tests and treatment, Li''s worry for Zhou and Wang''s answer)'
 - add:
     entry:
       id: cal.1967.china-leadership-159
@@ -243,7 +229,7 @@ ops:
       date: '1967'
       thread: china-leadership
       c: Su Mei 苏枚, sister-in-law of Kang Sheng 康生, kills herself. A doctor of the emergency room at Beijing Hospital 北京医院 tries to save her.
-      n: '[[w.zhisui-private-life-of-chairman]], 571 ("in 1967"); [[w.zhisui-mao-zedong-siren-yisheng]], 547 (一九六七年; 北京医院一名负责抢救苏的医生). Made public: 1994. Names: Kang Sheng. Check: the day and month, not given.'
+      n: '[[w.zhisui-private-life-of-chairman]], 571 ("in 1967"); [[w.zhisui-mao-zedong-siren-yisheng]], 547 (一九六七年; 小姨子, his wife''s younger sister; 北京医院一名负责抢救苏的医生). Made public: 1994. Names: Kang Sheng. Check: the day and month, not given.'
       tags:
       - polity:prc
       - name:kang-sheng
@@ -254,20 +240,25 @@ ops:
       when: '1967'
       date: '1967'
       thread: china-leadership
-      c: Su Mei 苏枚 kills herself; more than fifty people are arrested and accused of her murder. The Beijing Hospital 北京医院 doctor who tried to save her is accused of putting poison in the stomach pump, and Red Guards are arrested as his fellow conspirators. The doctor is held thirteen years.
-      n: '[[w.zhisui-private-life-of-chairman]], 571–572 (arrests, the charge, the thirteen years before he is found innocent); [[w.zhisui-mao-zedong-siren-yisheng]], 547 (more than fifty "examined and criticized" 审查批斗; the doctor jailed thirteen years, freed in 1980). Made public: 1994. Names: Kang Sheng. Check: the day and month, not given; the English has the fifty arrested and charged with her murder, the Chinese examined and criticized.'
+      c: After Su Mei's 苏枚 suicide more than fifty people are arrested and accused of her murder. The Beijing Hospital 北京医院 doctor who tried to save her is accused of putting poison in the stomach pump, and Red Guards are arrested as his fellow conspirators. The doctor is held thirteen years.
+      n: '[[w.zhisui-private-life-of-chairman]], 571–572 (arrests, the charge, the thirteen years before he is found innocent); [[w.zhisui-mao-zedong-siren-yisheng]], 547 (more than fifty "examined and criticized" 审查批斗; the doctor jailed thirteen years, freed in 1980). Made public: 1994. See [[cal.1967.china-leadership-159]]. Names: Kang Sheng. Check: the day and month, not given; the English has the fifty arrested and charged with her murder, the Chinese examined and criticized; the Chinese does not give the charge of poison.'
       tags:
       - polity:prc
       - name:kang-sheng
       - vis:only:prc
+- follows:
+    id: cal.1967.china-leadership-160
+    add:
+    - cal.1967.china-leadership-159
+    basis: '[[w.zhisui-private-life-of-chairman]], 571 (the arrests after her suicide)'
 - add:
     entry:
       id: cal.1961.china-famine
       when: '1961'
       date: '1961'
       thread: china-famine
-      c: Hua Guofeng 华国锋, first party secretary of Xiangtan prefecture 湘潭 in Hunan, tells local officials who go on claiming rising food output that the people, the cattle and even the land are losing weight, so how can they speak of increases.
-      n: '[[w.zhisui-private-life-of-chairman]], 4 ("Two years later" than his first meeting with Hua in 1959). Made public: 1994. Names: Hua Guofeng. Check: the day and month, not given.'
+      c: 'With local officials still claiming that food output is rising, Hua Guofeng 华国锋 says: "the people are losing weight, the cattle are losing weight, even the land is losing weight. How can we talk about increases in food?"'
+      n: '[[w.zhisui-private-life-of-chairman]], 4 ("Two years later" than Li''s first meeting with Hua, at Xiangtan in 1959). Made public: 1994. Names: Hua Guofeng. Check: the day and month, not given; the place, not given.'
       tags:
       - polity:prc
       - name:hua-guofeng
@@ -278,28 +269,19 @@ ops:
       when: '1961'
       date: '1961'
       thread: china-famine
-      c: Mao 毛泽东 says to Li Zhisui 李志绥 that no one else tells the truth as Hua Guofeng 华国锋 does, on hearing of Hua's remark that the people, cattle and land are losing weight.
-      n: '[[w.zhisui-private-life-of-chairman]], 4 ("No one else tells the truth like Hua Guofeng"). Made public: 1994. See [[cal.1961.china-famine]]. Names: Mao Zedong, Li Zhisui, Hua Guofeng. Check: the day and month, not given; the place, not given.'
+      c: 'Mao 毛泽东 to Li Zhisui 李志绥, of Hua Guofeng''s 华国锋 words: "No one else tells the truth like Hua Guofeng."'
+      n: '[[w.zhisui-private-life-of-chairman]], 4 ("Mao said to me then"). Made public: 1994. See [[cal.1961.china-famine]]. Names: Mao Zedong, Li Zhisui, Hua Guofeng. Check: the day and month, not given; the place, not given.'
       tags:
       - polity:prc
       - name:mao-zedong
       - name:li-zhisui
       - name:hua-guofeng
       - vis:only:prc
-- add:
-    entry:
-      id: cal.1966.china-leadership-127
-      when: '1966'
-      date: '1966'
-      thread: china-leadership
-      c: Mao Yuanxin 毛远新, Mao's 毛泽东 nephew, then in his mid-twenties, joins the rebel side at the start of the Cultural Revolution. He writes to Mao apologizing for his earlier relations with Jiang Qing 江青 and announcing that he joins her.
-      n: '[[w.zhisui-private-life-of-chairman]], 12 (the letter). Made public: 1994. See [[cal.1966-02.china-leadership-5]]. Names: Mao Yuanxin, Mao Zedong, Jiang Qing. Check: the day, month and year of the letter: Li has Yuanxin join the rebels in 1966, the letter after.'
-      tags:
-      - polity:prc
-      - name:mao-yuanxin
-      - name:mao-zedong
-      - name:jiang-qing
-      - vis:only:prc
+- follows:
+    id: cal.1961.china-famine-2
+    add:
+    - cal.1961.china-famine
+    basis: '[[w.zhisui-private-life-of-chairman]], 4 ("Mao said to me then", of Hua''s words)'
 - add:
     entry:
       id: cal.1963.china-mao
@@ -334,41 +316,45 @@ ops:
       date: '1966'
       thread: china-leadership
       c: Jiang Qing 江青 moves to one of the large villas of the Diaoyutai 钓鱼台 state guesthouse.
-      n: '[[w.zhisui-private-life-of-chairman]], 7 ("During the Cultural Revolution"); 8 (she goes back to Zhongnanhai after Mao''s June 1976 heart attack). Made public: 1994. Names: Jiang Qing. Check: the day, month and year: Li says only "During the Cultural Revolution" (1966–76); entered at its start. See [[cal.1968-07.china-leadership-17]], which has her at Diaoyutai in July 1968.'
+      n: '[[w.zhisui-private-life-of-chairman]], 7 ("During the Cultural Revolution"). Made public: 1994. Names: Jiang Qing. Check: the year: Li says only "During the Cultural Revolution"; entered at its start; the calendar has her living at Diaoyutai by Dec. 1966 ([[cal.1966-12-26.china-leadership-8]]).'
       tags:
       - polity:prc
       - name:jiang-qing
       - vis:only:prc
 - add:
     entry:
-      id: cal.1969-03.china-army
-      when: Mar., after the 2nd
-      date: 1969-03
+      id: cal.1969.china-border-war
+      when: 1969, after Mar. 2
+      date: '1969'
       at: after 1969-03-02
-      thread: china-army
-      c: After the hostilities at Zhenbao Island begin on Mar. 2, Mao 毛泽东 becomes convinced that the Soviet Union, not the United States, is the main threat to China's security.
-      n: '[[w.zhisui-private-life-of-chairman]], 23 ("Sometime after the hostilities began on March 2, 1969"). Made public: 1994. Names: Mao Zedong. Check: the day, month and place, not given; Li''s "sometime after" may run past March.'
+      thread: china-border-war
+      also:
+      - china-mao
+      c: Mao 毛泽东 comes to hold that the Soviet Union, not the United States, is the main threat to China's security.
+      n: '[[w.zhisui-private-life-of-chairman]], 23 ("Sometime after the hostilities began on March 2, 1969"). Made public: 1994. See [[cal.1969-03-02.china-leadership-5]]. Names: Mao Zedong. Check: the month and day, not given; the place, not given.'
       tags:
       - polity:prc
       - name:mao-zedong
       - vis:only:prc
 - add:
     entry:
-      id: cal.1969-03.china-army-2
-      when: Mar., after the 2nd
-      date: 1969-03
+      id: cal.1969.china-border-war-2
+      when: 1969, after Mar. 2
+      date: '1969'
       at: after 1969-03-02
-      thread: china-army
-      c: People in China are called on to dig tunnels deep, store grain everywhere and never seek hegemony. In the cities citizens are mobilized to dig underground air-raid shelters against a Soviet attack.
-      n: '[[w.zhisui-private-life-of-chairman]], 23 (the call; the mobilization in the cities). Made public: 1994. Check: the day and month, not given; placed after Mao''s conclusion on the Soviet threat (23).'
+      thread: china-border-war
+      also:
+      - china-army
+      c: 'People in China are called on to "dig tunnels deep, store grain everywhere, and never seek hegemony." In the cities citizens are mobilized to dig underground air-raid shelters against a Soviet attack.'
+      n: '[[w.zhisui-private-life-of-chairman]], 23 (the call; the mobilization in the cities, after Mao''s conclusion on the Soviet threat). Check: the year, month and day: Li dates the call only after the clashes of Mar. 2, 1969, and before the detente with the United States.'
       tags:
       - polity:prc
       - vis:only:prc
 - follows:
-    id: cal.1969-03.china-army-2
+    id: cal.1969.china-border-war-2
     add:
-    - cal.1969-03.china-army
-    basis: '[[w.zhisui-private-life-of-chairman]], 23 ("His conviction led to ... the call")'
+    - cal.1969.china-border-war
+    basis: '[[w.zhisui-private-life-of-chairman]], 23 ("His conviction led to ... in the meantime" the call)'
 - add:
     entry:
       id: cal.1976-03.china-leadership-4
@@ -376,8 +362,8 @@ ops:
       date: 1976-03
       at: after 1976-03-14
       thread: china-leadership
-      c: 'Wang Dongxing 汪东兴 and Zhang Yaoci 张耀祠 tell Li Zhisui 李志绥 to stay away from Tiananmen Square 天安门广场 and to pass the warning to every medical team: plainclothes police are filming those who go. If he must pass, the curtains of his car are to be drawn.'
-      n: '[[w.zhisui-private-life-of-chairman]], 611 ("Wang Dongxing and Zhang Yaoci warned me to stay away"); [[w.zhisui-mao-zedong-siren-yisheng]], 585 (汪东兴和张耀祠一再告诉我, tell all the medical teams 医疗组 not to go; the curtains). Made public: 1994. Names: Wang Dongxing, Zhang Yaoci, Li Zhisui. Check: the day, not given; the place, not given.'
+      c: 'Wang Dongxing 汪东兴 and Zhang Yaoci 张耀祠 tell Li Zhisui 李志绥 to stay away from Tiananmen Square 天安门广场 and to pass the warning to the whole medical team: plainclothes police there are secretly photographing those who go. If he must pass the square, the curtains of his car are to be drawn.'
+      n: '[[w.zhisui-private-life-of-chairman]], 611 ("Wang Dongxing and Zhang Yaoci warned me to stay away"); [[w.zhisui-mao-zedong-siren-yisheng]], 585 (汪东兴和张耀祠一再告诉我, tell the whole medical team 医疗组全体 not to go; the police 暗地拍摄; the curtains). Made public: 1994. See [[cal.1976-03.china-leadership-2]]. Names: Wang Dongxing, Zhang Yaoci, Li Zhisui. Check: the day, not given; the place, not given.'
       tags:
       - polity:prc
       - name:wang-dongxing
@@ -386,30 +372,13 @@ ops:
       - vis:only:prc
 - add:
     entry:
-      id: cal.1976.china-leadership-2
-      when: 1976, at the Spring Festival
-      date: '1976'
-      place: peking
-      thread: china-leadership
-      c: At Zhang Yufeng's 张玉凤 suggestion Zhang Yaoci 张耀祠 sets off firecrackers one night of the Spring Festival 春节 behind the swimming pool and along the road by Zhongnanhai 中南海, where none had been allowed since 1949. The Central Garrison Corps guards, not told beforehand, swarm to the scene, and a rumor spreads that Mao 毛泽东 is celebrating Zhou Enlai's 周恩来 death.
-      n: '[[w.zhisui-private-life-of-chairman]], 610; [[w.zhisui-mao-zedong-siren-yisheng]], 584 (这年的春节; 张耀祠 buys the firecrackers; the guard bureau''s duty room and the guard regiment not told; the rumor). Made public: 1994. Names: Zhang Yaoci, Mao Zedong, Zhou Enlai. Check: the day: after Zhou''s death of Jan. 8, at the Spring Festival, whose day the pages do not give.'
-      tags:
-      - polity:prc
-      - name:zhang-yaoci
-      - name:mao-zedong
-      - name:zhou-enlai
-      - vis:only:prc
-      - ok:fields-time
-      - ok:fields-at
-- add:
-    entry:
       id: cal.1976-04.china-leadership
       when: Apr., after the 7th
       date: 1976-04
       at: after 1976-04-07
       thread: china-leadership
       c: After Hua Guofeng 华国锋 is named first vice-chairman, the radicals begin accusing him of leaning to the right.
-      n: '[[w.zhisui-private-life-of-chairman]], 5 ("the radicals had begun accusing him of leaning to the right", the cause of Hua''s offer to quit on Apr. 30). Made public: 1994. See [[cal.1976-04-30.china-mao]]. Names: Hua Guofeng. Check: the day, not given; between Apr. 7 and Apr. 30.'
+      n: '[[w.zhisui-private-life-of-chairman]], 5 ("the radicals had begun accusing him of leaning to the right", the cause of Hua''s offer to quit on Apr. 30). Made public: 1994. See [[cal.1976-04-07.china-leadership]]. Names: Hua Guofeng. Check: the day, not given; between Apr. 7 and Apr. 30.'
       tags:
       - polity:prc
       - name:hua-guofeng
@@ -420,9 +389,10 @@ ops:
       when: June, before the 26th
       date: 1976-06
       at: before 1976-06-26
+      place: peking
       thread: china-mao
-      c: 'Wang Dongxing 汪东兴 gathers the doctors and asks them to write a report in favor of Mao''s 毛泽东 watching films: he is sick and needs recreation. Li Zhisui 李志绥 answers that the doctors agree Mao should rest, and that two films a day are more strain than his heart can bear. Wang is annoyed; the doctors lose the argument, and Mao and Zhang Yufeng 张玉凤 go on watching.'
-      n: '[[w.zhisui-private-life-of-chairman]], 617; [[w.zhisui-mao-zedong-siren-yisheng]], 591 (汪东兴 asks for a report 书面报告; the films go on). Made public: 1994. Names: Wang Dongxing, Li Zhisui, Mao Zedong. Check: the day: after the electrode of May 30 and before the infarction of June 26 (617).'
+      c: 'Wang Dongxing 汪东兴 gathers the doctors in Building H 工字楼 and asks them to write a report in favor of Mao''s 毛泽东 watching films: he is sick and needs recreation. Li Zhisui 李志绥 answers that the doctors agree Mao should rest, and that films, sometimes two a day, are more strain than his heart can bear. Wang is annoyed; the doctors lose the argument, and Mao and Zhang Yufeng 张玉凤 go on watching.'
+      n: '[[w.zhisui-private-life-of-chairman]], 617; [[w.zhisui-mao-zedong-siren-yisheng]], 591 (汪东兴 at the swimming pool calls the doctors to a meeting in Building H 工字楼 and asks for a report 写个报告; the films go on). Made public: 1994. Names: Wang Dongxing, Li Zhisui, Mao Zedong. Check: the day: after the electrode of May 30 and before the infarction of June 26 (617).'
       tags:
       - polity:prc
       - name:wang-dongxing
@@ -437,7 +407,7 @@ ops:
       at: before 1976-06-26
       thread: china-mao
       c: 'Jiang Qing 江青 asks Mao 毛泽东 to stop watching films: the light will hurt his eyes and the air will turn foul.'
-      n: '[[w.zhisui-private-life-of-chairman]], 617. Made public: 1994. See [[cal.1976-06.china-mao]]. Names: Jiang Qing, Mao Zedong. Check: the day, as above.'
+      n: '[[w.zhisui-private-life-of-chairman]], 617; [[w.zhisui-mao-zedong-siren-yisheng]], 591. Made public: 1994. See [[cal.1976-06.china-mao]]. Names: Jiang Qing, Mao Zedong. Check: the day, as above.'
       tags:
       - polity:prc
       - name:jiang-qing
@@ -465,8 +435,8 @@ ops:
       date: 1976-06
       at: after 1976-06-26
       thread: china-leadership
-      c: Wang Hongwen 王洪文, supposed to be on duty while Mao 毛泽东 lies dying, often goes rabbit shooting in the fields near the secret military airport at Xiyuan.
-      n: '[[w.zhisui-private-life-of-chairman]], 10 ("As Mao lay dying"). Made public: 1994. Names: Wang Hongwen, Mao Zedong. Check: the day and month: Li gives the weeks of Mao''s last illness; Wang''s shift began June 26 (618).'
+      c: Wang Hongwen 王洪文, supposed to be on duty while Mao 毛泽东 lies dying, often goes rabbit shooting in the fields near the secret military airport at Xiyuan, and spends much of his time watching films imported from Hong Kong.
+      n: '[[w.zhisui-private-life-of-chairman]], 10 ("As Mao lay dying"). Made public: 1994. Names: Wang Hongwen, Mao Zedong. Check: the days: Li gives the weeks of Mao''s last illness, to Sept. 9; Wang''s shifts began June 26 (618).'
       tags:
       - polity:prc
       - name:wang-hongwen
@@ -493,16 +463,17 @@ ops:
       at: before 1976-08-28
       place: peking
       thread: china-leadership
-      c: After the earthquake Zhang Yufeng 张玉凤 starts the films again in Building 202, though Mao 毛泽东 is too ill to watch. Wang Hongwen 王洪文 has imported a new projector and a wide-screen television from Hong Kong; the screenings, often two a day, are said to be for Mao against the day he is well. Zhang Yaoci 张耀祠 and Group One's staff watch, and hide the equipment when Jiang Qing 江青 comes. Li Zhisui 李志绥 writes that they are sometimes not at hand when the doctors need them.
-      n: '[[w.zhisui-private-life-of-chairman]], 622–623 ("In the aftermath of the earthquake"); 10 (Wang Hongwen watches films imported from Hong Kong); [[w.zhisui-mao-zedong-siren-yisheng]], 596 (the projector and screen 反光式电视机). Made public: 1994. Names: Zhang Yaoci, Wang Hongwen, Mao Zedong, Jiang Qing, Li Zhisui. Check: the day: after the earthquake of July 28 and before Aug. 28 (623).'
+      c: After the earthquake the film showings start again in Building 202, though Mao 毛泽东 is too ill to watch. Wang Hongwen 王洪文 has imported a new projector and a wide-screen television from Hong Kong; the screenings, often two a day, are said to be for Mao against the day he is well. Zhang Yaoci 张耀祠 and Group One's staff watch, and stop the showing when Jiang Qing 江青 comes. Li Zhisui 李志绥 writes that they are sometimes not at hand when the doctors need them.
+      n: '[[w.zhisui-private-life-of-chairman]], 622–623 ("In the aftermath of the earthquake"); [[w.zhisui-mao-zedong-siren-yisheng]], 596 (in Building 202 二〇二; the projector 反光式电视机; one or two films nearly every evening). Made public: 1994. Names: Mao Zedong, Wang Hongwen, Zhang Yaoci, Jiang Qing, Li Zhisui. Check: the day: after the earthquake of July 28 and before Aug. 28 (623); it may be late July. Check: who starts the films again: the English (622) has Zhang Yufeng, the Chinese (596) Wang Hongwen.'
       tags:
       - polity:prc
-      - name:zhang-yaoci
-      - name:wang-hongwen
       - name:mao-zedong
+      - name:wang-hongwen
+      - name:zhang-yaoci
       - name:jiang-qing
       - name:li-zhisui
       - vis:only:prc
+      - ok:fields-time
 - add:
     entry:
       id: cal.1976-08.china-leadership-2
@@ -550,7 +521,7 @@ ops:
       at: before 1976-08-28
       thread: china-leadership
       c: Jiang Qing 江青, pressing the campaign against Deng Xiaoping 邓小平, brings the doctors documents on it and asks the doctors on duty to rewrite them in characters large enough for Mao 毛泽东 to read. Li Zhisui 李志绥 protests that the doctors are taken up with Mao; she answers that his condition is stable and he should read. Hua Guofeng 华国锋 and Wang Dongxing 汪东兴 try to persuade her to stop; she will not listen.
-      n: '[[w.zhisui-private-life-of-chairman]], 623; [[w.zhisui-mao-zedong-siren-yisheng]], 596 (批邓 documents). Made public: 1994. Names: Jiang Qing, Deng Xiaoping, Mao Zedong, Li Zhisui, Hua Guofeng, Wang Dongxing. Check: the day: after the earthquake of July 28 and before Aug. 28 (623).'
+      n: '[[w.zhisui-private-life-of-chairman]], 623; [[w.zhisui-mao-zedong-siren-yisheng]], 596 (批邓 documents). Made public: 1994. Names: Jiang Qing, Deng Xiaoping, Mao Zedong, Li Zhisui, Hua Guofeng, Wang Dongxing. Check: the day: after the earthquake of July 28 and before Aug. 28 (623). Check: the Chinese edition (596) has Li tell Hua and Wang Dongxing, who can do nothing to stop her.'
       tags:
       - polity:prc
       - name:jiang-qing
@@ -568,7 +539,7 @@ ops:
       at: before 1976-08-28
       thread: china-leadership
       c: Jiang Qing 江青, afraid she has some of Mao's 毛泽东 diseases, asks the medical team for a series of examinations. Li Zhisui 李志绥 pleads for the tired doctors, but Wang Dongxing 汪东兴 and Zhang Yaoci 张耀祠 back her, and the doctors run the tests. She is healthy.
-      n: '[[w.zhisui-private-life-of-chairman]], 623; [[w.zhisui-mao-zedong-siren-yisheng]], 596. Made public: 1994. Names: Jiang Qing, Mao Zedong, Li Zhisui, Wang Dongxing, Zhang Yaoci. Check: the day: after the earthquake of July 28 and before Aug. 28 (623).'
+      n: '[[w.zhisui-private-life-of-chairman]], 623; [[w.zhisui-mao-zedong-siren-yisheng]], 596–597. Made public: 1994. Names: Jiang Qing, Mao Zedong, Li Zhisui, Wang Dongxing, Zhang Yaoci. Check: the day: after the earthquake of July 28 and before Aug. 28 (623).'
       tags:
       - polity:prc
       - name:jiang-qing
@@ -579,14 +550,11 @@ ops:
       - vis:only:prc
 - cite:
     id: cal.1967-02-19.china-leadership
-    item: '[[w.zhisui-private-life-of-chairman]], 545 (after Mao''s critique the Politburo and the Military Affairs Commission cease to function; the Politburo''s powers pass to the Cultural Revolution Group)'
+    item: '[[w.zhisui-private-life-of-chairman]], 545 (after Mao''s critique the Politburo ceases to function, its powers passing in effect to the Cultural Revolution Group)'
     'on': The Politburo then stops meeting; the Center Cultural Revolution Group's liaison meetings replace Zhou's Standing Committee liaison meeting.
-- check:
-    id: cal.1967-02-19.china-leadership
-    text: 'Check: Li (545) has Chen Yi forced from office after Mao''s critique, in a new wave of purges Lin Biao and Jiang Qing launch nationwide; the line has Chen, Tan and Xu ask leave and examine themselves.'
 - cite:
     id: cal.1967-02-19.china-leadership
-    item: '[[w.chen-yi-nianpu]], 1184–1185 (Mao, "late at night on the 18th", calls Zhou, Ye Qun for Lin Biao, Kang Sheng, Li Fuchun, Ye Jianying, Li Xiannian and Xie Fuzhi; he criticizes those who spoke at Huairen Hall, puts the Group''s errors at one, two or three percent, orders Chen Yi, Tan Zhenlin and Xu Xiangqian to "request leave to examine themselves" and an enlarged Politburo meeting to criticize them)'
+    item: '[[w.chen-yi-nianpu]], 1184–1185 (Mao, "late at night on the 18th", calls Zhou, Ye Qun for Lin Biao, Kang Sheng, Li Fuchun, Ye Jianying, Li Xiannian and Xie Fuzhi; he criticizes those who spoke at Huairen Hall, puts the Group''s errors at one, two or three percent; the meeting orders Chen Yi, Tan Zhenlin and Xu Xiangqian to "request leave to examine themselves" and an enlarged Politburo meeting to criticize them)'
     'on': Mao presides over a Politburo meeting, Zhou Enlai, Li Fuchun, Ye Jianying, Li Xiannian, Kang Sheng, Xie Fuzhi and Ye Qun (for Lin Biao) present.
 - variant:
     id: cal.1967-02-19.china-leadership
@@ -602,4 +570,4 @@ ops:
     text: 'Check: Jiang Qing says in Jan. 1972, in Li''s account (550), that Mao then asked why Li would poison her and not him.'
 - cite:
     id: cal.1962-10.china-leadership-9
-    item: '[[w.zhisui-private-life-of-chairman]], 6 (a dance at Changsha; Mao takes Zhang Yufeng, then an eighteen-year-old, openly from the floor to his guest house for the night; not the two days or the compartment)'
+    item: '[[w.zhisui-private-life-of-chairman]], 6 (a dance Mao hosts at Changsha; Zhang Yufeng, then eighteen, asks him to dance, and he takes her openly from the floor to his guest house for the night; not the two days or the compartment)'
