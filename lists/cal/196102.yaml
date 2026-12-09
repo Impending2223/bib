@@ -3518,7 +3518,7 @@ entries:
     thread: china-sixty-articles
     also: [china-mao]
     c: 'Changsha 长沙, on the train. Mao 毛泽东 hears Zhang Pinghua 张平化 and Hu Qiaomu 胡乔木 alone. Zhang: the committee thinks its resolve on the structure too weak; it will cut the basic accounting unit to the old advanced co-op before spring ploughing, the 1,100 communes to about 3,000, the teams to some 50,000. Mao: it is what the people ask. That night he leaves for Guangzhou, to keep the New Year there.'
-    n: '[[w.mao-zedong-zhuan]], V, ch. 67 n.19. Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]]). To check: Record of Mao Zedong''s 毛泽东 talk with the heads of the Hunan Provincial Committee and the Hunan survey group 湖南调查组, Feb. 12, 1961 (谈话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 67 n.19); [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. See [[cal.1961-02-11.china-leadership-4]]. Names: Mao Zedong, Zhang Pinghua, Hu Qiaomu.'
+    n: '[[w.mao-zedong-zhuan]], V, ch. 67 n.19. Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]]). Check: Li Zhisui, 344, has Mao stop some days at Changsha early in 1961 and meet Liu Shaoqi and Zhou Enlai on his train; the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 330) has a stop of one day, at Heishipu 黑石铺, Mao leaving the next day ([[cal.1961.china-mao-3]]). Whether that stop is this one; the calendar has Liu and Zhou at Peking on Feb. 10 and 12. To check: Record of Mao Zedong''s 毛泽东 talk with the heads of the Hunan Provincial Committee and the Hunan survey group 湖南调查组, Feb. 12, 1961 (谈话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 67 n.19); [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. See [[cal.1961-02-11.china-leadership-4]]. Names: Mao Zedong, Zhang Pinghua, Hu Qiaomu.'
     src:
       c: 7a394c59
       rows:
@@ -4337,6 +4337,14 @@ entries:
     c: The handover of the ten ports to the Ministry of Communications 交通部 is due to be finished.
     n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 247 (《中共中央关于将大连等十个港口仍划归交通部管理的通知》, Feb. 7, 1961; printed from the Central Archives'' holdings). Made public: 2013. See [[cal.1961-02-07.china-economy]]. Check: whether it was finished, and when.'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-02-15.china-famine
+    when: Feb. 15
+    date: '1961-02-15'
+    place: peking
+    thread: china-famine
+    c: Peking 北京. The lunar New Year. Li Zhisui's 李志绥 family has only a thin porridge of rice and cabbage, where in other years they would eat meat, fish and dumplings.
+    n: '[[w.zhisui-private-life-of-chairman]], 351 (Li''s account: "a couple of weeks" after Jan. 12); [[w.zhisui-mao-zedong-siren-yisheng]], 336 (the Spring Festival of 1961; his wife makes a porridge of rice and cabbage). Made public: 1994. Names: Li Zhisui. Check: the day: the English, 351, "a couple of weeks" after Jan. 12; the Chinese, 336, the Spring Festival of 1961, which fell on Feb. 15.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, ok:fields-time]
   - id: cal.1961-02-16.latin-america
     when: Feb. 16
     date: '1961-02-16'
@@ -7985,8 +7993,13 @@ entries:
     thread: china-mao
     follows:
       - cal.1961-02.china-leadership-28
-    c: Guangzhou. Wang Dongxing opposes any report from the three doctors that calls Jiang Qing ill or recommends movies and dancing for her.
-    n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account). Made public: 1994. The order: after [[cal.1961-02.china-leadership-28]], [[w.zhisui-private-life-of-chairman]], 352–53, the written report she had asked for. See [[cal.1961-02.china-leadership-22]]. Names: Wang Dongxing, Jiang Qing. Check: the day.'
+    c: Guangzhou. Wang Dongxing opposes any report from the three doctors that calls Jiang Qing ill or recommends movies and dancing for her.{1} He has read their draft, an earlier report reworded.{2}
+    n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 338 (the doctors rework their earlier report: recovery after radiotherapy for the cancer, signs of neurasthenia, her usual recreation to go on; Wang Dongxing, shown it, will not agree to films, dancing and music); [[w.zhisui-mao-zedong-siren-yisheng]], 338 (the draft shown to Wang Dongxing). Made public: 1994. The order: after [[cal.1961-02.china-leadership-28]], [[w.zhisui-private-life-of-chairman]], 352–53, the written report she had asked for. See [[cal.1961-02.china-leadership-22]]. Names: Wang Dongxing, Jiang Qing. Check: the day.'
+    src:
+      c: 5ed0a619
+      rows:
+        - 'w.zhisui-private-life-of-chairman 353: ?'
+        - 'w.zhisui-mao-zedong-siren-yisheng 338: 2'
     tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:jiang-qing]
   - id: cal.1961-02.china-leadership-27
     when: Feb., late
@@ -7995,9 +8008,9 @@ entries:
     place: canton
     thread: china-mao
     follows:
-      - cal.1961-02.china-leadership-33
+      - cal.1961-02.china-mao
     c: Guangzhou. Jiang Qing reads the three doctors' written report, which finds her recovery from cervical cancer progressing and recommends movies, dancing, music and photography. She calls them irresponsible, returns it as unacceptable and dismisses them.
-    n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account). Made public: 1994. The order: after [[cal.1961-02.china-leadership-33]], [[w.zhisui-private-life-of-chairman]], 353, the printed order. See [[cal.1961-02.china-leadership-22]]. Names: Jiang Qing. Check: the day.'
+    n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 338 (the rewritten report handed to her and returned the same day; her words, "叫他们回去," send them back). Made public: 1994. Check: the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 338) gives the terms of the line (recovery after radiotherapy, neurasthenia, films, dancing and music) to the draft Wang Dongxing rejected, before the doctors rewrote it at Li''s urging; the English, 353, to the report Jiang Qing read. The order: after [[cal.1961-02.china-mao]], [[w.zhisui-mao-zedong-siren-yisheng]], 338 (the rewritten report is handed to her and returned the same day). See [[cal.1961-02.china-leadership-22]]. Names: Jiang Qing. Check: the day.'
     tags: [polity:prc, vis:only:prc, name:jiang-qing]
   - id: cal.1961-02.china-leadership-34
     when: Feb., late
@@ -8008,5 +8021,16 @@ entries:
     follows:
       - cal.1961-02.china-leadership-27
     c: Guangzhou. Tao Zhu gives the three doctors a farewell banquet.
-    n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account). Made public: 1994. The order: after [[cal.1961-02.china-leadership-27]], [[w.zhisui-private-life-of-chairman]], 353, the printed order. See [[cal.1961-02.china-leadership-22]]. Names: Tao Zhu. Check: the day.'
+    n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 339 (Tao Zhu, Guangdong party secretary, gives the three a meal to thank them for coming to Guangzhou). Made public: 1994. The order: after [[cal.1961-02.china-leadership-27]], [[w.zhisui-private-life-of-chairman]], 353, the printed order. See [[cal.1961-02.china-leadership-22]]. Names: Tao Zhu. Check: the day.'
     tags: [polity:prc, vis:only:prc, name:tao-zhu]
+  - id: cal.1961-02.china-mao
+    when: Feb., late
+    date: 1961-02
+    at: before 1961-02-19
+    place: canton
+    thread: china-mao
+    follows:
+      - cal.1961-02.china-leadership-33
+    c: Guangzhou 广州. Li Zhisui 李志绥 quarrels with the three physicians over their report on Jiang Qing 江青. It is pointless to meet her every whim, he tells them; they should report frankly that her health is good. They rewrite the report.
+    n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 338 (Li quarrels with them at last, after Wang Dongxing rejects the draft; they rewrite the report). Made public: 1994. The order: after [[cal.1961-02.china-leadership-33]], [[w.zhisui-mao-zedong-siren-yisheng]], 338 (Wang rejects the draft; "终于", at last, Li quarrels with the doctors; the rewritten report then goes to Jiang Qing). See [[cal.1961-02.china-leadership-22]]. Names: Li Zhisui, Jiang Qing. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, name:jiang-qing]

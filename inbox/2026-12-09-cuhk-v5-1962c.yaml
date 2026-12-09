@@ -13,6 +13,7 @@ ops:
       - polity:prc
       - vis:only:prc
       - name:ma-yinchu
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960.china-political-legal
@@ -51,6 +52,7 @@ ops:
       - polity:prc
       - vis:only:prc
       - name:liu-shaoqi
+      - ok:fields-place
 - add:
     entry:
       id: cal.1961-02-20.china-famine
@@ -59,18 +61,6 @@ ops:
       thread: china-famine
       c: The Sichuan 四川 provincial planning commission and labor bureau report to the provincial committee. The rural labor force fell from 26.51 million in 1957 to 23.53 million in 1960; the state payroll in the province rose from 1.89 million to 4.84 million.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 173 n.28. Made public: [[w.qian-xiangli-lishi-de-bianju]], 173 (2008). Check: the book gives the report as cited from a Sichuan Party-history chronology (n.28), not seen; the exact body and day are the book''s.'
-      tags:
-      - polity:prc
-      - vis:only:prc
-- add:
-    entry:
-      id: cal.1961-06.china-propaganda-3
-      when: June
-      date: 1961-06
-      thread: china-propaganda
-      place: peking
-      c: The Propaganda Department and the Ministry of Culture hold the literary and art symposium and the feature-film script conference at the Xinqiao Hotel 新侨饭店, Peking.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 230. Check: the opening day; the book has June only.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -89,49 +79,11 @@ ops:
       - name:zhao-dan
 - add:
     entry:
-      id: cal.1961-08-01.china-propaganda-2
-      when: Aug. 1
-      date: '1961-08-01'
-      thread: china-propaganda
-      c: The Center sends the draft regulations on literature and art work, ten articles, to the regions for comment.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 234. Check: the place; the book does not say.'
-      tags:
-      - polity:prc
-      - vis:only:prc
-- add:
-    entry:
-      id: cal.1961-10.china-united-front-2
-      when: Oct.
-      date: 1961-10
-      thread: china-united-front
-      at: from Oct.
-      c: The Panchen Erdeni Choekyi Gyaltsen 班禅额尔德尼·确吉坚赞 begins a tour of investigation in Qinghai 青海 and Xinjiang 新疆.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 218. Names: Panchen Erdeni. Check: the day and the places; the book says "from Oct. 1961".'
-      tags:
-      - polity:prc
-      - vis:only:prc
-      - name:panchen-erdeni
-- add:
-    entry:
-      id: cal.1961-11.china-agriculture
-      when: Nov., early winter
-      date: 1961-11
-      thread: china-agriculture
-      at: after 1961-11-06
-      c: Ma Yinchu 马寅初 receives a letter of over ten thousand characters from Yang Mushui 杨木水, a young sericulture technician of Sheng county 嵊县, Zhejiang 浙江, his fellow townsman. It sets out why baochan daohu 包产到户 is needed and what it gains, and asks Ma to pass it to Mao Zedong 毛泽东.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 184. Made public: [[w.qian-xiangli-lishi-de-bianju]], 184 (2008). Names: Ma Yinchu, Yang Mushui, Mao Zedong. Check: the day; the book has "early winter" (初冬) of 1961. Check: Qian Xiangli, 184, calls Ma president of Peking University; on 230 he is forced to resign in 1960.'
-      tags:
-      - polity:prc
-      - vis:only:prc
-      - name:ma-yinchu
-      - name:yang-mushui
-      - name:mao-zedong
-- add:
-    entry:
       id: cal.1962-02.china-agriculture
       when: Feb., mid-
       date: 1962-02
       thread: china-agriculture
+      place: peking
       at: before 1962-02-19
       c: Deng Zihui 邓子恢, with Liao Luyan 廖鲁言, Chen Zhengren 陈正人 and Wang Guanlan 王观澜, leaves Peking with a work group for the south after the Seven Thousand Cadres Conference. Changsha 长沙 is the first stop.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 198. Names: Deng Zihui, Liao Luyan, Chen Zhengren, Wang Guanlan. Check: the day; the book has mid-February.'
@@ -148,6 +100,7 @@ ops:
       when: Feb.
       date: 1962-02
       thread: china-agriculture
+      place: longsheng
       at: after 1962-02-13
       c: In Guangxi 广西, after the Center's directive of February moving the basic accounting unit to the production team, the county cadre-training meetings bring out that about a quarter of the cadres below the commune hold fentian daohu or baochan daohu ideas, about 60 percent in the "five winds" and disaster areas. In Longsheng 龙胜 county 790 of 1,867 production teams (42.3 percent) run baochan daohu. The Guangxi and Central supervisory commissions criticize it as "making a go-it-alone fuss".
       n: '[[w.qian-xiangli-lishi-de-bianju]], 182. Check: the day; the figures are the book''s, from a source not seen.'
@@ -161,12 +114,14 @@ ops:
       date: '1962-02-16'
       thread: china-propaganda
       place: canton
-      c: The national science work conference opens at Guangzhou 广州 under Nie Rongzhen 聂荣臻, with 310 scientists. Zhou Enlai and Chen Yi arrive later.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 235. Names: Nie Rongzhen. Check: the book (235) gives the opening date Feb. 16; the arrival date of Zhou and Chen is not on that page.'
+      c: The national science work conference opens at Guangzhou 广州 under Nie Rongzhen 聂荣臻, with 310 scientists. Zhou Enlai 周恩来 and Chen Yi 陈毅 arrive later.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 235. Names: Nie Rongzhen, Zhou Enlai, Chen Yi. Check: the book (235) gives the opening date Feb. 16; the arrival date of Zhou and Chen is not on that page.'
       tags:
       - polity:prc
       - vis:only:prc
       - name:nie-rongzhen
+      - name:zhou-enlai
+      - name:chen-yi
 - add:
     entry:
       id: cal.1962-02-25.china-mao
@@ -198,20 +153,6 @@ ops:
       - name:liu-shaoqi
 - add:
     entry:
-      id: cal.1962-03.china-agriculture-2
-      when: Mar., after the 20th
-      date: 1962-03
-      thread: china-agriculture
-      at: after 1962-03-20
-      c: Qian Nengrang 钱能让, of the propaganda department of the Taihu 太湖 county committee, Anhui 安徽, writes to Mao Zedong 毛泽东 directly. He defends the responsibility fields and opposes the provincial committee's resolution of Mar. 20 on correcting them. In Taihu over 90 percent of the area has had them since March 1961, and at least 80 or 90 percent of the peasants support them. He asks Mao to send men to investigate.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 182–84. See [[cal.1962-03-20.china-leadership-4]]. Made public: [[w.qian-xiangli-lishi-de-bianju]], 182–84 (2008). Names: Qian Nengrang, Mao Zedong. Check: the day; the book has spring 1962, after the resolution of Mar. 20.'
-      tags:
-      - polity:prc
-      - vis:only:prc
-      - name:qian-nengrang
-      - name:mao-zedong
-- add:
-    entry:
       id: cal.1962-03.china-agriculture-3
       when: Mar., after mid-
       date: 1962-03
@@ -239,6 +180,7 @@ ops:
       - name:liu-shaoqi
       - name:deng-liqun
       - name:chen-yun
+      - ok:fields-place
 - add:
     entry:
       id: cal.1962.china-economy
@@ -287,6 +229,7 @@ ops:
       when: Apr., after the 21st
       date: 1962-04
       thread: china-agriculture
+      place: peking
       at: after 1962-04-21
       c: Feng Zhilai 冯志来 raises 160 yuan, takes a train to Peking and delivers his essay to the Central Committee's General Office 中共中央办公厅, with two copies for *Renmin ribao* 《人民日报》 and *Hongqi* 《红旗》. No one answers.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 185. See [[cal.1962-04-21.china-agriculture]]. Made public: [[w.qian-xiangli-lishi-de-bianju]], 185 (2008). Names: Feng Zhilai. Check: the day.'
@@ -376,7 +319,7 @@ ops:
       when: May 25
       date: '1962-05-25'
       thread: china-united-front
-      c: The Party group of the Overseas Chinese Affairs Committee 华侨事务委员会 reports to the Center on overseas Chinese work.
+      c: The Party group of the Overseas Chinese Affairs Committee 华侨事务委员会 reports to the Center on overseas Chinese work. Many places and departments, it says, treat the families and friends abroad of returned overseas Chinese, their relatives and returned students as "bourgeois" or "complex political" connections, and meet them with suspicion and discrimination.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 214, 217.'
       tags:
       - polity:prc
@@ -418,24 +361,11 @@ ops:
       - name:wang-guanlan
 - add:
     entry:
-      id: cal.1962-06.china-retreat-1962
-      when: June, late
-      date: 1962-06
-      thread: china-retreat-1962
-      at: after 1962-06-20
-      c: The Secretariat, Deng Xiaoping 邓小平 presiding, hears the East China Bureau's rural office on Anhui's responsibility fields. The Bureau calls them going it alone and a mistake of direction. The meeting divides about evenly. Deng Zihui 邓子恢 argues for them.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 202. Names: Deng Xiaoping, Deng Zihui. Check: the day; the book has the last ten days of June.'
-      tags:
-      - polity:prc
-      - vis:only:prc
-      - name:deng-xiaoping
-      - name:deng-zihui
-- add:
-    entry:
       id: cal.1962-06.china-agriculture
       when: June, late
       date: 1962-06
       thread: china-agriculture
+      place: peking
       at: after 1962-06-20
       c: Tian Jiaying's 田家英 team returns to Peking from its investigation.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 197. Names: Tian Jiaying. Check: the day; the book has the end of June.'
@@ -443,34 +373,6 @@ ops:
       - polity:prc
       - vis:only:prc
       - name:tian-jiaying
-- add:
-    entry:
-      id: cal.1962-06.china-agriculture-2
-      when: June, late
-      date: 1962-06
-      thread: china-agriculture
-      at: after 1962-06-20
-      c: Tian Jiaying 田家英 reports to Liu Shaoqi 刘少奇. Liu says he may report to the Chairman, but should first sound out the "xiucai" 秀才 and not say the view is Liu's.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 197–98. See [[cal.1962-06.china-agriculture]]. Made public: [[w.qian-xiangli-lishi-de-bianju]], 197–98 (2008). Names: Tian Jiaying, Liu Shaoqi. Check: the day; the book puts it after the team''s return at the end of June.'
-      tags:
-      - polity:prc
-      - vis:only:prc
-      - name:tian-jiaying
-      - name:liu-shaoqi
-- add:
-    entry:
-      id: cal.1962-06.china-agriculture-3
-      when: June, late
-      date: 1962-06
-      thread: china-agriculture
-      at: after 1962-06-20
-      c: Tian Jiaying 田家英 reports to Deng Xiaoping 邓小平 his plan to draft ten policies for restoring the rural economy (*Huifu nongcun jingji de shi da zhengce*). Deng says "Agree". A drafting group is formed.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 198. See [[cal.1962-06.china-agriculture-2]]. Made public: [[w.qian-xiangli-lishi-de-bianju]], 198 (2008). Names: Tian Jiaying, Deng Xiaoping. Check: the day.'
-      tags:
-      - polity:prc
-      - vis:only:prc
-      - name:tian-jiaying
-      - name:deng-xiaoping
 - add:
     entry:
       id: cal.1962-06-27.china-agriculture
@@ -649,8 +551,152 @@ ops:
       when: Aug. 27
       date: '1962-08-27'
       thread: china-united-front
-      c: 'The Center''s reply on rightist work (*Zhongyang guanyu youpai fenzi gongzuo de jige wenti de fushi*): no general screening of the rightists.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 215. See [[cal.1962-07-26.china-united-front]]. Check: the characters of the title.'
+      c: The Center's reply on some questions of rightist work 《中央关于右派分子工作的几个问题的复示》, to the United Front Work Department's report of July 26. Individual cases may be screened and corrected; screening and rehabilitation is not to be raised for the rightists generally. Those whose caps are removed stay where they are for now, with a living arranged; those already back in the cities may register their households; their children are not to be called "rightists' children".
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 215. Check: the book quotes the reply in part.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1962-08.china-organization
+      when: Aug.
+      date: 1962-08
+      thread: china-organization
+      at: before 1962-08-31
+      c: 'In 23 provinces, cities and autonomous regions 3.65 million Party members and cadres have been screened; about 70 percent of the first conclusions are found wholly or partly wrong. More than 3.7 million of the masses are screened and all rehabilitated: over six million in all.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 212. Check: the day; the book has "by Aug. 1962".'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1962-01.china-seven-thousand
+      when: Jan.–Feb.
+      date: 1962-01
+      thread: china-seven-thousand
+      c: 'Mao Zedong 毛泽东 at the Seven Thousand Cadres Conference: others do not curse us; we should curse ourselves.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 212. Names: Mao Zedong. Check: the day and the speech; the book has only the conference.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:mao-zedong
+- add:
+    entry:
+      id: cal.1962-01.china-seven-thousand-4
+      when: Jan.–Feb.
+      date: 1962-01
+      thread: china-seven-thousand
+      c: Zhou Enlai 周恩来 says that the matter should be explained clearly to non-Party persons and to the deputies of the National People's Congress, and talked over with them. Mao agrees.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 212. See [[cal.1962-01.china-seven-thousand]]. Names: Zhou Enlai, Mao Zedong. Check: the day; the book has only the conference.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:zhou-enlai
+      - name:mao-zedong
+- add:
+    entry:
+      id: cal.1960.china-united-front
+      when: 1960, second half
+      date: '1960'
+      thread: china-united-front
+      at: before 1960-07
+      c: 'Mao Zedong 毛泽东 minutes that capitalists are not to be sent down to settle in the villages: it seems better to send them down to enterprises in the cities. Many capitalists and their children had been in dread of the move.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 212. Names: Mao Zedong. Check: the day; the book gives the second half of 1960 for the demand and gives no date for Mao''s minute.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:mao-zedong
+- add:
+    entry:
+      id: cal.1961.china-united-front
+      when: '1961'
+      date: '1961'
+      thread: china-united-front
+      c: Caps of 129,000 rightists are removed in 1961, a third batch, which brings the total since Sept. 1959 to over 220,000; two batches in 1959 and 1960 had taken off over 90,000.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 215. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1962.china-united-front
+      when: '1962'
+      date: '1962'
+      thread: china-united-front
+      c: The fourth batch of rightists has caps removed.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 215. See [[cal.1961.china-united-front]]. Check: the day and the number; the book gives neither. A fifth batch follows in 1964; the five come to over 300,000.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1962.china-united-front-2
+      when: '1962'
+      date: '1962'
+      thread: china-united-front
+      c: The Center corrects the sending down of capitalist industrialists and businessmen and other non-Party persons to the villages or home in the staff-reduction drive. The roughly 760,000 capitalists in work and their spouses are not to go to the villages; those sent down against their wish are to be recalled; those released by closed plants are to be found places; representatives of county rank and above are neither cut nor sent down; their children are not to be discriminated against in schooling.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 216. Check: the day; the book says "promptly" and gives no document.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1962-04.china-mao
+      when: Apr., after the 18th
+      date: 1962-04
+      thread: china-mao
+      at: after 1962-04-18
+      c: Mao Zedong 毛泽东, seeing the mood of the CPPCC session, which lasted over twenty days with 200 members speaking and over 400 proposals, says that we owed the democratic personages a debt and now have paid it.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 214. Names: Mao Zedong. Check: the day; the book dates Zhou''s speech Apr. 28 (214) and has Mao''s remark after it.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:mao-zedong
+- add:
+    entry:
+      id: cal.1962-09.china-economy
+      when: Sept.
+      date: 1962-09
+      thread: china-economy
+      at: before 1962-09-30
+      c: The cut of the urban population is in the main complete. In 1962 the staff of the nation fell by over 9.4 million and the urban population by 10.48 million.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 175. Check: the day; the book has "by September".'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1962.china-liu
+      when: '1962'
+      date: '1962'
+      thread: china-liu
+      c: 'Liu Shaoqi 刘少奇 on cutting the urban population by 20 million: resolve to be great and action quick, but by distinctions and in steps, not a rush. Party and government leaders are to make self-criticism to the masses when they explain it. The big cities are to be kept free of great disorder, though the Party must be ready for some.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 175. Names: Liu Shaoqi. Check: the day and the meeting; the book gives neither.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:liu-shaoqi
+- add:
+    entry:
+      id: cal.1962-03.china-propaganda
+      when: Mar., after the 6th
+      date: 1962-03
+      thread: china-propaganda
+      at: after 1962-03-06
+      c: Tian Han 田汉, the dramatist, writes a poem of eight lines after the Guangzhou conference.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 241. Names: Tian Han. Check: the day; the book has only "after the Guangzhou conference".'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:tian-han
+- add:
+    entry:
+      id: cal.1961.china-propaganda
+      when: '1961'
+      date: '1961'
+      thread: china-propaganda
+      c: The Ministry of Education asks Peking University for its views on the draft Sixty Articles for higher education. One member of the faculty says he hopes they will be cut in stone.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 241. Check: the day; the book gives none.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -675,12 +721,6 @@ ops:
 - cite:
     id: cal.1961-06-15.china-leadership-2
     item: '[[w.qian-xiangli-lishi-de-bianju]], 210 (the Center''s instruction issuing the revised draft, with its provision on rehabilitation)'
-- cite:
-    id: cal.1961-06-17.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 230–31 (Zhou at the Xinqiao Hotel with Huang Zongying, Zhao Dan and others)'
-- check:
-    id: cal.1961-06-17.china-leadership
-    text: 'Check: Qian Xiangli, 231, has Zhou''s evening visit to the writers at the Xinqiao Hotel on June 16.'
 - cite:
     id: cal.1961-06-19.china-leadership-5
     item: '[[w.qian-xiangli-lishi-de-bianju]], 232'
@@ -788,7 +828,7 @@ ops:
     item: '[[w.qian-xiangli-lishi-de-bianju]], 195–97 (the team''s investigation; Tian changes his view)'
 - cite:
     id: cal.1962-05-11.china-leadership-3
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 211 (Deng''s speech on screening and rehabilitation)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 211–12 (Deng''s speech on screening and rehabilitation; Liu''s interjection)'
 - cite:
     id: cal.1962-05-17.china-leadership
     item: '[[w.qian-xiangli-lishi-de-bianju]], 214 (the united front and nationalities conferences)'
@@ -855,6 +895,30 @@ ops:
 - cite:
     id: cal.1962-08-02.china-leadership-2
     item: '[[w.qian-xiangli-lishi-de-bianju]], 182–84 (Qian Nengrang''s letter)'
+- cite:
+    id: cal.1962-05.china-leadership-4
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 182–84 (Qian Nengrang''s letter to Mao; Taihu, over 90 percent of the area on the fields since Mar. 1961)'
+- check:
+    id: cal.1962-05.china-leadership-4
+    text: 'Check: Qian Xiangli, 182, puts the letter in spring 1962, after the Anhui committee''s resolution of Mar. 20; the entry has May.'
+- cite:
+    id: cal.1962-06.china-leadership-2
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 202–03 (the Secretariat meeting on Anhui; the East China Bureau''s rural office; Deng Zihui argues)'
+- check:
+    id: cal.1962-06.china-leadership-2
+    text: 'Check: Qian Xiangli, 202–03, has the meeting divided about evenly, with Deng Zihui arguing for the fields, and Deng Xiaoping''s saying about the cat on 203; the entry has Chen Yun and Deng Xiaoping speaking for them.'
+- cite:
+    id: cal.1962-06.china-leadership-4
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 197–98 (Tian''s report to Liu; Liu says he may report to the Chairman but is to sound out others first)'
+- cite:
+    id: cal.1962-06.china-leadership-5
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 198 (Tian''s plan for a policy document on the rural economy; Deng: Agree)'
+- cite:
+    id: cal.1962-04.china-leadership-8
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 167 (the Finance Group sends the Center its report on the 1962 adjustment plan in late April)'
+- cite:
+    id: cal.1962-06.china-leadership-16
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 190–93 (Hu Kaiming''s proposal of the three guarantees to work groups)'
 - add-words:
     id: cal.1962-06-21.china-leadership
     after: the Soviet people are good.

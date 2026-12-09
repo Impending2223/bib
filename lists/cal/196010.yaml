@@ -20893,13 +20893,18 @@ entries:
     when: Oct.
     date: 1960-10
     thread: china-mao-foreign
-    c: Mao 毛泽东 stops eating meat, to share the country's want and save the meat for sale abroad. His head nurse 护士长 Wu Xujun 吴旭君 counts his calories each day. His weight falls to 75 kilograms.
-    n: '[[w.mao-zedong-zhuan]], V, ch. 66 n.56 (the interview with Wu Xujun). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]]). To check: Interview with Wu Xujun 吴旭君, Mao''s head nurse 护士长, May 21, 2002 (访问吴旭君谈话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 66 n.56); [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. Check: the day in October; the book says from October. Names: Mao Zedong.'
+    c: Mao 毛泽东 stops eating meat, to share the country's want and save the meat for sale abroad.{2} His head nurse 护士长 Wu Xujun 吴旭君 counts his calories each day. His weight falls to 75 kilograms.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.mao-zedong-zhuan]], V, ch. 66 n.56 (the interview with Wu Xujun). [[w.zhisui-private-life-of-chairman]], 340 (Li''s account: the stop, Mao saying, "Everyone is starving. I can''t eat meat"; no month, and no word of sale abroad); [[w.zhisui-mao-zedong-siren-yisheng]], 326 (Mao: all are going hungry, he can eat no more meat; no month). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]]). To check: Interview with Wu Xujun 吴旭君, Mao''s head nurse 护士长, May 21, 2002 (访问吴旭君谈话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 66 n.56); [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. Check: the day in October; the book says from October. Names: Mao Zedong.'
     src:
       c: 76c0d049
       rows:
-        - 'w.mao-zedong-zhuan V, ch. 66: all'
-        - 'via w.mao-zedong-zhuan V, ch.66 n.56: all'
+        - 'w.mao-zedong-zhuan V, ch. 66: 2, 3'
+        - 'via w.mao-zedong-zhuan V, ch.66 n.56: 2, 3'
+        - 'w.zhisui-private-life-of-chairman 340: 2'
+        - 'w.zhisui-mao-zedong-siren-yisheng 326: 2'
     tags: [polity:prc, name:mao-zedong, vis:only:prc]
   - id: cal.1960-10.china-leadership-12
     when: Oct.
@@ -21683,3 +21688,23 @@ entries:
     c: 'Zhongnanhai 中南海. Wang Dongxing 汪东兴, with Mao 毛泽东''s agreement, opens a rectification of Mao''s staff aimed at Li Yinqiao 李银桥: meetings each day while Mao sleeps, for two months. Ye Zilong 叶子龙 is spared public attack, criticism of him in writing only; Li Yinqiao''s woman friend is not to be named. Mao takes daily reports from his bodyguards and coaches them; the bodyguard Xiao Tian charges Li Yinqiao with his shopping at Shanghai and asks where the money came from. Li Zhisui 李志绥 speaks only of the staff''s privileges in general: travel, food, free services, scarce goods. Ye Zilong''s house at Tianjin 天津 and his "eat-and-drink small group" come out.'
     n: '[[w.zhisui-private-life-of-chairman]], 341 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 327 (the start, the end of October; the sittings; the bodyguards'' charge of the Shanghai shopping). Made public: 1994. Names: Wang Dongxing, Mao Zedong, Li Yinqiao, Ye Zilong, Li Zhisui. Check: the length of a sitting: the English edition, 341, two or three hours; the Chinese, 327, three or four. Check: the days of the meetings, from a record of the time.'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-yinqiao, name:wang-dongxing, name:ye-zilong, name:li-zhisui]
+  - id: cal.1960-10.china-mao
+    when: Oct.
+    date: 1960-10
+    place: peking
+    thread: china-mao
+    c: Peking 北京. Wang Dongxing 汪东兴 returns to Zhongnanhai 中南海 after four years in Jiangxi 江西. He sets himself to clear his enemies, Ye Zilong 叶子龙 and Li Yinqiao 李银桥, out of Group One and to fill it with men loyal to him.
+    n: '[[w.zhisui-private-life-of-chairman]], 337, 339 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 323 (back in Oct. 1960; his first task to secure his power, clear out his enemies and put in men loyal to him). Made public: 1994. Names: Wang Dongxing, Ye Zilong, Li Yinqiao. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): revenge and a quest for power were Wang''s chief motives against Ye and Li Yinqiao, whom he blamed for his exile; Li believes he was moved too by a sense of fair play, having seen hardship in Jiangxi ([[w.zhisui-private-life-of-chairman]], 339).'
+    tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:ye-zilong, name:li-yinqiao]
+  - id: cal.1960-10.china-mao-2
+    when: Oct., after the 1st
+    date: 1960-10
+    at: after 1960-10-01
+    thread: china-mao
+    c: 'Wang Dongxing 汪东兴, back from exile, tells Li Zhisui 李志绥 that henceforth he will do only as Mao 毛泽东 says: "If Mao says one, it''s one." He will take no orders from Jiang Qing 江青; he was sent down four years and did not die, and if she thinks she can push him around she is dreaming.'
+    n: '[[w.zhisui-private-life-of-chairman]], 337 (Li''s account: after Wang''s return); [[w.zhisui-mao-zedong-siren-yisheng]], 323 (Wang to Li: he will obey Mao in all, "他说一就是一"; Mao had told him that if he did Jiang Qing''s errands Mao had no use for him; she had fanned Mao''s criticism of him in 1956). Made public: 1994. Names: Wang Dongxing, Li Zhisui, Mao Zedong, Jiang Qing. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:li-zhisui, name:jiang-qing, name:mao-zedong]
