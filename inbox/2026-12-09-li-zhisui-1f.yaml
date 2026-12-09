@@ -106,6 +106,7 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      - ok:fields-place
       - name:li-zhisui
       - name:mao-zedong
 - add:
@@ -169,6 +170,7 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      - ok:fields-place
       - name:mao-zedong
 - add:
     entry:
@@ -203,20 +205,51 @@ ops:
       - name:ye-zilong
       - name:li-yinqiao
       - name:mao-zedong
+- add:
+    entry:
+      id: cal.1960.china-mao-16
+      when: '1960'
+      date: '1960'
+      thread: china-mao
+      c: A bodyguard of Mao's refuses to massage his groin, saying it is a job for a woman, and leaves his service. Li Zhisui learns from this of Mao's nightly massage by the young male attendants.
+      n: '[[w.zhisui-private-life-of-chairman]], 358–59 (Li''s account: "just before he left"). Made public: 1994. Names: Li Zhisui, Mao Zedong. Check: the day; Li gives only "1960"; the Chinese edition,
+        343–44, does not carry the passage.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:li-zhisui
+      - name:mao-zedong
+- add:
+    entry:
+      id: cal.1964.china-mao-7
+      when: '1964'
+      date: '1964'
+      thread: china-mao
+      c: On Mao's train Li Zhisui sees Mao, while a young guard prepares him for sleep, grab the guard, fondle him and try to pull him into bed.
+      n: '[[w.zhisui-private-life-of-chairman]], 359 (Li''s account: "Later, in 1964"). Made public: 1994. Names: Li Zhisui, Mao Zedong. Check: the day and the trip; Li gives only the year; the Chinese
+        edition, 343–44, does not carry the passage.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:li-zhisui
+      - name:mao-zedong
 - cite:
     id: cal.1962-09.china-leadership-2
-    item: '[[w.zhisui-private-life-of-chairman]], 401 (the photograph of Mao, Jiang Qing and Hartini Sukarno in the People''s Daily the day after the meeting; the first published of Mao''s wife)'
-    'on': Jiang Qing's first picture in the paper, and the first of her with Mao released since 1949.
+    item: '[[w.zhisui-private-life-of-chairman]], 401 (the photograph of Mao, Jiang Qing and Hartini Sukarno in the People''s Daily the day after the meeting; the first published of Mao''s wife; not its
+      page)'
 - cite:
     id: cal.1962-09.china-leadership-2
     item: '[[w.zhisui-mao-zedong-siren-yisheng]], 387 (三十日《人民日報》刊出會見時的照片)'
-    'on': Jiang Qing's first picture in the paper, and the first of her with Mao released since 1949.
 - add-words:
     id: cal.1962-09.china-leadership-2
     after: end
-    words: By Li Zhisui's account Mao shakes Hartini Sukarno's hand with Jiang Qing, in a Western-style suit, smiling between them; Deng Yingchao stands far behind her and, by the Chinese edition, Zhou
-      Enlai half seen behind Mao.
-    item: '[[w.zhisui-private-life-of-chairman]], 401; [[w.zhisui-mao-zedong-siren-yisheng]], 387'
+    words: By Li Zhisui's account Mao shakes Hartini Sukarno's hand with Jiang Qing, in a Western-style suit, smiling between them; Deng Yingchao is in the background.
+    item: '[[w.zhisui-private-life-of-chairman]], 401'
+- add-words:
+    id: cal.1962-09.china-leadership-2
+    after: end
+    words: By the Chinese edition Deng stands far behind Jiang Qing and Zhou Enlai half seen behind Mao.
+    item: '[[w.zhisui-mao-zedong-siren-yisheng]], 387'
 - names:
     id: cal.1962-09.china-leadership-2
     add:
