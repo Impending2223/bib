@@ -4,19 +4,20 @@ ops:
 - add:
     entry:
       id: cal.1960-10.china-leadership-26
-      when: Oct.–Dec.
+      when: Oct., late
       date: '1960-10'
-      at: after 1960-10-20
+      at: before 1960-10-21
       place: peking
       thread: china-mao
-      c: 'Zhongnanhai 中南海, Mao 毛泽东''s staff meets two or three hours a day, while he sleeps, to criticize Li Yinqiao 李银桥 for privilege and luxury; Wang Dongxing 汪东兴 runs it. The talk is of the staff''s travel, food, free services and scarce goods; Li Yinqiao''s woman friend is not to be named. Li Zhisui 李志绥 speaks only of the staff''s abuses in general.'
-      n: '[[w.zhisui-private-life-of-chairman]], 341 (Li''s account: the meetings began in late October and ran two months; Mao took daily reports from his bodyguards and coached them). Made public: 1994. Names: Mao Zedong, Li Yinqiao, Wang Dongxing, Li Zhisui. Check: the dates and the days of the meetings, from a record of the time.'
+      c: 'Zhongnanhai 中南海. Wang Dongxing 汪东兴, with Mao 毛泽东''s agreement, opens a rectification of Mao''s staff aimed at Li Yinqiao 李银桥: meetings each day while Mao sleeps, for two months. Ye Zilong 叶子龙 is spared public attack, criticism of him in writing only; Li Yinqiao''s woman friend is not to be named. Mao takes daily reports from his bodyguards and coaches them; the bodyguard Xiao Tian charges Li Yinqiao with his shopping at Shanghai and asks where the money came from. Li Zhisui 李志绥 speaks only of the staff''s privileges in general: travel, food, free services, scarce goods. Ye Zilong''s house at Tianjin 天津 and his "eat-and-drink small group" come out.'
+      n: '[[w.zhisui-private-life-of-chairman]], 341 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 327 (the start, the end of October; the sittings; the bodyguards'' charge of the Shanghai shopping). Made public: 1994. Names: Wang Dongxing, Mao Zedong, Li Yinqiao, Ye Zilong, Li Zhisui. Check: the length of a sitting: the English edition, 341, two or three hours; the Chinese, 327, three or four. Check: the days of the meetings, from a record of the time.'
       tags:
       - polity:prc
       - vis:only:prc
       - name:mao-zedong
       - name:li-yinqiao
       - name:wang-dongxing
+      - name:ye-zilong
       - name:li-zhisui
 - add:
     entry:
@@ -25,8 +26,8 @@ ops:
       date: '1960-12-24'
       place: peking
       thread: china-mao
-      c: Wang Dongxing 汪东兴 reports to Mao 毛泽东 on his inquiry into Mao's staff. Several of the longtime staff have held lavish banquets without paying, bought scarce goods through their posts, and given Group One a bad name while the country starves.
-      n: '[[w.zhisui-private-life-of-chairman]], 342 (Li''s account, from what Wang told him later; Li was at Canton 广州 with Jiang Qing 江青; "two days earlier" than the birthday dinner of Dec. 26). Made public: 1994. See [[cal.1960-12-26.china-leadership-2]]. Names: Wang Dongxing, Mao Zedong. Check: the day, from a record of the time.'
+      c: 'Wang Dongxing 汪东兴 reports to Mao 毛泽东 the results of his inquiry into Mao''s staff: several of the longtime staff, while the nation suffers, have held lavish banquets without paying and used their posts to buy goods not in the ordinary shops, giving Group One a bad name.'
+      n: '[[w.zhisui-private-life-of-chairman]], 342 (Li''s account; Li was then at Guangzhou 广州 with Jiang Qing 江青); [[w.zhisui-mao-zedong-siren-yisheng]], 327 (the day, two days before the birthday). Made public: 1994. See [[cal.1960-10.china-leadership-26]]. Names: Wang Dongxing, Mao Zedong. Check: the day, from a record of the time.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -37,10 +38,10 @@ ops:
       id: cal.1961-01-12.china-leadership-8
       when: Jan. 12
       date: '1961-01-12'
-      place: canton
+      place: [canton, peking]
       thread: china-mao
-      c: Li Zhisui 李志绥 leaves Canton 广州 for Peking 北京 on a special air force plane, after a few weeks attending Jiang Qing 江青 there. Jiang Qing, at parting, tells him not to speak of what passed between them.
-      n: '[[w.zhisui-private-life-of-chairman]], 351 (Li''s account: he went to Canton in late Dec. 1960 at Jiang Qing''s call, 348). Made public: 1994. Names: Li Zhisui, Jiang Qing. Check: the day, by a second source.'
+      c: Li Zhisui 李志绥 leaves Guangzhou 广州 for Peking 北京 by a special air force plane, after three weeks and more attending Jiang Qing 江青 there. Jiang Qing, at his leave-taking, tells him to keep silent on the matter.
+      n: '[[w.zhisui-private-life-of-chairman]], 351 (Li''s account; he had gone to Guangzhou in late December 1960 at Jiang Qing''s request and on Mao''s order, 347); [[w.zhisui-mao-zedong-siren-yisheng]], 336 (Jan. 12). Made public: 1994. Names: Li Zhisui, Jiang Qing. Check: Jiang Qing''s words: the English edition, 351, that he tell no one; the Chinese, 336, that the matter not be raised again. Check: the day, from a record of the time.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -52,9 +53,12 @@ ops:
       when: Jan. 18
       date: '1961-01-18'
       place: peking
+      time_range: ['1961-01-18T14:00Z', '1961-01-18T16:00Z']
+      time_band: night
+      time_zone: Asia/Shanghai
       thread: china-mao
-      c: Li Zhisui 李志绥 tells Mao 毛泽东 that Ye Zilong 叶子龙 and Li Yinqiao 李银桥 spread a rumor of a "special" tie between Li and Jiang Qing 江青. Mao says to forget it, and that the two have been demoted and will leave soon for Henan 河南; Wang Dongxing 汪东兴 had not yet told Li.
-      n: '[[w.zhisui-private-life-of-chairman]], 352 (Li''s account: "just after the meetings had concluded"). Made public: 1994. See [[cal.1961-01-18.china-leadership]]. Names: Li Zhisui, Mao Zedong, Ye Zilong, Li Yinqiao, Jiang Qing, Wang Dongxing. Check: the hour, after the Ninth Plenum''s last session.'
+      c: 'Peking, at night, after the plenum''s close. Li Zhisui 李志绥 tells Mao 毛泽东 of his talks with Jiang Qing 江青 at Guangzhou 广州, and that Ye Zilong 叶子龙 and Li Yinqiao 李银桥 have spread a rumor of a "special" tie between Li and Jiang Qing. Mao: Jiang Qing has told him already; forget it. Ye and Li Yinqiao have been demoted and will leave soon for Henan 河南.'
+      n: '[[w.zhisui-private-life-of-chairman]], 352 (Li''s account: "just after the meetings had concluded"); [[w.zhisui-mao-zedong-siren-yisheng]], 337 (the day and the hour). The words: 一月十八日夜 ([[w.zhisui-mao-zedong-siren-yisheng]], 337). Made public: 1994. See [[cal.1961-01-12.china-leadership-8]]. Names: Li Zhisui, Mao Zedong, Jiang Qing, Ye Zilong, Li Yinqiao.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -63,35 +67,44 @@ ops:
       - name:ye-zilong
       - name:li-yinqiao
       - name:jiang-qing
-      - name:wang-dongxing
 - add:
     entry:
       id: cal.1961-02.china-leadership-22
-      when: Feb.
+      when: Feb., late
       date: '1961-02'
-      at: after 1961-02-20
+      at: before 1961-02-19
       place: canton
       thread: china-mao
-      c: 'Canton 广州. Three physicians examine Jiang Qing 江青, each on his own day over six days with a day''s rest between: Ji Suhua 计苏华, surgeon; Xue Bangqi, internist; Su Zonghua, neurologist and psychiatrist, whose examination takes longest. Li Zhisui 李志绥 tells her they found nothing significantly abnormal.'
-      n: '[[w.zhisui-private-life-of-chairman]], 352–53 (Li''s account: the doctors, sent by the Central Bureau of Health, waited six weeks until Mao arrived "in late February"; Jiang Qing was told Su examined her for a neurological, not a psychiatric, complaint). Made public: 1994. Names: Jiang Qing, Ji Suhua, Li Zhisui. Check: the days; the book gives none.'
+      c: 'Guangzhou 广州, after Mao''s arrival. Three physicians sent by the Central Bureau of Health examine Jiang Qing 江青, each on a day of his own, a day''s rest between: Ji Suhua 计苏华, president of Peking Hospital, surgeon; Xue Bangqi 薛邦祺, president of Shanghai''s East China Hospital, internist; Su Zonghua 粟宗華, president of the Shanghai Psychiatric Hospital, neurologist and psychiatrist, whose examination takes longest.'
+      n: '[[w.zhisui-private-life-of-chairman]], 352 (Li''s account: the doctors waited six weeks, until Mao, Wang Dongxing and Li arrived "in late February"; Jiang Qing was told Su examined her for a neurological, not a psychiatric, complaint); [[w.zhisui-mao-zedong-siren-yisheng]], 337 (the doctors and their posts; Mao''s arrival at the end of February). Made public: 1994. Names: Jiang Qing, Ji Suhua. Check: the Chinese edition, 337, has three examinations a day apart, a week in all, the doctors having waited a little over a month; the English, 352, six days and six weeks. Check: the days; the examinations may run into March.'
       tags:
       - polity:prc
       - vis:only:prc
       - name:jiang-qing
       - name:ji-suhua
+- add:
+    entry:
+      id: cal.1961-02.china-leadership-28
+      when: Feb., late
+      date: '1961-02'
+      at: before 1961-02-19
+      place: canton
+      thread: china-mao
+      c: Guangzhou 广州. Li Zhisui 李志绥 tells Jiang Qing 江青 the three physicians found nothing significantly abnormal and would like to meet her. She will not meet them, asks for a written report, and wants Mao 毛泽东 told nothing of the examination.
+      n: '[[w.zhisui-private-life-of-chairman]], 352–53 (Li''s account: "soon after the exams"); [[w.zhisui-mao-zedong-siren-yisheng]], 338. Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Names: Li Zhisui, Jiang Qing, Mao Zedong. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
       - name:li-zhisui
+      - name:jiang-qing
+      - name:mao-zedong
 - cite:
     id: cal.1960-12-26.china-leadership-2
-    item: '[[w.zhisui-private-life-of-chairman]], 342–43 (the dinner for the staff; the Suqin and Zhang Yi story; Mao wavering between Shandong and Henan; he orders them gone by the end of December)'
+    item: '[[w.zhisui-private-life-of-chairman]], 342–43 (the six besides Wang to go down, to Xinyang rather than Shandong)'
+    on: 'Mao 毛泽东, on his birthday … now improving and with relief grain;'
 - check:
     id: cal.1960-12-26.china-leadership-2
-    text: 'Check: Li Zhisui, 342–43, has the sending given at a birthday dinner with the staff, Mao speaking, and Wang Dongxing''s account of it told to Li later; the calendar''s letter is of the same date.'
-- cite:
-    id: cal.1961-01-04.china-leadership-7
-    item: '[[w.zhisui-private-life-of-chairman]], 343, 352 (Mao orders the staff gone by the end of December; on Jan. 18 he tells Li that Ye Zilong and Li Yinqiao leave soon)'
-- check:
-    id: cal.1961-01-04.china-leadership-7
-    text: 'Check: Li Zhisui, 343, has Mao order the staff gone by the end of December, and, 352, tell Li on Jan. 18 that they would leave "soon"; Yang Shangkun''s diary has the talk with them on Jan. 4.'
+    text: 'Check: Li Zhisui, 342–43, has Mao tell the staff at his birthday dinner, after the story of Suqin and Zhang Yi, and names no letter; Li was not there and has it from Wang Dongxing.'
 - cite:
     id: cal.1962-01-30.china-leadership
     item: '[[w.zhisui-private-life-of-chairman]], 387 (Mao''s self-criticism in the speech: for errors of the central authority he is responsible as its Chairman; others have a share; then the attack on the household contract system)'
@@ -106,14 +119,16 @@ ops:
     item: '[[w.zhisui-private-life-of-chairman]], 387 (Mao tells Montgomery, in 1960, he has "done a lot of stupid things"; Li heard it)'
 - check:
     id: cal.1960-05-27.china-leadership
-    text: 'Check: Li Zhisui, 346, dates Mao''s meeting with Montgomery September 1961, and, 387, 1960; 379, in the Yinian Hall, Zhongnanhai. The calendar has Montgomery at Shanghai on May 27, 1960 and at Wuchang on Sept. 23, 1961.'
-- cite:
+    text: 'Check: Li Zhisui, 387, dates Mao''s talk with Montgomery 1960, and, 379, places a meeting with him in the Yinian Hall, Zhongnanhai; the calendar has Montgomery at Shanghai on May 27, 1960.'
+- check:
+    id: cal.1960-05-27.china-leadership
+    text: 'Check: Mao''s remark to Montgomery on the ways he might die (a bullet, a plane, a train, drowning, disease): Li Zhisui''s English edition, 346, puts it in a meeting of September 1961; the Chinese edition, 331, in May 1960.'
+- check:
     id: cal.1961-09-23.china-leadership
-    item: '[[w.zhisui-private-life-of-chairman]], 346 (Mao, in a September 1961 meeting with Montgomery, grants for the first time that he could die: an assassin''s bullet, a plane crash, a train accident, drowning, or disease)'
+    text: 'Check: Mao''s remark to Montgomery on the ways he might die (a bullet, a plane, a train, drowning, disease): Li Zhisui''s English edition, 346, puts it in a meeting of September 1961; the Chinese edition, 331, in May 1960.'
 - follows:
     id: cal.1961-01-18.china-leadership-6
     add: [cal.1961-01-18.china-leadership]
-    basis: 'the printed order alone ([[w.zhisui-private-life-of-chairman]], 352, "just after the meetings had concluded")'
-- names:
-    id: cal.1961-01-18.china-leadership-6
-    add: [Ye Zilong]
+- follows:
+    id: cal.1961-02.china-leadership-28
+    add: [cal.1961-02.china-leadership-22]
