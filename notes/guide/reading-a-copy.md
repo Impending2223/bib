@@ -64,7 +64,7 @@ pdftoppm -f 485 -l 485 -r 60 -png book.pdf probe      # then open probe-485.png 
 
 Yang Shangkun's diary: volume I is printed page plus 6, volume II plus 5 on the pages the auditors of Nov. 24 read (to about p. 390). The offset does not hold through volume II: a reader of Nov. 25 found printed 565 at page 520 of the file, and an auditor the same night found printed 649–664 at the file's page less 45 (the printed number is the file's page plus 45 there). So start from the offset, look at the printed number on the image, and step from there. Every page image shows its own printed number, so check each page as you read it. Where an offset from a book-check file does not hold, find the passage by its words instead (recipe 6).
 
-Salinger, *With Kennedy*: in printed pp. 176–88 the printed page is the file's page less 26, not less 20 as the work's book-check file says (an auditor, Nov. 25). Longley, *LBJ's 1968*: the copy on the Drive holds one chapter only, 25 pages (an auditor, Nov. 25). Take the page from the image in both, as everywhere.
+Salinger, *With Kennedy*: in printed pp. 176–88 the printed page is the file's page less 26, not less 20 as the work's book-check file says (an auditor, Nov. 25). Longley, *LBJ's 1968*: the copy on the Drive is the whole book, 380 pages by `pdfinfo`; `file` prints 25, which misled an auditor on Nov. 25 into calling it one chapter (a reader, Dec. 9). Take the page from the image in both, as everywhere.
 
 A page count from the `file` command is not the file's page count: on the copy of the Zhou Enlai nianpu, II, it prints "4 page(s)" for a volume of 773 pages, and a reader of Nov. 25 took the copy for a fragment and left a page unread. Count the pages with `pdfinfo` (or `mutool info`), and open the page.
 
