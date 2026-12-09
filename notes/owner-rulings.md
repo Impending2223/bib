@@ -708,9 +708,9 @@ Where two rulings disagree and no later one settles it, both are kept and the di
 - A proposal's "what I would do" is the session's suggestion, not the owner's request, even when the proposal answers the owner's question.
 
 
-## 156
+## 156. Chinese periodical citations: the item's title marked as in Taiwan and Hong Kong, the paper's name bare (Dec. 9, 2026; the owner's words; queue item 33a)
 
-Chinese periodical citations, *Renmin ribao* and *Cankao xiaoxi* first (Dec. 9, 2026; queue item 33a). The owner: "render their titles consistently, in the form "<pinyin transliteration> <CJK> (<English translation>)"", and "Go with the Taiwan and Hong Kong standard, the periodical title component of the citations excepted."
+- The owner: "render their titles consistently, in the form "<pinyin transliteration> <CJK> (<English translation>)"", and "Go with the Taiwan and Hong Kong standard, the periodical title component of the citations excepted."
 - An item's title: the pinyin in quotation marks, the characters in 〈〉, the English in quotation marks inside parentheses: "Wujiang zuida de xiantan datong" 〈乌江最大的险滩打通〉 ("The biggest rapids of the Wu River are cleared"), *Renmin ribao* 人民日报, Jan. 8, 1960, 1.
 - The paper's name takes no marks. A book or paper named inside a headline takes 《》; a quotation inside a headline takes 「」, and one inside that 『』 (the Taiwan and Hong Kong standard).
 - A true author comes first: the preferred transliteration, else pinyin, then the characters, then a comma. A dispatch's "Xinhua," is dropped; a pen name or institutional byline (Observer 观察家, Commentator 评论员, an editorial department) stays as the author.
