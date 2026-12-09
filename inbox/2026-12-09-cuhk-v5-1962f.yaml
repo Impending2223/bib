@@ -763,9 +763,9 @@ ops:
       when: Dec.
       date: 1960-12
       thread: china-united-front
-      c: Yang Jingren 楊靜仁, vice-chairman of the State Nationalities Affairs Commission, goes to Tibet for the Center to investigate. He reports to Deng Xiaoping on Jan. 5, 1961.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 218. Made public: [[w.qian-xiangli-lishi-de-bianju]], 218 (2008). See [[cal.1961-01-05.china-leadership-6]]. Names: Yang Jingren, Deng Xiaoping. Check: the day; the book says "the end of 1960" and "Center, Nationalities Commission vice-director".'
-      tags: [polity:prc, vis:only:prc, name:yang-jingren, name:deng-xiaoping, ok:fields-place]
+      c: Yang Jingren 楊靜仁, vice-chairman of the State Nationalities Affairs Commission, goes to Tibet for the Center to investigate.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 218. Made public: [[w.qian-xiangli-lishi-de-bianju]], 218 (2008). Names: Yang Jingren. Check: the day; the book says "the end of 1960".'
+      tags: [polity:prc, vis:only:prc, name:yang-jingren, ok:fields-place]
 - add:
     entry:
       id: cal.1961.china-united-front-2
@@ -774,7 +774,7 @@ ops:
       at: before 1961-07
       thread: china-united-front
       c: The Qinghai provincial committee holds a meeting of cadres of three levels and works to correct the 1958 excesses in putting down the rebellion. It declares 24,365 prisoners innocent or releases them after "education"; rehabilitates a number of minority cadres; restores and resettles 380 religious figures; reopens 137 monasteries; and restates the Party's nationality, united front and religious freedom policies.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 218. Made public: [[w.qian-xiangli-lishi-de-bianju]], 218 (2008). Check: the day; the book dates it only as before the Lanzhou conference of July 1961.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 218. Made public: [[w.qian-xiangli-lishi-de-bianju]], 218 (2008). Check: the year and the day; the book dates it only as before the Lanzhou conference of July 1961.'
       tags: [polity:prc, vis:only:prc, ok:fields-at, ok:fields-place]
 - add:
     entry:
@@ -852,34 +852,30 @@ ops:
       tags: [polity:prc, vis:only:prc, name:chen-yi, ok:fields-place]
 - add:
     entry:
-      id: cal.1963.china-propaganda-3
-      when: '1963'
-      date: '1963'
+      id: cal.1961.china-propaganda-11
+      when: '1961, after Sept. 15'
+      date: '1961'
+      at: after 1961-09-15
       thread: china-propaganda
       place: nanjing
       c: Nanjing University 南京大學, following the Sixty Articles for higher education, cuts its majors, set up or planned, from 33 to 28 and its specialty groups from 64 to 55. With 110 new courses dropped, the departments put more strength into the basic courses and into over 150 new courses already opened.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 240 and n.3. Made public: [[w.qian-xiangli-lishi-de-bianju]], 240 (2008). To check: *Nanda bainian shilu* 《南大百年實錄》, II (Nanjing: Nanjing daxue chubanshe, 2002), 128 (cited by [[w.qian-xiangli-lishi-de-bianju]], 240 n.3). Check: the day and the year; the book gives none and puts it among the changes that followed the regulations.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 240 and n.3. Made public: [[w.qian-xiangli-lishi-de-bianju]], 240 (2008). To check: *Nanda bainian shilu* 《南大百年實錄》, II (Nanjing: Nanjing daxue chubanshe, 2002), 128 (cited by [[w.qian-xiangli-lishi-de-bianju]], 240 n.3). Check: the year and the day; the book gives neither and puts it among the changes that followed the Sixty Articles for higher education ([[cal.1961-09-15.china-leadership-2]], approved Sept. 15, 1961).'
       tags: [polity:prc, vis:only:prc, ok:fields-at]
-- add:
-    entry:
-      id: cal.1961-08-01.china-propaganda-2
-      when: Aug. 1
-      date: '1961-08-01'
-      thread: china-propaganda
-      c: The Center issues the Ten Articles on literature and art 《文藝十條》 for comment.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 242. Made public: [[w.qian-xiangli-lishi-de-bianju]], 242 (2008). See [[cal.1961-06-28.china-propaganda]]. Check: the day and the issuer; the book says "issued for opinion on Aug. 1, 1961", and the calendar has the symposium adopt the Ten Articles in principle in June.'
-      tags: [polity:prc, vis:only:prc, ok:fields-place]
-- add:
-    entry:
-      id: cal.1962-03.china-propaganda-3
-      when: Mar.
-      date: 1962-03
-      at: before 1962-03-05
-      thread: china-propaganda
-      place: shanghai
-      c: Ke Qingshi 柯慶施 sends cadres of the Shanghai municipal committee to the Guangzhou conference, and after it they pass its word to the municipal committee's cadres. Qian Xiangli's note calls the report that Ke would not let Chen Yi's speech be conveyed unfounded.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 242 n.5. Made public: [[w.qian-xiangli-lishi-de-bianju]], 242 n.5 (2008). Names: Ke Qingshi, Chen Yi. Check: the day; the note gives none and says the matter is left in doubt; the reason given for the report is to keep intellectuals from "putting up their tails".'
-      tags: [polity:prc, vis:only:prc, name:ke-qingshi, name:chen-yi, ok:fields-at]
+- cite:
+    id: cal.1961-08-01.china-propaganda
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 242 (the Ten Articles on literature and art 《文藝十條》, sent down for comment Aug. 1, 1961)'
+- cite:
+    id: cal.1962-03.china-leadership-2
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 242 (Ke Qingshi will not let Chen Yi''s speech be relayed in Shanghai, to keep the intellectuals from "putting up their tails"; one says that but for Chen''s name on the paper he would have taken it for a rightist''s)'
+- variant:
+    id: cal.1962-03.china-leadership-2
+    'on': Ke Qingshi, Shanghai's first secretary, absolutely forbids it.
+    witness: w.qian-xiangli-lishi-de-bianju
+    reads: the story that Ke deliberately did not relay the Guangzhou meeting is unfounded; Ke sent cadres of the municipal committee to the meeting and afterward had it relayed to the committee's cadres; the matter is held in doubt (柯曾派出市委幹部參加了會議，並在會後向市委幹部進行了傳達。有關情況暫作存疑)
+    at: 242 n.5
+- check:
+    id: cal.1962-03.china-leadership-2
+    text: 'Check: Qian Xiangli, 242, has Ke forbid the relay, but his note 5 calls that story unfounded: Ke sent municipal cadres to the Guangzhou meeting and had it relayed to them afterward; the note leaves it in doubt.'
 - add:
     entry:
       id: cal.1962-03.china-mao
@@ -887,8 +883,12 @@ ops:
       date: 1962-03
       at: after 1962-03-02
       thread: china-mao
-      c: Zhou Enlai 周恩來 asks Mao Zedong 毛澤東 to state his view on the "hat off, crown on" 脫帽加冕 line for intellectuals. Mao says nothing. Qian Xiangli reads the silence as disagreement with the phrase "a part of the working class."
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 242–43. Made public: [[w.qian-xiangli-lishi-de-bianju]], 242–43 (2008). Names: Zhou Enlai, Mao Zedong. Check: the day and the place; the book gives none; the reading of the silence is Qian''s.'
+      c: Zhou Enlai 周恩來 asks Mao Zedong 毛澤東 to state his view on the "hat off, crown on" 脫帽加冕 line for intellectuals. Mao says nothing.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 242–43. Made public: [[w.qian-xiangli-lishi-de-bianju]], 242–43 (2008). Names: Zhou Enlai, Mao Zedong. Check: the day and the place; the book gives none.'
+      gloss:
+        title: Commentary
+        text:
+        - 'Qian Xiangli (2008): silence was itself a stand; Mao did not agree that intellectuals were "a part of the working class," and "hat off, crown on" may have displeased him more ([[w.qian-xiangli-lishi-de-bianju]], 242–43).'
       tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:mao-zedong, ok:fields-at, ok:fields-place]
 - add:
     entry:
@@ -897,9 +897,9 @@ ops:
       date: '1962'
       at: after 1962-03-02
       thread: china-propaganda
-      c: The head of the Central Propaganda Department disagrees with Zhou Enlai's account of the intellectuals. Another says that if the paper had not named Chen Yi he would have taken it for a Rightist's talk.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 242. Made public: [[w.qian-xiangli-lishi-de-bianju]], 242 (2008). Names: Zhou Enlai, Chen Yi. Check: the day; the book names neither speaker and gives no date; "the principal person in charge of the Central Propaganda Department" is not named.'
-      tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:chen-yi, ok:fields-at, ok:fields-place]
+      c: The head of the Central Propaganda Department disagrees with Zhou Enlai's account of the intellectuals at the Guangzhou meetings.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 242. Made public: [[w.qian-xiangli-lishi-de-bianju]], 242 (2008). Names: Zhou Enlai. Check: the day and the speaker; the book gives no date and does not name "the principal person in charge of the Central Propaganda Department" (當時中宣部的主要負責人).'
+      tags: [polity:prc, vis:only:prc, name:zhou-enlai, ok:fields-at, ok:fields-place]
 - add:
     entry:
       id: cal.1962.china-propaganda-4
@@ -908,7 +908,7 @@ ops:
       thread: china-propaganda
       place: shanghai
       c: Ke Qingshi 柯慶施 puts forward the slogan "talk big about the thirteen years" 大講十三年, to affirm and uphold the past way as a whole.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 242 n.5. Made public: [[w.qian-xiangli-lishi-de-bianju]], 242 n.5 (2008). Names: Ke Qingshi. Check: the day, the place and the occasion; the note gives only "in 1962".'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 242 n.5. Made public: [[w.qian-xiangli-lishi-de-bianju]], 242 n.5 (2008). Names: Ke Qingshi. Check: the day, the place and the occasion; the note gives only "in 1962". Check: whether this is the slogan "write the thirteen years" that the calendar has Ke put forward at a Shanghai forum on Jan. 1, 1963.'
       tags: [polity:prc, vis:only:prc, name:ke-qingshi, ok:fields-at, ok:fields-place]
 - add:
     entry:
@@ -925,35 +925,48 @@ ops:
       id: cal.1960-12.china-moscow-1960
       when: Dec.
       date: 1960-12
-      at: after 1960-12-09
       thread: china-moscow-1960
       place: peking
       c: The People's Daily 《人民日報》 prints an editorial that endorses the Moscow meeting and praises Sino-Soviet friendship.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 246. Made public: 1960. See [[cal.1960-12-09.china-moscow-1960]]. Check: the day; the book gives none and puts it after Liu''s return.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 246. Check: the day; the book gives none, and names the editorial in the sentence after Liu''s return of Dec. 9 without saying it came after.'
       tags: [polity:prc, ok:fields-at]
 - add-words:
     id: cal.1961-01-14.china-leadership
     after: end
-    words: ' Qian Xiangli gives Deng''s four gains from the Moscow conference: the final statement is good; the lid is off and the superstition broken, the Soviet party can be criticized; the Marxist-Leninist ranks are tempered, seven of the 26 on the drafting committee firm; and the principle of consultation among fraternal parties, as independent equals, is set.'
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 246'
+    words: ' Deng''s four gains from the Moscow conference: the final statement is good; the lid is off and the superstition broken, the Soviet party can be criticized; the Marxist-Leninist ranks are tempered, seven of the 26 on the drafting committee firm; and the principle of consultation among fraternal parties, as independent equals, is set.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 246–47 and n.1 (Deng''s four gains)'
 - add-words:
     id: cal.1960-12-26.china-leadership
     after: end
-    words: ' Qian Xiangli, from Chervonenko''s diary, adds that Mao calls coal and transport the tight points and that the talk runs over two hours, Mao seeing the callers to their car.'
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 247–48'
+    words: ' Mao names coal and transport as industry''s tight points. At the end he sees the callers to their car, again sending his greetings to Khrushchev and the Presidium.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 248 and n.3 (Chervonenko''s diary)'
+- variant:
+    id: cal.1960-12-26.china-leadership
+    'on': More than an hour.
+    witness: w.qian-xiangli-lishi-de-bianju
+    reads: the talk lasts over two hours, by Chervonenko's diary (談話一直持續了兩個多小時)
+    at: 248 and n.3
 - check:
     id: cal.1960-12-26.china-leadership
     text: 'Check: Qian Xiangli, 248, has the talk last over two hours, from Chervonenko''s diary; the entry has more than an hour.'
 - add-words:
     id: cal.1961-02-13.china-leadership-2
     after: end
-    words: ' Wu Yuzhang and Guo Moruo preside and speak at the mass meeting in the Great Hall of the People; Peng Zhen, Chen Yi, Tan Zhenlin, Bo Yibo, Luo Ruiqing, Xi Zhongxun and others attend.'
+    words: ' A rally of 10,000 in the Great Hall of the People. Wu Yuzhang and Guo Moruo preside and speak; Peng Zhen, Chen Yi, Tan Zhenlin, Bo Yibo, Luo Ruiqing, Xi Zhongxun and others attend.'
     item: '[[w.qian-xiangli-lishi-de-bianju]], 248'
+- names:
+    id: cal.1961-02-13.china-leadership-2
+    add: [Wu Yuzhang, Guo Moruo, Peng Zhen, Chen Yi, Tan Zhenlin, Bo Yibo, Luo Ruiqing, Xi Zhongxun]
+    tags: [name:wu-yuzhang, name:guo-moruo, name:peng-zhen, name:chen-yi, name:tan-zhenlin, name:bo-yibo, name:luo-ruiqing, name:xi-zhongxun]
 - add-words:
     id: cal.1961-02-14.china-leadership-6
     after: end
-    words: ' Chen Yi presides over a banquet of over 1,200 and speaks; Zhou Enlai gives the toast. In 13 large cities gatherings of a thousand mark the day.'
+    words: ' Chen Yi presides over the banquet, over 1,200 guests, and speaks; Zhou Enlai gives the toast.'
     item: '[[w.qian-xiangli-lishi-de-bianju]], 248'
+- names:
+    id: cal.1961-02-14.china-leadership-6
+    add: [Zhou Enlai]
+    tags: [name:zhou-enlai]
 - cite:
     id: cal.1961-03-11.china-leadership-8
     item: '[[w.qian-xiangli-lishi-de-bianju]], 249'
