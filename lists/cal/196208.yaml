@@ -5321,11 +5321,12 @@ entries:
     thread: china
     also: [soviet-union]
     c: 'The Foreign Ministry sends a note to the Soviet embassy. It points out the Soviet side''s subversive activities in Xinjiang: the mass crossing of the border was planned by the Soviet side. It asks the Soviet side to stop the subversion, send back those who crossed, and strictly control the border.'
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 240 (Aug. 30, 1962). Made public: 2001.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 240 (Aug. 30, 1962); [[w.qian-xiangli-lishi-de-bianju]], 333 (the Foreign Ministry''s second note: the Soviet side "planned and organized" the crossing; Xinjiang under "serious subversion"; the border tense). Made public: 2001.'
     src:
       c: 4b084610
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 240: all'
+        - 'w.qian-xiangli-lishi-de-bianju 333: ?'
     tags: [polity:prc, polity:ussr, vis:only:prc+ussr]
   - id: cal.1962-08-30.china-2
     when: Aug. 30
@@ -6003,3 +6004,45 @@ entries:
     c: 'The Party''s 1962 review of the cases of 1959 and after: by Aug. 1962 over six million cadres, Party members and members of the public have been rehabilitated. By the review''s count, three million and several hundred thousand cadres and Party members had been criticized as key targets or labeled right opportunists; more were labeled class-alien elements and the like.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 520 and 520 n.119 (the totals of the 1962 review, "by Aug. 1962"; the book gives no day). Made public: 2008. To check: [[w.sheng-zhongguo-gongchan-dangde-qishi]], 379, 395 (cited by Lin Yunhui, 520 n.119). Check: the day.'
     tags: [polity:prc]
+  - id: cal.1962-08.china-economy
+    when: Aug., after the 6th
+    date: 1962-08
+    at: after 1962-08-06
+    place: beidaihe
+    thread: china-economy
+    c: The urban work conference, meeting at Beidaihe beside the Central Work Conference, hears of the attack there on the "black wind". Many at the conference now say the Center's finance and economics group overrated the difficulties. Places and departments bargain with the Center against the three measures, cutting staff, cutting capital construction, and closing and merging enterprises, and ask for less; the worst flatly refuse. Some turn on Zhou Enlai 周恩來, who in fact runs the group, and some who agreed at the Xilou meeting of February and the May conference now complain, with hard words to Zhou.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 306. Check: the day; the book gives only the time of the Beidaihe meeting. See [[cal.1962-07-30.china-leadership-2]]. Names: Zhou Enlai.'
+    tags: [polity:prc, name:zhou-enlai]
+  - id: cal.1962-08.china-leadership-15
+    when: Aug., after the 6th
+    date: 1962-08
+    at: after 1962-08-06
+    thread: china-leadership
+    c: Wu Lengxi 吳冷西 and Tian Jiaying 田家英, whom Zhou Enlai 周恩來 had sent to sit in on the urban work conference, hear the talk there against the cuts. They telephone Zhou's secretary Xu Ming 許明 and ask to see Zhou.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 306. Check: the day; the book gives none. See [[cal.1962-08.china-economy]]. Names: Wu Lengxi, Tian Jiaying, Zhou Enlai, Xu Ming.'
+    tags: [polity:prc, name:wu-lengxi, name:tian-jiaying, name:zhou-enlai, name:xu-ming, ok:fields-place]
+  - id: cal.1962-08.china-leadership-14
+    when: Aug., after the 6th
+    date: 1962-08
+    at: after 1962-08-06
+    thread: china-leadership
+    c: Zhou Enlai 周恩來 sees Wu Lengxi 吳冷西 and Tian Jiaying 田家英, and they tell him, near to tears, of the mood at the urban work conference. Zhou calms them, late into the night. The extraordinary measures were decided by a Center meeting with Mao's agreement and must be carried out; at the adjustment of spring 1959 he could not even shift a thousand tons of steel; a work conference of seven thousand was necessary but one meeting is not enough. He has told Liu Shaoqi and Deng Xiaoping that the grasp of class struggle must not touch the adjustment, and Mao agreed.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 306 (the talk "to deep night" by Wu Lengxi''s recollection, as the book quotes it). Check: the day; the book gives none. See [[cal.1962-08.china-leadership-15]]. Names: Zhou Enlai, Wu Lengxi, Tian Jiaying, Liu Shaoqi, Deng Xiaoping, Mao Zedong.'
+    tags: [polity:prc, name:zhou-enlai, name:wu-lengxi, name:tian-jiaying, name:liu-shaoqi, name:deng-xiaoping, name:mao-zedong, ok:fields-place, ok:fields-time]
+  - id: cal.1962-08.china-economy-2
+    when: Aug., after the 6th
+    date: 1962-08
+    at: after 1962-08-06
+    place: beidaihe
+    thread: china-economy
+    c: Zhou Enlai 周恩來 explains to the urban work conference the three measures, cutting staff and sending people down, closing capital construction projects, and closing, merging and turning over enterprises. They "hurt sinews and bones" and each cut draws blood; but without them the whole national economy would be crushed, and delay would lose the chance.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 306–307. Check: the day; the book gives none. See [[cal.1962-08.china-economy]]. Names: Zhou Enlai.'
+    tags: [polity:prc, name:zhou-enlai]
+  - id: cal.1962-08.china-polemic
+    when: Aug.–Sept.
+    date: 1962-08
+    at: after 1962-08-30
+    thread: china-polemic
+    c: Parties of some European countries begin to write to the Chinese Party's Central Committee, sharply criticizing its line and policy.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 333 (the book says "at the same time" as the Chinese note of Aug. 30). Check: which parties and which days; the book names none.'
+    tags: [polity:prc, ok:fields-place]
