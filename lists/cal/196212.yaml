@@ -265,6 +265,26 @@ entries:
       - 1962-12-02T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1962-12-02.china-polemic
+    when: Dec. 2
+    date: '1962-12-02'
+    place: rome
+    thread: china-polemic
+    also: [soviet-union, italy]
+    c: 'Rome. Togliatti opens the Italian party''s congress with his general report and criticizes by name the main views of the CCP and Mao Zedong 毛澤東. Nuclear weapons have changed the nature of war; nuclear war would mean the destruction of civilization, the "suicide of mankind"; war must be avoided "at any price". To call imperialism a simple paper tiger, pushed over with a shoulder, is "wrong". Soviet policy in the Cuban crisis defended Cuba''s independence. The Sino-Indian armed clash is "without reason" and "absurd". He regrets Albania''s "slander and attacks" and the CCP''s "intolerable unity" with the Albanian party. To the Chinese delegation: if they say capitalism has been restored in Yugoslavia, which all know is untrue, no one will believe the rest. He urges "peaceful coexistence", a renewed structure of the world, a "new international order" and a "world without war", and calls "peaceful transition" the world strategic principle of the workers'' and Communist movement.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 340. To check: Togliatti''s report to the congress, Dec. 2, 1962, its text. See [[cal.1962-11-30.china-polemic-3]]. Names: Togliatti, Mao Zedong. Check: the report''s own words; the quoted words are the book''s Chinese, put back into English, with no note.'
+    tags: [polity:it, polity:prc, name:togliatti-palmiro, name:mao-zedong]
+  - id: cal.1962-12-02.china-polemic-2
+    when: Dec. 2
+    date: '1962-12-02'
+    place: rome
+    thread: china-polemic
+    also: [italy]
+    follows:
+      - cal.1962-12-02.china-polemic
+    c: Rome. When Togliatti's report names the CCP, the Chinese delegation under Zhao Yimin 趙毅敏 does not rise, does not applaud and does not heed it, to show its dissent. When he speaks of Soviet policy in the Cuban crisis the whole hall rises and applauds; the Chinese alone "sit still", which "stirs the whole hall", in Zhao's words.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 341. See [[cal.1962-12-02.china-polemic]]. Names: Togliatti, Zhao Yimin.'
+    tags: [polity:prc, polity:it, name:togliatti-palmiro, name:zhao-yimin]
   - id: cal.1962-12-03.japan-and-korea
     when: Dec. 3–5
     date: '1962-12-03'
@@ -6033,10 +6053,10 @@ entries:
     date: 1962-12
     thread: italy
     also: [china-leadership, soviet-union]
-    c: The Italian Communist Party's congress, held, Wu says, at the same time as the Czechoslovak. Togliatti and others attack the CCP in public.{1} The Soviet delegates keep in the background, by Qian's account.{2}
+    c: The Italian Communist Party's congress, held, Wu says, at the same time as the Czechoslovak. Togliatti and others attack the CCP in public.{1} The Soviet delegates keep in the background, by Qian's account.{2} Thirty-three parties attend, fifteen of them against both Albania and China and six against Albania alone, by Qian's account.{3}
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 505, 517 (the "Tenth" congress at 505, "the Fourth" at 517, Wu''s slip; "at the same time" as the Czechoslovak congress, "both in December"; Zhao Yimin led the CCP delegation; Togliatti''s speech "with some theoretical coloring"); [[w.macfarquhar-origins-of-the-cultural]], III, 320 (at the Italian congress, a few days before the Czech one, attacks on the Chinese increase and the CCP''s representative is heard in silence; the People''s Daily replies with a criticism of Togliatti; Hoxha calls the Chinese speech to the Italian congress a ''good hard-hitting one''); [[w.mao-zedong-zhuan]], V, ch. 71 (the Italian Communist Party''s congress, early December, a Chinese delegation present; Togliatti names the CCP in his report Dec. 2; the book calls it the Fourth Congress). [[w.qian-xiangli-lishi-de-bianju]], 340–341 (the congress, Dec. 2–8; Togliatti''s report of Dec. 2 names the CCP and Mao; 33 parties there, 15 against both Albania and China); [[w.qian-xiangli-lishi-de-bianju]], 341. To check: [[w.xiuquan-huiyi-yu-huainian]], 358–9 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 320 n.121a); [[w.dallin-diversity-in-international-communism]], 662 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 320 n.121b); [[w.hoxha-reflections-on-china-vol]], 30–2 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 320 n.122). See [[cal.1962-12-04.soviet-union]]. Names: Togliatti. Check: the days: Wu gives the month and "at the same time"; the congress''s own dates are not read.'
     src:
-      c: 45d0f05a
+      c: 6f06def5
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 505, 517: 1'
         - 'w.macfarquhar-origins-of-the-cultural III, 320: 1'
@@ -6045,7 +6065,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 320 n.122: 1'
         - 'w.mao-zedong-zhuan V, ch. 71: ?'
         - 'w.qian-xiangli-lishi-de-bianju 340–341: ?'
-        - 'w.qian-xiangli-lishi-de-bianju 341: 2'
+        - 'w.qian-xiangli-lishi-de-bianju 341: 2, 3'
     tags: [polity:prc, name:togliatti-palmiro]
   - id: cal.1962-12.china-leadership-2
     when: Dec., after the 8th
@@ -6360,3 +6380,13 @@ entries:
     c: 'Li Fuchun 李富春, chairman of the State Planning Commission, writes Mao on the ten-year plan, with three proposals: agriculture the first task; industrialization on the basis of agriculture; the stress on improving the people''s livelihood.'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 459 and n.47. Made public: [[w.fuchun-li-fuchun-xuanji-selected]] (1992). To check: Li Fuchun 李富春, 〈關於十年規劃問題給毛澤東的信〉, Dec. 31, 1962, [[w.fuchun-li-fuchun-xuanji-selected]], 302–304 (cited by [[w.qian-xiangli-lishi-de-bianju]], 459 n.47). Names: Li Fuchun, Mao Zedong.'
     tags: [polity:prc, name:li-fuchun, name:mao-zedong]
+  - id: cal.1962-12.china-polemic
+    when: Dec., after the 2nd
+    date: 1962-12
+    at: after 1962-12-02
+    place: milan
+    thread: china-polemic
+    also: [italy]
+    c: 'The Milan paper "Milan Wanyoubao" 米蘭晚郵報 on the Chinese delegates at the Italian party''s congress: under the eyes of the whole hall they look "so stubborn".'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 341. See [[cal.1962-12-02.china-polemic-2]]. Check: the day; the book gives none, and tells the comment after Pajetta''s speech of Dec. 5 ([[cal.1962-12-05.china-polemic]]). Check: the paper''s name in Latin letters and its own words; the book gives the name in characters and the words in Chinese, with no note.'
+    tags: [polity:prc, polity:it]
