@@ -190,7 +190,14 @@ def test_the_file_and_a_build_of_one_family(series, cal, cache):
     assert len([f for f in os.listdir(os.path.join(out, readmarks.SUB)) if f.startswith("marks-")]) == 1
 
 
-def test_inject_once_and_only_where_needed(cache):
+def test_inject_off_by_default(cache, monkeypatch):
+    monkeypatch.delenv("BIB_READMARKS", raising=False)
+    page = "<html><head></head><body><main><ol class=\"e\"><li id=\"x\" data-rv=\"0a0b0c0d\"></li></ol></main></body></html>"
+    assert readmarks.inject(page, str(cache / "build")) == page
+
+
+def test_inject_once_and_only_where_needed(cache, monkeypatch):
+    monkeypatch.setenv("BIB_READMARKS", "1")
     out = str(cache / "build")
     page = "<html><head></head><body><main><ol class=\"e\"><li id=\"x\" data-rv=\"0a0b0c0d\"></li></ol></main></body></html>"
     got = readmarks.inject(page, out)

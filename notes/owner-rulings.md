@@ -1266,3 +1266,8 @@ The owner, Dec. 6, 2026: "Could we have a "read" flag on the entries, keyed to t
 - Default taken: an entry marked unread by hand stays unread until the page is left. Coming back to it later marks it read again by reading.
 - Default taken: on import, a mark is taken where this browser has none for the entry, or where the imported mark is the entry's current version.
 - Where it applies: `tools/bib/readmarks.py` (STYLE), `readmarks.js`, `readmarks.css`.
+
+## 145. The read marks held off the site until the owner sees the preview (Dec. 8, 2026)
+
+The design (`notes/proposals/read-flags.md`) says the read marks reach the site only after a preview to the owner. The code is in the branch, and other work goes to the site meanwhile.
+- Default taken: the pages take the read marks' script and style only when the build runs with `BIB_READMARKS=1` (`tools/bib/readmarks.py`, `inject`). The site's build does not set it, so the site shows nothing new. The hidden version attributes and the marks file are still built; they change nothing on screen. On the owner's approval the switch is removed and the marks go to the site with the next PR.
