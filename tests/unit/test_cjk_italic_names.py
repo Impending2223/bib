@@ -68,6 +68,24 @@ def test_marks_term_paper():
     assert verdict("*Tiyu bao* 体育报.").kind == "title"                                 # the run's 报
 
 
+def test_periodical_by_its_kind():
+    # Dec. 8, 2026: the run's word for a periodical's kind, a newspaper's word in Korean, the work nouns for one
+    assert verdict("*Progress* 进步周刊 says.").why == "paper"
+    assert verdict("the *Yangzijiang pinglun* 揚子江評論 of the rebels.").why == "paper"
+    assert verdict("The *Pyongyang Sinmun* 平壤新闻 says.").why == "paper"
+    assert verdict("The Bengali weekly *Yugantar* 划时代 says.").why == "work noun"
+    assert verdict("the Japanese left review *Kakumei senshi* 革命战士.").why == "work noun"
+
+
+def test_name_by_title_or_office_before():
+    # Dec. 8, 2026: a person's title just before the phrase; an office set off by a comma just before it
+    v = verdict("the director of the Moscow Planetarium, Dr. *Baqijin* 巴齐金, says.")
+    assert (v.kind, v.why) == ("name", "met")
+    v = verdict("the chargé, and commercial counselor, *Weihaxi* 韦哈西.")
+    assert (v.kind, v.why) == ("name", "met")
+    assert verdict("with the delegation, *Weihaxi* 韦哈西.").kind == "unsettled"     # not an office
+
+
 def test_ship():
     assert verdict("on the steamer *Youyi* 友谊号.").kind == "ship"
     assert verdict("boards the *Jiangping* 江平 with the Northeast men.").kind == "ship"
@@ -220,7 +238,7 @@ def test_edits_op():
     assert ops == [{"edit": {"id": e["id"], "base": base, "kind": "reword",
                              "set": {"c": 'Chen Yi 陈毅 receives "Aijian" 艾坚.{1}'}}}]
     d = yaml.safe_load(inames.render_patch(ops))
-    assert d["patch"] == "2026-11-29-cjk-names-script" and d["ops"] == ops
+    assert d["patch"] == "2026-12-08-cjk-names-script" and d["ops"] == ops
 
 
 def test_empty_patch_and_hand_list():

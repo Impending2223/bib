@@ -10,8 +10,8 @@ nothing is read from a page or from memory.
     --list                                           every phrase, its verdict and its evidence, tab-separated
     --patch P --hand T                               other paths (relative to the tree)
 
-Writes inbox/2026-11-29-cjk-names-script.yaml (an `edit` an entry, `base:` its rev, `kind: reword`) and
-notes/cjk/names-hand-2026-11-29.tsv (the phrases the evidence does not settle, for a reader by hand). Merges nothing.
+Writes inbox/2026-12-08-cjk-names-script.yaml (an `edit` an entry, `base:` its rev, `kind: reword`) and
+notes/cjk/names-hand-2026-12-08.tsv (the phrases the evidence does not settle, for a reader by hand). Merges nothing.
 
 STYLE
 1. The phrase. In an entry's `c`: an italic phrase (`*...*`, its possessive aside), a space, and a run of characters
@@ -27,8 +27,10 @@ STYLE
      stands within the four words before the phrase ("boards the *Jiangping* 江平"; not "board", which is an
      editorial board as often): a ship's name, which the house style keeps in italics, neither a person nor a place.
    - `paper`: the phrase names itself a newspaper or a bulletin: its run ends in 报 or 報 (*Yunnan ribao* 云南日报,
-     *Tiyu bao* 体育报, *Qingkuang jianbao* 情况简报), or its last word is a word for a newspaper in another tongue
-     (PAPER_WORDS: *Shimbun*, *gazeta*, *Daily*): a title. Not Pinyin's *bao* alone, which is 保 and 宝 as well as
+     *Tiyu bao* 体育报, *Qingkuang jianbao* 情况简报), or, from Dec. 8, 2026, in the word for a periodical's kind
+     (周刊, 月刊, 杂志, 通讯, 评论, 新闻: *Progress* 进步周刊, *Yangzijiang pinglun* 揚子江評論, *Pyongyang Sinmun*
+     平壤新闻), or its last word is a word for a newspaper in another tongue (PAPER_WORDS: *Shimbun*, *Sinmun*,
+     *gazeta*, *Daily*): a title. Not Pinyin's *bao* alone, which is 保 and 宝 as well as
      报 ("Zhanbao" 占保, a man). A person's or a place's name does not end in 报; a newspaper's office or company
      (人民日报社, 日本电波新闻社) goes by the paper's name, in italics, as the italic-names pass of Nov. 28 kept it.
 3. The line's own evidence (local), read first:
@@ -43,7 +45,10 @@ STYLE
      person's office or kin and no work noun (ROLE_WORDS: "*Aijian* 艾坚, the Soviet chargé", "*Huhong* 胡洪,
      governor of Siem Reap"). `met`: a verb of meeting stands just before the phrase (MEET_WORDS, cjk.FUNC's verbs
      of meeting and their kind: "receives *Deliben* 德里本"), or a word for an office (ROLE_WORDS, "member"), or "led
-     by", "headed by" ("its deputy leader *Kudexi* 库德西", "the troupe led by *Suma'eryue* 苏玛尔约"): a person.
+     by", "headed by" ("its deputy leader *Kudexi* 库德西", "the troupe led by *Suma'eryue* 苏玛尔约"); from Dec. 8,
+     2026, a person's title just before it (HONORIFICS: "Dr. *Baqijin* 巴齐金"), or a word for an office set off by a
+     comma just before it ("and commercial counselor, *Weihaxi* 韦哈西"): a person. WORK_NOUNS took the words for
+     a periodical's kind the same day (weekly, monthly, quarterly, review, gazette: "the weekly *Yugantar*").
 4. The tree's evidence (wide), read where the line gives none or both:
    - for a title, `card`: the run is a card's `script` or its main title (before "：" or ":"); or the words, folded,
      are a card's title, its main title, or an article card's `journal` (works.Catalogue); the run's first word
@@ -94,8 +99,9 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 
 from bib import cjk, cuts, store  # noqa: E402
 
-PATCH = "inbox/2026-11-29-cjk-names-script.yaml"
-HAND = "notes/cjk/names-hand-2026-11-29.tsv"
+# the second run, Dec. 8, 2026 (the first, Nov. 29: notes/cjk/names-script-2026-11-29.md, no edits)
+PATCH = "inbox/2026-12-08-cjk-names-script.yaml"
+HAND = "notes/cjk/names-hand-2026-12-08.tsv"
 
 # STYLE 1: the italic phrase, its possessive, a space, the run (or the run in parentheses)
 PHRASE = re.compile(rf"\*(?P<words>[^*\n]+)\*(?P<poss>['’]s)? (?P<open>\()?(?P<run>{cjk.CJK_RUN})")
@@ -106,8 +112,10 @@ MARKS = "《〈"
 SHIP_WORDS = {"ship", "ships", "liner", "steamer", "freighter", "vessel", "tanker", "boat", "cruiser", "destroyer",
               "frigate", "icebreaker", "aboard", "boards", "boarded", "sails", "sailed"}
 # STYLE 2: a newspaper by its own name
-PAPER_RUN = re.compile(r"[报報]$")
-PAPER_WORDS = {"shimbun", "shinbun", "gazeta", "daily"}     # not Pinyin's bao: 报, but 保 and 宝 too ("Zhanbao" 占保)
+# Dec. 8, 2026: a periodical by the word for its kind (周刊 weekly, 月刊 monthly, 杂志 magazine, 通讯 newsletter, 评论 review,
+# 新闻 news) ends no person's or place's name either
+PAPER_RUN = re.compile(r"(?:[报報]|周刊|週刊|月刊|杂志|雜誌|通讯|通訊|评论|評論|新闻|新聞)$")
+PAPER_WORDS = {"shimbun", "shinbun", "sinmun", "gazeta", "daily"}     # not Pinyin's bao: 报, but 保 and 宝 too ("Zhanbao" 占保)
 
 # STYLE 3
 WORK_NOUNS = {"paper", "papers", "newspaper", "daily", "journal", "magazine", "periodical", "bulletin", "editorial",
@@ -115,7 +123,8 @@ WORK_NOUNS = {"paper", "papers", "newspaper", "daily", "journal", "magazine", "p
               "operas", "play", "plays", "drama", "book", "books", "novel", "poem", "poems", "essay", "essays", "song",
               "ballet", "volume", "volumes", "tabloid", "supplement", "edition", "masthead", "mastheads",
               "compilation", "piece", "pieces", "front-page", "headline", "reprints", "reprint", "publishes",
-              "published", "prints", "printed", "carries", "carried"}
+              "published", "prints", "printed", "carries", "carried",
+              "weekly", "weeklies", "monthly", "quarterly", "review", "gazette"}      # the last line Dec. 8, 2026
 # STYLE 3: a person's office or kin, in the words set off after the run; a verb of meeting just before the phrase
 ROLE_WORDS = {"ambassador", "ambassadors", "charge", "chargé", "counsellor", "counselor", "attaché", "attache",
               "consul", "consul-general", "minister", "vice-minister", "secretary", "secretary-general", "chairman",
@@ -125,6 +134,9 @@ ROLE_WORDS = {"ambassador", "ambassadors", "charge", "chargé", "counsellor", "c
               "husband", "son", "daughter", "widow", "king", "queen", "prince", "princess", "senator", "deputies"}
 MEET_WORDS = {"receives", "received", "meets", "met", "greets", "welcomes", "thanks", "congratulates", "invites",
               "accompanies", "cables", "telegraphs", "farewells", "hosts", "entertains", "banquets", "fetes", "awaits"}
+# STYLE 3 (Dec. 8, 2026): a person's title just before the phrase ("Dr. *Baqijin* 巴齐金")
+HONORIFICS = {"Dr", "Mr", "Mrs", "Ms", "Mme", "Mlle", "Prof", "Gen", "Col", "Lt", "Maj", "Capt", "Adm", "Sgt", "Rev",
+              "Sen", "Gov", "Rep", "Amb"}
 MONTH = r"(?:Jan|Feb|Mar|Apr|May|June|July|Aug|Sept|Oct|Nov|Dec)\.?"
 ISSUE = re.compile(rf"^,? (?:no\.|nos\.|vol\.|issue|of {MONTH} \d|{MONTH} \d|\d{{4}}\b)")
 CITED = re.compile(rf"\*(?P<w>[^*\n]+)\*,? (?:{MONTH} \d|no\. ?\d|nos\. ?\d|vol\. ?\w|issue|\(?\d{{4}}\b)")
@@ -207,8 +219,15 @@ def apposition(p):
 def meeting(p):
     """A verb of meeting just before the phrase ("receives *Aijian* 艾坚"), its object a person (cjk.FUNC's verbs of
     meeting); or a word for his office just before it ("its deputy leader *Kudexi* 库德西", "its member *Wu Lun
-    Ang*"), or "led by", "headed by" (STYLE 3)."""
-    m = re.search(r"(?:(\w+) )?([^\W\d_]+(?:-[^\W\d_]+)*) $", p.line[max(0, p.start - 40):p.start])
+    Ang*"), or "led by", "headed by"; or a person's title, "Dr. ", or an office and a comma, "counselor, " (STYLE 3)."""
+    before = p.line[max(0, p.start - 40):p.start]
+    h = re.search(r"\b([A-Z][a-z]{1,3})\. $", before)
+    if h and h.group(1) in HONORIFICS:                 # "Dr. *Baqijin*" (Dec. 8, 2026)
+        return h.group(0).strip()
+    c = re.search(r"([^\W\d_]+(?:-[^\W\d_]+)*), $", before)
+    if c and c.group(1).lower() in ROLE_WORDS:          # "and commercial counselor, *Weihaxi*" (Dec. 8, 2026)
+        return c.group(1)
+    m = re.search(r"(?:(\w+) )?([^\W\d_]+(?:-[^\W\d_]+)*) $", before)
     if not m:
         return None
     w, prev = m.group(2).lower(), (m.group(1) or "").lower()
@@ -516,15 +535,16 @@ def sort_all(series, tree=None):
 
 HEAD = ["The italic phrases with characters in the calendar's lines, sorted into titles and names by script (queue",
         "item 4; owner-rulings 92, 93): tools/cjk/italic_names.py, its STYLE. The phrases it left unsettled:",
-        "notes/cjk/names-hand-2026-11-29.tsv; the counts: notes/cjk/names-script-2026-11-29.md."]
-BY = "the script tools/cjk/italic_names.py (owner-rulings 92, 93), Nov. 29, 2026"
+        "notes/cjk/names-hand-2026-12-08.tsv; the counts: notes/proposals/script-jobs-4-6.md."]
+BY = "the script tools/cjk/italic_names.py (owner-rulings 92, 93), Dec. 8, 2026"
 
 
-def render_patch(ops):
+def render_patch(ops, name=None):
+    name = name or os.path.splitext(os.path.basename(PATCH))[0]
     head = "".join("# " + h + "\n" for h in HEAD)
     if not ops:
-        return head + f"patch: 2026-11-29-cjk-names-script\nby: {BY}\nops: []\n"
-    return head + store._emit({"patch": "2026-11-29-cjk-names-script", "by": BY, "ops": ops}, 0) + "\n"
+        return head + f"patch: {name}\nby: {BY}\nops: []\n"
+    return head + store._emit({"patch": name, "by": BY, "ops": ops}, 0) + "\n"
 
 
 def render_hand(rows):
@@ -555,7 +575,7 @@ def main(argv=None):
         return rows
     ops = edits(rows)
     with open(os.path.join(series.root, a.patch), "w", encoding="utf-8") as f:
-        f.write(render_patch(ops))
+        f.write(render_patch(ops, os.path.splitext(os.path.basename(a.patch))[0]))
     hand = os.path.join(series.root, a.hand)
     os.makedirs(os.path.dirname(hand), exist_ok=True)
     with open(hand, "w", encoding="utf-8") as f:

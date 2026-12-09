@@ -191,7 +191,8 @@ def subthreads(lst, slug):
     rows = []
     for s in subs:
         ghost = ' class="thg"' if lst.is_ghost(s) else ""
-        rows.append(f'<li{ghost}><span class="s"><a href="{page_of(s)}.html">{esc(name_under(lst, s, slug))}</a></span>'
+        rows.append(f'<li{ghost}><span class="s"><a href="{page_of(s)}.html" data-rg="th:{esc(s)}">'
+                    f'{esc(name_under(lst, s, slug))}</a></span>'
                     f'<span class="n">{count(lst, s, True)}.</span></li>')
     n = len(rows)
     return [f'<p class="logic">{n:,} {"subthread, on its own page" if n == 1 else "subthreads, each on its own page"}.'
@@ -209,8 +210,8 @@ def index_link(lst, slug):
         return ""
     ps = parts(slug)
     if not ps:
-        return f'<span class="n tha"><a href="{page_of(slug)}.html">All entries</a>.</span>'
-    return (f'<span class="n tha"><a href="{page_of(slug)}.html">All entries</a>: '
+        return f'<span class="n tha"><a href="{page_of(slug)}.html" data-rg="th:{esc(slug)}">All entries</a>.</span>'
+    return (f'<span class="n tha"><a href="{page_of(slug)}.html" data-rg="th:{esc(slug)}">All entries</a>: '
             + ", ".join(f'<a href="{esc(p["page"])}.html">{esc(p["label"])}</a>' for p in ps) + ".</span>")
 
 
@@ -511,7 +512,9 @@ def index_page(series, template, lst):
     rows = []
     text_html = build.list_text_html(series, lst.key)
     lo, hi = calsplit.part_range(lst, None)          # the whole calendar's span
+    from . import readmarks
     for slug in slugs(lst):
+        readmarks.group("th", slug, [e["id"] for e in members(lst, slug)])   # its page's entries (readmarks.py)
         ps = parts(slug)
         more = (": " + ", ".join(f'<a href="{esc(p["page"])}.html">{esc(p["label"])}</a>' for p in ps)) if ps else ""
         ghost = ' class="thg"' if lst.is_ghost(slug) else ""
@@ -522,7 +525,8 @@ def index_page(series, template, lst):
         for i, c in enumerate(store.as_list(_statement(lst, lst.threads()[slug], lo, hi))):
             body = text_html(c, "c")
             st.append(f'<span class="c">{build.thread_person(series, body) if i == 0 else body}</span>')
-        rows.append(_rewrite(f'<li id="{esc(slug)}"{ghost}><span class="s"><a href="{page_of(slug)}.html">'
+        rows.append(_rewrite(f'<li id="{esc(slug)}"{ghost}><span class="s"><a href="{page_of(slug)}.html" '
+                    f'data-rg="th:{esc(slug)}">'
                     f'{esc(build.thread_name(lst, slug))}</a></span>' + "".join(st)
                     + f'<span class="n">{count(lst, slug)}{more}.</span></li>', set()))
     main = ["<h1>Threads</h1>",

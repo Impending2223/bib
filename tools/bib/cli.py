@@ -319,6 +319,9 @@ def cmd_build(series, a):
         print(os.path.relpath(p, HERE), f"{os.path.getsize(p) // 1024} KB")
     if vispage.STATS["entries"]:
         print(vispage.report())
+    from . import readmarks
+    if readmarks.report():
+        print(readmarks.report())
     from . import faults
     if faults.FAULTS:                    # content left out of a page (faults.py): the other pages are written; exit 1
         print(faults.report(), file=sys.stderr)

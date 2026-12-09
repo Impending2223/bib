@@ -1965,6 +1965,9 @@ def calendar_sentences(ptrs, cal, key=""):
             renderers[lst.key] = build.list_text_html(ptrs.series, lst.key, ptrs.linker)
         rub = daybook.rubric(lst, e, build.thread_name) or (daybook.rubric_row("", e) if dateline.html_(e) else "")
         li = build.entry_html(ptrs.series, lst, sec, e, renderers[lst.key], rubric=rub, home=key or None, site=SITE)
+        if key:                          # the person's entries, for the names' index counts (readmarks.py, STYLE 3)
+            from . import readmarks
+            readmarks.member("nm", key, e["id"])
         # a link to an entry of the calendar goes to the calendar (the build's router finds its page); the
         # footnotes' own anchors stay on this page
         li = re.sub(r'href="#(?!f[nr]-)([^"]+)"', lambda m: f'href="{esc(SITE + lst.key)}.html#{m.group(1)}"', li)
@@ -3145,7 +3148,8 @@ def pages(series, linker, template):
     def names_list(ps, here):
         """The index's list for a letter: on the index, links to the letter's page; on that page, to its anchors."""
         return '<ul class="lvx">' + "".join(
-            f'<li><a href="{"" if here else f"{home(p)}.html"}#{key_of(p["name"])}">{esc(p["name"])}</a></li>'
+            f'<li><a href="{"" if here else f"{home(p)}.html"}#{key_of(p["name"])}" data-rg="nm:{key_of(p["name"])}">'
+            f'{esc(p["name"])}</a></li>'
             for p in ps) + "</ul>"
     index.append(nav())
     for L in sorted(by_letter):

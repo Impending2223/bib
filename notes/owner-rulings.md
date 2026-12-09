@@ -1255,3 +1255,77 @@ The owner: "I think you overread my \"ahead\". I don't ordinarily intend it as a
 - Ruled: where the owner puts one item "ahead" of another, the first is started first; the second does not wait for it to finish unless it needs its result. Rulings 141 and 142's "wait behind" is withdrawn.
 - The check, build, PR and merge run in the background, in a worktree of their own at the branch's head, and the queue goes on beside them.
 - Default taken: the read flags (item 7) are taken up next, ahead of the script jobs (items 4–6), since the owner asked to get to them and CLAUDE.md puts layout before token-heavy work. The script jobs follow. The Drive inventory's Opus check runs on in the background. Ruling 140's rule stands for heavy reading: no two heavy readings at once.
+
+## 144. The read marks: the defaults taken (Dec. 9, 2026)
+
+The owner, Dec. 6, 2026: "Could we have a "read" flag on the entries, keyed to the version ...?"; "I don't want to have to click 80,000 entries"; "don't give me "mark all as read" or "mark this page read" buttons"; "do give me unread items counts somewhere". The design is `notes/proposals/read-flags.md`; the preview is `notes/proposals/read-flags-preview.md`.
+- Default taken: an entry's version is a hash of the words the pages show for it, made from the entry itself: its date, its line, its note, its "Places:" line and the records behind its "To check:". A work cited in full on one page and by its short form on another counts as the same words. Without this, one entry would have two versions, since a thread's or a place's page prints its own first citations in full. A hidden tag does not change the version.
+- Default taken: only calendar entries carry a mark. The lists' bibliography entries and the threads' statements do not. The owner's counts are all of calendar headings and of the Names, Places and Threads pages, which show calendar entries.
+- Default taken: an entry is read when it has been on the screen for 2 seconds, with six tenths of it or half the screen showing, or when it leaves the screen at the top after a second on it. A fast scroll or a jump marks nothing.
+- Default taken: a count of none is not shown. A count is the number alone. Its tooltip says "12 unread, 3 changed since read".
+- Default taken: an entry marked unread by hand stays unread until the page is left. Coming back to it later marks it read again by reading.
+- Default taken: on import, a mark is taken where this browser has none for the entry, or where the imported mark is the entry's current version.
+- Where it applies: `tools/bib/readmarks.py` (STYLE), `readmarks.js`, `readmarks.css`.
+
+## 145. The read marks held off the site until the owner sees the preview (Dec. 8, 2026)
+
+The design (`notes/proposals/read-flags.md`) says the read marks reach the site only after a preview to the owner. The code is in the branch, and other work goes to the site meanwhile.
+- Default taken: the pages take the read marks' script and style only when the build runs with `BIB_READMARKS=1` (`tools/bib/readmarks.py`, `inject`). The site's build does not set it, so the site shows nothing new. The hidden version attributes and the marks file are still built; they change nothing on screen. On the owner's approval the switch is removed and the marks go to the site with the next PR.
+
+## 146. A "follows" between two entries of one month (Dec. 9, 2026; a default)
+
+The owner, Dec. 3, 2026, of `cal.1960-04.china-leadership-6` (Wu Lengxi, the Standing Committee at Mao's house): "should take a 'Follows:' right? Perhaps an intercalary-day follows?"
+- Default taken: yes. Two entries dated to the same month and given the same place in it (`at: before 1960-04-01`) stand on one day of the calendar, and the build already orders them by `follows:` there. Wu Lengxi says the Standing Committee met "later" than the Secretariat, so `cal.1960-04.china-leadership-6` follows `cal.1960-04.china-leadership-5`.
+- The patch is `inbox/held/2026-12-08-requests-09.yaml`. It is held because `./bib check` refuses it today: `tools/bib/dayorder.py`, `problems`, treats any entry without a full date as "an entry of another day". The change it needs: accept a link where both entries have the same `date` and the same `at`. Then merge the patch.
+- Where it applies: every entry dated to a month or a year, with an `at:`, whose order against another of the same place the record gives.
+- To overrule: such entries take no `follows:`, and the patch is dropped.
+
+## 147. What a source says about the record goes in the note, not the line (Dec. 9, 2026; a default; amends 124)
+
+The owner, Dec. 3, 2026: "'; FRUS has not found it' should be in the citation block, not the text of this entry" (`cal.1960-04-01.congo-5`); then the same fault elsewhere.
+- Default taken: a source's statement about its own record goes in the note, in the parenthesis after that source's cite. This covers "not found", "not printed", "not declassified", "withheld", "the heading only", "the record gives no more", "the subject only", and a name withheld or illegible in the print. The line keeps the event: "A further matter of the meeting." for an item printed as a heading only; "a source" for a source whose name is withheld.
+- Not moved: an event that was itself withheld or not printed at the time (aid withheld, a statement not released, a paper not printed in the press); a quotation printed as the source prints it; a statement of whose account it is ("by Lansdale's account").
+- This amends ruling 124, which said the line "says the text is withheld". The line now gives the act the heading records, and the note says the text is withheld.
+- Where it applies: every calendar entry. The patch is `inbox/2026-12-08-requests-10.yaml` (251 entries).
+- To overrule: the words go back into the line.
+
+## 148. A semicolon between two cites of one run (Dec. 9, 2026; a default)
+
+The owner, Dec. 3, 2026: a semicolon, not a period, between the first two items of `cal.1960-04-01.europe-and-the-alliance-4`'s note; then find the house form and every other case.
+- The guides set no form. The notes mostly use a semicolon between two cards (31,951 times against 1,231 periods) and are split between the two forms between two linked records (1,006 semicolons, 981 periods).
+- Default taken: within a run of cites, a semicolon. A period ends the run: before "Made public:", "To check:", "See", "Names:", "Check:", and before a sentence of the note's own. A sentence that opens with a label ("Votes:", "The Senate sat ...:") stays a sentence of its own, because its label covers only the items in it.
+- Where it applies: every note where a linked record, with its pinpoint and its parenthesis, is followed by a period and another linked record. The patch is `inbox/2026-12-08-requests-11.yaml` (715 entries); the patches for items 10, 14 and 33 make the same change in the entries they edit (25 more).
+- To overrule: the periods go back.
+
+## 149. Bob Moses and Robert Moses (Dec. 9, 2026; a default)
+
+The owner, Dec. 3, 2026: "Can we figure out how to disambiguate Bob Moses and Robert Moses?"
+- They are already two people: two name entries (`kjc.who.moses-robert-p`, `kjc.who.moses-robert`), two tags (`name:moses-robert-p` on 65 entries, `name:moses-robert` on 6, each checked), and a row in `sources/people-apart.yaml` that keeps the rules from joining them.
+- Default taken: the Names pages need no new form. Bob Moses's role line now opens with "Bob Moses" and gives his COFO posts, from the calendar's own entries. One line that named him had no tag (`cal.1964-07-16.mississippi-4`); it now has one.
+- To overrule: a form that marks two people of one name on the Names pages, to be designed.
+
+## 150. The NSC's meeting numbers and item numbers in its items (Dec. 9, 2026; a default)
+
+The owner, Dec. 3, 2026: drop "Item 1", "Item 2" from the NSC meeting heads and their items, and the repeated "The NSC, 439th meeting," from the items, "every meeting, by rule".
+- Default taken: an item of a meeting (an entry with `part_of:` the meeting) opens with its subject or speaker: "Minuteman. Gray briefs." The head keeps the meeting's number and drops its item numbers. An entry that stands alone ("NSC, 456th meeting, on Laos.", with no head) keeps its number.
+- Left as they are: items that open "NSC, on Laos." or "NSC, Dulles on Cuba:" with no number. The same rule can take "NSC," off them too if the owner wants it.
+- These edits change no fact, but `patch-check` counts a number that leaves the line as a changed fact. Where it did, the edit is marked `kind: expand` (the line rewritten from the record its note cites first).
+- Where it applies: the NSC's meetings, 1960 (44 entries in `inbox/2026-12-08-requests-14.yaml`, and the items that item 10's patch also edits).
+
+## 151. A new African state's tag (Dec. 9, 2026; a default)
+
+The owner, Dec. 3, 2026: "There's no Mali tag on this entry?" (`cal.1960-04-02.africa`); add Mali, and Senegal while the Federation stood if the record bears it; then every entry on a new African state that lacks its tag.
+- Default taken: an entry takes a state's `polity:` tag when its line names the state, or its people ("Ghanaian"), on or after the day of its independence, or before it when the line speaks of independence. An entry whose thread already gives the state is left alone. "New Guinea", "West Guinea", "Portuguese Guinea" and "Equatorial Guinea" are not Guinea; "Congo (Brazzaville)" is not the Congo; "Soudan" and "the Sudanese Republic" are Mali.
+- Default taken: Senegal goes with Mali where the line names Mali between April 1959 and August 1960, while the Federation of Mali joined the two. Those tags carry `ok:polity-tag`, since the line names only Mali.
+- Not done: Madagascar, Dahomey, Upper Volta, Rwanda, Malawi, Gambia, Botswana, Lesotho, Mauritius, Swaziland and Equatorial Guinea have no polity in `sources/polities.yaml`, so no tag can be given them yet.
+- Where it applies: `inbox/2026-12-08-requests-17.yaml` (921 entries, 1,168 tags).
+
+## 152. The thread of the Secretariat and Politburo meetings of Apr. 2–4, 1960 (Dec. 9, 2026; a default)
+
+The owner, Dec. 3, 2026, of `cal.1960-04-02.china-leadership-2`, filed under "Zhou Enlai": "Do we not have a better thread for this?"
+- Default taken: Finance and economy (`china-economy`), the thread of the Secretariat's other meetings on the plan that spring; Agriculture and Zhou Enlai as its other threads. The split into one entry for each meeting, by Yang Shangkun's diary, is a reading and is left for it.
+
+## 146. The read marks approved: alternative A, the permalink box (Dec. 8, 2026)
+
+The owner, of the preview (`notes/proposals/read-flags-preview.md`): "Go with A, with the permalink read marks."
+- Ruled: the read marks go to the site as previewed, with no counts in the contents' grid of years and months (the grid of days keeps its counts), and the permalink box full (■) while an entry is unread, empty (□) once read. Ruling 145's switch is removed; the defaults of ruling 144 stand as previewed.

@@ -1795,3 +1795,9 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 8, 2026, about 5:26 p.m. PT:** "Oh, by inventory I meant inventory of the new additions to the shared Drive folder. Don't stop the collections inventory job, but leave the rest of the work for it at the bottom of the queue."
 
 **Dec. 8, 2026, about 6:10 p.m. PT:** "I think you overread my \"ahead\". I don't ordinarily intend it as a blocker or dependency. Context cues. Does it make sense to treat this as a blocker or dependency? Please run the check, build, PR, and merge concurrently. Continue with the rest of the queue. (That shouldn't wait on the check, build, PR, or merge, should it? Those should be running in the background, AIUI, no?) I'd like to get to the read flags."
+
+**Dec. 8, 2026, about 7:35 p.m. PT** (with a phone screenshot of the read-marks preview's contents grid, the counts running into the month names): "What needs to change to get rid of these fellows? Are they in "heading" tags?"
+
+**Dec. 8, 2026, evening:** "Could you preview your alternatives for me? And could we indicate which entries have been "read" or not by changing the permalink icon from an empty box (read) to a full box (unread)?"
+
+**Dec. 8, 2026, evening:** "Go with A, with the permalink read marks. Push, check, build, PR and merge in the background. Are we ready for the Sonnet/Sonnet trial?"

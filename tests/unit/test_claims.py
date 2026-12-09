@@ -20,6 +20,9 @@ UNITS = [
     ('4 p.m. Kennedy leaves.', ['4 p.m.', 'Kennedy leaves.']),
     ('Is it? Yes! Done.', ['Is it?', 'Yes!', 'Done.']),
     ('Apr. 17. The landing.', ['Apr. 17.', 'The landing.']),
+    # a title before a name ends no unit (notemerge.TITLES; queue item 5, Dec. 8, 2026)
+    ('Johnson to Mrs. Kennedy. Next.', ['Johnson to Mrs. Kennedy.', 'Next.']),
+    ('Paratroops under Col. Thi surround the palace; Lt. Col. Đông leads.', ['Paratroops under Col. Thi surround the palace;', 'Lt. Col. Đông leads.']),
     ('J. F. Kennedy speaks. Then.', ['J. F. Kennedy speaks.', 'Then.']),
 ]
 PARSE_ROW = [

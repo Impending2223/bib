@@ -1,0 +1,13 @@
+patch: 2026-12-08-requests-15
+by: agent
+ops:
+- edit:
+    id: cal.1960-04-02.china-leadership-2
+    base: 8392be62
+    set:
+      thread: china-economy
+- also:
+    id: cal.1960-04-02.china-leadership-2
+    add:
+    - china-agriculture
+    - china-zhou

@@ -385,6 +385,7 @@ entries:
   - id: cal.1962-06-03.china-leadership-2
     when: June 3
     date: '1962-06-03'
+    time: 1962-06-03T07:00Z
     place: peking
     thread: china-liu
     also: [vietnam-hanoi, china-foreign, china-economy]
@@ -398,6 +399,7 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1708: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 199: ?'
     tags: [polity:prc, polity:drv, name:liu-shaoqi, name:ho-chi-minh, vis:only:prc+drv]
+    time_zone: Asia/Shanghai
   - id: cal.1962-06-03.china
     when: June 3
     date: '1962-06-03'
@@ -3720,6 +3722,10 @@ entries:
       rows:
         - 'w.white-suite-3505 69: all'
     tags: [name:white-f-clifton]
+    time_range:
+      - 1962-06-20T15:00Z
+      - 1962-06-20T20:00Z
+    time_zone: America/New_York
   - id: cal.1962-06-20.china-leadership
     when: June 20
     date: '1962-06-20'
@@ -4648,11 +4654,13 @@ entries:
   - id: cal.1962-06-25.republican-party-congress
     when: June 25
     date: '1962-06-25'
+    time: 1962-06-25T13:48Z
     place: washington
     thread: republican-party-congress
     c: 'Senate Republican conference, eighteen present, at Dirksen''s request, on the session ahead: appropriations, the debt ceiling, tax and sugar extensions as "must" bills. Javits and Bush to offer substitutes to Anderson''s Medicare amendment. Dirksen would let the tax cut ride and make the President ask for it; Hickenlooper: the administration should be told not to go over $300 billion. No conclusions.'
     n: '[[w.wolff-minutes-of-the-senate]], 931–33 (9:48 to 11:13 a.m.). Names: Dirksen, Javits, Bush, Anderson, Hickenlooper.'
     tags: [name:dirksen-everett, name:javits-jacob-k, name:bush-prescott-s, name:anderson-clinton-p, name:hickenlooper-bourke-b]
+    time_zone: America/New_York
   - id: cal.1962-06-25.vietnam-hanoi
     when: June 25
     date: '1962-06-25'

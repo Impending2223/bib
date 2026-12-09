@@ -663,14 +663,17 @@ def index_section(series):
            "a province's or a city's, those that took place there and those that carry its tag. A province is as it "
            f"was in 1966; a city has a page where it has {CITY_MIN} entries or more. Each page is laid out as a "
            "thread's, and a large one is in parts by date.</p>"]
+    from . import readmarks
     for kind, head in KINDS:
         rows = []
         for pl in got.values():
             if pl["kind"] != kind:
                 continue
+            slug = pl["page"][len(PAGE):]
+            readmarks.group("pl", slug, [e["id"] for e in pl["ents"]])     # its page's entries (readmarks.py)
             ps = parts(pl["page"]) or pl.get("planned")
             more = (": " + ", ".join(f'<a href="{esc(p["page"])}.html">{esc(p["label"])}</a>' for p in ps)) if ps else ""
-            rows.append(f'<li id="pl-{esc(pl["page"][len(PAGE):])}"><span class="s"><a href="{pl["page"]}.html">'
+            rows.append(f'<li id="pl-{esc(slug)}"><span class="s"><a href="{pl["page"]}.html" data-rg="pl:{esc(slug)}">'
                         f'{esc(pl["name"])}</a></span><span class="n">{_n(len(pl["ents"]))}{more}.</span></li>')
         if rows:
             out.append(f'<h3 id="places-{kind}" data-short="{esc(head)}" data-crumb="{esc(head)}">{esc(head)}</h3>')
