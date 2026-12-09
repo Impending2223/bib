@@ -718,6 +718,10 @@ The lead above. Not read in this run: ch. 71 from Apr. 4, 1963 to its end (June 
 
 No work without a card. The persons named are all keyed. R59 gone through: no passing over (the one lead has no date even to a year); every dated act on the pages was searched in the tree by day, name and thread, and cited, corrected or entered; one act an entry; the new entries' fields: no time or place given by the book, so `ok:fields-time` and `ok:fields-place`; pinpoints are chapter and note, since the epub has no pages; no "Made public" on either new entry (public claims of the Chinese government and a public act of India); the words from the characters (紧急状态, 猛烈炮击, 驳陶里亚蒂) given after an English rendering; Names lines and tags in step. R0: it governed; nothing in my brief narrowed the work, nothing was disregarded.
 
+## Audit of v5-1963g (Opus, Dec. 9, 2026)
+
+The audit's note is `notes/leftovers/cuhk-v5-1963g-audit.md`; the patch is corrected in place (0 errors). Changes: n.1 is no lead: it dates Mao's remark to his interjections on Zhang Guohua's report to the Work Conference, Feb. 19, 1963, a sitting the tree has (`cal.1963-02-19.china-leadership`); the remark is now in that line (`add-words`, with Zhou, Liu, Deng and Luo Ruiqing named). The book's sentence after the Dec. 4 relay does say Mao was away from Peking "all this time"; it is now a Check on the place on `cal.1962-11-30.china-leadership`. The cite on that entry with no `on:` is out (the book gives none of the hour, room or four matters); the decisions stay as `add-words`. Cites on Nov. 21, Dec. 2, Jan. 4, Jan. 5, Jan. 27, Feb. 22 and Apr. 2 now name the parts the book bears out, with the hour on Nov. 21 and Feb. 22 as cites of their own. The shelling of Oct. 17 is "heavy", told by the book alone (not "the Chinese government's account"), and the meeting follows it by the printed order alone. The emergency's line drops "by the book's account". Additions from these pages: Jan. 5 (peaceful coexistence, the paper tiger), Jan. 27 (what unity, on what basis); "To check:" for nn.4, 8 and 12. Waiting for a Sonnet reader, on these pages: India's rejection of Oct. 24, the Nov. 14–16 attack's cite, the Indian leaders' speeches of Nov. 18.
+
 ## Run v5-1964-65j (Sonnet reader, Dec. 9, 2026): the items the audit of v5-1964-65g left, and a first reading of two pages the audit read
 
 Patch `inbox/2026-12-09-cuhk-v5-1964-65j.yaml`, 0 errors (7 warnings: the duplicate prompts on the new year-dated entries, none a duplicate; the one place warning is tagged). Read as page images, each page whole: Qian pp. 421–422, 431, 444, 468–469 (PDF = printed + 10); *Mao Zedong waijiao wenxuan* 513–517 (PDF = printed + 17; the scan has no title or copyright page, so its marking is not seen); Wu Lengxi, *Shinian lunzhan* (xiace) 826 (PDF = printed + 8); the Zhou dashiji p. 457 (PDF = printed + 13). The Mao nianpu was searched for Jan. 17, 1964 and for the France sentence.
@@ -733,7 +737,7 @@ Where g's use of a page says what the page does not: g's cite of the dashiji "45
 ## Passed over (R44: only R18's grounds; v5-1964-65j)
 
 - *Waijiao wenxuan* 513–517: nothing passed over; every statement is in the entry above or the tree.
-- Qian 421–422: Qian's account of Luo's reply to Zhou and Deng, Zhu De at Hangzhou and Luo's career are in g or in the tree; the career is biography (R18).
+- Qian 421–422: Qian's account of Luo's reply to Zhou and Deng, Zhu De at Hangzhou and Luo's career are in g or in the tree; the career is biography (R18). (Audit: "biography" is no R18 ground; the career's acts on 422 are of 1959 and before, out of the span, R1.)
 - Qian pp. 431, 444, 468–469: Qian's judgments (Lin Biao's power against Liu Shaoqi's; the Center's estimate of the Soviet threat; whether preparation was early) are his own and not acts.
 
 ## Leads and left over (v5-1964-65j)
@@ -746,7 +750,7 @@ Where g's use of a page says what the page does not: g's cite of the dashiji "45
 
 ## Works and R59 (v5-1964-65j)
 
-Works with no card: Luo Diandian, *Hongse jiazu dang'an*; Li Xuefeng's article in *Huishou "wenge"* (Dai Zhanghua and Su Caiqing, eds., 2000); Zhang Shaoshu, *Di hu? You hu?*. Persons with no name key: Hao Zhiping, Donald Chamberlain, Zhai Yunying. R0: nothing narrowed the entries; only R18 and R18a were applied. R59 gone through: every dated act on the pages was searched in the tree by day and name before it was entered or cited. An OCR run of the *Waijiao wenxuan* stalled under load and was stopped; I used `pkill -f` on its tesseract process once, against the rule on killing processes by name.
+Works with no card: Luo Diandian, *Hongse jiazu dang'an*; Li Xuefeng's article in *Huishou "wenge"* (Dai Zhanghua and Su Caiqing, eds., 2000; Audit: the note reads 載 ("in") before the editors, who are Zhang Hua 張化 and Su Caiqing 蘇採青); Zhang Shaoshu, *Di hu? You hu?*. Persons with no name key: Hao Zhiping, Donald Chamberlain, Zhai Yunying. R0: nothing narrowed the entries; only R18 and R18a were applied. R59 gone through: every dated act on the pages was searched in the tree by day and name before it was entered or cited. An OCR run of the *Waijiao wenxuan* stalled under load and was stopped; I used `pkill -f` on its tesseract process once, against the rule on killing processes by name.
 
 ## Run v5-1962f (Sonnet reader, Dec. 9, 2026): the events the audit of pp. 151–293 left for a reader
 
@@ -782,6 +786,8 @@ Where I did otherwise than the leftover note says: Lin Biao's words on *Hai Rui*
 
 Disagreements kept as Checks: Qian's "a year later" against Xiao Wangdong's work team of June 6, 1966; Qian's friend Cai Xitao against Zhong Kan's institute director (the same man by office, to confirm); the 1967 remark against the May 1967 one (one remark or two).
 
+Audit (Opus, Dec. 9, 2026): six entries stand. Lin Biao's words on *Hai Rui* are now add-words on the report's entry, `cal.1969-04-01.china-leadership` (one report, one entry: ruling 114), and `cal.1969-04-01.china-ninth-congress` is dropped. The two Cultural Revolution items are dated `1966–76, the Cultural Revolution`, as the page has it; Qian's judgments on p. 379 moved to Commentary glosses; the plays before the Tenth Plenum take `place: [peking, hangzhou]`. Jiang Qing's "one Wu Han dug out" (p. 417) is dated by the page, "later" than Nov. 10, 1965, and waits for a reader as an entry. The changes and what the merger does: `notes/leftovers/cuhk-v5-1964-65l-audit.md`.
+
 ## Passed over (R44; v5-1964-65l)
 
 Nothing passed over on R18. Seen and not entered: p. 417, Jiang Qing's later remark "one Wu Han dug out, then a heap" (no date at all; already set as Commentary gloss by run i's audit; a lead, R50); p. 414, the "it is said" that Mao received Ma Lianliang, already cited on `cal.1961.china-leadership-16`; the 1959 items on p. 414, before the span.
@@ -810,11 +816,11 @@ List made from pp. 430, 485, 489 and 490.
 
 - pp. 489–90 | 1953–58 | Dazhai: from 1953 the villagers work Baituogou and in five winters and springs change the village's seven gullies; the total of the work, over 180 dams 15 li long, 300 mu of hillside terraced, 4,700-odd plots made into 2,900, 80-odd mu of good land added | out of the brief (R18, R1): the work is Qian's 1953–58, before Jan. 6, 1960. The page puts the sum at the end of the five years; it does not date it to 1960–62.
 - p. 490 | 1953–58 | the Dazhai gully works take no money from the state | out of the brief (R18, R1), the same years.
-- p. 490 | undated | Mao endorses the Dazhai peasants' fighting spirit (毛澤東首肯了…) | a lead (R50), see below.
+- p. 490 | undated | Mao endorses the Dazhai peasants' fighting spirit (毛澤東首肯了…) | a lead (R50), see below. Audit (Opus): not a lead. The page places it before Zhou's report of December 1964, so it is an entry, "1964, by December"; it is not the Handan talk of Mar. 28–29, 1964. It waits for a Sonnet reader (`notes/leftovers/cuhk-v5-1964-65m-audit.md`).
 
 ## Leads (R50; v5-1964-65m)
 
-- p. 490: Mao's endorsement (首肯) of Dazhai's fighting spirit: Qian gives no date or place, even by its place in the narrative; the tree's dated acts of Mao on Dazhai in 1964 (`cal.1964-03-28.china-leadership-5`) may be the one. The audit of k also left it a lead.
+- p. 490: Mao's endorsement (首肯) of Dazhai's fighting spirit: Qian gives no date or place, even by its place in the narrative; the tree's dated acts of Mao on Dazhai in 1964 (`cal.1964-03-28.china-leadership-5`) may be the one. The audit of k also left it a lead. Audit (Opus): struck as a lead; see the row above.
 
 ## Uncarded works (v5-1964-65m)
 
@@ -827,3 +833,77 @@ No row made. Keys used: mao-zedong, zhou-enlai. Chen Yonggui has a key (run h's 
 ## R59 and R0 (v5-1964-65m)
 
 R0 governed. Nothing was set aside on a ground other than R18 or R50 (the Dazhai work of 1953–58 is before the span; Mao's endorsement has no date at all). R59 checked: every item searched by date, name and key words in the tree and in runs g, h, i, k before entry (items 3, 8); one act an entry (4); the book's forms and characters given from the page, no reading guessed (5); no person or work called missing without a search (6); names and tags agree, one `Names:` (7); printed pages (9); no place for acts of the Center or nationwide; `ok:fields-place` on the Dazhai entry because Dazhai is the campaign's model, not the scene (10); no "Made public" written (11); the span as R1's (12). Pages left: none.
+
+**Audit of v5-1964-65m (Opus, Dec. 9, 2026).** Pages 430, 485, 489, 490 and 491 reread from the images. The Estimates gloss moved from `cal.1964-05.china-leadership-4` to `cal.1966-08.china-leadership-47`, the start of the Cultural Revolution's mass printing, since the figures count the Cultural Revolution years. The May 1964 entry now also gives the spread over the country and abroad (430, "from then on"), and its Check asks for the month. "Every man in the army has a copy" (430) went into `cal.1964-05.china-leadership-4`. The cite on Nov. 21, 1963 now reads "(the 1963–72 plan only)". The Dazhai entry was reworded closer to the page. Mao's endorsement of Dazhai's spirit is an entry, not a lead; it waits for a reader. The rest held. Details: `notes/leftovers/cuhk-v5-1964-65m-audit.md`.
+
+## Audit of v5-1964-65j (Opus, Dec. 9, 2026)
+
+Note: `notes/leftovers/cuhk-v5-1964-65j-audit.md`. The pages read again as images: Qian 421–422, 431, 444, 468–469; *Waijiao wenxuan* 513–517; Wu 825–826; the dashiji 456–457. Changed in the patch: Made public on the He Long entry is 1999 (Luo Diandian) and on Li Xuefeng's rule 2000 (*Huishou "wenge"*), not Qian's 2008; Qian's 421 judgment and Li's reading of the rule moved to glosses (R19b); He Long's sense that the meeting might reach him (422) put in the line; the rule's line says, by Li's account, that Mao set it, and its Check says the year is 1966 at the earliest (文革期間); the 1961 judgment cites 444 alone (n.25 is for Kennedy's remark); the France entry's forward "See" taken out; the Jan. 17 add-words corrected ("no great majority backs him", "the first half of 1958", the latest letter quoting Mao); "last March" tied to Mao's talk with Chervonenko of Feb. 23, 1963 ("the sky will not fall"), with a cite and a date variant there; the Oct. 9 add-words corrected ("coerced", the grave); the Checks on Khrushchev's June 1963 word rewritten from the tree and on the State Department report struck (page 449 not read in this run); the Check on `cal.1964.china-polemic-2` struck: it is the same act as Oct. 9 and goes to the merger to combine; a Check on the May 28, 1965 entry that the dashiji's 456–457 put the conference remarks in the second talk and the four sentences across 456–457.
+
+## Run v5-1964-65n (Sonnet reader, Dec. 9, 2026): the item the audit of v5-1964-65m left for a first reading
+
+Patch `inbox/2026-12-09-cuhk-v5-1964-65n.yaml`: 2 new entries; `./bib patch-check` 0 errors (2 warnings, "one event?" and "duplicate" on the Hai Rui entry, each a distinct act: keep). Printed page = PDF page − 10, checked by the image. Read, text and footnotes: pp. 416, 417 (for the Hai Rui item), 489, 490, 491.
+
+Second item, from the audit of v5-1964-65l (`notes/leftovers/cuhk-v5-1964-65l-audit.md`): Jiang Qing's "one Wu Han dug out, then a heap" (417), entered as `cal.1965-11.china-hai-rui-4`, Nov. 1965, after the 10th, or later (`date: 1965-11`, `at: after 1965-11-10`, thread `china-hai-rui`, also `india-and-china-cultural-revolution`, tags jiang-qing and wu-han). Qian says only 後來 (later), after Yao Wenyuan's article of Nov. 10, 1965, and sets it after Mao's remark of 1967 and before Lin Biao's report of 1969 as "later words"; the Check asks the year (it may be 1967 or after, and the span's end at Jan. 19, 1970), the day, place and audience, and whether it was public. Not in the tree or in run l's patch; run i holds it only as a gloss paragraph on `cal.1965-11-10.china-leadership`, which stays. No "Made public" written. Both runs' words on p. 417 otherwise stand (Mao 1967 and Lin Biao's report are run l's).
+
+Entered: Mao endorses (首肯) the Dazhai peasants' fighting spirit, 1964, by December (490; `cal.1964.china-models`, `at: before 1964-12`, thread `china-models`, `name:mao-zedong`). The page puts the sentence after the *Renmin ribao* article of Feb. 10, 1964 (490 n.16) and before Zhou's report of Dec. 1964; it gives no day, place or words. The Check asks for them. It is not the Handan talk of Mar. 28–29 (`cal.1964-03-28.china-leadership-5`); the page does not name the May 10–13 talk (`cal.1964-05-10.china-leadership`, "learn from Dazhai"), so no cite went there and the Check names it. `ok:fields-place`: Dazhai is the subject, not the scene.
+
+Searched by date, name and thread before entering: the tree's Dazhai entries of 1964, the ledger, runs g to m and `inbox/merged/`. Already in the queue or the tree: the *Renmin ribao* article (`cal.1964-02-10.china`), Zhou's report (`cal.1964-12-21.china-leadership`), the Dazhai 1962 yield (run h, `cal.1962.china-models`), the Red Flag Canal's start, first stage and open water of Apr. 5, 1965 (run h; `cal.1965-04-05.china-models`; run k's add-words), the campaign (`cal.1964-12.china-models`, run m). The Daqing and oil paragraph of p. 489 has no dated event beyond those run h holds. No other act on pp. 489–491 was missing from the tree or the patches.
+
+Disagreements: none.
+
+## Passed over (R44; v5-1964-65n)
+
+List made from pp. 489–491.
+
+- pp. 489–90 | 1953–58 | Dazhai's gully works, and the no-money-from-the-state sentence | out of the brief (R18, R1): before Jan. 6, 1960 (as run m's audit held).
+- p. 491 | 1971 | Yang Zhenning learns that Deng Jiaxian worked on the nuclear weapons, and meets him in Peking | out of the brief (R18, R1): 1971 is after the span.
+- p. 490 | early 1950s | Linxian's plan to redirect its rivers, and the county and provincial support | out of the brief (R18, R1): the 1950s, before the span; the start in 1960 is run h's.
+
+## Leads (R50; v5-1964-65n)
+
+None.
+
+## Uncarded works and persons (v5-1964-65n)
+
+None. Keys used: mao-zedong. Works cited in the pages' notes: Sha Yin and Fan Yinhuai, "Dazhai zhi lu," *Renmin ribao*, Feb. 10, 1964 (490 n.16), in the tree.
+
+## R59 and R0 (v5-1964-65n)
+
+R0 governed. Nothing was set aside on a ground other than R18. R59 checked: the tree and patches searched by date, name and thread (3, 8); one act (4); words as on the page, no day, place or hour supplied (5); names and tags agree, one `Names:` (7); printed pages (9); no place given (10); no "Made public" (11); the span as R1's (12). Pages left: none.
+
+## Run v5-1962k (Sonnet reader, Dec. 9, 2026): the items the audit of v5-1962j left for a first reading
+
+Patch `inbox/2026-12-09-cuhk-v5-1962k.yaml`: 11 new entries, 14 ops on entries in the tree or in earlier patches; `./bib patch-check` 0 errors (13 warnings, each a distinct event of one day or thread). Printed page = PDF page − 10 for Qian, checked by the image on pp. 94, 119, 122 and 123. Bo Yibo, II: printed page = PDF page − 566 in the file named for vol. I (vol. II in fact), checked on pp. 927–929. Yang Shangkun, *riji*, vol. 下: printed = PDF − 5, checked on pp. 26–28. Read by image, text and footnotes: Qian 94, 119, 122, 123; Bo Yibo, II, 927–929; Yang, II, 26–28; FRUS 1964–68, XXX, docs. 14 and 25 whole; FRUS 1961–63, XXII, doc. 191 whole; FRUS 1961–63, XV, doc. 201 whole.
+
+Entered (from FRUS 1964–68, XXX, doc. 14 n.2 and FRUS 1961–63, XXII, doc. 191, which n.2 sends to): Rusk's Policy Planning meeting of Oct. 15, 1963 on the draft; the revised draft statement of Oct. 15 (the draft itself is not printed or online: the Supplement to vol. XXII is not on the Historian's site, a search finds only docs. 191 and 25); Rostow's memorandum of Oct. 18 on the interdepartmental group; Rostow's letter to McNamara of Jan. 21, 1964; his letter to Bundy of Jan. 24; the draft NSAM of Jan. 24; his summaries to McCone and others (by Feb. 26, `at:`); Komer's memorandum to Bundy of Feb. 26, with Bundy's undated marginal notes. From Bo Yibo, II, 928: Xie Fuzhi's report of Apr. 19, 1961 and Hu Yaobang's of May 6 (both from the Central investigation groups; neither in the tree). From Qian 119: Lin Biao's notes finished the night before (Jan. 28, Qian's guess, `time_range` night).
+
+Added to entries: the Germany passages of Harriman's telegram of July 26–27, 1963 (FRUS XV, doc. 201, pp. 539–544) into the sitting (`cal.1963-07-26.china-nuclear-diplomacy`, after run j's words; names Adenauer, Rusk; a Check that FRUS VII doc. 354 and XV doc. 201 are one telegram in two parts); the group of the May 20, 1961 report (Xushui and Anguo counties, from Bo II, 928–929), on run j's pending entry `cal.1961-05-20.china-sixty-articles`, with a Check that Yang's diary for May 20 (II, 27) has no report that day; Luo Ruiqing's draft cast aside, on run e's pending entry `cal.1962-01.china-seven-thousand-6`; Lin's three kinds of thinking and Mao's realism (Qian 122–123), on `cal.1962-01-29.china-leadership`; Hu Qiaomu's three camps at Shaoshan (Bo II, 927), on `cal.1961-04-09.china-leadership-5`.
+
+Cited: Qian 94 (Zhou's letter to Mao during the Hebei inquiry, circulated at once) on `cal.1961-05-07.china-leadership` and `-13`, with a Check that Qian says letter where the entries have the telephone report of May 7; Qian 122–123 on the Jan. 29 speech; Bo II, 927–928 on `cal.1961-04-26.china-leadership-2` (Hu Qiaomu's report; Bo dates it Apr. 26, a Check), `cal.1961-04-15.china-leadership-5` (Mao's separate letter to Zhang Pinghua), `cal.1961-05-09.china-leadership` (Zhu De), `cal.1961-05-10.china-leadership-9` (Deng and Peng; Bo dates the letter May 13, a Check). FRUS XXX doc. 14 n.7 on `cal.1963-12.china` (JCSM-986–63 is of Dec. 14) and `cal.1963-07.china` (the request is of July 31), as the primary record, with a Check on each that the day is the record's.
+
+Disagreements: Bo Yibo's May 13 for Deng and Peng's letter against the tree's May 10 (sent round May 13); Bo's Apr. 26 for Hu Qiaomu's report against Apr. 14 (letter) and Apr. 26 (forwarding); Qian's letter against the telephone report of May 7. Qian's claim that Lin's speech did not go through the Standing Committee and was finished the night before is his inference ("evidently", "about"); it is in the Jan. 28 entry's note and Check, not stated as fact.
+
+## Passed over (R44; v5-1962k)
+
+- Qian 123 | Sept. 1959 | Liu Shaoqi at the enlarged Central Military Commission meeting: he has always pushed "personality cult" | before Jan. 6, 1960 (R1).
+- Qian 119, 122–123 | the author's own readings of Lin's speech (three guesses; "ethics of intention"; "no proof of a plot") | not events; the glosses are the audit's (cuhk-v5-1962j-audit.md, "The glosses").
+- Bo Yibo II, 927 | undated | Henan comrades' survey: at Dabutan mess hall, Xingyang, a model hall, only 4 of 32 households want it | no day or month on the page, not even by its place (it follows Zhu De's letter of May 9 and precedes Deng and Peng's of May 13 in the text); a lead (R50), see below.
+- Bo Yibo II, 928–929 | Yan Hongyan's report of May 9 and the Article 36 matter | already in the tree and run j (cited there).
+- Bo Yibo II, 929 | Feb. 6 and Aug. 19, 1959 | before the span.
+
+## Leads (R50; v5-1962k)
+
+The Xingyang survey above; where Xie Fuzhi's, Hu Yaobang's and Yang Shangkun's reports are printed; Rostow's letters of Jan. 21 and 24, 1964 and the draft NSAM (Johnson Library, National Security File, Komer Files, China (CPR)); Rostow's memorandum of Oct. 18, 1963 (Kennedy Library, National Security Files, Countries Series, China); the draft statement of Oct. 15, 1963 (Department of State, S/P Papers).
+
+## Persons and works (v5-1962k)
+
+No row made. Keys used: rusk-dean, rostow-walt-w, mcnamara-robert-s, bundy-mcgeorge, mccone-john-a, komer-robert-w, johnson-lyndon-b, adenauer-konrad, xie-fuzhi, hu-yaobang, lin-biao. No work lacks a card (the records are FRUS documents, cited by link).
+
+## For the merger (v5-1962k)
+
+Run j's `cal.1961-05-20.china-sixty-articles` carries a Check and a "To check" that this run settles (p. 928 read; Yang's diary read): drop them after the merge. Run j's "Check" on Bo's p. 928 and the Yang diary item are met by this run's Check. The ops on run j's and run e's entries are deferred by the ledger until those patches merge. The Jan. 24 pair and the Oct. 15 pair carry no order beyond what is written (Oct. 15 revised draft follows the meeting, by doc. 191 n.4).
+
+## R59 and R0 (v5-1962k)
+
+R0 governed; nothing was set aside but on R1 (the 1959 remark) and for want of any date (the Xingyang survey). R59: every item searched by date, name and thread before entry (3, 8); one act an entry (4); the Jan. 28 hour and day are Qian's guess and said so; no foreign name guessed (5); no person or work called missing without a search (6); Names lines in step with tags (7); printed pages, footnotes as "n." (9); the Chinese groups' reports take no place where Bo names none (`ok:fields-place`), the U.S. papers take Washington (10); "Made public" only on the records not public then (11); the span as R1's (12). Pages left: none.
