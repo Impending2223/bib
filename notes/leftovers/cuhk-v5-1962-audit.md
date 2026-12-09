@@ -196,3 +196,122 @@ v5-1962c named Cong Jin (p. 240 n.4) as having no card, but the card `w.jin-1949
 - v5-1962c's place key `canton` should be checked against the gazetteer.
 - The Check v5-1962 puts on `cal.1962-08-02.china-leadership-2` (p. 272, Qian Nengrang's name) should be checked together with v5-1962c's cite of pp. 182–84.
 - v5-1962's four cites on `cal.1962-08-09.china-leadership` (pp. 189, 273, 274–75, 281) and v5-1962c's cite at p. 194 should be checked against their pages.
+
+## Audit of pp. 151–293
+
+Opus audit, Dec. 9, 2026, of v5-1962's ops on pp. 151–293 (patch `2026-12-09-cuhk-v5-1962`, tagged A) and all of v5-1962c (patch `2026-12-09-cuhk-v5-1962c`, tagged C). Every page from 151 to 293 was read against the ops. Both patches now pass `./bib patch-check` with no errors. Their remaining warnings are the merge's duplicate questions, listed under "For the merger".
+
+### Points settled
+
+- Characters. Every new entry in both patches now prints traditional characters, as the book does. A few were chosen by sense, not one for one: 覆示, 關係, 布穀鳥, 當塗, 戶縣, 一葉知秋.
+- Titles read from characters (ruling 77). Essay, play, film, report and notice titles are now quoted in roman before the characters, not in italics: for example "Ban shehuizhuyi lun" 《半社會主義論》 and "Jida he ta de fuqin" 《吉達和她的父親》. Newspapers and periodicals stay in italics.
+- "Made public:" lines. Each new entry that records a private act now has one. Where the book is the first open record, the line is "Made public: [[w.qian-xiangli-lishi-de-bianju]], page (2008)". Where Qian cites an earlier open work, the line names that work and its year, "cited by" Qian's page and note, and the work also goes under "To check:". This applies to the Sichuan chronology (2000), *Chen Yun zhuan* (2005), the first edition of *Chen Yun nianpu* (2000), Jia Wenping (1995), and Yang Weiming's collected writings (2004).
+- The place key `canton`. It is the gazetteer's key for Guangzhou, used 283 times in the tree. It stays.
+- Qian Nengrang. The book prints the name 錢能讓 (Qian Nengrang) on pp. 182 and 272. The Mao manuscripts volume the tree cites prints 钱让能 (Qian Rangneng). The tree's form stays. The Check on `cal.1962-08-02.china-leadership-2` now says both.
+- The Aug. 9 cites. Each now names the part of the line it supports. The cite at p. 189 supports Hu Kaiming's naming. The cite at p. 194 supports the same part. The cite at p. 281 supports the part on the core group's speeches. The cite at p. 273 supports the meeting. Pp. 274–75 were not a cite of anything in the line, so they became new words: where go-it-alone comes from. P. 270 adds Mao's words on pressure.
+- Ma Yinchu. The book gives 1960 only. The revised *Chen Yun nianpu* has him out of the presidency by Mar. 31, 1960, so the entry now has `at: before 1960-03-31` and a Check that says so. The book's p. 184 still calls him president in the winter of 1961; that Check stays.
+- Cong Jin. The book's n.4 on p. 240 names his *Quzhe fazhan de suiyue* (Henan renmin, 1989). That is the second volume of the work whose card is `w.jin-1949-1989-niande-zhongguo`. It needs no new card.
+- Chen Yi's two talks on p. 237. v5-1962c cited p. 237 on two tree entries that record other events: a dinner on Mar. 22, 1961, and the Mei Lanfang memorial of Aug. 10, 1961. The book's events that day are Chen Yi's talk to the drama forum at the Ziguang Ge and his talk to Peking graduates. Both cites were dropped. The Check on Mar. 22 stays. The two talks wait for a reader.
+- The July 26 Secretariat meeting. The book does not bear it out, so A59's cite was dropped. Its Check stays: the book has the work conference open July 25.
+
+### What changed in v5-1962 (A)
+
+- New entries. A0, A3–A14 converted to traditional characters and given "Made public:" lines. A0 also names Chervonenko, with his name tag. A6 adds pp. 201–02. A7 gives the request's title in characters. A8 corrected: Li Jiantong was the wife, not the widow, of Liu Jingfan, who was living.
+- Two new entries dropped as duplicates. A1 (the submarines, May 1961) is the same event as `cal.1961-05.soviet-union`. It is now a cite at p. 252, new words on the eight submarines, and a Check that p. 253 puts the withdrawal in March. A2 (the end of aid to Albania) is `cal.1961-05.soviet-union-2`. It is now a cite at p. 253. Both ledger claims were released.
+- Cites given narrower parentheticals or a part of the line: A19, A23, A27, A29, A43, A57, A61, A64, A65, A66, A69, A71, A73–A75, A78, A79, A81, A82, A84, A86, A87, A96–A98, A100, A101, A103–A107, A113, A115, A117, A121–A125.
+- A85 is now two cites on `cal.1962-08-24.china-leadership-3`. P. 278 supports the letter, which went to Yang Shangkun. P. 279 supports the phrase, which the book puts on a note Kang Sheng passed to Mao at the plenum on Sept. 24.
+- Dropped: A59 (see above); A88, because A89's Check covers it (the book gives the east wind words to the core group of Aug. 11); A94, because A95's Check covers it (the book dates the review groups Sept. 27); and A114's planned words, because `cal.1962-03-13.china-leadership` already has them.
+- A70 became new words on Aug. 9 (pp. 274–75).
+- A62's Check reworded, as above.
+- New words, each a part of its own with its page: Chen Yi on Soviet relations, Mar. 11, 1961 (249); the wreath taken away (255); Zhou leaves Moscow early and speaks to Khrushchev at parting (255–56); Mao's Mencius words (268); on Aug. 5, Ke Qingshi on "Hai Rui baguan" and Mao on Peng (276); on Aug. 9, Mao on pressure (270) and on where go-it-alone comes from (274–75); on Aug. 13, four sets of words (274, 276, 281, 282); on Sept. 8, Kang Sheng's question and bulletin no. 72 (278); on Sept. 24, Kang Sheng's note (279); on Sept. 25, Mao on Deng Zihui (275); on Sept. 26, Mao on the two roads (284–86); on Feb. 21, the attendance and Liu's order (153–54); on Feb. 23, Chen Yun's figures (156–58); on Apr. 19, Liu signs the notice (166); on May 7, the attendance (167) and the cut of 10 million (174); on May 9, Deng Zihui (172); on May 11, Zhou (171) and Liu (168–70); on May 28, 1960, Mao to Jespersen (269).
+- New Check on `cal.1962-09-24.china`: the book (p. 287) puts Chen Boda's speech, with an interjection by Mao, in the afternoon; the entry says there was no afternoon sitting. The line says class struggle is to be spoken of "every day". The book's list is every year, every month, every plenum and every congress; the merger should know the line's source for "every day" is not this book.
+- New cite and Check on `cal.1962-09.china-leadership-4`: the book (p. 279) puts Mao's words on Sept. 24, added to Kang Sheng's note.
+- Cites the tree was owed (pp. 246–293): `cal.1960-08-27.china-leadership` (250); `cal.1961.soviet-union`, `-2`, `-3` (253); `cal.1961-10-17.berlin-and-vienna` (254); `cal.1962-07-06.china-leadership-7` (267); `cal.1967-02-03.china-leadership` (269); `cal.1962-09.china-leadership-10` (277); `cal.1962.china-leadership-16` (275); `cal.1962-09-29.china-leadership-6` (282–83); `cal.1965-05.china-leadership-4` (289); `cal.1961-11-13.china-agriculture` (290); `cal.1963-02-08.china-four-cleanups` (293).
+
+### What changed in v5-1962c (C)
+
+- New entries. All converted to traditional characters. "Made public:" lines added to C1–C3, C5, C7, C9–C13, C15, C19, C22–C25, C28, C30, C31, C33, C36–C39, C41, C45.
+- Corrections to new entries, each from its page: C0 (the date, above); C1 (the slogans); C4 (the capital-construction staff; the source, p. 173 n.28); C6 (Deng Zihui talks with Liao Luyan, Chen Zhengren and Wang Guanlan; it does not say they went with him); C8 (the purpose of the science conference; Zhou and Chen Yi did not arrive that day, so their names and tags are out); C9 (the four sites, with their characters; Tian is to ask Liu for instructions and men); C10 (Liu's words on cotton coats; place Peking); C11 (what Chen Yun told his staff); C12 (the source, *Chen Yun zhuan*, p. 166 n.23); C13 (the source, the 2000 *Chen Yun nianpu*, p. 165 n.21); C15 (the essay's words on the commune); C17 (the commission's full name); C18 (Xu Bing presides; Li Weihan speaks); C19 (the targets and the method); C20 (Chen agrees); C22 (the investment later raised to 6.76 billion, p. 176); C23 (pp. 214, 216–17); C25 (the instruction's words); C26 (the report's title and its finding); C28 (the brigade is Liuhe 劉合, not 刘河; Wanglou commune; Chengguan district; on Deng Zihui's order); C29 (the finding); C31 (colleagues advise him to hold back; he refuses); C38 and C39 (place removed: the book does not give it; Jia Wenping as the first open source); C40 (the films' titles; the book has August); C45 (`at: after 1960-06-30`); C54 (the plays' titles).
+- Checks removed from new entries where the page answers them: C4, C8, C9, C15, C19, C25, C30, C31, C38.
+- Two new entries dropped as duplicates. C21 (the cut of 10 million) is now new words on `cal.1962-05-07.china-leadership` (174). C42 (the screening figures) is the same as `cal.1962-08.china-retreat-1962-2`; it is now a cite and new words there (212). Both ledger claims were released.
+- C12 no longer says that Chen Yun objected. `cal.1962-04.china-leadership-9` already records that. It now has a cite at p. 166.
+- Cites given narrower parentheticals, body pages instead of note numbers (R35a), or a part of the line: C57, C58, C67, C74, C77, C78, C81–C85, C88, C92, C94, C106, C109, C113, C117–C121, C128.
+- Dropped: C60 and C66 (wrong events, above); C122, because the book gives no month, only that the letter came after Mar. 20.
+- New words, each with its page: Hu Yaobang's four dangers (181); Zhu De's words (223 n.1); Zhou and Chen Yi at Guangzhou (236); Chen Yun's order of materials and his soybean ration (162–64); Liu's question and the directive (160–61); Liu's eight causes and Zhang Zhizhong's reply (213); Liu's and Deng's interjections on screening (211–12); Chen Yun's talks with Liu and Deng (204); the Secretariat meeting on Anhui (202–03); the Finance Group report's figures (168–69); Ge Qi's proposal (192); at the Xinqiao Hotel, those who joined and Huang Zongying's account (231).
+- Cites the tree was owed (pp. 151–245): `cal.1961-10.china-united-front` (218); `cal.1961-07-11.china-leadership-4` (218, with the book's note that the United Front Work Department called it); `cal.1962-03-05.china-leadership-2` (219); `cal.1962-08-22.china-leadership` (225); `cal.1965-09-23.china-leadership` (225); `cal.1961-06-01.china-propaganda` and `cal.1961-06-08.china-propaganda` (230); `cal.1961-06-16.china-zhou` (230–31); `cal.1961-08-01.china-propaganda` (234); `cal.1962-03-04.china-leadership-8` on its place (237); `cal.1960-04-16.china-leadership`, `cal.1960-06.china`, `cal.1960-06-24.soviet-union`, `cal.1960-07.china`, `cal.1960-11-05.soviet-union` (245).
+
+### For the merger
+
+- Merge v5-1962 and v5-1962c with the other v5 patches in the usual way.
+- The merge will flag these new entries as possible duplicates. Each was read against the tree entry it names, and each is distinct: take `keep`. In v5-1962: `cal.1961-03-11.china-foreign`, `cal.1962-07-01.china-leadership-9`, `cal.1962-08.china-retreat-1962`, `cal.1962-09.china-tenth-plenum`, `cal.1962-10.china-mao`. In v5-1962c: every entry the patch-check names, from `cal.1960.china-propaganda-4` to `cal.1963.china-propaganda`.
+- `cal.1962.china-leadership-6` (the Center approves reports on overseas Chinese, minorities and united front work, 1962) may sum up the approvals that C25 and C17 record. It was left as it is.
+- C64's p. 234 dates the Center's issue of the Fourteen Points June 19. The tree has July 19. The book seems to be wrong, but the Check (C65) stays for a reader.
+
+### Waiting for a Sonnet reader
+
+These are events on pp. 151–293 that no entry records. They are listed with their pages and not entered.
+
+- p. 219: the guards send the Chenzhou woman worker to the Public Security Ministry, her account is found true, and she is sent home (after C1).
+- p. 214: Xu Bing's summary report at the close of the united front conference, May 21 (after C18).
+- p. 278: the Workers' Publishing House prints sample copies of *Liu Zhidan* (after A8).
+- p. 153: the deficits of 1958–61; Li Xiannian's explanation (153–54).
+- p. 155: Chen Yun at the work conference of May 1961 on cutting the town population (155–56 n.8); the policy of high-priced foods (n.7).
+- p. 159: the Secretariat decides to relay the Feb. 26 speeches whole; Liu agrees to forward them in the Center's name.
+- p. 161: Li Fuchun first named head of the Finance Group; Chen Yun declines after Mar. 13, and Liu's reply (n.15).
+- p. 165: Chen Yun's talk, revised by him, printed for a small circle.
+- p. 166: Liu visits Chen Yun at home.
+- p. 168: Xie Fuzhi and Lin Feng at the plenary of May; Zhu De on rural work on the last day.
+- p. 174: Zhou's words on the move of town people (n.31); the 1961 decision to cut 10 million town people.
+- pp. 175–77: Mao's remark on the people; the Center's decision on keeping, shrinking, merging, closing or changing plants; the emergency measures.
+- p. 178: Deng Xiaoping at the May conference on grain and cotton from the teams.
+- pp. 185–86: Feng Zhilai's second essay; Peking's letter to the local Party.
+- p. 189: Yang Weiming dismissed as team accountant.
+- pp. 191–93: Hu Kaiming's report on Guoleizhuang; the North China Bureau's rural forum at Beidaihe, July 1962; Hu's essay on reporting truthfully (n.21).
+- p. 196: Tian Jiaying's plan for a rural policy paper.
+- pp. 198–200: Deng Zihui's tour: Changsha, Wuming county, Nanning, the land-reclamation conference, Guilin with Zhang Yunyi, Longsheng, Xinyang, Zhengzhou with Liu Jianxun, Shijiazhuang with Liu Zihou.
+- pp. 201–02: Li Genfa's letter and Deng Zihui's reply; Deng's talks of June and July at the Logistics Department, the PLA Political Academy and to sent-down cadres; the Party School's bulletin; Wu Nianci's letter.
+- p. 204: Tian phones Mao at Handan, early July.
+- pp. 205–07: Mao's criticism spread on the morning of July 7; Chen Yun's remark to his staff; Deng Zihui sends Mao his report and the Fuliji report, July 18; the first draft of July 17; the 61 later reports; Tao Zhu and Wang Renzhong's record of Longsheng.
+- p. 208: Liu's self-criticism of October 1966.
+- p. 210: Mao on screening at the Peking work conference of May–June 1961.
+- p. 213: Zhang Zhizhong's reply (now new words on Mar. 21; check that it needs no entry of its own).
+- pp. 215, 217: the Center approves the united front conference's paper on rehabilitation; it approves the nationalities conference's report; the self-examination of the United Front Work Department's and the Nationalities Commission's Party groups.
+- pp. 218–19: Yang Jingren sent to Tibet, end of 1960; the Qinghai three-level cadres conference and its figures; Li Weihan presides over four papers on the Panchen Lama's report; the four groups in Tibet.
+- p. 235: Nie Rongzhen's talks with scientists.
+- p. 237: Chen Yi to the drama forum at the Ziguang Ge, Mar. 22, 1961; Chen Yi to Peking graduates, Aug. 10, 1961.
+- pp. 240–42: Nanjing University's cuts in specialties (n.3); the films of 1961–63; Ke Qingshi keeps Chen Yi's speech from Shanghai (n.5); the Propaganda Department's heads disagree.
+- p. 246: the *Renmin ribao* editorial after Dec. 9, 1960.
+- p. 248: the Chinese delegation to Moscow for the anniversary; gatherings in 13 cities.
+- p. 249: Khrushchev receives the Chinese trade delegation, August 1961.
+- pp. 250–51: China repays the Soviet loans a year early; the vinylon plant bought from Japan; 65 plants from the West.
+- p. 252: Albania put out of Comecon and the Warsaw Pact; the Soviet-Yugoslav trade agreement, March 1961; the Yugoslav foreign minister in Moscow, July 1961.
+- p. 254: the Congress's decision to move Stalin's body; Molotov, Malenkov, Kaganovich and Bulganin expelled.
+- pp. 256–57: the CPSU's draft Programme published.
+- p. 260: Mao on the 22nd Congress (n.12); *Renmin ribao* prints both sides of the Soviet-Albanian quarrel.
+- p. 262: Wang Jiaxiang on international questions at the May conference; his two essays.
+- p. 264: the World Peace Council's medal; the call of five parties for a new conference.
+- p. 265: grain to Albania, end of 1960; aid pledged by early 1962.
+- p. 266: Mao's anger at the delegation to the disarmament congress; Wang Jiaxiang no longer runs the International Liaison Department.
+- pp. 270–71: Peng's letter passed by Deng to Mao, and Mao has it printed for the Politburo members in Peking.
+- p. 272: the work conference opens July 25 and spends ten days on three papers.
+- p. 276: Mao on Chen Yun after the meeting; Jiang Qing on "Hai Rui baguan" to Mao (compare `cal.1962-07.china-leadership-11`).
+- p. 278: the self-criticisms of Huang Kecheng, Zhang Wentian, Zhou Xiaozhou, Tan Zheng, Deng Hua, Gan Siqi and Hong Xuezhi; Xi Zhongxun's talks with Li Jiantong, spring 1960; Yan Hongyan's phone call and Kang Sheng's ban on the novel.
+- p. 279: the groups criticize the novel in mid-September and make Xi, Jia Tuofu and Liu Jingfan a group; Mao on Peng's release, Dec. 21, 1974.
+- p. 281: Mao sends Chen Yi's bulletin to Jiang Qing.
+- p. 286: Mei Xing on Tian Jiaying, one night at Beidaihe.
+- p. 287: Zhou at the plenum, Sept. 25 (A102's Check); Shanghai prices of 1965 (n.2).
+
+### Persons named with no name key
+
+- Wang Guanlan, Feng Zhilai, Chen Xinyu and Yang Weiming, tagged in v5-1962c, already have rows in `sources/people.yaml`.
+- Named in new words, with no row and no tag: Ding Yi, Chen Liting, Shen Fu and Huang Zongying (p. 231); Ge Qi (p. 192); Gao Gang (p. 278). Rows for the reader who enters their events: `ding-yi: {name: Ding Yi, chars: 丁一, polity: prc}`, `chen-liting: {name: Chen Liting, chars: 陈鲤庭, polity: prc}`, `shen-fu: {name: Shen Fu, chars: 沈浮, polity: prc}`, `huang-zongying: {name: Huang Zongying, chars: 黄宗英, polity: prc}`, `ge-qi: {name: Ge Qi, chars: 葛启, polity: prc}`, `gao-gang: {name: Gao Gang, chars: 高岗, polity: prc}`.
+
+### Works Qian cites with no card (pp. 151–293)
+
+- *Yang Weiming wencun* (2004), pp. 186–88 nn.5–11. C36 and C37 name it in words, with no card.
+- *Nanda bainian shilu* (2002), p. 240 n.3.
+- *Guowai zhonggong dangshi yanjiu dongtai* 1996, no. 3, p. 247 n.3.
+- *Zhu De nianpu* (2006 edition), II, 1824, p. 223 n.1. Cards exist only for the 1986 and 2016 editions.
+- *Zeng Xisheng zhuan*, p. 181 n.3.
+- Wang Yanqian's history of prices, p. 287 n.2.
+- Tan Qilong, on Shandong's adjustment, p. 176 n.32.

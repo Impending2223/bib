@@ -315,3 +315,140 @@ None. Not entered, as not events: the authors' judgments on 333 (that the clash 
 No uncarded work: Wu Lengxi, *Shinian lunzhan*, is `w.lengxi-shinian-lunzhan-1956-1966` (341 n.1, 354 nn.9–10). Persons with no name key: Wu Chen 吳臣 (309), Liu Shunyuan 劉順元 (297, not named in these entries). Pajetta has one key (`pajetta`) for both brothers; the forenames are not on the page. R59 gone through: each passed-over line has an R18 or R19 ground; each entry was searched by day, name and thread; the pinpoints are printed pages; Rome entries take `place: rome`, Taoyuan `taoyuan-hebei`, Hangzhou `hangzhou`; entries with no place in the book take `ok:fields-place`; no "Made public" is claimed.
 
 Disregarded under R0: the audits' phrase "waiting for" as a limit; each listed item was read and entered or cited.
+
+## Run v5-1964-65f
+
+Patch `inbox/2026-12-09-cuhk-v5-1964-65f.yaml`. The events the audit of v5-1964-65 listed under "Waiting for a Sonnet reader." Pages read as images, printed numbers (PDF page = printed + 10, checked on pp. 363, 383, 391, 393, 405–411, 413, 414, 416–418, 521, 525, 526): 363, 383–84, 386, 388–89, 391, 393, 398–99, 404–11, 413–14, 416–18, 521, 525–26. For each item the calendar was searched by date and name, and the earlier patches (`-65` to `-65e`) for the same event.
+
+- Entered (30): 1963: the Federation's April session (Zhou Yang's report); Mao on *Xiju bao* and the Ministry of Culture, Nov.; Peng Zhen's call to Zhou Yang and Lin Mohan, Dec.; Dec. 25, Xinhua on oil self-sufficiency. 1964: Mao hears Wang Guangmei, Feb.; Jiang Weiqing and Liu Shaoqi, July 15–17 (two entries); Liu's report to Mao, July 25; Wang Guangmei's call, July 29; two Sept. entries on the Four Cleanups; the Nov. 13 regulations on the work corps; the Propaganda Department's draft report, May 8; Jiang Qing's request for it, May; the June 11 finding on the high-salaried; Kang Sheng names poisonous weeds, July 31; Mao on the Romanian embassy's report, Dec. 12; Mao's remark to Tao Zhu at *The Red Lantern*. 1965: Zhu De and He Long to Liu; An Ziwen to Liu; Liu's self-criticism to Mao; the life meetings at Liu's house; Liu and Deng send out Peng Zhen's recording (all Jan.); Zhou Yang's meeting of the associations, Feb. 23; the new Party group of the Ministry of Culture under Xiao Wangdong, May; Mao swims the Yangtze, May; Mao's two lyrics on Jinggangshan, May; Mao on Chen Yun and revisionism, Aug. 11; the minutes of Mao's Dec. 21 talk printed, Jan. 9, 1966; Mao to his nurse Wu Xujun on the succession (408, 1965).
+- Cited and extended (37 cites, 7 add-words): the late-March meetings and the three- and five-man group (386, 389); Mao's Aug. 27 comment (389); the nine parties, the *Pravda* notice (372); Khrushchev in Hungary (363); Ai Hengwu and Lin Qingshan, Xiang Qing (393); the Philosophy and Social Sciences Division's meeting (391); the Secretariat of Mar. 2 and the Center's reply of Apr. 7 (391); Mao's Sept. 27, 1963 talk and Dec. 12 note (383–84); the Jan. 25 broadcast (406); the Sept. 18 opening speech, Sept. 19 forum, Oct. 12 interjections, Wang Renzhong's record of Mao (408, 410); Peng Dehuai and Huang Kecheng posted (411); Chen Yun's letter of June 18 and Mao's talk with Snow, Jan. 9 (407–08); Ke Qingshi's death (413–14); *Hai Rui* in *Beijing wenyi* (414); Mao's "pamphlet," Peng's meeting, Zhou's note (416); Weng Dujian and Jian Bozan (417); Peng Zhen to Shanghai, Dec. 26 (418); Malraux and de Gaulle's letter (409–10); the chronology's lines for Jan. 25, Sept. 3, 19, 29 and Nov. 10, 1965 (525–26).
+- Already carried by earlier patches, which cite the same pages: the Dec. 18 notice; Feng Ding's books; Li Weihan removed; the Dec. 12 and Dec. 22 *Hai Rui* entries, the Dec. 8–15 meeting, Mao's Dec. 21 talk, the Qi Benyu, Fang Qiu and Wu Han pieces, Jiang Qing and Lin Mohan on the *Hai Rui* article (412–13).
+- Disagreements: Qian dates Liu's report to the Philosophy and Social Sciences meeting Nov. 13, the calendar has Nov. 11; he gives the Propaganda Department's bulletin with the Ke Qingshi article Dec. 12, the calendar Dec. 9; he counts thirty-eight years since Mao last climbed Jinggangshan, the other sources thirty-six; he has Delegation of nine parties Dec. 11–16, the entry has the arrival Dec. 12. Each is a "Check:" on the entry.
+- Merger keep-flags: the patch-check duplicate warnings on `cal.1964-02.china-four-cleanups`, `cal.1964-07-15.china-four-cleanups`, `cal.1964-07-16.china-four-cleanups`, `cal.1964-09.china-four-cleanups`, `cal.1964-09.china-four-cleanups-2`, `cal.1964-11-13.china-four-cleanups`, `cal.1964-05-08.china-propaganda`, `cal.1964-07-31.china-opera`, `cal.1964-12-12.china-four-cleanups`, `cal.1964-12.china-leadership-14` and `cal.1966-01-09.china-leadership-6` are keeps: each is a different act from the entry it is flagged against (a different thread's entry of the same day on another event).
+
+## Passed over (R44)
+
+Nothing was taken out under R18 or R18a. Items of the audit's list not reached, left for a later Sonnet reader: Mme Sukarno, 1962 (not found in the pages searched); the CPSU's 23rd Congress, 1966 (not found in the pages searched). "Niao'er wenda" is not named on the pages read; p. 409 has two lyrics of May 1965 to the tunes "Shuidiao getou" and "Nian nu jiao," entered as one entry.
+
+## Works with no card
+
+None found in this run's footnotes beyond the four the audit named: Luo Diandian, *Hongse jiazu dang'an*; Li Danhui, ed., *Zhongguo yu Yindu zhina zhanzheng*; Tao Wenzhao, *Zhong-Mei guanxi shi 1949–1972*; Shen Rong, *Hongse jiyi*. Cong Jin, *Quzhe fazhan de suiyue*, and Gong Guzhong et al., eds., *Mao Zedong hui Hunan jishi*, are cited only inside Qian's footnotes and were not given cards or cites of their own.
+
+## Run v5-1962e (Sonnet reader, Dec. 9, 2026): the pages run v5-1962d left unread
+
+Patch `inbox/2026-12-09-cuhk-v5-1962e.yaml`, 0 errors, 6 warnings (the three new entries each share a day or year and thread with others, and are distinct events). Printed page = PDF page − 10 (checked on the images). Pages read as images, footnotes included: 2–3, 77, 88–90, 99–103, 104 (for the Jan. 27 day), 105, 114, 116–117, 120, 127–130, 137–138, 144, 146–149. Pages left: none.
+
+Entered (3 new entries): delegates' reactions to Mao's speech, evening of Jan. 30 (138 n.81, 129–130); Mao to Liu, "if I am not here you cannot hold up," summer 1962 (116); Mao at an enlarged Central Committee meeting as Liu Yalou relays it, 1962, day not given (149).
+
+Added to existing entries: Mao's words on planning before the Ninth Plenum, on the Jan. 13, 1961 close (89–90); the groups' seven questions, forms and causes of error (99–103) on the Jan. 11–25 groups entry; Liu's oral-report line on achievements first (146) on Jan. 27; Lin Biao's draft and two parts and his words on difficulties (116–117, 120) on Jan. 29; Mao's three allusions and the Soviet passage (129, 137) on Jan. 30; Huang Huoqing and Zhao Ziyang (144); Chen Yun's reason (148, n.82) on Feb. 23; Wang Renzhong's letter (128) on Feb. 6, 1966 and the 1966 text's two added passages (128–129) on Feb. 12, 1966.
+
+Cited: p. 3 on the Oct. 20, 1962 clash; 88–90 on Jan. 18 (Peng Zhen); 116 on Mao's poster of Aug. 5, 1966; 127 on the Feb. 24 and 26 revisions of Mao's speech; 137 on the Apr. 16 Kazakh flight; 138 on Yang's diary of Jan. 31; 144 on the Nov. 1960 Xinyang request (Lu).
+
+Glosses (R19b): the US intelligence view of the refugees (2–3) on `cal.1962-05.china`; Qian on Peng Zhen (88–90); on Jan. 27, Liu's regret at Lushan (77), the four later readings of Mao's report plan (105), Deng on the "left" (114); on Jan. 29, Zhang Yunsheng and Wu Faxian on Lin's speech (116–117, 120 n.68, 149); Deng's 1992 recollection on Feb. 7 (146); Chen Yun's 1988 interview (148 n.83) on the Jan. entry; the reactions recalled by Zhang Suhua and Deng Liqun (130) on the new Jan. 30 entry.
+
+Checks written: the day of Mao's Jan. 1961 words (89–90); no source or day for the group voices (100); no day or name for the Liu Yalou report (149) and for Mao's remark to Liu (116); the Xilou day and the 1995 edition of Chen's Wenxuan (148), for which the tree's card is another edition; Lin's hours (116).
+
+Disagreements: none new on a date or fact. Two dates stay loose because the book gives none: Mao's remark to Liu (year-dated, summer) and the Liu Yalou report (year-dated).
+
+Uncarded works the pages cite (no card made): Chen Yun, *Wenxuan* vol. 3 (1995; the card is the 1986 edition); Lin Zhijian ed., *Xin Zhongguo yaoshi shuping* has a card (`w.xin-zhongguo-yaoshi-shuping`), used only in the note of the new entry's source line; Nie Meichu, "Tounao fare de rizi," in *Renmin ribao huiyilu* (99 n.60; card `w.renmin-ribao-huiyilu-1948` exists); Huang Kecheng, *Huiyilu* (1989), 89 n.51 (card `w.kecheng-huang-kecheng-zishu` is the *Zishu*, not it). Cards found: `w.chen-yun-zhuan`, `w.wu-faxian-suiyue-jianan` (Qian cites the 2006 printing), `w.zhang-suhua-bianju-qiqian-ren-dahui-shimo`, `w.lengxi-shinian-lunzhan-1956-1966`.
+
+Merge note: the glosses are `edit`s with bases taken today; if another patch changes those lines first, the merger rebases them. The `edit` on `cal.1962-01-30.china-leadership` that v5-1962d sets (gloss) is untouched; this patch only adds words and a "To check:" there.
+
+## Passed over (R44: only R18's grounds; v5-1962e)
+
+How the list was made: every dated event on the pages read was searched in the calendar by day, by month and by name, and in the four open patches; each was entered, cited or glossed. What is left is outside R1's span or has no event.
+
+| Page | Date | Event | Why |
+|---|---|---|---|
+| 88 | 1945 | Mao's proposal before Chongqing, Peng Zhen made alternate secretary | Before R1's span (Jan. 6, 1960) |
+| 89 | 1959; 1950s | Li Rui's account of the Lushan "talents," Mao's remark on Peng Dehuai after the Korean war | Before R1's span |
+| 99 | 1958 | Nie Meichu on the *Renmin ribao* steel drive | Before R1's span |
+| 117 | 1954; 1955; 1958; July 31 and Aug. 1, 1959 | Lin Biao and Gao Gang, the marshals' ranks, the Eighth Plenum, his two Standing Committee speeches on Peng | Before R1's span |
+| 127 | July 1, 1978 | First publication of Mao's speech in *Renmin ribao* | After R1's span |
+| 77, 88–89, 99, 114, 117, 146, 147 | | Qian's judgments (Liu and Mao not split; Peng's motives; what the Leap taught; Lin's rise unexplained; the conference solved nothing) | The author's judgment, not an event (R18); where a later person said it, it is in a gloss |
+
+## Leads (v5-1962e)
+
+- 144: the arrest of Lu Xianwen 路憲文 of Xinyang: Qian says "Lu" was arrested and prosecuted, no day; it is cited on the Nov. 1960 expulsion entry as a parenthetical.
+- 137: Wu Lengxi, *Shinian lunzhan*, II, 495, on Soviet subversion in 1962, listed under "To check:" on the Jan. 30 entry.
+
+## R59 and R0 (v5-1962e)
+
+R59 gone through: no event passed over for want of a day (Mao's remark to Liu and the Liu Yalou report are year-dated); the calendar searched by day and name; one act an entry; names and tags in step with each `c` (Mao Zedong, Liu Shaoqi, Liu Yalou, Luo Ruiqing); Chinese read as printed; printed pages and footnote numbers; places set only where the page names a city. Disregarded under R0: the brief's list of pages as a limit; nothing set aside.
+
+## Run v5-1964-65h (Sonnet reader, Dec. 9, 2026): the items the audits of v5-1964-65c and d listed as waiting for a reader
+
+Patch `inbox/2026-12-09-cuhk-v5-1964-65h.yaml`: 46 new entries, 15 cites, 4 checks, 1 add-words; 0 errors from `./bib patch-check`. Pages read as images: 421–422, 425–427, 431, 446–450, 465, 469–471, 473–475, 482–485, 488, 490–492, 495–497 (only 495 and 490 reread at the end), 511, 513–514, 517–519, 522.
+
+Entered: the Luo Ruiqing items of 1964–65 not already in run g's patch; the 1963–65 army, Mao and propaganda items from pp. 446–450 and 465–475 that the tree lacked; the 1965 yearbook figures of pp. 482–485 and 492 (economy, industry, oil, agriculture, transport, science), each a year-dated entry with a "Check" for the day; the Daqing and oil lines of pp. 483–484 and 488 as cites on existing entries; Dazhai's 1962 yield (490); the Red Flag Canal in three entries, Feb. 11, 1960, first stage by about Oct. 1960, main canal Apr. 5, 1965 (490–91); the General Political Department's March 1960 proposal and its July 1960 forwarding of the Jinan report, Lin Biao's Oct. 1960 speech and Jan. 1961 directive, and the 1961 national-defense outline (495); the 1963 trial retraining of cadres after the First Ten Points and the counties and communes beginning the movement after the Latter Ten Points (519). Zhai Yunying added to `sources/people.yaml`.
+
+Cited, not entered, where the tree already had the event: the Hong Kong water agreement (Apr. 22, 1964), *Mao Zhuxi yulu* (May 1964), Lin Biao's order of the quotations (Apr. 1961), the Spring Festival forum on education (Feb. 13, 1964), the enlarged Military Commission meeting, *Hongqi* no. 19, the Propaganda Department's report of Oct. 1960.
+
+## Passed over (R44: only R18's grounds; v5-1964-65h)
+
+- p. 513 April Fifth movement and p. 514 Liu Shaoqi's remark "fortunately history is written by the people": the afterword names the movement of 1976 as an example for historians and gives Liu's remark at no date, in his persecution; both are outside the calendar's span (R1) and the remark is a later recollection (R18).
+- p. 511 Mao's "long live the people," answering "long live Chairman Mao": R18 (gloss: an undated remark with no event-day in it); a lead.
+- pp. 491–92: the 1971 and 1999 items, out of span; the 1999 award list and Nie Rongzhen's memoir remark, later recollection (R18).
+- p. 485: Qian's own world-rank calculations for 1965, his gloss.
+- p. 446: Harriman's talks with Soviet diplomats, covered by run c's Harriman letter.
+- The items marked "also e" in run c's audit: run g has them.
+- Li Xuefeng's later account (n.33): gloss.
+
+## Uncarded works (v5-1964-65h)
+
+No card was found for, or none was searched for under a card name: Luo Diandian, *Hongse jiazu dang'an* (1999); Liao Hansheng, *Liao Hansheng huiyilu* (1993); *Dang de wenxian* 1995 no. 3; *Zhongguo tongji nianjian* (1993) and (1984); Ma Hong and others, *Dangdai Zhongguo jingji* (1987); Li Danhui, Liu Zhinan, Wang Yongqin, Tao Wenzhao, Zi Zhongyun, Jiang Changbin, Zhang Shaoshu, Chen Xiaolu, and Nathan and Ross (Chinese edition), named in Qian's notes. The last group was not searched in `./bib works` because the command timed out under load. Each is cited in the entries as plain text and stands behind "To check." No card made.
+
+## Person added (v5-1964-65h)
+
+Zhai Yunying 翟云英 (`zhai-yunying`).
+
+## Leads (v5-1964-65h)
+
+Left unread for lack of room, not passed over: pp. 496–97 (the 1964 song, the Four Goods and Five Goods movement) need a reader. Pp. 484–85: the dates of the ports' berths and ocean routes.
+
+## R59 and R0 (v5-1964-65h)
+
+R0 governed. Items set aside are under "Passed over", each on R1 or R18 grounds. Pages 496–97 are left, with the reason given under Leads.
+
+## Run v5-1964-65g (Sonnet reader, Dec. 9, 2026): the items the audit of v5-1964-65e listed
+
+Patch `inbox/2026-12-09-cuhk-v5-1964-65g.yaml`, 0 errors. Printed pp. 419–422, 424–428, 430–432, 439, 441, 444, 446–449, 463–465, 468–470, 475–477 read as page images, footnotes included, each page a whole. Runs c, e, f and h were searched first; run h entered most of the Luo Ruiqing material of pp. 424–431 and Luo's three surveys of 1963 while this run was working, so those are not entered again.
+
+Entered (20): Luo Ruiqing's acquaintance at Shanghai (419 n.21); Jiang Qing's uniform and Luo's thirteen posts (420, nn.24–25); He Long told "Xiao's backer is Luo" (421 n.28); Liu Shaoqi and Wang Guangmei at He Long's, the evening of Dec. 8 (422); Zhu De to Kang Keqing at Hangzhou (422); Lin Biao's angry notes on Luo (424 n.29, loosely 1963); Kennedy's view by Rostow's recollection (444 n.25); Chiang Kai-shek pressing Kennedy in 1962 (441); the Soviets favoring a non-proliferation treaty from Aug. 1962 (446); Khrushchev's public word in June 1963 (447); Khrushchev to Harriman, July 1963 (448); Robert Johnson's study, Sept. 1963 (448–49); the Lop Nur photographs and Chamberlain, Oct. 15, 1964 (449); Chinese leaders weighing war with the Soviet Union about 1964 (439 n.14); the Soviet border deployments to 1969 (439 n.13); Mao on the enemy's routes (465 n.61); the Center's view of Khrushchev, "soft and hard" (468 n.74); the internal estimate of Soviet moves (468 n.75); Mao on Khrushchev's five coups (475 n.87).
+
+Cited, not entered, where the tree has the event: Qian 421–22 and 428 on the Dec. 8 meeting and on Luo's call to Shanghai (with a variant: Qian has the Center summon Luo on Dec. 10, the tree Dec. 11); 430 on Lin's quotations (Apr. 1961, 1964), on Mao and Luo, Nov. 26, 1965; 431 on the second talk with Luo; 432 on Mar. 18 and Mar. 22, 1966; 439 n.11 on Harriman, June 21, 1963; 446 on the Joint Chiefs' report of Apr. 1963; 447 on Bundy and Dobrynin, May 17, 1963; 463 n.53 on Bo Yibo's report; 465 n.63 on Zhou's lines, Aug. 4, 1964; 468 n.73 and 469 n.78 on Mao to the Japanese Socialists, July 10, 1964; 476 n.88 and the *Mao Zedong waijiao wenxuan*, 475–76, on Mao to Montgomery, Sept. 24, 1961. The pages 474 (nn.84–85) and 477 were already cited by run h and by earlier runs. Check added: Qian puts Mao's words on nuclear war at the time of the 1964 quarrel; the *Waijiao wenxuan* has them in the Montgomery talk.
+
+Run e's two summing-up entries, talk by talk. `cal.1963-12.china-polemic` (the intermediate zone, "from the end of 1963", Qian 455 n.37, *Waijiao wenxuan* 507–508): the pages print three talks, none late 1963. (1) Mao's speech to the Central Work Conference, which the *Waijiao wenxuan* dates "Sept. 1963" and Qian Sept. 28 (506–507): in the tree at `cal.1963-09-27.china-leadership` (Sept. 27, with Rostow's article); cited, and a variant on the date. (2) Mao to Kikunami Katsumi, Jan. 5, 1964 (507–508): `cal.1964-01-05.china-leadership`, cited. (3) Mao to the Japanese Socialist Party delegation, July 10, 1964 (508–509): `cal.1964-07-10.china-leadership-3`, cited. The summing-up entry is covered by these three and I recommend it be dropped. The tree's Sept. 27 and Jan. 5 entries give the two zones; the July 10 entry's line does not carry the words, and the zones in the Sept. speech run past page 506 (not read to the end). `cal.1965.china-foreign` (Zhou's four sentences for the United States, 1965, Qian 453 n.33, *Zhou Enlai waijiao huodong dashiji* 445, 457): the talks are Karachi, Apr. 2 (445; `cal.1965-04-02.china-leadership-2`), Guangzhou, May 28 (456–57; `cal.1965-05-28.china-leadership`) and Bogor, Apr. 20, which Qian's note does not cite (`cal.1965-04-20.china-leadership-2`); all three are in the tree and cited. I recommend the summing-up entry be dropped as covered.
+
+## Passed over (R44: only R18's grounds; v5-1964-65g)
+
+- p. 419 the chapter's opening on Tian Jiaying's death, May 20 and 23, 1966: run c has it.
+- p. 420 Luo Diandian's two sayings of Mao to Luo at Yan'an ("water too clear, no fish") and her reading of them: a gloss.
+- p. 422 Qian's account of Luo's career with Lin Biao since Jinggangshan: biography, no event-day.
+- p. 424 Mao's letter to Lin Biao copying Cao Cao's poem "Though the tortoise lives long," to warn him off morphine: no source read dates it, so a lead (below).
+- p. 426 Lin's "putting politics first" as slogan: Qian's gloss.
+- p. 431 Li Xuefeng's later account that Mao ordered no troops moved in the Cultural Revolution without the Military Commission chairman's signature: a later recollection with no date (R18); a lead.
+- p. 428 Mao's self-criticism of Dec. 21, 1973 (heard Lin's one-sided account, wrongly dealt with Luo): in span only as a later event, and the calendar has no section for 1973; a lead, not entered.
+- Qian's judgments on pp. 432, 441, 463–65, 468–70, 475–77.
+
+## Uncarded works (v5-1964-65g)
+
+Searched with `./bib works list` before saying so: no card for Luo Diandian, *Hongse jiazu dang'an* (1999; the card `w.luo-diandian-feifan-de-niandai` is another book); Zhang Shaoshu, *Diyu? Youhu?*; Liao Hansheng, *Liao Hansheng huiyilu* (1993); Li Xuefeng's essay in Dai Qing and Su Caiqing, *Huishou "wenge"* (2000; the card found is Li's 1998 article); Nathan and Ross, *Changcheng yu kongchengji*; Sulzberger, *The Coldest War*. Cards found and used: `w.mao-zedong-waijiao-wenxuan`, `w.zhou-enlai-waijiao-huodong`, `w.lengxi-shinian-lunzhan-1956-1966` (cited as text in the new entries). No card made.
+
+## Persons with no name entry (v5-1964-65g)
+
+Donald Chamberlain (CIA), Robert Johnson (State Department), Zhai Yunying (in run h's patch), Kang Keqing, Wang Guangmei, Hao Zhiping and Xiao Xiangrong: each is named in the entries; a `name:` tag is given only where the key was seen in the tree.
+
+## Leads (v5-1964-65g)
+
+- Mao's letter to Lin Biao with the Cao Cao poem (p. 424): the year and day not given.
+- Li Xuefeng on the rule that no troop moves without the Military Commission chairman's signature (p. 431 n.33, Li's essay in *Huishou "wenge"* 605): undated.
+- Mao's self-criticism, Dec. 21, 1973 (p. 428): needs a 1973 section.
+- Khrushchev's public word of June 1963 (p. 447): which speech or paper; not read.
+- Kennedy's cabinet remark before Harriman's trip on studying the giving up of the multilateral force (p. 447): no source read dates it; the day to find in the American record.
+- Kennedy's press conference of Aug. 1, 1963 on China's nuclear threat (p. 448): not in the tree's Aug. 1 entry; to check against the Public Papers.
+- Pages not reached: none of the assigned pages.
+
+## R59 and R0 (v5-1964-65g)
+
+R0 governed: the items set aside are under "Passed over", on the ground R18 or R1 each. Pinpoints are those of the printed pages; characters are quoted only where the entry needs a name. Loose dates carry `at:` only where a day-bound exists; the other loose entries carry "Check: the day". Items with no source read for their day are marked "Check". The one date variant (Sept. 27 against Sept. 28, 1963) and the one (Dec. 10 against Dec. 11, 1965) are recorded as variants.

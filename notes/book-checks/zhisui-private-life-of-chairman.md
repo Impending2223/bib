@@ -513,3 +513,31 @@ Passed over (added by the audit), page | date | event | why:
 - English 410; Chinese 396 | May 1963 | Mao asks Ji Suhua about his surname | private (R18)
 
 Waiting for a Sonnet reader: English 401 (Chinese 387), the *People's Daily* photograph of Sept. 30, 1962 and the public notice it drew; English 410–11 (Chinese 396–97), Jiang Qing's complaint of mid-July 1963 that the leaders' holiday is spoiled; Chinese 397, Zhang Yufeng's resentment of Li; the note to English 460, Fu Lianzhang's death in March 1968, for a cite on `cal.1968-03.china-leadership-3`.
+
+## Reader 2e: four items the audit of part 2d left (Dec. 9, 2026; Sonnet; patch `inbox/2026-12-09-li-zhisui-2e.yaml`)
+
+**Pages read.** English printed pp. 401, 410, 411 and 460, with the note to p. 460 (p. 647, PDF page 699); Chinese pp. 387, 396–97, 442–45 and 449 (the notes at the end of the chapter) as page images. English PDF page is printed plus 52 at all of these. Chinese PDF page N holds printed 2N-62 (right) and 2N-61 (left).
+
+**Item 1, the photograph and the notice.** The photograph of Sept. 30, 1962 is already in the tree: `cal.1962-09.china-leadership-2` (both pages cited, with the variant on the date) and `cal.1962-09-29.china-leadership` (the appearance). Entered the public notice it drew as `cal.1962-10.china-four-cleanups`, month-dated Oct. (Li gives no day; "Check: the day and the month"). The two editions differ on the bar she broke: the English a "longstanding prohibition" set aside by protocol, the Chinese (387) a Party rule that she not take part in politics as the Chairman's wife; both kept in the entry.
+
+**Item 2, Jiang Qing's complaint.** Entered `cal.1963-07.china-mao` (mid-July by Chinese 397; English 410–11). The English has her ask what Mao will do if he wants to meet the leaders; the Chinese does not. The tree's `cal.1963-07.china-leadership-6` held two acts (Li keeps Mao from Beidaihe; Mao's rebuke): cut to the first by an `edit` (`kind: correct`, base f24b891b), with the Chinese pages added to its note; Mao's rebuke is entered as `cal.1963-07.china-mao-2`. The editions differ on it: the English has Mao say ten days have passed, the Chinese (397) dozens (幾十天). Both new entries are July, "Check: the day".
+
+**Item 3, Zhang Yufeng's resentment.** An entry, not R18: it is Li's refusal to clear her as the source of Mao's infection and her reaction to it, with Mao's blame of her, in the record of Mao's illness and of the staff around him (R5, R7); the page gives no day, so it is entered at July 1963 with a Check, as `cal.1963-07.china-mao-3`. Li's judgment that she must have squeezed the pimple unwashed is not in the line (the prose standard). The Chinese adds that she squeezed it more than once; kept as a Check. Zhang Yufeng has no name key in `sources/people.yaml` (`ok:name-untagged`).
+
+**Item 4, Fu Lianzhang.** The note to English 460 (p. 647) reads "Fu Lianzhang died in March 1968"; the Chinese edition has it as note 1 on p. 449 (傅連暲死於一九六八年三月). Cited both on `cal.1968-03.china-leadership-3` by two `cite` ops on the first sentence; an `edit` of the note drops "undated". Li's text (460; Chinese 443) has him taken from his home at the end of 1966 and never found, already in `cal.1966.china-leadership-129`.
+
+## Passed over (Reader 2e)
+
+Nothing is passed over on R18 or R18a. The pages read hold no other dated event outside the tree and the patches of parts 2b to 2d: the Sept. 29 appearance and the photograph (in the tree), Li's reduced calls from Jiang Qing (part 2d, `cal.1962.china-mao-5`), the 1963 illness (part 2d), Mao's boyhood talk and the villa at Dishuidong, and the Fu Lianzhang letter (parts 2b and 2d and the tree).
+
+**Check against R59.** (1) No ground given that R18 does not give; Zhang Yufeng's item decided as an entry. (3) Searched by date range (Sept.–Oct. 1962, May–July 1963, Mar. 1968) and by Jiang Qing, Fu Lianzhang, Beidaihe, Zhang Yufeng. (4) One act each: the edit cut the two-act line. (5) Characters as the Chinese edition prints them; no transliteration read from them. (6) `sources/people.yaml` searched: Zhang Yufeng has no key. (7) One Names sentence each. (8) Duplicates: the photograph was not re-entered. (9) Printed pages; a note as "460 n." and "449 n.1". (10) No place given where the page names none. (11) "Made public: 1994". (12) Span as R1.
+
+**Merge note.** Patch 2d's `cal.1963-05.china-mao` was not yet in the tree, so `cal.1963-07.china-mao-3` points back to `cal.1963-05.china-leadership-9`. Patch-check: 0 errors; the duplicate warnings are between this patch's own July 1963 entries and the tree's (distinct acts: keep).
+
+**Leads.** None.
+
+## Audit of Reader 2e (Dec. 9, 2026; Opus; note `notes/leftovers/li-zhisui-2e-audit.md`)
+
+The patch `inbox/2026-12-09-li-zhisui-2e.yaml` was corrected in place; the note gives every change with its page. Two statements in the Reader 2e section above do not hold. The patch now adds three entries, not four: `cal.1962-10.china-four-cleanups` is struck and its claim released, because the public notice is how the paper's readers took the photograph of Sept. 30 (Chinese 387 sets it beside the paper's earlier photographs of Wang Guangmei); its words go into `cal.1962-09.china-leadership-2` by `add-words`, and Li's judgment that the appearance broke a bar on her taking part in politics goes into a Commentary gloss on `cal.1962-09-29.china-leadership` (R19b). The edit of `cal.1968-03.china-leadership-3` is withdrawn: the word it dropped ("undated") is right for the text page; the two cites stand, the English now as "647 (the note to p. 460 ...)" and both limited to the death and the month. The July 1963 entries are held, with pinpoints, places (Peking), Li's reason and Mao's ground added from the pages, and "See" set to `cal.1963-05.china-leadership-9`, as in part 2d.
+
+Passed over by the audit: nothing. Waiting for a Sonnet reader: nothing.
