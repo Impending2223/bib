@@ -1,16 +1,46 @@
 patch: small-readings-c
-by: Claude (Sonnet), small readings part C
+by: Claude (Sonnet), small readings part C; audited by Claude (Opus), Dec. 9, 2026
 ops:
 - edit:
     id: cal.1964-10-28.soviet-union-leadership
     base: 7f1b54e2
     kind: correct
     set:
-      c: 'The Presidium, Protocol 168, adopted by poll of its members, not at a sitting. It approves the text of the communiqué on the talks with the French Communists, and the instructions to the Soviet ambassadors in the capitalist countries and in Cuba and Yugoslavia to tell the parties'' leaders, orally, more of the Khrushchev case: the line of the three congresses unchanged; with age and failing health he had decided without collective discussion, praised himself, lost modesty; the Presidium had tried to help him, and put the question to the plenum.'
+      c: 'The Presidium, Protocol 168, by poll of its members, not at a sitting. It approves the text of the communiqué on the talks with the French Communists, and the instructions to the Soviet ambassadors in the capitalist countries and in Cuba and Yugoslavia to tell the parties'' leaders, orally, more of the Khrushchev case: the line of the three congresses unchanged; with age and failing health he had decided without collective discussion, praised himself, lost modesty; the Presidium had tried to help him, and put the question to the plenum.'
       n: '[[w.khrushchev-1964-stenogrammy]], 323–28 (docs. 23–24, P 168/11 and 12; RGANI, f. 3, op. 18, d. 292, ll. 5, 21). Both resolutions were adopted by poll, not at a sitting ([[w.khrushchev-1964-stenogrammy]], 483 nn.67–68). Made public: 2007. See [[cal.1964-10-27.soviet-union-leadership]]. Names: Khrushchev. Check: the item numbers of Protocol 168, which the printed text gives as "11" and "12" for Oct. 28 and "I" and "II" for Oct. 29.'
 - edit:
     id: cal.1963-03-06.china-leadership-6
     base: c979651d
+    set:
+      time_range:
+      - 1963-03-05T21:00Z
+      - 1963-03-06T00:00Z
+      time_band: early morning
+      time_zone: Asia/Shanghai
+      range_basis: kind
+- edit:
+    id: cal.1963-03-06.china-leadership-2
+    base: e5e01d3e
+    set:
+      time_range:
+      - 1963-03-05T21:00Z
+      - 1963-03-06T00:00Z
+      time_band: early morning
+      time_zone: Asia/Shanghai
+      range_basis: kind
+- edit:
+    id: cal.1963-03-06.china-leadership-7
+    base: f30a886f
+    set:
+      time_range:
+      - 1963-03-05T21:00Z
+      - 1963-03-06T00:00Z
+      time_band: early morning
+      time_zone: Asia/Shanghai
+      range_basis: kind
+- edit:
+    id: cal.1963-03-06.china-leadership-8
+    base: 725f1ac9
     set:
       time_range:
       - 1963-03-05T21:00Z
@@ -24,7 +54,11 @@ ops:
     set:
       time: 1963-12-14T17:30Z
       time_zone: America/New_York
-      n: '[Johnson and Walter Jenkins, 12:25 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-walter-jenkins-december-14-1963), Tape K6312.08 (Miller Center). [[w.taking-charge]], 102. Check: the volume heads this an office conversation of 12:30 p.m. ([[w.taking-charge]], 102), apart from the Jenkins call of 12:25 p.m. that the Miller Center and PRDE list (PNO 32) and that the first link above is to; neither catalogue lists a recording at 12:30. The order: after [[cal.1963-12-14.baker]], the volume''s own hours, 12:25 p.m. and 12:30 p.m. ([[w.taking-charge]], 101, 102). Names: Johnson.'
+      n: '[[w.taking-charge]], 102. To check: the recording: the Miller Center and PRDE list none at 12:30 p.m. on Tape K6312.08; the nearest are [Johnson and Walter Jenkins, 12:25 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-walter-jenkins-december-14-1963), Tape K6312.08 (Miller Center), and [Conversation with Myer Feldman, 12:35 p.m.](https://millercenter.org/the-presidency/secret-white-house-tapes/conversation-myer-feldman-december-14-1963), Tape K6312.08 (Miller Center), whose speakers PRDE gives as Johnson, Salinger and Feldman (PNO 33). The order: after [[cal.1963-12-14.baker]], the volume''s own hours, 12:25 p.m. and 12:30 p.m. ([[w.taking-charge]], 101, 102). Names: Johnson. Check: the volume heads this an office conversation of 12:30 p.m. ([[w.taking-charge]], 102), apart from the Jenkins call of 12:25 p.m. (101–102).'
+      src:
+        c: 491cc2a3
+        rows:
+        - 'w.taking-charge 102: 1'
     settles:
     - 'Check: the Miller Center''s and PRDE''s catalogues time the conversation 12:25 p.m.'
 - edit:
@@ -42,10 +76,9 @@ ops:
       time_zone: America/New_York
 - check:
     id: cal.1964-08-04.mississippi
-    text: 'Check: the time, about 7:45 p.m. Washington time, is DeLoach''s "about fifteen minutes ago" before his call of 8:01 p.m., when the search party "turned up the bodies" ([[w.taking-charge]], 501); [[w.branch-pillar-of-fire]], 434, has the digging from mid-afternoon, the first body two hours on, and 436 has all three located by 8:01.'
-- check:
-    id: cal.1962-02-23.china-leadership-5
-    text: 'Check: the same Xilou sitting and speech as [[cal.1962-02-21.china-leadership-3]] (the 5 p.m. sitting of Feb. 23, [[w.yang-shangkun-riji]], II, 127; Chen Yun speaks on the 23rd, [[w.chen-yun-nianpu-xiuding]], III, 125); one event, to be combined.'
-- check:
-    id: cal.1962-02-21.china-leadership-3
-    text: 'Check: the same Xilou sitting and speech as [[cal.1962-02-23.china-leadership-5]] (the 5 p.m. sitting of Feb. 23, [[w.yang-shangkun-riji]], II, 127; Chen Yun speaks on the 23rd, [[w.chen-yun-nianpu-xiuding]], III, 125); one event, to be combined.'
+    text: 'Check: the time, about 7:45 p.m. Washington time, is the finding''s, by DeLoach''s call of 8:01 p.m. ([[w.taking-charge]], 501); [[w.branch-pillar-of-fire]], 434, has the digging from mid-afternoon in Neshoba County and the first body two hours on, and 436 all three located by 8:01.'
+- place:
+    id: cal.1964-08-04.mississippi
+    at: neshoba-county
+    basis: n
+    note: 'Branch, 434: the Burrage dam, Neshoba County'
