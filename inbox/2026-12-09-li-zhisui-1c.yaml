@@ -1,5 +1,5 @@
 patch: 2026-12-09-li-zhisui-1c
-by: agent
+by: agent (Sonnet reader; corrected by the Opus audit, notes/leftovers/li-zhisui-1c-audit.md)
 ops:
 - add:
     entry:
@@ -9,8 +9,8 @@ ops:
       at: before 1960-01-01
       place: [hangzhou, shanghai]
       thread: china-mao
-      c: Hangzhou 杭州. Mao 毛泽东 and his staff leave for Shanghai 上海, several days after his birthday, for the enlarged Politburo meeting set for Jan. 7. Mao keeps to his train; the meeting's participants and his entourage lodge at the Jinjiang Hotel 锦江饭店.
-      n: '[[w.zhisui-private-life-of-chairman]], 332 (Li''s account: "several days after" Mao''s sixty-sixth birthday; Mao on his train, the others at the hotel); [[w.zhisui-mao-zedong-siren-yisheng]], 320 (just after the 1960 New Year; the train stays at Longhua 龙华 station). Made public: 1994. See [[cal.1960-01-07.china-leadership]]. Names: Mao Zedong. Check: the day; the note of that entry has Mao reach Shanghai at dawn on Jan. 5.'
+      c: Hangzhou 杭州. Mao 毛泽东 and his staff leave for Shanghai 上海, several days after his birthday, for the enlarged Politburo meeting set for Jan. 7. At Shanghai Mao lives on his train, at Longhua 龙华 station; the meeting's participants and his entourage lodge at the Jinjiang Hotel 锦江饭店.
+      n: '[[w.zhisui-private-life-of-chairman]], 332 (Li''s account: "several days after" Mao''s sixty-sixth birthday; Mao spends the nights on his train, the others at the hotel); [[w.zhisui-mao-zedong-siren-yisheng]], 320 (just after the 1960 New Year; the train stays at Longhua station and Mao lives on it). Made public: 1994. See [[cal.1960-01-07.china-leadership]]. Names: Mao Zedong. Check: the day; the note of that entry has Mao reach Shanghai at dawn on Jan. 5.'
       tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong']
 - add:
     entry:
@@ -47,13 +47,23 @@ ops:
       tags: ['polity:prc', 'vis:only:prc', 'name:li-zhisui', 'name:yang-shangkun', 'name:ye-zilong', 'ok:fields-time']
 - add:
     entry:
+      id: cal.1960.china-mao-14
+      when: 1960, early
+      date: '1960'
+      at: before 1960-01
+      thread: china-mao
+      c: Li Yinqiao 李银桥 tells Mao 毛泽东 and Jiang Qing 江青 of many misdeeds of Ye Zilong 叶子龙. Mao says nothing; Jiang Qing abuses Ye to others.
+      n: '[[w.zhisui-mao-zedong-siren-yisheng]], 320 (Li''s account: in the stretch of the Shanghai meeting, as Li Yinqiao gains on Ye). Made public: 1994. Names: Li Yinqiao, Mao Zedong, Jiang Qing, Ye Zilong. Check: the day; the English edition, 333, says only that Li Yinqiao maneuvered to take some of Ye''s power.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:li-yinqiao', 'name:mao-zedong', 'name:jiang-qing', 'name:ye-zilong']
+- add:
+    entry:
       id: cal.1960.china-mao
       when: 1960, early
       date: '1960'
       at: before 1960-01
       thread: china-mao
       c: Mao 毛泽东, pressed by Jiang Qing 江青, takes part of the control of his funds from Ye Zilong 叶子龙 and gives it to Li Yinqiao 李银桥, who has been working to take Ye's place.
-      n: '[[w.zhisui-private-life-of-chairman]], 333 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 321 (in the stretch of the Shanghai meeting; Li Yinqiao reports Ye''s misdeeds to Mao and Jiang Qing, she abuses Ye to others; the money for Mao''s "girlfriends" passes from Ye to Li Yinqiao). Made public: 1994. Names: Mao Zedong, Jiang Qing, Ye Zilong, Li Yinqiao. Check: the day; the English, 333, puts it as the economy worsens after the Shanghai meeting, the Chinese, 321, within it.'
+      n: '[[w.zhisui-private-life-of-chairman]], 333 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 320 (the money Mao spends on his "girlfriends" no longer kept by Ye but by Li Yinqiao). Made public: 1994. Names: Mao Zedong, Jiang Qing, Ye Zilong, Li Yinqiao. Check: the day; the English, 333, puts it as the economy worsens after the Shanghai meeting, the Chinese, 320, within it.'
       tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:jiang-qing', 'name:ye-zilong', 'name:li-yinqiao']
 - add:
     entry:
@@ -63,7 +73,11 @@ ops:
       at: before 1960-01
       thread: china-mao
       c: Ye Zilong 叶子龙 tells Li Zhisui 李志绥 that Mao is taking his power away and telling people he is bad, worse than dismissal; there is no place for him. Li answers that the Chairman has treated him well.
-      n: '[[w.zhisui-private-life-of-chairman]], 333 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 321 (after so many years of Mao''s dirty business he cannot stay). Made public: 1994. Names: Ye Zilong, Li Zhisui, Mao Zedong. Check: the day.'
+      n: '[[w.zhisui-private-life-of-chairman]], 333 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 321 (after so many years of Mao''s dirty business he cannot stay; Li: the Chairman has not told him to go). Made public: 1994. Names: Ye Zilong, Li Zhisui, Mao Zedong. Check: the day.'
+      gloss:
+        title: Commentary
+        text:
+          - 'Li Zhisui (1994): talking to Ye, "something inside me snapped"; he could no longer pretend not to know of Mao''s affairs, and felt only revulsion for the man he had revered ([[w.zhisui-private-life-of-chairman]], 333–34).'
       tags: ['polity:prc', 'vis:only:prc', 'name:ye-zilong', 'name:li-zhisui', 'name:mao-zedong']
 - add:
     entry:
@@ -74,7 +88,7 @@ ops:
       place: shanghai
       thread: china-mao
       c: Shanghai 上海. A young clerk of the Bureau of Confidential Matters, whom Mao 毛泽东 met while Li Zhisui 李志绥 was in hospital, is with him day and night, dancing with him until one or two in the morning; he goes back to the train only when she is too tired. She does not hide the tie from Jiang Qing 江青, who treats her as a friend.
-      n: '[[w.zhisui-private-life-of-chairman]], 333–34 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 321 (at the Shanghai meeting''s dance parties she sits beside Mao; she is the second woman clerk who travels with him). Made public: 1994. Names: Mao Zedong, Li Zhisui, Jiang Qing. Check: the days.'
+      n: '[[w.zhisui-private-life-of-chairman]], 333–34 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 321 (at the Shanghai meeting''s dances she sits beside Mao; she is the second woman clerk who travels with him). Made public: 1994. Names: Mao Zedong, Li Zhisui, Jiang Qing. Check: the days.'
       tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:li-zhisui', 'name:jiang-qing', 'ok:fields-time']
 - add:
     entry:
@@ -94,10 +108,11 @@ ops:
       when: Jan., after the 7th
       date: 1960-01
       at: after 1960-01-07
+      place: shanghai
       thread: china-leadership
-      c: Shanghai 上海. Ke Qingshi 柯庆施, whom Mao's 毛泽东 safety in Shanghai concerns, speaks with Peng Zhen 彭真, mayor of Peking; other leaders are told. All agree something must be done. In the Chinese edition he tells Zhou Enlai 周恩来 and Liu Shaoqi 刘少奇 as well, and the move to bring Wang Dongxing 汪东兴 back is made.
-      n: '[[w.zhisui-private-life-of-chairman]], 334; [[w.zhisui-mao-zedong-siren-yisheng]], 322 (Ke tells Peng Zhen, Zhou Enlai and Liu Shaoqi; Wang Dongxing''s recall proposed). Made public: 1994. Names: Ke Qingshi, Mao Zedong, Peng Zhen, Zhou Enlai, Liu Shaoqi, Wang Dongxing. Check: the day.'
-      tags: ['polity:prc', 'vis:only:prc', 'name:ke-qingshi', 'name:mao-zedong', 'name:peng-zhen', 'name:zhou-enlai', 'name:liu-shaoqi', 'name:wang-dongxing', 'ok:fields-place']
+      c: Shanghai 上海. Ke Qingshi 柯庆施, for Mao's 毛泽东 safety, takes up the conduct of his staff with Peng Zhen 彭真, mayor of Peking, and with Zhou Enlai 周恩来 and Liu Shaoqi 刘少奇. All agree something must be done. The recall of Wang Dongxing 汪东兴 is proposed.
+      n: '[[w.zhisui-private-life-of-chairman]], 334 (Li''s account: Ke speaks with Peng Zhen; other leaders are told; all agree); [[w.zhisui-mao-zedong-siren-yisheng]], 322 (Ke tells Peng Zhen, Zhou Enlai and Liu Shaoqi; Wang Dongxing''s recall proposed). Made public: 1994. Names: Ke Qingshi, Mao Zedong, Peng Zhen, Zhou Enlai, Liu Shaoqi, Wang Dongxing. Check: the day.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:ke-qingshi', 'name:mao-zedong', 'name:peng-zhen', 'name:zhou-enlai', 'name:liu-shaoqi', 'name:wang-dongxing']
 - add:
     entry:
       id: cal.1960-01.china-mao-3
@@ -118,7 +133,7 @@ ops:
       place: canton
       thread: china-mao
       c: 'Guangzhou 广州. Three days after the party''s arrival Li Yinqiao''s 李银桥 woman friend of Mao''s staff tells Li Zhisui 李志绥 she is pregnant, from Peking, and asks his help to get an abortion at Guangzhou. He is reluctant: the staff avoid local medical facilities except in emergency.'
-      n: '[[w.zhisui-private-life-of-chairman]], 334 (Li''s account). Made public: 1994. Names: Li Yinqiao, Li Zhisui. Check: the day.'
+      n: '[[w.zhisui-private-life-of-chairman]], 334 (Li''s account). Made public: 1994. Names: Li Yinqiao, Li Zhisui. Check: the day; Li''s "three days after our arrival", the arrival Jan. 27 by the calendar.'
       tags: ['polity:prc', 'vis:only:prc', 'name:li-yinqiao', 'name:li-zhisui']
 - add:
     entry:
@@ -129,7 +144,7 @@ ops:
       place: canton
       thread: china-mao
       c: 'Guangzhou 广州. Two days later Li Yinqiao 李银桥 pleads his friend''s case to Li Zhisui 李志绥: an abortion at Peking would be "inconvenient", too many people know her there, and Ye Zilong 叶子龙 has agreed to its being done at Guangzhou.'
-      n: '[[w.zhisui-private-life-of-chairman]], 334 (Li''s account). Made public: 1994. Names: Li Yinqiao, Li Zhisui, Ye Zilong. Check: the day.'
+      n: '[[w.zhisui-private-life-of-chairman]], 334 (Li''s account). Made public: 1994. See [[cal.1960-01.china-mao-4]]. Names: Li Yinqiao, Li Zhisui, Ye Zilong. Check: the day.'
       tags: ['polity:prc', 'vis:only:prc', 'name:li-yinqiao', 'name:li-zhisui', 'name:ye-zilong']
 - add:
     entry:
@@ -168,19 +183,30 @@ ops:
       id: cal.1960.china-mao-4
       when: '1960'
       date: '1960'
+      place: peking
       thread: china-mao
-      c: Mao 毛泽东 begins to criticize Ye Zilong 叶子龙 before other members of the staff. Ye tells Li Zhisui 李志绥 that Mao does not say outright he wants him to leave but lets him do nothing for him.
-      n: '[[w.zhisui-private-life-of-chairman]], 335 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 322. Made public: 1994. Names: Mao Zedong, Ye Zilong, Li Zhisui. Check: the day.'
+      c: Peking 北京. Ye Zilong 叶子龙 tells Li Zhisui 李志绥 that Mao 毛泽东 does not say outright he wants him to leave but lets him do nothing for him, and that the staff speak ill of him.
+      n: '[[w.zhisui-private-life-of-chairman]], 335 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 322 (after the return to Peking; the staff of Group One say this and that of him). Made public: 1994. Names: Ye Zilong, Li Zhisui, Mao Zedong. Check: the day.'
       tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:ye-zilong', 'name:li-zhisui']
+- add:
+    entry:
+      id: cal.1960.china-mao-12
+      when: '1960'
+      date: '1960'
+      thread: china-mao
+      c: Mao 毛泽东 begins to criticize Ye Zilong 叶子龙 before other members of the staff.
+      n: '[[w.zhisui-private-life-of-chairman]], 335 (Li''s account). Made public: 1994. See [[cal.1960.china-mao-4]]. Names: Mao Zedong, Ye Zilong. Check: the day.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:ye-zilong']
 - add:
     entry:
       id: cal.1960.china-mao-5
       when: '1960'
       date: '1960'
+      place: peking
       thread: china-mao
-      c: Ye Zilong 叶子龙 talks with Peng Zhen 彭真, mayor of Peking, about a job with him. In the Chinese edition Peng agrees to the move.
-      n: '[[w.zhisui-private-life-of-chairman]], 335; [[w.zhisui-mao-zedong-siren-yisheng]], 322 (Ye arranges a transfer to the Peking municipality, with Peng''s consent). Made public: 1994. Names: Ye Zilong, Peng Zhen. Check: the day.'
-      tags: ['polity:prc', 'vis:only:prc', 'name:ye-zilong', 'name:peng-zhen', 'ok:fields-place']
+      c: Peking 北京. Ye Zilong 叶子龙 talks with Peng Zhen 彭真, mayor of Peking, about a post with the city; Peng agrees.
+      n: '[[w.zhisui-private-life-of-chairman]], 335 (Li''s account: Ye looks for a way out and talks to Peng Zhen about a job with him); [[w.zhisui-mao-zedong-siren-yisheng]], 322 (Ye works for a transfer to the Peking municipality, with Peng''s consent). Made public: 1994. Names: Ye Zilong, Peng Zhen. Check: the day.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:ye-zilong', 'name:peng-zhen']
 - add:
     entry:
       id: cal.1960.china-mao-6
@@ -188,7 +214,7 @@ ops:
       date: '1960'
       thread: china-mao
       c: Ye Zilong 叶子龙 goes on gossiping about Mao's 毛泽东 private life; those who know of it come to include leading figures, Peng Zhen 彭真 and Yang Shangkun 杨尚昆 among them.
-      n: '[[w.zhisui-private-life-of-chairman]], 335; [[w.zhisui-mao-zedong-siren-yisheng]], 322. Made public: 1994. Names: Ye Zilong, Mao Zedong, Peng Zhen, Yang Shangkun. Check: the day.'
+      n: '[[w.zhisui-private-life-of-chairman]], 335; [[w.zhisui-mao-zedong-siren-yisheng]], 322 (Ye spreads Mao''s "romantic news" everywhere). Made public: 1994. Names: Ye Zilong, Mao Zedong, Peng Zhen, Yang Shangkun. Check: the day.'
       tags: ['polity:prc', 'vis:only:prc', 'name:ye-zilong', 'name:mao-zedong', 'name:peng-zhen', 'name:yang-shangkun']
 - add:
     entry:
@@ -207,8 +233,8 @@ ops:
       date: '1960'
       at: before 1960-10
       thread: china-mao
-      c: Mao 毛泽东 orders Wang Dongxing 汪东兴 back from Jiangxi 江西 to deal with the staff of Group One, whose conduct has spread.
-      n: '[[w.zhisui-private-life-of-chairman]], 336 (Li''s account: "the solution began when Mao ordered the return of Wang Dongxing"); [[w.zhisui-mao-zedong-siren-yisheng]], 322 (Ke Qingshi''s motion to recall him). Made public: 1994. Names: Mao Zedong, Wang Dongxing. Check: the day.'
+      c: Mao 毛泽东 orders Wang Dongxing 汪东兴 back from Jiangxi 江西 to deal with the conduct of Group One's staff.
+      n: '[[w.zhisui-private-life-of-chairman]], 336 (Li''s account: "the solution began when Mao ordered the return of Wang Dongxing"); [[w.zhisui-mao-zedong-siren-yisheng]], 322 (Mao has to act and calls Wang back to settle the matter). Made public: 1994. See [[cal.1960-01.china-leadership-22]]. Names: Mao Zedong, Wang Dongxing. Check: the day.'
       tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:wang-dongxing']
 - add:
     entry:
@@ -218,7 +244,11 @@ ops:
       place: peking
       thread: china-mao
       c: Peking 北京. Wang Dongxing 汪东兴 returns to Zhongnanhai 中南海 after four years in Jiangxi 江西. He sets himself to clear his enemies, Ye Zilong 叶子龙 and Li Yinqiao 李银桥, out of Group One and to fill it with men loyal to him.
-      n: '[[w.zhisui-private-life-of-chairman]], 337, 339 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 323 (back in Oct. 1960). Made public: 1994. Names: Wang Dongxing, Ye Zilong, Li Yinqiao. Check: the day.'
+      n: '[[w.zhisui-private-life-of-chairman]], 337, 339 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 323 (back in Oct. 1960; his first task to secure his power, clear out his enemies and put in men loyal to him). Made public: 1994. Names: Wang Dongxing, Ye Zilong, Li Yinqiao. Check: the day.'
+      gloss:
+        title: Commentary
+        text:
+          - 'Li Zhisui (1994): revenge and a quest for power were Wang''s chief motives against Ye and Li Yinqiao, whom he blamed for his exile; Li believes he was moved too by a sense of fair play, having seen hardship in Jiangxi ([[w.zhisui-private-life-of-chairman]], 339).'
       tags: ['polity:prc', 'vis:only:prc', 'name:wang-dongxing', 'name:ye-zilong', 'name:li-yinqiao']
 - add:
     entry:
@@ -227,18 +257,19 @@ ops:
       date: 1960-10
       at: after 1960-10-01
       thread: china-mao
-      c: Wang Dongxing 汪东兴, back from exile, tells Li Zhisui 李志绥 he was sent down four years and did not die; he will take no orders from Jiang Qing 江青, only from Mao 毛泽东, and if she thinks she can push him around she is dreaming.
-      n: '[[w.zhisui-private-life-of-chairman]], 337 (Li''s account: after Wang''s return). Made public: 1994. Names: Wang Dongxing, Li Zhisui, Jiang Qing, Mao Zedong. Check: the day.'
+      c: 'Wang Dongxing 汪东兴, back from exile, tells Li Zhisui 李志绥 that henceforth he will do only as Mao 毛泽东 says: "If Mao says one, it''s one." He will take no orders from Jiang Qing 江青; he was sent down four years and did not die, and if she thinks she can push him around she is dreaming.'
+      n: '[[w.zhisui-private-life-of-chairman]], 337 (Li''s account: after Wang''s return); [[w.zhisui-mao-zedong-siren-yisheng]], 323 (Wang to Li: he will obey Mao in all, "他說一就是一"; Mao had told him that if he did Jiang Qing''s errands Mao had no use for him; she had fanned Mao''s criticism of him in 1956). Made public: 1994. Names: Wang Dongxing, Li Zhisui, Mao Zedong, Jiang Qing. Check: the day.'
       tags: ['polity:prc', 'vis:only:prc', 'name:wang-dongxing', 'name:li-zhisui', 'name:jiang-qing', 'name:mao-zedong']
 - add:
     entry:
       id: cal.1960.china-famine
-      when: '1960'
+      when: 1960, by October
       date: '1960'
+      at: before 1960-10
       place: peking
       thread: china-famine
-      c: 'Peking 北京, Zhongnanhai 中南海. The famine reaches the leaders'' compound: rations are cut to sixteen pounds of grain a month; meat, eggs and cooking oil are not to be had; vegetables are on the open market and scarce. Edema and hepatitis are common. Some staff hunt wild goats, and soon there are none. Li Zhisui''s 李志绥 wife has edema and gives the soybeans he brings home to their sons.'
-      n: '[[w.zhisui-private-life-of-chairman]], 339 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 324 (fifteen catties 斤 a month; meat and eggs gone; edema and hepatitis; Li''s wife with edema). Made public: 1994. Names: Li Zhisui. Check: the day. Check: the English edition, 339, has sixteen pounds a month, the Chinese, 324, fifteen catties.'
+      c: 'Peking 北京, Zhongnanhai 中南海. The famine reaches the leaders'' compound: rations are cut to fifteen catties 斤 of grain a month; meat, eggs and cooking oil are not to be had; vegetables are on the open market and scarce. Edema and hepatitis are common. Central bodies and army units send parties to hunt gazelles in Inner Mongolia 内蒙, and soon there are few. Li Zhisui''s 李志绥 wife has edema and gives the soybeans he brings home to their sons.'
+      n: '[[w.zhisui-private-life-of-chairman]], 339 (Li''s account: sixteen pounds of grain a month; "some people" hunt wild goats); [[w.zhisui-mao-zedong-siren-yisheng]], 324 (fifteen catties a month; meat and eggs gone; the hunting parties of the central bodies and army units to Inner Mongolia; edema and hepatitis; Li''s wife with edema). Made public: 1994. Names: Li Zhisui. Check: the day; both editions tie it to the time of Wang Dongxing''s return in October.'
       tags: ['polity:prc', 'vis:only:prc', 'name:li-zhisui']
 - add:
     entry:
@@ -247,7 +278,7 @@ ops:
       date: '1960'
       thread: china-mao
       c: 'Mao 毛泽东 resents leaders who dwell on what he calls the "dark side" of things: the more they talk of it, he says, the darker the future looks. He takes leaders who dwell on the country''s difficulties to be pressing him.'
-      n: '[[w.zhisui-private-life-of-chairman]], 340 (Li''s account; "Mao often said"). Made public: 1994. Names: Mao Zedong. Check: the day.'
+      n: '[[w.zhisui-private-life-of-chairman]], 340 (Li''s account; "Mao often said"); [[w.zhisui-mao-zedong-siren-yisheng]], 325. Made public: 1994. Names: Mao Zedong. Check: the day.'
       tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong']
 - add:
     entry:
@@ -255,9 +286,19 @@ ops:
       when: '1960'
       date: '1960'
       thread: china-famine
-      c: 'Yang Shangkun 杨尚昆 urges the staff of the General Office to take up what he calls the "Long March spirit": accept hardship, rely on themselves, grow their own vegetables and melons. Soon everyone tends a plot, and many take time off work for it.'
-      n: '[[w.zhisui-private-life-of-chairman]], 340 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 325 (Yang speaks to the organs directly under the Center: the Long March spirit, three years of hunger to be prepared for, each unit to grow melons and vegetables in place of grain). Made public: 1994. Names: Yang Shangkun. Check: the day.'
+      c: 'Yang Shangkun 杨尚昆 speaks to the bodies directly under the Center on what he calls the "Long March spirit": accept hardship, prepare for three years of hunger, rely on themselves; each unit to grow its own vegetables and melons in place of grain. Soon everyone tends a plot, and many take time off work for it.'
+      n: '[[w.zhisui-private-life-of-chairman]], 340 (Li''s account: among the General Office''s staff); [[w.zhisui-mao-zedong-siren-yisheng]], 325 (Yang''s talk to the organs directly under the Center; three years of hunger to be prepared for). Made public: 1994. Names: Yang Shangkun. Check: the day; the Chinese, 325, has the talk 年前, before the New Year, without naming the year.'
       tags: ['polity:prc', 'vis:only:prc', 'name:yang-shangkun']
+- add:
+    entry:
+      id: cal.1960.china-famine-4
+      when: '1960'
+      date: '1960'
+      thread: china-famine
+      also: [china-mao]
+      c: Liu Shaoqi 刘少奇 and Zhou Enlai 周恩来, afraid Mao's 毛泽东 refusal of meat will harm his health, ask Li Zhisui 李志绥 to change his mind.
+      n: '[[w.zhisui-private-life-of-chairman]], 340 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 326 (they voice their worry to Wang Dongxing, who has Li sound Mao out). Made public: 1994. See [[cal.1960-10.china-leadership-11]]. Names: Liu Shaoqi, Zhou Enlai, Mao Zedong, Li Zhisui. Check: the day; Li gives no month. Check: the English, 340, has Liu and Zhou ask Li; the Chinese, 326, has them tell Wang Dongxing, and Wang ask Li.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:liu-shaoqi', 'name:zhou-enlai', 'name:mao-zedong', 'name:li-zhisui']
 - add:
     entry:
       id: cal.1960.china-famine-3
@@ -266,8 +307,8 @@ ops:
       place: peking
       thread: china-famine
       also: [china-mao]
-      c: Zhongnanhai 中南海. The northeastern provinces send tiger and deer meat as a gift to the leaders. Li Zhisui 李志绥 urges Mao 毛泽东, who is not eating meat, to try it; he refuses and says to send it to the public dining hall for everyone.
-      n: '[[w.zhisui-private-life-of-chairman]], 340 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 326 (one morning; Wang Dongxing has Li sound Mao out). Made public: 1994. Names: Li Zhisui, Mao Zedong. Check: the day.'
+      c: Zhongnanhai 中南海. The northeastern provinces send tiger and deer meat as a gift to the leaders. Li Zhisui 李志绥 urges Mao 毛泽东, who is not eating meat, to try it; he refuses and says to send it to the public dining hall for everyone. He will not eat meat for now.
+      n: '[[w.zhisui-private-life-of-chairman]], 340 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 326 (one morning, 有天上午; Mao: tell Wang Dongxing to put it in the big dining hall). Made public: 1994. Names: Li Zhisui, Mao Zedong. Check: the day.'
       tags: ['polity:prc', 'vis:only:prc', 'name:li-zhisui', 'name:mao-zedong', 'ok:fields-time']
 - add:
     entry:
@@ -276,8 +317,8 @@ ops:
       date: 1960-12
       place: peking
       thread: china-mao
-      c: Zhongnanhai 中南海. Wang Dongxing 汪东兴 is a hero among Zhongnanhai's staff for challenging such entrenched men; Zhou Enlai 周恩来 and Liu Shaoqi 刘少奇 are pleased.
-      n: '[[w.zhisui-private-life-of-chairman]], 342 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 327 (the campaign ends on Mao''s birthday, Dec. 26). Made public: 1994. Names: Wang Dongxing, Zhou Enlai, Liu Shaoqi. Check: the day.'
+      c: Zhongnanhai 中南海. Wang Dongxing 汪东兴 is a hero among Zhongnanhai's staff for challenging such entrenched men; Zhou Enlai 周恩来 and Liu Shaoqi 刘少奇 praise him.
+      n: '[[w.zhisui-private-life-of-chairman]], 342 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 327 (his standing comes at once; Zhou and Liu praise him highly). Made public: 1994. See [[cal.1960-10.china-leadership-26]]. Names: Wang Dongxing, Zhou Enlai, Liu Shaoqi. Check: the day; the Chinese, 327, has the praise come at once, the campaign having opened at the end of October.'
       tags: ['polity:prc', 'vis:only:prc', 'name:wang-dongxing', 'name:zhou-enlai', 'name:liu-shaoqi']
 - add:
     entry:
@@ -288,10 +329,11 @@ ops:
       time_band: afternoon
       time_zone: Asia/Shanghai
       range_basis: record
+      place: peking
       thread: china-mao
       c: 'At a plain dinner for his sixty-seventh birthday, Mao 毛泽东 not eating meat, with Ye Zilong 叶子龙, Li Yinqiao 李银桥, Wang Jingxian 王敬先, Lin Ke 林克, Gao Zhi 高智, the head nurse Wu Xujun 吴旭君 and Wang Dongxing 汪东兴, Mao tells the Warring States story of Suqin and Zhang Yi: friends should not live off one another, and he is sending his staff down to share the common people''s lives and report. Wang Dongxing stays. Ye, Li Yinqiao, Wang Jingxian, Lin Ke, Gao Zhi and the bodyguard Feng Yaosong 封耀松 are to go. Mao has just had a report from Xinyang 信阳 county blaming counterrevolutionaries; if the work is too hard, they may return.'
-      n: '[[w.zhisui-private-life-of-chairman]], 342–43 (Li''s account: Li was at Guangzhou and has it from Wang Dongxing); [[w.zhisui-mao-zedong-siren-yisheng]], 327–28 (the afternoon of Dec. 26). The words: 下午 ([[w.zhisui-mao-zedong-siren-yisheng]], 327). Made public: 1994. See [[cal.1960-12-26.china-leadership-2]]. Names: Mao Zedong, Ye Zilong, Li Yinqiao, Wang Jingxian, Lin Ke, Gao Zhi, Wang Dongxing, Feng Yaosong. Check: the English, 343, has Mao weigh Shandong and Henan at the table; the Chinese, 328, has him name Shandong and write a note the next day sending them to Xinyang. Check: whether the dinner and the letter of Dec. 26 are one occasion.'
-      tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:ye-zilong', 'name:li-yinqiao', 'name:wang-jingxian', 'name:lin-ke', 'name:gao-zhi', 'name:wang-dongxing', 'name:feng-yaosong', 'ok:fields-place']
+      n: '[[w.zhisui-private-life-of-chairman]], 342–43 (Li''s account: Li was at Guangzhou and has it from Wang Dongxing; Mao in Peking that day, 348); [[w.zhisui-mao-zedong-siren-yisheng]], 327–28 (the afternoon of Dec. 26). The words: 下午 ([[w.zhisui-mao-zedong-siren-yisheng]], 327). Made public: 1994. See [[cal.1960-12-26.china-leadership-2]]. Names: Mao Zedong, Ye Zilong, Li Yinqiao, Wang Jingxian, Lin Ke, Gao Zhi, Wang Dongxing, Feng Yaosong. Check: the English, 343, has Mao weigh Shandong and Henan at the table and choose Xinyang; the Chinese, 328, has him name Shandong at the table and write a note the next day sending them to Xinyang instead; the letter sending them to Xinyang is dated Dec. 26.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:ye-zilong', 'name:li-yinqiao', 'name:wang-jingxian', 'name:lin-ke', 'name:gao-zhi', 'name:wang-dongxing', 'name:feng-yaosong']
 - add:
     entry:
       id: cal.1960-12.china-mao-2
@@ -308,9 +350,10 @@ ops:
       when: Dec., after the 26th
       date: 1960-12
       at: after 1960-12-26
+      place: peking
       thread: china-mao
-      c: Wang Dongxing 汪东兴 adds Luo Daorang 罗道让 to those sent down. Luo, acting head of the Central Bureau of Guards during Wang's exile and a hindrance to his return, remarks to Wang that so many of Group One are going down for reform and asks when the rest will have their turn. Wang says he will speak to Mao 毛泽东; Mao sends Luo too.
-      n: '[[w.zhisui-private-life-of-chairman]], 343–44 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 329. Made public: 1994. Names: Wang Dongxing, Luo Daorang, Mao Zedong. Check: the day.'
+      c: Zhongnanhai 中南海. Wang Dongxing 汪东兴 adds Luo Daorang 罗道让 to those sent down. Luo, acting head of the Central Bureau of Guards during Wang's exile and a hindrance to his return, remarks to Wang, meeting him on the way back to the South Building, that so many of Group One are going down for reform and asks when the rest will have their turn. Wang says he will speak to Mao 毛泽东; he goes to Mao at once, and Mao sends Luo too.
+      n: '[[w.zhisui-private-life-of-chairman]], 343–44 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 329 (the meeting on the road from the Zhengshitang 政事堂 office to the South Building 南楼; Wang goes to Group One at once; Mao agrees). Made public: 1994. Names: Wang Dongxing, Luo Daorang, Mao Zedong. Check: the day.'
       tags: ['polity:prc', 'vis:only:prc', 'name:wang-dongxing', 'name:luo-daorang', 'name:mao-zedong']
 - add:
     entry:
@@ -320,9 +363,9 @@ ops:
       at: before 1961-01
       place: peking
       thread: china-mao
-      c: Peking 北京, Zhongnanhai 中南海. With Ye Zilong 叶子龙 and Li Yinqiao 李银桥 sent down, Wang Dongxing 汪东兴 takes charge of Group One. Zhang Xianpeng 张先鹏, a deputy of Li Yinqiao's, becomes deputy chief of Mao's bodyguards; Mao Weizhong 毛维忠 and Tian Chou 田畴 become deputy directors of the Central Bureau of Guards; Wang's confidant Wu Jianhua 武建华 heads its administrative office.
-      n: '[[w.zhisui-private-life-of-chairman]], 344 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 329 (with Mao''s consent Wang takes overall charge; Mao Weizhong and Tian Chou made deputy bureau chiefs, Wu Jianhua office director; no Zhang Xianpeng). Made public: 1994. Names: Ye Zilong, Li Yinqiao, Wang Dongxing, Zhang Xianpeng, Mao Weizhong, Tian Chou. Check: the day.'
-      tags: ['polity:prc', 'vis:only:prc', 'name:ye-zilong', 'name:li-yinqiao', 'name:wang-dongxing', 'name:zhang-xianpeng', 'name:mao-weizhong', 'name:tian-chou']
+      c: Peking 北京, Zhongnanhai 中南海. With Ye Zilong 叶子龙 and Li Yinqiao 李银桥 sent down, Wang Dongxing 汪东兴 takes charge of Group One, with Mao's 毛泽东 consent. Zhang Xianpeng, a deputy of Li Yinqiao's, becomes deputy chief of Mao's bodyguards; Mao Weizhong 毛维忠 and Tian Chou 田畴 become deputy directors of the Central Bureau of Guards; Wang's confidant Wu Jianhua 武建华 heads its office.
+      n: '[[w.zhisui-private-life-of-chairman]], 344 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 329 (with Mao''s consent Wang takes overall charge; Mao Weizhong, head of the administrative department, and Tian Chou, head of the office, made deputy bureau chiefs; Wu Jianhua office director; no Zhang Xianpeng). Made public: 1994. Names: Ye Zilong, Li Yinqiao, Wang Dongxing, Mao Zedong, Zhang Xianpeng, Mao Weizhong, Tian Chou. Check: the day.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:ye-zilong', 'name:li-yinqiao', 'name:wang-dongxing', 'name:mao-zedong', 'name:zhang-xianpeng', 'name:mao-weizhong', 'name:tian-chou']
 - add:
     entry:
       id: cal.1961.china-mao-2
@@ -341,9 +384,9 @@ ops:
       at: before 1961-01
       place: peking
       thread: china-leadership
-      c: Peking 北京. Wang Dongxing 汪东兴, using the campaign against Peng Dehuai 彭德怀, replaces the Central Bureau of Guards' cadres, most appointed while Peng was defense minister, with loyalists, and keeps Zhang Yaoci 张耀祠 and Yang Dezhong 杨德中 as commander and political commissar of the Central Garrison Corps 中央警卫团, over two thousand men.
-      n: '[[w.zhisui-private-life-of-chairman]], 344 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 330 (Zhang Yaoci promoted standing deputy director of the Guards Bureau; cadres of the Guards transferred into the Bureau). Made public: 1994. Names: Wang Dongxing, Peng Dehuai, Zhang Yaoci, Yang Dezhong. Check: the day.'
-      tags: ['polity:prc', 'vis:only:prc', 'name:wang-dongxing', 'name:peng-dehuai', 'name:zhang-yaoci', 'name:yang-dezhong']
+      c: Peking 北京. Wang Dongxing 汪东兴, using the campaign against Peng Dehuai 彭德怀, replaces the cadres of the Central Bureau of Guards and the Central Garrison Corps 中央警卫团 (over two thousand men), most appointed while Peng was defense minister, with loyalists; nearly all the company that guards Mao 毛泽东 is changed. Zhang Yaoci 张耀祠 and Yang Dezhong 杨德中 stay as the Corps' commander and political commissar.
+      n: '[[w.zhisui-private-life-of-chairman]], 344 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 330 (the first company 一中队, Mao''s armed guard, almost wholly changed). Made public: 1994. Names: Wang Dongxing, Peng Dehuai, Mao Zedong, Zhang Yaoci, Yang Dezhong. Check: the day. Check: the Chinese, 330, has Zhang Yaoci, the Corps'' commander, raised to standing deputy director of the Guards Bureau; the English, 344, keeps him commander.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:wang-dongxing', 'name:peng-dehuai', 'name:mao-zedong', 'name:zhang-yaoci', 'name:yang-dezhong']
 - add:
     entry:
       id: cal.1961.china-mao-3
@@ -352,8 +395,8 @@ ops:
       at: before 1961-01
       place: changsha
       thread: china-mao
-      c: Changsha 长沙. Mao 毛泽东 stops for several days and meets Liu Shaoqi 刘少奇 and Zhou Enlai 周恩来 on his train. Zhang Pinghua 张平化, Hunan's new first secretary, and the provincial public security chief are responsible for the three leaders' safety.
-      n: '[[w.zhisui-private-life-of-chairman]], 344 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 330 (a stop of one day at Heishipu 黑石铺; Mao has Liu and Zhou come to Hunan; the meeting on the train; he leaves the next day). Made public: 1994. Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhang Pinghua. Check: the day; the calendar has Mao on a branch-line train at Changsha on Feb. 11 and 12, with no meeting with Liu or Zhou recorded.'
+      c: Changsha 长沙. Mao 毛泽东, having asked Liu Shaoqi 刘少奇 and Zhou Enlai 周恩来 to come to Hunan, meets them on his train and does not leave it. Zhang Pinghua 张平化, Hunan's new first secretary, and the provincial public security chief, Li Xiang 李祥, are responsible for the three leaders' safety.
+      n: '[[w.zhisui-private-life-of-chairman]], 344 (Li''s account: a stop of several days); [[w.zhisui-mao-zedong-siren-yisheng]], 330 (a stop of one day at Heishipu 黑石铺; Mao has Liu and Zhou come to Hunan; the meeting on the train; he does not get off and leaves the next day; Li Xiang the security chief). Made public: 1994. Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhang Pinghua. Check: the day; the English, 344, has a stop of several days, the Chinese, 330, one day. Check: the calendar has Mao on a train at Changsha on Feb. 11 and 12, 1961, hearing Zhang Pinghua and Hu Qiaomu, with no meeting with Liu or Zhou, and has Liu Shaoqi and Zhou Enlai at Peking on Feb. 10 and 12.'
       tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:liu-shaoqi', 'name:zhou-enlai', 'name:zhang-pinghua']
 - add:
     entry:
@@ -363,8 +406,8 @@ ops:
       at: before 1961-01
       place: changsha
       thread: china-mao
-      c: 'Changsha 长沙. As Mao''s 毛泽东 party leaves, Wang Dongxing 汪东兴 is given the Hunan bill for the stay and finds two thousand chickens on it. Zhang Pinghua 张平化 thinks it a mistake. It is not: the provincial public security chief had ordered them to feed fifteen thousand militiamen guarding the train in the cold. Wang approves the bill, furious.'
-      n: '[[w.zhisui-private-life-of-chairman]], 344–45 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 330 (the security chief Li Xiang 李祥; militia along the railway, the airport and three counties; Wang says it is not to be charged to Mao). Made public: 1994. Names: Mao Zedong, Wang Dongxing, Zhang Pinghua. Check: the day.'
+      c: 'Changsha 长沙. As Mao''s 毛泽东 party leaves, Wang Dongxing 汪东兴 finds two thousand chickens on the Hunan bill for the stay. Zhang Pinghua 张平化 takes it for a mistake. It is not: the provincial public security chief, Li Xiang 李祥, had them ordered to feed fifteen thousand militiamen guarding the railway, the airfield and three counties in the cold. Wang approves the bill, furious.'
+      n: '[[w.zhisui-private-life-of-chairman]], 344–45 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 330 (the provincial reception office''s bill; Zhang will look into it and later says perhaps twenty-odd; Li Xiang names the militia of the railway, the airfield and three counties). Made public: 1994. Names: Mao Zedong, Wang Dongxing, Zhang Pinghua. Check: the day. Check: the English, 345, has Wang approve the bill; the Chinese, 330, has him say it is not to be charged to Mao, and Li Xiang answer that it cannot be settled otherwise.'
       tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:wang-dongxing', 'name:zhang-pinghua']
 - add:
     entry:
@@ -372,7 +415,7 @@ ops:
       when: '1961'
       date: '1961'
       thread: china-mao
-      c: 'Wang Dongxing 汪东兴 holds Mao''s 毛泽东 dances twice a week, Wednesday as well as Saturday, and adds bands and cultural work troupes: the air force, the Peking Military Region, the General Political Department, the Second Artillery Corps and the Railway Construction Corps supply them.'
+      c: 'Wang Dongxing 汪东兴, with Mao''s 毛泽东 consent, holds Mao''s dances twice a week, Wednesday as well as Saturday, and adds bands and cultural work troupes: the air force, the Peking Military Region, the General Political Department, the Second Artillery Corps and the Railway Construction Corps supply them.'
       n: '[[w.zhisui-private-life-of-chairman]], 345 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 331 (with Mao''s consent, because he is old and needs exercise; three troupes named). Made public: 1994. Names: Wang Dongxing, Mao Zedong. Check: the day.'
       tags: ['polity:prc', 'vis:only:prc', 'name:wang-dongxing', 'name:mao-zedong', 'ok:fields-place']
 - add:
@@ -382,8 +425,12 @@ ops:
       date: '1961'
       place: peking
       thread: china-mao
-      c: Peking 北京, the Great Hall of the People 人民大会堂. Room 118, the former Beijing Room, is set aside for Mao 毛泽东. Some of the young women attendants there and in other rooms of the Hall also become his companions.
-      n: '[[w.zhisui-private-life-of-chairman]], 345–46 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 331. Made public: 1994. Names: Mao Zedong. Check: the day.'
+      c: Peking 北京, the Great Hall of the People 人民大会堂. Room 118, the former Beijing Room, is set aside for Mao 毛泽东. Some of the young women attendants there and in other rooms of the Hall also become his companions; he no longer needs go-betweens and makes the arrangements himself.
+      n: '[[w.zhisui-private-life-of-chairman]], 345–46 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 331 (no go-between needed any more). Made public: 1994. Names: Mao Zedong. Check: the day.'
+      gloss:
+        title: Commentary
+        text:
+          - 'Li Zhisui (1994): Mao''s sexual appetite was growing with age, and he barely felt the absence of Ye Zilong and Li Yinqiao ([[w.zhisui-private-life-of-chairman]], 346).'
       tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong']
 - add:
     entry:
@@ -403,7 +450,7 @@ ops:
       date: 1960-12
       at: before 1960-12-11
       thread: china-mao
-      c: Mao 毛泽东, told Jiang Qing 江青 wants Li Zhisui 李志绥 with her at Guangzhou 广州, says sarcastically, "Let the two of them stick together," tells Li to go and sends him in a special air force plane.
+      c: Mao 毛泽东, told Jiang Qing 江青 wants Li Zhisui 李志绥 with her at Guangzhou 广州, says, "Let the two of them stick together," and orders Li to go.
       n: '[[w.zhisui-private-life-of-chairman]], 347 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 332 (Mao: let them go; mid-December). Made public: 1994. Names: Mao Zedong, Jiang Qing, Li Zhisui. Check: the day; the English, 346–47, has Li go in late December.'
       tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:jiang-qing', 'name:li-zhisui', 'ok:fields-place']
 - add:
@@ -414,9 +461,31 @@ ops:
       at: before 1960-12-21
       place: canton
       thread: china-mao
-      c: 'Guangzhou 广州, the Islet guesthouse 小岛招待所. Li Zhisui 李志绥 arrives. Jiang Qing''s 江青 nurses and guards complain at once that she is not sick: Tao Zhu 陶铸 holds frequent dancing parties and she dances at them. She insists she is ill. Li says he will examine her and go back to Peking at once; she complains of him to a nurse.'
-      n: '[[w.zhisui-private-life-of-chairman]], 347–48 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 332. Made public: 1994. Names: Li Zhisui, Jiang Qing, Tao Zhu. Check: the day.'
-      tags: ['polity:prc', 'vis:only:prc', 'name:li-zhisui', 'name:jiang-qing', 'name:tao-zhu']
+      c: 'Guangzhou 广州, the Islet guesthouse 小岛招待所. Li Zhisui 李志绥 arrives, in a special air force plane Mao 毛泽东 has sent. Jiang Qing''s 江青 staff, among them Sun Yong 孙勇 of the Guards Department, a guard and two nurses, complain to him at once: she is not sick, and her fear of light, wind and noise is put on.'
+      n: '[[w.zhisui-private-life-of-chairman]], 347–48 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 332 (the plane; Sun Yong, a section chief of the Guards Department, a guard and two nurses with her). Made public: 1994. Names: Li Zhisui, Mao Zedong, Jiang Qing. Check: the day.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:li-zhisui', 'name:mao-zedong', 'name:jiang-qing']
+- add:
+    entry:
+      id: cal.1960-12.china-mao-8
+      when: Dec., late
+      date: 1960-12
+      at: before 1960-12-21
+      place: canton
+      thread: china-mao
+      c: Guangzhou 广州. Li Zhisui 李志绥 sees Jiang Qing 江青. She insists she is ill and complains of her nurses and attendants. He says he will examine her and go back to Peking at once; she says nothing.
+      n: '[[w.zhisui-private-life-of-chairman]], 348 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 333. Made public: 1994. Names: Li Zhisui, Jiang Qing. Check: the day.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:li-zhisui', 'name:jiang-qing']
+- add:
+    entry:
+      id: cal.1960-12.china-mao-9
+      when: Dec., late
+      date: 1960-12
+      at: before 1960-12-21
+      place: canton
+      thread: china-mao
+      c: Guangzhou 广州. Before Jiang Qing 江青 rises, one of her nurses tells Li Zhisui 李志绥 that she was angry all the evening before, took it out on them, and called him a doctor come to do a slipshod job. Li stops speaking of the examination or of going back.
+      n: '[[w.zhisui-private-life-of-chairman]], 348 (Li''s account: she complained "later" to a nurse); [[w.zhisui-mao-zedong-siren-yisheng]], 333 (the next day, before she rose). Made public: 1994. Names: Jiang Qing, Li Zhisui. Check: the day.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:jiang-qing', 'name:li-zhisui', 'ok:fields-time']
 - add:
     entry:
       id: cal.1960-12.china-mao-7
@@ -425,7 +494,7 @@ ops:
       at: before 1960-12-21
       place: canton
       thread: china-mao
-      c: Guangzhou 广州. Tao Zhu 陶铸, first secretary of Guangdong, holds frequent dancing parties; the province's top leaders attend, and everyone down to Jiang Qing's 江青 bodyguards and attendants dances with her at least once. She dances three or four hours and then watches films.
+      c: Guangzhou 广州. Tao Zhu 陶铸, Guangdong party secretary, holds frequent dancing parties; the province's top leaders attend, and everyone down to Jiang Qing's 江青 bodyguards and attendants dances with her at least once. She dances three or four hours and then watches films.
       n: '[[w.zhisui-private-life-of-chairman]], 348 (Li''s account, from her nurses and attendants); [[w.zhisui-mao-zedong-siren-yisheng]], 332. Made public: 1994. Names: Tao Zhu, Jiang Qing. Check: the days; Li gives Dec. 1960 and after.'
       tags: ['polity:prc', 'vis:only:prc', 'name:tao-zhu', 'name:jiang-qing']
 - add:
@@ -435,8 +504,8 @@ ops:
       date: '1960-12-26'
       place: canton
       thread: china-mao
-      c: Guangzhou 广州. Tao Zhu 陶铸, first secretary of Guangdong, gives a banquet for Mao's 毛泽东 birthday, the day Mao sends Ye Zilong and Li Yinqiao down at Peking. Jiang Qing 江青 and Li Zhisui 李志绥 attend. In the Chinese edition Tao's wife Zeng Zhi 曾志 invites Jiang and the others.
-      n: '[[w.zhisui-private-life-of-chairman]], 348 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 333. Made public: 1994. Names: Tao Zhu, Mao Zedong, Jiang Qing, Li Zhisui.'
+      c: Guangzhou 广州. Tao Zhu 陶铸, Guangdong party secretary, and his wife Zeng Zhi 曾志 give a dinner for Mao's 毛泽东 birthday; Jiang Qing 江青 and Li Zhisui 李志绥 attend. It is the day Mao, at Peking, sends Ye Zilong 叶子龙 and Li Yinqiao 李银桥 down.
+      n: '[[w.zhisui-private-life-of-chairman]], 348 (Li''s account: a banquet hosted by Tao Zhu); [[w.zhisui-mao-zedong-siren-yisheng]], 333 (Tao Zhu and his wife Zeng Zhi invite Jiang Qing and the rest). Made public: 1994. See [[cal.1960-12-26.china-mao]]. Names: Tao Zhu, Mao Zedong, Jiang Qing, Li Zhisui, Ye Zilong, Li Yinqiao.'
       tags: ['polity:prc', 'vis:only:prc', 'name:tao-zhu', 'name:mao-zedong', 'name:jiang-qing', 'name:li-zhisui', 'name:ye-zilong', 'name:li-yinqiao']
 - add:
     entry:
@@ -446,7 +515,7 @@ ops:
       place: canton
       thread: china-mao
       c: Guangzhou 广州. Jiang Qing 江青 complains to Li Zhisui 李志绥 that her party grade is nine while Ye Zilong 叶子龙 and Wang Dongxing 汪东兴 are seven, and accuses Yang Shangkun 杨尚昆 of making her a nine. Mao 毛泽东 had agreed to her grade.
-      n: '[[w.zhisui-private-life-of-chairman]], 349 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 333–34 (she calls Ye and Wang "two big coarse men"). Made public: 1994. Names: Jiang Qing, Li Zhisui, Ye Zilong, Wang Dongxing, Yang Shangkun, Mao Zedong. Check: the day; Li places it between his arrival and Jan. 10, 1961.'
+      n: '[[w.zhisui-private-life-of-chairman]], 349 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 333–34 (she calls Ye and Wang "two big coarse men"; Yang Shangkun "too unfair"). Made public: 1994. Names: Jiang Qing, Li Zhisui, Ye Zilong, Wang Dongxing, Yang Shangkun, Mao Zedong. Check: the day; Li places it between his arrival and Jan. 10, 1961.'
       tags: ['polity:prc', 'vis:only:prc', 'name:jiang-qing', 'name:li-zhisui', 'name:ye-zilong', 'name:wang-dongxing', 'name:yang-shangkun', 'name:mao-zedong']
 - add:
     entry:
@@ -484,8 +553,8 @@ ops:
       at: after 1961-01-12
       place: peking
       thread: china-famine
-      c: Peking 北京. Li Zhisui 李志绥, back from Guangzhou, finds almost no one in the streets and those who are out thin and listless; people stay home to save energy.
-      n: '[[w.zhisui-private-life-of-chairman]], 351 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 336. Made public: 1994. Names: Li Zhisui. Check: the day.'
+      c: Peking 北京. Li Zhisui 李志绥, back from Guangzhou, finds almost no one in the streets and those who are out thin and listless; people stay home to save energy. His family are thinner, his wife's edema worse.
+      n: '[[w.zhisui-private-life-of-chairman]], 351 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 336 (the city desolate; the family thinner, his wife''s feet more swollen). Made public: 1994. Names: Li Zhisui. Check: the day.'
       tags: ['polity:prc', 'vis:only:prc', 'name:li-zhisui']
 - add:
     entry:
@@ -495,8 +564,12 @@ ops:
       at: after 1961-01-12
       place: peking
       thread: china-mao
-      c: Mao 毛泽东 is depressed and spends more time in bed. Li Zhisui 李志绥, back at Peking, waits to see him, knowing the Ninth Plenum is to open.
-      n: '[[w.zhisui-private-life-of-chairman]], 351 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 336. Made public: 1994. Names: Mao Zedong, Li Zhisui. Check: the day.'
+      c: Peking 北京. Mao 毛泽东 is depressed and spends more time in bed. Li Zhisui 李志绥, back at Peking, puts off seeing him for some days, the Ninth Plenum being set to open on the 14th.
+      n: '[[w.zhisui-private-life-of-chairman]], 351 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 336 (Li decides to see Mao in a few days; the plenum set for Jan. 14). Made public: 1994. Names: Mao Zedong, Li Zhisui. Check: the day.'
+      gloss:
+        title: Commentary
+        text:
+          - 'Li Zhisui (1994): Mao launched the Great Leap Forward to bring good to China, but had no modern education; the twentieth century was marching forward and Mao was stuck in the nineteenth ([[w.zhisui-private-life-of-chairman]], 351).'
       tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:li-zhisui']
 - add:
     entry:
@@ -506,19 +579,20 @@ ops:
       at: after 1961-01-12
       place: canton
       thread: china-mao
-      c: 'Jiang Qing 江青 again says she is unwell; the Central Bureau of Health sends three physicians to Guangzhou 广州: Ji Suhua 计苏华, president of Peking Hospital; Xue Bangqi 薛邦祺, president of Shanghai''s East China Hospital; Su Zonghua 粟宗华, president of the Shanghai Psychiatric Hospital, psychiatrist and neurologist. They lodge in the Public Security Department building outside the Islet 小岛, and wait.'
-      n: '[[w.zhisui-private-life-of-chairman]], 352 (Li''s account: they wait six weeks, until Mao''s arrival in late February); [[w.zhisui-mao-zedong-siren-yisheng]], 337 (sent after Li''s return in January; a little over a month). Made public: 1994. Names: Jiang Qing, Ji Suhua. Check: the day.'
-      tags: ['polity:prc', 'vis:only:prc', 'name:jiang-qing', 'name:ji-suhua']
+      c: 'Jiang Qing 江青 again says she is unwell; the Central Bureau of Health sends three physicians to Guangzhou 广州: Ji Suhua 计苏华, president of Peking Hospital; Xue Bangqi 薛邦祺, president of Shanghai''s East China Hospital; Su Zonghua 粟宗华, president of the Shanghai Psychiatric Hospital, psychiatrist and neurologist. The Bureau, Li Zhisui 李志绥 present and agreeing, tells them to take good care of her and treat her health seriously. They lodge in the Public Security Department building outside the Islet 小岛, and wait.'
+      n: '[[w.zhisui-private-life-of-chairman]], 352 (Li''s account: they wait six weeks, until Mao''s arrival in late February); [[w.zhisui-private-life-of-chairman]], 353 (Li present and agreeing when the Bureau so instructs them); [[w.zhisui-mao-zedong-siren-yisheng]], 337 (sent after Li''s return in January; a little over a month); [[w.zhisui-mao-zedong-siren-yisheng]], 338 (Li present when the Bureau sends them). Made public: 1994. Names: Jiang Qing, Ji Suhua, Li Zhisui. Check: the day.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:jiang-qing', 'name:ji-suhua', 'name:li-zhisui']
 - add:
     entry:
       id: cal.1961-02.china-mao
-      when: Feb., after the 20th
+      when: Feb., late
       date: 1961-02
-      at: after 1961-02-20
+      at: before 1961-02-19
       place: canton
       thread: china-mao
-      c: Guangzhou 广州. Li Zhisui 李志绥, who had agreed when the Central Bureau of Health told the three physicians to treat Jiang Qing's 江青 health seriously, now tells them it is pointless to meet her every whim and urges them to report frankly that her health is good. They rewrite the report.
-      n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 338. Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Names: Li Zhisui, Jiang Qing. Check: the day.'
+      follows: [cal.1961-02.china-leadership-33]
+      c: Guangzhou 广州. Li Zhisui 李志绥 quarrels with the three physicians over their report on Jiang Qing 江青. It is pointless to meet her every whim, he tells them; they should report frankly that her health is good. They rewrite the report.
+      n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 338 (Li quarrels with them at last, after Wang Dongxing rejects the draft; they rewrite the report). Made public: 1994. The order: after [[cal.1961-02.china-leadership-33]], [[w.zhisui-mao-zedong-siren-yisheng]], 338 (Wang rejects the draft; "终于", at last, Li quarrels with the doctors; the rewritten report then goes to Jiang Qing). See [[cal.1961-02.china-leadership-22]]. Names: Li Zhisui, Jiang Qing. Check: the day.'
       tags: ['polity:prc', 'vis:only:prc', 'name:li-zhisui', 'name:jiang-qing']
 - add:
     entry:
@@ -527,38 +601,38 @@ ops:
       date: '1961-02-15'
       place: peking
       thread: china-famine
-      c: Peking 北京. The lunar New Year. Li Zhisui's 李志绥 family has only a thin porridge of rice and vegetables, where in other years they would eat meat, fish and dumplings.
-      n: '[[w.zhisui-private-life-of-chairman]], 351 (Li''s account: "a couple of weeks" after Jan. 12); [[w.zhisui-mao-zedong-siren-yisheng]], 336. Made public: 1994. Names: Li Zhisui. Check: the day: Li''s "couple of weeks" against the lunar New Year of Feb. 15, 1961.'
+      c: Peking 北京. The lunar New Year. Li Zhisui's 李志绥 family has only a thin porridge of rice and cabbage, where in other years they would eat meat, fish and dumplings.
+      n: '[[w.zhisui-private-life-of-chairman]], 351 (Li''s account: "a couple of weeks" after Jan. 12); [[w.zhisui-mao-zedong-siren-yisheng]], 336 (the Spring Festival of 1961; his wife makes a porridge of rice and cabbage). Made public: 1994. Names: Li Zhisui. Check: the day: the English, 351, "a couple of weeks" after Jan. 12; the Chinese, 336, the Spring Festival of 1961, which fell on Feb. 15.'
       tags: ['polity:prc', 'vis:only:prc', 'name:li-zhisui', 'ok:fields-time']
 - add:
     entry:
       id: cal.1960.china-mao-10
-      when: 1960, by summer
+      when: 1960, summer
       date: '1960'
-      at: before 1960-07
+      at: before 1960-06-21
       place: peking
       thread: china-mao
-      c: Mao 毛泽东, depressed by the reports of famine, takes to his bed again. Li Zhisui 李志绥 tells him edema and hepatitis are everywhere; Mao says the physicians look for disease to scare people, that if no one were sick they would be out of work, and that he does not believe him. He hands Li a copy of Internal Reference 《内部参考》 with an article urging more protein and carbohydrates.
-      n: '[[w.zhisui-private-life-of-chairman]], 339–40 (Li''s account: "by the summer of 1960"); [[w.zhisui-mao-zedong-siren-yisheng]], 325 (from summer Mao again lies abed after waking; Li''s report; the Internal Reference article). Made public: 1994. Names: Mao Zedong, Li Zhisui. Check: the day.'
-      tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:li-zhisui', 'ok:fields-place']
+      c: Mao 毛泽东, depressed by the reports of famine, takes again to his bed, staying in it after he wakes.
+      n: '[[w.zhisui-private-life-of-chairman]], 339 (Li''s account: "by the summer of 1960"); [[w.zhisui-mao-zedong-siren-yisheng]], 325 (from the summer, his old habit of 1956 again). Made public: 1994. Names: Mao Zedong. Check: the day.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'ok:fields-place']
 - add:
     entry:
-      id: cal.1960.china-famine-4
-      when: '1960'
+      id: cal.1960.china-mao-13
+      when: 1960, summer
       date: '1960'
-      thread: china-famine
-      also: [china-mao]
-      c: Liu Shaoqi 刘少奇 and Zhou Enlai 周恩来, afraid Mao's 毛泽东 refusal of meat will harm his health, ask Li Zhisui 李志绥 to change his mind.
-      n: '[[w.zhisui-private-life-of-chairman]], 340 (Li''s account). Made public: 1994. Names: Liu Shaoqi, Zhou Enlai, Mao Zedong, Li Zhisui. See [[cal.1960-10.china-leadership-11]]. Check: the day; Li gives no month.'
-      tags: ['polity:prc', 'vis:only:prc', 'name:liu-shaoqi', 'name:zhou-enlai', 'name:mao-zedong', 'name:li-zhisui']
+      at: before 1960-06-21
+      thread: china-mao
+      c: Li Zhisui 李志绥 tells Mao 毛泽东 edema and hepatitis are everywhere. Mao says the physicians look for disease to scare people, that if no one were sick they would be out of work, and that he does not believe him. He hands Li a copy of *Internal Reference* 《内部参考》 with an article urging more protein and carbohydrates.
+      n: '[[w.zhisui-private-life-of-chairman]], 339–40 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 325 (once, after the summer began; the *Internal Reference* item on the spread of edema and hepatitis). Made public: 1994. See [[cal.1960.china-mao-10]]. Names: Li Zhisui, Mao Zedong. Check: the day.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:li-zhisui', 'name:mao-zedong']
 - add:
     entry:
       id: cal.1966.china-mao-2
       when: '1966'
       date: '1966'
       thread: china-mao
-      c: Ji Suhua 计苏华, who examined Jiang Qing 江青 at Guangzhou in 1961, is imprisoned in the Cultural Revolution and so badly beaten that he loses his mind. In the Chinese edition he is held in a small wooden hut inside a hospital.
-      n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account: "imprisoned for years"; released at the Cultural Revolution''s end, he never recovers and dies soon after); [[w.zhisui-mao-zedong-siren-yisheng]], 339. Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Names: Jiang Qing, Ji Suhua. Check: the year and place; Li gives "the Cultural Revolution" only.'
+      c: Ji Suhua 计苏华, who examined Jiang Qing 江青 at Guangzhou in 1961, is held for years in the Cultural Revolution, in a small wooden hut inside his hospital, and so badly beaten that he loses his mind.
+      n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account: "imprisoned for years"; released at the Cultural Revolution''s end, he never recovers and dies soon after); [[w.zhisui-mao-zedong-siren-yisheng]], 339 (beaten and shut in a small wooden hut in the hospital; he dies of presenile dementia). Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Names: Jiang Qing, Ji Suhua. Check: the year and place; Li gives "the Cultural Revolution" only.'
       tags: ['polity:prc', 'vis:only:prc', 'name:jiang-qing', 'name:ji-suhua', 'ok:fields-place']
 - add:
     entry:
@@ -566,8 +640,8 @@ ops:
       when: '1966'
       date: '1966'
       thread: china-mao
-      c: Xue Bangqi 薛邦祺, who examined Jiang Qing 江青 at Guangzhou in 1961, is criticized in many struggle sessions in the Cultural Revolution. He dies of a heart attack at its end.
-      n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 339 (criticized and struggled against; the heart disease soon after the Cultural Revolution''s end). Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Names: Jiang Qing. Check: the year and place; Li gives "the Cultural Revolution" only.'
+      c: Xue Bangqi 薛邦祺, who examined Jiang Qing 江青 at Guangzhou in 1961, is criticized in many struggle sessions in the Cultural Revolution.
+      n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account; he dies of a heart attack at the Cultural Revolution''s end); [[w.zhisui-mao-zedong-siren-yisheng]], 339 (criticized and struggled against; dead of heart disease soon after the Cultural Revolution''s end). Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Names: Jiang Qing. Check: the year and place; Li gives "the Cultural Revolution" only.'
       tags: ['polity:prc', 'vis:only:prc', 'name:jiang-qing', 'ok:fields-place']
 - add:
     entry:
@@ -585,32 +659,50 @@ ops:
       date: '1966'
       thread: china-mao
       also: [china-leadership]
-      c: Cultural Revolution. Mao 毛泽东, needing paramilitary units to go into key factories and universities as his personal representatives, turns to Wang Dongxing 汪东兴. Wang's power grows with it.
-      n: '[[w.zhisui-private-life-of-chairman]], 345 (Li''s account: "some six years later", from the winter of 1960–61). Made public: 1994. Names: Mao Zedong, Wang Dongxing. Check: the year and the units; Li names neither.'
-      tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:wang-dongxing']
+      c: Cultural Revolution. Mao 毛泽东 sends Unit 8341 八三四一部队, the code of the Central Garrison Corps, into key factories and universities as his representatives, under military control. Wang Dongxing 汪东兴 runs it.
+      n: '[[w.zhisui-private-life-of-chairman]], 345 (Li''s account: "some six years later", from the winter of 1960–61; paramilitary units as Mao''s personal representatives); [[w.zhisui-mao-zedong-siren-yisheng]], 331 (six years later; the unit''s number; military control of the main factories and universities, all run by Wang). Made public: 1994. Names: Mao Zedong, Wang Dongxing. Check: the year; Li gives "some six years later" and the opening of the Cultural Revolution.'
+      tags: ['polity:prc', 'vis:only:prc', 'name:mao-zedong', 'name:wang-dongxing', 'ok:fields-place']
 - add-words: {id: cal.1960-01-07.china-leadership, after: 'Mess halls, urban communes.', words: Small enterprises at the county and commune level; irrigation works enlarged; large pig farms., item: '[[w.zhisui-private-life-of-chairman]], 332 (Li''s account: steel to 18 million tons; Mao on his train at night, the participants and his entourage at the Jinjiang Hotel 锦江饭店)'}
-- check: {id: cal.1960-01-07.china-leadership, text: 'Check: Li Zhisui, 332, has steel at 18 million tons, the calendar 18.4; he has the meeting scheduled for Jan. 7 and puts Mao''s lodging on his train, at night.'}
+- cite: {id: cal.1960-01-07.china-leadership, item: '[[w.zhisui-mao-zedong-siren-yisheng]], 320 (Li''s account: enterprises in each county and commune, water works and pig farms on a large scale; steel 18.4 million tons)', 'on': Small enterprises at the county and commune level; irrigation works enlarged; large pig farms.}
 - cite: {id: cal.1960-01-24.china-mao, item: '[[w.zhisui-private-life-of-chairman]], 334 (Li''s account: "we left Shanghai for Guangzhou"; no day)', 'on': Mao 毛泽东 leaves by special train for Guangzhou 广州;}
 - check: {id: cal.1960-01-24.china-mao, text: 'Check: Li Zhisui, 334, has the party leave Shanghai for Guangzhou, with no day; the calendar has Mao leave Hangzhou by special train on Jan. 24.'}
-- cite: {id: cal.1960-10.china-leadership-11, item: '[[w.zhisui-private-life-of-chairman]], 340 (Li''s account: "Everyone is starving. I can''t eat meat"; Liu Shaoqi and Zhou Enlai ask Li to change his mind)', 'on': 'Mao 毛泽东 stops eating meat, to share the country''s want and save the meat for sale abroad.'}
-- check: {id: cal.1960-10.china-leadership-11, text: 'Check: Li Zhisui, 340, puts the stop in the famine, with no month; see the October of the biography.'}
-- cite: {id: cal.1961-02-12.china-leadership-4, item: '[[w.zhisui-private-life-of-chairman]], 344 (Li''s account: Mao stops several days at Changsha and meets Liu Shaoqi and Zhou Enlai on his train)', 'on': 'Changsha 长沙, on the train.'}
-- check: {id: cal.1961-02-12.china-leadership-4, text: 'Check: Li Zhisui, 344, has Mao some days at Changsha, meeting Liu Shaoqi and Zhou Enlai on his train; the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 330) has a stop of one day, at Heishipu 黑石铺. The calendar has no meeting with Liu or Zhou there on Feb. 11–12.'}
+- cite: {id: cal.1960-10.china-leadership-11, item: '[[w.zhisui-private-life-of-chairman]], 340 (Li''s account: the stop, Mao saying, "Everyone is starving. I can''t eat meat"; no month, and no word of sale abroad)', 'on': 'Mao 毛泽东 stops eating meat, to share the country''s want and save the meat for sale abroad.'}
+- cite: {id: cal.1960-10.china-leadership-11, item: '[[w.zhisui-mao-zedong-siren-yisheng]], 326 (Mao: all are going hungry, he can eat no more meat; no month)', 'on': 'Mao 毛泽东 stops eating meat, to share the country''s want and save the meat for sale abroad.'}
+- check: {id: cal.1961-02-12.china-leadership-4, text: 'Check: Li Zhisui, 344, has Mao stop some days at Changsha early in 1961 and meet Liu Shaoqi and Zhou Enlai on his train; the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 330) has a stop of one day, at Heishipu 黑石铺, Mao leaving the next day ([[cal.1961.china-mao-3]]). Whether that stop is this one; the calendar has Liu and Zhou at Peking on Feb. 10 and 12.'}
 - cite: {id: cal.1961-01-14.china-leadership, item: '[[w.zhisui-private-life-of-chairman]], 351–52 (Li''s account: the plenum to begin two days after his return of Jan. 12; it makes the restoring of farm output the party''s most vital task)', 'on': Agriculture first;}
-- cite: {id: cal.1961-02.china-leadership-27, item: '[[w.zhisui-mao-zedong-siren-yisheng]], 338–39 (the report: recovery after radiotherapy for cancer, signs of neurasthenia, her accustomed cultural activities to go on; Wang Dongxing, reading it, will not agree to films, dancing and music; Jiang Qing has it back to the doctors the same day, "have them go back"; Tao Zhu gives them a meal)'}
-- check: {id: cal.1961-02.china-leadership-27, text: 'Check: one entry holds four acts: the report written, Wang Dongxing''s opposition, Jiang Qing''s return of it and dismissal of the doctors, and Tao Zhu''s banquet; the day of each (Li Zhisui, 353, gives none; the Chinese edition, 338, has the return the same day it was handed in).'}
+- cite: {id: cal.1961-02.china-leadership-33, item: '[[w.zhisui-mao-zedong-siren-yisheng]], 338 (the doctors rework their earlier report: recovery after radiotherapy for the cancer, signs of neurasthenia, her usual recreation to go on; Wang Dongxing, shown it, will not agree to films, dancing and music)'}
+- add-words: {id: cal.1961-02.china-leadership-33, after: end, words: 'He has read their draft, an earlier report reworded.', item: '[[w.zhisui-mao-zedong-siren-yisheng]], 338 (the draft shown to Wang Dongxing)'}
+- cite: {id: cal.1961-02.china-leadership-27, item: '[[w.zhisui-mao-zedong-siren-yisheng]], 338 (the rewritten report handed to her and returned the same day; her words, "叫他们回去," send them back)'}
+- check: {id: cal.1961-02.china-leadership-27, text: 'Check: the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 338) gives the terms of the line (recovery after radiotherapy, neurasthenia, films, dancing and music) to the draft Wang Dongxing rejected, before the doctors rewrote it at Li''s urging; the English, 353, to the report Jiang Qing read.'}
+- cite: {id: cal.1961-02.china-leadership-34, item: '[[w.zhisui-mao-zedong-siren-yisheng]], 339 (Tao Zhu, Guangdong party secretary, gives the three a meal to thank them for coming to Guangzhou)'}
+- follows:
+    id: cal.1961-02.china-leadership-27
+    remove: [cal.1961-02.china-leadership-33]
+    why: 'Li''s urging of the doctors and their rewrite come between Wang Dongxing''s opposition and Jiang Qing''s reading ([[w.zhisui-private-life-of-chairman]], 353; [[w.zhisui-mao-zedong-siren-yisheng]], 338): cal.1961-02.china-mao stands between them.'
+- follows:
+    id: cal.1961-02.china-leadership-27
+    add: [cal.1961-02.china-mao]
+    basis: '[[w.zhisui-mao-zedong-siren-yisheng]], 338 (the rewritten report is handed to her and returned the same day)'
+- follows:
+    id: cal.1960-12-26.china-leadership-2
+    add: [cal.1960-12-26.china-mao]
+    basis: '[[w.zhisui-private-life-of-chairman]], 343 (at the dinner Mao weighs Shandong and Henan; the letter sends them "not to Shandong" but to Xinyang)'
 - follows:
     id: cal.1960-01.china-shanghai-1960-3
     add: [cal.1960-01.china-shanghai-1960-2]
     basis: the printed order alone ([[w.zhisui-private-life-of-chairman]], 333)
 - follows:
+    id: cal.1960.china-mao
+    add: [cal.1960.china-mao-14]
+    basis: '[[w.zhisui-mao-zedong-siren-yisheng]], 320 (Mao at last cannot ignore it and moves the money)'
+- follows:
     id: cal.1960.china-mao-2
     add: [cal.1960.china-mao]
-    basis: the printed order alone ([[w.zhisui-private-life-of-chairman]], 333)
+    basis: '[[w.zhisui-private-life-of-chairman]], 333 (Ye''s complaint answers the transfer)'
 - follows:
     id: cal.1960-01.china-leadership-22
     add: [cal.1960-01.china-shanghai-1960-4]
-    basis: the printed order alone ([[w.zhisui-private-life-of-chairman]], 334)
+    basis: '[[w.zhisui-mao-zedong-siren-yisheng]], 322 (Ke, there at the time, is alarmed and speaks to Peng Zhen)'
 - follows:
     id: cal.1960-01.china-mao-4
     add: [cal.1960-01.china-mao-3]
@@ -618,11 +710,15 @@ ops:
 - follows:
     id: cal.1960-02.china-mao-2
     add: [cal.1960-02.china-mao]
-    basis: the printed order alone ([[w.zhisui-private-life-of-chairman]], 335)
+    basis: '[[w.zhisui-private-life-of-chairman]], 335 ("came again")'
 - follows:
     id: cal.1960-02.china-mao-3
     add: [cal.1960-02.china-mao-2]
-    basis: the printed order alone ([[w.zhisui-private-life-of-chairman]], 335)
+    basis: '[[w.zhisui-private-life-of-chairman]], 335 ("that same evening")'
+- follows:
+    id: cal.1960.china-famine-3
+    add: [cal.1960.china-famine-4]
+    basis: '[[w.zhisui-mao-zedong-siren-yisheng]], 326 (Wang has Li sound Mao out; "剛好有天上午", just then, one morning, the meat comes)'
 - follows:
     id: cal.1961.china-mao-2
     add: [cal.1961.china-mao]
@@ -630,12 +726,20 @@ ops:
 - follows:
     id: cal.1961.china-mao-4
     add: [cal.1961.china-mao-3]
-    basis: the printed order alone ([[w.zhisui-private-life-of-chairman]], 344)
+    basis: '[[w.zhisui-private-life-of-chairman]], 344 ("just as we were leaving")'
 - follows:
     id: cal.1960-12.china-mao-5
     add: [cal.1960-12.china-mao-4]
-    basis: the printed order alone ([[w.zhisui-private-life-of-chairman]], 347)
+    basis: '[[w.zhisui-mao-zedong-siren-yisheng]], 332 (Mao speaks on hearing that Jiang Qing wants Li)'
+- follows:
+    id: cal.1960-12.china-mao-8
+    add: [cal.1960-12.china-mao-6]
+    basis: '[[w.zhisui-private-life-of-chairman]], 348 ("when I saw her", after the staff meet him)'
+- follows:
+    id: cal.1960-12.china-mao-9
+    add: [cal.1960-12.china-mao-8]
+    basis: '[[w.zhisui-mao-zedong-siren-yisheng]], 333 (第二天, the next day)'
 - follows:
     id: cal.1961-01-10.china-mao-2
     add: [cal.1961-01-10.china-mao]
-    basis: the printed order alone ([[w.zhisui-private-life-of-chairman]], 351)
+    basis: '[[w.zhisui-mao-zedong-siren-yisheng]], 336 ("当天夜里", that night)'
