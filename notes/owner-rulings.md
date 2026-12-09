@@ -700,3 +700,10 @@ Where two rulings disagree and no later one settles it, both are kept and the di
 ## 153. The thread of the Secretariat and Politburo meetings of Apr. 2–4, 1960: a one-off; `notes/minor-rulings.md`.
 
 ## 154. Never written. A ruling for the Drive pass was proposed on Dec. 8, 2026, and the owner asked why it should be one (Dec. 9: "I'm not sure it makes sense for the Drive pass to have a ruling at all"). The pass is recorded in its own note, `notes/proposals/drive-additions.md`.
+
+## 155. The session's own suggestions go at the bottom of the queue (Dec. 9, 2026; the owner's words)
+
+- The owner: "Even the Finland reading is a bit goofy, to be honest. Can you amend your "never block on the Owner"/"take the default ruling" to ask before putting anything at the top of the queue?" and "Your default should be to put new items you suggest somewhere at the bottom of the queue unless there's some dependency/performance advantage to putting them at the top, or they take priority by some other standing rule (e.g., layout/UI/UX changes,  scripted changes, my queued requests, lightweight fixes and patches)."
+- Work the session suggests itself goes at the bottom of the queue. It goes higher only for a dependency or a speed advantage, or where a standing rule gives its kind priority: layout, UI and UX changes; scripted changes; the owner's queued requests; lightweight fixes and patches. Anything else put at the top is asked of the owner first; the rule that nothing blocks on the owner does not cover it.
+- A proposal's "what I would do" is the session's suggestion, not the owner's request, even when the proposal answers the owner's question.
+

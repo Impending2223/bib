@@ -1811,3 +1811,7 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **The same evening** (on the daily *Renmin ribao* and *Cankao xiaoxi* links, after the permission check refused the crawl of the site's month pages): "Just skip it for now. I'd rather you not get on the site's shit list."
 
 **The same evening** (on item 30, the bibliography reading for the 1960 FRUS pass's entries): "No, no, put this all the bottom of the queue. I'm not sure how this got such a high position in the queue."
+
+**The same evening:** "Even the Finland reading is a bit goofy, to be honest. Can you amend your "never block on the Owner"/"take the default ruling" to ask before putting anything at the top of the queue?
+
+Your default should be to put new items you suggest somewhere at the bottom of the queue unless there's some dependency/performance advantage to putting them at the top, or they take priority by some other standing rule (e.g., layout/UI/UX changes,  scripted changes, my queued requests, lightweight fixes and patches)."
