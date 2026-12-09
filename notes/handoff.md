@@ -32,7 +32,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 
 **A. Finish what is half done.**
 1. ~~The three thread audits, then the placings applied by `tools/threads/apply_new.py`.~~ Done Dec. 8: 4,270 entries read, 1,099 primary threads and 1,029 `also:` lists changed, 2,128 entries written in 121 files.
-1a. The inventory, by library catalogue, of the Chinese and the bloc document collections, with the reckonings after 1989, Finland, and the "Harmonious History Archive" (was item 21; ruling 141): brief `notes/briefs/collections-inventory.md`; Sonnet, then an Opus check; the result `notes/proposals/document-collections-inventory.md`, sent to the owner. Running from Dec. 8, 5:35 p.m. (Sonnet); the Opus check when it reports. The check, build and PR wait behind it.
+1a. The inventory of the files added to the shared Drive folder since Dec. 1 (ruling 142): brief `notes/briefs/drive-inventory.md`, a Sonnet agent; then the check, `notes/briefs/drive-inventory-check.md`, an Opus agent. The rows to `notes/drive-inventory.tsv` and `notes/drive-cards.tsv`; the note `notes/proposals/drive-additions.md`, sent to the owner.
 1b. The 24 entries dated 1960–65 that the e–h audit names as missed by batches a–d (`notes/threads/new/ind-2-audit.md`): a Sonnet reader, then an Opus audit, then their rows applied.
 2. ~~The audit of the Center's April 1961, then its merge.~~ Done (below).
 3. `./bib check`, a background build, a PR to main.
@@ -59,7 +59,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 18. The Liu Shaoqi *wengao*: card vols. 10–12 and confirm vol. 11's span from its pages.
 19. The Zhou materials, the Deng *wenji* (3 vols.) and Zhong Yanlin's *Wenge qian de Deng Xiaoping*: inventory and card.
 20. *Hongqi* (bannedthought.net) and *Peking Review* (massline.org): card, and place in the reading.
-21. Moved to A, after item 1 (ruling 141).
+21. Moved to the bottom, item 50 (rulings 141, 142).
 22. The Note Crisis of 1961 (Finland): check whether the calendar has it; if not, a reading. *Reading after the trial.*
 23. The source notes of Yu Ruxin's Chen Boda and Jiang Qing chronologies, 1960–65, counted from the page images, and the Kang Sheng count re-checked; Sonnet, then an Opus check. *Reading after the trial.*
 24. The list of most-cited works not on hand made a step of every build (`./bib works unprocured`, writing `notes/proposals/most-cited-unprocured.csv`; a test).
@@ -98,6 +98,9 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 
 **I. Last, by the owner's word (Dec. 3).**
 49. The Chinese industry tables: inputs, outputs, prices and targets; allocation, shortfalls and surfeits; each at the highest level a decision was taken (MacFarquhar, *Origins* III). They wait until G covers the span.
+
+**J. At the bottom (ruling 142).**
+50. The collections inventory (was 21, then 1a): its Sonnet pass ran from Dec. 8, 5:35 p.m. (brief `notes/briefs/collections-inventory.md`; result `notes/proposals/document-collections-inventory.md` and `.tsv`); its Opus check and whatever the pass leaves come here.
 
 **Not queued (the owner, Nov. 16):** Operation SOLO's visibility leads; tidying (book copies, claim maps); the Near East skeletons; the JFK, RFK and LBJ oral histories. **Shelved:** the notes sweep (`tools/works/endnotes.py`), until the witness trees (Nov. 13). **Cut** (Dec. 1): *Wenxian* run 2, the register's leftovers, the *Văn kiện Đảng* page cites, the claims display previews, the atomic-claims trial, R27's remainder.
 

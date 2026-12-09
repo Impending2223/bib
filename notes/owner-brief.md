@@ -1791,3 +1791,5 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **Dec. 8, 2026, about 5:08 p.m. PT:** "Your default answers to questions 1 and 2 are correct. I'm confused by your question 3. What can't you resume? How does starting a new scheduled task (which you can do) differ from restarting the canceled one (which you can't)? Is there a difference?"
 
 **Dec. 8, 2026, about 5:12 p.m. PT:** "You should probably put the inventory pass ahead of everything but the audits."
+
+**Dec. 8, 2026, about 5:26 p.m. PT:** "Oh, by inventory I meant inventory of the new additions to the shared Drive folder. Don't stop the collections inventory job, but leave the rest of the work for it at the bottom of the queue."
