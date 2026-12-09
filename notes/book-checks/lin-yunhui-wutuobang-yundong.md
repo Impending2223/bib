@@ -39,3 +39,25 @@ Disagreements kept: (1) Kang Sheng's speech at the Moscow meeting, 572–73: the
 ## Pages left
 
 Nothing is set aside. These pages are unfinished; the next pass takes them: p. 540 (the Renmin ribao editorials of Jan. 1 and 2, 1960); pp. 580–81 (the meetings of June 24 and 25 and the morning of June 26 at Bucharest and at Mao's Standing Committee); p. 583 (the Foreign Ministry's reply of July 31 and the embassy's cable of July 18); p. 586 (the Henan report of Aug. 24); pp. 588–89 (the Hongqi editorials and the combined article of nos. 20–21); p. 592 (Chen Yi's talk of Oct. 21). Also still to do: the pages' 1958–59 matter (the Xinyang history to the end of 1959, the Gu Zhun diary of 1959) and the death estimates of pp. 619–24; the Jan. 1, 1961 forwarding of the Xinyang report (p. 613) goes to the reader who has 1961.
+
+## v4-1960b (Claude, Sonnet, Dec. 9, 2026; patch `inbox/2026-12-09-cuhk-v4-1960b.yaml`)
+
+Pages looked at: 540, 583, 589, 592–93 as page images (PDF page = printed + 15). Printed in traditional characters. Not reached in full: pp. 505–520, 580–81, 586, 613, 619–24 (see Passed over).
+
+Entered: Jan. 1 and Jan. 2, 1960 *Renmin ribao* editorials (540; both before R1's Jan. 6 start, entered because the tree holds Chinese entries of Jan. 1–5); the embassy in the USSR's cable of July 18 (583 n.135); *Hongqi* no. 19 editorial (589); Chen Yi's talk of Oct. 21 (592–93).
+
+Cited: p. 586 on the Aug. 27 entry for the Henan bulletin of Aug. 24 (the calendar has it); 589 on the Oct. 31 *Hongqi* nos. 20–21 article; 592 on the Oct. 20 resolution; 583 on the July 31 reply.
+
+Disagreements: none found.
+
+## Passed over (R44)
+
+- pp. 505–520, end of chapter 7: not read.
+- pp. 580–81 (June 24–26 meetings): not searched against the calendar.
+- p. 583, Mao's remark after July 31 on the Soviets' speed-up: not entered.
+- p. 586: the Aug. 10 and Aug. 14 foreign-trade directives, the three-man foreign-trade group, the Bucharest notice: not searched.
+- p. 613 (Jan. 1, 1961 Xinyang forwarding) and pp. 619–24 (death estimates): not read; the Estimates gloss on `cal.1961.china-leadership-33` not written.
+
+## Leads
+
+People rows needed: Zhang Kaifan, Qin Chuan, Liao Bokang, Yu Keshu, Liu Xiao. Cards needed: Xu Dixin (1988), Yuan Yongxi (1991), Hu Sheng (1991), Gong Yuzhi (2004).
