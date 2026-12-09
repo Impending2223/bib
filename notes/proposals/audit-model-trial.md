@@ -36,7 +36,7 @@ A fault both audits missed will not show up. The trial measures the two audits a
 
 ## When
 
-The trial goes before the next new reading job: the FRUS run for January 1961, and the Center's documents for May 1961. The audits already under way finish first, on Opus as before: the three thread audits and the April 1961 audit. The trial's own cost is four Sonnet audits and four judgings of the differences.
+Before any new reading batch, and after the work that the owner put ahead of it (Dec. 8): the audits already under way (the three thread audits and the April 1961 audit, which finish on Opus as begun), the script jobs, the layout items and the queued requests. The trial's own cost is four Sonnet audits and four judgings of the differences.
 
 ## What happens after
 
