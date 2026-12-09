@@ -388,12 +388,6 @@ entries:
     c: '*Renmin ribao* 人民日報 New Year editorial: "continuous leaps" 連續躍進 through the whole of the 1960s.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 540 (the editorial of Jan. 1, 1960, named in the account of the Jan. 2 editorial). To check: *Renmin ribao*, editorial of Jan. 1, 1960, p. 1 (cited by Lin Yunhui, 540, with no note; [the page](https://cn.govopendata.com/renminribao/1960/01/01/1/)).'
     tags: [polity:prc]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-01-01.china-economy-5
-          - cal.1960-01-01.china-economy-9
-        from: inbox/2026-12-09-cuhk-v4-1960b.yaml
   - id: cal.1960-01-02.comecon
     when: Jan. 2
     date: '1960-01-02'
@@ -1783,11 +1777,6 @@ entries:
     c: 'Kang Sheng 康生 to the heads of the Central Party School 中央黨校: Mao Zedong Thought is the "highest and last standard." Students must study Mao''s works first and the works of Marx and Lenin after.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 590 (Kang Sheng''s instruction of Jan. 4, 1960). Made public: 2008. To check: Kang Sheng, instruction of Jan. 4, 1960 (cited by Lin Yunhui, 590, with no note). Names: Kang Sheng.'
     tags: [name:kang-sheng, polity:prc, vis:only:prc]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-01-04.china-propaganda
-        from: inbox/2026-12-09-cuhk-v4-1960.yaml
   - id: cal.1960-01-05.vietnam-hanoi-9
     when: Jan. 5
     date: '1960-01-05'
@@ -23396,12 +23385,6 @@ entries:
     c: Qin Chuan 秦川, after the campaign against "right opportunism" in the Central Propaganda Department, is sent down to farm labor.
     n: '[[w.lin-yunhui-wutuobang-yundong]], 518 n.114 (sent to labor in a village "after the anti-Right campaign"; no year given). Made public: 2008. Names: Qin Chuan. Check: the year; the book says only that it followed the campaign of 1959.'
     tags: [name:qin-chuan, polity:prc]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960.china-propaganda
-          - cal.1960.china-propaganda-2
-        from: inbox/2026-12-09-cuhk-v4-1960c.yaml
   - id: cal.1960.china-mao-18
     when: '1960'
     date: '1960'
@@ -23434,3 +23417,12 @@ entries:
     c: Tian Jiaying 田家英 tells Li Zhisui 李志綏 that the line is already "too left" 過左, and that a campaign against "right deviation" 反右傾 now can only carry it further left.
     n: '[[w.zhisui-mao-zedong-siren-yisheng]], 320 (Li: "as Tian Jiaying told me", 正如田家英同我說的, in his account of the Shanghai meeting, where the Politburo passes ever more "left" resolutions and sets steel at 18.4 million tons). Made public: 1994. The Shanghai meeting: [[cal.1960-01-07.china-leadership]]. Names: Tian Jiaying, Li Zhisui. Check: the day and the place; Li gives the remark inside his account of the January meeting and does not say when or where Tian spoke; the English edition, 332–34, has no such passage. Check: whether the words that follow on the page, 看來虧吃得還不夠，學費還得多繳 (the losses so far seem not enough; more tuition must be paid), are Tian''s or Li''s.'
     tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:li-zhisui]
+  - id: cal.1960.cuba-bay-of-pigs
+    when: 1960, after Mar. 17
+    date: '1960'
+    at: after 1960-03-17
+    thread: cuba-bay-of-pigs
+    also: [latin-america]
+    c: Guatemala's president secretly agrees that the Cuban exiles may train at remote camps in his country.
+    n: '[[w.poole-joint-chiefs-of-staff]], 108 (after the approval of Mar. 17: "Secretly" the president of Guatemala agrees; not named). Check: the day; Poole gives no date, only the sentence after the approval of Mar. 17. See [[cal.1960-03-17.cuba]].'
+    tags: [name:ydigoras-fuentes-miguel]

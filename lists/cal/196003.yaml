@@ -1464,12 +1464,6 @@ entries:
     c: '*Neibu cankao*: edema at the end of February: Hubei 湖北 over 280,000, Jiangsu 江蘇 111,200, Shandong 山東 26,000, Pingyu 平輿 county, Henan 河南, 38,000.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 553 and 553 n.82 (Neibu cankao of Mar. 3, 1960, pp. 8–9). To check: *Neibu cankao*, Mar. 3, 1960, pp. 8–9 (cited by Lin Yunhui, 553 n.82).'
     tags: [polity:prc, vis:only:prc]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-03-03.china-leadership-11
-          - cal.1960-03-03.china-leadership-12
-        from: inbox/2026-12-09-cuhk-v4-1960.yaml
   - id: cal.1960-03-04.cuba
     when: Mar. 4–5
     date: '1960-03-04'
@@ -5169,12 +5163,14 @@ entries:
     date: '1960-03-14'
     place: washington
     thread: cuba-bay-of-pigs
-    c: 'The Special Group at the White House, Dulles and King attending: what if Fidel and Raúl Castro and Guevara "should disappear simultaneously." Burke: the Communists the only organized group in Cuba, they might take control. Dulles: that might ease a multilateral action by the OAS.'
-    n: '[S. Rep. No. 94-465, 93–94 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=104) (the minutes). Made public: the Church Committee''s interim report, Nov. 20, 1975. Check: Fursenko and Naftali date the Special Group''s meeting on the CIA''s draft plan Mar. 15 ([[w.fursenko-one-hell-of-a]], 43, citing Jackson''s internal history of Dulles, vol. 3, 116). See [[cal.1960-03-09.cuba]]. Names: Dulles, King, Burke, Castro, Raúl Castro, Guevara.'
+    c: 'The Special Group at the White House, Dulles and King attending: what if Fidel and Raúl Castro and Guevara "should disappear simultaneously." Burke: the Communists the only organized group in Cuba, they might take control. Dulles: that might ease a multilateral action by the OAS.{1} The group considers the CIA''s draft plan for the overthrow of the Castro regime.{2}'
+    n: '[S. Rep. No. 94-465, 93–94 (1975)](https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=104) (the minutes). [[w.fursenko-one-hell-of-a]], 43 (the Special Group meets on the CIA''s draft plan, dated Mar. 15); [[w.sen-church-alleged-assassination-plots]], 115–16 (Gray''s testimony, July 9, 1975: the meetings of Mar. 10 and Mar. 14 dealt with plans to overthrow the Castro government; the general covert action plan came out of the March meetings). Made public: the Church Committee''s interim report, Nov. 20, 1975. Check: Fursenko and Naftali date the Special Group''s meeting on the CIA''s draft plan Mar. 15 ([[w.fursenko-one-hell-of-a]], 43, citing Jackson''s internal history of Dulles, vol. 3, 116). To check: Jackson, "Allen Welsh Dulles as Director of Central Intelligence," vol. 3, "Covert Activities," 116, CIA internal history (cited by [[w.fursenko-one-hell-of-a]], 43 n.33). See [[cal.1960-03-09.cuba]]. Names: Dulles, King, Burke, Castro, Raúl Castro, Guevara.'
     src:
-      c: 7797c826
+      c: 4872b95c
       rows:
-        - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=104: all'
+        - 'https://www.intelligence.senate.gov/wp-content/uploads/2024/08/sites-default-files-94465.pdf#page=104: 1'
+        - 'w.fursenko-one-hell-of-a 43: 2'
+        - 'w.sen-church-alleged-assassination-plots 115–16: 2'
     tags: [name:dulles-allen-w, name:king-j-c, name:burke-arleigh-a, name:castro-fidel, name:castro-raul, name:guevara-ernesto]
     time_range:
       - 1960-03-14T14:00Z
@@ -5182,6 +5178,12 @@ entries:
     time_band: workday daytime
     time_zone: America/New_York
     range_basis: kind
+    variants:
+      - field: date
+        value: '1960-03-15'
+        witness: w.fursenko-one-hell-of-a
+        reads: The Special Group "met on March 15 to consider the CIA's draft plan"
+        at: '43'
   - id: cal.1960-03-14.vietnam
     when: Mar. 14
     date: '1960-03-14'
@@ -7288,6 +7290,25 @@ entries:
     c: Kohler, Assistant Secretary for European Affairs, appears on the Mutual Security Act of 1960 and, as Herter did, describes the U.S. position on Germany and Berlin, the summit and high-altitude flights to Berlin.
     n: '[FRUS 1958–60, IX, doc. 101](https://history.state.gov/historicaldocuments/frus1958-60v09/d101) (editorial note). To check: U.S. House of Representatives, *Hearings Before the Committee on Foreign Affairs on the Mutual Security Act of 1960* (Washington, 1960), pp. 1–34, 903–926 passim. Names: Kohler, Herter. Check: which committee: FRUS gives Kohler''s appearances as Mar. 16 and 24 without naming the committees; the House Foreign Affairs Committee on the 16th and the Senate Foreign Relations Committee on the 24th by the order of the note.'
     tags: [name:kohler-foy-d, name:herter-christian-a]
+  - id: cal.1960-03-16.cuba-bay-of-pigs
+    when: Mar. 16
+    date: '1960-03-16'
+    place: washington
+    thread: cuba-bay-of-pigs
+    c: 'The 5412 Committee''s paper, "A Program of Covert Action Against the Castro Regime": replace the regime with one "more devoted to the true interests of the Cuban people and more acceptable to the U.S.," avoiding any appearance of U.S. intervention. Four courses: a unified Cuban opposition, declared, outside Cuba; a "gray" radio station, probably on Swan Island; a covert intelligence and action organization in Cuba; a paramilitary force outside Cuba, its cadres trained outside the U.S., six months at least, probably eight. The CIA to be authorized to carry it out.{2} The committee discusses the plans, the first objective the opposition.{4} Fursenko and Naftali: the CIA reported the opposition could be formed in two months.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '3'
+      '5': '3'
+    n: '[FRUS 1958–60, VI, doc. 481](https://history.state.gov/historicaldocuments/frus1958-60v06/d481) (the paper, Washington, Mar. 16; Eisenhower Library, Project "Clean Up" Records, Cuba). [[w.fursenko-khrushchevs-cold-war]], 304 (the committee discusses specific plans on Mar. 16; the first objective a "responsible, appealing and unified Cuban opposition"); [[w.fursenko-one-hell-of-a]], 44 (the CIA''s report: the opposition in two months, the paramilitary group in six to eight). Made public: in part, *Declassified Documents*, 1985 (FRUS''s source note); FRUS 1958–60, VI (1991), parts still withheld. Check: the two months. The paper as FRUS prints it gives two months for a small air resupply capability, not for the opposition; at the meeting of Mar. 17 Dulles gives about one month for the opposition ([FRUS 1958–60, VI, doc. 486](https://history.state.gov/historicaldocuments/frus1958-60v06/d486)). See [[cal.1960-03-14.cuba]]. Names: Castro.'
+    src:
+      c: faf1d5cd
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d481: 2'
+        - 'w.fursenko-khrushchevs-cold-war 304: 4'
+        - 'w.fursenko-one-hell-of-a 44: 5'
+    tags: [name:castro-fidel]
   - id: cal.1960-03-17.cuba
     when: Mar. 17
     date: '1960-03-17'
@@ -7963,12 +7984,6 @@ entries:
     c: '*Neibu cankao*, "Many people from other provinces flowing into Inner Mongolia": in January and February 89,200 arrived.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 552 and 552 n.81 (Neibu cankao of Mar. 17, 1960, p. 19). To check: *Neibu cankao*, Mar. 17, 1960, p. 19 (cited by Lin Yunhui, 552 n.81).'
     tags: [polity:prc, vis:only:prc]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-03-17.china-leadership-5
-          - cal.1960-03-17.china-leadership-6
-        from: inbox/2026-12-09-cuhk-v4-1960.yaml
   - id: cal.1960-03-17.china-famine-2
     when: Mar. 17
     date: '1960-03-17'
@@ -7976,13 +7991,6 @@ entries:
     c: '*Neibu cankao*: in Gaochun 高淳 county, Jiangsu, on Feb. 20, 14,715 people are sick, 6.06 percent; edema 1,860 cases, wasting 6,208; since January 1,171 have died, 0.48 percent of the rural people.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 553 and 553 n.83 (Neibu cankao of Mar. 17, 1960, p. 20). To check: *Neibu cankao*, Mar. 17, 1960, p. 20 (cited by Lin Yunhui, 553 n.83). See [[cal.1960-03-17.china-famine]].'
     tags: [polity:prc, vis:only:prc]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-03-17.china-leadership-5
-          - cal.1960-03-17.china-leadership-6
-          - cal.1960-03-17.china-famine
-        from: inbox/2026-12-09-cuhk-v4-1960.yaml
   - id: cal.1960-03-18.voting-rights
     when: Mar. 18
     date: '1960-03-18'
@@ -10237,6 +10245,13 @@ entries:
     c: 'Parsons, visiting Saigon, and Durbrow call on Diệm, Thuận present, nearly three hours, Diệm doing nearly all the talking. He ascribes recent Viet Cong activity to his own progress, and the Self Defense Corps'' and Civil Guard''s weakness to the U.S.: the payroll stopped, a rural-police concept pressed. He asks dredges and bulldozers for roads along the Cambodian frontier; 12 H–34 helicopters, two squadrons of L–19s, 25 more C–47s, alligators, telecommunications and patrol craft. Durbrow offers only speedier delivery of programmed items, perhaps H–19s, and assault boats instead of alligators. Diệm objects to aid priority for Taiwan, India and Pakistan, and presses Parsons on DLF delays and the 10,000-foot jet runway at Saigon.'
     n: '[FRUS 1958–60, I, doc. 124](https://history.state.gov/historicaldocuments/frus1958-60v01/d124) (Durbrow''s despatch 306 of Mar. 26, summarizing the call; Secret; Central Files 751K.00/3–2660; the full memorandum of conversation attached, not printed). Made public: FRUS 1958–60, I (1986). See [[cal.1960-03-09.vietnam]]. Names: Parsons, Durbrow, Ngô Đình Diệm, Thuận.'
     tags: [name:parsons-j-graham, name:durbrow-elbridge, name:ngo-dinh-diem, name:nguyen-dinh-thuan]
+  - id: cal.1960-03-21.cuba-bay-of-pigs
+    when: Mar. 21
+    date: '1960-03-21'
+    thread: cuba-bay-of-pigs
+    c: The 5412 Committee approves the CIA's four-part plan for action against Castro.
+    n: '[[w.watson-into-the-missile-age]], 764 (the 5412 Committee approves the plan on Mar. 21, four days after the President''s approval in principle; its four parts). Made public: [[w.watson-into-the-missile-age]] (1997). Check: the day. Watson alone dates the approval Mar. 21 among the sources read; the paper is the committee''s own, of Mar. 16 ([FRUS 1958–60, VI, doc. 481](https://history.state.gov/historicaldocuments/frus1958-60v06/d481)), and the Cuba Study Group has it "indorsed by the Special Group" with no date ([FRUS 1961–63, X, doc. 231](https://history.state.gov/historicaldocuments/frus1961-63v10/d231), par. 1). To check: Burke, memorandum for the record, Mar. 18, 1960, Burke papers, NHC, and Lansdale, memorandum for the record, Mar. 25, 1960, ATSD(SO) files (cited by [[w.watson-into-the-missile-age]], 764 n.147); [[w.wyden-bay-of-pigs]], 19–25 (cited by [[w.watson-into-the-missile-age]], 764 n.147). See [[cal.1960-03-16.cuba-bay-of-pigs]], [[cal.1960-03-17.cuba]]. Names: Castro.'
+    tags: [name:castro-fidel]
   - id: cal.1960-03-22.medicare
     when: Mar. 22
     date: '1960-03-22'
@@ -16614,11 +16629,6 @@ entries:
     c: On the Standing Committee's instruction the Propaganda Department is to help Lu Dingyi 陸定一 prepare his speech for Lenin's ninetieth birthday; Hu Qiaomu 胡喬木 is to lead the drafting of the *Renmin ribao* 人民日報 editorial and Chen Boda 陳伯達 the *Hongqi* 紅旗 article.
     n: '[[w.lin-yunhui-wutuobang-yundong]], 573 and 573 n.118 (early March 1960). Made public: 2008. To check: the Standing Committee''s instruction of early March 1960 (cited by Lin Yunhui, 573 n.118). See [[cal.1960-03.china-propaganda]]. Names: Lu Dingyi, Hu Qiaomu, Chen Boda.'
     tags: [name:lu-dingyi, name:hu-qiaomu, name:chen-boda, polity:prc, vis:only:prc]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-03.china-propaganda
-        from: inbox/2026-12-09-cuhk-v4-1960.yaml
   - id: cal.1960-03.china-propaganda-3
     when: Mar., early
     date: 1960-03
@@ -16627,9 +16637,3 @@ entries:
     c: 'Deng Xiaoping 鄧小平 chairs a Secretariat meeting on the contents of the Lenin anniversary pieces. Seven points: the world situation and the nature of the times; Leninism not outdated; the revolutionary doctrine; war and peace; the nature of imperialism; revolutionary and parliamentary struggle; revisionism the chief danger.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 573 and 573 n.118 (early March 1960; the seven points in the note). Made public: 2008. See [[cal.1960-03.china-propaganda-2]]. Names: Deng Xiaoping.'
     tags: [name:deng-xiaoping, polity:prc, vis:only:prc]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1960-03.china-propaganda
-          - cal.1960-03.china-propaganda-2
-        from: inbox/2026-12-09-cuhk-v4-1960.yaml
