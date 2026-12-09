@@ -2940,6 +2940,7 @@ def entry(series, linker, ptrs, p):
         p = person_for(series, p)
     name, names = p["name"], p["names"]
     sur, given = split_name(name)
+    sfx, strict = person_suffix(series, p)
     subs, cal = page_entries(series, ptrs, p)
     if p.get("frus") or p.get("reg"):    # a person FRUS's lists, or the register, alone give: no roster, races or Directory
         rp, e, races = [], None, []
