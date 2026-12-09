@@ -1,0 +1,10 @@
+# How this audit is run (the trial, notes/proposals/audit-model-trial.md)
+
+This audit is part of a trial, made at the owner's request (Dec. 8, 2026: "Could you schedule a trial of "Sonnet reader and Sonnet audit" vs "Sonnet reader and Opus audit"?"). The reading it audits was already audited and merged. Your brief, `notes/trial/sample-1/audit-brief.md`, is given to you word for word, as the first auditor got it. Do everything it says, with only these changes of place:
+
+- The reader's patch is not at `inbox/2026-12-03-frus-1960-12-3.yaml`. Audit the copy `notes/trial/sample-1/sonnet.yaml`, the patch exactly as the reader handed it in, and make every mend in that copy.
+- Write your note to `notes/trial/sample-1/sonnet-audit.md`, not to `notes/leftovers/frus-1960-12-3-audit.md`.
+- The tree has moved on since the reading. This patch's entries are already in the calendar, as the first audit left them, and the ledger and the other patches the brief names are merged or later. Do not count the patch's own entries in `lists/` as duplicates of it, and do not take what `lists/` now holds for them as the answer: judge the reader's work against the source. `./bib patch-check` on your copy may give errors only because the patch's own ids are now taken; leave those, and list them in your note.
+- Do not open `notes/leftovers/frus-1960-12-3-audit.md`, `notes/trial/sample-1/opus-final.yaml`, `notes/trial/sample-1/source.md`, `notes/trial/README.md`, any other sample's files, or the git history of the patch's file after the reader's commit: the trial compares your audit with the first one, unseen.
+- Change nothing outside `notes/trial/sample-1/`: not `lists/`, `inbox/`, `sources/`, `works/`, the ledger, or the book-check files. Do not merge, build, commit or push; run no git command that changes the checkout. Scratch files in a directory of your own under /tmp, uniquely named, deleted before you report.
+- At the end, report once: what you read, the counts of ops checked, changed, struck and added, the items found and missed, and anything you disregarded under R0.
