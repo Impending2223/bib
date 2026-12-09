@@ -601,12 +601,17 @@ entries:
     place: peking
     thread: china-polemic
     also: [soviet-union]
-    c: Peking 北京, 9:30 a.m. to noon and 3:30 to 6 p.m. Two groups go through the draft reply to the CPSU Central Committee 复苏共中央信稿 passage by passage; Yang Shangkun 杨尚昆 in one of them.
-    n: '[[w.yang-shangkun-riji]], II, 284 (June 3, 1963). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
+    c: Peking 北京, 9:30 a.m. to noon and 3:30 to 6 p.m.{2} Two groups go through the draft reply to the CPSU Central Committee 复苏共中央信稿 passage by passage;{3} Yang Shangkun 杨尚昆 in one of them.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.yang-shangkun-riji]], II, 284 (June 3, 1963); [[w.mao-zedong-zhuan]], V, ch. 71 (from late May the Politburo members in Peking, in two groups, discuss the draft reply for several days; no day, hour or names). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun.'
     src:
       c: dda43a51
       rows:
-        - 'w.yang-shangkun-riji II, 284: all'
+        - 'w.yang-shangkun-riji II, 284: 2, 3, 4'
+        - 'w.mao-zedong-zhuan V, ch. 71: 3'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1963-06-03.china-leadership-5
@@ -5186,11 +5191,12 @@ entries:
     thread: china-polemic
     also: [soviet-union]
     c: Peking 北京. The *Renmin ribao* 人民日报 prints the CPSU Central Committee's statement of June 18.
-    n: '[[w.yang-shangkun-riji]], II, 288 (June 20, 1963). The words: 《人民日报》今天公布了苏共中央的声明 (II, 288). See [[cal.1963-06-19.china-leadership]].'
+    n: '[[w.yang-shangkun-riji]], II, 288 (June 20, 1963); [[w.mao-zedong-zhuan]], V, ch. 71 (the paper prints the Soviet statement the day after Mao decides on the evening of June 19 to publish it in full). The words: 《人民日报》今天公布了苏共中央的声明 (II, 288). See [[cal.1963-06-19.china-leadership]].'
     src:
       c: 66f46e70
       rows:
         - 'w.yang-shangkun-riji II, 288: all'
+        - 'w.mao-zedong-zhuan V, ch. 71: ?'
     tags: [polity:prc]
   - id: cal.1963-06-20.china-leadership-5
     when: June 20
@@ -6270,12 +6276,13 @@ entries:
     place: peking
     thread: china-foreign
     also: [soviet-union]
-    c: 'Peking 北京, at Mao''s 毛泽东. A meeting: Deng Xiaoping 邓小平 and the others at Chengdu 成都 to come back to Peking at once on the talks.'
-    n: '[[w.yang-shangkun-riji]], II, 290 (June 25, 1963). See [[cal.1963-06-25.china-leadership-2]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Mao Zedong, Deng Xiaoping, Yang Shangkun.'
+    c: 'Peking 北京, at Mao''s 毛泽东. A meeting: Deng Xiaoping 邓小平 and the others at Chengdu 成都 to come back to Peking at once on the talks.{1} Mao convenes it.{2}'
+    n: '[[w.yang-shangkun-riji]], II, 290 (June 25, 1963); [[w.mao-zedong-zhuan]], V, ch. 71 (Mao calls meetings on June 25, 28 and 29 on the talks with the Soviet party; not the recall of Deng Xiaoping and the others). See [[cal.1963-06-25.china-leadership-2]]. Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Mao Zedong, Deng Xiaoping, Yang Shangkun.'
     src:
-      c: bdb60d64
+      c: a653e4ed
       rows:
-        - 'w.yang-shangkun-riji II, 290: all'
+        - 'w.yang-shangkun-riji II, 290: 1'
+        - 'w.mao-zedong-zhuan V, ch. 71: 2'
     tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, vis:only:prc, name:yang-shangkun]
     time_range:
       - 1963-06-25T11:00Z
