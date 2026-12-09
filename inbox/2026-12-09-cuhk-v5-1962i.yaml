@@ -1,29 +1,36 @@
 patch: 2026-12-09-cuhk-v5-1962i
-by: Claude (Sonnet), CUHK history vol. 5 (Qian Xiangli, Lishi de bianju), the items the audit of run v5-1962h left for a first reading
+by: Claude (Sonnet), CUHK history vol. 5 (Qian Xiangli, Lishi de bianju), the items the audit of run v5-1962h left for a first reading; audited by Claude (Opus), Dec. 9, 2026 (notes/leftovers/cuhk-v5-1962i-audit.md)
 ops:
-- add-words:
+- variant:
     id: cal.1962-05.china
-    after: end
-    words: Qian Xiangli says the great majority of the crossers are peasants of Guangdong 广东 and Fujian 福建.
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 2 (no note; no day)'
-- add:
-    entry:
-      id: cal.1960.china-famine-26
-      when: 1960–61
-      date: '1960'
-      thread: china-famine
-      c: >-
-        The drought of 1959–61, on the disaster atlas's count as Qian Xiangli gives it: more than half of China struck. Crops hit on about 49 percent of the sown area, lost on about 21 percent. The long drought covers over half the national territory; the crop area struck by drought is 30 to 40 million hectares a year, and grain lost 11 to 13 million tons a year.
-      n: >-
-        [[w.qian-xiangli-lishi-de-bianju]], 120–121 (the atlas's figures; no note on them). To check: *Zhongguo zhongda ziran zaihai yu shehui tuji* 《中國重大自然災害與社會圖集》 (the atlas Qian names on 120; a work with no card yet); [[w.zhang-suhua-bianju-qiqian-ren-dahui-shimo]], 143 (cited by [[w.qian-xiangli-lishi-de-bianju]], 121 n.69). See [[cal.1960.china-famine-11]]. Check: the day of the atlas's release; Qian dates the figures only to the three years and gives no page of the atlas on 120–121.
+    'on': The crossers tend to be young urban residents lately sent to the countryside after factory closures.
+    witness: w.qian-xiangli-lishi-de-bianju
+    reads: the great majority of the crossers peasants from Guangdong 廣東 and Fujian 福建 (他們絕大多數是來自廣東、福建的農民)
+    at: '2'
+- check:
+    id: cal.1962-05.china
+    text: 'Check: Qian Xiangli, 2, gives the great majority of the crossers as peasants of Guangdong and Fujian, against Dikötter''s young urban residents; no note.'
+- edit:
+    id: cal.1960.china-famine-11
+    base: f720ee20
+    set:
       gloss:
         title: Commentary
         text:
-        - 'Qian Xiangli (2008): by these specialist figures Lin Biao''s "especially great" and "successive" natural disasters are fact, not overstatement. Party historians who say Lin played them up are unfair, at least without meteorological material to bear them out ([[w.qian-xiangli-lishi-de-bianju]], 121 and n.69, citing [[w.zhang-suhua-bianju-qiqian-ren-dahui-shimo]], 143).'
-      tags:
-      - polity:prc
+        - 'Jin Hui (1993): by the data of 120 hydrological stations the years 1958, 1959 and 1960 had, if not good weather, at least no large national natural disaster; by the five grades of the meteorological service, these years lie nearer zero than 1954, 1957, 1965, 1970 and 1972 ([[w.lin-yunhui-wutuobang-yundong]], 618 and 618 n.199, citing his memorandum in *Shehui*, Shanghai, 1993, nos. 4–5).'
+        - 'Chen Donglin (2004): the figures of the three years, with 1959 at 44.63 million hectares struck and 13.73 million damaged, show that serious natural disasters did occur in 1959–61 and were a direct cause of the three years of economic difficulty ([[w.lin-yunhui-wutuobang-yundong]], 618 and 618 n.200).'
+        - 'Estimates. The disaster atlas *Zhongguo zhongda ziran zaihai yu shehui tuji* 《中國重大自然災害與社會圖集》 (2004), as Qian Xiangli gives it: the great drought of 1959–61 struck more than half of China; crops hit on about 49 percent of the sown area, badly damaged (成災) on about 21 percent; the long drought over more than half the country''s land; each year 30 to 40 million hectares of crops hit by drought and 11 to 13 million tons of grain lost; production and life in 1962 still affected ([[w.qian-xiangli-lishi-de-bianju]], 120–121).'
+        - 'Qian Xiangli (2008): the natural disaster of 1960–61 one of once in eighty years, chiefly drought. By the atlas''s figures the "especially great" and "successive" natural disasters Lin Biao stressed in January 1962 were fact, not overstatement. The party historians who say Lin played them up on purpose (some natural disasters in 1959–61, but none great or ruinous) are unfair; at the least their judgment has no meteorological support ([[w.qian-xiangli-lishi-de-bianju]], 120–121 and 121 n.69, citing [[w.zhang-suhua-bianju-qiqian-ren-dahui-shimo]], 143).'
+- to-check:
+    id: cal.1960.china-famine-11
+    add: '*Zhongguo zhongda ziran zaihai yu shehui tuji* 《中國重大自然災害與社會圖集》 (Guangzhou: Guangdong keji chubanshe, 2004) (cited by [[w.qian-xiangli-lishi-de-bianju]], 120, for the gloss''s figures); [[w.zhang-suhua-bianju-qiqian-ren-dahui-shimo]], 143 (cited by [[w.qian-xiangli-lishi-de-bianju]], 121 n.69)'
+- add-words:
+    id: cal.1960-12-28.china-famine
+    after: end
+    words: Some farmland, the worst struck, gives no harvest at all.
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 121'
 - add-words:
     id: cal.1962.china-15
     after: end
-    words: Until then, by Qian Xiangli's account, the U.S. government did not, at least in its public declarations, acknowledge the People's Republic's existence.
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 3 (the earlier non-acknowledgment; no note)'
+    words: Until then, by Qian Xiangli's account, the U.S. government did not, at least in its public declarations, acknowledge the People's Republic's real existence.
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 3 (no note)'
