@@ -593,11 +593,12 @@ ops:
       at: after 1962-06-20
       thread: china-agriculture
       c: Wu Nianci 武念慈, Party secretary of the Fuliji 符離集 district committee, Su county 宿縣, Anhui, writes to Deng Zihui 鄧子恢 that he cannot square his thinking with the provincial committee's resolution to correct the responsibility fields, and asks for an inquiry. Deng thinks it over a long time, recalling what Zeng Xisheng 曾希聖 said to him at Guangzhou in March 1961 and at Hefei in May.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 202. Made public: [[w.qian-xiangli-lishi-de-bianju]], 202 (2008). Names: Deng Zihui. Check: the day; the book has the letter come while the Secretariat met in the second half of June. Wu Nianci and Zeng Xisheng have no name entry; the page runs on to 203.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 202. Made public: [[w.qian-xiangli-lishi-de-bianju]], 202 (2008). Names: Deng Zihui, Zeng Xisheng. Check: the day; the book has the letter come while the Secretariat met in the second half of June. Wu Nianci and Zeng Xisheng have no name entry; the page runs on to 203.'
       tags:
       - polity:prc
       - vis:only:prc
       - name:deng-zihui
+      - name:zeng-xisheng
       - ok:fields-place
       - ok:fields-at
 - add:
@@ -801,8 +802,8 @@ ops:
       at: after 1962-05-18
       thread: china-united-front
       c: After the four documents on the Panchen Lama's report, the Tibet Autonomous Region sets up four groups. The Panchen, as vice-chairman, takes charge of carrying out the religious policy; Ngapoi Ngawang Jigme 阿沛·阿旺晉美, as vice-chairman, of correcting the excesses in putting down the rebellion.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 218–19. Made public: [[w.qian-xiangli-lishi-de-bianju]], 218–19 (2008). Check: the day; the book gives none.'
-      tags: [polity:prc, vis:only:prc, ok:fields-at]
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 218–19. Made public: [[w.qian-xiangli-lishi-de-bianju]], 218–19 (2008). Names: Ngapoi Ngawang Jigme. Check: the day; the book gives none.'
+      tags: [polity:prc, vis:only:prc, name:ngapoi-ngawang-jigme, ok:fields-at]
 - add:
     entry:
       id: cal.1962.china-propaganda-2
@@ -1182,8 +1183,8 @@ ops:
       thread: china-propaganda
       place: peking
       c: 'Xi Zhongxun 習仲勳, Vice-Premier and in the 1930s head of the Shaanbei Soviet government, twice calls in Li Jiantong 李建彤 to talk of her draft novel on Liu Zhidan 劉志丹. He finds it not well done: it should set Liu in the whole era of the great revolution and show Mao Zedong''s right line. He warns her not to write of Gao Gang.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 278. Made public: [[w.qian-xiangli-lishi-de-bianju]], 278 (2008). Names: Xi Zhongxun, Li Jiantong. Check: the days and the place; the book gives "spring of 1960" only.'
-      tags: [polity:prc, vis:only:prc, name:xi-zhongxun, ok:fields-at, ok:fields-place]
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 278. Made public: [[w.qian-xiangli-lishi-de-bianju]], 278 (2008). Names: Xi Zhongxun, Li Jiantong, Mao Zedong. Check: the days and the place; the book gives "spring of 1960" only.'
+      tags: [polity:prc, vis:only:prc, name:xi-zhongxun, name:mao-zedong, ok:fields-at, ok:fields-place]
 - add:
     entry:
       id: cal.1962-07.china-propaganda-2
@@ -1194,3 +1195,22 @@ ops:
       c: The Workers' Publishing House 工人出版社, ready to publish the first part of Li Jiantong's 李建彤 novel "Liu Zhidan" 《劉志丹》, prints sample copies and sends them out for review.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 278. Made public: [[w.qian-xiangli-lishi-de-bianju]], 278 (2008). See [[cal.1962-07-28.china-propaganda]]. Check: the day and the readers; the book says "in the summer of 1962" and that the sample copies went for review while the serial ran.'
       tags: [polity:prc, vis:only:prc, ok:fields-at, ok:fields-place]
+- add:
+    entry:
+      id: cal.1962-09-24.china-propaganda
+      when: Sept. 24
+      date: '1962-09-24'
+      thread: china-propaganda
+      also: [china-tenth-plenum]
+      place: peking
+      c: 'While Mao Zedong 毛澤東 speaks at the Tenth Plenum, Kang Sheng 康生 passes him a slip: "To use novels for anti-party activity is a great invention." Mao reads it out and goes on: of late much has appeared that uses literary works for counter-revolutionary activity; to overthrow a regime one must first make opinion and do ideological work, whether for revolution or counter-revolution.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 279. Made public: [[w.qian-xiangli-lishi-de-bianju]], 279 (2008). See [[cal.1962-09-24.china-leadership]]. Names: Mao Zedong, Kang Sheng. Check: the hour; the book gives none.'
+      tags: [polity:prc, vis:only:prc, name:mao-zedong, name:kang-sheng, ok:fields-place]
+- add-words:
+    id: cal.1962-09-24.china-leadership
+    after: end
+    words: ' Qian Xiangli has the Center decide on Sept. 27 to set up the two case groups; the Xi Zhongxun group is of twenty, with Kang Sheng as its head.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 279'
+- check:
+    id: cal.1962-09-24.china-leadership
+    text: 'Check: Qian Xiangli, 279, dates the Center''s decision on the two case groups Sept. 27, the last day of the plenum.'
