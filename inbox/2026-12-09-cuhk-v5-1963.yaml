@@ -47,25 +47,11 @@ ops:
       - polity:prc
 - add:
     entry:
-      id: cal.1963-02-21.china-polemic
-      when: Feb. 21
-      date: '1963-02-21'
-      thread: china-polemic
-      also:
-      - soviet-union
-      c: 'The CPSU Central Committee writes to the Chinese Central Committee and to Mao: stop the open polemic; hold bilateral talks.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 347. Names: Mao.'
-      tags:
-      - polity:ussr
-      - polity:prc
-      - name:mao-zedong
-- add:
-    entry:
       id: cal.1963-02.china-four-cleanups
-      when: Feb.
+      when: Feb., end
       date: 1963-02
       thread: china-four-cleanups
-      at: after 1963-02-25
+      at: after 1963-02-28
       c: The Jiangsu provincial committee reports to the Center on the socialist education movement. In the villages the stress is class education, the struggle of the two roads; from above to below, inside the Party first, cadres trained in tiers, positive education.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 297.'
       tags:
@@ -138,31 +124,6 @@ ops:
       - name:shuai-mengqi
 - add:
     entry:
-      id: cal.1963-03-30.china-polemic
-      when: Mar. 30
-      date: '1963-03-30'
-      thread: china-polemic
-      also:
-      - soviet-union
-      c: The CPSU Central Committee writes to the Chinese Central Committee, in five points, and invites Mao to the Soviet Union.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 349. Names: Mao.'
-      tags:
-      - polity:ussr
-      - polity:prc
-      - name:mao-zedong
-- add:
-    entry:
-      id: cal.1963-04-08.china-four-cleanups
-      when: Apr. 8
-      date: '1963-04-08'
-      thread: china-four-cleanups
-      c: 'Mao 毛泽东, hearing the Hebei provincial committee 河北省委 report, interjects: are our branch secretaries reliable? Some are not. He approves the committee''s method of settling at selected points to investigate.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 296. Check: whether this is the stop of [[cal.1963-04-08.china-leadership-6]]. Names: Mao.'
-      tags:
-      - polity:prc
-      - name:mao-zedong
-- add:
-    entry:
       id: cal.1963-04-09.china-four-cleanups
       when: Apr. 9
       date: '1963-04-09'
@@ -205,25 +166,11 @@ ops:
       also:
       - soviet-union
       c: Khrushchev 赫鲁晓夫, at the CPSU Central Committee's plenum, attacks the Chinese Central Committee sharply for sharpening the differences "to the extreme", and flatly refuses its proposals.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 350. Names: Khrushchev.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 350. Check: the day of the speech: [[cal.1963-06-21.soviet-union]] has Khrushchev speak to the plenum on the day of its resolution. Names: Khrushchev.'
       tags:
       - polity:ussr
       - polity:prc
       - name:khrushchev-nikita-s
-- add:
-    entry:
-      id: cal.1963-06-18.china-polemic-2
-      when: June 18
-      date: '1963-06-18'
-      thread: china-polemic
-      also:
-      - soviet-union
-      c: The CPSU Central Committee issues a statement charging that the Chinese letter of June 14 "distorted" the Moscow Declaration and Statement.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 350.'
-      tags:
-      - polity:ussr
-      - polity:prc
-      - ok:fields-place
 - add:
     entry:
       id: cal.1963-06-27.china-polemic
@@ -269,18 +216,7 @@ ops:
       date: '1963-07-05'
       thread: china-polemic
       c: 'The Central Committee issues a second statement: it cannot agree to the distorted charges and attacks on its statement of July 1 in the CPSU Central Committee''s statement of July 4, and charges its delegation to comment as needed at the talks.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 351.'
-      tags:
-      - polity:prc
-- add:
-    entry:
-      id: cal.1963-07-07.china-polemic
-      when: July 7
-      date: '1963-07-07'
-      thread: china-polemic
-      place: peking
-      c: Peking 北京. A mass meeting supports the expelled embassy staff and students.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 351.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 351. Check: whether this is the statement the radio broadcast at midnight, [[cal.1963-07-04.china-leadership-8]].'
       tags:
       - polity:prc
 - add:
@@ -336,17 +272,6 @@ ops:
       - name:zhou-yang
 - add:
     entry:
-      id: cal.1963-01-15.china-center
-      when: Jan. 15
-      date: '1963-01-15'
-      thread: china-center
-      c: Zhou Enlai 周恩来 drafts for the Center the notice convening the Central Work Conference.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 294. Names: Zhou Enlai.'
-      tags:
-      - polity:prc
-      - name:zhou-enlai
-- add:
-    entry:
       id: cal.1963-01-29.china-polemic
       when: Jan. 29
       date: '1963-01-29'
@@ -392,10 +317,10 @@ ops:
 - add:
     entry:
       id: cal.1963-02.china-four-cleanups-5
-      when: Feb., late
+      when: Feb., end
       date: 1963-02
       thread: china-four-cleanups
-      at: after 1963-02-25
+      at: after 1963-02-28
       c: By the end of February 76 have died in Hunan's movement; Wang Yanchun's 王延春 report says 97.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 302. Names: Wang Yanchun.'
       tags:
@@ -442,18 +367,20 @@ ops:
 - add:
     entry:
       id: cal.1963-10.china-four-cleanups
-      when: Oct.
-      date: 1963-10
+      when: 1963, fall–winter
+      date: '1963'
+      at: before 1963-09
       thread: china-four-cleanups
-      c: 'Autumn and winter: large work teams go down to the villages for the second batch of "four clean-ups" pilots.'
+      c: 'Large work teams go down to the villages for the second batch of "four clean-ups" pilots.'
       n: '[[w.qian-xiangli-lishi-de-bianju]], 308.'
       tags:
       - polity:prc
 - add:
     entry:
       id: cal.1963-10.china-four-cleanups-2
-      when: Oct.
-      date: 1963-10
+      when: 1963, fall–winter
+      date: '1963'
+      at: before 1963-09
       thread: china-four-cleanups
       c: 'Deaths in the pilots. Hubei: over 2,000 dead in the first batch; at Xiangyang 74 dead in 25 days of the second. Guangdong, in autumn and winter: 602 suicide cases, 503 dead.'
       n: '[[w.qian-xiangli-lishi-de-bianju]], 308–309.'
@@ -483,99 +410,191 @@ ops:
       - polity:prc
       - name:peng-zhen
       - ok:fields-place
+- edit:
+    id: cal.1963-06-14.china-leadership-2
+    base: 010ab8f1
+    set:
+      n: '[[w.macfarquhar-origins-of-the-cultural]], III, 403. Made public: 1989. To check: [[w.jin-1949-1989-niande-zhongguo]], 533 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 403 n.27a); [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1116 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 403 n.27b). Names: Mao Zedong.'
+    settles:
+    - 'Check: the occasion; the book gives the day only (III, 403).'
+- cite:
+    id: cal.1963-06-14.china-leadership-2
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 304 (Mao at Handan, to Lin Tie: as in Hubei, land reform not thorough in places, some changed after, rich middle peasants in power)'
+- add-words:
+    id: cal.1963-06-14.china-leadership-2
+    after: end
+    words: 'Handan 邯郸, to Lin Tie 林铁, secretary of the Hebei committee: Hebei much like Hubei, whose comrades put it at a third.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 304'
+- place:
+    id: cal.1963-06-14.china-leadership-2
+    at: handan
+    basis: c
+- names:
+    id: cal.1963-06-14.china-leadership-2
+    add: [Lin Tie]
+    tags: [name:lin-tie]
 - cite:
     id: cal.1963-01-04.china-leadership
     item: '[[w.qian-xiangli-lishi-de-bianju]], 345 (Mao reviewed the Hongqi editorial)'
+    on: 'Mao has read … to be published.'
 - cite:
     id: cal.1963-01-07.soviet-union
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 346 (Pravda article, Jan. 7)'
-- cite:
-    id: cal.1963-01-07.china-leadership-5
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 346 (Pravda article, Jan. 7)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 346 (the long article of Jan. 7, against the Chinese line)'
 - cite:
     id: cal.1963-01-09.china-leadership-3
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 343 (Man Jiang Hong)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 343 (the lyric written out for Zhou Enlai, Jan. 9)'
+    on: 'Mao writes out for Zhou Enlai … "sweep away all pests."'
 - cite:
     id: cal.1963-01-11.china-leadership-6
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 346 (Peng Zhen''s report to non-Party persons)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 346 (Peng Zhen''s report to non-Party persons: six points of difference; be ready for a split)'
+    on: 'the principled differences … great-power chauvinism;'
 - cite:
     id: cal.1963-01-16.berlin-and-vienna
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 346 (Khrushchev names China at the SED congress)'
-- cite:
-    id: cal.1963-01-17.china-leadership-3
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 346 (Khrushchev names the CCP)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 346 (the SED congress, Jan. 15–21)'
+    on: 'East Berlin, the Socialist Unity Party''s Sixth Congress.'
+- add-words:
+    id: cal.1963-01-16.berlin-and-vienna
+    after: 'East Berlin, the Socialist Unity Party''s Sixth Congress.'
+    words: 'Khrushchev names China for the first time and calls for an end to attacks between communist parties.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 346'
 - cite:
     id: cal.1963-01-18.soviet-union
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 346 (Wu Xiuquan at the congress)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 346 (the hall drowns Wu Xiuquan out; he holds on)'
+    on: 'The chair rings the bell … to the end.'
+- add-words:
+    id: cal.1963-01-18.soviet-union
+    after: 'regret again that a party''s congress is used to attack another party.'
+    words: He welcomes the proposal to stop the attacks and asks for an early world conference of the parties.
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 346'
+- add-words:
+    id: cal.1963-01-18.soviet-union
+    after: end
+    words: 'The chair then protests, "most firmly," his criticism of the Yugoslavs.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 346'
 - cite:
     id: cal.1963-01-27.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 347 (the Renmin ribao editorial)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 347 (the Renmin ribao editorial, answering the SED congress)'
+    on: 'The *Renmin ribao* editorial "Unite on the basis of the Moscow Declaration and the Moscow Statement."'
 - cite:
     id: cal.1963-02-11.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 294 (the Central Work Conference, Feb. 11–28)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 294–295 (the Central Work Conference, Feb. 11–28)'
+    on: 'The Central Work Conference opens in Peking (Feb. 11–28).'
 - cite:
     id: cal.1963-02-12.china-leadership-3
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 295 (Peng Zhen''s report, then Liu Shaoqi)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 295 (Liu Shaoqi after Peng Zhen''s report, Feb. 12)'
+    on: 'Feb. 12, after Peng Zhen''s report … will not do.'
 - cite:
     id: cal.1963-02-20.china-leadership-4
     item: '[[w.qian-xiangli-lishi-de-bianju]], 347 (the Renmin ribao prints Khrushchev''s speeches from Feb. 20)'
 - cite:
-    id: cal.1963-02-23.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 347–348 (the CPSU letter of Feb. 21)'
+    id: cal.1963-02-22.soviet-union
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 347 (the CPSU letter of Feb. 21 to the Central Committee and to Mao)'
+    on: 'It asks to stop the open polemic … between the two parties.'
 - cite:
     id: cal.1963-02-23.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 348 (Mao receives Chervonenko)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 348 (Mao to Chervonenko; "several dozen" parties, by the book)'
+    on: 'what he dislikes is Khrushchev''s call … attack China in public;'
+- cite:
+    id: cal.1963-02-23.china-leadership-2
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 348 (the first of Mao''s four "won''t"s)'
+    on: '"The sky will not fall."'
 - cite:
     id: cal.1963-02-25.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 295 (Liu Shaoqi''s report, Mao''s interjections)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 295 (Liu Shaoqi''s report, Feb. 25)'
+    on: 'Mao at the Work Conference''s plenary, to which Liu Shaoqi reports … and China''s line.'
+- add-words:
+    id: cal.1963-02-25.china-leadership
+    after: end
+    words: 'Mao also: whether China goes revisionist may go either way; some now are bought with three jin of pork and a few packs of cigarettes; socialist education in the villages digs out the roots of revisionism.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 295'
 - cite:
     id: cal.1963-02-25.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 301 (the Secretariat on Hunan and Henan)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 301 (the Secretariat on Hunan and Henan; Zhou has told Mao: pilots, no hurry)'
+    on: 'Zhou Enlai at the Secretariat. … and not to hurry;'
 - cite:
     id: cal.1963-02-27.china-leadership-2
     item: '[[w.qian-xiangli-lishi-de-bianju]], 348 (the Renmin ribao editorial of Feb. 27)'
+    on: 'The *Renmin ribao* editorial "Whence the differences? A reply to Comrade Thorez and others."'
 - cite:
     id: cal.1963-02-28.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 295 (Mao speaks on the last day)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 295 (Mao on the last day)'
+    on: 'On home affairs: take hold of socialist education, of cadres and of the masses;'
+- add-words:
+    id: cal.1963-02-28.china-leadership
+    after: 'On home affairs: take hold of socialist education, of cadres and of the masses;'
+    words: 'strike at the "black wind" blowing at us, the ox-ghosts and snake-spirits;'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 295'
 - cite:
     id: cal.1963-03-01.china-leadership-4
     item: '[[w.qian-xiangli-lishi-de-bianju]], 348 (the Hongqi article, printed Mar. 1–4)'
 - cite:
     id: cal.1963-03-08.china-leadership-4
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 348 (the Renmin ribao comment of Mar. 8)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 348 (the editorial, its day and title)'
+    on: 'The *Renmin ribao* editorial "Comment on the statement … others urged to take them.'
 - cite:
     id: cal.1963-03-08.china-leadership-3
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 348 (the reply to the CPSU)'
-- cite:
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 348–349 (the public answers held back from the reply of Mar. 9)'
+    on: 'the open polemic held back from Mar. 9.'
+- add-words:
     id: cal.1963-03-09.china
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 348 (the Chinese reply of Mar. 9)'
+    after: end
+    words: 'It welcomes talks between the two parties, renewing the proposals of the letter of Apr. 7, 1962, and holds back its public answers, keeping the right to reply.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 348–349 (the line Liu Shaoqi''s, on Mao''s view)'
 - cite:
     id: cal.1963-03.china-leadership-6
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 312 (Gao Yangwen leads a work group of fifty-odd from the Metallurgy Ministry and the Gansu committee; a Party committee first secretary and two deputies punished, one person tried)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 311–312 (the work team of the Ministry and the Gansu committee)'
+    on: 'A five-antis work team of Gansu province … in production since 1962).'
+- add-words:
+    id: cal.1963-03.china-leadership-6
+    after: 'A five-antis work team of Gansu province … in production since 1962).'
+    words: 'Gao Yangwen 高扬文, Vice-Minister of Metallurgy, leads it, some fifty strong.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 312'
+- names:
+    id: cal.1963-03.china-leadership-6
+    add: [Gao Yangwen]
+    tags: [name:gao-yangwen]
 - cite:
     id: cal.1963-03-23.china-leadership-4
     item: '[[w.qian-xiangli-lishi-de-bianju]], 296 (the Xiyang material, Mar. 23)'
-- cite:
+    on: 'The Center 中共中央, to the bureaus … cadres'' labor an important policy;'
+- add-words:
+    id: cal.1963-03-23.china-leadership-4
+    after: 'The Center 中共中央, to the bureaus … cadres'' labor an important policy;'
+    words: 'Mao heads the material: a great model, the cadres of Xiyang county at four levels all taking part in labor;'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 296'
+- add-words:
     id: cal.1963-04-02.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 349 (Zhou Enlai tells Chervonenko Mao cannot come)'
+    after: end
+    words: 'The letter sets five points for the talks and invites Mao to the Soviet Union; Zhou, at Mao''s charge, answers that Mao cannot go, for his health.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 349 (the letter of Mar. 30; Zhou''s answer, Apr. 2)'
+- names:
+    id: cal.1963-04-02.china-leadership
+    add: [Mao Zedong]
+    tags: [name:mao-zedong]
 - cite:
     id: cal.1963-04-04.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 349 (the CPSU letter printed in full)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 349 (the CPSU letter printed in full, Apr. 4)'
+- add-words:
+    id: cal.1963-04-08.china-leadership-6
+    after: end
+    words: 'Hearing the Hebei Committee, he asks whether the branch secretaries are reliable: some are not; he approves its settling at chosen points to investigate.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 296 (Apr. 8)'
 - cite:
     id: cal.1963-04-10.china-four-cleanups
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 296 (Song Renqiong''s report of Apr. 10)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 296 (Song Renqiong''s report and its day)'
+    on: date
 - cite:
     id: cal.1963-04-17.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 349 (Mao to Deng and others, to Hangzhou)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 349 (Mao, through Lin Ke, calls Deng and the three to Hangzhou; no days given)'
+    on: 'Mao asks Lin Ke … the reply to the Soviet letter.'
 - cite:
     id: cal.1963-04-25.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 296 (Mao tells Zhou Enlai these papers are worth noting)'
-- cite:
-    id: cal.1963-05-02.china-leadership-8
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 296 (Peng Zhen drafts, Mao revises the comment; "socialist education is a big matter")'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 296 (Mao at Shanghai to Zhou Enlai: the reports worth noting)'
+    on: 'also points to reports … worth attention.'
 - cite:
     id: cal.1963-05-07.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 298 (the Hangzhou meeting)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 298 (Mao at the Hangzhou meeting, May 7)'
+    on: 'Shorter and graver; … cadres in labor;'
 - cite:
     id: cal.1963-05-08.china-leadership-3
     item: '[[w.qian-xiangli-lishi-de-bianju]], 298 (the Hunan reports)'
@@ -584,49 +603,89 @@ ops:
     item: '[[w.qian-xiangli-lishi-de-bianju]], 298 (the Zhejiang materials)'
 - cite:
     id: cal.1963-05-10.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 299 (Zhou Enlai at the Hangzhou meetings, May 10–11; he asks for "95 percent")'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 299 (Zhou Enlai comes to Hangzhou May 10 to report on the Yuejin)'
+    on: 'Mao hears Zhou Enlai on the loss … changes to the rural decision.'
 - cite:
     id: cal.1963-05-10.china-leadership-4
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 299 (the First Ten Points)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 296 (the Center''s instruction on the Northeast and Henan reports)'
+    on: 'The Center 中共中央 issues to the bureaus … isolating the very few.'
 - cite:
     id: cal.1963-05-18.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 299 (the Politburo meeting of May 18)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 299 (Zhou presiding at Mao''s charge; small changes)'
+    on: 'The Politburo, 36 attending, … adopts the draft decision;'
 - cite:
     id: cal.1963-05-20.china-leadership-5
     item: '[[w.qian-xiangli-lishi-de-bianju]], 299–300 (the First Ten Points, issued May 20)'
+    on: 'The Center 中共中央 issues the decision … to beat them back.'
 - cite:
     id: cal.1963-05-22.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 313 (Mao and Wilcox, May 22; the book here puts the talk at Wuhan, and at 349 at Hangzhou)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 349 (Wilcox comes to Hangzhou; Mao sets out the origin of the differences)'
+    on: 'Mao receives V. G. Wilcox … letter of Mar. 30;'
+- add-words:
+    id: cal.1963-05-22.china-leadership
+    after: end
+    words: 'Mao also: some in the party want "three conciliations and one less," with imperialism, the reactionaries and the revisionists, and less aid to the peoples of Asia, Africa and Latin America; that is the revisionist line.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 313'
 - cite:
     id: cal.1963-05-29.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 301 (Zhou Enlai''s reports of May 29 and June 13, which the book titles "A campaign against bureaucratism"; twenty forms of bureaucratism)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 301 (twenty forms of bureaucracy; the five hurdles)'
+    on: 'Bureaucracy, the political disease … for leading cadres.'
 - cite:
     id: cal.1963-06-14.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 350 (the reply of June 14, published June 17)'
-- cite:
-    id: cal.1963-06-14.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 304 (Mao at Handan, with Lin Tie: about a third, as in Hubei)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 350 (the reply of June 14; Mao set its title)'
+    on: 'The Central Committee''s reply … letter of Mar. 30, 1963."'
 - cite:
     id: cal.1963-06-17.china-leadership-3
     item: '[[w.qian-xiangli-lishi-de-bianju]], 350 (published June 17)'
+    on: 'The *Renmin ribao* prints the Proposal in full, … with the Chinese;'
+- add-words:
+    id: cal.1963-06-18.soviet-union
+    after: end
+    words: It charges that the Chinese letter distorts the Moscow Declaration and the Moscow Statement.
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 350'
 - cite:
     id: cal.1963-06-21.soviet-union
     item: '[[w.qian-xiangli-lishi-de-bianju]], 350 (the plenum''s resolution, published June 21)'
-- cite:
+    on: 'The CPSU Central Committee, meeting in plenum, … to set out and defend it.'
+- add-words:
     id: cal.1963-07-01.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 307 (Li Fuchun raises the differences in the Politburo; Mao decides on three more years of adjustment)'
+    after: end
+    words: 'Li Fuchun 李富春 brings to it the two views of the plan conference; Mao decides on three more years of adjustment.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 307'
+- names:
+    id: cal.1963-07-01.china-leadership
+    add: [Li Fuchun, Mao Zedong]
+    tags: [name:li-fuchun, name:mao-zedong]
 - cite:
     id: cal.1963-07-01.china-leadership-4
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 350 (the statement naming the delegation)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 350 (the statement naming the delegation; the right to answer kept)'
+    on: 'The Central Committee''s statement names … the right to answer later.'
 - cite:
     id: cal.1963-07-04.china-leadership-5
     item: '[[w.qian-xiangli-lishi-de-bianju]], 302 (Peng Zhen''s report to Mao, July 4, after his tour of eight provinces)'
-- cite:
+- follows:
+    id: cal.1963-07-04.china-leadership-9
+    add: [cal.1963-07-04.china-polemic]
+- check:
     id: cal.1963-07-05.china
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 351 (the delegation reaches Moscow, July 5)'
+    text: 'Check: Qian Xiangli (351–352) has the delegation reach Moscow July 5 and the talks open July 6, Suslov speaking first: see [[cal.1963-07-06.china-leadership-2]].'
+- cite:
+    id: cal.1963-07-05.china-leadership-4
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 351 (the delegation reaches Moscow July 5; not the times)'
+    on: 'The Chinese delegation, Yang Shangkun 杨尚昆 with it, flies … reaches Moscow at 7:40 p.m.'
 - cite:
     id: cal.1963-07-06.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 352 (first of nine sessions)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 352 (first of nine meetings; Suslov speaks)'
+    on: 'The first meeting of the Chinese and Soviet parties'' talks.'
+- add-words:
+    id: cal.1963-07-06.china-leadership-2
+    after: 'The first meeting of the Chinese and Soviet parties'' talks.'
+    words: 'At the start, on Suslov''s proposal, five points of procedure are agreed: the delegations to speak in turn, without interrupting, and to give out no news of the talks before they end.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 352'
+- cite:
+    id: cal.1963-07-07.china-leadership-4
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 351 (a mass meeting in Peking for the five expelled, July 7)'
+    on: date
 - cite:
     id: cal.1963-07-09.soviet-union
     item: '[[w.qian-xiangli-lishi-de-bianju]], 351 (the CPSU statement of July 9)'
@@ -635,106 +694,177 @@ ops:
     item: '[[w.qian-xiangli-lishi-de-bianju]], 351 (the Chinese statement of July 10)'
 - cite:
     id: cal.1963-07-10.china-leadership-3
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 352 (the session of July 10)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 352 (the third meeting, Suslov speaking)'
+    on: 'Third meeting.'
 - cite:
-    id: cal.1963-07-14.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 352 (the Open Letter)'
+    id: cal.1963-07-14.soviet-union
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 352 (the Open Letter published July 14, during the talks)'
+    on: 'The CPSU Central Committee''s Open Letter … beside it.'
 - cite:
     id: cal.1963-07-15.china-leadership-4
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 352 (the session of July 15)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 352 (the sixth meeting, Peng Zhen speaking)'
+    on: 'Sixth meeting.'
 - cite:
     id: cal.1963-07-19.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 353 (the session of July 19)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 352–353 (the eighth meeting, Kang Sheng speaking; Deng proposes a pause)'
+    on: 'The Chinese delegation''s fourth speech … proposes a recess;'
 - cite:
     id: cal.1963-07-20.china-leadership-3
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 353 (the ninth session)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 352–353 (the ninth meeting)'
+    on: 'Ninth meeting.'
 - cite:
     id: cal.1963-07-20.china-leadership-5
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 353 (the delegation flies home)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 353 (that night; two planes)'
+    on: 'The Chinese delegation leaves for home at 11 p.m., in two planes.'
 - cite:
     id: cal.1963-07-20.china-leadership-6
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 358 (the decision to print the Open Letter)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 358 (the Open Letter and the Proposal printed again)'
+    on: 'The *Renmin ribao* prints the CPSU''s Open Letter, with the Chinese Proposal of June 14, and a long editors'' note.'
 - cite:
     id: cal.1963-07-21.china-leadership
     item: '[[w.qian-xiangli-lishi-de-bianju]], 353–354 (the airport welcome; Mao hears the delegation)'
+    on: 'Peking, afternoon. … are at the airport.'
 - cite:
     id: cal.1963-07-25.testing
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 355–356 (the treaty: the book gives July 25 as the day it was signed)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 355–356 (the treaty leaves out underground tests; the book gives July 25 as the day it was signed)'
+    on: 'Underground tests left out;'
 - cite:
     id: cal.1963-07-30.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 307 (Deng Xiaoping: three more years of adjustment)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 307 (Deng Xiaoping at the forum on industry)'
+    on: 'Deng Xiaoping 邓小平 presides at a meeting, a free talk on industry;'
+- add-words:
+    id: cal.1963-07-30.china-leadership
+    after: end
+    words: 'Deng conveys the Center''s instruction: three more years of adjustment, to consolidate, fill out and raise, and to prepare the Third Five-Year Plan.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 307'
 - cite:
     id: cal.1963-07-31.china
     item: '[[w.qian-xiangli-lishi-de-bianju]], 357 (the Chinese government''s statement)'
+    on: 'The government''s statement rejects … destruction of nuclear weapons.'
 - cite:
     id: cal.1963-08-02.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 357 (Zhou Enlai''s letter and the editorial)'
-- cite:
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 357 (Zhou Enlai''s letter)'
+- add-words:
     id: cal.1963-08-04.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 304 (Mao and the Japanese Communist Party leader)'
-- cite:
-    id: cal.1963-08-10.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 357 (Aug. 10)'
+    after: end
+    words: 'And: in the villages a third of the production teams are still in the hands of the enemy and his allies.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 304 (the visitor''s name printed 藏厚雄人)'
 - cite:
     id: cal.1963-09-06.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 302 (the September Central Work Conference)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 302 (the September Central Work Conference drafts the Later Ten Points)'
+    on: 'the conference drafts "Some concrete policy questions of the rural socialist education movement."'
+- add-words:
+    id: cal.1963-09-06.china-leadership
+    after: 'the conference drafts "Some concrete policy questions of the rural socialist education movement."'
+    words: 'Deng Xiaoping and Tan Zhenlin 谭震林 preside over it; Tian Jiaying 田家英 holds the pen.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 302'
+- names:
+    id: cal.1963-09-06.china-leadership
+    add: [Tan Zhenlin, Tian Jiaying]
+    tags: [name:tan-zhenlin, name:tian-jiaying]
 - cite:
     id: cal.1963-09-06.china-leadership-5
     item: '[[w.qian-xiangli-lishi-de-bianju]], 358 (the first commentary)'
+    on: 'The editorial departments … and ourselves."'
 - cite:
     id: cal.1963-09-09.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 304 (Mao and the New Zealand party chairman)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 304 (Mao and the New Zealand party chairman, Sept. 9)'
+    on: 'Mao receives Williams (威廉斯), chairman of the New Zealand Communist Party;'
+- cite:
+    id: cal.1963-09-09.china-leadership
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 304 (the masses to be roused from above and below)'
+    on: 'only the masses can clean them out.'
+- add-words:
+    id: cal.1963-09-09.china-leadership
+    after: 'only the masses can clean them out.'
+    words: 'A base to rely on: in the villages the poorer peasants, in the offices most of the staff and the lower cadres.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 304'
 - cite:
     id: cal.1963-09-13.china-leadership-3
     item: '[[w.qian-xiangli-lishi-de-bianju]], 359 (the second commentary)'
+    on: 'The *Renmin ribao* and *Hongqi* print the second commentary on the CPSU Open Letter, "On the question of Stalin."'
 - cite:
     id: cal.1963-09-19.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 308 (Zhou Enlai at the Central Work Conference)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 308 (Zhou Enlai at the Central Work Conference, on the disasters)'
+    on: 'Zhou Enlai at the Central work conference on several important home questions: grain, cotton, relief, the plan.'
+- add-words:
+    id: cal.1963-09-19.china-leadership
+    after: end
+    words: 'Three more years of adjustment, also to clear the debt to the Soviet Union; the Third Five-Year Plan from 1966.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 308'
 - cite:
     id: cal.1963-09-26.china-leadership-4
     item: '[[w.qian-xiangli-lishi-de-bianju]], 359 (the third commentary)'
-- cite:
+    on: 'The *Renmin ribao* and *Hongqi* print the third commentary, "Is Yugoslavia a socialist country?"'
+- add-words:
     id: cal.1963-10-02.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 304 (Mao and Balluku)'
+    after: end
+    words: 'In peacetime revisionism is bound to appear; the party is not pure, some of its organizations held by the enemy; without action, in ten years China too will have revisionism.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 304'
 - cite:
     id: cal.1963-10-05.china-leadership-2
     item: '[[w.qian-xiangli-lishi-de-bianju]], 303 (the draft sent to Mao)'
 - cite:
     id: cal.1963-10-22.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 359 (the fourth commentary)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 359 (the fourth commentary, its title)'
+    on: 'The *Renmin ribao* and *Hongqi* print the fourth commentary, "Apologists of neo-colonialism," after a halt of four weeks over National Day.'
 - cite:
     id: cal.1963-10-25.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 303 (Mao''s instruction to publicize both documents)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 303 (Mao''s instruction to publicize both documents; no day given)'
+    on: 'Mao drafts the Central Committee''s notice … to discuss;'
 - cite:
     id: cal.1963-10-31.china-leadership-6
     item: '[[w.qian-xiangli-lishi-de-bianju]], 303 (the Politburo meeting, Liu Shaoqi presiding)'
+    on: 'Liu Shaoqi presides at a Politburo meeting, which takes up the sixth draft of "Some concrete policies in the rural socialist education movement (draft)."'
+- cite:
+    id: cal.1963-10-31.china-leadership-6
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 303 (passed in principle)'
+    on: 'the draft is passed in substance.'
 - cite:
     id: cal.1963-11-01.china-leadership-3
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 303 (Liu Shaoqi reports to Mao at Shanghai)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 303 (Shanghai, Nov. 1)'
+    on: place
+- check:
+    id: cal.1963-11-01.china-leadership-3
+    text: 'Check: Qian Xiangli (303) has Liu Shaoqi go to Shanghai Nov. 1 to report to Mao, and Deng Xiaoping then preside over a further revision.'
 - cite:
     id: cal.1963-11-04.china-leadership-3
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 303 (Tian Jiaying to Shanghai)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 303 (Tian Jiaying takes it to Mao at Shanghai)'
+- place:
+    id: cal.1963-11-04.china-leadership-3
+    at: shanghai
+    basis: n
 - cite:
     id: cal.1963-11-14.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 303 (the enlarged Politburo)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 303 (the Later Ten Points adopted)'
+    on: 'The enlarged Politburo, Liu Shaoqi presiding, … and rightists.'
 - cite:
     id: cal.1963-11.china-leadership-3
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 309–310 (Wang Guangmei at Taoyuan)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 309 (Wang Guangmei, as Dong Pu, at Taoyuan)'
+    on: 'Wang Guangmei, as Dong Pu, … Tangshan district.'
 - cite:
     id: cal.1963-11-19.china-leadership
     item: '[[w.qian-xiangli-lishi-de-bianju]], 359 (the fifth commentary)'
+    on: 'The *Renmin ribao* and *Hongqi* print the fifth commentary, "The two lines on the question of war and peace."'
 - cite:
     id: cal.1963-12-12.china-leadership-5
     item: '[[w.qian-xiangli-lishi-de-bianju]], 359 (the sixth commentary)'
+    on: 'The *Renmin ribao* and *Hongqi* print the sixth commentary, "Two fundamentally opposed policies of peaceful coexistence."'
 - cite:
     id: cal.1963-12-14.china-leadership-4
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 304 (Mao to Lin Biao)'
-- cite:
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 304 (Mao to Lin Biao: the army to publicize the two documents)'
+    on: 'The army to do likewise: … with discussion;'
+- check:
     id: cal.1963-11-16.china-leadership-3
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 303 (the notice publicizing both documents; the book dates Mao''s approval Nov. 15)'
+    text: 'Check: Qian Xiangli (304) has Mao write the Center''s instruction on publicizing the two documents on Nov. 15.'
+- cite:
+    id: cal.1963-01-15.china-leadership
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 294–295 (Zhou drafts the notice, Jan. 15; four items of work on the agenda)'
+    on: 'Zhou Enlai drafts the Central Committee''s notice calling a Central work conference for mid-February: the 1963 state plan;'
 - cite:
     id: cal.1963-01-22.testing
     item: '[[w.qian-xiangli-lishi-de-bianju]], 355 (Kennedy at a White House meeting in January: a ban touching only the US and the USSR means little, one that could affect China is worth much)'
+    on: 'Kennedy on the test ban: important for one reason, "Chicom."'
 - cite:
     id: cal.1963-06-06.china
     item: '[[w.qian-xiangli-lishi-de-bianju]], 356 (the Chinese memorandum of June 6)'
@@ -744,18 +874,23 @@ ops:
 - cite:
     id: cal.1963-07-02.testing
     item: '[[w.qian-xiangli-lishi-de-bianju]], 356 (Khrushchev at Berlin, July 2)'
+    on: 'Khrushchev in East Berlin: the Soviet Union willing to conclude an agreement banning tests in the atmosphere, outer space and under water;'
 - cite:
     id: cal.1963-07-15.testing-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 357 (the State Department cable to Harriman)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 357 (the cable to Harriman of July 15, on China)'
+    on: 'Kennedy to Harriman, by cable 191, … first meeting suggest";'
 - cite:
     id: cal.1963-06-20.testing
     item: '[[w.qian-xiangli-lishi-de-bianju]], 337–338 (the hot line, put at "June" by the book)'
+    on: 'Hot line.'
 - cite:
     id: cal.1963-02-20.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 294 (the Hebei committee''s report)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 294–295 (Mao has the Hebei and Hunan reports printed for the conference)'
+    on: 'Mao, on the Hebei 河北 committee''s report … print it for the conference;'
 - cite:
     id: cal.1963-02.china-leadership-2
     item: '[[w.qian-xiangli-lishi-de-bianju]], 344 (the drafting group named)'
+    on: 'The Standing Committee, Mao back … as he pleases.'
 - check:
     id: cal.1963-10-25.china-leadership
     text: 'Check: Qian Xiangli (303) has Mao''s instruction to publicize both documents sent from Wuhan, late October; the entry has it at Changsha.'
@@ -776,4 +911,7 @@ ops:
     text: 'Check: Qian Xiangli (296) has Peng Zhen draft the comment on the Northeast and Henan reports on May 2 and Mao revise it; the entry has Mao draft it.'
 - check:
     id: cal.1963-03.china-leadership-6
-    text: 'Check: Qian Xiangli (312) has the group fifty-odd strong, Gao Yangwen leading, from the Ministry and the Gansu committee, as MacFarquhar does; Dikötter has 1,500 from Peking.'
+    text: 'Check: Qian Xiangli (312) has the team fifty-odd strong under Gao Yangwen, sent by the Ministry and the Gansu committee, as MacFarquhar does; Dikötter (22) has 1,500 sent from Peking.'
+- check:
+    id: cal.1963-05-08.china-leadership-3
+    text: 'Check: Qian Xiangli (298) has Mao, on May 8, issue the two Hunan reports together with four documents of *Zhongnan tongxun* 中南通讯, from Henan, Hubei and Hunan, under one comment.'
