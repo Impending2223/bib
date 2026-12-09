@@ -5050,17 +5050,24 @@ entries:
     place: shaoshan
     thread: china-leadership
     c: Shaoshan 韶山. In the afternoon Mao 毛泽东 goes by car from Changsha 长沙 to the Dishuidong 滴水洞 and stays there eleven days, reading each day the many papers sent from Peking.
-    n: '[[w.mao-zedong-zhuan]], VI, ch. 74 (the day after the arrival at Changsha, in the afternoon 下午; eleven days, by the book, to June 28). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 74). To check: [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. See [[cal.1966-06-15.china-leadership]]. Names: Mao Zedong.'
+    n: '[[w.mao-zedong-zhuan]], VI, ch. 74 (the day after the arrival at Changsha, in the afternoon 下午; eleven days, by the book, to June 28). [[w.zhisui-private-life-of-chairman]], 459–60. Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 74). Check: Li Zhisui (459) has the party arrive at Shaoshan on June 18; the entry has June 17. To check: [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. See [[cal.1966-06-15.china-leadership]]. Names: Mao Zedong.'
     src:
       c: 85473f3a
       rows:
         - 'w.mao-zedong-zhuan VI, ch. 74: all'
+        - 'w.zhisui-private-life-of-chairman 459–60: place'
     tags: [polity:prc, name:mao-zedong, vis:only:prc]
     time_range:
       - 1966-06-17T04:00Z
       - 1966-06-17T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+    variants:
+      - field: date
+        value: '1966-06-18'
+        witness: w.zhisui-private-life-of-chairman
+        reads: the party arrives at Shaoshan June 18, and leaves for Wuhan June 28
+        at: 459, 461
   - id: cal.1966-06-17.vietnam-saigon
     when: June 17
     date: '1966-06-17'
@@ -8330,12 +8337,13 @@ entries:
       - wuhan
     thread: china-mao
     c: Mao 毛泽东 leaves Shaoshan 韶山 in the morning and goes by Changsha 长沙 to Wuhan 武汉.
-    n: '[[w.mao-zedong-zhuan]], VI, ch. 74 (the morning 上午). [[w.jian-zhou-enlai]], 546 (at the end of June Mao moves to Wuhan). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 74). To check: [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. See [[cal.1966-06-17.china-leadership-9]]. Names: Mao Zedong.'
+    n: '[[w.mao-zedong-zhuan]], VI, ch. 74 (the morning 上午). [[w.jian-zhou-enlai]], 546 (at the end of June Mao moves to Wuhan); [[w.zhisui-private-life-of-chairman]], 461. Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 74). To check: [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. See [[cal.1966-06-17.china-leadership-9]]. Names: Mao Zedong.'
     src:
       c: a34274c1
       rows:
         - 'w.mao-zedong-zhuan VI, ch. 74: all'
         - 'w.jian-zhou-enlai 546: ?'
+        - 'w.zhisui-private-life-of-chairman 461: date'
     tags: [polity:prc, name:mao-zedong, vis:only:prc]
     time_range:
       - 1966-06-27T22:00Z
