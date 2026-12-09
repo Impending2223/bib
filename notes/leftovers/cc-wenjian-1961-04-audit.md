@@ -82,6 +82,6 @@ All 16 claims were dropped with `./bib ledger drop`.
 
 ## What waits
 
-- Checks on the entries, for other records to settle: the days of the undated reports and states, and the places of the ministries, set at Peking by ruling 126.
+- Checks on the entries, for other records to settle: the days of the reports and states entered "By" the forwarding's day, and the places of the ministries, set at Peking (ruling 126).
 - Whether the national planning conference is the Ninth; whether Deng's instruction is that of Jan. 24; the subject of the telephone conference of Apr. 16.
 - Under R0 nothing was disregarded but what R1 excludes: the 1955 cooperative-fund loans and the Bank's credit system of 1958 stand only as figures in the lines, before the span.
