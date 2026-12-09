@@ -38,12 +38,12 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 3. `./bib check`, a background build, a PR to main, and its merge: running in the background from Dec. 8, 6:15 p.m. (ruling 143; the session's `shipit.sh`, in a worktree at the branch head). Item 7, the read flags, next (ruling 143), then items 4–6.
 
 **B. Ruling 115's item 1: the script jobs** (no readers; nothing else heavy running beside them).
-4. Transliterated names in italics with no dot in their characters (about 832 phrases): mark the names a script can tell from titles.
+4. Transliterated names in italics with no dot in their characters (about 832 phrases): mark the names a script can tell from titles. Items 4–6 running from Dec. 8, 6:30 p.m.: one agent, by script; its note `notes/proposals/script-jobs-4-6.md`.
 5. "Mrs." and "Col." with a remap.
 6. The time-of-day pass.
 
 **C. Layout** (the owner, Dec. 8: the layout items and queued requests take priority over current reading and over the trial).
-7. Read flags (`notes/proposals/read-flags.md`): marked read by reading, unread counts at every heading, no bulk buttons; a preview to the owner before it reaches the site.
+7. Read flags (`notes/proposals/read-flags.md`): marked read by reading, unread counts at every heading, no bulk buttons; a preview to the owner before it reaches the site. Running from Dec. 8, 6:25 p.m.: an agent builds it and a preview (`notes/proposals/read-flags-preview.md`).
 8. A *Renmin ribao* and a *Cankao xiaoxi* link for each day, as for the *Times* (the owner, Dec. 3).
 
 **D. The queued requests, in the order received** (all in `notes/owner-brief.md`, Dec. 3–6). Six of them need a reading pass (12, 16, 21, 22, 23, 30, each marked *reading after the trial*): their scripted and cataloguing parts are done here, their reading pass in F.
