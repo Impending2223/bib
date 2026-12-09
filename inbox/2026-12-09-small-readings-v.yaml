@@ -1,34 +1,135 @@
 patch: 2026-12-09-small-readings-v
-by: 'reader v (small readings: the First Committee, Apr. 15 and 17, 1961, the pages left; the 1962nd of Sept. 20, 1961)'
+by: 'reader v (small readings: the First Committee, Apr. 15 and 17, 1961, the pages left; the 1162nd of Sept. 20, 1961); corrected and added to by the audit'
 ops:
-- add-words:
-    id: cal.1961-04-15.cuba-2
-    after: end
-    words: 'Stevenson: the two planes landed in Florida were Cuban Air Force planes, flown by pilots who apparently defected; one pilot says he was one of the twelve B-26 pilots left, strafed the San Antonio airfield, and landed at Miami short of fuel; the planes will be impounded. Guatemala''s Santiso Gálvez denies that troops are trained there. Roa: aircraft are painted with the markings of the country to be attacked; B-26s with Cuban markings stand at Retalhuleu. Zorin cites the *New York Times* of Apr. 14: the exile leaders say Kennedy''s statement has not changed their preparations. Morocco''s Ben Aboud: the first duty is peace under the Charter. The meeting rises at 4:30 p.m.'
-    text: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 56, paras. 8–17'
+- add:
+    entry:
+      id: cal.1961-04-14.cuba-bay-of-pigs-4
+      when: Apr. 14
+      date: '1961-04-14'
+      thread: cuba-bay-of-pigs
+      also: [press-and-broadcasting]
+      c: 'Szulc in the *New York Times*: the Cuban rebel leaders in Florida say Kennedy''s statement of Apr. 12 has not changed their military preparations, which go on, and the usual help still comes. By Zorin''s account at the U.N., Apr. 15.'
+      n: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 56, para. 14 (Zorin). To check: Tad Szulc, [*New York Times*, Apr. 14, 1961](https://timesmachine.nytimes.com/timesmachine/1961/04/14/issue.html). Names: Szulc, Kennedy, Zorin. Check: the article''s title, page and dateline; the leaders, whom Zorin does not name.'
+      tags:
+      - name:szulc-tad
+      - name:kennedy-john-f
+      - name:zorin-valerian
+- add:
+    entry:
+      id: cal.1961-04-15.cuba-bay-of-pigs-7
+      when: Apr. 15
+      date: '1961-04-15'
+      thread: cuba-bay-of-pigs
+      follows:
+      - cal.1961-04-15.cuba
+      c: 'The pilot of the B-26 landed at Miami says he was one of the twelve B-26 pilots left in Castro''s air force after Díaz Lanz''s defection and the purges; he and three others had planned for months to escape, and moved at once on suspecting that one of them had been betrayed to Cuban intelligence. He took off on a routine patrol from San Antonio de los Baños, the other two from Ciudad Libertad, made two strafing runs on the planes at the San Antonio airfield, and, short of fuel, came down at Miami. By Stevenson''s account at the U.N.'
+      n: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 56, para. 9. See [[cal.1961-04-15.cuba]]. Names: Stevenson. Check: the pilot''s name, and where and to whom he spoke; the record gives neither. Check: which Díaz Lanz; the record gives no given name.'
+      tags:
+      - name:stevenson-adlai-e
+      - ok:name-untagged
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1961-04-15.cuba-bay-of-pigs-8
+      when: Apr. 15
+      date: '1961-04-15'
+      thread: cuba-bay-of-pigs
+      follows:
+      - cal.1961-04-15.cuba
+      c: 'Steps taken to impound the two Cuban B-26s landed in Florida; they will not be let take off for Cuba. By Stevenson''s account at the U.N.'
+      n: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 56, para. 10. See [[cal.1961-04-15.cuba]]. Names: Stevenson. Check: who ordered it, and where; the record names no one.'
+      tags:
+      - name:stevenson-adlai-e
+- add:
+    entry:
+      id: cal.1961-04-15.cuba-bay-of-pigs-9
+      when: By Apr. 15
+      date: '1961-04-15'
+      thread: cuba-bay-of-pigs
+      c: 'The United States keeps watch on the airfields of the Southeast to prevent take-offs for Cuba. By Stevenson''s account at the U.N.'
+      n: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 56, para. 8 ("perpetual surveillance"). Names: Stevenson. Check: the day it began, and who keeps it.'
+      tags:
+      - name:stevenson-adlai-e
+- add:
+    entry:
+      id: cal.1961-04-15.cuba-bay-of-pigs-10
+      when: By Apr. 15
+      date: '1961-04-15'
+      place: retalhuleu
+      thread: cuba-bay-of-pigs
+      also: [latin-america]
+      c: 'Many B-26s of the invasion force, in Cuban markings, at Retalhuleu airport, Guatemala. By Roa''s account at the U.N.'
+      n: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 56, para. 12. Names: Roa. Check: the day; Roa gives no source.'
+      tags:
+      - name:roa-y-garcia-raul
+- add:
+    entry:
+      id: cal.1961-04-15.cuba-bay-of-pigs-11
+      when: By Apr. 15
+      date: '1961-04-15'
+      thread: cuba-bay-of-pigs
+      also: [press-and-broadcasting, latin-america]
+      c: 'Newspaper and broadcast reports: Guatemala one of the bridgeheads for the invasion of Cuba organized by the U.S. Government. By Roa''s account at the U.N.'
+      n: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 56, para. 12. Names: Roa. Check: the papers and broadcasts, and their days.'
+      tags:
+      - name:roa-y-garcia-raul
 - add:
     entry:
       id: cal.1961-04-17.africa
       when: Apr. 17
       date: '1961-04-17'
+      time_range:
+      - 1961-04-18T01:30Z
+      - 1961-04-18T02:35Z
+      time_zone: America/New_York
+      range_basis: record
       place: nyc
       thread: africa
       also: [united-nations]
-      c: 'The U.N. First Committee, on a U.N. programme for independence and development in Africa. Portugal''s Pinto Bull: aid must not bring political doctrines or the fall of other systems; Portugal''s multiracial communities are its experience to offer; Portuguese Africa doubled capital-goods imports and extractive output in 1953–58; the U.N. may not impose its will where it has no jurisdiction. Sudan''s Adeel: Portugal is not an African country and is not entitled to speak for Africa.'
-      n: 'U.N. doc. [A/C.1/SR.1152](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1152&l=en&t=pdf), 67–68, paras. 8–13 (Monday, Apr. 17, 1961; agenda item 88, resumed from the 1147th meeting). Names: Adeel. Check: the Portuguese speaker''s given name, which the record does not print.'
+      c: 'The U.N. First Committee, on a U.N. programme for independence and development in Africa. Portugal''s Pinto Bull: aid may serve new markets or the downfall of other systems; Africa''s issue is social justice, not imported ideologies or imposed political systems; a programme must make or keep multiracial societies, and Portugal, whose communities of races live in harmony, has the experience. Aid best through an international body, but of no use unless commodity prices are stabilized. Portuguese Africa doubled capital-goods imports and extractive output under its plan of 1953–58. Portugal will cooperate, but will not let the U.N. impose its will where it has no jurisdiction. Sudan''s Adeel: Portugal, not an African country, not entitled to speak for Africa.'
+      n: 'U.N. doc. [A/C.1/SR.1152](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1152&l=en&t=pdf), 67–68, paras. 8–13 (Monday, Apr. 17, 1961, "at 8.30 p.m."; agenda item 88, resumed from the 1147th meeting). The range is the sitting''s, 8:30 to 9:35 p.m.; the record gives the item no hour of its own. Names: Adeel. Check: the Portuguese speaker''s given name, which the record does not print.'
       tags:
       - name:omar-abdel-hamid-adeel
+      - ok:name-untagged
+- add:
+    entry:
+      id: cal.1961-04-17.africa-2
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: africa
+      c: 'The first issue of the *Economic Bulletin for Africa* gives the details of Portuguese Africa''s second development plan. By Portugal''s Pinto Bull at the U.N.'
+      n: 'U.N. doc. [A/C.1/SR.1152](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1152&l=en&t=pdf), 68, para. 11. Check: the issue''s day; the plan''s terms.'
+      tags:
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1961-04-17.korea
       when: Apr. 17
       date: '1961-04-17'
+      time_range:
+      - 1961-04-18T01:30Z
+      - 1961-04-18T02:35Z
+      time_zone: America/New_York
+      range_basis: record
       place: nyc
       thread: korea
       also: [united-nations]
-      c: 'The U.N. First Committee, on the Korean question. By its decision of the 1148th meeting the Chairman invites the Republic of Korea''s representative, Yil Hyung Chyung, and the chairman of the U.N. Commission for the Unification and Rehabilitation of Korea, Juan Arreglado, to the table. He draws attention to a statement of the North Korean foreign minister (A/C.1/838). The meeting rises at 9:35 p.m.'
-      n: 'U.N. doc. [A/C.1/SR.1152](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1152&l=en&t=pdf), 68, paras. 14–15 (Monday, Apr. 17, 1961; agenda item 21). Check: the delegate''s name as the record prints it; the two have no name entry.'
-      tags: [ok:fields-time, ok:name-untagged]
+      follows:
+      - cal.1961-04-17.africa
+      c: 'The U.N. First Committee, on the Korean question. Under the Committee''s decisions of its 1148th meeting the Chairman, Czechoslovakia''s Karel Kurka, invites to the table the Republic of Korea''s representative, Yil Hyung Chyung, and the chairman of the U.N. Commission for the Unification and Rehabilitation of Korea, Juan Arreglado. He draws attention to a statement of North Korea''s Minister for Foreign Affairs (A/C.1/838).'
+      n: 'U.N. doc. [A/C.1/SR.1152](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1152&l=en&t=pdf), 68, paras. 14–15 (Monday, Apr. 17, 1961, "at 8.30 p.m."; agenda item 21, resumed from the 1148th meeting; "The meeting rose at 9.35 p.m."). The range is the sitting''s; the record gives the item no hour of its own. Names: Yil Hyung Chyung. Check: whether Yil Hyung Chyung is the Foreign Minister the tree names Chyung Il Hyung ([[cal.1960-10-25.korea]]).'
+      tags:
+      - name:yil-hyung-chyung
+      - ok:name-untagged
+- add:
+    entry:
+      id: cal.1961-04-17.korea-2
+      when: By Apr. 17
+      date: '1961-04-17'
+      thread: korea
+      also: [united-nations]
+      c: 'North Korea''s Minister for Foreign Affairs, a statement on the Korean question, circulated to the U.N. First Committee as A/C.1/838. By the Committee''s record.'
+      n: 'U.N. doc. [A/C.1/SR.1152](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1152&l=en&t=pdf), 68, para. 15. To check: U.N. doc. A/C.1/838. Check: the minister, the day and the terms; the record gives none of them.'
 - add:
     entry:
       id: cal.1961-09-20.united-nations
@@ -38,6 +139,25 @@ ops:
       time_zone: America/New_York
       place: nyc
       thread: united-nations
-      c: 'The U.N. First Committee, 11:50 a.m., opening meeting of the sixteenth session, Tunisia''s Mongi Slim acting Chairman. El Salvador''s Urquía nominates Argentina''s Mario Amadeo for Chairman; Senegal''s Diop and Morocco''s Benhima support him. Amadeo is elected by acclamation. The meeting rises at 12:05 p.m.'
-      n: 'U.N. doc. [A/C.1/SR.1162](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1162&l=en&t=pdf), 1, paras. 1–2 (Wednesday, Sept. 20, 1961, "at 11.50 a.m."). The time is the meeting''s opening. Check: the speakers have no name entry.'
-      tags: [ok:name-untagged]
+      c: 'The U.N. First Committee, 11:50 a.m., the opening meeting of the sixteenth session, Tunisia''s Mongi Slim acting Chairman. El Salvador''s Urquia nominates Argentina''s Mario Amadeo for Chairman; Senegal''s Diop and Morocco''s Benhima support him. Amadeo elected by acclamation.'
+      n: 'U.N. doc. [A/C.1/SR.1162](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1162&l=en&t=pdf), 1, paras. 1–2 (Wednesday, Sept. 20, 1961, "at 11.50 a.m."; "The meeting rose at 12.5 p.m."). The time is the meeting''s opening. Names: Slim, Amadeo. Check: Urquia, Diop and Benhima, whose given names the record does not print.'
+      tags:
+      - name:slim-mongi
+      - name:amadeo-mario
+      - ok:name-untagged
+- add-words:
+    id: cal.1961-04-15.cuba-2
+    after: end
+    words: 'He adds: no U.S. personnel or aircraft took part; shows a photograph of one plane''s Cuban tail markings; gives the Miami pilot''s account; the two planes to be impounded. Guatemala''s Santiso Gálvez denies that troops are trained there. Roa: B-26s in Cuban markings at Retalhuleu, Guatemala. Zorin cites the *New York Times* of Apr. 14: the exiles'' preparations go on. Morocco''s Ben Aboud: peace under the Charter.'
+    text: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 56, paras. 8–17 ("The meeting rose at 4.5 p.m.")'
+- names:
+    id: cal.1961-04-15.cuba-2
+    add: [Ben Aboud]
+    tags: [name:ben-aboud-el-mehdi]
+- primary:
+    id: cal.1961-04-15.cuba
+    text: 'U.N. doc. [A/C.1/SR.1149](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1149&l=en&t=pdf), 56, paras. 8–9 (Stevenson, Apr. 15: the two planes landed in Florida, their pilots "apparently defected")'
+    'on': 'A B-26 lands at Key West, another at Miami, its pilot a defector by the cover story.'
+- follows:
+    id: cal.1961-04-17.africa
+    add: [cal.1961-04-17.cuba-bay-of-pigs-8]
