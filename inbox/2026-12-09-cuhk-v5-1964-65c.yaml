@@ -15,7 +15,7 @@ ops:
 - add:
     entry:
       id: cal.1963-04.china-nuclear-diplomacy
-      when: April
+      when: Apr.
       date: 1963-04
       thread: china-nuclear-diplomacy
       c: 'The Joint Chiefs send the Secretary of Defense a long report on stopping Chinas nuclear program, by indirect means (diplomacy, propaganda) and direct (force), the United States alone or with allies. Direct options: Nationalist infiltration, sabotage and attack on the mainland; a naval blockade; a South Korean attack on North Korea; air strikes on nuclear sites with conventional weapons; selective tactical nuclear strikes. LeMay, acting chairman, writes in a memorandum on it that openly using force on China is unrealistic and a treaty forced on China could not be enforced.'
@@ -39,10 +39,11 @@ ops:
       date: '1963-09-11'
       thread: china-nuclear-diplomacy
       c: 'Chiang Ching-kuo 蒋经国 with Kennedy, a long meeting. Kennedy asks if a raiding party of 300 to 500 could be sent to a place as far as Baotou without the aircraft being shot down. Chiang: he discussed the proposal with CIA officials "yesterday" and they think it feasible. Kennedy: any action must fit the facts; Washington and Taipei need better intelligence on the mainland, as after the Bay of Pigs.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 448. To check: the record of the meeting; FRUS 1961–63, XXII (see [[cal.1963-09-10.china-nuclear-diplomacy]] for the talk with Bundy). Names: Chiang Ching-kuo, Kennedy.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 448. To check: the record of the meeting; FRUS 1961–63, XXII (see [[cal.1963-09-10.china]] for the talk with Bundy). Names: Chiang Ching-kuo, Kennedy.'
       tags:
       - name:chiang-ching-kuo
       - name:kennedy-john-f
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-09.china-nuclear-diplomacy
@@ -54,7 +55,7 @@ ops:
       tags:
       - name:chiang-ching-kuo
       - name:mccone-john-a
-      at: '1963-09-14'
+      at: after 1963-09-11
 - add:
     entry:
       id: cal.1963-09-27.china-polemic
@@ -87,17 +88,9 @@ ops:
       - polity:prc
       - name:li-fuchun
       - name:mao-zedong
-- add:
-    entry:
-      id: cal.1964-05-28.china-third-front
-      when: May 28
-      date: '1964-05-28'
-      thread: china-third-front
-      c: 'Li Fuchun, "Some views on the arrangement of the plan": the largest new project in the third five-year plan is the Jiuquan 酒泉 Jingtieshan 镜铁山 iron and steel works, with a first stage of 1 to 1.5 million tons by 1972–73, 1.1 to 1.2 billion yuan planned and over 200 million spent.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 466 n.64 (Wu Lengxi, *Shinian lunzhan*, I, 21). Names: Li Fuchun.'
-      tags:
-      - polity:prc
-      - name:li-fuchun
+- cite:
+    id: cal.1964-05-28.china-leadership-7
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 466 n.64 (Li Fuchun, May 28: the largest new project of the third five-year plan is the Jiuquan Jingtieshan iron and steel works, a first stage of 1 to 1.5 million tons by 1972–73, over 200 million yuan of 1.1 to 1.2 billion spent; Wu Lengxi, *Shinian lunzhan*, I, 21)'
 - add:
     entry:
       id: cal.1964-06.china-foreign
@@ -105,10 +98,11 @@ ops:
       date: 1964-06
       thread: china-foreign
       c: 'Zhou Enlai 周恩来 receives Văn Tiến Dũng, chief of the Vietnamese Peoples Army general staff: if the United States attacks the North and widens the war, China will react most strongly; how far depends on the circumstances.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 452 n.29 (Qu Aiguo, in Li Danhui, ed., *Zhongguo yu Yindu zhina zhanzheng*, 84). Check: the day. To check: the talk. Names: Zhou Enlai.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 452 n.29 (Qu Aiguo, in Li Danhui, ed., *Zhongguo yu Yindu zhina zhanzheng*, 84). Check: the day. To check: the talk. Names: Zhou Enlai, Văn Tiến Dũng.'
       tags:
       - polity:prc
       - name:zhou-enlai
+      - name:van-tien-dung
 - add:
     entry:
       id: cal.1964-07.china-foreign
@@ -177,7 +171,7 @@ ops:
     id: cal.1964-03-18.china-leadership
     text: 'Check: Qian dates the Standing Committee meeting at Mao''s home Mar. 17 (473); the entry has Mar. 18.'
 - cite:
-    id: cal.1963-09-10.china-nuclear-diplomacy
+    id: cal.1963-09-10.china
     item: '[[w.qian-xiangli-lishi-de-bianju]], 448 (Chiang Ching-kuo visits the CIA before his talk with Kennedy, then sees Bundy; they discuss attacking the mainland nuclear sites, Bundy supporting but fearing a Sino-Soviet reunion)'
 - cite:
     id: cal.1964-05-27.china-leadership

@@ -792,8 +792,17 @@ entries:
     place: hangzhou
     thread: china-mao-foreign
     also: [soviet-union, china-propaganda, china-foreign]
-    c: 'Hangzhou. Mao has read the *Hongqi* editorial "Leninism and modern revisionism": no changes; it is well written, to be published. Lin Ke telephones the Central Committee''s General Office.'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 4, 1963. Made public: 2013. To check: the editorial in *Hongqi*, 1963. Names: Mao Zedong, Lin Ke.'
+    c: 'Hangzhou.{2} Mao has read the *Hongqi* editorial "Leninism and modern revisionism": no changes; it is well written, to be published.{3} Lin Ke telephones the Central Committee''s General Office.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Jan. 4, 1963. [[w.qian-xiangli-lishi-de-bianju]], 345 (Mao reviewed the Hongqi editorial). Made public: 2013. To check: the editorial in *Hongqi*, 1963. Names: Mao Zedong, Lin Ke.'
+    src:
+      c: 2cfd0390
+      rows:
+        - 'w.zedong-mao-zedong-nianpu V, Jan. 4, 1963: 2, 3, 4'
+        - 'w.qian-xiangli-lishi-de-bianju 345: 3'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:lin-ke]
   - id: cal.1963-01-04.china-leadership-2
     when: Jan. 4
@@ -1262,6 +1271,13 @@ entries:
     c: Conghua 从化, Guangdong 广东. Zhu De 朱德 inspects the Liuxi River reservoir 流溪河水库, the first team of the Hecun brigade 荷村大队 of the Chengjiao commune 从化县城郊人民公社 and the Nan'er team of the Yinjiazhuang brigade 殷家庄大队南二生产队.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1859. Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
+  - id: cal.1963-01-06.china-polemic
+    when: Jan. 6
+    date: '1963-01-06'
+    thread: china-polemic
+    c: 'The Central Committee issues an internal notice on the struggle with modern revisionism: a new stage of two-line struggle.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 345. Check: the notice''s title and its day.'
+    tags: [polity:prc]
   - id: cal.1963-01-07.missile-crisis
     when: Jan. 7
     date: '1963-01-07'
@@ -1412,11 +1428,12 @@ entries:
     follows:
       - cal.1963-01-07.china-leadership-4
     c: Moscow. *Pravda* 真理报 prints a long article, "Strengthen the unity of the Communist movement for the triumph of peace and socialism" 为和平和社会主义的胜利加强共产主义运动的团结, openly reproaching the Chinese party.
-    n: '[[w.yang-shangkun-riji]], II, 241 (Jan. 7, 1963). The words: 已公开指责我党 (II, 241). The order: after [[cal.1963-01-07.china-leadership-4]], the printed order alone ([[w.yang-shangkun-riji]], II, 241, its order on the page; another''s act printed among Yang''s own, owner-rulings 98). To check: *Pravda*, Jan. 7, 1963.'
+    n: '[[w.yang-shangkun-riji]], II, 241 (Jan. 7, 1963); [[w.qian-xiangli-lishi-de-bianju]], 346 (the long article of Jan. 7, against the Chinese line). The words: 已公开指责我党 (II, 241). The order: after [[cal.1963-01-07.china-leadership-4]], the printed order alone ([[w.yang-shangkun-riji]], II, 241, its order on the page; another''s act printed among Yang''s own, owner-rulings 98). To check: *Pravda*, Jan. 7, 1963.'
     src:
       c: cdb399e3
       rows:
         - 'w.yang-shangkun-riji II, 241: all'
+        - 'w.qian-xiangli-lishi-de-bianju 346: ?'
     tags: [polity:ussr]
   - id: cal.1963-01-07.china-leadership-5
     when: Jan. 7–8
@@ -1861,15 +1878,19 @@ entries:
     date: '1963-01-09'
     place: hangzhou
     thread: china-mao
-    c: 'Hangzhou 杭州. Mao writes out for Zhou Enlai 周恩来, then there for treatment, his lyric "Man Jiang Hong" 满江红, "Answering Comrade Guo Moruo 郭沫若": "On this little globe a few flies dash against the wall";{1} "ten thousand years too long; seize the day"; "sweep away all pests."{2} Guo''s lyric is in the *Guangming ribao* of Jan. 1.{3}'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 472–473 (Jan. 9, 1963; the inscription, dated Jan. 9; printed from the manuscript; note 1: Zhou then at Hangzhou for treatment; the printed text of December 1963 differs); [[w.mao-zedong-zhuan]], V, ch. 71 (the lyric composed Jan. 8, before Mao left Hangzhou, written out for Zhou Jan. 9; the lyric in its first text, with the lines later changed for publication; Guo''s lyric printed in the Guangming ribao Jan. 1). [[w.jian-zhou-enlai]], 491 (January 1963: Zhou receives from Mao a poem, the first Mao has sent him; its last line "Away with all pests!"). Made public: *Mao zhuxi shici* (December 1963), revised; this text, [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 71); in the Wengao, 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Guo Moruo 郭沫若, lyric 《满江红》 (Man Jiang Hong), *Guangming ribao* 《光明日报》, Jan. 1, 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.11); [[w.zedong-mao-zedong-nianpu]], V, 184 (cited by [[w.jian-zhou-enlai]], 491 n.1b). See [[cal.1963-01-01.china-leadership-6]]. Names: Mao Zedong, Zhou Enlai, Guo Moruo. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
+    c: 'Hangzhou 杭州.{4} Mao writes out for Zhou Enlai 周恩来, then there for treatment, his lyric "Man Jiang Hong" 满江红, "Answering Comrade Guo Moruo 郭沫若": "On this little globe a few flies dash against the wall";{5} "ten thousand years too long; seize the day"; "sweep away all pests."{2} Guo''s lyric is in the *Guangming ribao* of Jan. 1.{3}'
+    cut_from:
+      '4': '1'
+      '5': '1'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 472–473 (Jan. 9, 1963; the inscription, dated Jan. 9; printed from the manuscript; note 1: Zhou then at Hangzhou for treatment; the printed text of December 1963 differs); [[w.mao-zedong-zhuan]], V, ch. 71 (the lyric composed Jan. 8, before Mao left Hangzhou, written out for Zhou Jan. 9; the lyric in its first text, with the lines later changed for publication; Guo''s lyric printed in the Guangming ribao Jan. 1). [[w.jian-zhou-enlai]], 491 (January 1963: Zhou receives from Mao a poem, the first Mao has sent him; its last line "Away with all pests!"); [[w.qian-xiangli-lishi-de-bianju]], 343 (the lyric written out for Zhou Enlai, Jan. 9). Made public: *Mao zhuxi shici* (December 1963), revised; this text, [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 71); in the Wengao, 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Guo Moruo 郭沫若, lyric 《满江红》 (Man Jiang Hong), *Guangming ribao* 《光明日报》, Jan. 1, 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.11); [[w.zedong-mao-zedong-nianpu]], V, 184 (cited by [[w.jian-zhou-enlai]], 491 n.1b). See [[cal.1963-01-01.china-leadership-6]]. Names: Mao Zedong, Zhou Enlai, Guo Moruo. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it.'
     src:
       c: eeff1e9e
       rows:
-        - 'w.jianguo-yilai-mao-zedong XVI, 472–473: 1, 2, 3'
+        - 'w.jianguo-yilai-mao-zedong XVI, 472–473: 4, 5, 2, 3'
         - 'w.mao-zedong-zhuan V, ch. 71: 2, 3'
         - 'via w.mao-zedong-zhuan V, ch.71 n.11: 3'
         - 'w.jian-zhou-enlai 491: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 343: 5, 2'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, vis:only:prc, name:guo-moruo]
   - id: cal.1963-01-09.china-leadership-4
     when: Jan. 9
@@ -1968,6 +1989,14 @@ entries:
     c: Chen Yi 陈毅 on a week's holiday at Sanya 三亚, Ya county 崖县 and Haikou 海口 on Hainan Island 海南岛, and at Zhanjiang 湛江 on the Leizhou peninsula 雷州半岛; stays at the Luhuitou 鹿回头 rest house.
     n: '[[w.chen-yi-nianpu]], 951. Names: Chen Yi.'
     tags: [polity:prc, name:chen-yi, ok:fields-time]
+  - id: cal.1963-01-09.china-polemic
+    when: Jan. 9
+    date: '1963-01-09'
+    thread: china-polemic
+    also: [soviet-union]
+    c: The Communist Party of the USA issues a statement against the Chinese Communist Party.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 347. Check: the statement''s text and day.'
+    tags: [polity:us, polity:prc]
   - id: cal.1963-01-10.economy
     when: Jan. 10
     date: '1963-01-10'
@@ -2319,12 +2348,17 @@ entries:
     place: peking
     thread: china-polemic
     also: [china-united-front]
-    c: 'Peking 北京. Peng Zhen 彭真 reports on the situation, at the United Front Work Department''s 中共中央统战部 meeting, to those at the plenums of the democratic parties'' central committees and of the Federation of Industry and Commerce''s 全国工商联 executive: the world''s five great contradictions and four forces; the principled differences of the Chinese and Soviet parties, whether to oppose U.S. imperialism and back national revolution, independence and equality against Khrushchev''s great-power chauvinism; Khrushchev withdrew the experts in 1960 and joins the anti-China chorus; China will not take the first step to a split, but must be ready for the worst; "真理所在即利害所在"; a temporary minority with the truth becomes the majority.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 239. The words: 下午 (IV, 239). Made public: 2012. Names: Peng Zhen, Khrushchev.'
+    c: 'Peking 北京. Peng Zhen 彭真 reports on the situation, at the United Front Work Department''s 中共中央统战部 meeting, to those at the plenums of the democratic parties'' central committees and of the Federation of Industry and Commerce''s 全国工商联 executive: the world''s five great contradictions and four forces;{2} the principled differences of the Chinese and Soviet parties, whether to oppose U.S. imperialism and back national revolution, independence and equality against Khrushchev''s great-power chauvinism;{3} Khrushchev withdrew the experts in 1960 and joins the anti-China chorus; China will not take the first step to a split, but must be ready for the worst; "真理所在即利害所在"; a temporary minority with the truth becomes the majority.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 239; [[w.qian-xiangli-lishi-de-bianju]], 346 (Peng Zhen''s report to non-Party persons: six points of difference; be ready for a split). The words: 下午 (IV, 239). Made public: 2012. Names: Peng Zhen, Khrushchev.'
     src:
       c: d654f5b0
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 239: all'
+        - 'w.peng-zhen-nianpu-1902 IV, 239: 2, 3, 4'
+        - 'w.qian-xiangli-lishi-de-bianju 346: 3'
     tags: [polity:prc, name:peng-zhen, name:khrushchev-nikita-s, vis:only:prc]
     time_range:
       - 1963-01-11T04:00Z
@@ -2935,6 +2969,13 @@ entries:
     c: Zhu De 朱德 returns to Guangzhou 广州.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1859. Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
+  - id: cal.1963-01-14.china-four-cleanups
+    when: Jan. 14
+    date: '1963-01-14'
+    thread: china-four-cleanups
+    c: 'The Central Committee issues a notice forbidding beating in the movement. It attaches materials on Changde district, Hunan, and Macheng county, Hubei: random fights and beatings, random searches, key persons drilled in camps, hats pinned at will, penalty rules made up.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 301.'
+    tags: [polity:prc, ok:fields-place]
   - id: cal.1963-01-15.king
     when: Jan. 15
     date: '1963-01-15'
@@ -2975,8 +3016,16 @@ entries:
     when: Jan. 15
     date: '1963-01-15'
     thread: china-zhou
-    c: 'Zhou Enlai drafts the Central Committee''s notice calling a Central work conference for mid-February: the 1963 state plan; a decision on industrial work; policies on farm purchase and fairs; draft rules on planning, commercial enterprises and primary and middle schools. With a letter to Liu Shaoqi and Deng Xiaoping for comment. The notice goes out Jan. 22.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 526 (Jan. 15, 1963). Made public: 1997. To check: the notice and the letter. See [[cal.1963-01-08.china-leadership]]. Names: Zhou Enlai, Liu Shaoqi, Deng Xiaoping.'
+    c: 'Zhou Enlai drafts the Central Committee''s notice calling a Central work conference for mid-February: the 1963 state plan;{2} a decision on industrial work; policies on farm purchase and fairs; draft rules on planning, commercial enterprises and primary and middle schools. With a letter to Liu Shaoqi and Deng Xiaoping for comment. The notice goes out Jan. 22.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 526 (Jan. 15, 1963); [[w.qian-xiangli-lishi-de-bianju]], 294–295 (Zhou drafts the notice, Jan. 15; four items of work on the agenda). Made public: 1997. To check: the notice and the letter. See [[cal.1963-01-08.china-leadership]]. Names: Zhou Enlai, Liu Shaoqi, Deng Xiaoping.'
+    src:
+      c: 79f0e872
+      rows:
+        - 'w.zhou-enlai-nianpu-1949 II, 526: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 294–295: 2'
     tags: [polity:prc, name:zhou-enlai, name:liu-shaoqi, name:deng-xiaoping, vis:only:prc]
   - id: cal.1963-01-15.china-leadership-2
     when: Jan. 15
@@ -3062,14 +3111,15 @@ entries:
     place: east-berlin
     thread: berlin-and-vienna
     also: [soviet-union, comecon]
-    c: 'East Berlin, the Socialist Unity Party''s Sixth Congress.{1} Khrushchev: the wall "a most important step";{2} a peace treaty "no longer the problem it was before the protective measures."{3} No new ultimatum;{4} the Western troops under the UN flag a hope, not a demand. Of the Soviet-American talks on Berlin, nothing.{5}'
-    n: '[FRUS 1961–63, V: Soviet Union, doc. 280](https://history.state.gov/historicaldocuments/frus1961-63v05/d280) (the CIA''s weekly review, Jan. 18). [[w.fursenko-khrushchevs-cold-war]], 509–10; [[w.lengxi-shinian-lunzhan-1956-1966]], 520–521 (Wu: Khrushchev, in person at the SED''s Sixth Congress (Jan. 15–21), names the CCP in attack for the first time, and asks for an end to open polemic, with Albania''s giving up its views as the condition; the hosts set the Chinese delegation''s greeting for the 18th, after Ulbricht and Khrushchev and some days of speeches). Check: Fursenko and Naftali put the speech the day after the State of the Union, Jan. 15 (509); the day by the congress''s record. Check: the CIA''s review of Jan. 18 (FRUS V, doc. 280) puts the speech "on 16 January.". Names: Khrushchev.'
+    c: 'East Berlin, the Socialist Unity Party''s Sixth Congress.{1} Khrushchev names China for the first time and calls for an end to attacks between communist parties.{6} Khrushchev: the wall "a most important step";{2} a peace treaty "no longer the problem it was before the protective measures."{3} No new ultimatum;{4} the Western troops under the UN flag a hope, not a demand. Of the Soviet-American talks on Berlin, nothing.{5}'
+    n: '[FRUS 1961–63, V: Soviet Union, doc. 280](https://history.state.gov/historicaldocuments/frus1961-63v05/d280) (the CIA''s weekly review, Jan. 18). [[w.fursenko-khrushchevs-cold-war]], 509–10; [[w.lengxi-shinian-lunzhan-1956-1966]], 520–521 (Wu: Khrushchev, in person at the SED''s Sixth Congress (Jan. 15–21), names the CCP in attack for the first time, and asks for an end to open polemic, with Albania''s giving up its views as the condition; the hosts set the Chinese delegation''s greeting for the 18th, after Ulbricht and Khrushchev and some days of speeches); [[w.qian-xiangli-lishi-de-bianju]], 346 (the SED congress, Jan. 15–21); [[w.qian-xiangli-lishi-de-bianju]], 346. Check: Fursenko and Naftali put the speech the day after the State of the Union, Jan. 15 (509); the day by the congress''s record. Check: the CIA''s review of Jan. 18 (FRUS V, doc. 280) puts the speech "on 16 January.". Check: Qian Xiangli (337) dates Khrushchev''s giving up a separate treaty with East Germany Jan. 5. Names: Khrushchev.'
     src:
-      c: 675abe70
+      c: 44b3130e
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v05/d280: 1, 2, 4'
         - 'w.fursenko-khrushchevs-cold-war 509–10: 1, 2, 3, 4, 5'
         - 'w.lengxi-shinian-lunzhan-1956-1966 520–521: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 346: 1, 6'
     tags: [name:khrushchev-nikita-s]
   - id: cal.1963-01-16.soviet-union
     when: Jan. 16
@@ -3593,18 +3643,22 @@ entries:
     place: east-berlin
     thread: soviet-union
     also: [china-leadership, comecon]
-    c: 'East Berlin. Wu Xiuquan speaks for the CCP at the SED''s Sixth Congress, the hosts having set it some days after Ulbricht''s and Khrushchev''s speeches and let only first secretaries and the Chinese and Czechoslovak heads speak. He answers Khrushchev''s call without naming him: to listen to the words of those who offer conciliation and watch their deeds; against false unity and a real split; regret again that a party''s congress is used to attack another party. The chair rings the bell and the hall shouts, whistles and bangs; the delegation stops and goes on, to the end.'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 520–522 (set down for the 18th; the congress closed Jan. 21; Wu: the head said off the text that such conduct showed their "civilization," which the interpreter also voiced aloud; the text circulated by all Chinese in Berlin); [[w.macfarquhar-origins-of-the-cultural]], III, 321–23 (only delegations led by the first secretary may speak; Walter Ulbricht lists the CCP ninth, below Mongolia; Khrushchev, leading the Soviet delegation, justifies Soviet conduct in the missile crisis, derides the Chinese without naming them for their polemics and proposes that public debates cease and the Albanians return to the family; on Jan. 18, with Khrushchev pointedly absent, Wu reads the Chinese greeting, expressing ''extreme regret'' that the host party used its congress to attack a fraternal party, the East Germans ring a bell and drown him out; Wu tells them: ''you''ve let us see your "civilization"''; the delegation takes no further part except the final session, refusing to stand or applaud). Check: the book places the speeches of Ulbricht and Khrushchev before Wu''s of Jan. 18, as this entry does. To check: [[w.xiuquan-huiyi-yu-huainian]], 360 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 321 n.131a); [[w.dallin-diversity-in-international-communism]], 746, 762 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 321 n.131b). Names: Ulbricht, Khrushchev, Wu Xiuquan.'
+    c: 'East Berlin. Wu Xiuquan speaks for the CCP at the SED''s Sixth Congress, the hosts having set it some days after Ulbricht''s and Khrushchev''s speeches and let only first secretaries and the Chinese and Czechoslovak heads speak. He answers Khrushchev''s call without naming him: to listen to the words of those who offer conciliation and watch their deeds; against false unity and a real split; regret again that a party''s congress is used to attack another party.{2} He welcomes the proposal to stop the attacks and asks for an early world conference of the parties.{4} The chair rings the bell and the hall shouts, whistles and bangs; the delegation stops and goes on, to the end.{3} The chair then protests, "most firmly," his criticism of the Yugoslavs.{5}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 520–522 (set down for the 18th; the congress closed Jan. 21; Wu: the head said off the text that such conduct showed their "civilization," which the interpreter also voiced aloud; the text circulated by all Chinese in Berlin); [[w.macfarquhar-origins-of-the-cultural]], III, 321–23 (only delegations led by the first secretary may speak; Walter Ulbricht lists the CCP ninth, below Mongolia; Khrushchev, leading the Soviet delegation, justifies Soviet conduct in the missile crisis, derides the Chinese without naming them for their polemics and proposes that public debates cease and the Albanians return to the family; on Jan. 18, with Khrushchev pointedly absent, Wu reads the Chinese greeting, expressing ''extreme regret'' that the host party used its congress to attack a fraternal party, the East Germans ring a bell and drown him out; Wu tells them: ''you''ve let us see your "civilization"''; the delegation takes no further part except the final session, refusing to stand or applaud); [[w.qian-xiangli-lishi-de-bianju]], 346 (the hall drowns Wu Xiuquan out; he holds on); [[w.qian-xiangli-lishi-de-bianju]], 346. Check: the book places the speeches of Ulbricht and Khrushchev before Wu''s of Jan. 18, as this entry does. To check: [[w.xiuquan-huiyi-yu-huainian]], 360 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 321 n.131a); [[w.dallin-diversity-in-international-communism]], 746, 762 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 321 n.131b). Names: Ulbricht, Khrushchev, Wu Xiuquan.'
     src:
-      c: 8c20c2fc
+      c: c5aa4e17
       rows:
-        - 'w.lengxi-shinian-lunzhan-1956-1966 520–522: all'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 520–522: 2, 3'
         - 'w.macfarquhar-origins-of-the-cultural III, 321–23: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 321 n.131a: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 321 n.131b: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 322 n.132: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 323 n.133a: ?'
         - 'via w.macfarquhar-origins-of-the-cultural III, 323 n.133b: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 346: 4, 3, 5'
     tags: [polity:prc, name:ulbricht-walter, name:khrushchev-nikita-s, name:wu-xiuquan]
   - id: cal.1963-01-18.china
     when: Jan. 18
@@ -3743,6 +3797,13 @@ entries:
     c: 'Zhu De 朱德 writes the poem "At ''the Sea''s Corner and the Sky''s Edge''" 《游"海角天涯"处》: from the Xisha 西沙 to the Nansha 南沙 ten thousand li all China''s, the red flag at the sea''s corner.'
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1860. The order: after [[cal.1963-01-18.china-leadership-9]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1860, its order on the page). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
+  - id: cal.1963-01-18.china-economy
+    when: Jan. 18
+    date: '1963-01-18'
+    thread: china-economy
+    c: 'The State Planning Commission, in a report: for a time some comrades have overrated the economic recovery and asked for too much added capital construction and too many added workers in 1963.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 307.'
+    tags: [polity:prc]
   - id: cal.1963-01-19.poverty
     when: Jan. 19
     date: '1963-01-19'
@@ -4320,14 +4381,19 @@ entries:
     place: washington
     thread: testing
     also: [china]
-    c: 'The NSC. Kennedy on the test ban: important for one reason, "Chicom." By Hilsman''s notes: "If the Soviets want this and if it can help in keeping the Chinese Communists from getting a full nuclear capacity, then it is worth it ... Chinese Communists are a grave danger."'
-    n: '[FRUS 1961–63, VIII, doc. 125](https://history.state.gov/historicaldocuments/frus1961-63v08/d125) (the record of the 508th meeting, Washington, Jan. 22, 1963: "Our primary purpose in trying to get a treaty with Russia is to halt or delay the development of an atomic capability by the Chinese Communists"; not Hilsman''s notes). [[w.chang-friends-and-enemies]], 237. Made public: 1990 ([[w.chang-friends-and-enemies]], 237). To check: "Mr. Hilsman''s Remarks at Director''s Meeting," Jan. 22, 1963, Hilsman Papers, box 5 (cited by [[w.chang-friends-and-enemies]], 237 n.15b); William C. Foster oral history, 36–37 (cited by [[w.chang-friends-and-enemies]], 237 n.15a). Names: Kennedy, Hilsman.'
+    c: 'The NSC.{2} Kennedy on the test ban: important for one reason, "Chicom."{3} By Hilsman''s notes: "If the Soviets want this and if it can help in keeping the Chinese Communists from getting a full nuclear capacity, then it is worth it ... Chinese Communists are a grave danger."{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[FRUS 1961–63, VIII, doc. 125](https://history.state.gov/historicaldocuments/frus1961-63v08/d125) (the record of the 508th meeting, Washington, Jan. 22, 1963: "Our primary purpose in trying to get a treaty with Russia is to halt or delay the development of an atomic capability by the Chinese Communists"; not Hilsman''s notes). [[w.chang-friends-and-enemies]], 237; [[w.qian-xiangli-lishi-de-bianju]], 355 (Kennedy at a White House meeting in January: a ban touching only the US and the USSR means little, one that could affect China is worth much). Made public: 1990 ([[w.chang-friends-and-enemies]], 237). To check: "Mr. Hilsman''s Remarks at Director''s Meeting," Jan. 22, 1963, Hilsman Papers, box 5 (cited by [[w.chang-friends-and-enemies]], 237 n.15b); William C. Foster oral history, 36–37 (cited by [[w.chang-friends-and-enemies]], 237 n.15a). Names: Kennedy, Hilsman.'
     src:
       c: fe40bee5
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v08/d125: ?'
-        - 'w.chang-friends-and-enemies 237: all'
-        - 'via x.1963-01-22.hilsman-remarks-directors-meeting: all'
+        - 'w.chang-friends-and-enemies 237: 2, 3, 4'
+        - 'via x.1963-01-22.hilsman-remarks-directors-meeting: 2, 3, 4'
+        - 'w.qian-xiangli-lishi-de-bianju 355: 3'
     tags: [polity:us, vis:only:us, name:kennedy-john-f, name:hilsman-roger]
   - id: cal.1963-01-22.china-leadership-6
     when: Jan. 22
@@ -4963,13 +5029,14 @@ entries:
     follows:
       - cal.1963-01-27.china-leadership-4
     c: Peking.{1} The *Renmin ribao* editorial "Unite on the basis of the Moscow Declaration and the Moscow Statement."{2} It says for the first time that the open polemic began with the CPSU's Twenty-second Congress and its public naming of Albania; recalls that China had asked since Apr. 1962 for a conference of the brother parties and an end to attacks on the radio and in the press, and had been refused; and holds that to ask for an end of attacks while attacking is not an honest communist's way.{3}
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 522–524 (the editorial of Jan. 27, 1963, the fourth article; the Diaoyutai writers drafted it and the Standing Committee settled it; Mao at Hangzhou approved it by letter of Jan. 25; the Center held it not yet time to name Khrushchev); [[w.jianguo-yilai-mao-zedong]], XVI, 475 (Jan. 27, 1963; note 2 to Mao''s note of Jan. 25: the editorial printed Jan. 27); [[w.yang-shangkun-riji]], II, 247 (Jan. 27, 1963; the editorial). The order: after [[cal.1963-01-27.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 247, its order on the page). See [[cal.1963-01-25.china-leadership]].'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 522–524 (the editorial of Jan. 27, 1963, the fourth article; the Diaoyutai writers drafted it and the Standing Committee settled it; Mao at Hangzhou approved it by letter of Jan. 25; the Center held it not yet time to name Khrushchev); [[w.jianguo-yilai-mao-zedong]], XVI, 475 (Jan. 27, 1963; note 2 to Mao''s note of Jan. 25: the editorial printed Jan. 27); [[w.yang-shangkun-riji]], II, 247 (Jan. 27, 1963; the editorial); [[w.qian-xiangli-lishi-de-bianju]], 347 (the Renmin ribao editorial, answering the SED congress). The order: after [[cal.1963-01-27.china-leadership-4]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 247, its order on the page). See [[cal.1963-01-25.china-leadership]].'
     src:
       c: 72aadeba
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 522–524: 1, 2, 3'
         - 'w.jianguo-yilai-mao-zedong XVI, 475: 2'
         - 'w.yang-shangkun-riji II, 247: 1, 2'
+        - 'w.qian-xiangli-lishi-de-bianju 347: 2'
     tags: [polity:prc]
   - id: cal.1963-01-27.china-leadership-3
     when: Jan. 27
@@ -5340,6 +5407,13 @@ entries:
     also: [china-agriculture]
     c: 'The Shanxi committee 山西省委 comments on the Jinzhong 晋中 prefectural rural work department''s report on cadres'' labor in Xiyang 昔阳 county: in 1962 brigade and team cadres worked 273 days each, their subsidy work points 1.8 percent of all work; county cadres worked 62 days in the teams, commune cadres 82. From 1963 the subsidies are held to 2 percent across the province and fixed for each brigade before the spring plowing.'
     n: '[[w.nongye-jitihua-zhongyao-wenjian]], 668–69 (the comment in summary, dated Jan. 29, 1963, printed with the Center''s notice of Mar. 23). Printed for internal circulation: [[w.nongye-jitihua-zhongyao-wenjian]] (1981). Check: the first open printing.'
+  - id: cal.1963-01-29.china-polemic
+    when: Jan. 29
+    date: '1963-01-29'
+    thread: china-polemic
+    c: The Central Committee transmits Peng Zhen's 彭真 report of Jan. 11 on the struggle against modern revisionism.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 346. See [[cal.1963-01-11.china-leadership-6]]. Names: Peng Zhen.'
+    tags: [polity:prc, name:peng-zhen]
   - id: cal.1963-01-30.europe-and-the-alliance
     when: Jan. 30
     date: '1963-01-30'
@@ -7062,3 +7136,26 @@ entries:
     c: 'A cousin warns Li Zhisui 李志绥 that he bears a grave responsibility for Mao''s 毛泽东 health, a concern of the whole Party and nation: if any member of the Central Committee is dissatisfied and criticizes his work, he will be in serious trouble.'
     n: '[[w.zhisui-private-life-of-chairman]], 15 ("in 1963"). Made public: 1994. Names: Li Zhisui, Mao Zedong. Check: the day and month, not given.'
     tags: [polity:prc, name:li-zhisui, name:mao-zedong, vis:only:prc]
+  - id: cal.1963-10.china-four-cleanups
+    when: 1963, fall–winter
+    date: '1963'
+    at: before 1963-09
+    thread: china-four-cleanups
+    c: Large work teams go down to the villages for the second batch of "four clean-ups" pilots.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 308.'
+    tags: [polity:prc]
+  - id: cal.1963-10.china-four-cleanups-2
+    when: 1963, fall–winter
+    date: '1963'
+    at: before 1963-09
+    thread: china-four-cleanups
+    c: 'Deaths in the pilots. Hubei: over 2,000 dead in the first batch; at Xiangyang 74 dead in 25 days of the second. Guangdong, in autumn and winter: 602 suicide cases, 503 dead.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 308–309.'
+    tags: [polity:prc, ok:fields-place, ok:fields-at]
+  - id: cal.1963.china-economy
+    when: '1963'
+    date: '1963'
+    thread: china-economy
+    c: 'Floods in the north, after sudden rains: parts of Hebei, Henan, Shandong, northern Jiangsu, northern Anhui and Liaoning. Drought in the south: Guangxi, Hunan, Yunnan, Guizhou and parts of Jiangxi and Guangdong. Farm yields fall heavily; grain will take two or three years more to regain 1957''s 390.1 billion jin.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 308.'
+    tags: [polity:prc]
