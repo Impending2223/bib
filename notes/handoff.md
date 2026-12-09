@@ -43,7 +43,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 6. The time-of-day pass.
 
 **C. Layout** (the owner, Dec. 8: the layout items and queued requests take priority over current reading and over the trial).
-7. Read flags (`notes/proposals/read-flags.md`): marked read by reading, unread counts at every heading, no bulk buttons; a preview to the owner before it reaches the site. Built Dec. 8; the preview (`notes/proposals/read-flags-preview.md`) sent to the owner; held off the site behind `BIB_READMARKS=1` until approved (ruling 145).
+7. Read flags (`notes/proposals/read-flags.md`): marked read by reading, unread counts at every heading, no bulk buttons; a preview to the owner before it reaches the site. Built Dec. 8; the preview (`notes/proposals/read-flags-preview.md`) sent to the owner; held off the site behind `BIB_READMARKS=1` until approved (ruling 145). Private preview page: https://claude.ai/artifact/PnEbZh2bXLz8nff1sLeGK4.
 8. A *Renmin ribao* and a *Cankao xiaoxi* link for each day, as for the *Times* (the owner, Dec. 3).
 
 **D. The queued requests, in the order received** (all in `notes/owner-brief.md`, Dec. 3–6). Six of them need a reading pass (12, 16, 21, 22, 23, 30, each marked *reading after the trial*): their scripted and cataloguing parts are done here, their reading pass in F.
