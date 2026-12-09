@@ -1821,3 +1821,5 @@ Your default should be to put new items you suggest somewhere at the bottom of t
 **The same evening:** "Please continue the readers in batches through the night.
 
 Actually, I'm confused as to why the Secretariat numbers are a read job at all. Isn't this just a simple yes/no question? What are they reading?"
+
+**The same evening:** "Weren't we going to bring forward the CUHK histories? That sounded like a good idea to me."
