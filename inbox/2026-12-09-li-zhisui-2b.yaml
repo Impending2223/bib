@@ -768,6 +768,23 @@ ops:
       at: before 1966-07-01
       follows:
       - cal.1966-07.china-mao-cr-3
+      place: peking
+- add:
+    entry:
+      id: cal.1966-07.china-may-sixteenth-3
+      when: July, early
+      date: 1966-07
+      thread: china-may-sixteenth
+      c: Li Zhisui tells his wife that the day he is arrested or imprisoned she is to file for divorce. She asks him not to take his own life. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 465. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui. Check: the day.'
+      place: peking
+      at: before 1966-07-01
+      follows:
+      - cal.1966-07.china-may-sixteenth-2
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:li-zhisui
 - add-words:
     id: cal.1966-05-23.china-leadership-3
     after: end
@@ -799,7 +816,7 @@ ops:
       - name:mao-zedong
       at: before 1966-07-01
       follows:
-      - cal.1966-07.china-may-sixteenth-2
+      - cal.1966-07.china-may-sixteenth-3
 - add:
     entry:
       id: cal.1966-07.china-leadership-42
@@ -1459,6 +1476,9 @@ ops:
       - name:li-zhisui
       - name:wang-dongxing
       - name:yang-dezhong
+- check:
+    id: cal.1966.china-mao-10
+    text: 'Check: the year; Li Zhisui (483) has Mao send the Corps into the Peking factories, the Beijing Textile Factory first, in the spring of 1967, by word carried through Li to Wang Dongxing.'
 - add:
     entry:
       id: cal.1967-06-26.china-mao
@@ -3158,12 +3178,13 @@ ops:
       date: 1967-01
       thread: china-leadership
       c: 'The country in chaos: fighting, some with guns; Party and government offices paralyzed; factories at a standstill. Lin Biao and Jiang Qing lead the rebels: "Overthrow everything," "Wage civil war." By Li Zhisui''s account.'
-      n: '[[w.zhisui-private-life-of-chairman]], 482. Names: Lin Biao, Jiang Qing. Check: the day; Li gives the state of things in January 1967, not an act, and the slogans and their authors are his account.'
+      n: '[[w.zhisui-private-life-of-chairman]], 482. Names: Lin Biao, Jiang Qing, Li Zhisui. Check: the day; Li gives the state of things in January 1967, not an act, and the slogans and their authors are his account.'
       tags:
       - polity:prc
       - vis:only:prc
       - name:lin-biao
       - name:jiang-qing
+      - name:li-zhisui
 - cite:
     id: cal.1967-04-10.china-leadership-2
     item: '[[w.zhisui-private-life-of-chairman]], 499 (Li has Kuai Dafu lead a massive struggle session against Wang Guangmei at Tsinghua in April 1967; she wears a tight qipao and a string of Ping-Pong balls)'

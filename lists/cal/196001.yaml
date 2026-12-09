@@ -5205,8 +5205,14 @@ entries:
     date: '1960-01-06'
     thread: china-organization
     also: [china-propaganda]
-    c: 'The Center sends the provincial committees, for reference, the Beijing 北京 municipal committee''s report on a batch of Party-member experts in the higher schools exposed for serious bourgeois thought. Such "Party-member experts" use their membership to win trust and their expertise to defy the Party; in the Party by organization, not in thought; found in other departments too; few, but more harmful than the old experts outside it. The Party''s own experts, and old ones still joining, are not to be left unreformed: Party member first, expert second, under strict discipline. To criticize those who oppose the Party committees'' leadership, and teach intellectual members by their example, is an extremely important task now.'
-    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 5–6 (《中共中央批转北京市委关于高等学校揭发出一批有严重资产阶级思想的党员专家报告的指示》, Jan. 6, 1960; printed from the Central Archives'' holdings). Made public: 2013. To check: the Beijing municipal committee''s report (named in [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 5).'
+    c: 'The Center sends the provincial committees, for reference, the Beijing 北京 municipal committee''s report on a batch of Party-member experts in the higher schools exposed for serious bourgeois thought. Such "Party-member experts" use their membership to win trust and their expertise to defy the Party; in the Party by organization, not in thought; found in other departments too; few, but more harmful than the old experts outside it. The Party''s own experts, and old ones still joining, are not to be left unreformed: Party member first, expert second, under strict discipline. To criticize those who oppose the Party committees'' leadership, and teach intellectual members by their example, is an extremely important task now.{1} At Peking University 27 of the 128 Party-member core teachers in the rectification study are named key targets, 21 percent; at Tsinghua 17 of 174.{2}'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 5–6 (《中共中央批转北京市委关于高等学校揭发出一批有严重资产阶级思想的党员专家报告的指示》, Jan. 6, 1960; printed from the Central Archives'' holdings); [[w.lin-yunhui-wutuobang-yundong]], 519–20 and 520 n.118 (Peking University: 27 of 128 Party-member core teachers key targets, 21 percent; Tsinghua: 17 of 174; the Center''s forwarding of Jan. 6, 1960); [[w.lin-yunhui-wutuobang-yundong]], 520. Made public: 2013. To check: the Beijing municipal committee''s report (named in [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 5).'
+    src:
+      c: ba3e98a9
+      rows:
+        - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIII, 5–6: ?'
+        - 'w.lin-yunhui-wutuobang-yundong 519–20 and 520 n.118: ?'
+        - 'w.lin-yunhui-wutuobang-yundong 520: 2'
     tags: [polity:prc, vis:only:prc, ok:fields-place]
   - id: cal.1960-01-07.program
     when: Jan. 7
@@ -23383,3 +23389,16 @@ entries:
     c: Li Zhisui 李志绥 tells Mao 毛泽东 edema and hepatitis are everywhere. Mao says the physicians look for disease to scare people, that if no one were sick they would be out of work, and that he does not believe him. He hands Li a copy of *Internal Reference* 《内部参考》 with an article urging more protein and carbohydrates.
     n: '[[w.zhisui-private-life-of-chairman]], 339–40 (Li''s account); [[w.zhisui-mao-zedong-siren-yisheng]], 325 (once, after the summer began; the *Internal Reference* item on the spread of edema and hepatitis). Made public: 1994. See [[cal.1960.china-mao-10]]. Names: Li Zhisui, Mao Zedong. Check: the day.'
     tags: [polity:prc, vis:only:prc, name:li-zhisui, name:mao-zedong]
+  - id: cal.1960.china-propaganda-3
+    when: '1960'
+    date: '1960'
+    thread: china-propaganda
+    c: Qin Chuan 秦川, after the campaign against "right opportunism" in the Central Propaganda Department, is sent down to farm labor.
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 518 n.114 (sent to labor in a village "after the anti-Right campaign"; no year given). Made public: 2008. Names: Qin Chuan. Check: the year; the book says only that it followed the campaign of 1959.'
+    tags: [name:qin-chuan, polity:prc]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960.china-propaganda
+          - cal.1960.china-propaganda-2
+        from: inbox/2026-12-09-cuhk-v4-1960c.yaml
