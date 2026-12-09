@@ -452,3 +452,71 @@ Donald Chamberlain (CIA), Robert Johnson (State Department), Zhai Yunying (in ru
 ## R59 and R0 (v5-1964-65g)
 
 R0 governed: the items set aside are under "Passed over", on the ground R18 or R1 each. Pinpoints are those of the printed pages; characters are quoted only where the entry needs a name. Loose dates carry `at:` only where a day-bound exists; the other loose entries carry "Check: the day". Items with no source read for their day are marked "Check". The one date variant (Sept. 27 against Sept. 28, 1963) and the one (Dec. 10 against Dec. 11, 1965) are recorded as variants.
+
+## Run v5-1962g (Sonnet reader, Dec. 9, 2026): the items the audit of v5-1962d left for a Sonnet reader
+
+Patch `inbox/2026-12-09-cuhk-v5-1962g.yaml`; `patch-check` 0 errors, 18 warnings (the same-day and same-year notices on the new entries, each a distinct event). Printed page = PDF page − 10 (checked on the images). Read by page image, footnotes included: pp. 1, 2, 3, 7, 8, 10, 11, 38, 40, 41, 65, 75, 87, 90, 92, 93. The brief excluded two items run v5-1962e has done (the intelligence gloss of pp. 2–3 on `cal.1962-05.china`; the cite of p. 3 on the Oct. 20, 1962 clash). The tree, the ledger and the vol. 5 1962 patches were searched by date, name and words before each entry.
+
+Entered (10): the Kennedy administration's formal use of "People's Republic of China" (3, year 1962); the summer 1963 judgment that the split could not be undone (8); the four U.S. plans against the Chinese nuclear plants and the spy-plane flights over northwest China (10, "By Oct. 16, 1964", two entries); Khrushchev to Harriman on China's program (10, July 1963 with a Check); "revisionism at home" first put at the work conference before the Tenth Plenum (8); Hu Kaiming's driver (40, Dec. 1960 after the 4th); the five-man substitute-food group under Zhou (41, year 1960 with a Check); Ke Qingshi's "the more you read, the less zest" at the Seven Thousand Cadres Conference (75 n.38, 87, Jan. 1962 after the 11th); Mao's "a great good thing" on the mess halls breaking up (90 n.52, 1961 after June).
+
+Cited and added: p. 1 add-words and a Check on `cal.1962-05.china` (the peak week, the Hong Kong police); p. 7 on `cal.1962-11-05.soviet-union`, `-11-20`, `-12-04` and `cal.1962-12.soviet-union`; p. 8 on `cal.1962-01-02.china` (Bohlen's Bolsheviks and Mensheviks, a Check that the meeting is not shown); p. 11 on `cal.1962-11-03.china-2` (the special committee) and `cal.1964-09-16.china-leadership` (Mao's "scare people", with a Check); p. 38 n.31 on `cal.1960-08-10.china-leadership-4`; p. 92 on `cal.1961-12-20.china-leadership` (Mao's satisfaction, with a Check) and `cal.1961-12-22.china-seven-thousand` (Wu Lengxi's account of Liu, a pending entry of v5-1962b); p. 93 add-words and a time edit on `cal.1962-01-19.china-leadership` (Yang Shangkun's diary: 3 to 7:30 p.m. Peking time = 07:00–11:30Z; Li Xiannian, Chen Yun, Zhou, Deng, Chen Boda; second draft from Jan. 20), with name tags for Li Xiannian, Chen Yun and Deng Xiaoping.
+
+Disagreements and Checks kept: Qian puts the Hong Kong surge in mid-1962 and the tree has May; Bohlen's remark, undated by Qian, may be the Jan. 2, 1962 meeting's; Mao's "scare people" has no day; Khrushchev to Harriman has no day, placed with the July 1963 Moscow talks from the tree's entries; the five-man group has no year, placed in 1960 from the neighbouring dated items of pp. 40–41.
+
+## Passed over (R44; v5-1962g)
+
+| Page | Date | Event | Why |
+|---|---|---|---|
+| 11 | 1955; June 1959 | The start of the nuclear program; the Soviet end of aid and the "59·6" plan | Before R1's span (Jan. 6, 1960) |
+| 11 | 1971 | Yang Zhenning's visit and Deng Jiaxian's confirmation of the self-reliant design | After R1's span |
+| 2–3 | | Qian's judgments on the U.S. policy and the "dandelion phenomenon" | The author's judgment, not an event (R19b); the facts are in the entries |
+| 65 | undated | Mao: the Hundred Flowers, the communes and the Leap must fight the whole world | Lead (R50): the page dates it to no year, and the note cites no source |
+| 41 | after 1961 | Grain imports widen to France, the United States and Argentina | Lead (R50): Qian gives only "later," to the early 1980s, so no year in the span is shown; to date it from the grain-trade record |
+
+## Leads (v5-1962g)
+
+The dates of Mao's "fight the whole world" remark (65) and of the widening of grain imports to France, the United States and Argentina (41). Qian's note 38 on p. 41 (Yao Jin, *Yao Yilin baixitan*, 162) for the 1961 imports has no card (noted in the v5-1962d audit).
+
+## Persons and works (v5-1962g)
+
+No new person row made. Names with no key found: none needed (Hu Kaiming, Ke Qingshi, Harriman, Khrushchev, Zhou, Li Fuchun, Li Xiannian, Tan Zhenlin and Xi Zhongxun have keys). Works cited with a card: Jia Wenping (`w.wenping-zhenli-yu-mingyun-truth`), Zhang Suhua (`w.zhang-suhua-bianju-qiqian-ren-dahui-shimo`), Bo Yibo (`w.yibo-ruogan-zhongda-juece-yu-1997`), *Jianguo yilai zhongyao wenxian*. Without a card: Yang Jian's paper of 2004 (p. 1 n.1; already in the v5-1962d section) and Yang Jinsheng, *Yanhuang chunqiu* 2002, no. 7 (p. 40 n.34).
+
+## Run v5-1963e (Sonnet reader, Dec. 9, 2026): the items the audit of v5-1963d left for a first reading
+
+Patch `inbox/2026-12-09-cuhk-v5-1963e.yaml`; `patch-check` 0 errors, 12 warnings (same-day "one event?" and duplicate notices; each is another act, keep with `./bib resolve ID --take keep`). Printed page = PDF page − 10, checked on each page image. Read by page image, footnotes included: 333, 340, 341 (note 1), 347, 354 (notes 9, 10). The tree was searched fresh by day, month, name and thread; v5-1963d was not yet merged, so its Nov. 30 entries and the Hồ–Novotný entry are not in the tree and are not linked from these entries.
+
+Entered (6): Togliatti's opening report, Dec. 2 (340); the Chinese delegation's not rising or applauding, and sitting still at the Cuban passage, Dec. 2, `follows` the report (341); the Milan evening paper's comment on the Chinese delegates, Dec. 2–8 (341); Hồ Chí Minh's mediation between China and the Soviet Union, Feb., after the 22nd (347); the CCP leaders' decision to put unity first with the Vietnamese party and make only "well-meant" criticism, same place (347); the Peking papers' coverage of the airport welcome, July 22 (354).
+
+Cited (4), with a Check on two: p.333's three Chinese proposals for border talks and India's refusals. The page names and dates none. The tree has the proposals at July 21 (`cal.1962-07-21.south-asia-2`, already citing 333), Aug. 4 (`cal.1962-08-04.china`) and Sept. 13 (`cal.1962-09-13.china`), now cited; the Indian replies of July 26 and Sept. 19 (`cal.1962-07-26.south-asia`, `cal.1962-09-19.south-asia`) are cited as possibly the refusals.
+
+Disagreement kept: Qian calls India's replies refusals; the Sept. 19 entry has India accepting talks from Oct. 15 on its own terms. Both stand, with a Check.
+
+Not entered: Wu Xiuquan's later recollection of the welcome (354), already a gloss on `cal.1963-07-21.china-leadership` in v5-1963d; the authors' judgments.
+
+## Passed over (R44; v5-1963e)
+
+None.
+
+## Works and R59 (v5-1963e)
+
+No uncarded work: Wu Lengxi, *Shinian lunzhan*, is `w.lengxi-shinian-lunzhan-1956-1966` (341 n.1, 354 nn.9–10, the pages cited there). The Milan paper's name is given in the book's characters with its pinyin reading, with a Check for the Latin-letter name (ruling 77). Pajetta is not named in these entries. R59 gone through: no passing over; each item searched by date and name; one act an entry (the report; the delegation's conduct; the paper); pinpoints are printed pages; Rome entries take `place: rome`; the Center's decision and Hồ's mediation have no seat and take `ok:fields-place`; no "Made public". Disregarded under R0: the audit's phrase "waiting for", as a limit.
+
+## Run v5-1962h (Sonnet reader, Dec. 9, 2026): the items the audit of v5-1962e left for a first reading
+
+Patch `inbox/2026-12-09-cuhk-v5-1962h.yaml`; `patch-check` 0 errors, 18 warnings (same-day and same-year notices on the nine new entries, each a distinct act; four carry `ok:fields-place`, one `ok:fields-at`). Printed page = PDF page − 10 (checked on each image). Read by page image, footnotes included: pp. 2, 3, 77, 105 (with n.63), 120 (with nn.67, 68) and 149. Pages 2, 3, 77 and 149 carry no footnotes; Qian cites no document for the American assessments, so there was no record behind them to read or list.
+
+Entered (9): U.S. intelligence's first reading of the Hong Kong flight, at first unsure why, then guessing Peking let it happen (2; May 1962); its conclusion that hunger was the cause and large disorder possible (2; 1962); the leaders keeping to "cool observation" (2; 1962); the refugees' reports going to the President as digests (3; 1962, "early and middle 1960s"); Liu Shaoqi on Lushan at the early-1961 work conference (77); the same in drafting the Jan. 1962 report (77); Mao's own explanation of the written report and Liu's oral one (105); the marshals and Luo Ruiqing urging Lin Biao to speak (149, 120 n.68); Lin's private remark after his speech (149).
+
+Not entered, already in a patch: the formal use of "People's Republic of China" (p. 3) is `cal.1962.china-15` in run g's patch; I did not repeat it. The 1962e gloss on `cal.1962-05.china` holds the same American matter as Qian's account; the new entries date it as events (R15, R15a), as the coordinator asked of anything g or e held as gloss. The merger may trim the gloss.
+
+Disagreements and Checks: Qian puts none of the American assessments or the digests to a day or a record; Liu's "early 1961" conference is not named (the tree's Central Work Conference of Jan. 1961 is the candidate); Mao's explanation has no day, place or source (the tree's Jan. 10 entry for the draft going to the delegates is the nearest); the marshals' urging has no day (placed before Jan. 29); Lin's remark is placed on Jan. 29 after the speech, with a Check. No variants.
+
+Works with no card: none needed. Wu Faxian's memoir has the card `w.wu-faxian-suiyue-jianan` (its year, 2007, against Qian's Sept. 2006 printing, was noted in the audit of 1962e).
+
+## Passed over (R44; v5-1962h)
+
+None. Every dated event on the pages read was entered or is in another patch. Qian's judgments on pp. 2–3 (the "wisdom" of American policy, the "dandelion phenomenon"), p. 77 (Liu and Mao not divided) and p. 105 (which explanation is least reasonable) are the author's, kept in the glosses of 1962e.
+
+## Leads (v5-1962h)
+
+The American digests Qian says are open in the archives (pp. 3): the series and the archive are to be found. Wu Lengxi's recollection behind p. 77.
