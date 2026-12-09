@@ -1,6 +1,6 @@
 # The requests of Dec. 3–6: what was done
 
-This note covers items 9, 10, 11, 13, 14, 15, 17, 32 and 33 of the hand-off queue (`notes/handoff.md`, section D). Each item has its own patch in `inbox/`. None is merged yet. Each patch passes `./bib patch-check` with no errors. A trial merge of all of them, in a copy of the tree, left `./bib check` at 0 errors. The defaults taken are rulings 147 to 153 in `notes/owner-rulings.md`.
+This note covers items 9, 10, 11, 13, 14, 15, 17, 32 and 33 of the hand-off queue (`notes/handoff.md`, section D). Each item has its own patch in `inbox/`. All but item 9 are merged (Dec. 8–9); item 9 is held, below. Each patch passes `./bib patch-check` with no errors. A trial merge of all of them, in a copy of the tree, left `./bib check` at 0 errors. The defaults taken are rulings 147 to 153 in `notes/owner-rulings.md`.
 
 ## Item 9. The Wu Lengxi entry and its "Follows:"
 

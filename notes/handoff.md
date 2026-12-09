@@ -47,15 +47,15 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 8. A *Renmin ribao* and a *Cankao xiaoxi* link for each day, as for the *Times* (the owner, Dec. 3).
 
 **D. The queued requests, in the order received** (all in `notes/owner-brief.md`, Dec. 3–6). Six of them need a reading pass (12, 16, 21, 22, 23, 30, each marked *reading after the trial*): their scripted and cataloguing parts are done here, their reading pass in F.
-9. Give `cal.1960-04.china-leadership-6` (Wu Lengxi, the Standing Committee at Mao's house) its `follows:` after the Secretariat entry, and answer whether an intercalary-day follows fits.
-10. Move "FRUS has not found it" from `c` to `n` in `cal.1960-04-01.congo-5`; find every line holding a source's finding about the record ("not found", "not printed") and move each.
-11. A semicolon, not a period, between two primary-record cites (`cal.1960-04-01.europe-and-the-alliance-4`); find the house form and every other case; the default taken into the rulings.
+9. Give `cal.1960-04.china-leadership-6` (Wu Lengxi, the Standing Committee at Mao's house) its `follows:` after the Secretariat entry, and answer whether an intercalary-day follows fits. Held: `inbox/held/2026-12-08-requests-09.yaml` waits on a fix to the day-order rule (`tools/bib/dayorder.py`), which treats an entry without a full date as one of another day.
+10. ~~Move "FRUS has not found it" from `c` to `n` in `cal.1960-04-01.congo-5`; find every line holding a source's finding about the record ("not found", "not printed") and move each.~~ Done Dec. 8–9: merged (`notes/proposals/requests-dec-3-6.md`).
+11. ~~A semicolon, not a period, between two primary-record cites (`cal.1960-04-01.europe-and-the-alliance-4`); find the house form and every other case; the default taken into the rulings.~~ Done Dec. 8–9: merged (`notes/proposals/requests-dec-3-6.md`).
 12. Every name entry checked against the persons lists of FRUS 1958–60 (every volume); Arthur H. Dean's post at the Law of the Sea conferences first; the missing posts to a Sonnet reader and an audit. *Reading after the trial.*
-13. Bob Moses (SNCC, COFO) and Robert Moses (New York's parks and public works, the World's Fair) told apart: every entry and tag; a proposal if the Names pages need a new form.
-14. The NSC meetings: drop "Item 1", "Item 2"; drop the repeated "The NSC, 439th meeting," from its items, by rule for every meeting.
-15. `cal.1960-04-02.china-leadership-2`: its thread, and split into its meetings by Yang Shangkun's diary (I, 495–496).
+13. ~~Bob Moses (SNCC, COFO) and Robert Moses (New York's parks and public works, the World's Fair) told apart: every entry and tag; a proposal if the Names pages need a new form.~~ Done Dec. 9 (`notes/proposals/requests-dec-3-6.md`); the Names pages were the fault, item 51.
+14. ~~The NSC meetings: drop "Item 1", "Item 2"; drop the repeated "The NSC, 439th meeting," from its items, by rule for every meeting.~~ Done Dec. 8–9: merged (`notes/proposals/requests-dec-3-6.md`).
+15. ~~`cal.1960-04-02.china-leadership-2`: its thread, and split into its meetings by Yang Shangkun's diary (I, 495–496).~~ Done Dec. 8–9: merged (`notes/proposals/requests-dec-3-6.md`).
 16. Whether the Peng Zhen chronology's numbers for the Secretariat's meetings can be trusted, tested against the other chronologies and Yang's diary; a proposal on giving the numbers and on a full run of the Secretariat's meetings. *Reading after the trial.*
-17. Mali (and Senegal while the Federation stood) on `cal.1960-04-02.africa`; every entry on a new African state that lacks its tag.
+17. ~~Mali (and Senegal while the Federation stood) on `cal.1960-04-02.africa`; every entry on a new African state that lacks its tag.~~ Done Dec. 8–9: merged (`notes/proposals/requests-dec-3-6.md`).
 18. The Liu Shaoqi *wengao*: card vols. 10–12 and confirm vol. 11's span from its pages.
 19. The Zhou materials, the Deng *wenji* (3 vols.) and Zhong Yanlin's *Wenge qian de Deng Xiaoping*: inventory and card.
 20. *Hongqi* (bannedthought.net) and *Peking Review* (massline.org): card, and place in the reading.
@@ -71,10 +71,10 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 30. The bibliography reading for the 10,606 entries of the 1960 FRUS pass (`notes/proposals/frus-1960-literature.md`; ruling 136). *Reading after the trial.*
 31. The after-merges-3 audit's leftovers: whether `cal.1960-12.laos-3` is a covering note; a first reading of `cal.1960-10-05.africa-4`'s record; the spelling of Nguyễn Đình Thuận across names and lines; Naim and "the Shah" (code); `lives.fold`; the Wilson Center's Romanian transcripts (the host was not reachable).
 32. `tools/vis/seed.py`: fix it to keep hand rows and the header before it is run again (Dec. 3).
-33. To confirm, from the Dec. 2 follow-ups: a frus-joins row for amery-julian; Watson claim rows on `cal.1960-04-01.defense`; the Check on `cal.1960-03-23.latin-america`; "To check: the memoranda." on `cal.1960-04-11.transition-and-staff-nsc`; See links from the Macmillan and de Gaulle replies.
+33. ~~To confirm, from the Dec. 2 follow-ups: a frus-joins row for amery-julian; Watson claim rows on `cal.1960-04-01.defense`; the Check on `cal.1960-03-23.latin-america`; "To check: the memoranda." on `cal.1960-04-11.transition-and-staff-nsc`; See links from the Macmillan and de Gaulle replies.~~ Done Dec. 8–9: merged (`notes/proposals/requests-dec-3-6.md`).
 
 **E. The audit trial, before any new reading batch.**
-34. The audit trial (ruling 138; `notes/proposals/audit-model-trial.md`).
+34. ~~The audit trial (ruling 138; `notes/proposals/audit-model-trial.md`).~~ Done Dec. 9: `notes/proposals/audit-trial-results.md`, sent to the owner. Opus found 159 faults Sonnet missed, Sonnet 34; wrong changes 9 against 29. The standing rule holds until the owner rules.
 
 **F. Ruling 115's items 2 and 3, then the reading passes of the queued requests**.
 35. Item 2, the small readings: the claims leftovers (18 entries not converted, 12 stale maps, a waiting list of 7); about a dozen persons named only in characters; about 70 entries holding more than one event; the sequence pairs waiting on a page (Aug. 14, 1960, O'Donnell) and the five entries the h20 audit flagged.
