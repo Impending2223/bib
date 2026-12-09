@@ -135,37 +135,79 @@ Nothing was disregarded under R0. The coordinator's correction of the calendar's
 
 **Leads.** None beyond the works the book names.
 
-## Part 3b: printed pp. 531–638 and 1–30 (Dec. 9, 2026; Sonnet; patch `inbox/2026-12-09-li-zhisui-3b.yaml`)
+## Part 3b: printed pp. 531–638 and 1–30 (Dec. 9, 2026; Sonnet; patch `inbox/2026-12-09-li-zhisui-3b.yaml`; audited the same day, Opus)
 
 **Pages read.** Every page of the English, pp. 531–638 and pp. 1–30, from the text layer. The Chinese edition read as images at pp. 542–549, 583–585, 591 and 594–597, for the characters and where the English was unclear. Also read: the Chen Yi nianpu at 1184–1185, MacFarquhar at 195–196 and Yang, vol. I, at 391–392, for the Feb. 18–19, 1967 matter.
 
-**Entered (38 new entries).** Nov. 1970: Lillian's return to Peking, Mao's order on the bronchitis research, Li's telling Zhou, Ye Qun's call, Li's confronting Zhou. By Mar. 15, 1972: Mao's talks on the United States, on Japan and the chili, and on the three worlds. Mar. 1972 (after the 15th): Mao's health and weight, Zhang Xiaolou's eye examination, Li's appeal to Zhou, Zhang Yufeng's control of access, Jiang Qing's gifts, the maotai. May 1972: Wang Dongxing's remark. 1967: Su Mei's suicide and the arrests that followed. 1960, 1961 (two), 1963, 1966 (two), Mar. 1969 (two): items from pp. 1–30 and the Soviet threat and the tunnels. 1976: Wang and Zhang's warning to Li, the Spring Festival firecrackers, the radicals' accusation against Hua, three June entries on Mao's movies and bed, Wang Hongwen's rabbit shooting, Mao's July improvement, five August entries (films restarted, the complaint to Wang, the cord and bell, Jiang's documents, Jiang's examinations).
+**Entered (34 new entries, after the audit).** Nov. 1970: Lillian's return to Peking, Mao's order on the bronchitis research, Li's telling Zhou, Ye Qun's call, Li's confronting Zhou. Early Mar. 1972: Mao's talks with Li on the United States, Japan, recognition, the chili and the three worlds (one entry). Mar. 1972, after mid-month: Mao's health and weight, Zhang Xiaolou's eye examination, Li's appeal to Zhou, Zhang Yufeng's control of access, Jiang Qing's gifts, the maotai. May 1972: Wang Dongxing's remark on Zhou's cancer. 1967: Su Mei's suicide and the arrests that followed. 1960: Tian Jiaying's suggestion of a book. 1961: Hua Guofeng's words on the famine and Mao's praise of them. 1963: the cousin's warning. 1966: Jiang Qing moves to Diaoyutai. 1969, after Mar. 2: Mao holds the Soviet Union the main threat; the call to dig tunnels and the shelters. 1976: Wang and Zhang's warning to Li, the radicals' accusation against Hua, three June entries on Mao's films and bed, Wang Hongwen's rabbit shooting, Mao's July improvement, five August entries (films restarted, the complaint to Wang, the cord and bell, Jiang's documents, Jiang's examinations).
 
-**Cited and checked on entries already in.** `cal.1967-02-19.china-leadership`: Li p. 545 cited on the Politburo sentence; a Check that Li has Chen Yi forced from office; the nianpu cited on the first sentence; a variant on the time (nianpu: late night of the 18th). `cal.1967-02-18.china-leadership-8`: a Check. `cal.1968-07.china-leadership-17`: a Check on Jiang Qing's Jan. 1972 words (p. 550). `cal.1962-10.china-leadership-9`: cite of p. 6.
+**Cited and checked on entries already in.** `cal.1967-02-19.china-leadership`: Li 545 cited on the Politburo sentence; the nianpu cited on the first sentence; a variant on the hour (nianpu: late night of the 18th). `cal.1967-02-18.china-leadership-8`: a Check. `cal.1968-07.china-leadership-17`: a Check on Jiang Qing's Jan. 1972 words (550). `cal.1962-10.china-leadership-9`: a cite of p. 6.
 
-**Feb. 18 and 19, 1967.** Not one sitting. The `-8` entry is Zhou's talk with Ye Qun alone (Yang I, 392). The Chen Yi nianpu parenthetical on `-8` belongs to the `-19` meeting. The nianpu dates that meeting late on the 18th; MacFarquhar and Yang put it in the early hours of the 19th. Nothing for the merger to combine.
+**Feb. 18 and 19, 1967.** Not one sitting. The `-8` entry is Zhou's talk with Ye Qun alone (Yang I, 392). The nianpu's account belongs to the `-19` meeting. The nianpu dates that meeting late on the 18th; MacFarquhar and Yang put it in the early hours of the 19th. Nothing for the merger to combine.
 
-**Disagreements with other sources, kept as Checks.** (1) Su Mei's fifty: the English has them arrested and charged with her murder, the Chinese "examined and criticized". (2) Mao's weight in Mar. 1972: the English and the Chinese give different figures (Chinese 82 kg to 70 kg). (3) The Chinese (542) has the edema gone by mid-March. (4) Wang Dongxing's remark is at Chinese 549, the English page differs. (5) The nianpu and MacFarquhar on the hour of the Feb. 18–19 meeting.
+**Disagreements between the editions, kept as Checks.** Su Mei's fifty: the English has them arrested and charged with her murder, the Chinese (547) "examined and criticized", and the Chinese has no charge of poison. Who starts the films again after the earthquake: the English (622) Zhang Yufeng, the Chinese (596) Wang Hongwen. Jiang Qing's documents: the English (623) has Hua and Wang Dongxing try to persuade her, the Chinese (596) has Li tell them and they can do nothing. The nianpu and MacFarquhar on the hour of the Feb. 18–19 meeting.
 
-**Rows for the people register (not added: `sources/` was not touched).** Zhang Yufeng 张玉凤, Wu Xujun, Su Mei 苏枚, Zhang Xiaolou 张晓楼, Hu Xudong, Lillian (Li's wife).
+**Audit (Opus, Dec. 9, 2026).** Read for the audit: the English at 531–573, 609–623 and 1–30 against each entry; the Chinese at 542–549, 584–585, 591 and 595–597; the nianpu at 1184–1185. Searched the calendar by date and name for every row of the list below and every entry added. Ran `patch-check` (0 errors) and set the day's order where the pages give it. The audit makes no first reading: events the reader should have entered, and cites by Li on entries already in, are listed below as waiting for a Sonnet reader.
+
+Changes to the patch, each with its page:
+
+- Struck: the Spring Festival firecrackers (`cal.1976.china-leadership-2`). The English (610) has "As Chinese New Year approached", the Chinese (584) the festival night itself; the festival fell on Jan. 31, 1976, outside the span (R1). Moved to the list below (R1).
+- Struck: Mao Yuanxin's letter of apology (`cal.1966.china-leadership-127`). It is the same letter as Part 2b's pending `cal.1966.china-mao` (Li 458). Li's p. 12 is listed as waiting for that entry.
+- Folded: the three talk entries dated Mar. 15, 1972 become one, `cal.1972-03.china-mao-6`, dated "Mar., early" with a Check. Li dates them only so: the talks run in the weeks after Nixon's visit while the edema clears (566–567; Chinese 542–543, 这期间). One act a day, not one entry a topic (R17). The Chinese gives the chili trade, 300,000 tons a year (543).
+- Re-filed: the two Mar. 1969 entries become `cal.1969.china-border-war` and `-2`, dated "1969, after Mar. 2". Li has "sometime after" the clashes began (23), not March. The tunnel call follows Mao's conclusion.
+- `cal.1972-03.china-mao`: adds the edema, the lung infection and the cough cleared by mid-month (566; Chinese 542). The weights agree: 180 to 154 pounds, 82 to 70 kg (Chinese 545). The reader's disagreements (2) and (4) were not disagreements and are gone.
+- `cal.1972-03.china-mao-2`: Mao would have the exam only in his study, too small for the instruments (Chinese 545); not a refusal to go to the hospital.
+- `cal.1972-03.china-leadership`: Zhou's refusal is put as the page gives it, with Jiang Qing's January charge that he forced Mao to hand over power (Chinese 546); no word for his feeling.
+- `cal.1972-03.china-mao-4`: p. 8 cited.
+- `cal.1972-05.china-leadership-5`: reworded to Wang's words; the order set on Chinese 548–549 (此后).
+- `cal.1961.china-famine` and `-2`: Hua's role dropped (p. 4 gives it for 1959); Mao's words quoted.
+- `cal.1966.china-leadership-128`: the forward link and the 1976 aside removed; a Check on the year, Li saying only "During the Cultural Revolution".
+- `cal.1976-03.china-leadership-4`: "photographing", not filming (Chinese 585, 拍摄).
+- `cal.1976-04.china-leadership`: the forward link removed.
+- `cal.1976-06.china-mao`: the meeting in Building H (Chinese 591); place set.
+- `cal.1976-06.china-leadership-5`: the Hong Kong films added (10).
+- `cal.1976-08.china-leadership`: worded neutral on who restarted the films, with the Check above; the p. 10 cite removed (it is of June).
+- `cal.1976-08.china-leadership-4`: the Check on the Chinese.
+- `cal.1970-11.china-mao-2`: place set. `cal.1970-11.china-mao-3`: Check on the month.
+- `cal.1967-02-19.china-leadership`: the cite of 545 trimmed to the Politburo; the Check on Chen Yi removed (his removal is a later act, listed as waiting). The nianpu cite and variant verified at 1184–1185.
+- Names and tags: Li added to `cal.1972-03.china-mao-2`, `-3`, `-4`.
+- Day's order (`follows`): Zhou's answer after Ye Qun's call could not be linked, the month entries having no place in the month; set instead in Mar. 1972 (the exam after the health entry, Li's appeal after the exam, the gifts after the gatekeeping), May 1972, 1969, Mar. 1976, June 1976 (the rabbit shooting after the shifts) and Aug. 1976.
+
+For the merger: every "a duplicate of" warning on this patch is a distinct act, to be kept (`./bib resolve ID --take keep`): the Nov. 1970, Mar. 1972, May 1972, June 1976 and Aug. 1976 entries, the 1967 pair, the 1961 pair, 1960, 1963, 1966, the 1969 pair and Mar. 1976. The two true duplicates were struck above.
+
+Waiting for a Sonnet reader (page; the date the page gives):
+
+- 15 | "during the Cultural Revolution"; the calendar has Tan Furen active to Dec. 25, 1968 | Tan Furen killed by a bodyguard; everyone who had been to his house questioned. (The reader's row had p. 8.)
+- 16 | "during the Cultural Revolution" | Zhang Bingchang made to sign death certificates, and beaten.
+- 16–17 | "not long before" Sept. 1976 | Li Zhen's autopsy; Zhang jailed more than two months.
+- 15–16 | "in the midst of" the Cultural Revolution | Liu Xiangping made minister.
+- 3 | 1976 | the press says Mao is well; the people not told he is ill.
+- 546 (Chinese) | after Chen Yi's funeral, Jan. 10, 1972 | the rehabilitations: Yang Chengwu, Yu Lijin, Fu Chongbi, Mao's note on Yang, Luo Ruiqing; Zhou put in charge of them.
+- 622; Chinese 595 | after Mao's illness of early 1972 | the villa at the Gong Garden, built on Zhou's orders.
+- 613 | after Apr. 7, 1976 | Mao refuses examination; his urine raised from 500 to 800 cc.
+- 623; Chinese 597 (八月下旬) | late Aug. 1976 | Mao fretful; his medicine changed.
+- 545 | after Feb. 1967 | the campaign of Lin Biao and Jiang Qing; the purges; Chen Yi forced out; the Military Affairs Commission ceases to work.
+- 12 | 1966 | a cite for Part 2b's pending `cal.1966.china-mao` (the letter; adds that he joins her).
+- 7 | 1966 | a cite for Part 2b's pending `cal.1966-07.china-mao-2` (Diaoyutai).
+- 12 | not dated | a lead (R50): Mao Yuanxin made political commissar of the Shenyang Military Region.
+
+Nothing was disregarded under R0. The brief's item 5 asked for a note at `notes/leftovers/li-zhisui-3b-audit.md`; the caller's limit on files changed overrode it, and the note is here.
+
+**Rows owed to the people register (`sources/people.yaml`, which this audit did not change).** Zhang Yufeng 张玉凤, Wu Xujun, Su Mei 苏枚, Zhang Xiaolou 张晓楼, Hu Xudong, Lillian (Li's wife; her Chinese name not read). For the waiting items: Zhang Bingchang, Li Zhen 李震 (to be kept apart from Li Zhen 李贞), Liu Xiangping, Xu Jing.
 
 ## Passed over (Part 3b)
 
-Page | date | event | why.
+Page | date | event | why. Each row tested against R18 and R1's span by the audit; the calendar searched by date and name.
 
-- 531–537 | Oct. 1970 | the first days of Li's recall, Mao's pneumonia talk | outside the brief for the reading (already entered by Reader 1)
-- 540–560 | Dec. 1970–Jan.–Feb. 1972 | Lin Biao's circle, the Jan. 1972 funeral and its aftermath | already in the calendar from other works
-- 561–568 | Feb. 21, 1972 | Nixon's visit | already in the calendar
-- 574–579 | Sept. 1972 and the end of 1972 | Mao's health, Zhou's cancer | outside the page's events with a day
-- 580–590 | 1973–Nov. 1975 | Zhou's illness, the Politburo, the eye operations | read in Parts 2 and 3
-- 609–610 | Jan. 1976 | Zhou's death, the doctors' bar | already entered by Reader 1
-- 611–638 | Sept. 1976 on | Mao's death, the arrest of the Four, Li's later life | outside R1's span
-- 611 | not long before Sept. 9, 1976 | Li Zhen's autopsy order | no event on the page beyond the order
-- 8 | Aug. 1976 | hearsay of a friend of Tan Furen, the assassination of Tan Furen and the interrogation of his visitors | the page gives no year or day for the killing and only a friend's recollection of the interrogations; the calendar holds other Tan Furen entries; a lead
+- 531–537 | Oct. 1970 | the first days of Li's recall | outside the brief (R1); the Nov. 1970 part is in `cal.1970-11.china-mao`, with Li cited
+- 540–560 | Dec. 1970–Feb. 1972 | Lin Biao's circle, Lin's fall, Mao's illness of Jan. 1972, Chen Yi's funeral | outside the brief (R1); the rehabilitations that may run into March are listed as waiting
+- 561–565 | Feb. 21–28, 1972 | Nixon's visit | outside the brief (R1)
+- 574–579 | Sept.–Dec. 1972 | Tanaka's visit, Mao's health, Zhou's cancer, the pregnancy | outside the brief (R1)
+- 580–608 | 1973–1975 | Zhou's illness, the Politburo, the eye operations | outside the brief (R1)
+- 609–610 | Jan. 1976 | Zhou's death, the doctors' bar, the Spring Festival firecrackers of Jan. 31 (Chinese 584) | outside the brief (R1)
+- 624–638 | Sept. 1976 on | Mao's death, the arrest of the Four, Li's later life | outside the brief (R1)
 
-Nothing was disregarded under R0. The brief's list of waiting items did not narrow the reading.
-
-**Leads (R50).** The year of Tan Furen's killing; the Zhang Bingchang matter that Li mentions at p. 8, in a Chinese source.
+**Leads (R50).** Tan Furen's killing and Zhang Bingchang, in a Chinese source, for the day; Mao Yuanxin at Shenyang.
 
 ## Reader 1c: printed pp. 331–353 (Dec. 9, 2026; Sonnet; patch `inbox/2026-12-09-li-zhisui-1c.yaml`)
 

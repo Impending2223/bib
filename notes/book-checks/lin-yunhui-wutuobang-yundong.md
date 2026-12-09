@@ -102,3 +102,36 @@ None open: every undated item of the book is entered with a loose date and a "Ch
 People rows added to `sources/people.yaml`: none.
 
 R0 disregards: none of the first reader's or the coordinator's limits was applied; the entries on the literary symposium and the commerce symposium were entered although they bear on culture and trade rather than on executive acts. One slip: early in the run I stopped my own OCR jobs with `pkill -f` by name, against the rule; it hit only my own jobs.
+
+## v4-1960c (Claude, Sonnet, Dec. 9, 2026; patch `inbox/2026-12-09-cuhk-v4-1960c.yaml`)
+
+**Pages read, every page and footnote as an image.** Printed pp. 505–520 (the end of chapter 7: the Military Commission meeting and the anti-Right drive after Lushan), 580–81, 583, 586, 613 and 619–24 (the estimates of the deaths). Mapping: PDF page = printed page + 15. The book prints traditional characters.
+
+**Entered (7).** Zhang Kaifan's rehabilitation by the Anhui committee, June 20, 1962 (518 n.115); the Central Supervisory Committee's reply, July 18, 1962 (518 n.115); the totals of the 1962 review, by Aug. 1962 (520); Qin Chuan's assignment to the Industry and Communications Political Department after the Seven Thousand Cadres Conference opened (518 n.114); Qin Chuan sent down after the 1959 campaign, year checked (518 n.114); Mao's remark on the Soviets, July 31, 1960, day checked (583); the Beidaihe notice on the Bucharest meeting, by Aug. 10, 1960, day checked (586).
+
+**Cited, with words added where the book gives more.** Jan. 6, 1960 Center forwarding of the Peking committee's report on Party-member experts (519–20, n.118, with the Peking University and Tsinghua counts); Peng Dehuai's letter of June 16, 1962 (508 n.94); June 24, 25 and 26, 1960 at Bucharest and at Mao's Standing Committee (580–81); Aug. 4, Aug. 10, Aug. 14 and Aug. 27, 1960 (586, nn.140–42); the Aug. 16 farewell banquet (583); the Xinyang report of Dec. 22, 1960, Mao's note of Dec. 31, the forwarding of Jan. 1, 1961, and Dec. 6, 1960 (613, nn.192–93); Liao Bokang's report of June 28, 1962 (624 n.215; place set to Peking by an edit, `kind: reword`).
+
+**Gloss.** The Estimates gloss on `cal.1961.china-leadership-33` is extended by an edit: the four existing paragraphs kept, fourteen added, each author's estimate as Lin Yunhui gives it, cited to his pages: Lin's own survey and total; Bo Yibo; Xu Dixin (1988); the Academy of Sciences group (1989); Jiang Zhenghua; Coale; Short; Becker with Banister; Cao Shuji; Ding Shu; Cong Jin; Jin Hui; Yuan Yongxi (1991) with Xu's adjustment; Liu Hongkang and Liao Bokang for Sichuan.
+
+**Rows and cards.** People rows added: Zhang Kaifan, Qin Chuan, Liao Bokang, Yu Keshu; Liu Xiao was already there. Cards made: `w.dangdai-zhongguo-de-renkou` (Xu Dixin 1988), `w.zhongguo-renkou-1991` (Yuan Yongxi 1991), `w.dangshi-zhaji-erji` (Gong Yuzhi 2004). Hu Sheng (1991) already had a card.
+
+**Corrections, disagreements, variants.** The calendar and the book agree on every date and fact checked on these pages. The book dates the Mao remark and the Bucharest notice by neighbouring events only, and Qin Chuan's move by no year; each entry carries a Check.
+
+## Passed over (R44)
+
+Every dated event of the pages read was searched in the calendar by date and name; each is cited or entered above, or listed here. All rows below are before the span (R1: Jan. 6, 1960) or after it, an R18 ground.
+
+- 505–06 (Aug. 11 and 18, 1959): Mao's talk; the call of the enlarged Military Commission meeting.
+- 506–13 (Aug. 18 to Sept. 12, 1959): the meeting's sessions, Zhou Enlai's report, Zhong Wei's arrest, the group sessions, Lin Biao's talk, the resolution of Sept. 12; Wan Yi's speech of July 22, 1959.
+- 513–14 (Aug. 24, 28, Sept. 5, mid-Sept. 1959): the Foreign Ministry meeting on Zhang Wentian and his self-criticisms.
+- 514–15 (July 26, Aug. 7, 9, 12, 14, 16, 1959): Mao's comment, the directive, the Liaoning report.
+- 516–17 (Oct. 12, 19, 22, Nov. 19, 21, 1959): the Second Machinery Ministry's counts, the bulletins, Mao's note, the Public Security directive.
+- 518–19 (early July, Sept. 19, Oct. 15, Dec. 10, 1959): Zhang Kaifan at Wuwei and his expulsion; the Hunan count; the Agriculture Ministry's report.
+- 520 (1980) and 518 n.114 (1982, 1983): the Army's rehabilitation figure; Qin Chuan's later posts: after the span.
+- 619–24: the dates of the authors' works are the works' own, not events; their figures are in the gloss.
+
+## Leads (R50)
+
+Works named in Lin Yunhui's notes on these pages with no card found yet: Philip Short, *Mao: A Life*; Ansley Coale, *Rapid Population Change in China*; Li Chengrui's article of 1997; Jin Hui's memorandum (*Shehui* 1993); Ding Shu on the Leap and the famine; Jiang Zhenghua's study of 1986; Liu Hongkang, ed., *Sichuan renkou* (1991); the Academy of Sciences' *Shengcun yu fazhan* (1989); Liao Bokang's essay in *Dangdai Sichuan yaoshi lu* (2005). No witness rows were registered; works are named in "To check" or in `n`. Search the works list again before carding any.
+
+R0: nothing was set aside under R0. Pages left: none.
