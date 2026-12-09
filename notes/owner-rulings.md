@@ -1235,3 +1235,9 @@ The owner: "The RMRB should not be read first for the entire calendar span. Nor 
 - Defaults taken where the words leave a choice (the questions in `notes/handoff.md`): ruling 115's item 1 (the script jobs) first, then the layout items, then the queued requests in the order received, then the trial, then items 2 and 3, then the reading passes the queued requests need, then the current reading. Items 2 and 3 are readings, so they cannot be both first and after the trial; the default keeps them after it.
 - The hand-off rewritten the same day at the owner's word (the old one in `notes/handoff-archive/`); its queue is the one statement of the order.
    Confirmed by the owner the same day ("Your default answers to questions 1 and 2 are correct."): items 2 and 3 after the trial; the queued requests' reading passes after the trial and items 2 and 3, ahead of the current reading.
+
+## 141. The collections inventory moved up (Dec. 8, 2026)
+
+The owner: "You should probably put the inventory pass ahead of everything but the audits."
+- Ruled: the inventory of the document collections (the hand-off's item 21) comes next after the three thread audits and the placings they pass, ahead of the check, build and PR, the script jobs, the layout items, the other queued requests and the trial. It is no longer held for the trial: it reads catalogues, not a source for entries, and the owner set it ahead.
+- Default taken where the words leave a choice: the inventory starts when the two China industry audits report, not beside them, since nothing heavy runs beside another heavy job (ruling 140). The placings are applied first (a script of a minute, part of the audits' item). The check, background build and PR wait behind the inventory, since the words say "everything". Its first pass is Sonnet, then an Opus check, as the item was queued on Dec. 3.

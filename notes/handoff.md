@@ -32,6 +32,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 
 **A. Finish what is half done.**
 1. The three thread audits, then the placings applied by `tools/threads/apply_new.py` (thread and `also:` only). Ruling 137 and its amendment.
+1a. The inventory, by library catalogue, of the Chinese and the bloc document collections, with the reckonings after 1989, Finland, and the "Harmonious History Archive" (was item 21; ruling 141): brief `notes/briefs/collections-inventory.md`; Sonnet, then an Opus check; the result `notes/proposals/document-collections-inventory.md`, sent to the owner. Starts when the two China industry audits report and the placings are applied; the check, build and PR wait behind it.
 2. ~~The audit of the Center's April 1961, then its merge.~~ Done (below).
 3. `./bib check`, a background build, a PR to main.
 
@@ -57,7 +58,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 18. The Liu Shaoqi *wengao*: card vols. 10–12 and confirm vol. 11's span from its pages.
 19. The Zhou materials, the Deng *wenji* (3 vols.) and Zhong Yanlin's *Wenge qian de Deng Xiaoping*: inventory and card.
 20. *Hongqi* (bannedthought.net) and *Peking Review* (massline.org): card, and place in the reading.
-21. The inventory, by library catalogue, of the Chinese and the bloc document collections (`notes/proposals/prc-document-collections-2026-12-03.md`, `bloc-document-collections-2026-12-03.md`), with the reckonings after 1989, Finland, and the "Harmonious History Archive"; Sonnet, then an Opus check. *Reading after the trial.*
+21. Moved to A, after item 1 (ruling 141).
 22. The Note Crisis of 1961 (Finland): check whether the calendar has it; if not, a reading. *Reading after the trial.*
 23. The source notes of Yu Ruxin's Chen Boda and Jiang Qing chronologies, 1960–65, counted from the page images, and the Kang Sheng count re-checked; Sonnet, then an Opus check. *Reading after the trial.*
 24. The list of most-cited works not on hand made a step of every build (`./bib works unprocured`, writing `notes/proposals/most-cited-unprocured.csv`; a test).
