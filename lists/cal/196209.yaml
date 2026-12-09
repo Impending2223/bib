@@ -6137,16 +6137,29 @@ entries:
     when: Sept.
     date: 1962-09
     thread: china-four-cleanups
-    c: 'The *Renmin ribao* puts Mao and Jiang Qing with Hartini Sukarno in a front-page photograph, and one of Liu Shaoqi and Wang Guangmei with her on page two: Jiang Qing''s first picture in the paper, and the first of her with Mao released since 1949.'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 399; [[w.dikotter-cultural-revolution]], 39–40 n.37 (the photographs, noted abroad: *Time*, the Peking matrons "plainly competed for attention" with Hartini). Pictures of Mao and Jiang Qing, she unnamed, appear now and then from this time (III, 399). To check: [[w.terrill-white-boned-demon]], 239 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 399 n.1); "China: The Women," *Time*, Oct. 19, 1962, 29 (cited by [[w.dikotter-cultural-revolution]], 40 n.37b). Names: Mao Zedong, Jiang Qing, Liu Shaoqi, Hartini Sukarno, Wang Guangmei. Check: the day; Mao received Hartini Sukarno on Sept. 29 ([[cal.1962-09-29.china-leadership]]).'
+    c: 'The *Renmin ribao* puts Mao and Jiang Qing with Hartini Sukarno in a front-page photograph, and one of Liu Shaoqi and Wang Guangmei with her on page two: Jiang Qing''s first picture in the paper, and the first of her with Mao released since 1949.{1} In the photograph, by Li Zhisui''s account, Mao shakes Hartini Sukarno''s hand, with Jiang Qing, in a Western-style suit, smiling between them, and Deng Yingchao in the background.{2} By the Chinese edition Deng Yingchao 鄧穎超 stands far behind Jiang Qing, and Zhou Enlai 周恩來, half his face showing, far behind Mao.{3}'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 399; [[w.dikotter-cultural-revolution]], 39–40 n.37 (the photographs, noted abroad: *Time*, the Peking matrons "plainly competed for attention" with Hartini); [[w.zhisui-private-life-of-chairman]], 401 (the photograph of Mao, Jiang Qing and Hartini Sukarno, the first of Jiang Qing published; not the pages); [[w.zhisui-mao-zedong-siren-yisheng]], 387 (the photograph of Mao, Jiang Qing and Hartini Sukarno; not the pages, nor that it is the first of Jiang Qing); [[w.zhisui-private-life-of-chairman]], 401; [[w.zhisui-mao-zedong-siren-yisheng]], 387. Pictures of Mao and Jiang Qing, she unnamed, appear now and then from this time (III, 399). Check: the day; Li Zhisui has the photograph printed the day after the meeting of Sept. 29, that is, on Sept. 30 ([[w.zhisui-private-life-of-chairman]], 401; [[w.zhisui-mao-zedong-siren-yisheng]], 387). To check: [[w.terrill-white-boned-demon]], 239 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 399 n.1); "China: The Women," *Time*, Oct. 19, 1962, 29 (cited by [[w.dikotter-cultural-revolution]], 40 n.37b). Names: Mao Zedong, Jiang Qing, Liu Shaoqi, Hartini Sukarno, Wang Guangmei, Deng Yingchao, Zhou Enlai. Check: the day; Mao received Hartini Sukarno on Sept. 29 ([[cal.1962-09-29.china-leadership]]).'
     src:
-      c: 5efb7aba
+      c: 937b3cc9
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 399: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 399 n.1: all'
+        - 'w.macfarquhar-origins-of-the-cultural III, 399: 1'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 399 n.1: 1'
         - 'w.dikotter-cultural-revolution 39–40 n.37: ?'
         - 'via x.1962-10-19.time-china-the-women: ?'
-    tags: [polity:prc, name:mao-zedong, name:jiang-qing, name:liu-shaoqi, name:hartini-sukarno, name:wang-guangmei]
+        - 'w.zhisui-private-life-of-chairman 401: 2'
+        - 'w.zhisui-mao-zedong-siren-yisheng 387: 3'
+    tags: [polity:prc, name:mao-zedong, name:jiang-qing, name:liu-shaoqi, name:hartini-sukarno, name:wang-guangmei, name:deng-yingchao, name:zhou-enlai]
+    variants:
+      - field: date
+        value: '1962-09-30'
+        witness: w.zhisui-private-life-of-chairman
+        reads: the photograph "appeared in the People's Daily the next day," after the meeting of Sept. 29, 1962
+        at: '401'
+      - field: date
+        value: '1962-09-30'
+        witness: w.zhisui-mao-zedong-siren-yisheng
+        reads: 三十日《人民日報》刊出會見時的照片 (the 30th, after the meeting of Sept. 29, 1962)
+        at: '387'
   - id: cal.1962-09.china-leadership-3
     when: Sept., after the 15th
     date: 1962-09
