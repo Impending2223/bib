@@ -1825,3 +1825,13 @@ Actually, I'm confused as to why the Secretariat numbers are a read job at all. 
 **The same evening:** "Weren't we going to bring forward the CUHK histories? That sounded like a good idea to me."
 
 **The same night:** "Could you update the Sonnet reader briefs to caution against the most common Sonnet reader errors?" (R59 written into the reader's brief.)
+
+**Dec. 9, morning (the weekday pause):** on Li Zhisui's passed-over items (answered; the reader queued first for 5 p.m.): "No, keep it queued."
+
+**The same morning:** "Could we do a pass over the RMRB and CKXX citations to render their titles consistently, in the form "<pinyin transliteration> <CJK> (<English translation>)", with standardized punctuation (Chinese guillemets and double guillemets for the CJK and American “” quotation marks for the transliteration and translation?).
+
+One other item is a citation with a named "author," "Xinhua, “乌江最大的险滩打通” (“The biggest rapids of the Wu River are cleared”), Renmin ribao 人民日报, Jan. 8, 1960, at 1", at https://impending2223.github.io/bib/e.html#cal.1960-01-01.china-economy-9
+
+Now, for Chinese-language periodical items with a "true" named author, I would ask the author component of the citation be styled "<preferred transliteration, else pinyin> <CJK>, " but I take it that the "Xinhua, " here is merely redundant, and so should be dropped. Right?
+
+This is mostly a script job, right, aside from the translation? Or does transliteration demand some amount of reader compute too? (The questions are immediate, but the job is for the queue.)"
