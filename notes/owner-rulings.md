@@ -1324,3 +1324,8 @@ The owner, Dec. 3, 2026: "There's no Mali tag on this entry?" (`cal.1960-04-02.a
 
 The owner, Dec. 3, 2026, of `cal.1960-04-02.china-leadership-2`, filed under "Zhou Enlai": "Do we not have a better thread for this?"
 - Default taken: Finance and economy (`china-economy`), the thread of the Secretariat's other meetings on the plan that spring; Agriculture and Zhou Enlai as its other threads. The split into one entry for each meeting, by Yang Shangkun's diary, is a reading and is left for it.
+
+## 146. The read marks approved: alternative A, the permalink box (Dec. 8, 2026)
+
+The owner, of the preview (`notes/proposals/read-flags-preview.md`): "Go with A, with the permalink read marks."
+- Ruled: the read marks go to the site as previewed, with no counts in the contents' grid of years and months (the grid of days keeps its counts), and the permalink box full (■) while an entry is unread, empty (□) once read. Ruling 145's switch is removed; the defaults of ruling 144 stand as previewed.

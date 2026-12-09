@@ -66,8 +66,8 @@
       var r=h.el.id&&fileRange(h.el.id);
       if(r) r.forEach(function(x){ h.ids.add(x); });
     });
-    // the links that count: an index's (data-rg), the calendar's contents (.tocc, by data-id)
-    [].forEach.call(main.querySelectorAll('a[data-rg],.tocc a[data-id]'),function(a){
+    // the links that count: an index's (data-rg), the calendar's contents (.tocc, by data-id), not its grid of years and months (the owner, Dec. 8, 2026: alternative A)
+    [].forEach.call(main.querySelectorAll('a[data-rg],.tocc a[data-id]:not(table.tocg:not(.dayg) a)'),function(a){
       if(a.closest('.rd,#pv')) return;
       var h=old.get(a)||new Holder(a,a), ids=null, rg=a.getAttribute('data-rg'), di=a.getAttribute('data-id');
       h.n=-1;

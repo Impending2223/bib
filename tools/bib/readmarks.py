@@ -286,8 +286,6 @@ MARKS = ('data-rv="', 'data-rg="', 'class="tocc"')
 def inject(page, out=None):
     """The assets linked from a page that shows entries or links that count (and the visibility panel's CSS, whose
     markup the panel "Read" takes, where the page has no panel of its own)."""
-    if os.environ.get("BIB_READMARKS") != "1":   # held off the site until the owner approves the preview (ruling 145)
-        return page
     if 'class="rd-css"' in page or "</body>" not in page or not any(m in page for m in MARKS):
         return page
     css, idb, js = assets(out)
