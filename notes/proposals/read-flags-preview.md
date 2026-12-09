@@ -64,3 +64,11 @@ Only the calendar's entries are marked. The bibliographies, the works and the na
 6. Headings that had no short form for the bar at the top now carry one. Nothing changes on the screen. The reason: so the count does not show in the bar's heading.
 7. Hidden marks in the pages: each calendar entry carries its version, each index link the group it counts, and each link to another part's year the year's address. Nothing changes on the screen. The reason: the script reads them to count.
 8. New files on the site, in `read/`: the file of ids and versions, a small file naming the current one, the script, its style sheet, and the storage library (idb-keyval 6.2.1, kept in `tools/bib/vendor/`). The reason: the marks are kept in the browser, and the script must know each entry's current version.
+
+## Added Dec. 8, evening: the owner's two requests
+
+The owner asked to see the two ways of mending the counts that ran into the month names in the contents' grid, and asked that the permalink box show what is read: "could we indicate which entries have been "read" or not by changing the permalink icon from an empty box (read) to a full box (unread)?"
+
+- The permalink box is now full (■) while an entry is unread and empty (□) once it is read. It changes as you read, and back when you mark an entry unread. This is departure 9: the box's character changes with the mark; its size, place and link are as before.
+- Alternative A (`cal1961Q2-a.html`, `cal-a.html`): no counts in the grid of years and months. The counts stay on the headings and in the grid of days.
+- Alternative B (`cal1961Q2-b.html`, `cal-b.html`): the count stands on its own line under each year and month in that grid. Each row of the grid is taller. This is one rule more (departure 10).

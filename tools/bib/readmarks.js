@@ -118,8 +118,10 @@
     });
     summary();
   }
-  function mark(id){                     // "Changed since read" over each of the entry's li on the page
-    (lisById.get(id)||[]).forEach(function(li){
+  function mark(id){                     // "Changed since read" over each of the entry's li on the page; its permalink
+    (lisById.get(id)||[]).forEach(function(li){  // mark full while unread, empty once read (the owner, Dec. 8, 2026)
+      var u=unread(id);
+      [].forEach.call(li.querySelectorAll('a.pl'),function(a){ var g=u?'\u25a0':'\u25a1'; if(a.textContent!==g) a.textContent=g; });
       var c=changed(id), l=li.querySelector(':scope>.rcl');
       if(c&&!l){ l=document.createElement('span'); l.className='rcl'; l.textContent='Changed since read'; li.insertBefore(l,li.firstChild); }
       else if(!c&&l) l.remove();
@@ -218,7 +220,7 @@
       var d=m.data||{};
       (d.put||[]).forEach(function(x){ MARKS.set(x[0],x[1]); });
       (d.del||[]).forEach(function(id){ MARKS.delete(id); });
-      holders.forEach(count); paintAll(); observeAll();
+      holders.forEach(count); PAGE.forEach(function(_,id){ mark(id); }); paintAll(); observeAll();
     };
   }catch(e){ bc=null; }
 
@@ -270,7 +272,7 @@
         if(cur===undefined||(cur!==h&&hashOf(id)===h)){ MARKS.set(id,h); pending.set(id,h); n++; }
       });
       flush(); held.clear();
-      holders.forEach(count); paintAll(); observeAll();
+      holders.forEach(count); PAGE.forEach(function(_,id){ mark(id); }); paintAll(); observeAll();
       tell('Imported '+fmt(n)+' marks.');
     };
     r.readAsText(f);
