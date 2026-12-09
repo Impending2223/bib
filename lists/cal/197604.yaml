@@ -3,6 +3,92 @@
 list: cal
 section: '197604'
 entries:
+  - id: cal.1976-04-04.china-leadership
+    when: Apr. 4
+    date: '1976-04-04'
+    place: peking
+    thread: china-leadership
+    c: Peking. Qing Ming 清明. The crowds in Tiananmen Square 天安门广场 swell to hundreds of thousands in the evening.
+    n: '[[w.zhisui-private-life-of-chairman]], 612 ("On the evening of April 4, the holiday of Qing Ming, the crowds swelled to the hundreds of thousands"). Check: the hour: evening only.'
+    tags: [polity:prc, vis:only:prc]
+    time_range:
+      - 1976-04-04T11:00Z
+      - 1976-04-04T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+    range_basis: record
+  - id: cal.1976-04-04.china-leadership-2
+    when: Apr. 4
+    date: '1976-04-04'
+    thread: china-leadership
+    follows:
+      - cal.1976-04-04.china-leadership
+    c: Evening. The Politburo 政治局 meets and concludes that the demonstrations are a planned, organized counterrevolutionary movement. Mao does not attend; Mao Yuanxin 毛远新 is his liaison.
+    n: '[[w.zhisui-private-life-of-chairman]], 612; [[w.zhisui-mao-zedong-siren-yisheng]], 585 (四月四日晚上; 有计划、有组织的反革命性质的反扑). Made public: 1994. The order: after [[cal.1976-04-04.china-leadership]], the Politburo meets to decide what to do about the crowds, 612. Names: Mao Zedong, Mao Yuanxin. Check: the place, not given.'
+    tags: [polity:prc, name:mao-zedong, name:mao-yuanxin, vis:only:prc]
+    time_range:
+      - 1976-04-04T11:00Z
+      - 1976-04-04T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+    range_basis: record
+  - id: cal.1976-04-04.china-mao
+    when: Apr. 4
+    date: '1976-04-04'
+    thread: china-mao
+    follows:
+      - cal.1976-04-04.china-leadership-2
+    c: Mao Yuanxin 毛远新 gives Mao 毛泽东 a written summary of the Politburo's deliberations; Mao concurs.
+    n: '[[w.zhisui-private-life-of-chairman]], 612; [[w.zhisui-mao-zedong-siren-yisheng]], 585 (Mao Yuanxin writes up the meeting''s discussion and decision as a report 书面报告; Mao circles it 圈阅). Made public: 1994. The order: after [[cal.1976-04-04.china-leadership-2]], the written report summarizes the Politburo''s deliberations, 612. Names: Mao Yuanxin, Mao Zedong. Check: the English edition (612) has Mao concur; the Chinese (585) has him circle the report as read 圈阅.'
+    tags: [polity:prc, name:mao-yuanxin, name:mao-zedong, vis:only:prc]
+  - id: cal.1976-04-04.china-leadership-3
+    when: Apr. 4
+    date: '1976-04-04'
+    place: peking
+    thread: china-leadership
+    follows:
+      - cal.1976-04-04.china-mao
+    c: Peking. The order is given to remove the wreaths, banners and posters from Tiananmen Square 天安门广场 and to begin arresting the "counterrevolutionaries".
+    n: '[[w.zhisui-private-life-of-chairman]], 612 ("That night"; not who gave the order); [[w.zhisui-mao-zedong-siren-yisheng]], 585 (从四月四日晚开始, the clearing of the wreaths and slogans and the arrests begin that evening). Made public: 1994. Check: who gave the order, not stated. The order: after [[cal.1976-04-04.china-mao]], that night, after Mao concurred, 612.'
+    tags: [polity:prc, vis:only:prc]
+    time_range:
+      - 1976-04-04T14:00Z
+      - 1976-04-04T16:00Z
+    time_band: night
+    time_zone: Asia/Shanghai
+    range_basis: record
+  - id: cal.1976-04-05.china-leadership
+    when: Apr. 5
+    date: '1976-04-05'
+    place: peking
+    thread: china-leadership
+    c: Jiang Qing 江青 spends the day in the Great Hall of the People 人民大会堂, at the west edge of Tiananmen Square 天安门广场, watching the crowd through binoculars.
+    n: '[[w.zhisui-private-life-of-chairman]], 612; [[w.zhisui-mao-zedong-siren-yisheng]], 586 (in the Great Hall, through a telescope 望远镜 over the square). Made public: 1994. Names: Jiang Qing.'
+    tags: [polity:prc, name:jiang-qing, vis:only:prc]
+  - id: cal.1976-04-05.china-leadership-2
+    when: Apr. 5
+    date: '1976-04-05'
+    time: 1976-04-05T13:00Z
+    time_approx: true
+    place: peking
+    thread: china-leadership
+    c: Peking. Demonstrators clash with militiamen, police and soldiers of the People's Liberation Army in Tiananmen Square 天安门广场. By 9 p.m. ten thousand militiamen, three thousand policemen and five battalions of security forces have sealed the square, beating and arresting those left inside.
+    n: '[[w.zhisui-private-life-of-chairman]], 612 (the clashes; the figures; reinforcements brought in); [[w.zhisui-mao-zedong-siren-yisheng]], 585 (the same figures: 一万名民兵、三千名警察和五个营的警卫部队). Check: the hour, that of the sealing: the English edition (612) "by nine o''clock that night", the Chinese (585) half past nine 晚上九点半钟.'
+    tags: [polity:prc, vis:only:prc]
+    time_zone: Asia/Shanghai
+  - id: cal.1976-04-05.china-mao
+    when: Apr. 5
+    date: '1976-04-05'
+    time: 1976-04-05T15:00Z
+    time_approx: true
+    place: peking
+    thread: china-mao
+    follows:
+      - cal.1976-04-05.china-leadership-2
+    c: Peking, the swimming pool 游泳池. Past 11 p.m., Jiang Qing 江青 comes to tell Mao 毛泽东 that the "counterrevolutionaries" are put down. Afterward she toasts with maotai, peanuts and roast pork the doctors and attendants present, Li Zhisui 李志绥 among them. "We are victorious," she says.
+    n: '[[w.zhisui-private-life-of-chairman]], 612 ("eleven that night"; the reception room at the old swimming pool; the toast; what she told Mao not known to Li); [[w.zhisui-mao-zedong-siren-yisheng]], 586 (夜里十一点多钟; 我们胜利了). Made public: 1994. The order: after [[cal.1976-04-05.china-leadership-2]], she reports the suppression, 612. Names: Jiang Qing, Mao Zedong, Li Zhisui.'
+    tags: [polity:prc, name:jiang-qing, name:mao-zedong, name:li-zhisui, vis:only:prc]
+    time_zone: Asia/Shanghai
   - id: cal.1976-04-06.elections-1976
     when: Apr. 6
     date: '1976-04-06'
@@ -17,6 +103,69 @@ entries:
     time_band: election night
     time_zone: America/Chicago
     range_basis: kind
+  - id: cal.1976-04-06.china-leadership
+    when: Apr. 6
+    date: '1976-04-06'
+    thread: china-leadership
+    c: The Politburo 政治局 meets after the mass arrests. It orders thirty thousand militiamen to patrol Tiananmen Square 天安门广场 and its surroundings and calls nine battalions of soldiers to stand ready.
+    n: '[[w.zhisui-private-life-of-chairman]], 612 ("the morning of April 6, after the mass arrests"); [[w.zhisui-mao-zedong-siren-yisheng]], 586 (凌晨, the small hours; thirty thousand militiamen 三万名民兵; nine battalions 九个营). Made public: 1994. Check: the hour: the English edition says morning, the Chinese the small hours of Apr. 6.'
+    tags: [polity:prc, vis:only:prc]
+    time_range:
+      - 1976-04-05T22:00Z
+      - 1976-04-06T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
+    range_basis: record
+  - id: cal.1976-04-06.china-mao
+    when: Apr. 6
+    date: '1976-04-06'
+    thread: china-mao
+    follows:
+      - cal.1976-04-06.china-leadership
+    c: Mao Yuanxin 毛远新 conveys the Politburo's decision to his uncle Mao 毛泽东, who concurs.
+    n: '[[w.zhisui-private-life-of-chairman]], 612; [[w.zhisui-mao-zedong-siren-yisheng]], 586. Made public: 1994. The order: after [[cal.1976-04-06.china-leadership]], "Again Mao Yuanxin conveyed the decision", 612. Names: Mao Yuanxin, Mao Zedong.'
+    tags: [polity:prc, name:mao-yuanxin, name:mao-zedong, vis:only:prc]
+  - id: cal.1976-04-07.china-mao
+    when: Apr. 7
+    date: '1976-04-07'
+    thread: china-mao
+    c: 'Mao Yuanxin 毛远新 brings Mao 毛泽东 the *People''s Daily* 《人民日报》 reports on the Tiananmen incident. Mao judges it counterrevolutionary and Deng Xiaoping 邓小平 behind it: Deng is to lose all posts in Party and government, keeping his membership; Hua Guofeng 华国锋 is to be permanent premier and first vice-chairman of the Party.'
+    n: '[[w.zhisui-private-life-of-chairman]], 612–613 (as Wang Dongxing told Li; Mao''s reasons: in the capital, in the heart of it, buildings and vehicles burned, fights); [[w.zhisui-mao-zedong-siren-yisheng]], 586 (the paper''s reporter''s on-the-spot report 现场报导, which Mao reads and approves for printing; the incident to be called counterrevolutionary: it is in the capital, in Tiananmen, with burning and fighting). Made public: 1994. Names: Mao Yuanxin, Mao Zedong, Deng Xiaoping, Hua Guofeng. Check: the English edition has the paper''s articles condemning the incident; the Chinese has the reporter''s report sent for Mao''s review.'
+    tags: [polity:prc, name:mao-yuanxin, name:mao-zedong, name:deng-xiaoping, name:hua-guofeng, vis:only:prc]
+  - id: cal.1976-04-07.china-leadership
+    when: Apr. 7
+    date: '1976-04-07'
+    thread: china-leadership
+    follows:
+      - cal.1976-04-07.china-mao
+    c: 'The Politburo 政治局 adopts Mao''s recommendations: Deng Xiaoping 邓小平 dismissed from all posts, keeping his Party membership; Hua Guofeng 华国锋 premier and first vice-chairman of the Party. Mao Yuanxin 毛远新 conveys them to the meeting.'
+    n: '[[w.zhisui-private-life-of-chairman]], 613; 4 (Hua made first vice-chairman of the Party); [[w.zhisui-mao-zedong-siren-yisheng]], 586 (the Politburo''s resolution on revoking all Deng''s posts and keeping his Party membership, and naming Hua first vice-chairman of the Central Committee and premier of the State Council, broadcast by the Central People''s Broadcasting Station). Made public: 1994. The order: after [[cal.1976-04-07.china-mao]], Mao Yuanxin conveys Mao''s recommendations to the Politburo, 613. To check: the Politburo''s resolution of Apr. 7, 1976. Names: Deng Xiaoping, Hua Guofeng, Mao Yuanxin.'
+    tags: [polity:prc, name:deng-xiaoping, name:hua-guofeng, name:mao-yuanxin, vis:only:prc]
+  - id: cal.1976-04-07.china-leadership-2
+    when: Apr. 7
+    date: '1976-04-07'
+    thread: china-leadership
+    follows:
+      - cal.1976-04-07.china-leadership
+    c: 'The Central People''s Broadcasting Station 中央人民广播电台 announces the Politburo''s resolution to the nation: Deng Xiaoping 邓小平 dismissed, Hua Guofeng 华国锋 premier and first vice-chairman.'
+    n: '[[w.zhisui-private-life-of-chairman]], 613 ("the announcement was made over the People''s Broadcasting Station"); 4 (the demonstrations publicly declared counterrevolutionary); [[w.zhisui-mao-zedong-siren-yisheng]], 586 (by the evening of Apr. 7 Wang Dongxing''s audience had heard it on the broadcast). The order: after [[cal.1976-04-07.china-leadership]], the announcement follows the Politburo''s agreement, 613. To check: the broadcast''s text. Names: Deng Xiaoping, Hua Guofeng. Check: the hour: before the evening of Apr. 7 in the Chinese edition.'
+    tags: [polity:prc, name:deng-xiaoping, name:hua-guofeng, vis:only:prc, ok:fields-time]
+  - id: cal.1976-04-07.china-leadership-3
+    when: Apr. 7
+    date: '1976-04-07'
+    place: peking
+    thread: china-leadership
+    follows:
+      - cal.1976-04-07.china-leadership-2
+    c: 'Peking, the swimming pool 游泳池. Evening. Wang Dongxing 汪东兴 presides over a meeting of Group One 一组 and the medical team 医疗组: he announces the Politburo''s decision and hands out a document on the campaign to criticize Deng Xiaoping 邓小平 and oppose his "reversing the verdicts". He keeps Li Zhisui 李志绥, Zhang Yaoci 张耀祠 and some security officers behind and tells them to watch their words.'
+    n: '[[w.zhisui-private-life-of-chairman]], 613 (the reception room at the old swimming pool; Wang''s warning, which Li passes to the other doctors); [[w.zhisui-mao-zedong-siren-yisheng]], 586 (the evening of Apr. 7, in the hall of the swimming pool; the document 批邓, 反击右倾翻案风). Made public: 1994. The order: after [[cal.1976-04-07.china-leadership-2]], by the evening the staff had heard the resolutions on the broadcast, [[w.zhisui-mao-zedong-siren-yisheng]], 586. Names: Wang Dongxing, Deng Xiaoping, Li Zhisui, Zhang Yaoci.'
+    tags: [polity:prc, name:wang-dongxing, name:deng-xiaoping, name:li-zhisui, name:zhang-yaoci, vis:only:prc]
+    time_range:
+      - 1976-04-07T11:00Z
+      - 1976-04-07T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+    range_basis: record
   - id: cal.1976-04-27.elections-1976
     when: Apr. 27
     date: '1976-04-27'
@@ -31,3 +180,11 @@ entries:
     time_band: election night
     time_zone: America/New_York
     range_basis: kind
+  - id: cal.1976-04-30.china-mao
+    when: Apr. 30
+    date: '1976-04-30'
+    place: peking
+    thread: china-mao
+    c: 'The swimming pool 游泳池. Hua Guofeng 华国锋 tells Mao 毛泽东 that the radicals'' attacks make it impossible for him to go on. Mao, whose speech is unintelligible, writes him three notes: that with Hua in charge his mind is at ease; to act on the decisions already laid down; not to be nervous.'
+    n: '[[w.zhisui-private-life-of-chairman]], 5 (Li at the pool; Hua shows him the notes after the meeting; the notes become the paper that legitimizes Hua''s succession). Made public: 1994. Names: Hua Guofeng, Mao Zedong.'
+    tags: [polity:prc, name:hua-guofeng, name:mao-zedong, vis:only:prc]

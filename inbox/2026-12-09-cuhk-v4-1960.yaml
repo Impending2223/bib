@@ -1,4 +1,4 @@
-patch: 2026-12-09-cuhk-v4-1960
+patch: inbox/2026-12-09-cuhk-v4-1960.yaml
 by: Claude (Sonnet), CUHK vol. 4, Lin Yunhui, 1960 chapters
 ops:
 - add:
@@ -73,15 +73,11 @@ ops:
       when: Mar., early
       date: 1960-03
       thread: china-propaganda
-      c: 'The Politburo decides two things: Zhou Enlai 周恩来 is to lead a delegation to Burma, India and Nepal; a booklet of articles is to mark Lenin''s ninetieth birthday. On the Standing Committee''s instruction the Propaganda Department is to help Lu Dingyi 陆定一 prepare his speech; Hu Qiaomu 胡乔木 is to lead the drafting of the Renmin ribao 人民日报 editorial and Chen Boda 陈伯达 the Hongqi 红旗 article; Deng Xiaoping 邓小平 chairs a Secretariat meeting on their main contents.'
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 573 n.118 (early March 1960). Made public: 2008. To check: the Politburo''s decisions of early March 1960 (cited by Lin Yunhui, 573 n.118). Names: Zhou Enlai, Lu Dingyi, Hu Qiaomu, Chen Boda, Deng Xiaoping.'
+      c: 'The Politburo decides two things: Zhou Enlai 周恩来 is to lead a delegation to Burma, India and Nepal; a booklet of articles is to mark Lenin''s ninetieth birthday.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 573 n.118 (early March 1960). Made public: 2008. To check: the Politburo''s decisions of early March 1960 (cited by Lin Yunhui, 573 n.118). Names: Zhou Enlai.'
       at: early March
       tags:
       - name:zhou-enlai
-      - name:lu-dingyi
-      - name:hu-qiaomu
-      - name:chen-boda
-      - name:deng-xiaoping
       - polity:prc
       - vis:only:prc
 - add:
@@ -298,6 +294,7 @@ ops:
       n: '[[w.lin-yunhui-wutuobang-yundong]], 577–78 n.126, 128 (June 1). Made public: 2008. To check: Shen Zhihua and Li Danhui, interview with Zhu Tingguang, June 5, 2002, and Liu Ningyi, *Lishi huiyi* (cited by Lin Yunhui, 578 n.128–30). Names: Liu Ningyi, Grishin.'
       tags:
       - name:liu-ningyi
+      - name:grishin
       - polity:prc
       - vis:only:prc
 - add:
@@ -333,7 +330,7 @@ ops:
       date: '1960-06-08'
       thread: china-moscow-1960
       c: Liu Changsheng 刘长胜, vice-chairman of the All-China Federation of Trade Unions 中华全国总工会, speaks to the General Council of the World Federation of Trade Unions.
-      n: '[[w.lin-yunhui-wutuobang-yundong]], 578 n.128 (the speech of June 8). Made public: 2008. To check: Liu Changsheng, speech of June 8, 1960 (cited by Lin Yunhui, 578 n.128). Names: Liu Changsheng.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 578 n.128 (the speech of June 8). Made public: 2008. To check: Liu Changsheng, speech of June 8, 1960 (cited by Lin Yunhui, 578 n.128).'
       tags:
       - polity:prc
       - vis:only:prc
@@ -404,7 +401,7 @@ ops:
       when: Sept.
       date: 1960-09
       thread: china-leadership
-      c: 'The Politburo decides to set up six regional bureaus of the Center. First secretaries: North China, Li Xuefeng 李雪峰; Northeast, Song Renqiong 宋任穷; East China, Ke Qingshi 柯庆施; Central-South, Tao Zhu 陶铸; Southwest, Li Jingquan 李井泉; Northwest, Liu Lantao 刘澜涛. The Ninth Plenum approves it on Jan. 18, 1961.'
+      c: 'The Politburo decides to set up six regional bureaus of the Center. First secretaries: North China, Li Xuefeng 李雪峰; Northeast, Song Renqiong 宋任穷; East China, Ke Qingshi 柯庆施; Central-South, Tao Zhu 陶铸; Southwest, Li Jingquan 李井泉; Northwest, Liu Lantao 刘澜涛.'
       n: '[[w.lin-yunhui-wutuobang-yundong]], 587 n.144–45 (the six bureaus and their first secretaries). Made public: 2008. To check: the Politburo''s decision of September 1960 (cited by Lin Yunhui, 587 n.144–45). Names: Li Xuefeng, Song Renqiong, Ke Qingshi, Tao Zhu, Li Jingquan, Liu Lantao.'
       tags:
       - name:li-xuefeng
@@ -801,3 +798,21 @@ ops:
 - cite:
     id: cal.1960-06-06.china-leadership-4
     item: '[[w.lin-yunhui-wutuobang-yundong]], 578 n.128 (Zhou Enlai''s speech of June 6 at the reception: peace must rest on the peoples)'
+- add:
+    entry:
+      id: cal.1960-03.china-propaganda-2
+      when: Mar., early
+      date: 1960-03
+      at: early March
+      thread: china-propaganda
+      c: On the Standing Committee's instruction the Propaganda Department is to help Lu Dingyi 陆定一 prepare his speech for Lenin's ninetieth birthday; Hu Qiaomu 胡乔木 is to lead the drafting of the Renmin ribao 人民日报 editorial and Chen Boda 陈伯达 the Hongqi 红旗 article. Deng Xiaoping 邓小平 chairs a Secretariat meeting on their main contents.
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 573 n.118 (early March 1960). Made public: 2008. To check: the Standing Committee''s instruction of early March 1960 (cited by Lin Yunhui, 573 n.118). See [[cal.1960-03.china-propaganda]]. Names: Lu Dingyi, Hu Qiaomu, Chen Boda, Deng Xiaoping.'
+      tags:
+      - name:lu-dingyi
+      - name:hu-qiaomu
+      - name:chen-boda
+      - name:deng-xiaoping
+      - polity:prc
+      - vis:only:prc
+      follows:
+      - cal.1960-03.china-propaganda

@@ -83,3 +83,69 @@ entries:
     time_band: election night
     time_zone: America/New_York
     range_basis: kind
+  - id: cal.1972-05.china-leadership
+    when: May, middle
+    date: 1972-05
+    at: before 1972-05-11
+    thread: china-leadership
+    c: Zhou Enlai 周恩来 tells Li Zhisui 李志绥 that tests on Kang Sheng 康生 show probable cancer, and wants Li with him to tell Mao 毛泽东. Li suggests waiting for a sure diagnosis; Zhou agrees.
+    n: '[[w.zhisui-private-life-of-chairman]], 572 ("mid-May 1972"; a lung X ray and a urinalysis, probable bladder cancer); [[w.zhisui-mao-zedong-siren-yisheng]], 547 (一九七二年五月中旬; the lung X ray, suspicion of lung cancer; the cystoscopy afterward confirms bladder cancer). Made public: 1994. Names: Zhou Enlai, Li Zhisui, Kang Sheng, Mao Zedong. Check: the finding: the English edition has the lung X ray and urinalysis pointing to bladder cancer; the Chinese has the X ray raising a suspicion of lung cancer and the cystoscopy then showing bladder cancer.'
+    tags: [polity:prc, name:zhou-enlai, name:li-zhisui, name:kang-sheng, name:mao-zedong, vis:only:prc]
+  - id: cal.1972-05.china-leadership-2
+    when: May, after mid-month
+    date: 1972-05
+    at: after 1972-05-15
+    thread: china-leadership
+    c: A cystoscopy confirms cancer of the bladder in Kang Sheng 康生. His doctors want to operate.
+    n: '[[w.zhisui-private-life-of-chairman]], 572; [[w.zhisui-mao-zedong-siren-yisheng]], 547 (膀胱镜检查, 确诊为膀胱癌). Made public: 1994. Names: Kang Sheng. Check: the day: after mid-May by the book''s order, no date.'
+    tags: [polity:prc, name:kang-sheng, vis:only:prc]
+  - id: cal.1972-05.china-mao
+    when: May, after mid-month
+    date: 1972-05
+    at: after 1972-05-15
+    thread: china-mao
+    follows:
+      - cal.1972-05.china-leadership-2
+    c: 'Mao 毛泽东 refuses leave for Kang Sheng''s 康生 operation: cancer cannot be cured except of the breast, and treatment hastens death. His instruction: do not tell the patient and do not operate.'
+    n: '[[w.zhisui-private-life-of-chairman]], 572 (surgery of a Politburo Standing Committee member or of Mao''s staff needs Mao''s leave); [[w.zhisui-mao-zedong-siren-yisheng]], 547–548 (得了癌是治不好的; 不要告诉他本人, 不要开刀). Made public: 1994. The order: after [[cal.1972-05.china-leadership-2]], the doctors want to operate and need Mao''s leave, 572. Names: Mao Zedong, Kang Sheng. Check: the day, not given.'
+    tags: [polity:prc, name:mao-zedong, name:kang-sheng, vis:only:prc]
+  - id: cal.1972-05.china-leadership-3
+    when: May, after mid-month
+    date: 1972-05
+    at: after 1972-05-15
+    thread: china-leadership
+    follows:
+      - cal.1972-05.china-mao
+    c: 'Kang Sheng 康生 and his doctors compromise: a local cauterization through the urethra to remove the tumor, which they treat as not major surgery and so as needing no leave from Mao.'
+    n: '[[w.zhisui-private-life-of-chairman]], 572; [[w.zhisui-mao-zedong-siren-yisheng]], 548 (膀胱镜局部烧灼治疗). Made public: 1994. The order: after [[cal.1972-05.china-mao]], after Mao refuses, 572. Names: Kang Sheng, Mao Zedong. Check: the day, not given.'
+    tags: [polity:prc, name:kang-sheng, name:mao-zedong, vis:only:prc]
+  - id: cal.1972-05.china-leadership-4
+    when: May, after mid-month
+    date: 1972-05
+    at: after 1972-05-15
+    thread: china-leadership
+    follows:
+      - cal.1972-05.china-leadership-3
+    c: Zhou Enlai 周恩来, prompted by Kang Sheng's 康生 case, has a lung X ray and a urinalysis, and urges Mao 毛泽东 to do the same. Mao allows only the urinalysis. Mao's is normal; Zhou's shows cancerous cells.
+    n: '[[w.zhisui-private-life-of-chairman]], 572; [[w.zhisui-mao-zedong-siren-yisheng]], 548 (a chest X ray for Zhou; Mao refuses one and has only urine tests). Made public: 1994. The order: after [[cal.1972-05.china-leadership-3]], Kang''s plight prompts Zhou''s examination, 572. Names: Zhou Enlai, Kang Sheng, Mao Zedong. Check: the day, not given.'
+    tags: [polity:prc, name:zhou-enlai, name:kang-sheng, name:mao-zedong, vis:only:prc]
+  - id: cal.1972-05.china-mao-2
+    when: May, after mid-month
+    date: 1972-05
+    at: after 1972-05-15
+    thread: china-mao
+    follows:
+      - cal.1972-05.china-leadership-4
+    c: Wang Dongxing 汪东兴 and Zhang Chunqiao 张春桥 take the news of Zhou Enlai's 周恩来 test to Mao 毛泽东, who does not believe them. He sends for Li Zhisui 李志绥 and asks how a urinalysis can show bladder cancer; Li convinces him.
+    n: '[[w.zhisui-private-life-of-chairman]], 572–573; [[w.zhisui-mao-zedong-siren-yisheng]], 548 (reported to Mao by Wang Dongxing and Zhang Chunqiao; Mao at first does not believe it). Made public: 1994. The order: after [[cal.1972-05.china-leadership-4]], the news follows the test, 572–573. Names: Wang Dongxing, Zhang Chunqiao, Zhou Enlai, Mao Zedong, Li Zhisui. Check: the day, not given.'
+    tags: [polity:prc, name:wang-dongxing, name:zhang-chunqiao, name:zhou-enlai, name:mao-zedong, name:li-zhisui, vis:only:prc]
+  - id: cal.1972-05.china-mao-3
+    when: May, after mid-month
+    date: 1972-05
+    at: after 1972-05-15
+    thread: china-mao
+    follows:
+      - cal.1972-05.china-mao-2
+    c: 'Mao 毛泽东 orders the tests on Zhou Enlai 周恩来 stopped and refuses him treatment: cancer cannot be cured, treatment only brings pain; "leave the patient alone." He also refuses any further tests on himself beyond a perfunctory exam: no electrocardiograms, chest X rays or blood tests.'
+    n: '[[w.zhisui-private-life-of-chairman]], 573; [[w.zhisui-mao-zedong-siren-yisheng]], 548 (以后不要多查了; 我得了癌, 绝不治疗). Made public: 1994. The order: after [[cal.1972-05.china-mao-2]], after Li convinces Mao the diagnosis is real, 573. Names: Mao Zedong, Zhou Enlai. Check: the day, not given; the book''s "From then on" for Mao''s own tests.'
+    tags: [polity:prc, name:mao-zedong, name:zhou-enlai, vis:only:prc]
