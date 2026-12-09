@@ -170,19 +170,46 @@ ops:
       - name:mao-zedong
 - add:
     entry:
+      id: cal.1961-02.china-leadership-33
+      when: Feb., late
+      date: 1961-02
+      thread: china-mao
+      at: before 1961-02-19
+      place: canton
+      c: Guangzhou. Wang Dongxing opposes any report from the three doctors that calls Jiang Qing ill or recommends movies and dancing for her.
+      n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account). Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Names: Wang Dongxing, Jiang Qing. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - name:wang-dongxing
+      - name:jiang-qing
+- add:
+    entry:
       id: cal.1961-02.china-leadership-27
       when: Feb., late
       date: 1961-02
       thread: china-mao
       at: before 1961-02-19
       place: canton
-      c: 'Guangzhou. Jiang Qing rejects the three doctors'' written report: it finds her recovery from cervical cancer progressing and recommends movies, dancing, music and photography. Wang Dongxing opposes any report calling her ill. She returns it as unacceptable and dismisses the doctors; Tao Zhu gives them a farewell banquet.'
-      n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account). Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Names: Jiang Qing, Wang Dongxing, Tao Zhu. Check: the day.'
+      c: 'Guangzhou. Jiang Qing reads the three doctors'' written report, which finds her recovery from cervical cancer progressing and recommends movies, dancing, music and photography. She calls them irresponsible, returns it as unacceptable and dismisses them.'
+      n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account). Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Names: Jiang Qing. Check: the day.'
       tags:
       - polity:prc
       - vis:only:prc
       - name:jiang-qing
-      - name:wang-dongxing
+- add:
+    entry:
+      id: cal.1961-02.china-leadership-34
+      when: Feb., late
+      date: 1961-02
+      thread: china-mao
+      at: before 1961-02-19
+      place: canton
+      c: Guangzhou. Tao Zhu gives the three doctors a farewell banquet.
+      n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account). Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Names: Tao Zhu. Check: the day.'
+      tags:
+      - polity:prc
+      - vis:only:prc
       - name:tao-zhu
 - add:
     entry:
@@ -1227,10 +1254,20 @@ ops:
     - cal.1961-02.china-leadership-31
     basis: '[[w.zhisui-private-life-of-chairman]], 374, "The day after their return from Foshan"'
 - follows:
-    id: cal.1961-02.china-leadership-27
+    id: cal.1961-02.china-leadership-33
     add:
     - cal.1961-02.china-leadership-28
     basis: '[[w.zhisui-private-life-of-chairman]], 352–53, the written report she had asked for'
+- follows:
+    id: cal.1961-02.china-leadership-27
+    add:
+    - cal.1961-02.china-leadership-33
+    basis: '[[w.zhisui-private-life-of-chairman]], 353, the printed order'
+- follows:
+    id: cal.1961-02.china-leadership-34
+    add:
+    - cal.1961-02.china-leadership-27
+    basis: '[[w.zhisui-private-life-of-chairman]], 353, the printed order'
 - follows:
     id: cal.1961.china-leadership-89
     add:
