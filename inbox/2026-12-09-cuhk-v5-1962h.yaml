@@ -4,7 +4,7 @@ ops:
 - add:
     entry:
       id: cal.1962-05.china-6
-      when: May, at first
+      when: May
       date: 1962-05
       thread: china
       c: >-
@@ -12,6 +12,8 @@ ops:
       n: >-
         [[w.qian-xiangli-lishi-de-bianju]], 2 (no note; no document, agency or day). Made public: [[w.qian-xiangli-lishi-de-bianju]], 2 (2008). See [[cal.1962-05.china]]. Check: the day and the records; Qian Xiangli names none, and puts the assessments "at first" and then "after" without dates.
       tags:
+      - ok:fields-place
+      - ok:fields-at
       - polity:us
 - add:
     entry:
@@ -24,9 +26,8 @@ ops:
       n: >-
         [[w.qian-xiangli-lishi-de-bianju]], 2 (no note; no document or day). Made public: [[w.qian-xiangli-lishi-de-bianju]], 2 (2008). See [[cal.1962-05.china-6]]. Check: the day and the records; Qian Xiangli says only that the Americans "later" came to this view.
       tags:
+      - ok:fields-place
       - polity:us
-      follows:
-      - cal.1962-05.china-6
 - add:
     entry:
       id: cal.1962.china-17
@@ -39,12 +40,10 @@ ops:
         [[w.qian-xiangli-lishi-de-bianju]], 2 (no note; no day, no record). Made public: [[w.qian-xiangli-lishi-de-bianju]], 2 (2008). See [[cal.1962.china-16]]. Check: the day and the records; Qian Xiangli names no officer or meeting.
       tags:
       - polity:us
-      follows:
-      - cal.1962.china-16
 - add:
     entry:
       id: cal.1962.china-18
-      when: 1962 on
+      when: '1962'
       date: '1962'
       thread: china
       c: >-
@@ -56,21 +55,24 @@ ops:
 - add:
     entry:
       id: cal.1961.china-liu
-      when: Early 1961
+      when: 1961, early
       date: '1961'
+      at: before 1961-04
       thread: china-liu
       c: >-
         Liu Shaoqi 劉少奇, at the work conference of early 1961, says it would have been good had the Lushan 廬山 meeting truly corrected errors.
       n: >-
         [[w.qian-xiangli-lishi-de-bianju]], 77 (no note: Qian, on Wu Lengxi's recollection, gives the remark; no day, no record). Made public: [[w.qian-xiangli-lishi-de-bianju]], 77 (2008). Names: Liu Shaoqi. Check: the day and the conference; Qian Xiangli gives only "early 1961"; the tree's Central Work Conference of Jan. 1961 is [[cal.1961-01-09.china-leadership-6]].
       tags:
+      - ok:fields-place
       - polity:prc
       - name:liu-shaoqi
 - add:
     entry:
       id: cal.1962-01.china-seven-thousand-8
-      when: Jan., in drafting the report
+      when: Jan., before the 27th
       date: 1962-01
+      at: before 1962-01-27
       thread: china-seven-thousand
       also:
       - china-liu
@@ -79,6 +81,7 @@ ops:
       n: >-
         [[w.qian-xiangli-lishi-de-bianju]], 77 (no note; no day, no record). Made public: [[w.qian-xiangli-lishi-de-bianju]], 77 (2008). See [[cal.1961.china-liu]]. Names: Liu Shaoqi. Check: the day; Qian Xiangli gives none; the drafting runs in the tree from Jan. 2 ([[cal.1962-01-08.china-leadership-9]]).
       tags:
+      - ok:fields-place
       - polity:prc
       - name:liu-shaoqi
 - add:
@@ -128,8 +131,9 @@ ops:
       c: >-
         By Wu Faxian's 吳法憲 account, after Lin Biao's 林彪 speech all call it good; Lin alone is displeased. He says in private that he spoke out of helplessness: had he not, Chairman Mao's standing would be hurt and the whole situation hard to hold.
       n: >-
-        [[w.qian-xiangli-lishi-de-bianju]], 149 (Wu Faxian's memoir of Sept. 2006; no note on the page). Made public: [[w.wu-faxian-suiyue-jianan]] (Sept. 2006, Qian Xiangli's date; marking not seen; cited by [[w.qian-xiangli-lishi-de-bianju]], 149). To check: [[w.wu-faxian-suiyue-jianan]]. See [[cal.1962-01-29.china-leadership]]. Names: Lin Biao, Wu Faxian. Check: the day and the place of the remark; Qian Xiangli says only "after" the speech.
+        [[w.qian-xiangli-lishi-de-bianju]], 149 (Wu Faxian's memoir of Sept. 2006; no note on the page). Made public: [[w.wu-faxian-suiyue-jianan]] (Sept. 2006, Qian Xiangli's date; marking not seen; cited by [[w.qian-xiangli-lishi-de-bianju]], 149). To check: [[w.wu-faxian-suiyue-jianan]]. See [[cal.1962-01-29.china-leadership]]. Names: Mao Zedong, Lin Biao, Wu Faxian. Check: the day and the place of the remark; Qian Xiangli says only "after" the speech.
       tags:
       - polity:prc
       - name:lin-biao
       - name:wu-faxian
+      - name:mao-zedong

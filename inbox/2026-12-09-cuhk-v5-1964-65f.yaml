@@ -50,10 +50,6 @@ ops:
       - name:jiang-weiqing
       - name:wang-guangmei
       - ok:fields-time
-- follows:
-    id: cal.1964-07-16.china-four-cleanups
-    add:
-    - cal.1964-07-15.china-four-cleanups
 - add:
     entry:
       id: cal.1964-07-25.china-four-cleanups
@@ -99,11 +95,12 @@ ops:
       - china-liu
       place: peking
       c: 'Peking 北京. Liu Shaoqi 刘少奇, at the small forum of the regional first secretaries, talks with Jiang Weiqing 江渭清 alone: he has seen a Jiangsu notice telling readers to "study Comrade Jiang Weiqing''s speech"; why not study the instructions of the Center and of Chairman Mao? Jiang: he knows of no such paper and will have the provincial committee look.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 325. Made public: [[w.qian-xiangli-lishi-de-bianju]], 325 (2008). See [[cal.1964-08-29.china-leadership]]. Names: Liu Shaoqi, Jiang Weiqing. Check: the day: the book has it "at the time" of the forum, and gives no day.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 325. Made public: [[w.qian-xiangli-lishi-de-bianju]], 325 (2008). See [[cal.1964-08-29.china-leadership]]. Names: Liu Shaoqi, Jiang Weiqing, Mao Zedong. Check: the day: the book has it "at the time" of the forum, and gives no day.'
       tags:
       - polity:prc
       - name:liu-shaoqi
       - name:jiang-weiqing
+      - name:mao-zedong
 - add:
     entry:
       id: cal.1964-08-29.china-four-cleanups-2
@@ -335,6 +332,7 @@ ops:
       - polity:prc
       - name:mao-zedong
       - name:peng-zhen
+      - ok:fields-place
 - add:
     entry:
       id: cal.1965-01.china-leadership-17
@@ -379,11 +377,7 @@ ops:
 - cite:
     id: cal.1965-01-13.china-leadership-4
     item: '[[w.qian-xiangli-lishi-de-bianju]], 406'
-    'on': 'Zhu De 朱德, He Long 贺龙 and others had asked Liu to think of the whole, be careful and respect Mao'
-- cite:
-    id: cal.1965-01-13.china-leadership-4
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 406'
-    'on': attends the Party-life meeting Liu Shaoqi 刘少奇 calls.
+    'on': 'Zhu De 朱德, He Long 贺龙 and others had asked Liu to think of the whole, be careful and respect Mao;'
 - add-words:
     id: cal.1965-01-13.china-leadership-4
     after: end
@@ -394,70 +388,64 @@ ops:
     text: 'Check: [[w.qian-xiangli-lishi-de-bianju]], 406, has Party-life meetings held one after another at Liu''s house after the conference and after Liu''s self-criticism to Mao; this entry has one, Jan. 13, during the conference.'
 - add:
     entry:
-      id: cal.1965-08-11.china-leadership-5
-      when: Aug. 11
-      date: '1965-08-11'
+      id: cal.1965-10.china-leadership-7
+      when: Oct., by the 12th
+      date: 1965-10
       thread: china-leadership
-      c: 'Mao Zedong 毛泽东 on revisionism: "a plague." In 1962 Wang Jiaxiang 王稼祥 urged the three reconciliations and one reduction abroad; at home Chen Yun 陈云 urged the three selfs and one contract, not only household contracting but dividing the land to households, and said the army would back it. Deng Zihui 邓子恢 ran everywhere, stirring. Chen Yun keeps discipline, "but is the worst."'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 408. See [[cal.1965-08-11.china-leadership]]. Names: Mao Zedong, Wang Jiaxiang, Chen Yun, Deng Zihui. Check: the book (408) gives the date and no place; whether at the Standing Committee meeting of the day.'
+      at: before 1965-10-12
+      c: 'Mao Zedong 毛泽东 at the Central Work Conference 中央工作会议, by Wang Renzhong 王任重''s record: he will soon see Marx, and what account is he to give? They are not to leave him a revisionist tail.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 408. Made public: 2003 ([[w.xianzhi-mao-zedong-zhuan-1949]], II, 1396, cited by [[w.qian-xiangli-lishi-de-bianju]], 408 n.12). To check: [[w.xianzhi-mao-zedong-zhuan-1949]], II, 1396 (cited by [[w.qian-xiangli-lishi-de-bianju]], 408 n.12). See [[cal.1965-09-18.china-leadership]]. Names: Mao Zedong, Wang Renzhong. Check: the day: the book gives the October conference and no day; whether it is the session of Oct. 12, [[cal.1965-10-12.china-leadership]], for which the book cites the same page.'
       tags:
       - polity:prc
       - name:mao-zedong
-      - name:wang-jiaxiang
-      - name:chen-yun
-      - name:deng-zihui
+      - name:wang-renzhong
+- cite:
+    id: cal.1965-10-12.china-leadership
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 410'
+    'on': a Center gone revisionist, local officials not to follow, else "rebel";
 - add-words:
     id: cal.1965-10-12.china-leadership
     after: end
-    words: 'Mao, in Wang Renzhong 王任重''s record of the conference: he will soon see Marx and what account is he to give; they are not to leave him a revisionist tail.'
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 408 (Wang Renzhong''s record, Oct. 1965, citing Mao Zedong zhuan 1949–1976, 1396)'
-- check:
+    words: 'Mao after Peng Zhen: if the Center goes revisionist and the localities do not, a few big men at the Center are swept out; relying on "lords" and not on the people, would you eat and be clothed? Seventy percent are poor and lower-middle peasants, and in the factories too.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 410'
+- to-check:
     id: cal.1965-10-12.china-leadership
-    text: 'Check: the book (408) has Wang Renzhong''s record of Mao''s remark at the October 1965 Central Work Conference, with no day.'
-- cite:
-    id: cal.1965-10-12.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 410 (the "Center goes revisionist" interjection after Peng Zhen''s remark; "rely on the old man, not the people")'
+    add: '[[w.xianzhi-mao-zedong-zhuan-1949]], II, 1396 (cited by [[w.qian-xiangli-lishi-de-bianju]], 410 n.15)'
 - cite:
     id: cal.1965-09-19.china-leadership-2
     item: '[[w.qian-xiangli-lishi-de-bianju]], 410'
+- cite:
+    id: cal.1965-09-18.china-leadership
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 410'
+    'on': 'Mao on war: prepare for a big war and an atomic bomb; "lure the enemy in deep"; "shut the door and beat the dog."'
 - add-words:
     id: cal.1965-09-18.china-leadership
-    after: Mao attends the opening plenary in the Henan Hall, Liu Shaoqi presiding, Deng Xiaoping on the order of business, Yu Qiuli on the Third Plan and 1966.
-    words: 'Mao speaks on the world situation: the U.S. and the Soviet revisionists mean to destroy China; Chiang Kai-shek calls for a counterattack; war is in fact begun in Vietnam; prepare for a great war, atom bombs, a world war; "lure the enemy deep," "shut the door and beat the dog," a great voluntary retreat, the whole people soldiers.'
+    after: end
+    words: 'Mao: U.S. imperialism and the Soviet revisionists still mean to destroy China; Chiang Kai-shek calls for a counterattack; war in Vietnam has in fact begun; a great voluntary retreat, the whole people soldiers.'
     item: '[[w.qian-xiangli-lishi-de-bianju]], 410'
 - cite:
     id: cal.1965-09.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 411 (Huang Kecheng made deputy governor of Shanxi, Sept. 1965)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 411 (Mao''s decision to post Huang Kecheng deputy governor of Shanxi; no day)'
 - cite:
     id: cal.1965-09-23.china-leadership
     item: '[[w.qian-xiangli-lishi-de-bianju]], 411 (Peng Dehuai posted deputy commander of the Southwest Third Front; the book gives no day)'
 - cite:
-    id: cal.1964-04-05.soviet-union
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 363 (Khrushchev in Hungary, late March to early April: Trotskyism and great-power chauvinism, gambling with the lives of millions)'
-- cite:
-    id: cal.1964-04-06.soviet-union
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 363 (the visit and its attacks on the Chinese leaders; the book gives no day)'
-- cite:
     id: cal.1964-05-29.china-leadership-4
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 393 (Ai Hengwu and Lin Qingshan of the Party school; the proofs sent to Kang Sheng before it ran)'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 393'
 - cite:
     id: cal.1964-06-05.china-leadership-4
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 393 (Xiang Qing''s article; Kang Sheng gives both to Jiang Qing to show Mao, at the national festival of Peking opera)'
-- cite:
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 393 (the anti-revisionist philosophy group under Kang Sheng, Guan Feng among them, writes it on Kang''s comment; signed Xiang Qing)'
+- add-words:
     id: cal.1963-10.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 391 (Zhou Yang''s report of Oct. 26 to the Fourth Enlarged Meeting of the Philosophy and Social Sciences Division of the Academy of Sciences, Oct.–Nov. 1963)'
+    after: end
+    words: 'His report, Oct. 26, to the Fourth Enlarged Meeting of the Academy of Sciences'' Philosophy and Social Sciences Division, Oct.–Nov. 1963: "The fighting task of workers in philosophy and the social sciences."'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 391'
 - cite:
     id: cal.1963-11-11.china-leadership
     item: '[[w.qian-xiangli-lishi-de-bianju]], 391 (Liu''s report to the same meeting; the book dates it Nov. 13)'
 - check:
     id: cal.1963-11-11.china-leadership
     text: 'Check: [[w.qian-xiangli-lishi-de-bianju]], 391, dates Liu Shaoqi''s report to the meeting Nov. 13; this entry has Nov. 11.'
-- cite:
-    id: cal.1965-03-02.china-leadership-5
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 391'
-- cite:
-    id: cal.1965-04-07.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 391 (the Center''s reply on adjusting the Ministry of Culture''s leadership; Qi Yanming, Xia Yan and others removed as vice-ministers)'
 - add:
     entry:
       id: cal.1965-02-23.china-leadership-13
@@ -467,26 +455,24 @@ ops:
       also:
       - china-propaganda
       c: 'Zhou Yang 周扬 calls the heads of the associations and of the main papers and journals: in writing criticism, no firing in the air, no wild guessing, no hanging caps; avoid one-sidedness and absolutes; no dogmatism. Of Xia Yan 夏衍 and Tian Han 田汉: take the historical view, "divide one into two," keep politics and scholarship apart.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 391. See [[cal.1965-03-02.china-leadership-5]]. Names: Zhou Yang, Xia Yan, Tian Han. Check: the day and the place: the book gives the date only.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 391. See [[cal.1965-03-02.china-leadership-5]]. Names: Zhou Yang, Xia Yan, Tian Han. Check: the place: the book gives none.'
       tags:
       - polity:prc
       - name:zhou-yang
       - name:xia-yan
       - name:tian-han
-- add:
-    entry:
-      id: cal.1965-05.china-leadership-17
-      when: May
-      date: 1965-05
-      thread: china-leadership
-      also:
-      - china-propaganda
-      c: 'The leadership of the Ministry of Culture 文化部 is reorganized. A new Party group: Xiao Wangdong 萧望东, formerly deputy political commissar of the Nanjing Military Region, secretary; Shi Ximin 石西民 and Yan Jinsheng 颜金生, a veteran Red Army cadre, deputy secretaries.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 391. See [[cal.1965-04-07.china-leadership]]. Names: Xiao Wangdong, Shi Ximin. Check: the day: the book gives the month; the characters as the book prints them.'
-      tags:
-      - polity:prc
-      - name:xiao-wangdong
-      - name:shi-ximin
+- cite:
+    id: cal.1965-04.china-leadership
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 391'
+- names:
+    id: cal.1965-04.china-leadership
+    add:
+    - Xiao Wangdong
+    tags:
+    - name:xiao-wangdong
+- check:
+    id: cal.1965-04.china-leadership
+    text: 'Check: [[w.qian-xiangli-lishi-de-bianju]], 391, dates the new Party group May 1965: Xiao Wangdong 萧望东 secretary, Shi Ximin and Yan Jinsheng 颜金生 deputy secretaries.'
 - add:
     entry:
       id: cal.1963-04.china-propaganda
@@ -495,27 +481,22 @@ ops:
       thread: china-propaganda
       place: peking
       c: 'Peking 北京. The second session of the Third National Committee of the Federation of Literary and Art Circles 全国文联. Zhou Yang 周扬 reports, "Strengthen the literary and art front, oppose revisionism": opposing revisionism, above all Soviet revisionism in literature and art, is the present fighting task.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 383. Names: Zhou Yang. Check: the days: the book gives the month only.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 383. See [[cal.1963-04-19.china-leadership]]. Names: Zhou Yang. Check: the days: the book gives the month only.'
       tags:
       - polity:prc
       - name:zhou-yang
-- add:
-    entry:
-      id: cal.1963-11.china-opera
-      when: Nov.
-      date: 1963-11
-      thread: china-opera
-      c: 'Mao Zedong 毛泽东, twice this month, attacks *Xiju bao* 戏剧报 and the Ministry of Culture 文化部: for a time *Xiju bao* publicized ox-ghosts and snake-spirits; the Ministry does not manage culture; much feudal, emperor-and-minister, scholar-and-beauty material goes unchecked; to be reformed, else renamed the Ministry of Emperors and Ministers, of Scholars and Beauties, or of Foreign Dead Men.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 383 (citing Cong Jin, *Quzhe fazhan de suiyue*, 551). Made public: [[w.qian-xiangli-lishi-de-bianju]], 383 (1989). See [[cal.1963-09-27.china-leadership]], [[cal.1963-12-12.china-leadership-2]]. Names: Mao Zedong. Check: the days: the book says "twice" and gives neither day; one entry holds the quoted words.'
-      tags:
-      - polity:prc
-      - name:mao-zedong
-- cite:
+- to-check:
     id: cal.1963-09-27.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 383 (Mao at the Central Work Conference: anti-revisionism to take in literature, art, theatre and film; "push out the old, bring forth the new"; citing Cong Jin, 551)'
+    add: '[[w.jin-1949-1989-niande-zhongguo]], 551 (cited by [[w.qian-xiangli-lishi-de-bianju]], 383 n.1)'
 - cite:
-    id: cal.1963-12-12.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 383–84 (the note passed to Peng Zhen and Liu Ren; the text, pp. 383–84; the book prints it as one of Mao''s two well-known instructions on literature and art)'
+    id: cal.1963-11.china-leadership-2
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 383'
+- to-check:
+    id: cal.1963-11.china-leadership-2
+    add: '[[w.jin-1949-1989-niande-zhongguo]], 551 (cited by [[w.qian-xiangli-lishi-de-bianju]], 383 n.2)'
+- check:
+    id: cal.1963-11.china-leadership-2
+    text: 'Check: [[w.qian-xiangli-lishi-de-bianju]], 383 n.2, cites [[w.jin-1949-1989-niande-zhongguo]], 551 (1989), earlier than the 1993 printing named here. Qian has Mao say it twice in the month.'
 - check:
     id: cal.1963-12-12.china-leadership-2
     text: 'Check: [[w.qian-xiangli-lishi-de-bianju]], 383, dates the Propaganda Department''s Wenyi qingkuang huibao that carried the article on Ke Qingshi Dec. 12; this entry has Dec. 9.'
@@ -527,7 +508,7 @@ ops:
       thread: china-opera
       at: after 1963-12-12
       c: 'Peng Zhen 彭真, on seeing Mao Zedong 毛泽东''s note on the arts, telephones Zhou Yang 周扬 and Lin Mohan 林默涵 to read it: the matter is to be taken seriously; a report is to go to the Politburo, and Liu Shaoqi is to take it in hand.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 384. Made public: [[w.qian-xiangli-lishi-de-bianju]], 384 (2003). See [[cal.1963-12-12.china-leadership-2]]. Names: Peng Zhen, Mao Zedong, Zhou Yang, Lin Mohan, Liu Shaoqi. Check: the day: the book gives none.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 384. Made public: [[w.qian-xiangli-lishi-de-bianju]], 384 (2008). See [[cal.1963-12-12.china-leadership-2]]. Names: Peng Zhen, Mao Zedong, Zhou Yang, Lin Mohan, Liu Shaoqi. Check: the day: the book gives none.'
       tags:
       - polity:prc
       - name:peng-zhen
@@ -545,73 +526,15 @@ ops:
       n: '[[w.qian-xiangli-lishi-de-bianju]], 521 (the chronology of events, Dec. 25, 1963).'
       tags:
       - polity:prc
-- cite:
-    id: cal.1965-05.china-leadership-4
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 409 (Mao from Wuhan climbs Jinggangshan after the Yangtze swim, the first time in thirty-eight years by the book''s count; Zhang Pinghua, Hunan secretary, who goes up with him; Zhang citing Gong Guzhong, ed., *Mao Zedong hui Hunan jishi*, 278)'
 - check:
     id: cal.1965-05.china-leadership-4
     text: 'Check: [[w.qian-xiangli-lishi-de-bianju]], 409, counts thirty-eight years since Mao last climbed Jinggangshan; the other sources here count thirty-six.'
-- add:
-    entry:
-      id: cal.1965-05.china-mao-3
-      when: May
-      date: 1965-05
-      thread: china-mao
-      also:
-      - china-leadership
-      c: 'Wuhan 武汉. Mao Zedong 毛泽东, seventy-one, swims the Yangtze again. To the young men with him: the big river is not to be feared; nor U.S. imperialism, which we have butted against to no harm; nor big wind and waves, out of which human society grew.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 409. See [[cal.1965-05.china-leadership-4]]. Names: Mao Zedong. Check: the day: the book gives the month and "again."'
-      tags:
-      - polity:prc
-      - name:mao-zedong
-      - ok:fields-place
-- add:
-    entry:
-      id: cal.1965-05.china-mao-2
-      when: May, after the swim
-      date: 1965-05
-      thread: china-mao
-      at: after 1965-05-01
-      also:
-      - china-leadership
-      place: jinggangshan
-      c: Jinggangshan 井冈山. Mao Zedong 毛泽东 writes two lyrics 词 in succession on revisiting it, to the tunes "Shuidiao getou" 水调歌头 and "Nian nu jiao" 念奴娇.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 409. See [[cal.1965-05.china-leadership-4]], [[cal.1965-05.china-mao-3]]. Names: Mao Zedong. Check: the day: the book gives no day, only after the climb; the titles as the book does not give them.'
-      tags:
-      - polity:prc
-      - name:mao-zedong
 - cite:
     id: cal.1965-08-03.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 409–10 (de Gaulle''s handwritten letter handed to Liu Shaoqi in the formal ceremony, the Chinese officials in order behind him; Mao the speaker throughout, Liu and the others silent; the book names the envoy by a different transliteration of the characters)'
-- cite:
-    id: cal.1965-01-25.china-propaganda
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 525 (the chronology of events)'
-- cite:
-    id: cal.1965-09-03.china
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 525 (the chronology of events)'
-- cite:
-    id: cal.1965-09-19.china-propaganda
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 525 (the chronology of events)'
-- cite:
-    id: cal.1965-09-29.china-leadership-5
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 526 (the chronology of events)'
-- cite:
-    id: cal.1965-11-10.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 414, 526'
-- cite:
-    id: cal.1965.china-leadership-5
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 407–08 and n.11 (the letter of June 18 to Mao on his 1962 estimate and the division of the land; citing *Chen Yun zhuan*, 1355)'
-- cite:
-    id: cal.1965-01-09.china-leadership
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 408 (Mao to Snow: no hope in his own lifetime, he will soon see God; to Deng Xiaoping present: perhaps they have hope)'
-- add:
-    entry:
-      id: cal.1965.china-mao
-      when: '1965'
-      date: '1965'
-      thread: china-mao
-      c: 'Mao Zedong 毛泽东, to his nurse Wu Xujun 吴旭君: he has raised the main questions many times and they cannot take them in; there is great resistance; his words they may refuse to hear, but it is not for himself, it is for whether the country and Party change colour or keep the socialist road. Whom can he trust with the handover? While he lives they act so; on their way the labour of the martyrs and of his life would go east with the river.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 408 (citing *Mao Zedong zhuan 1949–1976*, 1389–90). Made public: [[w.qian-xiangli-lishi-de-bianju]], 408 (2003). See [[cal.1965-10-12.china-leadership]]. Names: Mao Zedong. Check: the day and the year: the book gives the passage after Mao''s remark of Oct. 1965 and no date for the talk.'
-      tags:
-      - polity:prc
-      - name:mao-zedong
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 409–10 (the reception; the book gives only "that summer")'
+    'on': 'Mao, Hall of the People, Room 118, afternoon: receives André Malraux, de Gaulle''s special envoy and minister of cultural affairs;'
+- add-words:
+    id: cal.1965-08-03.china-leadership
+    after: end
+    words: 'Malraux hands Liu Shaoqi de Gaulle''s handwritten letter, the Chinese officials ranged behind Liu in order. Mao alone speaks; Liu and the others are silent. Mao: "I am alone with the masses."'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 409–10'
