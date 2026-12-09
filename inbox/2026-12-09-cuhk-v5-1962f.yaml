@@ -131,14 +131,14 @@ ops:
 - cite:
     id: cal.1962-05-11.china-leadership-2
     item: '[[w.qian-xiangli-lishi-de-bianju]], 168 (Liu on the economic situation and points to watch, on the last day)'
-- cite:
+- edit:
     id: cal.1961-06-16.china-leadership-2
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 174 (the 1961 cut and its result)'
-- add-words:
-    id: cal.1961-06-16.china-leadership-2
-    after: end
-    words: ' Qian Xiangli gives the 1961 result as over 10 million fewer townspeople, 8.73 million of them staff; at the year''s end the towns held 27.58 million more than in 1957.'
-    item: '[[w.qian-xiangli-lishi-de-bianju]], 174'
+    base: 5a641737
+    set:
+      gloss:
+        title: Estimates
+        text:
+        - 'Qian Xiangli (2008): the Center''s course fixed in 1961 was to cut the town population that year by over 10 million, 8.73 million of them staff; at the end of 1961 the towns still held 27.58 million more people than in 1957 ([[w.qian-xiangli-lishi-de-bianju]], 174).'
 - add:
     entry:
       id: cal.1962-05.china-retreat-1962-3
@@ -153,28 +153,23 @@ ops:
       - vis:only:prc
       - name:zhou-enlai
       - ok:fields-place
-- add:
-    entry:
-      id: cal.1962.china-liu-2
-      when: '1962'
-      date: '1962'
-      thread: china-liu
-      c: 'Liu Shaoqi 劉少奇 on the cut of 20 million town people: resolve great, action fast, but by distinctions and steps, not in a rush. Leaders are to criticize themselves to the masses, saying mistakes brought in too many and they must now go back; ask them, do mass work in depth. The big cities must keep from great trouble, but trouble must be expected.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 175. Made public: [[w.qian-xiangli-lishi-de-bianju]], 175 (2008). See [[cal.1961-06-16.china-leadership-2]]. Names: Liu Shaoqi. Check: the day, the place and the year; the book gives Liu''s words without an occasion, after the May conference''s cut of 1962.'
-      tags:
-      - polity:prc
-      - vis:only:prc
-      - name:liu-shaoqi
-      - ok:fields-place
-      - ok:fields-at
+- add-words:
+    id: cal.1962.china-liu
+    after: 'Party and government leaders are to make self-criticism to the masses when they explain it.'
+    words: ' They are to say that the errors of these years brought too many into the towns, who must now go back; to ask it of them; and to do mass work in depth.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 175'
 - add:
     entry:
       id: cal.1962-09.china-retreat-1962
       when: Sept.
       date: 1962-09
       thread: china-retreat-1962
-      c: The move of town people is basically done by September. For the year the country has cut over 9.4 million staff and 10.48 million townspeople.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 175. See [[cal.1962-05-07.china-leadership]]. Check: the day; the book says "by September" and gives the year''s totals without a source.'
+      c: The move of town people out of the cities, decided by the May conference, is basically done by September.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 175. See [[cal.1962-05-07.china-leadership]]. Check: the day; the book says only that it was basically done "by September".'
+      gloss:
+        title: Estimates
+        text:
+        - 'Qian Xiangli (2008): in 1962 the country cut over 9.4 million staff and 10.48 million town people, with no great disorder ([[w.qian-xiangli-lishi-de-bianju]], 175).'
       tags:
       - polity:prc
       - ok:fields-place
@@ -1245,3 +1240,6 @@ ops:
       c: 'The Party committee of the central state organs orders pilot screenings of individual rightists in several units. For various reasons some are not carried out, some barely begin, and some stop after a survey and proposals. The committee acts on the spirit of the United Front Department''s draft of July 26.'
       n: '[[w.qian-xiangli-lishi-de-bianju]], 279. Made public: [[w.qian-xiangli-lishi-de-bianju]], 279 (2008). See [[cal.1962-07-26.china-united-front]]. Check: the book gives June–July for the orders and cites the draft of July 26, which comes after them; no order or unit is named.'
       tags: [polity:prc, vis:only:prc, ok:fields-at, ok:fields-place]
+- check:
+    id: cal.1962.china-leadership-67
+    text: 'Check: Qian Xiangli, 175, gives over 9.4 million staff and 10.48 million town people cut in 1962, against 8.6 million workers and staff here.'
