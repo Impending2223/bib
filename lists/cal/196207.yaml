@@ -1256,6 +1256,7 @@ entries:
   - id: cal.1962-07-08.china-leadership
     when: July 8
     date: '1962-07-08'
+    time: 1962-07-08T04:00Z
     place: peking
     thread: china-retreat-1962
     also: [china-tenth-plenum, china-mao, china-liu, china-zhou]
@@ -1279,6 +1280,7 @@ entries:
         - 'w.yang-jisheng-tiandi-fanfu I, 74: ?'
         - 'w.chen-yun-nianpu-xiuding III, 136: ?'
     tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:chen-boda, vis:only:prc, name:tian-jiaying]
+    time_zone: Asia/Shanghai
   - id: cal.1962-07-08.china
     when: July 8
     date: '1962-07-08'
@@ -5890,6 +5892,10 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 333: all'
     tags: [polity:prc, name:zhou-enlai, name:han-suyin]
+    time_range:
+      - 1962-07-25T09:00Z
+      - 1962-07-25T16:00Z
+    time_zone: Asia/Shanghai
   - id: cal.1962-07-25.china-leadership-3
     when: July 25
     date: '1962-07-25'

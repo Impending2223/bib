@@ -129,11 +129,13 @@ entries:
   - id: cal.1960-01-01.china
     when: Jan. 1
     date: '1960-01-01'
+    time: 1959-12-31T16:00Z
     place: peking
     thread: china
     c: 'New Year''s eve at Peking, by a Reuters correspondent: at midnight crowds stream home from theaters, cinemas, dances and rallies; traffic crosses Tiananmen Square under police direction, with eight giant red lanterns hung on the gate, and the Peking Hotel holds a large dance.'
     n: '"Reuters Reports Peking on New Year''s Eve" 《路透社报道北京除夕之夜》, [*Cankao xiaoxi* 参考消息, Jan. 6, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/06/1/), at 1. The words: 午夜 (1).'
     tags: [polity:prc, ok:fields-time]
+    time_zone: Asia/Shanghai
   - id: cal.1960-01-01.economy
     when: Jan. 1
     date: '1960-01-01'
@@ -2349,6 +2351,10 @@ entries:
     c: Iraq's transitional period ends at night on the eve of Army Day, and with it the toleration of unlicensed parties; the Communists can have legal existence for the first time.
     n: '"伊拉克共产党等要求合法化" ("Iraqi communists and others ask for legal status"), [*Cankao xiaoxi* 参考消息, Jan. 8, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/08/2/), at 2.'
     tags: [polity:iq, ok:fields-time]
+    time_range:
+      - 1960-01-05T15:00Z
+      - 1960-01-06T00:00Z
+    time_zone: Asia/Baghdad
   - id: cal.1960-01-05.latin-america
     when: Jan. 5
     date: '1960-01-05'
@@ -13959,6 +13965,10 @@ entries:
     c: 'Khrushchev with Thompson, Ambassador at Moscow, on a sleigh ride, then at a luncheon where Mikoyan presides as toastmaster. Khrushchev: he used all his authority to bring the military round to cutting over a million men; many soldiers to leave East Germany and Hungary, perhaps all Soviet forces in time; the Navy and Air Force cut too; nearly all naval vessels to leave the Black Sea, even submarines, and Sevastopol perhaps an open city. Kirichenko to Rostov to strengthen it; Kunaev to replace Belyayev in Kazakhstan, Belyayev perhaps to Stavropol. He admires Kozlov. He toasts Eisenhower: if asked, the Soviets would vote for him.'
     n: '[FRUS 1958–60, X, pt. 1, doc. 141](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d141) (Thompson''s telegram of Jan. 18, 2 p.m., for the Secretary: "During sleighride yesterday"; Goodpaster''s notation that the President saw it). Made public: FRUS 1958–60, X, pt. 1 (1993). See [[cal.1960-01-14.soviet-union]]. Names: Khrushchev, Thompson, Mikoyan, Kirichenko, Kunaev, Belyayev, Kozlov, Eisenhower.'
     tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:mikoyan-anastas, name:kirichenko-aleksei-i, name:kunaev, name:belyayev-nikolai-i, name:kozlov-frol-r, name:eisenhower-dwight-d, ok:fields-time]
+    time_range:
+      - 1960-01-17T08:00Z
+      - 1960-01-17T13:00Z
+    time_zone: Europe/Moscow
   - id: cal.1960-01-17.cuba
     when: Jan. 17
     date: '1960-01-17'
