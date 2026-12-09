@@ -6904,7 +6904,7 @@ entries:
     time: 1962-11-30T05:30Z
     place: peking
     thread: china-mao-foreign
-    also: [soviet-union, china-foreign]
+    also: [soviet-union, china-foreign, china-mao-foreign, italy]
     c: 'Juxiang Shuwu, 1:30 p.m.{1} Mao presides at the Standing Committee on four matters.{2} One: the Central Work Conference put off to about Jan. 15, 1963. Two: an NPC session in the first half of 1963 for plan and budget, another in the second half to elect; with it a third session of the Eighth Congress, its delegates from 1,200 to about 2,000, one a county. Three: the struggle against revisionism: at international meetings to which Yugoslavia is invited China will attend and not walk out, lest it lose its voice, as at the Italian party''s congress, which invited Yugoslavia and attacked China by name; *Peking Review* to become a theoretical journal for the world, in English, Spanish and French, on the International Liaison Department''s report; a digest to be edited in Peking and printed in Hong Kong. Four: the organization work conference (by Deng Xiaoping''s account to the Secretariat, Dec. 4: the Standing Committee agreed to register the Party''s members anew, on trial in 1963, in full in 1964).{3} By the Mao zhuan''s account of Deng''s relay, the meeting also decides that if the Italian party and others criticize China in public, China may criticize them in return, and that the Chinese delegation''s address at the congress is not to call the Italian party opportunist, a word left for the toast at the reception.{4}'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 30, 1962 (and nn. 119, 121; the Congress''s third session was never held). [[w.deng-xiaoping-nianpu-1904]], III, 1735 (Nov. 30, 1962; Deng at the Standing Committee, Mao presiding; decided, the Central Work Conference, the Fourth Session of the Second NPC in 1963, the struggle against revisionism abroad, and the re-registration of Party members); [[w.mao-zedong-zhuan]], V, ch. 71 and n.6 (the decisions, by Deng''s relay of Dec. 4). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1735 (2009; copyright page seen: no 内部 mark). Check: the day: [[w.mao-zedong-zhuan]], V, ch. 71, has Mao call the meeting on Dec. 2, afternoon; its only source is the Secretariat''s record of Dec. 4 (n.6), and the words it quotes from it give no day; [[w.zedong-mao-zedong-nianpu]], V, Nov. 30, 1962 (n. 121), [[w.deng-xiaoping-nianpu-1904]], III, 1735, and [[w.peng-zhen-nianpu-1902]], IV, 230, take the relay of Dec. 4 to be of the Nov. 30 meeting. Check: the place: the Mao zhuan then has Mao away from Peking all this time (这段时间，毛泽东一直在外地), up to his note of Dec. 22. Names: Mao Zedong, Deng Xiaoping.'
     src:
@@ -6914,12 +6914,108 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1735: 2'
         - 'w.mao-zedong-zhuan V, ch. 71 and n.6: 4'
     tags: [polity:prc, polity:yu, name:mao-zedong, vis:only:prc, polity:it, name:deng-xiaoping]
+    aliases: [cal.1962-12-02.china-leadership-3]
+    conflict:
+      - field: c
+        ours: 'Juxiang Shuwu, 1:30 p.m. Mao presides at the Standing Committee on four matters. One: the Central Work Conference put off to about Jan. 15, 1963. Two: an NPC session in the first half of 1963 for plan and budget, another in the second half to elect; with it a third session of the Eighth Congress, its delegates from 1,200 to about 2,000, one a county. Three: the struggle against revisionism: at international meetings to which Yugoslavia is invited China will attend and not walk out, lest it lose its voice, as at the Italian party''s congress, which invited Yugoslavia and attacked China by name; *Peking Review* to become a theoretical journal for the world, in English, Spanish and French, on the International Liaison Department''s report; a digest to be edited in Peking and printed in Hong Kong. Four: the organization work conference (by Deng Xiaoping''s account to the Secretariat, Dec. 4: the Standing Committee agreed to register the Party''s members anew, on trial in 1963, in full in 1964). By the Mao zhuan''s account of Deng''s relay, the meeting also decides that if the Italian party and others criticize China in public, China may criticize them in return, and that the Chinese delegation''s address at the congress is not to call the Italian party opportunist, a word left for the toast at the reception.'
+        theirs: 'Mao 毛泽东 holds a Politburo Standing Committee meeting in the afternoon on the Italian party''s 意大利共产党 congress, then sitting. Togliatti 陶里亚蒂''s report names the CCP. Decided: if they criticize China in public, China may criticize them; the Chinese delegation''s greeting at the congress not to call it opportunism, which is for the toast at the reception; articles to answer the points one by one, as on the paper tiger, war and peace, adventurism, and Togliatti''s own words to be printed. Deng Xiaoping 邓小平 relays this to the Secretariat on Dec. 4.'
+        base: null
+        from: 'combine: combined cal.1962-12-02.china-leadership-3'
+      - field: cuts
+        ours:
+          -
+            - 24
+            - '1'
+          -
+            - 80
+            - '2'
+          -
+            - 1001
+            - '3'
+          -
+            - 1318
+            - '4'
+        theirs:
+          -
+            - 123
+            - '2'
+          -
+            - 162
+            - '3'
+          -
+            - 545
+            - '4'
+        base: null
+        from: 'combine: combined cal.1962-12-02.china-leadership-3'
+      - field: cut_from
+        ours: null
+        theirs:
+          '2': '1'
+          '3': '1'
+          '4': '1'
+        base: null
+        from: 'combine: combined cal.1962-12-02.china-leadership-3'
+      - field: src
+        ours:
+          c: e8fd6777
+          rows:
+            - 'w.zedong-mao-zedong-nianpu V, Nov. 30, 1962: ?'
+            - 'w.deng-xiaoping-nianpu-1904 III, 1735: 2'
+            - 'w.mao-zedong-zhuan V, ch. 71 and n.6: 4'
+        theirs:
+          c: e1b3c0c8
+          rows:
+            - 'w.mao-zedong-zhuan V, ch. 71: 2, 3, 4'
+            - 'via w.mao-zedong-zhuan V, ch.71 n.6: 2, 3, 4'
+            - 'w.qian-xiangli-lishi-de-bianju 340: 3'
+        base: null
+        from: 'combine: combined cal.1962-12-02.china-leadership-3'
+      - field: variants
+        ours:
+          - field: date
+            value: '1962-12-02'
+            witness: w.mao-zedong-zhuan
+            reads: the Standing Committee meeting Mao calls on Dec. 2, afternoon (十二月二日下午), whose decisions Deng Xiaoping relays to the Secretariat on Dec. 4
+            at: V, ch. 71 and n.6
+        theirs:
+          - field: date
+            value: '1962-11-30'
+            witness: w.zedong-mao-zedong-nianpu
+            reads: the Standing Committee meeting whose matters Deng Xiaoping relays to the Secretariat on Dec. 4 is that of Nov. 30, 1:30 p.m., at Juxiang Shuwu, Mao presiding, on four matters, among them the struggle against revisionism and the Italian party's congress (n. 121); on Dec. 2, afternoon, Mao receives the Norwegian delegation at Yinian Tang
+            at: V, Nov. 30 and Dec. 2, 1962; n. 121
+        base: null
+        from: 'combine: combined cal.1962-12-02.china-leadership-3'
+      - field: when
+        ours: Nov. 30
+        theirs: Dec. 2
+        base: null
+        from: 'combine: combined cal.1962-12-02.china-leadership-3'
+      - field: date
+        ours: '1962-11-30'
+        theirs: '1962-12-02'
+        base: null
+        from: 'combine: combined cal.1962-12-02.china-leadership-3'
+      - field: thread
+        ours: china-mao-foreign
+        theirs: china-polemic
+        base: null
+        from: 'combine: combined cal.1962-12-02.china-leadership-3'
+      - field: n
+        ours: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 30, 1962 (and nn. 119, 121; the Congress''s third session was never held). [[w.deng-xiaoping-nianpu-1904]], III, 1735 (Nov. 30, 1962; Deng at the Standing Committee, Mao presiding; decided, the Central Work Conference, the Fourth Session of the Second NPC in 1963, the struggle against revisionism abroad, and the re-registration of Party members); [[w.mao-zedong-zhuan]], V, ch. 71 and n.6 (the decisions, by Deng''s relay of Dec. 4). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1735 (2009; copyright page seen: no 内部 mark). Check: the day: [[w.mao-zedong-zhuan]], V, ch. 71, has Mao call the meeting on Dec. 2, afternoon; its only source is the Secretariat''s record of Dec. 4 (n.6), and the words it quotes from it give no day; [[w.zedong-mao-zedong-nianpu]], V, Nov. 30, 1962 (n. 121), [[w.deng-xiaoping-nianpu-1904]], III, 1735, and [[w.peng-zhen-nianpu-1902]], IV, 230, take the relay of Dec. 4 to be of the Nov. 30 meeting. Check: the place: the Mao zhuan then has Mao away from Peking all this time (这段时间，毛泽东一直在外地), up to his note of Dec. 22. Names: Mao Zedong, Deng Xiaoping.'
+        theirs: '[[w.mao-zedong-zhuan]], V, ch. 71 n.6. [[w.qian-xiangli-lishi-de-bianju]], 340 (Togliatti''s opening report of Dec. 2 names the CCP and Mao). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]]). Check: whether this is the meeting of Nov. 30 ([[cal.1962-11-30.china-leadership]]), as the Mao nianpu has it (V, Nov. 30, 1962, n. 121: Deng''s relay of Dec. 4 is of that meeting), and the place: the nianpu has Mao in Peking on Dec. 2, at Yinian Tang with the Norwegian delegation that afternoon ([[cal.1962-12-02.china-mao-foreign]]). To check: Record of the Secretariat''s meeting 中共中央书记处会议记录, Dec. 4, 1962, Deng Xiaoping relaying the decisions of the Standing Committee meeting of Dec. 2 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.6); [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. Check: the place: the book has Mao away from Peking at this time; Deng''s relay is the book''s only source. Check: the congress''s number: the book has the Fourth (第四次代表大会). See [[cal.1962-11-19.china]]. Names: Mao Zedong, Deng Xiaoping.'
+        base: null
+        from: 'combine: combined cal.1962-12-02.china-leadership-3'
     variants:
       - field: date
         value: '1962-12-02'
         witness: w.mao-zedong-zhuan
         reads: the Standing Committee meeting Mao calls on Dec. 2, afternoon (十二月二日下午), whose decisions Deng Xiaoping relays to the Secretariat on Dec. 4
         at: V, ch. 71 and n.6
+    time_range:
+      - 1962-12-02T04:00Z
+      - 1962-12-02T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1962-11-30.china-leadership-2
     when: Nov. 30
     date: '1962-11-30'
