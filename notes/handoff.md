@@ -78,7 +78,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 34. ~~The audit trial (ruling 138; `notes/proposals/audit-model-trial.md`).~~ Done Dec. 9: `notes/proposals/audit-trial-results.md`, sent to the owner. Opus found 159 faults Sonnet missed, Sonnet 34; wrong changes 9 against 29. The standing rule holds until the owner rules.
 
 **F. Ruling 115's items 2 and 3, then the reading passes of the queued requests**.
-35. Item 2, the small readings: the claims leftovers (18 entries not converted, 12 stale maps, a waiting list of 7); about a dozen persons named only in characters; about 70 entries holding more than one event; the sequence pairs waiting on a page (Aug. 14, 1960, O'Donnell) and the five entries the h20 audit flagged.
+35. Item 2, the small readings: the claims leftovers (18 entries not converted, 12 stale maps, a waiting list of 7); about a dozen persons named only in characters; about 70 entries holding more than one event; the sequence pairs waiting on a page (Aug. 14, 1960, O'Donnell) and the five entries the h20 audit flagged. Dec. 9: the about 70 multi-event entries were done Nov. 25 by the two time-splits passes (`notes/times/audit-time-splits*.md`); the rest started Dec. 9, three Sonnet readers (brief `notes/briefs/small-readings.md`, parts a, b, c).
 36. Item 3, the regional threads re-filed, Europe and the Alliance first (`notes/proposals/regional-threads-2026-11-28.md`; ruling 102).
 37. The reading passes of the queued requests marked *reading after the trial* in D, in D's order.
 
