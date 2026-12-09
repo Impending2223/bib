@@ -27,6 +27,10 @@ STYLE
     JOURNALS; a place of publication it prints), else `?`: the cards hold no publisher (tools/bib/works.py, STYLE 5).
  3. FRUS's volumes: the year most of the notes give a volume; a volume given two years is written with the
     majority's and listed under `frus_volume_doubts` with the other.
+ 4. A rerun changes only rows (the owner's request of Dec. 3, 2026, handoff item 32): a file's header and the notes
+    before its blocks are kept as the file has them (they are kept by hand: `region: true`, the top level's "de"); a
+    row already there is kept whole (a hand edit wins), a dated row (a list of {polity, from, until}) among them.
+    tests/unit/test_vis_seed.py.
 """
 import collections
 import glob
@@ -366,20 +370,98 @@ def q(v):
     return "'" + s.replace("'", "''") + "'"
 
 
+def row_polities(v):
+    """The polities a row names: a code, a list of codes, {polity}, {polities}, or a dated row (a list of {polity,
+    from, until}, STYLE 1), whose every polity counts."""
+    out = []
+    for x in store.as_list(v.get("polity") if isinstance(v, dict) and "polity" in v else
+                           v.get("polities") if isinstance(v, dict) else v):
+        out += row_polities(x) if isinstance(x, (dict, list)) else [x]
+    return [x for x in out if x is not None]
+
+
+def comments(path):
+    """The comments a file already holds (STYLE 4): its header, the lines before its first block, and the notes
+    before each top-level block, by the block's name. Kept by hand; a rerun writes them back as they are."""
+    if not os.path.exists(path):
+        return None, {}
+    head, notes, run, seen_block = [], {}, [], False
+    for line in open(path, encoding="utf-8").read().split("\n"):
+        if line.startswith("#"):
+            run.append(line[1:].lstrip(" ") if line.startswith("# ") or line == "#" else line[1:])
+        elif re.match(r"^[A-Za-z_][\w-]*:\s*$", line):
+            if not seen_block:
+                head, seen_block = run[:len(run) - len(_tail_notes(run))], True
+                run = _tail_notes(run)
+            notes[line.split(":")[0]] = run
+            run = []
+        elif not line.strip():
+            if not seen_block:
+                run.append(None)                 # a blank line in the header: where the header ends and a note starts
+        else:
+            run = []
+    return [h for h in head if h is not None], notes
+
+
+def _tail_notes(run):
+    """The comment lines after the header's last blank line: the first block's note."""
+    for i in range(len(run) - 1, -1, -1):
+        if run[i] is None:
+            return [x for x in run[i + 1:] if x is not None]
+    return []
+
+
+def raw_rows(path):
+    """{block: [(the row's value as parsed, its lines as the file has them)]}: each row of each top-level block, its
+    continuation lines and comments with it (STYLE 4), so that a row the run keeps is written back as it stands."""
+    if not os.path.exists(path):
+        return {}
+    out, block, cur = {}, None, None
+    for line in open(path, encoding="utf-8").read().split("\n"):
+        m = re.match(r"^([A-Za-z_][\w-]*):\s*$", line)
+        if m:
+            block, cur = m.group(1), None
+            out[block] = []
+        elif block and line.startswith("  ") and not line.startswith("   ") and not line.lstrip().startswith("#"):
+            cur = [line]
+            out[block].append(cur)
+        elif block and cur is not None and (line.startswith("    ") or line.lstrip().startswith("#") and line.startswith("  ")):
+            cur.append(line)
+        elif not line.strip() or line.startswith("#"):
+            cur = None
+    parsed = {}
+    for b, rows in out.items():
+        parsed[b] = []
+        for r in rows:
+            try:
+                v = store._parse_yaml(path, "\n".join(x[2:] for x in r) + "\n")
+            except Exception:
+                continue
+            parsed[b].append((v[0] if isinstance(v, list) and len(v) == 1 else v, r))
+    return parsed
+
+
 def write(path, header, blocks, dry):
-    lines = ["# " + h for h in header]
+    old_head, old_notes = comments(path)
+    header = old_head if old_head else header
+    old_rows = raw_rows(path)
+    lines = ["# " + h if h else "#" for h in header]
     for name, val, note in blocks:
         lines.append("")
-        for n in note:
-            lines.append("# " + n)
+        for n in (old_notes[name] if name in old_notes else note):
+            lines.append("# " + n if n else "#")
+        rows = old_rows.get(name) or []
         if isinstance(val, list):
             lines.append(f"{name}:")
             for x in val:
-                lines.append(f"  - {q(x)}")
+                same = next((r for v, r in rows if v == x), None)
+                lines += same if same else [f"  - {q(x)}"]
         else:
             lines.append(f"{name}:")
+            kept = {k: (v[k], r) for v, r in rows if isinstance(v, dict) and len(v) == 1 for k in v}
             for k, x in val.items():
-                lines.append(f"  {q(k)}: {q(x)}")
+                same = kept.get(k)
+                lines += same[1] if same and same[0] == x else [f"  {q(k)}: {q(x)}"]
     text = "\n".join(lines) + "\n"
     if dry:
         print(f"(dry run) {os.path.relpath(path, ROOT)}: {len(text):,} bytes")
@@ -388,6 +470,16 @@ def write(path, header, blocks, dry):
     open(tmp, "w", encoding="utf-8").write(text)
     os.replace(tmp, path)
     print(f"{os.path.relpath(path, ROOT)}: {len(text):,} bytes")
+
+
+def in_order(old, rows):
+    """rows in the file's own order (STYLE 4: a rerun moves no row), each new key put before the first old key that
+    sorts after it; with no old rows, sorted."""
+    keys = [k for k in (old or {}) if k in rows]
+    for k in sorted(k for k in rows if k not in (old or {})):
+        i = next((j for j, o in enumerate(keys) if str(o) > str(k)), len(keys))
+        keys.insert(i, k)
+    return {k: rows[k] for k in keys}
 
 
 def merged(old, new, refresh):
@@ -780,9 +872,7 @@ def main(dry, refresh):
     threads = merged(old_pol.get("threads"), threads, refresh)
 
     pols = dict(POLITIES)
-    seen = {x for v in list(names.values()) + list(places.values()) + list(threads.values())
-            for x in (store.as_list(v.get("polity") if isinstance(v, dict) and "polity" in v else
-                                    v.get("polities") if isinstance(v, dict) else v))}
+    seen = {x for v in list(names.values()) + list(places.values()) + list(threads.values()) for x in row_polities(v)}
     for pid in sorted(seen - set(pols) - {"?", None}):
         pols[pid] = {"name": OTHER_NAMES.get(pid, pid.replace("-", " ").title()), "tag": pid.upper()}
     pols = merged(old_pol.get("polities"), pols, refresh)
@@ -792,17 +882,17 @@ def main(dry, refresh):
                 "changes); places: a tag -> its polities (`state:*` every State); threads: a slug -> its polities (a subthread",
                 "not listed takes its parent's). `?`: not known; `doubtful`: a ruling wanted."],
           [("polities", pols, ["Top level (§2): us, ussr, prc, fr, frg, uk; the rest under Other; org: an organization (§2: no polity by default)."]),
-           ("threads", threads, []), ("places", places, []), ("names", dict(sorted(names.items())), [])], dry)
+           ("threads", threads, []), ("places", places, []), ("names", in_order(old_pol.get("names"), names), [])], dry)
 
     # the registry
     vols, doubts = harvest_volumes()
     vols = merged(old_prov.get("frus_volumes"), vols, refresh)
     surnames = collections.defaultdict(set)
     for k, row in names.items():
-        p = row.get("polity") if isinstance(row, dict) else row
         pp = by_key.get(k)
-        if pp and p:
-            surnames[store.fold(pp["sur"]).lower()].add(p)
+        if pp:
+            for p in row_polities(row):        # a dated row (a list of {polity, from, until}): each of its polities
+                surnames[store.fold(pp["sur"]).lower()].add(p)
     for k, pp in by_key.items():                  # every American's surname: a foreign surname shared with one is no clue
         if k not in names and any(rk in (0, 1, 2) for _, rk in pp["ranks"]):
             surnames[store.fold(pp["sur"]).lower()].add("us")
