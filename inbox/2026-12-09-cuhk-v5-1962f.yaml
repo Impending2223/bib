@@ -1195,17 +1195,11 @@ ops:
       c: The Workers' Publishing House 工人出版社, ready to publish the first part of Li Jiantong's 李建彤 novel "Liu Zhidan" 《劉志丹》, prints sample copies and sends them out for review.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 278. Made public: [[w.qian-xiangli-lishi-de-bianju]], 278 (2008). See [[cal.1962-07-28.china-propaganda]]. Check: the day and the readers; the book says "in the summer of 1962" and that the sample copies went for review while the serial ran.'
       tags: [polity:prc, vis:only:prc, ok:fields-at, ok:fields-place]
-- add:
-    entry:
-      id: cal.1962-09-24.china-propaganda
-      when: Sept. 24
-      date: '1962-09-24'
-      thread: china-propaganda
-      also: [china-tenth-plenum]
-      place: peking
-      c: 'While Mao Zedong 毛澤東 speaks at the Tenth Plenum, Kang Sheng 康生 passes him a slip: "To use novels for anti-party activity is a great invention." Mao reads it out and goes on: of late much has appeared that uses literary works for counter-revolutionary activity; to overthrow a regime one must first make opinion and do ideological work, whether for revolution or counter-revolution.'
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 279. Made public: [[w.qian-xiangli-lishi-de-bianju]], 279 (2008). See [[cal.1962-09-24.china-leadership]]. Names: Mao Zedong, Kang Sheng. Check: the hour; the book gives none.'
-      tags: [polity:prc, vis:only:prc, name:mao-zedong, name:kang-sheng, ok:fields-place]
+- add-words:
+    id: cal.1962-09-24.china
+    after: end
+    words: ' Mao reads the note out and goes on: of late much has appeared that uses literary works for counter-revolutionary activity; to overthrow a regime one must first make opinion, do ideological work.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 279'
 - add-words:
     id: cal.1962-09-24.china-leadership
     after: end
@@ -1214,3 +1208,32 @@ ops:
 - check:
     id: cal.1962-09-24.china-leadership
     text: 'Check: Qian Xiangli, 279, dates the Center''s decision on the two case groups Sept. 27, the last day of the plenum.'
+- add-words:
+    id: cal.1962-09-14.china-leadership-4
+    after: end
+    words: ' Mao Zedong approves the speech and passes the bulletin carrying it to Jiang Qing with the words "Worth reading, very good."'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 281'
+- add:
+    entry:
+      id: cal.1962-08.china-leadership-16
+      when: Aug.
+      date: '1962-08'
+      at: after 1962-08-05
+      thread: china-leadership
+      place: beidaihe
+      c: 'Beidaihe 北戴河, at night. Mei Xing 梅行 goes to Tian Jiaying''s 田家英 lodging and they talk until near dawn. Tian fears a repeat of the first Lushan conference. They speak of the masses'' hardship, of the abnormal political life in the Party, and of Mao''s thinking, at times unpredictable.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 286, Mei Xing''s recollection. Made public: [[w.qian-xiangli-lishi-de-bianju]], 286 (2008). Names: Tian Jiaying, Mei Xing, Mao Zedong. Check: the book gives no day; Mei Xing''s recollection is not cited to a source.'
+      tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:mao-zedong, ok:fields-at, ok:fields-place, ok:fields-time, ok:name-untagged]
+- add-words:
+    id: cal.1962-09-26.china-leadership
+    after: end
+    words: ' Liu says the Peng, Gao and Xi plot, if it succeeded, would bring a restoration and a return to the semi-feudal, semi-colonial road; Mao: Peng in office would also hoist the socialist flag to deceive.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 286'
+- add-words:
+    id: cal.1962-09-26.china
+    after: end
+    words: ' Qian Xiangli adds: the class struggle, such as the Peng and Xi cases, is with the case groups and must not interfere with the adjustment; guard against the Left in dealing with the right; do not take it to ordinary cadres and the masses; much adjustment remains and the time is not to be lost.'
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 287'
+- check:
+    id: cal.1962-09-26.china
+    text: 'Check: Qian Xiangli, 287, dates Zhou Enlai''s speech to the plenum Sept. 25, "the day before" Mao''s and Liu''s words, which he puts on Sept. 26; the tree has Zhou on Sept. 26.'
