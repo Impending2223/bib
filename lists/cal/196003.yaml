@@ -13810,8 +13810,8 @@ entries:
     date: '1960-03-28'
     place: tianjin
     thread: china-liu
-    c: 'Tianjin. Liu Shaoqi hears the Hebei Party committee on its work. Agriculture is the base and every sector must support it; 80 percent of the people work to feed the country, so the technical revolution in farming must be done well. The "equalize and transfer" (yiping erdiao) and "communist wind" are wrong: transition to communism cannot be skipped, the change in relations of production must open the way to productive forces, and transition too early hurts them. The materials and trade departments are to be joined. That evening he returns to Peking.'
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 482 (Mar. 28, 1960). Made public: 1996. Names: Liu Shaoqi.'
+    c: 'Tianjin. Liu Shaoqi hears the Hebei Party committee on its work. Agriculture is the base and every sector must support it; 80 percent of the people work to feed the country, so the technical revolution in farming must be done well. The "equalize and transfer" (yiping erdiao) and "communist wind" are wrong: transition to communism cannot be skipped, the change in relations of production must open the way to productive forces, and transition too early hurts them. The materials and trade departments are to be joined.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 482 (Mar. 28, 1960). Split under R17: the return to Peking that evening, a second item of the day in the chronology (II, 482, △), is an entry of its own. Made public: 1996. Names: Liu Shaoqi.'
     tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1960-03-28.china-leadership-3
     when: Mar. 28
@@ -14340,6 +14340,23 @@ entries:
     c: Castiella spends Mar. 28–31 in Florida.
     n: '[FRUS 1958–60, VII, pt. 2, doc. 321](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d321) (editorial note; Department of State Press Release No. 136). See [[cal.1960-03-25.europe-and-the-alliance-4]]. Names: Castiella.'
     tags: [name:castiella-y-maiz-fernando-maria]
+  - id: cal.1960-03-28.china-liu
+    when: Mar. 28
+    date: '1960-03-28'
+    place:
+      - tianjin
+      - peking
+    thread: china-liu
+    follows:
+      - cal.1960-03-28.china-leadership-2
+    c: Liu Shaoqi returns from Tianjin to Peking in the evening.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 482 (Mar. 28, 1960). The chronology marks it as a second item of the day (△). The words: 晚 (II, 482). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 482 (1996; copyright page of vol. 2 seen: no 内部 mark). The order: after [[cal.1960-03-28.china-leadership-2]], the route (the hearing at Tianjin, then the return). See [[cal.1960-03-28.china-leadership-2]]. Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
+    time_range:
+      - 1960-03-28T11:00Z
+      - 1960-03-28T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1960-03-29.king
     when: Mar. 29
     date: '1960-03-29'
