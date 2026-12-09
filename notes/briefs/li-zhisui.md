@@ -4,7 +4,7 @@ The reader's brief, R0, whole (it governs this brief and everything else you are
 
 Work in /home/user/bib (branch `ccr-29ad5edc-peju1y`). Read `CLAUDE.md` and `notes/briefs/reader.md` whole before anything else, then `notes/guide/changing.md`, `notes/guide/entries.md` and `notes/guide/reading-a-copy.md` (how to get a copy from the Drive and read its pages; it says how, and this brief says nothing of its own on it). Rulings that touch this work, in `notes/owner-rulings.md`: 114 (read that only).
 
-The owner, Dec. 9, 2026: "Could you start someone on Li Zhisui's Private Life of Chairman Mao? For the whole span?" The calendar runs from January 1960 to August 1976 (`./bib outline cal`).
+The owner, Dec. 9, 2026: "Could you start someone on Li Zhisui's Private Life of Chairman Mao? For the whole span?" The calendar's span is the reader's brief's, R1: Jan. 6, 1960, to Jan. 19, 1970, with November 1970 and the primary seasons of 1972 and 1976.
 
 Your pages are given in the message that sent you here. Three readers work at once, each on its own pages of the book.
 
