@@ -1,0 +1,73 @@
+patch: 2026-12-09-cuhk-v5-1963f
+by: Claude (Sonnet), CUHK history vol. 5, the items the audit of v5-1963e left for a first reading
+ops:
+- add:
+    entry:
+      id: cal.1963-02.china-polemic-4
+      when: Feb., after the 22nd
+      date: 1963-02
+      at: after 1963-02-22
+      thread: china-polemic
+      also: [vietnam-hanoi, soviet-union]
+      c: The Vietnamese party's leaders, who need Chinese and Soviet support together, begin to hesitate in the polemic. In earlier disputes they had views of their own but always leaned to the CCP's side.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 347. See [[cal.1963-02-22.soviet-union]]. Check: the day, the month, which leaders and what they did; the book says only "at this time" (這時), after the CPSU letter it has the CCP receive on Feb. 21, and before the Hồ–Novotný statement ([[cal.1963-02.china-polemic]]) and Hồ''s mediation; it gives no note or record.'
+      tags:
+      - polity:drv
+      - polity:prc
+      - ok:fields-place
+- cite:
+    id: cal.1962-10-12.south-asia-2
+    item: '[[w.qian-xiangli-lishi-de-bianju]], 333 (Oct. 12: Nehru orders the Chinese troops "cleared" 清除; no airport, press or eastern sector named)'
+    on: 'At the airport … free our territory";'
+- variant:
+    id: cal.1962-10-12.south-asia-2
+    'on': 'At the airport … free our territory";'
+    witness: w.qian-xiangli-lishi-de-bianju
+    reads: on Oct. 12 Nehru carries out a general mobilization 全國總動員 and orders the Chinese troops "cleared" 清除
+    at: '333'
+- check:
+    id: cal.1962-10-12.south-asia-2
+    text: 'Check: the "general mobilization" the book (333) has Nehru order on Oct. 12; the entry has the order to free the territory and no mobilization, and no record in hand dates one that day.'
+- variant:
+    id: cal.1962-10-20.india-and-china
+    'on': China attacks in Ladakh and the North-East Frontier Agency.
+    witness: w.qian-xiangli-lishi-de-bianju
+    reads: on Oct. 20 the Indian army launches the attack from the eastern and western sectors of the boundary at once (印軍從中印邊界東西兩段同時發動了進攻)
+    at: '333'
+- check:
+    id: cal.1962-10-20.india-and-china
+    text: 'Check: who opened the fighting; the book (333) has the Indian army attack in both sectors on Oct. 20, as the book of Wu Lengxi and the Deng nianpu have it (the variants); the entry has the Chinese attack.'
+- add:
+    entry:
+      id: cal.1962-12-02.china-mao-foreign
+      when: Dec. 2
+      date: '1962-12-02'
+      time_range:
+      - 1962-12-02T04:00Z
+      - 1962-12-02T10:00Z
+      time_band: afternoon
+      time_zone: Asia/Shanghai
+      place: peking
+      thread: china-mao-foreign
+      also: [china-united-front, china-foreign]
+      c: 'Yinian Tang, afternoon. Mao receives the Norwegian Communist Party''s delegation under its chairman Løvlien 洛夫林; Liu Ningyi present. China has some five million intellectuals, some not cooperating; thought cannot be forced, it must be willing and slow; unwilling ones may be set aside ten or twenty years, if they do not rebel. Told that no talks with Chinese professors were arranged, he calls it a fault and suggests Pu Yi, Fu Zuoyi, Rong Yiren and the democratic parties. Marxism remakes all mankind, reactionaries too. The U.S. says China killed many, not that it spared the emperor and the generals.'
+      n: '[[w.zedong-mao-zedong-nianpu]], V, Dec. 2, 1962 (n. 122). Made public: 2013. See [[cal.1962-12-01.china-leadership-3]]. Names: Mao Zedong, Liu Ningyi, Pu Yi, Fu Zuoyi, Rong Yiren. Check: the delegation chairman''s name in Latin letters; the dinner of Dec. 1 names Emil Løvlien.'
+      tags:
+      - polity:prc
+      - polity:no
+      - name:mao-zedong
+      - name:liu-ningyi
+      - name:pu-yi
+      - name:fu-zuoyi
+      - name:rong-yiren
+      - vis:only:prc+no
+- variant:
+    id: cal.1962-12-02.china-leadership-3
+    field: date
+    value: '1962-11-30'
+    witness: w.zedong-mao-zedong-nianpu
+    reads: the Standing Committee meeting on the same four matters, among them the Italian party's congress, is at Juxiang Shuwu at 1:30 p.m. on Nov. 30; Deng's relay to the Secretariat on Dec. 4 is of that meeting (n. 121); on Dec. 2 afternoon Mao receives the Norwegian delegation at Yinian Tang
+    at: V, Nov. 30 and Dec. 2, 1962; n. 121
+- check:
+    id: cal.1962-12-02.china-leadership-3
+    text: 'Check: whether this is the meeting of Nov. 30 ([[cal.1962-11-30.china-leadership]]), as the Mao nianpu has it, and the place: the nianpu has Mao in Peking on Dec. 2 afternoon, at Yinian Tang with the Norwegian delegation ([[cal.1962-12-02.china-mao-foreign]]). No record read gives the order of the meeting and Togliatti''s report at Rome, so there is no `follows`.'
