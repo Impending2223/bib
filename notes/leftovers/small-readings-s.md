@@ -25,3 +25,5 @@ Patch `inbox/2026-12-09-small-readings-s.yaml`, `./bib patch-check` 0 errors (20
 ## R59
 
 Passed over: nothing on an R18 ground. Searched the tree by date (Apr. 15–22), by name (Roa, Zorin, Stevenson, Padilla Nervo, Sosa) and by words (First Committee, A/C.1, seven-power, Berliss): only the 1149th and the three entries cited above held these sittings. One sitting an entry (ruling 114). Disregarded under R0: nothing in the brief narrowed.
+
+Audited: `notes/leftovers/small-readings-s-audit.md`. The patch is corrected in place there; where this note and the audit differ, the audit holds (the 1159th vote on priority was not by roll-call; Alejos offered to ask for a commission to Cuba, not to receive one; the third `primary` is dropped; seventeen entries added for the events the speeches report).

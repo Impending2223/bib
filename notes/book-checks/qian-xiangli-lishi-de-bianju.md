@@ -1009,3 +1009,59 @@ Run k's meeting entry `cal.1963-10-15.china-bomb` takes `follows` from this patc
 ## R59 and R0 (v5-1962l)
 
 R0 governed; nothing was disregarded. R59: nothing passed over on a ground other than R18 or R1 (the 1959 Malinovsky talk), the rest of doc. 354 left unread by this run is said above (2); every act was searched in the tree by day, name and thread before entry (3, 8; Spaak, Wilson, Brandt, Gromyko, Dobrynin, Pravda and Izvestia, July 15 to Aug. 5, 1963, and Sept.–Oct. 1963 by thread and phrase); one act an entry (4); the hall's name is given as the page prints it, with a Check on the second character and on the Latin letters (5); every person tagged has a key (6); Names and tags in step (7); pinpoints are document numbers and printed pages (9); places only where the record gives them, `ok:fields-place` on the entries that name Warsaw (the pact), West Berlin or no place (10); "Made public:" on the private acts with the volumes' years, FRUS XV 1994 (checked on the Historian's volume page), XXII 1996, XXX 1998, Bo Yibo 1993 (11); span R1's (12).
+
+## Audit (Opus, Dec. 9, 2026; v5-1962l)
+
+Audited in `notes/leftovers/cuhk-v5-1962l-audit.md`. Corrected in the patch: the hall's second character, on the page image of Bo Yibo, II, 927, is 土 beside 彦, not 塆 (now 大⿰土彦滩, "Dawantan" dropped, a Check), and the survey takes `place: henan`; words said at the July 26 sitting cut from the interview, Brandt, pipe and Harriman–Gromyko lines (the control posts moved to the sitting by add-words); Rusk's talks reworded to the record; Komer's judgment cut from the JCS comments line, with its Names and tag; the JCS Check and the check op on `cal.1963-12.china` give n.7's reading that JCSM-986–63 is another paper; Checks added on the pipe embargo (`cal.1963-01-26.berlin-and-vienna`) and on de Gaulle's borders. Passed over, row 2: the press reports of the Berlin air link are an event by report, not passed over; with the rest of doc. 354 they wait for a Sonnet reader (the audit note lists them).
+
+## Run v5-1963i (Sonnet reader, Dec. 9, 2026): the items the audits of v5-1963h and v5-1964-65o left for a first reading
+
+Patch `inbox/2026-12-09-cuhk-v5-1963i.yaml`, `patch-check` 0 errors, 2 warnings (`./bib resolve cal.1962.china-army --take keep`: Luo with He Long in the press is not Ye Qun's report, Mao's arrangement or Lin's retirement, the entries of the fall of 1962). Read as page images or text, each page whole with its notes: *Mao Zedong waijiao wenxuan* 503 and 473 (PDF = printed + 17 on both); *Jianguo yilai Mao Zedong wengao* XVI, 435–436 (PDF = printed + 25); Qian 424 (PDF = printed + 10); the *Mao Zedong zhuan* epub, vol. V ch. 71, read again for nn.25, 44, 49 and the book's judgments (cites by chapter and note). The tree was searched by day (July 30 to Aug. 2, 1963; Nov. 18–19, 1962; June 16, 1964; July 1964; Mar. 2, 1969) and by name before each entry.
+
+**Entered (2).** The Cambodian paper's comment on the hope of a Sino-Soviet compromise wiped out by Khrushchev's approach to the West, printed in the *Renmin ribao* Aug. 1, 1963 (`cal.1963-08-01.china-polemic`, "By Aug. 1", n.25; the paper's name is the book's 柬埔寨电讯报, given in Pinyin in quotation marks with a Check for the Latin form); the press reports of Luo Ruiqing at events with He Long, fall 1962 to 1964 (`cal.1962.china-army`, Qian 424, year-dated with `at`, after Ye Qun's report by `follows`). R19b says a condition a page dates is an entry, not gloss.
+
+**Cited and added to.** `cal.1963-07-31.china-leadership-2`: two cites of ch. 71 (the hoped-for compromise gone, not "at the opening of the talks"; the printing of Aug. 1, n.25). `cal.1964-07-05.china-leadership`: Mao's words at the ninth commentary's discussion (n.44, by Wu Lengxi's recollection, Wu 781), by `add-words`, with Khrushchev and Dulles named and tagged. Nov. 18, 1962: the Wengao (XVI, 435–436 and nn.1–3) gives the occasions: Nehru's speech for National Defense Volunteers' Day, the President (n.2: 拉达克里希南, Radhakrishnan) at the opening of a university (施瓦亚大学, as printed), each as the *Cankao ziliao* no. 5406 quotes it; added to `cal.1962-11-18.south-asia` and `-2` (both still pending in run h's patch, so these are additive ops that wait in the deferred file), with cites; a Check on the university's name in Latin letters. `cal.1963-08-29.china-leadership-2`: *Waijiao wenxuan* 503 gives the statement's opening (the Diệm group's suppression, the Chinese people's indignation and support for Hồ Chí Minh, the three policies, the Vietnamese people's encirclement); added by `add-words` after the first sentence; the page breaks off at "no weapon…", which 504 (read by run o) finishes, so the broadcast sentence is still not borne by either page and keeps the audit's note. `cal.1961-09-22.china-leadership-3`: *Waijiao wenxuan* 473 has Montgomery name his speech at Zhou's banquet of the night before and Mao say he read it; the speech's words are not on the page, so the added line says only that Montgomery spoke and Mao had read it.
+
+**Glosses (R19b), by `edit` (bases from `./bib show`):** Deng Xiaoping's later remarks of n.49 and the book's comment on them (`cal.1963-09.china-leadership`); the book's judgments on the third commentary (`cal.1963-09-26.china-leadership-4`), the seventh (`cal.1964-02-04.china-leadership-4`), the ninth (`cal.1964-07-14.china-leadership-2`), the reply of July 1964 (`cal.1964-07-28.china-leadership`, where the Politburo adopts it) and the closing lesson (`cal.1969-03-02.china-leadership-5`, the Zhenbao clash). Deng's remarks are paraphrased; the book gives no date for them but "twenty-odd years later, when relations were normalized"; the gloss says so and cites n.49.
+
+**Disagreements.** The Cambodian comment: the Wengao entry calls it a news-agency dispatch in the *Cankao ziliao* of July 31; the book calls it a paper's comment printed Aug. 1 (a Check on the new entry). Nothing else.
+
+## Passed over (R44; v5-1963i)
+
+None. Every item on the assigned pages was entered, cited or put in a gloss. For the Mao zhuan n.44 the day of Mao's remarks is not given; they stay in the July 5 entry's meetings. The ch. 71 text of the July 15 revision and the Soviet build-up of Mar. 1966 are run h's pending entries; the gloss on the closing lesson is on the Zhenbao entry because an `edit` cannot yet be based on those.
+
+## For the merger (v5-1963i)
+
+- Run h's checks on `cal.1962-11-18.south-asia` ("the occasion and the words") and on `-2` ("the name", "the occasion") are answered by the Wengao's pages; drop them after run h merges, by an `edit` with `settles:`.
+- The gloss for the July 1964 reply's judgment could go on run h's `cal.1964-07-15.china-polemic` instead, once merged, if the owner prefers the entry of Mao's revision.
+- Works with no card: *Deng Xiaoping wenxuan*, vol. 3 (1993), n.49 (cited by name in the gloss, no link). Persons: every name tagged has a key; Luo Ruiqing and He Long are in the new entry in the page's traditional characters.
+
+## R0 and R59 (v5-1963i)
+
+Nothing narrowed what is an entry; nothing was disregarded. R59: no item passed over; events searched by day and name; one act an entry; the paper's name given as quoted Pinyin with a Check, not guessed; the university's name as printed; places and hours left unset where the pages give none (`ok:fields-*`); pinpoints are the printed pages and notes ("436 n.2") and chapter and note for the epub; `Names:` and tags in step.
+
+## Run v5-1962m (Sonnet reader, Dec. 9, 2026): the records Qian's notes cite, pp. 153–287; pp. 248 and 287
+
+Patch `inbox/2026-12-09-cuhk-v5-1962m.yaml`; `patch-check` 0 errors. Offsets: Qian printed page + 10 = PDF page; *Liu Shaoqi zhuan* (1998) printed + 37 = PDF page.
+
+**Read.** *Liu Shaoqi zhuan*, II, 897–902, by page image. Also, from the same run's earlier reading: *Chen Yun zhuan* (2015 printing, by section; no printed pages, so cited by section: secs. 30 and 32), *Chen Yun nianpu* (xiuding), III, 135–36, and the *Mao Zedong zhuan* (2010), V, ch. 70. Qian 248 and 287 read by page image.
+
+**Entered.** Moscow delegation to the treaty anniversary, Feb. 1961 (248); Shanghai prices, 1965 (287 and n.2, ruling 128); Liu presides over the drafting of the instruction forwarding the three speeches, by Mar. 12 (Liu zhuan, II, 900).
+
+**Cited or added to.** Feb. 21 (Liu zhuan 897–99); Feb. 26 (six measures, 899–900); Mar. 12 (900); Mar. 13 (900–01: the proposal of Chen Yun as head, Li Fuchun as deputy, Chen absent, Chen's refusal and Liu's answer); Mar. 17 (901); Mar. 18 (the change of "recovery" to "adjustment", 899, 901); Mar. 21 (901–02); Apr. 16 (902: Deng Liqun's compilation, 40,000–50,000 characters and an abstract of over 10,000).
+
+**Disagreement.** Liu zhuan, II, 901, dates the notice of Chen Yun as head of the Central Finance and Economic Group Apr. 18; the entry `cal.1962-04-19.china-leadership` has Apr. 19. Entered as a variant on date. Qian cites the 2005 *Chen Yun zhuan* pagination; the 2015 printing read here has none, so the pages (II, 1233, 1311, 1316, 1318–19) are not checked.
+
+**Bearing on patch f.** *Liu zhuan*, II, 901, bears out the f entry `cal.1962-03.china-retreat-1962-2` (Chen Yun's refusal, Liu's answer "all agree"; Liu will support him to the end); the merger can move its "To check" to a read cite. Patch f's entry `cal.1961-02.china-foreign` (thirteen cities) stands; the Moscow entry here is a separate event.
+
+**Not found on the Drive** (searched by title, author and series): *Chen Yun wenxuan* III (1995); *Zhou Enlai zhuan* II; *Li Xiannian lun caizheng* II; Jia Wenping; Tan Qilong's paper; *Nanda bainian shilu* II; Ponomarev's CPSU history (Chinese edition); *Wang Jiaxiang xuanji*; *Guowai Zhonggong dangshi yanjiu dongtai* 1996 no. 3; Wang Yanqian's price history. Their "To check" lines stand in patch f and here.
+
+**Passed over.** None under R0 (R18, R18a). The *Mao Zedong zhuan* (2003) II 1232 and *Chen Yun nianpu* II 120 were not found in that edition; the later editions were read (above) and the tree already holds the July 6 and July 8 acts they bear on.
+
+**Works with no card.** Wang Yanqian, *Woguo jin qishi nian wujia jianshi (ziliao)*.
+
+**Not done.** A *Chen Yun zhuan* cite on `cal.1961-01-18.china-leadership-5` and `cal.1961-01-19.china-leadership-8` (sec. 30): left to a reader who can read those entries' texts against it.
+
+## Audit of v5-1963i (Opus, Dec. 9, 2026)
+
+Note `notes/leftovers/cuhk-v5-1963i-audit.md`; the patch corrected in place, `patch-check` 0 errors, 4 warnings. The Cambodian comment is re-dated "By July 31" (`cal.1963-07-31.china-polemic`, the ledger claim moved): the tree's Wengao entry of July 31 carries the same words in the *Cankao ziliao* of that day. Its line no longer holds the *Renmin ribao*'s printing of Aug. 1. `cal.1962.china-army` is kept as an entry, dated by its start, fall 1962, with each press report its own entry once the papers are read. Run h's Nov. 18 entries are now merged, and this patch drops the Checks the Wengao answers. The Montgomery add-words keep only "Montgomery speaks", because run o puts Mao's reading on Sept. 23. Wu Lengxi's account is named in the July 5 line, and Deng's gloss is dated by 1993. Waiting for a Sonnet reader: Wengao XVI, 436 n.3, the Cairo *al-Gumhuriya*'s call for a cease-fire (by Nov. 19, 1962).

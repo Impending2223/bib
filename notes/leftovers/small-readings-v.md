@@ -1,5 +1,7 @@
 # Small readings, part v: the First Committee's pages left; Castro's broadcasts
 
+Audited: `notes/leftovers/small-readings-v-audit.md` (the rising hour of the 1149th is 4:05 p.m., "4.5 p.m."; Slim, Amadeo, Ben Aboud and Yil Hyung Chyung have name entries; eight entries added).
+
 Patch `inbox/2026-12-09-small-readings-v.yaml`, `./bib patch-check` 0 errors, 0 warnings. Ledger claims: three new entries. U.N. records fetched by symbol from documents.un.org (scans, no text layer), read as page images; pinpoints are printed pages.
 
 ## The records
