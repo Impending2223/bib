@@ -68,10 +68,10 @@ ops:
       id: cal.1962.china-india-war-2
       when: 1962, first half
       date: '1962'
-      at: before 1962-07-01
+      at: before 1962-07
       thread: china-india-war
       c: The Chinese side finds that Indian troops have come into the area.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 333. Check: the day, the place and who finds it; the book gives only the first half of 1962. See [[cal.1961.china-india-war]].'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 333. Check: the day, the place and who finds it; the book gives only the first half of 1962.'
       tags:
       - polity:prc
       - polity:in
@@ -81,7 +81,7 @@ ops:
       id: cal.1962.china-india-war-3
       when: 1962, first half
       date: '1962'
-      at: before 1962-07-01
+      at: before 1962-07
       thread: china-india-war
       c: After repeated representations to which the Indian army will not withdraw, China resumes its patrols. The border grows tenser by the day.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 333. Check: the day and the places; the book gives only that it follows the finding of the posts in the first half of 1962, and that from July the Chinese side three times proposes talks. See [[cal.1962.china-india-war-2]], [[cal.1962-07-21.south-asia-2]].'
@@ -109,6 +109,9 @@ ops:
       id: cal.1962-11-30.china-polemic
       when: Nov. 30
       date: '1962-11-30'
+      time: 1962-11-30T20:00Z
+      time_approx: true
+      time_zone: Europe/Rome
       place: rome
       thread: china-polemic
       also: [soviet-union, italy]
@@ -128,8 +131,6 @@ ops:
       place: rome
       thread: china-polemic
       also: [soviet-union, italy]
-      follows:
-        - cal.1962-12-04.china-polemic
       c: Rome. Pajetta 巴葉塔 speaks at the Italian party's congress on a set subject and again criticizes the CCP. The Soviet delegates stay in the background.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 341 (the day after Zhao Yimin''s speech of Dec. 4). Check: which Pajetta; the book gives no forename. See [[cal.1962-12-04.china-polemic]]. Names: Pajetta.'
       tags:
@@ -161,10 +162,10 @@ ops:
       thread: china-polemic
       also: [vietnam-hanoi]
       c: Hồ Chí Minh and Novotný 諾沃提尼 issue a joint statement calling for an end to the dispute and for stronger unity.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 347. Check: the day, the place and the statement''s text; the book gives none, and sets it among the Vietnamese party''s doubts after the Soviet letter of Feb. 21. Names: Hồ Chí Minh, Novotný.'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 347. Check: the day, the place and the statement''s text; the book gives none, and sets it among the Vietnamese party''s doubts after the Soviet letter of Feb. 21. See [[cal.1963-02-22.soviet-union]]. Names: Hồ Chí Minh, Novotný.'
       tags:
-      - polity:vn
-      - polity:cz
+      - polity:drv
+      - polity:cs
       - name:ho-chi-minh
       - name:novotny-antonin
       - ok:fields-place
@@ -187,14 +188,14 @@ ops:
       id: cal.1963.china-polemic-2
       when: 1963, early
       date: '1963'
-      at: before 1963-04-01
+      at: before 1963-04
       thread: china-polemic
       also: [soviet-union]
       c: The CCP calls for a world conference of Communist parties. Khrushchev 赫魯曉夫 refuses the proposal, on the ground that a conference now might bring a split.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 360. Check: the day and the form of the CCP''s call; the book gives only "early 1963". See [[cal.1963-02-21.soviet-union]].'
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 360. Check: the day and the form of the CCP''s call; the book gives only "early 1963". See [[cal.1963-02-22.soviet-union]].'
       tags:
       - polity:prc
-      - polity:su
+      - polity:ussr
       - name:khrushchev-nikita-s
       - ok:fields-place
 - add:
@@ -208,20 +209,19 @@ ops:
       c: Khrushchev 赫魯曉夫 calls for an international meeting. The CCP refuses it, on the same ground he had given for refusing the CCP's call.
       n: '[[w.qian-xiangli-lishi-de-bianju]], 360 (about half a year after early 1963). Check: the day and the form of the call, and whether it is the proposal of Nov. 29 ([[cal.1963-11-29.china-polemic]]); the book gives neither. See [[cal.1963.china-polemic-2]]. Names: Khrushchev.'
       tags:
-      - polity:su
+      - polity:ussr
       - polity:prc
       - name:khrushchev-nikita-s
       - ok:fields-place
 - add:
     entry:
       id: cal.1964-02.china-polemic
-      when: By Feb.
+      when: Feb.
       date: 1964-02
-      at: before 1964-03-01
       thread: china-polemic
       also: [soviet-union]
-      c: Small groups named "Communist Party (Marxist-Leninist)" 共產黨(馬列) have appeared in some parties. The CCP's Sixth and Seventh Comments, Dec. 1963 to Feb. 1964, had drawn some of those parties' "left".
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 361. Check: which parties, the first group and the days; the book names none.'
+      c: Small groups named "Communist Party (Marxist-Leninist)" 共產黨(馬列) have appeared in some parties by this time. The CCP's Sixth and Seventh Comments, Dec. 1963 to Feb. 1964, had drawn some of those parties' "left".
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 361. Check: which parties, the first group and the days; the book names none. See [[cal.1964-02-04.china-leadership-5]].'
       tags:
       - polity:prc
       - ok:fields-place
