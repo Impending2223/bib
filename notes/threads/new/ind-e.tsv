@@ -7,8 +7,8 @@ cal.1962-03-16.china-leadership-6	china-industry		in: Peng Zhen hears metallurgy
 cal.1962-03-17.china-leadership-8	china-economy		out: not industry or transport business
 cal.1962-03-18.china-leadership-5	china-industry-light		in: Zhu De inspects woolen and silk mills
 cal.1962-03-18.vietnam-diplomacy	vietnam-diplomacy	vietnam-hanoi,china-leadership	out: not industry or transport business
-cal.1962-03-19.china-leadership-4	china-economy	china-industry-light	in: handicrafts and silk; secondary
-cal.1962-03-20.china-leadership-8	china-economy	china-industry-light	in: textile people on investment; secondary
+cal.1962-03-19.china-leadership-4	china-economy		AUDIT: rule (b): the plan as a whole; the sector may not sit beside Finance and economy, which stays primary alone (the reader's row: china-economy +china-industry-light)
+cal.1962-03-20.china-leadership-8	china-economy		AUDIT: rule (b): the plan as a whole; the sector may not sit beside Finance and economy, which stays primary alone (the reader's row: china-economy +china-industry-light)
 cal.1962-03-21.china-leadership-2	china-mao		out: not industry or transport business
 cal.1962-03-22.china-leadership-3	china-mao		out: not industry or transport business
 cal.1962-03-25.china-leadership	china-zhou	china-economy	out: not industry or transport business
@@ -57,15 +57,15 @@ cal.1962-05-14.china-leadership-6	china-foreign		out: not industry or transport 
 cal.1962-05-15.china-leadership-8	china-economy		out: not industry or transport business
 cal.1962-05-16.china-leadership	china-zhou	china-agriculture	out: not industry or transport business
 cal.1962-05-20.china-leadership-3	china-retreat-1962		out: not industry or transport business
-cal.1962-05-20.china-leadership-4	china-famine	china-economy,china-industry-coal	in: coal pits losing money, retail price; secondary, one item of several
+cal.1962-05-20.china-leadership-4	china-famine	china-industry-coal	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-famine +china-economy,china-industry-coal)
 cal.1962-05-20.china-leadership-5	china-industry-light		in: handicraft works trade products for raw materials
-cal.1962-05-20.china-leadership-7	china-economy	china-industry-steel	in: ores to be mined; secondary
+cal.1962-05-20.china-leadership-7	china-economy		AUDIT: rule (b): the plan as a whole; the sector may not sit beside Finance and economy, which stays primary alone (the reader's row: china-economy +china-industry-steel)
 cal.1962-05-21.china-leadership-6	china-industry-steel		in: Zhu De at Taihe iron mine and metals institute
 cal.1962-05-23.china-leadership	china-zhou		out: not industry or transport business
 cal.1962-05-23.china-leadership-6	china-foreign	china-economy	out: not industry or transport business
 cal.1962-05-24.china-leadership-3	china-mao	china-economy	out: not industry or transport business
 cal.1962-05-25.china-leadership	china-foreign	soviet-union	out: not industry or transport business
-cal.1962-05-26.china-leadership-5	china-famine	china-economy	out: not industry or transport business
+cal.1962-05-26.china-leadership-5	china-famine	china-industry	AUDIT: the Xichang steel works and the metal works are part of the business; rule (b) drops Finance and economy (the reader's row: china-famine +china-economy)
 cal.1962-05-28.china-leadership	china-zhou	china-economy	out: not industry or transport business
 cal.1962-05-30.china-leadership	china-retreat-1962	china-zhou,china-army,china-industry-defense,china-industry-coal	in: arms production, coal and timber at Shenyang
 cal.1962-05-31.china-leadership-6	china-industry-steel	china-agriculture	in: Kunming iron and steel works
@@ -79,36 +79,36 @@ cal.1962-06-04.china-leadership-2	china-zhou-foreign	china-foreign	out: not indu
 cal.1962-06-05.china	china		out: not industry or transport business
 cal.1962-06-05.china-leadership-4	china-famine	china-political-legal	out: not industry or transport business
 cal.1962-06-05.china-leadership-5	china-retreat-1962	china-agriculture	out: not industry or transport business
-cal.1962-06-06.china-leadership	china-zhou	china-economy,china-industry-defense	in: closing building-industry enterprises; arms industry needs
+cal.1962-06-06.china-leadership	china-zhou	china-industry	AUDIT: rule (b): Finance and economy dropped; building and arms together take Industry (the reader's row: china-zhou +china-economy,china-industry-defense)
 cal.1962-06-06.china-leadership-5	china-famine	china-army	out: not industry or transport business
 cal.1962-06-07.china-leadership-11	china-industry-light		in: Zhu De hears Yuxi on handicraft production
 cal.1962-06-08.china-leadership	china-mao		out: not industry or transport business
 cal.1962-06-08.china-leadership-2	china-zhou	china-army,china-industry-defense	in: Northeast military industry cadres' conference
 cal.1962-06-09.china-retreat-1962	china-retreat-1962		out: not industry or transport business
 cal.1962-06-10.china-leadership-2	china-zhou	china-industry	in: timber meeting: plan and distribution
-cal.1962-06-10.china-leadership-3	china-zhou	china-army,china-economy,china-industry-defense	in: Defense Industry Office report on equipment and supplies
+cal.1962-06-10.china-leadership-3	china-zhou	china-army,china-industry-defense	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-zhou +china-army,china-economy,china-industry-defense)
 cal.1962-06-10.china-leadership-7	china-industry-steel		in: Zhu De at Gejiu tin mine
 cal.1962-06-11.china-economy	china-industry-chemicals	china-agriculture	in: Kaiyuan fertilizer works
 cal.1962-06-12.china-leadership	china-zhou-foreign	soviet-union,china-foreign,china-industry-steel	in: Zhou at Anshan Iron and Steel, idle mill
 cal.1962-06-13.china-leadership	china-zhou	china-agriculture,china-industry-machines,china-industry-defense	in: tractor plant; aircraft plant
 cal.1962-06-14.china-leadership	china-zhou	china-agriculture	out: not industry or transport business
-cal.1962-06-16.china-leadership	china-zhou	china-agriculture,china-economy,china-industry-machines	in: tractor plant and auto works
+cal.1962-06-16.china-leadership	china-zhou	china-agriculture,china-industry-machines	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-zhou +china-agriculture,china-economy,china-industry-machines)
 cal.1962-06-17.china-leadership-2	china-zhou	china-transport	in: railway bridges, Ministry of Railways; economy replaced by Transport
-cal.1962-06-18.china-leadership	china-zhou	china-agriculture,china-economy,china-industry-defense,china-industry-machines	in: shell, alloy, aircraft repair plants; farm machinery institute
-cal.1962-06-19.china-leadership-2	china-zhou	china-economy,china-industry-power	in: Harbin power plant
+cal.1962-06-18.china-leadership	china-zhou	china-agriculture,china-industry-defense,china-industry-machines	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-zhou +china-agriculture,china-economy,china-industry-defense,china-industry-machines)
+cal.1962-06-19.china-leadership-2	china-zhou	china-industry-power	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-zhou +china-economy,china-industry-power)
 cal.1962-06-19.china-zhou	china-zhou	china-economy	out: not industry or transport business
 cal.1962-06-20.china-leadership	china-zhou	china-industry	in: heavy machinery, special steel, gun factory
 cal.1962-06-20.china-leadership-2	china-zhou	china-industry-oil	in: Daqing oilfield campaign
 cal.1962-06-20.china-leadership-6	china-foreign		out: not industry or transport business
-cal.1962-06-20.china-leadership-9	china-retreat-1962	china-industry-light	in: handicraft cooperatives' prices; secondary
+cal.1962-06-20.china-leadership-9	china-retreat-1962	china-industry-light,china-industry-steel	AUDIT: the Wuhan steel works' business is named (the reader's row: china-retreat-1962 +china-industry-light)
 cal.1962-06-21.china-leadership-2	china-zhou	china-industry-oil	in: Zhou at Daqing
 cal.1962-06-22.china-leadership-2	china-zhou-foreign	china-foreign,china-agriculture,china-industry-machines	in: farm machinery plant, steel per plow
 cal.1962-06-23.china-leadership-6	china-foreign		out: not industry or transport business
-cal.1962-06-24.china-leadership-2	china-zhou	china-economy,china-industry-power	in: Fengman power plant
+cal.1962-06-24.china-leadership-2	china-zhou	china-industry-power	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-zhou +china-economy,china-industry-power)
 cal.1962-06-24.china-leadership-3	china-army	china-economy	out: not industry or transport business
-cal.1962-06-24.china-zhou	china-zhou	china-economy,china-industry-chemicals	in: fertilizer and calcium carbide plants
+cal.1962-06-24.china-zhou	china-zhou	china-industry-chemicals	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-zhou +china-economy,china-industry-chemicals)
 cal.1962-06-29.china-leadership-2	china-zhou-foreign	laos,china-foreign	out: not industry or transport business
-cal.1962-07-03.china-leadership	china-retreat-1962	china-famine,china-zhou	out: not industry or transport business
+cal.1962-07-03.china-leadership	china-retreat-1962	china-famine,china-zhou,china-industry	AUDIT: big enterprises' farm work, oil, forestry, coal and steel named: Industry (the reader's row: china-retreat-1962 +china-famine,china-zhou)
 cal.1962-07-03.china-leadership-3	china-retreat-1962	china-liu	out: not industry or transport business
 cal.1962-07-06.china-2	china	middle-east	out: not industry or transport business
 cal.1962-07-06.china-leadership-6	china-industry-machines		in: First Machine-Building Ministry, bearing works wrecking
@@ -123,7 +123,7 @@ cal.1962-07-15.china-leadership-7	china-agriculture	china-industry-machines	in: 
 cal.1962-07-17.china-leadership-2	china-economy	china-agriculture	out: not industry or transport business
 cal.1962-07-23.china-leadership-7	china-industry		in: Peking committee asks aid for industry, output fall
 cal.1962-07.china-leadership-5	china-economy		out: not industry or transport business
-cal.1962-08.china-leadership-10	china-economy	china-industry-oil	in: tour of Daqing; secondary
+cal.1962-08.china-leadership-10	china-industry-oil		AUDIT: rule (b): the sector is the chief business and replaces Finance and economy as primary (the reader's row: china-economy +china-industry-oil)
 cal.1962-08.china-leadership-11	china-leadership		out: not industry or transport business
 cal.1962-08-01.china-leadership-2	china-tenth-plenum	china-zhou,china-economy	out: not industry or transport business
 cal.1962-08-01.china-leadership-7	china-tenth-plenum	china-economy	out: not industry or transport business
@@ -161,18 +161,18 @@ cal.1962-09-30.china-leadership-13	china-propaganda		out: not industry or transp
 cal.1962-09-30.china-leadership-7	china-zhou-foreign	south-asia,trade,china-economy,china-foreign	out: not industry or transport business
 cal.1962-10.china-leadership-7	china-propaganda		out: not industry or transport business
 cal.1962-10-02.china-leadership-3	china-zhou-foreign	africa,china-foreign	out: not industry or transport business
-cal.1962-10-04.china-leadership-7	china-agriculture	china-economy,china-industry-light	in: Light Industry Ministry proposal; secondary
+cal.1962-10-04.china-leadership-7	china-agriculture	china-industry-light	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-agriculture +china-economy,china-industry-light)
 cal.1962-10-04.china-leadership-8	china-foreign	vietnam-hanoi	out: not industry or transport business
 cal.1962-10-05.china-leadership	china-zhou-foreign	korea,china-foreign,china-economy	out: not industry or transport business
 cal.1962-10-06.china-leadership	china-zhou		out: not industry or transport business
-cal.1962-10-06.china-leadership-2	china-tenth-plenum	china-zhou,china-economy	out: not industry or transport business
+cal.1962-10-06.china-leadership-2	china-tenth-plenum	china-zhou,china-industry	AUDIT: the plan's coal and timber targets; rule (b) drops Finance and economy (the reader's row: china-tenth-plenum +china-zhou,china-economy)
 cal.1962-10-07.china-leadership-3	china-zhou	china-economy	out: not industry or transport business
 cal.1962-10-08.south-asia-3	south-asia	china,soviet-union	out: not industry or transport business
 cal.1962-10-15.china-leadership	china-liu	china-agriculture,china-economy	out: not industry or transport business
 cal.1962-10-17.china-leadership	china-tenth-plenum	china-zhou	out: not industry or transport business
 cal.1962-10-17.south-asia-2	south-asia	china	out: not industry or transport business
 cal.1962-10-19.china-leadership	china-zhou	china-agriculture,china-industry	in: timber
-cal.1962-10-19.china-leadership-2	china-liu	china-economy,china-army,china-industry-defense	in: Defense Industry Office report; missiles and bombs stay under Nuclear weapons
+cal.1962-10-19.china-leadership-2	china-liu	china-army,china-industry-defense	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-liu +china-economy,china-army,china-industry-defense)
 cal.1962-10-19.china-leadership-6	china-political-legal	china-industry-chemicals	in: Chemical Industry Ministry reports on its work
 cal.1962-10-20.china-leadership	china-liu	china-industry	in: industrial-communications matters; economy replaced by Industry
 cal.1962-10-21.china-leadership-3	china-agriculture		out: not industry or transport business
@@ -191,11 +191,11 @@ cal.1962-11-05.south-asia	south-asia	soviet-union,china	out: not industry or tra
 cal.1962-11-06.china-leadership-11	china-industry-chemicals		in: Zhu De at coking and chemical works
 cal.1962-11-08.china-leadership-9	china-industry-chemicals		in: Zhu De at chemical works, inscription
 cal.1962-11-12.china-leadership	china-zhou	china-transport	in: railway corps building railways in forest regions
-cal.1962-11-15.china-leadership-10	china-industry		in: NPC committee hears light, textile, chemical ministries and handicraft federation
+cal.1962-11-15.china-leadership-10	china-political-legal	china-industry-light,china-industry-chemicals	AUDIT: rule (d): NPC hears the Light, Textile and Chemical ministries; the body's thread stays primary (the reader's row: china-industry)
 cal.1962-11-15.china-leadership-11	china-foreign	china-industry-light	in: Light Industry Vice-Minister on output; secondary
 cal.1962-11-17.china	china-bomb		out: not industry or transport business
 cal.1962-11-18.china-leadership	china-zhou		out: not industry or transport business
-cal.1962-11-19.china-leadership	china-zhou	china-agriculture,china-economy,china-industry-machines	in: farm machinery ministries' conferences
+cal.1962-11-19.china-leadership	china-zhou	china-agriculture,china-industry-machines	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-zhou +china-agriculture,china-economy,china-industry-machines)
 cal.1962-11-19.india-and-china	south-asia	china	out: not industry or transport business
 cal.1962-11-29.china-leadership	china-bomb	china-zhou	out: not industry or transport business
 cal.1962-11-30.china-leadership-8	china-political-legal	china-industry-light	in: handicraft production report
@@ -217,7 +217,7 @@ cal.1962-12-20.china-leadership-6	china-agriculture	china-organization,china-eco
 cal.1962-12-22.china-leadership-5	china-center		out: not industry or transport business
 cal.1962-12-23.china-leadership-5	china-economy		out: not industry or transport business
 cal.1962-12-23.china-leadership-6	china-agriculture	china-propaganda	out: not industry or transport business
-cal.1962-12-24.china-leadership-2	china-zhou	china-agriculture,china-economy	out: not industry or transport business
+cal.1962-12-24.china-leadership-2	china-zhou	china-agriculture,china-industry	AUDIT: metallurgy conference and the trades' lessons; rule (b) drops Finance and economy (the reader's row: china-zhou +china-agriculture,china-economy)
 cal.1962-12-24.china-leadership-8	china-industry-chemicals	china-industry-machines	in: Wujing fertilizer works; heavy machinery works
 cal.1962-12-25.china-leadership-11	china-industry-chemicals		in: Zhu De at Shanghai chemical works
 cal.1962-12-27.china-leadership-4	china-zhou-foreign	soviet-union,china-foreign	out: not industry or transport business
@@ -234,7 +234,7 @@ cal.1963-01-11.china-leadership-6	china-polemic	china-united-front	out: not indu
 cal.1963-01-14.china-leadership	china-liu	soviet-union,china-united-front,china-economy	out: not industry or transport business
 cal.1963-01-15.china-leadership	china-zhou		out: not industry or transport business
 cal.1963-01-15.china-leadership-5	china-agriculture	china-economy	out: not industry or transport business
-cal.1963-01-21.china-leadership-10	china-agriculture	china-economy,china-industry-steel	in: Shilu iron mine output; secondary
+cal.1963-01-21.china-leadership-10	china-agriculture	china-industry-steel	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-agriculture +china-economy,china-industry-steel)
 cal.1963-01-21.china-leadership-2	china-liu	china-industry	in: timber supply and processing
 cal.1963-01-23.china-leadership-7	china-industry-chemicals		in: Zhu De at Zhanjiang chemical works
 cal.1963-01-26.china-leadership	china-liu		out: not industry or transport business
@@ -244,19 +244,19 @@ cal.1963-01-30.china	china	trade,korea,vietnam-hanoi	out: not industry or transp
 cal.1963-01-30.china-leadership-6	china-industry-oil		in: Petroleum Ministry output of petroleum products
 cal.1963-02.china-leadership-8	china-industry		in: staffing and management of a steel works, lessons for plants
 cal.1963-02-04.china-leadership-6	china-industry-steel	china-transport	in: Wuhan steel works; Yangtze bridge
-cal.1963-02-05.china-leadership-6	china-economy	china-industry-coal	in: coal output and prices; secondary
-cal.1963-02-10.china-leadership-2	china-liu	china-economy,china-agriculture,china-industry-machines	in: farm produce processing machines to be made
+cal.1963-02-05.china-leadership-6	china-industry-coal		AUDIT: rule (b): the sector is the chief business and replaces Finance and economy as primary (the reader's row: china-economy +china-industry-coal)
+cal.1963-02-10.china-leadership-2	china-liu	china-agriculture,china-industry-machines	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-liu +china-economy,china-agriculture,china-industry-machines)
 cal.1963-02-11.china-leadership	china-polemic	china-four-cleanups	out: not industry or transport business
-cal.1963-02-11.china-leadership-10	china-economy	china-industry-coal,china-industry-steel	in: coal prices, iron ore export; secondary (railways named too, not added: parent of the primary)
+cal.1963-02-11.china-leadership-10	china-economy		AUDIT: rule (b): the plan as a whole; the sector may not sit beside Finance and economy, which stays primary alone (the reader's row: china-economy +china-industry-coal,china-industry-steel)
 cal.1963-02-13.china-leadership	china-zhou	china-economy,china-agriculture	out: not industry or transport business
 cal.1963-02-15.china-leadership-3	china-zhou-foreign	china-economy,china-foreign	out: not industry or transport business
-cal.1963-02-19.china-leadership-5	china-economy	china-industry-steel	in: Shilu iron mine ore export; secondary
+cal.1963-02-19.china-leadership-5	china-economy		AUDIT: rule (b): the plan as a whole; the sector may not sit beside Finance and economy, which stays primary alone (the reader's row: china-economy +china-industry-steel)
 cal.1963-02-21.china-leadership	china-mao-foreign	cuba,china-foreign,china-economy	out: not industry or transport business
 cal.1963-02-25.china-leadership-2	china-four-cleanups	china-zhou	out: not industry or transport business
 cal.1963-02-25.china-leadership-6	china-foreign		out: not industry or transport business
-cal.1963-02-27.china-leadership-6	china-army	china-economy,china-industry-defense	in: aircraft plant military representatives, Defense Industry Office
+cal.1963-02-27.china-leadership-6	china-army	china-industry-defense	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-army +china-economy,china-industry-defense)
 cal.1963-02-27.china-leadership-9	china-polemic		out: not industry or transport business
-cal.1963-03.china-leadership-6	china-four-cleanups	china-economy,china-industry-steel	in: silver and nonferrous metals plant; secondary
+cal.1963-03.china-leadership-6	china-four-cleanups	china-industry-steel	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-four-cleanups +china-economy,china-industry-steel)
 cal.1963-03-01.china-leadership-2	china-zhou		out: not industry or transport business
 cal.1963-03-01.china-leadership-3	china-india-war	south-asia	out: not industry or transport business
 cal.1963-03-02.china-leadership	china-zhou-foreign	south-asia,china-foreign,china-economy,china-nuclear	out: not industry or transport business
@@ -268,7 +268,7 @@ cal.1963-03-11.china-leadership	china-zhou		out: not industry or transport busin
 cal.1963-03-11.china-leadership-8	china-industry		in: prices of coal, iron, steel, timber; heavy industry's losses
 cal.1963-03-13.china-leadership-12	china-industry-oil		in: Vice-Minister of Petroleum on oil extraction
 cal.1963-03-14.china-leadership	china-zhou	china-industry,china-transport	in: industrial output, timber, railway cars and sleepers; economy dropped
-cal.1963-03-15.china-leadership-7	china-industry-chemicals		in: Chemical Vice-Minister on natural gas extraction
+cal.1963-03-15.china-leadership-7	china-industry-oil	china-industry-chemicals	AUDIT: rule (a): natural gas goes in Oil (the reader's row: china-industry-chemicals)
 cal.1963-03-16.china-leadership-5	china-industry-oil		in: Petroleum Ministry report to Mao
 cal.1963-03-17.china-leadership-5	china-mao	china-liu,china-zhou,china-economy	out: not industry or transport business
 cal.1963-03-18.china-leadership-3	china-zhou	china-industry	in: urgent notice on timber output; economy dropped
@@ -280,14 +280,14 @@ cal.1963-03-24.china-leadership-5	china-four-cleanups	china-economy	out: not ind
 cal.1963-03-25.china-leadership-7	china-industry-chemicals		in: chemical engineering design institute
 cal.1963-03-28.china-leadership-4	china-industry		in: steel works staffing, factory is for production
 cal.1963-03-29.china-leadership-6	china-foreign	china-economy	out: not industry or transport business
-cal.1963-03-29.china-leadership-7	china-industry-chemicals		in: chemical engineering institute inscription
+cal.1963-03-29.china-leadership-7	china-industry-chemicals	china-industry-oil	AUDIT: rule (a): natural gas goes in Oil (the reader's row: china-industry-chemicals)
 cal.1963-03-30.china-leadership-5	china-industry	china-transport	in: national conferences on chemicals, coal, oil, building, textiles, communications, power
 cal.1963-03-30.china-leadership-6	china-economy	china-agriculture	out: not industry or transport business
 cal.1963-03-31.china-leadership-5	china-leadership		out: not industry or transport business
-cal.1963-04-01.china-leadership-7	china-economy	china-industry-chemicals	in: Naxi county chemical works inspected; secondary
+cal.1963-04-01.china-leadership-7	china-industry-chemicals		AUDIT: rule (b): the sector is the chief business and replaces Finance and economy as primary (the reader's row: china-economy +china-industry-chemicals)
 cal.1963-04-02.china-4	china		out: not industry or transport business
 cal.1963-04-02.china-leadership-7	china-mao	china-zhou,china-agriculture,china-industry	in: national conferences on farm machinery, machine building, metallurgy, timber
-cal.1963-04-03.china-leadership-9	china-agriculture	china-economy,china-industry-chemicals	in: natural gas chemical works
+cal.1963-04-03.china-leadership-9	china-agriculture	china-industry-chemicals,china-industry-oil	AUDIT: rule (a): a natural gas chemical works takes Oil too; rule (b): Finance and economy dropped beside a sector (the reader's row: china-agriculture +china-economy,china-industry-chemicals)
 cal.1963-04-04.china-leadership-6	china-industry-steel		in: Sanjiang iron and steel works, wire-drawing, steelmaking; economy dropped
 cal.1963-04-07.china-leadership-4	china-agriculture	china-industry-power	in: Shizitan power station
 cal.1963-04-10.china-leadership-2	china-zhou-foreign	soviet-union,china-foreign,comecon	out: not industry or transport business
@@ -296,24 +296,24 @@ cal.1963-04-12.china-leadership-8	china-economy		out: not industry or transport 
 cal.1963-04-13.china-leadership-8	china-four-cleanups	china-industry	in: State Economic Commission forum on five antis in industry and communications; economy replaced by Industry
 cal.1963-04-16.china-leadership	china-liu	indonesia	out: not industry or transport business
 cal.1963-04-24.china-leadership-8	china-four-cleanups		out: not industry or transport business
-cal.1963-04-25.china-leadership-11	china-four-cleanups	china-economy,china-industry-coal	in: Chengzi mine norms, pit props
+cal.1963-04-25.china-leadership-11	china-four-cleanups	china-industry-coal	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-four-cleanups +china-economy,china-industry-coal)
 cal.1963-04-25.china-leadership-6	china-four-cleanups	china-economy	out: not industry or transport business
 cal.1963-04-26.china-leadership	china-zhou	china-industry	in: import of complete equipment sets; economy replaced by Industry
 cal.1963-04-26.china-leadership-3	china-four-cleanups		out: not industry or transport business
 cal.1963-04-26.china-leadership-6	china-four-cleanups	china-economy	out: not industry or transport business
 cal.1963-04-27.china-leadership	china-polemic	soviet-union	out: not industry or transport business
-cal.1963-04-30.china-leadership-11	china-economy	china-industry-coal	in: Coal Ministry report on design work; secondary
+cal.1963-04-30.china-leadership-11	china-industry-coal		AUDIT: rule (b): the sector is the chief business and replaces Finance and economy as primary (the reader's row: china-economy +china-industry-coal)
 cal.1963-05-02.china-leadership-7	china-mao	china-army	out: not industry or transport business
 cal.1963-05-03.china-leadership	china-mao-foreign	china-foreign	out: not industry or transport business
 cal.1963-05-03.china-leadership-3	china-liu	china-foreign	out: not industry or transport business
 cal.1963-05-04.china-leadership-8	china-industry-machines		in: Luoyang First Tractor Works
 cal.1963-05-06.china-leadership-5	china-four-cleanups		out: not industry or transport business
-cal.1963-05-10.china-leadership-12	china-industry		in: Vice-Minister of First Machine Building on the growth of industry
+cal.1963-05-10.china-leadership-12	china-political-legal	china-industry	AUDIT: rule (d): NPC hears ministries' reports; the body's thread stays primary (the reader's row: china-industry)
 cal.1963-05-13.china-leadership-6	china-economy		out: not industry or transport business
 cal.1963-05-14.china-leadership-6	china-political-legal	china-industry	in: Vice-Minister of First Machine Building again
 cal.1963-05-16.china-leadership-2	china-zhou-foreign	south-asia,trade,china-foreign,china-economy	out: not industry or transport business
 cal.1963-05-19.china-leadership	china-zhou-foreign	china-foreign	out: not industry or transport business
-cal.1963-05-19.china-leadership-8	china-industry-chemicals		in: natural gas chemical industry in Sichuan
+cal.1963-05-19.china-leadership-8	china-industry-oil	china-industry-chemicals	AUDIT: rule (a): natural gas goes in Oil; the gas chemical industry in Chemicals (the reader's row: china-industry-chemicals)
 cal.1963-05-24.china-leadership	china-four-cleanups	china-zhou,china-transport	in: transport accidents, Ministry of Communications
 cal.1963-05-25.china-leadership	china-zhou-foreign	china-political-legal	out: not industry or transport business
 cal.1963-05-28.china-leadership	china-four-cleanups	china-zhou,china-industry,china-transport	in: three-anti among industry and transport ministries' cadres
@@ -324,11 +324,11 @@ cal.1963-06-12.china-leadership-6	china-foreign		out: not industry or transport 
 cal.1963-06-18.china-leadership-2	china-zhou-foreign	korea,china-foreign,china-economy	out: not industry or transport business
 cal.1963-06-19.china-leadership-2	china-models	korea,china-zhou-foreign	out: not industry or transport business
 cal.1963-06-24.china-leadership-7	china-foreign	japan	out: not industry or transport business
-cal.1963-06-30.china-leadership	china-zhou-foreign	china-economy	out: not industry or transport business
-cal.1963-07-01.china-leadership	china-zhou	china-economy	out: not industry or transport business
+cal.1963-06-30.china-leadership	china-zhou-foreign	china-industry	AUDIT: industry is part of the business; rule (b) drops Finance and economy (the reader's row: china-zhou-foreign +china-economy)
+cal.1963-07-01.china-leadership	china-zhou	china-industry,china-transport	AUDIT: industry and the railways are the business; rule (b) drops Finance and economy (the reader's row: china-zhou +china-economy)
 cal.1963-07-02.china-leadership	china-four-cleanups	china-zhou-foreign,china-economy	out: not industry or transport business
 cal.1963-07-02.china-leadership-9	china-foreign	korea	out: not industry or transport business
-cal.1963-07-06.china-leadership	china-zhou-foreign	china-industry	in: Jiangnan Shipyard ship repair contracts
+cal.1963-07-06.china-leadership	china-zhou-foreign	china-industry-defense	AUDIT: ships and shipyards go in Defense industry, as its statement says (the reader's row: china-zhou-foreign +china-industry)
 cal.1963-07-08.china-leadership	china-four-cleanups	china-zhou,china-political-legal	out: not industry or transport business
 cal.1963-07-09.china-leadership	china-zhou		out: not industry or transport business
 cal.1963-07-12.china-leadership-3	china-zhou	china-economy	out: not industry or transport business
@@ -342,19 +342,19 @@ cal.1963-08-07.china-leadership-8	china-foreign	africa	out: not industry or tran
 cal.1963-08-08.china-leadership	china-zhou-foreign	china-economy	out: not industry or transport business
 cal.1963-08-09.china-leadership-6	china-mao		out: not industry or transport business
 cal.1963-08-10.china-leadership-6	china-foreign		out: not industry or transport business
-cal.1963-08-13.china-leadership-2	china-zhou	china-economy	out: not industry or transport business
+cal.1963-08-13.china-leadership-2	china-zhou	china-industry	AUDIT: industry is part of the business; rule (b) drops Finance and economy (the reader's row: china-zhou +china-economy)
 cal.1963-08-19.china	china	testing	out: not industry or transport business
 cal.1963-08-20.china-leadership	china-zhou	china-industry	in: drafting committee for the decision On Industrial Development
 cal.1963-08-22.china-leadership-2	china-mao-foreign	china-foreign	out: not industry or transport business
 cal.1963-08-23.china-leadership	china-zhou	china-economy	out: not industry or transport business
 cal.1963-08-26.china-leadership	china-mao	china-industry	in: Standing Committee on the draft On the development of industry
 cal.1963-08-27.china-leadership-6	china-economy		out: not industry or transport business
-cal.1963-08-29.china	china	south-asia,china-transport	in: air transport agreement
-cal.1963-09.china-leadership-2	china-mao-foreign	china-foreign,china-economy	out: not industry or transport business
+cal.1963-08-29.china	china-transport	south-asia	AUDIT: rule (c): an air transport agreement goes in Railways and transport, which may not sit beside China and so becomes primary (the reader's row: china +south-asia,china-transport)
+cal.1963-09.china-leadership-2	china-mao-foreign	china-foreign,china-industry	AUDIT: industry is part of the business; rule (b) drops Finance and economy (the reader's row: china-mao-foreign +china-foreign,china-economy)
 cal.1963-09.china-leadership-6	china-army	china-industry-defense	in: National Defense Industry Commission abolished
 cal.1963-09-04.china-leadership	china-zhou		out: not industry or transport business
-cal.1963-09-06.china-leadership	china-four-cleanups	china-mao,china-economy	out: not industry or transport business
-cal.1963-09-08.china-leadership-4	china-economy		out: not industry or transport business
+cal.1963-09-06.china-leadership	china-four-cleanups	china-mao,china-industry	AUDIT: industry is part of the business; rule (b) drops Finance and economy (the reader's row: china-four-cleanups +china-mao,china-economy)
+cal.1963-09-08.china-leadership-4	china-industry-light		AUDIT: the handicrafts exhibition is light industry's business; rule (b) (the reader's row: china-economy)
 cal.1963-09-10.china-leadership-9	china-famine	china-economy	out: not industry or transport business
 cal.1963-09-10.soviet-union-leadership	soviet-union-leadership	china	out: not industry or transport business
 cal.1963-09-13.china-leadership-5	china-industry		in: Yang reads draft On problems of industrial development
@@ -371,7 +371,7 @@ cal.1963-09-25.china-leadership	china-liu	china-foreign,china-economy	out: not i
 cal.1963-09-27.china-leadership	china-four-cleanups	soviet-union,china-mao-foreign,china-foreign	out: not industry or transport business
 cal.1963-09-28.china-leadership	china-mao-foreign	soviet-union,china-foreign	out: not industry or transport business
 cal.1963-09-28.china-leadership-2	china-zhou-foreign	korea,china-foreign	out: not industry or transport business
-cal.1963-09-28.china-leadership-8	china-political-legal	china-industry-defense,china-industry-machines	in: Fifth and Sixth Ministries of Machine Building set up
+cal.1963-09-28.china-leadership-8	china-political-legal	china-industry-defense	AUDIT: the Fifth and Sixth Ministries of Machine Building made arms: Defense industry only (the reader's row: china-political-legal +china-industry-defense,china-industry-machines)
 cal.1963-09-29.china-leadership	china-zhou-foreign	japan,china-foreign	out: not industry or transport business
 cal.1963-09-29.china-leadership-2	china-zhou-foreign	africa,china-foreign	out: not industry or transport business
 cal.1963-09-30.china-leadership	china-mao-foreign	soviet-union,china-foreign	out: not industry or transport business
@@ -384,13 +384,13 @@ cal.1963-10-05.china-leadership-5	china-economy		out: not industry or transport 
 cal.1963-10-06.china-leadership	china-zhou-foreign	japan,china-foreign	out: not industry or transport business
 cal.1963-10-09.china-leadership	china-zhou-foreign	japan,china-foreign,china-economy	out: not industry or transport business
 cal.1963-10-10.china-leadership-3	china-political-legal		out: not industry or transport business
-cal.1963-10-10.china-leadership-7	china-mao	china-liu,china-zhou,china-economy	out: not industry or transport business
+cal.1963-10-10.china-leadership-7	china-mao	china-liu,china-zhou,china-industry-machines,china-industry-oil	AUDIT: a reception of the machine and oil conferences takes their sectors (the reader's row: china-mao +china-liu,china-zhou,china-economy)
 cal.1963-10-10.china-leadership-8	china-leadership		out: not industry or transport business
 cal.1963-10-12.china-leadership	china-zhou-foreign	china-economy	out: not industry or transport business
 cal.1963-10-13.china-leadership-2	china-zhou-foreign	indonesia,china-economy,china-foreign	out: not industry or transport business
 cal.1963-10-13.china-leadership-3	china-economy		out: not industry or transport business
 cal.1963-10-14.china-leadership-2	china-zhou-foreign	vietnam-hanoi,china-economy,china-foreign,comecon	out: not industry or transport business
-cal.1963-10-15.china-leadership-7	china-economy	china-industry-light	in: handicraft exports, spare labor; secondary
+cal.1963-10-15.china-leadership-7	china-industry-light		AUDIT: rule (b): the sector is the chief business and replaces Finance and economy as primary (the reader's row: china-economy +china-industry-light)
 cal.1963-10-15.china-leadership-8	china-industry-coal		in: coal price and losses
 cal.1963-10-17.china-leadership	china-zhou	china-industry-power	in: low-head generation test at Sanmenxia dam
 cal.1963-10-18.china-leadership	china-zhou	china-economy	out: not industry or transport business
@@ -402,7 +402,7 @@ cal.1963-10-24.china-leadership-2	china-zhou	china-army	out: not industry or tra
 cal.1963-10-24.china-leadership-8	china-foreign		out: not industry or transport business
 cal.1963-10-25.china-leadership-7	china-liu	china-zhou,china-industry	in: conferences of handicraft cooperatives, metallurgy, chemicals, building; economy replaced by Industry
 cal.1963-10-25.china-leadership-9	china-foreign	japan	out: not industry or transport business
-cal.1963-10-28.china-leadership	china-zhou-foreign	china-economy,china-industry-steel	in: metallurgy
+cal.1963-10-28.china-leadership	china-zhou-foreign	china-industry-steel	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-zhou-foreign +china-economy,china-industry-steel)
 cal.1963-10-29.china-leadership	china-zhou-foreign	trade,china-foreign,china-economy	out: not industry or transport business
 cal.1963-11-07.china-leadership-6	china-industry		in: Shijingshan works, a trust proposed
 cal.1963-11-10.china-leadership-5	china-center		out: not industry or transport business
@@ -410,11 +410,11 @@ cal.1963-11-12.china-leadership-4	china-industry-steel		in: coking plant and ste
 cal.1963-11-15.china-leadership-2	china-zhou-foreign	soviet-union	out: not industry or transport business
 cal.1963-11-16.china-leadership-6	china-mao	china-liu,china-zhou,china-industry,china-transport	in: conference on finances of industrial and transport enterprises
 cal.1963-11-22.china-leadership-8	china-foreign	comecon	out: not industry or transport business
-cal.1963-11-27.china-leadership-3	china-mao		out: not industry or transport business
+cal.1963-11-27.china-leadership-3	china-mao	china-industry-chemicals	AUDIT: a reception of the chemical conference takes its sector (the reader's row: china-mao)
 cal.1963-11-27.china-leadership-8	china-mao	china-liu,china-organization,china-industry-chemicals	in: national chemical industry conference
 cal.1963-12-05.china-leadership-3	china-bomb	china-zhou	out: not industry or transport business
 cal.1963-12-06.china-leadership-5	china-foreign		out: not industry or transport business
-cal.1963-12-11.china-leadership	china-models	china-mao,china-economy,china-industry-steel	in: Metallurgy Ministry's enterprises
+cal.1963-12-11.china-leadership	china-models	china-mao,china-industry-steel	AUDIT: rule (b): Finance and economy dropped beside a sector (the reader's row: china-models +china-mao,china-economy,china-industry-steel)
 cal.1963-12-12.china-leadership-11	china-famine	china-four-cleanups	out: not industry or transport business
 cal.1963-12-12.china-leadership-4	china-liu	china-agriculture	out: not industry or transport business
 cal.1963-12-12.china-leadership-9	china-zhou-foreign		out: not industry or transport business

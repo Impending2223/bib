@@ -33,7 +33,7 @@ cal.1965-11-03.china-leadership-3	china-economy		out: plan, party or personnel b
 cal.1965-11-05.china-leadership-6	china-center		out: plan, party or personnel business; industry only named in passing
 cal.1965-11-09.china-leadership-6	china-industry-oil		in: gas field wells
 cal.1965-11-10.china-leadership-2	china-center		out: plan, party or personnel business; industry only named in passing
-cal.1965-11-10.china-leadership-9	china-industry-chemicals		in: gas chemical plant
+cal.1965-11-10.china-leadership-9	china-industry-chemicals	china-industry-oil	AUDIT: rule (a): natural gas goes in Oil (the reader's row: china-industry-chemicals)
 cal.1965-11-13.china-leadership	china-third-front	china-zhou	out: plan report, priorities only
 cal.1965-11-14.china-leadership-2	china-leadership		out: plan, party or personnel business; industry only named in passing
 cal.1965-11-14.china-leadership-5	china-foreign		out: foreign business; a guest or exhibition, not our industry
@@ -46,9 +46,9 @@ cal.1965-11-19.china-leadership-9	china-industry-chemicals		in: vinylon works, c
 cal.1965-11-21.china-leadership-4	china-industry-machines	china-agriculture	in: farm machinery hall
 cal.1965-11-22.china-leadership-10	china-four-cleanups	china-organization	out: plan, party or personnel business; industry only named in passing
 cal.1965-11-22.china-leadership-11	china-foreign	europe-and-the-alliance-france	out: foreign business; a guest or exhibition, not our industry
-cal.1965-11-22.china-leadership-9	china-economy	china-bomb	out: plan, party or personnel business; industry only named in passing
+cal.1965-11-22.china-leadership-9	china-third-front	china-bomb	AUDIT: the Seventh Ministry's north-Guizhou base, its bricks and power: the Third Front, not Finance and economy (the reader's row: china-economy +china-bomb)
 cal.1965-11-23.china-leadership-6	china-third-front	china-transport,china-industry-coal	in: railway work sites and coal mine
-cal.1965-11-24.china-leadership-2	china-industry-machines	china-zhou	in: conference on machinery design
+cal.1965-11-24.china-leadership-2	china-zhou	china-industry-machines	AUDIT: ruling 59's order and ruling 137(4): Zhou's act takes his thread as primary (the reader's row: china-industry-machines +china-zhou)
 cal.1965-11-24.china-leadership-7	china-third-front	china-industry-coal	in: Liupanshui coal base
 cal.1965-11-27.china-leadership-10	china-political-legal	china-industry-chemicals	in: chemical industry report
 cal.1965-11-27.china-leadership-3	china-leadership		out: plan, party or personnel business; industry only named in passing
@@ -65,7 +65,7 @@ cal.1965-12-09.china-leadership-4	china-industry-steel	china-industry-machines	i
 cal.1965-12-13.china-leadership	china-four-cleanups	china-political-legal,china-economy	out: plan, party or personnel business; industry only named in passing
 cal.1965-12-17.china-leadership-2	china-luo-ruiqing		out: plan, party or personnel business; industry only named in passing
 cal.1965-12-23.china-leadership-2	china-economy	soviet-union	out: plan, party or personnel business; industry only named in passing
-cal.1965-12-25.china-leadership-5	china-zhou	china-agriculture	out: a leader's call or audience on other business
+cal.1965-12-25.china-leadership-5	china-zhou	china-agriculture,china-industry	AUDIT: a reception of the Building Materials, Second Light Industry and Fourth Machine Building conferences takes Industry (the reader's row: china-zhou +china-agriculture)
 cal.1965-12-28.china-leadership	china-foreign		out: foreign business; a guest or exhibition, not our industry
 cal.1965-12-29.china-leadership	china-models	testing,china-bomb,china-zhou,china-army	out: plan, party or personnel business; industry only named in passing
 cal.1965-12-30.china-leadership-7	china-political-legal	china-industry-light	in: light industry report to NPCSC
@@ -77,7 +77,7 @@ cal.1966-01-04.china	china	soviet-union,vietnam-hanoi	out: foreign business; a g
 cal.1966-01-04.china-leadership-2	china-foreign		out: foreign business; a guest or exhibition, not our industry
 cal.1966-01-05.china-leadership-2	china-zhou	china-industry	in: output and thrift drive, scrap steel
 cal.1966-01-08.china-leadership-4	china-industry-light		in: quality of watches
-cal.1966-01-09.china-leadership-4	china-zhou		out: a leader's call or audience on other business
+cal.1966-01-09.china-leadership-4	china-zhou	china-industry	AUDIT: a reception of the Building Materials and Chemical Industry meetings takes Industry (the reader's row: china-zhou)
 cal.1966-01-10.china-leadership	china-zhou	china-army	out: a leader's call or audience on other business
 cal.1966-01-10.china-leadership-3	china-foreign		out: foreign business; a guest or exhibition, not our industry
 cal.1966-01-12.china-leadership-5	china-industry-oil		in: Shengli oilfield
@@ -124,7 +124,7 @@ cal.1966-03-18.china-leadership-4	china-industry-chemicals		in: chemical company
 cal.1966-03-20.china-leadership-3	china-four-cleanups	china-foreign,china-industry	in: local arsenals and small plants
 cal.1966-03-21.china-leadership-4	china-industry-steel		in: non-ferrous metals company
 cal.1966-03-21.china-leadership-5	china-four-cleanups	china-industry-steel	in, undecided: five-good workers at a smelter
-cal.1966-03-22.china-leadership-7	china-four-cleanups		out: plan, party or personnel business; industry only named in passing
+cal.1966-03-22.china-leadership-7	china-four-cleanups	china-industry-coal	AUDIT: Deng's order on coal miners' contracts (the reader's row: china-four-cleanups)
 cal.1966-03-23.china-leadership-2	china-zhou		out: a leader's call or audience on other business
 cal.1966-03-23.china-leadership-5	china-third-front	china-industry-steel	in: Jiuquan steel works
 cal.1966-03-23.china-leadership-6	china-third-front	china-transport	in: Chengdu-Kunming railway works
@@ -138,7 +138,7 @@ cal.1966-03-27.china-leadership-9	china-industry-steel		in: Jinchuan nickel
 cal.1966-03-29.china-leadership-7	china-political-legal	china-transport	in: Chengdu-Kunming railway report
 cal.1966-03-30.china-leadership-9	china-third-front	china-industry-steel	in: Panzhihua iron mine
 cal.1966-03-31.china-leadership-4	china-third-front		out: plan, party or personnel business; industry only named in passing
-cal.1966-03-31.china-leadership-8	china-industry-coal	china-industry-power	in: coal mine and power station
+cal.1966-03-31.china-leadership-8	china-third-front	china-industry-coal,china-industry-power	AUDIT: the Third Front's works are the business (the reader's row: china-industry-coal +china-industry-power)
 cal.1966-04-01.china-leadership-4	china-industry-machines	china-industry-oil	in: petrochemical machinery plant, drilling rigs
 cal.1966-04-01.china-leadership-7	china-third-front	china-industry-steel	in: Panzhihua steel works
 cal.1966-04-03.china-leadership-4	china-may-sixteenth	china-hai-rui	out: Cultural Revolution event; the plant or office is only the place
@@ -160,7 +160,7 @@ cal.1966-05-01.china-leadership-6	china-liu	south-asia,china-foreign,china-econo
 cal.1966-05-03.china	china	south-asia	out: foreign business; a guest or exhibition, not our industry
 cal.1966-05-03.china-leadership	china-zhou-foreign	china-foreign,comecon,china-industry-oil	in: Daqing oilfield and refinery
 cal.1966-05-03.china-leadership-2	china-zhou-foreign	china-foreign,comecon	out: foreign business; a guest or exhibition, not our industry
-cal.1966-05-04.china-leadership-2	china-industry-oil	china-industry-light	in: Daqing and linen textile mill quality
+cal.1966-05-04.china-leadership-2	china-zhou	china-industry-oil,china-industry-light	AUDIT: ruling 59's order and ruling 137(4): Zhou's act takes his thread as primary (the reader's row: china-industry-oil +china-industry-light)
 cal.1966-05-05.china-leadership-2	china-zhou-foreign	china-foreign,comecon	out: foreign business; a guest or exhibition, not our industry
 cal.1966-05-06.china-leadership-3	china-zhou-foreign	china-economy,comecon	out: foreign business; a guest or exhibition, not our industry
 cal.1966-05-07.china-leadership	china-four-cleanups	china-mao,china-army	out: plan, party or personnel business; industry only named in passing
@@ -174,7 +174,7 @@ cal.1966-05-31.china-leadership	china-zhou-foreign	vietnam-hanoi,china-transport
 cal.1966-06.china-leadership-10	china-may-sixteenth	china-army	out: Cultural Revolution event; the plant or office is only the place
 cal.1966-06.china-leadership-25	china-may-sixteenth	china-economy	out: Cultural Revolution event; the plant or office is only the place
 cal.1966-06.china-leadership-53	china-may-sixteenth	china-propaganda	out: Cultural Revolution event; the plant or office is only the place
-cal.1966-06-01.china	china	europe-and-the-alliance-france,china-transport	in, undecided: air transport agreement with France
+cal.1966-06-01.china	china-transport	europe-and-the-alliance-france	AUDIT: rule (c): an air transport agreement; Railways and transport may not sit beside China and so becomes primary (the reader's row: china +europe-and-the-alliance-france,china-transport)
 cal.1966-06-01.china-leadership-9	china-may-sixteenth		out: Cultural Revolution event; the plant or office is only the place
 cal.1966-06-02.china-leadership	china-zhou	china-economy	out: a leader's call or audience on other business
 cal.1966-06-02.china-leadership-13	china-may-sixteenth		out: Cultural Revolution event; the plant or office is only the place
@@ -301,15 +301,15 @@ cal.1966-11-09.china-leadership-6	china-red-guards		out: Cultural Revolution eve
 cal.1966-11-09.china-leadership-9	china-red-guards		out: Cultural Revolution event; the plant or office is only the place
 cal.1966-11-10.china-leadership	china-red-guards	china-mao-cr	out: Cultural Revolution event; the plant or office is only the place
 cal.1966-11-10.china-leadership-2	china-red-guards	china-transport	in: railway line cut 31 hours
-cal.1966-11-14.china-leadership-2	china-industry	china-zhou-cr	in: twelve instructions on CR in factories
+cal.1966-11-14.china-leadership-2	china-red-guards	china-zhou-cr,china-industry	AUDIT: the Cultural Revolution in industry: the stage thread fits and stays primary, as ind-g kept it for the railway orders (the reader's row: china-industry +china-zhou-cr)
 cal.1966-11-16.china-leadership	china-red-guards	china-mao-cr,china-army	out: Cultural Revolution event; the plant or office is only the place
-cal.1966-11-16.china-leadership-5	china-industry		in: forum on industry and communications
-cal.1966-11-17.china-leadership-2	china-industry		in: forum, provisions on CR in industrial enterprises
+cal.1966-11-16.china-leadership-5	china-red-guards	china-industry	AUDIT: the Cultural Revolution in industry: the stage thread fits and stays primary (the reader's row: china-industry)
+cal.1966-11-17.china-leadership-2	china-red-guards	china-industry	AUDIT: the Cultural Revolution in industry: the stage thread fits and stays primary (the reader's row: china-industry)
 cal.1966-11-18.china-leadership-8	china-red-guards	china-propaganda	out: Cultural Revolution event; the plant or office is only the place
 cal.1966-11-19.china-leadership	china-zhou	china-industry	in: industry-and-transport symposium
-cal.1966-11-22.china-leadership	china-industry	china-mao-cr	in: draft provisions for industry
+cal.1966-11-22.china-leadership	china-red-guards	china-mao-cr,china-industry	AUDIT: the Cultural Revolution in industry: the stage thread fits and stays primary (the reader's row: china-industry +china-mao-cr)
 cal.1966-11-22.china-leadership-3	china-red-guards		out: Cultural Revolution event; the plant or office is only the place
-cal.1966-11-24.china-leadership-3	china-industry	china-zhou-cr	in: provisions on CR in mining and industrial enterprises
+cal.1966-11-24.china-leadership-3	china-red-guards	china-zhou-cr,china-industry	AUDIT: the Cultural Revolution in industry: the stage thread fits and stays primary (the reader's row: china-industry +china-zhou-cr)
 cal.1966-11-25.china	china-red-guards		out: Cultural Revolution event; the plant or office is only the place
 cal.1966-11-25.china-leadership-2	china-red-guards	china-mao-cr	out: Cultural Revolution event; the plant or office is only the place
 cal.1966-11-28.china-leadership-3	china-mao-foreign	china-foreign,comecon	out: foreign business; a guest or exhibition, not our industry
@@ -319,15 +319,15 @@ cal.1966-12.china-leadership-27	china-red-guards		out: Cultural Revolution event
 cal.1966-12.china-leadership-5	china-red-guards	china-foreign	out: Cultural Revolution event; the plant or office is only the place
 cal.1966-12-01.china-leadership-6	china-red-guards		out: Cultural Revolution event; the plant or office is only the place
 cal.1966-12-03.china-leadership-5	china-red-guards	china-economy	out: Cultural Revolution event; the plant or office is only the place
-cal.1966-12-04.china-leadership	china-industry		in: provisions for industry at Politburo
+cal.1966-12-04.china-leadership	china-red-guards	china-industry	AUDIT: the Cultural Revolution in industry: the stage thread fits and stays primary (the reader's row: china-industry)
 cal.1966-12-04.china-leadership-3	china-red-guards	china-zhou-cr	out: Cultural Revolution event; the plant or office is only the place
 cal.1966-12-05.china-leadership-2	china-red-guards		out: Cultural Revolution event; the plant or office is only the place
 cal.1966-12-06.china-leadership-3	china-zhou	china-industry	in: industry-and-transport group's report
 cal.1966-12-06.china-leadership-4	china-red-guards		out: Cultural Revolution event; the plant or office is only the place
-cal.1966-12-06.china-leadership-6	china-industry	china-zhou-cr	in: Gu Mu's outline report on industrial enterprises
+cal.1966-12-06.china-leadership-6	china-red-guards	china-zhou-cr,china-industry	AUDIT: the Cultural Revolution in industry: the stage thread fits and stays primary (the reader's row: china-industry +china-zhou-cr)
 cal.1966-12-08.china-leadership-3	china-red-guards	china-organization	out: Cultural Revolution event; the plant or office is only the place
-cal.1966-12-09.china-leadership	china-industry	china-mao-cr,china-zhou-cr	in: industrial ten, production
-cal.1966-12-10.china-leadership	china-red-guards	china-zhou-cr	out: Cultural Revolution event; the plant or office is only the place
+cal.1966-12-09.china-leadership	china-red-guards	china-mao-cr,china-zhou-cr,china-industry	AUDIT: the Cultural Revolution in industry: the stage thread fits and stays primary (the reader's row: china-industry +china-mao-cr,china-zhou-cr)
+cal.1966-12-10.china-leadership	china-red-guards	china-zhou-cr,china-industry	AUDIT: production in the Cultural Revolution, as the other Nov.–Dec. 1966 rows (the reader's row: china-red-guards +china-zhou-cr)
 cal.1966-12-12.china-leadership-5	china-red-guards		out: Cultural Revolution event; the plant or office is only the place
 cal.1966-12-14.china-leadership	china-red-guards	china-zhou-cr	out: Cultural Revolution event; the plant or office is only the place
 cal.1966-12-14.china-leadership-3	china-red-guards		out: Cultural Revolution event; the plant or office is only the place
@@ -357,14 +357,14 @@ cal.1967-01-01.china-leadership-10	china-seizures	china-transport	in: railway st
 cal.1967-01-01.china-leadership-11	china-seizures	china-economy	out: Cultural Revolution event; the plant or office is only the place
 cal.1967-01-01.china-leadership-2	china-seizures	china-zhou-cr,china-transport	in: north-south railway not to be cut
 cal.1967-01-01.china-leadership-3	china-seizures	china-zhou-cr	out: Cultural Revolution event; the plant or office is only the place
-cal.1967-01-02.china-leadership-2	china-transport	china-zhou-cr	in: railways never paralyzed
+cal.1967-01-02.china-leadership-2	china-seizures	china-zhou-cr,china-transport	AUDIT: the Cultural Revolution on the railways: the stage thread fits and stays primary (the reader's row: china-transport +china-zhou-cr)
 cal.1967-01-04.china-leadership-14	china-seizures		out: Cultural Revolution event; the plant or office is only the place
 cal.1967-01-05.china-leadership-5	china-seizures		out: Cultural Revolution event; the plant or office is only the place
 cal.1967-01-06.china-leadership-6	china-seizures	china-zhou-cr	out: Cultural Revolution event; the plant or office is only the place
 cal.1967-01-07.china-leadership-3	china-seizures	china-zhou-cr,china-bomb	out: Cultural Revolution event; the plant or office is only the place
 cal.1967-01-07.china-leadership-5	china-industry	china-foreign	in: industrial output 1966 over plan
 cal.1967-01-08.china-leadership-3	china-seizures	china-zhou-cr,china-industry-oil	in: petroleum system meeting, Daqing
-cal.1967-01-08.china-leadership-6	china-seizures		out: Cultural Revolution event; the plant or office is only the place
+cal.1967-01-08.china-leadership-6	china-seizures	china-industry,china-transport	AUDIT: the command post takes the railways, harbor, mines and factories (the reader's row: china-seizures)
 cal.1967-01-09.china-leadership-5	china-seizures		out: Cultural Revolution event; the plant or office is only the place
 cal.1967-01-10.china-leadership-2	china-seizures	china-zhou-cr,china-transport,china-industry-oil	in: railways liaison station, Daqing wells stopped
 cal.1967-01-10.china-leadership-3	china-seizures	china-zhou-cr,china-transport	in: railway systems' liaison station
@@ -401,7 +401,7 @@ cal.1967-02-14.china-leadership	china-mao		out: a leader's call or audience on o
 cal.1967-02-16.china-leadership-2	china-seizures	china-mao-cr,china-army,china-propaganda	out: Cultural Revolution event; the plant or office is only the place
 cal.1967-02-16.china-leadership-9	china-seizures		out: Cultural Revolution event; the plant or office is only the place
 cal.1967-02-17.china-leadership-4	china-seizures	china-army	out: Cultural Revolution event; the plant or office is only the place
-cal.1967-02-18.china-leadership-5	china-seizures	china-zhou-cr,china-economy	out: Cultural Revolution event; the plant or office is only the place
+cal.1967-02-18.china-leadership-5	china-seizures	china-zhou-cr,china-industry-defense	AUDIT: the rules for rebels in the defense industry; rule (b) drops Finance and economy (the reader's row: china-seizures +china-zhou-cr,china-economy)
 cal.1967-02-23.china-leadership-7	china-seizures		out: Cultural Revolution event; the plant or office is only the place
 cal.1967-02-26.china-leadership-3	china-seizures	china-army,china-organization	out: Cultural Revolution event; the plant or office is only the place
 cal.1967-03.china-leadership-14	china-seizures		out: Cultural Revolution event; the plant or office is only the place
@@ -422,5 +422,5 @@ cal.1967-03-16.china-leadership-3	china-seizures	china-zhou-cr,china-industry	in
 cal.1967-03-17.china-leadership-2	china-seizures	china-zhou-cr,china-army,china-industry	in: military control of industry-transport branches
 cal.1967-03-17.china-leadership-3	china-seizures	china-zhou-cr,china-army,china-industry-defense	in: defense industry output and ministries
 cal.1967-03-17.china-leadership-6	china-seizures	china-army,china-industry-defense	in: military control of defense industry units
-cal.1967-03-18.china-leadership	china-industry	china-mao-cr	in: letter to workers of factories and mines
+cal.1967-03-18.china-leadership	china-seizures	china-mao-cr,china-industry	AUDIT: the Cultural Revolution in industry: the stage thread fits and stays primary (the reader's row: china-industry +china-mao-cr)
 cal.1967-03-18.china-seizures	china-seizures	china-army,china-transport	in: railway bureau production command
