@@ -4,15 +4,15 @@ ops:
 # --- Mao zhuan n.25: the Cambodian paper's comment
 - add:
     entry:
-      id: cal.1963-08-01.china-polemic
-      when: By Aug. 1
-      date: '1963-08-01'
+      id: cal.1963-07-31.china-polemic
+      when: By July 31
+      date: '1963-07-31'
       thread: china-polemic
       also:
       - soviet-union
       - china-nuclear-diplomacy
-      c: 'The Cambodian paper "Jianpuzhai Dianxunbao" 柬埔寨电讯报, neutral in the dispute, comments that the hope of a compromise between China and the Soviet Union is wiped out entirely by the established fact of Khrushchev''s approach to the West. The *Renmin ribao* prints the comment Aug. 1.'
-      n: '[[w.mao-zedong-zhuan]], V, ch. 71 and n.25 (the comment, told after the test-ban treaty of July 25 and China''s statement of July 31; n.25: *Renmin ribao*, Aug. 1, 1963; no day for the comment itself, no author, no text). To check: the paper''s comment and its day, as printed in the *Renmin ribao* of Aug. 1, 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.25). See [[cal.1963-07-31.china-leadership-2]]. Check: the day: the *Renmin ribao* of Aug. 1 is the latest; the Wengao entry puts a Cambodian news-agency dispatch in Xinhua''s *Cankao ziliao* of July 31, which may be this comment. Check: the paper''s name in Latin letters; the book gives only 柬埔寨电讯报. Names: Khrushchev.'
+      c: 'A Cambodian paper, 柬埔寨电讯报, comments: a compromise between China and the Soviet Union had been hoped for; the established fact of Khrushchev''s approach to the West has wiped the hope out entirely.'
+      n: '[[w.mao-zedong-zhuan]], V, ch. 71 and n.25 (the paper''s comment, told after the test-ban treaty of July 25 and China''s statement of July 31; n.25: *Renmin ribao*, Aug. 1, 1963; no day for the comment, no author, no text). To check: *Renmin ribao*, Aug. 1, 1963, the comment and its day (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.25); Xinhua, *Cankao ziliao*, July 31, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 24 n.1). See [[cal.1963-07-31.china-leadership-2]]. Check: the day: dated by Xinhua''s *Cankao ziliao* of July 31, which carried the same words from a Cambodian news-agency dispatch (the Wengao, in [[cal.1963-07-31.china-leadership-2]]); the *Renmin ribao* printed them Aug. 1. Check: the name: the book prints only 柬埔寨电讯报, a paper; the Wengao calls the source a news-agency dispatch. Names: Khrushchev.'
       tags:
       - polity:kh
       - polity:prc
@@ -20,9 +20,13 @@ ops:
       - name:khrushchev-nikita-s
       - ok:fields-time
       - ok:fields-place
+- follows:
+    id: cal.1963-07-31.china-leadership-2
+    add:
+    - cal.1963-07-31.china-polemic
 - cite:
     id: cal.1963-07-31.china-leadership-2
-    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (the Cambodian paper''s comment: the hope of a compromise wiped out by Khrushchev''s approach to the West, now a fact; not "at the opening of the talks", not Mao''s note or Wu Lengxi)'
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (the Cambodian paper''s comment: a compromise hoped for, the hope wiped out by Khrushchev''s approach to the West, now a fact; not "at the opening of the talks", the dispatch, Mao''s note or Wu Lengxi)'
     'on': at the opening of the talks a compromise was hoped for, now all hope is gone and Khrushchev's approach to the West a fact.
 - cite:
     id: cal.1963-07-31.china-leadership-2
@@ -32,7 +36,7 @@ ops:
 - add-words:
     id: cal.1964-07-05.china-leadership
     after: prepare for longer, not shorter.
-    words: At the discussion he says Khrushchev's peaceful evolution in the Soviet Union sounds a warning to every socialist country and party, China and its Party included; the imperialists, with no hope in the first and second generations, look to the third and fourth, as Dulles and his kind say openly; successors must be trained.
+    words: By Wu Lengxi's account, at the discussion of the revised draft he says Khrushchev's peaceful evolution in the Soviet Union sounds a warning to every socialist country and party, China and its Party included; the imperialists, with no hope in the first and second generations, look to the third and fourth, as Dulles and his kind say openly; successors must be trained.
     item: '[[w.mao-zedong-zhuan]], V, ch. 71 and n.44 (by Wu Lengxi''s recollection, as the book tells it; n.44 cites Wu Lengxi, *Shinian lunzhan*, II, 781; no day)'
 - names:
     id: cal.1964-07-05.china-leadership
@@ -42,11 +46,26 @@ ops:
     tags:
     - name:khrushchev-nikita-s
     - name:dulles-john-foster
-# --- Wengao XVI, 435-436: the two speeches of Nov. 18, 1962
+# --- Wengao XVI, 435-436: the two speeches of Nov. 18, 1962 (run h's entries, merged since the reading; the Checks the Wengao answers dropped first)
+- edit:
+    id: cal.1962-11-18.south-asia
+    base: 4e97fb1e
+    settles:
+    - 'Check: the occasion and the words: not in the book.'
+    set:
+      n: '[[w.mao-zedong-zhuan]], V, ch. 71 (Nov. 18: the speeches of India''s Prime Minister and President, each for a peaceful settlement, as Mao reads them in *Cankao ziliao* 参考资料 the next day; the book gives neither occasion, place nor words). Names: Nehru.'
+- edit:
+    id: cal.1962-11-18.south-asia-2
+    base: 98299f14
+    settles:
+    - 'Check: the name: the book says only "the President"; the calendar''s entry of Nov. 19 names Radhakrishnan from the Wengao.'
+    - 'Check: the occasion and the words: not in the book.'
+    set:
+      n: '[[w.mao-zedong-zhuan]], V, ch. 71 (Nov. 18: the speeches of India''s Prime Minister and President, each for a peaceful settlement, as Mao reads them the next day; not the President''s name, the occasion, the place or the words). Names: Radhakrishnan.'
 - add-words:
     id: cal.1962-11-18.south-asia
     after: end
-    words: 'It is the speech for National Defense Volunteers'' Day 国防义勇军日; by the *Cankao ziliao*''s report, India has tried hard to settle the China-India question by peaceful methods and friendly talks.'
+    words: 'The speech is for National Defense Volunteers'' Day 国防义勇军日; by the *Cankao ziliao*''s quotation, India has tried hard to settle the China-India question by peaceful methods and friendly talks.'
     item: '[[w.jianguo-yilai-mao-zedong]], XVI, 435 and 436 n.2 (the occasion and the quoted words are the report Mao read the next day, in no. 5406; not the place or hour)'
 - cite:
     id: cal.1962-11-18.south-asia
@@ -73,18 +92,18 @@ ops:
 - add-words:
     id: cal.1961-09-22.china-leadership-3
     after: end
-    words: Montgomery speaks too; Mao has read his speech by the talk of the next day.
-    item: '[[w.mao-zedong-waijiao-wenxuan]], 473 (Montgomery to Mao: "my speech last night at Premier Zhou''s banquet," and Mao''s "read it"; the speech''s words are not on the page)'
+    words: Montgomery speaks.
+    item: '[[w.mao-zedong-waijiao-wenxuan]], 473 (Montgomery to Mao the next day: "my speech last night at Premier Zhou''s banquet"; the speech''s words are not on the page)'
 # --- Qian 424: the press reports of Luo Ruiqing with He Long
 - add:
     entry:
       id: cal.1962.china-army
-      when: 1962, fall, to 1964
+      when: 1962, fall
       date: '1962'
       at: before 1962-09-23
       thread: china-army
-      c: The papers often report Luo Ruiqing 羅瑞卿 at events with He Long 賀龍, from the fall of 1962 to 1964.
-      n: '[[w.qian-xiangli-lishi-de-bianju]], 424 (after Mao tells Luo to consult He Long, "to 1964" the papers often carry reports of Luo and He Long at events together; no paper, day or event named; no note). Made public: at the time, in the papers. To check: the press reports of Luo Ruiqing with He Long, fall 1962 to 1964, the papers and days (the page names none). See [[cal.1962.china-leadership-65]]. Check: the span: Qian gives only "after that, to 1964". Names: Luo Ruiqing, He Long.'
+      c: From now to 1964 the papers often report Luo Ruiqing at events with He Long.
+      n: '[[w.qian-xiangli-lishi-de-bianju]], 424 (after Mao tells Luo to consult He Long, "to 1964" the papers often carry reports of Luo and He Long at events together; no paper, day or event named; no note). To check: the press reports of Luo Ruiqing with He Long, fall 1962 to 1964, the papers and days (the page names none). See [[cal.1962.china-leadership-65]]. Check: the span: Qian gives only "after that, to 1964"; each report is its own entry once the papers are read. Names: Luo Ruiqing, He Long.'
       tags:
       - polity:prc
       - name:luo-ruiqing
@@ -104,7 +123,7 @@ ops:
       gloss:
         title: Commentary
         text:
-        - 'Deng Xiaoping (twenty-odd years on, when relations with the Soviet Union were normalized): looking back, both sides spoke many empty words; it was never settled what had changed in the century since Marx, nor how to understand and develop Marxism under changed conditions; on the ideological questions China no longer holds that everything it said was right; the real question was inequality, and the Chinese felt humiliated ([[w.mao-zedong-zhuan]], V, ch. 71 and n.49, citing *Deng Xiaoping wenxuan*, III, 291, 294–95).'
+        - 'Deng Xiaoping (by 1993; "twenty-odd years later", when relations with the Soviet Union were normalized, the day not given): looking back, both sides spoke many empty words; it was never settled what had changed in the century since Marx, nor how to understand and develop Marxism under changed conditions; on the ideological questions China no longer holds that everything it said was right; the real question was inequality, and the Chinese felt humiliated ([[w.mao-zedong-zhuan]], V, ch. 71 and n.49, citing *Deng Xiaoping wenxuan*, III, 291, 294–95).'
         - '*Mao Zedong zhuan* (2011): by inequality Deng means Soviet great-power chauvinism and hegemonism; the Chinese Communists under Mao withstood the Soviet pressure and kept national dignity and independence, which history shows was vital to China''s security ([[w.mao-zedong-zhuan]], V, ch. 71).'
 - edit:
     id: cal.1963-09-26.china-leadership-4
