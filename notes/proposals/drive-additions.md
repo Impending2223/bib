@@ -32,7 +32,8 @@ The batch is the one of the reading plan (`notes/proposals/drive-reading-plan.md
 | P1 Press | 3 | 3 | The history of the Chinese press vol. 3; the *Renmin ribao* memoirs; the *Guangming ribao* memoir |
 | U1, U2, U4, U8 | 8 | 8 | Hilsman; Jacobs; Bohlen; Murphy; Eisenhower's memoir; Forman; Martin Luther King, *Why We Can't Wait*; Newfield on Robert Kennedy |
 | V1, V3 | 4 | 4 | The Vietnamese white paper of 1979 (a ZIP of page texts, 100 pages); Zhong Yue guanxi; McMaster; VanDeMark |
-| W1 Britain | 5 | 5 | Macmillan, *Pointing the Way*; the *Survey of International Affairs* for 1959 to 60, 1961, 1962 and 1963 |
+| K1 Keesing's, and the year's record | 4 | 4 | The *Survey of International Affairs* for 1959 to 60, 1961, 1962 and 1963 (Chatham House's yearly record of world affairs; first put under W1 Britain, moved Dec. 9 at the owner's question) |
+| W1 Britain | 1 | 1 | Macmillan, *Pointing the Way* |
 | W2 France | 9 | 7 | Six more volumes of the *Documents diplomatiques français* (1962 tome II, 1963 tomes I and II, 1964 tome I, 1965 tomes I and II); Vaïsse on De Gaulle and Algeria, the putsch, and arms |
 | W3 Germany, Western Europe | 3 | 3 | Granieri on Adenauer; Priest on NATO; Lees on Tito |
 | W4 Cuba and Latin America | 18 | 11 | The five parts of Pfeiffer's CIA history of the Bay of Pigs (8 files); Higgins; Rasenberger; Morley; Welch; Taffet; Levinson and de Onis; Eisenhower on Latin America; Crassweller; Clayton; LaFeber on Panama |
