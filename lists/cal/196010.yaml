@@ -561,6 +561,18 @@ entries:
     c: Couve de Murville tells Spaak, NATO's Secretary General, of the U.S.–French negotiations on an atomic stockpile for French forces in Germany.
     n: '[FRUS 1958–60, VII, pt. 1, doc. 270](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d270) (Burgess: "last Saturday") and n.1 (Spaak to Dillon, Oct. 3: only just heard from Couve de Murville). Made public: FRUS 1958–60, VII, pt. 1 (1993). Check: the place. Names: Couve de Murville, Spaak.'
     tags: [name:couve-de-murville-maurice, name:spaak-paul-henri]
+  - id: cal.1960-10-01.china-propaganda
+    when: Oct. 1
+    date: '1960-10-01'
+    thread: china-propaganda
+    c: '*Hongqi* 紅旗 no. 19 prints an editorial, "In strategy despise the enemy, in tactics take the enemy seriously" 《在戰略上藐視敵人，在戰術上重視敵人》. It goes with Lin Biao''s signed article in the same issue.'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 589 (the editorial named; the issue is no. 19). To check: *Hongqi* no. 19, 1960, editorial (cited by Lin Yunhui, 589, with no note). Check: the day; the book gives the issue only, no. 19. Names: Lin Biao.'
+    tags: [name:lin-biao, polity:prc]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-10-01.china-leadership
+        from: inbox/2026-12-09-cuhk-v4-1960b.yaml
   - id: cal.1960-10-02.soviet-union-un
     when: Oct. 2
     date: '1960-10-02'
@@ -14635,6 +14647,13 @@ entries:
     c: Javits writes Herter again on the UAR's candidacy for the Security Council.
     n: '[FRUS 1958–60, II, doc. 245](https://history.state.gov/historicaldocuments/frus1958-60v02/d245) (Wallner''s memorandum, Nov. 10, Tab E, not found). Made public: FRUS 1958–60, II (1991). See [[cal.1960-10-21.united-nations]]. Names: Javits, Herter.'
     tags: [name:javits-jacob-k, name:herter-christian-a]
+  - id: cal.1960-10-21.china-army
+    when: Oct. 21
+    date: '1960-10-21'
+    thread: china-army
+    c: Chen Yi 陳毅 to the enlarged meeting of the Military Commission 軍委擴大會議. Stressing Mao Zedong Thought and the cult of Mao answers the need to oppose revisionism and to contest the leadership of the international Communist movement.
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 592–93 (Chen Yi''s talk of Oct. 21, given as the clearest statement of the point). Made public: 2008. To check: Chen Yi, talk of Oct. 21, 1960 to the enlarged Military Commission meeting (cited by Lin Yunhui, 592–93, with no note). Check: the book gives no wording of the talk; the line follows its summary. Names: Chen Yi.'
+    tags: [name:chen-yi, polity:prc, vis:only:prc]
   - id: cal.1960-10-22.elections-1960
     when: Oct. 22
     date: '1960-10-22'
@@ -20807,12 +20826,13 @@ entries:
     thread: china-propaganda
     also: [china-mao]
     c: '*Renmin ribao* 人民日报 prints the *Hongqi* 红旗 editorial department''s article ''A basic summary of the experience of the Chinese people''s revolutionary victory'', on the fourth volume of Mao''s 毛泽东 *Selected Works* 毛泽东选集, with Mao''s revisions; *Hongqi* nos. 20–21, out Nov. 1, carries it.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XV, 378–379 (Oct. 31, 1960; note 1). To check: *Hongqi* editorial department, "A basic summary of the experience of the Chinese people''s revolutionary victory: for the publication of the fourth volume of the *Selected Works of Mao Zedong*", *Renmin ribao*, Oct. 31, 1960, and *Hongqi*, nos. 20–21, Nov. 1, 1960 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 378 n.1). See [[cal.1960-10-28.china-leadership-3]]. Names: Mao Zedong.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XV, 378–379 (Oct. 31, 1960; note 1); [[w.lin-yunhui-wutuobang-yundong]], 589 (the article in *Hongqi* nos. 20–21, a summary of the fourth volume). To check: *Hongqi* editorial department, "A basic summary of the experience of the Chinese people''s revolutionary victory: for the publication of the fourth volume of the *Selected Works of Mao Zedong*", *Renmin ribao*, Oct. 31, 1960, and *Hongqi*, nos. 20–21, Nov. 1, 1960 (cited by [[w.jianguo-yilai-mao-zedong]], XV, 378 n.1). See [[cal.1960-10-28.china-leadership-3]]. Names: Mao Zedong.'
     src:
       c: e186208b
       rows:
         - 'w.jianguo-yilai-mao-zedong XV, 378–379: all'
         - 'via w.jianguo-yilai-mao-zedong XV, 378 n.1: all'
+        - 'w.lin-yunhui-wutuobang-yundong 589: ?'
     tags: [polity:prc, name:mao-zedong]
   - id: cal.1960-10.china-leadership-6
     when: Oct.
