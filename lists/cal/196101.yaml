@@ -5213,14 +5213,23 @@ entries:
     time: 1961-01-18T01:30Z
     place: washington
     thread: defense
-    c: Eisenhower's farewell address, on radio and television. Guard against "unwarranted influence, whether sought or unsought, by the military-industrial complex";{1} against public policy become "the captive of a scientific-technological elite."{2}
-    n: 'Farewell Radio and Television Address to the American People, [1960–61 Pub. Papers 1035](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1087). [[w.peirce-great-plains-states-of]], 144 n.† (the address, January 1961, and its warning; Malcolm Moos its principal architect); [[w.eisenhower-white-house-years]], 614 (the address, the evening of Jan. 17; its opening words only). Check: the words the line quotes, in the address as Eisenhower prints it ([[w.eisenhower-white-house-years]], 615 and after), not yet read. To check: [[w.ledbetter-unwarranted-influence]]; [[w.ambrose-eisenhower]]. Names: Eisenhower.'
+    c: Eisenhower's farewell address, on radio and television.{3} Guard against "unwarranted influence, whether sought or unsought, by the military-industrial complex";{4} against public policy become "the captive of a scientific-technological elite."{2} By Eisenhower's account, he had felt more and more uneasy over the years at the effect of tremendous peacetime military spending, and chose the last address to warn of it.{5}
+    cut_from:
+      '3': '1'
+      '4': '1'
+    n: 'Farewell Radio and Television Address to the American People, [1960–61 Pub. Papers 1035](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1087). [[w.peirce-great-plains-states-of]], 144 n.† (the address, January 1961, and its warning; Malcolm Moos its principal architect); [[w.eisenhower-white-house-years]], 614 (the address, the evening of Jan. 17; its opening words only); [[w.eisenhower-white-house-years]], 616; [[w.eisenhower-white-house-years]], 614–16. Check: the words the line quotes, in the address as Eisenhower prints it ([[w.eisenhower-white-house-years]], 615 and after), not yet read. To check: [[w.ledbetter-unwarranted-influence]]; [[w.ambrose-eisenhower]]. Names: Eisenhower.'
     src:
-      c: 2eab7079
+      c: 2233f65a
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1087: 1, 2'
-        - 'w.peirce-great-plains-states-of 144 n.†: 1'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=1087: 3, 4, 2'
+        - 'w.peirce-great-plains-states-of 144 n.†: 3, 4'
         - 'w.eisenhower-white-house-years 614: ?'
+        - 'w.eisenhower-white-house-years 616: 4'
+        - 'w.eisenhower-white-house-years 614–16: 5'
+    gloss:
+      title: Commentary
+      text:
+        - 'Eisenhower (1965): the passage on the military-industrial complex "the most quoted section of the speech," the most challenging message he could leave ([[w.eisenhower-white-house-years]], 616).'
     tags: [name:eisenhower-dwight-d]
     short: Eisenhower's farewell address
   - id: cal.1961-01-17.oil
@@ -5932,6 +5941,19 @@ entries:
       - 1961-01-18T16:00Z
     time_band: night
     time_zone: Asia/Shanghai
+  - id: cal.1961-01-18.transition-and-staff-3
+    when: Jan. 18
+    date: '1961-01-18'
+    thread: transition-and-staff
+    c: Eisenhower holds his final news conference, the morning after the farewell address. Asked in the last question what kind of United States he would like his grandchildren to live in, he hopes for "a peaceful world," with the privileges and responsibilities of the good citizen and the people's spiritual, intellectual and economic strength always raised.
+    n: '[[w.eisenhower-white-house-years]], 616–17. To check: The President''s News Conference (Jan. 18, 1961), 1960–61 Pub. Papers. See [[cal.1961-01-17.defense]]. Names: Eisenhower. Check: the hour and place; Eisenhower gives "the next morning" only.'
+    tags: [name:eisenhower-dwight-d]
+    time_range:
+      - 1961-01-18T11:00Z
+      - 1961-01-18T17:00Z
+    time_band: morning
+    time_zone: America/New_York
+    range_basis: record
   - id: cal.1961-01-19.laos
     when: Jan. 19
     date: '1961-01-19'
@@ -6660,6 +6682,31 @@ entries:
     c: Eisenhower, by his account, leaves the incoming administration units of Cuban exiles in training, mainly in Guatemala, grown in strength and efficiency against the time tactical planning can begin. The exiles have found no national leader both anti-Castro and anti-Batista, and specific plans for a military invasion are not yet possible.
     n: '[[w.eisenhower-white-house-years]], 613–14, and 613 n.16. See [[cal.1960-03-17.cuba]]. Names: Eisenhower, Castro, Batista. Check: the day; Eisenhower gives the state of the units at the change of administration, and places their growth "meanwhile," in the winter of 1960–61.'
     tags: [name:eisenhower-dwight-d, name:castro-fidel, name:batista-y-zaldivar-fulgencio]
+  - id: cal.1961-01-20.laos-2
+    when: By Jan. 20
+    date: '1961-01-20'
+    thread: laos
+    c: The United States charges the Soviet Union and North Vietnam with an extensive part in the military operations in Laos.
+    n: '[[w.eisenhower-white-house-years]], 612. Check: the day, and the form of the charge; Eisenhower places it only in "the final weeks" of his administration.'
+    tags: [ok:fields-place]
+  - id: cal.1961-01-20.laos-4
+    when: By Jan. 20
+    date: '1961-01-20'
+    thread: laos
+    c: The Laotian parliament approves the Boun Oum government, 41 to 0, 11 abstaining.
+    n: '[[w.eisenhower-white-house-years]], 612. Names: Boun Oum. Check: the day; Eisenhower places it only in "the final weeks" of his administration. It may be the National Assembly''s act of Dec. 16 ([[cal.1960-12-16.laos]]).'
+    gloss:
+      title: Commentary
+      text:
+        - 'Eisenhower (1965): his administration left "a legacy of strife and confusion in Laos," which he regretted deeply, but also a correct policy of supporting the Boun Oum government against aggression from outside ([[w.eisenhower-white-house-years]], 612).'
+    tags: [name:boun-oum-na-champassak]
+  - id: cal.1961-01-20.laos-3
+    when: By Jan. 20
+    date: '1961-01-20'
+    thread: laos
+    c: The Boun Oum government announces a drive to retake the Plain of Jars and Xieng Khouang.
+    n: '[[w.eisenhower-white-house-years]], 612. Names: Boun Oum. Check: the day; Eisenhower places it only in "the final weeks" of his administration.'
+    tags: [ok:fields-place, name:boun-oum-na-champassak]
   - id: cal.1961-01-21.governors-ct
     when: Jan. 21
     date: '1961-01-21'
