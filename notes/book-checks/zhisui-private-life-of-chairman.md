@@ -501,3 +501,15 @@ Nothing is passed over on R18 or R18a. Other events on the pages read are in oth
 **Check against R59.** (1) Nothing passed over on a ground R18 does not give; the Nov. 1970 acts of item 3 are entered though their month may fall before the span. (2) No page left unread. (3) The calendar was searched by date range and name (Wang Dongxing, Li Zhisui, Wu Xujun, Jiang Qing, Mao Yuanxin, Shaoshan, Dishuidong, rally and ten thousand, state chairman, Sukarno, the Luo thread) and part 2b, 2c and 1f's patches. (4) One act an entry, the 1963 episode cut to nine. (5) No name is read from characters except as printed on the pages; item 3's names are given in the Chinese edition's characters. (6) `sources/people.yaml` searched; the keyless persons are listed above. (7) One Names sentence each. (9) Printed pages used. (10) Places: only the pool's rest room (Peking), Shaoshan, and Peking for the incisions. (11) "Made public: 1994" on each. (12) Span as R1.
 
 **Leads.** None.
+
+## Audit of Reader 2d (Dec. 9, 2026; Opus; note `notes/leftovers/li-zhisui-2d-audit.md`)
+
+The patch `inbox/2026-12-09-li-zhisui-2d.yaml` was corrected in place; the note gives every change with its page. Four statements in the Reader 2d section above do not hold. The patch had 23 new entries, not 22; it now has 17. The seven acts of Chinese 508 (item 3) and Mao's word on the head of state (item 4) are struck under R1: the *Mao Zedong nianpu* dates the head-of-state statement Mar. 7–8, 1970, and Wang Dongxing's self-criticisms and Mao's praise of him Aug. 27 to Sept. 29, 1970, and the page ties the rest to the same weeks (minor ruling 159, the nearest default). The third incision and the recovery of 1963 are not in May: both editions put them at the end of June (English 410; Chinese 396), and they are now `cal.1963-06.china-mao` and `-2`. The second incision came five days after the train reached Peking, not five days after the first incision. Two entries were split (Shi Shuhan's two calls; Ji Suhua's arrival and his examination), and Mao's boyhood talk at Dishuidong is now month-dated, "June, after the 18th".
+
+Passed over (added by the audit), page | date | event | why:
+
+- English 529; Chinese 507 | Mar. 7–8, 1970 (nianpu) | Mao will not again be head of state | outside the brief (R1)
+- Chinese 507–08; English 530 | Aug.–Nov. 7, 1970 | Zhou with Yang Dezhong, Kang Sheng with Wang Liangen, Yang's word to Wu Jianhua and Chi Qun, their tip to Wang, Wang's report to Mao, Mao's order to Wu Xujun, Mao's praise of Wang (seven acts) | outside the brief (R1; minor ruling 159)
+- English 410; Chinese 396 | May 1963 | Mao asks Ji Suhua about his surname | private (R18)
+
+Waiting for a Sonnet reader: English 401 (Chinese 387), the *People's Daily* photograph of Sept. 30, 1962 and the public notice it drew; English 410–11 (Chinese 396–97), Jiang Qing's complaint of mid-July 1963 that the leaders' holiday is spoiled; Chinese 397, Zhang Yufeng's resentment of Li; the note to English 460, Fu Lianzhang's death in March 1968, for a cite on `cal.1968-03.china-leadership-3`.

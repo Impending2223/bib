@@ -263,3 +263,55 @@ Run summary (v5-1963c). Patch `inbox/2026-12-09-cuhk-v5-1963c.yaml`; `patch-chec
 Qian's footnotes did not appear on these pages in a form that cites a work beyond those already carded (Wu Lengxi, *Shinian lunzhan*, on the Zhou–Wu–Tian talk, 306 recollection). No uncarded work found. Persons with no name key: Liu Shunyuan 刘顺元 (297), still none; Chen Boda's tag was used from the tree. R59 gone through: every passed-over item has an R18/R1 ground; each new entry was searched for by day and name; places are the book's; Check lines are used where the page gives no day.
 
 Disregarded under R0: the earlier run's "pages left" lists as a limit on this one (nothing set aside).
+
+## Run v5-1962d (Sonnet reader, Dec. 9, 2026): the items the audit of pp. 1–150 left for a Sonnet reader
+
+Pages read as images, printed pp. 1–3, 6–11, 13–16, 28–47, 58, 62, 65, 74–76, 87, 90, 92–94, 97–98 (PDF page = printed + 10). Patch `inbox/2026-12-09-cuhk-v5-1962d.yaml`, 0 errors.
+
+Entered (new): the Guangdong exodus figures of 1962; the CPSU notice of Feb. 6, 1960; the Peking Review editorial of Aug. 17, 1962; the CINCPAC report of Jan. 1961; Montgomery's two sets of questions of Sept. 1961; the CIA memo of Mar. 19, 1964; the 1960–61 disaster items (May 1960 transfers, Zhangjiakou, the Wuhan boat, the Oct. 1960 five-province summary, Wuwei's substitutes, Shandong, Lubei, Jiangsu, grain imports, national population figures, Anhui, Henan, Xinyang, the revelation of 1966); Liu presses Huang Yan (Jan. 1962); the delegates on decentralism in the groups (pp. 97–98).
+
+Cited or added to existing entries: Montgomery of Sept. 24, 1961; the test of Oct. 16, 1964 and Zhou's remark in the Great Hall; the 1960 and 1961 rations, Hu Kaiming's driver, the pending 1960 and 1961 disaster entries of v4-1960e; Tian Jiaying's charter, the Mar. and June 1961 drafts, Mao's letter of Sept. 29; Zhou's four phrases and Mao's reply of Dec. 20, 1961; Mao with Li Xuefeng, Aug. 1964; Zhou's three points of Jan. 19, 1962; Zhou's Hebei report (May 7, 1961); Mao to Balluku (Feb. 3, 1967). Glosses (Commentary or Estimates): the 1960 grain output and the population estimates; Rostow on Kennedy; MacFarquhar's suggestion to Montgomery; Hu Sheng, Wang Dongxing and Qian on the draft report (on the Jan. 8 entry); Qian on the published text of Mao's Jan. 30 speech.
+
+Disagreements and Checks: Qian prints 65.44 million ha for 1960, the entry 65.46; Montgomery's talk of Sept. 24, 1961 in the afternoon (13); the day of the Oct. 1960 summary; Mao's talk with Li Xuefeng dated only "August 1964" (is it Aug. 20); Mao's remarks of 90 n.53 put "a few days" before Jan. 18, the same page as Dec. 20 (65 n.21).
+
+Pages and items left for another Sonnet reader: pp. 77, 88–89, 99–103, 105, 114, 116–117, 120 (n.68), 127–130, 137–138 (n.81), 144, 146, 148–149, and p. 3's gloss for the US intelligence view of the refugees (cal.1962-05.china). Not read.
+
+## Passed over (R44; v5-1962d)
+
+- Qian's p. 11: the Yang Zhenning visit of 1971 is outside the span; the plan of June 1959 is before it.
+- The undated US options and a Khrushchev–Harriman remark (p. 11): undated; a lead.
+- Sept. 2005 Civil Affairs remarks (47): outside the span.
+- Renmin ribao items of Aug. 21 to Oct. 27, 1958 (98): before the span.
+- Peng Zhen's life to 1945 and Ke Qingshi's "越看越沒勁" (75, 87): the author's judgments (R19); Ke's remark is undated and sits in no group the book names.
+
+## Leads (v5-1962d)
+
+- Whether the Aug. 1964 talk of Mao with Li Xuefeng (74 n.36, from Lin Yunhui, Xuexi shibao, Aug. 21, 2006) is the talk of Aug. 20.
+
+## Works and R59 (v5-1962d)
+
+Uncarded works the pages cite: Xiong Xianghui, *Wo de qingbao yu waijiao shengya* (1999); Yang Jian's paper of 2004; Yao Jin, *Yao Yilin baixitan* (1998); Yang Jinsheng, *Yanhuang chunqiu* 2002 no. 7; *Zhongguo zhongda ziran zaihai yu shehui tuji* (2004); Chen Donglin, *Dangdai Zhongguo shi yanjiu* 2004 no. 1; the Shandong, Jiangsu and Anhui volumes of the series on the economy's adjustment in the 1960s; *Henan renkou dili* (1983); *Zhongguo tongji nianjian* 1985; *Nongye jitihua zhongyao wenjian huibian* (1981); Wang Zhen in *Wenhui dushu zhoubao*, Nov. 18, 2005; Xu Ming in *Ershiyi shiji*, Aug. 1998; Lin Yunhui, *Xuexi shibao*, Aug. 21, 2006; the Dang de wenxian records of 2003 on Montgomery. Persons without a name entry: Huang Yan 黃岩, Yang Jian 楊建, Zhang Yunsheng 張雲生, Li Guisheng 李桂生. R59 gone through: each new entry searched by day and name and against the three open patches; loose dates carry `at:`; Check lines where the page gives no day; no later view entered as a dated act.
+
+Disregarded under R0: the audit's list read as a limit on what to enter from these pages (nothing set aside).
+
+## Run v5-1963d (Sonnet reader, Dec. 9, 2026): the events the audits of v5-1963b and v5-1963c listed as waiting for a Sonnet reader
+
+Patch `inbox/2026-12-09-cuhk-v5-1963d.yaml`; `patch-check` 0 errors, 26 warnings (same-day and same-month "one event?" and duplicate notices; each is another act, keep with `./bib resolve ID --take keep`). Printed page = PDF page − 10, checked on each page image. Read by page image, footnotes included: 297, 301, 303, 309, 333, 340, 341, 343, 347, 354, 360, 361. No page of the assignment is left.
+
+Entered (15): Jiang Weiqing's self-criticism (297); Zhou at the Tenth Plenum, "do not run a movement" (301); Tian Jiaying not told of the Hangzhou drafting (303); Wu Chen readies for the Taoyuan team, and the team's "rooting and linking" and back-to-back struggle on entering (309, two acts); China finds the Indian posts in the first half of 1962, and resumes patrols after the Indian side will not withdraw (333, two acts); Zhao Yimin and the Pajetta brothers at Rome, Nov. 30, with Togliatti's answer (340); Pajetta's speech, Dec. 5 (341, "the next day" after Zhao's speech of Dec. 4); Mao hears Liu Xiao, Wu Xiuquan and Zhao Yimin at Hangzhou (343); the joint statement of Hồ Chí Minh and Novotný (347); Mao's remark that the differences are a contradiction with an enemy (354); the CCP's call for a world conference early in 1963 and Khrushchev's refusal, and Khrushchev's later call for an international meeting and the CCP's refusal (360, two acts); the small "Communist Party (Marxist-Leninist)" groups (361).
+
+Cited (5): p.333 on the five boundary-treaty signings the page names: Burma (`cal.1960-10-01.china-leadership-3`), Nepal (`cal.1961-10-05.china-leadership-4`), Mongolia (`cal.1962-12-26.china-leadership`), Pakistan (`cal.1963-03-02.china-leadership-2`), Afghanistan (`cal.1963-11-22.china-leadership`). The page gives no dates; the cites say so.
+
+Already in the tree or another patch, so not entered again: Mao to foreign guests, Jan. 17, 1964 (360): `cal.1964-01-17.china-leadership`, cited with p.360 by `inbox/2026-12-09-cuhk-v5-1964-65b.yaml` (not repeated here). The 43 Indian posts of 1961 (333) are `cal.1961.china-india-war` of v5-1963c. Liu Shaoqi's "reactionary special units" (301) is the Check on `cal.1962-09-26.china-leadership`; the Zhou half is the new entry. The CPSU's proposal of Nov. 29, 1963 and Peng Zhen's call on Chervonenko (361) are in v5-1963c.
+
+Disagreements and Checks kept: Wu Xiuquan's place (the Dec. 25 summons has the four at Hangzhou by Jan. 6, yet the tree has him at East Berlin Jan. 18 and at Peking Jan. 24), so the day of Mao's hearing is a Check; the day of Taoyuan's arrival (the existing entry is "before Nov. 21", Wang Guangmei is at Peking Nov. 23); the day and form of the Khrushchev call, which may be the proposal of Nov. 29, 1963; the day of Mao's remark (354 says only "after the talks"); the place of the Hồ–Novotný statement and its day (the book puts it after the Soviet letter of Feb. 21).
+
+## Passed over (R44; v5-1963d)
+
+None. Not entered, as not events: the authors' judgments on 333 (that the clash was not China's doing) and 354 ("milestone toward the break"), and Wu Xiuquan's later explanation of the couplet and his later account of the airport welcome (recollection, already a gloss or in the entry of July 21).
+
+## Works and R59
+
+No uncarded work: Wu Lengxi, *Shinian lunzhan*, is `w.lengxi-shinian-lunzhan-1956-1966` (341 n.1, 354 nn.9–10). Persons with no name key: Wu Chen 吳臣 (309), Liu Shunyuan 劉順元 (297, not named in these entries). Pajetta has one key (`pajetta`) for both brothers; the forenames are not on the page. R59 gone through: each passed-over line has an R18 or R19 ground; each entry was searched by day, name and thread; the pinpoints are printed pages; Rome entries take `place: rome`, Taoyuan `taoyuan-hebei`, Hangzhou `hangzhou`; entries with no place in the book take `ok:fields-place`; no "Made public" is claimed.
+
+Disregarded under R0: the audits' phrase "waiting for" as a limit; each listed item was read and entered or cited.
