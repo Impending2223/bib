@@ -15,6 +15,8 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      - ok:fields-time
+      - ok:fields-place
       - name:mao-zedong
       - name:wang-dongxing
       - name:zhang-pinghua
@@ -34,6 +36,8 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      - ok:fields-time
+      - ok:fields-place
       - name:wang-dongxing
       - name:kang-yimin
       - name:mao-zedong
@@ -87,13 +91,15 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      - ok:fields-time
+      - ok:fields-place
       - name:mao-zedong
       - name:jiang-qing
       - name:peng-dehuai
 - add:
     entry:
       id: cal.1960-03.china-leadership-23
-      when: 1960, March
+      when: Mar.
       date: 1960-03
       thread: china-leadership
       place: shanghai
@@ -137,6 +143,8 @@ ops:
       tags:
       - polity:prc
       - vis:only:prc
+      - ok:fields-time
+      - ok:fields-place
       - name:jiang-qing
       - name:li-zhisui
       - name:wang-dongxing
@@ -485,14 +493,14 @@ ops:
 - add:
     entry:
       id: cal.1962.china-leadership-73
-      when: 1962, after the Seven Thousand Cadres
+      when: '1962'
       date: '1962'
       thread: china-mao
       place: peking
       c: Chen Yun, put in charge of economic and financial work, reports to Mao on managing the crisis and returning land to peasants. Mao writes in the margin that it "paints a very dark picture"; Chen
         is of petty-business origin and leans to the right. Tian Jiaying has Lin Ke hold the document back from the Secretariat. Chen Yun goes to Suzhou for an "illness."
-      n: '[[w.zhisui-private-life-of-chairman]], 392 (Li''s account). Made public: 1994. Check: Li has Chen leave "immediately"; the calendar''s Chen Yun leaves for Suzhou Oct. 10. Names: Chen Yun, Mao
-        Zedong, Tian Jiaying, Lin Ke.'
+      n: '[[w.zhisui-private-life-of-chairman]], 392 (Li''s account). Made public: 1994. Check: Li places it after the Seven Thousand Cadres conference; Li has Chen leave "immediately"; the calendar''s
+        Chen Yun leaves for Suzhou Oct. 10. Names: Chen Yun, Mao Zedong, Tian Jiaying, Lin Ke.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -538,7 +546,7 @@ ops:
     entry:
       id: cal.1962-09.china-leadership-12
       when: Aug.–Sept.
-      date: 1962-09
+      date: 1962-08
       thread: china-tenth-plenum
       at: after 1962-08-05
       place: beidaihe
@@ -562,7 +570,6 @@ ops:
       when: Oct.
       date: 1962-10
       thread: china-mao
-      at: after 1962-09-29
       place: changsha
       c: Changsha. At a dance party Zhang Pinghua gives for Mao, Mao leads the train stewardess Zhang Yufeng by the hand to his bedchamber, keeps her two days, and has her moved to his own compartment.
       n: '[[w.zhisui-private-life-of-chairman]], 407 (Li''s account). Made public: 1994. Check: Li has it "less than a month" after Sept. 29, 1962; the calendar has Mao in Peking through October and leaving
@@ -583,14 +590,13 @@ ops:
       place: hangzhou
       c: On the train from Hangzhou to Peking, Mao has a pimple on his left chest, squeezed by Zhang Yufeng. It grows to an abscess and carbuncle. Li calls Shi Shuhan, who tells Zhou Enlai; Ji Suhua flies
         to Nanjing and boards. Incisions follow the next day, five days after, and three days later. Mao recovers by the end of June; Li keeps him from Beidaihe in July.
-      n: '[[w.zhisui-private-life-of-chairman]], 408–11 (Li''s account). Made public: 1994. See [[cal.1963-05-02.china-leadership-5]]. Check: the days. Names: Mao Zedong, Li Zhisui, Zhang Yufeng, Shi Shuhan,
-        Zhou Enlai, Ji Suhua.'
+      n: '[[w.zhisui-private-life-of-chairman]], 408–11 (Li''s account). Made public: 1994. See [[cal.1963-05-02.china-leadership-5]]. Check: the days. Names: Mao Zedong, Li Zhisui, Shi Shuhan, Zhou Enlai,
+        Ji Suhua.'
       tags:
       - polity:prc
       - vis:only:prc
       - name:mao-zedong
       - name:li-zhisui
-      - name:zhang-yufeng
       - name:shi-shuhan
       - name:zhou-enlai
       - name:ji-suhua
@@ -604,13 +610,12 @@ ops:
       c: At Li Zhisui's suggestion, Mao has the Beijing Opera Theater's *Li Huiniang* played at Huairen Hall; the top leaders attend. At Li Huiniang's cry for the young scholar, Mao turns sullen and claps
         three or four times. Wen Hui Bao then attacks the opera's author and Liao Mosha; ghost plays are banned; Mao calls the Ministry of Culture one for emperors and court officials.
       n: '[[w.zhisui-private-life-of-chairman]], 402–03 (Li''s account). Made public: 1994. Check: the day; Li gives "early 1963" for hearing of the revival and no day for the show. Names: Mao Zedong, Li
-        Zhisui, Liao Mosha, Tian Han.'
+        Zhisui, Tian Han.'
       tags:
       - polity:prc
       - vis:only:prc
       - name:mao-zedong
       - name:li-zhisui
-      - name:liao-mosha
       - name:tian-han
 - add:
     entry:
@@ -649,12 +654,12 @@ ops:
 - add:
     entry:
       id: cal.1964.china-leadership-55
-      when: 1964, several months later
+      when: '1964'
       date: '1964'
       thread: china-propaganda
       place: peking
       c: 'Mao attacks the All China Federation of Literature and Art: for fifteen years it has not carried out the party''s policy; if not reformed it will become like the Hungarian Petőfi Club.'
-      n: '[[w.zhisui-private-life-of-chairman]], 405–06 (Li''s account). Made public: 1994. Check: the day. Names: Mao Zedong.'
+      n: '[[w.zhisui-private-life-of-chairman]], 405–06 (Li''s account). Made public: 1994. Check: Li has it several months after Dec. 1963; the day. Names: Mao Zedong.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -753,13 +758,12 @@ ops:
       place: wuhan
       c: After Chinese New Year Mao leaves Peking by train with two clerks and Wang Hairong. At Wuhan Wang Hairong complains of Zhang Yufeng's rudeness; Mao calls a meeting to criticize Zhang, held in the
         guesthouse dining room with Li presiding. Wang Hairong goes back to Peking; Zhang goes to the train. Mao then loses his voice to laryngitis, regains it, and swims.
-      n: '[[w.zhisui-private-life-of-chairman]], 417–18 (Li''s account). Made public: 1994. Check: the days. Names: Mao Zedong, Wang Hairong, Zhang Yufeng, Wang Dongxing, Li Zhisui.'
+      n: '[[w.zhisui-private-life-of-chairman]], 417–18 (Li''s account). Made public: 1994. Check: the days. Names: Mao Zedong, Wang Hairong, Wang Dongxing, Li Zhisui.'
       tags:
       - polity:prc
       - vis:only:prc
       - name:mao-zedong
       - name:wang-hairong
-      - name:zhang-yufeng
       - name:wang-dongxing
       - name:li-zhisui
 - add:
@@ -805,7 +809,7 @@ ops:
       place: peking
       c: A few days after the memo Mao orders Group One under Wang Dongxing into the four cleanups; only Xu Yefu and Zhou Fuming stay. Mao refuses Huang Shuze as his doctor, wants a nurse from the 301 Hospital,
         and picks Liu Xiaoyan from two photographs.
-      n: '[[w.zhisui-private-life-of-chairman]], 422–23 (Li''s account). Made public: 1994. Check: the day. Names: Mao Zedong, Wang Dongxing, Li Zhisui, Xu Yefu, Huang Shuze, Pu Rongqing.'
+      n: '[[w.zhisui-private-life-of-chairman]], 422–23 (Li''s account). Made public: 1994. Check: the day. Names: Mao Zedong, Wang Dongxing, Li Zhisui, Xu Yefu, Huang Shuze.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -814,7 +818,6 @@ ops:
       - name:li-zhisui
       - name:xu-yefu
       - name:huang-shuze
-      - name:pu-rongqing
 - add:
     entry:
       id: cal.1965-07.china-leadership-5
@@ -884,8 +887,8 @@ ops:
       place: canton
       c: 'Jiang Qing rejects the three doctors'' report on her: it says her cervical cancer recovery is progressing and recommends movies, dancing, music and photography. She demands a written report and
         that Mao be told nothing; Wang Dongxing opposes any report calling her ill. She returns it as unacceptable and dismisses the doctors. Tao Zhu gives them a farewell banquet.'
-      n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account). Made public: 1994. See [[cal.1961-02.china-leadership-22]]. Check: the days; Li gives none. Names: Jiang Qing, Wang Dongxing, Tao Zhu,
-        Ji Suhua, Li Zhisui.'
+      n: '[[w.zhisui-private-life-of-chairman]], 353 (Li''s account). Made public: 1994. See the entry on the doctors'' examination of Jiang Qing. Check: the days; Li gives none. Names: Jiang Qing, Wang
+        Dongxing, Tao Zhu, Ji Suhua, Li Zhisui.'
       tags:
       - polity:prc
       - vis:only:prc
@@ -945,3 +948,18 @@ ops:
 - cite:
     id: cal.1963-09-06.china-leadership
     item: '[[w.zhisui-private-life-of-chairman]], 400 (Mao upset at Liu Shaoqi''s Second Ten Points proposal, discussed at the September 1963 work conference)'
+- follows:
+    id: cal.1961-02.china-leadership-24
+    add:
+    - cal.1961-02.china-leadership-23
+    basis: '[[w.zhisui-private-life-of-chairman]], 367, "By the time our train reached Wuhan"'
+- follows:
+    id: cal.1961-02.china-leadership-25
+    add:
+    - cal.1961-02.china-leadership-24
+    basis: '[[w.zhisui-private-life-of-chairman]], 368, "He ordered Wang Dongxing to burn the tapes"'
+- follows:
+    id: cal.1961-02.china-leadership-26
+    add:
+    - cal.1961-02.china-leadership-25
+    basis: '[[w.zhisui-private-life-of-chairman]], 369'

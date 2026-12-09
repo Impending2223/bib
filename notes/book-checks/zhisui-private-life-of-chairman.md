@@ -103,3 +103,34 @@ How the list was made: I read every page in order and listed each dated event th
 Leads (R50): Jiang Qing's request to have the doctors examine her, and her bringing Deng documents for Mao to read, both after the earthquake and before Aug. 28 (pp. 623); Li's "formally told" of the gravity (p. 11), before Aug. 28; Zhang Yaoci's film showing; no day is given for any of them.
 
 **Name rows needed** (no name key; not tagged): Zhang Yufeng, Wu Xujun, Yu Yaju, Meng Jinyun, Li Lingshi, Hu Xudong, Nancy Tang, Wang Hairong, Deng Rong, Su Mei. Suggested forms: Zhang Yufeng 张玉凤; Yu Yaju 余雅菊; Meng Jinyun 孟锦云; Li Lingshi 李玲诗; Deng Rong 邓榕. No work without a card was seen.
+
+## Reader 1b: printed pp. 353–430 (Dec. 9, 2026; Sonnet; patch `inbox/2026-12-09-li-zhisui-1b.yaml`)
+
+**Pages read.** Every page, pp. 353–429 (p. 430 is blank), from the text layer; pp. 364, 365 and 430 as images (the layer was garbled or empty). PDF page = printed page plus 36 up to p. 368, then plus 52 after the 16 plate pages. The chronology (pp. 651–654) was read; it is by year only. The notes (pp. 639–650) were not consulted. The Chinese edition was not consulted, so no characters were added to the new entries.
+
+**Entered (51 new entries, under `china-mao` or the thread of the matter).** The bugging of Mao's train (discovery, Wuhan display, tapes burned, dismissals), Feb. 1961; the Hangzhou woman; the Guangzhou security meeting, Jiang Qing's accusation against Li and the Foshan peace, Mar. 1961; the 1960 Shanghai leak; the doctors' report rejected; Deng's cat remark; the leaders' departure; the May–June 1961 conference; Lushan 1961 (Mao's remarks, positions, Jiang Qing, He Zizhen); Wuxi, Dec. 1961; the Seven Thousand Cadres (Liu consults Mao, his address, Room 118, Lin Biao, Hua Guofeng, Li Na); the Guangzhou science conference; Mao on intellectuals; the cadre guidelines of Apr. 1962; Chen Yun's report and Suzhou; Kang Sheng and Xi Zhongxun; Mao's targets at Beidaihe and the Tenth Plenum; Zhang Yufeng at Changsha; the abscess of 1963; *Li Huiniang* and its sequel; the Dec. 12, 1963 report; the Federation of Literature and Art; the Quotations and the four firsts; Liu's tuberculosis and the abolition of the Bureau of Health; Lin Ke's apartment searched; Wang Guangmei at Taoyuan; the Third NPC; the Jan. 1965 meeting; the Wuhan quarrel and Jinggangshan; the June 26 talk; Group One to Qianshan; two entries on Mao and guards (1960, 1964). Where Li gives no day the entry is month- or year-dated with `at` and "Check: the day".
+
+**Cited on entries already in (11 cites).** cal.1961.china-leadership-24 (365–69); the Apr. and May 1 1961 *Jiefangjun bao* entries (378–79); cal.1961-03-15.china-leadership (376); cal.1961-09-09.china-leadership-3 (382); cal.1962-01-29.china-leadership (387); cal.1962-03-05.china-leadership-4 (389); cal.1962-09-29.china-leadership (400); cal.1961-12.china-leadership-5 (362); cal.1963-09-06.china-leadership (400). Nothing was corrected in place.
+
+**Disagreements with other sources, kept as Checks.** (1) The Changsha bugging: Li has it found on the train after Chinese New Year (Feb. 15) and the equipment shown at Wuhan; the calendar has Mao at Changsha Feb. 11–12 and leaving for Guangzhou on the 12th; Li has Mao meet Zhang Pinghua on the train (366). MacFarquhar has Mao suspect Yang Shangkun; Li has Mao blame the highest level. (2) Liu Shaoqi's tuberculosis: Li, "spring 1964" (413); the calendar, early Feb. 1964. (3) Zhang Yufeng at Changsha: Li, within a month of Sept. 29, 1962 (407); the calendar, Mao in Peking through October. (4) Chen Yun to Suzhou "immediately" after Mao's marginal note (392); the calendar, Oct. 10, 1962. Also: the *Jiefangjun bao* order, May 1961 (Li) against April (the calendar); Lin Biao's speech after Mao's of Jan. 30 (Li) against Jan. 29.
+
+**Rows for the people register (not added: `sources/` was not touched).** Zhang Yufeng, Liao Mosha, Pu Rongqing, Wang Jiaxiang, Zhao Yimin, Lu Dingyi, Zhou Fuming, Sun Yat-sen are named in the new entries' text without name tags. Also Xue Bangqi, Su Zonghua, Wu Xujun, He Zizhen, Li Min, Ge Man, Wang Shengrong, Xiao Zhang, Sun Yong.
+
+## Passed over (Reader 1b)
+
+Page | date | event | why.
+
+- 353–54 | 1961 | Li's disillusion with Jiang Qing and Mao | his judgment, not an event
+- 355–57, 363–64 | undated | Mao's women, their selection; trichomonas and Mao's refusal to bathe or stop | no date; leads
+- 359, 360–62 | undated | a guard fondles a girlfriend and is sent to a coastal bureau; the Jinjiang Hotel guard and the woman Mao pushed from bed | no date; leads
+- 362 | undated | Wang Dongxing has a guard suggest a separate room; Mao fires him | no date; lead
+- 354–55 | 1961, "at about this time" | Spring Lotus Chamber refurbished; Beijing Room made Room 118 | no day; lead
+- 384, 407–08 | fall 1962 | Mao at the Xijiao guesthouse and Jinjiang Club, Shanghai | year only; lead
+- 393 | undated | Wang Dongxing to Li: the Party is united | no date; lead
+- 399–400 | May and late Sept. 1963 | Li questions the education campaign on the train; his wife Lillian sent to a team and brought back | not entered for want of room; a second reader should take it
+- 421 | 1964–65 | Tian Jiaying on Liu's succession | no date; lead
+- 425–29 | from July 1965 | Shixi village: conditions, the film, the landlord's son | folded into one entry; the detail is not entered
+
+Nothing was disregarded under R0. The coordinator's correction of the calendar's span did not change these pages. Not done: `follows` links beyond the bugging chain, `src` maps, witnesses for Li's notes, a `leaveouts.py` run.
+
+**Leads.** None beyond the works the book names.
