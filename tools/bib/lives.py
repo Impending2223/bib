@@ -2424,13 +2424,14 @@ def run_on(desc, own):
     return desc
 
 
-def frus_roles(name):
+def frus_roles(name, only=None):
     """The descriptions FRUS's lists of persons give the person, each once, with the volumes that give it, in the
-    volumes' order ('French Ambassador to the United States. FRUS 1961–63, I; FRUS 1961–63, XXIV.')."""
+    volumes' order ('French Ambassador to the United States. FRUS 1961–63, I; FRUS 1961–63, XXIV.'). `only`: the
+    volumes whose name begins so ('frus1958-60')."""
     from .executive_sources import frus_label
     d = frus_data(key_of(name))
     by = {}
-    for vol in sorted(d, key=vol_order):
+    for vol in sorted((v for v in d if not only or v.startswith(only)), key=vol_order):
         r = run_on((d[vol].get("role") or "").strip(), set(frus_keys_of(key_of(name))))
         if r:
             by.setdefault(r[0].upper() + r[1:], []).append(vol)
@@ -2983,6 +2984,8 @@ def entry(series, linker, ptrs, p):
             l, s_, x = roles[0]
             shown = ptr(f"{SITE}{l.key}.html#{x['id']}", f"{esc(l.abbr)} {esc(s_.code)}")
             out.append(f'<p class="lvd">{to_html(x["r"])}. <span class="lvq">{shown}</span></p>')
+    if not p.get("frus"):                # a person the series holds: what FRUS 1958–60's lists call him (the owner,
+        out += frus_roles(name, "frus1958-60")   # Dec. 3, 2026: "have the substance of those identifiers in their Name entry")
     pts = [p_ for p_ in series_lines(subs, cal) if p_ != shown]
     if pts:
         out.append('<p class="lvs">In the series: ' + "; ".join(pts) + ".</p>")
