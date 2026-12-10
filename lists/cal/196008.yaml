@@ -11770,9 +11770,18 @@ entries:
     place: san-jose-cr
     thread: cuba
     also: [latin-america]
-    c: 'San José. The Cuban delegation walks out; the Declaration of San José approved, 19–0: any extracontinental intervention condemned. Cuba not named; Eisenhower, Aug. 28: if this is the best Herter can achieve, accept it. Check the days of the walkout and the vote.'
-    n: '[FRUS 1958–60, VI, doc. 578](https://history.state.gov/historicaldocuments/frus1958-60v06/d578) (editorial note: Goodpaster''s memorandum, Aug. 28); [FRUS 1958–60, V, doc. 342](https://history.state.gov/historicaldocuments/frus1958-60v05/d342) (Herter and López Mateos on it, Sept. 16). See [[cal.1960-08-22.cuba]]. Names: Eisenhower, Herter.'
-    tags: [name:eisenhower-dwight-d, name:herter-christian-a]
+    c: 'San José. The Cuban delegation walks out; the Declaration of San José approved, 19–0: any extracontinental intervention condemned.{2} By Roa''s account, Mexico''s delegate states in the Final Act that he signs the Declaration as a resolution general in character, no condemnation of Cuba or threat to it; Venezuela''s Foreign Minister, Arcaya, and Peru''s, Porras, do not sign it.{4} Cuba not named; Eisenhower, Aug. 28: if this is the best Herter can achieve, accept it. Check the days of the walkout and the vote.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1958–60, VI, doc. 578](https://history.state.gov/historicaldocuments/frus1958-60v06/d578) (editorial note: Goodpaster''s memorandum, Aug. 28); [FRUS 1958–60, V, doc. 342](https://history.state.gov/historicaldocuments/frus1958-60v05/d342) (Herter and López Mateos on it, Sept. 16). U.N. doc. [S/4565](https://documents.un.org/api/symbol/access?s=S/4565&l=en&t=pdf), 4 (Roa''s letter of Nov. 26, 1960). See [[cal.1960-08-22.cuba]]. Names: Eisenhower, Herter, Arcaya, Porras Barrenechea. Check: Roa has Arcaya and Porras not sign the Declaration; the line has it approved 19–0. Check: the day of the signing of the Final Act.'
+    src:
+      c: 0890c095
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v06/d578: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v05/d342: 2, 3'
+        - 'https://documents.un.org/api/symbol/access?s=S/4565&l=en&t=pdf: 2, 4, 3'
+    tags: [name:eisenhower-dwight-d, name:herter-christian-a, name:arcaya-rivero-ignacio-luis, name:porras-barrenechea-raul]
   - id: cal.1960-08-28.congo
     when: Aug. 28
     date: '1960-08-28'
@@ -14910,3 +14919,12 @@ entries:
     c: Harriman, on his trip to West Africa, finds the Africans indignant at the French tests impending in the Sahara. They have been told they would lose their manhood if the wind bore the radioactive debris south. When the tests come, the wind blows east. By Harriman's account to Khrushchev, July 26, 1963.
     n: '[FRUS 1961–63, VII: Arms Control and Disarmament, doc. 354](https://history.state.gov/historicaldocuments/frus1961-63v07/d354), 856–57 (Harriman''s telegram 365 from Moscow, July 27, 1963, noon, on the meeting of July 26; Secret, Eyes Only; Harriman: "visited West Africa in 1960 and Africans had been very indignant with French tests impending in Sahara"; the wind blew east "when tests occurred"). Made public: FRUS 1961–63, VII (1995). See [[cal.1960-08-29.africa-5]]; [[cal.1960-02-13.testing]]. Names: Harriman, Khrushchev. Check: the day; the record gives the trip only as 1960 (the tree has it from Aug. 29 to Sept. 7), and does not say where the Africans spoke; whether the tests that came with the wind blowing east are the one of Feb. 13, 1960, which would put them before the trip.'
     tags: [polity:us, polity:fr, name:harriman-w-averell, name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1960-08.cuba-6
+    when: Aug., during the San José meeting
+    date: 1960-08
+    at: after 1960-08-21
+    thread: cuba
+    also: [latin-america]
+    c: U.S. naval and air forces concentrated off Costa Rica while the Seventh Meeting of Consultation sits at San José, by Roa's account.
+    n: 'U.N. doc. [A/4581](https://documents.un.org/api/symbol/access?s=A/4581&l=en&t=pdf), 2 (Roa''s letter of Nov. 18, 1960). See [[cal.1960-08-28.cuba]]. Names: Roa. Check: the days and the forces; Roa''s letter alone is read.'
+    tags: [name:roa-y-garcia-raul, ok:fields-place]

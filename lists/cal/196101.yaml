@@ -1590,8 +1590,14 @@ entries:
     place: nyc
     thread: united-nations
     also: [cuba]
-    c: Peru's representative protests to the Security Council's President against Roa's references to Peru, in his letter of Dec. 31 and at the meeting of the day (the 921st).
-    n: 'U.N. doc. [S/4613](https://documents.un.org/api/symbol/access?s=S/4613&l=en&t=pdf), as printed there, 16 (letter of Jan. 4, 1961; first page read; the rest not read). See [[cal.1961-01-04.cuba]]. Names: Roa. Check: the representative''s name, and the rest of the letter with its enclosure (17, not read).'
+    follows:
+      - cal.1961-01-04.cuba
+    c: Peru's representative protests to the Security Council's President against Roa's references to Peru, in his letter of Dec. 31 and at the meeting of the day (the 921st).{1} The letter is signed by Carlos Mackehenie, Permanent Representative of Peru. Peru admits no outside interference in its internal affairs. The Cuban Government's acts through its Embassy at Lima have led Peru to break relations with Cuba, it says; it encloses Peru's official communiqué. The decision does not touch Peru's bonds with the Cuban people. He asks that protest and enclosure be circulated as a Council document.{2}
+    n: 'U.N. doc. [S/4613](https://documents.un.org/api/symbol/access?s=S/4613&l=en&t=pdf), as printed there, 16–17 (letter of Jan. 4, 1961; signed Carlos Mackehenie, Permanent Representative of Peru; the communiqué enclosed is dated Lima, Dec. 30, 1960). See [[cal.1961-01-04.cuba]], [[cal.1960-12-31.latin-america-peru-2]]. Names: Roa. Check: Mackehenie has no name entry.'
+    src:
+      c: 53e73e3b
+      rows:
+        - 'https://documents.un.org/api/symbol/access?s=S/4613&l=en&t=pdf: 1, 2'
     tags: [name:roa-y-garcia-raul]
     time_zone: America/New_York
   - id: cal.1961-01-05.economy
@@ -14401,3 +14407,10 @@ entries:
     c: The "Voice of Laos" says the new Government derives its authority from Souvanna Phouma's instructions of Jan. 25, that he will soon return to Laos to resume his duties, and that members of the Assembly were present when it was formed.
     n: '[[w.keesings-contemporary-archives]], 17977. The order: after [[cal.1961-01-31.laos]], [[w.keesings-contemporary-archives]], 17977 (the formation, then the radio''s account of it). See [[cal.1961-01-25.laos]]. Names: Souvanna Phouma. Check: the day; Keesing''s gives the broadcast without one.'
     tags: [name:souvanna-phouma]
+  - id: cal.1961-01.cuba
+    when: Jan., early
+    date: 1961-01
+    at: before 1961-01-01
+    thread: cuba
+    c: 'Cuba masses its forces and militia on its coasts against an invasion it expects. Guatemala''s account, two months on: "disproportionately strong forces" against an "imaginary invasion", thousands of militiamen on watch.'
+    n: 'U.N. doc. [A/4710](https://documents.un.org/api/symbol/access?s=A/4710&l=en&t=pdf), 6 (Guatemala''s letter of Mar. 17, 1961). See [[cal.1960-12-31.cuba]]. Check: the days and the numbers; Guatemala''s letter alone is read.'
