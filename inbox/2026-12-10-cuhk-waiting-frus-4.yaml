@@ -1,5 +1,5 @@
 patch: 2026-12-10-cuhk-waiting-frus-4
-by: 'Claude (Sonnet), CUHK history vol. 5 (Qian Xiangli, Lishi de bianju), run waiting-frus-4: the five items left by the audit of waiting-frus-3'
+by: 'Claude (Sonnet), CUHK history vol. 5 (Qian Xiangli, Lishi de bianju), run waiting-frus-4: the five items left by the audit of waiting-frus-3; audited and corrected by Claude (Opus), Dec. 10, 2026 (notes/leftovers/cuhk-waiting-frus-4-audit.md)'
 ops:
 - add:
     entry:
@@ -7,11 +7,25 @@ ops:
       when: Nov. 5
       date: '1962-11-05'
       thread: europe-and-the-alliance-federal-republic
-      c: Hopf, State Secretary of Defense, is put on leave; Walter Strauß, State Secretary of Justice, is dismissed.
-      n: '[[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), n.1 (the editors: the two moves, "am 5. Nov. 1962," settled the Spiegel tension in the coalition for the time). See [[cal.1962-10-31.europe-and-the-alliance-3]]. Names: Hopf, Walter Strauss. Check: who acted, the hour and the place; the day rests on the editors'' note alone.'
+      c: Hopf, State Secretary of Defense, is put on leave.
+      n: '[[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), n.1 (the editors: "am 5. Nov. 1962"). See [[cal.1962-10-31.europe-and-the-alliance-3]]. Names: Hopf. Check: who acted, the hour and the place; the day rests on the editors'' note alone.'
+      gloss:
+        title: Commentary
+        text:
+        - 'The editors of the Cabinet minutes: the tensions in the coalition over the *Spiegel* affair "zunächst beigelegt" by Hopf''s leave and Walter Strauß''s dismissal ([[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), n.1).'
       tags:
       - polity:de
       - name:hopf-volkmar
+- add:
+    entry:
+      id: cal.1962-11-05.europe-and-the-alliance-federal-republic-2
+      when: Nov. 5
+      date: '1962-11-05'
+      thread: europe-and-the-alliance-federal-republic
+      c: Walter Strauß, State Secretary of Justice, is dismissed.
+      n: '[[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), n.1 (the editors: "am 5. Nov. 1962"). See [[cal.1962-11-05.europe-and-the-alliance-federal-republic]]. Names: Walter Strauss. Check: who acted, the hour and the place; the day rests on the editors'' note alone.'
+      tags:
+      - polity:de
       - name:strauss-walter
 - add:
     entry:
@@ -20,8 +34,21 @@ ops:
       date: '1962-11-09'
       place: bonn
       thread: europe-and-the-alliance-federal-republic
-      c: Bonn, the Bundestag, question time. Strauss, Defense Minister, admits a part in the arrest of Conrad Ahlers in Spain, against his earlier statements. SPD and FDP press for his dismissal.
-      n: '[[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), n.1 (the editors, "am 9. Nov. 1962 in der Fragestunde"). To check: Bundestag, Stenographische Berichte, vol. 51, 1949–63, 2013–25 and 2075–90 (question time of Nov. 7–9, cited in the editors'' note). See [[cal.1962-10-26.europe-and-the-alliance]]. Names: Strauss. Check: the hour; the day on which SPD and FDP pressed for his dismissal.'
+      c: Bonn, the Bundestag, question time. Strauss, Defense Minister, admits a part in the arrest of Conrad Ahlers in Spain, against his earlier statements.
+      n: '[[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), n.1 (the editors, "am 9. Nov. 1962 in der Fragestunde"). To check: Bundestag, *Stenographische Berichte*, vol. 51, at 1949–63, 2013–25 and 2075–90 (the question time of Nov. 7–9, cited by [[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), n.1). See [[cal.1962-10-26.europe-and-the-alliance]]. Names: Strauss, Ahlers. Check: the hour.'
+      tags:
+      - polity:de
+      - name:strauss-franz-josef
+      - name:ahlers-conrad
+- add:
+    entry:
+      id: cal.1962-11.europe-and-the-alliance-federal-republic
+      when: Nov., after the 9th
+      date: '1962-11'
+      at: after 1962-11-09
+      thread: europe-and-the-alliance-federal-republic
+      c: SPD and FDP press for the dismissal of Strauss, Defense Minister.
+      n: '[[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), n.1 (the editors: after his admission of Nov. 9). See [[cal.1962-11-09.europe-and-the-alliance-federal-republic]]. Names: Strauss. Check: the day or days, and the form.'
       tags:
       - polity:de
       - name:strauss-franz-josef
@@ -31,10 +58,11 @@ ops:
       when: Nov. 19
       date: '1962-11-19'
       thread: europe-and-the-alliance-federal-republic
-      c: The FDP's five ministers, Lenz, Mischnick, Scheel, Stammberger and Starke, resign, to open the way to a new cabinet that Strauss is not to join.
-      n: '[[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), n.1 (the editors: "am 19. Nov. 1962 zurückgetreten"; their requests reached Adenauer by Nov. 20, TOP A). See [[cal.1962-11-09.europe-and-the-alliance-federal-republic]]. Names: Stammberger, Strauss. Check: the hour, and the place where the letters were handed over.'
+      c: The FDP's five ministers, Lenz, Mischnick, Scheel, Stammberger and Starke, resign, to open the way to a new cabinet that Strauss is not to join. They felt passed over in the action against *Der Spiegel*.
+      n: '[[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), n.1 (the editors: "am 19. Nov. 1962 zurückgetreten"; their requests reached Adenauer by Nov. 20, TOP A). The Bundeszentrale für politische Bildung''s [*Deutschland Chronik*](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131578/19-november-1962/) (the five, the day, and their reason). See [[cal.1962-11.europe-and-the-alliance-federal-republic]]. Names: Scheel, Stammberger, Strauss. Check: the hour, and the place where the letters were handed over.'
       tags:
       - polity:de
+      - name:scheel-walter
       - name:stammberger-wolfgang
       - name:strauss-franz-josef
 - add:
@@ -50,7 +78,7 @@ ops:
       time_zone: Europe/Berlin
       range_basis: record
       c: 'Bonn, the Cabinet, 10 to 10:55 a.m., Haus des Bundeskanzlers. Adenauer tells it that the FDP ministers'' letters of resignation have reached him: a dismissal takes effect only when the President hands over the certificate, the ministers carry on until then, and after it, at his request, until their successors are named. He reports on his talks in Washington, Nov. 14–15: the Americans press hard for higher German defense spending. The Cabinet agrees to meet the Bundesbank''s conditions for raising the swing credit with East Germany by DM 400 million.'
-      n: '[[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), TOP A–C and nn.1–6. See [[cal.1962-11-19.europe-and-the-alliance-federal-republic]]. Names: Adenauer. Check: the Washington talks are entered under Nov. 14–15 where the tree holds them; the order of the three items is the record''s.'
+      n: '[[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), TOP A–C and nn.1–6. See [[cal.1962-11-19.europe-and-the-alliance-federal-republic]]. Names: Adenauer.'
       tags:
       - polity:de
       - polity:ddr
@@ -92,8 +120,12 @@ ops:
       when: Nov. 30
       date: '1962-11-30'
       thread: europe-and-the-alliance-federal-republic
-      c: Strauss, Defense Minister, announces his resignation, under pressure from the opposition, the FDP and public opinion.
-      n: '[[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.1 (the editors: "Am 30. Nov. 1962 ... seine Demission erklärt"). See [[cal.1962-11-19.europe-and-the-alliance-federal-republic]]. Names: Strauss. Check: the hour, the place and the form (a letter, a statement).'
+      c: Strauss, Defense Minister, announces his resignation.
+      n: '[[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.1 (the editors: "Am 30. Nov. 1962 ... seine Demission erklärt"). The Bundeszentrale für politische Bildung''s [*Deutschland Chronik*](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131578/19-november-1962/) (Strauss gives up a ministry, Nov. 30). See [[cal.1962-11-19.europe-and-the-alliance-federal-republic]]. Names: Strauss. Check: the hour, the place and the form (a letter, a statement).'
+      gloss:
+        title: Commentary
+        text:
+        - 'The editors of the Cabinet minutes: Strauss resigned "unter dem Druck der Opposition wie auch der FDP und der Öffentlichkeit" ([[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.1).'
       tags:
       - polity:de
       - name:strauss-franz-josef
@@ -104,7 +136,7 @@ ops:
       date: '1962-12-02'
       thread: europe-and-the-alliance-federal-republic
       c: Adenauer promises to resign as Chancellor in the autumn of 1963, the FDP's price for renewing the coalition.
-      n: 'The Bundeszentrale für politische Bildung''s [*Deutschland Chronik*](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131578/19-november-1962/) ("Adenauer am 2. 12. zugesagt, im Herbst 1963 als Bundeskanzler definitiv zurückzutreten"). [[w.granieri-ambivalent-alliance]], 163 (the price of resuming the coalition with the FDP: his formal promise to retire after the 1963 summer vacation). [[w.mayer-adenauer-and-kennedy]], 84 (the FDP refused to serve in his cabinet unless he gave a date; he told his Liberal partners he would leave office in nine months). See [[cal.1962-12-14.europe-and-the-alliance-federal-republic-2]]. Names: Adenauer. Check: the place, the words and the form of the promise; whether it is the act the editors of the Cabinet minutes date Dec. 7, as the announcement.'
+      n: 'The Bundeszentrale für politische Bildung''s [*Deutschland Chronik*](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131578/19-november-1962/) ("Adenauer am 2. 12. zugesagt, im Herbst 1963 als Bundeskanzler definitiv zurückzutreten"). [[w.granieri-ambivalent-alliance]], 163 (the price of resuming the coalition with the FDP: his formal promise to retire after the 1963 summer vacation). [[w.mayer-adenauer-and-kennedy]], 84 (the FDP refused to serve in his cabinet unless he gave a date; he told his Liberal partners he would leave office in nine months). See [[cal.1962-11-19.europe-and-the-alliance-federal-republic]]. Names: Adenauer. Check: the place, the words and the form of the promise; whether it is the act the editors of the Cabinet minutes date Dec. 7, as the announcement.'
       tags:
       - polity:de
       - name:adenauer-konrad
@@ -115,17 +147,17 @@ ops:
       date: '1962-12-11'
       thread: europe-and-the-alliance-federal-republic
       c: CDU/CSU and FDP agree to form a coalition government again.
-      n: 'The Bundeszentrale für politische Bildung''s [*Deutschland Chronik*](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131578/19-november-1962/) ("einigen sich CDU /CSU und FDP am 11. 12."). See [[cal.1962-12-02.europe-and-the-alliance-federal-republic]]. Check: the day and the form of the agreement; the editors of [[w.kabinettsprotokolle-1963]] write of "die Koalitionsvereinbarung vom November 1962" (62nd session, Jan. 30, 1963, n.11), and the editors of the CDU Bundesvorstand''s protocols write that the re-forming with the FDP was complete on Dec. 13 (the introduction to the Bundesvorstand''s protocols, 1961–65, XXIII).'
+      n: 'The Bundeszentrale für politische Bildung''s [*Deutschland Chronik*](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131578/19-november-1962/) ("einigen sich CDU /CSU und FDP am 11. 12."). [[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.1 (the editors: the talks end, after Adenauer''s announcement of Dec. 7, in the coalition''s continuation; no day). See [[cal.1962-12-14.europe-and-the-alliance-federal-republic-2]]. Check: the day and the form of the agreement, and whether it is the "Koalitionspapier mit der FDP" the *Deutschland Chronik* names under Oct. 15, 1963, with no day; Dollinger, in a letter to Adenauer of Jan. 11, 1963, recalls "die Koalitionsvereinbarung vom November 1962," as the editors of [[w.kabinettsprotokolle-1963]] give it (62nd session, Jan. 30, 1963, n.11).'
       tags:
       - polity:de
 - add:
     entry:
       id: cal.1962-12-12.europe-and-the-alliance-federal-republic-2
-      when: By Dec. 12
+      when: Dec. 12
       date: '1962-12-12'
       thread: europe-and-the-alliance-federal-republic
-      c: The list of the new ministers is printed on the front pages of the *Frankfurter Allgemeine Zeitung* and *Die Welt*, before the Chancellor has announced it.
-      n: '[[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), TOP A and n.2 (the editors cite both papers of Dec. 12, 1962, p. 1; Adenauer''s complaint of an indiscretion that "vorzeitig" gave out the list). See [[cal.1962-12-14.europe-and-the-alliance-federal-republic-3]]. To check: the two papers of Dec. 12, 1962. Check: the day, which may be the day before; the author of the leak is not found.'
+      c: The list of the new ministers is printed on the front pages of the *Frankfurter Allgemeine Zeitung* and *Die Welt*, ahead of its announcement, through an indiscretion not to be traced in detail.
+      n: '[[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), TOP A and n.2 (the editors cite both papers of Dec. 12, 1962, p. 1; Adenauer''s complaint of an indiscretion that "vorzeitig" gave out the list). To check: the two papers of Dec. 12, 1962. See [[cal.1962-12-11.europe-and-the-alliance-federal-republic]]. Check: that the two papers print the list; the editors cite them without saying so.'
       tags:
       - polity:de
 - add:
@@ -154,8 +186,8 @@ ops:
       when: Mar. 7
       date: '1963-03-07'
       thread: europe-and-the-alliance-federal-republic
-      c: Jahn, an SPD deputy, admits that he took the minutes of the Defense Committee's session of May 10, 1962 from its deputy chairman Merten (SPD) and let the Spiegel editor Schmelz see them.
-      n: '[[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), TOP C and n.7 (the editors, with their sources: the SPD caucus''s minutes of Mar. 8, 1963, in *SPD-Fraktion 1961–1963*, 266–69). See [[cal.1962-10-26.europe-and-the-alliance]]. Check: the place and the form of the admission.'
+      c: Gerhard Jahn, an SPD deputy, admits that he received from Hans Merten (SPD), the Defense Committee's deputy chairman, the minutes of its session of May 10, 1962 and let Hans Schmelz, a *Spiegel* editor, see them.
+      n: '[[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), TOP C and n.7. To check: the SPD caucus''s minutes of Mar. 8, 1963, *SPD-Fraktion 1961–1963*, 266–69 (cited by [[w.kabinettsprotokolle-1963]], 95th session, n.7). See [[cal.1962-10-26.europe-and-the-alliance]]. Check: the place and the form of the admission.'
       tags:
       - polity:de
 - add:
@@ -213,19 +245,21 @@ ops:
       id: cal.1963-09-17.europe-and-the-alliance-federal-republic
       when: Sept. 17
       date: '1963-09-17'
+      place: augsburg
       thread: europe-and-the-alliance-federal-republic
-      c: 'Augsburg, the Amtsgericht. The trial of two men for attempted abortion is adjourned without a date after their counsel complain that the case rests on a breach of telecommunications secrecy: a postal employee, on a hand-connected call to Berlin, listened in and reported that a crime was being arranged.'
+      c: 'Augsburg, the Amtsgericht. The trial of two men for attempted abortion is adjourned without a date after their counsel complain that the case rests on a breach of telecommunications secrecy: a postal assistant, cutting into a hand-connected call to Berlin as the rules allowed to test the line, heard a crime arranged and reported it.'
       n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.8 and TOP 2 (the Post Minister tells the Cabinet of the case; the editors cite *Die Welt* and the *Frankfurter Rundschau* of Sept. 18, 1963). To check: the two papers of Sept. 18, 1963. Check: the hour.'
       tags:
       - polity:de
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-09-27.europe-and-the-alliance-federal-republic
       when: Sept. 27
       date: '1963-09-27'
       thread: europe-and-the-alliance-federal-republic
-      c: Adenauer writes his Cabinet on the Federal Intelligence Service (BND) and the Office for the Protection of the Constitution. He proposes to change the Cabinet's decision of July 11, 1955 founding the BND, for stronger political control, and a cabinet committee on intelligence and security with the Treasury Minister in the chair.
-      n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), TOP 2 and n.5 (the letter itself is not found; the editors give its proposals). See [[cal.1963-10-02.europe-and-the-alliance-federal-republic]]. Names: Adenauer. Check: the letter''s text.'
+      c: Adenauer writes his Cabinet on the Federal Intelligence Service (BND) and the Office for the Protection of the Constitution. He proposes to change the Cabinet's decision of July 11, 1955 founding the BND, for stronger political control, and a cabinet committee on intelligence and security, the minister the editors abbreviate "BMS" in the chair.
+      n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), TOP 2 and n.5 (the letter itself is not found; the editors give its proposals). Names: Adenauer. Check: the letter''s text; which minister "BMS" is, the edition writing "BMSchatz" for the Treasury ([[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.21).'
       tags:
       - polity:de
       - name:adenauer-konrad
@@ -242,7 +276,7 @@ ops:
       time_zone: Europe/Berlin
       range_basis: record
       c: 'Bonn, the Cabinet, 10 a.m. to 1:45 p.m., Haus des Bundeskanzlers. Adenauer: the Bundestag President''s schedule for the change of government cannot be kept, and more time will be needed; the Chancellor who leaves office carries on at the President''s request until a successor is named, and the ministers likewise at the Chancellor''s request. Under Article 65 the Chancellor sets policy and answers for it, so he needs some right to step into the ministers'' business. On the Verfassungsschutz charges the Interior Minister finds no breach of law; the Cabinet adopts Adenauer''s proposals of Sept. 27, with the Economic Cooperation Minister''s change that the Chancellor chairs the new committee.'
-      n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), TOP A, TOP 2, nn.1–3, 5–12. See [[cal.1963-09-27.europe-and-the-alliance-federal-republic]]. Names: Adenauer. Check: the editors write Article 63 (3) elsewhere; Adenauer here cites Article 69 (3).'
+      n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), TOP A, TOP 2, nn.1–3, 5–12. See [[cal.1963-09-27.europe-and-the-alliance-federal-republic]]. Names: Adenauer.'
       tags:
       - polity:de
       - name:adenauer-konrad
@@ -253,9 +287,10 @@ ops:
       date: '1963-10-02'
       thread: europe-and-the-alliance-federal-republic
       c: '*Der Spiegel*, no. 40: Augstein confirms that his brother, the lawyer Josef Augstein, told him in June 1963 of the alleged breaches of telecommunications and postal secrecy by German offices, and that he held back publication for the sake of the informant, Werner Pätsch, a client and an employee of the Verfassungsschutz office.'
-      n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.6 (the editors'' paraphrase of *Der Spiegel*, no. 40, Oct. 2, 1963, 24). To check: *Der Spiegel*, no. 40 (Oct. 2, 1963), 24. Check: the day the issue was out.'
+      n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.6 (the editors'' paraphrase of *Der Spiegel*, no. 40, Oct. 2, 1963, 24). To check: *Der Spiegel*, no. 40 (Oct. 2, 1963), 24. Names: Augstein. Check: the day the issue was out.'
       tags:
       - polity:de
+      - name:augstein-rudolf
 - add:
     entry:
       id: cal.1963-10-15.europe-and-the-alliance-federal-republic-3
@@ -270,8 +305,26 @@ ops:
       time_band: afternoon
       time_zone: Europe/Berlin
       range_basis: record
-      c: Lübke hands Adenauer and the federal ministers their certificates of dismissal. In a separate letter he asks Adenauer to carry on the business until a successor is appointed.
-      n: '[[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), n.2 (the editors: "Am Nachmittag"). [Bundestag, Plenarprotokoll 4/86](https://dserver.bundestag.de/btp/04/04086.pdf) (Oct. 15, 1963), 4161 A (Lübke''s letter, read at the sitting: he will hand Adenauer a certificate "heute nachmittag"). The order: after [[cal.1963-10-15.europe-and-the-alliance-federal-republic]], the afternoon of the editors'' note, the sitting having closed at 12:57 p.m. See [[cal.1963-10-15.europe-and-the-alliance-federal-republic-2]]. Names: Lübke, Adenauer. Check: the hour and the place; the editors write Article 63 (3) of the Basic Law for the request to carry on, where Adenauer cited Article 69 (3) on Oct. 2.'
+      c: Lübke hands Adenauer and the federal ministers their certificates of dismissal.
+      n: '[[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), n.2 (the editors: "Am Nachmittag"). [Bundestag, Plenarprotokoll 4/86](https://dserver.bundestag.de/btp/04/04086.pdf) (Oct. 15, 1963), 4161 A (Lübke''s letter, read at the sitting: he will hand Adenauer "heute nachmittag" a certificate that his office ends with Oct. 15). The order: after [[cal.1963-10-15.europe-and-the-alliance-federal-republic]], the afternoon of the editors'' note, the sitting having closed at 12:57 p.m. See [[cal.1963-10-15.europe-and-the-alliance-federal-republic-2]]. Names: Lübke, Adenauer. Check: the hour and the place.'
+      tags:
+      - polity:de
+      - name:lubke-heinrich
+      - name:adenauer-konrad
+- add:
+    entry:
+      id: cal.1963-10-15.europe-and-the-alliance-federal-republic-4
+      when: Oct. 15
+      date: '1963-10-15'
+      thread: europe-and-the-alliance-federal-republic
+      time_range:
+      - 1963-10-15T11:00Z
+      - 1963-10-15T17:00Z
+      time_band: afternoon
+      time_zone: Europe/Berlin
+      range_basis: record
+      c: Lübke, in a letter, asks Adenauer to carry on the business until a successor is appointed.
+      n: '[[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), n.2 (the editors: "Am Nachmittag," "in einem gesonderten Schreiben"). See [[cal.1963-10-15.europe-and-the-alliance-federal-republic-3]]. Names: Lübke, Adenauer. Check: the editors write Article 63 (3) of the Basic Law for the request; Adenauer cited Article 69 (3) for the same duty at the Cabinet of Oct. 2 ([[cal.1963-10-02.europe-and-the-alliance-federal-republic]]), and the editors of 1962 point to Articles 64 (1) and 69 (3) ([[w.kabinettsprotokolle-1962]], 54th session, n.2). Check: the hour and the place.'
       tags:
       - polity:de
       - name:lubke-heinrich
@@ -283,11 +336,12 @@ ops:
       date: '1963-10-17'
       thread: europe-and-the-alliance-federal-republic
       c: 'Lübke appoints Erhard''s ministers, twenty, on Erhard''s proposal. New in the Cabinet: Mende, All-German Affairs, Vice-Chancellor by the editors'' account; Schmücker, Economics; Krüger, Expellees. Barzel and Mischnick leave.'
-      n: '[Bundestag, Plenarprotokoll 4/89](https://dserver.bundestag.de/btp/04/04089.pdf) (Oct. 17, 1963), 4185 A (Lübke''s letter to the Bundestag''s president, read at the sitting: "habe ich auf Vorschlag des Herrn Bundeskanzlers zu Bundesministern ernannt"). [[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), n.2 (the editors: who comes in and who leaves). See [[cal.1963-10-16.europe-and-the-alliance-federal-republic-4]]. Names: Lübke, Erhard, Barzel. Check: the day of the appointments, which the letter does not give; the hour and the place.'
+      n: '[Bundestag, Plenarprotokoll 4/89](https://dserver.bundestag.de/btp/04/04089.pdf) (Oct. 17, 1963), 4185 A (Lübke''s letter to the Bundestag''s president, read at the sitting: "habe ich auf Vorschlag des Herrn Bundeskanzlers zu Bundesministern ernannt"). [[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), n.2 (the editors: who comes in and who leaves). See [[cal.1963-10-16.europe-and-the-alliance-federal-republic-4]]. Names: Lübke, Erhard, Mende, Barzel. Check: the day of the appointments, which the letter does not give; the hour and the place.'
       tags:
       - polity:de
       - name:lubke-heinrich
       - name:erhard-ludwig
+      - name:mende-erich
       - name:barzel-rainer
 - add:
     entry:
@@ -303,20 +357,20 @@ ops:
       - 1963-10-17T14:10Z
       time_zone: Europe/Berlin
       range_basis: record
-      c: Bonn, the Bundestag, 89th sitting, 3:01 to 3:10 p.m. The President reads Lübke's letter naming the ministers. The twenty take the oath one by one. The next sitting is set for Oct. 18, 10 a.m., for the government's declaration.
-      n: '[Bundestag, Plenarprotokoll 4/89](https://dserver.bundestag.de/btp/04/04089.pdf) (Oct. 17, 1963), 4185 A–4187 A (the sitting from 3:01 p.m.; the letter, 4185 A; the oath, 4185 D–4187; the sitting closes at 3:10 p.m.). [[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), n.2 (the editors: "am 17. Okt. 1963 vereidigt"). See [[cal.1963-10-17.europe-and-the-alliance-federal-republic]]. Names: Lübke, Erhard.'
+      c: Bonn, the Bundestag, 89th sitting, 3:01 to 3:10 p.m. Gerstenmaier, its President, reads Lübke's letter naming the ministers. The twenty take the oath one by one. The next sitting is set for Oct. 18, 10 a.m., for the government's declaration.
+      n: '[Bundestag, Plenarprotokoll 4/89](https://dserver.bundestag.de/btp/04/04089.pdf) (Oct. 17, 1963), 4185 A–4187 A (the sitting from 3:01 p.m.; the letter, 4185 A; the oath, 4185 D–4187; the sitting closes at 3:10 p.m.). [[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), n.2 (the editors: "am 17. Okt. 1963 vereidigt"). See [[cal.1963-10-17.europe-and-the-alliance-federal-republic]]. Names: Gerstenmaier, Lübke.'
       tags:
       - polity:de
+      - name:gerstenmaier-eugen-k-a
       - name:lubke-heinrich
-      - name:erhard-ludwig
 - add:
     entry:
       id: cal.1963-10-17.europe-and-the-alliance-federal-republic-3
       when: Oct. 17
       date: '1963-10-17'
       thread: europe-and-the-alliance-federal-republic
-      c: The Bundestag's committee on elections, immunity and procedure rejects the CDU/CSU's motion to lift Jahn's immunity. Its SPD members and the FDP's Dürr ask first for the Federal Prosecutor's secret interrogation files from the inquiry against Schmelz.
-      n: '[[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), TOP C and n.7 (the editors: rejected Oct. 17, 1963; the committee''s minutes of that day, PA-DBT 3101; the Chancellor reports it to the Cabinet). See [[cal.1963-05-10.europe-and-the-alliance-federal-republic]]. Check: the hour; the Cabinet''s report, at 4 p.m. the same day, makes the committee''s sitting earlier.'
+      c: The Bundestag's committee on elections, immunity and procedure rejects the CDU/CSU's motion to lift Jahn's immunity. Its SPD members and the FDP's Dürr vote no, holding that the Federal Prosecutor's secret interrogation files from the inquiry against Schmelz must first be produced.
+      n: '[[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), TOP C and n.7 (the editors: rejected Oct. 17, 1963; the committee''s minutes of that day, PA-DBT 3101; the Chancellor reports it to the Cabinet). To check: the committee''s minutes of Oct. 17, 1963, PA-DBT 3101 (cited by [[w.kabinettsprotokolle-1963]], 95th session, n.7). See [[cal.1963-05-10.europe-and-the-alliance-federal-republic]]. Check: the hour, before the Cabinet of 4 p.m. that reports it.'
       tags:
       - polity:de
 - add:
@@ -334,13 +388,16 @@ ops:
       - 1963-10-17T16:08Z
       time_zone: Europe/Berlin
       range_basis: record
-      c: 'Bonn, Erhard''s first Cabinet, 4 to 5:08 p.m., Haus des Bundeskanzlers. Erhard welcomes the new members, asks for work in mutual trust and loyalty, and says the coalition''s tensions so far have wasted strength. The Cabinet goes through his draft of the government''s declaration: some subjects must be left out, and it agrees that leaving them out does not mean the government drops them. It agrees that Westrick, Economics State Secretary, goes to the Chancellor''s Office, and to a farewell gift for Adenauer. The Interior Minister will have the charges against the Verfassungsschutz examined.'
-      n: '[[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), TOP A–D, 1 and 2, nn.1–10. See [[cal.1963-10-17.europe-and-the-alliance-federal-republic-2]]. Names: Erhard, Adenauer, Westrick.'
+      c: 'Bonn, Erhard''s first Cabinet, 4 to 5:08 p.m., Haus des Bundeskanzlers. Erhard welcomes the new members, asks for work in mutual trust and loyalty, and says the coalition''s tensions so far have wasted strength. The Cabinet goes through his draft of the government''s declaration: some subjects must be left out, and it agrees that leaving them out does not mean the government drops them. It agrees that Westrick, Economics State Secretary, goes to the Chancellor''s Office, and to a farewell gift for Adenauer. Erhard reports the immunity committee''s refusal on Jahn; Mende will press his caucus to lift the immunity, Schröder wants the committee to think again. The Interior Minister means to have Max Silberstein, a retired court president, examine the charges against the Verfassungsschutz. Krone to be Erhard''s standing deputy in the chair of the Defense Council.'
+      n: '[[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), TOP A–E, 1 and 2, nn.1–11. See [[cal.1963-10-17.europe-and-the-alliance-federal-republic-2]]. Names: Erhard, Adenauer, Westrick, Mende, Schröder, Krone.'
       tags:
       - polity:de
       - name:erhard-ludwig
       - name:adenauer-konrad
       - name:westrick-ludger
+      - name:mende-erich
+      - name:schroder-gerhard
+      - name:krone-heinrich
 - add:
     entry:
       id: cal.1963-10-18.europe-and-the-alliance-federal-republic
@@ -368,7 +425,7 @@ ops:
       when: Nov. 5
       date: '1963-11-05'
       thread: europe-and-the-alliance-federal-republic
-      c: Erhard writes retired judge Silberstein, a former president of the Karlsruhe Oberlandesgericht, to examine how the Verfassungsschutz office gathers and uses intelligence, how it works with other services, and to propose improvements.
+      c: Erhard writes retired judge Max Silberstein, a former president of the Karlsruhe Oberlandesgericht, to examine how the Verfassungsschutz office gathers and uses intelligence, how it works with other services, and to propose improvements.
       n: '[[w.kabinettsprotokolle-1963]], 95th session ([Oct. 17, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/f3c7dbbb-085f-489b-8f4e-12a2304e3474)), n.10 (the editors: "Schreiben vom 5. Nov. 1963"). See [[cal.1963-10-17.europe-and-the-alliance-federal-republic-4]]. Names: Erhard.'
       tags:
       - polity:de
@@ -380,7 +437,7 @@ ops:
       date: '1963-12-21'
       thread: europe-and-the-alliance-federal-republic
       c: The Federal Prosecutor at the Federal Court of Justice moves for a judicial preliminary investigation of Pätsch and others for continued betrayal of state secrets.
-      n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.6 (the editors cite the motion, B 106/201335). See [[cal.1963-10-02.europe-and-the-alliance-federal-republic-2]]. Check: the day and the content of the motion, which the editors cite and do not describe.'
+      n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.6 (the editors: "Antrag des Generalbundesanwalts ... vom 21. Dez. 1963"). To check: the motion, Bundesarchiv B 106/201335 (cited by [[w.kabinettsprotokolle-1963]], 93rd session, n.6). See [[cal.1963-10-02.europe-and-the-alliance-federal-republic-2]].'
       tags:
       - polity:de
 - add:
@@ -462,11 +519,12 @@ ops:
       date: '1963-09-06'
       place: peking
       thread: china-polemic
-      c: '*Renmin ribao* 人民日报 prints in full a resolution of the Brussels Federal Committee of the Belgian Communist Party, a reply to the open letter in *Pravda* attacking the Belgian Marxist-Leninists, who follow Grippa.'
-      n: '[[w.peking-review]], no. 36 (Sept. 6, 1963), 3 ("The Week"), 28–40 (the resolution in translation). To check: *Renmin ribao*. Check: the days of the resolution and of the printing; the translation''s pages end where the next article begins, p. 41.'
+      c: '*Renmin ribao* 人民日报 prints in full a resolution of the Brussels Federal Committee of the Belgian Communist Party, a reply to the open letter in *Pravda* that attacks the Belgian Marxist-Leninists and names the Grippa group, expelled at the party''s last congress.'
+      n: '[[w.peking-review]], no. 36 (Sept. 6, 1963), 3 ("The Week"), 28 (the resolution in translation, its head and opening). To check: *Renmin ribao* (the original); [[w.peking-review]], no. 36, 29–40 (the rest of the translation). Names: Grippa. Check: the days of the resolution and of the printing.'
       tags:
       - polity:prc
       - polity:be
+      - name:grippa
 - edit:
     id: cal.1962-12-14.europe-and-the-alliance-federal-republic-2
     base: c9987420
@@ -474,17 +532,54 @@ ops:
     set:
       when: Dec. 7
       date: '1962-12-07'
-      n: '[[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.1 (the editors: "Adenauers Ankündigung vom 7. Dez. 1962, im Herbst 1963 als Bundeskanzler zurückzutreten"). The editors date it Dec. 7. Peter Borowsky, "Das Ende der ''Ära Adenauer''," in *Zeiten des Wandels*, [*Informationen zur politischen Bildung*](https://www.bpb.de/izpb/10093/das-ende-der-aera-adenauer?p=all) (Apr. 5, 2002) ("kündigte seinen Rücktritt für den Herbst 1963 an," in one sentence with the cabinet formed on Dec. 14). See [[cal.1962-12-02.europe-and-the-alliance-federal-republic]]; [[cal.1962-12-14.europe-and-the-alliance-federal-republic-3]]. Names: Adenauer. Check: the place and the words of the announcement, and to whom it was made; the Bundestag''s sitting of Dec. 14 holds no such word; the Bundeszentrale für politische Bildung''s [*Deutschland Chronik*, Oct. 15, 1963](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131587/15-oktober-1963/) has the resignation "wie im Koalitionspapier mit der FDP vereinbart," with no day for the paper.'
+      n: '[[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.1 (the editors: "Adenauers Ankündigung vom 7. Dez. 1962, im Herbst 1963 als Bundeskanzler zurückzutreten"). The editors date it Dec. 7. Peter Borowsky, "Das Ende der ''Ära Adenauer''," in *Zeiten des Wandels*, [*Informationen zur politischen Bildung*](https://www.bpb.de/izpb/10093/das-ende-der-aera-adenauer?p=all) (Apr. 5, 2002) ("kündigte seinen Rücktritt für den Herbst 1963 an," in one sentence with the cabinet formed on Dec. 14). See [[cal.1962-12-02.europe-and-the-alliance-federal-republic]]. Names: Adenauer. Check: whether this is the promise the *Deutschland Chronik* dates Dec. 2. Check: the place and the words of the announcement, and to whom it was made; the Bundestag''s sitting of Dec. 14 holds no such word; the Bundeszentrale für politische Bildung''s [*Deutschland Chronik*, Oct. 15, 1963](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131587/15-oktober-1963/) has the resignation "wie im Koalitionspapier mit der FDP vereinbart," with no day for the paper.'
     settles:
     - 'Check: the day, the place and the words of the announcement, and to whom it was made; Borowsky joins it to the cabinet of Dec. 14, the Bundestag''s sitting of that day holds no such word, and the Bundeszentrale für politische Bildung''s [*Deutschland Chronik*, Oct. 15, 1963](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131587/15-oktober-1963/) has the resignation "wie im Koalitionspapier mit der FDP vereinbart," with no day for the paper.'
 - cite:
     id: cal.1962-12-14.europe-and-the-alliance-federal-republic-3
-    item: '[[w.kabinettsprotokolle-1962]], n.21 ([57th session, Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8): the new members of the fifth Adenauer cabinet sworn Dec. 14: Bucher, Dahlgrün, Barzel, Niederalt, Heck, Dollinger; Lenz to the new Ministry of Scientific Research; Stammberger, Starke, Lemmer, von Merkatz, Balke and Wuermeling out; the departing ministers'' letters of resignation, TOP E)'
+    item: '[[w.kabinettsprotokolle-1962]], 57th session, n.21 (the new ministers; the day of their oath)'
 - add-words:
     id: cal.1962-12-14.europe-and-the-alliance-federal-republic-3
     after: end
-    words: Strauss keeps the Defense Ministry's business until von Hassel's appointment, Jan. 9, 1963.
-    item: '[[w.kabinettsprotokolle-1962]], n.21 ([57th session, Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8))'
+    words: Lenz moves to the new Ministry of Scientific Research. Out of the cabinet, Stammberger, Starke, Lemmer, von Merkatz, Balke and Wuermeling; Strauss keeps the Defense Ministry's business until von Hassel's appointment, Jan. 9, 1963.
+    item: '[[w.kabinettsprotokolle-1962]], 57th session, n.21'
+- names:
+    id: cal.1962-12-14.europe-and-the-alliance-federal-republic-3
+    add:
+    - Heck
+    - Stammberger
+    - Lemmer
+    - von Merkatz
+    tags:
+    - name:heck-bruno
+    - name:stammberger-wolfgang
+    - name:lemmer-ernst
+    - name:merkatz-hans-joachim-von
+- to-check:
+    id: cal.1962-12-14.europe-and-the-alliance-federal-republic-3
+    add:
+    - '*Bulletin des Presse- und Informationsamtes der Bundesregierung*, no. 231 (Dec. 14, 1962), 1961–62, and no. 232 (Dec. 15, 1962), 1969–70 (cited by [[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.21)'
 - check:
     id: cal.1962-12-14.europe-and-the-alliance-federal-republic-3
-    text: 'Check: the editors of [[w.kabinettsprotokolle-1962]] write that the re-forming took place on Dec. 14 (56th session, Dec. 5, 1962, n.22), the new members being sworn that day (57th session, n.21); the editors of the CDU Bundesvorstand''s protocols, 1961–65 (introduction, XXIII), write that it was complete on Dec. 13.'
+    text: 'Check: the editors of [[w.kabinettsprotokolle-1962]] write that the re-forming was done on Dec. 14 (56th session, Dec. 5, 1962, n.22), the new members sworn that day (57th session, n.21); the editors of the CDU Bundesvorstand''s protocols, 1961–65, write that it was complete on Dec. 13 ([introduction](https://www.kas.de/documents/252038/253252/Bundesvorstandsprotokolle_1961-1965_Einleitung.pdf/84528b67-59c4-86ee-d523-dd8e161d04a9), XXIII).'
+- cite:
+    id: cal.1963-08-29.china-leadership
+    item: '[[w.peking-review]], no. 36, 3 (the reception of Aug. 29, and the statement made at it)'
+- cite:
+    id: cal.1963-08-29.china-leadership-2
+    item: '[[w.peking-review]], no. 36, 3 ("The Week": the statement of Aug. 29)'
+- cite:
+    id: cal.1963-09-01.china
+    item: '[[w.peking-review]], no. 36, 3 ("The Week")'
+- cite:
+    id: cal.1963-08-29.china
+    item: '[[w.peking-review]], no. 36, 3 ("The Week": the signing; no place or day)'
+- cite:
+    id: cal.1963-08-26.china
+    item: '[[w.peking-review]], no. 36, 3 ("The Week": the crossing in the eastern sector, Aug. 26)'
+- cite:
+    id: cal.1963-08-29.china-2
+    item: '[[w.peking-review]], no. 36, 3 ("The Week": the intrusion into Wuje, Aug. 29; the detention of Chinese nationals it gives to a note of Aug. 26)'
+- cite:
+    id: cal.1963-08-28.china-leadership
+    item: '[[w.peking-review]], no. 36, 3 ("The Week": the welcome to Aidit''s delegation; no day)'
