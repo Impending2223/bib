@@ -1253,3 +1253,49 @@ R0: the brief's list was not read as narrowing anything; every dated event of th
 ## Audit of waiting-frus-2 (Opus, Dec. 10, 2026)
 
 Note `notes/leftovers/cuhk-waiting-frus-2-audit.md`; the patch corrected in place, `patch-check` 0 errors, 29 warnings, all distinct acts to `keep`. The Baotou entry of Sept. 10 is struck as a duplicate: the meeting's line of Sept. 11 and the call at the CIA already hold the discussion, and the record's date stands as a Check on the call. The entry dated 1960 is now `cal.1960.china-nuclear` (ledger moved). Forecasts and asides said at the sitting of July 26 are cut from the "By July 26" lines; Kohler's answer is a Check. The Republic of China's signing loses its "Made public" and its line now records the signing alone. *Documents on Disarmament, 1963* has a card (`w.documents-on-disarmament-1963`); the FRUS Supplement has none. Nine items wait for a Sonnet reader (the note's last list).
+
+## Run waiting-frus-3 (Sonnet reader, Dec. 10, 2026): the ten items left by the audit of waiting-frus-2
+
+Patch `inbox/2026-12-10-cuhk-waiting-frus-3.yaml`; `patch-check` 0 errors, 16 warnings (same-day "one event?" and "possible duplicate" notices on entries that are distinct, for the merger to `keep`). Brief: `notes/briefs/cuhk-history.md`; the list is in `notes/leftovers/cuhk-waiting-frus-2-audit.md`, "Waiting for a Sonnet reader". Searched by day, month, thread and name in the tree (`./bib find`) before each entry; the ledger holds 12 claims under this patch.
+
+**Read.** FRUS 1961–63, XXII, doc. 186 (387–92), XV, doc. 201 (539–44) and VII, doc. 354 (856–63) again at history.state.gov (online text; no copy, no offset; the online text of doc. 186 has no marker for p. 391). The Bundestag's Plenarprotokolle 4/53 (Dec. 14, 1962), 4/86 (Oct. 15, 1963), 4/87 and 4/88 (Oct. 16, 1963), at dserver.bundestag.de. 480 U.N.T.S. 43 (I-6964), the list of signatures on the copy deposited with the United States, p. 74. HC Deb., Nov. 18, 1963, vol. 684, cc. 31–32W. The transcript of the news conference of Aug. 1, 1963 at the American Presidency Project.
+
+**Item 1, Adenauer.** He left office at the close of Oct. 15, 1963: he resigned by letter of Oct. 10 to Lübke, who accepted; the Bundestag's 86th sitting, Oct. 15, from 12:01 p.m., took leave of him (4161, 4165 B). Erhard was elected on Oct. 16 (87th sitting, 10:01 to 11:17 a.m.: 279 yes, 180 no, 24 abstentions, one invalid, of 484; the Berlin members 6, 12, 2) and took the oath at the 88th sitting from 3:02 p.m. (4171–72, 4175). The announcement: Borowsky (bpb, 2002, no card, no page numbers online) has Adenauer, on forming his cabinet on Dec. 14, 1962, announce that he would resign in the autumn of 1963; the Bundestag's record of Dec. 14 holds no such word, so the day is "By Dec. 14" with a Check. The CDU/CSU caucus named Erhard its candidate on Apr. 23, 1963 (bpb *Deutschland Chronik*, no card). Entries: `cal.1962-12-14.europe-and-the-alliance-federal-republic` (the oath of six ministers and Adenauer's statement of that day, which the tree lacked), `-2` (the announcement), `cal.1963-04-23.europe-and-the-alliance-federal-republic`, `cal.1963-10-10.europe-and-the-alliance-federal-republic`, `cal.1963-10-15.…`, `cal.1963-10-16.…` and `-2`. The Check of `cal.1963-07-26.europe-and-the-alliance-federal-republic-4` is answered by an `edit` (note only, `settles`).
+
+**Item 2, the Republic of China's signing.** Tingfu F. Tsiang signed on Aug. 23, 1963, on the original deposited with the United States (480 U.N.T.S. 43, 74), so at Washington; Hansard (Nov. 18, 1963) says the Chinese Nationalist authorities signed "in Washington" and gives no day. The UN disarmament treaty database, as Wikipedia's list of parties reports it (the database itself did not load), gives Moscow: kept as a Check. Hungdah Chiu, *China Quarterly* no. 21 (1965), 96–107, n.53, gives Aug. 23 from *Free China Weekly*, Aug. 27, 1963 (read; no card). New entry `cal.1963-08-23.testing`, with a new register row `tingfu-f-tsiang` in `sources/people.yaml`. `cal.1963-09-11.testing-2` (Kennedy's thanks) now repeats it: its note points to the new entry (an `edit`, `settles`); the merger should combine or strike it.
+
+**Item 3, the news conference of Aug. 1, 1963.** Kennedy did not say that China could be a much greater menace "by 1970." In question 11 he says that if weak neighbors, 700 million people, a Stalinist government and nuclear weapons still exist "in the 1970's," it is "potentially a more dangerous situation than any we faced since the end of the Second War"; he adds that a decade may pass before a full nuclear China, and that the limited test ban is one reason to act. The words of doc. 186 ¶2d are Chiang Ching-kuo's reading, for his father. A Check on `cal.1963-08-01.civil-rights-the-executive` says so. I did not add the words to its line: `add-words` takes a card with a pinpoint, and the Papers have none. The page, 617, is the entry's; the transcript was read at the American Presidency Project, not in the Papers' page image.
+
+**Item 4, doc. 186 ¶17.** The words naming with whom the raid on Baotou was discussed "yesterday" are not declassified (less than one line). The record does not say. A Check on `cal.1963-09.china-nuclear-diplomacy-2` records it.
+
+**Items 5 and 6, doc. 186 ¶15 and ¶10.** `cal.1963-09-11.china-4` (the four C-123s the Nationalists hold and do not use, 390–91) and `cal.1963-09-11.china-5` (their intelligence rests on travellers and clandestine letters; a line and a half on their agents withheld, 389), each "By Sept. 11", as Chiang Ching-kuo's word to Kennedy.
+
+**Items 7 and 8, doc. 201.** `cal.1963-07-26.berlin-and-vienna-9` (meat 63 kg against 60, and butter, 542) and `cal.1963-07-26.europe-and-the-alliance-federal-republic-6` (West Germany's unpaid reparations, 544), each "By July 26", as Khrushchev's word. The record gives no period for the figures or sum for the reparations; Checks say so.
+
+**Item 9, doc. 201, 544.** Harriman's "exiled to Far East for two years" is a Check on `cal.1961-11-26.transition-and-staff` (the entry that sends him to the Far East). The entry of Apr. 8, 1963 (`cal.1963-04-08.europe-and-the-alliance`) was left as it is.
+
+**Item 10, doc. 354, 859.** "UK and France had also exploded nuclear bombs": a Check on `cal.1960-02-13.testing` (France's first test, in the span); the record names no test and no day. The British tests are before the span (passed over below).
+
+**Disagreements.** The place of the Republic of China's signing (above). Chiu's n.53 and the U.N.T.S. agree on the day.
+
+## Passed over (R44; waiting-frus-3)
+
+| page | date | event | why |
+|---|---|---|---|
+| doc. 354, 859 | 1952–57 | British nuclear tests | before R1's span (Jan. 6, 1960); the record names no test |
+| doc. 354, 859 | 1960–61 | the later French tests | the record names no test; the tree's entry of Feb. 13, 1960 takes the Check, the later tests are for a reader of a work that dates them |
+| doc. 201, 544 | 1945 | the reparations agreed at Potsdam | before R1's span |
+
+No page of the three records left unread.
+
+## Leads (waiting-frus-3)
+
+The day and place of Adenauer's announcement of his retirement, Dec. 1962 (the Bundestag's record of Dec. 14 does not hold it): the coalition agreement of December 1962, the Bundesarchiv's cabinet minutes online, Adenauer's *Erinnerungen 1959–1963* (`w.adenauer-erinnerungen-1959-1963` has a card; not read). The UN treaty database's own page for the Republic of China (archive-disarmament.unoda.org was not reachable from this session).
+
+## Persons, works, notes for the merger (waiting-frus-3)
+
+Register row added to `sources/people.yaml`: `tingfu-f-tsiang`. Works with no card: Peter Borowsky, "Das Ende der 'Ära Adenauer'," *Informationen zur politischen Bildung* (bpb, 2002); the bpb *Deutschland Chronik*; Hungdah Chiu, "Communist China's Attitude Towards Nuclear Tests," *China Quarterly* no. 21 (1965); the Supplement to FRUS 1961–63, XXII–XXIV (still uncarded). Each is named in an entry's Check, not cited by card. Duplicate flags: all warnings are distinct acts, `./bib resolve ID --take keep`; except `cal.1963-09-11.testing-2`, which repeats `cal.1963-08-23.testing`. The two `edit`s change the note only, with `base`.
+
+## R0 and R59 (waiting-frus-3)
+
+R0: the brief's list was not read as narrowing anything; each of the ten items is entered, cited, or answered in a Check, and what is passed over is on R1's ground. R59: (1) nothing passed over on a ground R18 does not give; (2) the three FRUS records read again whole at the paragraphs named; (3) the tree searched by day, month, thread and name before each entry; (4) one act an entry (the oath of the ministers and Adenauer's statement are one sitting; Erhard's election and oath are two sittings); (5) no word beyond the pages: the Berlin members' votes, the hours and the figures are the protocols'; (6) every person looked up in the tree's name tags, one row added; (7) `Names:` and `name:` tags match each line (Gerstenmaier is not named, so no tag); (8) tree searched; (9) the Bundestag's pages are the protocols' printed pages; the doc. 186 p. 391 is unmarked online; (10) Bonn and Washington are given only where the record gives the sitting or the list; (11) "Made public" only on the letter of Oct. 10 (read Oct. 15) and the FRUS entries (XV 1994, XXII 1996); (12) all dates within R1's span except the passed-over rows.
