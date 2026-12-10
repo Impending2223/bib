@@ -1,5 +1,5 @@
 patch: 2026-12-10-small-readings-y22
-by: Claude (Sonnet), reader
+by: Claude (Sonnet), reader; audited by Claude (Opus)
 ops:
 - add:
     entry:
@@ -12,12 +12,11 @@ ops:
       place: vientiane
       time: 1960-12-13T10:00Z
       time_zone: Asia/Vientiane
-      c: Zellweger cables that the negotiations he reported in cable 562 have not taken place and Phoumi's forces have begun the attack on Vientiane. A small force has landed from boats at the southern defence perimeter after scattered mortar fire; mortar shells and machine-gun fire have since been heard along the waterfront. All mission staff and experts are at home except Schelton's staff, at the office. No evacuation is practical; he has asked ECAFE to ready a charter plane from Bangkok for the women and children should the situation allow.
-      n: 'Zellweger to the Secretary-General, Vientiane, Dec. 13, 1960, incoming code cable no. 568 (sent 1000Z), [file p. 88](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=88) (Hammarskjöld papers, Royal Library, Stockholm). The cable puts the start of the attack at 0615Z. See [[cal.1960-12-13.laos-6]]. Names: Zellweger, Phoumi. Check: the name "Schelton", as the copy has it.'
+      c: Zellweger cables that the negotiations he reported in his cable 562 have not taken place and that Phoumi's forces began the attack on Vientiane at 0615Z. A small force has landed from boats at the southern defence perimeter after scattered mortar fire; mortar shells and machine-gun fire have since been heard along the waterfront. All mission staff and experts are at home except Schelton's staff, at the office. No evacuation is practical now; he has been in touch with ECAFE about taking the women and children out by charter plane from Bangkok, should the situation allow.
+      n: 'Zellweger to the Secretary-General, Vientiane, Dec. 13, 1960, incoming code cable no. 568 (sent 1000Z), [file p. 88](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=88) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-12-13.laos-6]]. Names: Zellweger, Phoumi. Check: the name "Schelton", as the copy has it.'
       tags:
       - name:zellweger
       - name:phoumi-nosavan
-      - ok:fields-time
 - add:
     entry:
       id: cal.1960-12-13.laos-10
@@ -30,9 +29,38 @@ ops:
       time: 1960-12-13T05:00Z
       time_zone: Asia/Vientiane
       c: At a noon meeting with the UN experts at Vientiane Zellweger finds that no one wants to evacuate.
-      n: 'Zellweger to the Secretary-General, Vientiane, Dec. 13, 1960, incoming code cable no. 568 (sent 1000Z), [file p. 88](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=88) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the meeting as "at noon". See [[cal.1960-12-13.laos-9]]. Names: Zellweger. Check: the noon, which the cable gives with the attack at 0615Z; taken here as noon Vientiane time.'
+      n: 'Zellweger to the Secretary-General, Vientiane, Dec. 13, 1960, incoming code cable no. 568 (sent 1000Z), [file p. 88](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=88) (Hammarskjöld papers, Royal Library, Stockholm). The noon is Vientiane''s: the cable went at 1000Z, before noon GMT. Names: Zellweger.'
       tags:
       - name:zellweger
+- edit:
+    id: cal.1960-12-13.laos-6
+    base: c1453a6b
+    kind: correct
+    set:
+      time: 1960-12-13T06:15Z
+      c: Phoumi Nosavan's forces open their attack on Vientiane, joined by a section of Kouprasith's troops. A small force lands from boats at the southern defence perimeter after scattered mortar fire; mortar shells and machine-gun fire follow along the waterfront.
+      n: 'Zellweger to the Secretary-General, Vientiane, Dec. 13, 1960, incoming code cable no. 568 (sent 1000Z), [file p. 88](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=88) (Hammarskjöld papers, Royal Library, Stockholm) (the hour and the landing). [[w.keesings-contemporary-archives]], 17976 (the attack; Kouprasith''s troops). Zellweger''s cable gives the hour the attack began, 0615Z; the afternoon''s advance to the city centre is entered apart. See [[cal.1960-12-13.laos]]. Names: Phoumi Nosavan, Kouprasith Abhay.'
+    unset:
+    - time_range
+    - time_band
+    - range_basis
+- add:
+    entry:
+      id: cal.1960-12-13.laos-11
+      when: Dec. 13
+      date: '1960-12-13'
+      thread: laos
+      place: vientiane
+      time_range:
+      - 1960-12-13T05:00Z
+      - 1960-12-13T11:00Z
+      time_band: afternoon
+      range_basis: record
+      time_zone: Asia/Vientiane
+      c: Phoumi Nosavan's forces fight their way to the centre of Vientiane in the afternoon.
+      n: '[[w.keesings-contemporary-archives]], 17976. See [[cal.1960-12-13.laos-6]]. Names: Phoumi Nosavan.'
+      tags:
+      - name:phoumi-nosavan
 - add:
     entry:
       id: cal.1960-12-14.laos-7
@@ -44,8 +72,8 @@ ops:
       place: vientiane
       time: 1960-12-14T10:10Z
       time_zone: Asia/Vientiane
-      c: Zellweger cables that through the night and all day mortar, machine-gun, rifle and 105 mm fire went on in several sectors of Vientiane, near the Defence Ministry and the evening market. Phoumi's forces are believed to hold most of the town. The mission office has been hit by a few stray bullets and six shells. There is no telephone; ECAFE's plans for air evacuation remain academic. ECAFE broke the Secretary-General's cable 471 for the mission, which has no code clerk; he asks that everything be sent in clear.
-      n: 'Zellweger to the Secretary-General, Vientiane, Dec. 14, 1960, incoming code cable no. 569 (sent 1010Z), [file p. 89](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=89) (Hammarskjöld papers, Royal Library, Stockholm). Laos 414, information to U Nyun. See [[cal.1960-12-13.laos-9]]. Names: Zellweger, Phoumi.'
+      c: Zellweger cables that through the night and all day mortar, machine-gun, rifle and 105 mm fire has gone on sporadically in several sectors of Vientiane, probably around isolated defence units, chiefly near the Defence Ministry and the evening market. Phoumi's forces are believed to hold most of the town. With no troops near, the latest firing bracketed the mission office with six shells; a few stray bullets had hit it before. The office is cut off, with no telephone to the staff and experts, who stay at home as instructed. ECAFE's plans for air evacuation remain academic. ECAFE decoded the Secretary-General's cable 471 for the mission, which has no code clerk; he asks that all messages be sent in clear or that ECAFE be authorized to decode them at Bangkok.
+      n: 'Zellweger to the Secretary-General, Vientiane, Dec. 14, 1960, incoming code cable no. 569 (Laos 414, information to U Nyun; sent 1010Z), [file p. 89](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=89) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-12-13.laos-9]]. Names: Zellweger, Phoumi.'
       tags:
       - name:zellweger
       - name:phoumi-nosavan
@@ -58,10 +86,11 @@ ops:
       also:
       - united-nations
       place: new-york-city
-      c: The Laotian Ambassador calls on Hammarskjöld and asks his help in getting the Red Cross and the World Health Organization to aid the civilian wounded in Vientiane. Hammarskjöld has reason to believe a great number are wounded and want care; medical staff, equipment and drugs, plasma above all, are short.
-      n: 'Hammarskjöld to Zellweger, New York, Dec. 14, 1960, outgoing code cable no. 479, [file p. 92](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=92) (Hammarskjöld papers, Royal Library, Stockholm). Also Hammarskjöld to Boissier, Dec. 14, 1960, [file p. 90](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=90). Names: Hammarskjöld. Check: the Ambassador''s name, which the cables do not give.'
+      c: The Laotian Ambassador calls on Hammarskjöld about the situation at Vientiane and asks his help in getting the International Committee of the Red Cross and the World Health Organization to meet the critical situation of the wounded civilians there.
+      n: 'Hammarskjöld to Zellweger, New York, Dec. 14, 1960, outgoing code cable no. 479, [file p. 92](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=92) (the draft; sent 0543Z, Dec. 15, [file p. 95](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=95)) (Hammarskjöld papers, Royal Library, Stockholm). Hammarskjöld to Boissier, New York, Dec. 14, 1960, outgoing code cable, [file p. 90](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=90) (the call). Names: Hammarskjöld. Check: the Ambassador''s name, which the cables do not give.'
       tags:
       - name:hammarskjold-dag
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-12-14.laos-9
@@ -73,13 +102,13 @@ ops:
       place: new-york-city
       follows:
       - cal.1960-12-14.laos-8
-      c: Hammarskjöld cables the International Committee of the Red Cross at Geneva, for Boissier. He asks him to consider at once the steps to rush help to Vientiane, and says U Nyun, ECAFE's Executive Secretary, and the local WHO representative have been asked to give his representatives facilities. He has also contacted Candau at WHO.
-      n: 'Hammarskjöld to Boissier, New York, Dec. 14, 1960, outgoing code cable, [file p. 90](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=90) (Hammarskjöld papers, Royal Library, Stockholm). A copy sent 0543Z, Dec. 15, is at [file p. 94](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=94). Names: Hammarskjöld, Boissier, U Nyun, Candau.'
+      c: 'Hammarskjöld cables the International Committee of the Red Cross at Geneva, for Boissier: he has reason to believe a great number of civilians at Vientiane are wounded and suffering for want of medical care, with a likely shortage of medical staff, equipment and drugs, plasma above all. He asks Boissier to consider rushing help to Vientiane at once. U Nyun, ECAFE''s Executive Secretary at Bangkok, and WHO''s local representative are being asked to give the Committee''s representatives every facility, and he has told Candau of WHO.'
+      n: 'Hammarskjöld to Boissier, New York, Dec. 14, 1960, outgoing code cable, [file p. 90](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=90) (the draft; sent 0543Z, Dec. 15, [file p. 94](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=94)) (Hammarskjöld papers, Royal Library, Stockholm). Names: Hammarskjöld, Boissier, U Nyun, Candau.'
       tags:
       - name:hammarskjold-dag
-      - name:boissier-of-the-icrc
+      - name:leopold-boissier
       - name:u-nyun
-      - name:candau-of-the-who
+      - name:marcolino-candau
       - ok:fields-time
 - add:
     entry:
@@ -92,11 +121,29 @@ ops:
       place: new-york-city
       follows:
       - cal.1960-12-14.laos-9
-      c: Hammarskjöld cables the World Health Organization at Geneva, for Candau, in the terms of his cable to the Red Cross. He asks him to have WHO's local representative at Bangkok give all possible help, which he is approaching through U Nyun, and to reply with the action proposed.
-      n: 'Hammarskjöld to Candau, New York, Dec. 14, 1960, outgoing code cable no. 350, [file p. 91](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=91) (Hammarskjöld papers, Royal Library, Stockholm). A copy sent 0543Z, Dec. 15, is at [file p. 93](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=93). See [[cal.1960-12-14.laos-9]]. Names: Hammarskjöld, Candau, U Nyun.'
+      c: Hammarskjöld cables the World Health Organization at Geneva, for Candau, the text of his cable to Boissier. He asks Candau to get in touch with Boissier at once and take concerted steps to give the greatest help to the people of Vientiane, and to have WHO's local representative at Bangkok, whom he is approaching through U Nyun, give all possible help. He asks a reply on the action proposed.
+      n: 'Hammarskjöld to Candau, New York, Dec. 14, 1960, outgoing code cable no. 350, [file p. 91](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=91) (the draft; sent 0543Z, Dec. 15, [file p. 93](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=93)) (Hammarskjöld papers, Royal Library, Stockholm). Names: Hammarskjöld, Candau, Boissier, U Nyun.'
       tags:
       - name:hammarskjold-dag
-      - name:candau-of-the-who
+      - name:marcolino-candau
+      - name:leopold-boissier
+      - name:u-nyun
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-12-14.laos-12
+      when: Dec. 14
+      date: '1960-12-14'
+      thread: laos
+      also:
+      - united-nations
+      place: new-york-city
+      follows:
+      - cal.1960-12-14.laos-8
+      c: Hammarskjöld asks U Nyun to help a Red Cross team in every way he can to reach Vientiane.
+      n: 'Hammarskjöld to Zellweger, New York, Dec. 14, 1960, outgoing code cable no. 479, [file p. 92](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=92) (the draft; sent 0543Z, Dec. 15, [file p. 95](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=95)) (Hammarskjöld papers, Royal Library, Stockholm). Names: Hammarskjöld, U Nyun. Check: the request to U Nyun itself, which only cable 479 reports here.'
+      tags:
+      - name:hammarskjold-dag
       - name:u-nyun
       - ok:fields-time
 - add:
@@ -109,9 +156,11 @@ ops:
       - united-nations
       place: new-york-city
       follows:
-      - cal.1960-12-14.laos-9
-      c: 'Hammarskjöld answers Zellweger''s cable 569: the Laotian Ambassador saw him and asked help in securing Red Cross and WHO aid for the wounded civilians of Vientiane. He has cabled both bodies and asked U Nyun to help a Red Cross team reach Vientiane.'
-      n: 'Hammarskjöld to Zellweger, New York, Dec. 14, 1960, outgoing code cable no. 479, [file p. 92](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=92) (Hammarskjöld papers, Royal Library, Stockholm). A copy sent 0543Z, Dec. 15, is at [file p. 95](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=95). See [[cal.1960-12-14.laos-8]]. Names: Hammarskjöld, Zellweger, U Nyun.'
+      - cal.1960-12-14.laos-7
+      - cal.1960-12-14.laos-10
+      - cal.1960-12-14.laos-12
+      c: 'Hammarskjöld answers Zellweger''s cable 569: the Laotian Ambassador saw him and asked his help in securing Red Cross and WHO aid for the wounded civilians of Vientiane. He has cabled both bodies to act urgently, given the signs of a great number of wounded and little medical help, and has asked U Nyun to help a Red Cross team reach Vientiane.'
+      n: 'Hammarskjöld to Zellweger, New York, Dec. 14, 1960, outgoing code cable no. 479, [file p. 92](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=92) (the draft; sent 0543Z, Dec. 15, [file p. 95](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=95)) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-12-14.laos-8]]. Names: Hammarskjöld, Zellweger, U Nyun.'
       tags:
       - name:hammarskjold-dag
       - name:zellweger
@@ -127,7 +176,7 @@ ops:
       - united-nations
       place: vientiane
       c: Zellweger cables that after a fairly quiet night firing of every kind resumed about 0800 local in the centre of Vientiane, between the French Embassy and the Presidency. The American Embassy is under cross fire, and there was firing near the mission offices in the afternoon. No Kong Le forces are seen; Phoumi's forces keep firing from the same area towards Wattay. He has reached most of the experts, none hurt, and advised those contacted that morning to leave by Nong Khai, the only route; only the Voisin and Bozier families (two children each) and two experts are known to have gone. Air evacuation is impractical. He cannot reach the opposing commanders, as he explained in an earlier cable.
-      n: 'Zellweger to the Secretary-General, Vientiane, Dec. 15, 1960, incoming code cable no. 573, [file p. 96](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=96) (Hammarskjöld papers, Royal Library, Stockholm). Laos 417, information to U Nyun; the copy is stamped received Dec. 15, 6:12. Names: Zellweger, Kong Le, Phoumi. Check: the hour the cable was sent, which the copy shows as "15 0PPPZ".'
+      n: 'Zellweger to the Secretary-General, Vientiane, Dec. 15, 1960, incoming code cable no. 573 (Laos 417, information to U Nyun), [file p. 96](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=96) (also [file p. 98](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=98)) (Hammarskjöld papers, Royal Library, Stockholm). The copy is stamped received Dec. 15, 6:12. See [[cal.1960-12-14.laos-7]]. Names: Zellweger, Kong Le, Phoumi. Check: the hour the cable was sent, which both copies give as "15 0PPPZ".'
       tags:
       - name:zellweger
       - name:kong-le
@@ -144,10 +193,10 @@ ops:
       place: geneva
       time: 1960-12-15T17:45Z
       time_zone: Europe/Zurich
-      c: The International Committee of the Red Cross answers Hammarskjöld. It has already sent surgical equipment to the Laotian Red Cross at Vientiane, which arrived before the city changed hands, and has asked its delegates at Bangkok and Saigon to report on the situation and transport. Its consignment will go to all victims without discrimination, with an ICRC delegate. The Laotian Ambassador at Washington and the Director General are informed.
-      n: 'Boissier to Hammarskjöld, Geneva, Dec. 15, 1960, incoming cable (sent 1745Z), [file p. 97](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=97) (Hammarskjöld papers, Royal Library, Stockholm). Names: Boissier, Hammarskjöld.'
+      c: The International Committee of the Red Cross answers Hammarskjöld. It has already sent surgical equipment to the Laotian Red Cross at Vientiane, which arrived before the city changed hands, and has asked its delegates at Bangkok and Saigon to report on the situation and the transport now available. Its consignment will go to all victims without discrimination, with an ICRC delegate. The Laotian Ambassador at Washington and the Director-General are informed.
+      n: 'Boissier to Hammarskjöld, Geneva, Dec. 15, 1960, incoming cable (sent 1745Z), [file p. 97](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=97) (also [file p. 101](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=101)) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-12-14.laos-9]]. Names: Boissier, Hammarskjöld.'
       tags:
-      - name:boissier-of-the-icrc
+      - name:leopold-boissier
       - name:hammarskjold-dag
 - add:
     entry:
@@ -161,11 +210,10 @@ ops:
       place: vientiane
       time: 1960-12-15T12:00Z
       time_zone: Asia/Vientiane
-      c: The Thai Ambassador visits Zellweger in the morning and asks whether, once the situation is quieter, he will go with him across the Mekong to see the damage the Vientiane fire has done on the Thai bank. Zellweger answers that he must ask the Secretary-General's authorization, and cables for it.
-      n: 'Zellweger to the Secretary-General, Vientiane, Dec. 15, 1960, incoming code cable no. 571 (sent 1200Z), [file p. 99](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=99) (Hammarskjöld papers, Royal Library, Stockholm). The visit is "toute à l''heure" in the cable. Names: Zellweger.'
+      c: The Thai Ambassador calls on Zellweger and asks whether, once things are quieter, he will go with him across the Mekong to see the damage fire from Vientiane has done on the Thai bank. Zellweger answers that he must ask the Secretary-General's authorization, and cables for it.
+      n: 'Zellweger to the Secretary-General, Vientiane, Dec. 15, 1960, incoming code cable no. 571 (sent 1200Z), [file p. 99](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=99) (also [file p. 102](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=102)) (Hammarskjöld papers, Royal Library, Stockholm). The call is "toute à l''heure", just before the cable. Names: Zellweger. Check: the Ambassador''s name, which the cable does not give.'
       tags:
       - name:zellweger
-      - ok:fields-time
 - add:
     entry:
       id: cal.1960-12-15.laos-13
@@ -178,10 +226,8 @@ ops:
       place: new-york-city
       time: 1960-12-15T16:50Z
       time_zone: America/New_York
-      follows:
-      - cal.1960-12-15.laos-12
       c: 'Hammarskjöld answers Zellweger''s cable 571: he considers it out of the question that Zellweger take part in an activity of the nature of political observation.'
-      n: 'Hammarskjöld to Zellweger, New York, Dec. 15, 1960, outgoing code cable no. 480 (sent 1650Z), [file p. 119](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=119) (Hammarskjöld papers, Royal Library, Stockholm). Also [file p. 100](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=100). See [[cal.1960-12-15.laos-12]]. Names: Hammarskjöld, Zellweger.'
+      n: 'Hammarskjöld to Zellweger, New York, Dec. 15, 1960, outgoing code cable no. 480 (sent 1650Z), [file p. 119](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=119) (also [file p. 100](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=100)) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-12-15.laos-12]]. Names: Hammarskjöld, Zellweger.'
       tags:
       - name:hammarskjold-dag
       - name:zellweger
@@ -196,8 +242,8 @@ ops:
       place: new-york-city
       time: 1960-12-15T23:49Z
       time_zone: America/New_York
-      c: Cordier and McCaw of the Field Service authorize ECAFE at Bangkok to make emergency advances at the UN subsistence rate to the experts and staff evacuated from Laos, half rate for the first dependent and 30 percent for each later one, for ten days.
-      n: 'Cordier to ECAFE, New York, Dec. 15, 1960, outgoing code cable (sent 2349Z), [file p. 107](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=107) (Hammarskjöld papers, Royal Library, Stockholm). Names: Cordier. Check: the "McCaw" of the cable and the rates, from a faint copy.'
+      c: Cordier and McCaw cable Thampi at ECAFE, Bangkok, authorizing emergency advances, when needed, to the experts and staff evacuated from Laos at the TAB subsistence rate, half that rate for the first dependent and 30 percent of it for each further one; a dependent without the expert or staff member gets the full rate, a second dependent half. The authorization is for ten days, to be reviewed at short intervals. They ask his recommendations on allowances from the actual arrangements for lodging at Bangkok.
+      n: 'Cordier and McCaw to Thampi, ECAFE, New York, Dec. 15, 1960, outgoing code cable no. 1100 (sent 2349Z), [file p. 107](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=107) (also [file p. 109](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=109)) (Hammarskjöld papers, Royal Library, Stockholm). Names: Cordier. Check: who McCaw is.'
       tags:
       - name:cordier-andrew-w
 - add:
@@ -211,8 +257,8 @@ ops:
       place: vientiane
       time: 1960-12-16T02:50Z
       time_zone: Asia/Vientiane
-      c: Zellweger and Granger cable that UN experts and mission staff are leaving Vientiane. On the afternoon of Dec. 15 two expert families (wife and two children each), two more experts, one with his wife, and two mission staff left; on the morning of Dec. 16 six more experts, two with wives, left for Bangkok, due Dec. 17. All who remain were reached that morning except eight, whose homes cannot be reached or who were not seen since the day before. They ask that subsistence be paid to the evacuees at the rates of the Secretary-General's cable 726 of Aug. 16.
-      n: 'Zellweger and Granger to the Secretary-General, Vientiane, Dec. 16, 1960, incoming code cable no. 575 (sent 0250Z), [file p. 104](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=104) (Hammarskjöld papers, Royal Library, Stockholm). Laos 420, for Bangkok; the copy is stamped received Dec. 16, 5:37. The cable gives the second party''s departure as 0830. Names: Zellweger, Granger. Check: the departure dates of the two parties, from a cable sent in the small hours of Dec. 16.'
+      c: Zellweger and Granger cable Thampi at ECAFE, Bangkok, to pay subsistence to all experts and UN staff evacuated, at the rates of the Secretary-General's Bangkok cable 726 of Aug. 16. On the afternoon of Dec. 15 two expert families (wife and two children each), two more experts, one with his wife, and two mission staff left Vientiane; at 0830 on Dec. 16 six more experts, two with wives, left for Bangkok, due Dec. 17. All who remain were reached that morning except eight, whose homes cannot be reached or who were not seen since the day before.
+      n: 'Zellweger and Granger to Thampi, ECAFE, Vientiane, Dec. 16, 1960, incoming code cable no. 575 (Laos 420, information to the Secretary-General, the Field Service and TAB; sent 0250Z), [file p. 104](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=104) (also [file p. 112](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=112)) (Hammarskjöld papers, Royal Library, Stockholm). The copy is stamped received Dec. 16, 5:37. See [[cal.1960-12-15.laos-10]]. Names: Zellweger, Granger.'
       tags:
       - name:zellweger
       - name:jacqueline-granger
@@ -227,11 +273,29 @@ ops:
       place: vientiane
       time: 1960-12-16T02:00Z
       time_zone: Asia/Vientiane
-      c: 'Gaillard and Granger cable the names of the UN mission staff and experts, with their families, at Vientiane before any evacuation, by agency: the mission, the technical assistance experts (BTAO), UNESCO, FAO, WHO and the ILO.'
-      n: 'Gaillard and Granger to the Secretary-General, Vientiane, Dec. 16, 1960, incoming code cable no. 574 (sent 0200Z), [file p. 108](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=108) (Hammarskjöld papers, Royal Library, Stockholm). Laos 419, for Bangkok. Names: Gaillard, Granger. Check: the spelling of the names, from a faint copy; the ILO appears there as "ILA".'
+      c: 'Gaillard and Granger cable Thampi at ECAFE the names of the UN mission staff and experts at Vientiane, with their families, before any evacuation, by agency: the mission, the technical assistance experts (BTAO), UNESCO, FAO, WHO and the ILO.'
+      n: 'Gaillard and Granger to Thampi, ECAFE, Vientiane, Dec. 16, 1960, incoming code cable no. 574 (Laos 419, information to TAB, the Field Service and Engers; sent 0200Z), [file p. 108](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=108) (Hammarskjöld papers, Royal Library, Stockholm). Names: Gaillard, Granger. Check: the spelling of the names, from a faint copy; the ILO appears there as "ILA".'
       tags:
       - name:john-p-gaillard
       - name:jacqueline-granger
+- add:
+    entry:
+      id: cal.1960-12-16.laos-22
+      when: Dec. 16
+      date: '1960-12-16'
+      thread: laos
+      also:
+      - united-nations
+      place: vientiane
+      time: 1960-12-16T02:00Z
+      time_approx: true
+      time_zone: Asia/Vientiane
+      c: Ambassador Brown tells Gaillard, back at 0900, that all but a skeleton staff of the American Embassy have been evacuated, and that to avoid any possible charge he has disarmed even the Embassy's Marine guards. He calls false the Hanoi and Peking broadcasts that allege fire from Embassy buildings on Kong Le's forces.
+      n: 'Zellweger and Gaillard to the Secretary-General, Vientiane, Dec. 16, 1960, incoming code cable no. 576 (Laos 421, information to U Nyun; sent 0420Z), [file p. 110](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=110) (also [file p. 114](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=114)) (Hammarskjöld papers, Royal Library, Stockholm). Names: Brown, Gaillard, Kong Le. Check: "Ambassador" read as Brown, the American Ambassador, whom the cable does not name; the 0900 is Gaillard''s return as the cable gives it.'
+      tags:
+      - name:brown-winthrop-g
+      - name:john-p-gaillard
+      - name:kong-le
 - add:
     entry:
       id: cal.1960-12-16.laos-16
@@ -243,14 +307,13 @@ ops:
       place: vientiane
       time: 1960-12-16T04:20Z
       time_zone: Asia/Vientiane
-      c: Zellweger and Gaillard cable, from their own observation and sources thought reliable, that Phoumi's forces have advanced north-west and probably hold Wattay airport; a Kong Le pocket may remain in the USOM compound west of the mission office, next to the Thai Embassy. Artillery fired in the night and that morning from a point north-east of the office toward Wattay. The centre of town seems in Phoumi's hands, though soldiers bar some areas. The American Embassy is largely burned out; the Ambassador told Gaillard that all but a skeleton staff are evacuated, and that to avoid any charge he had disarmed even the Marine guards. He drew attention to false Hanoi and Peking broadcasts alleging fire from Embassy buildings on Kong Le's forces. The mission goes on evacuating the other experts.
-      n: 'Zellweger and Gaillard to the Secretary-General, Vientiane, Dec. 16, 1960, incoming code cable no. 576 (sent 0420Z), [file p. 110](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=110) (Hammarskjöld papers, Royal Library, Stockholm). Laos 421, information to U Nyun; the copy is stamped received Dec. 16, 8:59. Names: Zellweger, Gaillard, Phoumi, Kong Le. Check: the Ambassador''s return "at 0900", which the cable gives for his coming back to the Embassy.'
+      c: Zellweger and Gaillard cable, from their own observation and sources thought reliable, that Phoumi's forces have advanced north-west and probably hold Wattay airport, though a Kong Le pocket may remain in the USOM compound west of the mission office, next to the Thai Embassy. Artillery fired in the night and that morning from a point well north-east of the office toward Wattay. The centre of town seems in Phoumi's hands, but soldiers still bar some areas where experts are thought to be. The American Embassy is largely burned out. With the military situation uncertain and Kong Le counter-fire possible, the mission goes on evacuating the other experts.
+      n: 'Zellweger and Gaillard to the Secretary-General, Vientiane, Dec. 16, 1960, incoming code cable no. 576 (Laos 421, information to U Nyun; sent 0420Z), [file p. 110](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=110) (also [file p. 114](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=114)) (Hammarskjöld papers, Royal Library, Stockholm). The copy is stamped received Dec. 16, 8:59. See [[cal.1960-12-16.laos-14]]. Names: Zellweger, Gaillard, Phoumi, Kong Le.'
       tags:
       - name:zellweger
       - name:john-p-gaillard
       - name:phoumi-nosavan
       - name:kong-le
-      - ok:fields-time
 - add:
     entry:
       id: cal.1960-12-16.laos-17
@@ -262,12 +325,11 @@ ops:
       place: vientiane
       time: 1960-12-16T07:40Z
       time_zone: Asia/Vientiane
-      c: Zellweger and Granger cable that all mission staff and experts are accounted for. Five experts, one with a wife and two children, left at noon for Bangkok; four stay to help the Red Cross; two may return with the evacuation cars; two more are to be evacuated that afternoon. Two persons not reached are reported evacuated the day before.
-      n: 'Zellweger and Granger to the Secretary-General, Vientiane, Dec. 16, 1960, incoming code cable no. 578 (sent 0740Z), [file p. 111](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=111) (Hammarskjöld papers, Royal Library, Stockholm). Laos 422, information to the Field Service; the copy is stamped received Dec. 16, 9:25. See [[cal.1960-12-16.laos-14]]. Names: Zellweger, Granger. Check: the noon, which the cable gives as the departure; taken as Vientiane time.'
+      c: Zellweger and Granger cable Thampi that all mission staff and experts are accounted for. Five experts, one with a wife and two children, left at noon for Bangkok; four stay to help the Red Cross; two may return with the evacuation cars; two more are to be evacuated that afternoon. Two persons not reached are reported evacuated the day before.
+      n: 'Zellweger and Granger to Thampi, ECAFE, Vientiane, Dec. 16, 1960, incoming code cable no. 578 (Laos 422, information to the Secretary-General, the Field Service and TAB; sent 0740Z), [file p. 111](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=111) (also [file p. 115](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=115)) (Hammarskjöld papers, Royal Library, Stockholm). The copy is stamped received Dec. 16, 9:25. The noon is Vientiane''s: the cable went at 0740Z. See [[cal.1960-12-16.laos-14]]. Names: Zellweger, Granger.'
       tags:
       - name:zellweger
       - name:jacqueline-granger
-      - ok:fields-time
 - add:
     entry:
       id: cal.1960-12-16.laos-21
@@ -277,11 +339,9 @@ ops:
       also:
       - united-nations
       place: vientiane
-      c: The civilian hospital at Vientiane reports to the UN mission 320 wounded patients, others not yet brought in. Four French and two English doctors are at work with French nurses and WHO's Aldridge; the French chief doctor has some medical supplies but will need more.
-      n: 'Zellweger and Gaillard to the Secretary-General, Vientiane, Dec. 16, 1960, incoming code cable no. 576 (sent 0420Z), [file p. 110](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=110) (Hammarskjöld papers, Royal Library, Stockholm). The report is that morning''s. See [[cal.1960-12-16.laos-16]]. Names: Zellweger, Gaillard. Check: the spelling of Aldridge, which the cable gives with a "d" and the list in cable 574 with "dr".'
+      c: The civilian hospital at Vientiane reports 320 wounded patients, with others thought not yet brought in. Four French and two English doctors are at work with French nurses and WHO's Aldridge; the French chief doctor has some medical supplies but will need more.
+      n: 'Zellweger and Gaillard to the Secretary-General, Vientiane, Dec. 16, 1960, incoming code cable no. 576 (Laos 421, information to U Nyun; sent 0420Z), [file p. 110](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=110) (Hammarskjöld papers, Royal Library, Stockholm). The report is that morning''s. Check: the spelling of Aldridge, which the cable gives with a "d" and the list in cable 574 with "dr".'
       tags:
-      - name:zellweger
-      - name:john-p-gaillard
       - ok:fields-time
 - add:
     entry:
@@ -296,11 +356,11 @@ ops:
       time_zone: America/New_York
       follows:
       - cal.1960-12-16.laos-21
-      c: 'Hammarskjöld relays to the World Health Organization, for Candau, a message that morning from Zellweger: the civilian hospital reports 320 wounded, four French and two English doctors, French nurses and WHO''s Aldridge at work, and the French chief doctor wants more supplies.'
+      c: 'Hammarskjöld relays to the World Health Organization, for Candau, a message that morning from Zellweger: the civilian hospital reports 320 wounded, four French and two English doctors, French nurses and WHO''s Aldridge at work, and the French chief doctor will need more supplies.'
       n: 'Hammarskjöld to Candau, New York, Dec. 16, 1960, outgoing code cable (sent 1624Z), [file p. 105](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=105) (Hammarskjöld papers, Royal Library, Stockholm). A draft is at [file p. 103](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=103). See [[cal.1960-12-16.laos-21]]. Names: Hammarskjöld, Candau, Zellweger.'
       tags:
       - name:hammarskjold-dag
-      - name:candau-of-the-who
+      - name:marcolino-candau
       - name:zellweger
 - add:
     entry:
@@ -319,7 +379,7 @@ ops:
       n: 'Hammarskjöld to Boissier, New York, Dec. 16, 1960, outgoing code cable (sent 1624Z), [file p. 106](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=106) (Hammarskjöld papers, Royal Library, Stockholm). A draft is at [file p. 116](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=116). See [[cal.1960-12-16.laos-21]]. Names: Hammarskjöld, Boissier.'
       tags:
       - name:hammarskjold-dag
-      - name:boissier-of-the-icrc
+      - name:leopold-boissier
 - add:
     entry:
       id: cal.1960-12-16.laos-20
@@ -331,8 +391,8 @@ ops:
       place: bangkok
       time: 1960-12-16T08:31Z
       time_zone: Asia/Bangkok
-      c: ECAFE at Bangkok cables Zellweger that three mission staff and experts have reached Bangkok by train and plane from Udorn and a nurse is safe at Udorn. Two experts returned to Vientiane after leaving their families at Ban Ham, owing to difficulties in going on. Two evacuated experts report soldiers made them leave all their belongings behind. ECAFE is acting on subsistence payments for all those evacuated.
-      n: 'ECAFE to Zellweger, Bangkok, Dec. 16, 1960, cable ECALO 425 (sent 0831Z), [file p. 113](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=113) (Hammarskjöld papers, Royal Library, Stockholm). Information to the Secretary-General; the copy is stamped received Dec. 16, 9:25. See [[cal.1960-12-16.laos-17]]. Names: Zellweger. Check: "Banham", read as Ban Ham, and the counts of those who arrived, from a faint copy.'
+      c: ECAFE at Bangkok cables Zellweger that Hegi, his wife and Frans have arrived safe by train, and Hogarth, Begley and Arunveja by plane from Udorn; Mrs. Martin is safe at Udorn. Voisin and Bozier, it understands, went back to Vientiane after leaving their families at Banham, unable to go further. Moren and Vanderplas are already at Bangkok. Hegi and Frans say soldiers made them leave all their belongings behind. ECAFE is acting on subsistence payments to all evacuated staff, as Laos 420 asked.
+      n: 'ECAFE to Zellweger, Bangkok, Dec. 16, 1960, cable ECALO 425 (UNAFE 1029, information to the Secretary-General; sent 0831Z), [file p. 113](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=113) (also [file p. 120](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=120)) (Hammarskjöld papers, Royal Library, Stockholm). The copy is stamped received Dec. 16, 9:25. See [[cal.1960-12-16.laos-14]]. Names: Zellweger. Check: "Banham", perhaps Ban Ham.'
       tags:
       - name:zellweger
 - add:
@@ -347,7 +407,7 @@ ops:
       time: 1960-12-17T00:00Z
       time_zone: Asia/Vientiane
       c: Zellweger and Granger cable that Vientiane is calm but small hostile units may infiltrate. The representative of the new Government, still at Savannakhet, has not yet arrived. Public services are not working and food is not assured; expert properties are being watched as far as possible. No return to Vientiane is scheduled until after Christmas, and evacuated experts are to report to ECAFE on the morning of Dec. 27 for instructions. Six experts remain at Vientiane, among them the ILO's Bozier, who came back with his family.
-      n: 'Zellweger and Granger to the Secretary-General, Vientiane, Dec. 17, 1960, incoming code cable no. 580 (sent 0000Z; received 10:48), [file p. 126](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=126) (Hammarskjöld papers, Royal Library, Stockholm). Laos 109, with information to BTAO; the cable gives the received time as Dec. 17, 10:48. Names: Zellweger, Granger. Check: the count of experts remaining and their agencies, from a copy with some names faint.'
+      n: 'Zellweger and Granger to the Secretary-General, Vientiane, Dec. 17, 1960, incoming code cable no. 580 (sent 0000Z), [file p. 126](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=126) (Hammarskjöld papers, Royal Library, Stockholm). The copy is stamped received Dec. 17, 10:48. Names: Zellweger, Granger.'
       tags:
       - name:zellweger
       - name:jacqueline-granger
@@ -362,10 +422,8 @@ ops:
       place: new-york-city
       time: 1960-12-17T20:54Z
       time_zone: America/New_York
-      follows:
-      - cal.1960-12-17.laos-10
       c: Hammarskjöld, answering Zellweger's cable 580, tells him he is well satisfied with how Zellweger and his colleagues who stayed at Vientiane have acted in very difficult circumstances.
-      n: 'Hammarskjöld to Zellweger, New York, Dec. 17, 1960, outgoing code cable no. 484 (sent 2054Z), [file p. 128](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=128) (Hammarskjöld papers, Royal Library, Stockholm). Draft and registry copy at [file pp. 121, 127](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=121). See [[cal.1960-12-17.laos-10]]. Names: Hammarskjöld, Zellweger.'
+      n: 'Hammarskjöld to Zellweger, New York, Dec. 17, 1960, outgoing code cable no. 484 (sent 2054Z), [file p. 128](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=128) (Hammarskjöld papers, Royal Library, Stockholm). Drafts at [file pp. 121, 127](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=121). See [[cal.1960-12-17.laos-10]]. Names: Hammarskjöld, Zellweger.'
       tags:
       - name:hammarskjold-dag
       - name:zellweger
@@ -381,7 +439,7 @@ ops:
       time: 1960-12-17T11:10Z
       time_zone: Europe/Zurich
       c: The Red Cross at Geneva thanks Hammarskjöld for his cable of Dec. 16. Its delegate André Durand will go on from Bangkok with plasma sent that day from Geneva and with medicaments bought in Thailand, at the Laotian Red Cross's request.
-      n: 'Boissier to Hammarskjöld, Geneva, Dec. 17, 1960, incoming cable (sent 1110Z), [file p. 122](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=122) (Hammarskjöld papers, Royal Library, Stockholm). Names: Hammarskjöld, André Durand.'
+      n: 'Boissier to Hammarskjöld, Geneva, Dec. 17, 1960, incoming cable (sent 1110Z), [file p. 122](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=122) (also [file p. 125](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=125)) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-12-16.laos-19]]. Names: Hammarskjöld, André Durand.'
       tags:
       - name:hammarskjold-dag
       - name:andre-durand
@@ -396,8 +454,8 @@ ops:
       place: bangkok
       time: 1960-12-17T05:27Z
       time_zone: Asia/Bangkok
-      c: ECAFE at Bangkok cables Zellweger that four of the mission party arrived by train that morning, three more reached Udorn and are travelling by car, and eleven others are at Udorn awaiting the train.
-      n: 'ECAFE to Zellweger, Bangkok, Dec. 17, 1960, cable ECLAO 432 (sent 0527Z), [file p. 123](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=123) (Hammarskjöld papers, Royal Library, Stockholm). Information to the Secretary-General; also [file p. 124](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=124). Names: Zellweger. Check: the counts, which the cable gives as understood, in a copy with some names faint.'
+      c: Thampi cables Zellweger from ECAFE, Bangkok, that four of the mission party arrived by train that morning, three more reached Udorn and are travelling by car, and eleven others are at Udorn awaiting the train.
+      n: 'Thampi to Zellweger, Bangkok, Dec. 17, 1960, cable ECLAO 432 (information to the Secretary-General; sent 0527Z), [file p. 123](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=123) (also [file p. 124](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=124)) (Hammarskjöld papers, Royal Library, Stockholm). Names: Zellweger.'
       tags:
       - name:zellweger
 - add:
@@ -411,8 +469,8 @@ ops:
       place: bangkok
       time: 1960-12-18T09:30Z
       time_zone: Asia/Bangkok
-      c: ECAFE at Bangkok cables Zellweger that six more evacuated mission staff and experts arrived that forenoon. One of them, Kruithof, reports seeing a Dr. Brown near Nong Khai, proceeding to Vientiane by car, apparently with medical supplies.
-      n: 'ECAFE to Zellweger, Bangkok, Dec. 18, 1960, cable ECLAO 435 (sent 0930Z), [file p. 130](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=130) (Hammarskjöld papers, Royal Library, Stockholm). Information to the Secretary-General; the copy is stamped received Dec. 18, 6:28. Names: Zellweger, Dr. Brown. Check: whether Dr. Brown is the WHO representative at Saigon of cable T 152, [file p. 131](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=131).'
+      c: Thampi cables Zellweger from ECAFE, Bangkok, that six more evacuated mission staff and experts arrived that forenoon. One of them, Kruithof, reports seeing a Dr. Brown near Nong Khai, going by car to Vientiane, apparently with medical supplies.
+      n: 'Thampi to Zellweger, Bangkok, Dec. 18, 1960, cable ECLAO 435 (information to the Secretary-General; sent 0930Z), [file p. 130](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=130) (Hammarskjöld papers, Royal Library, Stockholm). The copy is stamped received Dec. 18, 6:28. Names: Zellweger, Dr. Brown. Check: whether Dr. Brown is WHO''s Brown at Saigon, whom WHO''s cable T 152, [file p. 131](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=131), names.'
       tags:
       - name:zellweger
       - name:dr-brown
@@ -427,12 +485,28 @@ ops:
       place: vientiane
       time: 1960-12-18T10:50Z
       time_zone: Asia/Vientiane
-      c: 'Granger cables that Vientiane is under Boun Oum''s Government, now installed in the town, where security is assured for the present. The health situation is said to be under control but public utilities are still rudimentary and adequate food supplies are not restored. Except three experts in relief work and the ILO expert and family, who came back, all experts and families have been evacuated to Thailand: 21 arrived safely at Bangkok or Udorn, and the last is on the way. All had dollar traveller''s cheques; she has told ECAFE to pay subsistence at the rate of the Secretary-General''s cable 726 of Aug. 16, 15 dollars for experts and 50 percent of the per diem for each dependent. She cannot estimate conditions for at least ten days, perhaps months, so she and Zellweger cannot recommend keeping or changing the technical assistance programme.'
-      n: 'Granger to the Secretary-General, Vientiane, Dec. 18, 1960, incoming code cable no. 582 (sent 1050Z), [file p. 132](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=132) (Hammarskjöld papers, Royal Library, Stockholm). Laos 203; also [file p. 133](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=133). Names: Granger, Boun Oum, Zellweger. Check: "the three experts who vied in relief work", as the copy has it.'
+      c: 'Granger cables that Vientiane is under Boun Oum''s Government, now installed in the town, where security is assured for the present. The health situation is said to be under control, but public utilities are still rudimentary and adequate food supplies are not restored. Except three experts in relief work and the ILO expert and family, who came back, all experts and families have been evacuated to Thailand: 21 arrived safely at Bangkok or Udorn, and the last is on the way. All had dollar traveller''s cheques; she has told ECAFE to pay subsistence at the rate of the Secretary-General''s cable 726 of Aug. 16, 15 dollars for experts and 50 percent of the per diem for each dependent. She cannot judge conditions for at least ten days, perhaps months, so she and Zellweger cannot recommend keeping or changing the technical assistance programme.'
+      n: 'Granger to the Secretary-General, Vientiane, Dec. 18, 1960, incoming code cable no. 582 (sent 1050Z; for the Secretary-General and all agencies), [file p. 132](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=132) (also [file p. 133](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=133)) (Hammarskjöld papers, Royal Library, Stockholm). Names: Granger, Boun Oum, Zellweger. Check: "the three experts who vied in relief work", as the copy has it.'
       tags:
       - name:jacqueline-granger
       - name:boun-oum-na-champassak
       - name:zellweger
+- add:
+    entry:
+      id: cal.1960-10-18.united-nations-5
+      when: Oct. 18
+      date: '1960-10-18'
+      thread: united-nations
+      also:
+      - laos
+      - soviet-union
+      place: new-york-city
+      follows:
+      - cal.1960-10-18.united-nations-3
+      c: The General Assembly's Fifth Committee meets in New York. The Secretary-General and the Lao representative answer the Soviet attack on the U.N. mission in Laos.
+      n: 'Engers to Zellweger, New York, Oct. 18, 1960, outgoing code cable no. 396 (sent 2153Z), [file pp. 79–80](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=79); Engers to Zellweger, New York, Oct. 20, 1960, outgoing code cable no. 400 (sent 1913Z), [file p. 82](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=82) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-10-18.united-nations-3]].'
+      tags:
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-18.united-nations-2
@@ -442,13 +516,11 @@ ops:
       also:
       - laos
       place: new-york-city
-      follows:
-      - cal.1960-10-18.united-nations-3
+      part_of: cal.1960-10-18.united-nations-5
       c: 'Hammarskjöld tells the General Assembly''s Fifth Committee that a Secretary-General entitled to bring threats to peace to the Security Council cannot rely on press reports or take the word of Moscow or Washington: he must find out himself, as with his criticized journey to Laos last November, and to deny him personal fact-finding is to erase Article 99 of the Charter. His Personal Representative''s mission in Laos, charged with coordinating practical work in the social and economic fields, was arranged at the request of the Chief of State and his legitimate government and endorsed by the governments after it, the present one included. What is true of Laos, he says, is true of Guinea. He acts because helping a government at its request is part of the Organization''s duties.'
-      n: 'Engers to Zellweger, New York, Oct. 18, 1960, outgoing code cable no. 396 (sent 2153Z), [file pp. 79–80](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=79) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives excerpts of the statement made that day, with the full text to follow by pouch. See [[cal.1960-10-18.united-nations-3]]. Names: Hammarskjöld, Zellweger. Check: the hour of the meeting.'
+      n: 'Engers to Zellweger, New York, Oct. 18, 1960, outgoing code cable no. 396 (sent 2153Z), [file pp. 79–80](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=79) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives excerpts of the statement made at that day''s meeting, the full text to follow by pouch. See [[cal.1960-10-18.united-nations-3]]. Names: Hammarskjöld.'
       tags:
       - name:hammarskjold-dag
-      - name:zellweger
       - ok:fields-time
 - add:
     entry:
@@ -460,8 +532,8 @@ ops:
       - laos
       - soviet-union
       place: new-york-city
-      c: The Soviet representative in the Fifth Committee says the Secretary-General's sending a mission to Laos is tied to American efforts to draw Laos into SEATO, that his visit of November 1959 served the political needs of the United States, and that he exceeded his competence without Security Council authorization.
-      n: 'Engers to Zellweger, New York, Oct. 19, 1960, outgoing code cable no. 399 (sent 2004Z), [file p. 81](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=81) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the statement as that of the previous Fifth Committee meeting. Names: Hammarskjöld. Check: the day of the Soviet statement, which the cable places at the meeting before Oct. 18; the name of the representative, which the cable does not give.'
+      c: 'The Soviet representative in the Fifth Committee says it might be felt that the Secretary-General''s sending of the mission to Laos was tied to American efforts to draw Laos into SEATO, its purpose being to coordinate American interference in Lao domestic affairs, and that his visit of November 1959 served American political needs in the area. His annual report''s statement that the visit had no bearing on the international situation in Laos, he says, conflicts with the facts: it coincided with a tense political struggle, the Security Council''s consideration of the situation and the illegal despatch of an inquiry mission. Making such a visit without the Security Council''s authorization, the Secretary-General exceeded his competence.'
+      n: 'Engers to Zellweger, New York, Oct. 19, 1960, outgoing code cable no. 399 (sent 2004Z), [file p. 81](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=81) (Hammarskjöld papers, Royal Library, Stockholm). The cable places the statement at the Fifth Committee meeting before the one at which the Secretary-General replied. Names: Hammarskjöld. Check: the day of that meeting; the representative''s name, which the cable does not give.'
       tags:
       - name:hammarskjold-dag
       - ok:fields-time
@@ -475,10 +547,9 @@ ops:
       - laos
       - soviet-union
       place: new-york-city
-      follows:
-      - cal.1960-10-18.united-nations-3
-      c: Sisouk na Champassak, for Laos, answers in the Fifth Committee the Soviet charge that the Secretary-General sent a mission to Laos illegally and the demand for its recall. The first mission, he says, was sent at the Lao Government's request on finances; the present one on the Secretary-General's initiative to coordinate aid. His Government is grateful for UN aid given on many sides with no political implications, and pays the Secretary-General warm tribute. Laos welcomed diplomatic relations with the Soviet Union, asks the great powers to cooperate, and holds that the UN experts should be allowed to go on.
-      n: 'Engers to Zellweger, New York, Oct. 20, 1960, outgoing code cable no. 400 (sent 1913Z), [file pp. 82–83](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=82) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the statement as made at the same Fifth Committee meeting. See [[cal.1960-10-18.united-nations-2]]. Names: Sisouk, Hammarskjöld. Check: the day, which the cable gives only as the same meeting as the Secretary-General''s statement.'
+      part_of: cal.1960-10-18.united-nations-5
+      c: Sisouk na Champassak, for Laos, answers in the Fifth Committee the Soviet charge that the Secretary-General sent missions to Laos illegally, and the demand that they be recalled and disbanded. The first mission, he says, was sent at the Lao Government's request, for help in reorganizing its finances and in economic and administrative reconstruction; the present one on the Secretary-General's initiative, to coordinate assistance. Laos is grateful for U.N. aid, given multilaterally and so without political implications, and pays the Secretary-General warm tribute. Placed as it is, Laos sought aid in a form not open to cold-war propaganda. It welcomed diplomatic relations with the Soviet Union, and asks that great power to point the way to cooperation and show solidarity and a much greater sense of reality toward Laos. The U.N. experts should be let go on with their work undisturbed.
+      n: 'Engers to Zellweger, New York, Oct. 20, 1960, outgoing code cable no. 400 (sent 1913Z), [file pp. 82–83](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=82) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the statement as made at the same meeting as the Secretary-General''s, [[cal.1960-10-18.united-nations-2]]. Names: Sisouk, Hammarskjöld.'
       tags:
       - name:sisouk-na-champassak
       - name:hammarskjold-dag
@@ -491,10 +562,11 @@ ops:
       thread: laos
       place: vientiane
       c: King Savang Vatthana cables Hammarskjöld, for United Nations Day, his sincere good wishes and the expression of his personal confidence and friendship.
-      n: 'Savang Vatthana to Hammarskjöld, Vientiane, Oct. 22, 1960, cable, [file p. 84](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=84) (Hammarskjöld papers, Royal Library, Stockholm). The copy is stamped received Oct. 22, 7:08. Names: Savang Vatthana, Hammarskjöld.'
+      n: 'Savang Vatthana to Hammarskjöld, Vientiane, Oct. 22, 1960, cable (filed "22 0925"), [file p. 84](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=84) (Hammarskjöld papers, Royal Library, Stockholm). The copy is stamped received Oct. 22, 7:08. Names: Savang Vatthana, Hammarskjöld.'
       tags:
       - name:savang-vatthana
       - name:hammarskjold-dag
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-10-22.laos-9
@@ -507,7 +579,7 @@ ops:
       follows:
       - cal.1960-10-22.laos-8
       c: 'Hammarskjöld answers the King''s cable of United Nations Day: he thanks him and assures him of his firm will to serve with modest means a people and country dear to him.'
-      n: 'Hammarskjöld to Savang Vatthana, New York, Oct. 22, 1960, cable (sent 1800 EDT), [file p. 85](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=85) (Hammarskjöld papers, Royal Library, Stockholm). Names: Hammarskjöld, Savang Vatthana.'
+      n: 'Hammarskjöld to Savang Vatthana, New York, Oct. 22, 1960, cable (sent 1800 EDT), [file p. 85](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=85) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-10-22.laos-8]]. Names: Hammarskjöld, Savang Vatthana.'
       tags:
       - name:hammarskjold-dag
       - name:savang-vatthana
@@ -519,19 +591,51 @@ ops:
       thread: laos
       also:
       - united-nations
-      - thailand
       place: vientiane
-      time: 1960-09-11T08:00Z
-      time_zone: Asia/Vientiane
-      c: 'Souvanna Phouma summons Zellweger and tells him Prince Boun Oum, no doubt at Phoumi''s instigation, has put himself at the head of a revolutionary party on Savannakhet radio: "we seize power and abrogate all constitutional rights of the present government", and the country is under a state of siege. Zellweger cables that the conflict may rapidly turn international. Sarit said several days after the Government''s swearing-in that recognition was still under study; he keeps up an effective blockade of Vientiane, and radio propaganda helps the Boun Oum–Phoumi movement. Of the declaration''s allegations, all that is true is fighting between Pathet Lao and army groups. He sends the declaration in clear with the Government''s denial of Sarit''s account.'
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 11, 1960, incoming code cable no. 363 (sent 0800Z; received 1119Z), [file p. 71](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=71) (Hammarskjöld papers, Royal Library, Stockholm). Names: Souvanna Phouma, Zellweger, Boun Oum, Phoumi, Sarit. Check: the hour of the summons, which the cable does not give. See [[cal.1960-09-10.laos]].'
+      c: Souvanna Phouma summons Zellweger and tells him that Prince Boun Oum na Champassak, no doubt at Phoumi's instigation, has put himself at the head of a revolutionary party, in whose name he has declared on Radio Savannakhet that it seizes power and abrogates all constitutional rights of the present Government with immediate effect, and that the whole country is under a state of siege.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 11, 1960, incoming code cable no. 363 (sent 0800Z; received 1119Z), [file p. 71](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=71) (Hammarskjöld papers, Royal Library, Stockholm). The summons comes just before the cable. See [[cal.1960-09-10.laos]]. Names: Souvanna Phouma, Zellweger, Boun Oum, Phoumi.'
       tags:
       - name:souvanna-phouma
       - name:zellweger
       - name:boun-oum-na-champassak
       - name:phoumi-nosavan
-      - name:sarit-thanarat
       - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-09-11.thailand-2
+      when: By Sept. 11
+      date: '1960-09-11'
+      thread: thailand
+      also:
+      - laos
+      c: Sarit says, several days after Souvanna Phouma's Government is sworn in, that the question of its recognition is still under study.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 11, 1960, incoming code cable no. 363 (sent 0800Z; received 1119Z), [file p. 71](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=71) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-09-02.thailand-4]]. Names: Sarit, Souvanna Phouma. Check: the day and the place.'
+      tags:
+      - name:sarit-thanarat
+      - name:souvanna-phouma
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-09-11.laos-5
+      when: Sept. 11
+      date: '1960-09-11'
+      thread: laos
+      also:
+      - united-nations
+      - thailand
+      place: vientiane
+      time: 1960-09-11T08:00Z
+      time_zone: Asia/Vientiane
+      follows:
+      - cal.1960-09-11.laos-2
+      c: Zellweger cables that the conflict may soon take on an international character. Recognition is no question for a Government formed under the Constitution, yet Sarit said several days after the swearing-in of Souvanna Phouma's Government that its recognition was still under study; he keeps up an effective blockade of Vientiane and radio propaganda that serve the Boun Oum–Phoumi movement well. Of the allegations in Boun Oum's declaration, all that is true is that Pathet Lao and army groups have fought in several places in recent days. He sends in clear the declaration and the Government's denial, published that day, which he says reveals the Thai attitude.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 11, 1960, incoming code cable no. 363 (sent 0800Z; received 1119Z), [file p. 71](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=71) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-09-11.laos-2]]. Names: Zellweger, Sarit, Souvanna Phouma, Boun Oum, Phoumi.'
+      tags:
+      - name:zellweger
+      - name:sarit-thanarat
+      - name:souvanna-phouma
+      - name:boun-oum-na-champassak
+      - name:phoumi-nosavan
 - add:
     entry:
       id: cal.1960-09-11.united-nations
@@ -541,7 +645,7 @@ ops:
       also:
       - united-nations
       place: new-york-city
-      c: 'Hammarskjöld answers Zellweger''s cable 366. He regrets to see his Lao friends "going off on one of their nursery sprees" and the King''s unexpected passivity, but values Zellweger''s information and handling. He is concerned at the idea that Zellweger join the U.S., British and French Ambassadors in a démarche to the King: if matters break on East–West lines, one of the three represents a country too recently converted to be safe company. He prefers that the three go together, and that Zellweger see the King on his own, using Hammarskjöld''s letter as the occasion, coordinated in substance with the three but separate in form, timing and protocol.'
+      c: 'Hammarskjöld answers Zellweger''s cable 366. He regrets to see his Lao friends "going off on one of their nursery sprees" and the King''s unexpected passivity, but values Zellweger''s information and handling. He is a little concerned at the idea that Zellweger join the U.S., British and French Ambassadors in a démarche to the King: if matters break on East–West lines, one of the three represents a country too recently converted to be safe company. Should the U.S. proposal come through and London and Paris agree (State has not raised it with him), he prefers that the three go together, and that Zellweger see the King on his own, using Hammarskjöld''s letter as the occasion, coordinated in substance with the three but separate in form, timing and protocol.'
       n: 'Hammarskjöld to Zellweger, New York, Sept. 11, 1960, outgoing code cable no. 319, [file p. 167](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=167) (Hammarskjöld papers, Royal Library, Stockholm). Names: Hammarskjöld, Zellweger, Savang Vatthana.'
       tags:
       - name:hammarskjold-dag
@@ -557,7 +661,7 @@ ops:
       - laos
       - united-nations
       place: new-york-city
-      c: 'Hammarskjöld cables U Nyun at Bangkok, most immediate, a message to transmit urgently to Foreign Minister Thanat Khoman: he is profoundly troubled by the day''s news from Laos, the declaration by Savannakhet radio of Prince Boun Oum, and says he would be grateful for information.'
+      c: 'Hammarskjöld cables U Nyun at Bangkok, most immediate, a message to pass at once to Foreign Minister Thanat Khoman: profoundly troubled by the day''s news from Laos, Prince Boun Oum''s declaration on Radio Savannakhet and what it may mean, he would be grateful for any useful information; the U.N.''s services at Bangkok are at Thanat''s disposal to transmit a message.'
       n: 'Hammarskjöld to U Nyun, New York, Sept. 11, 1960, outgoing code cable no. 815, [file p. 168](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=168) (Hammarskjöld papers, Royal Library, Stockholm). Repeated to Zellweger. Names: Hammarskjöld, U Nyun, Thanat Khoman, Boun Oum.'
       tags:
       - name:hammarskjold-dag
@@ -573,12 +677,11 @@ ops:
       also:
       - laos
       place: new-york-city
-      c: Engers cables Zellweger, for his confidential information, that in handing over the text of the State Department's statement of Sept. 10 the U.S. delegation's representative added that the revolution began against the advice of the U.S. Government, which had tried to reconcile; that the Ambassador at Vientiane is instructed to call on the King; and that State hoped the Secretary-General's representative would join the Ambassadors in a démarche to the King.
-      n: 'Engers to Zellweger, New York, Sept. 12, 1960, outgoing code cable, [file p. 165](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=165) (Hammarskjöld papers, Royal Library, Stockholm). The text of the statement is in cable 321, [file p. 166](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=166), and [file p. 67](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=67). See [[cal.1960-09-10.laos-5]]. Names: Engers, Zellweger, Hammarskjöld. Check: whether this repeats the account of Thacher''s notification to Wachtmeister of the same day, from another file.'
+      c: 'Engers cables Zellweger, for his confidential information, that in handing over the text of the State Department''s statement of Sept. 10 the U.S. delegation''s representative made three oral points: the revolution began against the advice of the U.S. Government, which had always tried to reconcile the political elements; the U.S. Ambassador at Vientiane is instructed to call on the King, in Washington''s view the only force in Laos that can bring about reconciliation; and the State Department hopes the Secretary-General''s representative will join the U.S. and other Ambassadors in a démarche to the King. A handwritten line adds that the United States was told of the Secretary-General''s instruction to Zellweger of the day before, which stands.'
+      n: 'Engers to Zellweger, New York, Sept. 12, 1960, outgoing code cable, [file p. 165](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=165) (Hammarskjöld papers, Royal Library, Stockholm). Engers''s cable 321 of the same day gives the statement''s text, [file p. 166](https://weburn.kb.se/handskrifter/559/004351559,7000004.pdf#page=166). See [[cal.1960-09-10.laos-5]], [[cal.1960-09-11.united-nations]]. Names: Engers, Zellweger. Check: who wrote the handwritten line, and whether it went out with the cable.'
       tags:
       - name:j-f-engers
       - name:zellweger
-      - name:hammarskjold-dag
 - add:
     entry:
       id: cal.1960-09-15.laos-6
@@ -590,7 +693,7 @@ ops:
       - united-nations
       place: vientiane
       c: At a press conference Souvanna Phouma says the cabinet has decided to ask the King for a royal ordinance declaring Phoumi and Leuam Insisiengmay, who have not taken up their posts, no longer members of the Government; asked whether they are dismissed, he says that is unnecessary, since their attitude puts them outside the law. The cabinet has also decided to ask Burma to sell rice and petroleum products, to come by air, against shortages from the closing of the Thai frontier; there is no imminent danger, with stocks for weeks, and it is too soon to speak of a blockade or of going to international bodies. The Thai authorities, he says, have answered every request to free Lao goods on the Thai bank by blaming the hostile attitude of Lao border guards; Laos then ordered its riverside posts evacuated but for the customs and warned the Thai Embassy, and no goods have arrived.
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 16, 1960, incoming code cable no. 386 (sent 1045Z), [file p. 68](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=68) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the AFP summary of the press conferences of Sept. 15, [file pp. 68–70](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=68). Laos 386 is in French. Names: Souvanna Phouma, Phoumi, Leuam Insisiengmay. Check: as of cable 400 of Sept. 20, [file p. 73](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=73), the King had not issued the ordinance.'
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 16, 1960, incoming code cable no. 386 (sent 1045Z), [file pp. 67–69](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=67) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives AFP''s summary of the press conferences of Sept. 15. By Zellweger''s cable 400 of Sept. 20, [file p. 74](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=74), the King has not yet issued the ordinance. Names: Souvanna Phouma, Phoumi, Leuam Insisiengmay.'
       tags:
       - name:souvanna-phouma
       - name:phoumi-nosavan
@@ -605,9 +708,8 @@ ops:
       also:
       - laos
       - united-nations
-      place: bangkok
       c: 'Sarit tells journalists he is displeased at SEATO''s decision to take no positive step on Laos: certain great powers, he says, do not yet see the Communist menace behind the Lao crisis and wish not to move for fear of Chinese or North Vietnamese intervention. The "last minute" is near; Communist China and North Vietnam already help the Lao Government; in an emergency Thailand must decide for itself. Those who profit from the rice trade should be punished; foreign troops are hard to prove to UN observers; Lao Communist soldiers wear American uniforms from surplus.'
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 16, 1960, incoming code cable no. 386 (sent 1045Z), [file pp. 68–70](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=68) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the AFP summary of the press conference of Sept. 15. Names: Sarit. Check: the words of the cable on the great powers and the observers, which carry the cable''s French and a break between pages.'
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 16, 1960, incoming code cable no. 386 (sent 1045Z), [file pp. 69–71](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=69) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives AFP''s summary of the press conference of Sept. 15. Names: Sarit. Check: the words of the cable on the great powers and the observers, which carry the cable''s French and a break between pages; the place of the press conference, which the cable does not give.'
       tags:
       - name:sarit-thanarat
       - ok:fields-time
@@ -617,16 +719,36 @@ ops:
       when: Sept. 19
       date: '1960-09-19'
       thread: laos
-      also:
-      - united-nations
       place: savannakhet
-      c: 'Radio Savannakhet announces that the liberating forces are going to attack and seize Vientiane from the lackeys of the Viet Minh, and tells the Government''s forces to move away from the important strongholds: the Salle des Fêtes, the Premier''s office, Chinaimo camp and Phone Kheng camp. Another broadcast urges Vientiane''s military and police to return to their camps and fight with the liberating forces to rid the country of the Viet Minh''s lackeys, Souvanna Phouma and Quinim Pholsena. Radio Savannakhet again that day denies that Phoumi''s forces are responsible for the incidents at Vientiane on the nights of Sept. 16, 17 and 18, but says Boun Oum has ordered the attack.'
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 19, 1960, incoming code cable no. 394 (sent 1105Z), [file p. 72](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=72) (Hammarskjöld papers, Royal Library, Stockholm). The cable cites *Lao Presse* of Sept. 19 for the first broadcast, and gives the second and the announcement in cable 400 of Sept. 20, [file pp. 73–74](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=73). Names: Souvanna Phouma, Quinim Pholsena, Phoumi, Boun Oum. Check: the place names Phone Kheng and Salle des Fêtes, spelt in the cable as Phone Kene and Salle de Fete; whether the "Sept. 20" broadcast of cable 400 is the same.'
+      c: 'Radio Savannakhet announces that the liberating forces are going to attack and seize Vientiane from the lackeys of the Viet Minh, and tells all to stay alert and keep well away from their chief strongholds: the Salle des Fêtes, the Premier''s office, Chinaimo camp, Phone Kheng camp and other places where troops are stationed.'
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 19, 1960, incoming code cable no. 394 (sent 1105Z), [file p. 72](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=72) (Hammarskjöld papers, Royal Library, Stockholm). Check: the place names Phone Kheng and Salle des Fêtes, spelt in the cable Phone Kene and Salle de Fete.'
+      tags:
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-09-19.laos-15
+      when: Sept. 19
+      date: '1960-09-19'
+      thread: laos
+      place: savannakhet
+      c: Another Radio Savannakhet broadcast urges the military and police at Vientiane to go back to their camps and fight beside the liberating forces to rid the country of the Viet Minh's lackeys, Souvanna Phouma and Quinim Pholsena.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 19, 1960, incoming code cable no. 394 (sent 1105Z), [file p. 72](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=72) (Hammarskjöld papers, Royal Library, Stockholm). Names: Souvanna Phouma, Quinim Pholsena.'
       tags:
       - name:souvanna-phouma
       - name:quinim-pholsena
-      - name:phoumi-nosavan
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-09-19.laos-16
+      when: Sept. 19
+      date: '1960-09-19'
+      thread: laos
+      place: savannakhet
+      c: Radio Savannakhet announces that Prince Boun Oum has visited the King at Luang Prabang that day. The same broadcast denies that Phoumi's forces are responsible for the incidents around Vientiane on the nights of Sept. 16, 17 and 18, but says Boun Oum has ordered the attack on Vientiane.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file p. 74](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=74) (Hammarskjöld papers, Royal Library, Stockholm). Names: Boun Oum, Phoumi.'
+      tags:
       - name:boun-oum-na-champassak
+      - name:phoumi-nosavan
       - ok:fields-time
 - add:
     entry:
@@ -634,11 +756,9 @@ ops:
       when: Sept. 19
       date: '1960-09-19'
       thread: laos
-      also:
-      - united-nations
       place: luang-prabang
-      c: By Radio Savannakhet's announcement, Prince Boun Oum visits the King at Luang Prabang to explain his position and ask the powers he needs to carry out his revolution.
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file p. 73](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=73) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the visit as announced by Radio Savannakhet on Sept. 19; Zellweger does not confirm it. Names: Boun Oum, Savang Vatthana. Check: the visit and its day, which only Radio Savannakhet reports in the cable.'
+      c: Prince Boun Oum visits the King at Luang Prabang to explain his position and to ask for the powers he needs to carry out his revolution and ensure security in the country.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file p. 74](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=74) (Hammarskjöld papers, Royal Library, Stockholm). Only Radio Savannakhet''s broadcast of that day reports the visit in the cable. Names: Boun Oum, Savang Vatthana. Check: the visit and its day.'
       tags:
       - name:boun-oum-na-champassak
       - name:savang-vatthana
@@ -649,14 +769,36 @@ ops:
       when: Sept. 19
       date: '1960-09-19'
       thread: laos
-      also:
-      - united-nations
       place: vientiane
-      c: Souvanna Phouma, who had planned to go to Luang Prabang that day with the cabinet to consult the King, cancels the trip and asks the King by telegram to come to Vientiane, AFP reports in *Lao Presse*.
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file p. 73](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=73) (Hammarskjöld papers, Royal Library, Stockholm). The report is in *Lao Presse*, Sept. 19, as the cable gives it. Names: Souvanna Phouma, Savang Vatthana.'
+      c: Souvanna Phouma, who had planned to go to Luang Prabang with the cabinet on Sept. 19 to consult the King, cancels the trip because of the gravity of the situation and asks the King by telegram to come to Vientiane, AFP reports in *Lao Presse*.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file p. 74](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=74) (Hammarskjöld papers, Royal Library, Stockholm). The cable dates the *Lao Presse* report "29 Sept", its collation line "20". Names: Souvanna Phouma, Savang Vatthana. Check: the day of the decision and of the telegram, which the cable does not give.'
       tags:
       - name:souvanna-phouma
       - name:savang-vatthana
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-09-19.laos-17
+      when: Sept. 19
+      date: '1960-09-19'
+      thread: laos
+      also:
+      - thailand
+      c: Shell decides, for the present, not to press its request to the Thai authorities to carry oil products into Laos.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file p. 74](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=74) (Hammarskjöld papers, Royal Library, Stockholm). The cable has it "yesterday".'
+      tags:
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-09-20.thailand-4
+      when: By Sept. 20
+      date: '1960-09-20'
+      thread: thailand
+      also:
+      - laos
+      c: A Thai police general announces that the Thai Cabinet will examine Shell's request for authority to carry oil products into Laos.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file p. 73](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=73) (Hammarskjöld papers, Royal Library, Stockholm), as *Lao Presse* of Sept. 20 gives it. Check: the day; the general''s name, which the cable does not give.'
+      tags:
       - ok:fields-time
 - add:
     entry:
@@ -666,10 +808,50 @@ ops:
       thread: laos
       also:
       - thailand
-      - united-nations
       place: vientiane
-      c: Gasoline is rationed at Vientiane, with about a week's supply left. Shell, which had asked Thai authority to move fuel, decided the day before not to press the matter for now; the border stays closed. *Lao Presse* asks why Thailand lies in saying there is no blockade.
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file p. 73](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=73) (Hammarskjöld papers, Royal Library, Stockholm). Check: the day, from the cable''s "yesterday" and "this week".'
+      c: '*Lao Presse* asks why Thailand lies in saying it has set up no blockade. It points to gasoline rationing at Vientiane and to a Thai police general''s announcement that the Thai Cabinet would examine Shell''s request to carry oil products into Laos: if there is no blockade, why is the question handled at such a level? After going over other Sarit statements and Thai acts it calls unfriendly, it ends on a conciliatory note: if Thailand sees it was mistaken about the strictly neutral and non-Communist aims of Souvanna Phouma''s Government, let it hold out its hand to Laos, which asks nothing better than to hold out its own. Zellweger comments that the border stays effectively closed and Vientiane has a week''s gasoline, with no apparent shortage of food yet.'
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file pp. 73–74](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=73) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-09-19.laos-17]]. Names: Sarit, Souvanna Phouma, Zellweger.'
+      tags:
+      - name:sarit-thanarat
+      - name:souvanna-phouma
+      - name:zellweger
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-09-20.laos-10
+      when: Sept. 20
+      date: '1960-09-20'
+      thread: laos
+      place: savannakhet
+      c: Radio Savannakhet makes a broadcast much like that of Sept. 19 announcing the attack on Vientiane.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file p. 73](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=73) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-09-19.laos-11]].'
+      tags:
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-09-20.laos-9
+      when: Sept. 20
+      date: '1960-09-20'
+      thread: laos
+      also:
+      - thailand
+      place: vientiane
+      c: '*Lao Presse* says Phoumi''s former intelligence chief is on the Thai bank opposite Vientiane, meaning to attack with a force of 1,000 men of undetermined nationality, Thai or Lao.'
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file p. 73](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=73) (Hammarskjöld papers, Royal Library, Stockholm). Names: Phoumi. Check: the name of the former intelligence chief, which the cable does not give.'
+      tags:
+      - name:phoumi-nosavan
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-09-20.laos-11
+      when: Sept. 20
+      date: '1960-09-20'
+      thread: laos
+      place: vientiane
+      follows:
+      - cal.1960-09-20.laos-9
+      c: The Government asks the population to stay calm and says all needed measures have been taken to repel an attack.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file p. 73](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=73) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-09-20.laos-9]]. Check: whether the appeal answers the *Lao Presse* report, as the cable''s order suggests.'
       tags:
       - ok:fields-time
 - add:
@@ -682,26 +864,23 @@ ops:
       - laos
       - united-nations
       place: new-york-city
-      c: 'Thanat Khoman, in the General Assembly''s general debate, says that a government with no diplomatic representation in a South-East Asian country that borders on Thailand has accused the Thai Government of intervention, of giving opposing forces access to Thai territory, of massing troops on the border and of firing from boats: "a pure travesty." Such charges, he says, may portend open intervention by hidden elements; he asks that impartial authorities such as the UN again investigate in and around that country, where heavy attacks come from forces trained, equipped, supplied and directed by outside powers. Thailand has no material or economic interest and no territorial designs.'
-      n: 'Engers to Zellweger, New York, Sept. 27, 1960, outgoing code cable no. 358 (sent 2235Z), [file pp. 75–77](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=75) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives excerpts of the address. Names: Thanat Khoman, Zellweger. Check: the day of the speech, from the day of the cable.'
+      c: 'Thanat Khoman, in the General Assembly''s general debate, says a government with no diplomatic representation in a South-East Asian country bordering on Thailand has accused the Thai Government of intervention, of letting opposing forces pass through Thai territory, of massing troops on the border and of firing from boats: "a pure travesty." Such charges, he says, may portend open intervention by elements so far hidden. It might be of interest to envisage reviving an investigation inside that country and around it by impartial authorities such as the United Nations, the more so as news that morning tells of heavy attacks by forces trained, equipped, supplied and directed by outside powers. Thailand has no material or economic interest there and no territorial designs.'
+      n: 'Engers to Zellweger, New York, Sept. 27, 1960, outgoing code cable no. 358 (sent 2235Z), [file pp. 75–77](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=75) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives excerpts of the address. Names: Thanat Khoman. Check: the day of the speech, from the day of the cable.'
       tags:
       - name:thanat-khoman
-      - name:zellweger
       - ok:fields-time
 - add:
     entry:
-      id: cal.1960-09-20.laos-9
-      when: Sept. 20
-      date: '1960-09-20'
+      id: cal.1960-08-31.laos-9
+      when: Aug. 31
+      date: '1960-08-31'
       thread: laos
-      also:
-      - thailand
-      - united-nations
-      place: vientiane
-      c: '*Lao Presse* says Phoumi''s former intelligence chief is on the Thai bank opposite Vientiane, intending to attack with a force of 1,000 men of undetermined nationality. The Government asks the population to stay calm.'
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 20, 1960, incoming code cable no. 400 (sent 1115Z), [file p. 73](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=73) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the allegation as *Lao Presse*''s of Sept. 20. Names: Phoumi. Check: the name of the former intelligence chief, which the cable does not give.'
+      place: luang-prabang
+      c: The National Assembly sits at Luang Prabang on the investiture of Souvanna Phouma's coalition cabinet, the debate held in the morning. For all the stir Kong Le's telegram causes there, Souvanna Phouma holds his position through the afternoon.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 60](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-08-31.laos-11]]. Names: Souvanna Phouma, Kong Le.'
       tags:
-      - name:phoumi-nosavan
+      - name:souvanna-phouma
+      - name:kong-le
       - ok:fields-time
 - add:
     entry:
@@ -709,32 +888,43 @@ ops:
       when: Aug. 31
       date: '1960-08-31'
       thread: laos
-      also:
-      - united-nations
       place: luang-prabang
+      part_of: cal.1960-08-31.laos-9
       time: 1960-08-31T10:00Z
       time_zone: Asia/Vientiane
-      c: The National Assembly at Luang Prabang approves the coalition cabinet by unanimous roll call, 47 in favour, four absent, the cabinet members not voting. Souvanna Phouma had kept his position through the afternoon despite the excitement Kong Le's telegram caused at Luang Prabang.
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file pp. 60–61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the vote as at 1700; the investiture debate began that morning. Names: Souvanna Phouma, Kong Le. Check: the day, which the cable gives as Aug. 31 where the tree''s [[cal.1960-08-30.laos-7]] has the investiture by Aug. 30.'
+      c: The National Assembly approves the coalition cabinet by unanimous roll call, 47 in favour, four absent, the cabinet members not voting.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 60](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). [FRUS 1958–60, XVI, doc. 386](https://history.state.gov/historicaldocuments/frus1958-60v16/d386) ¶1 and n.2 (Embassy telegram 444, Aug. 31; Central Files, 751J.00/8–3160) (the approval). The cable gives the vote at 1700. To check: telegram 444. See [[cal.1960-08-30.laos-7]].'
       tags:
-      - name:souvanna-phouma
-      - name:kong-le
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-08-31.laos-4
       when: Aug. 31
       date: '1960-08-31'
       thread: laos
-      also:
-      - united-nations
       place: luang-prabang
+      part_of: cal.1960-08-31.laos-9
       follows:
       - cal.1960-08-31.laos-3
-      c: 'Phoumi at once addresses the Assembly: he now holds the situation to have become normal again, and declares the state of siege lifted, the Committee against the coup d''état dissolved and all powers transferred to Souvanna Phouma''s Government, to whose policy he adheres without reserve. He then makes an appeal to the Committee''s members and promises to forget all that has happened.'
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file pp. 60–61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). The order: after [[cal.1960-08-31.laos-3]], the cable has Phoumi address the Assembly "immediately". Names: Phoumi, Souvanna Phouma.'
+      c: Phoumi at once addresses the Assembly. The situation, he says, has become normal again; he declares the state of siege lifted, his Committee against the coup d'état dissolved and all powers handed to Souvanna Phouma's Government, to whose policy he adheres without reserve.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 60](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). Names: Phoumi, Souvanna Phouma.'
       tags:
       - name:phoumi-nosavan
       - name:souvanna-phouma
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-08-31.laos-12
+      when: Aug. 31
+      date: '1960-08-31'
+      thread: laos
+      follows:
+      - cal.1960-08-31.laos-9
+      c: Phoumi then appeals to Kong Le's coup d'état committee and promises to forget all that has happened.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 60](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). Names: Phoumi, Kong Le. Check: how and where the appeal is made, which the cable does not say.'
+      tags:
+      - name:phoumi-nosavan
+      - name:kong-le
       - ok:fields-time
 - add:
     entry:
@@ -742,9 +932,8 @@ ops:
       when: Aug. 31
       date: '1960-08-31'
       thread: laos
-      also:
-      - united-nations
       place: luang-prabang
+      part_of: cal.1960-08-31.laos-9
       follows:
       - cal.1960-08-31.laos-4
       c: The Assembly then takes up a draft amnesty law covering all illegal acts between Aug. 9 and Aug. 31. It is not yet known whether its adoption is held back pending Souvanna Phouma's mission to Vientiane to persuade the Kong Le group to accept the cabinet.
@@ -759,9 +948,8 @@ ops:
       when: Aug. 31
       date: '1960-08-31'
       thread: laos
-      also:
-      - united-nations
       place: luang-prabang
+      part_of: cal.1960-08-31.laos-9
       follows:
       - cal.1960-08-31.laos-5
       c: The Assembly elects Somsanith its new President, to replace Souvanna Phouma.
@@ -772,15 +960,48 @@ ops:
       - ok:fields-time
 - add:
     entry:
+      id: cal.1960-08-31.laos-10
+      when: Aug. 31
+      date: '1960-08-31'
+      thread: laos
+      follows:
+      - cal.1960-08-31.laos-9
+      c: While the Assembly debates the amnesty, Souvanna Phouma flies to Vientiane with Nhouy Abhay, Quinim Pholsena, Boun Om, Tiao Sisoumang and Mak Vilaysane, to calm the city and win the Kong Le group's acceptance of the cabinet.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file pp. 60–61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). The cable spells the Secretary of State "Tiao Sissouming". Names: Souvanna Phouma, Nhouy Abhay, Quinim Pholsena, Sisoumang. Check: the hour of the flight.'
+      tags:
+      - name:souvanna-phouma
+      - name:nhouy-abhay
+      - name:quinim-pholsena
+      - name:sisoumang
+      - ok:fields-time
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-08-31.laos-11
+      when: Aug. 31
+      date: '1960-08-31'
+      thread: laos
+      place: vientiane
+      time: 1960-08-31T05:00Z
+      time_zone: Asia/Vientiane
+      c: 'Kong Le telegraphs Souvanna Phouma at noon, by *Lao Presse*''s account, in answer to Souvanna''s letter and telegram on forming the new Government. In the name of the whole Lao people he asks that the names of General Phoumi Nosavan and Inpeng Suryadhay be struck from the cabinet list: Souvanna must choose either to massacre him and his 800 men or to remove the two men from the Government.'
+      n: 'Zellweger to the Secretary-General, Vientiane, Aug. 31, 1960, incoming code cable no. 349 (sent 1000Z), [file p. 59](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=59) (Hammarskjöld papers, Royal Library, Stockholm). Names: Kong Le, Souvanna Phouma, Phoumi, Inpeng.'
+      tags:
+      - name:kong-le
+      - name:souvanna-phouma
+      - name:phoumi-nosavan
+      - name:inpeng
+- add:
+    entry:
       id: cal.1960-08-31.laos-7
       when: Aug. 31
       date: '1960-08-31'
       thread: laos
-      also:
-      - united-nations
       place: vientiane
-      c: Souvanna Phouma, in a radio report to the nation that evening on Vientiane radio, says the neutrality of Laos and the use of every means to avoid civil war have been his two chief aims. After reconciliation between south and north, the Government's first task will be to turn to the patriots still in the maquis; he has exceptional powers from his Government to seek a solution. He asks his compatriots of the NLHX to show confidence in him again and send representatives at once, so that they may together end their differences over applying the 1957 agreement, and says he is convinced an accord should be made in the next two or three days. He appeals especially to members of the Second Battalion who refused integration in 1958 to return to their homes.
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file pp. 60–61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the report as "the eve of the 31st". Names: Souvanna Phouma. Check: the day, from the cable''s "eve thirty first"; whether the Second Battalion men are to rejoin Lao units or go home, which the copy leaves open.'
+      follows:
+      - cal.1960-08-31.laos-10
+      c: Souvanna Phouma, in a report to the nation that evening on Vientiane radio, says the neutrality of Laos and the use of every means to avoid civil war have been his two chief aims. After reconciliation between south and north, the Government's first task will be to turn to the patriots still in the maquis; he has exceptional powers from his Government to seek a solution. He asks his compatriots of the NLHX to show confidence in him again and send representatives at once, so that they may together end their differences over applying the 1957 agreement; the nearest administrative authorities will give them every facility. He is convinced an accord should be made in the next two or three days. He appeals especially to members of the Second Battalion who refused integration in 1958.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=61) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the report as of the evening of the 31st. Names: Souvanna Phouma. Check: whether the Second Battalion men are asked to rejoin Lao units or to go home, which the copy leaves open.'
       tags:
       - name:souvanna-phouma
       - ok:fields-time
@@ -790,11 +1011,9 @@ ops:
       when: Aug. 31
       date: '1960-08-31'
       thread: laos
-      also:
-      - united-nations
       place: luang-prabang
       c: Souvanna Phouma presents the coalition cabinet to the King at Luang Prabang, who expresses great satisfaction and installs the Government by royal ordinance, glad at the happy end of the crisis, which has restored Laos's reputation and the army's unity. The ministers return that night, Phoumi excepted, who goes to Savannakhet.
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 3, 1960, incoming code cable no. 356 (sent 0400Z), [file p. 62](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=62) (Hammarskjöld papers, Royal Library, Stockholm). Names: Souvanna Phouma, Savang Vatthana, Phoumi. Check: the day and sequence. Cable 356 puts the flight to Luang Prabang on the afternoon of Aug. 31, "when Kong Le accepted the coalition cabinet", where cable 352 has the Assembly voting at Luang Prabang at 1700 and Souvanna leaving for Vientiane; Gaillard took the Secretary-General''s letter on Aug. 30.'
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 3, 1960, incoming code cable no. 356 (sent 0400Z), [file p. 62](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=62) (Hammarskjöld papers, Royal Library, Stockholm). Names: Souvanna Phouma, Savang Vatthana, Phoumi. Check: the day and the order of events. Cable 356 has Souvanna fly to Luang Prabang on the afternoon of Aug. 31, "when Kong Le accepted" the cabinet; cable 352 has him leave Luang Prabang for Vientiane during the Assembly''s sitting that day and speak on Vientiane radio that evening, and Kong Le hand over his powers only at 1630 on Sept. 1.'
       tags:
       - name:souvanna-phouma
       - name:savang-vatthana
@@ -806,11 +1025,9 @@ ops:
       when: Sept. 1
       date: '1960-09-01'
       thread: laos
-      also:
-      - united-nations
       place: vientiane
-      c: Kong Le's group, in radio statements of Aug. 31 and Sept. 1, attacks the inclusion in the Government of Phoumi and five others of his "nation-selling" group, who would bring civil war again, as against the popular will. It announces a mass protest meeting for that afternoon.
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file pp. 60–61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-08-31.laos]]. Names: Kong Le, Phoumi.'
+      c: Kong Le's group, in radio statements of Aug. 31 and Sept. 1, attacks the inclusion in the Government of Phoumi and five others of his "nation-selling" group, who would bring civil war again, as against the popular will. It announces a mass protest meeting for the afternoon of Sept. 1.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=61) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-08-31.laos]]. Names: Kong Le, Phoumi.'
       tags:
       - name:kong-le
       - name:phoumi-nosavan
@@ -821,15 +1038,13 @@ ops:
       when: Sept. 1
       date: '1960-09-01'
       thread: laos
-      also:
-      - united-nations
       place: vientiane
       time: 1960-09-01T09:30Z
       time_zone: Asia/Vientiane
       follows:
       - cal.1960-09-01.laos-11
       c: 'Kong Le''s communiqué says he has turned over all his powers to Souvanna Phouma''s Government. He asks that all quarrels between the two groups be forgotten and invites everyone to live in calm and order: may the country prosper in the neutrality Souvanna Phouma restored and in the policy the Prime Minister declared before the Assembly.'
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file pp. 60–61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the hour as 1630 on Sept. 1. Names: Kong Le, Souvanna Phouma.'
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=61) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the hour as 1630 on Sept. 1. Names: Kong Le, Souvanna Phouma.'
       tags:
       - name:kong-le
       - name:souvanna-phouma
@@ -839,13 +1054,11 @@ ops:
       when: Sept. 2
       date: '1960-09-02'
       thread: laos
-      also:
-      - united-nations
       place: vientiane
       time: 1960-09-02T05:00Z
       time_zone: Asia/Vientiane
       c: Souvanna Phouma, in a radio message at noon following his earlier ones to the Pathet Lao, recalls his special powers to deal with NLHX soldiers and civilians and appeals to Souphanouvong to come without delay to Vientiane, or another place of his choosing, to discuss the outstanding problems in person.
-      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 3, 1960, incoming code cable no. 356 (sent 0400Z), [file p. 62](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=62) (Hammarskjöld papers, Royal Library, Stockholm). Names: Souvanna Phouma, Souphanouvong. Check: the noon, which the cable gives as "noon two September"; taken as Vientiane time.'
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 3, 1960, incoming code cable no. 356 (sent 0400Z), [file p. 62](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=62) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-08-31.laos-7]]. Names: Souvanna Phouma, Souphanouvong. Check: the noon, which the cable gives as "noon two September"; taken as Vientiane time.'
       tags:
       - name:souvanna-phouma
       - name:souphanouvong
@@ -857,8 +1070,6 @@ ops:
       thread: thailand
       also:
       - laos
-      - united-nations
-      place: bangkok
       c: In a press statement Sarit says Thailand would surely recognize the new Lao Government if it is considered legitimate and in line with international practice. But Souphanouvong's support of Kong Le and the presence of a Viet Minh force in Laos, by unconfirmed reports, make him feel the Kong Le group are Communists, some of them in close touch with Thai Communists, as illegal handbills in their favour distributed in Thailand show. The frontier at Vientiane is still closed by Thailand except for mail.
       n: 'Zellweger to the Secretary-General, Vientiane, Sept. 3, 1960, incoming code cable no. 356 (sent 0400Z), [file p. 62](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=62) (Hammarskjöld papers, Royal Library, Stockholm). Names: Sarit, Souphanouvong, Kong Le. Check: the place of the statement, which the cable does not give.'
       tags:
@@ -866,38 +1077,39 @@ ops:
       - name:souphanouvong
       - name:kong-le
       - ok:fields-time
-- primary:
-    id: cal.1960-12-13.laos-6
-    text: Zellweger to the Secretary-General, Vientiane, Dec. 13, 1960, incoming code cable no. 568 (sent 1000Z), [file p. 88](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=88) (Hammarskjöld papers, Royal Library, Stockholm).
-- add-words:
-    id: cal.1960-12-13.laos-6
-    after: end
-    words: By Zellweger's cable the attack begins at 0615Z, with a small force landing from boats at the southern defence perimeter after scattered mortar fire; shells and machine-gun fire follow along the waterfront.
-    text: Zellweger to the Secretary-General, Vientiane, Dec. 13, 1960, incoming code cable no. 568 (sent 1000Z), [file p. 88](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=88) (Hammarskjöld papers, Royal Library, Stockholm).
-- names:
-    id: cal.1960-12-13.laos-6
+      - ok:fields-place
+- edit:
+    id: cal.1960-08-30.laos-7
+    base: f450e583
+    kind: correct
+    set:
+      when: Aug. 30
+      time: 1960-08-30T11:00Z
+      time_zone: Asia/Vientiane
+      c: 'Souvanna Phouma presents his new cabinet to the National Assembly at Luang Prabang at 6 p.m.: himself Prime Minister and Minister of Foreign Affairs, National Defence and Rural Affairs; Nhouy Abhay, Education, Fine Arts, Sports and Youth; Phoumi Nosavan, Interior, Religious Affairs and Social Welfare; Leuam Insisiengmay, Economic Affairs; Inpeng Suryadhay, Finance; Ou Voravong, Posts and Telecommunications; Quinim Pholsena, Information and Civil Service; Khamsouk Keola, Health; Touby Lyfoung, Justice; Thao Khamsing, Plan and Public Works; Ouane Rathikoun, Khamking Souvanlasy, Tiao Sisoumang and Boun Om, Secretaries of State for National Defence, Foreign Affairs, Rural Affairs and the Interior. His ministerial declaration is the same in all its substance as his declaration of Aug. 16.'
+      n: 'Zellweger to the Secretary-General, Vientiane, Aug. 31, 1960, incoming code cable no. 349 (sent 1000Z), [file p. 58](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=58) (Hammarskjöld papers, Royal Library, Stockholm). Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 60](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm) (the declaration). Zellweger''s cables settle the days: the cabinet presented at 1800 on Aug. 30 (cable 349), the Assembly''s vote at 1700 on Aug. 31 (cable 352). Cable 352 corrects cable 349, which had the declaration without a foreign-policy programme. See [[cal.1960-08-28.laos-4]]. Names: Souvanna, Nhouy Abhay, Phoumi, Leuam Insisiengmay, Inpeng, Ou Voravong, Quinim Pholsena, Khamsouk Keola, Touby Lyfoung, Ouane, Khamking Souvanlasy, Sisoumang.'
+    settles:
+    - 'Check: the days of the investiture and of the Assembly''s approval.'
+- tag:
+    id: cal.1960-08-30.laos-7
     add:
-    - Zellweger
-    tags:
-    - name:zellweger
-- add-words:
-    id: cal.1960-08-30.laos-7
-    after: end
-    words: By Zellweger's cable the ministerial declaration matches Souvanna's of Aug. 16 on internal policy and has no programme for foreign policy.
-    text: Zellweger to the Secretary-General, Vientiane, Aug. 30, 1960, incoming code cable no. 349 (sent 1000Z), [file p. 58](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=58) (Hammarskjöld papers, Royal Library, Stockholm).
-- primary:
-    id: cal.1960-08-30.laos-7
-    text: Zellweger to the Secretary-General, Vientiane, Aug. 30, 1960, incoming code cable no. 349 (sent 1000Z), [file p. 58](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=58) (Hammarskjöld papers, Royal Library, Stockholm). See also cable 352, [file pp. 60–61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60).
-- check:
-    id: cal.1960-08-30.laos-7
-    text: 'Check: Zellweger gives Souvanna Phouma''s presentation of the cabinet to the Assembly at 1800 on Aug. 30 (cable 349) and the Assembly''s roll-call vote at 1700 on Aug. 31, 47 in favour (cable 352); see [[cal.1960-08-31.laos-3]].'
+    - name:nhouy-abhay
+    - name:leuam-insisiengmay
+    - name:inpeng
+    - name:ou-voravong
+    - name:quinim-pholsena
+    - name:khamsouk-keola
+    - name:touby-lyfoung
+    - name:ouane-rattikone
+    - name:khamking-souvanlasy
+    - name:sisoumang
 - primary:
     id: cal.1960-08-31.laos
-    text: Zellweger to the Secretary-General, Vientiane, Aug. 31, 1960, incoming code cable no. 349 (sent 1000Z), [file p. 59](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=59) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the telegram as sent at noon.
+    text: Zellweger to the Secretary-General, Vientiane, Aug. 31, 1960, incoming code cable no. 349 (sent 1000Z), [file p. 59](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=59) (Hammarskjöld papers, Royal Library, Stockholm).
 - add-words:
     id: cal.1960-08-31.laos
     after: end
-    words: 'By Lao Presse''s account Kong Le telegraphs Souvanna that day, asking that Phoumi and Inpeng be struck from the cabinet list: either Souvanna massacres him and his 800 men, or he removes the two. The text broadcast invites Souvanna to give up forming a government if he cannot rid it of them.'
+    words: By Zellweger's cable the broadcast text of Kong Le's telegram invites Souvanna to give up forming a government should it prove impossible to remove Phoumi and Inpeng.
     text: Zellweger to the Secretary-General, Vientiane, Aug. 31, 1960, incoming code cable no. 349 (sent 1000Z), [file p. 59](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=59) (Hammarskjöld papers, Royal Library, Stockholm).
 - names:
     id: cal.1960-08-31.laos
@@ -905,11 +1117,28 @@ ops:
     - Inpeng
     tags:
     - name:inpeng
+- follows:
+    id: cal.1960-08-31.laos
+    add:
+    - cal.1960-08-31.laos-11
+    basis: the broadcast gives the text of the telegram Kong Le sent at noon (Zellweger's cable no. 349, file p. 59)
 - primary:
     id: cal.1960-09-28.laos-2
     text: Zellweger to the Secretary-General, Vientiane, Sept. 29, 1960, incoming code cable no. 430 (sent 1100Z), [file p. 78](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=78) (Hammarskjöld papers, Royal Library, Stockholm).
 - add-words:
     id: cal.1960-09-28.laos-2
     after: end
-    words: By Zellweger's cable Vientiane is represented by three generals, Ouane among them; Souvanna Phouma, who takes no part, says any military accord might be followed by broader talks on the political problems. No reliable report of the results has reached Vientiane, but a cease-fire line between the two forces seems agreed.
+    words: By Zellweger's cable the Phoumi group meets Generals Ouane, Amkha and Sing, who represent Vientiane. No reliable report of the results has reached Vientiane, but a cease-fire line between Phoumi's and Vientiane's forces seems to have been agreed.
     text: Zellweger to the Secretary-General, Vientiane, Sept. 29, 1960, incoming code cable no. 430 (sent 1100Z), [file p. 78](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=78) (Hammarskjöld papers, Royal Library, Stockholm).
+- add:
+    entry:
+      id: cal.1960-09-29.laos-8
+      when: By Sept. 29
+      date: '1960-09-29'
+      thread: laos
+      c: Souvanna Phouma, who takes no part in the commanders' meeting at Luang Prabang, says any military accord reached there might be followed by broader talks to solve the political problems.
+      n: 'Zellweger to the Secretary-General, Vientiane, Sept. 29, 1960, incoming code cable no. 430 (sent 1100Z), [file p. 78](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=78) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-09-28.laos-2]]. Names: Souvanna Phouma. Check: the day and the place of the statement.'
+      tags:
+      - name:souvanna-phouma
+      - ok:fields-time
+      - ok:fields-place

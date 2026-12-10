@@ -5241,6 +5241,13 @@ entries:
         - 'w.friedman-shadow-cold-war 111: all'
         - 'via x.1963-09-24.scscaa-presidium-session-september-24-1963: ?'
     tags: [polity:ussr, vis:only:ussr, ok:fields-place]
+  - id: cal.1963-09-24.china-foreign
+    when: Sept. 24
+    date: '1963-09-24'
+    thread: china-foreign
+    c: The National Committee of the Communist Party of Canada cables the Chinese Communist Party's Central Committee, with brotherly congratulations to the Chinese people and their Party on the fourteenth anniversary of the People's Republic. It wishes the peoples early new victories for peace, democracy, national independence and socialism.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/).'
+    tags: [polity:prc, polity:ca]
   - id: cal.1963-09-25.economy
     when: Sept. 25
     date: '1963-09-25'
@@ -5678,6 +5685,14 @@ entries:
       - 1963-09-26T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1963-09-26.china-foreign
+    when: Sept. 26
+    date: '1963-09-26'
+    place: paris
+    thread: china-foreign
+    c: The Central Committee of the French Communist Party cables the Chinese Communist Party's Central Committee from Paris 巴黎, congratulating the Party and people on socialist construction on the fourteenth anniversary. It affirms its will to struggle for peace and disarmament, for French recognition of the People's Republic and for China's lawful seat in the United Nations.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/).'
+    tags: [polity:prc, polity:fr]
   - id: cal.1963-09-27.opinion-5
     when: Sept. 27
     date: '1963-09-27'
@@ -6046,12 +6061,18 @@ entries:
   - id: cal.1963-09-28.china-leadership-7
     when: Sept. 28
     date: '1963-09-28'
+    place: hanoi
     thread: china-foreign
     also: [vietnam-hanoi]
     follows:
       - cal.1963-09-28.china-leadership-6
-    c: Xuân Thủy, the DRV's Foreign Minister, cables Chen Yi 陈毅 on the PRC's fourteenth anniversary.
-    n: '[[w.chen-yi-nianpu]], 986. The order: after [[cal.1963-09-28.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 986, its order on the page). Names: Xuân Thủy, Chen Yi.'
+    c: Xuân Thủy, the DRV's Foreign Minister, cables Chen Yi 陈毅 on the PRC's fourteenth anniversary.{1} He wishes Chen success in strengthening friendship among states, opposing the aggressive and war policy of U.S.-led imperialism, supporting national liberation movements and defending peace in Asia and the world, and that the brotherhood and cooperation of the two countries grow.{2}
+    n: '[[w.chen-yi-nianpu]], 986; [[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). [[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The order: after [[cal.1963-09-28.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 986, its order on the page). Names: Xuân Thủy, Chen Yi.'
+    src:
+      c: 271a2869
+      rows:
+        - 'w.chen-yi-nianpu 986: 1'
+        - 'w.renmin-ribao [Oct. 4, 1963, 3]: 2'
     tags: [polity:prc, polity:drv, name:chen-yi, name:xuan-thuy, ok:fields-place]
   - id: cal.1963-09-28.testing
     when: Sept. 28
@@ -6075,6 +6096,35 @@ entries:
     c: Peking 北京. Zhu De 朱德 presides at the hundred-and-second session of the Second National People's Congress Standing Committee 第二届全国人大常委会第一百零二次会议, which sets up the Fifth and Sixth Ministries of Machine Building 第五机械工业部和第六机械工业部 and adopts the amended regulations on the service of officers of the Chinese People's Liberation Army 《中国人民解放军军官服役条例》.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1884. Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
+  - id: cal.1963-09-28.cuba
+    when: Sept. 28
+    date: '1963-09-28'
+    place: havana
+    thread: cuba
+    also: [china-foreign]
+    c: Havana 哈瓦那, evening, the Plaza of the Revolution 革命广场. Castro 卡斯特罗 speaks at the mass rally for the third anniversary of the Committees for the Defense of the Revolution. Cuba, he says, is not at peace with an imperialism bent on strangling it; its line is steady opposition to imperialism, chiefly U.S. imperialism; the people are to take up the rifle and the tools of production. Cuba's trade with the Soviet Union runs a deficit of over 100 million pesos, which Cuba must remove as soon as it can. Racial discrimination in the United States will not end before capitalism there does. The stand toward the partial nuclear test ban treaty and the proposal to ban nuclear weapons follows from the same line. The Chinese cultural friendship delegation under Xu Guangxiao 徐光霄 and the delegates to the seventh congress of the International Union of Architects attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/04/4/). The words: 昨晚 (Oct. 4, 1963, 4). Names: Castro. Check: the speech''s own text, not read; the paper gives an account of it.'
+    tags: [polity:cu, polity:us, polity:ussr, polity:prc, name:castro-fidel]
+    time_range:
+      - 1963-09-29T00:00Z
+      - 1963-09-29T03:00Z
+    time_band: evening
+    time_zone: America/Havana
+  - id: cal.1963-09-28.cuba-2
+    when: Sept. 28
+    date: '1963-09-28'
+    place: havana
+    thread: cuba
+    follows:
+      - cal.1963-09-28.cuba
+    c: Havana 哈瓦那, evening. A bomb set in the city by counter-revolutionaries goes off soon after Castro 卡斯特罗 begins his speech at the rally for the third anniversary of the Committees for the Defense of the Revolution. The crowd stays calm.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/04/4/). The words: 昨晚 (Oct. 4, 1963, 4). The order: after [[cal.1963-09-28.cuba]], "soon after Castro began to speak" (Oct. 4, 1963, 4). Names: Castro. Check: where in the city the bomb went off; the dispatch does not say.'
+    tags: [polity:cu, name:castro-fidel]
+    time_range:
+      - 1963-09-29T00:00Z
+      - 1963-09-29T03:00Z
+    time_band: evening
+    time_zone: America/Havana
   - id: cal.1963-09-29.opinion
     when: Sept. 29
     date: '1963-09-29'
@@ -6261,6 +6311,30 @@ entries:
     c: Guangzhou 广州, then Wuhan 武汉. The Algerian military delegation under Maj. Chadli Bendjedid 本·杰迪德·沙德利 reaches Guangzhou and passes through Wuhan on its way to Peking. Army commanders, government officials and hundreds of officers welcome it at both. Col. Ye Xiuzhi 叶修直, deputy head of the Defense Ministry's foreign affairs office, had gone to Shenzhen to meet it and goes with it.
     n: '[[w.renmin-ribao]], [Oct. 1, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/01/4/). The words: 昨天 (Oct. 1, 1963, 4). See [[cal.1963-09-30.china-army]]. Check: the hours and the order of the two stops; the paper gives the day only.'
     tags: [polity:prc, polity:dz]
+  - id: cal.1963-09-29.china-india-war
+    when: Sept. 29
+    date: '1963-09-29'
+    time: 1963-09-29T04:30Z
+    time_approx: true
+    thread: china-india-war
+    also: [china-foreign]
+    c: An Indian aircraft intrudes into the airspace of Tibet 西藏 and Xinjiang 新疆 on a reconnaissance flight, at about 12:30 p.m., Peking says. It flies north of Rutog 日土 along the Xinjiang–Tibet highway, over Aksai Chin 阿克赛钦 and the Sai Tula 赛图拉 area of Hotan 和田, to the Shannuxi 山奴西 area of Yecheng 叶城, turns back, and leaves over the Qiparqap 奇普恰普 and Galwan 加勒万 valleys. It flies in Chinese territory for nearly two hours, at most about 180 km in.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/04/2/). The words: 十二时三十分左右 (Oct. 4, 1963, 2). Check: the place; the dispatch names the districts, not where the plane was reported.'
+    tags: [polity:prc, polity:in, ok:fields-place]
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-29.china-foreign
+    when: Sept. 29
+    date: '1963-09-29'
+    place: sanaa
+    thread: china-foreign
+    c: Sanaa 萨那, evening. Li Qiangfen 李强奋, chargé of the Chinese embassy in Yemen, gives a dinner for National Day for 250. Vice-President "Hasang Amuli" 哈桑·阿姆里, Executive Council chairman "Abudule Ladifu Deyifala" 阿卜杜勒·拉蒂夫·德伊法拉, ministers, officials, officers, figures and envoys attend, with the Chinese experts in Yemen.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月二十九日晚上 (Oct. 4, 1963, 3). Check: the Latin forms of "Hasang Amuli" and "Abudule Ladifu Deyifala"; the paper gives characters only.'
+    tags: [polity:prc, polity:ye]
+    time_range:
+      - 1963-09-29T16:00Z
+      - 1963-09-29T19:00Z
+    time_band: evening
+    time_zone: Asia/Aden
   - id: cal.1963-09-30.transition-and-staff
     when: Sept. 30
     date: '1963-09-30'
@@ -7101,9 +7175,9 @@ entries:
     when: Sept. 30
     date: '1963-09-30'
     thread: china-foreign
-    c: The Foreign Ministers of the Soviet Union, Albania, Bulgaria, Hungary, the GDR, the DPRK, Poland, Romania, Czechoslovakia, Afghanistan and Cambodia cable Chen Yi 陈毅 on the PRC's fourteenth anniversary.
-    n: '[[w.chen-yi-nianpu]], 987. Names: Chen Yi.'
-    tags: [polity:prc, polity:ussr, polity:al, polity:bg, polity:hu, polity:ddr, polity:dprk, polity:pl, polity:ro, polity:cs, polity:af, polity:kh, name:chen-yi, ok:fields-place]
+    c: The Foreign Ministers of Romania, Czechoslovakia, Afghanistan and Cambodia cable Chen Yi 陈毅 on the PRC's fourteenth anniversary.
+    n: '[[w.chen-yi-nianpu]], 987. The paper prints the cables of the Soviet, Albanian, Bulgarian, Hungarian, East German, North Korean and Polish Foreign Ministers apart, each with its own date line, Sept. 30, 1963 ([[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/)); each is an entry of its own (see [[cal.1963-09-30.china-foreign-29]]). Names: Chen Yi.'
+    tags: [polity:prc, polity:ro, polity:cs, polity:af, polity:kh, name:chen-yi, ok:fields-place]
   - id: cal.1963-09-30.china-leadership-10
     when: Sept. 30
     date: '1963-09-30'
@@ -7140,9 +7214,9 @@ entries:
     date: 1963-09
     at: before 1963-09-21
     thread: china-foreign
-    c: Dugersuren 杜格尔苏伦, Mongolia's Foreign Minister, and "Su Min" 苏敏, Burma's acting Foreign Minister, cable Chen Yi 陈毅 on the PRC's fourteenth anniversary.
-    n: '[[w.chen-yi-nianpu]], 987. The words: 9月底10月初 (987). Names: Chen Yi.'
-    tags: [polity:prc, polity:mn, polity:bu, name:chen-yi, ok:fields-place]
+    c: '"Su Min" 苏敏, Burma''s acting Foreign Minister, cables Chen Yi 陈毅 on the PRC''s fourteenth anniversary.'
+    n: '[[w.chen-yi-nianpu]], 987. The words: 9月底10月初 (987). The paper prints Dugersuren''s cable apart, with no date line ([[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/)); it is an entry of its own (see [[cal.1963-09.china-foreign]]). Names: Chen Yi.'
+    tags: [polity:prc, polity:bu, name:chen-yi, ok:fields-place]
   - id: cal.1963-09.africa-2
     when: Sept.
     date: 1963-09
@@ -7483,3 +7557,222 @@ entries:
       - 1963-09-30T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-propaganda-3
+    when: Sept. 30
+    date: '1963-09-30'
+    place: moscow
+    thread: china-propaganda
+    also: [china-moscow]
+    c: Moscow 莫斯科. The Chinese photograph exhibition "The People's Communes Advance" 人民公社在前进中, held by the Soviet Ministry of Culture under the 1963 China–USSR cultural cooperation plan, opens in the hall of the Academy of Arts. "Kuziniezuofu" 库兹涅佐夫, first deputy minister of culture, cuts the ribbon. More than 200 photographs are shown in five parts. Ambassador Pan Zili 潘自力 and foreign envoys attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/04/4/). The words: 今天 (Oct. 4, 1963, 4). Names: Pan Zili. Check: the Latin form of "Kuziniezuofu"; the paper gives characters only.'
+    tags: [polity:prc, polity:ussr, name:pan-zili]
+  - id: cal.1963-09-30.china-propaganda-4
+    when: Sept. 30
+    date: '1963-09-30'
+    place: moscow
+    thread: china-propaganda
+    also: [china-moscow]
+    part_of: cal.1963-09-30.china-propaganda-3
+    c: Moscow 莫斯科. At the opening of the exhibition, "Kuziniezuofu" 库兹涅佐夫, first deputy minister of culture, speaks briefly.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/04/4/). The words: 首先作了简短讲话 (Oct. 4, 1963, 4). See [[cal.1963-09-30.china-propaganda-3]]. Check: the Latin form of "Kuziniezuofu"; the paper gives characters only.'
+    tags: [polity:prc, polity:ussr]
+  - id: cal.1963-09-30.china-propaganda-5
+    when: Sept. 30
+    date: '1963-09-30'
+    place: moscow
+    thread: china-propaganda
+    also: [china-moscow]
+    follows:
+      - cal.1963-09-30.china-propaganda-4
+    part_of: cal.1963-09-30.china-propaganda-3
+    c: Moscow 莫斯科. At the opening, Ambassador Pan Zili 潘自力 speaks on the communes' birth, growth and advantages and what they have achieved; the exhibition will help the Soviet people know them and strengthen the two peoples' friendship.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/04/4/). The order: after [[cal.1963-09-30.china-propaganda-4]], Kuznetsov spoke "first" (首先) (Oct. 4, 1963, 4). See [[cal.1963-09-30.china-propaganda-3]]. Names: Pan Zili.'
+    tags: [polity:prc, polity:ussr, name:pan-zili]
+  - id: cal.1963-09-30.china-foreign-29
+    when: Sept. 30
+    date: '1963-09-30'
+    thread: china-foreign
+    c: Soviet Foreign Minister Gromyko 葛罗米柯 cables Chen Yi 陈毅, congratulating him on the fourteenth anniversary of the People's Republic. He wishes the Chinese people success in socialist construction and in the struggle for the friendship of peoples and lasting peace, and that the indestructible friendship of the Soviet and Chinese peoples grow stronger.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/); [[w.chen-yi-nianpu]], 987 (the cable). Names: Gromyko, Chen Yi.'
+    tags: [polity:prc, polity:ussr, name:gromyko-andrei, name:chen-yi]
+  - id: cal.1963-09-30.china-foreign-30
+    when: Sept. 30
+    date: '1963-09-30'
+    place: tirana
+    thread: china-foreign
+    c: Albanian Foreign Minister Behar Shtylla 贝哈尔·什图拉 cables Chen Yi 陈毅 from Tirana 地拉那, with brotherly congratulations on the fourteenth anniversary. He wishes China success in its socialist construction and, in the struggle against U.S. imperialism and "modern revisionism", for the victory of the common cause and the safeguarding of peace in Asia and the world.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/); [[w.chen-yi-nianpu]], 987 (the cable). Names: Chen Yi.'
+    tags: [polity:prc, polity:al, name:chen-yi]
+  - id: cal.1963-09-30.china-foreign-31
+    when: Sept. 30
+    date: '1963-09-30'
+    thread: china-foreign
+    c: Bulgarian Foreign Minister Ivan Bashev 伊·巴谢夫 cables Chen Yi 陈毅, congratulating him on the fourteenth anniversary. He wishes him health and success in widening the friendship and cooperation of the two peoples and in the work for world peace.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/); [[w.chen-yi-nianpu]], 987 (the cable). Names: Bashev, Chen Yi.'
+    tags: [polity:prc, polity:bg, name:bashev-ivan, name:chen-yi]
+  - id: cal.1963-09-30.china-foreign-32
+    when: Sept. 30
+    date: '1963-09-30'
+    thread: china-foreign
+    c: Hungarian Foreign Minister János Péter 彼得·亚诺什 cables Chen Yi 陈毅, congratulating him on the fourteenth anniversary. He says Hungary will work to develop the relations and cooperation of the two peoples on the principles of Marxism-Leninism, and to strengthen socialism and peace in the world.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/); [[w.chen-yi-nianpu]], 987 (the cable). Names: Péter, Chen Yi.'
+    tags: [polity:prc, polity:hu, name:peter-janos, name:chen-yi]
+  - id: cal.1963-09-30.china-foreign-33
+    when: Sept. 30
+    date: '1963-09-30'
+    place: east-berlin
+    thread: china-foreign
+    c: East German Foreign Minister Lothar Bolz 洛塔·博尔茨 cables Chen Yi 陈毅 from Berlin 柏林, congratulating the Chinese people on the fourteenth anniversary. He wishes them success in peaceful socialist construction and in the struggle for world peace.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/); [[w.chen-yi-nianpu]], 987 (the cable). Names: Bolz, Chen Yi.'
+    tags: [polity:prc, polity:ddr, name:bolz-lothar, name:chen-yi]
+  - id: cal.1963-09-30.china-foreign-5
+    when: Sept. 30
+    date: '1963-09-30'
+    place: pyongyang
+    thread: china-foreign
+    c: Pak Song Chol 朴成哲, the DPRK's foreign minister, cables Chen Yi 陈毅 from Pyongyang 平壤, congratulating him on the fourteenth anniversary. He expects the fighting friendship and cooperation of the Korean and Chinese peoples to grow in the common struggle against imperialism and "modern revisionism" and for socialism, and wishes Chen success in promoting friendship of peoples and defending peace in Asia and the world.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/); [[w.chen-yi-nianpu]], 987 (the cable). Names: Pak Song Chol, Chen Yi.'
+    tags: [polity:prc, polity:dprk, name:pak-song-chol, name:chen-yi]
+  - id: cal.1963-09.china-foreign
+    when: Sept., late, to early Oct.
+    date: 1963-09
+    at: before 1963-09-21
+    thread: china-foreign
+    c: Mongolian Foreign Minister Dugersuren 杜格尔苏伦 cables Chen Yi 陈毅, congratulating him on the fourteenth anniversary. He wishes him success in his work for socialism, peace and friendship among peoples.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/); [[w.chen-yi-nianpu]], 987 (the cable). The words: 9月底10月初 (987). Names: Chen Yi. Check: the day; the paper prints the cable with no date line, and the book gives late September or early October.'
+    tags: [polity:prc, polity:mn, name:chen-yi, ok:fields-place]
+  - id: cal.1963-09-30.china-foreign-12
+    when: Sept. 30
+    date: '1963-09-30'
+    thread: china-foreign
+    c: Polish Foreign Minister Adam Rapacki 亚当·腊帕茨基 cables Chen Yi 陈毅, congratulating him on the fourteenth anniversary. He hopes the two governments will go on strengthening the bonds of friendship of their peoples for peace, progress, democracy and the victory of socialism, and wishes him health and success.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/); [[w.chen-yi-nianpu]], 987 (the cable). Names: Rapacki, Chen Yi.'
+    tags: [polity:prc, polity:pl, name:rapacki-adam, name:chen-yi]
+  - id: cal.1963-09-30.china-foreign-13
+    when: Sept. 30
+    date: '1963-09-30'
+    place: tel-aviv
+    thread: china-foreign
+    c: The Central Committee of the Israeli Communist Party cables the Chinese Communist Party's Central Committee from Tel Aviv 特拉维夫, with good wishes on the fourteenth anniversary and for China's socialist construction. It hopes the Chinese Party will take steps to promote the unity of the world communist movement and the socialist camp, and of the movement with the Soviet Communist Party, "the acknowledged vanguard", and the Soviet Union.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/).'
+    tags: [polity:prc, polity:il]
+  - id: cal.1963-09-30.china-foreign-14
+    when: Sept. 30 or Oct. 1
+    date: '1963-09-30'
+    place: colombo
+    thread: china-foreign
+    c: Colombo 科伦坡. Xie Kexi 谢克西, China's ambassador, gives a National Day reception for more than 600. Governor-General "Weilian Gaobolawa" 威廉·高伯拉瓦 and Prime Minister Sirimavo Bandaranaike 西丽玛沃·班达拉奈克 attend, with three ministers, members of parliament, officials and the heads of the Ceylon–China Friendship Association and of the Afro-Asian solidarity association.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日和一日分别 (Oct. 4, 1963, 3). Names: Sirimavo Bandaranaike. Check: the day; the dispatch of Oct. 2 gives Sept. 30 and Oct. 1 for the receptions as a group. Check: the Latin form of "Weilian Gaobolawa"; the paper gives characters only.'
+    tags: [polity:prc, polity:lk, name:bandaranaike-srimavo]
+  - id: cal.1963-09-30.china-foreign-15
+    when: Sept. 30 or Oct. 1
+    date: '1963-09-30'
+    place: jakarta
+    thread: china-foreign
+    c: Jakarta 雅加达. Yao Zhongming 姚仲明, China's ambassador, gives a National Day reception for more than 600. The deputy first ministers Leimena 莱梅纳, Subandrio 苏班德里约 (foreign affairs) and Roeslan Abdulgani 阿卜杜加尼 (information), Chaerul Saleh 萨勒, chairman of the Provisional People's Consultative Congress, Arudji Kartawinata 阿鲁季·卡塔威纳塔, speaker of the Cooperation Parliament, and Aidit 艾地, the Congress's deputy chairman and chairman of the PKI, attend, with other officials, party leaders and figures.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日和一日分别 (Oct. 4, 1963, 3). Names: Yao Zhongming, Leimena, Subandrio, Roeslan Abdulgani, Chaerul Saleh, Aidit. Check: the day; the dispatch of Oct. 2 gives Sept. 30 and Oct. 1 for the receptions as a group.'
+    tags: [polity:prc, polity:id, name:yao-zhongming, name:leimena-johannes, name:subandrio, name:abdulgani-roeslan, name:saleh-chaerul, name:aidit-dipa-nusantara]
+  - id: cal.1963-09-30.china-foreign-16
+    when: Sept. 30 or Oct. 1
+    date: '1963-09-30'
+    place: phnom-penh
+    thread: china-foreign
+    c: Phnom Penh 金边. Chen Shuliang 陈叔亮, China's ambassador, gives a National Day reception for 500. Prime Minister Prince Kantol 康托尔, Nhiek Tioulong 涅·刁龙, vice-president of the Throne Council, the presidents of the National Assembly and the Royal Council, two princesses, a Throne Council member and the cabinet attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日和一日分别 (Oct. 4, 1963, 3). Names: Chen Shuliang, Kantol, Nhiek Tioulong. Check: the day; the dispatch of Oct. 2 gives Sept. 30 and Oct. 1 for the receptions as a group.'
+    tags: [polity:prc, polity:kh, name:chen-shuliang, name:norodom-kantol, name:nhiek-tioulong]
+  - id: cal.1963-09-30.china-foreign-17
+    when: Sept. 30 or Oct. 1
+    date: '1963-09-30'
+    place: kabul
+    thread: china-foreign
+    c: Kabul 喀布尔. Hao Ting 郝汀, China's ambassador, gives a National Day reception. Prime Minister Mohammad Yusuf 穆罕默德·优素福, Second Deputy Prime Minister "Ali Aihamaide Bopa'er" 阿里·艾哈迈德·波帕尔, Marshal "Sha'a Hualihan" 沙阿·华利汗, the National Assembly's speaker, ministers and generals attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日和一日分别 (Oct. 4, 1963, 3). Names: Mohammad Yusuf. Check: the day; the dispatch of Oct. 2 gives Sept. 30 and Oct. 1 for the receptions as a group. Check: the Latin forms of "Ali Aihamaide Bopa''er" and "Sha''a Hualihan"; the paper gives characters only.'
+    tags: [polity:prc, polity:af, name:yusuf-mohammed]
+  - id: cal.1963-09-30.china-foreign-18
+    when: Sept. 30 or Oct. 1
+    date: '1963-09-30'
+    place: kathmandu
+    thread: china-foreign
+    c: Kathmandu 加德满都. Zhang Shijie 张世杰, China's ambassador, gives a National Day reception for more than 300. Prince "Basongdela" 巴松德拉, chairman of the Regency Council, Surya Bahadur Thapa 苏里雅·巴哈杜尔·塔帕, acting chairman of the Council of Ministers, and ministers, assistant ministers and officers attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日和一日分别 (Oct. 4, 1963, 3). Check: the day; the dispatch of Oct. 2 gives Sept. 30 and Oct. 1 for the receptions as a group. Check: the Latin form of "Basongdela"; the paper gives characters only.'
+    tags: [polity:prc, polity:np]
+  - id: cal.1963-09-30.china-foreign-19
+    when: Sept. 30 or Oct. 1
+    date: '1963-09-30'
+    place: rangoon
+    thread: china-foreign
+    c: Rangoon 仰光. Geng Biao 耿飚, China's ambassador, gives a National Day reception for about 400. Foreign Minister U Thi Han 吴蒂汉, three members of the Revolutionary Council, including its minister of information and its minister of trade development and industry, and party and mass-organization leaders, artists, writers and journalists attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日和一日分别 (Oct. 4, 1963, 3). Names: Geng Biao. Check: the day; the dispatch of Oct. 2 gives Sept. 30 and Oct. 1 for the receptions as a group.'
+    tags: [polity:prc, polity:bu, name:geng-biao]
+  - id: cal.1963-09-30.china-foreign-20
+    when: Sept. 30 or Oct. 1
+    date: '1963-09-30'
+    place: karachi
+    thread: china-foreign
+    c: Karachi 卡拉奇. Ding Guoyu 丁国钰, China's ambassador, gives a National Day reception for about 500. Aziz Ahmed 阿齐兹·艾哈迈德, the Foreign Ministry's secretary, other officials and senior officers of the three services attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日和一日分别 (Oct. 4, 1963, 3). Names: Ding Guoyu, Aziz Ahmed. Check: the day; the dispatch of Oct. 2 gives Sept. 30 and Oct. 1 for the receptions as a group.'
+    tags: [polity:prc, polity:pk, name:ding-guoyu, name:ahmed-aziz]
+  - id: cal.1963-09-30.china-foreign-21
+    when: Sept. 30 or Oct. 1
+    date: '1963-09-30'
+    place: vientiane
+    thread: china-foreign
+    c: Vientiane 万象. Liu Chun 刘春, China's ambassador, gives a National Day reception for more than 200. The interior minister of the Lao government of national union, "Fang Fengsawan" 方·丰萨万, and other officials and figures attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日和一日分别 (Oct. 4, 1963, 3). Names: Liu Chun. Check: the day; the dispatch of Oct. 2 gives Sept. 30 and Oct. 1 for the receptions as a group.'
+    tags: [polity:prc, polity:la, name:liu-chun]
+  - id: cal.1963-09-30.china-foreign-22
+    when: Sept. 30 or Oct. 1
+    date: '1963-09-30'
+    place: damascus
+    thread: china-foreign
+    c: Damascus 大马士革. Xu Yixin 徐以新, China's ambassador, gives a National Day reception for 300. Prime Minister and Foreign Minister Bitar 比塔尔 and other senior officials and figures attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日和一日分别 (Oct. 4, 1963, 3). Names: Xu Yixin, Bitar. Check: the day; the dispatch of Oct. 2 gives Sept. 30 and Oct. 1 for the receptions as a group.'
+    tags: [polity:prc, polity:sy, name:xu-yixin, name:bitar-salah-al-din]
+  - id: cal.1963-09-30.china-foreign-23
+    when: Sept. 30 or Oct. 1
+    date: '1963-09-30'
+    place: baghdad
+    thread: china-foreign
+    c: Baghdad 巴格达. Zhang Weilie 张伟烈, China's ambassador, gives a National Day reception. Prime Minister "Beike'er" 贝克尔, the ministers of defense, trade and health, senior officers and others attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日和一日分别 (Oct. 4, 1963, 3). Names: Zhang Weilie. Check: the day; the dispatch of Oct. 2 gives Sept. 30 and Oct. 1 for the receptions as a group. Check: the Latin form of "Beike''er"; the paper gives characters only.'
+    tags: [polity:prc, polity:iq, name:zhang-weilie]
+  - id: cal.1963-09-30.china-foreign-24
+    when: Sept. 30 or Oct. 1
+    date: '1963-09-30'
+    place: new-delhi
+    thread: china-foreign
+    c: New Delhi 新德里. Chen Zhaoyuan 陈肇沅, chargé of the Chinese embassy in India, gives a National Day reception for more than 250. "Pandite Sendela'er" 潘迪特·森德拉尔 and other friends of China in Delhi and the Ministry of External Affairs' chief of protocol attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日和一日分别 (Oct. 4, 1963, 3). Check: the day; the dispatch of Oct. 2 gives Sept. 30 and Oct. 1 for the receptions as a group. Check: the Latin form of "Pandite Sendela''er"; the paper gives characters only.'
+    tags: [polity:prc, polity:in]
+  - id: cal.1963-09-30.china-foreign-25
+    when: Sept. 30
+    date: '1963-09-30'
+    place: khartoum
+    thread: china-foreign
+    c: Khartoum 喀土穆. Gu Xiaobo 谷小波, China's ambassador, gives a National Day reception for more than 250. The education minister, Maj.-Gen. "Falide" 法里德, represents Ibrahim Abboud 易卜拉欣·阿布德, president of the Supreme Council of the Armed Forces. The ministers of information and labor and of foreign affairs, the chief justice, figures and envoys attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日 (Oct. 4, 1963, 3). Names: Abboud. Check: the Latin form of "Falide"; the paper gives characters only.'
+    tags: [polity:prc, polity:sd, name:abboud-ibrahim]
+  - id: cal.1963-09-30.china-foreign-26
+    when: Sept. 30
+    date: '1963-09-30'
+    place: dar-es-salaam
+    thread: china-foreign
+    c: Dar es Salaam 达累斯萨拉姆. Shi Gu 施谷, chargé of the Chinese embassy in Tanganyika, gives a National Day reception for more than 300. Vice-President Kawawa 卡瓦瓦, four ministers, senior officers, TANU executive members, members of the National Assembly, envoys, representatives of nationalist parties of East, Central and Southern Africa and overseas Chinese attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 三十日 (Oct. 4, 1963, 3). Names: Kawawa.'
+    tags: [polity:prc, polity:tz, name:kawawa]
+  - id: cal.1963-09-30.china-foreign-27
+    when: Sept. 30
+    date: '1963-09-30'
+    place: conakry
+    thread: china-foreign
+    c: Conakry 科纳克里. Ke Hua 柯华, China's ambassador, gives a National Day reception for more than 200. The secretary-general of the presidency, ministers of rural economy, planning and public works and labor, the army chief of staff, the secretary-general of the All-African People's Congress, envoys and heads of African nationalist parties attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日 (Oct. 4, 1963, 3). Names: Ke Hua.'
+    tags: [polity:prc, polity:gn, name:ke-hua]
+  - id: cal.1963-09-30.china-foreign-28
+    when: Sept. 30
+    date: '1963-09-30'
+    place: bamako
+    thread: china-foreign
+    c: Bamako 巴马科. Lai Yali 赖亚力, China's ambassador, gives a National Day reception for about 350. The first vice-president of the National Assembly, the ministers of justice and finance, the defense and security secretary of state, other ministers, leading members of the Sudanese Union party, figures and envoys attend.
+    n: '[[w.renmin-ribao]], [Oct. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/04/3/). The words: 九月三十日 (Oct. 4, 1963, 3).'
+    tags: [polity:prc, polity:ml]

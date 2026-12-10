@@ -1,17 +1,15 @@
 patch: 2026-12-10-small-readings-y26
-by: small-readings-y26 (Sonnet)
+by: small-readings-y26 (Sonnet); audited by Claude (Opus), Dec. 10, 2026
 ops:
 - primary:
     id: cal.1960-10-01.laos-4
-    text: 'Zellweger to Hammarskjöld, letter, Vientiane, Oct. 7, 1960, [file p. 5](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=5) (para. 3: Palmer''s statement of Oct. 1 that the United States has suspended military aid to Laos, the
-      situation there being confused; Zellweger gives Palmer''s post as head of the U.S. military assistance mission at Saigon; Hammarskjöld papers, Royal Library, Stockholm)'
-- check:
-    id: cal.1960-10-01.laos-4
-    text: 'Check: Zellweger gives Palmer as head of the U.S. military assistance mission at Saigon, where the line has him Director of Military Assistance in the International Security Affairs office.'
+    text: 'Zellweger to Hammarskjöld, letter, Vientiane, Oct. 7, 1960, [file p. 5](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=5) (para. 3: the statement of Oct. 1 that the United States
+      had suspended military aid to Laos, the situation there being confused; Zellweger calls Palmer chief of the U.S. military assistance mission at Saigon, where [FRUS 1958–60, I, doc. 201](https://history.state.gov/historicaldocuments/frus1958-60v01/d201)
+      n.3 gives him Director of the U.S. Military Assistance Program, due in Vietnam in October; Hammarskjöld papers, Royal Library, Stockholm)'
 - primary:
     id: cal.1960-10-03.laos
-    text: Zellweger to Hammarskjöld, letter, Vientiane, Oct. 7, 1960, [file pp. 5–6](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=5) (the NLHX Central Committee has named its delegation to negotiate, Phoumi Vongvichit at its head, a
-      member of Souvanna Phouma's Government of 1957–58; the task is, in Souvanna Phouma's words, to apply the Vientiane agreements of 1957; Zellweger does not name the other two; Hammarskjöld papers, Royal Library, Stockholm)
+    text: 'Zellweger to Hammarskjöld, letter, Vientiane, Oct. 7, 1960, [file pp. 5–6](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=5) (para. 4: Phoumi Vongvichit at the head of the NLHX
+      delegation, the other members not named; the task, in Souvanna Phouma''s words, to apply the Vientiane agreements of 1957; the day not given; Hammarskjöld papers, Royal Library, Stockholm)'
 - add:
     entry:
       id: cal.1960-10-07.laos-12
@@ -20,23 +18,37 @@ ops:
       thread: laos
       place: washington
       c: The State Department, at the request of the U.S. Ambassador at Vientiane, denies the report that the United States has suspended military aid to Laos.
-      n: 'Zellweger to Hammarskjöld, letter, Vientiane, Oct. 7, 1960, [file p. 5](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=5) (para. 3; Hammarskjöld papers, Royal Library, Stockholm). Check: the day and the form of the denial, given
-        as after Palmer''s statement of Oct. 1 and by Oct. 7; the Ambassador''s name, Brown, from the tree. See [[cal.1960-10-01.laos-4]].'
-      tags: []
+      n: 'Zellweger to Hammarskjöld, letter, Vientiane, Oct. 7, 1960, [file p. 5](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=5) (para. 3; Hammarskjöld papers, Royal Library, Stockholm).
+        See [[cal.1960-10-01.laos-4]]. Check: the day and the form of the denial, after Palmer''s statement of Oct. 1 ("par la suite") and by Oct. 7; the Ambassador, Brown, is not named in the letter.'
+      tags:
+      - name:brown-winthrop-g
 - add:
     entry:
       id: cal.1960-10-07.laos-13
       when: By Oct. 7
       date: '1960-10-07'
       thread: laos
-      c: The Lao Government names its delegation to negotiate with the NLHX. Quinim Pholsena, Minister of Information and a member of the Santiphab (the Peace Party), which had 7 deputies in the previous National Assembly, heads it. Souvanna Phouma puts
-        the delegations' task as applying the Vientiane agreements concluded in 1957 between the Government and the Pathet Lao representatives.
-      n: 'Zellweger to Hammarskjöld, letter, Vientiane, Oct. 7, 1960, [file pp. 5–6](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=5) (para. 4; Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-10-03.laos]]. Names: Quinim
-        Pholsena, Souvanna Phouma. Check: the day of the naming, not given; the other members, not named; the place.'
+      place: vientiane
+      c: The Lao Government names its delegation to negotiate with the NLHX. Quinim Pholsena, Minister of Information and a member of the Santiphab (the Peace Party), which had 7 deputies in the previous
+        National Assembly, heads it. Souvanna Phouma puts the delegations' task as applying the Vientiane agreements concluded in 1957 between the Government and the Pathet Lao representatives.
+      n: 'Zellweger to Hammarskjöld, letter, Vientiane, Oct. 7, 1960, [file pp. 5–6](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=5) (para. 4; Hammarskjöld papers, Royal Library, Stockholm).
+        See [[cal.1960-10-03.laos]]. Names: Quinim Pholsena, Souvanna Phouma. Check: the day of the naming, not given; the other members, not named.'
       tags:
       - name:quinim-pholsena
       - name:souvanna-phouma
-      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-10-07.laos-14
+      when: By Oct. 7
+      date: '1960-10-07'
+      thread: laos
+      place: vientiane
+      c: The Lao Government means to reject the condition of the U.S. Ambassador's letter of Sept. 29 that it make the promised funds available to all provinces, by Zellweger's information.
+      n: 'Zellweger to Hammarskjöld, letter, Vientiane, Oct. 7, 1960, [file p. 5](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=5) (para. 3; Hammarskjöld papers, Royal Library, Stockholm).
+        Check: the day, not given; the Government''s answer, not seen; the Ambassador, Brown, is not named in the letter.'
+      tags:
+      - name:brown-winthrop-g
+      - name:zellweger
 - add:
     entry:
       id: cal.1960-08-25.laos-14
@@ -45,8 +57,8 @@ ops:
       thread: laos
       place: vientiane
       c: The National Assembly meets in closed session at Vientiane. Thirty-four deputies take part; it has 69 in all.
-      n: 'Gaillard, report on the trip to Savannakhet, Vientiane, Aug. 26, 1960, [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000044.pdf#page=4) (para. 4, in a parenthesis; Hammarskjöld papers, Royal Library, Stockholm). Check: the session''s
-        business, not given; the count is Gaillard''s, with 69 deputies in all.'
+      n: 'Gaillard, report on the trip to Savannakhet, Vientiane, Aug. 26, 1960, [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000044.pdf#page=4) (para. 4, in a parenthesis; Hammarskjöld
+        papers, Royal Library, Stockholm). Check: the session''s business, not given.'
       tags: []
 - add:
     entry:
@@ -57,8 +69,8 @@ ops:
       also:
       - laos
       c: By Clarac's account, the Americans refuse Sarit's Government transport to Savannakhet of 200 Lao officer cadets now in training at Bangkok.
-      n: 'Granger to Zellweger, memorandum, Bangkok visit, Aug. 26, 1960, [file p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000045.pdf#page=3) (item 2(i)(b), as reported in informed Bangkok circles; Hammarskjöld papers, Royal Library, Stockholm).
-        Names: Clarac, Sarit. Check: the day, from her visit of Aug. 23–24; whether the Thai Government asked for the transport in writing, not given.'
+      n: 'Granger to Zellweger, memorandum, Bangkok visit, Aug. 26, 1960, [file p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000045.pdf#page=3) (item 2(i)(b); Hammarskjöld papers, Royal Library,
+        Stockholm). Names: Clarac, Sarit. Check: the day, by Granger''s talks of Aug. 23 and 24; Clarac gives it as reported in informed Bangkok circles.'
       tags:
       - name:clarac
       - name:sarit-thanarat
@@ -70,8 +82,9 @@ ops:
       date: '1960-10-28'
       thread: europe-and-the-alliance-britain
       place: london
-      c: 'Randolph Churchill, after hearing the verdict, tells reporters smilingly: "I am not saying a word."'
-      n: '"Randolph Churchill Wins Court Case" (AP), [*Bangkok World*, Oct. 30, 1960](https://weburn.kb.se/handskrifter/555/004351555,7000052.pdf#page=5), at 5 (clipping, file p. 5; Hammarskjöld papers, Royal Library, Stockholm). Names: Randolph Churchill.'
+      c: 'Randolph Churchill, after hearing the verdict, tells reporters: "I am not saying a word."'
+      n: '"Randolph Churchill Wins Court Case" (AP), [*Bangkok World*, Oct. 30, 1960](https://weburn.kb.se/handskrifter/555/004351555,7000052.pdf#page=5), at 5 (clipping, file p. 5; Hammarskjöld papers,
+        Royal Library, Stockholm). Names: Randolph Churchill.'
       tags:
       - name:randolph-churchill
 - add:
@@ -82,13 +95,14 @@ ops:
       thread: laos
       also:
       - united-nations
-      c: Mme J. Kaemmerer's house at Phou Khao Khouai is looted of the things she has brought there from Pakse, where she has been closing up her other house. She loses her savings of thirty years in Indochina. She is left with one kip in her pocket and
-        an empty suitcase.
-      n: 'Kaemmerer to Hammarskjöld, letter, Oct. 24, 1960, [file pp. 3–4](https://weburn.kb.se/handskrifter/555/004351555,7000051.pdf#page=3) (handwritten; Hammarskjöld papers, Royal Library, Stockholm). Names: Kaemmerer. Check: the day of the looting,
-        not given, and before the letter; the place name, written "Phou Khao Khonai" in the letter''s head; the French is read from the handwriting.'
+      place: phou-khao-khouay
+      c: Mme J. Kaemmerer's house at Phou Khao Khouay is looted of the things she has just brought there from Pakse, where she has been closing up her house. She loses her savings of thirty years in Indochina.
+        Her collection, begun with the Stockholm Olympics of 1912, is carried off, she writes, by "pirates".
+      n: 'Kaemmerer to Hammarskjöld, letter, Phou Khao Khouay, Oct. 24, 1960, [file pp. 3–5](https://weburn.kb.se/handskrifter/555/004351555,7000051.pdf#page=3) (handwritten; Hammarskjöld papers, Royal
+        Library, Stockholm). Names: Kaemmerer. Check: the day of the looting, not given, and before the letter; that "cette nuit tragique" (file p. 3) is the night of the looting; the French is read from
+        the handwriting.'
       tags:
       - name:j-kaemmerer
-      - ok:fields-place
 - add:
     entry:
       id: cal.1960-10-24.laos-6
@@ -97,27 +111,71 @@ ops:
       thread: laos
       also:
       - united-nations
+      place: phou-khao-khouay
       follows:
       - cal.1960-10-24.laos-5
-      c: Mme J. Kaemmerer leaves Phou Khao Khouai for Vientiane with one kip in her pocket and an empty suitcase.
-      n: 'Kaemmerer to Hammarskjöld, letter, Oct. 24, 1960, [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000051.pdf#page=4) (handwritten; Hammarskjöld papers, Royal Library, Stockholm). Names: Kaemmerer. Check: the day of her leaving, not
-        given, and before the letter; where she goes, read "vers Vientiane" from the handwriting. The order: after [[cal.1960-10-24.laos-5]], the letter (the looting leaves her only that).'
+      c: Mme J. Kaemmerer leaves Phou Khao Khouay for Vientiane with one kip in her pocket and an empty suitcase.
+      n: 'Kaemmerer to Hammarskjöld, letter, Phou Khao Khouay, Oct. 24, 1960, [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000051.pdf#page=4) (handwritten; Hammarskjöld papers, Royal Library,
+        Stockholm). The order: after [[cal.1960-10-24.laos-5]], the letter, file p. 4 (the house so cleaned out that she left with one kip). See [[cal.1960-10-24.laos-5]]. Names: Kaemmerer. Check: the day
+        of her leaving, not given, and before the letter; the French is read from the handwriting.'
       tags:
       - name:j-kaemmerer
-      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-10-21.laos-11
+      when: By Oct. 21
+      date: '1960-10-21'
+      thread: laos
+      also:
+      - united-nations
+      place: vientiane
+      c: At his last talk with Zellweger, Souvanna Phouma asks whether the UN mission could be reinforced by military observers able to check sections of the frontier where a military threat appears. Zellweger
+        says he will put the suggestion to Hammarskjöld, and points to the legal and other difficulties.
+      n: 'Zellweger to Hammarskjöld, letter, Vientiane, Oct. 21, 1960, [file p. 10](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=10) (para. 4; Hammarskjöld papers, Royal Library, Stockholm).
+        Names: Souvanna Phouma, Zellweger, Hammarskjöld. Check: the day of the talk, not given.'
+      tags:
+      - name:souvanna-phouma
+      - name:zellweger
+      - name:hammarskjold-dag
+- add:
+    entry:
+      id: cal.1960-10-21.laos-12
+      when: By Oct. 21
+      date: '1960-10-21'
+      thread: laos
+      also:
+      - united-nations
+      c: The NLHX Central Committee, in statements broadcast by radio, has asked several times that the International Control Commission be reactivated, and has spoken against any UN intervention in Laos.
+      n: 'Zellweger to Hammarskjöld, letter, Vientiane, Oct. 21, 1960, [file p. 10](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=10) (para. 4; Hammarskjöld papers, Royal Library, Stockholm).
+        Check: the days of the broadcasts, not given.'
+      tags: []
 - add-words:
     id: cal.1960-09-10.laos-5
     after: end
-    words: By the broadcasts the movement is headed by Boun Oum, with Phoumi head of a Military Committee. The Department is in regular communication with the Ambassador at Vientiane. American dependents were sent to Thailand several weeks before, because
-      of the disturbed conditions and the flooding of the Mekong.
-    text: Wachtmeister, memorandum, Sept. 12, 1960, [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000047.pdf#page=4) (the Department's release as Thacher passed it; Hammarskjöld papers, Royal Library, Stockholm)
+    words: The release gives Boun Oum as the movement's head, by the broadcasts, and Phoumi as head of a Military Committee. It says the Department is in regular communication with the Ambassador at Vientiane,
+      and that American dependents were evacuated to Thailand several weeks before, for disturbed conditions aggravated by the Mekong's flooding.
+    text: Wachtmeister to Hammarskjöld, memorandum, Sept. 12, 1960, [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000047.pdf#page=4) (the Department's release, "issued afternoon September
+      10", as Thacher passed it; Hammarskjöld papers, Royal Library, Stockholm)
+- edit:
+    id: cal.1960-09-10.laos-5
+    base: 370b9510
+    set:
+      time_range:
+      - 1960-09-10T16:00Z
+      - 1960-09-10T22:00Z
+      time_band: afternoon
+      time_zone: America/New_York
+- primary:
+    id: cal.1960-08-19.laos-3
+    text: 'Wachtmeister to Hammarskjöld, memorandum, Sept. 12, 1960, [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000047.pdf#page=4) (the Department''s release of Sept. 10: dependents evacuated
+      to Thailand "several weeks ago"; Hammarskjöld papers, Royal Library, Stockholm)'
 - add-words:
     id: cal.1960-10-06.laos-4
     after: end
-    words: By Zellweger's account Souvanna Phouma and Brown each go to Luang Prabang that day to see the King, separately and with opposed aims. Souvanna Phouma is also to ask the King to summon the troops and officials who followed the committee to submit
-      to the legal Government, and wants no more negotiations between the Government and the committee.
-    text: Zellweger to Hammarskjöld, letter, Vientiane, Oct. 7, 1960, [file pp. 3–4](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=3) (para. 3; Hammarskjöld papers, Royal Library, Stockholm)
+    words: By Zellweger's account Souvanna Phouma and Brown go to Luang Prabang separately that day, with opposed aims. Souvanna Phouma means also to ask the King to summon the troops and officials who
+      followed the committee to submit to the legal Government; he wants no more negotiations between the Government and the committee.
+    text: Zellweger to Hammarskjöld, letter, Vientiane, Oct. 7, 1960, [file pp. 3–4](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=3) (para. 2; Hammarskjöld papers, Royal Library, Stockholm)
 - primary:
     id: cal.1960-10-06.laos-5
-    text: 'Zellweger to Hammarskjöld, letter, Vientiane, Oct. 7, 1960, [file pp. 3–5](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=3) (para. 3: that Brown goes to see the King on Oct. 6, apart from Souvanna Phouma''s own visit; Hammarskjöld
-      papers, Royal Library, Stockholm)'
+    text: 'Zellweger to Hammarskjöld, letter, Vientiane, Oct. 7, 1960, [file pp. 3–4](https://weburn.kb.se/handskrifter/555/004351555,7000050.pdf#page=3) (paras. 2–3: Brown goes to see the King on Oct.
+      6, apart from Souvanna Phouma, with an aim opposed to his; Hammarskjöld papers, Royal Library, Stockholm)'
