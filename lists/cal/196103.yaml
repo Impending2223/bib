@@ -3300,18 +3300,29 @@ entries:
     date: '1961-03-13'
     place: santiago-de-cuba
     thread: cuba-bay-of-pigs
-    c: 'Night raid on the Santiago de Cuba refinery by the exile team Teacup: seven 57 mm shells fired, five hits, and 200 rounds of .50 caliber; an explosion in the cracking plant. The Barbara J picks the team up. Cadick reports; he judges Teacup the coolest team he has seen and proposes four of its men as leaders for pre-invasion teams.{1} Rip Robertson leads the raiding party.{2}'
-    n: '[[w.pfeiffer-official-history-of-the]], III, 335–36 (App. E: the cable, IN 3307, 0920Z Mar. 14, 1961); [[w.pfeiffer-official-history-of-the]], III, 234. Made public: [[w.pfeiffer-official-history-of-the]], III, 335 (released 1998, under the JFK Act). The night: the raid, as the cable reports it (335). Check: the copy is partly illegible; the hour (the debarkation printed "13?45R March"), the place of the pickup, and the four men''s names.'
+    c: 'Night raid on the Santiago de Cuba refinery by the exile team Teacup: seven 57 mm shells fired, five hits, and 200 rounds of .50 caliber; an explosion in the cracking plant. The Barbara J picks the team up. Cadick reports; he judges Teacup the coolest team he has seen and proposes four of its men as leaders for pre-invasion teams.{1} Rip Robertson leads the raiding party.{2} By Cuba''s account, a fast ship, armed, lights out, enters the mouth of Santiago de Cuba Bay at dawn on Mar. 13 and fires on the Punta Gorda refinery of the Cuban Petroleum Institute with .50 caliber machine guns and 57 mm guns; the garrison of the Morro drives it off; one sailor killed, several soldiers and civilians wounded.{3}'
+    n: 'U.N. doc. [A/4708](https://documents.un.org/api/symbol/access?s=A/4708&l=en&t=pdf), 1. [[w.pfeiffer-official-history-of-the]], III, 335–36 (App. E: the cable, IN 3307, 0920Z Mar. 14, 1961); [[w.pfeiffer-official-history-of-the]], III, 234. Made public: [[w.pfeiffer-official-history-of-the]], III, 335 (released 1998, under the JFK Act). The night: the raid, as the cable reports it (335). Check: the copy is partly illegible; the hour (the debarkation printed "13?45R March"), the place of the pickup, and the four men''s names. Check: Roa''s letter puts the attack at dawn on Mar. 13 (U.N. doc. A/4708, 1); the cable''s night of Mar. 13–14, and the range here, disagree with it.'
     src:
-      c: a9998ff1
+      c: e258e20e
       rows:
         - 'w.pfeiffer-official-history-of-the III, 335–36: ?'
         - 'w.pfeiffer-official-history-of-the III, 234: 2'
+        - 'https://documents.un.org/api/symbol/access?s=A/4708&l=en&t=pdf: 3'
     time_range:
       - 1961-03-14T03:00Z
       - 1961-03-14T05:00Z
     time_band: night
     time_zone: America/Havana
+  - id: cal.1961-03-13.cuba
+    when: Mar. 13
+    date: '1961-03-13'
+    thread: cuba
+    also: [united-nations]
+    follows:
+      - cal.1961-03-13.cuba-bay-of-pigs
+    c: 'Roa writes the President of the General Assembly on the attack on the Punta Gorda refinery at Santiago de Cuba, at dawn that day by his account: an act of political piracy, part of the U.S.-organized preparations to invade Cuba with a force trained in Florida and Guatemala. Cuba protests, adds the attack to its complaint before the First Committee, and asks that the letter be circulated.'
+    n: 'U.N. doc. [A/4708](https://documents.un.org/api/symbol/access?s=A/4708&l=en&t=pdf), 1–3 (Roa to the President of the General Assembly, letter dated Mar. 13, 1961; document dated Mar. 14). The attack itself is [[cal.1961-03-13.cuba-bay-of-pigs]]. Names: Roa. Check: the place the letter was written; it gives none.'
+    tags: [name:roa-y-garcia-raul, ok:fields-time, ok:fields-place]
   - id: cal.1961-03-14.vietnam-hanoi
     when: Mar. 14
     date: '1961-03-14'
@@ -4349,6 +4360,16 @@ entries:
     c: The Education Ministry 教育部, with the Health Ministry 卫生部, adds to the 1960 health standards for new students rules on epidemic diseases, infectious hepatitis among them, and for new specialties.
     n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 497–498 (《中共中央批转教育部党组关于一九六一年高等学校招生工作的请示报告》, Apr. 26, 1961, with the Education Ministry Party group''s report of Mar. 17, 493–500; printed from the Central Archives'' holdings). Made public: 2013. Check: the day, and the place.'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-03-17.cuba
+    when: Mar. 17
+    date: '1961-03-17'
+    place: nyc
+    thread: cuba
+    also: [united-nations]
+    c: 'The Chairman of Guatemala''s U.N. delegation, Carlos Alejos, answers Cuba''s note of Feb. 23 (A/4701, issued Feb. 28): the charges are Goebbels-style propaganda, Cuba the aggressor in the hemisphere. Guatemala is no satellite. It cites Foreign Minister Unda Murillo''s plenary statement on the force trained in Camagüey and the failed rising of late Nov. 1960. It asks that the note be circulated.'
+    n: 'U.N. doc. [A/4710](https://documents.un.org/api/symbol/access?s=A/4710&l=en&t=pdf), 1–3 (letter of Mar. 17, 1961; pp. 4–7 not read). The heading names the office only; Alejos signs A/4716 as Chairman of the delegation ([A/4716](https://documents.un.org/api/symbol/access?s=A/4716&l=en&t=pdf), 2). To check: A/4710 pp. 4–7, with the signature. Names: Alejos, Unda Murillo.'
+    tags: [name:alejos-carlos, name:unda-murillo-jesus-v]
+    time_zone: America/New_York
   - id: cal.1961-03-18.laos
     when: Mar. 18
     date: '1961-03-18'
@@ -5259,6 +5280,16 @@ entries:
     c: 'A telegram from Jidda: King Saud is pleased with the tenor of the State Department''s press release on the Dhahran announcement.'
     n: 'FRUS 1961–63, XVII, doc. [24](https://history.state.gov/historicaldocuments/frus1961-63v17/d24) (Battle to Dungan, Mar. 21, 1961: "A telegram has since been received from Jidda"). Check: the day. See [[cal.1961-03-16.middle-east-2]]. Names: Saud ibn Abd al-Aziz Al Saud.'
     tags: [name:saud-ibn-abd-al-aziz-al-saud]
+  - id: cal.1961-03-21.cuba-2
+    when: Mar. 21
+    date: '1961-03-21'
+    place: nyc
+    thread: cuba
+    also: [united-nations]
+    c: 'Alejos, for Guatemala, to the U.N.: Cuba''s charge of Mar. 13 that the invasion force is trained in Florida and Guatemala is false. Guatemala has opened its whole territory to an OAS inspection committee; Cuba refuses inspection. Guatemala has expelled the Cuban exiles who broke the rules of asylum. Circulated Mar. 24.'
+    n: 'U.N. doc. [A/4716](https://documents.un.org/api/symbol/access?s=A/4716&l=en&t=pdf), 1–2 (letter of Mar. 21, signed Alejos; circulated Mar. 24). See [[cal.1961-03-13.cuba]]. Names: Alejos.'
+    tags: [name:alejos-carlos]
+    time_zone: America/New_York
   - id: cal.1961-03-22.foreign-aid
     when: Mar. 22
     date: '1961-03-22'
@@ -5986,6 +6017,20 @@ entries:
     c: 'Bowles, Under Secretary of State, to Gilpatric: State thinks it appropriate, with no demonstrable urgency to supply helicopters to India, to defer action until the broader problems of military aid have been reviewed. This answers Douglas''s letter of Dec. 19, 1960.'
     n: '[FRUS 1958–60, XV, doc. 272](https://history.state.gov/historicaldocuments/frus1958-60v15/d272) (n.3: Bowles''s letter, a copy attached to the source text) Made public: FRUS 1958–60, XV (1992). See [[cal.1960-12-19.south-asia-2]]. Names: Bowles, Gilpatric, Douglas.'
     tags: [name:bowles-chester, name:gilpatric-roswell-l, name:douglas-james-h-jr]
+  - id: cal.1961-03-23.africa
+    when: Mar. 23
+    date: '1961-03-23'
+    place: nyc
+    thread: africa
+    also: [united-nations]
+    c: 'The U.N. First Committee opens its debate on Africa: a U.N. programme for independence and development (item 88, put forward by the United States). The Chairman, Sir Claude Corea of Ceylon, ill, asks the Vice-Chairman to take his place for the rest of the session; Kurka of Czechoslovakia takes the chair. Stevenson: the Africans should shape the programme and the U.S. will help; more help is to go through the U.N. and the Economic Commission for Africa. Pakistan''s Hasan: a regional programme on the Colombo Plan''s model, planned by the Africans; against new imperialists; an Africa Fund for pre-investment and infrastructure, governed by a committee of Africans, East and West paying equally. Nigeria''s Wachuku: all Africa free within ten years at most; the U.S. has put forward no programme; a debate without one is a waste of time; a special African fund is needed. Stevenson: the U.S. will help formulate a programme once the Africans take the initiative.'
+    n: 'U.N. doc. [A/C.1/SR.1137](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1137&l=en&t=pdf), 3–6, paras. 1–23 (Thursday, Mar. 23, 1961, "at 10.55 a.m."; agenda item 88; "The meeting rose at 12.50 p.m."). The item put forward by the United States: U.N. doc. [A/4515](https://documents.un.org/api/symbol/access?s=A/4515&l=en&t=pdf), 1. The Chairman, 3, paras. 1–4; Stevenson, 3–4, paras. 5–8, and 5–6, para. 23; Hasan, 4–5, paras. 9–16; Wachuku, 5, paras. 17–22. The range is the sitting''s; the record gives the items no hour of their own. To check: the item''s papers, A/4515 and Add.1 (see [[cal.1960-09-28.africa]], [[cal.1960-10-20.africa]]), A/4585 (see [[cal.1960-11-22.united-nations]]), A/C.1/829 and A/C.1/831. Names: Corea, Stevenson, Wachuku, Kurka. Check: Hasan has no name entry (Pakistan''s Hasan may be the register''s `syed-fida-hasan`).'
+    tags: [name:corea-claude-stanley, name:stevenson-adlai-e, name:wachuku-jaja-anucha, name:karel-kurka]
+    time_zone: America/New_York
+    time_range:
+      - 1961-03-23T15:55Z
+      - 1961-03-23T17:50Z
+    range_basis: record
   - id: cal.1961-03-24.program
     when: Mar. 24
     date: '1961-03-24'
@@ -6218,6 +6263,20 @@ entries:
     c: 'Temporary Extended Unemployment Compensation Act of 1961, [75 Stat. 8](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg8.pdf), signed: some 700,000 jobless workers, their State benefits exhausted, to be helped at once; another 2.5 million within a year.'
     n: 'Statement by the President Upon Signing the Temporary Extended Unemployment Compensation Act, [1961 Pub. Papers 220](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=278) (Mar. 24, 1961; "which I have just signed into law"; Public Law 87-6). [75 Stat. 8](https://www.govinfo.gov/content/pkg/STATUTE-75/pdf/STATUTE-75-Pg8.pdf) (1961). Split under R17: the House''s votes of the day are [[cal.1961-03-24.program]]. See [[cal.1961-03-24.program]]; [[cal.1961-03-24.jobs-and-wages]].'
     tags: [name:kennedy-john-f]
+  - id: cal.1961-03-24.africa
+    when: Mar. 24
+    date: '1961-03-24'
+    place: nyc
+    thread: africa
+    also: [united-nations]
+    c: 'The U.N. First Committee, on Africa. Peru''s Belaúnde: the U.S. illustrative draft (A/4515/Add.1) is no plan of concrete aid but holds ideas to take into account; Africa''s problems are the U.N.''s test; he praises the African delegations for rejecting the Soviet demand for the immediate abolition of colonialism, and Nigeria''s five to ten years for the whole continent; Africa should keep clear of ideological conflict, which would break its unity; the great powers should agree on a programme and none refuse to contribute to Africa''s economic progress.'
+    n: 'U.N. doc. [A/C.1/SR.1138](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1138&l=en&t=pdf), 7–8, paras. 1–7 (Friday, Mar. 24, 1961, "at 10.55 a.m."; agenda item 88, "continued"; "The meeting rose at 11.25 a.m."). Belaúnde was the only speaker. See [[cal.1961-03-23.africa]]. Names: Belaúnde.'
+    tags: [name:belaunde-victor-andres]
+    time_zone: America/New_York
+    time_range:
+      - 1961-03-24T15:55Z
+      - 1961-03-24T16:25Z
+    range_basis: record
   - id: cal.1961-03-25.soviet-union
     when: Mar. 25
     date: '1961-03-25'
@@ -7234,6 +7293,20 @@ entries:
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 443–444: ?'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXVI, 444, 447: 2'
     tags: [ok:fields-place]
+  - id: cal.1961-03-28.africa
+    when: Mar. 28
+    date: '1961-03-28'
+    place: nyc
+    thread: africa
+    also: [united-nations]
+    c: The U.N. First Committee, 11 a.m., on Africa. No member is ready to speak; the Chairman, Kurka, regrets it and again invites names for the list of speakers. The meeting rises after five minutes.
+    n: 'U.N. doc. [A/C.1/SR.1139](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1139&l=en&t=pdf), 9, para. 1 (Tuesday, Mar. 28, 1961, "at 11 a.m."; "The meeting rose at 11.5 a.m."). See [[cal.1961-03-24.africa]]. Names: Kurka.'
+    tags: [name:karel-kurka]
+    time_zone: America/New_York
+    time_range:
+      - 1961-03-28T16:00Z
+      - 1961-03-28T16:05Z
+    range_basis: record
   - id: cal.1961-03-29.states-and-cities
     when: Mar. 29
     date: '1961-03-29'
@@ -7706,6 +7779,20 @@ entries:
     c: The Center 中共中央 orders the second quarter's grain allocation met, the spring famine's critical season. The stricken provinces, Peking 北京, Tianjin 天津, Shanghai 上海, Liaoning 辽宁, exports, the army and special uses need at least 5.434 billion *jin*, 646 million below the first plan of 6.08 billion; the exporting provinces can send only 2.434 billion, 3 billion short, the Center seeking imports. Old grain out in April, tails cleared in May, summer grain in June. Heilongjiang's and Jilin's grain mainly to Liaoning, Zhejiang's and Jiangxi's all to Shanghai, Sichuan's mainly to Peking and Tianjin, the Bureaus supervising. Reserves to be spent in the lean months; the Grain Ministry may allocate in emergencies; vegetables and wild herbs to be gathered.
     n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 385–387 (《中共中央关于坚决完成第二季度粮食调拨计划的通知》, Mar. 30, 1961, to the Bureaus and the provincial, city and regional committees; the table by province not printed; printed from the Central Archives'' holdings). Made public: 2013.'
     tags: [polity:prc, vis:only:prc, ok:fields-place]
+  - id: cal.1961-03-30.testing
+    when: Mar. 30
+    date: '1961-03-30'
+    place: nyc
+    thread: testing
+    also: [united-nations, soviet-union]
+    c: 'The U.N. First Committee ends its consideration of disarmament. Gromyko: the U.S. has asked for a temporary postponement, and the Soviet Government will not press for further discussion this session; the two Governments will go on exchanging views in June and July 1961, resume negotiations in a body whose composition is to be agreed, and report the progress to the sixteenth session. Stevenson: the U.S. is eager to resume at an early date and expects to be ready by the end of July, after its study of its disarmament policies. The joint U.S.–Soviet draft (A/C.1/L.267), that the Assembly take up disarmament and all pending proposals at its sixteenth session, is adopted unanimously. Canada''s Nesbitt hopes the negotiating body will find a means of communicating with the Disarmament Commission. Ethiopia''s Gebre-Egzy: the ten-Power draft (A/C.1/L.254), which Ethiopia sponsored, is not a disarmament proposal as such; he reserves his position in that respect. Sudan''s Adeel makes the same reservation. France''s Bérard: the Ten-Nation Committee is the body in which to resume. Nigeria''s Wachuku reserves the right to speak. The Committee is to elect a new Rapporteur at its next meeting.'
+    n: 'U.N. doc. [A/C.1/SR.1141](https://documents.un.org/api/symbol/access?s=A/C.1/SR.1141&l=en&t=pdf), 13–14, paras. 1–16 (Thursday, Mar. 30, 1961, "at 3.15 p.m."; agenda items 67, 86, 69 and 73, "concluded"; "The meeting rose at 3.40 p.m."). Gromyko, 13, para. 2; Stevenson, 13, paras. 4–5; the vote, 14, para. 11; Bérard, 14, paras. 13–14. The range is the sitting''s. To check: A/C.1/L.267 (not served by the U.N. in English); the 1136th meeting, which deferred the item. Names: Gromyko, Stevenson, Nesbitt, Adeel, Bérard, Wachuku. Check: Gebre-Egzy has no name entry; the Soviet–U.S. understanding''s own date.'
+    tags: [name:gromyko-andrei, name:stevenson-adlai-e, name:wachuku-jaja-anucha, name:mr-nesbitt, name:omar-abdel-hamid-adeel, name:berard-armand]
+    time_zone: America/New_York
+    time_range:
+      - 1961-03-30T20:15Z
+      - 1961-03-30T20:40Z
+    range_basis: record
   - id: cal.1961-03-31.opinion
     when: Mar. 31
     date: '1961-03-31'
