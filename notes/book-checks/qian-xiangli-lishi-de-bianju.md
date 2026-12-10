@@ -1065,3 +1065,44 @@ Patch `inbox/2026-12-09-cuhk-v5-1962m.yaml`; `patch-check` 0 errors. Offsets: Qi
 ## Audit of v5-1963i (Opus, Dec. 9, 2026)
 
 Note `notes/leftovers/cuhk-v5-1963i-audit.md`; the patch corrected in place, `patch-check` 0 errors, 4 warnings. The Cambodian comment is re-dated "By July 31" (`cal.1963-07-31.china-polemic`, the ledger claim moved): the tree's Wengao entry of July 31 carries the same words in the *Cankao ziliao* of that day. Its line no longer holds the *Renmin ribao*'s printing of Aug. 1. `cal.1962.china-army` is kept as an entry, dated by its start, fall 1962, with each press report its own entry once the papers are read. Run h's Nov. 18 entries are now merged, and this patch drops the Checks the Wengao answers. The Montgomery add-words keep only "Montgomery speaks", because run o puts Mao's reading on Sept. 23. Wu Lengxi's account is named in the July 5 line, and Deng's gloss is dated by 1993. Waiting for a Sonnet reader: Wengao XVI, 436 n.3, the Cairo *al-Gumhuriya*'s call for a cease-fire (by Nov. 19, 1962).
+
+## Run waiting-frus (Sonnet reader, Dec. 10, 2026): the FRUS rows of the leftovers list, `notes/leftovers/waiting-2026-12-09.tsv`, group `frus` (15 rows)
+
+Patch `inbox/2026-12-09-cuhk-waiting-frus.yaml`; `patch-check` 0 errors, 25 warnings (all "possible duplicate" and "one event?" on same-day entries that are distinct, for the merger to `keep`).
+
+**Read, whole, with their notes, at history.state.gov (no copy, so no offset).** FRUS 1961–63, VII, doc. 354 (pp. 856–63); XV, doc. 201 (pp. 539–44); XXII, doc. 191 (pp. 399–402) and doc. 186 (pp. 387–92); FRUS 1964–68, XXX, doc. 14 (pp. 23–24); XXII, doc. 183 n.6 (to place the Aug. 1 news conference that doc. 186 n.3 names).
+
+**FRUS XV pp. 539–544, checked.** The list's maker took them as read with doc. 201, and that holds: doc. 201 begins on p. 539 and ends on p. 544, and VII doc. 354 n.0 names pp. 539–44 as the Germany passages of the same telegram. Nothing on those pages lies outside doc. 201. Every item of doc. 201 is now in the tree or in this patch (see the rows below).
+
+**The 15 rows.**
+- Rows 1–3 (the Soviets' word of September; the first draft; the JCS comments) are in the tree, from runs k and l, each citing the document as read: `cal.1963-09.china-moscow`, `cal.1963-10-15.china-bomb-3`, `cal.1964-02-26.china-bomb-4`. Doc. 191 and doc. 14 read whole against them: they hold.
+- Row 4 (doc. 201: the interview, the consultations of July 25, Rusk's talks with Gromyko and Dobrynin, the corns remark to Spaak): in the tree as `cal.1963-07-26.testing-4`, the primary on `cal.1963-07-25.testing`, `cal.1963-07-26.berlin-and-vienna-5` and `cal.1963-07-26.berlin-and-vienna`. They hold against doc. 201.
+- Rows 5 to 14 (doc. 354 and doc. 201: West Africa 1960, the British information, Kennedy's letter and Harriman's word to Gromyko, de Gaulle's visit, the Fiat model, the 60 percent, the bombers, McNamara's speech, Rusk's talks, the press reports): entered, below.
+- Row 15 (doc. 186, the text of the finding of Sept. 11): the entry `cal.1963-09-11.china-nuclear-diplomacy` now cites doc. 186 as read.
+
+**Entered (19 new entries).** `cal.1960-08.africa` (the Africans' anger at the French tests, by Harriman's account); `cal.1963-07-26.testing-5` (British information: no French test for a year), `-6` (press reports of a cut in U.S. weapons production), `-7` (Rusk to stay in Moscow for the planned talks); `cal.1963-07-26.europe-and-the-alliance-france-2` (Harriman's word to Gromyko that the President had written), `-3` (de Gaulle's visit planned, Jan. or Feb. 1964); `cal.1963-07-26.soviet-union-2` (the Italian industrialist and the Fiat model), `-3` (U.S. Senators to visit); `cal.1963-07-26.china-moscow` (Khrushchev's statement of the 60 percent); `cal.1963-07-26.defense` (the generals' denials), `-2` (McNamara's speech); `cal.1963-07-26.berlin-and-vienna-7` (press reports of civil air links to West Berlin); from doc. 186: `cal.1962-10.china-2` (the 28 raids), `cal.1963-06-27.china` and `cal.1963-07-28.china` (the landings and the Communist broadcasts), `cal.1963-07.china-4` (the revolt in Zhongshan County) and `-5` (the team of ten), `cal.1963-09-11.china` (Chiang Kai-shek's aide-memoire), `cal.1963-09-13.china-nuclear-diplomacy` (Rusk with Chiang Ching-kuo, n.1). All are dated by the report (R15a), with "Check: the day".
+
+**Cited and added to.** `cal.1963-09-11.china-nuclear-diplomacy`: doc. 186 now the primary, read; the hour (10 to 10:25 a.m., `time_range`); the substance of the talk added (Chiang's requests, Kennedy's answers, the letter, the gifts); Forrestal and Chiang Kai-shek named; a Check on the "yesterday" discussion that FRUS cuts. `cal.1963-09-05.china`: doc. 186 n.2 (the letter's date, the enclosed memorandum, the mutual defense pact). `cal.1963-10-15.china-bomb`: doc. 191 words added (the falling military assistance funds, the nuclear threshold, a conciliatory stance after the bomb, few targets). `cal.1960-01-14.soviet-union`: a Check that the statement on the obsolescence of bombers (doc. 354, 859) may be that speech.
+
+**Disagreements and gaps.** Qian (448) calls the talk of Sept. 11 "a long meeting"; FRUS has 10 to 10:25 a.m., twenty-five minutes. Kept as the entry's Check; no variant, as the registry knows no witness for a FRUS link. Qian has Chiang say he discussed the Baotou plan "yesterday" with CIA officials; FRUS cuts the name of the agency (doc. 186, ¶17), so the text neither bears out nor contradicts Qian. FRUS prints "Half of four teams were able to return" beside an 85 percent casualty rate; the line says only the rate, with a Check. FRUS gives the Aug. 1 news conference (doc. 186 n.3, doc. 183 n.6); the tree has it at `cal.1963-08-01.civil-rights-the-executive`, which carries the China remark and needed nothing. FRUS spells "Chung-shan" and "Kwangtung"; the lines read them as Zhongshan and Guangdong, with a Check. Doc. 354 has Harriman say the wind blew east when the tests came; whether that is the test of Feb. 13, 1960 (before his trip) is a Check on `cal.1960-08.africa`.
+
+**Works with no card.** *Documents on Disarmament, 1963* and *American Foreign Policy: Current Documents, 1963* (doc. 201 n.3); not carded by this run.
+
+**R0.** Nothing narrowed what is an entry; nothing was disregarded. The brief's "read each document whole" was followed. **R59:** no event passed over on a ground R18 does not give; every row answered by an entry or a cite; events searched by day, thread and name; one act an entry; no "already in the calendar" without the id.
+
+## Passed over
+
+Made by going through each of the five documents paragraph by paragraph and asking of each dated event whether the tree or this patch holds it.
+
+| page | date | event | why |
+|---|---|---|---|
+| doc. 354, 861 | 1958 | the U.S.–UK agreement of July 3, 1958 on atomic energy (n.1) | before R1's span; named only as background |
+| doc. 354, 859 | about 1959 | Harriman's talk with Malinovsky "4 years ago" | before R1's span (Jan. 6, 1960) |
+| doc. 201, 541 | 1922 | Rapallo | before R1's span; Khrushchev's comparison |
+| doc. 201, 543 | 1945 | Potsdam Agreement | before R1's span; cited for air corridors |
+| doc. 201, 542 | Jan. 1963 | Khrushchev's visit to the GDR | `cal.1963-07-02.testing` already carries the cite (run l); the day of the visit is not given by doc. 201 |
+| doc. 14, 24 | Jan. 21 to Feb. 26, 1964 | Rostow's letters, the draft NSAM, Komer's memorandum, Bundy's notes | in the tree (run k): `cal.1964-01-21.china-bomb` to `cal.1964-02-26.china-bomb-5`; doc. 14 read against them; they hold |
+| doc. 191, 399–402 | Oct. 15, 1963 | the policy planning meeting | in the tree (`cal.1963-10-15.china-bomb`), words added above |
+| doc. 186, 391 | Sept. 10, 1963 | the "yesterday" discussion on the Baotou plan | the agency's name is cut; the Sept. 10 entry holds the talk with Bundy; Check added |
+
+No page left unread. Leftovers run through `python3 tools/daybook/leaveouts.py` below.
