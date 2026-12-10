@@ -3220,6 +3220,24 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 225–226: all'
     tags: [polity:prc, name:peng-zhen, vis:only:prc]
+  - id: cal.1962-11-12.berlin-and-vienna
+    when: Nov. 12
+    date: '1962-11-12'
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance-federal-republic]
+    c: Carstens, ahead of Adenauer in the United States, gives Tyler a two-page paper on Berlin dated Nov. 11.
+    n: '[FRUS 1961–63, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v15/d154), 436 n.2 (Central Files 762.00/11–1362). To check: the paper. Names: Carstens, Tyler. Check: where and at what hour it was given.'
+    tags: [polity:de, name:carstens-karl, name:tyler-william-r]
+  - id: cal.1962-11-12.berlin-and-vienna-2
+    when: Nov. 12
+    date: '1962-11-12'
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance-federal-republic]
+    follows:
+      - cal.1962-11-12.berlin-and-vienna
+    c: Hillenbrand drafts a paper discussing Carstens's.
+    n: '[FRUS 1961–63, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v15/d154), 436 n.2. To check: the paper. Names: Hillenbrand, Carstens.'
+    tags: [polity:de, name:hillenbrand-martin-j, name:carstens-karl]
   - id: cal.1962-11-13.soviet-union
     when: Nov. 13
     date: '1962-11-13'
@@ -3367,6 +3385,30 @@ entries:
       - 1962-11-13T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1962-11-13.berlin-and-vienna
+    when: Nov. 13
+    date: '1962-11-13'
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance-federal-republic]
+    c: Rusk sends Kennedy the two papers, Carstens's and Hillenbrand's.
+    n: '[FRUS 1961–63, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v15/d154), 436 n.2 (Central Files 762.00/11–1362). See [[cal.1962-11-12.berlin-and-vienna]], [[cal.1962-11-12.berlin-and-vienna-2]]. Names: Rusk, Kennedy, Carstens, Hillenbrand.'
+    tags: [polity:de, name:rusk-dean, name:kennedy-john-f, name:carstens-karl, name:hillenbrand-martin-j]
+  - id: cal.1962-11-13.berlin-and-vienna-2
+    when: Nov. 13
+    date: '1962-11-13'
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance-federal-republic]
+    c: Lord Hood sends Rusk a report of Roberts's farewell talk with Khrushchev. Khrushchev suggested that Western forces might stay in West Berlin "temporarily" under the U.N. flag.
+    n: '[FRUS 1961–63, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v15/d154), 438 n.3 (Presidential Correspondence, Lot 66 D 204). See [[cal.1962-11-12.soviet-union]]. To check: the report. Names: Hood, Rusk, Roberts, Khrushchev. Check: the form of delivery.'
+    tags: [polity:de, name:hood-samuel, name:rusk-dean, name:roberts-frank-l, name:khrushchev-nikita-s]
+  - id: cal.1962-11-13.soviet-union-2
+    when: Nov. 13
+    date: '1962-11-13'
+    thread: soviet-union
+    also: [berlin-and-vienna]
+    c: 'The Embassy in Moscow sends telegrams 1264 and 1265: the report Roberts gave his fellow ambassadors of his talk with Khrushchev.'
+    n: '[FRUS 1961–63, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v15/d154), 439 n.4 (Central Files 611.61/11–1362). See [[cal.1962-11-12.soviet-union]]. To check: the telegrams. Names: Roberts, Khrushchev.'
+    tags: [polity:us, name:roberts-frank-l, name:khrushchev-nikita-s]
   - id: cal.1962-11-14.opinion
     when: Nov. 14
     date: '1962-11-14'
@@ -3630,6 +3672,43 @@ entries:
     c: 'Kennedy writes Brandt, Governing Mayor of Berlin, in answer to his letter of Oct. 29: Brandt should go on trying to develop unified German proposals on a plebiscite; no definite position on its timing before the Soviet course is clearer; the contingency planning on access must be agreed all around; Cuba first, then perhaps more realistic talks.'
     n: '[FRUS 1961–63, XV, doc. 155](https://history.state.gov/historicaldocuments/frus1961-63v15/d155) (Secret; Presidential Correspondence, Lot 66 D 204). See [[cal.1962-11-14.europe-and-the-alliance-4]]. Names: Kennedy, Brandt.'
     tags: [polity:de, name:kennedy-john-f, name:brandt-willy]
+  - id: cal.1962-11-14.berlin-and-vienna-2
+    when: Nov. 14
+    date: '1962-11-14'
+    time: '1962-11-14T22:00:00Z'
+    place: washington
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance-federal-republic]
+    c: 5 p.m. Hood talks with Hillenbrand on Khrushchev's idea. He says the British are willing to consider a U.N. presence in Berlin.
+    n: '[FRUS 1961–63, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v15/d154), 438 n.3 (Central Files 762.00/11–1462). Names: Hood, Hillenbrand, Khrushchev.'
+    tags: [polity:de, name:hood-samuel, name:hillenbrand-martin-j, name:khrushchev-nikita-s]
+    time_zone: America/New_York
+  - id: cal.1962-11-14.europe-and-the-alliance-federal-republic
+    when: Nov. 14
+    date: '1962-11-14'
+    place: washington
+    thread: europe-and-the-alliance-federal-republic
+    c: 'The White House, the Cabinet Room, the morning. Kennedy and Adenauer join their advisers after the private talk: Cuba and Berlin briefly, NATO for the most part.'
+    n: '[FRUS 1961–63, XV, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v15/d153), 433 (the text, and n.1: a memorandum, Conference Files Lot 65 D 533, CF 2181); [FRUS 1961–63, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v15/d154), 434 ("the morning meeting"). To check: the memorandum. Names: Kennedy, Adenauer. Check: the hour; who attended.'
+    tags: [polity:de, name:kennedy-john-f, name:adenauer-konrad]
+    time_band: morning
+    time_zone: America/New_York
+    time_range:
+      - '1962-11-14T11:00:00Z'
+      - '1962-11-14T17:00:00Z'
+  - id: cal.1962-11-14.europe-and-the-alliance-federal-republic-2
+    when: Nov. 14
+    date: '1962-11-14'
+    place: washington
+    thread: europe-and-the-alliance-federal-republic
+    c: Evening. A dinner, McNamara to be Adenauer's companion, by Kennedy's word at the afternoon session.
+    n: '[FRUS 1961–63, XV, doc. 154](https://history.state.gov/historicaldocuments/frus1961-63v15/d154), 434. Names: McNamara, Adenauer, Kennedy. Check: that the dinner was held and who sat with Adenauer; the hour.'
+    tags: [polity:de, name:kennedy-john-f, name:adenauer-konrad, name:mcnamara-robert-s]
+    time_range:
+      - '1962-11-14T23:00:00Z'
+      - '1962-11-15T03:00:00Z'
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1962-11-15.missile-crisis
     when: Nov. 15
     date: '1962-11-15'
@@ -4366,6 +4445,13 @@ entries:
       - 1962-11-17T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1962-11-17.europe-and-the-alliance-federal-republic
+    when: Nov. 17
+    date: '1962-11-17'
+    thread: europe-and-the-alliance-federal-republic
+    c: The State Department sends Paris circular telegram 929, a summary of the Adenauer visit.
+    n: '[FRUS 1961–63, XV, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v15/d153), 427 (source note; Central Files 033.62A11/11–1762). To check: the telegram.'
+    tags: [polity:us, ok:polity-tag]
   - id: cal.1962-11-18.missile-crisis
     when: Nov. 18
     date: '1962-11-18'
