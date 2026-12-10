@@ -663,3 +663,43 @@ The patch `inbox/2026-12-10-li-zhisui-2h.yaml` was corrected in place; the note 
 ## Passed over (Reader 2i)
 
 Made by reading the pages named above for dated events. Nothing passed over under R18. The undated rows (Mao's encouragement to Li to study history; the date of the "nineteen days" night) are in the entries as Checks.
+
+## Audit of Reader 2i (Dec. 10, 2026; Opus; note `notes/leftovers/li-zhisui-2i-audit.md`)
+
+The patch `inbox/2026-12-10-li-zhisui-2i.yaml` was corrected in place, and the held ops were moved into it after the merge of 2h; the note gives every change with its page. Some statements in the Reader 2i section above do not hold. 毛曾親自大力鼓倡海瑞的戲 (Chinese 426) means the play, not Hai Rui: the next sentence names "this play's" writer, Wu Han; the English (440) has the traditional Hai Rui operas instead. The notes to pp. 462 and 466 are on English 647, not 648; only the note to 478 is on 648. The Jade Spring move and Diaoyutai are on English 478, not 477. Li's "that night" (442; Chinese 427, 毛那晚極為光火) is January 1966, so Li is no witness to Mao's anger in November 1965. The Chinese quotations on 451 and 462 were mended to the page.
+
+**Pu Weihua 78** is Zhang Chunqiao's account to the Politburo of May 6, 1966 (77). Its "under the Premier's urging" (在總理的督促下) is now cited on Nov. 26 (Zhou's urging) and Nov. 29 (the reprint, nineteen days on); its call to Peng Zhen is Luo Ruiqing's, a variant on Nov. 26 and a new entry of its own (`cal.1965-11-25.china-luo-ruiqing`). Li's account, that Mao's word brought the reprint, stays as two variants on Nov. 26.
+
+**The notes.** The note to 462 (Mao showed the letter to Zhou, who told Lin Biao) is cited on `cal.1966-07-11.china-leadership-2`; its forgery remark is a gloss (Thurston, 1994) on the letter's entry, and its *Issues and Studies* text of January 1973 is in that entry's "To check:". The note to 466 (Chinese 457 n.2) is cited for Tao Zhu's appointment (May 23) and his leaving for Hangzhou (June 9), and his arrival in Peking on June 4 is a new entry. The note to 465 (Chinese 457 n.1) is cited on the May 22 and May 23 entries on Tian Jiaying. The note to 478 (Chinese 465 n.1) puts Kang Sheng in Building 8 and Chen Boda in Building 15.
+
+**Corrected.** `cal.1966-07.china-mao-2`: Jiang Qing in villa 11, not 1 (English 478, image; Chinese 462). The Chinese residents of Diaoyutai and the note's buildings are now in its line. On the 1962 conference, the Chinese has the cadres hold Mao, like Jiajing, unable to take criticism, where the English likens the two dismissals and gives the want of grace as Li's own: a variant on the new words and a sentence in the gloss of `cal.1966-01-09.china-mao-cr`.
+
+**Waits for a Sonnet reader.** English 440 and Chinese 426: Mao's own promotion of the Hai Rui operas or play, to set against `cal.1961.china-leadership-16`.
+
+## Reader 2j: English 440 and Chinese 426, Mao's promotion of the Hai Rui operas (Dec. 10, 2026; Sonnet; patch `inbox/2026-12-10-li-zhisui-2j.yaml`, held ops `inbox/held/2026-12-10-li-zhisui-2j-held.yaml`)
+
+**Pages read.** English printed pp. 439–442 whole, from the text layer. Chinese pp. 426–427 whole, as page images (the Chinese copy has two printed pages to a PDF page: printed 426–427 is PDF page 244, and the PDF page is half the printed page plus 31). The calendar was searched by thread (`china-hai-rui`, `china-mao`), by name (Wu Han, Ma Lianliang) and by the words "Hai Rui", "Beggar", "emulate", "sleeping pills" for every entry that treats the matter of these pages.
+
+**The question.** English 440: Mao "had promoted the traditional operas about Hai Rui" (plural). Chinese 426: 毛曾親自大力鼓倡海瑞的戲, and the next sentence names the writer of 這齣戲, Wu Han, so one play. Neither edition dates it. It is cited, with both readings kept as variants and a Check on whether it is the dinner, on `cal.1961.china-leadership-16`. The parentheticals say the pages do not bear out the dinner, Ma Lianliang or the day.
+
+**Entered (1).** `cal.1960-11-13.china-mao`: Mao calls on Party officials, again and again, to take Hai Rui as their example. English 440 ("so often asked his own party officials to emulate"), 441 ("Mao's own call to study the example of Hai Rui"), 442 ("Mao's call to learn from Hai Rui"). Dated "By Nov. 13, 1960" by Li's saying that Wu Han wrote the play in answer to the call (R15a), with a Check on the days and the year. The Chinese has no call to officials: only Mao promoting the play and Wu Han answering Mao's call, 號召, unspecified; that is a Check in the note. After the merge of 2i it will need `./bib resolve cal.1960-11-13.china-mao --take keep` (the same-day entry `-leadership-4` is Mao sending Zhou a Xinhua report).
+
+**Cited (1 entry, 2 cites, 2 variants, 1 Check).** `cal.1961.china-leadership-16`, as above.
+
+**Held (2 ops).** Until "Merge 2026-12-10-li-zhisui-2i" is in `git log` (it is not), an op naming `cal.1960-11-13.china-leadership-3` waits: a cite there of English 440 and 441 for the words 2i adds ("in answer to Mao's call to learn from Hai Rui"), and a `follows` putting the Nov. 13 play entry after the new call entry.
+
+**Already in the tree, not entered again.** The rest of what English 440–442 and Chinese 426–427 report has its entry and its cite: Mao's criticism of Wu Han's *Beggar Turned Emperor* and Wu's acceptance and new title (`cal.1966-01-09.china-mao`, `-mao-2`); the talks with Wu Han (2i's `cal.1966-01-09.china-mao-4`); the dose of the sleeping pills (`cal.1965-11.china-mao`, `cal.1966-01.china-mao`); Mao's reading of the Later Han history, the pamphlet, "awfully tough" and the nineteen days (`cal.1966-01-09.china-mao-cr`, with `cal.1965-11-23` and `-29`, in 2i); the Seven Thousand Cadres' likening of Peng Dehuai to Hai Rui and Jiang Qing's demand on Peng Zhen, Lu Dingyi and Zhou Yang (`cal.1962-01.china-seven-thousand-8`, `cal.1962-07.china-leadership-11`); Yao Wenyuan's article read by Mao in its last draft (`cal.1965.china-hai-rui-2`). No `edit` was needed.
+
+**Where the editions differ.** The Chinese (426) gives Mao's words to Wu Han in his own voice, and 紅軍 where the English has the Red Turban Army; it has Li reading the article at 鉛山 (Qianshan), where the English has Shixi (440); it has no title change (English 442) and no calls to officials (English 440). Only the last is a Check in a note, since the others bear on entries 2i or earlier readers have already pointed at.
+
+## Passed over (reader 2j, R44)
+
+The list was made by reading each sentence of the pages for a dated or loosely dated act and looking for the entry by date, thread and name.
+
+| Page | Date | Event | Why |
+|---|---|---|---|
+| E 440 / C 426 | Jan. 1966 | Li reads the Yao article at Shixi (Qianshan) before Mao hands it to him | Li's own reading, no act of a principal; the place differs by edition (Shixi, 鉛山) and the day is Li's "isolated" weeks before Jan. 9; noted here, no entry |
+
+Nothing else on these pages is left unentered or uncited.
+
+**Leads.** None.
