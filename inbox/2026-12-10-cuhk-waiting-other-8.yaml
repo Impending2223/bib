@@ -12,6 +12,11 @@ ops:
     zone: Africa/Algiers
     in: dz
 - place-key:
+    key: hekou
+    name: Hekou
+    zone: Asia/Shanghai
+    in: prc
+- place-key:
     key: amsterdam
     name: Amsterdam
     zone: Europe/Amsterdam
@@ -99,17 +104,13 @@ ops:
       thread: china
       also:
       - japan
-      follows:
-      - cal.1963-10-04.china
-      c: Peking 北京. At the founding congress of the China–Japan Friendship Association, Chu Tunan 楚图南, president of the Chinese People's Association for Cultural Relations with Foreign Countries, opens the meeting. Guo Moruo 郭沫若, Liao Chengzhi 廖承志, Ishibashi Tanzan 石桥湛山, Suzuki Kazuo 铃木一雄, Miyazaki Seimin 宫崎世民, the monk Onishi Ryokei 大西良庆 and Saionji Kinkazu 西园寺公一 speak.
-      n: '[[w.renmin-ribao]], [Oct. 5, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/05/1/), [2](https://cn.govopendata.com/renminribao/1963/10/05/2/). The words: 上午; 先后讲话 (Oct. 5, 1963, 1). See [[cal.1963-10-04.china]]. Positions ([Oct. 5, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/05/1/)): Chu, relations are not normal "mainly" because of U.S. imperialism; Guo, coexistence on the Five Principles and the Bandung ten principles, with wide trade and cultural ties; Liao, normal relations on the Bandung ten principles; Ishibashi, friendship should not be hindered by differences of ideas and systems, and needs exchange in politics, economy and culture; Suzuki, the movement must grow into a struggle against U.S. imperialism and its lackeys; Miyazaki, the movements for friendship and for restoring relations are what U.S. imperialism fears most; Onishi, the religious world has its part, and Southeast Asian Buddhist countries should join hands with China; Saionji, the U.S. bases in Japan serve to "contain" China. The paper prints the speeches of Chu, Guo, Liao and Ishibashi in full ([Oct. 5, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/05/2/)). Names: Chu Tunan, Guo Moruo, Liao Chengzhi, Ishibashi Tanzan.'
+      part_of: cal.1963-10-04.china
+      c: 'Peking 北京. At the founding congress of the China–Japan Friendship Association, Chu Tunan 楚图南, president of the Chinese People''s Association for Cultural Relations with Foreign Countries, opens the meeting and speaks: relations between China and Japan are not normal "mainly" because of U.S. imperialism.'
+      n: '[[w.renmin-ribao]], [Oct. 5, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/05/1/), [2](https://cn.govopendata.com/renminribao/1963/10/05/2/). The words: 上午; 先后讲话 (Oct. 5, 1963, 1). See [[cal.1963-10-04.china]]. The paper prints the speech in full ([Oct. 5, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/05/2/)). Names: Chu Tunan.'
       tags:
       - polity:prc
       - polity:jp
       - name:chu-tunan
-      - name:guo-moruo
-      - name:liao-chengzhi
-      - name:ishibashi-tanzan
       time_range:
       - 1963-10-03T22:00Z
       - 1963-10-04T04:00Z
@@ -118,6 +119,167 @@ ops:
 - add:
     entry:
       id: cal.1963-10-04.china-3
+      when: Oct. 4
+      date: '1963-10-04'
+      place: peking
+      thread: china
+      also:
+      - japan
+      part_of: cal.1963-10-04.china
+      follows:
+      - cal.1963-10-04.china-2
+      c: 'Peking 北京. At the founding congress of the China–Japan Friendship Association, Guo Moruo 郭沫若 speaks: China and Japan should coexist on the Five Principles and the Bandung ten principles, with wide trade and cultural ties.'
+      n: '[[w.renmin-ribao]], [Oct. 5, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/05/1/), [2](https://cn.govopendata.com/renminribao/1963/10/05/2/). The words: 上午; 先后讲话 (Oct. 5, 1963, 1). See [[cal.1963-10-04.china]]. The paper prints the speech in full ([Oct. 5, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/05/2/)). Names: Guo Moruo.'
+      tags:
+      - polity:prc
+      - polity:jp
+      - name:guo-moruo
+      time_range:
+      - 1963-10-03T22:00Z
+      - 1963-10-04T04:00Z
+      time_band: morning
+      time_zone: Asia/Shanghai
+- add:
+    entry:
+      id: cal.1963-10-04.china-4
+      when: Oct. 4
+      date: '1963-10-04'
+      place: peking
+      thread: china
+      also:
+      - japan
+      part_of: cal.1963-10-04.china
+      follows:
+      - cal.1963-10-04.china-3
+      c: 'Peking 北京. At the founding congress of the China–Japan Friendship Association, Liao Chengzhi 廖承志 speaks: China and Japan should have normal relations on the Bandung ten principles.'
+      n: '[[w.renmin-ribao]], [Oct. 5, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/05/1/), [2](https://cn.govopendata.com/renminribao/1963/10/05/2/). The words: 上午; 先后讲话 (Oct. 5, 1963, 1). See [[cal.1963-10-04.china]]. The paper prints the speech in full ([Oct. 5, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/05/2/)). Names: Liao Chengzhi.'
+      tags:
+      - polity:prc
+      - polity:jp
+      - name:liao-chengzhi
+      time_range:
+      - 1963-10-03T22:00Z
+      - 1963-10-04T04:00Z
+      time_band: morning
+      time_zone: Asia/Shanghai
+- add:
+    entry:
+      id: cal.1963-10-04.china-5
+      when: Oct. 4
+      date: '1963-10-04'
+      place: peking
+      thread: china
+      also:
+      - japan
+      part_of: cal.1963-10-04.china
+      follows:
+      - cal.1963-10-04.china-4
+      c: 'Peking 北京. At the founding congress of the China–Japan Friendship Association, Ishibashi Tanzan 石桥湛山 speaks: friendship should not be hindered by differences of ideas and systems, and needs exchange in politics, economy and culture.'
+      n: '[[w.renmin-ribao]], [Oct. 5, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/05/1/), [2](https://cn.govopendata.com/renminribao/1963/10/05/2/). The words: 上午; 先后讲话 (Oct. 5, 1963, 1). See [[cal.1963-10-04.china]]. The paper prints the speech in full ([Oct. 5, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/05/2/)). Names: Ishibashi Tanzan.'
+      tags:
+      - polity:prc
+      - polity:jp
+      - name:ishibashi-tanzan
+      time_range:
+      - 1963-10-03T22:00Z
+      - 1963-10-04T04:00Z
+      time_band: morning
+      time_zone: Asia/Shanghai
+- add:
+    entry:
+      id: cal.1963-10-04.china-6
+      when: Oct. 4
+      date: '1963-10-04'
+      place: peking
+      thread: china
+      also:
+      - japan
+      part_of: cal.1963-10-04.china
+      follows:
+      - cal.1963-10-04.china-5
+      c: 'Peking 北京. At the founding congress of the China–Japan Friendship Association, Suzuki Kazuo 铃木一雄 speaks: the friendship movement must grow into a struggle against U.S. imperialism and its lackeys.'
+      n: '[[w.renmin-ribao]], [Oct. 5, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/05/1/). The words: 上午; 先后讲话 (Oct. 5, 1963, 1). See [[cal.1963-10-04.china]]. Check: Suzuki Kazuo''s title and the Latin form of his name; the paper prints 铃木一雄.'
+      tags:
+      - polity:prc
+      - polity:jp
+      - ok:name-untagged
+      time_range:
+      - 1963-10-03T22:00Z
+      - 1963-10-04T04:00Z
+      time_band: morning
+      time_zone: Asia/Shanghai
+- add:
+    entry:
+      id: cal.1963-10-04.china-7
+      when: Oct. 4
+      date: '1963-10-04'
+      place: peking
+      thread: china
+      also:
+      - japan
+      part_of: cal.1963-10-04.china
+      follows:
+      - cal.1963-10-04.china-6
+      c: 'Peking 北京. At the founding congress of the China–Japan Friendship Association, Miyazaki Seimin 宫崎世民 speaks: the movements for friendship and for restoring relations are what U.S. imperialism fears most.'
+      n: '[[w.renmin-ribao]], [Oct. 5, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/05/1/). The words: 上午; 先后讲话 (Oct. 5, 1963, 1). See [[cal.1963-10-04.china]].'
+      tags:
+      - polity:prc
+      - polity:jp
+      - ok:name-untagged
+      time_range:
+      - 1963-10-03T22:00Z
+      - 1963-10-04T04:00Z
+      time_band: morning
+      time_zone: Asia/Shanghai
+- add:
+    entry:
+      id: cal.1963-10-04.china-8
+      when: Oct. 4
+      date: '1963-10-04'
+      place: peking
+      thread: china
+      also:
+      - japan
+      part_of: cal.1963-10-04.china
+      follows:
+      - cal.1963-10-04.china-7
+      c: 'Peking 北京. At the founding congress of the China–Japan Friendship Association, The monk Onishi Ryokei 大西良庆 speaks: the religious world has its part, and the Southeast Asian Buddhist countries should join hands with China.'
+      n: '[[w.renmin-ribao]], [Oct. 5, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/05/1/). The words: 上午; 先后讲话 (Oct. 5, 1963, 1). See [[cal.1963-10-04.china]].'
+      tags:
+      - polity:prc
+      - polity:jp
+      - ok:name-untagged
+      time_range:
+      - 1963-10-03T22:00Z
+      - 1963-10-04T04:00Z
+      time_band: morning
+      time_zone: Asia/Shanghai
+- add:
+    entry:
+      id: cal.1963-10-04.china-9
+      when: Oct. 4
+      date: '1963-10-04'
+      place: peking
+      thread: china
+      also:
+      - japan
+      part_of: cal.1963-10-04.china
+      follows:
+      - cal.1963-10-04.china-8
+      c: 'Peking 北京. At the founding congress of the China–Japan Friendship Association, Saionji Kinkazu 西园寺公一 speaks: the U.S. bases in Japan serve to "contain" China.'
+      n: '[[w.renmin-ribao]], [Oct. 5, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/05/1/). The words: 上午; 先后讲话 (Oct. 5, 1963, 1). See [[cal.1963-10-04.china]].'
+      tags:
+      - polity:prc
+      - polity:jp
+      - ok:name-untagged
+      time_range:
+      - 1963-10-03T22:00Z
+      - 1963-10-04T04:00Z
+      time_band: morning
+      time_zone: Asia/Shanghai
+- add:
+    entry:
+      id: cal.1963-10-04.china-10
       when: Oct. 4
       date: '1963-10-04'
       place:
@@ -135,7 +297,7 @@ ops:
       - polity:jp
 - add:
     entry:
-      id: cal.1963-10-04.china-4
+      id: cal.1963-10-04.china-11
       when: Oct. 4
       date: '1963-10-04'
       place: peking
@@ -152,7 +314,7 @@ ops:
       - ok:fields-time
 - add:
     entry:
-      id: cal.1963-10-04.china-5
+      id: cal.1963-10-04.china-12
       when: Oct. 4
       date: '1963-10-04'
       thread: china
@@ -167,7 +329,7 @@ ops:
       - polity:jp
 - add:
     entry:
-      id: cal.1963-10-04.china-6
+      id: cal.1963-10-04.china-13
       when: Oct. 4
       date: '1963-10-04'
       thread: china
@@ -183,7 +345,7 @@ ops:
       - name:nosaka
 - add:
     entry:
-      id: cal.1963-10-04.china-7
+      id: cal.1963-10-04.china-14
       when: Oct. 4
       date: '1963-10-04'
       thread: china
@@ -198,7 +360,7 @@ ops:
       - polity:jp
 - add:
     entry:
-      id: cal.1963-10-04.china-8
+      id: cal.1963-10-04.china-15
       when: Oct. 4
       date: '1963-10-04'
       thread: china
@@ -213,7 +375,7 @@ ops:
       - polity:jp
 - add:
     entry:
-      id: cal.1963-10-04.china-9
+      id: cal.1963-10-04.china-16
       when: Oct. 4
       date: '1963-10-04'
       thread: china
@@ -229,7 +391,7 @@ ops:
       - name:hiratsuka-tsunejiro
 - add:
     entry:
-      id: cal.1963-10-04.china-10
+      id: cal.1963-10-04.china-17
       when: Oct. 4
       date: '1963-10-04'
       thread: china
@@ -244,7 +406,7 @@ ops:
       - polity:jp
 - add:
     entry:
-      id: cal.1963-10-04.china-11
+      id: cal.1963-10-04.china-18
       when: Oct. 4
       date: '1963-10-04'
       thread: china
@@ -259,7 +421,7 @@ ops:
       - polity:jp
 - add:
     entry:
-      id: cal.1963-10-04.china-12
+      id: cal.1963-10-04.china-19
       when: Oct. 4
       date: '1963-10-04'
       thread: china
@@ -313,6 +475,7 @@ ops:
       - polity:jp
       - polity:prc
       - name:nosaka
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-10-04.japan-4
@@ -426,6 +589,7 @@ ops:
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/05/2/). The words: 今晚 (Oct. 5, 1963, 2).'
       tags:
       - polity:prc
+      - ok:name-untagged
       time_range:
       - 1963-10-02T11:00Z
       - 1963-10-02T14:00Z
@@ -445,6 +609,7 @@ ops:
       - polity:prc
       - polity:jp
       - name:ishibashi-tanzan
+      - ok:fields-place
       time_range:
       - 1963-10-02T22:00Z
       - 1963-10-03T04:00Z
@@ -547,6 +712,8 @@ ops:
       - polity:bu
       - polity:mn
       - polity:pk
+      - ok:fields-place
+      - ok:polity-tag
 - add:
     entry:
       id: cal.1963-10-02.china-foreign-15
@@ -559,6 +726,8 @@ ops:
       - polity:prc
       - polity:pk
       - polity:be
+      - ok:fields-place
+      - ok:polity-tag
 - add:
     entry:
       id: cal.1963-10-02.china-foreign-16
@@ -570,6 +739,8 @@ ops:
       tags:
       - polity:prc
       - polity:jp
+      - ok:fields-place
+      - ok:polity-tag
 - add:
     entry:
       id: cal.1963-10-03.china-foreign-18
@@ -581,6 +752,8 @@ ops:
       tags:
       - polity:prc
       - polity:af
+      - ok:fields-place
+      - ok:polity-tag
 - add:
     entry:
       id: cal.1963-10-03.china-foreign-19
@@ -592,6 +765,8 @@ ops:
       tags:
       - polity:prc
       - polity:nz
+      - ok:fields-place
+      - ok:polity-tag
 - add:
     entry:
       id: cal.1963-10-04.china-army
@@ -604,6 +779,7 @@ ops:
       - polity:prc
       - polity:cs
       - name:zhang-zongxun
+      - ok:name-untagged
       time_range:
       - 1963-10-04T11:00Z
       - 1963-10-04T14:00Z
@@ -805,7 +981,7 @@ ops:
       - africa-algeria-morocco
       follows:
       - cal.1963-10-04.china-army-2
-      c: 'Evening. More than 2,000 PLA officers and men of the three services hold a rally for the Algerian military delegation under Maj. "Bendjiedide Shadeli" 本·杰迪德·沙德利. Xu Guangda 许光达, Vice Minister of National Defense, Yang Chengwu 杨成武, Deputy Chief of the General Staff, and Fu Zhong 傅钟, deputy director of the General Political Department, attend, with Xiao Xiangrong 萧向荣, Zhang Xianyue 张贤约, Liu Daosheng 刘道生, Cao Liqiu 曹里怀 and Zhang Nansheng 张南生. Xu and the major speak. Xu: the Algerian army beat modern arms with inferior equipment in seven and a half years. The major: the army takes up Ben Bella''s "a gun in one hand, a pick in the other".'
+      c: Evening. More than 2,000 PLA officers and men of the three services hold a rally for the Algerian military delegation under Maj. "Bendjiedide Shadeli" 本·杰迪德·沙德利. Xu Guangda 许光达, Vice Minister of National Defense, Yang Chengwu 杨成武, Deputy Chief of the General Staff, and Fu Zhong 傅钟, deputy director of the General Political Department, attend, with Xiao Xiangrong 萧向荣, Zhang Xianyue 张贤约, Liu Daosheng 刘道生, Cao Liqiu 曹里怀 and Zhang Nansheng 张南生.
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/05/5/). The words: 今晚 (Oct. 5, 1963, 5). Names: Xu Guangda, Yang Chengwu, Fu Zhong, Xiao Xiangrong, Ben Bella. Check: the Algerian major''s name in Latin letters.'
       tags:
       - polity:prc
@@ -822,7 +998,49 @@ ops:
       time_zone: Asia/Shanghai
 - add:
     entry:
-      id: cal.1963-10-01.china-leadership-3
+      id: cal.1963-10-04.china-army-4
+      when: Oct. 4
+      date: '1963-10-04'
+      thread: china-army
+      also:
+      - africa-algeria-morocco
+      part_of: cal.1963-10-04.china-army-3
+      c: 'Evening. At the PLA rally for the Algerian military delegation, Xu Guangda 许光达 speaks: the Algerian army beat modern arms with inferior equipment in seven and a half years.'
+      n: '[[w.renmin-ribao]], [Oct. 5, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/05/5/). The words: 今晚 (Oct. 5, 1963, 5). See [[cal.1963-10-04.china-army-3]]. Names: Xu Guangda.'
+      tags:
+      - polity:prc
+      - polity:dz
+      - name:xu-guangda
+      time_range:
+      - 1963-10-04T11:00Z
+      - 1963-10-04T14:00Z
+      time_band: evening
+      time_zone: Asia/Shanghai
+- add:
+    entry:
+      id: cal.1963-10-04.china-army-5
+      when: Oct. 4
+      date: '1963-10-04'
+      thread: china-army
+      also:
+      - africa-algeria-morocco
+      part_of: cal.1963-10-04.china-army-3
+      follows:
+      - cal.1963-10-04.china-army-4
+      c: 'Evening. At the PLA rally for the Algerian military delegation, the delegation''s head, Maj. "Bendjiedide Shadeli" 本·杰迪德·沙德利, speaks: the Algerian army takes up Ben Bella''s "a gun in one hand, a pick in the other".'
+      n: '[[w.renmin-ribao]], [Oct. 5, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/05/5/). The words: 今晚 (Oct. 5, 1963, 5). See [[cal.1963-10-04.china-army-3]]. Names: Ben Bella.'
+      tags:
+      - polity:prc
+      - polity:dz
+      - name:ben-bella-ahmed
+      time_range:
+      - 1963-10-04T11:00Z
+      - 1963-10-04T14:00Z
+      time_band: evening
+      time_zone: Asia/Shanghai
+- add:
+    entry:
+      id: cal.1963-10-01.china-leadership-27
       when: Oct. 1
       date: '1963-10-01'
       place: shenyang
@@ -833,7 +1051,7 @@ ops:
       - polity:prc
 - add:
     entry:
-      id: cal.1963-10-01.china-leadership-17
+      id: cal.1963-10-01.china-leadership-28
       when: Oct. 1
       date: '1963-10-01'
       place: canton
@@ -845,7 +1063,7 @@ ops:
       - name:chen-yu
 - add:
     entry:
-      id: cal.1963-10-01.china-leadership-18
+      id: cal.1963-10-01.china-leadership-17
       when: Oct. 1
       date: '1963-10-01'
       place: wuhan
@@ -856,7 +1074,7 @@ ops:
       - polity:prc
 - add:
     entry:
-      id: cal.1963-10-01.china-leadership-19
+      id: cal.1963-10-01.china-leadership-18
       when: Oct. 1
       date: '1963-10-01'
       place: xian
@@ -867,7 +1085,7 @@ ops:
       - polity:prc
 - add:
     entry:
-      id: cal.1963-10-01.china-leadership-20
+      id: cal.1963-10-01.china-leadership-19
       when: Oct. 1
       date: '1963-10-01'
       place: chengdu
@@ -878,7 +1096,7 @@ ops:
       - polity:prc
 - add:
     entry:
-      id: cal.1963-10-01.china-leadership-21
+      id: cal.1963-10-01.china-leadership-20
       when: Oct. 1
       date: '1963-10-01'
       place: hohhot
@@ -889,7 +1107,7 @@ ops:
       - polity:prc
 - add:
     entry:
-      id: cal.1963-10-01.china-leadership-22
+      id: cal.1963-10-01.china-leadership-21
       when: Oct. 1
       date: '1963-10-01'
       thread: china-leadership
@@ -899,7 +1117,7 @@ ops:
       - polity:prc
 - add:
     entry:
-      id: cal.1963-10-01.china-leadership-23
+      id: cal.1963-10-01.china-leadership-22
       when: Oct. 1
       date: '1963-10-01'
       place: yining
@@ -915,7 +1133,7 @@ ops:
       time_zone: Asia/Shanghai
 - add:
     entry:
-      id: cal.1963-10-01.china-leadership-24
+      id: cal.1963-10-01.china-leadership-23
       when: Oct. 1
       date: '1963-10-01'
       place: kashgar
@@ -926,7 +1144,7 @@ ops:
       - polity:prc
 - add:
     entry:
-      id: cal.1963-10-01.china-leadership-25
+      id: cal.1963-10-01.china-leadership-24
       when: Oct. 1
       date: '1963-10-01'
       place: lhasa
@@ -938,9 +1156,10 @@ ops:
       - polity:np
       - name:panchen-erdeni
       - name:ngapoi-ngawang-jigme
+      - ok:name-untagged
 - add:
     entry:
-      id: cal.1963-10-01.china-leadership-26
+      id: cal.1963-10-01.china-leadership-25
       when: Oct. 1
       date: '1963-10-01'
       thread: china-leadership
@@ -954,12 +1173,14 @@ ops:
       id: cal.1963-09-30.china-foreign-6
       when: Sept. 30
       date: '1963-09-30'
+      place: hekou
       thread: china-foreign
       c: Hekou 河口, Yunnan. A delegation of 13 from the Lao Cai provincial Party and government offices, under "Fan Jiazun" 范家尊, deputy secretary of the Lao Cai provincial committee of the Vietnam Workers' Party, arrives in the afternoon at the invitation of the Honghe Hani–Yi Autonomous Prefecture 红河哈尼族彝族自治州 to celebrate Chinese National Day.
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/05/2/). The words: 九月三十日下午到达河口 (Oct. 5, 1963, 2). Check: the Vietnamese name, printed 范家尊, with its diacritics.'
       tags:
       - polity:prc
       - polity:drv
+      - ok:polity-tag
       time_range:
       - 1963-09-30T04:00Z
       - 1963-09-30T10:00Z
@@ -970,14 +1191,14 @@ ops:
       id: cal.1963-10-01.china-foreign-22
       when: Oct. 1
       date: '1963-10-01'
+      place: hekou
       thread: china-foreign
-      follows:
-      - cal.1963-09-30.china-foreign-6
       c: Hekou 河口, Yunnan, morning. More than 1,500 hold a National Day rally. "Fan Jiazun" 范家尊 of the Lao Cai provincial committee speaks at the invitation of the hosts.
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/05/2/). The words: 十月一日上午 (Oct. 5, 1963, 2). Check: the Vietnamese name, printed 范家尊, with its diacritics.'
       tags:
       - polity:prc
       - polity:drv
+      - ok:polity-tag
       time_range:
       - 1963-09-30T22:00Z
       - 1963-10-01T04:00Z
@@ -988,14 +1209,14 @@ ops:
       id: cal.1963-10-01.china-foreign-23
       when: Oct. 1
       date: '1963-10-01'
+      place: hekou
       thread: china-foreign
-      follows:
-      - cal.1963-10-01.china-foreign-22
       c: Hekou 河口, Yunnan, afternoon. The Lao Cai table tennis and basketball teams play friendly matches with the Honghe prefecture's teams.
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/05/2/). The words: 下午 (Oct. 5, 1963, 2).'
       tags:
       - polity:prc
       - polity:drv
+      - ok:polity-tag
       time_range:
       - 1963-10-01T04:00Z
       - 1963-10-01T10:00Z
@@ -1077,6 +1298,7 @@ ops:
       - polity:prc
       - polity:id
       - name:aidit-dipa-nusantara
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-10-04.africa
@@ -1167,6 +1389,7 @@ ops:
       - polity:dz
       - polity:fr
       - name:ben-bella-ahmed
+      - ok:polity-tag
       time_range:
       - 1963-10-01T11:00Z
       - 1963-10-01T14:00Z
@@ -1228,13 +1451,53 @@ ops:
       date: '1963-10-01'
       place: hanoi
       thread: china-foreign
-      c: Hanoi 河内. Overseas Chinese of Hanoi hold a rally; Hoang Quoc Viet 黄国越, a member of the Vietnam Workers' Party Central Committee and president of the Vietnam–China Friendship Association, Tran Duy Hung 陈维兴, chairman of the Hanoi administrative committee, Zhu Qiwen 朱其文, China's ambassador, Hong Rongsheng 洪溶生, head of the embassy's consular section, and Chen Shixiang 陈世骧 of the China–Vietnam Friendship Association delegation attend. "Wu Lianzhi" 吴连致, head of the Vietnamese Chinese Residents' Association, opens it and "Zhuang Yong" 庄雍 reports. Zhu, Hoang and Tran speak. Zhu reports China's economic recovery and urges the residents to work under the Vietnam Workers' Party for socialism and unification; Hoang praises the Chinese people's gains under the three red banners.
+      c: Hanoi 河内. Overseas Chinese of Hanoi hold a rally; Hoang Quoc Viet 黄国越, a member of the Vietnam Workers' Party Central Committee and president of the Vietnam–China Friendship Association, Tran Duy Hung 陈维兴, chairman of the Hanoi administrative committee, Zhu Qiwen 朱其文, China's ambassador, Hong Rongsheng 洪溶生, head of the embassy's consular section, and Chen Shixiang 陈世骧 of the China–Vietnam Friendship Association delegation attend. "Wu Lianzhi" 吴连致, head of the Vietnamese Chinese Residents' Association, opens it and "Zhuang Yong" 庄雍 reports. Zhu, Hoang and Tran speak.
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/05/4/). The words: 十月一日下午 (Oct. 5, 1963, 4). Names: Hoang Quoc Viet, Zhu Qiwen. Check: the Vietnamese names with their diacritics; the Chinese residents'' names in Latin letters.'
       tags:
       - polity:prc
       - polity:drv
       - name:hoang-quoc-viet
       - name:zhu-qiwen
+      time_range:
+      - 1963-10-01T04:00Z
+      - 1963-10-01T10:00Z
+      time_band: afternoon
+      time_zone: Asia/Ho_Chi_Minh
+- add:
+    entry:
+      id: cal.1963-10-01.china-foreign-26
+      when: Oct. 1
+      date: '1963-10-01'
+      place: hanoi
+      thread: china-foreign
+      part_of: cal.1963-10-01.china-foreign-25
+      c: 'Hanoi 河内. At the rally of the city''s overseas Chinese, Zhu Qiwen 朱其文, China''s ambassador, speaks: he reports China''s economic recovery and urges the residents to work under the Vietnam Workers'' Party for socialism and unification.'
+      n: '[[w.renmin-ribao]], [Oct. 5, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/05/4/). The words: 十月一日下午 (Oct. 5, 1963, 4). See [[cal.1963-10-01.china-foreign-25]]. Names: Zhu Qiwen.'
+      tags:
+      - polity:prc
+      - polity:drv
+      - name:zhu-qiwen
+      time_range:
+      - 1963-10-01T04:00Z
+      - 1963-10-01T10:00Z
+      time_band: afternoon
+      time_zone: Asia/Ho_Chi_Minh
+- add:
+    entry:
+      id: cal.1963-10-01.china-foreign-27
+      when: Oct. 1
+      date: '1963-10-01'
+      place: hanoi
+      thread: china-foreign
+      part_of: cal.1963-10-01.china-foreign-25
+      follows:
+      - cal.1963-10-01.china-foreign-26
+      c: 'Hanoi 河内. At the rally of the city''s overseas Chinese, Hoang Quoc Viet 黄国越 speaks: he praises the Chinese people''s gains under the three red banners.'
+      n: '[[w.renmin-ribao]], [Oct. 5, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/05/4/). The words: 十月一日下午 (Oct. 5, 1963, 4). See [[cal.1963-10-01.china-foreign-25]]. Names: Hoang Quoc Viet.'
+      tags:
+      - polity:prc
+      - polity:drv
+      - name:hoang-quoc-viet
       time_range:
       - 1963-10-01T04:00Z
       - 1963-10-01T10:00Z
@@ -1277,7 +1540,7 @@ ops:
       time_zone: Asia/Tokyo
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-26
+      id: cal.1963-10-01.china-foreign-28
       when: Oct. 1
       date: '1963-10-01'
       place: tokyo
@@ -1336,9 +1599,10 @@ ops:
       - polity:ro
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-27
+      id: cal.1963-10-01.china-foreign-29
       when: Oct. 1
       date: '1963-10-01'
+      place: vientiane
       thread: china-foreign
       c: Phoumi Nosavan 富米·诺萨万, Laos's deputy premier and acting premier, cables congratulations on National Day to Premier Zhou Enlai 周恩来 from Vientiane 万象.
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/05/4/). The words: 一九六三年十月一日于万象 (Oct. 5, 1963, 4). Names: Zhou Enlai, Phoumi Nosavan.'
@@ -1361,7 +1625,7 @@ ops:
       - name:chen-yi
 - add:
     entry:
-      id: cal.1963-09-30.china-foreign-34
+      id: cal.1963-09-30.china-foreign-11
       when: Sept. 30
       date: '1963-09-30'
       thread: china-foreign
@@ -1373,9 +1637,10 @@ ops:
       - name:chen-yi
 - add:
     entry:
-      id: cal.1963-09-30.china-foreign-35
+      id: cal.1963-09-30.china-foreign-34
       when: Sept. 30
       date: '1963-09-30'
+      place: kabul
       thread: china-foreign
       c: Mohammad Yusuf 优素福, Afghanistan's premier and foreign minister, cables Chen Yi 陈毅 from Kabul 喀布尔 congratulations on National Day and wishes for continued friendship.
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/05/4/). The words: 一九六三年九月三十日于喀布尔 (Oct. 5, 1963, 4). Names: Chen Yi.'
@@ -1385,9 +1650,10 @@ ops:
       - name:chen-yi
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-28
+      id: cal.1963-10-01.china-foreign-30
       when: Oct. 1
       date: '1963-10-01'
+      place: jakarta
       thread: china-foreign
       c: Subandrio 苏班德里约, Indonesia's foreign minister, cables Chen Yi 陈毅 from Jakarta 雅加达 good wishes on National Day.
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/05/4/). The words: 一九六三年十月一日于雅加达 (Oct. 5, 1963, 4). Names: Subandrio, Chen Yi.'
@@ -1422,9 +1688,10 @@ ops:
       - name:chen-yi
 - add:
     entry:
-      id: cal.1963-09-30.china-foreign-36
+      id: cal.1963-09-30.china-foreign-35
       when: Sept. 30
       date: '1963-09-30'
+      place: phnom-penh
       thread: china-foreign
       c: Norodom Phurissara 诺罗敦·富里萨拉, Cambodia's acting secretary of state for foreign affairs, cables Chen Yi 陈毅 from Phnom Penh 金边 congratulations on National Day on behalf of the royal government.
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/05/4/). The words: 一九六三年九月三十日于金边 (Oct. 5, 1963, 4). Names: Chen Yi.'
@@ -1434,9 +1701,10 @@ ops:
       - name:chen-yi
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-29
+      id: cal.1963-10-01.china-foreign-31
       when: Oct. 1
       date: '1963-10-01'
+      place: vientiane
       thread: china-foreign
       c: '"Fang Fengsawan" 方·丰萨万, Laos''s acting foreign minister, cables China''s foreign minister from Vientiane 万象 congratulations on National Day.'
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/05/4/). The words: 一九六三年十月一日于万象 (Oct. 5, 1963, 4). Check: the minister''s name in Latin letters.'
@@ -1461,9 +1729,10 @@ ops:
       - name:zhou-enlai
 - add:
     entry:
-      id: cal.1963-09-30.china-foreign-37
+      id: cal.1963-09-30.china-foreign-36
       when: Sept. 30
       date: '1963-09-30'
+      place: moscow
       thread: china-foreign
       c: N. Popova 波波娃 and A. Andreyev 安德烈耶夫 cable Soong Ching-ling 宋庆龄, president of the Sino-Soviet Friendship Association, from Moscow 莫斯科, for the Union of Soviet Friendship and Cultural Societies and the Soviet–Chinese Friendship Association, congratulations on National Day.
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/05/4/). The words: 一九六三年九月三十日于莫斯科 (Oct. 5, 1963, 4). Names: Soong Ching-ling. Check: the titles of Popova and Andreyev; the printed text breaks off after the cable.'
@@ -1473,9 +1742,9 @@ ops:
       - name:song-qingling
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-30
+      id: cal.1963-10-02.china-foreign-50
       when: By Oct. 2
-      date: '1963-10-01'
+      date: '1963-10-02'
       place: london
       thread: china-foreign
       c: London 伦敦. Xiong Xianghui 熊向辉, Chinese chargé d'affaires, gives a National Day reception for more than 500. Edward Heath 希思, Lord Privy Seal, Erroll 埃勒耳, the trade minister, Caccia 卡西亚, the Foreign Office's permanent under-secretary, Gollan 高兰, general secretary of the Communist Party of Great Britain, Joseph Needham 李约瑟, president of the Britain–China Friendship Association, a former dean "Johnson" 约翰逊, MPs and diplomats attend.
@@ -1501,7 +1770,7 @@ ops:
       - name:xiong-xianghui
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-31
+      id: cal.1963-10-01.china-foreign-32
       when: Oct. 1
       date: '1963-10-01'
       place: stockholm
@@ -1518,7 +1787,7 @@ ops:
       time_zone: Europe/Stockholm
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-32
+      id: cal.1963-10-01.china-foreign-33
       when: Oct. 1
       date: '1963-10-01'
       place: helsinki
@@ -1535,7 +1804,7 @@ ops:
       time_zone: Europe/Helsinki
 - add:
     entry:
-      id: cal.1963-09-30.china-foreign-38
+      id: cal.1963-09-30.china-foreign-37
       when: Sept. 30
       date: '1963-09-30'
       place: helsinki
@@ -1545,9 +1814,10 @@ ops:
       tags:
       - polity:prc
       - polity:fi
+      - ok:fields-time
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-33
+      id: cal.1963-10-01.china-foreign-34
       when: Oct. 1
       date: '1963-10-01'
       place: bern
@@ -1559,7 +1829,7 @@ ops:
       - polity:ch
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-34
+      id: cal.1963-10-01.china-foreign-35
       when: Oct. 1
       date: '1963-10-01'
       place: copenhagen
@@ -1571,7 +1841,7 @@ ops:
       - polity:dk
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-35
+      id: cal.1963-10-01.china-foreign-36
       when: Oct. 1
       date: '1963-10-01'
       place: oslo
@@ -1582,7 +1852,7 @@ ops:
       - polity:prc
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-36
+      id: cal.1963-10-01.china-foreign-37
       when: Oct. 1
       date: '1963-10-01'
       place: the-hague
@@ -1599,7 +1869,7 @@ ops:
       time_zone: Europe/Amsterdam
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-37
+      id: cal.1963-10-01.china-foreign-38
       when: Oct. 1
       date: '1963-10-01'
       place: tirana
@@ -1618,7 +1888,7 @@ ops:
       time_zone: Europe/Tirane
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-38
+      id: cal.1963-10-01.china-foreign-39
       when: Oct. 1
       date: '1963-10-01'
       place: hanoi
@@ -1638,9 +1908,10 @@ ops:
       time_zone: Asia/Ho_Chi_Minh
 - add:
     entry:
-      id: cal.1963-09-30.china-foreign-39
+      id: cal.1963-09-30.china-foreign-38
       when: Sept. 30
       date: '1963-09-30'
+      place: ulan-bator
       thread: china-foreign
       c: Ulan Bator 乌兰巴托, evening. Representatives of the capital's mass organizations and working people hold a rally for National Day. Zhang Canming 张灿明, China's ambassador, attends at their invitation.
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/05/5/). The words: 九月三十日晚 (Oct. 5, 1963, 5).'
@@ -1657,6 +1928,7 @@ ops:
       id: cal.1963-10-02.china-foreign-17
       when: Oct. 2
       date: '1963-10-02'
+      place: bucharest
       thread: china-foreign
       c: Bucharest 布加勒斯特, evening. The Romanian Association for Cultural Relations with Foreign Countries gives a cocktail party for National Day. Xu Jianguo 许建国, China's ambassador, embassy officials and Chinese students attend. Romanian guests include an association vice president, representatives of the foreign ministry, culture and arts committee, education and foreign trade ministries, the Romanian side of the joint science and technology committee and writers and painters who have visited China.
       n: '[[w.renmin-ribao]], [Oct. 5, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/05/5/). The words: 二日晚上 (Oct. 5, 1963, 5). Names: Xu Jianguo.'
@@ -1699,7 +1971,7 @@ ops:
       time_zone: Asia/Tokyo
 - add:
     entry:
-      id: cal.1963-09-30.china-foreign-40
+      id: cal.1963-09-30.china-foreign-39
       when: Sept. 30
       date: '1963-09-30'
       place: rangoon
@@ -1717,7 +1989,7 @@ ops:
       time_zone: Asia/Yangon
 - add:
     entry:
-      id: cal.1963-09-30.china-foreign-41
+      id: cal.1963-09-30.china-foreign-40
       when: Sept. 30
       date: '1963-09-30'
       place: colombo
@@ -1734,7 +2006,7 @@ ops:
       time_zone: Asia/Colombo
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-39
+      id: cal.1963-10-01.china-foreign-40
       when: Oct. 1
       date: '1963-10-01'
       place: lahore
@@ -1763,7 +2035,7 @@ ops:
       time_zone: Asia/Kathmandu
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-40
+      id: cal.1963-10-01.china-foreign-41
       when: Oct. 1
       date: '1963-10-01'
       place: melbourne
@@ -1775,7 +2047,7 @@ ops:
       - polity:au
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-41
+      id: cal.1963-10-01.china-foreign-42
       when: Oct. 1
       date: '1963-10-01'
       place: rio-de-janeiro
@@ -1792,7 +2064,7 @@ ops:
       time_zone: America/Sao_Paulo
 - add:
     entry:
-      id: cal.1963-09-30.china-foreign-42
+      id: cal.1963-09-30.china-foreign-41
       when: Sept. 30
       date: '1963-09-30'
       place: santiago
@@ -1809,7 +2081,7 @@ ops:
       time_zone: America/Santiago
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-42
+      id: cal.1963-10-01.china-foreign-43
       when: Oct. 1
       date: '1963-10-01'
       place: mexico-city
@@ -1827,7 +2099,7 @@ ops:
       time_zone: America/Mexico_City
 - add:
     entry:
-      id: cal.1963-09-30.china-foreign-43
+      id: cal.1963-09-30.china-foreign-42
       when: Sept. 30
       date: '1963-09-30'
       place: montevideo
@@ -1844,7 +2116,7 @@ ops:
       time_zone: America/Montevideo
 - add:
     entry:
-      id: cal.1963-10-01.china-foreign-43
+      id: cal.1963-10-01.china-foreign-44
       when: Oct. 1
       date: '1963-10-01'
       place: lima
@@ -2027,7 +2299,6 @@ ops:
 - cite:
     id: cal.1963-10-04.china-leadership-7
     item: '[[w.renmin-ribao]], [Oct. 5, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/05/1/)'
-    'on': continue the talks with Ouzegane's Algerian delegation
 - add-words:
     id: cal.1963-10-04.china-leadership-7
     after: end
@@ -2130,14 +2401,6 @@ ops:
     - name:ye-jizhuang
     - name:liao-chengzhi
     - name:ishibashi-tanzan
-- cite:
-    id: cal.1963-10-05.china-leadership-5
-    item: '[[w.renmin-ribao]], [Oct. 5, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/05/2/)'
-    'on': the opening of the Japanese Industrial Exhibition 日本工业展览会
-- cite:
-    id: cal.1963-10-05.china-leadership-5
-    item: '[[w.renmin-ribao]], [Oct. 5, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/05/3/)'
-    'on': the opening of the Japanese Industrial Exhibition 日本工业展览会
 - add-words:
     id: cal.1963-10-05.china-leadership-5
     after: end
