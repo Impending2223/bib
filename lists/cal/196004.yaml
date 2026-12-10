@@ -72,11 +72,11 @@ entries:
     c: 'Minuteman.{1} Gray briefs.{2} Douglas recommends the Air Force''s plan: production from one plant, 150 operational missiles by mid-1963, 30 a month by May 1963, the first in February 1962;{3} $300 million in fiscal 1961;{4} no firm plan past 400 by the end of 1963.{5} Kistiakowsky has no recent data;{6} Eisenhower is wary of "a pig in a poke."{7} Douglas: 130 Atlas and 70 Titan by the end of 1962, 144 or 160 Polaris by mid-1963.{8} Eisenhower, by Kistiakowsky''s account: "Why don''t we go completely crazy and plan on a force of 10,000?"{9} He approves, to be kept informed of the tests.{10}'
     n: '[FRUS 1958–60, III, doc. 94](https://history.state.gov/historicaldocuments/frus1958-60v03/d94) (item 4, memorandum of discussion drafted by Boggs Apr. 2; Top Secret; Eisenhower Library, Whitman File, NSC Records; n.2: Douglas''s memorandum of Mar. 25 to Gray). Made public: FRUS 1958–60, III (1996). [[w.watson-into-the-missile-age]], 370–71. The order: after [[cal.1960-04-01.cuba]], [FRUS 1958–60, VI, doc. 495](https://history.state.gov/historicaldocuments/frus1958-60v06/d495); [FRUS 1958–60, III, doc. 94](https://history.state.gov/historicaldocuments/frus1958-60v03/d94) (the Cuba discussion, Action 2206, before item 4, Action 2207). To check: [[w.kistiakowsky-scientist-at-the-white]], 293; Boggs''s memorandum of discussion, 439th NSC meeting, Apr. 1, 1960, OSD Hist (cited by [[w.watson-into-the-missile-age]], 371 n.57). See [[cal.1960-03-25.defense-2]]. Names: Douglas, Eisenhower, Kistiakowsky, Gray.'
     src:
-      c: 3cc8eee4
+      c: 9317cd82
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d94: all'
-        - 'w.watson-into-the-missile-age 370–71: 1, 3, 9, 10'
-        - 'via x.1960-04-01.memorandum-of-discussion-439th-nsc: 1, 3, 9, 10'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d94: 1, 2, 3, 4, 5, 6, 7, 8, 10'
+        - 'w.watson-into-the-missile-age 370–71: 1, 5, 9, 10'
+        - 'via x.1960-04-01.memorandum-of-discussion-439th-nsc: 1, 3, 5, 10'
     tags: [name:douglas-james-h-jr, name:eisenhower-dwight-d, name:kistiakowsky-george-b, name:gray-gordon]
     time_range:
       - 1960-04-01T14:00Z
@@ -564,6 +564,16 @@ entries:
     thread: europe-and-the-alliance
     c: The Defense Ministers' conference ends with a communiqué of two paragraphs.
     n: '[FRUS 1958–60, VII, pt. 1, doc. 252](https://history.state.gov/historicaldocuments/frus1958-60v07p1/d252) (editorial note). To check: the communiqué, Texts of Final Communiqués, 1949–1970, 122. See [[cal.1960-04-01.europe-and-the-alliance-4]].'
+  - id: cal.1960-04-01.cuba-bay-of-pigs
+    when: Apr. 1
+    date: '1960-04-01'
+    place: miami
+    thread: cuba-bay-of-pigs
+    c: 'The Agency briefs a group at Pawley''s Miami residence, with a representative of the Vice President present, on the problems of the exiles in forming a government. Pawley pushes Dr. Rubio Padilla as the government in exile''s nominal leader; the Agency, Dr. Antonio Varona. None of the Latin American countries seems anxious to host a government in exile. Dulles and King say that besides U.S. financing, private confidential sources will help defray the costs: a bond issue floated in the name of the government in exile with Pawley''s help, and donations by private citizens and corporations, with confidential arrangements made with the Bureau of Internal Revenue so that donors may claim them as contributions to the U.S. Government for tax purposes, limited to a very small group. Pawley suggests using the U.S. Military Missions in Latin America, not the OAS, to pass the word on the Castro government''s dangers. Also discussed: the planned propaganda program and "the present pathetic effort on the part of the Catholic Church to face up to the Communist plot in Cuba."'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 251–52, 252 n.9 (Esterline''s memorandum for the record of Apr. 8, 1960, "Review of the Cuban Operation and Examination of Possibilities for Hemispheric Support for Liberal Governments," DDP 0-1956, quoted). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Esterline, memorandum for the record, Apr. 8, 1960 (DDP 0-1956) (cited by [[w.pfeiffer-official-history-of-the]], III, 252 n.9). See [[cal.1960-03-21.cuba-bay-of-pigs-2]]. Names: Pawley, Varona, Nixon, Dulles, King. Check: the attendance: the plan of Mar. 21 named Dulles, King, Cushman and Donnelly; Pfeiffer''s account of Apr. 1 names the DCI, King and "the Vice President''s representative." Check: Dulles in Miami; the calendar has him at the NSC in Washington the same day ([[cal.1960-04-01.cuba]]).'
+    gloss:
+      - 'Pfeiffer (1979): the meeting shows that from the outset Nixon was fully informed of the plans, and that certain private American citizens were closely involved in the planning ([[w.pfeiffer-official-history-of-the]], III, 252).'
+    tags: [name:pawley-william, name:varona-manuel-antonio-de, name:nixon-richard-m, name:dulles-allen-w, name:king-j-c]
   - id: cal.1960-04-02.china-leadership
     when: Apr. 2
     date: '1960-04-02'
@@ -1111,8 +1121,10 @@ entries:
     date: '1960-04-04'
     place: hanoi
     thread: vietnam-hanoi
+    follows:
+      - cal.1960-04-04.vietnam-hanoi
     c: 'The Secretariat, Hanoi: circular no. 324-TT/TW on irrigation in 1960, after the review of 1959 under the Politburo''s resolution no. 63: 84,557,810 cubic meters of earth moved, four times 1958; over 200,000 small works. Local plans, better tools, trained cadres.'
-    n: '*Thông tri của Ban Bí thư số 324-TT/TW về việc tăng cường lãnh đạo và thực hiện tốt nhiệm vụ công tác thuỷ lợi năm 1960*, signed for the Secretariat by Nguyễn Duy Trinh. [[w.van-kien-dang-toan]], XXI, 254–57. Made public: 2002.'
+    n: '*Thông tri của Ban Bí thư số 324-TT/TW về việc tăng cường lãnh đạo và thực hiện tốt nhiệm vụ công tác thuỷ lợi năm 1960*, signed for the Secretariat by Nguyễn Duy Trinh. [[w.van-kien-dang-toan]], XXI, 254–57. Made public: 2002. The order: after [[cal.1960-04-04.vietnam-hanoi]], the printed order alone ([[w.van-kien-dang-toan]], XXI, 245, 254, its order on the pages).'
     tags: [polity:drv]
   - id: cal.1960-04-04.china-leadership
     when: Apr. 4
@@ -1552,6 +1564,19 @@ entries:
     thread: cyprus
     c: Representatives of Greece, Turkey and Cyprus initial the draft text of a Cypriot constitution and present it to the British Government.
     n: '[FRUS 1958–60, X, pt. 1, doc. 354](https://history.state.gov/historicaldocuments/frus1958-60v10p1/d354) (editorial note).'
+  - id: cal.1960-04-04.china-famine
+    when: Apr. 4
+    date: '1960-04-04'
+    thread: china-famine
+    c: 'The Center sends on the Jiangsu 江蘇 committee''s circular on the incident in Gaochun 高淳 county: over 14,000 cases of edema, wasting and prolapse and over 6,000 deaths from abnormal causes, and over 10,000 people gone, in 1958 and the spring of 1959. The Center''s comment: a few bad elements have got into the grassroots.'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 549–50 (Apr. 4, 1960). Made public: 2008. To check: the Center''s transmission of Apr. 4, 1960 (named by Lin Yunhui, 549–50, with no note).'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1960-04-04.cuba-bay-of-pigs
+    when: Apr. 4
+    date: '1960-04-04'
+    thread: cuba-bay-of-pigs
+    c: 'Reynolds to the Chief of WH/4: the DDP calls for daily progress reports from WH/4, to end the need for crash-type responses. A report should not generally run over a page and should include setbacks and handicaps.'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 88. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Memorandum for the Chief, WH/4, from Robert Reynolds, Apr. 4, 1960, "Daily Progress Reports" (cited by [[w.pfeiffer-official-history-of-the]], III, 88 n.63). See [[cal.1960-03-17.cuba]].'
   - id: cal.1960-04-05.elections-1960
     when: Apr. 5
     date: '1960-04-05'
@@ -2201,14 +2226,17 @@ entries:
     follows:
       - cal.1960-04-06.defense-3
     part_of: cal.1960-04-06.defense-2
-    c: 'Eisenhower with Gates, Douglas and Twining decides "three and nine" for Polaris: three submarines fully funded in FY 1961 and long-lead items for nine, six more than before, not the "five and six" Gates and Douglas lean to. He drops two attack submarines, keeping one for development, and takes $25–30 million from the Air Force''s reprogramming, toward some $150 million. The real defense against the other side''s Polaris is a diversified deterrent. He holds off full commitment until the August service tests; a supplemental may follow early next year. The 2,500-mile missile ranks lower: the Navy is to lay out its problems and start limited research, not the $87 million asked.'
-    n: '[FRUS 1958–60, III, doc. 96](https://history.state.gov/historicaldocuments/frus1958-60v03/d96) (memorandum of conference, Apr. 6, drafted by Goodpaster; Eisenhower Library, Whitman File, Eisenhower Diaries; no classification marking). [[w.watson-into-the-missile-age]], 376 (the decision, "three and nine"). Made public: FRUS 1958–60, III (1996). See [[cal.1960-03-18.defense]]; [[cal.1960-04-06.defense-2]]. Doc. 96 settles the line: "three and nine" is three submarines fully funded in FY 1961 and long-lead items for nine, six more than the three before; the 2,500-mile range is of lower priority, the Navy to start only limited work on it. The order: after [[cal.1960-04-06.defense-3]], doc. 96 (Gates "first" on the Air Force''s reprogramming, "then" Polaris). The time: "this morning" (doc. 96). Names: Eisenhower, Gates, Douglas, Twining.'
+    c: 'Eisenhower with Gates, Douglas and Twining decides "three and nine" for Polaris: three submarines fully funded in FY 1961 and long-lead items for nine, six more than before, not the "five and six" Gates and Douglas lean to.{2} He drops two attack submarines, keeping one for development, and takes $25–30 million from the Air Force''s reprogramming, toward some $150 million. The real defense against the other side''s Polaris is a diversified deterrent. He holds off full commitment until the August service tests; a supplemental may follow early next year. The 2,500-mile missile ranks lower: the Navy is to lay out its problems and start limited research, not the $87 million asked.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1958–60, III, doc. 96](https://history.state.gov/historicaldocuments/frus1958-60v03/d96) (memorandum of conference, Apr. 6, drafted by Goodpaster; Eisenhower Library, Whitman File, Eisenhower Diaries; no classification marking). [[w.watson-into-the-missile-age]], 376 (the decision, "three and nine"). Made public: FRUS 1958–60, III (1996). Check: Watson, 376, has Eisenhower approve, at the meeting of Apr. 6 with Gates, the extension of the Polaris missile''s range to 2,500 miles if the Navy funds it by reprogramming; doc. 96 has the Navy to lay out its problems and start limited research. See [[cal.1960-03-18.defense]]; [[cal.1960-04-06.defense-2]]. Doc. 96 settles the line: "three and nine" is three submarines fully funded in FY 1961 and long-lead items for nine, six more than the three before; the 2,500-mile range is of lower priority, the Navy to start only limited work on it. The order: after [[cal.1960-04-06.defense-3]], doc. 96 (Gates "first" on the Air Force''s reprogramming, "then" Polaris). The time: "this morning" (doc. 96). Names: Eisenhower, Gates, Douglas, Twining.'
     src:
       c: 1f11cdf5
       rows:
-        - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d96: all'
-        - 'w.watson-into-the-missile-age 376: A'
-        - 'via x.1960-04-06.goodpaster-conference-polaris: all'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v03/d96: 2, 3'
+        - 'via x.1960-04-06.goodpaster-conference-polaris: 2, 3'
+        - 'w.watson-into-the-missile-age 376: 2'
     tags: [name:eisenhower-dwight-d, name:gates-thomas-s-jr, name:douglas-james-h-jr, name:twining-nathan-f]
     time_range:
       - 1960-04-06T11:00Z
@@ -2411,13 +2439,14 @@ entries:
     date: '1960-04-06'
     thread: china-agriculture
     c: 'The Shanxi committee 山西省委 to the Center 中共中央 and Mao 毛泽东, a report on its six-level cadre conference 《关于六级干部会议情况的报告》: the documents studied from the 24th to the 28th; on the passage to commune ownership the commune cadres in three camps, the steady, those rushing ahead and those waiting.{1} About 30 percent of communes had no "levelling and transfers," 50 percent a mild form, 15 percent a severe one; 70 percent of the communes'' 1960 plans for commune-level economy meant it. In 1959 farm and sideline output rose 23.5 percent and members'' average income 21 percent, the commune taking 61.6 percent of the districts'' accumulation, which the report would bring to about half. In 102 communes, 11 percent, waste is serious. Rural mess halls number over 88,000 with 11.29 million diners, 83.3 percent of the rural population.{2}'
-    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIII, 238–251 (printed with the Center''s comment of Apr. 10, 1960; printed from the Center''s document); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 458–69 (the report, dated Apr. 6, 1960, printed with the Center''s forwarding of Apr. 10; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 460–68. Made public: 1996. Names: Mao Zedong.'
+    n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIII, 238–251 (printed with the Center''s comment of Apr. 10, 1960; printed from the Center''s document); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 458–69 (the report, dated Apr. 6, 1960, printed with the Center''s forwarding of Apr. 10; printed from the Central Archives'' holdings); [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 460–68; [[w.lin-yunhui-wutuobang-yundong]], 542–43 n.65 (the Shanxi committee''s report of Apr. 6 on its six-level conference: seventy percent of the communes planned levelling and transfers). Made public: 1996. Names: Mao Zedong.'
     src:
       c: f81ba0ae
       rows:
         - 'w.jianguo-yilai-zhongyao-wenxian XIII, 238–251: ?'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIII, 458–69: ?'
         - 'w.zhonggong-zhongyang-wenjian-xuanji XXXIII, 460–68: 2'
+        - 'w.lin-yunhui-wutuobang-yundong 542–43 n.65: ?'
     tags: [polity:prc, vis:only:prc, name:mao-zedong]
   - id: cal.1960-04-06.comecon
     when: Apr. 6
@@ -2449,7 +2478,7 @@ entries:
     place: peking
     thread: china-agriculture
     c: Tan Zhenlin 谭震林, for the Center and the State Council, reports to the second session of the Second National People's Congress on the 1956–67 Program for Agricultural Development and meeting it two or three years early. Since the start of 1958, 740,000-odd advanced co-ops have become 24,000-odd communes of some 5,000 households each. Grain is up 46 percent in two years and cotton 47; 1959 farm output value 78.3 billion yuan, income 85 yuan a head; irrigated area up 550 million mu to 1.07 billion. Grain 540.1 billion jin in 1959, against 720–750 billion the Program implies. Ownership by the commune needs 150–200 yuan a head. Sparrows to come off the pest list, bedbugs to go on.
-    n: '[[w.nongye-jitihua-zhongyao-wenjian]], 299–310 (the report as delivered Apr. 6, 1960 at the Second National People''s Congress''s second session; the figures at 300–303, 305–306, the mess halls at 309, the pest list at 304). To check: Tan Zhenlin''s report as published in *Renmin ribao*, Apr. 1960. See [[cal.1960-04-05.china-leadership]]. Names: Tan Zhenlin.'
+    n: '[[w.nongye-jitihua-zhongyao-wenjian]], 299–310 (the report as delivered Apr. 6, 1960 at the Second National People''s Congress''s second session; the figures at 300–303, 305–306, the mess halls at 309, the pest list at 304); [[w.lin-yunhui-wutuobang-yundong]], 541 (the Congress approves Tan Zhenlin''s report on early realization of the 1956–67 Program). To check: Tan Zhenlin''s report as published in *Renmin ribao*, Apr. 1960. See [[cal.1960-04-05.china-leadership]]. Names: Tan Zhenlin.'
     tags: [name:tan-zhenlin]
   - id: cal.1960-04-06.europe-and-the-alliance
     when: Apr. 6
@@ -3102,6 +3131,13 @@ entries:
     thread: africa
     c: The Department instructs posts in Africa on U.S. arms policy for the continent.
     n: '[FRUS 1958–60, XIV, doc. 38](https://history.state.gov/historicaldocuments/frus1958-60v14/d38) and n.1 (CA–8200, Apr. 6; the text not printed). Made public: FRUS 1958–60, XIV (1992). To check: CA–8200, Department of State, Central Files.'
+  - id: cal.1960-04-06.cuba-bay-of-pigs
+    when: Apr. 6
+    date: '1960-04-06'
+    thread: cuba-bay-of-pigs
+    c: King to the DCI, "Briefing of JCS on Operations in Cuba."
+    n: '[[w.pfeiffer-official-history-of-the]], III, 90 n.68. Made public: [[w.pfeiffer-official-history-of-the]], III, 90 n.68 (released 1998, under the JFK Act). To check: Memorandum for the DCI from J. C. King, Apr. 6, 1960, "Briefing of JCS on Operations in Cuba" (cited by [[w.pfeiffer-official-history-of-the]], III, 90 n.68). See [[cal.1960-03-17.cuba]]. Names: King. Check: what the memorandum says; Pfeiffer gives its title only, with Esterline''s record of the briefing of Apr. 8.'
+    tags: [name:king-j-c]
   - id: cal.1960-04-07.conservative-movement
     when: Apr. 7
     date: '1960-04-07'
@@ -4049,8 +4085,8 @@ entries:
     date: '1960-04-08'
     place: santiago
     thread: latin-america-trip
-    c: Howe, Ambassador to Chile, sends Patricio Fernández, president of the Federation of Students of Chile, the Department's full reply to the students' letter of Feb. 24 to Eisenhower, which Eisenhower had answered briefly at Santiago on Mar. 1.
-    n: '[FRUS 1958–60, V, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v05/d288) n.4 (the letter is in the microfiche supplement, doc. 302; the President asked on Mar. 18 that the reply be hurried). To check: the letter, FRUS 1958–60, V, microfiche supp., doc. 302. See [[cal.1960-03-18.latin-america]]. Names: Howe, Eisenhower, Patricio Fernández. Check: whether the letter was made public at the time.'
+    c: Howe, Ambassador to Chile, sends Patricio Fernández, president of the Federation of Students of Chile, the Department's full reply to the students' letter of Feb. 24 to Eisenhower, which Eisenhower had answered briefly at Santiago on Mar. 1. The United States does not consider itself "developed" or "satisfied"; it seeks to impose its system on no one, and nothing would sooner harm cooperation than intervention in another republic's affairs. The inter-American system rests on nonintervention and collective responsibility. Would the students exchange their freedom for that of students in a Communist country?
+    n: '[FRUS 1958–60, V, doc. 288](https://history.state.gov/historicaldocuments/frus1958-60v05/d288) n.4 (the letter is in the microfiche supplement, doc. 302; the President asked on Mar. 18 that the reply be hurried). [[w.department-of-state-bulletin]], vol. 42, 648–56 (the reply, Department of State press release 180, Apr. 8, 1960). To check: the letter, FRUS 1958–60, V, microfiche supp., doc. 302. See [[cal.1960-03-18.latin-america]]. Names: Howe, Eisenhower, Patricio Fernández.'
     tags: [ok:fields-time, name:howe-walter, name:eisenhower-dwight-d, name:patricio-fernandez]
   - id: cal.1960-04-08.south-asia
     when: Apr. 8
@@ -4363,6 +4399,18 @@ entries:
     c: Intelligence and Research, "Poland's Deviationist Regime Shifts to More Vigorous Tactics." Bloc pressure for conformity is built into its socialization program, though Gomułka won Soviet endorsement of his basic deviationist policies. In the year since the Party Congress his regime has reached a working arrangement with leading orthodox advocates at home, begun reorganizing the Party apparatus and widened Party control somewhat. It has not reduced its deviation from the bloc in agriculture, church–state relations and the police; its vigor in unpopular measures, cultural tightening and economic retrenchment, gives the look of greater conformity.
     n: '[FRUS 1958–60, X, pt. 2, doc. 101](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d101) (editorial note; Intelligence Report No. 8248, Bureau of Intelligence and Research, RG 59, OSS–INR Reports). Made public: FRUS 1958–60, X, pt. 2 (1993). Names: Gomułka.'
     tags: [name:gomu-ka-w-adys-aw]
+  - id: cal.1960-04-08.cuba-bay-of-pigs
+    when: Apr. 8
+    date: '1960-04-08'
+    place: arlington-va
+    thread: cuba-bay-of-pigs
+    c: 'Cabell, Bissell, King and Esterline brief a group of Defense officials in the JCS conference room at the Pentagon: Gates, Twining, Shoup, Burke, Erskine, White, and Woolnough for the Army. Cabell makes introductory remarks, Bissell gives most of the briefing, King helps, Esterline sits by. The Dominican Republic is included: if Trujillo is ousted, Castro may move in and be received as a conquering hero. Burke would move fleet units to the Port-au-Prince area if Castro went on to Haiti, and says the Navy has force enough to defend Guantánamo against a Cuban attack.'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 90–92. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Esterline, memorandum for the record, Apr. 8, 1960, "Briefing of the JCS on Cuba and the Dominican Republic"; King to the DCI, Apr. 6, 1960, "Briefing of JCS on Operations in Cuba" (cited by [[w.pfeiffer-official-history-of-the]], III, 90 n.68, 92 n.69). See [[cal.1960-03-17.cuba]]. Names: Cabell, Bissell, King, Esterline, Gates, Twining, Shoup, Burke, Erskine, White, Trujillo, Castro.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Pfeiffer (1979): in the talk after the briefing Burke "emerged as the principal ''hawk''" ([[w.pfeiffer-official-history-of-the]], III, 91).'
+    tags: [name:cabell-charles-p, name:bissell-richard-m-jr, name:king-j-c, name:esterline-j-d, name:gates-thomas-s-jr, name:twining-nathan-f, name:shoup-david-m, name:burke-arleigh-a, name:erskine-graves-b, name:white-thomas-d, name:trujillo-rafael, name:castro-fidel]
   - id: cal.1960-04-09.conservative-movement
     when: Apr. 9
     date: '1960-04-09'
@@ -4669,6 +4717,14 @@ entries:
     also: [defense]
     c: The Department of State instructs the Embassy at Paris to begin negotiations with France on the agreement for atomic cooperation for mutual defense purposes.
     n: '[FRUS 1958–60, VII, pt. 2, doc. 198](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d198) and n.3 (Herter to Eisenhower, Sept. 14: "In April we initiated negotiations" on a cooperation agreement under Sections 91c and 144b of the Atomic Energy Act; none concluded in 1960); [FRUS 1958–60, VII, pt. 2, doc. 162](https://history.state.gov/historicaldocuments/frus1958-60v07p2/d162) (editorial note). Made public: FRUS 1958–60, VII, pt. 2 (1993). See [[cal.1960-04-08.europe-and-the-alliance-france-3]].'
+  - id: cal.1960-04-09.china-economy-3
+    when: Apr. 9
+    date: '1960-04-09'
+    place: peking
+    thread: china-economy
+    c: 'The Party secretaries of five cities, Peking 北京, Shanghai 上海, Tianjin 天津, Wuhan 武漢 and Guangzhou 廣州, speak together at the National People''s Congress: "The founding of urban people''s communes has great historic meaning" 《建立城市人民公社具有偉大歷史意義》.'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 545 (the five secretaries'' joint speech, Apr. 9). To check: the joint speech of Apr. 9, 1960 (named by Lin Yunhui, 545).'
+    tags: [polity:prc, vis:only:prc, ok:fields-place]
   - id: cal.1960-04-10.china-leadership
     when: Apr. 10
     date: '1960-04-10'
@@ -4679,7 +4735,7 @@ entries:
     cut_from:
       '8': '3'
       '9': '3'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 10, 1960. [[w.zhou-enlai-nianpu-1949]], II, 300, Apr. 10, 1960 (Zhou''s report on the international situation). [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 137 (Apr. 10, 1960; Zhou''s speech to the National People''s Congress on the international situation and foreign affairs: the socialist camp, the independence movements, no China-binding agreement without China, "two Chinas," Japan, an Asia-Pacific nuclear-free zone); [[w.yang-shangkun-riji]], I, 498 (Apr. 10, 1960; 9:30 a.m. to 1 p.m., at the Congress''s hall, Zhou''s report); [[w.deng-xiaoping-nianpu-1904]], III, 1540 (Apr. 10, 1960; morning, Deng at the plenary that hears Zhou Enlai on the world situation and China''s foreign relations; afternoon, at the closing. The session adopted the 1960 plan: steel 18.4 million tons, 38 percent over 1959; grain 594 billion jin, about 10 percent over); [[w.peng-zhen-nianpu-1902]], IV, 17 (Apr. 10, 1960; Peng Zhen at the morning plenary, which hears Zhou Enlai''s report on the international situation and China''s foreign relations, and at the closing in the afternoon); [[w.guan-vietnamese-communists-relations-with]], 141 (the session of Mar. 30–Apr. 10; on its last morning, behind closed doors, Zhou''s foreign-policy report, not on the agenda and added at the last minute, by British sources; only a summary published: almost nothing on Laos, Vietnam, Korea or the Middle East, the stress on peaceful coexistence and the Five Principles); [[w.zhu-de-nianpu-xinbian]], III, 1770 (Apr. 10, 1960; the morning Zhou Enlai 周恩来 on the world situation and China''s foreign relations; the afternoon Zhu De 朱德 presides at the closing; the resolutions on the plan, the accounts and budget, the drive to fulfill the agricultural program ahead of time and the Standing Committee''s report, and the 1956–67 National Program for Agricultural Development adopted); [[w.chen-yun-nianpu-xiuding]], III, 34 (Chen Yun at the closing); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 190 n.1, 213 n.1 (Apr. 10, 1960, the session approves Li Fuchun''s report on the plan and Li Xiannian''s on the budget); [[w.zhu-de-nianpu-xinbian]], III, 1770; [[w.peng-zhen-nianpu-1902]], IV, 17; [[w.chen-yun-nianpu-xiuding]], III, 34; [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 190 n.1, 213 n.1; [[w.nongye-jitihua-zhongyao-wenjian]], 298 (the resolution of the session, Apr. 10, 1960); [[w.nongye-jitihua-zhongyao-wenjian]], 298, 304. Check: the 38 and 10 percent given above as the Deng chronology''s are not on III, 1539–1540. To check: FO 371/150407, FC 1016/18A, 12 April 1960, from Beijing to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 141 n.33a); FO 371/150408, FC 1016/21, 22 April 1960, from Beijing to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 141 n.33b); Zhou Enlai''s report to the National People''s Congress, the published version, SWB/FE/308/C/1-5 (cited by [[w.guan-vietnamese-communists-relations-with]], 141 n.34). Names: Mao Zedong, Zhou Enlai, Zhu De, Peng Zhen, Chen Yun, Li Fuchun, Li Xiannian, Tan Zhenlin.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 10, 1960. [[w.zhou-enlai-nianpu-1949]], II, 300, Apr. 10, 1960 (Zhou''s report on the international situation). [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 137 (Apr. 10, 1960; Zhou''s speech to the National People''s Congress on the international situation and foreign affairs: the socialist camp, the independence movements, no China-binding agreement without China, "two Chinas," Japan, an Asia-Pacific nuclear-free zone); [[w.yang-shangkun-riji]], I, 498 (Apr. 10, 1960; 9:30 a.m. to 1 p.m., at the Congress''s hall, Zhou''s report); [[w.deng-xiaoping-nianpu-1904]], III, 1540 (Apr. 10, 1960; morning, Deng at the plenary that hears Zhou Enlai on the world situation and China''s foreign relations; afternoon, at the closing. The session adopted the 1960 plan: steel 18.4 million tons, 38 percent over 1959; grain 594 billion jin, about 10 percent over); [[w.peng-zhen-nianpu-1902]], IV, 17 (Apr. 10, 1960; Peng Zhen at the morning plenary, which hears Zhou Enlai''s report on the international situation and China''s foreign relations, and at the closing in the afternoon); [[w.guan-vietnamese-communists-relations-with]], 141 (the session of Mar. 30–Apr. 10; on its last morning, behind closed doors, Zhou''s foreign-policy report, not on the agenda and added at the last minute, by British sources; only a summary published: almost nothing on Laos, Vietnam, Korea or the Middle East, the stress on peaceful coexistence and the Five Principles); [[w.zhu-de-nianpu-xinbian]], III, 1770 (Apr. 10, 1960; the morning Zhou Enlai 周恩来 on the world situation and China''s foreign relations; the afternoon Zhu De 朱德 presides at the closing; the resolutions on the plan, the accounts and budget, the drive to fulfill the agricultural program ahead of time and the Standing Committee''s report, and the 1956–67 National Program for Agricultural Development adopted); [[w.chen-yun-nianpu-xiuding]], III, 34 (Chen Yun at the closing); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 190 n.1, 213 n.1 (Apr. 10, 1960, the session approves Li Fuchun''s report on the plan and Li Xiannian''s on the budget); [[w.zhu-de-nianpu-xinbian]], III, 1770; [[w.peng-zhen-nianpu-1902]], IV, 17; [[w.chen-yun-nianpu-xiuding]], III, 34; [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 190 n.1, 213 n.1; [[w.nongye-jitihua-zhongyao-wenjian]], 298 (the resolution of the session, Apr. 10, 1960); [[w.nongye-jitihua-zhongyao-wenjian]], 298, 304; [[w.lin-yunhui-wutuobang-yundong]], 541 n.61–62 (Zhou Enlai''s speech on the last day, Apr. 10; the 1960 plan targets; the resolution on the 1956–67 Program). Check: the 38 and 10 percent given above as the Deng chronology''s are not on III, 1539–1540. To check: FO 371/150407, FC 1016/18A, 12 April 1960, from Beijing to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 141 n.33a); FO 371/150408, FC 1016/21, 22 April 1960, from Beijing to Foreign Office (cited by [[w.guan-vietnamese-communists-relations-with]], 141 n.33b); Zhou Enlai''s report to the National People''s Congress, the published version, SWB/FE/308/C/1-5 (cited by [[w.guan-vietnamese-communists-relations-with]], 141 n.34). Names: Mao Zedong, Zhou Enlai, Zhu De, Peng Zhen, Chen Yun, Li Fuchun, Li Xiannian, Tan Zhenlin.'
     src:
       c: 36a9cf7c
       rows:
@@ -4698,6 +4754,7 @@ entries:
         - 'w.jianguo-yilai-zhongyao-wenxian XIII, 190 n.1, 213 n.1: 7'
         - 'w.nongye-jitihua-zhongyao-wenjian 298: 9'
         - 'w.nongye-jitihua-zhongyao-wenjian 298, 304: 10'
+        - 'w.lin-yunhui-wutuobang-yundong 541 n.61–62: ?'
     tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:zhu-de, name:peng-zhen, name:chen-yun, name:li-fuchun, name:li-xiannian, name:tan-zhenlin]
     variants:
       - unit: '2'
@@ -4894,8 +4951,8 @@ entries:
       - cal.1960-04-11.china-leadership
       - cal.1960-04-11.china-leadership-2
     c: Zhou Enlai with Lei Renmin on cotton yarn exports.
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 303 (Apr. 11, 1960). Made public: 1997. The order: after [[cal.1960-04-11.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 299, 303). The order: after [[cal.1960-04-11.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 303, its order on the page). Names: Zhou Enlai.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 303 (Apr. 11, 1960). Made public: 1997. The order: after [[cal.1960-04-11.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 299, 303). The order: after [[cal.1960-04-11.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 303, its order on the page). Names: Zhou Enlai, Lei Renmin.'
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:lei-renmin]
   - id: cal.1960-04-11.china
     when: Apr. 11–15
     date: '1960-04-11'
@@ -5321,6 +5378,13 @@ entries:
     c: 'The U.S. and Pakistan conclude a new agreement under Title I of Public Law 480: about $72.2 million of wheat and wheat products, with ocean transportation. Rountree and Pakistan''s Finance Minister, Shoaib, sign the exchange of notes at Karachi.'
     n: '[FRUS 1958–60, XV, doc. 386](https://history.state.gov/historicaldocuments/frus1958-60v15/d386) (editorial note; 11 UST (pt. 2) 1352). Made public: FRUS 1958–60, XV (1992). Names: Rountree, Shoaib.'
     tags: [name:rountree-william-m, name:shoaib-mohammed]
+  - id: cal.1960-04-11.china-famine
+    when: Apr. 11
+    date: '1960-04-11'
+    thread: china-famine
+    c: 'The Center sends on the Shanghai 上海 committee''s report on the incident in Fengxian 奉賢 county, spring ploughing to autumn 1958: 156 people driven to death; 660 cadres dismissed or suspended, 2,866 sent to labor teams; 1,823 houses and 1,345 storehouses burned or pulled down against the bollworm; 2,147 houses pulled down to concentrate the people and 3,188 for water works. The Center''s comment: the former county secretary Wang Wenzhong 王文忠 and his deputy Li Shaofeng 李少峰, with hidden enemy agents, had usurped the county committee.'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 549–50 (Apr. 11, 1960). Made public: 2008. To check: the Center''s transmission of Apr. 11, 1960 (named by Lin Yunhui, 549–50, with no note). See [[cal.1960-04-04.china-famine]]. Names: Wang Wenzhong, Li Shaofeng.'
+    tags: [polity:prc, vis:only:prc, ok:fields-place, name:wang-wenzhong, name:li-shaofeng]
   - id: cal.1960-04-12.elections-1960
     when: Apr. 12
     date: '1960-04-12'
@@ -6487,12 +6551,13 @@ entries:
     date: '1960-04-14'
     thread: china-famine
     c: A report in *Neibu cankao*, circulated to the party leadership, blames cannibalism on saboteurs who exhumed bodies and pretended to eat them to publicize the famine.
-    n: '[[w.dikotter-maos-great-famine]], 321. Made public: [[w.dikotter-maos-great-famine]], 321 (2010, the first edition). Printed for internal circulation: *Neibu cankao*, Apr. 14, 1960, pp. 25–26 (a Xinhua bulletin, 1960; cited by [[w.dikotter-maos-great-famine]], 321 n.9). To check: *Neibu cankao*, Apr. 14, 1960, pp. 25–26 (cited by [[w.dikotter-maos-great-famine]], 321 n.9).'
+    n: '[[w.dikotter-maos-great-famine]], 321; [[w.lin-yunhui-wutuobang-yundong]], 553 n.87 (Neibu cankao of Apr. 14: seventeen cases of cannibalism, Gansu, Ningxia and Guizhou, January to March). Made public: [[w.dikotter-maos-great-famine]], 321 (2010, the first edition). Printed for internal circulation: *Neibu cankao*, Apr. 14, 1960, pp. 25–26 (a Xinhua bulletin, 1960; cited by [[w.dikotter-maos-great-famine]], 321 n.9). To check: *Neibu cankao*, Apr. 14, 1960, pp. 25–26 (cited by [[w.dikotter-maos-great-famine]], 321 n.9).'
     src:
       c: 2cb0942f
       rows:
         - 'w.dikotter-maos-great-famine 321: all'
         - 'via w.dikotter-maos-great-famine 321 n.9: all'
+        - 'w.lin-yunhui-wutuobang-yundong 553 n.87: ?'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1960-04-14.china-leadership-6
     when: Apr. 14
@@ -6541,7 +6606,7 @@ entries:
     thread: china-industry-steel
     also: [china-industry-coal, china-transport]
     c: The Center 中共中央 sends out the Railway, Coal and Metallurgy ministries' Party groups' reports and the Metallurgy Ministry Party group's own, and agrees fully with their views on striving for 22 million tons of steel this year and on building native railways in a spirit of mutual cooperation. The first three months were good and 8.5 months remain; the provincial committees are to arrange the native railways and steel strictly by the coal and iron transport needed, finishing the second account, 20.4 million tons, while striving for the third, 22 million, and for the native railways.
-    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 493 (《为钢铁、煤炭生产和铁路运输而不懈努力——中共中央转发铁道部党组等两个报告的批示》, Apr. 14, 1960; printed from the Central Archives'' holdings; the reports not printed). Made public: 2013. To check: the Railway, Coal and Metallurgy ministries'' Party groups'' reports and the Metallurgy Ministry Party group''s report (named in [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 493).'
+    n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 493 (《为钢铁、煤炭生产和铁路运输而不懈努力——中共中央转发铁道部党组等两个报告的批示》, Apr. 14, 1960; printed from the Central Archives'' holdings; the reports not printed); [[w.lin-yunhui-wutuobang-yundong]], 546 n.69 (Apr. 14: the Center approves the Metallurgy Ministry''s plan of a third account of steel, 22 million tons). Made public: 2013. To check: the Railway, Coal and Metallurgy ministries'' Party groups'' reports and the Metallurgy Ministry Party group''s report (named in [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXIII, 493).'
     tags: [polity:prc, vis:only:prc, ok:fields-place]
   - id: cal.1960-04-14.middle-east-2
     when: Apr. 14
@@ -7122,6 +7187,23 @@ entries:
     c: The Inter-American Peace Committee issues its Special Report on the relationship between violations of human rights or the nonexercise of representative democracy and the political tensions that affect the peace of the hemisphere. Signed by the representatives of El Salvador, Mexico, the U.S. (Chairman), Uruguay and Venezuela, it suggests that governments free political prisoners and let asylees leave diplomatic missions, and that where necessary they strengthen respect for human rights and the working of representative democracy.
     n: '[FRUS 1958–60, V, doc. 105](https://history.state.gov/historicaldocuments/frus1958-60v05/d105) (editorial note) (*Inter-American Efforts To Relieve International Tensions in the Western Hemisphere, 1959–1960*, p. 197; 371.041/4–2560). See [[cal.1960-04-06.latin-america-9]]. Names: Dreier.'
     tags: [name:dreier-john-c]
+  - id: cal.1960-04-14.cuba-bay-of-pigs
+    when: Apr. 14
+    date: '1960-04-14'
+    thread: cuba-bay-of-pigs
+    c: WH/4 makes its first presentation to the DCI since the program's approval; Dulles, Cabell, Helms, Herman Horton of the CI Staff and Barnes attend. Swan Island is to begin broadcasting May 17; "very special operations" are run to supply propaganda stories, and Phillips reports excellent results. The exile government, the stay-behind network and paramilitary work still have far to go. Budget estimates are rising mainly because nonexpendable equipment is charged to the project; all present hold it should be kept on memorandum receipt at no cost to the project, and the matter is to go to the Comptroller. Dulles assures all that he will obtain the personnel JMARC needs, in the U.S. or overseas.{1} The DCI says he would recall Agency personnel from any station in the world if their abilities were required for JMATE's objectives.{2}
+    n: '[[w.pfeiffer-official-history-of-the]], III, 88–89; [[w.pfeiffer-official-history-of-the]], III, 126. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). Check: whether the pledge to recall personnel that Pfeiffer gives at III, 126 (n.113, Esterline''s memorandum of Apr. 14) is the assurance recorded at III, 89 (n.66, the record of Apr. 27). To check: Memorandum for the record, Apr. 27, 1960, "DCI Briefing [by] WH/4, 14 Apr 60" (cited by [[w.pfeiffer-official-history-of-the]], III, 89 nn.65–66); Memorandum for the DDP from Jacob D. Esterline, Apr. 14, 1960, "JMARC Daily Progress Report" (cited by [[w.pfeiffer-official-history-of-the]], III, 126 n.113). See [[cal.1960-03-17.cuba]]. Names: Dulles, Cabell, Helms, Barnes, Phillips.'
+    src:
+      c: 2967da87
+      rows:
+        - 'w.pfeiffer-official-history-of-the III, 88–89: 1'
+        - 'w.pfeiffer-official-history-of-the III, 126: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Esterline (Nov. 10–11, 1975), to Pfeiffer: as the operation grew, the Division lacked the senior people to staff it, or would not release those it had, held indispensable ([[w.pfeiffer-official-history-of-the]], III, 126–27, and 127 n.114).'
+        - 'Pfeiffer (1979): some of those closest to the personnel problem believed Dulles "failed completely" to keep his promise to recall Agency personnel from any station in the world ([[w.pfeiffer-official-history-of-the]], III, 126, and 126 n.113).'
+    tags: [name:dulles-allen-w, name:cabell-charles-p, name:helms-richard, name:barnes-c-tracy, name:phillips-david-atlee]
   - id: cal.1960-04-15.civil-rights-organizations
     when: Apr. 15–17
     date: '1960-04-15'
@@ -7702,6 +7784,13 @@ entries:
     c: The texts of the five presidential messages and the 20 sent by Herter go by telegraph to the posts concerned, Apr. 15 and 16.
     n: '[FRUS 1958–60, II, doc. 417](https://history.state.gov/historicaldocuments/frus1958-60v02/d417) (editorial note) (399.731/4–15.60 and 4–1660). Made public: FRUS 1958–60, II (1991). The order: after [[cal.1960-04-15.united-nations-2]], the memorandum that asks for the messages. See [[cal.1960-04-15.united-nations-2]]. Names: Herter.'
     tags: [name:herter-christian-a]
+  - id: cal.1960-04-15.cuba-bay-of-pigs
+    when: By Apr. 15
+    date: '1960-04-15'
+    thread: cuba-bay-of-pigs
+    c: Esterline begins weekly meetings of WH/4 with the DDP's operational elements, "for the purpose of insuring operational coordination," like that of the support elements' meeting every Tuesday morning.
+    n: '[[w.pfeiffer-official-history-of-the]], III, 88. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Memorandum for the DDP from Esterline, Apr. 15, 1960, "JMARC Daily Progress Report for 14 Apr 60" (cited by [[w.pfeiffer-official-history-of-the]], III, 88 n.64). See [[cal.1960-03-17.cuba]]. Names: Esterline. Check: the day.'
+    tags: [name:esterline-j-d, ok:fields-time]
   - id: cal.1960-04-16.soviet-union-u2
     when: Apr. 16
     date: '1960-04-16'
@@ -7727,7 +7816,7 @@ entries:
     thread: china-moscow-1960
     also: [soviet-union]
     c: '*Hongqi* (No. 8) prints "Long Live Leninism," its editors'' article for Lenin''s ninetieth anniversary.{1} The article holds the era unchanged and Leninism not outdated; it quotes no Khrushchev and no Soviet press.{2}'
-    n: 'FRUS 1958–60, IX, doc. [195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) (INR 8311, July 25, n.7: "Long Live Leninism," one of two articles obliquely critical of Soviet foreign policy). [[w.zedong-mao-zedong-nianpu]], IV, mid-Apr. 1960. [[w.lengxi-shinian-lunzhan-1956-1966]], 263–264 (the *Hongqi* editors'' article: the era unchanged, Leninism not outdated; no Khrushchev or Soviet press quoted); [[w.yang-jisheng-mubei]], II, 1150 (April 1960, for Lenin''s ninetieth anniversary the Center has three articles published, the *Hongqi* editors'' "Long Live Leninism," the *Renmin ribao* editorial "Forward along the path of the great Lenin," and Lu Dingyi''s report "Unite under Lenin''s revolutionary banner," setting out the Center''s views on peaceful coexistence and transition, revolution, war and peace and the nature of imperialism, aimed in fact at the Soviet party); [[w.yang-jisheng-tiandi-fanfu]], II, 1142 (April 1960: the Sino-Soviet polemic begins); [[w.jian-zhou-enlai]], 451–452 (April 1960, Lenin''s ninetieth anniversary: several long essays on imperialism, peace and war and revolution, criticizing the "modern revisionists" without naming them; translated into many languages); [[w.yang-jisheng-tiandi-fanfu]], I, 95 (the three articles for Lenin''s ninetieth anniversary); [[w.westad-introduction]], 24 ("Long Live Leninism," *Hongqi*, Apr. 16, 1960, the first article to make the split plain to a general audience; 24 n.84); [[w.pleshakov-nikita-khrushchev-and-sino]], 238 (by April 1960, after "Long Live Leninism!", Soviet foreign-policy opinion holds that the Chinese deviations go too far, to be answered in the Soviet press); [[w.brothers-in-arms]], 380 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record: "three articles ''Long Live Leninism!'' and others," aimed at imperialism and Yugoslav revisionism, not openly at the CPSU); [[w.friedman-shadow-cold-war]], 51 (Mao has propaganda workers write three polemics for Lenin''s ninetieth birthday; the Soviets refuse to reply openly before the Paris summit); [[w.chang-friends-and-enemies]], 213–14 (in April 1960, for Lenin''s ninetieth anniversary, the CCP''s essays against "modern revisionism," the CPSU and Khrushchev not named; as printed in *Long Live Leninism*, 3d ed., 1960, 1–55, 214 n.22); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 252–302 ("Long Live Leninism" 列宁主义万岁, by the *Hongqi* 红旗 editors, dated Apr. 16, 1960, in full, printed from *Hongqi*, 1960, no. 8); [[w.lengxi-shinian-lunzhan-1956-1966]], 263. Check: the Yang Shangkun riji''s editors date the article''s publication in *Hongqi* Apr. 22, 1960 ([[w.yang-shangkun-riji]], I, 498 n.1). Check: FRUS 1958–60, IX, doc. [195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) n.7 gives Red Flag, April 19. To check: [[w.sino-soviet-dispute]], 78–112 (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.16); Chinese Embassy in Moscow to Foreign Ministry, "An Unfriendly Note from the Soviet Foreign Ministry," July 21, 1960 (cited by [[w.jian-zhou-enlai]], 452 n.38); [[w.luthi-sino-soviet-split]], 163 (cited by [[w.friedman-shadow-cold-war]], 51 n.103); Interviews in China, 1985 (cited by [[w.chang-friends-and-enemies]], 214 n.23). See [[cal.1960-04.china-leadership-3]]. Names: Khrushchev.'
+    n: 'FRUS 1958–60, IX, doc. [195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) (INR 8311, July 25, n.7: "Long Live Leninism," one of two articles obliquely critical of Soviet foreign policy). [[w.zedong-mao-zedong-nianpu]], IV, mid-Apr. 1960. [[w.lengxi-shinian-lunzhan-1956-1966]], 263–264 (the *Hongqi* editors'' article: the era unchanged, Leninism not outdated; no Khrushchev or Soviet press quoted); [[w.yang-jisheng-mubei]], II, 1150 (April 1960, for Lenin''s ninetieth anniversary the Center has three articles published, the *Hongqi* editors'' "Long Live Leninism," the *Renmin ribao* editorial "Forward along the path of the great Lenin," and Lu Dingyi''s report "Unite under Lenin''s revolutionary banner," setting out the Center''s views on peaceful coexistence and transition, revolution, war and peace and the nature of imperialism, aimed in fact at the Soviet party); [[w.yang-jisheng-tiandi-fanfu]], II, 1142 (April 1960: the Sino-Soviet polemic begins); [[w.jian-zhou-enlai]], 451–452 (April 1960, Lenin''s ninetieth anniversary: several long essays on imperialism, peace and war and revolution, criticizing the "modern revisionists" without naming them; translated into many languages); [[w.yang-jisheng-tiandi-fanfu]], I, 95 (the three articles for Lenin''s ninetieth anniversary); [[w.westad-introduction]], 24 ("Long Live Leninism," *Hongqi*, Apr. 16, 1960, the first article to make the split plain to a general audience; 24 n.84); [[w.pleshakov-nikita-khrushchev-and-sino]], 238 (by April 1960, after "Long Live Leninism!", Soviet foreign-policy opinion holds that the Chinese deviations go too far, to be answered in the Soviet press); [[w.brothers-in-arms]], 380 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record: "three articles ''Long Live Leninism!'' and others," aimed at imperialism and Yugoslav revisionism, not openly at the CPSU); [[w.friedman-shadow-cold-war]], 51 (Mao has propaganda workers write three polemics for Lenin''s ninetieth birthday; the Soviets refuse to reply openly before the Paris summit); [[w.chang-friends-and-enemies]], 213–14 (in April 1960, for Lenin''s ninetieth anniversary, the CCP''s essays against "modern revisionism," the CPSU and Khrushchev not named; as printed in *Long Live Leninism*, 3d ed., 1960, 1–55, 214 n.22); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 252–302 ("Long Live Leninism" 列宁主义万岁, by the *Hongqi* 红旗 editors, dated Apr. 16, 1960, in full, printed from *Hongqi*, 1960, no. 8); [[w.lengxi-shinian-lunzhan-1956-1966]], 263; [[w.lin-yunhui-wutuobang-yundong]], 574 (Hongqi, Apr. 16: "Long Live Leninism"); [[w.qian-xiangli-lishi-de-bianju]], 245. Check: the Yang Shangkun riji''s editors date the article''s publication in *Hongqi* Apr. 22, 1960 ([[w.yang-shangkun-riji]], I, 498 n.1). Check: FRUS 1958–60, IX, doc. [195](https://history.state.gov/historicaldocuments/frus1958-60v09/d195) n.7 gives Red Flag, April 19. To check: [[w.sino-soviet-dispute]], 78–112 (cited by [[w.macfarquhar-maos-last-revolution]], 7 n.16); Chinese Embassy in Moscow to Foreign Ministry, "An Unfriendly Note from the Soviet Foreign Ministry," July 21, 1960 (cited by [[w.jian-zhou-enlai]], 452 n.38); [[w.luthi-sino-soviet-split]], 163 (cited by [[w.friedman-shadow-cold-war]], 51 n.103); Interviews in China, 1985 (cited by [[w.chang-friends-and-enemies]], 214 n.23). See [[cal.1960-04.china-leadership-3]]. Names: Khrushchev.'
     src:
       c: 987b1caa
       rows:
@@ -7747,6 +7836,12 @@ entries:
         - 'w.chang-friends-and-enemies 213–14: ?'
         - 'w.jianguo-yilai-zhongyao-wenxian XIII, 252–302: ?'
         - 'w.lengxi-shinian-lunzhan-1956-1966 263: 2'
+        - 'w.lin-yunhui-wutuobang-yundong 574: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 245: 1'
+    gloss:
+      title: Commentary
+      text:
+        - 'Qian Xiangli (2008): with "Long Live Leninism" and two other articles the Chinese party turned its point against modern revisionism, and the ideological dispute between the two parties began to sharpen ([[w.qian-xiangli-lishi-de-bianju]], 245).'
     tags: [polity:prc, name:khrushchev-nikita-s, ok:note-substance]
     variants:
       - unit: '1'
@@ -8275,6 +8370,13 @@ entries:
     thread: europe-and-the-alliance
     c: Finland's Social Democratic Party reelects Väinö Tanner its chairman.
     n: '[FRUS 1958–60, X, pt. 2, doc. 222](https://history.state.gov/historicaldocuments/frus1958-60v10p2/d222) (Annex C, para. 7: "the reelection of the aging party Chairman, Vaino Tanner, on April 17").'
+  - id: cal.1960-04-17.china-famine
+    when: Apr. 17
+    date: '1960-04-17'
+    thread: china-famine
+    c: '*Neibu cankao*, from the Health Ministry: poisoning by cocklebur seedlings in mid-April. At Lankao 蘭考, Henan, over 1,100 poisoned and 38 dead; at Guangshui 廣水, Hubei, over 1,200 and 58 dead; at Xushui 徐水, Hebei 河北, 244 and 5 dead.'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 553 and 553 n.86 (Neibu cankao of Apr. 17, 1960, pp. 21–22). To check: *Neibu cankao*, Apr. 17, 1960, pp. 21–22 (cited by Lin Yunhui, 553 n.86). Check: Lin Yunhui, 553, gives the report as of Apr. 17; the Health Ministry report of Apr. 24 in [[cal.1960-04-24.china-leadership-10]] counts 134 deaths.'
+    tags: [polity:prc, vis:only:prc, ok:fields-place]
   - id: cal.1960-04-18.china-leadership
     when: Apr. 18
     date: '1960-04-18'
@@ -8810,6 +8912,14 @@ entries:
     c: 'Eisenhower to Olympio, for Togo''s independence: greetings and congratulations; pride in the successful end of another U.N. trusteeship; close and friendly relations.'
     n: '[FRUS 1958–60, XIV, doc. 58](https://history.state.gov/historicaldocuments/frus1958-60v14/d58) (editorial note; Whitman File, Project Clean Up, Africa). See [[cal.1960-04-16.africa]]. Names: Eisenhower, Olympio.'
     tags: [name:eisenhower-dwight-d, name:olympio-sylvanus, polity:tg]
+  - id: cal.1960-04-18.china-liu
+    when: Apr. 18–19
+    date: '1960-04-18'
+    place: zhengzhou
+    thread: china-liu
+    c: Zhengzhou 郑州. Liu Shaoqi arrives Apr. 18 and hears the leading members of the Henan committee 中共河南省委 report on their work; the hearing goes on Apr. 19.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 483 (Apr. 18–19, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 483 (1996; copyright page of vol. 2 seen: no 内部 mark). Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1960-04-19.elections-1960
     when: Apr. 19
     date: '1960-04-19'
@@ -8909,7 +9019,7 @@ entries:
     thread: china-zhou-foreign
     also: [south-asia, china-foreign]
     c: 'Zhou Enlai reaches Delhi;{1} Nehru receives him at the airport. His statement: both countries need peace and friends; all questions can be settled under the five principles by friendly consultation; he comes in sincerity to solve problems.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 306 (Apr. 19, 1960); [[w.zhou-enlai-waijiao-huodong]], 274 (Apr. 19, 1960; 下午); [[w.chen-yi-nianpu]], 810 (Apr. 19, 1960, 5 p.m. (下午17时); Chen Yi reaches Delhi); [[w.jian-zhou-enlai]], 447 (Zhou arrives in New Delhi in the evening; no crowds this time); [[w.guan-vietnamese-communists-relations-with]], 141–142 (Zhou''s tour: India, Apr. 19–25; to settle the boundaries and conclude treaties of friendship and nonaggression). To check: [[w.new-york-times]], Apr. 20, 1960, 1 (cited by [[w.jian-zhou-enlai]], 447 n.24); BBC, Summary of World Broadcasts (Far East), April 1960, SWB/FE/310/A3/1 to SWB/FE/325/A3/1-3 (Zhou Enlai''s tour of Burma, India and Nepal) (cited by [[w.guan-vietnamese-communists-relations-with]], 142 n.37). Names: Zhou Enlai, Nehru.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 306 (Apr. 19, 1960); [[w.zhou-enlai-waijiao-huodong]], 274 (Apr. 19, 1960; 下午); [[w.chen-yi-nianpu]], 810 (Apr. 19, 1960, 5 p.m. (下午17时); Chen Yi reaches Delhi); [[w.jian-zhou-enlai]], 447 (Zhou arrives in New Delhi in the evening; no crowds this time); [[w.guan-vietnamese-communists-relations-with]], 141–142 (Zhou''s tour: India, Apr. 19–25; to settle the boundaries and conclude treaties of friendship and nonaggression); [[w.qian-xiangli-lishi-de-bianju]], 333 (Zhou Enlai goes to India in April 1960 and holds seven talks with Nehru). To check: [[w.new-york-times]], Apr. 20, 1960, 1 (cited by [[w.jian-zhou-enlai]], 447 n.24); BBC, Summary of World Broadcasts (Far East), April 1960, SWB/FE/310/A3/1 to SWB/FE/325/A3/1-3 (Zhou Enlai''s tour of Burma, India and Nepal) (cited by [[w.guan-vietnamese-communists-relations-with]], 142 n.37). Names: Zhou Enlai, Nehru.'
     src:
       c: d2506f21
       rows:
@@ -8919,6 +9029,7 @@ entries:
         - 'w.jian-zhou-enlai 447: ?'
         - 'w.guan-vietnamese-communists-relations-with 141–142: ?'
         - 'via x.1960-04.swb-fe-310-325-zhou-enlai-tour: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 333: ?'
     tags: [polity:prc, name:zhou-enlai, name:nehru-jawaharlal]
     time_zone: Asia/Kolkata
     variants:
@@ -9510,6 +9621,21 @@ entries:
     c: The Department, in a second telegram drafted by Merchant and initialed for Herter, adds that on further thought it fears the difficulty and risk of any full statement of U.S. policy toward Cuba before May 1 and while Congress is at work on sugar legislation. It offers more changes and advises Bonsal to keep the speech "as short as decently possible."
     n: '[FRUS 1958–60, VI, doc. 506](https://history.state.gov/historicaldocuments/frus1958-60v06/d506) (editorial note) (telegram 1572 to Havana, Apr. 19; 611.37/4–1660). Made public: FRUS 1958–60, VI (1991). The order: after [[cal.1960-04-19.cuba-3]], the printed order alone ([FRUS 1958–60, VI, doc. 506](https://history.state.gov/historicaldocuments/frus1958-60v06/d506)). See [[cal.1960-04-19.cuba-3]]. Names: Merchant, Herter, Bonsal.'
     tags: [name:merchant-livingston-t, name:herter-christian-a, name:bonsal-philip-w]
+  - id: cal.1960-04-19.cuba-bay-of-pigs
+    when: Apr. 19
+    date: '1960-04-19'
+    thread: cuba-bay-of-pigs
+    c: $150,000 is to pass from the CIA's Director of Logistics to the Comptroller of the U.S. Army, as a working fund for construction, renovation, procurement of materiel and hire of native labor to improve Fort Randolph, Panama, as a training site for the paramilitary instructor cadre.
+    n: '[[w.pfeiffer-official-history-of-the]], III, 92. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Memorandum for the Director of Logistics from William E. Eisemann, Apr. 19, 1960, "Funding of JMARC-3" (cited by [[w.pfeiffer-official-history-of-the]], III, 92 n.71). See [[cal.1960-03-17.cuba]].'
+  - id: cal.1960-04-19.china-liu
+    when: Apr. 19
+    date: '1960-04-19'
+    place: zhengzhou
+    thread: china-liu
+    also: [china-industry-light]
+    c: Zhengzhou. Liu Shaoqi inspects the Zhengzhou No. 4 cotton mill 郑州第四棉纺厂 and the No. 2 grinding-wheel plant 第二砂轮厂.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 483 (Apr. 19, 1960). The chronology marks it as a second item of the day (△). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 483 (1996; copyright page of vol. 2 seen: no 内部 mark). See [[cal.1960-04-18.china-liu]]. Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1960-04-20.china-leadership
     when: Apr. 20
     date: '1960-04-20'
@@ -10020,6 +10146,34 @@ entries:
     c: 'Krebs, Special Assistant to the Secretary of State, to the Executive Secretariat: because of the "continuing acerbity" of Castro''s and other Cuban leaders'' public statements and the critical state of relations, Herter wants all Department public statements on Cuba cleared, until further notice, by himself or one of the Under Secretaries.'
     n: '[FRUS 1958–60, VI, doc. 506](https://history.state.gov/historicaldocuments/frus1958-60v06/d506) (editorial note) (memorandum, Apr. 20; 737.00/4–2060). Made public: FRUS 1958–60, VI (1991). Names: Krebs, Herter, Castro.'
     tags: [name:krebs-max-v, name:herter-christian-a, name:castro-fidel]
+  - id: cal.1960-04-20.china-famine
+    when: Apr. 20
+    date: '1960-04-20'
+    thread: china-famine
+    c: '*Neibu cankao*: in Baicheng 拜城 county, Xinjiang 新疆, nine communes with over 89,000 people; from January to early April over 4,700 have died, 70 percent of them from malnutrition, edema and jaundice.'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 553 and 553 n.85 (Neibu cankao of Apr. 20, 1960, p. 17). To check: *Neibu cankao*, Apr. 20, 1960, p. 17 (cited by Lin Yunhui, 553 n.85).'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1960-04-20.china-liu
+    when: Apr. 20
+    date: '1960-04-20'
+    place: zhengzhou
+    thread: china-liu
+    c: 'Zhengzhou. Liu Shaoqi, talking with members of the secretariat of the Henan committee 中共河南省委书记处: the "conditions theory" 条件论 is not to be opposed wholesale but concretely. Two things are to be opposed: denying certain objective conditions, and denying subjective initiative and subjective conditions. Opposing the theory too far can bring subjectivism, a disregard of conditions and of the stages of revolution. Things change under given conditions; the unity of contradictions is conditional, and without conditions contradictions cannot unite, change or develop.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 483 (Apr. 20, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 483 (1996; copyright page of vol. 2 seen: no 内部 mark). See [[cal.1960-04-18.china-liu]]. Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
+  - id: cal.1960-04-20.china-liu-2
+    when: Apr. 20
+    date: '1960-04-20'
+    place:
+      - zhengzhou
+      - yanshi
+    thread: china-liu
+    also: [china-agriculture]
+    follows:
+      - cal.1960-04-20.china-liu
+    c: Liu Shaoqi leaves Zhengzhou. Passing the Dongsizhuang 东寺庄 production brigade, Yanshi 偃师, he looks at the growth of the wheat and the underground water-diversion works.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 483 (Apr. 20, 1960). The chronology marks it as a second item of the day (△). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 483 (1996; copyright page of vol. 2 seen: no 内部 mark). The order: after [[cal.1960-04-20.china-liu]], the printed order alone ([[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 483, its order on the page). Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1960-04-21.voting-rights
     when: Apr. 21
     date: '1960-04-21'
@@ -10711,6 +10865,15 @@ entries:
     c: Herter reports to the Senate Foreign Relations Committee, in executive session, on Western preparations for the summit. He reviews the work of the three working groups (Germany and Berlin, disarmament, East–West relations), speculates on the Soviet position and tactics and states the Western position on Berlin.
     n: '[FRUS 1958–60, IX, doc. 130](https://history.state.gov/historicaldocuments/frus1958-60v09/d130) (editorial note) (*Executive Sessions of the Senate Foreign Relations Committee*, vol. XII (Washington, 1982), pp. 225–43). Made public: *Executive Sessions of the Senate Foreign Relations Committee*, vol. XII (1982). Names: Herter.'
     tags: [name:herter-christian-a]
+  - id: cal.1960-04-21.china-liu
+    when: Apr. 21
+    date: '1960-04-21'
+    place: luoyang
+    thread: china-liu
+    also: [china-industry-machines]
+    c: 'Luoyang 洛阳. Liu Shaoqi arrives and inspects the First Tractor plant 第一拖拉机制造厂, the Luoyang ball-bearing plant 洛阳滚珠轴承厂 and the Luoyang mining-machinery plant 洛阳矿山机器制造厂. Hearing the three plants'' heads: in the technical revolution and technical innovation, do not slight the technicians and old workers, who have the most skill; encourage "rival plays" 对台戏, a hundred schools contending and then joining; do not put the "Right-conservative" 右倾保守 cap on those who disagree.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 483–484 (Apr. 21, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 483–484 (1996; copyright page of vol. 2 seen: no 内部 mark). See [[cal.1960-04-18.china-liu]]. Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1960-04-22.europe-and-the-alliance
     when: Apr. 22–26
     date: '1960-04-22'
@@ -10805,7 +10968,7 @@ entries:
       - cal.1960-04-22.china-leadership-13
       - cal.1960-04-22.china-leadership-9
     c: 'Peking.{1} The Central Committees meeting for Lenins ninetieth anniversary hears Lu Dingyis report, "Unite under Lenins Revolutionary Banner": Leninisms essence its revolutionary spirit;{2} revisionism, fearing war, comes to fear revolution, and opposes it in others. No Soviet text quoted.{3} Peng Zhen presides; Zhu De, Lin Biao, Deng Xiaoping, Song Qingling, Lin Boqu and Dong Biwu attend, with 10,000 cadres and others.{4} The meeting opens at 3; Lu''s report ends at 4:15, warmly received; a concert follows, 5 to 6. Yang Shangkun and Li Bozhao are there from 2.{5} Luo Ronghuan, Li Fuchun and He Long are there too.{6}'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 262–264 (the plate, 264: the report dated Apr. 22); [[w.yang-shangkun-riji]], I, 501 (Apr. 22, 1960; the Great Hall; Yang and Li Bozhao there from 2 p.m.; the meeting from 3, Lu''s report ending at 4:15, warmly received; a concert, 5 to 6); [[w.deng-xiaoping-nianpu-1904]], III, 1543 (Apr. 22, 1960; afternoon; Deng at the Center''s meeting for Lenin''s ninetieth anniversary); [[w.yang-jisheng-mubei]], II, 1150 (Lu Dingyi''s report at the meeting for Lenin''s anniversary, one of the three articles of April 1960); [[w.peng-zhen-nianpu-1902]], IV, 20 (Apr. 22, 1960, afternoon, the Great Hall of the People; Peng Zhen presides; Zhu De, Lin Biao, Deng Xiaoping, Song Qingling, Lin Boqu, Dong Biwu and 10,000 cadres and others there; Lu Dingyi''s report); [[w.zhu-de-nianpu-xinbian]], III, 1772–1773 (Apr. 22, 1960; Zhu De 朱德, with Lin Biao 林彪, Deng Xiaoping 邓小平, Soong Ching Ling 宋庆龄, Lin Boqu 林伯渠, Dong Biwu 董必武, Peng Zhen 彭真, Luo Ronghuan 罗荣桓, Li Fuchun 李富春, He Long 贺龙 and others, at the Central Committee''s meeting for Lenin''s ninetieth birthday); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 335–354 (Lu Dingyi''s 陆定一 report in full, printed from his *Wenji* 陆定一文集); [[w.peng-zhen-nianpu-1902]], IV, 20; [[w.yang-shangkun-riji]], I, 501; [[w.zhu-de-nianpu-xinbian]], III, 1772–1773. The order: after [[cal.1960-04-22.china-leadership-11]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542, 1543). The order: after [[cal.1960-04-22.china-leadership-13]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542–1543, 1543). The order: after [[cal.1960-04-22.china-leadership-9]], the printed order alone ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 307, 335, its order on the page). See [[cal.1960-04-16.china-leadership]], [[cal.1960-04-20.china-leadership]]. Names: Lu Dingyi, Peng Zhen, Zhu De, Lin Biao, Deng Xiaoping, Song Qingling, Lin Boqu, Dong Biwu, Yang Shangkun, Li Bozhao, Luo Ronghuan, Li Fuchun, He Long. Check: the place of the meeting.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 262–264 (the plate, 264: the report dated Apr. 22); [[w.yang-shangkun-riji]], I, 501 (Apr. 22, 1960; the Great Hall; Yang and Li Bozhao there from 2 p.m.; the meeting from 3, Lu''s report ending at 4:15, warmly received; a concert, 5 to 6); [[w.deng-xiaoping-nianpu-1904]], III, 1543 (Apr. 22, 1960; afternoon; Deng at the Center''s meeting for Lenin''s ninetieth anniversary); [[w.yang-jisheng-mubei]], II, 1150 (Lu Dingyi''s report at the meeting for Lenin''s anniversary, one of the three articles of April 1960); [[w.peng-zhen-nianpu-1902]], IV, 20 (Apr. 22, 1960, afternoon, the Great Hall of the People; Peng Zhen presides; Zhu De, Lin Biao, Deng Xiaoping, Song Qingling, Lin Boqu, Dong Biwu and 10,000 cadres and others there; Lu Dingyi''s report); [[w.zhu-de-nianpu-xinbian]], III, 1772–1773 (Apr. 22, 1960; Zhu De 朱德, with Lin Biao 林彪, Deng Xiaoping 邓小平, Soong Ching Ling 宋庆龄, Lin Boqu 林伯渠, Dong Biwu 董必武, Peng Zhen 彭真, Luo Ronghuan 罗荣桓, Li Fuchun 李富春, He Long 贺龙 and others, at the Central Committee''s meeting for Lenin''s ninetieth birthday); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 335–354 (Lu Dingyi''s 陆定一 report in full, printed from his *Wenji* 陆定一文集); [[w.peng-zhen-nianpu-1902]], IV, 20; [[w.yang-shangkun-riji]], I, 501; [[w.zhu-de-nianpu-xinbian]], III, 1772–1773; [[w.lin-yunhui-wutuobang-yundong]], 574 (the meeting for Lenin''s ninetieth birthday, Apr. 22; Lu Dingyi''s speech). The order: after [[cal.1960-04-22.china-leadership-11]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542, 1543). The order: after [[cal.1960-04-22.china-leadership-13]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1542–1543, 1543). The order: after [[cal.1960-04-22.china-leadership-9]], the printed order alone ([[w.jianguo-yilai-zhongyao-wenxian]], XIII, 307, 335, its order on the page). See [[cal.1960-04-16.china-leadership]], [[cal.1960-04-20.china-leadership]]. Names: Lu Dingyi, Peng Zhen, Zhu De, Lin Biao, Deng Xiaoping, Song Qingling, Lin Boqu, Dong Biwu, Yang Shangkun, Li Bozhao, Luo Ronghuan, Li Fuchun, He Long. Check: the place of the meeting.'
     src:
       c: 0096f97d
       rows:
@@ -10816,6 +10979,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 20: 4'
         - 'w.yang-shangkun-riji I, 501: 1, 2, 5'
         - 'w.zhu-de-nianpu-xinbian III, 1772–1773: 6'
+        - 'w.lin-yunhui-wutuobang-yundong 574: ?'
     tags: [polity:prc, name:lu-dingyi, name:peng-zhen, name:zhu-de, name:lin-biao, name:deng-xiaoping, name:song-qingling, name:lin-boqu, name:dong-biwu, name:yang-shangkun, name:li-bozhao, name:luo-ronghuan, name:li-fuchun, name:he-long]
     time_zone: Asia/Shanghai
   - id: cal.1960-04-22.china-leadership-9
@@ -10824,7 +10988,7 @@ entries:
     thread: china-moscow-1960
     also: [soviet-union]
     c: '*Renmin ribao*''s editorial for Lenin''s ninetieth anniversary, "Forward along the Path of the Great Lenin": three tasks, socialist construction, world peace, unity with friends; the weight on peace and on American aggression, thirty-five American acts since Camp David listed. No Soviet text quoted.'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 262–264 (the plate, 264: the issue of Apr. 22); [[w.mao-zedong-zhuan]], V, ch. 66 (Apr. 22 and 23: the Renmin ribao editorial for Lenin''s anniversary, the second of three articles (Hongqi Apr. 20, *Renmin ribao* Apr. 22 and 23, Lu Dingyi''s speech the third), drafted under Deng Xiaoping, Hu Qiaomu in charge of this one; chiefly on the present situation and American imperialism). [[w.peng-zhen-nianpu-1902]], IV, 20 (Apr. 22, 1960; with *Hongqi*''s "Long Live Leninism," as Peng Zhen''s chronology has it under that day); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 307–334 (the editorial in full, printed from the *Renmin ribao*). See [[cal.1960-04-20.china-leadership]], [[cal.1960-04-22.china-leadership-4]].'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 262–264 (the plate, 264: the issue of Apr. 22); [[w.mao-zedong-zhuan]], V, ch. 66 (Apr. 22 and 23: the Renmin ribao editorial for Lenin''s anniversary, the second of three articles (Hongqi Apr. 20, *Renmin ribao* Apr. 22 and 23, Lu Dingyi''s speech the third), drafted under Deng Xiaoping, Hu Qiaomu in charge of this one; chiefly on the present situation and American imperialism). [[w.peng-zhen-nianpu-1902]], IV, 20 (Apr. 22, 1960; with *Hongqi*''s "Long Live Leninism," as Peng Zhen''s chronology has it under that day); [[w.jianguo-yilai-zhongyao-wenxian]], XIII, 307–334 (the editorial in full, printed from the *Renmin ribao*); [[w.lin-yunhui-wutuobang-yundong]], 574 (the editorial department''s article of Apr. 22; thirty-five American cases since Camp David). Check: the day the three Lenin articles come out as a booklet in English, Russian, German, Japanese and French; Lin Yunhui, 574 n.119, gives none. See [[cal.1960-04-20.china-leadership]], [[cal.1960-04-22.china-leadership-4]].'
     src:
       c: 7055cbe5
       rows:
@@ -10832,6 +10996,7 @@ entries:
         - 'w.mao-zedong-zhuan V, ch. 66: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 20: ?'
         - 'w.jianguo-yilai-zhongyao-wenxian XIII, 307–334: ?'
+        - 'w.lin-yunhui-wutuobang-yundong 574: ?'
     tags: [polity:prc]
   - id: cal.1960-04-22.china-leadership-5
     when: Apr. 22
@@ -11411,6 +11576,33 @@ entries:
       - 1960-04-23T03:00Z
     time_band: evening
     time_zone: America/New_York
+  - id: cal.1960-04-22.china-moscow-1960
+    when: Apr. 22
+    date: '1960-04-22'
+    place: moscow
+    thread: china-moscow-1960
+    c: 'Moscow 莫斯科. Kuusinen at the meeting for Lenin''s ninetieth birthday: to repeat the old truth that imperialism is aggressive is not enough; dogmatism is backward; the new weapons press toward peace; sober statesmen see a war of mass destruction as irrational.'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 575 and 575 n.121 (the speech of Apr. 22). To check: Kuusinen, speech of Apr. 22, 1960 (cited by Lin Yunhui, 575 n.121). Names: Kuusinen.'
+    tags: [name:kuusinen-otto-v, polity:prc, vis:only:prc]
+  - id: cal.1960-04-22.china-liu
+    when: Apr. 22
+    date: '1960-04-22'
+    place: luoyang
+    thread: china-liu
+    also: [china-industry-light]
+    c: Luoyang. Liu Shaoqi inspects the Luoyang gunny-bag factory 洛阳麻袋厂, and the Jingshi Street 敬事街 primary school and its school-run factory.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (Apr. 22, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (1996; copyright page of vol. 2 seen: no 内部 mark). See [[cal.1960-04-18.china-liu]]. Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
+  - id: cal.1960-04-22.china-liu-2
+    when: Apr. 22
+    date: '1960-04-22'
+    place: luoyang
+    thread: china-liu
+    follows:
+      - cal.1960-04-22.china-liu
+    c: Luoyang. Liu Shaoqi tours the Longmen grottoes 龙门石窟, Guanlin 关林, Wangcheng Park 王城公园 and the Han tombs.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (Apr. 22, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (1996; copyright page of vol. 2 seen: no 内部 mark). The order: after [[cal.1960-04-22.china-liu]], the printed order alone ([[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484, its order on the page). Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1960-04-23.china-leadership
     when: Apr. 23
     date: '1960-04-23'
@@ -11860,6 +12052,15 @@ entries:
     c: 'Bud Arvey, son of the Chicago Democratic leader Jake Arvey, approaches Bonsal at Havana about a "negotiation" he has been conducting toward a meeting of Eisenhower and Castro, the possibility conveyed to him, he says, by his father and Senator Dirksen. Bonsal: such an interview could be considered only on a formal written suggestion from Castro to the Embassy.'
     n: '[FRUS 1958–60, VI, doc. 509](https://history.state.gov/historicaldocuments/frus1958-60v06/d509) (Bonsal''s letter to Rubottom, Apr. 25, copy attached to Stevenson''s note: Arvey approached him "two days earlier"). See [[cal.1960-04-23.cuba-3]]. Made public: FRUS 1958–60, VI (1991). Names: Bonsal, Eisenhower, Castro, Dirksen. Check: the day, Apr. 23 by Bonsal''s "two days earlier" in a letter of Apr. 25.'
     tags: [name:bonsal-philip-w, name:eisenhower-dwight-d, name:castro-fidel, name:dirksen-everett]
+  - id: cal.1960-04-23.china-liu
+    when: Apr. 23
+    date: '1960-04-23'
+    place: sanmenxia
+    thread: china-liu
+    also: [china-industry-power]
+    c: Liu Shaoqi leaves Luoyang for Sanmenxia 三门峡 and inspects the Sanmenxia hydroelectric project.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (Apr. 23, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (1996; copyright page of vol. 2 seen: no 内部 mark). See [[cal.1960-04-18.china-liu]]. Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1960-04-24.laos
     when: Apr. 24–26
     date: '1960-04-24'
@@ -12242,6 +12443,15 @@ entries:
     c: Local elections on Taiwan. Drumright counts them an unmixed success for the Kuomintang and fairly well conducted.
     n: '[FRUS 1958–60, XIX, doc. 354](https://history.state.gov/historicaldocuments/frus1958-60v19/d354) (Drumright, Oct. 7). Names: Drumright. Check: the elections and the returns.'
     tags: [name:drumright-everett-f]
+  - id: cal.1960-04-24.china-liu
+    when: Apr. 24
+    date: '1960-04-24'
+    place: xian
+    thread: china-liu
+    also: [china-economy]
+    c: Xi'an 西安. Liu Shaoqi arrives and talks with Fang Zhongru 方仲如, secretary of the Shaanxi committee 中共陕西省委, and others. Technical progress is the development of productive forces, which must bring changes in some links of the relations of production and the superstructure; labor organization, production organization and the wage system must change, or they hinder production and technical reform; the relations of production and the superstructure are to be adjusted without end. Leaders invent little; their work is to clear the road, organize and encourage the masses and lead them forward on the right road.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (Apr. 24, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (1996; copyright page of vol. 2 seen: no 内部 mark). See [[cal.1960-04-18.china-liu]]. Names: Liu Shaoqi, Fang Zhongru.'
+    tags: [polity:prc, name:liu-shaoqi, name:fang-zhongru, vis:only:prc]
   - id: cal.1960-04-25.elections-1960-nixon
     when: Apr. 25
     date: '1960-04-25'
@@ -13009,6 +13219,42 @@ entries:
     c: 'John Eisenhower''s synopsis of intelligence for the President: the cool reception of Rhee''s announcement of Apr. 24, that he will withdraw from partisan politics and hand the government to a coalition cabinet, suggests it will not alone rally support. There is considerable evidence that the planned constitutional amendment would leave him in control, by his power to appoint and dismiss cabinet members.'
     n: '[FRUS 1958–60, XVIII, doc. 305](https://history.state.gov/historicaldocuments/frus1958-60v18/d305) (editorial note) (Eisenhower Library, Whitman File, DDE Diaries). Made public: FRUS 1958–60, XVIII (1994). See [[cal.1960-04-24.japan-and-korea-rhee]]. Names: John Eisenhower, Rhee, Eisenhower.'
     tags: [name:eisenhower-john-s-d, name:rhee-syngman, name:eisenhower-dwight-d]
+  - id: cal.1960-04-25.china-famine-3
+    when: Apr. 25
+    date: '1960-04-25'
+    thread: china-famine
+    c: 'The Heilongjiang 黑龍江 committee''s telephone conference of the grain, transport and trade departments: grain shipping to go from 32 million jin a day to 50 million, aiming at 60 million; shipments outside the province first; urban grain sales cut hard.'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 555 and 555 n.92 (the Xinhua report of Apr. 27 on the conference of Apr. 25). To check: *Neibu cankao*, Apr. 30, 1960 (cited by Lin Yunhui, 555 n.92).'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1960-04-25.cuba-bay-of-pigs
+    when: Apr. 25
+    date: '1960-04-25'
+    thread: cuba-bay-of-pigs
+    c: Chapman of the DDP's Maritime Branch meets Capt. Thomas, USN, and Col. Anderson, USMC, of the Defense–CIA committee on covert limited-warfare stockpiling, on getting two Landing Ship–Tanks and four air-sea rescue craft from the Navy, training Cuban crews for them, and transferring the vessels covertly from the Navy to the CIA.
+    n: '[[w.pfeiffer-official-history-of-the]], III, 94. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Chapman, "The Cuban Invasion: Maritime Aspects, 1961" (CSHP 86, Nov. 1966), 8 (cited by [[w.pfeiffer-official-history-of-the]], III, 94 n.73). See [[cal.1960-03-17.cuba]].'
+    gloss:
+      title: Commentary
+      text:
+        - 'Pfeiffer (1979): talk of LSTs "rather strange" at this date and "highly out of place," no movement of a large body of Cuban troops having been discussed ([[w.pfeiffer-official-history-of-the]], III, 94 n.*).'
+  - id: cal.1960-04-25.china-liu
+    when: Apr. 25
+    date: '1960-04-25'
+    place: xian
+    thread: china-liu
+    also: [china-industry-machines]
+    c: Xi'an. Liu Shaoqi inspects the Northwest Optical Instruments plant 西北光学仪器厂.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (Apr. 25, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (1996; copyright page of vol. 2 seen: no 内部 mark). See [[cal.1960-04-18.china-liu]]. Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
+  - id: cal.1960-04-25.china-liu-2
+    when: Apr. 25
+    date: '1960-04-25'
+    place: xian
+    thread: china-liu
+    follows:
+      - cal.1960-04-25.china-liu
+    c: Xi'an. Liu Shaoqi visits the Banpo village site 半坡村遗址.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (Apr. 25, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (1996; copyright page of vol. 2 seen: no 内部 mark). The order: after [[cal.1960-04-25.china-liu]], the printed order alone ([[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484, its order on the page). Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1960-04-26.japan-and-korea
     when: Apr. 26–28
     date: '1960-04-26'
@@ -13627,6 +13873,29 @@ entries:
       - cal.1960-04-26.united-nations
     c: 'The Law of the Sea Conference''s 13th plenary session rejects a motion to reconsider the U.S.–Canadian proposal, as amended, which it had failed to adopt: 50 for, 29 against, 8 abstaining.'
     n: '[FRUS 1958–60, II, doc. 428](https://history.state.gov/historicaldocuments/frus1958-60v02/d428) (editorial note; U.N. doc. A/CONF.19/8, 27–32 for the summary of statements and the breakdown of the voting).'
+  - id: cal.1960-04-26.china-famine
+    when: Apr. 26
+    date: '1960-04-26'
+    thread: china-famine
+    c: 'Xinhua: Inner Mongolia 內蒙古 is to ship its grain of the 1959–60 grain year in a push of fifty days, mostly done by early May: 1.1 billion jin in all, 660 million, 60 percent, shipped by the end of March, the 400 million and more left by May 10.'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 555 and 555 n.91 (the Xinhua report of Apr. 26). To check: *Neibu cankao*, Apr. 27, 1960 (cited by Lin Yunhui, 555 n.91).'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1960-04-26.cuba-bay-of-pigs
+    when: Apr. 26
+    date: '1960-04-26'
+    thread: cuba-bay-of-pigs
+    c: 'King to Dulles, "Project JMARC, Amendment No. 1": the first $900,000 is already spent; another $1.0 million is needed at once to carry the activity to June 30, and contingencies of a further $1.4 million are noted, for which nothing is yet asked.'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 89–90. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Memorandum for the DCI from J. C. King, Apr. 26, 1960, "Project JMARC, Amendment No. 1" (cited by [[w.pfeiffer-official-history-of-the]], III, 90 n.67). See [[cal.1960-03-17.cuba]]. Names: King, Dulles.'
+    tags: [name:king-j-c, name:dulles-allen-w]
+  - id: cal.1960-04-26.china-liu
+    when: Apr. 26
+    date: '1960-04-26'
+    place: xian
+    thread: china-liu
+    also: [china-industry-machines, china-industry-defense]
+    c: Xi'an. Liu Shaoqi inspects the Xi'an machine-building plant 西安机械制造厂, the Qing'an machine-building plant 庆安机器制造厂, the Qinling electrical plant 秦岭电器厂, the Longxi foundry 陇西铸造厂 and the Fifth Ministry of Machine Building's 第五机械工业部 third research institute.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (Apr. 26, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (1996; copyright page of vol. 2 seen: no 内部 mark). See [[cal.1960-04-18.china-liu]]. Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1960-04-27.elections-1960
     when: Apr. 27
     date: '1960-04-27'
@@ -14088,6 +14357,47 @@ entries:
     c: The Department announces the elevation of the consulate at Lomé to an embassy, with Consul Jesse MacKnight chargé d'affaires.
     n: '[FRUS 1958–60, XIV, doc. 58](https://history.state.gov/historicaldocuments/frus1958-60v14/d58) (editorial note; Department of State Bulletin, May 16, 1960, p. 806; 2 Whiteman 227–228). Names: MacKnight.'
     tags: [name:macknight-jesse-m]
+  - id: cal.1960-04-27.china-economy-2
+    when: Apr. 27
+    date: '1960-04-27'
+    thread: china-economy
+    c: '*Neibu cankao*: steel output in early and mid-April is not good. From Apr. 1 to 20 steel averaged 48,200 tons a day, 3,400 under March; iron 77,700, 3,600 under.'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 547–48 and 548 n.73 (the report of Apr. 27, 1960). To check: *Neibu cankao*, Apr. 27, 1960 (cited by Lin Yunhui, 548 n.73).'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1960-04-27.cuba-bay-of-pigs
+    when: By Apr. 27
+    date: '1960-04-27'
+    thread: cuba-bay-of-pigs
+    c: 'Berry tells the CIA that State has approved the overflight mission but insists on extremely tight security: Col. Benson of the Air Force is to tell Berry before each sortie so that the Department can answer any emergency. The first flight is tentatively set for the weekend of Apr. 30–May 1.'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 93. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Stanulis, memorandum of conversation, Apr. 27, 1960, "Aerial Coverage of Cuba and the Off-Shore Islands" (cited by [[w.pfeiffer-official-history-of-the]], III, 93 n.72). See [[cal.1960-04-30.cuba-bay-of-pigs]]. Names: Berry. Check: the day of the call; the record is dated Apr. 27.'
+    tags: [name:berry-lampton]
+  - id: cal.1960-04-27.china-liu
+    when: Apr. 27
+    date: '1960-04-27'
+    place: xian
+    thread: china-liu
+    also: [china-industry-light, china-industry-machines]
+    c: Xi'an. Liu Shaoqi inspects the Xi'an enamel plant 西安搪瓷厂 and the Huanghe machinery plant 黄河机械厂.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (Apr. 27, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (1996; copyright page of vol. 2 seen: no 内部 mark). See [[cal.1960-04-18.china-liu]]. Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
+  - id: cal.1960-04-27.china-liu-2
+    when: Apr. 27
+    date: '1960-04-27'
+    place: xian
+    thread: china-liu
+    also: [china-economy]
+    follows:
+      - cal.1960-04-27.china-liu
+    c: 'Xi''an. Liu Shaoqi, talking with members of the Standing Committee of the Shaanxi committee 中共陕西省委常委 on the labor shortage: the way out is technical innovation and the technical revolution; the leap forward rests on it, as do ending the gap between mental and manual labor and making the workers and peasants educated.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (Apr. 27, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (1996; copyright page of vol. 2 seen: no 内部 mark). The order: after [[cal.1960-04-27.china-liu]], the printed order alone ([[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484, its order on the page). Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
+  - id: cal.1960-04-27.cuba-bay-of-pigs-2
+    when: Apr. 27
+    date: '1960-04-27'
+    thread: cuba-bay-of-pigs
+    c: 'The Agency briefs Rear Adm. S. B. Frankel, the Office of Naval Intelligence''s chief representative, on the Swan Island cover story: the Navy is already so heavily involved in the project that withdrawing would do it more harm than good.'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 215, 215 n.* (the briefing; its thrust). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Stanulis, memorandum of conversation, Apr. 28, 1960, "Cover for JMARC," with the other papers on the Navy and the Swan Island facility (cited by [[w.pfeiffer-official-history-of-the]], III, 215 n.14). See [[cal.1960-04.cuba-bay-of-pigs-4]].'
+    tags: [ok:fields-place]
   - id: cal.1960-04-28.georgia-ga
     when: Apr. 28
     date: '1960-04-28'
@@ -15156,6 +15466,22 @@ entries:
     c: Steeves, Deputy Assistant Secretary of State, and Yeh, the Nationalist Ambassador, talk of the Korean uprising; the Department's telegram 613 to Taipei summarizes it the next day.
     n: '[FRUS 1958–60, XIX, doc. 354](https://history.state.gov/historicaldocuments/frus1958-60v19/d354) n.3 (telegram 613 to Taipei, Apr. 29, Central Files 795B.00/4–2960, not read). Made public: FRUS 1958–60, XIX (1996). Names: Steeves, Yeh. Check: Steeves''s title; what was said.'
     tags: [name:steeves-john-m, name:yeh-george-kung-chao]
+  - id: cal.1960-04-28.cuba-bay-of-pigs
+    when: Apr. 28
+    date: '1960-04-28'
+    thread: cuba-bay-of-pigs
+    c: The Special Group takes up a proposal to make Under Secretary Dillon the chief of staff for coordinating the Cuban programs.
+    n: '[[w.pfeiffer-official-history-of-the]], III, 97. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Minutes of the Special Group meeting of Apr. 28, 1960, from T. A. Parrott [Apr. 29?] (cited by [[w.pfeiffer-official-history-of-the]], III, 97 n.79). See [[cal.1960-04-28.cuba-2]]. Names: Dillon.'
+    tags: [name:dillon-c-douglas]
+  - id: cal.1960-04-28.china-liu
+    when: Apr. 28
+    date: '1960-04-28'
+    place: baoji
+    thread: china-liu
+    also: [china-industry-machines]
+    c: Liu Shaoqi leaves Xi'an for Baoji 宝鸡 and inspects the Dongfeng instrument plant 东风仪表厂 and the Baocheng instrument plant 宝成仪表厂.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (Apr. 28, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (1996; copyright page of vol. 2 seen: no 内部 mark). See [[cal.1960-04-18.china-liu]]. Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
   - id: cal.1960-04-29.china-leadership
     when: Apr. 29
     date: '1960-04-29'
@@ -15303,7 +15629,7 @@ entries:
     place: washington
     thread: cuba
     c: 'Gray to Dillon, Acting Secretary for some weeks, on Cuba, at Eisenhower''s wish. Merchant has set up two groups, under Hill and Mallory; there is the Special Group, where Hare sits for Merchant; and a special activity under Robert Anderson, with which Dulles has a liaison; Defense has many interests. Gray has talked with Hare and Dulles, and asks that Dillon, Hare, Dulles and he meet Monday, May 2: the President wants Gray to follow the whole matter as his personal representative, with no authority beyond a staff''s.'
-    n: '[FRUS 1958–60, VI, doc. 512](https://history.state.gov/historicaldocuments/frus1958-60v06/d512) (letter, Confidential, Personal; Eisenhower Library, Project Clean Up Records; copies to Hare, Dulles and Goodpaster). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-04-28.cuba-2]]. Names: Gray, Dillon, Eisenhower, Merchant, Hill, Mallory, Hare, Anderson, Dulles. Check: that "Mr. Hill" is John C. Hill, Jr., and "Bob Anderson" Robert B. Anderson.'
+    n: '[FRUS 1958–60, VI, doc. 512](https://history.state.gov/historicaldocuments/frus1958-60v06/d512) (letter, Confidential, Personal; Eisenhower Library, Project Clean Up Records; copies to Hare, Dulles and Goodpaster). [[w.pfeiffer-official-history-of-the]], III, 96–97, and 96 nn.77–78 (Gray''s letter to Dillon). Made public: FRUS 1958–60, VI (1991). See [[cal.1960-04-28.cuba-2]]. Names: Gray, Dillon, Eisenhower, Merchant, Hill, Mallory, Hare, Anderson, Dulles. Check: that "Mr. Hill" is John C. Hill, Jr., and "Bob Anderson" Robert B. Anderson.'
     tags: [name:gray-gordon, name:dillon-c-douglas, name:eisenhower-dwight-d, name:merchant-livingston-t, name:hill-john-c-jr, name:mallory-lester-d, name:hare-raymond-a, name:anderson-robert-b, name:dulles-allen-w]
   - id: cal.1960-04-29.transition-and-staff-nsc
     when: Apr. 29
@@ -15456,7 +15782,7 @@ entries:
     place: tianjin
     thread: china-mao
     c: 'Tianjin, on the train.{1} Mao with Tan Zhenlin, Liao Luyan, Liu Zihou and Wan Xiaotang after the rural work conference. Tan: the deaths in Fuyang, Anhui, isolated, rations above the reports. Mao: the real state unknown, to the center and to the provinces;{2} grain hidden "because poor."{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 30, 1960. [[w.yang-shangkun-riji]], I, 504 (Apr. 30, 1960; 1 to 3:30 p.m.; Mao with Tan Zhenlin, Liao Luyan, Liu Zihou, Wan Xiaotang); [[w.mao-zedong-zhuan]], V, ch. 66 n.12 (Apr. 30 on the train at Tianjin: Mao with Tan Zhenlin, Liao Luyan, Liu Zihou and Wan Xiaotang; Tan: Fuyang''s deaths isolated, the grain eaten more than reported; Mao: the real state not clear to the Center nor the provinces; the book also names Yang Shangkun). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 66). Check: Made public: the diary printed its record of the day in 2001 ([[w.shangkun-yang-shangkun-riji-2]]; reprinted [[w.yang-shangkun-riji]], I, 504), before the year the note gives. To check: Record of Mao Zedong''s 毛泽东 talk with Tan Zhenlin 谭震林, Yang Shangkun 杨尚昆, Liao Luyan 廖鲁言, Liu Zihou 刘子厚 and Wan Xiaotang 万晓塘, Apr. 30, 1960 (谈话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 66 n.12). Names: Mao Zedong, Tan Zhenlin, Liao Luyan, Liu Zihou, Wan Xiaotang, Yang Shangkun.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, Apr. 30, 1960. [[w.yang-shangkun-riji]], I, 504 (Apr. 30, 1960; 1 to 3:30 p.m.; Mao with Tan Zhenlin, Liao Luyan, Liu Zihou, Wan Xiaotang); [[w.mao-zedong-zhuan]], V, ch. 66 n.12 (Apr. 30 on the train at Tianjin: Mao with Tan Zhenlin, Liao Luyan, Liu Zihou and Wan Xiaotang; Tan: Fuyang''s deaths isolated, the grain eaten more than reported; Mao: the real state not clear to the Center nor the provinces; the book also names Yang Shangkun). [[w.lin-yunhui-wutuobang-yundong]], 551–52 n.78 (Mao on the train at Tianjin with Tan Zhenlin, Liao Luyan, Liu Zihou and Wan Xiaotang: grain). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 66). Check: Made public: the diary printed its record of the day in 2001 ([[w.shangkun-yang-shangkun-riji-2]]; reprinted [[w.yang-shangkun-riji]], I, 504), before the year the note gives. To check: Record of Mao Zedong''s 毛泽东 talk with Tan Zhenlin 谭震林, Yang Shangkun 杨尚昆, Liao Luyan 廖鲁言, Liu Zihou 刘子厚 and Wan Xiaotang 万晓塘, Apr. 30, 1960 (谈话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 66 n.12). Names: Mao Zedong, Tan Zhenlin, Liao Luyan, Liu Zihou, Wan Xiaotang, Yang Shangkun.'
     src:
       c: 4989b0a8
       rows:
@@ -15464,6 +15790,7 @@ entries:
         - 'w.yang-shangkun-riji I, 504: 1'
         - 'w.mao-zedong-zhuan V, ch. 66 n.12: 2'
         - 'via w.mao-zedong-zhuan V, ch.66 n.12: 2'
+        - 'w.lin-yunhui-wutuobang-yundong 551–52 n.78: ?'
     tags: [polity:prc, name:mao-zedong, name:tan-zhenlin, vis:only:prc, name:liao-luyan, name:liu-zihou, name:wan-xiaotang, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1960-04.china-leadership
@@ -15496,7 +15823,7 @@ entries:
     thread: china-mao-foreign
     also: [soviet-union, china-foreign]
     c: 'Mao on the points of Kuusinen''s speech of Apr. 22 at Moscow for Lenin''s anniversary (dogmatism behind the times; new weapons make war impossible; sober statesmen in the imperialist camp): "this must be criticized"; an article, "A Discussion with Comrade Kuusinen," for a few at the center first, then perhaps in print or for senior cadres only. To Yang Shangkun, Deng Xiaoping and Chen Boda.{1}'
-    n: '[[w.zedong-mao-zedong-nianpu]], IV, late Apr. 1960. [[w.jianguo-yilai-mao-zedong]], XV, 198–199 (Mao''s comment on the digest of Apr. 26: "this text must be criticized", with his views on page 2; Yang Shangkun to arrange it with Deng Xiaoping and Chen Boda; an article, "A discussion with Comrade Kuusinen", is to be written, well founded and convincing, to criticize the errors in Kuusinen''s article, shown first to a few comrades of the Center and revised, then considered for open publication or for reading by senior Party cadres only; the digest''s points: dogmatism a backward stand, new weapons pressing toward peace, sober statesmen in the imperialist camp). Made public: 2013. To check: Otto Kuusinen, report of Apr. 22, 1960 at Moscow at the meeting for the ninetieth anniversary of Lenin''s birth (cited by [[w.jianguo-yilai-mao-zedong]], XV, 198 n.1a); Zhonglian bu, Gezhong gongchandang dongxiang, no. 43, 1960 (Apr. 26), "Kuusinen''s arguments on peace and on opposing dogmatism in his report for Lenin''s anniversary" (cited by [[w.jianguo-yilai-mao-zedong]], XV, 198 n.1b). Names: Mao Zedong, Kuusinen, Yang Shangkun, Deng Xiaoping, Chen Boda.'
+    n: '[[w.zedong-mao-zedong-nianpu]], IV, late Apr. 1960. [[w.jianguo-yilai-mao-zedong]], XV, 198–199 (Mao''s comment on the digest of Apr. 26: "this text must be criticized", with his views on page 2; Yang Shangkun to arrange it with Deng Xiaoping and Chen Boda; an article, "A discussion with Comrade Kuusinen", is to be written, well founded and convincing, to criticize the errors in Kuusinen''s article, shown first to a few comrades of the Center and revised, then considered for open publication or for reading by senior Party cadres only; the digest''s points: dogmatism a backward stand, new weapons pressing toward peace, sober statesmen in the imperialist camp); [[w.lin-yunhui-wutuobang-yundong]], 575 and 575 n.122 (Mao on the Liaison Department''s summary of Kuusinen''s speech: to be criticized; Yang Shangkun, with Deng Xiaoping and Chen Boda, to write "A discussion with Comrade Kuusinen"). Made public: 2013. To check: Otto Kuusinen, report of Apr. 22, 1960 at Moscow at the meeting for the ninetieth anniversary of Lenin''s birth (cited by [[w.jianguo-yilai-mao-zedong]], XV, 198 n.1a); Zhonglian bu, Gezhong gongchandang dongxiang, no. 43, 1960 (Apr. 26), "Kuusinen''s arguments on peace and on opposing dogmatism in his report for Lenin''s anniversary" (cited by [[w.jianguo-yilai-mao-zedong]], XV, 198 n.1b). Names: Mao Zedong, Kuusinen, Yang Shangkun, Deng Xiaoping, Chen Boda.'
     src:
       c: 009ccf3b
       rows:
@@ -15504,6 +15831,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XV, 198–199: 1'
         - 'via w.jianguo-yilai-mao-zedong XV, 198 n.1a: 1'
         - 'via w.jianguo-yilai-mao-zedong XV, 198 n.1b: 1'
+        - 'w.lin-yunhui-wutuobang-yundong 575 and 575 n.122: ?'
     tags: [polity:prc, name:mao-zedong, name:kuusinen-otto-v, name:deng-xiaoping, name:chen-boda, vis:only:prc, name:yang-shangkun]
   - id: cal.1960-04.china-leadership-5
     when: Apr., early
@@ -16355,3 +16683,106 @@ entries:
     also: [testing]
     c: The IAEA Board of Governors approves provisionally, and refers, after long consideration, to the Fourth General Conference, a proposed system of Agency-administered safeguards, acceptable to the United States.
     n: '[FRUS 1958–60, III, microfiche supp., doc. 608](https://history.state.gov/historicaldocuments/frus1958-60v03mSupp/d608) (enclosure, ¶11) Made public: FRUS 1958–60, III, microfiche supp. (1998). See [[cal.1960-09.foreign-aid]]. Check: the day.'
+  - id: cal.1960-04.cuba-bay-of-pigs
+    when: Apr.
+    date: 1960-04
+    thread: cuba-bay-of-pigs
+    c: 'Dennison''s command helps build facilities on Swan Island: by his account, his first knowledge that something might happen over Cuba.'
+    n: '[[w.operation-zapata]], 163 (Dennison''s testimony to the Taylor board''s Paramilitary Study Group, Sixth Meeting, Apr. 28, 1961, at the Pentagon). Made public: [[w.operation-zapata]] (1981). Check: the day. See [[cal.1960-03.cuba-bay-of-pigs]]. Names: Dennison.'
+    tags: [name:dennison-robert-l]
+  - id: cal.1960-04.china-mao
+    when: Apr.–May
+    date: 1960-04
+    thread: china-mao
+    c: 'Mao 毛澤東, on his tour south in April and May, tells provincial heads that the people at the Center and the province cannot all go to see the communes: they pick points and look from afar and rely on reports from below, and part of that material is unreliable. The higher organs, the Center, the province and even the prefecture, know little.'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 555 and 555 n.93 (Mao''s remark, "in April and May" on the tour south). Made public: 2003 ([[w.xianzhi-mao-zedong-zhuan-1949]]). To check: [[w.xianzhi-mao-zedong-zhuan-1949]], II, 1073 (the first edition, 2003; cited by Lin Yunhui, 555 n.93). Names: Mao Zedong. Check: the day, the place and the hearers; the book gives the months only.'
+    tags: [polity:prc, name:mao-zedong, vis:only:prc]
+  - id: cal.1960-04.china-moscow-1960
+    when: Apr., after the 22nd
+    date: 1960-04
+    at: after 1960-04-22
+    thread: china-moscow-1960
+    also: [soviet-union]
+    c: '*Neibu cankao* 《內部參考》 reports on the stir the three Lenin articles make: in the West a great storm; among Soviet cadres and people a great shock, learning for the first time of grave differences between the two parties'' leaders, and many think the translation is wrong.'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 574 n.119 (*Neibu cankao*, 1960, nos. 3043, 3046, 3059 and 3062; the book gives no days). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]]). Printed for internal circulation: *Neibu cankao* (a Xinhua bulletin, 1960). To check: *Neibu cankao*, 1960, nos. 3043, 3046, 3059, 3062 (cited by Lin Yunhui, 574 n.119). See [[cal.1960-04-22.china-leadership-9]]. Check: the day of each report.'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1960-04.china-moscow-1960-2
+    when: Apr., after the 22nd
+    date: 1960-04
+    at: after 1960-04-22
+    thread: china-moscow-1960
+    also: [china-propaganda]
+    c: The three Lenin-anniversary pieces, the *Hongqi* 《紅旗》 article of Apr. 16, Lu Dingyi's 陸定一 speech and the *Renmin ribao* 《人民日報》 editorial department's article of Apr. 22, are printed as one booklet, *Long Live Leninism* 《列寧主義萬歲》, and translated into English, Russian, German, Japanese and French for wide distribution.
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 574 and 574 n.119 ("afterward"; the book gives no day). See [[cal.1960-04-22.china-leadership-4]]. Names: Lu Dingyi. Check: the day.'
+    tags: [polity:prc, name:lu-dingyi]
+  - id: cal.1960-04-30.cuba-bay-of-pigs
+    when: By Apr. 30
+    date: '1960-04-30'
+    thread: cuba-bay-of-pigs
+    c: The Joint Chiefs approve, in principle, the CIA's request for overflight photographic coverage of the islands off Cuba. The matter is taken up with the Air Force and with Berry of State.
+    n: '[[w.pfeiffer-official-history-of-the]], III, 92–93. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). See [[cal.1960-03-17.cuba]]. Names: Berry. Check: the day; Pfeiffer says only "before the end of April 1960."'
+    tags: [name:berry-lampton]
+  - id: cal.1960-04.cuba-bay-of-pigs-2
+    when: Apr.
+    date: 1960-04
+    thread: cuba-bay-of-pigs
+    c: Maritime Branch representatives discuss beach gradients with the Marine Corps and the Navy's Hydrographic Office. Much work is needed on the information for planning landings of troops and vehicles from LSTs.
+    n: '[[w.pfeiffer-official-history-of-the]], III, 94–95. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Chapman, "The Cuban Invasion: Maritime Aspects, 1961," 8–9 (cited by [[w.pfeiffer-official-history-of-the]], III, 95 n.74). See [[cal.1960-03-17.cuba]]. Check: the day.'
+  - id: cal.1960-04-30.cuba-bay-of-pigs-2
+    when: Apr. 30
+    date: '1960-04-30'
+    thread: cuba-bay-of-pigs
+    c: 'Esterline to Stanulis, "Review of Coordination with Other Agencies": the Agency would not favor Dillon as chief of staff for Cuba. Barnes and Dulles plan to go to State on Monday afternoon, May 2, to head it off; Barnes thinks a short paper on the coordination and liaison already in hand would support their view.'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 97. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Memorandum for E. Stanulis from J. D. Esterline, Apr. 30, 1960, "Review of Coordination with Other Agencies" (cited by [[w.pfeiffer-official-history-of-the]], III, 97 n.79). See [[cal.1960-04-28.cuba-bay-of-pigs]]. Names: Esterline, Dillon, Barnes, Dulles.'
+    tags: [name:esterline-j-d, name:dillon-c-douglas, name:barnes-c-tracy, name:dulles-allen-w]
+  - id: cal.1960-04-30.china-liu
+    when: Apr. 30
+    date: '1960-04-30'
+    place: deyang
+    thread: china-liu
+    also: [china-industry-power, china-industry-machines]
+    c: Deyang 德阳, Sichuan. Liu Shaoqi arrives and inspects the water and electric power equipment plant 水利电力设备厂 and the building site of the No. 2 Heavy Machinery plant 第二重型机器厂.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (Apr. 30, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (1996; copyright page of vol. 2 seen: no 内部 mark). See [[cal.1960-04-18.china-liu]]. Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
+  - id: cal.1960-04-30.china-liu-2
+    when: Apr. 30
+    date: '1960-04-30'
+    place: deyang
+    thread: china-liu
+    also: [china-economy]
+    follows:
+      - cal.1960-04-30.china-liu
+    c: 'Deyang. Liu Shaoqi hears the leading members of the Deyang prefectural committee 中共德阳地委, the Deyang county committee 德阳县委 and the Deyang industrial district''s Party committee 德阳工业区党委: because of the difficulties the situation brings, the district is to prepare to slow construction and "dismount" 下马 for now, but must keep all its equipment safe; when the situation turns it will "mount" 上马 again.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (Apr. 30, 1960). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (1996; copyright page of vol. 2 seen: no 内部 mark). The order: after [[cal.1960-04-30.china-liu]], the printed order alone ([[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484, its order on the page). Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
+  - id: cal.1960-04-30.china-liu-3
+    when: Apr. 30
+    date: '1960-04-30'
+    place: chengdu
+    thread: china-liu
+    follows:
+      - cal.1960-04-30.china-liu-2
+    c: Liu Shaoqi reaches Chengdu 成都.
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (Apr. 30, 1960). The chronology marks it as a second item of the day (△). Made public: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484 (1996; copyright page of vol. 2 seen: no 内部 mark). The order: after [[cal.1960-04-30.china-liu-2]], the route (the Deyang hearing, then Chengdu: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 484). See [[cal.1960-04-18.china-liu]]. Names: Liu Shaoqi.'
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
+  - id: cal.1960-04.cuba-bay-of-pigs-3
+    when: Apr.
+    date: 1960-04
+    thread: cuba-bay-of-pigs
+    c: Esterline, Chief of WH/4, asks King, Chief of the WH Division, for leave to obligate JMATE funds to support station WRUL.
+    n: '[[w.pfeiffer-official-history-of-the]], III, 209–10 ("as early as April 1960"), 210 n.7b. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). See [[cal.1960-03-15.cuba-bay-of-pigs]]. Names: Esterline, King. Check: the day.'
+    tags: [name:esterline-j-d, ok:fields-place, name:king-j-c]
+  - id: cal.1960-04.cuba-bay-of-pigs-5
+    when: Apr.
+    date: 1960-04
+    thread: cuba-bay-of-pigs
+    c: 'King refuses Esterline''s request for JMATE funds for WRUL: private money will be available.'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 210, 210 n.7b. Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). See [[cal.1960-04.cuba-bay-of-pigs-3]]. Names: King, Esterline. Check: the month; Pfeiffer dates the request "as early as April 1960" and gives the refusal no date of its own.'
+    tags: [name:king-j-c, name:esterline-j-d, ok:fields-place]
+  - id: cal.1960-04.cuba-bay-of-pigs-4
+    when: Apr.
+    date: 1960-04
+    thread: cuba-bay-of-pigs
+    c: 'A cover story is devised for the operation of the two radio transmitters on Swan Island, one of 50,000 watts and one of 7,500: the Navy is to buy scientific signal time from the Gibraltar Steamship Company, an Agency proprietary that is nominally the operator of a commercial radio station then being established.'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 212–13, 215 n.14 (as printed; the mark stands on 215). Made public: [[w.pfeiffer-official-history-of-the]], III (released 1998, under the JFK Act). To check: Memorandum for the record, Apr. 22, 1960, "Proposed Implementation Plan for Cover Plan for JMARC/4"; Esterline to the DDP, Apr. 25, 1960, JMARC daily progress report; Stanulis, memorandum of conversation, Apr. 28, 1960, "Cover for JMARC"; Phillips to Stanulis, May 5, 1960, Annex A, operational plan for JMARC/4; Burwell, *Logistics Support for Operations in Cuba*, DDS/HS OL-7 (Apr. 1971) (all cited by [[w.pfeiffer-official-history-of-the]], III, 215 n.14). See [[cal.1960-05-17.cuba]]. Check: the day.'
+    tags: [ok:fields-place]

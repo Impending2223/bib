@@ -1809,3 +1809,33 @@ Default each calendar page to its range. Could we have a span filter, with two t
 **The same evening:** "Yes on all three. You might want to trim down the balance of the rules too, as you did for the handoff. I'm very wary of your suggestion that the rulings go in the handoff. Might it make sense to have a "minor-rulings" file for judgments that don't qualify for 1, but that should be passed on by me?"
 
 **The same evening** (on the daily *Renmin ribao* and *Cankao xiaoxi* links, after the permission check refused the crawl of the site's month pages): "Just skip it for now. I'd rather you not get on the site's shit list."
+
+**The same evening** (on item 30, the bibliography reading for the 1960 FRUS pass's entries): "No, no, put this all the bottom of the queue. I'm not sure how this got such a high position in the queue."
+
+**The same evening:** "Even the Finland reading is a bit goofy, to be honest. Can you amend your "never block on the Owner"/"take the default ruling" to ask before putting anything at the top of the queue?
+
+Your default should be to put new items you suggest somewhere at the bottom of the queue unless there's some dependency/performance advantage to putting them at the top, or they take priority by some other standing rule (e.g., layout/UI/UX changes,  scripted changes, my queued requests, lightweight fixes and patches)."
+
+**The same evening:** "Claude... do the reading jobs wait on the background ship?" (answered: no; item 16 started at once.) Then: "Could you start someone on Li Zhisui's Private Life of Chairman Mao? For the whole span?"
+
+**The same evening:** "Please continue the readers in batches through the night.
+
+Actually, I'm confused as to why the Secretariat numbers are a read job at all. Isn't this just a simple yes/no question? What are they reading?"
+
+**The same evening:** "Weren't we going to bring forward the CUHK histories? That sounded like a good idea to me."
+
+**The same night:** "Could you update the Sonnet reader briefs to caution against the most common Sonnet reader errors?" (R59 written into the reader's brief.)
+
+**Dec. 9, morning (the weekday pause):** on Li Zhisui's passed-over items (answered; the reader queued first for 5 p.m.): "No, keep it queued."
+
+**The same morning:** "Could we do a pass over the RMRB and CKXX citations to render their titles consistently, in the form "<pinyin transliteration> <CJK> (<English translation>)", with standardized punctuation (Chinese guillemets and double guillemets for the CJK and American “” quotation marks for the transliteration and translation?).
+
+One other item is a citation with a named "author," "Xinhua, “乌江最大的险滩打通” (“The biggest rapids of the Wu River are cleared”), Renmin ribao 人民日报, Jan. 8, 1960, at 1", at https://impending2223.github.io/bib/e.html#cal.1960-01-01.china-economy-9
+
+Now, for Chinese-language periodical items with a "true" named author, I would ask the author component of the citation be styled "<preferred transliteration, else pinyin> <CJK>, " but I take it that the "Xinhua, " here is merely redundant, and so should be dropped. Right?
+
+This is mostly a script job, right, aside from the translation? Or does transliteration demand some amount of reader compute too? (The questions are immediate, but the job is for the queue.)"
+
+**The same morning:** "What are the conventions on the guillemets, double guillemets, and the right-angled brackets? Are your defaults the standard? Standard or not, I would drop the marks from the periodical title component of the citation." Then: "Go with the Taiwan and Hong Kong standard, the periodical title component of the citations excepted."
+
+**The same morning:** "Immediate. I don't know if you have a place to put this, but Wikimedia Commons appears to have a (complete?) run of State Council Gazette PDFs for our period. See, e.g., https://commons.wikimedia.org/wiki/Category:State_Council_Gazette_in_1960 et seq. Do you have access to this? Could you update the document collections and its gloss?" Then: "You should also note that Hongqi and Peking Review are open and accessible to you online, as you found a few days ago."

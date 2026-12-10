@@ -1,0 +1,176 @@
+patch: 2026-12-09-cuhk-v5-1963g
+by: Claude (Sonnet), CUHK history vol. 5, run v5-1963g; Mao zhuan, V, ch. 71 (the Standing Committee meeting of the Italian congress; the polemic of Nov. 1962 to Mar. 1963); corrected in place by the Opus audit, Dec. 9, 2026 (notes/leftovers/cuhk-v5-1963g-audit.md)
+ops:
+- add:
+    entry:
+      id: cal.1962-10-17.south-asia-4
+      when: Oct. 17
+      date: '1962-10-17'
+      thread: south-asia
+      also: [china]
+      c: Indian forces shell the Chinese side heavily in the eastern and western sectors at once, by the Chinese account.
+      n: '[[w.mao-zedong-zhuan]], V, ch. 71 (Oct. 17: the Indian army shells the Chinese side heavily, 猛烈炮击, in the eastern and western sectors at once; no note, hour or place). Check: the act and the day: the book alone tells it, with no note; [[w.qian-xiangli-lishi-de-bianju]], 333, has the Indian army attack in both sectors on Oct. 20.'
+      tags:
+      - polity:prc
+      - polity:in
+      - ok:fields-time
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1962-11.south-asia-3
+      when: Nov., after the 4th
+      date: '1962-11'
+      at: after 1962-11-04
+      thread: south-asia
+      also: [china]
+      c: India proclaims a national state of emergency and carries out military mobilization.
+      n: '[[w.mao-zedong-zhuan]], V, ch. 71 (India ignores Zhou Enlai''s letter of Nov. 4 and proclaims a national "state of emergency," 紧急状态, and military mobilization; the book tells this before India''s attack of Nov. 14–16; no day or note). See [[cal.1962-11-04.south-asia]]. Check: the day: the book gives none, and places it only after Zhou''s letter of Nov. 4. Check: [[w.qian-xiangli-lishi-de-bianju]], 333, has Nehru carry out a national general mobilization on Oct. 12 ([[cal.1962-10-12.south-asia-2]]).'
+      tags:
+      - polity:in
+      - polity:prc
+      - ok:fields-time
+      - ok:fields-place
+- follows:
+    id: cal.1962-10-17.south-asia
+    add: [cal.1962-10-17.south-asia-4]
+    basis: 'the printed order alone ([[w.mao-zedong-zhuan]], V, ch. 71, the shelling told just before the meeting)'
+- cite:
+    id: cal.1962-11-21.china-leadership
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (the statement of 0:00, Nov. 21: a cease-fire along the whole border from 0:00, Nov. 22; from Dec. 1 a withdrawal 20 kilometers behind the line of actual control of Nov. 7, 1959; checkposts with civil police on China''s side)'
+    'on': 'From midnight Nov. 22 … side of the line.'
+- cite:
+    id: cal.1962-11-21.china-leadership
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (十一月二十一日零时)'
+    'on': time
+- add-words:
+    id: cal.1962-11-21.china-leadership
+    after: end
+    words: If Indian forces keep attacking, or advance again to the line or cross it, China keeps the right to strike back in self-defense, and the Indian government bears all the consequences.
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (the right to strike back)'
+- to-check:
+    id: cal.1962-11-21.china-leadership
+    add: '*Renmin ribao* 人民日报, Nov. 22, 1962, the statement (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.4)'
+- cite:
+    id: cal.1962-12-02.china-polemic
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (Dec. 2: in his general report Togliatti names the CCP in attack; by Deng Xiaoping''s relay of Dec. 4 (n.6) the report takes up, beyond the Albanian question, the paper tiger and war and peace; not Rome, the opening or Mao by name)'
+    'on': 'Togliatti opens … and Mao Zedong 毛澤東.'
+- add-words:
+    id: cal.1962-11-30.china-leadership
+    after: end
+    words: By the Mao zhuan's account of Deng's relay, the meeting also decides that if the Italian party and others criticize China in public, China may criticize them in return, and that the Chinese delegation's address at the congress is not to call the Italian party opportunist, a word left for the toast at the reception.
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 and n.6 (the decisions, by Deng''s relay of Dec. 4)'
+- variant:
+    id: cal.1962-11-30.china-leadership
+    field: date
+    value: '1962-12-02'
+    witness: w.mao-zedong-zhuan
+    reads: the Standing Committee meeting Mao calls on Dec. 2, afternoon (十二月二日下午), whose decisions Deng Xiaoping relays to the Secretariat on Dec. 4
+    at: V, ch. 71 and n.6
+- check:
+    id: cal.1962-11-30.china-leadership
+    text: 'Check: the day: [[w.mao-zedong-zhuan]], V, ch. 71, has Mao call the meeting on Dec. 2, afternoon; its only source is the Secretariat''s record of Dec. 4 (n.6), and the words it quotes from it give no day; [[w.zedong-mao-zedong-nianpu]], V, Nov. 30, 1962 (n. 121), [[w.deng-xiaoping-nianpu-1904]], III, 1735, and [[w.peng-zhen-nianpu-1902]], IV, 230, take the relay of Dec. 4 to be of the Nov. 30 meeting. Check: the place: the Mao zhuan then has Mao away from Peking all this time (这段时间，毛泽东一直在外地), up to his note of Dec. 22.'
+- add-words:
+    id: cal.1962-12-04.china-leadership-4
+    after: end
+    words: 'Deng: the Italian congress, thought to raise few questions, raises many, and the Hungarian congress shows signs of inviting the Yugoslav party too. The struggle ahead is to be studied and will widen; it needs a series of papers and a fitting journal. One article to a question, written for foreign readers; "adventurism" and the paper tiger, which Khrushchev and Togliatti both attack, are to be answered. Mao, Deng says, would have an article headed "Refute Togliatti" 驳陶里亚蒂. One or two articles soon, with extracts of Togliatti''s attacks printed.'
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 and n.6 (Deng''s words at the relay; not the hour)'
+- names:
+    id: cal.1962-12-04.china-leadership-4
+    add:
+    - Mao Zedong
+    - Khrushchev
+    - Togliatti
+    tags:
+    - name:mao-zedong
+    - name:khrushchev-nikita-s
+    - name:togliatti-palmiro
+- cite:
+    id: cal.1962-12-29.china-leadership-4
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 and n.8 (Dec. 29: Deng''s letter to Mao with the draft, harder than the last, many revisions; to be settled that afternoon at Liu''s; Liu would have it out by the 31st; a word asked by the afternoon of the 30th; the title "Refute Togliatti" not used because "refute" reads as "oppose" in foreign languages)'
+- to-check:
+    id: cal.1962-12-29.china-leadership-4
+    add: Deng Xiaoping 邓小平 to Mao Zedong 毛泽东, letter, manuscript, Dec. 29, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.8)
+- cite:
+    id: cal.1963-01-04.china-leadership
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (the *Hongqi* editorial of no. 1, 1963, the third reply: Mao also read it and said it was well written; not the day, the place, "no changes" or "to be published")'
+    'on': 'Mao has read … to be published.'
+- cite:
+    id: cal.1963-01-05.china-leadership-5
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (the long *Hongqi* editorial of no. 1, 1963, the third reply: it sets out the difference between Leninism and modern revisionism, on the view of the age and whether the basic principles of Marxism–Leninism are out of date; not imperialism''s nature, the roots of revisionism or the reprint)'
+    'on': 'It argues from theory … roots of modern revisionism.'
+- add-words:
+    id: cal.1963-01-05.china-leadership-5
+    after: 'It argues from theory … roots of modern revisionism.'
+    words: It also takes up peaceful coexistence between the two camps and the thesis that imperialism and all reactionaries are paper tigers.
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (peaceful coexistence and the paper tiger)'
+- cite:
+    id: cal.1963-01-07.soviet-union
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (Jan. 7: the *Pravda* article under this title; not its place or contents)'
+- cite:
+    id: cal.1963-01-16.berlin-and-vienna
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (at the SED''s Sixth Congress, Jan. 15–21, Khrushchev for the first time names the CCP in public criticism and proposes an end to the public polemic; not the day of his speech)'
+    'on': Khrushchev names China for the first time and calls for an end to attacks between communist parties.
+- cite:
+    id: cal.1963-01-27.china-leadership-2
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (Jan. 27: the fourth reply, a *Renmin ribao* editorial under this title)'
+    'on': 'The *Renmin ribao* editorial … Moscow Statement."'
+- cite:
+    id: cal.1963-01-27.china-leadership-2
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (the editorial says the public polemic began with the CPSU''s Twenty-second Congress; not "for the first time" or Albania)'
+    'on': 'It says for the first time … naming of Albania;'
+- add-words:
+    id: cal.1963-01-27.china-leadership-2
+    after: end
+    words: 'It asks what unity is wanted and on what basis: the Moscow Declaration and Statement, or some other program.'
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (what unity, on what basis)'
+- cite:
+    id: cal.1963-02-22.soviet-union
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (the CPSU letter of Feb. 21: to end the polemic and hold talks between the two parties to prepare a new international meeting of the brother parties)'
+    'on': 'It asks to stop … between the two parties.'
+- cite:
+    id: cal.1963-02-22.soviet-union
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 and n.12 (Mao to Chervonenko, Feb. 23: the letter was handed over at eight o''clock the evening before, 昨天晚上八点钟)'
+    'on': time
+- to-check:
+    id: cal.1963-02-22.soviet-union
+    add: Mao Zedong 毛泽东, talk with Chervonenko 契尔沃年科, record 谈话记录, Feb. 23, 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.12)
+- cite:
+    id: cal.1963-02-27.soviet-union
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (Mao on Feb. 28: Khrushchev''s speech of the evening before had not a word of abuse for China; not the place or contents)'
+    'on': date
+- cite:
+    id: cal.1963-03-01.china-leadership-3
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (the withdrawal plan completed by Feb. 28)'
+- variant:
+    id: cal.1963-03-01.china-leadership-3
+    field: date
+    value: '1963-02-28'
+    witness: w.mao-zedong-zhuan
+    reads: by Feb. 28 (到第二年二月二十八日) the frontier forces complete the planned withdrawal
+    at: V, ch. 71
+- cite:
+    id: cal.1963-04-02.china
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (Apr. 2: the release and return of all the captured Indian military personnel announced, 3,213 in all; not who announced it, the batches or Apr. 10)'
+    'on': 'The Defense Ministry spokesman issues … beginning Apr. 10.'
+- add-words:
+    id: cal.1963-04-02.china
+    after: 'The Defense Ministry spokesman issues a statement that the Chinese government has decided to release and send back all the Indian personnel captured, in batches and at places, beginning Apr. 10.'
+    words: They number 3,213.
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 (the number)'
+- add-words:
+    id: cal.1963-02-19.china-leadership
+    after: end
+    words: 'Mao, interjecting, tells how he came to fight: at first the others wanted to fight and he would not; at the Galwan valley 加勒万河 Zhou Enlai, Liu Shaoqi, Deng Xiaoping and Luo Ruiqing pressed to fight, and he said let India bully us, do not fight; later he saw there was no way but to fight; India had pressed China four years, 1959 to 1962, before China struck back.'
+    item: '[[w.mao-zedong-zhuan]], V, ch. 71 and n.1 (the interjection; n.1 dates it to this report)'
+- names:
+    id: cal.1963-02-19.china-leadership
+    add:
+    - Zhou Enlai
+    - Liu Shaoqi
+    - Deng Xiaoping
+    - Luo Ruiqing
+    tags:
+    - name:zhou-enlai
+    - name:liu-shaoqi
+    - name:deng-xiaoping
+    - name:luo-ruiqing

@@ -32,11 +32,12 @@ entries:
     thread: china
     also: [soviet-union]
     c: The Chinese government spokesman issues a statement rejecting the Soviet government's statement of Aug. 21, which spread the lie that China means to win by starting a hot war, letting half of mankind die.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 299 (Sept. 1, 1963).'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 299 (Sept. 1, 1963); [[w.peking-review]], no. 36, 3 ("The Week").'
     src:
       c: b3cb2576
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 299: all'
+        - 'w.peking-review no. 36, 3: ?'
     tags: [polity:prc, polity:ussr]
   - id: cal.1963-09-01.china-leadership-3
     when: Sept. 1
@@ -95,7 +96,7 @@ entries:
     thread: soviet-union
     also: [china]
     c: '*Pravda*: the Soviet government''s statement charges that China shelled the offshore islands in 1958 without consulting the Soviet Union, against the treaty of 1950, and provoked the border clash with India to wreck the easing of tension.'
-    n: '[[w.goncharenko-sino-soviet-military-cooperation]], 148–149 (the Soviet government''s "September 1963 statement"; 149 n.19 gives *Pravda*, Sept. 1, 1963). To check: [[w.pravda]], Sept. 1, 1963 (cited by [[w.goncharenko-sino-soviet-military-cooperation]], 149 n.19). Check: the day: the text dates the statement only "September 1963"; the note''s *Pravda* of Sept. 1 is the day of the Chinese government''s answer to the Soviet statement of Aug. 21 ([[cal.1963-09-01.china]]).'
+    n: '[[w.goncharenko-sino-soviet-military-cooperation]], 148–149 (the Soviet government''s "September 1963 statement"; 149 n.19 gives *Pravda*, Sept. 1, 1963). Check: whether the Soviet statement of September is the word recorded in FRUS 1961–63, XXII, doc. 191, that the Soviets would not feel obliged to honor the alliance treaty over India or the Taiwan Straits ([[cal.1963-09.china-moscow]]). To check: [[w.pravda]], Sept. 1, 1963 (cited by [[w.goncharenko-sino-soviet-military-cooperation]], 149 n.19). Check: the day: the text dates the statement only "September 1963"; the note''s *Pravda* of Sept. 1 is the day of the Chinese government''s answer to the Soviet statement of Aug. 21 ([[cal.1963-09-01.china]]).'
     src:
       c: e050e9a7
       rows:
@@ -461,13 +462,19 @@ entries:
     thread: china-zhou
     follows:
       - cal.1963-09-03.china-leadership-2
-    c: Peking. Zhou Enlai receives the team leaders of the national teams at the 1963 championships of socialist countries' armies.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Sept. 3, 1963). The order: after [[cal.1963-09-03.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 370, its order on the page). Names: Zhou Enlai.'
+    c: Peking. Zhou Enlai receives the team leaders of the national teams at the 1963 championships of socialist countries' armies.{1} He Long 贺龙, Luo Ruiqing 罗瑞卿, Wang Shusheng 王树声, Xiao Hua 萧华, Li Tianyou 李天佑, Peng Shaohui 彭绍辉, Li Da 李达, Liu Zhijian 刘志坚, Xiao Xiangrong 萧向荣 and Vice Foreign Minister Ji Pengfei 姬鹏飞 are there.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Sept. 3, 1963); [[w.renmin-ribao]], [Sept. 4, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/04/1/). The order: after [[cal.1963-09-03.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 370, its order on the page). The words: 今晚 (Sept. 4, 1963, 1). Names: Zhou Enlai, He Long, Luo Ruiqing, Wang Shusheng, Xiao Hua, Li Tianyou, Peng Shaohui, Liu Zhijian, Xiao Xiangrong, Ji Pengfei.'
     src:
-      c: a40c363f
+      c: 6611dd2f
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 370: all'
-    tags: [polity:prc, name:zhou-enlai]
+        - 'w.zhou-enlai-waijiao-huodong 370: 1'
+        - 'w.renmin-ribao [Sept. 4, 1963, 1]: 2'
+    tags: [polity:prc, name:zhou-enlai, name:he-long, name:luo-ruiqing, name:wang-shusheng, name:xiao-hua, name:li-tianyou, name:peng-shaohui, name:liu-zhijian, name:xiao-xiangrong, name:ji-pengfei]
+    time_range:
+      - 1963-09-03T11:00Z
+      - 1963-09-03T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1963-09-03.china-leadership-4
     when: Sept. 3
     date: '1963-09-03'
@@ -532,6 +539,33 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 311: all'
     tags: [polity:prc, vis:only:prc, name:huang-youfeng, name:xiao-guang, name:yang-shangkun, name:zeng-san]
+    time_range:
+      - 1963-09-03T11:00Z
+      - 1963-09-03T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-03.china-army
+    when: Sept. 3
+    date: '1963-09-03'
+    time: 1963-09-03T13:00Z
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    c: Peking 北京. The 1963 basketball championship of the socialist countries' armies closes at the Workers' Gymnasium 工人体育馆, at 9 p.m. Zhou Enlai 周恩来, He Long 贺龙, Director of the State Physical Culture and Sports Commission, and Luo Ruiqing 罗瑞卿, Chief of the General Staff, attend. Li Tianyou 李天佑 gives the cups; Liu Zhijian 刘志坚 gives the closing speech.
+    n: '[[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/). The words: 今晚; 二十一时 (Sept. 4, 1963, 3). Names: Zhou Enlai, He Long, Luo Ruiqing, Li Tianyou, Liu Zhijian.'
+    tags: [polity:prc, name:zhou-enlai, name:he-long, name:luo-ruiqing, name:li-tianyou, name:liu-zhijian]
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-03.china-army-2
+    when: Sept. 3
+    date: '1963-09-03'
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    follows:
+      - cal.1963-09-03.china-army
+    c: 'Peking 北京, the Great Hall of the People 人民大会堂. The Defense Ministry gives a banquet to send off the teams of the championship of the socialist countries'' armies. Luo Ruiqing 罗瑞卿 attends and speaks: he thanks the teams and congratulates the winners; the PLA under the Party and Mao has always worked for unity between the peoples and armies of the socialist states on the base of Marxism–Leninism; the friendship will withstand any storm.'
+    n: '[[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/). The words: 今晚 (Sept. 4, 1963, 3). Names: Luo Ruiqing.'
+    tags: [polity:prc, name:luo-ruiqing]
     time_range:
       - 1963-09-03T11:00Z
       - 1963-09-03T14:00Z
@@ -927,13 +961,17 @@ entries:
     when: Sept. 5
     date: '1963-09-05'
     thread: china
-    c: 'Chiang Kai-shek to Kennedy, his last letter: Khrushchev and Mao in a mortal fight for the bloc, unable to "tolerate each other''s existence"; Khrushchev would not come to Mao''s side against a Nationalist counterattack. Chiang would airdrop trained guerrillas 100 to 300 at a time and launch commando raids of 300 to 500, more than ten sorties each, to touch off an "anti-tyranny revolutionary movement," American forces not needed.'
-    n: '[[w.chang-friends-and-enemies]], 226–27. Made public: 1990 ([[w.chang-friends-and-enemies]], 226). To check: Chiang to Kennedy, Sept. 5, 1963, with an attachment, Kennedy Papers, POF, box 113a, China-General 1963 (cited by [[w.chang-friends-and-enemies]], 227 n.56). Names: Chiang Kai-shek, Kennedy, Khrushchev, Mao.'
+    c: 'Chiang Kai-shek to Kennedy, his last letter: Khrushchev and Mao in a mortal fight for the bloc, unable to "tolerate each other''s existence"; Khrushchev would not come to Mao''s side against a Nationalist counterattack.{2} Chiang would airdrop trained guerrillas 100 to 300 at a time and launch commando raids of 300 to 500, more than ten sorties each, to touch off an "anti-tyranny revolutionary movement," American forces not needed.{3} The memorandum it encloses says the time has come for such raids and that there will be no question of the Nationalists not abiding by the mutual defense pact.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1961–63, XXII: Northeast Asia, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v22/d186), 387 n.1 and ¶1 (n.1: the letter dated Sept. 5, its memorandum for guerrilla airdrops and commando raids, U.S. involvement unnecessary; Kennedy Library, President''s Office Files, China General, 1963; ¶1: airdrops of 100 to 300 men and seaborne landings of 300 to 500, "such as the letter was suggesting"; not the sorties or the "anti-tyranny revolutionary movement", for which the memorandum, by FRUS, would "ignite an explosion on the Chinese mainland"). [[w.chang-friends-and-enemies]], 226–27. Made public: 1990 ([[w.chang-friends-and-enemies]], 226). To check: Chiang to Kennedy, Sept. 5, 1963, with an attachment, Kennedy Papers, POF, box 113a, China-General 1963 (cited by [[w.chang-friends-and-enemies]], 227 n.56). Names: Chiang Kai-shek, Kennedy, Khrushchev, Mao.'
     src:
-      c: b56fe3b1
+      c: 027dbc03
       rows:
-        - 'w.chang-friends-and-enemies 226–27: all'
-        - 'via x.1963-09-05.chiang-to-kennedy: all'
+        - 'w.chang-friends-and-enemies 226–27: 2, 3'
+        - 'via x.1963-09-05.chiang-to-kennedy: 2, 3'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v22/d186: 3, 4'
     tags: [polity:roc, polity:us, vis:only:us+roc, name:chiang-kai-shek, name:kennedy-john-f, name:khrushchev-nikita-s, name:mao-zedong]
   - id: cal.1963-09-06.vietnam
     when: Sept. 6
@@ -1062,10 +1100,13 @@ entries:
     place: peking
     thread: china-four-cleanups
     also: [china-mao, china-industry]
-    c: 'Huairen Hall.{1} The Central Work Conference opens (Sept. 6–27), Mao presiding.{2} Deng Xiaoping gives the agenda: 1964''s plan;{3} the added rural policies;{4} the line for industry (the main question);{5} the international question, the struggle against revisionism.{6} Schedule: Sept. 6–16 plan and rural; 17–22 industry resolution; 23–26 international. Zhou Enlai reports on the 1964 plan.{7} Peng Zhen 彭真 is among the 158 attending; the conference drafts "Some concrete policy questions of the rural socialist education movement."{8} Zhu De 朱德 attends; the draft is the "Later Ten Points" 后十条, and three more years of adjusting, consolidating, filling out and raising are settled, from 1963.{9} Chen Yun 陈云 is absent, ill.{10}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 6, 1963. [[w.zhou-enlai-nianpu-1949]], II, 577–78 (Sept. 6–27, 1963: the Central Committee''s work conference, chiefly on the line for China''s industry, the 1964 plan and rural work; Sept. 6 Zhou Enlai presides at the opening and explains the 1964 plan and the 1965 control figures: the Center agrees with Mao that 1963–65 be a transition stage of adjusting, consolidating, filling out and raising, with some growth, before the Third Five-Year Plan; then a fifteen-year design, a basically independent economic or industrial system and, within the century, a strong socialist country with the four modernizations; nine questions to be settled outside the conference); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 580 (Sept. 6–27, 1963; Liu attends the Central Work Conference, which takes up rural work, the 1964 plan and the line of industrial development and drafts the "Some concrete policies in the rural socialist education movement"; from Sept. 14 he is away in Korea and misses the later stage); [[w.macfarquhar-origins-of-the-cultural]], III, 343 (a central work conference in September discusses Peng Zhen''s report of July 4 on the movement); [[w.yang-shangkun-riji]], II, 312 (Sept. 6, 1963; the work conference''s plenary in the morning: Deng and Zhou announce the agenda; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1772 (Sept. 6–27, 1963; Deng attends the Central Work Conference, which takes up the line for industrial development, the 1964 plan and rural work; on the 6th, at the first plenary, he explains the agenda); [[w.mao-zedong-zhuan]], V, ch. 71 (the Central Work Conference Sept. 6–27: the 1964 plan, socialist education and rural work, the resolution on industry, international questions; who presided not given). [[w.peng-zhen-nianpu-1902]], IV, 289 (Sept. 6–27, 1963; Peng Zhen at the Central Work Conference in Peking, 158 attending: rural work, the 1964 plan, chiefly the line of industrial development; it drafts "Some concrete policy questions of the rural socialist education movement (minutes of the September 1963 Central Work Conference)"); [[w.zhu-de-nianpu-xinbian]], III, 1882–1883 (Sept. 6–27, 1963; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 at Peking 北京, on rural work, the 1964 plan and the growth of industry, which draws up the provisions on some concrete policies in the rural socialist education movement 《关于农村社会主义教育运动中一些具体政策的规定（草案）》 (the "Later Ten Points" 后十条) and settles three more years, from 1963, of adjustment, consolidation, filling out and raising); [[w.chen-yun-nianpu-xiuding]], III, 142 (Sept. 6–27: three more years of "adjust, consolidate, fill out, raise" from this year, a transition between the Second and Third Five-Year Plans; the Later Ten Articles on the rural socialist education movement drawn up; Chen Yun absent, ill); [[w.peng-zhen-nianpu-1902]], IV, 289; [[w.zhu-de-nianpu-xinbian]], III, 1882; [[w.chen-yun-nianpu-xiuding]], III, 142. Made public: 1996. Check: Zhou''s nianpu (II, 577) has Zhou Enlai preside at the opening session; this entry has Mao presiding. To check: the conference papers (the nianpu names: the 1964 plan, the rural measures, "On the development of industry"). Names: Mao Zedong, Deng Xiaoping, Zhou Enlai, Peng Zhen, Zhu De, Chen Yun.'
+    c: 'Huairen Hall.{1} The Central Work Conference opens (Sept. 6–27), Mao presiding.{2} Deng Xiaoping gives the agenda: 1964''s plan;{3} the added rural policies;{4} the line for industry (the main question);{5} the international question, the struggle against revisionism.{6} Schedule: Sept. 6–16 plan and rural; 17–22 industry resolution; 23–26 international. Zhou Enlai reports on the 1964 plan.{7} Peng Zhen 彭真 is among the 158 attending;{11} the conference drafts "Some concrete policy questions of the rural socialist education movement."{12} Deng Xiaoping and Tan Zhenlin 谭震林 preside over it; Tian Jiaying 田家英 holds the pen.{13} Zhu De 朱德 attends; the draft is the "Later Ten Points" 后十条, and three more years of adjusting, consolidating, filling out and raising are settled, from 1963.{9} Chen Yun 陈云 is absent, ill.{10}'
+    cut_from:
+      '11': '8'
+      '12': '8'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 6, 1963. [[w.zhou-enlai-nianpu-1949]], II, 577–78 (Sept. 6–27, 1963: the Central Committee''s work conference, chiefly on the line for China''s industry, the 1964 plan and rural work; Sept. 6 Zhou Enlai presides at the opening and explains the 1964 plan and the 1965 control figures: the Center agrees with Mao that 1963–65 be a transition stage of adjusting, consolidating, filling out and raising, with some growth, before the Third Five-Year Plan; then a fifteen-year design, a basically independent economic or industrial system and, within the century, a strong socialist country with the four modernizations; nine questions to be settled outside the conference); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 580 (Sept. 6–27, 1963; Liu attends the Central Work Conference, which takes up rural work, the 1964 plan and the line of industrial development and drafts the "Some concrete policies in the rural socialist education movement"; from Sept. 14 he is away in Korea and misses the later stage); [[w.macfarquhar-origins-of-the-cultural]], III, 343 (a central work conference in September discusses Peng Zhen''s report of July 4 on the movement); [[w.yang-shangkun-riji]], II, 312 (Sept. 6, 1963; the work conference''s plenary in the morning: Deng and Zhou announce the agenda; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1772 (Sept. 6–27, 1963; Deng attends the Central Work Conference, which takes up the line for industrial development, the 1964 plan and rural work; on the 6th, at the first plenary, he explains the agenda); [[w.mao-zedong-zhuan]], V, ch. 71 (the Central Work Conference Sept. 6–27: the 1964 plan, socialist education and rural work, the resolution on industry, international questions; who presided not given). [[w.peng-zhen-nianpu-1902]], IV, 289 (Sept. 6–27, 1963; Peng Zhen at the Central Work Conference in Peking, 158 attending: rural work, the 1964 plan, chiefly the line of industrial development; it drafts "Some concrete policy questions of the rural socialist education movement (minutes of the September 1963 Central Work Conference)"); [[w.zhu-de-nianpu-xinbian]], III, 1882–1883 (Sept. 6–27, 1963; Zhu De 朱德 at the Central Work Conference 中共中央工作会议 at Peking 北京, on rural work, the 1964 plan and the growth of industry, which draws up the provisions on some concrete policies in the rural socialist education movement 《关于农村社会主义教育运动中一些具体政策的规定（草案）》 (the "Later Ten Points" 后十条) and settles three more years, from 1963, of adjustment, consolidation, filling out and raising); [[w.chen-yun-nianpu-xiuding]], III, 142 (Sept. 6–27: three more years of "adjust, consolidate, fill out, raise" from this year, a transition between the Second and Third Five-Year Plans; the Later Ten Articles on the rural socialist education movement drawn up; Chen Yun absent, ill); [[w.peng-zhen-nianpu-1902]], IV, 289; [[w.zhu-de-nianpu-xinbian]], III, 1882; [[w.chen-yun-nianpu-xiuding]], III, 142; [[w.zhisui-private-life-of-chairman]], 400 (Mao upset at Liu Shaoqi''s revision of his resolution, discussed at the September 1963 work conference); [[w.qian-xiangli-lishi-de-bianju]], 302 (the September Central Work Conference drafts the Later Ten Points); [[w.qian-xiangli-lishi-de-bianju]], 302; [[w.qian-xiangli-lishi-de-bianju]], 460 nn.49, 51 (the conference fixes the order eat, wear, use; basic industry; defense; advanced technology; Deng Xiaoping proposes 500 million mu of stable, high-yield farmland, a third of the arable land; Bo Yibo, II, 1195; Yang Maorong, *Dang de wenxian*, 1996, no. 3, 27). Made public: 1996. Check: Zhou''s nianpu (II, 577) has Zhou Enlai preside at the opening session; this entry has Mao presiding. To check: the conference papers (the nianpu names: the 1964 plan, the rural measures, "On the development of industry"). Names: Mao Zedong, Deng Xiaoping, Zhou Enlai, Peng Zhen, Zhu De, Chen Yun, Tan Zhenlin, Tian Jiaying.'
     src:
-      c: 9641ee2f
+      c: d66fb0b9
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Sept. 6, 1963: 1, 2, 3, 4, 5, 6, 7'
         - 'w.zhou-enlai-nianpu-1949 II, 577–78: ?'
@@ -1075,10 +1116,13 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1772: 3, 4, 5'
         - 'w.mao-zedong-zhuan V, ch. 71: 4, 5, 6'
         - 'w.zhu-de-nianpu-xinbian III, 1882–1883: ?'
-        - 'w.peng-zhen-nianpu-1902 IV, 289: 8'
+        - 'w.peng-zhen-nianpu-1902 IV, 289: 11, 12'
         - 'w.zhu-de-nianpu-xinbian III, 1882: 9'
         - 'w.chen-yun-nianpu-xiuding III, 142: 10'
-    tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:zhou-enlai, vis:only:prc, name:peng-zhen, name:zhu-de, name:chen-yun]
+        - 'w.zhisui-private-life-of-chairman 400: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 302: 12, 13'
+        - 'w.qian-xiangli-lishi-de-bianju 460 nn.49, 51: ?'
+    tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:zhou-enlai, vis:only:prc, name:peng-zhen, name:zhu-de, name:chen-yun, name:tan-zhenlin, name:tian-jiaying]
   - id: cal.1963-09-06.china-leadership-3
     when: Sept. 6
     date: '1963-09-06'
@@ -1125,7 +1169,7 @@ entries:
     thread: china-polemic
     also: [soviet-union, china-bomb]
     c: 'Peking.{1} The editorial departments of the *Renmin ribao* and *Hongqi* print the first commentary on the CPSU Open Letter, "The origin and development of the differences between the leadership of the CPSU and ourselves."{2} It puts the parting at the Twentieth Congress, not in 1960 as the Letter has it.{3} On Mao''s wish it makes public for the first time the Soviet proposal of 1958 for a joint fleet and the Soviet tearing up in June 1959 of the agreement to give China an atomic bomb sample and its technical data. Three annexes go with it: the Chinese outline on peaceful transition of Jan. 10, 1957, the delegation''s statement at Bucharest of June 26, 1960, and the five proposals of the Reply of Sept. 10, 1960.{4}'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 639–645 (Sept. 6; built on Deng Xiaoping''s first speech at the Moscow talks, which the leaders had approved before the delegation left, filled out and revised after its return; the editorial departments'' name, in use since 1956; the review of each piece by the writers'' group, Mao and the Standing Committee, 638–639; Mao''s wish for the disclosures, 643; the three annexes, 645); [[w.macfarquhar-origins-of-the-cultural]], III, 361–62 (the first group''s topic, the origin and development of the differences between the CPSU leadership and the Chinese; published Sept. 6); [[w.mao-zedong-zhuan]], V, ch. 71 (Sept. 6 the first commentary, "The origin and development of the differences between the leadership of the CPSU and ourselves"; it names Khrushchev). [[w.yang-jisheng-tiandi-fanfu]], II, 1142 (the first of the nine commentaries, Sept. 6, 1963, to July 14, 1964); [[w.yang-jisheng-tiandi-fanfu]], I, 96 (the first of the nine commentaries, written by the Center''s anti-revisionist leading group under Deng Xiaoping: Kang Sheng, Wu Lengxi, Yao Zhen, Xiong Fu, Wang Li, Fan Ruoyu, Wu Jiang, Cui Qi); [[w.khoo-collateral-damage]], 16 (the first of the nine polemics, Sept. 6, 1963); [[w.chang-friends-and-enemies]], 249 (after the test ban treaty, through the rest of 1963 and into 1964, the Soviet and Chinese parties exchange the most strident polemics yet seen in the movement). To check: the commentary, *Renmin ribao*, Sept. 6, 1963 (the text); [[w.xiuquan-huiyi-yu-huainian]], 375 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 361 n.82); [[w.polemic-on-the-general]], 59–67 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 362 n.86b); [[w.zhai-china-and-the-vietnam]], 127 (cited by [[w.khoo-collateral-damage]], 16 n.9a); [[w.macfarquhar-origins-of-the-cultural]], III, 360–364 (cited by [[w.khoo-collateral-damage]], 16 n.9b). See [[cal.1963-09.china-leadership]]. Names: Deng Xiaoping, Mao Zedong.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 639–645 (Sept. 6; built on Deng Xiaoping''s first speech at the Moscow talks, which the leaders had approved before the delegation left, filled out and revised after its return; the editorial departments'' name, in use since 1956; the review of each piece by the writers'' group, Mao and the Standing Committee, 638–639; Mao''s wish for the disclosures, 643; the three annexes, 645); [[w.macfarquhar-origins-of-the-cultural]], III, 361–62 (the first group''s topic, the origin and development of the differences between the CPSU leadership and the Chinese; published Sept. 6); [[w.mao-zedong-zhuan]], V, ch. 71 (Sept. 6 the first commentary, "The origin and development of the differences between the leadership of the CPSU and ourselves"; it names Khrushchev). [[w.yang-jisheng-tiandi-fanfu]], II, 1142 (the first of the nine commentaries, Sept. 6, 1963, to July 14, 1964); [[w.yang-jisheng-tiandi-fanfu]], I, 96 (the first of the nine commentaries, written by the Center''s anti-revisionist leading group under Deng Xiaoping: Kang Sheng, Wu Lengxi, Yao Zhen, Xiong Fu, Wang Li, Fan Ruoyu, Wu Jiang, Cui Qi); [[w.khoo-collateral-damage]], 16 (the first of the nine polemics, Sept. 6, 1963); [[w.chang-friends-and-enemies]], 249 (after the test ban treaty, through the rest of 1963 and into 1964, the Soviet and Chinese parties exchange the most strident polemics yet seen in the movement); [[w.qian-xiangli-lishi-de-bianju]], 358 (the first commentary); [[w.qian-xiangli-lishi-de-bianju]], 358–59. To check: the commentary, *Renmin ribao*, Sept. 6, 1963 (the text); [[w.xiuquan-huiyi-yu-huainian]], 375 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 361 n.82); [[w.polemic-on-the-general]], 59–67 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 362 n.86b); [[w.zhai-china-and-the-vietnam]], 127 (cited by [[w.khoo-collateral-damage]], 16 n.9a); [[w.macfarquhar-origins-of-the-cultural]], III, 360–364 (cited by [[w.khoo-collateral-damage]], 16 n.9b). See [[cal.1963-09.china-leadership]]. Names: Deng Xiaoping, Mao Zedong.'
     src:
       c: ff686ff7
       rows:
@@ -1139,6 +1183,8 @@ entries:
         - 'w.yang-jisheng-tiandi-fanfu I, 96: ?'
         - 'w.khoo-collateral-damage 16: ?'
         - 'w.chang-friends-and-enemies 249: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 358: 2'
+        - 'w.qian-xiangli-lishi-de-bianju 358–59: 1, 2, 3, 4'
     tags: [polity:prc, name:deng-xiaoping, name:mao-zedong]
   - id: cal.1963-09-06.china-leadership-6
     when: Sept. 6
@@ -1245,6 +1291,53 @@ entries:
     c: Peking 北京, the Capital Airport 首都机场. Zhu De 朱德 welcomes Williams 姆·威廉斯, chairman of the New Zealand Communist Party 新西兰共产党, come on an invited visit.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1882. Names: Zhu De.'
     tags: [polity:prc, polity:nz, name:zhu-de]
+  - id: cal.1963-09-06.china-polemic
+    when: Sept. 6
+    date: '1963-09-06'
+    thread: china-polemic
+    also: [soviet-union, china-mao-foreign]
+    c: 'Mao Zedong 毛泽东 revises the Sept. 5 draft of the second commentary on the CPSU open letter, which Kang Sheng 康生 and Wu Lengxi 吴冷西 send him on Sept. 6, the second of three revisions. Where it treats the Marxists'' regard for Bebel and Luxemburg, great revolutionaries despite their errors, he adds: their part in history is far from Stalin''s; Stalin, a great leader of the dictatorship of the proletariat and of the international communist movement for a historical era, is to be judged more carefully still.'
+    n: '[[w.mao-zedong-zhuan]], V, ch. 71 and n.27 (Sept. 6 Kang and Wu send the revised draft of Sept. 5; Mao''s second revision; no day for it). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 71). To check: Mao Zedong 毛泽东, revision of the draft of Sept. 5 of the second commentary 《关于斯大林问题》 (manuscript 手稿), Sept. 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.27); Draft of the second comment on the CPSU open letter, Sept. 5, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 68 n.1c). See [[cal.1963-09.china-polemic-2]]. Names: Mao Zedong, Kang Sheng, Wu Lengxi, Stalin. Check: the day of the revision: the book gives the day the draft was sent, Sept. 6; the manuscript, only the month.'
+    tags: [polity:prc, polity:ussr, name:mao-zedong, name:kang-sheng, name:wu-lengxi, name:stalin-joseph, vis:only:prc, ok:fields-time, ok:fields-place]
+  - id: cal.1963-09-06.china-nuclear-diplomacy
+    when: By Sept. 6
+    date: '1963-09-06'
+    thread: china-nuclear-diplomacy
+    also: [laos]
+    c: Souvanna Phouma writes Zhou Enlai that he agrees with China's proposal for a conference of the heads of government of all countries on the complete prohibition and destruction of nuclear weapons.
+    n: '[[w.peking-review]], no. 36 (Sept. 6, 1963), 3 ("The Week"). Names: Souvanna Phouma, Zhou Enlai. Check: the day of the letter, and the words.'
+    tags: [polity:la, polity:prc, name:souvanna-phouma, name:zhou-enlai]
+  - id: cal.1963-09-06.china-polemic-2
+    when: By Sept. 6
+    date: '1963-09-06'
+    thread: china-polemic
+    also: [soviet-union]
+    c: The Chinese press reprints in full the article of the Albanian *Zëri i Popullit* of Aug. 22 calling on the peoples to be vigilant against a new conspiracy cooked up by Khrushchev and Tito.
+    n: '[[w.peking-review]], no. 36 (Sept. 6, 1963), 3 ("The Week": "last week"). To check: *Zëri i Popullit*, Aug. 22, 1963. Check: the day of the Chinese reprint, between Aug. 26 and Sept. 1.'
+    tags: [polity:prc, polity:al, polity:yu]
+  - id: cal.1963-09-06.china-polemic-3
+    when: By Sept. 6
+    date: '1963-09-06'
+    thread: china-polemic
+    c: The Chinese press reprints an article of the Korean *Rodong Sinmun*, "Yugoslav Revisionists Serve Imperialism."
+    n: '[[w.peking-review]], no. 36 (Sept. 6, 1963), 3 ("The Week": "last week"). To check: *Rodong Sinmun*. Check: the day of the Korean article and of the reprint.'
+    tags: [polity:prc, polity:dprk, polity:yu]
+  - id: cal.1963-09-06.china-polemic-4
+    when: By Sept. 6
+    date: '1963-09-06'
+    place: peking
+    thread: china-polemic
+    c: '*Renmin ribao* 人民日报 devotes full pages to letters from all parts of the world supporting the Chinese Communist Party''s position.'
+    n: '[[w.peking-review]], no. 36 (Sept. 6, 1963), 3 ("The Week"). Check: the day or days, and the letters.'
+    tags: [polity:prc]
+  - id: cal.1963-09-06.china-polemic-5
+    when: By Sept. 6
+    date: '1963-09-06'
+    place: peking
+    thread: china-polemic
+    c: '*Renmin ribao* 人民日报 prints in full a resolution of the Brussels Federal Committee of the Belgian Communist Party, a reply to the open letter in *Pravda* that attacks the Belgian Marxist-Leninists and names the Grippa group, expelled at the party''s last congress.'
+    n: '[[w.peking-review]], no. 36 (Sept. 6, 1963), 3 ("The Week"), 28 (the resolution in translation, its head and opening). To check: *Renmin ribao* (the original); [[w.peking-review]], no. 36, 29–40 (the rest of the translation). Names: Grippa. Check: the days of the resolution and of the printing.'
+    tags: [polity:prc, polity:be, name:grippa]
   - id: cal.1963-09-07.cuba
     when: Sept. 7
     date: '1963-09-07'
@@ -1769,24 +1862,44 @@ entries:
     place: peking
     thread: china-mao-foreign
     also: [australia-new-zealand]
-    c: The Great Hall, afternoon. Mao receives Williams (威廉斯), chairman of the New Zealand Communist Party; Zhao Yimin present. China has serious class struggle; ten years without a rectification; new bourgeois elements, good comrades who changed; only the masses can clean them out. China's history long, with victories and defeats.
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 9, 1963 (and n. 67). Made public: 2013. Names: Mao Zedong, Williams, Zhao Yimin. Check: Williams''s given name (the nianpu gives none).'
+    c: 'The Great Hall, afternoon.{2} Mao receives Williams (威廉斯), chairman of the New Zealand Communist Party;{3} Zhao Yimin present. China has serious class struggle; ten years without a rectification; new bourgeois elements, good comrades who changed;{5} only the masses can clean them out.{6} A base to rely on: in the villages the poorer peasants, in the offices most of the staff and the lower cadres.{8} China''s history long, with victories and defeats.{7} Yu Zhiying 俞志英, of the Central Committee''s offices, is also present.{9}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+      '5': '4'
+      '6': '4'
+      '7': '4'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 9, 1963 (and n. 67). [[w.qian-xiangli-lishi-de-bianju]], 304 (Mao and the New Zealand party chairman, Sept. 9); [[w.qian-xiangli-lishi-de-bianju]], 304 (the masses to be roused from above and below); [[w.qian-xiangli-lishi-de-bianju]], 304; [[w.renmin-ribao]], [Sept. 10, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/10/1/) (Mao receives him). [[w.renmin-ribao]], [Sept. 10, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/10/1/). Made public: 2013. The words: 今天下午 (Sept. 10, 1963, 1). Check: the paper names the visitor with the initial 姆 (M.), and calls him chairman of the New Zealand Communist Party''s national committee. Names: Mao Zedong, Williams, Zhao Yimin. Check: Williams''s given name (the nianpu gives none).'
+    src:
+      c: f109a151
+      rows:
+        - 'w.zedong-mao-zedong-nianpu V, Sept. 9, 1963: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 304: 3, 6, 8'
+        - 'https://cn.govopendata.com/renminribao/1963/09/10/1/: ?'
+        - 'w.renmin-ribao [Sept. 10, 1963, 1]: 9'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:zhao-yimin]
+    time_range:
+      - 1963-09-09T04:00Z
+      - 1963-09-09T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1963-09-09.china-leadership-2
     when: Sept. 9
     date: '1963-09-09'
     place: peking
     thread: china-zhou-foreign
     also: [korea, china-foreign]
-    c: Peking. Zhou Enlai attends the national day reception given by the DPRK Embassy's chargé d'affaires.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 9, 1963); [[w.chen-yi-nianpu]], 984 (Sept. 9, 1963, evening, the Peking Hotel; Chen Yi present); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 9, 1963; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the reception of 郑风珪, the DPRK Embassy''s chargé d''affaires, for the fifteenth anniversary). Names: Zhou Enlai.'
+    c: Peking. Zhou Enlai attends the national day reception given by the DPRK Embassy's chargé d'affaires.{1} Liu Shaoqi 刘少奇, Zhu De 朱德, Deng Xiaoping 邓小平, Peng Zhen 彭真, Chen Yi 陈毅, He Long 贺龙, Kang Sheng 康生 and Luo Ruiqing 罗瑞卿 attend, with a delegation of the Korea–China Friendship Association.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 9, 1963); [[w.chen-yi-nianpu]], 984 (Sept. 9, 1963, evening, the Peking Hotel; Chen Yi present); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 9, 1963; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the reception of 郑风珪, the DPRK Embassy''s chargé d''affaires, for the fifteenth anniversary); [[w.renmin-ribao]], [Sept. 10, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/10/1/). The words: 今晚 (Sept. 10, 1963, 1). Names: Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Peng Zhen, Chen Yi, He Long, Kang Sheng, Luo Ruiqing.'
     src:
-      c: 45dd4641
+      c: 99911cb6
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 371: all'
+        - 'w.zhou-enlai-waijiao-huodong 371: 1'
         - 'w.chen-yi-nianpu 984: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1883: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai]
+        - 'w.renmin-ribao [Sept. 10, 1963, 1]: 2'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:he-long, name:kang-sheng, name:luo-ruiqing]
     time_range:
       - 1963-09-09T11:00Z
       - 1963-09-09T14:00Z
@@ -1858,6 +1971,14 @@ entries:
       - 1963-09-10T02:00Z
     time_band: evening
     time_zone: America/New_York
+  - id: cal.1963-09-09.china-army
+    when: Sept. 9
+    date: '1963-09-09'
+    thread: china-army
+    also: [china-polemic, soviet-union]
+    c: Trans-Baikal. Soviet frontier authorities hold under arms five Chinese military students in the Soviet Union, Capts. Yang Delin 杨德林, Yang Ruiting 杨瑞亭, Xia Zhengxin 夏正昕, Wang Xichun 王希春 and Tang Zonghao 唐宗豪, and send them out of the country.
+    n: '[[w.renmin-ribao]], [Sept. 15, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/15/1/). The words: 九月九日 (Sept. 15, 1963, 1). Check: the place and the hour; the paper names the region only; the paper gives the Chinese side only.'
+    tags: [polity:prc, polity:ussr]
   - id: cal.1963-09-10.economy
     when: Sept. 10
     date: '1963-09-10'
@@ -1965,13 +2086,14 @@ entries:
     date: '1963-09-10'
     place: washington
     thread: china-nuclear-diplomacy
-    c: 'Chiang Ching-kuo with Bundy, Cline present: the test ban treaty alone will not solve the problems. Bundy: the United States puts a high priority on weakening the Chinese Communist regime, "particularly its nuclear growth," and will examine any possibilities advanced;{1} but its aversion to "triggering a major conflict."{2}'
-    n: '[FRUS 1961–63, XXII, doc. 185](https://history.state.gov/historicaldocuments/frus1961-63v22/d185) (draft minutes). [[w.preston-war-council]], 61–62. Names: Bundy, Chiang Ching-kuo, Cline. Check: Preston, 62, quotes Bundy, the "United States is very interested in whether something could be planned"; the minutes FRUS prints do not have those words (Preston''s note, 61 n.26, cites Burr and Richardson, 72–73).'
+    c: 'Chiang Ching-kuo with Bundy, Cline present: the test ban treaty alone will not solve the problems. Bundy: the United States puts a high priority on weakening the Chinese Communist regime, "particularly its nuclear growth," and will examine any possibilities advanced;{1} but its aversion to "triggering a major conflict."{2} Chiang: with American transport and technical support for the raids, the mainland''s nuclear sites can be struck. Bundy: the strike needs careful planning.{3}'
+    n: '[FRUS 1961–63, XXII, doc. 185](https://history.state.gov/historicaldocuments/frus1961-63v22/d185) (draft minutes). [[w.preston-war-council]], 61–62; [[w.qian-xiangli-lishi-de-bianju]], 448 (Bundy "supports" Chiang''s idea but fears a renewed Sino-Soviet alliance and a large conflict); [[w.qian-xiangli-lishi-de-bianju]], 448. Check: FRUS 1961–63, XXII, doc. 186, ¶17 has Chiang Ching-kuo tell Kennedy on Sept. 11 that an airborne raid on the atomic installation at Baotou was discussed "yesterday" and judged feasible, the words naming with whom not declassified; whether that discussion is this talk. Names: Bundy, Chiang Ching-kuo, Cline. Check: Preston, 62, quotes Bundy, the "United States is very interested in whether something could be planned"; the minutes FRUS prints do not have those words (Preston''s note, 61 n.26, cites Burr and Richardson, 72–73).'
     src:
-      c: 8e4ff4dc
+      c: 50b03bb4
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v22/d185: 1, 2'
         - 'w.preston-war-council 61–62: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 448: 3'
     tags: [name:bundy-mcgeorge, name:chiang-ching-kuo, name:cline-ray-s]
     time_range:
       - 1963-09-10T13:00Z
@@ -2193,6 +2315,15 @@ entries:
     c: 'Kang Sheng 康生 and Wu Lengxi 吴冷西 send Mao the revised draft of "On the question of Stalin: second comment on the open letter of the CPSU Central Committee."'
     n: '[[w.jianguo-yilai-mao-zedong]], XVII, 68 n.1 (Sept. 10, 1963). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Kang Sheng and Wu Lengxi, report to Mao Zedong sending the revised draft of "On the question of Stalin: second comment on the open letter of the CPSU Central Committee," Sept. 10, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 68 n.1a). See [[cal.1963-09-06.china-leadership-5]]. Names: Kang Sheng, Wu Lengxi, Mao Zedong.'
     tags: [polity:prc, name:kang-sheng, name:wu-lengxi, name:mao-zedong]
+  - id: cal.1963-09-10.china-army
+    when: Sept. 10
+    date: '1963-09-10'
+    place: naushki
+    thread: china-army
+    also: [china-polemic, soviet-union]
+    c: Naushki. Soviet frontier authorities escort under arms two more Chinese military students, Capts. He Daxiang 何大祥 and Huang Zhenxing 黄振兴, out of the country.
+    n: '[[w.renmin-ribao]], [Sept. 15, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/15/1/). The words: 九月十日 (Sept. 15, 1963, 1). See [[cal.1963-09-09.china-army]]. Check: the hour; the paper gives the Chinese side only.'
+    tags: [polity:prc, polity:ussr]
   - id: cal.1963-09-11.testing
     when: Sept. 11
     date: '1963-09-11'
@@ -2501,10 +2632,91 @@ entries:
     time: 1963-09-10T23:00Z
     thread: china-polemic
     also: [soviet-union, china-mao-foreign]
-    c: 'Mao, 7 a.m., to Kang Sheng 康生: agreed that the second commentary appear on the 13th; some revisions, for Kang to settle.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 63 (Sept. 11, 1963; "十一日上午七时"; printed from the manuscript). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). See [[cal.1963-09-06.china-leadership-5]]. Names: Mao Zedong, Kang Sheng.'
-    tags: [polity:prc, name:mao-zedong, name:kang-sheng]
+    c: 'Mao, 7 a.m., to Kang Sheng 康生: agreed that the second commentary appear on the 13th; some revisions, for Kang to settle.{1} In this last revision he writes in that most Soviet people disapprove of the abuse of Stalin and miss him more and more, and that Khrushchev still dares not show his secret report to the Twentieth Congress to the Soviet people or the socialist camp.{2}'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 63 (Sept. 11, 1963; "十一日上午七时"; printed from the manuscript); [[w.mao-zedong-zhuan]], V, ch. 71 and n.28 (the revision of Sept. 11, the last of three; the second commentary appears Sept. 13). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Mao Zedong 毛泽东, revision of the second commentary, manuscript, Sept. 11, 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.28). See [[cal.1963-09-06.china-leadership-5]]. Names: Mao Zedong, Kang Sheng, Stalin, Khrushchev.'
+    src:
+      c: 4c8ebcfc
+      rows:
+        - 'w.jianguo-yilai-mao-zedong XVII, 63: ?'
+        - 'w.mao-zedong-zhuan V, ch. 71 and n.28: 2'
+    tags: [polity:prc, name:mao-zedong, name:kang-sheng, name:stalin-joseph, name:khrushchev-nikita-s]
     time_zone: Asia/Shanghai
+  - id: cal.1963-09-11.china-nuclear-diplomacy
+    when: Sept. 11
+    date: '1963-09-11'
+    place: washington
+    thread: china-nuclear-diplomacy
+    also: [china]
+    follows:
+      - cal.1963-09-11.china-nuclear-diplomacy-2
+    c: 'Chiang Ching-kuo 蒋经国 with Kennedy, 10 to 10:25 a.m. Kennedy asks whether a raiding party of 300 to 500 could be sent as far as Baotou 包头 without the aircraft being shot down. Chiang: he discussed the proposal with CIA officials "yesterday" and they think it feasible. Kennedy: any action must fit the facts; Washington and Taipei need better intelligence on the mainland, as the Bay of Pigs showed.{1} Forrestal is present. Chiang hands Kennedy a letter from Chiang Kai-shek and asks for five C-130s and landing craft for raids of up to 500 men: the 28 landings since last October have disrupted the Communists, and more and larger ones would disrupt them more; Chiang Kai-shek would seize one or more provinces south of the Yangtze when the time is ripe, and deny the Communists respite. Kennedy: both wish to weaken and if possible destroy the regime, but the United States will not join operations whose part in them would become known and which would fail; the request for ships and planes will be studied, and U.S. and Nationalist officials will work together on intelligence.{2} Kennedy thanks Chiang for the Republic of China''s signing of the test ban treaty.{3}'
+    n: '[FRUS 1961–63, XXII: Northeast Asia, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v22/d186), 387–92 (memorandum of conversation, Sept. 11, 10–10:25 a.m.; Top Secret; drafted by Popple, approved in the White House Sept. 20; Kennedy Library, National Security Files, Countries Series, China; the hour of ending from Kennedy''s Appointment Book). [[w.qian-xiangli-lishi-de-bianju]], 448 (the Baotou question and Chiang''s answer, with "CIA officials"; Kennedy on intelligence and the Bay of Pigs; it calls the talk a long meeting). The hour is the record''s: FRUS 1961–63, XXII, doc. 186, 387, heads it "Washington, September 11, 1963, 10–10:25 a.m.", the end taken from Kennedy''s Appointment Book, where Qian (448) has a long meeting. Made public: FRUS 1961–63, XXII (1996). Check: whether the discussion "yesterday" of FRUS 1961–63, XXII, doc. 186, ¶17, where the words naming with whom are not declassified, is the talk with Bundy and Cline of Sept. 10 ([[cal.1963-09-10.china]]); Qian''s "CIA officials" (448) is not in FRUS''s text. The order: after [[cal.1963-09-11.china-nuclear-diplomacy-2]], the briefing memoranda come before the meeting they brief (FRUS 1961–63, XXII, doc. 186 n.0). To check: the briefing memoranda for the meeting (Kennedy Library, National Security Files, Countries Series, China, and President''s Office Files, China Security, 1962–1963, Memoranda for Meeting with Chiang Ching-kuo; cited by doc. 186 n.0). See [[cal.1963-09-10.china]]. Names: Chiang Ching-kuo, Kennedy, Forrestal, Chiang Kai-shek.'
+    src:
+      c: a2ec6e49
+      rows:
+        - 'w.qian-xiangli-lishi-de-bianju 448: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v22/d186: 1, 2, 3'
+    tags: [polity:us, polity:roc, name:chiang-ching-kuo, name:kennedy-john-f, name:forrestal-michael-v, name:chiang-kai-shek]
+    time_range:
+      - 1963-09-11T14:00Z
+      - 1963-09-11T14:25Z
+    time_zone: America/New_York
+    range_basis: record
+  - id: cal.1963-09-11.china-2
+    when: By Sept. 11
+    date: '1963-09-11'
+    thread: china
+    also: [china-nuclear-diplomacy]
+    c: 'Nationalist raids on the mainland since October 1962: 28, by teams of six to 28 men, most of them recent refugees from the areas raided. "Half of four teams" return to Taiwan; all the others are casualties, a rate of 85 percent. By Chiang Ching-kuo''s account to Kennedy, Sept. 11.'
+    n: '[FRUS 1961–63, XXII: Northeast Asia, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v22/d186), 388 (¶5; Chiang Ching-kuo to Kennedy, Sept. 11: "Since last October, 28 raids had been carried out"; Top Secret; drafted by Popple, approved in the White House Sept. 20; Kennedy Library, National Security Files, Countries Series, China). Made public: FRUS 1961–63, XXII (1996). See [[cal.1962-10.china]]. Names: Chiang Ching-kuo, Kennedy. Check: the days of the raids; the record gives only "since last October", as reported Sept. 11, 1963; how many men "half of four teams" were, which the record does not say.'
+    tags: [polity:roc, polity:prc, polity:us, name:chiang-ching-kuo, name:kennedy-john-f, ok:fields-place]
+  - id: cal.1963-09-11.china-3
+    when: By Sept. 11
+    date: '1963-09-11'
+    thread: china
+    also: [china-nuclear-diplomacy]
+    c: 205 officers and men are rewarded for their part in the operations against the Nationalist team landed July 28, by Chinese Communist radio, as Chiang Ching-kuo gives it to Kennedy, Sept. 11.
+    n: '[FRUS 1961–63, XXII: Northeast Asia, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v22/d186), 388 (¶5; Chiang Ching-kuo to Kennedy, Sept. 11: "205 officers and men were later rewarded for their part in the operations against the raiders"; Top Secret; Kennedy Library, National Security Files, Countries Series, China). To check: the Chinese Communist broadcasts (not named). See [[cal.1963-07-28.china]]. Names: Chiang Ching-kuo, Kennedy. Check: the day; the record says only "later", as reported Sept. 11; who gave the rewards.'
+    tags: [polity:prc, polity:roc, name:chiang-ching-kuo, name:kennedy-john-f]
+  - id: cal.1963-09-11.china
+    when: By Sept. 11
+    date: '1963-09-11'
+    thread: china
+    also: [china-nuclear-diplomacy]
+    c: An aide-memoire addressed to Kennedy, additional to Chiang Kai-shek's letter of Sept. 5, elaborates on the letter's memorandum on guerrilla airdrops and commando raids. It asks the U.S. Government to provide transport for sea and airdrop operations and to hasten delivery of weapons and equipment already allocated and approved but not yet delivered.
+    n: '[FRUS 1961–63, XXII: Northeast Asia, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v22/d186), 387 n.1 (an "additional aide-memoire addressed to Kennedy"; Kennedy Library, President''s Office Files, China Security, 1962–1963, Memoranda for Meeting with Chiang Ching-kuo; not printed). Made public: FRUS 1961–63, XXII (1996). To check: the aide-memoire (see the Supplement to FRUS 1961–63, XXII, which the Historian''s site lists as being digitized). See [[cal.1963-09-05.china]]. Names: Chiang Kai-shek, Kennedy. Check: the day; the record gives none, and files the aide-memoire with the memoranda for the meeting with Chiang Ching-kuo of Sept. 11. Check: the author; the record does not name him.'
+    tags: [polity:roc, polity:us, vis:only:us+roc, name:chiang-kai-shek, name:kennedy-john-f]
+  - id: cal.1963-09-11.china-moscow
+    when: By Sept. 11
+    date: '1963-09-11'
+    thread: china-moscow
+    also: [china-nuclear-diplomacy]
+    c: Soviet military aid to China has been discontinued, by Chiang Kai-shek's views as Chiang Ching-kuo gives them to Kennedy, Sept. 11.
+    n: '[FRUS 1961–63, XXII: Northeast Asia, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v22/d186), 388 (¶4; memorandum of conversation, Sept. 11, 1963; Top Secret; drafted by Popple, approved in the White House Sept. 20; Kennedy Library, National Security Files, Countries Series, China; Chiang: "Even though Soviet military aid has been discontinued, the Chinese Communists will be able to consolidate"). Made public: FRUS 1961–63, XXII (1996). See [[cal.1960-07.china]]. Names: Chiang Kai-shek, Chiang Ching-kuo, Kennedy. Check: the day it ended; the record gives none, so by Sept. 11; whether it is the cut of Soviet military aid of July 1960 or a later stop.'
+    tags: [polity:ussr, polity:prc, polity:roc, polity:us, name:chiang-kai-shek, name:chiang-ching-kuo, name:kennedy-john-f, ok:fields-place]
+  - id: cal.1963-09-11.china-nuclear-diplomacy-2
+    when: By Sept. 11
+    date: '1963-09-11'
+    thread: china-nuclear-diplomacy
+    c: Briefing memoranda are prepared for Kennedy's meeting with Chiang Ching-kuo.
+    n: '[FRUS 1961–63, XXII: Northeast Asia, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v22/d186) n.0 (the source note: "Briefing memoranda for the meeting are" in the Kennedy Library, National Security Files, Countries Series, China, and President''s Office Files, China Security, 1962–1963, Memoranda for Meeting with Chiang Ching-kuo). Made public: FRUS 1961–63, XXII (1996). To check: the briefing memoranda (Kennedy Library, National Security Files, Countries Series, China; President''s Office Files, China Security, 1962–1963, Memoranda for Meeting with Chiang Ching-kuo; cited by FRUS 1961–63, XXII, doc. 186 n.0, which points to the volume''s Supplement). See [[cal.1963-09-11.china]]. Names: Kennedy, Chiang Ching-kuo. Check: the day, the authors and the number; the record gives none, so by Sept. 11.'
+    tags: [polity:us, polity:roc, vis:only:us, name:kennedy-john-f, name:chiang-ching-kuo, ok:fields-place]
+  - id: cal.1963-09-11.china-4
+    when: By Sept. 11
+    date: '1963-09-11'
+    thread: china
+    also: [china-nuclear-diplomacy]
+    c: The Nationalists hold four C-123s that they are not using, by Chiang Ching-kuo's word to Kennedy, Sept. 11.
+    n: '[FRUS 1961–63, XXII: Northeast Asia, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v22/d186), 390–91 (¶15; memorandum of conversation, Sept. 11, 1963, 10–10:25 a.m.; Top Secret; drafted by Popple, approved in the White House Sept. 20; Kennedy Library, National Security Files, Countries Series, China; Chiang: "the four C-123''s which it now has, but is not using," to be used with five more C-130s and landing craft over the next 12 to 18 months). Made public: FRUS 1961–63, XXII (1996). See [[cal.1963-09-11.china-nuclear-diplomacy]]. Names: Chiang Ching-kuo, Kennedy. Check: the day the planes came to the Nationalists, which the record does not give, so by Sept. 11; the page, since the online text has no marker for p. 391.'
+    tags: [polity:roc, polity:us, name:chiang-ching-kuo, name:kennedy-john-f, ok:fields-place, ok:fields-time]
+  - id: cal.1963-09-11.china-5
+    when: By Sept. 11
+    date: '1963-09-11'
+    thread: china
+    also: [china-nuclear-diplomacy]
+    c: The Nationalists' intelligence on the mainland rests to a considerable extent on persons travelling to and from it and on clandestine correspondence, by Chiang Ching-kuo's word to Kennedy, Sept. 11. The record withholds a line and a half on the number of their agents there.
+    n: '[FRUS 1961–63, XXII: Northeast Asia, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v22/d186), 389 (¶10; memorandum of conversation, Sept. 11, 1963, 10–10:25 a.m.; Top Secret; drafted by Popple, approved in the White House Sept. 20; Kennedy Library, National Security Files, Countries Series, China; Chiang: "The GRC depends to a considerable extent on persons travelling to and from the mainland and on clandestine correspondence for intelligence"; "1½ lines of source text not declassified"). Made public: FRUS 1961–63, XXII (1996). See [[cal.1963-09-11.china-nuclear-diplomacy]]. Names: Chiang Ching-kuo, Kennedy. Check: since when; the record gives no day, so by Sept. 11.'
+    tags: [polity:roc, polity:us, name:chiang-ching-kuo, name:kennedy-john-f, ok:fields-place, ok:fields-time]
   - id: cal.1963-09-12.vietnam
     when: Sept. 12
     date: '1963-09-12'
@@ -2843,25 +3055,25 @@ entries:
     date: '1963-09-13'
     thread: china-polemic
     also: [soviet-union, china-mao-foreign]
-    c: 'Mao revises the second commentary on the Soviet open letter three times (early to mid-September), retitled "On the question of Stalin": the Stalin question a great question the world over, which stirred every class and is still argued;{1} no verdict is likely this century.{2} He adds Liu Shaoqi''s name beside his own: "Chinese Marxist-Leninists as represented by Comrade Mao Zedong and Comrade Liu Shaoqi."{3} He writes in its closing words of advice to Khrushchev: turn back from the wholly wrong road to the road of Marxism-Leninism.{4}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 13, 1963 (the entry for early and mid-Sept.). [[w.zhou-enlai-nianpu-1949]], II, 583 (Sept. 1963: the nianpu notes that to set out its differing views the Renmin ribao and Hongqi jointly published, after discussion by the Center, commentary articles, nine by July 1964, opening the open polemic; a note gives the CPSU Central Committee''s open letter of July 14 as the cause); [[w.lengxi-shinian-lunzhan-1956-1966]], 645–646 (Mao made the most changes of the second commentary and wrote its opening himself: the Stalin question a world question, no verdict likely in this century); [[w.jianguo-yilai-mao-zedong]], XVII, 63–68 (Sept. 11, 1963; Mao''s note of Sept. 11, 7 a.m., to Kang Sheng: agreed to print on the 13th, some revisions, to be settled by Kang; his revisions run through the drafts of Sept. 2, 5 and 10, whose title "Why be willing to be Stalin''s enemy?" he changed to "On the question of Stalin"; the passage that no verdict on Stalin is likely this century); [[w.mao-zedong-zhuan]], V, ch. 71 (Mao revises the second commentary three times: Sept. 2 draft (retitled "On the question of Stalin," new opening), Sept. 5 draft (two sentences added on Luxemburg and Bebel), Sept. 11 final (a passage on the Soviet people and Khrushchev''s secret report); in the Sept. 2 draft names Liu Shaoqi beside his own). [[w.jianguo-yilai-mao-zedong]], XVII, 68. Made public: 1997. To check: Kang Sheng and Wu Lengxi, report to Mao Zedong sending the revised draft of "On the question of Stalin: second comment on the open letter of the CPSU Central Committee," Sept. 10, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 68 n.1a); Draft of the second comment on the CPSU open letter, "Why be willing to be Stalin''s enemy?", Sept. 2, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 68 n.1b); Draft of the second comment on the CPSU open letter, Sept. 5, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 68 n.1c); Mao Zedong 毛泽东, revision of the draft of Sept. 2 of the second commentary on the open letter of the CPSU Central Committee 《关于斯大林问题》 (manuscript 手稿), Sept. 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.26); Mao Zedong 毛泽东, revision of the draft of Sept. 5 of the second commentary 《关于斯大林问题》 (manuscript 手稿), Sept. 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.27); Mao Zedong 毛泽东, revision of the revised draft of the second commentary 《关于斯大林问题》 (manuscript 手稿), Sept. 11, 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.28). See [[cal.1963-09-06.china-leadership-5]]. Names: Mao Zedong, Liu Shaoqi, Khrushchev. Check: the days of the revision; the nianpu gives early to mid-September, and Sept. 13 is the day of printing ([[w.lengxi-shinian-lunzhan-1956-1966]], 645).'
+    c: 'Mao revises the second commentary on the Soviet open letter three times, early to mid-September: the drafts of Sept. 2, Sept. 5 and Sept. 10, the last on Sept. 11.{1} He writes in its closing words of advice to Khrushchev: turn back from the wholly wrong road to the road of Marxism-Leninism.{4}'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 13, 1963 (the entry for early and mid-Sept.). [[w.zhou-enlai-nianpu-1949]], II, 583 (Sept. 1963: the nianpu notes that to set out its differing views the Renmin ribao and Hongqi jointly published, after discussion by the Center, commentary articles, nine by July 1964, opening the open polemic; a note gives the CPSU Central Committee''s open letter of July 14 as the cause); [[w.lengxi-shinian-lunzhan-1956-1966]], 645–646 (Mao made the most changes of the second commentary and wrote its opening himself: the Stalin question a world question, no verdict likely in this century); [[w.jianguo-yilai-mao-zedong]], XVII, 63–68 (Sept. 11, 1963; Mao''s note of Sept. 11, 7 a.m., to Kang Sheng: agreed to print on the 13th, some revisions, to be settled by Kang; his revisions run through the drafts of Sept. 2, 5 and 10, whose title "Why be willing to be Stalin''s enemy?" he changed to "On the question of Stalin"; the passage that no verdict on Stalin is likely this century); [[w.mao-zedong-zhuan]], V, ch. 71 (Mao revises the second commentary three times: Sept. 2 draft (retitled "On the question of Stalin," new opening), Sept. 5 draft (two sentences added on Luxemburg and Bebel), Sept. 11 final (a passage on the Soviet people and Khrushchev''s secret report); in the Sept. 2 draft names Liu Shaoqi beside his own). [[w.jianguo-yilai-mao-zedong]], XVII, 68. Made public: 1997. To check: Kang Sheng and Wu Lengxi, report to Mao Zedong sending the revised draft of "On the question of Stalin: second comment on the open letter of the CPSU Central Committee," Sept. 10, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 68 n.1a); Draft of the second comment on the CPSU open letter, "Why be willing to be Stalin''s enemy?", Sept. 2, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 68 n.1b); Draft of the second comment on the CPSU open letter, Sept. 5, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 68 n.1c); Mao Zedong 毛泽东, revision of the draft of Sept. 2 of the second commentary on the open letter of the CPSU Central Committee 《关于斯大林问题》 (manuscript 手稿), Sept. 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.26); Mao Zedong 毛泽东, revision of the draft of Sept. 5 of the second commentary 《关于斯大林问题》 (manuscript 手稿), Sept. 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.27); Mao Zedong 毛泽东, revision of the revised draft of the second commentary 《关于斯大林问题》 (manuscript 手稿), Sept. 11, 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.28). See [[cal.1963-09-06.china-leadership-5]]. The revisions of the drafts of Sept. 2 and Sept. 5, with their words, are entries of their own, each dated by its own record (the Mao zhuan, ch. 71 nn.26, 27; R17). Names: Mao Zedong, Khrushchev. Check: the days of the revision; the nianpu gives early to mid-September, and Sept. 13 is the day of printing ([[w.lengxi-shinian-lunzhan-1956-1966]], 645).'
     src:
-      c: 9cd56eda
+      c: f95c713e
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Sept. 13, 1963: ?'
         - 'w.zhou-enlai-nianpu-1949 II, 583: ?'
-        - 'w.lengxi-shinian-lunzhan-1956-1966 645–646: 1, 2'
-        - 'w.jianguo-yilai-mao-zedong XVII, 63–68: 1, 2'
-        - 'via w.jianguo-yilai-mao-zedong XVII, 68 n.1a: 1, 2'
-        - 'via w.jianguo-yilai-mao-zedong XVII, 68 n.1b: 1, 2'
-        - 'via w.jianguo-yilai-mao-zedong XVII, 68 n.1c: 1, 2'
-        - 'via w.jianguo-yilai-mao-zedong XVII, 68 n.2: 1, 2'
-        - 'w.mao-zedong-zhuan V, ch. 71: 1, 2, 3'
-        - 'via w.mao-zedong-zhuan V, ch.71 n.26: 1, 2, 3'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 645–646: 1'
+        - 'w.jianguo-yilai-mao-zedong XVII, 63–68: 1'
+        - 'via w.jianguo-yilai-mao-zedong XVII, 68 n.1a: 1'
+        - 'via w.jianguo-yilai-mao-zedong XVII, 68 n.1b: 1'
+        - 'via w.jianguo-yilai-mao-zedong XVII, 68 n.1c: 1'
+        - 'via w.jianguo-yilai-mao-zedong XVII, 68 n.2: 1'
+        - 'w.mao-zedong-zhuan V, ch. 71: 1'
+        - 'via w.mao-zedong-zhuan V, ch.71 n.26: 1'
         - 'via w.mao-zedong-zhuan V, ch.71 n.27: 1'
         - 'via w.mao-zedong-zhuan V, ch.71 n.28: 1'
         - 'w.jianguo-yilai-mao-zedong XVII, 68: 4'
-    tags: [polity:prc, polity:ussr, name:mao-zedong, vis:only:prc, name:liu-shaoqi, name:khrushchev-nikita-s]
+    tags: [polity:prc, polity:ussr, name:mao-zedong, vis:only:prc, name:khrushchev-nikita-s]
   - id: cal.1963-09-13.china-leadership-2
     when: Sept. 13
     date: '1963-09-13'
@@ -2888,7 +3100,7 @@ entries:
     thread: china-polemic
     also: [soviet-union]
     c: Peking.{1} The *Renmin ribao* and *Hongqi* print the second commentary on the CPSU Open Letter, "On the question of Stalin."{2} Built on a speech of the delegation at the Moscow talks in July, it weighs Stalin's merits and faults, the merits the greater, and says China defends Stalin against Khrushchev's wholesale negation, quoting Khrushchev's own past praise of him.{3}
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 645–650 (Sept. 13; the faults weighed on the views of Mao and Zhou Enlai, some of principle, some in the work; China''s defense of Stalin said plainly on Deng Xiaoping''s view); [[w.macfarquhar-origins-of-the-cultural]], III, 361 (the second group''s topic, the question of Stalin); [[w.mao-zedong-zhuan]], V, ch. 71 (Sept. 13 the second commentary, "On the question of Stalin," printed). To check: the commentary, *Renmin ribao*, Sept. 13, 1963 (the text); [[w.xiuquan-huiyi-yu-huainian]], 375 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 361 n.82). See [[cal.1963-09-06.china-leadership-5]], [[cal.1963-09-13.china-leadership]]. Names: Khrushchev.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 645–650 (Sept. 13; the faults weighed on the views of Mao and Zhou Enlai, some of principle, some in the work; China''s defense of Stalin said plainly on Deng Xiaoping''s view); [[w.macfarquhar-origins-of-the-cultural]], III, 361 (the second group''s topic, the question of Stalin); [[w.mao-zedong-zhuan]], V, ch. 71 (Sept. 13 the second commentary, "On the question of Stalin," printed). [[w.qian-xiangli-lishi-de-bianju]], 359 (the second commentary). To check: the commentary, *Renmin ribao*, Sept. 13, 1963 (the text); [[w.xiuquan-huiyi-yu-huainian]], 375 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 361 n.82). See [[cal.1963-09-06.china-leadership-5]], [[cal.1963-09-13.china-leadership]]. Names: Khrushchev.'
     src:
       c: 1ba314f8
       rows:
@@ -2896,6 +3108,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 361: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 361 n.82: 2'
         - 'w.mao-zedong-zhuan V, ch. 71: 2'
+        - 'w.qian-xiangli-lishi-de-bianju 359: 2'
     tags: [polity:prc, name:khrushchev-nikita-s]
   - id: cal.1963-09-13.china
     when: Sept. 13
@@ -2969,6 +3182,13 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 290: all'
     tags: [polity:prc, name:peng-zhen, name:jiang-qing, vis:only:prc]
+  - id: cal.1963-09-13.china-nuclear-diplomacy
+    when: Sept. 13
+    date: '1963-09-13'
+    thread: china-nuclear-diplomacy
+    c: Rusk meets Chiang Ching-kuo.
+    n: '[FRUS 1961–63, XXII: Northeast Asia, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v22/d186) n.0 (Rusk "met with Chiang on September 13"; a memorandum of the conversation is in Department of State, Central Files, POL 2 CHINA; see the Supplement to FRUS 1961–63, XXII, which the Historian''s site lists as being digitized). Made public: FRUS 1961–63, XXII (1996). To check: the memorandum of conversation. See [[cal.1963-09-11.china-nuclear-diplomacy]]. Names: Rusk, Chiang Ching-kuo. Check: the subject, the hour and the place; FRUS gives the day only.'
+    tags: [polity:us, polity:roc, name:rusk-dean, name:chiang-ching-kuo]
   - id: cal.1963-09-14.elections-1964
     when: Sept. 14
     date: '1963-09-14'
@@ -3006,10 +3226,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [korea, china-foreign]
-    c: Peking.{1} Zhou Enlai, with Soong Ching Ling, Dong Biwu, Zhu De and Deng Xiaoping, goes to the railway station to see off Liu Shaoqi, leaving for a visit to Korea.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 14, 1963); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 580 (Sept. 14, 1963; Liu leaves Peking by train for Korea with Lin Feng, then vice-chairman of the NPC Standing Committee, and Ye Jianying, then vice-chairman of the National Defense Council, and others); [[w.yang-shangkun-riji]], II, 314 (Sept. 14, 1963; Yang at the railway station at 10 a.m. to see Liu''s party off to Korea); [[w.chen-yi-nianpu]], 985 (Sept. 14, 1963, morning; Chen Yi at the Peking station); [[w.peng-zhen-nianpu-1902]], IV, 290 (Sept. 14, 1963; Peng Zhen, with Soong Ching-ling, Dong Biwu, Zhou Enlai, Zhu De, Deng Xiaoping and others, at the station seeing off Liu Shaoqi and his party to Korea); [[w.liu-jixian-ye-jianying-nianpu]], II, 902 (Sept. 14, 1963; Ye Jianying 叶剑英 and Lin Feng 林枫 go with Liu Shaoqi 刘少奇 by train from Peking 北京 for Korea); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 14, 1963; Zhu De 朱德, with Soong Ching Ling 宋庆龄, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the Peking station 北京站 to see off Liu Shaoqi 刘少奇 for his visit to Korea). Names: Zhou Enlai, Dong Biwu, Zhu De, Deng Xiaoping, Liu Shaoqi, Song Qingling.'
+    c: Peking.{1} Zhou Enlai, with Soong Ching Ling, Dong Biwu, Zhu De and Deng Xiaoping, goes to the railway station to see off Liu Shaoqi, leaving for a visit to Korea.{2} He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Tan Zhenlin 谭震林, Luo Ruiqing 罗瑞卿 and others see him off too; he leaves by special train in the morning.{3}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 14, 1963); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 580 (Sept. 14, 1963; Liu leaves Peking by train for Korea with Lin Feng, then vice-chairman of the NPC Standing Committee, and Ye Jianying, then vice-chairman of the National Defense Council, and others); [[w.yang-shangkun-riji]], II, 314 (Sept. 14, 1963; Yang at the railway station at 10 a.m. to see Liu''s party off to Korea); [[w.chen-yi-nianpu]], 985 (Sept. 14, 1963, morning; Chen Yi at the Peking station); [[w.peng-zhen-nianpu-1902]], IV, 290 (Sept. 14, 1963; Peng Zhen, with Soong Ching-ling, Dong Biwu, Zhou Enlai, Zhu De, Deng Xiaoping and others, at the station seeing off Liu Shaoqi and his party to Korea); [[w.liu-jixian-ye-jianying-nianpu]], II, 902 (Sept. 14, 1963; Ye Jianying 叶剑英 and Lin Feng 林枫 go with Liu Shaoqi 刘少奇 by train from Peking 北京 for Korea); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 14, 1963; Zhu De 朱德, with Soong Ching Ling 宋庆龄, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the Peking station 北京站 to see off Liu Shaoqi 刘少奇 for his visit to Korea); [[w.renmin-ribao]], [Sept. 15, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/15/1/). The words: 今天上午 (Sept. 15, 1963, 1). Names: Zhou Enlai, Dong Biwu, Zhu De, Deng Xiaoping, Liu Shaoqi, Song Qingling, He Long, Chen Yi, Li Xiannian, Tan Zhenlin, Luo Ruiqing.'
     src:
-      c: ae5cce3e
+      c: 01d5678c
       rows:
         - 'w.zhou-enlai-waijiao-huodong 371: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 580: 2'
@@ -3018,7 +3238,8 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 290: ?'
         - 'w.liu-jixian-ye-jianying-nianpu II, 902: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1883: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:dong-biwu, name:zhu-de, name:deng-xiaoping, name:liu-shaoqi, name:song-qingling]
+        - 'w.renmin-ribao [Sept. 15, 1963, 1]: 3'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:dong-biwu, name:zhu-de, name:deng-xiaoping, name:liu-shaoqi, name:song-qingling, name:he-long, name:chen-yi, name:li-xiannian, name:tan-zhenlin, name:luo-ruiqing]
     time_range:
       - 1963-09-13T22:00Z
       - 1963-09-14T04:00Z
@@ -3047,6 +3268,15 @@ entries:
     c: Chen Yun 陈云 goes from Jinan 济南 to Suzhou 苏州.
     n: '[[w.chen-yun-nianpu-xiuding]], III, 142. Names: Chen Yun.'
     tags: [polity:prc, name:chen-yun]
+  - id: cal.1963-09-14.china-army
+    when: Sept. 14
+    date: '1963-09-14'
+    place: peking
+    thread: china-army
+    also: [china-polemic, soviet-union]
+    c: Peking 北京. Luo Ruiqing 罗瑞卿, Vice-Premier and Chief of the General Staff, receives seven Chinese military students in the Soviet Union whom the Soviet frontier authorities held under arms and sent out of the country, five in Trans-Baikal on Sept. 9 and two at Naushki on Sept. 10. He talks with them, praises their firm stand and consoles them. Xiao Hua 萧华 and Zhang Zongxun 张宗逊 sit in.
+    n: '[[w.renmin-ribao]], [Sept. 15, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/15/1/). The words: 今天 (Sept. 15, 1963, 1). Names: Luo Ruiqing, Xiao Hua, Zhang Zongxun. Check: the hour; the paper gives only the day.'
+    tags: [polity:prc, name:luo-ruiqing, name:xiao-hua, name:zhang-zongxun]
   - id: cal.1963-09-15.alabama
     when: Sept. 15
     date: '1963-09-15'
@@ -3550,6 +3780,14 @@ entries:
     n: 'The hour and the room: [Meeting Tape 111.3, Sept. 17, 1963, 5:45 p.m., Cabinet Room](https://prde.upress.virginia.edu/conversations/4003063) (PRDE only; the catalogue''s entry, the recording not heard). [[w.selverstone-kennedy-withdrawal]], 158–59. To check: Meeting Tape 111, Sept. 17, 1963, POF, Presidential Recordings, JFKL (cited by [[w.selverstone-kennedy-withdrawal]], 159 n.59). See [[cal.1963-09-17.vietnam]]. Names: Kennedy, McNamara, Taylor, Lodge.'
     tags: [name:kennedy-john-f, name:mcnamara-robert-s, name:taylor-maxwell, name:lodge-henry-cabot]
     time_zone: America/New_York
+  - id: cal.1963-09-17.europe-and-the-alliance-federal-republic
+    when: Sept. 17
+    date: '1963-09-17'
+    place: augsburg
+    thread: europe-and-the-alliance-federal-republic
+    c: 'Augsburg, the Amtsgericht. The trial of two men for attempted abortion is adjourned without a date after their counsel complain that the case rests on a breach of telecommunications secrecy: a postal assistant, cutting into a hand-connected call to Berlin as the rules allowed to test the line, heard a crime arranged and reported it.'
+    n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.8 and TOP 2 (the Post Minister tells the Cabinet of the case; the editors cite *Die Welt* and the *Frankfurter Rundschau* of Sept. 18, 1963). To check: the two papers of Sept. 18, 1963. Check: the hour.'
+    tags: [polity:de, ok:fields-place]
   - id: cal.1963-09-18.cuba
     when: Sept. 18
     date: '1963-09-18'
@@ -3946,8 +4184,17 @@ entries:
     date: '1963-09-19'
     thread: china-zhou
     also: [china-agriculture]
-    c: 'Zhou Enlai at the Central work conference on several important home questions: grain, cotton, relief, the plan. After two years of adjustment an all-round recovery has begun; this year''s disasters show farming still at nature''s mercy; strive for fast, prepare for slow; proportions not to be copied. Because of the disasters the grain plan changes: purchase more than reported, sales less, transfers up of 6.8 billion jin as before. Relief: production first, then collective effort, then state aid. The 1964 plan leaves a gap of about 1.5 billion yuan, to be raised from bureaucracy by a great purge.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 580 (Sept. 19, 1963); [[w.jian-zhou-enlai]], 488 (Sept. 19: with the improvement it is easy to grow overoptimistic; China still backward). Continues 581. Made public: 1997. Names: Zhou Enlai.'
+    c: 'Zhou Enlai at the Central work conference on several important home questions: grain, cotton, relief, the plan.{2} After two years of adjustment an all-round recovery has begun; this year''s disasters show farming still at nature''s mercy; strive for fast, prepare for slow; proportions not to be copied. Because of the disasters the grain plan changes: purchase more than reported, sales less, transfers up of 6.8 billion jin as before. Relief: production first, then collective effort, then state aid. The 1964 plan leaves a gap of about 1.5 billion yuan, to be raised from bureaucracy by a great purge.{3} Three more years of adjustment, also to clear the debt to the Soviet Union; the Third Five-Year Plan from 1966.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 580 (Sept. 19, 1963); [[w.jian-zhou-enlai]], 488 (Sept. 19: with the improvement it is easy to grow overoptimistic; China still backward); [[w.qian-xiangli-lishi-de-bianju]], 308 (Zhou Enlai at the Central Work Conference, on the disasters); [[w.qian-xiangli-lishi-de-bianju]], 308. Continues 581. Made public: 1997. Names: Zhou Enlai.'
+    src:
+      c: d3966045
+      rows:
+        - 'w.zhou-enlai-nianpu-1949 II, 580: ?'
+        - 'w.jian-zhou-enlai 488: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 308: 2, 4'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
   - id: cal.1963-09-19.china-leadership-2
     when: Sept. 19
@@ -4339,6 +4586,14 @@ entries:
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1883. The words: 晚九时，到春耦斋和毛泽东谈话 (1883). Made public: 2016. The order: after [[cal.1963-09-21.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1883, its order on the page). Names: Zhu De, Mao Zedong.'
     tags: [polity:prc, name:zhu-de, name:mao-zedong, vis:only:prc]
     time_zone: Asia/Shanghai
+  - id: cal.1963-09-21.soviet-union
+    when: Sept. 21
+    date: '1963-09-21'
+    thread: soviet-union
+    also: [china-polemic]
+    c: The Soviet government issues a statement; by the Chinese embassy's reading of Sept. 25, an answer to China's statement of Sept. 1.
+    n: '[[w.mao-zedong-zhuan]], V, ch. 71 (Sept. 21: the Soviet government''s statement; the embassy''s reading of it in its report of Sept. 25; no text, hour or note). To check: the Soviet government''s statement of Sept. 21, 1963, its text. See [[cal.1963-09-01.china]].'
+    tags: [polity:ussr, polity:prc, ok:fields-time, ok:fields-place]
   - id: cal.1963-09-22.press-and-broadcasting
     when: Sept. 22
     date: '1963-09-22'
@@ -5270,6 +5525,14 @@ entries:
     c: Near Wujiahuayuan 吴家花园, Peking 北京. Walking by the rice fields to the west, Peng Dehuai 彭德怀 recalls the hard labor of his years before 1949.
     n: '[[w.peng-dehuai-nianpu]], 779. Made public: 1998. Names: Peng Dehuai.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai]
+  - id: cal.1963-09-25.china-polemic
+    when: Sept. 25
+    date: '1963-09-25'
+    thread: china-polemic
+    also: [soviet-union]
+    c: The Chinese embassy in the Soviet Union 中国驻苏联大使馆 sends the Center its analysis of the Soviet government's statement of Sept. 21. By its reading the statement answers China's of Sept. 1 and tries to answer China's recent disclosures; the Soviet side fears the publication of internal documents, a sign of a weak stand. The Soviet leaders' recent concentrated attacks on China as a splitter prepare a full split; Moscow builds opinion in the movement for a "cease-fire" and "negotiation," to stop China's new offensive against revisionism and to put the blame on China.
+    n: '[[w.mao-zedong-zhuan]], V, ch. 71 (Sept. 25: the embassy''s report to the Center; no hour, writer or note). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 71). See [[cal.1963-09-21.soviet-union]].'
+    tags: [polity:prc, polity:ussr, ok:fields-time, ok:fields-place]
   - id: cal.1963-09-26.vietnam-congress
     when: Sept. 26
     date: '1963-09-26'
@@ -5359,7 +5622,7 @@ entries:
     thread: china-polemic
     also: [soviet-union, yugoslavia]
     c: Peking.{1} The *Renmin ribao* and *Hongqi* print the third commentary, "Is Yugoslavia a socialist country?"{2} It says Yugoslavia's leaders, having taken part in the Moscow meeting of 1957, then issued a programme against its Declaration; and that Khrushchev takes Yugoslavia as the model for his own revisionist line.{3}
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 650–651 (Sept. 26; Wu''s later view that its analysis of the Yugoslav facts was inaccurate and some of its wording went too far, while its points on the nature of the state and on "peaceful evolution" kept their worth); [[w.macfarquhar-origins-of-the-cultural]], III, 361 (the third group''s topic, whether Yugoslavia is a socialist country); [[w.mao-zedong-zhuan]], V, ch. 71 (Sept. 26 the third commentary, "Is Yugoslavia a socialist country?"). To check: the commentary, *Renmin ribao*, Sept. 26, 1963 (the text); [[w.xiuquan-huiyi-yu-huainian]], 375 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 361 n.82). Names: Khrushchev.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 650–651 (Sept. 26; Wu''s later view that its analysis of the Yugoslav facts was inaccurate and some of its wording went too far, while its points on the nature of the state and on "peaceful evolution" kept their worth); [[w.macfarquhar-origins-of-the-cultural]], III, 361 (the third group''s topic, whether Yugoslavia is a socialist country); [[w.mao-zedong-zhuan]], V, ch. 71 (Sept. 26 the third commentary, "Is Yugoslavia a socialist country?"). [[w.qian-xiangli-lishi-de-bianju]], 359 (the third commentary). To check: the commentary, *Renmin ribao*, Sept. 26, 1963 (the text); [[w.xiuquan-huiyi-yu-huainian]], 375 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 361 n.82). Names: Khrushchev.'
     src:
       c: 9a33baa1
       rows:
@@ -5367,6 +5630,11 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 361: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 361 n.82: 2'
         - 'w.mao-zedong-zhuan V, ch. 71: 2'
+        - 'w.qian-xiangli-lishi-de-bianju 359: 2'
+    gloss:
+      title: Commentary
+      text:
+        - '*Mao Zedong zhuan* (2011): the third commentary greatly affected Mao''s view of the home scene and the Party; it pushed his theses on class struggle under socialism further to the "left" ([[w.mao-zedong-zhuan]], V, ch. 71).'
     tags: [polity:prc, name:khrushchev-nikita-s]
   - id: cal.1963-09-26.china-leadership-5
     when: Sept. 26
@@ -5488,26 +5756,39 @@ entries:
     place: peking
     thread: china-four-cleanups
     also: [soviet-union, china-mao-foreign, china-foreign]
-    c: 'Huairen Hall, afternoon. Mao presides at the Work Conference''s last plenary, and speaks.{1} All feared the situation, the international above all; some feared Soviet–American collaboration; he trusts Wang Xifeng''s line, "the great have great troubles"; both the United States and the Soviet Union are in difficulty. Rostow ("chairman of the American policy council," 罗斯特 in the nianpu) has written an article whose tone is that both met troubles that have no solution.{2} Deng Xiaoping sums up: the four items done; the documents on socialist education in the villages, on the plan, grain and the like in the main settled.{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 27, 1963. [[w.zhou-enlai-nianpu-1949]], II, 581–82 (Sept. 27, 1963: Zhou Enlai speaks at the Work Conference''s closing session on the arrangement of the 1964 plan: capital construction next year to rise a little, with enough for basic industry, transport, defense industry and culture and education; investment used without waste, by four rules; a farm bank to be set up to manage the funds for farming); [[w.yang-shangkun-riji]], II, 316 (Sept. 27, 1963; the work conference ends: the plenary at Huairen Tang, 4 to 6 p.m., Deng, Zhou and Mao speaking; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1772 (Sept. 27, 1963; Deng sums up the conference''s discussion at the closing session); [[w.mao-zedong-zhuan]], V, ch. 71 (Sept. 27 Mao on the international situation at the Central Work Conference, after Yang Shangkun reads the embassy''s analysis of Sept. 25: all fear the situation, Soviet–American collaboration; "the great have great troubles"; Rostow''s article; two intermediate zones; the line "hold to principle, hold to unity, struggle firmly, leave room, strike after the other, oppose a split"; the day by the conference''s close; who presided not given). [[w.mao-zedong-zhuan]], VI, ch. 72 (Sept. 27 Mao on the work of the nation: the rural ten points and the city five-antis lay the ground against revisionism at home, which takes in ideology, literature, arts, song and dance, drama and film (n.19)). [[w.peng-zhen-nianpu-1902]], IV, 292 (Sept. 27, 1963, afternoon; Peng Zhen at the closing session of the Central Work Conference, Mao presiding, 262 there with those at the city work conference and the planning commissions'' heads); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 27, 1963; Zhu De 朱德 speaks at the conference: the foundation of socialism to be built well, above all a solid base for farming, to go forward steadily). Made public: 1997. To check: Rostow''s article as Mao read it (the nianpu: "罗斯特", chairman of the policy planning body); Mao Zedong 毛泽东, speech at the Central Work Conference 中央工作会议, Sept. 27, 1963 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.29); Mao Zedong 毛泽东, speech at the Central Work Conference 中央工作会议, Sept. 27, 1963 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.19). See [[cal.1963-09-23.china-leadership]]. Names: Mao Zedong, Rostow, Deng Xiaoping. Check: the article.'
+    c: 'Huairen Hall, afternoon. Mao presides at the Work Conference''s last plenary, and speaks.{1} Before he speaks, at his word Yang Shangkun 杨尚昆 reads out the embassy''s analysis of Sept. 25.{9} All feared the situation, the international above all; some feared Soviet–American collaboration; he trusts Wang Xifeng''s line, "the great have great troubles"; both the United States and the Soviet Union are in difficulty. Rostow ("chairman of the American policy council," 罗斯特 in the nianpu) has written an article whose tone is that both met troubles that have no solution.{2} Two intermediate zones: Asia, Africa and Latin America; and Europe. Japan and Canada discontent with America; Eastern Europe with the Soviet Union.{7} A Soviet–American accord not easy; many Atlantic countries will not side with America; a struggle of control and counter-control.{8} Deng Xiaoping sums up: the four items done; the documents on socialist education in the villages, on the plan, grain and the like in the main settled.{3} He tells the whole meeting that the draft on policy in the socialist education movement is on the whole fairly good.{5} Mao: the ten points, the four clean-ups and the five-antis are in fact against revisionism at home; it takes in ideology, literature, art, drama, film; "push out the old"; emperors and generals, misses and maids, no good.{4}'
+    cut_from:
+      '7': '6'
+      '8': '6'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 27, 1963. [[w.zhou-enlai-nianpu-1949]], II, 581–82 (Sept. 27, 1963: Zhou Enlai speaks at the Work Conference''s closing session on the arrangement of the 1964 plan: capital construction next year to rise a little, with enough for basic industry, transport, defense industry and culture and education; investment used without waste, by four rules; a farm bank to be set up to manage the funds for farming); [[w.yang-shangkun-riji]], II, 316 (Sept. 27, 1963; the work conference ends: the plenary at Huairen Tang, 4 to 6 p.m., Deng, Zhou and Mao speaking; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1772 (Sept. 27, 1963; Deng sums up the conference''s discussion at the closing session); [[w.mao-zedong-zhuan]], V, ch. 71 (Sept. 27 Mao on the international situation at the Central Work Conference, after Yang Shangkun reads the embassy''s analysis of Sept. 25: all fear the situation, Soviet–American collaboration; "the great have great troubles"; Rostow''s article; two intermediate zones; the line "hold to principle, hold to unity, struggle firmly, leave room, strike after the other, oppose a split"; the day by the conference''s close; who presided not given). [[w.mao-zedong-zhuan]], VI, ch. 72 (Sept. 27 Mao on the work of the nation: the rural ten points and the city five-antis lay the ground against revisionism at home, which takes in ideology, literature, arts, song and dance, drama and film (n.19)). [[w.peng-zhen-nianpu-1902]], IV, 292 (Sept. 27, 1963, afternoon; Peng Zhen at the closing session of the Central Work Conference, Mao presiding, 262 there with those at the city work conference and the planning commissions'' heads); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 27, 1963; Zhu De 朱德 speaks at the conference: the foundation of socialism to be built well, above all a solid base for farming, to go forward steadily); [[w.qian-xiangli-lishi-de-bianju]], 383 and n.1 (the book gives the month, Sept. 1963); [[w.qian-xiangli-lishi-de-bianju]], 303; [[w.mao-zedong-waijiao-wenxuan]], 506–507 (an extract of the speech, dated Sept. 28, 1963); [[w.qian-xiangli-lishi-de-bianju]], 455 and n.37 (the situation still developing, the contradictions still coming out; many Atlantic countries not with America, a struggle of control and counter-control; [[w.mao-zedong-waijiao-wenxuan]], 507–508); [[w.mao-zedong-zhuan]], V, ch. 71 (Yang reads the report aloud first; the hour not given). Made public: 1997. Check: Made public: the *Mao Zedong waijiao wenxuan* (1994), 506–507, prints an extract of the speech, before the 1997 the note gives. To check: Rostow''s article as Mao read it (the nianpu: "罗斯特", chairman of the policy planning body); Mao Zedong 毛泽东, speech at the Central Work Conference 中央工作会议, Sept. 27, 1963 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.29); Mao Zedong 毛泽东, speech at the Central Work Conference 中央工作会议, Sept. 27, 1963 (record 讲话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.19); [[w.jin-1949-1989-niande-zhongguo]], 551 (cited by [[w.qian-xiangli-lishi-de-bianju]], 383 n.1). See [[cal.1963-09-23.china-leadership]]. Names: Mao Zedong, Rostow, Deng Xiaoping, Yang Shangkun. Check: the article.'
     src:
-      c: 988f00b6
+      c: d5fb91e6
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Sept. 27, 1963: 1, 2, 3'
         - 'w.zhou-enlai-nianpu-1949 II, 581–82: ?'
         - 'w.yang-shangkun-riji II, 316: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1772: ?'
-        - 'w.mao-zedong-zhuan V, ch. 71: 2'
         - 'via w.mao-zedong-zhuan V, ch.71 n.29: 2'
         - 'w.mao-zedong-zhuan VI, ch. 72: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 292: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1883: ?'
-    tags: [polity:prc, polity:us, polity:ussr, name:mao-zedong, name:deng-xiaoping, vis:only:prc, name:rostow-walt-w]
+        - 'w.qian-xiangli-lishi-de-bianju 383 and n.1: 4'
+        - 'w.qian-xiangli-lishi-de-bianju 303: 5'
+        - 'w.mao-zedong-waijiao-wenxuan 506–507: 7, 8'
+        - 'w.qian-xiangli-lishi-de-bianju 455 and n.37: 8'
+        - 'w.mao-zedong-zhuan V, ch. 71: 9, 2'
+    tags: [polity:prc, polity:us, polity:ussr, name:mao-zedong, name:deng-xiaoping, vis:only:prc, name:rostow-walt-w, name:yang-shangkun]
     time_range:
       - 1963-09-27T04:00Z
       - 1963-09-27T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+    variants:
+      - field: date
+        value: '1963-09-28'
+        witness: w.mao-zedong-waijiao-wenxuan
+        reads: the extract of Mao's speech to the Central Work Conference on the two intermediate zones is dated Sept. 28, 1963
+        at: '507'
   - id: cal.1963-09-27.china-leadership-3
     when: Sept. 27–28
     date: '1963-09-27'
@@ -5608,6 +5889,21 @@ entries:
       - 1963-09-27T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1963-09-27.china-polemic
+    when: Sept. 27
+    date: '1963-09-27'
+    thread: china-polemic
+    also: [china-border-war]
+    c: The Foreign Ministry 外交部 sends the Soviet government a note raising formally the question of the unequal treaties.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 467. Made public: 1996 (Li Danhui, cited by [[w.qian-xiangli-lishi-de-bianju]], 467 n.68). To check: Li Danhui 李丹慧, 〈1969年中蘇邊界衝突：緣起和結果〉, *Dangdai Zhongguoshi yanjiu* 《當代中國史研究》, 1996, no. 3, 42 (cited by [[w.qian-xiangli-lishi-de-bianju]], 467 n.68).'
+    tags: [polity:prc, polity:ussr]
+  - id: cal.1963-09-27.europe-and-the-alliance-federal-republic
+    when: Sept. 27
+    date: '1963-09-27'
+    thread: europe-and-the-alliance-federal-republic
+    c: Adenauer writes his Cabinet on the Federal Intelligence Service (BND) and the Office for the Protection of the Constitution. He proposes to change the Cabinet's decision of July 11, 1955 founding the BND, for stronger political control, and a cabinet committee on intelligence and security, the minister the editors abbreviate "BMS" in the chair.
+    n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), TOP 2 and n.5 (the letter itself is not found; the editors give its proposals). Names: Adenauer. Check: the letter''s text; which minister "BMS" is, the edition writing "BMSchatz" for the Treasury ([[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.21).'
+    tags: [polity:de, name:adenauer-konrad]
   - id: cal.1963-09-28.alabama-birmingham
     when: Sept. 28
     date: '1963-09-28'
@@ -5661,10 +5957,10 @@ entries:
     also: [korea, china-foreign]
     follows:
       - cal.1963-09-28.china-leadership-8
-    c: Peking.{1} Zhou Enlai goes to the railway station to meet Liu Shaoqi, back from his visit to Korea.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 28, 1963); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 581 (Sept. 28, 1963; Liu returns to Peking from Korea); [[w.yang-shangkun-riji]], II, 316 (Sept. 28, 1963; Yang at the railway station at 1:20 p.m. to meet Liu back from Korea); [[w.chen-yi-nianpu]], 986 (Sept. 28, 1963, 1:20 p.m.; Chen Yi at the station); [[w.liu-jixian-ye-jianying-nianpu]], II, 904 (Sept. 28, 1963; Ye Jianying 叶剑英 back in Peking 北京); [[w.zhu-de-nianpu-xinbian]], III, 1884 (Sept. 28, 1963; Zhu De 朱德, with Soong Ching Ling 宋庆龄, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the Peking railway station 北京火车站 to meet Liu Shaoqi 刘少奇, back from Korea). The order: after [[cal.1963-09-28.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1884, its order on the page). Names: Zhou Enlai, Liu Shaoqi.'
+    c: Peking.{1} Zhou Enlai goes to the railway station to meet Liu Shaoqi, back from his visit to Korea.{2} He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Tan Zhenlin 谭震林, Kang Sheng 康生, Luo Ruiqing 罗瑞卿 and Peng Zhen 彭真 are among those who meet him. The train reaches Peking in the afternoon, after passing Tianjin in the morning.{3}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 28, 1963); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 581 (Sept. 28, 1963; Liu returns to Peking from Korea); [[w.yang-shangkun-riji]], II, 316 (Sept. 28, 1963; Yang at the railway station at 1:20 p.m. to meet Liu back from Korea); [[w.chen-yi-nianpu]], 986 (Sept. 28, 1963, 1:20 p.m.; Chen Yi at the station); [[w.liu-jixian-ye-jianying-nianpu]], II, 904 (Sept. 28, 1963; Ye Jianying 叶剑英 back in Peking 北京); [[w.zhu-de-nianpu-xinbian]], III, 1884 (Sept. 28, 1963; Zhu De 朱德, with Soong Ching Ling 宋庆龄, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the Peking railway station 北京火车站 to meet Liu Shaoqi 刘少奇, back from Korea); [[w.renmin-ribao]], [Sept. 29, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/29/1/). The order: after [[cal.1963-09-28.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1884, its order on the page). The words: 今天下午 (Sept. 29, 1963, 1). Names: Zhou Enlai, Liu Shaoqi, He Long, Chen Yi, Li Xiannian, Tan Zhenlin, Kang Sheng, Luo Ruiqing, Peng Zhen.'
     src:
-      c: 309f4ebf
+      c: 10f9b751
       rows:
         - 'w.zhou-enlai-waijiao-huodong 372: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 581: 2'
@@ -5672,7 +5968,8 @@ entries:
         - 'w.chen-yi-nianpu 986: ?'
         - 'w.liu-jixian-ye-jianying-nianpu II, 904: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1884: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:liu-shaoqi]
+        - 'w.renmin-ribao [Sept. 29, 1963, 1]: 3'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:liu-shaoqi, name:he-long, name:chen-yi, name:li-xiannian, name:tan-zhenlin, name:kang-sheng, name:luo-ruiqing, name:peng-zhen]
     time_zone: Asia/Shanghai
   - id: cal.1963-09-28.china
     when: Sept. 28
@@ -5955,6 +6252,15 @@ entries:
       - 1963-09-29T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1963-09-29.china-army
+    when: Sept. 29
+    date: '1963-09-29'
+    place: canton
+    thread: china-army
+    also: [china-foreign]
+    c: Guangzhou 广州, then Wuhan 武汉. The Algerian military delegation under Maj. Chadli Bendjedid 本·杰迪德·沙德利 reaches Guangzhou and passes through Wuhan on its way to Peking. Army commanders, government officials and hundreds of officers welcome it at both. Col. Ye Xiuzhi 叶修直, deputy head of the Defense Ministry's foreign affairs office, had gone to Shenzhen to meet it and goes with it.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/01/4/). The words: 昨天 (Oct. 1, 1963, 4). See [[cal.1963-09-30.china-army]]. Check: the hours and the order of the two stops; the paper gives the day only.'
+    tags: [polity:prc, polity:dz]
   - id: cal.1963-09-30.transition-and-staff
     when: Sept. 30
     date: '1963-09-30'
@@ -6534,15 +6840,17 @@ entries:
     also: [soviet-union, china-zhou-foreign, china-foreign]
     follows:
       - cal.1963-09-30.china-leadership-11
-    c: Zhou Enlai receives the Algerian government delegation and Son Sann, Sihanouk's private adviser, and thanks Sihanouk for backing China's call to ban nuclear arms entirely and to hold a summit of the world's governments.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 582 (Sept. 30, 1963); [[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 下午2时, 人民大会堂浙江厅); [[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 下午5时30分; Son Sann, the Great Hall of the People, Fujian Hall); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, afternoon; Chen Yi present when Zhou receives Ouzegane and his delegation). Made public: 1993. The order: after [[cal.1963-09-30.china-leadership-11]], the parts of the day on the page, noon and then the afternoon ([[w.chen-yi-nianpu]], 987). Names: Zhou Enlai, Sihanouk, Son Sann.'
+    c: Zhou Enlai receives the Algerian government delegation and Son Sann, Sihanouk's private adviser, and thanks Sihanouk for backing China's call to ban nuclear arms entirely and to hold a summit of the world's governments.{1} Chen Yi, Fang Yi 方毅, Huang Zhen 黄镇 and Gen. Wang Shusheng 王树声 sit in at the Algerians' reception; Li Xiannian, Ji Pengfei and Cao Juru at Son Sann's, with Cambodia's ambassador Sirik Matak.{2}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 582 (Sept. 30, 1963); [[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 下午2时, 人民大会堂浙江厅); [[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 下午5时30分; Son Sann, the Great Hall of the People, Fujian Hall); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, afternoon; Chen Yi present when Zhou receives Ouzegane and his delegation); [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/) (the two receptions). [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). Made public: 1993. The order: after [[cal.1963-09-30.china-leadership-11]], the parts of the day on the page, noon and then the afternoon ([[w.chen-yi-nianpu]], 987). The words: 今天下午 (Oct. 1, 1963, 2). Names: Zhou Enlai, Sihanouk, Son Sann, Chen Yi, Fang Yi, Wang Shusheng, Li Xiannian, Ji Pengfei, Cao Juru, Sirik Matak.'
     src:
-      c: d1aa5de4
+      c: a3a8f760
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 582: ?'
         - 'w.zhou-enlai-waijiao-huodong 372: 1'
         - 'w.chen-yi-nianpu 987: ?'
-    tags: [polity:prc, polity:dz, polity:kh, name:zhou-enlai, name:norodom-sihanouk, name:son-sann, vis:only:prc+dz+kh]
+        - 'https://cn.govopendata.com/renminribao/1963/10/01/2/: ?'
+        - 'w.renmin-ribao [Oct. 1, 1963, 2]: 2'
+    tags: [polity:prc, polity:dz, polity:kh, name:zhou-enlai, name:norodom-sihanouk, name:son-sann, vis:only:prc+dz+kh, name:chen-yi, name:fang-yi, name:wang-shusheng, name:li-xiannian, name:ji-pengfei, name:cao-juru, name:sirik-matak-sisowath]
     time_zone: Asia/Shanghai
   - id: cal.1963-09.china-leadership
     when: Sept.
@@ -6556,6 +6864,11 @@ entries:
       rows:
         - 'w.macfarquhar-maos-last-revolution 7: all'
         - 'w.khoo-collateral-damage 16: ?'
+    gloss:
+      title: Commentary
+      text:
+        - 'Deng Xiaoping (by 1993; "twenty-odd years later", when relations with the Soviet Union were normalized, the day not given): looking back, both sides spoke many empty words; it was never settled what had changed in the century since Marx, nor how to understand and develop Marxism under changed conditions; on the ideological questions China no longer holds that everything it said was right; the real question was inequality, and the Chinese felt humiliated ([[w.mao-zedong-zhuan]], V, ch. 71 and n.49, citing *Deng Xiaoping wenxuan*, III, 291, 294–95).'
+        - '*Mao Zedong zhuan* (2011): by inequality Deng means Soviet great-power chauvinism and hegemonism; the Chinese Communists under Mao withstood the Soviet pressure and kept national dignity and independence, which history shows was vital to China''s security ([[w.mao-zedong-zhuan]], V, ch. 71).'
     tags: [polity:prc, name:khrushchev-nikita-s]
   - id: cal.1963-09-30.china-leadership-3
     when: Sept. 30
@@ -6580,13 +6893,19 @@ entries:
     follows:
       - cal.1963-09-30.china-leadership-3
       - cal.1963-09-30.china-leadership-2
-    c: Peking. Zhou Enlai receives the scientists of 21 countries invited to the preparatory meeting for the 1964 science symposium.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963). The order: after [[cal.1963-09-30.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). The order: after [[cal.1963-09-30.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). Names: Zhou Enlai.'
+    c: Peking. Zhou Enlai receives the scientists of 21 countries invited to the preparatory meeting for the 1964 science symposium.{1} Li Siguang 李四光, Zhou Peiyuan 周培源, Fan Changjiang 范长江, Zhang Youyu 张友渔, Wang Shuntong 王顺桐 and Ai Siqi 艾思奇 are present.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963); [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The order: after [[cal.1963-09-30.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). The order: after [[cal.1963-09-30.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). The words: 今天下午 (Oct. 1, 1963, 2). Names: Zhou Enlai, Li Siguang, Zhou Peiyuan, Fan Changjiang, Ai Siqi.'
     src:
-      c: 93492cc4
+      c: d9044dda
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 372: all'
-    tags: [polity:prc, name:zhou-enlai]
+        - 'w.zhou-enlai-waijiao-huodong 372: 1'
+        - 'w.renmin-ribao [Oct. 1, 1963, 2]: 2'
+    tags: [polity:prc, name:zhou-enlai, name:li-siguang, name:zhou-peiyuan, name:fan-changjiang, name:ai-siqi]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1963-09-30.china-leadership-6
     when: Sept. 30
     date: '1963-09-30'
@@ -6594,26 +6913,33 @@ entries:
     thread: china-zhou
     follows:
       - cal.1963-09-30.china-leadership-5
-    c: Peking. Zhou Enlai receives the surgeons of 11 countries attending the eighth national surgical conference of the Chinese Medical Association.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963). The order: after [[cal.1963-09-30.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). Names: Zhou Enlai.'
+    c: Peking. Zhou Enlai receives the surgeons of 11 countries attending the eighth national surgical conference of the Chinese Medical Association.{1} Health Minister Li Dequan 李德全 and vice ministers Zhang Kai 张凯, Qian Xinzhong 钱信忠 and Cui Yitian 崔义田 are present.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963); [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The order: after [[cal.1963-09-30.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). The words: 今天下午 (Oct. 1, 1963, 2). Names: Zhou Enlai, Qian Xinzhong, Zhang Kai, Cui Yitian.'
     src:
-      c: 651f883d
+      c: 6a71b76b
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 372: all'
-    tags: [polity:prc, name:zhou-enlai]
+        - 'w.zhou-enlai-waijiao-huodong 372: 1'
+        - 'w.renmin-ribao [Oct. 1, 1963, 2]: 2'
+    tags: [polity:prc, name:zhou-enlai, name:qian-xinzhong, name:zhang-kai, name:cui-yitian]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1963-09-30.china-leadership-7
     when: Sept. 30
     date: '1963-09-30'
+    time: 1963-09-30T11:00Z
     place: peking
     thread: china-zhou-foreign
     follows:
       - cal.1963-09-30.china-leadership
       - cal.1963-09-30.china-leadership-8
       - cal.1963-09-30.china-leadership-6
-    c: 'Peking, the Great Hall of the People.{1} Zhou Enlai speaks at the National Day reception: China firmly holds that all states, large or small, are equal, each country''s affairs are for its own people to decide, and it opposes the oppression of small countries by large, the manipulation of international affairs by a few great powers, and great-power chauvinism in every form.{2}'
-    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 301 (Sept. 30, 1963; Zhou at the National Day reception: in international affairs China firmly holds that all countries, large or small, should be equal and each country''s affairs decided by its own people; it opposes big-power oppression of small countries, the manipulation of international affairs by a few big powers and big-power chauvinism of every kind; it gives its utmost support to the national and democratic movements of Asia, Africa and Latin America and actively develops friendly relations with those countries on the five principles of peaceful coexistence); [[w.yang-shangkun-riji]], II, 317 (Sept. 30, 1963; the National Day reception at the Great Hall from 7 p.m., more than 1,800 foreign guests; Mao comes after the banquet to the hall''s cheers; over at 8:45; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1775 (Sept. 30, 1963; Deng at the reception celebrating the fourteenth anniversary of the People''s Republic, at which Zhou Enlai speaks); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, evening, the banquet hall of the Great Hall of the People; Chen Yi at the reception); [[w.liu-jixian-ye-jianying-nianpu]], II, 904 (Sept. 30, 1963; Ye Jianying 叶剑英 at Zhou Enlai''s 周恩来 National Day reception). The order: after [[cal.1963-09-30.china-leadership-8]], [[w.peng-zhen-nianpu-1902]], IV, 293 (晚, the meetings with Mao, Liu, Zhou and others; 随后, "then," Zhou''s National Day banquet); [[w.yang-shangkun-riji]], II, 317, has Mao come to the hall after the banquet had begun (主席宴会后到了场); the dashiji prints the reception before the meetings (372), the printed order alone, which the Peng Zhen nianpu''s word defeats. The order: after [[cal.1963-09-30.china-leadership-6]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). Names: Zhou Enlai.'
+    c: 'Peking, the Great Hall of the People.{1} Zhou Enlai speaks at the National Day reception: China firmly holds that all states, large or small, are equal, each country''s affairs are for its own people to decide, and it opposes the oppression of small countries by large, the manipulation of international affairs by a few great powers, and great-power chauvinism in every form.{2} Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Song Qingling 宋庆龄, Dong Biwu 董必武 and Zhu De 朱德 come before it ends. More than 1,800 foreign guests, from more than eighty countries, attend; He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Nie Rongzhen 聂荣臻 and Luo Ruiqing 罗瑞卿 are among the leaders there. The leaders and the guests enter the hall at 7 p.m.{3}'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 301 (Sept. 30, 1963; Zhou at the National Day reception: in international affairs China firmly holds that all countries, large or small, should be equal and each country''s affairs decided by its own people; it opposes big-power oppression of small countries, the manipulation of international affairs by a few big powers and big-power chauvinism of every kind; it gives its utmost support to the national and democratic movements of Asia, Africa and Latin America and actively develops friendly relations with those countries on the five principles of peaceful coexistence); [[w.yang-shangkun-riji]], II, 317 (Sept. 30, 1963; the National Day reception at the Great Hall from 7 p.m., more than 1,800 foreign guests; Mao comes after the banquet to the hall''s cheers; over at 8:45; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1775 (Sept. 30, 1963; Deng at the reception celebrating the fourteenth anniversary of the People''s Republic, at which Zhou Enlai speaks); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, evening, the banquet hall of the Great Hall of the People; Chen Yi at the reception); [[w.liu-jixian-ye-jianying-nianpu]], II, 904 (Sept. 30, 1963; Ye Jianying 叶剑英 at Zhou Enlai''s 周恩来 National Day reception); [[w.renmin-ribao]], [Oct. 1, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/01/1/). The order: after [[cal.1963-09-30.china-leadership-8]], [[w.peng-zhen-nianpu-1902]], IV, 293 (晚, the meetings with Mao, Liu, Zhou and others; 随后, "then," Zhou''s National Day banquet); [[w.yang-shangkun-riji]], II, 317, has Mao come to the hall after the banquet had begun (主席宴会后到了场); the dashiji prints the reception before the meetings (372), the printed order alone, which the Peng Zhen nianpu''s word defeats. The order: after [[cal.1963-09-30.china-leadership-6]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). The words: 今晚; 晚上七时 (Oct. 1, 1963, 1). Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Song Qingling, Dong Biwu, Zhu De, He Long, Chen Yi, Li Xiannian, Nie Rongzhen, Luo Ruiqing.'
     src:
-      c: acb6d8c8
+      c: a1bb18e8
       rows:
         - 'w.zhou-enlai-waijiao-huodong 372: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 301: 2'
@@ -6621,11 +6947,8 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1775: ?'
         - 'w.chen-yi-nianpu 987: ?'
         - 'w.liu-jixian-ye-jianying-nianpu II, 904: ?'
-    tags: [polity:prc, name:zhou-enlai]
-    time_range:
-      - 1963-09-30T11:00Z
-      - 1963-09-30T14:00Z
-    time_band: evening
+        - 'w.renmin-ribao [Oct. 1, 1963, 1]: 3'
+    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, name:song-qingling, name:dong-biwu, name:zhu-de, name:he-long, name:chen-yi, name:li-xiannian, name:nie-rongzhen, name:luo-ruiqing]
     time_zone: Asia/Shanghai
   - id: cal.1963-09-30.china-leadership-8
     when: Sept. 30
@@ -6636,15 +6959,16 @@ entries:
     follows:
       - cal.1963-09-30.china-leadership-2
       - cal.1963-09-30.china-leadership-12
-    c: Peking. Zhou Enlai, with Mao Zedong, Liu Shaoqi and other Party and state leaders, separately receives the Deputy Speaker of the Indonesian Mutual Cooperation Parliament and first vice chairman of the Communist Party of Indonesia, Lukman, the Algerian Minister of State Ouzegane, and all the Cuban friends in Peking.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, evening; Chen Yi present when Mao, Liu Shaoqi, Soong Ching-ling, Dong Biwu, Zhou, Zhu De and Deng Xiaoping receive Ouzegane''s delegation); [[w.zhu-de-nianpu-xinbian]], III, 1884 (Sept. 30, 1963; Zhu De 朱德 with Mao Zedong 毛泽东 when he meets the delegation of the Indonesian Gotong Royong Parliament 印度尼西亚合作国会). The order: after [[cal.1963-09-30.china-leadership-2]], the parts of the day on the page, the afternoon and then the evening ([[w.chen-yi-nianpu]], 987). The order: after [[cal.1963-09-30.china-leadership-12]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1884, its order on the page). Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Lukman.'
+    c: Peking. Zhou Enlai, with Mao Zedong, Liu Shaoqi and other Party and state leaders, separately receives the Deputy Speaker of the Indonesian Mutual Cooperation Parliament and first vice chairman of the Communist Party of Indonesia, Lukman, the Algerian Minister of State Ouzegane, and all the Cuban friends in Peking.{1} Peng Zhen 彭真, He Long 贺龙, Chen Yi 陈毅 and Luo Ruiqing 罗瑞卿 are present at the meeting with the Algerian government delegation; the Algerian military delegation under Chadli Bendjedid comes too.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, evening; Chen Yi present when Mao, Liu Shaoqi, Soong Ching-ling, Dong Biwu, Zhou, Zhu De and Deng Xiaoping receive Ouzegane''s delegation); [[w.zhu-de-nianpu-xinbian]], III, 1884 (Sept. 30, 1963; Zhu De 朱德 with Mao Zedong 毛泽东 when he meets the delegation of the Indonesian Gotong Royong Parliament 印度尼西亚合作国会); [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The order: after [[cal.1963-09-30.china-leadership-2]], the parts of the day on the page, the afternoon and then the evening ([[w.chen-yi-nianpu]], 987). The order: after [[cal.1963-09-30.china-leadership-12]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1884, its order on the page). The words: 今晚 (Oct. 1, 1963, 2). Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Lukman, Peng Zhen, He Long, Chen Yi, Luo Ruiqing.'
     src:
-      c: 1af5e55b
+      c: e2242781
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 372: all'
+        - 'w.zhou-enlai-waijiao-huodong 372: 1'
         - 'w.chen-yi-nianpu 987: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1884: ?'
-    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, name:lukman]
+        - 'w.renmin-ribao [Oct. 1, 1963, 2]: 2'
+    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, name:lukman, name:peng-zhen, name:he-long, name:chen-yi, name:luo-ruiqing]
     time_range:
       - 1963-09-30T11:00Z
       - 1963-09-30T14:00Z
@@ -6683,7 +7007,7 @@ entries:
     at: after 1963-09-06
     thread: china-four-cleanups
     c: Tian Jiaying drafts 'Some concrete policy formulations of the CCP CC in the rural socialist education movement' (the Latter Ten Points), Deng Xiaoping and Tan Zhenlin overseeing, after the September work conference has taken up Peng Zhen's report.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 343–44; [[w.deng-xiaoping-nianpu-1904]], III, 1772 (Sept. 1963; 会议期间; Deng, with Tan Zhenlin 谭震林, presides over the drafting, on the conference''s decision, of "Some concrete policy questions in the rural socialist education movement (summary of the Central Work Conference 中央工作会议 of September 1963)" 《关于农村社会主义教育运动中的一些具体政策问题（一九六三年九月中央工作会议纪要）》). Made public: 1975. To check: [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1112 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56a); [[w.jin-1949-1989-niande-zhongguo]], 531 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56b); [[w.bian-mao-zedong-he-tade]], 74 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56c); Informant E, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56d); [[w.baum-prelude-to-revolution]], 43 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56e). See [[cal.1963-09-06.china-leadership]]. Names: Deng Xiaoping, Tan Zhenlin, Peng Zhen, Tian Jiaying. Check: who was in charge: *Quzhe fazhande suiyue* (531) has Liu Shaoqi and Peng Zhen, Tian''s biography (74) Deng and Tan, Informant E Deng and Peng, Bo Yibo mentions Tian''s role alone (III, 344 n.56).'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 343–44; [[w.deng-xiaoping-nianpu-1904]], III, 1772 (Sept. 1963; 会议期间; Deng, with Tan Zhenlin 谭震林, presides over the drafting, on the conference''s decision, of "Some concrete policy questions in the rural socialist education movement (summary of the Central Work Conference 中央工作会议 of September 1963)" 《关于农村社会主义教育运动中的一些具体政策问题（一九六三年九月中央工作会议纪要）》); [[w.qian-xiangli-lishi-de-bianju]], 302–303 (the draft of the Later Ten Points: praises the First Ten Points; five points of the movement, class struggle the most basic; rules to narrow the target, 95 percent and more; the work team an adviser to the basic-level cadres; no reclassification, no search for missed landlords or rich peasants); [[w.qian-xiangli-lishi-de-bianju]], 519 (in September the Center draws up the "Later Ten Points": "class struggle as the key", unity of over 95 percent of cadres and masses). Made public: 1975. To check: [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1112 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56a); [[w.jin-1949-1989-niande-zhongguo]], 531 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56b); [[w.bian-mao-zedong-he-tade]], 74 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56c); Informant E, interview with the author (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56d); [[w.baum-prelude-to-revolution]], 43 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 344 n.56e). See [[cal.1963-09-06.china-leadership]]. Names: Deng Xiaoping, Tan Zhenlin, Peng Zhen, Tian Jiaying. Check: who was in charge: *Quzhe fazhande suiyue* (531) has Liu Shaoqi and Peng Zhen, Tian''s biography (74) Deng and Tan, Informant E Deng and Peng, Bo Yibo mentions Tian''s role alone (III, 344 n.56).'
     src:
       c: 0d6e5a97
       rows:
@@ -6694,6 +7018,8 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 344 n.56d: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 344 n.56e: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1772: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 302–303: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 519: ?'
     tags: [polity:prc, vis:only:prc, name:deng-xiaoping, name:tan-zhenlin, name:peng-zhen, name:tian-jiaying]
   - id: cal.1963-09.china-leadership-4
     when: Sept.
@@ -6876,3 +7202,284 @@ entries:
       rows:
         - 'w.teiwes-tragedy-of-lin-biao 195: all'
     tags: [polity:prc, name:he-long, vis:only:prc]
+  - id: cal.1963-09.china-four-cleanups
+    when: Sept., late
+    date: 1963-09
+    at: before 1963-09-21
+    place: tongxian-county
+    thread: china-four-cleanups
+    c: Li Zhisui's wife Lillian leaves with one of the first work teams for the countryside, Tong county, east of Peking, by the Chinese edition. Li is left with their two sons, one in junior high school, one in kindergarten.
+    n: '[[w.zhisui-private-life-of-chairman]], 399 ("late September 1963"); [[w.zhisui-mao-zedong-siren-yisheng]], 385 (九月下旬; 通縣農村). Made public: 1994. See [[cal.1963-09-06.china-leadership]]. Names: Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui]
+  - id: cal.1963-09.china-four-cleanups-2
+    when: Sept., late
+    date: 1963-09
+    at: before 1963-09-21
+    thread: china-four-cleanups
+    follows:
+      - cal.1963-09.china-four-cleanups
+    c: Li Zhisui complains to Wang Dongxing that the leaders, who require their staff to work day and night, show no concern for their own difficulties.
+    n: '[[w.zhisui-private-life-of-chairman]], 399; [[w.zhisui-mao-zedong-siren-yisheng]], 385. Made public: 1994. The order: after [[cal.1963-09.china-four-cleanups]], [[w.zhisui-private-life-of-chairman]], 399, "Lillian left for the countryside in late September". See [[cal.1963-09.china-four-cleanups]]. Names: Li Zhisui, Wang Dongxing. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, name:wang-dongxing]
+  - id: cal.1963-09.china-four-cleanups-3
+    when: Sept., late
+    date: 1963-09
+    at: before 1963-09-21
+    thread: china-four-cleanups
+    follows:
+      - cal.1963-09.china-four-cleanups-2
+    c: At Wang Dongxing's request the Central Bureau of Health tells Lillian's superior, confidentially, that Li Zhisui is Mao's doctor; by the Chinese edition, in a joint letter 聯合公函 of Wang and the Bureau. She is allowed to return to Peking at once.
+    n: '[[w.zhisui-private-life-of-chairman]], 400; [[w.zhisui-mao-zedong-siren-yisheng]], 385 (嫻馬上回了北京). Made public: 1994. The order: after [[cal.1963-09.china-four-cleanups-2]], [[w.zhisui-private-life-of-chairman]], 399–400. See [[cal.1963-09.china-four-cleanups]]. Names: Wang Dongxing, Li Zhisui, Mao Zedong. Check: the day; Li dates her return only by "immediately," 400.'
+    tags: [polity:prc, vis:only:prc, ok:fields-place, name:wang-dongxing, name:li-zhisui, name:mao-zedong]
+  - id: cal.1963-09.china-economy
+    when: Sept.
+    date: 1963-09
+    thread: china-economy
+    c: Sun Yefang 孫冶方 is criticized for his research report "Profit indicators in the management system of the planned socialist economy" 《社會主義計劃經濟管理體制中的利潤指標》. He urges attention to enterprises' profit and opposes management that ignores cost and results. The view is called revisionist.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 520 (大事記: Sept.). Names: Sun Yefang. Check: the day and who criticizes; the book gives neither.'
+    tags: [polity:prc, name:sun-yefang]
+  - id: cal.1963-09.china-nuclear-diplomacy
+    when: Sept., after the 11th
+    date: 1963-09
+    at: after 1963-09-11
+    thread: china-nuclear-diplomacy
+    c: Chiang Ching-kuo meets McCone a few days after his talk with Kennedy. They agree to set up a planning group on sending Nationalist operatives against the nuclear sites on the mainland; any action needs approval at the highest level on both sides.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 448. See [[cal.1963-09-11.china-nuclear-diplomacy]]. Names: Chiang Ching-kuo, McCone. Check: the day, a few days after Sept. 11.'
+    tags: [polity:us, polity:roc, name:chiang-ching-kuo, name:mccone-john-a]
+  - id: cal.1963-09.china-nuclear-diplomacy-3
+    when: Sept.
+    date: 1963-09
+    thread: china-nuclear-diplomacy
+    c: 'Robert Johnson, a State Department East Asia specialist, begins a study of the meaning and effects of a Chinese nuclear test. Its report: China''s capacity will not change the balance of the major powers or of Asia''s forces; China will not use the weapons first unless the mainland is under heavy attack; they may weaken the will of America''s neighbors.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 448–449. To check: the study itself. See [[cal.1962-09.china]]. Names: Robert H. Johnson. Check: when the report was done; that he is Robert H. Johnson of the Policy Planning Council; Qian gives no note.'
+    tags: [polity:prc, name:johnson-robert-h]
+  - id: cal.1963-09.china-nuclear-diplomacy-2
+    when: Sept., before the 11th
+    date: 1963-09
+    at: before 1963-09-11
+    place: langley
+    thread: china-nuclear-diplomacy
+    c: Chiang Ching-kuo, before his talk with Kennedy, calls at the Central Intelligence Agency. The two sides touch on using airborne troops to attack China's nuclear facilities.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 448. Made public: by 2008 ([[w.qian-xiangli-lishi-de-bianju]], 448). Check: FRUS 1961–63, XXII, doc. 186, ¶17 (390–91), has Chiang Ching-kuo tell Kennedy on Sept. 11 that an airborne raid on the atomic installation at Baotou was discussed "yesterday" and judged feasible, the words naming with whom not declassified; if that discussion is this call, the call is of Sept. 10. To check: the Agency''s record of the call. Names: Chiang Ching-kuo. Check: the day; Qian gives "September" and says only that it came before the talk with Kennedy of Sept. 11. Check: whether it was the discussion Chiang says in the talk of Sept. 11 he had "yesterday," [[cal.1963-09-10.china]].'
+    tags: [polity:us, polity:roc, name:chiang-ching-kuo]
+  - id: cal.1963-09.china-polemic-3
+    when: Sept., after the 21st
+    date: 1963-09
+    at: after 1963-09-21
+    thread: china-polemic
+    also: [soviet-union]
+    c: Agence France-Presse comments that the Soviet government's statement of Sept. 21 "brings the Sino-Soviet dispute into a new stage."
+    n: '[[w.mao-zedong-zhuan]], V, ch. 71 (the comment, told after the statement of Sept. 21; no day or note). To check: the Agence France-Presse dispatch, its day and text. See [[cal.1963-09-21.soviet-union]]. Check: the day: the book gives none.'
+    tags: [polity:fr, polity:ussr, polity:prc, ok:fields-time, ok:fields-place]
+  - id: cal.1963-09.china-polemic
+    when: Sept., after the 26th
+    date: 1963-09
+    at: after 1963-09-26
+    thread: china-polemic
+    also: [china-mao-foreign]
+    c: With National Day near and delegations of fraternal parties coming to China, the Central Committee decides to print no more commentaries on the CPSU open letter for the time.
+    n: '[[w.mao-zedong-zhuan]], V, ch. 71 (after the third commentary of Sept. 26; the fourth not until Oct. 22; no day, meeting or note). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 71). See [[cal.1963-09-26.china-leadership-4]]. Check: the day: the book gives only the stretch between the third commentary and the fourth.'
+    tags: [polity:prc, ok:fields-time, ok:fields-place]
+  - id: cal.1963-09.china-polemic-2
+    when: Sept., after the 2nd
+    date: 1963-09
+    at: after 1963-09-02
+    thread: china-polemic
+    also: [soviet-union, china-mao-foreign]
+    c: 'Mao Zedong 毛泽东 revises the Sept. 2 draft of the second commentary on the CPSU open letter, the first of three revisions. He retitles it "On the question of Stalin," for "Why be willing to be Stalin''s enemy?" He writes its opening: the Stalin question a great question the world over, which stirred every class and is still argued; no verdict is likely this century; among the working class and the revolutionary peoples most oppose negating Stalin wholesale and miss him more and more, in the Soviet Union too. Stalin''s secondary errors to be a lesson. Comrades who err: if they correct it, well; if not, wait, so long as they form no secret group. He adds Liu Shaoqi''s 刘少奇 name beside his own: "Chinese Marxist-Leninists as represented by Comrade Mao Zedong and Comrade Liu Shaoqi."'
+    n: '[[w.mao-zedong-zhuan]], V, ch. 71 and n.26 (the first revision, of the draft of Sept. 2; the title, the opening, the errors as a lesson, the comrades who err, Liu''s name; no day). [[w.lengxi-shinian-lunzhan-1956-1966]], 645–646 (the opening by Mao: the Stalin question a world question, no verdict likely this century; not the draft). [[w.jianguo-yilai-mao-zedong]], XVII, 63–68 (the title changed from "Why be willing to be Stalin''s enemy?" to "On the question of Stalin"; the passage that no verdict is likely this century; not which draft). Made public: [[w.lengxi-shinian-lunzhan-1956-1966]] (1999), the opening; the rest [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 71). To check: Mao Zedong 毛泽东, revision of the draft of Sept. 2 of the second commentary on the open letter of the CPSU Central Committee 《关于斯大林问题》 (manuscript 手稿), Sept. 1963 (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.26); Draft of the second comment on the CPSU open letter, "Why be willing to be Stalin''s enemy?", Sept. 2, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 68 n.1b). See [[cal.1963-09-06.china-leadership-5]]. Names: Mao Zedong, Stalin, Liu Shaoqi. Check: the day: the book gives the draft of Sept. 2 and, for the next revision, the draft of Sept. 5.'
+    tags: [polity:prc, polity:ussr, name:mao-zedong, name:stalin-joseph, name:liu-shaoqi, vis:only:prc, ok:fields-time, ok:fields-place]
+  - id: cal.1963-09.china-nuclear-diplomacy-4
+    when: Sept.
+    date: 1963-09
+    thread: china-nuclear-diplomacy
+    c: Another State Department report, supporting Robert Johnson's view, holds that China will "avoid rash military action" or "nuclear blackmail" and use its weapons as "political weapons to win respect, promote neutralism, encourage revolution."
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 449 (no note). Made public: by 2008 ([[w.qian-xiangli-lishi-de-bianju]], 449). To check: the report itself. See [[cal.1963-09.china-nuclear-diplomacy-3]]. Names: Robert H. Johnson. Check: the month, the year and the report''s name; Qian gives no date, author, title or note, and cites the report only beside Johnson''s study, begun about September 1963, before the satellite photographs of Oct. 15, 1964; it may be of any month between.'
+    tags: [polity:us, polity:prc, name:johnson-robert-h, ok:fields-place]
+  - id: cal.1963-09.china-moscow
+    when: Sept.
+    date: 1963-09
+    thread: china-moscow
+    also: [china-nuclear-diplomacy, soviet-union]
+    c: The Soviets make it clear that they would not feel obliged to honor the alliance treaty with China in the event of Chinese aggression against India or in the Taiwan Straits, by the record of Rusk's Policy Planning meeting of Oct. 15.
+    n: '[FRUS 1961–63, XXII: Northeast Asia, doc. 191](https://history.state.gov/historicaldocuments/frus1961-63v22/d191) (Highlights of the meeting of Oct. 15, 1963: "In September the Soviets made it clear"; the Soviet nuclear umbrella over the "Socialist camp" not unqualified support for Chinese aggression; the record gives no day, and does not say how or to whom the Soviets made it clear; Secret). Made public: FRUS 1961–63, XXII (1996). To check: the Soviet word itself (not named by the record). Check: the day; whether it is the Soviet government''s statement of September ([[cal.1963-09-01.soviet-union]]), which charges China with shelling the offshore islands without consulting the Soviet Union and with provoking the clash with India, or a communication to the United States.'
+    tags: [polity:ussr, polity:prc, polity:us]
+  - id: cal.1963-09-30.china-army
+    when: Sept. 30
+    date: '1963-09-30'
+    time: 1963-09-30T02:50Z
+    place: peking
+    thread: china-army
+    also: [china-foreign, africa]
+    c: Peking 北京. The military delegation of the Algerian Democratic and People's Republic, under Maj. Chadli Bendjedid 本·杰迪德·沙德利, commander of the Sixth Military Region, arrives by special plane at 10:50 a.m., invited by the Defense Ministry for National Day. Gen. Xu Guangda 许光达, Vice Minister of Defense, and more than five hundred officers of the army, navy and air force meet them at the airport.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/01/4/). The words: 今天上午; 十时五十分 (Oct. 1, 1963, 4). Names: Xu Guangda.'
+    tags: [polity:prc, polity:dz, name:xu-guangda]
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-army-2
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-army
+    also: [china-foreign, africa]
+    follows:
+      - cal.1963-09-30.china-army
+    c: Peking 北京. Luo Ruiqing 罗瑞卿 receives all the members of the Algerian military delegation and talks with them, before the lunch he gives for them.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/01/4/). The words: 宴会前 (Oct. 1, 1963, 4). See [[cal.1963-09-30.china-army]]. Names: Luo Ruiqing.'
+    tags: [polity:prc, polity:dz, name:luo-ruiqing]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T06:00Z
+    time_band: workday midday
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-army-3
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-army
+    also: [china-foreign, africa]
+    follows:
+      - cal.1963-09-30.china-army-2
+    c: Peking 北京. Luo Ruiqing 罗瑞卿 gives a lunch for the Algerian military delegation. He and Chadli speak. Luo praises the Algerian people for finding in armed struggle the road to independence, calls their victory a model for colonial peoples, condemns U.S. neocolonialist designs on Algeria, and says the Chinese people and army will stand with the Algerian side. He says the friendship of the two peoples and armies grows by the day.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/01/4/). The words: 今天中午 (Oct. 1, 1963, 4). See [[cal.1963-09-30.china-army]]. Names: Luo Ruiqing.'
+    tags: [polity:prc, polity:dz, name:luo-ruiqing]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T06:00Z
+    time_band: workday midday
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-foreign
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, afternoon. A Guinean table-tennis team of seven, three men and three women, led by the president of Guinea's table-tennis association, "Danba Lamin" 丹巴·拉明, arrives by air at China's invitation. Chen Xian 陈先, president of the Chinese Table Tennis Association, and Chinese players meet it.
+    n: '[[w.renmin-ribao]], [Oct. 2, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/02/3/). The words: 今天下午 (Oct. 2, 1963, 3). Check: the head''s name in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:gn]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-liu
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-liu
+    also: [china-foreign]
+    c: Peking 北京, afternoon. Liu Shaoqi 刘少奇 receives Lukman 鲁克曼, deputy speaker of Indonesia's Mutual Cooperation Parliament, and the parliamentary delegation he leads, and talks with them. Li Weihan 李维汉, Zhang Su 张苏, Wu Xinyu 武新宇 and Lian Guan 连贯 are present, with the Indonesian chargé "Sufulei Youshufu" 苏弗雷·尤淑夫.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The words: 今天下午 (Oct. 1, 1963, 2). See [[cal.1963-09-30.china-leadership-8]]. Names: Liu Shaoqi, Lukman, Li Weihan, Lian Guan. Check: the chargé''s name in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:id, name:liu-shaoqi, name:lukman, name:li-weihan, name:lian-guan]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-liu-2
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-liu
+    also: [china-political-legal]
+    c: Peking 北京, afternoon. Liu Shaoqi 刘少奇 receives Wirjono Prodjodikoro 维尔约诺·普罗佐迪科罗, president of Indonesia's Supreme Court, and his wife, and "Sushanduo Dituopuluozuo" 苏山多·蒂托普罗佐, chairman of the National Law Codification Committee, and his wife, and talks with them. Wu Defeng 吴德峰 and Zhang Zhirang 张志让, vice presidents of the Supreme People's Court, are present, with the Indonesian chargé d'affaires "Sufulei Youshufu" 苏弗雷·尤淑夫.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The words: 今天下午 (Oct. 1, 1963, 2). See [[cal.1963-09-30.china-liu]]. Names: Liu Shaoqi, Wu Defeng. Check: the names of the second guest and the chargé in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:id, name:liu-shaoqi, name:wu-defeng]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-liu-3
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-liu
+    also: [china-foreign]
+    c: Peking 北京, afternoon. Liu Shaoqi 刘少奇 receives the Albania–China Friendship Association's delegation under "Piluo Kangdi" 皮罗·康迪, member of the Albanian Party of Labor's Central Committee and first secretary of its Korçë district committee, and the Albanian Telegraphic Agency's delegation under its director "Ayete Ximijiu" 阿耶特·西米季乌, and talks with them. Jiang Nanxiang 蒋南翔, president of the China–Albania Friendship Association, Wu Lengxi 吴冷西, Zhu Muzhi 朱穆之 and Zhang Zhixiang 张致祥 are present, with the Albanian chargé "Sikuluofudi" 斯库洛伏蒂.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The words: 今天下午 (Oct. 1, 1963, 2). Names: Liu Shaoqi, Jiang Nanxiang, Wu Lengxi, Zhu Muzhi. Check: the Albanian names in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:al, name:liu-shaoqi, name:jiang-nanxiang, name:wu-lengxi, name:zhu-muzhi]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-foreign-2
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, afternoon. Zhu De 朱德 receives all members of the Indonesian sports delegation, led by "Suyuenuo Atemo" 苏约诺·阿特莫, deputy governor of Central Java and head of its sports directorate, and talks with them. Huang Zhong 黄中, deputy head of the State Physical Culture and Sports Commission, is present, with the Indonesian embassy's first secretary "Fadawan" 法达宛.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The words: 今天下午 (Oct. 1, 1963, 2). Names: Zhu De, Huang Zhong. Check: the Indonesian names in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:id, name:zhu-de, name:huang-zhong]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-united-front
+    when: By Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-united-front
+    c: 'Peking 北京. The eight minority-nationality delegations to the National Day celebrations have all reached Peking: 484 people from Inner Mongolia, Tibet, Xinjiang, Yunnan, Sichuan, Guizhou, Gansu, Fujian and Zhejiang, of forty nationalities. Two youth study-and-visit groups of 160 from the Inner Mongolia and Tibet autonomous regions also come.'
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). Check: the day each group arrived; the paper says all have arrived by the 30th.'
+    tags: [polity:prc]
+  - id: cal.1963-09-30.china-propaganda
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-propaganda
+    also: [china-foreign]
+    c: Peking 北京. Vice Premier Tan Zhenlin 谭震林 receives Hoàng Tùng 黄松, editor-in-chief of *Nhân Dân*, and the Vietnamese newspaper's delegation he leads, and talks with them. *Renmin ribao*'s deputy editors Hu Jiwei 胡绩伟 and Chen Jun 陈浚 are present.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/01/5/). The words: 先后 (Oct. 1, 1963, 5). Names: Tan Zhenlin, Hoàng Tùng.'
+    tags: [polity:prc, polity:drv, name:tan-zhenlin, name:hoang-tung]
+  - id: cal.1963-09-30.china-propaganda-2
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-propaganda
+    also: [china-foreign]
+    follows:
+      - cal.1963-09-30.china-propaganda
+    c: Peking 北京. Vice Premier Lu Dingyi 陆定一 receives Hoàng Tùng 黄松, editor-in-chief of *Nhân Dân*, and the Vietnamese newspaper's delegation he leads, and talks with them. *Renmin ribao*'s deputy editors Hu Jiwei 胡绩伟 and Chen Jun 陈浚 are present.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/01/5/). The words: 先后 (Oct. 1, 1963, 5). See [[cal.1963-09-30.china-propaganda]]. Names: Lu Dingyi, Hoàng Tùng.'
+    tags: [polity:prc, polity:drv, name:lu-dingyi, name:hoang-tung]
+  - id: cal.1963-09-30.china-economy
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-economy
+    also: [china-foreign]
+    c: Peking 北京, morning. Ishibashi Tanzan 石桥湛山, a Liberal Democratic Party Diet member and president of the Japan Industrial Exhibition 日本工业展览会, and his wife call on Nan Hanchen 南汉宸, chairman of the China Council for the Promotion of International Trade, and his wife, and talk with them. The exhibition's vice presidents Suzuki Kazuo 铃木一雄 and "Pingye Sanlang" 平野三郎 and "Chuanlai Yiguan" 川濑一贯, its mission head Yadoya Eiichi 宿谷荣一 and its advisers come; Li Zhuchen 李烛尘, Xiao Fangzhou 萧方洲, Song Yatian 宋亚田 and Yang Guoguang 杨国光 are present.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/01/5/). The words: 今天上午 (Oct. 1, 1963, 5). See [[cal.1963-09-29.china-leadership]]. Names: Ishibashi, Li Zhuchen. Check: the names of the two vice presidents in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:jp, name:ishibashi-tanzan, name:li-zhuchen]
+    time_range:
+      - 1963-09-29T22:00Z
+      - 1963-09-30T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-foreign-3
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, morning. Guo Moruo 郭沫若 receives Aparício Torelly 阿帕里西奥·托雷利, vice president of the Rio de Janeiro Brazil–China cultural association and head of *A Manha*, and talks with him. Chu Tunan 楚图南 and Ren Yinglun 任映仑 of the China–Latin America Friendship Association are present.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/01/5/). The words: 今天上午 (Oct. 1, 1963, 5). See [[cal.1963-10-02.china-leadership-7]]. Names: Guo Moruo, Chu Tunan.'
+    tags: [polity:prc, polity:br, name:guo-moruo, name:chu-tunan]
+    time_range:
+      - 1963-09-29T22:00Z
+      - 1963-09-30T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-foreign-4
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, afternoon. Guo Moruo 郭沫若 receives the Chilean poet "Feinanduo Gongsalaisi Wulisa'er" 费尔南多·贡萨莱斯·乌里萨尔, and talks with him. Chu Tunan 楚图南 and Ren Yinglun 任映仑 are present.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/01/5/). The words: 今天下午 (Oct. 1, 1963, 5). Names: Guo Moruo, Chu Tunan. Check: the poet''s name in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:cl, name:guo-moruo, name:chu-tunan]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai

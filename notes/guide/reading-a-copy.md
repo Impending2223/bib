@@ -64,7 +64,7 @@ pdftoppm -f 485 -l 485 -r 60 -png book.pdf probe      # then open probe-485.png 
 
 Yang Shangkun's diary: volume I is printed page plus 6, volume II plus 5 on the pages the auditors of Nov. 24 read (to about p. 390). The offset does not hold through volume II: a reader of Nov. 25 found printed 565 at page 520 of the file, and an auditor the same night found printed 649–664 at the file's page less 45 (the printed number is the file's page plus 45 there). So start from the offset, look at the printed number on the image, and step from there. Every page image shows its own printed number, so check each page as you read it. Where an offset from a book-check file does not hold, find the passage by its words instead (recipe 6).
 
-Salinger, *With Kennedy*: in printed pp. 176–88 the printed page is the file's page less 26, not less 20 as the work's book-check file says (an auditor, Nov. 25). Longley, *LBJ's 1968*: the copy on the Drive holds one chapter only, 25 pages (an auditor, Nov. 25). Take the page from the image in both, as everywhere.
+Salinger, *With Kennedy*: in printed pp. 176–88 the printed page is the file's page less 26, not less 20 as the work's book-check file says (an auditor, Nov. 25). Longley, *LBJ's 1968*: the copy on the Drive is the whole book, 380 pages by `pdfinfo`; `file` prints 25, which misled an auditor on Nov. 25 into calling it one chapter (a reader, Dec. 9). Take the page from the image in both, as everywhere.
 
 A page count from the `file` command is not the file's page count: on the copy of the Zhou Enlai nianpu, II, it prints "4 page(s)" for a volume of 773 pages, and a reader of Nov. 25 took the copy for a fragment and left a page unread. Count the pages with `pdfinfo` (or `mutool info`), and open the page.
 
@@ -133,6 +133,11 @@ A ZIP has no printed pages of its own. Delete the ZIP and the extracted files wh
 - The Public Papers: the govinfo PDF the note links, at its `#page=`; and the item's page on the American Presidency Project (presidency.ucsb.edu), read with WebFetch. Ask WebFetch to quote the date line and the words you need.
 - White House recordings: the catalogues under `daybook/recordings/` give each recording's time and participants.
 - The Congressional Record, the Statutes and the cases: the links the notes give.
+- *Peking Review*, from 1958, every issue with its supplements: massline.org/PekingReview/ (by year, e.g. `https://www.massline.org/PekingReview/PR1963/PR1963-36.pdf`), and the same scans at marxists.org/subject/china/peking-review/ (`.../1963/PR1963-36.pdf`). Page scans with no text layer: OCR to find the page, then read the page image (§5, §6).
+- *Hongqi* (Red Flag), 1958–69: bannedthought.net, China/Magazines/Hongqi/. Page scans with no text layer.
+- 国务院公报 (State Council Gazette), 1954–66: Wikimedia Commons, one category a year under "State Council Gazette", one PDF per issue.
+- *Renmin ribao* and *Cankao xiaoxi*: cn.govopendata.com, `/renminribao/YYYY/MM/DD/PAGE/` and `/cankaoxiaoxi/YYYY/MM/DD/PAGE/`, full text; fetch with `curl -s -A 'Mozilla/5.0' URL`, a few seconds apart.
+- Before you say a work has no copy, look here and in `notes/proposals/document-collections-inventory.md` (the collections found online, with where each is), not only on the Drive.
 
 A host the session's network does not allow fails with a proxy error. Say which host in your report; do not go round it.
 

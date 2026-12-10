@@ -262,8 +262,10 @@ entries:
     date: '1969-01-06'
     place: hanoi
     thread: vietnam-hanoi
+    follows:
+      - cal.1969-01-06.vietnam-hanoi
     c: 'The Secretariat, Lê Văn Lương, Tố Hữu and Nguyễn Văn Trân present, in the afternoon, hears the Central Women''s Party group on 1968 and its plans for 1969: the "three responsibilities" movement still spreading, women''s place and standing rising. In 1969 the movement a step higher: women''s labor, their life, their education, the Union''s organization; the Party group to sum up the work of the four years of the war.'
-    n: '*Thông báo số 04-TB/TW, ngày 4 tháng 2 năm 1969, Cuộc họp Ban Bí thư về công tác vận động phụ nữ năm 1969* (the meeting of the afternoon of Jan. 6), signed for the chief of the office by Phạm Chung, his deputy. [[w.van-kien-dang-toan]], XXX, 13–18. Made public: 2004. Names: Lê Văn Lương, Tố Hữu, Nguyễn Văn Trân.'
+    n: '*Thông báo số 04-TB/TW, ngày 4 tháng 2 năm 1969, Cuộc họp Ban Bí thư về công tác vận động phụ nữ năm 1969* (the meeting of the afternoon of Jan. 6), signed for the chief of the office by Phạm Chung, his deputy. [[w.van-kien-dang-toan]], XXX, 13–18. Made public: 2004. The order: after [[cal.1969-01-06.vietnam-hanoi]], the notices'' own words, the meeting of the morning ("Sáng ngày 6-1-1969", [[w.van-kien-dang-toan]], XXX, 37) before that of the afternoon ("Chiều ngày 6-1-1969", XXX, 13). Names: Lê Văn Lương, Tố Hữu, Nguyễn Văn Trân.'
     tags: [polity:drv, vis:only:drv, name:le-van-luong, name:nguyen-van-tran, name:to-huu]
   - id: cal.1969-01-06.china-leadership
     when: Jan. 6
@@ -2532,12 +2534,19 @@ entries:
     thread: china-ninth-congress
     also: [china-mao-cr]
     c: Mao complains, by his doctor's account, that ever more soldiers surround him.
-    n: '[[w.macfarquhar-maos-last-revolution]], 320 ("at this time"). Made public: 1994 ([[w.zhisui-private-life-of-chairman]], 517–518). To check: [[w.zhisui-private-life-of-chairman]], 517–518 (cited by [[w.macfarquhar-maos-last-revolution]], 320 n.58). Names: Mao Zedong. Check: the day; the book (320) places it after Lin Biao''s order of Oct. 18.'
+    n: '[[w.macfarquhar-maos-last-revolution]], 320 ("at this time"); [[w.zhisui-private-life-of-chairman]], 517–18. Made public: 1994 ([[w.zhisui-private-life-of-chairman]], 517–518). Check: Li Zhisui (517–18) places Mao''s complaints of the soldiers on the trip south of May 1969, to Wuhan, Hangzhou and Nanchang. Names: Mao Zedong. Check: the day; the book (320) places it after Lin Biao''s order of Oct. 18.'
     src:
       c: 1d7f6223
       rows:
         - 'w.macfarquhar-maos-last-revolution 320: all'
+        - 'w.zhisui-private-life-of-chairman 517–18: all'
     tags: [polity:prc, name:mao-zedong, vis:only:prc]
+    variants:
+      - field: date
+        value: 1969-05
+        witness: w.zhisui-private-life-of-chairman
+        reads: on the trip south of May 1969, right after the Ninth Congress, to Wuhan, Hangzhou and Nanchang
+        at: 517–18
   - id: cal.1969.china-leadership-28
     when: '1969'
     date: '1969'
@@ -3364,3 +3373,272 @@ entries:
       rows:
         - 'w.pu-weihua-zalan-jiu-shijie 248: all'
     tags: [polity:prc, ok:fields-place]
+  - id: cal.1969.china-border-war
+    when: 1969, after Mar. 2
+    date: '1969'
+    at: after 1969-03-02
+    thread: china-border-war
+    also: [china-mao]
+    c: Mao 毛泽东 comes to hold that the Soviet Union, not the United States, is the main threat to China's security.
+    n: '[[w.zhisui-private-life-of-chairman]], 23 ("Sometime after the hostilities began on March 2, 1969"). Made public: 1994. See [[cal.1969-03-02.china-leadership-5]]. Names: Mao Zedong. Check: the month and day, not given; the place, not given.'
+    tags: [polity:prc, name:mao-zedong, vis:only:prc]
+  - id: cal.1969.china-border-war-2
+    when: 1969, after Mar. 2
+    date: '1969'
+    at: after 1969-03-02
+    thread: china-border-war
+    also: [china-army]
+    follows:
+      - cal.1969.china-border-war
+    c: People in China are called on to "dig tunnels deep, store grain everywhere, and never seek hegemony."{2} In the cities citizens are mobilized to dig underground air-raid shelters against a Soviet attack.{3} In Peking the tunnels are to shelter the whole population for weeks.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.zhisui-private-life-of-chairman]], 23 (the call; the mobilization in the cities, after Mao''s conclusion on the Soviet threat); [[w.zhisui-private-life-of-chairman]], 514 (the shelters dug by city residents); [[w.zhisui-private-life-of-chairman]], 514. Check: the year, month and day: Li dates the call only after the clashes of Mar. 2, 1969, and before the detente with the United States. The order: after [[cal.1969.china-border-war]], [[w.zhisui-private-life-of-chairman]], 23 ("His conviction led to ... in the meantime" the call). Check: Li Zhisui (514) has the city residents mobilized in August 1969.'
+    src:
+      c: d9571f0b
+      rows:
+        - 'w.zhisui-private-life-of-chairman 23: ?'
+        - 'w.zhisui-private-life-of-chairman 514: 3, 4'
+    tags: [polity:prc, vis:only:prc]
+  - id: cal.1969.china-mao
+    when: '1969'
+    date: '1969'
+    thread: china-mao
+    c: Liu becomes pregnant. Ye Qun, taking the child to be Mao's, has her stay in a room kept for high-level cadres at the air force general hospital and sends her delicacies daily until the birth. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 481. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Ye Qun, Mao Zedong, Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:ye-qun, name:mao-zedong, name:li-zhisui]
+  - id: cal.1969.china-mao-2
+    when: '1969'
+    date: '1969'
+    thread: china-mao
+    c: 'Liu has a boy. Ye Qun is delighted: with this child the Chairman can continue his family line. Several people remark the child looks like Mao. Li Zhisui and Wu Xujun visit Liu in the hospital; Li keeps to himself that Mao cannot have children. By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 481. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Ye Qun, Mao Zedong, Li Zhisui, Wu Xujun. Check: the day; the paternity is Liu''s and Ye Qun''s belief, as Li gives it.'
+    tags: [polity:prc, vis:only:prc, name:ye-qun, name:mao-zedong, name:li-zhisui, name:wu-xujun]
+  - id: cal.1969.china-zhou
+    when: '1969'
+    date: '1969'
+    at: before 1969-04
+    place: peking
+    thread: china-zhou
+    c: 'Before the Ninth Congress, one evening at Wang Dongxing''s home, Zhou Enlai asks Li Zhisui what Mao says of the new party leadership. Li: little; Mao leaves it to the Central Cultural Revolution Group and the ad hoc policy group. Jiang Qing, Li tells him, has singled him out from the start; Mao is unhappy with her over the May 16 Rebels in the Foreign Ministry. Zhou: for decades he has helped her, bringing her from Yanan to Chongqing for a toothache in the war, arranging her trips to the Soviet Union in 1949 and 1956. He asks whom else Li has told: only Wang. Zhou asks him to keep it quiet. By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 508–09; [[w.zhisui-mao-zedong-siren-yisheng]], 490 (one night 夜裏, at the South Building 南樓; the toothache of 1945). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Check: the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 490) has Li meet Zhou one night at the South Building 南樓, and Zhou shut the door; the English edition (508) has Wang Dongxing''s home. Names: Zhou Enlai, Li Zhisui, Wang Dongxing, Mao Zedong, Jiang Qing. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): Li says Zhou Enlai was "visibly distressed", "caught in the middle" ([[w.zhisui-private-life-of-chairman]], 508).'
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:li-zhisui, name:wang-dongxing, name:mao-zedong, name:jiang-qing, ok:fields-time]
+  - id: cal.1969.china-leadership-87
+    when: '1969'
+    date: '1969'
+    at: before 1969-04
+    place: peking
+    thread: china-leadership
+    c: Zhou Enlai, at first for Wang Dongxing's appointment to the Politburo, assures him that all members of the ad hoc policy group, Wang included, will be made members of the leading group. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 511. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Zhou Enlai, Wang Dongxing, Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:wang-dongxing, name:li-zhisui]
+  - id: cal.1969.china-leadership-77
+    when: '1969'
+    date: '1969'
+    at: before 1969-04
+    place: peking
+    thread: china-leadership
+    follows:
+      - cal.1969.china-leadership-87
+    c: Wang Dongxing, under consideration for the Politburo, has a bleeding duodenal ulcer during the deliberations and goes into hospital. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 511; [[w.zhisui-mao-zedong-siren-yisheng]], 492 (the duodenal ulcer). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Wang Dongxing, Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:li-zhisui]
+  - id: cal.1969.china-mao-3
+    when: '1969'
+    date: '1969'
+    at: before 1969-04
+    place: peking
+    thread: china-mao
+    follows:
+      - cal.1969.china-leadership-77
+    c: 'Zhou Enlai takes Li Zhisui and the nurse Wu Xujun to tell Mao of Wang''s illness. As Li explains the danger of a massive loss of blood, Zhou weeps, saying Wang is a good comrade, and Li and Wu weep too. Mao says nothing, then: if Wang is sick, get him the treatment the doctors suggest. By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 511. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Zhou Enlai, Wang Dongxing, Mao Zedong, Li Zhisui, Wu Xujun. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:wang-dongxing, name:mao-zedong, name:li-zhisui, name:wu-xujun]
+  - id: cal.1969.china-mao-4
+    when: '1969'
+    date: '1969'
+    at: before 1969-04
+    place: peking
+    thread: china-mao
+    follows:
+      - cal.1969.china-mao-3
+    c: As they leave, Mao remarks to his nurse Liu that they cried over Wang as though there had been a death in their families. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 511; [[w.zhisui-mao-zedong-siren-yisheng]], 492 (the nurse Liu). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Wang Dongxing, Li Zhisui. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): Li says Mao suspected "something of a faction" ([[w.zhisui-private-life-of-chairman]], 511).'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:wang-dongxing, name:li-zhisui]
+  - id: cal.1969.china-leadership-79
+    when: '1969'
+    date: '1969'
+    at: before 1969-04
+    place: peking
+    thread: china-leadership
+    c: Jiang Qing and Kang Sheng, firmly against Wang Dongxing's appointment to the Politburo, meet Zhou Enlai and win him to their side. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 511. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Jiang Qing, Kang Sheng, Zhou Enlai, Wang Dongxing, Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:jiang-qing, name:kang-sheng, name:zhou-enlai, name:wang-dongxing, name:li-zhisui]
+  - id: cal.1969.china-leadership-88
+    when: '1969'
+    date: '1969'
+    at: before 1969-04
+    place: peking
+    thread: china-leadership
+    follows:
+      - cal.1969.china-leadership-79
+    c: Zhou Enlai asks Wang Dongxing, still seriously ill, to withdraw from the competition for the Politburo. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 511. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Zhou Enlai, Wang Dongxing, Li Zhisui. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): Li calls the act a "betrayal of Wang Dongxing" ([[w.zhisui-private-life-of-chairman]], 511).'
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:wang-dongxing, name:li-zhisui]
+  - id: cal.1969.china-leadership-78
+    when: '1969'
+    date: '1969'
+    at: before 1969-04
+    place: peking
+    thread: china-leadership
+    follows:
+      - cal.1969.china-leadership-88
+    c: 'Li Zhisui visits Wang Dongxing in hospital and passes on Mao''s remark. Wang is not worried by Mao''s suspicions: we all work for him, not for anyone else. Zhou, he says, did just what Jiang Qing and Kang Sheng asked, and has no sense of personal loyalty. By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 511–12; [[w.zhisui-mao-zedong-siren-yisheng]], 492 (Mao''s remark passed on; one talk). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui, Wang Dongxing, Mao Zedong, Zhou Enlai, Jiang Qing, Kang Sheng. Check: the day. Check: the English (511–12) has two talks, the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 492) one.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, name:wang-dongxing, name:mao-zedong, name:zhou-enlai, name:jiang-qing, name:kang-sheng]
+  - id: cal.1969.china-army
+    when: '1969'
+    date: '1969'
+    thread: china-army
+    c: The air force collects Lin Liguo's speeches and sends them to Mao. In the air force Lin Liguo's name is mentioned right after his father's, and calls for loyalty to the air force include calls for loyalty to him. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 512. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Check: the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 492) has the speeches reach Mao through one of his women friends whose husband worked at Air Force headquarters. Names: Lin Biao, Mao Zedong, Li Zhisui. Check: the day; Li has it not long after the Ninth Congress.'
+    tags: [polity:prc, vis:only:prc, name:lin-biao, name:mao-zedong, name:li-zhisui]
+  - id: cal.1969.china-mao-5
+    when: 1969, after Mar. 2
+    date: '1969'
+    at: after 1969-03-02
+    thread: china-mao
+    c: 'Mao puts a riddle to Li Zhisui: with the Soviet Union north and west, India south and Japan east, what should China do if all its enemies united to attack from four sides? By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 514. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui. Check: the day; Li has it at the height of the war scare after the clashes of March 1969.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui]
+  - id: cal.1969.china-mao-6
+    when: 1969, after Mar. 2
+    date: '1969'
+    at: after 1969-03-02
+    thread: china-mao
+    follows:
+      - cal.1969.china-mao-5
+    c: 'Li Zhisui, after a day, has no answer. Mao: beyond Japan is the United States; the ancestors counseled negotiating with faraway countries while fighting near ones. The United States never occupied Chinese territory. Nixon, a longtime rightist and anti-communist, says what he thinks; Mao likes to deal with rightists. Li asks how they could negotiate with the United States. By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 514. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui, Nixon. Check: the day; Li has it the day after the riddle.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): Li says he was "aghast" at Mao''s talk of negotiating with the United States; "Neither I nor Wang Dongxing believed Mao" ([[w.zhisui-private-life-of-chairman]], 514).'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui, name:nixon-richard-m]
+  - id: cal.1969.china-leadership-89
+    when: '1969'
+    date: '1969'
+    place: peking
+    thread: china-leadership
+    c: In the Ministry of Public Health the drivers of the minister and vice-ministers rebel and cut off the water and heat of the ministry's quarters; the other faction takes the keys of the accounting office and will pay no one who has not declared for it. Li Zhisui, who takes no side, lives there. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 521; [[w.zhisui-mao-zedong-siren-yisheng]], 501 (the drivers; the keys). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui]
+  - id: cal.1969.china-mao-7
+    when: '1969'
+    date: '1969'
+    thread: china-mao
+    c: Mao has Li Zhisui tell Wang Dongxing to move Li's and Wu Xujun's personnel files to the Central Bureau of Guards, and their quarters to the General Office's quarters near Xidan. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 521; [[w.zhisui-mao-zedong-siren-yisheng]], 501 (Wu Xujun; Xidan). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui, Wang Dongxing, Wu Xujun. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:wang-dongxing, name:li-zhisui, name:wu-xujun]
+  - id: cal.1969.china-leadership-81
+    when: '1969'
+    date: '1969'
+    thread: china-leadership
+    c: Not long after the announcement that cadres and intellectuals are to go to May 7 Cadre Schools, the whole office where Li Zhisui's wife Lillian works is sent to a remote part of Heilongjiang near the Soviet border. Li is left with their two sons. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 521–22. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui. Check: the day; Li says later (526) that she was moved to a May 7 school in Henan just before he reached Heilongjiang in 1970. Check: the place; the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 501) names the county, 肇遠縣.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui]
+  - id: cal.1969.china-mao-8
+    when: '1969'
+    date: '1969'
+    at: before 1969-04
+    thread: china-mao
+    c: 'Before the Ninth Congress the cult of Mao is at its height: buttons and the little red book everywhere, a recitation of Mao''s words in every shop transaction and at the start and end of every workday, millions bowing morning and evening before his portrait to ask instructions and report. By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 507. Names: Mao Zedong, Li Zhisui. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): Li calls Mao''s thought the country''s "collective mantra", and says the Cultural Revolution had plunged the country "into chaos" ([[w.zhisui-private-life-of-chairman]], 507–08).'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui, ok:fields-time]
+  - id: cal.1969.china-leadership-82
+    when: '1969'
+    date: '1969'
+    at: before 1969-04
+    thread: china-leadership
+    c: Before the Ninth Congress the Politburo is decimated, Deng Xiaoping purged, most provincial leaders out of their posts and the provinces run by military-dominated revolutionary committees; the majority of the Central Committee elected by the Eighth Congress is removed. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 508. Names: Deng Xiaoping, Li Zhisui. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): Li calls the Ninth Congress the "culmination" of the Cultural Revolution ([[w.zhisui-private-life-of-chairman]], 508).'
+    tags: [polity:prc, vis:only:prc, name:deng-xiaoping, name:li-zhisui]
+  - id: cal.1969.china-leadership-84
+    when: '1969'
+    date: '1969'
+    at: after 1969-03-01
+    thread: china-leadership
+    c: With Lin Biao near the height of his power, the army controls government offices and work units at every level. Provincial military commanders have replaced the party secretaries; soldiers run the bureaucracy, even the villas Mao uses. The country studies Mao's thought and learns from the army; all wear uniforms, Mao only for rare public appearances. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 513. Names: Lin Biao, Mao Zedong, Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:lin-biao, name:mao-zedong, name:li-zhisui]
+  - id: cal.1969.china-border-war-3
+    when: '1969'
+    date: '1969'
+    at: after 1969-03-02
+    thread: china-border-war
+    c: After the clashes of March 1969 on Zhenbao Island the whole country is mobilized for war. Tens of millions are evacuated from the cities to the countryside, and others from the borders. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 513–14. Names: Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, ok:fields-place]
+  - id: cal.1969.china-mao-9
+    when: 1969, by April
+    date: '1969'
+    at: before 1969-04
+    thread: china-mao
+    c: Mao calls the "May 16" group 五一六 counterrevolutionary and tells the Central Cultural Revolution Group 文革小組 to state at a rally of ten thousand that it does not oppose Zhou Enlai. By Li Zhisui's account, as he tells it to Zhou before the Ninth Congress.
+    n: '[[w.zhisui-private-life-of-chairman]], 509; [[w.zhisui-mao-zedong-siren-yisheng]], 490 (主席說『五一六』是反革命組織，要文革召開萬人大會說明，不能反你). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1969.china-zhou]]. Names: Mao Zedong, Zhou Enlai, Li Zhisui. Check: the year; Li gives no date for Mao''s order, only that he told Zhou of it before the Ninth Congress of April 1969. Check: the English edition (509) has Jiang Qing and her colleagues organize the "May 16 Rebels" in the Foreign Ministry against Zhou and Chen Yi; the Chinese edition (490) has Jiang''s side stir up the whole foreign-affairs system against Zhou.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:zhou-enlai, name:li-zhisui, ok:fields-place]
+  - id: cal.1969.china-leadership-80
+    when: 1969, by April
+    date: '1969'
+    at: before 1969-04
+    place: peking
+    thread: china-leadership
+    follows:
+      - cal.1969.china-mao-9
+    c: 'Jiang Qing, with Kang Sheng and Chen Boda, in the outer rest room of Mao''s swimming pool 游泳池外間休息室: there is no need for so large a rally; a talk with a few dozen delegates will do. Li Zhisui hears them. By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 509; [[w.zhisui-mao-zedong-siren-yisheng]], 490 (the outer rest room; 找個幾十名代表來談談就可以了). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1969.china-mao-9]]. Names: Jiang Qing, Kang Sheng, Chen Boda, Li Zhisui. Check: the year, as for [[cal.1969.china-mao-9]]. Check: the English edition (509) names Kang Sheng and Chen Boda and has Li hear them; the Chinese edition (490) has "Jiang Qing and a few others" 江青他們幾個人 and does not say that Li heard them.'
+    tags: [polity:prc, vis:only:prc, name:jiang-qing, name:kang-sheng, name:chen-boda, name:li-zhisui]
+  - id: cal.1969.china-border-war-4
+    when: By 1969
+    date: '1969'
+    thread: china-border-war
+    c: The Soviet Union has set along the Sino-Soviet border 32 regular divisions, 12 medium-range rocket divisions and 5 air corps with 3,685 fighters, and in Outer Mongolia 5 divisions and medium-range missile bases able to fire nuclear weapons. The build-up began in the middle 1960s.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 439 and n.13 (Zhang Shaoshu, *Diyu? Youhu?*, 265). To check: Zhang Shaoshu''s figures. Check: the date of the count, and the Soviet side''s figures.'
+    tags: [polity:prc]
+  - id: cal.1969.china-zhou-2
+    when: 1969, by April
+    date: '1969'
+    at: before 1969-04
+    thread: china-zhou
+    c: Lin Biao, once, says to Wang Dongxing that Zhou Enlai is an "obedient servant". By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 509. [[w.zhisui-mao-zedong-siren-yisheng]], 490 (像個老當差的; 唯唯諾諾，畢恭畢敬，唯命是從). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966-11-10.china-leadership-7]]. Names: Lin Biao, Wang Dongxing, Zhou Enlai, Li Zhisui. Check: the day and year; Li says only "once". It is placed with the passage on Zhou before the Ninth Congress (508).'
+    tags: [polity:prc, vis:only:prc, name:lin-biao, name:wang-dongxing, name:zhou-enlai, name:li-zhisui]
+  - id: cal.1969.cuba-bay-of-pigs
+    when: 1969, after Dulles's death
+    date: '1969'
+    at: after 1969-01-29
+    thread: cuba-bay-of-pigs
+    c: The CIA, after holding them some months, returns Dulles's drafts of his *Harper's* article on the Bay of Pigs, and his correspondence with the magazine, to Mrs. Dulles, saying there is no security objection to publication.
+    n: '[[w.jackson-allen-welsh-dulles-as]], 145–46, 154 n.89. Made public: [[w.jackson-allen-welsh-dulles-as]] (released by the CIA''s Historical Review Program, Apr. 26, 1994). Printed for internal circulation: [[w.jackson-allen-welsh-dulles-as]] (CIA Historical Staff, 1973). See [[cal.1961-11.cuba-bay-of-pigs-3]]. Names: Dulles. Check: the day; Jackson gives none.'
+    tags: [name:dulles-allen-w, ok:fields-place]

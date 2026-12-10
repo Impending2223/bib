@@ -1,0 +1,137 @@
+patch: 2026-12-10-small-readings-w4
+by: 'Sonnet reader, small readings part w4: the ops that touch entries only the w3 patch adds or edits (to merge after w3)'
+ops:
+- check:
+    id: cal.1960-12-12.transition-and-staff-nsc
+    text: 'Check: a routing slip in the CIA''s copy, Warner to the Director, Dec. 19, 1960, says the study "is due for release 20 December" (see [[cal.1960-12-19.transition-and-staff-nsc]]); the day the print was issued.'
+- add:
+    entry:
+      id: cal.1960-12-19.transition-and-staff-nsc
+      when: Dec. 19
+      date: '1960-12-19'
+      thread: transition-and-staff-nsc
+      place: washington
+      c: Warner, the CIA's Legislative Counsel, sends Dulles, by memorandum for information, the second of the Senate Subcommittee on National Policy Machinery's staff reports, on the National Security Council. It suggests a new group in place of the Planning Board, in a rather different role, and abolishing the Operations Coordinating Board. The study is due for release Dec. 20.
+      n: '[CIA Reading Room, CIA-RDP91-00965R000300100003-4](https://www.cia.gov/readingroom/document/cia-rdp91-00965r000300100003-4) (the routing slip, the copy''s second-last page, dated Dec. 19, 1960). Made public: CIA Reading Room (approved for release Oct. 16, 2003). See [[cal.1960-12-12.transition-and-staff-nsc]]. Names: Warner, Dulles.'
+      tags:
+      - name:warner-john-s
+      - name:dulles-allen-w
+- primary:
+    id: cal.1961-01-25.laos-2
+    text: Kennedy, news conference of Jan. 25, 1961, [1961 Pub. Papers 16](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=74) (the answer to question 29).
+- add-words:
+    id: cal.1961-01-25.laos-2
+    after: end
+    words: The British Government has put to the Soviet Union a proposal to reestablish the International Control Commission, with no answer yet; "We ought to know shortly" whether there is hope.
+    text: '[1961 Pub. Papers 16](https://www.govinfo.gov/content/pkg/PPP-1961-book1/pdf/PPP-1961-book1.pdf#page=74)'
+- edit:
+    id: cal.1960-03-02.latin-america-trip
+    base: 1110b77a
+    kind: expand
+    set:
+      when: Mar. 2
+      time: 1960-03-02T20:05Z
+      time_zone: America/Montevideo
+      c: 'Eisenhower addresses a joint session of Uruguay''s National Congress, at the Legislative Palace. The United States covets no land and will not dictate; he cites the Philippines, Alaska, Hawaii and Puerto Rico.{4} He answers the feeling that it has been less generous to Latin America: public and private funds from the United States came to about $1 billion in the last fiscal year.{5} He congratulates Uruguay on the common-market meeting held at Montevideo the month before, and says a Fulbright agreement is to be concluded within days. He re-pledges to devote part of the savings from disarmament to a fund for world aid.{3}'
+      n: 'Address Before a Joint Session of the National Congress of Uruguay, [1960–61 Pub. Papers 267](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=319) (Mar. 2, 1960; the note: "The President spoke at 6:05 p.m. at the Legislative Palace"; the opening words to Senator Juan Carlos Raffo Fravega, President of the General Assembly and of the Senate). [[w.eisenhower-white-house-years]], 530 (the arrival and motorcade the same afternoon; not the address). See [[cal.1960-02-23.latin-america]]. Names: Eisenhower, Raffo Fravega.'
+      src:
+        rows:
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=319: 4, 5, 3'
+      tags:
+      - name:eisenhower-dwight-d
+      - name:juan-carlos-raffo-fravega
+    settles:
+    - 'Check: Montevideo.'
+- add:
+    entry:
+      id: cal.1960-03-02.latin-america-trip-10
+      when: Mar. 2
+      date: '1960-03-02'
+      thread: latin-america-trip
+      place: santiago
+      c: Eisenhower thanks the Chileans at Los Cerrillos Airport, Santiago, on leaving for Uruguay. He recalls the American pioneers who put into Chilean ports on the way round South America to the West, says technology has shrunk the world, and leaves with admiration for Chile's efforts for internal stability and progress and its work in the world community.
+      n: 'Remarks at Los Cerrillos Airport in Santiago Upon Leaving for Uruguay, [1960–61 Pub. Papers 264](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=316) (Mar. 2, 1960; the opening words to Sotero del Rio, Minister of the Interior). See [[cal.1960-03-02.latin-america-trip]]. Names: Eisenhower, del Rio.'
+      tags:
+      - name:eisenhower-dwight-d
+      - name:sotero-del-rio
+- follows:
+    id: cal.1960-03-02.latin-america-trip-6
+    add:
+    - cal.1960-03-02.latin-america-trip-10
+    basis: '[1960–61 Pub. Papers 264](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=316) (the departure from Santiago "for Uruguay")'
+- add:
+    entry:
+      id: cal.1960-03-02.latin-america-trip-11
+      when: Mar. 2
+      date: '1960-03-02'
+      thread: latin-america-trip
+      place: montevideo
+      time: 1960-03-02T17:00Z
+      time_approx: true
+      time_zone: America/Montevideo
+      c: At the obelisk in Montevideo, Eisenhower receives the city's medal of honor from Daniel Fernandez Crespo, President of the Departmental Council, in the presence of Nardone. He says that if the medal is earned, it is earned by the peoples of the United States and Uruguay, champions of freedom.
+      n: 'Remarks Upon Receiving a Medal From the President of the Departmental Council of Montevideo, [1960–61 Pub. Papers 266](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=318) (Mar. 2, 1960; the note: "approximately 3 p.m." at the obelisk). See [[cal.1960-03-02.latin-america-trip]]. Names: Eisenhower, Fernandez Crespo, Nardone.'
+      tags:
+      - name:eisenhower-dwight-d
+      - name:daniel-fernandez-crespo
+      - name:nardone-benito
+- add:
+    entry:
+      id: cal.1960-03-02.latin-america-trip-12
+      when: Mar. 2
+      date: '1960-03-02'
+      thread: latin-america-trip
+      place: montevideo
+      follows:
+      - cal.1960-03-02.latin-america-trip
+      c: Senator Raffo presents Eisenhower a medal for the General Assembly at a reception just after the address. Eisenhower thanks him; his only regret is that his message was not so eloquent as he wished.
+      n: 'Remarks Upon Receiving a Medal Presented by the President of the General Assembly, [1960–61 Pub. Papers 272](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=324) (Mar. 2, 1960; the note: "immediately following" the address). See [[cal.1960-03-02.latin-america-trip]]. Names: Eisenhower, Raffo Fravega.'
+      tags:
+      - name:eisenhower-dwight-d
+      - name:juan-carlos-raffo-fravega
+- add:
+    entry:
+      id: cal.1960-03-02.latin-america-trip-13
+      when: Mar. 2
+      date: '1960-03-02'
+      thread: latin-america-trip
+      place: montevideo
+      time_range:
+      - 1960-03-02T21:00Z
+      - 1960-03-03T00:00Z
+      time_band: evening
+      time_zone: America/Montevideo
+      range_basis: record
+      c: At Nardone's dinner at the presidential residence in Montevideo, Eisenhower toasts the President of the National Council of Government and the Uruguayan people. He recalls that the policy of nonintervention was formalized at Montevideo more than a quarter-century before, and hopes other nations will follow the example.
+      n: 'Toast of the President at a Dinner Given in His Honor by President Nardone of Uruguay, [1960–61 Pub. Papers 272–73](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=324) (Mar. 2, 1960; the note: the dinner at the presidential residence). See [[cal.1960-03-02.latin-america-trip]]. Names: Eisenhower, Nardone.'
+      tags:
+      - name:eisenhower-dwight-d
+      - name:nardone-benito
+- add:
+    entry:
+      id: cal.1960-03-03.latin-america-trip-3
+      when: Mar. 3
+      date: '1960-03-03'
+      thread: latin-america-trip
+      place: montevideo
+      time: 1960-03-03T10:15Z
+      time_zone: America/Montevideo
+      c: 'Eisenhower, to the staff of the Embassy at Montevideo: everyone from America abroad is an ambassador, and the country is judged by what each does and how each acts. Making peace falls to each of them, down to a courteous "Good morning." He has begun meeting friends in corporations to urge the same on their representatives abroad.'
+      n: 'Remarks to the Staff of the U.S. Embassy in Montevideo, [1960–61 Pub. Papers 273–74](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=325) (the item''s heading gives March 3, 1960; the note: 8:15 a.m., from the rear portico of the Embassy residence). See [[cal.1960-03-02.latin-america-trip]]. Names: Eisenhower.'
+      tags:
+      - name:eisenhower-dwight-d
+- add:
+    entry:
+      id: cal.1960-03-03.latin-america-trip-4
+      when: Mar. 3
+      date: '1960-03-03'
+      thread: latin-america-trip
+      place: montevideo
+      c: 'Eisenhower and Nardone issue the Declaration of Montevideo: respect for human rights and dignity, democratic institutions strengthened, anti-democratic actions or penetration repudiated; these principles accepted throughout the Americas, in strict compliance with nonintervention; support for the organizations that promote peace, international security and the economic, social and cultural development of the American nations; both countries to increase their economic, social and cultural cooperation.'
+      n: 'The Declaration of Montevideo, [1960–61 Pub. Papers 275](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=327) (Mar. 3, 1960; the note: "released at Montevideo"). See [[cal.1960-03-02.latin-america-trip]]. Names: Eisenhower, Nardone.'
+      tags:
+      - name:eisenhower-dwight-d
+      - name:nardone-benito
+- cite:
+    id: cal.1960-03-07.latin-america-trip
+    item: '[[w.eisenhower-white-house-years]], 533 (the return from Puerto Rico less than two weeks before Mar. 17; not the day)'

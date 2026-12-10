@@ -303,6 +303,7 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 136. A bibliography for the 1960 FRUS pass's entries (Dec. 6, 2026). Open.
 
 - The default: a reading of the works on hand, thread by thread, for their 1959–61 chapters, each cite added with the `cite` op and each new event entered; works not on hand under "To check" and listed for getting; the threads with most entries and thinnest literature first, the official histories first; Sonnet reads, Opus audits (`notes/proposals/frus-1960-literature.md`).
+- Dec. 9, the owner: "No, no, put this all the bottom of the queue. I'm not sure how this got such a high position in the queue." Now the queue's last item (52).
 
 ## 138. A trial of Sonnet audits against Opus audits (Dec. 8, 2026). Open (the owner's request; the design a default).
 
@@ -333,3 +334,116 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 153. The thread of the Secretariat and Politburo meetings of Apr. 2–4, 1960 (Dec. 9, 2026). Open.
 
 - The owner, of `cal.1960-04-02.china-leadership-2`: "Do we not have a better thread for this?" Default: Finance and economy (`china-economy`), with Agriculture and Zhou Enlai as its other threads. The split into one entry for each meeting, by Yang Shangkun's diary, is left for a reading.
+
+## 156. A letter dated one day and handed over on another (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audit of the CUHK vol. 5 reading for 1963: a letter dated one day and handed over on another is one event. Where the tree already enters the handing-over, the letter's content goes into that entry, and no second entry is made for its date. Applied to the CPSU letters of Feb. 21 and Mar. 30, 1963 (`cal.1963-02-22.soviet-union`, `cal.1963-04-02.china-leadership`). To overrule: an entry for the letter's date as well, with `follows:` from the handing-over.
+
+## 157. Tan Furen's killing dated from the tree (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audit of Li Zhisui part 3c: Li gives the killing of Tan Furen only as "during the Cultural Revolution", before a friend's visit of spring 1974 (Chinese ed., 14). The tree has Tan at work on Dec. 25, 1968 (from Yang Jisheng). The entry is dated Dec. 1968, "after the 25th", the first date the two leave open, and its note says the date rests on the tree, not on Li's page. Place: Kunming (Chinese ed., 14). To overrule: another date from a source that dates the killing.
+
+## 158. "Early winter" 初冬 1961 dated December (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audit of the CUHK vol. 4 reading for 1961: Lin Yunhui dates Yang Mushui's letter to Ma Yinchu 初冬, early winter, 1961. The entry (`cal.1961-12.china-agriculture`) is dated "Dec., early winter", by the house's reckoning that winter opens at the December solstice; a Check notes that the Chinese reckoning starts early winter in November. To overrule: November, by the Chinese reckoning.
+
+## 159. A condition that began before November 1970 and ran into it is dated to its start (Dec. 9, 2026). Open.
+
+- The default, taken by the second Opus audit of Li Zhisui part 2b (printed pp. 494–530): R1 takes in November 1970, but a state of affairs that began earlier in 1970 and lasted into November (Wang Dongxing's suspension, Zhang Yufeng's service, the rise of Wang Hairong and Tang Wensheng) gets no November entry; each is dated to its start, outside the span, and struck. It settles the six entries of Li p. 530 (Chinese 507–08). To overrule: enter each as "Nov. 1970, continuing", and the six are restored from the audit's note (`notes/leftovers/li-zhisui-2b-audit.md`, "Second audit"). The audit of Li part 2d applied the same default to seven acts of Chinese 508 (Wang Dongxing's self-criticisms and what followed, Aug.–Sept. 1970 by the Mao nianpu) and struck them; the reader's version is in commit 10764808, and the audit's note (`notes/leftovers/li-zhisui-2d-audit.md`) says how to restore them.
+
+## 160. A public reaction with no actor of its own goes into the entry of the act it reacts to (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audit of Li Zhisui part 2e: the wide notice that Jiang Qing's *Renmin ribao* photograph of Sept. 30, 1962 drew (Li, English 401, Chinese 387) is not an entry of its own. Its words go into the photograph's entry (`cal.1962-09.china-leadership-2`), and Li's later judgment of it into a Commentary gloss on `cal.1962-09-29.china-leadership`. To overrule: enter the reaction as its own entry, month-dated, from the reader's version of the patch (`inbox/2026-12-09-li-zhisui-2e.yaml` before the audit; `notes/leftovers/li-zhisui-2e-audit.md`).
+
+## 161. Harriman's meeting with Khrushchev of July 26, 1963 stays one entry past ruling 114's length (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audits of CUHK runs v5-1962j and v5-1962k: the sitting is one event, so its China passages and its Germany passages (FRUS 1961–63 VII doc. 354; XV doc. 201) stay in one entry, `cal.1963-07-26.china-nuclear-diplomacy`, filed also under `berlin-and-vienna`. With runs g, j and k merged its line runs past 300 words, over ruling 114's 100. The question for the owner: should it become a parent entry with a China subentry and a Germany subentry? Where it applies: this entry, and any sitting whose record covers several matters at this length.
+
+## 162. A source's reading set inside a calendar line is taken out of the line (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audit of CUHK run v5-1962f (Qian, pp. 279, 287): words such as "Qian Xiangli has ..." or "Qian Xiangli adds ..." inside `c` are taken out. The words go in as the act's own, and the source's day, where it differs, goes to a variant. Where it applies: any calendar line that names the work it was read from.
+
+## 163. "X has no name entry" is not written in an entry's note (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audits of CUHK runs v5-1962f and v5-1964-65l: the site prints the note, so a sentence saying a person lacks a name entry is cut from it. The person is listed in the audit's note for the session to add to `sources/people.yaml`. Where it applies: every entry note.
+
+## 164. An id the ledger offers that an earlier merge deleted is not used (Dec. 9, 2026). Open.
+
+- The default, taken by the Opus audit of CUHK run v5-1962f (p. 250): run e added `cal.1964.china-foreign` and run g's merge deleted it, so the next free number was taken (`cal.1964.china-foreign-3`), since a deleted id is never reused (CLAUDE.md, "Do not"). Where it applies: any claim the ledger offers after a merge deleted that id.
+
+## 165. Li Zhisui's "several years earlier", from late 1965, is dated "By 1963" (Dec. 10, 2026). Open.
+
+- The default, taken by the Opus audit of Li Zhisui reader 2f (Li 434; Chinese 420): the Kang Sheng item Li puts "several years" before late 1965 is `cal.1963.china-leadership-36`, "By 1963", the latest year "several" allows. Where it applies: this entry; the same reading for any other "several years earlier" in Li.
+
+## 166. Liu Shaoqi's instruction after Xilou is dated "Feb., after the 23rd" (Dec. 10, 2026). Open.
+
+- The default, taken by the Opus audit of CUHK run waiting-jin (Jin, *Chen Yun zhuan* III, 1322 and n.1): the book gives no day for Liu's instruction that the Finance Group decide, not advise; it is placed after the Xilou meeting (Feb. 21-23, 1962), as `cal.1962-02.china-retreat-1962-2`, with a Check that it may fall in March or April. Where it applies: this entry.
+
+## 167. Weather reports and flight boards in the *Lao Presse* are not entries (Dec. 10, 2026). Open.
+
+- The default, taken by the Opus audit of small readings Y5 (`notes/leftovers/small-readings-y5-audit.md`): a daily weather report is "a remark on the weather" and a board of flights is "the routine of a day" (the reader's brief, R18), so neither is entered. Every other item of the paper the reader passed over was tested against R18 and entered (the road accidents, the song contest final, the radio licence notice and others). Applies to the *Lao Presse* issues read in the Hammarskjöld files (parts Y4 to Y7 and after). If the owner overrules it, the weather and flight items of those issues go to a reader.
+
+## 168. Three defaults of the waiting-other-3 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-3 (`notes/leftovers/cuhk-waiting-other-3-audit.md`), each for one entry: the greetings sent to the congress of June 1964 by several bodies stay one month-dated entry; Luo Ruiqing's meeting with the Laotian health minister and his banquet for him (Dec. 19, 1963) stay one entry; Zhang Wei 张维, the scientist, is left untagged (`ok:name-untagged`) until he has a key of his own, since `zhang-wei` is another man.
+
+## 169. Four defaults of the waiting-other-4 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-4 (`notes/leftovers/cuhk-waiting-other-4-audit.md`), each for one entry or pair: the minority groups' reception of May 1964 stays on May 8 (the Deng nianpu), with a Check for May 9 (the Zhu De nianpu and the paper); Tan Zhenlin's and Lu Dingyi's receptions of the *Nhân Dân* delegation are two entries, on the paper's 先后; "Made public: 1993" stays on Zhou's talk with Son Sann of Oct. 1, 1963, since the paper reported the banquet but not the talk; no order is set between the Korean agreement's signing and Li Fuchun's reception.
+
+## 170. Two defaults of the waiting-other-5 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-5 (`notes/leftovers/cuhk-waiting-other-5-audit.md`): the noon lunch at the Tingli Pavilion is split from the Summer Palace outing of June 1964 (R25b); the members of the Albanian delegation at the talks of Jan. 1964 are written in their usual Latin forms, with name keys only where the tree has them.
+
+## 171. Mao's call to learn from Hai Rui and his promotion of the Hai Rui operas are one entry (Dec. 10, 2026). Open.
+
+- The default, taken by the Opus audit of Li Zhisui reader 2j (`notes/leftovers/li-zhisui-2j-audit.md`): Li tells the call to officials and the promotion of the operas together and dates neither apart, so both are one entry, `cal.1960-11-13.china-mao`, dated "By Nov. 13, 1960" from Wu Han's play answering the call, with a Check that the call may fall in 1959, before the span. The Chinese edition's reading (Mao promoted Wu Han's play) is a variant.
+
+## 173. Three defaults of the Y7 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of small readings part Y7, the Hammarskjöld papers on Laos (`notes/leftovers/small-readings-y7-audit.md`): the Laotian weather service's monthly summary for January 1960 is an entry, its daily forecast is not (ruling 167); Lodge's cover note (file 7000032, p. 3) is two acts, Apr. 13 and Apr. 14, 1960, not a transmittal passed over; *Lao Presse*'s printing of the 1957 Constitution is entered on the day it was printed, Feb. 6, 1960.
+
+## 174. Four defaults of the waiting-other-6 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-6 (`notes/leftovers/cuhk-waiting-other-6-audit.md`): "Made public: 1993" stays on Zhou's talks with the Algerians and his dinner for the Pakistanis of Oct. 1963, since the paper did not report the loan or Zhou's remarks; where the paper sums up several speeches at a sitting together, they make one part, with a Check saying so; a sitting with a single speech keeps it in its own line; the airport speeches of Oct. 3, 1963 are parts of the existing departure entry, not a second entry for one departure (ruling 114 as amended).
+
+## 175. Two defaults of the waiting-other-7 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-7 (`notes/leftovers/cuhk-waiting-other-7-audit.md`): the school demonstrations in four U.S. cities of Sept. 1963 stay one entry; a sitting with only one speech keeps it in the sitting's own line (as in ruling 174).
+
+## 176. Three defaults of the waiting-frus-6 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-frus-6 (`notes/leftovers/cuhk-waiting-frus-6-audit.md`): the West German Cabinet's minutes are split by item of business, not by minister, a minister speaking on two items making two parts; a Bundestag sitting is split by speech or by exchange, a question with its answers and follow-up questions making one part; routine personnel items, deferrals and items listed but not taken up are left out under R8a, and an item put off to a dated later sitting is listed as waiting with that date.
+
+## 177. Two defaults of the Y13 audit, one of them taken the other way (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of small readings part Y13, the Hammarskjöld papers on Laos (`notes/leftovers/small-readings-y13-audit.md`): a printer's line or imprint ("November 1960") is not an entry. Kept.
+- The same audit held that a forecast made before the span of an act inside it (the census bill, the Mangla Dam, the wheat quotas) is not an entry on that document. The session takes the other reading, which the Y12 audit took on the same boxes and the FRUS audits' rule on scheduled acts supports (an act the record says was set is an entry, the line saying what the record gives; R0, R15a): each forecast act inside the span is an entry, dated as the document dates it. The three are sent to a Sonnet reader (part Y16).
+
+## 178. An exchange of notes with two dates is two entries (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of small readings part X6 (`notes/leftovers/small-readings-x6-audit.md`), on the *Bulletin*'s treaty table of Nov. 14, 1960: where an agreement is made by an exchange of notes dated on two days, the first note and the completing note are two entries (R17, "a note and its reply"), the completing one pointing back. Applied to Chile, Germany and Luxembourg; the tree's Crowflight entry of Apr. 4, 1960 (Argentina) would split the same way.
+
+## 179. Four defaults of the waiting-other-10 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-10 (`notes/leftovers/cuhk-waiting-other-10-audit.md`): speeches the paper reports together, with no words from any one speaker, stay in the sitting's line (as in ruling 174); where the paper gives a name only in characters, a Japanese person is written in quoted Pinyin with a Check, and a European the page identifies by office (Lomský, Pipinelis, Mavromichalis) in Latin letters; no `follows` from the Jianzhen founding meeting to the audience, its day not being given; the Belgian visit to Albania is dated at its end, Sept. 29, 1963.
+
+## 180. Six defaults of the waiting-other-9 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-9 (`notes/leftovers/cuhk-waiting-other-9-audit.md`, "Defaults taken"): the five army basketball teams that left Sept. 4–7, 1963 are five entries, each "Sept. 4–7", the paper giving no team its day; the Vietnamese and Albanian teams of Sept. 8 are paired with their colonels, times and places by the order of 分别; ruling 156's title goes before the card `[[w.renmin-ribao]]` (a `cite` op on a tree entry keeps the card alone, as the tool requires); Japanese names the paper gives in characters keep their usual Japanese readings with a Check, as the tree writes them ("Takenaka Tsunesaburo"); the Sino-Soviet chess matches and the reception before them stay as entries; the photograph of the Sonid Right Banner horses is passed over under R26b(g).
+- The Japanese names default is overruled by the owner (Dec. 10, 2026), under ruling 77: a Japanese name given only in characters takes quoted Pinyin and a Check until an authority gives its reading. Runs 8 and 10 had it right; run 9's names are corrected.
+
+## 181. Four defaults of the waiting-frus-7 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-frus-7 (`notes/leftovers/cuhk-waiting-frus-7-audit.md`): a Bundestag procedural motion, with its speeches and its vote, is one part of the sitting; appointments made at a Cabinet sitting are entries (R6); a month-dated entry is ordered by `at:`, since patch-check refuses `follows` between month-dated entries; a place is given only where the record gives it.
+- The appointments default differs from the frus-6 audit (minor ruling 176), which left appointments out under R8a. Taken for both: appointments are entries (R6, and R0: nothing but the reader's brief and the owner narrows); frus-6's to be read again for them after it merges. To overrule: appointments stay in the sitting's line.
+
+## 182. Five defaults of the waiting-other-8 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-8 (`notes/leftovers/cuhk-waiting-other-8-audit.md`): a sitting with one reported speech keeps it in its own line; ruling 156's cite form is left to the queued script (item 33a); Japanese names the tree lacks are written in quoted Pinyin; the Latin forms the reader gave for well-known foreigners (Heath, Bonvin, Grabois) are kept, with rows; the tree's grouped cable entry of Sept. 30, 1963 is combined into the Romanian cable's entry, its id kept as an alias.
+- The Japanese names default stands: the owner settled it under ruling 77 (Dec. 10, 2026).
+
+## 183. Two defaults of the Y10 audit; one-speech sittings (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of small readings Y10 (`notes/leftovers/small-readings-y10-audit.md`): a sitting with one reported speech is still a parent with one part (ruling 114 as amended); WHO cables are dated "By" the date of the covering letter that sends them on, and the covering letter is not an act.
+- The first is overruled by the owner (Dec. 10, 2026: "No, it's just one entry, not a parent with a part."), now in ruling 114: a one-speech sitting is one entry, as the waiting-other-8 audit had it. Y10's Dec. 2, 1960 sitting is folded back into one entry.

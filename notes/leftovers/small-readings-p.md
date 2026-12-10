@@ -1,0 +1,13 @@
+# Small readings, part p (Sonnet, Dec. 9, 2026)
+
+Patch: `inbox/2026-12-09-small-readings-p.yaml` (0 errors; the warnings are the "one event?" and "duplicate of" notices for same-day entries). Read vol. III, the Drive copy: printed page = PDF page less 12 (folio checked on p. 204 and p. 207); source notes from the text layer, pp. 374–385. R0 governs; nothing was passed over or set aside, and R18 took nothing out.
+
+- p. 207 n.4, the pilot tape: new `cal.1960-02-02.cuba-bay-of-pigs-2`, "By Feb. 2". The leader's name and country are blacked out. The note lists King's memorandum for the DCI of Feb. 2, 1960; the text says only "a memorandum from WH Division". H's `cal.1960-02-02.cuba-bay-of-pigs` is a different event (Dulles briefed, from Esterline's record), so no cite there; the new entry points back to it.
+- p. 221, the Venezuelan child: new `cal.1960.cuba-bay-of-pigs-24`, year-dated. Pfeiffer gives no day, place or name; he lists it among Radio Swan's Spanish-language failures before the mid-November request for an announcer. Check on the date.
+- p. 228, Castro and Khrushchev at the UN: Castro's departure in an Aeroflot jet is new `cal.1960-09.cuba-6` ("Sept., after the 19th"; the tree had no entry for it). Khrushchev's flight to Moscow is cited on `cal.1960-10-13.soviet-union-un` (228 n.***; Pfeiffer gives no day, "at the close of the UN session"). Part J already entered the stickers, the planned Khrushchev visit and the Oct. 22 interview.
+- p. 244 n.3, King meets Holland, Jan. 27, 1960: new `cal.1960-01-27.cuba-bay-of-pigs-2`. The page gives nothing of what was said; Check. J's `cal.1960-01-27.cuba-bay-of-pigs` (the Vice President's office, same day) is not yet in the tree, so the new entry has no See to it. For the merger: after J merges, add "See [[cal.1960-01-27.cuba-bay-of-pigs]]" to it.
+- pp. 248–49 n.7: cite on `cal.1960-03-17.cuba` (248, 248 n.7: Nixon's comments on capital, firms and tourism; the note lists Goodpaster's memorandum of Mar. 18). Cite, add-words "Nixon attends." and a names op (Nixon, tag) on `cal.1960-03-10.cuba` (the 436th NSC; the note lists Gray's minutes). Pp. 249 on (Pawley, Mar. 21, Apr. 1) are other items, already in J's patch.
+
+R59 self-check: day and name searches made for every item; pinpoints are printed pages; Names and tags match each line; "Made public:" is the 1998 release; no card needed, no work left without one. Not read: n.22 of Part V, A ("Ibid."), left under To check on the child's entry.
+
+Audited Dec. 9, 2026: `notes/leftovers/small-readings-p-audit.md`. The patch was corrected; reference 22 of Part V, A is a list of five records, not "Ibid.".

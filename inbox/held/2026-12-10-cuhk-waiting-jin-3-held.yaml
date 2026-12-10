@@ -1,0 +1,36 @@
+# Held ops of run waiting-jin-3: ops on entries that waiting-jin-2 edits or adds, and every `edit` (a base is taken from ./bib show only after "Merge 2026-12-10-cuhk-waiting-jin-2" is in git log; at the last check it was not).
+# Take each base fresh, then move the op to a patch and run ./bib patch-check.
+patch: 2026-12-10-cuhk-waiting-jin-3-held
+by: Claude (Sonnet)
+ops:
+- cite:
+    id: cal.1961-08-08.china-leadership-9
+    item: '[[w.chen-yun-tongzhi-wengao]], 158–72 (the Qingpu reports 1 and 2; read in the scan; report 3 begins on 173)'
+- edit:
+    id: cal.1962-02-26.china-leadership-3
+    base: TAKE FRESH
+    kind: reword
+    note: move the speech's words (the grain, the land, the notes and the six measures) and the nianpu 125-128 and wengao cites to the subentry cal.1962-02-26.china-retreat-1962 (part_of this entry); leave the sitting, Li Fuchun, Li Xiannian and the Mar. 18 forwarding here
+- edit:
+    id: cal.1961-09-01.china-leadership
+    base: TAKE FRESH
+    kind: reword
+    note: move Chen Yun's speech (the nianpu 104-106 words and Mao's two interjections) to the subentry cal.1961-09-01.china-sixty-articles (part_of this entry); leave Mao's meeting, Zhou's coal and steel figures and Mao's words
+- edit:
+    id: cal.1961-07-26.china-leadership-12
+    base: TAKE FRESH
+    set:
+      time_range: [1961-07-25T22:00Z, 1961-07-26T04:00Z]
+      time_band: morning
+      time_zone: Asia/Shanghai
+    note: the Wenji III 348 puts the talk in the morning of the day he leaves that evening
+- edit:
+    id: cal.1962-07-07.china-leadership-3
+    base: TAKE FRESH
+    set_gloss:
+      title: Zhou Taihe (1991) and Yu Ruomu (2000) on Chen Yun's silence
+      text:
+      - 'Zhou Taihe 周太和, in 1991, and Yu Ruomu 于若木, in 2000, are given by Jin, III, 1333 nn.2-3, on Chen Yun''s silence after Mao''s anger at the fields to households. Later accounts, by the people near him.'
+- edit:
+    id: cal.1961-05-16.china-leadership-12
+    note: the four edits jin-2 makes (this, 05-30, 05-31, 08-08-9) are not touched; wengao cites for the May 30 and Qingpu entries wait for the merge

@@ -1,0 +1,83 @@
+patch: 2026-12-09-cuhk-v4-1960g
+by: Claude (Sonnet), CUHK vol. 4, Lin Yunhui, pp. 535-36 (the leftovers of the audit of run v4-1960f, notes/leftovers/cuhk-v4-1960f-audit.md); audited by Claude (Opus), Dec. 9, 2026 (notes/leftovers/cuhk-v4-1960g-audit.md)
+ops:
+- add:
+    entry:
+      id: cal.1966.china-propaganda
+      when: 1966–76, the Cultural Revolution
+      date: '1966'
+      thread: china-propaganda
+      also:
+      - china-mao-cr
+      c: Hu Sheng's 胡繩 selection of Mao Zedong's 毛澤東 talks on the Soviet *Textbook of Political Economy*, made for the State Council's ministries and the provinces in 1960, circulates widely in China and abroad during the Cultural Revolution 文化大革命, by Deng Liqun's 鄧力群 account.
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 536 (Deng Liqun''s postscript of Jan. 1998, as the book quotes it). To check: Deng Liqun, postscript to [[w.mao-zedong-du-shehuizhuyi]] (proof copy 清樣本, Jan. 1998) (cited by [[w.lin-yunhui-wutuobang-yundong]], 537 n.52). Names: Deng Liqun, Hu Sheng, Mao Zedong. Check: the years, the editions and the countries; the book says only "during the Cultural Revolution" (文化大革命期間), and gives no year within it. Check: whether [[w.mao-zedong-sixiang-wansui]], IV, 297–334, which prints the reading notes, prints this selection.'
+      tags:
+      - name:deng-liqun
+      - name:hu-sheng
+      - name:mao-zedong
+      - polity:prc
+      - vis:only:prc
+      - ok:fields-at
+- edit:
+    id: cal.1960-02-09.china-leadership
+    base: 747609fa
+    set:
+      n: '[[w.zedong-mao-zedong-nianpu]], IV, Feb. 9, 1960 (and Jan. 2–5, Feb. 4–8). [[w.mao-zedong-zhuan]], V, ch. 65 n.25 (the textbook reading, Dec. 10, 1959 to Feb. 9, 1960, with Chen Boda, Hu Sheng, Tian Jiaying and Deng Liqun, Tao Zhu and Hu Qiaomu joining at Guangzhou; Deng Liqun''s recollection). [[w.mao-zedong-sixiang-wansui]], IV, 326–27, 329 (the points, undated); [[w.mao-zedong-sixiang-wansui]], IV, 327; [[w.lin-yunhui-wutuobang-yundong]], 535–36 (Deng Liqun''s postscript, as the book quotes it: chapters 34 to 36 and the conclusion finished on Feb. 9, 1960, at Baiyun Shan 白雲山, Guangzhou, Tao Zhu and Hu Qiaomu taking part; the reading earlier at Hangzhou and on the train at Shanghai station); [[w.lin-yunhui-wutuobang-yundong]], 530 (the reading from Dec. 10, 1959, to Feb. 9, 1960, at Hangzhou, Shanghai and Guangzhou, with Chen Boda, Hu Sheng, Deng Liqun and Tian Jiaying; Deng Liqun''s recollection that Hu Sheng and Tian Jiaying took turns reading aloud and he took notes). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003; marking not seen), by the text of the second edition ([[w.mao-zedong-zhuan]], V, ch. 65). Circulated in China: [[w.mao-zedong-du-shehuizhuyi]], Deng Liqun 邓力群''s postscript (a proof copy 清样本 printed by the National History Society 国史学会, Jan. 1998, a small-batch printing; cited by [[w.mao-zedong-zhuan]], V, ch. 65 n.25). Check: [[w.mao-zedong-sixiang-wansui]], IV, 297–334 prints the reading notes undated, after an item of June 21, 1960. To check: Deng Liqun 邓力群, postscript to [[w.mao-zedong-du-shehuizhuyi]] (proof copy 清样本) (cited by [[w.mao-zedong-zhuan]], V, ch. 65 n.25). Names: Mao Zedong, Chen Boda, Hu Sheng, Deng Liqun, Tian Jiaying, Tao Zhu, Hu Qiaomu. Check: whether the 1998 proof copy was an open printing; if so, Made public: [[w.mao-zedong-du-shehuizhuyi]] (1998; marking not seen).'
+      src:
+        c: c437a200
+        rows:
+        - 'w.zedong-mao-zedong-nianpu IV, Feb. 9, 1960: ?'
+        - 'w.mao-zedong-zhuan V, ch. 65 n.25: 2'
+        - 'via w.mao-zedong-zhuan V, ch.65 n.25: 2'
+        - 'w.mao-zedong-sixiang-wansui IV, 326–27, 329: 3'
+        - 'w.mao-zedong-sixiang-wansui IV, 327: 4'
+        - 'w.lin-yunhui-wutuobang-yundong 535–36: 2'
+        - 'w.lin-yunhui-wutuobang-yundong 530: 2'
+- variant:
+    id: cal.1960-02-09.china-leadership
+    'on': Guangzhou, Jijingkeng.
+    witness: w.lin-yunhui-wutuobang-yundong
+    reads: at Baiyun Shan 白雲山, Guangzhou (Deng Liqun's postscript, as the book quotes it)
+    at: '536'
+- check:
+    id: cal.1960-02-09.china-leadership
+    text: 'Check: whether Jijingkeng 雞頸坑 lies on Baiyun Shan 白雲山, so that the readings of the place agree.'
+- edit:
+    id: cal.1960-01-07.china-leadership
+    base: fbced3c6
+    set:
+      n: '[[w.zedong-mao-zedong-nianpu]], IV, Jan. 7, 1960 (the entries for Jan. 7–17 and Jan. 7). [[w.zhou-enlai-nianpu-1949]], II, 277, Jan. 7–17, 1960 (Zhou attends; the plan for 1960, the three- and eight-year projections, steel and grain targets). [[w.lengxi-shinian-lunzhan-1956-1966]], 236–237 (Jan. 7–17, the Jinjiang Hotel; the first secretaries and ministers attending; the plan and defense strategy, then Khrushchev); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 476 (Jan. 7–17, 1960; Liu attends the enlarged Politburo meeting in Shanghai; the 1960 plan and the three- and eight-year projections; steel 18.4 million tons, grain 600 billion jin); [[w.yang-shangkun-riji]], I, 468 (Jan. 7, 1960; the enlarged Politburo opens, 11:30 a.m. to 2 p.m.; Li Fuchun''s report on the 1960 plan and the three- and eight-year projections); [[w.yang-jisheng-mubei]], II, 838 (Jan. 7–17: Mao presides over the enlarged Politburo meeting at Shanghai and says production has risen every month since Lushan and the year will be no worse; the meeting approves the State Planning Commission''s report on the 1960 plan, with projections for three and eight years; 1960 another leap year, steel 18.4 million tons, grain 600 billion jin; in eight years the four modernizations and the passage to ownership by the whole people; mess halls to be run in numbers, urban communes tried); [[w.yang-jisheng-mubei]], II, 1169 (the Shanghai meeting, Jan. 7–17, calls 1960 a leap year; sets eight years to move the communes from basic ownership by the team to basic ownership by the commune, three to complete the forty-article agricultural program, five to catch Britain; urban communes to be begun at once); [[w.deng-xiaoping-nianpu-1904]], III, 1525–1526 (Jan. 7–17, 1960; Deng attends; the reports of Li Fuchun, Lin Biao, Nie Rongzhen and Lu Dingyi; Li''s approved; mess halls in the communes and urban communes); [[w.mao-zedong-zhuan]], V, ch. 65 (Jan. 7–17, the enlarged Politburo meeting at Shanghai, Mao presiding: Li Fuchun on the 1960 plan on the first day, with the three-year and eight-year projections; Lin Biao on defense, Nie Rongzhen on science, Lu Dingyi on education; the plan and international questions chiefly discussed, the Soviet textbook also taken up; 1960 a leap year again, steel 18.4 million tons, grain 600 billion jin; the eight-year aim of the four modernizations; mess halls and urban communes to be set up and spread in the year; Mao reached Shanghai at dawn on Jan. 5). [[w.chen-yi-nianpu]], 800 (Jan. 7–17, 1960; Chen Yi attends the enlarged Politburo at Shanghai; it sets the 1960 economic plan); [[w.jian-zhou-enlai]], 442 (January, the Politburo at Shanghai: Mao sets the tone, a greater leap than 1959''s; Li Fuchun presents the plans for 1960 and the next three and eight years, Zhou listening; the goals of overtaking Britain in three years and a "comprehensive industrial system" in eight reconfirmed); [[w.jian-zhou-enlai]], 451 (January 1960, the Politburo at Shanghai: Mao calls Khrushchev a revisionist; the Soviet Union may go the way of revisionism); [[w.peng-zhen-nianpu-1902]], IV, 2 (Jan. 7–17, 1960; Peng Zhen attends; Lin Biao''s report on defense the 14th, Nie Rongzhen''s on science planning and Lu Dingyi''s on education the 15th; Mao speaks the afternoon of the 17th); [[w.guan-vietnamese-communists-relations-with]], 141 (by MacFarquhar, the first of three work conferences on foreign affairs in the year''s first quarter, at Shanghai in January); [[w.zhu-de-nianpu-xinbian]], III, 1760 (Jan. 7–17, 1960; Zhu De 朱德 at the enlarged Politburo 中共中央政治局扩大会议 at Shanghai 上海; the 1960 plan''s high targets; the three- and eight-year projections; the four modernizations to be achieved in the main by 1967; public mess halls and urban communes); [[w.chen-yun-nianpu-xiuding]], III, 29–30 (Chen Yun absent through illness; the 1960 targets: output 306 billion yuan, steel 18.4 million tons, grain 600 billion jin; the 1959 grain crop in fact 340 billion jin); [[w.teiwes-tragedy-of-lin-biao]], 188 (the enlarged Politburo at Shanghai; Lin''s report on national defense); [[w.zhu-de-nianpu-xinbian]], III, 1760 (Zhu De); [[w.chen-yi-nianpu]], 800 (Chen Yi); [[w.peng-zhen-nianpu-1902]], IV, 2 (Peng Zhen); [[w.chen-yun-nianpu-xiuding]], III, 30; [[w.chen-yun-nianpu-xiuding]], III, 29; [[w.jian-zhou-enlai]], 442; [[w.jian-zhou-enlai]], 451 (Mao on Khrushchev); [[w.zhisui-private-life-of-chairman]], 332 (Li''s account: steel to 18 million tons; Mao on his train at night, the participants and his entourage at the Jinjiang Hotel 锦江饭店); [[w.zhisui-mao-zedong-siren-yisheng]], 320 (Li''s account: enterprises in each county and commune, water works and pig farms on a large scale; steel 18.4 million tons); [[w.lin-yunhui-wutuobang-yundong]], 536 (Deng Liqun''s postscript, as the book quotes it: the enlarged Politburo at Shanghai, Jan. 7–17). Made public: abroad, [[w.lieberthal-research-guide-to-central]] (1976), which [[w.guan-vietnamese-communists-relations-with]], 141 n.32b, names as the source of [[w.macfarquhar-origins-of-the-cultural]], II, 264, 269–270 (1983; n.32a) for the three foreign-affairs conferences of early 1960; in China, [[w.chen-yi-nianpu]], 800 (1995; copyright page seen: no 内部 mark). Check: units D–F: the diary has Lin Biao''s report on defense Jan. 14 and Nie Rongzhen''s and Lu Dingyi''s Jan. 15 ([[w.yang-shangkun-riji]], I, 470); entered on their days. To check: Mao''s talk at the Shanghai conference, January 17, 1960 (cited by [[w.jian-zhou-enlai]], 442 n.4); [[w.fang-weizhong-li-fuchun-zhuan]], 536 (cited by [[w.jian-zhou-enlai]], 442 n.5); [[w.macfarquhar-origins-of-the-cultural]], II, 264, 269–270 (cited by [[w.guan-vietnamese-communists-relations-with]], 141 n.32a); [[w.lieberthal-research-guide-to-central]] (cited by [[w.guan-vietnamese-communists-relations-with]], 141 n.32b); [[w.zhu-de-nianpu]] (the 1986 edition). Names: Mao Zedong, Li Fuchun, Lin Biao, Nie Rongzhen, Lu Dingyi, Zhu De, Chen Yi, Peng Zhen, Chen Yun, Khrushchev. Check: whether Lieberthal''s guide lists this meeting; if not, MacFarquhar, II, 264, 269–270 (1983); if neither, the Chen Yi nianpu (1995) alone, the next abroad being later. Check: whether the 1986 edition of the Zhu De nianpu prints Zhu De''s part in this; if so, it is the earlier printing in China ([[w.zhu-de-nianpu]], 1986; marking not seen), by ruling 14(c).'
+      src:
+        c: 821d0a78
+        rows:
+        - 'w.zedong-mao-zedong-nianpu IV, Jan. 7, 1960: ?'
+        - 'w.zhou-enlai-nianpu-1949 II, 277, Jan. 7–17, 1960: 1'
+        - 'w.lengxi-shinian-lunzhan-1956-1966 236–237: 1, 2'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 476: 2, 6'
+        - 'w.yang-jisheng-mubei II, 838: 1, 2, 3, 6, 8, 9'
+        - 'w.yang-jisheng-mubei II, 1169: 1, 2, 9'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1525–1526: 3, 4, 5, 9'
+        - 'w.mao-zedong-zhuan V, ch. 65: 2, 3, 4, 5, 6, 7, 8, 9'
+        - 'via x.1960-01-17.mao-talk-shanghai-conference: ?'
+        - 'w.guan-vietnamese-communists-relations-with 141: ?'
+        - 'w.chen-yun-nianpu-xiuding III, 29–30: ?'
+        - 'w.teiwes-tragedy-of-lin-biao 188: 1, 4'
+        - 'w.zhu-de-nianpu-xinbian III, 1760: 11'
+        - 'w.chen-yi-nianpu 800: 11'
+        - 'w.peng-zhen-nianpu-1902 IV, 2: 11'
+        - 'w.chen-yun-nianpu-xiuding III, 30: 12'
+        - 'w.chen-yun-nianpu-xiuding III, 29: 13'
+        - 'w.jian-zhou-enlai 442: 14'
+        - 'w.jian-zhou-enlai 451: 14'
+        - 'w.yang-shangkun-riji I, 468: 1, 2, 3, time'
+        - 'w.zhisui-private-life-of-chairman 332: 15'
+        - 'w.zhisui-mao-zedong-siren-yisheng 320: 15'
+        - 'w.lin-yunhui-wutuobang-yundong 536: 1, date'
+- add-words:
+    id: cal.1960-02-09.china-mao
+    after: end
+    words: 'The base areas'' supply system: men healthier, no quarrels over pay; wage grades since liberation, more trouble; the party fought twenty-odd years on supply, moved by revolutionary spirit, not material incentive. Distribution by need comes by steps: first the main goods, once fully supplied, then other products as production grows. Contradiction is universal; social contradiction drives socialist society forward; the textbook dares not admit that class struggle, and the struggle of socialism and capitalism, still go on in the Soviet Union. The chief contradiction under socialism: the two roads, socialist and capitalist, and the two classes, proletariat and bourgeoisie.'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 534–35'
+- to-check:
+    id: cal.1960-02-09.china-mao
+    add: '[[w.mao-zedong-du-shehuizhuyi]], the proof copy 清樣本 (1998), pp. 121, 283, 474–75, 800 (cited by Lin Yunhui, 535 nn.47–51).'

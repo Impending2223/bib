@@ -1,0 +1,18 @@
+# Small readings, part W4
+
+Patch: `inbox/2026-12-10-small-readings-w4.yaml` (patch-check: 0 errors, warnings only on busy days: one event?/duplicate flags, all distinct, merger keeps). Held: `inbox/held/2026-12-10-small-readings-w4-after-w3.yaml` (ops on entries only W3's patch adds or edits; merge after W3; tested with W3 merged in a scratch copy, 0 errors; the edit of `cal.1960-03-02.latin-america-trip` has `base: 1110b77a`, the rev after W3 merges: retake it with `./bib show` if it differs).
+
+R0: nothing disregarded; every dated event on the pages read is an entry or already one.
+
+1. Keesing's 17979–80 (read as page images): added the seized aircraft (Nov. 1960), the Soviet supply flights and ICC aircraft refusal (first half of March 1961, `at: before 1961-03-16`), Bradshaw (Mar. 9), Spain's credit (by Jan. 5). The rest of those pages W3 already holds. Pages 17975–78 not part of this item.
+2. Senate staff report: the last PDF page is an exemption sheet; the routing slip is the page before. Warner to Dulles, Dec. 19, 1960, "due for release 20 December". Held: a Check on W3's Dec. 12 entry and a Dec. 19 entry. The Dec. 12 entry's older Check ("the day the print was issued") stays for the merger to settle by `edit` once W3 is merged.
+3. Jackson vol. 4: p. 78 (McCone's announcement, "Nov., after the 29th", and his request for suggestions; two entries), p. 84 (PBCFIA members resign Jan. 20; EO 10938; Coyne; cite on `cal.1961-05-04.intelligence`, with a Check that Jackson names Taylor chairman where the tree has Killian), pp. 84–85 n.50 (Kirkpatrick's memo to Dulles, "By June 30"; the note gives the meeting days, not the memo's date), p. 85 (decision to replace Dulles, "June, in summer", before the solstice). W3's note edges for notes 46–52 cover the rest.
+4. *Waging Peace* 529–30: -5 and -6 are borne out. Added words on -5 (houses to be finished before winter, children cheering, autograph books) and a gloss on -6.
+5. Hansard Dec. 21, 1960: Lords private notice question, 2.50 p.m., cols. 1021–22 (a parent and four parts, Ruling 114); Commons written answer, Godber to Rankin, cols. 164–65W. No oral Laos item in the Commons that day. Other items of that day not on Laos left.
+6. Public Papers: Eisenhower's news conference Jan. 18 (pp. 1048–49) read against `cal.1961-01-18.transition-and-staff-3`: added the 14-nation conference answer and "wars of liberation"; Check that the Papers do not say the Soviet Union recognized Phoumi (Keesing's does). Kennedy Jan. 25 (p. 16, question 29): held, on W3's `cal.1961-01-25.laos-2`; its stale To check stays for the merger. Other items of Jan. 18 not on Laos left.
+7. FRUS X doc. 108 (Cabell to Taylor, May 9, 1961): already cited on two entries and read in the witness row; added the memo's own entry `cal.1961-05-09.cuba-bay-of-pigs-2`, and a `src` row replacing Jackson 122–24's `?` on `cal.1961-04-16.cuba`.
+8. Split of `cal.1960-03-02.latin-america-trip` (held): the line is now the address to Uruguay's Congress (PPP 267) and keeps its three parts; new entries for the Santiago departure (264), the obelisk medal (266), the Raffo medal (272), the Nardone dinner toast (272–73), the Embassy staff remarks Mar. 3 (273–74), the Declaration of Montevideo (275); WP 533 cited on the Mar. 7 entry; WP 530 pointer kept in the old note.
+
+People rows added to `sources/people.yaml` (Ruling 172): cortlandt-v-r-schuyler, lord-henderson, mr-godber, mr-rankin, juan-carlos-raffo-fravega, daniel-fernandez-crespo, sotero-del-rio. Warner is `warner-john-s` (already held).
+
+Ledger: 24 claims under `2026-12-10-small-readings-w4`, the held adds included.

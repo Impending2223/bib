@@ -261,12 +261,19 @@ entries:
   - id: cal.1964-05-01.china-leadership-9
     when: May 1
     date: '1964-05-01'
+    time: 1964-05-01T02:30Z
     place: peking
     thread: china-liu
     also: [china-zhou]
-    c: The Working People's Cultural Palace 劳动人民文化宫, Peking 北京. Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and others, keeps May Day among the capital's crowds.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1907. Names: Zhu De, Liu Shaoqi, Zhou Enlai.'
-    tags: [polity:prc, name:zhu-de, name:liu-shaoqi, name:zhou-enlai]
+    c: The Working People's Cultural Palace 劳动人民文化宫, Peking 北京. Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and others, keeps May Day among the capital's crowds.{1} They come at 10:30 a.m., Peng Zhen 彭真 with them.{2}
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1907; [[w.renmin-ribao]], [May 2, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/02/1/). The words: 上午十时半 (May 2, 1964, 1). Names: Zhu De, Liu Shaoqi, Zhou Enlai, Peng Zhen.'
+    src:
+      c: d907a571
+      rows:
+        - 'w.zhu-de-nianpu-xinbian III, 1907: 1'
+        - 'w.renmin-ribao [May 2, 1964, 1]: 2'
+    tags: [polity:prc, name:zhu-de, name:liu-shaoqi, name:zhou-enlai, name:peng-zhen]
+    time_zone: Asia/Shanghai
   - id: cal.1964-05-01.china-leadership-10
     when: May 1
     date: '1964-05-01'
@@ -282,21 +289,54 @@ entries:
     date: '1964-05-01'
     thread: china-army
     also: [china-propaganda]
-    c: '*Mao Zhuxi Yulu*, the quotations from Mao for the PLA, published.{1}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 436; [[w.dikotter-cultural-revolution]], 36 n.27 (a fuller version of the quotations distributed to the army in May, in red plastic, palm-sized; Lin Biao''s inscription from Lei Feng''s diary; a mimeographed compendium in Jan. 1964, a new edition in Aug. 1965); [[w.teiwes-tragedy-of-lin-biao]], 201 (published by the General Political Department, May 1). To check: [[w.zedong-mao-zhuxi-yulu]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 436 n.41a). Names: Mao Zedong.'
+    c: '*Mao Zhuxi Yulu*, the quotations from Mao for the PLA, published.{1} Compiled by the General Political Department from the quotations the *Jiefangjun bao* had printed daily since Lin Biao''s instruction of April 1961. Lin''s inscription: read Chairman Mao''s books, heed his words, act on his instructions, be his good soldier; to be issued to every soldier like a weapon.{2} Every man in the army has a copy.{3}'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 436; [[w.dikotter-cultural-revolution]], 36 n.27 (a fuller version of the quotations distributed to the army in May, in red plastic, palm-sized; Lin Biao''s inscription from Lei Feng''s diary; a mimeographed compendium in Jan. 1964, a new edition in Aug. 1965); [[w.teiwes-tragedy-of-lin-biao]], 201 (published by the General Political Department, May 1); [[w.zhisui-private-life-of-chairman]], 412 (the first edition of the *Quotations*, May 1964, palm-sized, in red plastic); [[w.qian-xiangli-lishi-de-bianju]], 522; [[w.qian-xiangli-lishi-de-bianju]], 430, 496 (the book gives the year only); [[w.qian-xiangli-lishi-de-bianju]], 430. To check: [[w.zedong-mao-zhuxi-yulu]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 436 n.41a). Names: Mao Zedong, Lin Biao.'
     src:
-      c: 7b76ba47
+      c: 587e0414
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 436: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 436 n.41a: 1'
         - 'w.dikotter-cultural-revolution 36 n.27: ?'
         - 'w.teiwes-tragedy-of-lin-biao 201: ?'
-    tags: [polity:prc, name:mao-zedong]
+        - 'w.zhisui-private-life-of-chairman 412: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 522: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 430, 496: 2'
+        - 'w.qian-xiangli-lishi-de-bianju 430: 3'
+    tags: [polity:prc, name:mao-zedong, name:lin-biao]
     variants:
       - unit: '1'
         witness: w.yang-jisheng-tiandi-fanfu
         reads: the *Quotations from Chairman Mao* were first printed in the army in 1961, at Lin Biao's proposal (I, 52), and were in vogue in the army from the end of 1963 (I, 53)
         at: I, 52–53
+  - id: cal.1964-05-01.china-leadership-11
+    when: May 1
+    date: '1964-05-01'
+    place: peking
+    thread: china-leadership
+    also: [china-propaganda]
+    follows:
+      - cal.1964-05-01.china-leadership-9
+    c: Peking 北京. After the Working People's Cultural Palace, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真, Chen Yi 陈毅, Li Fuchun 李富春, He Long 贺龙, Li Xiannian 李先念, Tan Zhenlin 谭震林, Lu Dingyi 陆定一, Kang Sheng 康生, Bo Yibo 薄一波, Luo Ruiqing 罗瑞卿 and Yang Shangkun 杨尚昆 go, each his own way, to Zhongshan Park 中山公园, Jingshan Park 景山公园, Beihai Park 北海公园 and the Summer Palace 颐和园, to spend the day with commune members, the minorities' delegates and returned overseas Chinese. At Jingshan the Young Pioneers greet Zhou.
+    n: '[[w.renmin-ribao]], [May 2, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/02/1/). The words: 还分别 (May 2, 1964, 1). See [[cal.1964-05-01.china-leadership-3]], [[cal.1964-05-01.china-leadership-7]]. Names: Zhou Enlai, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, He Long, Li Xiannian, Tan Zhenlin, Lu Dingyi, Kang Sheng, Bo Yibo, Luo Ruiqing, Yang Shangkun.'
+    tags: [polity:prc, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:li-fuchun, name:he-long, name:li-xiannian, name:tan-zhenlin, name:lu-dingyi, name:kang-sheng, name:bo-yibo, name:luo-ruiqing, name:yang-shangkun]
+    time_range:
+      - 1964-04-30T22:00Z
+      - 1964-05-01T11:00Z
+    time_band: daytime
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-01.china-leadership-12
+    when: May 1
+    date: '1964-05-01'
+    place: peking
+    thread: china-leadership
+    c: The CPPCC auditorium 政协礼堂, Peking 北京, morning. Deputies to the National People's Congress, members of the CPPCC's national committee, the Central Committees of the democratic parties, the executive committee of the All-China Federation of Industry and Commerce, heads of religious bodies and students of the Central Socialist Institute meet to celebrate May Day.
+    n: '[[w.renmin-ribao]], [May 2, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/02/1/). The words: 今天上午 (May 2, 1964, 1). See [[cal.1964-05-01.china-leadership-9]]. Check: the leaders who attend; the paper names none for this meeting.'
+    tags: [polity:prc]
+    time_range:
+      - 1964-04-30T22:00Z
+      - 1964-05-01T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
   - id: cal.1964-05-02.elections-1964
     when: May 2
     date: '1964-05-02'
@@ -606,6 +646,19 @@ entries:
       - 1964-05-02T04:00Z
       - 1964-05-02T06:00Z
     time_band: workday midday
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-02.china-army
+    when: May 2
+    date: '1964-05-02'
+    thread: china-army
+    also: [defense]
+    c: Off Wenling 温岭 County, Zhejiang 浙江, morning. Fishermen and militia of the Gaoyan brigade 高岩大队, Goupeng 钩硼 commune, in four motor sailing boats, Nos. 501 to 504, come on a small boat of three men dressed as fishermen about three nautical miles off. They close on it twice and hook it, hold it, and call for help; fishing boats Nos. 2 and 103 and a pair from the commune's Gehai brigade come up, and the militia fire on it. They take four agents of the Chiang Kai-shek regime's "Ministry of Defense special military intelligence office" prisoner, kill one, and capture the boat, which was carrying armed agents to raid and sabotage. The action takes two or three hours. The paper says the same fishermen and militia destroyed an armed American-Chiang agent group on Sansuan Island 三蒜岛 in August 1963.
+    n: '[[w.renmin-ribao]], [July 4, 1964, 2](https://cn.govopendata.com/renminribao/1964/07/04/2/). The words: 五月二日早晨 (July 4, 1964, 2). Guo Shiqi 郭世启, "Fishermen destroy the enemy at sea" 《渔民海上歼敌记》, Xinhua, Hangzhou, the 3rd. Check: the hour; the Taiwan side''s record; the day of the August 1963 action.'
+    tags: [polity:prc, polity:roc]
+    time_range:
+      - 1964-05-01T22:00Z
+      - 1964-05-02T04:00Z
+    time_band: morning
     time_zone: Asia/Shanghai
   - id: cal.1964-05-03.elections-1964
     when: May 3
@@ -1559,6 +1612,15 @@ entries:
       - 1964-05-07T04:00Z
     time_band: night
     time_zone: America/New_York
+  - id: cal.1964-05-06.china-army
+    when: May 6–7
+    date: '1964-05-06'
+    place: peking
+    thread: china-army
+    also: [china-propaganda]
+    c: Peking 北京. Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德, He Long 贺龙, Chen Yi 陈毅, Li Fuchun 李富春, Li Xiannian 李先念, Nie Rongzhen 聂荣臻, Bo Yibo 薄一波, Tan Zhenlin 谭震林, Kang Sheng 康生, Luo Ruiqing 罗瑞卿 and Yang Shangkun 杨尚昆 watch, on one night or the other, the songs and dances, story-telling and acrobatics of the PLA's third arts festival.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/). The words: 六日至七日 (May 10, 1964, 1). Names: Liu Shaoqi, Zhou Enlai, Zhu De, He Long, Chen Yi, Li Fuchun, Li Xiannian, Nie Rongzhen, Bo Yibo, Tan Zhenlin, Kang Sheng, Luo Ruiqing, Yang Shangkun. Check: which leader saw which part on which day; the paper names them together for May 6 and 7.'
+    tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:he-long, name:chen-yi, name:li-fuchun, name:li-xiannian, name:nie-rongzhen, name:bo-yibo, name:tan-zhenlin, name:kang-sheng, name:luo-ruiqing, name:yang-shangkun]
   - id: cal.1964-05-07.poverty
     when: May 7–8
     date: '1964-05-07'
@@ -1773,14 +1835,15 @@ entries:
     date: '1964-05-07'
     thread: china-polemic
     also: [soviet-union]
-    c: 'The Chinese Central Committee gives the CPSU its reply to the letter of Mar. 7.{1} A stop to the open polemic needs agreement: China has not finished answering the Open Letter of July 14, and has not begun on the two thousand texts since; the CPSU''s plenum, Feb. 15 and 16 by this letter, made its "decisive rebuff" three weeks before its call for a stop. The Soviet–Chinese talks, the CPSU''s May and China''s October, are both too early: best in the first half of 1965, to be put off again if either side finds it not ripe. A preparatory meeting of 17, not 26, parties; the world conference, not this autumn.{2} No party may call it against the rule of consultation, and one that did would bear the blame for a split.{3} Preparation may take four or five years or longer. The Chinese letters since Nov. 1963 and the CPSU''s are to be printed in full, and the CPSU asked to do the same.{4}'
-    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 772–774 (May 7; the reply''s points in Wu''s order; the call to print the letters, and the six others with it); [[w.mao-zedong-zhuan]], V, ch. 71 (May 7 the reply: no giving up the right of public answer until the Open Letter is answered; two-party talks better in the first half of next year; against calling a conference unilaterally; Mao added the second and third points). Made public: the *Renmin ribao*, May 9, 1964 (774–775). See [[cal.1964-05-03.china-leadership-2]], [[cal.1964-03-07.soviet-union]]. Check: the plenum days (Feb. 15 and 16 here, Feb. 14 to 15 at 763 in Wu); the hour and the person who handed it.'
+    c: 'The Chinese Central Committee gives the CPSU its reply to the letter of Mar. 7.{1} A stop to the open polemic needs agreement: China has not finished answering the Open Letter of July 14, and has not begun on the two thousand texts since; the CPSU''s plenum, Feb. 15 and 16 by this letter, made its "decisive rebuff" three weeks before its call for a stop. The Soviet–Chinese talks, the CPSU''s May and China''s October, are both too early: best in the first half of 1965, to be put off again if either side finds it not ripe. A preparatory meeting of 17, not 26, parties; the world conference, not this autumn.{2} No party may call it against the rule of consultation, and one that did would bear the blame for a split.{3} Preparation may take four or five years or longer. The Chinese letters since Nov. 1963 and the CPSU''s are to be printed in full, and the CPSU asked to do the same.{4} Mao writes in the passage on the talks'' timing, and "you must bear the responsibility for the split."{5}'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 772–774 (May 7; the reply''s points in Wu''s order; the call to print the letters, and the six others with it); [[w.mao-zedong-zhuan]], V, ch. 71 (May 7 the reply: no giving up the right of public answer until the Open Letter is answered; two-party talks better in the first half of next year; against calling a conference unilaterally; Mao added the second and third points). [[w.qian-xiangli-lishi-de-bianju]], 363–64 (not the plenum''s days, the two thousand texts, or the printing of the letters); [[w.qian-xiangli-lishi-de-bianju]], 363–64. Made public: the *Renmin ribao*, May 9, 1964 (774–775). See [[cal.1964-05-03.china-leadership-2]], [[cal.1964-03-07.soviet-union]]. Check: the plenum days (Feb. 15 and 16 here, Feb. 14 to 15 at 763 in Wu); the hour and the person who handed it. Names: Mao Zedong.'
     src:
-      c: d1b7d4ed
+      c: fdcc4f98
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 772–774: 1, 2, 3, 4'
         - 'w.mao-zedong-zhuan V, ch. 71: 1, 3'
-    tags: [polity:prc, polity:ussr, vis:only:prc+ussr]
+        - 'w.qian-xiangli-lishi-de-bianju 363–64: 5'
+    tags: [polity:prc, polity:ussr, vis:only:prc+ussr, name:mao-zedong]
   - id: cal.1964-05-07.china-leadership-3
     when: May 7
     date: '1964-05-07'
@@ -2025,15 +2088,16 @@ entries:
     when: May 8
     date: '1964-05-08'
     thread: china-opera
-    c: 'The Propaganda Department''s draft report on the rectification: the Party''s cultural policy not carried out, the cultural bodies confused in aim and blind to class struggle until the Tenth Plenum;{1} criticism weak; ideological remolding neglected.{2}'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 386; [[w.jianguo-yilai-mao-zedong]], XVII, 269–271 (June 27, 1964; note 1: the draft report of May 8 to the Center; ten units'' cadres in rectification some twenty days; measures: reportage, contemporary plays, revolutionary songs; cadres sent down in turns). Made public: 1989. To check: [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1221 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 386 n.39); [[w.jin-1949-1989-niande-zhongguo]], 553 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 386 n.40).'
+    c: 'The Propaganda Department''s draft report on the rectification: the Party''s cultural policy not carried out, the cultural bodies confused in aim and blind to class struggle until the Tenth Plenum;{1} criticism weak; ideological remolding neglected.{2} The artists'' progress seen too much, their backwardness too little; the associations'' heads admit their errors.{3}'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 386; [[w.jianguo-yilai-mao-zedong]], XVII, 269–271 (June 27, 1964; note 1: the draft report of May 8 to the Center; ten units'' cadres in rectification some twenty days; measures: reportage, contemporary plays, revolutionary songs; cadres sent down in turns); [[w.qian-xiangli-lishi-de-bianju]], 386. Made public: 1989. To check: [[w.yibo-ruogan-zhongda-juece-yu-1991-93]], 2, 1221 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 386 n.39); [[w.jin-1949-1989-niande-zhongguo]], 553 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 386 n.40).'
     src:
-      c: 01c84012
+      c: 0a9b9cd9
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 386: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 386 n.39: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 386 n.40: 1, 2'
         - 'w.jianguo-yilai-mao-zedong XVII, 269–271: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 386: 1, 2, 3'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1964-05-08.china-leadership-3
     when: May 8
@@ -2088,15 +2152,16 @@ entries:
     place: peking
     thread: china-propaganda
     also: [china-army]
-    c: Peking 北京, the Great Hall 人大会堂, 6:45 to 11:30 p.m. The central leaders receive all the members of the PLA's arts festival 解放军文艺会演 and watch the show; Yang Shangkun 杨尚昆 there.
-    n: '[[w.yang-shangkun-riji]], II, 375 (May 8, 1964); [[w.deng-xiaoping-nianpu-1904]], III, 1811 (May 8, 1964; Deng, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德 and others, receives all who took part in the Third Literary and Art Festival of the People''s Liberation Army and watches their report performance); [[w.zhu-de-nianpu-xinbian]], III, 1908 (May 8, 1964; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives all the members of the PLA''s third arts festival 解放军第三届文艺会演大会). The words: 6时3刻去人大会堂参加中央同志接见解放军文艺会演的全体人员，并看了演出，到11时半才回家 (II, 375). Names: Yang Shangkun. Check: public: whether the reception was reported then.'
+    c: Peking 北京, the Great Hall 人大会堂, 6:45 to 11:30 p.m. The central leaders receive all the members of the PLA's arts festival 解放军文艺会演 and watch the show; Yang Shangkun 杨尚昆 there.{1} He Long 贺龙 and Luo Ruiqing 罗瑞卿 are among those who receive and watch.{2}
+    n: '[[w.yang-shangkun-riji]], II, 375 (May 8, 1964); [[w.deng-xiaoping-nianpu-1904]], III, 1811 (May 8, 1964; Deng, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德 and others, receives all who took part in the Third Literary and Art Festival of the People''s Liberation Army and watches their report performance); [[w.zhu-de-nianpu-xinbian]], III, 1908 (May 8, 1964; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives all the members of the PLA''s third arts festival 解放军第三届文艺会演大会); [[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/). The words: 6时3刻去人大会堂参加中央同志接见解放军文艺会演的全体人员，并看了演出，到11时半才回家 (II, 375). Names: Yang Shangkun, He Long, Luo Ruiqing.'
     src:
-      c: e11ee04f
+      c: 6067795a
       rows:
-        - 'w.yang-shangkun-riji II, 375: all'
+        - 'w.yang-shangkun-riji II, 375: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1811: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1908: ?'
-    tags: [polity:prc, name:yang-shangkun]
+        - 'w.renmin-ribao [May 10, 1964, 1]: 2'
+    tags: [polity:prc, name:yang-shangkun, name:he-long, name:luo-ruiqing]
     time_zone: Asia/Shanghai
   - id: cal.1964-05-08.china-leadership-8
     when: May 8
@@ -2105,19 +2170,26 @@ entries:
     also: [china-zhou]
     follows:
       - cal.1964-05-08.china-leadership-6
-    c: Deng Xiaoping 邓小平, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and Zhu De 朱德, receives the visiting group of minority peoples come to Peking 北京 for May Day and the graduating class of the Central Institute for Nationalities.{1}
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1811 (May 8, 1964); [[w.zhu-de-nianpu-xinbian]], III, 1908 (May 9, 1964; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives the minority visiting groups of ten provinces and regions come for May Day 内蒙古、西藏、新疆、广西、宁夏、贵州、云南、四川、青海、甘肃 and the graduating class of the Central Institute for Nationalities 中央民族学院). The order: after [[cal.1964-05-08.china-leadership-6]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1811, its order on the page). Names: Deng Xiaoping, Liu Shaoqi, Zhou Enlai, Zhu De.'
+    c: 'Deng Xiaoping 邓小平, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and Zhu De 朱德, receives the visiting group of minority peoples come to Peking 北京 for May Day and the graduating class of the Central Institute for Nationalities.{1} Li Xiannian 李先念, Tan Zhenlin 谭震林, Lu Dingyi 陆定一, Kang Sheng 康生, Bo Yibo 薄一波, Nie Rongzhen 聂荣臻, Luo Ruiqing 罗瑞卿, Li Weihan 李维汉 and Saifudin 赛福鼎 also receive them. The groups come from ten provinces and regions: Inner Mongolia, Tibet, Xinjiang, Guangxi, Ningxia, Guizhou, Yunnan, Sichuan, Qinghai and Gansu.{2}'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1811 (May 8, 1964); [[w.zhu-de-nianpu-xinbian]], III, 1908 (May 9, 1964; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives the minority visiting groups of ten provinces and regions come for May Day 内蒙古、西藏、新疆、广西、宁夏、贵州、云南、四川、青海、甘肃 and the graduating class of the Central Institute for Nationalities 中央民族学院); [[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/) (dated May 9). [[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/). The order: after [[cal.1964-05-08.china-leadership-6]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1811, its order on the page). The words: 今天下午 (May 10, 1964, 1). Check: the day: Deng''s nianpu gives May 8; Zhu De''s nianpu and the paper (a dispatch of May 9, "this afternoon") give May 9. The line stands on May 8 until a record settles it. Names: Deng Xiaoping, Liu Shaoqi, Zhou Enlai, Zhu De, Li Xiannian, Tan Zhenlin, Lu Dingyi, Bo Yibo, Nie Rongzhen, Luo Ruiqing, Li Weihan, Saifudin, Kang Sheng.'
     src:
-      c: c6f246db
+      c: 229724c3
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1811: 1'
         - 'w.zhu-de-nianpu-xinbian III, 1908: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:liu-shaoqi, name:zhou-enlai, name:zhu-de]
+        - 'https://cn.govopendata.com/renminribao/1964/05/10/1/: ?'
+        - 'w.renmin-ribao [May 10, 1964, 1]: 2'
+    tags: [polity:prc, name:deng-xiaoping, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:li-xiannian, name:tan-zhenlin, name:lu-dingyi, name:bo-yibo, name:nie-rongzhen, name:luo-ruiqing, name:li-weihan, name:saifudin, name:kang-sheng]
     variants:
       - unit: '1'
         witness: w.zhu-de-nianpu-xinbian
         reads: 'May 9, 1964: Zhu De, with Liu Shaoqi, Zhou Enlai, Deng Xiaoping and others, receives the minority groups of ten provinces and regions come to Peking for May Day and the Central Institute for Nationalities'' graduating class'
         at: III, 1908
+      - field: date
+        value: '1964-05-09'
+        witness: w.renmin-ribao
+        reads: the afternoon of the 9th (今天下午, Xinhua, May 9)
+        at: May 10, 1964, 1
   - id: cal.1964-05-08.china-leadership-7
     when: May 8
     date: '1964-05-08'
@@ -2163,6 +2235,34 @@ entries:
       - 1964-05-08T04:00Z
       - 1964-05-08T10:00Z
     time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-08.china-foreign
+    when: May 8
+    date: '1964-05-08'
+    place: hangzhou
+    thread: china-foreign
+    c: Hangzhou 杭州, morning. Seen off at Shanghai 上海 by vice mayors Cao Diqiu 曹荻秋, Zhang Chengzong 张承宗 and Zhao Zukang 赵祖康, the Burundi National Assembly delegation arrives by special plane, escorted by Guo Moruo 郭沫若 and Lian Guan 连贯. Zhejiang governor Zhou Jianren 周建人, vice governor Li Weixin 李维新, Maj. Gen. He Yixiang 何以祥 of the Zhejiang garrison, Tang Yuanbing 汤元炳 and Hangzhou mayor Wang Zida 王子达 meet it; children give flowers. The guests visit the Du Jinsheng silk mill and the West Lake sights that day.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 今天上午 (May 10, 1964, 3). Names: Guo Moruo, Lian Guan, Zhou Jianren, Cao Diqiu.'
+    tags: [polity:prc, polity:bi, name:guo-moruo, name:lian-guan, name:zhou-jianren, name:cao-diqiu]
+    time_range:
+      - 1964-05-07T22:00Z
+      - 1964-05-08T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-08.china-foreign-2
+    when: May 8
+    date: '1964-05-08'
+    place: hangzhou
+    thread: china-foreign
+    follows:
+      - cal.1964-05-08.china-foreign
+    c: Hangzhou 杭州, evening. Zhou Jianren 周建人 gives a banquet for the Burundi National Assembly delegation; Guo Moruo 郭沫若 and others sit with them. A show follows.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 晚上; 宴会后 (May 10, 1964, 3). See [[cal.1964-05-08.china-foreign]]. Names: Zhou Jianren, Guo Moruo.'
+    tags: [polity:prc, polity:bi, name:zhou-jianren, name:guo-moruo]
+    time_range:
+      - 1964-05-08T11:00Z
+      - 1964-05-08T14:00Z
+    time_band: evening
     time_zone: Asia/Shanghai
   - id: cal.1964-05-09.elections-1964-state-conventions
     when: May 9
@@ -2304,6 +2404,110 @@ entries:
       rows:
         - 'w.mao-zedong-zhuan VI, ch. 72: all'
     tags: [polity:prc, name:mao-zedong, name:li-fuchun, name:li-xiannian, name:tan-zhenlin, name:bo-yibo, vis:only:prc]
+  - id: cal.1964-05-09.china-mao-foreign
+    when: By May 9
+    date: '1964-05-09'
+    thread: china-mao-foreign
+    also: [china-foreign]
+    c: Mao Zedong 毛泽东 receives the president of Burundi's National Assembly, "Taide Xiliuyumengxi" 塔德·西里乌尤蒙西, and the delegation members "Mixieer Endengzhake" 米歇尔·恩登扎科 and "Bonawentuer Jibuwa" 博纳文图尔·基布瓦, and talks with them in a friendly way. Guo Moruo 郭沫若, vice chairman of the National People's Congress Standing Committee, its deputy secretary-general Lian Guan 连贯 and Liu Yufeng 柳雨峰 are present.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/). Names: Mao Zedong, Guo Moruo, Lian Guan. Check: the day and the place; the paper''s dispatch of the 9th gives neither; the delegation was at Shanghai until the morning of May 8 and at Hangzhou May 8–9 ([[cal.1964-05-08.china-foreign]]), and Mao at Shanghai on May 9 ([[cal.1964-05-09.china-leadership-5]]). And the names in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:bi, name:mao-zedong, name:guo-moruo, name:lian-guan]
+  - id: cal.1964-05-09.china-foreign
+    when: May 9
+    date: '1964-05-09'
+    place: hangzhou
+    thread: china-foreign
+    c: Hangzhou 杭州, morning. The Burundi National Assembly delegation visits the Meijiawu tea brigade of the West Lake people's commune and other places.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/). The words: 今天上午 (May 10, 1964, 1). See [[cal.1964-05-08.china-foreign]].'
+    tags: [polity:prc, polity:bi]
+    time_range:
+      - 1964-05-08T22:00Z
+      - 1964-05-09T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-09.china-foreign-3
+    when: May 9
+    date: '1964-05-09'
+    place:
+      - hangzhou
+      - peking
+    thread: china-foreign
+    follows:
+      - cal.1964-05-09.china-foreign
+    c: Peking 北京, afternoon. The Burundi National Assembly delegation flies back from Hangzhou 杭州. Chen Qiyou 陈其尤, Wu Xinyu 武新宇, Ji Fang 季方, Hu Ziang 胡子昂, Mao Yisheng 茅以升, Wu Han 吴晗 and Yu Xinqing 余心清 meet it at the airport.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/). The words: 今天下午 (May 10, 1964, 1). Names: Wu Han.'
+    tags: [polity:prc, polity:bi, name:wu-han]
+    time_range:
+      - 1964-05-09T04:00Z
+      - 1964-05-09T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-09.china-army
+    when: May 9
+    date: '1964-05-09'
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    c: Peking 北京. Rong Gaotang 荣高棠, deputy head of the State Physical Culture and Sports Commission, and Maladi, Indonesia's minister of sport and president of the Games of the New Emerging Forces federation, sign a joint communique; He Long 贺龙 attends the signing. The two sides will go on against the International Olympic Committee and the other international bodies hostile to the Games, back the states and athletes punished for taking part in the first Games, and expect to send teams of table tennis, archery, gymnastics, wrestling, fencing, badminton, track and field, basketball, tennis, swimming, diving and water polo to visit in 1964. Indonesia, the communique says, will not go to the Tokyo Olympics; China backs its stand. Lu Han 卢汉, Huang Zhong 黄中, Zhang Wenjin 章文晋, Ma Yuehan 马约翰 and Zhong Qingfa 钟庆发 sit in for China, and Lt. Col. "Daermonuo" 达尔莫诺, Maladi's aide, and Ambassador Djawoto 查禾多 for Indonesia.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 今天 (May 10, 1964, 3). Names: Rong Gaotang, He Long, Huang Zhong, Zhang Wenjin. Check: the aide''s name in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:id, name:rong-gaotang, name:he-long, name:huang-zhong, name:zhang-wenjin]
+  - id: cal.1964-05-09.china-army-2
+    when: May 9
+    date: '1964-05-09'
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    follows:
+      - cal.1964-05-09.china-army
+    c: Peking 北京, evening. Maladi and his wife give a banquet for their visit. He Long 贺龙 attends, with Lu Han, Rong Gaotang and his wife, Huang Zhong and his wife, Zhang Wenjin, Ma Yuehan, Zhong Qingfa, the capital's sportsmen and some of the Chinese athletes of the first Games of the New Emerging Forces. Ambassador Djawoto 查禾多 and his wife attend. Maladi and Rong speak and welcome the communique; Rong says the Games' success is owed first to Sukarno 苏加诺, the Indonesian government and people, and Maladi.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 今晚 (May 10, 1964, 3). See [[cal.1964-05-09.china-army]]. Names: He Long, Rong Gaotang, Huang Zhong, Zhang Wenjin, Sukarno.'
+    tags: [polity:prc, polity:id, name:he-long, name:rong-gaotang, name:huang-zhong, name:zhang-wenjin, name:sukarno]
+    time_range:
+      - 1964-05-09T11:00Z
+      - 1964-05-09T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-09.china-foreign-2
+    when: May 9
+    date: '1964-05-09'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, afternoon. The two governments' technical delegations, under Mei Yi 梅益, head of the Broadcasting Administration, and "Liu Yongbiao" 柳永杓, chairman of the DPRK Central Broadcasting Committee, sign a technical cooperation agreement. Li Fuchun 李富春 attends the signing, with Fang Yi 方毅, Han Nianlong 韩念龙, Wang Shiguang 王士光 and Shen Guang 申光, the DPRK ambassador Pak Se-chang 朴世昌 and the whole Korean delegation.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 今天下午 (May 10, 1964, 3). Names: Li Fuchun, Mei Yi, Fang Yi, Han Nianlong, Pak Se-chang. Check: the Korean chairman''s name in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:dprk, name:li-fuchun, name:mei-yi, name:fang-yi, name:han-nianlong, name:pak-se-chang]
+    time_range:
+      - 1964-05-09T04:00Z
+      - 1964-05-09T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-09.china-foreign-4
+    when: May 9
+    date: '1964-05-09'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, afternoon. Li Fuchun 李富春 receives all members of the DPRK government technical delegation under "Liu Yongbiao" 柳永杓 and talks with them. Fang Yi 方毅, Han Nianlong 韩念龙, Mei Yi 梅益, Wang Shiguang 王士光 and Shen Guang 申光 are present, with the DPRK ambassador Pak Se-chang 朴世昌.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 今天下午 (May 10, 1964, 3). See [[cal.1964-05-09.china-foreign-2]]. Names: Li Fuchun, Fang Yi, Han Nianlong, Mei Yi, Pak Se-chang. Check: the Korean chairman''s name in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:dprk, name:li-fuchun, name:fang-yi, name:han-nianlong, name:mei-yi, name:pak-se-chang]
+    time_range:
+      - 1964-05-09T04:00Z
+      - 1964-05-09T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-09.china-foreign-5
+    when: May 9
+    date: '1964-05-09'
+    place: peking
+    thread: china-foreign
+    follows:
+      - cal.1964-05-09.china-foreign-2
+    c: Peking 北京, evening. Mei Yi 梅益 gives a banquet to see off the DPRK government technical delegation.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 今天晚上 (May 10, 1964, 3). See [[cal.1964-05-09.china-foreign-2]]. Names: Mei Yi.'
+    tags: [polity:prc, polity:dprk, name:mei-yi]
+    time_range:
+      - 1964-05-09T11:00Z
+      - 1964-05-09T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1964-05-10.vietnam-operations
     when: May 10
     date: '1964-05-10'
@@ -2334,10 +2538,10 @@ entries:
     place: nanjing
     thread: china-third-front
     also: [china-models, china-four-cleanups, china-mao]
-    c: 'Mao, on his train at Nanjing, Bengbu, Jinan and Tianjin: hears the State Planning Commission''s leading group (Li Fuchun, Li Xiannian, Tan Zhenlin, Bo Yibo, Chen Boda) on preliminary ideas for the Third Five-Year Plan. Mao: population 800 million by 1970; industry to serve agriculture;{1} two fists, farming and defense industry, and a backside, basic industry;{2} plan small and complete;{3} keep Jiuquan and Panzhihua;{4} leave margins, no full-up revenue;{5} learn from Dazhai;{6} for class and conduct, conduct counts.{7} May 13: the standards of a good socialist education.{8} On the plan for 400 million-odd mu of stable high-yield fields, Mao says to plant the present 1.6 billion mu well and build on that base, points and areas together.{9}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, May 10–13, 1964; [[w.mao-zedong-zhuan]], VI, ch. 72 (May 9 Mao is told by telephone that Li Fuchun, Li Xiannian, Tan Zhenlin and Bo Yibo are to report on the Third Plan; the reports May 10–13 at Nanjing, Bengbu, Jinan and Tianjin; Mao on the four tests of a good socialist education, May 13 (n.26, n.43)). [[w.mao-zedong-zhuan]], VI, ch. 73 (in the reports of May 10–13: farming and defense the two fists, basic industry the backside (n.26); the Jiuquan and Panzhihua works to be built (n.28b); spend what there is, revenue not filled to the brim (n.30)). [[w.chen-yun-nianpu-xiuding]], III, 146 (May 10 and 11: Mao hears the Planning Commission''s leading group on the Third Five-Year Plan: industry to serve farming; do what money allows; not by our life spans but by objective laws; leave room; he misses Comrade Chen Yun, who in the Great Leap, when all heads were hot, argued many times for lower targets; the lessons of high targets, high procurement and boasting never to be forgotten or repeated); [[w.nongye-jitihua-zhongyao-wenjian]], 805 (Mao''s remark, May 10 and 11, as the volume''s extract prints it: when 400 or 500 million mu of stable high-yield fields were spoken of on a base of 1.6 billion, "keep the 1.6 billion well planted," build the 400-odd million on it, "points and areas together, very good"; "self-reliance, like Dazhai, who does not borrow or ask the state for goods"; the days are not separated); [[w.nongye-jitihua-zhongyao-wenjian]], 805. Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72). To check: Mao Zedong 毛泽东, talks on hearing the leading group of the State Planning Commission 国家计委领导小组 on preliminary ideas for the Third Five-Year Plan, May 10-13, 1964 (records 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.43); Mao Zedong 毛泽东, talk on hearing the leading group of the State Planning Commission 国家计委领导小组 on preliminary ideas for the Third Five-Year Plan, May 13, 1964 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.26). Names: Mao Zedong, Li Fuchun, Li Xiannian, Tan Zhenlin, Bo Yibo, Chen Boda.'
+    c: 'Mao, on his train at Nanjing, Bengbu, Jinan and Tianjin: hears the State Planning Commission''s leading group (Li Fuchun, Li Xiannian, Tan Zhenlin, Bo Yibo, Chen Boda) on preliminary ideas for the Third Five-Year Plan. Mao: population 800 million by 1970; industry to serve agriculture;{1} two fists, farming and defense industry, and a backside, basic industry;{2} plan small and complete;{3} keep Jiuquan and Panzhihua;{4} leave margins, no full-up revenue;{5} learn from Dazhai;{6} for class and conduct, conduct counts.{7} May 13: the standards of a good socialist education.{8} On the plan for 400 million-odd mu of stable high-yield fields, Mao says to plant the present 1.6 billion mu well and build on that base, points and areas together.{9} Mao: in war he still puts his hope in the infantry; atom bombs we must have, not many, to frighten people; TNT and artillery count, and the imperialists fear them.{10}'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, May 10–13, 1964; [[w.mao-zedong-zhuan]], VI, ch. 72 (May 9 Mao is told by telephone that Li Fuchun, Li Xiannian, Tan Zhenlin and Bo Yibo are to report on the Third Plan; the reports May 10–13 at Nanjing, Bengbu, Jinan and Tianjin; Mao on the four tests of a good socialist education, May 13 (n.26, n.43)). [[w.mao-zedong-zhuan]], VI, ch. 73 (in the reports of May 10–13: farming and defense the two fists, basic industry the backside (n.26); the Jiuquan and Panzhihua works to be built (n.28b); spend what there is, revenue not filled to the brim (n.30)). [[w.chen-yun-nianpu-xiuding]], III, 146 (May 10 and 11: Mao hears the Planning Commission''s leading group on the Third Five-Year Plan: industry to serve farming; do what money allows; not by our life spans but by objective laws; leave room; he misses Comrade Chen Yun, who in the Great Leap, when all heads were hot, argued many times for lower targets; the lessons of high targets, high procurement and boasting never to be forgotten or repeated); [[w.nongye-jitihua-zhongyao-wenjian]], 805 (Mao''s remark, May 10 and 11, as the volume''s extract prints it: when 400 or 500 million mu of stable high-yield fields were spoken of on a base of 1.6 billion, "keep the 1.6 billion well planted," build the 400-odd million on it, "points and areas together, very good"; "self-reliance, like Dazhai, who does not borrow or ask the state for goods"; the days are not separated); [[w.nongye-jitihua-zhongyao-wenjian]], 805; [[w.qian-xiangli-lishi-de-bianju]], 463 and n.54 (May 10 and 11: Jiuquan and Panzhihua; the two fists and a backside); [[w.qian-xiangli-lishi-de-bianju]], 464 and n.56 (Li Fuchun quotes the words on May 18 as the Chairman''s recent ones; Qian puts them on May 10 or 11). Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72). To check: Mao Zedong 毛泽东, talks on hearing the leading group of the State Planning Commission 国家计委领导小组 on preliminary ideas for the Third Five-Year Plan, May 10-13, 1964 (records 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.43); Mao Zedong 毛泽东, talk on hearing the leading group of the State Planning Commission 国家计委领导小组 on preliminary ideas for the Third Five-Year Plan, May 13, 1964 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.26). Names: Mao Zedong, Li Fuchun, Li Xiannian, Tan Zhenlin, Bo Yibo, Chen Boda.'
     src:
-      c: c0cda92f
+      c: 8aa067ab
       rows:
         - 'w.zedong-mao-zedong-nianpu V, May 10–13, 1964: 1, 2, 3, 4, 5, 6, 7, 8'
         - 'w.mao-zedong-zhuan VI, ch. 72: 7'
@@ -2347,6 +2551,8 @@ entries:
         - 'via w.mao-zedong-zhuan VI, ch.73 n.30: 5'
         - 'w.chen-yun-nianpu-xiuding III, 146: ?'
         - 'w.nongye-jitihua-zhongyao-wenjian 805: 6, 9'
+        - 'w.qian-xiangli-lishi-de-bianju 463 and n.54: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 464 and n.56: 10'
     tags: [name:mao-zedong, name:li-fuchun, name:li-xiannian, name:tan-zhenlin, name:bo-yibo, name:chen-boda, polity:prc, vis:only:prc]
   - id: cal.1964-05-10.china-leadership-2
     when: May 10
@@ -2373,14 +2579,16 @@ entries:
     date: '1964-05-10'
     thread: china-zhou-foreign
     also: [africa, china-foreign]
-    c: Zhou receives and dines the Burundi National Assembly delegation under its president.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 641 (May 10, 1964); [[w.zhou-enlai-waijiao-huodong]], 405 (May 10, 1964; 中午, 接见并宴请). Names: Zhou Enlai.'
+    c: Zhou receives and dines the Burundi National Assembly delegation under its president.{1} Zhou receives President "Taide Xiliuyumengxi" and members "Mixieer Endengzhake" and "Bonawentuer Jibuwa" at noon and gives the luncheon after; Fang Yi 方毅, Wu Xinyu 武新宇, Lian Guan 连贯, Du Ganquan 杜干全, Liu Yufeng 柳雨峰 and Xie Feng 谢丰 are present.{2}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 641 (May 10, 1964); [[w.zhou-enlai-waijiao-huodong]], 405 (May 10, 1964; 中午, 接见并宴请); [[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/) (the reception and luncheon). The words: 今天中午; 接见以后 (May 11, 1964, 1). [[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/). Names: Zhou Enlai, Fang Yi, Lian Guan.'
     src:
-      c: 5415d6f0
+      c: cbc3023c
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 641: ?'
         - 'w.zhou-enlai-waijiao-huodong 405: 1'
-    tags: [name:zhou-enlai, polity:prc, polity:bi]
+        - 'https://cn.govopendata.com/renminribao/1964/05/11/1/: ?'
+        - 'w.renmin-ribao [May 11, 1964, 1]: 2'
+    tags: [name:zhou-enlai, polity:prc, polity:bi, name:fang-yi, name:lian-guan]
     time_range:
       - 1964-05-10T04:00Z
       - 1964-05-10T06:00Z
@@ -2497,13 +2705,81 @@ entries:
     date: '1964-05-10'
     thread: china-propaganda
     also: [china-army, china-liu, china-zhou]
-    c: The army's third arts festival closes, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德, Deng Xiaoping 邓小平, He Long 贺龙, Lu Dingyi 陆定一, Nie Rongzhen 聂荣臻 and Luo Ruiqing 罗瑞卿 at the closing ceremony.
-    n: '[[w.teiwes-tragedy-of-lin-biao]], 201. See [[cal.1964-05-09.china-leadership-2]]. Names: Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, He Long, Lu Dingyi, Nie Rongzhen, Luo Ruiqing.'
+    c: 'The army''s third arts festival closes, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德, Deng Xiaoping 邓小平, He Long 贺龙, Lu Dingyi 陆定一, Nie Rongzhen 聂荣臻 and Luo Ruiqing 罗瑞卿 at the closing ceremony.{1} The music, dance, story-telling and acrobatics part closes in the evening, in the theater of the Peking Exhibition Hall 北京展览馆. Liu Zhijian 刘志坚 gives the closing speech: 388 items were staged in nearly a month; 165 items and 736 persons win awards.{2}'
+    n: '[[w.teiwes-tragedy-of-lin-biao]], 201; [[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/). Check: Liu Shaoqi, Zhu De and Deng Xiaoping at the closing: the *Renmin ribao* of May 11, 1964, 1, names Zhou Enlai, He Long, Lu Dingyi, Nie Rongzhen and Luo Ruiqing. See [[cal.1964-05-09.china-leadership-2]]. The words: 今晚 (May 11, 1964, 1). Names: Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, He Long, Lu Dingyi, Nie Rongzhen, Luo Ruiqing, Liu Zhijian.'
     src:
-      c: e9a05cb0
+      c: b511fa21
       rows:
-        - 'w.teiwes-tragedy-of-lin-biao 201: all'
-    tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:he-long, name:lu-dingyi, name:nie-rongzhen, name:luo-ruiqing]
+        - 'w.teiwes-tragedy-of-lin-biao 201: 1'
+        - 'w.renmin-ribao [May 11, 1964, 1]: 2'
+    tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:he-long, name:lu-dingyi, name:nie-rongzhen, name:luo-ruiqing, name:liu-zhijian]
+    time_range:
+      - 1964-05-10T11:00Z
+      - 1964-05-10T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-10.china-foreign
+    when: May 10
+    date: '1964-05-10'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, afternoon. Zhu De 朱德 calls on the Burundi National Assembly's president and delegation at their guesthouse, returning their call, and talks with them. Wu Xinyu 武新宇, Lian Guan 连贯 and Liu Yufeng 柳雨峰 go with him.
+    n: '[[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/). The words: 今天下午 (May 11, 1964, 1). See [[cal.1964-05-10.china-leadership-3]]. Names: Zhu De, Lian Guan.'
+    tags: [polity:prc, polity:bi, name:zhu-de, name:lian-guan]
+    time_range:
+      - 1964-05-10T04:00Z
+      - 1964-05-10T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-10.china-foreign-2
+    when: May 10
+    date: '1964-05-10'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, evening. Li Weihan 李维汉 gives a banquet to see off the Burundi National Assembly delegation; Saifudin 赛福鼎 and others attend. Li says the visit has sown the seed of closer friendship and cooperation and that China backs the African peoples against imperialism and old and new colonialism. The Assembly's president says the delegation was treated not as guests but as brothers, and that China is to sign an economic, technical and cultural cooperation agreement with Burundi; he notes Zhou's five principles for China's relations with Africa and eight principles of aid, and calls on all the Asian and African states to back one another until the roots of imperialism and colonialism are pulled out. Hua Luogeng 华罗庚, Chen Shaoxian 陈劭先, Chen Qiyou 陈其尤, Chen Qiyuan 陈其瑗, Wu Xinyu 武新宇, Zhang Su 张苏, Ji Fang 季方, Hu Ziang 胡子昂, Mao Yisheng 茅以升, Xie Fumin 谢扶民, Yu Xinqing 余心清, Lian Guan 连贯, Zhao Boping 赵伯平, Shen Yanbing 沈雁冰, Zeng Yongquan 曾涌泉, Wu Han 吴晗, Du Ganquan 杜干全, Liu Yufeng 柳雨峰 and Zhang Tiesheng 张铁生 sit with them. The China–Africa Friendship Association gives a song-and-dance evening for the guests after the banquet.
+    n: '[[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/). The words: 今晚; 宴会以后 (May 11, 1964, 1). See [[cal.1964-05-10.china-foreign]]. Names: Li Weihan, Saifudin, Shen Yanbing, Lian Guan, Wu Han, Hua Luogeng, Zeng Yongquan.'
+    tags: [polity:prc, polity:bi, name:li-weihan, name:saifudin, name:shen-yanbing, name:lian-guan, name:wu-han, name:hua-luogeng, name:zeng-yongquan]
+    time_range:
+      - 1964-05-10T11:00Z
+      - 1964-05-10T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-10.china-mao-foreign
+    when: By May 10
+    date: '1964-05-10'
+    thread: china-mao-foreign
+    also: [china-foreign]
+    c: Mao Zedong 毛泽东 receives Oginga Odinga 奥廷加, Kenya's minister of home affairs, and all members of the Kenyan government delegation, Minister of State Joseph Murumbi 穆隆比, "Kelili" 克里里, "Kiilu" 基伊卢 and "Odero" 奥德罗, with Odinga's private secretary "Otino" 奥蒂诺, and talks with them. Chen Yi 陈毅 and Home Affairs Minister Zeng Shan 曾山 are present, with Kenya's embassy counselor "Kailuo" 凯罗.
+    n: '[[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/). See [[cal.1964-05-05.china-leadership]]. Names: Mao Zedong, Chen Yi, Zeng Shan, Murumbi. Check: the day and the place; the paper''s dispatch of the 10th gives neither, and [[w.chen-yi-nianpu]], 1028, enters it under May 10 without hour or place, as [[cal.1964-05-05.china-leadership]] records; the delegation was at Shanghai from May 8 to the morning of May 10 ([[cal.1964-05-08.china-leadership-9]]), and Mao at Shanghai on May 9 ([[cal.1964-05-09.china-leadership-5]]) and on his train from May 10. And the other Kenyans'' names in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:ke, name:mao-zedong, name:chen-yi, name:zeng-shan, name:murumbi-joseph]
+  - id: cal.1964-05-10.china-zhou-foreign
+    when: May 10
+    date: '1964-05-10'
+    place: peking
+    thread: china-zhou-foreign
+    also: [china-foreign]
+    c: Peking 北京, afternoon. Zhou Enlai 周恩来 and Chen Yi 陈毅 hold talks with Odinga and Minister of State Joseph Murumbi 穆隆比 in a friendly atmosphere. Zeng Shan 曾山, Ye Jizhuang 叶季壮, Ji Pengfei 姬鹏飞, Fang Yi 方毅 and Lu Xuzhang 卢绪章 sit in for China; for Kenya Ambassador Henry Muli 亨利·穆利, "Kelili", "Kiilu", "Odero" and "Otino".
+    n: '[[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/). The words: 今天下午 (May 11, 1964, 1). See [[cal.1964-05-05.china-leadership]]. Names: Zhou Enlai, Chen Yi, Zeng Shan, Ye Jizhuang, Ji Pengfei, Fang Yi, Lu Xuzhang, Murumbi.'
+    tags: [polity:prc, polity:ke, name:zhou-enlai, name:chen-yi, name:zeng-shan, name:ye-jizhuang, name:ji-pengfei, name:fang-yi, name:lu-xuzhang, name:murumbi-joseph]
+    time_range:
+      - 1964-05-10T04:00Z
+      - 1964-05-10T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-10.china-army
+    when: May 10
+    date: '1964-05-10'
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    c: Peking 北京, evening. He Long 贺龙 and his wife give a banquet to see off Indonesia's minister of sport Maladi and his wife. He congratulates Maladi on ending the talks with Rong Gaotang and Huang Zhong and signing the communique, which sets out the common stand against the International Olympic Committee's monopoly of international sport and its political plots against the Games; Maladi thanks China for the welcome and hopes the Chinese athletes press on. Li Da 李达, Lu Han, Rong Gaotang, Huang Zhong, Vice Foreign Minister Han Nianlong 韩念龙, Ma Yuehan, Sa Kongliao 萨空了 and athletes of the first Games sit with them; Lt. Col. "Daermonuo" 达尔莫诺 and Ambassador Djawoto 查禾多 and his wife are guests.
+    n: '[[w.renmin-ribao]], [May 11, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/11/3/). The words: 今晚 (May 11, 1964, 3). See [[cal.1964-05-09.china-army]]. Names: He Long, Rong Gaotang, Huang Zhong, Li Da, Han Nianlong, Sa Kongliao.'
+    tags: [polity:prc, polity:id, name:he-long, name:rong-gaotang, name:huang-zhong, name:li-da, name:han-nianlong, name:sa-kongliao]
+    time_range:
+      - 1964-05-10T11:00Z
+      - 1964-05-10T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1964-05-11.desegregation-public-places-cambridge
     when: May 11
     date: '1964-05-11'
@@ -4170,24 +4446,22 @@ entries:
   - id: cal.1964-05-16.china-leadership-3
     when: May 16
     date: '1964-05-16'
+    time: 1964-05-16T10:00Z
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
     follows:
       - cal.1964-05-16.china-leadership-6
-    c: Peking. Zhou Enlai goes to the airport to welcome General Abboud, chairman of the Supreme Council of the Armed Forces and Prime Minister of Sudan.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 407 (May 16, 1964; 傍晚); [[w.chen-yi-nianpu]], 1029 (May 16, 1964, 6 p.m.; Chen Yi at the airport); [[w.zhu-de-nianpu-xinbian]], III, 1909 (May 16, 1964; Zhu De 朱德, with Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来 and others, at the airport to welcome General Ibrahim Abboud 易卜拉欣·阿布德). The order: after [[cal.1964-05-16.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 1029, its order on the page). See [[cal.1964-05-16.china-leadership]]. Names: Zhou Enlai, Abboud.'
+    c: Peking. Zhou Enlai goes to the airport to welcome General Abboud, chairman of the Supreme Council of the Armed Forces and Prime Minister of Sudan.{1} The plane lands at 6 p.m. Liu Shaoqi 刘少奇, Dong Biwu 董必武 and Zhu De 朱德 also meet him. Peng Zhen 彭真, Lin Feng 林枫, He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Luo Ruiqing 罗瑞卿, Burhan 包尔汉, Zhang Zhizhong 张治中, Cai Tingkai 蔡廷锴 and Vice Foreign Minister Zeng Yongquan 曾涌泉 are at the airport. The guests ride into the city by open car, and some hundreds of thousands line the way.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 407 (May 16, 1964; 傍晚); [[w.chen-yi-nianpu]], 1029 (May 16, 1964, 6 p.m.; Chen Yi at the airport); [[w.zhu-de-nianpu-xinbian]], III, 1909 (May 16, 1964; Zhu De 朱德, with Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来 and others, at the airport to welcome General Ibrahim Abboud 易卜拉欣·阿布德); [[w.renmin-ribao]], [May 17, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/17/1/). The order: after [[cal.1964-05-16.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 1029, its order on the page). See [[cal.1964-05-16.china-leadership]]. The words: 今天傍晚; 下午六时 (May 17, 1964, 1). Names: Zhou Enlai, Abboud, Liu Shaoqi, Zhu De, Peng Zhen, Lin Feng, He Long, Chen Yi, Li Xiannian, Luo Ruiqing, Zhang Zhizhong, Dong Biwu, Cai Tingkai, Zeng Yongquan.'
     src:
-      c: c06a0229
+      c: a6d1297f
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 407: all'
+        - 'w.zhou-enlai-waijiao-huodong 407: 1'
         - 'w.chen-yi-nianpu 1029: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1909: ?'
-    tags: [polity:prc, polity:sd, name:zhou-enlai, name:abboud-ibrahim]
-    time_range:
-      - 1964-05-16T09:00Z
-      - 1964-05-16T11:00Z
-    time_band: after-workday daytime
+        - 'w.renmin-ribao [May 17, 1964, 1]: 2'
+    tags: [polity:prc, polity:sd, name:zhou-enlai, name:abboud-ibrahim, name:liu-shaoqi, name:zhu-de, name:peng-zhen, name:lin-feng, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing, name:zhang-zhizhong, name:dong-biwu, name:cai-tingkai, name:zeng-yongquan]
     time_zone: Asia/Shanghai
   - id: cal.1964-05-16.vietnam-saigon
     when: May 16
@@ -4244,6 +4518,31 @@ entries:
       - 1964-05-15T22:00Z
       - 1964-05-16T04:00Z
     time_band: morning
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-16.china-leadership-8
+    when: May 16
+    date: '1964-05-16'
+    place: peking
+    thread: china-leadership
+    also: [china-foreign, africa]
+    c: Peking 北京. Liu Shaoqi 刘少奇 and Zhou Enlai 周恩来 receive Gen. Ibrahim Abboud and talk with him. Dong Biwu 董必武, Zhu De 朱德, Huang Yanpei 黄炎培, Peng Zhen 彭真, Lin Feng 林枫, He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Luo Ruiqing 罗瑞卿 and others sit in.
+    n: '[[w.renmin-ribao]], [May 17, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/17/1/). The words: 今晚 (May 17, 1964, 1). See [[cal.1964-05-16.china-leadership-3]]. Names: Liu Shaoqi, Zhou Enlai, Abboud, Dong Biwu, Zhu De, Huang Yanpei, Peng Zhen, Lin Feng, He Long, Chen Yi, Li Xiannian, Luo Ruiqing.'
+    tags: [polity:prc, polity:sd, name:liu-shaoqi, name:zhou-enlai, name:abboud-ibrahim, name:dong-biwu, name:zhu-de, name:huang-yanpei, name:peng-zhen, name:lin-feng, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing]
+    time_range:
+      - 1964-05-16T11:00Z
+      - 1964-05-16T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-16.china-leadership-9
+    when: May 16
+    date: '1964-05-16'
+    time: 1964-05-16T13:00Z
+    place: peking
+    thread: china-leadership
+    also: [china-foreign, africa]
+    c: Peking 北京, the Great Hall of the People 人民大会堂. Liu Shaoqi 刘少奇 gives a banquet for Gen. Ibrahim Abboud, who enters the hall with Liu at 9 p.m. Dong Biwu 董必武, Zhu De 朱德 and Zhou Enlai 周恩来 attend. Liu and Abboud speak. Liu says the African peoples' will to carry the national democratic revolution on cannot be changed, and repeats China's support for the Afro-Asian struggle against imperialism and old and new colonialism. Abboud condemns imperialism in the Central African lands, South Africa, Angola and Mozambique and says it should leave Asia and Africa. Huang Yanpei 黄炎培, Peng Zhen 彭真, Lin Feng 林枫, He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Luo Ruiqing 罗瑞卿, Burhan 包尔汉 and Vice Foreign Ministers Ji Pengfei 姬鹏飞 and Zeng Yongquan 曾涌泉 are among the guests.
+    n: '[[w.renmin-ribao]], [May 17, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/17/1/). The words: 今晚; 晚九时 (May 17, 1964, 1). See [[cal.1964-05-16.china-leadership-3]]. Names: Liu Shaoqi, Abboud, Dong Biwu, Zhu De, Zhou Enlai, Huang Yanpei, Peng Zhen, Lin Feng, He Long, Chen Yi, Li Xiannian, Luo Ruiqing, Ji Pengfei, Zeng Yongquan. Check: the order against the meeting the same evening; the paper gives no hour for the meeting.'
+    tags: [polity:prc, polity:sd, name:liu-shaoqi, name:abboud-ibrahim, name:dong-biwu, name:zhu-de, name:zhou-enlai, name:huang-yanpei, name:peng-zhen, name:lin-feng, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing, name:ji-pengfei, name:zeng-yongquan]
     time_zone: Asia/Shanghai
   - id: cal.1964-05-17.laos
     when: May 17–19
@@ -4646,7 +4945,7 @@ entries:
     follows:
       - cal.1964-05-18.china-leadership-6
     c: Liu Shaoqi presides at a plenary session of the Central Work Conference, which hears Li Fuchun on the preliminary ideas for the Third Five-Year Plan and Tan Zhenlin on agricultural work in the Third Plan.
-    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 591 (May 18, 1964); [[w.yang-shangkun-riji]], II, 377 (May 18, 1964; 9 a.m. to 1 p.m.; Li Fuchun and Tan Zhenlin explain; Yang there; Liu not named). Made public: 1996. The order: after [[cal.1964-05-18.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 377, its order on the page). See [[cal.1964-05-15.china-leadership]]. Names: Liu Shaoqi, Li Fuchun, Tan Zhenlin.'
+    n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 591 (May 18, 1964); [[w.yang-shangkun-riji]], II, 377 (May 18, 1964; 9 a.m. to 1 p.m.; Li Fuchun and Tan Zhenlin explain; Yang there; Liu not named); [[w.qian-xiangli-lishi-de-bianju]], 464 n.56 (Li Fuchun''s explanation of the preliminary ideas, *Dang de wenxian*, 1996 no. 3, 12). Made public: 1996. The order: after [[cal.1964-05-18.china-leadership-6]], the diary''s order alone ([[w.yang-shangkun-riji]], II, 377, its order on the page). See [[cal.1964-05-15.china-leadership]]. Names: Liu Shaoqi, Li Fuchun, Tan Zhenlin.'
     tags: [polity:prc, name:liu-shaoqi, name:li-fuchun, name:tan-zhenlin, vis:only:prc]
   - id: cal.1964-05-18.china-leadership-4
     when: May 18
@@ -4722,22 +5021,20 @@ entries:
   - id: cal.1964-05-18.china-leadership-9
     when: May 18
     date: '1964-05-18'
+    time: 1964-05-18T07:20Z
     place: peking
     thread: china-foreign
     follows:
       - cal.1964-05-18.china-leadership
-    c: 'Peking 北京. Peng Zhen 彭真 speaks at the capital''s meeting welcoming General Ibrahim Abboud, Chairman of the Supreme Council of the Armed Forces and President of the Council of Ministers of the Republic of the Sudan: the Sudanese people, after long struggle, free of colonial rule, have achieved much; China with Asia, Africa and Latin America against imperialist aggression.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 334; [[w.chen-yi-nianpu]], 1030 (May 18, 1964, afternoon; Chen Yi at the capital''s rally welcoming Abboud). The order: after [[cal.1964-05-18.china-leadership]], the parts of the day on the page, noon and then the afternoon ([[w.chen-yi-nianpu]], 1030). See [[cal.1964-05-16.china-leadership]]. Names: Peng Zhen, Abboud.'
+    c: 'Peking 北京. Peng Zhen 彭真 speaks at the capital''s meeting welcoming General Ibrahim Abboud, Chairman of the Supreme Council of the Armed Forces and President of the Council of Ministers of the Republic of the Sudan: the Sudanese people, after long struggle, free of colonial rule, have achieved much; China with Asia, Africa and Latin America against imperialist aggression.{1} Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhu De 朱德 and Zhou Enlai 周恩来 attend; Chen Yi 陈毅, Luo Ruiqing 罗瑞卿, Lin Feng 林枫 and Burhan 包尔汉 are among the others. Abboud comes into the hall at 3:20 p.m., with Liu and Peng.{2}'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 334; [[w.chen-yi-nianpu]], 1030 (May 18, 1964, afternoon; Chen Yi at the capital''s rally welcoming Abboud); [[w.renmin-ribao]], [May 19, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/19/1/). The order: after [[cal.1964-05-18.china-leadership]], the parts of the day on the page, noon and then the afternoon ([[w.chen-yi-nianpu]], 1030). See [[cal.1964-05-16.china-leadership]]. The words: 今天下午; 下午三时二十分 (May 19, 1964, 1). Names: Peng Zhen, Abboud, Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Chen Yi, Luo Ruiqing, Lin Feng.'
     src:
-      c: 6e6fc8c4
+      c: 781be549
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 334: all'
+        - 'w.peng-zhen-nianpu-1902 IV, 334: 1'
         - 'w.chen-yi-nianpu 1030: ?'
-    tags: [polity:prc, name:peng-zhen, name:abboud-ibrahim, polity:sd]
-    time_range:
-      - 1964-05-18T04:00Z
-      - 1964-05-18T10:00Z
-    time_band: afternoon
+        - 'w.renmin-ribao [May 19, 1964, 1]: 2'
+    tags: [polity:prc, name:peng-zhen, name:abboud-ibrahim, polity:sd, name:liu-shaoqi, name:dong-biwu, name:zhu-de, name:zhou-enlai, name:chen-yi, name:luo-ruiqing, name:lin-feng]
     time_zone: Asia/Shanghai
   - id: cal.1964-05-18.china-leadership-10
     when: May 18
@@ -7038,10 +7335,10 @@ entries:
     place: peking
     thread: china-third-front
     also: [china-mao, china-bomb, china-industry-steel]
-    c: 'Mao presides over the Politburo Standing Committee, the Juxiang Shuwu: two things not enough attended to, the third front and basic industry.{1} First line the coast, second line the Baotou to Lanzhou belt, third the southwest;{2} resolved to build the Panzhihua iron mine, even with the leaders'' salaries. In the atomic age no rear is no safety; Beijing flooded, Panzhihua remains. Luo Ruiqing raises the General Staff''s worry that the Miyun and Guanting reservoirs'' spillways are too small.{3}'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, May 27, 1964; [[w.lengxi-shinian-lunzhan-1956-1966]], 777–778 (the Standing Committee at Mao''s residence: the Third Plan to rest on the third-line defense base, the first line the coast and border, the second the Peking–Guangzhou railway belt, the third Yunnan, Guizhou, Sichuan, Shaanxi, Gansu, Ningxia, Qinghai; to improve conventional arms and press nuclear weapons and missiles; Wu gives the day, May 27); [[w.macfarquhar-origins-of-the-cultural]], III, 369 (Mao proposes the three fronts, the coastal provinces the first, the inland the second, the deep interior the third); [[w.deng-xiaoping-nianpu-1904]], III, 1813 (May 27, 1964; Deng at the Politburo Standing Committee meeting Mao presides over, on building the third line); [[w.mao-zedong-zhuan]], VI, ch. 73 (May 27 Mao holds an enlarged Standing Committee on the Third Front: two things not enough attended to, the Third Front and basic industry (n.28)). [[w.jian-zhou-enlai]], 489 (May 27, Mao: a strategic rear in the nuclear age; the industrial layout in a first, second and third front); [[w.dikotter-cultural-revolution]], 218 n.34 (the Third Front, the main economic policy of the Cultural Revolution: about 1,800 factories in the hinterland); [[w.zhu-de-nianpu-xinbian]], III, 1909 (May 27, 1964, afternoon; Zhu De 朱德 at the meeting at Mao Zedong''s 毛泽东). Made public: abroad, [[w.macfarquhar-origins-of-the-cultural]], III, 369 (1997), Mao''s three fronts; in China, [[w.lengxi-shinian-lunzhan-1956-1966]], 777–778 (1999; copyright page seen: no 内部 mark), the meeting. To check: Liu Shaoqi''s account of Mao''s talk of May 27, in the meeting of May 28 (named by [[w.zedong-mao-zedong-nianpu]], V, May 27, 1964, note); [[w.jiaoyanshi-zhongguo-gongchan-dang-qishi]], 514 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 369 n.132a); [[w.fangming-san-xian-jianshe-shuping]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 369 n.134a); [[w.naughton-industrial-policy-during-the]], 153–81 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 369 n.134b); Meeting of the bureaus'' heads on planning problems 各中央局负责人谈计划问题的会议, record 记录, May 28, 1964 (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.28a); Mao Zedong 毛泽东, interjections on hearing Yu Qiuli 余秋里 on the long-term plan at the enlarged Politburo Standing Committee 中共中央政治局常委扩大会议 (record 插话记录), Jan. 23, 1965 (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.28c); [[w.naughton-third-front]], 378–382 (cited by [[w.dikotter-cultural-revolution]], 218 n.34a); [[w.white-policies-of-chaos]], 184 (cited by [[w.dikotter-cultural-revolution]], 218 n.34b). Names: Mao Zedong, Luo Ruiqing. Check: whether [[w.jiaoyanshi-zhongguo-gongchan-dang-qishi]], 514 (1991; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 369 n.132a for Mao''s proposal at the conference) names this meeting; if so, Made public: in China, [[w.jiaoyanshi-zhongguo-gongchan-dang-qishi]], 514 (1991; marking not seen).'
+    c: 'Mao presides over the Politburo Standing Committee, the Juxiang Shuwu: two things not enough attended to, the third front and basic industry.{1} First line the coast, second line the Baotou to Lanzhou belt, third the southwest;{2} resolved to build the Panzhihua iron mine, even with the leaders'' salaries. In the atomic age no rear is no safety; Beijing flooded, Panzhihua remains. Luo Ruiqing raises the General Staff''s worry that the Miyun and Guanting reservoirs'' spillways are too small.{3} Mao, on the third line in Sichuan: prepare now and start now, for delay will tell later; in the Third Plan and several plans after, war rests on conventional arms, but there must be the most advanced things too, to make the imperialists think before they start a war.{4}'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, May 27, 1964; [[w.lengxi-shinian-lunzhan-1956-1966]], 777–778 (the Standing Committee at Mao''s residence: the Third Plan to rest on the third-line defense base, the first line the coast and border, the second the Peking–Guangzhou railway belt, the third Yunnan, Guizhou, Sichuan, Shaanxi, Gansu, Ningxia, Qinghai; to improve conventional arms and press nuclear weapons and missiles; Wu gives the day, May 27); [[w.macfarquhar-origins-of-the-cultural]], III, 369 (Mao proposes the three fronts, the coastal provinces the first, the inland the second, the deep interior the third); [[w.deng-xiaoping-nianpu-1904]], III, 1813 (May 27, 1964; Deng at the Politburo Standing Committee meeting Mao presides over, on building the third line); [[w.mao-zedong-zhuan]], VI, ch. 73 (May 27 Mao holds an enlarged Standing Committee on the Third Front: two things not enough attended to, the Third Front and basic industry (n.28)). [[w.jian-zhou-enlai]], 489 (May 27, Mao: a strategic rear in the nuclear age; the industrial layout in a first, second and third front); [[w.dikotter-cultural-revolution]], 218 n.34 (the Third Front, the main economic policy of the Cultural Revolution: about 1,800 factories in the hinterland); [[w.zhu-de-nianpu-xinbian]], III, 1909 (May 27, 1964, afternoon; Zhu De 朱德 at the meeting at Mao Zedong''s 毛泽东); [[w.qian-xiangli-lishi-de-bianju]], 464 and n.57; [[w.qian-xiangli-lishi-de-bianju]], 466. Made public: abroad, [[w.macfarquhar-origins-of-the-cultural]], III, 369 (1997), Mao''s three fronts; in China, [[w.lengxi-shinian-lunzhan-1956-1966]], 777–778 (1999; copyright page seen: no 内部 mark), the meeting. To check: Liu Shaoqi''s account of Mao''s talk of May 27, in the meeting of May 28 (named by [[w.zedong-mao-zedong-nianpu]], V, May 27, 1964, note); [[w.jiaoyanshi-zhongguo-gongchan-dang-qishi]], 514 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 369 n.132a); [[w.fangming-san-xian-jianshe-shuping]] (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 369 n.134a); [[w.naughton-industrial-policy-during-the]], 153–81 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 369 n.134b); Meeting of the bureaus'' heads on planning problems 各中央局负责人谈计划问题的会议, record 记录, May 28, 1964 (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.28a); Mao Zedong 毛泽东, interjections on hearing Yu Qiuli 余秋里 on the long-term plan at the enlarged Politburo Standing Committee 中共中央政治局常委扩大会议 (record 插话记录), Jan. 23, 1965 (cited by [[w.mao-zedong-zhuan]], VI, ch. 73 n.28c); [[w.naughton-third-front]], 378–382 (cited by [[w.dikotter-cultural-revolution]], 218 n.34a); [[w.white-policies-of-chaos]], 184 (cited by [[w.dikotter-cultural-revolution]], 218 n.34b). Names: Mao Zedong, Luo Ruiqing. Check: whether [[w.jiaoyanshi-zhongguo-gongchan-dang-qishi]], 514 (1991; marking not seen; cited by [[w.macfarquhar-origins-of-the-cultural]], III, 369 n.132a for Mao''s proposal at the conference) names this meeting; if so, Made public: in China, [[w.jiaoyanshi-zhongguo-gongchan-dang-qishi]], 514 (1991; marking not seen).'
     src:
-      c: e9c7ab5b
+      c: 3f092534
       rows:
         - 'w.zedong-mao-zedong-nianpu V, May 27, 1964: 1, 2, 3'
         - 'w.lengxi-shinian-lunzhan-1956-1966 777–778: 1'
@@ -7056,10 +7353,14 @@ entries:
         - 'w.jian-zhou-enlai 489: ?'
         - 'w.dikotter-cultural-revolution 218 n.34: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1909: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 464 and n.57: 4'
+        - 'w.qian-xiangli-lishi-de-bianju 466: date'
     gloss:
-      title: Estimates
+      title: Commentary
       text:
-        - 'Dikötter, after Naughton and White: about 1,800 factories set up in the hinterland for the Third Front, which took about two-thirds of the state''s industrial investment from 1964 to 1971; the first steel at Panzhihua in July 1970, three other mills still building in the 1980s, the Jiuquan mill producing steel only after twenty-seven years and over a billion yuan; hundreds of billions in output forgone ([[w.dikotter-cultural-revolution]], 218).'
+        - 'Qian Xiangli (2008): the Vietnam war was not the chief cause of the turn to war preparation and the Third Front in 1964; Mao raised it more than two months before the Tonkin incident, and the Center did not then feel it was in a war state, so the shift rested largely on an uncertain sense of danger and on the class struggle at home ([[w.qian-xiangli-lishi-de-bianju]], 462, 466, 471–472, 476).'
+        - 'Qian (2008): Mao joined war preparation to the fear that revisionism would seize the leadership, as in his words to the 1964 Central Work Conference ([[w.qian-xiangli-lishi-de-bianju]], 471, 475).'
+        - 'Estimates. Dikötter, after Naughton and White: about 1,800 factories set up in the hinterland for the Third Front, which took about two-thirds of the state''s industrial investment from 1964 to 1971; the first steel at Panzhihua in July 1970, three other mills still building in the 1980s, the Jiuquan mill producing steel only after twenty-seven years and over a billion yuan; hundreds of billions in output forgone ([[w.dikotter-cultural-revolution]], 218).'
     tags: [name:mao-zedong, name:luo-ruiqing, polity:prc, vis:only:prc]
     variants:
       - unit: '2'
@@ -7346,8 +7647,16 @@ entries:
     date: '1964-05-28'
     thread: china-third-front
     also: [china-zhou]
-    c: 'Zhou attends the Secretariat meeting, which further discusses the guiding principle of the Third Five-Year Plan. Speaks: China''s economic growth is uneven and will grow more so without attention to location; this year''s capital construction is to be re-ranked; plan methods should draw on experience, not the Soviet way.'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 645 (May 28, 1964); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 592 (May 28, 1964; Liu presides at the meeting, which this book gives as of the Politburo Standing Committee, the Secretariat and the regional bureaus'' first secretaries, on the guideline of the Third Five-Year Plan; he warns that the wish of every department to do more will lengthen the capital-construction line again, and asks the industrial departments to hold capital construction in check); [[w.deng-xiaoping-nianpu-1904]], III, 1813–1814 (May 28, 1964; Deng at the meeting Liu Shaoqi presides over of the Politburo Standing Committee, the Secretariat and the regional bureaus'' first secretaries, on the guideline for the Third Five-Year Plan; Deng says that construction needs a long-range plan as well as a five-year one, however rough; that the State Planning Commission has put forward the order agriculture, light industry, heavy industry, food, clothing and goods, and the two ''fists'', basic industry to be balanced by them; that Mao later added the ''backside''; ''two fists and a backside'' is the whole line of construction; planning must weigh the first, second and third lines, the investment of agriculture, defense and culture and education must be cut a little to raise that for basic industry and the third line; Panzhihua is to be built by a ''war of annihilation'', the railway first, an oxygen steelmaking set bought; patents are worth buying but not enough, as with vinylon; equipment must be bought too, up to 60 or 70 percent of a set, the rest made at home); [[w.jian-zhou-enlai]], 489 (Zhou, the next day: the third front central in the five years, but the first and second fronts not to be ignored). Made public: 1996. Check: Liu''s chronology (II, 592) gives the meeting as one of the Politburo Standing Committee, the Secretariat and the regional bureaus'' first secretaries, Liu presiding. Check: whether the meeting Liu Shaoqi presides over in the nianpu ([[w.deng-xiaoping-nianpu-1904]], III, 1813) is the Secretariat''s session of Zhou Enlai''s chronology. To check: [[w.zhou-enlai-zhuan-1949]], II, 812–813 (cited by [[w.jian-zhou-enlai]], 489 n.116a); [[w.zedong-mao-zedong-nianpu]], V, 355 (cited by [[w.jian-zhou-enlai]], 489 n.116b). Names: Zhou Enlai.'
+    c: 'Zhou attends the Secretariat meeting, which further discusses the guiding principle of the Third Five-Year Plan. Speaks: China''s economic growth is uneven and will grow more so without attention to location; this year''s capital construction is to be re-ranked; plan methods should draw on experience, not the Soviet way.{1} Zhou: much follows from the Chairman''s strategic idea; China was semi-feudal and semi-colonial; its population is uneven and its economy more so; to move step by step toward balance is a great economic struggle.{2}'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 645 (May 28, 1964); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 592 (May 28, 1964; Liu presides at the meeting, which this book gives as of the Politburo Standing Committee, the Secretariat and the regional bureaus'' first secretaries, on the guideline of the Third Five-Year Plan; he warns that the wish of every department to do more will lengthen the capital-construction line again, and asks the industrial departments to hold capital construction in check); [[w.deng-xiaoping-nianpu-1904]], III, 1813–1814 (May 28, 1964; Deng at the meeting Liu Shaoqi presides over of the Politburo Standing Committee, the Secretariat and the regional bureaus'' first secretaries, on the guideline for the Third Five-Year Plan; Deng says that construction needs a long-range plan as well as a five-year one, however rough; that the State Planning Commission has put forward the order agriculture, light industry, heavy industry, food, clothing and goods, and the two ''fists'', basic industry to be balanced by them; that Mao later added the ''backside''; ''two fists and a backside'' is the whole line of construction; planning must weigh the first, second and third lines, the investment of agriculture, defense and culture and education must be cut a little to raise that for basic industry and the third line; Panzhihua is to be built by a ''war of annihilation'', the railway first, an oxygen steelmaking set bought; patents are worth buying but not enough, as with vinylon; equipment must be bought too, up to 60 or 70 percent of a set, the rest made at home); [[w.jian-zhou-enlai]], 489 (Zhou, the next day: the third front central in the five years, but the first and second fronts not to be ignored); [[w.qian-xiangli-lishi-de-bianju]], 477 (the book calls the meeting an enlarged Standing Committee). Made public: 1996. Check: Liu''s chronology (II, 592) gives the meeting as one of the Politburo Standing Committee, the Secretariat and the regional bureaus'' first secretaries, Liu presiding. Check: whether the meeting Liu Shaoqi presides over in the nianpu ([[w.deng-xiaoping-nianpu-1904]], III, 1813) is the Secretariat''s session of Zhou Enlai''s chronology. To check: [[w.zhou-enlai-zhuan-1949]], II, 812–813 (cited by [[w.jian-zhou-enlai]], 489 n.116a); [[w.zedong-mao-zedong-nianpu]], V, 355 (cited by [[w.jian-zhou-enlai]], 489 n.116b). Names: Zhou Enlai.'
+    src:
+      c: 548a87c0
+      rows:
+        - 'w.zhou-enlai-nianpu-1949 II, 645: ?'
+        - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 592: ?'
+        - 'w.deng-xiaoping-nianpu-1904 III, 1813–1814: ?'
+        - 'w.jian-zhou-enlai 489: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 477: 2'
     tags: [name:zhou-enlai, polity:prc, vis:only:prc]
   - id: cal.1964-05-28.china-leadership-3
     when: May 28
@@ -7416,14 +7725,15 @@ entries:
     place: peking
     thread: china-third-front
     also: [china-liu]
-    c: 'Peking 北京, the Hebei Room 河北厅, 3:30 to 7 p.m. The group leaders of the Central Work Conference, Liu Shaoqi 刘少奇 presiding: Li Fuchun 李富春 on the plan; Liu, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Zhu De 朱德 and Peng Zhen 彭真 speak, relaying Mao''s 毛泽东 directive on building the third front 第三线; Yang Shangkun 杨尚昆 there.'
-    n: '[[w.yang-shangkun-riji]], II, 379–380 (May 28, 1964); [[w.peng-zhen-nianpu-1902]], IV, 334 (May 28, 1964; Peng Zhen at the meeting Liu Shaoqi chairs of the Standing Committee, the Secretariat and the regional bureaus'' first secretaries, on the line of the Third Five-Year Plan); [[w.zhu-de-nianpu-xinbian]], III, 1909 (May 28, 1964; Zhu De 朱德 at the meeting of the Politburo Standing Committee, the Secretariat and the first secretaries of the regional bureaus 中共中央政治局常委、书记处书记和各中央局第一书记会议 on the Third Five-Year Plan 第三个五年计划). The words: 下午3时半到7时，在河北厅开小组长会议，由少奇同志主持 (II, 379). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Liu Shaoqi, Li Fuchun, Zhou Enlai, Deng Xiaoping, Zhu De, Peng Zhen, Mao Zedong, Yang Shangkun. Check: whether the Secretariat meeting of [[cal.1964-05-28.china-leadership-2]].'
+    c: 'Peking 北京, the Hebei Room 河北厅, 3:30 to 7 p.m. The group leaders of the Central Work Conference, Liu Shaoqi 刘少奇 presiding: Li Fuchun 李富春 on the plan; Liu, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Zhu De 朱德 and Peng Zhen 彭真 speak, relaying Mao''s 毛泽东 directive on building the third front 第三线; Yang Shangkun 杨尚昆 there.{1} Li Fuchun''s "Some opinions on the plan''s arrangements" of May 28: the largest new project of the Third Five-Year Plan the Jingtieshan iron and steel works at Jiuquan 酒泉镜铁山钢铁厂, its first stage of 1 to 1.5 million tons by 1972–73, 1.1 to 1.2 billion yuan to be invested, over 200 million spent.{2}'
+    n: '[[w.yang-shangkun-riji]], II, 379–380 (May 28, 1964); [[w.peng-zhen-nianpu-1902]], IV, 334 (May 28, 1964; Peng Zhen at the meeting Liu Shaoqi chairs of the Standing Committee, the Secretariat and the regional bureaus'' first secretaries, on the line of the Third Five-Year Plan); [[w.zhu-de-nianpu-xinbian]], III, 1909 (May 28, 1964; Zhu De 朱德 at the meeting of the Politburo Standing Committee, the Secretariat and the first secretaries of the regional bureaus 中共中央政治局常委、书记处书记和各中央局第一书记会议 on the Third Five-Year Plan 第三个五年计划); [[w.qian-xiangli-lishi-de-bianju]], 466. The words: 下午3时半到7时，在河北厅开小组长会议，由少奇同志主持 (II, 379). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Check: whether Li Fuchun''s opinions of May 28 (Qian, 466) were given at this meeting. To check: [[w.lengxi-shinian-lunzhan-1956-1966]], I, 21 (cited by [[w.qian-xiangli-lishi-de-bianju]], 466 n.64). Names: Liu Shaoqi, Li Fuchun, Zhou Enlai, Deng Xiaoping, Zhu De, Peng Zhen, Mao Zedong, Yang Shangkun. Check: whether the Secretariat meeting of [[cal.1964-05-28.china-leadership-2]].'
     src:
-      c: fadc36dd
+      c: 1c3fde57
       rows:
-        - 'w.yang-shangkun-riji II, 379–380: all'
+        - 'w.yang-shangkun-riji II, 379–380: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 334: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1909: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 466: 2'
     tags: [polity:prc, name:liu-shaoqi, name:li-fuchun, name:zhou-enlai, name:deng-xiaoping, name:zhu-de, name:peng-zhen, name:mao-zedong, vis:only:prc, name:yang-shangkun]
     time_zone: Asia/Shanghai
   - id: cal.1964-05-28.china-leadership-8
@@ -7710,7 +8020,7 @@ entries:
     date: '1964-05-29'
     thread: china-opera
     c: '*Guangming ribao* prints Ai Hengwu and Lin Qingshan''s article "''One divides into two'' and ''Two combine into one''," setting out Yang Xianzhen''s ideas.'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 395; [[w.yang-jisheng-tiandi-fanfu]], I, 98 (two teachers of the school, after Yang''s ideas). To check: [[w.jin-1949-1989-niande-zhongguo]], 564–8 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 395 n.88a); [[w.qingshan-kang-sheng-waizhuan]], 207–11 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 395 n.88b); [[w.kan-kang-sheng-pingzhuan]], 162–70 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 395 n.88c). See [[cal.1964-04-03.china-leadership-3]]. Names: Yang Xianzhen.'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 395; [[w.yang-jisheng-tiandi-fanfu]], I, 98 (two teachers of the school, after Yang''s ideas); [[w.qian-xiangli-lishi-de-bianju]], 393. To check: [[w.jin-1949-1989-niande-zhongguo]], 564–8 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 395 n.88a); [[w.qingshan-kang-sheng-waizhuan]], 207–11 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 395 n.88b); [[w.kan-kang-sheng-pingzhuan]], 162–70 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 395 n.88c). See [[cal.1964-04-03.china-leadership-3]]. Names: Yang Xianzhen, Ai Hengwu, Lin Qingshan.'
     src:
       c: 0b71dc77
       rows:
@@ -7719,7 +8029,8 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 395 n.88b: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 395 n.88c: all'
         - 'w.yang-jisheng-tiandi-fanfu I, 98: ?'
-    tags: [polity:prc, name:yang-xianzhen]
+        - 'w.qian-xiangli-lishi-de-bianju 393: all'
+    tags: [polity:prc, name:yang-xianzhen, name:ai-hengwu, name:lin-qingshan]
   - id: cal.1964-05-29.china-leadership-5
     when: May 29
     date: '1964-05-29'
@@ -7753,6 +8064,13 @@ entries:
     c: 'Zhu De 朱德 writes an inscription for International Children''s Day 六一国际儿童节: "Love the motherland, love the people, love labor, love science, take care of public property."'
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1909. Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
+  - id: cal.1964-05-29.china-opera
+    when: By May 29
+    date: '1964-05-29'
+    thread: china-opera
+    c: 'The *Guangming ribao* 光明日報, before it prints Ai Hengwu 艾恒武 and Lin Qingshan 林青山''s article, sends the clean proofs to Kang Sheng 康生. He sees "a problem at a glance": Ai and Lin are "Yang Xianzhen 楊獻珍''s mouthpieces."'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 393. Made public: [[w.qian-xiangli-lishi-de-bianju]], 393 (2008). See [[cal.1964-05-29.china-leadership-4]]. Names: Kang Sheng, Yang Xianzhen, Ai Hengwu, Lin Qingshan. Check: the day: the book says only "before" the article appeared.'
+    tags: [polity:prc, name:kang-sheng, name:yang-xianzhen, name:ai-hengwu, name:lin-qingshan]
   - id: cal.1964-05-30.governors-nc
     when: May 30
     date: '1964-05-30'
@@ -8780,3 +9098,28 @@ entries:
     c: Nixon's mother, Hannah Nixon, accepts an invitation to a Goldwater rally in California just before the primary; Nixon has her flown to New York for a vacation with him.
     n: '[[w.novak-agony-of-the-g]], 410 n.15. Check: the day. Names: Nixon.'
     tags: [name:nixon-richard-m, ok:fields-place]
+  - id: cal.1964-05.china-third-front
+    when: May, after the 27th
+    date: 1964-05
+    at: after 1964-05-27
+    thread: china-third-front
+    c: 'After Mao''s talk of May 27, Li Fuchun 李富春: of the rear areas, the southwest and the northwest, the southwest is now the most dependable. Deng Xiaoping 邓小平, there and then: Jiuquan 酒泉, once a great rear like the southwest, now counts as second line.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 466. Made public: [[w.lengxi-shinian-lunzhan-1956-1966]] (1999; cited by [[w.qian-xiangli-lishi-de-bianju]], 466 nn.65–66). To check: [[w.lengxi-shinian-lunzhan-1956-1966]], I, 21 (cited by [[w.qian-xiangli-lishi-de-bianju]], 466 nn.65–66). See [[cal.1964-05-27.china-leadership]]. Names: Li Fuchun, Deng Xiaoping. Check: the day and the meeting; perhaps the group leaders'' meeting of May 28 ([[cal.1964-05-28.china-leadership-7]]). Check: Qian''s notes cite Wu Lengxi, I, 21; the tree''s cites of the same book for May 1964 are at 777–778.'
+    tags: [ok:fields-place, polity:prc, name:li-fuchun, name:deng-xiaoping]
+  - id: cal.1964-05.china-propaganda
+    when: May, after the 8th
+    date: 1964-05
+    at: after 1964-05-08
+    thread: china-propaganda
+    c: Jiang Qing 江青, who calls herself a "roving sentinel," asks to see the Propaganda Department's draft report on the rectification of the associations before it is final and sends the draft privately to Mao Zedong 毛泽东.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 386. Made public: [[w.qian-xiangli-lishi-de-bianju]], 386 (2008). See [[cal.1964-05-08.china-leadership-2]], [[cal.1964-06-27.china-leadership-5]]. Names: Jiang Qing, Mao Zedong. Check: the day: after May 8 and before Mao''s comment of June 27.'
+    tags: [polity:prc, name:jiang-qing, name:mao-zedong]
+  - id: cal.1964-05.china-propaganda-2
+    when: May, after the 1st
+    date: 1964-05
+    at: after 1964-05-01
+    thread: china-propaganda
+    also: [china-army]
+    c: The *Mao Zhuxi yulu* 毛主席語錄, once issued, stirs the localities, which seek copies on all sides. Mao Zedong 毛澤東 takes great interest. From then on the *Yulu* goes out over the whole country and abroad.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 430. See [[cal.1964-05.china-leadership-4]]. Names: Mao Zedong. Check: the month; Qian dates the issue to 1964 only and puts the stir, Mao''s interest and the spread after it ("after the Yulu was issued," 《語錄》下發後; "from then on," 從此); May is the issue''s month in [[cal.1964-05.china-leadership-4]].'
+    tags: [polity:prc, name:mao-zedong]

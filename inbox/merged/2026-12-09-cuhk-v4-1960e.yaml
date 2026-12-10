@@ -1,0 +1,517 @@
+patch: inbox/2026-12-09-cuhk-v4-1960e.yaml
+by: Claude (Sonnet), CUHK vol. 4, Lin Yunhui, pp. 584, 594-97, 601, 608-11, 614-18 (the pages the Opus audit of the 1960 runs left)
+ops:
+# --- p. 584
+- cite:
+    id: cal.1960-07.china-leadership-9
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 584 and 584 n.136 (Mao''s comment on the report, quoted; the note dates it July 1960 and cites the Wengao, vol. 9, 252)'
+- add:
+    entry:
+      id: cal.1960-07.china-moscow-1960
+      when: July, after the 3rd
+      date: '1960-07'
+      at: after 1960-07-03
+      thread: china-moscow-1960
+      also:
+      - defense
+      c: 'Mao Zedong 毛澤東, Zhou Enlai 周恩來 and other leaders of the Center approve Nie Rongzhen''s 聶榮臻 report of July 3.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 584 ("soon"; no note, no day). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). See [[cal.1960-07-03.china-moscow-1960]]. Names: Mao Zedong, Zhou Enlai, Nie Rongzhen. Check: the day; whether it is the same act as Zhou''s comments of July 11 ([[cal.1960-07-11.china-leadership]]).'
+      tags:
+      - name:mao-zedong
+      - name:zhou-enlai
+      - name:nie-rongzhen
+      - polity:prc
+      - vis:only:prc
+# --- pp. 594-95
+- cite:
+    id: cal.1961-01.china-leadership-27
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 594 (the directive of Jan. 1961 "On strengthening political and ideological work"; the formula of twenty-one characters)'
+- add-words:
+    id: cal.1961-01.china-leadership-27
+    after: end
+    words: 'The directive sets out Lin''s "twenty-one-character policy" 二十一字方針 for studying Mao''s works: study with problems in mind, learn and use them as living things, join study to use, study first what is urgently used, "raise the pole and see the shadow" (results at once).'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 594'
+- edit:
+    id: cal.1961-01.china-leadership-27
+    base: 42112f0c
+    kind: expand
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Lin Yunhui (2008): many Center leaders differ over Lin''s twenty-one characters, since they run against the Center''s and Mao''s own policy of studying Marxism-Leninism systematically; the open clash is with Luo Ronghuan ([[w.lin-yunhui-wutuobang-yundong]], 594).'
+- check:
+    id: cal.1961-01-20.china-leadership-15
+    text: 'Check: Lin Yunhui, 594, has Luo Ronghuan again head of the General Political Department after Lin Biao''s criticism of Oct. 1960 (of Tan Zheng, as the sentence reads), and gives no day.'
+- add:
+    entry:
+      id: cal.1961-01.china-army
+      when: Jan.–Feb.
+      date: '1961-01'
+      thread: china-army
+      also:
+      - china-propaganda
+      c: 'Luo Ronghuan 羅榮桓, on various occasions, against Lin Biao''s 林彪 "study with problems in mind": it means looking for answers in the *Selected Works* 毛選, which is not apt; study the stand, viewpoint and method. Against Lin''s "peak" 頂峰 theory: if Mao Zedong Thought is the peak of contemporary thought, is there no development? It must develop with the times. To company and grassroots cadres asking how to "see the shadow when the pole is raised" 立竿見影: study Mao''s works seriously, tie them to practice, grasp the substance; whether the shadow shows is a matter of later results, not to be considered now.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 594 (Luo''s statements of Jan. and Feb. 1961, "on different occasions"; no note). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Check: the days and places of the statements. Names: Luo Ronghuan, Lin Biao.'
+      tags:
+      - name:luo-ronghuan
+      - name:lin-biao
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1961-03.china-army
+      when: Mar.
+      date: '1961-03'
+      place: changsha
+      thread: china-army
+      also:
+      - china-propaganda
+      c: 'Luo Ronghuan 羅榮桓 inspects the Changsha First Political Cadre School 長沙第一政治幹部學校 and gives his view of how to study Mao''s works. On Lin Biao''s 林彪 call to "memorize something," the most important passages of the *Selected Works* 毛選: to treat Mao Zedong Thought dogmatically is wholly beside the point. The school is to teach students not to take interest in single phrases but to study Mao''s stand, viewpoint and method and grasp the substance; Marxism has always opposed dogma and superstition.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 594–95 (Luo at the school in March 1961; no note). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Check: the day. Names: Luo Ronghuan, Lin Biao.'
+      tags:
+      - name:luo-ronghuan
+      - name:lin-biao
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1961-03.china-army-2
+      when: Mar., late
+      date: '1961-03'
+      at: before 1961-03-21
+      thread: china-army
+      also:
+      - china-propaganda
+      c: 'Luo Ronghuan 羅榮桓 agrees that the *Jiefangjun bao* 解放軍報 print, openly, the talks he gave on his tour of the troops on how to study Mao''s works.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 595 ("the last ten days of March 1961"). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Check: the day. Names: Luo Ronghuan.'
+      tags:
+      - name:luo-ronghuan
+      - polity:prc
+      - vis:only:prc
+- cite:
+    id: cal.1961-04.china-leadership-25
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 595 (Lin''s instruction of the last ten days of April: the paper "should often select and print Chairman Mao''s relevant quotations")'
+- check:
+    id: cal.1961-04.china-leadership-25
+    text: 'Check: Lin Yunhui, 595, puts the instruction in the last ten days of April and the first column on May 1.'
+- cite:
+    id: cal.1961-04-30.china-leadership-12
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 595 (the Standing Committee meeting of Apr. 30, notified by the Military Commission''s office; Luo''s objection, Lin''s replies and exit)'
+- add-words:
+    id: cal.1961-04-30.china-leadership-12
+    after: end
+    words: 'The Military Commission''s office had notified the meeting; a paper before it carried the phrase. Luo says to Lin''s face that "study the *Selected Works* with problems in mind" is flawed and should be changed to studying the spirit and substance; Lin, feigning ignorance, asks how one should study; after a while, "If it is not good, strike it"; before Luo finishes explaining his view, Lin says "Fine, the meeting is over" and walks out.'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 595'
+- cite:
+    id: cal.1961-05-01.china-leadership-15
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 595 (the column of Chairman Mao''s quotations opens May 1, one a day)'
+- add-words:
+    id: cal.1961-05-01.china-leadership-15
+    after: end
+    words: 'The column, 毛主席語錄, is made to match each day''s pages, one quotation a day, as Lin Biao instructed; Mao''s writings and speeches are sorted by subject for it, and a man is detailed to search for each day''s quotation.'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 595'
+- add:
+    entry:
+      id: cal.1961-05.china-army
+      when: May, after the 1st
+      date: '1961-05'
+      at: after 1961-05-01
+      thread: china-army
+      also:
+      - china-propaganda
+      c: 'After a few days of the quotations column the *Jiefangjun bao* 解放軍報 has searched the *Selected Works* 毛選 from end to end and found no suitable quotation. Its head asks Luo Ronghuan 羅榮桓, head of the General Political Department. Luo: the paper is to carry out the spirit of Mao''s talk to the *Jinsui ribao* 晉綏日報 editors; as for the quotations, find a few if you can, if not, no matter; Mao''s works cannot speak to everything of the present; study the spirit and substance, not like a monk chanting sutras who breaks the wooden fish and still does not know where Buddha is.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 595 and 595 n.155 (Luo''s reply, quoted from the biography). Made public: 1991 ([[w.luo-ronghuan-zhuan]], 590–92, as Lin Yunhui cites it). To check: [[w.luo-ronghuan-zhuan]], 590–92 (cited by Lin Yunhui, 595 n.155). Check: the day. See [[cal.1961-05-01.china-leadership-15]]. Names: Luo Ronghuan.'
+      tags:
+      - name:luo-ronghuan
+      - polity:prc
+      - vis:only:prc
+# --- pp. 596-97
+- add:
+    entry:
+      id: cal.1961-05.china-army-2
+      when: May, after the 1st
+      date: '1961-05'
+      at: after 1961-05-01
+      thread: china-army
+      also:
+      - china-propaganda
+      c: 'Luo Ronghuan 羅榮桓, after answering the *Jiefangjun bao* 解放軍報, telephones Deng Xiaoping 鄧小平, the Center''s general secretary 總書記, about the quotations column, judging the matter serious.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 596 (the call; no note). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Check: the day. See [[cal.1961-05.china-army]]. Names: Luo Ronghuan, Deng Xiaoping.'
+      tags:
+      - name:luo-ronghuan
+      - name:deng-xiaoping
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1961-05.china-propaganda
+      when: May, after the 1st
+      date: '1961-05'
+      at: after 1961-05-01
+      thread: china-propaganda
+      also:
+      - china-army
+      c: 'The Secretariat 書記處 of the Center, Deng Xiaoping 鄧小平 raising Luo Ronghuan''s 羅榮桓 objection to the *Jiefangjun bao*''s 解放軍報 quotations column and to Lin Biao''s 林彪 way of studying Mao''s works: it agrees with Luo unanimously, that study is of the spirit and substance of Mao''s works.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 596 (the Secretariat''s discussion; no day given). Made public: 1983 (*Deng Xiaoping wenxuan (1975–1982)*, the first edition of the volume Lin Yunhui cites in its 1994 edition as *Deng Xiaoping wenxuan* 鄧小平文選, II, Renmin chubanshe, 36, 39, 596 nn.156–57). To check: *Deng Xiaoping wenxuan*, II (1994), 36, 39 (a work with no card yet). Check: the day; that the 1983 edition holds both passages as Lin Yunhui quotes them. See [[cal.1961-05.china-army-2]]. Names: Deng Xiaoping, Luo Ronghuan, Lin Biao.'
+      tags:
+      - name:deng-xiaoping
+      - name:luo-ronghuan
+      - name:lin-biao
+      - polity:prc
+      - vis:only:prc
+      gloss:
+        title: Commentary
+        text:
+        - 'Deng Xiaoping (talks of Sept. 27 and Oct. 4, 1975): Luo Ronghuan was first to say he disagreed with Lin Biao''s vulgarizing of Mao Zedong Thought, saying the study of Mao''s works must be of the spirit and substance; the Secretariat discussed it then and agreed with him ([[w.lin-yunhui-wutuobang-yundong]], 596 and 596 n.156, citing Deng Xiaoping''s Selected Works, II, 36).'
+        - 'Deng Xiaoping (talk of May 24, 1977): he and Luo Ronghuan had once struggled with Lin Biao, criticizing his vulgarizing of Mao Zedong Thought; Lin Yunhui takes this to mean the affair of 1961 ([[w.lin-yunhui-wutuobang-yundong]], 596 and 596 n.157, citing Deng Xiaoping''s Selected Works, II, 39).'
+- add:
+    entry:
+      id: cal.1961.china-propaganda-2
+      when: '1961'
+      date: '1961'
+      thread: china-propaganda
+      also:
+      - china-army
+      c: 'Lu Dingyi 陸定一, of the Propaganda Department, on Lin Biao''s 林彪 way of studying Mao''s works: however good Mao Zedong Thought is, it cannot be studied and used every day, as Xuanwei ham grows cloying if eaten daily; when one wins at table tennis it is called a victory of Mao Zedong Thought, and when one loses?'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 596 and 596 n.158 (the remark, "that year," with Zhou Yang''s and Xu Liqun''s; the day not given). Made public: 1998 ([[w.yi-zhou-yang]], 282–83, as Lin Yunhui cites it, from Li Zhi). To check: [[w.yi-zhou-yang]], 282–83 (cited by Lin Yunhui, 596 n.158). Check: the day. Names: Lu Dingyi, Lin Biao.'
+      tags:
+      - ok:fields-place
+      - name:lu-dingyi
+      - name:lin-biao
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1961.china-propaganda-3
+      when: '1961'
+      date: '1961'
+      thread: china-propaganda
+      also:
+      - china-army
+      c: 'Zhou Yang 周揚, of the Propaganda Department, on Lin Biao''s 林彪 way of studying Mao''s works: Mao Zedong Thought is the soul, not the body; the red thread, not red cloth.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 596 and 596 n.158 (the remark, "that year"; the day not given). Made public: 1998 ([[w.yi-zhou-yang]], 282–83, as Lin Yunhui cites it). To check: [[w.yi-zhou-yang]], 282–83 (cited by Lin Yunhui, 596 n.158). Check: the day. See [[cal.1961.china-propaganda-2]]. Names: Zhou Yang, Lin Biao.'
+      tags:
+      - name:zhou-yang
+      - name:lin-biao
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1961.china-propaganda-4
+      when: '1961'
+      date: '1961'
+      thread: china-propaganda
+      also:
+      - china-army
+      c: 'Xu Liqun 許立群, of the Propaganda Department, on Lin Biao''s 林彪 "raise the pole and see the shadow" 立竿見影: what is to be done on a cloudy day?'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 596 and 596 n.158 (the remark, "that year"; the day not given). Made public: 1998 ([[w.yi-zhou-yang]], 282–83, as Lin Yunhui cites it). To check: [[w.yi-zhou-yang]], 282–83 (cited by Lin Yunhui, 596 n.158). Check: the day. See [[cal.1961.china-propaganda-2]]. Names: Xu Liqun, Lin Biao.'
+      tags:
+      - name:xu-liqun
+      - name:lin-biao
+      - polity:prc
+      - vis:only:prc
+- cite:
+    id: cal.1961-02-23.china-leadership-9
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 596–97 (the report of Feb. 23: the cases it names and its proposals)'
+- add-words:
+    id: cal.1961-02-23.china-leadership-9
+    after: end
+    words: 'Cases it names: reports that tie an invention or discovery simply to Mao Zedong Thought; a *Tiyu bao* 體育報 piece that has the table-tennis player Zhuang Jiafu 莊家富 "read through" the strategy and tactics of the *Selected Works* to make a Chinese-style chop; a *Jiankang bao* 健康報 editorial that calls a "comprehensive quick therapy" for chronic disease an application of Mao''s theory of contradiction; the book *Xiongxin zhuangzhi* on a doctor of the Second Hospital of Lüda 旅大, Xu Zhi 徐志, whose "guerrilla" way of taking medicine against cancer follows Mao''s "stop and fight" tactics; a Guangdong book of April 1959 on Nancun, Panyu, where tearing down mud houses for fertilizer is justified by the principal and secondary contradictions. The report asks Party committees and Center departments to see that the press takes the matter seriously.'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 596–97'
+- cite:
+    id: cal.1961-03-15.china-leadership-11
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 597 and 597 n.159 (the Center''s forwarding of Mar. 15 to the county and regiment level: "the Center agrees with the views in the report")'
+- add-words:
+    id: cal.1961-03-15.china-leadership-11
+    after: end
+    words: 'Liu Shaoqi, Zhou Enlai, Deng Xiaoping and Peng Zhen had circled the report.'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 597'
+- names:
+    id: cal.1961-03-15.china-leadership-11
+    add:
+    - Liu Shaoqi
+    - Zhou Enlai
+    - Deng Xiaoping
+    - Peng Zhen
+    tags:
+    - name:liu-shaoqi
+    - name:zhou-enlai
+    - name:deng-xiaoping
+    - name:peng-zhen
+# --- p. 601
+- cite:
+    id: cal.1960-09-07.china-famine
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 601 (bulletin no. 25 of the Central Finance and Trade Department: Xinle county, Hebei, the summer grain estimated too high, too little left after purchase)'
+- cite:
+    id: cal.1960-09-07.china-leadership-8
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 601 (the grain figures of July 1–Aug. 25: 13.9 billion jin bought against 19.0 billion in 1959, 15.2 billion sold against 13.9, stocks 10 billion lower; the book gives no source for them)'
+- cite:
+    id: cal.1960-08-31.china-famine
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 601 (Xinhua''s *Neibu cankao* 內部參考 of Aug. 31 and Sept. 2 on Shandong, after the wheat harvest; no note)'
+- check:
+    id: cal.1960-08-31.china-famine
+    text: 'Check: Lin Yunhui, 601, adds that the same stealing of green crops, flight, edema and abnormal deaths occur in Henan, Shanxi, Anhui and Jiangsu, without saying whether the two reports say so.'
+- add:
+    entry:
+      id: cal.1960.china-famine-5
+      when: '1960'
+      date: '1960'
+      thread: china-famine
+      also:
+      - china-zhou
+      c: 'Zhou Enlai 周恩來 commands the grain shipping in person, and is called its commander-in-chief 糧食調度的總指揮. By his work calendar he calls the grain officials in to talk several times a week.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 601 (Zhou''s work calendar, as the book gives it; the account goes on with Chen Guodong''s recollection, 601–02 and 602 n.168). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named on 601). Check: the months; the book says "then," after the directive of Sept. 2. Names: Zhou Enlai.'
+      tags:
+      - name:zhou-enlai
+      - polity:prc
+      - vis:only:prc
+# --- pp. 608-11 (608-09: all of 1959, before the span; 610-11)
+- cite:
+    id: cal.1960-02.china-leadership-2
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 611 and 611 n.188 (the section chief''s visit in Feb. 1960, Zhang Shufan''s account; the ministry''s leaders report to Xi Zhongxun, who reports to Dong Biwu)'
+- add-words:
+    id: cal.1960-02.china-leadership-2
+    after: end
+    words: 'Lu Xianwen 路憲文 has Zhang Shufan, suspended and under denunciation since Sept. 1959, return to work that day and go with the section chief to Xi 息 and Huaibin 淮濱 counties.'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 611'
+- names:
+    id: cal.1960-02.china-leadership-2
+    add:
+    - Lu Xianwen
+    - Zhang Shufan
+    tags:
+    - name:lu-xianwen
+    - name:zhang-shufan
+- add:
+    entry:
+      id: cal.1960-02.china-famine-2
+      when: By Feb.
+      date: '1960-02'
+      place: xinyang
+      thread: china-famine
+      c: 'The counties of Xinyang 信陽 prefecture seal off the news: a standing-committee member of each county committee takes a district, armed guards hold the four gates of the county towns, main roads carry checkpoints, patrols range along the county borders, police are posted at bus stations and Party members as team leaders drive the long-distance buses, mail is inspected, and the post offices may send no letters to Peking 北京 or Zhengzhou 鄭州. Over 12,000 letters are held back in all.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 611 and 611 n.187 (the measures, as the book gives them; the count of letters from Li Rui, *Li Rui jinzuo*, 2003, 206). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]]). To check: Li Rui, *Li Rui jinzuo: shiji zhi jiao liuyan* 李銳近作——世紀之交留言 (Hong Kong: Zhonghua guoji chuban jituan, 2003), 206 (cited by Lin Yunhui, 611 n.187; a work with no card yet). Check: the days; the book gives the measures before its account of Feb. 1960 and no dates, and the count of letters may cover a longer time.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-02.china-famine-3
+      when: Feb.
+      date: '1960-02'
+      thread: china-famine
+      c: 'The Gushi county committee 固始縣委 and the Henan provincial medical team 省醫療隊 telegram the Ministry of Health 衛生部 on the disease in Gushi county, Henan 河南, and the more than 50,000 who have died.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 611 ("at the same time" as the section chief''s inspection of Feb. 1960; no note). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Check: the day. See [[cal.1960-02.china-leadership-2]].'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-02.china-famine-4
+      when: Feb.
+      date: '1960-02'
+      thread: china-famine
+      c: 'The Ministry of Health 衛生部 forwards the Gushi 固始 county committee''s and the provincial medical team''s telegram to the Central Control Commission 中央監委.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 611 (after the Interior Ministry''s report to Xi Zhongxun, who reports to Dong Biwu; no note). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Check: the day. See [[cal.1960-02.china-famine-3]].'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1961-11-05.china-famine
+      when: Nov. 5
+      date: '1961-11-05'
+      thread: china-famine
+      c: 'Hu Xiuyu 胡修玉, deputy secretary of the Party''s Xinyang county 信陽縣 supervisory committee, is rehabilitated. For two anonymous letters to the Center, of Nov. 15 and Dec. 7, 1959, on deaths from hunger in the county, both sent down to the county committee, he had been denounced in turn, labelled a Right opportunist, put on two years'' Party probation, stripped of every post in and outside the Party and sent to labor reform.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 611 n.187 (the reversal of Nov. 5, 1961, and the letters of 1959; the note cites the unpublished study report on the "Xinyang incident," 1998). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]]); the study report, 1998, unpublished. To check: "Xinyang shijian" zhuanti yanjiu baogao 《信陽事件》專題研究報告 (1998, unpublished; cited by Lin Yunhui, 611 n.187). Check: the days of the punishment, which the note does not give. Names: Hu Xiuyu.'
+      tags:
+      - ok:fields-place
+      - name:hu-xiuyu
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960.china-famine-6
+      when: '1960'
+      date: '1960'
+      place: guangshan
+      thread: china-famine
+      c: 'Guangshan 光山 county, Henan 河南. Ma Longshan 馬龍山, first secretary of the county committee, leads the struggle against the "Right deviation" of the committee secretary Zhang Fuhong 張福洪 and beats him savagely with his own hands; the crowd punches and kicks, and Zhang is beaten to death.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 610 (no note; set in the anti-Right and anti-concealment campaign of autumn 1959 to 1960). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Check: the day and the year; the book gives only the campaign, which began in autumn 1959; Ma Longshan and Zhang Fuhong have no name entry yet.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - ok:name-untagged
+- add:
+    entry:
+      id: cal.1960.china-famine-7
+      when: '1960'
+      date: '1960'
+      place: guangshan
+      thread: china-famine
+      c: 'Guangshan 光山 county, Henan 河南. Liu Wencai 劉文彩, another county committee secretary, running the "oppose concealed output" campaign in a commune, beats over forty peasants in one day for lack of grain to hand in: he kicks a weak, wasted peasant to death on the spot and three others, in better health, are beaten to death. By the book''s figure 93 percent of the commune-level cadres of the county ran or took part in the beating.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 610 (no note; the 93 percent "according to the relevant materials"). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Check: the day and the year; the book gives only the campaign; Liu Wencai has no name entry yet.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      - ok:name-untagged
+- add:
+    entry:
+      id: cal.1960-07.china-famine
+      when: By July
+      date: '1960-07'
+      place: xinyang
+      thread: china-famine
+      c: 'Xinyang 信陽 prefecture, Nov. 1959 to July 1960, in the drive for grain: 1,774 people formally arrested by the public security organs, 36 dead in prison; 10,720 held for short terms, 667 dead in the detention houses.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 610 and 610 n.185 (the figures; the note gives the Jieshan commune''s toll, not the arrests'' source). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Check: the day and the source of the figures; the book gives only the stretch.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960.china-famine-8
+      when: '1960'
+      date: '1960'
+      place: xinyang
+      thread: china-famine
+      c: 'Xinyang 信陽 prefecture. The prefectural committee orders the counties and towns to set posts, block the roads and stop the flight of the starving; village militias man the crossroads, with holding centers and prisons for those caught, who lose money and clothes and are beaten. In Huangchuan county 潢川縣 alone 67 holding centers hold 9,330 people, and 2,195 are beaten crippled or dead.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 610 and 610 n.186 (Huangchuan''s 67 centers). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Check: the day and the year; the book places it after the arrests and beatings of the campaign (from autumn 1959) and gives no date.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960.china-famine-9
+      when: '1960'
+      date: '1960'
+      place: guangshan
+      thread: china-famine
+      c: 'Guangshan county 光山縣, Henan 河南, the book''s count of the dead of the campaign. Jieshan commune 解山公社: of 658 natural villages 175 have died out entire, 26.6 percent; of 8,178 households 1,603 are extinct; of 36,110 people 13,674 are dead, 37.86 percent (12,962 starved, 591 beaten to death, 24 driven to death); of 14,517 laborers 6,717. Huzhuang brigade 胡莊大隊 of Huaidian commune 槐店公社: of 31 villages 15 are extinct; of 1,092 people 603 are dead; of 593 laborers 335.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 610 n.185 (the note''s figures; no source named). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Check: the date of the count; the book gives none, and the figures are for the campaign of 1959–60. See [[cal.1960-01-08.china-leadership-5]].'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960.china-famine-10
+      when: '1960'
+      date: '1960'
+      thread: china-famine
+      c: 'Huangchuan county 潢川縣, Henan 河南, the book''s counts of the campaign''s violence. Fudian commune 付店公社: of 15 commune cadres 11 have a death on them; of 1,316 cadres of every rank 626 have beaten people and 171 have beaten people to death; 2,358 of the people were beaten, 304 to death, 45 driven to death, and 1,098 jailed. A second commune, 油崗公社: of 879 cadres at production-team leader and above, 697 have beaten people.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 610 n.184 (the note''s figures; no source named). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Check: the date of the count; the book gives none; the second commune''s name is read from a poor line of the scan (the note''s 油崗).'
+      tags:
+      - polity:prc
+      - vis:only:prc
+# --- p. 614
+- add:
+    entry:
+      id: cal.1960-09.china-famine
+      when: Sept.–Dec.
+      date: '1960-09'
+      place: xinyang
+      thread: china-famine
+      c: 'The secretaries and heads of the sixteen counties and cities of Xinyang 信陽 prefecture are arrested. Li Rui 李銳 writes that a general execution was first prepared "to appease the people''s anger."'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 614 and 614 n.194 (Li Rui''s preface to the volume on the Xinyang incident, as the book quotes it; Li Rui, *Li Rui jinzuo*, 2003, 207). Made public: 2003, Li Rui; 2008 ([[w.lin-yunhui-wutuobang-yundong]]). To check: Li Rui, "Xinyang shijian" ji qi jiaoxun 〈「信陽事件」及其教訓——《信陽事件》序言〉 and *Li Rui jinzuo* 李銳近作, 207 (a work with no card yet; cited by Lin Yunhui, 614 n.194). Check: the days; Li Rui gives the stretch only. See [[cal.1960.china-leadership-20]].'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1961.china-famine-3
+      when: '1961'
+      date: '1961'
+      thread: china-famine
+      c: 'Xinyang 信陽 incident, the sentences: Ma Longshan 馬龍山 and Yang Shouxu 楊守績, secretary of the Gushi 固始 county committee, are condemned to death; Mao Zedong 毛澤東 changes the sentence to death with reprieve.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 614 and 614 n.194 (Li Rui''s account; Li Rui, *Li Rui jinzuo*, 2003, 207). Made public: 2003, Li Rui; 2008 ([[w.lin-yunhui-wutuobang-yundong]]). To check: Li Rui, *Li Rui jinzuo* 李銳近作, 207 (a work with no card yet). Li Rui adds that later, as deaths from hunger were found all over the country, the county leaders arrested and tried in Xinyang were cut to twelve; he gives no date. Check: the year and the days; Li Rui gives no date, and the book places it after the arrests of Sept.–Dec. 1960 and before its account of Wu Zhipu''s transfer of May 1962; Ma Longshan and Yang Shouxu have no name entry yet. Names: Mao Zedong. See [[cal.1960-09.china-famine]].'
+      tags:
+      - ok:fields-place
+      - name:mao-zedong
+      - polity:prc
+      - vis:only:prc
+      - ok:name-untagged
+- add:
+    entry:
+      id: cal.1962-05.china-organization
+      when: May
+      date: '1962-05'
+      thread: china-organization
+      also:
+      - china-famine
+      c: 'Wu Zhipu 吳芝圃, first secretary of the Henan 河南 committee, after several self-criticisms is transferred out of Henan and made second secretary of the Central-South Bureau 中南局 of the Center.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 614 (the transfer; no note). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]], no source named). Check: the day. Names: Wu Zhipu.'
+      tags:
+      - name:wu-zhipu
+      - polity:prc
+      - vis:only:prc
+# --- pp. 615-18
+- add:
+    entry:
+      id: cal.1960-12.china-famine
+      when: Dec.
+      date: '1960-12'
+      thread: china-famine
+      also:
+      - china-economy
+      c: 'The State Council''s Finance and Trade Office 國務院財貿辦公室, in its outline report on grain and market questions 《關於糧食和市場問題的匯報提綱》: in 1958 and 1959 some 20 billion jin of trade grain was procured beyond what was due.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 615 (the outline, quoted; no note on the quotation). For the figures of the three years that the book sets beside it, 615 n.196 ([[w.dangdai-zhongguode-liangshi-gongzuo]], 106, 108): 1959–61 grain output averaging 307.3 billion jin, 21.2 percent below 1957; procurement 9.58 billion jin a year above 1957, 34.4 percent of output on average and 39.6 percent in 1959; the rural holding of grain per head from 589 jin in 1957 to 429 in 1960. Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]]). To check: the outline of Dec. 1960 (cited by Lin Yunhui, 615, with no note). Check: the day; the book does not say which of its sentences the outline holds beyond the one quoted. The book prints the average output as "3.073億斤", a misprint for 3,073億斤 (307.3 billion jin): the drop of 82.76 billion from 1957 and the drop of 21.2 percent both give it.'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- add:
+    entry:
+      id: cal.1960-11.china-famine-2
+      when: Nov., mid
+      date: '1960-11'
+      at: before 1960-11-11
+      place: zhangye
+      thread: china-famine
+      c: 'Mingshui 明水 farm, Gaotai 高台 county, Gansu 甘肅, the farm for rightists moved from Jiabiangou 夾邊溝: dozens die every day. The farm''s Party committee secretary, in a panic, runs to the Zhangye 張掖 prefectural committee to report and asks it for grain.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 617–18 and 618 n.198 (from Yang Xianhui, *Jiabiangou jishi*, as the book gives it; the note cites Li Yuxiao, *Nanfang renwu zhoukan*, 2004, no. 5). Made public: 2008 ([[w.lin-yunhui-wutuobang-yundong]]). To check: Yang Xianhui 楊顯惠, *Jiabiangou jishi* 夾邊溝記事 (cited by Lin Yunhui, 617; a work with no card yet); Li Yuxiao 李玉霄, "Yang Xianhui: jiekai Jiabiangou shijian zhenxiang" 〈楊顯惠：揭開夾邊溝事件真相〉, *Nanfang renwu zhoukan* 南方人物周刊, 2004, no. 5 (cited by Lin Yunhui, 618 n.198; a work with no card yet). Check: the day; the book gives "the middle ten days of Nov. 1960". See [[cal.1960-09.china-leadership-4]].'
+      tags:
+      - polity:prc
+      - vis:only:prc
+- cite:
+    id: cal.1960-09.china-leadership-4
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 617 (Sept. 1960: all but three or four hundred of the old, weak, sick and disabled moved to the Mingshui farm in Gaotai county)'
+- add-words:
+    id: cal.1960-09.china-leadership-4
+    after: end
+    words: 'All but some 300 to 400 of the old, weak, sick and disabled go to the Mingshui 明水 farm in Gaotai 高台 county, where there are no houses, no grain, no water.'
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 617'
+- check:
+    id: cal.1960-09.china-leadership-4
+    text: 'Check: Lin Yunhui, 617, gives over a thousand rightists to Mingshui and a camp opened in March 1954; Dikötter, 289, gives 2,300 prisoners of December 1957.'
+- cite:
+    id: cal.1960-12.china-leadership-2
+    item: '[[w.lin-yunhui-wutuobang-yundong]], 617–18 and 618 n.198 (the inspection group headed by Qian Ying comes to Gansu as the toll in Gansu shakes the Center)'
+- check:
+    id: cal.1960-12.china-leadership-2
+    text: 'Check: Lin Yunhui, 618, calls Qian Ying the minister of Supervision 監察部部長, not of Internal Affairs, and has her at the head of an inspection group; he writes that over a million had died of hunger in Gansu.'
+- add:
+    entry:
+      id: cal.1960.china-famine-11
+      when: '1960'
+      date: '1960'
+      thread: china-famine
+      c: 'The area struck by natural disaster in 1960, on the figures of the State Statistical Bureau''s fifty-year compilation: 65.46 million hectares, the largest since 1949, the mainland less Tibet; of it 24.98 million hectares with a harvest down by 30 percent or more.'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 618 and 618 n.200 (the figures, quoted by the book from Chen Donglin, *Dangdai Zhongguo shi yanjiu*, 2004, no. 1, who quotes the *Xin Zhongguo wushi nian tongji ziliao huibian*). Made public: 1999 ([[w.xin-zhongguo-wushi-nian]], as Chen Donglin quotes it). To check: [[w.xin-zhongguo-wushi-nian]] (cited by Lin Yunhui, 618, from Chen Donglin''s article, 618 n.200); Chen Donglin, *Dangdai Zhongguo shi yanjiu*, 2004, no. 1 (a work with no card yet). Check: the day of the compilation''s release; the figures stand for the year. See [[cal.1961.china-famine-4]].'
+      tags:
+      - polity:prc
+      - vis:only:prc
+      gloss:
+        title: Commentary
+        text:
+        - 'Jin Hui (1993): by the data of 120 hydrological stations the years 1958, 1959 and 1960 had, if not good weather, at least no large national natural disaster; by the five grades of the meteorological service, these years lie nearer zero than 1954, 1957, 1965, 1970 and 1972 ([[w.lin-yunhui-wutuobang-yundong]], 618 and 618 n.199, citing his memorandum in *Shehui*, Shanghai, 1993, nos. 4–5).'
+        - 'Chen Donglin (2004): the figures of the three years, with 1959 at 44.63 million hectares struck and 13.73 million damaged, show that serious natural disasters did occur in 1959–61 and were a direct cause of the three years of economic difficulty ([[w.lin-yunhui-wutuobang-yundong]], 618 and 618 n.200).'
+- add:
+    entry:
+      id: cal.1961.china-famine-4
+      when: '1961'
+      date: '1961'
+      thread: china-famine
+      c: 'The area struck by natural disaster in 1961, the third year running of very great disaster, on the figures of the State Statistical Bureau''s fifty-year compilation: 61.75 million hectares, second only to 1960; of it 28.83 million hectares with a harvest down by 30 percent or more, the highest before 1994, and a quarter of that with the crop wholly lost (down 80 percent or more).'
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 618 and 618 n.200 (as for 1960). Made public: 1999 ([[w.xin-zhongguo-wushi-nian]], as Chen Donglin quotes it). To check: [[w.xin-zhongguo-wushi-nian]] (cited by Lin Yunhui, 618, from Chen Donglin''s article, 618 n.200). Check: the day of the compilation''s release. See [[cal.1960.china-famine-11]].'
+      tags:
+      - polity:prc
+      - vis:only:prc

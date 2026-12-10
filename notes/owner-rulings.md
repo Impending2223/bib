@@ -330,6 +330,7 @@ Where two rulings disagree and no later one settles it, both are kept and the di
 
 - Every phonetic transliteration a line gives with its characters is quoted, the Burmese names among them ("Wu Ai Mao"), so the characters show. A Chinese person's name is plain roman before the characters ("tank commander Li Weibin 李维斌").
 - A person outside the PRC whom a Chinese source names only in characters, with no Latin form on the page, takes the quoted Pinyin reading and a Check asking for the name in Latin letters (R19a).
+- Japanese and Korean names given only in characters are no exception (the owner, Dec. 10, 2026: "I believe Japanese names given in characters in Chinese sources are spelled in pinyin unless and until we know their actual readings. That's what we do for Western names, which are much less ambiguous."). A Japanese or Korean reading goes into the line only with an authority that gives it for that person, cited: a source that names him in Latin letters, or in kana (a Japanese name) or hangul (a Korean name), a register, a reference work; a reading worked out from the characters is no authority. A reading from kana or hangul is romanized as the tree romanizes that language (the owner, Dec. 10, 2026: "But a source that gives them in hiragana or katakana would also resolve them, right?").
 - Where it applies: every line; `cjk.py`, STYLE 2a. To overrule: another mark, or the Burmese names unquoted.
 
 ## 78. R27: acts done before villagers keep "Made public" (Nov. 28, 2026; a default)
@@ -520,6 +521,8 @@ Where two rulings disagree and no later one settles it, both are kept and the di
 - The owner: "I'll adopt your recommendation."
 - A rich record takes one entry of about 100 words, the considerations and the decision kept, the color and the asides cut. It is split into entries (R17) where its acts were really separate (a call, and a comment written after it). A single sitting is not split by speaker.
 - Where it applies: R8a (the reader's brief); every reading of records.
+- Amended Dec. 10, 2026. The owner: "I believe "speeches" at meetings are sufficiently item-like to be separate items, no? We break up the NSC meetings by topic, don't we?" A sitting stays one parent entry, which says who met, where and when. Each speech or statement made at it is a subentry, `part_of` the sitting, with its own line and sources, as each item of an NSC meeting is (`notes/guide/entries.md`, subentries). "Not split by speaker" no longer holds. Entries already made the old way are split as they are next read; a pass to find them is queued.
+- A sitting with only one speech or statement reported is one entry, not a parent with one part (the owner, Dec. 10, 2026: "No, it's just one entry, not a parent with a part.").
 
 ## 115. The queue pruned: a one-off (the queue's order); `notes/minor-rulings.md`.
 
@@ -700,3 +703,23 @@ Where two rulings disagree and no later one settles it, both are kept and the di
 ## 153. The thread of the Secretariat and Politburo meetings of Apr. 2–4, 1960: a one-off; `notes/minor-rulings.md`.
 
 ## 154. Never written. A ruling for the Drive pass was proposed on Dec. 8, 2026, and the owner asked why it should be one (Dec. 9: "I'm not sure it makes sense for the Drive pass to have a ruling at all"). The pass is recorded in its own note, `notes/proposals/drive-additions.md`.
+
+## 155. The session's own suggestions go at the bottom of the queue (Dec. 9, 2026; the owner's words)
+
+- The owner: "Even the Finland reading is a bit goofy, to be honest. Can you amend your "never block on the Owner"/"take the default ruling" to ask before putting anything at the top of the queue?" and "Your default should be to put new items you suggest somewhere at the bottom of the queue unless there's some dependency/performance advantage to putting them at the top, or they take priority by some other standing rule (e.g., layout/UI/UX changes,  scripted changes, my queued requests, lightweight fixes and patches)."
+- Work the session suggests itself goes at the bottom of the queue. It goes higher only for a dependency or a speed advantage, or where a standing rule gives its kind priority: layout, UI and UX changes; scripted changes; the owner's queued requests; lightweight fixes and patches. Anything else put at the top is asked of the owner first; the rule that nothing blocks on the owner does not cover it.
+- A proposal's "what I would do" is the session's suggestion, not the owner's request, even when the proposal answers the owner's question.
+
+
+## 156. Chinese periodical citations: the item's title marked as in Taiwan and Hong Kong, the paper's name bare (Dec. 9, 2026; the owner's words; queue item 33a)
+
+- The owner: "render their titles consistently, in the form "<pinyin transliteration> <CJK> (<English translation>)"", and "Go with the Taiwan and Hong Kong standard, the periodical title component of the citations excepted."
+- An item's title: the pinyin in quotation marks, the characters in 〈〉, the English in quotation marks inside parentheses: "Wujiang zuida de xiantan datong" 〈乌江最大的险滩打通〉 ("The biggest rapids of the Wu River are cleared"), *Renmin ribao* 人民日报, Jan. 8, 1960, 1.
+- The paper's name takes no marks. A book or paper named inside a headline takes 《》; a quotation inside a headline takes 「」, and one inside that 『』 (the Taiwan and Hong Kong standard).
+- A true author comes first: the preferred transliteration, else pinyin, then the characters, then a comma. A dispatch's "Xinhua," is dropped; a pen name or institutional byline (Observer 观察家, Commentator 评论员, an editorial department) stays as the author.
+
+## 172. Adding a person to the register needs no leave (Dec. 10, 2026; the owner's words)
+
+- The owner, asked whether Carlos Mackehenie and Alberto Herrarte should be added to the people register: "Yes, add the names. You never need my permission to add names. You always have it."
+- The session, a reader, an auditor or a merger adds a person's row to `sources/people.yaml` wherever an entry names a person with no row (R20), and tags and names the entries. It does not ask first.
+- Where it applies: every person named in the calendar. A row's facts (the name's form, the polity) are checked against the source as for any other line.

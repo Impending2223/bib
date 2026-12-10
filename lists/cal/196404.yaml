@@ -414,13 +414,17 @@ entries:
     place: wuhan
     thread: china-four-cleanups
     also: [china-mao]
-    c: 'Wuchang 武昌, afternoon. Mao 毛泽东 hears Wang Renzhong 王任重, first secretary of Hubei 湖北: half the communes and brigades to finish the movement this year. Mao: too hasty? will it be a show? Begin with the enemy, or with the four clean-ups? Let the next batch begin with cadres washing and putting down their burden. Has Wang lectured the two tens? "You are not old, not ill."'
-    n: '[[w.mao-zedong-zhuan]], VI, ch. 72. Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72). To check: Mao Zedong 毛泽东, talk on hearing Wang Renzhong 王任重, Apr. 2, 1964 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.39); [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. See [[cal.1964-03-30.china-leadership-5]]. Names: Mao Zedong, Wang Renzhong.'
+    c: 'Wuchang 武昌, afternoon. Mao 毛泽东 hears Wang Renzhong 王任重, first secretary of Hubei 湖北: half the communes and brigades to finish the movement this year. Mao: too hasty? will it be a show? Begin with the enemy, or with the four clean-ups? Let the next batch begin with cadres washing and putting down their burden.{2} Has Wang lectured the two tens? "You are not old, not ill."{3} Wang: the heads of province, prefecture and county have gone down to lecture, he not yet. Mao: he is no rightist, and should lecture the two tens himself; the movement to go deep, not to be a show.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.mao-zedong-zhuan]], VI, ch. 72. [[w.qian-xiangli-lishi-de-bianju]], 305. Made public: [[w.xianzhi-mao-zedong-zhuan-1949]] (2003), by the text of the second edition ([[w.mao-zedong-zhuan]], VI, ch. 72). Check: [[w.qian-xiangli-lishi-de-bianju]], 305, has Mao come to Hankou; the entry has Wuchang. To check: Mao Zedong 毛泽东, talk on hearing Wang Renzhong 王任重, Apr. 2, 1964 (record 谈话记录) (cited by [[w.mao-zedong-zhuan]], VI, ch. 72 n.39); [[w.xianzhi-mao-zedong-zhuan-1949]], the first edition (2003), for the same passage. See [[cal.1964-03-30.china-leadership-5]]. Names: Mao Zedong, Wang Renzhong.'
     src:
-      c: ddca0361
+      c: 2e7cde4b
       rows:
-        - 'w.mao-zedong-zhuan VI, ch. 72: all'
-        - 'via w.mao-zedong-zhuan VI, ch.72 n.39: all'
+        - 'w.mao-zedong-zhuan VI, ch. 72: 2, 3'
+        - 'via w.mao-zedong-zhuan VI, ch.72 n.39: 2, 3'
+        - 'w.qian-xiangli-lishi-de-bianju 305: 3, 4'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:wang-renzhong]
     time_range:
       - 1964-04-02T04:00Z
@@ -627,6 +631,8 @@ entries:
     place: moscow
     thread: soviet-union
     also: [china-leadership]
+    follows:
+      - cal.1964-04-03.china-polemic
     c: Moscow.{1} The CPSU publishes together Suslov's report to its February plenum, some 80,000 characters in eight parts, the plenum's resolution of Feb. 15, and a *Pravda* editorial.{2} The report charges the Chinese leaders with petty-bourgeois, nationalist and neo-Trotskyist tendencies and with splitting, takes up the test-ban treaty, the Caribbean crisis, the Indian border and the Sino-Soviet trade, and asks a conference of the parties to fix "ways and means" of unity; the resolution calls for a public, decisive rebuff to the Chinese stand and says the CPSU will not leave the line of its Twentieth and Twenty-second Congresses; the editorial gives over 200 anti-Soviet articles in the *Renmin ribao* since Nov. 1963, and Feb. 12 for the letter to the parties.{3}
     n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 740, 754–764 (the three texts published at Moscow Apr. 3; the report''s eight parts in Wu''s list; the resolution of Feb. 15; the editorial); [[w.yang-shangkun-riji]], II, 365 (Apr. 3, 1964; *Pravda* prints the editorial, the February plenum''s resolution and Suslov''s report "today," Apr. 3); [[w.deng-xiaoping-nianpu-1904]], III, 1806 n.1 (Apr. 3, 1964; the editors'' note names the three documents the CPSU published that day: the February plenum''s resolution, Suslov''s report, the *Pravda* editorial); [[w.mao-zedong-zhuan]], V, ch. 71 (Apr. 3 the CPSU publishes the resolution of its February plenum and Suslov''s report, with a Pravda editorial; the plenum''s call for a resolute ideological rebuff (n.38)). [[w.chang-friends-and-enemies]], 259 (a leading Soviet official in April 1964: Peking would pit the yellow and black races "against the whites," "no different from Nazism"). To check: *Pravda*, Apr. 3, 1964 (the three texts); the three documents of the CPSU published Apr. 3, 1964 (the resolution of the February plenum; Suslov''s report to it; the *Pravda* editorial), as named in [[w.deng-xiaoping-nianpu-1904]], III, 1806 n.1; *Renmin ribao* 《人民日报》, Apr. 27, 1964 (the resolution of the CPSU Central Committee''s February plenum, in digest) (cited by [[w.mao-zedong-zhuan]], V, ch. 71 n.38); [[w.gittings-survey-of-the-sino]], 212–17; U.S., *China and U.S. Far East Policy, 1945–1966*, 137 (cited by [[w.chang-friends-and-enemies]], 259 n.14). See [[cal.1964-02-12.soviet-union]], [[cal.1964-02-10.soviet-union-leadership]]. Names: Suslov.'
     src:
@@ -645,19 +651,23 @@ entries:
     when: Apr. 3
     date: '1964-04-03'
     thread: china-opera
-    c: 'Central Party School. Yang Xianzhen lectures its Xinjiang students on the unity of opposites in practical work: one divides into two, two combine into one (*he er er yi*).'
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 394; [[w.yang-jisheng-tiandi-fanfu]], I, 98 ("two combine into one" in his lecture to the Xinjiang class). Ai Hengwu, a young lecturer present, and his colleague Lin Qingshan resolve to write an article on it (III, 394). Yang later denies Ai''s ordering of the two terms (III, 394 n.84). Made public: 1986. To check: [[w.qingshan-kang-sheng-waizhuan]], 205–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 394 n.83a); [[w.jin-1949-1989-niande-zhongguo]], 563–4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 394 n.83b); [[w.hamrin-yang-xianzhen]], 77 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 394 n.84); Yang Xianzhen, lecture notes of Apr. 3, 1964, as translated in [[w.hamrin-yang-xianzhens-philosophic-criminal]], 111 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 394 n.85); Yang Xianzhen, lecture notes of Apr. 3, 1964, as translated in [[w.hamrin-yang-xianzhens-philosophic-criminal]], 115–16 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 394 n.86).'
+    c: 'Central Party School.{2} Yang Xianzhen lectures its Xinjiang students on the unity of opposites in practical work: one divides into two, two combine into one (*he er er yi*).{3} Ai Hengwu 艾恒武 and Lin Qingshan 林青山, teachers at the school, hear it and write an article on it.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 394; [[w.yang-jisheng-tiandi-fanfu]], I, 98 ("two combine into one" in his lecture to the Xinjiang class); [[w.qian-xiangli-lishi-de-bianju]], 393 (April 1964, no day; a lecture); [[w.qian-xiangli-lishi-de-bianju]], 393. Ai Hengwu, a young lecturer present, and his colleague Lin Qingshan resolve to write an article on it (III, 394). Yang later denies Ai''s ordering of the two terms (III, 394 n.84). Made public: 1986. To check: [[w.qingshan-kang-sheng-waizhuan]], 205–6 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 394 n.83a); [[w.jin-1949-1989-niande-zhongguo]], 563–4 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 394 n.83b); [[w.hamrin-yang-xianzhen]], 77 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 394 n.84); Yang Xianzhen, lecture notes of Apr. 3, 1964, as translated in [[w.hamrin-yang-xianzhens-philosophic-criminal]], 111 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 394 n.85); Yang Xianzhen, lecture notes of Apr. 3, 1964, as translated in [[w.hamrin-yang-xianzhens-philosophic-criminal]], 115–16 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 394 n.86). Names: Ai Hengwu, Lin Qingshan.'
     src:
-      c: 3a54372b
+      c: 1b16ce50
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 394: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 394 n.83a: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 394 n.83b: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 394 n.84: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 394 n.85: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 394 n.86: all'
+        - 'w.macfarquhar-origins-of-the-cultural III, 394: 2, 3'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 394 n.83a: 2, 3'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 394 n.83b: 2, 3'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 394 n.84: 2, 3'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 394 n.85: 2, 3'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 394 n.86: 2, 3'
         - 'w.yang-jisheng-tiandi-fanfu I, 98: ?'
-    tags: [polity:prc, vis:only:prc]
+        - 'w.qian-xiangli-lishi-de-bianju 393: 3, 4'
+    tags: [polity:prc, vis:only:prc, name:ai-hengwu, name:lin-qingshan]
   - id: cal.1964-04-03.china-leadership-4
     when: Apr. 3
     date: '1964-04-03'
@@ -768,6 +778,44 @@ entries:
     c: Zhu De 朱德 reaches Zhengzhou 郑州, Henan 河南省.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1905. Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
+  - id: cal.1964-04-03.china-polemic
+    when: By Apr. 3
+    date: '1964-04-03'
+    thread: china-polemic
+    also: [soviet-union]
+    c: The CPSU Central Committee decides to publish the plenum's resolution of Feb. 14 and Suslov's report, to answer the Chinese party.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 363. Made public: [[w.qian-xiangli-lishi-de-bianju]], 363 (2008). See [[cal.1964-04-03.soviet-union]]. Check: the day: the book puts the decision in the weeks of Khrushchev''s Hungary visit, late March to early April; the calendar has the publication Apr. 3 and the resolution Feb. 15.'
+    tags: [polity:prc, polity:ussr]
+  - id: cal.1964-04-03.china-army-2
+    when: Apr. 3
+    date: '1964-04-03'
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    c: Peking 北京, evening, before the farewell banquet. He Long 贺龙 and Luo Ruiqing 罗瑞卿 meet Lon Nol 朗诺 and the other Cambodian guests, in a friendly talk.
+    n: '[[w.renmin-ribao]], [Apr. 4, 1964, 1](https://cn.govopendata.com/renminribao/1964/04/04/1/). The words: 今晚; 宴会前 (Apr. 4, 1964, 1). See [[cal.1964-03-13.china-army]]. Names: He Long, Luo Ruiqing, Lon Nol.'
+    tags: [polity:prc, polity:kh, name:he-long, name:luo-ruiqing, name:lon-nol]
+    time_range:
+      - 1964-04-03T10:00Z
+      - 1964-04-03T16:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1964-04-03.china-army
+    when: Apr. 3
+    date: '1964-04-03'
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    follows:
+      - cal.1964-04-03.china-army-2
+    c: 'Peking 北京. He Long 贺龙 and Luo Ruiqing 罗瑞卿 give a farewell banquet for the Cambodian military delegation under Lon Nol 朗诺, after its more than twenty days in China; Naradipo 纳拉迪波 and the chargé attend. Luo: American military men with South Vietnamese troops have invaded Cambodian territory and killed peaceful residents; the 650 million Chinese will always be Cambodia''s friends and are ready to give their strength. Lon Nol: Cambodia will always stand with China.'
+    n: '[[w.renmin-ribao]], [Apr. 4, 1964, 1](https://cn.govopendata.com/renminribao/1964/04/04/1/). The words: 今晚 (Apr. 4, 1964, 1). See [[cal.1964-03-13.china-army]]. Names: He Long, Luo Ruiqing, Lon Nol, Naradipo.'
+    tags: [polity:prc, polity:kh, name:he-long, name:luo-ruiqing, name:lon-nol, name:naradipo]
+    time_range:
+      - 1964-04-03T10:00Z
+      - 1964-04-03T16:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1964-04-04.goldwater
     when: Apr. 4
     date: '1964-04-04'
@@ -2112,11 +2160,12 @@ entries:
     thread: china-mao-foreign
     also: [china-foreign]
     c: 'Mao to Lin Ke 林克, his secretary: on what day does the Japanese delegation pass Wuhan 武汉 for Vietnam? He would talk with them once at Wuchang 武昌; ask.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 233 (Apr. 8, 1964; note 2: the Japanese Communist Party delegation under Hakamada Satomi). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Names: Mao Zedong, Lin Ke. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it, and in which volume.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 233 (Apr. 8, 1964; note 2: the Japanese Communist Party delegation under Hakamada Satomi); [[w.qian-xiangli-lishi-de-bianju]], 316. Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Names: Mao Zedong, Lin Ke. Check: whether the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) printed it, and in which volume.'
     src:
       c: c04c4f45
       rows:
         - 'w.jianguo-yilai-mao-zedong XVII, 233: all'
+        - 'w.qian-xiangli-lishi-de-bianju 316: all'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:lin-ke]
   - id: cal.1964-04-08.china-leadership-5
     when: Apr. 8
@@ -2814,12 +2863,13 @@ entries:
     also: [china-foreign]
     follows:
       - cal.1964-04-10.china-leadership-2
-    c: Wuchang 武昌, Hubei 湖北. Mao meets the Japanese Communist Party delegation under Hakamada Satomi 袴田里见, member of its Politburo and Secretariat, on its way to Vietnam.
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 233 (Apr. 10, 1964; note 2). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Names: Mao Zedong, Hakamada. Check: what was said, and whether the meeting was reported. Check: whether the notes of the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) give it.'
+    c: 'Wuchang 武昌, Hubei 湖北. Mao meets the Japanese Communist Party delegation under Hakamada Satomi 袴田里见, member of its Politburo and Secretariat, on its way to Vietnam.{1} Mao: the line of the Tenth Plenum; "three peaces and one reduction," the Liaison Department head''s; "three freedoms and one contract"; the United Front Work Department; every department divides in two; "a dozen or so" members and alternates of the Central Committee are revisionists.{2}'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 233 (Apr. 10, 1964; note 2); [[w.qian-xiangli-lishi-de-bianju]], 316–17. Made public: abroad, [[w.qian-xiangli-lishi-de-bianju]], 316–17 (2008); in China, [[w.jianguo-yilai-mao-zedong]] (2023, the first open printing there). Names: Mao Zedong, Hakamada. Check: what was said, and whether the meeting was reported. Check: whether the notes of the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) give it.'
     src:
-      c: d4bd1290
+      c: 1d33a079
       rows:
-        - 'w.jianguo-yilai-mao-zedong XVII, 233: all'
+        - 'w.jianguo-yilai-mao-zedong XVII, 233: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 316–17: 1, 2'
     tags: [polity:prc, name:mao-zedong, polity:jp, vis:only:prc+jp, name:hakamada-satomi]
   - id: cal.1964-04-10.china-leadership-5
     when: Apr. 10
@@ -3955,6 +4005,15 @@ entries:
     c: Peking 北京. Zhu De 朱德 receives the members of the delegation of the Central Committee of the Korean Workers' Party 朝鲜劳动党中央代表团.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1905. The order: after [[cal.1964-04-14.china-leadership-9]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1905, its order on the page). Names: Zhu De.'
     tags: [polity:prc, polity:dprk, name:zhu-de]
+  - id: cal.1964-04-14.china-bomb
+    when: Apr. 14
+    date: '1964-04-14'
+    place: washington
+    thread: china-bomb
+    also: [china-nuclear-diplomacy]
+    c: Policy Planning Council paper on action against China's nuclear plants. A Chinese nuclear capability does not justify actions of great political cost or high military risk. Direct action would put the plants out of operation for four or five years at best. A general threat of U.S. action is probably not desirable; action incidental to other strikes after Chinese aggression is better than action on the plants alone. Arms control talks are most unlikely to give a politically viable basis, and the USSR most unlikely to agree to or help with action. Covert action is politically the most feasible, with least cost as a reaction to aggression; its technical feasibility a real question. All installations may not be identified; a heavy non-nuclear air attack would be needed to put them out for good.
+    n: '[FRUS 1964–68, XXX: China, doc. 25](https://history.state.gov/historicaldocuments/frus1964-68v30/d25) (Top Secret; "An Exploration of the Possible Bases for Action against the Chinese Communist Nuclear Facilities"; the conclusions, items 1–7; FRUS leaves out 28 pages of discussion; n.1: prepared by Robert Johnson of the Policy Planning Council, sent to Bundy by Rostow on Apr. 22, copies to Rusk, McNamara, McCone and Foster). Made public: FRUS 1964–68, XXX (1998). To check: Policy Planning Council, draft statement "A Chinese Communist Nuclear Detonation and Nuclear Capability," Oct. 15, 1963 (the basic paper, cited by FRUS 1964–68, XXX, doc. 25 n.2). See [[cal.1964-02.china-bomb]]; [[cal.1963-04.china-nuclear-diplomacy]].'
+    tags: [polity:us]
   - id: cal.1964-04-15.vietnam-congress
     when: Apr. 15
     date: '1964-04-15'
@@ -4869,6 +4928,15 @@ entries:
     c: 'Suzhou 苏州. Chen Yun 陈云, by letter to Wu Zongxi 吴宗锡, on raising the new pingtan 评弹 stories: the new long pieces seldom use the Yu tune 俞调 (Yu Xiushan''s 俞秀山, lyrical, for women''s parts), which should be kept; the Chen tune 陈调 (Chen Yuqian''s 陈遇乾, for old men) is used widely and well; turning roles from Peking and Kun opera 京、昆剧 into spoken-drama roles takes time; one or two long pieces first, done well. He asks how the audiences changed with the new stories, what the old players do now, and how the collectively owned troupes divide their income.'
     n: '[[w.chen-yun-nianpu-xiuding]], III, 145. Made public: [[w.chen-yun-tongzhi-guanyu-1997]] (1997; marking not seen), where the nianpu says it is printed. To check: [[w.chen-yun-tongzhi-guanyu-1997]] (as 《关于新书的提高问题》); [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition, which may print it earlier). Names: Chen Yun. Check: whether the 1983 first edition prints it (as 《关于新书的提高问题》); if so, Made public: [[w.chen-yun-tongzhi-guanyu]] (1983; marking not seen).'
     tags: [polity:prc, name:chen-yun, vis:only:prc]
+  - id: cal.1964-04-17.china-army
+    when: Apr. 17
+    date: '1964-04-17'
+    place: peking
+    thread: china-army
+    also: [china-leadership]
+    c: Peking 北京. Air Force Lt. Gen. Zhu Huizhao 朱辉照, former head of the Civil Aviation General Administration, dies, aged 54. A funeral committee of thirty-four is named, He Long 贺龙, Li Jingquan 李井泉, Luo Ruiqing 罗瑞卿, Xu Guangda 许光达 and Liu Yalou 刘亚楼 first on its list.
+    n: '[[w.renmin-ribao]], [Apr. 19, 1964, 2](https://cn.govopendata.com/renminribao/1964/04/19/2/). The words: 十七日 (Apr. 19, 1964, 2). Names: He Long, Li Jingquan, Luo Ruiqing, Xu Guangda, Liu Yalou.'
+    tags: [polity:prc, name:he-long, name:luo-ruiqing, name:li-jingquan, name:xu-guangda, name:liu-yalou]
   - id: cal.1964-04-18.defense
     when: Apr. 18
     date: '1964-04-18'
@@ -5032,14 +5100,16 @@ entries:
     place: peking
     thread: china-afro-asian
     also: [china-zhou]
-    c: Zhou attends the Beijing rally of all circles marking the ninth anniversary of the Bandung Conference.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 635 (Apr. 18, 1964); [[w.zhou-enlai-waijiao-huodong]], 402–03 (Apr. 18, 1964; 政协礼堂, 首都各界集会纪念第一次亚非会议九周年). Names: Zhou Enlai.'
+    c: Zhou attends the Beijing rally of all circles marking the ninth anniversary of the Bandung Conference.{1} He Long 贺龙 speaks. The 22-nation preparatory meeting in Indonesia has set the second Asian-African conference for Mar. 10, 1965, in Africa; China will help prepare it. He names Liu Shaoqi's visit to five Asian states in 1963 and Zhou's to thirteen Asian and African states, and says Zhou's principles for relations with Arab and African states and for aid abroad apply the Bandung principles. He condemns the U.S. in South Vietnam, the Congo and the Indian Ocean, and the coup in Brazil. Afghanistan's ambassador Miskinyar 米斯凯尼亚 speaks for the diplomatic corps.{2}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 635 (Apr. 18, 1964); [[w.zhou-enlai-waijiao-huodong]], 402–03 (Apr. 18, 1964; 政协礼堂, 首都各界集会纪念第一次亚非会议九周年); [[w.renmin-ribao]], [Apr. 19, 1964, 3](https://cn.govopendata.com/renminribao/1964/04/19/3/) (He Long''s speech at the rally). The words: 今天 (Apr. 19, 1964, 3). [[w.renmin-ribao]], [Apr. 19, 1964, 3](https://cn.govopendata.com/renminribao/1964/04/19/3/). Names: Zhou Enlai, He Long, Liu Shaoqi.'
     src:
-      c: 713b633a
+      c: 27b41239
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 635: ?'
         - 'w.zhou-enlai-waijiao-huodong 402–03: 1'
-    tags: [name:zhou-enlai, polity:prc]
+        - 'https://cn.govopendata.com/renminribao/1964/04/19/3/: ?'
+        - 'w.renmin-ribao [Apr. 19, 1964, 3]: 2'
+    tags: [name:zhou-enlai, polity:prc, name:he-long, name:liu-shaoqi]
   - id: cal.1964-04-18.china-leadership-2
     when: Apr. 18
     date: '1964-04-18'
@@ -5394,8 +5464,8 @@ entries:
     date: '1964-04-19'
     thread: china-leadership
     c: Zhu De 朱德 talks with Chen Qihan 陈奇涵, Xiao Jinguang 萧劲光 and Liu Zhijian 刘志坚.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1906. Made public: 2016. Names: Zhu De, Liu Zhijian.'
-    tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc, name:liu-zhijian]
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1906. Made public: 2016. Names: Zhu De, Liu Zhijian, Xiao Jinguang.'
+    tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc, name:liu-zhijian, name:xiao-jinguang]
   - id: cal.1964-04-19.china-leadership-9
     when: Apr. 19
     date: '1964-04-19'
@@ -6253,6 +6323,13 @@ entries:
     c: Peking 北京. Zhu De 朱德 meets Djawoto 查禾多, Indonesia's new Ambassador.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1906. The order: after [[cal.1964-04-22.china-leadership]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1906, its order on the page). Names: Zhu De.'
     tags: [polity:prc, polity:id, name:zhu-de]
+  - id: cal.1964-04-22.china-foreign
+    when: Apr. 22
+    date: '1964-04-22'
+    thread: china-foreign
+    c: The Guangdong provincial people's committee 广东省人民委员会 and the British authorities of Hong Kong sign an agreement to build a water works from the Dongjiang 东江 to Shenzhen 深圳, to supply Hong Kong and Kowloon from Mar. 1, 1965, 68.2 million cubic metres a year.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 522 (大事记: Apr. 22). To check: the signing place and the signers.'
+    tags: [polity:prc, ok:fields-place]
   - id: cal.1964-04-23.king
     when: Apr. 23
     date: '1964-04-23'
@@ -6860,8 +6937,13 @@ entries:
     place: hangzhou
     thread: china-polemic
     also: [soviet-union, china-mao-foreign, australia-new-zealand]
-    c: 'Mao, Hangzhou, afternoon: receives and dines Hill, chairman, and Oke, a member, of the Communist Party of Australia (Marxist-Leninist); Xie Fuzhi, Jiang Hua, Huo Shilian, Lin Hujia present. Khrushchev rushed in 1960 to strike a party that did not obey; the pressure, the withdrawal of experts and the 22nd Congress all failed; revisionism peaked at the 22nd. China will publish the 9th and 10th commentaries, then answer the CPSU''s Feb. 14 resolution and Suslov''s report; then the question Hill raised, social democracy.'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Apr. 25, 1964. Made public: 2013. Names: Mao Zedong, Xie Fuzhi, E. F. Hill, Oke, Jiang Hua, Huo Shilian, Lin Hujia, Khrushchev, Suslov. Check: the Australian names (Chinese: Xi''er, Aoke).'
+    c: 'Mao, Hangzhou, afternoon: receives and dines Hill, chairman, and Oke, a member, of the Communist Party of Australia (Marxist-Leninist); Xie Fuzhi, Jiang Hua, Huo Shilian, Lin Hujia present. Khrushchev rushed in 1960 to strike a party that did not obey; the pressure, the withdrawal of experts and the 22nd Congress all failed; revisionism peaked at the 22nd. China will publish the 9th and 10th commentaries, then answer the CPSU''s Feb. 14 resolution and Suslov''s report; then the question Hill raised, social democracy.{1} Mao: two kinds of communism, two kinds of parties; "now we are commanding Khrushchev": the eighth commentary has made the CPSU publish its Feb. 14 resolution and Suslov''s report.{2}'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Apr. 25, 1964. [[w.qian-xiangli-lishi-de-bianju]], 317, 363. Made public: abroad, [[w.qian-xiangli-lishi-de-bianju]], 317, 363 (2008); in China, 2013. Names: Mao Zedong, Xie Fuzhi, E. F. Hill, Oke, Jiang Hua, Huo Shilian, Lin Hujia, Khrushchev, Suslov. Check: the Australian names (Chinese: Xi''er, Aoke).'
+    src:
+      c: 562c9107
+      rows:
+        - 'w.zedong-mao-zedong-nianpu V, Apr. 25, 1964: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 317, 363: 2'
     tags: [name:mao-zedong, name:xie-fuzhi, name:khrushchev-nikita-s, name:suslov-mikhail-a, polity:prc, vis:only:prc, name:e-f-hill, name:huo-shilian, name:jiang-hua, name:lin-hujia, name:oke]
   - id: cal.1964-04-25.china-leadership-2
     when: Apr. 25
@@ -6929,13 +7011,14 @@ entries:
     date: '1964-04-25'
     thread: china-third-front
     also: [china-army]
-    c: 'A General Staff report: the economy''s structure leaves China ill prepared for a sudden attack; the main industries in the east and the great cities on the coast, open to attack from the Pacific; communications exposed to bombing; reservoirs, short of discharge capacity, a danger if destroyed.'
-    n: '[[w.jian-zhou-enlai]], 489. Made public: 2010. To check: [[w.zhongguo-renmin-jiefangjun-junshi]], V, 396 (cited by [[w.jian-zhou-enlai]], 489 n.113).'
+    c: 'A General Staff report: the economy''s structure leaves China ill prepared for a sudden attack; the main industries in the east and the great cities on the coast, open to attack from the Pacific; communications exposed to bombing; reservoirs, short of discharge capacity, a danger if destroyed.{1} Fourteen cities of over a million hold about 60 percent of the main machine industry, 50 percent of the chemical and 52 percent of the defense industry; twenty-five more of half a million to a million (end of 1962); of the large reservoirs, fifty-two lie near main lines of communication and seventeen near fifteen important cities. The Operations Department sends it to the deputy chief of staff, Yang Chengwu 杨成武.{2}'
+    n: '[[w.jian-zhou-enlai]], 489; [[w.qian-xiangli-lishi-de-bianju]], 470 and nn.79, 81 (*Dang de wenxian*, 1995 no. 3, 34–35). Made public: 2010. To check: [[w.zhongguo-renmin-jiefangjun-junshi]], V, 396 (cited by [[w.jian-zhou-enlai]], 489 n.113). Names: Yang Chengwu.'
     src:
-      c: 87471e32
+      c: c687757e
       rows:
-        - 'w.jian-zhou-enlai 489: all'
-    tags: [polity:prc, vis:only:prc, ok:fields-place]
+        - 'w.jian-zhou-enlai 489: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 470 and nn.79, 81: 2'
+    tags: [polity:prc, vis:only:prc, ok:fields-place, name:yang-chengwu]
   - id: cal.1964-04-25.china-leadership-7
     when: Apr. 25
     date: '1964-04-25'
@@ -7253,8 +7336,16 @@ entries:
     date: '1964-04-27'
     thread: china-zhou-foreign
     also: [china-foreign]
-    c: 'Zhou writes Prince Sihanouk thanking Cambodia for its support against the Brazilian coup regime''s illegal arrest and persecution of nine Chinese; admires Cambodia''s justice and friendly concern. (The chronology''s note: nine Chinese trade staff and correspondents arrested Apr. 3, tortured and sentenced to ten years; home Apr. 21, 1965, and received by Liu Shaoqi and Zhou.)'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 638 (Apr. 27, 1964). Names: Zhou Enlai, Sihanouk, Liu Shaoqi.'
+    c: 'Zhou writes Prince Sihanouk thanking Cambodia for its support against the Brazilian coup regime''s illegal arrest and persecution of nine Chinese; admires Cambodia''s justice and friendly concern.{2} (The chronology''s note: nine Chinese trade staff and correspondents arrested Apr. 3, tortured and sentenced to ten years; home Apr. 21, 1965, and received by Liu Shaoqi and Zhou.){3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 638 (Apr. 27, 1964); [[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/) (the letter, its day and its text). Names: Zhou Enlai, Sihanouk, Liu Shaoqi.'
+    src:
+      c: a8a86ce4
+      rows:
+        - 'w.zhou-enlai-nianpu-1949 II, 638: ?'
+        - 'https://cn.govopendata.com/renminribao/1964/05/10/1/: 2'
     tags: [name:zhou-enlai, name:norodom-sihanouk, polity:prc, polity:kh, name:liu-shaoqi]
   - id: cal.1964-04-27.china-leadership-2
     when: Apr. 27
@@ -8936,15 +9027,16 @@ entries:
     thread: china-zhou
     follows:
       - cal.1964-04-30.china-leadership-5
-    c: Peking. Zhou Enlai attends the May Day reception given by the national federation of trade unions and 11 other bodies.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 30, 1964); [[w.peng-zhen-nianpu-1902]], IV, 330 (Apr. 30, 1964, evening; Peng Zhen at the reception of the All-China Federation of Trade Unions and eleven other people''s bodies for the foreign friends in Peking on May Day); [[w.chen-yi-nianpu]], 1024 (Apr. 30, 1964, evening; Chen Yi at the reception of the All-China Federation of Trade Unions and eleven other people''s bodies at the Great Hall of the People). The order: after [[cal.1964-04-30.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 404, its order on the page). Names: Zhou Enlai.'
+    c: Peking. Zhou Enlai attends the May Day reception given by the national federation of trade unions and 11 other bodies.{1} He Long 贺龙, Luo Ruiqing 罗瑞卿 and others attend.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 404 (Apr. 30, 1964); [[w.peng-zhen-nianpu-1902]], IV, 330 (Apr. 30, 1964, evening; Peng Zhen at the reception of the All-China Federation of Trade Unions and eleven other people''s bodies for the foreign friends in Peking on May Day); [[w.chen-yi-nianpu]], 1024 (Apr. 30, 1964, evening; Chen Yi at the reception of the All-China Federation of Trade Unions and eleven other people''s bodies at the Great Hall of the People); [[w.renmin-ribao]], [May 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/01/1/). The order: after [[cal.1964-04-30.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 404, its order on the page). The words: 今晚 (May 1, 1964, 1). Names: Zhou Enlai, He Long, Luo Ruiqing.'
     src:
-      c: 9de638b2
+      c: 3583af48
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 404: all'
+        - 'w.zhou-enlai-waijiao-huodong 404: 1'
         - 'w.peng-zhen-nianpu-1902 IV, 330: ?'
         - 'w.chen-yi-nianpu 1024: ?'
-    tags: [polity:prc, name:zhou-enlai]
+        - 'w.renmin-ribao [May 1, 1964, 1]: 2'
+    tags: [polity:prc, name:zhou-enlai, name:he-long, name:luo-ruiqing]
     time_range:
       - 1964-04-30T11:00Z
       - 1964-04-30T14:00Z
@@ -9173,3 +9265,19 @@ entries:
     c: 'Governor Reynolds of Wisconsin, before the primary: even 100,000 votes for Wallace would be a disaster.'
     n: '[[w.risen-bill-of-the-century]], 197. Check: the day. Names: John Reynolds, Wallace.'
     tags: [name:reynolds-john-w-jr, name:wallace-george-c]
+  - id: cal.1964-04.china-opera
+    when: Apr.
+    date: 1964-04
+    thread: china-opera
+    c: 'The rectification begins in ten bodies: the National Federation of Literary and Art Circles 全國文聯 and the Writers'', Dramatists'', Musicians'', Artists'', Film Workers'', Quyi Workers'' and Dancers'' associations, the Folk Literature and Art Research Society and the Photographic Society. All their cadres take part: some twenty-odd days of concentrated study, before the Propaganda Department''s draft report of May 8.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 386. Made public: [[w.qian-xiangli-lishi-de-bianju]], 386 (2008). See [[cal.1964-03.china-leadership-4]], [[cal.1964-05-08.china-leadership-2]]. Position: after the late-March meetings, before the Propaganda Department''s report of May 8. Check: the day it began: the book says only "after" the late-March meetings and "twenty-odd days" of study before May 8.'
+    tags: [polity:prc]
+  - id: cal.1964-04.china-polemic
+    when: Apr., early
+    date: 1964-04
+    at: before 1964-04-11
+    thread: china-polemic
+    also: [soviet-union]
+    c: 'Hungary. Khrushchev, on his visit, hits back at the Chinese leaders: the Chinese party is "Trotskyism and great-power chauvinism"; its leaders "irresponsibly gamble with the lives of tens of millions."'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 363. See [[cal.1964-04-05.soviet-union]], [[cal.1964-04-06.soviet-union]]. Names: Khrushchev. Check: the day and the place: the book puts the retort in the visit, "late March to early April"; the calendar has the visit from Apr. 3.'
+    tags: [polity:ussr, polity:prc, name:khrushchev-nikita-s]

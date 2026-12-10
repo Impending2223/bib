@@ -1,0 +1,4 @@
+# Li Zhisui, reader 2l: what is left
+
+- The held ops are in `inbox/held/2026-12-10-li-zhisui-2l-after-2k.yaml`. The merge of 2026-12-10-li-zhisui-2k had not landed when this run ended, so no op was written on an entry 2k adds or edits. After the merge: take fresh bases, move the ops into the patch, claim `cal.1966-01-01.china-mao-3` in the ledger, patch-check. They are the drive of Jan. 1, 1966, the name tag on `cal.1966-01-01.china-mao-2`, and the glosses on `cal.1965-11.china-four-cleanups` and `cal.1965-12.china-leadership-27`.
+- Merge note: `cal.1965.china-luo-ruiqing` is flagged as a possible duplicate of the year's other china-luo-ruiqing entries. It is distinct: Liu's telling Wu, not Luo's message (`cal.1965.china-leadership-14`). `./bib resolve cal.1965.china-luo-ruiqing --take keep`.

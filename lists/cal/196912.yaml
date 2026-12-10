@@ -281,7 +281,7 @@ entries:
     thread: china-zhou-foreign
     also: [china-foreign]
     c: 'Zhou Enlai sends Mao the Foreign Ministry''s three telegrams from China''s representative in Warsaw on the meeting with the American ambassador: "please read; I propose to put it aside a while and see the reactions before deciding how to answer." Mao: do so.'
-    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 331 (Dec. 12, 1969). Made public: 2020. See [[cal.1969-12-11.china-leadership]]. Names: Zhou Enlai, Mao Zedong.'
+    n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 331 (Dec. 12, 1969); [[w.zhisui-private-life-of-chairman]], 515 (Zhou passes Mao the cable from the Warsaw embassy; the month only). Made public: 2020. See [[cal.1969-12-11.china-leadership]]. Names: Zhou Enlai, Mao Zedong.'
     tags: [polity:prc, name:zhou-enlai, name:mao-zedong, vis:only:prc]
   - id: cal.1969-12-12.china-leadership-2
     when: Dec. 12
@@ -649,12 +649,12 @@ entries:
     at: before 1969-12-01
     thread: china-leadership
     c: Deng Xiaoping's 邓小平 youngest daughter Deng Rong 邓榕, sent down in Fu county, Shaanxi, visits at Nanchang. From her he learns some of the state of the villages.
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1951 (Dec. 1969). The words: 12月上旬 (III, 1951). Made public: 2009 (the nianpu). Names: Deng Xiaoping.'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1951 (Dec. 1969). The words: 12月上旬 (III, 1951). Made public: 2009 (the nianpu). Names: Deng Xiaoping, Deng Rong.'
     src:
       c: 6a1b0ed0
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1951: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:deng-rong]
   - id: cal.1969-12.vietnam-hanoi-2
     when: Dec., winter
     date: 1969-12
@@ -794,3 +794,33 @@ entries:
     c: 'A head of the Hunan provincial committee 湖南省委, learning of Ye Jianying''s 叶剑英 doings at Yueyang 岳阳, rebukes the leaders of the Yueyang military subdistrict 岳阳军分区: Ye "entertained too well," "too many activities arranged."'
     n: '[[w.liu-jixian-ye-jianying-nianpu]], II, 987. Made public: 2007. See [[cal.1969-12-17.china-leadership-2]]. Names: Ye Jianying.'
     tags: [polity:prc, name:ye-jianying, vis:only:prc, ok:fields-place]
+  - id: cal.1969-12.china-mao
+    when: Dec., after the 12th
+    date: 1969-12
+    at: after 1969-12-12
+    thread: china-mao
+    c: 'Mao shows Li Zhisui the cable from the embassy in Warsaw, passed on by Zhou Enlai: eleven years of talking without saying anything; now they can start over and talk seriously; Nixon must be sincere. Li takes the moment to ask to renew his subscriptions to American medical journals, banned in the Cultural Revolution.{2} He feels cut off from medical science as Mao grows older.{4} Mao: the United States does everything to get information about China; why shut our eyes? Write a report listing the journals you want. By Li Zhisui''s account.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.zhisui-private-life-of-chairman]], 515; [[w.zhisui-mao-zedong-siren-yisheng]], 496 (one occasion). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui, Zhou Enlai, Nixon. Check: the day; Li has it after the Warsaw cable of December.'
+    src:
+      c: 7a6de3b1
+      rows:
+        - 'w.zhisui-mao-zedong-siren-yisheng 496: ?'
+        - 'w.zhisui-private-life-of-chairman 515: 2, 4, 3'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui, name:zhou-enlai, name:nixon-richard-m, ok:fields-place]
+  - id: cal.1969-12.china-mao-2
+    when: Dec., after the 12th
+    date: 1969-12
+    at: after 1969-12-12
+    thread: china-mao
+    follows:
+      - cal.1969-12.china-mao
+    c: 'Mao sends Li Zhisui''s request for journals to Zhou Enlai and Kang Sheng: he wants them to think carefully about relations with foreign countries, the United States above all. By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 515–16; [[w.zhisui-mao-zedong-siren-yisheng]], 496 (Mao passes Li''s report to Zhou Enlai and Kang Sheng, 毛將我寫的報告批交周恩來和康生). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Zhou Enlai, Kang Sheng, Li Zhisui. Check: the day.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): Li says the rapprochement was "quietly unfolding", Mao "beginning to negotiate" with his archenemy from afar ([[w.zhisui-private-life-of-chairman]], 516). In the Chinese edition Li has Mao carrying out his strategy of friendship with the far, the chief enemy, the United States, and attack on the near, the Soviet "big brother", 遠交（頭號敵人美國）近攻（蘇聯老大哥）([[w.zhisui-mao-zedong-siren-yisheng]], 496).'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:zhou-enlai, name:kang-sheng, name:li-zhisui]

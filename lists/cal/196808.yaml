@@ -1626,14 +1626,24 @@ entries:
     place: peking
     thread: china-class-ranks
     also: [china-mao-cr, china-propaganda]
-    c: Mao 毛泽东, two years to the day after his poster "Bombard the Headquarters," sends a basket of mangoes, a gift of Pakistan's foreign minister on an official visit, to the workers of the Mao Zedong Thought propaganda team at Tsinghua University 清华大学.
-    n: '[[w.dikotter-cultural-revolution]], 178–179 n.39. To check: Nien Cheng, *Life and Death in Shanghai* (2008), 206 (cited by [[w.dikotter-cultural-revolution]], 179 n.39). Names: Mao Zedong.'
+    c: 'Mao 毛泽东, two years to the day after his poster "Bombard the Headquarters," sends a basket of mangoes, a gift of Pakistan''s foreign minister on an official visit, to the workers of the Mao Zedong Thought propaganda team at Tsinghua University 清华大学.{1} The minister: Mian Arshad Hussain, by Li Zhisui''s account.{2}'
+    n: '[[w.dikotter-cultural-revolution]], 178–179 n.39; [[w.zhisui-private-life-of-chairman]], 502. Check: Li Zhisui (503) has Mao give the mangoes to Wang Dongxing, who sends one each to a number of Peking factories, the Beijing Textile Factory among them; Tsinghua is not named. To check: Nien Cheng, *Life and Death in Shanghai* (2008), 206 (cited by [[w.dikotter-cultural-revolution]], 179 n.39). Names: Mao Zedong.'
     src:
-      c: 4368747b
+      c: dad10a8f
       rows:
-        - 'w.dikotter-cultural-revolution 178–179: all'
-        - 'via w.dikotter-cultural-revolution 179 n.39: all'
+        - 'w.dikotter-cultural-revolution 178–179: 1'
+        - 'via w.dikotter-cultural-revolution 179 n.39: 1'
+        - 'w.zhisui-private-life-of-chairman 502: 1, 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): Li reads the mango as a signal; he says Mao''s faith in the young was "misplaced" ([[w.zhisui-private-life-of-chairman]], 502).'
     tags: [polity:prc, name:mao-zedong]
+    variants:
+      - unit: '1'
+        witness: w.zhisui-private-life-of-chairman
+        reads: Mao gives the mangoes to Wang Dongxing, who sends one each to a number of leading Peking factories, the Beijing Textile Factory among them; Tsinghua not named
+        at: '503'
   - id: cal.1968-08-06.governors-ks
     when: Aug. 6
     date: '1968-08-06'
@@ -8032,8 +8042,8 @@ entries:
     thread: china-organization
     also: [china-political-legal]
     c: 'The Center''s Organization Department 中共中央组织部 reports to Kang Sheng 康生 on the political standing of the members of the Third NPC Standing Committee 第三届全国人大常委会: of its 115 members ten, among them Zhu De 朱德, Zhang Yunyi 张云逸, Wang Weizhou 王维舟, Hu Qiaomu 胡乔木, Ye Jianying 叶剑英, Xu Xiangqian 徐向前 and Xiao Jinguang 萧劲光, have "grave errors, not yet characterized."'
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1965–1966. Made public: 2016. Names: Kang Sheng, Zhu De, Ye Jianying, Xu Xiangqian, Zhang Yunyi, Hu Qiaomu.'
-    tags: [polity:prc, ok:fields-place, name:kang-sheng, name:zhu-de, name:ye-jianying, name:xu-xiangqian, vis:only:prc, name:hu-qiaomu, name:zhang-yunyi]
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1965–1966. Made public: 2016. Names: Kang Sheng, Zhu De, Ye Jianying, Xu Xiangqian, Zhang Yunyi, Hu Qiaomu, Xiao Jinguang.'
+    tags: [polity:prc, ok:fields-place, name:kang-sheng, name:zhu-de, name:ye-jianying, name:xu-xiangqian, vis:only:prc, name:hu-qiaomu, name:zhang-yunyi, name:xiao-jinguang]
   - id: cal.1968-08-27.elections-1968-chicago-streets
     when: Aug. 27
     date: '1968-08-27'
@@ -9679,3 +9689,55 @@ entries:
     c: Peng Dehuai 彭德怀 is interrogated seven times; he writes his material every day, at most eleven hours a day.
     n: '[[w.peng-dehuai-nianpu]], 819. Made public: 1998. Names: Peng Dehuai.'
     tags: [polity:prc, vis:only:prc, name:peng-dehuai]
+  - id: cal.1968-08.china-class-ranks
+    when: Aug., after the 5th
+    date: 1968-08
+    at: after 1968-08-05
+    place: peking
+    thread: china-class-ranks
+    c: Wang Dongxing divides Mao's mangoes among leading Peking factories, one to each, among them the Beijing Textile Factory. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 503. See [[cal.1968-08-05.china-leadership-9]]. Names: Wang Dongxing, Mao Zedong, Li Zhisui. Check: the day. Check: the factory; the English has the Beijing Textile Factory, the Chinese edition ([[w.zhisui-mao-zedong-siren-yisheng]], 478) the Beijing General Knitting Mill.'
+    tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:mao-zedong, name:li-zhisui]
+  - id: cal.1968-08.china-class-ranks-2
+    when: Aug., after the 5th
+    date: 1968-08
+    at: after 1968-08-05
+    place: peking
+    thread: china-class-ranks
+    follows:
+      - cal.1968-08.china-class-ranks
+    c: The workers of the Beijing Textile Factory hold a ceremony to welcome the mango, with recitations of Mao's words. They seal it in wax and put it on an altar in the auditorium, and file past and bow. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 503. Names: Mao Zedong, Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui]
+  - id: cal.1968-08.china-class-ranks-3
+    when: Aug., after the 5th
+    date: 1968-08
+    at: after 1968-08-05
+    place: peking
+    thread: china-class-ranks
+    follows:
+      - cal.1968-08.china-class-ranks-2
+    c: The mango begins to rot on the altar. The factory's revolutionary committee takes it back, peels it and boils the flesh in a large pot. At a second ceremony each worker drinks a spoonful of the water. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 503. Names: Mao Zedong, Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui]
+  - id: cal.1968-08.china-class-ranks-4
+    when: Aug., after the 5th
+    date: 1968-08
+    at: after 1968-08-05
+    place: peking
+    thread: china-class-ranks
+    follows:
+      - cal.1968-08.china-class-ranks-3
+    c: The factory's revolutionary committee has a wax replica of the mango made and put on the altar; the workers go on filing past. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 503. Names: Mao Zedong, Li Zhisui. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui]
+  - id: cal.1968-08.china-mao
+    when: Aug., after the 5th
+    date: 1968-08
+    at: after 1968-08-05
+    thread: china-mao
+    follows:
+      - cal.1968-08.china-class-ranks-4
+    c: Li Zhisui tells Mao of the mango ceremonies. Mao laughs. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 503. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui, Mao Zedong. Check: the day.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, name:mao-zedong]
