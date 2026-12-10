@@ -460,3 +460,7 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 186. Seven defaults of the waiting-other-12 audit (Dec. 10, 2026). Open.
 
 - Taken by the Opus audit of CUHK run waiting-other-12 (`notes/leftovers/cuhk-waiting-other-12-audit.md`): an event after a banquet or a rally (an arts evening, a performance) is an entry of its own; Zhou's handshake after a match or a show is its own entry; joining a dance during a performance stays in the line of watching it; speeches reported with no words stay in the sitting's line; an inscription made at a sitting is a part of it; Bathurst's midnight of 1963 is written in UTC+0 (zoneinfo's Africa/Banjul), though older tz data had the Gambia at UTC−1 until 1964; a "China: health" thread is proposed, not made.
+
+## 187. Archive letters cited as records, not cards (Dec. 10, 2026). Open.
+
+The Y26 audit of the Hammarskjöld papers on Laos (`notes/leftovers/small-readings-y26-audit.md`): letters and cables in an archive file, linked to their scans, are primary records (R28), cited by `primary` or by `add-words` with `text:`, with no card of their own. Y9 and Y21 cite the same letters the same way. The one exception in the tree is `w.tuomioja-letter-to-dag-hammarskjold`.
