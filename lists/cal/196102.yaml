@@ -1980,6 +1980,14 @@ entries:
     c: The spring irrigation work conference of Hebei 河北, Shandong 山东 and Henan 河南 meets.
     n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 248 (the Center''s notice of Feb. 7, 1961, forwarding the Water and Power Ministry Party group''s report on it; printed from the Central Archives'' holdings). Made public: 2013. To check: the Water and Power Ministry Party group''s report on the conference (named by [[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 248). Check: the days; the place.'
     tags: [polity:prc, vis:only:prc, ok:fields-place]
+  - id: cal.1961-02-07.china-famine
+    when: Feb. 7–11
+    date: '1961-02-07'
+    place: tianjin
+    thread: china-famine
+    c: Tianjin 天津, the Xingang 新港 docks. Chen Yun 陈云 looks at the unloading of the first imported grain from ship to wagon, and at Hebei's 河北 arrangements for grain.
+    n: '[[w.jin-chongji-chen-yun-zhuan]], III, 1236. See [[cal.1961-02-06.china-leadership-13]]. Names: Chen Yun. Check: the day or days at the docks; the book gives Feb. 7 to 11 for the whole visit.'
+    tags: [polity:prc, vis:only:prc, name:chen-yun, ok:fields-time]
   - id: cal.1961-02-08.cuba
     when: Feb. 8
     date: '1961-02-08'
@@ -3268,8 +3276,10 @@ entries:
       - tianjin
       - peking
     thread: china-leadership
+    follows:
+      - cal.1961-02-11.china-leadership-11
     c: Chen Yun 陈云 returns from Tianjin 天津 to Peking 北京.
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 73; [[w.lin-yunhui-wutuobang-yundong]], 718 (Chen Yun at Tianjin port). The words: 晚 (73). Names: Chen Yun.'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 73; [[w.lin-yunhui-wutuobang-yundong]], 718 (Chen Yun at Tianjin port). The words: 晚 (73). The order: after [[cal.1961-02-11.china-leadership-11]], the letter of the afternoon ([[w.jin-chongji-chen-yun-zhuan]], III, 1236), the return of the evening ([[w.chen-yun-nianpu-xiuding]], III, 73). Names: Chen Yun.'
     tags: [polity:prc, name:chen-yun]
     time_range:
       - 1961-02-11T11:00Z
@@ -3280,11 +3290,22 @@ entries:
     when: Feb. 11
     date: '1961-02-11'
     thread: china-famine
-    follows:
-      - cal.1961-02-11.china-leadership-10
-    c: 'Chen Yun 陈云, by letter to Zhou Enlai 周恩来: Hebei 河北, its peasants weakening and the spring ploughing near, has raised rations from five to six liang a day and asks that the 370 million jin of grain allotted it be sent as planned; the Ministry of Food 粮食部 means to send 300 million jin in February, March and April, which satisfies Hebei; the province and city work hard at Tianjin''s 天津 Xingang 新港 so that imported grain can be unloaded at once.'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 73. Made public: 2015. The order: after [[cal.1961-02-11.china-leadership-10]], the printed order alone ([[w.chen-yun-nianpu-xiuding]], III, 73). Names: Chen Yun, Zhou Enlai.'
+    c: 'Chen Yun 陈云, by letter to Zhou Enlai 周恩来: Hebei 河北, its peasants weakening and the spring ploughing near, has raised rations from five to six liang a day and asks that the 370 million jin of grain allotted it be sent as planned; the Ministry of Food 粮食部 means to send 300 million jin in February, March and April, which satisfies Hebei;{2} the province and city work hard at Tianjin''s 天津 Xingang 新港 so that imported grain can be unloaded at once.{3} At Xingang foreign ships may refuse the iron grabs, which damage them, a Czech ship in three places this time; canvas grabs, which cannot take and drop the grain by machine, work half as fast and slow the unloading.{4}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 73; [[w.jin-chongji-chen-yun-zhuan]], III, 1236–37 and 1237 n.1 (the afternoon; the Xingang passage); [[w.jin-chongji-chen-yun-zhuan]], III, 1236–37 and 1237 n.1. Made public: 2015. Names: Chen Yun, Zhou Enlai.'
+    src:
+      c: c93576c8
+      rows:
+        - 'w.chen-yun-nianpu-xiuding III, 73: 2, 3'
+        - 'w.jin-chongji-chen-yun-zhuan III, 1236–37 and 1237 n.1: 3, 4'
     tags: [polity:prc, ok:fields-place, name:chen-yun, name:zhou-enlai, vis:only:prc]
+    time_range:
+      - 1961-02-11T04:00Z
+      - 1961-02-11T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1961-02-11.china-famine
     when: Feb. 11
     date: '1961-02-11'
@@ -3668,6 +3689,13 @@ entries:
     c: 'Su Jie 苏杰 reports to Song Renqiong 宋任穷 and Huang Huoqing 黄火青 on a visit to Shenyang locomotive depot 沈阳机务段: in a month or so it has turned from disorder in thought, work and order to sound working. The lesson: the state of mind of the leaders first, and reliance on the masses. Some problems need the higher levels'' help.'
     n: '[[w.zhonggong-zhongyang-wenjian-xuanji]], XXXVI, 342–346, 346 n.1 (宋、黄 are Song Renqiong and Huang Huoqing) (《关于沈阳机务段改变精神状态、扭转工作局面的报告》, Feb. 12, 1961, printed with the Northeast Bureau''s comment of Feb. 19 and the Center''s forwarding of Mar. 1, 340–346; printed from the Central Archives'' holdings). Made public: 2013. Names: Su Jie, Song Renqiong, Huang Huoqing.'
     tags: [polity:prc, vis:only:prc, name:su-jie, name:song-renqiong, name:huang-huoqing]
+  - id: cal.1961-02-12.china-famine
+    when: Feb. 12
+    date: '1961-02-12'
+    thread: china-famine
+    c: Zhou Enlai 周恩来 sends Chen Yun's 陈云 letter of the 11th on to Liu Shaoqi 刘少奇, Peng Zhen 彭真 and Tan Zhenlin 谭震林, and notes beside the canvas grabs that Chen Guodong 陈国栋 has been told to see to it.
+    n: '[[w.jin-chongji-chen-yun-zhuan]], III, 1237. See [[cal.1961-02-11.china-leadership-11]]. Names: Zhou Enlai, Chen Yun, Liu Shaoqi, Peng Zhen, Tan Zhenlin, Chen Guodong.'
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:chen-yun, name:liu-shaoqi, name:peng-zhen, name:tan-zhenlin, name:chen-guodong, ok:fields-place, ok:fields-time]
   - id: cal.1961-02-13.congo
     when: Feb. 13
     date: '1961-02-13'
