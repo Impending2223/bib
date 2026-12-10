@@ -2166,6 +2166,30 @@ entries:
       - 1964-03-07T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1964-03-07.laos
+    when: By Mar. 7
+    date: '1964-03-07'
+    thread: laos
+    also: [cambodia]
+    c: Cambodia. Norodom Kantol 诺罗敦·康托尔, Cambodia's premier, and Souvanna Phouma 梭发那·富马, Laos's premier, at the end of his visit at Sihanouk's invitation, sign a joint communique. Laos backs Sihanouk's proposal for regular meetings of Asian heads of state and Cambodia's call for an early Geneva conference on Cambodia; at Souvanna Phouma's request Sihanouk agrees to go on helping to settle the Laotian question.
+    n: '[[w.renmin-ribao]], [Mar. 12, 1964, 3](https://cn.govopendata.com/renminribao/1964/03/12/3/). Names: Norodom Kantol, Souvanna Phouma, Sihanouk. Check: the day and the place; the paper''s dispatch of Mar. 7 from Vientiane says only that the communique was signed before he left Cambodia.'
+    tags: [polity:la, polity:kh, name:norodom-kantol, name:souvanna-phouma, name:norodom-sihanouk, ok:fields-place]
+  - id: cal.1964-03-07.laos-2
+    when: Mar. 7
+    date: '1964-03-07'
+    place: vientiane
+    thread: laos
+    also: [cambodia]
+    follows:
+      - cal.1964-03-07.laos
+    c: Vientiane, afternoon. Souvanna Phouma 梭发那·富马 returns from his visit to Cambodia.
+    n: '[[w.renmin-ribao]], [Mar. 12, 1964, 3](https://cn.govopendata.com/renminribao/1964/03/12/3/). The words: 今天下午 (Mar. 12, 1964, 3). See [[cal.1964-03-07.laos]]. Names: Souvanna Phouma.'
+    tags: [polity:la, polity:kh, name:souvanna-phouma]
+    time_range:
+      - 1964-03-07T05:00Z
+      - 1964-03-07T11:00Z
+    time_band: afternoon
+    time_zone: Asia/Vientiane
   - id: cal.1964-03-08.vietnam
     when: Mar. 8–12
     date: '1964-03-08'
@@ -3489,6 +3513,19 @@ entries:
     n: '[[w.renmin-ribao]], [Mar. 12, 1964, 3](https://cn.govopendata.com/renminribao/1964/03/12/3/). The words: 今天 (Mar. 12, 1964, 3). Names: Võ Nguyên Giáp, Hoàng Văn Thái, Zhu Qiwen, Lon Nol. Check: the Vice Foreign Minister''s name in Vietnamese; the paper gives 黄文进 only.'
     tags: [polity:prc, polity:drv, polity:kh, name:vo-nguyen-giap, name:lon-nol, name:hoang-van-thai, name:zhu-qiwen]
     time_zone: Asia/Ho_Chi_Minh
+  - id: cal.1964-03-11.cambodia
+    when: Mar. 11
+    date: '1964-03-11'
+    place: phnom-penh
+    thread: cambodia
+    c: Phnom Penh 金边. More than 300,000 people, by Cambodian national radio's count, demonstrate against the United States. From early morning crowds gather in the main streets; about 9 a.m. they mass near the Golden Pagoda 金塔 and fill Norodom Boulevard 诺罗敦大街, then demonstrate at the U.S. embassy and the U.S. Information Service, which face each other, and before the British embassy, against Britain's failing, as a Geneva co-chairman, to guard Cambodia's neutrality and territory. They disperse at noon.
+    n: '[[w.renmin-ribao]], [Mar. 13, 1964, 3](https://cn.govopendata.com/renminribao/1964/03/13/3/). The words: 十一日清晨; 九时左右; 中午 (Mar. 13, 1964, 3).'
+    tags: [polity:kh, polity:us, polity:uk]
+    time_range:
+      - 1964-03-11T02:00Z
+      - 1964-03-11T05:00Z
+    time_zone: Asia/Phnom_Penh
+    range_basis: record
   - id: cal.1964-03-12.congress
     when: Mar. 12
     date: '1964-03-12'
@@ -4013,6 +4050,15 @@ entries:
       - 1964-03-13T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1964-03-13.china-propaganda
+    when: Mar. 13
+    date: '1964-03-13'
+    place: peking
+    thread: china-propaganda
+    also: [china-army]
+    c: Peking 北京. *Renmin ribao* prints a commentator's article (本报评论员), "Welcome the Cambodian Royal Military Delegation" 欢迎柬埔寨王国军事代表团, on Lon Nol's 朗诺 delegation, come at the invitation of Luo Ruiqing 罗瑞卿. It calls the visit a help to the two countries' friendship and recalls the Chinese government's statement of Nov. 21, 1963, that China would stand with Cambodia against an armed invasion.
+    n: '[[w.renmin-ribao]], [Mar. 13, 1964, 3](https://cn.govopendata.com/renminribao/1964/03/13/3/). See [[cal.1964-03-13.china-army]]. Names: Lon Nol, Luo Ruiqing.'
+    tags: [polity:prc, polity:kh, name:lon-nol, name:luo-ruiqing]
   - id: cal.1964-03-14.assassination
     when: Mar. 14
     date: '1964-03-14'

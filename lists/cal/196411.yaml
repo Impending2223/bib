@@ -5468,12 +5468,13 @@ entries:
     place: suixi
     thread: china-army
     c: The air force shoots down an American pilotless high-altitude reconnaissance plane over Suixi 遂溪, Guangdong 广东.
-    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 436–437 (Nov. 15, 1964; note 2). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). Check: whether it was announced at the time. Check: whether the notes of the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) give it.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVII, 436–437 (Nov. 15, 1964; note 2); [[w.renmin-ribao]], [Nov. 17, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/17/1/) (the shooting down). Check: whether the notes of the first edition ([[w.zedong-jianguo-yilai-mao-zedong]], printed for internal circulation) give it.'
     src:
       c: 609a35be
       rows:
         - 'w.jianguo-yilai-mao-zedong XVII, 436–437: all'
-    tags: [polity:prc, vis:only:prc]
+        - 'https://cn.govopendata.com/renminribao/1964/11/17/1/: ?'
+    tags: [polity:prc]
   - id: cal.1964-11-15.china-leadership-4
     when: Nov. 15
     date: '1964-11-15'
@@ -5907,6 +5908,38 @@ entries:
     c: Peking 北京. The General Political Department's militia political work conference, lately held, studies Mao's instruction that the militia be put in order in organization, politics and arms 三落实. Lin Biao 林彪, He Long 贺龙 and Xu Xiangqian 徐向前 give instructions; Peng Zhen 彭真 and Luo Ruiqing 罗瑞卿 report; Peng Shaohui 彭绍辉 and Xu Liqing 徐立清 speak; Liang Biye 梁必业 sums up.
     n: '[[w.renmin-ribao]], [Nov. 17, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/17/1/). The words: 最近 (Nov. 17, 1964, 1). See [[cal.1964-11-16.china-leadership-10]]. Names: Lin Biao, He Long, Xu Xiangqian, Peng Zhen, Luo Ruiqing, Peng Shaohui, Xu Liqing. Check: the days of the conference; the paper says only that it was held lately.'
     tags: [polity:prc, name:lin-biao, name:he-long, name:xu-xiangqian, name:peng-zhen, name:luo-ruiqing, name:peng-shaohui, name:xu-liqing]
+  - id: cal.1964-11-16.china-army-2
+    when: Nov. 16
+    date: '1964-11-16'
+    thread: china-army
+    also: [china-foreign]
+    follows:
+      - cal.1964-11-16.china-army-4
+    c: Algeria. Col. Tahar Zbiri 塔哈尔·兹比里, chief of staff of the people's national army, gives a banquet for the Chinese military delegation under Gen. Yang Yong 杨勇. Zbiri and Yang speak; Yang gives him a gift. Maj. "Ben Shalemu" 本·沙勒姆 of the army staff, the commanders of the first, second and third military regions and the Defense Ministry's division heads attend.
+    n: '[[w.renmin-ribao]], [Nov. 18, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/18/3/). The words: 今晚 (Nov. 18, 1964, 3). Names: Yang Yong. Check: the place of the banquet; the paper''s dispatch of the 16th gives none, and has the delegation back at Algiers that day. And the major''s name in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:dz, name:yang-yong]
+    time_range:
+      - 1964-11-16T11:00Z
+      - 1964-11-16T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1964-11-16.china-army-4
+    when: Nov. 16
+    date: '1964-11-16'
+    place: algiers
+    thread: china-army
+    also: [china-foreign]
+    c: Algiers. The Chinese military delegation under Gen. Yang Yong 杨勇 is back from Constantine, Annaba, Batna and Sétif, where the commanders of the military sub-regions welcomed it.
+    n: '[[w.renmin-ribao]], [Nov. 18, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/18/3/). The words: 今天 (Nov. 18, 1964, 3). Names: Yang Yong.'
+    tags: [polity:prc, polity:dz, name:yang-yong]
+  - id: cal.1964-11-16.china-army-3
+    when: Nov. 16
+    date: '1964-11-16'
+    thread: china-army
+    also: [china-leadership]
+    c: Marshal Lin Biao 林彪, Minister of National Defense, issues a citation order commending the air force unit that on Nov. 15 shot down an American pilotless high-altitude reconnaissance plane over the Central-South region. He asks it to sum up its experience, study ways of fighting and be ready to strike intruders.
+    n: '[[w.renmin-ribao]], [Nov. 17, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/17/1/). The words: 今天 (Nov. 17, 1964, 1). See [[cal.1964-11-15.china-leadership-3]]. Names: Lin Biao.'
+    tags: [polity:prc, polity:us, name:lin-biao]
   - id: cal.1964-11-17.vietnam
     when: Nov. 17
     date: '1964-11-17'
@@ -6040,6 +6073,15 @@ entries:
     c: Jinan 济南. The Shandong militia holds a contest of arms, with more than 1,300 contestants. He Long 贺龙 and Luo Ruiqing 罗瑞卿 watch.
     n: '[[w.renmin-ribao]], [Nov. 18, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/18/1/). The words: 最近 (Nov. 18, 1964, 1). Names: He Long, Luo Ruiqing. Check: the day of the contest; the paper gives the report day only.'
     tags: [polity:prc, name:he-long, name:luo-ruiqing]
+  - id: cal.1964-11-17.china-army-2
+    when: Nov. 17
+    date: '1964-11-17'
+    place: algiers
+    thread: china-army
+    also: [china-foreign]
+    c: Algiers. Houari Boumediene 胡阿里·布迈丁, first deputy premier and defense minister, receives all members of the Chinese military delegation under Gen. Yang Yong 杨勇 and talks with Yang. Ambassador Zeng Tao 曾涛 is present.
+    n: '[[w.renmin-ribao]], [Nov. 18, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/18/3/). The words: 今天 (Nov. 18, 1964, 3). See [[cal.1964-11-16.china-army-4]]. Names: Boumediene, Yang Yong, Zeng Tao.'
+    tags: [polity:prc, polity:dz, name:yang-yong, name:zeng-tao, name:boumediene-houari]
   - id: cal.1964-11-18.civil-rights-the-executive
     when: Nov. 18
     date: '1964-11-18'

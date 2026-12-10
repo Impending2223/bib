@@ -1862,7 +1862,7 @@ entries:
     place: peking
     thread: china-mao-foreign
     also: [australia-new-zealand]
-    c: 'The Great Hall, afternoon.{2} Mao receives Williams (威廉斯), chairman of the New Zealand Communist Party;{3} Zhao Yimin present. China has serious class struggle; ten years without a rectification; new bourgeois elements, good comrades who changed;{5} only the masses can clean them out.{6} A base to rely on: in the villages the poorer peasants, in the offices most of the staff and the lower cadres.{8} China''s history long, with victories and defeats.{7}'
+    c: 'The Great Hall, afternoon.{2} Mao receives Williams (威廉斯), chairman of the New Zealand Communist Party;{3} Zhao Yimin present. China has serious class struggle; ten years without a rectification; new bourgeois elements, good comrades who changed;{5} only the masses can clean them out.{6} A base to rely on: in the villages the poorer peasants, in the offices most of the staff and the lower cadres.{8} China''s history long, with victories and defeats.{7} Yu Zhiying 俞志英, of the Central Committee''s offices, is also present.{9}'
     cut_from:
       '2': '1'
       '3': '1'
@@ -1870,13 +1870,20 @@ entries:
       '5': '4'
       '6': '4'
       '7': '4'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 9, 1963 (and n. 67). [[w.qian-xiangli-lishi-de-bianju]], 304 (Mao and the New Zealand party chairman, Sept. 9); [[w.qian-xiangli-lishi-de-bianju]], 304 (the masses to be roused from above and below); [[w.qian-xiangli-lishi-de-bianju]], 304. Made public: 2013. Names: Mao Zedong, Williams, Zhao Yimin. Check: Williams''s given name (the nianpu gives none).'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Sept. 9, 1963 (and n. 67). [[w.qian-xiangli-lishi-de-bianju]], 304 (Mao and the New Zealand party chairman, Sept. 9); [[w.qian-xiangli-lishi-de-bianju]], 304 (the masses to be roused from above and below); [[w.qian-xiangli-lishi-de-bianju]], 304; [[w.renmin-ribao]], [Sept. 10, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/10/1/) (Mao receives him). [[w.renmin-ribao]], [Sept. 10, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/10/1/). Made public: 2013. The words: 今天下午 (Sept. 10, 1963, 1). Check: the paper names the visitor with the initial 姆 (M.), and calls him chairman of the New Zealand Communist Party''s national committee. Names: Mao Zedong, Williams, Zhao Yimin. Check: Williams''s given name (the nianpu gives none).'
     src:
-      c: e143cee4
+      c: f109a151
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Sept. 9, 1963: ?'
         - 'w.qian-xiangli-lishi-de-bianju 304: 3, 6, 8'
+        - 'https://cn.govopendata.com/renminribao/1963/09/10/1/: ?'
+        - 'w.renmin-ribao [Sept. 10, 1963, 1]: 9'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:zhao-yimin]
+    time_range:
+      - 1963-09-09T04:00Z
+      - 1963-09-09T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1963-09-09.china-leadership-2
     when: Sept. 9
     date: '1963-09-09'
@@ -1964,6 +1971,14 @@ entries:
       - 1963-09-10T02:00Z
     time_band: evening
     time_zone: America/New_York
+  - id: cal.1963-09-09.china-army
+    when: Sept. 9
+    date: '1963-09-09'
+    thread: china-army
+    also: [china-polemic, soviet-union]
+    c: Trans-Baikal. Soviet frontier authorities hold under arms five Chinese military students in the Soviet Union, Capts. Yang Delin 杨德林, Yang Ruiting 杨瑞亭, Xia Zhengxin 夏正昕, Wang Xichun 王希春 and Tang Zonghao 唐宗豪, and send them out of the country.
+    n: '[[w.renmin-ribao]], [Sept. 15, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/15/1/). The words: 九月九日 (Sept. 15, 1963, 1). Check: the place and the hour; the paper names the region only; the paper gives the Chinese side only.'
+    tags: [polity:prc, polity:ussr]
   - id: cal.1963-09-10.economy
     when: Sept. 10
     date: '1963-09-10'
@@ -2300,6 +2315,15 @@ entries:
     c: 'Kang Sheng 康生 and Wu Lengxi 吴冷西 send Mao the revised draft of "On the question of Stalin: second comment on the open letter of the CPSU Central Committee."'
     n: '[[w.jianguo-yilai-mao-zedong]], XVII, 68 n.1 (Sept. 10, 1963). Made public: 2023 ([[w.jianguo-yilai-mao-zedong]], the first open printing). To check: Kang Sheng and Wu Lengxi, report to Mao Zedong sending the revised draft of "On the question of Stalin: second comment on the open letter of the CPSU Central Committee," Sept. 10, 1963 (cited by [[w.jianguo-yilai-mao-zedong]], XVII, 68 n.1a). See [[cal.1963-09-06.china-leadership-5]]. Names: Kang Sheng, Wu Lengxi, Mao Zedong.'
     tags: [polity:prc, name:kang-sheng, name:wu-lengxi, name:mao-zedong]
+  - id: cal.1963-09-10.china-army
+    when: Sept. 10
+    date: '1963-09-10'
+    place: naushki
+    thread: china-army
+    also: [china-polemic, soviet-union]
+    c: Naushki. Soviet frontier authorities escort under arms two more Chinese military students, Capts. He Daxiang 何大祥 and Huang Zhenxing 黄振兴, out of the country.
+    n: '[[w.renmin-ribao]], [Sept. 15, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/15/1/). The words: 九月十日 (Sept. 15, 1963, 1). See [[cal.1963-09-09.china-army]]. Check: the hour; the paper gives the Chinese side only.'
+    tags: [polity:prc, polity:ussr]
   - id: cal.1963-09-11.testing
     when: Sept. 11
     date: '1963-09-11'
@@ -6228,6 +6252,15 @@ entries:
       - 1963-09-29T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1963-09-29.china-army
+    when: Sept. 29
+    date: '1963-09-29'
+    place: canton
+    thread: china-army
+    also: [china-foreign]
+    c: Guangzhou 广州, then Wuhan 武汉. The Algerian military delegation under Maj. Chadli Bendjedid 本·杰迪德·沙德利 reaches Guangzhou and passes through Wuhan on its way to Peking. Army commanders, government officials and hundreds of officers welcome it at both. Col. Ye Xiuzhi 叶修直, deputy head of the Defense Ministry's foreign affairs office, had gone to Shenzhen to meet it and goes with it.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/01/4/). The words: 昨天 (Oct. 1, 1963, 4). See [[cal.1963-09-30.china-army]]. Check: the hours and the order of the two stops; the paper gives the day only.'
+    tags: [polity:prc, polity:dz]
   - id: cal.1963-09-30.transition-and-staff
     when: Sept. 30
     date: '1963-09-30'
@@ -6807,15 +6840,17 @@ entries:
     also: [soviet-union, china-zhou-foreign, china-foreign]
     follows:
       - cal.1963-09-30.china-leadership-11
-    c: Zhou Enlai receives the Algerian government delegation and Son Sann, Sihanouk's private adviser, and thanks Sihanouk for backing China's call to ban nuclear arms entirely and to hold a summit of the world's governments.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 582 (Sept. 30, 1963); [[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 下午2时, 人民大会堂浙江厅); [[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 下午5时30分; Son Sann, the Great Hall of the People, Fujian Hall); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, afternoon; Chen Yi present when Zhou receives Ouzegane and his delegation). Made public: 1993. The order: after [[cal.1963-09-30.china-leadership-11]], the parts of the day on the page, noon and then the afternoon ([[w.chen-yi-nianpu]], 987). Names: Zhou Enlai, Sihanouk, Son Sann.'
+    c: Zhou Enlai receives the Algerian government delegation and Son Sann, Sihanouk's private adviser, and thanks Sihanouk for backing China's call to ban nuclear arms entirely and to hold a summit of the world's governments.{1} Chen Yi, Fang Yi 方毅, Huang Zhen 黄镇 and Gen. Wang Shusheng 王树声 sit in at the Algerians' reception; Li Xiannian, Ji Pengfei and Cao Juru at Son Sann's, with Cambodia's ambassador Sirik Matak.{2}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 582 (Sept. 30, 1963); [[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 下午2时, 人民大会堂浙江厅); [[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 下午5时30分; Son Sann, the Great Hall of the People, Fujian Hall); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, afternoon; Chen Yi present when Zhou receives Ouzegane and his delegation); [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/) (the two receptions). [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). Made public: 1993. The order: after [[cal.1963-09-30.china-leadership-11]], the parts of the day on the page, noon and then the afternoon ([[w.chen-yi-nianpu]], 987). The words: 今天下午 (Oct. 1, 1963, 2). Names: Zhou Enlai, Sihanouk, Son Sann, Chen Yi, Fang Yi, Wang Shusheng, Li Xiannian, Ji Pengfei, Cao Juru, Sirik Matak.'
     src:
-      c: d1aa5de4
+      c: a3a8f760
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 582: ?'
         - 'w.zhou-enlai-waijiao-huodong 372: 1'
         - 'w.chen-yi-nianpu 987: ?'
-    tags: [polity:prc, polity:dz, polity:kh, name:zhou-enlai, name:norodom-sihanouk, name:son-sann, vis:only:prc+dz+kh]
+        - 'https://cn.govopendata.com/renminribao/1963/10/01/2/: ?'
+        - 'w.renmin-ribao [Oct. 1, 1963, 2]: 2'
+    tags: [polity:prc, polity:dz, polity:kh, name:zhou-enlai, name:norodom-sihanouk, name:son-sann, vis:only:prc+dz+kh, name:chen-yi, name:fang-yi, name:wang-shusheng, name:li-xiannian, name:ji-pengfei, name:cao-juru, name:sirik-matak-sisowath]
     time_zone: Asia/Shanghai
   - id: cal.1963-09.china-leadership
     when: Sept.
@@ -6858,13 +6893,19 @@ entries:
     follows:
       - cal.1963-09-30.china-leadership-3
       - cal.1963-09-30.china-leadership-2
-    c: Peking. Zhou Enlai receives the scientists of 21 countries invited to the preparatory meeting for the 1964 science symposium.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963). The order: after [[cal.1963-09-30.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). The order: after [[cal.1963-09-30.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). Names: Zhou Enlai.'
+    c: Peking. Zhou Enlai receives the scientists of 21 countries invited to the preparatory meeting for the 1964 science symposium.{1} Li Siguang 李四光, Zhou Peiyuan 周培源, Fan Changjiang 范长江, Zhang Youyu 张友渔, Wang Shuntong 王顺桐 and Ai Siqi 艾思奇 are present.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963); [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The order: after [[cal.1963-09-30.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). The order: after [[cal.1963-09-30.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). The words: 今天下午 (Oct. 1, 1963, 2). Names: Zhou Enlai, Li Siguang, Zhou Peiyuan, Fan Changjiang, Ai Siqi.'
     src:
-      c: 93492cc4
+      c: d9044dda
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 372: all'
-    tags: [polity:prc, name:zhou-enlai]
+        - 'w.zhou-enlai-waijiao-huodong 372: 1'
+        - 'w.renmin-ribao [Oct. 1, 1963, 2]: 2'
+    tags: [polity:prc, name:zhou-enlai, name:li-siguang, name:zhou-peiyuan, name:fan-changjiang, name:ai-siqi]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1963-09-30.china-leadership-6
     when: Sept. 30
     date: '1963-09-30'
@@ -6872,13 +6913,19 @@ entries:
     thread: china-zhou
     follows:
       - cal.1963-09-30.china-leadership-5
-    c: Peking. Zhou Enlai receives the surgeons of 11 countries attending the eighth national surgical conference of the Chinese Medical Association.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963). The order: after [[cal.1963-09-30.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). Names: Zhou Enlai.'
+    c: Peking. Zhou Enlai receives the surgeons of 11 countries attending the eighth national surgical conference of the Chinese Medical Association.{1} Health Minister Li Dequan 李德全 and vice ministers Zhang Kai 张凯, Qian Xinzhong 钱信忠 and Cui Yitian 崔义田 are present.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963); [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The order: after [[cal.1963-09-30.china-leadership-5]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). The words: 今天下午 (Oct. 1, 1963, 2). Names: Zhou Enlai, Qian Xinzhong, Zhang Kai, Cui Yitian.'
     src:
-      c: 651f883d
+      c: 6a71b76b
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 372: all'
-    tags: [polity:prc, name:zhou-enlai]
+        - 'w.zhou-enlai-waijiao-huodong 372: 1'
+        - 'w.renmin-ribao [Oct. 1, 1963, 2]: 2'
+    tags: [polity:prc, name:zhou-enlai, name:qian-xinzhong, name:zhang-kai, name:cui-yitian]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1963-09-30.china-leadership-7
     when: Sept. 30
     date: '1963-09-30'
@@ -7299,4 +7346,140 @@ entries:
       - 1963-09-30T04:00Z
       - 1963-09-30T06:00Z
     time_band: workday midday
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-foreign
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, afternoon. A Guinean table-tennis team of seven, three men and three women, led by the president of Guinea's table-tennis association, "Danba Lamin" 丹巴·拉明, arrives by air at China's invitation. Chen Xian 陈先, president of the Chinese Table Tennis Association, and Chinese players meet it.
+    n: '[[w.renmin-ribao]], [Oct. 2, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/02/3/). The words: 今天下午 (Oct. 2, 1963, 3). Check: the head''s name in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:gn]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-liu
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-liu
+    also: [china-foreign]
+    c: Peking 北京, afternoon. Liu Shaoqi 刘少奇 receives Lukman 鲁克曼, deputy speaker of Indonesia's Mutual Cooperation Parliament, and the parliamentary delegation he leads, and talks with them. Li Weihan 李维汉, Zhang Su 张苏, Wu Xinyu 武新宇 and Lian Guan 连贯 are present, with the Indonesian chargé "Sufulei Youshufu" 苏弗雷·尤淑夫.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The words: 今天下午 (Oct. 1, 1963, 2). See [[cal.1963-09-30.china-leadership-8]]. Names: Liu Shaoqi, Lukman, Li Weihan, Lian Guan. Check: the chargé''s name in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:id, name:liu-shaoqi, name:lukman, name:li-weihan, name:lian-guan]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-liu-2
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-liu
+    also: [china-political-legal]
+    c: Peking 北京, afternoon. Liu Shaoqi 刘少奇 receives Wirjono Prodjodikoro 维尔约诺·普罗佐迪科罗, president of Indonesia's Supreme Court, and his wife, and "Sushanduo Dituopuluozuo" 苏山多·蒂托普罗佐, chairman of the National Law Codification Committee, and his wife, and talks with them. Wu Defeng 吴德峰 and Zhang Zhirang 张志让, vice presidents of the Supreme People's Court, are present, with the Indonesian chargé d'affaires "Sufulei Youshufu" 苏弗雷·尤淑夫.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The words: 今天下午 (Oct. 1, 1963, 2). See [[cal.1963-09-30.china-liu]]. Names: Liu Shaoqi, Wu Defeng. Check: the names of the second guest and the chargé in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:id, name:liu-shaoqi, name:wu-defeng]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-liu-3
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-liu
+    also: [china-foreign]
+    c: Peking 北京, afternoon. Liu Shaoqi 刘少奇 receives the Albania–China Friendship Association's delegation under "Piluo Kangdi" 皮罗·康迪, member of the Albanian Party of Labor's Central Committee and first secretary of its Korçë district committee, and the Albanian Telegraphic Agency's delegation under its director "Ayete Ximijiu" 阿耶特·西米季乌, and talks with them. Jiang Nanxiang 蒋南翔, president of the China–Albania Friendship Association, Wu Lengxi 吴冷西, Zhu Muzhi 朱穆之 and Zhang Zhixiang 张致祥 are present, with the Albanian chargé "Sikuluofudi" 斯库洛伏蒂.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The words: 今天下午 (Oct. 1, 1963, 2). Names: Liu Shaoqi, Jiang Nanxiang, Wu Lengxi, Zhu Muzhi. Check: the Albanian names in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:al, name:liu-shaoqi, name:jiang-nanxiang, name:wu-lengxi, name:zhu-muzhi]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-foreign-2
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, afternoon. Zhu De 朱德 receives all members of the Indonesian sports delegation, led by "Suyuenuo Atemo" 苏约诺·阿特莫, deputy governor of Central Java and head of its sports directorate, and talks with them. Huang Zhong 黄中, deputy head of the State Physical Culture and Sports Commission, is present, with the Indonesian embassy's first secretary "Fadawan" 法达宛.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The words: 今天下午 (Oct. 1, 1963, 2). Names: Zhu De, Huang Zhong. Check: the Indonesian names in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:id, name:zhu-de, name:huang-zhong]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-united-front
+    when: By Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-united-front
+    c: 'Peking 北京. The eight minority-nationality delegations to the National Day celebrations have all reached Peking: 484 people from Inner Mongolia, Tibet, Xinjiang, Yunnan, Sichuan, Guizhou, Gansu, Fujian and Zhejiang, of forty nationalities. Two youth study-and-visit groups of 160 from the Inner Mongolia and Tibet autonomous regions also come.'
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). Check: the day each group arrived; the paper says all have arrived by the 30th.'
+    tags: [polity:prc]
+  - id: cal.1963-09-30.china-propaganda
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-propaganda
+    also: [china-foreign]
+    c: Peking 北京. Vice Premier Tan Zhenlin 谭震林 receives Hoàng Tùng 黄松, editor-in-chief of *Nhân Dân*, and the Vietnamese newspaper's delegation he leads, and talks with them. *Renmin ribao*'s deputy editors Hu Jiwei 胡绩伟 and Chen Jun 陈浚 are present.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/01/5/). The words: 先后 (Oct. 1, 1963, 5). Names: Tan Zhenlin, Hoàng Tùng.'
+    tags: [polity:prc, polity:drv, name:tan-zhenlin, name:hoang-tung]
+  - id: cal.1963-09-30.china-propaganda-2
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-propaganda
+    also: [china-foreign]
+    follows:
+      - cal.1963-09-30.china-propaganda
+    c: Peking 北京. Vice Premier Lu Dingyi 陆定一 receives Hoàng Tùng 黄松, editor-in-chief of *Nhân Dân*, and the Vietnamese newspaper's delegation he leads, and talks with them. *Renmin ribao*'s deputy editors Hu Jiwei 胡绩伟 and Chen Jun 陈浚 are present.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/01/5/). The words: 先后 (Oct. 1, 1963, 5). See [[cal.1963-09-30.china-propaganda]]. Names: Lu Dingyi, Hoàng Tùng.'
+    tags: [polity:prc, polity:drv, name:lu-dingyi, name:hoang-tung]
+  - id: cal.1963-09-30.china-economy
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-economy
+    also: [china-foreign]
+    c: Peking 北京, morning. Ishibashi Tanzan 石桥湛山, a Liberal Democratic Party Diet member and president of the Japan Industrial Exhibition 日本工业展览会, and his wife call on Nan Hanchen 南汉宸, chairman of the China Council for the Promotion of International Trade, and his wife, and talk with them. The exhibition's vice presidents Suzuki Kazuo 铃木一雄 and "Pingye Sanlang" 平野三郎 and "Chuanlai Yiguan" 川濑一贯, its mission head Yadoya Eiichi 宿谷荣一 and its advisers come; Li Zhuchen 李烛尘, Xiao Fangzhou 萧方洲, Song Yatian 宋亚田 and Yang Guoguang 杨国光 are present.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/01/5/). The words: 今天上午 (Oct. 1, 1963, 5). See [[cal.1963-09-29.china-leadership]]. Names: Ishibashi, Li Zhuchen. Check: the names of the two vice presidents in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:jp, name:ishibashi-tanzan, name:li-zhuchen]
+    time_range:
+      - 1963-09-29T22:00Z
+      - 1963-09-30T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-foreign-3
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, morning. Guo Moruo 郭沫若 receives Aparício Torelly 阿帕里西奥·托雷利, vice president of the Rio de Janeiro Brazil–China cultural association and head of *A Manha*, and talks with him. Chu Tunan 楚图南 and Ren Yinglun 任映仑 of the China–Latin America Friendship Association are present.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/01/5/). The words: 今天上午 (Oct. 1, 1963, 5). See [[cal.1963-10-02.china-leadership-7]]. Names: Guo Moruo, Chu Tunan.'
+    tags: [polity:prc, polity:br, name:guo-moruo, name:chu-tunan]
+    time_range:
+      - 1963-09-29T22:00Z
+      - 1963-09-30T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-foreign-4
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, afternoon. Guo Moruo 郭沫若 receives the Chilean poet "Feinanduo Gongsalaisi Wulisa'er" 费尔南多·贡萨莱斯·乌里萨尔, and talks with him. Chu Tunan 楚图南 and Ren Yinglun 任映仑 are present.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/01/5/). The words: 今天下午 (Oct. 1, 1963, 5). Names: Guo Moruo, Chu Tunan. Check: the poet''s name in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:cl, name:guo-moruo, name:chu-tunan]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T10:00Z
+    time_band: afternoon
     time_zone: Asia/Shanghai

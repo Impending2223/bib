@@ -324,6 +324,19 @@ entries:
       - 1964-05-01T11:00Z
     time_band: daytime
     time_zone: Asia/Shanghai
+  - id: cal.1964-05-01.china-leadership-12
+    when: May 1
+    date: '1964-05-01'
+    place: peking
+    thread: china-leadership
+    c: The CPPCC auditorium 政协礼堂, Peking 北京, morning. Deputies to the National People's Congress, members of the CPPCC's national committee, the Central Committees of the democratic parties, the executive committee of the All-China Federation of Industry and Commerce, heads of religious bodies and students of the Central Socialist Institute meet to celebrate May Day.
+    n: '[[w.renmin-ribao]], [May 2, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/02/1/). The words: 今天上午 (May 2, 1964, 1). See [[cal.1964-05-01.china-leadership-9]]. Check: the leaders who attend; the paper names none for this meeting.'
+    tags: [polity:prc]
+    time_range:
+      - 1964-04-30T22:00Z
+      - 1964-05-01T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
   - id: cal.1964-05-02.elections-1964
     when: May 2
     date: '1964-05-02'
@@ -2144,14 +2157,16 @@ entries:
     also: [china-zhou]
     follows:
       - cal.1964-05-08.china-leadership-6
-    c: Deng Xiaoping 邓小平, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and Zhu De 朱德, receives the visiting group of minority peoples come to Peking 北京 for May Day and the graduating class of the Central Institute for Nationalities.{1}
-    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1811 (May 8, 1964); [[w.zhu-de-nianpu-xinbian]], III, 1908 (May 9, 1964; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives the minority visiting groups of ten provinces and regions come for May Day 内蒙古、西藏、新疆、广西、宁夏、贵州、云南、四川、青海、甘肃 and the graduating class of the Central Institute for Nationalities 中央民族学院). The order: after [[cal.1964-05-08.china-leadership-6]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1811, its order on the page). Names: Deng Xiaoping, Liu Shaoqi, Zhou Enlai, Zhu De.'
+    c: 'Deng Xiaoping 邓小平, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and Zhu De 朱德, receives the visiting group of minority peoples come to Peking 北京 for May Day and the graduating class of the Central Institute for Nationalities.{1} Li Xiannian 李先念, Tan Zhenlin 谭震林, Lu Dingyi 陆定一, Kang Sheng 康生, Bo Yibo 薄一波, Nie Rongzhen 聂荣臻, Luo Ruiqing 罗瑞卿, Li Weihan 李维汉 and Saifudin 赛福鼎 also receive them. The groups come from ten provinces and regions: Inner Mongolia, Tibet, Xinjiang, Guangxi, Ningxia, Guizhou, Yunnan, Sichuan, Qinghai and Gansu.{2}'
+    n: '[[w.deng-xiaoping-nianpu-1904]], III, 1811 (May 8, 1964); [[w.zhu-de-nianpu-xinbian]], III, 1908 (May 9, 1964; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives the minority visiting groups of ten provinces and regions come for May Day 内蒙古、西藏、新疆、广西、宁夏、贵州、云南、四川、青海、甘肃 and the graduating class of the Central Institute for Nationalities 中央民族学院); [[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/) (dated May 9). [[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/). The order: after [[cal.1964-05-08.china-leadership-6]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1811, its order on the page). The words: 今天下午 (May 10, 1964, 1). Check: the day: Deng''s nianpu gives May 8; Zhu De''s nianpu and the paper (a dispatch of May 9, "this afternoon") give May 9. The line stands on May 8 until a record settles it. Names: Deng Xiaoping, Liu Shaoqi, Zhou Enlai, Zhu De, Li Xiannian, Tan Zhenlin, Lu Dingyi, Bo Yibo, Nie Rongzhen, Luo Ruiqing, Li Weihan, Saifudin, Kang Sheng.'
     src:
-      c: c6f246db
+      c: 229724c3
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1811: 1'
         - 'w.zhu-de-nianpu-xinbian III, 1908: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:liu-shaoqi, name:zhou-enlai, name:zhu-de]
+        - 'https://cn.govopendata.com/renminribao/1964/05/10/1/: ?'
+        - 'w.renmin-ribao [May 10, 1964, 1]: 2'
+    tags: [polity:prc, name:deng-xiaoping, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:li-xiannian, name:tan-zhenlin, name:lu-dingyi, name:bo-yibo, name:nie-rongzhen, name:luo-ruiqing, name:li-weihan, name:saifudin, name:kang-sheng]
     variants:
       - unit: '1'
         witness: w.zhu-de-nianpu-xinbian
@@ -2202,6 +2217,34 @@ entries:
       - 1964-05-08T04:00Z
       - 1964-05-08T10:00Z
     time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-08.china-foreign
+    when: May 8
+    date: '1964-05-08'
+    place: hangzhou
+    thread: china-foreign
+    c: Hangzhou 杭州, morning. Seen off at Shanghai 上海 by vice mayors Cao Diqiu 曹荻秋, Zhang Chengzong 张承宗 and Zhao Zukang 赵祖康, the Burundi National Assembly delegation arrives by special plane, escorted by Guo Moruo 郭沫若 and Lian Guan 连贯. Zhejiang governor Zhou Jianren 周建人, vice governor Li Weixin 李维新, Maj. Gen. He Yixiang 何以祥 of the Zhejiang garrison, Tang Yuanbing 汤元炳 and Hangzhou mayor Wang Zida 王子达 meet it; children give flowers. The guests visit the Du Jinsheng silk mill and the West Lake sights that day.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 今天上午 (May 10, 1964, 3). Names: Guo Moruo, Lian Guan, Zhou Jianren, Cao Diqiu.'
+    tags: [polity:prc, polity:bi, name:guo-moruo, name:lian-guan, name:zhou-jianren, name:cao-diqiu]
+    time_range:
+      - 1964-05-07T22:00Z
+      - 1964-05-08T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-08.china-foreign-2
+    when: May 8
+    date: '1964-05-08'
+    place: hangzhou
+    thread: china-foreign
+    follows:
+      - cal.1964-05-08.china-foreign
+    c: Hangzhou 杭州, evening. Zhou Jianren 周建人 gives a banquet for the Burundi National Assembly delegation; Guo Moruo 郭沫若 and others sit with them. A show follows.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 晚上; 宴会后 (May 10, 1964, 3). See [[cal.1964-05-08.china-foreign]]. Names: Zhou Jianren, Guo Moruo.'
+    tags: [polity:prc, polity:bi, name:zhou-jianren, name:guo-moruo]
+    time_range:
+      - 1964-05-08T11:00Z
+      - 1964-05-08T14:00Z
+    time_band: evening
     time_zone: Asia/Shanghai
   - id: cal.1964-05-09.elections-1964-state-conventions
     when: May 9
@@ -2343,6 +2386,110 @@ entries:
       rows:
         - 'w.mao-zedong-zhuan VI, ch. 72: all'
     tags: [polity:prc, name:mao-zedong, name:li-fuchun, name:li-xiannian, name:tan-zhenlin, name:bo-yibo, vis:only:prc]
+  - id: cal.1964-05-09.china-mao-foreign
+    when: By May 9
+    date: '1964-05-09'
+    thread: china-mao-foreign
+    also: [china-foreign]
+    c: Mao Zedong 毛泽东 receives the president of Burundi's National Assembly, "Taide Xiliuyumengxi" 塔德·西里乌尤蒙西, and the delegation members "Mixieer Endengzhake" 米歇尔·恩登扎科 and "Bonawentuer Jibuwa" 博纳文图尔·基布瓦, and talks with them in a friendly way. Guo Moruo 郭沫若, vice chairman of the National People's Congress Standing Committee, its deputy secretary-general Lian Guan 连贯 and Liu Yufeng 柳雨峰 are present.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/). Names: Mao Zedong, Guo Moruo, Lian Guan. Check: the day and the place; the paper''s dispatch of the 9th gives neither; the delegation was at Shanghai until the morning of May 8 and at Hangzhou May 8–9 ([[cal.1964-05-08.china-foreign]]), and Mao at Shanghai on May 9 ([[cal.1964-05-09.china-leadership-5]]). And the names in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:bi, name:mao-zedong, name:guo-moruo, name:lian-guan]
+  - id: cal.1964-05-09.china-foreign
+    when: May 9
+    date: '1964-05-09'
+    place: hangzhou
+    thread: china-foreign
+    c: Hangzhou 杭州, morning. The Burundi National Assembly delegation visits the Meijiawu tea brigade of the West Lake people's commune and other places.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/). The words: 今天上午 (May 10, 1964, 1). See [[cal.1964-05-08.china-foreign]].'
+    tags: [polity:prc, polity:bi]
+    time_range:
+      - 1964-05-08T22:00Z
+      - 1964-05-09T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-09.china-foreign-3
+    when: May 9
+    date: '1964-05-09'
+    place:
+      - hangzhou
+      - peking
+    thread: china-foreign
+    follows:
+      - cal.1964-05-09.china-foreign
+    c: Peking 北京, afternoon. The Burundi National Assembly delegation flies back from Hangzhou 杭州. Chen Qiyou 陈其尤, Wu Xinyu 武新宇, Ji Fang 季方, Hu Ziang 胡子昂, Mao Yisheng 茅以升, Wu Han 吴晗 and Yu Xinqing 余心清 meet it at the airport.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/). The words: 今天下午 (May 10, 1964, 1). Names: Wu Han.'
+    tags: [polity:prc, polity:bi, name:wu-han]
+    time_range:
+      - 1964-05-09T04:00Z
+      - 1964-05-09T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-09.china-army
+    when: May 9
+    date: '1964-05-09'
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    c: Peking 北京. Rong Gaotang 荣高棠, deputy head of the State Physical Culture and Sports Commission, and Maladi, Indonesia's minister of sport and president of the Games of the New Emerging Forces federation, sign a joint communique; He Long 贺龙 attends the signing. The two sides will go on against the International Olympic Committee and the other international bodies hostile to the Games, back the states and athletes punished for taking part in the first Games, and expect to send teams of table tennis, archery, gymnastics, wrestling, fencing, badminton, track and field, basketball, tennis, swimming, diving and water polo to visit in 1964. Indonesia, the communique says, will not go to the Tokyo Olympics; China backs its stand. Lu Han 卢汉, Huang Zhong 黄中, Zhang Wenjin 章文晋, Ma Yuehan 马约翰 and Zhong Qingfa 钟庆发 sit in for China, and Lt. Col. "Daermonuo" 达尔莫诺, Maladi's aide, and Ambassador Djawoto 查禾多 for Indonesia.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 今天 (May 10, 1964, 3). Names: Rong Gaotang, He Long, Huang Zhong, Zhang Wenjin. Check: the aide''s name in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:id, name:rong-gaotang, name:he-long, name:huang-zhong, name:zhang-wenjin]
+  - id: cal.1964-05-09.china-army-2
+    when: May 9
+    date: '1964-05-09'
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    follows:
+      - cal.1964-05-09.china-army
+    c: Peking 北京, evening. Maladi and his wife give a banquet for their visit. He Long 贺龙 attends, with Lu Han, Rong Gaotang and his wife, Huang Zhong and his wife, Zhang Wenjin, Ma Yuehan, Zhong Qingfa, the capital's sportsmen and some of the Chinese athletes of the first Games of the New Emerging Forces. Ambassador Djawoto 查禾多 and his wife attend. Maladi and Rong speak and welcome the communique; Rong says the Games' success is owed first to Sukarno 苏加诺, the Indonesian government and people, and Maladi.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 今晚 (May 10, 1964, 3). See [[cal.1964-05-09.china-army]]. Names: He Long, Rong Gaotang, Huang Zhong, Zhang Wenjin, Sukarno.'
+    tags: [polity:prc, polity:id, name:he-long, name:rong-gaotang, name:huang-zhong, name:zhang-wenjin, name:sukarno]
+    time_range:
+      - 1964-05-09T11:00Z
+      - 1964-05-09T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-09.china-foreign-2
+    when: May 9
+    date: '1964-05-09'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, afternoon. The two governments' technical delegations, under Mei Yi 梅益, head of the Broadcasting Administration, and "Liu Yongbiao" 柳永杓, chairman of the DPRK Central Broadcasting Committee, sign a technical cooperation agreement. Li Fuchun 李富春 attends the signing, with Fang Yi 方毅, Han Nianlong 韩念龙, Wang Shiguang 王士光 and Shen Guang 申光, the DPRK ambassador Pak Se-chang 朴世昌 and the whole Korean delegation.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 今天下午 (May 10, 1964, 3). Names: Li Fuchun, Mei Yi, Fang Yi, Han Nianlong, Pak Se-chang. Check: the Korean chairman''s name in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:dprk, name:li-fuchun, name:mei-yi, name:fang-yi, name:han-nianlong, name:pak-se-chang]
+    time_range:
+      - 1964-05-09T04:00Z
+      - 1964-05-09T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-09.china-foreign-4
+    when: May 9
+    date: '1964-05-09'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, afternoon. Li Fuchun 李富春 receives all members of the DPRK government technical delegation under "Liu Yongbiao" 柳永杓 and talks with them. Fang Yi 方毅, Han Nianlong 韩念龙, Mei Yi 梅益, Wang Shiguang 王士光 and Shen Guang 申光 are present, with the DPRK ambassador Pak Se-chang 朴世昌.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 今天下午 (May 10, 1964, 3). See [[cal.1964-05-09.china-foreign-2]]. Names: Li Fuchun, Fang Yi, Han Nianlong, Mei Yi, Pak Se-chang. Check: the Korean chairman''s name in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:dprk, name:li-fuchun, name:fang-yi, name:han-nianlong, name:mei-yi, name:pak-se-chang]
+    time_range:
+      - 1964-05-09T04:00Z
+      - 1964-05-09T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-09.china-foreign-5
+    when: May 9
+    date: '1964-05-09'
+    place: peking
+    thread: china-foreign
+    follows:
+      - cal.1964-05-09.china-foreign-2
+    c: Peking 北京, evening. Mei Yi 梅益 gives a banquet to see off the DPRK government technical delegation.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/10/3/). The words: 今天晚上 (May 10, 1964, 3). See [[cal.1964-05-09.china-foreign-2]]. Names: Mei Yi.'
+    tags: [polity:prc, polity:dprk, name:mei-yi]
+    time_range:
+      - 1964-05-09T11:00Z
+      - 1964-05-09T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1964-05-10.vietnam-operations
     when: May 10
     date: '1964-05-10'
@@ -2414,14 +2561,16 @@ entries:
     date: '1964-05-10'
     thread: china-zhou-foreign
     also: [africa, china-foreign]
-    c: Zhou receives and dines the Burundi National Assembly delegation under its president.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 641 (May 10, 1964); [[w.zhou-enlai-waijiao-huodong]], 405 (May 10, 1964; 中午, 接见并宴请). Names: Zhou Enlai.'
+    c: Zhou receives and dines the Burundi National Assembly delegation under its president.{1} Zhou receives President "Taide Xiliuyumengxi" and members "Mixieer Endengzhake" and "Bonawentuer Jibuwa" at noon and gives the luncheon after; Fang Yi 方毅, Wu Xinyu 武新宇, Lian Guan 连贯, Du Ganquan 杜干全, Liu Yufeng 柳雨峰 and Xie Feng 谢丰 are present.{2}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 641 (May 10, 1964); [[w.zhou-enlai-waijiao-huodong]], 405 (May 10, 1964; 中午, 接见并宴请); [[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/) (the reception and luncheon). The words: 今天中午; 接见以后 (May 11, 1964, 1). [[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/). Names: Zhou Enlai, Fang Yi, Lian Guan.'
     src:
-      c: 5415d6f0
+      c: cbc3023c
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 641: ?'
         - 'w.zhou-enlai-waijiao-huodong 405: 1'
-    tags: [name:zhou-enlai, polity:prc, polity:bi]
+        - 'https://cn.govopendata.com/renminribao/1964/05/11/1/: ?'
+        - 'w.renmin-ribao [May 11, 1964, 1]: 2'
+    tags: [name:zhou-enlai, polity:prc, polity:bi, name:fang-yi, name:lian-guan]
     time_range:
       - 1964-05-10T04:00Z
       - 1964-05-10T06:00Z
@@ -2546,6 +2695,68 @@ entries:
         - 'w.teiwes-tragedy-of-lin-biao 201: 1'
         - 'w.renmin-ribao [May 11, 1964, 1]: 2'
     tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:he-long, name:lu-dingyi, name:nie-rongzhen, name:luo-ruiqing, name:liu-zhijian]
+    time_range:
+      - 1964-05-10T11:00Z
+      - 1964-05-10T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-10.china-foreign
+    when: May 10
+    date: '1964-05-10'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, afternoon. Zhu De 朱德 calls on the Burundi National Assembly's president and delegation at their guesthouse, returning their call, and talks with them. Wu Xinyu 武新宇, Lian Guan 连贯 and Liu Yufeng 柳雨峰 go with him.
+    n: '[[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/). The words: 今天下午 (May 11, 1964, 1). See [[cal.1964-05-10.china-leadership-3]]. Names: Zhu De, Lian Guan.'
+    tags: [polity:prc, polity:bi, name:zhu-de, name:lian-guan]
+    time_range:
+      - 1964-05-10T04:00Z
+      - 1964-05-10T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-10.china-foreign-2
+    when: May 10
+    date: '1964-05-10'
+    place: peking
+    thread: china-foreign
+    c: Peking 北京, evening. Li Weihan 李维汉 gives a banquet to see off the Burundi National Assembly delegation; Saifudin 赛福鼎 and others attend. Li says the visit has sown the seed of closer friendship and cooperation and that China backs the African peoples against imperialism and old and new colonialism. The Assembly's president says the delegation was treated not as guests but as brothers, and that China is to sign an economic, technical and cultural cooperation agreement with Burundi; he notes Zhou's five principles for China's relations with Africa and eight principles of aid, and calls on all the Asian and African states to back one another until the roots of imperialism and colonialism are pulled out. Hua Luogeng 华罗庚, Chen Shaoxian 陈劭先, Chen Qiyou 陈其尤, Chen Qiyuan 陈其瑗, Wu Xinyu 武新宇, Zhang Su 张苏, Ji Fang 季方, Hu Ziang 胡子昂, Mao Yisheng 茅以升, Xie Fumin 谢扶民, Yu Xinqing 余心清, Lian Guan 连贯, Zhao Boping 赵伯平, Shen Yanbing 沈雁冰, Zeng Yongquan 曾涌泉, Wu Han 吴晗, Du Ganquan 杜干全, Liu Yufeng 柳雨峰 and Zhang Tiesheng 张铁生 sit with them. The China–Africa Friendship Association gives a song-and-dance evening for the guests after the banquet.
+    n: '[[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/). The words: 今晚; 宴会以后 (May 11, 1964, 1). See [[cal.1964-05-10.china-foreign]]. Names: Li Weihan, Saifudin, Shen Yanbing, Lian Guan, Wu Han, Hua Luogeng, Zeng Yongquan.'
+    tags: [polity:prc, polity:bi, name:li-weihan, name:saifudin, name:shen-yanbing, name:lian-guan, name:wu-han, name:hua-luogeng, name:zeng-yongquan]
+    time_range:
+      - 1964-05-10T11:00Z
+      - 1964-05-10T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-10.china-mao-foreign
+    when: By May 10
+    date: '1964-05-10'
+    thread: china-mao-foreign
+    also: [china-foreign]
+    c: Mao Zedong 毛泽东 receives Oginga Odinga 奥廷加, Kenya's minister of home affairs, and all members of the Kenyan government delegation, Minister of State Joseph Murumbi 穆隆比, "Kelili" 克里里, "Kiilu" 基伊卢 and "Odero" 奥德罗, with Odinga's private secretary "Otino" 奥蒂诺, and talks with them. Chen Yi 陈毅 and Home Affairs Minister Zeng Shan 曾山 are present, with Kenya's embassy counselor "Kailuo" 凯罗.
+    n: '[[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/). See [[cal.1964-05-05.china-leadership]]. Names: Mao Zedong, Chen Yi, Zeng Shan, Murumbi. Check: the day and the place; the paper''s dispatch of the 10th gives neither, and [[w.chen-yi-nianpu]], 1028, enters it under May 10 without hour or place, as [[cal.1964-05-05.china-leadership]] records; the delegation was at Shanghai from May 8 to the morning of May 10 ([[cal.1964-05-08.china-leadership-9]]), and Mao at Shanghai on May 9 ([[cal.1964-05-09.china-leadership-5]]) and on his train from May 10. And the other Kenyans'' names in Latin letters; the paper gives characters only.'
+    tags: [polity:prc, polity:ke, name:mao-zedong, name:chen-yi, name:zeng-shan, name:murumbi-joseph]
+  - id: cal.1964-05-10.china-zhou-foreign
+    when: May 10
+    date: '1964-05-10'
+    place: peking
+    thread: china-zhou-foreign
+    also: [china-foreign]
+    c: Peking 北京, afternoon. Zhou Enlai 周恩来 and Chen Yi 陈毅 hold talks with Odinga and Minister of State Joseph Murumbi 穆隆比 in a friendly atmosphere. Zeng Shan 曾山, Ye Jizhuang 叶季壮, Ji Pengfei 姬鹏飞, Fang Yi 方毅 and Lu Xuzhang 卢绪章 sit in for China; for Kenya Ambassador Henry Muli 亨利·穆利, "Kelili", "Kiilu", "Odero" and "Otino".
+    n: '[[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/). The words: 今天下午 (May 11, 1964, 1). See [[cal.1964-05-05.china-leadership]]. Names: Zhou Enlai, Chen Yi, Zeng Shan, Ye Jizhuang, Ji Pengfei, Fang Yi, Lu Xuzhang, Murumbi.'
+    tags: [polity:prc, polity:ke, name:zhou-enlai, name:chen-yi, name:zeng-shan, name:ye-jizhuang, name:ji-pengfei, name:fang-yi, name:lu-xuzhang, name:murumbi-joseph]
+    time_range:
+      - 1964-05-10T04:00Z
+      - 1964-05-10T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-10.china-army
+    when: May 10
+    date: '1964-05-10'
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    c: Peking 北京, evening. He Long 贺龙 and his wife give a banquet to see off Indonesia's minister of sport Maladi and his wife. He congratulates Maladi on ending the talks with Rong Gaotang and Huang Zhong and signing the communique, which sets out the common stand against the International Olympic Committee's monopoly of international sport and its political plots against the Games; Maladi thanks China for the welcome and hopes the Chinese athletes press on. Li Da 李达, Lu Han, Rong Gaotang, Huang Zhong, Vice Foreign Minister Han Nianlong 韩念龙, Ma Yuehan, Sa Kongliao 萨空了 and athletes of the first Games sit with them; Lt. Col. "Daermonuo" 达尔莫诺 and Ambassador Djawoto 查禾多 and his wife are guests.
+    n: '[[w.renmin-ribao]], [May 11, 1964, 3](https://cn.govopendata.com/renminribao/1964/05/11/3/). The words: 今晚 (May 11, 1964, 3). See [[cal.1964-05-09.china-army]]. Names: He Long, Rong Gaotang, Huang Zhong, Li Da, Han Nianlong, Sa Kongliao.'
+    tags: [polity:prc, polity:id, name:he-long, name:rong-gaotang, name:huang-zhong, name:li-da, name:han-nianlong, name:sa-kongliao]
     time_range:
       - 1964-05-10T11:00Z
       - 1964-05-10T14:00Z
