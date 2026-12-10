@@ -414,6 +414,15 @@ ops:
 - cite:
     id: cal.1964-01-02.china-leadership-2
     item: '[[w.renmin-ribao]], [Jan. 3, 1964, 3](https://cn.govopendata.com/renminribao/1964/01/03/3/)'
+- edit:
+    id: cal.1964-01-02.china-leadership-9
+    base: 6209cb1d
+    set:
+      time_range:
+      - 1964-01-02T04:00Z
+      - 1964-01-02T10:00Z
+      time_band: afternoon
+      time_zone: Asia/Shanghai
 - cite:
     id: cal.1964-01-02.china-leadership-9
     item: '[[w.renmin-ribao]], [Jan. 3, 1964, 1](https://cn.govopendata.com/renminribao/1964/01/03/1/)'
@@ -427,7 +436,13 @@ ops:
     item: '[[w.renmin-ribao]], [Jan. 3, 1964, 1](https://cn.govopendata.com/renminribao/1964/01/03/1/)'
 - check:
     id: cal.1964-01-02.china-leadership-9
-    text: 'Check: the hour: the paper gives 今天下午 (Jan. 3, 1964, 1), and the entry carries no time field.'
+    text: 'Check: the hour: the paper gives 今天下午, the afternoon (Jan. 3, 1964, 1), and the entry now carries that band only.'
+- names:
+    id: cal.1964-01-02.china-leadership-9
+    add:
+    - Wu Defeng
+    tags:
+    - name:wu-defeng
 - cite:
     id: cal.1964-01-07.china-leadership-2
     item: '[[w.renmin-ribao]], [Jan. 9, 1964, 1](https://cn.govopendata.com/renminribao/1964/01/09/1/)'
@@ -836,3 +851,35 @@ ops:
       - 1963-10-01T14:00Z
       time_band: evening
       time_zone: Asia/Shanghai
+- add:
+    entry:
+      id: cal.1964-07-07.china-propaganda
+      when: July 7
+      date: '1964-07-07'
+      place: peking
+      thread: china-propaganda
+      c: Peking 北京. *Renmin ribao* prints an editor's note 编者按 with its report from the Nanliu brigade 南柳大队, Jiang County 绛县, Shanxi, on the training of revolutionary successors. The note says the question was raised by Mao Zedong; that it is whether the
+        fate of the Party and state stays in proletarian revolutionaries' hands and the sons and grandsons keep to the Marxist-Leninist road; and that this is a plan for a thousand and ten thousand years. It recalls the paper's report of July 4 on the
+        Yidu River brigade 一渡河大队 in Huairou County, says the paper will go on printing typical accounts from counties, communes, factories, offices and schools, and asks for help in the work.
+      n: '[[w.renmin-ribao]], [July 7, 1964, 1](https://cn.govopendata.com/renminribao/1964/07/07/1/). The words: 编者按 (July 7, 1964, 1). Names: Mao Zedong. See [[cal.1964-07-07.china-leadership]]. To check: the July 4 report and commentary (July 4, 1964,
+        2). Check: the writer of the note; the paper prints no byline; the hour.'
+      tags:
+      - polity:prc
+      - name:mao-zedong
+- add:
+    entry:
+      id: cal.1964-05-02.china-army
+      when: May 2
+      date: '1964-05-02'
+      thread: china-army
+      also:
+      - defense
+      c: Off Wenling 温岭 County, Zhejiang 浙江. Fishermen and militia of the Gaoyan brigade 高岩大队, Gouhai 钩硼 commune, working in four motor sailing boats, Nos. 501 to 504, come on a small boat of three men dressed as fishermen about three nautical miles off.
+        They close on it twice, hook it, and hold it with the four boats until two more fishing boats come up. They take four agents of the Chiang Kai-shek regime's "Ministry of Defense special military intelligence office" prisoner, kill one, and capture
+        the boat, which was carrying armed agents to raid and sabotage. The paper says the same fishermen and militia destroyed an armed American-Chiang agent group on Sansuan Island 三蒜岛 in August 1963.
+      n: '[[w.renmin-ribao]], [July 4, 1964, 2](https://cn.govopendata.com/renminribao/1964/07/04/2/). The words: 今年五月二日 (July 4, 1964, 2). By Guo Shiqi 郭世启, "Fishermen destroy the enemy at sea" 《渔民海上歼敌记》. The paper reports it two months on, giving the
+        morning. Check: the hour; the Taiwan side''s record; the day of the August 1963 action; the byline names.'
+      tags:
+      - polity:prc
+      - polity:roc
+      - ok:fields-time
