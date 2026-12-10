@@ -330,6 +330,7 @@ Where two rulings disagree and no later one settles it, both are kept and the di
 
 - Every phonetic transliteration a line gives with its characters is quoted, the Burmese names among them ("Wu Ai Mao"), so the characters show. A Chinese person's name is plain roman before the characters ("tank commander Li Weibin 李维斌").
 - A person outside the PRC whom a Chinese source names only in characters, with no Latin form on the page, takes the quoted Pinyin reading and a Check asking for the name in Latin letters (R19a).
+- Japanese and Korean names given only in characters are no exception (the owner, Dec. 10, 2026: "I believe Japanese names given in characters in Chinese sources are spelled in pinyin unless and until we know their actual readings. That's what we do for Western names, which are much less ambiguous."). A Japanese or Korean reading goes into the line only with an authority that gives it for that person, cited: a source that names him in Latin letters, or in kana (a Japanese name) or hangul (a Korean name), a register, a reference work; a reading worked out from the characters is no authority. A reading from kana or hangul is romanized as the tree romanizes that language (the owner, Dec. 10, 2026: "But a source that gives them in hiragana or katakana would also resolve them, right?").
 - Where it applies: every line; `cjk.py`, STYLE 2a. To overrule: another mark, or the Burmese names unquoted.
 
 ## 78. R27: acts done before villagers keep "Made public" (Nov. 28, 2026; a default)
