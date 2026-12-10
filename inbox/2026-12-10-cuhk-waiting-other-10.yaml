@@ -1489,6 +1489,7 @@ ops:
       - polity:be
       - polity:al
       - ok:name-untagged
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-09-30.burma
@@ -1682,9 +1683,10 @@ ops:
       follows:
       - cal.1963-10-05.china-united-front
       c: Peking 北京. After Lin Feng's reception, the NPC Standing Committee's office gives an evening party for all members of the minority visiting groups.
-      n: '[[w.renmin-ribao]], [Oct. 6, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/06/2/). The words: 接见以后 (Oct. 6, 1963, 2). See [[cal.1963-10-05.china-united-front]].'
+      n: '[[w.renmin-ribao]], [Oct. 6, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/06/2/). The words: 接见以后 (Oct. 6, 1963, 2). See [[cal.1963-10-05.china-united-front]]. Names: Lin Feng.'
       tags:
       - polity:prc
+      - name:lin-feng
       time_range:
       - 1963-10-05T11:00Z
       - 1963-10-05T14:00Z
@@ -1698,9 +1700,10 @@ ops:
       place: shanghai
       thread: china-foreign
       c: Shanghai 上海. Before Wang Yuxian's banquet, Vice Mayor Jin Zhonghua 金仲华 meets all members of the medical delegations of Burma, Indonesia, Japan, Mongolia, Nepal and Pakistan and talks with them.
-      n: '[[w.renmin-ribao]], [Oct. 6, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/06/4/). The words: 四日晚; 宴会前 (Oct. 6, 1963, 4). Names: Jin Zhonghua.'
+      n: '[[w.renmin-ribao]], [Oct. 6, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/06/4/). The words: 四日晚; 宴会前 (Oct. 6, 1963, 4). Names: Wang Yuxian, Jin Zhonghua.'
       tags:
       - polity:prc
+      - name:wang-yuxian
       - name:jin-zhonghua
       time_range:
       - 1963-10-04T11:00Z
@@ -1733,8 +1736,8 @@ ops:
     item: '[[w.renmin-ribao]], [Oct. 6, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/06/1/)'
 - add-words:
     id: cal.1963-10-05.china-leadership-5
-    after: and tours it
-    words: ' with Li Xiannian 李先念, Bo Yibo 薄一波, Guo Moruo 郭沫若 and others, Ishibashi Tanzan 石桥湛山 and others of the exhibition with them'
+    after: end
+    words: ' Li Xiannian 李先念, Bo Yibo 薄一波 and Guo Moruo 郭沫若 tour it with him, guided by Ishibashi Tanzan 石桥湛山 and others of the exhibition.'
     item: '[[w.renmin-ribao]], [Oct. 6, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/06/1/)'
 - names:
     id: cal.1963-10-05.china-leadership-5
