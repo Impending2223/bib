@@ -1,0 +1,95 @@
+patch: 2026-12-09-small-readings-y2
+by: Claude (Sonnet), small readings part Y2, persons named by characters alone (the Drive, then the web)
+ops:
+- add:
+    entry:
+      id: cal.1960-01-06.laos-9
+      when: Jan. 6
+      date: '1960-01-06'
+      place: vientiane
+      thread: laos
+      c: Tuomioja resumes his duties at Vientiane as the UN Secretary-General's Personal Representative.
+      n: '[[w.tuomioja-letter-to-dag-hammarskjold]], [para. 1](https://weburn.kb.se/handskrifter/555/004351555,7000007.pdf) (file p. 4; "I resumed my duties in Vientiane on Wednesday, 6 January"; marked "personal and confidential"). Check: when the letter was made public. Names: Tuomioja.'
+      tags: [name:tuomioja-sakari-severi]
+- add:
+    entry:
+      id: cal.1960-01-07.laos-10
+      when: Jan. 7
+      date: '1960-01-07'
+      place: vientiane
+      thread: laos
+      c: Dinner at the American Embassy, Vientiane. Ambassador Smith tells Tuomioja he is very critical of the military and of the CDIN, Khamphan Panya in particular, but expects the situation to stay quiet for several weeks. He stresses close cooperation among Australia, France, Britain, the United States and the United Nations in advising Laos, and the urgency of the rural teams Heurtematte proposed for the UN program.
+      n: '[[w.tuomioja-letter-to-dag-hammarskjold]], [para. 4](https://weburn.kb.se/handskrifter/555/004351555,7000007.pdf) (file p. 4; "At dinner yesterday at the American Embassy"; marked "personal and confidential"). Check: when the letter was made public. Names: Khamphan Panya, Tuomioja.'
+      tags: [name:khamphan-panya, name:tuomioja-sakari-severi]
+- add:
+    entry:
+      id: cal.1960-01-08.laos-7
+      when: Jan. 8
+      date: '1960-01-08'
+      place: vientiane
+      thread: laos
+      c: The King receives Tuomioja and Jakhelln in audience.
+      n: '[[w.tuomioja-letter-to-dag-hammarskjold]], [para. 3](https://weburn.kb.se/handskrifter/555/004351555,7000007.pdf) (file p. 4; "I was received in audience by the King this morning, together with Jakhelln"; the substance is in Tuomioja''s cablegram no. 23, not in the letter; marked "personal and confidential"). To check: Tuomioja''s cablegram no. 23. Check: when the letter was made public. Names: Tuomioja.'
+      tags: [name:tuomioja-sakari-severi]
+      time_range:
+        - 1960-01-07T23:00Z
+        - 1960-01-08T05:00Z
+      time_band: morning
+      time_zone: Asia/Vientiane
+      range_basis: record
+- add:
+    entry:
+      id: cal.1960-01-08.laos-8
+      when: Jan. 8
+      date: '1960-01-08'
+      place: vientiane
+      thread: laos
+      c: The King receives the French Ambassador, Gassouin. By Gassouin's account to Tuomioja, the King says he has told the new government to hold elections as soon as possible.
+      n: '[[w.tuomioja-letter-to-dag-hammarskjold]], [para. 3](https://weburn.kb.se/handskrifter/555/004351555,7000007.pdf) (file p. 4; the French Ambassador, "who was also received by him today", told Tuomioja what the King had said; marked "personal and confidential"). Check: when the letter was made public. See [[cal.1960-01-08.laos-7]]. Names: Gassouin, Tuomioja.'
+      tags: [name:gassouin-olivier, name:tuomioja-sakari-severi]
+- add:
+    entry:
+      id: cal.1960-01-08.laos-9
+      when: Jan. 8
+      date: '1960-01-08'
+      place: vientiane
+      thread: laos
+      c: Heurtematte, whose work for the UN program in Laos Tuomioja praises, leaves Vientiane.
+      n: '[[w.tuomioja-letter-to-dag-hammarskjold]], [para. 4](https://weburn.kb.se/handskrifter/555/004351555,7000007.pdf) (file p. 4; "He left Vientiane today"; Tuomioja''s letter to Cordier of the same day says "this afternoon"; marked "personal and confidential"). Check: when the letter was made public; Heurtematte''s office and first name. See [[cal.1960-01-07.laos-10]]. Names: Tuomioja.'
+      tags: [name:tuomioja-sakari-severi]
+      time_range:
+        - 1960-01-08T05:00Z
+        - 1960-01-08T11:00Z
+      time_band: afternoon
+      time_zone: Asia/Vientiane
+      range_basis: record
+- add-words:
+    id: cal.1960-01-04.laos
+    after: end
+    words: Sounthone's decision of the same day names the secretariat's members, Phouangpheth Phanareth its head, Bouavan Norasing his deputy, Lien Pravongviengkham and Samlith Ratsaphong.
+    item: '[[w.tuomioja-letter-to-dag-hammarskjold]], [enclosure no. 5, p. A-1](https://weburn.kb.se/handskrifter/555/004351555,7000007.pdf) (the *Lao Presse* of Jan. 6, 1960, file p. 12; the decision no. 1 of Jan. 4, signed by Sounthone Pathammavong, and Phoumi''s notice of the same date to the ministries)'
+- names:
+    id: cal.1960-01-04.laos
+    add: [Sounthone]
+    tags: [name:sounthone]
+- edit:
+    id: cal.1960-01-07.laos-6
+    base: 991d115b
+    kind: reword
+    set:
+      c: Vientiane radio says the Royal Army general staff has named the members of a general secretariat 总秘书处 over the ministries' business, its head Phouangpheth Phanareth 冯非特 (secretary-general in the Chinese). It has told the provincial governors that while the staff carries out the task of ruling the country the provinces are under army leadership and all work is decided by it, and that they are to 'strengthen surveillance and repression' of groups that use the moment to cause disorder.
+      n: '[[w.tuomioja-letter-to-dag-hammarskjold]], enclosure no. 5, [*Lao Presse*, Jan. 6, 1960](https://weburn.kb.se/handskrifter/555/004351555,7000007.pdf), at A-1 (file p. 12; the decision of Jan. 4 naming Phouangpheth Phanareth head of the Secretariat General, Bouavan Norasing deputy head, and Lien Pravongviengkham and Samlith Ratsaphong members). Xinhua, "老挝成立“临时政府”" ("Laos sets up a "provisional government""), [*Renmin ribao* 人民日报, Jan. 8, 1960](https://cn.govopendata.com/renminribao/1960/01/08/6/), at 6. See [[cal.1960-01-04.laos]]. To check: [[w.tuomioja-letter-to-dag-hammarskjold]], enclosure no. 6 (the letter to the governors, *Lao Presse*, Jan. 7).'
+    settles:
+      - 'Check: the name.'
+- edit:
+    id: cal.1962-12-12.china-leadership
+    base: 4c0e5567
+    kind: reword
+    set:
+      c: Yangfeng Jiadao 养蜂夹道, 4:30 p.m. Deng Xiaoping 邓小平 talks with Japanese Communists and gives them a dinner, to 7:30; Ii Yashirō 伊井弥四郎 of the Secretariat and four Central Committee members, Hirai Nobuyuki 平苇信行, Fukatani Susumu 深谷进, Nishiyakata Hitoshi 西馆仁 and Okamoto Hiroyuki 冈本博之. Yang Shangkun 杨尚昆 there.
+      n: '[[w.yang-shangkun-riji]], II, 232 (Dec. 12, 1962; note 1: the five); [[w.deng-xiaoping-nianpu-1904]], III, 1736–1737 (Dec. 12, 1962; afternoon; Deng sees the JCP delegation under Ii Yashirō and gives a dinner; on the differences in the movement and the CCP delegations at the Hungarian, Bulgarian, Czechoslovak and Italian congresses); [[w.peng-zhen-nianpu-1902]], IV, 231 (Dec. 12, 1962; Peng Zhen, with Deng Xiaoping, Yang Shangkun, Liao Chengzhi, Liu Ningyi and others, meets and gives a dinner for the Japanese Communist Party''s delegation under Ii Yashirō, secretary of its Secretariat). The words: 4时半……6时半宴会……7时半完毕 (II, 232). The readings: [[w.rhee-impact-of-the-sino]], 345 (Ii Yashirō and "Hiraashi Nobuyuki" among the ten of the Secretariat elected at the Eighth Congress, 1961), 403 (Okamoto "Hiroshige", 岡本博之, Central Committee, Eighth Congress), 404 (Nishiyakata Hitoshi 西舘仁; Hirai Nobuyuki 平葦信行, both Central Committee, Eighth Congress), 405 (Fukatani Susumu 深谷進, Central Committee, Eighth Congress; the characters in the appendix are the author''s handwriting). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Check: the readings are one thesis''s, and the thesis is not steady on two: its text (345) has Hiraashi where its appendix (404) has Hirai, and for 岡本博之 it has Hiroshige (403) and Hironobu (345, 363) where the Japanese Wikipedia gives Okamoto Hiroyuki (b. 1909, economist, head of the party school), the form used here; Nishiyakata for 西舘 is read from the thesis alone (the usual reading of the surname elsewhere is Nishidate); the Japanese Wikipedia page on the Eighth Congress gives the characters of the Secretariat without readings. Names: Deng Xiaoping, Yang Shangkun, Ii Yashiro.'
+    settles:
+      - 'Check: the four Central Committee members'' names in Hepburn'
+- check:
+    id: cal.1960-01-06.south-asia
+    text: 'Check: the five new ministers. The English Wikipedia list of the Dahanayake cabinet (read Dec. 10, 2026; incomplete, mostly undated) has R. E. Jayatilaka (transport and works, Dec. 9, 1959 to Mar. 20, 1960) and Layard Jayasundera (local government and housing, to Dec. 31, 1959; internal security from Jan. 20, 1960), whose names sound like 鲁·伊·加雅蒂拉卡 and 拉亚德·贾亚桑德腊; nothing read gives the other three, or ties these two to the day. The Wikipedia article on Marikkar gives his dismissal as Jan. 4, 1960, not Jan. 6. A dated list (Hansard, the Ceylon *Daily News*) settles the names and the day.'
