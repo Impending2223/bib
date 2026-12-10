@@ -378,3 +378,11 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 166. Liu Shaoqi's instruction after Xilou is dated "Feb., after the 23rd" (Dec. 10, 2026). Open.
 
 - The default, taken by the Opus audit of CUHK run waiting-jin (Jin, *Chen Yun zhuan* III, 1322 and n.1): the book gives no day for Liu's instruction that the Finance Group decide, not advise; it is placed after the Xilou meeting (Feb. 21-23, 1962), as `cal.1962-02.china-retreat-1962-2`, with a Check that it may fall in March or April. Where it applies: this entry.
+
+## 167. Weather reports and flight boards in the *Lao Presse* are not entries (Dec. 10, 2026). Open.
+
+- The default, taken by the Opus audit of small readings Y5 (`notes/leftovers/small-readings-y5-audit.md`): a daily weather report is "a remark on the weather" and a board of flights is "the routine of a day" (the reader's brief, R18), so neither is entered. Every other item of the paper the reader passed over was tested against R18 and entered (the road accidents, the song contest final, the radio licence notice and others). Applies to the *Lao Presse* issues read in the Hammarskjöld files (parts Y4 to Y7 and after). If the owner overrules it, the weather and flight items of those issues go to a reader.
+
+## 168. Three defaults of the waiting-other-3 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-3 (`notes/leftovers/cuhk-waiting-other-3-audit.md`), each for one entry: the greetings sent to the congress of June 1964 by several bodies stay one month-dated entry; Luo Ruiqing's meeting with the Laotian health minister and his banquet for him (Dec. 19, 1963) stay one entry; Zhang Wei 张维, the scientist, is left untagged (`ok:name-untagged`) until he has a key of his own, since `zhang-wei` is another man.
