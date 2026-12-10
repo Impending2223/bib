@@ -514,17 +514,20 @@ entries:
     date: '1960-03-02'
     place: montevideo
     thread: latin-america-trip
-    c: 'Uruguay: in Montevideo, police tear gas against students on the route, Mar. 2; the address to the Congress. The Declaration of Montevideo, Mar. 3.{2} Home by Puerto Rico, Mar. 7.{3}'
+    c: 'Uruguay: in Montevideo, police tear gas against students on the route, Mar. 2;{4} the address to the Congress. The Declaration of Montevideo, Mar. 3.{5} Home by Puerto Rico, Mar. 7.{3}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: 'Address Before a Joint Session of the National Congress of Uruguay, [1960–61 Pub. Papers 267](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=319) (Mar. 2, 1960); The Declaration of Montevideo, [1960–61 Pub. Papers 275](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=327) (Mar. 3). [[w.eisenhower-white-house-years]], 533 (the return from Puerto Rico, less than two weeks before Mar. 17; not the day). Check: Montevideo. See [[cal.1960-02-23.latin-america]]. Names: Eisenhower.'
+      '4': '2'
+      '5': '2'
+    n: 'Address Before a Joint Session of the National Congress of Uruguay, [1960–61 Pub. Papers 267](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=319) (Mar. 2, 1960); The Declaration of Montevideo, [1960–61 Pub. Papers 275](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=327) (Mar. 3). [[w.eisenhower-white-house-years]], 533 (the return from Puerto Rico, less than two weeks before Mar. 17; not the day); [[w.eisenhower-white-house-years]], 530 (police tear gas on a crowd of perhaps a hundred demonstrators at a university, not "students on the route"; the motorcade). Check: Montevideo. See [[cal.1960-02-23.latin-america]]. Names: Eisenhower.'
     src:
       c: 3448e703
       rows:
-        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=319: 2, 3'
-        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=327: 2, 3'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=319: 4, 5, 3'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=327: 4, 5, 3'
         - 'w.eisenhower-white-house-years 533: 3'
+        - 'w.eisenhower-white-house-years 530: 4'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960-03-02.crime-and-hijacking-chessman
     when: Mar. 2
@@ -1077,6 +1080,24 @@ entries:
     c: The U.S.S.R. presents an aide-mémoire to the U.K., local sources say, calling it "absolutely essential" for the Geneva co-chairmen to get in touch with the Lao Government to win the release of the jailed Neo Lao Hak Xat leaders, and "desirable" for an ICC representative to be admitted to Laos to discuss the Commission's return. A draft co-chairmen's message to the Laos Government is attached.
     n: 'Zellweger to Hammarskjöld, Vientiane, Mar. 11, 1960, [para. 4](https://weburn.kb.se/handskrifter/555/004351555,7000030.pdf#page=5) (file p. 5; the account from local informed sources, reproduced from memory with leave to pass it on). Check: the Soviet text, not in the file; the place of delivery.'
     tags: [ok:fields-place]
+  - id: cal.1960-03-02.latin-america-trip-7
+    when: Mar. 2
+    date: '1960-03-02'
+    place: montevideo
+    thread: latin-america-trip
+    c: Police use tear gas on a small crowd of demonstrators, perhaps a hundred, at a university in Montevideo; some throw tin cans from the roof.
+    n: '[[w.eisenhower-white-house-years]], 530 (the number; the cans; "the remaining traces" of the gas as the motorcade passed). See [[cal.1960-03-02.latin-america-trip]]. Check: the hour; the Public Papers and the press for the university and the day.'
+  - id: cal.1960-03-02.latin-america-trip-8
+    when: Mar. 2
+    date: '1960-03-02'
+    place: montevideo
+    thread: latin-america-trip
+    follows:
+      - cal.1960-03-02.latin-america-trip-6
+      - cal.1960-03-02.latin-america-trip-7
+    c: Eisenhower's motorcade in Montevideo, three miles, hundreds of thousands along the route; he rides through the traces of the tear gas.
+    n: '[[w.eisenhower-white-house-years]], 530. See [[cal.1960-03-02.latin-america-trip]]. The order: after [[cal.1960-03-02.latin-america-trip-6]], the book, 530: the touchdown at two o''clock, then the motorcade; after [[cal.1960-03-02.latin-america-trip-7]], as he rides through "the remaining traces" of the gas. Names: Eisenhower. Check: the hour.'
+    tags: [name:eisenhower-dwight-d]
   - id: cal.1960-03-03.voting-rights
     when: Mar. 3
     date: '1960-03-03'
@@ -17858,3 +17879,11 @@ entries:
     c: The U.S. Ambassador acknowledges the Army's capacity for another coup.
     n: 'Zellweger to Hammarskjöld, Vientiane, Apr. 8, 1960, [para. 2](https://weburn.kb.se/handskrifter/555/004351555,7000031.pdf#page=4) (file p. 4; "last month"; Hammarskjöld papers, Royal Library, Stockholm). Names: Smith. Check: the day; to whom.'
     tags: [name:smith-horace-h]
+  - id: cal.1960-03-02.latin-america-trip-9
+    when: Mar., after the 2nd
+    date: 1960-03
+    at: after 1960-03-02
+    place: montevideo
+    thread: latin-america-trip
+    c: All the Montevideo newspapers but the Communist press condemn the demonstration.
+    n: '[[w.eisenhower-white-house-years]], 530. See [[cal.1960-03-02.latin-america-trip]]. Check: the day and the papers; the book gives neither.'
