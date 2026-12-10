@@ -7790,12 +7790,16 @@ entries:
       - peking
       - shanghai
     thread: china-mao
-    c: Mao leaves Peking by train for Shanghai. He spends the next eight months alternating between Shanghai and a few other cities of the lower Yangtze, Hangzhou and Wuhan among them. He will not set foot in Peking again until mid-July.
-    n: '[[w.macfarquhar-maos-last-revolution]], 19. Made public: [[w.jianshe-wenge-shiqi-mao-zedong]], no. 1 (2005), 24–30; no. 2 (2005), 44–49 (*Dangde wenxian*; marking not seen; cited by [[w.macfarquhar-maos-last-revolution]], 19 n.18, for the tours). To check: [[w.mao-zedong-yu-zhejiang]], 165–169 (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.17, for Mao''s villa at Hangzhou); [[w.jianshe-wenge-shiqi-mao-zedong]], no. 1 (2005), 24–30; no. 2 (2005), 44–49 (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.18). See [[cal.1965-11-10.china-leadership]]. Names: Mao Zedong. Check: the day. Check: whether [[w.mao-zedong-yu-zhejiang]], 165–169 (1993; n.17) prints Mao''s stays at Hangzhou of these months; if so, Made public: 1993.'
+    c: Mao leaves Peking by train for Shanghai. He spends the next eight months alternating between Shanghai and a few other cities of the lower Yangtze, Hangzhou and Wuhan among them.{2} He will not set foot in Peking again until mid-July.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.macfarquhar-maos-last-revolution]], 19; [[w.qian-xiangli-lishi-de-bianju]], 417 (the tour keeps Mao away from Peking more than half a year). Made public: [[w.jianshe-wenge-shiqi-mao-zedong]], no. 1 (2005), 24–30; no. 2 (2005), 44–49 (*Dangde wenxian*; marking not seen; cited by [[w.macfarquhar-maos-last-revolution]], 19 n.18, for the tours). To check: [[w.mao-zedong-yu-zhejiang]], 165–169 (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.17, for Mao''s villa at Hangzhou); [[w.jianshe-wenge-shiqi-mao-zedong]], no. 1 (2005), 24–30; no. 2 (2005), 44–49 (cited by [[w.macfarquhar-maos-last-revolution]], 19 n.18). See [[cal.1965-11-10.china-leadership]]. Names: Mao Zedong. Check: the day. Check: whether [[w.mao-zedong-yu-zhejiang]], 165–169 (1993; n.17) prints Mao''s stays at Hangzhou of these months; if so, Made public: 1993.'
     src:
       c: 777b4d17
       rows:
-        - 'w.macfarquhar-maos-last-revolution 19: all'
+        - 'w.macfarquhar-maos-last-revolution 19: 2, 3'
+        - 'w.qian-xiangli-lishi-de-bianju 417: 3'
     tags: [polity:prc, name:mao-zedong, vis:only:prc]
   - id: cal.1965-11.china-leadership-5
     when: Nov., after the 10th
@@ -8416,3 +8420,16 @@ entries:
       text:
         - 'Qian Xiangli (2008): the result was that many intellectuals who felt Wu Han wronged fell into the net ([[w.qian-xiangli-lishi-de-bianju]], 417).'
     tags: [polity:prc, name:jiang-qing, name:zhang-chunqiao]
+  - id: cal.1965-11.china-mao-2
+    when: Nov., after the 25th
+    date: 1965-11
+    at: after 1965-11-25
+    place: hangzhou
+    thread: china-mao
+    c: Mao Zedong 毛澤東, from Shanghai 上海, goes on to Hangzhou 杭州 and takes up quarters at the Liu Zhuang villa 劉莊別墅 on West Lake 西子湖.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 417. See [[cal.1965-11-13.china-leadership-5]]. Names: Mao Zedong. Check: the day; Qian says only that he went on "then," after reaching Shanghai on Nov. 19, and Mao is still at Shanghai on Nov. 25 ([[cal.1965-11-25.china-leadership-4]]).'
+    gloss:
+      title: Commentary
+      text:
+        - 'Qian Xiangli (2008): in the more than half a year Mao spent away from Peking on this tour, the whole country was turned upside down ([[w.qian-xiangli-lishi-de-bianju]], 417).'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, ok:fields-time]
