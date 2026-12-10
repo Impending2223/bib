@@ -195,17 +195,23 @@ ops:
     item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1238 and n.2'
 - add-words:
     id: cal.1961-01-08.china-leadership-8
-    after: and people cannot go on with a few feet of cloth and no rubber shoes.
+    after: 'Chen Yun 陈云, by letter to Li Fuchun 李富春: the meeting of the day before decided to cut capital construction, but the investment in viscose fiber and polyvinyl chloride should not be cut, since cotton and leather will not grow much for years, and people cannot go on with a few feet of cloth and no rubber shoes.'
     words: The investment in textiles and light industry is small; better to cut elsewhere.
     item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1238 and n.2'
 - cite:
     id: cal.1961-02-11.china-leadership-11
-    item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1236–37 and 1237 n.1'
+    item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1236–37 and 1237 n.1 (the afternoon; the Xingang passage)'
     on: the province and city work hard at Tianjin's 天津 Xingang 新港 so that imported grain can be unloaded at once.
-- cite:
+- follows:
     id: cal.1961-02-11.china-leadership-11
-    item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1236'
-    on: time
+    remove:
+    - cal.1961-02-11.china-leadership-10
+    why: 'the letter is of the afternoon ([[w.jin-chongji-chen-yun-zhuan]], III, 1236), the return to Peking of the evening ([[w.chen-yun-nianpu-xiuding]], III, 73)'
+- follows:
+    id: cal.1961-02-11.china-leadership-10
+    add:
+    - cal.1961-02-11.china-leadership-11
+    basis: 'the letter of the afternoon ([[w.jin-chongji-chen-yun-zhuan]], III, 1236), the return of the evening ([[w.chen-yun-nianpu-xiuding]], III, 73)'
 - add-words:
     id: cal.1961-02-11.china-leadership-11
     after: the province and city work hard at Tianjin's 天津 Xingang 新港 so that imported grain can be unloaded at once.
@@ -216,7 +222,7 @@ ops:
     item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1238–39 and 1239 n.1'
 - add-words:
     id: cal.1961-06-15.china-leadership-15
-    after: and more viscose fiber.
+    after: 'he proposes a "clothing small group" 穿衣问题小组 under a vice-chairman of the Planning Commission 国家计委 to study coke-oven by-products, North Korea''s 北朝鲜 vinylon process, a kapron 卡普隆 works of 5,000 tons a year in two years (two pairs of socks a townsman) and more viscose fiber.'
     words: 'This year''s cotton: some 50 million mu harvested, at most 17 or 18 million dan; 10 to 12 million dan to be bought, 2 million for export, about 10 million for use at home; the cotton fields to come back only with 1958''s grain crop.'
     item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1238–39 and 1239 n.1'
 - cite:
@@ -237,11 +243,7 @@ ops:
     - name:chai-shufan
 - cite:
     id: cal.1961-07-12.china-leadership-7
-    item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1278 and n.1 (the letter''s purpose: the three counties, double-cropped rice and spring wheat, the wish to report to Mao; not the two reports or the ten forums)'
-- cite:
-    id: cal.1961-07-12.china-leadership-7
-    item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1278'
-    on: time
+    item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1278 and n.1 (the morning; the letter''s purpose: the three counties, double-cropped rice and spring wheat, the wish to report to Mao; not the two reports or the ten forums)'
 - cite:
     id: cal.1961-07-27.china-leadership-9
     item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1279–80 and 1280 n.1 (the sows, the double-cropped rice, the private plots and "democracy"; not the pig manure or owning the mistakes)'
@@ -250,7 +252,7 @@ ops:
     item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1292–93 and 1293 nn.1–2 (the forum, its twelve sittings and those attending; the opening: a forum to learn, deciding nothing, no hats; the three questions; at Gao Yangwen''s report of Nov. 24 and 25, the fall in ore and its causes, and forests a matter of fifty or a hundred years; not the rest)'
 - add-words:
     id: cal.1961-11-24.china-leadership-5
-    after: Gao Yangwen 高扬文 attend.
+    after: 'Chen Yun 陈云 presides over the metallurgical industry forum 冶金工业座谈会, to Dec. 17, in twelve sittings, steel and iron first, then the nonferrous metals; Bo Yibo 薄一波, Yuan Baohua 袁宝华, vice-chairman of the State Economic Commission 国家经委, and the Ministry of Metallurgy''s 冶金部 Wang Heshou 王鹤寿, Lü Dong 吕东 and Gao Yangwen 高扬文 attend.'
     words: So do Xue Muqiao 薛暮桥, vice-chairman of the State Planning Commission 国家计委, the Ministry's vice-ministers Xu Chi 徐驰 and Liu Bin 刘彬, and the heads of the Anshan 鞍钢, Wuhan 武钢, Taiyuan 太钢, Shanghai 上钢, Xiangtan 湘钢 and Baotou 包钢 steel works.
     item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1292'
 - names:
@@ -292,7 +294,7 @@ ops:
     - name:liao-luyan
 - add-words:
     id: cal.1961-04-04.china-leadership-11
-    after: '"if anyone wants to expel you from the Party, come to me."'
+    after: 'speak without fear of "left" or right: "if anyone wants to expel you from the Party, come to me."'
     words: 'To Wang Daohan 汪道涵, vice-minister of the First Ministry of Machine Building 第一机械工业部, on the 10th, asked to give the country''s own capacity truly: since his return to work some speak without bite for fear of error; speak fully, and if anyone calls it rightist, he will answer for it.'
     item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1304 and n.2'
 - check:
