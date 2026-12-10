@@ -733,3 +733,41 @@ The patch `inbox/2026-12-10-li-zhisui-2j.yaml` was corrected in place; the note 
 Nothing on English 437–43 or Chinese 419–27 is left unentered or uncited. English 425–36 (the Shixi months) was read and its events found already in the calendar: `cal.1965-07.china-four-cleanups` and the entries after it hold the village's poverty, the film, the clothes, the class labels. Chinese 412–15 were read and agree with the English and the tree. Out of the span: none.
 
 **Leads.** The Chinese edition names the village where Wang was based as 後田村; its name in Latin letters is not given by either edition (a Check on the entry).
+
+## Audit of Reader 2k (Dec. 10, 2026; Opus; note `notes/leftovers/li-zhisui-2k-audit.md`)
+
+The patch `inbox/2026-12-10-li-zhisui-2k.yaml` was corrected in place; the note gives every change with its page. English 425–43 and Chinese 412–27 were read again. Some statements in the Reader 2k section above do not hold.
+
+**The new entries hold**, with these corrections. The Shixi reading (`cal.1966-01-01.china-hai-rui`) keeps "By Jan. 1"; its Check now gives both bounds (after Nov. 10, 1965; before Li left Shixi on the morning of Jan. 1, 437), and its link to the Peking reprint now names an entry. It does not repeat 2j's entry: 2j's is Mao's promotion of Hai Rui, this is Li's reading. Wang's summons (`cal.1965-11.china-four-cleanups`) takes `at: before 1965-11-01`, the house rule for "Nov., early"; Yang Shangkun's diary, with Wang at Peking by Nov. 2, bears out the English's early November against the Chinese end of November, and the Check says so. The navy papers (`-28`) are a distinct act from `-27` and `-23`; the merger keeps it. "Dec., end" with `at: before 1965-12-21` is the house rule for "end" on both `-27` and `-28`, and is not changed. The New Year's walk names the village, Houtian 後田 (Chinese 422–23), and the reader's lead on its name is dropped.
+
+**The day of Jan. 1, 1966.** `cal.1966-01-01.china-mao` held several acts under the hour of 3 a.m., among them the officer's arrival at the village, which Li puts after the morning walk (437). It is split (R25b): the summons and the calls keep the id and the hour; the arrival and the departure are `cal.1966-01-01.china-mao-2`, which follows the walk. The Chinese (423) names the officer, Zhang Zhenhe 張鎮和, and has the provincial office call Qianshan county, a variant.
+
+**Already in, now cited or corrected.** `cal.1965-12.china-leadership-27` takes Chinese 419–20 and two added clauses (Wang named in Yang's place, 433; Yang moved to Guangdong, Chinese 419). `cal.1965.china-leadership-14` takes English 436 and Chinese 422 (Luo's message through Liu Yalou, as Wu Faxian charged it). `cal.1965.china-army` takes Chinese 421–22 and a Check: both editions tell Luo's outburst as part of Wu Faxian's charges. The Check on `cal.1965-12-01.china-leadership` now cites both editions for Mao's siding with Ye Qun.
+
+**Passed over.** The reader's list had no rows, but three things on these pages were not entered, on no ground R18 gives. They wait for a Sonnet reader: Liu Yalou, gravely ill, telling Wu Faxian of Luo's four points (Chinese 422; English 436); the drive of Jan. 1 to Nanchang with the meal at the Shangrao guesthouse (English 438; Chinese 423); and the glosses for Li's later judgments on English 425–29, 433–35 and 438 (Chinese 413–15, 419–20).
+
+**Leads.** None.
+
+## Reader 2l: the items the 2k audit left (Dec. 10, 2026; Sonnet; patch `inbox/2026-12-10-li-zhisui-2l.yaml`; held ops `inbox/held/2026-12-10-li-zhisui-2l-after-2k.yaml`; note `notes/leftovers/li-zhisui-2l.md`)
+
+**Pages read.** English printed pp. 425–29, 433–38 (text layer; PDF page = printed plus 52, checked at 429 and 436). Chinese pp. 411–15, 419–24, as page images (PDF page 236 = 410–11, 237 = 412–13, 238 = 414–15, 240 = 418–19, 241 = 420–21, 242 = 422–23, 243 = 424–25; the even page is on the right). The calendar was searched for Liu Yalou, Wu Faxian, "four points", the Shixi entries, `china-mao`, and the glosses already on entries that cite these pages.
+
+**Entered (1).** `cal.1965.china-luo-ruiqing`: Liu Yalou, gravely ill, tells Wu Faxian of Luo's four points for Ye Qun, "1965, before May" (Liu died May 7). The four points are the Chinese edition's (421–22); the English (436) gives the gist and does not say Liu was ill or told Wu. It is Wu's charge as Li gives it. Distinct from `cal.1965.china-leadership-14` (Luo's message) and from `cal.1965-12-08.china-leadership` (the Shanghai meeting, which already has Wu say Liu told him the same); the merge flags it as a possible duplicate of the year's china-luo-ruiqing entries: `./bib resolve cal.1965.china-luo-ruiqing --take keep`.
+
+**Glosses (R19b), by edit (7 entries).** `cal.1965-07.china-leadership-5` (the mission "wrong", "absurd"; Chinese 411); `cal.1965-07.china-four-cleanups-7` (Great Leap talk "ridiculous"; Chinese 413); `-9` (corruption at team level "absurd"; Chinese 413–14); `-10` ("tragic farce", "obviously unfair"; the Chinese has no "farce", it has 瘋狂 and 荒謬不公, 414–15); `-12` (Mao's class struggle, "powerless"; depression, alienation, dissatisfaction, silence; Chinese 415); `cal.1966-01-02.china-mao-3` (the new staff, "vaguely uncomfortable"; Chinese 424). The audit's list was partly met already: Luo "never in any real sense disloyal" and "not a good omen" are in the gloss of `cal.1965-12-08.china-leadership`; Peng Zhen's loyalty, `cal.1963.china-leadership-36`; June 1964, `cal.1964-06-16.china-leadership`; "most far-ranging shakeup", `-27`. The Dec. 8 gloss takes the Chinese parallel (420, 對毛絕無二心; 422, 惡兆) by an edit in the patch.
+
+**Register.** Row `zhang-zhenhe: {name: Zhang Zhenhe, chars: 張鎮和, polity: prc}` added to `sources/people.yaml` (ruling 172); the characters are as Chinese 412 and 423 print them. Tagged and named on `cal.1965-07.china-leadership-5` in the patch.
+
+**Held until the merge of 2k.** The drive of Jan. 1, 1966 (English 438; Chinese 423; the Chinese has the gravel road from Shangrao on, the English has the mud road go on after the meal), the tag on `cal.1966-01-01.china-mao-2`, and the glosses on `cal.1965-11.china-four-cleanups` (boredom, 433; Chinese 419) and `cal.1965-12.china-leadership-27` (fear for himself, 434; Chinese 420). Written out in the held file.
+
+**Disagreements kept.** English 438 and Chinese 423 on where the gravel road begins (in the held entry's Check).
+
+## Passed over (Reader 2l)
+
+No row passed over on any ground. The items above held for the 2k merge are not passed over; they are written and wait on the merge. Ruling 114's amendment (speeches at a sitting): none of these records is a sitting with speeches.
+
+**Leads.** None.
+
+## Audit of Reader 2l (Dec. 10, 2026; Opus; note `notes/leftovers/li-zhisui-2l-audit.md`)
+
+The patch `inbox/2026-12-10-li-zhisui-2l.yaml` was corrected in place (0 errors on patch-check), and the held ops in `inbox/held/2026-12-10-li-zhisui-2l-after-2k.yaml` were corrected in that file; the note says what is to be done with them once 2k merges. English 425–29 and 433–38 and Chinese 410–15 and 419–24 were read again. The new entry for Liu Yalou's telling of Wu Faxian holds; its first point now follows Chinese 422 ("everyone leaves the political stage sooner or later, Lin Biao too"), its note is in order, and it follows `cal.1965.china-leadership-14`. One gloss misquoted English 429 ("and still I remained silent"); corrected. The drive of Jan. 1 no longer repeats the arrival at Nanchang, which is `cal.1966-01-02.china-mao`. A Check on `cal.1965-07.china-leadership-5` asks for the Pinyin of the county the Chinese writes 鉛山縣 (412, 423) and the English Qianshan. The statement above that "No row passed over" does not hold: the winter halt of the team's field work (433; Chinese 419), Mao's sending Li Na with the team (Chinese 411), the cadres' children's slogan of 1966 (429; Chinese 415), and several of Li's judgments on 425–37 wait for a Sonnet reader; the note lists them. Ruling 114 as amended applies to `cal.1965-12-08.china-leadership`, a sitting with several speeches, which is left for the queued pass.

@@ -1,0 +1,40 @@
+patch: 2026-12-10-li-zhisui-2l-held
+by: 'Li Zhisui reader 2l: the ops that touch entries reader 2k adds or edits; held until the merge of 2026-12-10-li-zhisui-2k. Audited Dec. 10, 2026 (Opus; notes/leftovers/li-zhisui-2l-audit.md, "After the 2k merge"). Once "Merge 2026-12-10-li-zhisui-2k" is in git log: claim cal.1966-01-01.china-mao-3 in the ledger under 2026-12-10-li-zhisui-2l; replace each base FRESH with the rev ./bib show prints; move every op below into inbox/2026-12-10-li-zhisui-2l.yaml (the add first); run ./bib patch-check on the patch until 0 errors; delete this file.'
+ops:
+- add:
+    entry:
+      id: cal.1966-01-01.china-mao-3
+      when: Jan. 1
+      date: '1966-01-01'
+      place:
+      - shangrao
+      - nanchang
+      thread: china-mao
+      c: Houtian 後田 to Nanchang 南昌, by jeep, Li Zhisui, Wu Xujun and Wang Dongxing, in light rain on a slippery dirt road, the mud covering the windows. At Shangrao 上饒 they stop at the prefecture guesthouse 專區招待所 and eat; it being New Year's Day, the staff are home on holiday, and Zhang Zhenhe has some called in to cook. Then on toward Nanchang by a gravel road, faster. By Li Zhisui's account.
+      n: '[[w.zhisui-private-life-of-chairman]], 438 (all but the cooks called in; "a quick bite"; "the Shangrao guesthouse"). [[w.zhisui-mao-zedong-siren-yisheng]], 423 (停在專區招待所; 都放假回家了; 老張臨時叫了一些人來; 此後一路都是碎石子路). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966-01-01.china-mao-2]]. The arrival: [[cal.1966-01-02.china-mao]]. Names: Li Zhisui, Wu Xujun, Wang Dongxing, Zhang Zhenhe. Check: the English (438) has the mud road go on after the meal until a gravel road; the Chinese (423) has the gravel road from Shangrao on. Check: whether Zhang rode with the party; the Chinese (423) has 老張 call the cooks in at Shangrao.'
+      tags: [polity:prc, vis:only:prc, name:li-zhisui, name:wu-xujun, name:wang-dongxing, name:zhang-zhenhe]
+- follows:
+    id: cal.1966-01-01.china-mao-3
+    add: [cal.1966-01-01.china-mao-2]
+    basis: '[[w.zhisui-private-life-of-chairman]], 438 ("We never got to eat the dumplings"; "We set off in the rain")'
+- names:
+    id: cal.1966-01-01.china-mao-2
+    add: [Zhang Zhenhe]
+    tags: [name:zhang-zhenhe]
+- edit:
+    id: cal.1965-11.china-four-cleanups
+    base: FRESH
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Li Zhisui (1994): Li says that as weeks went by with Wang away, winter came cold and rainy and the work in the fields stopped: "My boredom, anxiety, and alienation grew" ([[w.zhisui-private-life-of-chairman]], 433). The Chinese edition has his days ever more tedious, 越形無聊, and his worry and estrangement deepening, 憂慮和疏離感加深 ([[w.zhisui-mao-zedong-siren-yisheng]], 419).'
+- edit:
+    id: cal.1965-12.china-leadership-27
+    base: FRESH
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Li Zhisui (1994): Li calls it "the most far-ranging and highest-level political shakeup" since the communists came to power. On the men struck, he says Mao''s "practice was always to hit at the middle levels first", and that Lu Dingyi''s difficulties were "almost inevitable" ([[w.zhisui-private-life-of-chairman]], 434–35).'
+        - 'Li Zhisui (1994): Li says he "immediately" wondered how the changes would affect him, since Luo Ruiqing and Yang Shangkun "had given the final approval" when he was brought on as Mao''s doctor, and that if their subordinates were purged "I might come under attack"; Wang Dongxing, his sponsor, was promoted: "Perhaps I would be safe. But I was uneasy" ([[w.zhisui-private-life-of-chairman]], 434). The Chinese edition has the same, and him still uneasy, 惶惶不安 ([[w.zhisui-mao-zedong-siren-yisheng]], 420).'
