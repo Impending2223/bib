@@ -628,3 +628,38 @@ The lead is not a lead. Li tells Mao's criticism of Wu Han's *Beggar Turned Empe
 The list was made by reading each English page named above for what it dates or records and looking for the entry. Nothing on those pages is passed over. Not read: the Chinese pages for English 441–42's other sentences beyond 426–27; the audit's own list had no others.
 
 **Leads.** The Chinese note at 440 says Ye Qun visited Mao twice, in November 1965 when Li was not present and again the time Li describes (Feb. 1966); to set against `cal.1966-02.china-mao-5` and the Nov. 1965 Hangzhou entries.
+
+## Audit of Reader 2h (Dec. 10, 2026; Opus; note `notes/leftovers/li-zhisui-2h-audit.md`)
+
+The patch `inbox/2026-12-10-li-zhisui-2h.yaml` was corrected in place; the note gives every change with its page. Some statements in the Reader 2h section above do not hold. The Chinese 紅軍 at 426 is the Red Turban army, so the editions agree there, and that Check is dropped. Wu Han's acceptance of the criticism is a second act, now in `cal.1966-01-09.china-mao-2`. The Chinese has Tian Jiaying's "sure sign" (450); it lacks only the guess at who gave the order. Li's "final draft" agrees with the tree on `cal.1965.china-hai-rui-2`, so that variant is removed. Ke Qingshi's death is on Chinese 426, not 427. One entry is added: the delegates' likening of Peng Dehuai to Hai Rui at the conference of January 1962 (`cal.1962-01.china-seven-thousand-8`; English 441, Chinese 426).
+
+**Names.** 逄 (Páng) and 逢 (Féng) are two characters, not variant forms. The scan of 460 does not show which is printed. Pang Xianzhi stays, on the English edition and the register row 逄先知.
+
+**Leads.** The Ye Qun note (440–41) is not a lead. It dates the second visit "early 1966", not February. Both visits are in the tree: `cal.1965-12-01.china-leadership`, and `cal.1966-02.china-mao-2` with `cal.1966-02.china-mao-5`. Each now cites the Chinese.
+
+**Waits for a Sonnet reader.** The items the note lists: Mao's talks with Wu Han on Ming history (441; 426), the Jiajing likening in the Chinese (426), English 442 on the play and the reprint, Chinese 447 on the July 8 letter's circulation, Chinese 462, and Chinese 451 n.2.
+
+## Reader 2i: the eight items the audit of 2h left for a Sonnet reader (Dec. 10, 2026; Sonnet; patch `inbox/2026-12-10-li-zhisui-2i.yaml`; held ops `inbox/held/2026-12-10-li-zhisui-2i-held.yaml`; note `notes/leftovers/li-zhisui-2i.md`)
+
+**Pages read.** English pp. 441–42 and 461–63 as text, and p. 478 as an image (the villa number); the notes to pp. 462, 465, 466 and 478 (p. 648). Chinese, as page images: 426–27, 447, 451, 457 (the notes to the chapter), 462 (PDF page N holds printed 2N-62 right and 2N-61 left; the notes to a chapter follow it, so note 2 to p. 451 is on p. 457, not on p. 451). Pu Weihua, p. 78 (PDF page less 20), and Qian Xiangli, pp. 276, 379 and 412 (PDF page = printed plus 10), as images.
+
+**Entered (1).** `cal.1966-01-09.china-mao-4`: Mao's talks with Wu Han on Ming history, Li present at some (English 441, "sometimes"); the Chinese (426) has Mao often sending for Wu and Li present many times (variant on the sentence). "By Jan. 9" under R15a.
+
+**Cited, varied, checked (in the patch).**
+- Item 3: Wu Han wrote *Hai Rui* in answer to Mao's call (English 442): added to `cal.1960-11-13.china-leadership-3` as words of their own (`add-words`) with the Chinese in a Check (426, 吳晗響應毛的號召); Names add Mao and Li.
+- Item 4: nineteen days, Mao's word (English 442; Chinese 427): cites on `cal.1965-11-23.china-leadership` and `cal.1965-11-29.china-leadership-2`; a variant in each edition on `cal.1965-11-26.china-leadership-3`, whose line has Zhou's call as what brought the reprint (Li has Mao's word and names no Zhou).
+- Item 5: Chinese 447 on `cal.1966-07.china-mao-cr-6` (whole line) and `cal.1966-07.china-mao-cr`; on the latter a variant: the Chinese has Jiang Qing print and circulate the letter among a few core leaders, where the English has her wanting it printed.
+- Item 6: Chinese 462 on `cal.1966-07.china-mao`, `-mao-2` and `cal.1966-08.china-mao-2`. The Chinese agrees on the Jade Spring move, the poison, Diaoyutai (Mao in 10, Jiang Qing in 11) and Room 118. It has Group One move, not Li named; no "Building 16"; Kang Sheng, Wang Li, Guan Feng and Qi Benyu already moved in.
+- Item 7: Chinese 451 on `cal.1966-07.china-leadership-42`; note 2 (Chinese 457, English 648): Tao appointed May 23, 1966; other sources: in Peking June 4, to Hangzhou June 9; Li's return about six weeks after the appointment. Kept as a Check, with the Chinese "from Guangzhou".
+
+**Corrections found.** `cal.1966-07.china-mao-2` has Jiang Qing in "villa 1"; Li's page (478) prints "villa number 11" and the Chinese 十一號樓. In the patch as a Check (an `edit` needs a base, and 2h's merge was not in the log); the `edit` waits (note).
+
+**Item 2: the Jiajing likening, answered.** Yes. The Chinese (426) has many cadres at the conference compare Peng to a modern Hai Rui, 並認為毛和嘉靖一樣，沒有接受批評的雅量; the English (441) has people comparing Jiajing's dismissal and imprisonment of Hai Rui with Mao's dismissal of Peng. The op on `cal.1962-01.china-seven-thousand-8` is held (that entry is 2h's).
+
+**Item 8: sources on `cal.1962-07.china-leadership-11`.** All four pages are in hand and read. Pu Weihua 78 (Zhang Chunqiao's account: Jiang Qing saw the play at a theater in 1962 and then criticized it; the Peking committee knew), Qian 379 (July 6, 1962: she sees it, takes it for a grave political problem, reports to Mao, who pays no heed), Qian 412 (she slanders it to Mao in July 1962; he makes no statement), Qian 276 (she tells Mao to his face; he neither agrees nor refuses): each bears part 1 only, none the Propaganda Department's or the Ministry's refusal. `src` ops written, patch-checked, held for the merge.
+
+**Seen, not entered.** Pu 78 also has the Peking papers reprint only on Nov. 29, nineteen days on, "under the Premier's urging" (在總理的督促下), with Luo Ruiqing's call to Peng Zhen on Nov. 25 or 26: a Zhou reading against Li's Mao; for `cal.1965-11-26.china-leadership-3` and `cal.1965-11-29.china-leadership-2`. The English note to p. 462 (Mao showed the letter to Zhou Enlai, who told Lin Biao; some in the West think it a forgery) bears on `cal.1966-07-11.china-leadership-2`.
+
+## Passed over (Reader 2i)
+
+Made by reading the pages named above for dated events. Nothing passed over under R18. The undated rows (Mao's encouragement to Li to study history; the date of the "nineteen days" night) are in the entries as Checks.
