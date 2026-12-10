@@ -500,13 +500,15 @@ ops:
       also:
       - china-foreign
       follows:
-      - '@vientiane'
+      - cal.1963-09-09.laos
       c: Souphanouvong 苏发努冯, Deputy Prime Minister and chairman of the Lao Patriotic Front, cables Souvanna Phouma urgently. He says he sent Phoumi Vongvichit 富米·冯维希 to Vientiane to settle the national tension and to put to Souvanna the matter of the talks on the Plain of Jars, but that Souvanna evades it; that the United States and Phoumi Nosavan 富米·诺萨万 obstruct a settlement and, that morning, attacked the Front's delegation; and he protests, holding both responsible. He asks Souvanna to order Phoumi Nosavan to stop at once, pay for the dead man, keep safe the Front's and the neutralists' people in Vientiane, set up the mixed police force, and make Vientiane a neutral zone.
       n: '[[w.renmin-ribao]], [Sept. 10, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/10/1/) (Xinhua, the 10th, from the Voice of Laos, which broadcast the cable on the afternoon of the 9th). The words: 九日下午 (Sept. 10, 1963, 1). Names: Souphanouvong, Souvanna Phouma, Phoumi Vongvichit, Phoumi Nosavan. Check: the cable''s place of origin; the paper gives none.'
       tags:
       - polity:la
       - polity:pathet-lao
       - polity:prc
+      - ok:fields-time
+      - ok:fields-place
       - name:souphanouvong
       - name:souvanna-phouma
       - name:phoumi-vongvichit
@@ -520,8 +522,6 @@ ops:
       thread: laos
       also:
       - china-foreign
-      follows:
-      - '@souph-cable'
       c: Peking 北京. A Foreign Ministry spokesman, asked by a Xinhua reporter about the Vientiane incident, says the tension it has caused is most unfavorable to carrying out the Geneva agreements of 1962, and that the Chinese government is seriously concerned.
       n: '[[w.renmin-ribao]], [Sept. 10, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/10/1/) (Xinhua, the 10th). The words: 外交部发言人 (Sept. 10, 1963, 1). See [[cal.1963-09-09.laos]]. Check: the day of the statement; the paper gives the dispatch''s day, the 10th.'
       tags:
@@ -553,6 +553,11 @@ ops:
       thread: china-foreign
       also:
       - korea
+      time_range:
+      - 1963-09-08T11:00Z
+      - 1963-09-08T14:00Z
+      time_band: evening
+      time_zone: Asia/Shanghai
       c: Shanghai 上海, evening. Over 1,000 people of all circles hold a meeting for the Korean republic's fifteenth anniversary. Liu Shuzhou 刘述周, vice-mayor, and Kim Su-jong 金寿钟, Korean vice-consul, speak; Liu holds that the Chinese people will stand with the Koreans against imperialism and against revisionism, "the chief danger" to the communist movement.
       n: '[[w.renmin-ribao]], [Sept. 10, 1963, 2](https://cn.govopendata.com/renminribao/1963/09/10/2/) (Xinhua, 上海九日电). The words: 八日晚上 (Sept. 10, 1963, 2). Names: Liu Shuzhou.'
       tags:
@@ -568,6 +573,11 @@ ops:
       thread: china-foreign
       also:
       - korea
+      time_range:
+      - 1963-09-08T11:00Z
+      - 1963-09-08T14:00Z
+      time_band: evening
+      time_zone: Asia/Shanghai
       c: Guangzhou 广州, evening. A thousand people of Guangdong and Guangzhou hold a meeting for the Korean anniversary. Li Jiaren 李嘉人, vice-governor, praises the Korean Party's stand against revisionism; Han Yong-il 韩荣日, a Korean in the city, speaks and says Korea backs China's claim to Taiwan and its position on the Sino-Indian boundary, and the proposal for a summit on nuclear weapons.
       n: '[[w.renmin-ribao]], [Sept. 10, 1963, 2](https://cn.govopendata.com/renminribao/1963/09/10/2/) (Xinhua, 广州八日电). The words: 今晚 (Sept. 10, 1963, 2). Check: the Latin forms of the two Koreans'' names; the paper gives characters only.'
       tags:
@@ -596,6 +606,11 @@ ops:
       thread: china-foreign
       also:
       - korea
+      time_range:
+      - 1963-09-09T04:00Z
+      - 1963-09-09T10:00Z
+      time_band: afternoon
+      time_zone: Asia/Shanghai
       c: 'Wuhan 武汉, afternoon. Over 1,000 people hold a meeting for the Korean anniversary. Meng Futang 孟夫唐, vice-governor of Hubei, speaks: Wuhan backs Korea''s call for independent unification and the South Korean people''s struggle, and condemns American nuclear blackmail.'
       n: '[[w.renmin-ribao]], [Sept. 10, 1963, 2](https://cn.govopendata.com/renminribao/1963/09/10/2/) (Xinhua, 武汉九日电). The words: 今天下午 (Sept. 10, 1963, 2).'
       tags:
@@ -610,6 +625,11 @@ ops:
       thread: china-foreign
       also:
       - korea
+      time_range:
+      - 1963-09-09T11:00Z
+      - 1963-09-09T14:00Z
+      time_band: evening
+      time_zone: Asia/Shanghai
       c: 'Shenyang 沈阳, evening. Over 1,000 people hold a meeting for the Korean anniversary. Zhang Qingtai 张庆泰, vice-governor of Liaoning, speaks: Liaoning will learn from Korea''s experience, above all its self-reliance, and backs its call for peaceful unification.'
       n: '[[w.renmin-ribao]], [Sept. 10, 1963, 2](https://cn.govopendata.com/renminribao/1963/09/10/2/) (Xinhua, 沈阳九日电). The words: 今晚 (Sept. 10, 1963, 2).'
       tags:
@@ -644,13 +664,14 @@ ops:
       time_band: afternoon
       time_zone: Asia/Shanghai
       c: Peking 北京, afternoon. An exhibition of 250 pictures for the Korean republic's fifteenth anniversary, put on by the Commission for Cultural Relations with Foreign Countries and the China–Korea Friendship Association, opens at the National Art Museum 中国美术馆, to run three weeks. Dong Biwu 董必武 and the chargé d'affaires Jeong Bong-gyu 郑凤珪 attend, with Li Dequan 李德全, Xia Yan 夏衍, Lao She 老舍, Gen. Yang Yong 杨勇 and others.
-      n: '[[w.renmin-ribao]], [Sept. 10, 1963, 2](https://cn.govopendata.com/renminribao/1963/09/10/2/) (Xinhua, the 9th). The words: 今天下午 (Sept. 10, 1963, 2). Names: Dong Biwu, Xia Yan, Lao She. Check: Jeong''s name in Latin letters is from the tree''s other entries; the paper gives 郑凤珪.'
+      n: '[[w.renmin-ribao]], [Sept. 10, 1963, 2](https://cn.govopendata.com/renminribao/1963/09/10/2/) (Xinhua, the 9th). The words: 今天下午 (Sept. 10, 1963, 2). Names: Dong Biwu, Xia Yan, Lao She, Yang Yong. Check: Jeong''s name in Latin letters is from the tree''s other entries; the paper gives 郑凤珪.'
       tags:
       - polity:prc
       - polity:dprk
       - name:dong-biwu
       - name:xia-yan
       - name:lao-she
+      - name:yang-yong
 - add:
     entry:
       id: cal.1963-09-08.china-foreign-4
@@ -769,6 +790,7 @@ ops:
       - polity:nlf
       - polity:rvn
       - polity:us
+      - ok:fields-place
       - name:ngo-dinh-diem
 - add:
     entry:
@@ -782,6 +804,7 @@ ops:
       n: '[[w.renmin-ribao]], [Sept. 10, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/10/3/) (Xinhua, New York, the 7th). The words: 接连举行示威 (Sept. 10, 1963, 3). To check: the New York papers of Sept. 3–7. Check: the days of the demonstrations; the paper gives none.'
       tags:
       - polity:us
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-09-06.latin-america
@@ -796,6 +819,7 @@ ops:
       - polity:ni
       - polity:hn
       - polity:cr
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-09-06.china-foreign
