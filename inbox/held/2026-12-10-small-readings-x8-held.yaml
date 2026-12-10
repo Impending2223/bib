@@ -1,67 +1,151 @@
 patch: 2026-12-10-small-readings-x8-held
-by: Claude (Sonnet 5.5), part x8
+by: Claude (Sonnet 5.5), part x8; audited by Claude (Opus 5.5)
+# Held: merge after x4, x5 and x6 (and, for the links among resolutions 776-790, after x7's held file).
+# The audit's note, notes/leftovers/small-readings-x8-audit.md, "After the X4, X5 and X6 merges", says what to do.
 ops:
 - add-words:
     id: cal.1960-10-24.africa-2
     after: end
-    words: ICA carries out technical assistance in 14 African countries and is sending teams to survey 10 more; USIS has 31 offices there. The exchange programs bring or are pledged to bring 873 Africans to the United States this year and send 653 Americans to Africa. The Communist bloc is building a diplomatic presence, has made aid offers, and recruits African students for the new Friendship University. Until August the Department had put a consulate in each new nation before its independence, except Guinea.
+    words: ICA runs technical assistance in 14 African countries and is sending teams to survey 10 more; USIS has 31 offices there. Exchange programs bring or are pledged to bring 873 Africans here this year and send 653 Americans to Africa. The Soviets recruit African students for the new Friendship University. Until August the Department opened a consulate or consulate general in each new nation before its independence, except Guinea.
     item: '[[w.department-of-state-bulletin]], Nov. 14, 1960, 754–55'
 - primary:
     id: cal.1960-10-27.africa
     text: 'Proclamation 3376, [25 Fed. Reg. 10387](https://www.govinfo.gov/content/pkg/FR-1960-10-29/pdf/FR-1960-10-29.pdf#page=3) (Oct. 29, 1960; done Oct. 27, filed Oct. 28, 1960).'
-- primary:
-    id: cal.1960-10-10.trade
-    text: 'The Public Papers list the White House statement of Oct. 10 "concerning tariffs on bicycles and dried figs" in Appendix A, 1960–61 Pub. Papers 1078, and do not print it.'
 - add-words:
     id: cal.1960-10-26.berlin-and-vienna
     after: end
-    words: It recalls the Three Powers' notes of Oct. 3 and Oct. 27, 1955, holding the Soviet Government bound by its engagements on Germany, and says such events are held in Berlin each year and have never threatened public order; this year they are made a pretext for illegal actions.
+    words: The note recalls the Three Powers' notes of Oct. 3 and Oct. 27, 1955, that the Soviet Government remains bound by its engagements on Germany. Gatherings like those of Sept. 1–4 are held in Berlin each year and have never threatened public order; this year they are made a pretext for illegal actions.
     item: '[[w.department-of-state-bulletin]], Nov. 14, 1960, 749–50'
+- add-words:
+    id: cal.1960-10-19.testing-2
+    after: The U.S. will not walk out of the Committee.
+    words: He hopes the Soviet bloc's long fight of Oct. 18 against taking up all the disarmament items together is no first step toward walking out, as Khrushchev said might be done.
+    item: '[[w.department-of-state-bulletin]], Nov. 14, 1960, 762'
+- names:
+    id: cal.1960-10-19.testing-2
+    add:
+    - Khrushchev
+    tags:
+    - name:khrushchev-nikita-s
+- follows:
+    id: cal.1960-10-19.testing-2
+    add:
+    - cal.1960-10-19.testing-4
+    - cal.1960-10-19.testing-5
+    - cal.1960-10-19.united-nations-2
+    basis: '[[w.department-of-state-bulletin]], Nov. 14, 1960, 766–67 (Wadsworth answers each remark)'
+# The 1132nd meeting of the Economic and Social Council, Aug. 3, 1960: the order in which the drafts were adopted.
+# Resolutions 776-790 are x7's held parts (-15 to -29); 791-804 are x5's and x6's (-2 to -14); 793 is x4's
+# cal.1960-11-22.united-nations-4, which x4 moves to Aug. 3.
+- follows:
+    id: cal.1960-08-03.united-nations-16
+    add: [cal.1960-08-03.united-nations-15]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 151 (the Economic Committee''s draft I B, projections, adopted after I A)'
+- follows:
+    id: cal.1960-08-03.united-nations-17
+    add: [cal.1960-08-03.united-nations-16]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 151 (draft I C after I B)'
+- follows:
+    id: cal.1960-08-03.united-nations-18
+    add: [cal.1960-08-03.united-nations-17]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 151–52 (draft II A, new sources of energy, after I C)'
+- follows:
+    id: cal.1960-08-03.united-nations-19
+    add: [cal.1960-08-03.united-nations-18]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 152 (draft II B after II A)'
+- follows:
+    id: cal.1960-08-03.united-nations-20
+    add: [cal.1960-08-03.united-nations-19]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 152 (draft II C after II B)'
+- follows:
+    id: cal.1960-08-03.united-nations-21
+    add: [cal.1960-08-03.united-nations-20]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 152 (draft III, meetings at the ministerial level, after II C)'
+- follows:
+    id: cal.1960-08-03.united-nations-22
+    add: [cal.1960-08-03.united-nations-21]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 152 (agenda item 8, the commodity draft, after the Economic Committee''s drafts)'
+- follows:
+    id: cal.1960-08-03.united-nations-27
+    add: [cal.1960-08-03.united-nations-22]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 152 (para. 5: the Technical Assistance Committee''s draft in para. 30 of its report, the one draft of the meeting left for resolution 788 once the others are matched by title, after the commodity draft)'
+- follows:
+    id: cal.1960-08-03.united-nations-23
+    add: [cal.1960-08-03.united-nations-27]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 152 (para. 6: annex I, the Board''s annual report, after the draft of para. 5)'
+- follows:
+    id: cal.1960-08-03.united-nations-24
+    add: [cal.1960-08-03.united-nations-23]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 152 (annex II, two-year programming, after annex I)'
+- follows:
+    id: cal.1960-08-03.united-nations-25
+    add: [cal.1960-08-03.united-nations-24]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 152 (annex III, country programming, after annex II)'
+- follows:
+    id: cal.1960-08-03.united-nations-26
+    add: [cal.1960-08-03.united-nations-25]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 152 (annex IV, local costs, after annex III)'
+- follows:
+    id: cal.1960-08-03.united-nations-28
+    add: [cal.1960-08-03.united-nations-26]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 152 (para. 9: annex V, the Secretary-General''s report, after annex IV)'
+- follows:
+    id: cal.1960-08-03.united-nations-29
+    add: [cal.1960-08-03.united-nations-28]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 152 (annex VI, operational, executive and administrative personnel, after annex V)'
+- follows:
+    id: cal.1960-08-03.united-nations-3
+    add: [cal.1960-08-03.united-nations-29]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 152–53 (the Co-ordination Committee''s draft A, the study of the effects of the increase in operations, after annex VI and the Special Fund''s study)'
 - follows:
     id: cal.1960-08-03.united-nations-9
     add: [cal.1960-08-03.united-nations-3]
-    basis: 'E/SR.1132, 153 (the Co-ordination Committee''s draft B, work of the ACC, voted after draft A)'
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 153 (draft B, work of the Administrative Committee on Co-ordination, part A of resolution 799, after draft A)'
 - follows:
     id: cal.1960-08-03.united-nations-2
     add: [cal.1960-08-03.united-nations-9]
-    basis: 'E/SR.1132, 153 (draft C, concerted action programmes, voted after draft B)'
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 153 (draft C, concerted action programmes, after B)'
 - follows:
     id: cal.1960-08-03.united-nations-6
     add: [cal.1960-08-03.united-nations-2]
-    basis: 'E/SR.1132, 153 (draft D, training, after C)'
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 153 (draft D, administrative and technical training, after C)'
 - follows:
     id: cal.1960-08-03.united-nations-4
     add: [cal.1960-08-03.united-nations-6]
-    basis: 'E/SR.1132, 153–54 (draft E, co-ordination in the field, after D)'
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 153 (draft E, co-ordination in the field, after D)'
 - follows:
     id: cal.1960-08-03.united-nations-5
     add: [cal.1960-08-03.united-nations-4]
-    basis: 'E/SR.1132, 154 (draft F, public administration, after E)'
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 153 (draft F, review of public administration programmes, after E)'
 - follows:
     id: cal.1960-08-03.united-nations-8
     add: [cal.1960-08-03.united-nations-5]
-    basis: 'E/SR.1132, 154 (draft G, programme appraisal, after F)'
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 153 (draft G, programme appraisal, after F)'
+- follows:
+    id: cal.1960-11-22.united-nations-4
+    add: [cal.1960-08-03.united-nations-8]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 153 (draft H, decentralization of activities and operations, after G)'
 - follows:
     id: cal.1960-08-03.united-nations-7
-    add: [cal.1960-08-03.united-nations-8]
-    basis: 'E/SR.1132, 154 (draft I, ad hoc working group, after G and H, decentralization)'
+    add: [cal.1960-11-22.united-nations-4]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 153 (draft I, the ad hoc working group, after H)'
 - follows:
     id: cal.1960-08-03.united-nations-10
     add: [cal.1960-08-03.united-nations-7]
-    basis: 'E/SR.1132, 154 (draft J, consultation with specialized agencies, after I)'
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 153 (draft J, consultation with specialized agencies, after I)'
 - follows:
     id: cal.1960-08-03.united-nations-11
-    add: [cal.1960-08-03.united-nations-9]
-    basis: 'E/SR.1132, 154 (draft L, concentration of activities, directly after K, the Committee''s report, which is part B of resolution 799)'
+    add: [cal.1960-08-03.united-nations-9, cal.1960-08-03.united-nations-10]
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 153 (draft L, concentration of activities, after J and after K, the report of the Administrative Committee on Co-ordination, which is part B of resolution 799)'
 - follows:
     id: cal.1960-08-03.united-nations-12
     add: [cal.1960-08-03.united-nations-11]
-    basis: 'E/SR.1132, 154 (draft M after L)'
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 153 (draft M, timely distribution of documents, after L)'
 - follows:
     id: cal.1960-08-03.united-nations-13
     add: [cal.1960-08-03.united-nations-12]
-    basis: 'E/SR.1132, 154 (draft N after M)'
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 153 (draft N, international relations in education, science and culture, after M)'
 - follows:
     id: cal.1960-08-03.united-nations-14
     add: [cal.1960-08-03.united-nations-13]
-    basis: 'E/SR.1132, 154 (drafts O and P after N)'
+    basis: '[E/SR.1132](https://documents.un.org/api/symbol/access?s=E/SR.1132&l=en&t=pdf), 153 (drafts O and P, co-ordination of the results of scientific research, parts A and B of resolution 804, after N)'

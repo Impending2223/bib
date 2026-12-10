@@ -1,11 +1,22 @@
 patch: 2026-12-10-cuhk-waiting-other-12-held
-by: Claude (Sonnet 5.5), run cuhk-waiting-other-12
+by: Claude (Sonnet 5.5), run cuhk-waiting-other-12; corrected by the Opus audit
 ops:
 - cite:
     id: cal.1963-10-04.africa
-    item: '[[w.renmin-ribao]], [Oct. 7, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/07/3/) (the day; the midnight celebration and the broadcast; the dispatch of Oct. 5)'
+    item: '[[w.renmin-ribao]], [Oct. 7, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/07/3/)'
+    'on': The Gambia becomes internally self-governing 内部自治.
 - add-words:
     id: cal.1963-10-04.africa
     after: end
     item: '[[w.renmin-ribao]], [Oct. 7, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/07/3/)'
-    words: ' At a celebration in Bathurst 巴瑟斯特 at midnight and in a radio address that day Jawara says he will strive without sparing effort for early independence and for full political liberation and economic and social progress; Britain''s governor still holds the real power, and the British government refuses to set a date for independence.'
+    words: ' The British government still refuses to set a date for independence, Xinhua reports on the 5th.'
+- follows:
+    id: cal.1963-10-04.africa-2
+    add:
+    - cal.1963-10-04.africa
+    basis: 'the paper: the celebration marks the start of self-government at midnight, 四日零时 ([[w.renmin-ribao]], [Oct. 7, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/07/3/))'
+- follows:
+    id: cal.1963-10-05.china-foreign-37
+    add:
+    - cal.1963-10-05.china-foreign-12
+    basis: Lukman at the banquet speaks of the Shanghai Industrial Exhibition as seen ([[w.renmin-ribao]], [Oct. 7, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/07/2/))
