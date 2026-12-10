@@ -703,3 +703,15 @@ The list was made by reading each sentence of the pages for a dated or loosely d
 Nothing else on these pages is left unentered or uncited.
 
 **Leads.** None.
+
+## Audit of Reader 2j (Dec. 10, 2026; Opus; note `notes/leftovers/li-zhisui-2j-audit.md`)
+
+The patch `inbox/2026-12-10-li-zhisui-2j.yaml` was corrected in place; the note gives every change with its page. English 439–43 and Chinese 426–27 were read again. Some statements in the Reader 2j section above do not hold.
+
+**The new entry**, `cal.1960-11-13.china-mao`, holds under R5: Li ties the call to Wu Han's play (442). "By Nov. 13" is a true upper bound, but it is R15's loose date in R15a's form, taken from the tree's day for the play. The tree's own cites put the request for the play in the second half of 1959 and the writing after Sept. 21, 1959, so the call Wu Han answered may fall before the span; the Check says so. No entry in the calendar records a call to learn from Hai Rui, in 1959 or later; the dinner of 1961 (`cal.1961.china-leadership-16`) is a later act. English 440's promotion of the traditional operas is now in this entry's line, with the Chinese reading (the Hai Rui play, Wu Han's) as a variant.
+
+**The dinner.** The cites of English 440 and Chinese 426 on `cal.1961.china-leadership-16` bore out none of its line, so they and the two variants are out. A Check stays: whether the dinner is one of the acts by which, in the Chinese, Mao promoted Wu Han's play.
+
+**The held ops.** The cite of English 440 and 441 on `cal.1960-11-13.china-leadership-3` is dropped: neither page says Wu Han wrote the play in answer to the call (441 has the play "seemed to agree" with it); 442 is cited there already. The `follows` (the play after the call) is kept. There is no Shixi / 鉛山 difference: Shixi (石溪鎮) is in 鉛山 county (Chinese 412), so no Check is needed.
+
+**Passed over.** Li's reading of Yao's article at Shixi was passed over on no ground R18 gives. It is an entry, and waits for a Sonnet reader.
