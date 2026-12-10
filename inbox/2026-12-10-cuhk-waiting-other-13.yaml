@@ -384,7 +384,7 @@ ops:
 - add:
     entry:
       id: cal.1963-04.japan
-      when: April
+      when: Apr.
       date: 1963-04
       thread: japan
       also:
@@ -752,7 +752,6 @@ ops:
       place: peking
       thread: china-foreign
       follows:
-      - cal.1963-10-06.china-foreign-33
       - cal.1963-10-07.china-foreign-4
       c: The Foreign Ministry spokesman, by order, makes the 265th "serious warning" on the U.S. warship and aircraft that intruded into waters off Fujian and the airspace over the Xisha Islands, calling them military provocations.
       n: '"Mei jian mei ji qinru wo lingjie lingkong wo tichu di er bai liushiwu ci yanzhong jinggao" 〈美舰美机侵入我领海领空 我提出第二百六十五次严重警告〉 ("US warship and aircraft intrude into our territorial waters and air; we make the 265th serious warning"), [[w.renmin-ribao]], [Oct. 8, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/08/2/). Check: the place, presumed from the ministry.'
@@ -1050,3 +1049,18 @@ ops:
       - 1963-10-07T10:00Z
       time_band: afternoon
       time_zone: Asia/Shanghai
+- cite:
+    id: cal.1963-10-02.vietnam-force-levels
+    item: '[[w.renmin-ribao]], [Oct. 6, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/06/5/)'
+    'on': The 519th NSC, the Cabinet Room.
+- check:
+    id: cal.1963-10-02.vietnam-force-levels
+    text: 'Check: the hour; the paper (Oct. 6, 1963, 5) puts the special National Security Council session in the afternoon of Oct. 2, called at short notice, McNamara and Taylor back that morning.'
+- add-words:
+    id: cal.1963-10-03.latin-america
+    after: end
+    item: '[[w.renmin-ribao]], [Oct. 6, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/06/5/)'
+    words: ' The officers say they will abolish the security force called the "political army" and end alleged "Communist infiltration".'
+- cite:
+    id: cal.1963-10-07.china-leadership-5
+    item: '[[w.renmin-ribao]], [Oct. 8, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/08/3/)'
