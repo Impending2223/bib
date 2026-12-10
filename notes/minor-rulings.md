@@ -370,3 +370,7 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 164. An id the ledger offers that an earlier merge deleted is not used (Dec. 9, 2026). Open.
 
 - The default, taken by the Opus audit of CUHK run v5-1962f (p. 250): run e added `cal.1964.china-foreign` and run g's merge deleted it, so the next free number was taken (`cal.1964.china-foreign-3`), since a deleted id is never reused (CLAUDE.md, "Do not"). Where it applies: any claim the ledger offers after a merge deleted that id.
+
+## 165. Li Zhisui's "several years earlier", from late 1965, is dated "By 1963" (Dec. 10, 2026). Open.
+
+- The default, taken by the Opus audit of Li Zhisui reader 2f (Li 434; Chinese 420): the Kang Sheng item Li puts "several years" before late 1965 is `cal.1963.china-leadership-36`, "By 1963", the latest year "several" allows. Where it applies: this entry; the same reading for any other "several years earlier" in Li.
