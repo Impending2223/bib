@@ -374,3 +374,7 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 165. Li Zhisui's "several years earlier", from late 1965, is dated "By 1963" (Dec. 10, 2026). Open.
 
 - The default, taken by the Opus audit of Li Zhisui reader 2f (Li 434; Chinese 420): the Kang Sheng item Li puts "several years" before late 1965 is `cal.1963.china-leadership-36`, "By 1963", the latest year "several" allows. Where it applies: this entry; the same reading for any other "several years earlier" in Li.
+
+## 166. Liu Shaoqi's instruction after Xilou is dated "Feb., after the 23rd" (Dec. 10, 2026). Open.
+
+- The default, taken by the Opus audit of CUHK run waiting-jin (Jin, *Chen Yun zhuan* III, 1322 and n.1): the book gives no day for Liu's instruction that the Finance Group decide, not advise; it is placed after the Xilou meeting (Feb. 21-23, 1962), as `cal.1962-02.china-retreat-1962-2`, with a Check that it may fall in March or April. Where it applies: this entry.
