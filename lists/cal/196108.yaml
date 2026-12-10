@@ -308,7 +308,7 @@ entries:
     date: '1961-08-01'
     thread: china-propaganda
     c: The Center 中共中央 issues the draft "Opinions on current literary and art work" 《关于当前文学艺术工作的意见(草案)》 to the provinces for comment.
-    n: '[[w.lin-yunhui-wutuobang-yundong]], 752; [[w.qian-xiangli-lishi-de-bianju]], 234. See [[cal.1961-06-28.china-propaganda-2]].'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 752; [[w.qian-xiangli-lishi-de-bianju]], 234; [[w.qian-xiangli-lishi-de-bianju]], 242 (the Ten Articles on literature and art 《文藝十條》, sent down for comment Aug. 1, 1961). See [[cal.1961-06-28.china-propaganda-2]].'
     tags: [polity:prc, vis:only:prc]
   - id: cal.1961-08-02.right-and-the-military
     when: Aug. 2
@@ -1658,13 +1658,19 @@ entries:
     follows:
       - cal.1961-08-09.china-leadership-2
     c: 'Mao cables Khrushchev, for the Party and the Chinese people, on the Soviet Union''s second manned space flight, less than four months after the first: "a new miracle" in mankind''s conquest of space.'
-    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 86 (Aug. 9, 1961); [[w.qian-xiangli-lishi-de-bianju]], 249 (the book puts the second flight in June; Mao, Liu and Zhou each cable). The order: after [[cal.1961-08-09.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVI, 84–85, 86). Check: Qian Xiangli, 249, puts the second Soviet manned launch, with cables from Mao, Liu Shaoqi and Zhou Enlai, in June; the entry has it in August. Names: Mao Zedong, Khrushchev.'
+    n: '[[w.jianguo-yilai-mao-zedong]], XVI, 86 (Aug. 9, 1961); [[w.qian-xiangli-lishi-de-bianju]], 249 (the book puts the second flight in June; Mao, Liu and Zhou each cable); [[w.qian-xiangli-lishi-de-bianju]], 249 (the book puts the second flight in June and has Mao, Liu Shaoqi and Zhou Enlai cable separately). The order: after [[cal.1961-08-09.china-leadership-2]], the printed order alone ([[w.jianguo-yilai-mao-zedong]], XVI, 84–85, 86). Check: Qian Xiangli, 249, puts the second Soviet manned launch, with cables from Mao, Liu Shaoqi and Zhou Enlai, in June; the entry has it in August. Check: Qian Xiangli, 249, has the second Soviet manned flight in June; the entry has it in August, Titov''s flight of Aug. 6 to 7. Names: Mao Zedong, Khrushchev.'
     src:
       c: 9a4e2911
       rows:
         - 'w.jianguo-yilai-mao-zedong XVI, 86: all'
         - 'w.qian-xiangli-lishi-de-bianju 249: ?'
     tags: [polity:prc, name:mao-zedong, name:khrushchev-nikita-s, polity:ussr]
+    variants:
+      - field: date
+        value: 1961-06
+        witness: w.qian-xiangli-lishi-de-bianju
+        reads: the second launch succeeds in June, and Mao, Liu Shaoqi and Zhou Enlai each cable congratulations (6月第二次發射成功，毛澤東、劉少奇、周恩來分別發電祝賀)
+        at: '249'
   - id: cal.1961-08-09.china-leadership-4
     when: Aug. 9
     date: '1961-08-09'
@@ -1944,6 +1950,14 @@ entries:
     c: Zhang Wentian 张闻天 writes an outline, "Guanyu anlao fenpei" 《关于按劳分配提纲》, on distribution according to labor.
     n: '[[w.lin-yunhui-wutuobang-yundong]], 780 n.111; [[w.lin-yunhui-wutuobang-yundong]], 781 (on distribution by labor: working to one''s ability is for the public, distribution by labor for oneself; work points, the three contracts and one reward, quotas and economic accounting all weigh material interest; separating politics from material reward is wrong; to fear that better living turns capitalist is a wrong idea; distribution by labor "a great school of communism"). To check: Zhang Wentian wenji 张闻天文集, vol. 4 (Beijing: Zhonggong dangshi chubanshe 中共党史出版社, 1995), 349–55. Names: Zhang Wentian. Check: the title''s wording; the place.'
     tags: [polity:prc, vis:only:prc, name:zhang-wentian]
+  - id: cal.1961-08-10.china-propaganda
+    when: Aug. 10
+    date: '1961-08-10'
+    place: peking
+    thread: china-propaganda
+    c: 'Chen Yi 陳毅, at a meeting of Peking''s college graduates, says that units which treated people who bury themselves in their work and keep out of political activity as "white experts" were wrong and must correct it. With experts in great need, those who work at their trade are to be welcomed: "there was never empty politics; politics is shown through the work."'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 237. Made public: [[w.qian-xiangli-lishi-de-bianju]], 237 (2008). Names: Chen Yi. Check: the place of the meeting and whether the date is 1961; the book says "that year''s Aug. 10", after Mar. 22, 1961.'
+    tags: [polity:prc, vis:only:prc, name:chen-yi, ok:fields-place]
   - id: cal.1961-08-11.japan-and-korea
     when: Aug. 11
     date: '1961-08-11'
@@ -7363,3 +7377,11 @@ entries:
     c: 'Peking 北京. The *Beijing wanbao* 北京晚报 prints Liao Mosha''s 廖沫沙 "On ''Ghosts do no harm''" 〈有鬼无害论〉, signed "Fanxing" 繁星, a review of the Kunqu opera *Li Huiniang* 《李慧娘》: the ghost is a good ghost.'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 379. See [[cal.1963-05-06.china-leadership-3]].'
     tags: [polity:prc]
+  - id: cal.1961-08.china-foreign
+    when: Aug.
+    date: 1961-08
+    place: moscow
+    thread: china-foreign
+    c: Khrushchev receives the Chinese trade delegation at Moscow, which has come to talk of the 1962 trade between the two countries. Greetings pass between the two sides' leaders.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 249. Made public: [[w.qian-xiangli-lishi-de-bianju]], 249 (2008). See [[cal.1961-04-08.china]], [[cal.1961-08-15.china-leadership-4]]. Names: Khrushchev. Check: the day; the book gives none. Check: whether this is Khrushchev''s reception of the Chinese trade delegation on Apr. 8, which the book''s sentence may join to the August talks.'
+    tags: [polity:prc, polity:ussr, name:khrushchev-nikita-s, ok:fields-place]

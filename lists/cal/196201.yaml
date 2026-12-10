@@ -7332,7 +7332,7 @@ entries:
     thread: china-economy
     also: [china-agriculture]
     c: 'The economy turns clearly for the better in the year, the eight-character policy 八字方针 carried out with adjustment at its center: town workers and staff 8.6 million fewer, rural labor 15 million more; draft animals rising after years of decline; more chemical fertilizer, tractors and irrigation machines; grain 25 billion jin more, 320 billion; pigs near 100 million, after four years'' fall; steel 6.67 million tons, over 2 million less; capital construction 7.1 billion yuan, 44.1 percent less; light industry 47 percent of industrial output, from 42; revenue over outlay by 830 million yuan; currency in circulation 1.92 billion less at the year''s end, fair prices 35 percent lower; consumption per head up 11 jin of grain, 1 jin 6 liang of pork, 2 chi 5 cun of cotton cloth.'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 139.'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 139. Check: Qian Xiangli, 175, gives over 9.4 million staff and 10.48 million town people cut in 1962, against 8.6 million workers and staff here.'
     tags: [polity:prc]
   - id: cal.1962-01.china-leadership-8
     when: Jan., after the 27th
@@ -7771,8 +7771,15 @@ entries:
     when: '1962'
     date: '1962'
     thread: china-liu
-    c: 'Liu Shaoqi 刘少奇 on cutting the urban population by 20 million: resolve to be great and action quick, but by distinctions and in steps, not a rush. Party and government leaders are to make self-criticism to the masses when they explain it. The big cities are to be kept free of great disorder, though the Party must be ready for some.'
+    c: 'Liu Shaoqi 刘少奇 on cutting the urban population by 20 million: resolve to be great and action quick, but by distinctions and in steps, not a rush. Party and government leaders are to make self-criticism to the masses when they explain it.{2} They are to say that the errors of these years brought too many into the towns, who must now go back; to ask it of them; and to do mass work in depth.{4} The big cities are to be kept free of great disorder, though the Party must be ready for some.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 175. Names: Liu Shaoqi. Check: the day and the meeting; the book gives neither.'
+    src:
+      c: 9e30da05
+      rows:
+        - 'w.qian-xiangli-lishi-de-bianju 175: 2, 4, 3'
     tags: [polity:prc, vis:only:prc, name:liu-shaoqi]
   - id: cal.1962.china-14
     when: '1962'
@@ -7862,3 +7869,134 @@ entries:
       text:
         - 'Qian Xiangli (2008): leaving aside whether the report is accurate, it shows Mao''s state of mind: how to account to the people, and what to say within the Party, was the line by which he judged the Seven Thousand Cadres Conference, and to cross it would make conflict unavoidable ([[w.qian-xiangli-lishi-de-bianju]], 149).'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:liu-yalou, name:wu-faxian]
+  - id: cal.1962.china-mao-7
+    when: '1962'
+    date: '1962'
+    thread: china-mao
+    c: 'Mao Zedong 毛澤東, speaking of the move of town people to the countryside, says with feeling: "Our people are good! Tens of millions called, they come; waved off, they go. What but the Communist Party could do it?"'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 175. Made public: [[w.qian-xiangli-lishi-de-bianju]], 175 (2008). See [[cal.1962-09.china-retreat-1962]]. Names: Mao Zedong. Check: the day, the place and the hearer; the book gives the remark after the work was done, with no source.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, ok:fields-place, ok:fields-at]
+  - id: cal.1962.china-economy-3
+    when: '1962'
+    date: '1962'
+    thread: china-economy
+    c: 'The Center, finding that industry and construction units far exceed the year''s tasks, decides to keep a batch of plants by plan, shrink a batch, merge a batch, close a batch and change the tasks of a batch. At the end of 1961 the country has over 61,800 state enterprises and 849 centrally run construction units. Examples: over 21,000 food plants, sugar, tobacco and canning at 20 to 30 percent of capacity; cotton yarn planned at some 2.6 million bales needing 5 to 6 million spindles and fewer than 100 mills, with nearly 10 million spindles and 236 mills; 50 to 60 machine-tool plants enough, 110-odd running.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 176–77. Made public: [[w.qian-xiangli-lishi-de-bianju]], 177 (2008). See [[cal.1962-05.china-retreat-1962-2]]. Check: the day and the document; the book says "the Center decides" and gives no date or source. The cotton yarn figure is printed "260 多萬件".'
+    gloss:
+      title: Estimates
+      text:
+        - 'Qian Xiangli (2008): after the adjustment the state enterprises, 25,000 fewer in 1961, are 18,000 fewer again in 1962, 44.8 percent of the 96,000 of the end of 1960; metallurgy, building materials, chemicals and machinery have 70.5, 50.7, 42.2 and 31.6 percent fewer; 110 machinery plants, about 30,000 workers and 5,500 machine tools, turned to farm machinery, and some plants to the military; collective enterprises cut in bulk, and the plants of the communes and teams mostly closed ([[w.qian-xiangli-lishi-de-bianju]], 177).'
+    tags: [polity:prc, vis:only:prc, ok:fields-place, ok:fields-at]
+  - id: cal.1962.china-economy-5
+    when: '1962'
+    date: '1962'
+    thread: china-economy
+    c: 'Emergency measures of the adjustment: the banks'' strict cash-management system restored and the currency issue held; local revenue surpluses, reserve funds and local investment of the regions and provinces allotted by the Center by year and quarter; stocks counted and all hoarded goods put to the market; more daily goods made and a batch of high-priced goods fixed to draw back currency (fine cigarettes, liquor, sweets, pastry, bicycles, sewing machines); three jin of soybeans and half a jin of fish a month supplied to each townsman.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 177. Made public: [[w.qian-xiangli-lishi-de-bianju]], 177 (2008). Check: the day and the documents; the book says "at that time" and gives no date or source.'
+    tags: [polity:prc, vis:only:prc, ok:fields-place, ok:fields-at]
+  - id: cal.1962.china-agriculture-3
+    when: '1962'
+    date: '1962'
+    thread: china-agriculture
+    c: Peking answers Feng Zhilai's 馮志來 second essay with a letter, not to him but to the local Party organs, telling them to find out whether Feng Xuefeng 馮雪峰 is behind the author.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 186. Made public: [[w.qian-xiangli-lishi-de-bianju]], 186 (2008). See [[cal.1962-06.china-agriculture-3]]. Names: Feng Zhilai. Check: the day, and who in Peking wrote; the book says only that a reply came from Peking.'
+    tags: [polity:prc, vis:only:prc, name:feng-zhilai, ok:fields-place, ok:fields-at]
+  - id: cal.1962.china-agriculture-4
+    when: '1962'
+    date: '1962'
+    thread: china-agriculture
+    c: After Mao Zedong 毛澤東 rules against "Yi ye zhi qiu" 〈一葉知秋〉, Yang Weiming 楊偉明, a peasant of Hu county 戶縣, Shaanxi, is dismissed as accountant of his production team.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 189. Made public: [[w.qian-xiangli-lishi-de-bianju]], 189 (2008). Names: Mao Zedong, Yang Weiming. Check: the day; the book has "after 1962".'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:yang-weiming, ok:fields-place, ok:fields-at]
+  - id: cal.1962.china-agriculture-6
+    when: '1962'
+    date: '1962'
+    place: zhangjiakou
+    thread: china-agriculture
+    c: 'Hu Kaiming 胡開明, at the Gushi brigade 孤石大隊 in the suburbs of Zhangjiakou city, sees vegetables growing well on land contracted to a group: the group joins voluntarily, and plots, work-points and output are all contracted to it, the "three contracts to the group" 三包到組. He lists four gains (fewer households and closer interest; mutual trust and watching; labor easier to assign; cadres working more) and proposes the system for the whole prefecture.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 192 and n.19. Made public: [[w.wenping-zhenli-yu-mingyun-truth]] (1995), cited by [[w.qian-xiangli-lishi-de-bianju]], 192 n.19. To check: [[w.wenping-zhenli-yu-mingyun-truth]], 183 (cited by [[w.qian-xiangli-lishi-de-bianju]], 192 n.19). See [[cal.1961.china-agriculture-3]]. Names: Hu Kaiming. Check: the day; the book says "soon" after the Guoleizhuang report.'
+    tags: [polity:prc, vis:only:prc, name:hu-kaiming, ok:fields-at]
+  - id: cal.1962.china-agriculture-9
+    when: '1962'
+    date: '1962'
+    at: after 1962-07-20
+    thread: china-agriculture
+    c: After the Center's decision goes down, the provinces, cities, autonomous regions and ministries write 61 written reports on the discussion. Their tone is criticism of baochan daohu.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 207. Made public: [[w.qian-xiangli-lishi-de-bianju]], 207 (2008). Check: the day; the book gives none.'
+    tags: [polity:prc, vis:only:prc, ok:fields-at]
+  - id: cal.1962.china-mao-6
+    when: '1962'
+    date: '1962'
+    at: before 1962-07-20
+    thread: china-mao
+    c: 'Mao Zedong 毛澤東 to Liu Shaoqi 劉少奇: "I am not dead yet, and you cannot hold on! What is the hurry?"'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 208. Made public: [[w.qian-xiangli-lishi-de-bianju]], 208 (2008). Names: Mao Zedong, Liu Shaoqi. Check: the day and the place; the book gives none and ties it to Mao''s doubt that the situation is as grave as the first-line leaders say.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:liu-shaoqi, ok:fields-at]
+  - id: cal.1962.china-united-front-3
+    when: '1962'
+    date: '1962'
+    at: after 1962-04-21
+    thread: china-united-front
+    c: 'The national nationalities work conference lists ten major problems and its proposals for handling them, and reports them to the Center. The United Front Work Department''s and the Nationalities Commission''s Party groups have examined their own errors: the abolition or merger of autonomous counties in 1958, the support for communes in minority areas, and the leftist errors in the campaign against local nationalism and in abolishing the religious system of oppression.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 217. Made public: [[w.qian-xiangli-lishi-de-bianju]], 217 (2008). See [[cal.1962-04-21.china-united-front]]. Check: the day; the book gives none.'
+    tags: [polity:prc, vis:only:prc, ok:fields-at]
+  - id: cal.1962.china-united-front-4
+    when: '1962'
+    date: '1962'
+    at: after 1962-04-21
+    thread: china-united-front
+    c: The Center approves the nationalities work conference's report. Religion is a question with a broad mass character, tied in many minority peoples to the nationality question; freedom of religious belief is to be kept for the long term, and the masses' religious life restored to normal.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 217. Made public: [[w.qian-xiangli-lishi-de-bianju]], 217 (2008). See [[cal.1962.china-united-front-3]]. Check: the day; the book gives none; the words are quoted in part.'
+    tags: [polity:prc, vis:only:prc, ok:fields-at]
+  - id: cal.1962.china-united-front-5
+    when: '1962'
+    date: '1962'
+    at: after 1962-05-18
+    thread: china-united-front
+    c: After the four documents on the Panchen Lama's report, the Tibet Autonomous Region sets up four groups. The Panchen, as vice-chairman, takes charge of carrying out the religious policy; Ngapoi Ngawang Jigme 阿沛·阿旺晉美, as vice-chairman, of correcting the excesses in putting down the rebellion.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 218–19. Made public: [[w.qian-xiangli-lishi-de-bianju]], 218–19 (2008). Names: Ngapoi Ngawang Jigme. Check: the day; the book gives none.'
+    tags: [polity:prc, vis:only:prc, name:ngapoi-ngawang-jigme, ok:fields-at]
+  - id: cal.1962.china-propaganda-2
+    when: '1962'
+    date: '1962'
+    at: before 1962-02-16
+    place: peking
+    thread: china-propaganda
+    c: At a State Council meeting, Nie Rongzhen 聶榮臻 asks whether, after so long a revolution, all the universities have trained for the bourgeoisie. Xu Ming 許明, deputy secretary-general of the State Council, answers that it is illogical to run so many schools to train bourgeois intellectuals.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 235. Made public: [[w.qian-xiangli-lishi-de-bianju]], 235 (2008). Names: Nie Rongzhen, Xu Ming. Check: the day and the meeting; the book says "once, at a meeting" in the State Council and gives no date.'
+    tags: [polity:prc, vis:only:prc, name:nie-rongzhen, name:xu-ming, ok:fields-at]
+  - id: cal.1962.china-propaganda-3
+    when: '1962'
+    date: '1962'
+    at: after 1962-03-02
+    thread: china-propaganda
+    c: The head of the Central Propaganda Department disagrees with Zhou Enlai's account of the intellectuals at the Guangzhou meetings.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 242. Made public: [[w.qian-xiangli-lishi-de-bianju]], 242 (2008). Names: Zhou Enlai. Check: the day and the speaker; the book gives no date and does not name "the principal person in charge of the Central Propaganda Department" (當時中宣部的主要負責人).'
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, ok:fields-at, ok:fields-place]
+  - id: cal.1962.china-propaganda-4
+    when: '1962'
+    date: '1962'
+    place: shanghai
+    thread: china-propaganda
+    c: Ke Qingshi 柯慶施 puts forward the slogan "talk big about the thirteen years" 大講十三年, to affirm and uphold the past way as a whole.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 242 n.5. Made public: [[w.qian-xiangli-lishi-de-bianju]], 242 n.5 (2008). Names: Ke Qingshi. Check: the day, the place and the occasion; the note gives only "in 1962". Check: whether this is the slogan "write the thirteen years" that the calendar has Ke put forward at a Shanghai forum on Jan. 1, 1963.'
+    tags: [polity:prc, vis:only:prc, name:ke-qingshi, ok:fields-at, ok:fields-place]
+  - id: cal.1962.china-economy-6
+    when: '1962'
+    date: '1962'
+    thread: china-economy
+    also: [china-foreign]
+    c: China imports from Japan, on deferred payment, its first complete vinylon plant.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 251. Made public: [[w.qian-xiangli-lishi-de-bianju]], 251 (2008). Check: the day and the contract; the book gives none, and the calendar has Zhou Enlai still on importing a vinylon plant in May and June 1963.'
+    gloss:
+      title: Estimates
+      text:
+        - 'Qian Xiangli (2008): in the years after, China imports in the same way 65 sets of technical equipment from France, Britain, West Germany, Sweden, Switzerland, the Netherlands, Belgium, Austria, Japan and others, for metallurgy, oil, chemicals, machinery, electronics and light textiles ([[w.qian-xiangli-lishi-de-bianju]], 251).'
+    tags: [polity:prc, polity:jp, vis:only:prc, ok:fields-place]
+  - id: cal.1962.soviet-union-3
+    when: '1962'
+    date: '1962'
+    thread: soviet-union
+    c: The Soviet Union and its allies put Albania out of the Council for Mutual Economic Assistance and the Warsaw Pact organization.
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 252. Check: the day and the act; the book says "in 1962 again drove Albania out" of both, as Qian''s account of Soviet pressure on Albania.'
+    tags: [polity:ussr, polity:al, ok:fields-place]

@@ -5394,18 +5394,24 @@ entries:
     thread: china-zhou-foreign
     also: [soviet-union, foreign-aid, china-foreign, comecon]
     c: 'Zhou Enlai''s talk with Kellezi on aid to Albania: China bears international duty as it can, and would not be a Marxist–Leninist if it kept back what it could give;{1} but with three years'' successive disaster and the Soviet withdrawal of experts, help cannot be as much, as fast, as large or as good as Albania wishes; Albania to prepare two ways, good and bad, and to teach its people to prepare for hard struggle and a long fight.{2}'
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 447 (Dec. 31, 1961); [[w.zhou-enlai-waijiao-huodong]], 327 (Dec. 24, 1961; 与阿尔巴尼亚政府经济代表团会谈). Made public: 1993. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 447 (Dec. 31, 1961); [[w.zhou-enlai-waijiao-huodong]], 327 (Dec. 24, 1961; 与阿尔巴尼亚政府经济代表团会谈); [[w.qian-xiangli-lishi-de-bianju]], 265 (Qian dates the talk Dec. 25). Made public: 1993. Check: Qian Xiangli, 265, dates Zhou''s talk with Kellezi Dec. 25; the Zhou nianpu has Dec. 31 and the Waijiao huodong Dec. 24. Names: Zhou Enlai.'
     src:
       c: 2788f149
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 447: ?'
         - 'w.zhou-enlai-waijiao-huodong 327: 1'
+        - 'w.qian-xiangli-lishi-de-bianju 265: ?'
     tags: [polity:prc, polity:al, name:zhou-enlai, vis:only:prc+al]
     variants:
       - unit: '1'
         witness: w.zhou-enlai-waijiao-huodong
         reads: Dec. 24 (talks with the Albanian government's economic delegation); the entry has Dec. 31
         at: '327'
+      - field: date
+        value: '1961-12-25'
+        witness: w.qian-xiangli-lishi-de-bianju
+        reads: Zhou talks with Kellezi on aid to Albania on Dec. 25 (12月25日，周恩來同來華的阿爾巴尼亞領導人凱萊齊談援阿問題)
+        at: '265'
   - id: cal.1961-12.china-leadership-4
     when: Dec., early
     date: 1961-12
@@ -5779,3 +5785,10 @@ entries:
     c: By the end of 1961, 90.1 percent of the production teams of Anhui 安徽 practice the responsibility fields 責任田. Lin Yunhui writes that cadres and masses call them "model fields" and a "miraculous medicine" for restoring production.
     n: '[[w.lin-yunhui-wutuobang-yundong]], 706. See [[cal.1961-03-06.china-agriculture-2]]. Check: the day.'
     tags: [polity:prc, vis:only:prc]
+  - id: cal.1961-12-31.china-economy
+    when: By Dec. 31
+    date: '1961-12-31'
+    thread: china-economy
+    c: 'Shandong 山東, by the end of 1961: enterprises, state and collective, 7,530, down 3,992 from 11,522 a year before; capital construction investment 415 million yuan, down 1.082 billion from 1.497 billion; steel, iron and coal output much reduced; nearly 100,000 people sent to support the border regions.'
+    n: '[[w.qian-xiangli-lishi-de-bianju]], 176. To check: Tan Qilong 譚啟龍, "Huigu liushi niandai Shandong de guomin jingji tiaozheng" 〈回顧六十年代山東的國民經濟調整〉, in *Ershi shiji liushi niandai Shandong guomin jingji tiaozheng* 《二十世紀六十年代山東國民經濟調整》 (Hong Kong: Tianma, 2002), 224 (cited by [[w.qian-xiangli-lishi-de-bianju]], 176 n.32). Check: the day; the book gives the year''s end.'
+    tags: [polity:prc, ok:fields-place]
