@@ -1,27 +1,31 @@
 patch: 2026-12-10-small-readings-y19
-by: 'small-readings-y19 (Sonnet reader): the ops that touch entries only the Y12 or Y14 patches add (merge after them)'
+by: 'small-readings-y19 (Sonnet reader; audited and corrected by the Opus audit, Dec. 10, 2026): the ops that touch entries only the Y7 and Y14 patches add (merge after them)'
 ops:
 - add-words:
     id: cal.1960-02-18.united-nations
     after: end
-    words: 'The appointment follows Tuomioja''s recommendation of Dec. 11, 1959 that the Secretary-General appoint a high-level personal representative to co-ordinate the U.N. and specialized agencies'' programmes in Laos, advise the Lao Government and supervise the development projects.'
-    text: 'Tuomioja to Hammarskjöld, "Report on Economic Conditions in Laos," Dec. 11, 1959, para. 179 ([file p. 52](https://weburn.kb.se/handskrifter/554/004351554,7000037.pdf#page=52); Hammarskjöld papers, Royal Library, Stockholm).'
+    words: Tuomioja's report of Dec. 11, 1959 had recommended that the Secretary-General appoint a high-level personal representative to co-ordinate the programmes of the U.N. and the specialized agencies in Laos, advise the Lao Government and supervise the carrying out of the development projects.
+    text: 'Tuomioja to Hammarskjöld, "Report on Economic Conditions in Laos," Dec. 11, 1959, para. 179, at 49 ([file p. 52](https://weburn.kb.se/handskrifter/554/004351554,7000037.pdf#page=52); Hammarskjöld papers, Royal Library, Stockholm).'
 - names:
     id: cal.1960-02-18.united-nations
     add: [Tuomioja]
     tags: [name:tuomioja-sakari-severi]
-- variant:
+- add-words:
     id: cal.1960-04-03.laos
-    'on': Laos is due to hold its legislative elections, the first Sunday of April, as the electoral law of Mar. 1, 1957 provides
-    witness: x.1959-11-25.engers-to-hammarskjold-unafe-803
-    reads: 'Khamphan Panya, Nov. 25, 1959: the Assembly''s term would be allowed to expire and the Government would announce in early December that new elections would be held in five or six months'' time (Engers, cable UNAFE 803)'
-    at: file p. 22
-- check:
+    after: end
+    words: On Nov. 25, 1959, at a farewell luncheon, Khamphan Panya had told Engers that the Assembly's term would be let expire and that the Government would announce early in December new elections in five or six months.
+    text: 'Engers to Hammarskjöld, cable UNAFE 803, Bangkok, Nov. 25, 1959 ([file p. 22](https://weburn.kb.se/handskrifter/554/004351554,7000049.pdf#page=22); Hammarskjöld papers, Royal Library, Stockholm).'
+- names:
     id: cal.1960-04-03.laos
-    text: 'Check: the day. Khamphan Panya told Engers on Nov. 25, 1959 that the Government would announce in early December elections in five or six months, which is May or June ([file p. 22](https://weburn.kb.se/handskrifter/554/004351554,7000049.pdf#page=22), cable UNAFE 803); Phoui''s communiqué of Dec. 4 then named the first Sunday of April.'
-- check:
+    add: [Khamphan, Engers]
+    tags: [name:khamphan-panya, name:j-f-engers]
+- add-words:
     id: cal.1960-01-13.laos-4
-    text: 'Check: the day the powers were granted. The State Department''s *The Situation in Laos* (Sept. 1959), at 15 ([file p. 26](https://weburn.kb.se/handskrifter/554/004351554,7000004.pdf#page=26); Hammarskjöld papers, Royal Library, Stockholm), has the Assembly grant them on Jan. 14, 1959, for twelve months; the Presidency of the Council''s correction of Dec. 7, 1959 has them granted Jan. 12 and ending Jan. 13, 1960 ([file p. 9](https://weburn.kb.se/handskrifter/554/004351554,7000036.pdf#page=9)). The two pages differ.'
-- check:
+    after: end
+    words: The Assembly had granted the powers on Jan. 14, 1959, for twelve months, at the extraordinary session it opened on Jan. 12, the day the Prime Minister's office's correction gives.
+    text: 'FRUS 1958–60, XVI, doc. [205](https://history.state.gov/historicaldocuments/frus1958-60v16/d205) (editorial note, from Vientiane telegrams 1225 and 1241, Jan. 12 and 14, 1959). Department of State, *The Situation in Laos* (Sept. 1959), at 14–15 ([file pp. 25–26](https://weburn.kb.se/handskrifter/554/004351554,7000004.pdf#page=25), the scan upside down; Hammarskjöld papers, Royal Library, Stockholm).'
+- add-words:
     id: cal.1960-02.laos-2
-    text: 'Check: earlier postponements. The criminal court''s session of Oct. 26, 1959 was put off (Engers, cable 147, Oct. 25, [file p. 58](https://weburn.kb.se/handskrifter/554/004351554,7000049.pdf#page=58)); the trial was then announced for Nov. 2 (cable 155, Oct. 26, [file p. 54](https://weburn.kb.se/handskrifter/554/004351554,7000049.pdf#page=54)); on Nov. 3 it was put off once more, for two to four weeks (cable 170, [file p. 49](https://weburn.kb.se/handskrifter/554/004351554,7000049.pdf#page=49)).'
+    after: end
+    words: 'The trial had been put off before: the Minister of Justice put off "for technical reasons" the criminal court''s session due at Vientiane on Oct. 26, 1959; on Oct. 26 the Ministry announced that the trial of Souphanouvong and his collaborators would open Nov. 2; on Nov. 3 Engers reported it put off once more, for two to four weeks, to give the defense more time.'
+    text: 'Engers to Hammarskjöld, cables 147, Oct. 25, 1959 ([file p. 58](https://weburn.kb.se/handskrifter/554/004351554,7000049.pdf#page=58)), 155, Oct. 26 ([file p. 54](https://weburn.kb.se/handskrifter/554/004351554,7000049.pdf#page=54)), and 170, Nov. 3 ([file p. 49](https://weburn.kb.se/handskrifter/554/004351554,7000049.pdf#page=49)), Vientiane; Hammarskjöld papers, Royal Library, Stockholm.'

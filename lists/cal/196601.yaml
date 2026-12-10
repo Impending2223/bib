@@ -105,14 +105,65 @@ entries:
       - nanchang
       - shangrao
     thread: china-mao
-    c: Mao, ill at Nanchang, sends for Li Zhisui and the head nurse Wu Xujun. The Jiangxi provincial Party committee calls the Shangrao prefecture public security at 3 a.m.; after two hours of failed calls an officer comes by jeep to Wang Dongxing's village, where the two are. They set out at once, Wang Dongxing with them. By Li Zhisui's account.
-    n: '[[w.zhisui-private-life-of-chairman]], 437 ("at three that morning"). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui, Wang Dongxing, Wu Xujun.'
+    c: Mao, ill at Nanchang, sends for Li Zhisui and the head nurse Wu Xujun.{2} The Jiangxi provincial Party committee calls the Shangrao prefecture public security at 3 a.m.; for two hours its calls on to Wang Dongxing's village do not get through.{3} By Li Zhisui's account.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '4': '1'
+    n: '[[w.zhisui-private-life-of-chairman]], 437 ("at three that morning"). [[w.zhisui-mao-zedong-siren-yisheng]], 423 (今天早上三點多鐘; 叫了兩個多小時也叫不到後田大隊). Li has the officer reach the village when the New Year''s dumplings were almost made, after the morning''s walk there (437, "When we were almost done"), not at 3 a.m. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui, Wang Dongxing, Wu Xujun.'
+    src:
+      c: e3e10525
+      rows:
+        - 'w.zhisui-private-life-of-chairman 437: ?'
+        - 'w.zhisui-mao-zedong-siren-yisheng 423: ?'
     gloss:
       title: Commentary
       text:
         - 'Li Zhisui (1994): Li says he "was still the only doctor Mao trusted" ([[w.zhisui-private-life-of-chairman]], 439). The Chinese edition has the same, 唯一信任的醫生 ([[w.zhisui-mao-zedong-siren-yisheng]], 424).'
     tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui, name:wang-dongxing, name:wu-xujun]
     time_zone: Asia/Shanghai
+    variants:
+      - unit: '3'
+        witness: w.zhisui-mao-zedong-siren-yisheng
+        reads: 今天早上三點多鐘，省委辦公廳打電話到鉛山縣, a little after three that morning the provincial committee's office telephones Qianshan county
+        at: '423'
+  - id: cal.1966-01-01.china-hai-rui
+    when: By Jan. 1
+    date: '1966-01-01'
+    place: jiangxi
+    thread: china-hai-rui
+    also: [china-four-cleanups]
+    c: Shixi 石溪, Qianshan county 鉛山縣. Li Zhisui reads Yao Wenyuan's article on *Hai Rui Dismissed from Office*, printed in Shanghai's *Wenhui bao* on Nov. 10, one of the few things he reads there. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 440 ("one of the few things I had read"). [[w.zhisui-mao-zedong-siren-yisheng]], 426 (這篇文章我在鉛山時就讀過; 一九六五年十一月十日的上海《文匯報》). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1965-11-10.china-leadership]]. Names: Li Zhisui, Yao Wenyuan. Check: the day. Li gives none. He read it after its printing on Nov. 10, 1965, and in Shixi, which he left on the morning of Jan. 1, 1966 (437). He does not say which printing he read; the Peking papers reprinted the article from Nov. 29 ([[cal.1965-11-29.china-leadership-2]]).'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): Li says the critique "had puzzled" him, since Mao "had promoted the traditional operas about Hai Rui", and that he "could not understand why" Wu Han or the play was under attack ([[w.zhisui-private-life-of-chairman]], 440–41). The Chinese edition has him unable to make out the article''s intent, 我弄不清姚這文章的意圖 ([[w.zhisui-mao-zedong-siren-yisheng]], 426).'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, name:yao-wenyuan]
+  - id: cal.1966-01-01.china-four-cleanups
+    when: Jan. 1
+    date: '1966-01-01'
+    place: jiangxi
+    thread: china-four-cleanups
+    also: [china-mao]
+    c: Li Zhisui and the head nurse Wu Xujun walk through rain and mud to Houtian 後田, the village where Wang Dongxing is based, to keep New Year's Day with the Group One team. Wang has meat and flour sent in, and the team sets about making dumplings. The villagers keep the lunar new year and do not join. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 437 (all but the village''s name; "That morning"). [[w.zhisui-mao-zedong-siren-yisheng]], 422–23 (all but the meat and flour; 早上; the village, 後田村, 後田大隊). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Li Zhisui, Wu Xujun, Wang Dongxing.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, name:wu-xujun, name:wang-dongxing]
+    time_range:
+      - 1965-12-31T22:00Z
+      - 1966-01-01T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
+  - id: cal.1966-01-01.china-mao-2
+    when: Jan. 1
+    date: '1966-01-01'
+    place: jiangxi
+    thread: china-mao
+    follows:
+      - cal.1966-01-01.china-four-cleanups
+    c: Houtian 後田, Qianshan county. Zhang Zhenhe 張鎮和, head of the Shangrao prefecture's public security office, arrives by jeep, the dumplings almost made, with word that Mao, ill at Nanchang, wants Li Zhisui and Wu Xujun at once. Wang Dongxing will not let Li go back to Shixi to pack, the trip being secret, and goes with them. They leave without eating. By Li Zhisui's account.
+    n: '[[w.zhisui-private-life-of-chairman]], 437–38 (all but the officer''s name; "When we were almost done"). [[w.zhisui-mao-zedong-siren-yisheng]], 423 (上饒專區公安處張鎮和處長坐著一輛吉普車來了; 汪堅持立刻出發). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966-01-01.china-mao]]. Names: Wang Dongxing, Mao Zedong, Li Zhisui, Wu Xujun.'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui, name:wu-xujun, name:wang-dongxing]
   - id: cal.1966-01-02.vietnam
     when: Jan. 2
     date: '1966-01-02'
@@ -4262,18 +4313,21 @@ entries:
     place: nanchang
     thread: china-mao-cr
     also: [china-mao]
-    c: 'Mao, about midnight, hands Li Zhisui Yao Wenyuan''s pamphlet on Hai Rui: an idea of Jiang Qing and Zhang Chunqiao; the Peking papers refused it nineteen days, till he sent word; "awfully tough." Li: the sleeping pills ten times the usual dose; capsules of glucose to be mixed with them, to cut the dose unseen. Mao agrees. Mao: the guesthouse is poisonous; Zhang Yaoci to get ready for Wuhan. Li passes the order on.{2} Li had found Mao in bed, reading a history of the Later Han.{4} By Li Zhisui''s account.{3}'
+    c: 'Mao, about midnight, hands Li Zhisui Yao Wenyuan''s pamphlet on Hai Rui: an idea of Jiang Qing and Zhang Chunqiao; the Peking papers refused it nineteen days, till he sent word; "awfully tough."{5} Li promises to read the article again; Mao tells him to take another look, then say what he thinks.{7} Li: the sleeping pills ten times the usual dose; capsules of glucose to be mixed with them, to cut the dose unseen. Mao agrees. Mao: the guesthouse is poisonous; Zhang Yaoci to get ready for Wuhan. Li passes the order on.{6} Li had found Mao in bed, reading a history of the Later Han.{4} By Li Zhisui''s account.{3}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.zhisui-private-life-of-chairman]], 440–43; [[w.zhisui-private-life-of-chairman]], 440; [[w.zhisui-mao-zedong-siren-yisheng]], 425 (毛躺在床上看《後漢書》); [[w.zhisui-mao-zedong-siren-yisheng]], 425–28 (毛告訴我，這文章是江青和張春橋共同商量，由姚文元執筆寫成; 過了十九天才在北京見報; 「他們厲害不厲害」). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1965-11-23.china-leadership]]. Names: Mao Zedong, Li Zhisui, Yao Wenyuan, Jiang Qing, Zhang Chunqiao, Zhang Yaoci. Check: the day; Li has it "a week after I had come back", at about midnight.'
+      '5': '2'
+      '6': '2'
+    n: '[[w.zhisui-private-life-of-chairman]], 440–43; [[w.zhisui-private-life-of-chairman]], 440; [[w.zhisui-mao-zedong-siren-yisheng]], 425 (毛躺在床上看《後漢書》); [[w.zhisui-mao-zedong-siren-yisheng]], 425–28 (毛告訴我，這文章是江青和張春橋共同商量，由姚文元執筆寫成; 過了十九天才在北京見報; 「他們厲害不厲害」); [[w.zhisui-private-life-of-chairman]], 442. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Check: the Chinese edition (427) has no promise to read the article again and no request for Li''s view. See [[cal.1965-11-23.china-leadership]]. Names: Mao Zedong, Li Zhisui, Yao Wenyuan, Jiang Qing, Zhang Chunqiao, Zhang Yaoci. Check: the day; Li has it "a week after I had come back", at about midnight.'
     src:
-      c: 08051931
+      c: fbd24ebc
       rows:
-        - 'w.zhisui-private-life-of-chairman 440–43: 2, 3'
+        - 'w.zhisui-private-life-of-chairman 440–43: 5, 6, 3'
         - 'w.zhisui-private-life-of-chairman 440: 4'
         - 'w.zhisui-mao-zedong-siren-yisheng 425: 4'
-        - 'w.zhisui-mao-zedong-siren-yisheng 425–28: 2'
+        - 'w.zhisui-mao-zedong-siren-yisheng 425–28: 5, 6'
+        - 'w.zhisui-private-life-of-chairman 442: 7'
     gloss:
       title: Commentary
       text:
