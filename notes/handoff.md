@@ -110,6 +110,7 @@ The order below is the owner's of Dec. 8 ("Please do put items 1, 2, and 3 first
 53. The Note Crisis of 1961 (Finland): check whether the calendar has it; if not, a reading. The session's own suggestion (Dec. 3), so at the bottom (ruling 155). The calendar has none of it; the brief and the list of 58 documents are ready (`notes/briefs/frus-finland-1961-63.md`, `notes/frus-reading/finland-1961-63.tsv`). A Sonnet reader started Dec. 9 was stopped before it wrote anything.
 
 **Not queued (the owner, Nov. 16):** Operation SOLO's visibility leads; tidying (book copies, claim maps); the Near East skeletons; the JFK, RFK and LBJ oral histories. **Shelved:** the notes sweep (`tools/works/endnotes.py`), until the witness trees (Nov. 13). **Cut** (Dec. 1): *Wenxian* run 2, the register's leftovers, the *Văn kiện Đảng* page cites, the claims display previews, the atomic-claims trial, R27's remainder.
+54. "Made public" dates by part: `tools/bib/vis.py` applies a "Made public" date to the whole entry, so an entry whose parts were printed in different years (`cal.1966-08-12.china-leadership`: 1994, 1996, 1997, 2006, 2008, 2011) shows only one date. Found by the Li 2g audit, Dec. 10. The session's own suggestion, so at the bottom (ruling 155).
 
 ## For the owner to procure
 
