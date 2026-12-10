@@ -715,3 +715,21 @@ The patch `inbox/2026-12-10-li-zhisui-2j.yaml` was corrected in place; the note 
 **The held ops.** The cite of English 440 and 441 on `cal.1960-11-13.china-leadership-3` is dropped: neither page says Wu Han wrote the play in answer to the call (441 has the play "seemed to agree" with it); 442 is cited there already. The `follows` (the play after the call) is kept. There is no Shixi / 鉛山 difference: Shixi (石溪鎮) is in 鉛山 county (Chinese 412), so no Check is needed.
 
 **Passed over.** Li's reading of Yao's article at Shixi was passed over on no ground R18 gives. It is an entry, and waits for a Sonnet reader.
+
+## Reader 2k: Li's reading of Yao Wenyuan's article at Shixi, and the pages around it (Dec. 10, 2026; Sonnet; patch `inbox/2026-12-10-li-zhisui-2k.yaml`; note `notes/leftovers/li-zhisui-2k.md`)
+
+**Pages read.** English printed pp. 425–43 whole, from the text layer (PDF page = printed page plus 52). Chinese pp. 412–15 and 419–27, as page images (two printed pages to a PDF page; printed 419 is PDF page 240, and the PDF page is half the printed page plus 31); pp. 416–18 are blank or show through from the plates. The calendar was searched by thread (`china-hai-rui`, `china-mao`, `china-four-cleanups`), by name (Li Zhisui, Wang Dongxing, Liu Yalou) and by the words "Shixi", "dumpling", "Ming tombs" and "untouchable", for Nov. 1965 to Jan. 1966.
+
+**Entered (4).** `cal.1966-01-01.china-hai-rui`: Li reads Yao's article at Shixi (English 440, Chinese 426), "By Jan. 1" (R15a: after the printing of Nov. 10, and before he leaves Shixi on Jan. 1; English 437), with Li's puzzlement in the gloss, dated 1994 (R19b). `cal.1965-11.china-four-cleanups`: Wang Dongxing is summoned from Qianshan county for an urgent meeting (433; Chinese 419), "Nov., early", the Chinese edition kept as a variant (by telephone, the end of November). `cal.1965-12.china-leadership-28`: Wang, back from Hangzhou, shows Li the navy papers with Mao's note on one (435–36; Chinese 421), after `cal.1965-12.china-leadership-27`. `cal.1966-01-01.china-four-cleanups`: Li and Wu Xujun walk through the rain to Wang's village for New Year's Day, the dumplings (437; Chinese 422–23), morning.
+
+**Cited and added to (2).** `cal.1966-01-09.china-mao-cr`: Li promises to read the article again and Mao tells him to take another look (442), added to the line, with a Check that the Chinese (427) lacks it. A Check on `cal.1965-12-01.china-leadership`: the Chinese (421) has Mao agree with Ye Qun's account.
+
+**Disagreements with other sources, kept as Checks.** Wang Dongxing's summons: Li has "early November" and has Wang go to Hangzhou, not Peking; Yang Shangkun's diary has Wang at Peking on Nov. 2, 4 and 8; the Chinese edition has the call at the end of November. The navy document with Mao's note: Li has it as a navy paper; the calendar has the note of Dec. 2 on the Lanzhou report sent by Lin Biao. The Chinese has Ye Qun's flight at the end of November and Mao agreeing with her; the entry has Mao give no view.
+
+**Already in the calendar, not entered again.** The pages' other events each have an entry and a cite: Wang's report to Li at the end of December (`cal.1965-12.china-leadership-27`), Zhou's request to Wang (`cal.1965-12.china-zhou`), Ye Qun at Hangzhou (`cal.1965-12-01.china-leadership`), Mao's note of Dec. 2 (`cal.1965-12-02.china-leadership-3`), the Ming Tombs display of June 1964 and Mao's remark on Luo (`cal.1964-06-16.china-leadership`, `cal.1964-06.china-leadership-8`, `cal.1964.china-mao-4`), the Jan. 1–2 summons, journey, Nanchang visits and the staff (`cal.1966-01-01.china-mao`, `cal.1966-01-02.china-mao`, `-2`, `-3`), the Jan. 9 night (`cal.1966-01-09.china-mao-cr`, `-leadership-5`, `-mao-3`).
+
+## Passed over (Reader 2k)
+
+Nothing on English 437–43 or Chinese 419–27 is left unentered or uncited. English 425–36 (the Shixi months) was read and its events found already in the calendar: `cal.1965-07.china-four-cleanups` and the entries after it hold the village's poverty, the film, the clothes, the class labels. Chinese 412–15 were read and agree with the English and the tree. Out of the span: none.
+
+**Leads.** The Chinese edition names the village where Wang was based as 後田村; its name in Latin letters is not given by either edition (a Check on the entry).

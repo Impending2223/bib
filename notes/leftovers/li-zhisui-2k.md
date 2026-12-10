@@ -1,0 +1,6 @@
+# Li Zhisui, reader 2k: what is left
+
+- Merge note: `cal.1965-12.china-leadership-28` will be flagged as a possible duplicate of `-27` and `-23`. It is distinct (Wang shows Li documents; `-27` is Wang's telling Li of the four men). After the merge, `./bib resolve cal.1965-12.china-leadership-28 --take keep`.
+- The day of `cal.1966-01-01.china-hai-rui`: "By Jan. 1" rests on Li's having read it at Shixi, which he left on the morning of Jan. 1 (English 437). Li's phrase "a week after I had come back" (440; Chinese 425, 我回南昌後一星期) puts the night of Jan. 9 in the same week as his return to Nanchang; the entry does not depend on it.
+- `cal.1966-01-01.china-mao` (3 a.m. call, summons) was not given a `follows` on the New Year's Day entry: the patch-check refuses it, since the call's time is before the morning walk. The New Year's Day entry (`cal.1966-01-01.china-four-cleanups`) has the morning range; the Shangrao official arrives while the dumplings are almost done (English 437), which is later than the 3 a.m. call, but the record of the entry is that call.
+- A pattern in the `at:` of the existing `cal.1965-12.china-leadership-27` ("Dec., end", `at: before 1965-12-21`): "end" would sit after the 21st. The new `-28` copies it for the order; an audit may reset both.
