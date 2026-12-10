@@ -51,3 +51,4 @@
 - roosevelt-franklin-d: {name: Franklin D. Roosevelt, polity: us} (v5-1962j audit)
 - cai-xitao: {name: Cai Xitao, chars: 蔡希陶, polity: prc}; tag + Names on cal.1960-11-13.china-leadership-3 and cal.1961-04-14.china-leadership (1964-65l audit)
 - yang-zhenning: {name: Yang Zhenning, chars: 楊振寧} (v5-1964-65o)
+- From small Y (notes/leftovers/small-readings-y.md): Pu Guizhong 普贵忠, Han Feng 寒峰, Fu Tiguang 傅体广, Yang Xianwen, Cheng Xinquan, Huang Xiaokang, Wang Zhonglong (rows and tags). Six rows not found by web search; the Drive not searched: a second Sonnet reader for them.
