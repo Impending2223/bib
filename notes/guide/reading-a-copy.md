@@ -133,6 +133,11 @@ A ZIP has no printed pages of its own. Delete the ZIP and the extracted files wh
 - The Public Papers: the govinfo PDF the note links, at its `#page=`; and the item's page on the American Presidency Project (presidency.ucsb.edu), read with WebFetch. Ask WebFetch to quote the date line and the words you need.
 - White House recordings: the catalogues under `daybook/recordings/` give each recording's time and participants.
 - The Congressional Record, the Statutes and the cases: the links the notes give.
+- *Peking Review*, from 1958, every issue with its supplements: massline.org/PekingReview/ (by year, e.g. `https://www.massline.org/PekingReview/PR1963/PR1963-36.pdf`), and the same scans at marxists.org/subject/china/peking-review/ (`.../1963/PR1963-36.pdf`). Page scans with no text layer: OCR to find the page, then read the page image (§5, §6).
+- *Hongqi* (Red Flag), 1958–69: bannedthought.net, China/Magazines/Hongqi/. Page scans with no text layer.
+- 国务院公报 (State Council Gazette), 1954–66: Wikimedia Commons, one category a year under "State Council Gazette", one PDF per issue.
+- *Renmin ribao* and *Cankao xiaoxi*: cn.govopendata.com, `/renminribao/YYYY/MM/DD/PAGE/` and `/cankaoxiaoxi/YYYY/MM/DD/PAGE/`, full text; fetch with `curl -s -A 'Mozilla/5.0' URL`, a few seconds apart.
+- Before you say a work has no copy, look here and in `notes/proposals/document-collections-inventory.md` (the collections found online, with where each is), not only on the Drive.
 
 A host the session's network does not allow fails with a proxy error. Say which host in your report; do not go round it.
 
