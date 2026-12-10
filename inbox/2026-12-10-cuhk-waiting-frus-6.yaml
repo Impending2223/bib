@@ -22,8 +22,8 @@ ops:
       date: '1962-11-09'
       place: bonn
       thread: europe-and-the-alliance-federal-republic
-      c: Bonn, the Bundestag, 47th sitting, 9:01 to 10:54 a.m. Rasner (CDU/CSU) objects, on the ground of notice, to taking up the Food Committee's report on the levy on imported slaughtered geese (Drs. IV/703, IV/717). Strobel and Mommer say the Ältestenrat had agreed to it. Gerstenmaier rules that the objection stands under §§ 77 and 124 of the rules; a two-thirds vote could set it aside and none is moved. The report is not taken that day.
-      n: '[Bundestag, Plenarprotokoll 4/47](https://dserver.bundestag.de/btp/04/04047.pdf) (Nov. 9, 1962), 2071–74 (the objection and the ruling). Names: Gerstenmaier. Check: the hour of the objection within the sitting.'
+      c: Bonn, the Bundestag, 47th sitting Rasner (CDU/CSU) objects, on the ground of notice, to taking up the Food Committee's report on the levy on imported slaughtered geese (Drs. IV/703, IV/717). Strobel and Mommer say the Ältestenrat had agreed to it. Gerstenmaier rules that the objection stands under §§ 77 and 124 of the rules; a two-thirds vote could set it aside and none is moved. The report is not taken that day.
+      n: '[Bundestag, Plenarprotokoll 4/47](https://dserver.bundestag.de/btp/04/04047.pdf) (Nov. 9, 1962), 2071–74 (the objection and the ruling). Names: Gerstenmaier. Check: the hour of the objection; the sitting ran 9:01 to 10:54 a.m.'
       tags:
       - polity:de
       - name:gerstenmaier-eugen-k-a
@@ -31,12 +31,12 @@ ops:
     id: cal.1962-11-09.europe-and-the-alliance-federal-republic
     add:
     - cal.1962-11-09.europe-and-the-alliance-federal-republic-2
-    basis: the printed order alone ([Bundestag, Plenarprotokoll 4/47](https://dserver.bundestag.de/btp/04/04047.pdf) (Nov. 9, 1962), 2071–75)
+    basis: the printed order alone (Bundestag, Plenarprotokoll 4/47, 2071–75)
 - add-words:
     id: cal.1962-11-09.europe-and-the-alliance-federal-republic
-    after: against his earlier statements.
+    after: Strauss, Defense Minister, admits a part in the arrest of Conrad Ahlers in Spain, against his earlier statements.
     words: Strauss says the expert opinion was asked on Oct. 9 and came on Oct. 19 after one reminder; he learned of it on Oct. 16 and asked Hopf to handle the matter. The Federal Criminal Office's security group tells the ministry between 1 and 2 a.m. of Oct. 27 that Ahlers is in Spain or Tangier and that the attaché in Madrid, Oster, knows. Oster, who would speak only to the minister's voice, is put through to Strauss, who repeats what is known; Oster tells the Spanish authorities. Strauss denies that Ahlers's wife was named. He took part in no meeting between Oct. 16 and 26. Asked about Hopf's dismissal, he declines to answer. Asked whether the ministry had the warrant telegraphed to Oster, he refers the question to Höcherl.
-    item: '[Bundestag, Plenarprotokoll 4/47](https://dserver.bundestag.de/btp/04/04047.pdf) (Nov. 9, 1962), 2075–84'
+    text: '[Bundestag, Plenarprotokoll 4/47](https://dserver.bundestag.de/btp/04/04047.pdf) (Nov. 9, 1962), 2075 (Strauss''s answers, 2075–2084)'
 - add:
     entry:
       id: cal.1962-11-09.europe-and-the-alliance-federal-republic-3
@@ -99,7 +99,7 @@ ops:
     id: cal.1963-10-18.europe-and-the-alliance-federal-republic-3
     after: Debate set for Oct. 24.
     words: 'The rest of the speech: federal and Länder tasks; education and research as the social question of the day; savings promotion and private property, with public housing to pass to its tenants; a social inquiry to be ordered at once; family burden equalization, health and sick pay, the war-victims'' and expellees'' bills; the emergency constitution and a bill under Article 10 limiting the secrecy of the post; civil-service pay; competition policy, with the cartel report and guidelines on cooperation to appear within days; the council of experts to be staffed, budget planning over about four years, no "planification"; reform of the turnover tax and a review of the income-tax scale; a transport program; for farming, the grain price, the Green Plan and the Kennedy Round; restitution to stand. He ends with a quotation from Goethe.'
-    item: '[Bundestag, Plenarprotokoll 4/90](https://dserver.bundestag.de/btp/04/04090.pdf) (Oct. 18, 1963), 4201–08'
+    text: '[Bundestag, Plenarprotokoll 4/90](https://dserver.bundestag.de/btp/04/04090.pdf) (Oct. 18, 1963), 4201–08'
 - add:
     entry:
       id: cal.1963-10-18.europe-and-the-alliance-federal-republic-5
@@ -126,6 +126,7 @@ ops:
       - polity:de
       - name:adenauer-konrad
       - name:brentano-heinrich-von
+      - ok:fields-place
 - add:
     entry:
       id: cal.1962-11-27.europe-and-the-alliance-federal-republic-2
@@ -172,6 +173,7 @@ ops:
       tags:
       - polity:de
       - name:schroder-gerhard
+      place: bonn
 - add:
     entry:
       id: cal.1963-01-11.europe-and-the-alliance-federal-republic
@@ -199,6 +201,9 @@ ops:
       - polity:fr
       - name:monnet-jean
       - name:adenauer-konrad
+      time: 1963-01-20T19:00Z
+      time_approx: true
+      time_zone: Europe/Paris
 - add:
     entry:
       id: cal.1963-02-01.europe-and-the-alliance-federal-republic
@@ -212,6 +217,7 @@ ops:
       - polity:us
       - name:kennedy-john-f
       - name:adenauer-konrad
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-02-04.europe-and-the-alliance-federal-republic
@@ -224,6 +230,7 @@ ops:
       - polity:de
       - name:adenauer-konrad
       - name:carstens-karl
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-02.europe-and-the-alliance-federal-republic
@@ -331,12 +338,10 @@ ops:
       - name:erhard-ludwig
 - cite:
     id: cal.1963-04-23.europe-and-the-alliance-federal-republic
-    item: '[[w.granieri-ambivalent-alliance]], 175 (159 to 47, 19 abstentions, after Adenauer''s last appeal)'
-    'on': The CDU/CSU caucus names Erhard its candidate for Chancellor, by a large majority
+    item: '[[w.granieri-ambivalent-alliance]], 175 (the caucus''s vote: 159 to 47, 19 abstentions, after Adenauer''s last appeal)'
 - cite:
     id: cal.1963-05-16.europe-and-the-alliance
-    item: '[[w.granieri-ambivalent-alliance]], 174 (four votes against, four abstentions; Adenauer, who said he never meant to contradict the Atlantic commitments, receives a standing ovation)'
-    'on': The Bundestag ratifies the Franco-German treaty with a preamble
+    item: '[[w.granieri-ambivalent-alliance]], 174 (the vote and the ovation: four votes against, four abstentions; Adenauer, who said he never meant to contradict the Atlantic commitments, receives a standing ovation)'
 - add:
     entry:
       id: cal.1962-12-18.europe-and-the-alliance-federal-republic
@@ -412,6 +417,7 @@ ops:
       tags:
       - polity:de
       - polity:pl
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-04-04.comecon
@@ -487,6 +493,7 @@ ops:
       - polity:de
       - polity:ddr
       - name:adenauer-konrad
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-09-18.comecon
@@ -519,6 +526,7 @@ ops:
       n: 'The Bundeszentrale für politische Bildung''s [*Deutschland Chronik*, Oct. 20, 1963](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131544/20-oktober-1963/). Check: the hour and the place; the Chronik gives the day only.'
       tags:
       - polity:ddr
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-10-28.comecon
@@ -530,6 +538,7 @@ ops:
       tags:
       - polity:ddr
       - polity:ye
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-11-13.comecon
@@ -557,7 +566,7 @@ ops:
       - name:erhard-ludwig
 - add-words:
     id: cal.1962-11-20.europe-and-the-alliance-federal-republic
-    after: by DM 400 million.
+    after: The Cabinet agrees to meet the Bundesbank's conditions for raising the swing credit with East Germany by DM 400 million.
     words: 'TOP 1 and 2: personnel, among them promotions to brigadier general and consuls general named for Amsterdam and Singapore. TOPs 5 and 6: the supplementary agreements with the Netherlands of May 14, 1962, on finance and on the Ems-Dollart, approved. TOP 7: British currency aid, with the American aid Kennedy had also asked, held to the next sitting; TOP 8, the all-German Olympic teams, likewise. TOPs 3 and 4, the EEC action program and funds for civil aircraft, are not taken. At 10:55 Adenauer limits the sitting to the ministers. By Merkatz''s notes they take up civil-service pay and the *Spiegel* affair: Adenauer is against a minority government; Strauss says all was done properly and security was endangered. The Cabinet approves the bill of 65 members (BT-Drs. IV/673) for a one-time 30 percent of gross pay and DM 20 for the married and for each child, DM 315 million, under Article 113.'
     item: '[[w.kabinettsprotokolle-1962]], [54th session, Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e) (TOPs 1–8, D and nn.4, 7, 8, 18)'
 - names:
@@ -573,7 +582,7 @@ ops:
     add: '*Bulletin des Presse- und Informationsamtes* no. 214 (Nov. 17, 1962), 1817 (the communiqué of the Washington talks of Nov. 14–15), and FRUS, Berlin Crisis 1962–1963, 427–43 (cited by [[w.kabinettsprotokolle-1962]], 54th session, n.3, with Foreign Office files B 130, vols. 8418 and 3938)'
 - add-words:
     id: cal.1962-12-12.europe-and-the-alliance-federal-republic
-    after: when the new ministers are sworn.
+    after: Globke tells the Cabinet how the resignations of the ministers who leave will be handled and when the new ministers are sworn.
     words: 'TOP 2: on Westrick''s report the Cabinet approves the Economics Minister''s paper of Dec. 5: guidelines for premiums for closing coal mines, a bill to rationalize coal mining due by Jan. 10, 1963, and the fuel-oil tax to run five years, not two. The DM 234 million for the wage settlement is to come from the federal budget, North Rhine-Westphalia having refused its share; Adenauer overrules Korff''s wish to wait for the new Finance Minister. TOP 3: the bill limiting building, with two exceptions added at Hopf''s request, for defense works and international obligations; the land-tax question is set apart. Westrick reports for the state secretaries'' committee on Berlin and the talks with the Berlin Senate; Adenauer tells the Cabinet of Brandt''s latest telegram and sends von Eckardt to see Brandt the next day. TOP 5: the Second Reorganization Law for war victims: the Cabinet agrees to the Labor Minister''s letter to the Bundestag President that no bill can come before the budget is clear. Lahr reports on a second vice-president for the High Authority of the Coal and Steel Community; the Economics Minister holds it intolerable to leave the post empty when Germany''s turn comes, and the Cabinet notes this. The filling of the vacancies at the Court of Justice is put off to before Christmas. TOP 4, the answer on the turnover tax, is not taken.'
     item: '[[w.kabinettsprotokolle-1962]], [57th session, Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8) (TOPs 1–5, B–D and nn.4–20)'
 - names:
@@ -591,7 +600,7 @@ ops:
     add: '*Bulletin des Presse- und Informationsamtes* no. 231 (Dec. 14, 1962), 1961 f., and no. 232 (Dec. 15, 1962), 1969 f. (the Cabinet changes, cited by the 57th session, n.21)'
 - add-words:
     id: cal.1963-10-02.europe-and-the-alliance-federal-republic
-    after: the Chancellor chairs the new committee.
+    after: the Cabinet adopts Adenauer's proposals of Sept. 27, with the Economic Cooperation Minister's change that the Chancellor chairs the new committee.
     words: 'The Interior Minister says the press reports on the Verfassungsschutz rest on information given in June and held back until September, to burden the new government. The Posts Minister says the Allied controls of mail and telephone cannot run without German offices and that the lines tapped are known exactly; the Defense Minister, that 7,190 suspected cases have been examined since 1956; the Interior Minister, that an Article 10 law could hardly be made without changing the Basic Law. Adenauer''s letter would put the Federal Intelligence Service under the Chancellery instead of attached to it, with more posts; the Economic Cooperation Minister suggests waiting for the new government, the Interior Minister wants the decision at once. TOP 3: the Cabinet allows DM 32.5 million over budget for the potato harvest, on condition that the sum is saved elsewhere in the Agriculture budget and that DM 2.5 million is not shown openly as an export subsidy. TOP 4: Adenauer and Schröder speak on foreign policy at length. Adenauer says Ambassador Grewe reports that the Americans have brought wheat deliveries to the USSR before NATO; the Cabinet instructs him for now that the reasons for the Soviet need be analyzed first. By Seebohm''s notes Adenauer spoke of reunification, the United States and the USSR, and Sino-Soviet tension; Schröder, of the non-aggression pact talks and ground-control posts, the test-ban treaty and the American negotiating line.'
     item: '[[w.kabinettsprotokolle-1963]], [93rd session, Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339) (TOPs 1–4 and nn.4–18)'
 - add-words:
