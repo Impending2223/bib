@@ -1,0 +1,30 @@
+# Witnesses for the waiting rows of the CUHK vol. 4-5 run waiting-other (inbox/2026-12-09-cuhk-waiting-other.yaml).
+# Mao Zedong zhuan, V, ch. 71, notes 4, 23, 34, 35 and 49 (the epub has no printed pages; the notes read in full). Edges for the merger to append to sources/witnesses/by-work/mao-zedong-zhuan.yaml:
+# - {at: 'V, ch.71 n.4', of: x.1962-11-22.renmin-ribao-cease-fire-statement-issue, kind: citation}
+# - {at: 'V, ch.71 n.49', of: x.undated.deng-xiaoping-wenxuan-iii-291-295, kind: citation}
+# n.23 (six Chinese embassy staff expelled from the Soviet Union, late June 1963) and nn.34-35 (the seventeen and the twenty-six parties) name no source: they are the editors' glosses, and make no witness (R38: an event told without a source makes none).
+- amend: x.1963-08-01.renmin-ribao-cambodge-comment
+  set:
+    read: true
+- id: x.1962-11-22.renmin-ribao-cease-fire-statement-issue
+  what: '*Renmin ribao* 《人民日报》, Nov. 22, 1962 (as Mao Zedong zhuan, V, ch. 71 n.4 gives it, for the Chinese government''s statement of Nov. 21, 0:00, on a cease-fire along the whole border from Nov. 22 and a withdrawal of 20 kilometers from Dec. 1)'
+  kind: press
+  date: '1962-11-22'
+  where: cited by the Mao zedong zhuan (V, ch. 71 n.4); the Harmonious History Archive's text of the paper has the statement itself on p. 1 of the issue of Nov. 21 ("Our government decides on a unilateral cease-fire and withdrawal along the whole frontier") and, on p. 1 of the issue of Nov. 22, the editorial "Our expectation" 《我们的期待》
+  agent:
+    - Renmin ribao 《人民日报》
+  made: contemporaneous
+  form: print
+  open: none known
+  read: true
+- id: x.undated.deng-xiaoping-wenxuan-iii-291-295
+  what: 'Deng Xiaoping, remarks looking back on the Sino-Soviet polemic ("twenty-odd years" on, when relations with the Soviet Union were normalized: both sides spoke many empty words; the real question was inequality, and the Chinese felt humiliated), in *Deng Xiaoping wenxuan* 《邓小平文选》, III (Renmin chubanshe, Oct. 1993), 291, 294, 295'
+  kind: statement
+  date: null
+  where: cited by the Mao zedong zhuan (V, ch. 71 n.49); probably Deng's talk with Gorbachev of May 16, 1989, from memory, the volume not read
+  agent:
+    - Deng Xiaoping 邓小平
+  made: later
+  form: print
+  open: not held
+  read: false
