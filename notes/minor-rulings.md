@@ -423,3 +423,27 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 178. An exchange of notes with two dates is two entries (Dec. 10, 2026). Open.
 
 - Taken by the Opus audit of small readings part X6 (`notes/leftovers/small-readings-x6-audit.md`), on the *Bulletin*'s treaty table of Nov. 14, 1960: where an agreement is made by an exchange of notes dated on two days, the first note and the completing note are two entries (R17, "a note and its reply"), the completing one pointing back. Applied to Chile, Germany and Luxembourg; the tree's Crowflight entry of Apr. 4, 1960 (Argentina) would split the same way.
+
+## 179. Four defaults of the waiting-other-10 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-10 (`notes/leftovers/cuhk-waiting-other-10-audit.md`): speeches the paper reports together, with no words from any one speaker, stay in the sitting's line (as in ruling 174); where the paper gives a name only in characters, a Japanese person is written in quoted Pinyin with a Check, and a European the page identifies by office (Lomský, Pipinelis, Mavromichalis) in Latin letters; no `follows` from the Jianzhen founding meeting to the audience, its day not being given; the Belgian visit to Albania is dated at its end, Sept. 29, 1963.
+
+## 180. Six defaults of the waiting-other-9 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-9 (`notes/leftovers/cuhk-waiting-other-9-audit.md`, "Defaults taken"): the five army basketball teams that left Sept. 4–7, 1963 are five entries, each "Sept. 4–7", the paper giving no team its day; the Vietnamese and Albanian teams of Sept. 8 are paired with their colonels, times and places by the order of 分别; ruling 156's title goes before the card `[[w.renmin-ribao]]` (a `cite` op on a tree entry keeps the card alone, as the tool requires); Japanese names the paper gives in characters keep their usual Japanese readings with a Check, as the tree writes them ("Takenaka Tsunesaburo"); the Sino-Soviet chess matches and the reception before them stay as entries; the photograph of the Sonid Right Banner horses is passed over under R26b(g).
+- The Japanese names default is overruled by the owner (Dec. 10, 2026), under ruling 77: a Japanese name given only in characters takes quoted Pinyin and a Check until an authority gives its reading. Runs 8 and 10 had it right; run 9's names are corrected.
+
+## 181. Four defaults of the waiting-frus-7 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-frus-7 (`notes/leftovers/cuhk-waiting-frus-7-audit.md`): a Bundestag procedural motion, with its speeches and its vote, is one part of the sitting; appointments made at a Cabinet sitting are entries (R6); a month-dated entry is ordered by `at:`, since patch-check refuses `follows` between month-dated entries; a place is given only where the record gives it.
+- The appointments default differs from the frus-6 audit (minor ruling 176), which left appointments out under R8a. Taken for both: appointments are entries (R6, and R0: nothing but the reader's brief and the owner narrows); frus-6's to be read again for them after it merges. To overrule: appointments stay in the sitting's line.
+
+## 182. Five defaults of the waiting-other-8 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-8 (`notes/leftovers/cuhk-waiting-other-8-audit.md`): a sitting with one reported speech keeps it in its own line; ruling 156's cite form is left to the queued script (item 33a); Japanese names the tree lacks are written in quoted Pinyin; the Latin forms the reader gave for well-known foreigners (Heath, Bonvin, Grabois) are kept, with rows; the tree's grouped cable entry of Sept. 30, 1963 is combined into the Romanian cable's entry, its id kept as an alias.
+- The Japanese names default stands: the owner settled it under ruling 77 (Dec. 10, 2026).
+
+## 183. Two defaults of the Y10 audit; one-speech sittings (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of small readings Y10 (`notes/leftovers/small-readings-y10-audit.md`): a sitting with one reported speech is still a parent with one part (ruling 114 as amended); WHO cables are dated "By" the date of the covering letter that sends them on, and the covering letter is not an act.
+- The first is overruled by the owner (Dec. 10, 2026: "No, it's just one entry, not a parent with a part."), now in ruling 114: a one-speech sitting is one entry, as the waiting-other-8 audit had it. Y10's Dec. 2, 1960 sitting is folded back into one entry.

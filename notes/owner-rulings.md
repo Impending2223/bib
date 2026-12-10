@@ -522,6 +522,7 @@ Where two rulings disagree and no later one settles it, both are kept and the di
 - A rich record takes one entry of about 100 words, the considerations and the decision kept, the color and the asides cut. It is split into entries (R17) where its acts were really separate (a call, and a comment written after it). A single sitting is not split by speaker.
 - Where it applies: R8a (the reader's brief); every reading of records.
 - Amended Dec. 10, 2026. The owner: "I believe "speeches" at meetings are sufficiently item-like to be separate items, no? We break up the NSC meetings by topic, don't we?" A sitting stays one parent entry, which says who met, where and when. Each speech or statement made at it is a subentry, `part_of` the sitting, with its own line and sources, as each item of an NSC meeting is (`notes/guide/entries.md`, subentries). "Not split by speaker" no longer holds. Entries already made the old way are split as they are next read; a pass to find them is queued.
+- A sitting with only one speech or statement reported is one entry, not a parent with one part (the owner, Dec. 10, 2026: "No, it's just one entry, not a parent with a part.").
 
 ## 115. The queue pruned: a one-off (the queue's order); `notes/minor-rulings.md`.
 
