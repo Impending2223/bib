@@ -261,12 +261,19 @@ entries:
   - id: cal.1964-05-01.china-leadership-9
     when: May 1
     date: '1964-05-01'
+    time: 1964-05-01T02:30Z
     place: peking
     thread: china-liu
     also: [china-zhou]
-    c: The Working People's Cultural Palace 劳动人民文化宫, Peking 北京. Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and others, keeps May Day among the capital's crowds.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1907. Names: Zhu De, Liu Shaoqi, Zhou Enlai.'
-    tags: [polity:prc, name:zhu-de, name:liu-shaoqi, name:zhou-enlai]
+    c: The Working People's Cultural Palace 劳动人民文化宫, Peking 北京. Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来 and others, keeps May Day among the capital's crowds.{1} They come at 10:30 a.m., Peng Zhen 彭真 with them.{2}
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1907; [[w.renmin-ribao]], [May 2, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/02/1/). The words: 上午十时半 (May 2, 1964, 1). Names: Zhu De, Liu Shaoqi, Zhou Enlai, Peng Zhen.'
+    src:
+      c: d907a571
+      rows:
+        - 'w.zhu-de-nianpu-xinbian III, 1907: 1'
+        - 'w.renmin-ribao [May 2, 1964, 1]: 2'
+    tags: [polity:prc, name:zhu-de, name:liu-shaoqi, name:zhou-enlai, name:peng-zhen]
+    time_zone: Asia/Shanghai
   - id: cal.1964-05-01.china-leadership-10
     when: May 1
     date: '1964-05-01'
@@ -301,6 +308,22 @@ entries:
         witness: w.yang-jisheng-tiandi-fanfu
         reads: the *Quotations from Chairman Mao* were first printed in the army in 1961, at Lin Biao's proposal (I, 52), and were in vogue in the army from the end of 1963 (I, 53)
         at: I, 52–53
+  - id: cal.1964-05-01.china-leadership-11
+    when: May 1
+    date: '1964-05-01'
+    place: peking
+    thread: china-leadership
+    also: [china-propaganda]
+    follows:
+      - cal.1964-05-01.china-leadership-9
+    c: Peking 北京. After the Working People's Cultural Palace, Zhou Enlai 周恩来, Deng Xiaoping 邓小平, Peng Zhen 彭真, Chen Yi 陈毅, Li Fuchun 李富春, He Long 贺龙, Li Xiannian 李先念, Tan Zhenlin 谭震林, Lu Dingyi 陆定一, Kang Sheng 康生, Bo Yibo 薄一波, Luo Ruiqing 罗瑞卿 and Yang Shangkun 杨尚昆 go, each his own way, to Zhongshan Park 中山公园, Jingshan Park 景山公园, Beihai Park 北海公园 and the Summer Palace 颐和园, to spend the day with commune members, the minorities' delegates and returned overseas Chinese. At Jingshan the Young Pioneers greet Zhou.
+    n: '[[w.renmin-ribao]], [May 2, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/02/1/). The words: 还分别 (May 2, 1964, 1). See [[cal.1964-05-01.china-leadership-3]], [[cal.1964-05-01.china-leadership-7]]. Names: Zhou Enlai, Deng Xiaoping, Peng Zhen, Chen Yi, Li Fuchun, He Long, Li Xiannian, Tan Zhenlin, Lu Dingyi, Kang Sheng, Bo Yibo, Luo Ruiqing, Yang Shangkun.'
+    tags: [polity:prc, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:li-fuchun, name:he-long, name:li-xiannian, name:tan-zhenlin, name:lu-dingyi, name:kang-sheng, name:bo-yibo, name:luo-ruiqing, name:yang-shangkun]
+    time_range:
+      - 1964-04-30T22:00Z
+      - 1964-05-01T11:00Z
+    time_band: daytime
+    time_zone: Asia/Shanghai
   - id: cal.1964-05-02.elections-1964
     when: May 2
     date: '1964-05-02'
@@ -1563,6 +1586,15 @@ entries:
       - 1964-05-07T04:00Z
     time_band: night
     time_zone: America/New_York
+  - id: cal.1964-05-06.china-army
+    when: May 6–7
+    date: '1964-05-06'
+    place: peking
+    thread: china-army
+    also: [china-propaganda]
+    c: Peking 北京. Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德, He Long 贺龙, Chen Yi 陈毅, Li Fuchun 李富春, Li Xiannian 李先念, Nie Rongzhen 聂荣臻, Bo Yibo 薄一波, Tan Zhenlin 谭震林, Kang Sheng 康生, Luo Ruiqing 罗瑞卿 and Yang Shangkun 杨尚昆 watch, on one night or the other, the songs and dances, story-telling and acrobatics of the PLA's third arts festival.
+    n: '[[w.renmin-ribao]], [May 10, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/10/1/). The words: 六日至七日 (May 10, 1964, 1). Names: Liu Shaoqi, Zhou Enlai, Zhu De, He Long, Chen Yi, Li Fuchun, Li Xiannian, Nie Rongzhen, Bo Yibo, Tan Zhenlin, Kang Sheng, Luo Ruiqing, Yang Shangkun. Check: which leader saw which part on which day; the paper names them together for May 6 and 7.'
+    tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:he-long, name:chen-yi, name:li-fuchun, name:li-xiannian, name:nie-rongzhen, name:bo-yibo, name:tan-zhenlin, name:kang-sheng, name:luo-ruiqing, name:yang-shangkun]
   - id: cal.1964-05-07.poverty
     when: May 7–8
     date: '1964-05-07'
@@ -2506,13 +2538,19 @@ entries:
     date: '1964-05-10'
     thread: china-propaganda
     also: [china-army, china-liu, china-zhou]
-    c: The army's third arts festival closes, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德, Deng Xiaoping 邓小平, He Long 贺龙, Lu Dingyi 陆定一, Nie Rongzhen 聂荣臻 and Luo Ruiqing 罗瑞卿 at the closing ceremony.
-    n: '[[w.teiwes-tragedy-of-lin-biao]], 201. See [[cal.1964-05-09.china-leadership-2]]. Names: Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, He Long, Lu Dingyi, Nie Rongzhen, Luo Ruiqing.'
+    c: 'The army''s third arts festival closes, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德, Deng Xiaoping 邓小平, He Long 贺龙, Lu Dingyi 陆定一, Nie Rongzhen 聂荣臻 and Luo Ruiqing 罗瑞卿 at the closing ceremony.{1} The music, dance, story-telling and acrobatics part closes in the evening, in the theater of the Peking Exhibition Hall 北京展览馆. Liu Zhijian 刘志坚 gives the closing speech: 388 items were staged in nearly a month; 165 items and 736 persons win awards.{2}'
+    n: '[[w.teiwes-tragedy-of-lin-biao]], 201; [[w.renmin-ribao]], [May 11, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/11/1/). Check: Liu Shaoqi, Zhu De and Deng Xiaoping at the closing: the *Renmin ribao* of May 11, 1964, 1, names Zhou Enlai, He Long, Lu Dingyi, Nie Rongzhen and Luo Ruiqing. See [[cal.1964-05-09.china-leadership-2]]. The words: 今晚 (May 11, 1964, 1). Names: Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping, He Long, Lu Dingyi, Nie Rongzhen, Luo Ruiqing, Liu Zhijian.'
     src:
-      c: e9a05cb0
+      c: b511fa21
       rows:
-        - 'w.teiwes-tragedy-of-lin-biao 201: all'
-    tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:he-long, name:lu-dingyi, name:nie-rongzhen, name:luo-ruiqing]
+        - 'w.teiwes-tragedy-of-lin-biao 201: 1'
+        - 'w.renmin-ribao [May 11, 1964, 1]: 2'
+    tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:he-long, name:lu-dingyi, name:nie-rongzhen, name:luo-ruiqing, name:liu-zhijian]
+    time_range:
+      - 1964-05-10T11:00Z
+      - 1964-05-10T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1964-05-11.desegregation-public-places-cambridge
     when: May 11
     date: '1964-05-11'
@@ -4179,24 +4217,22 @@ entries:
   - id: cal.1964-05-16.china-leadership-3
     when: May 16
     date: '1964-05-16'
+    time: 1964-05-16T10:00Z
     place: peking
     thread: china-zhou-foreign
     also: [africa, china-foreign]
     follows:
       - cal.1964-05-16.china-leadership-6
-    c: Peking. Zhou Enlai goes to the airport to welcome General Abboud, chairman of the Supreme Council of the Armed Forces and Prime Minister of Sudan.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 407 (May 16, 1964; 傍晚); [[w.chen-yi-nianpu]], 1029 (May 16, 1964, 6 p.m.; Chen Yi at the airport); [[w.zhu-de-nianpu-xinbian]], III, 1909 (May 16, 1964; Zhu De 朱德, with Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来 and others, at the airport to welcome General Ibrahim Abboud 易卜拉欣·阿布德). The order: after [[cal.1964-05-16.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 1029, its order on the page). See [[cal.1964-05-16.china-leadership]]. Names: Zhou Enlai, Abboud.'
+    c: Peking. Zhou Enlai goes to the airport to welcome General Abboud, chairman of the Supreme Council of the Armed Forces and Prime Minister of Sudan.{1} The plane lands at 6 p.m. Liu Shaoqi 刘少奇, Dong Biwu 董必武 and Zhu De 朱德 also meet him. Peng Zhen 彭真, Lin Feng 林枫, He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Luo Ruiqing 罗瑞卿, Burhan 包尔汉, Zhang Zhizhong 张治中, Cai Tingkai 蔡廷锴 and Vice Foreign Minister Zeng Yongquan 曾涌泉 are at the airport. The guests ride into the city by open car, and some hundreds of thousands line the way.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 407 (May 16, 1964; 傍晚); [[w.chen-yi-nianpu]], 1029 (May 16, 1964, 6 p.m.; Chen Yi at the airport); [[w.zhu-de-nianpu-xinbian]], III, 1909 (May 16, 1964; Zhu De 朱德, with Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhou Enlai 周恩来 and others, at the airport to welcome General Ibrahim Abboud 易卜拉欣·阿布德); [[w.renmin-ribao]], [May 17, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/17/1/). The order: after [[cal.1964-05-16.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 1029, its order on the page). See [[cal.1964-05-16.china-leadership]]. The words: 今天傍晚; 下午六时 (May 17, 1964, 1). Names: Zhou Enlai, Abboud, Liu Shaoqi, Zhu De, Peng Zhen, Lin Feng, He Long, Chen Yi, Li Xiannian, Luo Ruiqing, Zhang Zhizhong, Dong Biwu, Cai Tingkai, Zeng Yongquan.'
     src:
-      c: c06a0229
+      c: a6d1297f
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 407: all'
+        - 'w.zhou-enlai-waijiao-huodong 407: 1'
         - 'w.chen-yi-nianpu 1029: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1909: ?'
-    tags: [polity:prc, polity:sd, name:zhou-enlai, name:abboud-ibrahim]
-    time_range:
-      - 1964-05-16T09:00Z
-      - 1964-05-16T11:00Z
-    time_band: after-workday daytime
+        - 'w.renmin-ribao [May 17, 1964, 1]: 2'
+    tags: [polity:prc, polity:sd, name:zhou-enlai, name:abboud-ibrahim, name:liu-shaoqi, name:zhu-de, name:peng-zhen, name:lin-feng, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing, name:zhang-zhizhong, name:dong-biwu, name:cai-tingkai, name:zeng-yongquan]
     time_zone: Asia/Shanghai
   - id: cal.1964-05-16.vietnam-saigon
     when: May 16
@@ -4253,6 +4289,31 @@ entries:
       - 1964-05-15T22:00Z
       - 1964-05-16T04:00Z
     time_band: morning
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-16.china-leadership-8
+    when: May 16
+    date: '1964-05-16'
+    place: peking
+    thread: china-leadership
+    also: [china-foreign, africa]
+    c: Peking 北京. Liu Shaoqi 刘少奇 and Zhou Enlai 周恩来 receive Gen. Ibrahim Abboud and talk with him. Dong Biwu 董必武, Zhu De 朱德, Huang Yanpei 黄炎培, Peng Zhen 彭真, Lin Feng 林枫, He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Luo Ruiqing 罗瑞卿 and others sit in.
+    n: '[[w.renmin-ribao]], [May 17, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/17/1/). The words: 今晚 (May 17, 1964, 1). See [[cal.1964-05-16.china-leadership-3]]. Names: Liu Shaoqi, Zhou Enlai, Abboud, Dong Biwu, Zhu De, Huang Yanpei, Peng Zhen, Lin Feng, He Long, Chen Yi, Li Xiannian, Luo Ruiqing.'
+    tags: [polity:prc, polity:sd, name:liu-shaoqi, name:zhou-enlai, name:abboud-ibrahim, name:dong-biwu, name:zhu-de, name:huang-yanpei, name:peng-zhen, name:lin-feng, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing]
+    time_range:
+      - 1964-05-16T11:00Z
+      - 1964-05-16T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1964-05-16.china-leadership-9
+    when: May 16
+    date: '1964-05-16'
+    time: 1964-05-16T13:00Z
+    place: peking
+    thread: china-leadership
+    also: [china-foreign, africa]
+    c: Peking 北京, the Great Hall of the People 人民大会堂. Liu Shaoqi 刘少奇 gives a banquet for Gen. Ibrahim Abboud, who enters the hall with Liu at 9 p.m. Dong Biwu 董必武, Zhu De 朱德 and Zhou Enlai 周恩来 attend. Liu and Abboud speak. Liu says the African peoples' will to carry the national democratic revolution on cannot be changed, and repeats China's support for the Afro-Asian struggle against imperialism and old and new colonialism. Abboud condemns imperialism in the Central African lands, South Africa, Angola and Mozambique and says it should leave Asia and Africa. Huang Yanpei 黄炎培, Peng Zhen 彭真, Lin Feng 林枫, He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Luo Ruiqing 罗瑞卿, Burhan 包尔汉 and Vice Foreign Ministers Ji Pengfei 姬鹏飞 and Zeng Yongquan 曾涌泉 are among the guests.
+    n: '[[w.renmin-ribao]], [May 17, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/17/1/). The words: 今晚; 晚九时 (May 17, 1964, 1). See [[cal.1964-05-16.china-leadership-3]]. Names: Liu Shaoqi, Abboud, Dong Biwu, Zhu De, Zhou Enlai, Huang Yanpei, Peng Zhen, Lin Feng, He Long, Chen Yi, Li Xiannian, Luo Ruiqing, Ji Pengfei, Zeng Yongquan. Check: the order against the meeting the same evening; the paper gives no hour for the meeting.'
+    tags: [polity:prc, polity:sd, name:liu-shaoqi, name:abboud-ibrahim, name:dong-biwu, name:zhu-de, name:zhou-enlai, name:huang-yanpei, name:peng-zhen, name:lin-feng, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing, name:ji-pengfei, name:zeng-yongquan]
     time_zone: Asia/Shanghai
   - id: cal.1964-05-17.laos
     when: May 17–19
@@ -4731,22 +4792,20 @@ entries:
   - id: cal.1964-05-18.china-leadership-9
     when: May 18
     date: '1964-05-18'
+    time: 1964-05-18T07:20Z
     place: peking
     thread: china-foreign
     follows:
       - cal.1964-05-18.china-leadership
-    c: 'Peking 北京. Peng Zhen 彭真 speaks at the capital''s meeting welcoming General Ibrahim Abboud, Chairman of the Supreme Council of the Armed Forces and President of the Council of Ministers of the Republic of the Sudan: the Sudanese people, after long struggle, free of colonial rule, have achieved much; China with Asia, Africa and Latin America against imperialist aggression.'
-    n: '[[w.peng-zhen-nianpu-1902]], IV, 334; [[w.chen-yi-nianpu]], 1030 (May 18, 1964, afternoon; Chen Yi at the capital''s rally welcoming Abboud). The order: after [[cal.1964-05-18.china-leadership]], the parts of the day on the page, noon and then the afternoon ([[w.chen-yi-nianpu]], 1030). See [[cal.1964-05-16.china-leadership]]. Names: Peng Zhen, Abboud.'
+    c: 'Peking 北京. Peng Zhen 彭真 speaks at the capital''s meeting welcoming General Ibrahim Abboud, Chairman of the Supreme Council of the Armed Forces and President of the Council of Ministers of the Republic of the Sudan: the Sudanese people, after long struggle, free of colonial rule, have achieved much; China with Asia, Africa and Latin America against imperialist aggression.{1} Liu Shaoqi 刘少奇, Dong Biwu 董必武, Zhu De 朱德 and Zhou Enlai 周恩来 attend; Chen Yi 陈毅, Luo Ruiqing 罗瑞卿, Lin Feng 林枫 and Burhan 包尔汉 are among the others. Abboud comes into the hall at 3:20 p.m., with Liu and Peng.{2}'
+    n: '[[w.peng-zhen-nianpu-1902]], IV, 334; [[w.chen-yi-nianpu]], 1030 (May 18, 1964, afternoon; Chen Yi at the capital''s rally welcoming Abboud); [[w.renmin-ribao]], [May 19, 1964, 1](https://cn.govopendata.com/renminribao/1964/05/19/1/). The order: after [[cal.1964-05-18.china-leadership]], the parts of the day on the page, noon and then the afternoon ([[w.chen-yi-nianpu]], 1030). See [[cal.1964-05-16.china-leadership]]. The words: 今天下午; 下午三时二十分 (May 19, 1964, 1). Names: Peng Zhen, Abboud, Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Chen Yi, Luo Ruiqing, Lin Feng.'
     src:
-      c: 6e6fc8c4
+      c: 781be549
       rows:
-        - 'w.peng-zhen-nianpu-1902 IV, 334: all'
+        - 'w.peng-zhen-nianpu-1902 IV, 334: 1'
         - 'w.chen-yi-nianpu 1030: ?'
-    tags: [polity:prc, name:peng-zhen, name:abboud-ibrahim, polity:sd]
-    time_range:
-      - 1964-05-18T04:00Z
-      - 1964-05-18T10:00Z
-    time_band: afternoon
+        - 'w.renmin-ribao [May 19, 1964, 1]: 2'
+    tags: [polity:prc, name:peng-zhen, name:abboud-ibrahim, polity:sd, name:liu-shaoqi, name:dong-biwu, name:zhu-de, name:zhou-enlai, name:chen-yi, name:luo-ruiqing, name:lin-feng]
     time_zone: Asia/Shanghai
   - id: cal.1964-05-18.china-leadership-10
     when: May 18

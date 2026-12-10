@@ -1,5 +1,5 @@
 patch: 2026-12-10-cuhk-waiting-other-3
-by: Claude (Sonnet 5.5), run cuhk-waiting-other-3
+by: Claude (Sonnet 5.5), run cuhk-waiting-other-3; audited by Claude (Opus 5.5), audit cuhk-waiting-other-3
 ops:
 - add:
     entry:
@@ -17,6 +17,11 @@ ops:
       - polity:drv
       - name:he-long
       - name:luo-ruiqing
+- follows:
+    id: cal.1964-06-13.china-army
+    add:
+    - cal.1964-06-13.china-army-2
+    basis: '[[w.renmin-ribao]], June 14, 1964, 1 (宴会前)'
 - add:
     entry:
       id: cal.1964-06-13.china-army-3
@@ -51,7 +56,7 @@ ops:
       also:
       - china-foreign
       c: Peking 北京, morning. The Vietnamese People's Army's song-and-dance troupe, under Lt. Col. "Fan Hongju" 范洪居, visits the Chinese People's Revolutionary Military Museum 中国人民革命军事博物馆, escorted by Senior Col. Chen Yading 陈亚丁, deputy head of the PLA General Political Department's Culture Department, and welcomed by Col. Tian Geng 田耕, the museum's deputy director. Fan leaves a message praising the PLA's revolutionary struggle and victories.
-      n: '[[w.renmin-ribao]], [June 15, 1964, 2](https://cn.govopendata.com/renminribao/1964/06/15/2/). The words: 今天上午 (June 15, 1964, 2). See [[cal.1964-06-13.china-army-2]]. Names: Chen Yading. Check: the troupe head''s name in Latin letters; the paper gives the characters only.'
+      n: '[[w.renmin-ribao]], [June 15, 1964, 3](https://cn.govopendata.com/renminribao/1964/06/15/3/). The words: 今天上午 (June 15, 1964, 3). See [[cal.1964-06-13.china-army]]. Names: Chen Yading. Check: the troupe head''s name in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:drv
@@ -61,10 +66,20 @@ ops:
       - 1964-06-14T04:00Z
       time_band: morning
       time_zone: Asia/Shanghai
+- edit:
+    id: cal.1964-06-11.china-leadership-3
+    base: 298e2fb7
+    set:
+      n: '[[w.zhou-enlai-nianpu-1949]], II, 648 (June 11, 1964); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 593 (June 11, 1964; Liu, with Mao, Zhou Enlai, Zhu De and Deng Xiaoping, attends the opening of the Communist Youth League''s ninth national congress and meets the delegates); [[w.yang-shangkun-riji]], II, 383 (June 11, 1964; the photograph and the opening, 3 to 4 p.m.; Mao and the Standing Committee there; Yang there; Zhou not named); [[w.deng-xiaoping-nianpu-1904]], III, 1815 (June 11, 1964; 下午; Deng, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德 and others, attends the opening of the Ninth National Congress of the Communist Youth League 共青团第九次全国代表大会); [[w.peng-zhen-nianpu-1902]], IV, 337 (June 11, 1964, afternoon; Peng Zhen, with Mao, Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping and the provincial first secretaries at the work conference, at the opening of the Youth League''s Ninth Congress); [[w.chen-yi-nianpu]], 1034 (June 11, 1964, afternoon; Chen Yi at the opening of the Youth League''s ninth congress, and before it with Mao, Liu Shaoqi, Zhou and the other leaders receives the delegates); [[w.zhu-de-nianpu-xinbian]], III, 1910 (June 11, 1964; Zhu De 朱德 at the opening of the Communist Youth League''s 中国共产主义青年团 ninth national congress at Peking 北京). The words: 六月十一日下午四时 (July 7, 1964, 1). Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Zhu De.'
+      time: 1964-06-11T08:00Z
+      time_zone: Asia/Shanghai
+    unset:
+    - time_range
+    - time_band
 - add-words:
     id: cal.1964-06-11.china-leadership-3
     after: end
-    words: ' The opening is at 4 p.m. in the Great Hall of the People 人民大会堂. Before it Mao, Liu, Zhou, Zhu De and Deng receive all the delegates and are photographed with them. Liu Xiyuan 刘西元 presides and opens it. 2,396 delegates and 927 observers attend; Politburo members including Dong Biwu 董必武, Peng Zhen 彭真, Chen Yi 陈毅, Li Fuchun 李富春, He Long 贺龙, Li Xiannian 李先念, Tan Zhenlin 谭震林, Kang Sheng 康生, Bo Yibo 薄一波 and Luo Ruiqing 罗瑞卿 are there.'
+    words: ' The opening is at 4 p.m. in the Great Hall of the People 人民大会堂; Liu Xiyuan 刘西元, the congress''s executive chairman, gives the opening speech. The congress has 2,396 delegates and 927 observers. Also at the opening: Deng Xiaoping 邓小平, Dong Biwu 董必武, Peng Zhen 彭真, Chen Yi 陈毅, Li Fuchun 李富春, Liu Bocheng 刘伯承, He Long 贺龙, Li Xiannian 李先念, Li Jingquan 李井泉, Tan Zhenlin 谭震林, Ulanhu 乌兰夫, Lu Dingyi 陆定一, Kang Sheng 康生, Bo Yibo 薄一波, Li Xuefeng 李雪峰, Luo Ruiqing 罗瑞卿, Liu Lantao 刘澜涛, Yang Shangkun 杨尚昆, Deng Zihui 邓子恢, Nie Rongzhen 聂荣臻, Guo Moruo 郭沫若, Huang Yanpei 黄炎培, Li Weihan 李维汉, Saifuddin 赛福鼎 and Lin Feng 林枫, and the heads of the Center''s regional bureaus and of the provincial party committees.'
     item: '[[w.renmin-ribao]], [July 7, 1964, 1](https://cn.govopendata.com/renminribao/1964/07/07/1/)'
 - names:
     id: cal.1964-06-11.china-leadership-3
@@ -75,12 +90,26 @@ ops:
     - Peng Zhen
     - Chen Yi
     - Li Fuchun
+    - Liu Bocheng
     - He Long
     - Li Xiannian
+    - Li Jingquan
     - Tan Zhenlin
+    - Ulanhu
+    - Lu Dingyi
     - Kang Sheng
     - Bo Yibo
+    - Li Xuefeng
     - Luo Ruiqing
+    - Liu Lantao
+    - Yang Shangkun
+    - Deng Zihui
+    - Nie Rongzhen
+    - Guo Moruo
+    - Huang Yanpei
+    - Li Weihan
+    - Saifuddin
+    - Lin Feng
     tags:
     - name:deng-xiaoping
     - name:liu-xiyuan
@@ -88,12 +117,52 @@ ops:
     - name:peng-zhen
     - name:chen-yi
     - name:li-fuchun
+    - name:liu-bocheng
     - name:he-long
     - name:li-xiannian
+    - name:li-jingquan
     - name:tan-zhenlin
+    - name:ulanhu
+    - name:lu-dingyi
     - name:kang-sheng
     - name:bo-yibo
+    - name:li-xuefeng
     - name:luo-ruiqing
+    - name:liu-lantao
+    - name:yang-shangkun
+    - name:deng-zihui
+    - name:nie-rongzhen
+    - name:guo-moruo
+    - name:huang-yanpei
+    - name:li-weihan
+    - name:saifuddin
+    - name:lin-feng
+- check:
+    id: cal.1964-06-11.china-leadership-3
+    text: 'Check: the hour: Yang''s diary (II, 383) gives 3 to 4 p.m. for the photograph and the opening; *Renmin ribao* puts the opening at 4 p.m., after the photograph.'
+- add:
+    entry:
+      id: cal.1964-06-11.china-mao
+      when: June 11
+      date: '1964-06-11'
+      place: peking
+      thread: china-mao
+      also:
+      - china-organization
+      c: Peking 北京. Before the Youth League's Ninth Congress opens, Mao 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Zhu De 朱德 and Deng Xiaoping 邓小平 receive all its delegates, are photographed with them and talk with noted model workers among them. The other leaders at the opening, and the heads of the regional bureaus and of the provincial party committees, take part.
+      n: '[[w.renmin-ribao]], [July 7, 1964, 1](https://cn.govopendata.com/renminribao/1964/07/07/1/). The words: 大会开幕之前 (July 7, 1964, 1). To check: [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 593; [[w.chen-yi-nianpu]], 1034; [[w.yang-shangkun-riji]], II, 383. See [[cal.1964-06-11.china-leadership-3]]. Names: Mao Zedong, Liu Shaoqi, Zhou Enlai, Zhu De, Deng Xiaoping.'
+      tags:
+      - polity:prc
+      - name:mao-zedong
+      - name:liu-shaoqi
+      - name:zhou-enlai
+      - name:zhu-de
+      - name:deng-xiaoping
+- follows:
+    id: cal.1964-06-11.china-leadership-3
+    add:
+    - cal.1964-06-11.china-mao
+    basis: '[[w.renmin-ribao]], July 7, 1964, 1 (大会开幕之前)'
 - add:
     entry:
       id: cal.1964-06-11.china-organization
@@ -104,15 +173,10 @@ ops:
       also:
       - china-propaganda
       c: 'Peking 北京, the Great Hall of the People. After the opening of the Youth League''s Ninth Congress, Hu Yaobang 胡耀邦 gives the Central Committee''s work report, "The Struggle to Revolutionize Our Youth." It sums up the League''s work since the last congress and the struggle in youth work between the Marxist-Leninist line and the modern revisionist line, and sets the League''s tasks. Five parts: the historic task of youth work in the socialist period; the two opposed lines in youth work; tempering in the three revolutionary movements; building the League; raising higher the banner of unity, anti-imperialism and internationalism.'
-      n: '[[w.renmin-ribao]], [July 7, 1964, 2](https://cn.govopendata.com/renminribao/1964/07/07/2/). The words: 一九六四年六月十一日 (July 7, 1964, 2). [[w.renmin-ribao]], [July 7, 1964, 1](https://cn.govopendata.com/renminribao/1964/07/07/1/) (the summary: the report follows the opening). See [[cal.1964-06-11.china-leadership-3]]. Names: Hu Yaobang.'
+      n: '[[w.renmin-ribao]], [July 7, 1964, 1](https://cn.govopendata.com/renminribao/1964/07/07/1/); [[w.renmin-ribao]], [July 7, 1964, 2](https://cn.govopendata.com/renminribao/1964/07/07/2/) (the title and the five parts). The words: 开幕式后 (July 7, 1964, 1). See [[cal.1964-06-11.china-leadership-3]]. Names: Hu Yaobang.'
       tags:
       - polity:prc
       - name:hu-yaobang
-      time_range:
-      - 1964-06-11T04:00Z
-      - 1964-06-11T10:00Z
-      time_band: afternoon
-      time_zone: Asia/Shanghai
 - follows:
     id: cal.1964-06-11.china-organization
     add:
@@ -144,12 +208,40 @@ ops:
       thread: china-organization
       also:
       - china-propaganda
-      c: Peking 北京. During the Youth League's Ninth Congress, Tan Zhenlin 谭震林, Lu Dingyi 陆定一 and Bo Yibo 薄一波 give important reports on economic construction and ideological construction.
-      n: '[[w.renmin-ribao]], [July 7, 1964, 1](https://cn.govopendata.com/renminribao/1964/07/07/1/). See [[cal.1964-06-11.china-leadership-3]]. Names: Tan Zhenlin, Lu Dingyi, Bo Yibo. Check: the day of each report, and which man gave which; the paper gives only "during the congress", June 11–29.'
+      c: Peking 北京. Tan Zhenlin 谭震林 gives a report to the Youth League's Ninth Congress, one of three the paper names together as on economic construction and ideological construction.
+      n: '[[w.renmin-ribao]], [July 7, 1964, 1](https://cn.govopendata.com/renminribao/1964/07/07/1/). See [[cal.1964-06-11.china-leadership-3]]. Names: Tan Zhenlin. Check: the day and the subject of Tan''s report; the paper names the reports of Tan, Lu Dingyi and Bo Yibo together, "during the congress", which sat June 11–29.'
       tags:
       - polity:prc
       - name:tan-zhenlin
+- add:
+    entry:
+      id: cal.1964-06.china-organization-2
+      when: June, during the Ninth Congress
+      date: 1964-06
+      at: after 1964-06-11
+      place: peking
+      thread: china-organization
+      also:
+      - china-propaganda
+      c: Peking 北京. Lu Dingyi 陆定一 gives a report to the Youth League's Ninth Congress, one of three the paper names together as on economic construction and ideological construction.
+      n: '[[w.renmin-ribao]], [July 7, 1964, 1](https://cn.govopendata.com/renminribao/1964/07/07/1/). See [[cal.1964-06-11.china-leadership-3]]. Names: Lu Dingyi. Check: the day and the subject of Lu''s report; the paper names the reports of Tan Zhenlin, Lu and Bo Yibo together, "during the congress", which sat June 11–29.'
+      tags:
+      - polity:prc
       - name:lu-dingyi
+- add:
+    entry:
+      id: cal.1964-06.china-organization-3
+      when: June, during the Ninth Congress
+      date: 1964-06
+      at: after 1964-06-11
+      place: peking
+      thread: china-organization
+      also:
+      - china-propaganda
+      c: Peking 北京. Bo Yibo 薄一波 gives a report to the Youth League's Ninth Congress, one of three the paper names together as on economic construction and ideological construction.
+      n: '[[w.renmin-ribao]], [July 7, 1964, 1](https://cn.govopendata.com/renminribao/1964/07/07/1/). See [[cal.1964-06-11.china-leadership-3]]. Names: Bo Yibo. Check: the day and the subject of Bo''s report; the paper names the reports of Tan Zhenlin, Lu Dingyi and Bo together, "during the congress", which sat June 11–29.'
+      tags:
+      - polity:prc
       - name:bo-yibo
 - add:
     entry:
@@ -166,20 +258,25 @@ ops:
 - add:
     entry:
       id: cal.1964-06-29.china-organization
-      when: By June 29
+      when: June 29
       date: '1964-06-29'
       place: peking
       thread: china-organization
       also:
       - china-propaganda
-      c: 'Peking 北京. The Youth League''s Ninth Congress closes after nineteen days: 186 delegates have spoken, orally or in writing. It adopts unanimously the resolution on the work report and the revised League constitution and elects the ninth Central Committee, 178 members and 74 alternates, most of them young cadres and advanced persons who grew up after 1949. It calls on League members to build China into a socialist power with modern agriculture, industry, defense and science and technology, and on youth the world over to fight imperialism, modern revisionism and modern dogmatism.'
-      n: '[[w.renmin-ribao]], [July 7, 1964, 1](https://cn.govopendata.com/renminribao/1964/07/07/1/). See [[cal.1964-06-11.china-leadership-3]]. Check: the day of the votes and the election; the paper dates the congress June 11–29 and gives no day for them.'
+      c: 'Peking 北京. The Youth League''s Ninth Congress closes. It adopts unanimously the resolution on the work report and the revised League constitution, and elects the ninth Central Committee, 178 members and 74 alternates, most of them young cadres and model workers who grew up after 1949. It calls on League members to build China into a socialist power with modern agriculture, industry, defense and science and technology, and on youth the world over to fight imperialism, modern revisionism and modern dogmatism. In its nineteen days 186 delegates spoke, orally or in writing.'
+      n: '[[w.renmin-ribao]], [July 7, 1964, 1](https://cn.govopendata.com/renminribao/1964/07/07/1/). The words: 最后 (July 7, 1964, 1). See [[cal.1964-06-11.china-leadership-3]]. Check: the day of the votes and the election; the paper dates the congress June 11–29 and puts them "at the end" (最后).'
       tags:
       - polity:prc
+- edit:
+    id: cal.1964-01-08.china-leadership-7
+    base: a1620503
+    set:
+      n: '[[w.yang-shangkun-riji]], II, 341 (Jan. 8, 1964); [[w.peng-zhen-nianpu-1902]], IV, 316 (Jan. 8, 1964, afternoon; Peng Zhen, with Mao, Liu Shaoqi, Deng Xiaoping, Li Fuchun, Bo Yibo, Luo Ruiqing, Yang Shangkun and others, receives those at the PLA''s political work and logistics conferences, the public security forces'' cadres, the industry and communications conference, the union chairmen, the First Machine Building Ministry''s design conference and the complete equipment conference). The words: 3时半参加主席接见五个会议人员的照相活动 (II, 341); 今天下午 (Jan. 9, 1964, 1). Names: Mao Zedong, Yang Shangkun.'
 - add-words:
     id: cal.1964-01-08.china-leadership-7
     after: end
-    words: ' Xinhua reports Liu Shaoqi 刘少奇, Deng Xiaoping 邓小平, Peng Zhen 彭真, Li Fuchun 李富春, Bo Yibo 薄一波, Luo Ruiqing 罗瑞卿 and Yang with Mao, meeting the people at eight conferences: the PLA''s political work and logistics conferences, the People''s Armed Police cadres'' meeting, the industry and communications conference, the provincial and city union chairmen''s meeting, the vocational education conference, and the First Machine Building Ministry''s plant design and complete-sets conferences.'
+    words: ' By Xinhua''s account Mao, with Liu Shaoqi 刘少奇, Deng Xiaoping 邓小平, Peng Zhen 彭真, Li Fuchun 李富春, Bo Yibo 薄一波, Luo Ruiqing 罗瑞卿 and Yang, receives in the afternoon all the members of eight conferences: the PLA''s political work conference and its logistics conference; the cadres'' meeting of the Public Security Forces 中国人民公安部队; the national industry and communications conference; the meeting of the union chairmen of the provinces, cities and autonomous regions; the national conference on workers'' spare-time education 职工业余教育; and the First Machine Building Ministry''s plant design conference and its complete-sets conference.'
     item: '[[w.renmin-ribao]], [Jan. 9, 1964, 1](https://cn.govopendata.com/renminribao/1964/01/09/1/)'
 - names:
     id: cal.1964-01-08.china-leadership-7
@@ -199,32 +296,36 @@ ops:
     - name:luo-ruiqing
 - check:
     id: cal.1964-01-08.china-leadership-7
-    text: 'Check: Yang''s diary and Peng Zhen''s nianpu count five or six conferences at the photograph; Xinhua names eight. The industry and communications conference''s own close, dated Jan. 7 in an earlier list, is not reported in the paper of Jan. 7 to 10.'
-- add:
-    entry:
-      id: cal.1964-01-02.china-foreign
-      when: Jan. 2
-      date: '1964-01-02'
+    text: 'Check: the count: Yang''s diary has five conferences at the photograph; Peng Zhen''s nianpu, as the note gives it, seven; *Renmin ribao* names eight, the conference on workers'' spare-time education among them.'
+- edit:
+    id: cal.1964-01-02.china-leadership-6
+    base: b8076805
+    set:
       place: peking
-      thread: china-foreign
-      also:
-      - cuba
-      c: 'Peking 北京, evening. At the Cuban embassy''s reception for the fifth anniversary of Cuba''s liberation, Ambassador Oscar Pino Santos 桑托斯 speaks: the five years since the dictator fled have brought land reform and a turn to socialist change; he recalls the Bay of Pigs invasion of April 1961, the blockade of last October and the sinking of a Cuban navy torpedo boat at the Isle of Pines on Dec. 22; Cuba backs the People''s Republic''s seat in the United Nations and Taiwan''s return, opposes NATO and SEATO, backs a peaceful German settlement, the DPRK''s peaceful unification and the fight in South Vietnam, and thanks China for its aid after the hurricane two months before. He toasts the Chinese leaders.'
-      n: '[[w.renmin-ribao]], [Jan. 3, 1964, 3](https://cn.govopendata.com/renminribao/1964/01/03/3/). The words: 今晚 (Jan. 3, 1964, 3). See [[cal.1964-01-02.china-leadership-6]]. Names: Oscar Pino Santos. Check: the speech opens by thanking guests who came "this afternoon" while the paper says the reception was held in the evening.'
-      tags:
-      - polity:prc
-      - polity:cu
-      - name:oscar-pino-santos
+      n: '[[w.deng-xiaoping-nianpu-1904]], III, 1786 (Jan. 2, 1964). The words: 今晚 (Jan. 3, 1964, 1); 今天下午, 今晚 (Jan. 3, 1964, 3). Names: Deng Xiaoping, Liu Shaoqi.'
       time_range:
       - 1964-01-02T11:00Z
       - 1964-01-02T14:00Z
       time_band: evening
       time_zone: Asia/Shanghai
+- cite:
+    id: cal.1964-01-02.china-leadership-6
+    item: '[[w.renmin-ribao]], [Jan. 3, 1964, 1](https://cn.govopendata.com/renminribao/1964/01/03/1/)'
+    on: 'Deng Xiaoping 邓小平, with Liu Shaoqi 刘少奇, attends … people''s democracy and socialism.'
+- cite:
+    id: cal.1964-01-02.china-leadership-6
+    item: '[[w.renmin-ribao]], [Jan. 3, 1964, 3](https://cn.govopendata.com/renminribao/1964/01/03/3/)'
+    on: 'Deng Xiaoping 邓小平, with Liu Shaoqi 刘少奇, attends … people''s democracy and socialism.'
 - add-words:
     id: cal.1964-01-02.china-leadership-6
     after: end
-    words: ' Liu Shaoqi is present; Peng Zhen 彭真, Li Fuchun 李富春, He Long 贺龙, Kang Sheng 康生, Luo Ruiqing 罗瑞卿, Guo Moruo 郭沫若 and Chen Shutong 陈叔通 attend. Ambassador Oscar Pino Santos speaks before Deng.'
+    words: ' The Cuban ambassador, Pino Santos 皮诺·桑托斯, and his wife give it at the embassy in the evening. Peng Zhen 彭真, Li Fuchun 李富春, He Long 贺龙, Kang Sheng 康生, Luo Ruiqing 罗瑞卿, Guo Moruo 郭沫若 and Chen Shutong 陈叔通 also attend, with Li Siguang 李四光, the vice-ministers of foreign affairs Ji Pengfei 姬鹏飞 and Zeng Yongquan 曾涌泉, and the Cuban friendship delegation.'
     item: '[[w.renmin-ribao]], [Jan. 3, 1964, 1](https://cn.govopendata.com/renminribao/1964/01/03/1/)'
+- add-words:
+    id: cal.1964-01-02.china-leadership-6
+    after: end
+    words: ' Pino Santos speaks before Deng: in five years land reform and the nationalization of the foreign monopolies, the big firms, foreign trade and the banks; illiteracy ended; the Bay of Pigs, the blockade "last October" and, on Dec. 22, a Cuban navy torpedo boat blown up at a pier off the Isle of Pines, the first such attack since Johnson took office; Cuba exports no revolution; it condemns the bar to the People''s Republic''s seat in the United Nations, backs Korea''s peaceful unification and the fight in South Vietnam, and opposes NATO, SEATO and the Alliance for Progress; he thanks China for its aid after the hurricane two months before.'
+    item: '[[w.renmin-ribao]], [Jan. 3, 1964, 3](https://cn.govopendata.com/renminribao/1964/01/03/3/)'
 - names:
     id: cal.1964-01-02.china-leadership-6
     add:
@@ -235,7 +336,10 @@ ops:
     - Luo Ruiqing
     - Guo Moruo
     - Chen Shutong
-    - Oscar Pino Santos
+    - Li Siguang
+    - Ji Pengfei
+    - Zeng Yongquan
+    - Pino Santos
     tags:
     - name:peng-zhen
     - name:li-fuchun
@@ -244,76 +348,120 @@ ops:
     - name:luo-ruiqing
     - name:guo-moruo
     - name:chen-shutong
+    - name:li-siguang
+    - name:ji-pengfei
+    - name:zeng-yongquan
     - name:oscar-pino-santos
-- follows:
+- check:
     id: cal.1964-01-02.china-leadership-6
-    add:
-    - cal.1964-01-02.china-foreign
-    basis: '[[w.renmin-ribao]], Jan. 3, 1964, 1 ("皮诺·桑托斯大使和邓小平代总理先后讲话")'
-- cite:
-    id: cal.1964-01-02.china-leadership-6
-    item: '[[w.renmin-ribao]], [Jan. 3, 1964, 3](https://cn.govopendata.com/renminribao/1964/01/03/3/) (Deng''s speech in full)'
+    text: 'Check: the hour: Pino Santos''s speech thanks the guests for coming "this afternoon" (今天下午) and greets those at "tonight''s" reception (今晚); Xinhua''s report gives the evening.'
 - edit:
-    id: cal.1964-01-02.china-leadership-6
-    base: b8076805
+    id: cal.1964-10-31.china-leadership-7
+    base: 2672131b
     set:
-      place: peking
-      time_range:
-      - 1964-01-02T11:00Z
-      - 1964-01-02T14:00Z
-      time_band: evening
-      time_zone: Asia/Shanghai
+      n: '[[w.zhou-enlai-waijiao-huodong]], 426 (Oct. 31, 1964; 下午). The order: after [[cal.1964-10-31.china-leadership-3]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 426, its order on the page). The words: 今天下午 (Nov. 1, 1964, 1). Names: Zhou Enlai.'
+- cite:
+    id: cal.1964-10-31.china-leadership-7
+    item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
+    on: 'Peking. … revolution.'
 - add-words:
     id: cal.1964-10-31.china-leadership-7
     after: end
-    words: ' Liu Shaoqi 刘少奇, He Long 贺龙, Guo Moruo 郭沫若, Lin Feng 林枫, Li Siguang 李四光, Cai Tingkai 蔡廷锴 and the Afghan court minister, Ali Muhammad, attend at the Peking Hotel 北京饭店. Yala speaks: one Algerian in eight died in the war that began Nov. 1, 1954; the government has restored the economy under self-management, is building the Annaba steel complex, a second refinery, a gas liquefaction plant and a third pipeline, and has put 1.4 million children in school; Algeria is nonaligned, backs liberation struggles from Angola to Vietnam, asks vigilance so the Afro-Asian conference at Algiers succeeds, and backs the People''s Republic''s seat in the United Nations; China has given a $50 million long-term interest-free loan. He Long praises the armed rising begun in the Aurès mountains and says the second Afro-Asian conference will carry the Bandung spirit further; the two peoples are friends, brothers and comrades.'
+    words: ' Yala gives it at the Peking Hotel 北京饭店. Liu Shaoqi 刘少奇, He Long 贺龙, Guo Moruo 郭沫若, Lin Feng 林枫, Li Siguang 李四光, Cai Tingkai 蔡廷锴 and Ji Pengfei 姬鹏飞 attend, and the Afghan court minister, Ali Muhammad 阿里·穆罕默德.'
+    item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
+- add-words:
+    id: cal.1964-10-31.china-leadership-7
+    after: end
+    words: ' Yala speaks: one Algerian in eight died in the war; under self-management the economy recovers; the Annaba steel complex, a second refinery, a gas liquefaction plant and a third pipeline, wholly Algerian, are being built; primary pupils number 1.4 million; Algeria is nonaligned and backs the liberation struggles from Angola to Vietnam; vigilance, so that the Afro-Asian conference at Algiers succeeds; one China, its capital Peking, its seat in the United Nations; China has lent $50 million, long-term and interest-free. He Long speaks: he praises the rising begun in the Aurès mountains and Algeria''s part at this year''s conferences of African heads of state and of the nonaligned; the second Afro-Asian conference, at Algiers in a few months, will carry the Bandung spirit further.'
     item: '[[w.renmin-ribao]], [Nov. 1, 1964, 2](https://cn.govopendata.com/renminribao/1964/11/01/2/)'
 - names:
     id: cal.1964-10-31.china-leadership-7
     add:
+    - Yala
     - Liu Shaoqi
     - He Long
     - Guo Moruo
     - Lin Feng
     - Li Siguang
     - Cai Tingkai
-    - Mohammed Yala
+    - Ji Pengfei
     tags:
+    - name:mohamed-yala
     - name:liu-shaoqi
     - name:he-long
     - name:guo-moruo
     - name:lin-feng
     - name:li-siguang
     - name:cai-tingkai
-    - name:mohamed-yala
-- cite:
-    id: cal.1964-10-31.china-leadership-7
-    item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/) (the report of the reception)'
+    - name:ji-pengfei
 - cite:
     id: cal.1964-10-31.china-leadership-12
     item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
 - cite:
     id: cal.1964-10-31.china-leadership-17
     item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
+- add:
+    entry:
+      id: cal.1964-10-30.china-foreign
+      when: Oct. 30
+      date: '1964-10-30'
+      place: karachi
+      thread: china-foreign
+      also:
+      - south-asia
+      c: Karachi 卡拉奇, early morning. Chen Yi 陈毅 and his party land by special plane on the way to Algiers; Bhutto, "Ajia Xiaxi" 阿加·夏希, the protocol chief "Chatali" 查塔里 and Ambassador Ding Guoyu 丁国钰 meet them at the airport. They leave for Algiers after a short stay, seen off by the same.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/). The words: 今天清晨 (Nov. 1, 1964, 1). Names: Chen Yi, Bhutto, Ding Guoyu. Check: "Ajia Xiaxi" 阿加·夏希 and "Chatali" 查塔里 in Latin letters; the paper gives the characters only.'
+      tags:
+      - polity:prc
+      - polity:pk
+      - name:chen-yi
+      - name:bhutto-zulfikar-ali
+      - name:ding-guoyu
+      time_range:
+      - 1964-10-30T00:00Z
+      - 1964-10-30T03:00Z
+      time_band: early morning
+      time_zone: Asia/Karachi
+- edit:
+    id: cal.1964-10-30.china-leadership-12
+    base: 72f1b994
+    set:
+      n: '[[w.chen-yi-nianpu]], 1064. Names: Chen Yi, Bhutto.'
 - add-words:
     id: cal.1964-10-30.china-leadership-12
     after: end
-    words: ' Zhang Hanfu 章汉夫 and Ambassador Ding Guoyu 丁国钰 sit in for China; Aziz Ahmed and Agha Shahi for Pakistan. Chen Yi''s special plane landed at Karachi early in the morning; he flew on to Algiers after the stop.'
+    words: ' Zhang Hanfu 章汉夫 and Ambassador Ding Guoyu 丁国钰 sit in for China; the foreign secretary, Aziz Ahmed, and a director of the ministry, "Ajia Xiaxi" 阿加·夏希, for Pakistan.'
     item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
 - names:
     id: cal.1964-10-30.china-leadership-12
     add:
     - Zhang Hanfu
+    - Ding Guoyu
+    - Aziz Ahmed
     tags:
     - name:zhang-hanfu
+    - name:ding-guoyu
+    - name:ahmed-aziz
+- check:
+    id: cal.1964-10-30.china-leadership-12
+    text: 'Check: "Ajia Xiaxi" 阿加·夏希 in Latin letters; the paper gives the characters only.'
+- follows:
+    id: cal.1964-10-30.china-leadership-12
+    add:
+    - cal.1964-10-30.china-foreign
+    basis: '[[w.renmin-ribao]], Nov. 1, 1964, 1 (the talks in the stop, after the landing 今天清晨)'
+- cite:
+    id: cal.1964-10-30.china-leadership-13
+    item: '[[w.renmin-ribao]], [Nov. 1, 1964, 2](https://cn.govopendata.com/renminribao/1964/11/01/2/)'
 - add-words:
     id: cal.1964-10-25.china-leadership-6
     after: end
-    words: ' Zhou Enlai, Li Fuchun 李富春, He Long 贺龙, Bo Yibo 薄一波, Luo Ruiqing 罗瑞卿 and Lin Feng 林枫 see the delegations off at the airport, with Liao Chengzhi 廖承志, Liu Ningyi 刘宁一, Li Yimang 李一氓, Ji Pengfei 姬鹏飞, Han Nianlong 韩念龙 and the PLA''s senior officers; the Algerian, Pakistani and UAR envoys come too. The military delegation under Yang Yong and the youth delegation under Wang Zhaohua 王照华 leave on the same plane.'
+    words: ' Zhou Enlai 周恩来, Li Fuchun 李富春, He Long 贺龙, Bo Yibo 薄一波, Luo Ruiqing 罗瑞卿 and Lin Feng 林枫 see the delegations off at the Peking airport, with Liao Chengzhi 廖承志, Liu Ningyi 刘宁一, Li Yimang 李一氓, Ji Pengfei 姬鹏飞, Han Nianlong 韩念龙 and senior PLA officers; the Algerian ambassador, Yala, the Pakistani ambassador, Raza 罗查, and the UAR chargé come too. The military delegation under Yang Yong and the youth delegation under Wang Zhaohua 王照华 leave on the same plane.'
     item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
 - names:
     id: cal.1964-10-25.china-leadership-6
     add:
+    - Zhou Enlai
     - Li Fuchun
     - He Long
     - Bo Yibo
@@ -323,8 +471,10 @@ ops:
     - Liu Ningyi
     - Ji Pengfei
     - Han Nianlong
-    - Yang Yong
+    - Yala
+    - Raza
     tags:
+    - name:zhou-enlai
     - name:li-fuchun
     - name:he-long
     - name:bo-yibo
@@ -334,44 +484,118 @@ ops:
     - name:liu-ningyi
     - name:ji-pengfei
     - name:han-nianlong
-    - name:yang-yong
+    - name:mohamed-yala
+    - name:raza-nawabzada-agha-mohammad
 - add-words:
     id: cal.1964-10-30.china-leadership-7
     after: end
-    words: ' The delegation lands at Algiers on Oct. 30 on a special plane. Hadj Ben Alla, Mohammedi Said, Ammar Ouzegane and others meet Chen at the airport, where he gives the press a written statement; he talks with Ben Alla and Said at the Palais du Peuple. With him are Zhang Hanfu 章汉夫, Zhao Yimin 赵毅敏, Luo Qingchang 罗青长 and Ambassador Zeng Tao 曾涛. Yang Yong 杨勇, Deputy Chief of the General Staff, leads a military delegation that comes at Boumédienne''s invitation, with Liu Shaowen 刘少文, Nie Fengzhi 聂凤智, Col. Hu Binfu 胡彬甫 and Col. "Jiongyan" 炯炎.'
+    words: ' The delegation lands at Algiers by special plane. Hadj Ben Alla, "Muhanmodi Saiyide" 穆罕默迪·赛义德, Ammar Ouzegane and "Hadamu" 哈达姆 meet it at the airport, where Chen gives the press a written statement. With him are Zhang Hanfu 章汉夫, Zhao Yimin 赵毅敏, Luo Qingchang 罗青长 and Ambassador Zeng Tao 曾涛. Yang Yong 杨勇 leads the military delegation, which comes on the same plane at Boumédiène''s invitation, with Liu Shaowen 刘少文, Nie Fengzhi 聂凤智, Senior Col. Hu Binfu 胡彬甫 and Col. "Jiongyan" 炯炎.'
     item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
 - names:
     id: cal.1964-10-30.china-leadership-7
     add:
-    - Hadj Ben Alla
-    - Ammar Ouzegane
+    - Ouzegane
     - Zhang Hanfu
+    - Zhao Yimin
+    - Luo Qingchang
     - Zeng Tao
     - Yang Yong
+    - Nie Fengzhi
     tags:
-    - name:hadj-ben-alla
     - name:ammar-ouzegane
     - name:zhang-hanfu
+    - name:zhao-yimin
+    - name:luo-qingchang
     - name:zeng-tao
     - name:yang-yong
+    - name:nie-fengzhi
+- check:
+    id: cal.1964-10-30.china-leadership-7
+    text: 'Check: "Muhanmodi Saiyide" 穆罕默迪·赛义德, "Hadamu" 哈达姆 and "Jiongyan" 炯炎 in Latin letters or in full; the paper gives the characters only.'
+- add:
+    entry:
+      id: cal.1964-10-30.china-afro-asian-2
+      when: Oct. 30
+      date: '1964-10-30'
+      place: algiers
+      thread: china-afro-asian
+      also:
+      - africa-algeria-morocco
+      c: Algiers 阿尔及尔, the People's Palace 人民宫. Chen Yi 陈毅, brought there from the airport by Hadj Ben Alla and "Muhanmodi Saiyide" 穆罕默迪·赛义德, talks with them.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/). See [[cal.1964-10-30.china-leadership-7]]. Names: Chen Yi, Hadj Ben Alla. Check: "Muhanmodi Saiyide" 穆罕默迪·赛义德 in Latin letters; the paper gives the characters only.'
+      tags:
+      - polity:prc
+      - polity:dz
+      - name:chen-yi
+      - name:hadj-ben-alla
+- follows:
+    id: cal.1964-10-30.china-afro-asian-2
+    add:
+    - cal.1964-10-30.china-leadership-7
+- edit:
+    id: cal.1964-10-31.china-leadership-18
+    base: 718ad9ce
+    set:
+      n: '[[w.chen-yi-nianpu]], 1065. The order: after [[cal.1964-10-31.china-leadership-17]], the printed order alone ([[w.chen-yi-nianpu]], 1065, its order on the page). See [[cal.1964-10-24.china-leadership-4]]. The words: 上午 (1065); 今天上午 (Nov. 1, 1964, 1). Names: Chen Yi, Ben Bella, Mao Zedong.'
 - cite:
     id: cal.1964-10-31.china-leadership-18
-    item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/) (Ben Bella receives the delegation in the morning)'
+    item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
 - add-words:
     id: cal.1964-10-31.china-leadership-18
     after: end
-    words: ' Chen presents the delegation members; Aït Hocine, Colonel Mohand Ou el Hadj, Tedjini Haddam and Kamel Saker sit in for Algeria. Ben Bella walks the delegation to the door.'
+    words: ' Yang Yong 杨勇 and all the delegation''s members are received with him; four Algerian officials sit in, among them Col. "Muhande Wu Haji" 穆汉德·乌·哈吉 and "Tejini Hadamu" 特吉尼·哈达姆. Chen gives Ben Bella gifts; Ben Bella sees the delegation to the villa''s door.'
     item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
+- names:
+    id: cal.1964-10-31.china-leadership-18
+    add:
+    - Yang Yong
+    tags:
+    - name:yang-yong
+- check:
+    id: cal.1964-10-31.china-leadership-18
+    text: 'Check: "Muhande Wu Haji" 穆汉德·乌·哈吉 and "Tejini Hadamu" 特吉尼·哈达姆 in Latin letters; the paper gives the characters only.'
+- edit:
+    id: cal.1964-10-31.china-leadership-19
+    base: 966ad741
+    set:
+      n: '[[w.chen-yi-nianpu]], 1065. The words: 中午 (1065); 今天中午 (Nov. 1, 1964, 3). Names: Chen Yi, Yang Yong.'
 - cite:
     id: cal.1964-10-31.china-leadership-19
     item: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/)'
+- add-words:
+    id: cal.1964-10-31.china-leadership-19
+    after: end
+    words: ' "Tejini Hadamu" 特吉尼·哈达姆 and the deputy "Kamaile Sakai''er" 卡迈勒·萨凯尔 take them to the cemetery, "Aliya" 阿里亚公墓.'
+    item: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/)'
+- check:
+    id: cal.1964-10-31.china-leadership-19
+    text: 'Check: "Tejini Hadamu" 特吉尼·哈达姆, "Kamaile Sakai''er" 卡迈勒·萨凯尔 and the cemetery "Aliya" in Latin letters; the paper gives the characters only.'
+- edit:
+    id: cal.1964-10-29.china
+    base: 1f2f35bd
+    set:
+      n: '[[w.zhonghua-renmin-gongheguo-waijiao-2001]], 369 (Oct. 29, 1964). The words: 二十九日下午 (Nov. 1, 1964, 1). Names: Kapwepwe. Check: the book gives the foreign minister as 卡普韦普韦; the book gives Zhou''s and Chen Yi''s congratulatory cables on Nov. 5.'
+      time_range:
+      - 1964-10-29T10:00Z
+      - 1964-10-29T16:00Z
+      time_band: afternoon
+      time_zone: Africa/Lusaka
 - cite:
     id: cal.1964-10-29.china
     item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
+- edit:
+    id: cal.1964-10-31.china-leadership-6
+    base: e9c372c8
+    set:
+      n: '[[w.zhou-enlai-waijiao-huodong]], 426 (Oct. 31, 1964; 下午); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 608 (Oct. 31, 1964; Liu holds talks with King Mohammed Zahir Shah of Afghanistan). The order: after [[cal.1964-10-31.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 426, its order on the page). The words: 今天下午 (Nov. 1, 1964, 1). Names: Zhou Enlai, Liu Shaoqi, Zahir Shah.'
+- cite:
+    id: cal.1964-10-31.china-leadership-6
+    item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
+    on: Zhou Enlai takes part in Liu Shaoqi's talks with King Zahir Shah.
 - add-words:
     id: cal.1964-10-31.china-leadership-6
     after: end
-    words: ' He Long 贺龙, Ye Jizhuang 叶季壮, Han Nianlong 韩念龙 and other Chinese officials sit in; for Afghanistan, Prince Sardar Sultan Mahmud Ghazi, Court Minister Ali Muhammad and Nur Ahmad Etemadi, with Ambassador Miskinyar.'
+    words: ' He Long 贺龙, Ye Jizhuang 叶季壮, Han Nianlong 韩念龙, Chen Zhongjing 陈忠经, Li Yingji 李应吉, Ambassador Hao Ting 郝汀, Zhang Tong 张彤 and Ge Buhai 葛步海 sit in for China; for Afghanistan, Prince Sultan Mahmud Ghazi 萨达尔·苏尔坦·马哈茂德·加齐, the court minister, the foreign ministry''s secretary-general and two other officials, with Ambassador Miskinyar 米斯凯尼亚.'
     item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
 - names:
     id: cal.1964-10-31.china-leadership-6
@@ -379,27 +603,55 @@ ops:
     - He Long
     - Ye Jizhuang
     - Han Nianlong
+    - Zhang Tong
+    - Sultan Mahmud Ghazi
     tags:
     - name:he-long
     - name:ye-jizhuang
     - name:han-nianlong
+    - name:zhang-tong
+    - name:sultan-mahmud-ghazi
+- edit:
+    id: cal.1964-10-31.china-leadership-5
+    base: 7ad5ccf7
+    set:
+      n: '[[w.zhou-enlai-waijiao-huodong]], 426 (Oct. 31, 1964; 中午). The words: 午宴 (Nov. 1, 1964, 1). Names: Zhou Enlai, Zahir Shah, Deng Yingchao.'
+- cite:
+    id: cal.1964-10-31.china-leadership-5
+    item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
+    on: 'Peking. … Queen Humaira.'
 - add-words:
     id: cal.1964-10-31.china-leadership-5
     after: end
-    words: ' He Long 贺龙 and his wife Xue Ming 薛明 attend; Zhou and Zahir Shah toast. Prince Ghazi and his wife, Ali Muhammad, Etemadi and the king''s press adviser Khalilullah Khalili are guests.'
+    words: ' He Long 贺龙 and his wife Xue Ming 薛明 attend, with Ye Jizhuang 叶季壮 and Han Nianlong 韩念龙; Prince Sultan Mahmud Ghazi and his wife, the court minister and the king''s press adviser are among the Afghan guests. Zhou and the king toast.'
     item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
 - names:
     id: cal.1964-10-31.china-leadership-5
     add:
     - He Long
     - Xue Ming
+    - Ye Jizhuang
+    - Han Nianlong
+    - Sultan Mahmud Ghazi
     tags:
     - name:he-long
     - name:xue-ming
+    - name:ye-jizhuang
+    - name:han-nianlong
+    - name:sultan-mahmud-ghazi
+- edit:
+    id: cal.1964-10-31.china-leadership-4
+    base: aa8aa3db
+    set:
+      n: '[[w.zhou-enlai-waijiao-huodong]], 426 (Oct. 31, 1964; 上午). The words: 今天上午 (Nov. 1, 1964, 3). Names: Zhou Enlai, Zahir Shah.'
+- cite:
+    id: cal.1964-10-31.china-leadership-4
+    item: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/)'
+    on: 'Peking. … railway station.'
 - add-words:
     id: cal.1964-10-31.china-leadership-4
     after: end
-    words: ' He Long 贺龙 goes with him. The party sees the waiting room, restaurant, cinema, automatic telephone room and mothers'' waiting room; travellers welcome the king.'
+    words: ' He Long 贺龙 goes with them. The king sees the waiting room, restaurant, cinema, automatic telephone exchange and mothers'' waiting room; travellers greet him.'
     item: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/)'
 - names:
     id: cal.1964-10-31.china-leadership-4
@@ -407,11 +659,32 @@ ops:
     - He Long
     tags:
     - name:he-long
+- follows:
+    id: cal.1964-10-31.china-leadership-4
+    add:
+    - cal.1964-10-31.china-foreign-4
+    basis: '[[w.renmin-ribao]], Nov. 1, 1964, 3 (先后: the museum with Dong, then the station with Zhou and He Long)'
+- edit:
+    id: cal.1964-10-31.china-leadership-8
+    base: 36eda53a
+    set:
+      n: '[[w.zhou-enlai-waijiao-huodong]], 426 (Oct. 31, 1964; 晚上). The words: 晚会 (Nov. 1, 1964, 1). Names: Zhou Enlai, Zahir Shah.'
+    settles:
+    - 'Check: the book (426) has 中阿友协, read here as China–Afghanistan.'
+- cite:
+    id: cal.1964-10-31.china-leadership-8
+    item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
+    on: 'Peking. … Queen Humaira.'
 - add-words:
     id: cal.1964-10-31.china-leadership-8
     after: end
-    words: ' Liu Shaoqi 刘少奇 and his wife Wang Guangmei 王光美, Dong Biwu 董必武, Zhu De 朱德 and his wife Kang Keqing 康克清 attend with Zhou. The second troupe of the China Peking Opera Theater plays *Sanchakou*, *Qiujiang* and *Hongqiao zengzhu*. Shen Yanbing 沈雁冰 and Han Nianlong 韩念龙 watch; the leaders and the royal party go on stage afterward and are photographed with the actors.'
+    words: ' Liu Shaoqi 刘少奇 and his wife Wang Guangmei 王光美, Dong Biwu 董必武, Zhu De 朱德 and his wife Kang Keqing 康克清 come in with Zhou and the guests. The second troupe of the China Peking Opera Theater plays *Sanchakou* 《三岔口》, *Qiujiang* 《秋江》 and *Hongqiao zengzhu* 《虹桥赠珠》; Shen Yanbing 沈雁冰, Zhang Xiruo 张奚若 and Han Nianlong 韩念龙 also watch. Afterward the king and queen and the leaders go on stage to greet the actors.'
     item: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/)'
+- add-words:
+    id: cal.1964-10-31.china-leadership-8
+    after: end
+    words: ' They are photographed with them.'
+    item: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/)'
 - names:
     id: cal.1964-10-31.china-leadership-8
     add:
@@ -439,13 +712,14 @@ ops:
       thread: china-foreign
       also:
       - europe-and-the-alliance-britain
-      c: Peking 北京, afternoon. Li Xiannian 李先念 receives the British Board of Trade president, Douglas Jay, and his party and talks with them; Ye Jizhuang 叶季壮, Lu Xuzhang 卢绪章 and Xie Li 谢黎 are present, and the British chargé d'affaires, *Jiawei* 贾维.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今天下午 (Nov. 1, 1964, 3). Names: Li Xiannian, Ye Jizhuang. Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      c: Peking 北京, afternoon. Li Xiannian 李先念 receives the British President of the Board of Trade, Douglas Jay 道格拉斯·贾埃, and his party and talks with them; Ye Jizhuang 叶季壮, Lu Xuzhang 卢绪章 and Xie Li 谢黎 are present, and the British chargé d'affaires, "Jiawei" 贾维.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今天下午 (Nov. 1, 1964, 3). See [[cal.1964-11-03.china-leadership]]. Names: Li Xiannian, Ye Jizhuang, Lu Xuzhang. Check: "Jiawei" 贾维 in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:uk
       - name:li-xiannian
       - name:ye-jizhuang
+      - name:lu-xuzhang
       time_range:
       - 1964-10-31T04:00Z
       - 1964-10-31T10:00Z
@@ -460,12 +734,13 @@ ops:
       thread: china-foreign
       also:
       - europe-and-the-alliance-britain
-      c: Peking 北京, evening. Ye Jizhuang 叶季壮, Minister of Foreign Trade, gives a banquet for Douglas Jay, president of the British Board of Trade; Ye and Jay speak. Nan Hanchen 南汉宸 and Lu Xuzhang 卢绪章 attend with the chargé *Jiawei* 贾维 and *Yuehan Kaijike* 约翰·凯济克, chairman of the Sino-British Trade Council and of the British Machinery and Scientific Instruments Exhibition.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今晚 (Nov. 1, 1964, 3). Names: Ye Jizhuang. Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only. The order is Li Xiannian''s meeting, then the banquet, by the paper''s 今天下午 and 今晚.'
+      c: Peking 北京, evening. Ye Jizhuang 叶季壮, Minister of Foreign Trade, gives a banquet for Douglas Jay 道格拉斯·贾埃; Ye and Jay speak. Nan Hanchen 南汉宸 and Lu Xuzhang 卢绪章 attend, with the chargé "Jiawei" 贾维 and "Yuehan Kaijike" 约翰·凯济克, chairman of the Sino-British Trade Council and of the British Machinery and Scientific Instruments Exhibition.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今晚 (Nov. 1, 1964, 3). See [[cal.1964-10-31.china-foreign]]. Names: Ye Jizhuang, Lu Xuzhang. Check: "Jiawei" 贾维 and "Yuehan Kaijike" 约翰·凯济克 in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:uk
       - name:ye-jizhuang
+      - name:lu-xuzhang
       time_range:
       - 1964-10-31T11:00Z
       - 1964-10-31T14:00Z
@@ -484,8 +759,8 @@ ops:
       thread: china-foreign
       also:
       - europe-and-the-alliance-britain
-      c: Peking 北京, morning. *Yuehan Kaijike* 约翰·凯济克, chairman of the British Machinery and Scientific Instruments Exhibition and of the Sino-British Trade Council, holds a press conference. He says the exhibition opens in Peking on Nov. 2, describes its exhibits and thanks the Chinese bodies concerned for their friendly cooperation in preparing it.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今天上午 (Nov. 1, 1964, 3). Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      c: Peking 北京, morning. "Yuehan Kaijike" 约翰·凯济克, chairman of the British Machinery and Scientific Instruments Exhibition and of the Sino-British Trade Council, holds a press conference. He says the exhibition opens in Peking on Nov. 2, describes its exhibits and thanks the Chinese bodies concerned for their friendly cooperation in preparing it.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今天上午 (Nov. 1, 1964, 3). Check: "Yuehan Kaijike" 约翰·凯济克 in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:uk
@@ -503,12 +778,14 @@ ops:
       thread: china-propaganda
       also:
       - china-foreign
-      c: Peking 北京. Li Siguang 李四光, chairman of the Scientific and Technical Association, gives a dinner for the British crystal physicist *Weilian Aierfulaide Wusite* 威廉·艾尔弗雷德·伍斯特, his wife and eldest son; Zhou Peiyuan 周培源, Wang Shuntong 王顺桐 and Zhang Wei 张维 attend.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今天设宴 (Nov. 1, 1964, 3). Names: Li Siguang. Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      c: Peking 北京. Li Siguang 李四光, chairman of the Scientific and Technical Association, gives a banquet for the British crystal physicist "Weilian Ai'erfuleide Wusite" 威廉·艾尔弗雷德·伍斯特, his wife and eldest son; Zhou Peiyuan 周培源, Wang Shuntong 王顺桐 and Zhang Wei 张维 attend.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). Names: Li Siguang, Zhou Peiyuan. Check: "Weilian Ai''erfuleide Wusite" 威廉·艾尔弗雷德·伍斯特 in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:uk
       - name:li-siguang
+      - name:zhou-peiyuan
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1964-10-31.china-economy
@@ -519,7 +796,7 @@ ops:
       also:
       - china-foreign
       c: Peking 北京. Nan Hanchen 南汉宸, head of the China Council for the Promotion of International Trade, gives a banquet for "Sugu Rongyi" 宿谷荣一, board chairman of the Japan International Trade Promotion Association and general manager of Japan Peace Tourist Co., and his party; Zhang Huadong 张化东, Yuan Chaojun 袁超俊, Wang Xiaoyun 王晓云, Li Chuan 李川 and Xu Feng 徐风 attend, and Saionji Kinkazu 西园寺公一.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今天设宴 (Nov. 1, 1964, 3). Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only. "Sugu Rongyi" is the Mandarin reading of a Japanese name.'
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). Check: "Sugu Rongyi" 宿谷荣一, the Mandarin reading of a Japanese name, in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:jp
@@ -533,7 +810,7 @@ ops:
       also:
       - china-foreign
       c: Peking 北京. "Sugu Rongyi" 宿谷荣一 of the Japan International Trade Promotion Association and his party arrive by air.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 三十日乘飞机到达北京 (Nov. 1, 1964, 3). See [[cal.1964-10-31.china-economy]]. Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). Check: "Sugu Rongyi" 宿谷荣一, the Mandarin reading of a Japanese name, in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:jp
@@ -547,7 +824,7 @@ ops:
       also:
       - china-foreign
       c: Peking 北京, evening. A Japan Peace Committee delegation of eleven, led by "Guangtian Zhongdao" 广田重道 with "Zaoban Silang" 早坂四郎 as deputy head, arrives by air at the invitation of the Chinese People's Committee for Defending World Peace; Zheng Senyu 郑森禹 and Wang Chuanbin 王传斌 meet it at the airport.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 二十九日晚乘飞机到达北京 (Nov. 1, 1964, 3). Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 二十九日晚 (Nov. 1, 1964, 3). Check: "Guangtian Zhongdao" 广田重道 and "Zaoban Silang" 早坂四郎, Mandarin readings of Japanese names, in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:jp
@@ -563,8 +840,8 @@ ops:
       date: '1964-10-30'
       place: peking
       thread: china-propaganda
-      c: Peking 北京. The Venezuelan university professor and parasitologist *Hesai Weisente Sikeersa* 何塞·维森特·斯科尔萨 arrives by air at the invitation of the Scientific and Technical Association; its secretary Wang Dongnian 王东年 meets him at the airport.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今天乘飞机到北京 (Nov. 1, 1964, 3). Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      c: Peking 北京. The Venezuelan university professor and parasitologist "Hesai Weisente Sikeersa" 何塞·维森特·斯科尔萨 arrives by air at the invitation of the Scientific and Technical Association; its secretary Wang Dongnian 王东年 meets him at the airport.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). Check: "Hesai Weisente Sikeersa" 何塞·维森特·斯科尔萨 in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:ve
@@ -577,8 +854,8 @@ ops:
       thread: china-economy
       also:
       - china-foreign
-      c: Peking 北京, evening. *Lishan Daisita* 李山·代斯塔, director general in Ethiopia's Ministry of Commerce and Industry, and one other arrive by air from Guangzhou 广州, where they saw the Chinese Export Commodities Fair; Liu Xiwen 刘希文, assistant minister of foreign trade, meets them.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今晚乘飞机到达北京 (Nov. 1, 1964, 3). Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      c: Peking 北京, evening. "Lishan Daisita" 李山·代斯塔, director general in Ethiopia's Ministry of Commerce and Industry, and one other arrive by air from Guangzhou 广州, where they saw the Chinese Export Commodities Fair; Liu Xiwen 刘希文, assistant minister of foreign trade, meets them.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今晚 (Nov. 1, 1964, 3). Check: "Lishan Daisita" 李山·代斯塔 in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:et
@@ -596,8 +873,8 @@ ops:
       thread: china-foreign
       also:
       - china-zhou-foreign
-      c: Peking 北京, morning. Dong Biwu 董必武 takes King Zahir Shah of Afghanistan through the Museum of the Chinese Revolution 中国革命博物馆; hundreds of children greet the king. Zahir tells Dong that no one can hide the victory of the Chinese people's revolution and the achievements of the fifteen years since the People's Republic was founded, and that Afghanistan and China have shared resistance to imperialist aggression.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今天上午 (Nov. 1, 1964, 3). See [[cal.1964-10-31.china-leadership-4]]. Names: Dong Biwu, Zahir Shah.'
+      c: Peking 北京, morning. Dong Biwu 董必武 takes King Zahir Shah of Afghanistan through the Museum of the Chinese Revolution 中国革命博物馆; hundreds of children greet the king, and the museum's director, Li Zhaobing 李兆炳, receives him at the door. Zahir tells Dong that no one can hide the victory of the Chinese people's revolution and the achievements of the fifteen years since the People's Republic was founded, and that Afghanistan and China have shared resistance to imperialist aggression.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今天上午 (Nov. 1, 1964, 3). See [[cal.1964-10-30.china-leadership-5]]. Names: Dong Biwu, Zahir Shah.'
       tags:
       - polity:prc
       - polity:af
@@ -617,8 +894,8 @@ ops:
       thread: china-foreign
       also:
       - china-zhou-foreign
-      c: Peking 北京, afternoon. Queen Homaira of Afghanistan visits the Peking arts and crafts factory with Wang Guangmei 王光美 and Xue Ming 薛明, wife of He Long, and sees the lacquer-carving, jade, cloisonné and ivory shops. The factory gives her and Ghazi's wife a pair of cloisonné vases.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 下午 (Nov. 1, 1964, 3). See [[cal.1964-10-31.china-leadership-4]]. Names: Wang Guangmei, Xue Ming.'
+      c: Peking 北京, afternoon. Queen Humaira of Afghanistan visits the Peking arts and crafts factory with Wang Guangmei 王光美 and Xue Ming 薛明 and sees the lacquer-carving, jade, cloisonné and ivory shops. The factory gives her and Prince Ghazi's wife a pair of cloisonné vases each.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 下午 (Nov. 1, 1964, 3). See [[cal.1964-10-30.china-leadership-5]]. Names: Wang Guangmei, Xue Ming.'
       tags:
       - polity:prc
       - polity:af
@@ -638,8 +915,8 @@ ops:
       thread: china-liu
       also:
       - china-foreign
-      c: Peking 北京, afternoon. Liu Shaoqi 刘少奇 and his wife Wang Guangmei 王光美 return the call of King Zahir Shah and Queen Homaira at the guesthouse and talk with them.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/). The words: 今天下午 (Nov. 1, 1964, 1). See [[cal.1964-10-31.china-leadership-6]]. Names: Liu Shaoqi, Wang Guangmei, Zahir Shah.'
+      c: Peking 北京, afternoon. Liu Shaoqi 刘少奇 and his wife Wang Guangmei 王光美 return the call of King Zahir Shah and Queen Humaira at the guesthouse and talk with them.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/). The words: 今天下午 (Nov. 1, 1964, 1). See [[cal.1964-10-30.china-leadership-5]]. Names: Liu Shaoqi, Wang Guangmei, Zahir Shah.'
       tags:
       - polity:prc
       - polity:af
@@ -662,7 +939,7 @@ ops:
       - china-foreign
       - china-economy
       c: Peking 北京. The State Council holds its 148th plenary session. It adopts the treaty of friendship with Congo (Brazzaville), for the NPC Standing Committee to ratify; approves the loan and cultural cooperation agreements with Congo (Brazzaville), the customs mutual aid agreement with Albania, the cultural agreement with the Central African Republic, the trade agreement with Iraq and the protocol amending the Polish technical and scientific cooperation agreement of July 20, 1954; asks the Standing Committee to set up a Ministry of Materials Management; and adopts changes of county and city boundaries and appointments and dismissals.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/). The words: 今天举行 (Nov. 1, 1964, 1).'
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/).'
       tags:
       - polity:prc
 - add:
@@ -674,12 +951,14 @@ ops:
       thread: china-economy
       also:
       - china-foreign
-      c: Peking 北京, evening. The Pakistani ambassador, *Luocha* 罗查, gives a banquet for the Pakistani government's economic mission; Xue Muqiao 薛暮桥, Lin Haiyun 林海云, Yang Lin 杨琳, Yang Gongsu 杨公素 and Zhang Jie 张杰 attend, and Luocha and Xue speak.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今晚 (Nov. 1, 1964, 3). See [[cal.1964-10-29.china-leadership-6]]. Names: Xue Muqiao. Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      c: Peking 北京, evening. The Pakistani ambassador, Raza 罗查, gives a banquet for the Pakistani government's economic mission; Xue Muqiao 薛暮桥, Lin Haiyun 林海云, Yang Lin 杨琳, Yang Gongsu 杨公素 and Zhang Jie 张杰 attend, and Raza and Xue speak.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今晚 (Nov. 1, 1964, 3). See [[cal.1964-10-29.china-leadership-6]]. Names: Raza, Xue Muqiao, Yang Lin.'
       tags:
       - polity:prc
       - polity:pk
+      - name:raza-nawabzada-agha-mohammad
       - name:xue-muqiao
+      - name:yang-lin
       time_range:
       - 1964-10-31T11:00Z
       - 1964-10-31T14:00Z
@@ -694,16 +973,14 @@ ops:
       thread: china-economy
       also:
       - china-foreign
-      c: Peking 北京. Syed Hasan 赛义德·哈桑, head of the Pakistani government's economic mission and deputy chairman of the Planning Commission, leaves by air; Xue Muqiao 薛暮桥, Yang Lin 杨琳, Yang Gongsu 杨公素 and Zhang Jie 张杰 see him off. The rest of the mission stays on.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今天乘飞机离京回国 (Nov. 1, 1964, 3). See [[cal.1964-10-29.china-leadership-6]]. Names: Xue Muqiao.'
+      c: Peking 北京. Syed Hasan 赛义德·哈桑, head of the Pakistani government's economic mission and deputy chairman of the Planning Commission, leaves by air; Xue Muqiao 薛暮桥, Yang Lin 杨琳, Yang Gongsu 杨公素, Zhang Jie 张杰 and Ambassador Raza 罗查 see him off. The rest of the mission stays on.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). See [[cal.1964-10-29.china-leadership-6]]. Names: Xue Muqiao, Yang Lin, Raza.'
       tags:
       - polity:prc
       - polity:pk
       - name:xue-muqiao
-- follows:
-    id: cal.1964-10-31.china-economy-3
-    add:
-    - cal.1964-10-31.china-economy-2
+      - name:yang-lin
+      - name:raza-nawabzada-agha-mohammad
 - add:
     entry:
       id: cal.1964-10-31.china-foreign-6
@@ -713,8 +990,8 @@ ops:
       thread: china-foreign
       also:
       - china-afro-asian
-      c: Peking 北京, afternoon. Liu Ningyi 刘宁一, vice-chairman of the Afro-Asian Solidarity Committee, receives *Endala* 恩达拉, executive secretary of the youth organization of Congo (Brazzaville)'s National Revolutionary Movement, who is with the Diabwa song-and-dance troupe on its visit, and talks with him.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今天下午 (Nov. 1, 1964, 3). Names: Liu Ningyi. Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      c: Peking 北京, afternoon. Liu Ningyi 刘宁一, vice-chairman of the Afro-Asian Solidarity Committee, receives "Endala" 恩达拉, executive secretary of the youth organization of Congo (Brazzaville)'s National Revolutionary Movement, who is with the Diabwa song-and-dance troupe on its visit, and talks with him; Yang Ji 杨骥 and Wu Qing 吴青 sit in.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今天下午 (Nov. 1, 1964, 3). Names: Liu Ningyi. Check: "Endala" 恩达拉 in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:cg
@@ -733,32 +1010,13 @@ ops:
       thread: china-united-front
       also:
       - china-foreign
-      c: Peking 北京. Queen *Deleisi Kaniangjia* 德雷丝·卡尼昂加 of Burundi leaves by air for Shanghai 上海 with Xu Guangping 许广平, vice-chairman of the All-China Women's Federation; Kang Keqing 康克清 and others see her off, and her secretary *Andelie Endalulinsi* 安德烈·恩达鲁林斯 goes with her.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). The words: 今天乘飞机离开北京前往上海 (Nov. 1, 1964, 3). Names: Xu Guangping, Kang Keqing. Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      c: Peking 北京. Queen "Deleisi Kani'angjia" 德雷丝·卡尼昂加 of Burundi leaves by air for Shanghai 上海 with Xu Guangping 许广平, vice-chairman of the All-China Women's Federation; Kang Keqing 康克清, Zhang Tiesheng 张铁生 of the China–Africa People's Friendship Association and others see her off, and her secretary "Andelie Endalulinsi" 安德烈·恩达鲁林斯 goes with her.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/01/3/). Names: Xu Guangping, Kang Keqing. Check: "Deleisi Kani''angjia" 德雷丝·卡尼昂加 and "Andelie Endalulinsi" 安德烈·恩达鲁林斯 in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:bi
       - name:xu-guangping
       - name:kang-keqing
-- add:
-    entry:
-      id: cal.1964-10-30.china-afro-asian
-      when: Oct. 30
-      date: '1964-10-30'
-      thread: china-afro-asian
-      also:
-      - china-foreign
-      c: On his way to Algiers, Chen Yi 陈毅 cables greetings to Ne Win 奈温 and Foreign Minister U Thi Han of Burma, Foreign Minister Swaran Singh of India, Regent and Prime Minister Faisal of Saudi Arabia, and the foreign ministers of Tunisia and Libya.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 2](https://cn.govopendata.com/renminribao/1964/11/01/2/). Names: Ne Win. Check: the Tunisian and Libyan ministers'' names (the paper gives 斯陵 and 马齐克) in Latin letters; the day of the cables (the Algiers dispatch is of the 30th).'
-      tags:
-      - polity:prc
-      - polity:bu
-      - polity:in
-      - polity:sa
-      - polity:tn
-      - polity:ly
-      - name:ne-win
-      - ok:fields-place
 - add:
     entry:
       id: cal.1964-10-31.china-foreign-7
@@ -767,11 +1025,12 @@ ops:
       thread: china-foreign
       also:
       - china-zhou-foreign
-      c: Yemen's Vice-President, *Hasang Amuli* 哈桑·阿姆里, receives the Chinese ambassador, Wang Ruojie 王若杰, who gives him Zhou Enlai's telegram of Oct. 17 to the heads of government of all countries.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/). Check: the day (the paper says "recently"); the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      c: Yemen's Vice-President, "Hasang Amuli" 哈桑·阿姆里, receives the Chinese ambassador, Wang Ruojie 王若杰, who gives him Zhou Enlai's telegram of Oct. 17 to the heads of government of all countries.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/). See [[cal.1964-10-17.china-leadership-2]]. Names: Zhou Enlai. Check: the day (the paper says "recently", 最近); "Hasang Amuli" 哈桑·阿姆里 in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:ye
+      - name:zhou-enlai
 - add:
     entry:
       id: cal.1964-10-31.china-foreign-8
@@ -780,11 +1039,12 @@ ops:
       thread: china-foreign
       also:
       - china-zhou-foreign
-      c: Uganda's minister of state for foreign affairs, *Aodaka* 奥达卡, receives the Chinese ambassador, Chen Zhifang 陈志方, who gives him Zhou Enlai's telegram of Oct. 17 to the heads of government of all countries.
-      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/). Check: the day (the paper says "recently"); the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      c: Uganda's minister of state for foreign affairs, "Aodaka" 奥达卡, receives the Chinese ambassador, Chen Zhifang 陈志方, who gives him Zhou Enlai's telegram of Oct. 17 to the heads of government of all countries.
+      n: '[[w.renmin-ribao]], [Nov. 1, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/01/1/). See [[cal.1964-10-17.china-leadership-2]]. Names: Zhou Enlai. Check: the day (the paper says "recently", 最近); "Aodaka" 奥达卡 in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:ug
+      - name:zhou-enlai
 - add:
     entry:
       id: cal.1963-12-19.china-foreign
@@ -794,14 +1054,15 @@ ops:
       thread: china-foreign
       also:
       - china-army
-      c: Peking 北京, afternoon. Khamsouk Keola 坎苏·高拉, Minister of Health of the Kingdom of Laos's provisional government of national union, arrives by air on a visit at the invitation of Li Dequan 李德全, Minister of Public Health. Li, Vice Foreign Minister Ji Pengfei 姬鹏飞, Cao Keqiang 曹克强, Ge Buhai 葛步海 and Lian Guan 连贯 meet him at the airport; the Laotian ambassador, *Kanjing Suwanlaxi* 坎京·苏万拉西, is there.
-      n: '[[w.renmin-ribao]], [Dec. 20, 1963, 3](https://cn.govopendata.com/renminribao/1963/12/20/3/). The words: 今天下午乘飞机到达北京 (Dec. 20, 1963, 3). Names: Khamsouk Keola, Ji Pengfei, Lian Guan. Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      c: Peking 北京, afternoon. Khamsouk Keola 坎苏·高拉, Minister of Health of the Kingdom of Laos's provisional government of national union, arrives by air on a visit at the invitation of Li Dequan 李德全, Minister of Public Health. Li, Vice Foreign Minister Ji Pengfei 姬鹏飞, Cao Keqiang 曹克强, Ge Buhai 葛步海 and Lian Guan 连贯 meet him at the airport; the Laotian ambassador, Khamking Souvanlasy 坎京·苏万拉西, is there.
+      n: '[[w.renmin-ribao]], [Dec. 20, 1963, 3](https://cn.govopendata.com/renminribao/1963/12/20/3/). The words: 今天下午 (Dec. 20, 1963, 3). Names: Khamsouk Keola, Ji Pengfei, Lian Guan, Khamking Souvanlasy.'
       tags:
       - polity:prc
       - polity:la
       - name:khamsouk-keola
       - name:ji-pengfei
       - name:lian-guan
+      - name:khamking-souvanlasy
       time_range:
       - 1963-12-19T04:00Z
       - 1963-12-19T10:00Z
@@ -816,8 +1077,8 @@ ops:
       thread: china-army
       also:
       - china-foreign
-      c: Peking 北京, evening. Luo Ruiqing 罗瑞卿 receives Khamsouk Keola 坎苏·高拉, Laotian Minister of Health, and talks with him; after the meeting he gives a banquet. Li Dequan 李德全, Ji Pengfei 姬鹏飞, Lian Guan 连贯, Cao Keqiang 曹克强, Ge Buhai 葛步海 and the Laotian ambassador are present.
-      n: '[[w.renmin-ribao]], [Dec. 20, 1963, 3](https://cn.govopendata.com/renminribao/1963/12/20/3/). The words: 今天晚间接见 (Dec. 20, 1963, 3). See [[cal.1963-12-19.china-foreign]]. Names: Luo Ruiqing, Khamsouk Keola, Ji Pengfei, Lian Guan.'
+      c: Peking 北京, evening. Luo Ruiqing 罗瑞卿 receives Khamsouk Keola 坎苏·高拉, Laotian Minister of Health, and talks with him; after the meeting he gives a banquet for him. Li Dequan 李德全, Ji Pengfei 姬鹏飞, Lian Guan 连贯, Cao Keqiang 曹克强, Ge Buhai 葛步海 and the Laotian ambassador, Khamking Souvanlasy 坎京·苏万拉西, are present.
+      n: '[[w.renmin-ribao]], [Dec. 20, 1963, 3](https://cn.govopendata.com/renminribao/1963/12/20/3/). The words: 今天晚间 (Dec. 20, 1963, 3). See [[cal.1963-12-19.china-foreign]]. Names: Luo Ruiqing, Khamsouk Keola, Ji Pengfei, Lian Guan, Khamking Souvanlasy.'
       tags:
       - polity:prc
       - polity:la
@@ -825,6 +1086,7 @@ ops:
       - name:khamsouk-keola
       - name:ji-pengfei
       - name:lian-guan
+      - name:khamking-souvanlasy
       time_range:
       - 1963-12-19T11:00Z
       - 1963-12-19T14:00Z
@@ -843,8 +1105,8 @@ ops:
       thread: china-propaganda
       also:
       - china-foreign
-      c: Peking 北京. Guo Moruo 郭沫若, vice-chairman of the NPC Standing Committee, sees the Korean ballet *Red Flag* 《红旗》 played by Korean and Chinese artists together; the Korean artists are the delegation head *Zhang Xionghuan* 张雄焕, *Hong Zhenghua* 洪贞花 and the conductor *Cai Jide* 蔡基德. He receives the whole Korean ballet delegation.
-      n: '[[w.renmin-ribao]], [Dec. 20, 1963, 3](https://cn.govopendata.com/renminribao/1963/12/20/3/). The words: 昨天 (Dec. 20, 1963, 3). Names: Guo Moruo. Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only. The paper says Guo and He Long saw it "yesterday and today" respectively; the order of the two receptions of the delegation is not given.'
+      c: Peking 北京. Guo Moruo 郭沫若, vice-chairman of the NPC Standing Committee, sees the Korean ballet *Red Flag* 《红旗》 played by Korean and Chinese artists together; the Korean artists are the delegation's head, "Zhang Xionghuan" 张雄焕, "Hong Zhenghua" 洪贞花 and the conductor "Cai Jide" 蔡基德. He receives the whole Korean ballet delegation.
+      n: '[[w.renmin-ribao]], [Dec. 20, 1963, 3](https://cn.govopendata.com/renminribao/1963/12/20/3/). The words: 昨天 (Dec. 20, 1963, 3). Names: Guo Moruo. Check: the Korean artists'' names in Latin letters; the paper gives the characters only.'
       tags:
       - polity:prc
       - polity:dprk

@@ -206,12 +206,13 @@ entries:
   - id: cal.1962-10-01.china
     when: Oct. 1
     date: '1962-10-01'
+    time: 1962-10-01T02:00Z
     place: peking
     thread: china
-    c: Peking, Tiananmen, 10 a.m.{1} Mao Zedong, with Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping and others, at the rally for the People's Republic's thirteenth anniversary; reviews the parade. Watches the fireworks from the gate tower at night.{2}
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 1, 1962. [[w.zhou-enlai-waijiao-huodong]], 336 (Oct. 1, 1962; 上午, 天安门城楼); [[w.deng-xiaoping-nianpu-1904]], III, 1727 (Oct. 1, 1962; morning, Deng at the Tiananmen ceremony reviewing the parade; evening, with Mao, Liu and others, the fireworks on the gate, and meets W. E. B. Du Bois 杜波依斯, American Black scholar and Communist Party member, and his wife); [[w.chen-yi-nianpu]], 935 (Oct. 1, 1962, morning; Chen Yi speaks at the ceremony and reviews the parade; the economy is getting better day by day; the Chinese people will not be bullied); [[w.liu-jixian-ye-jianying-nianpu]], II, 896 (Oct. 1, 1962; Ye Jianying 叶剑英 on the Tiananmen 天安门 gate tower for the National Day celebration); [[w.zhu-de-nianpu-xinbian]], III, 1851 (Oct. 1, 1962; Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhu De 朱德, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others at the rally of 500,000 in Tiananmen Square 天安门广场 for the thirteenth anniversary, reviewing the parade from the Tiananmen rostrum and receiving foreign friends). Names: Mao Zedong, Zhou Enlai, Liu Shaoqi, Dong Biwu, Zhu De, Deng Xiaoping.'
+    c: Peking, Tiananmen, 10 a.m.{1} Mao Zedong, with Liu Shaoqi, Dong Biwu, Zhu De, Zhou Enlai, Deng Xiaoping and others, at the rally for the People's Republic's thirteenth anniversary; reviews the parade. Watches the fireworks from the gate tower at night.{2} Chen Yi 陈毅 speaks; 500,000 take part. He Long 贺龙 and Luo Ruiqing 罗瑞卿 are on the rostrum with the leaders.{3}
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Oct. 1, 1962. [[w.zhou-enlai-waijiao-huodong]], 336 (Oct. 1, 1962; 上午, 天安门城楼); [[w.deng-xiaoping-nianpu-1904]], III, 1727 (Oct. 1, 1962; morning, Deng at the Tiananmen ceremony reviewing the parade; evening, with Mao, Liu and others, the fireworks on the gate, and meets W. E. B. Du Bois 杜波依斯, American Black scholar and Communist Party member, and his wife); [[w.chen-yi-nianpu]], 935 (Oct. 1, 1962, morning; Chen Yi speaks at the ceremony and reviews the parade; the economy is getting better day by day; the Chinese people will not be bullied); [[w.liu-jixian-ye-jianying-nianpu]], II, 896 (Oct. 1, 1962; Ye Jianying 叶剑英 on the Tiananmen 天安门 gate tower for the National Day celebration); [[w.zhu-de-nianpu-xinbian]], III, 1851 (Oct. 1, 1962; Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhu De 朱德, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others at the rally of 500,000 in Tiananmen Square 天安门广场 for the thirteenth anniversary, reviewing the parade from the Tiananmen rostrum and receiving foreign friends); [[w.renmin-ribao]], [Oct. 2, 1962, 1](https://cn.govopendata.com/renminribao/1962/10/02/1/). The words: 今天上午; 十时 (Oct. 2, 1962, 1). Names: Mao Zedong, Zhou Enlai, Liu Shaoqi, Dong Biwu, Zhu De, Deng Xiaoping, Chen Yi, He Long, Luo Ruiqing.'
     src:
-      c: d8bb4056
+      c: 02f89cc7
       rows:
         - 'w.zedong-mao-zedong-nianpu V, Oct. 1, 1962: 1, 2'
         - 'w.zhou-enlai-waijiao-huodong 336: 1'
@@ -219,11 +220,8 @@ entries:
         - 'w.chen-yi-nianpu 935: ?'
         - 'w.liu-jixian-ye-jianying-nianpu II, 896: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1851: ?'
-    tags: [name:mao-zedong, name:zhou-enlai, polity:prc, name:liu-shaoqi, name:dong-biwu, name:zhu-de, name:deng-xiaoping]
-    time_range:
-      - 1962-09-30T22:00Z
-      - 1962-10-01T04:00Z
-    time_band: morning
+        - 'w.renmin-ribao [Oct. 2, 1962, 1]: 3'
+    tags: [name:mao-zedong, name:zhou-enlai, polity:prc, name:liu-shaoqi, name:dong-biwu, name:zhu-de, name:deng-xiaoping, name:chen-yi, name:he-long, name:luo-ruiqing]
     time_zone: Asia/Shanghai
   - id: cal.1962-10-01.china-2
     when: Oct. 1
@@ -1651,6 +1649,50 @@ entries:
       - 1962-10-06T04:00Z
       - 1962-10-06T10:00Z
     time_band: afternoon
+    time_zone: Asia/Shanghai
+  - id: cal.1962-10-06.china-army
+    when: Oct. 6
+    date: '1962-10-06'
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    c: 'Peking 北京. The Defense Ministry gives a banquet for the PLA and armed police delegates come for National Day. Luo Ruiqing 罗瑞卿 welcomes them for the Ministry and for Lin Biao 林彪 and toasts: the U.S. and the reactionaries try to subvert and sabotage China; every officer and man is to raise his vigilance a hundredfold, and where an enemy comes the army will destroy him. He urges the army to hold the three red banners higher and to carry out the Tenth Plenum''s decisions in army work. Yang Chengwu 杨成武, Li Jukui 李聚奎, Liu Zhijian 刘志坚 and others attend.'
+    n: '[[w.renmin-ribao]], [Oct. 7, 1962, 2](https://cn.govopendata.com/renminribao/1962/10/07/2/). The words: 今晚 (Oct. 7, 1962, 2). See [[cal.1962-10-06.china-leadership-10]]. Names: Luo Ruiqing, Lin Biao, Yang Chengwu, Liu Zhijian.'
+    tags: [polity:prc, name:luo-ruiqing, name:lin-biao, name:yang-chengwu, name:liu-zhijian]
+    time_range:
+      - 1962-10-06T11:00Z
+      - 1962-10-06T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1962-10-06.china-united-front
+    when: Oct. 6
+    date: '1962-10-06'
+    place: peking
+    thread: china-united-front
+    also: [china-foreign]
+    c: Peking 北京. Li Weihan 李维汉, Chen Shutong 陈叔通 and Lin Feng 林枫, vice-chairmen of the NPC Standing Committee, receive the heads of the six minorities' delegations come for National Day, from Inner Mongolia, Xinjiang, Guangxi, Ningxia, Tibet and the three Northeast provinces. Burhan 包尔汉 and others sit in.
+    n: '[[w.renmin-ribao]], [Oct. 7, 1962, 2](https://cn.govopendata.com/renminribao/1962/10/07/2/). The words: 今晚 (Oct. 7, 1962, 2). See [[cal.1962-10-06.china-mao]]. Names: Li Weihan, Chen Shutong, Lin Feng.'
+    tags: [polity:prc, name:li-weihan, name:chen-shutong, name:lin-feng]
+    time_range:
+      - 1962-10-06T11:00Z
+      - 1962-10-06T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1962-10-06.china-united-front-2
+    when: Oct. 6
+    date: '1962-10-06'
+    place: peking
+    thread: china-united-front
+    also: [china-foreign]
+    follows:
+      - cal.1962-10-06.china-united-front
+    c: Peking 北京. The NPC Standing Committee's office gives an evening for all the minorities' delegations come for National Day, with the Oriental Song and Dance Ensemble.
+    n: '[[w.renmin-ribao]], [Oct. 7, 1962, 2](https://cn.govopendata.com/renminribao/1962/10/07/2/). See [[cal.1962-10-06.china-united-front]].'
+    tags: [polity:prc]
+    time_range:
+      - 1962-10-06T11:00Z
+      - 1962-10-06T14:00Z
+    time_band: evening
     time_zone: Asia/Shanghai
   - id: cal.1962-10-07.soviet-union
     when: Oct. 7
@@ -7796,6 +7838,20 @@ entries:
     c: India's government issues a statement the same day rejecting the Chinese proposals.
     n: '[[w.mao-zedong-zhuan]], V, ch. 71 (Oct. 24: the Indian government''s statement of that day, 当天, rejects the Chinese government''s proposals; no text, hour or note). The order: after [[cal.1962-10-24.south-asia]], [[w.mao-zedong-zhuan]], V, ch. 71 (the Indian statement told as that same day, after the Chinese). See [[cal.1962-10-24.south-asia]]. Check: the words: the book says only that India rejected the proposals the same day.'
     tags: [polity:in, polity:prc, ok:fields-time, ok:fields-place]
+  - id: cal.1962-10-24.china-army
+    when: Oct. 24
+    date: '1962-10-24'
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    c: Peking 北京. Jong Bong-gu, the DPRK chargé d'affaires, gives a film reception for the 12th anniversary of the Chinese volunteers' entry into the Korean war. Luo Ruiqing 罗瑞卿, Chief of the General Staff, and Burhan 包尔汉 attend. The films are a newsreel of the visit to Korea of the NPC delegation under Peng Zhen 彭真, and the feature *New Spring*.
+    n: '[[w.renmin-ribao]], [Oct. 25, 1962, 2](https://cn.govopendata.com/renminribao/1962/10/25/2/). The words: 今晚 (Oct. 25, 1962, 2). Names: Luo Ruiqing, Peng Zhen.'
+    tags: [polity:prc, name:luo-ruiqing, name:peng-zhen]
+    time_range:
+      - 1962-10-24T11:00Z
+      - 1962-10-24T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1962-10-25.missile-crisis
     when: Oct. 25
     date: '1962-10-25'
@@ -8186,15 +8242,16 @@ entries:
     also: [korea, china-foreign]
     follows:
       - cal.1962-10-25.china-leadership-5
-    c: 'Peking Hotel. Zhou Enlai attends the banquet given by the DPRK Embassy''s chargé d''affaires, Jong Bong-gu, for the 12th anniversary of the Chinese People''s Volunteers'' entry into the Korean War.{1} He Long 贺龙 and Luo Ruiqing 罗瑞卿 are among those present. Jong and Luo speak. Jong backs China''s stand for a peaceful settlement of the border with India and its struggle to liberate Taiwan. Luo: the victory in Korea showed the U.S. a paper tiger; China firmly supports the Korean people''s fight for peaceful reunification.{2}'
-    n: '[[w.zhou-enlai-waijiao-huodong]], 338 (Oct. 25, 1962; 晚上); [[w.chen-yi-nianpu]], 939 (Oct. 25, 1962, evening; Chen Yi at the banquet of 郑凤珪, the DPRK chargé, at the Peking Hotel for the twelfth anniversary of the Volunteers'' going to Korea); [[w.peng-zhen-nianpu-1902]], IV, 222 (Oct. 25, 1962, evening; Peng Zhen at the banquet given at the Peking Hotel by the Korean Embassy''s chargé d''affaires, Jong Bong-gu, for the twelfth anniversary of the Volunteers'' entry into the war); [[w.renmin-ribao]], [Oct. 26, 1962, 1](https://cn.govopendata.com/renminribao/1962/10/26/1/). The order: after [[cal.1962-10-25.china-leadership-5]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 221–222, its order on the page). Names: Zhou Enlai, He Long, Luo Ruiqing.'
+    c: 'Peking Hotel. Zhou Enlai attends the banquet given by the DPRK Embassy''s chargé d''affaires, Jong Bong-gu, for the 12th anniversary of the Chinese People''s Volunteers'' entry into the Korean War.{1} He Long 贺龙 and Luo Ruiqing 罗瑞卿 are among those present. Jong and Luo speak. Jong backs China''s stand for a peaceful settlement of the border with India and its struggle to liberate Taiwan. Luo: the victory in Korea showed the U.S. a paper tiger; China firmly supports the Korean people''s fight for peaceful reunification.{2} Luo also says: the U.S. backs Chiang''s preparations to attack the mainland, sends U-2 planes, and works for a Japan–Korea pact and a "Northeast Asia military alliance"; its blockade of Cuba, ordered Oct. 22, shows what it is; China will support Cuba to the end. India refused China''s proposals and attacked on Oct. 20; China''s three proposals of Oct. 24 leave India no ground to refuse. Jong also says the Chinese volunteers turned the war and the U.S. is a paper tiger, and congratulates China on its recovery.{3}'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 338 (Oct. 25, 1962; 晚上); [[w.chen-yi-nianpu]], 939 (Oct. 25, 1962, evening; Chen Yi at the banquet of 郑凤珪, the DPRK chargé, at the Peking Hotel for the twelfth anniversary of the Volunteers'' going to Korea); [[w.peng-zhen-nianpu-1902]], IV, 222 (Oct. 25, 1962, evening; Peng Zhen at the banquet given at the Peking Hotel by the Korean Embassy''s chargé d''affaires, Jong Bong-gu, for the twelfth anniversary of the Volunteers'' entry into the war); [[w.renmin-ribao]], [Oct. 26, 1962, 1](https://cn.govopendata.com/renminribao/1962/10/26/1/). [[w.renmin-ribao]], [Oct. 26, 1962, 2](https://cn.govopendata.com/renminribao/1962/10/26/2/). The order: after [[cal.1962-10-25.china-leadership-5]], the printed order alone ([[w.peng-zhen-nianpu-1902]], IV, 221–222, its order on the page). Names: Zhou Enlai, He Long, Luo Ruiqing.'
     src:
-      c: 6896217e
+      c: 30fa13b4
       rows:
         - 'w.zhou-enlai-waijiao-huodong 338: 1'
         - 'w.chen-yi-nianpu 939: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 222: ?'
         - 'w.renmin-ribao [Oct. 26, 1962, 1]: 2'
+        - 'w.renmin-ribao [Oct. 26, 1962, 2]: 3'
     tags: [polity:prc, polity:dprk, name:zhou-enlai, name:he-long, name:luo-ruiqing]
     time_range:
       - 1962-10-25T11:00Z
@@ -9762,10 +9819,10 @@ entries:
     place: peking
     thread: china
     also: [cuba, missile-crisis-settlement]
-    c: 'Peking.{1} The Great Hall of the People.{6} Zhou Enlai chairs a rally of more than ten thousand in support of "the heroic Cuban comrades";{2} a telegram of solidarity to Fidel Castro.{3} Deng Xiaoping and Peng Zhen attend, Peng Zhen speaking: the Kennedy government blockades Cuba and masses sea, land and air forces to invade it; the Chinese people will support Cuba''s struggle in every way.{4} Chen Yi attends.{5}'
-    n: '[[w.jian-zhou-enlai]], 486; [[w.zhou-enlai-waijiao-huodong]], 339 (Oct. 28, 1962; 下午, 人民大会堂); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 250 (Oct. 28, 1962; a mass rally in the capital firmly supports the Cuban people against the U.S. war provocation; the book has Zhou and Deng Xiaoping among the leaders attending and Peng Zhen, Vice-Chairman of the Standing Committee, giving the speech); [[w.deng-xiaoping-nianpu-1904]], III, 1730 (Oct. 28, 1962; afternoon; Deng there with Zhou and Peng Zhen); [[w.chen-yi-nianpu]], 939 (Oct. 28, 1962, afternoon; Chen Yi at the rally); [[w.peng-zhen-nianpu-1902]], IV, 223 (Oct. 28, 1962, afternoon; the Great Hall of the People; Peng Zhen, with Zhou Enlai, Deng Xiaoping and others, at the capital''s meeting of more than 10,000 supporting the Cuban people against U.S. imperialism''s war provocation, and speaks: the Kennedy government blockades Cuba and gathers forces to invade it; the Chinese people share Cuba''s lot and will support its struggle in every way); [[w.peng-zhen-nianpu-1902]], IV, 223; [[w.chen-yi-nianpu]], 939; [[w.qian-xiangli-lishi-de-bianju]], 338 (the rally of over ten thousand; Zhou and Deng; the telegram to Castro). To check: *Renmin ribao*, Oct. 29, 1962 (cited by [[w.jian-zhou-enlai]], 486 n.99). Names: Zhou Enlai, Castro, Deng Xiaoping, Peng Zhen, Chen Yi, Kennedy.'
+    c: 'Peking.{1} The Great Hall of the People.{6} Zhou Enlai chairs a rally of more than ten thousand in support of "the heroic Cuban comrades";{2} a telegram of solidarity to Fidel Castro.{3} Deng Xiaoping and Peng Zhen attend, Peng Zhen speaking: the Kennedy government blockades Cuba and masses sea, land and air forces to invade it; the Chinese people will support Cuba''s struggle in every way.{4} Chen Yi attends.{5} He Long 贺龙 and Luo Ruiqing 罗瑞卿 attend. After Peng Zhen, Liu Ningyi 刘宁一, Yang Mingxuan 杨明轩 and the Cuban chargé d''affaires, "Peideluosu" 佩德罗苏, speak.{7}'
+    n: '[[w.jian-zhou-enlai]], 486; [[w.zhou-enlai-waijiao-huodong]], 339 (Oct. 28, 1962; 下午, 人民大会堂); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 250 (Oct. 28, 1962; a mass rally in the capital firmly supports the Cuban people against the U.S. war provocation; the book has Zhou and Deng Xiaoping among the leaders attending and Peng Zhen, Vice-Chairman of the Standing Committee, giving the speech); [[w.deng-xiaoping-nianpu-1904]], III, 1730 (Oct. 28, 1962; afternoon; Deng there with Zhou and Peng Zhen); [[w.chen-yi-nianpu]], 939 (Oct. 28, 1962, afternoon; Chen Yi at the rally); [[w.peng-zhen-nianpu-1902]], IV, 223 (Oct. 28, 1962, afternoon; the Great Hall of the People; Peng Zhen, with Zhou Enlai, Deng Xiaoping and others, at the capital''s meeting of more than 10,000 supporting the Cuban people against U.S. imperialism''s war provocation, and speaks: the Kennedy government blockades Cuba and gathers forces to invade it; the Chinese people share Cuba''s lot and will support its struggle in every way); [[w.peng-zhen-nianpu-1902]], IV, 223; [[w.chen-yi-nianpu]], 939; [[w.qian-xiangli-lishi-de-bianju]], 338 (the rally of over ten thousand; Zhou and Deng; the telegram to Castro); [[w.renmin-ribao]], [Oct. 29, 1962, 1](https://cn.govopendata.com/renminribao/1962/10/29/1/). Check: the Cuban chargé''s name in Latin letters; the paper gives 佩德罗苏 only. The tree''s entry of Oct. 26, 1962 has the fuller form 雷希诺·佩德罗苏·阿尔达玛. To check: *Renmin ribao*, Oct. 29, 1962 (cited by [[w.jian-zhou-enlai]], 486 n.99). The words: 今天下午 (Oct. 29, 1962, 1). Names: Zhou Enlai, Castro, Deng Xiaoping, Peng Zhen, Chen Yi, Kennedy, He Long, Luo Ruiqing, Liu Ningyi.'
     src:
-      c: 9f4ae45d
+      c: 830c6467
       rows:
         - 'w.jian-zhou-enlai 486: 1, 2, 3'
         - 'w.zhou-enlai-waijiao-huodong 339: 1'
@@ -9774,7 +9831,8 @@ entries:
         - 'w.chen-yi-nianpu 939: 5'
         - 'w.peng-zhen-nianpu-1902 IV, 223: 6, 4'
         - 'w.qian-xiangli-lishi-de-bianju 338: ?'
-    tags: [name:zhou-enlai, name:castro-fidel, polity:prc, polity:cu, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:kennedy-john-f]
+        - 'w.renmin-ribao [Oct. 29, 1962, 1]: 7'
+    tags: [name:zhou-enlai, name:castro-fidel, polity:prc, polity:cu, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:kennedy-john-f, name:he-long, name:luo-ruiqing, name:liu-ningyi]
     time_range:
       - 1962-10-28T04:00Z
       - 1962-10-28T10:00Z

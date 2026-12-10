@@ -190,6 +190,15 @@ entries:
     c: 'The People''s Literature Press and the Cultural Relics Press publish *Mao zhuxi shici*, Mao Zedong''s 毛泽东 poems: 27 already published and 10 not before.'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 521 (大事记: Jan. 1). To check: the ten poems first printed. Names: Mao Zedong.'
     tags: [polity:prc, name:mao-zedong]
+  - id: cal.1964-01-01.china-army
+    when: Jan. 1
+    date: '1964-01-01'
+    place: peking
+    thread: china-army
+    also: [china-leadership]
+    c: Peking 北京. Lt. Gen. Zhu Ming 朱明, former political commissar of the PLA's Signal Corps, dies, aged 62. A funeral committee of thirty-three is named, He Long 贺龙 and Luo Ruiqing 罗瑞卿 first on its list. The public memorial is set for Jan. 5.
+    n: '[[w.renmin-ribao]], [Jan. 3, 1964, 2](https://cn.govopendata.com/renminribao/1964/01/03/2/). The words: 一日 (Jan. 3, 1964, 2). Names: He Long, Luo Ruiqing, Zhu Ming.'
+    tags: [polity:prc, name:he-long, name:luo-ruiqing, name:zhu-ming]
   - id: cal.1964-01-02.press-and-broadcasting
     when: Jan. 2
     date: '1964-01-02'
@@ -964,6 +973,20 @@ entries:
     c: Zhu De 朱德 leaves Peking 北京 to inspect Shandong 山东, Jiangsu 江苏, Shanghai 上海, Zhejiang 浙江, Fujian 福建, Jiangxi 江西, Guangdong 广东, Guangxi 广西, Guizhou 贵州, Hunan 湖南, Hubei 湖北, Henan 河南, Hebei 河北 and other provinces, cities and regions.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1895. Names: Zhu De.'
     tags: [polity:prc, name:zhu-de]
+  - id: cal.1964-01-04.china-foreign
+    when: Jan. 4
+    date: '1964-01-04'
+    place: peking
+    thread: china-foreign
+    also: [china-army]
+    c: Peking 北京, the Peking Hotel 北京饭店. Kyaw Win 觉温, the Burmese ambassador, gives a reception for the anniversary of Burma's independence. Deng Xiaoping 邓小平, acting Premier, He Long 贺龙 and Luo Ruiqing 罗瑞卿 attend. Kyaw Win and He Long speak; He Long praises Ne Win's 奈温 government and its policy of peace and neutrality, and the friendship of the two countries.
+    n: '[[w.renmin-ribao]], [Jan. 5, 1964, 1](https://cn.govopendata.com/renminribao/1964/01/05/1/). The words: 今晚 (Jan. 5, 1964, 1). Names: Deng Xiaoping, He Long, Luo Ruiqing, Kyaw Win, Ne Win.'
+    tags: [polity:prc, polity:bu, name:deng-xiaoping, name:he-long, name:luo-ruiqing, name:kyaw-win, name:ne-win]
+    time_range:
+      - 1964-01-04T11:00Z
+      - 1964-01-04T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1964-01-05.opinion-5
     when: Jan. 5
     date: '1964-01-05'
@@ -1145,13 +1168,14 @@ entries:
     place: peking
     thread: china-organization
     also: [china-army]
-    c: Peking 北京, the Signal Corps auditorium 通信兵礼堂. Public memorial 公祭 for Zhu Ming 朱明, late political commissar of the PLA's Signal Corps (the editors' note); Yang Shangkun 杨尚昆 attends.
-    n: '[[w.yang-shangkun-riji]], II, 340 (Jan. 5, 1964). The words: 上午去通信兵礼堂公祭朱明同志 (II, 340). Names: Yang Shangkun, Zhu Ming.'
+    c: Peking 北京, the Signal Corps auditorium 通信兵礼堂. Public memorial 公祭 for Zhu Ming 朱明, late political commissar of the PLA's Signal Corps (the editors' note); Yang Shangkun 杨尚昆 attends.{1} Luo Ruiqing 罗瑞卿 presides. He Long 贺龙, Luo and Li Weihan 李维汉 first take leave of the body at the hospital.{2}
+    n: '[[w.yang-shangkun-riji]], II, 340 (Jan. 5, 1964); [[w.renmin-ribao]], [Jan. 6, 1964, 2](https://cn.govopendata.com/renminribao/1964/01/06/2/). The words: 上午去通信兵礼堂公祭朱明同志 (II, 340); 今天上午 (Jan. 6, 1964, 2). Names: Yang Shangkun, Zhu Ming, Luo Ruiqing, He Long, Li Weihan.'
     src:
-      c: 47300ef1
+      c: 6998f891
       rows:
-        - 'w.yang-shangkun-riji II, 340: all'
-    tags: [polity:prc, name:yang-shangkun, name:zhu-ming]
+        - 'w.yang-shangkun-riji II, 340: 1'
+        - 'w.renmin-ribao [Jan. 6, 1964, 2]: 2'
+    tags: [polity:prc, name:yang-shangkun, name:zhu-ming, name:luo-ruiqing, name:he-long, name:li-weihan]
     time_range:
       - 1964-01-04T22:00Z
       - 1964-01-05T04:00Z

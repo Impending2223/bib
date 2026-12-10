@@ -461,13 +461,19 @@ entries:
     thread: china-zhou
     follows:
       - cal.1963-09-03.china-leadership-2
-    c: Peking. Zhou Enlai receives the team leaders of the national teams at the 1963 championships of socialist countries' armies.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Sept. 3, 1963). The order: after [[cal.1963-09-03.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 370, its order on the page). Names: Zhou Enlai.'
+    c: Peking. Zhou Enlai receives the team leaders of the national teams at the 1963 championships of socialist countries' armies.{1} He Long 贺龙, Luo Ruiqing 罗瑞卿, Wang Shusheng 王树声, Xiao Hua 萧华, Li Tianyou 李天佑, Peng Shaohui 彭绍辉, Li Da 李达, Liu Zhijian 刘志坚, Xiao Xiangrong 萧向荣 and Vice Foreign Minister Ji Pengfei 姬鹏飞 are there.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 370 (Sept. 3, 1963); [[w.renmin-ribao]], [Sept. 4, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/04/1/). The order: after [[cal.1963-09-03.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 370, its order on the page). The words: 今晚 (Sept. 4, 1963, 1). Names: Zhou Enlai, He Long, Luo Ruiqing, Wang Shusheng, Xiao Hua, Li Tianyou, Peng Shaohui, Liu Zhijian, Xiao Xiangrong, Ji Pengfei.'
     src:
-      c: a40c363f
+      c: 6611dd2f
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 370: all'
-    tags: [polity:prc, name:zhou-enlai]
+        - 'w.zhou-enlai-waijiao-huodong 370: 1'
+        - 'w.renmin-ribao [Sept. 4, 1963, 1]: 2'
+    tags: [polity:prc, name:zhou-enlai, name:he-long, name:luo-ruiqing, name:wang-shusheng, name:xiao-hua, name:li-tianyou, name:peng-shaohui, name:liu-zhijian, name:xiao-xiangrong, name:ji-pengfei]
+    time_range:
+      - 1963-09-03T11:00Z
+      - 1963-09-03T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1963-09-03.china-leadership-4
     when: Sept. 3
     date: '1963-09-03'
@@ -532,6 +538,33 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 311: all'
     tags: [polity:prc, vis:only:prc, name:huang-youfeng, name:xiao-guang, name:yang-shangkun, name:zeng-san]
+    time_range:
+      - 1963-09-03T11:00Z
+      - 1963-09-03T14:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-03.china-army
+    when: Sept. 3
+    date: '1963-09-03'
+    time: 1963-09-03T13:00Z
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    c: Peking 北京. The 1963 basketball championship of the socialist countries' armies closes at the Workers' Gymnasium 工人体育馆, at 9 p.m. Zhou Enlai 周恩来, He Long 贺龙, Director of the State Physical Culture and Sports Commission, and Luo Ruiqing 罗瑞卿, Chief of the General Staff, attend. Li Tianyou 李天佑 gives the cups; Liu Zhijian 刘志坚 gives the closing speech.
+    n: '[[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/). The words: 今晚; 二十一时 (Sept. 4, 1963, 3). Names: Zhou Enlai, He Long, Luo Ruiqing, Li Tianyou, Liu Zhijian.'
+    tags: [polity:prc, name:zhou-enlai, name:he-long, name:luo-ruiqing, name:li-tianyou, name:liu-zhijian]
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-03.china-army-2
+    when: Sept. 3
+    date: '1963-09-03'
+    place: peking
+    thread: china-army
+    also: [china-foreign]
+    follows:
+      - cal.1963-09-03.china-army
+    c: 'Peking 北京, the Great Hall of the People 人民大会堂. The Defense Ministry gives a banquet to send off the teams of the championship of the socialist countries'' armies. Luo Ruiqing 罗瑞卿 attends and speaks: he thanks the teams and congratulates the winners; the PLA under the Party and Mao has always worked for unity between the peoples and armies of the socialist states on the base of Marxism–Leninism; the friendship will withstand any storm.'
+    n: '[[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/). The words: 今晚 (Sept. 4, 1963, 3). Names: Luo Ruiqing.'
+    tags: [polity:prc, name:luo-ruiqing]
     time_range:
       - 1963-09-03T11:00Z
       - 1963-09-03T14:00Z
@@ -1810,15 +1843,16 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [korea, china-foreign]
-    c: Peking. Zhou Enlai attends the national day reception given by the DPRK Embassy's chargé d'affaires.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 9, 1963); [[w.chen-yi-nianpu]], 984 (Sept. 9, 1963, evening, the Peking Hotel; Chen Yi present); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 9, 1963; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the reception of 郑风珪, the DPRK Embassy''s chargé d''affaires, for the fifteenth anniversary). Names: Zhou Enlai.'
+    c: Peking. Zhou Enlai attends the national day reception given by the DPRK Embassy's chargé d'affaires.{1} Liu Shaoqi 刘少奇, Zhu De 朱德, Deng Xiaoping 邓小平, Peng Zhen 彭真, Chen Yi 陈毅, He Long 贺龙, Kang Sheng 康生 and Luo Ruiqing 罗瑞卿 attend, with a delegation of the Korea–China Friendship Association.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 9, 1963); [[w.chen-yi-nianpu]], 984 (Sept. 9, 1963, evening, the Peking Hotel; Chen Yi present); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 9, 1963; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the reception of 郑风珪, the DPRK Embassy''s chargé d''affaires, for the fifteenth anniversary); [[w.renmin-ribao]], [Sept. 10, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/10/1/). The words: 今晚 (Sept. 10, 1963, 1). Names: Zhou Enlai, Liu Shaoqi, Zhu De, Deng Xiaoping, Peng Zhen, Chen Yi, He Long, Kang Sheng, Luo Ruiqing.'
     src:
-      c: 45dd4641
+      c: 99911cb6
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 371: all'
+        - 'w.zhou-enlai-waijiao-huodong 371: 1'
         - 'w.chen-yi-nianpu 984: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1883: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai]
+        - 'w.renmin-ribao [Sept. 10, 1963, 1]: 2'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:peng-zhen, name:chen-yi, name:he-long, name:kang-sheng, name:luo-ruiqing]
     time_range:
       - 1963-09-09T11:00Z
       - 1963-09-09T14:00Z
@@ -3128,10 +3162,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [korea, china-foreign]
-    c: Peking.{1} Zhou Enlai, with Soong Ching Ling, Dong Biwu, Zhu De and Deng Xiaoping, goes to the railway station to see off Liu Shaoqi, leaving for a visit to Korea.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 14, 1963); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 580 (Sept. 14, 1963; Liu leaves Peking by train for Korea with Lin Feng, then vice-chairman of the NPC Standing Committee, and Ye Jianying, then vice-chairman of the National Defense Council, and others); [[w.yang-shangkun-riji]], II, 314 (Sept. 14, 1963; Yang at the railway station at 10 a.m. to see Liu''s party off to Korea); [[w.chen-yi-nianpu]], 985 (Sept. 14, 1963, morning; Chen Yi at the Peking station); [[w.peng-zhen-nianpu-1902]], IV, 290 (Sept. 14, 1963; Peng Zhen, with Soong Ching-ling, Dong Biwu, Zhou Enlai, Zhu De, Deng Xiaoping and others, at the station seeing off Liu Shaoqi and his party to Korea); [[w.liu-jixian-ye-jianying-nianpu]], II, 902 (Sept. 14, 1963; Ye Jianying 叶剑英 and Lin Feng 林枫 go with Liu Shaoqi 刘少奇 by train from Peking 北京 for Korea); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 14, 1963; Zhu De 朱德, with Soong Ching Ling 宋庆龄, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the Peking station 北京站 to see off Liu Shaoqi 刘少奇 for his visit to Korea). Names: Zhou Enlai, Dong Biwu, Zhu De, Deng Xiaoping, Liu Shaoqi, Song Qingling.'
+    c: Peking.{1} Zhou Enlai, with Soong Ching Ling, Dong Biwu, Zhu De and Deng Xiaoping, goes to the railway station to see off Liu Shaoqi, leaving for a visit to Korea.{2} He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Tan Zhenlin 谭震林, Luo Ruiqing 罗瑞卿 and others see him off too; he leaves by special train in the morning.{3}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 371 (Sept. 14, 1963); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 580 (Sept. 14, 1963; Liu leaves Peking by train for Korea with Lin Feng, then vice-chairman of the NPC Standing Committee, and Ye Jianying, then vice-chairman of the National Defense Council, and others); [[w.yang-shangkun-riji]], II, 314 (Sept. 14, 1963; Yang at the railway station at 10 a.m. to see Liu''s party off to Korea); [[w.chen-yi-nianpu]], 985 (Sept. 14, 1963, morning; Chen Yi at the Peking station); [[w.peng-zhen-nianpu-1902]], IV, 290 (Sept. 14, 1963; Peng Zhen, with Soong Ching-ling, Dong Biwu, Zhou Enlai, Zhu De, Deng Xiaoping and others, at the station seeing off Liu Shaoqi and his party to Korea); [[w.liu-jixian-ye-jianying-nianpu]], II, 902 (Sept. 14, 1963; Ye Jianying 叶剑英 and Lin Feng 林枫 go with Liu Shaoqi 刘少奇 by train from Peking 北京 for Korea); [[w.zhu-de-nianpu-xinbian]], III, 1883 (Sept. 14, 1963; Zhu De 朱德, with Soong Ching Ling 宋庆龄, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the Peking station 北京站 to see off Liu Shaoqi 刘少奇 for his visit to Korea); [[w.renmin-ribao]], [Sept. 15, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/15/1/). The words: 今天上午 (Sept. 15, 1963, 1). Names: Zhou Enlai, Dong Biwu, Zhu De, Deng Xiaoping, Liu Shaoqi, Song Qingling, He Long, Chen Yi, Li Xiannian, Tan Zhenlin, Luo Ruiqing.'
     src:
-      c: ae5cce3e
+      c: 01d5678c
       rows:
         - 'w.zhou-enlai-waijiao-huodong 371: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 580: 2'
@@ -3140,7 +3174,8 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 290: ?'
         - 'w.liu-jixian-ye-jianying-nianpu II, 902: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1883: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:dong-biwu, name:zhu-de, name:deng-xiaoping, name:liu-shaoqi, name:song-qingling]
+        - 'w.renmin-ribao [Sept. 15, 1963, 1]: 3'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:dong-biwu, name:zhu-de, name:deng-xiaoping, name:liu-shaoqi, name:song-qingling, name:he-long, name:chen-yi, name:li-xiannian, name:tan-zhenlin, name:luo-ruiqing]
     time_range:
       - 1963-09-13T22:00Z
       - 1963-09-14T04:00Z
@@ -3169,6 +3204,15 @@ entries:
     c: Chen Yun 陈云 goes from Jinan 济南 to Suzhou 苏州.
     n: '[[w.chen-yun-nianpu-xiuding]], III, 142. Names: Chen Yun.'
     tags: [polity:prc, name:chen-yun]
+  - id: cal.1963-09-14.china-army
+    when: Sept. 14
+    date: '1963-09-14'
+    place: peking
+    thread: china-army
+    also: [china-polemic, soviet-union]
+    c: Peking 北京. Luo Ruiqing 罗瑞卿, Vice-Premier and Chief of the General Staff, receives seven Chinese military students in the Soviet Union whom the Soviet frontier authorities held under arms and sent out of the country, five in Trans-Baikal on Sept. 9 and two at Naushki on Sept. 10. He talks with them, praises their firm stand and consoles them. Xiao Hua 萧华 and Zhang Zongxun 张宗逊 sit in.
+    n: '[[w.renmin-ribao]], [Sept. 15, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/15/1/). The words: 今天 (Sept. 15, 1963, 1). Names: Luo Ruiqing, Xiao Hua, Zhang Zongxun. Check: the hour; the paper gives only the day.'
+    tags: [polity:prc, name:luo-ruiqing, name:xiao-hua, name:zhang-zongxun]
   - id: cal.1963-09-15.alabama
     when: Sept. 15
     date: '1963-09-15'
@@ -5834,10 +5878,10 @@ entries:
     also: [korea, china-foreign]
     follows:
       - cal.1963-09-28.china-leadership-8
-    c: Peking.{1} Zhou Enlai goes to the railway station to meet Liu Shaoqi, back from his visit to Korea.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 28, 1963); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 581 (Sept. 28, 1963; Liu returns to Peking from Korea); [[w.yang-shangkun-riji]], II, 316 (Sept. 28, 1963; Yang at the railway station at 1:20 p.m. to meet Liu back from Korea); [[w.chen-yi-nianpu]], 986 (Sept. 28, 1963, 1:20 p.m.; Chen Yi at the station); [[w.liu-jixian-ye-jianying-nianpu]], II, 904 (Sept. 28, 1963; Ye Jianying 叶剑英 back in Peking 北京); [[w.zhu-de-nianpu-xinbian]], III, 1884 (Sept. 28, 1963; Zhu De 朱德, with Soong Ching Ling 宋庆龄, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the Peking railway station 北京火车站 to meet Liu Shaoqi 刘少奇, back from Korea). The order: after [[cal.1963-09-28.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1884, its order on the page). Names: Zhou Enlai, Liu Shaoqi.'
+    c: Peking.{1} Zhou Enlai goes to the railway station to meet Liu Shaoqi, back from his visit to Korea.{2} He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Tan Zhenlin 谭震林, Kang Sheng 康生, Luo Ruiqing 罗瑞卿 and Peng Zhen 彭真 are among those who meet him. The train reaches Peking in the afternoon, after passing Tianjin in the morning.{3}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 28, 1963); [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 581 (Sept. 28, 1963; Liu returns to Peking from Korea); [[w.yang-shangkun-riji]], II, 316 (Sept. 28, 1963; Yang at the railway station at 1:20 p.m. to meet Liu back from Korea); [[w.chen-yi-nianpu]], 986 (Sept. 28, 1963, 1:20 p.m.; Chen Yi at the station); [[w.liu-jixian-ye-jianying-nianpu]], II, 904 (Sept. 28, 1963; Ye Jianying 叶剑英 back in Peking 北京); [[w.zhu-de-nianpu-xinbian]], III, 1884 (Sept. 28, 1963; Zhu De 朱德, with Soong Ching Ling 宋庆龄, Dong Biwu 董必武, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, at the Peking railway station 北京火车站 to meet Liu Shaoqi 刘少奇, back from Korea); [[w.renmin-ribao]], [Sept. 29, 1963, 1](https://cn.govopendata.com/renminribao/1963/09/29/1/). The order: after [[cal.1963-09-28.china-leadership-8]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1884, its order on the page). The words: 今天下午 (Sept. 29, 1963, 1). Names: Zhou Enlai, Liu Shaoqi, He Long, Chen Yi, Li Xiannian, Tan Zhenlin, Kang Sheng, Luo Ruiqing, Peng Zhen.'
     src:
-      c: 309f4ebf
+      c: 10f9b751
       rows:
         - 'w.zhou-enlai-waijiao-huodong 372: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 581: 2'
@@ -5845,7 +5889,8 @@ entries:
         - 'w.chen-yi-nianpu 986: ?'
         - 'w.liu-jixian-ye-jianying-nianpu II, 904: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1884: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:liu-shaoqi]
+        - 'w.renmin-ribao [Sept. 29, 1963, 1]: 3'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:liu-shaoqi, name:he-long, name:chen-yi, name:li-xiannian, name:tan-zhenlin, name:kang-sheng, name:luo-ruiqing, name:peng-zhen]
     time_zone: Asia/Shanghai
   - id: cal.1963-09-28.china
     when: Sept. 28
@@ -6782,16 +6827,17 @@ entries:
   - id: cal.1963-09-30.china-leadership-7
     when: Sept. 30
     date: '1963-09-30'
+    time: 1963-09-30T11:00Z
     place: peking
     thread: china-zhou-foreign
     follows:
       - cal.1963-09-30.china-leadership
       - cal.1963-09-30.china-leadership-8
       - cal.1963-09-30.china-leadership-6
-    c: 'Peking, the Great Hall of the People.{1} Zhou Enlai speaks at the National Day reception: China firmly holds that all states, large or small, are equal, each country''s affairs are for its own people to decide, and it opposes the oppression of small countries by large, the manipulation of international affairs by a few great powers, and great-power chauvinism in every form.{2}'
-    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 301 (Sept. 30, 1963; Zhou at the National Day reception: in international affairs China firmly holds that all countries, large or small, should be equal and each country''s affairs decided by its own people; it opposes big-power oppression of small countries, the manipulation of international affairs by a few big powers and big-power chauvinism of every kind; it gives its utmost support to the national and democratic movements of Asia, Africa and Latin America and actively develops friendly relations with those countries on the five principles of peaceful coexistence); [[w.yang-shangkun-riji]], II, 317 (Sept. 30, 1963; the National Day reception at the Great Hall from 7 p.m., more than 1,800 foreign guests; Mao comes after the banquet to the hall''s cheers; over at 8:45; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1775 (Sept. 30, 1963; Deng at the reception celebrating the fourteenth anniversary of the People''s Republic, at which Zhou Enlai speaks); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, evening, the banquet hall of the Great Hall of the People; Chen Yi at the reception); [[w.liu-jixian-ye-jianying-nianpu]], II, 904 (Sept. 30, 1963; Ye Jianying 叶剑英 at Zhou Enlai''s 周恩来 National Day reception). The order: after [[cal.1963-09-30.china-leadership-8]], [[w.peng-zhen-nianpu-1902]], IV, 293 (晚, the meetings with Mao, Liu, Zhou and others; 随后, "then," Zhou''s National Day banquet); [[w.yang-shangkun-riji]], II, 317, has Mao come to the hall after the banquet had begun (主席宴会后到了场); the dashiji prints the reception before the meetings (372), the printed order alone, which the Peng Zhen nianpu''s word defeats. The order: after [[cal.1963-09-30.china-leadership-6]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). Names: Zhou Enlai.'
+    c: 'Peking, the Great Hall of the People.{1} Zhou Enlai speaks at the National Day reception: China firmly holds that all states, large or small, are equal, each country''s affairs are for its own people to decide, and it opposes the oppression of small countries by large, the manipulation of international affairs by a few great powers, and great-power chauvinism in every form.{2} Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Song Qingling 宋庆龄, Dong Biwu 董必武 and Zhu De 朱德 come before it ends. More than 1,800 foreign guests, from more than eighty countries, attend; He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Nie Rongzhen 聂荣臻 and Luo Ruiqing 罗瑞卿 are among the leaders there. The leaders and the guests enter the hall at 7 p.m.{3}'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 301 (Sept. 30, 1963; Zhou at the National Day reception: in international affairs China firmly holds that all countries, large or small, should be equal and each country''s affairs decided by its own people; it opposes big-power oppression of small countries, the manipulation of international affairs by a few big powers and big-power chauvinism of every kind; it gives its utmost support to the national and democratic movements of Asia, Africa and Latin America and actively develops friendly relations with those countries on the five principles of peaceful coexistence); [[w.yang-shangkun-riji]], II, 317 (Sept. 30, 1963; the National Day reception at the Great Hall from 7 p.m., more than 1,800 foreign guests; Mao comes after the banquet to the hall''s cheers; over at 8:45; Yang there); [[w.deng-xiaoping-nianpu-1904]], III, 1775 (Sept. 30, 1963; Deng at the reception celebrating the fourteenth anniversary of the People''s Republic, at which Zhou Enlai speaks); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, evening, the banquet hall of the Great Hall of the People; Chen Yi at the reception); [[w.liu-jixian-ye-jianying-nianpu]], II, 904 (Sept. 30, 1963; Ye Jianying 叶剑英 at Zhou Enlai''s 周恩来 National Day reception); [[w.renmin-ribao]], [Oct. 1, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/01/1/). The order: after [[cal.1963-09-30.china-leadership-8]], [[w.peng-zhen-nianpu-1902]], IV, 293 (晚, the meetings with Mao, Liu, Zhou and others; 随后, "then," Zhou''s National Day banquet); [[w.yang-shangkun-riji]], II, 317, has Mao come to the hall after the banquet had begun (主席宴会后到了场); the dashiji prints the reception before the meetings (372), the printed order alone, which the Peng Zhen nianpu''s word defeats. The order: after [[cal.1963-09-30.china-leadership-6]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 372, its order on the page). The words: 今晚; 晚上七时 (Oct. 1, 1963, 1). Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Song Qingling, Dong Biwu, Zhu De, He Long, Chen Yi, Li Xiannian, Nie Rongzhen, Luo Ruiqing.'
     src:
-      c: acb6d8c8
+      c: a1bb18e8
       rows:
         - 'w.zhou-enlai-waijiao-huodong 372: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 301: 2'
@@ -6799,11 +6845,8 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1775: ?'
         - 'w.chen-yi-nianpu 987: ?'
         - 'w.liu-jixian-ye-jianying-nianpu II, 904: ?'
-    tags: [polity:prc, name:zhou-enlai]
-    time_range:
-      - 1963-09-30T11:00Z
-      - 1963-09-30T14:00Z
-    time_band: evening
+        - 'w.renmin-ribao [Oct. 1, 1963, 1]: 3'
+    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, name:song-qingling, name:dong-biwu, name:zhu-de, name:he-long, name:chen-yi, name:li-xiannian, name:nie-rongzhen, name:luo-ruiqing]
     time_zone: Asia/Shanghai
   - id: cal.1963-09-30.china-leadership-8
     when: Sept. 30
@@ -6814,15 +6857,16 @@ entries:
     follows:
       - cal.1963-09-30.china-leadership-2
       - cal.1963-09-30.china-leadership-12
-    c: Peking. Zhou Enlai, with Mao Zedong, Liu Shaoqi and other Party and state leaders, separately receives the Deputy Speaker of the Indonesian Mutual Cooperation Parliament and first vice chairman of the Communist Party of Indonesia, Lukman, the Algerian Minister of State Ouzegane, and all the Cuban friends in Peking.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, evening; Chen Yi present when Mao, Liu Shaoqi, Soong Ching-ling, Dong Biwu, Zhou, Zhu De and Deng Xiaoping receive Ouzegane''s delegation); [[w.zhu-de-nianpu-xinbian]], III, 1884 (Sept. 30, 1963; Zhu De 朱德 with Mao Zedong 毛泽东 when he meets the delegation of the Indonesian Gotong Royong Parliament 印度尼西亚合作国会). The order: after [[cal.1963-09-30.china-leadership-2]], the parts of the day on the page, the afternoon and then the evening ([[w.chen-yi-nianpu]], 987). The order: after [[cal.1963-09-30.china-leadership-12]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1884, its order on the page). Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Lukman.'
+    c: Peking. Zhou Enlai, with Mao Zedong, Liu Shaoqi and other Party and state leaders, separately receives the Deputy Speaker of the Indonesian Mutual Cooperation Parliament and first vice chairman of the Communist Party of Indonesia, Lukman, the Algerian Minister of State Ouzegane, and all the Cuban friends in Peking.{1} Peng Zhen 彭真, He Long 贺龙, Chen Yi 陈毅 and Luo Ruiqing 罗瑞卿 are present at the meeting with the Algerian government delegation; the Algerian military delegation under Chadli Bendjedid comes too.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 372 (Sept. 30, 1963); [[w.chen-yi-nianpu]], 987 (Sept. 30, 1963, evening; Chen Yi present when Mao, Liu Shaoqi, Soong Ching-ling, Dong Biwu, Zhou, Zhu De and Deng Xiaoping receive Ouzegane''s delegation); [[w.zhu-de-nianpu-xinbian]], III, 1884 (Sept. 30, 1963; Zhu De 朱德 with Mao Zedong 毛泽东 when he meets the delegation of the Indonesian Gotong Royong Parliament 印度尼西亚合作国会); [[w.renmin-ribao]], [Oct. 1, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/01/2/). The order: after [[cal.1963-09-30.china-leadership-2]], the parts of the day on the page, the afternoon and then the evening ([[w.chen-yi-nianpu]], 987). The order: after [[cal.1963-09-30.china-leadership-12]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1884, its order on the page). The words: 今晚 (Oct. 1, 1963, 2). Names: Zhou Enlai, Mao Zedong, Liu Shaoqi, Lukman, Peng Zhen, He Long, Chen Yi, Luo Ruiqing.'
     src:
-      c: 1af5e55b
+      c: e2242781
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 372: all'
+        - 'w.zhou-enlai-waijiao-huodong 372: 1'
         - 'w.chen-yi-nianpu 987: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1884: ?'
-    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, name:lukman]
+        - 'w.renmin-ribao [Oct. 1, 1963, 2]: 2'
+    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, name:liu-shaoqi, name:lukman, name:peng-zhen, name:he-long, name:chen-yi, name:luo-ruiqing]
     time_range:
       - 1963-09-30T11:00Z
       - 1963-09-30T14:00Z
@@ -7158,3 +7202,46 @@ entries:
     c: The Soviets make it clear that they would not feel obliged to honor the alliance treaty with China in the event of Chinese aggression against India or in the Taiwan Straits, by the record of Rusk's Policy Planning meeting of Oct. 15.
     n: '[FRUS 1961–63, XXII: Northeast Asia, doc. 191](https://history.state.gov/historicaldocuments/frus1961-63v22/d191) (Highlights of the meeting of Oct. 15, 1963: "In September the Soviets made it clear"; the Soviet nuclear umbrella over the "Socialist camp" not unqualified support for Chinese aggression; the record gives no day, and does not say how or to whom the Soviets made it clear; Secret). Made public: FRUS 1961–63, XXII (1996). To check: the Soviet word itself (not named by the record). Check: the day; whether it is the Soviet government''s statement of September ([[cal.1963-09-01.soviet-union]]), which charges China with shelling the offshore islands without consulting the Soviet Union and with provoking the clash with India, or a communication to the United States.'
     tags: [polity:ussr, polity:prc, polity:us]
+  - id: cal.1963-09-30.china-army
+    when: Sept. 30
+    date: '1963-09-30'
+    time: 1963-09-30T02:50Z
+    place: peking
+    thread: china-army
+    also: [china-foreign, africa]
+    c: Peking 北京. The military delegation of the Algerian Democratic and People's Republic, under Maj. Chadli Bendjedid 本·杰迪德·沙德利, commander of the Sixth Military Region, arrives by special plane at 10:50 a.m., invited by the Defense Ministry for National Day. Gen. Xu Guangda 许光达, Vice Minister of Defense, and more than five hundred officers of the army, navy and air force meet them at the airport.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/01/4/). The words: 今天上午; 十时五十分 (Oct. 1, 1963, 4). Names: Xu Guangda.'
+    tags: [polity:prc, polity:dz, name:xu-guangda]
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-army-2
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-army
+    also: [china-foreign, africa]
+    follows:
+      - cal.1963-09-30.china-army
+    c: Peking 北京. Luo Ruiqing 罗瑞卿 receives all the members of the Algerian military delegation and talks with them, before the lunch he gives for them.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/01/4/). The words: 宴会前 (Oct. 1, 1963, 4). See [[cal.1963-09-30.china-army]]. Names: Luo Ruiqing.'
+    tags: [polity:prc, polity:dz, name:luo-ruiqing]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T06:00Z
+    time_band: workday midday
+    time_zone: Asia/Shanghai
+  - id: cal.1963-09-30.china-army-3
+    when: Sept. 30
+    date: '1963-09-30'
+    place: peking
+    thread: china-army
+    also: [china-foreign, africa]
+    follows:
+      - cal.1963-09-30.china-army-2
+    c: Peking 北京. Luo Ruiqing 罗瑞卿 gives a lunch for the Algerian military delegation. He and Chadli speak. Luo praises the Algerian people for finding in armed struggle the road to independence, calls their victory a model for colonial peoples, condemns U.S. neocolonialist designs on Algeria, and says the Chinese people and army will stand with the Algerian side. He says the friendship of the two peoples and armies grows by the day.
+    n: '[[w.renmin-ribao]], [Oct. 1, 1963, 4](https://cn.govopendata.com/renminribao/1963/10/01/4/). The words: 今天中午 (Oct. 1, 1963, 4). See [[cal.1963-09-30.china-army]]. Names: Luo Ruiqing.'
+    tags: [polity:prc, polity:dz, name:luo-ruiqing]
+    time_range:
+      - 1963-09-30T04:00Z
+      - 1963-09-30T06:00Z
+    time_band: workday midday
+    time_zone: Asia/Shanghai

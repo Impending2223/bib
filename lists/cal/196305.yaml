@@ -135,13 +135,14 @@ entries:
     also: [china-united-front]
     follows:
       - cal.1963-05-01.china-leadership-2
-    c: Peking. Zhou Enlai attends the May Day celebration of 3 million of the capital's people, and spends the holiday with international friends from the five continents, delegates of the brother nationalities and returned overseas Chinese.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 359 (May 1, 1963). The order: after [[cal.1963-05-01.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 358–59, 359). Names: Zhou Enlai.'
+    c: Peking. Zhou Enlai attends the May Day celebration of 3 million of the capital's people, and spends the holiday with international friends from the five continents, delegates of the brother nationalities and returned overseas Chinese.{1} Li Fuchun 李富春, He Long 贺龙, Li Xiannian 李先念, Tan Zhenlin 谭震林, Kang Sheng 康生, Bo Yibo 薄一波, Luo Ruiqing 罗瑞卿 and Yang Shangkun 杨尚昆 also spend the day with the capital's people.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 359 (May 1, 1963); [[w.renmin-ribao]], [May 2, 1963, 1](https://cn.govopendata.com/renminribao/1963/05/02/1/). The order: after [[cal.1963-05-01.china-leadership-2]], the printed order alone ([[w.zhou-enlai-waijiao-huodong]], 358–59, 359). Names: Zhou Enlai, Li Fuchun, He Long, Li Xiannian, Tan Zhenlin, Kang Sheng, Bo Yibo, Luo Ruiqing, Yang Shangkun.'
     src:
-      c: 4657117a
+      c: f7570a3b
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 359: all'
-    tags: [polity:prc, name:zhou-enlai]
+        - 'w.zhou-enlai-waijiao-huodong 359: 1'
+        - 'w.renmin-ribao [May 2, 1963, 1]: 2'
+    tags: [polity:prc, name:zhou-enlai, name:li-fuchun, name:he-long, name:li-xiannian, name:tan-zhenlin, name:kang-sheng, name:bo-yibo, name:luo-ruiqing, name:yang-shangkun]
   - id: cal.1963-05-01.china-leadership-4
     when: May 1
     date: '1963-05-01'
@@ -1729,9 +1730,19 @@ entries:
     when: May 6
     date: '1963-05-06'
     thread: china-zhou
-    c: Zhu De 朱德, with Zhou Enlai 周恩来, Dong Biwu 董必武 and Deng Xiaoping 邓小平, receives the minorities' visiting groups 少数民族参观团 of Guangxi 广西, Ningxia 宁夏, Gansu 甘肃, Hunan 湖南, Guangdong 广东, Jilin 吉林, Liaoning 辽宁, Heilongjiang 黑龙江, Qinghai 青海, Inner Mongolia 内蒙古, Xinjiang 新疆 and other places, come to Peking 北京 for May Day, the students' visiting groups, the year's graduates of the Central Nationalities Institute 中央民族学院 and the trainees of the national supply and marketing cooperatives course 全国供销合作社培训班.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1875. Names: Zhu De, Zhou Enlai, Dong Biwu, Deng Xiaoping.'
-    tags: [polity:prc, ok:fields-place, name:zhu-de, name:zhou-enlai, name:dong-biwu, name:deng-xiaoping]
+    c: Zhu De 朱德, with Zhou Enlai 周恩来, Dong Biwu 董必武 and Deng Xiaoping 邓小平, receives the minorities' visiting groups 少数民族参观团 of Guangxi 广西, Ningxia 宁夏, Gansu 甘肃, Hunan 湖南, Guangdong 广东, Jilin 吉林, Liaoning 辽宁, Heilongjiang 黑龙江, Qinghai 青海, Inner Mongolia 内蒙古, Xinjiang 新疆 and other places, come to Peking 北京 for May Day, the students' visiting groups, the year's graduates of the Central Nationalities Institute 中央民族学院 and the trainees of the national supply and marketing cooperatives course 全国供销合作社培训班.{1} He Long 贺龙, Li Xiannian 李先念, Tan Zhenlin 谭震林, Bo Yibo 薄一波, Luo Ruiqing 罗瑞卿 and Nie Rongzhen 聂荣臻 also receive them.{2}
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1875; [[w.renmin-ribao]], [May 7, 1963, 1](https://cn.govopendata.com/renminribao/1963/05/07/1/). The words: 今天下午 (May 7, 1963, 1). Names: Zhu De, Zhou Enlai, Dong Biwu, Deng Xiaoping, He Long, Li Xiannian, Tan Zhenlin, Bo Yibo, Luo Ruiqing, Nie Rongzhen.'
+    src:
+      c: 6ff430ae
+      rows:
+        - 'w.zhu-de-nianpu-xinbian III, 1875: 1'
+        - 'w.renmin-ribao [May 7, 1963, 1]: 2'
+    tags: [polity:prc, ok:fields-place, name:zhu-de, name:zhou-enlai, name:dong-biwu, name:deng-xiaoping, name:he-long, name:li-xiannian, name:tan-zhenlin, name:bo-yibo, name:luo-ruiqing, name:nie-rongzhen]
+    time_range:
+      - 1963-05-06T04:00Z
+      - 1963-05-06T10:00Z
+    time_band: afternoon
+    time_zone: Asia/Shanghai
   - id: cal.1963-05-06.vietnam-2
     when: May 6
     date: '1963-05-06'

@@ -563,14 +563,15 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [korea, trade, china-foreign, china-economy]
-    c: Peking, the Great Hall of the People, Zhejiang Hall. Zhou Enlai receives the DPRK government's trade delegation headed by Yi Chu-yŏn, Vice-Premier.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 340 (Nov. 4, 1962; 下午5时45分); [[w.chen-yi-nianpu]], 940 (Nov. 4, 1962, afternoon; Chen Yi present; at Zhou''s banquet that evening). Names: Zhou Enlai.'
+    c: Peking, the Great Hall of the People, Zhejiang Hall. Zhou Enlai receives the DPRK government's trade delegation headed by Yi Chu-yŏn, Vice-Premier.{1} He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念 and Luo Ruiqing 罗瑞卿 are there, with the DPRK chargé Jong Bong-gu.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 340 (Nov. 4, 1962; 下午5时45分); [[w.chen-yi-nianpu]], 940 (Nov. 4, 1962, afternoon; Chen Yi present; at Zhou''s banquet that evening); [[w.renmin-ribao]], [Nov. 5, 1962, 1](https://cn.govopendata.com/renminribao/1962/11/05/1/). The words: 今天下午 (Nov. 5, 1962, 1). Names: Zhou Enlai, He Long, Chen Yi, Li Xiannian, Luo Ruiqing.'
     src:
-      c: e5c47bff
+      c: b38b74e0
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 340: all'
+        - 'w.zhou-enlai-waijiao-huodong 340: 1'
         - 'w.chen-yi-nianpu 940: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai]
+        - 'w.renmin-ribao [Nov. 5, 1962, 1]: 2'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing]
     time_zone: Asia/Shanghai
   - id: cal.1962-11-04.china-leadership-2
     when: Nov. 4
@@ -578,15 +579,16 @@ entries:
     place: peking
     thread: china-india-war
     also: [korea, south-asia, china-zhou-foreign]
-    c: Peking, the Great Hall of the People.{1} Zhou Enlai, at the banquet welcoming the DPRK trade delegation, repeats that China will never relax its effort for a peaceful settlement of the Sino-Indian boundary question, but no one should expect China to yield before force.{2}
-    n: '[[w.zhou-enlai-waijiao-huodong]], 340 (Nov. 4, 1962; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 252 (Nov. 4, 1962; Zhou, at the banquet welcoming the DPRK government''s trade delegation: China will never give up its efforts for a peaceful settlement of the Sino-Indian boundary question, but no one should expect China to yield before force; the Chinese government and people firmly support Castro''s five demands and the Cuban people''s just struggle); [[w.peng-zhen-nianpu-1902]], IV, 224 (Nov. 4, 1962, evening; Peng Zhen, with He Long, Chen Yi, Li Xiannian, Luo Ruiqing and others, at Zhou Enlai''s meeting with and dinner for the Korean government trade delegation under Yi Chu-yŏn, Vice-Premier). Names: Zhou Enlai.'
+    c: Peking, the Great Hall of the People.{1} Zhou Enlai, at the banquet welcoming the DPRK trade delegation, repeats that China will never relax its effort for a peaceful settlement of the Sino-Indian boundary question, but no one should expect China to yield before force.{2} He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念, Luo Ruiqing 罗瑞卿, Peng Zhen 彭真, Zhang Zhizhong 张治中 and Chen Shutong 陈叔通 attend. Zhou also backs Castro's five demands. Yi Chu-yŏn, the delegation's head, says the treaty of trade and navigation and the supply agreements are to be signed the next day, and condemns the U.S. hold on south Korea and the Park–Japan talks; he backs China's fight to liberate Taiwan.{3}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 340 (Nov. 4, 1962; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 252 (Nov. 4, 1962; Zhou, at the banquet welcoming the DPRK government''s trade delegation: China will never give up its efforts for a peaceful settlement of the Sino-Indian boundary question, but no one should expect China to yield before force; the Chinese government and people firmly support Castro''s five demands and the Cuban people''s just struggle); [[w.peng-zhen-nianpu-1902]], IV, 224 (Nov. 4, 1962, evening; Peng Zhen, with He Long, Chen Yi, Li Xiannian, Luo Ruiqing and others, at Zhou Enlai''s meeting with and dinner for the Korean government trade delegation under Yi Chu-yŏn, Vice-Premier); [[w.renmin-ribao]], [Nov. 5, 1962, 1](https://cn.govopendata.com/renminribao/1962/11/05/1/). The words: 今晚 (Nov. 5, 1962, 1). Names: Zhou Enlai, He Long, Chen Yi, Li Xiannian, Luo Ruiqing, Peng Zhen, Zhang Zhizhong, Chen Shutong.'
     src:
-      c: 0e0e7885
+      c: ec1f8281
       rows:
         - 'w.zhou-enlai-waijiao-huodong 340: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 252: 2'
         - 'w.peng-zhen-nianpu-1902 IV, 224: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai]
+        - 'w.renmin-ribao [Nov. 5, 1962, 1]: 3'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing, name:peng-zhen, name:zhang-zhizhong, name:chen-shutong]
     time_range:
       - 1962-11-04T11:00Z
       - 1962-11-04T14:00Z
@@ -777,16 +779,17 @@ entries:
     also: [korea, trade, china-foreign, china-economy]
     follows:
       - cal.1962-11-05.china
-    c: Peking, the Great Hall of the People.{1} Zhou Enlai attends the signing of the China–DPRK treaty of trade and navigation, the agreement on supply of goods and other documents.{2}
-    n: '"[Summary of Trade Negotiations with Korea and Vietnam for 1963](https://digitalarchive.umd.edu/document/121759)" (Jan. 30, 1963), PRC FMA 106-01008-18, 48–53, obtained by Shen Zhihua, trans. Jeffrey Wang and Charles Kraus, Wilson Center Digital Archive (the signing, Nov. 5: the treaty of commerce and navigation, the agreement on the main goods each supplies, 1963–67, and the protocol for 1963). [[w.zhou-enlai-waijiao-huodong]], 340 (Nov. 5, 1962; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 250 (Nov. 5, 1962; the two sides sign four documents, among them the China–DPRK treaty of trade and navigation and the agreement on the main goods each is to supply to the other in 1963–67); [[w.chen-yi-nianpu]], 940 (Nov. 5, 1962; Chen Yi at the signing in the Great Hall of the People of the treaty of commerce and navigation, the agreement on goods for 1963–67 and the 1963 protocol). The order: after [[cal.1962-11-05.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 250, its order in the item). Names: Zhou Enlai.'
+    c: Peking, the Great Hall of the People.{1} Zhou Enlai attends the signing of the China–DPRK treaty of trade and navigation, the agreement on supply of goods and other documents.{2} Li Xiannian 李先念 and the DPRK Vice-Premier sign the treaty and the agreement on supplies of goods for 1963–67; Ye Jizhuang 叶季壮 and the DPRK trade minister sign three more documents. He Long 贺龙, Chen Yi 陈毅 and Luo Ruiqing 罗瑞卿 attend.{3}
+    n: '"[Summary of Trade Negotiations with Korea and Vietnam for 1963](https://digitalarchive.umd.edu/document/121759)" (Jan. 30, 1963), PRC FMA 106-01008-18, 48–53, obtained by Shen Zhihua, trans. Jeffrey Wang and Charles Kraus, Wilson Center Digital Archive (the signing, Nov. 5: the treaty of commerce and navigation, the agreement on the main goods each supplies, 1963–67, and the protocol for 1963). [[w.zhou-enlai-waijiao-huodong]], 340 (Nov. 5, 1962; 晚上); [[w.zhonghua-renmin-gongheguo-waijiao-2001]], 250 (Nov. 5, 1962; the two sides sign four documents, among them the China–DPRK treaty of trade and navigation and the agreement on the main goods each is to supply to the other in 1963–67); [[w.chen-yi-nianpu]], 940 (Nov. 5, 1962; Chen Yi at the signing in the Great Hall of the People of the treaty of commerce and navigation, the agreement on goods for 1963–67 and the 1963 protocol); [[w.renmin-ribao]], [Nov. 6, 1962, 1](https://cn.govopendata.com/renminribao/1962/11/06/1/). The order: after [[cal.1962-11-05.china]], the printed order alone ([[w.zhonghua-renmin-gongheguo-waijiao-2001]], 250, its order in the item). Names: Zhou Enlai, Li Xiannian, Ye Jizhuang, He Long, Chen Yi, Luo Ruiqing.'
     src:
-      c: 96c3c62c
+      c: 0dee7167
       rows:
         - 'w.zhou-enlai-waijiao-huodong 340: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 250: 2'
         - 'https://digitalarchive.umd.edu/document/121759: 2'
         - 'w.chen-yi-nianpu 940: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai]
+        - 'w.renmin-ribao [Nov. 6, 1962, 1]: 3'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:li-xiannian, name:ye-jizhuang, name:he-long, name:chen-yi, name:luo-ruiqing]
     time_range:
       - 1962-11-05T11:00Z
       - 1962-11-05T14:00Z
@@ -800,14 +803,15 @@ entries:
     also: [korea, trade, china-foreign, china-economy]
     follows:
       - cal.1962-11-05.china-leadership-3
-    c: Peking Hotel. Zhou Enlai attends the banquet given by the DPRK Embassy's chargé d'affaires, Jong Bong-gu, for the DPRK trade delegation headed by Yi Chu-yŏn.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 340 (Nov. 5, 1962; 晚上); [[w.chen-yi-nianpu]], 940 (Nov. 5, 1962, evening; Chen Yi at the banquet of 郑凤珪, the DPRK chargé, at the Peking Hotel). The order: after [[cal.1962-11-05.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 940). Names: Zhou Enlai.'
+    c: Peking Hotel. Zhou Enlai attends the banquet given by the DPRK Embassy's chargé d'affaires, Jong Bong-gu, for the DPRK trade delegation headed by Yi Chu-yŏn.{1} He Long 贺龙, Chen Yi 陈毅, Li Xiannian 李先念 and Luo Ruiqing 罗瑞卿 attend. Jong, Yi and Li Xiannian speak; Yi backs Cuba against the U.S., and China's three proposals of Oct. 24 on the border with India.{2}
+    n: '[[w.zhou-enlai-waijiao-huodong]], 340 (Nov. 5, 1962; 晚上); [[w.chen-yi-nianpu]], 940 (Nov. 5, 1962, evening; Chen Yi at the banquet of 郑凤珪, the DPRK chargé, at the Peking Hotel); [[w.renmin-ribao]], [Nov. 6, 1962, 1](https://cn.govopendata.com/renminribao/1962/11/06/1/). The order: after [[cal.1962-11-05.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 940). The words: 今晚 (Nov. 6, 1962, 1). Names: Zhou Enlai, He Long, Chen Yi, Li Xiannian, Luo Ruiqing.'
     src:
-      c: 832a8e57
+      c: 39bdbca4
       rows:
-        - 'w.zhou-enlai-waijiao-huodong 340: all'
+        - 'w.zhou-enlai-waijiao-huodong 340: 1'
         - 'w.chen-yi-nianpu 940: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai]
+        - 'w.renmin-ribao [Nov. 6, 1962, 1]: 2'
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, name:he-long, name:chen-yi, name:li-xiannian, name:luo-ruiqing]
     time_range:
       - 1962-11-05T11:00Z
       - 1962-11-05T14:00Z
