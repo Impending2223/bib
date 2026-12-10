@@ -1299,3 +1299,25 @@ Register row added to `sources/people.yaml`: `tingfu-f-tsiang`. Works with no ca
 ## R0 and R59 (waiting-frus-3)
 
 R0: the brief's list was not read as narrowing anything; each of the ten items is entered, cited, or answered in a Check, and what is passed over is on R1's ground. R59: (1) nothing passed over on a ground R18 does not give; (2) the three FRUS records read again whole at the paragraphs named; (3) the tree searched by day, month, thread and name before each entry; (4) one act an entry (the oath of the ministers and Adenauer's statement are one sitting; Erhard's election and oath are two sittings); (5) no word beyond the pages: the Berlin members' votes, the hours and the figures are the protocols'; (6) every person looked up in the tree's name tags, one row added; (7) `Names:` and `name:` tags match each line (Gerstenmaier is not named, so no tag); (8) tree searched; (9) the Bundestag's pages are the protocols' printed pages; the doc. 186 p. 391 is unmarked online; (10) Bonn and Washington are given only where the record gives the sitting or the list; (11) "Made public" only on the letter of Oct. 10 (read Oct. 15) and the FRUS entries (XV 1994, XXII 1996); (12) all dates within R1's span except the passed-over rows.
+
+## Run waiting-other-2
+
+The copy: the text of the *Renmin ribao* at cn.govopendata.com, the same pages the cites link to, fetched page by page for the event days and the days after them, Sept. 1962 to Jan. 1, 1965. Every issue ended in a missing next page, so the run had each issue's whole page set. The sparse clone of the archive was not used.
+
+Patch: `inbox/2026-12-10-cuhk-waiting-other-2.yaml`, 0 errors on `./bib patch-check`, 59 warnings (distinct acts flagged as possible duplicates of the day's other entries; names in `c` with no name entry; `polity:sd` and `polity:al` with no other mark). 39 new entries, claimed in the ledger; 52 `add-words` ops with the paper's cite and names; one `check`; one `follows`. The dating TSV is `notes/nyt/dating-2026-12-10-cuhk-waiting-other-2.tsv`: dateline, day, time words, page, headline of each item.
+
+Time words for acts added to entries already in the tree are in the TSV only: an `add-words` item takes the card and the pinpoint alone (patch-check refuses "The words:" in it). New entries carry them in "The words:" sentences.
+
+The acts the audit named: Guangzhou Mar. 11–13, 1964 (five entries, and Hanoi's farewell); the Dec. 17, 1963 Military Commission notice; the Dec. 18 cremation and the ashes to the Cultural Palace; Hoàng Quốc Việt at about 3 p.m. Dec. 19 and Trần Văn Thanh's delegation that afternoon; the army arts festival of May 6–7, 1964; Shanghai Oct. 11, 1964 (three entries); Moscow Feb. 22–23, 1963; the Oct. 25, 1962 speeches (p. 2 of Oct. 26); the Oct. 6, 1962 Defense Ministry banquet and the minorities' heads. The troupe meeting and evening of arts of June 13, 1964 were not written; see "Not done".
+
+Disagreements: the audit note puts the Cambodian delegation's arrival at Guangzhou on Mar. 12; the paper's dispatch gives Mar. 11, 5:20 p.m. The diary has Luo Ronghuan's body at the crematorium on Dec. 17, 1963; the paper reports the cremation on Dec. 18; a Check is on both entries.
+
+Names. No source read gives a Latin form for Huaxilie 华锡烈, Chen Yujian 陈玉坚, Jin Song 金宋, Fan Hongju 范洪居, Enxiluo Siwayi 恩西洛·斯瓦伊 or Suoliesiku 索列斯库; each stays a quoted pinyin reading with a Check. Proposed for `sources/people.yaml`: `zeng-yongquan: {name: Zeng Yongquan, chars: 曾涌泉, polity: prc}`. Zeng is named in the May 1964 Sudan entries by characters and is not tagged.
+
+## Not done
+
+The issues of 1962 to 1964 were read by the paragraphs naming He Long or Luo Ruiqing and each article's lead. Long rally and national-day speeches were not read whole. Not entered: the June 13, 1964 troupe meeting and evening of arts (Lt. Col. 范洪居 and the troupe, 1964-06-14 p1); the Youth League Ninth Congress summary of 1964-07-07; the Jan. 7, 1964 industry and communications conference close; the Oct. 31, 1964 Algerian reception and the British exhibition press conference; the May 8, 1964 meeting with the festival's participants; the Jan. 3, 1964 Cuban ambassador's speech (p. 3); the Oct. 1, 1963 parade and the 1963–64 Oct. 1 receptions beyond the names added. Single-name items (Luo or He Long alone, such as the Korean ballet, the Romanian troupe, the Laotian health minister, the Afghan visit, the Bandung speech, the Keita items) were not entered. Those are for a next run, first reading on Sonnet.
+
+## R0 and R59 (waiting-other-2)
+
+R0: no list or scope narrowed the run; what was left was left for want of reading, not on a ground. R59: (1) nothing passed over on a ground R18 does not give; (2) tree searched by day and thread before each new entry; (3) one act an entry; (4) pinyin and characters at first mention; (5) time words kept as the paper gives them; (6) no Drive id, file name or size in a note.
