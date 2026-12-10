@@ -520,6 +520,7 @@ Where two rulings disagree and no later one settles it, both are kept and the di
 - The owner: "I'll adopt your recommendation."
 - A rich record takes one entry of about 100 words, the considerations and the decision kept, the color and the asides cut. It is split into entries (R17) where its acts were really separate (a call, and a comment written after it). A single sitting is not split by speaker.
 - Where it applies: R8a (the reader's brief); every reading of records.
+- Amended Dec. 10, 2026. The owner: "I believe "speeches" at meetings are sufficiently item-like to be separate items, no? We break up the NSC meetings by topic, don't we?" A sitting stays one parent entry, which says who met, where and when. Each speech or statement made at it is a subentry, `part_of` the sitting, with its own line and sources, as each item of an NSC meeting is (`notes/guide/entries.md`, subentries). "Not split by speaker" no longer holds. Entries already made the old way are split as they are next read; a pass to find them is queued.
 
 ## 115. The queue pruned: a one-off (the queue's order); `notes/minor-rulings.md`.
 
@@ -714,3 +715,9 @@ Where two rulings disagree and no later one settles it, both are kept and the di
 - An item's title: the pinyin in quotation marks, the characters in 〈〉, the English in quotation marks inside parentheses: "Wujiang zuida de xiantan datong" 〈乌江最大的险滩打通〉 ("The biggest rapids of the Wu River are cleared"), *Renmin ribao* 人民日报, Jan. 8, 1960, 1.
 - The paper's name takes no marks. A book or paper named inside a headline takes 《》; a quotation inside a headline takes 「」, and one inside that 『』 (the Taiwan and Hong Kong standard).
 - A true author comes first: the preferred transliteration, else pinyin, then the characters, then a comma. A dispatch's "Xinhua," is dropped; a pen name or institutional byline (Observer 观察家, Commentator 评论员, an editorial department) stays as the author.
+
+## 172. Adding a person to the register needs no leave (Dec. 10, 2026; the owner's words)
+
+- The owner, asked whether Carlos Mackehenie and Alberto Herrarte should be added to the people register: "Yes, add the names. You never need my permission to add names. You always have it."
+- The session, a reader, an auditor or a merger adds a person's row to `sources/people.yaml` wherever an entry names a person with no row (R20), and tags and names the entries. It does not ask first.
+- Where it applies: every person named in the calendar. A row's facts (the name's form, the polity) are checked against the source as for any other line.
