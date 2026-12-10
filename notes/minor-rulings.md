@@ -386,3 +386,40 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 ## 168. Three defaults of the waiting-other-3 audit (Dec. 10, 2026). Open.
 
 - Taken by the Opus audit of CUHK run waiting-other-3 (`notes/leftovers/cuhk-waiting-other-3-audit.md`), each for one entry: the greetings sent to the congress of June 1964 by several bodies stay one month-dated entry; Luo Ruiqing's meeting with the Laotian health minister and his banquet for him (Dec. 19, 1963) stay one entry; Zhang Wei 张维, the scientist, is left untagged (`ok:name-untagged`) until he has a key of his own, since `zhang-wei` is another man.
+
+## 169. Four defaults of the waiting-other-4 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-4 (`notes/leftovers/cuhk-waiting-other-4-audit.md`), each for one entry or pair: the minority groups' reception of May 1964 stays on May 8 (the Deng nianpu), with a Check for May 9 (the Zhu De nianpu and the paper); Tan Zhenlin's and Lu Dingyi's receptions of the *Nhân Dân* delegation are two entries, on the paper's 先后; "Made public: 1993" stays on Zhou's talk with Son Sann of Oct. 1, 1963, since the paper reported the banquet but not the talk; no order is set between the Korean agreement's signing and Li Fuchun's reception.
+
+## 170. Two defaults of the waiting-other-5 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-5 (`notes/leftovers/cuhk-waiting-other-5-audit.md`): the noon lunch at the Tingli Pavilion is split from the Summer Palace outing of June 1964 (R25b); the members of the Albanian delegation at the talks of Jan. 1964 are written in their usual Latin forms, with name keys only where the tree has them.
+
+## 171. Mao's call to learn from Hai Rui and his promotion of the Hai Rui operas are one entry (Dec. 10, 2026). Open.
+
+- The default, taken by the Opus audit of Li Zhisui reader 2j (`notes/leftovers/li-zhisui-2j-audit.md`): Li tells the call to officials and the promotion of the operas together and dates neither apart, so both are one entry, `cal.1960-11-13.china-mao`, dated "By Nov. 13, 1960" from Wu Han's play answering the call, with a Check that the call may fall in 1959, before the span. The Chinese edition's reading (Mao promoted Wu Han's play) is a variant.
+
+## 173. Three defaults of the Y7 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of small readings part Y7, the Hammarskjöld papers on Laos (`notes/leftovers/small-readings-y7-audit.md`): the Laotian weather service's monthly summary for January 1960 is an entry, its daily forecast is not (ruling 167); Lodge's cover note (file 7000032, p. 3) is two acts, Apr. 13 and Apr. 14, 1960, not a transmittal passed over; *Lao Presse*'s printing of the 1957 Constitution is entered on the day it was printed, Feb. 6, 1960.
+
+## 174. Four defaults of the waiting-other-6 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-6 (`notes/leftovers/cuhk-waiting-other-6-audit.md`): "Made public: 1993" stays on Zhou's talks with the Algerians and his dinner for the Pakistanis of Oct. 1963, since the paper did not report the loan or Zhou's remarks; where the paper sums up several speeches at a sitting together, they make one part, with a Check saying so; a sitting with a single speech keeps it in its own line; the airport speeches of Oct. 3, 1963 are parts of the existing departure entry, not a second entry for one departure (ruling 114 as amended).
+
+## 175. Two defaults of the waiting-other-7 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-7 (`notes/leftovers/cuhk-waiting-other-7-audit.md`): the school demonstrations in four U.S. cities of Sept. 1963 stay one entry; a sitting with only one speech keeps it in the sitting's own line (as in ruling 174).
+
+## 176. Three defaults of the waiting-frus-6 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-frus-6 (`notes/leftovers/cuhk-waiting-frus-6-audit.md`): the West German Cabinet's minutes are split by item of business, not by minister, a minister speaking on two items making two parts; a Bundestag sitting is split by speech or by exchange, a question with its answers and follow-up questions making one part; routine personnel items, deferrals and items listed but not taken up are left out under R8a, and an item put off to a dated later sitting is listed as waiting with that date.
+
+## 177. Two defaults of the Y13 audit, one of them taken the other way (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of small readings part Y13, the Hammarskjöld papers on Laos (`notes/leftovers/small-readings-y13-audit.md`): a printer's line or imprint ("November 1960") is not an entry. Kept.
+- The same audit held that a forecast made before the span of an act inside it (the census bill, the Mangla Dam, the wheat quotas) is not an entry on that document. The session takes the other reading, which the Y12 audit took on the same boxes and the FRUS audits' rule on scheduled acts supports (an act the record says was set is an entry, the line saying what the record gives; R0, R15a): each forecast act inside the span is an entry, dated as the document dates it. The three are sent to a Sonnet reader (part Y16).
+
+## 178. An exchange of notes with two dates is two entries (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of small readings part X6 (`notes/leftovers/small-readings-x6-audit.md`), on the *Bulletin*'s treaty table of Nov. 14, 1960: where an agreement is made by an exchange of notes dated on two days, the first note and the completing note are two entries (R17, "a note and its reply"), the completing one pointing back. Applied to Chile, Germany and Luxembourg; the tree's Crowflight entry of Apr. 4, 1960 (Argentina) would split the same way.
