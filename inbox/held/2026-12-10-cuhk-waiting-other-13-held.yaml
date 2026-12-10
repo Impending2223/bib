@@ -1,21 +1,53 @@
 patch: 2026-12-10-cuhk-waiting-other-13-held
-by: Claude (Sonnet 5.5), run cuhk-waiting-other-13
+by: Claude (Sonnet 5.5), run cuhk-waiting-other-13; audited (Claude Opus 5.5)
 ops:
 - cite:
     id: cal.1963-08-31.china-foreign
     item: '[[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/)'
 - check:
     id: cal.1963-08-31.china-foreign
-    text: 'Check: Ben Bella''s office on Aug. 31; the paper (Sept. 4, 1963, 3) calls him prime minister 总理, this entry President.'
+    text: 'Check: Ben Bella''s office on Aug. 31; the dispatches of that day (Sept. 4, 1963, 3) call him prime minister 总理, the feature of Oct. 7, 1963, 3, President 总统.'
+- add-words:
+    id: cal.1963-08-31.china-foreign
+    after: end
+    item: '[[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/)'
+    words: ' Over 700 Algerians of note attend, among them "Beilawuni" 贝拉乌尼, Minister of Information, "Huobuqi" 霍布齐, Minister of Commerce, "Bentumi" 本图米, Minister of Justice, "Beideyawei" 贝德亚维, secretary general of the government, and "Beilamana" 贝拉马纳, prefect of Greater Algiers, with deputies, senior officials and heads of mass bodies; foreign diplomats and the African nationalist parties'' representatives in Algiers come by invitation.'
+- check:
+    id: cal.1963-08-31.china-foreign
+    text: 'Check: the Latin forms of "Beilawuni" 贝拉乌尼, "Huobuqi" 霍布齐, "Bentumi" 本图米, "Beideyawei" 贝德亚维 and "Beilamana" 贝拉马纳.'
+- follows:
+    id: cal.1963-08-31.china-foreign
+    add:
+    - cal.1963-08-31.china-foreign-5
+    basis: 'the paper: the reception before the opening ceremony, 在开幕式之前 ([[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/))'
 - cite:
     id: cal.1963-08-31.china-foreign-2
     item: '[[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/)'
+- follows:
+    id: cal.1963-08-31.china-foreign-2
+    add:
+    - cal.1963-08-31.china-foreign-4
+    basis: 'the paper: Xiao Fangzhou spoke before Ben Bella, 在本·贝拉讲话之前 ([[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/))'
 - cite:
     id: cal.1963-08-31.china-foreign-3
     item: '[[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/)'
+    'on': Ben Bella 本·贝拉 writes in its guest book
+- check:
+    id: cal.1963-08-31.china-foreign-3
+    text: 'Check: when; the dispatch of Aug. 31 (Sept. 4, 1963, 3) has him write it at the end of his tour of the exhibition, after the ceremony, not at the ceremony.'
+- follows:
+    id: cal.1963-08-31.china-foreign-3
+    add:
+    - cal.1963-08-31.china-foreign-6
+    basis: 'the paper: the inscription at the end of the tour, 在参观完毕时 ([[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/))'
 - cite:
     id: cal.1963-08-31.china-foreign-4
     item: '[[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/)'
+- follows:
+    id: cal.1963-08-31.china-foreign-6
+    add:
+    - cal.1963-08-31.china-foreign
+    basis: 'the paper: the tour after the ceremony, 开幕式结束后 ([[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/))'
 - add-words:
     id: cal.1963-10-03.china-leadership-2
     after: and the delegation's three members.
@@ -24,3 +56,8 @@ ops:
 - check:
     id: cal.1963-10-03.china-leadership-2
     text: 'Check: the three names in Latin letters.'
+- add-words:
+    id: cal.1963-10-06.china-propaganda
+    after: end
+    item: '[[w.renmin-ribao]], [Oct. 6, 1963, 6](https://cn.govopendata.com/renminribao/1963/10/06/6/)'
+    words: ' Zhu finds the Air Force troupe''s staging plain and full of political ardor, and the Art Theatre''s carefully designed by its director, its players of the older revolutionaries Lin Jian 林坚 and Xia Shujuan 夏淑娟 making them distinct.'
