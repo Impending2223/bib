@@ -331,6 +331,8 @@ ops:
       thread: defense
       place: washington
       part_of: cal.1961-01-25.cuba
+      follows:
+      - cal.1961-01-25.congo-5
       c: 'Kennedy cites Gates''s remark of Jan. 19 that the Chiefs hold the U.S. can meet needs in two areas at once if together they do not exceed the scope of Korea. Shoup: the President may call up the one-million reserve, but only with sealift ready and support for them; air support would soon be outrun, and more air transport is needed. Burke: one Marine division in the Pacific and a half in the Atlantic are fully ready. Lemnitzer: an initial position could be set by air and its support shifted to the sea; ready units taken out would be replaced from the reserves. Decker: three divisions ready in STRAC; the 25th Division less one RCT in Hawaii, the RCT on Okinawa; seven National Guard divisions designated to replace units committed.'
       n: 'Memorandum of Conference With President Kennedy, [FRUS 1961–63, VIII: National Security Policy, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v08/d4) (Jan. 25, 1961, 10:15 a.m.; Kennedy Library, National Security Files, Clifton Series; drafted by Goodpaster Jan. 27). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-01-25.cuba]]. See [[cal.1961-01-19.laos]]. Names: Kennedy, Gates, Shoup, Burke, Lemnitzer, Decker.'
       time: 1961-01-25T15:15Z
@@ -459,6 +461,8 @@ ops:
       thread: congo
       place: washington
       part_of: cal.1961-01-25.cuba
+      follows:
+      - cal.1961-01-25.soviet-union-2
       c: 'Kennedy: it discourages him that the UAR and Ghana, not Communist, work against the U.S. in the Congo. Lemnitzer: much of the trouble is the lack of a clear and effective UN mandate, so their troops undercut UN aims. Burke: the UN is a weak instrument; Hammarskjöld lacks the power he needs and cannot get it; in future some one country must take leadership.'
       n: 'Editorial Note, [FRUS 1961–63, XX: Congo Crisis, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v20/d10) (quoting Goodpaster''s memorandum of the meeting; Kennedy Library, National Security Files, Clifton Series); the Congo discussion is not printed in [FRUS 1961–63, VIII: National Security Policy, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v08/d4). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-25.cuba]]. Names: Kennedy, Lemnitzer, Burke, Hammarskjöld.'
       time: 1961-01-25T15:15Z
@@ -1371,3 +1375,37 @@ ops:
       time: 1961-01-26T23:29Z
       tags:
       - name:mobutu-joseph-d
+- add-words:
+    id: cal.1961-01-25.cuba
+    after: end
+    words: 'Present also: Decker, White, Shoup, Burke, Clifton and Goodpaster.'
+    text: '[Memorandum of Conference With President Kennedy, FRUS 1961–63, VIII: National Security Policy, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v08/d4) (Jan. 25, 1961, 10:15 a.m.; "Others present").'
+- names:
+    id: cal.1961-01-25.cuba
+    add:
+    - Decker
+    - White
+    - Shoup
+    - Burke
+    - Clifton
+    - Goodpaster
+    tags:
+    - name:decker-george-h
+    - name:white-thomas-d
+    - name:shoup-david-m
+    - name:burke-arleigh-a
+    - name:clifton-chester-v-jr
+    - name:goodpaster-andrew-j
+- primary:
+    id: cal.1961-01-24.foreign-aid
+    text: '[Memorandum From Manning H. Williams of the Operations Coordinating Board ..., FRUS 1961–63, IX: Foreign Economic Policy, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v09/d85), n.1 (the President''s memorandum to department heads and Executive Order 10915 of Jan. 24, 1961; texts in *Department of State Bulletin*, Feb. 13, 1961, 216–17).'
+- add:
+    entry:
+      id: cal.1961-02-10.european-community
+      when: Feb. 10–11
+      date: '1961-02-10'
+      thread: european-community
+      place: paris
+      c: 'The heads of state and government of the six EEC members meet in Paris. Aims: closer political cooperation and a single European market.'
+      n: 'Memorandum of Conversation, Jan. 26, 1961, [FRUS 1961–63, XIII, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278), n.3. Made public: FRUS 1961–63, XIII (1994). To check: the communiqué and the six governments'' accounts.'
+      tags: []
