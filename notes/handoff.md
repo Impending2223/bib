@@ -19,11 +19,11 @@ How to keep this file: one statement of the state, one queue. When something cha
 
 ## The state now
 
-- The branch is 116 commits ahead of main. Main holds everything through PR #255 (Dec. 3: FRUS October 1960, the Center's November–December 1960). On the branch and not yet on main: FRUS November and December 1960; the Center's January to March 1961; after-merges-3 with its nine combines (`./bib check` 0 errors on Dec. 7); the new threads' definitions in `th.yaml`.
-- Stopped by the weekly usage limit on Dec. 8 and to be resumed, each on Opus, each from its brief:
-  - the thread audits: `notes/briefs/threads-new-audit-anz-los.md`, `-ind-1.md`, `-ind-2.md`. They had only begun; no TSV mended yet. The readers' TSVs are all in (`notes/threads/new/anz.tsv`, `los.tsv`, `ind-a.tsv` to `ind-h.tsv`).
-  - the audit of the Center's documents for April 1961 (`notes/briefs/cc-wenjian-1961-04-audit.md`). It claimed 27 new ids in the ledger and three register rows, committed as WIP; the patch `inbox/2026-12-03-cc-wenjian-1961-04.yaml` is not yet changed by it.
-- Unmerged in `inbox/`: `2026-11-29-sequence-h16.yaml`, there since Nov. 29 with no record of why. To confirm: audited or not, and merge or hold.
+- Dec. 9, 7:45 p.m. Pacific. The branch is 223 commits ahead of main. Main holds everything through PR #258. On the branch and not yet on main: the readings and audits of Dec. 9–10 (Li Zhisui, parts f and g; the Chinese University of Hong Kong history's waiting items, for Qian, FRUS, Jin and others; small readings W to Y4). `./bib check` shows 0 errors after each merge.
+- Running, each from its brief: the Opus audits of waiting-other-3, Y5, X2, Li Zhisui 2h and Y6; the Sonnet readers of waiting-other-4, W2, FRUS-4 and Y7 (the Hammarskjöld files on Laos). Y5 merges before Y6.
+- Queued under the lock, in order: the merges of waiting-other-2 (done, its check running), Jin, and `inbox/2026-11-29-sequence-h16.yaml`. The last was audited on Nov. 29 (`notes/sequence/hand/h16-audit.md`: all 67 links stand) and never merged.
+- After the Jin merge: a Sonnet reader for the Jin cites still lacking a page, the records Jin's notes name, and Bo Yibo II, 1050 (`notes/leftovers/cuhk-waiting-jin-audit.md`).
+- The merger's run of Dec. 10 (post-merge edits through part X) is done: about 44 cards, 129 people rows, about 305 tags, six combines. It ran `tools/vis/seed.py`. The run added 3,917 lines to `sources/provenance.yaml` and `sources/polities.yaml` and removed none, so no hand row or header was lost (item 32). Its other leftovers, and the post-merge sections after X, wait for a new merger run (`notes/wip/people-owed-2026-12-09.md`).
 - Held: `inbox/held/2026-11-25-rerule-printed-c-sweep.yaml` (171 links for a second reader; ruling 56).
 
 ## The queue
