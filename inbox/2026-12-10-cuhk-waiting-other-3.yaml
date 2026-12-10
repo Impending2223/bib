@@ -758,6 +758,7 @@ ops:
       - polity:tn
       - polity:ly
       - name:ne-win
+      - ok:fields-place
 - add:
     entry:
       id: cal.1964-10-31.china-foreign-7
@@ -784,3 +785,82 @@ ops:
       tags:
       - polity:prc
       - polity:ug
+- add:
+    entry:
+      id: cal.1963-12-19.china-foreign
+      when: Dec. 19
+      date: '1963-12-19'
+      place: peking
+      thread: china-foreign
+      also:
+      - china-army
+      c: Peking 北京, afternoon. Khamsouk Keola 坎苏·高拉, Minister of Health of the Kingdom of Laos's provisional government of national union, arrives by air on a visit at the invitation of Li Dequan 李德全, Minister of Public Health. Li, Vice Foreign Minister Ji Pengfei 姬鹏飞, Cao Keqiang 曹克强, Ge Buhai 葛步海 and Lian Guan 连贯 meet him at the airport; the Laotian ambassador, *Kanjing Suwanlaxi* 坎京·苏万拉西, is there.
+      n: '[[w.renmin-ribao]], [Dec. 20, 1963, 3](https://cn.govopendata.com/renminribao/1963/12/20/3/). The words: 今天下午乘飞机到达北京 (Dec. 20, 1963, 3). Names: Khamsouk Keola, Ji Pengfei, Lian Guan. Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only.'
+      tags:
+      - polity:prc
+      - polity:la
+      - name:khamsouk-keola
+      - name:ji-pengfei
+      - name:lian-guan
+      time_range:
+      - 1963-12-19T04:00Z
+      - 1963-12-19T10:00Z
+      time_band: afternoon
+      time_zone: Asia/Shanghai
+- add:
+    entry:
+      id: cal.1963-12-19.china-army
+      when: Dec. 19
+      date: '1963-12-19'
+      place: peking
+      thread: china-army
+      also:
+      - china-foreign
+      c: Peking 北京, evening. Luo Ruiqing 罗瑞卿 receives Khamsouk Keola 坎苏·高拉, Laotian Minister of Health, and talks with him; after the meeting he gives a banquet. Li Dequan 李德全, Ji Pengfei 姬鹏飞, Lian Guan 连贯, Cao Keqiang 曹克强, Ge Buhai 葛步海 and the Laotian ambassador are present.
+      n: '[[w.renmin-ribao]], [Dec. 20, 1963, 3](https://cn.govopendata.com/renminribao/1963/12/20/3/). The words: 今天晚间接见 (Dec. 20, 1963, 3). See [[cal.1963-12-19.china-foreign]]. Names: Luo Ruiqing, Khamsouk Keola, Ji Pengfei, Lian Guan.'
+      tags:
+      - polity:prc
+      - polity:la
+      - name:luo-ruiqing
+      - name:khamsouk-keola
+      - name:ji-pengfei
+      - name:lian-guan
+      time_range:
+      - 1963-12-19T11:00Z
+      - 1963-12-19T14:00Z
+      time_band: evening
+      time_zone: Asia/Shanghai
+- follows:
+    id: cal.1963-12-19.china-army
+    add:
+    - cal.1963-12-19.china-foreign
+- add:
+    entry:
+      id: cal.1963-12-18.china-propaganda
+      when: Dec. 18
+      date: '1963-12-18'
+      place: peking
+      thread: china-propaganda
+      also:
+      - china-foreign
+      c: Peking 北京. Guo Moruo 郭沫若, vice-chairman of the NPC Standing Committee, sees the Korean ballet *Red Flag* 《红旗》 played by Korean and Chinese artists together; the Korean artists are the delegation head *Zhang Xionghuan* 张雄焕, *Hong Zhenghua* 洪贞花 and the conductor *Cai Jide* 蔡基德. He receives the whole Korean ballet delegation.
+      n: '[[w.renmin-ribao]], [Dec. 20, 1963, 3](https://cn.govopendata.com/renminribao/1963/12/20/3/). The words: 昨天 (Dec. 20, 1963, 3). Names: Guo Moruo. Check: the names in Latin letters of those given here in pinyin and characters; the paper prints characters only. The paper says Guo and He Long saw it "yesterday and today" respectively; the order of the two receptions of the delegation is not given.'
+      tags:
+      - polity:prc
+      - polity:dprk
+      - name:guo-moruo
+- add:
+    entry:
+      id: cal.1963-12-19.china-army-2
+      when: Dec. 19
+      date: '1963-12-19'
+      place: peking
+      thread: china-army
+      also:
+      - china-propaganda
+      c: Peking 北京. He Long 贺龙 sees the Korean ballet *Red Flag* 《红旗》 played by Korean and Chinese artists together and receives the whole Korean ballet delegation.
+      n: '[[w.renmin-ribao]], [Dec. 20, 1963, 3](https://cn.govopendata.com/renminribao/1963/12/20/3/). The words: 今天 (Dec. 20, 1963, 3). See [[cal.1963-12-18.china-propaganda]]. Names: He Long.'
+      tags:
+      - polity:prc
+      - polity:dprk
+      - name:he-long
