@@ -1,18 +1,17 @@
 patch: 2026-12-10-small-readings-y4
-by: 'Claude (Sonnet), small readings part Y4, other copies of the Laos items the Tuomioja file of Jan. 1960 lacked: the Royal Library''s files HS L 179:88 (Hammarskjöld papers, Laos 1959-1961)'
+by: 'Claude (Sonnet), small readings part Y4; audited and corrected by Claude (Opus), Dec. 10, 2026: the Royal Library''s files HS L 179:88 (Hammarskjöld papers, Laos 1959-1961)'
 ops:
 - edit:
     id: cal.1960-01-01.laos-2
     base: 7d050c6a
-    kind: correct
     set:
-      c: 'King Savang Vatthana receives the diplomatic corps'' New Year homage. It is the first New Year''s audience held in Laos. In a short speech without political content he says that holding it on Jan. 1 shows the country''s place in the international community, most of which begins its year that day, and that Laos will keep to the Buddhist year. Four Lao dignitaries attend: the President of the King''s Council, the President of the National Assembly, Phoui Sananikone and General Sounthone. The dean of the corps, the French Ambassador, speaks for the chiefs of mission. He offers condolences on the death of the late King and calls 1959 a year of trial in which the Lao people showed coolness and dignity. He says the United Nations, answering Laos''s appeal, has declared itself ready to give the widest help, and that dark hours may still lie ahead but the chiefs of mission look to 1960 as the start of an era of calm and prosperity. He adds the wishes of General de Gaulle for the King''s health and happiness. In reply the King says the future of a small nation cannot be cloudless, but that with its mind set on peace at home and abroad Laos may hope to see the clouds of hatred and peril disperse. He thanks the ambassadors and asks them to carry his wishes of happiness, prosperity and peace to the sovereigns and heads of state they represent and to their peoples.'
-      n: 'Tuomioja to Hammarskjöld, Vientiane, Jan. 1, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [paras. 3, 5 and 8](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=3) (file pp. 3–4; the audience, dated by the letter of Jan. 1 "this morning", "for the first time in Laos"; the King''s speech; the four dignitaries; the dean, the French Ambassador), [enclosure no. 5](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=11) (file pp. 11–12; the dean''s address, typed, "au nom des Chefs de Missions diplomatiques"). [[w.tuomioja-letter-to-dag-hammarskjold]], [enclosure no. 2, *Lao Presse*, Jan. 2, 1960, at A-3](https://weburn.kb.se/handskrifter/555/004351555,7000007.pdf#page=40) (file p. 40; the King''s reply; the report''s opening, on page A-2, is not in that file). Names: Savang Vatthana, Gassouin, Phoui, Sounthone. Check: the place, which neither copy gives; the President of the National Assembly and the President of the King''s Council, whom the letter does not name (the *Lao Presse* of Dec. 29 names the President of the King''s Council as Kou Abhay); that the dean is Gassouin, whom the tree names as French Ambassador.'
+      n: 'Heurtematte to Hammarskjöld, Vientiane, Jan. 1, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [paras. 3 and 5](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=3) (file pp. 3–4; "This morning, for the first time in Laos"; the King''s short speech; the four dignitaries), [para. 8 and enclosure no. 5](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=11) (file pp. 4, 11–12; the dean''s address, typed, "au nom des Chefs de Missions diplomatiques"). [[w.tuomioja-letter-to-dag-hammarskjold]], [enclosure no. 2, *Lao Presse*, Jan. 2, 1960, at A-3](https://weburn.kb.se/handskrifter/555/004351555,7000007.pdf#page=40) (file p. 40; the King''s reply; the report''s opening, on page A-2, is not in that file). The dean is Gassouin: [FRUS 1958–60, XVI, doc. 320](https://history.state.gov/historicaldocuments/frus1958-60v16/d320) ("Gassouin as dean diplomatic corps"). Names: Savang Vatthana, Phoui, Sounthone, Gassouin, de Gaulle. Check: the place, which neither copy gives; the President of the National Assembly and the President of the King''s Council, whom the letter does not name (the *Lao Presse* of Dec. 29, the letter''s enclosure no. 4, names the President of the King''s Council as Kou Abhay). Check: the letter names the general Sounthone Rathanavong; the tree has Sounthone Pathammavong.'
       tags:
       - name:savang-vatthana
-      - name:gassouin-olivier
       - name:phoui-sananikone
       - name:sounthone
+      - name:gassouin-olivier
+      - name:de-gaulle-charles
       time_range:
       - 1959-12-31T23:00Z
       - 1960-01-01T05:00Z
@@ -21,24 +20,39 @@ ops:
       range_basis: record
     settles:
     - 'Check: the place; the dean''s address.'
+- add-words:
+    id: cal.1960-01-01.laos-2
+    after: King Savang Vatthana receives the diplomatic corps' New Year homage.
+    words: 'It is the first New Year''s audience held in Laos. Four Lao dignitaries attend: the President of the King''s Council, the President of the National Assembly, Phoui Sananikone and General Sounthone.'
+    text: Heurtematte to Hammarskjöld, Vientiane, Jan. 1, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [paras. 3 and 5](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=3) (file pp. 3–4)
+- add-words:
+    id: cal.1960-01-01.laos-2
+    after: 'Four Lao dignitaries attend: the President of the King''s Council, the President of the National Assembly, Phoui Sananikone and General Sounthone.'
+    words: The dean of the corps, the French Ambassador, Gassouin, speaks for the chiefs of mission. He honors the memory of the late King and offers the corps' sympathy. He calls 1959 a year of trial for Laos, in which its people showed calm and dignity, and says the United Nations, answering its appeal, has declared itself ready to give it the widest help. Dark hours are still to be feared, he says, but the chiefs of mission trust that 1960 will open an era of calm and prosperity. He adds de Gaulle's wishes for the King's health and happiness.
+    text: Heurtematte to Hammarskjöld, Vientiane, Jan. 1, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [para. 8 and enclosure no. 5](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=11)
+- add-words:
+    id: cal.1960-01-01.laos-2
+    after: In reply he says the future of a small nation cannot be cloudless, but that with its mind set on peace at home and abroad Laos may hope to see the clouds of hatred and peril disperse.
+    words: 'By Heurtematte''s account the King''s speech is short and without political content: holding the audience on Jan. 1 shows that Laos is part of the international community, most of which begins its year that day, but Laos will keep the Buddhist year.'
+    text: Heurtematte to Hammarskjöld, Vientiane, Jan. 1, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [paras. 3 and 5](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=3)
 - add:
     entry:
       id: cal.1960-01-01.laos-7
       when: Jan. 1
       date: '1960-01-01'
       thread: laos
-      time_range: &id001
+      time_range:
       - 1959-12-31T23:00Z
       - 1960-01-01T05:00Z
       time_band: morning
       time_zone: Asia/Vientiane
       range_basis: record
-      place: vientiane
-      c: At the informal gathering after the King's New Year audience, the King tells Tuomioja and others around him, in general terms, that it is a tenet of Buddhism that a man who has made a mistake should admit it. Tuomioja takes it as a hint at the crisis of the last days. By the American Ambassador's account the King is said to have demanded that the National Assembly and Phoui admit that their reading of the Constitution and the Electoral Law on the Assembly's mandate was wrong.
-      n: 'Tuomioja to Hammarskjöld, Vientiane, Jan. 1, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [para. 4](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=3) (file pp. 3–4; the American Ambassador''s account is hearsay given in the letter). See [[cal.1960-01-01.laos-2]]. Names: Savang Vatthana, Tuomioja, Phoui. Check: the day the King made the demand the American Ambassador reports.'
+      c: At the informal gathering after the New Year audience the King, in general and philosophical terms, tells Heurtematte and others around him that it is a tenet of Buddhism that one who has made a mistake should admit it. Heurtematte takes it as a hint at the crisis of the last few days, in which, by the American Ambassador's account, the King is said to have demanded that the National Assembly and Phoui admit that their reading of the Constitution and the Electoral Law on the Assembly's mandate was wrong.
+      n: 'Heurtematte to Hammarskjöld, Vientiane, Jan. 1, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [para. 4](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=3) (file pp. 3–4). See [[cal.1960-01-01.laos-2]]. Names: Savang Vatthana, Heurtematte, Smith, Phoui. Check: the day of the demand the American Ambassador reports.'
       tags:
       - name:savang-vatthana
-      - name:tuomioja-sakari-severi
+      - name:mr-heurtematte
+      - name:smith-horace-h
       - name:phoui-sananikone
 - add:
     entry:
@@ -46,13 +60,14 @@ ops:
       when: Jan. 1
       date: '1960-01-01'
       thread: laos
-      time_range: *id001
+      time_range:
+      - 1959-12-31T23:00Z
+      - 1960-01-01T05:00Z
       time_band: morning
       time_zone: Asia/Vientiane
       range_basis: record
-      place: vientiane
-      c: At the same gathering the President of the King's Council tells Jakhelln that the Council unanimously held its mandate to have expired on Dec. 25, 1959. He says a new government should come into being within a week at most, and hopes sooner.
-      n: 'Tuomioja to Hammarskjöld, Vientiane, Jan. 1, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [para. 6](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=4) (file p. 4). The letter does not name him; the *Lao Presse* of Dec. 29 (enclosure no. 4, file p. 9) names the President of the King''s Council as Kou Abhay. See [[cal.1960-01-01.laos-7]]. Names: Kou Abhay, Jakhelln. Check: that he is Kou Abhay.'
+      c: At the informal gathering after the New Year audience the President of the King's Council tells Jakhelln that the Council unanimously held that its mandate expired under the Constitution on Dec. 25, 1959, and that a new government will probably come into being within a week at most; he hopes sooner.
+      n: 'Heurtematte to Hammarskjöld, Vientiane, Jan. 1, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [para. 6](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=4) (file p. 4). The letter does not name him; the *Lao Presse* of Dec. 29 (the letter''s enclosure no. 4, [file p. 9](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=9)) names the President of the King''s Council as Kou Abhay. Names: Kou Abhay, Jakhelln. Check: that he is Kou Abhay.'
       tags:
       - name:kou-abhay
       - name:carl-j-jakhelln
@@ -62,15 +77,72 @@ ops:
       when: Jan. 1
       date: '1960-01-01'
       thread: laos
-      time_range: *id001
+      time_range:
+      - 1959-12-31T23:00Z
+      - 1960-01-01T05:00Z
       time_band: morning
       time_zone: Asia/Vientiane
       range_basis: record
-      place: vientiane
-      c: In short private talks with the diplomats at the New Year audience, Tuomioja finds the British, American and French most unhappy with the King's action against the Phoui government, some of them shocked.
-      n: Tuomioja to Hammarskjöld, Vientiane, Jan. 1, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [para. 7](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=4) (file p. 4; Tuomioja's impression).
+      c: In short private talks with the diplomats at the New Year audience Heurtematte finds them most unhappy, particularly the American, British and French, some even shocked at the King's action against the Phoui government.
+      n: 'Heurtematte to Hammarskjöld, Vientiane, Jan. 1, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [para. 7](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=4) (file p. 4). Names: Heurtematte, Phoui.'
       tags:
-      - name:tuomioja-sakari-severi
+      - name:mr-heurtematte
+      - name:phoui-sananikone
+- add:
+    entry:
+      id: cal.1960-01-02.laos-16
+      when: Jan. 2
+      date: '1960-01-02'
+      thread: laos
+      also:
+      - united-nations
+      c: A rumour said to come from Phoui Sananikone's circle has it that the Secretary-General has sent the King a message on the importance of keeping to constitutional democratic principle.
+      n: 'Heurtematte and Jakhelln to Hammarskjöld, Jan. 4, 1960, in Cordier to Hammarskjöld, cable 29, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=4) ("Rumour allegedly originating Phoui Sananikone circles circulated 2 January"). Names: Phoui. Check: that such a message was sent.'
+      tags:
+      - name:phoui-sananikone
+- edit:
+    id: cal.1960-01-03.laos-2
+    base: 58dc0cbf
+    set:
+      n: '[FRUS 1958–60, XVI, doc. 320](https://history.state.gov/historicaldocuments/frus1958-60v16/d320) (Smith''s telegram 1911, 5 p.m.: "at Sounthone''s 1530 this afternoon"; what Gassouin planned to say). Heurtematte and Jakhelln to Hammarskjöld, Jan. 4, 1960, in Cordier to Hammarskjöld, cable 29, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file pp. 3–4](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=3) (the call "afternoon 3 January", with Sounthone and Phoumi "together"; what Gassouin told "two Generals" and what they answered). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-01-03.laos]]. Names: Gassouin, Sounthone, Phoumi. Check: the message has Gassouin see two generals, Sounthone and Phoumi, and gives no hour; Smith''s telegram has Sounthone and at least two of the other four generals, at 3:30 p.m.'
+      tags:
+      - name:gassouin-olivier
+      - name:sounthone
+      - name:phoumi-nosavan
+- add-words:
+    id: cal.1960-01-03.laos-2
+    after: end
+    words: 'By the message of Heurtematte and Jakhelln, he tells the generals that his government has instructed him to draw the King''s attention to this: given its international importance, Laos cannot take certain steps, even internal ones, without weighing their effects abroad, and SEATO''s machinery would not act automatically if Laos fell into international difficulties through its own conduct. Asked whether the army''s responsibilities cover administration, Phoumi says they do, and that a new government will come into being in the next four or five days. Gassouin says he wishes an audience with the King, and Sounthone says he will bring it to the King''s knowledge.'
+    text: Heurtematte and Jakhelln to Hammarskjöld, Jan. 4, 1960, in Cordier to Hammarskjöld, cable 29, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file pp. 3–4](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=3)
+- edit:
+    id: cal.1960-01-03.laos-4
+    base: 7f8a71fe
+    set:
+      n: '[FRUS 1958–60, XVI, doc. 320](https://history.state.gov/historicaldocuments/frus1958-60v16/d320) (Smith''s telegram 1911, 5 p.m.: "Colleagues meeting my residence 1800 hours to learn results"). Heurtematte and Jakhelln to Hammarskjöld, Jan. 4, 1960, in Cordier to Hammarskjöld, cable 29, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file pp. 3–4](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=3) (the meeting held, with the French and British Ambassadors and the Australian chargé, "which we were invited participate"; what the four governments agreed). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-01-03.laos]]. The order: after [[cal.1960-01-03.laos-2]], the meeting to learn its results. Names: Smith, Gassouin, Heurtematte, Jakhelln.'
+      tags:
+      - name:smith-horace-h
+      - name:gassouin-olivier
+      - name:mr-heurtematte
+      - name:carl-j-jakhelln
+    settles:
+    - 'Check: the record gives the meeting as arranged, not as held.'
+- add-words:
+    id: cal.1960-01-03.laos-4
+    after: end
+    words: Heurtematte and Jakhelln are invited and take part. Australia, France, Britain and the United States agree that the dean should say he wishes to see the King, to give those governments' views on the international consequences the present situation may have.
+    text: Heurtematte and Jakhelln to Hammarskjöld, Jan. 4, 1960, in Cordier to Hammarskjöld, cable 29, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file pp. 3–4](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=3)
+- add:
+    entry:
+      id: cal.1960-01-03.laos-10
+      when: Jan. 3
+      date: '1960-01-03'
+      thread: laos
+      c: During the chiefs of mission's meeting at Smith's residence Phoui asks the dean urgently by telephone for a statement of what he means to say to the King.
+      n: 'Heurtematte and Jakhelln to Hammarskjöld, Jan. 4, 1960, in Cordier to Hammarskjöld, cable 29, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=4) ("During meeting at American Ambassador''s word, Phoui was requesting urgently by telephone"). See [[cal.1960-01-03.laos-4]]. Names: Smith, Phoui.'
+      tags:
+      - name:smith-horace-h
+      - name:phoui-sananikone
+      - name:gassouin-olivier
 - add:
     entry:
       id: cal.1960-01-03.laos-9
@@ -78,38 +150,82 @@ ops:
       date: '1960-01-03'
       thread: laos
       time_range:
-      - 1960-01-03T09:00Z
+      - 1960-01-03T05:00Z
       - 1960-01-03T11:00Z
       time_band: afternoon
       time_zone: Asia/Vientiane
       range_basis: record
-      place: vientiane
-      c: The King leaves Vientiane for Luang Prabang in the late afternoon.
-      n: 'Heurtematte and Jakhelln to Hammarskjöld, relayed by Cordier, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [p. 2](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=4) ("in late afternoon had left for Luang Prabang"). Names: Savang Vatthana. Check: the day, which the message gives only by the context of Jan. 3, and the time of the audience of Jan. 4 at Vientiane ([[cal.1960-01-04.laos-6]]).'
+      c: By the message of Heurtematte and Jakhelln, the King leaves for Luang Prabang in the late afternoon.
+      n: 'Heurtematte and Jakhelln to Hammarskjöld, Jan. 4, 1960, in Cordier to Hammarskjöld, cable 29, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=4) ("King, who in late afternoon had left for Luang Prabang"; the message is dated Jan. 4 and tells the meeting of Jan. 3). Names: Savang Vatthana. Check: the departure, which no other record read gives. The King''s audiences of Jan. 4, the generals'' in the morning ([[cal.1960-01-04.laos-10]]) and Gassouin''s at 10 a.m. ([[cal.1960-01-04.laos-6]]), have no place on the pages read; the King writes Sounthone from the Royal Palace at Vientiane on Jan. 6.'
       tags:
       - name:savang-vatthana
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-01-04.laos-14
       when: Jan. 4
       date: '1960-01-04'
       thread: laos
-      place: geneva
       also:
       - united-nations
       - soviet-union
+      place: geneva
       time_range:
       - 1960-01-04T05:00Z
       - 1960-01-04T11:00Z
       time_band: morning
       time_zone: Europe/Zurich
       range_basis: record
-      c: At Geneva Tuomioja is approached in the morning by the Soviet permanent delegate, who conveys the Soviet Foreign Minister's view that his presence in Geneva is important. He cables Cordier that he leaves that day and arrives at Bangkok on Wednesday morning.
-      n: 'Tuomioja to Cordier, Geneva, Jan. 4, 1960, incoming code cable UNGVA 3, "Confidential" (Hammarskjöld papers, Royal Library, Stockholm), [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=4); Cordier to Hammarskjöld, Jan. 8, 1960, [p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) (the message at first misread as "Laos"). See [[cal.1960-01-07.laos-13]]. Names: Tuomioja, Cordier, Gromyko. Check: the delegate''s name, which the cable does not give; the cable calls the Foreign Minister''s view "that my presence here important".'
+      c: At Geneva the Soviet permanent delegate approaches Tuomioja in the morning and conveys Gromyko's view that Tuomioja's presence in Geneva is important.
+      n: 'Tuomioja to Cordier, Geneva, Jan. 4, 1960, incoming code cable UNGVA 3 (Hammarskjöld papers, Royal Library, Stockholm), [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=4) ("approached this morning by USSR permanent delegate conveying view of USSR Minister Foreign Affairs that my presence here important"); Cordier to Hammarskjöld, New York, Jan. 8, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [p. 1](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) (the Foreign Minister named as Gromyko; Tuomioja''s reply that he meant Geneva). Names: Tuomioja, Gromyko. Check: the delegate''s name, which neither gives.'
+      tags:
+      - name:tuomioja-sakari-severi
+      - name:gromyko-andrei
+- add:
+    entry:
+      id: cal.1960-01-04.laos-17
+      when: Jan. 4
+      date: '1960-01-04'
+      thread: laos
+      also:
+      - united-nations
+      place:
+      - geneva
+      - new-york-city
+      c: Tuomioja cables Cordier from Geneva that he leaves that day and arrives at Bangkok on Wednesday morning. For the Secretary-General's information he reports the Soviet delegate's approach, in words that put Gromyko's view as "that my presence here important".
+      n: 'Tuomioja to Cordier, Geneva, Jan. 4, 1960, incoming code cable UNGVA 3, "Confidential" (Hammarskjöld papers, Royal Library, Stockholm), [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=4). See [[cal.1960-01-04.laos-14]]. Names: Tuomioja, Cordier, Gromyko.'
       tags:
       - name:tuomioja-sakari-severi
       - name:cordier-andrew-w
       - name:gromyko-andrei
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-01-04.laos-18
+      when: Jan. 4
+      date: '1960-01-04'
+      thread: laos
+      also:
+      - united-nations
+      place: geneva
+      c: Tuomioja leaves Geneva by air for Laos, by way of Bangkok.
+      n: 'Tuomioja to Cordier, Jan. 4, 1960, cable UNGVA 3 (Hammarskjöld papers, Royal Library, Stockholm), [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=4) ("Am leaving today arriving Bangkok Wednesday morning"); Cordier to Hammarskjöld, New York, Jan. 8, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [p. 1](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) ("the day he left for Laos"; "already in the air"). See [[cal.1960-01-04.laos-17]]. Names: Tuomioja.'
+      tags:
+      - name:tuomioja-sakari-severi
+- add:
+    entry:
+      id: cal.1960-01-04.laos-19
+      when: Jan. 4
+      date: '1960-01-04'
+      thread: laos
+      also:
+      - united-nations
+      place: new-york-city
+      c: On receiving Tuomioja's cable Cordier tries at once to telephone him, but Tuomioja is already in the air. Cordier takes the cable's "here" for "there", and reads the Soviet advice as that Tuomioja's presence in Laos is important.
+      n: 'Cordier to Hammarskjöld, New York, Jan. 8, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [p. 1](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) ("Immediately upon receipt I tried to get him by telephone"). See [[cal.1960-01-04.laos-17]]. Names: Cordier, Tuomioja.'
+      tags:
+      - name:cordier-andrew-w
+      - name:tuomioja-sakari-severi
 - add:
     entry:
       id: cal.1960-01-04.laos-15
@@ -118,19 +234,48 @@ ops:
       thread: laos
       also:
       - united-nations
-      place: new-york-city
-      c: Cordier cables Hammarskjöld at Brazzaville the message of Heurtematte and Jakhelln from Vientiane. The country has been without a government since Dec. 31; the five senior officers, Sounthone first and Phoumi the real power, have taken over order and security. The message reports Gassouin's talk with Sounthone and Phoumi on Jan. 3 and the meeting at the American Ambassador's residence that evening, which Heurtematte and Jakhelln were invited to take part in. It says the French Ambassador pressed for a message from the Secretary-General to the King on constitutional democratic principle; they answered that the move should come from the interested Foreign Ministers, and note a rumour from Phoui's circle on Jan. 2 that such a message had been sent. It adds that Hanoi radio has stepped up anti-Laos propaganda for three days and that Heurtematte means to put off his departure until Tuomioja arrives.
-      n: 'Cordier to Hammarskjöld, Jan. 4, 1960, outgoing cable marked 29, "to go in code" (Hammarskjöld papers, Royal Library, Stockholm), [pp. 3–5](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=3) (file p. 3 "4 Jan. 1960 AWCordier/dg"; the message dated Jan. 4). See [[cal.1960-01-03.laos-2]], [[cal.1960-01-03.laos-4]]. Names: Cordier, Hammarskjöld, Heurtematte, Jakhelln, Sounthone, Phoumi, Gassouin, Phoui. Check: the hour; the cable sets Hammarskjöld''s Brazzaville address, not the day he received it.'
+      place:
+      - vientiane
+      - brazzaville
+      c: Heurtematte and Jakhelln report from Vientiane to Hammarskjöld. Laos has been without a government since Dec. 31; its five senior officers, Sounthone first but Phoumi the real power, have taken over order and security. They give the results of Gassouin's call on Sounthone and Phoumi and of the chiefs of mission's meeting at Smith's residence, which they attended; Gassouin's urging of a message from the Secretary-General to the King, and their answer; a rumour of Jan. 2 that such a message had been sent; and Hanoi radio's stepped-up propaganda. Heurtematte means to put off his departure until Tuomioja arrives.
+      n: 'Heurtematte and Jakhelln to Hammarskjöld, Jan. 4, 1960, in Cordier to Hammarskjöld, cable 29, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file pp. 3–5](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=3) (the message dated Jan. 4; Cordier''s cable dated Jan. 4, sent to Hammarskjöld at Brazzaville "on assumption Hannah has rejoined you"). See [[cal.1960-01-03.laos-2]], [[cal.1960-01-03.laos-4]]. Names: Heurtematte, Jakhelln, Hammarskjöld, Sounthone, Phoumi, Gassouin, Smith, Tuomioja. Check: the hour; the message calls the meeting of Jan. 3 "tonight".'
       tags:
-      - name:cordier-andrew-w
       - name:mr-heurtematte
       - name:carl-j-jakhelln
+      - name:hammarskjold-dag
       - name:sounthone
       - name:phoumi-nosavan
       - name:gassouin-olivier
-      - name:phoui-sananikone
-      - ok:fields-time
-      - ok:fields-place
+      - name:smith-horace-h
+      - name:tuomioja-sakari-severi
+- add:
+    entry:
+      id: cal.1960-01-04.laos-20
+      when: By Jan. 4
+      date: '1960-01-04'
+      thread: laos
+      also:
+      - vietnam-hanoi
+      place: hanoi
+      c: Hanoi radio has stepped up its propaganda against Laos over the last three days, Heurtematte and Jakhelln report.
+      n: 'Heurtematte and Jakhelln to Hammarskjöld, Jan. 4, 1960, in Cordier to Hammarskjöld, cable 29, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file p. 5](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=5) ("Hanoi radio reportedly stepping up anti Laos propaganda last three days"). Names: Heurtematte, Jakhelln. Check: the days, and the broadcasts.'
+      tags:
+      - name:mr-heurtematte
+      - name:carl-j-jakhelln
+- add:
+    entry:
+      id: cal.1960-01-04.laos-21
+      when: By Jan. 4
+      date: '1960-01-04'
+      thread: laos
+      also:
+      - united-nations
+      c: Gassouin presses Heurtematte and Jakhelln for a message from the Secretary-General to the King on the importance of keeping to constitutional democratic principle, which he says would usefully influence the King. They answer that the move ought to come from the Foreign Ministers of the governments concerned.
+      n: 'Heurtematte and Jakhelln to Hammarskjöld, Jan. 4, 1960, in Cordier to Hammarskjöld, cable 29, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file p. 4](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=4) ("French Ambassador strongly stressed"). Names: Gassouin, Heurtematte, Jakhelln. Check: the day; the message tells it after the chiefs of mission''s meeting of Jan. 3 ([[cal.1960-01-03.laos-4]]), and it may have been said there.'
+      tags:
+      - name:gassouin-olivier
+      - name:mr-heurtematte
+      - name:carl-j-jakhelln
 - add:
     entry:
       id: cal.1960-01-04.laos-16
@@ -139,10 +284,13 @@ ops:
       thread: laos
       also:
       - united-nations
-      c: 'J. F. Engers sends Hammarskjöld a note on the Laotian situation. He says Katay''s death upset the balance of power, that the constitutional question is a screen for a struggle between the army and the CDNI on one side and the moderates on the other, and that the situation has worsened: the fall of Souvanna Phouma was the first step, that of Phoui the second, and control of the government by the army and activist groups would be the third. He doubts that the United States will bring its influence to bear against the army and the anti-Communists, and says the extensive United Nations aid plans depend on the posture the new government takes toward its neighbour.'
-      n: 'Engers to the Secretary-General, interoffice memorandum, "The Laotian Situation", Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [pp. 3–4](https://weburn.kb.se/handskrifter/555/004351555,7000004.pdf#page=3). Names: Engers, Hammarskjöld, Souvanna Phouma. Check: the letters "CDIN", which the memorandum has for the CDNI; the memorandum''s "army of Khampan" in para. 4, which may be a misprint.'
+      place: new-york-city
+      c: 'J. F. Engers sends Hammarskjöld a note on the Laotian situation. Katay''s death has upset the balance of power, as he feared, and the constitutional question is a screen for a struggle for power between the army and the CDNI on one side and the moderates on the other. The elections, if held, will not be free in the Western sense and are meant to remove the opposition from the National Assembly. What matters is who controls the trial: the army would likely take a hard line, while Phoui and the moderates might put the case off indefinitely. Souvanna Phouma''s removal was the first step, Phoui''s fall the second, and control of the government by the army and activist groups would be the third; the United States approved the first, not the others. Whether it will bring its influence to bear against the ultras is in doubt, for it is tempted to rationalize rather than counter the army and the anti-communism it has built up. The extensive United Nations aid plans now being prepared depend on the new government''s posture toward its neighbour.'
+      n: 'Engers to the Secretary-General, interoffice memorandum, "The Laotian Situation", Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file pp. 3–4](https://weburn.kb.se/handskrifter/555/004351555,7000004.pdf#page=3). Names: Hammarskjöld, Katay Don Sasorith, Phoui, Souvanna Phouma. Check: the trial, which the memorandum does not name; its "the army of Khampan or both" (para. 4), which may be a slip for "the army or Khamphan"; the memorandum writes CDIN for the CDNI.'
       tags:
       - name:hammarskjold-dag
+      - name:katay-don-sasorith
+      - name:phoui-sananikone
       - name:souvanna-phouma
 - add:
     entry:
@@ -150,21 +298,24 @@ ops:
       when: Jan. 7
       date: '1960-01-07'
       thread: laos
-      place: new-york-city
       also:
       - united-nations
+      place:
+      - new-york-city
+      - vientiane
       time_range:
-      - 1960-01-07T14:00Z
-      - 1960-01-07T22:00Z
-      time_band: workday daytime
+      - 1960-01-07T11:00Z
+      - 1960-01-07T17:00Z
+      time_band: morning
       time_zone: America/New_York
-      range_basis: kind
-      c: Cordier cables Tuomioja at Vientiane (no. 12). He has put Tuomioja's cable of the 20th before the Secretary-General, and asks him to confirm whether the Soviet Foreign Minister's message meant Geneva or Laos, and, if Geneva, why the intervention. He tells Heurtematte that his January plans are satisfactory and that Hammarskjöld will see him at Tangier on Jan. 26, and tells Jakhelln that a departure on Jan. 13 seems too early and that Gaillard is likely to replace him.
-      n: 'Cordier to Tuomioja, Vientiane, Jan. 7, 1960, outgoing code cable no. 12 (Hammarskjöld papers, Royal Library, Stockholm), [file p. 5](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=5). Names: Cordier, Tuomioja, Heurtematte, Jakhelln. Check: "your 20", which the cable does not date, and the replacement''s name, which the cable gives only as "likely Gaillard".'
+      range_basis: record
+      c: 'Cordier cables Tuomioja at Vientiane (no. 12). He thanks him for his cable no. 20, which goes to the Secretary-General, and finds the local press''s handling of the message rather extraordinary. Read exactly, Tuomioja''s cable from Geneva means that a certain Foreign Minister sets great store by his presence at Geneva; Cordier had taken "here" for "there", meaning Laos, and asks him to confirm, and if Geneva, why the intervention. To Heurtematte: his January plans are satisfactory, and Hammarskjöld will be glad to see him at Tangier on Jan. 26. To Jakhelln: Jan. 13 seems a bit early to leave; a replacement, likely Gaillard, is being hurried; thanks for staying beyond the six weeks first set.'
+      n: 'Cordier to Tuomioja, Vientiane, Jan. 7, 1960, outgoing code cable no. 12 (Hammarskjöld papers, Royal Library, Stockholm), [file p. 5](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=5) (copies to the Secretary-General, Bunche and Engers); Cordier to Hammarskjöld, New York, Jan. 8, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [p. 1](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) ("yesterday morning sent a cable to Tuomioja"). To check: Tuomioja''s cable no. 20, which the file does not hold. Names: Cordier, Tuomioja, Heurtematte, Hammarskjöld, Jakhelln. Check: who Gaillard is.'
       tags:
       - name:cordier-andrew-w
       - name:tuomioja-sakari-severi
       - name:mr-heurtematte
+      - name:hammarskjold-dag
       - name:carl-j-jakhelln
 - add:
     entry:
@@ -172,35 +323,50 @@ ops:
       when: Jan. 7
       date: '1960-01-07'
       thread: laos
-      place: new-york-city
       also:
       - united-nations
+      place: new-york-city
       time_range:
       - 1960-01-07T17:00Z
       - 1960-01-07T19:00Z
       time_band: workday midday
       time_zone: America/New_York
       range_basis: kind
-      c: At lunch Anatole tells Cordier that Tuomioja ought not to be away from Geneva, or not for long, lest he jeopardize his position there. Cordier says the spring session of the Economic Commission for Europe is on April 20 and that Tuomioja means to visit Moscow, London and Paris in late March or early April.
-      n: 'Cordier to Hammarskjöld, Jan. 8, 1960, [p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) ("yesterday"; Hammarskjöld papers, Royal Library, Stockholm). Names: Cordier, Tuomioja. Check: Anatole''s surname, which the letter does not give.'
+      c: 'At lunch, talking of Laos with Cordier, Anatole says Tuomioja ought not to be away from Geneva, or not for long, lest he "jeopardize" his position there. Cordier explains the needs of Geneva and of Laos: the spring session of the Economic Commission for Europe is on Apr. 20, and Tuomioja, its Executive Secretary, means to visit Moscow, London and Paris in late March or early April.'
+      n: 'Cordier to Hammarskjöld, New York, Jan. 8, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [p. 1](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) ("Anatole at lunch yesterday"). Names: Cordier, Tuomioja. Check: Anatole''s surname, which the letter does not give.'
       tags:
       - name:cordier-andrew-w
       - name:tuomioja-sakari-severi
 - add:
     entry:
-      id: cal.1960-01-08.laos-16
-      when: Jan. 8
-      date: '1960-01-08'
+      id: cal.1960-01-07.laos-15
+      when: Jan. 7
+      date: '1960-01-07'
       thread: laos
-      place: vientiane
       also:
       - united-nations
-      c: Tuomioja replies to Cordier's cable of Jan. 7 that the Soviet Foreign Minister's message referred to Geneva and not to Laos.
-      n: 'Cordier to Hammarskjöld, Jan. 8, 1960, [p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) ("This morning I received his reply"; Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-01-07.laos-13]]. Names: Tuomioja, Cordier. Check: the reply''s text and number, which the letter says are attached; the file does not hold them.'
+      place: new-york-city
+      c: 'Engers sends Hammarskjöld clippings on Laos: a *New York Times* editorial he calls typical, "no praise intended", and a Neo Lao Hak Xat statement whose royalist tone he finds noteworthy. He notes that the State Department''s statement on Laos was carried by the *Washington Post* but not reported in the New York papers; the *Neue Zürcher Zeitung* and *Le Monde* printed it.'
+      n: 'Engers to the Secretary-General, interoffice memorandum, "Laos", Jan. 7, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000006.pdf#page=3). Names: Hammarskjöld. Check: which Neo Lao Hak Xat statement, and that the State Department''s statement is the spokesman''s of Jan. 4 ([[cal.1960-01-04.laos-5]]); the clippings wait for a reader.'
+      tags:
+      - name:hammarskjold-dag
+- add:
+    entry:
+      id: cal.1960-01-08.laos-16
+      when: By Jan. 8
+      date: '1960-01-08'
+      thread: laos
+      also:
+      - united-nations
+      place:
+      - vientiane
+      - new-york-city
+      c: Tuomioja replies to Cordier's cable no. 12 that Gromyko's advice referred to Geneva, not to Laos.
+      n: 'Cordier to Hammarskjöld, New York, Jan. 8, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [p. 1](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) ("This morning I received his reply ... which confirms that Gromyko referred to Geneva and not Laos"). See [[cal.1960-01-07.laos-13]]. Names: Tuomioja, Cordier, Gromyko. Check: the day; the reply''s text and number, which the letter says are attached and the file does not hold.'
       tags:
       - name:tuomioja-sakari-severi
       - name:cordier-andrew-w
-      - ok:fields-place
+      - name:gromyko-andrei
 - add:
     entry:
       id: cal.1960-01-08.laos-17
@@ -209,30 +375,50 @@ ops:
       thread: laos
       also:
       - united-nations
+      place: new-york-city
       time_range:
       - 1960-01-08T14:00Z
       - 1960-01-08T22:00Z
       time_band: workday daytime
       time_zone: America/New_York
       range_basis: kind
-      place: new-york-city
-      c: Cordier writes Hammarskjöld, at Brazzaville, that he misread Tuomioja's message from Geneva, taking "here" for "there" and the advice as to go to Laos. He says the reply now turns the Soviet attitude toward Tuomioja's role in a different direction, that Tuomioja's term in Laos may be shorter, and that he might return to Geneva in early March instead of late March.
-      n: 'Cordier to Hammarskjöld, Jan. 8, 1960, [p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) (the year corrected by hand from 1959; Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-01-08.laos-16]]. Names: Cordier, Hammarskjöld, Tuomioja. Check: the place where Hammarskjöld received it; the letter does not give an address.'
+      c: 'Cordier writes Hammarskjöld that he misread Tuomioja''s cable from Geneva; he had thought the Russians would have gone to New York rather than to Tuomioja at Geneva. Tuomioja''s reply puts quite a different turn on the Soviet attitude toward his role, and may call for a shorter term in Laos: he might return to Geneva in early March instead of late March, overlapping with Zellweger.'
+      n: 'Cordier to Hammarskjöld, New York, Jan. 8, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [p. 1](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) (the year corrected by hand from 1959). Names: Cordier, Hammarskjöld, Tuomioja, Zellweger. Check: that he is the Zellweger who represents the Secretary-General in Laos in May 1960.'
       tags:
       - name:cordier-andrew-w
       - name:hammarskjold-dag
       - name:tuomioja-sakari-severi
+      - name:zellweger
+- add:
+    entry:
+      id: cal.1960-01-08.united-nations-2
+      when: Jan. 8
+      date: '1960-01-08'
+      thread: united-nations
+      place: new-york-city
+      time_range:
+      - 1960-01-08T17:00Z
+      - 1960-01-08T19:00Z
+      time_band: workday midday
+      time_zone: America/New_York
+      range_basis: kind
+      c: Cordier gives a small informal luncheon for Tommy Burns in his apartment.
+      n: 'Cordier to Hammarskjöld, New York, Jan. 8, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [p. 1](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) (the postscript: "I am having a little informal luncheon for Tommy Burns in the apartment today"). Names: Cordier. Check: who Tommy Burns is; the letter gives no more.'
+      tags:
+      - name:cordier-andrew-w
 - add:
     entry:
       id: cal.1960-01-08.laos-18
       when: Jan. 8
       date: '1960-01-08'
       thread: laos
-      place: vientiane
       also:
       - united-nations
-      c: Phoui telegraphs Hammarskjöld from Vientiane, thanking him for his friendly wishes, which he finds particularly precious now, and returning his wishes. He says he will go on defending, within his means and with the help of all the kingdom's friends, the policy of peace and international cooperation.
-      n: 'Telegrams to the Secretary-General from the ex-Prime Minister, the Foreign Minister and the incoming Prime Minister, [p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000009.pdf#page=3) (Hammarskjöld papers, Royal Library, Stockholm) (item A, "Vientiane, 8 January 1960"). See [[cal.1960-01-08.laos-13]]. Names: Phoui, Hammarskjöld. Check: that the wishes are Hammarskjöld''s telegram of [[cal.1960-01-08.laos-13]]; the telegram does not say.'
+      place:
+      - vientiane
+      - new-york-city
+      c: Phoui, the former Prime Minister, telegraphs Hammarskjöld his thanks for his friendly wishes, which are particularly precious to him now, and returns them. He says he will go on defending, within his means but without fail, and with the help of all the kingdom's friends, the policy of peace and international cooperation.
+      n: 'Telegrams to the Secretary-General from the ex-Prime Minister, the Foreign Minister and the incoming Prime Minister (Laos) (Hammarskjöld papers, Royal Library, Stockholm), [file p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000009.pdf#page=3) (item A, "Vientiane, 8 January 1960"). Names: Phoui, Hammarskjöld. Check: the wishes Phoui answers, which the file does not hold.'
       tags:
       - name:phoui-sananikone
       - name:hammarskjold-dag
@@ -242,11 +428,13 @@ ops:
       when: Jan. 8
       date: '1960-01-08'
       thread: laos
-      place: vientiane
       also:
       - united-nations
-      c: 'Khamphan telegraphs Hammarskjöld that, on his return to the Foreign Ministry, he gives the unchanged bases of the royal government''s policy: at home national reconciliation, attachment to democratic principles and the people''s part in national recovery; abroad neutrality, cooperation within the United Nations and respect for the international agreements Laos has signed. He says that tendentious readings of recent events show Laos as wanting to break its democratic ties, which is false: the aim was attachment to legality and the keeping of democracy.'
-      n: 'Telegrams to the Secretary-General from the ex-Prime Minister, the Foreign Minister and the incoming Prime Minister, [p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000009.pdf#page=3) (Hammarskjöld papers, Royal Library, Stockholm) (item B, "Vientiane, 8 January 1960"). See [[cal.1960-01-08.laos-13]]. Names: Khamphan, Hammarskjöld.'
+      place:
+      - vientiane
+      - new-york-city
+      c: 'Khamphan, glad to have Hammarskjöld''s cable, telegraphs him on his return to the Foreign Ministry the unchanged bases of the royal government''s policy: at home national reconciliation, attachment to democratic principles and all levels of the people taking part in national recovery; abroad neutrality, cooperation within the United Nations and respect for the international agreements Laos has signed. Tendentious readings of recent events show Laos as wanting to break its democratic ties, which is false: the aim was attachment to legality and the keeping of democracy.'
+      n: 'Telegrams to the Secretary-General from the ex-Prime Minister, the Foreign Minister and the incoming Prime Minister (Laos) (Hammarskjöld papers, Royal Library, Stockholm), [file p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000009.pdf#page=3) (item B, "Vientiane, 8 January 1960"; "Heureux avoir reçu votre cable"). See [[cal.1960-01-08.laos-13]]. Names: Khamphan, Hammarskjöld.'
       tags:
       - name:khamphan-panya
       - name:hammarskjold-dag
@@ -256,47 +444,70 @@ ops:
       when: Jan. 13
       date: '1960-01-13'
       thread: laos
-      place: vientiane
       also:
       - united-nations
-      c: Kou Abhay, President of the Council, telegraphs Hammarskjöld that, on taking the government in hand at the King's express wish, he recalls their talks at Vientiane. He hopes the royal government may count on the United Nations aid plan, to which it gives its full agreement. He says Laos wants to live in peace with all its neighbours and to give itself wholly to peaceful work.
-      n: 'Telegrams to the Secretary-General from the ex-Prime Minister, the Foreign Minister and the incoming Prime Minister, [p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000009.pdf#page=3) (Hammarskjöld papers, Royal Library, Stockholm) (item C, "Vientiane, 13 January 1960", pp. 3–4; signed Kou Abhay, Président du Conseil). Names: Kou Abhay, Hammarskjöld.'
+      place:
+      - vientiane
+      - new-york-city
+      c: Kou Abhay, the new Prime Minister, telegraphs Hammarskjöld that as he takes the kingdom's affairs in hand, at the King's express wish, he recalls their talks at Vientiane and Hammarskjöld's friendly understanding of Laos's problems. He hopes the government, which remembers with gratitude the help the United Nations gave it before, may count on the aid plan the United Nations has in view, to which it now gives its full agreement. Laos wants to live in peace with all its neighbours and give itself wholly to peaceful work, with the help of its friends and above all the United Nations.
+      n: 'Telegrams to the Secretary-General from the ex-Prime Minister, the Foreign Minister and the incoming Prime Minister (Laos) (Hammarskjöld papers, Royal Library, Stockholm), [file pp. 3–4](https://weburn.kb.se/handskrifter/555/004351555,7000009.pdf#page=3) (item C, "Vientiane, 13 January 1960"; signed "Kou Abhay, Président du Conseil"). Names: Kou Abhay, Hammarskjöld.'
       tags:
       - name:kou-abhay
       - name:hammarskjold-dag
-- edit:
-    id: cal.1960-01-03.laos-2
-    base: 58dc0cbf
-    kind: reword
-    set:
-      c: Gassouin, the French Ambassador and dean of the diplomatic corps, sees Sounthone and at least two other generals at 3:30 p.m. He is to ask whether a royal ordinance gives the army the powers of government, and if not on what Sounthone's authority rests; to pass a request for a substantive audience with the King; to tell them France fears SEATO might not answer an appeal provoked by purely internal developments; and to press the British, Australian and American colleagues' concern over drastic changes in Lao policy. By the message of Heurtematte and Jakhelln he sees Sounthone and Phoumi together. Asked whether the army's responsibilities also cover administration, Phoumi says they do, and that a new government will come into being in the next four or five days. Gassouin says he wishes an audience with the King, and Sounthone says he will bring it to the King's knowledge.
-      n: '[FRUS 1958–60, XVI, doc. 320](https://history.state.gov/historicaldocuments/frus1958-60v16/d320) (Smith''s telegram 1911, 5 p.m.: "at Sounthone''s 1530 this afternoon"; what Gassouin planned to say). Heurtematte and Jakhelln to Hammarskjöld, relayed by Cordier, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [pp. 1–2](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=3) (the call "afternoon 3 January", after a letter that morning from Sounthone; what Phoumi and Sounthone answered). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-01-03.laos]]. Names: Gassouin, Phoumi. Check: the message puts the call "afternoon 3 January" with Sounthone and Phoumi "together", and names no other general nor an hour; Smith''s telegram gives 3:30 p.m.'
+- add:
+    entry:
+      id: cal.1960-01-13.united-nations-3
+      when: Jan. 13
+      date: '1960-01-13'
+      thread: united-nations
+      place: zurich
+      time_range:
+      - 1960-01-13T04:00Z
+      - 1960-01-13T07:00Z
+      time_band: early morning
+      time_zone: Europe/Zurich
+      range_basis: kind
+      c: Max Beer, in a long review article on the United Nations in the *Neue Zürcher Zeitung*, asks how long the wise and discreet intervention of a Secretary-General, whose goodwill and diplomatic skill now hide the Organization's weaknesses, can make up for the inability of one organ or another to reach useful decisions.
+      n: 'Engers to the Secretary-General, interoffice memorandum, "The situation in Laos", Jan. 15, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [para. 4](https://weburn.kb.se/handskrifter/555/004351555,7000010.pdf#page=3) (file p. 3; the article quoted, in German). To check: the article, *Neue Zürcher Zeitung*, Jan. 13, 1960.'
+      tags: []
+- add:
+    entry:
+      id: cal.1960-01-15.laos-2
+      when: By Jan. 15
+      date: '1960-01-15'
+      thread: laos
+      also:
+      - united-nations
+      c: At a lunch, seated next to de Breuvery, Engers hears that the FAO has an "excellent" report on Laos, made by a field team late in 1958.
+      n: 'Engers to the Secretary-General, Jan. 15, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [para. 2](https://weburn.kb.se/handskrifter/555/004351555,7000010.pdf#page=3) (file p. 3). Check: the day of the lunch; who de Breuvery is.'
       tags:
-      - name:gassouin-olivier
-      - name:phoumi-nosavan
-- edit:
-    id: cal.1960-01-03.laos-4
-    base: 7f8a71fe
-    kind: reword
-    set:
-      c: The British, French, Australian and U.S. chiefs of mission meet at Smith's residence at 6 p.m. to hear the results of Gassouin's call on the generals. Heurtematte and Jakhelln are invited and take part. Australia, France, Britain and the United States agree that the dean should say he wishes to see the King, to give those governments' views on the international consequences of the situation. During the meeting Phoumi is asking urgently by telephone for a statement from the dean of what he means to say to the King.
-      n: '[FRUS 1958–60, XVI, doc. 320](https://history.state.gov/historicaldocuments/frus1958-60v16/d320) (Smith''s telegram 1911, 5 p.m.: "Colleagues meeting my residence 1800 hours to learn results"). Heurtematte and Jakhelln to Hammarskjöld, relayed by Cordier, Jan. 4, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [pp. 1–2](https://weburn.kb.se/handskrifter/555/004351555,7000003.pdf#page=3) ("information was given us tonight at meeting American Ambassador''s residence ... which we were invited participate"; the meeting held). Made public: FRUS 1958–60, XVI (1992). See [[cal.1960-01-03.laos]]. The order: after [[cal.1960-01-03.laos-2]], the meeting to learn its results. Names: Smith, Gassouin, Heurtematte, Jakhelln, Phoumi. Check: the message does not say what answer Phoumi was given.'
+      - ok:fields-time
+- add:
+    entry:
+      id: cal.1960-01-15.laos
+      when: Jan. 15
+      date: '1960-01-15'
+      thread: laos
+      also:
+      - united-nations
+      place: new-york-city
+      c: 'Engers to Hammarskjöld: no significant developments since his last note; Tuomioja''s letter of Jan. 8 speaks for itself. He has read the FAO field team''s report on Laos of late 1958 and agrees it is excellent, but very little has been done on it; the United Nations might now prod the FAO on the basis of its own report, and Hammarskjöld might mention it to Heurtematte. He encloses press and broadcast reports and Heurtematte''s statement at Bangkok, and quotes Max Beer''s article on the United Nations in the *Neue Zürcher Zeitung* of Jan. 13.'
+      n: 'Engers to the Secretary-General, interoffice memorandum, "The situation in Laos", Jan. 15, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [file p. 3](https://weburn.kb.se/handskrifter/555/004351555,7000010.pdf#page=3) (the report FAO/59/2/938; Heurtematte''s statement TA/830). See [[cal.1960-01-15.laos-2]], [[cal.1960-01-13.united-nations-3]]. Names: Hammarskjöld, Tuomioja, Heurtematte. Check: the enclosures, which wait for a reader.'
       tags:
-      - name:smith-horace-h
-      - name:gassouin-olivier
+      - name:hammarskjold-dag
+      - name:tuomioja-sakari-severi
       - name:mr-heurtematte
-      - name:carl-j-jakhelln
-      - name:phoumi-nosavan
-    settles:
-    - 'Check: the record gives the meeting as arranged, not as held.'
 - check:
     id: cal.1960-01-04.laos-6
-    text: 'Check: the message of Heurtematte and Jakhelln of Jan. 4 says the King ''in late afternoon'' of Jan. 3 had left for Luang Prabang ([[cal.1960-01-03.laos-9]]); the place and the hour of the audience of Jan. 4 at 10 a.m. may differ from the line.'
+    text: 'Check: the place. The message of Heurtematte and Jakhelln of Jan. 4 has the King leave for Luang Prabang in the late afternoon of Jan. 3 ([[cal.1960-01-03.laos-9]]); FRUS gives the hour of this audience, not its place.'
+- check:
+    id: cal.1960-01-04.laos-10
+    text: 'Check: the place. The message of Heurtematte and Jakhelln of Jan. 4 has the King leave for Luang Prabang in the late afternoon of Jan. 3 ([[cal.1960-01-03.laos-9]]); communiqué no. 12 is signed at Vientiane but does not say where the King received the generals.'
 - follows:
     id: cal.1960-01-01.laos-7
     add:
     - cal.1960-01-01.laos-2
-    basis: Tuomioja to Hammarskjöld, Jan. 1, 1960, para. 4 ("the informal gathering which followed the formal audience")
+    basis: Heurtematte to Hammarskjöld, Vientiane, Jan. 1, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [para. 4](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=3) ("the informal gathering which followed the formal audience")
 - follows:
     id: cal.1960-01-01.laos-8
     add:
@@ -306,14 +517,35 @@ ops:
     add:
     - cal.1960-01-01.laos-2
 - follows:
+    id: cal.1960-01-03.laos-10
+    add:
+    - cal.1960-01-03.laos-4
+- follows:
+    id: cal.1960-01-04.laos-17
+    add:
+    - cal.1960-01-04.laos-14
+- follows:
+    id: cal.1960-01-04.laos-18
+    add:
+    - cal.1960-01-04.laos-17
+- follows:
+    id: cal.1960-01-04.laos-19
+    add:
+    - cal.1960-01-04.laos-18
+- follows:
     id: cal.1960-01-08.laos-17
     add:
     - cal.1960-01-08.laos-16
 - follows:
-    id: cal.1960-01-08.laos-18
-    add:
-    - cal.1960-01-08.laos-13
-- follows:
     id: cal.1960-01-08.laos-19
     add:
     - cal.1960-01-08.laos-13
+- follows:
+    id: cal.1960-01-08.united-nations-2
+    add:
+    - cal.1960-01-08.laos-17
+    basis: 'Cordier to Hammarskjöld, New York, Jan. 8, 1960 (Hammarskjöld papers, Royal Library, Stockholm), [p. 1](https://weburn.kb.se/handskrifter/555/004351555,7000008.pdf#page=3) (the postscript: "I am having a little informal luncheon ... today")'
+- follows:
+    id: cal.1960-01-15.laos
+    add:
+    - cal.1960-01-15.laos-2
