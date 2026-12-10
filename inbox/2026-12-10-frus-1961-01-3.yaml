@@ -1023,8 +1023,8 @@ ops:
       date: '1961-01-26'
       thread: italy
       place: washington
-      c: Rusk receives the Italian Ambassador, Brosio, with the Minister, Perrone-Capano, and Blue, for a survey of Italian problems. Brosio says Foreign Minister Segni may visit the U.S. during the General Assembly meeting beginning in March and hopes to meet Rusk informally. Rusk would like to see him, but on a very informal basis; he would give him lunch.
-      n: 'Memorandum of Conversation, [FRUS 1961–63, XIII: West Europe and Canada, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278) (Jan. 26, 1961, 4:30 p.m.; Department of State, Central Files, 611.65/1–2661; drafted by Blue, approved in S Feb. 4). Made public: FRUS 1961–63, XIII (1994). Names: Rusk, Brosio, Perrone-Capano, Blue, Segni.'
+      c: 'Rusk receives Brosio, the Italian Ambassador, with Perrone-Capano, the Minister, and Blue, 4:30 p.m., for a review of Italian questions. Rusk: the new administration hopes for the closest relations with Italy.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XIII: West Europe and Canada, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278) (Jan. 26, 1961, 4:30 p.m.; Department of State, Central Files, 611.65/1–2661; drafted by Blue, approved in S Feb. 4). Made public: FRUS 1961–63, XIII (1994). Names: Rusk, Brosio, Perrone-Capano, Blue.'
       time: 1961-01-26T21:30Z
       time_zone: America/New_York
       tags:
@@ -1032,7 +1032,22 @@ ops:
       - name:brosio-manlio-g
       - name:carlo-perrone-capano
       - name:blue-william-l
+- add:
+    entry:
+      id: cal.1961-01-26.italy-3
+      when: Jan. 26
+      date: '1961-01-26'
+      thread: italy
+      place: washington
+      part_of: cal.1961-01-26.italy
+      c: 'Brosio: Segni may visit the U.S. during the General Assembly session beginning in March and hopes to see Rusk informally. Rusk would like to see him, very informally, lest a formal visit start a chain reaction, and would give him lunch.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XIII: West Europe and Canada, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278) (Jan. 26, 1961, 4:30 p.m.; no record of a Segni–Rusk meeting found, n.1). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-01-26.italy]]. Names: Brosio, Segni, Rusk.'
+      time: 1961-01-26T21:30Z
+      time_zone: America/New_York
+      tags:
+      - name:brosio-manlio-g
       - name:segni-antonio
+      - name:rusk-dean
 - add:
     entry:
       id: cal.1961-01-26.italy-2
@@ -1043,6 +1058,8 @@ ops:
       also:
       - europe-and-the-alliance
       part_of: cal.1961-01-26.italy
+      follows:
+      - cal.1961-01-26.italy-3
       c: 'Brosio on South Tyrol: Italy will come to the Milan talks with Austria in a spirit of cooperation within the Gruber–de Gasperi agreement and negotiate generously, but will allow no separatism between the Italian and German communities and deplores racialism in the issue; it asks only U.S. understanding and support, and thanks it for its support at the last General Assembly. Rusk hopes the Milan talks are fruitful, would be more comfortable without such a problem between two friends, and sees no reason to change the U.S. position on Alto Adige.'
       n: 'Memorandum of Conversation, [FRUS 1961–63, XIII: West Europe and Canada, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278) (Jan. 26, 1961, 4:30 p.m.; Department of State, Central Files, 611.65/1–2661; drafted by Blue, approved in S Feb. 4). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-01-26.italy]]. Names: Brosio, Rusk.'
       time: 1961-01-26T21:30Z
@@ -1078,7 +1095,7 @@ ops:
       follows:
       - cal.1961-01-26.european-community
       c: 'Brosio: Segni''s communication of Jan. 25 says Spaak''s decision to resign may depend on the Washington talks on consultation within NATO. Italy hopes he stays, since he would be hard to replace, and would regret publicity that he left over political consultation; Segni hopes the U.S. will discourage it. Rusk has private information to the contrary. Resignation would be unfortunate, but the U.S. cannot commit itself without knowing Spaak''s conditions; no blank check, and no reservation about him.'
-      n: 'Memorandum of Conversation, [FRUS 1961–63, XIII: West Europe and Canada, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278) (Jan. 26, 1961, 4:30 p.m.; Department of State, Central Files, 611.65/1–2661; drafted by Blue, approved in S Feb. 4). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-01-26.italy]]. Names: Brosio, Segni, Spaak, Rusk.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XIII: West Europe and Canada, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278) (Jan. 26, 1961, 4:30 p.m.; Department of State, Central Files, 611.65/1–2661; drafted by Blue, approved in S Feb. 4). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-01-26.italy]]; [[cal.1961-01-25.europe-and-the-alliance]]. Names: Brosio, Segni, Spaak, Rusk.'
       time: 1961-01-26T21:30Z
       time_zone: America/New_York
       tags:
@@ -1108,6 +1125,48 @@ ops:
       - name:stevenson-adlai-e
 - add:
     entry:
+      id: cal.1961-01-25.europe-and-the-alliance
+      when: Jan. 25
+      date: '1961-01-25'
+      thread: europe-and-the-alliance
+      also:
+      - italy
+      c: 'Segni to Brosio, by message: Spaak''s decision to resign may depend on the Washington talks on consultation within NATO; Segni hopes the U.S. will discourage the resignation. The word came, Brosio thinks, from the Italian Mission in Paris.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XIII: West Europe and Canada, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278) (Jan. 26, 1961: "a communication of January 25 from his Foreign Minister"). Made public: FRUS 1961–63, XIII (1994). Names: Segni, Brosio, Spaak. Check: the form of the communication.'
+      tags:
+      - name:segni-antonio
+      - name:brosio-manlio-g
+      - name:spaak-paul-henri
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1961-01-26.europe-and-the-alliance-britain-4
+      when: By Jan. 26
+      date: '1961-01-26'
+      thread: europe-and-the-alliance-britain
+      also:
+      - europe-and-the-alliance
+      place: london
+      c: Home tells Parliament the new administration means to continue its predecessor's policy on nuclear arms for NATO, by an A.P. report Brosio cites; Rusk cannot believe he said it.
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XIII: West Europe and Canada, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278) (Jan. 26, 1961). Made public: FRUS 1961–63, XIII (1994). Names: Home, Brosio, Rusk. Check: the day and words, in the Lords'' debates.'
+      tags:
+      - name:douglas-home-alec
+      - name:brosio-manlio-g
+      - name:rusk-dean
+- add:
+    entry:
+      id: cal.1960-06-23.europe-and-the-alliance
+      when: June 23
+      date: '1960-06-23'
+      thread: europe-and-the-alliance
+      also:
+      - italy
+      c: Austria asks that the General Assembly put the question of the "Austrian minority in Italy" on its agenda.
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XIII: West Europe and Canada, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278), n.2. Made public: FRUS 1961–63, XIII (1994). Check: where the request was made.'
+      tags:
+      - ok:fields-place
+- add:
+    entry:
       id: cal.1961-01-27.italy
       when: Jan. 27–28
       date: '1961-01-27'
@@ -1127,36 +1186,24 @@ ops:
       place:
       - london
       - washington
-      c: Macmillan writes President-elect Kennedy, six pages, on the major problems facing their two countries, and proposes a meeting with the President.
-      n: 'Message From Prime Minister Macmillan to President Kennedy, [FRUS 1961–63, XIII: West Europe and Canada, doc. 379](https://history.state.gov/historicaldocuments/frus1961-63v13/d379), n.1 (Department of State, Presidential Correspondence: Lot 66 D 204). Made public: Macmillan, *Pointing the Way* (London, 1972), 309–12. See [[cal.1961-01-26.europe-and-the-alliance-britain]]. Names: Macmillan, Kennedy.'
+      c: Macmillan writes President-elect Kennedy, six pages, on the chief problems facing their two countries, and proposes a meeting.
+      n: 'Message From Prime Minister Macmillan to President Kennedy, [FRUS 1961–63, XIII: West Europe and Canada, doc. 379](https://history.state.gov/historicaldocuments/frus1961-63v13/d379), n.1 (Department of State, Presidential Correspondence: Lot 66 D 204). Made public: Macmillan, *Pointing the Way* (1972), 309–12, as FRUS cites it. To check: [[w.macmillan-pointing-the-way-1959]], 309–12. Names: Macmillan, Kennedy.'
       tags:
       - name:macmillan-harold
       - name:kennedy-john-f
 - add:
     entry:
-      id: cal.1961-01-26.europe-and-the-alliance-britain
-      when: By Jan. 26
-      date: '1961-01-26'
+      id: cal.1961-01-20.europe-and-the-alliance-britain
+      when: By Jan. 20
+      date: '1961-01-20'
       thread: europe-and-the-alliance-britain
+      also:
+      - defense
       place:
       - washington
       - london
-      c: 'Kennedy replies to Macmillan''s letter of Dec. 19: he agrees on the need for a meeting, but further exchanges should wait until after his inauguration.'
-      n: 'Message From Prime Minister Macmillan to President Kennedy, [FRUS 1961–63, XIII: West Europe and Canada, doc. 379](https://history.state.gov/historicaldocuments/frus1961-63v13/d379), n.1 (Department of State, Presidential Correspondence: Lot 66 D 204). Made public: FRUS 1961–63, XIII (1994). See [[cal.1960-12-19.europe-and-the-alliance-britain]]. Names: Kennedy, Macmillan. Check: the day; the record gives none.'
-      tags:
-      - name:kennedy-john-f
-      - name:macmillan-harold
-- add:
-    entry:
-      id: cal.1961-01-26.europe-and-the-alliance-britain-2
-      when: By Jan. 26
-      date: '1961-01-26'
-      thread: europe-and-the-alliance-britain
-      place:
-      - washington
-      - london
-      c: 'Kennedy to Macmillan, by message sent through Rusk: the Anglo-American understandings on consultation before the use of nuclear weapons and on the use of bases in the United Kingdom continue; he suggests they communicate about them right after his inauguration.'
-      n: 'Message From Prime Minister Macmillan to President Kennedy, [FRUS 1961–63, XIII: West Europe and Canada, doc. 379](https://history.state.gov/historicaldocuments/frus1961-63v13/d379) (Jan. 26, 1961: "your recent message, sent through Mr. Rusk"). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-01-26.europe-and-the-alliance-britain-3]]. Names: Kennedy, Macmillan, Rusk. Check: the day and the form of the message; the record gives neither.'
+      c: 'Kennedy to Macmillan, in reply to his Dec. 19 letter, by a message sent through Rusk: a meeting is needed, but further exchanges should wait until after the inauguration. The Anglo-American understandings on consultation before the use of nuclear weapons and on the use of bases in Britain continue; they should communicate on them right after it.'
+      n: 'Message From Prime Minister Macmillan to President Kennedy, [FRUS 1961–63, XIII: West Europe and Canada, doc. 379](https://history.state.gov/historicaldocuments/frus1961-63v13/d379) (Jan. 26, 1961: "your recent message, sent through Mr. Rusk"; the reply, n.1, Department of State, Presidential Correspondence: Lot 66 D 204). Made public: FRUS 1961–63, XIII (1994). See [[cal.1960-12-19.europe-and-the-alliance-britain]]. Names: Kennedy, Macmillan, Rusk. Check: the day and form of the message; FRUS sets the reply at the words "your recent message," and Kennedy asks to communicate after his inauguration, so before Jan. 20.'
       tags:
       - name:kennedy-john-f
       - name:macmillan-harold
@@ -1173,7 +1220,7 @@ ops:
       also:
       - defense
       c: 'Macmillan to Kennedy, in answer: the Anglo-American understandings began in wartime collaboration on the atomic bomb and the liberation of Europe, were developed by successive administrations, and underlie Britain''s defense policy and planning. He hopes Kennedy will accept the arrangements and their principles and renew in his own name the personal assurances given by Eisenhower and Truman.'
-      n: 'Message From Prime Minister Macmillan to President Kennedy, [FRUS 1961–63, XIII: West Europe and Canada, doc. 379](https://history.state.gov/historicaldocuments/frus1961-63v13/d379) (Jan. 26, 1961; Department of State, Presidential Correspondence: Lot 66 D 204; Top Secret). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-01-26.europe-and-the-alliance-britain-2]]; [[cal.1961-02-06.europe-and-the-alliance-britain]]. Names: Macmillan, Kennedy, Eisenhower, Truman.'
+      n: 'Message From Prime Minister Macmillan to President Kennedy, [FRUS 1961–63, XIII: West Europe and Canada, doc. 379](https://history.state.gov/historicaldocuments/frus1961-63v13/d379) (Jan. 26, 1961; Department of State, Presidential Correspondence: Lot 66 D 204; Top Secret). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-01-20.europe-and-the-alliance-britain]]. Names: Macmillan, Kennedy, Eisenhower, Truman.'
       tags:
       - name:macmillan-harold
       - name:kennedy-john-f
@@ -1202,25 +1249,10 @@ ops:
       place: washington
       also:
       - defense
-      c: 'The Joint Chiefs to McNamara, "Reassessment of the Military Importance of CENTO to the United States": CENTO is a vital link in the collective security system around the Communist bloc''s periphery, Iran is its soft spot, and loss of Iran would destroy CENTO, wedge NATO from SEATO, threaten Western access to Middle East oil and expose the Middle East, South Asia and Africa to Soviet penetration.'
-      n: 'Memorandum From the Joint Chiefs of Staff to Secretary of Defense McNamara, [FRUS 1961–63, XVII: Near East, 1961–1962, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v17/d4) (¶¶1–2, which restate the views of that memorandum, dated Oct. 10, 1960; Washington National Records Center, RG 330, OSD Files: FRC 64 A 2382). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-01-26.middle-east]]. Names: McNamara. Check: the memorandum itself, which is not printed; a note dates another paper July 6, 1960 (FRUS 1958–60, XII, 680–88).'
+      c: 'The Joint Chiefs to Gates, the Secretary of Defense, on CENTO''s military importance: CENTO a vital link in the collective security system around the Communist bloc''s periphery, Iran its soft spot. Loss of Iran would destroy CENTO, wedge NATO from SEATO, threaten Western access to Middle East oil and open the Middle East, South Asia and Africa to Soviet penetration.'
+      n: 'Memorandum From the Joint Chiefs of Staff to Secretary of Defense McNamara, [FRUS 1961–63, XVII: Near East, 1961–1962, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v17/d4) (Jan. 26, 1961, ¶¶1–2, restating the memorandum of Oct. 10, 1960, not printed; Washington National Records Center, RG 330, OSD Files: FRC 64 A 2382). Made public: FRUS 1961–63, XVII (1994). See [[cal.1960-07-06.middle-east]]. Names: Gates.'
       tags:
-      - name:mcnamara-robert-s
-- add:
-    entry:
-      id: cal.1961-01-26.middle-east
-      when: Jan. 26
-      date: '1961-01-26'
-      thread: middle-east
-      place: washington
-      also:
-      - defense
-      c: 'The Joint Chiefs to McNamara on Iran: CENTO is the vital link and Iran its soft spot, and loss of Iran would destroy CENTO and threaten Middle East oil. The Shah''s government faces inflation, a failing land reform, Soviet subversion and long-deferred elections, and he fears the fate of the governments overthrown in Korea and Turkey. NSC 6010 supports him but would let the U.S. disassociate if he seemed likely to fall; the Chiefs find political guidance too general for military contingency planning. Any successor, Communist or not, would be less Western-oriented, so the Shah''s government should be supported by all appropriate means, with plans for a pro-Western successor, a regency or a friendly faction. They ask McNamara to send the Secretary of State a memorandum asking for further courses of action.'
-      n: 'Memorandum From the Joint Chiefs of Staff to Secretary of Defense McNamara, [FRUS 1961–63, XVII: Near East, 1961–1962, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v17/d4) (JCSM-27–61, Jan. 26, 1961; Washington National Records Center, RG 330, OSD Files: FRC 64 A 2382; Top Secret; the proposed memorandum attached, not printed). Made public: FRUS 1961–63, XVII (1994). See [[cal.1960-10-10.middle-east-2]]. Names: Lemnitzer, McNamara, Shah.'
-      tags:
-      - name:lemnitzer-lyman-l
-      - name:mcnamara-robert-s
-      - name:pahlavi-mohammed-reza
+      - name:gates-thomas-s-jr
 - add:
     entry:
       id: cal.1961-01-30.middle-east
@@ -1229,7 +1261,7 @@ ops:
       thread: middle-east
       place: washington
       c: Lemnitzer tells Rusk of his concern about the situation in Iran.
-      n: 'Memorandum From the Joint Chiefs of Staff to Secretary of Defense McNamara, [FRUS 1961–63, XVII: Near East, 1961–1962, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v17/d4), n.4 (Department of State, PPS Files: Lot 67 D 548, Iran 1958–1961). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-01-26.middle-east]]. Names: Lemnitzer, Rusk.'
+      n: 'Memorandum From the Joint Chiefs of Staff to Secretary of Defense McNamara, [FRUS 1961–63, XVII: Near East, 1961–1962, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v17/d4), n.4 (Department of State, PPS Files: Lot 67 D 548, Iran 1958–1961). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-01.middle-east]]. Names: Lemnitzer, Rusk.'
       tags:
       - name:lemnitzer-lyman-l
       - name:rusk-dean
@@ -1240,10 +1272,11 @@ ops:
       date: '1961-02-06'
       thread: middle-east
       place: washington
-      c: Bowles, by memorandum, records that he has directed the Bureau of Near Eastern and South Asian Affairs to prepare a brief summary of Iran's current internal political situation.
-      n: 'Memorandum From the Joint Chiefs of Staff to Secretary of Defense McNamara, [FRUS 1961–63, XVII: Near East, 1961–1962, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v17/d4), n.4 (Department of State, PPS Files: Lot 67 D 548, Iran 1958–1961). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-01-30.middle-east]]. Names: Bowles.'
+      c: Bowles, by memorandum to Jones, directs the Bureau of Near Eastern and South Asian Affairs to prepare a brief summary of Iran's internal political situation.
+      n: 'Memorandum From the Joint Chiefs of Staff to Secretary of Defense McNamara, [FRUS 1961–63, XVII: Near East, 1961–1962, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v17/d4), n.4 (Department of State, PPS Files: Lot 67 D 548, Iran 1958–1961). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-01-30.middle-east]]. Names: Bowles, Jones.'
       tags:
       - name:bowles-chester
+      - name:jones-g-lewis
 - add:
     entry:
       id: cal.1961-02-11.middle-east
@@ -1285,10 +1318,8 @@ ops:
       - washington
       also:
       - united-nations
-      c: 'Hammarskjöld, in a memorandum to the U.S. Mission: developments in the Congo, above all the announced withdrawals of the UAR, Morocco and Indonesia, call for early reassessment of the UN operation. If withdrawals go on without sizable new contributions, or Ghana withdraws, the Security Council must publicly reassess; a complete withdrawal would be most serious. He asks a strenuous U.S. diplomatic effort: encourage Senegal, Mexico and others asked for troops; intervene with Ghana against withdrawal; clarify U.S. policy; use U.S. influence to avoid, through overt Belgian operations, the implication that the West sees the only solution in Kasavubu''s regime; and consider a discreet approach to Moscow, whose interest he sees signs of in taking the Congo out of East–West contention.'
-      n: 'Telegram From the Mission to the United Nations to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 12](https://history.state.gov/historicaldocuments/frus1961-63v20/d12) (telegram 2009, Jan. 26, 1961, 7 p.m.; Department of State, Central Files, 770G.00/1–2661; verbatim text of the memorandum received "today"; Secret; Priority; signed Noyes). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-25.congo-3]]. Names: Hammarskjöld, Kasavubu.'
-      time: 1961-01-27T00:00Z
-      time_zone: America/New_York
+      c: 'Hammarskjöld, in a memorandum to the U.S. Mission: developments in the Congo, above all the announced withdrawals of the UAR, Morocco and Indonesia, call for early reassessment of the UN operation. If withdrawals go on without sizable new contributions, or Ghana withdraws, the Security Council must publicly reassess; a complete withdrawal would be most serious. He asks a strenuous U.S. diplomatic effort: encourage Senegal, Mexico and others asked for troops; intervene with Ghana against withdrawal; clarify U.S. policy; use U.S. influence against overt Belgian operations implying the West sees the only solution in Kasavubu''s regime; and consider a discreet approach to Moscow, whose interest he sees signs of in taking the Congo out of East–West contention.'
+      n: 'Telegram From the Mission to the United Nations to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 12](https://history.state.gov/historicaldocuments/frus1961-63v20/d12) (telegram 2009, Jan. 26, 1961, 7 p.m.; Department of State, Central Files, 770G.00/1–2661; verbatim text of the memorandum received "today"; Secret; Priority; signed Noyes). Made public: FRUS 1961–63, XX (1994). See [[cal.1960-12-07.congo-9]]; [[cal.1961-01-25.congo-3]]. Names: Hammarskjöld, Kasavubu.'
       tags:
       - name:hammarskjold-dag
       - name:kasavubu-joseph
@@ -1331,7 +1362,7 @@ ops:
       thread: congo
       place: new-york-city
       c: Stevenson meets Hammarskjöld briefly.
-      n: 'Memorandum of Conversation, [FRUS 1961–63, XX: Congo Crisis, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v20/d11), n.2 (reported in telegram 2000 from USUN, Jan. 24; Department of State, Central Files, 304.11/1–2461). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-25.congo-4]]. Names: Stevenson, Hammarskjöld.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XX: Congo Crisis, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v20/d11), n.2 (reported in telegram 2000 from USUN, Jan. 24; Department of State, Central Files, 304.11/1–2461). Made public: FRUS 1961–63, XX (1994). Names: Stevenson, Hammarskjöld.'
       tags:
       - name:stevenson-adlai-e
       - name:hammarskjold-dag
@@ -1361,7 +1392,7 @@ ops:
       date: '1961-01-26'
       thread: congo
       place: washington
-      c: 'State Department ad hoc meeting on Congo policy: Hare, Satterthwaite, Governor Williams, Stevenson, Harriman, Ambassador Yost, Cleveland, and officers of AF, IO, EUR and INR. The next meeting is set for Monday, Jan. 30, at 2:30 p.m.'
+      c: 'State Department ad hoc meeting on Congo policy: Hare, Satterthwaite, Governor Williams, Stevenson, Harriman, Ambassador Yost, Cleveland, and officers of AF, IO, EUR and INR.'
       n: 'Memorandum of Conversation, [FRUS 1961–63, XX: Congo Crisis, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v20/d11) (Jan. 26, 1961; Department of State, Central Files, 770G.00/1–2661; drafted by Ruchti). Made public: FRUS 1961–63, XX (1994). Names: Hare, Satterthwaite, G. Williams, Stevenson, Harriman, Yost, Cleveland.'
       tags:
       - name:hare-raymond-a
@@ -1409,14 +1440,45 @@ ops:
       part_of: cal.1961-01-26.congo-3
       follows:
       - cal.1961-01-26.congo-5
-      c: 'On the AF draft''s statement that the U.S. faces isolation and the Soviets gain support: IO argues the U.S. is not isolated, citing General Assembly votes to seat the Kasavubu delegation; AF answers that Africans see Lumumba as the only legitimate government while the U.S. backs Kasavubu, and hold Mobutu in poor view. Agreed that the U.S. should make clear it does not support Belgium''s tactics in backing Mobutu. Wallner: Belgian policy needs clearer footing; Herz: Belgian military support, lately white troops, flows to Katanga and Africans think the U.S. acquiesces; Woodruff: Belgian military plans are far advanced. Agreed a stable, legalized Congolese government and a recalled Parliament are desirable, though Parliament is open to bribes and threats; Lumumba is the key, and likely to try rabble-rousing for a radical policy; Africans do not fear Communism, a view deplored.'
-      n: 'Memorandum of Conversation, [FRUS 1961–63, XX: Congo Crisis, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v20/d11) (Jan. 26, 1961; Department of State, Central Files, 770G.00/1–2661; drafted by Ruchti). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-26.congo-3]]. Names: Wallner, Herz, Woodruff, Lumumba, Mobutu, Kasavubu.'
+      c: 'On the AF draft''s claim that the U.S. faces isolation as the Soviets gain: IO cites the Assembly''s votes to seat Kasavubu''s delegation; AF answers that Africans hold Lumumba''s the only legitimate government and think poorly of Mobutu. Agreed, at Stevenson''s question, to make clear the U.S. does not back Belgium''s support of Mobutu. Wallner: policy toward Belgium needs clearer footing. Herz: Belgian military support, lately white troops, flows to Katanga, and Africans think the U.S. acquiesces; Woodruff: Belgian military plans are far advanced.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XX: Congo Crisis, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v20/d11) (Jan. 26, 1961; Department of State, Central Files, 770G.00/1–2661; drafted by Ruchti). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-26.congo-3]]. Names: Kasavubu, Lumumba, Mobutu, Stevenson, Wallner, Herz, Woodruff.'
       tags:
-      - name:wallner-woodruff
-      - name:herz-martin-f
+      - name:kasavubu-joseph
       - name:lumumba-patrice
       - name:mobutu-joseph-d
-      - name:kasavubu-joseph
+      - name:stevenson-adlai-e
+      - name:wallner-woodruff
+      - name:herz-martin-f
+- add:
+    entry:
+      id: cal.1961-01-26.congo-11
+      when: Jan. 26
+      date: '1961-01-26'
+      thread: congo
+      place: washington
+      part_of: cal.1961-01-26.congo-3
+      follows:
+      - cal.1961-01-26.congo-6
+      c: 'Stevenson: Hammarskjöld expects a Security Council meeting the week of Jan. 30 on Mali''s complaint for the Casablanca powers, and advises the U.S. to keep quiet and let the Africans fight there. Sisco doubts a new resolution is needed; the old ones give latitude enough.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XX: Congo Crisis, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v20/d11) (Jan. 26, 1961; Department of State, Central Files, 770G.00/1–2661; drafted by Ruchti). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-26.congo-3]]. See [[cal.1961-01-26.congo-2]]. Names: Stevenson, Hammarskjöld, Sisco.'
+      tags:
+      - name:stevenson-adlai-e
+      - name:hammarskjold-dag
+      - name:sisco-joseph-j
+- add:
+    entry:
+      id: cal.1961-01-26.congo-12
+      when: Jan. 26
+      date: '1961-01-26'
+      thread: congo
+      place: washington
+      part_of: cal.1961-01-26.congo-3
+      follows:
+      - cal.1961-01-26.congo-11
+      c: 'On Congolese politics: a stable, legal government and a recalled Parliament agreed desirable, though members are open to bribes and threats. Lumumba the key: since his imprisonment, the danger of rabble-rousing for a radical policy; violently anti-U.N. and anti-U.S. after failing in July to win Western support. Africans, it is agreed, do not fear Communism, a view deplored.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XX: Congo Crisis, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v20/d11) (Jan. 26, 1961; Department of State, Central Files, 770G.00/1–2661; drafted by Ruchti). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-26.congo-3]]. Names: Lumumba.'
+      tags:
+      - name:lumumba-patrice
 - add:
     entry:
       id: cal.1961-01-26.congo-7
@@ -1426,13 +1488,11 @@ ops:
       place: washington
       part_of: cal.1961-01-26.congo-3
       follows:
-      - cal.1961-01-26.congo-6
-      c: 'Points agreed for Stevenson''s press conference of Jan. 27: U.S. Congo policy stays within the UN framework; the U.S. will strongly oppose aid to the Congo outside it; it wishes the Congolese Round Table Conference success and awaits the Conciliation Commission''s efforts; it has confidence in the Secretary-General''s handling of troops for UNOC. They are telephoned to USUN. Stevenson also says Hammarskjöld expects a Security Council meeting the week of Jan. 30 on Mali''s complaint for the Casablanca powers, and advises the U.S. to stay quiet and let the Africans fight there; Sisco doubts a new resolution is needed.'
-      n: 'Memorandum of Conversation, [FRUS 1961–63, XX: Congo Crisis, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v20/d11) (Jan. 26, 1961; Department of State, Central Files, 770G.00/1–2661; drafted by Ruchti). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-26.congo-3]]. See [[cal.1961-01-27.congo-3]]; [[cal.1961-01-26.congo-2]]. Names: Stevenson, Hammarskjöld, Sisco.'
+      - cal.1961-01-26.congo-12
+      c: 'Points agreed for Stevenson''s press conference of Jan. 27, telephoned to USUN: U.S. Congo policy stays within the U.N. framework; strong opposition to aid outside it; success wished to the Congolese Round Table Conference; hope in the Conciliation Commission; confidence in the Secretary-General''s handling of troops for UNOC.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XX: Congo Crisis, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v20/d11) (Jan. 26, 1961; Department of State, Central Files, 770G.00/1–2661; drafted by Ruchti). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-26.congo-3]]. Names: Stevenson.'
       tags:
       - name:stevenson-adlai-e
-      - name:hammarskjold-dag
-      - name:sisco-joseph-j
 - add:
     entry:
       id: cal.1961-01-26.congo-8
@@ -1443,18 +1503,20 @@ ops:
       part_of: cal.1961-01-26.congo-3
       follows:
       - cal.1961-01-26.congo-7
-      c: 'Cleveland asks what realistic alternatives there are to IO''s suggestion to "continue to do what we are doing, only better." Penfield: approach Nehru and ask the British to talk to the Nigerians. Hare: to get a new Congolese government that works with the UN, keeps foreign powers out and keeps its security forces, the U.S. must mobilize other African states; it is losing the Afro-Asians through the Cold War, the Belgians and the Lumumba–Kasavubu quarrel, and if it cannot rely on them must try to split them or turn to the Belgians. Williams doubts IO''s course, which has had little success. Cargo: follow the Round Table Conference, then roll back Gizenga, then close UN–Congolese cooperation. Sanger: assume a truly independent Congo; the UN should seal off Belgian and Soviet aid. Satterthwaite: Lumumba would probably have to attend, and might be outmaneuvered; Gizenga cannot be included.'
-      n: 'Memorandum of Conversation, [FRUS 1961–63, XX: Congo Crisis, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v20/d11) (Jan. 26, 1961; Department of State, Central Files, 770G.00/1–2661; drafted by Ruchti). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-26.congo-3]]. Names: Cleveland, Penfield, Hare, G. Williams, Cargo, Sanger, Satterthwaite, Lumumba, Gizenga.'
+      c: 'Cleveland asks what alternatives there are to IO''s "continue to do what we are doing, only better." Penfield: approach Nehru; ask the British to talk to the Nigerians. Hare: the U.S. is losing the Afro-Asians, through the Cold War, the Belgians and the Lumumba–Kasavubu quarrel; failing them, it must split them or turn to the Belgians. Williams doubts IO''s course. Cargo: the Round Table Conference, then rolling back Gizenga, then U.N.–Congolese cooperation. Sanger: the U.N. to seal off Belgian and Soviet aid. Gizenga, it is agreed, cannot be included; Satterthwaite: Lumumba would probably have to attend.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XX: Congo Crisis, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v20/d11) (Jan. 26, 1961; Department of State, Central Files, 770G.00/1–2661; drafted by Ruchti). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-26.congo-3]]. Names: Cleveland, Penfield, Nehru, Hare, Lumumba, Kasavubu, G. Williams, Cargo, Gizenga, Sanger, Satterthwaite.'
       tags:
       - name:cleveland-harland
       - name:penfield-james-k
+      - name:nehru-jawaharlal
       - name:hare-raymond-a
+      - name:lumumba-patrice
+      - name:kasavubu-joseph
       - name:williams-g-mennen
       - name:cargo-william-i
+      - name:gizenga-antoine
       - name:sanger-richard-h
       - name:satterthwaite-joseph-c
-      - name:lumumba-patrice
-      - name:gizenga-antoine
 - add:
     entry:
       id: cal.1961-01-26.congo-9
@@ -1482,10 +1544,22 @@ ops:
       place: new-york-city
       also:
       - united-nations
-      c: 'Stevenson is to hold a press conference, for which State agreed points on the Congo: U.S. policy stays within the UN framework; strong opposition to aid outside it; hope for the Round Table Conference and the Conciliation Commission; confidence in the Secretary-General on troops for UNOC.'
+      c: Stevenson's press conference, on the points agreed at the State Department the day before.
       n: 'Memorandum of Conversation, [FRUS 1961–63, XX: Congo Crisis, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v20/d11) (Jan. 26, 1961; Department of State, Central Files, 770G.00/1–2661; drafted by Ruchti). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-26.congo-7]]. Names: Stevenson. Check: that it was held and what Stevenson said; the record gives only the plan.'
       tags:
       - name:stevenson-adlai-e
+- add:
+    entry:
+      id: cal.1961-01-30.congo-2
+      when: Jan. 30
+      date: '1961-01-30'
+      thread: congo
+      place: washington
+      c: The State Department's ad hoc committee on the Congo is to meet again, 2:30 p.m.
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XX: Congo Crisis, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v20/d11) (Jan. 26, 1961; Department of State, Central Files, 770G.00/1–2661; drafted by Ruchti). Made public: FRUS 1961–63, XX (1994). (n.7: no record of the meeting found). See [[cal.1961-01-26.congo-3]]. Check: whether it met.'
+      time: 1961-01-30T19:30Z
+      time_zone: America/New_York
+      tags: []
 - add:
     entry:
       id: cal.1961-01-31.congo-8
@@ -1508,7 +1582,7 @@ ops:
       - brussels
       - washington
       c: 'Burden from Brussels: he is seriously concerned at the worsening Congo situation and the ill-considered Belgian attempts to answer it, while the U.S. has no firm guidance. The UN effort has failed to restore order; the Mobutu–Kasavubu regime is not reorganizing and is losing control of its army; the Gizenga–Lumumba group grows. Belgians in Kivu and Orientale are in danger from Lumumbist troops, and he has had great trouble discouraging ad hoc paramilitary measures. Disapproval is not enough: the U.S. must formulate a policy and sell it to its allies soon. Seeing delay of several weeks in State''s rethinking, he suggests recalling Timberlake and himself for consultation.'
-      n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9) (telegram 1358, Jan. 23, 1961, 7 p.m.; Department of State, Central Files, 770G.00/1–2361; Secret; Priority; repeated to Léopoldville). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-26.congo-10]]. Names: Burden, Timberlake, Mobutu, Kasavubu, Gizenga, Lumumba.'
+      n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9) (telegram 1358, Jan. 23, 1961, 7 p.m.; Department of State, Central Files, 770G.00/1–2361; Secret; Priority; repeated to Léopoldville). Made public: FRUS 1961–63, XX (1994). Names: Burden, Timberlake, Mobutu, Kasavubu, Gizenga, Lumumba.'
       time: 1961-01-23T18:00Z
       time_zone: Europe/Brussels
       tags:
@@ -1528,7 +1602,7 @@ ops:
       c: Belgian Foreign Office Secretary General van den Bosch tells Ambassador Burden that Belgium is willing to give the military assistance the Congolese Foreign Minister, Bomboko, has asked, but will not do so without U.S. support.
       n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9), n.5 (telegram 1293 from Brussels, Jan. 12; Department of State, Central Files, 770G.00/1–1261). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-14.congo-5]]. Names: van den Bosch, Burden, Bomboko.'
       tags:
-      - name:jean-van-den-bosch
+      - name:van-den-bosch
       - name:burden-william-a-m
       - name:bomboko-justin-marie
 - add:
@@ -1541,9 +1615,21 @@ ops:
       - washington
       - brussels
       c: 'State to Brussels: Bomboko''s request and Belgium''s willingness to meet it pose a problem of the gravest implications; Burden is to tell the Belgians the U.S. position is being formulated on an urgent basis.'
-      n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9), n.6 (telegram 1271, Jan. 14; Department of State, Central Files, 770G.00/1–1261). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-12.congo-5]]; [[cal.1961-01-22.congo]]. Names: Bomboko, Burden.'
+      n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9), n.6 (telegram 1271, Jan. 14; Department of State, Central Files, 770G.00/1–1261). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-12.congo-5]]. Names: Bomboko, Burden.'
       tags:
       - name:bomboko-justin-marie
+      - name:burden-william-a-m
+- add:
+    entry:
+      id: cal.1961-01-14.congo-6
+      when: Jan. 14
+      date: '1961-01-14'
+      thread: congo
+      place: leopoldville
+      c: Timberlake to State from Léopoldville, his latest of many such telegrams by Burden's account, the U.N. effort wholly unable to restore law and order.
+      n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9) (Jan. 23, 1961: Léopoldville''s telegram 1517; n.3, dated Jan. 14, Department of State, Central Files, 770G.00/1–1461). Made public: FRUS 1961–63, XX (1994). Names: Timberlake, Burden. Check: the telegram itself, not printed.'
+      tags:
+      - name:timberlake-clare-h
       - name:burden-william-a-m
 - add:
     entry:
@@ -1553,8 +1639,9 @@ ops:
       thread: congo
       place: brussels
       c: Belgium's Minister for African Affairs, d'Aspremont, is considering sending more Belgian officers to Léopoldville as advisers to Mobutu; Burden persuades him to postpone.
-      n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9), n.2 (telegram 1345 from Brussels, Jan. 19; Department of State, Central Files, 770G.00/1–1961). Made public: FRUS 1961–63, XX (1994). Names: Burden, Mobutu.'
+      n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9), n.2 (telegram 1345 from Brussels, Jan. 19; Department of State, Central Files, 770G.00/1–1961). Made public: FRUS 1961–63, XX (1994). Names: d''Aspremont, Burden, Mobutu.'
       tags:
+      - name:harold-d-aspremont-lynden
       - name:burden-william-a-m
       - name:mobutu-joseph-d
 - add:
@@ -1566,21 +1653,50 @@ ops:
       place: washington
       also:
       - europe-and-the-alliance
-      c: State, in a message repeated to Brussels, says it would prefer that NATO Council discussion of the Congo be put off for a few weeks.
-      n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9), n.7 (telegram 1325, Jan. 19, repeating Topol 982 to Paris; Department of State, Central Files, 770.00/1–1861). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-23.congo]].'
+      c: State to Paris, repeated to Brussels, would rather the NATO Council's discussion of the Congo be put off a few weeks.
+      n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9), n.7 (telegram 1325, Jan. 19, repeating Topol 982 to Paris; Department of State, Central Files, 770.00/1–1861). Made public: FRUS 1961–63, XX (1994). Check: the day of Topol 982 itself; the file number reads Jan. 18.'
       tags: []
 - add:
     entry:
+      id: cal.1961-01-19.congo-3
+      when: Jan. 19
+      date: '1961-01-19'
+      thread: congo
+      place: brussels
+      c: White recruits for the Katanga gendarmerie leave Brussels, the Defense Ministry apparently abetting; d'Aspremont and Wigny not told in advance.
+      n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9), n.2 (telegram 1354 from Brussels, Jan. 20; Department of State, Central Files, 770G.00/1–2061). Made public: FRUS 1961–63, XX (1994). Names: d''Aspremont, Wigny. Check: how many.'
+      tags:
+      - name:harold-d-aspremont-lynden
+      - name:wigny-pierre
+- add:
+    entry:
       id: cal.1961-01-20.congo
-      when: Jan. 20
+      when: By Jan. 20
       date: '1961-01-20'
       thread: congo
       place: brussels
-      c: Burden reports that a number of white recruits for the Katanga gendarmerie left Brussels the day before. The Defense Ministry had apparently abetted it; d'Aspremont and Foreign Minister Wigny, unaware in advance, were apologetic when he complained.
-      n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9), n.2 (telegram 1354 from Brussels, Jan. 20; Department of State, Central Files, 770G.00/1–2061). Made public: FRUS 1961–63, XX (1994). Names: Burden, Wigny.'
+      follows:
+      - cal.1961-01-19.congo-3
+      c: Burden complains to d'Aspremont and Wigny of the recruits' departure; both apologize.
+      n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9), n.2 (telegram 1354 from Brussels, Jan. 20; Department of State, Central Files, 770G.00/1–2061). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-19.congo-3]]. Names: Burden, d''Aspremont, Wigny. Check: the day of the complaint.'
       tags:
       - name:burden-william-a-m
+      - name:harold-d-aspremont-lynden
       - name:wigny-pierre
+- add:
+    entry:
+      id: cal.1961-01-20.congo-2
+      when: Jan. 20
+      date: '1961-01-20'
+      thread: congo
+      place: paris
+      also:
+      - europe-and-the-alliance
+      c: Burgess, at NATO, replies to State's message on putting off the Council's discussion of the Congo; Burden reads in it a delay of weeks in rethinking Congo policy.
+      n: 'Telegram From the Embassy in Belgium to the Department of State, [FRUS 1961–63, XX: Congo Crisis, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v20/d9) (Jan. 23, 1961: "Burgess reply (Polto 978)"; n.8, dated Jan. 20, Department of State, Central Files, 770.00/1–2061). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-01-19.congo-2]]. Names: Burgess, Burden. Check: the reply, not printed.'
+      tags:
+      - name:burgess-w-randolph
+      - name:burden-william-a-m
 - add:
     entry:
       id: cal.1961-01-22.congo
@@ -1622,7 +1738,7 @@ ops:
       - washington
       also:
       - intelligence
-      c: 'The Léopoldville Station chief to CIA headquarters, by special letter: rumors that the change of administration will reverse Congo policy and bring Lumumba back, and that Timberlake will be replaced by a man close to Lumumba, are hurting Station operations as assets fear abandonment; he asks that they be nipped. Timberlake has given the Station strong support and is attacked, he writes, by a person whose own policy for the Congo conflicts with the directives. A drastic change would be disastrous: opposition leaders would turn to the UAR and the Soviet bloc, and the Congo would fall under bloc influence. If Timberlake is recalled for supporting policy, he asks to be transferred too.'
+      c: 'Devlin, the Léopoldville Station chief, to CIA headquarters, by special letter, Tweedy and Bissell having been briefed in person: rumors that the new administration will reverse Congo policy, bring Lumumba back and replace Timberlake with a man close to him are frightening Station assets; he asks that they be nipped. The inaugural address was well received in the Congo. Timberlake, a strong supporter of the Station, is under attack from one whose policy conflicts with the directives. A drastic change would be disastrous, the Congo falling to Bloc influence, a view all the Embassy shares. If Timberlake is recalled for supporting policy, Devlin should go too.'
       n: 'Dispatch From the Station in the Congo to the Central Intelligence Agency, [FRUS 1964–68, XXIII: Congo, 1960–1968, doc. 64](https://history.state.gov/historicaldocuments/frus1964-68v23/d64) (Jan. 26, 1961; CIA Files, Job 82–00450R; Secret; printed from a copy bearing Devlin''s typed pseudonym). Made public: FRUS 1964–68, XXIII (2013). Names: Devlin, Timberlake, Lumumba, Tweedy, Bissell.'
       tags:
       - name:devlin-lawrence-r
@@ -1640,7 +1756,7 @@ ops:
       also:
       - intelligence
       c: CIA headquarters presents the Léopoldville Station's reports of requests by Mobutu and another leader for funds to responsible levels, including Bowles and Harriman.
-      n: 'Telegram From the Central Intelligence Agency to the Station in the Congo, [FRUS 1964–68, XXIII: Congo, 1960–1968, doc. 65](https://history.state.gov/historicaldocuments/frus1964-68v23/d65) (Jan. 26, 1961: "on 25 Jan"; n.3–4 name Bowles and Harriman). Made public: FRUS 1964–68, XXIII (2013). See [[cal.1961-01-26.congo-lumumba-2]]. Names: Mobutu, Bowles, Harriman.'
+      n: 'Telegram From the Central Intelligence Agency to the Station in the Congo, [FRUS 1964–68, XXIII: Congo, 1960–1968, doc. 65](https://history.state.gov/historicaldocuments/frus1964-68v23/d65) (Jan. 26, 1961: "on 25 Jan"; n.3–4 name Bowles and Harriman). Made public: FRUS 1964–68, XXIII (2013). Names: Mobutu, Bowles, Harriman.'
       tags:
       - name:mobutu-joseph-d
       - name:bowles-chester
@@ -1656,14 +1772,12 @@ ops:
       - leopoldville
       also:
       - intelligence
-      c: 'CIA headquarters to the Station: the Agency holds that money alone is no cure-all but a quick, sizable contribution looks required as a stopgap to buy time and slow the general deterioration; publicly announced pay increases must in the end be handled openly. It asks the Station, with the Ambassador, how convinced it is that Mobutu''s group urgently needs funds, whether it can say precisely what for, and how much and how soon to give. Reports differ on whether, what and how much is needed; the Belgian input is unclear, and the group has not given facts enough for a good case.'
-      n: 'Telegram From the Central Intelligence Agency to the Station in the Congo, [FRUS 1964–68, XXIII: Congo, 1960–1968, doc. 65](https://history.state.gov/historicaldocuments/frus1964-68v23/d65) (Dir 22503, Jan. 26, 1961, 2329Z; CIA Files, Job 78–00435R; Secret; answering Leop 0678). Made public: FRUS 1964–68, XXIII (2013). Names: Mobutu.'
+      c: 'CIA headquarters to the Station: the Agency holds that money alone is no cure-all but a quick, sizable contribution looks required as a stopgap to buy time and slow the general deterioration; publicly announced pay increases must in the end be handled openly. It asks the Station, with the Ambassador, how sure it is that the moderate, anti-Lumumba leaders it backs urgently need funds, whether it can say precisely what for, and how much and how soon to give. Reports differ on whether, what and how much is needed; the Belgian input is unclear, and the leaders have not given facts enough for a good case.'
+      n: 'Telegram From the Central Intelligence Agency to the Station in the Congo, [FRUS 1964–68, XXIII: Congo, 1960–1968, doc. 65](https://history.state.gov/historicaldocuments/frus1964-68v23/d65) (Dir 22503, Jan. 26, 1961, 2329Z; CIA Files, Job 78–00435R; Secret; answering Leop 0678; drafted by Fields). Made public: FRUS 1964–68, XXIII (2013). See [[cal.1961-01-25.congo-lumumba]]. Names: Lumumba.'
       time: 1961-01-26T23:29Z
+      time_zone: America/New_York
       tags:
-      - name:mobutu-joseph-d
-- primary:
-    id: cal.1961-01-24.foreign-aid
-    text: '[Memorandum From Manning H. Williams of the Operations Coordinating Board ..., FRUS 1961–63, IX: Foreign Economic Policy, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v09/d85), n.1 (the President''s memorandum to department heads and Executive Order 10915 of Jan. 24, 1961; texts in *Department of State Bulletin*, Feb. 13, 1961, 216–17).'
+      - name:lumumba-patrice
 - add:
     entry:
       id: cal.1961-02-10.european-community
@@ -1674,6 +1788,9 @@ ops:
       c: 'The heads of state and government of the six EEC members meet in Paris. Aims: closer political cooperation and a single European market.'
       n: 'Memorandum of Conversation, Jan. 26, 1961, [FRUS 1961–63, XIII, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278), n.3. Made public: FRUS 1961–63, XIII (1994). To check: the communiqué and the six governments'' accounts.'
       tags: []
+- primary:
+    id: cal.1961-01-24.foreign-aid
+    text: '[Memorandum From Manning H. Williams of the Operations Coordinating Board ..., FRUS 1961–63, IX: Foreign Economic Policy, doc. 85](https://history.state.gov/historicaldocuments/frus1961-63v09/d85), n.1 (the President''s memorandum to department heads and Executive Order 10915 of Jan. 24, 1961; texts in *Department of State Bulletin*, Feb. 13, 1961, 216–17).'
 - edit:
     id: cal.1961-01-25.cuba
     base: 104fd50f
@@ -1708,3 +1825,33 @@ ops:
     after: has been recalcitrant in bringing dependents home.
     words: If the order stands, like limits should bind other departments' dependents, State's included.
     text: 'Memorandum From Secretary of Defense McNamara to President Kennedy, [FRUS 1961–63, VIII: National Security Policy, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v08/d3) (Jan. 24, 1961, his notes of the meeting).'
+- edit:
+    id: cal.1961-01.middle-east
+    base: a8eb8e55
+    kind: correct
+    set:
+      when: Jan. 26
+      date: '1961-01-26'
+      place: washington
+      also:
+      - defense
+- primary:
+    id: cal.1961-01.middle-east
+    text: 'Memorandum From the Joint Chiefs of Staff to Secretary of Defense McNamara, [FRUS 1961–63, XVII: Near East, 1961–1962, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v17/d4) (JCSM-27–61, Jan. 26, 1961; Washington National Records Center, RG 330, OSD Files: FRC 64 A 2382; Top Secret; signed by Lemnitzer; the proposed memorandum to the Secretary of State attached, not printed). Made public: FRUS 1961–63, XVII (1994).'
+- add-words:
+    id: cal.1961-01.middle-east
+    after: end
+    words: CENTO a vital link, Iran its soft spot; its loss would destroy CENTO and threaten the West's Middle East oil. The Shah faces inflation, a failing land reform, Soviet subversion and long-deferred elections, and fears the fate of the governments overthrown in Korea and Turkey. U.S. policy would let the U.S. disassociate from him if he seemed likely to fall; the Chiefs find political guidance too general for military planning. McNamara asked to seek further courses of action from the Secretary of State.
+    text: 'Memorandum From the Joint Chiefs of Staff to Secretary of Defense McNamara, [FRUS 1961–63, XVII: Near East, 1961–1962, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v17/d4) (JCSM-27–61, Jan. 26, 1961).'
+- names:
+    id: cal.1961-01.middle-east
+    add:
+    - Pahlavi
+    - McNamara
+    tags:
+    - name:pahlavi-mohammed-reza
+    - name:mcnamara-robert-s
+    - name:lemnitzer-lyman-l
+- check:
+    id: cal.1960-10-17.italy
+    text: 'Check: the day; FRUS 1961–63, XIII, doc. 278 n.2, has the question referred to the Special Political Committee on Oct. 10, 1960.'
