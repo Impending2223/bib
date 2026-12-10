@@ -452,3 +452,11 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 
 - Taken by the Opus audit of small readings Y9 (`notes/leftovers/small-readings-y9-audit.md`): talks on separate days during one visit (Zellweger at Phnom Penh, July 1–4, 1960) are entries of their own, not parts of one parent, since a part shares its parent's day; an opinion that stands alone in a letter (Zellweger on the rigged results, Apr. 29, 1960) is an entry as what he wrote, while an opinion that only comments on another entry's act goes to that entry's note.
 - Flagged, not changed: `polities.yaml` gives Khamking Souvanlasy the polity `us`, from a FRUS role ("Ambassador to the United States"); he was Lao.
+
+## 185. Two defaults of the X8 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of small readings X8 (`notes/leftovers/small-readings-x8-audit.md`): ECOSOC resolution 799 stays one entry, though its two parts were adopted apart, as drafts B and K, at two points of the sitting of E/SR.1132; resolution 788 is matched to its draft by elimination, not by the record's own words.
+
+## 186. Seven defaults of the waiting-other-12 audit (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of CUHK run waiting-other-12 (`notes/leftovers/cuhk-waiting-other-12-audit.md`): an event after a banquet or a rally (an arts evening, a performance) is an entry of its own; Zhou's handshake after a match or a show is its own entry; joining a dance during a performance stays in the line of watching it; speeches reported with no words stay in the sitting's line; an inscription made at a sitting is a part of it; Bathurst's midnight of 1963 is written in UTC+0 (zoneinfo's Africa/Banjul), though older tz data had the Gambia at UTC−1 until 1964; a "China: health" thread is proposed, not made.
