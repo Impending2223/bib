@@ -417,7 +417,7 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 
 ## 177. Two defaults of the Y13 audit, one of them taken the other way (Dec. 10, 2026). Open.
 
-- Taken by the Opus audit of small readings part Y13, the Hammarskjöld papers on Laos (`notes/leftovers/small-readings-y13-audit.md`): a printer's line or imprint ("November 1960") is not an entry. Kept.
+- Taken by the Opus audit of small readings part Y13, the Hammarskjöld papers on Laos (`notes/leftovers/small-readings-y13-audit.md`): a printer's line or imprint ("November 1960") is not an entry. Kept. The Y16 audit took the other reading (an entry for the Security Council's *Official Records* printed Nov. 1960, 1,775 copies); the session kept this default (R5: the work does not treat its own printing as an event) and took the entry out of Y16's patch.
 - The same audit held that a forecast made before the span of an act inside it (the census bill, the Mangla Dam, the wheat quotas) is not an entry on that document. The session takes the other reading, which the Y12 audit took on the same boxes and the FRUS audits' rule on scheduled acts supports (an act the record says was set is an entry, the line saying what the record gives; R0, R15a): each forecast act inside the span is an entry, dated as the document dates it. The three are sent to a Sonnet reader (part Y16).
 
 ## 178. An exchange of notes with two dates is two entries (Dec. 10, 2026). Open.
@@ -447,3 +447,8 @@ Each entry keeps its number from `notes/owner-rulings.md`, where its number is a
 
 - Taken by the Opus audit of small readings Y10 (`notes/leftovers/small-readings-y10-audit.md`): a sitting with one reported speech is still a parent with one part (ruling 114 as amended); WHO cables are dated "By" the date of the covering letter that sends them on, and the covering letter is not an act.
 - The first is overruled by the owner (Dec. 10, 2026: "No, it's just one entry, not a parent with a part."), now in ruling 114: a one-speech sitting is one entry, as the waiting-other-8 audit had it. Y10's Dec. 2, 1960 sitting is folded back into one entry.
+
+## 184. Two defaults of the Y9 audit; a polity to check (Dec. 10, 2026). Open.
+
+- Taken by the Opus audit of small readings Y9 (`notes/leftovers/small-readings-y9-audit.md`): talks on separate days during one visit (Zellweger at Phnom Penh, July 1–4, 1960) are entries of their own, not parts of one parent, since a part shares its parent's day; an opinion that stands alone in a letter (Zellweger on the rigged results, Apr. 29, 1960) is an entry as what he wrote, while an opinion that only comments on another entry's act goes to that entry's note.
+- Flagged, not changed: `polities.yaml` gives Khamking Souvanlasy the polity `us`, from a FRUS role ("Ambassador to the United States"); he was Lao.
