@@ -4056,6 +4056,20 @@ entries:
       - 1963-02-23T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1963-02-23.china-army
+    when: Feb. 23
+    date: '1963-02-23'
+    place: peking
+    thread: china-army
+    also: [china-polemic, soviet-union]
+    c: 'Peking 北京. The Soviet military attaché, Lt. Gen. "Huaxilie" 华锡烈, gives a reception for the 45th anniversary of the Soviet Army and Navy. He Long 贺龙 and Luo Ruiqing 罗瑞卿, Chief of the General Staff, attend, with Ambassador Chervonenko 契尔沃年科. The attaché gives the history of the Soviet forces and toasts the two peoples'' and armies'' friendship. Luo, for the PLA: the unity of the two peoples and armies, of the socialist camp and of the communist movement, is to be strengthened; words and acts that harm it will not pass; the PLA will stand with the Soviet people and army against U.S. imperialism''s war policy.'
+    n: '[[w.renmin-ribao]], [Feb. 24, 1963, 1](https://cn.govopendata.com/renminribao/1963/02/24/1/). The words: 今晚 (Feb. 24, 1963, 1). Names: He Long, Luo Ruiqing, Chervonenko. Check: the name of the attaché in Latin letters; the paper gives the characters only.'
+    tags: [polity:prc, polity:ussr, name:he-long, name:luo-ruiqing, name:chervonenko-stepan-v]
+    time_range:
+      - 1963-02-23T10:00Z
+      - 1963-02-23T16:00Z
+    time_band: evening
+    time_zone: Asia/Shanghai
   - id: cal.1963-02-24.vietnam
     when: Feb. 24
     date: '1963-02-24'
@@ -4784,9 +4798,14 @@ entries:
     also: [china-liu, china-zhou, china-army]
     follows:
       - cal.1963-02-27.china-leadership-9
-    c: The Huairen Tang 怀仁堂, Zhongnanhai 中南海, Peking 北京. Zhu De 朱德, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives the delegates to the PLA's all-army political work conference 解放军全军政治工作会议 and to the air force's political work conference 空军政治工作会议.
-    n: '[[w.zhu-de-nianpu-xinbian]], III, 1866. The words: 下午 (1866). The order: after [[cal.1963-02-27.china-leadership-9]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1865, 1866). Names: Zhu De, Mao Zedong, Liu Shaoqi, Zhou Enlai, Deng Xiaoping.'
-    tags: [polity:prc, name:zhu-de, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping]
+    c: The Huairen Tang 怀仁堂, Zhongnanhai 中南海, Peking 北京. Zhu De 朱德, with Mao Zedong 毛泽东, Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives the delegates to the PLA's all-army political work conference 解放军全军政治工作会议 and to the air force's political work conference 空军政治工作会议.{1} He Long 贺龙, Nie Rongzhen 聂荣臻, Xu Xiangqian 徐向前 and Luo Ruiqing 罗瑞卿 are there.{2}
+    n: '[[w.zhu-de-nianpu-xinbian]], III, 1866; [[w.renmin-ribao]], [Feb. 28, 1963, 1](https://cn.govopendata.com/renminribao/1963/02/28/1/). The words: 下午 (1866). The order: after [[cal.1963-02-27.china-leadership-9]], the printed order alone ([[w.zhu-de-nianpu-xinbian]], III, 1865, 1866). Names: Zhu De, Mao Zedong, Liu Shaoqi, Zhou Enlai, Deng Xiaoping, He Long, Nie Rongzhen, Xu Xiangqian, Luo Ruiqing.'
+    src:
+      c: 6f234721
+      rows:
+        - 'w.zhu-de-nianpu-xinbian III, 1866: 1'
+        - 'w.renmin-ribao [Feb. 28, 1963, 1]: 2'
+    tags: [polity:prc, name:zhu-de, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:he-long, name:nie-rongzhen, name:xu-xiangqian, name:luo-ruiqing]
     time_range:
       - 1963-02-27T04:00Z
       - 1963-02-27T10:00Z
