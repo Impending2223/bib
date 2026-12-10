@@ -1,36 +1,144 @@
-# Held ops of run waiting-jin-3: ops on entries that waiting-jin-2 edits or adds, and every `edit` (a base is taken from ./bib show only after "Merge 2026-12-10-cuhk-waiting-jin-2" is in git log; at the last check it was not).
-# Take each base fresh, then move the op to a patch and run ./bib patch-check.
+# Held ops of run waiting-jin-3, as the audit left them (Dec. 10, 2026; notes/leftovers/cuhk-waiting-jin-3-audit.md, "After the jin-2 merge").
+# Nothing here may be applied until "Merge 2026-12-10-cuhk-waiting-jin-2" is in git log and the patch 2026-12-10-cuhk-waiting-jin-3 is merged.
+# Then: for each `edit`, take the base fresh from ./bib show, write the line as `replace` says (each `old` is the tree's text, or jin-2's, as it will stand), keep the cut marks after their words, move the claim-map rows with the words they cover, and put the op in a new patch; the additive ops go in as they are. Run ./bib patch-check until 0 errors.
 patch: 2026-12-10-cuhk-waiting-jin-3-held
-by: Claude (Sonnet)
+by: Claude (Sonnet), audited by Claude (Opus)
 ops:
-- cite:
-    id: cal.1961-08-08.china-leadership-9
-    item: '[[w.chen-yun-tongzhi-wengao]], 158–72 (the Qingpu reports 1 and 2; read in the scan; report 3 begins on 173)'
+# 1. The Apr. 10 words to Wang Daohan, now an entry of their own (cal.1961-04-10.china-industry-chemicals).
 - edit:
-    id: cal.1962-02-26.china-leadership-3
+    id: cal.1961-04-04.china-leadership-11
     base: TAKE FRESH
     kind: reword
-    note: move the speech's words (the grain, the land, the notes and the six measures) and the nianpu 125-128 and wengao cites to the subentry cal.1962-02-26.china-retreat-1962 (part_of this entry); leave the sitting, Li Fuchun, Li Xiannian and the Mar. 18 forwarding here
+    replace:
+    - old: ' To Wang Daohan 汪道涵, vice-minister of the First Ministry of Machine Building 第一机械工业部, on the 10th, asked to give the country''s own capacity truly: since his return to work some speak without bite for fear of error; speak fully, and if anyone calls it rightist, he will answer for it.{4}'
+      new: ''
+    note: the clause {4} goes whole to cal.1961-04-10.china-industry-chemicals (Jin, III, 1304 and n.2, the record of Apr. 10), which a subentry cannot hold, its date being another; drop its claim-map rows for unit 4 with it; no pointer forward from this note.
+# 2. Chen Yun's Sept. 1 speech, now the subentry cal.1961-09-01.china-industry.
 - edit:
     id: cal.1961-09-01.china-leadership
     base: TAKE FRESH
     kind: reword
-    note: move Chen Yun's speech (the nianpu 104-106 words and Mao's two interjections) to the subentry cal.1961-09-01.china-sixty-articles (part_of this entry); leave Mao's meeting, Zhou's coal and steel figures and Mao's words
+    replace:
+    - old: ' Chen Yun''s small meetings by industry to bring out the questions: agreed.'
+      new: ''
+    - old: ' Chen Yun: industry to retreat far enough that the whole economy moves, or the old error of saving steel and coal returns; coal and steel to lead only within an overall balance; iron and steel capacity reckoned by what can be allotted. Mao: well said; Chen Yun to write an article on overall balance.'
+      new: ''
+    note: 'the second old is jin-2''s add-words. Mao''s meeting, Zhou''s figures and Mao''s refilling stay. The note''s parenthetical on [[w.chen-yun-nianpu-xiuding]], III, 104–106, stays as the cite of the sitting; jin-2''s to-check of [[w.chen-yun-wenji]], III, 367, goes, the subentry citing it as read; the Jin cite of jin-2 (1281–85) stays.'
+# 3. Chen Yun's Feb. 26 speech, now the subentry cal.1962-02-26.china-retreat-1962.
+- edit:
+    id: cal.1962-02-26.china-leadership-3
+    base: TAKE FRESH
+    kind: reword
+    note: 'move the speech''s words to the subentry: in the line, "Chen Yun: grain some 80 billion jin under 1957, over 10 billion jin imported last year and 8 billion this; 100 million mu of land lost net; the plan to be tested, then spread, \"steady and sure.\"{3}", "Chen Yun''s six measures ... curbing inflation.{5}", "Farming is badly hurt ... 争取快，准备慢.{6}" and jin-2''s add-words "The report goes by farming''s state: ... their differing views." Leave the sitting, the applause, Li Fuchun, Li Xiannian and the Mar. 18 forwarding ({1}, {2}, {4}). Of the moved words, those the subentry lacks (the imports, 10 billion and 8 billion; "steady and sure"; "strive for speed, prepare for slowness"; jin-2''s sentences) go into the subentry by add-words, with the cites that hold them (Jin, III, 1312–18; wengao 190, 206).'
+# 4. The coal forum: the interjections and the closing talk now subentries; meat corrected to pork; the printing.
+- edit:
+    id: cal.1961-10.china-leadership-2
+    base: TAKE FRESH
+    kind: correct
+    replace:
+    - old: ' With 50 billion jin of grain, 20 million dan of cotton and 4 billion jin of meat in hand, the state could turn the corner. Powers to be divided: what goes to the Center the provinces do not take, what goes to the provinces the Center does not take, "well water not to trespass on river water."{4}'
+      new: '{4}'
+    - old: 'Made public: [[w.chen-yun-tongzhi-wengao]], 148–49 (1980; marking not seen), the speech, cited by [[w.macfarquhar-origins-of-the-cultural]], III, 84 n.67.'
+      new: 'Printed for internal circulation: [[w.chen-yun-tongzhi-wengao]], 177–83 (1980; the closing talk, in the copy read; MacFarquhar, III, 84 nn.67 and 69, cites it as 148–49 and 147–52). Made public: abroad, [[w.lardy-chen-yuns-strategy-for]], 174–76 (1983, cited by [[w.macfarquhar-origins-of-the-cultural]], III, 83 n.66 and 84 n.67); in China, [[w.chen-yun-wenji]], III, 375–81 (2005).'
+    settles:
+    - 'Check: whether the *Wengao xuanbian* of 1980 was printed for internal circulation'
+    - 'Check: [[w.chen-yun-wenji]], III, 378, the record of the interjections, has 4 billion jin of pork'
+    note: 'the 4 billion jin is pork 猪肉 in the record (Wenji III, 378), and the saying is "river water not to trespass on well water" 河水不犯井水 (379); both now stand in the interjections subentry, cal.1961-10-14.china-industry-coal, so the sentences leave this line; if the merger keeps them here, write pork and the saying''s right order. Unit {4} keeps only the Fragrant Hills sentence; its nianpu row stays. Units {1}–{3} (MacFarquhar''s account of the speech: output down, targets, incentives, no mass movements) match the closing talk (wengao 177–83) and may go to cal.1961-10-14.china-industry-coal-2 with their rows; jin-2''s cite on "targets to fit capacity; incentives ..." goes with them. Jin-2''s add-words (the output figures, those present, the 18 topics, the 28 sittings) stay. The To check entries for wengao 148–49 and 147–52 go: the copy read has the talk at 177–83.'
+# 5. Qingpu, recounted at Nanjing; the morning.
 - edit:
     id: cal.1961-07-26.china-leadership-12
     base: TAKE FRESH
+    kind: correct
+    replace:
+    - old: 'The province, the city and the Center 中央 share the blame: "I am in the Center, and I have made mistakes too."'
+      new: 'He tells them what he said at Qingpu: the commune''s secretary, the county, the province and city, and the Center 中央 all share the blame; "I am in the Center, and I have made mistakes too."'
     set:
       time_range: [1961-07-25T22:00Z, 1961-07-26T04:00Z]
       time_band: morning
       time_zone: Asia/Shanghai
-    note: the Wenji III 348 puts the talk in the morning of the day he leaves that evening
+    settles:
+    - 'Check: Jin, III, 1270, puts the words that the chief blame lies with the Center'
+    note: '[[w.chen-yun-wenji]], III, 350, prints the words inside his account of what he told the Qingpu people; Jin, III, 1270, puts them at the village cadres'' forum at Qingpu; both put them at Qingpu, and the talk at Nanjing recounts them. Wenji III, 348: "today in the morning; I leave in the evening": the time. Cite [[w.chen-yun-wenji]], III, 348 with `on: time`.'
+# 6. Mar. 7: what he asked for the cities.
 - edit:
-    id: cal.1962-07-07.china-leadership-3
+    id: cal.1962-03-07.china-leadership-3
     base: TAKE FRESH
-    set_gloss:
-      title: Zhou Taihe (1991) and Yu Ruomu (2000) on Chen Yun's silence
-      text:
-      - 'Zhou Taihe 周太和, in 1991, and Yu Ruomu 于若木, in 2000, are given by Jin, III, 1333 nn.2-3, on Chen Yun''s silence after Mao''s anger at the fields to households. Later accounts, by the people near him.'
+    kind: correct
+    replace:
+    - old: 'half a jin a month for each of 60 million city people, and half the state''s pork purchases for the cities.{4}'
+      new: 'half a jin of fish a month for each of 60 million city people, and, by the end of next year, half a jin of meat, on Yao Yilin''s 姚依林 figure of 12 million pigs to be bought this year.{4}'
+    - old: ' Half a jin of fish and half a jin of meat a month for each of the 60 million in the big and middle cities.'
+      new: ''
+    - old: 'Printed for internal circulation: [[w.chen-yun-tongzhi-wengao]], 173 (1980, the "internally circulated volume" of ch. 8 n.10; n.43a).'
+      new: 'Printed for internal circulation: [[w.chen-yun-tongzhi-wengao]], 207–16 (1980, the copy read; MacFarquhar, ch. 8 n.10 and III, 197 n.43a, cites the "internally circulated volume" at 173).'
+    settles:
+    - 'Check: [[w.chen-yun-tongzhi-wengao]], 209–10, has half a jin of fish'
+    names: {add: [Yao Yilin], tags: [name:yao-yilin]}
+    note: 'the second old is jin-2''s add-words (Jin, III, 1322–25), whose fish and meat now stand in {4}; keep its other sentences. The speech''s own text (wengao 209–10) and Jin (1322–25, from the Wenxuan text) agree; MacFarquhar''s "half the state''s pork purchases" stands alone. Drop "[[w.chen-yun-tongzhi-wengao]], 173 (cited by ... n.43a)" from To check: the speech is read at 207–16. Keep the To check of 175 (n.50b).'
+# 7. July 25: the first printing.
 - edit:
-    id: cal.1961-05-16.china-leadership-12
-    note: the four edits jin-2 makes (this, 05-30, 05-31, 08-08-9) are not touched; wengao cites for the May 30 and Qingpu entries wait for the merge
+    id: cal.1961-07-25.china-leadership-10
+    base: TAKE FRESH
+    replace:
+    - old: 'Made public: 2005 ([[w.chen-yun-wenji]], where the nianpu says it is printed).'
+      new: 'Made public: 1983 ([[w.chen-yun-tongzhi-guanyu]], the printing from which [[w.chen-yun-wenji]], III, 345, takes it; marking not seen).'
+    - old: ' To check: [[w.chen-yun-wenji]], III (as 《正确对待传统书目》).'
+      new: ''
+    note: the note only; the Wenji is now cited as read (the patch's cite of 345–47).
+# 8. July 11: the hour of arrival.
+- edit:
+    id: cal.1961-07-11.china-leadership-3
+    base: TAKE FRESH
+    set:
+      time: 1961-07-11T12:30Z
+      time_zone: Asia/Shanghai
+    cite: {item: '[[w.chen-yun-wenji]], III, 339 (his letter of the 12th: he reached Hangzhou at 8:30 the evening before)', 'on': time}
+    note: not a jin-2 entry's edit, but an edit, so held with the rest; jin-2 cites Jin, III, 1278 (the evening) on it.
+# 9. June 27: jin-2's lost apostrophes.
+- edit:
+    id: cal.1961-06-27.china-leadership-7
+    base: TAKE FRESH
+    kind: reword
+    replace:
+    - old: By Lu Kaitis 陆恺悌 later account
+      new: By Lu Kaiti's 陆恺悌 later account
+    - old: the chief blame is the Centers, "I am one."
+      new: the chief blame is the Center's, "I am one."
+    names: {add: [Lu Kaiti], tags: [name:lu-kaiti]}
+    note: 'jin-2''s add-words (its patch, the op on this entry with item Jin, III, 1270 and n.2) lost two apostrophes; better fixed in jin-2''s patch before its merge, in which case drop this op and keep only the names op.'
+# 10. Names that only jin-2's added words put in the line (additive; no base).
+- names:
+    id: cal.1961-04-04.china-leadership-11
+    add:
+    - Gu Xunfang
+    tags:
+    - name:gu-xunfang
+- names:
+    id: cal.1961-04-16.china-leadership-13
+    add:
+    - Xu Jiatun
+    tags:
+    - name:xu-jiatun
+- names:
+    id: cal.1962-07-07.china-leadership-3
+    add:
+    - Yu Ruomu
+    tags:
+    - name:yu-ruomu
+# 11. Li Xiannian's speech at the same sitting: a part of it (ruling 114 as amended).
+- edit:
+    id: cal.1962-02-26.china-leadership-4
+    base: TAKE FRESH
+    set:
+      part_of: cal.1962-02-26.china-leadership-3
+    note: 'the same date as the sitting. Li Fuchun''s speech, which the parent names, has no entry; a reader adds it.'
+- follows:
+    id: cal.1962-02-26.china-retreat-1962
+    add: [cal.1962-02-26.china-leadership-4]
+    basis: '[[w.chen-yun-tongzhi-wengao]], 196 (Chen: "what Comrade Xiannian said just now")'
+    note: only once the edit above has made Li Xiannian's entry a subentry of the same sitting; a subentry follows only a sibling.
+# 12. Waiting for run waiting-jin-4 and its audit, which read the wengao's Qingpu pages; do not apply before.
+- cite:
+    id: cal.1961-08-08.china-leadership-9
+    item: '[[w.chen-yun-tongzhi-wengao]], 158–72 (the Qingpu reports 1 and 2; report 3 begins on 173)'
+# Dropped by the audit: the reader's set_gloss on cal.1962-07-07.china-leadership-3 (no such op; jin-2's add-words and cites already give Zhou Taihe's and Yu Ruomu's accounts), and the reader's note-only op on cal.1961-05-16.china-leadership-12.

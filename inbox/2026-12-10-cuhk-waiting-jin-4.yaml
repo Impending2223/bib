@@ -1,93 +1,128 @@
 patch: 2026-12-10-cuhk-waiting-jin-4
-by: 'Claude (Sonnet): Chen Yun wenji III pp. 271-338, 352-66, 372-74 and 381-406 (to the end of 1965; the family letters of 1970 and 1973 are outside the span); Jin, Chen Yun zhuan III, 1246-47, 1258, 1267, 1272, 1280'
+by: 'Claude (Sonnet): Chen Yun wenji III pp. 271-338, 352-66, 372-74 and 380-406; Jin, Chen Yun zhuan III, 1245-47, 1258, 1267, 1272, 1280. Audited (Opus), Dec. 10, 2026: notes/leftovers/cuhk-waiting-jin-4-audit.md'
 ops:
+- edit:
+    id: cal.1960-10.china-leadership-19
+    base: 83eda3d0
+    kind: correct
+    set:
+      when: Oct. 25
+      date: '1960-10-25'
+      c: 'Zhou Enlai 周恩来, in a minute on Chen Yun''s 陈云 letter: the 8,000 tons of rubber no longer to be re-exported to the Soviet Union 苏联; Zhiyuan 志远 and Zhengren 正人 to settle together how much of it, with other materials, goes to handcarts, and report to Bo Yibo 薄一波 and him.'
+      n: '[[w.chen-yun-nianpu-xiuding]], III, 51; [[w.chen-yun-wenji]], III, 291 n.3 (the minute and its day; not the Soviet Union). See [[cal.1960-10-22.china-leadership-11]]. Made public: 2005 ([[w.chen-yun-wenji]], III, 291 n.3). Names: Zhou Enlai, Chen Yun, Bo Yibo. Check: who Zhiyuan and Zhengren are; the note gives their given names only.'
+      tags: [polity:prc, name:zhou-enlai, name:chen-yun, name:bo-yibo, vis:only:prc]
+    unset: [at]
+- edit:
+    id: cal.1960-11-15.china-leadership-13
+    base: 76ce76e3
+    kind: correct
+    set:
+      c: 'Shanghai 上海. Chen Yun 陈云, by letter to Zhou Enlai 周恩来 on Jiangsu''s 江苏 harvest and rations, proposes three aids to its farming: 200,000 cubic meters of timber outside the plan, with about 1,200 tons of tung oil and about 1,000 tons of hemp, to mend boats, windmills and carts; 1,000 standard tractors next year, as northern Anhui 皖北 is given, where Jiangsu asked for 2,000: that one measure, the province reckons, is sure to add 100 to 200 million jin of grain, working the 3 million mu and more of low ground of the Xuzhou–Huai 徐淮 area; 12,000 kilowatts of generators next year for Zhenjiang 镇江 prefecture.'
+      n: '[[w.chen-yun-nianpu-xiuding]], III, 53–54. The tractors: [[w.chen-yun-wenji]], III, 293 (the grain the one measure''s, and the 3 million mu and more of low ground of the Xuzhou–Huai area what the tractors would work). Made public: 2005 ([[w.chen-yun-wenji]], where the nianpu says it is printed). To check: [[w.chen-yun-wenji]], III. Names: Chen Yun, Zhou Enlai.'
+- edit:
+    id: cal.1961-11-10.china-leadership-5
+    base: 48c5a84a
+    kind: correct
+    set:
+      part_of: cal.1961-11-10.china-leadership
+      n: '[[w.lin-yunhui-wutuobang-yundong]], 722–23, 723 n.26; [[w.jin-chongji-chen-yun-zhuan]], III, 1253 and n.3. A part of the sitting of 4 to 7 p.m.: [[w.chen-yun-wenji]], III, 387 n.1 (the meeting with the bureaus'' first secretaries) and 382 (the transfers of 12, 15 or 18 billion jin, Deng Xiaoping''s three plans of that sitting). Made public: 2005 ([[w.chen-yun-wenji]], III, 382–86). To check: [[w.chen-yun-zhuan]], II, 1243 (cited by Lin Yunhui, 723 n.26); Chen Yun 陈云, speech at the meeting of the central bureaus'' first secretaries, Nov. 10, 1961 (record 讲话记录) (cited by [[w.jin-chongji-chen-yun-zhuan]], III, 1253 n.3). See [[cal.1961-11-10.china-leadership]]. Names: Chen Yun.'
+    settles:
+    - 'Check: whether this is the meeting of 4 to 7 p.m. on grain.'
+- edit:
+    id: cal.1961-06-06.china-leadership-7
+    base: b8f5a4ed
+    set:
+      part_of: cal.1961-06-06.china-leadership-5
+- edit:
+    id: cal.1961-06-06.china-leadership-13
+    base: 96cad0c0
+    set:
+      part_of: cal.1961-06-06.china-leadership-5
+- edit:
+    id: cal.1961-07-27.china-leadership-9
+    base: '25147912'
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Chen Yun 陈云 (Jan. 24, 1990), to the heads of Zhejiang''s Party, government and army, on the Qingpu 青浦 inquiry: the privately kept sows well fed, some with loaches, their pens clean, many piglets reared; the collective''s sows fed all alike, big and small, strong and weak, "a big pot", their pens filthy, many miscarriages, few piglets reared ([[w.jin-chongji-chen-yun-zhuan]], III, 1272 and n.1).'
 - cite:
     id: cal.1960-10-03.china-leadership-14
-    item: '[[w.chen-yun-wenji]], III, 271–72 and 273 n.1 (the letter of Oct. 3, printed from the manuscript; the "big foreign, half-foreign, small native" works of n.1; he is to be back in Peking the evening of the 6th)'
+    item: '[[w.chen-yun-wenji]], III, 271–72'
 - add-words:
     id: cal.1960-10-03.china-leadership-14
     after: he goes to Xuanhua 宣化 on the 4th on the iron mines, back the evening of the 6th, and asks to report in person on the villages' way through the famine and the conditions of a real turn in farming.
-    words: He left Beidaihe on Sept. 12, stayed eight days at Tianjin and seven at Jinan, with four half-days a week of talks; the electrocardiograms of Aug. 23 and Sept. 15 show the heart's supply much improved, and he takes half-day work as a three-month test of it. He means to visit Henan, northern Anhui and northern Jiangsu within the year.
-    item: '[[w.chen-yun-wenji]], III, 272'
+    words: He left Beidaihe 北戴河 on Sept. 12 and spent eight days at Tianjin 天津 and seven at Jinan 济南, talking four half-days a week, which his body bore. The electrocardiograms of Aug. 23 and Sept. 15 show the heart's blood supply near normal; four or five half-days of work a week for three months are to test it. Within that limit he means to see Henan 河南, northern Anhui 皖北 and northern Jiangsu 苏北 within the year.
+    item: '[[w.chen-yun-wenji]], III, 271–72'
 - cite:
     id: cal.1960-10-19.china-leadership-11
-    item: '[[w.chen-yun-wenji]], III, 274–79 and 279 n.1 (Chen Yun''s talk on hearing the Henan committee''s heads in his Henan tour; the title the editors''; printed from the record in the Central Archives)'
+    item: '[[w.chen-yun-wenji]], III, 274–79'
+    'on': 'the villages will be hard put for two or three years more; procurement, long about 86 billion jin, set at 110 billion at Beidaihe 北戴河 this year, the towns, mess halls, water works, seed and exports using 60 billion jin more; every province to reckon what it grows, what the villages must keep and what can go to the towns; the towns, 90-odd million a few years ago, now 130 million; the Planning Commission 计划委员会 must put farming first. Four ways for two or three years: the three-level ownership truly carried out; farm labor fixed for good, those who can come back from the towns to come back; industry to back any measure worth 50 to 100 million jin of grain; melons and vegetables mixed with grain. Henan 豫, Hebei 冀, Shandong 鲁, northern Jiangsu 苏北 and northern Anhui 皖北 typical of China; water, fertilizer and tractors the keys; more grain, more pigs, more manure, more grain.'
 - check:
     id: cal.1960-10-19.china-leadership-11
-    text: 'Check: the words on the Xinyang 信阳 affair and the two kinds of men are in the talk printed under Oct. 21 ([[w.chen-yun-wenji]], III, 283–84), not in the one printed under Oct. 19 (274–79), which has the four ways, the three keys and the ten questions; the nianpu may join the two.'
+    text: 'Check: the words on the Xinyang 信阳 affair are not in the talk [[w.chen-yun-wenji]], III, 274–79, prints; the committee''s grief is in his letter of Oct. 22 (290), and the affair in his talk of Oct. 21 (283–84), but the bad men and those who followed blindly in neither.'
 - add-words:
     id: cal.1960-10-19.china-leadership-11
     after: more grain, more pigs, more manure, more grain.
-    words: 'He praises the remarks of the day before by Wu Zhipu 吴芝圃, first secretary of the Henan committee, on arranging the people''s living. Hebei''s secretaries Liu Zihou 刘子厚 and Yan Dakai 阎达开 told him that of four years two were drought and two flood: land that would be flooded, 30 million mu, was 5 million this year; Henan now has 60 million mu watered, 7 million at Liberation. He asks the committee for ten answers: men drawing ploughs and where; the grain the villages must keep and the grain moved to the towns in past years; the year''s water works; the towns'' growth; the people''s meals before and after cooperation and the communes, and what Henan eats at morning, noon and night; equalizing and transfers; whether the 500,000 townsmen sent down can stay; what industry can give farming; the trend of cash crops; the grain moved out and in, by prefecture.'
+    words: 'He praises what Wu Zhipu 吴芝圃, first secretary of the Henan committee, said the day before on arranging the people''s living. Hebei''s secretaries Liu Zihou 刘子厚 and Yan Dakai 阎达开 had told him that of four years two were drought and two flood, and that the land flooded, which would have been 30 million mu, was 5 million this year; Henan has 60 million mu watered, 7 million at Liberation. He asks the committee for ten answers: men drawing ploughs, and where; the grain the villages must keep, and the grain moved to the towns in past years; whether last year''s water works were too many, and by how much; the towns'' growth; the people''s meals before and after cooperation and the communes, and what Henan eats morning, noon and night; equalizing and transfers; whether the 500,000 townsmen sent down can stay; what industry can give farming; the trend of cash crops; the grain moved out and in, by prefecture.'
     item: '[[w.chen-yun-wenji]], III, 276–79'
 - names:
     id: cal.1960-10-19.china-leadership-11
-    add:
-    - Wu Zhipu
-    - Liu Zihou
-    - Yan Dakai
-    tags:
-    - name:wu-zhipu
-    - name:liu-zihou
-    - name:yan-dakai
+    add: [Wu Zhipu, Liu Zihou, Yan Dakai]
+    tags: [name:wu-zhipu, name:liu-zihou, name:yan-dakai]
 - cite:
     id: cal.1960-10-21.china-leadership-10
-    item: '[[w.chen-yun-wenji]], III, 280–88 and 288 n.1 (Chen Yun''s talk with the Henan committee''s responsible men; the title the editors''; printed from the record in the Central Archives)'
+    item: '[[w.chen-yun-wenji]], III, 280–88'
 - cite:
     id: cal.1960-10-21.china-leadership-10
-    item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1267 (no note: in his Henan tour of October 1960 he put first the fixing and carrying out of rural policy, the rousing of the peasants, as the root of the farm difficulty)'
+    item: '[[w.jin-chongji-chen-yun-zhuan]], III, 1267 (the Henan tour of October 1960, not the day)'
     'on': the zeal of 500 million peasants the root, policy first;
 - cite:
     id: cal.1960-10-22.china-leadership-11
-    item: '[[w.chen-yun-wenji]], III, 289–91 and 291 nn.3–4 (the letter of Oct. 22, printed from the manuscript; n.3 gives Zhou''s minute of Oct. 25)'
+    item: '[[w.chen-yun-wenji]], III, 289–90'
 - add-words:
     id: cal.1960-10-22.china-leadership-11
     after: the 8,000 tons of rubber planned for export (5,000 in foreign-trade stocks, 3,000 about to be imported) to be kept for rural handcarts, and the plan for ten million handcarts next year not to be cut for the coking coal the steel industry needs.
-    words: 'He writes from Zhengzhou, to go to Sanmenxia and Luoyang next day or the day after. Ye Jizhuang 叶季壮, Minister of Foreign Trade, told his household office by telephone that the stores hold 5,000 tons of rubber and 3,000 more may come in November. Gu Mu 谷牧 reported to the Secretariat on Monday that 19.2 million tons of steel needs more coking coal, and so transport belts are short. The Henan committee puts the people''s eating first: two or three jin more vegetables a head, they say, will see people through. Of Xinyang''s many dead he writes that the Center, he heard, found out early; the committee spoke in grief, means to put it right and will report to the Center soon.'
+    words: 'He writes from Zhengzhou, to go to Sanmenxia 三门峡 and Luoyang 洛阳 in a day or two. He had asked Ye Jizhuang 叶季壮, Minister of Foreign Trade, before National Day whether the stores held rubber; Ye has telephoned his household and answered his office: 5,000 tons in store, 3,000 more to come in November. He too heard at the Secretariat Gu Mu''s 谷牧 report of Monday: 19.2 million tons of steel needs more coking coal, and so transport belts are short. He hears that Shi Xiangsheng 史向生 of the Henan committee comes back from Peking today. The Henan committee puts the people''s eating first: two or three jin more vegetables a head, they say, will see people through. Of Xinyang''s many dead he writes that the Center, he hears, found out long ago; the committee spoke in grief, means to put it right and will soon report to the Center.'
     item: '[[w.chen-yun-wenji]], III, 289–90'
 - names:
     id: cal.1960-10-22.china-leadership-11
-    add:
-    - Ye Jizhuang
-    - Gu Mu
-    tags:
-    - name:ye-jizhuang
-    - name:gu-mu
-- cite:
-    id: cal.1960-10.china-leadership-19
-    item: '[[w.chen-yun-wenji]], III, 291 n.3 (Zhou''s minute of Oct. 25: to be settled with two comrades named by their given names; the 8,000 tons not to be exported; how much to put into handcarts, other materials included, to be reckoned and reported to Yibo and himself)'
-- check:
-    id: cal.1960-10.china-leadership-19
-    text: 'Check: the day, Oct. 25, which [[w.chen-yun-wenji]], III, 291 n.3, gives for Zhou''s minute; the entry has "after the 22nd".'
+    add: [Ye Jizhuang, Gu Mu, Shi Xiangsheng]
+    tags: [name:ye-jizhuang, name:gu-mu, name:shi-xiangsheng]
 - cite:
     id: cal.1960-11-15.china-leadership-13
-    item: '[[w.chen-yun-wenji]], III, 292–94 and 294 nn.1–2 (the letter of Nov. 15, printed from the original in the Central Archives)'
+    item: '[[w.chen-yun-wenji]], III, 292–94 and 294 n.2'
 - add-words:
     id: cal.1960-11-15.china-leadership-13
     after: 12,000 kilowatts of generators next year for Zhenjiang 镇江 prefecture.
-    words: He writes on coming from Jiangsu to Shanghai for a medical examination, having heard the provincial committee's reports; he judges the year fairly good but the grain to share only 20.5 billion jin, and the province's 700 million jin of raw grain sent up leaves 305 jin of raw grain a head (Suzhou 384, Xuzhou 264), with just over 100 million jin left. After a few days at Shanghai he goes to Hangzhou for a short rest.
-    item: '[[w.chen-yun-wenji]], III, 292, 294'
-- check:
+    words: He writes on coming from Jiangsu to Shanghai for a medical examination, having heard Liu Shunyuan 刘顺元 and Chen Guang 陈光, secretaries of the provincial committee; he judges the year fairly good but the grain to share only 20.5 billion jin, and the province's 700 million jin of raw grain sent up leaves 305 jin of raw grain a head (Suzhou 384, Xuzhou 264), with just over 100 million jin left. After a few days at Shanghai he goes to Hangzhou for a short rest.
+    item: '[[w.chen-yun-wenji]], III, 292, 294 and 294 n.1'
+- names:
     id: cal.1960-11-15.china-leadership-13
-    text: 'Check: [[w.chen-yun-wenji]], III, 293, puts the 100 to 200 million jin of grain on the thousand tractors for the province, and counts the 3 million mu and more of low ground of the Xuzhou–Huai area as what they would work; the entry has it "in the Xuzhou–Huai area alone".'
+    add: [Liu Shunyuan, Chen Guang]
+    tags: [name:liu-shunyuan, name:chen-guang]
 - cite:
     id: cal.1960-11-24.china-leadership-10
-    item: '[[w.chen-yun-wenji]], III, 295–300 and 306 n.1 (the first of three talks in his tour of Zhejiang, on the heads'' reports; the day Nov. 24 at 300)'
+    item: '[[w.chen-yun-wenji]], III, 295–300'
 - cite:
     id: cal.1960-11-25.china-leadership-8
-    item: '[[w.chen-yun-wenji]], III, 300–304 and 306 n.1 (the second talk, Nov. 25 at 304)'
+    item: '[[w.chen-yun-wenji]], III, 300–304 (not trade and finance by economic law, nor the home market neglected)'
+- check:
+    id: cal.1960-11-25.china-leadership-8
+    text: 'Check: the words on trade and finance by economic law, backed by administrative power, and on the home market neglected, are printed in the talk of Nov. 29 ([[w.chen-yun-wenji]], III, 305–06), not in that of Nov. 25 (300–304).'
 - cite:
     id: cal.1960-11-29.china-leadership-12
-    item: '[[w.chen-yun-wenji]], III, 304–306 and 306 n.1 (the third talk, Nov. 29)'
+    item: '[[w.chen-yun-wenji]], III, 304–06'
 - cite:
     id: cal.1960-12-31.china-leadership-3
-    item: '[[w.chen-yun-wenji]], III, 308 and n.1 (a copy kept in the Central Archives; the attached sheet of kinds, amounts and values not printed; the letter says Deng asked "yesterday at the meeting")'
+    item: '[[w.chen-yun-wenji]], III, 308'
 - cite:
     id: cal.1961-01-18.china-leadership-5
-    item: '[[w.chen-yun-wenji]], III, 309–20 and 320–21 nn.1–12 (note 1: the main parts of the speech at the Ninth Plenum; printed from the record in the Central Archives)'
+    item: '[[w.chen-yun-wenji]], III, 309–20 and 320 n.1'
+    'on': 'the 1961 plan truly puts agriculture first and agriculture, light and heavy industry in that order, gaps, quality and kinds before quantity; even 18.7 million tons of steel is hard (Britain and Germany took long to reach it, Japan and France stayed under 15 million, the Soviet Union had 18.31 million before the war); more rolling mills of every size and the whole chain from coal washing to rolling; the mines from hand labor to machines; Hebei 冀, Shandong 鲁, Henan 豫, northern Anhui 皖北 and northern Jiangsu 苏北, now with water held, could change China''s farming; March to May the hungry months, grain moved east to west and back; free markets in the small towns from April, fine sweets and cakes in Peking 北京, Tianjin 天津 and Shanghai 上海, restaurants selling fried pork by the fourth quarter: rationing and open sale, "walking on two legs".'
 - check:
     id: cal.1961-01-18.china-leadership-5
-    text: 'Check: the words approving the work of Liu Shaoqi''s delegation at the Moscow meeting are not in the printed text, [[w.chen-yun-wenji]], III, 309–20, which prints only the main parts; the "walking on two legs" is said on 319 of rationed sale and of the stir-fried pork slices.'
+    text: 'Check: the words approving the work of Liu Shaoqi''s delegation at Moscow are not in the text [[w.chen-yun-wenji]], III, 309–20, prints, which is the speech''s main parts only (320 n.1).'
 - add-words:
     id: cal.1961-01-18.china-leadership-5
     after: 'free markets in the small towns from April, fine sweets and cakes in Peking 北京, Tianjin 天津 and Shanghai 上海, restaurants selling fried pork by the fourth quarter: rationing and open sale, "walking on two legs".'
@@ -95,22 +130,23 @@ ops:
     item: '[[w.chen-yun-wenji]], III, 317–18'
 - cite:
     id: cal.1961-02-19.china-leadership-9
-    item: '[[w.chen-yun-wenji]], III, 322–24 and 324 n.1 (the main points of his speech at the office meeting of the State Council Finance and Trade Office; the title the editors''; printed from the minutes in the Central Archives)'
+    item: '[[w.chen-yun-wenji]], III, 322–24'
 - cite:
     id: cal.1961-04-22.china-leadership-10
-    item: '[[w.chen-yun-wenji]], III, 325–27 and 327 nn.1–4 (the letter of Apr. 22, printed from the manuscript; he returned to Peking "last night"; the Guangzhou conference of Mar. 15–23)'
+    item: '[[w.chen-yun-wenji]], III, 325–27'
+- names:
+    id: cal.1961-04-22.china-leadership-10
+    add: [Wang Daohan, Xu Jiatun]
+    tags: [name:wang-daohan, name:xu-jiatun]
 - cite:
     id: cal.1961-05-25.china-leadership-7
-    item: '[[w.chen-yun-wenji]], III, 328–29 and 329 nn.1–2 (his speech at the East China and Northeast groups of the Central Work Conference; printed from the record in the Central Archives)'
+    item: '[[w.chen-yun-wenji]], III, 328–29 (not the compensation''s figures)'
 - check:
     id: cal.1961-05-25.china-leadership-7
-    text: 'Check: [[w.chen-yun-wenji]], III, 328–29, has the compensation at 14 billion yuan or 20 billion, "as much as it is", paid out over several years, and 200 million yuan for the freight of grain from the hills; the entry''s 15 to 20 billion, the 2 billion a year (1.5 from the Center, 0.5 from the localities) and the 40 billion are not on those pages.'
-- cite:
-    id: cal.1961-06-03.china-leadership-11
-    item: '[[w.chen-yun-wenji]], III, 330–32 and 332 nn.1–2 (his speech at the East China and Northeast groups of the Central Work Conference; printed from the record in the Central Archives)'
+    text: 'Check: the compensation: [[w.chen-yun-wenji]], III, 328, has 20 billion yuan or 14 billion, "as much as it is", paid over several years, and 200 million yuan for carrying grain out of the hills; the 15 to 20 billion, the 2 billion a year (1.5 from the Center, 0.5 from the localities) and the 40 billion of the line are not there.'
 - cite:
     id: cal.1961-06-06.china-leadership-13
-    item: '[[w.chen-yun-wenji]], III, 333–36 and 336 nn.1–6 (his speech at the Central Work Conference; the title the editors''; printed from the record in the Central Archives)'
+    item: '[[w.chen-yun-wenji]], III, 333–36'
 - add-words:
     id: cal.1961-06-06.china-leadership-13
     after: Li Fuchun 李富春 is right that heavy industry must retreat far enough to meet farming's and the market's needs, but the Center, the regional bureaus and each province should first set up a group to rank industry's measures of support.
@@ -118,36 +154,19 @@ ops:
     item: '[[w.chen-yun-wenji]], III, 335'
 - names:
     id: cal.1961-06-06.china-leadership-13
-    add:
-    - Tao Zhu
-    - Li Xiannian
-    - Zhang Bangying
-    tags:
-    - name:tao-zhu
-    - name:li-xiannian
-    - name:zhang-bangying
-- cite:
-    id: cal.1961-06-15.china-leadership-15
-    item: '[[w.chen-yun-wenji]], III, 337–38 and 338 nn.1–5 (the letter of June 15, printed from a carbon copy in the Central Archives; Zhou Taihe is n.5, then Chen''s secretary)'
-- add-words:
-    id: cal.1961-06-15.china-leadership-15
-    after: the cotton fields to come back only with 1958's grain crop.
-    words: He goes to Qingpu 青浦 next day, to stay a week or two in the villages if he can; if his health fails he will sit at Shanghai 上海, and Xue Muqiao 薛暮桥, Zhou Taihe 周太和 and two comrades who worked with him on the peasant movement of 1927 will live in the villages and inquire. He leaves by the train of 7:30 next morning.
-    item: '[[w.chen-yun-wenji]], III, 338'
-- names:
-    id: cal.1961-06-15.china-leadership-15
-    add:
-    - Xue Muqiao
-    - Zhou Taihe
-    tags:
-    - name:xue-muqiao
-    - name:zhou-taihe
+    add: [Tao Zhu, Li Xiannian, Zhang Bangying]
+    tags: [name:tao-zhu, name:li-xiannian, name:zhang-bangying]
+- follows:
+    id: cal.1961-06-06.china-leadership-13
+    add: [cal.1961-06-06.china-leadership-7]
+    basis: 'Chen Yun''s opening words, that Deng Xiaoping has just spoken ([[w.chen-yun-wenji]], III, 333)'
 - cite:
     id: cal.1961-09-27.china-leadership-8
-    item: '[[w.chen-yun-wenji]], III, 373–74 and 374 n.1 (the main points of his words at the Center''s small group on industry supporting agriculture; the title the editors''; printed from the record in the Central Archives)'
+    item: '[[w.chen-yun-wenji]], III, 373–74 and 374 n.1 (not the group''s founding or head)'
+    'on': 'Chen Yun 陈云 presides over the Central Small Group on Industry Supporting Agriculture 中共中央工业支援农业小组 (set up in June under the Secretariat 书记处, Liao Luyan 廖鲁言, Minister of Agriculture, its head) and speaks: next year''s farm-machinery industry to put its material and capacity chiefly into spare parts for repairs, new machines only with what is left; support to differ by district and look decades, even a century, ahead; to feed so many, reclaim land and raise yields, improve fields and seed, and look to the hills and the sea; afforestation a hundred-year task; good seed and chemical fertilizer, as in America, studied and planned by the central organs now that blind command is barred.'
 - cite:
     id: cal.1961-11-10.china-leadership-5
-    item: '[[w.chen-yun-wenji]], III, 382–86 and 386–87 nn.1–5 (his speech at the Center''s meeting of the bureaus'' first secretaries, as note 1 has it; the subject grain and the market)'
+    item: '[[w.chen-yun-wenji]], III, 382–86'
 - add-words:
     id: cal.1961-11-10.china-leadership-5
     after: feeling the way, 10 million have been cut by the end of October.
@@ -155,75 +174,23 @@ ops:
     item: '[[w.chen-yun-wenji]], III, 382–86'
 - names:
     id: cal.1961-11-10.china-leadership-5
-    add:
-    - Yao Yilin
-    tags:
-    - name:yao-yilin
-- check:
-    id: cal.1961-11-10.china-leadership-5
-    text: 'Check: [[w.chen-yun-wenji]], III, 387 n.1, calls it the speech at the first secretaries'' meeting of the Center''s bureaus; with the subject grain and the market it is probably the meeting of 4 to 7 p.m. of [[cal.1961-11-10.china-leadership]], and the entry its part.'
-- edit:
-    id: cal.1961-11-10.china-leadership-5
-    base: 48c5a84a
-    set:
-      part_of: cal.1961-11-10.china-leadership
-- cite:
-    id: cal.1961-12-06.china-leadership-2
-    item: '[[w.chen-yun-wenji]], III, 388–90 and 390 nn.1–3 (the main points of his talk, Dec. 6–8, in listening with Zhou Enlai and Li Fuchun to the Planning Commission''s Party group on the 1962 plan; the title the editors''; printed from the record in the Central Archives)'
-    'on': 'Chen Yun: a target of 8 million fewer townspeople; for the 60 million of the big and middle cities, beans, 3 jin a month each for eight months.'
-- check:
-    id: cal.1961-12-06.china-leadership-2
-    text: 'Check: [[w.chen-yun-wenji]], III, 389–90 (the talk is in four parts: the position, the squeeze on town people and town buying power, the town people''s food, the plan); the Seven-Year Plan there is that of 1964–70 (390 n.3); the talk is Chen''s, in the entry of Zhou''s sitting; under ruling 114 a part of the sitting.'
+    add: [Yao Yilin]
+    tags: [name:yao-yilin]
 - cite:
     id: cal.1962-02-08.china-leadership-6
-    item: '[[w.chen-yun-wenji]], III, 391–99 and 399 nn.1–6 (his speech at the enlarged Central Work Conference, as note 1 has it; he speaks of "this morning" at the Shaanxi group)'
+    item: '[[w.chen-yun-wenji]], III, 391–99 and 399 n.1 (not Liu Shaoqi''s answer, nor construction "held to" 6 billion)'
 - check:
     id: cal.1962-02-08.china-leadership-6
-    text: 'Check: [[w.chen-yun-wenji]], III, 392, has him say that the state plan''s 6 billion yuan of construction is being broken through and must be stopped, and ask whether it can be left undone; the entry has it "held to 6 billion".'
-- cite:
-    id: cal.1962-02-08.china-leadership-3
-    item: '[[w.chen-yun-wenji]], III, 400–403 and 403 nn.1–3 (note 1: a part of his speech at the all-cadre meeting of Shaanxi province in the enlarged Central Work Conference; the title the editors'')'
-    'on': 'Four ways out: more output, imports, fewer townspeople, eating less; imports are limited, 10 billion jin last year.'
-- add-words:
-    id: cal.1962-02-08.china-leadership-3
-    after: imports are limited, 10 billion jin last year.
-    words: The 5 million tons imported are 10 billion jin, 8 billion net of 2 billion exported. To cut people, factories, offices and schools, chiefly factories, by merging them, stopping work and long leave; farm strength first, then the factories'. He asks the cadres to tell the peasants plainly that they must eat less, for three to five years.
-    item: '[[w.chen-yun-wenji]], III, 401–403'
-- check:
-    id: cal.1962-02-08.china-leadership-3
-    text: 'Check: [[w.chen-yun-wenji]], III, 403 n.1, makes the four-ways talk one at the Shaanxi all-cadre meeting; the nianpu and [[w.chen-yun-tongzhi-wengao]], 184–88, have a talk to the Shaanxi group; whether one talk or two.'
+    text: 'Check: construction: [[w.chen-yun-wenji]], III, 392, has the plan''s 6 billion yuan at risk of being broken through, to be stopped, and asks whether even 6 billion need be spent; the line has it "held to 6 billion".'
 - cite:
     id: cal.1962-06-04.china-leadership-6
-    item: '[[w.chen-yun-wenji]], III, 404–06 and 406 nn.1–5 (the letter of June 4, printed from a copy in the Central Archives, headed Shanghai, Taiyuan Road 160; n.2 on Zhou Jianren''s letter of May 21)'
+    item: '[[w.chen-yun-wenji]], III, 404–05'
 - add-words:
     id: cal.1962-06-04.china-leadership-6
     after: the peasants are to be told why.
-    words: He had fallen ill again and was late in answering Zhou's letter of May 21 to him and Liu Shaoqi 刘少奇, which he had passed on to Liu. The central comrades know, he writes, that the villagers' living is hard, with hunger and deaths from hunger in places everywhere; even every possible step needs five years or more. He is gathering effort on sending the several tens of millions of workers taken on in recent years back to the villages.
+    words: He had fallen ill again and answers late Zhou's letter of May 21 to him and Liu Shaoqi 刘少奇, which he has passed to Liu. The central comrades know, he writes, that the villagers' living is very hard, with hunger and deaths from hunger in every place; even every possible step will need five years and more to show much effect. The effort now is to send back to the villages as many as can go of the tens of millions taken on from them in the towns in recent years; only fewer townspeople can mean less grain bought and more left to the peasants.
     item: '[[w.chen-yun-wenji]], III, 404'
 - names:
     id: cal.1962-06-04.china-leadership-6
-    add:
-    - Liu Shaoqi
-    tags:
-    - name:liu-shaoqi
-- edit:
-    id: cal.1961-07-27.china-leadership-9
-    base: '25147912'
-    set_gloss:
-      title: Chen Yun (1990) on the sows at Qingpu
-      text:
-      - 'Chen Yun 陈云, Jan. 24, 1990, talking with the heads of Zhejiang''s Party, government and army, as Jin Chongji 金冲及 gives it on the Qingpu 青浦 inquiry: the sows kept privately were fed well, some with loaches, their pens clean, many piglets lived; the sows kept by the collective were fed alike, big and small, strong and weak, as from a big pot, their pens filthy, many miscarried and few piglets lived ([[w.jin-chongji-chen-yun-zhuan]], III, 1272 and n.1).'
-- edit:
-    id: cal.1961-04-04.china-leadership-11
-    base: d7a6219c
-    set_gloss:
-      title: Qin Zhongda (1995) on the Hangzhou forum
-      text:
-      - 'Qin Zhongda 秦仲达, 1995, then deputy head of the Equipment Department of the Chemical Industry Ministry: he sat in many of Chen Yun''s reporting meetings and seminars and in the Hangzhou forum; on the materials needed to make the plant, after study and repeated reckoning, Chen proposed that the Center approve a yearly sum of foreign exchange to import the key materials for five sets of 50,000-ton synthetic ammonia plant, and arranged which office and which men should manage it ([[w.jin-chongji-chen-yun-zhuan]], III, 1258 and n.3, citing his article in the *Zhongguo huagong bao* of Apr. 19, 1995).'
-- edit:
-    id: cal.1961-12-06.china-leadership-2
-    base: d73c2a61
-    set_gloss:
-      title: Yang Naizhi (2000) on the beans
-      text:
-      - 'Yang Naizhi 杨乃智, 2000, who worked at Chen Yun''s side: in the hard years many fell ill with dropsy; Chen called nutrition experts together several times and judged the soybean the best remedy, 100 grams holding 36.3 of protein, 18.4 of fat and 25.3 of carbohydrate, some 1,725 calories, and the Northeast grew them; the State Council later issued a paper to give every cadre in the country 3 jin of soybeans a month. In the Taiyue district in the war, Yang adds, cadres and troops ate millet and soybeans boiled in salt water, three meals a day, and never had dropsy; once Chen decided on beans, dropsy among cadres fell off in no long time ([[w.jin-chongji-chen-yun-zhuan]], III, 1246–47 and 1247 n.1, citing his piece in *Mianhuai Chen Yun*, 2000, 402–403).'
+    add: [Liu Shaoqi]
+    tags: [name:liu-shaoqi]

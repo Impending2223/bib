@@ -1,11 +1,11 @@
 patch: 2026-12-10-small-readings-y16
-by: small-readings-y16 (Sonnet)
+by: small-readings-y16 (Sonnet); corrected by its audit (Opus)
 ops:
 - place-key:
     key: pa-mong
     name: Pa Mong
     zone: Asia/Vientiane
-    in: la
+    in: [la, th]
 - add:
     entry:
       id: cal.1960-02-06.laos-7
@@ -15,12 +15,27 @@ ops:
       time_zone: Asia/Vientiane
       place: vientiane
       thread: laos
-      c: Tseng Hsu-pai, director of the Central News Agency, with Ting Yu-ching, Consul of China in Laos, meets Nouphat Chounramany, Minister of Information, from 3:30 to 4:40 p.m. They consider an exchange of news between the Agency and Lao Presse. The Agency is ready to help Radio Lao with its recorded arts broadcasts. At Tseng's request Nouphat gives his own views on current problems.
-      n: '[*Lao Presse*, Feb. 8, 1960, at A-4](https://weburn.kb.se/handskrifter/555/004351555,7000023.pdf#page=15) (enclosure to Tuomioja to Hammarskjöld, Vientiane, Feb. 12, 1960; Hammarskjöld papers, Royal Library, Stockholm; file p. 15; "Samedi, 6 février 1960 de 15h.30 à 16h.40"). Names: Nouphat Chounramany, Ting Yu-ching, Tseng Hsu-pai. Check: the Agency and the Consul, whom the item names only as the "Central News Agency" and "Consul de Chine"; they are taken to be those of Taipei. Check: the spelling of Tseng''s name, the last letters of which are faint on the page.'
+      c: Tseng Hsu-pai, director of the Central News Agency, with Ting Yu-ching, Consul of China in Laos, meets Nouphat Chounramany, Minister of Information, Tourism and Social Affairs, from 3:30 to 4:40 p.m. They consider an exchange of news between the Agency and Lao Presse. The Agency is ready to help Radio Lao with its recorded arts broadcasts. At Tseng's request Nouphat gives his own views on current problems.
+      n: '[*Lao Presse*, Feb. 8, 1960, at A-4](https://weburn.kb.se/handskrifter/555/004351555,7000023.pdf#page=15) (enclosure to Tuomioja to Hammarskjöld, Vientiane, Feb. 12, 1960; Hammarskjöld papers, Royal Library, Stockholm; file p. 15; "Samedi, 6 février 1960 de 15h.30 à 16h.40"). Names: Nouphat Chounramany, Ting Yu-ching, Tseng Hsu-pai. Check: the Agency and the Consul, whom the item names only as the "Central News Agency" and "Consul de Chine"; they are taken to be those of Taipei.'
       tags:
       - name:nouphat-chounramany
       - name:ting-yu-ching
       - name:tseng-hsu-pai
+- add:
+    entry:
+      id: cal.1960-02-06.laos-10
+      when: Feb. 6
+      date: '1960-02-06'
+      time_range: [1960-02-06T05:00Z, 1960-02-06T11:00Z]
+      time_band: afternoon
+      time_zone: Asia/Vientiane
+      place: vientiane
+      thread: laos
+      c: The annual Vientiane tennis championship opens at the National Stadium. Before play the players are presented to Ngon Sananikone, Minister of Youth and Sports, by Oudong Souvannavong, president of the organizing committee.
+      n: 'Communiqué of the Directorate of Youth and Sports, [*Lao Presse*, Feb. 8, 1960, at A-4](https://weburn.kb.se/handskrifter/555/004351555,7000023.pdf#page=15) (enclosure to Tuomioja to Hammarskjöld, Vientiane, Feb. 12, 1960; Hammarskjöld papers, Royal Library, Stockholm; file p. 15; "samedi après-midi", the Saturday before the issue of Monday, Feb. 8). The item goes on at A-5, which is not in the file. Names: Ngon Sananikone, Oudong Souvannavong. Check: the name; the item prints "S.E. Oudom Souvannavong", taken to be Oudong Souvannavong, the minister.'
+      tags:
+      - name:ngon-sananikone
+      - name:oudong-souvannavong
 - add:
     entry:
       id: cal.1960-02-08.laos-3
@@ -41,7 +56,7 @@ ops:
       - australia-new-zealand
       - united-nations
       c: About 12 Australians are to begin 18 months' work at the Pa Mong dam site on the Mekong, by present plans about Nov. 1, 1960. It is to follow the one-week preliminary investigations at Pa Mong and at Sambor in Cambodia.
-      n: '[Hart Schaaf''s note, enclosure no. 1 to Tuomioja to Hammarskjöld, Vientiane, Jan. 22, 1960](https://weburn.kb.se/handskrifter/555/004351555,7000013.pdf#page=7) (Hammarskjöld papers, Royal Library, Stockholm; file p. 7; "commence work at Pa Mong site about 1 November 1960"). See [[cal.1960-01-14.laos-2]]. Check: the day, "about 1 November" in the note; whether the work began then.'
+      n: '[Hart Schaaf''s note, enclosure no. 1 to Tuomioja to Hammarskjöld, Vientiane, Jan. 22, 1960](https://weburn.kb.se/handskrifter/555/004351555,7000013.pdf#page=7) (Hammarskjöld papers, Royal Library, Stockholm; file p. 7; "commence work at the Pa Mong site about 1 November 1960"; the site on the Mekong, file p. 6). See [[cal.1960-01-14.laos-2]]. Check: the day, "about 1 November" in the note; whether the work began then.'
 - add:
     entry:
       id: cal.1960.farm
@@ -49,7 +64,9 @@ ops:
       date: '1960'
       thread: farm
       c: Marketing quotas on wheat are to be in effect for the 1960 crop. In the referendum of July 23, 1959, in the 39-state commercial wheat area, 80.8 percent of the 210,178 farmers voting favored them, 169,760 to 40,427, more than the two-thirds required. The Agriculture Department gave the final count on Aug. 26, 1959.
-      n: 'AP, "Final Tally of Wheat Voting," Washington, Aug. 26, 1959 (clipping, [file p. 5](https://weburn.kb.se/handskrifter/552/004351552,7000048.pdf#page=5); Hammarskjöld papers, Royal Library, Stockholm; "they will be in effect for the 1960 crop"). Check: the paper, which the clipping does not show; the item''s counts, 169,760 and 40,427 making 210,187, not 210,178.'
+      n: 'AP, "Final Tally of Wheat Voting," Washington, Aug. 26, 1959 (clipping, [file p. 5](https://weburn.kb.se/handskrifter/552/004351552,7000048.pdf#page=5); Hammarskjöld papers, Royal Library, Stockholm; "they will be in effect for the 1960 crop"). Check: the paper and its day, which the clipping does not show; the items cut with it carry "Special to The New York Times". Check: the item''s counts, 169,760 and 40,427 making 210,187, not 210,178.'
+      tags:
+      - ok:result-form
 - add:
     entry:
       id: cal.1961.south-asia
@@ -59,7 +76,7 @@ ops:
       also:
       - united-nations
       c: India is to hold its census of 1961 in the Indian-held part of Jammu and Kashmir, with the rest of India. A bill extending the Indian Census Act, 1948, to the State, to allow it, has been introduced in the Indian Parliament, Pakistan's representative writes the President of the Security Council on Sept. 9, 1959. He lists the bill with other Indian moves to bring the State under Indian jurisdiction.
-      n: 'S/4217, letter of Sept. 9, 1959 from the representative of Pakistan to the President of the Security Council, [para. 2, at 9](https://weburn.kb.se/handskrifter/552/004351552,7000086.pdf#page=13) (*Official Records of the Security Council*, Fourteenth Year, Supplement for July–Sept. 1959; Hammarskjöld papers, Royal Library, Stockholm; file p. 13; "in 1961 along with the rest of India"). Check: the census held in the State, from a source that reports it; the day.'
+      n: 'S/4217, letter of Sept. 9, 1959 from the representative of Pakistan to the President of the Security Council, [paras. 1–3, at 9](https://weburn.kb.se/handskrifter/552/004351552,7000086.pdf#page=13) (*Official Records of the Security Council*, Fourteenth Year, Supplement for July–Sept. 1959; Hammarskjöld papers, Royal Library, Stockholm; file p. 13; "in 1961 along with the rest of India", para. 2). Check: the census held in the State, from a source that reports it; the day.'
 - add:
     entry:
       id: cal.1966.south-asia
@@ -69,4 +86,14 @@ ops:
       also:
       - united-nations
       c: The Mangla Dam is expected to be ready in 1966, Radio Pakistan says on July 17, 1959. Begun in Aug. 1955, it is to be 365 feet high and 9,000 feet long, with a reservoir of over 4 million acre-feet; the cost, first put at 23 crores of rupees, has been revised to 140 crores. On completion it is to irrigate about 30 lakhs of acres and generate 300,000 kW. India writes the Security Council on Aug. 7, 1959 that the dam lies in Indian territory Pakistan occupies, a further violation of India's sovereignty and of the Council's resolution of Jan. 17, 1948. It had protested on Aug. 21, 1957, and on Jan. 20, 1958, when Pakistan signed an agreement with foreign engineering firms for the project.
-      n: 'S/4202, letter of Aug. 7, 1959 from the representative of India to the President of the Security Council, [paras. 1–2, at 4](https://weburn.kb.se/handskrifter/552/004351552,7000086.pdf#page=8) (*Official Records of the Security Council*, Fourteenth Year, Supplement for July–Sept. 1959; quoting Radio Pakistan, July 17, 1959; Hammarskjöld papers, Royal Library, Stockholm; file p. 8; "expected to be ready in 1966"). Check: the completion, from a source that reports it done; the day.'
+      n: 'S/4202, letter of Aug. 7, 1959 from the representative of India to the President of the Security Council, [paras. 1–3, at 4](https://weburn.kb.se/handskrifter/552/004351552,7000086.pdf#page=8) (*Official Records of the Security Council*, Fourteenth Year, Supplement for July–Sept. 1959; quoting Radio Pakistan, July 17, 1959; Hammarskjöld papers, Royal Library, Stockholm; file p. 8; "expected to be ready in 1966"). Check: the completion, from a source that reports it done; the day.'
+- add-words:
+    id: cal.1960-01-01.laos-8
+    after: end
+    words: The Council's President had written the King on Dec. 21, 1959, on the expiry of its mandate; the King, in his reply of Dec. 25, published in the *Lao Presse* of Dec. 29, agreed that it expired that day.
+    text: 'Heurtematte to Hammarskjöld, Vientiane, Jan. 1, 1960, [para. 2](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=3) (file p. 3; Hammarskjöld papers, Royal Library, Stockholm).'
+- add-words:
+    id: cal.1960-01-01.laos-7
+    after: end
+    words: The crisis, Heurtematte writes, culminated on Dec. 31 with the King's acceptance of the resignation of the Phoui Sananikone Government, offered by the Government's collective letter to the King of Dec. 30, 1959; a communiqué of the Royal Palace's Secretariat General of Dec. 30 gave the reason the King first refused it, and his letter of Dec. 31 accepted it.
+    text: 'Heurtematte to Hammarskjöld, Vientiane, Jan. 1, 1960, [para. 1](https://weburn.kb.se/handskrifter/555/004351555,7000001.pdf#page=3) (file p. 3; the three papers, enclosures nos. 1–3, file pp. 5–8; Hammarskjöld papers, Royal Library, Stockholm).'
