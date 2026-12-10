@@ -1251,11 +1251,37 @@ entries:
     thread: china-leadership
     follows:
       - cal.1969-05.china-mao-2
-    c: 'Told of Mao''s complaint at the number of soldiers around him, Wang Dongxing says: why should he mind? The military control committees are everywhere, and even the Central Bureau of Guards wear uniforms. By Li Zhisui''s account.'
-    n: '[[w.zhisui-private-life-of-chairman]], 518. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Wang Dongxing, Mao Zedong, Li Zhisui. Check: the day.'
+      - cal.1969-05.china-mao-3
+    c: 'Told of Mao''s complaint at the number of soldiers around him, Wang Dongxing says: why should he mind?{2} The military control committees are everywhere, and even the Central Bureau of Guards wear uniforms. By Li Zhisui''s account.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.zhisui-private-life-of-chairman]], 518; [[w.zhisui-mao-zedong-siren-yisheng]], 497–98 (汪說：「這有什麼可以懷疑的。軍隊搞軍管支左…」). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Wang Dongxing, Mao Zedong, Li Zhisui. Check: the day.'
+    src:
+      c: 9b031621
+      rows:
+        - 'w.zhisui-private-life-of-chairman 518: 2, 3'
+        - 'w.zhisui-mao-zedong-siren-yisheng 497–98: ?'
     gloss:
       title: Commentary
       text:
         - 'Li Zhisui (1994): Li says he "first became aware of Mao''s hostility toward Lin Biao" on this trip (517); Wang Dongxing "refused to connect" Mao''s hostility to uniforms with the coming split (518) ([[w.zhisui-private-life-of-chairman]], 517–18).'
-        - 'Li Zhisui (1994): Li says "Wang Dongxing''s ordinary political acuity was failing him" ([[w.zhisui-private-life-of-chairman]], 518).'
+        - 'Li Zhisui (1994): Li says "Wang Dongxing''s ordinary political acuity was failing him" ([[w.zhisui-private-life-of-chairman]], 518). The Chinese edition has Wang always rather sensitive politically, but not believing that the two men''s relation had begun to crack, 汪一向政治敏感度頗高，但他不相信毛、林兩人關係已漸漸出了裂痕 ([[w.zhisui-mao-zedong-siren-yisheng]], 498).'
     tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:mao-zedong, name:li-zhisui]
+    variants:
+      - unit: '2'
+        witness: w.zhisui-mao-zedong-siren-yisheng
+        reads: Li tells Wang his own reading, that Mao's hostility to the soldiers comes from his discontent at Lin Biao's growing power (我認為毛對軍人的敵意，來自於他對林彪日益坐大的不滿。我將這話告訴了汪東興)
+        at: '497'
+  - id: cal.1969-05.china-mao-3
+    when: May
+    date: 1969-05
+    at: after 1969-05-30
+    thread: china-mao
+    c: 'On the southern trip Mao complains to Li Zhisui of the soldiers around him: so many, in the guesthouses and the villas, all reporting what he does to their superiors. He wants them gone. By Li Zhisui''s account.'
+    n: '[[w.zhisui-private-life-of-chairman]], 518. [[w.zhisui-mao-zedong-siren-yisheng]], 497 (搞這麼多當兵的來作什麼？; 毛知道軍人會向上級如實報告他的活動; 他要這些軍人撤走). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1969-05.china-leadership-7]]. Names: Mao Zedong, Li Zhisui. Check: the day; Li gives May only.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): Li says he "interpreted Mao''s antagonism to the soldiers as a growing struggle with Lin Biao" ([[w.zhisui-private-life-of-chairman]], 518). The Chinese edition has the same: Mao''s hostility to soldiers came from his growing dissatisfaction with Lin Biao''s rising power, 我認為毛對軍人的敵意，來自於他對林彪日益坐大的不滿 ([[w.zhisui-mao-zedong-siren-yisheng]], 497).'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui]
