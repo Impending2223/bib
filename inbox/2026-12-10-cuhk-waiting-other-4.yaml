@@ -1342,7 +1342,6 @@ ops:
       - name:mao-zedong
       - name:chen-yi
       - name:zeng-shan
-      - name:oginga-odinga
 - add:
     entry:
       id: cal.1964-05-10.china-zhou-foreign
@@ -1364,7 +1363,6 @@ ops:
       - name:ji-pengfei
       - name:fang-yi
       - name:lu-xuzhang
-      - name:oginga-odinga
       time_range:
       - 1964-05-10T04:00Z
       - 1964-05-10T10:00Z
@@ -1457,6 +1455,41 @@ ops:
       - 1964-05-09T10:00Z
       time_band: afternoon
       time_zone: Asia/Shanghai
+- add:
+    entry:
+      id: cal.1964-11-16.china-army-2
+      when: Nov. 16
+      date: '1964-11-16'
+      thread: china-army
+      also:
+      - china-foreign
+      c: Algeria. Col. Tahar Zbiri 塔哈尔·兹比里, chief of staff of the people's national army, gives a banquet for the Chinese military delegation under Gen. Yang Yong 杨勇. Zbiri and Yang speak; Yang gives him a gift. The army staff, the commanders of the first, second and third military regions and the Defense Ministry's division heads attend.
+      n: '[[w.renmin-ribao]], [Nov. 18, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/18/3/). The words: 今晚 (Nov. 18, 1964, 3). Names: Yang Yong. Check: the place of the banquet, the paper''s dispatch of the 16th gives none; "Zbiri" and the name of Maj. Ben Shalem from the characters 塔哈尔·兹比里 and 本·沙勒姆.'
+      tags:
+      - polity:prc
+      - polity:dz
+      - name:yang-yong
+      time_range:
+      - 1964-11-16T11:00Z
+      - 1964-11-16T14:00Z
+      time_band: evening
+      time_zone: Asia/Shanghai
+- add:
+    entry:
+      id: cal.1964-11-17.china-army-2
+      when: Nov. 17
+      date: '1964-11-17'
+      place: algiers
+      thread: china-army
+      also:
+      - china-foreign
+      c: Algiers. Boumediene, first deputy premier and defense minister, receives all members of the Chinese military delegation under Gen. Yang Yong 杨勇 and talks with Yang. Ambassador Zeng Tao 曾涛 is present. The delegation has returned to Algiers that day from Constantine, Annaba, Batna and Setif, where the commanders of the military sub-regions welcomed it.
+      n: '[[w.renmin-ribao]], [Nov. 18, 1964, 3](https://cn.govopendata.com/renminribao/1964/11/18/3/). The words: 今天 (Nov. 18, 1964, 3). See [[cal.1964-11-16.china-army-2]]. Names: Yang Yong, Zeng Tao.'
+      tags:
+      - polity:prc
+      - polity:dz
+      - name:yang-yong
+      - name:zeng-tao
 - edit:
     id: cal.1963-10-01.china-leadership-5
     base: 547f1cdf
@@ -1589,17 +1622,24 @@ ops:
     kind: reword
     set:
       n: '[[w.deng-xiaoping-nianpu-1904]], III, 1811 (May 8, 1964); [[w.zhu-de-nianpu-xinbian]], III, 1908 (May 9, 1964; Zhu De 朱德, with Liu Shaoqi 刘少奇, Zhou Enlai 周恩来, Deng Xiaoping 邓小平 and others, receives the minority visiting groups of ten provinces and regions come for May Day 内蒙古、西藏、新疆、广西、宁夏、贵州、云南、四川、青海、甘肃 and the graduating class of the Central Institute for Nationalities 中央民族学院). The order: after [[cal.1964-05-08.china-leadership-6]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1811, its order on the page). The words: 今天下午 (May 10, 1964, 1). Names: Deng Xiaoping, Liu Shaoqi, Zhou Enlai, Zhu De.'
-      time_range:
-      - 1964-05-08T04:00Z
-      - 1964-05-08T10:00Z
-      time_band: afternoon
-      time_zone: Asia/Shanghai
 - edit:
     id: cal.1964-05-10.china-leadership-3
     base: bf71393f
     kind: reword
     set:
       n: '[[w.zhou-enlai-nianpu-1949]], II, 641 (May 10, 1964); [[w.zhou-enlai-waijiao-huodong]], 405 (May 10, 1964; 中午, 接见并宴请). The words: 今天中午; 接见以后 (May 11, 1964, 1). Names: Zhou Enlai.'
+- edit:
+    id: cal.1964-04-18.china-leadership
+    base: 57aaa417
+    kind: reword
+    set:
+      n: '[[w.zhou-enlai-nianpu-1949]], II, 635 (Apr. 18, 1964); [[w.zhou-enlai-waijiao-huodong]], 402–03 (Apr. 18, 1964; 政协礼堂, 首都各界集会纪念第一次亚非会议九周年). The words: 新华社十八日讯; 今天 (Apr. 19, 1964, 3). Names: Zhou Enlai.'
+- edit:
+    id: cal.1964-07-14.china-leadership-9
+    base: 6cfbc5fb
+    kind: reword
+    set:
+      n: '[[w.peng-zhen-nianpu-1902]], IV, 343. The words: 下午 (IV, 343); 今天下午 (July 15, 1964, 1). Names: Peng Zhen, Chiang Kai-shek.'
 - cite:
     id: cal.1963-10-01.china-leadership
     item: '[[w.renmin-ribao]], [Oct. 2, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/02/1/) (Mao receives Williams and his wife; Guo Moruo present)'
@@ -1995,3 +2035,56 @@ ops:
     id: cal.1964-05-09.china-army-2
     add:
     - cal.1964-05-09.china-army
+- cite:
+    id: cal.1964-04-18.china-leadership
+    item: '[[w.renmin-ribao]], [Apr. 19, 1964, 3](https://cn.govopendata.com/renminribao/1964/04/19/3/) (He Long''s speech at the rally)'
+- add-words:
+    id: cal.1964-04-18.china-leadership
+    after: end
+    words: ' He Long 贺龙 speaks. The 22-nation preparatory meeting at Djakarta has set the second Asian-African conference for Mar. 10, 1965, in Africa; China will help prepare it. He names Liu Shaoqi''s visit to five Asian states in 1963 and Zhou''s to thirteen Asian and African states, and says Zhou''s principles for relations with Arab and African states and for aid abroad apply the Bandung principles. He condemns the U.S. in South Vietnam, the Congo and the Indian Ocean, and the coup in Brazil. The paper prints the speech in full.'
+    item: '[[w.renmin-ribao]], [Apr. 19, 1964, 3](https://cn.govopendata.com/renminribao/1964/04/19/3/)'
+- names:
+    id: cal.1964-04-18.china-leadership
+    add:
+    - He Long
+    tags:
+    - name:he-long
+- cite:
+    id: cal.1964-07-14.china-leadership-9
+    item: '[[w.renmin-ribao]], [July 15, 1964, 1](https://cn.govopendata.com/renminribao/1964/07/15/1/) (the rally)'
+- add-words:
+    id: cal.1964-07-14.china-leadership-9
+    after: end
+    words: ' The paper names He Long 贺龙, Luo Ruiqing 罗瑞卿, Huang Yanpei 黄炎培 and Burhan 包尔汉 among those present: about 1,500 people. Liao Chengzhi 廖承志 presides; Liu Ningyi 刘宁一, Cai Tingkai 蔡廷锴 and the air force hero Liu Yudi 刘玉堤 speak. Xu Guangda 许光达, Liu Yalou 刘亚楼 and Wang Hongkun 王宏坤 are also there.'
+    item: '[[w.renmin-ribao]], [July 15, 1964, 1](https://cn.govopendata.com/renminribao/1964/07/15/1/)'
+- names:
+    id: cal.1964-07-14.china-leadership-9
+    add:
+    - He Long
+    - Luo Ruiqing
+    - Huang Yanpei
+    - Liao Chengzhi
+    - Liu Ningyi
+    - Cai Tingkai
+    - Xu Guangda
+    - Liu Yalou
+    tags:
+    - name:he-long
+    - name:luo-ruiqing
+    - name:huang-yanpei
+    - name:liao-chengzhi
+    - name:liu-ningyi
+    - name:cai-tingkai
+    - name:xu-guangda
+    - name:liu-yalou
+- cite:
+    id: cal.1964-10.china-leadership-15
+    item: '[[w.renmin-ribao]], [Nov. 18, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/18/1/) (the contest)'
+- add-words:
+    id: cal.1964-10.china-leadership-15
+    after: end
+    words: ' The paper''s dispatch of Nov. 17 gives more than 400 contestants from communes, factories, mines, schools and offices, twelve events (shooting, grenade and bayonet, tactics, armed river crossing, radio), and the winners; Li Meirong 李美蓉 is first in the women''s rifle event.'
+    item: '[[w.renmin-ribao]], [Nov. 18, 1964, 1](https://cn.govopendata.com/renminribao/1964/11/18/1/)'
+- check:
+    id: cal.1964-10.china-leadership-15
+    text: 'Check: the month: the nianpu gives Oct.; the paper reports the contest "recently" in a dispatch of Nov. 17, and does not date the days.'
