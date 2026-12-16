@@ -13,13 +13,22 @@ The first trial of `work/proposals/workflow-efficiency.md` (section 4), run on t
 
 | Test (section 4) | Old way (lists 1, 3, 5) | New way (lists 2, 4, 6) | Met? |
 |---|---|---|---|
-| Tokens a new entry down by at least 30% | 2,127 (1,191,137 tokens, 560 entries) | 2,368 (1,290,717 tokens, 545 entries) | No: up 11% |
+| Tokens a new entry down by at least 30% | 48,300 weighted (27.06 million, 560 entries) | 45,700 weighted (24.93 million, 545 entries) | No: down 5% |
 | Audit faults per 100 reader ops not higher | 78.5 (318 faults, 405 ops) | 90.4 (416 faults, 460 ops) | No |
 | Real duplicates missed no more than the old way | not yet known | not yet known | Waits for the full comparison |
 | Flags settled by hand at the merge down by at least 80% | 370 (89, 158, 123) | 361 (156, 101, 104) | No: down 2% |
 | No second round | one: list 5 left sections IV and V of the Fisk report unread | none | Yes |
 
-Each list, reader and audit together:
+The token figures in this table are corrected (Dec. 16, morning). The first version used the figure the system reports when an agent ends, which leaves out most of a long run's reading; by it the new way was 11% dearer. The corrected figures come from each agent's own record of its use (`tools/workflow/usage.py`), weighted by the usual price ratios: a token re-read from the cache counts a tenth of a fresh one, and a token written counts five. Readers (Sonnet) and audits (Opus) are added together here without weighting the two models against each other; since Opus costs more per token, the audits' saving counts for somewhat more than this shows.
+
+By role, weighted tokens a new entry:
+
+| | Old way | New way | Change |
+|---|---|---|---|
+| Readers (Sonnet) | 18,700 (10.48 million) | 25,200 (13.71 million) | up 35%, nearly all from list 2's reader |
+| Audits (Opus) | 29,600 (16.58 million) | 20,600 (11.22 million) | down 30% |
+
+Each list, reader and audit together (tokens here are still the figure the system reports, kept for the record):
 
 | List | Way | Tokens | New entries | Tokens a new entry | Faults per 100 reader ops | Entries the audit added | Flags at the merge |
 |---|---|---|---|---|---|---|---|
@@ -32,8 +41,8 @@ Each list, reader and audit together:
 
 ## What the figures mean
 
-- **Cost did not fall.** The new-way readers cost more, not less: two of them each used over 330,000 tokens, against 130,000 to 155,000 for the old-way readers. One of the two lost time on a day-order script that would not finish. The new-way audits cost less (497,000 against 759,000 for the three), but not enough to make up for the readers.
-- **The token figures are rough.** They are the figure the system reports when an agent finishes. Two audits wrote in their notes that they used about 400,000 and 450,000 tokens, against 150,000 and 237,000 reported. The reported figure seems to leave out earlier parts of a long run. Both ways were measured the same way, so the comparison holds, but no figure here should be set beside the 1960 runs' figures.
+- **Cost fell a little, not enough.** By the agents' own records, the new way used 5% less per new entry, against the 30% sought. The audits used 30% less: they made fewer tool calls (115 to 158 against 169 to 181), and each call re-reads the whole of the agent's work so far. The readers used 35% more, and nearly all of that is one reader: list 2's wrote about 620,000 tokens of output, four times any other reader. Its list was the longest (40 documents) and gave the most entries (170), but not four times as many; why it wrote so much is not known.
+- **The duplicate list was hardly used, and cost almost nothing.** The brief told the new readers to run `./bib dupes` before each new entry. They ran it 2 to 4 times each, on the whole patch, about 5,000 tokens of output in all. The saving the proposal expected from it, a shorter search before each entry, was therefore not tried as designed.
 - **The fault counts are not a fair measure.** Each auditor sorts and counts faults in its own way. The list 2 auditor counted about 45 name faults, 38 places and 20 typos that other auditors did not count at all. The spread within each way (48 to 98 old, 58 to 122 new) is wider than the gap between them.
 - **The audits did much of the reading either way.** They added 32% of the old way's entries and 23% of the new way's. The commonest fault on both sides was an act told inside another entry's line or note with no entry of its own (C5).
 - **The duplicate list cannot cut the flags at the merge.** To keep 95% of real duplicates flagged, the merge would have to flag every pair that shares a thread (`tools/workflow/flags.py`: the level comes out at 2.5, one shared thread). At that level all 731 flags of the six lists stay. Every flag the session looked at was two distinct acts, most often a condition dated by the report that tells it, beside the report itself (C6). The list's worth is in putting the likely duplicate first, not in flagging fewer pairs.
