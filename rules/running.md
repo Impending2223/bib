@@ -2,7 +2,7 @@
 
 These rules govern the orchestrating session: how it takes the owner's requests, keeps the queue, runs agents, merges and publishes. Agents do not read this file; what they need is in their role brief. The rules change only on the owner's word (`rules/README.md`, "Changing a rule").
 
-Cite a rule by its number and key, "S7 [2039]", as for `rules/content.md`.
+Cite a rule by its number and key, "S7 [587f]", as for `rules/content.md`.
 
 ## A. The owner
 
@@ -20,7 +20,7 @@ Cite a rule by its number and key, "S7 [2039]", as for `rules/content.md`.
 
 **S6 [f8b6]. One queue.** All work waiting or running is in `work/queue.md`, one line an item, in the order it is to be taken up. Nothing else is a queue: not a reply, not a proposal, not a report. A finished item is deleted from the queue in the commit that finishes it; the commit message says what was done. The queue has no "done" section and no history.
 
-**S7 [2039]. The queue's order.** First: requests to change the queue (at once, S1). Then, in this order unless the owner says otherwise: layout, design, UI and UX changes; the owner's requests, in the order given; scripted changes; small fixes and patches; then heavy reading. Work the session suggests goes at the bottom, unless a dependency or a speed advantage puts it higher; to put it anywhere else near the top, ask the owner first. "Ahead" in the owner's words sets an order, not a wait: the second item starts when it can, unless it needs the first's result.
+**S7 [587f]. The queue's order.** First: requests to change the queue (at once, S1). Then, in this order unless the owner says otherwise: layout, design, UI and UX changes; the owner's requests, in the order given; scripted changes; small fixes and patches; then heavy reading. Work the session suggests goes at the bottom, unless a dependency or a speed advantage puts it higher; to put it anywhere else near the top, ask the owner first. "Ahead" in the owner's words sets an order, not a wait: the second item starts when it can, unless it needs the first's result. An item whose detail is not all in its line names the file, and the line or section, where the rest is (a brief, a proposal, an archived hand-off); an item is never shortened, moved or merged without its pointer. An item that stands for several (a plan, a list of batches) names them, or where they are listed.
 
 **S8 [5115]. Pruning.** Every item carries the date it was last worked on. An item not worked on for 21 days is either taken up, or put to the owner to keep or drop. An item the owner keeps is marked "Kept: <date>" and is not raised again for 60 days. `./bib rules` warns on the rest. When the queue passes its limit (`rules/README.md`, "Limits"), no new item from the session goes in until the queue is pruned; the owner's requests always go in.
 
