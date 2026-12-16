@@ -460,3 +460,7 @@ Each is an item to enter, or to send to a reader, unless its note gives a ground
 - small-readings-x8-held: `follows:` putting the part cal.1960-10-19.testing-2 after cal.1960-10-19.testing-4, -5 and cal.1960-10-19.united-nations-2, which are not parts of the same sitting (Bulletin, Nov. 14, 1960, 766–67: Wadsworth answers each remark). Settle the day's order.
 - cuhk-waiting-frus-8-held: `follows:` putting the part cal.1962-12-12.europe-and-the-alliance-federal-republic-9 (TOP A) after cal.1962-12-12.europe-and-the-alliance-federal-republic-2 (the papers print the list), not a part. Give "See" instead.
 - cuhk-waiting-other-13-held: `follows:` putting the part cal.1963-08-31.china-foreign-3 (Ben Bella's inscription) after cal.1963-08-31.china-foreign-6 (the tour), not a part; the entry's Check on when he wrote stands.
+
+## Pages for new readers (Sonnet, then an Opus audit), from the audit notes of Dec. 16
+
+*Cankao xiaoxi* Jan. 18, 1960 (404 on Dec. 16) and Jan. 21 on; *Renmin ribao* Sept. 11, 1963 p. 5, Sept. 29 pp. 4-5, Oct. 9 pp. 3-6, and the items of runs other-16 to -18 (no patch; their ledger claims stand); Li Zhisui after run 2m; X11's assignment; A/AC.73/3's unread pages and A/AC.73/SR.132, 133, 155 (X10, X12); Macmillan 314-16, Hansard cols. 1219-98, *Bulletin* 219 on (W5); the West German Cabinet's TOP 1 personnel items (frus-8); the C30 rows for Y27's file 49.
