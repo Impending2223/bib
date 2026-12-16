@@ -57,12 +57,19 @@ entries:
   - id: cal.thread.black-nationalism
     s: Black nationalism
     c: Malcolm X and the Nation of Islam, and Black Power. {{1963-11-10|"Message to the Grass Roots."}} {{1964-03-08..1964-06-28|The break, the Muslim Mosque; "The Ballot or the Bullet"; the Organization of Afro-American Unity.}} {{1965-02-21|Malcolm X's assassination.}} {{1966-07-01|CORE's "black power."}} {{1967-04-28..1967-10-28|Ali refuses induction; the Panthers at Sacramento; the Mulford Act; Newton's arrest.}} {{1968-03-04..1968-09-08|The counterintelligence program widened; Newton's trial and conviction; Glenville.}}
+  - id: cal.thread.britain
+    s: Britain
+    c: 'The British government: the Cabinet, the Prime Minister, Parliament and the parties. {{1960-03|Macmillan at Camp David.}} {{1964-11|The sterling crisis.}} {{1967-11|Sterling devalued.}}'
+    aliases: [cal.thread.europe-and-the-alliance-britain]
   - id: cal.thread.burma
     s: Burma
     c: 'Burma: its governments, the border with China, its neighbors.'
   - id: cal.thread.cambodia
     s: Cambodia
     c: 'Cambodia: Sihanouk, the government, its neutrality and its neighbors.'
+  - id: cal.thread.canada
+    s: Canada
+    c: 'Canada: the federal government and the provinces.'
   - id: cal.thread.china
     s: China
     c: 'Communist China: its bomb, its seat at the UN, its quarrel with Moscow, its part in Vietnam, the ambassadorial talks at Warsaw. {{1963-07-31|The test ban refused.}} {{1964-01-27..1964-11|Zhou Enlai''s cable on the Gulf of Tonkin; China''s first atomic test; Zhou Enlai in Moscow.}} {{1965-02-11..1965-08-01|Kosygin with Mao; Chen Yi''s four points through London; the engineers and the antiaircraft divisions into North Vietnam.}} {{1966-01-07..1966-04-22|Gallup on its admission.}} {{1966-05-17|China''s third test.}} {{1967-03-08..1967-10-12|Gallup on the threat to peace; the hydrogen bomb; the "Chinese-oriented" ABM; Nixon''s "Asia After Viet Nam"; Rusk''s "billion Chinese."}} {{1968-10-17..1968-11-29|Chen Yi to Lê Đức Thọ; the Warsaw talks put off.}}'
@@ -73,6 +80,14 @@ entries:
   - id: cal.thread.china-famine
     s: Famine
     c: 'The famine: the deaths and the reports of them, the grain taken, moved and bought abroad, the relief, the Center''s measures. {{1960-06-03|The Taolin report on the deaths.}} {{1960-10-03|Chen Yun on Hebei and Shandong.}} {{1961-01-03|Henan''s relief directive.}}'
+    parent: china-agriculture
+  - id: cal.thread.china-agriculture-irrigation
+    s: Irrigation
+    c: 'Water works and irrigation: wells, canals, reservoirs, dikes and dams for the fields and against floods, drainage, the winter drives for water conservancy.'
+    parent: china-agriculture
+  - id: cal.thread.china-agriculture-pigs
+    s: Pigs
+    c: 'The pig drives: the herds and their counts, breeding and the sows, the pig farms of the communes, the state farms and the towns, the feed.'
     parent: china-agriculture
   - id: cal.thread.china-sixty-articles
     s: Sixty Articles
@@ -97,6 +112,11 @@ entries:
   - id: cal.thread.china-center
     s: Center's daily work
     c: The Politburo's and the Secretariat's sittings on mixed business, the General Office and its callers, the papers sent round, to Yang Shangkun's removal. {{1960-04-02|The "five many."}} {{1961-05|The recordings.}} {{1965-11|Yang Shangkun's last month at the General Office.}}
+    parent: china
+  - id: cal.thread.china-coal
+    s: Coal
+    c: The coal mines, their output and their disasters; the Ministry of the Coal Industry.
+    aliases: [cal.thread.china-industry-coal]
     parent: china
   - id: cal.thread.india-and-china-cultural-revolution
     s: Cultural Revolution
@@ -127,48 +147,8 @@ entries:
     parent: india-and-china-cultural-revolution
   - id: cal.thread.china-economy
     s: Finance and economy
-    c: 'The plan, industry and transport, finance and trade: the commissions'' and ministries'' reports, the Center''s papers on them, the inspections of plants. {{1962-04-19|The Central Finance and Economic Group under Chen Yun.}} {{1964-08-17|The trusts.}} {{1965-11|Deng Xiaoping in the Southwest''s plants.}}'
+    c: 'The plan, finance and trade: the commissions'' and ministries'' reports, the Center''s papers on them, the inspections of plants. {{1962-04-19|The Central Finance and Economic Group under Chen Yun.}} {{1964-08-17|The trusts.}} {{1965-11|Deng Xiaoping in the Southwest''s plants.}}'
     parent: china
-  - id: cal.thread.china-industry
-    s: Industry
-    c: 'Industry as a whole: the plans'' targets and the year''s output, the Center''s papers on the factories and their management, the conferences on industry and transport, the trusts. {{1961-09|The Seventy Articles.}}'
-    parent: china-economy
-  - id: cal.thread.china-industry-chemicals
-    s: Chemicals
-    c: 'The chemical works: fertilizer, rubber, plastics, acids and alkalis; the Ministry of Chemical Industry.'
-    parent: china-industry
-  - id: cal.thread.china-industry-coal
-    s: Coal
-    c: 'The coal mines, their output and their disasters; the Ministry of the Coal Industry.'
-    parent: china-industry
-  - id: cal.thread.china-industry-defense
-    s: Defense industry
-    c: 'Arms, aircraft, ships, radio and electronics: the ministries of machine building for defense and the Defense Industry Office. The bombs and missiles are under Nuclear weapons.'
-    parent: china-industry
-  - id: cal.thread.china-industry-power
-    s: Electric power
-    c: 'Power stations and grids, hydro and thermal, and the dams built for power; the Ministry of Water Conservancy and Electric Power.'
-    parent: china-industry
-  - id: cal.thread.china-industry-steel
-    s: Iron and steel
-    c: 'Iron, steel and the nonferrous metals: the steel targets, the works at Anshan, Wuhan and Baotou, the ore and the mines; the Ministry of Metallurgical Industry.'
-    parent: china-industry
-  - id: cal.thread.china-industry-light
-    s: Light industry and textiles
-    c: 'Consumer goods: cloth and yarn, food processing, paper, the daily necessities, the handicrafts; the Ministries of Light Industry and of the Textile Industry.'
-    parent: china-industry
-  - id: cal.thread.china-industry-machines
-    s: Machine building
-    c: 'Machinery, machine tools, electrical equipment, motor vehicles, tractors and farm machines; the ministries of machine building.'
-    parent: china-industry
-  - id: cal.thread.china-industry-oil
-    s: Oil
-    c: 'The oil fields and refineries, Daqing and Karamay among them; the Ministry of the Petroleum Industry.'
-    parent: china-industry
-  - id: cal.thread.china-transport
-    s: Railways and transport
-    c: 'Railways, roads, rivers, ports, shipping and air lines: the lines built and the traffic carried; the Ministries of Railways and of Communications, civil aviation.'
-    parent: china-economy
   - id: cal.thread.china-third-front
     s: Third Front
     c: 'The interior industrial base: the Third Plan recast for war, Panzhihua and the southwest railways. {{1964-05-15..1964-06-17|The work conference; the third front.}} {{1965-03-29|Zhu De at Chengdu.}} {{1965-11-13|The plan conference.}}'
@@ -209,10 +189,46 @@ entries:
     s: Zhou in Africa
     c: Zhou Enlai's and Chen Yi's tour of ten African countries and Albania, the eight principles of aid. {{1963-12-14|To Cairo.}} {{1963-12-21..1963-12-27|Algeria.}} {{1964-01-15|Accra; the eight principles.}}
     parent: china-foreign
+  - id: cal.thread.china-forests
+    s: Forests, timber, lumber
+    c: The forests, their timber and lumber, logging, afforestation and tree planting; the Ministry of Forestry.
+    parent: china
   - id: cal.thread.china-four-cleanups
     s: Four Cleanups
     c: 'The socialist education movement: the Ten Points, the work teams, Taoyuan, Niujiao, the Twenty-three Articles. {{1963-05-02..1963-05-12|The Hangzhou conference; the First Ten Points.}} {{1964-10-28..1965-05|Yang Shangkun at Niujiao and Xi''an.}} {{1964-12-15..1965-01-14|The work conference; the Twenty-three Articles.}}'
     parent: china
+  - id: cal.thread.china-industry
+    s: Industry
+    c: 'Industry as a whole: the plans'' targets and the year''s output, the Center''s papers on the factories and their management, the conferences on industry and transport, the trusts. {{1961-09|The Seventy Articles.}}'
+    parent: china
+  - id: cal.thread.china-industry-chemicals
+    s: Chemicals
+    c: 'The chemical works: fertilizer, rubber, plastics, acids and alkalis; the Ministry of Chemical Industry.'
+    parent: china-industry
+  - id: cal.thread.china-industry-defense
+    s: Defense industry
+    c: 'Arms, aircraft, ships, radio and electronics: the ministries of machine building for defense and the Defense Industry Office. The bombs and missiles are under Nuclear weapons.'
+    parent: china-industry
+  - id: cal.thread.china-industry-power
+    s: Electric power
+    c: Power stations and grids, hydro and thermal, and the dams built for power; the Ministry of Water Conservancy and Electric Power.
+    parent: china-industry
+  - id: cal.thread.china-industry-steel
+    s: Iron and steel
+    c: 'Iron, steel and the nonferrous metals: the steel targets, the works at Anshan, Wuhan and Baotou, the ore and the mines; the Ministry of Metallurgical Industry.'
+    parent: china-industry
+  - id: cal.thread.china-industry-light
+    s: Light industry and textiles
+    c: 'Consumer goods: cloth and yarn, food processing, paper, the daily necessities, the handicrafts; the Ministries of Light Industry and of the Textile Industry.'
+    parent: china-industry
+  - id: cal.thread.china-industry-machines
+    s: Machinery and tools
+    c: Machinery, machine tools, electrical equipment, motor vehicles, tractors and farm machines; the ministries of machine building.
+    parent: china-industry
+  - id: cal.thread.china-industry-oil
+    s: Oil
+    c: The oil fields and refineries, Daqing and Karamay among them; the Ministry of the Petroleum Industry.
+    parent: china-industry
   - id: cal.thread.china-leadership
     s: Leadership
     c: The Chinese party's leadership and its decisions, at home and abroad.
@@ -269,6 +285,10 @@ entries:
     s: Opera reform
     c: 'The arts and scholarship rectified: Mao''s two instructions, the festival of modern Peking opera, the attacks on philosophers, historians and economists, the ministry purged. {{1964-06-23|Zhou with the festival''s troupes.}} {{1964-06-05..1964-07-31|The festival of modern Peking opera.}} {{1965-04|The Ministry of Culture''s rectification ends.}}'
     parent: china-propaganda
+  - id: cal.thread.china-transport
+    s: Railways and inland transport
+    c: 'Railways, roads, rivers, canals and air lines: the lines built and the traffic carried; the Ministries of Railways and of Communications, civil aviation.'
+    parent: china
   - id: cal.thread.china-seven-thousand
     s: Seven Thousand Cadres
     c: 'The enlarged work conference{{1962| of January 1962}}: Liu''s report, Mao''s self-criticism, Lin Biao''s defense of the Leap. {{1962-01-11|The conference opens.}} {{1962-01-27|Liu Shaoqi''s report.}} {{1962-01-30|Mao''s speech.}}'
@@ -276,6 +296,10 @@ entries:
   - id: cal.thread.china-shanghai-1960
     s: Shanghai and Beidaihe, 1960
     c: The year's targets set at Shanghai; the experts withdrawn and the summer conference at Beidaihe. {{1960-01-07..1960-01-17|The enlarged Politburo at Shanghai.}} {{1960-07-05..1960-08-10|Beidaihe; the Soviet experts recalled.}}
+    parent: china
+  - id: cal.thread.china-shipping
+    s: Shipping
+    c: 'Coasting and seaborne transport: the ports and harbors, the merchant fleet, ocean shipping.'
     parent: china
   - id: cal.thread.china-united-front
     s: United front and nationalities
@@ -329,6 +353,9 @@ entries:
   - id: cal.thread.comecon
     s: Comecon
     c: 'The European members of the Council for Mutual Economic Assistance and its associate member Yugoslavia (Albania, Bulgaria, Czechoslovakia, the German Democratic Republic, Hungary, Poland, Romania): their governments, parties and churches, and their dealings with Moscow, with one another and with the West.'
+  - id: cal.thread.communist-parties-abroad
+    s: Communist parties abroad
+    c: 'The Communist parties of the noncommunist states: their congresses, leaders, splits and campaigns, and their dealings with Moscow and Peking.'
   - id: cal.thread.confirmations
     s: Confirmations
     c: Nominations the Senate divided on by roll call. {{1961-05-08..1961-07-27|Holmes; the Power Commission; Robinson.}} {{1962-01-31..1962-09-11|McCone; McCloskey; Marshall to the Second Circuit.}} {{1963-04-25|The satellite incorporators.}} {{1964-07-09..1964-07-20|Collins to the Community Relations Service.}} {{1967-08-30|Marshall to the Court.}} {{1968-06-26..1968-10-02|Fortas for Chief Justice and Thornberry; the hearings; Fortas withdrawn.}}
@@ -683,30 +710,13 @@ entries:
     c: 'The electoral college: its electors, pledged, unpledged and faithless, the count in Congress, and the proposals to change it. {{1960|Alabama''s unpledged electors nominated; Oklahoma''s electors by convention; Harry Byrd''s fifteen votes; Hawaii''s recount and its three certificates.}} {{1961-01..1961-03|The count.}} {{1964|No Johnson electors on Alabama''s ballot; Mississippi''s unpledged-elector law upheld; the District''s first vote for President.}} {{1965-01..1965-12|Johnson''s amendment, each State''s votes to those who carry it; Nebraska''s and Oklahoma''s applications.}} {{1966-05..1968-11|Gallup on a national vote.}} {{1969-01|The count and the objection.}}'
   - id: cal.thread.europe-and-the-alliance
     s: Europe and the alliance
-    c: 'Britain, Germany, France, Turkey and Greece, and the alliance: its forces and its nuclear arms. {{1960-03|Macmillan at Camp David.}} {{1964-11|The sterling crisis.}} {{1967-11|Sterling devalued.}} {{1968-11|The franc and the mark.}}'
-  - id: cal.thread.europe-and-the-alliance-britain
-    s: Britain
-    c: 'The British government: the Cabinet, the Prime Minister, Parliament and the parties.'
-    parent: europe-and-the-alliance
-  - id: cal.thread.europe-and-the-alliance-federal-republic
-    s: Federal Republic
-    c: 'The West German government: the Chancellor, the Cabinet, the Bundestag and the parties.'
-    parent: europe-and-the-alliance
-  - id: cal.thread.europe-and-the-alliance-france
-    s: France
-    parent: europe-and-the-alliance
+    c: 'NATO and the other security arrangements with non-Bloc European states to which the United States is a party: the alliance''s councils and commands, its forces and its nuclear arms.'
   - id: cal.thread.europe-and-the-alliance-jupiters
     s: Jupiters
     parent: europe-and-the-alliance
   - id: cal.thread.europe-and-the-alliance-kennedy-in-europe
     s: Kennedy in Europe
     parent: europe-and-the-alliance
-  - id: cal.thread.europe-and-the-alliance-turkey
-    s: Turkish coup
-    parent: europe-and-the-alliance
-  - id: cal.thread.canada
-    s: Canada
-    c: 'Canada: the federal government and the provinces.'
   - id: cal.thread.european-community
     s: European Community
     c: The Six and the Seven, and Britain's applications. {{1962-07|The Grand Design.}} {{1963-01..1963-06|The Paulskirche.}}
@@ -716,6 +726,10 @@ entries:
   - id: cal.thread.foreign-aid
     s: Foreign aid
     c: The aid program remade, and cut. {{1962-10|Wheat for the UAR.}} {{1963-11|The Gruening amendment.}} {{1966-02..1967-04|Food for India.}} {{1967-03|The Punta del Este pledge.}}
+  - id: cal.thread.france
+    s: France
+    c: 'The French government: the President, the Cabinet, the Assembly and the parties.'
+    aliases: [cal.thread.europe-and-the-alliance-france]
   - id: cal.thread.freedom-rides
     s: Freedom Rides
     c: CORE's rides to test *Boynton*, and the ICC order that came of them. {{1961-06|Gallup on the marshals.}} {{1967-04|*Pierson v. Ray*, the Jackson clergymen's suit.}}
@@ -748,9 +762,6 @@ entries:
     s: Indonesia
     c: 'Indonesia: Sukarno, the confrontation of Malaysia, the army. {{1964-01|Robert Kennedy''s mission on the confrontation, the cease-fire.}}'
     aliases: [cal.thread.india-and-china-indonesia]
-  - id: cal.thread.singapore
-    s: Singapore
-    c: 'Singapore: self-government, the merger with Malaysia, the separation.'
   - id: cal.thread.intelligence
     s: Intelligence
     c: 'Intelligence at home: the agencies'' oversight and organization, the CIA''s domestic ties, the Bureau''s reports on politics. {{1967-03..1967-11|Nixon''s briefing refused; the Bureau on the New Politics conference.}} {{1968-04..1968-12|The Bureau on Robert Kennedy''s campaign; the King wiretap papers to the press.}}'
@@ -818,6 +829,10 @@ entries:
   - id: cal.thread.japan-and-korea-korean-troops
     s: Korean troops for Vietnam
     parent: korea
+  - id: cal.thread.korea-leadership
+    s: Leadership
+    c: 'The South Korean leadership: the junta and the Supreme Council for National Reconstruction, the President, the cabinet, the Democratic Republican Party.'
+    parent: korea
   - id: cal.thread.japan-and-korea-pueblo
     s: Pueblo
     parent: korea
@@ -826,10 +841,6 @@ entries:
     parent: korea
   - id: cal.thread.japan-and-korea-normalization
     s: Treaty with Japan
-    parent: korea
-  - id: cal.thread.korea-leadership
-    s: Leadership
-    c: 'The South Korean leadership: the junta and the Supreme Council for National Reconstruction, the President, the cabinet, the Democratic Republican Party.'
     parent: korea
   - id: cal.thread.labor
     s: Labor
@@ -935,6 +946,9 @@ entries:
   - id: cal.thread.mississippi-meredith
     s: Meredith march
     parent: mississippi
+  - id: cal.thread.mongolia
+    s: Mongolia
+    c: 'Mongolia: the party and the government, between Moscow and Peking.'
   - id: cal.thread.oil
     s: Oil
     c: Oil imports, the import program, and the world's oil; the world's output, year by year.
@@ -947,6 +961,9 @@ entries:
   - id: cal.thread.war-opposition
     s: Opposition to the war
     c: 'Opposition to the war outside the government: its campaigns, marches and draft resistance, and the laws, inquiries and surveillance they met. {{1965-10|Dodd''s study of the teach-ins; the October demonstrations in the Senate and the House.}} {{1968-08|Chicago''s streets.}}'
+  - id: cal.thread.overseas-chinese
+    s: Overseas Chinese
+    c: 'The Chinese abroad: how the states they live in treat them, their remittances and returns, and Peking''s and Taipei''s dealings with them.'
   - id: cal.thread.peace-corps
     s: Peace Corps
     c: 'The Peace Corps: the proposal, the order and the act, the volunteers, the authorizations and the directors. {{1961-02-01|Gallup''s poll.}} {{1963-07-15|Teachers for Tanganyika.}} {{1966-01-17|Vaughn for Shriver.}}'
@@ -991,6 +1008,9 @@ entries:
   - id: cal.thread.desegregation-schools-uga
     s: University of Georgia
     parent: desegregation-schools
+  - id: cal.thread.singapore
+    s: Singapore
+    c: 'Singapore: self-government, the merger with Malaysia, the separation.'
   - id: cal.thread.sit-ins
     s: Sit-ins
     c: The student sit-ins at lunch counters, from Greensboro. {{1961-03-27|The Jackson library.}}
@@ -1010,10 +1030,6 @@ entries:
   - id: cal.thread.soviet-union
     s: Soviet Union
     c: The Soviet Union apart from Berlin, Cuba and testing. {{1961-01-25|The RB-47 fliers freed.}} {{1965-11-24|Dobrynin on a pause.}} {{1966-12-08..1966-12|The outer space treaty.}} {{1968-03-07..1968-07-01|The nonproliferation treaty; the missile talks agreed.}} {{1968-09-09|The summit sought again.}}
-  - id: cal.thread.soviet-union-leadership
-    s: Leadership
-    c: 'The Soviet leadership: the Presidium and the Central Committee, their sessions and decisions, the fall of Khrushchev.'
-    parent: soviet-union
   - id: cal.thread.soviet-union-alliluyeva
     s: Alliluyeva
     parent: soviet-union
@@ -1029,12 +1045,13 @@ entries:
   - id: cal.thread.soviet-union-un
     s: Khrushchev at the UN
     parent: soviet-union
+  - id: cal.thread.soviet-union-leadership
+    s: Leadership
+    c: 'The Soviet leadership: the Presidium and the Central Committee, their sessions and decisions, the fall of Khrushchev.'
+    parent: soviet-union
   - id: cal.thread.soviet-union-u2
     s: U-2
     parent: soviet-union
-  - id: cal.thread.mongolia
-    s: Mongolia
-    c: 'Mongolia: the party and the government, between Moscow and Peking.'
   - id: cal.thread.space
     s: Space
     c: The space race and the moon program. {{1962-03-07|Joint work offered to Khrushchev.}} {{1963-04-25|Comsat's incorporators.}} {{1963-08-23|Syncom.}}
@@ -1101,6 +1118,16 @@ entries:
   - id: cal.thread.transportation-auto-safety
     s: Auto safety
     parent: transportation
+  - id: cal.thread.turkey
+    s: Turkey
+    c: 'Turkey: its governments, its army and its parties.'
+  - id: cal.thread.turkey-1960-coup
+    s: 1960 coup
+    aliases: [cal.thread.europe-and-the-alliance-turkey]
+    parent: turkey
+  - id: cal.thread.united-nations
+    s: United Nations
+    c: The United Nations' organs and officers, the Security Council's and the Assembly's business, and the United States delegation, where no thread of the matter holds them.
   - id: cal.thread.vietnam
     s: Vietnam
     c: 'The war in Vietnam and the American commitment: the decisions in Washington, Saigon and Hanoi, the fighting, the bombing, and the talks. {{1965-07-28|July 28.}} {{1965-11-14|Ia Drang.}} {{1968-02-27..1968-03-04|The 205,000 request.}} {{1968-03-31|The Mar. 31 address.}} {{1968-05-13|The Paris talks.}} {{1968-10-31..1968-11-02|The bombing halt and Saigon''s refusal.}}'
@@ -1282,15 +1309,16 @@ entries:
   - id: cal.thread.welfare
     s: Welfare
     c: Public assistance and Social Security. {{1960-08-26..1960-08-29|Kerr–Mills.}} {{1961-02-02|Aid to children of the unemployed.}} {{1961-06-30|The Social Security Amendments of 1961.}} {{1962-11-06|Texas's ceiling on aid raised.}} {{1963-11-09|Texas's ceiling raised again.}} {{1965-03-23..1965-11-02|The Howard University address; Gallup on a guaranteed income; Texas joins the federal programs.}} {{1966-03-31..1966-04|New York's Medicaid law.}} {{1967-11-20|*Morris v. Williams*.}} {{1968-06-18|Gallup on a guaranteed income.}}
+  - id: cal.thread.west-germany
+    s: West Germany
+    c: 'The West German government: the Chancellor, the Cabinet, the Bundestag and the parties.'
+    aliases: [cal.thread.europe-and-the-alliance-federal-republic]
   - id: cal.thread.white-house
     s: White House restoration
     c: The restoration of the White House's public rooms under Jacqueline Kennedy and its continuance under Lady Bird Johnson; the Fine Arts Committee, the White House Historical Association, the guidebook.
   - id: cal.thread.women
     s: Women
     c: The status of women in law and policy. {{1964-09-14|The equal rights amendment reported.}} {{1968-01-15..1968-01-18|The Women Doers' Luncheon.}}
-  - id: cal.thread.united-nations
-    s: United Nations
-    c: The United Nations' organs and officers, the Security Council's and the Assembly's business, and the United States delegation, where no thread of the matter holds them.
   - id: cal.thread.yugoslavia
     s: Yugoslavia
     c: 'Yugoslavia: Tito, the party and the government, between the blocs.'
