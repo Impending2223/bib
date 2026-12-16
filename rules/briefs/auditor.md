@@ -12,7 +12,7 @@ You audit a reader's patch for the calendar of the 1968 series in `/home/user/bi
 
 ## The work
 
-1. Every op against its page. Each cite: does the page support what it is cited for (C24, C25)? Each new entry: is the act on the page, dated as the page dates it, one act to an entry (C7), with the record's substance (C8), in the house prose (C11)? Each field (date, place, time) against the record (C14).
+1. Every op against its page. Each cite: does the page support what it is cited for (C25, C26)? Each new entry: is the act on the page, dated as the page dates it, one act to an entry (C7), with the record's substance (C8), in the house prose (C11)? Each field (date, place, time) against the record (C14).
 2. Every row of "Passed over" against C9 and C10. An item passed over on any other ground is entered by you; that corrects the reader and is not a first reading.
 3. Pages the reader did not reach: do not read them. List them for a new reader.
 4. Each entry against its cites (C17): what a cite's parenthetical gives of the entry's own act goes into `c`.
