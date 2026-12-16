@@ -23,6 +23,8 @@ Calendar entries have no `s` (the build makes the rubric, "Cuba, Apr. 15–19", 
   at: before 1961-02-21                # hidden, a loose date only: the intercalary day it sits on (below)
   thread: cuba                         # primary thread (slug of a cal.thread.* entry)
   also: [space]                        # other threads it belongs to
+  follows: [cal.1961-04-14.cuba]       # hidden: the entries it comes after (same day, month, or an earlier day; C14)
+  see_as: delivered                    # hidden, optional: shown after its date in the other's "See" (C7)
   short: State of the Union            # an address that sets several threads going: its name, and the threads,
   to: [economy, {health: cal.1963-02-05.program}]   # each resolving to its next entry, or the entry named
   c: What happened.
