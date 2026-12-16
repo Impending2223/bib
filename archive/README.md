@@ -45,8 +45,8 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R4 | C2 [57fb] |
 | R5 to R16, R13 | C5 [4001]; the press list: `notes/guide/reading.md`, "The press" |
 | R15, R15a | C6 [69ba] |
-| R17, R25b | C7 [a004] |
-| R8a | C8 [4e2f] |
+| R17, R25b | C7 [7f55] |
+| R8a | C8 [ae29] |
 | R18 | C9 [f30c] |
 | R18a | C10 [d06f] |
 | R19, R57 | C11 [7e7d] |

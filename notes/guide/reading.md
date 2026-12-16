@@ -231,7 +231,7 @@ What a report tells (C5, "A report") includes a survey made, an office or confer
 
 A report the Center forwards is an act of the body that made it, and an entry, whether or not the volume prints it. With a date of its own, it is entered on that day; without one, "By" the Center's day, with "Check: the day". The Center's forwarding is its own entry; its line names the report and points to it. The report's text, where unprinted, stays behind "To check:" in the report's own entry.
 
-A sitting (C7): each item, speech or statement made at it is an entry with `part_of:` the sitting.
+A sitting (C7): one entry naming every item, speech or statement. Only when its line would pass about 100 words does each discussed item and each speech of substance become an entry with `part_of:` the sitting; the sitting's line then keeps the rest and names the parts.
 
 NSC meetings. An item opens with its subject or speaker: "Minuteman. Gray briefs." The head keeps the meeting's number and drops item numbers ("Item 1"); items do not repeat "The NSC, 439th meeting,". An entry that stands alone keeps its number. Where `patch-check` counts a number leaving the line as a changed fact, mark the edit `kind: expand`.
 
