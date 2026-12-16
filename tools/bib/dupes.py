@@ -46,6 +46,7 @@ from .markup import plain
 LEVEL = 0.3
 WIDTH = 1
 LOOSE = False
+CROSS = 2
 PRES_LEVEL = 0.1
 MIN_WORDS = 3
 STOP = set("""about after also been being from have into more most only other over said says some such than that their
@@ -132,6 +133,11 @@ def meets(it, x):
     return False
 
 
+def precision(it):
+    """'day', 'month' or 'year'."""
+    return "day" if it["first"] else "month" if it["month"] else "year"
+
+
 def ratio(a, b):
     """STYLE 4: the share of the shorter text's words that the other holds, 0 to 1."""
     wa, wb = a["words"], b["words"]
@@ -148,9 +154,11 @@ def shared(it, x, level=None):
     nm = sorted(it["names"] & x["names"])
     pl = sorted(it["places"] & x["places"])
     r = ratio(it, x)
-    strong = th or [n for n in nm if n != pres] or [p for p in pl if p not in COMMON] or r >= level \
-        or (pres in nm and it["first"] and x["first"] == it["first"] and r >= PRES_LEVEL)
-    if not strong:
+    kinds = bool(th) + bool([n for n in nm if n != pres]) + bool([p for p in pl if p not in COMMON]) + (r >= level)
+    if precision(it) != precision(x):
+        if kinds < CROSS:
+            return None
+    elif not (kinds or (pres in nm and it["first"] and x["first"] == it["first"] and r >= PRES_LEVEL)):
         return None
     score = 3 * bool(th) + sum(1 if n == pres else 2 for n in nm) + sum(0.5 if p in COMMON else 1 for p in pl)
     score += 4 * r + (1 if x["first"] and x["first"] == it["first"] else 0)

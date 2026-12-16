@@ -54,8 +54,9 @@ def in_reach(ix, iy):
         dupes.WIDTH, dupes.LOOSE = w, lo
 
 
-def run(series, tree, pairs, level, pres_level, sample=None, width=None, loose=None):
+def run(series, tree, pairs, level, pres_level, sample=None, width=None, loose=None, cross=None):
     dupes.LEVEL, dupes.PRES_LEVEL = level, pres_level
+    dupes.CROSS = dupes.CROSS if cross is None else cross
     dupes.WIDTH = dupes.WIDTH if width is None else width
     dupes.LOOSE = dupes.LOOSE if loose is None else loose
     pool = dupes.Pool(tree)
@@ -81,10 +82,11 @@ def run(series, tree, pairs, level, pres_level, sample=None, width=None, loose=N
 
 def line(level, pres_level, pairs, r):
     found, ranks, plens, lens, _ = r
-    return ("words %.2f, President %.2f, %d day(s) either side, loose dates %s: found %d of %d (%.1f%%); kept "
+    return ("words %.2f, President %.2f, %d day(s) either side, loose dates %s%s: found %d of %d (%.1f%%); kept "
             "entry's rank: median %d, 90th pct %d; lists of the test: mean %.1f, 90th pct %d; lists of the tree (%d "
             "entries): mean %.1f, median %d, 90th pct %d, max %d"
-            % (level, pres_level, dupes.WIDTH, "yes" if dupes.LOOSE else "no", found, len(pairs),
+            % (level, pres_level, dupes.WIDTH, "yes" if dupes.LOOSE else "no",
+               " (kept on %d kinds of key)" % dupes.CROSS if dupes.LOOSE else "", found, len(pairs),
                100 * found / len(pairs), pct(ranks, .5), pct(ranks, .9), sum(plens) / len(plens), pct(plens, .9),
                len(lens), sum(lens) / len(lens), pct(lens, .5), pct(lens, .9), max(lens)))
 
@@ -104,9 +106,10 @@ def main(argv):
             print(line(level, pl, pairs, run(series, tree, pairs, level, pl, 5000)))
         return
     if argv[:1] == ["widen"]:
-        for w, lo in ((1, False), (1, True), (2, False), (2, True)):
-            print(line(level, pres, pairs, run(series, tree, pairs, level, pres, None, w, lo)))
-        dupes.WIDTH, dupes.LOOSE = width, loose
+        cross = dupes.CROSS
+        for w, lo, cr in ((1, False, 1), (1, True, 1), (1, True, 2), (2, False, 1), (2, True, 1), (2, True, 2)):
+            print(line(level, pres, pairs, run(series, tree, pairs, level, pres, None, w, lo, cr)))
+        dupes.WIDTH, dupes.LOOSE, dupes.CROSS = width, loose, cross
         return
     r = run(series, tree, pairs, level, pres)
     print(line(level, pres, pairs, r))

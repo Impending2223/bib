@@ -41,6 +41,38 @@ def test_meets_other_span():
     assert not dupes.meets(it("a", "1961-06-11"), it("b", "1961-06-05", when="June 5–9"))
 
 
+@pytest.mark.parametrize("date,when,other,loose,width,want", [
+    ("1961", "1961", "1961", False, 1, True),              # year-dated with year-dated
+    ("1961", "1961", "1961-06", False, 1, False),
+    ("1961", "1961", "1961-06", True, 1, True),            # loose: the months of its year
+    ("1961", "1961", "1961-06-03", True, 1, False),        # never the days of a year
+    ("1961-06", "June", "1961", True, 1, True),
+    ("1961-06", "June", "1961-06-30", True, 1, True),      # loose: the days of its month
+    ("1961-06", "June", "1961-07-01", True, 1, False),
+    ("1961-06-03", "June 3", "1961-06", True, 1, True),    # loose: its month and its year
+    ("1961-06-03", "June 3", "1961", True, 1, True),
+    ("1961-06-03", "June 3", "1961-07", True, 1, False),
+    ("1961-06-30", "June 30–July 2", "1961-07", True, 1, True),   # a span: each month it touches
+    ("1961-06-03", "June 3", "1961-06-05", False, 2, True),        # two days either side
+    ("1961-06-03", "June 3", "1961-06-06", False, 2, False),
+])
+def test_meets_loose_and_wide(monkeypatch, date, when, other, loose, width, want):
+    monkeypatch.setattr(dupes, "LOOSE", loose)
+    monkeypatch.setattr(dupes, "WIDTH", width)
+    a, b = it("a", date, when=when), it("b", other)
+    assert dupes.meets(a, b) is want
+    pool = dupes.Pool([b])
+    assert (pool.near(a) == [b]) is want
+
+
+def test_another_precision_needs_two_kinds(monkeypatch):
+    monkeypatch.setattr(dupes, "LOOSE", True)
+    day = it("a", "1961-06-03", thread="berlin", tags=["name:rusk-dean"])
+    assert dupes.shared(day, it("b", "1961-06", thread="berlin")) is None                       # a thread only
+    assert dupes.shared(day, it("b", "1961-06", thread="berlin", tags=["name:rusk-dean"]))      # thread and name
+    assert dupes.shared(day, it("b", "1961-06-04", thread="berlin"))                            # a day: one is enough
+
+
 # ---------------------------------------------------------------- the ratio (STYLE 4)
 
 def test_ratio_share_of_shorter():
