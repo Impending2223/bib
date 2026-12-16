@@ -101,6 +101,24 @@ Read against C7 and C8, three of the pairs counted above as duplicates are not:
 
 So the missed duplicates stand: old way 2 (South Tyrol; the Venus launch, on another day); new way 2 (the Kashmir paper, on another day; the Mexico conference), and 3 Lumumba pairs not yet checked. Sitting items not linked: 4 each way. On this count the new way is not worse, and the owner made it the baseline (Dec. 16): its brief changes are in `rules/briefs/reader.md` and `auditor.md`, with C7 and S11 to match.
 
+## The matching-pass test, revised question (Dec. 16)
+
+On the owner's word ("do these new trials now: the revised question on the Haiku matching pass"), ten Haiku jobs read 2,777 pairs, shuffled, with no label shown (`tools/workflow/matchtest.py`; key and verdicts in `notes/workflow-trial/match/`). The question: is any act recorded twice in the two entries? Verdicts `same`, `part`, `told` (one entry also states, in a clause, an act the other records), `unsure`, `distinct`; `distinct` only where sure; a report and the act it reports, an announcement and its act, a note and its reply, a covering memo with substance of its own are distinct.
+
+| Pairs (known answer) | Pairs | Raised | Called distinct |
+|---|---|---|---|
+| Joined as duplicates by earlier runs, same date, and trial A's two sure ones | 153 | 127 (83%) | 26 |
+| Trial A's sitting items | 6 | 3 | 3 |
+| Trial A's repeated sentence (the Principals) | 1 | 0 | 1 |
+| Trial A's unchecked Lumumba pairs | 3 | 3 | 0 |
+| Passed by the Opus comparison as distinct | 2,614 | 298 (11%): told 154, unsure 96, part 28, same 20 | 2,316 |
+
+- Of the 26 joined pairs called distinct, 17 are two answers at one news conference (or two items of one call or meeting), each entered on its own and later joined. Haiku saw that each time ("separate items of one news conference") but the question gave such a pair no verdict: `part` asked that one entry record the sitting. Three more are items of one sitting of other kinds (a luncheon, a House debate, a congress). The other six are a report beside what it reports, or two cables or calls of one day, which earlier runs joined and the question told Haiku to keep apart.
+- The three sitting items missed are Hammarskjöld's words in his talk with Stevenson; the lines do not say they were said in the talk, and only the telegram shows it.
+- The Principals pair was again called distinct: the job compared the two entries' main acts and did not see the clause.
+- The 298 raised among the 2,614: not checked. The Opus comparison looked for duplicates and sitting items, not for repeated clauses, so some of the 154 `told` may be real faults; the jobs also noted six possible duplicates outside their pairs (`notes/leftovers/merge-followups-2026-12.md`).
+- Cost: 20.6 million weighted Haiku tokens, 494 tool calls; at list prices about $2.10 (cache reads taken at a tenth of input).
+
 ## Left to do
 
 - The follow-ups the merges left are in `notes/leftovers/merge-followups-2026-12.md`.

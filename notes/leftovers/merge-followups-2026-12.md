@@ -483,3 +483,5 @@ Each is an item to enter, or to send to a reader, unless its note gives a ground
 - Feb. 16: the MiG-19 evidence may stand in both cal.1961-02-16.middle-east-7 and cal.1961-02-16.middle-east-11 (a matching-pass job's note, Dec. 16); compare them.
 - An entry of the Congo thread may tell the Identity 1 / Identity 2 plan that cal.1961-02-*.congo-lumumba-7 records (a matching-pass job's note, Dec. 16: notes/workflow-trial/match/key in the scratchpad, pairs 1788 and 1928); find and compare.
 - Mahamba's letter to Hammarskjöld may stand in two entries (a matching-pass job's note, Dec. 16: pairs 685 and 754 of the test); compare them.
+- Feb. 14: the sentence on the Communist statement (Khrushchev's speech of Jan. 6) may stand in both cal.1961-02-14.soviet-union-9 (said by Rusk) and cal.1961-02-14.soviet-union-10 (said by Kennedy), from one memorandum; check who said it (a matching-pass job's note, Dec. 16).
+- Feb. 4: Scheyven's talk with Rusk may stand in both cal.1961-02-04.congo-3 and cal.1961-02-04.congo-5, with different points; compare (a matching-pass job's note, Dec. 16).
