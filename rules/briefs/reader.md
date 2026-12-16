@@ -12,10 +12,10 @@ You read sources against the calendar of the 1968 series in `/home/user/bib`, an
 
 ## The work, for each source in order
 
-1. The cites the calendar already makes to it (`./bib works show <card>`): check each against the page (C28).
+1. The cites the calendar already makes to it (`./bib works show <card>`): check each against the page (C29).
 2. The whole source against the calendar over its span: each event the calendar has that the source treats takes its cite; each event it lacks is a new entry (C5 to C10). Search the calendar for every dated event on your pages, by date, name and thread, before you call it missing.
-3. What the source rests on: the notes of every page you cite, each item registered (C29).
-4. What you pass over (C30) and your leads (C31).
+3. What the source rests on: the notes of every page you cite, each item registered (C30).
+4. What you pass over (C31) and your leads (C32).
 5. Before you hand in: print each day your patch touches and set the day's order (C14); run `python3 tools/daybook/leaveouts.py` on your note; `./bib patch-check <patch>` to 0 errors.
 
 A run is about 100 to 150 pages of text with their notes. Stop at a page boundary, finish the patch, and say which pages you read and which are left.
@@ -23,7 +23,7 @@ A run is about 100 to 150 pages of text with their notes. Stop at a page boundar
 ## What you deliver
 
 - The patch, `inbox/<date>-<name>.yaml`, with the `by:` line your assignment gives.
-- The book-check file, `notes/book-checks/<card without w.>.md`: the copy and its page offset, the pages read, the cites held up (C28), "## Passed over" (C30), "## Leads" (C31).
+- The book-check file, `notes/book-checks/<card without w.>.md`: the copy and its page offset, the pages read, the cites held up (C29), "## Passed over" (C31), "## Leads" (C32).
 - New witnesses in `inbox/witnesses/<patch name>.yaml`; rows you added to `sources/people.yaml`, listed in your note.
 
 Never merge, commit or push, and never edit `lists/cal/*.yaml`. Other agents work at the same time: read a `base` just before you write the op that needs it.

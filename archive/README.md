@@ -62,17 +62,17 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R28 | C20 [416f]; `notes/guide/reading.md`, "The records" |
 | R29, R53 (cards) | C21 [86a4] |
 | R30 | C22 [47b0] |
-| R31 | C23 [1896] |
-| R32, R34 | C24 [a0f3]; `notes/guide/reading.md`, "The claim map" |
-| R35a | C25 [dc8b] |
-| R24 | C26 [ee3a] |
-| R27 | C27 [c2bc]; `notes/guide/reading.md`, "Made public" |
-| R33 | C28 [f2ce] |
-| R35 to R43 | C29 [8d6b]; `notes/guide/reading.md`, "Witnesses" |
-| R44, R48 | C30 [14ea] |
-| R50 | C31 [23ef] |
-| R49, R51, R52, R53 (files) | C34 [74b9] |
-| R54, R54a, R55, R56 | C35 [e43f]; `notes/guide/reading-a-copy.md` |
+| R31 | C24 [8276] |
+| R32, R34 | C25 [a0f3]; `notes/guide/reading.md`, "The claim map" |
+| R35a | C26 [dc8b] |
+| R24 | C27 [ee3a] |
+| R27 | C28 [c2bc]; `notes/guide/reading.md`, "Made public" |
+| R33 | C29 [f2ce] |
+| R35 to R43 | C30 [683e]; `notes/guide/reading.md`, "Witnesses" |
+| R44, R48 | C31 [14ea] |
+| R50 | C32 [23ef] |
+| R49, R51, R52, R53 (files) | C35 [74b9] |
+| R54, R54a, R55, R56 | C36 [e43f]; `notes/guide/reading-a-copy.md` |
 | R58, R59 | `rules/briefs/reader.md`; `notes/guide/reading.md`, "Errors readers make most" |
 
 ## The rest of `notes/`
