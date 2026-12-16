@@ -5,6 +5,7 @@
     python3 tools/workflow/flags.py count FLAGFILE...      flags in each file, and how many score HIGH or over
     python3 tools/workflow/flags.py oldflag                how many joined pairs the merge's own flag would catch
     python3 tools/workflow/flags.py asflag PATCH...        how many of the patches' entries dupes would flag, by level
+    python3 tools/workflow/flags.py pairs TSV...           for each pair a comparison found: dupes' score, old and new flag
 
 1. A flag file is the output of `./bib conflicts` taken right after a merge (notes/workflow-trial/merge-flags-*.txt):
    an entry's id at the head of a line, then "duplicate from PATCH: of ID, ID". One flagged entry is one flag: it is
@@ -20,6 +21,9 @@
    a text similarity over 0.6. Run on the joined pairs as each patch first added them. Dec. 16, 2026: 90 of 212.
 6. `asflag`: each entry a merged patch added, ranked against the tree by dupes; counted where its best pair scores
    5, 6 or 8 or over: how many entries dupes would flag if the merge used it in place of its own flag.
+7. `pairs`: the rows of the full comparison's files (notes/workflow-trial/comparison-*.tsv: day, new_id, list,
+   other_id, other_list, verdict, why); for each, dupes' score (STYLE 2), whether the merge's old flag (STYLE 5) and
+   its flag since Dec. 16 (`new_flag`: the same date and a similarity over 0.6) would raise it. Entries from the tree.
 """
 import glob
 import os
@@ -130,7 +134,29 @@ def main(argv):
             n = sum(1 for it in items if (lambda r: r and r[0][0] >= t)(dupes.rank(it, pool)))
             print("%d entries of the patches in the tree; dupes would flag %d at %d or over" % (len(items), n, t))
         return
+    if argv[:1] == ["pairs"]:
+        from bib import merge
+        rows = [ln.rstrip("\n").split("\t") for f in argv[1:] for ln in open(f, encoding="utf-8")
+                if ln.strip() and not ln.startswith(("#", "day\t"))]
+        ents = tree_entries({r[1] for r in rows} | {r[3] for r in rows})
+        print("verdict\tnew_id\tlist\tother_id\tother_list\tdupes\told_flag\tnew_flag")
+        for r in rows:
+            x, y = ents.get(r[1]), ents.get(r[3])
+            if not (x and y):
+                print("%s\t%s\t%s\t%s\t%s\tnot in the tree" % (r[5], r[1], r[2], r[3], r[4]))
+                continue
+            sc = score(dupes.item(x), dupes.item(y))
+            print("%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s" % (r[5], r[1], r[2], r[3], r[4], sc,
+                                                   "yes" if old_flag(x, y, merge) else "no",
+                                                   "yes" if new_flag(x, y, merge) else "no"))
+        return
     print(__doc__)
+
+
+def new_flag(x, y, merge):
+    """STYLE 7: merge.find_duplicates's test for two calendar entries since Dec. 16, 2026."""
+    return x.get("date") == y.get("date") and \
+        merge.similar(merge.plain(x.get("c", "")), merge.plain(y.get("c", ""))) > 0.6
 
 
 def old_flag(x, y, merge):

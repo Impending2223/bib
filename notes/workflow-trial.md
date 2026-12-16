@@ -15,7 +15,7 @@ The first trial of `work/proposals/workflow-efficiency.md` (section 4), run on t
 |---|---|---|---|
 | Tokens a new entry down by at least 30% | 48,300 weighted (27.06 million, 560 entries) | 45,700 weighted (24.93 million, 545 entries) | No: down 5% |
 | Audit faults per 100 reader ops not higher | 78.5 (318 faults, 405 ops) | 90.4 (416 faults, 460 ops) | No |
-| Real duplicates missed no more than the old way | not yet known | not yet known | Waits for the full comparison |
+| Real duplicates missed no more than the old way | 2 (lists 3, 5) | 3 sure, 1 likely, 3 probable (lists 2, 6) | Not met (the full comparison, below) |
 | Flags settled by hand at the merge down by at least 80% | 370 (89, 158, 123) | 361 (156, 101, 104) | No: down 2% |
 | No second round | one: list 5 left sections IV and V of the Fisk report unread | none | Yes |
 
@@ -45,21 +45,35 @@ Each list, reader and audit together (tokens here are still the figure the syste
 - **The duplicate list was hardly used, and cost almost nothing.** The brief told the new readers to run `./bib dupes` before each new entry. They ran it 2 to 4 times each, on the whole patch, about 5,000 tokens of output in all. The saving the proposal expected from it, a shorter search before each entry, was therefore not tried as designed.
 - **The fault counts are not a fair measure.** Each auditor sorts and counts faults in its own way. The list 2 auditor counted about 45 name faults, 38 places and 20 typos that other auditors did not count at all. The spread within each way (48 to 98 old, 58 to 122 new) is wider than the gap between them.
 - **The audits did much of the reading either way.** They added 32% of the old way's entries and 23% of the new way's. The commonest fault on both sides was an act told inside another entry's line or note with no entry of its own (C5).
-- **The duplicate list cannot cut the flags at the merge.** To keep 95% of real duplicates flagged, the merge would have to flag every pair that shares a thread (`tools/workflow/flags.py`: the level comes out at 2.5, one shared thread). At that level all 731 flags of the six lists stay. Every flag the session looked at was two distinct acts, most often a condition dated by the report that tells it, beside the report itself (C6). The list's worth is in putting the likely duplicate first, not in flagging fewer pairs.
+- **The duplicate list cannot cut the flags at the merge.** To keep 95% of real duplicates flagged, the merge would have to flag every pair that shares a thread (`tools/workflow/flags.py`: the level comes out at 2.5, one shared thread). At that level all 731 flags of the six lists stay. Every flag the session looked at closely was two distinct acts (the session did not look at each; below, the full comparison), most often a condition dated by the report that tells it, beside the report itself (C6). The list's worth is in putting the likely duplicate first, not in flagging fewer pairs.
 - **The duplicate list did help the readers.** The new-way readers found 12 or more events already in the tree or another patch by running it, and added to those entries instead of making new ones. One possible duplicate six days apart, beyond its two-day window, is noted for the full comparison (`notes/leftovers/merge-followups-2026-12.md`).
 - **Sampling the tags was never tried.** Every new-way audit found more than two tag faults in its first fifth, so it checked every entry, as the changed brief says. No script set the tags, because scripts 3 to 5 are not written. That half of the new way waits for them.
 - **Bounded runs held.** No new-way list needs a second reader; one old-way list does (the Fisk report's tables).
 
 ## The merge's own duplicate flag
 
-The flag the merge writes (`tools/bib/merge.py`, `find_duplicates`: the same date, and the same thread or nearly the same words) was never tested against the 95% level set for `./bib dupes`. On the same 212 joined pairs it catches 90 (42.5%); `./bib dupes` catches 192 (90.6%) (`python3 tools/workflow/flags.py oldflag`). In this trial it raised 731 flags and none was a duplicate; the 19 real duplicates were struck by the readers and audits before the merge. Used at the merge in its place, `./bib dupes` would not raise fewer flags: on the 1,102 new February entries it would flag 572 at a level that catches as many joined pairs as the old flag (8), and 988 at a level that catches three in four (5) (`flags.py asflag`). It is a better search, not a better filter.
+The flag the merge writes (`tools/bib/merge.py`, `find_duplicates`: the same date, and the same thread or nearly the same words) was never tested against the 95% level set for `./bib dupes`. On the same 212 joined pairs it catches 90 (42.5%); `./bib dupes` catches 192 (90.6%) (`python3 tools/workflow/flags.py oldflag`). In this trial it raised 731 flags. The session settled them all as distinct acts without reading each pair, and that was wrong: the full comparison (below) found that 7 of them were real or probable duplicates. The 19 duplicates struck before the merge were struck by the readers and audits. Used at the merge in its place, `./bib dupes` would not raise fewer flags: on the 1,102 new February entries it would flag 572 at a level that catches as many joined pairs as the old flag (8), and 988 at a level that catches three in four (5) (`flags.py asflag`). It is a better search, not a better filter.
 
 ### The flag narrowed, Dec. 16
 
 On the owner's word of Dec. 16, 2026 ("narrow the merge flag and run the comparison. Immediate."), the merge now flags two calendar entries of one day only where their lines are nearly the same words (a ratio over 0.6). A shared thread alone no longer flags. Readers and audits go on finding duplicates before the merge. The full comparison is the check that nothing slips past them. Tests: `tests/unit/test_dupflag.py`; the golden `10-fields` lost the one flag of two month-dated entries of one thread (patch-check's own warning on that pair stays).
 
+## The full comparison (Dec. 16)
+
+Five Opus jobs compared each of the 1,102 new entries with every entry of its day, by hand, from day sheets (`tools/workflow/daysheets.py`). They found 21 pairs (`notes/workflow-trial/comparison-*.tsv`); the session settled the 9 they marked unsure by reading both entries. `python3 tools/workflow/flags.py pairs notes/workflow-trial/comparison-*.tsv` gives each pair's score and flags.
+
+| | Old way (lists 1, 3, 5; 560 entries) | New way (lists 2, 4, 6; 542 entries) |
+|---|---|---|
+| The same act entered twice | 2: South Tyrol, Oct. 27, 1960 (list 3); the Venus launch, Feb. 13 and 20 (list 5) | 3: the Kashmir paper, Nov. 8 and 18, 1960; the Committee of Principals, Mar. 2; tax-sparing, Feb. 7, two entries from one document (all list 2); 1 likely: the Mexico conference, March (list 6, against list 3) |
+| Probably the same act | none | 3: CIA reports of Lumumba's death, Feb. 8 and 9, entered from the Station's telegrams beside the old entries from their disseminations (list 2) |
+| An item of a sitting not linked to it | 4 (lists 3, 5) | 4 (list 2) |
+
+- Every pair came from list 2 on the new side. The new way's reader of list 2 ran `./bib dupes` on its whole patch, and dupes scored every one of these pairs at 4 or over; the reader did not act on them.
+- The merge's old flag raised 4 of the 6 sure or likely duplicates and all 3 probable ones. The two it missed lie on different days. The session settled all of them as distinct, unread. The flag as narrowed on Dec. 16 (nearly the same words) would have raised none of the 21 pairs.
+- Settled: the four sure duplicates combined (`./bib combine`, both notes kept); `part_of` set on six items of four sittings. Left: `notes/leftovers/merge-followups-2026-12.md`.
+- Cost: 4.41 million weighted tokens (Opus), about 4,000 a new entry, beside about 47,000 for the reading and audit.
+
 ## Left to do
 
-- The full comparison of the month by hand: the only measure of missed duplicates. Running since Dec. 16 (above).
 - The follow-ups the merges left are in `notes/leftovers/merge-followups-2026-12.md`.
 - Trial B (reading from text) and scripts 3 to 5 and 7 wait until the owner has seen this.

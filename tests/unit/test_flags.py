@@ -31,3 +31,11 @@ def test_old_flag():
     assert flags.old_flag(a, {"date": "1961-02-04", "thread": "burma", "c": "Another."}, merge)
     assert not flags.old_flag(a, {"date": "1961-02-05", "thread": "burma", "c": "One thing."}, merge)
     assert not flags.old_flag(a, {"date": "1961-02-04", "thread": "laos", "c": "Quite different words here."}, merge)
+
+
+def test_new_flag():
+    from bib import merge
+    a = {"date": "1961-02-04", "thread": "burma", "c": "One thing happened in Rangoon today."}
+    b = dict(a, c="Something else entirely, in another city.")
+    assert flags.old_flag(a, b, merge) and not flags.new_flag(a, b, merge)
+    assert flags.new_flag(a, dict(a, thread="laos"), merge)
