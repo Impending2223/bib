@@ -12,7 +12,9 @@ years 1960 to 1970 page by page.
 again with the same line. Start it in the background and let it run to the end; it logs to SCRATCH/run.log. The
 upload is not done here: this machine holds no Drive credentials of its own. `run` ends by printing the file
 reference the Drive connector's create_file takes (`sha256:HEX:PATH`); after the upload, `record` writes the new
-file's Drive id into the book-check file.
+file's Drive id into the book-check file. Where the book-check file already gives an OCR text's Drive id for the
+copy, the text is uploaded over that file (the connector's update_file), never as a second file: the owner must
+approve each trash on the Drive, file by file, so no step may leave a file to be trashed (reading-a-copy.md, s. 8).
 
 STYLE (keep it):
  1. Fetch with curl from Drive's download address (notes/guide/reading-a-copy.md, section 3), into SCRATCH only,
