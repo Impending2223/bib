@@ -9,7 +9,8 @@ $ ./bib patch-check inbox/06-deferred-1.yaml
 --- exit 0
 
 $ ./bib patch-check inbox/06-deferred-2.yaml
-== 06-deferred-2.yaml: 0 errors, 0 warnings
+== 06-deferred-2.yaml: 0 errors, 1 warnings
+  warn   cal.1961-04-29.press-and-broadcasting: a duplicate of cal.1961-04-29.laos, cal.1961-04-29.cuba, cal.1961-04-29.berlin-and-vienna, cal.1961-04-29.laos-2, cal.1961-04-29.cuba-bay-of-pigs, cal.1961-04-29.vietnam? at the merge (./bib resolve cal.1961-04-29.press-and-broadcasting --take ...; keep, for a duplicate that is distinct)
 
 --- exit 0
 
@@ -18,6 +19,8 @@ $ ./bib merge --auto inbox/06-deferred-1.yaml inbox/06-deferred-2.yaml
   deferred  cal.1961-04-29.press-and-broadcasting: check: the entry is in the ledger, not yet the tree
   0 entries changed; read: 
 == fx-deferred-add (auto)
+  conflict  cal.1961-04-29.press-and-broadcasting: possible duplicate of cal.1961-04-29.laos, cal.1961-04-29.cuba, cal.1961-04-29.berlin-and-vienna, cal.1961-04-29.laos-2, cal.1961-04-29.cuba-bay-of-pigs, cal.1961-04-29.vietnam
   1 entries changed; read: cal.1961-04-29.press-and-broadcasting
+  1 conflicts left in the entries: ./bib conflicts, ./bib reconcile
 
---- exit 0
+--- exit 1
