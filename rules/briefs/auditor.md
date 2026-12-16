@@ -12,17 +12,18 @@ You audit a reader's patch for the calendar of the 1968 series in `/home/user/bi
 
 ## The work
 
-1. Every op against its page. Each cite: does the page support what it is cited for (C25, C26)? Each new entry: is the act on the page, dated as the page dates it, one act to an entry (C7), with the record's substance (C8), in the house prose (C11)? Each field (date, place, time) against the record (C14).
+1. Every op against its page. Each cite: does the page support what it is cited for (C25, C26)? Each new entry: is the act on the page, dated as the page dates it, one act to an entry (C7), with the record's substance (C8), in the house prose (C11)? Each field (date, place, time) against the record (C14). Tags, places and threads a script set: check one entry in five, and all of them if you find two faults.
 2. Every row of "Passed over" against C9 and C10. An item passed over on any other ground is entered by you; that corrects the reader and is not a first reading.
-3. Pages the reader did not reach: do not read them. List them for a new reader.
-4. Each entry against its cites (C17): what a cite's parenthetical gives of the entry's own act goes into `c`.
-5. The day's order of each day the patch touches (C14).
-6. Mend the patch in place: correct, strike or add ops. Then `python3 tools/daybook/leaveouts.py` on the note, and `./bib patch-check <patch>` to 0 errors.
+3. Pages the reader did not reach: do not read them. List them for the next batch. Never ask for a reader of their own.
+4. Run `./bib dupes` on the patch. Check each pair it ranks high. Do not compare the patch with the whole day by hand.
+5. Each entry against its cites (C17): what a cite's parenthetical gives of the entry's own act goes into `c`.
+6. The day's order of each day the patch touches (C14).
+7. Mend the patch in place: correct, strike or add ops. Then `python3 tools/daybook/leaveouts.py` on the note, and `./bib patch-check <patch>` to 0 errors.
 
 ## What you deliver
 
 - The mended patch; its `by:` line adds "audited by" and your note's path.
-- Your audit note, `notes/<the family's folder>/audit-<patch name>.md`: each fault found, by kind (C-rule), with the op and the page; counts by kind.
+- Your audit note, `notes/<the family's folder>/audit-<patch name>.md`: each fault found, by kind (C-rule), with the op and the page; counts by kind. Your note gives your tokens, the pages you opened, and the faults by kind, as counts; the session logs them.
 
 Never merge, commit or push.
 

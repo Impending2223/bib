@@ -78,7 +78,7 @@ Five Opus jobs compared each of the 1,102 new entries with every entry of its da
 
 - Every pair came from list 2 on the new side. The new way's reader of list 2 ran `./bib dupes` on its whole patch, and dupes scored every one of these pairs at 4 or over; the reader did not act on them.
 - The merge's old flag raised 4 of the 6 sure or likely duplicates and all 3 probable ones. The two it missed lie on different days. The session settled all of them as distinct, unread. The flag as narrowed on Dec. 16 (nearly the same words) would have raised none of the 21 pairs.
-- Settled: the four sure duplicates combined (`./bib combine`, both notes kept); `part_of` set on six items of four sittings. Left: `notes/leftovers/merge-followups-2026-12.md`.
+- Settled: the four sure duplicates combined (`./bib combine`, both notes kept), one of them undone later the same day (below, "rescored"); `part_of` set on six items of four sittings. Left: `notes/leftovers/merge-followups-2026-12.md`.
 - Cost: 4.41 million weighted tokens (Opus), about 4,000 a new entry, beside about 47,000 for the reading and audit.
 
 ## The Haiku test (Dec. 16)
@@ -90,7 +90,16 @@ On the owner's word ("run the Haiku test"), ten Haiku jobs read the 731 flags th
 - Its other 71 "same" and 62 "part": 70 and 61 of them cite one FRUS document in both entries. A sample read by the session is nearly all a report beside the act it reports, or a summary line beside an entry for one of its items: distinct by C6 and C7. A few are summaries that repeat another entry's act. None was checked one by one.
 - Cost: 12.0 million weighted Haiku tokens, 323 tool calls; at list prices about $1.20 (cache reads taken at a tenth of input, a price not checked). The Opus comparison, on the same entries by days, about $12.50.
 
-So Haiku is about a tenth of the cost, but on this task it missed 3 of the 7 duplicates, the clearest among them, and every sitting item, and its 137 other calls would all need reading.
+So Haiku is about a tenth of the cost. Its three "misses" are not duplicates by the rules (below); it did miss both sitting items among the flags, and its 137 other calls would all need reading.
+
+### The trial's duplicates rescored by the rules (Dec. 16)
+
+Read against C7 and C8, three of the pairs counted above as duplicates are not:
+- Tax-sparing, Feb. 7: Rashish's covering memorandum adds substance of its own (doubts, and advice to see Dillon), so it is an entry (C8), and Martin's memorandum is another act. The combine was undone; Rashish's entry `follows:` Martin's.
+- The Committee of Principals, Mar. 2: two acts, two entries. The fault was a sentence of the Fisk report's entry ("Senior officials settle every question but the number of on-site inspections") telling the Principals' meeting; it was moved into the meeting's entry, with its cite (Poole, 94). The fault lay in an old entry, not in what the new way wrote.
+- Lumumba, Feb. 9 (the contact's belief, from a talk of Feb. 2): unsettled until the TDCS numbers are checked against the Station's telegrams (`notes/leftovers/merge-followups-2026-12.md`).
+
+So the missed duplicates stand: old way 2 (South Tyrol; the Venus launch, on another day); new way 2 (the Kashmir paper, on another day; the Mexico conference), and 3 Lumumba pairs not yet checked. Sitting items not linked: 4 each way. On this count the new way is not worse, and the owner made it the baseline (Dec. 16): its brief changes are in `rules/briefs/reader.md` and `auditor.md`, with C7 and S11 to match.
 
 ## Left to do
 

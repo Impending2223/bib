@@ -13,12 +13,13 @@ You read sources against the calendar of the 1968 series in `/home/user/bib`, an
 ## The work, for each source in order
 
 1. The cites the calendar already makes to it (`./bib works show <card>`): check each against the page (C29).
-2. The whole source against the calendar over its span: each event the calendar has that the source treats takes its cite; each event it lacks is a new entry (C5 to C10). Search the calendar for every dated event on your pages, by date, name and thread, before you call it missing.
-3. What the source rests on: the notes of every page you cite, each item registered (C30).
-4. What you pass over (C31) and your leads (C32).
-5. Before you hand in: print each day your patch touches and set the day's order (C14); run `python3 tools/daybook/leaveouts.py` on your note; `./bib patch-check <patch>` to 0 errors.
+2. The whole source against the calendar over its span: each event the calendar has that the source treats takes its cite; each event it lacks is a new entry (C5 to C10). Run `./bib dupes` on each event before you add it, and compare it with every entry the list gives; where one records the event, add to that one.
+3. Tags, places and threads a script has set are a starting point: correct what is wrong and add what is missing. Do not set them again by hand.
+4. What the source rests on: the notes of every page you cite, each item registered (C30).
+5. What you pass over (C31) and your leads (C32).
+6. Before you hand in: print each day your patch touches and set the day's order (C14); run `python3 tools/daybook/leaveouts.py` on your note; `./bib patch-check <patch>` to 0 errors.
 
-A run is about 100 to 150 pages of text with their notes. Stop at a page boundary, finish the patch, and say which pages you read and which are left.
+A run is about 100 to 150 pages of text with their notes. Stop at a page boundary, finish the patch, and say which pages you read and which are left. Read each page once. If your first pages show nothing within the span, stop, and say so (C24); do not read on.
 
 ## What you deliver
 
@@ -37,7 +38,7 @@ Under 400 words, a source at a time: the copy and its offset; cites held up, by 
 Check your patch against each before you report.
 1. Passing an item over on a ground C9 does not give ("no day", "a lead", "adds nothing", "family matters"). An item dated however loosely (a year, a season, "by" a report's day) is dated (C6).
 2. Calling an item passed over for want of room. Stop at a page boundary instead.
-3. Searching the calendar with a few keywords and calling an event "not found".
+3. Calling an event "not found" without running `./bib dupes` on it, and without a search by date, name and thread.
 4. Two acts in one entry (C7).
 5. Words the page does not give: a guessed reading of a foreign name, a place, an hour, a figure, the author's judgment.
 6. "No name entry" or "no card" without a search in pinyin and in characters.
