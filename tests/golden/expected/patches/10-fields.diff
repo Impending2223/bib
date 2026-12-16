@@ -80,7 +80,7 @@
 +    tags: [name:kennedy-john-f, name:bundy-mcgeorge]
    - id: cal.1961-04-30.cuba-bay-of-pigs
      when: Apr. 30
-@@ -8006,2 +8015,10 @@
+@@ -8006,2 +8015,15 @@
      time_band: afternoon
      time_zone: Asia/Shanghai
 +  - id: cal.1961-04.space
@@ -91,3 +91,8 @@
 +    c: Kennedy asks Taylor for a study of the landing, its echo in Moscow too.
 +    n: '[[w.reeves-president-kennedy]], 100. Names: Kennedy, Taylor.'
 +    tags: [name:kennedy-john-f, ok:fields-place]
++    conflict:
++      - kind: duplicate
++        of:
++          - cal.1961-04.cuba-bay-of-pigs-6
++        from: fx-fields-fixed
