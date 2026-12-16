@@ -8,6 +8,20 @@ import pytest
 from bib import dupes, ledger, store
 
 
+@pytest.fixture(autouse=True)
+def narrow(monkeypatch):
+    """The tables below were written for one day either side, day with day (the first trial); the widened setting is
+    tested by name (test_meets_loose_and_wide, test_another_precision_needs_two_kinds, test_defaults)."""
+    monkeypatch.setattr(dupes, "WIDTH", 1)
+    monkeypatch.setattr(dupes, "LOOSE", False)
+
+
+def test_defaults():
+    import importlib
+    fresh = importlib.reload(dupes)
+    assert (fresh.WIDTH, fresh.LOOSE, fresh.CROSS, fresh.LEVEL, fresh.PRES_LEVEL) == (2, True, 2, 0.3, 0.1)
+
+
 def it(eid, date, thread="t", c="", **kw):
     e = {"id": eid, "date": date, "thread": thread, "c": c}
     e.update(kw)

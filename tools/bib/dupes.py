@@ -6,10 +6,13 @@ changes nothing.
     ./bib dupes PATCH [PATCH...]    each calendar entry the patch adds (an `add` op)
 
 STYLE
- 1. The days: the entry's date, the day before and the day after; an entry over a span ("Apr. 15–19"; its last day
-    by daybook.end_of), its span and a day either side. Another entry falls on them where its own span meets them.
-    A month-dated entry ('1961-04') is compared with the month-dated entries of its month only; a year-dated one
-    with none.
+ 1. The days: the entry's date and WIDTH (2) days either side; an entry over a span ("Apr. 15–19"; its last day by
+    daybook.end_of), its span and two days either side. Another day-dated entry falls on them where its own span
+    meets them. A day-dated entry is also compared with the month-dated entries of each month its span touches and
+    the year-dated entries of those years; a month-dated entry with the month-dated of its month, the year-dated of
+    its year and the day-dated whose span touches its month; a year-dated entry with the year- and month-dated of its
+    year, not its days (tried, Dec. 16, 2026: no pair of the test more, and lists of up to 1,255 entries). (LOOSE;
+    with LOOSE off, and WIDTH 1, only day with day and like with like: the first trial.)
  2. The pool: the calendar's dated entries in the tree; the entries the patches waiting in inbox/*.yaml add (not
     inbox/merged/, held/ or superseded/); and the ledger's claims (inbox/new-entries.tsv), which give a date, a
     thread and a few words only, leaving out a claim its words mark "(not used". An id is taken once: from the
@@ -20,6 +23,9 @@ STYLE
     and the sitting President's name tag, which he has on all his own acts (as in tools/daybook/frus_survey.py,
     STYLE 5). His tag counts alone only on the same first day with a ratio of PRES_LEVEL or over: a news
     conference cut into one entry a subject, then joined, shares little more than his name and a few words.
+    An entry dated to another precision (a day against a month or a year, a month against a year) is kept only where
+    it shares CROSS (2) of the four kinds of key: a thread, a name other than the President's, a place other than a
+    common one, a ratio at LEVEL. With one kind, the lists of the whole tree were twice as long, for one pair more.
  4. The ratio: the share of the shorter text's words that the other text holds. A text's words: its `c` (a ledger
     claim's words), plain (markup off) and folded (store.fold), the words of four letters or more, less STOP; a text
     of fewer than MIN_WORDS such words has a ratio of 0. The share of the shorter text serves a ledger claim of a
@@ -32,7 +38,8 @@ STYLE
     where it waits when not in the tree; under it the first 90 characters of its `c`, plain (a claim's words).
  7. LEVEL and PRES_LEVEL were set from the pairs that `combine` joined (tools/workflow/dupes_test.py; the figures
     in notes/dupes-test.md): the lowest levels that find every pair of the test the higher would, the lists'
-    length counted.
+    length counted. WIDTH, LOOSE and CROSS too: the owner's test, 95% of the joined pairs, is out of reach of any
+    window of two days and of the loose dates (195 of the 212 pairs at most); the setting kept finds 192.
 Not wired into patch-check or the merge (the assignment of Dec. 16, 2026).
 """
 import datetime
@@ -44,8 +51,8 @@ from . import daybook, ledger, store
 from .markup import plain
 
 LEVEL = 0.3
-WIDTH = 1
-LOOSE = False
+WIDTH = 2
+LOOSE = True
 CROSS = 2
 PRES_LEVEL = 0.1
 MIN_WORDS = 3

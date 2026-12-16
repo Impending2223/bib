@@ -3,10 +3,13 @@ notes/dupes-test.md. Reads only.
 
     python3 tools/workflow/dupes_test.py            the figures at dupes.LEVEL and dupes.PRES_LEVEL
     python3 tools/workflow/dupes_test.py sweep      the figures at other levels too (on a sample of the lists)
+    python3 tools/workflow/dupes_test.py widen      the figures at one and two days either side, with and without
+                                                    the loose dates (dupes STYLE 1, 3), on every list (ten minutes)
 
 1. The joined pairs: an entry of the tree with an alias, where the two `add` ops (the kept entry's and the alias's)
-   are both in inbox/merged/ (the first op of an id there, as tools/workflow/measure.py reads them), and the
-   alias's days meet the kept entry's (dupes STYLE 1).
+   are both in inbox/merged/ (the first op of an id there, as tools/workflow/measure.py reads them): 212 on Dec.
+   16, 2026. The figures are given for all of them, and for those whose days meet at a day either side, day with
+   day or month with month (172; the first trial's).
 2. A pair is found where `dupes` run on the alias's entry, as its patch added it, lists the kept entry, as its own
    patch added it, among the tree's other entries. The rank is the kept entry's place in that list (1 = first).
 3. The length of the lists: `dupes` run on every dated entry of the tree against the rest; and on the aliases of
