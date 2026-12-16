@@ -1084,13 +1084,14 @@ entries:
     date: '1961-02-04'
     place: omaha
     thread: defense
-    c: 'McNamara at SAC''s headquarters, Omaha: alarmed by the rigidity of the Single Integrated Operational Plan and the civilians'' slight control of the strategic forces; the danger of missiles fired by accident or without the White House''s sanction.'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 20. Check: Poole, 36, has McNamara at Omaha Feb. 5–6. Names: McNamara.'
+    c: 'McNamara at SAC''s headquarters, Omaha: alarmed by the rigidity of the Single Integrated Operational Plan and the civilians'' slight control of the strategic forces; the danger of missiles fired by accident or without the White House''s sanction.{1} General Power and his staff brief him on the plan, by Kaplan''s account; he returns eager to control both the Joint Chiefs'' appetite for nuclear weapons and the pace and scope of a nuclear war.{2}'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 20; [[w.kaplan-wizards-of-armageddon]], 262. Check: Poole, 36, has McNamara at Omaha Feb. 5–6. Names: McNamara, Power.'
     src:
-      c: e85e7370
+      c: 72443bc5
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 20: all'
-    tags: [name:mcnamara-robert-s]
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 20: 1'
+        - 'w.kaplan-wizards-of-armageddon 262: 2'
+    tags: [name:mcnamara-robert-s, name:power-thomas-s]
   - id: cal.1961-02-04.defense-2
     when: Feb. 4
     date: '1961-02-04'
@@ -3358,6 +3359,44 @@ entries:
     thread: european-community
     c: 'The heads of state and government of the six EEC members meet in Paris. Aims: closer political cooperation and a single European market.'
     n: 'Memorandum of Conversation, Jan. 26, 1961, [FRUS 1961–63, XIII, doc. 278](https://history.state.gov/historicaldocuments/frus1961-63v13/d278), n.3. Made public: FRUS 1961–63, XIII (1994). To check: the communiqué and the six governments'' accounts.'
+  - id: cal.1961-02-10.defense
+    when: By Feb. 10
+    date: '1961-02-10'
+    thread: defense
+    c: McNamara tells Hitch and Enthoven he is very impressed with the WSEG-50 study, after its briefing of Jan. 26. They agree with it on specific weapons, not on counterforce, which WSEG finds ineffective; they hold all-out city destruction immoral and strategically unwise, and say controlling the escalation of nuclear war, with a reserve withheld, is worth trying. They urge him to hear Kaufmann's counterforce briefing too. He agrees.
+    n: '[[w.kaplan-wizards-of-armageddon]], 259–60. Names: McNamara, Hitch, Enthoven, Kaufmann. Check: the day; Kaplan places it after the briefing of Jan. 26 and before the Kaufmann briefing of Feb. 10.'
+    tags: [name:mcnamara-robert-s, name:hitch-charles-j, name:enthoven-alain-c, name:william-kaufmann]
+  - id: cal.1961-02-10.defense-3
+    when: By Feb. 10
+    date: '1961-02-10'
+    thread: defense
+    c: 'Kaufmann, troubled that the counterforce, no-cities idea leaves open how to end a nuclear war, raises it with Frank Trinkl, one of his assistants. Trinkl does not see the problem: once the Soviets saw that more strikes would hurt them more than help them, they would stop.'
+    n: '[[w.kaplan-wizards-of-armageddon]], 260–61 ("recently," before the briefing of Feb. 10). Names: Kaufmann, Trinkl. Check: the day.'
+    tags: [name:william-kaufmann, name:frank-trinkl]
+  - id: cal.1961-02-10.defense-4
+    when: By Feb. 10
+    date: '1961-02-10'
+    thread: defense
+    c: 'Kaufmann raises the same point, how to end a nuclear war, with his Air Force sponsor, General Noel Parrish, who is interested in attacking only military targets however the war goes, and thinks that would force the Soviets to surrender. A big argument; Kaufmann: "Suppose we do knock out most of their counterforce targets. What do we do then—go buzzing about in bombers and shouting ''Quit''?"'
+    n: '[[w.kaplan-wizards-of-armageddon]], 261 (after Kaufmann''s doubt had "recently" begun, before the briefing of Feb. 10). See [[cal.1961-02-10.defense-3]]. Names: Kaufmann, Parrish. Check: the day.'
+    tags: [name:william-kaufmann, name:noel-parrish]
+  - id: cal.1961-02-10.defense-2
+    when: Feb. 10
+    date: '1961-02-10'
+    time: 1961-02-10T20:00Z
+    thread: defense
+    follows:
+      - cal.1961-02-10.defense
+      - cal.1961-02-10.defense-3
+      - cal.1961-02-10.defense-4
+    c: 'McNamara hears William Kaufmann''s counterforce briefing, 3 p.m. Kaufmann, Enthoven and Marvin Stern attend, McNamara the only one who has not heard it; fifty-four charts, an hour for McNamara. Kaufmann: the counterforce, no-cities idea guides the first round or two of a nuclear war but leaves open how to end it; he proposes, from a chart by Norman Hanounian of RAND, a cutoff at 8,000 to 10,000 megatons, past which fallout makes fatalities roughly the same whatever the targets. McNamara, who liked WSEG-50 for fixing a point at which to tell the Joint Chiefs "No more nuclear weapons," finds that cutoff too loose to hold their appetites.'
+    n: '[[w.kaplan-wizards-of-armageddon]], 260–62 ("Friday, February 10, at 3 P.M."). The order: after [[cal.1961-02-10.defense]], Hitch and Enthoven urge him to hear it and he agrees; after [[cal.1961-02-10.defense-3]], Kaufmann''s doubt "recently" before it ([[w.kaplan-wizards-of-armageddon]], 260–61); after [[cal.1961-02-10.defense-4]], the same point raised with Parrish ([[w.kaplan-wizards-of-armageddon]], 261). Names: McNamara, Kaufmann, Enthoven, Stern, Hanounian.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Kaplan (1983): Kaufmann''s briefing, with the prodding of Enthoven, Rowen and Hitch, persuades McNamara that if nuclear war came the U.S. should at least try to keep it from getting out of hand, and that he must give the President "options" ([[w.kaplan-wizards-of-armageddon]], 262).'
+    tags: [name:mcnamara-robert-s, name:william-kaufmann, name:enthoven-alain-c, name:marvin-stern, name:norman-hanounian]
+    time_zone: America/New_York
   - id: cal.1961-02-11.soviet-union
     when: Feb. 11–13
     date: '1961-02-11'
