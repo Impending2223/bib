@@ -81,6 +81,17 @@ Five Opus jobs compared each of the 1,102 new entries with every entry of its da
 - Settled: the four sure duplicates combined (`./bib combine`, both notes kept); `part_of` set on six items of four sittings. Left: `notes/leftovers/merge-followups-2026-12.md`.
 - Cost: 4.41 million weighted tokens (Opus), about 4,000 a new entry, beside about 47,000 for the reading and audit.
 
+## The Haiku test (Dec. 16)
+
+On the owner's word ("run the Haiku test"), ten Haiku jobs read the 731 flags the old merge flag raised on trial A, 2,622 pairs, each with both lines and the first 300 characters of each note, from sheets made at the commit before the comparison's combines (`tools/workflow/flagsheets.py`). Verdicts: `notes/workflow-trial/haiku-*.tsv`: 2,485 distinct, 75 same, 62 part.
+
+- The 7 duplicates the old flag raised (the Opus comparison's): Haiku called 4 the same (South Tyrol; the Mexico conference; the Lumumba reports of Feb. 8 and of Feb. 9, one of the two pairs). It called 3 distinct: tax-sparing (two entries from one document, the clearest pair), the Committee of Principals, and the other Lumumba pair of Feb. 9.
+- The 6 sitting items the comparison found: 2 were among the flags (two Congo items of Feb. 6); Haiku called both distinct.
+- Its other 71 "same" and 62 "part": 70 and 61 of them cite one FRUS document in both entries. A sample read by the session is nearly all a report beside the act it reports, or a summary line beside an entry for one of its items: distinct by C6 and C7. A few are summaries that repeat another entry's act. None was checked one by one.
+- Cost: 12.0 million weighted Haiku tokens, 323 tool calls; at list prices about $1.20 (cache reads taken at a tenth of input, a price not checked). The Opus comparison, on the same entries by days, about $12.50.
+
+So Haiku is about a tenth of the cost, but on this task it missed 3 of the 7 duplicates, the clearest among them, and every sitting item, and its 137 other calls would all need reading.
+
 ## Left to do
 
 - The follow-ups the merges left are in `notes/leftovers/merge-followups-2026-12.md`.
