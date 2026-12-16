@@ -155,7 +155,7 @@ for _c, _d, _n in [
         (LIU, "1963-04-13", "audit-printed-c.md"),
         (DASHIJI, "1965-02-17", "audit-printed-e.md"), (DASHIJI, "1965-06-23", "audit-printed-f.md"),
         (PENGDH, "1968-02-05", "audit-printed-h.md"),
-        (YANG, "1965-02-22", "notes/owner-rulings.md, ruling 55 (audit-1965-02.md)")]:
+        (YANG, "1965-02-22", "archive/rulings/owner-rulings.md, ruling 55 (audit-1965-02.md)")]:
     OUT_OF_ORDER[(_c, _d)] = _n if _n.startswith("notes/") else RR + _n
 
 # STYLE 5: the ten months the audit of group c swept page by page (audit-printed-c.md): a pair it read and left unlinked

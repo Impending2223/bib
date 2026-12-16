@@ -1,0 +1,100 @@
+"""./bib rules (tools/bib/rules.py): numbers, keys, references, the C1 quotation, the map and the limits."""
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "..", "tools"))
+from bib import rules  # noqa: E402
+import pytest  # noqa: E402
+
+
+@pytest.fixture(autouse=True)
+def _keep_root():
+    root = rules.ROOT
+    yield
+    rules.ROOT = root
+
+README = """# Map
+
+## The map
+
+| Path | What |
+|---|---|
+| `rules/README.md` | this |
+| `rules/content.md` | rules |
+| `rules/running.md` | rules |
+| `rules/briefs/reader.md` | brief |
+| `work/queue.md` | queue |
+
+## Limits
+
+| File | Limit |
+|---|---|
+| `rules/content.md` | 32 KB |
+| `work/queue.md` | 2 items, 16 KB |
+"""
+
+CONTENT = """# Content
+
+**C1 [new]. First.** Only these rules. See C2a and C2.
+
+**C2a [new]. Inserted.** A new rule, before C2.
+
+**C2 [new]. Second.** Points back to C1.
+"""
+
+
+def _tree(tmp_path, content=CONTENT, queue="- **a**: x. Last worked: 2026-12-16.\n"):
+    for rel, text in {"rules/README.md": README, "rules/content.md": content,
+                      "rules/running.md": "# Running\n\n**S1 [new]. One.** See C2.\n",
+                      "rules/briefs/reader.md": '# Reader\n\n**Rule C1 of `rules/content.md`, whole:** "old"\n',
+                      "work/queue.md": "# Queue\n\n" + queue, "CLAUDE.md": "# Start\n\nSee C2a.\n"}.items():
+        p = tmp_path / rel
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(text)
+    rules.ROOT = str(tmp_path)
+
+
+def test_stamp_renumbers_and_rewrites_references(tmp_path, capsys):
+    _tree(tmp_path)
+    rules.stamp()
+    text = (tmp_path / "rules/content.md").read_text()
+    labels = [r[0] for r in rules.parse_rules("C")]
+    assert labels == ["1", "2", "3"]
+    assert "See C2 and C3." in text            # C2a became C2, C2 became C3
+    assert "Points back to C1." in text
+    assert "See C3." in (tmp_path / "rules/running.md").read_text()
+    assert "See C2." in (tmp_path / "CLAUDE.md").read_text()
+    assert 'whole:** "First. Only these rules. See C2 and C3."' in (tmp_path / "rules/briefs/reader.md").read_text()
+    assert rules.check() == 0
+
+
+def test_key_does_not_change_when_other_rules_move(tmp_path, capsys):
+    _tree(tmp_path)
+    rules.stamp()
+    before = {r[4].split(".")[0]: r[1] for r in rules.parse_rules("C")}
+    _tree(tmp_path, CONTENT.replace("**C2a [new]. Inserted.** A new rule, before C2.\n\n", ""))
+    rules.stamp()
+    after = {r[4].split(".")[0]: r[1] for r in rules.parse_rules("C")}
+    assert after["Second"] == before["Second"]
+
+
+def test_check_catches_unmapped_files_limits_and_stale_keys(tmp_path, capsys):
+    _tree(tmp_path, queue="- **a**: x.\n- **b**: y. Last worked: 2026-12-16.\n- **c**: z. Last worked: 2026-12-16.\n")
+    rules.stamp()
+    (tmp_path / "work/notes.md").write_text("# stray\n")
+    p = tmp_path / "rules/content.md"
+    p.write_text(p.read_text().replace("Second.", "Second, changed."))
+    assert rules.check() == 1
+    out = capsys.readouterr().out
+    assert "work/notes.md: not in the map" in out
+    assert "3 items, over the limit of 2" in out
+    assert "has no \"Last worked" in out
+    assert "out of step" in out
+
+
+def test_hard_wrap_is_found(tmp_path, capsys):
+    _tree(tmp_path)
+    rules.stamp()
+    (tmp_path / "work/queue.md").write_text("# Queue\n\nA paragraph cut\nby a hard wrap.\n")
+    assert rules.check() == 1
+    assert "hard-wrapped" in capsys.readouterr().out

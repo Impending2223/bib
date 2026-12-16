@@ -1,5 +1,5 @@
 """The book-checks' "already in" Passed over rows, each with whether its work is cited by page under the entry it names
-(batch 7, notes/briefs/batch7.md). python3 -I tools/works/alreadyin_rows.py OUT.json [--summary]
+(batch 7, archive/briefs/batch7.md). python3 -I tools/works/alreadyin_rows.py OUT.json [--summary]
 States: cited (the work cited with a pinpoint under every entry the row names), absent (not cited under one), to-check
 (only behind To check), no-id (the row names no entry), missing (an entry it names is not in the tree)."""
 import collections, glob, json, os, re, sys

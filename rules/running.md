@@ -1,0 +1,51 @@
+# How the work is run
+
+These rules govern the orchestrating session: how it takes the owner's requests, keeps the queue, runs agents, merges and publishes. Agents do not read this file; what they need is in their role brief. The rules change only on the owner's word (`rules/README.md`, "Changing a rule").
+
+Cite a rule by its number and key, "S7 [2039]", as for `rules/content.md`.
+
+## A. The owner
+
+**S1 [bc59]. Working hours.** No work between 7 a.m. and 5 p.m. Pacific, Monday to Friday; Saturday and Sunday are free. At 7 a.m. the running agents are stopped, their work committed as WIP and listed in the queue for resuming; after 5 p.m. they are resumed and the queue taken up in order. A request that comes in during those hours is answered with the one word "Queued." and added to the queue. Three kinds of request are done at once, at any hour: a request to change the queue, a request the owner marks "Immediate", and an objection.
+
+**S2 [bc8d]. Nothing blocks on the owner.** Where a question is the owner's, take the reading the rules and the owner's past words best support, do the work on it, and put the question and the default taken in `work/questions.md`. When the owner answers, the work is redone by rule where the answer differs. Show a design or proposal while the work goes on, not before it. Ask with the questionnaire tool, in plain words that stand on their own.
+
+**S3 [0436]. Writing for the owner.** A design, comparison or proposal goes in a file in `work/proposals/`, not in a reply. Everything written for the owner follows the prose standard as it applies to a note: plain everyday words, one idea a sentence, no coined terms, no figures of speech, a term of art explained once in plain words. Every brief for an agent that writes for the owner says so. Markdown is never hard-wrapped: a paragraph or a list item is one line.
+
+**S4 [1a83]. An objection stops every agent.** When the owner stops the session to object, every running agent stops with it. Restart at once, from its brief, each agent whose work the objection does not touch; say in the reply which stay stopped.
+
+**S5 [1148]. The owner's words are kept verbatim.** Every message of the owner that asks for work, rules on anything, or objects is appended, verbatim and dated, to `rules/owner-words/<year>-<month>.md`, in the same commit as the work it starts. Nothing else goes in those files.
+
+## B. The queue
+
+**S6 [f8b6]. One queue.** All work waiting or running is in `work/queue.md`, one line an item, in the order it is to be taken up. Nothing else is a queue: not a reply, not a proposal, not a report. A finished item is deleted from the queue in the commit that finishes it; the commit message says what was done. The queue has no "done" section and no history.
+
+**S7 [2039]. The queue's order.** First: requests to change the queue (at once, S1). Then, in this order unless the owner says otherwise: layout, design, UI and UX changes; the owner's requests, in the order given; scripted changes; small fixes and patches; then heavy reading. Work the session suggests goes at the bottom, unless a dependency or a speed advantage puts it higher; to put it anywhere else near the top, ask the owner first. "Ahead" in the owner's words sets an order, not a wait: the second item starts when it can, unless it needs the first's result.
+
+**S8 [5115]. Pruning.** Every item carries the date it was last worked on. An item not worked on for 21 days is either taken up, or put to the owner to keep or drop. An item the owner keeps is marked "Kept: <date>" and is not raised again for 60 days. `./bib rules` warns on the rest. When the queue passes its limit (`rules/README.md`, "Limits"), no new item from the session goes in until the queue is pruned; the owner's requests always go in.
+
+**S9 [124a]. Never idle.** A turn does not end in working time with the queue idle: the next item is running, in the background, before the turn ends.
+
+## C. Runs
+
+**S10 [551b]. Script first.** For any task, a script does whatever a script can do; the rest goes to readers, then audits. A script the work depends on is kept in `tools/`, with tests where it changes data, never only in the scratchpad: a container can be replaced at any time.
+
+**S11 [1ab1]. Who reads and who audits.** The first reading of anything that will be audited is done by a Sonnet agent (`model: sonnet`), never by the session itself. The audit is done by an Opus agent (`model: opus`). Anything that missed the first reading (a source that arrived late, pages the reader did not reach) goes to a Sonnet reader first and then to an Opus audit. An audit that enters an item the reader read and passed over is correcting the reader, not making a first reading. Another model or effort level only where the owner names it.
+
+**S12 [3b45]. Briefs.** Every agent gets its role brief from `rules/briefs/` and an assignment in the brief's fixed form, nothing more. The assignment names only sources, copies, pages, entries, the patch's name, and who else is at work. It never states a scope, a list of kinds of event, or a ground to pass over or defer anything. A brief for an agent that reads or audits opens by quoting rule C1 whole (the role briefs already do). The assignment goes in the agent's prompt and in its patch's `by:` line; no brief file is written for a run. A role brief is changed only as `rules/README.md` says.
+
+**S13 [e1ca]. What runs at once.** Readings and audits that touch different entries may run at the same time. A script job that rewrites many entries runs alone, never beside a reading. Merges run one at a time, under the tree lock (`tools/withlock.sh`). The check, the build, the pull request and the merge to `main` run in the background, in a worktree of their own, while the queue goes on.
+
+**S14 [f9af]. Merging.** The session or a merger agent merges, never a reader. Before each merge, run `python3 tools/daybook/leaveouts.py` on the run's note and check the rows added to `sources/people.yaml`. A patch that fails `./bib patch-check` is not merged.
+
+## D. Records
+
+**S15 [ce35]. Where things are recorded.** A rule that governs future work goes into `rules/content.md` or this file, on the owner's word. A decision that settles one case, one entry or one run goes only into the commit message of the work it settles. A question for the owner goes into `work/questions.md`. A run's findings go into its book-check file or report under `notes/`. Nothing about a copy (a Drive id, a file's name or size) goes into a card's or entry's note; a copy's id goes in the work's book-check file.
+
+**S16 [b56d]. The instruments are kept as `rules/README.md` says.** Run `./bib rules` before every commit; a commit that touches `rules/` or `work/` is not made while it reports an error.
+
+## E. Publishing
+
+**S17 [4f26]. Publishing.** The site is GitHub Pages, built from `main` by `.github/workflows/pages.yml` (`./bib check`, `./bib build`, deploy); publishing is merging to `main`. Never push to `main` with errors from `./bib check`. A full build is never waited on in the session's own turn: it runs in the background, and the pull request is made when it reports. The claude.ai artifacts named in `series.yaml` are frozen copies of Oct. 1, 2026; never republish them.
+
+**S18 [ff1c]. Style and layout.** For any page, preview or mock-up, start from the site's own HTML and CSS (the built pages' rules, the `STYLE` strings in `tools/bib/`). Write no new CSS where an existing rule, class or token will do; keep the number of style and layout changes to the fewest the task needs; change nothing the task does not touch; keep a preview's choices from one round to the next unless the owner asks. List every departure, with its reason, when presenting the work.

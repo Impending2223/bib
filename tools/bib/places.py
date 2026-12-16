@@ -1,5 +1,5 @@
 """The place of a calendar entry's act, and the gazetteer its keys name (the owner, Nov. 18, 2026: "Please do add a place
-field"; the pass that fills it, notes/briefs/places.md).
+field"; the pass that fills it, notes/guide/places.md).
 
 STYLE
  1. `place:` on a calendar entry: a gazetteer key, or a list (a call, an exchange across a line: the first the

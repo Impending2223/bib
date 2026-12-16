@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Measure the proposed re-threading of `china-leadership` (the brief: notes/briefs/china-threads-measure.md).
+"""Measure the proposed re-threading of `china-leadership` (the brief: archive/briefs/china-threads-measure.md).
 
 One command, from the tree's root:
 

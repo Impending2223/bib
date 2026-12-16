@@ -5,6 +5,9 @@ import sys
 signal.signal(signal.SIGPIPE, signal.SIG_DFL)  # ./bib find | head
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+if sys.argv[1:2] == ["rules"]:  # the governing documents (tools/bib/rules.py); light, no store loaded
+    from bib.rules import main as rules_main  # noqa: E402
+    sys.exit(rules_main(sys.argv[2:]))
 from bib.cli import main  # noqa: E402
 
 sys.exit(main())

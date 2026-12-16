@@ -1,4 +1,4 @@
-"""The China threads as a tree, an entry in every thread it fits (the owner, Nov. 25, 2026; notes/owner-rulings.md, 59;
+"""The China threads as a tree, an entry in every thread it fits (the owner, Nov. 25, 2026; archive/rulings/owner-rulings.md, 59;
 notes/proposals/china-threads-revision.md).
 
     python3 tools/threads/china/tree.py            # writes notes/threads/china-tree.tsv and prints the sizes

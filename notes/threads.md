@@ -29,3 +29,67 @@ Scopes taken out of the statements, kept here:
 Names: no thread or subthread name begins with "The" (the owner's rule, Oct. 21, 2026): "Bay of Pigs", "Air war".
 
 Order: th.yaml in alphabetical order of the threads' names, as shown; War on poverty under "poverty", Bobby Baker under "Baker", Robert Kennedy under "Kennedy" (`THREAD_SORT_AS` in tools/bib/check.py; `check` warns otherwise [thread-order]).
+
+## Settled cases
+
+The general rule for choosing an entry's threads is `rules/content.md`, C4. These are the decisions on particular threads.
+
+### China
+
+- The tree. Agriculture (`china-agriculture`) is over Famine (`china-famine`), Twelve Articles (`china-twelve-articles`) and Sixty Articles (`china-sixty-articles`). Finance and economy (`china-economy`) is over Xilou and the retreat (`china-retreat-1962`), Third Front (`china-third-front`), Industry (`china-industry`) and Railways and transport (`china-transport`). Foreign affairs (`china-foreign`) is over Split with Moscow (`china-moscow`), the India war (`china-india-war`), Zhou in Africa (`china-africa-tour`) and the Afro-Asian conference (`china-afro-asian`). Split with Moscow is over Bucharest and Moscow (`china-moscow-1960`), Polemic (`china-polemic`) and Border war (`china-border-war`). Propaganda and culture (`china-propaganda`) is over Opera reform (`china-opera`), the models (`china-models`) and Hai Rui (`china-hai-rui`). Army (`china-army`) is over Luo Ruiqing (`china-luo-ruiqing`). Cultural Revolution (`india-and-china-cultural-revolution`) is over its six stages. Nuclear weapons (`china-nuclear`) is over Bomb (`china-bomb`) and Nuclear diplomacy (`china-nuclear-diplomacy`).
+- Mao (`china-mao`) and Zhou (`china-zhou`) each have subthreads for foreign business and for the Cultural Revolution (`china-mao-foreign`, `china-mao-cr`, `china-zhou-foreign`, `china-zhou-cr`). Add more where a count calls for them.
+- The famine and the episodes related to it go under Agriculture. The famine thread takes the famine whole.
+- A thread has no limit on its count. A large count is a reason to propose subthreads, never to leave entries out of a family of threads.
+- Inside an episode, the person's thread goes in `also:`. It is not left off.
+- The Center's daily work (`china-center`) is never a secondary thread. An entry that moves off `china-leadership` does not keep it in `also:`.
+- Foreign business that is not Mao's, Zhou's or Liu's stays in Foreign affairs (`china-foreign`). No such entry moves to a country's thread. It keeps any country it has in `also:`.
+- An entry read from a book whose whole subject is one episode goes to that episode.
+- A caller on the director of the General Office, where the line states no business, is the Center's daily work (`china-center`).
+- What is left over, including the lesser figures' private days, stays in `china-leadership`.
+- The National People's Congress goes under Political-legal work (`china-political-legal`). The Youth League, the trade unions and the Women's Federation go under Organization (`china-organization`). Science, health and sport go under Propaganda and culture (`china-propaganda`).
+- An episode thread with fewer than 100 entries is kept.
+- The placing scripts: `tools/threads/china/`.
+
+### China's industry
+
+- Industry is cut as the State Council's ministries cut it. Industry (`china-industry`), under Finance and economy, is industry as a whole. Under it are eight sectors: Chemicals (`china-industry-chemicals`); Coal (`china-industry-coal`); Defense industry (`china-industry-defense`); Electric power (`china-industry-power`); Iron and steel (`china-industry-steel`); Light industry and textiles (`china-industry-light`); Machine building (`china-industry-machines`); Oil (`china-industry-oil`).
+- The bombs and missiles stay under Nuclear weapons (`china-nuclear`), not Defense industry. Iron and steel includes the nonferrous metals. Oil includes natural gas. Building materials and forestry go to Industry.
+- Railways and transport (`china-transport`) stands beside Industry. It includes the air lines and civil aviation.
+- The Third Front (`china-third-front`) stays under Finance and economy. It takes a sector in `also:` where one fits.
+- A sector goes in `also:` of an entry whose primary thread is elsewhere in China.
+- A body's sitting on a sector's report keeps the body's thread and takes the sector in `also:`. A sitting on the whole plan that names the sectors' targets takes `china-industry` in `also:`.
+
+### Jewish diaspora and Comecon
+
+- `jewish-diaspora`: Jews outside Israel, their communities and bodies, the acts against them, and what governments, parties and churches did about them.
+- `comecon`: Albania, Bulgaria, Czechoslovakia, the GDR, Hungary, Poland, Romania, and the associate member Yugoslavia. Their governments, parties and churches, and their dealings with Moscow, with one another and with the West. Mongolia and Cuba are not in it. Yugoslavia is in it for the whole span. Albania stays in it after 1961.
+- "Soviet Union: Czechoslovakia" (`soviet-union-czechoslovakia`) stays under the Soviet Union. Its entries take `comecon` in `also:` where the line is Czechoslovakia's own business.
+- `comecon` takes an entry wherever a government, party or church of the eight, or one of its officials or delegations, is the actor or the other party, protocol included, whoever the other side is. It does not take an entry where a member is named in passing, is one of many, or is only the place.
+- "One of many" means a crowd or a long list. Two or three named delegations are in.
+- Every step of a visit is in when it happens on a member's soil or with a member's delegation present.
+- Any delegation, troupe, team, artist or writer a member sends or receives is in. Cultural visitors are in.
+- A text addressed to a member is in, and so is its approval.
+- One government's act toward another whose whole subject is a member's dealings with Moscow is in. Internal assessments and press pieces on those dealings are out.
+- A Chinese or Vietnamese act at home with no member present is out.
+- A member's diplomat reporting on others' business is a witness. The entry is out.
+
+### Country threads
+
+- `yugoslavia`, `italy` and `thailand` are country threads. The Holy See is not Italy and has no thread.
+- A passing mention of a country does not move an entry.
+- Brezhnev's receptions and visits with a foreign leader stay under Soviet Union: Leadership (`soviet-union-leadership`), with the visitor's country in `also:`.
+- A leg of a trip that is an event of its own stays under the trip.
+- Europe and the Alliance (`europe-and-the-alliance`) stays on an entry only where the entry has Alliance matter.
+- The drafting of a text about a country takes that country's thread.
+- `australia-new-zealand` is a top-level thread. The two countries share one thread.
+
+### The National Security Council and the Operations Coordinating Board
+
+- A National Security Council meeting of several items is one entry, filed under `transition-and-staff-nsc`. Each item is a part of it (`part_of`).
+- An entry on a Board review of policy toward a country that has no thread goes on `transition-and-staff-nsc`, the thread of the Board's and the Council's other business.
+- The review of policy toward Australia and New Zealand takes `australia-new-zealand`, with `transition-and-staff-nsc` in `also:`.
+
+### Law of the sea
+
+- `law-of-the-sea` is a top-level thread: the breadth of the territorial sea, fishing limits and fishery disputes, the continental shelf, the seabed.
+- China's warnings on intrusions into its waters and air space are in it only where they turn on the breadth of the sea claimed or the right to it.
