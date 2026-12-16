@@ -50,6 +50,10 @@ Each list, reader and audit together (tokens here are still the figure the syste
 - **Sampling the tags was never tried.** Every new-way audit found more than two tag faults in its first fifth, so it checked every entry, as the changed brief says. No script set the tags, because scripts 3 to 5 are not written. That half of the new way waits for them.
 - **Bounded runs held.** No new-way list needs a second reader; one old-way list does (the Fisk report's tables).
 
+## The merge's own duplicate flag
+
+The flag the merge writes (`tools/bib/merge.py`, `find_duplicates`: the same date, and the same thread or nearly the same words) was never tested against the 95% level set for `./bib dupes`. On the same 212 joined pairs it catches 90 (42.5%); `./bib dupes` catches 192 (90.6%) (`python3 tools/workflow/flags.py oldflag`). In this trial it raised 731 flags and none was a duplicate; the 19 real duplicates were struck by the readers and audits before the merge. Used at the merge in its place, `./bib dupes` would not raise fewer flags: on the 1,102 new February entries it would flag 572 at a level that catches as many joined pairs as the old flag (8), and 988 at a level that catches three in four (5) (`flags.py asflag`). It is a better search, not a better filter.
+
 ## Left to do
 
 - The full comparison of the month by hand (one Opus job): the only measure of missed duplicates. It waits for the owner's word, since it is the one cost that belongs to the trial alone.

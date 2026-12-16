@@ -3,6 +3,8 @@
 
     python3 tools/workflow/flags.py joined                 the scores of the joined pairs, and the HIGH level
     python3 tools/workflow/flags.py count FLAGFILE...      flags in each file, and how many score HIGH or over
+    python3 tools/workflow/flags.py oldflag                how many joined pairs the merge's own flag would catch
+    python3 tools/workflow/flags.py asflag PATCH...        how many of the patches' entries dupes would flag, by level
 
 1. A flag file is the output of `./bib conflicts` taken right after a merge (notes/workflow-trial/merge-flags-*.txt):
    an entry's id at the head of a line, then "duplicate from PATCH: of ID, ID". One flagged entry is one flag: it is
@@ -14,6 +16,10 @@
    score of the kept entry, among those dupes finds, is at or over it for at least 95% of the pairs. `joined`
    prints the table it is chosen from.
 4. Entries are read from the tree (lists/cal/*.yaml), so count a file after its patch is merged.
+5. `oldflag`: the merge's flag (tools/bib/merge.py, find_duplicates): the same date, and the same primary thread or
+   a text similarity over 0.6. Run on the joined pairs as each patch first added them. Dec. 16, 2026: 90 of 212.
+6. `asflag`: each entry a merged patch added, ranked against the tree by dupes; counted where its best pair scores
+   5, 6 or 8 or over: how many entries dupes would flag if the merge used it in place of its own flag.
 """
 import glob
 import os
@@ -95,7 +101,43 @@ def main(argv):
             n, h, miss = count(flags, ents, high)
             print("%s\t%d flags\t%d at HIGH %.1f or over\t%d not in the tree" % (os.path.basename(f), n, h, high, miss))
         return
+    if argv[:1] == ["oldflag"]:
+        from bib import merge
+        adds = {}
+        for f in sorted(glob.glob(os.path.join(store.ROOT, "inbox", "merged", "*.yaml"))):
+            for e in dupes.patch_adds(f):
+                adds.setdefault(e["id"], e)
+        n = hit = 0
+        for lst in store.Series().lists.values():
+            if lst.kind != "calendar":
+                continue
+            for _, e in lst.entries():
+                for a in store.as_list(e.get("aliases")):
+                    x, y = adds.get(e["id"]), adds.get(str(a))
+                    if not (x and y):
+                        continue
+                    n += 1
+                    hit += old_flag(x, y, merge)
+        print("the merge's own flag catches %d of %d joined pairs (%.1f%%)" % (hit, n, 100 * hit / max(n, 1)))
+        return
+    if argv[:1] == ["asflag"]:
+        series = store.Series()
+        tree = dupes.tree_items(series)
+        pool = dupes.Pool(tree)
+        ids = {e["id"] for p in argv[1:] for e in dupes.patch_adds(p)}
+        items = [x for x in tree if x["id"] in ids]
+        for t in (5, 6, 8):
+            n = sum(1 for it in items if (lambda r: r and r[0][0] >= t)(dupes.rank(it, pool)))
+            print("%d entries of the patches in the tree; dupes would flag %d at %d or over" % (len(items), n, t))
+        return
     print(__doc__)
+
+
+def old_flag(x, y, merge):
+    """STYLE 5: merge.find_duplicates's test for two calendar entries."""
+    return x.get("date") == y.get("date") and (
+        x.get("thread") == y.get("thread")
+        or merge.similar(merge.plain(x.get("c", "")), merge.plain(y.get("c", ""))) > 0.6)
 
 
 if __name__ == "__main__":
