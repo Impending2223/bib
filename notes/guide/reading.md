@@ -179,6 +179,8 @@ The fields, settled before an op is written, from wherever the entry or its sour
 
 A field your source gives, on an entry you cite, goes in by an `edit` with `base:`. `./bib patch-check` flags a new entry whose text has a clock time, a part of the day, a position word or a gazetteer place without the field: set it, or tag the entry `ok:fields-time`, `ok:fields-at` or `ok:fields-place` where the words are not the act's (a city named as a subject, not the scene). `./bib fields ID...` or `./bib fields --patch P` prints the findings alone.
 
+An entry of several days takes its first act's time, and its note says so. Before a patch is handed in, print each day it touches and ask of each entry whether it comes after another of that day; where the lines leave a pair open, read the sources' pages for that day before leaving it. Further defaults: a comment after the act; the watching or hearing of an event after the event; a signing after the passage.
+
 One day, two acts, one timed (C7). Split the entry. The act with the hour is its own entry and takes the hour; the other has no hour, or the part of the day the record gives it. `follows:` on whichever came later, its basis in the note. The first entry keeps the id and the bibliography; the new one points back ("See [[id]]").
 
 The procedure:

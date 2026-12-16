@@ -49,6 +49,8 @@ Subthreads: a thread in `th.yaml` may name a `parent:` ("Defense: McNamara to Cl
 
 The thread index (Part I of the calendar) is generated from `thread` and `also`; never write dates into `th.yaml`. A new thread is a new entry in `th.yaml` (`id: cal.thread.<slug>`, `s:` name, `c:` one-line scope).
 
+**First notice** (C5, "The counterparts"): the entry for the first notice Washington took of a counterpart is tagged `notice:us`; a counterpart's first notice of another, `notice:<the counterpart>`.
+
 ### Markup inside text
 
 - `*Title*`: italics. `[text](https://…)`: an outside link. A link out of the site (a DOI, a record, a newspaper) shows in the accent blue; a link within it (an entry, a work's A–Z entry, a list's section, a date) as a name link does, the text's own color with a faint underline (`:where(main) a` in `templates/list.html` and `series.html`; a link a class styles keeps its own). A work's first citation in full links its author and title to the A–Z entry without an underline (`a.xf`), the faint underline shown only under the pointer, while pressed (`:active`; on a phone, the touch before it lifts: the templates listen for touches so iOS Safari shows it), or at keyboard focus. An article's link spans the volume, the journal and the first page: `[27 J. Latin Am. Stud. 1](https://…)`.

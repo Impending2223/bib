@@ -43,7 +43,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R2 | C4 [05b9] |
 | R3 | `rules/briefs/reader.md`, "The work" |
 | R4 | C2 [57fb] |
-| R5 to R16, R13 | C5 [1859]; the press list: `notes/guide/reading.md`, "The press" |
+| R5 to R16, R13 | C5 [7dcb]; the press list: `notes/guide/reading.md`, "The press" |
 | R15, R15a | C6 [69ba] |
 | R17, R25b | C7 [49c1] |
 | R8a | C8 [ae29] |
@@ -52,7 +52,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R19, R57 | C11 [7e7d] |
 | R20, R21 | C12 [0e49], C19 [97c4]; `notes/guide/reading.md`, "People rows" |
 | R19a | C13 [6b5b] |
-| R25, R25a, R25c | C14 [96bd]; `notes/guide/reading.md`, "Times and the day's order" |
+| R25, R25a, R25c | C14 [7eb5]; `notes/guide/reading.md`, "Times and the day's order" |
 | R19b | C15 [2a6e] |
 | R22 | C16 [86e1] |
 | R33a, R33b | C17 [c749] |
@@ -66,7 +66,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R32, R34 | C25 [a0f3]; `notes/guide/reading.md`, "The claim map" |
 | R35a | C26 [dc8b] |
 | R24 | C27 [ee3a] |
-| R27 | C28 [c2bc]; `notes/guide/reading.md`, "Made public" |
+| R27 | C28 [a230]; `notes/guide/reading.md`, "Made public" |
 | R33 | C29 [f2ce] |
 | R35 to R43 | C30 [683e]; `notes/guide/reading.md`, "Witnesses" |
 | R44, R48 | C31 [14ea] |
