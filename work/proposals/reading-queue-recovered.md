@@ -20,7 +20,7 @@ Work that had been folded into a larger item got no line of its own. Work held i
 
 Commit 3e17a995 (Dec. 16, evening) added pointers for Batch 18, the foreign indicators, the plan's contents and three dropped items. It also shortened other text to stay within 16 KB. The pointers still send the reader to the archived hand-offs for the detail.
 
-On items 23 and 24 of the Dec. 8 hand-off: item 23 is one line, "Moved into item 41". It was the count of the source notes in Yu Ruxin's two chronologies. The owner dropped it on Dec. 15. Item 24 is not a reading. It makes the list of most-cited works not on hand a step of every build. The queue carries it as "Unprocured list at each build". So item 23 has no detail because it was only a pointer, and nothing of it is left to do.
+On "items 23 and 24": those were the numbers in the session's own list to the owner, not the hand-off's. They were Batch 18 and the foreign indicators with the 1969 foundations. Their detail is in the last section below.
 
 On the later reading batches: they are the Drive plan's 33 batches, set out in the third table below. None has been run as a batch. Their approval is in doubt. Ruling 69 (Nov. 26) took the owner's words as approval, with the batches added after item 23 of that day's queue. Later records listed the plan "for your approval" again, and the queue now says "sent; no answer yet".
 
