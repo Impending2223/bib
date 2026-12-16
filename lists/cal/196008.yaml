@@ -13867,13 +13867,15 @@ entries:
     n: '[FRUS 1958–60, XVI, doc. 386](https://history.state.gov/historicaldocuments/frus1958-60v16/d386) ¶2 and n.5 (situation report 20, Aug. 30, para. 20; Eisenhower Library, White House Office Files, Staff Secretary Records, International Series, Lao Situation Reports; Noforn). See [[cal.1960-08-29.laos-3]]. Names: Ouane, Phoumi.'
     tags: [name:ouane-rattikone, name:phoumi-nosavan]
   - id: cal.1960-08-30.laos-7
-    when: By Aug. 30
+    when: Aug. 30
     date: '1960-08-30'
+    time: 1960-08-30T11:00Z
     place: luang-prabang
     thread: laos
-    c: Luang Prabang. Souvanna Phouma's new government, with Phoumi and Inpeng in it, is invested and approved by the National Assembly.
-    n: '[FRUS 1958–60, XVI, doc. 385](https://history.state.gov/historicaldocuments/frus1958-60v16/d385) ("after government had been invested"); [FRUS 1958–60, XVI, doc. 386](https://history.state.gov/historicaldocuments/frus1958-60v16/d386) ¶1 and n.2 (Embassy telegram 444, Aug. 31; Central Files, 751J.00/8–3160). To check: telegram 444. See [[cal.1960-08-28.laos-4]]. Names: Souvanna, Phoumi. Check: the days of the investiture and of the Assembly''s approval.'
-    tags: [name:souvanna-phouma, name:phoumi-nosavan]
+    c: 'Souvanna Phouma presents his new cabinet to the National Assembly at Luang Prabang at 6 p.m.: himself Prime Minister and Minister of Foreign Affairs, National Defence and Rural Affairs; Nhouy Abhay, Education, Fine Arts, Sports and Youth; Phoumi Nosavan, Interior, Religious Affairs and Social Welfare; Leuam Insisiengmay, Economic Affairs; Inpeng Suryadhay, Finance; Ou Voravong, Posts and Telecommunications; Quinim Pholsena, Information and Civil Service; Khamsouk Keola, Health; Touby Lyfoung, Justice; Thao Khamsing, Plan and Public Works; Ouane Rathikoun, Khamking Souvanlasy, Tiao Sisoumang and Boun Om, Secretaries of State for National Defence, Foreign Affairs, Rural Affairs and the Interior. His ministerial declaration is the same in all its substance as his declaration of Aug. 16.'
+    n: 'Zellweger to the Secretary-General, Vientiane, Aug. 31, 1960, incoming code cable no. 349 (sent 1000Z), [file p. 58](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=58) (Hammarskjöld papers, Royal Library, Stockholm). Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 60](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm) (the declaration). Zellweger''s cables settle the days: the cabinet presented at 1800 on Aug. 30 (cable 349), the Assembly''s vote at 1700 on Aug. 31 (cable 352). Cable 352 corrects cable 349, which had the declaration without a foreign-policy programme. See [[cal.1960-08-28.laos-4]]. Names: Souvanna, Nhouy Abhay, Phoumi, Leuam Insisiengmay, Inpeng, Ou Voravong, Quinim Pholsena, Khamsouk Keola, Touby Lyfoung, Ouane, Khamking Souvanlasy, Sisoumang.'
+    tags: [name:souvanna-phouma, name:phoumi-nosavan, name:nhouy-abhay, name:leuam-insisiengmay, name:inpeng, name:ou-voravong, name:quinim-pholsena, name:khamsouk-keola, name:touby-lyfoung, name:ouane-rattikone, name:khamking-souvanlasy, name:sisoumang]
+    time_zone: Asia/Vientiane
   - id: cal.1960-08-30.vietnam
     when: Aug. 30
     date: '1960-08-30'
@@ -14999,9 +15001,16 @@ entries:
       - vientiane
       - washington
     thread: laos
-    c: Radio Vientiane broadcasts Kong Le's strong opposition to the inclusion of Phoumi and Inpeng in Souvanna's government, the Embassy reports.
-    n: '[FRUS 1958–60, XVI, doc. 386](https://history.state.gov/historicaldocuments/frus1958-60v16/d386) n.3 (telegram 439, Aug. 31; Central Files, 751J.00/8–3160). To check: that telegram. Names: Kong Le, Phoumi, Souvanna.'
-    tags: [name:kong-le, name:phoumi-nosavan, name:souvanna-phouma]
+    follows:
+      - cal.1960-08-31.laos-11
+    c: Radio Vientiane broadcasts Kong Le's strong opposition to the inclusion of Phoumi and Inpeng in Souvanna's government, the Embassy reports.{1} By Zellweger's cable the broadcast text of Kong Le's telegram invites Souvanna to give up forming a government should it prove impossible to remove Phoumi and Inpeng.{2}
+    n: 'Zellweger to the Secretary-General, Vientiane, Aug. 31, 1960, incoming code cable no. 349 (sent 1000Z), [file p. 59](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=59) (Hammarskjöld papers, Royal Library, Stockholm). [FRUS 1958–60, XVI, doc. 386](https://history.state.gov/historicaldocuments/frus1958-60v16/d386) n.3 (telegram 439, Aug. 31; Central Files, 751J.00/8–3160). The order: after [[cal.1960-08-31.laos-11]], the broadcast gives the text of the telegram Kong Le sent at noon (Zellweger''s cable no. 349, file p. 59). To check: that telegram. Names: Kong Le, Phoumi, Souvanna, Inpeng.'
+    src:
+      c: a481cf32
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v16/d386: 1'
+        - 'https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=59: 1, 2'
+    tags: [name:kong-le, name:phoumi-nosavan, name:souvanna-phouma, name:inpeng]
   - id: cal.1960-08-31.laos-2
     when: Aug. 31
     date: '1960-08-31'
@@ -15747,3 +15756,202 @@ entries:
     c: 'Granger sends Zellweger a supplement to her note of Aug. 26 on her Bangkok talks of Aug. 23–24. Several contacts referred to a constant concern of the Thai Government over Vientiane: 4 to 5 million people of the kingdom''s north are of Lao origin, a bond strongly felt on both banks of the Mekong, which offers Bangkok the risk of political infiltration, if not irredentism, the north''s poverty encouraging it. The popular character of Kong Le''s coup and its presumed collusion with Lao extremists strengthened those fears. None of her interlocutors gave the Thai press''s reaction to Zellweger''s Aug. 19 visit to Luang Prabang, with a letter from Souvanna Phouma, the attention she expected. Clarac took no account of the local comment; a juridically impartial and firm UN stance, he said, could help settle the crisis in time, before it passes the internal stage.'
     n: 'Granger to Zellweger, interoffice memorandum, confidential, Aug. 31, 1960, [file p. 5](https://weburn.kb.se/handskrifter/555/004351555,7000045.pdf#page=5) (supplement to her note of Aug. 26; Hammarskjöld papers, Royal Library, Stockholm). Names: Granger, Zellweger, Clarac, Souvanna Phouma, Kong Le. Check: the place of writing, not given; the figure of 4 to 5 million as she gives it; the memorandum names "le représentant français à l''OTASE" for the view on the UN stance, Clarac by the note of Aug. 26.'
     tags: [name:jacqueline-granger, name:zellweger, name:clarac, name:souvanna-phouma, name:kong-le, ok:fields-place]
+  - id: cal.1960-08-31.laos-9
+    when: Aug. 31
+    date: '1960-08-31'
+    place: luang-prabang
+    thread: laos
+    c: The National Assembly sits at Luang Prabang on the investiture of Souvanna Phouma's coalition cabinet, the debate held in the morning. For all the stir Kong Le's telegram causes there, Souvanna Phouma holds his position through the afternoon.
+    n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 60](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-08-31.laos-11]]. Names: Souvanna Phouma, Kong Le.'
+    tags: [name:souvanna-phouma, name:kong-le, ok:fields-time]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-08-31.laos
+          - cal.1960-08-31.laos-2
+        from: 2026-12-10-small-readings-y22
+  - id: cal.1960-08-31.laos-3
+    when: Aug. 31
+    date: '1960-08-31'
+    time: 1960-08-31T10:00Z
+    place: luang-prabang
+    thread: laos
+    part_of: cal.1960-08-31.laos-9
+    c: The National Assembly approves the coalition cabinet by unanimous roll call, 47 in favour, four absent, the cabinet members not voting.
+    n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 60](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). [FRUS 1958–60, XVI, doc. 386](https://history.state.gov/historicaldocuments/frus1958-60v16/d386) ¶1 and n.2 (Embassy telegram 444, Aug. 31; Central Files, 751J.00/8–3160) (the approval). The cable gives the vote at 1700. To check: telegram 444. See [[cal.1960-08-30.laos-7]].'
+    tags: [ok:fields-time]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-08-31.laos
+          - cal.1960-08-31.laos-2
+        from: 2026-12-10-small-readings-y22
+    time_zone: Asia/Vientiane
+  - id: cal.1960-08-31.laos-4
+    when: Aug. 31
+    date: '1960-08-31'
+    place: luang-prabang
+    thread: laos
+    follows:
+      - cal.1960-08-31.laos-3
+    part_of: cal.1960-08-31.laos-9
+    c: Phoumi at once addresses the Assembly. The situation, he says, has become normal again; he declares the state of siege lifted, his Committee against the coup d'état dissolved and all powers handed to Souvanna Phouma's Government, to whose policy he adheres without reserve.
+    n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 60](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). Names: Phoumi, Souvanna Phouma.'
+    tags: [name:phoumi-nosavan, name:souvanna-phouma, ok:fields-time]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-08-31.laos
+          - cal.1960-08-31.laos-2
+          - cal.1960-08-31.laos-3
+        from: 2026-12-10-small-readings-y22
+  - id: cal.1960-08-31.laos-12
+    when: Aug. 31
+    date: '1960-08-31'
+    thread: laos
+    follows:
+      - cal.1960-08-31.laos-9
+    c: Phoumi then appeals to Kong Le's coup d'état committee and promises to forget all that has happened.
+    n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 60](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). Names: Phoumi, Kong Le. Check: how and where the appeal is made, which the cable does not say.'
+    tags: [name:phoumi-nosavan, name:kong-le, ok:fields-time]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-08-31.laos
+          - cal.1960-08-31.laos-2
+          - cal.1960-08-31.laos-9
+          - cal.1960-08-31.laos-3
+          - cal.1960-08-31.laos-4
+        from: 2026-12-10-small-readings-y22
+  - id: cal.1960-08-31.laos-5
+    when: Aug. 31
+    date: '1960-08-31'
+    place: luang-prabang
+    thread: laos
+    follows:
+      - cal.1960-08-31.laos-4
+    part_of: cal.1960-08-31.laos-9
+    c: The Assembly then takes up a draft amnesty law covering all illegal acts between Aug. 9 and Aug. 31. It is not yet known whether its adoption is held back pending Souvanna Phouma's mission to Vientiane to persuade the Kong Le group to accept the cabinet.
+    n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file pp. 60–61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). Names: Souvanna Phouma, Kong Le.'
+    tags: [name:souvanna-phouma, name:kong-le, ok:fields-time]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-08-31.laos
+          - cal.1960-08-31.laos-2
+          - cal.1960-08-31.laos-3
+          - cal.1960-08-31.laos-4
+          - cal.1960-08-31.laos-12
+        from: 2026-12-10-small-readings-y22
+  - id: cal.1960-08-31.laos-6
+    when: Aug. 31
+    date: '1960-08-31'
+    place: luang-prabang
+    thread: laos
+    follows:
+      - cal.1960-08-31.laos-5
+    part_of: cal.1960-08-31.laos-9
+    c: The Assembly elects Somsanith its new President, to replace Souvanna Phouma.
+    n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file pp. 60–61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). Names: Somsanith, Souvanna Phouma.'
+    tags: [name:somsanith, name:souvanna-phouma, ok:fields-time]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-08-31.laos
+          - cal.1960-08-31.laos-2
+          - cal.1960-08-31.laos-3
+          - cal.1960-08-31.laos-4
+          - cal.1960-08-31.laos-12
+          - cal.1960-08-31.laos-5
+        from: 2026-12-10-small-readings-y22
+  - id: cal.1960-08-31.laos-10
+    when: Aug. 31
+    date: '1960-08-31'
+    thread: laos
+    follows:
+      - cal.1960-08-31.laos-9
+    c: While the Assembly debates the amnesty, Souvanna Phouma flies to Vientiane with Nhouy Abhay, Quinim Pholsena, Boun Om, Tiao Sisoumang and Mak Vilaysane, to calm the city and win the Kong Le group's acceptance of the cabinet.
+    n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file pp. 60–61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=60) (Hammarskjöld papers, Royal Library, Stockholm). The cable spells the Secretary of State "Tiao Sissouming". Names: Souvanna Phouma, Nhouy Abhay, Quinim Pholsena, Sisoumang. Check: the hour of the flight.'
+    tags: [name:souvanna-phouma, name:nhouy-abhay, name:quinim-pholsena, name:sisoumang, ok:fields-time, ok:fields-place]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-08-31.laos
+          - cal.1960-08-31.laos-2
+          - cal.1960-08-31.laos-9
+          - cal.1960-08-31.laos-3
+          - cal.1960-08-31.laos-4
+          - cal.1960-08-31.laos-12
+          - cal.1960-08-31.laos-5
+          - cal.1960-08-31.laos-6
+        from: 2026-12-10-small-readings-y22
+  - id: cal.1960-08-31.laos-11
+    when: Aug. 31
+    date: '1960-08-31'
+    time: 1960-08-31T05:00Z
+    place: vientiane
+    thread: laos
+    c: 'Kong Le telegraphs Souvanna Phouma at noon, by *Lao Presse*''s account, in answer to Souvanna''s letter and telegram on forming the new Government. In the name of the whole Lao people he asks that the names of General Phoumi Nosavan and Inpeng Suryadhay be struck from the cabinet list: Souvanna must choose either to massacre him and his 800 men or to remove the two men from the Government.'
+    n: 'Zellweger to the Secretary-General, Vientiane, Aug. 31, 1960, incoming code cable no. 349 (sent 1000Z), [file p. 59](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=59) (Hammarskjöld papers, Royal Library, Stockholm). Names: Kong Le, Souvanna Phouma, Phoumi, Inpeng.'
+    tags: [name:kong-le, name:souvanna-phouma, name:phoumi-nosavan, name:inpeng]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-08-31.laos
+          - cal.1960-08-31.laos-2
+          - cal.1960-08-31.laos-9
+          - cal.1960-08-31.laos-3
+          - cal.1960-08-31.laos-4
+          - cal.1960-08-31.laos-12
+          - cal.1960-08-31.laos-5
+          - cal.1960-08-31.laos-6
+          - cal.1960-08-31.laos-10
+        from: 2026-12-10-small-readings-y22
+    time_zone: Asia/Vientiane
+  - id: cal.1960-08-31.laos-7
+    when: Aug. 31
+    date: '1960-08-31'
+    place: vientiane
+    thread: laos
+    follows:
+      - cal.1960-08-31.laos-10
+    c: Souvanna Phouma, in a report to the nation that evening on Vientiane radio, says the neutrality of Laos and the use of every means to avoid civil war have been his two chief aims. After reconciliation between south and north, the Government's first task will be to turn to the patriots still in the maquis; he has exceptional powers from his Government to seek a solution. He asks his compatriots of the NLHX to show confidence in him again and send representatives at once, so that they may together end their differences over applying the 1957 agreement; the nearest administrative authorities will give them every facility. He is convinced an accord should be made in the next two or three days. He appeals especially to members of the Second Battalion who refused integration in 1958.
+    n: 'Zellweger to the Secretary-General, Vientiane, Sept. 1, 1960, incoming code cable no. 352 (sent 1130Z), [file p. 61](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=61) (Hammarskjöld papers, Royal Library, Stockholm). The cable gives the report as of the evening of the 31st. Names: Souvanna Phouma. Check: whether the Second Battalion men are asked to rejoin Lao units or to go home, which the copy leaves open.'
+    tags: [name:souvanna-phouma, ok:fields-time]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-08-31.laos
+          - cal.1960-08-31.laos-2
+          - cal.1960-08-31.laos-9
+          - cal.1960-08-31.laos-3
+          - cal.1960-08-31.laos-4
+          - cal.1960-08-31.laos-12
+          - cal.1960-08-31.laos-5
+          - cal.1960-08-31.laos-6
+          - cal.1960-08-31.laos-10
+          - cal.1960-08-31.laos-11
+        from: 2026-12-10-small-readings-y22
+  - id: cal.1960-08-31.laos-8
+    when: Aug. 31
+    date: '1960-08-31'
+    place: luang-prabang
+    thread: laos
+    c: Souvanna Phouma presents the coalition cabinet to the King at Luang Prabang, who expresses great satisfaction and installs the Government by royal ordinance, glad at the happy end of the crisis, which has restored Laos's reputation and the army's unity. The ministers return that night, Phoumi excepted, who goes to Savannakhet.
+    n: 'Zellweger to the Secretary-General, Vientiane, Sept. 3, 1960, incoming code cable no. 356 (sent 0400Z), [file p. 62](https://weburn.kb.se/handskrifter/559/004351559,7000005.pdf#page=62) (Hammarskjöld papers, Royal Library, Stockholm). Names: Souvanna Phouma, Savang Vatthana, Phoumi. Check: the day and the order of events. Cable 356 has Souvanna fly to Luang Prabang on the afternoon of Aug. 31, "when Kong Le accepted" the cabinet; cable 352 has him leave Luang Prabang for Vientiane during the Assembly''s sitting that day and speak on Vientiane radio that evening, and Kong Le hand over his powers only at 1630 on Sept. 1.'
+    tags: [name:souvanna-phouma, name:savang-vatthana, name:phoumi-nosavan, ok:fields-time]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-08-31.laos
+          - cal.1960-08-31.laos-2
+          - cal.1960-08-31.laos-9
+          - cal.1960-08-31.laos-3
+          - cal.1960-08-31.laos-4
+          - cal.1960-08-31.laos-12
+          - cal.1960-08-31.laos-5
+          - cal.1960-08-31.laos-6
+          - cal.1960-08-31.laos-10
+          - cal.1960-08-31.laos-11
+          - cal.1960-08-31.laos-7
+        from: 2026-12-10-small-readings-y22
