@@ -6,7 +6,8 @@
 # Usage: tools/merge-run.sh LIST [LOG]
 cd "$(dirname "$0")/.."
 LIST=$1; LOG=${2:-/dev/stdout}
-T='Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'
+export T='Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01SkuBbnwkyA2qeGBVGj2LDx'
 while IFS='|' read -r n notes; do
   [ -z "$n" ] && continue
   p=inbox/$n.yaml; [ -f "$p" ] || p=inbox/held/$n.yaml
@@ -16,7 +17,7 @@ while IFS='|' read -r n notes; do
   if ! ./bib patch-check "$p" >/tmp/pc.$$ 2>&1 || grep -qE ': [1-9][0-9]* errors' /tmp/pc.$$; then
     echo "  SKIPPED (patch-check): $(grep -E 'errors' /tmp/pc.$$ | tail -1)" >>"$LOG"; continue
   fi
-  tools/withlock.sh bash -c "./bib merge --auto '$p' >/tmp/mg.$$ 2>&1; python3 tools/keepdups.py '$n'; git add -A lists inbox sources works; git commit -qm 'Merge $n' -m '$T'" >>"$LOG" 2>&1
+  tools/withlock.sh bash -c "./bib merge --auto '$p' >/tmp/mg.$$ 2>&1; python3 tools/keepdups.py '$n'; git add -A lists inbox sources works; git commit -qm 'Merge $n' -m \"\$T\"" >>"$LOG" 2>&1
   grep -E 'error|Error' /tmp/mg.$$ | head -3 | sed 's/^/  /' >>"$LOG"
   ./bib conflicts 2>/dev/null | tail -1 | sed 's/^/  /' >>"$LOG"
 done < "$LIST"
