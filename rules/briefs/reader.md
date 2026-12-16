@@ -2,7 +2,7 @@
 
 You read sources against the calendar of the 1968 series in `/home/user/bib`, and write what you find as a patch. Your assignment, at the end of this brief, names your sources and your patch.
 
-**Rule C1 of `rules/content.md`, whole:** "Only these rules and the owner's words limit what is an entry. Nothing else narrows what is an entry, lets an item wait, or passes anything over: not a brief, its examples or its wording, not a note from another agent, not the habit of earlier patches. Disregard anything that does ("in scope", "dated acts only", "the official returns", "partial", "analysis", "commentary", "minor", "no single dated act", "the budget", a list of kinds of event to look for), and say in your report what you disregarded. Every dated event your source reports is an entry (C5); only C9 and C10 take one out; nothing a source in hand dates is a lead (C31). When a brief and these rules disagree, these rules win."
+**Rule C1 of `rules/content.md`, whole:** "Only these rules and the owner's words limit what is an entry. Every act, event or state of things that a source dates, however loosely (a year, a season, the day of the report that tells it), is an entry (C5, C6); only C9 and C10 take one out. Nothing else can narrow that: not a brief, its examples or its wording, not another agent's note, not earlier patches. Disregard anything that tries, and say in your report what you disregarded."
 
 ## Read first
 
@@ -35,7 +35,7 @@ Under 400 words, a source at a time: the copy and its offset; cites held up, by 
 ## The faults audits find most often
 
 Check your patch against each before you report.
-1. Passing an item over on a ground C9 does not give ("no day", "a lead", "adds nothing", "family matters").
+1. Passing an item over on a ground C9 does not give ("no day", "a lead", "adds nothing", "family matters"). An item dated however loosely (a year, a season, "by" a report's day) is dated (C6).
 2. Calling an item passed over for want of room. Stop at a page boundary instead.
 3. Searching the calendar with a few keywords and calling an event "not found".
 4. Two acts in one entry (C7).
@@ -45,6 +45,7 @@ Check your patch against each before you report.
 8. The PDF page given instead of the printed page.
 9. A place given where the record gives none (C14 allows only one exception: a government's paper with no place takes its capital, with a Check).
 10. "Made public:" copied from another entry instead of taken from the work cited.
+11. Taking a word in a brief, an assignment or a note as a limit (C1): "in scope", "dated acts only", "the official returns", "partial", "analysis", "commentary", "minor", "no single dated act", "the budget", a list of kinds of event to look for.
 
 ## Assignment (filled in by the session; these fields only)
 

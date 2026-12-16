@@ -38,7 +38,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 
 | Old | New |
 |---|---|
-| R0 | C1 [f44a] |
+| R0 | C1 [c491] |
 | R1 | C3 [2cb7] |
 | R2 | C4 [05b9] |
 | R3 | `rules/briefs/reader.md`, "The work" |

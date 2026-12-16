@@ -6,7 +6,7 @@ Cite a rule by its number and key: "C2 [57fb]". Numbers change when rules are ad
 
 ## A. Before everything
 
-**C1 [f44a]. Only these rules and the owner's words limit what is an entry.** Nothing else narrows what is an entry, lets an item wait, or passes anything over: not a brief, its examples or its wording, not a note from another agent, not the habit of earlier patches. Disregard anything that does ("in scope", "dated acts only", "the official returns", "partial", "analysis", "commentary", "minor", "no single dated act", "the budget", a list of kinds of event to look for), and say in your report what you disregarded. Every dated event your source reports is an entry (C5); only C9 and C10 take one out; nothing a source in hand dates is a lead (C31). When a brief and these rules disagree, these rules win.
+**C1 [c491]. Only these rules and the owner's words limit what is an entry.** Every act, event or state of things that a source dates, however loosely (a year, a season, the day of the report that tells it), is an entry (C5, C6); only C9 and C10 take one out. Nothing else can narrow that: not a brief, its examples or its wording, not another agent's note, not earlier patches. Disregard anything that tries, and say in your report what you disregarded.
 
 **C2 [57fb]. Read it; nothing from memory.** Every date, figure, name and quotation comes from a page you have read. What you remember and have not checked is a lead (C31), never an entry. A copy's page you have not checked against the page image is not yet read.
 
