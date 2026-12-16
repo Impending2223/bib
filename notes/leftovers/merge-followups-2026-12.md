@@ -480,3 +480,6 @@ Each is an item to enter, or to send to a reader, unless its note gives a ground
 - `cal.1961-02-15.latin-america-3` (the President expected to make a statement on El Salvador at his news conference) is not linked to the news conference, `cal.1961-02-15.congo`; check whether he made it.
 - The four sittings given parts on Dec. 16 (`cal.1961-02-06.transition-and-staff-2`, `cal.1961-02-06.congo-7`, `cal.1961-02-09.transition-and-staff-nsc`, `cal.1961-02-14.latin-america-dominican-republic`) should name their new parts in their lines (C7).
 - Laos, Feb. 14: the Anderson summary of five governments favoring a neutralized Laos may stand in both cal.1961-02-14.laos-2 and cal.1961-02-14.laos-11 (a matching-pass job's note, Dec. 16); compare them.
+- Feb. 16: the MiG-19 evidence may stand in both cal.1961-02-16.middle-east-7 and cal.1961-02-16.middle-east-11 (a matching-pass job's note, Dec. 16); compare them.
+- An entry of the Congo thread may tell the Identity 1 / Identity 2 plan that cal.1961-02-*.congo-lumumba-7 records (a matching-pass job's note, Dec. 16: notes/workflow-trial/match/key in the scratchpad, pairs 1788 and 1928); find and compare.
+- Mahamba's letter to Hammarskjöld may stand in two entries (a matching-pass job's note, Dec. 16: pairs 685 and 754 of the test); compare them.
