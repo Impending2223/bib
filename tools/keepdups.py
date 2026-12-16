@@ -27,6 +27,10 @@ if __name__ == '__main__':
     name = sys.argv[1].removesuffix('.yaml').split('/')[-1]
     series = store.Series()
     ids = flagged(series, name)
+    touched, save = {}, series.save_section
+    series.save_section = lambda sec: touched.__setitem__(id(sec), sec)   # each section written once, at the end
     for i in ids:
         resolve(series, i, 'keep')
+    for sec in touched.values():
+        save(sec)
     print(f"{len(ids)} duplicate flags settled as distinct ({name})")
