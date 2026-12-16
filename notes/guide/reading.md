@@ -18,6 +18,8 @@ Cite the primary record first, read and linked (C20), in these forms and from th
 - Johnson's Daily Diary (`daybook/diary.yaml`, 50 days): "[President's Daily Diary, Aug. 4, 1964](…), images 3, 5 (LBJ Library; National Archives Catalog)".
 - The presidential library's file. A State's canvass or session laws: `sources/states.yaml`, `sources/state-law.yaml`.
 
+Settled case (C20): a letter or cable in an archive file (the Hammarskjöld papers, say), linked to its scan, is a primary record. It is cited by `primary`, or by `add-words` with `text:`, and gets no card of its own. The one card made earlier, `w.tuomioja-letter-to-dag-hammarskjold`, stands.
+
 Where no record is reachable, the work is the bibliography, and a detail only the work gives carries a "Check:". Not readable here: the newspapers' text (TimesMachine is a link by date, not a text), history.defense.gov, jcs.mil, HathiTrust's pages. How to fetch and read the rest: `notes/guide/reading-a-copy.md`.
 
 A FRUS document. Classification and file stay out of the line. A file that a FRUS note cites goes behind "To check: … (cited by FRUS …, doc. N n.M)". No place or hour at the head of a line where the fields have them. A document FRUS prints as a heading only, its text "not declassified", is an entry for the dated act the heading records: the line gives the act; the note says the text is withheld.
@@ -177,6 +179,8 @@ The fields, settled before an op is written, from wherever the entry or its sour
 3. The time. An hour: `time:` in UTC, a full ISO instant, turned from the local time with Python's `zoneinfo` by the place's IANA zone and its history, not today's offset; `time_zone:` the zone used; `time_approx: true` where the hour is loose ("about 7"). A part of the day with no hour: `time_range:` from `band_range` (`tools/bib/dayorder.py`, BANDS), with `time_band:` and `time_zone:`, e.g. `band_range('1964-08-04', 'evening', 'America/New_York')`. No hour and no cue: no field (the build's own guess is `range_basis: kind`; never write one). An entry of several days takes its first act's time, and its note says "The time is the first day's."
 4. The place (`place:`): a gazetteer key (`sources/places.yaml`), or two for a call or an exchange. The rules: `notes/guide/places.md`. A missing key by a `place-key` op.
 
+Settled case: the time zone is the place's zone as Python's `zoneinfo` gives it for that date, even where older tables differ. Bathurst (the Gambia) in 1963 is UTC+0 (`Africa/Banjul`), though older tz data put the Gambia at UTC−1 until 1964.
+
 A field your source gives, on an entry you cite, goes in by an `edit` with `base:`. `./bib patch-check` flags a new entry whose text has a clock time, a part of the day, a position word or a gazetteer place without the field: set it, or tag the entry `ok:fields-time`, `ok:fields-at` or `ok:fields-place` where the words are not the act's (a city named as a subject, not the scene). `./bib fields ID...` or `./bib fields --patch P` prints the findings alone.
 
 An entry of several days takes its first act's time, and its note says so. Before a patch is handed in, print each day it touches and ask of each entry whether it comes after another of that day; where the lines leave a pair open, read the sources' pages for that day before leaving it. Further defaults: a comment after the act; the watching or hearing of an event after the event; a signing after the passage.
@@ -240,6 +244,13 @@ What a report tells (C5, "A report") includes a survey made, an office or confer
 A report the Center forwards is an act of the body that made it, and an entry, whether or not the volume prints it. With a date of its own, it is entered on that day; without one, "By" the Center's day, with "Check: the day". The Center's forwarding is its own entry; its line names the report and points to it. The report's text, where unprinted, stays behind "To check:" in the report's own entry.
 
 A sitting (C7): one entry naming every item, speech or statement. Only when its line would pass about 100 words does each discussed item and each speech of substance become an entry with `part_of:` the sitting; the sitting's line then keeps the rest and names the parts.
+
+Settled cases (C1, C7):
+- Talks on separate days during one visit are separate entries, one a day. A part shares its sitting's day.
+- An event after a banquet or a rally (an arts evening, a performance) is an entry of its own.
+- An act of a named person at an event (a handshake after a match, joining a dance during a performance) is an entry of its own.
+- A speech reported with no words of its own is named in the sitting's line. An inscription made at a sitting is part of the sitting.
+- An opinion written at the time (in a letter or a cable) is an entry, as what the writer wrote, whether it stands alone or comments on another entry's act (C1). Later commentary goes in the gloss (C15).
 
 NSC meetings. An item opens with its subject or speaker: "Minuteman. Gray briefs." The head keeps the meeting's number and drops item numbers ("Item 1"); items do not repeat "The NSC, 439th meeting,". An entry that stands alone keeps its number. Where `patch-check` counts a number leaving the line as a changed fact, mark the edit `kind: expand`.
 

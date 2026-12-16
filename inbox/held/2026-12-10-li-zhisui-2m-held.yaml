@@ -1,0 +1,42 @@
+patch: 2026-12-10-li-zhisui-2m-held
+by: 'Li Zhisui reader 2m: the glosses on entries that reader 2l edits (2026-12-10-li-zhisui-2l and its held file), held until 2l has merged. Once "Merge 2026-12-10-li-zhisui-2l" is in git log (and the 2l held ops are in the tree): replace each base FRESH with the rev ./bib show prints; for each edit, keep the gloss paragraphs the entry then holds (2l''s among them) and put the paragraph below after them (the text lists below give the tree''s paragraph and 2l''s where the entry is 2l''s, then 2m''s); move the ops into a new patch inbox/<that day>-li-zhisui-2m-after-2l.yaml; patch-check; delete this file.'
+ops:
+- edit:
+    id: cal.1965-07.china-leadership-5
+    base: FRESH
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Li Zhisui (1994): Li says that "from the beginning" the mission "seemed wrong": to send "the privileged elite of Beijing" to direct a campaign against corruption "seemed absurd", at government expense, and "none of us wanted to be in the villages" ([[w.zhisui-private-life-of-chairman]], 425). The Chinese edition calls the Four Cleanups work in Jiangxi a farce from the start, 鬧劇; sending a privileged group from Peking to lead "class struggle" only "absurd", 荒謬, describes; and the movement in the end a waste of money and manpower, 金錢和人力的雙重浪費 ([[w.zhisui-mao-zedong-siren-yisheng]], 411).'
+        - 'Li Zhisui (1994): Li says that "hundreds of thousands of city folk were being sent to the countryside, at great expense" for the "socialist education campaign" ([[w.zhisui-private-life-of-chairman]], 425). The Chinese edition has several hundred thousand city people, 數十萬都市人口, sent down, none of them willing, and the team''s travel, lodging and food a waste of public money ([[w.zhisui-mao-zedong-siren-yisheng]], 411).'
+        - 'Li Zhisui (1994): Li says he "liked both local officials enormously", Zhang Zhenhe and the county party secretary, who "uttered not a word of complaint" and stayed "friendly and cooperative" ([[w.zhisui-private-life-of-chairman]], 425). The Chinese edition has both very easygoing, 十分隨和, and has them become friends who were often in touch afterward, 時常來往的朋友 ([[w.zhisui-mao-zedong-siren-yisheng]], 412).'
+- edit:
+    id: cal.1965-07.china-four-cleanups-9
+    base: FRESH
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Li Zhisui (1994): Li says that to focus on corruption "at the level of poor teams like this one was absurd": the corruption was among the cadres of commune, county and province, who had "the power to be corrupt" ([[w.zhisui-private-life-of-chairman]], 427). The Chinese edition has the same of the higher cadres, who alone could levy grain and enrich themselves, 有權力腐化, and calls the clearing of accounts at team level fools troubling themselves, 庸人自擾 ([[w.zhisui-mao-zedong-siren-yisheng]], 413–14).'
+        - 'Li Zhisui (1994): Li says "There was corruption. That was undeniable" ([[w.zhisui-private-life-of-chairman]], 427). The Chinese edition has it that it was not that there was no corruption, there was, only among the cadres of the commune, county and province, 這也不是說真的沒有貪污問題，是有 ([[w.zhisui-mao-zedong-siren-yisheng]], 414).'
+- edit:
+    id: cal.1965-07.china-four-cleanups-12
+    base: FRESH
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Li Zhisui (1994): Li says "This was Mao''s class struggle": the innocent persecuted for sixteen years, the "legacy of torture" to pass to later generations, and he and his team "powerless" against it ([[w.zhisui-private-life-of-chairman]], 429). The Chinese edition has the same, and his sense of powerlessness, 無力感, leaves him disheartened, 心灰意冷 ([[w.zhisui-mao-zedong-siren-yisheng]], 415).'
+        - 'Li Zhisui (1994): Li says the poverty and the injustice depressed him, that "China had not progressed at all", and that he learned from the campaign "not the lessons Mao wanted me to learn": "My alienation grew. My dissatisfaction with the Communist party deepened"; his political disaffection grew, "and still I remained silent" ([[w.zhisui-private-life-of-chairman]], 429). The Chinese edition has the same: 我的疏離感更深, 我對共產黨愈加不滿, his discontent growing and his keeping silent, 仍保持沉默 ([[w.zhisui-mao-zedong-siren-yisheng]], 415).'
+        - 'Li Zhisui (1994): Li says "The standard of living was terrible. The government was cruel", and that "however bad life may have been under the Guomindang", hard work and good luck had always brought rewards, and a poor man of talent had a chance to rise ([[w.zhisui-private-life-of-chairman]], 429). The Chinese edition has the villages, sixteen years after liberation, going back rather than forward, 不進反退, and the regime harsh, 猛苛殘酷; it sets against it the old feudal days, 封建時代, not the Guomindang, when a commoner could still rise, 晉登龍門, while under the Communist system the "children" under control can never turn over, 永遠不得翻身 ([[w.zhisui-mao-zedong-siren-yisheng]], 415).'
+- edit:
+    id: cal.1965-12.china-leadership-27
+    base: FRESH
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Li Zhisui (1994): Li calls it "the most far-ranging and highest-level political shakeup" since the communists came to power. On the men struck, he says Mao''s "practice was always to hit at the middle levels first", and that Lu Dingyi''s difficulties were "almost inevitable" ([[w.zhisui-private-life-of-chairman]], 434–35).'
+        - 'Li Zhisui (1994): Li says he "immediately" wondered how the changes would affect him, since Luo Ruiqing and Yang Shangkun "had given the final approval" when he was brought on as Mao''s doctor, and that if their subordinates were purged "I might come under attack"; Wang Dongxing, his sponsor, was promoted: "Perhaps I would be safe. But I was uneasy" ([[w.zhisui-private-life-of-chairman]], 434). The Chinese edition has the same, and him still uneasy, 惶惶不安 ([[w.zhisui-mao-zedong-siren-yisheng]], 420).'
+        - 'Li Zhisui (1994): Li says the attack "was not a complete surprise": after the bugging incident "Mao never trusted Yang Shangkun" ([[w.zhisui-private-life-of-chairman]], 434). He says his "malaise continued": he had "always shied away from politics" but had learned to stay informed of "the shifts of political wind", and in the village it was "difficult to figure out what was going on in Beijing" (434). The Chinese edition has the attack not wholly a surprise, 並不完全令我意外, and Mao''s trust in Yang much discounted after the recording incident, 大打折扣; it has Li, in the country, unable to read the winds rising in Peking, 無法觀測到北京的風起雲湧 ([[w.zhisui-mao-zedong-siren-yisheng]], 420).'

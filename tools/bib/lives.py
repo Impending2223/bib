@@ -115,7 +115,7 @@ def key_of(name):
 
 
 def _plain_key(name):
-    return re.sub(r"[^a-z]+", "-", fold(re.sub(r"\s*\([^)]*\)", "", name)).lower()).strip("-")
+    return re.sub(r"[^a-z]+", "-", fold(re.sub(r"\s*\([^)]*\)", "", name).replace("ß", "ss")).lower()).strip("-")
 
 
 def split_name(name):
@@ -194,7 +194,8 @@ def register_problems(series):
         if set(r) - {"name", "chars", "polity", "apart"}:
             yield where, f"{k}: only name, chars, polity, apart ({', '.join(sorted(set(r) - {'name', 'chars', 'polity', 'apart'}))})"
         own = _plain_key(r["name"])
-        if not REG_KEY.match(str(k)) or not (k == own or re.fullmatch(re.escape(own) + r"-[2-9]", str(k))):
+        quoted = r["name"].startswith('"')      # ruling 77: a Japanese or Korean name known only from characters is quoted Pinyin; its key stays the old Latin one (keys are permanent)
+        if not REG_KEY.match(str(k)) or not (quoted or k == own or re.fullmatch(re.escape(own) + r"-[2-9]", str(k))):
             yield where, f"{k}: the key is the name's own ({own}), or it and -2 for a second man of the name"
         if "," in r["name"] or cjk.HAS.search(r["name"]):
             yield where, f"{k}: the name as the calendar writes it, in its own order, its characters in chars"

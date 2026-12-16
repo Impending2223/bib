@@ -4,9 +4,9 @@ The one queue (rules S6 to S9 in `rules/running.md`). One line an item, in the o
 
 ## Running
 
-Nothing is running. The patches below were written before the container was replaced; their agents are gone.
+Nothing is running.
 
-- **Inbox of Dec. 10**: 40 patches in `inbox/` and 11 in `inbox/held/` (ckxx 0115-0116; cuhk-waiting frus-5 to 7, jin-2 to 4, other-6 to 12; frus-1961-01 1, 2, 2b, 3, 4; li-zhisui 2j to 2l; small-readings w3 to y19; the printed-order sweep of Nov. 25). Audit those not yet audited (Opus), then merge in order, the held ones after the patch each names. From: the owner's runs, Dec. 9-10. Last worked: 2026-12-10. Status: audits missing for frus-1961-01-2b and -3, ckxx 0115-0116, cuhk-waiting frus-7, jin-4, other-11 and -12; check each patch's `by:` line first.
+- **Inbox of Dec. 10**: all merged (Dec. 16) but what fails `./bib patch-check`: small-readings-y18 and the y22 held file (a claim-map row naming a link the note does not print); ruling-77-names-2 (copy cal.1963-10-03.china-leadership-7 fresh, cut marks included); the held files jin-3, jin-4, li-zhisui-2l and 2m (edits to rewrite on fresh bases, as each header says). Then the steps in `notes/leftovers/merge-followups-2026-12.md` (follow-ups, leaveouts lines, struck `follows:`, pages for new readers) and each audit note's "For the merger"; a polity for South West Africa and Bechuanaland (X10, X12 places); Y9's opinions of the time kept in notes to be entries (C1); other-12's joining a dance its own entry (C7). From: the owner's runs, Dec. 9-10. Last worked: 2026-12-16. Status: merged but for the patches named.
 
 ## Next
 
@@ -29,10 +29,10 @@ Nothing is running. The patches below were written before the container was repl
 - **Names joined to namesakes**: three pairs by hand, and Kirilenko. From: the owner, 2026-12-09. Last worked: 2026-12-09. Status: partly done.
 - **Collections inventory to the owner**: send `notes/proposals/document-collections-inventory.md` (checked Dec. 9). From: the owner, 2026-12-08. Last worked: 2026-12-09. Status: to send.
 - **Drive inventory check**: the Opus check of the Drive inventory since Dec. 1, and its note to the owner. From: the owner, 2026-12-01. Last worked: 2026-12-08. Status: inventory done; the check unclear.
-- **CUHK history, vols. 4-5**: readers by group, audits, merges, the waiting items. From: the owner, 2026-12-09. Last worked: 2026-12-10. Status: running before the container was lost; see the inbox item.
-- **FRUS, Jan. 1961 on**: 144 documents for January, four readers and audits; then the months after. From: the owner, 2026-12-10. Last worked: 2026-12-10. Status: January in the inbox.
-- **Cankao xiaoxi from Jan. 15, 1960**: reader then audit, day by day. From: the owner, 2026-12-10. Last worked: 2026-12-10. Status: Jan. 15-16 in the inbox.
-- **Small readings**: the remaining small items (stale maps, claims leftovers). From: the owner, 2026-12-09. Last worked: 2026-12-10. Status: W, X, Y in the inbox.
+- **CUHK history, vols. 4-5**: readers by group, audits, merges, the waiting items. From: the owner, 2026-12-09. Last worked: 2026-12-16. Status: the Dec. 10 runs (frus-5 to 8b, jin-2 to 4, other-6 to 15) merged; what is left is in the inbox item.
+- **FRUS, Jan. 1961 on**: 144 documents for January, four readers and audits; then the months after. From: the owner, 2026-12-10. Last worked: 2026-12-16. Status: January merged (parts 1-4, 2b); February next.
+- **Cankao xiaoxi from Jan. 15, 1960**: reader then audit, day by day. From: the owner, 2026-12-10. Last worked: 2026-12-16. Status: Jan. 15-20 merged; Jan. 18's pages and Jan. 21 on wait (the inbox item).
+- **Small readings**: the remaining small items (stale maps, claims leftovers). From: the owner, 2026-12-09. Last worked: 2026-12-16. Status: W, X, Y merged but for Y18 (the inbox item).
 - **Center documents from May 1961**: month by month, with Liu vol. 10 and CUHK. From: the owner, December. Last worked: 2026-12-09. Status: not started.
 - **After the chronologies**: read Wang Jiaxiang, Kang Sheng, Yu Ruxin, the 2012 collection and the Cultural Revolution list. From: the owner, 2026-12-03. Last worked: 2026-12-03. Status: not started.
 - **Fursenko and Naftali re-check**: check the quotations. From: the owner. Last worked: 2026-12-08. Status: not started.
