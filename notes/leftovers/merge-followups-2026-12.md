@@ -353,3 +353,110 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 - Y26 (after Y9, Y21): held ops as they stand, --take keep on duplicate flags. Then the three back-pointers and seven kind: reword edits on Y9's entries in notes/leftovers/small-readings-y26-audit.md, "After the Y9 and Y21 merges".
 - X9 (after X5–X8, their patches and held files): then its held file. Six of X8's follows links become redundant: -27←-22, -28←-26, -29←-28, -3←-29, -4←-6, -7←793. X8 step 3: X5's parent time_range 09:45Z–11:45Z. --take keep on duplicate flags.
 - other-13 (after other-10, -12): held file, 15 ops, per its audit note "After the merges" (two ops on run 6 can go now). Recommended: drop part_of from run 12 inscription -3; give run 12 opening an evening time. Settle: fan-hong (run 11) vs pham-hong; Reuters manager "Jielerede Lang" (run 12) vs "Jiele'erde Lang" (run 13).
+
+## Lines tools/daybook/leaveouts.py printed before the merges of Dec. 16 (S14)
+
+Each is an item to enter, or to send to a reader, unless its note gives a ground C1 allows that the script does not recognize (headings such as "Passed over" also print). Checked by no one yet.
+
+- notes/leftovers/cuhk-waiting-frus-7-audit.md:180: - Brentano's urging the Cabinet to reject the treaty (181, undated).
+- notes/leftovers/cuhk-waiting-frus-7-audit.md:190: Schröder as grand marshal of the Steuben parade (undated).
+- notes/leftovers/cuhk-waiting-frus-7-audit.md:199: Blank's reception of the Moroccan Labor Minister (undated, TOP 7).
+- notes/leftovers/cuhk-waiting-jin-3-audit.md:107: Li Fuchun's speech, which the parent names, has no entry;
+- notes/leftovers/cuhk-waiting-jin-3-audit.md:134: On the pages read, not entered: Xu Daben 徐达本 (*Wenji* 369);
+- notes/leftovers/cuhk-waiting-jin-3-audit.md:143: ## Leads the reader left, and acts on the pages read that are not entered
+- notes/leftovers/cuhk-waiting-jin-3-audit.md:145: The run passed over them or did not reach them.
+- notes/leftovers/cuhk-waiting-jin-3-audit.md:28: his leaving Peking on June 16 is an act of its own, not entered (below).
+- notes/leftovers/cuhk-waiting-jin-3-audit.md:32: Now four entries, year-dated where the book gives no day:
+- notes/leftovers/cuhk-waiting-jin-4-audit.md:179: On the pages but not entered, and with no key: Xu Daben 徐达本 (*Wenji* 372 n.3), as jin-3's audit found.
+- notes/leftovers/cuhk-waiting-jin-4-audit.md:87: it left out the 1972 letter and the other 1973 items.
+- notes/leftovers/cuhk-waiting-jin-4.md:11: Pages 407-10 (family letters of 1970 and 1973) are out of the span and were not entered.
+- notes/leftovers/cuhk-waiting-jin-4.md:42: ## Passed over (R44)
+- notes/leftovers/cuhk-waiting-other-11-audit.md:17: - No entry of this patch names an id that only runs 6 to 10 or 12 add.
+- notes/leftovers/cuhk-waiting-other-11-audit.md:22: - Runs 6 to 10 and 12 hold no entry for any event of this patch.
+- notes/leftovers/cuhk-waiting-other-11-audit.md:72: - Xu Tingze's week of visits at Guangzhou stays one entry (the Shamian quarter, the new village, Jinan University): the page gives no day for any of them, and they are one tour.
+- notes/leftovers/cuhk-waiting-other-12-audit.md:112: - *Renmin ribao*, Oct. 7, 1963, p. 3, Cheng Liangping's feature and the closing dispatch: the words of Bellaouni (former Minister of Information), Kiouane (former head of the Algerian mission in Peking), the Foreign Ministry official and the other visitors quoted, each undated.
+- notes/leftovers/cuhk-waiting-other-12-audit.md:40: Ouzegane's words in the guest book, written before he left for China, were in the closing's line (Sept. 28);
+- notes/leftovers/cuhk-waiting-other-12-audit.md:60: - The agricultural workers' union (`cal.1963-10-05.cuba-2`): the report gives no day of its own (也...表示支持);
+- notes/leftovers/cuhk-waiting-other-13-audit.md:58: - The Buddhist delegation's welcome (`cal.1963-10-07.china-united-front`): the line left out Awang Jiacuo 阿旺嘉措, the first of the three vice-presidents named.
+- notes/leftovers/frus-1961-01-1.md:14: the referendum of Jan. 6–8 was not entered separately, no record in hand dates it beyond the note.
+- notes/leftovers/frus-1961-01-1.md:54: Named in the volumes and not tagged for want of a name entry or a certain identity: Doolittle, Conolly, Ryerson, Baker, Darden (Board of Consultants);
+- notes/leftovers/frus-1961-01-1.md:60: ## Passed over
+- notes/leftovers/frus-1961-01-1.md:63: Left for a reader of the French sources.
+- notes/leftovers/frus-1961-01-1.md:63: the referendum has no entry in this patch.
+- notes/leftovers/li-zhisui-2m-audit.md:18: Li gives a different slogan, spread by cadres' children at large, with no day, no school and no word of how he knew it.
+- notes/leftovers/li-zhisui-2m-audit.md:18: No entry of the tree holds this slogan.
+- notes/leftovers/li-zhisui-2m-audit.md:65: the tree has no entry for it.
+- notes/leftovers/small-readings-w4-audit.md:74: These are dated items on the pages of this part that no entry holds yet.
+- notes/leftovers/small-readings-x12-audit.md:119: ## Left for a new reader
+- notes/leftovers/small-readings-x12-audit.md:35: **C5 and C30, acts on pages read but not entered at all (5 new entries).**
+- notes/leftovers/small-readings-x12-audit.md:3: Its PDF page is the printed page plus 1. I read every cited page again, the text layer first and then the page image for every date, figure and name: pp. 57–63, 112–117, 167–169, 180–187, 200–203 and 220–235. The other sources the assignment names were not read by the reader, and I did not read them
+- notes/leftovers/small-readings-x12-audit.md:3: The reader wrote no book-check file and no "Passed over" list;
+- notes/leftovers/small-readings-x12-audit.md:95: ## Passed over (pages read, not entered)
+- notes/leftovers/small-readings-x5-audit.md:17: - ECOSOC 795 (p. 18): "improvements in their emoluments and conditions of service considered", the text's words.
+- notes/leftovers/small-readings-x5-audit.md:46: On the pages read, not entered, and not on the x6 list:
+- notes/leftovers/small-readings-x6-audit.md:54: On the pages read and not entered, or entered only in part:
+- notes/leftovers/small-readings-x6.md:10: The resumed session's resolutions are paged from 1. Left for a reader: resolutions 752 to 790 of the 30th session (except 793, which is x4's);
+- notes/leftovers/small-readings-x7-audit.md:64: - Not entered: Akuenje's arrest at Cape Town and Huaraka's refused passport (p. 41) carry no date and may fall before the span.
+- notes/leftovers/small-readings-x7-audit.md:64: The threats to the headmen and the camp have no date, and stay in the statement's line.
+- notes/leftovers/small-readings-x8.md:8: Other recounted events of Wadsworth's statement (Mar. 15–16, June 2, June 27, July 2, Aug. 16) are in the tree or in x6. The "spittoon" remark and the Rumanian delegate's "insignificant offer" (pp. 766–67) are dated only "the other day" and name no speaker or day: not entered, a lead (the Assembly's
+- notes/leftovers/small-readings-x8.md:9: Not entered: the Oct. 31 issue's recess appointments and designations, p. 702 (Bernbaum, Villard, Reams;
+- notes/leftovers/small-readings-x8.md:9: left for a reader.
+- notes/leftovers/small-readings-x9-audit.md:24: The release gives no day for the nomination itself, so the entry is now "By July 29" with "Check: the day".
+- notes/leftovers/small-readings-x9-audit.md:89: ## Left for the owner
+- notes/leftovers/small-readings-x9.md:12: Satterthwaite says the Department "announced" embassies "very soon" in the six other capitals, with Henderson and specialists visiting: a `cite` on `cal.1960-10-13.africa` (the page gives no day) and, in the held file, an `add-words` on x5's `cal.1960-10-24.africa-2`.
+- notes/leftovers/small-readings-x9.md:16: - p. 261 of the Aug. 15 issue has a table of treaty actions (Argentina, Burma, Italy three times, Muscat, New Zealand, Thailand, the FAO, Antarctic Treaty, sugar): not on the assigned page, not entered.
+- notes/leftovers/small-readings-y16-audit.md:25: R0 and R5 make every dated event a source reports an entry, dated by its report where it has no day of its own;
+- notes/leftovers/small-readings-y16-audit.md:25: The Y13 audit, reading the same three items (census, dam, wheat), took a default that a forecast in a paper before the span is no entry (its default 2), and listed the items as leads.
+- notes/leftovers/small-readings-y16-audit.md:38: 1 and 2, and no entry named them.
+- notes/leftovers/small-readings-y17-audit.md:70: - One sentence of cable 399 (p. 47) has no entry: the Thai Government's denial that Thais took part in the Sept. 18 shelling.
+- notes/leftovers/small-readings-y18.md:11: That cable is not entered.
+- notes/leftovers/small-readings-y18.md:20: The lost positions and their days (Apr. 28 to June 6, annexes at file 29 pp. 7–12) are not entered one by one;
+- notes/leftovers/small-readings-y18.md:22: the Jan. 24 memorandum to Khamphan Panya is named in a line, not entered.
+- notes/leftovers/small-readings-y19.md:11: Cable 286's second half (Phoui under army surveillance, fear of a coup, in Jakhelln's talk of Dec. 31) is of Dec. 31 and no entry of the span recounts it;
+- notes/leftovers/small-readings-y19.md:11: no entry of Jan. 1–3 recounts either, so nothing to name them in (the Jan. 2 trip is a northern one, `cal.1960-01-02.laos-12`).
+- notes/leftovers/small-readings-y19.md:13: the page gives no day (Check), and the settlement of Jan. 4 came before it.
+- notes/leftovers/small-readings-y19.md:7: The only 1960 words are the printer's line "December 1960" (p. 91 of 554/48) and "May 1960" on the map sheets (pp. 77 and 78): a printing and a map date, not an act the work treats as an event (R5), so no entry.
+- notes/leftovers/small-readings-y19.md:7: the pages between were not seen as images and are left for an Opus audit if one wants them.
+- notes/leftovers/small-readings-y20-audit.md:126: So these are left for the merger to add once Y9, Y10 and Y17 have merged:
+- notes/leftovers/small-readings-y20-audit.md:61: - File 10 p. 11, the co-chairmen's message: it is undated and answers a letter of Dec. 15. The `primary` on `cal.1961-01-21.laos-2` is kept and marked undated.
+- notes/leftovers/small-readings-y20-audit.md:69: Two points the reader left out are added.
+- notes/leftovers/small-readings-y20-audit.md:71: The draft is undated, so the Check is now on the day (the folder's).
+- notes/leftovers/small-readings-y20-audit.md:9: - File 5, pp. 1–15, which the reader read and passed over as duplicates.
+- notes/leftovers/small-readings-y22-audit.md:37: - Cable 319 (p. 167): added the condition that the U.S. proposal come through and London and Paris agree, and that State had not raised it with Hammarskjöld.
+- notes/leftovers/small-readings-y24.md:8: - Seen in the draft, not entered (no entry cites those paras.): the corrected English copy's hand corrections (para.
+- notes/leftovers/small-readings-y26-audit.md:109: by his information the Lao Government means to reject the condition" (now `cal.1960-10-07.laos-14`), with `settles:` for "the Lao Government's answer is Zellweger's information".
+- notes/leftovers/small-readings-y26-audit.md:123: - An event a letter reports in passing, inside an entry on another act (the Government's intent to reject a condition;
+- notes/leftovers/small-readings-y26-audit.md:27: ### The Lao Government means to reject Brown's condition (new, `cal.1960-10-07.laos-14`)
+- notes/leftovers/small-readings-y26-audit.md:29: Y9's entry is Brown's letter of Sept. 29. The Government's intent is another act, by another body, known only "by Oct. 7" (p. 5, "D'après mes informations le gouvernement lao se propose de rejeter cette condition").
+- notes/leftovers/small-readings-y26-audit.md:34: - The `primary` op on the tree's `cal.1960-10-03.laos` (the NLHX's delegation): the page names only Phoumi Vongvichit and gives no day.
+- notes/leftovers/small-readings-y26-audit.md:85: - Line 11 (the Lao Government's plan to reject Brown's condition): R5. Entered, `cal.1960-10-07.laos-14`.
+- notes/leftovers/small-readings-y26-audit.md:86: - Line 24 (she left for Vientiane): R5. Entered by the reader, `cal.1960-10-24.laos-6`.
+- notes/leftovers/small-readings-y26-audit.md:87: - Line 29 ("Left for the merger"): a heading.
+- notes/leftovers/small-readings-y26-audit.md:87: Nothing is passed over.
+- notes/leftovers/small-readings-y26-audit.md:88: - Line 44 (the items Y9 "holds whole"): R5 and R17. The Sept. 29 condition is Brown's letter, Y9's entry;
+- notes/leftovers/small-readings-y26.md:11: 3. The Lao Government's plan to reject the terms of Brown's letter of Sept. 29 (p. 5): Y9's `cal.1960-09-29.laos-3` holds it whole (the letter's condition and "by his information the Lao Government means to reject the condition").
+- notes/leftovers/small-readings-y26.md:24: She writes, p. 4, that she left for Vientiane with one kip in her pocket and an empty suitcase: new entry `cal.1960-10-24.laos-6`, "By Oct. 24", following the looting.
+- notes/leftovers/small-readings-y26.md:29: ## Left for the merger
+- notes/leftovers/small-readings-y26.md:44: 8. No duplicate with the tree or the open patches: the items Y9 holds whole (the Sept. 29 letter's condition;
+- notes/leftovers/small-readings-y27-audit.md:11: Cable 160 (Oct. 27, p. 52) did not "set the new per diem from Nov. 1": it reports the accounts for Sept. 15–Oct. 31 being settled at $8 and $5 through ECAFE, retroactive payment at the standard rates not feasible, Engers at $8 from Oct. 12, and says only that any new rate should run from Nov. 1. Cab
+- notes/leftovers/small-readings-y27-audit.md:17: The selection goes to Passed over;
+- notes/leftovers/small-readings-y27-audit.md:34: - C30, form: the book-check file has no "Passed over" section;
+- notes/leftovers/small-readings-y27-audit.md:36: no entry of the span recounts them)
+- notes/leftovers/small-readings-y27-audit.md:49: The patch adds no entry and changes no date, so no day's order changes.
+- notes/leftovers/small-readings-y27-audit.md:55: ## Left for a new reader
+- notes/leftovers/small-readings-y27-audit.md:7: Box 554, file 49 (182 pp.), as page images at 80 dpi: file pp. 11, 13, 14, 15, 22, 24, 25, 28, 34, 38, 39, 40, 41, 52, 128, 130, 131, 133, 136, 137, 145, 146, 147, 159, 165, 166, 167, 175, 179 and 180. These are every page the patch cites, and the pages of the two cables the reader left for "the nex
+- notes/leftovers/small-readings-y27.md:7: the cables give no date.
+- notes/leftovers/small-readings-y9-audit.md:128: - "By Aug. 25" and "By Sept. 1" for the items with no day of their own.
+- notes/leftovers/small-readings-y9-audit.md:12: - Dates by report where the paper gives no day of its own (R15a), with "By" and a Check;
+- notes/leftovers/small-readings-y9-audit.md:139: - Three `follows` ops came out for want of a basis (Sept. 7, 21, 28).
+- notes/leftovers/small-readings-y9-audit.md:161: - Removed for want of a basis or replaced by the new order: the reader's ops on May 11, May 30, May 31, June 20, July 1, Aug. 9, Sept. 7, Sept. 21 and Sept. 28.
+- notes/leftovers/small-readings-y9-audit.md:181: - The King's speech of May 11 (7000034, enclosure 3): its text is in the file and not entered beyond the tree's line.
+- notes/leftovers/small-readings-y9-audit.md:187: an opinion that only comments on another entry's act goes to that entry's note.
+- notes/leftovers/small-readings-y9-audit.md:31: - The three items of Feb. 1 (the late King's funeral date, the RPL–CDNI alliance, Paul Hubert's visit) are now "By Feb. 1": the clipping gives no day of its own.
+- notes/leftovers/small-readings-y9-audit.md:5: I entered every dated event I found on the pages that the reader left out, whatever its kind.
+
+## Ops struck at the merges of Dec. 16 (patch-check refused them)
+
+- small-readings-x8-held: `follows:` putting the part cal.1960-10-19.testing-2 after cal.1960-10-19.testing-4, -5 and cal.1960-10-19.united-nations-2, which are not parts of the same sitting (Bulletin, Nov. 14, 1960, 766–67: Wadsworth answers each remark). Settle the day's order.
+- cuhk-waiting-frus-8-held: `follows:` putting the part cal.1962-12-12.europe-and-the-alliance-federal-republic-9 (TOP A) after cal.1962-12-12.europe-and-the-alliance-federal-republic-2 (the papers print the list), not a part. Give "See" instead.
+- cuhk-waiting-other-13-held: `follows:` putting the part cal.1963-08-31.china-foreign-3 (Ben Bella's inscription) after cal.1963-08-31.china-foreign-6 (the tour), not a part; the entry's Check on when he wrote stands.
