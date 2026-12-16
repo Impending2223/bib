@@ -1,5 +1,5 @@
 patch: 2026-12-10-ckxx-19600118
-by: Claude (reader, *Cankao xiaoxi* of Jan. 19 and 20, 1960, and the Jan. 16 and 17 events the audit lists as missed, from cn.govopendata.com), Dec. 10, 2026
+by: Claude (reader, *Cankao xiaoxi* of Jan. 19 and 20, 1960, and the Jan. 16 and 17 events the audit lists as missed, from cn.govopendata.com), Dec. 10, 2026; audited by Claude (auditor, Opus), Dec. 16, 2026, notes/nyt/audit-ckxx-19600118.md
 ops:
 - add:
     entry:
@@ -15,14 +15,14 @@ ops:
 - add:
     entry:
       id: cal.1960-01-16.south-asia-5
-      when: Jan. 16
+      when: By Jan. 16
       date: '1960-01-16'
-      place: new-delhi
       thread: south-asia
-      c: New Delhi. Nehru, in an inscription for the souvenir volume the reception committee of the 65th Congress session issues, says the recent clashes on India's border and China's violation of it force a rethinking. Anger alone is not enough and "may indeed lead us in the wrong direction." India must keep its integrity and take every step to that end, but reflection is as needed. The border question, he notes, is tied to national defense, to the wider policies (nonalignment, Panchsheel) and to faster industrialization. Indian Information Service.
-      n: '"Zai yindu guodadang huiyi shang nihelu shengcheng zhongyin bianjie wenti buhui henkuai pingxi" 〈在印度国大党会议上尼赫鲁声称中印边界问题「不会很快平息」〉 ("At the Indian Congress Party Session Nehru Declares the Sino-Indian Border Question "Will Not Soon Subside""), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. Names: Nehru.'
+      c: Nehru, in an inscription for the souvenir volume the reception committee of the 65th Congress session issues, says the recent clashes on India's border and China's violation of it force a rethinking. Anger alone is not enough and "may indeed lead us in the wrong direction." India must keep its integrity and take every step to that end, but reflection is as needed. The border question, he notes, is tied to national defense, to the wider policies (nonalignment, Panchsheel) and to faster industrialization. Indian Information Service, New Delhi.
+      n: '"Zai yindu guodadang huiyi shang nihelu shengcheng zhongyin bianjie wenti buhui henkuai pingxi" 〈在印度国大党会议上尼赫鲁声称中印边界问题「不会很快平息」〉 ("At the Indian Congress Party Session Nehru Declares the Sino-Indian Border Question "Will Not Soon Subside""), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. Names: Nehru. Check: the day and place of the inscription, which the page gives only by the New Delhi dispatch of the 16th.'
       tags:
       - name:nehru-jawaharlal
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-01-15.europe-and-the-alliance-britain
@@ -45,10 +45,11 @@ ops:
       thread: china-foreign
       also:
       - china
-      c: A MiG-15 of the Chinese Communist Air Force crashes off the east coast of Taiwan. The Nationalists say the pilot came over to defect; Peking says it was a training flight, the plane lost its bearings from a fault in its machinery, and the pilot died. AFP.
+      c: A MiG-15 of the Chinese Communist Air Force crashes on the east coast of Taiwan. The Nationalists say the pilot came over to defect; Peking says it was a training flight, the plane lost its bearings from a fault in its machinery, and the pilot died. AFP.
       n: '"Faxinshe baodao: wo bochi jiangbang jiu woji zhuihui suo niezao de yaoyan" 〈法新社报道：我驳斥蒋帮就我机坠毁所捏造的谣言〉 ("AFP Reports: We Refute the Chiang Gang''s Fabricated Rumor About the Crash of Our Aircraft"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. Check: where the aircraft came down, which the page gives only as the east coast of Taiwan, and the Nationalists'' first announcement of it.'
       tags:
       - polity:roc
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-01-16.china-foreign
@@ -72,7 +73,7 @@ ops:
       time_zone: Asia/Taipei
       range_basis: record
       c: Taipei. The Nationalist Air Force command, that evening, rejects the Peking radio's statement of the day before that the MiG-15 which crashed on Formosa's east coast "last Tuesday" was not a defector. Had the pilot not meant to defect, the command says, he would not have flown 180 miles to Taiwan. AFP.
-      n: '"Faxinshe baodao: wo bochi jiangbang jiu woji zhuihui suo niezao de yaoyan" 〈法新社报道：我驳斥蒋帮就我机坠毁所捏造的谣言〉 ("AFP Reports: We Refute the Chiang Gang''s Fabricated Rumor About the Crash of Our Aircraft"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. The words: 今晚 (1).'
+      n: '"Faxinshe baodao: wo bochi jiangbang jiu woji zhuihui suo niezao de yaoyan" 〈法新社报道：我驳斥蒋帮就我机坠毁所捏造的谣言〉 ("AFP Reports: We Refute the Chiang Gang''s Fabricated Rumor About the Crash of Our Aircraft"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. The words: 今晚 (1). See [[cal.1960-01-16.china-foreign]].'
       tags:
       - polity:roc
 - add:
@@ -93,9 +94,10 @@ ops:
       id: cal.1960-01-17.south-asia
       when: Jan. 17
       date: '1960-01-17'
+      place: sarnath
       thread: south-asia
-      c: Sarnath 鹿野苑. Narayan talks four hours with the Dalai Lama, and has nothing to tell the reporters waiting. The Indian Political Officer in Sikkim, Pant, also calls on the Dalai Lama that day. He has come for a two-week pilgrimage. PTI.
-      n: '"Nalayang he dalai huitan" 〈纳拉扬和达赖会谈〉 ("Narayan and the Dalai Lama Talk"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. Names: Dalai Lama. Check: Narayan and Pant in full (Narayan is perhaps Jayaprakash Narayan), and the Latin spelling of the place.'
+      c: Sarnath 鹿野苑. Narayan talks four hours with the Dalai Lama, and has nothing to tell the reporters waiting. The Indian Political Officer in Sikkim, Pant, also calls on the Dalai Lama that day. The Dalai Lama is there on a two-week pilgrimage. PTI.
+      n: '"Nalayang he dalai huitan" 〈纳拉扬和达赖会谈〉 ("Narayan and the Dalai Lama Talk"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. Names: Dalai Lama. Check: Narayan and Pant in full, which the page gives as 纳拉扬 and 潘特 (Narayan is perhaps Jayaprakash Narayan).'
       tags:
       - name:dalai-lama
 - add:
@@ -121,7 +123,7 @@ ops:
       thread: japan
       also:
       - china-foreign
-      c: Tokyo. Ishibashi Tanzan, the former Prime Minister, proposes a five-power conference of the United States, the Soviet Union, China, Japan and India on Asian questions, in a paper he gave Kishi for his talks with Eisenhower on Jan. 19. After his visit to Peking last year he asked Kishi to step down and to revise Japan's Asia policy, and with Kōno Ichirō of the LDP asked for a summit on Asia and the Pacific. AFP.
+      c: Tokyo. Ishibashi Tanzan, the former Prime Minister, informed sources say, proposes a five-power conference of the United States, the Soviet Union, China, Japan and India on Asian questions, in a paper he gave Kishi for his talks with Eisenhower on Jan. 19. After his visit to Peking last year he asked Kishi to step down and to revise Japan's Asia policy, and with Kōno Ichirō of the LDP asked for a summit on Asia and the Pacific. AFP.
       n: '"Shiqiao xiexin gei anxinjie zhuzhang zhaokai wuguo huiyi taolun yazhou wenti" 〈石桥写信给岸信介主张召开五国会议讨论亚洲问题〉 ("Ishibashi Writes to Kishi Urging a Five-Power Conference to Discuss Asian Questions"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. Names: Ishibashi, Kishi, Eisenhower, Kōno. Check: the day, which the dispatch gives as the 13th; whether Ishibashi made the proposal then or the paper was handed over then.'
       tags:
       - name:ishibashi-tanzan
@@ -137,7 +139,21 @@ ops:
       thread: japan-and-korea-treaty
       also:
       - press-and-broadcasting
-      c: Washington. Reuters says Kishi's three-day visit, to begin the next morning, marks a turning point in postwar U.S.-Japan relations; to him the new treaty shows Japan dealing with the United States as a fully sovereign equal. AP says he arrives Sunday to sign a treaty lifting Japan from a lower place to equality, after attacks at home and abroad from the left for joining the West; he may meet stiffer opposition when he takes it to the Diet, and the Senate must ratify it too. Moscow and Peking denounce the treaty; Washington is not surprised.
+      c: Washington. Reuters says Kishi's three-day visit, to begin the next morning, marks a turning point in postwar U.S.-Japan relations; to him the new treaty shows Japan dealing with the United States as a fully sovereign equal, and ends talk in Japan of an unequal relation. He will use the visit to talk with Eisenhower on world questions and on relations between the two countries.
+      n: '"Lutoushe xuanchuan anxinjie fangmei shi rimei guanxi de zhuanzhedian" 〈路透社宣传岸信介访美是日美关系的「转折点」〉 ("Reuters Plays Up Kishi''s Visit to the U.S. as a "Turning Point" in Japan-U.S. Relations"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. Names: Kishi, Eisenhower.'
+      tags:
+      - name:kishi-nobusuke
+      - name:eisenhower-dwight-d
+- add:
+    entry:
+      id: cal.1960-01-16.japan-and-korea-treaty-8
+      when: Jan. 16
+      date: '1960-01-16'
+      place: washington
+      thread: japan-and-korea-treaty
+      also:
+      - press-and-broadcasting
+      c: 'Washington. AP: Kishi arrives Sunday to sign a treaty that formally lifts Japan from a lower place to equality with the United States. Up to his leaving Tokyo the left at home and abroad attacked him for joining the West rather than taking a middle road in the cold war; he may meet stiffer opposition when he brings the treaty home for the Diet''s approval. The Senate is expected to be less hostile, but must ratify it too. Moscow and Peking denounce the treaty as a threat to peace and a preparation for new aggression in Asia; Washington is not surprised, the Communist powers having tried for years to set the United States and Japan at odds.'
       n: '"Lutoushe xuanchuan anxinjie fangmei shi rimei guanxi de zhuanzhedian" 〈路透社宣传岸信介访美是日美关系的「转折点」〉 ("Reuters Plays Up Kishi''s Visit to the U.S. as a "Turning Point" in Japan-U.S. Relations"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. Names: Kishi.'
       tags:
       - name:kishi-nobusuke
@@ -151,8 +167,10 @@ ops:
       also:
       - soviet-union
       - press-and-broadcasting
-      c: 'Cairo. The evening paper *Al-Masa''* 晚报, in its comment column, says the capacity of the High Dam''s reservoir exceeds that of all the dams American authorities built in the first half of this century. "We should not forget our friend," it adds, which "shares our joy" at the start of the work: the Soviet Union gives financial and technical aid and builds the project without any exploitation of Egypt. The paper goes on to the benefits the UAR will draw from the dam. Xinhua.'
-      n: '"Kailuo wanbao chengren: sulian dui alian de yuanzhu dagongwusi" 〈开罗「晚报」承认：苏联对阿联的援助大公无私〉 ("Cairo''s "Evening Newspaper" Admits: Soviet Aid to the UAR Is Selfless"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. Check: the paper''s name in Latin letters, given as 晚报 ("Evening Newspaper"); the date of the start of work on the dam.'
+      follows:
+      - cal.1960-01-09.middle-east-4
+      c: 'Cairo. The "Evening Paper" 晚报, in its comment column, says the capacity of the High Dam''s reservoir exceeds that of all the dams American authorities built in the first half of this century. "We should not forget our friend," it adds, which "shares our joy" at the start of the work: the Soviet Union gives financial and technical aid and builds the project without any exploitation of Egypt. The paper goes on to the benefits the UAR will draw from the dam. Xinhua.'
+      n: '"Kailuo wanbao chengren: sulian dui alian de yuanzhu dagongwusi" 〈开罗「晚报」承认：苏联对阿联的援助大公无私〉 ("Cairo''s "Evening Newspaper" Admits: Soviet Aid to the UAR Is Selfless"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. See [[cal.1960-01-09.middle-east-4]]. Check: the paper''s name in Latin letters, given as 晚报 ("Evening Newspaper"; perhaps *Al-Masa''*).'
 - add:
     entry:
       id: cal.1960-01-18.united-nations-3
@@ -163,7 +181,7 @@ ops:
       also:
       - press-and-broadcasting
       - thailand
-      c: 'Bangkok. The UNESCO conference on developing information media in Southeast Asia opens at the Peace Hall; over a hundred government delegates and experts from 25 countries are to sit from Jan. 18 to 30. They are to report to UNESCO on measures for news, newspapers, news agencies, radio, film and television. The 25: Afghanistan, Australia, Burma, Cambodia, Ceylon, the Republic of China, France, India, Indonesia, Iran, Japan, the Republic of Korea, Laos, Malaya, Nepal, the Netherlands, New Zealand, Pakistan, the Philippines, Thailand, the Soviet Union, Britain, the United States, the Republic of Vietnam and Singapore with British Borneo. CNA, Bangkok, Jan. 14.'
+      c: 'Bangkok. The UNESCO conference on developing information media in Southeast Asia is to open at the Peace Hall; over a hundred government delegates and experts from 25 countries are to sit from Jan. 18 to 30. They are to report to UNESCO on measures for news, newspapers, news agencies, radio, film and television. The 25: Afghanistan, Australia, Burma, Cambodia, Ceylon, the Republic of China, France, India, Indonesia, Iran, Japan, the Republic of Korea, Laos, Malaya, Nepal, the Netherlands, New Zealand, Pakistan, the Philippines, Thailand, the Soviet Union, Britain, the United States, the Republic of Vietnam and Singapore with British Borneo. CNA, Bangkok, Jan. 14.'
       n: '"Lianheguojiaokewenzuzhi zai tai zhaokai xinwen huiyi" 〈联合国教科文组织在泰召开新闻会议〉 ("UNESCO Holds an Information Conference in Thailand"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. Check: that the conference opened as announced.'
 - add:
     entry:
@@ -196,6 +214,12 @@ ops:
       date: '1960-01-16'
       place: manila
       thread: philippines
+      time_range:
+      - 1960-01-16T11:00Z
+      - 1960-01-16T14:00Z
+      time_band: evening
+      time_zone: Asia/Manila
+      range_basis: record
       also:
       - china-foreign
       c: Manila. Garcia, in a major speech on policy at the Overseas Press Club on Saturday night, says it is a disgrace that foreigners control the Philippine economy; "perhaps in no independent country is foreign control as broad and deep as in ours," a mockery of independence. He names no one, but plainly means the Chinese, who hold some 70 percent of retail trade. His Government will act to encourage Filipinos to control the economy within the treaties with the United States, which give Americans equal rights; economic nationalism, he says, is not against any foreign country, still less against America. AP.
@@ -228,22 +252,6 @@ ops:
       - name:qassim-abdul-karim
 - add:
     entry:
-      id: cal.1960-01-17.south-asia-2
-      when: Jan. 17
-      date: '1960-01-17'
-      thread: south-asia
-      time_range:
-      - 1960-01-17T06:30Z
-      - 1960-01-17T12:30Z
-      time_band: afternoon
-      time_zone: Asia/Kolkata
-      range_basis: record
-      c: Patna. Koirala, the Nepalese Prime Minister, and Upadhyaya, his Home Minister, land at the airport that afternoon from Kathmandu; over 50,000 people give them a warm welcome. Koirala is to stay twelve days in India, with his wife, his son Prakash Koirala and Brig. Khatri 哈特里, chief of military operations. He says that India and Nepal, though two countries, face like problems and meet them in like ways, a bond that unites them. PTI.
-      n: '"Nipoer shouxiang dao yindu fangwen" 〈尼泊尔首相到印度访问〉 ("Nepal''s Prime Minister Visits India"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. The words: 今天下午 (2). Names: Koirala. Check: the place key (the Jan. 16 patch adds `patna`); Upadhyaya and Khatri in full, and the brigadier''s name in Latin letters.'
-      tags:
-      - name:koirala-bisweswar-prasad
-- add:
-    entry:
       id: cal.1960-01-14.middle-east-3
       when: Jan. 14
       date: '1960-01-14'
@@ -252,10 +260,42 @@ ops:
       also:
       - defense
       - africa
-      c: 'London. Britain quietly sends new forces to the unsettled areas of Arabia east of Suez. Government men deny on Thursday night that British oil and strategic interests there are newly threatened. Precautions: a special RAF squadron to fly to Oman this month for combat training; an armored squadron of fifteen Centurion tanks to Aden in April, the core of an armored strategic reserve east of Suez. Challenges forming: the United Arab Republic''s Government has informally asked for the right to set up consulates at Aden, Kuwait and elsewhere in the Gulf, which Britain will refuse unless Cairo Radio drops its anti-British broadcasts; Yemen''s Imam and Crown Prince quarrel, halting attacks on the Western Aden Protectorate, which could resume; Britain says Saudi Arabia is training and rearming the Omani rebels; Italian Somaliland is to be independent in mid-1960 and the Greater Somaliland movement draws fierce Ethiopian opposition, with casualties in clashes. AP.'
-      n: '"Alabobandao fanying qingxu gaozhang yingguo diaobingqianjiang zhunbei yingfu jinji shijian" 〈阿拉伯半岛反英情绪高涨英国调兵遣将准备应付紧急事件〉 ("Anti-British Feeling Rises on the Arabian Peninsula, Britain Moves Forces to Meet Emergencies"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. The words: 星期四晚上 (2). Check: the Government''s source, which the page gives only as "Government men"; the UAR is the United Arab Republic.'
+      c: 'London. Britain quietly sends new forces to the unsettled areas of Arabia east of Suez. Government men deny on Thursday night that British oil and strategic interests there are newly threatened. Precautions: a special RAF squadron to fly to Oman this month for combat training; an armored squadron of fifteen Centurion tanks to Aden in April, the core of an armored strategic reserve east of Suez. The authorities know that anti-British forces are at work in the United Arab Republic, Yemen, Saudi Arabia and the Horn of Africa. Nasser''s request for consulates at Aden, Kuwait and elsewhere in the Gulf will be refused unless he drops Cairo Radio''s all-day anti-British broadcasts. Britain says Saudi Arabia is actively "fostering" the Omani rebels, who officials say are being trained and rearmed there. The special unit is to train in the Oman mountains with the Trucial Oman forces under British officers; the tanks can move to an emergency anywhere in Arabia. AP.'
+      n: '"Alabobandao fanying qingxu gaozhang yingguo diaobingqianjiang zhunbei yingfu jinji shijian" 〈阿拉伯半岛反英情绪高涨英国调兵遣将准备应付紧急事件〉 ("Anti-British Feeling Rises on the Arabian Peninsula, Britain Moves Forces to Meet Emergencies"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. The words: 星期四晚上 (2). Names: Nasser. Check: the unit, which the page gives as 皇家空军特别团 (perhaps the Special Air Service).'
       tags:
       - polity:uk
+      - name:nasser-gamal-abdel
+- add:
+    entry:
+      id: cal.1960-01-14.middle-east-4
+      when: By Jan. 14
+      date: '1960-01-14'
+      thread: middle-east
+      c: Nasser's Government has informally asked Britain for the right to set up consulates at Aden, Kuwait and elsewhere in the Persian Gulf. AP, London.
+      n: '"Alabobandao fanying qingxu gaozhang yingguo diaobingqianjiang zhunbei yingfu jinji shijian" 〈阿拉伯半岛反英情绪高涨英国调兵遣将准备应付紧急事件〉 ("Anti-British Feeling Rises on the Arabian Peninsula, Britain Moves Forces to Meet Emergencies"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. See [[cal.1960-01-14.middle-east-3]]. Names: Nasser. Check: the day of the request.'
+      tags:
+      - name:nasser-gamal-abdel
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-01-14.middle-east-yemen
+      when: By Jan. 14
+      date: '1960-01-14'
+      thread: middle-east-yemen
+      c: A quarrel between Yemen's Imam Ahmad and the Crown Prince has halted Yemen's attacks on Britain's Western Aden Protectorate; they could resume at any time. AP, London.
+      n: '"Alabobandao fanying qingxu gaozhang yingguo diaobingqianjiang zhunbei yingfu jinji shijian" 〈阿拉伯半岛反英情绪高涨英国调兵遣将准备应付紧急事件〉 ("Anti-British Feeling Rises on the Arabian Peninsula, Britain Moves Forces to Meet Emergencies"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. See [[cal.1960-01-14.middle-east-3]]. Check: the day; the Imam and the Crown Prince in full, which the page gives as 艾哈迈德教长 and 皇储.'
+      tags:
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-01-14.africa-3
+      when: By Jan. 14
+      date: '1960-01-14'
+      thread: africa
+      c: Somaliland, once an Italian colony and to be independent in mid-1960, hopes to draw in the Somali tribes of other territories; the Greater Somaliland movement meets fierce opposition from Ethiopia, though Britain and the United States have assured Ethiopia its rights will be respected. Several clashes have caused casualties, and tension grows. AP, London.
+      n: '"Alabobandao fanying qingxu gaozhang yingguo diaobingqianjiang zhunbei yingfu jinji shijian" 〈阿拉伯半岛反英情绪高涨英国调兵遣将准备应付紧急事件〉 ("Anti-British Feeling Rises on the Arabian Peninsula, Britain Moves Forces to Meet Emergencies"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. See [[cal.1960-01-14.middle-east-3]]. Check: the days and places of the clashes.'
+      tags:
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-01-03.south-asia-3
@@ -264,8 +304,8 @@ ops:
       thread: south-asia
       also:
       - press-and-broadcasting
-      c: 'Basavapunnaiah 巴沙瓦·潘奈亚, Secretary of the Indian Communist Party''s Central Committee, writes in *New Age* 新世纪, Jan. 3: the Kerala mid-term election is not an ordinary one but a question of defending India''s democracy against the rising right. The Congress, Praja Socialist Party, Catholic Church, Nair Service Society and Muslim League, in a united front, in effect make a surrender of Nehru''s progressive policies to the communal right and the landlords. "An anti-Communist united front will inevitably wreck the present foreign policy." The struggle by the Communists and independents, he says, is not against Nehru''s policies but for their positive side; defeating the alliance would be a great victory over the reactionary right in India and in the Congress.'
-      n: '"Yingong zhongyang shuji pannaiya zhuwen zhichu: kalalabang xuanju shi yichang baowei minzhu de douzheng" 〈印共中央书记潘奈亚著文指出：喀拉拉邦选举是一场保卫民主的斗争〉 ("Panniah, Secretary of the Indian Communist Party''s Central Committee, Writes That the Kerala Election Is a Struggle to Defend Democracy"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. The words: 1月3日出版的 (2). Check: the name in Latin letters, which the Chinese gives as 巴沙瓦·潘奈亚 (perhaps P. Basavapunnaiah).'
+      c: '"Basavapunnaiah" 巴沙瓦·潘奈亚, Secretary of the Indian Communist Party''s Central Committee, writes in *New Age* 新世纪, Jan. 3: the Kerala mid-term election is not an ordinary one but a question of defending India''s democracy against the rising right. The Congress, Praja Socialist Party, Catholic Church, Nair Service Society and Muslim League, in a united front, in effect make a surrender of Nehru''s progressive policies to the communal right and the landlords. "An anti-Communist united front will inevitably wreck the present foreign policy." The struggle by the Communists and independents, he says, is not against Nehru''s policies but for their positive side; defeating the alliance would be a great victory over the reactionary right in India and in the Congress.'
+      n: '"Yingong zhongyang shuji pannaiya zhuwen zhichu: kalalabang xuanju shi yichang baowei minzhu de douzheng" 〈印共中央书记潘奈亚著文指出：喀拉拉邦选举是一场保卫民主的斗争〉 ("Panniah, Secretary of the Indian Communist Party''s Central Committee, Writes That the Kerala Election Is a Struggle to Defend Democracy"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. Check: the name in Latin letters, which the Chinese gives as 巴沙瓦·潘奈亚 (perhaps P. Basavapunnaiah).'
 - add:
     entry:
       id: cal.1960-01-17.japan-and-korea-treaty-2
@@ -307,7 +347,7 @@ ops:
       - press-and-broadcasting
       follows:
       - cal.1960-01-18.economy
-      c: 'Washington. Reuters, on the budget message: despite Eisenhower''s forecast of prosperity and growth he still asks "prudence" in sharing the nation''s resources, so the election year will probably bring a budget fight. His insistence on defense at about last year''s $41 billion will be attacked; he wants the estimated surplus to pay down the debt a little, while many Democrats say it should go to defense, especially missiles, and to social services. Hardly any critic proposes a tax cut. The Congressional Democratic leaders will probably seek an increase in overall defense spending. The President''s defense proposals stress a "reappraisal" of the forces and more weight on missiles, with savings on aircraft purchases and other programs.'
+      c: 'Washington. Reuters, on the budget message: despite Eisenhower''s forecast of prosperity and growth he still asks "prudence" in sharing the nation''s resources, so the election year will probably bring a budget fight. His insistence on defense at about last year''s $41 billion will be attacked; he wants the estimated surplus to pay down the debt a little, while many Democrats say it should go to defense, especially missiles, and to social services. Hardly any critic proposes a tax cut, though it might pay in an election year; nearly all think the President wrong to hold down defense, fearing that Soviet missile strength will put the United States second and the West at a disadvantage at the conference table. The Congressional Democratic leaders will probably seek an increase in overall defense spending. The President''s defense proposals stress a "reappraisal" of the forces and more weight on missiles, with savings on aircraft purchases and other programs.'
       n: '"Yingfa tongxunshe ping mei zongtong yusuan ziwen" 〈英法通讯社评美总统预算咨文〉 ("British and French Agencies Comment on the U.S. President''s Budget Message"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/3/), 3. See [[cal.1960-01-18.economy]]. Names: Eisenhower.'
       tags:
       - name:eisenhower-dwight-d
@@ -361,13 +401,14 @@ ops:
       id: cal.1960-01-16.soviet-union-space
       when: Jan. 16
       date: '1960-01-16'
-      place: honolulu
       thread: soviet-union-space
       also:
       - space
       - testing
-      c: 'Honolulu. The first full day of the month-long alert the Soviet Union has announced for testing its newest space rocket: a 45,000-square-mile area of the central Pacific is almost empty of shipping and aircraft. Eastern and Western observers are closely studying radar and radio instruments for signs of the rocket''s flight. Reuters.'
+      c: 'Central Pacific. The first full day of the month-long alert the Soviet Union has announced for testing its newest space rocket: a 45,000-square-mile area of the central Pacific is almost empty of shipping and aircraft. Eastern and Western observers are closely studying radar and radio instruments for signs of the rocket''s flight. Reuters, Honolulu.'
       n: '"Xifang miqie zhushi sulian jiang fashe qiangda huojian" 〈西方密切注视苏联将发射强大火箭〉 ("The West Watches Closely as the Soviet Union Is to Fire a Powerful Rocket"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/3/), 3. Check: the day the alert began.'
+      tags:
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-01-15.soviet-union-space
@@ -380,6 +421,8 @@ ops:
       - press-and-broadcasting
       c: London. The *Daily Mail* reports that radio and radar stations the world over have been ordered to watch from that night's midnight, to track the super-rocket the Russians will fire from Soviet territory into the central Pacific. U.S. and British agencies, NATO states and even Australia join in the most concentrated radar reconnaissance since the war; even giant radio telescopes made for exploring outer space take part.
       n: '"Xifang miqie zhushi sulian jiang fashe qiangda huojian" 〈西方密切注视苏联将发射强大火箭〉 ("The West Watches Closely as the Soviet Union Is to Fire a Powerful Rocket"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/3/), 3. The words: 自今晚午夜起 (3).'
+      tags:
+      - ok:fields-time
 - add:
     entry:
       id: cal.1960-01-16.africa
@@ -393,6 +436,7 @@ ops:
       tags:
       - name:macmillan-harold
       - name:ahmadu-bello
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-01-18.africa-2
@@ -458,8 +502,23 @@ ops:
       also:
       - space
       - press-and-broadcasting
-      c: 'Paris. *Combat* 战斗报, in its combined issue of Jan. 9 and 10, prints Georges Anderson''s comment: "Russia''s super-rocket will remind America that East-West talks will be held under the sign of Soviet technical superiority." The Tass announcement of a very powerful rocket, to carry super-satellites to Venus and Mars, he says, marks Soviet advance in missiles and space flight and makes a new situation that puts the United States in a delicate bind; the series of tests is a diplomatic gesture and a warning, and the Kremlin means to use its lead. Its notice at the start of the 1960 campaign may not please Washington, since it makes the public aware of a fact it tends to forget amid domestic fireworks. The NASA report to the White House and Congress, a 32-page survey drafted by the director of the Institute for Space Studies, lists the fields where the United States is first and those where the Soviet Union is wholly ahead.'
-      n: '"Fa zhandoubao ping sulian jiang fashe qiangda huojian" 〈法「战斗报」评苏联将发射强大火箭〉 ("France''s "Combat" Comments on the Soviet Union''s Coming Launch of a Powerful Rocket"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/3/), 3. Check: the name of the NASA institute''s director, which the Chinese gives as 纽尔.'
+      c: 'Paris. *Combat* 战斗报, in its combined issue of Jan. 9 and 10, prints the comment of "Georges Anderson" 乔治·安德逊: "Russia''s super-rocket will remind America that East-West talks will be held under the sign of Soviet technical superiority." The Tass announcement of a very powerful rocket, to carry super-satellites to Venus and Mars, he says, marks Soviet advance in missiles and space flight and makes a new situation that puts the United States in a delicate bind; the series of tests is a diplomatic gesture and a warning, and the Kremlin means to use its lead. Its notice at the start of the 1960 campaign may not please Washington, since it makes the public aware of a fact it tends to forget amid domestic fireworks. He cites NASA''s latest report to the White House and Congress.'
+      n: '"Fa zhandoubao ping sulian jiang fashe qiangda huojian" 〈法「战斗报」评苏联将发射强大火箭〉 ("France''s "Combat" Comments on the Soviet Union''s Coming Launch of a Powerful Rocket"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/3/), 3. See [[cal.1960-01.space]]. Check: the writer''s name in Latin letters.'
+- add:
+    entry:
+      id: cal.1960-01.space
+      when: Jan., early (从年初)
+      date: 1960-01
+      at: before 1960-01-09
+      thread: space
+      also:
+      - soviet-union-space
+      - white-house
+      - congress
+      c: 'NASA''s latest report reaches the White House and Congress: 32 pages on the results of the technical race between the two great powers, drafted by "Niu''er" 纽尔, director of the Institute for Space Studies. It lists the fields where the United States is first and those where the Soviet Union is wholly ahead: in exploring the atmosphere and in the technique of satellites, Russians and Americans have made like progress; in exploring space the Soviet Union is "decidedly ahead, because of its clear superiority in rocket technique." *Combat*, Paris.'
+      n: '"Fa zhandoubao ping sulian jiang fashe qiangda huojian" 〈法「战斗报」评苏联将发射强大火箭〉 ("France''s "Combat" Comments on the Soviet Union''s Coming Launch of a Powerful Rocket"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/3/), 3. Check: the day; the report''s title; the director''s name in Latin letters (perhaps Homer Newell) and the institute''s.'
+      tags:
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-01-16.european-community
@@ -479,7 +538,7 @@ ops:
       place: vientiane
       thread: laos
       c: Vientiane. The Lao Information Ministry announces the Government's decision to impose a curfew from Jan. 13, forbidding people to leave home at night, and orders the Army High Command to enforce strict control. The "Free Press" 自由通讯报 report says the cause is the "unreliable situation" at home, with Laos divided among many political factions. UPI.
-      n: '"Laowo shixing xiaojin" 〈老挝实行宵禁〉 ("Laos Imposes a Curfew"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. The words: 从一月十三日起 (4). Check: the paper''s name in Latin letters, which the Chinese gives as 自由通讯报.'
+      n: '"Laowo shixing xiaojin" 〈老挝实行宵禁〉 ("Laos Imposes a Curfew"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. Check: the paper''s name in Latin letters, which the Chinese gives as 自由通讯报; the place; the day of the announcement.'
       tags:
       - ok:fields-time
 - add:
@@ -489,7 +548,7 @@ ops:
       date: '1960-01-14'
       place: bangkok
       thread: thailand
-      c: Bangkok. The Criminal Investigation Department reveals that Lamyao 腊瑶 prison holds about 169 suspected Communists, among them journalists, politicians, Chinese Communist travelers and educators, jailed since the revolution of Oct. 20, 1958. UPI.
+      c: Bangkok. The Criminal Investigation Department reveals that "Layao" 腊瑶 prison holds about 169 suspected Communists, among them journalists, politicians, Chinese Communist travelers and educators, jailed since the revolution of Oct. 20, 1958. UPI.
       n: '"Taiguo jianjin jinbu renshi" 〈泰国监禁进步人士〉 ("Thailand Jails Progressives"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. Check: the prison''s name, which the page gives as 腊瑶 and marks as a phonetic rendering.'
 - add:
     entry:
@@ -514,27 +573,27 @@ ops:
 - add:
     entry:
       id: cal.1960-01-03.trade
-      when: Jan. 3
+      when: By Jan. 3
       date: '1960-01-03'
       place: taipei
       thread: trade
       also:
       - china-foreign
       c: Taipei. Taiwan's foreign trade authorities estimate last year's exports at some $150 million and imports at some $140 million, a surplus of $10 million. Sugar and rice, over $80 million, are the largest exports. Trade with Japan is over half of the total, imports and exports alike. They mean to widen trade with other areas to lessen the dependence, expect the 1960 export target of $183.5 million hard to reach, and say holding the 1959 level is certain. Pan-Asia News Agency.
-      n: '"Jiangbang duiri maoyi zhan maoyie yiban yishang" 〈蒋帮对日贸易占贸易额一半以上〉 ("Chiang Gang''s Trade With Japan Is Over Half of Its Total"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4.'
+      n: '"Jiangbang duiri maoyi zhan maoyie yiban yishang" 〈蒋帮对日贸易占贸易额一半以上〉 ("Chiang Gang''s Trade With Japan Is Over Half of Its Total"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. Check: the day of the estimate.'
       tags:
       - polity:roc
 - add:
     entry:
       id: cal.1960-01-08.trade
-      when: Jan. 8
+      when: By Jan. 8
       date: '1960-01-08'
       place: washington
       thread: trade
       also:
       - china-foreign
-      c: 'Washington. U.S. Commerce Department figures: trade of Free China with the United States in November 1959 rose slightly over November 1958, the one side at $1.9 million, the other at $1.2 million. CNA.'
-      n: '"Jiangbang duiri maoyi zhan maoyie yiban yishang" 〈蒋帮对日贸易占贸易额一半以上〉 ("Chiang Gang''s Trade With Japan Is Over Half of Its Total"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. Check: which flow each figure is, imports or exports, which the page leaves unsaid.'
+      c: 'Washington. U.S. Commerce Department figures: Free China''s exports to and imports from the United States in November 1959 rose slightly over November 1958: exports $1.9 million, imports only $1.2 million. CNA.'
+      n: '"Jiangbang duiri maoyi zhan maoyie yiban yishang" 〈蒋帮对日贸易占贸易额一半以上〉 ("Chiang Gang''s Trade With Japan Is Over Half of Its Total"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. The words for the flows: 对美输出入 ... 前者 ... 后者 (4). Check: the day the figures were published.'
       tags:
       - polity:roc
 - add:
@@ -566,12 +625,11 @@ ops:
       id: cal.1960-01-03.china-bomb
       when: Jan. 3
       date: '1960-01-03'
-      place: hong-kong
       thread: china-bomb
       also:
       - press-and-broadcasting
       c: '*U.S. News & World Report* predicts, in a Hong Kong-datelined copyrighted article, that Communist China will have an atomic bomb within two years: it quotes unnamed intelligence sources to say China will explode its first test device "at the end of 1961 or early in 1962." "If the Chinese explode their nuclear device within two years, as the experts predict, the balance of power in Asia will be radically changed." AP.'
-      n: '"Mei danxin wo zai liangnian nei fashe renzao weixing he yongyou yuanzidan" 〈美担心我在两年内发射人造卫星和拥有原子弹〉 ("The U.S. Fears We Will Launch a Satellite and Have an Atomic Bomb Within Two Years"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. The words: 星期日 (4). Check: the issue''s date, which the page gives only as "Sunday."'
+      n: '"Mei danxin wo zai liangnian nei fashe renzao weixing he yongyou yuanzidan" 〈美担心我在两年内发射人造卫星和拥有原子弹〉 ("The U.S. Fears We Will Launch a Satellite and Have an Atomic Bomb Within Two Years"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. Check: the issue''s date, which the AP dispatch of Jan. 3 gives only as Sunday.'
 - add:
     entry:
       id: cal.1960-01-11.china-bomb
@@ -582,8 +640,8 @@ ops:
       also:
       - space
       - press-and-broadcasting
-      c: New York. The *New York Times* on Monday cites a U.S. Government intelligence report predicting that Communist China will be able to launch an earth satellite within two years. Scientists fear that, if it does, the psychological effect on world opinion, which has not expected it, will shock as the Soviet success did two years ago. Among signs of a Chinese space program, the paper says, "Dr. Tsien Hsue-shen is in that country," held one of the world's important rocket experts. Scientists differ on how far China relies on the Soviet Union; some hold that any country can be a space power with the will, the talent and some technical capacity, and that China has all three. AP.
-      n: '"Mei danxin wo zai liangnian nei fashe renzao weixing he yongyou yuanzidan" 〈美担心我在两年内发射人造卫星和拥有原子弹〉 ("The U.S. Fears We Will Launch a Satellite and Have an Atomic Bomb Within Two Years"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. The words: 星期一 (4). Names: Qian Xuesen.'
+      c: New York. The *New York Times* on Monday cites a U.S. Government intelligence report predicting that Communist China will be able to launch an earth satellite within two years. Scientists fear that, if it does, the psychological effect on world opinion, which has not expected it, will shock as the Soviet success did over two years ago. Among signs of a Chinese space program, the paper says, Dr. Qian Xuesen 钱学森, held one of the world's important rocket experts, is in that country. Scientists differ on how far China relies on the Soviet Union; some hold that any country can be a space power with the will, the talent and some technical capacity, and that China has all three. AP.
+      n: '"Mei danxin wo zai liangnian nei fashe renzao weixing he yongyou yuanzidan" 〈美担心我在两年内发射人造卫星和拥有原子弹〉 ("The U.S. Fears We Will Launch a Satellite and Have an Atomic Bomb Within Two Years"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. Names: Qian Xuesen.'
       tags:
       - name:qian-xuesen
 - add:
@@ -611,7 +669,7 @@ ops:
       time_zone: Europe/Rome
       range_basis: record
       c: Rome. It is announced officially that night that Adenauer's official visit to Rome, to begin Tuesday, is put off to Saturday because the Italian Prime Minister, Segni, is ill. Reuters.
-      n: '"Adengna yanqi fangyi" 〈阿登纳延期访意〉 ("Adenauer Puts Off His Visit to Italy"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. The words: 今晚 (4). See [[cal.1960-01-19.europe-and-the-alliance-federal-republic]]. Names: Adenauer, Segni.'
+      n: '"Adengna yanqi fangyi" 〈阿登纳延期访意〉 ("Adenauer Puts Off His Visit to Italy"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. The words: 今晚 (4). Names: Adenauer, Segni.'
       tags:
       - name:adenauer-konrad
       - name:segni-antonio
@@ -645,7 +703,7 @@ ops:
       - china-foreign
       - soviet-union
       c: Tokyo. It is announced that a 20-man coal delegation will leave in April for China and the Soviet Union to study communist coal-mining methods, hydraulic and fire-driven transport and other new techniques, and underground gasification of coal by partial burning. AFP.
-      n: '"Faxinshe baodao: ri yi meiye daibiaotuan jiang fang zhongsu" 〈法新社报道：日一煤业代表团将访中苏〉 ("AFP Reports: A Japanese Coal Delegation Will Visit China and the Soviet Union"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. Check: whether the delegation went, and the day.'
+      n: '"Faxinshe baodao: ri yi meiye daibiaotuan jiang fang zhongsu" 〈法新社报道：日一煤业代表团将访中苏〉 ("AFP Reports: A Japanese Coal Delegation Will Visit China and the Soviet Union"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4.'
 - add:
     entry:
       id: cal.1960-04.japan-2
@@ -676,10 +734,16 @@ ops:
       date: '1960-01-18'
       place: peking
       thread: china-foreign
+      time_range:
+      - 1960-01-18T11:00Z
+      - 1960-01-18T14:00Z
+      time_band: evening
+      time_zone: Asia/Shanghai
+      range_basis: record
       also:
       - japan-and-korea-treaty
       - comecon
-      c: Peking. Vice Premier Li Xiannian 李先念, at a banquet for the visiting East German government delegation, with Zhou Enlai and Chen Yi present, calls the U.S.-Japan treaty, to be signed next day in Washington, "an extremely serious step" to encircle China and the Soviet Union. The alliance, he says, marks the revival of Japanese militarism and Japan's open entry into America's aggressive military bloc; it threatens the Asian states and sharpens tension in the Far East; it shows the United States as "false in peace, true in war preparation." The world's peace forces must work without letup to defeat the new aggression. He welcomes the Soviet cut in forces as proof of the Soviet people's sincere wish for peace, and warns that America's rulers have not given up their war policy behind a peaceful mask. Rau, the delegation's head, says East Germany fully backs China's firm stand on the revised security treaty. Reuters (Farquhar).
+      c: Peking. Vice Premier Li Xiannian 李先念, at a banquet for the visiting East German government delegation, with Zhou Enlai and Chen Yi present, calls the U.S.-Japan treaty, to be signed next day in Washington, "an extremely serious step" to encircle China and the Soviet Union. The alliance, he says, marks the revival of Japanese militarism and Japan's open entry into America's aggressive military bloc; it threatens the Asian states and sharpens tension in the Far East; it shows the United States as "false in peace, true in war preparation." The world's peace forces must work without letup to defeat the new aggression. He welcomes the Soviet cut in forces as strong proof of the Soviet Government's and people's sincere wish for peace; China's Government and people warmly back it and believe it will much ease international tension; but he warns that America's rulers have not given up their war policy behind a peaceful mask. Rau, the delegation's head, says East Germany fully backs China's firm stand on the revised security treaty. Reuters (Farquhar).
       n: '"Lutoushe baodao: lixiannian fuzongli qianze meiri dijie junshi tiaoyue" 〈路透社报道：李先念副总理谴责美日缔结军事条约〉 ("Reuters Reports: Vice Premier Li Xiannian Condemns the U.S.-Japan Military Treaty"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. The words: 今晚 (1). See [[cal.1960-01-18.china-leadership-2]]. Names: Li Xiannian, Zhou Enlai, Chen Yi, Rau.'
       tags:
       - name:li-xiannian
@@ -740,9 +804,10 @@ ops:
       - china-foreign
       - press-and-broadcasting
       c: 'Taipei. AP: Taipei shows almost no interest in the death of Wei Lihuang 卫立煌, one of the thirteen vice-chairmen of the Communist Chinese National Defense Council. Most Taipei papers do not carry it; those that do give it an inconspicuous filler place. A Kuomintang official who will not be named says Wei was an unimportant man at Peking, so that his death does not matter. Wei commanded the Nationalist expeditionary force in Burma in 1942–46 and in 1948 was director of the President''s headquarters in Manchuria.'
-      n: '"Meilianshe baodao: taibei youxie baozhi kandeng zai weilihuang shishi xiaoxi" 〈美联社报道：台北有些报纸刊登载卫立煌逝世消息〉 ("AP Reports: Some Taipei Papers Carry News of Wei Lihuang''s Death"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. See [[cal.1960-01-17.china-leadership-6]].'
+      n: '"Meilianshe baodao: taibei youxie baozhi kandeng zai weilihuang shishi xiaoxi" 〈美联社报道：台北有些报纸刊登载卫立煌逝世消息〉 ("AP Reports: Some Taipei Papers Carry News of Wei Lihuang''s Death"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. See [[cal.1960-01-17.china-leadership-6]]. Names: Wei Lihuang.'
       tags:
       - polity:roc
+      - name:wei-lihuang
 - add:
     entry:
       id: cal.1960-01-18.soviet-union-space
@@ -766,7 +831,7 @@ ops:
       also:
       - china-foreign
       - defense
-      c: Kaohsiung. The Chinese navy holds a large amphibious exercise at its base to welcome Diệm; he is shown smiling at the strong show of the Chinese navy. CNA.
+      c: Kaohsiung. The Chinese navy holds a large amphibious exercise at its base to welcome Diệm; Diệm, CNA says, beams at the navy's strength.
       n: '"Jiangbang wei wutingyan juxing junshi yanxi" 〈蒋帮为吴庭艳举行军事演习〉 ("Chiang Gang Holds Military Exercises for Ngo Dinh Diem"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. Names: Diệm.'
       tags:
       - name:ngo-dinh-diem
@@ -816,7 +881,7 @@ ops:
       - japan-and-korea-treaty
       - press-and-broadcasting
       c: 'Peking. The official *Renmin ribao* 人民日报 on Monday gives prominent place to Xinhua''s reports of world opinion condemning the new U.S.-Japan military alliance treaty, set for signing Tuesday at Washington, under the headline "U.S. Speeds Revival of Militarism, Threatens Peace in Asia; Kishi''s Signature Does Not Stand for the Will of the Japanese People": dispatches from Moscow, Pyongyang, Prague, Budapest, Beirut and Baghdad. On the same page, a Xinhua item on the nationwide movement in Japan against the alliance and the revival of militarism. It prints four photographs of Japanese Buddhists and Christians demonstrating on the eve of Kishi''s going to America, and of the police attacking students who tried to storm the airport to stop him, and extracts from New Year statements against the alliance by twelve representative Japanese public figures. AFP.'
-      n: '"Faxinshe baodao renminribao kandeng: shijie yulun qianze rimei qianding junshi tiaoyue" 〈法新社报道「人民日报」刊登：世界舆论谴责日美签订军事条约〉 ("AFP Reports "Renmin Ribao" Prints: World Opinion Condemns the Signing of the Japan-U.S. Military Treaty"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. The words: 星期一 (1). Names: Kishi.'
+      n: '"Faxinshe baodao renminribao kandeng: shijie yulun qianze rimei qianding junshi tiaoyue" 〈法新社报道「人民日报」刊登：世界舆论谴责日美签订军事条约〉 ("AFP Reports "Renmin Ribao" Prints: World Opinion Condemns the Signing of the Japan-U.S. Military Treaty"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. Names: Kishi.'
       tags:
       - name:kishi-nobusuke
       - polity:prc
@@ -830,8 +895,8 @@ ops:
       also:
       - china-foreign
       - press-and-broadcasting
-      c: '*Cankao xiaoxi* 参考消息 prints the seventh part of Jaquet-Francillon 雅盖—弗朗西荣''s "China Has Come to Africa": the Great Leap''s influence in Guinea is very large, he says, and the Guinean Democratic Party is "wholly copied from the Chinese Communist Party." Camara Damantang tells him the whole organization of the Republic of Guinea rests on the principle of the Party "above everything." The "human investment" campaign (women''s emancipation, mobilizing the masses) recalls the Chinese: Camara Bengali, the minister of labor and social affairs, gives a year''s result of volunteer work, 8,060 km of roads, 672 bridges, 335 schools, 28 clinics, 38 party offices, 28 mosques, 81 official houses, 227 storehouses, 7.6 km of dam, and 2,440 villages under collective farming. He doubts it is forced labor, and says the Chinese diplomats who settle at Conakry next year will urge such ventures, as at the Nimba iron mine.'
-      n: '"Yagai-fulangxirong: zhongguo laidaole feizhou (xuliu)" 〈雅盖─弗朗西荣：「中国来到了非洲」（续六）〉 ("Jaquet-Francillon: "China Has Come to Africa" (Continued, VI)"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. Names: Touré. Check: the spelling of the names, which the Chinese gives as 卡马拉·本加里 and 宁巴山 (Nimba).'
+      c: '*Cankao xiaoxi* 参考消息 prints the seventh part of Jaquet-Francillon 雅盖—弗朗西荣''s "China Has Come to Africa": the Great Leap''s influence in Guinea is very large, he says, and the Guinean Democratic Party is "wholly copied from the Chinese Communist Party." "Kamala Dawuda" 卡马拉·达乌达, the party''s standing secretary, tells him the whole organization of the Republic of Guinea rests on the principle of the Party "above everything." The "human investment" campaign (women''s emancipation, mobilizing the masses) recalls the Chinese: "Kamala Benjiali" 卡马拉·本加里, the minister of labor and social affairs, gives a year''s result of volunteer work, 8,060 km of roads, 672 bridges, 335 schools, 28 clinics, 38 party offices, 28 mosques, 81 official houses, 227 storehouses, 7.6 km of dam, and 2,440 villages under collective farming. He doubts it is forced labor, and says the Chinese diplomats who settle at Conakry next year will urge such ventures, as at the Nimba iron mine.'
+      n: '"Yagai-fulangxirong: zhongguo laidaole feizhou (xuliu)" 〈雅盖─弗朗西荣：「中国来到了非洲」（续六）〉 ("Jaquet-Francillon: "China Has Come to Africa" (Continued, VI)"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. Names: Touré. Check: the names in Latin letters (卡马拉·达乌达, 卡马拉·本加里) and the mountain, 宁巴山 (perhaps Nimba).'
       tags:
       - name:toure-ahmed-sekou
 - add:
@@ -844,8 +909,8 @@ ops:
       also:
       - china-foreign
       - press-and-broadcasting
-      c: '*Cankao xiaoxi* 参考消息 prints a piece on Guinea''s following of People''s China''s example, cut off in the copy: Sékou Touré told a Swiss colleague of the author''s, Fernand Gigon, months ago, "the success of the Chinese revolution proves the correctness of the principles that move the Chinese people," and that the principles of Marxism, organization, democracy and control fit Africa''s present. The author finds the Guinean Democratic Party''s organization wholly modeled on the Chinese Communist Party.'
-      n: '"Dulide jineiya xiaofa renmin zhongguo de bangyang" 〈独立的几内亚效法人民中国的榜样〉 ("Independent Guinea Follows the Example of People''s China"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. Names: Touré. Check: the rest of the item, which the online copy breaks off after "中国的榜样不仅为如何组织党创造了榜样,而且它还在很大的程度上影响了几"; the author and the paper it is taken from.'
+      c: '*Cankao xiaoxi* 参考消息 prints a piece on Guinea''s following of People''s China''s example, cut off in the copy: Sékou Touré told a Swiss colleague of the author''s, "Fei''ernan Jigong" 费尔南·吉贡, months ago, "the success of the Chinese revolution proves the correctness of the principles that move the Chinese people," and that the principles of Marxism, organization, democracy and control fit Africa''s present. The author finds the Guinean Democratic Party''s organization wholly modeled on the Chinese Communist Party.'
+      n: '"Dulide jineiya xiaofa renmin zhongguo de bangyang" 〈独立的几内亚效法人民中国的榜样〉 ("Independent Guinea Follows the Example of People''s China"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. Names: Touré. Check: the rest of the item, which the online copy breaks off after "中国的榜样不仅为如何组织党创造了榜样,而且它还在很大的程度上影响了几"; the author and the paper it is taken from; the colleague''s name in Latin letters (perhaps Fernand Gigon).'
       tags:
       - name:toure-ahmed-sekou
 - add:
@@ -859,7 +924,9 @@ ops:
       - china-foreign
       - press-and-broadcasting
       c: 'Calcutta. The London *Daily Telegraph*''s correspondent writes on Thursday: influential men of Bhutan''s ruling class favor close contact with Peking, which has blocked the Bhutanese Government''s plan to ask India to take over Bhutan''s defense, or at least to help with it. Pro-Chinese and anti-Indian propaganda is said to be at a new height, and Bhutan''s leaders are said to be about to stop talk of asking India''s help against Chinese aggression. Chinese troops have not entered Bhutan, but Peking''s influence shows in culture and religion; the Chinese may be waiting to act. Printed Jan. 15 under "Bhutan Divided on Indian Aid," subhead "The Pro-Peking Group."'
-      n: '"Ying jizhe baodao budan you shili renshi zancheng tong wo youhao fandui yindu ganshe" 〈英记者报道不丹有势力人士赞成同我友好反对印度干涉〉 ("British Reporter Reports That Influential Bhutanese Favor Friendship With Us and Oppose Indian Interference"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. The words: 星期四 (1). Check: whether the Chinese dateline is the 15th or the 14th (Thursday), and the place key.'
+      follows:
+      - cal.1960-01-14.south-asia-6
+      n: '"Ying jizhe baodao budan you shili renshi zancheng tong wo youhao fandui yindu ganshe" 〈英记者报道不丹有势力人士赞成同我友好反对印度干涉〉 ("British Reporter Reports That Influential Bhutanese Favor Friendship With Us and Oppose Indian Interference"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. See [[cal.1960-01-14.south-asia-6]].'
 - add:
     entry:
       id: cal.1960-01-18.japan
@@ -870,12 +937,44 @@ ops:
       also:
       - japan-and-korea-treaty
       - press-and-broadcasting
-      c: 'Tokyo. AP: the news that Senator Holland of Florida has nominated Kishi for the Nobel Peace Prize, out on Monday, causes some surprise and some criticism in Japan, but little notice on the whole. The Socialist secretary-general Asanuma Inejirō 浅沼稻次郎, told of it, says, "This is an insult to the prize; Kishi is a destroyer of peace, not a maker." The *Asahi Shimbun* 朝日新闻 says briefly in an editorial that the Japanese people are probably more surprised than anyone that Americans who once called Kishi a "war criminal" now nominate him. Holland''s letter to the Nobel committee, written nearly a year before, calls him "a prominent Prime Minister, through his long years in office a champion and believer in world peace," and says his views in the Second World War "cost him his high post in the Government."'
-      n: '"Mei yiyuan jing yaoqiu gei zhanfan banfa hepingjiang wuchi chuifeng anxinjie shi heping xintu" 〈美议员竟要求给战犯颁发和平奖无耻吹唪岸信介是「和平信徒」〉 ("A U.S. Senator Even Asks a Peace Prize for a War Criminal, Shamelessly Hailing Kishi as a "Believer in Peace""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. The words: 星期一 (2). Names: Kishi, Holland, Asanuma. Check: the day of Holland''s letter to the Nobel committee, which the page gives only as nearly a year earlier.'
+      c: 'Tokyo. AP: the news that Senator Holland of Florida has nominated Kishi for the Nobel Peace Prize, out on Monday, causes some surprise and some criticism in Japan, but little notice on the whole. Holland''s letter to the Nobel committee, written nearly a year before, calls him "a prominent Prime Minister, through his long years in office a champion and believer in world peace," and says his views in the Second World War "cost him his high post in the Government."'
+      n: '"Mei yiyuan jing yaoqiu gei zhanfan banfa hepingjiang wuchi chuifeng anxinjie shi heping xintu" 〈美议员竟要求给战犯颁发和平奖无耻吹唪岸信介是「和平信徒」〉 ("A U.S. Senator Even Asks a Peace Prize for a War Criminal, Shamelessly Hailing Kishi as a "Believer in Peace""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. Names: Kishi, Holland. Check: the day of Holland''s letter to the Nobel committee, which the page gives only as nearly a year earlier.'
       tags:
       - name:kishi-nobusuke
       - name:holland-spessard-l
+- add:
+    entry:
+      id: cal.1960-01-18.japan-4
+      when: Jan. 18
+      date: '1960-01-18'
+      place: tokyo
+      thread: japan
+      also:
+      - japan-and-korea-treaty
+      follows:
+      - cal.1960-01-18.japan
+      c: 'Tokyo. Asanuma Inejirō 浅沼稻次郎, secretary-general of the Socialist Party, told that Senator Holland has nominated Kishi for the Nobel Peace Prize: "This is an insult to the prize; Kishi is a destroyer of peace, not a maker." AP.'
+      n: '"Mei yiyuan jing yaoqiu gei zhanfan banfa hepingjiang wuchi chuifeng anxinjie shi heping xintu" 〈美议员竟要求给战犯颁发和平奖无耻吹唪岸信介是「和平信徒」〉 ("A U.S. Senator Even Asks a Peace Prize for a War Criminal, Shamelessly Hailing Kishi as a "Believer in Peace""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. See [[cal.1960-01-18.japan]]. Names: Asanuma, Holland, Kishi.'
+      tags:
       - name:asanuma-inejiro
+      - name:holland-spessard-l
+      - name:kishi-nobusuke
+- add:
+    entry:
+      id: cal.1960-01-18.japan-5
+      when: By Jan. 18
+      date: '1960-01-18'
+      place: tokyo
+      thread: japan
+      also:
+      - japan-and-korea-treaty
+      - press-and-broadcasting
+      follows:
+      - cal.1960-01-18.japan
+      c: 'Tokyo. The *Asahi Shimbun* 朝日新闻, briefly in an editorial: the Japanese people are probably more surprised than anyone that Americans who once called Kishi a "war criminal" now nominate him for the Nobel Peace Prize. AP.'
+      n: '"Mei yiyuan jing yaoqiu gei zhanfan banfa hepingjiang wuchi chuifeng anxinjie shi heping xintu" 〈美议员竟要求给战犯颁发和平奖无耻吹唪岸信介是「和平信徒」〉 ("A U.S. Senator Even Asks a Peace Prize for a War Criminal, Shamelessly Hailing Kishi as a "Believer in Peace""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. See [[cal.1960-01-18.japan]]. Names: Kishi. Check: the day of the editorial.'
+      tags:
+      - name:kishi-nobusuke
 - add:
     entry:
       id: cal.1960-01-19.japan-and-korea-treaty-6
@@ -887,11 +986,24 @@ ops:
       - japan
       - china-foreign
       - press-and-broadcasting
-      c: 'New York. UPI column, by Phillip Newsom: with the security treaty settled, Kishi must turn to the next pressing matter, what to do about Red China. Japan is glad of the treaty as it makes Japan an equal partner, but the hostile demonstrations by extreme-minded youth as he left for Washington, and the Socialists'' outcry, show it is not universally welcome; many Socialists think it takes Japan from Asia and makes friendship with Red China harder. The pressure for closer ties is political and economic and not only from the left. Matsumura Kenzō 松村谦三, a senior adviser in Kishi''s own party, back from a long trip to Red China, warns that Peking will be "a strong country in five or ten years": "Why not face the fact that Communist China is now an awakening nation? To shut it out of international dealings is unwise." Prewar Japan sent about 20 percent of its exports to China and took 10 percent of its imports from it; trade now is small and runs against Japan. The wish to trade with Red China may in the end grow strong enough to drive Kishi from office. Peking demands formal recognition as the condition of renewed trade, and recognizing Peking would mean dropping Taipei, a step Kishi will not take.'
-      n: '"Zhongri youhao de qianglie husheng jiang shi anxinjie xiatai" 〈中日友好的强烈呼声将使岸信介下台〉 ("The Strong Call for Sino-Japanese Friendship Will Bring Kishi Down"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. Names: Kishi, Matsumura.'
+      c: 'New York. UPI column, by "Feilipu Niusuomu" 菲利普·纽索姆: with the security treaty settled, Kishi must turn to the next pressing matter, what to do about Red China. Japan is glad of the treaty as it makes Japan an equal partner, but the hostile demonstrations by extreme-minded youth as he left for Washington, and the Socialists'' outcry, show it is not universally welcome; many Socialists think it takes Japan from Asia and makes friendship with Red China harder. The pressure for closer ties is political and economic and not only from the left: Matsumura Kenzō 松村谦三 of Kishi''s own party warns that Peking will soon be a strong country, and Japanese businessmen look eagerly at the mainland. Prewar Japan sent about 20 percent of its exports to China and took 10 percent of its imports from it; trade now is small and runs against Japan, while trade with the United States comes to about $1 billion a year, nearly even, and with American military and other spending the dollar account is in Japan''s favor. The wish to trade with Red China may in the end grow strong enough to drive Kishi from office. Peking demands formal recognition as the condition of renewed trade, and recognizing Peking would mean dropping Taipei, a step Kishi will not take.'
+      n: '"Zhongri youhao de qianglie husheng jiang shi anxinjie xiatai" 〈中日友好的强烈呼声将使岸信介下台〉 ("The Strong Call for Sino-Japanese Friendship Will Bring Kishi Down"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. See [[cal.1960-01-19.japan-4]]. Names: Kishi, Matsumura. Check: the columnist''s name in Latin letters (perhaps Phil Newsom).'
       tags:
       - name:kishi-nobusuke
       - name:matsumura-kenzo
+- add:
+    entry:
+      id: cal.1960-01-19.japan-4
+      when: By Jan. 19
+      date: '1960-01-19'
+      thread: japan
+      also:
+      - china-foreign
+      c: 'Matsumura Kenzō 松村谦三, a senior adviser of the Liberal Democratic Party, lately back in Tokyo from a long trip to Red China, warns that the Peking regime will be "a strong country" "within five or ten years": "Why not face the fact that Communist China is now an awakening nation? To shut it out of international dealings is unwise." UPI, New York.'
+      n: '"Zhongri youhao de qianglie husheng jiang shi anxinjie xiatai" 〈中日友好的强烈呼声将使岸信介下台〉 ("The Strong Call for Sino-Japanese Friendship Will Bring Kishi Down"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. Names: Matsumura. Check: the day and place of the remark.'
+      tags:
+      - name:matsumura-kenzo
+      - ok:fields-place
 - add:
     entry:
       id: cal.1960-01-18.south-asia-3
@@ -913,7 +1025,7 @@ ops:
       thread: indonesia
       also:
       - press-and-broadcasting
-      c: 'Jakarta. Lukman 鲁克曼, first deputy chairman of the Indonesian Communist Party''s Central Committee, in a statement in *Harian Rakjat* 人民日报, gives the Party''s view of the lately issued presidential decrees: on simplifying the parties, and on setting up the Provisional People''s Consultative Congress and the National Front. The Party has never opposed the wish to simplify the parties and in some measure pushed it; the most reasonable and democratic way is a general election, with stricter rules on candidates'' backing, against look-alike election symbols, and a set share of votes for a party to sit in parliament. Its stand on the decree will depend on how far its carrying out infringes the people''s democratic right of association; democratic and progressive parties, the Communists among them, need not fear if the aims of chapter 2 are kept, which require a party to accept the 1945 Constitution and to base its work program on the President''s political manifesto. On the National Front it hopes only that its formation and working will be truly democratic, on the people''s free will; if its work is plainly undemocratic and only commands, it will be a front in name. It should learn from the cooperative bodies and the West Irian liberation front, and the rules on both the simplification and the Provisional Congress should be handled in the form of law. Xinhua.'
+      c: 'Jakarta. Lukman 鲁克曼, first deputy chairman of the Indonesian Communist Party''s Central Committee, in a statement in *Harian Rakjat* 人民日报, gives the Party''s view of President Sukarno''s lately issued decrees: on simplifying the parties, and on setting up the Provisional People''s Consultative Congress and the National Front. The Party has never opposed the wish to simplify the parties and in some measure pushed it; the most reasonable and democratic way is a general election, with stricter rules on candidates'' backing, against look-alike election symbols, and a set share of votes for a party to sit in parliament. Its stand on the decree will depend on how far its carrying out infringes the people''s democratic right of association; democratic and progressive parties, the Communists among them, need not fear if the aims of chapter 2 are kept, which require a party to accept the 1945 Constitution and to base its work program on the President''s political manifesto. On the National Front it hopes only that its formation and working will be truly democratic, on the people''s free will; if its work is plainly undemocratic and only commands, it will be a front in name. It should learn from the cooperative bodies and the West Irian liberation front, and the rules on both the simplification and the Provisional Congress should be handled in the form of law. Xinhua.'
       n: '"Yinnigong diyi fuzhuxi lukeman tan gongchandang dui jianhua zhengdang deng faling de taidu" 〈印尼共第一副主席鲁克曼谈共产党对简化政党等法令的态度〉 ("Lukman, First Deputy Chairman of the Indonesian Communist Party, on the Party''s Attitude to the Decrees Simplifying the Parties and Others"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. Names: Lukman, Sukarno.'
       tags:
       - name:lukman
@@ -927,23 +1039,11 @@ ops:
       thread: south-asia
       also:
       - china-foreign
-      c: 'Kathmandu. Bharat Shamsher 巴拉特·沙姆金尔, leader of the chief opposition party, the Gorkha Party, says at a press conference that a survey team of eight Chinese has entered the Jumla 朱姆拉 area of northwestern Nepal, and that days later others came to collect taxes from the people. Koirala will talk with Nehru on "joint defense," he says, and "jointly prepare a proposal: that all Southeast Asian countries hold joint defense talks against Chinese aggression." Any joint defense body that results should have nothing to do with existing treaties such as SEATO. Koirala leaves Kathmandu that day for a two-week visit to India. Reuters.'
-      n: '"Ni shouxiang zai yin zhongshen zhongguo meiyou shenru nipoer biaoshi meiyou biyao tongyin dijie fangyutiaoyue" 〈尼首相在印重申中国没有「渗入」尼泊尔表示没有必要同印缔结「防御条约」〉 ("Nepal''s Prime Minister in India Repeats That China Has Not "Infiltrated" Nepal and Says There Is No Need for a "Defense Treaty" With India"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. Names: Koirala, Nehru. Check: the opposition leader''s name in Latin letters (perhaps Bharat Shamsher), and the place name Jumla.'
+      c: 'Kathmandu. "Balate Shamujin''er" 巴拉特·沙姆金尔, leader of the chief opposition party, the Gorkha Party, says at a press conference that a survey team of eight Chinese has entered the Jumla 朱姆拉 area of northwestern Nepal, and that days later others came to collect taxes from the people. Koirala will talk with Nehru on "joint defense," he says, and "jointly prepare a proposal: that all Southeast Asian countries hold joint defense talks against Chinese aggression." Any joint defense body that results should have nothing to do with existing treaties such as SEATO. Reuters.'
+      n: '"Ni shouxiang zai yin zhongshen zhongguo meiyou shenru nipoer biaoshi meiyou biyao tongyin dijie fangyutiaoyue" 〈尼首相在印重申中国没有「渗入」尼泊尔表示没有必要同印缔结「防御条约」〉 ("Nepal''s Prime Minister in India Repeats That China Has Not "Infiltrated" Nepal and Says There Is No Need for a "Defense Treaty" With India"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. Names: Koirala, Nehru. Check: the opposition leader''s name in Latin letters (perhaps Bharat Shamsher), and the place name, 朱姆拉 (perhaps Jumla).'
       tags:
       - name:koirala-bisweswar-prasad
       - name:nehru-jawaharlal
-- add:
-    entry:
-      id: cal.1960-01-18.south-asia-4
-      when: Jan. 18
-      date: '1960-01-18'
-      thread: south-asia
-      also:
-      - china-foreign
-      c: Patna. Koirala tells reporters he knows of no Chinese infiltration into Nepal. Asked at Patna airport, before leaving for Jamshedpur, whether he feels India and Nepal need a joint defense treaty, he says, "There is no need to conclude a defense treaty." Asked whether Nepal means to mediate between India and China, he says, "It is for them to settle it. We do not intend to mediate." PTI.
-      n: '"Ni shouxiang zai yin zhongshen zhongguo meiyou shenru nipoer biaoshi meiyou biyao tongyin dijie fangyutiaoyue" 〈尼首相在印重申中国没有「渗入」尼泊尔表示没有必要同印缔结「防御条约」〉 ("Nepal''s Prime Minister in India Repeats That China Has Not "Infiltrated" Nepal and Says There Is No Need for a "Defense Treaty" With India"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. Names: Koirala. Check: the place key (the Jan. 16 patch adds `patna`).'
-      tags:
-      - name:koirala-bisweswar-prasad
 - add:
     entry:
       id: cal.1960-01-18.japan-and-korea-treaty-2
@@ -968,8 +1068,8 @@ ops:
       - china-foreign
       - soviet-union
       - japan
-      c: 'Kyodo says that Kishi means, in his talks in Washington on Jan. 19, to stress to Eisenhower and Herter the question of China, on which he has so far held a wait-and-see stand: he is considering using the signing of the new security treaty to try, through the Soviet Government, to break the deadlock in Japan-China relations. He will explain his plan to send Foreign Minister Fujiyama to the Soviet Union in August, to sound out Moscow and other Communist states, and ask the U.S. Government''s understanding. In the LDP the anti-mainstream men Ishibashi and Matsumura, and recently even Ikeda, the Minister of International Trade and Industry, urge breaking the deadlock, and public opinion is rising for it; Kishi will tell the Americans of this and ask them to understand his cabinet''s position. If the Americans agree, Fujiyama would visit the Soviet Union in the name of seeing the Japanese trade exhibition to be held at Moscow in August and exchange views with Gromyko and other Soviet leaders. Kishi and Fujiyama seem to want a new line, Tokyo–Moscow–Peking, after the treaty is signed; but Peking holds that it will not talk until the cabinet drops its hostile policy, so the new line is not likely to run easily. Kyodo, Tokyo, Jan. 18 (correspondent Shimizu, Washington, Jan. 17).'
-      n: '"Gongtongshe zhumei jizhe xuanchuan anxinjie dasuan tongguo sulian shitan woguo taidu" 〈共同社驻美记者宣传岸信介打算「通过苏联试探我国态度」〉 ("Kyodo''s Correspondent in the U.S. Spreads the Word That Kishi Means to "Sound Out Our Country''s Attitude Through the Soviet Union""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. Names: Kishi, Eisenhower, Herter, Fujiyama, Ishibashi, Matsumura, Gromyko. Check: Ikeda in full (Ikeda Hayato); whether Kishi so told Eisenhower on Jan. 19; the correspondent''s name, which the Chinese gives as 清水.'
+      c: 'Kyodo says that Kishi means, in his talks in Washington on Jan. 19, to stress to Eisenhower and Herter the question of China, on which he has so far held a wait-and-see stand: he is considering using the signing of the new security treaty to try, through the Soviet Government, to break the deadlock in Japan-China relations. He will explain his plan to send Foreign Minister Fujiyama to the Soviet Union in August, to sound out Moscow and other Communist states, and ask the U.S. Government''s understanding. In the LDP the anti-mainstream men Ishibashi and Matsumura, and recently even Ikeda Hayato, the Minister of International Trade and Industry, urge breaking the deadlock, and public opinion is rising for it; Kishi will tell the Americans of this and ask them to understand his cabinet''s position. If the Americans agree, Fujiyama would visit the Soviet Union in the name of seeing the Japanese trade exhibition to be held at Moscow in August and exchange views with Gromyko and other Soviet leaders. Kishi and Fujiyama seem to want a new line, Tokyo–Moscow–Peking, after the treaty is signed; but Peking holds that it will not talk until the cabinet drops its hostile policy, so the new line is not likely to run easily. Kyodo, Tokyo, Jan. 18 (correspondent Shimizu, Washington, Jan. 17).'
+      n: '"Gongtongshe zhumei jizhe xuanchuan anxinjie dasuan tongguo sulian shitan woguo taidu" 〈共同社驻美记者宣传岸信介打算「通过苏联试探我国态度」〉 ("Kyodo''s Correspondent in the U.S. Spreads the Word That Kishi Means to "Sound Out Our Country''s Attitude Through the Soviet Union""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. See [[cal.1960-08.japan-3]]. Names: Kishi, Eisenhower, Herter, Fujiyama, Ishibashi, Matsumura, Ikeda, Gromyko. Check: whether Kishi so told Eisenhower on Jan. 19; the correspondent''s name, which the Chinese gives as 清水.'
       tags:
       - name:kishi-nobusuke
       - name:eisenhower-dwight-d
@@ -977,7 +1077,36 @@ ops:
       - name:fujiyama-aiichiro
       - name:ishibashi-tanzan
       - name:matsumura-kenzo
+      - name:ikeda-hayato
       - name:gromyko-andrei
+- add:
+    entry:
+      id: cal.1960-08.japan-3
+      when: Aug.
+      date: 1960-08
+      thread: japan
+      also:
+      - soviet-union
+      - china-foreign
+      c: 'Foreign Minister Fujiyama is to visit the Soviet Union, Kishi plans, to sound out Moscow and the other Communist states on Japan-China relations; if the Americans agree, he goes in the name of seeing the Japanese trade exhibition at Moscow and exchanges views with Gromyko and other Soviet leaders. Kyodo, Washington, Jan. 17.'
+      n: '"Gongtongshe zhumei jizhe xuanchuan anxinjie dasuan tongguo sulian shitan woguo taidu" 〈共同社驻美记者宣传岸信介打算「通过苏联试探我国态度」〉 ("Kyodo''s Correspondent in the U.S. Spreads the Word That Kishi Means to "Sound Out Our Country''s Attitude Through the Soviet Union""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. See [[cal.1960-01-17.japan-and-korea-treaty-3]]. Names: Fujiyama, Kishi, Gromyko. Check: that the visit took place as planned.'
+      tags:
+      - name:fujiyama-aiichiro
+      - name:kishi-nobusuke
+      - name:gromyko-andrei
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-08.japan-4
+      when: Aug.
+      date: 1960-08
+      place: moscow
+      thread: japan
+      also:
+      - soviet-union
+      - trade
+      c: Moscow. A Japanese trade exhibition is to be held. Kyodo, Washington, Jan. 17.
+      n: '"Gongtongshe zhumei jizhe xuanchuan anxinjie dasuan tongguo sulian shitan woguo taidu" 〈共同社驻美记者宣传岸信介打算「通过苏联试探我国态度」〉 ("Kyodo''s Correspondent in the U.S. Spreads the Word That Kishi Means to "Sound Out Our Country''s Attitude Through the Soviet Union""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. See [[cal.1960-08.japan-3]]. Check: that the exhibition was held as planned, and its days.'
 - add:
     entry:
       id: cal.1960-01-05.south-asia-16
@@ -998,10 +1127,61 @@ ops:
       thread: south-asia
       also:
       - press-and-broadcasting
-      c: New Delhi. For ten days the national newspapers have carried wide comment on Dr. Joseph's suicide, under headlines such as "Cruel Bureaucracy Drives Low-Paid Scientist to Suicide" and "Let Every Indian Know Who Killed Dr. Joseph!" The *Hindustan Standard*'s editorial of Jan. 13 says the guarantees the Government gave scientists in its 1958 science policy resolution "are worthless"; others condemn the departments' bureaucratic ways. Nehru, who on Jan. 3 told foreign scientists at Bombay he regretted that Indian scientists abroad would not come home to serve their country, calls the suicide "painful" at his recent press conference. The Bombay *Free Press Journal* opens a fund to help the widow raise the children. Today's *Hindustan Times* reports that the Ministry of Food and Agriculture's own inquiry has concluded that the Institute treated Joseph according to the rules. Xinhua.
-      n: '"Yindu yi kexuejia wei shenghuo suopo er zisha" 〈印度一科学家为生活所迫而自杀〉 ("An Indian Scientist Kills Himself for Want of a Living"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. Names: Nehru.'
+      c: 'New Delhi. Xinhua: for ten days the national papers have carried wide comment on the suicide of Dr. Joseph, under headlines such as "Cruel Bureaucracy Drives Low-Paid Scientist to Suicide," "The Fate of Experts the Bureaucrats Dislike," "Let Every Indian Know Who Killed Dr. Joseph!" and "Such Things Must Not Happen Again." Many editorials condemn the authorities'' treatment of scientists and the departments'' bureaucratic ways. The papers set his last letter against Nehru''s regret, on Jan. 3, that Indian scientists abroad will not come home.'
+      n: '"Yindu yi kexuejia wei shenghuo suopo er zisha" 〈印度一科学家为生活所迫而自杀〉 ("An Indian Scientist Kills Himself for Want of a Living"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. See [[cal.1960-01-05.south-asia-16]], [[cal.1960-01-13.south-asia-4]]. Names: Nehru.'
       tags:
       - name:nehru-jawaharlal
+- add:
+    entry:
+      id: cal.1960-01-13.south-asia-4
+      when: Jan. 13
+      date: '1960-01-13'
+      thread: south-asia
+      also:
+      - press-and-broadcasting
+      c: The *Hindustan Standard* 印度斯坦旗报, in an editorial on Dr. Joseph's suicide, says the guarantees the Government gave scientists in its 1958 science policy resolution, promising them a favored place, "are worthless." Xinhua.
+      n: '"Yindu yi kexuejia wei shenghuo suopo er zisha" 〈印度一科学家为生活所迫而自杀〉 ("An Indian Scientist Kills Himself for Want of a Living"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. See [[cal.1960-01-05.south-asia-16]]. Check: the paper''s name in Latin letters, and its place.'
+- add:
+    entry:
+      id: cal.1960-01-03.south-asia-4
+      when: Jan. 3
+      date: '1960-01-03'
+      place: bombay
+      thread: south-asia
+      c: Bombay. Nehru, speaking to scientists of many countries, regrets that Indian scientists abroad will not come home to serve their country. Xinhua, New Delhi, Jan. 16.
+      n: '"Yindu yi kexuejia wei shenghuo suopo er zisha" 〈印度一科学家为生活所迫而自杀〉 ("An Indian Scientist Kills Himself for Want of a Living"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. Names: Nehru. Check: the occasion, which the page gives only as a speech to scientists of many countries at Bombay.'
+      tags:
+      - name:nehru-jawaharlal
+- add:
+    entry:
+      id: cal.1960-01-16.south-asia-7
+      when: By Jan. 16
+      date: '1960-01-16'
+      place: new-delhi
+      thread: south-asia
+      c: New Delhi. Nehru, at his latest press conference, calls the news of Dr. Joseph's suicide "painful." Xinhua.
+      n: '"Yindu yi kexuejia wei shenghuo suopo er zisha" 〈印度一科学家为生活所迫而自杀〉 ("An Indian Scientist Kills Himself for Want of a Living"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. See [[cal.1960-01-05.south-asia-16]]. Names: Nehru. Check: the day, and whether this is the press conference of [[cal.1960-01-08.south-asia-3]].'
+      tags:
+      - name:nehru-jawaharlal
+- add:
+    entry:
+      id: cal.1960-01-16.south-asia-8
+      when: By Jan. 16
+      date: '1960-01-16'
+      thread: south-asia
+      c: The Ministry of Food and Agriculture, which runs the Indian Agricultural Research Institute, concludes from its own inquiry into Dr. Joseph's suicide that the Institute "treated Joseph according to the rules in force," the *Hindustan Times* 印度斯坦时报 reports on Jan. 16. Xinhua.
+      n: '"Yindu yi kexuejia wei shenghuo suopo er zisha" 〈印度一科学家为生活所迫而自杀〉 ("An Indian Scientist Kills Himself for Want of a Living"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. See [[cal.1960-01-05.south-asia-16]]. Check: the day of the finding.'
+- add:
+    entry:
+      id: cal.1960-01-16.south-asia-9
+      when: By Jan. 16
+      date: '1960-01-16'
+      place: bombay
+      thread: south-asia
+      also:
+      - press-and-broadcasting
+      c: Bombay. The *Free Press Journal* 自由新闻 opens a fund to help Dr. Joseph's widow raise their children. Xinhua.
+      n: '"Yindu yi kexuejia wei shenghuo suopo er zisha" 〈印度一科学家为生活所迫而自杀〉 ("An Indian Scientist Kills Himself for Want of a Living"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. See [[cal.1960-01-05.south-asia-16]]. Check: the paper''s name in Latin letters; the day.'
 - add:
     entry:
       id: cal.1960-01-18.soviet-union
@@ -1010,7 +1190,18 @@ ops:
       place: washington
       thread: soviet-union
       c: Washington. Soviet Ambassador Menshikov announces that a delegation of senior Soviet officials, including the premiers of five Soviet republics, will visit the United States at the end of January. Reuters.
-      n: '"Su wuge gongheguo zongli jiang fangmei" 〈苏五个共和国总理将访美〉 ("Premiers of Five Soviet Republics to Visit the U.S."), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. The words: 1月底 (3). Names: Menshikov.'
+      n: '"Su wuge gongheguo zongli jiang fangmei" 〈苏五个共和国总理将访美〉 ("Premiers of Five Soviet Republics to Visit the U.S."), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. See [[cal.1960-01.soviet-union]]. Names: Menshikov.'
+      tags:
+      - name:menshikov-mikhail
+- add:
+    entry:
+      id: cal.1960-01.soviet-union
+      when: Jan., end (1月底)
+      date: 1960-01
+      at: after 1960-01-18
+      thread: soviet-union
+      c: A delegation of senior Soviet officials, among them the premiers of five Soviet republics, is to visit the United States, as Menshikov announced Jan. 18. Reuters.
+      n: '"Su wuge gongheguo zongli jiang fangmei" 〈苏五个共和国总理将访美〉 ("Premiers of Five Soviet Republics to Visit the U.S."), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. See [[cal.1960-01-18.soviet-union]]. Names: Menshikov. Check: that the visit took place as announced, and its days.'
       tags:
       - name:menshikov-mikhail
 - add:
@@ -1020,9 +1211,11 @@ ops:
       date: '1960-02-20'
       place: karachi
       thread: south-asia
-      c: Karachi. Turkish President Bayar and the Shah of Iran are to arrive at Karachi on Feb. 20 for a visit to Pakistan, on the invitation Ayub Khan gave them on his visit to Iran and Turkey in November 1959. Xinhua, Jan. 17.
-      n: '"Tu zongtong he yilang guowang xiayue fangba" 〈土总统和伊朗国王下月访巴〉 ("Turkish President and Shah of Iran to Visit Pakistan Next Month"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. Names: Ayub Khan. Check: that the visit took place as announced; Bayar and the Shah by name in Latin letters.'
+      c: Karachi. Turkish President Bayar and the Shah of Iran, Mohammed Reza Pahlavi, are to arrive at Karachi on Feb. 20 for a visit to Pakistan, on the invitation Ayub Khan gave them on his visit to Iran and Turkey in November 1959. Xinhua, Jan. 17.
+      n: '"Tu zongtong he yilang guowang xiayue fangba" 〈土总统和伊朗国王下月访巴〉 ("Turkish President and Shah of Iran to Visit Pakistan Next Month"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. Names: Bayar, Mohammed Reza Pahlavi, Ayub Khan. Check: that the visit took place as announced.'
       tags:
+      - name:bayar-celal
+      - name:pahlavi-mohammed-reza
       - name:ayub-khan-mohammad
 - add:
     entry:
@@ -1032,39 +1225,50 @@ ops:
       place: tehran
       thread: middle-east
       c: 'Tehran. AFP: the tension between Iran and Iraq over sovereignty at the mouth of the Shatt al-Arab appears to ease. Iranian papers and radio greatly soften their attacks on Iraq; Iraqi radio reportedly does the same. The papers indicate that the two countries will soon exchange ambassadors.'
-      n: '"Yilake tong yilang bianjing jiufen huanhe" 〈伊拉克同伊朗边境纠纷缓和〉 ("Iraq-Iran Border Dispute Eases"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. Check: the day, which the AFP dateline gives as Jan. 11.'
+      n: '"Yilake tong yilang bianjing jiufen huanhe" 〈伊拉克同伊朗边境纠纷缓和〉 ("Iraq-Iran Border Dispute Eases"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3.'
 - add:
     entry:
       id: cal.1960-01-14.south-asia-5
       when: Jan. 14
       date: '1960-01-14'
       place: kuala-lumpur
-      thread: south-asia
-      also:
-      - malaya
+      thread: malaya
       c: Kuala Lumpur. The Malayan Government announces a national "economic emergency plan" to speed the country's development over the next five years. UPI.
       n: '"Malaiya gao jingji jinji jihua" 〈马来亚搞「经济紧急计划」〉 ("Malaya Starts an "Economic Emergency Plan""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3.'
 - add:
     entry:
       id: cal.1960-01-13.europe-and-the-alliance-2
-      when: Jan. 13
+      when: By Jan. 13
       date: '1960-01-13'
       place: sydney
       thread: europe-and-the-alliance
-      c: 'Sydney. Czechoslovak News Agency: the Australian *Tribune* demands that the West German Ambassador, Mühlenfeld, be expelled from Australia, charging him with covering up West German anti-Semitic activity.'
-      n: '"Aobao yaoqiu quzhu xide dashi" 〈澳报要求驱逐西德大使〉 ("Australian Paper Demands the West German Ambassador Be Expelled"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. Check: the ambassador''s name in Latin letters (perhaps Mühlenfeld); the paper''s own date.'
+      c: 'Sydney. Czechoslovak News Agency: the Australian *Tribune* demands that the West German Ambassador, "Miulunfei''erde" 缪伦费尔德, be expelled from Australia, charging him with covering up West German anti-Semitic activity.'
+      n: '"Aobao yaoqiu quzhu xide dashi" 〈澳报要求驱逐西德大使〉 ("Australian Paper Demands the West German Ambassador Be Expelled"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. Check: the ambassador''s name in Latin letters (perhaps Mühlenfeld); the issue''s day.'
 - add:
     entry:
       id: cal.1960-01-16.congress
-      when: Jan. 16
+      when: By Jan. 16
       date: '1960-01-16'
       place: washington
       thread: congress
       also:
       - soviet-union
       - china-foreign
-      c: 'Washington. USIS: the Senate Foreign Relations Committee publishes a study, "Ideology and Foreign Affairs," the twelfth of fifteen prepared by private groups for the Committee''s general review of foreign policy. Harvard''s Center for International Affairs prepared it. Fulbright, the chairman, says it stresses that many foreign-policy problems cross national borders; a policy fitted to the nineteenth-century nation-state, which ignores nationalism, communism and constitutional democracy as forces not bounded by frontiers, will be ineffective. The study urges a "broader view," more cooperation with less developed countries, and "encouragement of evolution within the Soviet system and the Communist bloc," as wide contacts as possible with the Communist world, not dance troupes, sports teams and orchestras, and with intellectuals and eventually upper and middle political figures.'
-      n: '"Mei hafu daxue guchui jiaqiang zhengzhi sixiang qinlve mengxiang cong neibu gaokua shehuizhuyi zhenying" 〈美哈佛大学鼓吹加强政治思想侵略梦想从内部搞垮社会主义阵营〉 ("Harvard Pushes Stronger Political and Ideological Aggression, Dreaming of Bringing Down the Socialist Camp From Within"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. Names: Fulbright. Check: the date of publication; the Committee print''s title.'
+      c: 'Washington. USIS: the Senate Foreign Relations Committee publishes a study, "Ideology and Foreign Affairs," the twelfth of fifteen prepared by private groups for the Committee''s general review of foreign policy. Harvard''s Center for International Affairs prepared it. The study urges a "broader view," more cooperation with less developed countries, and "encouragement of evolution within the Soviet system and the Communist bloc," as wide contacts as possible with the Communist world, not dance troupes, sports teams and orchestras, and with intellectuals and eventually upper and middle political figures, to influence their beliefs over time.'
+      n: '"Mei hafu daxue guchui jiaqiang zhengzhi sixiang qinlve mengxiang cong neibu gaokua shehuizhuyi zhenying" 〈美哈佛大学鼓吹加强政治思想侵略梦想从内部搞垮社会主义阵营〉 ("Harvard Pushes Stronger Political and Ideological Aggression, Dreaming of Bringing Down the Socialist Camp From Within"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. Check: the date of publication; the Committee print''s title.'
+- add:
+    entry:
+      id: cal.1960-01-16.congress-2
+      when: By Jan. 16
+      date: '1960-01-16'
+      place: washington
+      thread: congress
+      also:
+      - soviet-union
+      follows:
+      - cal.1960-01-16.congress
+      c: 'Washington. Fulbright, chairman of the Senate Foreign Relations Committee, on the Harvard study "Ideology and Foreign Affairs": it stresses that many foreign-policy problems cross national borders; a policy fitted to the nineteenth-century nation-state, which ignores that nationalism, communism and constitutional democracy are not bounded by frontiers, will be ineffective. He is most struck by its last passage: democracy cannot survive by only reacting to the threat of tyranny, so policy needs a wider view than the run of conflicts with the Soviet Union; in an age of ideology successful political action must engage ideas. USIS.'
+      n: '"Mei hafu daxue guchui jiaqiang zhengzhi sixiang qinlve mengxiang cong neibu gaokua shehuizhuyi zhenying" 〈美哈佛大学鼓吹加强政治思想侵略梦想从内部搞垮社会主义阵营〉 ("Harvard Pushes Stronger Political and Ideological Aggression, Dreaming of Bringing Down the Socialist Camp From Within"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. See [[cal.1960-01-16.congress]]. Names: Fulbright. Check: the day.'
       tags:
       - name:fulbright-j-william
 - add:
@@ -1092,8 +1296,8 @@ ops:
       also:
       - soviet-union
       - press-and-broadcasting
-      c: 'Washington. Constantine Brown''s column in the *Washington Star*, as reported by the Central News Agency of Taipei: uneasiness is caused by intelligence that no "differences" or "disputes" lie between Moscow and Peking, as rumored; the two have increased their coordination of "aggression." There is "much solid evidence" that Soviet-Chinese cooperation "aimed at replacing Western civilization" is growing. The Chinese Communists have been given the chief role in stirring up trouble in Latin America and Africa. Soviet announcement of missile tests in the central Pacific this spring is meant to "show off" over the Pacific and affect South Korea, Formosa, South Vietnam, Australia and New Zealand. The Soviet Union is helping with Chinese space plans.'
-      n: '"Bulang chengren zhongsu tuanjie riyi gonggu danyou wumie zhongsu huxiang peihe jinxing qinlve" 〈布朗承认中苏团结日益巩固但又诬蔑中苏互相配合进行「侵略」〉 ("Brown Admits Sino-Soviet Unity Is Growing Firmer but Slanders Them as Coordinating "Aggression""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. Names: Brown.'
+      c: 'Washington. Brown 布朗''s column in the *Washington Star*, as reported by the Central News Agency of Taipei: uneasiness is caused by intelligence that no "differences" or "disputes" lie between Moscow and Peking, as rumored; the two have increased their coordination of "aggression." There is "much solid evidence" that Soviet-Chinese cooperation "aimed at replacing Western civilization" is growing. The Chinese Communists have been given the chief role in stirring up trouble in Latin America and Africa. Soviet announcement of missile tests in the central Pacific this spring is meant to "show off" over the Pacific and affect South Korea, Formosa, South Vietnam, Australia and New Zealand. The Soviet Union is helping with Chinese space plans.'
+      n: '"Bulang chengren zhongsu tuanjie riyi gonggu danyou wumie zhongsu huxiang peihe jinxing qinlve" 〈布朗承认中苏团结日益巩固但又诬蔑中苏互相配合进行「侵略」〉 ("Brown Admits Sino-Soviet Unity Is Growing Firmer but Slanders Them as Coordinating "Aggression""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. Names: Brown. Check: the columnist in full, whom the page gives only as 布朗 (perhaps Constantine Brown).'
       tags:
       - name:constantine-brown
 - add:
@@ -1132,11 +1336,11 @@ ops:
       when: Jan. 17
       date: '1960-01-17'
       place: washington
-      thread: europe-and-the-alliance
+      thread: european-community
       also:
       - economy
       c: 'Washington. USIS: Under Secretary Dillon says that the decisions of the 20 member and associate states of the Organization for European Economic Cooperation in Paris last week may be "of very great significance for the future of economic cooperation in the free world." Japan, as a capital-exporting country, may be invited to coming meetings. His prepared statement says, "We have received assurances that any solution will take full account of the interests of the United States and others, in accordance with the principles of the GATT."'
-      n: '"Dilong xuanyang xifang jingji huiyi yiyi zhongda" 〈狄龙宣扬西方经济会议「意义重大」〉 ("Dillon Hails the Western Economic Conference as "Of Great Significance""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. Names: Dillon. Check: Dillon''s statement against the Department of State Bulletin.'
+      n: '"Dilong xuanyang xifang jingji huiyi yiyi zhongda" 〈狄龙宣扬西方经济会议「意义重大」〉 ("Dillon Hails the Western Economic Conference as "Of Great Significance""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. See [[cal.1960-01-16.european-community]]. Names: Dillon. Check: Dillon''s statement against the Department of State Bulletin.'
       tags:
       - name:dillon-c-douglas
 - add:
@@ -1154,8 +1358,25 @@ ops:
       time_band: evening
       time_zone: Africa/Harare
       range_basis: record
-      c: 'Salisbury. Macmillan arrives at Salisbury airport on Monday evening, on his Africa tour, and is welcomed by about 800 whites and a few Blacks. The whites cheer; the Africans stand silent. AP. Africans of the National Democratic Party carry placards: "Dominion status is domination" and "Welcome Macmillan, no Monckton Commission." Europeans snatch them and tear them up. UPI.'
-      n: '"Maikemilun di zhongfei lianbang feizhourenmin juxing youxing shiwei" 〈麦克米伦抵中非联邦非洲人民举行游行示威〉 ("Macmillan Arrives in Central African Federation, Africans Hold Demonstration"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. The words: 星期一晚上 (3). Names: Macmillan. Check: the time of the arrival.'
+      c: 'Salisbury. Macmillan arrives at Salisbury airport on Monday evening, on his Africa tour, and is welcomed by about 800 whites and a few Blacks. The whites cheer; the Africans stand silent and still among the waving whites. AP.'
+      n: '"Maikemilun di zhongfei lianbang feizhourenmin juxing youxing shiwei" 〈麦克米伦抵中非联邦非洲人民举行游行示威〉 ("Macmillan Arrives in Central African Federation, Africans Hold Demonstration"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. The words: 星期一晚上 (3). Names: Macmillan.'
+      tags:
+      - name:macmillan-harold
+- add:
+    entry:
+      id: cal.1960-01-18.africa-4
+      when: Jan. 18
+      date: '1960-01-18'
+      place: salisbury
+      thread: africa
+      time_range:
+      - 1960-01-18T17:00Z
+      - 1960-01-18T20:00Z
+      time_band: evening
+      time_zone: Africa/Harare
+      range_basis: record
+      c: 'Salisbury. As Macmillan arrives, African members of the National Democratic Party carry placards: "Dominion status is domination" and "Welcome Macmillan, no Monckton Commission." Europeans snatch them and tear them up. UPI.'
+      n: '"Maikemilun di zhongfei lianbang feizhourenmin juxing youxing shiwei" 〈麦克米伦抵中非联邦非洲人民举行游行示威〉 ("Macmillan Arrives in Central African Federation, Africans Hold Demonstration"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. The words: 当麦克米伦到达这里的时候 (3). See [[cal.1960-01-18.africa-3]]. Names: Macmillan.'
       tags:
       - name:macmillan-harold
 - add:
@@ -1168,8 +1389,20 @@ ops:
       also:
       - press-and-broadcasting
       - soviet-union
-      c: 'London and New York. Reuters: the weekly *New York Daily News*, in a London dispatch, says British agents have found secret Communist instructions that prove the recent anti-Semitic incidents in West Germany and Britain were ordered from Moscow; it does not give its source. It says the Cominform sent a coded order in December and that the leaflets were prepared at Moscow by "the notorious Pankow forgers"; the Communists have now been told to take care lest the plan hurt them amid a Nazi revival in West Germany. UPI: the London *Empire News* says it holds the "code used by the Cominform," which proves that Communists are behind the anti-Semitism and neo-Nazism in West Germany.'
-      n: '"Meiying baozhi shandong fansu fangong qingxu edu zaoyao paiyou shijian shi sulian cedongde" 〈美英报纸煽动反苏反共情绪恶毒造谣排犹事件是苏联策动的〉 ("American and British Papers Stir Up Anti-Soviet, Anti-Communist Feeling, Viciously Spread the Lie That the Anti-Semitic Incidents Were Instigated by the USSR"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. Check: the papers and their dates; the *Empire News* dispatch''s own date.'
+      c: 'New York. Reuters: the Sunday edition of the New York *Daily News*, in a London dispatch, says British agents have found secret Communist instructions that prove the recent anti-Semitic incidents in West Germany and Britain were ordered from Moscow; it does not give its source. It says the Cominform sent a coded order in December and that the leaflets were prepared at Moscow by "the notorious Pankow forgers"; the Communists have now been told to take care lest the plan hurt them amid a Nazi revival in West Germany.'
+      n: '"Meiying baozhi shandong fansu fangong qingxu edu zaoyao paiyou shijian shi sulian cedongde" 〈美英报纸煽动反苏反共情绪恶毒造谣排犹事件是苏联策动的〉 ("American and British Papers Stir Up Anti-Soviet, Anti-Communist Feeling, Viciously Spread the Lie That the Anti-Semitic Incidents Were Instigated by the USSR"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3.'
+- add:
+    entry:
+      id: cal.1960-01-17.europe-and-the-alliance-3
+      when: Jan. 17
+      date: '1960-01-17'
+      place: london
+      thread: europe-and-the-alliance
+      also:
+      - press-and-broadcasting
+      - soviet-union
+      c: 'London. The *Empire News* says it holds the "code used by the Cominform," which proves that Communists are behind the anti-Semitism and the neo-Nazi revival in West Germany. Russia "plays a double game": its Government shows shock and loathing at the revival of German ultranationalism while secretly encouraging and praising it. UPI.'
+      n: '"Meiying baozhi shandong fansu fangong qingxu edu zaoyao paiyou shijian shi sulian cedongde" 〈美英报纸煽动反苏反共情绪恶毒造谣排犹事件是苏联策动的〉 ("American and British Papers Stir Up Anti-Soviet, Anti-Communist Feeling, Viciously Spread the Lie That the Anti-Semitic Incidents Were Instigated by the USSR"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3. See [[cal.1960-01-17.europe-and-the-alliance-2]].'
 - add:
     entry:
       id: cal.1960-01-18.cyprus-2
@@ -1182,30 +1415,98 @@ ops:
 - add:
     entry:
       id: cal.1960-01-10.space-2
-      when: Jan. 10
+      when: By Jan. 10
       date: '1960-01-10'
       place: chicago
       thread: space
-      c: 'Chicago. Reuters: two surgeons of Kyushu Medical College at Fukuoka, "Tomoda Masanobu" and "Iguchi Kiyoshi" (友田正信, 井口清), report in the journal *International Surgery* that a chemical in water extracted from seaweed can be used in emergency transfusion. In their tests, injected during an operation or after severe burns, it prevents shock better than ordinary saline or glucose water. They have used it in 102 special operations with success, and are seeking a substance to replace whole blood or plasma for survivors of a disaster such as an atomic attack. The compound is sodium alginate, from brown algae.'
-      n: '"Ri liang waike yisheng tichu shiyan baogao shuo cong haizao zhong tilian chulai de shuifen ke daiti xuejiang" 〈日两外科医生提出实验报告说从海藻中提炼出来的水份可代替血浆〉 ("Two Japanese Surgeons Report From Experiment That Water Extracted From Seaweed Can Replace Blood Plasma"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/), 4. Check: the two surgeons'' names in Latin letters; the issue of the journal.'
+      c: 'Chicago. Reuters: two surgeons of Kyushu Medical College at Fukuoka, "Youtian Zhengxin" 友田正信 and "Jingkou Qing" 井口清, report in the journal of the International College of Surgeons 国际外科大学 that a chemical in water extracted from seaweed can be used in emergency transfusion. In their tests, injected during an operation or after severe burns, it prevents shock better than ordinary saline or glucose water. They have used it in 102 special operations with success, and are seeking a substance to replace whole blood or plasma for survivors of a disaster such as an atomic attack. The compound is sodium alginate, from brown algae.'
+      n: '"Ri liang waike yisheng tichu shiyan baogao shuo cong haizao zhong tilian chulai de shuifen ke daiti xuejiang" 〈日两外科医生提出实验报告说从海藻中提炼出来的水份可代替血浆〉 ("Two Japanese Surgeons Report From Experiment That Water Extracted From Seaweed Can Replace Blood Plasma"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/), 4. Check: the two surgeons'' names in Latin letters (perhaps Tomoda Masanobu and Iguchi Kiyoshi); the journal''s title and issue; the day.'
 - add:
     entry:
       id: cal.1960-01-06.space
       when: Jan. 6
       date: '1960-01-06'
       place: paris
-      thread: space
-      c: Paris. *La Croix*, in a review by Professor François Perroux of the Collège de France, notes Henri Chambre's book *From Karl Marx to Mao Tse-tung*; Chambre is head of a school of advanced studies at the University of Paris and a professor at the Catholic institute. The book, from first-hand sources, includes a study of the Soviet economy.
-      n: '"Bali daxue yi jiaoshou chuban xinshu cong makesi dao maozedong" 〈巴黎大学一教授出版新书「从马克思到毛泽东」〉 ("A Professor of the University of Paris Publishes a New Book, "From Marx to Mao Tse-tung""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/), 4. Check: the reviewer''s name, which the page gives in Chinese as 弗朗索民·贝鲁 (Perroux is a guess); the book''s title and imprint.'
+      thread: europe-and-the-alliance-france
+      also:
+      - press-and-broadcasting
+      c: 'Paris. *La Croix* 十字架报 prints a review by "Fulangsuomin Beilu" 弗朗索民·贝鲁, professor at the Collège de France, of "Hengli Shangbu''er" 亨利·尚布尔''s book "From Karl Marx to Mao Zedong"; the author is head of a school of advanced studies at the University of Paris and a professor at the Catholic institute. The book, from first-hand sources, includes a study of the Soviet economy.'
+      n: '"Bali daxue yi jiaoshou chuban xinshu cong makesi dao maozedong" 〈巴黎大学一教授出版新书「从马克思到毛泽东」〉 ("A Professor of the University of Paris Publishes a New Book, "From Marx to Mao Tse-tung""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/), 4. Check: the reviewer''s and the author''s names in Latin letters (perhaps François Perroux and Henri Chambre); the book''s title and imprint.'
+      tags:
+      - ok:name-untagged
 - add:
     entry:
       id: cal.1960-01-16.space-2
       when: Jan. 16
       date: '1960-01-16'
-      place: washington
       thread: space
       c: Wallops Island, Va. The National Aeronautics and Space Administration launches an aluminum-coated sphere 250 miles up, brighter than the stars, in a rocket nose. It is the last of a series testing whether a packaged plastic sphere can be sent high and inflated. Similar inflatable spheres are to go into earth orbit next spring in communications tests. Reuters.
-      n: '"Mei shiyan fa jian suliao qiuti" 〈美试验发箭塑料球体〉 ("U.S. Tests Rocket-Launched Plastic Sphere"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/), 4. Check: the place (the page says Wallops Island, Va.; the dateline is Washington); the time.'
+      n: '"Mei shiyan fa jian suliao qiuti" 〈美试验发箭塑料球体〉 ("U.S. Tests Rocket-Launched Plastic Sphere"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/), 4. Check: the place key (Wallops Island is not in the gazetteer).'
+- add:
+    entry:
+      id: cal.1960-01-09.middle-east-4
+      when: Jan. 9
+      date: '1960-01-09'
+      thread: middle-east
+      also:
+      - soviet-union
+      c: Work begins on the High Dam, built with Soviet financial and technical aid. Xinhua, Cairo, citing the Cairo "Evening Paper" 晚报 of the day.
+      n: '"Kailuo wanbao chengren: sulian dui alian de yuanzhu dagongwusi" 〈开罗「晚报」承认：苏联对阿联的援助大公无私〉 ("Cairo''s "Evening Newspaper" Admits: Soviet Aid to the UAR Is Selfless"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2 (the start of the work, "today"). Check: the place and the ceremony.'
+      tags:
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-01-19.china-foreign
+      when: By Jan. 19
+      date: '1960-01-19'
+      thread: china-foreign
+      also:
+      - press-and-broadcasting
+      c: '"Bosuwen" 波素文, head of the Netherlands Communist Party''s delegation to China''s tenth National Day, back home, writes a series of articles on his visit in the party''s *De Waarheid* 真理报: "everything is moving, everything leaping forward"; the people''s commune is "a solid base of socialist construction," born not as a miracle but as the necessary outcome of the Party''s general line and the Great Leap of 1958.'
+      n: '"Hegong daibiaotuan tuanzhang tan fanghua guangan: zhongguo renmin zheng benfu canlan de weilai" 〈荷共代表团团长谈访华观感：中国人民正奔赴灿烂的未来〉 ("Head of the Dutch Communist Delegation on His Visit to China: The Chinese People Are Racing Toward a Bright Future"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. Check: the day of the articles, which the page does not give (perhaps late 1959, before the span); his name in Latin letters.'
+- add:
+    entry:
+      id: cal.1960-01-14.south-asia-6
+      when: By Jan. 14
+      date: '1960-01-14'
+      thread: south-asia
+      also:
+      - china-foreign
+      c: 'Bhutan. Influential men of the ruling class favor close contact with Peking; this pro-Chinese stand stands in the way of the Government''s asking India to take over Bhutan''s defense, or at least to help with it. Pro-Chinese and anti-Indian propaganda is said to be at a new height, and Bhutan''s leaders to be about to stop open talk of asking India''s help against Chinese aggression. No Chinese troops have entered Bhutan; Peking''s influence shows in culture and religion. The *Daily Telegraph*''s correspondent, Calcutta.'
+      n: '"Ying jizhe baodao budan you shili renshi zancheng tong wo youhao fandui yindu ganshe" 〈英记者报道不丹有势力人士赞成同我友好反对印度干涉〉 ("British Reporter Reports That Influential Bhutanese Favor Friendship With Us and Oppose Indian Interference"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. Check: the day; who the men are.'
+      tags:
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-01-20.soviet-union-4
+      when: By Jan. 20
+      date: '1960-01-20'
+      thread: soviet-union
+      c: 'Moscow. Dr. "Abulaziweiqi" 阿布拉兹维奇 tells reporters he has found that blue iodine, a compound of iodine and polyvinyl alcohol, can take out tonsils without surgery; Soviet doctors use the cheap new remedy for blood diseases, certain tumors, wounds, burns and otitis. AP, from *Sovetskaya Rossiya* of Dec. 13, 1959.'
+      n: '"Sulian yisheng tan lan dian zhibing xiaoneng" 〈苏联医生谈蓝碘治病效能〉 ("Soviet Doctors on the Healing Power of Blue Iodine"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/), 4. Check: the day of the interview, which the undated AP item does not give (perhaps December 1959, before the span); the doctor''s name in Latin letters.'
+      tags:
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1960-01-11.states-and-cities
+      when: Jan. 11
+      date: '1960-01-11'
+      place: new-york-city
+      thread: states-and-cities
+      c: 'New York. Tommy Manville 汤美曼维尔, 65, marries for the thirteenth time, his eleventh bride, "Aitelan" 艾特兰, a German girl of 20, before Justice Frank 弗兰克 of the Supreme Court, in the house where he married his seventh wife; the bride wants no ring and takes shares of American Telephone and Telegraph. UPI.'
+      n: '"Liushisui fuweng shisanci jiehun" 〈六十岁富翁  十三次结婚〉 ("Sixty-Year-Old Rich Man Marries for the Thirteenth Time"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/), 4. Check: the names in Latin letters (Manville, the bride, Justice Frank); the court (perhaps the New York Supreme Court).'
+- add:
+    entry:
+      id: cal.1960.trade
+      when: '1960'
+      date: '1960'
+      thread: trade
+      also:
+      - economy
+      c: 'Visit USA Year, proclaimed by Eisenhower, to begin within a month of Dec. 4, 1959: the States, resorts, carriers and hotels to draw foreign tourists, State Department posts abroad to speed visas, immigration and customs to ease entry. Six million visitors are expected in 1960, to spend over $1 billion. *Christian Science Monitor*, Dec. 4, 1959.'
+      n: '"Meiguo dagao 1960 fangwen meiguo nian" 〈美国大搞「１９６０──访问美国年」〉 ("The U.S. Goes All Out for "1960, Visit USA Year""), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/), 4. Names: Eisenhower. Check: that the year began as planned; the proclamation''s date.'
+      tags:
+      - name:eisenhower-dwight-d
 - add:
     entry:
       id: cal.1960-01-14.japan-and-korea-treaty-7
@@ -1216,22 +1517,16 @@ ops:
       n: '"Mei guowuyuan fayanren litu dilai meiri tiaoyue de qinlve xingzhi" 〈美国务院发言人力图抵赖美日条约的侵略性质〉 ("State Department Spokesman Tries to Deny the Aggressive Character of the U.S.-Japan Treaty"), [*Cankao xiaoxi* 参考消息, Jan. 17, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/17/1/), 1. Names: Kishi. Check: the day of the threat, which the page does not give; the groups, which it does not name.'
       tags:
       - name:kishi-nobusuke
-- add:
-    entry:
-      id: cal.1960-01-15.south-asia-3
-      when: Jan. 15
-      date: '1960-01-15'
-      place: bangalore
-      thread: south-asia
-      c: Bangalore. Three members of the Congress Party's Subjects Committee, in speeches earlier in the day, propose that India open the door to military alliances, to meet the danger on its northern border. PTI.
-      n: '"Nihelu zai guodadang de huiyi shang shuo: bujiemeng zhengce shi yindu baogui caichan buneng gaibian" 〈尼赫鲁在国大党的会议上说：不结盟政策是印度宝贵财产不能改变〉 ("Nehru Says at a Congress Party Meeting: Nonalignment Is India''s Precious Possession and Cannot Be Changed"), [*Cankao xiaoxi* 参考消息, Jan. 17, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/17/2/), 2. The words: 早些时候 (2). Names: Nehru. Check: the three members'' names, which the page does not give; the day and hour of their speeches.'
-      tags:
-      - name:nehru-jawaharlal
+      - ok:fields-place
 - add-words:
     id: cal.1960-01-16.cyprus
     after: end
     words: Lloyd opens the ministerial conference confident of its result. After agreeing procedure, a British spokesman says, the Greek, Turkish and Cypriot delegations go into secret session on the island's constitution. Reuters.
     text: '"Saipulusi wenti huiyi kaichang" 〈「塞浦路斯问题」会议开场〉 ("The "Cyprus Question" Conference Opens"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/3/), 3.'
+- names:
+    id: cal.1960-01-16.cyprus
+    add: [Lloyd]
+    tags: [name:lloyd-selwyn]
 - primary:
     id: cal.1960-01-18.economy
     text: '"Meixinchu fabiao aisenhaoweier de yusuan ziwen guchui jiajin beizhan dali fazhan daodan he huojian" 〈美新处发表艾森豪威尔的预算咨文鼓吹加紧备战大力发展导弹和火箭〉 ("USIS Publishes Eisenhower''s Budget Message, Which Preaches Stepped-Up War Preparation and Vigorous Development of Missiles and Rockets"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/3/), 3.'
@@ -1256,11 +1551,14 @@ ops:
     text: '"Saipulusi wenti huiyi wu jieguo er san" 〈「塞浦路斯问题会议」无结果而散〉 (""Cyprus Conference" Ends Without Result"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3.'
 - primary:
     id: cal.1960-01-02.indonesia-2
-    text: '"Jiating zhufu yizai juxing shiwei yaoqiu jiangjia" 〈家庭主妇一再举行示威要求降价〉 ("Housewives Demonstrate Again to Demand Price Cuts"), [*Cankao xiaoxi* 参考消息, Jan. 16, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/16/2/), 2.'
-    'on': In Indonesia the price of gasoline rises on Jan. 2 from 1.06 to 2 rupiah a liter; kerosene goes up 66 percent and industrial diesel by half; electricity and cigarettes also rise from the start of the year.
+    text: '"Jiating zhufu yizai juxing shiwei yaoqiu jiangjia" 〈家庭主妇一再举行示威要求降价〉 ("Housewives Demonstrate Again to Demand Price Cuts"), [*Cankao xiaoxi* 参考消息, Jan. 16, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/16/2/), 2 (the Government''s rise in fuel prices and taxes, which it dates Jan. 1).'
 - check:
     id: cal.1960-01-02.indonesia-2
     text: 'Check: the day of the rise, which AFP on the Jan. 16 page gives as Jan. 1, with a rise in taxes also.'
 - check:
     id: cal.1960-01-07.cuba
     text: 'Check: the Jan. 17 page of *Cankao xiaoxi* 参考消息 gives September for the Havana conference of the underdeveloped countries, against August here.'
+- names:
+    id: cal.1960-01-18.cyprus
+    add: [Lloyd, Makarios]
+    tags: [name:lloyd-selwyn, name:makarios-iii]
