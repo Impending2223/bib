@@ -914,10 +914,10 @@ entries:
     place: peking
     thread: china-foreign
     also: [japan]
-    c: Peking Hotel 北京饭店, 9 a.m. to 1:30. Yang Shangkun 杨尚昆 and Liu Ningyi 刘宁一 talk with Ansai Kuraji 安斋库治 of the Japan Communist Party.
-    n: '[[w.yang-shangkun-riji]], II, 86 (Nov. 4, 1961; note 2: Liu Ningyi). The words: 上午9时到1时半 (II, 86). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Liu Ningyi, Ansai Kuraji.'
+    c: Peking Hotel 北京饭店, 9 a.m. to 1:30. Yang Shangkun 杨尚昆 and Liu Ningyi 刘宁一 talk with "Anzhai Kuzhi" 安斋库治 of the Japan Communist Party.
+    n: '[[w.yang-shangkun-riji]], II, 86 (Nov. 4, 1961; note 2: Liu Ningyi). The words: 上午9时到1时半 (II, 86). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). Names: Yang Shangkun, Liu Ningyi, Ansai Kuraji. Check: the Latin form of "Anzhai Kuzhi" 安斋库治.'
     src:
-      c: 90fe778f
+      c: ca577161
       rows:
         - 'w.yang-shangkun-riji II, 86: all'
     tags: [polity:prc, vis:only:prc, name:anzai-kuji, name:liu-ningyi, name:yang-shangkun]
@@ -1534,8 +1534,8 @@ entries:
     date: '1961-11-07'
     thread: china-industry-chemicals
     c: 'Chen Yun 陈云 talks with Qin Zhongda 秦仲达, deputy head of the equipment department of the Ministry of Chemical Industry 化工部, on its request to adjust and add to the imported materials for nitrogen fertilizer: materials left out of the orders for the five nitrogen plants and special steel for overhauling the big plants may be ordered, but not materials for oil cracking and synthetic alcohol, the fertilizer imports having been reported to the Center 中央 for that use alone; the 16 million dollars reckoned was too little and is to be explained and made up; materials are easy to import, making and installing equipment hard.'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 113. The words: 晚 (113). Made public: 2015. Names: Chen Yun.'
-    tags: [polity:prc, name:chen-yun, vis:only:prc]
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 113. The words: 晚 (113). Made public: 2015. Names: Chen Yun, Qin Zhongda.'
+    tags: [polity:prc, name:chen-yun, vis:only:prc, name:qin-zhongda]
     time_range:
       - 1961-11-07T11:00Z
       - 1961-11-07T14:00Z
@@ -2070,9 +2070,16 @@ entries:
     when: Nov. 10
     date: '1961-11-10'
     thread: china-leadership
-    c: 'Chen Yun 陳雲, at the Center''s meeting with the first secretaries of the bureaus: in cutting the town population he had feared many suicides and troubles; feeling the way, 10 million have been cut by the end of October.'
-    n: '[[w.lin-yunhui-wutuobang-yundong]], 722–23, 723 n.26; [[w.jin-chongji-chen-yun-zhuan]], III, 1253 and n.3. To check: [[w.chen-yun-zhuan]], II, 1243 (cited by Lin Yunhui, 723 n.26); Chen Yun 陈云, speech at the meeting of the central bureaus'' first secretaries, Nov. 10, 1961 (record 讲话记录) (cited by [[w.jin-chongji-chen-yun-zhuan]], III, 1253 n.3). See [[cal.1961-11-10.china-leadership]]. Names: Chen Yun. Check: whether this is the meeting of 4 to 7 p.m. on grain.'
-    tags: [polity:prc, vis:only:prc, name:chen-yun, ok:fields-time, ok:fields-place]
+    part_of: cal.1961-11-10.china-leadership
+    c: 'Chen Yun 陳雲, at the Center''s meeting with the first secretaries of the bureaus: in cutting the town population he had feared many suicides and troubles; feeling the way, 10 million have been cut by the end of October.{1} He holds the year''s procurement of 72 billion jin too little, set first at 78 billion, and wants a firm 82, 83 or 86 billion next year, against the 83.4 billion of 1960 on 260 billion of output; with it in hand the transfers of 12, 15 or 18 billion jin can be met, and the towns cut where they must be. The peasants'' notes, 3.5 billion yuan taken from the free market, are for the most part got by selling food, 2 billion of it vegetables; he would sell pedal cycles at 1,000, 800 or 600 yuan to draw them back, and as Yao Yilin 姚依林 has reckoned barter for goods covers only some 60 percent. He approves the meeting the Commerce Ministry and the Finance and Trade Office mean to hold.{2}'
+    n: '[[w.lin-yunhui-wutuobang-yundong]], 722–23, 723 n.26; [[w.jin-chongji-chen-yun-zhuan]], III, 1253 and n.3; [[w.chen-yun-wenji]], III, 382–86. A part of the sitting of 4 to 7 p.m.: [[w.chen-yun-wenji]], III, 387 n.1 (the meeting with the bureaus'' first secretaries) and 382 (the transfers of 12, 15 or 18 billion jin, Deng Xiaoping''s three plans of that sitting). Made public: 2005 ([[w.chen-yun-wenji]], III, 382–86). To check: [[w.chen-yun-zhuan]], II, 1243 (cited by Lin Yunhui, 723 n.26); Chen Yun 陈云, speech at the meeting of the central bureaus'' first secretaries, Nov. 10, 1961 (record 讲话记录) (cited by [[w.jin-chongji-chen-yun-zhuan]], III, 1253 n.3). See [[cal.1961-11-10.china-leadership]]. Names: Chen Yun, Yao Yilin.'
+    src:
+      c: 4fedd67d
+      rows:
+        - 'w.lin-yunhui-wutuobang-yundong 722–23, 723 n.26: 1'
+        - 'w.jin-chongji-chen-yun-zhuan III, 1253 and n.3: 1'
+        - 'w.chen-yun-wenji III, 382–86: 1, 2'
+    tags: [polity:prc, vis:only:prc, name:chen-yun, ok:fields-time, ok:fields-place, name:yao-yilin]
   - id: cal.1961-11-11.vietnam
     when: Nov. 11
     date: '1961-11-11'
@@ -2192,8 +2199,13 @@ entries:
     when: Nov. 11
     date: '1961-11-11'
     thread: congo
-    c: 'The UN''s Commission of Investigation reports on Lumumba''s death. It is "not convinced by the version of the facts given by the provincial government of Katanga": Lumumba was killed Jan. 17, almost at once on reaching Katanga, probably with the central government''s knowledge and at the Katanga authorities'' behest. Kasavubu and his aides, and Tshombe''s provincial government, "should not escape responsibility for the death of Mr. Lumumba, Mr. Okito, and Mr. Mpolo."'
-    n: '[[w.sen-church-alleged-assassination-plots]], 14 n.1, 50 (the commission''s report, cited as "U.N. Report, 11/11/61," its pp. 100, 109, 117–18). To check: Report of the Commission of Investigation, U.N. Security Council, *Official Records*, Supplement for October, November, and December (cited by [[w.sen-church-alleged-assassination-plots]], 14 n.1). See [[cal.1961-02-13.congo]]. Names: Lumumba, Kasavubu, Tshombe, Okito, Mpolo. Check: the day: the report cites the commission''s report as of "11/11/61," once as of "11/12/61" (50).'
+    c: 'The UN''s Commission of Investigation reports on Lumumba''s death. It is "not convinced by the version of the facts given by the provincial government of Katanga": Lumumba was killed Jan. 17, almost at once on reaching Katanga, probably with the central government''s knowledge and at the Katanga authorities'' behest. Kasavubu and his aides, and Tshombe''s provincial government, "should not escape responsibility for the death of Mr. Lumumba, Mr. Okito, and Mr. Mpolo."{1} Its account: Lumumba taken by a Sûreté representative to an airport near Thysville, flown to Moanda and on to Elisabethville by Air-Congo DC-4, beaten in flight and at the airport.{2}'
+    n: '[FRUS 1961–63, XX, doc. 6](https://history.state.gov/historicaldocuments/frus1961-63v20/d6) (editorial note: the report, dated Nov. 11, 1961; UN doc. S/4976, also A/4964). [[w.sen-church-alleged-assassination-plots]], 14 n.1, 50 (the commission''s report, cited as "U.N. Report, 11/11/61," its pp. 100, 109, 117–18). See [[cal.1961-02-13.congo]]. Names: Lumumba, Kasavubu, Tshombe, Okito, Mpolo. FRUS 1961–63, XX, doc. 6 dates the report Nov. 11, 1961.'
+    src:
+      c: 112a26d7
+      rows:
+        - 'w.sen-church-alleged-assassination-plots 14 n.1, 50: ?'
+        - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d6: 1, 2'
     tags: [name:lumumba-patrice, name:kasavubu-joseph, name:tshombe-moise, name:okito-joseph, name:mpolo-maurice]
   - id: cal.1961-11-11.china-leadership
     when: Nov. 11
@@ -3991,10 +4003,10 @@ entries:
     place: peking
     thread: china-zhou-foreign
     also: [japan, china-foreign]
-    c: Zhou Enlai receives the delegation of the Japanese Communist Party's organ *Akahata* under its editor Doki Tsuyoshi, and Anzai Kuraji, secretary of the Party's Secretariat, who came on translating and publishing the Japanese edition of the fourth volume of Mao's *Selected Works*.{1}
-    n: '[[w.zhou-enlai-nianpu-1949]], II, 442 (Nov. 22, 1961); [[w.zhou-enlai-waijiao-huodong]], 326–27 (Nov. 22, 1961; 下午, 中南海西花厅). Made public: 1993. Names: Zhou Enlai, Doki Tsuyoshi, Anzai Kuji.'
+    c: Zhou Enlai receives the delegation of the Japanese Communist Party's organ *Akahata* under its editor Doki Tsuyoshi, and "Anzhai Kuzhi" 安斋库治, secretary of the Party's Secretariat, who came on translating and publishing the Japanese edition of the fourth volume of Mao's *Selected Works*.{1}
+    n: '[[w.zhou-enlai-nianpu-1949]], II, 442 (Nov. 22, 1961); [[w.zhou-enlai-waijiao-huodong]], 326–27 (Nov. 22, 1961; 下午, 中南海西花厅). Made public: 1993. Names: Zhou Enlai, Doki Tsuyoshi, Anzai Kuji. Check: the Latin form of "Anzhai Kuzhi" 安斋库治.'
     src:
-      c: a44a02c1
+      c: 74c661ac
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 442: ?'
         - 'w.zhou-enlai-waijiao-huodong 326–27: 1'
@@ -4117,8 +4129,8 @@ entries:
     date: '1961-11-23'
     thread: china-mao-foreign
     also: [japan, china-foreign]
-    c: 'Mao receives Doki Tsuyoshi, of the Japan Communist Party''s Secretariat and editor of *Akahata*, and Anzai Kuji; Liao Chengzhi, Liu Ningyi, Wu Lengxi present. The JCP judges for itself, asks no foreigner: very good. Foreign experience to be studied, failures above all; China''s twenty-four years to unite its party; a general line needs concrete policies.'
-    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 23, 1961. Made public: 2013. Names: Mao Zedong, Doki Tsuyoshi, Anzai Kuji, Liao Chengzhi, Liu Ningyi, Wu Lengxi.'
+    c: 'Mao receives Doki Tsuyoshi, of the Japan Communist Party''s Secretariat and editor of *Akahata*, and "Anzhai Kuzhi" 安斋库治; Liao Chengzhi, Liu Ningyi, Wu Lengxi present. The JCP judges for itself, asks no foreigner: very good. Foreign experience to be studied, failures above all; China''s twenty-four years to unite its party; a general line needs concrete policies.'
+    n: '[[w.zedong-mao-zedong-nianpu]], V, Nov. 23, 1961. Made public: 2013. Names: Mao Zedong, Doki Tsuyoshi, Anzai Kuji, Liao Chengzhi, Liu Ningyi, Wu Lengxi. Check: the Latin form of "Anzhai Kuzhi" 安斋库治.'
     tags: [polity:prc, name:mao-zedong, vis:only:prc, name:anzai-kuji, name:doki-tsuyoshi, name:liao-chengzhi, name:liu-ningyi, name:wu-lengxi]
   - id: cal.1961-11-23.china-leadership-2
     when: Nov. 23
@@ -4426,18 +4438,22 @@ entries:
     when: Nov. 24–Dec. 17
     date: '1961-11-24'
     thread: china-industry-steel
-    c: 'Chen Yun 陈云 presides over the metallurgical industry forum 冶金工业座谈会, to Dec. 17, in twelve sittings, steel and iron first, then the nonferrous metals; Bo Yibo 薄一波, Yuan Baohua 袁宝华, vice-chairman of the State Economic Commission 国家经委, and the Ministry of Metallurgy''s 冶金部 Wang Heshou 王鹤寿, Lü Dong 吕东 and Gao Yangwen 高扬文 attend.{2} So do Xue Muqiao 薛暮桥, vice-chairman of the State Planning Commission 国家计委, the Ministry''s vice-ministers Xu Chi 徐驰 and Liu Bin 刘彬, and the heads of the Anshan 鞍钢, Wuhan 武钢, Taiyuan 太钢, Shanghai 上钢, Xiangtan 湘钢 and Baotou 包钢 steel works.{4} He opens: a forum to learn and study, deciding nothing, no hats; the level reached in steel, iron and special steel, the problems, the prospects. In the reports he says: iron ore falls, the peasants no longer dig it and the key mines'' machines are worn, their men fewer and underfed; next year''s 130 million yuan for the iron mines against 200 million needed to keep up 60 million tons; upkeep counted as investment and costs as profit, both false, perhaps a Soviet 苏联 reckoning; concrete for 70,000 cubic meters of pit timber; forests a fifty- or hundred-year cycle; people''s strength falls year by year: grain, vegetables, beans and eggs first, then meat and milk; complete plants imported only when farming recovers (360 billion jin of grain in 1957, 280 last year, 300 this year, three years more to recover), and the 800 or 900 million dollars owed the Soviet Union paid; in steel, variety the key: the poorer, the less economical.{3}'
+    c: 'Chen Yun 陈云 presides over the metallurgical industry forum 冶金工业座谈会, to Dec. 17, in twelve sittings, steel and iron first, then the nonferrous metals;{5} Bo Yibo 薄一波, Yuan Baohua 袁宝华, vice-chairman of the State Economic Commission 国家经委, and the Ministry of Metallurgy''s 冶金部 Wang Heshou 王鹤寿, Lü Dong 吕东 and Gao Yangwen 高扬文 attend.{6} So do Xue Muqiao 薛暮桥, vice-chairman of the State Planning Commission 国家计委, the Ministry''s vice-ministers Xu Chi 徐驰 and Liu Bin 刘彬, and the heads of the Anshan 鞍钢, Wuhan 武钢, Taiyuan 太钢, Shanghai 上钢, Xiangtan 湘钢 and Baotou 包钢 steel works.{4} He opens: a forum to learn and study, deciding nothing, no hats; the level reached in steel, iron and special steel, the problems, the prospects. In the reports he says: iron ore falls, the peasants no longer dig it and the key mines'' machines are worn, their men fewer and underfed; next year''s 130 million yuan for the iron mines against 200 million needed to keep up 60 million tons; upkeep counted as investment and costs as profit, both false, perhaps a Soviet 苏联 reckoning; concrete for 70,000 cubic meters of pit timber; forests a fifty- or hundred-year cycle; people''s strength falls year by year: grain, vegetables, beans and eggs first, then meat and milk; complete plants imported only when farming recovers (360 billion jin of grain in 1957, 280 last year, 300 this year, three years more to recover), and the 800 or 900 million dollars owed the Soviet Union paid; in steel, variety the key: the poorer, the less economical.{3} Steel was 18.66 million tons in 1960, 8.7 million in 1961. Gao Yangwen reports on the mines, Nov. 24 and 25; Xu Chi on iron and steel, Nov. 27, 29 and 30; Lü Dong and Liu Bin on kinds and quality, Dec. 1, 4, 5 and 9; Xu Chi and Gao Yangwen on repair and building, Dec. 11, 16 and 17. Small furnaces kept only where coal suffices; repair before building; of the eight key steels a third without supply. Chen falls ill before the topics are discussed.{7}'
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 114–116; [[w.jin-chongji-chen-yun-zhuan]], III, 1292–93 and 1293 nn.1–2 (the forum, its twelve sittings and those attending; the opening: a forum to learn, deciding nothing, no hats; the three questions; at Gao Yangwen''s report of Nov. 24 and 25, the fall in ore and its causes, and forests a matter of fifty or a hundred years; not the rest); [[w.jin-chongji-chen-yun-zhuan]], III, 1292. Made public: 2015. Names: Chen Yun, Bo Yibo, Yuan Baohua, Wang Heshou, Lü Dong, Gao Yangwen, Xue Muqiao, Liu Bin.'
+      '5': '2'
+      '6': '2'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 114–116; [[w.jin-chongji-chen-yun-zhuan]], III, 1292–93 and 1293 nn.1–2 (the forum, its twelve sittings and those attending; the opening: a forum to learn, deciding nothing, no hats; the three questions; at Gao Yangwen''s report of Nov. 24 and 25, the fall in ore and its causes, and forests a matter of fifty or a hundred years; not the rest); [[w.jin-chongji-chen-yun-zhuan]], III, 1292; [[w.jin-chongji-chen-yun-zhuan]], III, 1291–95 (the forum of Nov. 24–Dec. 17, twelve sittings, with Bo Yibo, Xue Muqiao, Yuan Baohua, Wang Heshou and the vice-ministers Lü Dong, Gao Yangwen, Xu Chi and Liu Bin, and the heads of the steel works); [[w.jin-chongji-chen-yun-zhuan]], III, 1292–95 and 1293 nn.1–2, 1294 n.1. Made public: 2015. Check: Jin, III, 1293, has Gao Yangwen''s report of Nov. 24 and 25 and Xu Chi''s of Nov. 27, 29 and 30; the line, from the nianpu, has the words on forests and on the variety of steel under the same days; where each was said. Names: Chen Yun, Bo Yibo, Yuan Baohua, Wang Heshou, Lü Dong, Gao Yangwen, Xue Muqiao, Liu Bin, Xu Chi.'
     src:
-      c: ddef760a
+      c: e3fb19cc
       rows:
-        - 'w.chen-yun-nianpu-xiuding III, 114–116: 2, 3'
+        - 'w.chen-yun-nianpu-xiuding III, 114–116: 5, 6, 3'
         - 'w.jin-chongji-chen-yun-zhuan III, 1292–93 and 1293 nn.1–2: ?'
         - 'w.jin-chongji-chen-yun-zhuan III, 1292: 4'
-    tags: [polity:prc, name:chen-yun, name:bo-yibo, vis:only:prc, name:gao-yangwen, name:lu-dong, name:wang-heshou, name:yuan-baohua, name:xue-muqiao, name:liu-bin]
+        - 'w.jin-chongji-chen-yun-zhuan III, 1291–95: 5'
+        - 'w.jin-chongji-chen-yun-zhuan III, 1292–95 and 1293 nn.1–2, 1294 n.1: 7'
+    tags: [polity:prc, name:chen-yun, name:bo-yibo, vis:only:prc, name:gao-yangwen, name:lu-dong, name:wang-heshou, name:yuan-baohua, name:xue-muqiao, name:liu-bin, name:xu-chi]
   - id: cal.1961-11-24.china-leadership-6
     when: Nov. 24
     date: '1961-11-24'
@@ -5392,7 +5408,7 @@ entries:
     thread: vietnam-hanoi
     also: [china, soviet-union, comecon]
     c: After the Soviet party's Twenty-second Congress, Hồ Chí Minh and Lê Duẩn with Mao, who will not break with Albania.{1} Hanoi keeps its relations with Tirana;{2} the Party's members told to say nothing of the congress until the leadership decides.{3}
-    n: '[[w.asselin-hanois-road-to-the]], 108; [[w.zedong-mao-zedong-nianpu]], V, Nov. 14, 1961 (Mao with Hồ Chí Minh at Peking: Khrushchev against Albania is against China). [[w.zhou-enlai-nianpu-1949]], II, 442, Nov. 14, 1961 (Mao, Liu Shaoqi, Zhou and Deng meet Hồ Chí Minh at Peking, Nov. 14, Hồ there since Nov. 12). [[w.lengxi-shinian-lunzhan-1956-1966]], 479 (Hồ Chí Minh to Mao, after the Congress: at the attack on Albania he did not applaud; how those on the rostrum behaved: Ghose of India looked at his papers, Aidit and Gollan of Britain took notes, Nosaka closed his eyes, Hồ and Lê Duẩn put hands under the table; Peng Zhen laid his flat on the table, still). To check: "Calendar of Events in North Vietnam during 1961," FO 371/166697 (cited by [[w.asselin-hanois-road-to-the]], 108 n.110); Ang Cheng Guan, *Vietnamese Communists'' Relations with China* (1997), 206 (cited by [[w.asselin-hanois-road-to-the]], 108 n.111). See [[cal.1961-10.china]]. Names: Hồ Chí Minh, Lê Duẩn, Mao. Check: the day and the place.'
+    n: '[[w.asselin-hanois-road-to-the]], 108; [[w.zedong-mao-zedong-nianpu]], V, Nov. 14, 1961 (Mao with Hồ Chí Minh at Peking: Khrushchev against Albania is against China). [[w.zhou-enlai-nianpu-1949]], II, 442, Nov. 14, 1961 (Mao, Liu Shaoqi, Zhou and Deng meet Hồ Chí Minh at Peking, Nov. 14, Hồ there since Nov. 12). [[w.lengxi-shinian-lunzhan-1956-1966]], 479 (Hồ Chí Minh to Mao, after the Congress: at the attack on Albania he did not applaud; how those on the rostrum behaved: Ghose of India looked at his papers, Aidit and Gollan of Britain took notes, "Yeban" closed his eyes, Hồ and Lê Duẩn put hands under the table; Peng Zhen laid his flat on the table, still). To check: "Calendar of Events in North Vietnam during 1961," FO 371/166697 (cited by [[w.asselin-hanois-road-to-the]], 108 n.110); Ang Cheng Guan, *Vietnamese Communists'' Relations with China* (1997), 206 (cited by [[w.asselin-hanois-road-to-the]], 108 n.111). See [[cal.1961-10.china]]. Names: Hồ Chí Minh, Lê Duẩn, Mao. Check: the day and the place. Check: the Latin form of "Yeban" 野坂.'
     src:
       c: 8d3063a7
       rows:
@@ -5964,3 +5980,20 @@ entries:
       text:
         - 'Jackson (1973): the reason for the change of mind is not in Dulles''s files; Mrs. Dulles told the writer the family urged him not to publish. The drafts, which the writer examined, were "essentially anodyne" ([[w.jackson-allen-welsh-dulles-as]], 145–46).'
     tags: [name:dulles-allen-w, ok:fields-place]
+  - id: cal.1961-11.intelligence
+    when: Nov.
+    date: 1961-11
+    place: washington
+    thread: intelligence
+    c: McCone, new Director of Central Intelligence, announces that he will look to his Deputy, Lieutenant General Marshall S. Carter, to run the Agency, while he concentrates on his duty as the President's adviser.
+    n: '[[w.jackson-allen-welsh-dulles-as-1973]], 78. Made public: [[w.jackson-allen-welsh-dulles-as-1973]] (released by the CIA''s Historical Review Program, 1994). Printed for internal circulation: [[w.jackson-allen-welsh-dulles-as-1973]] (CIA Historical Staff, 1973). See [[cal.1961-11-28.transition-and-staff]]. Names: McCone, Carter. Check: the day; Jackson has the announcement made before McCone''s request to Kirkpatrick, which came "shortly after" he became Director on Nov. 29, and gives no other date.'
+    tags: [name:mccone-john-a, name:carter-marshall-s]
+  - id: cal.1961-11.intelligence-2
+    when: Nov., after the 29th
+    date: 1961-11
+    at: after 1961-11-29
+    place: washington
+    thread: intelligence
+    c: McCone asks Kirkpatrick to work with Carter, the new Deputy Director, with General Cortlandt V. R. Schuyler, whom McCone has recruited for the job, and with J. Patrick Coyne, of the NSC and PFIAB staffs, in making suggestions for the Agency's reorganization.
+    n: '[[w.jackson-allen-welsh-dulles-as-1973]], 78. Made public: [[w.jackson-allen-welsh-dulles-as-1973]] (released by the CIA''s Historical Review Program, 1994). Printed for internal circulation: [[w.jackson-allen-welsh-dulles-as-1973]] (CIA Historical Staff, 1973). See [[cal.1961-11.intelligence]]. Names: McCone, Kirkpatrick, Carter, Schuyler, Coyne. Check: the day; Jackson says "shortly after" McCone became Director on Nov. 29.'
+    tags: [name:mccone-john-a, name:kirkpatrick-lyman-b-jr, name:carter-marshall-s, name:cortlandt-v-r-schuyler, name:coyne-j-patrick]

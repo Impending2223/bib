@@ -1,17 +1,6 @@
 # Witnesses of run waiting-jin-3 (patch 2026-12-10-cuhk-waiting-jin-3): the records Jin's notes name for the pages read, and the printed texts read.
-- id: x.1961-06-15.chen-yun-letter-li-fuchun-qingpu
-  what: Chen Yun, letter to Li Fuchun, June 15, 1961, on going to Qingpu (as Jin gives it)
-  kind: letter
-  date: '1961-06-15'
-  where: cited by Jin Chongji, Chen Yun zhuan, III, 1268 n.2; not held
-  agent:
-    - name:chen-yun
-  made: contemporaneous
-  form: print
-  open: not held
-  read: false
 - id: x.1961-04-10.chen-yun-talk-wang-daohan-hangzhou-forum
-  what: Chen Yun, words to Wang Daohan at the Hangzhou forum, Apr. 10, 1961 (a record of the talk, as Jin gives it)
+  what: Chen Yun, speech at the Hangzhou forum on building large nitrogen-fertilizer works, Apr. 10, 1961, with his words to Wang Daohan (a record, as Jin gives it)
   kind: notes
   date: '1961-04-10'
   where: cited by Jin Chongji, Chen Yun zhuan, III, 1304 n.2; not held
@@ -22,7 +11,7 @@
   open: not held
   read: false
 - id: x.1961-04-22.chen-yun-remarks-pingtan-troupe-nanjing-song
-  what: Chen Yun, remarks of Apr. 22, 1961, on the song heard at Nanjing (a record, as Jin gives it)
+  what: Chen Yun, talk on pingtan, Apr. 22, 1961, with his words on the song heard at Nanjing (a record, as Jin gives it; the record's place not given)
   kind: notes
   date: '1961-04-22'
   where: cited by Jin Chongji, Chen Yun zhuan, III, 1304 n.1; not held
@@ -63,6 +52,11 @@
   form: account
   open: not held
   read: false
+- amend: x.1961-06-15.chen-yun-letter-li-fuchun-clothing-group
+  set:
+    what: Chen Yun, letter to Li Fuchun, June 15, 1961, proposing a group on clothing and saying he goes to Qingpu next day, in 《陈云文集》 (as the nianpu gives it; Jin, III, 1239 n.1 and 1268 n.2, cites one letter of the day for both)
+    where: printed in 《陈云文集》 (*Chen Yun wenji*, Zhongyang Wenxian Chubanshe, 2005, vol. III; [[w.chen-yun-wenji]]); cited by the Chen Yun nianpu (2015), III, 93, and by Jin Chongji, Chen Yun zhuan, III, 1239 n.1 and 1268 n.2; not held
+  why: the audit of run waiting-jin-3 found Jin's two notes cite the same record, the letter to Li Fuchun of June 15, 1961; the reader's new row for it is dropped
 - amend: x.1961-07-12.chen-yun-letter-mao-qingpu
   set: {read: true}
   why: the printed letter read, Wenji III, 339
@@ -76,7 +70,8 @@
   set: {read: true}
   why: the printed interjections read, Wenji III, 375-80
 # edges for w.jin-chongji-chen-yun-zhuan, vol. III
-# - {at: '1268 n.2', of: x.1961-06-15.chen-yun-letter-li-fuchun-qingpu, kind: citation}
+# - {at: '1239 n.1', of: x.1961-06-15.chen-yun-letter-li-fuchun-clothing-group, kind: citation}
+# - {at: '1268 n.2', of: x.1961-06-15.chen-yun-letter-li-fuchun-clothing-group, kind: citation}
 # - {at: '1278 n.1', of: x.1961-07-12.chen-yun-letter-mao-qingpu, kind: citation}
 # - {at: '1278 n.2', of: x.1961-07-26.chen-yun-talk-jiangsu-committee-rural-questions, kind: citation}
 # - {at: '1279 n.2', of: x.1961-07-26.chen-yun-talk-jiangsu-committee-rural-questions, kind: citation}

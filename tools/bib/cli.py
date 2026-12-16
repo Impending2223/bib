@@ -505,6 +505,14 @@ def cmd_ledger(series, a):
     return 0
 
 
+def cmd_dupes(series, a):
+    """The likely duplicates of an entry, or of each entry a patch adds (tools/bib/dupes.py)."""
+    from . import dupes
+    text, bad = dupes.report(series, a.what)
+    print(text, end="")
+    return 1 if bad else 0
+
+
 def cmd_plan_readers(series, a):
     """Works grouped by the entries they share (tools/bib/planreaders.py)."""
     from . import planreaders
@@ -1107,6 +1115,9 @@ def main(argv=None):
                        "field (tools/bib/fields.py): fields ID... | fields --patch P...")
     x.add_argument("ids", nargs="*")
     x.add_argument("--patch", nargs="+")
+    x = sub.add_parser("dupes", help="the likely duplicates: entries of the day and a day either side sharing a thread, "
+                       "a name, a place or words: dupes ID|PATCH... (tools/bib/dupes.py)")
+    x.add_argument("what", nargs="+", metavar="ID|PATCH")
     x = sub.add_parser("ledger", help="the ledger of new entries: add DATE THREAD ID WORDS PATCH | find DATE | drop PATCH ID... | prune")
     x.add_argument("what", choices=["add", "find", "drop", "prune"])
     x.add_argument("args", nargs="*")

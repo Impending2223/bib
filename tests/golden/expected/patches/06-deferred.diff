@@ -22,7 +22,7 @@
 +        tags: [name:kennedy-john-f]
 --- fixture/lists/cal/196104.yaml
 +++ after/lists/cal/196104.yaml
-@@ -7390,4 +7390,11 @@
+@@ -7390,4 +7390,21 @@
      time_band: evening
      time_zone: Asia/Shanghai
 +  - id: cal.1961-04-29.press-and-broadcasting
@@ -32,5 +32,15 @@
 +    c: Kennedy to the press, no comment on Cuba.
 +    n: '[[w.reeves-president-kennedy]], 99. Check: the hour. Names: Kennedy.'
 +    tags: [name:kennedy-john-f]
++    conflict:
++      - kind: duplicate
++        of:
++          - cal.1961-04-29.laos
++          - cal.1961-04-29.cuba
++          - cal.1961-04-29.berlin-and-vienna
++          - cal.1961-04-29.laos-2
++          - cal.1961-04-29.cuba-bay-of-pigs
++          - cal.1961-04-29.vietnam
++        from: fx-deferred-add
    - id: cal.1961-04-30.cuba-bay-of-pigs
      when: Apr. 30

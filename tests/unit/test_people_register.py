@@ -78,6 +78,7 @@ def test_a_good_register_passes(register):
     ("kong-yuan: {name: Kong Yuan}\nkong-yuan: {name: Kong Yuan}\n", "kong-yuan: the key 2 times"),
     ("kong: {name: Kong Yuan}\n", "kong: the key is the name's own (kong-yuan)"),
     ("kong-yuan-2: {name: Kong Yuan}\n", None),                        # a second man's key needs no first here
+    ("suzuki-kazuo: {name: '\"Lingmu Yifu\"', chars: 铃木一夫}\n", None),   # ruling 77: quoted Pinyin keeps the old key
     ("kong-yuan: {name: 'Kong, Yuan'}\n", "kong-yuan: the name as the calendar writes it, in its own order"),
     ("kong-yuan: {name: Kong Yuan, chars: Kong 孔原}\n", "kong-yuan: chars: his characters alone"),
     ("kong-yuan: {name: Kong Yuan, polity: nowhere}\n", "kong-yuan: polity 'nowhere' is not in sources/polities.yaml"),

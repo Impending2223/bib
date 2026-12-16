@@ -1,26 +1,130 @@
-# Held ops of run waiting-jin-4: ops on entries that waiting-jin-2 or -3 adds or edits (07-26 talk, the coal forum, the June 15 Qingpu entry, the Aug. 8 entry). Take the base fresh after the jin-3 merge is in git log, move the ops to a patch and run ./bib patch-check.
+# Held ops of run waiting-jin-4, as the audit left them (Dec. 10, 2026; notes/leftovers/cuhk-waiting-jin-4-audit.md, "After the jin-2 and jin-3 merges").
+# Each op here is on an entry that waiting-jin-2 or waiting-jin-3 adds, edits or adds words to, or names such an entry.
+# Nothing here may be applied until "Merge 2026-12-10-cuhk-waiting-jin-2" and "Merge 2026-12-10-cuhk-waiting-jin-3" are in git log, and 2026-12-10-cuhk-waiting-jin-4 is merged.
+# Then: for each `edit`, take the base fresh from ./bib show; where the edit says `replace`, write the line or note as it says (each `old` is the text as it will stand after those merges), keep the cut marks after their words, move the claim-map rows with the words they cover, and put the op in a new patch. The additive ops and the `add` go in as they are. Run ./bib patch-check until 0 errors.
+# The id cal.1961-12-06.china-economy is claimed in the ledger for this file.
 patch: 2026-12-10-cuhk-waiting-jin-4-held
-by: Claude (Sonnet)
+by: 'Claude (Sonnet), audited by Claude (Opus): Chen Yun wenji III; Jin, Chen Yun zhuan III'
 ops:
+# 1. Dec. 6-8, 1961: Chen Yun's speech at Zhou's sitting, a part of it (ruling 114 as amended Dec. 10).
+- add:
+    entry:
+      id: cal.1961-12-06.china-economy
+      when: Dec. 6–8
+      date: '1961-12-06'
+      place: peking
+      thread: china-economy
+      also: [china-famine]
+      part_of: cal.1961-12-06.china-leadership-2
+      c: 'Peking 北京. Chen Yun 陈云, hearing with Zhou Enlai 周恩来 and Li Fuchun 李富春 the Planning Commission''s Party group 国家计委党组 on the 1962 plan: the peasants better off next year, the towns harder; stocks, down 3 to 4 billion yuan this year, not to fall again; next year the crux of the adjusting; the Seventy Articles on industry on trial. Eight million fewer townspeople; no raises but for apprentices and graduates. For 60 million of the 80 million of the big and middle cities, the 20 million of their suburbs left out, beans: 3 jin a month each for eight months, 1.2 billion jin, half a jin of bean curd a day, to persons, not offices. The year''s plan first, not the Seven-Year Plan; the targets for steel, timber and coal held. The 550,000 tons of synthetic-ammonia capacity short of coal; 50,000 tons more would give 200,000 tons of nitrogen fertilizer and 4 million dan of cotton. Forest railways on a plan of twenty or thirty years; construction more concentrated.'
+      n: '[[w.chen-yun-wenji]], III, 388–90 and 390 n.1; [[w.jin-chongji-chen-yun-zhuan]], III, 1245–46 and 1246 n.1 (the beans, from the Party group''s minutes of Dec. 8). Made public: 2005 ([[w.chen-yun-wenji]], III, 388–90). See [[cal.1961-12-06.china-leadership-2]]. Names: Chen Yun, Zhou Enlai, Li Fuchun. Check: the Seven-Year Plan: [[w.chen-yun-wenji]], III, 390 n.3, has 1964–70; [[w.chen-yun-nianpu-xiuding]], III, 116–17, 1963–69.'
+      gloss:
+        title: Commentary
+        text:
+        - 'Yang Naizhi 杨乃智 (2000), who worked at Chen Yun''s side: many fell ill with dropsy in the hard years; Chen called nutrition experts together several times and judged the soybean the best remedy, 100 grams holding 36.3 of protein, 18.4 of fat and 25.3 of carbohydrate, and the Northeast grew them; the State Council later sent out a paper giving every cadre 3 jin of soybeans more a month. In the war, at the Taiyue 太岳 office in Yangcheng 阳城, Shanxi, cadres and troops ate millet and soybeans boiled in salt water three meals a day and never had dropsy; not long after Chen settled on beans, dropsy among cadres fell off ([[w.jin-chongji-chen-yun-zhuan]], III, 1246–47 and 1247 n.1).'
+      tags: [polity:prc, name:chen-yun, name:zhou-enlai, name:li-fuchun, vis:only:prc]
+# 2. The parent: Chen Yun's words leave it for the part.
+- edit:
+    id: cal.1961-12-06.china-leadership-2
+    base: TAKE FRESH
+    kind: reword
+    replace:
+    - {old: 'Chen Yun: a target of 8 million fewer townspeople; for the 60 million of the big and middle cities, beans, 3 jin a month each for eight months.{3}', new: 'Chen Yun speaks (a part of the sitting).{3}'}
+    - {old: 'jin-2''s two add-words (the reckoning of protein; "On the 1962 plan, Dec. 8: ...")', new: '(nothing: they go into the part, below)'}
+    - {old: 'To check: [[w.chen-yun-wenji]], III, ... (the sentence or its Wenji item)', new: '(nothing: the part cites the pages read)'}
+    note: 'The claim-map rows of {3} and of jin-2''s add-words go with the words. Jin-2''s cite of Jin 1245–46 on {3} becomes a row of the part. Where jin-2''s words say what the part''s line does not (the 70 grams of protein, grain and vegetables giving 50, the 20 short a liang of soybeans; fewer townspeople freeing exchange for industry), they go into the part by add-words with jin-2''s items, [[w.jin-chongji-chen-yun-zhuan]], III, 1245–46 and 1246 n.1, and 1298–99 and 1299 n.2.'
+# 3. June 3, 1961: jin-2 adds words on forests.
+- cite:
+    id: cal.1961-06-03.china-leadership-11
+    item: '[[w.chen-yun-wenji]], III, 330–32'
+    'on': 'Peking 北京. Chen Yun 陈云 speaks to the East China and Northeast groups 华东、东北组 of the Central Work Conference 中共中央工作会议: the peasants'' zeal is up and goods will grow, but the state has nothing to trade them; steel, bamboo and coal for small goods the peasants need, and the timber saved from capital construction sold to them for tools and houses; first the villages, then the towns; high-priced sweets to go on; townspeople to the villages; then 100 million dollars of rubber, black sheet and other materials imported for goods, until coupons cover only a few things; fewer compulsory purchase quotas, and barter for the peasants'' surplus.'
+# 4. June 15, 1961: jin-3 adds the Qingpu words and a Check, one letter or two.
+- cite:
+    id: cal.1961-06-15.china-leadership-15
+    item: '[[w.chen-yun-wenji]], III, 337–38 (the two comrades of 1927 unnamed)'
+- add-words:
+    id: cal.1961-06-15.china-leadership-15
+    after: end
+    words: He had asked Chai Shufan 柴树藩, a vice-chairman of the Planning Commission, to pass this on, the day before, when they talked of fertilizer. The viscose fiber is that of Qian Zhiguang 钱之光, vice-minister of the textile industry. He leaves Peking by the train of 7:30 next morning.
+    item: '[[w.chen-yun-wenji]], III, 337–38 and 338 nn.2, 4'
+- names:
+    id: cal.1961-06-15.china-leadership-15
+    add: [Chai Shufan, Qian Zhiguang]
+    tags: [name:chai-shufan, name:qian-zhiguang]
+- edit:
+    id: cal.1961-06-15.china-leadership-15
+    base: TAKE FRESH
+    kind: correct
+    replace:
+    - {old: 'jin-3''s sentence "Check: [[w.jin-chongji-chen-yun-zhuan]], III, 1239 n.1 and 1268 n.2, cite a letter to Li Fuchun of June 15 ... whether one letter or two (...)."', new: '(nothing)'}
+    settles:
+    - 'Check: [[w.jin-chongji-chen-yun-zhuan]], III, 1239 n.1 and 1268 n.2, cite a letter to Li Fuchun of June 15 for the clothing group and for the going to Qingpu; whether one letter or two ([[w.chen-yun-wenji]], III, where the nianpu says the letter is printed, not yet read).'
+    note: 'One letter: [[w.chen-yun-wenji]], III, 337–38, prints the clothing group and the going to Qingpu in the one letter. Made public: 2005 ([[w.chen-yun-wenji]], III, 337–38) may replace "where the nianpu says it is printed".'
+# 5. Feb. 8, 1962, the Shaanxi talk: jin-2 adds words, a cite and a Check; jin-3 a cite.
+- cite:
+    id: cal.1962-02-08.china-leadership-3
+    item: '[[w.chen-yun-wenji]], III, 400–403 and 403 n.1'
+    'on': 'The Guanzhong plain''s grain was at best 6.9 billion jin, 5.4 billion a year on average, and 3.8 billion last year. Four ways out: more output, imports, fewer townspeople, eating less; imports are limited, 10 billion jin last year.'
+- add-words:
+    id: cal.1962-02-08.china-leadership-3
+    after: 'Four ways out: more output, imports, fewer townspeople, eating less; imports are limited, 10 billion jin last year.'
+    words: The 5 million tons imported last year were 10 billion jin, 8 billion net of the 2 billion exported. People to be cut from factories, offices and schools, chiefly factories, by merging them, stopping work and long leave; farming's strength first, then the factories'. The cadres to tell the peasants plainly that they must eat less, for three to five years.
+    item: '[[w.chen-yun-wenji]], III, 401–403'
+# 6. Feb. 8, 1962, the work conference: jin-2 adds a cite and a Check (290 against 300 billion).
+- edit:
+    id: cal.1962-02-08.china-leadership-6
+    base: TAKE FRESH
+    kind: correct
+    replace:
+    - {old: 'construction held to 6 billion.', new: 'construction not to break through the plan''s 6 billion, and perhaps less.'}
+    - {old: '(1957: 370 billion jin of grain,', new: '(1957: 360 to 370 billion jin of grain,'}
+    - {old: 'now 300 billion, 17 million,', new: 'now 280 to 300 billion, 17 million,'}
+    settles:
+    - 'Check: construction: [[w.chen-yun-wenji]], III, 392, has the plan''s 6 billion yuan at risk of being broken through, to be stopped, and asks whether even 6 billion need be spent; the line has it "held to 6 billion".'
+    - 'Check: Jin, III, 1307, has about 290 billion jin of grain at present, where the line has 300 billion.'
+    note: 'The page: [[w.chen-yun-wenji]], III, 392 (the 6 billion) and 393 (360 to 370 billion jin in 1957; 280, 290 or 300 billion now). After the edit, drop the parenthetical "nor construction "held to" 6 billion" from the cite of 391–99, which then reads "(not Liu Shaoqi''s answer)".'
+# 7. July 26, 1961: jin-2 and jin-3 cite it and add words.
 - cite:
     id: cal.1961-07-26.china-leadership-12
-    item: '[[w.chen-yun-wenji]], III, 352–65 and 365–66 nn.1–10 (the rest of the talk with the heads of the Jiangsu committee: the ten questions, pigs, crops, private plots, compensation, trade, small traders, industry, quotas, cadres, petty theft; note 1: after his inquiry in villages of Shanghai, Jiangsu and Zhejiang; "Ke Lao" is Ke Qingshi, Jiang Weiqing and Jiang Hua are named, n.2)'
-- check:
-    id: cal.1961-07-26.china-leadership-12
-    text: 'Check: [[w.chen-yun-wenji]], III, 352–65, gives the ten questions in the order: sows, crops, private plots, compensation, commerce, small traders, industry, output quotas, cadres, petty theft; the talk runs 348–65, one talk.'
+    item: '[[w.chen-yun-wenji]], III, 352–65 (the ten questions)'
+    'on': 'Chen Yun 陈云 tells the heads of the Jiangsu 江苏 provincial committee the ten questions of Qingpu 青浦 and their findings: in fifteen days at home he heard four complaints of the peasants: they go hungry; the cadres boast of high targets, work little and live apart; the cadres do not criticize themselves (double-cropping, draining ponds, wheat for broad beans, close planting, the mess halls, the collective pigs left unexplained); the collective''s work is badly organized.'
+# 8. The coal forum: both subentries are jin-3's.
 - cite:
     id: cal.1961-10-14.china-industry-coal-2
-    item: '[[w.chen-yun-wenji]], III, 380–81 and 381 nn.1–3 (the end of the interjections: at the close of the forum Chen Yun says that the coal department''s work is good, that output has risen far above the first five-year plan, that the rise served the three years'' leap and the fall is no sign of worse work, and that the many good and bad experiences should be summed up; the forum''s members were the Party secretaries of the Kailuan, Yangquan, Zibo, Pingdingshan, Jixi and Fuxin mining bureaus and heads of the Coal Ministry, the Planning Commission and the Economic Commission)'
+    item: '[[w.chen-yun-wenji]], III, 380–81'
+    'on': 'Peking 北京. Chen Yun 陈云 closes the coal forum 煤炭座谈会: the coal departments'' work is good.'
+- add-words:
+    id: cal.1961-10-14.china-industry-coal-2
+    after: 'Peking 北京. Chen Yun 陈云 closes the coal forum 煤炭座谈会: the coal departments'' work is good.'
+    words: Output rose far above the First Five-Year Plan's and served the three years of the leap; its fall is no sign that the work has got worse; the lessons, good and bad, to be summed up.
+    item: '[[w.chen-yun-wenji]], III, 380–81'
 - check:
     id: cal.1961-10-14.china-industry-coal-2
-    text: 'Check: the closing words of Chen Yun at the coal forum are printed in [[w.chen-yun-wenji]], III, 380–81, as three points; whether they are the talk of [[w.chen-yun-tongzhi-wengao]], 177–83 or another; the two do not match in words.'
-- check:
-    id: cal.1961-06-15.china-sixty-articles
-    text: 'Check: [[w.chen-yun-wenji]], III, 337–38, prints one letter of June 15 to Li Fuchun, on the clothing group and on his going to Qingpu next day; this entry is that letter, the same act as [[cal.1961-06-15.china-leadership-15]], and to be combined with it.'
+    text: 'Check: [[w.chen-yun-wenji]], III, 380–81, prints the closing words as three points, which share with the talk of [[w.chen-yun-tongzhi-wengao]], 177–83, only the opening, that the work is good; whether one talk.'
+- add-words:
+    id: cal.1961-10-14.china-industry-coal
+    after: end
+    words: On where to build the mines, he says the north first, as Zhang Linzhi 张霖之 had said a few days before.
+    item: '[[w.chen-yun-wenji]], III, 380'
+- names:
+    id: cal.1961-10-14.china-industry-coal
+    add: [Zhang Linzhi]
+    tags: [name:zhang-linzhi]
+# 9. Aug. 8, 1961: jin-2 edits it.
 - edit:
     id: cal.1961-08-08.china-leadership-9
     base: TAKE FRESH
-    set_gloss:
-      title: Chen Yun (1987) on Qingpu
-      text:
-      - 'Chen Yun 陈云, Jan. 16, 1987, at an enlarged Politburo meeting: in 1961 he did inquiry work half a month at Xiaozheng 小蒸, his home; found the places of the collective''s pigs filthy, small pigs, big, sick and well fed alike; saw the peasants'' pigs clean, fed on loaches; so he held that pigs, most of the sows included, should be given to the peasants; on return to Peking he wrote a report to the Secretariat ([[w.jin-chongji-chen-yun-zhuan]], III, 1280 and n.2).'
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Chen Yun 陈云 (Jan. 16, 1987), at an enlarged meeting of the Politburo: in 1961 he spent half a month at Xiaozheng 小蒸, his home, on inquiry; the collective''s pigs were kept in filth, small and big, sick and sound fed alike; the peasants'' own pigs were clean, fed on loaches they caught; so he held that the pigs, most sows among them, should go to the peasants to keep, and back in Peking he wrote a report to the Secretariat ([[w.jin-chongji-chen-yun-zhuan]], III, 1280 and n.2).'
+# 10. Apr. 4-10, 1961, the Hangzhou forum: jin-2 adds words and jin-3 holds an edit of it.
+- edit:
+    id: cal.1961-04-04.china-leadership-11
+    base: TAKE FRESH
+    set:
+      gloss:
+        title: Commentary
+        text:
+        - 'Qin Zhongda 秦仲达 (Apr. 19, 1995), then deputy head of the Chemical Industry Ministry''s Equipment Department, who sat in Chen Yun''s report meetings, his study meetings and the Hangzhou forum: on the materials to make the plant, after study and reckoning over again, Chen at once proposed that the Center grant a sum of foreign exchange each year to import the key materials for five sets of plant of 50,000 tons of synthetic ammonia a year, and arranged which office and which men should see to it ([[w.jin-chongji-chen-yun-zhuan]], III, 1258 and n.3).'

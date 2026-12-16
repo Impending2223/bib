@@ -1,0 +1,87 @@
+patch: 2026-12-10-small-readings-y28
+by: 'small-readings-y28 (Sonnet), audited by Claude (Opus), Dec. 16, 2026, notes/leftovers/audit-small-readings-y28.md'
+ops:
+- add:
+    entry:
+      id: cal.1960-05-11.laos-13
+      when: May 11
+      date: '1960-05-11'
+      thread: laos
+      c: The King's Council (Conseil du Roi) has its opening ceremony.
+      n: 'Zellweger to Hammarskjöld, Vientiane, May 13, 1960, [para. 10](https://weburn.kb.se/handskrifter/555/004351555,7000034.pdf#page=5) (file p. 5; Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-05-11.laos-3]]. Check: the day, which the letter gives as "10 January" for this ceremony and the Assembly''s; the Assembly''s, with the King''s speech, was May 11. Check: the Council''s members, the place, and any speech.'
+      tags: []
+- add:
+    entry:
+      id: cal.1960-05-13.laos
+      when: May 13
+      date: '1960-05-13'
+      thread: laos
+      also:
+      - united-nations
+      place: vientiane
+      c: Zellweger writes Hammarskjöld that the fifth paragraph of King Savang's speech of May 11 has provoked considerable speculation, and that the sixth and seventh were meant to soothe concern abroad.
+      n: 'Zellweger to Hammarskjöld, Vientiane, May 13, 1960, [para. 10](https://weburn.kb.se/handskrifter/555/004351555,7000034.pdf#page=5) (file p. 5; Hammarskjöld papers, Royal Library, Stockholm). See [[cal.1960-05-11.laos-3]]. Names: Zellweger, Hammarskjöld, Savang.'
+      tags:
+      - name:zellweger
+      - name:hammarskjold-dag
+      - name:savang-vatthana
+- edit:
+    id: cal.1960-01-19.laos-2
+    base: 12a3a8cb
+    set:
+      n: '*U.S. News & World Report*, Jan. 25, 1960, at 73, "The Story of a Secret Pact—American Troops to Laos?" ([file p. 7](https://weburn.kb.se/handskrifter/555/004351555,7000014.pdf#page=7); clipping enclosed with Engers to Hammarskjöld, Jan. 22, 1960; Hammarskjöld papers, Royal Library, Stockholm). Check: the day the issue came out, dated Jan. 25; the French denial, by Jan. 19, answers it.'
+    settles:
+    - 'Check: Xinhua''s English account of the article'
+- add-words:
+    id: cal.1960-01-19.laos-2
+    after: blows might be launched against the Chinese mainland if China attacks directly.
+    words: The use of nuclear weapons in such an action, it says, is not ruled out.
+    text: '*U.S. News & World Report*, Jan. 25, 1960, at 73, "The Story of a Secret Pact—American Troops to Laos?" ([file p. 7](https://weburn.kb.se/handskrifter/555/004351555,7000014.pdf#page=7); Hammarskjöld papers, Royal Library, Stockholm)'
+- add-words:
+    id: cal.1960-01-19.laos-2
+    after: end
+    words: 'It adds that J. Graham Parsons, Assistant Secretary of State for the Far East, has just held secret emergency conferences with top British and French officials in London and Paris to coordinate action, the French taking part in the over-all planning; and that the Pentagon and the Defense Ministry in London are planning an Anglo-American "police force" that could move into Laos at short notice, to guarantee the security of Vientiane and several other towns, free the Lao Army to deal with the Communists, and keep to a "passive defense" role. Britain insists the action must not reverse or modify Laos''s neutrality; India and other Commonwealth members are being told of the danger and of a possible intervention, and that the two are ready to help India defend her northern frontiers. There are signs, it says, that the Chinese Communists are trying to use the short-lived take-over of the Lao Government by five Army generals as a pretext for stirring up East-West tensions.'
+    text: '*U.S. News & World Report*, Jan. 25, 1960, at 73, "The Story of a Secret Pact—American Troops to Laos?" ([file p. 7](https://weburn.kb.se/handskrifter/555/004351555,7000014.pdf#page=7); Hammarskjöld papers, Royal Library, Stockholm)'
+- names:
+    id: cal.1960-01-19.laos-2
+    add:
+    - Parsons
+    tags:
+    - name:parsons-j-graham
+- add-words:
+    id: cal.1960-05-11.laos-3
+    after: end
+    words: 'The speech: the elections of Apr. 24 showed a unanimous will to keep to the Constitution and, even in hard circumstances, to democratic norms; thanks to the Government and all who ran them in order and security; the validations expected in a spirit of justice and equity. Fears, before a new Government is formed, of extravagant statements and bellicose leanings of the future Government would be ill-founded or ill-inspired, unless willed. The Lao people has accepted neutrality, peaceful coexistence and good neighbourliness; no Government born of the elections can depart from the line set by popular opinion and Laos''s own interest. He hopes the new Assembly will help a fully responsible Government build a prosperous and free country, and declares the session open.'
+    text: 'Speech of King Savang at the opening of the first session of the Fourth Legislature of the National Assembly, May 11, 1960, French translation, enclosure no. 3 to Zellweger to Hammarskjöld, Vientiane, May 13, 1960 ([file p. 13](https://weburn.kb.se/handskrifter/555/004351555,7000034.pdf#page=13); Hammarskjöld papers, Royal Library, Stockholm)'
+- check:
+    id: cal.1960-05-11.laos-3
+    text: 'Check: the speech is read in a French translation (enclosure no. 3), not in the King''s Lao; the hour, which Zellweger''s letter of May 13 gives only as the afternoon ("The King''s speech of the afternoon," para. 12, file p. 5).'
+- edit:
+    id: cal.1960-05-11.laos-3
+    base: e737376a
+    set:
+      time_range:
+      - 1960-05-11T05:00Z
+      - 1960-05-11T11:00Z
+      time_band: afternoon
+      time_zone: Asia/Vientiane
+- add-words:
+    id: cal.1960-04-08.united-nations-5
+    after: French sources say the Army gets money from South Vietnam and Thailand and got some at the time of the recent coup, and that a secret military agreement works with both at staff level.
+    words: 'He writes that the Army''s part in the elections is plainly not confined to keeping order, internal security and the freedom of the vote, and calls the Defence Ministry''s communiqué of Mar. 18 extremely revealing; other sources, he says, suggest that the pressures on candidates include bribes and threats. Closely linked with the Army are the young CDIN politicians, who first made themselves felt in 1958 by opposing Souvanna Phouma''s coalition Government, which included Souphanouvong; their chief man in the Cabinet is Phoumi Nosavan; those who favour a strong policy are said to be financed from abroad.'
+    text: 'Zellweger to Hammarskjöld, Vientiane, Apr. 8, 1960, [paras. 5–6](https://weburn.kb.se/handskrifter/555/004351555,7000031.pdf#page=5) (file p. 5; Hammarskjöld papers, Royal Library, Stockholm)'
+- names:
+    id: cal.1960-04-08.united-nations-5
+    add:
+    - Souvanna Phouma
+    - Souphanouvong
+    - Phoumi Nosavan
+    tags:
+    - name:souvanna-phouma
+    - name:souphanouvong
+    - name:phoumi-nosavan
+- add-words:
+    id: cal.1960-03-17.laos-4
+    after: end
+    words: By Zellweger's account of Apr. 8, the two toured all the provinces before the elections, influencing the choice of candidates for the intended single RPL–CDIN list and arranging the conduct of the elections.
+    text: 'Zellweger to Hammarskjöld, Vientiane, Apr. 8, 1960, [para. 6](https://weburn.kb.se/handskrifter/555/004351555,7000031.pdf#page=5) (file p. 5; Hammarskjöld papers, Royal Library, Stockholm)'

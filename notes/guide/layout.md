@@ -44,6 +44,8 @@ sources/nomination-hearing-matches.yaml  kept by hand: the nominees the rules ca
 notes/extensions/         proposals and shelved drafts: memos/ (the research memos before a part was built), shelf/ (drafts
                           set aside, code and data, not read by check or build), README.md (the index, by hand)
 notes/leads.md            leads to check later: events, figures and sources the drafting agents could not place
+notes/runs.tsv            the run log: one row an agent run (tokens, calls, pages, ops, new entries, audit faults);
+                          appended by the session with tools/workflow/runs.py add; never edit by hand
 congress/changes.yaml     departures and successors during each Congress (generated)
 congress/specials.yaml    special elections during each Congress, 87th–93rd, with candidates (generated)
 congress/switches.yaml    members who changed party in office (kept by hand)
