@@ -2788,8 +2788,17 @@ entries:
     thread: africa
     follows:
       - cal.1960-08-07.africa-2
-    c: Norland presents his credentials as chargé d'affaires to the Ivory Coast, and delivers Eisenhower's message on its independence. The consulate general at Abidjan is raised to an embassy.
-    n: '[FRUS 1958–60, XIV, doc. 67](https://history.state.gov/historicaldocuments/frus1958-60v14/d67) (editorial note). The order: after [[cal.1960-08-07.africa-2]], Norland delivered the message when he presented his credentials (FRUS 1958–60, XIV, doc. 67, editorial note). To check: [[w.department-of-state-bulletin]], Aug. 15, 1960, 262 (the embassy; cited by FRUS 1958–60, XIV, doc. 67). See [[cal.1960-08-07.africa-2]]. Names: Norland, Eisenhower.'
+    c: Norland presents his credentials as chargé d'affaires to the Ivory Coast, and delivers Eisenhower's message on its independence.{2} The consulate general at Abidjan is raised to an embassy.{3}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[FRUS 1958–60, XIV, doc. 67](https://history.state.gov/historicaldocuments/frus1958-60v14/d67) (editorial note). [[w.department-of-state-bulletin]], Aug. 15, 1960, 262 (the Department''s announcement of July 31: the Abidjan consulate to be an embassy Aug. 7; Norland named chargé). [[w.department-of-state-bulletin]], Nov. 14, 1960, 754 (Satterthwaite: the Abidjan post raised to embassy status; the consul presented credentials as chargé on the independence day). The order: after [[cal.1960-08-07.africa-2]], Norland delivered the message when he presented his credentials (FRUS 1958–60, XIV, doc. 67, editorial note). See [[cal.1960-08-07.africa-2]]. Names: Norland, Eisenhower.'
+    src:
+      c: 5765e0db
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d67: 2, 3'
+        - 'w.department-of-state-bulletin Aug. 15, 1960, 262: 3'
+        - 'w.department-of-state-bulletin Nov. 14, 1960, 754: 3'
     tags: [name:norland-donald-r, name:eisenhower-dwight-d, polity:ci]
   - id: cal.1960-08-08.congress
     when: Aug. 8
@@ -6799,6 +6808,13 @@ entries:
     c: After the National Assembly's vote of no confidence in the Somsanith Government, Kong Le says on the radio that, in the Committee's view, a spirit of compromise should prevail in the formation of the new Government.
     n: 'Zellweger to Hammarskjöld, letter, Vientiane, Aug. 25, 1960, [para. 5](https://weburn.kb.se/handskrifter/555/004351555,7000043.pdf#page=4) (file pp. 4–5; Hammarskjöld papers, Royal Library, Stockholm). Names: Kong Le, Somsanith. Check: the day of the Assembly vote, Aug. 14 in one place and Aug. 15 in another of the letter; the day of the broadcast, taken as the next day, Aug. 15.'
     tags: [name:kong-le, name:somsanith]
+  - id: cal.1960-08-15.africa-5
+    when: Aug. 15
+    date: '1960-08-15'
+    place: brazzaville
+    thread: africa
+    c: The U.S. consulate at Brazzaville, Republic of Congo, is raised to an embassy, effective Aug. 15. The embassy is also accredited to Chad, the Central African Republic and Gabon.
+    n: '[*Department of State Bulletin*, Aug. 29, 1960, 350](https://archive.org/details/departmentofstat431960unit/page/350/mode/1up). [[w.department-of-state-bulletin]], Nov. 14, 1960, 754 (Satterthwaite: the Abidjan and Brazzaville posts raised to embassy status; the two consuls presented credentials as chargés on the independence days). See [[cal.1960-08-15.africa-3]].'
   - id: cal.1960-08-16.latin-america
     when: Aug. 16–21
     date: '1960-08-16'
@@ -13136,8 +13152,14 @@ entries:
     place: east-berlin
     thread: berlin-and-vienna
     c: East Germany orders East Berlin closed to West German citizens for the length of a convention of former prisoners of war and refugees in West Berlin, Sept. 1–4.
-    n: '[FRUS 1958–60, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1958-60v09/d208) n.1. To check: *Documents on Germany, 1944–1985*, 715–16 (cited by FRUS 1958–60, IX, doc. 208 n.1).'
+    n: '[FRUS 1958–60, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1958-60v09/d208) n.1. [[w.department-of-state-bulletin]], Nov. 14, 1960, 748 (the U.S. note of Sept. 12: the decree required West German citizens to hold a permit to enter the Soviet Sector "for a limited period of five days"; it dates the decree Aug. 30, and does not name the convention). Check: the day; the U.S. note of Sept. 12 dates the decree Aug. 30 ([[w.department-of-state-bulletin]], Nov. 14, 1960, 748). To check: *Documents on Germany, 1944–1985*, 715–16 (cited by FRUS 1958–60, IX, doc. 208 n.1).'
     tags: [polity:ddr]
+    variants:
+      - field: date
+        value: '1960-08-30'
+        witness: w.department-of-state-bulletin
+        reads: an earlier one issued on August 30
+        at: Nov. 14, 1960, 748
   - id: cal.1960-08-29.latin-america-2
     when: Aug. 29
     date: '1960-08-29'
@@ -14023,6 +14045,13 @@ entries:
     thread: trade
     c: The Tariff Commission submits to the President its seventh report on the 1952 increase in the duty on dried figs, in the periodic review of escape-clause actions under Executive Order 10401.
     n: '[*Department of State Bulletin*, Nov. 14, 1960, 759](https://archive.org/details/departmentofstat4360unit/page/759/mode/1up) (White House release of Oct. 10).'
+  - id: cal.1960-08-30.berlin-and-vienna-2
+    when: Aug. 30
+    date: '1960-08-30'
+    thread: berlin-and-vienna
+    c: East German spokesmen, with the decree of Aug. 30, make a "declaration" threatening interference with normal civilian access between the Federal Republic and Berlin, by the U.S. note of Sept. 12.
+    n: '[*Department of State Bulletin*, Nov. 14, 1960, 748–49](https://archive.org/details/departmentofstat4360unit/page/748/mode/1up) (the U.S. note of Sept. 12, press release 618: "Coincident with the decree of August 30"). Check: the declaration''s words and the day; the note dates it only by the decree. See [[cal.1960-08-29.berlin-and-vienna-2]].'
+    tags: [polity:ddr, ok:fields-place]
   - id: cal.1960-08-31.elections-1960
     when: Aug. 31
     date: '1960-08-31'
@@ -14792,16 +14821,17 @@ entries:
     date: '1960-08-31'
     place: east-berlin
     thread: berlin-and-vienna
-    c: East Germany bars West Germans from East Berlin for five days;{2} more than 1,000 West Germans bound for Berlin are refused passage.{3}
+    c: East Germany bars West Germans from East Berlin for five days;{2} more than 1,000 West Germans bound for Berlin are refused passage.{3} Travelers to Berlin meet prolonged delays on rail and road and police questioning, by the U.S. note of Sept. 12.{4}
     cut_from:
       '2': '1'
       '3': '1'
-    n: '[FRUS 1958–60, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1958-60v09/d208) n.1 (the East German directive of Aug. 29, for the convention in West Berlin, Sept. 1–4). "German Reds Put a Continuing Curb on Berlin Travel," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 1, 7. Check: [FRUS 1958–60, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1958-60v09/d208) n.1 gives the closing for the convention''s length, Sept. 1–4; the *Times*, five days from Aug. 31. See [[cal.1960-09-08.berlin-and-vienna]].'
+    n: '[FRUS 1958–60, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1958-60v09/d208) n.1 (the East German directive of Aug. 29, for the convention in West Berlin, Sept. 1–4). "German Reds Put a Continuing Curb on Berlin Travel," [*New York Times*, Sept. 9, 1960](https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html), at 1, 7. [[w.department-of-state-bulletin]], Nov. 14, 1960, 749 (the U.S. note of Sept. 12: more than a thousand individuals denied use of rail or road). [[w.department-of-state-bulletin]], Nov. 14, 1960, 749 (the U.S. note of Sept. 12). Check: [FRUS 1958–60, IX, doc. 208](https://history.state.gov/historicaldocuments/frus1958-60v09/d208) n.1 gives the closing for the convention''s length, Sept. 1–4; the *Times*, five days from Aug. 31. See [[cal.1960-09-08.berlin-and-vienna]].'
     src:
-      c: f1024a5a
+      c: d02c539e
       rows:
         - 'https://timesmachine.nytimes.com/timesmachine/1960/09/09/issue.html: 2, 3'
         - 'https://history.state.gov/historicaldocuments/frus1958-60v09/d208: 2'
+        - 'w.department-of-state-bulletin Nov. 14, 1960, 749: 3, 4'
     tags: [polity:ddr, polity:de]
   - id: cal.1960-08.elections-1960-nixon-3
     when: Aug.

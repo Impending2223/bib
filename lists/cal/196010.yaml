@@ -384,8 +384,13 @@ entries:
     date: '1960-10-01'
     place: lagos
     thread: africa
-    c: Nigeria becomes independent, the Federation of Nigeria.
-    n: '[FRUS 1958–60, XIV, doc. 76](https://history.state.gov/historicaldocuments/frus1958-60v14/d76) (editorial note). To check: Nigeria''s own record of the day.'
+    c: Nigeria becomes independent, the Federation of Nigeria.{1} The United Kingdom grants the former Colony and Protectorate of Nigeria its independence.{2}
+    n: '[FRUS 1958–60, XIV, doc. 76](https://history.state.gov/historicaldocuments/frus1958-60v14/d76) (editorial note). [[w.department-of-state-bulletin]], Nov. 14, 1960, 757 (the White House announcement, Oct. 27). To check: Nigeria''s own record of the day.'
+    src:
+      c: 38b9c2f3
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d76: 1'
+        - 'w.department-of-state-bulletin Nov. 14, 1960, 757: 2'
     tags: [polity:ng]
   - id: cal.1960-10-01.africa-3
     when: Oct. 1
@@ -570,6 +575,15 @@ entries:
     c: '*Hongqi* 紅旗 no. 19 prints an editorial, "In strategy despise the enemy, in tactics take the enemy seriously" 《在戰略上藐視敵人，在戰術上重視敵人》. It goes with Lin Biao''s signed article in the same issue.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 589 (the editorial named; the issue is no. 19). To check: *Hongqi* no. 19, 1960, editorial (cited by Lin Yunhui, 589, with no note). Check: the day; the book gives the issue only, no. 19. Names: Lin Biao.'
     tags: [name:lin-biao, polity:prc]
+  - id: cal.1960-10-01.africa-5
+    when: Oct. 1
+    date: '1960-10-01'
+    thread: africa
+    follows:
+      - cal.1960-10-01.africa-2
+    c: The United States extends de jure recognition to the Federation of Nigeria on its independence.
+    n: '[*Department of State Bulletin*, Nov. 14, 1960, 757](https://archive.org/details/departmentofstat4360unit/page/757/mode/1up) (the White House announcement of Oct. 27: Nigeria "was extended de jure recognition by the United States on that date"). Check: the form and place of the act. The order: after [[cal.1960-10-01.africa-2]], [[w.department-of-state-bulletin]], Nov. 14, 1960, 757 (Nigeria granted independence Oct. 1, "and was extended de jure recognition by the United States on that date"). See [[cal.1960-10-01.africa-2]].'
+    tags: [polity:ng]
   - id: cal.1960-10-02.soviet-union-un
     when: Oct. 2
     date: '1960-10-02'
@@ -9661,9 +9675,16 @@ entries:
     place: washington
     thread: africa
     also: [united-nations]
-    c: Eisenhower receives the heads of the U.N. delegations of 15 new African states and Cyprus. The United States wants only willing partners, he says, and will not interfere or seek domination; his U.N. proposals show what it would join others in doing, and their own views should shape how the programs begin. In the gallery, answering Niger's Minister of Justice, he says the United States is not a bloc and not hostile, but is determined that free nations stop a dictatorship from having its way.
-    n: '[FRUS 1958–60, II, doc. 218](https://history.state.gov/historicaldocuments/frus1958-60v02/d218) (n.6: Eisenhower met briefly with representatives of 16 countries Oct. 14; Public Papers pp. 760–763). Remarks to the Heads of U.N. Delegations From New African Nations and Cyprus, [1960–61 Pub. Papers 760](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=812) (Oct. 14, 1960). [FRUS 1958–60, XIV, doc. 34](https://history.state.gov/historicaldocuments/frus1958-60v14/d34) (editorial note). See [[cal.1960-09-22.soviet-union]]. Names: Eisenhower.'
-    tags: [name:eisenhower-dwight-d, polity:ne]
+    c: Eisenhower receives the heads of the U.N. delegations of 15 new African states and Cyprus. The United States wants only willing partners, he says, and will not interfere or seek domination; his U.N. proposals show what it would join others in doing, and their own views should shape how the programs begin. In the gallery, answering Niger's Minister of Justice, he says the United States is not a bloc and not hostile, but is determined that free nations stop a dictatorship from having its way.{1} Satterthwaite, Assistant Secretary for African Affairs, is present.{2}
+    n: '[FRUS 1958–60, II, doc. 218](https://history.state.gov/historicaldocuments/frus1958-60v02/d218) (n.6: Eisenhower met briefly with representatives of 16 countries Oct. 14; Public Papers pp. 760–763). Remarks to the Heads of U.N. Delegations From New African Nations and Cyprus, [1960–61 Pub. Papers 760](https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=812) (Oct. 14, 1960). [FRUS 1958–60, XIV, doc. 34](https://history.state.gov/historicaldocuments/frus1958-60v14/d34) (editorial note). [[w.department-of-state-bulletin]], Nov. 14, 1960, 752 (Satterthwaite, Oct. 24: "Ten days ago I was present at the White House"; the reception for the chief delegates). See [[cal.1960-09-22.soviet-union]]. Names: Eisenhower, Satterthwaite.'
+    src:
+      c: 683c5844
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v02/d218: 1'
+        - 'https://www.govinfo.gov/content/pkg/PPP-1960-book1/pdf/PPP-1960-book1.pdf#page=812: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d34: 1'
+        - 'w.department-of-state-bulletin Nov. 14, 1960, 752: 2'
+    tags: [name:eisenhower-dwight-d, polity:ne, name:satterthwaite-joseph-c]
   - id: cal.1960-10-14.china-economy
     when: By Oct. 14
     date: '1960-10-14'
@@ -11555,8 +11576,14 @@ entries:
     when: Oct. 17
     date: '1960-10-17'
     thread: africa
-    c: Henderson, Deputy Under Secretary for Administration, sets out on a tour of west and central Africa, to Nov. 21, to discuss arrangements for U.S. representation there.
-    n: '[FRUS 1958–60, XIV, doc. 85](https://history.state.gov/historicaldocuments/frus1958-60v14/d85) (Henderson from Léopoldville, Nov. 19: since Oct. 19 the mission has visited thirteen countries formerly under French rule); [FRUS 1958–60, XIV, doc. 36](https://history.state.gov/historicaldocuments/frus1958-60v14/d36) n.1. Made public: FRUS 1958–60, XIV (1992). Names: Henderson. Check: the route and days.'
+    c: Henderson, Deputy Under Secretary for Administration, sets out on a tour of west and central Africa, to Nov. 21, to discuss arrangements for U.S. representation there.{1} A group of the Department's specialists goes with him, to speed the opening of the new posts.{2}
+    n: '[FRUS 1958–60, XIV, doc. 85](https://history.state.gov/historicaldocuments/frus1958-60v14/d85) (Henderson from Léopoldville, Nov. 19: since Oct. 19 the mission has visited thirteen countries formerly under French rule); [FRUS 1958–60, XIV, doc. 36](https://history.state.gov/historicaldocuments/frus1958-60v14/d36) n.1. [[w.department-of-state-bulletin]], Nov. 14, 1960, 754 (Satterthwaite, Oct. 24: Henderson, with a group of the Department''s specialists, "is visiting these capitals at the present time" to expedite the opening of the new posts; not the day he left or the end of the tour). [[w.department-of-state-bulletin]], Nov. 14, 1960, 754. Made public: FRUS 1958–60, XIV (1992). To check: [[w.department-of-state-bulletin]], Oct. 31, 1960, 702 (cited by [[w.department-of-state-bulletin]], Nov. 14, 1960, 754 n.5). Names: Henderson. Check: the route and days.'
+    src:
+      c: 3db61755
+      rows:
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d85: 1'
+        - 'https://history.state.gov/historicaldocuments/frus1958-60v14/d36: 1'
+        - 'w.department-of-state-bulletin Nov. 14, 1960, 754: 2'
     tags: [name:henderson-loy-w]
   - id: cal.1960-10-17.africa-4
     when: By Oct. 17
@@ -12490,6 +12517,15 @@ entries:
     thread: australia-new-zealand
     c: The United States and New Zealand continue in force by exchange of notes at Wellington the agreement of Dec. 24, 1958 on cooperation in scientific and logistical operations in Antarctica. In force Oct. 18.
     n: '[*Department of State Bulletin*, Nov. 14, 1960, 770](https://archive.org/details/departmentofstat4360unit/page/770/mode/1up) (the table of treaty actions; TIAS 4151).'
+  - id: cal.1960-10-18.testing
+    when: Oct. 18
+    date: '1960-10-18'
+    place: nyc
+    thread: testing
+    also: [united-nations]
+    c: In the General Assembly's First Committee the Soviet bloc argues at length against taking up all the disarmament items together, by Wadsworth's account next day.
+    n: '[*Department of State Bulletin*, Nov. 14, 1960, 762](https://archive.org/details/departmentofstat4360unit/page/762/mode/1up) (Wadsworth, Oct. 19: "the protracted struggle of the Soviet bloc yesterday against consideration of all disarmament items together"). Check: what the Committee decided and how it voted (the First Committee''s record). See [[cal.1960-10-13.testing]]. Names: Wadsworth.'
+    tags: [name:wadsworth-james-j]
   - id: cal.1960-10-19.cuba
     when: Oct. 19
     date: '1960-10-19'
@@ -13439,6 +13475,30 @@ entries:
     part_of: cal.1960-10-19.testing
     c: 'Wadsworth, for the United States, in the First Committee: the U.S. will keep to negotiation, as at the 10-nation committee the Soviet bloc left June 27 and at the Disarmament Commission of Aug. 16. With Italy and the United Kingdom it submits a draft resolution for general and complete disarmament under international control, resting on balance, inspection and verification, and stages. He renews the offer to stop making fissionable material for weapons and to transfer over 30,000 kilograms of weapons-grade uranium to peaceful use, and proposes limits on outer space, measures against surprise attack, and cuts of U.S. and Soviet forces to 2 million men each. The U.S. will not walk out of the Committee.'
     n: '[*Department of State Bulletin*, Nov. 14, 1960, 760–68](https://archive.org/details/departmentofstat4360unit/page/760/mode/1up) (the statement; U.S. delegation press release 3543, as-delivered text). The order: after [[cal.1960-10-19.testing-3]], [*Department of State Bulletin*, Nov. 14, 1960, 762](https://archive.org/details/departmentofstat4360unit/page/762/mode/1up) (Wadsworth answers "the statement we heard from the representative of the Soviet Union this morning"). Names: Wadsworth.'
+    tags: [name:wadsworth-james-j]
+  - id: cal.1960-10-19.testing-4
+    when: By Oct. 19
+    date: '1960-10-19'
+    place: nyc
+    thread: testing
+    also: [united-nations]
+    c: In the General Assembly's plenary debate the Rumanian representative calls the U.S. offer to stop producing fissionable material for weapons and to transfer over 30,000 kilograms of weapons-grade uranium to peaceful uses "an insignificant offer", by Wadsworth's account.
+    n: '[*Department of State Bulletin*, Nov. 14, 1960, 767](https://archive.org/details/departmentofstat4360unit/page/767/mode/1up) (Wadsworth in the First Committee, Oct. 19: "in the debate in the plenary Assembly"). Check: the day and the representative''s name (the Assembly''s record). See [[cal.1960-10-13.testing]]. Names: Wadsworth.'
+    tags: [name:wadsworth-james-j, polity:ro, ok:polity-tag]
+  - id: cal.1960-10-19.united-nations-2
+    when: By Oct. 19
+    date: '1960-10-19'
+    thread: united-nations
+    c: The United Nations is called a "spittoon"; Wadsworth, who regrets having heard it, names no speaker.
+    n: '[*Department of State Bulletin*, Nov. 14, 1960, 766](https://archive.org/details/departmentofstat4360unit/page/766/mode/1up) (Wadsworth in the First Committee, Oct. 19: "the other day"). Check: who said it, where and on what day. Names: Wadsworth.'
+    tags: [name:wadsworth-james-j]
+  - id: cal.1960-10-19.testing-5
+    when: By Oct. 19
+    date: '1960-10-19'
+    thread: testing
+    also: [united-nations]
+    c: The decision to discuss disarmament in the General Assembly's First Committee is said to have brought "peace closer to catastrophe"; Wadsworth, quoting it, names no speaker.
+    n: '[*Department of State Bulletin*, Nov. 14, 1960, 766](https://archive.org/details/departmentofstat4360unit/page/766/mode/1up) (Wadsworth in the First Committee, Oct. 19). Check: who said it, where and on what day. See [[cal.1960-10-13.testing]]. Names: Wadsworth.'
     tags: [name:wadsworth-james-j]
   - id: cal.1960-10-20.cuba
     when: Oct. 20
@@ -14400,6 +14460,13 @@ entries:
     also: [foreign-aid]
     c: The United States and Colombia, by exchange of notes at Washington, agree on investment guaranties authorized by section 413(b)(4)(B)(i) of the Mutual Security Act of 1954. The agreement enters into force when Colombia notifies approval by its National Congress.
     n: '[*Department of State Bulletin*, Nov. 14, 1960, 770](https://archive.org/details/departmentofstat4360unit/page/770/mode/1up) (the table of treaty actions; 68 Stat. 847; 22 U.S.C. 1933).'
+  - id: cal.1960-10-20.berlin-and-vienna-2
+    when: Oct. 20
+    date: '1960-10-20'
+    place: berlin
+    thread: berlin-and-vienna
+    c: Berlin celebrates the tenth anniversary of the dedication of the Freedom Bell.
+    n: '[*Department of State Bulletin*, Nov. 14, 1960, 751](https://archive.org/details/departmentofstat4360unit/page/751/mode/1up) (the headnote to Eisenhower''s letter to Brandt, Mayor of West Berlin: "ceremonies celebrating the 10th anniversary of the dedication of the Freedom Bell on October 20"). Check: what took place; and whether Oct. 20 is the day of the ceremonies or of the dedication, which the headnote''s words leave open.'
   - id: cal.1960-10-21.elections-1960
     when: Oct. 21
     date: '1960-10-21'
@@ -18980,6 +19047,14 @@ entries:
     thread: africa
     c: Eisenhower proclaims annual immigration quotas of 100 each for Mali, Nigeria and Senegal, adding them to Proclamation 3298 of June 3, 1959. The United States recognized Mali and Senegal de jure Sept. 24 and Nigeria, independent Oct. 1, on that day.
     n: '[*Department of State Bulletin*, Nov. 14, 1960, 757](https://archive.org/details/departmentofstat4360unit/page/757/mode/1up) (the White House announcement and the text of Proclamation No. 3376, release of Oct. 27). To check: Proclamation No. 3376, 25 Fed. Reg. 10387 (cited by the Bulletin, 757 n.1). Names: Eisenhower.'
+    tags: [name:eisenhower-dwight-d]
+  - id: cal.1960-10-27.health
+    when: Oct. 27
+    date: '1960-10-27'
+    place: washington
+    thread: health
+    c: Eisenhower proclaims the Secretary of the Treasury's finding that diampromide and phenampromide have an addiction-forming or addiction-sustaining liability similar to morphine, which makes them opiates under section 4731(g) of the Internal Revenue Code; in the public interest the finding takes effect at once (Proclamation 3377).
+    n: 'Proclamation 3377, [25 Fed. Reg. 10387](https://www.govinfo.gov/content/pkg/FR-1960-10-29/pdf/FR-1960-10-29.pdf#page=3) (Oct. 29, 1960; done Oct. 27, filed Oct. 28). Names: Eisenhower.'
     tags: [name:eisenhower-dwight-d]
   - id: cal.1960-10-28.elections-1960
     when: Oct. 28
