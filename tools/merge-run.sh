@@ -17,7 +17,7 @@ while IFS='|' read -r n notes; do
   if ! ./bib patch-check "$p" >/tmp/pc.$$ 2>&1 || grep -qE ': [1-9][0-9]* errors' /tmp/pc.$$; then
     echo "  SKIPPED (patch-check): $(grep -E 'errors' /tmp/pc.$$ | tail -1)" >>"$LOG"; continue
   fi
-  tools/withlock.sh bash -c "./bib merge --auto '$p' >/tmp/mg.$$ 2>&1; python3 tools/keepdups.py '$n'; git add -A lists inbox sources works; git commit -qm 'Merge $n' -m \"\$T\"" >>"$LOG" 2>&1
+  tools/withlock.sh bash -c "./bib merge --auto '$p' >/tmp/mg.$$ 2>&1; python3 tools/keepdups.py '$n'; git add -A lists sources works inbox/merged inbox/new-entries.tsv inbox/deferred.yaml '$p'; git commit -qm 'Merge $n' -m \"\$T\"" >>"$LOG" 2>&1
   grep -E 'error|Error' /tmp/mg.$$ | head -3 | sed 's/^/  /' >>"$LOG"
   ./bib conflicts 2>/dev/null | tail -1 | sed 's/^/  /' >>"$LOG"
 done < "$LIST"
