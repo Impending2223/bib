@@ -3,7 +3,7 @@
 
     python3 tools/workflow/nounflag.py            the table: each test's flags on trial A, and what it catches
 
-1. Proper nouns: the words of an entry's `c` (markup removed, accents and case folded after the test) that begin with
+1. Proper nouns and numbers: tools/bib/nouns.py (the merge's own). Proper nouns: the words of an entry's `c` (markup removed, accents and case folded after the test) that begin with
    a capital letter (a possessive 's dropped), less a short list of words that are capitalized only for their place in a sentence (The, In,
    He ...), the months and days, and single letters. "Common" proper nouns are the COMMON most frequent of them in
    the whole calendar (by the number of entries whose `c` has them: Kennedy, Soviet, United, States ...).
@@ -34,15 +34,9 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from bib import dupes, merge, store  # noqa: E402
+from bib.nouns import MONTHS, STOP, nouns, numbers, overlap  # noqa: E402,F401
 
 COMMON = 60
-STOP = set("""the a an in on at by for with after before his her their its it he she they this that these those both all
-some most many no not each one two three four five six seven eight nine ten if as of to from and or but when while
-where whether there here what which who whom whose why how than then so also only yet still once again among between
-under over into upon about against during without within through new first second third last next mr mrs dr gen
-general sir""".split())
-MONTHS = set("""january february march april may june july august september october november december jan feb mar apr
-jun jul aug sep sept oct nov dec monday tuesday wednesday thursday friday saturday sunday""".split())
 TRIAL = [("cal.1960-10-27.italy-2", "cal.1960-10-27.italy"),
          ("cal.1961-02-07.foreign-aid-2", "cal.1961-02-07.foreign-aid"),
          ("cal.1961-03-02.testing-2", "cal.1961-03-02.testing"),
@@ -50,25 +44,6 @@ TRIAL = [("cal.1960-10-27.italy-2", "cal.1960-10-27.italy"),
          ("cal.1961-02-08.congo-lumumba-2", "cal.1961-02-08.congo-lumumba"),
          ("cal.1961-02-09.congo-lumumba-3", "cal.1961-02-09.congo-lumumba-2"),
          ("cal.1961-02-09.congo-lumumba-4", "cal.1961-02-09.congo-lumumba-2")]
-
-
-MONTH_ABBR = r"(?:Jan|Feb|Mar|Apr|May|June|July|Aug|Sept|Oct|Nov|Dec)\.?"
-
-
-@functools.lru_cache(maxsize=None)
-def numbers(c, dates=True):
-    """STYLE 1a: the numbers of two digits or more in a line ('71'; '1,500' gives '1500'; a single digit is left
-    out). dates=False also leaves out a day after a month ('Feb. 14') and a year 1900-1999."""
-    t = merge.plain(str(c or ""))
-    if not dates:
-        t = re.sub(MONTH_ABBR + r"\s+\d{1,2}(?:[–-]\d{1,2})?\b", " ", t)
-    out = set()
-    for m in re.findall(r"\d[\d,.]*\d", t):
-        n = re.sub(r"[,.]", "", m)
-        if not dates and re.fullmatch(r"19\d\d", n):
-            continue
-        out.add(n)
-    return frozenset(out)
 
 
 @functools.lru_cache(maxsize=None)
@@ -81,26 +56,6 @@ def words(c):
         f = store.fold(w).lower()
         if f not in STOP:
             out.add(f)
-    return frozenset(out)
-
-
-def overlap(a, b):
-    """The share of the smaller set found in the other."""
-    return len(a & b) / max(1, min(len(a), len(b))) if a and b else 0.0
-
-
-@functools.lru_cache(maxsize=None)
-def nouns(c):
-    """STYLE 1: the folded proper nouns of a line."""
-    out = set()
-    for w in re.findall(r"[^\W\d_][\w'’.-]*", merge.plain(str(c or ""))):
-        w = re.sub(r"['’]s$", "", w).strip(".'’-")
-        if len(w) < 2 or not w[0].isupper():
-            continue
-        f = store.fold(w).lower()
-        if f in STOP or f in MONTHS:
-            continue
-        out.add(f)
     return frozenset(out)
 
 

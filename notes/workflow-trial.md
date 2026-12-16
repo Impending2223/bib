@@ -54,9 +54,17 @@ Each list, reader and audit together (tokens here are still the figure the syste
 
 The flag the merge writes (`tools/bib/merge.py`, `find_duplicates`: the same date, and the same thread or nearly the same words) was never tested against the 95% level set for `./bib dupes`. On the same 212 joined pairs it catches 90 (42.5%); `./bib dupes` catches 192 (90.6%) (`python3 tools/workflow/flags.py oldflag`). In this trial it raised 731 flags. The session settled them all as distinct acts without reading each pair, and that was wrong: the full comparison (below) found that 7 of them were real or probable duplicates. The 19 duplicates struck before the merge were struck by the readers and audits. Used at the merge in its place, `./bib dupes` would not raise fewer flags: on the 1,102 new February entries it would flag 572 at a level that catches as many joined pairs as the old flag (8), and 988 at a level that catches three in four (5) (`flags.py asflag`). It is a better search, not a better filter.
 
-### The flag narrowed, Dec. 16
+### The flag changed, Dec. 16
 
-On the owner's word of Dec. 16, 2026 ("narrow the merge flag and run the comparison. Immediate."), the merge now flags two calendar entries of one day only where their lines are nearly the same words (a ratio over 0.6). A shared thread alone no longer flags. Readers and audits go on finding duplicates before the merge. The full comparison is the check that nothing slips past them. Tests: `tests/unit/test_dupflag.py`; the golden `10-fields` lost the one flag of two month-dated entries of one thread (patch-check's own warning on that pair stays).
+On the owner's word of Dec. 16, 2026, the merge first flagged two calendar entries of one date only where their lines were nearly the same words. The full comparison then showed that this would have raised none of the 21 pairs it found, where the old flag had raised 9. On the owner's word later that morning ("make that the merge flag"), the merge now flags two entries of one date where at least half the proper nouns of the line with fewer are in the other, or they share a number of two digits or more, not a date or a year (`tools/bib/nouns.py`). Measured on trial A (`python3 tools/workflow/nounflag.py`):
+
+| Test (two entries of one date) | Pairs to read | Trial's same-day duplicates caught (of 7) | Earlier same-day joined pairs caught (of 153) |
+|---|---|---|---|
+| Old: the same thread, or nearly the same words | 2,736 | 7 | 92 |
+| Nearly the same words only | 60 | 0 | 8 |
+| Half the names shared, or a number (now the merge's) | 1,620 | 6 | 119 |
+
+The one trial pair it misses (the Committee of Principals, Mar. 2) shares no name or number with its partner. Tests: `tests/unit/test_dupflag.py`; the goldens `06-deferred` and `10-fields` gained the flags the new test raises.
 
 ## The full comparison (Dec. 16)
 
