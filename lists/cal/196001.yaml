@@ -13339,8 +13339,13 @@ entries:
     date: '1960-01-11'
     place: nice
     thread: space
-    c: Nice. The international space conference opens on Monday; the Soviet delegation, led by Prof. Blagonravov, takes part. Australian radio.
-    n: '"Sulian zai taipingyang fashe huojian shi weile zhengfu yuzhou" 〈苏联在太平洋发射火箭是为了征服宇宙〉 ("Soviet Rocket Launchings in the Pacific Are to Conquer Space"), [*Cankao xiaoxi* 参考消息, Jan. 16, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/16/4/), 4. Names: Blagonravov. Check: the conference''s name, which the page gives only as the international space conference.'
+    c: Nice. The international space conference opens on Monday; the Soviet delegation, led by Prof. Blagonravov, takes part. Australian radio.{1} Scientists of twenty countries discuss how best to make an accurate map of the Moon; many hold that life very unlike the Earth's may exist on other planets, especially Mars. AFP.{2} The Soviet delegates, most noticed for the Soviet lead, report on the photographs of the Moon's far side taken by the third Soviet satellite. UPI.{3}
+    n: '"Yixie kexuejia renwei: qita xingxing cunzai mouzhong shengming" 〈一些科学家认为：其他行星存在某种生命〉 ("Some Scientists Think Some Kind of Life Exists on Other Planets"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/), 4. "Sulian zai taipingyang fashe huojian shi weile zhengfu yuzhou" 〈苏联在太平洋发射火箭是为了征服宇宙〉 ("Soviet Rocket Launchings in the Pacific Are to Conquer Space"), [*Cankao xiaoxi* 参考消息, Jan. 16, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/16/4/), 4. Names: Blagonravov. Check: the conference''s name, which the page gives only as the international space conference.'
+    src:
+      c: afedd460
+      rows:
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/16/4/: 1'
+        - 'https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/: 2, 3'
     tags: [name:blagonravov-anatoli-a]
   - id: cal.1960-01-11.space-2
     when: Jan. 11
@@ -17203,6 +17208,53 @@ entries:
     also: [china-propaganda, press-and-broadcasting]
     c: Berlin. The East German SED's central organ, the fortnightly *Neuer Weg* 新路, in its first number of this year, reports that the Dietz publishing house is to publish a book titled "The Chinese People's Communes." Xinhua.
     n: '"De jiang chuban zhongguo renmin gongshe yishu" 〈德将出版「中国人民公社」一书〉 ("Germany Is to Publish the Book "The Chinese People''s Communes""), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4.'
+  - id: cal.1960-01-15.south-asia-3
+    when: Jan. 15
+    date: '1960-01-15'
+    place: bangalore
+    thread: south-asia
+    part_of: cal.1960-01-15.south-asia-6
+    c: Bangalore. Three members of the Congress Party's Subjects Committee, in speeches earlier in the sitting, propose that India open the door to military alliances, to meet the danger on its northern border. PTI.
+    n: '"Nihelu zai guodadang de huiyi shang shuo: bujiemeng zhengce shi yindu baogui caichan buneng gaibian" 〈尼赫鲁在国大党的会议上说：不结盟政策是印度宝贵财产不能改变〉 ("Nehru Says at a Congress Party Meeting: Nonalignment Is India''s Precious Possession and Cannot Be Changed"), [*Cankao xiaoxi* 参考消息, Jan. 17, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/17/2/), 2. The words: 早些时候 (2). See [[cal.1960-01-15.south-asia-6]]. Check: the three members'' names, which the page does not give; the hour of their speeches.'
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-01-15.south-asia-2
+          - cal.1960-01-15.south-asia
+          - cal.1960-01-15.south-asia-4
+          - cal.1960-01-15.south-asia-7
+          - cal.1960-01-15.south-asia-8
+          - cal.1960-01-15.south-asia-5
+        from: 2026-12-10-ckxx-19600118
+  - id: cal.1960-01-15.indonesia
+    when: Jan. 15
+    date: '1960-01-15'
+    thread: indonesia
+    c: 'At "Puwajiada" 普哇加达, on his tour of West Java, Subandrio warns the Chinese there that the Government will not answer for their fate: it will not help them to a livelihood hereafter. Those who resist, knowingly or not, will besides putting the People''s Republic''s Government in a hard place hurt only themselves, since the People''s Republic too wants friendly ties with Indonesia. He asks them to obey the regulations and help the officials carry them out. Indonesia, he says, is doing a revolution''s work, and every revolution, the Chinese one among them, needs sacrifice; the Government will help those who help its organs. Antara.'
+    n: '"Weixie huaqiao bing tiaobo huaqiao tong zuguo de guanxi" 〈威胁华侨并挑拨华侨同祖国的关系〉 ("Threatening the Overseas Chinese and Sowing Discord Between Them and Their Homeland"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. See [[cal.1960-01-12.indonesia-7]]. Names: Subandrio. Check: the place name in Latin letters, which the Chinese gives as 普哇加达.'
+    tags: [name:subandrio]
+  - id: cal.1960-01-15.indonesia-2
+    when: Jan. 15
+    date: '1960-01-15'
+    thread: indonesia
+    follows:
+      - cal.1960-01-15.indonesia
+    c: 'At "Jialaheng" 加拉横 Subandrio repeats the warning to several hundred Chinese, the second that day: no political activity that may strain relations between the Indonesian Government and the People''s Republic''s, no show of hostility. Antara.'
+    n: '"Weixie huaqiao bing tiaobo huaqiao tong zuguo de guanxi" 〈威胁华侨并挑拨华侨同祖国的关系〉 ("Threatening the Overseas Chinese and Sowing Discord Between Them and Their Homeland"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. Names: Subandrio. Check: the place name in Latin letters, which the Chinese gives as 加拉横.'
+    tags: [name:subandrio]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-01-15.indonesia
+        from: 2026-12-10-ckxx-19600118
+  - id: cal.1960-01-15.space
+    when: By Jan. 15
+    date: '1960-01-15'
+    place: nice
+    thread: space
+    c: 'Nice. Radio Australia: a Russian official at the Nice space conference says Russia is ready to launch instrumented rockets to Venus and Mars to look for life on the planets. A series of satellites will be sent up from earth, and new rockets to the moon. Professor Blagonravov of the Soviet Academy of Sciences says work on putting men in space has been under way.'
+    n: '"Diyijie guoji kongjian huiyi bimu" 〈第一届国际空间会议闭幕〉 ("First International Space Conference Closes"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/), 4. Names: Blagonravov. Check: the day of the remarks; whether they are those of [[cal.1960-01-13.space-2]].'
+    tags: [name:blagonravov-anatoli-a]
   - id: cal.1960-01-16.china-leadership
     when: Jan. 16
     date: '1960-01-16'
@@ -17690,6 +17742,110 @@ entries:
     c: '*Cankao xiaoxi* 参考消息 prints the fourth part of Jaquet-Francillon 雅盖—弗朗西荣''s "China Has Come to Africa," under its own heading: he grants China great influence in Morocco, says Moroccan readers are "so easily receptive" to the picture of China, and charges China with a "great psychological offensive" on the whole Maghreb. The part: the Arabic press selections he read came in fact only from the Moroccan Labor Federation''s daily at Rabat, which each week prints one or several pieces on China and nearly every Xinhua cable, and unsigned features that he says are edited from favorable pieces in French papers; a British diplomat tells him Peking seems taken by surprise at the opening; Peking radio has broadcast daily in Arabic to North Africa since Sept. 1; a cyclostyled paper, "Five-Year Plan in Two Years," has gone secretly among Moroccan intellectuals and unionists for three months; Ben Barka went to Peking in October and the former premier Balafrej on Nov. 10; Xinhua''s Rabat man, a Mr. Wang, is said to be negotiating with the new Moroccan Arab news agency, which began on Dec. 19, to put Xinhua''s news on its teleprinter network.'
     n: '"Yagai-fulangxirong: zhongguo laidaole feizhou (xu san)" 〈雅盖─弗郎西荣：「中国来到了非洲」（续三）〉 ("Jaquet-Francillon: "China Has Come to Africa" (Continued, III)"), [*Cankao xiaoxi* 参考消息, Jan. 16, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/16/1/), 1. See [[cal.1960-01-15.africa-algeria-morocco]]. Names: Ben Barka. Check: the spelling of the names, which the Chinese gives as 雅盖─弗朗西荣, 本巴尔卡 and 贝拉弗里杰.'
     tags: [name:ben-barka-mehdi]
+  - id: cal.1960-01-16.indonesia
+    when: Jan. 16
+    date: '1960-01-16'
+    place: jakarta
+    thread: indonesia
+    c: Jakarta. Subandrio and the Foreign Ministry party, with Col. "Kesaxi" 科沙西, commander of the Third Military Region, return from a five-day tour of West Java. They have inspected 35 camps for aliens, Chinese, Pakistani and Arab. Antara.
+    n: '"Weixie huaqiao bing tiaobo huaqiao tong zuguo de guanxi" 〈威胁华侨并挑拨华侨同祖国的关系〉 ("Threatening the Overseas Chinese and Sowing Discord Between Them and Their Homeland"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. Names: Subandrio. Check: the colonel''s name in Latin letters (perhaps Kosasih), as at [[cal.1960-01-12.indonesia-4]].'
+    tags: [name:subandrio]
+  - id: cal.1960-01-16.indonesia-2
+    when: Jan. 16
+    date: '1960-01-16'
+    thread: indonesia
+    follows:
+      - cal.1960-01-16.indonesia
+    c: At the end of the tour Col. "Kesaxi" 科沙西, asked by a foreign newspaper reporter, says it can be seen from the tour that a group of people have been forced to follow the instructions of certain outside persons and accept their aid. He has no firm proof, but signs he saw on the tour lead him to this. Antara.
+    n: '"Weixie huaqiao bing tiaobo huaqiao tong zuguo de guanxi" 〈威胁华侨并挑拨华侨同祖国的关系〉 ("Threatening the Overseas Chinese and Sowing Discord Between Them and Their Homeland"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. The words: 在这次视察旅行结束的时候 (1). Check: the colonel''s name in Latin letters (perhaps Kosasih).'
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-01-16.indonesia
+        from: 2026-12-10-ckxx-19600118
+  - id: cal.1960-01-16.south-asia-4
+    when: Jan. 16
+    date: '1960-01-16'
+    place: bangalore
+    thread: south-asia
+    c: 'Bangalore. Nehru, in the debate on the border resolution, urges Indians to prepare in every way for the grave situation the border dispute has made, which "will not soon subside." The Subjects Committee has passed the draft resolution backing the Government''s China policy and calling on the people to meet the challenge "with unity, dignity and strength." India and China, he says, are both great and proud and will not take insult from each other. He rejects as impossible a scheme of "cooperative defense" put by a Congress member. Of Khrushchev''s talk of a fantastic new weapon: the Soviet Union and the United States already have enough to destroy us all, and such arms spread to many countries would be a grave danger. War has come to concern technicians and scientists more than soldiers in uniform; if India''s integrity is attacked it will resist whatever follows. PTI.'
+    n: '"Zai yindu guodadang huiyi shang nihelu shengcheng zhongyin bianjie wenti buhui henkuai pingxi" 〈在印度国大党会议上尼赫鲁声称中印边界问题「不会很快平息」〉 ("At the Indian Congress Party Session Nehru Declares the Sino-Indian Border Question "Will Not Soon Subside""), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. See [[cal.1960-01-15.south-asia-6]]. Names: Nehru, Khrushchev. Check: whether this is the Subjects Committee sitting of [[cal.1960-01-15.south-asia-6]] or a later one.'
+    tags: [name:nehru-jawaharlal, name:khrushchev-nikita-s]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-01-16.south-asia
+          - cal.1960-01-16.south-asia-2
+          - cal.1960-01-16.south-asia-3
+          - cal.1960-01-16.south-asia-5
+          - cal.1960-01-16.south-asia-6
+          - cal.1960-01-16.south-asia-7
+          - cal.1960-01-16.south-asia-8
+          - cal.1960-01-16.south-asia-9
+        from: 2026-12-10-ckxx-19600118
+  - id: cal.1960-01-16.vietnam-saigon
+    when: Jan. 16
+    date: '1960-01-16'
+    place: taipei
+    thread: vietnam-saigon
+    c: Taipei. Ngô Đình Diệm attends a banquet that evening given by Vice President Chen Cheng. Chen says China and Vietnam will bring more "in the same boat" spirit to cooperation, for the unification and development of each and for the security and freedom of Asia and the world. Diệm says he is glad to have come, has gained from his talks with the Government's heads, and finds the Government's success here worth Vietnam's following. CNA.
+    n: '"Jiangjieshi he wutingyan juxing mimi huitan/ chencheng jiaorang tong wutingyan tongzhougongji" 〈蒋介石和吴庭艳举行秘密会谈/陈诚叫嚷同吴庭艳「同舟共济」〉 ("Chiang Kai-shek and Ngo Dinh Diem Hold Secret Talks / Chen Cheng Shouts of "Being in the Same Boat" With Ngo Dinh Diem"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. The words: 今日晚 (1). See [[cal.1960-01-15.vietnam-saigon-2]]. Names: Diệm, Chen Cheng.'
+    tags: [name:ngo-dinh-diem, name:chen-cheng]
+    time_range:
+      - 1960-01-16T11:00Z
+      - 1960-01-16T14:00Z
+    time_band: evening
+    time_zone: Asia/Taipei
+    range_basis: record
+  - id: cal.1960-01-16.japan-and-korea-treaty-5
+    when: Jan. 16
+    date: '1960-01-16'
+    place: tokyo
+    thread: japan-and-korea-treaty
+    c: Tokyo. Matsuda Takechiyo 松田竹千代, the Minister of Education, says he will order the national universities to expel the students who took part, the night before and that morning, in the effort to stop Kishi's flight to the United States. CNA.
+    n: '"Lutoushe xuanchuan anxinjie fangmei shi rimei guanxi de zhuanzhedian" 〈路透社宣传岸信介访美是日美关系的「转折点」〉 ("Reuters Plays Up Kishi''s Visit to the U.S. as a "Turning Point" in Japan-U.S. Relations"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. See [[cal.1960-01-16.japan-and-korea-treaty-3]]. Names: Kishi. Check: the minister''s name in Latin letters (perhaps Matsuda Takechiyo, the Education Minister of that cabinet).'
+    tags: [name:kishi-nobusuke, ok:fields-time]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-01-16.japan-and-korea-treaty
+          - cal.1960-01-16.japan-and-korea-treaty-2
+          - cal.1960-01-16.japan-and-korea-treaty-3
+          - cal.1960-01-16.japan-and-korea-treaty-4
+          - cal.1960-01-16.japan-and-korea-treaty-8
+          - cal.1960-01-16.japan-and-korea-treaty-7
+        from: 2026-12-10-ckxx-19600118
+  - id: cal.1960-01-16.japan-and-korea-treaty-6
+    when: Jan. 16
+    date: '1960-01-16'
+    place: tokyo
+    thread: japan-and-korea-treaty
+    c: Tokyo. Before the morning demonstration a student group among the airport agitators clashes with a rightist student group; some are hurt. CNA.
+    n: '"Lutoushe xuanchuan anxinjie fangmei shi rimei guanxi de zhuanzhedian" 〈路透社宣传岸信介访美是日美关系的「转折点」〉 ("Reuters Plays Up Kishi''s Visit to the U.S. as a "Turning Point" in Japan-U.S. Relations"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. The words: 今晨示威运动举行前 (2). See [[cal.1960-01-16.japan-and-korea-treaty-3]]. Check: the hour of the clash.'
+    tags: [ok:fields-time]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-01-16.japan-and-korea-treaty
+          - cal.1960-01-16.japan-and-korea-treaty-2
+          - cal.1960-01-16.japan-and-korea-treaty-3
+          - cal.1960-01-16.japan-and-korea-treaty-4
+          - cal.1960-01-16.japan-and-korea-treaty-8
+          - cal.1960-01-16.japan-and-korea-treaty-7
+          - cal.1960-01-16.japan-and-korea-treaty-5
+        from: 2026-12-10-ckxx-19600118
+  - id: cal.1960-01-16.space
+    when: Jan. 16
+    date: '1960-01-16'
+    place: nice
+    thread: space
+    c: 'Nice. The Committee on Space Research ends its week-long conference. It adopts resolutions asking more exchange of space-science material and agrees that the "space alert" centers at Washington, Moscow, Tokyo and Darmstadt and the world data centers at Washington, Moscow, Tokyo and Slough go on. It decides to hold an international rocket-launch week, Sept. 16–22, 1960, to study at altitudes to 30 km the temperature, pressure, wind and electron density of the ionosphere, ultraviolet and X-ray intensity in solar radiation, cosmic rays and magnetic fields. Countries taking part: Argentina, Australia, Belgium, Canada, France, West Germany, Italy, India, Japan, the Netherlands, Spain, Sweden, Switzerland, Nationalist China, South Africa, Britain, the United States and the USSR. USIS, Reuters.'
+    n: '"Diyijie guoji kongjian huiyi bimu" 〈第一届国际空间会议闭幕〉 ("First International Space Conference Closes"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/), 4. Check: the committee''s dates of meeting; the number of participating countries; that the launch week was held.'
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-01-16.space-2
+        from: 2026-12-10-ckxx-19600118
   - id: cal.1960-01-17.china-leadership
     when: Jan. 17
     date: '1960-01-17'
@@ -18051,6 +18207,57 @@ entries:
     c: '*Cankao xiaoxi* 参考消息 prints the fifth part of Jaquet-Francillon 雅盖—弗朗西荣''s "China Has Come to Africa," under its own heading: whether or not the "offensive" is about to begin, China has for nearly three years quietly and effectively laid the base of its influence in Morocco. Its heralds are the foreign-trade ministry''s emissaries, as in Southeast Asia: a seven-man trade mission under Qi Weili 齐维礼 reached Rabat in Feb. 1957, and the first trade agreement was signed on Oct. 1, 1957. China takes part each year in the Casablanca fair. Ambassador Bai Ren 白认 presented his credentials to King Mohamed V on Apr. 29, 1959; at the Embassy''s reception of Oct. 1 for the tenth anniversary of the People''s Republic more than twenty Chinese officials received the guests, who had thought there were only four. The writer says they live as monks in the villa, learn Arabic and French, and travel a great deal; Bai Ren''s first call was on the FLN''s representatives. He asks whether China''s influence will meet the Maghreb''s Islamic character and individualism, and says that in Africa Peking turns more to the young black states. He left Casablanca on the evening of Nov. 18 for Conakry, following Bai Ren''s trail: the Ambassador had disappeared fifteen days after reaching Rabat in the spring, for two weeks in Guinea''s capital.'
     n: '"Yagai-fulangxirong: zhongguo laidaole feizhou (xu si)" 〈雅盖─弗朗西荣：「中国来到了非洲」（续四）〉 ("Jaquet-Francillon: "China Has Come to Africa" (Continued, IV)"), [*Cankao xiaoxi* 参考消息, Jan. 17, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/17/1/), 1. See [[cal.1960-01-16.africa-algeria-morocco]]. Names: Mohamed V.'
     tags: [name:mohamed-v]
+  - id: cal.1960-01-17.south-asia-2
+    when: Jan. 17
+    date: '1960-01-17'
+    place: patna
+    thread: south-asia
+    c: Patna. Koirala, the Nepalese Prime Minister, and Upadhyaya, his Home Minister, land at the airport that afternoon from Kathmandu; over 50,000 people give them a warm welcome. Koirala is to stay twelve days in India, with his wife, his son Prakash Koirala and Brig. Khatri 哈特里, chief of military operations. He says that India and Nepal, though two countries, face like problems and meet them in like ways, a bond that unites them. PTI.
+    n: '"Nipoer shouxiang dao yindu fangwen" 〈尼泊尔首相到印度访问〉 ("Nepal''s Prime Minister Visits India"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/2/), 2. The words: 今天下午 (2). Reuters, Kathmandu, Jan. 17, has him leave Kathmandu that day for a two-week visit: "Ni shouxiang zai yin zhongshen zhongguo meiyou shenru nipoer biaoshi meiyou biyao tongyin dijie fangyutiaoyue" 〈尼首相在印重申中国没有「渗入」尼泊尔表示没有必要同印缔结「防御条约」〉 ("Nepal''s Prime Minister in India Repeats That China Has Not "Infiltrated" Nepal and Says There Is No Need for a "Defense Treaty" With India"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. Names: Koirala. Check: Upadhyaya and Khatri in full, and the brigadier''s name in Latin letters; twelve days (PTI) against two weeks (Reuters).'
+    tags: [name:koirala-bisweswar-prasad, ok:fields-place]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-01-17.south-asia
+          - cal.1960-01-17.south-asia-3
+          - cal.1960-01-17.south-asia-4
+          - cal.1960-01-17.south-asia-5
+          - cal.1960-01-17.south-asia-6
+        from: 2026-12-10-ckxx-19600118
+    time_range:
+      - 1960-01-17T06:30Z
+      - 1960-01-17T12:30Z
+    time_band: afternoon
+    time_zone: Asia/Kolkata
+    range_basis: record
+  - id: cal.1960-01-17.vietnam-saigon
+    when: Jan. 17
+    date: '1960-01-17'
+    thread: vietnam-saigon
+    c: After dinner Chiang Kai-shek and Ngô Đình Diệm hold an unscheduled talk, kept confidential; officials refuse any details. U.S. Armed Forces Far East Network.
+    n: '"Jiangjieshi he wutingyan juxing mimi huitan/ chencheng jiaorang tong wutingyan tongzhougongji" 〈蒋介石和吴庭艳举行秘密会谈/陈诚叫嚷同吴庭艳「同舟共济」〉 ("Chiang Kai-shek and Ngo Dinh Diem Hold Secret Talks / Chen Cheng Shouts of "Being in the Same Boat" With Ngo Dinh Diem"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. The words: 昨晚在晚餐以后 (1). See [[cal.1960-01-15.vietnam-saigon-2]]. Names: Chiang Kai-shek, Diệm. Check: the place, which the page does not give.'
+    tags: [name:chiang-kai-shek, name:ngo-dinh-diem]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-01-17.vietnam-saigon-2
+          - cal.1960-01-17.vietnam-saigon-3
+          - cal.1960-01-17.vietnam-saigon-4
+          - cal.1960-01-17.vietnam-saigon-5
+        from: 2026-12-10-ckxx-19600118
+    time_range:
+      - 1960-01-17T11:00Z
+      - 1960-01-17T14:00Z
+    time_band: evening
+    time_zone: Asia/Taipei
+    range_basis: record
+  - id: cal.1960-01-17.space
+    when: By Jan. 17
+    date: '1960-01-17'
+    place: nice
+    thread: space
+    c: 'Nice. Reuters: delegates to the five-day space conference say a Soviet report on the technique of the third Soviet moon rocket persuades them the Russians can soon launch a rocket with a braking device that will land on the moon "safely." Soviet delegates tell newsmen that unmanned rockets to Mars and Venus are possible in the "near future" and men to another planet in the "not distant future," but neither this year; the best conditions for a Mars launch fall in September 1960.'
+    n: '"Diyijie guoji kongjian huiyi bimu" 〈第一届国际空间会议闭幕〉 ("First International Space Conference Closes"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/4/), 4. See [[cal.1960-01-11.space]]. Check: the day of the Soviet delegates'' remarks to the press; whether the report was made on Jan. 11 or later.'
   - id: cal.1960-01-18.economy
     when: Jan. 18
     date: '1960-01-18'
@@ -18753,6 +18960,36 @@ entries:
     thread: cyprus
     c: 'London. AFP: British authorities say that the elections to the Cypriot parliament, set for the first half of February, are put off; the new date is not yet fixed.'
     n: '"Saipulusi wenti huiyi wu jieguo er san" 〈「塞浦路斯问题会议」无结果而散〉 (""Cyprus Conference" Ends Without Result"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/3/), 3.'
+  - id: cal.1960-01-18.south-asia-4
+    when: Jan. 18
+    date: '1960-01-18'
+    place: patna
+    thread: south-asia
+    also: [china-foreign]
+    c: Patna. Koirala tells reporters he knows of no Chinese infiltration into Nepal. Asked at Patna airport, before leaving for Jamshedpur, whether he feels India and Nepal need a joint defense treaty, he says, "There is no need to conclude a defense treaty." Asked whether Nepal means to mediate between India and China, he says, "It is for them to settle it. We do not intend to mediate." PTI.
+    n: '"Ni shouxiang zai yin zhongshen zhongguo meiyou shenru nipoer biaoshi meiyou biyao tongyin dijie fangyutiaoyue" 〈尼首相在印重申中国没有「渗入」尼泊尔表示没有必要同印缔结「防御条约」〉 ("Nepal''s Prime Minister in India Repeats That China Has Not "Infiltrated" Nepal and Says There Is No Need for a "Defense Treaty" With India"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/2/), 2. See [[cal.1960-01-17.south-asia-2]]. Names: Koirala.'
+    tags: [name:koirala-bisweswar-prasad]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-01-18.south-asia
+          - cal.1960-01-18.south-asia-2
+          - cal.1960-01-18.south-asia-3
+        from: 2026-12-10-ckxx-19600118
+  - id: cal.1960-01-18.indonesia
+    when: Jan. 18
+    date: '1960-01-18'
+    place: jakarta
+    thread: indonesia
+    also: [china-foreign, press-and-broadcasting]
+    c: Jakarta. The *Indonesian Torch* 印度尼西亚火炬报, in an editorial "The Voice of a Sovereign State," says it wholly backs Subandrio's warning of last Friday that Indonesia's Chinese must not engage in political activity, and his word that the Government does not answer for aliens who defy its instructions and regulations. His words, it says, reflect "a sovereign government with national honor"; the warning is just for every alien who wishes to live in Indonesia, and the Government and people will treat "reasonably" those who live quietly. Xinhua.
+    n: '"Yindunixiya huojubao: jiaorang subandeliyue tanhua shi jinggao huaqiao" 〈「印度尼西亚火炬报」：叫嚷苏班德里约谈话是「警告」华侨〉 (""Indonesian Torch": Shouts That Subandrio''s Talk Is a "Warning" to the Overseas Chinese"), [*Cankao xiaoxi* 参考消息, Jan. 20, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/20/1/), 1. See [[cal.1960-01-15.indonesia]]. Names: Subandrio.'
+    tags: [name:subandrio]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-01-18.indonesia-2
+        from: 2026-12-10-ckxx-19600118
   - id: cal.1960-01-19.japan-and-korea
     when: Jan. 19
     date: '1960-01-19'
@@ -19584,6 +19821,20 @@ entries:
     also: [press-and-broadcasting]
     c: '"Bosuwen" 波素文, head of the Netherlands Communist Party''s delegation to China''s tenth National Day, back home, writes a series of articles on his visit in the party''s *De Waarheid* 真理报: "everything is moving, everything leaping forward"; the people''s commune is "a solid base of socialist construction," born not as a miracle but as the necessary outcome of the Party''s general line and the Great Leap of 1958.'
     n: '"Hegong daibiaotuan tuanzhang tan fanghua guangan: zhongguo renmin zheng benfu canlan de weilai" 〈荷共代表团团长谈访华观感：中国人民正奔赴灿烂的未来〉 ("Head of the Dutch Communist Delegation on His Visit to China: The Chinese People Are Racing Toward a Bright Future"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/4/), 4. Check: the day of the articles, which the page does not give (perhaps late 1959, before the span); his name in Latin letters.'
+  - id: cal.1960-01-19.africa-2
+    when: Jan. 19
+    date: '1960-01-19'
+    place: peking
+    thread: africa
+    also: [china-foreign, press-and-broadcasting]
+    c: '*Cankao xiaoxi* 参考消息 prints the sixth part of Jaquet-Francillon 雅盖—弗朗西荣''s "China Has Come to Africa": in Guinea whites talk of "invisible Chinese," experts said to have come to villages, though he met none and judges that no one represents Peking there. Sékou Touré tells him African peoples feel boundless sympathy, "I may say admiration," for China; "Kamala Dawuda" 卡马拉·达乌达, the Guinean Democratic Party''s standing secretary, objects when he calls China "underdeveloped," saying China has achieved so much it can no longer be so called.'
+    n: '"Yagai-fulangxirong: zhongguo laidaole feizhou (xuwu)" 〈雅盖─弗朗西荣：「中国来到了非洲」（续五）〉 ("Jaquet-Francillon: "China Has Come to Africa" (Continued, V)"), [*Cankao xiaoxi* 参考消息, Jan. 19, 1960](https://cn.govopendata.com/cankaoxiaoxi/1960/01/19/1/), 1. See [[cal.1960-01-16.africa-algeria-morocco]]. Names: Touré. Check: the secretary''s name in Latin letters.'
+    tags: [name:toure-ahmed-sekou]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1960-01-19.africa
+        from: 2026-12-10-ckxx-19600118
   - id: cal.1960-01-20.economy
     when: Jan. 20
     date: '1960-01-20'
