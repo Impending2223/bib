@@ -452,12 +452,15 @@ def state(e):
     from . import vis
     us = claims.units(e.get("c") or "")
     rows = claims.resolve(e)
+    pub = claims.public_rows(e)
     rules = vis.rulings(e)
     out = []
     for i in range(len(us)):
         L = claims.LETTERS[i]
         srcs = sorted({(r.rsplit(": ", 1)[0], "?" if u == "?" else "") for r, k, key, pin, note, u, item in rows
-                       if u == "?" or (u is not None and L in u)})      # a row listed twice is one source
+                       if u == "?" or (u is not None and L in u)} |    # a row listed twice is one source
+                      {(r.rsplit(": ", 1)[0], "?" if u == "?" else "") for r, _, _, u, _ in pub
+                       if u == "?" or (u is not None and L in u)})      # "Made public" by part (claims STYLE 10)
         rl = sorted((r["kind"], tuple(sorted(r["pols"])), r["date"] or "") for r in rules
                     if r["units"] is None or L in r["units"])
         vs = sorted((str(v.get("witness")), str(v.get("reads")), str(v.get("at"))) for v in e.get("variants") or []

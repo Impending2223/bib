@@ -57,6 +57,19 @@ STYLE
     footnote here"), never all; a reader's map says otherwise where it should. The label stays the item's head
     (note_labels). An item that only points to a themed list's section, "(Viet. II.I.3)", is no source: it goes
     with the note's other sentences (is_xref).
+10. "Made public:" by part (C28; ruling 79 (2); the Li 2g audit, Dec. 10, 2026). The note's "Made public:" is no
+    source (STYLE 5), and by default its date stands for the whole line. A row of the stored map that opens "Made
+    public" ties it to parts, as a source's row does: `Made public (the word to Chen Yun): 3` names the sentence
+    whose label (its parenthesis, or the words after "Made public, ") opens with those words; `Made public: Mao's
+    words on factions: 15` names the item (an item of the sentence, split at its semicolons) that opens with them;
+    `Made public: 2` names every "Made public:" item no other row names. An item's own row wins over its
+    sentence's, and that over the bare one; an item no row names stays the whole line's. The row is written with
+    the `src` op and `on:` the part's words (addops.py, STYLE 9), so the part is cut where it must be. It is no
+    source: resolve() leaves it out (the footnotes, the witnesses and the stemma never see it); public_units() reads
+    it for the visibility (vis.py, STYLE 1). problems(): a row naming no sentence or item of the note, or more
+    than one, or `?` or a field, is an error; a note giving a sentence a label in parentheses, or naming an act
+    before its year ("Mao's words on factions, 1994 (...)"), with no such row is counted (a warning: its date
+    stands for the whole line until a reader ties it).
 """
 import collections
 import hashlib
@@ -200,7 +213,117 @@ def parse_row(row):
     t = re.match(r'^"(.+)"$', src)
     if t:
         return ("text", t.group(1), None, None, spec)
+    p = PUBLIC_ROW.match(src)                           # "Made public:" tied to parts (STYLE 10): no source
+    if p:
+        return ("public", p.group("label"), p.group("item"), None, spec)
     return None
+
+
+# STYLE 10: a row's source naming a "Made public:" sentence by its label, an item by its first words, or every item
+PUBLIC_ROW = re.compile(r"^Made public(?: \((?P<label>.+)\)|: (?P<item>.+))?$")
+# a "Made public" sentence's head: its label in parentheses, or after a comma, then the colon (STYLE 10)
+PUBLIC_HEAD = re.compile(r"^Made public(?: \((?P<paren>(?:[^()]|\([^()]*\))*)\)|, (?P<comma>[^:;()\[\]]{1,80}?))?:\s+")
+
+
+def _fold(s):
+    return " ".join(str(s or "").replace("’", "'").split())
+
+
+def public_items(n):
+    """The note's "Made public:" items (STYLE 10), in order: [(the sentence's number, its label or None, the item)].
+    A sentence is split at its semicolons outside brackets and parentheses (notemerge.items). A label in parentheses
+    is the part's ("Made public (the word to Chen Yun):"); one after a comma may be ("Made public, the telegram:") or
+    may not ("Made public, in part:"): public_untied counts only the first."""
+    from .notemerge import items
+    out = []
+    k = -1
+    for s in note_parts(n)[1]:
+        if not s.startswith("Made public"):
+            continue
+        k += 1
+        m = PUBLIC_HEAD.match(s)
+        if m:
+            label, body = m.group("paren") or m.group("comma"), s[m.end():]
+        else:                                            # an odd head ("Made public in China:"): to its first colon
+            label, body = None, re.sub(r"^Made public[^:]*:\s*", "", s)
+        for it in items(body.rstrip(".")):
+            if it.strip():
+                out.append((k, label, it.strip()))
+    return out
+
+
+def _public_hits(its, label, words):
+    """The indices of the items a public row names (STYLE 10)."""
+    if words is not None:
+        w = _fold(words)
+        return [i for i, (_, _, it) in enumerate(its) if _fold(it).startswith(w)]
+    if label is not None:
+        lab = _fold(label)
+        ks = sorted({k for k, l, _ in its if l is not None and _fold(l).startswith(lab)})
+        if len(ks) != 1:
+            return [None] * len(ks)                      # none, or more than one sentence: problems() says so
+        return [i for i, (k, _, _) in enumerate(its) if k == ks[0]]
+    return list(range(len(its)))
+
+
+def public_rows(e):
+    """The stored map's "Made public" rows (STYLE 10): [(row, label, words, units: a set of letters, '?' or None,
+    [the indices of the items it names into public_items])]."""
+    rows = (e.get("src") or {}).get("rows") if isinstance(e.get("src"), dict) else None
+    out = []
+    if not rows:
+        return out
+    its = public_items(e.get("n"))
+    n_units = len(units(e.get("c") or ""))
+    for r in rows:
+        p = parse_row(r)
+        if not p or p[0] != "public":
+            continue
+        _, label, words, _, spec = p
+        u = parse_target(spec, e) if NUMBERED.match(spec) else parse_units(spec, n_units)
+        out.append((r, label, words, u, _public_hits(its, label, words)))
+    return out
+
+
+def public_units(e):
+    """For each item of public_items: the letters of the units its date stands for, or None (the whole line):
+    an item's own row, else its sentence's, else a bare row (STYLE 10). Rows that do not resolve are left out."""
+    its = public_items(e.get("n"))
+    got = [[None, None, None] for _ in its]             # (item's own, the sentence's, the bare row's)
+    for r, label, words, u, hits in public_rows(e):
+        if not isinstance(u, set) or not u or any(h is None for h in hits) or (words is not None and len(hits) != 1):
+            continue
+        u = {x for x in u if x not in FIELDS}
+        rank = 0 if words is not None else 1 if label is not None else 2
+        for i in hits:
+            got[i][rank] = (got[i][rank] or set()) | u
+    return [next((g for g in x if g), None) for x in got]
+
+
+def public_untied(e):
+    """Whether the note's "Made public:" names a part (a sentence's label in parentheses, or an item that names its
+    act before its year, DESCRIBED) and no map row ties any of it (STYLE 10): its date then stands for the whole
+    line."""
+    its = public_items(e.get("n"))
+    if not its or any(u is not None for u in public_units(e)):
+        return False
+    heads = [s for s in note_parts(e.get("n"))[1] if s.startswith("Made public")]
+    if any(m and m.group("paren") for m in map(PUBLIC_HEAD.match, heads)):
+        return True
+    return any(_described(it) for _, _, it in its)
+
+
+# An item that names its act before its year and the cite ("Mao's words on factions, 1994 ([[w.x]], 471)"): STYLE 10
+DESCRIBED = re.compile(r"^(?!(?:in [^,;]{2,40}|elsewhere|abroad|on the mainland),)(?P<act>[^\[\]*()]{3,120}?), "
+                       r"(?:19|20)\d\d \(")
+
+
+def _described(item):
+    m = DESCRIBED.match(item)                           # not a printing's extent ("the text in full, 2023 (...)")
+    if m and re.match(r"(?:the (?:full )?text|the rest|the whole|in part|in full)\b", m.group("act")):
+        return False
+    return bool(m) and not re.search(r"\b(?:Jan|Feb|Mar|Apr|May|June|July|Aug|Sept|Oct|Nov|Dec)\.? \d{1,2}$|\d$",
+                                     m.group("act"))
 
 
 OWN_SENTENCE = re.compile(r" (?=(?:To check: |Names: |See \[\[|Check: ))")
@@ -366,6 +489,8 @@ def resolve(e, cards=None):
             out.append((r, None, None, None, None, None, None))
             continue
         kind, key, pin, note, spec = p
+        if kind == "public":                   # "Made public:" tied to parts: no source (STYLE 10; public_rows)
+            continue
         u = parse_target(spec, e) if NUMBERED.match(spec) else parse_units(spec, n_units)
         if kind in ("card", "via") and len(all_.get(("card", key)) or []) > 1 and pin:
             want = _pages(pin)                 # a card cited twice (two issues of a periodical): the item whose pages
@@ -409,7 +534,10 @@ def problems(series):
     `./bib claims stats`."""
     errors, counts = [], collections.Counter()
     reg = register(series)
+    untied = []
     for _, e in calendar(series):
+        if "Made public" in (e.get("n") or "") and public_untied(e):
+            untied.append(e["id"])
         if e.get("src") is not None:
             src = e["src"]
             if not isinstance(src, dict) or not isinstance(src.get("rows"), list) or set(src) - {"c", "rows"}:
@@ -452,6 +580,8 @@ def problems(series):
                 cover |= u
         if set(letters(n_units)) - cover:
             counts["uncovered"] += 1
+        for msg in public_problems(e, n_units):
+            errors.append((e["id"], msg))
         mapped = {(k, key) for _, k, key, *_ in resolve(e) if k}
         for it in note_parts(e.get("n"))[0]:
             m = CARD_ITEM.match(it.strip()) or re.match(r"^[a-z][^\[\]();]{0,40}, (\[\[w\.[^\]|]+\]\])$", it.strip())
@@ -472,7 +602,33 @@ def problems(series):
     for k in ("stale", "unrowed", "uncovered", "unmapped"):
         if counts[k]:
             warns.append(("lists/cal/", f"{counts[k]} {words[k]}"))
+    if untied:
+        warns.append(("lists/cal/", f"{len(untied)} entries whose \"Made public:\" names a part (a label, or an act "
+                                    "named before its year) with no map row tying it to its part, so its date stands "
+                                    f"for the whole line (STYLE 10; e.g. {', '.join(untied[:3])})"))
     return errors, warns
+
+
+def public_problems(e, n_units=None):
+    """The stored map's "Made public" rows that do nothing (STYLE 10), as messages."""
+    out = []
+    if n_units is None:
+        n_units = len(units(e.get("c") or ""))
+    for r, label, words, u, hits in public_rows(e):
+        if not hits or any(h is None for h in hits):
+            what = f"no sentence labelled ({label})" if label is not None else \
+                f"no item opening {words!r}" if words is not None else "no item"
+            many = "more than one sentence whose label opens so: quote more of it" if hits else \
+                f"{what} among the note's \"Made public:\""
+            out.append(f"src row names {many}: {r!r}")
+        elif words is not None and len(hits) > 1:
+            out.append(f"src row names more than one \"Made public:\" item opening so: quote more of it: {r!r}")
+        if u == "?" or (isinstance(u, set) and u & set(FIELDS)):
+            out.append(f"src row ties \"Made public:\" to `?` or a field: name the line's parts: {r!r}")
+        elif u is None or not u <= set(letters(n_units)):
+            out.append(f"src row names a part the line does not have (./bib claims show {e['id']} prints the parts): "
+                       f"{r!r}")
+    return out
 
 
 def stats(series):

@@ -70,6 +70,11 @@ STYLE
     witnesses.problems on an entry is the entry's own, from the entry, the witnesses' files and which cards there
     are; the findings not on an entry are the same before and after and cancel. Where the dry run changes the
     calendar's sections themselves, or which cards there are, every entry is held, as before.
+17. "Made public:" by part (claims.py, STYLE 10): a map row tying it to parts is held by claims.problems (6): naming
+    no sentence or item of the note, or more than one, or no part of the line, is an error. An entry the patch
+    touches whose "Made public:" names a part (a label, or an act named before its year) and which no row ties,
+    where the patch brings it, is a warning: its date would stand for the whole line. The fix: a `src` op, `row:
+    'Made public (the label)'` (or `'Made public: the item's first words'`) with `on:` the part's words.
 """
 import collections
 import os
@@ -226,6 +231,7 @@ def check(series, path, legacy=False, tags=None):
     kbefore = person_keys(series) if people_ops(ops, lst) else None   # held where the patch may change it (Part III)
     ubefore = untagged_before(series, ops, lst)          # STYLE 14: the edited entries as they stood
     pbefore = place_tags(series, touched, lst)           # STYLE 15: the place tags and their findings, before
+    mpbefore = {eid for eid in touched if series.get(eid) and claims.public_untied(series.get(eid)[2])}   # STYLE 17
     rep = merge.Report()
     merge.apply_patch(series, d, name, rep, dry=True)
     addops.join_clean(series, name, save=False)          # as the rolling merge will join them
@@ -233,6 +239,13 @@ def check(series, path, legacy=False, tags=None):
     before = {(i, m) for i, m in claims.problems(was)[0]}
     after = {(i, m) for i, m in claims.problems(now)[0]}
     errors += [f"claims {i}: {m}" for i, m in sorted(after - before)]
+    for eid in touched:                                   # STYLE 17: "Made public:" naming a part, untied
+        hit = series.get(eid)
+        if hit and eid not in mpbefore and hit[0].kind == "calendar" and claims.public_untied(hit[2]):
+            warnings.append(f"{eid}: \"Made public:\" names a part (a label, or an act named before its year) and "
+                            "no map row ties it, so its date stands for the whole line: add a src op whose row is "
+                            "Made public (the label), or Made public: and the item's first words, with on: the "
+                            "part's words (claims.py, STYLE 10)")
     wbefore = set(witnesses.problems(was)[0])
     errors += [f"witnesses {i}: {m}" for i, m in sorted(set(witnesses.problems(now)[0]) - wbefore, key=str)]
     for eid, lvl, msg in sorted(entry_errs() - ebefore):
