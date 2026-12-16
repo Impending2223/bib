@@ -21,7 +21,7 @@ cite taken out) stays an `edit` with its `base`.
 STYLE
  1. `cite`: the card leaves "To check:" (the sentence goes when empty) and joins the run of works read: at the end of
     the first run, or, where the note has none, a run of its own after the primary record and the text, before "Made
-    public:", any "Check:", "To check:", "See" and "Names:" (R26 of notes/briefs/reader.md). The item must carry a
+    public:", any "Check:", "To check:", "See" and "Names:" (R26 of archive/briefs/reader.md). The item must carry a
     pinpoint (claims.is_pin: a number or a link). A card already read at another pinpoint stays, and the new item is a
     second item of the run (each its `src` row; pages are not joined, so that each row names an item the note prints).
     The same item already there: nothing changes.
@@ -385,7 +385,7 @@ def follows(e, body):
 
 def place(e, body):
     """An entry's place (places.py, STYLE 3): set where it has none or the same; another place is an `edit`. `basis`
-    and `note` are the pass's record (notes/briefs/places.md, P6), not kept on the entry."""
+    and `note` are the pass's record (notes/guide/places.md, P6), not kept on the entry."""
     from . import places
     at = [str(k) for k in store.as_list(body.get("at"))]
     if not at:
@@ -394,7 +394,7 @@ def place(e, body):
         if places.get(k) is None:
             return None, f"place {k!r}: not in the gazetteer (a place-key op in the patch adds it)"
     if body.get("basis") not in ("c", "n", "tag", "seat"):
-        return None, "place: basis c, n, tag or seat (notes/briefs/places.md, P6)"
+        return None, "place: basis c, n, tag or seat (notes/guide/places.md, P6)"
     new = dict(e)
     cur = places.keys(e)
     val = at[0] if len(at) == 1 else at

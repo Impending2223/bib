@@ -1,4 +1,4 @@
-"""Apply the re-threading of the China entries (the brief: notes/briefs/china-threads-apply.md; notes/owner-rulings.md, 59,
+"""Apply the re-threading of the China entries (the brief: archive/briefs/china-threads-apply.md; archive/rulings/owner-rulings.md, 59,
 "the re-threading as applied"; the audit whose verdict it applies: notes/threads/china-tree-audit.md).
 
     python3 tools/threads/china/apply.py --dry-run     # prints what it would do, thread by thread; writes nothing

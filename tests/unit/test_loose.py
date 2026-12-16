@@ -1,6 +1,6 @@
 """loose.py: the wordings at_for reads, the headings, and the order of a year's and a month's intercalary days.
 
-Written Nov. 19, 2026, with the owner's rulings (notes/owner-brief.md: Nov. 15, "Year alone goes before 'January,'
+Written Nov. 19, 2026, with the owner's rulings (rules/owner-words/before-2026-12-16.md: Nov. 15, "Year alone goes before 'January,'
 which is before 'early January,' which is before 'January 1'"; thirds; seasons; Nov. 19, the ghost days). Each row
 pins what the function returns; a row that fails is a change of behaviour.
 """

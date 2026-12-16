@@ -58,7 +58,7 @@ STYLE
     mute the tints. The credits under the map name every source shown; the page's Sources gives them in full.
  8. In the calendar and the threads (the owner, Nov. 25, 2026: "In each calendar under the day of the first China
     entry ... Put them on the relevant threads top, scoped to the thread's content and the page's range"; the same
-    rule for this map, `notes/owner-rulings.md`, 57): maps.py STYLE 3 and 4. A page of the calendar that holds a
+    rule for this map, `archive/rulings/owner-rulings.md`, 57): maps.py STYLE 3 and 4. A page of the calendar that holds a
     placed entry carries the map under the day of its first, titled by the page's span ("Southeast Asia, Jan.–Mar.
     1966"; contents' small capitals, no comma before a bare year), the span's fields on the page's range, the first
     view the Republic widened to the span's places. Before Nov. 26, 2026 the calendar held a map a year, 1960–68, on

@@ -1,5 +1,5 @@
-"""Apply the placings of new threads read entry by entry (notes/owner-rulings.md, 62; the readers' briefs,
-notes/briefs/threads-new-*.md; their audits, notes/threads/new/*-audit.md).
+"""Apply the placings of new threads read entry by entry (archive/rulings/owner-rulings.md, 62; the readers' briefs,
+archive/briefs/threads-new-*.md; their audits, notes/threads/new/*-audit.md).
 
     python3 tools/threads/apply_new.py --dry-run notes/threads/new/jd.tsv notes/threads/new/cm-a.tsv ...
     python3 tools/threads/apply_new.py notes/threads/new/jd.tsv ...
@@ -41,7 +41,7 @@ def audited(path):
     name = name[:-4]
     if os.path.exists(os.path.join(d, f"{name}-audit.md")):
         return True
-    for b in glob.glob(os.path.join(ROOT, "notes", "briefs", "threads-new-audit-*.md")):
+    for b in glob.glob(os.path.join(ROOT, "archive", "briefs", "threads-new-audit-*.md")):
         out = os.path.basename(b)[len("threads-new-audit-"):-3]
         if f"{name}-ids.tsv" in open(b, encoding="utf-8").read() and os.path.exists(os.path.join(d, f"{out}-audit.md")):
             return True             # the audit brief names the batch, and its audit is written

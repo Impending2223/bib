@@ -66,7 +66,7 @@ STYLE
     spelling (a GeoNames town of the place that also bears a gazetteer name of its nation, close in spelling:
     "Quy Nhơn" is "Qui Nhơn", "Chợ Lớn" is "Cholon"; not "Puyang" for "Wanxian") takes no row: it is listed, and read
     as the gazetteer's place in STYLE 1.
- 5. The row (G1-G3 of notes/briefs/places.md; notes/guide/entries.md, "Places"). United States: the name as the
+ 5. The row (G1-G3 of notes/guide/places.md; notes/guide/entries.md, "Places"). United States: the name as the
     Census has it, with its State's Bluebook abbreviation where the place had under 75,000 people in the Census's
     2020 base (a place the estimates lack, a CDP, counts as under; 1960's census not read), or where another U.S. row,
     new or old, has the same name ("Fayetteville, Ark.", "Fayetteville, N.C."); a town under 75,000 takes a row only

@@ -1,4 +1,4 @@
-"""The tiers of times of day that need a source read once (the brief, notes/briefs/times.md, "The tier builder"): each
+"""The tiers of times of day that need a source read once (the brief, archive/briefs/times.md, "The tier builder"): each
 reads its source from a cache directory (fetching it with --fetch where the cache lacks it) and writes a small JSON
 file beside this script, tools/times/data/<tier>.json, which propose.py reads; propose.py needs no network.
 

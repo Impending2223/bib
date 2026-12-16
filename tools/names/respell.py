@@ -1,4 +1,4 @@
-"""Respell names across the calendar to the series' forms (the reader's brief, R19a; notes/owner-rulings.md, 54).
+"""Respell names across the calendar to the series' forms (the reader's brief, R19a; archive/rulings/owner-rulings.md, 54).
 
     python3 -I tools/names/respell.py            dry run: the counts, the report written
     python3 -I tools/names/respell.py --write    the entries rewritten

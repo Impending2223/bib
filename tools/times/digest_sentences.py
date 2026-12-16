@@ -1,4 +1,4 @@
-"""The Daily Digest's sitting hours in the calendar's notes, put in one form (notes/briefs/times.md, round 3).
+"""The Daily Digest's sitting hours in the calendar's notes, put in one form (archive/briefs/times.md, round 3).
 
     python3 -I tools/times/digest_sentences.py              a dry run: every change (id, before, after), then every
                                                             Digest sentence it could not put in the form, with why

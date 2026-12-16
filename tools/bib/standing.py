@@ -1,6 +1,6 @@
 """Standing conditions (the owner, Nov. 12, 2026): a condition of public importance a paper reports as such (a senator who
 has not endorsed the ticket, a bill held in committee) is an entry on the paper's day, `c` "As the *Times* reports it:
-..." (notes/briefs/batch12-press.md), an entry like any other. "As reported. Every standing condition, grouped by thread."
+..." (archive/briefs/batch12-press.md), an entry like any other. "As reported. Every standing condition, grouped by thread."
 
     ./bib check        [report-opener] warnings: a `c` opening "As ... has it:" or "As ... reports it:" whose note cites
                        no newspaper, wire or broadcast
