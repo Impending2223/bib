@@ -1,5 +1,5 @@
 patch: 2026-12-10-cuhk-waiting-frus-8-held
-by: 'Claude (Sonnet), CUHK history, run waiting-frus-8: the Waiting list of the waiting-frus-6 audit (Bundestag, Cabinet minutes, Granieri, Mayer, Chronik). Held for the merge of waiting-frus-5, -6 and -7: ops on or linking to entries they add.'
+by: 'Claude (Sonnet), CUHK history, run waiting-frus-8: the Waiting list of the waiting-frus-6 audit (Bundestag, Cabinet minutes, Granieri, Mayer, Chronik). Held for the merge of 2026-12-10-cuhk-waiting-frus-8 (and of waiting-frus-7-held): ops on or linking to entries they add. Mended by run waiting-frus-8b; audited by Claude (Opus), 2026-12-16 (notes/leftovers/cuhk-waiting-frus-8-audit.md).'
 ops:
 - add:
     entry:
@@ -10,6 +10,7 @@ ops:
       c: Daume, president of the West German National Olympic Committee, puts to Avery Brundage, president of the International Olympic Committee, his proposal for the Games of 1968 in both parts of Berlin. Brundage answers well, by Daume's account.
       n: '[[w.kabinettsprotokolle-1963]], 62nd session ([Jan. 30, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/fc50ddfd-af80-4d4d-95a2-c7124219b766)), n.27 (by Daume''s letter of Jan. 23 to the Interior Ministry). See [[cal.1963-01-30.europe-and-the-alliance-federal-republic-8]]. Names: Daume, Brundage.'
       tags:
+      - ok:fields-place
       - polity:de
       - name:daume
       - name:brundage-avery
@@ -22,6 +23,7 @@ ops:
       c: Daume writes the Interior Ministry about his proposal for the Games of 1968 in both parts of Berlin, and lists steps to carry it out, above all to learn whether the East Berlin city authorities are willing. He means it as a plain avowal by the West German Olympic Committee of the indivisibility of Germany and Berlin and of the all-German idea in sport.
       n: '[[w.kabinettsprotokolle-1963]], 62nd session ([Jan. 30, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/fc50ddfd-af80-4d4d-95a2-c7124219b766)), n.27. To check: the letter, B 106/109441, as the note cites. See [[cal.1963-01-30.europe-and-the-alliance-federal-republic-8]]. Names: Daume.'
       tags:
+      - ok:fields-place
       - polity:de
       - polity:ddr
       - name:daume
@@ -30,11 +32,11 @@ ops:
       id: cal.1963-02-05.europe-and-the-alliance-federal-republic-11
       when: Feb. 5
       date: '1963-02-05'
-      place: bonn
       thread: europe-and-the-alliance-federal-republic
       c: Krone chairs a meeting with Höcherl, Mischnick, Barzel and Lahr on Berlin as the site of the Olympic Games of 1968. They agree only on a possible bid by West Berlin, and urge that the International Olympic Committee not be brought to a decision the next day.
       n: '[[w.kabinettsprotokolle-1963]], 62nd session ([Jan. 30, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/fc50ddfd-af80-4d4d-95a2-c7124219b766)), n.28 (the Chancellery note of Feb. 5; the Cabinet took it up again at its 71st sitting, Apr. 3, TOP C). See [[cal.1963-01-30.europe-and-the-alliance-federal-republic-8]]. To check: whether the IOC executive met Feb. 6 and what it did. Names: Krone, Höcherl, Mischnick, Barzel, Lahr.'
       tags:
+      - ok:fields-place
       - polity:de
       - name:krone-heinrich
       - name:hermann-hocherl
@@ -72,7 +74,7 @@ ops:
       n: '[[w.kabinettsprotokolle-1963]], 62nd session ([Jan. 30, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/fc50ddfd-af80-4d4d-95a2-c7124219b766)), n.18. See [[cal.1963-01-30.europe-and-the-alliance-federal-republic-5]].'
       tags:
       - polity:de
-      - polity:ec
+      - polity:eec
 - add:
     entry:
       id: cal.1963-04-25.europe-and-the-alliance-federal-republic
@@ -103,8 +105,6 @@ ops:
       n: '[[w.kabinettsprotokolle-1963]], 62nd session ([Jan. 30, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/fc50ddfd-af80-4d4d-95a2-c7124219b766)), n.17 (the board''s resolution of Sept. 5, 1963, B 102/423729). See [[cal.1963-01-30.europe-and-the-alliance-federal-republic-4]].'
       tags:
       - polity:de
-      - polity:us
-      - polity:uk
 - add:
     entry:
       id: cal.1963-10-25.europe-and-the-alliance-federal-republic
@@ -139,7 +139,7 @@ ops:
       n: '[Bundestag, Plenarprotokoll 4/46](https://dserver.bundestag.de/btp/04/04046.pdf) (Nov. 8, 1962), 2067–69 (Anlage 3; the motion is entered at 2066 D). Names: Müller (Worms).'
       tags:
       - polity:de
-      - polity:ec
+      - polity:eec
 - add:
     entry:
       id: cal.1962-11-09.europe-and-the-alliance-federal-republic-12
@@ -164,11 +164,12 @@ ops:
       part_of: cal.1962-11-09.europe-and-the-alliance-federal-republic-7
       follows:
       - cal.1962-11-09.europe-and-the-alliance-federal-republic-6
-      c: First readings, with no introduction and no debate. A bill from members Eisenmann, Ramms, Löbe and others to amend the transport-tax law (Drucksache IV/683) goes to the Finance Committee, with the Transport and Economics Committees and, under § 96, the Budget Committee. The agreement of Jan. 30, 1962 with Denmark on double taxation and legal aid in taxes (IV/696) and the agreement of Feb. 16, 1962 with Luxembourg (IV/697) also go to committees.
-      n: '[Bundestag, Plenarprotokoll 4/47](https://dserver.bundestag.de/btp/04/04047.pdf) (Nov. 9, 1962), 2090. Check: the committees for the Denmark and Luxembourg agreements; the page read gives them only in part.'
+      c: First readings, with no introduction and no debate. A bill from members Eisenmann, Ramms, Löbe and others to amend the transport-tax law (Drucksache IV/683) goes to the Finance Committee, with the Transport and Economics Committees and, under § 96, the Budget Committee. The agreement of Jan. 30, 1962 with Denmark on double taxation and legal aid in taxes (IV/696) goes to the Finance Committee; the agreement of Feb. 16, 1962 with Luxembourg on joining the border clearance and setting up joint or exchange railway stations at the border (IV/697) to the Finance Committee, with the Interior and Transport Committees advising.
+      n: '[Bundestag, Plenarprotokoll 4/47](https://dserver.bundestag.de/btp/04/04047.pdf) (Nov. 9, 1962), 2090.'
       tags:
       - polity:de
       - polity:dk
+      - polity:lu
 - add:
     entry:
       id: cal.1962-11-09.europe-and-the-alliance-federal-republic-14
@@ -179,8 +180,8 @@ ops:
       part_of: cal.1962-11-09.europe-and-the-alliance-federal-republic-7
       follows:
       - cal.1962-11-09.europe-and-the-alliance-federal-republic-13
-      c: First reading of the Government's bill to amend the law on the Agricultural Pension Bank (Drucksache IV/713), with no debate. Schmidt (Gellersen), SPD, asks that the Food Committee have the lead, since the bank's money came from a special levy on farming; a member objects. The House votes, on the Council of Elders' agreement, and gives the lead to the Economics Committee, with the Food Committee advising.
-      n: '[Bundestag, Plenarprotokoll 4/47](https://dserver.bundestag.de/btp/04/04047.pdf) (Nov. 9, 1962), 2090–91. Names: Schmidt (Gellersen).'
+      c: First reading of the Government's bill to amend the law on the Agricultural Pension Bank (Drucksache IV/713), with no debate. Schmidt (Gellersen), SPD, asks that the Food Committee have the lead, since the bank's money came from a special levy on farming; Dürr objects. The House votes, on the Council of Elders' agreement, and gives the lead to the Economics Committee, with the Food Committee advising.
+      n: '[Bundestag, Plenarprotokoll 4/47](https://dserver.bundestag.de/btp/04/04047.pdf) (Nov. 9, 1962), 2090–91. Names: Schmidt (Gellersen), Dürr.'
       tags:
       - polity:de
 - add:
@@ -193,11 +194,12 @@ ops:
       part_of: cal.1962-11-09.europe-and-the-alliance-federal-republic-7
       follows:
       - cal.1962-11-09.europe-and-the-alliance-federal-republic-14
-      c: The second and third readings of the bill on the EUROCONTROL air-safety convention of Dec. 13, 1960 (Drucksache IV/93, report IV/687) are taken off the agenda at Mommer's request, to give a statement; the reporter agrees.
-      n: '[Bundestag, Plenarprotokoll 4/47](https://dserver.bundestag.de/btp/04/04047.pdf) (Nov. 9, 1962), 2091. Names: Mommer.'
+      c: The second and third readings of the bill on the EUROCONTROL air-safety convention of Dec. 13, 1960 (Drucksache IV/93, report IV/687) are taken off the agenda at Mommer's request, to give a statement; Rasner agrees, and the House.
+      n: '[Bundestag, Plenarprotokoll 4/47](https://dserver.bundestag.de/btp/04/04047.pdf) (Nov. 9, 1962), 2091. Names: Mommer, Rasner.'
       tags:
       - polity:de
       - name:dr-mommer
+      - name:rasner-will
 - add:
     entry:
       id: cal.1962-11-09.europe-and-the-alliance-federal-republic-16
@@ -239,6 +241,7 @@ ops:
       n: 'The Bundeszentrale für politische Bildung''s [*Deutschland Chronik*, Apr. 4, 1963](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131543/4-april-1963/) (the sentence is in the past perfect, under the entry for Apr. 4). Check: the day the courts were abolished, and by what act; the Chronik gives neither. See [[cal.1963-04-04.comecon]].'
       tags:
       - polity:ddr
+      - ok:polity-tag
 - follows:
     id: cal.1962-11-20.europe-and-the-alliance-federal-republic-10
     add:
@@ -249,11 +252,6 @@ ops:
     add:
     - cal.1962-11-20.europe-and-the-alliance-federal-republic-9
     basis: 'the printed order: TOP C comes before TOPs 5–6'
-- follows:
-    id: cal.1962-12-12.europe-and-the-alliance-federal-republic-9
-    add:
-    - cal.1962-12-12.europe-and-the-alliance-federal-republic-2
-    basis: 'the printed order: TOP A is first'
 - follows:
     id: cal.1962-12-12.europe-and-the-alliance-federal-republic-3
     add:
@@ -299,16 +297,7 @@ ops:
     id: cal.1963-01-30.europe-and-the-alliance-federal-republic-2
     after: The Cabinet agrees.
     words: The conference is put off to Mar. 25–26. The Dutch and Belgian ministers had called off their attendance after the Council of Ministers of Jan. 29 ended the talks on British entry on France's veto.
-    item: '[[w.kabinettsprotokolle-1963]], 62nd session ([Jan. 30, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/fc50ddfd-af80-4d4d-95a2-c7124219b766)), n.6 (Bulletin no. 57 of Mar. 28, 1963, 503)'
-- cite:
-    id: cal.1962-11-08.europe-and-the-alliance-federal-republic-4
-    item: '[Bundestag, Plenarprotokoll 4/46](https://dserver.bundestag.de/btp/04/04046.pdf) (Nov. 8, 1962), 2067 (Anlage 2, his statement under § 36 of the rules)'
-    'on': he regrets that his question to the Defense Minister about the expert could give the impression of a collective judgment, and meant no insult; with his political friends he rejects every collective judgment.
-- add-words:
-    id: cal.1962-11-08.europe-and-the-alliance-federal-republic-4
-    after: he rejects every collective judgment.
-    words: He holds, as a liberal, to each person's own responsibility in a state under law and to every citizen's claim to the law's protection.
-    item: '[Bundestag, Plenarprotokoll 4/46](https://dserver.bundestag.de/btp/04/04046.pdf) (Nov. 8, 1962), 2067 (Anlage 2)'
+    item: '[[w.kabinettsprotokolle-1963]], [62nd session, Jan. 30, 1963, n.6](https://kabinettsprotokolle.bundesarchiv.de/protokoll/fc50ddfd-af80-4d4d-95a2-c7124219b766) (Bulletin no. 57 of Mar. 28, 1963, 503)'
 - follows:
     id: cal.1962-11-09.europe-and-the-alliance-federal-republic-2
     add:
