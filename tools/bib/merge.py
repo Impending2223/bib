@@ -233,8 +233,10 @@ def find_duplicates(series, lst, e):
                 or str(x.get("part_of") or "") == e.get("id") or str(e.get("part_of") or "") == x["id"]:
             continue
         if lst.kind == "calendar" and "date" in e and "date" in x:
-            if x["date"] == e["date"] and (x.get("thread") == e.get("thread")
-                                           or similar(plain(x.get("c", "")), plain(e.get("c", ""))) > 0.6):
+            # Near-identical wording on the same day only. A shared thread alone flagged 731 pairs in trial A
+            # (Feb. 1961), none a duplicate, and caught 90 of 212 joined pairs; readers and audits find
+            # duplicates with `./bib dupes` before the merge (the owner, Dec. 16, 2026; notes/workflow-trial.md).
+            if x["date"] == e["date"] and similar(plain(x.get("c", "")), plain(e.get("c", ""))) > 0.6:
                 out.append(x["id"])
             continue
         th = f"{lst.key}.thread."
