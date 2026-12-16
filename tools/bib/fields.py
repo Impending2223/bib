@@ -492,7 +492,7 @@ def findings(e):
     if not e.get("place") and not _ok(e, "fields-place"):
         for f, w, k in place_hits(e):
             out.append(("fields-place", f"{eid}: set place: {k} ({w} in {f}), or tag ok:fields-place if {w} is not "
-                        "where the act was done (R25a; notes/briefs/places.md)"))
+                        "where the act was done (R25a; notes/guide/places.md)"))
     return [(r, m + f" [{r}]") for r, m in out]
 
 

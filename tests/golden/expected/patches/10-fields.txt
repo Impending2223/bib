@@ -36,9 +36,9 @@ $ ./bib patch-check inbox/10-fields-2.yaml
   warn   add cal.1961-04.foreign-aid-2: 1961-04 foreign-aid also holds cal.1961-04.foreign-aid (one event?)
   warn   cal.1961-04.foreign-aid-2: a duplicate of cal.1961-04.foreign-aid? at the merge (./bib resolve cal.1961-04.foreign-aid-2 --take ...; keep, for a duplicate that is distinct)
   warn   cal.1961-04.foreign-aid-2: an hour or a part of the day that recurs ('6 a.m.' in c, 'midnight' in c): set time if one day's act has it, or tag ok:fields-time (R25a; tools/bib/dayorder.py) [fields-time-habitual]
-  warn   cal.1961-04-29.foreign-aid: set place: hyannis-port (Hyannis Port in c), or tag ok:fields-place if Hyannis Port is not where the act was done (R25a; notes/briefs/places.md) [fields-place]
-  warn   cal.1961-04.foreign-aid: set place: moscow (Moscow in c), or tag ok:fields-place if Moscow is not where the act was done (R25a; notes/briefs/places.md) [fields-place]
-  warn   cal.1961-04.foreign-aid-2: set place: havana (Havana in c), or tag ok:fields-place if Havana is not where the act was done (R25a; notes/briefs/places.md) [fields-place]
+  warn   cal.1961-04-29.foreign-aid: set place: hyannis-port (Hyannis Port in c), or tag ok:fields-place if Hyannis Port is not where the act was done (R25a; notes/guide/places.md) [fields-place]
+  warn   cal.1961-04.foreign-aid: set place: moscow (Moscow in c), or tag ok:fields-place if Moscow is not where the act was done (R25a; notes/guide/places.md) [fields-place]
+  warn   cal.1961-04.foreign-aid-2: set place: havana (Havana in c), or tag ok:fields-place if Havana is not where the act was done (R25a; notes/guide/places.md) [fields-place]
   warn   6 [fields-place] findings in all, the first 3 above: ./bib fields --patch inbox/10-fields-2.yaml lists them
 
 --- exit 1
@@ -55,9 +55,9 @@ $ ./bib merge --auto inbox/10-fields-1.yaml inbox/10-fields-2.yaml
   warn   cal.1961-04.foreign-aid: a duplicate of cal.1961-04.space? at the merge (./bib resolve cal.1961-04.foreign-aid --take ...; keep, for a duplicate that is distinct)
   warn   cal.1961-04.foreign-aid-2: a duplicate of cal.1961-04.foreign-aid? at the merge (./bib resolve cal.1961-04.foreign-aid-2 --take ...; keep, for a duplicate that is distinct)
   warn   cal.1961-04.foreign-aid-2: an hour or a part of the day that recurs ('6 a.m.' in c, 'midnight' in c): set time if one day's act has it, or tag ok:fields-time (R25a; tools/bib/dayorder.py) [fields-time-habitual]
-  warn   cal.1961-04-29.foreign-aid: set place: hyannis-port (Hyannis Port in c), or tag ok:fields-place if Hyannis Port is not where the act was done (R25a; notes/briefs/places.md) [fields-place]
-  warn   cal.1961-04.foreign-aid: set place: moscow (Moscow in c), or tag ok:fields-place if Moscow is not where the act was done (R25a; notes/briefs/places.md) [fields-place]
-  warn   cal.1961-04.foreign-aid-2: set place: havana (Havana in c), or tag ok:fields-place if Havana is not where the act was done (R25a; notes/briefs/places.md) [fields-place]
+  warn   cal.1961-04-29.foreign-aid: set place: hyannis-port (Hyannis Port in c), or tag ok:fields-place if Hyannis Port is not where the act was done (R25a; notes/guide/places.md) [fields-place]
+  warn   cal.1961-04.foreign-aid: set place: moscow (Moscow in c), or tag ok:fields-place if Moscow is not where the act was done (R25a; notes/guide/places.md) [fields-place]
+  warn   cal.1961-04.foreign-aid-2: set place: havana (Havana in c), or tag ok:fields-place if Havana is not where the act was done (R25a; notes/guide/places.md) [fields-place]
   warn   6 [fields-place] findings in all, the first 3 above: ./bib fields --patch inbox/10-fields-2.yaml lists them
   refused: 10-fields-2.yaml left in the inbox
 

@@ -1,5 +1,5 @@
-"""Apply the China entries read one by one after the re-threading (notes/briefs/china-threads-read-a.md to -g.md;
-their audits, notes/briefs/china-threads-read-audit-a.md to -g.md; notes/owner-rulings.md, 59 and 61).
+"""Apply the China entries read one by one after the re-threading (archive/briefs/china-threads-read-a.md to -g.md;
+their audits, archive/briefs/china-threads-read-audit-a.md to -g.md; archive/rulings/owner-rulings.md, 59 and 61).
 
     python3 tools/threads/china/apply_read.py --dry-run a b ...   # what it would do; writes nothing
     python3 tools/threads/china/apply_read.py a b ...             # writes the entries

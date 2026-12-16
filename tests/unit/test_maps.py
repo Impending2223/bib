@@ -3,7 +3,7 @@ calendar page and at the head of a thread's page, where a map stands, the page t
 reading of a date typed into a span's field (vnmap.js, run in node where node is there); and the table of the
 Republic of China's units (tools/cnmap/roc.py).
 
-Written Nov. 26, 2026, with the maps' second step (notes/briefs/maps-2.md). The rows pin what the functions returned
+Written Nov. 26, 2026, with the maps' second step (archive/briefs/maps-2.md). The rows pin what the functions returned
 then. The maps' own data is not in the fixture: the tests give the map of China a small gazetteer of their own, as
 test_cnmap.py does, and the fixture's entries placed in Peking are its entries.
 """

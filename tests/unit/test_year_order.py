@@ -1,7 +1,7 @@
 """The order of a year on the calendar's page: its heading, its block and its intercalary days (偽日), each month's
 heading and indicators, the months' and the days' own (daybook.py, STYLE 16-17; loose.py, STYLE 2).
 
-Written Nov. 19, 2026, from the owner's rulings (notes/owner-brief.md): Nov. 15, "Year alone goes before 'January,'
+Written Nov. 19, 2026, from the owner's rulings (rules/owner-words/before-2026-12-16.md): Nov. 15, "Year alone goes before 'January,'
 which is before 'early January,' which is before 'January 1'"; "'Early May' after 'May' and before 'May 1'"; seasons
 before the season's first day; "after X" after X's day. Nov. 19: "'Early 1960' seems to come after 'January 1960'. I
 thought I directed otherwise? Can we fix that, and all similar mis-placements?"; "The 'January 1960' heading and

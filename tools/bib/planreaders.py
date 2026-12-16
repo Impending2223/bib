@@ -4,7 +4,7 @@
 
 For each pair of works: the calendar entries both already cite (read or behind "To check:"). Works that share at
 least N entries (default 10) and three in ten of the smaller's go to one reader, in order of their first dates, so that its later patches build
-on its earlier (R49 of notes/briefs/reader.md); the groups run at once. A work the calendar does not cite yet stands
+on its earlier (R49 of archive/briefs/reader.md); the groups run at once. A work the calendar does not cite yet stands
 alone. The bar is high on purpose: the additive ops (tools/bib/addops.py) let two readers cite one entry without a
 conflict, and the ledger (tools/bib/ledger.py) keeps them from adding one event twice, so overlap costs little; only
 works that cover much the same ground are worth reading in sequence.

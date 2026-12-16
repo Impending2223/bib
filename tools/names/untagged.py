@@ -1,5 +1,5 @@
 """The persons the calendar names or tags who have no name entry, or whom it names and does not tag: the measure for
-the sweep of ruling 130 (notes/owner-rulings.md; the owner, Dec. 3, 2026: "Can't we just give everyone with a name tag
+the sweep of ruling 130 (archive/rulings/owner-rulings.md; the owner, Dec. 3, 2026: "Can't we just give everyone with a name tag
 a name entry?"). It reads; it changes nothing in lists/, sources/ or inbox/.
 
     python3 -I tools/names/untagged.py           writes the three lists below and prints their counts
