@@ -84,11 +84,11 @@ An assignment is written in the brief's form, with only the fields the form list
 
 ## Proposals
 
-A design or proposal for the owner is one file in `work/proposals/`. When the owner rules on it, the ruling is carried out as above and the file is deleted (git keeps it). A proposal the owner has not taken up in 30 days goes to `work/questions.md` as "keep or drop". Previews and large data for a proposal go in the scratchpad or `notes/`, not in `work/`.
+A design or proposal for the owner is one file in `work/proposals/`. When the owner rules on it, the ruling is carried out as above and the file moves to `archive/proposals/`. A proposal the owner has not taken up in 30 days goes to `work/questions.md` as "keep or drop". Previews and large data for a proposal go in the scratchpad or `notes/`, not in `work/`.
 
 ## The archive
 
-`archive/` is closed: nothing new goes in it except by a rebuild on the owner's word, which updates `archive/README.md` in the same commit. Retired material is otherwise deleted, and git keeps it.
+`archive/` is closed: nothing new goes in it except proposals the owner has ruled on (`archive/proposals/`), and material retired by a rebuild on the owner's word, which updates `archive/README.md` in the same commit. Other retired material is deleted, and git keeps it.
 
 ## Limits
 

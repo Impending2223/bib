@@ -43,7 +43,7 @@ Check your patch against each before you report.
 6. "No name entry" or "no card" without a search in pinyin and in characters.
 7. `Names:` and the `name:` tags out of step with the line.
 8. The PDF page given instead of the printed page.
-9. A place given where the record gives none (C14).
+9. A place given where the record gives none (C14 allows only one exception: a government's paper with no place takes its capital, with a Check).
 10. "Made public:" copied from another entry instead of taken from the work cited.
 
 ## Assignment (filled in by the session; these fields only)

@@ -18,6 +18,7 @@ P4. **The seat.** An act a body does only where it sits takes the seat, basis `s
 - the Presidium of the CPSU Central Committee and the plenums of the Central Committee: Moscow, unless the entry says otherwise (Pitsunda, the Crimea);
 - the French Council of Ministers: Paris; the Federal Cabinet: Bonn; the British Cabinet: London;
 - the DRV's Politburo and National Assembly: Hanoi, unless the entry says otherwise; the RVN's government (the Palace, the National Assembly, a Saigon junta's meeting): Saigon;
+- A paper of a government or a ministry (a report, a directive, a notice) that gives no place: the government's capital (Peking for China's Center and ministries), with "Check: the place" in the note.
 - NOT the Chinese leadership's meetings (Mao and the Standing Committee met in Peking, Hangzhou, Wuhan, Shanghai, Lushan, Beidaihe, on trains): only where the entry names the place, or the note's source does ("at Hangzhou", "in the Yinian Tang", "Huairen Tang", "Zhongnanhai", "Diaoyutai", "the Great Hall of the People" are Peking);
 - NOT a President's acts in general: a press conference, a signing, a statement, a message have no seat; place them where the entry or the Public Papers title says ("The President's News Conference" without a place: Washington only if the note's link or text says the State Department auditorium or the White House).
 - NOT an election: a State's election (its returns) is the State (`state` places in the gazetteer, `kind: state`); a national election has no place (no op).

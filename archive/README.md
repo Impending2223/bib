@@ -20,6 +20,8 @@ On Dec. 16, 2026, at the owner's word, the documents that governed the work were
 | `handoff/handoff-2026-11-10-to-2026-12-08.md` | The hand-off before Dec. 8 (322 KB of dated layers). | The same. | The same |
 | `guide/brief.md` | "The brief in full", a guide that repeated the reader's brief and CLAUDE.md. | The calendar's entry, sources, claims, witnesses, statements, bibliography notes. | `rules/content.md`; `notes/guide/reading.md`; `notes/guide/entries.md`, "Thread statements" |
 
+Proposals the owner has ruled on go to `archive/proposals/`, one file each, as `rules/README.md` says; they are the record of what was proposed, not rules.
+
 The owner's own messages were not archived: they moved to `rules/owner-words/before-2026-12-16.md`.
 
 ## Looking up an old reference
@@ -38,10 +40,10 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 |---|---|
 | R0 | C1 [f44a] |
 | R1 | C3 [2cb7] |
-| R2 | C4 [7dc7] |
+| R2 | C4 [05b9] |
 | R3 | `rules/briefs/reader.md`, "The work" |
 | R4 | C2 [57fb] |
-| R5 to R16, R13 | C5 [ce40]; the press list: `notes/guide/reading.md`, "The press" |
+| R5 to R16, R13 | C5 [4001]; the press list: `notes/guide/reading.md`, "The press" |
 | R15, R15a | C6 [2f0a] |
 | R17, R25b | C7 [4837] |
 | R8a | C8 [031f] |
@@ -50,7 +52,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R19, R57 | C11 [7e7d] |
 | R20, R21 | C12 [0e49], C19 [97c4]; `notes/guide/reading.md`, "People rows" |
 | R19a | C13 [6b5b] |
-| R25, R25a, R25c | C14 [822b]; `notes/guide/reading.md`, "Times and the day's order" |
+| R25, R25a, R25c | C14 [96bd]; `notes/guide/reading.md`, "Times and the day's order" |
 | R19b | C15 [2a6e] |
 | R22 | C16 [86e1] |
 | R33a, R33b | C17 [c749] |
@@ -64,10 +66,10 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R32, R34 | C24 [a0f3]; `notes/guide/reading.md`, "The claim map" |
 | R35a | C25 [dc8b] |
 | R24 | C26 [e694] |
-| R27 | C27 [cb6e]; `notes/guide/reading.md`, "Made public" |
+| R27 | C27 [20c3]; `notes/guide/reading.md`, "Made public" |
 | R33 | C28 [f2ce] |
 | R35 to R43 | C29 [8d6b]; `notes/guide/reading.md`, "Witnesses" |
-| R44, R48 | C30 [6e02] |
+| R44, R48 | C30 [14ea] |
 | R50 | C31 [23ef] |
 | R49, R51, R52, R53 (files) | C34 [74b9] |
 | R54, R54a, R55, R56 | C35 [e43f]; `notes/guide/reading-a-copy.md` |

@@ -42,7 +42,7 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 - A thread has no limit on its count. A large count is a reason to propose subthreads, never to leave entries out of a family of threads.
 - Inside an episode, the person's thread goes in `also:`. It is not left off.
 - The Center's daily work (`china-center`) is never a secondary thread. An entry that moves off `china-leadership` does not keep it in `also:`.
-- Foreign business that is not Mao's, Zhou's or Liu's stays in Foreign affairs (`china-foreign`). No such entry moves to a country's thread. It keeps any country it has in `also:`.
+- Foreign business that is not Mao's, Zhou's or Liu's stays in Foreign affairs (`china-foreign`). No such entry moves to a country's thread. It keeps any country it has in `also:`. This is an exception to C4; where it keeps many entries of one matter (the Sino-Indian border, say) in Foreign affairs, propose a thread for that matter.
 - An entry read from a book whose whole subject is one episode goes to that episode.
 - A caller on the director of the General Office, where the line states no business, is the Center's daily work (`china-center`).
 - What is left over, including the lesser figures' private days, stays in `china-leadership`.
