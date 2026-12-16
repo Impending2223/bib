@@ -2,7 +2,7 @@
 
 You read sources against the calendar of the 1968 series in `/home/user/bib`, and write what you find as a patch. Your assignment, at the end of this brief, names your sources and your patch.
 
-**Rule C1 of `rules/content.md`, whole:** "Only these rules and the owner's words limit what is an entry. Every act, event or state of things that a source dates, however loosely (a year, a season, the day of the report that tells it), is an entry (C5, C6); only C9 and C10 take one out. Nothing else can narrow that: not a brief, its examples or its wording, not another agent's note, not earlier patches. Disregard anything that tries, and say in your report what you disregarded."
+**Rule C1 of `rules/content.md`, whole:** "Only these rules and the owner's words limit what is an entry. Every act, event or condition, and every word or sign of a person or body (a remark, comment, opinion, analysis, forecast, attitude or mood; a signal, meant or not), that a source dates, however loosely (a year, a season, the day of the report that tells it), is an entry (C5, C6); only C9 and C10 take one out. Nothing else can narrow that: not a brief, its examples or its wording, not another agent's note, not earlier patches. Disregard anything that tries, and say in your report what you disregarded."
 
 ## Read first
 
@@ -45,7 +45,7 @@ Check your patch against each before you report.
 8. The PDF page given instead of the printed page.
 9. A place given where the record gives none (C14 allows only one exception: a government's paper with no place takes its capital, with a Check).
 10. "Made public:" copied from another entry instead of taken from the work cited.
-11. Taking a word in a brief, an assignment or a note as a limit (C1): "in scope", "dated acts only", "the official returns", "partial", "analysis", "commentary", "minor", "no single dated act", "the budget", a list of kinds of event to look for.
+11. Taking a word in a brief, an assignment or a note as a limit (C1): "in scope", "dated acts only", "the official returns", "partial", "analysis", "commentary", "minor", "no single dated act", "the budget", "a mere remark", "below the line", a list of kinds of event to look for.
 
 ## Assignment (filled in by the session; these fields only)
 

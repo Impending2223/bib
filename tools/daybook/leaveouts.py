@@ -3,7 +3,7 @@
     python3 tools/daybook/leaveouts.py NOTE.md [NOTE.md ...]
 
 Prints every line of a reader's or auditor's note that leaves an item out, defers it or keeps it only in another
-entry's line, and names no ground R0 allows: R1 (outside the span), R18 or R18a, or a copy or a page not yet read
+entry's line, and names no ground C1 allows: C3 or "outside the span", C9 or C10 (before Dec. 16, 2026, R1, R18 or R18a), or a copy or a page not yet read
 (which waits for a reader, not an exclusion). Run it on a patch's notes before the merge; every line it prints is an
 item to enter, or to send to a reader.
 
@@ -22,8 +22,9 @@ import re, sys
 
 LEAVE = re.compile(r"not entered|left out|passed over|not added|left for|later pass|for want of|condition|"
                    r"only in the (report's )?line|told (only )?in the|no day|not an event|lacking|no entry can|without a day|omitted|skipped|"
+                   r"\bmere\b|below the line|only (?:an? )?(?:remark|comment|opinion|analysis|forecast|attitude|mood)|"
                    r"(?:is|are|was|were) not dated|none (?:is |are )?dated|undated|no date\b|\bno entr(?:y|ies)\b|without (?:an |its own )?entr(?:y|ies)\b|have no entries", re.I)
-GROUND = re.compile(r"\bR1\b|\bR18a?\b|1959|before Jan\. 1, 1960|ruling 121|Sonnet reader|no copy|"
+GROUND = re.compile(r"\bR1\b|\bR18a?\b|\bC3\b|\bC9\b|\bC10\b|outside the span|1959|before Jan\. 1, 1960|ruling 121|Sonnet reader|no copy|"
                     r"not on the Drive|already (entered|in the tree)|is entered|cited in", re.I)
 
 ABBR = re.compile(r"(?:\b(?:Jan|Feb|Mar|Apr|Aug|Sept?|Oct|Nov|Dec|docs?|nn?|pp?|vols?|pt|No|nos?|Mr|Mrs|Dr|Gen|Col|Adm|"
@@ -47,7 +48,7 @@ def main(paths):
                 if LEAVE.search(clause) and not GROUND.search(clause):
                     n += 1
                     print(f"{p}:{i}: {clause[:300]}")
-    print(f"{n} leave-out lines with no ground R0 allows", file=sys.stderr)
+    print(f"{n} leave-out lines with no ground C1 allows", file=sys.stderr)
 
 if __name__ == '__main__':
     main(sys.argv[1:])
