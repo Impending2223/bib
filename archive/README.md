@@ -43,7 +43,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R2 | C4 [05b9] |
 | R3 | `rules/briefs/reader.md`, "The work" |
 | R4 | C2 [57fb] |
-| R5 to R16, R13 | C5 [7dcb]; the press list: `notes/guide/reading.md`, "The press" |
+| R5 to R16, R13 | C5 [5070]; the press list: `notes/guide/reading.md`, "The press" |
 | R15, R15a | C6 [69ba] |
 | R17, R25b | C7 [49c1] |
 | R8a | C8 [ae29] |
