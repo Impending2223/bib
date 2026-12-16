@@ -17,3 +17,12 @@ def test_cost():
     c = {"id": "c", "date": "1961-02-07", "thread": "t", "c": "Nothing named."}
     test = dict(nounflag.tests(set()))["nouns>=1"]
     assert nounflag.cost(test, {"a": a}, {"1961-02-07": [a, b, c]}) == (1, 1)
+
+
+def test_numbers_and_words():
+    line = "Feb. 14: 71 percent of the people; 1,500 men, 1961; Mar. 5–8"
+    assert nounflag.numbers(line, True) == {"14", "71", "1500", "1961"}
+    assert nounflag.numbers(line, False) == {"71", "1500"}
+    assert nounflag.words("Rolling Thunder pilots strike north of the parallel for the first time.") == \
+        {"pilots", "strike", "north", "parallel", "time"}
+    assert nounflag.overlap({"a", "b"}, {"a", "c", "d"}) == 0.5

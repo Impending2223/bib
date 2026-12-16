@@ -13,6 +13,9 @@
    - nouns>=K: K or more proper nouns shared; rare>=K: K or more shared that are not common;
      share>=R: shared proper nouns at least R of the smaller entry's
    - thread+rare>=1: the same thread and one shared proper noun that is not common
+   - names+numbers>=R: as share, the numbers of a line (STYLE 1a) counted with its proper nouns
+   - words>=R: shared ordinary words (STYLE 1b) at least R of the smaller entry's; and the mixed tests, by or, and,
+     or the sum of the two shares; share>=0.5 or one number shared (dates and years left out)
 3. Cost: trial A's new entries (the add ops of inbox/merged/*frus-1961-02-[1-6].yaml, as added), each against every
    other entry of its date in the tree and every other new entry: the pairs a test raises, and the new entries it
    flags (one flagged entry is read once at the merge). The old test's count here is the model's; the merges
@@ -22,6 +25,7 @@
    (workflow/dupes_test.py, joined_pairs).
 """
 import collections
+import functools
 import glob
 import os
 import re
@@ -48,6 +52,44 @@ TRIAL = [("cal.1960-10-27.italy-2", "cal.1960-10-27.italy"),
          ("cal.1961-02-09.congo-lumumba-4", "cal.1961-02-09.congo-lumumba-2")]
 
 
+MONTH_ABBR = r"(?:Jan|Feb|Mar|Apr|May|June|July|Aug|Sept|Oct|Nov|Dec)\.?"
+
+
+@functools.lru_cache(maxsize=None)
+def numbers(c, dates=True):
+    """STYLE 1a: the numbers of two digits or more in a line ('71'; '1,500' gives '1500'; a single digit is left
+    out). dates=False also leaves out a day after a month ('Feb. 14') and a year 1900-1999."""
+    t = merge.plain(str(c or ""))
+    if not dates:
+        t = re.sub(MONTH_ABBR + r"\s+\d{1,2}(?:[–-]\d{1,2})?\b", " ", t)
+    out = set()
+    for m in re.findall(r"\d[\d,.]*\d", t):
+        n = re.sub(r"[,.]", "", m)
+        if not dates and re.fullmatch(r"19\d\d", n):
+            continue
+        out.add(n)
+    return frozenset(out)
+
+
+@functools.lru_cache(maxsize=None)
+def words(c):
+    """STYLE 1b: the ordinary words of a line: lower case, four letters or more, not in STOP, folded."""
+    out = set()
+    for w in re.findall(r"[^\W\d_]+", merge.plain(str(c or ""))):
+        if w[0].isupper() or len(w) < 4:
+            continue
+        f = store.fold(w).lower()
+        if f not in STOP:
+            out.add(f)
+    return frozenset(out)
+
+
+def overlap(a, b):
+    """The share of the smaller set found in the other."""
+    return len(a & b) / max(1, min(len(a), len(b))) if a and b else 0.0
+
+
+@functools.lru_cache(maxsize=None)
 def nouns(c):
     """STYLE 1: the folded proper nouns of a line."""
     out = set()
@@ -59,7 +101,7 @@ def nouns(c):
         if f in STOP or f in MONTHS:
             continue
         out.add(f)
-    return out
+    return frozenset(out)
 
 
 def common_nouns(entries, n=COMMON):
@@ -81,6 +123,12 @@ def tests(common):
         a, b = nouns(x.get("c")), nouns(y.get("c"))
         return len(a & b) / max(1, min(len(a), len(b)))
 
+    def nn(x, y, dates):
+        return overlap(nouns(x.get("c")) | numbers(x.get("c"), dates), nouns(y.get("c")) | numbers(y.get("c"), dates))
+
+    def ww(x, y):
+        return overlap(words(x.get("c")), words(y.get("c")))
+
     same_th = lambda x, y: x.get("thread") == y.get("thread")  # noqa: E731
     return [
         ("old (thread or wording)", lambda x, y: same_th(x, y) or sim(x, y)),
@@ -91,6 +139,17 @@ def tests(common):
         ("rare>=2", lambda x, y: len(shared(x, y, True)) >= 2),
         ("share>=0.5", lambda x, y: share(x, y) >= 0.5),
         ("thread+rare>=1", lambda x, y: same_th(x, y) and len(shared(x, y, True)) >= 1),
+        ("names+numbers>=0.5", lambda x, y: nn(x, y, True) >= 0.5),
+        ("names+numbers>=0.5, no dates", lambda x, y: nn(x, y, False) >= 0.5),
+        ("words>=0.5", lambda x, y: ww(x, y) >= 0.5),
+        ("words>=0.4", lambda x, y: ww(x, y) >= 0.4),
+        ("share>=0.5 or words>=0.5", lambda x, y: share(x, y) >= 0.5 or ww(x, y) >= 0.5),
+        ("names+numbers>=0.5 or words>=0.5", lambda x, y: nn(x, y, False) >= 0.5 or ww(x, y) >= 0.5),
+        ("names+numbers>=0.4 and words>=0.25", lambda x, y: nn(x, y, False) >= 0.4 and ww(x, y) >= 0.25),
+        ("names+numbers + words >= 0.8", lambda x, y: nn(x, y, False) + ww(x, y) >= 0.8),
+        ("names+numbers + words >= 0.7", lambda x, y: nn(x, y, False) + ww(x, y) >= 0.7),
+        ("share>=0.5 or a number shared, no dates",
+         lambda x, y: share(x, y) >= 0.5 or bool(numbers(x.get("c"), False) & numbers(y.get("c"), False))),
     ]
 
 
