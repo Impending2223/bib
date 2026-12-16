@@ -4022,8 +4022,16 @@ entries:
     date: '1963-10-04'
     thread: africa
     also: [china-foreign]
-    c: The Gambia becomes internally self-governing 内部自治. Jawara 贾瓦拉, leader of the People's Progressive Party, becomes premier. Britain's governor keeps internal security, foreign affairs and defense.
-    n: '[[w.renmin-ribao]], [Oct. 5, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/05/5/). The words: 十月四日 (Oct. 5, 1963, 5). Names: Jawara. Check: the paper''s own account is its commentary; no news dispatch on the day.'
+    c: The Gambia becomes internally self-governing 内部自治.{2} Jawara 贾瓦拉, leader of the People's Progressive Party, becomes premier. Britain's governor keeps internal security, foreign affairs and defense.{3} The British government still refuses to set a date for independence, Xinhua reports on the 5th.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.renmin-ribao]], [Oct. 5, 1963, 5](https://cn.govopendata.com/renminribao/1963/10/05/5/). The words: 十月四日 (Oct. 5, 1963, 5). [[w.renmin-ribao]], [Oct. 7, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/07/3/). [[w.renmin-ribao]], [Oct. 7, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/07/3/). Names: Jawara. Check: the paper''s own account is its commentary; no news dispatch on the day.'
+    src:
+      c: 6c264617
+      rows:
+        - 'w.renmin-ribao [Oct. 5, 1963, 5]: ?'
+        - 'w.renmin-ribao [Oct. 7, 1963, 3]: 2, 4'
     tags: [polity:gm, polity:uk, ok:fields-place, name:jawara]
   - id: cal.1963-10-04.china-foreign-22
     when: Oct. 4
@@ -4078,8 +4086,10 @@ entries:
     place: bathurst
     thread: africa
     also: [china-foreign]
+    follows:
+      - cal.1963-10-04.africa
     c: Bathurst 巴瑟斯特. At a celebration at midnight, as the Gambia becomes fully self-governing internally, Jawara 贾瓦拉, Premier of the self-governing government, says he will spare no effort to win early independence.
-    n: '"Gangbiya shixing ''quanbu neibu zizhi'' Jiawala zongli biaoshi jiang zhengqu zaori duli" 〈冈比亚实行「全部内部自治」 贾瓦拉总理表示将争取早日独立〉 ("The Gambia gets ''full internal self-government''; Premier Jawara says he will work for early independence"), [[w.renmin-ribao]], [Oct. 7, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/07/3/). The words: 四日零时，在首府巴瑟斯特举行的一个庆祝会上 (at a celebration in the capital, Bathurst, at midnight on the 4th) (Oct. 7, 1963, 3). Names: Jawara.'
+    n: '"Gangbiya shixing ''quanbu neibu zizhi'' Jiawala zongli biaoshi jiang zhengqu zaori duli" 〈冈比亚实行「全部内部自治」 贾瓦拉总理表示将争取早日独立〉 ("The Gambia gets ''full internal self-government''; Premier Jawara says he will work for early independence"), [[w.renmin-ribao]], [Oct. 7, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/07/3/). The words: 四日零时，在首府巴瑟斯特举行的一个庆祝会上 (at a celebration in the capital, Bathurst, at midnight on the 4th) (Oct. 7, 1963, 3). The order: after [[cal.1963-10-04.africa]], the paper: the celebration marks the start of self-government at midnight, 四日零时 ([[w.renmin-ribao]], [Oct. 7, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/07/3/)). Names: Jawara.'
     tags: [polity:gm, name:jawara]
     time_zone: Africa/Banjul
   - id: cal.1963-10-04.africa-3
@@ -5062,8 +5072,10 @@ entries:
     place: shanghai
     thread: china-foreign
     also: [indonesia]
+    follows:
+      - cal.1963-10-05.china-foreign-12
     c: Shanghai 上海. Ke Qingshi 柯庆施, Mayor of Shanghai, gives a banquet for the Indonesian Cooperation Parliament delegation under Lukman 鲁克曼, its deputy speaker. Li Weihan 李维汉, Zhang Su 张苏 and Lian Guan 连贯 attend, with Vice Mayors Liu Shuzhou 刘述周, Jin Zhonghua 金仲华, Zhang Chengzong 张承宗 and Zhao Zukang 赵祖康.
-    n: '"Ke Qingshi huanyan Yindunixiya hezuo guohui daibiaotuan Yindunixiya guibin zai Shanghai canguan gongchang shoudao relie huanying" 〈柯庆施欢宴印度尼西亚合作国会代表团 印度尼西亚贵宾在上海参观工厂受到热烈欢迎〉 ("Ke Qingshi fetes the Indonesian Gotong Royong Parliament delegation; the Indonesian guests tour Shanghai factories to a warm welcome"), [[w.renmin-ribao]], [Oct. 7, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/07/2/). The words: 五日晚上 (the evening of the 5th) (Oct. 7, 1963, 2). Names: Ke Qingshi, Lukman, Li Weihan, Zhang Su, Lian Guan, Liu Shuzhou, Jin Zhonghua, Zhang Chengzong, Zhao Zukang.'
+    n: '"Ke Qingshi huanyan Yindunixiya hezuo guohui daibiaotuan Yindunixiya guibin zai Shanghai canguan gongchang shoudao relie huanying" 〈柯庆施欢宴印度尼西亚合作国会代表团 印度尼西亚贵宾在上海参观工厂受到热烈欢迎〉 ("Ke Qingshi fetes the Indonesian Gotong Royong Parliament delegation; the Indonesian guests tour Shanghai factories to a warm welcome"), [[w.renmin-ribao]], [Oct. 7, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/07/2/). The words: 五日晚上 (the evening of the 5th) (Oct. 7, 1963, 2). The order: after [[cal.1963-10-05.china-foreign-12]], Lukman at the banquet speaks of the Shanghai Industrial Exhibition as seen ([[w.renmin-ribao]], [Oct. 7, 1963, 2](https://cn.govopendata.com/renminribao/1963/10/07/2/)). Names: Ke Qingshi, Lukman, Li Weihan, Zhang Su, Lian Guan, Liu Shuzhou, Jin Zhonghua, Zhang Chengzong, Zhao Zukang.'
     tags: [polity:prc, polity:id, name:ke-qingshi, name:lukman, name:li-weihan, name:zhang-su, name:lian-guan, name:liu-shuzhou, name:jin-zhonghua, name:zhang-chengzong, name:zhao-zukang]
     time_range:
       - 1963-10-05T11:00Z
