@@ -4644,15 +4644,16 @@ entries:
     date: '1962-08-25'
     thread: china-nuclear-diplomacy
     also: [soviet-union, testing]
-    c: The Soviet government informs China that it is ready to conclude an agreement with the United States on preventing the spread of nuclear weapons.
-    n: '[[w.brothers-in-arms]], 381 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record); [[w.westad-introduction]], 28 n.102 (in August 1962 the Soviets informed China that they accepted the American proposal in general); [[w.westad-sino-soviet-alliance-and]], 179 (Moscow''s word of its intention to negotiate a nonproliferation treaty with the United States, before Chen Yi''s reply in September). Made public: 1998.'
+    c: 'The Soviet government informs China that it is ready to conclude an agreement with the United States on preventing the spread of nuclear weapons.{1} By the "Malaiya zhenyan" 《马来亚箴言》 article''s account the notice says the Soviet government has taken on, on a proposal of Rusk''s, two commitments: the nuclear states are not to pass nuclear weapons or the technical information for making them to states without them; those states are not to make such weapons, seek them from the nuclear states or accept such information.{2}'
+    n: '[[w.brothers-in-arms]], 381 (Deng Xiaoping''s speech of July 8, 1963, in the Soviet record); [[w.westad-introduction]], 28 n.102 (in August 1962 the Soviets informed China that they accepted the American proposal in general); [[w.westad-sino-soviet-alliance-and]], 179 (Moscow''s word of its intention to negotiate a nonproliferation treaty with the United States, before Chen Yi''s reply in September); [[w.renmin-ribao]], [Sept. 11, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/11/5/). Made public: 1998. Check: "Made public: 1998" against the press of 1963: the "Malaiya zhenyan" article in [[w.renmin-ribao]], [Sept. 11, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/11/5/), gives the notice''s terms, citing the Chinese government''s statement of Aug. 15, 1963.'
     src:
-      c: 999ab9ef
+      c: d43b035f
       rows:
-        - 'w.brothers-in-arms 381: all'
-        - 'via x.1963-07-05.records-cpsu-ccp-delegations: all'
+        - 'w.brothers-in-arms 381: 1'
+        - 'via x.1963-07-05.records-cpsu-ccp-delegations: 1'
         - 'w.westad-introduction 28 n.102: ?'
         - 'w.westad-sino-soviet-alliance-and 179: ?'
+        - 'w.renmin-ribao [Sept. 11, 1963, 5]: 2'
     tags: [polity:ussr, polity:prc, vis:only:ussr+prc]
   - id: cal.1962-08-25.china-leadership-8
     when: Aug. 25
@@ -4891,14 +4892,18 @@ entries:
     date: '1962-08-27'
     place: geneva
     thread: testing
-    c: 'The American and British delegates at Geneva table two draft treaties: a comprehensive ban with on-site inspections by international teams;{1} a ban in the atmosphere, outer space and under water, without them. The conference recesses early in September.{2}'
-    n: '[[w.poole-joint-chiefs-of-staff]], 100; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 340; [[w.chang-friends-and-enemies]], 234 (Dean tables a comprehensive ban and a backup ban in the atmosphere, outer space and under water, the second almost the treaty of a year later; the Soviets reject both). To check: [[w.dean-test-ban-and-disarmament]], 90–91; [[w.jacobson-diplomats-scientists-and-politicians]], 397–413 (cited by [[w.chang-friends-and-enemies]], 234 n.11).'
+    c: 'The American and British delegates at Geneva table two draft treaties: a comprehensive ban with on-site inspections by international teams;{1} a ban in the atmosphere, outer space and under water, without them.{3} The conference recesses early in September.{4}'
+    cut_from:
+      '3': '2'
+      '4': '2'
+    n: '[[w.poole-joint-chiefs-of-staff]], 100; [[w.kaplan-mcnamara-ascendancy-1961-1965]], 340; [[w.chang-friends-and-enemies]], 234 (Dean tables a comprehensive ban and a backup ban in the atmosphere, outer space and under water, the second almost the treaty of a year later; the Soviets reject both); [[w.renmin-ribao]], [Sept. 11, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/11/5/). To check: [[w.dean-test-ban-and-disarmament]], 90–91; [[w.jacobson-diplomats-scientists-and-politicians]], 397–413 (cited by [[w.chang-friends-and-enemies]], 234 n.11).'
     src:
       c: efc0636c
       rows:
-        - 'w.poole-joint-chiefs-of-staff 100: 1, 2'
+        - 'w.poole-joint-chiefs-of-staff 100: 1, 3, 4'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 340: 1'
         - 'w.chang-friends-and-enemies 234: ?'
+        - 'w.renmin-ribao [Sept. 11, 1963, 5]: 3'
     time_range:
       - 1962-08-27T08:00Z
       - 1962-08-27T16:00Z
