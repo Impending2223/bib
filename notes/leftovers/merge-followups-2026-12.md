@@ -485,3 +485,4 @@ Each is an item to enter, or to send to a reader, unless its note gives a ground
 - Mahamba's letter to Hammarskjöld may stand in two entries (a matching-pass job's note, Dec. 16: pairs 685 and 754 of the test); compare them.
 - Feb. 14: the sentence on the Communist statement (Khrushchev's speech of Jan. 6) may stand in both cal.1961-02-14.soviet-union-9 (said by Rusk) and cal.1961-02-14.soviet-union-10 (said by Kennedy), from one memorandum; check who said it (a matching-pass job's note, Dec. 16).
 - Feb. 4: Scheyven's talk with Rusk may stand in both cal.1961-02-04.congo-3 and cal.1961-02-04.congo-5, with different points; compare (a matching-pass job's note, Dec. 16).
+- Canada: an entry cal.*.canada-7 may state Kennedy's first bunker-oil decision that canada-6 records; canada-14 may mention the new party that canada-22 records (a matching-pass job's note, Dec. 16: pairs 1393, 1520, 1637 of the test, notes/workflow-trial/match/key.tsv); compare.
