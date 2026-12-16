@@ -31,7 +31,7 @@ def joined_pairs(series):
     for f in sorted(glob.glob(os.path.join(store.ROOT, "inbox", "merged", "*.yaml"))):
         for e in dupes.patch_adds(f):
             adds.setdefault(e["id"], e)
-    out, other = [], 0
+    out = []
     for lst in series.lists.values():
         if lst.kind != "calendar":
             continue
