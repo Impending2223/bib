@@ -1,6 +1,6 @@
 # Trial A: the duplicate list and bounded runs, on FRUS, February 1961
 
-The first trial of `work/proposals/workflow-efficiency.md` (section 4), run on the night of Dec. 15 to 16, 2026, on the owner's ruling of Dec. 15 (`rules/owner-words/2026-12.md`). The figures come from `notes/runs.tsv` (`python3 tools/workflow/runs.py show`), the audit notes, and the merge flags in `notes/workflow-trial/`. The one step not yet run is the full comparison of the month by hand, which waits for the owner (`work/questions.md`).
+The first trial of `work/proposals/workflow-efficiency.md` (section 4), run on the night of Dec. 15 to 16, 2026, on the owner's ruling of Dec. 15 (`rules/owner-words/2026-12.md`). The figures come from `notes/runs.tsv` (`python3 tools/workflow/runs.py show`), the audit notes, and the merge flags in `notes/workflow-trial/`. The full comparison of the month by hand was started on Dec. 16, on the owner's word ("Immediate"), in five Opus jobs over day sheets made by `tools/workflow/daysheets.py`; their findings go in `notes/workflow-trial/comparison-*.tsv`.
 
 ## What was run
 
@@ -54,8 +54,12 @@ Each list, reader and audit together (tokens here are still the figure the syste
 
 The flag the merge writes (`tools/bib/merge.py`, `find_duplicates`: the same date, and the same thread or nearly the same words) was never tested against the 95% level set for `./bib dupes`. On the same 212 joined pairs it catches 90 (42.5%); `./bib dupes` catches 192 (90.6%) (`python3 tools/workflow/flags.py oldflag`). In this trial it raised 731 flags and none was a duplicate; the 19 real duplicates were struck by the readers and audits before the merge. Used at the merge in its place, `./bib dupes` would not raise fewer flags: on the 1,102 new February entries it would flag 572 at a level that catches as many joined pairs as the old flag (8), and 988 at a level that catches three in four (5) (`flags.py asflag`). It is a better search, not a better filter.
 
+### The flag narrowed, Dec. 16
+
+On the owner's word of Dec. 16, 2026 ("narrow the merge flag and run the comparison. Immediate."), the merge now flags two calendar entries of one day only where their lines are nearly the same words (a ratio over 0.6). A shared thread alone no longer flags. Readers and audits go on finding duplicates before the merge. The full comparison is the check that nothing slips past them. Tests: `tests/unit/test_dupflag.py`; the golden `10-fields` lost the one flag of two month-dated entries of one thread (patch-check's own warning on that pair stays).
+
 ## Left to do
 
-- The full comparison of the month by hand (one Opus job): the only measure of missed duplicates. It waits for the owner's word, since it is the one cost that belongs to the trial alone.
+- The full comparison of the month by hand: the only measure of missed duplicates. Running since Dec. 16 (above).
 - The follow-ups the merges left are in `notes/leftovers/merge-followups-2026-12.md`.
 - Trial B (reading from text) and scripts 3 to 5 and 7 wait until the owner has seen this.
