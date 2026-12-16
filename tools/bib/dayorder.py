@@ -8,18 +8,22 @@ STYLE
    subthread under its parent, "Parent: Sub"), folded, then `c` as plain text, folded (store.fold: no accents, case
    or punctuation). No file is reordered: where the merge or a writer places an entry within its month no longer
    matters to the page.
-2. `follows: [<id>, ...]`, optional, hidden: the entry follows the entries named, the same day. The day's order is then
-   a topological sort (Kahn's), the ready entry taken first by the key of 1, so entries with no link keep the
-   alphabetical order. The basis goes in the note ("By O'Donnell's account, after the meeting"). Not `after:` (the
-   patch format's word). Later, in a tick-tock, an untimed linked entry shows "later", never a made-up hour.
+2. `follows: [<id>, ...]`, optional, hidden: the entry follows the entries named: of the same day, of the same month
+   or year (two loose dates, whatever their `at:`), or of an earlier day (a letter dated one day and delivered
+   another; the owner, Dec. 15, 2026: "amend the implementation so 'follows:' translates into backwards and forwards
+   'See' links"; C14). Within a day, or a month's undated block, the order is then a topological sort (Kahn's), the
+   ready entry taken first by the key of 1, so entries with no link keep the alphabetical order; across days the
+   dates order the pair, and the link gives the "See" of 8. The basis goes in the note ("By O'Donnell's account,
+   after the meeting"). Not `after:` (the patch format's word). Later, in a tick-tock, an untimed linked entry shows "later", never a made-up hour.
 3. `time:`, optional, hidden: a full ISO instant in UTC, '1961-10-17T00:30Z' (seconds where the record gives them),
    the local time turned to UTC by the place's zone in the IANA database (a Washington evening falls on the next UTC
    day). Checked, not shown or sorted on, until days are thick enough for a tick-tock. `time_approx: true` beside it:
    a time the source gives loosely ("that evening", "about 7"), shown "about 7 p.m." when times are shown (EDTF's
    `~`). Never a placeholder to force an order: that is what `follows` is for.
 4. check [day-order]: an error on a `time` not in the form, or more than a day from the entry's date; `time_approx`
-   without `time`, or not true; a `follows` id that names nothing, an entry of another day, itself, a cycle; a pair
-   whose times contradict the link (the follower's time before the one it follows).
+   without `time`, or not true; a `follows` id that names nothing, itself, an entry dated wholly after the follower
+   (its first possible day after the follower's last: a month-dated entry spans its month, a year-dated its year), a
+   cycle; a pair whose times contradict the link (the follower's time before the one it follows).
 5. `time_range: [<from>, <to>]`, optional, hidden (the owner's ruling, Nov. 5, 2026: "Yes, add the ranges and sort by
    time first"): where the record places an event in a span of the day but gives no hour, the earliest and latest
    instants it allows, in UTC as `time` is; its basis in the note (the chamber sat from noon to 6:07 p.m.: the Daily
@@ -65,6 +69,17 @@ STYLE
    (1967)"), each State named before its own where there are several. Nothing where the register gives no hour, for
    any State of the entry. Not in `n`: it is the law's hour, not the event's record. It is not a time and places
    nothing (the pin does). check [day-order]: the line's form, a basis linked, an entry of one day.
+8. "See" both ways (C7; the owner, Dec. 15, 2026, above, and: "we may want to amend the implementation of the forward
+   and backward 'See' links to permit parenthetical notes indicating what it is we're 'See'-ing (e.g., 'See MM DD
+   (delivered)')"): wherever `follows:` links two calendar entries, on one day or across days, the build prints in
+   each one's note a sentence "See [[the other]]." (with_see), shown as the other's date, after "To check:" and any
+   "See" the note has, before "Names:" and "Check:" (C19). One sentence for all an entry's links, in the calendar's
+   order, a semicolon between ("See [[a]]; [[b]] (delivered)."). An entry the note already links (a "See [[id]]" a
+   reader wrote, "The order: after [[id]], ..." of the `follows` op) is not given again. `see_as:`, optional, hidden,
+   a few words on what the entry is, set in parentheses after its date wherever another entry's "See" names it:
+   `see_as: delivered` on the entry of the handing-over, so the letter's entry reads "See Mar. 4 (delivered)", and
+   `see_as: dated` on the letter's. Nothing is written into the data: the build makes the sentence. check
+   [day-order]: `see_as` a few plain words (at most six; no brackets, links, parentheses or full stop).
 """
 import datetime
 import re
@@ -285,6 +300,102 @@ def polls_problems(e):
     return out
 
 
+def span(d):
+    """The first and last day a calendar date allows, (date, date): a day itself, a month its month, a year its year;
+    None for anything else."""
+    d = str(d or "")
+    try:
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2}", d):
+            x = datetime.date.fromisoformat(d)
+            return x, x
+        if re.fullmatch(r"\d{4}-\d{2}", d):
+            y, m = int(d[:4]), int(d[5:])
+            nxt = datetime.date(y + (m == 12), m % 12 + 1, 1)
+            return datetime.date(y, m, 1), nxt - datetime.timedelta(days=1)
+        if re.fullmatch(r"\d{4}", d):
+            return datetime.date(int(d), 1, 1), datetime.date(int(d), 12, 31)
+    except ValueError:
+        return None
+    return None
+
+
+def _later(lead, follow):
+    """Whether the entry led (dated `lead`) must lie wholly after its follower (dated `follow`): the leader's first
+    possible day after the follower's last (STYLE 4). Dates the calendar cannot read are left to check's date rules."""
+    a, b = span(lead), span(follow)
+    return bool(a and b and a[0] > b[1])
+
+
+SEE_AS = re.compile(r"^[^\[\]()<>.;:]+$")
+
+
+def see_as_ok(v):
+    """STYLE 8: `see_as` a few plain words."""
+    return isinstance(v, str) and bool(SEE_AS.match(v.strip())) and v == v.strip() and len(v.split()) <= 6
+
+
+_SEE = {}
+
+
+def _see_map(lst):
+    """(id -> the ids `follows:` links it to, either way, in the calendar's order; id -> entry), kept for the list
+    while its sections' entries stand."""
+    key = (id(lst), tuple((len(s.entries), id(s.entries)) for s in lst.walk()))
+    if _SEE.get(id(lst), (None,))[0] == key:
+        return _SEE[id(lst)][1:]
+    idx = {e["id"]: e for _, e in lst.entries()}
+    aliases = {a: e["id"] for e in idx.values() for a in e.get("aliases") or []}
+    pairs = {}
+    for eid, e in idx.items():
+        for f in store.as_list(e.get("follows")):
+            g = idx.get(f) or idx.get(aliases.get(f, ""))
+            if g is None or g["id"] == eid:
+                continue
+            pairs.setdefault(eid, {})[g["id"]] = 0      # it follows g: g comes first
+            pairs.setdefault(g["id"], {})[eid] = 1
+    out = {eid: sorted(o, key=lambda x, o=o: (str(idx[x].get("date") or ""), o[x], x)) for eid, o in pairs.items()}
+    _SEE[id(lst)] = (key, out, idx)
+    return out, idx
+
+
+def see_links(lst):
+    """id -> the ids `follows:` links it to, either way (STYLE 8), each once, in the calendar's order (date, then the
+    one led before the one following, then id)."""
+    return _see_map(lst)[0]
+
+
+def see_sentence(lst, e, text=""):
+    """The sentence "See [[a]]; [[b]] (delivered)." for the entries `follows:` links `e` to (STYLE 8), leaving out any
+    the text already links (by id or alias); "" where none is left."""
+    links, idx = _see_map(lst)
+    others = links.get(e.get("id"), [])
+    if not others:
+        return ""
+    linked = {x.strip() for x in re.findall(r"\[\[([^\]|]+)", text or "")}
+    items = []
+    for o in others:
+        g = idx[o]
+        if o in linked or linked & set(g.get("aliases") or []):
+            continue
+        words = g.get("see_as")
+        items.append(f"[[{o}]] ({words})" if see_as_ok(words) else f"[[{o}]]")
+    return f"See {'; '.join(items)}." if items else ""
+
+
+def with_see(lst, e, text):
+    """The note with its "See" sentence for the `follows:` links (STYLE 8): after "To check:" and the note's own "See"
+    sentences, before "Names:" and "Check:"; the note as it was where there is nothing to add."""
+    if lst.kind != "calendar":
+        return text
+    see = see_sentence(lst, e, text)
+    if not see:
+        return text
+    from .notemerge import sentences
+    ss = sentences(text) if text else []
+    k = next((i for i, x in enumerate(ss) if x.startswith(("Names: ", "Check: "))), len(ss))
+    return " ".join(ss[:k] + [see] + ss[k:])
+
+
 def _instant(t):
     m = TIME.match(str(t))
     if not m:
@@ -341,6 +452,9 @@ def problems(series):
                 out.append((eid, "range_basis without its range (a kind range: with its time_band and time_zone)"))
         if e.get("polls_close") is not None:
             out += [(eid, m) for m in polls_problems(e)]
+        if e.get("see_as") is not None and not see_as_ok(e["see_as"]):
+            out.append((eid, f"see_as {e['see_as']!r}: a few plain words, at most six, no brackets, links or full "
+                             "stop ('delivered'; dayorder STYLE 8)"))
         if e.get("time_band") is not None:
             if e["time_band"] not in BANDS:
                 out.append((eid, f"time_band {e['time_band']!r}: one of {', '.join(BANDS)}"))
@@ -352,10 +466,8 @@ def problems(series):
                 out.append((eid, "follows itself"))
             elif g is None:
                 out.append((eid, f"follows {f}: no such entry"))
-            elif str(g.get("date")) != str(e.get("date")) or len(str(e.get("date", ""))) != 10 and (
-                    not e.get("at") or str(e.get("at")) != str(g.get("at"))):   # two entries of one month or year
-                # placed at one point ('at:') are of one day for this (the owner, Dec. 3, 2026, on Wu Lengxi's entry)
-                out.append((eid, f"follows {f}, an entry of another day ({g.get('date')})"))
+            elif _later(g.get("date"), e.get("date")):      # across days, months or loose dates: not backwards (2)
+                out.append((eid, f"follows {f}, an entry of a later date ({g.get('date')}, this one {e.get('date')})"))
             else:
                 a, b = _instant(g.get("time")), _instant(e.get("time"))
                 if a and b and b < a:

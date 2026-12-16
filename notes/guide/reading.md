@@ -141,7 +141,7 @@ The audit. `./bib check` counts the entries where a parenthetical names a tagged
 
 Checking the cites already made (C29). Each case that is not a plain "supports" is a row of your book-check file: entry id, what the entry says, what the source says (page), any third record, your ruling.
 
-The old letter units. The build still labels the parts of `c` A, B, C, split at the ends of sentences and at semicolons. An op that names units by letter (`units: 'A, C'`, a variant's `unit`, a `src` row's letters) carries `base:` the rev `./bib show` printed, and is refused where the line has changed since (`tools/bib/addops.py`). Write new ops with `on:`.
+The old letter units. The build still labels the parts of `c` A, B, C, split at the ends of sentences and at semicolons, for its own use. Name a part by its words (`on:`), never by a letter or a number (C25). An op of a patch written before Nov. 25, 2026 that names units by letter (`units: 'A, C'`, a variant's `unit`, a `src` row's letters) is read only with `base:` the rev `./bib show` printed, and is refused where the line has changed since (`tools/bib/addops.py`, STYLE 8).
 
 ## Witnesses
 
@@ -216,7 +216,7 @@ Other bases:
 
 The script. `tools/sequence/page_order.py` reads the printed order from the pages; a held link the page's own text confirms goes in. Held links are ops in `inbox/held/`, which no merge reads.
 
-Entries of one month. Two entries with the same month or year in `date` and the same `at:` stand on one day of the calendar and take `follows:` where the record gives their order (Wu Lengxi: the Standing Committee met "later" than the Secretariat, April 1960). Until `tools/bib/dayorder.py` accepts such a link, the patch is held in `inbox/held/`.
+Entries of one month, and across days. Two entries with the same month or year in `date`, whatever their `at:`, take `follows:` where the record gives their order (Wu Lengxi: the Standing Committee met "later" than the Secretariat, April 1960). So do two entries of different days, where the record shows the later one comes of the earlier (a letter dated one day and delivered another: two entries, the delivery `follows:` the letter). `check` refuses a link to an entry dated wholly after the follower (`tools/bib/dayorder.py`, STYLE 2, 4). The build prints "See" both ways for every link (C7). To say what is seen, give the entry a few plain words in `see_as:` (at most six): `see_as: delivered` on the delivery, `see_as: dated` on the letter, and the letter's note shows "See Mar. 4 (delivered)" (STYLE 8). A link the note already has (a "See [[id]]" written by hand, "The order: after [[id]], ...") is not printed twice.
 
 ## People rows
 

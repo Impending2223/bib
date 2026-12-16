@@ -40,8 +40,9 @@ STYLE
     `place-key` ops (places.PENDING); a single key or a list (no cap: ruling 88 as amended). The `place` additive op holds its own
     (addops.place).
 12. The day's order (dayorder.problems, check's day rules) on the calendar as the dry run leaves it: a `follows` naming
-    nothing, itself, or an entry of another day (an exact day: two month- or year-dated entries cannot follow one
-    another), a time before the one it follows, a cycle. Held on the whole calendar, not the touched ids: a cycle is
+    nothing, itself, or an entry dated wholly after the follower (a link across days, months or loose dates is taken,
+    whatever their `at:`: dayorder STYLE 2, 4), a time before the one it follows, a cycle; a `see_as` not a few plain
+    words (dayorder STYLE 8). Held on the whole calendar, not the touched ids: a cycle is
     reported on whichever end the search meets last, and an entry following one the patch moves or deletes is not
     the patch's. An error the tree already had is not the patch's.
 13. The calendar's `name:` tags as the dry run leaves it, held to check's lives rule (lives.problems): each the key
