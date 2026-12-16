@@ -76,6 +76,14 @@ STYLE (the owner's rules, Oct. 21, 2026):
     centred, a day a link to its block where the page has one (finish(), DAYS), else its number; the days before the
     page's first blank; a blank line; the months after it in their own columns. The year goes on the weekday row where
     no months come before. Departures from the grid: seven columns, the weekday row, the blank lines, the centring.
+ 9. A link in the contents to the year, the month or the day that comes first on its page goes to the top of the page,
+    with no anchor: on its own page "#", from another page the page's name alone ("cal1961H1.html"); a link to any
+    other year, month or day goes to its anchor (the owner, Dec. 16, 2026: "clicking a link to a named year, month,
+    etc. from a navigation tool should only navigate to that year, month, etc., if that year, month, etc., is not the
+    first year, month, etc. on that page; it should navigate to the top of the page otherwise"). The first of each is
+    read from the built page (tops: its first year's heading, its first month's, its first day's block), and the
+    contents' links are changed once every part is built and routed (to_top, in build.write_calendar). The link keeps
+    its data-id, so the read marks' counts and the Outline drawer's current month are as before.
 """
 import calendar
 import datetime
@@ -475,6 +483,36 @@ def fill(page, lst, half):
                 bills_seen.add(aid)
             items.append((calsplit.href(lst, h, aid), lab, d))
     return style(page.replace(SLOT, _list(items), 1))
+
+
+TOPS = (re.compile(r'\sid="(y\d{4})"'),                                   # a year's heading (daybook.py, STYLE 17)
+        re.compile(r'<h[1-6] id="(\d{6}[a-z]?)"'),                          # a month's (196104, 196601b)
+        re.compile(r'<div class="day(?: [^"]*)?" id="(d\d{4}-\d\d-\d\d)"'))  # a day's block
+NAV = re.compile(r'<nav class="toc" aria-label="Contents">.*?</nav>', re.S)
+NAV_HREF = re.compile(r'href="([^"#]*)#([^"]+)"')
+
+
+def tops(page):
+    """The anchors of the year, the month and the day that come first on a calendar page (STYLE 9)."""
+    out = set()
+    for rx in TOPS:
+        m = rx.search(page)
+        if m:
+            out.add(m.group(1))
+    return out
+
+
+def to_top(page, firsts, own):
+    """The contents' links (STYLE 9) to a year, month or day first on its page, sent to the page's top: firsts is
+    {file: tops(its page)}, own the page's own file ("cal1961H1.html")."""
+    def link(m):
+        path, anchor = m.group(1), m.group(2)
+        file = path.rsplit("/", 1)[-1] or own
+        if anchor not in firsts.get(file, ()):
+            return m.group(0)
+        return 'href="#"' if file == own else f'href="{path}"'
+
+    return NAV.sub(lambda m: NAV_HREF.sub(link, m.group(0)), page, count=1)
 
 
 def style(page):

@@ -9,6 +9,9 @@
   var held=new Set(), pending=new Map(), dropped=new Set(), asked=false, flushT=0, bc=null;
   var holders=[], byId=new Map(), lisById=new Map(), main=document.getElementById('doc')||document.body;
   var panel=null, sum=null, note=null, total=null;
+  var me=document.querySelector('script[src*="readmarks-"]'), DIR=me?me.getAttribute('src'):'read/';
+  DIR=DIR.slice(0,DIR.lastIndexOf('/')+1);
+  var ROOT=DIR.replace(/read\/$/,'');   // the site's root, where the permalinks' resolver is (permalink.py)
 
   function eid(li){                     // the entry's id: a Names page's 'key~id', a thread's or a place's 't-id'
     var i=li.id||'', k=i.lastIndexOf('~');
@@ -21,7 +24,7 @@
   function plain(a){ return a.replace(/^[a-z0-9]+--/,''); }   // the reader's anchors: 'cal--196104'
 
   // ---------------------------------------------------------------- what counts where (STYLE 4)
-  function Holder(el,at){ this.el=el; this.at=at; this.ids=new Set(); this.n=-1; this.ch=-1; this.span=null; }
+  function Holder(el,at){ this.el=el; this.at=at; this.ids=new Set(); this.lis=new Map(); this.via=new Map(); this.n=-1; this.ch=-1; this.span=null; }
   function level(el){
     if(el.tagName==='DIV') return +(el.getAttribute('data-h')||4);
     return +el.tagName.charAt(1)-(el.classList.contains('yh')?0.5:0);
@@ -42,19 +45,19 @@
     var lis=main.querySelectorAll('li[data-rv]'), own=lis.length>0, byEl=new Map();
     var items=main.querySelectorAll('h1,h2,h3,h4,h5,h6,div.day,li[data-rv]'+(own?'':',a[data-rg]'));
     var stack=[];
-    function holder(el,at){ var h=old.get(el)||new Holder(el,at); h.ids=new Set(); h.n=-1; holders.push(h); byEl.set(el,h); return h; }
+    function holder(el,at){ var h=old.get(el)||new Holder(el,at); h.ids=new Set(); h.lis=new Map(); h.via=new Map(); h.n=-1; holders.push(h); byEl.set(el,h); return h; }
     for(var i=0;i<items.length;i++){
       var el=items[i];
       if(el.closest('.rd,#pv')) continue;
       if(el.tagName==='LI'){
         var id=eid(el); PAGE.set(id,el.getAttribute('data-rv'));
         if(!lisById.has(id)) lisById.set(id,[]); lisById.get(id).push(el);
-        stack.forEach(function(h){ h.ids.add(id); });
+        stack.forEach(function(h){ h.ids.add(id); if(!h.lis.has(id)) h.lis.set(id,el); });
         continue;
       }
       if(el.tagName==='A'){              // an index's link: its group, to the headings above it (no entries here)
         var g=fileGroup(el.getAttribute('data-rg'));
-        if(g) stack.forEach(function(h){ g.forEach(function(x){ h.ids.add(x); }); });
+        if(g) stack.forEach(function(h){ g.forEach(function(x){ h.ids.add(x); if(!h.via.has(x)) h.via.set(x,el); }); });
         continue;
       }
       var lv=level(el);
@@ -71,16 +74,18 @@
       if(a.closest('.rd,#pv')) return;
       var h=old.get(a)||new Holder(a,a), ids=null, rg=a.getAttribute('data-rg'), di=a.getAttribute('data-id');
       h.n=-1;
+      h.lis=new Map();
       if(rg) ids=fileGroup(rg);
       else {
         var t=document.getElementById(di), th=t&&byEl.get(t);
         ids=th?Array.from(th.ids):fileRange(di);
+        if(th) h.lis=th.lis;
       }
       if(!ids) return;
-      h.ids=new Set(ids); h.link=true; holders.push(h);
+      h.ids=new Set(ids); h.link=true; h.rg=rg; holders.push(h);
     });
     total=null;                          // the panel's count: the page's entries; an index's, the calendar's
-    if(own){ total=new Holder(null,null); PAGE.forEach(function(_,id){ total.ids.add(id); }); }
+    if(own){ total=new Holder(null,null); PAGE.forEach(function(_,id){ total.ids.add(id); total.lis.set(id,lisById.get(id)[0]); }); }
     else if(FILE){ total=new Holder(null,null); FILE.e.forEach(function(x){ if(x[1]) total.ids.add(x[0]); }); }
     if(total) holders.push(total);
     holders.forEach(function(h){ h.ids.forEach(function(id){ if(!byId.has(id)) byId.set(id,[]); byId.get(id).push(h); }); });
@@ -93,6 +98,24 @@
     var n=0,c=0;
     h.ids.forEach(function(id){ if(unread(id)){ n++; if(changed(id)) c++; } });
     h.n=n; h.ch=c; h.dirty=true;
+  }
+
+  // ---------------------------------------------------------------- where a count goes (STYLE 4)
+  function first(h){                   // the first unread entry the count counts, in its order
+    var it=h.ids.values(), r;
+    while(!(r=it.next()).done) if(unread(r.value)) return r.value;
+    return null;
+  }
+  function target(h){                  // its place: on this page; else on the page its link goes to (a person's, a
+    var id=first(h); if(!id) return '';                        // thread's, a place's); else its permalink (e.html)
+    var li=h.lis.get(id);
+    if(li) return '#'+li.id;
+    var a=h.rg?h.el:h.via.get(id), rg=a&&a.getAttribute('data-rg');     // (an index's heading: by the link under it)
+    if(rg){
+      var k=rg.indexOf(':'), fam=rg.slice(0,k), base=(a.getAttribute('href')||'').split('#')[0];
+      return base+'#'+(fam==='nm'?rg.slice(k+1)+'~'+id:'t-'+id);
+    }
+    return ROOT+'e.html#'+id;
   }
 
   // ---------------------------------------------------------------- painting
@@ -109,10 +132,11 @@
         if(!h.span){
           if(!h.link&&h.at.tagName&&/^H[1-6]$/.test(h.at.tagName)&&!h.at.hasAttribute('data-short'))
             h.at.setAttribute('data-short',h.at.textContent.trim());   // the outline and the wheel keep the heading's words
-          h.span=document.createElement('span'); h.span.className='rc';
+          h.span=document.createElement('a'); h.span.className='rc';
           if(h.link) h.at.insertAdjacentElement('afterend',h.span); else h.at.appendChild(h.span);
         }
         h.span.textContent=h.n.toLocaleString('en-US'); h.span.title=label(h);
+        var go=target(h); if(h.span.getAttribute('href')!==go) h.span.setAttribute('href',go);
         h.span.setAttribute('aria-label',label(h)); h.span.hidden=false;
       } else if(h.span) h.span.hidden=true;
     });
@@ -132,7 +156,8 @@
     if(!sum) return;
     if(!total){ sum.textContent=''; return; }
     var own=PAGE.size>0;
-    sum.innerHTML=(own?'Unread here: ':'Unread in the calendar: ')+'<b>'+fmt(total.n)+'</b> of '+fmt(total.ids.size)+
+    var go=total.n?target(total).replace(/&/g,'&amp;').replace(/"/g,'&quot;'):'';
+    sum.innerHTML=(own?'Unread here: ':'Unread in the calendar: ')+(go?'<a href="'+go+'"><b>'+fmt(total.n)+'</b></a>':'<b>'+fmt(total.n)+'</b>')+' of '+fmt(total.ids.size)+
       ' entries'+(total.ch?'; <b>'+fmt(total.ch)+'</b> changed since read':'')+'.';
   }
 
@@ -311,8 +336,7 @@
 
   // ---------------------------------------------------------------- start: the marks, then the file
   function loadFile(){
-    var me=document.querySelector('script[src*="readmarks-"]'), src=me?me.getAttribute('src'):'read/';
-    var dir=src.slice(0,src.lastIndexOf('/')+1);
+    var dir=DIR;
     try{
       fetch(dir+'now.json',{cache:'no-cache'}).then(function(r){ if(!r.ok) throw r; return r.json(); })
       .then(function(n){ return fetch(dir+n.marks).then(function(r){ if(!r.ok) throw r; return r.json(); }); })
