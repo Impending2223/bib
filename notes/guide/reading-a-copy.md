@@ -1,6 +1,6 @@
 # Getting a source and reading its page: the recipes
 
-For every reader and auditor, and for the session that briefs them. These problems are solved; do it this way. The rules are rules C2 and C35 of `rules/content.md`. The owner, Nov. 24, 2026: "these are all solved problems... can you write the solution to them somewhere the readers (and you!) can find and read?"
+For every reader and auditor, and for the session that briefs them. These problems are solved; do it this way. The rules are rules C2 and C36 of `rules/content.md`. The owner, Nov. 24, 2026: "these are all solved problems... can you write the solution to them somewhere the readers (and you!) can find and read?"
 
 The recipes below are the ones the Opus auditors used on the night of Nov. 24, 2026, to read both volumes of Yang Shangkun's diary (24 MB and 20 MB scans with no text layer) and seven other works. Earlier runs used the same download line (`notes/book-checks/thomas-robert-kennedy.md`, `young-two-suns.md`).
 
@@ -77,7 +77,7 @@ p=479; off=6
 pdftoppm -f $((p+off)) -l $((p+off)) -r 90 -png book.pdf page
 ```
 
-Read the image. That is the reading. A file's size, a missing text layer and poor OCR are never grounds to take a page's content from an earlier reader's parenthetical (C35).
+Read the image. That is the reading. A file's size, a missing text layer and poor OCR are never grounds to take a page's content from an earlier reader's parenthetical (C36).
 
 ## 6. Find a passage: text layers, OCR, EPUBs, ZIPs
 
