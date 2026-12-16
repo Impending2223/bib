@@ -45,7 +45,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R4 | C2 [57fb] |
 | R5 to R16, R13 | C5 [1859]; the press list: `notes/guide/reading.md`, "The press" |
 | R15, R15a | C6 [69ba] |
-| R17, R25b | C7 [7f55] |
+| R17, R25b | C7 [49c1] |
 | R8a | C8 [ae29] |
 | R18 | C9 [97c5] |
 | R18a | C10 [d06f] |
@@ -62,7 +62,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R28 | C20 [416f]; `notes/guide/reading.md`, "The records" |
 | R29, R53 (cards) | C21 [86a4] |
 | R30 | C22 [47b0] |
-| R31 | C24 [8276] |
+| R31 | C24 [28c5] |
 | R32, R34 | C25 [a0f3]; `notes/guide/reading.md`, "The claim map" |
 | R35a | C26 [dc8b] |
 | R24 | C27 [ee3a] |
