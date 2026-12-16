@@ -14,7 +14,7 @@ On Dec. 16, 2026, at the owner's word, the documents that governed the work were
 | `briefs/superseded/` | The first briefs, October 2026 (common, primary, books, one book, histories, backfill, batch 3), and CLAUDE.md's reading paragraphs as they stood on Oct. 30. | The first reading runs. Short; the model the owner pointed to. | `rules/briefs/` |
 | `briefs/threads-new-audit-*.md` | Audits of the new threads' placings. | Read by `tools/threads/apply_new.py`, which applied them (Dec. 8). | Kept here because the tool reads them |
 | `rulings/owner-rulings.md` | The owner's rulings, numbered 1 to 156 and 172, with 35a to 35h; rewritten Dec. 9 so that one-offs became one-line pointers (83 KB). | Rules for future work, and defaults the session took. | `rules/content.md`, `rules/running.md`, `notes/guide/*.md` |
-| `rulings/minor-rulings.md` | The one-off defaults split out on Dec. 9, numbered 2 to 183 with the same numbers (48 KB). | One-case decisions for the owner to pass on. | Commit messages; the short list `work/proposals/old-rulings-short-list.md` |
+| `rulings/minor-rulings.md` | The one-off defaults split out on Dec. 9, numbered 2 to 183 with the same numbers (48 KB). | One-case decisions for the owner to pass on. | Commit messages; the short list, ruled Dec. 15, `archive/proposals/old-rulings-short-list.md` |
 | `rulings/owner-rulings-to-2026-12-09.md` | The rulings file before the Dec. 9 split (240 KB). | The same. | The same |
 | `handoff/handoff.md` | The hand-off: standing rules, the state, the queue, things to procure, questions, a "done" list (28 KB). Rewritten Dec. 8. | Passing the work from one session to the next. | `work/queue.md`, `work/questions.md`, `rules/running.md` |
 | `handoff/handoff-2026-11-10-to-2026-12-08.md` | The hand-off before Dec. 8 (322 KB of dated layers). | The same. | The same |
@@ -44,10 +44,10 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R3 | `rules/briefs/reader.md`, "The work" |
 | R4 | C2 [57fb] |
 | R5 to R16, R13 | C5 [4001]; the press list: `notes/guide/reading.md`, "The press" |
-| R15, R15a | C6 [2f0a] |
-| R17, R25b | C7 [4837] |
-| R8a | C8 [031f] |
-| R18 | C9 [3110] |
+| R15, R15a | C6 [69ba] |
+| R17, R25b | C7 [a004] |
+| R8a | C8 [4e2f] |
+| R18 | C9 [f30c] |
 | R18a | C10 [d06f] |
 | R19, R57 | C11 [7e7d] |
 | R20, R21 | C12 [0e49], C19 [97c4]; `notes/guide/reading.md`, "People rows" |
@@ -58,15 +58,15 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R33a, R33b | C17 [c749] |
 | R23 | C18 [9e06] |
 | R26, R26a | C19 [97c4]; `notes/guide/reading.md`, "The press" |
-| R26b | C9 [3110]; `notes/guide/reading.md`, "*Renmin ribao*" |
+| R26b | C9 [f30c]; `notes/guide/reading.md`, "*Renmin ribao*" |
 | R28 | C20 [416f]; `notes/guide/reading.md`, "The records" |
 | R29, R53 (cards) | C21 [86a4] |
 | R30 | C22 [47b0] |
 | R31 | C23 [1896] |
 | R32, R34 | C24 [a0f3]; `notes/guide/reading.md`, "The claim map" |
 | R35a | C25 [dc8b] |
-| R24 | C26 [e694] |
-| R27 | C27 [20c3]; `notes/guide/reading.md`, "Made public" |
+| R24 | C26 [ee3a] |
+| R27 | C27 [c2bc]; `notes/guide/reading.md`, "Made public" |
 | R33 | C28 [f2ce] |
 | R35 to R43 | C29 [8d6b]; `notes/guide/reading.md`, "Witnesses" |
 | R44, R48 | C30 [14ea] |

@@ -11,7 +11,7 @@ Eight linked bibliographies and a calendar for 1961-1974, and a ninth on Vietnam
 - `work/`: the queue, the questions for the owner, proposals.
 - `notes/guide/`: how to carry out the rules (index below). `notes/`: the working records of runs. `archive/`: retired material, with its map.
 
-Cite a rule as "C9 [3110]": its number and key (`./bib rules find KEY`). Run `./bib rules` before every commit that touches `rules/` or `work/`.
+Cite a rule as "C2 [57fb]": its number and key (`./bib rules find KEY`). Run `./bib rules` before every commit that touches `rules/` or `work/`.
 
 ## Entries, in short (full: `notes/guide/entries.md`)
 
@@ -31,7 +31,7 @@ Cite a rule as "C9 [3110]": its number and key (`./bib rules find KEY`). Run `./
   n: Sources. See [[cal.1961-02-20.school-aid]].
 ```
 
-Markup: `*Title*` italics; `[text](https://…)` a link; `[[w.id]]` a work's card (full cite at first appearance in a year's page, short form after); `[[id]]` another entry (shown as its date). YAML: single-quote a value holding `: ` or ` #` or starting with `*`, `[`, `'`, `"`; double an apostrophe inside (`'Kennedy''s'`). Type the keyboard's `'` and `"`; the build curls them. A calendar note points back ("See [[id]]"), not forward.
+Markup: `*Title*` italics; `[text](https://…)` a link; `[[w.id]]` a work's card (full cite at first appearance in a year's page, short form after); `[[id]]` another entry (shown as its date). YAML: single-quote a value holding `: ` or ` #` or starting with `*`, `[`, `'`, `"`; double an apostrophe inside (`'Kennedy''s'`). Type the keyboard's `'` and `"`; the build curls them. A calendar note points back to the event's first entry ("See [[id]]"); entries linked by `follows:` get "See" both ways from the build.
 
 ## Changing things, in short (full: `notes/guide/changing.md`)
 

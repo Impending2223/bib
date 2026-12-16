@@ -89,7 +89,7 @@ Each country: "Made public: abroad, *Current Background*, no. 819 (1967); in Chi
 - Name a country instead of "abroad" only where a source shows a printing reached one and not another. Otherwise one year serves for all.
 - A Hong Kong printing with no mainland printing cited is named alone. A Hong Kong printing after 1997 that came before any mainland printing is named on its own: "Made public: in Hong Kong, Bu Weihua (2008); on the mainland, [[w.x]] (2012)."
 
-When an act is public (C27). In a noncommunist state, an act done before the public at large or the press is presumed public. In a communist state, only open publication makes an act public. Either presumption gives way, event by event, to evidence named in the note.
+When an act is public (C27). In a noncommunist state, an act done before the public at large or the press is presumed public. In a communist state, only open publication makes an act public: printed openly, in an enduring form, not for internal or limited circulation, and not in a form or manner liable to later suppression. Either presumption gives way, event by event, to evidence named in the note.
 - Public in any state: a published editorial; an act the open press reported at the time, even where the only printing cited is an internal compilation of those reports.
 - Not public in a communist state without an open printing: a rally, a street shooting, a rail stoppage, queues, hoarding, rumors, fires seen by all; a wall poster, even the Peking University open-letter poster; a school Red Guard paper; an act done before a village, a work unit or an army unit; a killing shown in public in a rural county; a crime, an escape or a cadre's abuse known only from records or an archive file. Each takes "Made public:" with the first open printing, unless the note names evidence that the act was public at the time (a foreign press report of the day, say).
 
@@ -180,12 +180,12 @@ The procedure:
 2. Where the entries' words show the order ("named by Truman", "in reply to"): `follows: {id: <the later>, add: [<the earlier>]}` on the later entry, naming the entry it comes directly after (a reply to a reply names the reply).
 3. Where only a source shows it: `follows: {id: <the later>, add: [<the earlier>], basis: '[[w.card]], 541–42 ("that night")'}`. The op writes "The order: after [[the earlier]], <basis>." into the note, with no edit and no base.
 4. A pair the lines leave open: read the pages both entries cite for that day. Leave a pair only when the pages give no order; the note names each pair left, with the pages read.
-5. A link the record shows wrong: `follows: {id: <the later>, remove: [<the earlier>], why: <the record or the words that show it>}`. A link across two days is wrong.
+5. A link the record shows wrong: `follows: {id: <the later>, remove: [<the earlier>], why: <the record or the words that show it>}`. A link across days needs the record's own words for it ("delivered", "in reply to"); the build prints "See" both ways (C7).
 6. The auditor reads each day of the patch the same way and adds, corrects or strikes links.
 
 Further default orders, beside C14's: an announcement of a decision after the meeting that took it; a denial after the charge; an arrest after the act; a second session after the first; an act done during an event whose own line names the event ("during the Hoover–King meeting") after the event's entry.
 
-No order: the serial numbers of one body's acts of a day (Proclamation 18 and 17); an agenda's item order. A link runs within one day. A "See [[id]]" to an entry of the same day is a reason to ask, not an answer; an account shared by two acts of one hour is no order. Without a link, the site sorts the day by chief thread and first word; a weak presumption, labelled, is better.
+No order: the serial numbers of one body's acts of a day (Proclamation 18 and 17); an agenda's item order. A "See [[id]]" to an entry of the same day is a reason to ask, not an answer; an account shared by two acts of one hour is no order. Without a link, the site sorts the day by chief thread and first word; a weak presumption, labelled, is better.
 
 The printed order, the weakest presumption:
 - Where a chronology or volume is otherwise in the order of time, an item printed after another of the same day follows it, unless something goes against it on that pair: the items' words (a stop named as next or past, "this morning", "tonight"), an hour or part of the day, the route, a diary, any other source.

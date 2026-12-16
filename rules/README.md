@@ -60,7 +60,7 @@ A file that would pass its limit after a change must be cut in the same commit: 
 ## Numbers and keys
 
 Each rule is numbered in reading order (C1, C2 ... in `content.md`; S1, S2 ... in `running.md`) and carries a key in brackets: the first four hexadecimal digits of a checksum of the rule's own text. `./bib rules stamp` renumbers and restamps; nobody writes a number or a key by hand.
-- Cite a rule as "C7 [4837]". The number says where it is now; the key says which text was meant.
+- Cite a rule as "C2 [57fb]". The number says where it is now; the key says which text was meant.
 - If the key of a citation no longer matches the rule at that number, the rule has moved or changed. `./bib rules find 4837` finds the rule with that key today, or, if its text has changed, the commit where that key last appeared.
 - Old numbers (R18, ruling 114) are retired. `archive/README.md` says where to look them up.
 

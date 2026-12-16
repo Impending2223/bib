@@ -98,3 +98,22 @@ def test_hard_wrap_is_found(tmp_path, capsys):
     (tmp_path / "work/queue.md").write_text("# Queue\n\nA paragraph cut\nby a hard wrap.\n")
     assert rules.check() == 1
     assert "hard-wrapped" in capsys.readouterr().out
+
+
+def test_stamp_follows_each_rule_in_the_concordance(tmp_path, capsys):
+    _tree(tmp_path)
+    rules.stamp()
+    old = {r[4].split(".")[0]: r[1] for r in rules.parse_rules("C")}
+    (tmp_path / "archive").mkdir()
+    (tmp_path / "archive/README.md").write_text("| R2 | C3 [%s] |\n| R1 | C1 [%s] |\n" % (old["Second"], old["First"]))
+    # Second's text changes and the inserted rule goes: Second becomes C2 with a new key
+    content = (tmp_path / "rules/content.md").read_text()
+    content = content.replace("Points back to C1.", "Points back to C1 now.")
+    content = "\n".join(l for l in content.split("\n") if "Inserted" not in l)
+    (tmp_path / "rules/content.md").write_text(content)
+    rules.stamp()
+    new = {r[4].split(".")[0]: r[1] for r in rules.parse_rules("C")}
+    assert new["Second"] != old["Second"]
+    text = (tmp_path / "archive/README.md").read_text()
+    assert "| R2 | C2 [%s] |" % new["Second"] in text
+    assert "| R1 | C1 [%s] |" % old["First"] in text or "| R1 | C1 [%s] |" % new["First"] in text

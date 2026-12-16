@@ -95,13 +95,19 @@ def _governed_md(with_guides=True):
     return files
 
 
+CONCORDANCE = "archive/README.md"
+KEYED_RE = re.compile(r"\b([CS])(\d{1,3}[a-z]?) \[([0-9a-f]{4})\]")
+
+
 def stamp():
     mapping = {}
+    rekey = {}  # the key a rule had before this stamp -> its new "C7 [abcd]"
     for prefix, rel in RULE_FILES.items():
         rules = parse_rules(prefix)
         lines = _read(rel).split("\n")
         for n, (label, key, a, b, body) in enumerate(rules, 1):
             mapping[(prefix, label)] = str(n)
+            rekey[(prefix, key)] = "%s%d [%s]" % (prefix, n, _key(body))
             lines[a] = "**%s%d [%s]. " % (prefix, n, _key(body)) + lines[a][RULE_RE.match(lines[a]).end():]
         _write(rel, "\n".join(lines))
     changed = {k: v for k, v in mapping.items() if k[1] != v}
@@ -128,6 +134,12 @@ def stamp():
             if new != text:
                 _write(rel, new)
         # the keys depend only on the normalized text, so they stand
+    # the archive's concordance follows each rule to its new number and key
+    if os.path.exists(os.path.join(ROOT, CONCORDANCE)):
+        text = _read(CONCORDANCE)
+        new = KEYED_RE.sub(lambda m: rekey.get((m.group(1), m.group(3)), m.group(0)), text)
+        if new != text:
+            _write(CONCORDANCE, new)
     c1 = _c1_text()
     for rel in glob.glob(os.path.join(ROOT, "rules/briefs/*.md")):
         rel = os.path.relpath(rel, ROOT)
