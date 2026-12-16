@@ -44,6 +44,8 @@ from . import daybook, ledger, store
 from .markup import plain
 
 LEVEL = 0.3
+WIDTH = 1
+LOOSE = False
 PRES_LEVEL = 0.1
 MIN_WORDS = 3
 STOP = set("""about after also been being from have into more most only other over said says some such than that their
@@ -78,6 +80,7 @@ def item(e, where="tree"):
     threads = {t for t in [e.get("thread")] + store.as_list(e.get("also")) if t}
     text = store.fold(plain(str(e.get("c") or e.get("words") or "")))
     return {"id": str(e.get("id")), "date": d, "first": first, "last": last, "month": d if len(d) == 7 else None,
+            "year": d if len(d) == 4 else None,
             "thread": e.get("thread"), "threads": threads,
             "names": {str(t) for t in (e.get("tags") or []) if str(t).startswith("name:")},
             "places": set(store.as_list(e.get("place"))),
@@ -87,19 +90,46 @@ def item(e, where="tree"):
 
 
 def window(it):
-    """STYLE 1: (first, last) day of the entry's span and a day either side, or None."""
+    """STYLE 1: (first, last) day of a day-dated entry's span and WIDTH days either side, or None."""
     if not it["first"]:
         return None
-    one = datetime.timedelta(days=1)
-    return it["first"] - one, it["last"] + one
+    w = datetime.timedelta(days=WIDTH)
+    return it["first"] - w, it["last"] + w
+
+
+def months_of(it):
+    """The months ('1961-04') a day-dated entry's span touches."""
+    out, d = set(), it["first"]
+    while d and d <= it["last"]:
+        out.add(d.isoformat()[:7])
+        d = (d.replace(day=1) + datetime.timedelta(days=32)).replace(day=1)
+    return out
 
 
 def meets(it, x):
     """STYLE 1: x falls on it's days."""
+    if it["first"]:
+        if x["first"]:
+            w = window(it)
+            return x["first"] <= w[1] and w[0] <= x["last"]
+        if not LOOSE:
+            return False
+        if x["month"]:
+            return x["month"] in months_of(it)
+        return bool(x["year"]) and x["year"] in {m[:4] for m in months_of(it)}
     if it["month"]:
-        return x["month"] == it["month"]
-    w = window(it)
-    return bool(w and x["first"] and x["first"] <= w[1] and w[0] <= x["last"])
+        if x["month"]:
+            return x["month"] == it["month"]
+        if not LOOSE:
+            return False
+        if x["year"]:
+            return x["year"] == it["month"][:4]
+        return bool(x["first"]) and it["month"] in months_of(x)
+    if it["year"]:
+        if x["year"]:
+            return x["year"] == it["year"]
+        return LOOSE and bool(x["month"]) and x["month"][:4] == it["year"]
+    return False
 
 
 def ratio(a, b):
@@ -145,52 +175,71 @@ def rank(it, pool, level=None):
 
 
 class Pool:
-    """Items indexed by the days they fall on (each day of a span) and by month (month-dated items)."""
+    """Items indexed by the days they fall on (each day of a span), and the month- and year-dated by their month or
+    year."""
 
     def __init__(self, items=()):
-        self.by_id, self.by_day, self.by_month = {}, {}, {}
+        self.by_id, self.by_day, self.by_loose = {}, {}, {}
         for x in items:
             self.add(x)
+
+    def _buckets(self, x):
+        if x["first"]:
+            d = x["first"]
+            while d <= x["last"]:
+                yield self.by_day.setdefault(d, [])
+                d += datetime.timedelta(days=1)
+        elif x["month"] or x["year"]:
+            yield self.by_loose.setdefault(x["month"] or x["year"], [])
 
     def add(self, x):
         """An id once: the first given is kept (STYLE 2)."""
         if x["id"] in self.by_id:
             return False
         self.by_id[x["id"]] = x
-        if x["first"]:
-            d = x["first"]
-            while d <= x["last"]:
-                self.by_day.setdefault(d, []).append(x)
-                d += datetime.timedelta(days=1)
-        elif x["month"]:
-            self.by_month.setdefault(x["month"], []).append(x)
+        for b in self._buckets(x):
+            b.append(x)
         return True
 
     def remove(self, eid):
         x = self.by_id.pop(eid, None)
-        if x and x["first"]:
-            d = x["first"]
-            while d <= x["last"]:
-                self.by_day[d].remove(x)
-                d += datetime.timedelta(days=1)
-        elif x and x["month"]:
-            self.by_month[x["month"]].remove(x)
+        if x:
+            for b in self._buckets(x):
+                b.remove(x)
         return x
 
     def near(self, it):
         """STYLE 1: the items that fall on it's days, each once."""
-        if it["month"]:
-            return list(self.by_month.get(it["month"], []))
-        w = window(it)
-        if not w:
-            return []
-        out, seen, d = [], set(), w[0]
-        while d <= w[1]:
-            for x in self.by_day.get(d, []):
-                if x["id"] not in seen:
-                    seen.add(x["id"])
-                    out.append(x)
-            d += datetime.timedelta(days=1)
+        cands = []
+        if it["first"]:
+            w = window(it)
+            d = w[0]
+            while d <= w[1]:
+                cands += self.by_day.get(d, [])
+                d += datetime.timedelta(days=1)
+            if LOOSE:
+                for m in sorted(months_of(it)):
+                    cands += self.by_loose.get(m, [])
+                for y in sorted({m[:4] for m in months_of(it)}):
+                    cands += self.by_loose.get(y, [])
+        elif it["month"]:
+            cands += self.by_loose.get(it["month"], [])
+            if LOOSE:
+                cands += self.by_loose.get(it["month"][:4], [])
+                d = datetime.date(int(it["month"][:4]), int(it["month"][5:7]), 1)
+                while d.isoformat()[:7] == it["month"]:
+                    cands += self.by_day.get(d, [])
+                    d += datetime.timedelta(days=1)
+        elif it["year"]:
+            cands += self.by_loose.get(it["year"], [])
+            if LOOSE:
+                for m in range(1, 13):
+                    cands += self.by_loose.get("%s-%02d" % (it["year"], m), [])
+        out, seen = [], set()
+        for x in cands:
+            if x["id"] not in seen and meets(it, x):
+                seen.add(x["id"])
+                out.append(x)
         return out
 
 

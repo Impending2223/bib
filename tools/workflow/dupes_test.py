@@ -40,16 +40,24 @@ def joined_pairs(series):
                 x, y = adds.get(e["id"]), adds.get(str(a))
                 if not (x and y):
                     continue
-                ix, iy = dupes.item(x), dupes.item(y)
-                if dupes.meets(iy, ix) and (iy["first"] or iy["month"]):
-                    out.append((e["id"], ix, iy))
-                else:
-                    other += 1
-    return out, other
+                out.append((e["id"], dupes.item(x), dupes.item(y)))
+    return out
 
 
-def run(series, tree, pairs, level, pres_level, sample=None):
+def in_reach(ix, iy):
+    """The pair's days meet at one day either side, day with day or month with month (the first test's 172)."""
+    w, lo = dupes.WIDTH, dupes.LOOSE
+    dupes.WIDTH, dupes.LOOSE = 1, False
+    try:
+        return dupes.meets(iy, ix) and bool(iy["first"] or iy["month"])
+    finally:
+        dupes.WIDTH, dupes.LOOSE = w, lo
+
+
+def run(series, tree, pairs, level, pres_level, sample=None, width=None, loose=None):
     dupes.LEVEL, dupes.PRES_LEVEL = level, pres_level
+    dupes.WIDTH = dupes.WIDTH if width is None else width
+    dupes.LOOSE = dupes.LOOSE if loose is None else loose
     pool = dupes.Pool(tree)
     found, ranks, plens = 0, [], []
     missed = []
@@ -65,7 +73,7 @@ def run(series, tree, pairs, level, pres_level, sample=None):
             found += 1
             ranks.append(got.index(kid) + 1)
         else:
-            missed.append((iy["id"], kid))
+            missed.append((iy["id"], kid, iy["date"], ix["date"]))
     who = tree if sample is None else random.Random(1).sample(tree, sample)
     lens = [len(dupes.rank(it, pool)) for it in who]
     return found, ranks, plens, lens, missed
@@ -73,30 +81,38 @@ def run(series, tree, pairs, level, pres_level, sample=None):
 
 def line(level, pres_level, pairs, r):
     found, ranks, plens, lens, _ = r
-    return ("level %.2f, President %.2f: found %d of %d (%.1f%%); kept entry's rank: median %d, 90th pct %d; "
-            "lists of the test: mean %.1f, 90th pct %d; lists of the tree (%d entries): mean %.1f, median %d, 90th pct %d, "
-            "max %d" % (level, pres_level, found, len(pairs), 100 * found / len(pairs), pct(ranks, .5), pct(ranks, .9),
-                        sum(plens) / len(plens), pct(plens, .9), len(lens), sum(lens) / len(lens), pct(lens, .5),
-                        pct(lens, .9), max(lens)))
+    return ("words %.2f, President %.2f, %d day(s) either side, loose dates %s: found %d of %d (%.1f%%); kept "
+            "entry's rank: median %d, 90th pct %d; lists of the test: mean %.1f, 90th pct %d; lists of the tree (%d "
+            "entries): mean %.1f, median %d, 90th pct %d, max %d"
+            % (level, pres_level, dupes.WIDTH, "yes" if dupes.LOOSE else "no", found, len(pairs),
+               100 * found / len(pairs), pct(ranks, .5), pct(ranks, .9), sum(plens) / len(plens), pct(plens, .9),
+               len(lens), sum(lens) / len(lens), pct(lens, .5), pct(lens, .9), max(lens)))
 
 
 def main(argv):
     series = store.Series()
     tree = dupes.tree_items(series)
-    pairs, other = joined_pairs(series)
-    print("joined pairs traceable to two add ops: %d whose days meet, %d whose days do not (left out)"
-          % (len(pairs), other))
-    level, pres = dupes.LEVEL, dupes.PRES_LEVEL
+    pairs = joined_pairs(series)
+    near = [p for p in pairs if in_reach(p[1], p[2])]
+    print("joined pairs traceable to two add ops: %d; of them %d whose days meet at one day either side"
+          % (len(pairs), len(near)))
+    level, pres, width, loose = dupes.LEVEL, dupes.PRES_LEVEL, dupes.WIDTH, dupes.LOOSE
     if argv[:1] == ["sweep"]:
         for lv in (0.25, 0.3, 0.35, 0.4, 0.5, 0.6, 1.01):
             print(line(lv, pres, pairs, run(series, tree, pairs, lv, pres, 5000)))
         for pl in (0.0, 0.05, 0.1, 0.15, 0.2, 1.01):
             print(line(level, pl, pairs, run(series, tree, pairs, level, pl, 5000)))
         return
+    if argv[:1] == ["widen"]:
+        for w, lo in ((1, False), (1, True), (2, False), (2, True)):
+            print(line(level, pres, pairs, run(series, tree, pairs, level, pres, None, w, lo)))
+        dupes.WIDTH, dupes.LOOSE = width, loose
+        return
     r = run(series, tree, pairs, level, pres)
     print(line(level, pres, pairs, r))
-    for a, k in r[4]:
-        print("  missed:", a, "->", k)
+    print(line(level, pres, near, run(series, tree, near, level, pres, 1)).split(";")[0] + " (the pairs within a day)")
+    for a, k, da, dk in r[4]:
+        print("  missed: %s (%s) -> %s (%s)" % (a, da, k, dk))
 
 
 if __name__ == "__main__":
