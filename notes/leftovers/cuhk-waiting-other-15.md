@@ -16,7 +16,7 @@ Mar. 12, 1964 (the RMRB p. 3 and the DRV trade unions' communique), the PLA Dail
 
 ## People rows added (ruling 172)
 
-`chaudhri-muhammad-ali`, `chen-boqing`, `marton-ferenc`, `yuan-mu`, `mutesa-ii`, in `sources/people.yaml`.
+`chaudhri-muhammad-ali`, `chen-boqing`, `martin-ferenc`, `yuan-mu`, `mutesa-ii`, in `sources/people.yaml`.
 
 ## Defaults taken
 
