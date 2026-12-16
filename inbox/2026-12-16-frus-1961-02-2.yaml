@@ -47,7 +47,7 @@ ops:
 - add:
     entry:
       id: cal.1960-10.soviet-union
-      when: Oct. 1960
+      when: Oct.
       date: 1960-10
       thread: soviet-union
       also:
@@ -55,21 +55,22 @@ ops:
       place: washington
       c: Soviet correspondents' objection to complying with the fingerprinting requirement is first brought to the Department of State's attention.
       n: 'Memorandum From the Assistant Secretary of State for Public Affairs (Tubby) to the President’s Press Secretary (Salinger), [FRUS 1961–63, V, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v05/d23) (first paragraph). Made public: FRUS 1961–63, V (1998). Check: the day; who objected and to whom.'
+      tags:
+      - ok:fields-at
 - add:
     entry:
       id: cal.1960-11.soviet-union-3
-      when: Nov. 1960
+      when: Nov.
       date: 1960-11
       thread: soviet-union
       also:
       - press-and-broadcasting
       place: washington
-      follows:
-      - cal.1960-10.soviet-union
       c: The Department informs Smirnovsky, Minister Consular of the Soviet Embassy, that the fingerprinting question would be reviewed.
-      n: 'Memorandum From the Assistant Secretary of State for Public Affairs (Tubby) to the President’s Press Secretary (Salinger), [FRUS 1961–63, V, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v05/d23) (first paragraph). Made public: FRUS 1961–63, V (1998). Names: Smirnovsky. Check: the day.'
+      n: 'Memorandum From the Assistant Secretary of State for Public Affairs (Tubby) to the President’s Press Secretary (Salinger), [FRUS 1961–63, V, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v05/d23) (first paragraph). Made public: FRUS 1961–63, V (1998). See [[cal.1960-10.soviet-union]]. Names: Smirnovsky. Check: the day.'
       tags:
       - name:smirnovsky-mikhail-n
+      - ok:fields-at
 - add:
     entry:
       id: cal.1961-02-06.soviet-union-3
@@ -79,10 +80,8 @@ ops:
       also:
       - press-and-broadcasting
       place: washington
-      follows:
-      - cal.1960-11.soviet-union-3
       c: The Immigration and Naturalization Service agrees, for the moment, that Soviet correspondents may remain in the United States without being fingerprinted.
-      n: 'Memorandum From the Assistant Secretary of State for Public Affairs (Tubby) to the President’s Press Secretary (Salinger), [FRUS 1961–63, V, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v05/d23) ("For the moment")). Made public: FRUS 1961–63, V (1998). Check: the day.'
+      n: 'Memorandum From the Assistant Secretary of State for Public Affairs (Tubby) to the President’s Press Secretary (Salinger), [FRUS 1961–63, V, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v05/d23) ("For the moment")). Made public: FRUS 1961–63, V (1998). See [[cal.1960-11.soviet-union-3]]. Check: the day.'
 - add:
     entry:
       id: cal.1961-02-06.soviet-union-4
@@ -106,8 +105,8 @@ ops:
       c: The New York Herald Tribune informs the Department of State that it is concerned because no Soviet visa has yet been issued to Walter Lister, who is to replace Tom Lambert in Moscow.
       n: 'Memorandum From the Assistant Secretary of State for Public Affairs (Tubby) to the President’s Press Secretary (Salinger), [FRUS 1961–63, V, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v05/d23) ("Thursday")). Made public: FRUS 1961–63, V (1998). Names: Lister, Lambert. Check: the day (Thursday before Feb. 6).'
       tags:
-      - name:lister-walter
-      - name:lambert-tom
+      - name:walter-lister
+      - name:tom-lambert
 - add:
     entry:
       id: cal.1961-02-06.soviet-union-5
@@ -144,7 +143,7 @@ ops:
       c: The Soviet Government severely criticizes the dispatches of Lambert, who is leaving Moscow at the end of his tour; American correspondents there are held to rigid censorship and risk having their six-month residence permits unrenewed.
       n: 'Memorandum From the Assistant Secretary of State for Public Affairs (Tubby) to the President’s Press Secretary (Salinger), [FRUS 1961–63, V, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v05/d23). Made public: FRUS 1961–63, V (1998). Names: Lambert. Check: the day.'
       tags:
-      - name:lambert-tom
+      - name:tom-lambert
 - add:
     entry:
       id: cal.1961-03-24.soviet-union
@@ -167,24 +166,10 @@ ops:
       also:
       - press-and-broadcasting
       place: washington
-      follows:
-      - cal.1961-03-24.soviet-union
       c: McSweeney again discusses the fingerprinting question with Soviet Embassy representatives, with the same statement.
-      n: 'Memorandum From the Assistant Secretary of State for Public Affairs (Tubby) to the President’s Press Secretary (Salinger), [FRUS 1961–63, V, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v05/d23) (n.2; Central Files 911.6261/3–2861). Made public: FRUS 1961–63, V (1998). Names: Mcsweeney. Check: the place.'
+      n: 'Memorandum From the Assistant Secretary of State for Public Affairs (Tubby) to the President’s Press Secretary (Salinger), [FRUS 1961–63, V, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v05/d23) (n.2; Central Files 911.6261/3–2861). Made public: FRUS 1961–63, V (1998). See [[cal.1961-03-24.soviet-union]]. Names: Mcsweeney. Check: the place.'
       tags:
       - name:mcsweeney-john-m
-- add:
-    entry:
-      id: cal.1961-02-07.cuba-bay-of-pigs
-      when: Feb. 7
-      date: '1961-02-07'
-      thread: cuba-bay-of-pigs
-      place: washington
-      c: 'Interagency meeting on Cuba: Berle says he has given considerable thought to a naval blockade of Cuba as a weapon against Castro. Haydn Williams, for Defense, reports a blockade physically feasible, but to be effective it would require stopping, boarding and searching all vessels bound for Cuba whatever their flag; he thinks the Soviet Government would take such treatment of its vessels as an act of war.'
-      n: 'Editorial Note, [FRUS 1961–63, V, doc. 24](https://history.state.gov/historicaldocuments/frus1961-63v05/d24) (quoting the memorandum of the meeting, FRUS X, pp. 81–88). Made public: FRUS 1961–63, V (1998). See [[cal.1961-02-07.cuba]]. Names: Berle, Haydn Williams. Check: whether this is the meeting of cal.1961-02-07.cuba.'
-      tags:
-      - name:berle-adolf-a
-      - name:williams-haydn
 - add:
     entry:
       id: cal.1961-02-06.defense-3
@@ -284,19 +269,6 @@ ops:
       n: 'Memorandum for the Record, [FRUS 1961–63, VIII, doc. 12](https://history.state.gov/historicaldocuments/frus1961-63v08/d12) ("on February 4th, resumed")). Made public: FRUS 1961–63, VIII (1996). Check: the place.'
 - add:
     entry:
-      id: cal.1961-02-04.defense-4
-      when: Feb. 4
-      date: '1961-02-04'
-      thread: defense
-      place: omaha
-      c: McNamara, Gilpatric, Lemnitzer and two others visit SAC headquarters at Omaha and are briefed on the SIOP, over the weekend.
-      n: 'Memorandum of Conference With President Kennedy, [FRUS 1961–63, VIII, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v08/d11) ("his weekend visit")). Made public: FRUS 1961–63, VIII (1996). Names: Mcnamara, Gilpatric, Lemnitzer. Check: the day (Feb. 4 or 5) and who the two others were.'
-      tags:
-      - name:mcnamara-robert-s
-      - name:gilpatric-roswell-l
-      - name:lemnitzer-lyman-l
-- add:
-    entry:
       id: cal.1960-12-01.defense-2
       when: Dec. 1, 1960
       date: '1960-12-01'
@@ -378,10 +350,8 @@ ops:
       also:
       - vietnam
       place: washington
-      follows:
-      - cal.1961-02-06.defense-6
       c: Decker sends the President an undated memorandum on special warfare and guerrilla training, attached to Lemnitzer's note to Clifton of Feb. 16, in answer to the request of Feb. 6.
-      n: 'Memorandum of Conference With President Kennedy, [FRUS 1961–63, VIII, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v08/d11) (n.4: Kennedy Library, Special Warfare, vol. I). Made public: FRUS 1961–63, VIII (1996). Names: Decker, Lemnitzer, Clifton, Kennedy. Check: the day of Decker’s memorandum; the place.'
+      n: 'Memorandum of Conference With President Kennedy, [FRUS 1961–63, VIII, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v08/d11) (n.4: Kennedy Library, Special Warfare, vol. I). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-02-06.defense-6]]. Names: Decker, Lemnitzer, Clifton, Kennedy. Check: the day of Decker’s memorandum; the place.'
       tags:
       - name:decker-george-h
       - name:lemnitzer-lyman-l
@@ -394,10 +364,8 @@ ops:
       date: '1961-02-18'
       thread: defense
       place: washington
-      follows:
-      - cal.1961-02-16.defense-3
       c: Clifton, by memorandum to Lemnitzer, lists the detailed questions on guerrilla training the President put after reading Decker's memorandum.
-      n: 'Memorandum of Conference With President Kennedy, [FRUS 1961–63, VIII, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v08/d11) (n.4). Made public: FRUS 1961–63, VIII (1996). Names: Clifton, Lemnitzer, Kennedy, Decker. Check: the place.'
+      n: 'Memorandum of Conference With President Kennedy, [FRUS 1961–63, VIII, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v08/d11) (n.4). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-02-16.defense-3]]. Names: Clifton, Lemnitzer, Kennedy, Decker. Check: the place.'
       tags:
       - name:clifton-chester-v-jr
       - name:lemnitzer-lyman-l
@@ -419,10 +387,8 @@ ops:
       date: '1961-08-08'
       thread: defense
       place: washington
-      follows:
-      - cal.1961-07-15.defense
       c: Lemnitzer, by memorandum to McNamara, reports that SAC had put 50 percent of its forces on ground alert as of July 15.
-      n: 'Memorandum for the Record, [FRUS 1961–63, VIII, doc. 12](https://history.state.gov/historicaldocuments/frus1961-63v08/d12) (n.2: RG 330, OASD/ISA Files, 381 8 Aug 61). Made public: FRUS 1961–63, VIII (1996). Names: Lemnitzer, Mcnamara. Check: the place.'
+      n: 'Memorandum for the Record, [FRUS 1961–63, VIII, doc. 12](https://history.state.gov/historicaldocuments/frus1961-63v08/d12) (n.2: RG 330, OASD/ISA Files, 381 8 Aug 61). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-07-15.defense]]. Names: Lemnitzer, Mcnamara. Check: the place.'
       tags:
       - name:lemnitzer-lyman-l
       - name:mcnamara-robert-s
@@ -465,6 +431,7 @@ ops:
       n: 'Notes of Secretary of State Rusk’s Daily Staff Meeting, [FRUS 1961–63, VIII, doc. 13](https://history.state.gov/historicaldocuments/frus1961-63v08/d13) ("the press this morning")). Made public: FRUS 1961–63, VIII (1996). Names: Jackson. Check: which papers.'
       tags:
       - name:jackson-henry-m
+      - ok:fields-time
 - add:
     entry:
       id: cal.1961-02-07.defense
@@ -483,13 +450,11 @@ ops:
       date: '1961-02-16'
       thread: defense
       place: washington
-      follows:
-      - cal.1961-02-07.defense
       c: McNamara writes Dirksen, Senate Minority Leader, denying he told newsmen the United States was "neither in a superior or an inferior position vis-à-vis the Soviet Union"; acting on the President's instructions, he says, we have begun to move so that there will be no such gap in the months ahead.
-      n: 'Editorial Note, [FRUS 1961–63, VIII, doc. 14](https://history.state.gov/historicaldocuments/frus1961-63v08/d14). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-02-07.defense]]. Names: Mcnamara, Dirksen. Check: the place.'
+      n: 'Editorial Note, [FRUS 1961–63, VIII, doc. 14](https://history.state.gov/historicaldocuments/frus1961-63v08/d14). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-02-07.defense]], [[cal.1961-02-07.defense]]. Names: Mcnamara, Dirksen. Check: the place.'
       tags:
       - name:mcnamara-robert-s
-      - name:dirksen-everett-m
+      - name:dirksen-everett
 - add:
     entry:
       id: cal.1961-02-06.cuba-bay-of-pigs-2
@@ -498,13 +463,12 @@ ops:
       thread: cuba-bay-of-pigs
       place: washington
       c: Varona, leader of the Frente Revolucionario Democrático, with Piad, tells Bonsal of a serious development. Colonel Martín Elena, whom he named the Frente's military expert in charge of training and planning, has been refused leave to visit the U.S.-supervised camp, a U.S. official named Roderick telling him it is not the Frente's concern. Varona demands Cubans in training be under Cuban control, with Americans only advisers; fears a post-Castro government with the military preponderant; says the Frente would resign en masse if the relation persists. Bonsal has no knowledge of the matter, calls such things frequently misunderstandings, and invites him to call again.
-      n: 'Memorandum of Conversation, [FRUS 1961–63, X, doc. 37](https://history.state.gov/historicaldocuments/frus1961-63v10/d37) (subject "Views of Opposition Leader: Dr. Antonio Varona"; drafted by Hurwitch; Secret). Made public: FRUS 1961–63, X (1997). Names: Varona, Piad, Bonsal, Martín Elena, Roderick. Check: the place; Varona''s given name as the page has it.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, X, doc. 37](https://history.state.gov/historicaldocuments/frus1961-63v10/d37) (subject "Views of Opposition Leader: Dr. Antonio Varona"; drafted by Hurwitch; Secret). Made public: FRUS 1961–63, X (1997). Names: Varona, Piad, Bonsal, Martín Elena. Check: the place; Varona''s given name as the page has it.'
       tags:
       - name:varona-manuel-antonio-de
       - name:piad-carlos
       - name:bonsal-philip-w
       - name:martin-elena
-      - name:roderick
 - add:
     entry:
       id: cal.1961-02-06.cuba-bay-of-pigs-3
@@ -515,9 +479,8 @@ ops:
       follows:
       - cal.1961-02-06.cuba-bay-of-pigs-4
       c: Roderick, a U.S. official, tells Martín Elena bluntly, on his latest request to visit the training camp, that its activities are no concern of the Frente, whose function is recruiting and supervising civilian activities; a Frente suggestion of the future Government's composition he criticizes as inappropriate.
-      n: 'Memorandum of Conversation, [FRUS 1961–63, X, doc. 37](https://history.state.gov/historicaldocuments/frus1961-63v10/d37) (Varona’s account). Made public: FRUS 1961–63, X (1997). See [[cal.1961-02-06.cuba-bay-of-pigs-2]]. Names: Roderick, Martín Elena. Check: the day and the place; Varona’s account only.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, X, doc. 37](https://history.state.gov/historicaldocuments/frus1961-63v10/d37) (Varona’s account). Made public: FRUS 1961–63, X (1997). See [[cal.1961-02-06.cuba-bay-of-pigs-2]]. Names: Martín Elena. Check: the day and the place; Varona’s account only.'
       tags:
-      - name:roderick
       - name:martin-elena
 - add:
     entry:
@@ -539,12 +502,12 @@ ops:
       thread: cuba-bay-of-pigs
       place: washington
       c: 'The Frente''s Executive Committee is in the process of expanding to include other opposition leaders: Miró Cardona, Conte Agüero, Álvarez Díaz and Hevia.'
-      n: 'Memorandum of Conversation, [FRUS 1961–63, X, doc. 37](https://history.state.gov/historicaldocuments/frus1961-63v10/d37). Made public: FRUS 1961–63, X (1997). Names: Miro, Conte, Alvarez, Hevia. Check: the day.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, X, doc. 37](https://history.state.gov/historicaldocuments/frus1961-63v10/d37). Made public: FRUS 1961–63, X (1997). Names: Miro, Conte Aguero, Alvarez Diaz, Hevia. Check: the day.'
       tags:
       - name:miro-cardona-jose
-      - name:conte-aguero-luis
+      - name:luis-conte-aguero
       - name:alvarez-diaz
-      - name:hevia-carlos
+      - name:carlos-hevia
 - add:
     entry:
       id: cal.1961-02-09.cuba-bay-of-pigs
@@ -552,10 +515,8 @@ ops:
       date: '1961-02-09'
       thread: cuba-bay-of-pigs
       place: washington
-      follows:
-      - cal.1961-02-06.cuba-bay-of-pigs-2
       c: 'Varona returns to Bonsal after a meeting with certain U.S. officials: their attitude is unchanged and the Frente is to have no influence on the camp. He likens the situation to a time bomb, says he cannot return to Miami without a solution acceptable to the Frente, and asks to see Berle; Bonsal will relay the request.'
-      n: 'Memorandum of Conversation, [FRUS 1961–63, X, doc. 37](https://history.state.gov/historicaldocuments/frus1961-63v10/d37) (n.1: Central Files 737.00/2–961). Made public: FRUS 1961–63, X (1997). Names: Varona, Bonsal, Berle. Check: the place.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, X, doc. 37](https://history.state.gov/historicaldocuments/frus1961-63v10/d37) (n.1: Central Files 737.00/2–961). Made public: FRUS 1961–63, X (1997). See [[cal.1961-02-06.cuba-bay-of-pigs-2]]. Names: Varona, Bonsal, Berle. Check: the place.'
       tags:
       - name:varona-manuel-antonio-de
       - name:bonsal-philip-w
@@ -571,12 +532,11 @@ ops:
       - italy
       place: washington
       c: 'Brosio, Italian Ambassador, with Perrone-Capano, raises with Ball, after another subject, a remark by an unnamed official of the new Administration that a common position of the Six in NATO might jeopardize it. Brosio: the objective is all important; a Third Force Europe Italy would never accept; if forced to choose, the Alliance first. Ball: Americans approved the Common Market from the first; the West has nothing to fear if it develops its resources and instruments quickly; many in the U.S. would accept forms of multilateral cooperation with Western Europe far beyond the present, political and economic as well as military, the military bond resting on fear; Korea diverted thought from integration. Brosio: Italy sees the Six as a step to a larger grouping.'
-      n: 'Memorandum of Conversation, [FRUS 1961–63, XIII, doc. 1](https://history.state.gov/historicaldocuments/frus1961-63v13/d1) (subject "European Community of Six"; drafted by Knight; Confidential). Made public: FRUS 1961–63, XIII (1994). Names: Brosio, Perrone-Capano, Ball, Knight. Check: the place; the unnamed official.'
+      n: 'Memorandum of Conversation, [FRUS 1961–63, XIII, doc. 1](https://history.state.gov/historicaldocuments/frus1961-63v13/d1) (subject "European Community of Six"; drafted by Knight; Confidential). Made public: FRUS 1961–63, XIII (1994). Names: Brosio, Perrone-Capano, Ball. Check: the place; the unnamed official.'
       tags:
       - name:brosio-manlio-g
-      - name:perrone-capano-carlo
+      - name:carlo-perrone-capano
       - name:ball-george-w
-      - name:knight
 - add:
     entry:
       id: cal.1961-02-06.europe-and-the-alliance-2
@@ -647,10 +607,8 @@ ops:
       date: '1961-02-07'
       thread: middle-east
       place: washington
-      follows:
-      - cal.1961-02-04.middle-east
       c: Stoessel sends the Jordan River paper to General Goodpaster at the White House under a covering memorandum.
-      n: 'Paper Prepared in the Bureau of Near Eastern and South Asian Affairs, [FRUS 1961–63, XVII, doc. 8](https://history.state.gov/historicaldocuments/frus1961-63v17/d8) (n.0). Made public: FRUS 1961–63, XVII (1994). Names: Stoessel, Goodpaster. Check: the place.'
+      n: 'Paper Prepared in the Bureau of Near Eastern and South Asian Affairs, [FRUS 1961–63, XVII, doc. 8](https://history.state.gov/historicaldocuments/frus1961-63v17/d8) (n.0). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-02-04.middle-east]]. Names: Stoessel, Goodpaster. Check: the place.'
       tags:
       - name:stoessel-walter-j-jr
       - name:goodpaster-andrew-j
@@ -733,7 +691,7 @@ ops:
       c: 'McIlvaine spends an hour with Kasavubu and Bomboko together, presenting the position of Deptel 1765. They oppose any extension of the UN mandate on public order and the army: the government has lost faith in the UN under Dayal and wants a new man, not a new mandate; full responsibility for law and order would infringe sovereignty and prelude trusteeship; and they think victory in Orientale and Kivu imminent and fear the UN would block their arrest of Gizenga and Kashamura. Only the U.S. wish for an Ileo government at once draws favor; Bomboko doubts it would clarify matters but accepts it. McIlvaine: Kasavubu will not consent while he thinks time is on his side; the confidence of the Congolese may need to be won first through new UN leadership.'
       n: 'Telegram From the Embassy in the Congo to the Department of State, [FRUS 1961–63, XX, doc. 23](https://history.state.gov/historicaldocuments/frus1961-63v20/d23) (telegram 1685, 6 p.m.; received 1:32 p.m.; Secret, Niact; "this afternoon")). Made public: FRUS 1961–63, XX (1994). Names: McIlvaine, Kasavubu, Bomboko, Dayal, Gizenga, Kashamura, Ileo. Check: which McIlvaine; the hour as the page gives it.'
       tags:
-      - name:mcilvaine
+      - name:mcilvaine-robinson
       - name:kasavubu-joseph
       - name:bomboko-justin-marie
       - name:dayal-rajeshwar
@@ -857,7 +815,7 @@ ops:
       - laos
       place: washington
       c: 'The National Security Council holds its 476th meeting with the President. By its record of actions: an oral briefing by the Director of Central Intelligence, including the Congo; an oral report by Rusk on Laos, the Congo, Cuba and the Dominican Republic; an oral report by Stevenson on the Security Council''s consideration of the Congo; the purchase of Cuban molasses by a U.S. firm; and national security policies needing urgent attention.'
-      n: 'Record of Actions Taken at the 476th Meeting of the National Security Council, [FRUS 1961–63, VIII, doc. 15](https://history.state.gov/historicaldocuments/frus1961-63v08/d15) (Actions 2402–2404; approved by the President Feb. 11); Editorial Note, [FRUS 1961–63, XX, doc. 25](https://history.state.gov/historicaldocuments/frus1961-63v20/d25) (Actions 2402, 2403); Editorial Note, [FRUS 1961–63, X, doc. 42](https://history.state.gov/historicaldocuments/frus1961-63v10/d42) (Cuba under two headings). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-02-09.foreign-aid]]. Names: Kennedy, Rusk, Dulles, Stevenson. Check: the hour and the place; the others present.'
+      n: 'Record of Actions Taken at the 476th Meeting of the National Security Council, [FRUS 1961–63, VIII, doc. 15](https://history.state.gov/historicaldocuments/frus1961-63v08/d15) (Actions 2402–2404; approved by the President Feb. 11); Editorial Note, [FRUS 1961–63, XX, doc. 25](https://history.state.gov/historicaldocuments/frus1961-63v20/d25) (Actions 2402, 2403); Editorial Note, [FRUS 1961–63, X, doc. 42](https://history.state.gov/historicaldocuments/frus1961-63v10/d42) (Cuba under two headings). Made public: FRUS 1961–63, VIII (1996). Names: Kennedy, Rusk, Dulles, Stevenson. Check: the hour and the place; the others present.'
       tags:
       - name:kennedy-john-f
       - name:rusk-dean
@@ -935,10 +893,8 @@ ops:
       date: '1961-02-11'
       thread: transition-and-staff-nsc
       place: washington
-      follows:
-      - cal.1961-02-09.transition-and-staff-nsc
       c: The President approves the actions of the 476th meeting of the National Security Council.
-      n: 'Record of Actions Taken at the 476th Meeting of the National Security Council, [FRUS 1961–63, VIII, doc. 15](https://history.state.gov/historicaldocuments/frus1961-63v08/d15) (n.1). Made public: FRUS 1961–63, VIII (1996). Names: Kennedy.'
+      n: 'Record of Actions Taken at the 476th Meeting of the National Security Council, [FRUS 1961–63, VIII, doc. 15](https://history.state.gov/historicaldocuments/frus1961-63v08/d15) (n.1). Made public: FRUS 1961–63, VIII (1996). See [[cal.1961-02-09.transition-and-staff-nsc]]. Names: Kennedy.'
       tags:
       - name:kennedy-john-f
 - add:
@@ -969,7 +925,7 @@ ops:
       c: 'Rashish to Ball, forwarding Martin''s memorandum: Ball should approve continued Department support of tax-sparing in treaties with less developed countries, a standing policy that seems to have Kennedy''s approval and from which three pending treaties allow no retreat. Doubts: Congress''s approval is unclear; the Senate Foreign Relations Committee delayed the Pakistan treaty, Surrey leading the opposition and Wilbur Mills opposed; the Treasury may defect. He recommends Ball talk with Dillon about holding the line for the three treaties.'
       n: 'Memorandum from Rashish to Ball, February 7, [FRUS 1961–63, VII–IX, microfiche supp., doc. 342](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d342) (Feb. 7, 1961; 8 pp. with attachment; Official Use Only). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Rashish, Ball, Martin, Surrey, Mills, Dillon. Check: Rashish''s given name; the place.'
       tags:
-      - name:rashish
+      - name:rashish-meyer
       - name:ball-george-w
       - name:martin-edwin-m
       - name:surrey-stanley-s
@@ -983,11 +939,11 @@ ops:
       thread: foreign-aid
       place: washington
       c: C. R. Hartley of the Executive Secretariat asks for an H clearance on Martin's memorandum to Ball on tax-sparing, the package to be returned to S/S by noon Friday, Feb. 3.
-      n: 'Memorandum from Rashish to Ball, February 7, [FRUS 1961–63, VII–IX, microfiche supp., doc. 342](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d342) (attachment, "by noon, Friday, February 3")). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Hartley, Martin, Ball. Check: the day; the place.'
+      n: 'Memorandum from Rashish to Ball, February 7, [FRUS 1961–63, VII–IX, microfiche supp., doc. 342](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d342) (attachment, "by noon, Friday, February 3")). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Martin, Ball. Check: the day; the place.'
       tags:
-      - name:hartley-c-r
       - name:martin-edwin-m
       - name:ball-george-w
+      - ok:fields-time
 - add:
     entry:
       id: cal.1961-01-27.foreign-aid-2
@@ -1031,7 +987,7 @@ ops:
 - add:
     entry:
       id: cal.1960-10.foreign-aid-2
-      when: Oct. 1960
+      when: Oct.
       date: 1960-10
       thread: foreign-aid
       place: washington
@@ -1039,17 +995,19 @@ ops:
       n: 'Memorandum from Rashish to Ball, February 7, [FRUS 1961–63, VII–IX, microfiche supp., doc. 342](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d342) (attachment). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Williams. Check: the day.'
       tags:
       - name:williams-john-j
+      - ok:fields-at
 - add:
     entry:
-      id: cal.1960-10.foreign-aid-3
+      id: cal.1961-01-27.foreign-aid-3
       when: By Jan. 27
-      date: 1960-10
+      date: '1961-01-27'
       thread: foreign-aid
       place: washington
       c: The Department of State answers a similar letter from Senator Williams, avoiding any commitment on tax-sparing treaties.
       n: 'Memorandum from Rashish to Ball, February 7, [FRUS 1961–63, VII–IX, microfiche supp., doc. 342](https://history.state.gov/historicaldocuments/frus1961-63v07-09mSupp/d342) (attachment, Tab D not printed). Made public: FRUS 1961–63, VII–IX, microfiche supplement (1997). Names: Williams. Check: the day.'
       tags:
       - name:williams-john-j
+      - ok:fields-at
 - add:
     entry:
       id: cal.1961-02-07.foreign-aid-3
@@ -1084,6 +1042,7 @@ ops:
       tags:
       - name:martin-edwin-m
       - name:rostow-walt-w
+      - ok:fields-time
 - add:
     entry:
       id: cal.1961-02-07.foreign-aid-6
@@ -1112,10 +1071,8 @@ ops:
       date: '1961-02-08'
       thread: foreign-aid
       place: washington
-      follows:
-      - cal.1961-02-07.foreign-aid-6
       c: 'Bell to Ball, on Martin''s memorandum: he agrees in general on seeking at the highest political level a decision by European governments to increase economic aid, related to a U.S. increase (the Rostow notion, about a billion dollars a year on average for four years). He would not mix it with the military burden: NATO''s posture (MC-70) needs revision first, and the U.S. decision waits on the 1962 aid budget.'
-      n: 'Memorandum From the Deputy Coordinator for Mutual Security (Bell) to the Under Secretary of State for Economic Affairs (Ball), [FRUS 1961–63, IX, doc. 90](https://history.state.gov/historicaldocuments/frus1961-63v09/d90) (Feb. 8; Confidential). Made public: FRUS 1961–63, IX (1995). Names: Bell, Ball, Martin, Rostow. Check: which Bell; the place.'
+      n: 'Memorandum From the Deputy Coordinator for Mutual Security (Bell) to the Under Secretary of State for Economic Affairs (Ball), [FRUS 1961–63, IX, doc. 90](https://history.state.gov/historicaldocuments/frus1961-63v09/d90) (Feb. 8; Confidential). Made public: FRUS 1961–63, IX (1995). See [[cal.1961-02-07.foreign-aid-6]]. Names: Bell, Ball, Martin, Rostow. Check: which Bell; the place.'
       tags:
       - name:bell-john-o
       - name:ball-george-w
@@ -1132,7 +1089,7 @@ ops:
       n: 'Memorandum of Conversation, [FRUS 1961–63, XIII, doc. 363](https://history.state.gov/historicaldocuments/frus1961-63v13/d363) (subject "US-Spanish Relations"; drafted by McBride; Confidential). Made public: FRUS 1961–63, XIII (1994). Names: Rusk, Yturralde, Mcbride, Franco. Check: the place.'
       tags:
       - name:rusk-dean
-      - name:yturralde-mariano-de
+      - name:mariano-de-yturralde-y-orbegoso
       - name:mcbride-robert-h
       - name:franco-y-bahamonde-francisco
 - add:
@@ -1184,14 +1141,13 @@ ops:
       also:
       - europe-and-the-alliance
       place: bonn
-      follows:
-      - cal.1961-02-07.europe-and-the-alliance-federal-republic
       c: 'Dowling, at 9 a.m., delivers the President''s message to Adenauer, who interrupts a Cabinet meeting to see him: he appreciates it and stresses that without vigorous American leadership all else would fail, "no matter how well conceived or carried out."'
-      n: 'Telegram From the Department of State to the Embassy in Germany, [FRUS 1961–63, XIII, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v13/d94) (n.3: telegram 1214 from Bonn; "9 a.m. 2/8/61")). Made public: FRUS 1961–63, XIII (1994). Names: Dowling, Adenauer, Kennedy. Check: the hour of the call: the instruction says 9 a.m..'
+      n: 'Telegram From the Department of State to the Embassy in Germany, [FRUS 1961–63, XIII, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v13/d94) (n.3: telegram 1214 from Bonn; "9 a.m. 2/8/61")). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-02-07.europe-and-the-alliance-federal-republic]]. Names: Dowling, Adenauer, Kennedy. Check: the hour of the call: the instruction says 9 a.m..'
       tags:
       - name:dowling-walter-c
       - name:adenauer-konrad
       - name:kennedy-john-f
+      - ok:fields-time
 - add:
     entry:
       id: cal.1961-02-15.europe-and-the-alliance
@@ -1199,10 +1155,8 @@ ops:
       date: '1961-02-15'
       thread: europe-and-the-alliance
       place: washington
-      follows:
-      - cal.1961-02-07.europe-and-the-alliance-federal-republic
       c: The United States makes its statement to the North Atlantic Council on its basic position on NATO.
-      n: 'Telegram From the Department of State to the Embassy in Germany, [FRUS 1961–63, XIII, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v13/d94) (n.2: Department of State Bulletin, Mar. 6, 1961, pp. 333–334). Made public: FRUS 1961–63, XIII (1994). Check: the place; compare any entry of Feb. 15.'
+      n: 'Telegram From the Department of State to the Embassy in Germany, [FRUS 1961–63, XIII, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v13/d94) (n.2: Department of State Bulletin, Mar. 6, 1961, pp. 333–334). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-02-07.europe-and-the-alliance-federal-republic]]. Check: the place; compare any entry of Feb. 15.'
 - add:
     entry:
       id: cal.1961-02-07.comecon
@@ -1314,9 +1268,9 @@ ops:
       thread: yugoslavia
       place: washington
       c: Sékou Touré and Ayub Khan have recently visited Yugoslavia; Ayub Khan's drafting of a joint communiqué leaves Tito gratified at the extent of agreement with Pakistan.
-      n: 'Telegram From the Embassy in Yugoslavia to the Department of State, [FRUS 1961–63, XVI, doc. 88](https://history.state.gov/historicaldocuments/frus1961-63v16/d88). Made public: FRUS 1961–63, XVI (1994). Names: Toure, Ayub Khan, Tito. Check: the days.'
+      n: 'Telegram From the Embassy in Yugoslavia to the Department of State, [FRUS 1961–63, XVI, doc. 88](https://history.state.gov/historicaldocuments/frus1961-63v16/d88). Made public: FRUS 1961–63, XVI (1994). Names: Touré, Ayub Khan, Tito. Check: the days.'
       tags:
-      - name:toure-sekou
+      - name:sekou-toure
       - name:ayub-khan-mohammad
       - name:tito-josip-broz
 - add:
@@ -1338,10 +1292,8 @@ ops:
       date: '1961-02-08'
       thread: yugoslavia
       place: belgrade
-      follows:
-      - cal.1961-02-07.yugoslavia
       c: The memorandum of Rankin's conversation with Tito goes to the Department in despatch 534.
-      n: 'Telegram From the Embassy in Yugoslavia to the Department of State, [FRUS 1961–63, XVI, doc. 88](https://history.state.gov/historicaldocuments/frus1961-63v16/d88) (n.4). Made public: FRUS 1961–63, XVI (1994). Names: Rankin, Tito.'
+      n: 'Telegram From the Embassy in Yugoslavia to the Department of State, [FRUS 1961–63, XVI, doc. 88](https://history.state.gov/historicaldocuments/frus1961-63v16/d88) (n.4). Made public: FRUS 1961–63, XVI (1994). See [[cal.1961-02-07.yugoslavia]]. Names: Rankin, Tito.'
       tags:
       - name:rankin-karl-l
       - name:tito-josip-broz
@@ -1444,10 +1396,8 @@ ops:
       date: '1961-02-13'
       thread: transition-and-staff
       place: washington
-      follows:
-      - cal.1961-02-07.transition-and-staff
       c: The USIA Director's staff meeting notes show that Murrow's memorandum on discontinuing foreign opinion polls went to the White House.
-      n: 'Memorandum From the Director-Designate of the U.S. Information Agency (Murrow) to President Kennedy, [FRUS 1961–63, XXV, doc. 118](https://history.state.gov/historicaldocuments/frus1961-63v25/d118) (n.3). Made public: FRUS 1961–63, XXV (2001). Names: Murrow. Check: the place.'
+      n: 'Memorandum From the Director-Designate of the U.S. Information Agency (Murrow) to President Kennedy, [FRUS 1961–63, XXV, doc. 118](https://history.state.gov/historicaldocuments/frus1961-63v25/d118) (n.3). Made public: FRUS 1961–63, XXV (2001). See [[cal.1961-02-07.transition-and-staff]]. Names: Murrow. Check: the place.'
       tags:
       - name:murrow-edward-r
 - add:
@@ -1472,7 +1422,7 @@ ops:
       n: 'Central Intelligence Agency Information Report, [FRUS 1964–68, XXIII, doc. 68](https://history.state.gov/historicaldocuments/frus1964-68v23/d68) (n.3). Made public: FRUS 1964–68, XXIII (2013). Names: Lumumba, Kazadi.'
       tags:
       - name:lumumba-patrice
-      - name:kazadi-fernand
+      - name:fernand-kazadi
 - add:
     entry:
       id: cal.1961-02-09.congo-lumumba-3
@@ -1480,13 +1430,11 @@ ops:
       date: '1961-02-09'
       thread: congo-lumumba
       place: leopoldville
-      follows:
-      - cal.1961-02-08.congo-lumumba-2
       c: Telegram 0797 from Léopoldville to CIA reports a Station officer was told that Lumumba, Okito and Mpolo had been executed in mid-January by Katanga officials, and a Station contact said Feb. 9 he believed Lumumba dead, from a talk of Feb. 2 in which Interior Commissioner Kandolo expressed the same opinion.
-      n: 'Central Intelligence Agency Information Report, [FRUS 1964–68, XXIII, doc. 68](https://history.state.gov/historicaldocuments/frus1964-68v23/d68) (n.3). Made public: FRUS 1964–68, XXIII (2013). Names: Lumumba, Kandolo.'
+      n: 'Central Intelligence Agency Information Report, [FRUS 1964–68, XXIII, doc. 68](https://history.state.gov/historicaldocuments/frus1964-68v23/d68) (n.3). Made public: FRUS 1964–68, XXIII (2013). See [[cal.1961-02-08.congo-lumumba-2]]. Names: Lumumba, Kandolo.'
       tags:
       - name:lumumba-patrice
-      - name:kandolo-daniel
+      - name:daniel-kandolo
 - add:
     entry:
       id: cal.1961-02-02.congo-lumumba-2
@@ -1497,7 +1445,7 @@ ops:
       c: Kandolo, Commissioner for the Interior, tells a Station contact he believes Lumumba is dead.
       n: 'Central Intelligence Agency Information Report, [FRUS 1964–68, XXIII, doc. 68](https://history.state.gov/historicaldocuments/frus1964-68v23/d68) (n.3: telegram 0797). Made public: FRUS 1964–68, XXIII (2013). Names: Kandolo, Lumumba. Check: the place.'
       tags:
-      - name:kandolo-daniel
+      - name:daniel-kandolo
       - name:lumumba-patrice
 - add:
     entry:
@@ -1518,11 +1466,9 @@ ops:
       date: '1961-02-08'
       thread: vietnam-saigon
       place: saigon
-      follows:
-      - cal.1961-02-06.vietnam-saigon
       time: 1961-02-08T10:00Z
       c: 'Durbrow to the Department, telegram 1351, 6 p.m.: his first comments on Diem''s reforms. Encouraging: forward-looking tone, better coordination of existing agencies, a youth member of village councils, national councils, some decentralization. Lacking: political changes of impact or immediate democratic freedoms. The reforms go well beyond the modest list in G-309 and are in the direction the U.S. has urged, though Diem has been slow.'
-      n: 'Telegram From the Embassy in Vietnam to the Department of State, [FRUS 1961–63, I, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v01/d10) (Saigon, 6 p.m.; Confidential). Made public: FRUS 1961–63, I (1988). Names: Durbrow, Diệm.'
+      n: 'Telegram From the Embassy in Vietnam to the Department of State, [FRUS 1961–63, I, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v01/d10) (Saigon, 6 p.m.; Confidential). Made public: FRUS 1961–63, I (1988). See [[cal.1961-02-06.vietnam-saigon]]. Names: Durbrow, Diệm.'
       tags:
       - name:durbrow-elbridge
       - name:ngo-dinh-diem
@@ -1533,10 +1479,8 @@ ops:
       date: '1961-02-07'
       thread: vietnam-saigon
       place: saigon
-      follows:
-      - cal.1961-02-06.vietnam-saigon
       c: The Embassy sends the Department telegram 1348, a summary of Diem's reforms with Thuận's statement, and telegram 1349, the questions put to Diem and his answers.
-      n: 'Telegram From the Embassy in Vietnam to the Department of State, [FRUS 1961–63, I, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v01/d10) (n.2). Made public: FRUS 1961–63, I (1988). Names: Thuận, Diệm.'
+      n: 'Telegram From the Embassy in Vietnam to the Department of State, [FRUS 1961–63, I, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v01/d10) (n.2). Made public: FRUS 1961–63, I (1988). See [[cal.1961-02-06.vietnam-saigon]]. Names: Thuận, Diệm.'
       tags:
       - name:nguyen-dinh-thuan
       - name:ngo-dinh-diem
@@ -1567,10 +1511,8 @@ ops:
       date: '1961-02-07'
       thread: vietnam-saigon
       place: saigon
-      follows:
-      - cal.1961-02-05.vietnam-saigon
       c: A special session of the National Assembly begins consideration of the laws on the National Economic Council, the National Cultural-Social Council and the Superior Council of Judiciary.
-      n: 'Telegram From the Embassy in Vietnam to the Department of State, [FRUS 1961–63, I, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v01/d10) (Durbrow was told the evening of Feb. 6 it would begin Feb. 7). Made public: FRUS 1961–63, I (1988). Check: that it met as announced.'
+      n: 'Telegram From the Embassy in Vietnam to the Department of State, [FRUS 1961–63, I, doc. 10](https://history.state.gov/historicaldocuments/frus1961-63v01/d10) (Durbrow was told the evening of Feb. 6 it would begin Feb. 7). Made public: FRUS 1961–63, I (1988). See [[cal.1961-02-05.vietnam-saigon]]. Check: that it met as announced.'
 - add:
     entry:
       id: cal.1961-02-08.transition-and-staff-2
@@ -1624,11 +1566,9 @@ ops:
       date: '1961-02-08'
       thread: middle-east
       place: washington
-      follows:
-      - cal.1961-02-07.middle-east-5
       time: 1961-02-09T02:12Z
       c: The Department sends the UAR Embassy, repeated to Amman, Baghdad, Beirut, Jidda, London, Léopoldville, Tel Aviv and Taiz, telegram 1570 summarizing Rusk's talk with Kamel.
-      n: 'Telegram From the Department of State to the Embassy in the United Arab Republic, [FRUS 1961–63, XVII, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v17/d9) (drafted by Brewer; approved by Seip). Made public: FRUS 1961–63, XVII (1994). Names: Rusk, Kamel.'
+      n: 'Telegram From the Department of State to the Embassy in the United Arab Republic, [FRUS 1961–63, XVII, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v17/d9) (drafted by Brewer; approved by Seip). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-02-07.middle-east-5]]. Names: Rusk, Kamel.'
       tags:
       - name:rusk-dean
       - name:kamel-mustafa
@@ -1689,10 +1629,8 @@ ops:
       date: '1961-03-01'
       thread: congo
       place: washington
-      follows:
-      - cal.1961-02-20.congo-10
       c: Kennedy replies to Nasser's letter on the Congo.
-      n: 'Telegram From the Department of State to the Embassy in the United Arab Republic, [FRUS 1961–63, XVII, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v17/d9) (n.2). Made public: FRUS 1961–63, XVII (1994). Names: Kennedy, Nasser.'
+      n: 'Telegram From the Department of State to the Embassy in the United Arab Republic, [FRUS 1961–63, XVII, doc. 9](https://history.state.gov/historicaldocuments/frus1961-63v17/d9) (n.2). Made public: FRUS 1961–63, XVII (1994). See [[cal.1961-02-20.congo-10]]. Names: Kennedy, Nasser.'
       tags:
       - name:kennedy-john-f
       - name:nasser-gamal-abdel
@@ -1738,7 +1676,7 @@ ops:
       tags:
       - name:nehru-braj-kumar
       - name:ball-george-w
-      - name:chagla-m-c
+      - name:chagla-mohammed-ali-currim
       - name:rusk-dean
 - add:
     entry:
@@ -1767,7 +1705,7 @@ ops:
       c: Chagla, the Indian Ambassador, makes a representation to Rusk for a sugar quota of 500,000 tons.
       n: 'Memorandum of Conversation, [FRUS 1961–63, XIX, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v19/d3). Made public: FRUS 1961–63, XIX (1996). Names: Chagla, Rusk. Check: the day.'
       tags:
-      - name:chagla-m-c
+      - name:chagla-mohammed-ali-currim
       - name:rusk-dean
 - add:
     entry:
@@ -1808,7 +1746,7 @@ ops:
       n: 'Letter From the Ambassador to Pakistan (Rountree) to the Director of the Office of South Asian Affairs (Weil), [FRUS 1961–63, XIX, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v19/d4) (Karachi; Secret; Official-Informal). Made public: FRUS 1961–63, XIX (1996). Names: Rountree, Weil, Ayub Khan, Nehru, Mcghee.'
       tags:
       - name:rountree-william-m
-      - name:weil-thomas-e
+      - name:weil-t-eliot
       - name:ayub-khan-mohammad
       - name:nehru-jawaharlal
       - name:mcghee-george-c
@@ -1824,7 +1762,7 @@ ops:
       c: Weil sends the Embassy at Karachi, under a transmittal slip, the paper "Another Look at the Kashmir Problem."
       n: 'Letter From the Ambassador to Pakistan (Rountree) to the Director of the Office of South Asian Affairs (Weil), [FRUS 1961–63, XIX, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v19/d4) (n.1). Made public: FRUS 1961–63, XIX (1996). Names: Weil. Check: the place.'
       tags:
-      - name:weil-thomas-e
+      - name:weil-t-eliot
 - add:
     entry:
       id: cal.1960-11-18.south-asia-3
@@ -1883,11 +1821,9 @@ ops:
       date: '1961-02-08'
       thread: africa-algeria-morocco
       place: washington
-      follows:
-      - cal.1961-02-06.africa-algeria-morocco
       time: 1961-02-08T11:23Z
       c: The Department sends Tunis telegram 801 on the Kennedy–Slim call, drafted Feb. 6 by Root and cleared with Goodpaster.
-      n: 'Telegram From the Department of State to the Embassy in Tunisia, [FRUS 1961–63, XXI, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v21/d39) (repeated to Paris). Made public: FRUS 1961–63, XXI (1995). Names: Rusk, Goodpaster.'
+      n: 'Telegram From the Department of State to the Embassy in Tunisia, [FRUS 1961–63, XXI, doc. 39](https://history.state.gov/historicaldocuments/frus1961-63v21/d39) (repeated to Paris). Made public: FRUS 1961–63, XXI (1995). See [[cal.1961-02-06.africa-algeria-morocco]]. Names: Rusk, Goodpaster.'
       tags:
       - name:rusk-dean
       - name:goodpaster-andrew-j
@@ -1913,7 +1849,7 @@ ops:
       c: Liem, the Korean observer, urgently asks USUN about a rumor from the Afghan and Japanese delegations that the resumed session would take only necessary items, not the Korean one; USUN says it knows of no such intention.
       n: 'Telegram From the Mission to the United Nations to the Department of State, [FRUS 1961–63, XXV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v25/d162) ("Yesterday")). Made public: FRUS 1961–63, XXV (2001). Names: Liem. Check: Liem''s name as the page has it.'
       tags:
-      - name:liem-yu-chan
+      - name:liem-channing
 - add:
     entry:
       id: cal.1961-02-08.united-nations-2
@@ -1926,6 +1862,7 @@ ops:
       tags:
       - name:schurmann-carl-w-a
       - name:yost-charles-w
+      - ok:fields-time
 - add:
     entry:
       id: cal.1961-02-08.united-nations-3
@@ -1936,7 +1873,7 @@ ops:
       c: Matsch of Austria sounds USUN out on whether the U.S. would support a proposal to limit the resumed session to necessary items.
       n: 'Telegram From the Mission to the United Nations to the Department of State, [FRUS 1961–63, XXV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v25/d162). Made public: FRUS 1961–63, XXV (2001). Names: Matsch.'
       tags:
-      - name:matsch
+      - name:matsch-franz
 - add:
     entry:
       id: cal.1961-02-08.united-nations-4
@@ -1956,9 +1893,7 @@ ops:
       thread: united-nations
       place: new-york-city
       c: Jha of India says he likes the idea of avoiding discussion of disarmament now.
-      n: 'Telegram From the Mission to the United Nations to the Department of State, [FRUS 1961–63, XXV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v25/d162). Made public: FRUS 1961–63, XXV (2001). Names: Jha.'
-      tags:
-      - name:jha
+      n: 'Telegram From the Mission to the United Nations to the Department of State, [FRUS 1961–63, XXV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v25/d162). Made public: FRUS 1961–63, XXV (2001).'
 - add:
     entry:
       id: cal.1961-02-08.united-nations-6
@@ -1970,6 +1905,8 @@ ops:
       place: new-york-city
       c: 'U.S.–UK discussion on the Congo, afternoon, at which the UK delegation presents a study of the items it holds must be taken at the resumed session: Committees 4 and 5, the Congo, the composition of the Trusteeship Council, ECOSOC items, and the problem of disarmament.'
       n: 'Telegram From the Mission to the United Nations to the Department of State, [FRUS 1961–63, XXV, doc. 162](https://history.state.gov/historicaldocuments/frus1961-63v25/d162). Made public: FRUS 1961–63, XXV (2001).'
+      tags:
+      - ok:fields-time
 - add:
     entry:
       id: cal.1961-02-08.united-nations-7
@@ -1997,12 +1934,9 @@ ops:
       date: '1961-02-09'
       thread: congo
       place: washington
-      follows:
-      - cal.1961-02-07.congo-3
+      time: 1961-02-09T01:37Z
       c: CIA headquarters, by Dir 24445, authorizes the Station to continue its operation until further notice while policy is under review, and holds it of utmost importance to reassure and support moderate elements meanwhile; headquarters is seeking specific authority and will advise.
-      n: 'Telegram From the Central Intelligence Agency to the Station in the Congo, [FRUS 1964–68, XXIII, doc. 69](https://history.state.gov/historicaldocuments/frus1964-68v23/d69) (Washington, 0137Z; Secret; drafted by Fields (AC/AF) and released by DD/P). Made public: FRUS 1964–68, XXIII (2013). Names: Fields. Check: the cryptonym is withheld; the place of the release.'
-      tags:
-      - name:fields
+      n: 'Telegram From the Central Intelligence Agency to the Station in the Congo, [FRUS 1964–68, XXIII, doc. 69](https://history.state.gov/historicaldocuments/frus1964-68v23/d69) (Washington, 0137Z; Secret; drafted by Fields (AC/AF) and released by DD/P). Made public: FRUS 1964–68, XXIII (2013). See [[cal.1961-02-07.congo-3]]. Check: the cryptonym is withheld; the place of the release.'
 - add:
     entry:
       id: cal.1961-02-09.testing
@@ -2046,37 +1980,13 @@ ops:
       date: '1961-02-10'
       thread: testing
       place: washington
-      follows:
-      - cal.1961-02-09.testing
       c: Seaborg, Bundy and Wiesner discuss the experiments with the President at the White House and obtain his approval for continuing the experiments.
-      n: 'Memorandum From the President’s Special Assistant for National Security Affairs (Bundy) to President Kennedy, [FRUS 1961–63, VII, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v07/d3) (n.3: Seaborg''s Journal, vol. 1, pp. 11–12, an edited typescript). Made public: FRUS 1961–63, VII (1995). Names: Seaborg, Bundy, Wiesner, Kennedy. Check: the hour; compare entries of Feb. 10.'
+      n: 'Memorandum From the President’s Special Assistant for National Security Affairs (Bundy) to President Kennedy, [FRUS 1961–63, VII, doc. 3](https://history.state.gov/historicaldocuments/frus1961-63v07/d3) (n.3: Seaborg''s Journal, vol. 1, pp. 11–12, an edited typescript). Made public: FRUS 1961–63, VII (1995). See [[cal.1961-02-09.testing]]. Names: Seaborg, Bundy, Wiesner, Kennedy. Check: the hour; compare entries of Feb. 10.'
       tags:
       - name:seaborg-glenn-t
       - name:bundy-mcgeorge
       - name:wiesner-jerome-b
       - name:kennedy-john-f
-- add:
-    entry:
-      id: cal.1961-03-04.testing-2
-      when: Mar. 4
-      date: '1961-03-04'
-      thread: testing
-      place: washington
-      time: 1961-03-04T15:35Z
-      c: 'The President meets officials in the Cabinet Room, 10:35 to about 11:45 a.m., on the U.S. position for the test ban talks to resume at Geneva Mar. 21: Kennedy, Bundy, Fisher, Dean, McCloy, Nitze, Lemnitzer, Dulles, Wiesner, Keeny, Rusk and Seaborg. McCloy: agreement on instructions, but the AEC differs on on-site inspections. Kennedy decides to stay with 20, as defined.'
-      n: 'Editorial Note, [FRUS 1961–63, VII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v07/d4) (Seaborg''s Journal, vol. 1, pp. 58, 60–62). Made public: FRUS 1961–63, VII (1995). Names: Kennedy, Bundy, Dean, Mccloy, Nitze, Lemnitzer, Dulles, Wiesner, Keeny, Rusk, Seaborg. Check: that Fisher is Adrian Fisher.'
-      tags:
-      - name:kennedy-john-f
-      - name:bundy-mcgeorge
-      - name:dean-arthur-h
-      - name:mccloy-john-j
-      - name:nitze-paul
-      - name:lemnitzer-lyman-l
-      - name:dulles-allen-w
-      - name:wiesner-jerome-b
-      - name:keeny-spurgeon-m-jr
-      - name:rusk-dean
-      - name:seaborg-glenn-t
 - add:
     entry:
       id: cal.1961-03-04.testing-3
@@ -2084,7 +1994,7 @@ ops:
       date: '1961-03-04'
       thread: testing
       place: washington
-      part_of: cal.1961-03-04.testing-2
+      part_of: cal.1961-03-04.testing
       c: 'McCloy sets out the U.S. formula: a minimum of ten on-site inspections and possibly ten more, one per five suspected events, to a maximum of 20. Bundy and Wiesner support it, Bundy by statistics; Lemnitzer, not forcefully, says the Chiefs would prefer strict proportionality with no ceiling; Nitze says Defense cares more about the Control Commission''s composition and the certification of events; Seaborg says the AEC holds that an arbitrary number is a political solution, and about 100 detectable seismic events a year give 20 inspections, varying by a factor of two.'
       n: 'Editorial Note, [FRUS 1961–63, VII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v07/d4) (Seaborg''s Journal, vol. 1, pp. 58, 60–62). Made public: FRUS 1961–63, VII (1995). Names: Mccloy, Bundy, Wiesner, Lemnitzer, Nitze, Seaborg.'
       tags:
@@ -2101,7 +2011,7 @@ ops:
       date: '1961-03-04'
       thread: testing
       place: washington
-      part_of: cal.1961-03-04.testing-2
+      part_of: cal.1961-03-04.testing
       c: 'The meeting discusses approaches to Congress, Seaborg stressing the Joint Committee on Atomic Energy; Bundy says a luncheon is set for the following Tuesday with Democratic Members; Kennedy asks for Republicans too, and two luncheons are suggested. Names mentioned: Holifield, Pastore, Van Zandt, Anderson, Jackson, Hickenlooper, Mansfield, McCormack, Halleck.'
       n: 'Editorial Note, [FRUS 1961–63, VII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v07/d4) (Seaborg''s Journal, vol. 1, pp. 58, 60–62). Made public: FRUS 1961–63, VII (1995). Names: Seaborg, Bundy, Kennedy, Holifield, Pastore, Hickenlooper. Check: the names beyond the list as given.'
       tags:
@@ -2118,13 +2028,13 @@ ops:
       date: '1961-03-04'
       thread: testing
       place: washington
-      part_of: cal.1961-03-04.testing-2
+      part_of: cal.1961-03-04.testing
       c: The meeting discusses the length of the negotiations, after Marder's Washington Post article that morning saying Kennedy departs from his campaign promise of a definite time limit, and Finney's New York Times article of Mar. 3, "U.S. Easing Stand on Atom Test Ban," which disclosed a fall-back to 17 inspections; the leaks are traced to a high State official. It seems agreed there will be no hard time limit.
-      n: 'Editorial Note, [FRUS 1961–63, VII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v07/d4) (Seaborg''s Journal, vol. 1, pp. 58, 60–62). Made public: FRUS 1961–63, VII (1995). Names: Kennedy, Marder, Finney. Check: the articles themselves.'
+      n: 'Editorial Note, [FRUS 1961–63, VII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v07/d4) (Seaborg''s Journal, vol. 1, pp. 58, 60–62). Made public: FRUS 1961–63, VII (1995). Names: Kennedy, Marder. Check: the articles themselves.'
       tags:
       - name:kennedy-john-f
-      - name:marder-murray
-      - name:finney-john-w
+      - name:murray-marder
+      - ok:fields-time
 - add:
     entry:
       id: cal.1961-03-04.testing-6
@@ -2132,7 +2042,7 @@ ops:
       date: '1961-03-04'
       thread: testing
       place: washington
-      part_of: cal.1961-03-04.testing-2
+      part_of: cal.1961-03-04.testing
       c: 'McCloy describes the Fisk Report and asks whether to give it to the Joint Committee; Kennedy will study it over the weekend. Kennedy asks Dean who goes with him to Geneva (Stell, Popper, Doyle, Northrup among others) and whether Fisk will join: Fisk prefers to come later, on invitation.'
       n: 'Editorial Note, [FRUS 1961–63, VII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v07/d4) (Seaborg''s Journal, vol. 1, pp. 58, 60–62). Made public: FRUS 1961–63, VII (1995). Names: Mccloy, Kennedy, Dean, Fisk.'
       tags:
@@ -2147,7 +2057,7 @@ ops:
       date: '1961-03-04'
       thread: testing
       place: washington
-      part_of: cal.1961-03-04.testing-2
+      part_of: cal.1961-03-04.testing
       c: 'After the meeting Seaborg tells McCloy and Dean of three possible pitfalls: the 4.75 threshold leaves cheating in small weapons and, by decoupling, larger ones; the high-altitude prohibition cannot be enforced; and Teller and others would dispute that the treaty leaves the U.S. safe, since Polaris submarines might be negated and the Soviets develop a breakthrough.'
       n: 'Editorial Note, [FRUS 1961–63, VII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v07/d4) (Seaborg''s Journal, vol. 1, pp. 58, 60–62). Made public: FRUS 1961–63, VII (1995). Names: Seaborg, Mccloy, Dean, Teller. Check: the place.'
       tags:
@@ -2282,10 +2192,8 @@ ops:
       date: '1961-02-14'
       thread: congo
       place: washington
-      follows:
-      - cal.1961-02-09.congo-5
       c: 'The Special Group meets again on the Congo: Bissell gives more details of the project and the Group indicates no objection.'
-      n: 'Memorandum for the Special Group, [FRUS 1964–68, XXIII, doc. 71](https://history.state.gov/historicaldocuments/frus1964-68v23/d71) (n.2). Made public: FRUS 1964–68, XXIII (2013). Names: Bissell. Check: compare entries of Feb. 14.'
+      n: 'Memorandum for the Special Group, [FRUS 1964–68, XXIII, doc. 71](https://history.state.gov/historicaldocuments/frus1964-68v23/d71) (n.2). Made public: FRUS 1964–68, XXIII (2013). See [[cal.1961-02-09.congo-5]]. Names: Bissell. Check: compare entries of Feb. 14.'
       tags:
       - name:bissell-richard-m-jr
 - add:
@@ -2337,3 +2245,22 @@ ops:
 - check:
     id: cal.1961-04-02.defense
     text: 'Check: Lemnitzer told Kennedy on Feb. 6 that the plan goes into effect Apr. 1 (FRUS 1961–63, VIII, doc. 11); the entry says Apr. 2.'
+- primary:
+    id: cal.1961-03-04.testing
+    text: 'Editorial Note, [FRUS 1961–63, VII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v07/d4) (Seaborg''s Journal, vol. 1, pp. 58, 60–62: Cabinet Room, 10:35 to about 11:45 a.m.).'
+- add-words:
+    id: cal.1961-03-04.testing
+    after: end
+    words: The meeting runs 10:35 to about 11:45 a.m. in the Cabinet Room, with Kennedy, Bundy, Fisher, Dean, McCloy, Nitze, Lemnitzer, Dulles, Wiesner, Keeny, Rusk and Seaborg; the Principals had agreed on instructions Mar. 2, but the AEC differed on on-site inspections; Kennedy decides to stay with 20, as defined.
+    text: Editorial Note, [FRUS 1961–63, VII, doc. 4](https://history.state.gov/historicaldocuments/frus1961-63v07/d4).
+- primary:
+    id: cal.1961-02-04.defense
+    text: 'Memorandum of Conference With President Kennedy, [FRUS 1961–63, VIII, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v08/d11) (Lemnitzer, Feb. 6: his "weekend visit with Mr. McNamara, Mr. Gilpatric and two others to SAC Headquarters in Omaha and the SIOP").'
+- add-words:
+    id: cal.1961-02-04.defense
+    after: end
+    words: Lemnitzer, Gilpatric and two others go with him, on a weekend visit and a briefing on the SIOP.
+    text: Memorandum of Conference With President Kennedy, [FRUS 1961–63, VIII, doc. 11](https://history.state.gov/historicaldocuments/frus1961-63v08/d11).
+- check:
+    id: cal.1961-02-04.defense
+    text: 'Check: FRUS 1961–63, VIII, doc. 11 says only "weekend" (Feb. 4–5); Poole gives Feb. 5–6.'
