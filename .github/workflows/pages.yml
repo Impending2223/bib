@@ -28,6 +28,11 @@ jobs:
       - run: ./bib check
       # check has passed (the step above stops the job on an error): the build need not run it again
       - run: ./bib build --force
+      # warnings only (S17): a stale README or a page over budget shows in the run's log; the deploy goes on
+      - run: ./bib readme --check
+        continue-on-error: true
+      - run: ./bib pages
+        continue-on-error: true
       - run: cp build/series.html build/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
