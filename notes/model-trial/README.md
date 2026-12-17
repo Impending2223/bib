@@ -29,3 +29,13 @@ No patch is merged. At most four agents run at a time, after one Haiku reader on
 3. The reference (section 4): scripts, agreement, two judges, the owner's questionnaire (a page), the one-in-five search.
 4. The six scripts of section 6 on the saved reader patches; the three self-marking versions, Haiku and Sonnet readers alone.
 5. The report, the arms side by side.
+
+## Found along the way
+
+For the queue, not for the trial; nothing here was changed.
+
+- `notes/frus-reading/1961-09-2.tsv` dates FRUS 1961–63, VII–IX, microfiche supplement, doc. 57 Sept. 7, 1961, but its
+  title reads "Telegram 1123 from USUN, October 7" (the date is the survey's). The Haiku reader of arm ho dated its
+  entry by the document. Every arm reads it, so the reference will show how each took it.
+- Three readers of list 5 found FRUS XX, doc. 116 placing the Hammarskjöld crash on Sept. 17, against
+  `cal.1961-09-18.congo`; each left a Check.
