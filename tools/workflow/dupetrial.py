@@ -20,8 +20,8 @@ measures 1 and 3; the owner's order of Dec. 16, 2026). Reads only; writes only w
 5. judgesheets OUTDIR PARTS SAMPLE BATCH...: the judges' sheets (README, measure 1, as amended Dec. 16): every pair
    a screen sheet of BATCH (a name such as s1, read from notes/dupes-trial/screen/BATCH-*.tsv and key-BATCH.tsv) does not
    call `distinct`, and SAMPLE pairs (seed 1961) drawn from all the batches' `distinct` pairs together. A pair with no
-   screen verdict is judged. Each entry is shown whole, with no id (ids are handed out by each arm, so one id names
-   different entries in different arms): its thread, its `when`, its `c`, and its whole note, each cut into lines of at
+   screen verdict is judged. Each entry is shown whole: its id (so a See in the other's note can be read; ids are
+   handed out by each arm, so one id may name another entry on another pair), its thread, its `when`, its `c`, and its whole note, each cut into lines of at
    most WRAP characters (a reading tool cuts longer lines). Shuffled (seed 1961). OUTDIR/key.tsv: `jpair batch
    screen_pair verdict drawn` (drawn: "raised" or "sample"). The entries are found from the key's label: the worktree
    `.claude/worktrees/dup-<arm>` and the patch `notes/dupes-trial/patches/<label>.yaml`.
@@ -231,7 +231,7 @@ def block(tag, e):
     import textwrap
     one = lambda s: " ".join(str(s or "").split())
     also = "+".join(str(t) for t in (e.get("also") or []))
-    out = [f"{tag} thread: " + str(e.get("thread") or "") + ("+" + also if also else ""), f"{tag} when: " + one(e.get("when"))]
+    out = [f"{tag} id: " + str(e.get("id") or ""), f"{tag} thread: " + str(e.get("thread") or "") + ("+" + also if also else ""), f"{tag} when: " + one(e.get("when"))]
     for name, text in (("line", e.get("c")), ("note", e.get("n"))):
         parts = textwrap.wrap(one(text), WRAP) or [""]
         out += [f"{tag} {name}: " + parts[0]] + [f"{tag} {name} (cont.): " + t for t in parts[1:]]

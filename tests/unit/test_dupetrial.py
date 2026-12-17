@@ -37,10 +37,10 @@ def test_choose_takes_raised_and_a_fixed_sample():
     assert got == dupetrial.choose(keyed, verdict, 3)
 
 
-def test_block_has_no_id_and_wraps():
+def test_block_shows_the_id_and_wraps():
     got = dupetrial.block("A", dict(X, n="FRUS " * 300))
-    assert not any("cal.1961" in g for g in got)
-    assert got[0] == "A thread: testing+arms" and got[2] == "A line: The Fisk panel reports."
+    assert got[0] == "A id: cal.1961-03-02.testing"
+    assert got[1] == "A thread: testing+arms" and got[3] == "A line: The Fisk panel reports."
     assert all(len(g) <= dupetrial.WRAP + 20 for g in got) and any(g.startswith("A note (cont.): ") for g in got)
 
 
