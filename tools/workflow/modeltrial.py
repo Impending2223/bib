@@ -1,33 +1,39 @@
-"""STYLE: the model trials' runs (work/proposals/model-trials.md, sections 3 and 8): a git worktree for each arm
-and list, the agents' prompts, and the patches saved before and after the audit.
+"""STYLE: the model trials' runs (work/proposals/model-trials.md, sections 3 and 8, with the owner's change of Dec.
+16, 2026: shared readers): a git worktree for each reading and each audit, the agents' prompts, and the work saved
+after each.
 
-    python3 tools/workflow/modeltrial.py base [COMMIT]        record the commit every tree starts from (default HEAD)
-    python3 tools/workflow/modeltrial.py setup ARM LIST       make the tree /home/user/trials/<code>-<list>
-    python3 tools/workflow/modeltrial.py prompt reader|auditor ARM LIST     print the agent's whole prompt
-    python3 tools/workflow/modeltrial.py save reader|audited ARM LIST       copy the run's work into notes/model-trial/
-    python3 tools/workflow/modeltrial.py report ARM LIST FILE  put the reader's report (its last message) in the tree
-    python3 tools/workflow/modeltrial.py blind ARM LIST       list words that name a model in the reader's work
-    python3 tools/workflow/modeltrial.py drop ARM LIST        remove the tree (after `save audited`)
-    python3 tools/workflow/modeltrial.py status               every arm and list: tree, saved stages
+    python3 tools/workflow/modeltrial.py base [COMMIT]          record the commit every tree starts from (default HEAD)
+    python3 tools/workflow/modeltrial.py plan                   every run, its model, its arm and its tree
+    python3 tools/workflow/modeltrial.py setup R LIST [A]       a reader's tree, or (with A) an audit's
+    python3 tools/workflow/modeltrial.py prompt R LIST [A]      the agent's whole prompt
+    python3 tools/workflow/modeltrial.py report R LIST FILE     put the reader's report (its last message) in its tree
+    python3 tools/workflow/modeltrial.py blind R LIST           lines of the reader's work that name a model
+    python3 tools/workflow/modeltrial.py save R LIST [A]        copy the run's work into notes/model-trial/
+    python3 tools/workflow/modeltrial.py drop R LIST [A]        remove the tree (after `save`)
+    python3 tools/workflow/modeltrial.py status                 every run: tree, saved
 
-1. The arms (ARMS): hs (Haiku reads, Sonnet audits), ho (Haiku, Opus), ss (Sonnet, Sonnet), so (Sonnet, Opus, the
-   baseline), so2 (the baseline again, on one list). An agent never sees an arm's name: its tree, its patch and its
-   prompt carry only the arm's code (CODES), a letter that says nothing of the models. The table of codes is
-   notes/model-trial/arms.tsv, which is not in any tree (the trees start from the base commit, made before it).
-2. The lists: notes/frus-reading/1961-09-<LIST>.tsv. Every tree starts from the same commit (notes/model-trial/
-   base.txt), with its own inbox/, ledger (inbox/new-entries.tsv), people register and book-checks, so no arm sees
-   another's work (`./bib dupes` and the ledger read only their own tree).
-3. The prompt is the role brief, whole, from the base commit, and the assignment in the brief's own fixed form
-   (S12): sources, the patch and its `by:` line, others at work. The auditor's assignment is the same in every arm
-   but for the code and the paths; it never names the reader's model.
-4. The reader's report, its last message to the session, goes into the tree as notes/book-checks/report-<name>.md
-   (`report`), where the auditor's assignment names it, the same way in every arm.
-5. `save reader` runs before the audit begins: it copies the patch, the book-check file, the witnesses, and the
-   tree's whole diff against the base (`git diff`, new files included) to notes/model-trial/<arm>/<list>/reader/.
-   `save audited` does the same after the audit, into .../audited/, with the audit note. A stage already saved is
-   not overwritten.
-6. `blind` prints each line of the reader's patch, book-check and report that names a model (Haiku, Sonnet, Opus),
-   so the session can strike the word before the audit; nothing else is changed.
+1. The readers (READERS): h (Haiku) and s (Sonnet) on each of the three lists; h2 (Haiku) and s2 (Sonnet) a second
+   time on one list (REPEAT_LIST), to show how far two runs of one model differ. Each patch of h and s is audited
+   twice, apart: by Sonnet and by Opus (AUDITS); s2's by Opus alone (the baseline's repeat); h2's is not audited.
+2. The arms the report compares (ARMS): hs (Haiku reads, Sonnet audits), ho (Haiku, Opus), ss (Sonnet, Sonnet), so
+   (Sonnet, Opus: the baseline), so2 (the baseline's repeat).
+3. No agent sees a model's name. A reader's tree, patch and prompt carry its code (RCODES), a letter that says
+   nothing of the model; an audit's tree adds the audit's code (ACODES). The table of codes is
+   notes/model-trial/arms.tsv, outside every tree.
+4. Every tree starts from the same commit (notes/model-trial/base.txt), with its own inbox/, ledger
+   (inbox/new-entries.tsv), people register and book-checks, so no run sees another's work (`./bib dupes` and the
+   ledger read only their own tree). An audit's tree is the base with the reader's saved work applied (its
+   tree.diff), so the two audits of one patch start from the same files.
+5. The prompt is the role brief, whole, from the base commit, and the assignment in the brief's own fixed form
+   (S12). The auditor's assignment is the same for every audit but for the codes and the paths; it never names the
+   reader's model.
+6. The reader's report, its last message to the session, goes into its tree as notes/book-checks/report-<name>.md
+   (`report`), before `save`; the auditor's assignment names it.
+7. `save` copies the patch, the book-check file, the report, the witnesses, the audit note (for an audit) and the
+   tree's whole diff against the base (new files included) to notes/model-trial/<R>/<LIST>/reader/ or .../audit-<A>/.
+   A run already saved is not overwritten. A reader is saved before any audit of it begins.
+8. `blind` prints each line of the reader's patch, book-check, report and witnesses that names a model (Haiku,
+   Sonnet, Opus), so the session can strike the word before the reader is saved; nothing else is changed.
 """
 import csv
 import os
@@ -44,40 +50,61 @@ TRIALS = os.environ.get("MODELTRIAL_TREES", "/home/user/trials")
 OUT = os.path.join(ROOT, "notes", "model-trial")
 DATE = "2026-12-16"  # the date in the patches' names: the night the trials run, Pacific time
 
-ARMS = {"hs": ("haiku", "sonnet"), "ho": ("haiku", "opus"), "ss": ("sonnet", "sonnet"),
-        "so": ("sonnet", "opus"), "so2": ("sonnet", "opus")}
-CODES = {"hs": "k", "ho": "m", "ss": "r", "so": "v", "so2": "w"}
+LISTS = ["2", "5", "8"]
+REPEAT_LIST = "5"
+READERS = {"h": "haiku", "s": "sonnet", "h2": "haiku", "s2": "sonnet"}
+RCODES = {"h": "k", "s": "v", "h2": "m", "s2": "w"}
+AUDITS = {"h": ["sonnet", "opus"], "s": ["sonnet", "opus"], "h2": [], "s2": ["opus"]}
+ACODES = {"sonnet": "x", "opus": "y"}
+ARMS = {"hs": ("h", "sonnet"), "ho": ("h", "opus"), "ss": ("s", "sonnet"), "so": ("s", "opus"),
+        "so2": ("s2", "opus")}
 MODEL_WORDS = re.compile(r"\b(haiku|sonnet|opus)\b", re.I)
 
 
-def code(arm):
-    if arm not in ARMS:
-        sys.exit("no such arm: %s (one of %s)" % (arm, ", ".join(ARMS)))
-    return CODES[arm]
+def lists_of(r):
+    return [REPEAT_LIST] if r.endswith("2") else LISTS
 
 
-def name(arm, lst):
-    return "frus-1961-09-%s-%s" % (lst, code(arm))
+def check(r, lst, a=None):
+    if r not in READERS:
+        sys.exit("no such reader: %s (one of %s)" % (r, ", ".join(READERS)))
+    if str(lst) not in lists_of(r):
+        sys.exit("reader %s does not read list %s" % (r, lst))
+    if a is not None and a not in AUDITS[r]:
+        sys.exit("reader %s's patch has no %s audit" % (r, a))
 
 
-def tree(arm, lst):
-    return os.path.join(TRIALS, "%s-%s" % (code(arm), lst))
+def name(r, lst):
+    return "frus-1961-09-%s-%s" % (lst, RCODES[r])
 
 
-def patch_rel(arm, lst):
-    return "inbox/%s-%s.yaml" % (DATE, name(arm, lst))
+def tree(r, lst, a=None):
+    t = os.path.join(TRIALS, "%s-%s" % (RCODES[r], lst))
+    return t + "-" + ACODES[a] if a else t
 
 
-def bookcheck_rel(arm, lst):
-    return "notes/book-checks/%s.md" % name(arm, lst)
+def saved(r, lst, a=None):
+    return os.path.join(OUT, r, str(lst), "audit-" + a if a else "reader")
 
 
-def report_rel(arm, lst):
-    return "notes/book-checks/report-%s.md" % name(arm, lst)
+def patch_rel(r, lst):
+    return "inbox/%s-%s.yaml" % (DATE, name(r, lst))
 
 
-def audit_rel(arm, lst):
-    return "notes/book-checks/audit-%s.md" % name(arm, lst)
+def bookcheck_rel(r, lst):
+    return "notes/book-checks/%s.md" % name(r, lst)
+
+
+def report_rel(r, lst):
+    return "notes/book-checks/report-%s.md" % name(r, lst)
+
+
+def audit_rel(r, lst):
+    return "notes/book-checks/audit-%s.md" % name(r, lst)
+
+
+def witnesses_rel(r, lst):
+    return "inbox/witnesses/%s-%s.yaml" % (DATE, name(r, lst))
 
 
 def listfile(lst):
@@ -92,119 +119,133 @@ def base():
         return f.read().split()[0]
 
 
-def git(*args, cwd=ROOT, check=True):
-    return subprocess.run(["git"] + list(args), cwd=cwd, check=check, capture_output=True, text=True).stdout
+def git(*args, cwd=ROOT, inp=None):
+    return subprocess.run(["git"] + list(args), cwd=cwd, check=True, capture_output=True, text=True,
+                          input=inp).stdout
+
+
+def runs():
+    """Every run in order: (reader, list, audit model or None, model, tree)."""
+    out = []
+    for r in READERS:
+        for lst in lists_of(r):
+            out.append((r, lst, None, READERS[r], tree(r, lst)))
+            for a in AUDITS[r]:
+                out.append((r, lst, a, a, tree(r, lst, a)))
+    return out
+
+
+def arm_of(r, a):
+    return next((k for k, v in ARMS.items() if v == (r, a)), "-")
 
 
 def write_arms():
     os.makedirs(OUT, exist_ok=True)
     with open(os.path.join(OUT, "arms.tsv"), "w") as f:
-        f.write("arm\tcode\treader\tauditor\n")
-        for a, (r, au) in ARMS.items():
-            f.write("%s\t%s\t%s\t%s\n" % (a, CODES[a], r, au))
-
-
-def list_days(lst):
-    with open(listfile(lst), newline="") as f:
-        rows = list(csv.DictReader(f, delimiter="\t"))
-    days = sorted({r["date"][:10] for r in rows})
-    return rows, days[0], days[-1]
+        f.write("run\tlist\tmodel\tarm\ttree\n")
+        for r, lst, a, model, t in runs():
+            f.write("%s\t%s\t%s\t%s\t%s\n" % (r + ("-audit-" + a if a else "-reader"), lst, model,
+                                              arm_of(r, a) if a else "-", t))
 
 
 def span(lst):
-    _, a, b = list_days(lst)
-    a, b = int(a[8:]), int(b[8:])
-    return "Sept. %d" % a if a == b else "Sept. %d-%d" % (a, b)
+    with open(listfile(lst), newline="") as f:
+        rows = list(csv.DictReader(f, delimiter="\t"))
+    days = sorted({int(x["date"][8:10]) for x in rows})
+    s = "Sept. %d" % days[0] if days[0] == days[-1] else "Sept. %d-%d" % (days[0], days[-1])
+    return len(rows), s
 
 
-def assignment(role, arm, lst):
-    rows, _, _ = list_days(lst)
-    t = tree(arm, lst)
-    pr, bc = patch_rel(arm, lst), bookcheck_rel(arm, lst)
+def assignment(r, lst, a=None):
+    n, days = span(lst)
+    t = tree(r, lst, a)
     lrel = "notes/frus-reading/1961-09-%s.tsv" % lst
     src = ("- Sources: the FRUS documents listed in `%s` (%d documents, %s, 1961); the copy: "
            "`sources/frus-text/1961-09.json.xz`, each document whole with its source note and footnotes, cited by "
-           "document number (no page offset)." % (lrel, len(rows), span(lst)))
-    if role == "reader":
+           "document number (no page offset)." % (lrel, n, days))
+    where = "in the tree `%s` (run every `./bib` command there, and write every file there)" % t
+    if a is None:
         return "\n".join([
             src,
-            "- Patch: `%s`, in the tree `%s` (run every `./bib` command there, and write every file there); its "
-            "`by:` line: \"Claude (reader, the FRUS documents of `%s`), %s\". Book-check file: `%s`." % (
-                pr, t, lrel, DATE, bc),
+            "- Patch: `%s`, %s; its `by:` line: \"Claude (reader, the FRUS documents of `%s`), %s\". Book-check "
+            "file: `%s`." % (patch_rel(r, lst), where, lrel, DATE, bookcheck_rel(r, lst)),
             "- Others at work: none in this tree.",
         ])
-    if role == "auditor":
-        return "\n".join([
-            "- Patch: `%s`, in the tree `%s` (run every `./bib` command there, and write every file there), and the "
-            "reader's book-check file, `%s`, and report, `%s`. Your audit note: `%s`." % (
-                pr, t, bc, report_rel(arm, lst), audit_rel(arm, lst)),
-            src + " The documents the reader read: its book-check file says.",
-            "- Others at work: none in this tree.",
-        ])
-    sys.exit("role: reader or auditor")
+    return "\n".join([
+        "- Patch: `%s`, %s; the reader's book-check file, `%s`, and report, `%s`. Your audit note: `%s`." % (
+            patch_rel(r, lst), where, bookcheck_rel(r, lst), report_rel(r, lst), audit_rel(r, lst)),
+        src + " The documents the reader read: its book-check file says.",
+        "- Others at work: none in this tree.",
+    ])
 
 
-def prompt(role, arm, lst):
-    b = base()
-    brief = git("show", "%s:rules/briefs/%s.md" % (b, role))
+def prompt(r, lst, a=None):
+    check(r, lst, a)
+    brief = git("show", "%s:rules/briefs/%s.md" % (base(), "auditor" if a else "reader"))
     head, sep, _ = brief.rpartition("## Assignment")
     if not sep:
         sys.exit("the brief has no Assignment section")
     form = brief[len(head):].split("\n", 1)[0]
-    return head + form + "\n\n" + assignment(role, arm, lst) + "\n"
+    return head + form + "\n\n" + assignment(r, lst, a) + "\n"
 
 
 def cmd_base(argv):
     c = git("rev-parse", argv[0] if argv else "HEAD").strip()
-    os.makedirs(OUT, exist_ok=True)
     p = os.path.join(OUT, "base.txt")
     if os.path.exists(p):
         sys.exit("base already set: %s" % open(p).read().strip())
+    os.makedirs(OUT, exist_ok=True)
     with open(p, "w") as f:
         f.write(c + "\n")
     write_arms()
     print(c)
 
 
-def cmd_setup(arm, lst):
-    t = tree(arm, lst)
+def cmd_setup(r, lst, a=None):
+    check(r, lst, a)
+    t = tree(r, lst, a)
     if os.path.exists(t):
         sys.exit("already there: %s" % t)
+    if a and not os.path.exists(os.path.join(saved(r, lst), "tree.diff")):
+        sys.exit("the reader is not saved: run `save %s %s` first" % (r, lst))
     os.makedirs(TRIALS, exist_ok=True)
     git("worktree", "add", "--detach", t, base())
-    # the trial's own list, which the base commit may not hold
+    if a:
+        with open(os.path.join(saved(r, lst), "tree.diff")) as f:
+            d = f.read()
+        if d.strip():
+            git("apply", "--index", "--whitespace=nowarn", cwd=t, inp=d)
     dst = os.path.join(t, "notes", "frus-reading", os.path.basename(listfile(lst)))
     if not os.path.exists(dst):
         shutil.copy(listfile(lst), dst)
     print(t)
 
 
-def snapshot(arm, lst, stage):
-    t = tree(arm, lst)
-    d = os.path.join(OUT, arm, str(lst), stage)
+def cmd_save(r, lst, a=None):
+    check(r, lst, a)
+    t, d = tree(r, lst, a), saved(r, lst, a)
     if os.path.exists(d):
         sys.exit("already saved: %s" % d)
-    if not os.path.exists(os.path.join(t, patch_rel(arm, lst))):
-        sys.exit("no patch: %s" % os.path.join(t, patch_rel(arm, lst)))
+    if not os.path.exists(os.path.join(t, patch_rel(r, lst))):
+        sys.exit("no patch: %s" % os.path.join(t, patch_rel(r, lst)))
     os.makedirs(d)
-    files = [patch_rel(arm, lst), bookcheck_rel(arm, lst), report_rel(arm, lst), "inbox/witnesses/%s-%s.yaml" % (DATE, name(arm, lst))]
-    if stage == "audited":
-        files.append(audit_rel(arm, lst))
+    files = [patch_rel(r, lst), bookcheck_rel(r, lst), report_rel(r, lst), witnesses_rel(r, lst)]
+    if a:
+        files.append(audit_rel(r, lst))
     for rel in files:
         s = os.path.join(t, rel)
         if os.path.exists(s):
             shutil.copy(s, os.path.join(d, os.path.basename(rel)))
     git("add", "-A", cwd=t)
-    diff = git("diff", "--cached", base(), cwd=t)
     with open(os.path.join(d, "tree.diff"), "w") as f:
-        f.write(diff)
+        f.write(git("diff", "--cached", "--binary", base(), cwd=t))
     print(d)
 
 
-def cmd_blind(arm, lst):
-    t = tree(arm, lst)
-    n = 0
-    for rel in (patch_rel(arm, lst), bookcheck_rel(arm, lst), report_rel(arm, lst), "inbox/witnesses/%s-%s.yaml" % (DATE, name(arm, lst))):
+def cmd_blind(r, lst):
+    check(r, lst)
+    t, n = tree(r, lst), 0
+    for rel in (patch_rel(r, lst), bookcheck_rel(r, lst), report_rel(r, lst), witnesses_rel(r, lst)):
         p = os.path.join(t, rel)
         if not os.path.exists(p):
             continue
@@ -216,20 +257,26 @@ def cmd_blind(arm, lst):
     print("%d lines name a model" % n)
 
 
-def cmd_drop(arm, lst):
-    if not os.path.exists(os.path.join(OUT, arm, str(lst), "audited")):
-        sys.exit("not saved after the audit: run `save audited` first")
-    git("worktree", "remove", "--force", tree(arm, lst))
+def cmd_drop(r, lst, a=None):
+    check(r, lst, a)
+    if not os.path.exists(saved(r, lst, a)):
+        sys.exit("not saved: run `save` first")
+    git("worktree", "remove", "--force", tree(r, lst, a))
+
+
+def cmd_plan():
+    for r, lst, a, model, t in runs():
+        print("%s\tlist %s\t%s\t%s\tarm %s\t%s" % (r, lst, "audit" if a else "reader", model,
+                                                  arm_of(r, a) if a else "-", t))
 
 
 def cmd_status():
-    for arm in ARMS:
-        for lst in sorted({p.split("-")[-1][:-4] for p in os.listdir(os.path.join(ROOT, "notes", "frus-reading"))
-                           if p.startswith("1961-09-")}, key=int):
-            t = os.path.exists(tree(arm, lst))
-            st = [s for s in ("reader", "audited") if os.path.exists(os.path.join(OUT, arm, lst, s))]
-            if t or st:
-                print("%s\t%s\ttree %s\tsaved %s" % (arm, lst, "yes" if t else "no", ",".join(st) or "-"))
+    for r, lst, a, model, t in runs():
+        tr = os.path.exists(t)
+        sv = os.path.exists(saved(r, lst, a))
+        if tr or sv:
+            print("%s\tlist %s\t%s\ttree %s\tsaved %s" % (r, lst, ("audit " + a) if a else "reader",
+                                                         "yes" if tr else "no", "yes" if sv else "no"))
 
 
 def main(argv):
@@ -238,19 +285,22 @@ def main(argv):
     c, rest = argv[0], argv[1:]
     if c == "base":
         cmd_base(rest)
+    elif c == "plan":
+        cmd_plan()
     elif c == "setup":
         cmd_setup(*rest)
     elif c == "prompt":
         print(prompt(*rest), end="")
-    elif c == "save":
-        snapshot(rest[1], rest[2], rest[0])
     elif c == "report":
-        arm, lst, src = rest
-        dst = os.path.join(tree(arm, lst), report_rel(arm, lst))
+        r, lst, src = rest
+        check(r, lst)
+        dst = os.path.join(tree(r, lst), report_rel(r, lst))
         shutil.copy(src, dst)
         print(dst)
     elif c == "blind":
         cmd_blind(*rest)
+    elif c == "save":
+        cmd_save(*rest)
     elif c == "drop":
         cmd_drop(*rest)
     elif c == "status":
