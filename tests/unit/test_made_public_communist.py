@@ -56,6 +56,45 @@ def test_a_made_public_sentence_and_the_words_inside_another():
     assert not mp.has_made_public("[[w.a]], 3. Check: whether the press reported it; if so, it takes no Made public.")
 
 
+def test_a_printing_named_in_the_line(monkeypatch):
+    """STYLE 2, 8a-b (the review of Dec. 17, 2026): a press name not in italics prints; a line that names a broadcast,
+    an editorial or a paper without a verb of printing goes to the reader."""
+    assert mp.line_printing("Pravda prints Khrushchev's speech of Jan. 6.") == "public"
+    assert mp.line_printing("The People's Daily prints an editorial: the imperialists.") == "public"
+    assert mp.line_printing("*Renmin ribao* prints the editorial.") == "public"
+    assert mp.line_printing("Peking radio charges the Americans with intrusions.") == "reader:radio"
+    assert mp.line_printing("*My Fair Lady* in Moscow; radio and television carry it.").startswith("reader:")
+    assert mp.line_printing("Ye Jianying's poem on the Long March.") == "reader:poem"
+    assert mp.line_printing("The Politburo meets on the famine.") is None
+
+
+def test_an_issue_cited_in_words_is_of_its_day():
+    """STYLE 8c: an italic title and a full date, read or behind To check."""
+    n = "[[w.a]], 241. To check: *New York Times*, July 14, 1963, at 1, 3; *Peking Review*, July 19, 1963, at 10."
+    assert [d for d, _ in mp.issue_dates(n)] == ["1963-07-14", "1963-07-19"]
+    assert mp.issue_dates("[[w.a]], 12 (Jan. 3, 1961).") == []
+
+
+def test_an_act_put_in_a_noncommunist_place():
+    """STYLE 8d: "in Morocco", "visits the Sudan"; not a nation named as a subject or a guest."""
+    names = {"Morocco": ["ma"], "Jakarta": ["id"], "Moscow": ["ussr"], "United States": ["us"]}
+    mp._NAMES.clear()
+    mp._NAMES.update(names)
+    assert mp.outside_named({"c": "Brezhnev in Morocco, welcomed by *Pravda*."}) == ["Morocco"]
+    assert mp.outside_named({"c": "Zhou's farewell address on Radio Indonesia in Jakarta."}) == ["Jakarta"]
+    assert mp.outside_named({"c": "Chen Yi at the reception of Morocco's chargé."}) == []
+    assert mp.outside_named({"c": "Khrushchev in Moscow tells the United States."}) == []
+    mp._NAMES.clear()
+
+
+def test_strip_added():
+    """STYLE 8e: the commit's inserted text taken out, or None where it was changed since."""
+    n = "[[w.a]], 12. Made public: [[w.a]], 12 (1995). Names: Mao. Check: whether [[w.a]] prints the act."
+    chunks = ["Made public: [[w.a]], 12 (1995). ", " Check: whether [[w.a]] prints the act."]
+    assert mp.strip_added(n, chunks) == "[[w.a]], 12. Names: Mao."
+    assert mp.strip_added("[[w.a]], 12. Names: Mao.", chunks) is None
+
+
 def test_item_marks_a_chinese_work():
     w = dict(label="[[w.a]]", pin="III, 12", year=2009, chinese=True)
     assert mp.item(w) == "[[w.a]], III, 12 (2009; marking not seen)"

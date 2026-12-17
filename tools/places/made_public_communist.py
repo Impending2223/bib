@@ -59,6 +59,18 @@ STYLE
    "ruling 76(3)") are listed in the row's why column (OLD_OPEN), so a reader sees the old ruling beside the new one.
 7. The file: only the `n:` line changes, its quoting kept (tools/works/newspaper_cites.py, emit); a second run changes
    nothing.
+8. The review of Dec. 17, 2026 (the first run, commit 436798dc). (a) A press name not in italics is a printing too
+   (PRESS_NAMES: "Pravda prints ...", "The People's Daily prints an editorial"). (b) A line that names a printing or
+   a broadcast without a verb of printing (NAMES_PRINTING: radio, television, an editorial, a poem in a paper) goes to
+   the reader (STYLE 5): the act may itself be public. (c) A periodical's issue cited in words, an italic title and a
+   full date ("*New York Times*, July 14, 1963"), read or behind "To check:", is a press item of its day (STYLE 2).
+   (d) An entry filed by its thread (STYLE 1, no place) whose line puts its act in a place or a nation outside the
+   communist states goes to the reader: the act may have been
+   done there, where C28 presumes it public ("Brezhnev in Morocco"): a place or a nation of the gazetteer or the
+   register, outside the communist states, after "in", "at", "visits", "arrives in" and the like (AT_PLACE). (e) `--recheck COMMIT`: each entry whose note
+   that commit gave a "Made public:" (and its Check) is decided again on its note without them; where the decision is
+   no longer the same sentence, the sentences are taken out, and the entry is written as the decision now says (a new
+   sentence, a row for the reader, or nothing).
 """
 import argparse
 import collections
@@ -82,10 +94,19 @@ TIME_DAYS = 30
 PRESS_URL = re.compile(r"cn\.govopendata\.com/(?:renminribao|cankaoxiaoxi)/(\d{4})/(\d{1,2})/(\d{1,2})|"
                        r"timesmachine\.nytimes\.com/timesmachine/(\d{4})/(\d\d)/(\d\d)")
 PRESS_CARDS = {"w.cankao-xiaoxi", "w.keesings-contemporary-archives"}   # besides the registry's press and official cards
+PRESS_NAMES = (r"Pravda|Izvestiia|Izvestia|Trud|Krasnaia zvezda|Krasnaya Zvezda|Kommunist|Literaturnaia gazeta|"
+               r"People's Daily|Renmin ribao|RMRB|Wenhui bao|Wen Hui Bao|Guangming ribao|Jiefangjun bao|"
+               r"Liberation Army Daily|Hongqi|Red Flag|Peking Review|Beijing Review|Nh[aâ]n D[aâ]n|Qu[aâ]n đ[ộo]i "
+               r"nh[aâ]n d[aâ]n|Neues Deutschland|Rodong Sinmun|Nodong Sinmun|Borba|Trybuna Ludu|Rud[eé] pr[aá]vo|"
+               r"Scînteia|Scinteia|N[eé]pszabads[aá]g|Rabotnichesko Delo|Z[eë]ri i Popullit|Unen")
 PRINTED_BY = re.compile(r"\*[A-Z][^*]{1,40}\*|Xinhua|NCNA|New China News Agency|\bTASS\b|\bTass\b|Radio [A-Z]\w+|"
-                        r"\bbroadcast")
-PRINTED_DO = re.compile(r"\b(?:prints?|printed|publish(?:es|ed)?|editorial|article|carries|carried|reports?|reported|"
-                        r"issues|broadcasts?|commentary|commentator)\b")
+                        r"\bbroadcast|\b(?:" + PRESS_NAMES + r")\b|\b(?:Peking|Moscow|Hanoi|Pyongyang) [Rr]adio\b")
+NAMES_PRINTING = re.compile(r"\b(?:[Rr]adio|[Tt]elevision|televised|TV|[Ee]ditorial|newspaper|poem|[Cc]ommentator|"
+                            r"[Cc]ommentary)\b|\b(?:" + PRESS_NAMES + r")\b")
+ISSUE_RX = re.compile(r"\*([A-Z][^*]{1,60})\*,? (?:of )?((?:Jan|Feb|Mar|Apr|May|June?|July?|Aug|Sept?|Oct|Nov|Dec)[a-z]*\.? "
+                      r"\d{1,2}, \d{4})")
+PRINTED_DO = re.compile(r"\b(?:prints?|printed|publish(?:es|ed)?|editorial|article|carry|carries|carried|reports?|"
+                        r"reported|issues|broadcasts?|commentary|commentator|sends? out|releases?|runs)\b")
 PUBLIC_ACT = re.compile(r"\bstatement|communiqu[ée]|\bannounce|press conference|news conference|\bjournalists?\b|"
                         r"\bcorrespondents?\b|\breporters?\b|\bpublicly\b|\bin public\b|\bbroadcast|\bpublish")
 INTERNAL = re.compile(r"内部|內部|\bneibu\b|internal circulation|internal printing|internal distribution|"
@@ -269,6 +290,7 @@ def press_dates(series, lst, e):
         d = _iso(*g[:3])
         if d:
             out.append((d, m.group(0)[:60]))
+    out += issue_dates(n)
     for m in CARD_RX.finditer(n):
         cid = m.group(1)
         kind = (vis.registry()["works"].get(cid) or {}).get("kind")
@@ -286,6 +308,61 @@ def press_dates(series, lst, e):
             if w["kind"] in ("press", "official") and w["public"] not in (None, "?") and not w["label"].startswith(
                     "Made public"):
                 out.append((w["public"], w["label"][:60]))
+    return out
+
+
+def issue_dates(n):
+    """A periodical's issue cited in words: an italic title and a full date (STYLE 8c). [(date, label)]."""
+    _, _, _, _, vis = _bib()
+    out = []
+    for m in ISSUE_RX.finditer(n or ""):
+        for d in vis.dates_in(m.group(2)):
+            out.append((d, m.group(0)[:60]))
+            break
+    return out
+
+
+def line_printing(c):
+    """'public' where the line's act is a printing or a broadcast (STYLE 2, 8a); 'reader' where the line names one
+    without a verb of printing (STYLE 8b); else None."""
+    if PRINTED_BY.search(c) and PRINTED_DO.search(c):
+        return "public"
+    m = NAMES_PRINTING.search(c)
+    return "reader:" + m.group(0) if m else None
+
+
+AT_PLACE = re.compile(r"\b(?:in|at|visits?|tours?|arrives? (?:in|at)|reaches|leaves for|flies to|travels to)\s+"
+                      r"(?:the\s+)?([A-Z][\w'’.-]*(?:\s+(?:of\s+)?[A-Z][\w'’.-]*){0,3})")
+_NAMES = {}
+
+
+def _place_names():
+    """{name: [polity codes]}: the gazetteer's places and the nations, by the names a line gives them (about.py)."""
+    if not _NAMES:
+        claims, notemerge, places, store, vis = _bib()
+        from bib import about
+        for n, k in about._gazetteer_names().items():
+            row = places.get(k)
+            if row is not None:
+                _NAMES[n] = ["us"] if row.get("st") else [vis.canon(x) for x in store.as_list(row.get("in")) if x]
+        for n, k in about._nation_names().items():
+            _NAMES.setdefault(n, [vis.canon(k)])
+    return _NAMES
+
+
+def outside_named(e):
+    """The places and nations outside the communist states the line puts its act in ("in Morocco", "visits Jakarta";
+    STYLE 8d): [name]."""
+    names, out = _place_names(), []
+    for m in AT_PLACE.finditer(re.sub(r"\*[^*]+\*", " ", str(e.get("c") or ""))):
+        words = m.group(1).split()
+        for i in range(len(words), 0, -1):          # the longest name the words begin with
+            nm = " ".join(words[:i]).rstrip(".,;:'’")
+            ps = names.get(nm)
+            if ps:
+                if all(p not in STATES for p in ps):
+                    out.append(nm)
+                break
     return out
 
 
@@ -323,8 +400,9 @@ def decide(series, lst, e):
     if now:
         return None
     c = e["c"]
-    if PRINTED_BY.search(c) and PRINTED_DO.search(c):
-        return None                         # the act is a printing or a broadcast: public (STYLE 2)
+    lp = line_printing(c)
+    if lp == "public":
+        return None                         # the act is a printing or a broadcast: public (STYLE 2, 8a)
     ws = works_cited(series, e)
     old = OLD_OPEN.search(n)
     res = dict(state=st, basis=basis, works=ws, old=old.group(0) if old else "")
@@ -332,6 +410,13 @@ def decide(series, lst, e):
         if "See [[" in n:
             return None
         return dict(res, kind="reader", why="no work cited")
+    if lp:
+        return dict(res, kind="reader", why=f"the line names a printing or a broadcast ({lp[7:]}): the act may itself be "
+                                            "public (STYLE 8b)")
+    out = outside_named(e) if basis == "thread" else []
+    if out:
+        return dict(res, kind="reader", why=f"the line puts its act, with no field of where, outside the communist "
+                                            f"states ({', '.join(out[:3])}): it may have been done there (STYLE 8d)")
     pub = PUBLIC_ACT.search(c)
     if pub:
         return dict(res, kind="reader", why=f"the line tells a public act ({pub.group(0).strip()}): Made public, or "
@@ -418,10 +503,59 @@ def insert(n, mp, check):
 
 # --- the files (STYLE 7) -----------------------------------------------------------------------------------------------
 
-def run(root, write=False, quiet=False):
+def n_lines(text):
+    """{id: the raw value of its `n:` line} of a calendar file's text."""
+    out, cur = {}, None
+    for ln in text.split("\n"):
+        m = re.match(r"^  - id: (\S+)", ln)
+        if m:
+            cur = m.group(1)
+        elif cur and ln.startswith("    n: "):
+            out[cur] = ln[len("    n: "):]
+    return out
+
+
+def added_by(root, commit):
+    """{id: [the text the commit inserted into the note]} for each entry whose note the commit gave a "Made public"
+    sentence (STYLE 8e)."""
+    import difflib
+    import subprocess
+    git = ["git", "-C", root]
+    files = subprocess.run(git + ["diff", "--name-only", commit + "^", commit, "--", "lists/cal"], check=True,
+                           capture_output=True, text=True).stdout.split()
+    out = {}
+    for f in files:
+        def show(rev):
+            r = subprocess.run(git + ["show", f"{rev}:{f}"], capture_output=True, text=True)
+            return r.stdout if r.returncode == 0 else ""
+        old, new = n_lines(show(commit + "^")), n_lines(show(commit))
+        for i, raw in new.items():
+            if i not in old or old[i] == raw:
+                continue
+            a, b = yaml.safe_load(old[i]), yaml.safe_load(raw)
+            if not isinstance(a, str) or not isinstance(b, str) or "Made public" not in b:
+                continue
+            sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+            ins = [b[j1:j2] for op, i1, i2, j1, j2 in sm.get_opcodes() if op != "equal"]
+            if ins and all(op == "insert" for op, *_ in sm.get_opcodes() if op != "equal"):
+                out[i] = ins
+    return out
+
+
+def strip_added(n, chunks):
+    """The note without the chunks the commit inserted, or None where one is no longer there as written."""
+    for ch in chunks:
+        if n.count(ch) < 1:
+            return None
+        n = n.replace(ch, "", 1)
+    return n
+
+
+def run(root, write=False, quiet=False, recheck=None):
     os.environ["BIB_ROOT"] = root
     claims, notemerge, places, store, vis = _bib()
     from newspaper_cites import emit
+    again = added_by(root, recheck) if recheck else None
     series = store.Series()
     lst = series.lists["cal"]
     vis.registry(), vis.polities()
@@ -445,7 +579,36 @@ def run(root, write=False, quiet=False):
         for e in sec.entries:
             if e["id"].startswith("cal.thread."):
                 continue
-            d = decide(series, lst, e)
+            base = e["n"] if isinstance(e.get("n"), str) else None
+            if again is not None and e["id"] in again and base is not None:      # STYLE 8e
+                stripped = strip_added(base, again[e["id"]])
+                if stripped is None:
+                    counts["recheck: the added text changed since"] += 1
+                    continue
+                d = decide(series, lst, dict(e, n=stripped))
+                if d is not None and d["kind"] == "write" and insert(stripped, d["mp"], d["check"]) == base:
+                    counts["recheck: kept"] += 1
+                    continue
+                counts["recheck: taken out" + (", written anew" if d and d["kind"] == "write" else
+                                               ", for a reader" if d else "")] += 1
+                e = dict(e, n=stripped)
+                if not quiet:
+                    print(f"{e['id']}: - {' | '.join(again[e['id']])}")
+                if d is None or d["kind"] == "reader":
+                    i = where.get(e["id"])
+                    line = emit("    n: ", lines[i][len("    n: "):], stripped) if i is not None else None
+                    if line is None or yaml.safe_load(line[len("    n: "):]) != stripped:
+                        counts["emit failed"] += 1
+                        continue
+                    lines[i] = line
+                    changed = True
+                    if d is None:
+                        continue
+            else:
+                d = decide(series, lst, e)
+                if d is not None and again is not None and d["kind"] == "write":
+                    counts["recheck: a new entry's sentence held (not this commit's)"] += 1
+                    continue
             if d is None:
                 continue
             counts[(d["kind"], d["state"])] += 1
@@ -466,7 +629,7 @@ def run(root, write=False, quiet=False):
                 continue
             old_raw = lines[i][len("    n: "):]
             new = insert(e["n"], d["mp"], d["check"])
-            if yaml.safe_load(old_raw) != e["n"]:
+            if yaml.safe_load(old_raw) != e["n"] and not (again and e["id"] in again):
                 counts["n line not the entry's note"] += 1
                 continue
             line = emit("    n: ", old_raw, new)
@@ -499,8 +662,9 @@ def main():
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--root", default=REPO)
     ap.add_argument("--quiet", action="store_true")
+    ap.add_argument("--recheck", metavar="COMMIT", help="decide again the entries that commit wrote (STYLE 8e)")
     a = ap.parse_args()
-    run(os.path.abspath(a.root), a.write, a.quiet)
+    run(os.path.abspath(a.root), a.write, a.quiet, a.recheck)
 
 
 if __name__ == "__main__":
