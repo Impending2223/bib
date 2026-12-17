@@ -230,11 +230,12 @@ def cmd_setup(r, lst, a=None):
 
 
 def witness_files(t, r, lst):
-    """The run's witnesses file, by its assigned name or any name ending in the patch's (readers vary the date)."""
+    """The run's witnesses files: the assigned name, and any new file in inbox/witnesses/ (readers vary the name)."""
     out = [witnesses_rel(r, lst)]
-    for p in sorted(glob.glob(os.path.join(t, "inbox", "witnesses", "*%s.yaml" % name(r, lst)))):
-        rel = os.path.relpath(p, t)
-        if rel not in out:
+    new = git("status", "--porcelain", "--untracked-files=all", "--", "inbox/witnesses", cwd=t).splitlines()
+    for line in new:
+        rel = line[3:].strip()
+        if line[:2] in ("??", "A ") and rel.endswith(".yaml") and rel not in out:
             out.append(rel)
     return out
 
