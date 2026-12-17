@@ -460,6 +460,12 @@ def run(series, only=None):
     from . import lives
     for where, msg in lives.problems(series):
         add(ERROR, where, msg, "lives")
+    # the names table: characters only for true CJK names; a line writes the series' form of a person it tags
+    # (tools/bib/nameforms.py, STYLE 4; sources/name-table.tsv; the owner, Dec. 16, 2026)
+    if not only:
+        from . import nameforms
+        for where, msg in nameforms.problems(series):
+            add(ERROR, where, msg, nameforms.RULE)
     # a person the calendar's `c` names without his name: tag (tools/bib/nametags.py; the owner, Nov. 21, 2026)
     if not only or series.lists.get(only) is not None and series.lists[only].kind == "calendar":
         from . import nametags
