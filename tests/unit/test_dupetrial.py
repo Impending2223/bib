@@ -53,3 +53,12 @@ def test_checkscreen_finds_missing_wrong_ids_and_bad_words(tmp_path):
                                "# done PAIR 2\n3\ty\tz\tmaybe\twhy\n")
     got = dupetrial.checkscreen("t", str(tmp_path))
     assert got == ["2\tids x q not the key's (t-1.tsv)", "3\tverdict 'maybe' (t-1.tsv)", "4\tmissing"]
+
+
+def test_block_shows_links_and_links_names_them():
+    a = dict(X, id="a", part_of="s", follows=[{"id": "b"}])
+    b = dict(X, id="b", part_of=["s"])
+    got = dupetrial.block("A", a)
+    assert "A part_of: s" in got and "A follows: b" in got
+    assert dupetrial.links(a, b, "a", "b") == "A follows;siblings"
+    assert dupetrial.links(dict(X), dict(X), "a", "b") == ""

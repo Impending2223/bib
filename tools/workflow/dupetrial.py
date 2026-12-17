@@ -17,11 +17,14 @@ measures 1 and 3; the owner's order of Dec. 16, 2026). Reads only; writes only w
    and claim of a patch whose name holds TRIAL is taken out of the pool, and PATCH's own adds put back: a patch is
    measured against the tree, the other waiting patches, and itself. Pairs across two lists of one arm are not
    counted; the lists' spans do not meet.
+6. judgelinks: `jpair links` for every pair of the judges' key, from links() (STYLE 7).
 5. judgesheets OUTDIR PARTS SAMPLE BATCH...: the judges' sheets (README, measure 1, as amended Dec. 16): every pair
    a screen sheet of BATCH (a name such as s1, read from notes/dupes-trial/screen/BATCH-*.tsv and key-BATCH.tsv) does not
    call `distinct`, and SAMPLE pairs (seed 1961) drawn from all the batches' `distinct` pairs together. A pair with no
    screen verdict is judged. Each entry is shown whole: its id (so a See in the other's note can be read; ids are
-   handed out by each arm, so one id may name another entry on another pair), its thread, its `when`, its `c`, and its whole note, each cut into lines of at
+   handed out by each arm, so one id may name another entry on another pair), its thread, its `when`, its `part_of` and `follows`
+   (added Dec. 16, after the first judging: those sheets lacked them, and 917 of the 3,600 pairs are joined by them;
+   `links` gives each), its `c`, and its whole note, each cut into lines of at
    most WRAP characters (a reading tool cuts longer lines). Shuffled (seed 1961). OUTDIR/key.tsv: `jpair batch
    screen_pair verdict drawn` (drawn: "raised" or "sample"). The entries are found from the key's label: the worktree
    `.claude/worktrees/dup-<arm>` and the patch `notes/dupes-trial/patches/<label>.yaml`.
@@ -227,11 +230,31 @@ def choose(keyed, verdict, sample, seed=1961):
     return raised + rng.sample(plain, min(sample, len(plain)))
 
 
+def linked(v):
+    """The ids a `part_of` or `follows` value names: one id, a list of ids, or a list of {id: ...} mappings."""
+    if isinstance(v, str):
+        return {v}
+    out = set()
+    for x in v or []:
+        out |= {x} if isinstance(x, str) else {y for y in (x or {}).values() if isinstance(y, str)} if isinstance(x, dict) else set()
+    return out
+
+
+def links(a, b, a_id, b_id):
+    """STYLE 7: how A and B are joined by their fields: "A part_of", "B follows" and the like, or "siblings" (parts of one
+    sitting); "" if not. The judges' first sheets did not show these fields; a pair they join is linked, as by a See."""
+    out = [f"{t} {k}" for x, other, t in ((a, b_id, "A"), (b, a_id, "B")) for k in ("part_of", "follows") if other in linked(x.get(k))]
+    if linked(a.get("part_of")) & linked(b.get("part_of")):
+        out.append("siblings")
+    return ";".join(out)
+
+
 def block(tag, e):
     import textwrap
     one = lambda s: " ".join(str(s or "").split())
     also = "+".join(str(t) for t in (e.get("also") or []))
     out = [f"{tag} id: " + str(e.get("id") or ""), f"{tag} thread: " + str(e.get("thread") or "") + ("+" + also if also else ""), f"{tag} when: " + one(e.get("when"))]
+    out += [f"{tag} {k}: " + ", ".join(sorted(linked(e.get(k)))) for k in ("part_of", "follows") if linked(e.get(k))]
     for name, text in (("line", e.get("c")), ("note", e.get("n"))):
         parts = textwrap.wrap(one(text), WRAP) or [""]
         out += [f"{tag} {name}: " + parts[0]] + [f"{tag} {name} (cont.): " + t for t in parts[1:]]
@@ -280,6 +303,26 @@ def judgesheets(outdir, parts, sample, batches, root="."):
           f"{sum(1 for c in chosen if c[3] == 'sample')} drawn), {parts} sheets in {outdir}")
 
 
+def judgelinks(root="."):
+    """Rows `jpair links` for the judges' key (notes/dupes-trial/screen/key-judge.tsv): links() of each pair's entries."""
+    labels = {}
+    for b in ("s1", "s2"):
+        for r in csv.DictReader(open(os.path.join(root, SCREEN, f"key-{b}.tsv")), delimiter="\t"):
+            labels.setdefault((b, int(r["pair"])), (r["label"], r["a_id"], r["b_id"]))
+    _, _, store = load_bib(os.path.join(root, ".claude", "worktrees", "dup-A"))
+    tree, cache, out = tree_entries(store.Series()), {}, []
+    for r in csv.DictReader(open(os.path.join(root, SCREEN, "key-judge.tsv")), delimiter="\t"):
+        label, a_id, b_id = labels[(r["batch"], int(r["screen_pair"]))]
+        wt = os.path.join(root, ".claude", "worktrees", "dup-" + label.split("-")[0])
+        patch = os.path.abspath(os.path.join(root, "notes", "dupes-trial", "patches", label + ".yaml"))
+        if (wt, patch) not in cache:
+            cache[(wt, patch)] = patch_entries(wt, patch)
+        mine = cache[(wt, patch)]
+        a, b = mine.get(a_id) or tree.get(a_id) or {}, mine.get(b_id) or tree.get(b_id) or {}
+        out.append((r["jpair"], links(a, b, a_id, b_id)))
+    return out
+
+
 def main(argv):
     if argv[:1] == ["pairs"] and len(argv) == 4:
         w = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
@@ -289,6 +332,8 @@ def main(argv):
     elif argv[:1] == ["checkscreen"] and len(argv) == 2:
         bad = checkscreen(argv[1])
         print("\n".join(bad) or "0 problems")
+    elif argv[:1] == ["judgelinks"] and len(argv) == 1:
+        sys.stdout.write("jpair\tlinks\n" + "".join(f"{j}\t{k}\n" for j, k in judgelinks()))
     elif argv[:1] == ["judgesheets"] and len(argv) >= 5:
         judgesheets(argv[1], int(argv[2]), int(argv[3]), argv[4:])
     else:
