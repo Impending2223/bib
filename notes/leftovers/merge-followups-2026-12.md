@@ -493,3 +493,12 @@ Each is an item to enter, or to send to a reader, unless its note gives a ground
 - A polity for South West Africa and Bechuanaland (the X10 and X12 places).
 - Y9's opinions of the time, kept in notes, to be entries (C1).
 - other-12's joining a dance, its own entry (C7).
+
+## The five links left from the printed-c sweep (the owner, Dec. 16, 2026)
+
+The held file `inbox/held/2026-11-25-rerule-printed-c-sweep.yaml` is now in `inbox/superseded/`: 163 of its 171 `follows:` links are in the calendar, and the readers of h09 found no link for three (cal.1963-05-21.china-leadership-2 and -3, cal.1963-06-07.china-leadership-2). The hand passes held the other five with no ruling. A Sonnet reader reads each pair against its page and writes the links that stand as a patch, then an Opus audit:
+- cal.1962-06-01.china-leadership-8 after -7: *Chen Yi nianpu*, 919 (h04: an item not found).
+- cal.1962-10-04.china-leadership-10 after -9: *Chen Yi nianpu*, 936 (h04: an item not found).
+- cal.1963-01-02.china-leadership-6 after -5: *Zhou Enlai waijiao huodong*, 348 (h07: the day's heading not found).
+- cal.1963-07-26.china-leadership-4 after -3: *Zhou Enlai waijiao huodong*, 365 (h07: an item not found).
+- cal.1963-09-30.china-leadership-8 after -7: *Zhou Enlai waijiao huodong*, 372 (h07: the volumes disagree).
