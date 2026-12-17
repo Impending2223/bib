@@ -21,7 +21,7 @@ ROOT = os.path.abspath(os.environ.get("BIB_ROOT") or
 LISTS = os.path.join(ROOT, "lists")
 
 # Field order inside an entry. Anything else is kept, after these.
-ENTRY_FIELDS = ["id", "when", "date", "at", "time", "time_approx", "place", "thread", "also", "follows", "part_of", "s", "work", "card_note", "byline", "ditto", "c", "cuts", "cut_from", "c2", "c3", "r", "n", "src", "gloss", "tags",
+ENTRY_FIELDS = ["id", "when", "date", "at", "time", "time_approx", "place", "thread", "also", "follows", "see_as", "part_of", "s", "work", "card_note", "byline", "ditto", "c", "cuts", "cut_from", "c2", "c3", "r", "n", "src", "gloss", "tags",
                 "aliases", "conflict"]
 
 

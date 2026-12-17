@@ -13,7 +13,7 @@ import os
 import re
 
 from . import calsplit, daybook, governors, legislatures, loose, maps, primaries, readmarks, specials, statefin, store, vispage
-from . import chron
+from . import chron, dayorder
 from . import permalink
 from . import conventions
 from . import oilworld
@@ -311,6 +311,8 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
     if lst.kind == "calendar" and not is_thread and n:   # the unread records behind "To check:" (footnotes.py, STYLE 7)
         from . import footnotes
         n = footnotes.with_unread(series, e, n)
+    if lst.kind == "calendar" and not is_thread:   # "See" both ways for `follows:` (tools/bib/dayorder.py, STYLE 8)
+        n = dayorder.with_see(lst, e, n or "")
     n = year_qualified(series, n, year)
     fn_html = None
     printed = frozenset()               # the characters the block's full cites print (cjk.py, STYLE 3)
@@ -323,7 +325,7 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
         joined = works.with_first_cites(series, e, bare)                   # (cjk.py, STYLE 4)
         printed = cjk.printed_by(bare, joined)
         fn_html = footnotes.notes_html(joined.split(footnotes.SEP), anchor, lambda t: text_html(t, "n"))
-        n = year_qualified(series, fns[2], year) if fns[2] else ""
+        n = year_qualified(series, dayorder.with_see(lst, e, fns[2] or ""), year)   # (dayorder.py, STYLE 8)
     if cj:                              # the Names: persons' characters, the line's quoted originals (cjk.py, STYLE 3, 7)
         from . import works
         bare = works.ordered(series, n) if n else ""
