@@ -1044,7 +1044,10 @@ class Linker:
                 if scanned:
                     x = self.find_person(tok, scanned[0][2], [c for _, _, k, c in scanned if c], tags)
                     u = self.name_url(x, tok) if x else None
-            out.append((f"[[§nmx:{u}|{tok}]]" if u else f"[[§nm:{x['id']}|{tok}]]" if x and internal else tok) + cjs_)
+            # the characters inside the link, with the name (the owner, Dec. 16, 2026: "link and underline both
+            # transliteration and CJK in Names: links")
+            out.append(f"[[§nmx:{u}|{tok}{cjs_}]]" if u else f"[[§nm:{x['id']}|{tok}{cjs_}]]" if x and internal
+                       else tok + cjs_)
         return head + ", ".join(out) + tail
 
     def name_url(self, x, tok=None):
@@ -1349,10 +1352,12 @@ def write_calendar(series, lst, linker, held, routed):
         for a in set(calsplit.ID.findall(page)):
             seen[a] = None if a in seen else half - 1
     calsplit.REAL.update({a: h for a, h in seen.items() if h is not None})
-    for half, name, path, page in held:
+    firsts = {f"{name}.html": contents.tops(page) for half, name, path, page in held}   # the pages' first year, month
+    for half, name, path, page in held:                                                 # and day (contents STYLE 9)
         calsplit.CUR.update(half=half, mode="list")
         page = contents.fill(page, lst, half)
         page = routed(page, half)
+        page = contents.to_top(page, firsts, f"{name}.html")
         readmarks.scan(page, half)              # its entries and headings, for the read marks' file (readmarks.py)
         page = lazydays.split(page, name, OUT)   # the days' blocks, a file a month (tools/bib/lazydays.py)
         smart.write(path, page)
@@ -1361,6 +1366,7 @@ def write_calendar(series, lst, linker, held, routed):
     calsplit.CUR.update(half=0, mode="list")
     page = build_list(series, lst.key, linker, 0)
     page = contents.fill(page, lst, 0)
+    page = contents.to_top(page, firsts, f"{lst.key}.html")
     # no register of the standing conditions on the index (the owner, Nov. 18, 2026: standing.py, STYLE 2)
     page = page.replace("</head>", calsplit.STYLE + "\n</head>", 1)
     page = page.replace("</body>", calsplit.forward_script(lst, fwd, lst.key) + "\n</body>", 1)
