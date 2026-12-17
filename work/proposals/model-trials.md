@@ -46,7 +46,7 @@ The auditor's brief is the same in every arm, and no auditor is told which model
 
 Each arm works in a worktree of its own, with its own `inbox/` and ledger. `./bib dupes` and the ledger show a reader the entries of other patches. Arms reading the same days in one tree would see, and borrow from, each other's work.
 
-Each reader's patch is copied before its audit begins. That copy is what lets the reader and the auditor be judged apart, and it is the material on which the scripts of section 6 are tested.
+Each arm has a reader of its own on each list (the owner's ruling, Dec. 16). On one list the Sonnet/Opus arm's reader patch, as it stood before its audit, is also audited by Sonnet, to compare the two auditors on the same patch. Each reader's patch is copied before its audit begins. That copy is what lets the reader and the auditor be judged apart, and it is the material on which the scripts of section 6 are tested.
 
 No arm's patch is merged. The merged entries are the reference of section 4, built from all of them, so the reading done four times over is not wasted.
 
