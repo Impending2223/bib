@@ -1,5 +1,5 @@
-patch: 2026-12-10-li-zhisui-2l-held
-by: 'Li Zhisui reader 2l: the ops that touch entries reader 2k adds or edits; held until the merge of 2026-12-10-li-zhisui-2k. Audited Dec. 10, 2026 (Opus; notes/leftovers/li-zhisui-2l-audit.md, "After the 2k merge"). Once "Merge 2026-12-10-li-zhisui-2k" is in git log: claim cal.1966-01-01.china-mao-3 in the ledger under 2026-12-10-li-zhisui-2l; replace each base FRESH with the rev ./bib show prints; move every op below into inbox/2026-12-10-li-zhisui-2l.yaml (the add first); run ./bib patch-check on the patch until 0 errors; delete this file.'
+patch: 2026-12-17-li-zhisui-2l-after-2k
+by: 'Li Zhisui reader 2l, held ops rebased on fresh revs (Dec. 17, 2026)'
 ops:
 - add:
     entry:
@@ -23,7 +23,8 @@ ops:
     tags: [name:zhang-zhenhe]
 - edit:
     id: cal.1965-11.china-four-cleanups
-    base: FRESH
+    base: 94ebc396
+    kind: reword
     set:
       gloss:
         title: Commentary
@@ -31,7 +32,8 @@ ops:
         - 'Li Zhisui (1994): Li says that as weeks went by with Wang away, winter came cold and rainy and the work in the fields stopped: "My boredom, anxiety, and alienation grew" ([[w.zhisui-private-life-of-chairman]], 433). The Chinese edition has his days ever more tedious, 越形無聊, and his worry and estrangement deepening, 憂慮和疏離感加深 ([[w.zhisui-mao-zedong-siren-yisheng]], 419).'
 - edit:
     id: cal.1965-12.china-leadership-27
-    base: FRESH
+    base: a3aea6be
+    kind: reword
     set:
       gloss:
         title: Commentary

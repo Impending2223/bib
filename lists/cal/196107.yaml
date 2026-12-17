@@ -1833,17 +1833,20 @@ entries:
   - id: cal.1961-07-11.china-leadership-3
     when: July 11
     date: '1961-07-11'
+    time: 1961-07-11T12:30Z
     place:
       - qingpu
       - hangzhou
     thread: china-leadership
     c: Chen Yun 陈云 goes from Qingpu 青浦 to Hangzhou 杭州.
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 96; [[w.jin-chongji-chen-yun-zhuan]], III, 1278 (from the countryside at Qingpu to Hangzhou, arriving the evening of July 11). The words: 晚 (96). Made public: [[w.chen-yun-nianpu-xiuding]], III, 96 (2015; marking not seen). Names: Chen Yun.'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 96; [[w.jin-chongji-chen-yun-zhuan]], III, 1278 (from the countryside at Qingpu to Hangzhou, arriving the evening of July 11); [[w.chen-yun-wenji]], III, 339 (his letter of the 12th: he reached Hangzhou at 8:30 the evening before). The words: 晚 (96). Made public: [[w.chen-yun-nianpu-xiuding]], III, 96 (2015; marking not seen). Names: Chen Yun.'
+    src:
+      c: '83948631'
+      rows:
+        - 'w.chen-yun-nianpu-xiuding III, 96: all'
+        - 'w.jin-chongji-chen-yun-zhuan III, 1278: ?'
+        - 'w.chen-yun-wenji III, 339: time'
     tags: [polity:prc, name:chen-yun, a:place:qingpu, a:place:hangzhou]
-    time_range:
-      - 1961-07-11T11:00Z
-      - 1961-07-11T14:00Z
-    time_band: evening
     time_zone: Asia/Shanghai
   - id: cal.1961-07-11.china-leadership-4
     when: July 11
@@ -4952,7 +4955,7 @@ entries:
       '4': '1'
       '5': '4'
       '6': '4'
-    n: '[[w.chen-yun-nianpu-xiuding]], III, 100–101; [[w.jin-chongji-chen-yun-zhuan]], III, 1269–70 and 1270 n.1 (the four complaints, from Zhou Taihe''s account of the inquiry); [[w.jin-chongji-chen-yun-zhuan]], III, 1279 and n.2 (the exchange with Ke Qingshi on wheat and broad beans, from the record of this talk); [[w.jin-chongji-chen-yun-zhuan]], III, 1275–77 and 1277 n.1; [[w.chen-yun-wenji]], III, 348–51 (the talk with the Jiangsu committee heads; at 350 he recounts what he told the people at Qingpu: the commune, the county, the province and city and the Center all to blame, "I am in the Center, and I have made mistakes too"); [[w.chen-yun-wenji]], III, 348–51 (the ten questions; the four complaints, 349–51: the first three; the fourth, at 351, the members'' zeal for their own plots over the collective''s work). Made public: 2005 ([[w.chen-yun-wenji]], where the nianpu says it is printed). Check: Jin, III, 1270, puts the words that the chief blame lies with the Center, "I am one," at the forum of village cadres at Qingpu on the day after the evening on the Sanguan Bridge, not at Nanjing; whether he said them at both. Check: the fourth complaint; [[w.chen-yun-wenji]], III, 351, has the members keen on their own plots and less so on the collective''s work, where the line, after Jin, has the collective''s work badly organized. Names: Chen Yun, Ke Qingshi, Eisenhower, Kennedy.'
+    n: '[[w.chen-yun-nianpu-xiuding]], III, 100–101; [[w.jin-chongji-chen-yun-zhuan]], III, 1269–70 and 1270 n.1 (the four complaints, from Zhou Taihe''s account of the inquiry); [[w.jin-chongji-chen-yun-zhuan]], III, 1279 and n.2 (the exchange with Ke Qingshi on wheat and broad beans, from the record of this talk); [[w.jin-chongji-chen-yun-zhuan]], III, 1275–77 and 1277 n.1; [[w.chen-yun-wenji]], III, 348–51 (the talk with the Jiangsu committee heads; at 350 he recounts what he told the people at Qingpu: the commune, the county, the province and city and the Center all to blame, "I am in the Center, and I have made mistakes too"); [[w.chen-yun-wenji]], III, 348–51 (the ten questions; the four complaints, 349–51: the first three; the fourth, at 351, the members'' zeal for their own plots over the collective''s work); [[w.chen-yun-wenji]], III, 348 ("today in the morning; I leave in the evening"). Made public: 2005 ([[w.chen-yun-wenji]], where the nianpu says it is printed). Check: Jin, III, 1270, puts the words that the chief blame lies with the Center, "I am one," at the forum of village cadres at Qingpu on the day after the evening on the Sanguan Bridge, not at Nanjing; whether he said them at both. Check: the fourth complaint; [[w.chen-yun-wenji]], III, 351, has the members keen on their own plots and less so on the collective''s work, where the line, after Jin, has the collective''s work badly organized. Names: Chen Yun, Ke Qingshi, Eisenhower, Kennedy.'
     src:
       c: 0b0ff8fa
       rows:
@@ -4961,7 +4964,13 @@ entries:
         - 'w.jin-chongji-chen-yun-zhuan III, 1279 and n.2: 6'
         - 'w.jin-chongji-chen-yun-zhuan III, 1275–77 and 1277 n.1: 7'
         - 'w.chen-yun-wenji III, 348–51: 3, 5'
+        - 'w.chen-yun-wenji III, 348: time'
     tags: [polity:prc, name:chen-yun, name:ke-qingshi, name:eisenhower-dwight-d, name:kennedy-john-f, vis:only:prc, a:place:nanjing, a:place:jiangsu, a:place:qingpu, a:place:shanghai]
+    time_range:
+      - 1961-07-25T22:00Z
+      - 1961-07-26T04:00Z
+    time_band: morning
+    time_zone: Asia/Shanghai
   - id: cal.1961-07-27.confirmations
     when: July 27
     date: '1961-07-27'

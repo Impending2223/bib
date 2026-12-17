@@ -241,7 +241,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 - Hold new reader launches to a few until the build is through.
 
 ## Li Zhisui 2l (audit done; in queue-next.list)
-- After 2k's merge: the held ops in inbox/held/2026-12-10-li-zhisui-2l-after-2k.yaml go in by the steps in notes/leftovers/li-zhisui-2l-audit.md, "After the 2k merge" (claim cal.1966-01-01.china-mao-3; fresh bases; move five ops; patch-check; resolve keep).
+- ~~After 2k's merge: the held ops in inbox/held/2026-12-10-li-zhisui-2l-after-2k.yaml go in by the steps in notes/leftovers/li-zhisui-2l-audit.md, "After the 2k merge" (claim cal.1966-01-01.china-mao-3; fresh bases; move five ops; patch-check; resolve keep).~~ Done Dec. 17: merged as 2026-12-17-li-zhisui-2l-after-2k, flag resolved keep; the held file removed.
 - Waiting for a Sonnet reader (Li 2m): winter rain and no news (433/419); Li Na with the team (Chinese 411); the 1966 slogan (429/415); seven later judgments to gloss (425, 426, 427, 429, 434, 437); cal.1965-12-08.china-leadership to split under ruling 114 (pass 33b).
 - Qianshan or 鉛山 (Yanshan): settle from a gazetteer.
 - Fixed: the duplicate register row john-s-warner (W4's) removed; warner-john-s used.
@@ -265,7 +265,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 - cal.1961-06-15.china-sixty-articles and cal.1961-06-15.china-leadership-15 likely one letter: combine after the merges.
 
 ## frus-7 audit (Dec. 10)
-- Merges after frus-5 and frus-6. Then: held ops into a new patch; two edits with fresh bases removing the To checks on cal.1962-11-14.europe-and-the-alliance-2 (doc. 153, 430-33) and -4 (doc. 154, 442-43); patch-check to 0.
+- ~~Merges after frus-5 and frus-6. Then: held ops into a new patch; two edits with fresh bases removing the To checks on cal.1962-11-14.europe-and-the-alliance-2 (doc. 153, 430-33) and -4 (doc. 154, 442-43); patch-check to 0.~~ Done Dec. 17: the two To checks (doc. 153, doc. 154) taken out by hand.
 - frus-6 rows abgeordneter-wittrock, abgeordneter-rehs, dr-schafer name the same men as frus-7 keys: join them.
 - frus-6 appointments left out: list for a Sonnet reader (minor ruling 181).
 
@@ -324,7 +324,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 - Waiting: ten other Jan. 18, 1961 Public Papers items; the Jan. 18 news conference as parent with answers; ~~the rest of Dec. 21 Hansard (11 Lords, 60 Commons, 113 written)~~ (dropped: the owner, Dec. 16); Waging Peace 532-33 (Mar. 17, 1960 CIA order); Bradshaw pre-span on Keesing 17980.
 
 ## jin-4 audit
-- Held file (18 ops, base TAKE FRESH) after jin-2 and jin-3: steps 1-9 in the audit note.
+- ~~Held file (18 ops, base TAKE FRESH) after jin-2 and jin-3: steps 1-9 in the audit note.~~ Done Dec. 17: merged as 2026-12-17-cuhk-waiting-jin-3 (op 7 left as it stands, op 11 not applied: the sitting is under 100 words, C7 [4eab]; ops 9 and 12 dropped); the held file removed.
 - Cards wanted: Mianhuai Chen Yun (2000); Qin Zhongda, Zhongguo huagong bao, Apr. 19, 1995; Xue Muqiao in Chen Yun yu xin Zhongguo jingji jianshe (1991).
 - Y17 (after Y9): its ops on Y9's ids wait in inbox/deferred.yaml until Y9 lands. Y9's cal.1960-09-15.laos-4 and cal.1960-11-12.laos-7 overlap Y17's words: settle both at the Y17 merge.
 - ruling-77-names (102 edits with bases): merge last, after every other/ckxx/jin patch; refused edits are redone by the second pass (ruling-77-names-2).
@@ -457,8 +457,8 @@ Each is an item to enter, or to send to a reader, unless its note gives a ground
 
 ## Ops struck at the merges of Dec. 16 (patch-check refused them)
 
-- small-readings-x8-held: `follows:` putting the part cal.1960-10-19.testing-2 after cal.1960-10-19.testing-4, -5 and cal.1960-10-19.united-nations-2, which are not parts of the same sitting (Bulletin, Nov. 14, 1960, 766–67: Wadsworth answers each remark). Settle the day's order.
-- cuhk-waiting-frus-8-held: `follows:` putting the part cal.1962-12-12.europe-and-the-alliance-federal-republic-9 (TOP A) after cal.1962-12-12.europe-and-the-alliance-federal-republic-2 (the papers print the list), not a part. Give "See" instead.
+- ~~small-readings-x8-held: `follows:` putting the part cal.1960-10-19.testing-2 after cal.1960-10-19.testing-4, -5 and cal.1960-10-19.united-nations-2, which are not parts of the same sitting (Bulletin, Nov. 14, 1960, 766–67: Wadsworth answers each remark). Settle the day's order.~~ Done Dec. 17: nothing to settle; testing-4, -5 and united-nations-2 already read "By Oct. 19" and testing-2 follows only testing-3.
+- ~~cuhk-waiting-frus-8-held: `follows:` putting the part cal.1962-12-12.europe-and-the-alliance-federal-republic-9 (TOP A) after cal.1962-12-12.europe-and-the-alliance-federal-republic-2 (the papers print the list), not a part. Give "See" instead.~~ Done Dec. 17: "See" added to -9.
 - cuhk-waiting-other-13-held: `follows:` putting the part cal.1963-08-31.china-foreign-3 (Ben Bella's inscription) after cal.1963-08-31.china-foreign-6 (the tour), not a part; the entry's Check on when he wrote stands.
 
 ## Pages for new readers (Sonnet, then an Opus audit), from the audit notes of Dec. 16
