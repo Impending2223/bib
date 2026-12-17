@@ -19,6 +19,9 @@ measures 1 and 3; the owner's order of Dec. 16, 2026). Reads only; writes only w
    measured against the tree, the other waiting patches, and itself. Pairs across two lists of one arm are not
    counted; the lists' spans do not meet.
 6. judgelinks: `jpair links` for every pair of the judges' key, from links() (STYLE 7).
+8. routes: `route jpair` for every pair STYLE 9 sends to the FRUS lookup, the owner's questionnaire or the new judging.
+10. questpage OUT: the owner's questionnaire (STYLE 9) as a page, and quest.tsv beside it.
+9. prep OUTDIR: the sheets for STYLE 9's lookup, the calibration and the new judging (see prep()).
 7. ownerpage OUT: the owner's sample of the two questions the judges split on (STYLE 8), as a page: OUT, and
    sample.tsv beside it.
 5. judgesheets OUTDIR PARTS SAMPLE BATCH...: the judges' sheets (README, measure 1, as amended Dec. 16): every pair
@@ -351,31 +354,167 @@ def ownersample(root=".", seed=1961):
     return out
 
 
-def ownerpage(out, root="."):
-    """The owner's sample as JSON for the page (tools/workflow/ownerpage.html): each pair's entries and the two
-    judges' verdicts and quotes; OUT is written, and the key beside it as sample.tsv."""
+SAMPLE_PAGE = {
+    "key": "dupes-owner-sample-v1", "title": "Duplicates sample: the two open questions",
+    "intro": ["The judges split on these pairs, and the split turns on a question the rules don't settle. Mark each pair the way you'd rule. Then, if you like, open \"What the judges said\". The order within each question is random, so the first twenty of either section are as fair a sample as all of them.",
+              "Your marks stay in this browser and nowhere else. When you're done, or want to stop, use \"Copy my answers\" at the foot and paste the text to me."],
+    "sections": [
+        {"key": "meeting", "tag": "M", "title": "The meeting question",
+         "intro": ["An act done elsewhere is reported at a meeting, and the reader entered it on its own, beside the meeting or beside another item of it. Is it an item of the meeting, and so an overlap (C7 asks one entry for a sitting, with parts only where it runs long), or an act of its own, and so no duplicate?",
+                   "Half of these are two reported acts told at one meeting, each entered on its own. The other half are the meeting's item and the reported act. Neither entry names the other as its part."],
+         "choices": [["item", "Item of the meeting: an overlap"], ["own", "An act of its own: no duplicate"], ["cant", "Can't tell"]]},
+        {"key": "told", "tag": "T", "title": "The passing-mention question",
+         "intro": ["One entry's line names the other entry's act in a clause, for instance as planned, as the subject of a comment, or as \"the diversion\", without giving its substance. Does that clause tell the act, and so overlap the other entry, or does it only name it, and so leave no duplicate?"],
+         "choices": [["tells", "It tells the act: an overlap"], ["names", "It only names it: no duplicate"], ["cant", "Can't tell"]]}]}
+
+DUP = [["dup", "A duplicate or an overlap"], ["not", "Not a duplicate"], ["cant", "Can't tell"]]
+QUEST_PAGE = {
+    "key": "dupes-owner-quest-v1", "title": "Duplicates questionnaire",
+    "intro": ["The last pairs of the duplicate trial that need your eye. Your rules of Dec. 17 on the reported act and the passing mention hold here too: a judge is applying them to about 700 other pairs now. Mark each pair, add a note if you like, and only then open \"What the judges said\". In the trial, \"told\" meant one line carries the substance of the other's act; \"part\", two items of one sitting entered apart; \"heard\", an act told at a meeting and entered beside it.",
+              "Your marks stay in this browser and nowhere else. When you're done, or want to stop, use \"Copy my answers\" at the foot and paste the text to me."],
+    "sections": [
+        {"key": "other", "tag": "Q", "title": "Splits on other grounds",
+         "intro": ["The judges split on these, and not over the reported act or the passing mention: a report made afterwards and the act it reports, a visit and a talk during it, one paper entered in pieces, and a few others. The line in italics is the sorter's note on what the split turns on."],
+         "choices": DUP},
+        {"key": "joined", "tag": "J", "title": "Joined by a field, but called the same",
+         "intro": ["These pairs are joined by a part_of or follows field, which the judges' sheets did not show. Both judges still found that the two entries record the same act, or that one tells the other's. Is the link right, or is the pair a duplicate all the same?"],
+         "choices": [["dup", "A duplicate despite the link"], ["not", "The link is right: not a duplicate"], ["cant", "Can't tell"]]},
+        {"key": "agreed", "tag": "A", "title": "Agreed pairs, as a check",
+         "intro": ["Twenty pairs drawn at random from those on which both judges agreed, duplicate or not, without \"heard\" or \"told\". They check the judges' agreement against your own reading."],
+         "choices": DUP}]}
+
+
+def page(out, spec, rows, root=".", key_name="sample.tsv"):
+    """A reading page (tools/workflow/ownerpage.html) of the judges' pairs: SPEC gives its title, intro and sections;
+    ROWS are (section, jpair, why) in the page's order. Each pair's entries and both judges' verdicts and quotes go in.
+    OUT is written, and beside it KEY_NAME: `n section jpair`."""
     import json
-    judge = os.path.join(root, "notes", "dupes-trial", "judge")
-    chosen = ownersample(root)
-    want = {j for _, j, _, _ in chosen}
-    said = {}
-    for who in ("sonnet", "opus"):
-        for k in range(1, 31):
-            for r in csv.DictReader(open(os.path.join(judge, f"{who}-{k}.tsv")), delimiter="\t"):
-                if r["pair"] in want:
-                    said[(who, r["pair"])] = (r["verdict"], r.get("quote") or "")
+    want = {j for _, j, _ in rows}
+    v = verdicts_all(root)
     ents = {j: (a, b) for j, a, b in judgeentries(root) if j in want}
     keep = ("id", "thread", "also", "when", "c", "n", "part_of", "follows")
     one = lambda e: {k: e[k] for k in keep if e.get(k)}
-    data = [{"q": q, "jpair": j, "sort": s, "why": w, "a": one(ents[j][0]), "b": one(ents[j][1]),
-             "sonnet": said.get(("sonnet", j), ("", "")), "opus": said.get(("opus", j), ("", ""))} for q, j, s, w in chosen]
+    pairs = [{"q": q, "jpair": j, "why": w, "a": one(ents[j][0]), "b": one(ents[j][1]),
+              "sonnet": v.get(j, {}).get("sonnet", ("", "")), "opus": v.get(j, {}).get("opus", ("", ""))} for q, j, w in rows]
     html = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ownerpage.html")).read()
+    data = json.dumps(dict(spec, pairs=pairs), ensure_ascii=False).replace("</", "<\\/")
     os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
     with open(out, "w") as fh:
-        fh.write(html.replace("/*DATA*/[]", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
-    with open(os.path.join(os.path.dirname(os.path.abspath(out)), "sample.tsv"), "w") as fh:
-        fh.write("n\tquestion\tjpair\tsort\n" + "".join(f"{i}\t{q}\t{j}\t{s}\n" for i, (q, j, s, _) in enumerate(chosen, 1)))
-    return data
+        fh.write(html.replace("/*DATA*/{}", data).replace("/*TITLE*/", spec["title"]))
+    with open(os.path.join(os.path.dirname(os.path.abspath(out)), key_name), "w") as fh:
+        fh.write("n\tsection\tjpair\n" + "".join(f"{i}\t{q}\t{j}\n" for i, (q, j, _) in enumerate(rows, 1)))
+    return pairs
+
+
+def ownerpage(out, root="."):
+    """The owner's sample (STYLE 8) as a page."""
+    return page(out, SAMPLE_PAGE, [(q, j, w) for q, j, _, w in ownersample(root)], root)
+
+
+def questpage(out, root=".", seed=1961):
+    """The owner's questionnaire (STYLE 9's QUEST) as a page, each section shuffled (seed 1961); quest.tsv beside it."""
+    judge = os.path.join(root, "notes", "dupes-trial", "judge")
+    why = {r["jpair"]: r["why"] for r in csv.DictReader(open(os.path.join(judge, "splits.tsv")), delimiter="\t")}
+    joined = {r["jpair"]: r["links"] for r in csv.DictReader(open(os.path.join(judge, "links.tsv")), delimiter="\t") if r["links"]}
+    r, rng, rows = routes(root, seed), random.Random(seed), []
+    for sec, pick in (("other", lambda j: j in why and j not in joined), ("joined", lambda j: j in joined),
+                      ("agreed", lambda j: j not in why and j not in joined)):
+        mine = [(sec, j, why.get(j) or ("joined: " + joined[j] if j in joined else "")) for j in r["quest"] if pick(j)]
+        rng.shuffle(mine)
+        rows += mine
+    return page(out, QUEST_PAGE, rows, root, "quest.tsv")
+
+
+# STYLE 9: after the owner's 70 answers (Dec. 17, 2026): which pairs go where. LOOKUP: the splits that turn on a fact in
+# FRUS. QUEST: the owner's questionnaire: the splits that fit neither question, the pairs joined by a field on which both
+# judges still found the same act or one telling the other, and AGREED pairs both judges settled without `heard` or
+# `told`. REJUDGE: every other pair, not joined by a field, that a judge called `heard` or `told`, or that the judges split
+# on over the reported act or the passing mention: a judge applies the owner's rules to them.
+LOOKUP = ("fact", "memo-sitting")
+QUEST = ("report", "other", "visit", "paper-pieces", "link")
+AGREED = 20
+
+
+def verdicts_all(root="."):
+    judge, out = os.path.join(root, "notes", "dupes-trial", "judge"), {}
+    for who in ("sonnet", "opus"):
+        for k in range(1, 31):
+            for r in csv.DictReader(open(os.path.join(judge, f"{who}-{k}.tsv")), delimiter="\t"):
+                if (r["pair"] or "").isdigit():      # a judge's stray progress line ("# done PAIR 20") is not a verdict
+                    out.setdefault(r["pair"], {})[who] = (r["verdict"], r.get("quote") or "")
+    return out
+
+
+def routes(root=".", seed=1961):
+    """{"lookup": [...], "quest": [...], "rejudge": [...]}: jpairs, in jpair order (STYLE 9)."""
+    judge = os.path.join(root, "notes", "dupes-trial", "judge")
+    joined = {r["jpair"] for r in csv.DictReader(open(os.path.join(judge, "links.tsv")), delimiter="\t") if r["links"]}
+    sort = {r["jpair"]: r["question"] for r in csv.DictReader(open(os.path.join(judge, "splits.tsv")), delimiter="\t")}
+    v = verdicts_all(root)
+    dup = lambda x: x in ("same", "part", "told")
+    say = lambda j: (v[j].get("sonnet", ("",))[0], v[j].get("opus", ("",))[0])
+    num = lambda xs: sorted(xs, key=int)
+    lookup = num(j for j, q in sort.items() if q in LOOKUP and j not in joined)
+    quest = num(j for j, q in sort.items() if q in QUEST and j not in joined)
+    quest += num(j for j in v if j in joined and all(x in ("same", "told") for x in say(j)))
+    rejudge = num(j for j in v if j not in joined and j not in lookup and j not in quest and
+                  ({"heard", "told"} & set(say(j)) or sort.get(j) in ("two-reported", "heard-or-part", "told-clause", "heard-unrelated")))
+    pool = num(j for j in v if j not in joined and j not in sort and j not in rejudge and dup(say(j)[0]) == dup(say(j)[1]))
+    quest += num(random.Random(seed).sample(pool, AGREED))
+    return {"lookup": lookup, "quest": quest, "rejudge": rejudge}
+
+
+def subsheets(outdir, jpairs, parts, root=".", stem="part"):
+    """Sheets of the given judges' pairs, by their own jpair numbers, as judgesheets lays them out."""
+    want, ents = set(jpairs), {}
+    for j, a, b in judgeentries(root):
+        if j in want:
+            ents[j] = (a, b)
+    os.makedirs(outdir, exist_ok=True)
+    size = -(-len(jpairs) // parts)
+    for k in range(parts):
+        with open(os.path.join(outdir, f"{stem}-{k + 1}.txt"), "w") as fh:
+            for j in jpairs[k * size:(k + 1) * size]:
+                a, b = ents[j]
+                fh.write(f"## PAIR {j}\n" + "\n".join(block("A", a) + block("B", b)) + "\n\n")
+    return ents
+
+
+def prep(outdir, root=".", main_parts=6):
+    """STYLE 9's sheets: OUTDIR/main-<k>.txt (REJUDGE), lookup.txt (LOOKUP, with each judge's verdict and the sorter's
+    question), examples-all.txt (the owner's 70 answers under their pairs) and, for the calibration, the owner's pairs
+    in two halves (odd and even n within each question): examples-<h>.txt with the answers, test-<h>.txt without,
+    judged against the other half's examples. The questionnaire's pairs are listed in quest.txt."""
+    r = routes(root)
+    subsheets(outdir, r["rejudge"], main_parts, root, "main")
+    v = verdicts_all(root)
+    why = {x["jpair"]: x["why"] for x in csv.DictReader(open(os.path.join(root, "notes", "dupes-trial", "judge", "splits.tsv")), delimiter="\t")}
+    ents = subsheets(outdir, r["lookup"], 1, root, "lookup")
+    with open(os.path.join(outdir, "lookup-1.txt"), "a") as fh:
+        fh.write("## THE JUDGES\n" + "".join(f"PAIR {j}: Sonnet {v[j]['sonnet'][0]} ({v[j]['sonnet'][1]}); Opus {v[j]['opus'][0]} "
+                                            f"({v[j]['opus'][1]}); the question: {why.get(j, '')}\n" for j in r["lookup"]))
+    own = list(csv.DictReader(open(os.path.join(root, "notes", "dupes-trial", "owner", "answers.tsv")), delimiter="\t"))
+    for x in own:                       # M18: the owner gave M11's answer (Dec. 17)
+        if x["n"] == "M18" and not x["ruling"]:
+            x["ruling"] = "item"
+    ents = {j: (a, b) for j, a, b in judgeentries(root) if j in {x["jpair"] for x in own}}
+    def write(name, rows, answers):
+        with open(os.path.join(outdir, name), "w") as fh:
+            for x in rows:
+                a, b = ents[x["jpair"]]
+                fh.write(f"## PAIR {x['jpair']}\n" + "\n".join(block("A", a) + block("B", b)) + "\n")
+                if answers:
+                    fh.write(f"OWNER ({'the reported act' if x['question'] == 'meeting' else 'the passing mention'}): "
+                             f"{x['ruling']}" + (f" -- {x['note'].strip()}" if x["note"].strip() else "") + "\n")
+                fh.write("\n")
+    half = {1: [x for x in own if int(x["n"][1:]) % 2], 2: [x for x in own if not int(x["n"][1:]) % 2]}
+    write("examples-all.txt", own, True)
+    for h in (1, 2):
+        write(f"examples-{h}.txt", half[h], True)
+        write(f"test-{h}.txt", half[3 - h], False)
+    with open(os.path.join(outdir, "quest.txt"), "w") as fh:
+        fh.write("\n".join(r["quest"]) + "\n")
+    return r
 
 
 def main(argv):
@@ -391,6 +530,12 @@ def main(argv):
         sys.stdout.write("jpair\tlinks\n" + "".join(f"{j}\t{k}\n" for j, k in judgelinks()))
     elif argv[:1] == ["ownerpage"] and len(argv) == 2:
         print(f"{len(ownerpage(argv[1]))} pairs in {argv[1]}")
+    elif argv[:1] == ["questpage"] and len(argv) == 2:
+        print(f"{len(questpage(argv[1]))} pairs in {argv[1]}")
+    elif argv[:1] == ["prep"] and len(argv) == 2:
+        print({k: len(x) for k, x in prep(argv[1]).items()})
+    elif argv[:1] == ["routes"] and len(argv) == 1:
+        sys.stdout.write("route\tjpair\n" + "".join(f"{k}\t{j}\n" for k, js in routes().items() for j in js))
     elif argv[:1] == ["judgesheets"] and len(argv) >= 5:
         judgesheets(argv[1], int(argv[2]), int(argv[3]), argv[4:])
     else:

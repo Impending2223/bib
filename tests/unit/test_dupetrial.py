@@ -76,3 +76,24 @@ def test_ownersample_leaves_out_joined_pairs_and_draws_by_question(tmp_path):
     assert [q for q, *_ in got] == ["meeting"] * 40 + ["told"] * 30
     assert sum(1 for q, _, s, _ in got if s == "two-reported") == 20 and sum(1 for q, _, s, _ in got if s == "told-clause") == 30
     assert got == dupetrial.ownersample(str(tmp_path))
+
+
+def test_routes_send_each_pair_one_way(tmp_path):
+    judge = tmp_path / "notes" / "dupes-trial" / "judge"
+    judge.mkdir(parents=True)
+    say = {"1": ("part", "distinct"), "2": ("unsure", "part"), "3": ("told", "told"), "4": ("same", "same"), "5": ("heard", "heard"),
+           "6": ("distinct", "told"), "7": ("part", "part")}
+    say.update({str(i): ("distinct", "distinct") for i in range(8, 40)})
+    for who, k in (("sonnet", 0), ("opus", 1)):
+        (judge / f"{who}-1.tsv").write_text("pair\tverdict\tquote\n" + "".join(f"{j}\t{v[k]}\tq\n" for j, v in say.items()) + "# done PAIR 20\n")
+        for n in range(2, 31):
+            (judge / f"{who}-{n}.tsv").write_text("pair\tverdict\tquote\n")
+    (judge / "splits.tsv").write_text("jpair\tsonnet\topus\tquestion\twhy\n1\tpart\tdistinct\ttwo-reported\tw\n2\tunsure\tpart\tfact\tw\n6\tdistinct\ttold\treport\tw\n")
+    (judge / "links.tsv").write_text("jpair\tlinks\n" + "".join(f"{j}\t{'siblings' if j in ('4', '7') else ''}\n" for j in say))
+    dupetrial.AGREED, old = 3, dupetrial.AGREED
+    try:
+        r = dupetrial.routes(str(tmp_path))
+    finally:
+        dupetrial.AGREED = old
+    assert r["lookup"] == ["2"] and r["rejudge"] == ["1", "3", "5"]
+    assert r["quest"][:2] == ["6", "4"] and len(r["quest"]) == 5 and not {"1", "2", "3", "5", "7"} & set(r["quest"][2:])

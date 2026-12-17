@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Duplicates sample, two questions</title>
-<meta name="claude:search" content="A reading sheet of paired calendar entries from a duplicate-detection trial. The reader marks each pair under one of two questions, then reveals what two automated judges said, and copies the answers out as tab-separated text. Plain black-on-white layout, like a printed questionnaire.">
+<title>/*TITLE*/</title>
+<meta name="claude:search" content="A reading sheet of paired calendar entries from a duplicate-detection trial. The reader marks each pair under the question its section asks, then reveals what two automated judges said, and copies the answers out as tab-separated text. Plain black-on-white layout, like a printed questionnaire.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
@@ -53,19 +53,10 @@ button.plain{background:transparent;color:var(--ink)}
 </head>
 <body>
 <main>
-<h1>Duplicates sample: the two open questions</h1>
-<p>The judges split on these pairs, and the split turns on a question the rules don't settle. Mark each pair the way you'd rule. Then, if you like, open "What the judges said". The order within each question is random, so the first twenty of either section are as fair a sample as all of them.</p>
-<p class="dim">Your marks stay in this browser and nowhere else. When you're done, or want to stop, use "Copy my answers" at the foot and paste the text to me.</p>
-<nav class="scroll"><a href="#meeting">The meeting question (<span id="nm"></span>)</a><a href="#told">The passing-mention question (<span id="nt"></span>)</a><a href="#answers">My answers</a></nav>
-
-<h2 id="meeting">The meeting question</h2>
-<p>An act done elsewhere is reported at a meeting, and the reader entered it on its own, beside the meeting or beside another item of it. Is it an item of the meeting, and so an overlap (C7 asks one entry for a sitting, with parts only where it runs long), or an act of its own, and so no duplicate?</p>
-<p class="dim">Half of these are two reported acts told at one meeting, each entered on its own. The other half are the meeting's item and the reported act. Neither entry names the other as its part.</p>
-<div id="list-meeting"></div>
-
-<h2 id="told">The passing-mention question</h2>
-<p>One entry's line names the other entry's act in a clause, for instance as planned, as the subject of a comment, or as "the diversion", without giving its substance. Does that clause tell the act, and so overlap the other entry, or does it only name it, and so leave no duplicate?</p>
-<div id="list-told"></div>
+<h1 id="h1"></h1>
+<div id="intro"></div>
+<nav class="scroll" id="nav"></nav>
+<div id="sections"></div>
 
 <section class="out" id="answers">
 <h2 style="border:0;margin-top:0;padding-top:0">My answers</h2>
@@ -76,12 +67,11 @@ button.plain{background:transparent;color:var(--ink)}
 </main>
 <script>
 {
-const DATA = /*DATA*/[];
-const KEY = "dupes-owner-sample-v1";
-const CH = {
-  meeting: [["item", "Item of the meeting: an overlap"], ["own", "An act of its own: no duplicate"], ["cant", "Can't tell"]],
-  told: [["tells", "It tells the act: an overlap"], ["names", "It only names it: no duplicate"], ["cant", "Can't tell"]]
-};
+const PAGE = /*DATA*/{};
+const DATA = PAGE.pairs || [];
+const KEY = PAGE.key;
+const SECS = PAGE.sections || [];
+const CH = Object.fromEntries(SECS.map(x => [x.key, x.choices]));
 const MEAN = {same: "the same act entered twice", part: "two items of one sitting entered apart", told: "one entry's line tells the other's act",
   heard: "an act told at a meeting, entered beside it (counted apart)", distinct: "not a duplicate", unsure: "unsure"};
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
@@ -105,31 +95,36 @@ const card = (d, i) => {
   const a = state[d.jpair] || {};
   const opts = CH[d.q].map(([v, l]) => `<label class="opt"><input type="radio" name="c${d.jpair}" id="c${d.jpair}-${v}" value="${v}" data-j="${d.jpair}"${a.c === v ? " checked" : ""}>${l}</label>`).join("");
   const j = (who, [v, quote]) => `<p><b>${who}:</b> ${esc(v)} <span class="dim">(${esc(MEAN[v] || v)})</span>${quote ? `<br>“${esc(quote)}”` : ""}</p>`;
-  return `<article id="p${d.jpair}"><h3>${d.q === "meeting" ? "M" : "T"}${i + 1} <span class="dim" style="font-weight:400;font-size:14px">pair ${esc(d.jpair)}</span></h3>
-  <p class="why">${esc(d.why)}</p>${ent("A", d.a)}${ent("B", d.b)}
+  return `<article id="p${d.jpair}"><h3>${esc(SECS.find(x => x.key === d.q).tag)}${i + 1} <span class="dim" style="font-weight:400;font-size:14px">pair ${esc(d.jpair)}</span></h3>
+  ${d.why ? `<p class="why">${esc(d.why)}</p>` : ""}${ent("A", d.a)}${ent("B", d.b)}
   <fieldset><legend>Your ruling</legend>${opts}</fieldset>
   <div class="notefield"><input type="text" id="n${d.jpair}" data-j="${d.jpair}" placeholder="A note, if any" value="${esc(a.note || "")}" aria-label="Note on pair ${esc(d.jpair)}"></div>
   <details><summary>What the judges said</summary><div class="judges">${j("Sonnet", d.sonnet)}${j("Opus", d.opus)}</div></details></article>`;
 };
+const head = () => {
+  document.getElementById("h1").textContent = PAGE.title;
+  document.getElementById("intro").innerHTML = PAGE.intro.map(t => `<p>${esc(t)}</p>`).join("");
+  document.getElementById("nav").innerHTML = SECS.map(x => `<a href="#${x.key}">${esc(x.title)} (<span id="n-${x.key}"></span>)</a>`).join("") + `<a href="#answers">My answers</a>`;
+  document.getElementById("sections").innerHTML = SECS.map(x => `<h2 id="${x.key}">${esc(x.title)}</h2>${x.intro.map(t => `<p>${esc(t)}</p>`).join("")}<div id="list-${x.key}"></div>`).join("");
+};
 const draw = () => {
-  for (const q of ["meeting", "told"]) document.getElementById("list-" + q).innerHTML = DATA.filter(d => d.q === q).map(card).join("");
+  for (const x of SECS) document.getElementById("list-" + x.key).innerHTML = DATA.filter(d => d.q === x.key).map(card).join("");
   tally();
 };
 const tally = () => {
-  const rows = [], box = [];
-  for (const q of ["meeting", "told"]) {
-    const ds = DATA.filter(d => d.q === q), n = ds.length;
+  const rows = [], box = [], cols = ["var(--pick)", "var(--ink)", "var(--dim)"];
+  for (const x of SECS) {
+    const q = x.key, ds = DATA.filter(d => d.q === q), n = ds.length;
     const c = Object.fromEntries(CH[q].map(([v]) => [v, 0]));
-    ds.forEach((d, i) => { const a = state[d.jpair]; if (a?.c) c[a.c]++; if (a?.c || a?.note) rows.push([(q === "meeting" ? "M" : "T") + (i + 1), d.jpair, q, a?.c || "", (a?.note || "").replace(/\s+/g, " ")].join("\t")); });
-    const done = Object.values(c).reduce((x, y) => x + y, 0);
-    document.getElementById(q === "meeting" ? "nm" : "nt").textContent = `${done} of ${n} marked`;
-    const cols = ["var(--pick)", "var(--ink)", "var(--dim)"];
-    box.push(`<div><b>${q === "meeting" ? "The meeting question" : "The passing-mention question"}</b>: ${done} of ${n} marked
+    ds.forEach((d, i) => { const a = state[d.jpair]; if (a?.c) c[a.c]++; if (a?.c || a?.note) rows.push([x.tag + (i + 1), d.jpair, q, a?.c || "", (a?.note || "").replace(/\s+/g, " ")].join("\t")); });
+    const done = Object.values(c).reduce((p, r) => p + r, 0);
+    document.getElementById("n-" + q).textContent = `${done} of ${n} marked`;
+    box.push(`<div><b>${esc(x.title)}</b>: ${done} of ${n} marked
       <div class="bar">${CH[q].map(([v], k) => `<span style="width:${n ? 100 * c[v] / n : 0}%;background:${cols[k]}"></span>`).join("")}</div>
-      ${CH[q].map(([v, l], k) => `<div style="font-size:15px"><span style="color:${cols[k]}">■</span> ${l}: ${c[v]}</div>`).join("")}</div>`);
+      ${CH[q].map(([v, l], k) => `<div style="font-size:15px"><span style="color:${cols[k]}">■</span> ${esc(l)}: ${c[v]}</div>`).join("")}</div>`);
   }
   document.getElementById("tally").innerHTML = box.join("");
-  document.getElementById("dump").value = ["n\tjpair\tquestion\truling\tnote", ...rows].join("\n");
+  document.getElementById("dump").value = ["n\tjpair\tsection\truling\tnote", ...rows].join("\n");
 };
 document.addEventListener("change", e => {
   const t = e.target;
@@ -149,6 +144,7 @@ document.getElementById("clear").addEventListener("click", () => {
   if (s.dataset.armed) { state = {}; save(); draw(); s.textContent = "Cleared."; delete s.dataset.armed; }
   else { s.dataset.armed = 1; s.textContent = "Press again to clear every mark."; }
 });
+head();
 const start = d => { if (d && Object.keys(d).length) { state = d; save(); } draw(); };
 hot?.ready ? hot.ready(start) : start(null);
 }
