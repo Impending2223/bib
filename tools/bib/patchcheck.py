@@ -70,6 +70,10 @@ STYLE
     witnesses.problems on an entry is the entry's own, from the entry, the witnesses' files and which cards there
     are; the findings not on an entry are the same before and after and cancel. Where the dry run changes the
     calendar's sections themselves, or which cards there are, every entry is held, as before.
+17. The duplicate trials (Dec. 16, 2026: the owner's "dupes-forced agents"): where the worktree holds
+    `inbox/.require-dupes` (dupes.FORCE_MARK), each calendar `add` whose id is not in the run log of `./bib dupes
+    ID` (dupes STYLE 8) is an error: the reader runs `./bib dupes` on each new entry, alone, before handing in.
+    Without the mark, nothing.
 """
 import collections
 import os
@@ -89,6 +93,8 @@ def check(series, path, legacy=False, tags=None):
         return [f"does not load: {x}"], []
     name = d.get("patch") or os.path.basename(path)
     claimed = {r["id"]: r for r in ledger.rows()}
+    from . import dupes
+    forced = dupes.logged_ids() if os.path.exists(os.path.join(store.ROOT, dupes.FORCE_MARK)) else None
     ops = d.get("ops") or []
     for op in ops:                       # YAML reads a bare `on:` as true: read back as the key (addops STYLE 9)
         for body in op.values() if isinstance(op, dict) else []:
@@ -171,6 +177,8 @@ def check(series, path, legacy=False, tags=None):
                       and (i, eid) not in parts and (eid, i) not in parts]   # a parent and its subentries: no duplicate
             if others:
                 warnings.append(f"add {eid}: {e.get('date')} {e.get('thread')} also holds {', '.join(others)} (one event?)")
+            if forced is not None and eid not in forced and str(eid).startswith("cal."):
+                errors.append(f"add {eid}: `./bib dupes {eid}` not run on it (this worktree requires it: STYLE 17)")
             added.add(eid)
         elif kind in addops.FNS:
             hit = series.get(eid)

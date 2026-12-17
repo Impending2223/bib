@@ -11,7 +11,7 @@ In trial A (`notes/workflow-trial.md`) a list of about thirty FRUS documents gav
 | The old way | about $5 | about $15 | about $20 |
 | The new way, now the baseline | about $7 | about $10 | about $17 |
 
-These figures are lower than the ones the session gave the owner on Dec. 16. `tools/workflow/usage.py` weighs a token read from the cache at a tenth of a fresh one; for Sonnet 5.5 and Opus 5.5 the price is a twentieth. Reweighed, trial A's runs cost about two-thirds of what the script reports (0.65 to 0.86 of it, by run). The script is to be corrected before the trials (section 8).
+These figures are lower than the ones the session gave the owner on Dec. 16. `tools/workflow/usage.py` weighed a token read from the cache at a tenth of a fresh one, where for Sonnet 5.5 and Opus 5.5 the price is a twentieth; and it weighed a write to the cache at 1.25 times a fresh token, where the writes in this harness are one-hour writes, at twice. The session "Model trials" corrected the script (Dec. 16, branch `claude/dreamy-pasteur-5sz9fm`). Priced by it, trial A's twelve runs cost: the old way's readers $4.67, $4.78 and $4.87, its audits $13.58, $14.59 and $15.56; the new way's readers $4.80, $5.78 and $10.90 (list 2), its audits $8.41, $9.26 and $12.23. The table gives their means.
 
 The audit is about three-fifths of the cost. A cheaper reader can save at most the other two-fifths, and only if the audit does not grow; it may, since the audits already wrote a quarter to a third of the entries. A cheaper audit, or one that reads less, is the larger saving.
 

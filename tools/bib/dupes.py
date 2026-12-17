@@ -41,6 +41,10 @@ STYLE
     length counted. WIDTH, LOOSE and CROSS too: the owner's test, 95% of the joined pairs, is out of reach of any
     window of two days and of the loose dates (195 of the 212 pairs at most); the setting kept finds 192.
 Not wired into patch-check or the merge (the assignment of Dec. 16, 2026).
+ 8. The run log (the duplicate trials, Dec. 16, 2026: the owner's "dupes-forced agents"): each ID asked for alone
+    (not a PATCH, which lists every entry at once) is written to RUNLOG, `.cache/dupes-runs.tsv` (time, id, date,
+    the length of its list), which git ignores. patch-check reads it only where the worktree holds FORCE_MARK,
+    `inbox/.require-dupes` (patchcheck STYLE 17); elsewhere the log is kept and read by nobody.
 """
 import datetime
 import glob
@@ -299,6 +303,31 @@ def pool(series):
 
 # ---------------------------------------------------------------- the command
 
+RUNLOG = os.path.join(".cache", "dupes-runs.tsv")
+FORCE_MARK = os.path.join("inbox", ".require-dupes")
+
+
+def log_run(it, n):
+    """STYLE 8: an ID asked for alone, written to the run log."""
+    path = os.path.join(store.ROOT, RUNLOG)
+    try:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "a") as f:
+            f.write("%s\t%s\t%s\t%d\n" % (datetime.datetime.now().isoformat(timespec="seconds"), it["id"],
+                                          it["date"], n))
+    except OSError:
+        pass
+
+
+def logged_ids(root=None):
+    """The ids the run log holds (STYLE 8)."""
+    path = os.path.join(root or store.ROOT, RUNLOG)
+    if not os.path.exists(path):
+        return set()
+    with open(path) as f:
+        return {line.split("\t")[1] for line in f if line.count("\t") >= 3}
+
+
 def report(series, args, level=None):
     """The lists for each ID or PATCH, as text, and whether any argument was not found."""
     everyone = pool(series)
@@ -317,8 +346,11 @@ def report(series, args, level=None):
             lines.append(f"{a}: no such entry in the tree, the inbox or the ledger")
             bad = True
             continue
+        alone = not (a.endswith(".yaml") or os.path.exists(a))
         for it in ents:
             got = rank(it, everyone, level)
+            if alone:
+                log_run(it, len(got))
             lines.append(f"{it['id']}  {it['date']}  {it['thread'] or '-'}  ({len(got)})  {it['show']}")
             for score, x, keys in got:
                 where = "" if x["where"] == "tree" else f"  [{x['where']}]"
