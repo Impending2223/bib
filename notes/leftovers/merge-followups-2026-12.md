@@ -502,3 +502,11 @@ The held file `inbox/held/2026-11-25-rerule-printed-c-sweep.yaml` is now in `inb
 - cal.1963-01-02.china-leadership-6 after -5: *Zhou Enlai waijiao huodong*, 348 (h07: the day's heading not found).
 - cal.1963-07-26.china-leadership-4 after -3: *Zhou Enlai waijiao huodong*, 365 (h07: an item not found).
 - cal.1963-09-30.china-leadership-8 after -7: *Zhou Enlai waijiao huodong*, 372 (h07: the volumes disagree).
+
+## The owner's answers of Dec. 16, 2026, about 6:50 p.m., on the follow-ups above
+
+- The Hammarskjöld papers' letters, cables and memoranda take no works cards: they are cited as the library's files, read and linked (C20). Every "Card owed" line above for a Y-run item (Tuomioja's letters, Engers's memoranda, Heurtematte's report, Shanahan to Cordier, Kou to Hammarskjöld, Cordier's cable, the Jan. 8 telegrams) is struck.
+- The Li Zhisui waiting list (`notes/book-checks/zhisui-private-life-of-chairman.md`, "Waiting for a Sonnet reader", pp. 3-624) is read tonight.
+- Jackson, *Dulles as DCI*: tonight only the pages the calendar's Checks name; vols. 1, 2 and 5 are pared to 1960-61 and then read whole after the owner's trials (queue item "Jackson").
+- The rest of the Hansard day of Dec. 21, 1960 (the W4 audit's "Waiting" line): not read while the owner's question on it stands.
+- The February 1961 fixes wait for the owner's trial sessions' answer on their span.
