@@ -42,3 +42,14 @@ def test_block_has_no_id_and_wraps():
     assert not any("cal.1961" in g for g in got)
     assert got[0] == "A thread: testing+arms" and got[2] == "A line: The Fisk panel reports."
     assert all(len(g) <= dupetrial.WRAP + 20 for g in got) and any(g.startswith("A note (cont.): ") for g in got)
+
+
+def test_checkscreen_finds_missing_wrong_ids_and_bad_words(tmp_path):
+    d = tmp_path / dupetrial.SCREEN
+    d.mkdir(parents=True)
+    (d / "key-t.tsv").write_text("pair\tlabel\ta_id\tb_id\tscore\tflag\n1\tA-1-audit\tx\ty\t3\t\n2\tA-1-audit\tx\tz\t3\t\n"
+                                 "3\tA-1-audit\ty\tz\t3\t\n4\tA-1-audit\tz\tw\t3\t\n")
+    (d / "t-1.tsv").write_text("pair\ta_id\tb_id\tverdict\tquote\n1\ty\tx\tdistinct\tok\n2\tx\tq\tsame\tslip\n"
+                               "# done PAIR 2\n3\ty\tz\tmaybe\twhy\n")
+    got = dupetrial.checkscreen("t", str(tmp_path))
+    assert got == ["2\tids x q not the key's (t-1.tsv)", "3\tverdict 'maybe' (t-1.tsv)", "4\tmissing"]

@@ -189,6 +189,36 @@ def verdicts(batch, root="."):
     return out
 
 
+WORDS = {"same", "part", "told", "unsure", "distinct"}
+
+
+def checkscreen(batch, root="."):
+    """STYLE 6: problems in BATCH's screen files against its key: pairs missing, repeated, with ids not the key's, or a verdict not one of WORDS."""
+    import glob
+    ids, rows = {}, {}
+    for r in csv.DictReader(open(os.path.join(root, SCREEN, f"key-{batch}.tsv")), delimiter="\t"):
+        ids.setdefault(int(r["pair"]), {r["a_id"], r["b_id"]})
+    for f in sorted(glob.glob(os.path.join(root, SCREEN, batch + "-*.tsv"))):
+        for r in csv.reader(open(f), delimiter="\t"):
+            if len(r) >= 4 and r[0].isdigit():
+                rows.setdefault(int(r[0]), []).append((os.path.basename(f), r))
+    out = []
+    for p in sorted(ids):
+        got = rows.get(p, [])
+        if not got:
+            out.append(f"{p}\tmissing")
+            continue
+        if len(got) > 1:
+            out.append(f"{p}\trepeated in " + ", ".join(f for f, _ in got))
+        f, r = got[-1]
+        if {r[1].strip(), r[2].strip()} != ids[p]:
+            out.append(f"{p}\tids {r[1]} {r[2]} not the key's ({f})")
+        if r[3].strip().lower() not in WORDS:
+            out.append(f"{p}\tverdict {r[3]!r} ({f})")
+    out += [f"{p}\tnot in the key" for p in sorted(set(rows) - set(ids))]
+    return out
+
+
 def choose(keyed, verdict, sample, seed=1961):
     """STYLE 5: [(batch, pair, verdict, drawn)]: every pair not called distinct, and SAMPLE of the distinct ones."""
     raised = [(b, p, verdict.get((b, p), ""), "raised") for b, p in keyed if verdict.get((b, p)) != "distinct"]
@@ -212,6 +242,9 @@ def judgesheets(outdir, parts, sample, batches, root="."):
     keyed, labels, verdict = [], {}, {}
     for b in batches:
         v = verdicts(b, root)
+        for line in checkscreen(b, root):    # a row whose ids are not its pair's may be another pair's verdict: the judges read it
+            if "\tids " in line:
+                v.pop(int(line.split("\t")[0]), None)
         seen = set()
         for r in csv.DictReader(open(os.path.join(root, SCREEN, f"key-{b}.tsv")), delimiter="\t"):
             p = int(r["pair"])
@@ -253,6 +286,9 @@ def main(argv):
         w.writerows(pairs(*argv[1:]))
     elif argv[:1] == ["sheets"] and len(argv) == 4:
         sheets(argv[1], argv[2], int(argv[3]))
+    elif argv[:1] == ["checkscreen"] and len(argv) == 2:
+        bad = checkscreen(argv[1])
+        print("\n".join(bad) or "0 problems")
     elif argv[:1] == ["judgesheets"] and len(argv) >= 5:
         judgesheets(argv[1], int(argv[2]), int(argv[3]), argv[4:])
     else:
