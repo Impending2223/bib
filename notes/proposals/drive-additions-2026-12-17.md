@@ -95,3 +95,54 @@ This is the check of my own work, as `archive/briefs/drive-inventory-check.md` a
 - Queue marks: every mark uses the names in `work/queue.md` of Dec. 16.
 - `./bib check` ends "0 errors". It prints new warnings of the kind [zh-cite] for corporate authors in Chinese. Those belong to the queue item on Chinese-language citations.
 - Left open: the years marked "n.d."; the three Cyrillic books; vol. 2 of Schwarz's *Adenauer* is not on the Drive.
+
+## The second check (Dec. 17, evening)
+
+A second agent checked the inventory above against the Drive copies and the works catalogue. Where this section and the sections above disagree, this section is the later word. The rows and cards are mended in place; each mended row's note says "Dec. 17" and what was read.
+
+### Second cards for works the series already had
+
+- I compared every new card with the whole catalogue: by title, by the characters of the title, and by author. 34 of the 145 new cards repeated a card the series already had. Most are volumes of the *Dangdai Zhongguo* series, where the held card spells the title another way ("Dangdai Zhongguode" or "Dangdai Zhongguo de") or names the series' editorial office instead of the volume's chief editor.
+- I folded each of the 34 into the held card with `./bib works combine`. The new id stays as an alias, so nothing that names it breaks. The 41 inventory rows and cards-list lines of those files now name the held card.
+- The 34 are: *Ba zai Qincheng meng*; *Baochan daohu ziliao xuan*; Klein and Clark's two volumes (onto the two-volume card); the propaganda work conferences; *Dangdai Guizhou dashiji*; *Dangdai Xizang jianshi*; the *Dangdai Zhongguo* volumes on finance, the economy, army logistics, the army's military work, the air force, nationalities work, commerce, foreign affairs, Fujian, Guizhou, Hebei, Henan, Hunan, grain, Ningxia, light industry and population; Kim Hyung-A on Park Chung Hee; the Jiangsu chronicle; *Kongjun shi*; Cao Văn Luận; Schultz, *No One Was Killed*; vols. 5 and 7 of the King Papers; Schandler (the 1983 paperback, retitled, of the 1977 book); vol. 37 of the *Zhonggong Zhongyang wenjian xuanji*; and *Zhongguo 9 ci da fabing*.
+- The file of vol. 37 of the *Zhonggong Zhongyang wenjian xuanji* is not a new work. It is the series' own OCR text of that volume, made Dec. 16 by `tools/survey/ocr.py` and recorded in its book-check file. Its row now says so and names the set's card.
+- After the folding and one new card (below), the inventory made 112 new cards, not 145.
+
+### Rows read on the Drive copy
+
+I opened 28 files and read their title and copyright pages: 26 books chosen where the card came from the file name, said "n.d.", or was folded above, plus one issue each of the *CQ Weekly* and the *Central Intelligence Bulletin*. I read nothing past the front matter. Each copy was deleted after reading.
+
+- Chen Yi's biography is Huang Wenming's *Chen Yi zhuan* (Guizhou renmin chubanshe, 2001), in a series on the ten marshals. It is not the 1991 book on the held card. It has a card of its own now, `w.chen-yi-zhuan-2001`. The scan does have a title page and a copyright page.
+- *Kongjun shi* has a title page and a copyright page: first edition, Nov. 1989. The held card (1989) was right.
+- The 1960 volume of the PRC's laws and regulations has a title page and a copyright page. It is vol. 11 of the set, edited by the State Council's committee for compiling laws (Guowuyuan Fagui Bianzuan Weiyuanhui), first published Sept. 1960; the copy is a 1983 reprint. I put that committee on the card as its editor. The July 1960 to Dec. 1961 volume has no title page or copyright page. The card's year stays "n.d." because the volumes differ.
+- The economic archives volume is the banking volume (*jinrong juan*, 2011), not the public-finance volume. Its scan has a title page.
+- *Caizheng gongzuo sanshiwu nian*: first edition Sept. 1984. The book names no author or editor. The held card was right.
+- *Baochan daohu ziliao xuan*, vol. 1: April 1981, internal material. The held card now says 1981.
+- *Dangdai Zhongguo waijiao*: the title page says 1987, the copyright page says first edition March 1988. I kept the held card's 1987.
+- The light-industry volume 1 is dated Feb. 1985. The card now says 1985–86; the 1986 of vol. 2 comes from its file name only.
+- The army's military-work volume 2 is dated 1989 on its title page. The held card now says 1989.
+- The Weining chronicle: the title begins "Zhongguo Gongchandang" (the file name's "中共共产党" is a typing error), and the book is dated Dec. 1999. Its card now has the right title, editor and year.
+- The Beijing chronicle has no title page or copyright page in the scan. Its cover names the Beijing volume's editorial office and Beijing chubanshe. I corrected the card's editor. The year stays "n.d."; the afterword is dated Oct. 1991.
+- Birrenbach's Chinese translation: Shanghai yiwen chubanshe, 1988, translated by Pan Qichang and Ma Canrong. The card now names them as translators, not editors.
+- The three Russian books all show their title or copyright page. *Kramola* is edited by V. A. Kozlov and S. V. Mironenko (2005). *Reabilitatsiya* is vol. 2 (Feb. 1956 to the early 1980s, 2003), compiled by Artizov, Sigachev, Khlopov and Shevchuk. *Lubyanka* is a reference book edited by A. N. Yakovlev and compiled by A. I. Kokurin and N. V. Petrov (2003). The cards are set from those pages.
+- Armstrong's title page gives his name as J. D. Armstrong. The card now does too.
+- *China Confidential* says 2001 on its copyright page, in figures the text layer misses. The card was right.
+- *The Palace File* is the Harper & Row first edition of 1986. The card was right; the file name's 1987 is wrong.
+- The education volumes: the file named vol. 2 is in fact vol. 1 of the 1996 edition. I put it on the held card for vol. 1 of 1996. The other file is vol. 1 of the 2009 printing, set in new type with colour plates, so its pages differ from those of 1996. It keeps its own card, now marked vol. 1 and an edition of the 1996 card. Vol. 2 is not among the new files. The 2009 scan ends in the middle of a chapter, so it may not be whole.
+- The *CQ Weekly* issue and the *Central Intelligence Bulletin* issue I opened are what their names say.
+
+### Rulings on the "Doubtful" list
+
+- Chen Yi's biography: a different book; a card of its own (above).
+- The laws volumes: the 1960 volume has a title page and a copyright page; the other one I opened has neither (above).
+- The 2009 printings of Shanghai, Anhui and the education volume: the education volume of 2009 is reset, with pages unlike the 1996 edition. So the 2009 Shanghai and Anhui volumes are probably reset too, and then they need cards of their own. I did not open them (each file is about 170 to 185 MB). The Shanghai files still sit on the 1993 card.
+- *Caizheng gongzuo sanshiwu nian*: settled (1984, no author named).
+- The Russian books: settled from their pages (above).
+- The pairs: the six pairs the inventory listed are right. I looked again over every inventory for files with the same name and size, or the same size and a similar name, and found no other pair among the new files. Two more new files belong to works the series already held on the Drive, but each is a different file: the military manuscripts of Mao (the old record is a 93 KB file, the new one the 39 MB book) and the two education files (two printings of vol. 1).
+
+### Left for you
+
+- Whether to open the 2009 Shanghai and Anhui volumes to see whether they need cards of their own.
+- I did not open *Mezinárodní souvislosti československé krize* (169 MB) or Đỗ Thọ's diary (109 MB). Their cards are still from the file names.
+- The list `notes/cjk/corporate-authors-for-reader.tsv` still names five of the folded card ids. They resolve as aliases of the held cards, so nothing breaks.
+- The tool that mended the rows is `tools/works/drive_rows_mend.py`, with its test.
