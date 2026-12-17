@@ -321,7 +321,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 
 ## W4 audit
 - Held patch after W3; retake its three bases (1110b77a, 50fb8688, 317432b5).
-- Waiting: ten other Jan. 18, 1961 Public Papers items; the Jan. 18 news conference as parent with answers; the rest of Dec. 21 Hansard (11 Lords, 60 Commons, 113 written); Waging Peace 532-33 (Mar. 17, 1960 CIA order); Bradshaw pre-span on Keesing 17980.
+- Waiting: ten other Jan. 18, 1961 Public Papers items; the Jan. 18 news conference as parent with answers; ~~the rest of Dec. 21 Hansard (11 Lords, 60 Commons, 113 written)~~ (dropped: the owner, Dec. 16); Waging Peace 532-33 (Mar. 17, 1960 CIA order); Bradshaw pre-span on Keesing 17980.
 
 ## jin-4 audit
 - Held file (18 ops, base TAKE FRESH) after jin-2 and jin-3: steps 1-9 in the audit note.
@@ -508,5 +508,5 @@ The held file `inbox/held/2026-11-25-rerule-printed-c-sweep.yaml` is now in `inb
 - The Hammarskjöld papers' letters, cables and memoranda take no works cards: they are cited as the library's files, read and linked (C20). Every "Card owed" line above for a Y-run item (Tuomioja's letters, Engers's memoranda, Heurtematte's report, Shanahan to Cordier, Kou to Hammarskjöld, Cordier's cable, the Jan. 8 telegrams) is struck.
 - The Li Zhisui waiting list (`notes/book-checks/zhisui-private-life-of-chairman.md`, "Waiting for a Sonnet reader", pp. 3-624) is read tonight.
 - Jackson, *Dulles as DCI*: tonight only the pages the calendar's Checks name; vols. 1, 2 and 5 are pared to 1960-61 and then read whole after the owner's trials (queue item "Jackson").
-- The rest of the Hansard day of Dec. 21, 1960 (the W4 audit's "Waiting" line): not read while the owner's question on it stands.
+- The rest of the Hansard day of Dec. 21, 1960 (the W4 audit's "Waiting" line): dropped (the owner, Dec. 16, about 7 p.m.). Only the items the calendar cites or a Check names are read.
 - The February 1961 fixes wait for the owner's trial sessions' answer on their span.
