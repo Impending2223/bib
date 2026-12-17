@@ -3820,6 +3820,16 @@ entries:
       - 1963-02-21T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1963-02-21.soviet-union
+    when: Feb. 21
+    date: '1963-02-21'
+    place: moscow
+    thread: soviet-union
+    also: [china-polemic]
+    see_as: dated
+    c: 'The CPSU Central Committee signs its letter to the Chinese Party''s Central Committee. It asks to stop the open polemic, to call an international meeting and, to prepare it, to begin with talks between the two parties.'
+    n: '[[w.lengxi-shinian-lunzhan-1956-1966]], 542 (the letter signed Feb. 21 and given to Wu Xiuquan Feb. 22); [[w.qian-xiangli-lishi-de-bianju]], 347 (the CPSU letter of Feb. 21 to the Central Committee and to Mao); [[w.mao-zedong-zhuan]], V, ch. 71 (the CPSU letter of Feb. 21: to end the polemic and hold talks between the two parties to prepare a new international meeting of the brother parties). Made public: Mar. 14, 1963, in the *Renmin ribao*, with the replies ([[w.lengxi-shinian-lunzhan-1956-1966]], 551). See [[cal.1963-02-15.soviet-union-leadership]]. Check: the place. Check: the day: [[w.friedman-shadow-cold-war]], 101 (by Radchenko, 46), has the Presidium decide on the letter Jan. 2, 1963, and the letter delivered Feb. 21.'
+    tags: [polity:ussr, polity:prc]
   - id: cal.1963-02-22.china-leadership
     when: Feb. 22
     date: '1963-02-22'
@@ -3880,8 +3890,10 @@ entries:
     time: 1963-02-22T12:00Z
     place: peking
     thread: soviet-union
+    see_as: delivered
     also: [china-leadership]
     follows:
+      - cal.1963-02-21.soviet-union
       - cal.1963-02-22.china-leadership-5
       - cal.1963-02-22.china-leadership-6
     c: Peking.{1} Ambassador Chervonenko hands Wu Xiuquan, vice-minister of the Liaison Department, the CPSU Central Committee's letter, signed Feb. 21, in the middle of the Central Work Conference.{2} It asks to stop the open polemic, to call an international meeting and, to prepare it, to begin with talks between the two parties.{3}
