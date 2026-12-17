@@ -63,7 +63,9 @@ def test_a_printing_named_in_the_line(monkeypatch):
     assert mp.line_printing("The People's Daily prints an editorial: the imperialists.") == "public"
     assert mp.line_printing("*Renmin ribao* prints the editorial.") == "public"
     assert mp.line_printing("Peking radio charges the Americans with intrusions.") == "reader:radio"
-    assert mp.line_printing("*My Fair Lady* in Moscow; radio and television carry it.").startswith("reader:")
+    assert mp.line_printing("*My Fair Lady* in Moscow; radio and television carry it.") == "public"
+    assert mp.line_printing("Xinhua sends out \"Chairman Mao celebrates\".") == "public"
+    assert mp.line_printing("Moscow television on the plenum.") == "reader:television"
     assert mp.line_printing("Ye Jianying's poem on the Long March.") == "reader:poem"
     assert mp.line_printing("The Politburo meets on the famine.") is None
 
