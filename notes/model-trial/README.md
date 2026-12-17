@@ -53,3 +53,14 @@ Repricing three finished Haiku readers with 59,932 tokens taken off every reques
 | ho/2 | $0.64 | 40 of 46 | $0.44 | 28 |
 
 Most requests still pass the 100,000-token step, because a reader's own reading fills its context; staying under it would take shorter runs as well. The trial's arms keep `general-purpose`, so that they stay comparable.
+
+### The owner's messages reach running agents (Dec. 16, 2026)
+
+The harness hands the session's queued messages to background agents that are running at the time. They arrive as "queued_command" attachments in each agent's transcript. A Haiku reader of list 8 said in its report that it had seen "coordinator messages about judges and orchestration" and set them aside. A search of every trial agent's transcript for such attachments (Dec. 16, about 8:15 p.m. PT) found the owner's messages of that evening in the agents that ran from about 7:10 p.m.:
+- two judges;
+- the Sonnet audit of list 2's Sonnet reader;
+- both Haiku readers of list 8;
+- the Sonnet audit of the hs/8 reader;
+- the Sonnet reader of list 8 for the so arm.
+
+The rest held only a generic line and the notices of their own commands. One message speaks of "the Haiku readers" in general. None names the model that read the patch an auditor was given, so the auditors stay blind on that point. Every agent that saw them read them as context, not as its task.
