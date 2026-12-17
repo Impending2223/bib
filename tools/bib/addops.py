@@ -50,9 +50,11 @@ STYLE
  9. `on:` names a part by its words (cuts.py, STYLE 9; rulings 35f): `cite: {id, item, on: 'Moscow will send
     Zorin.'}`; the same on `primary`, `variant` and `src` (`src: {id, row: 'via x.1965-02-07.bundy-to-johnson', on:
     '...'}`). The merge finds the words in the line as it stands, makes the cut where there is none, and the row
-    names the part's number. `on: time` (or `date`, `place`) names a field (claims.py, STYLE 9); a variant of a
-    field is `{id, field: time, value: '15:00', witness, reads, at}`. With no `on:`, the source is for the whole
-    line as it stands at the merge: `all` where the line has no cut, else the numbers of its parts. Words no longer
+    names the part's number. A "Made public:" tied to a part is a `src` op the same way (`src: {id, row: 'Made
+    public (the word to Chen Yun)', on: '...'}`; claims.py, STYLE 10). `on: time` (or `date`, `place`) names a field
+    (claims.py, STYLE 9); a variant of a field is `{id, field: time, value: '15:00', witness, reads, at}`. With no
+    `on:`, the source is for the whole line as it stands at the merge: `all` where the line has no cut, else the
+    numbers of its parts. Words no longer
     in the line: at patch-check an error; at the merge the op is not applied, and the entry takes a conflict
     `{kind: anchor, op, why, from}` (./bib conflicts; settled by naming the part afresh, then ./bib resolve ID
     --take keep). YAML reads a bare `on` as the truth value; the merge reads it back as the key, so it need not

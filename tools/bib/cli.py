@@ -658,6 +658,11 @@ def cmd_claims(series, a):
                 print(f"  {claims.LETTERS[k]:>2}  {u}")
         for row in (e.get("src") or {}).get("rows") or []:
             print(f"   src  {row}")
+        pu = claims.public_units(e)                # "Made public:" by part (claims.py, STYLE 10): each item's units
+        if any(u is not None for u in pu):
+            for (_, _, it), u in zip(claims.public_items(e.get("n")), pu):
+                where = "the whole line" if u is None else ", ".join(sorted(u, key=claims.LETTERS.index))
+                print(f"   made public  {where}: {it[:70]}")
         text, notes, other = claims.verbose(series, e, inline=a.inline)
         print()
         print(text)
