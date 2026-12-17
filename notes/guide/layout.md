@@ -46,6 +46,10 @@ notes/extensions/         proposals and shelved drafts: memos/ (the research mem
 notes/leads.md            leads to check later: events, figures and sources the drafting agents could not place
 notes/runs.tsv            the run log: one row an agent run (tokens, calls, pages, ops, new entries, audit faults);
                           appended by the session with tools/workflow/runs.py add; never edit by hand
+notes/proposals/most-cited-unprocured.csv  the works the calendar cites that no record shows on hand, most cited
+                          under "To check" first; rewritten by every full build, `build cal` and `build works`, and by
+                          ./bib works unprocured (tools/bib/unprocured.py); never edit; not on the site
+sources/on-hand.yaml      kept by hand: the cards read from an open copy online (Renmin ribao ...), on hand for that list
 congress/changes.yaml     departures and successors during each Congress (generated)
 congress/specials.yaml    special elections during each Congress, 87th–93rd, with candidates (generated)
 congress/switches.yaml    members who changed party in office (kept by hand)

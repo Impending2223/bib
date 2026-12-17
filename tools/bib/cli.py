@@ -319,6 +319,10 @@ def cmd_build(series, a):
         print(os.path.relpath(p, HERE), f"{os.path.getsize(p) // 1024} KB")
     if vispage.STATS["entries"]:
         print(vispage.report())
+    from . import unprocured              # the most-cited works not on hand, rewritten (tools/bib/unprocured.py)
+    said = unprocured.after_build(series, a.which)
+    if said:
+        print(said)
     from . import readmarks
     if readmarks.report():
         print(readmarks.report())
@@ -784,6 +788,8 @@ WORKS_HELP = """The works catalogue (works/*.yaml; tools/bib/works.py).
   ./bib works combine KEEP DROP  one work on two cards: fold DROP into KEEP (DROP stays an alias; listings, notes,
                                  [[w.…]] links and containers follow)
   ./bib works inventory          rewrite notes/works-inventory.md
+  ./bib works unprocured [--top N]   rewrite notes/proposals/most-cited-unprocured.csv (the cited works no record
+                                 shows on hand; tools/bib/unprocured.py), and print the first N (20)
   ./bib works WORDS              every entry whose title or person matches, the old search
 """
 
@@ -945,6 +951,15 @@ def cmd_works(series, a):
                 if left:
                     cat.save(left[0]["id"])
         print(f"{rest[1]} -> {rest[0]}: {plain(cat.render(rest[0]))}")
+        return
+    if cmd == "unprocured":
+        from . import unprocured
+        top = int(rest[rest.index("--top") + 1]) if "--top" in rest else 20
+        rows, cited, have, _ = unprocured.unprocured(series)
+        for r in rows[:top]:
+            print(f"{r[0]:5}  {r[1]:4} {r[2]:5}  {r[5]}   {r[6][:90]}")
+        path, said = unprocured.write(series, rows=(rows, cited, have))
+        print(said or "no notes/proposals/ here: nothing written")
         return
     if cmd == "inventory":
         path = os.path.join(store.ROOT, "notes", "works-inventory.md")
