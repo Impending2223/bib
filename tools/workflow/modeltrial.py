@@ -36,6 +36,7 @@ agents' prompts, and the work saved after each.
    Sonnet, Opus), so the session can strike the word before the reader is saved; nothing else is changed.
 """
 import csv
+import glob
 import os
 import re
 import shutil
@@ -228,6 +229,16 @@ def cmd_setup(r, lst, a=None):
     print(t)
 
 
+def witness_files(t, r, lst):
+    """The run's witnesses file, by its assigned name or any name ending in the patch's (readers vary the date)."""
+    out = [witnesses_rel(r, lst)]
+    for p in sorted(glob.glob(os.path.join(t, "inbox", "witnesses", "*%s.yaml" % name(r, lst)))):
+        rel = os.path.relpath(p, t)
+        if rel not in out:
+            out.append(rel)
+    return out
+
+
 def cmd_save(r, lst, a=None):
     check(r, lst, a)
     t, d = tree(r, lst, a), saved(r, lst, a)
@@ -236,7 +247,7 @@ def cmd_save(r, lst, a=None):
     if not os.path.exists(os.path.join(t, patch_rel(r, lst))):
         sys.exit("no patch: %s" % os.path.join(t, patch_rel(r, lst)))
     os.makedirs(d)
-    files = [patch_rel(r, lst), bookcheck_rel(r, lst), report_rel(r, lst), witnesses_rel(r, lst)]
+    files = [patch_rel(r, lst), bookcheck_rel(r, lst), report_rel(r, lst)] + witness_files(t, r, lst)
     if a:
         files.append(audit_rel(r, lst))
     for rel in files:
@@ -252,7 +263,7 @@ def cmd_save(r, lst, a=None):
 def cmd_blind(r, lst):
     check(r, lst)
     t, n = tree(r, lst), 0
-    for rel in (patch_rel(r, lst), bookcheck_rel(r, lst), report_rel(r, lst), witnesses_rel(r, lst)):
+    for rel in [patch_rel(r, lst), bookcheck_rel(r, lst), report_rel(r, lst)] + witness_files(t, r, lst):
         p = os.path.join(t, rel)
         if not os.path.exists(p):
             continue
