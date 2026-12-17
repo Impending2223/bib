@@ -11,6 +11,11 @@ measures 1 and 3; the owner's order of Dec. 16, 2026). Reads only; writes only w
    PATCH, the new entry's id, the other's id, where the other stands (tree, the patch, or another inbox patch or a
    ledger claim), the dupes score (0 where dupes does not keep it), and "flag" where the merge flag raises it.
    LABEL names the arm, the list and the stage ("A-1-reader"); it never reaches a sheet.
+   The pool: the worktree's inbox and ledger hold the trial's patches as they stand now (audited) and their claims. Left in,
+   the audited copy of an entry the audit re-dated or added would pair with the reader's copy of it. So every entry
+   and claim of a patch whose name holds TRIAL is taken out of the pool, and PATCH's own adds put back: a patch is
+   measured against the tree, the other waiting patches, and itself. Pairs across two lists of one arm are not
+   counted; the lists' spans do not meet.
 2. Measure 3 is read from the pairs of a reader's patch: those with a score of 4 or over.
 3. sheets: every pair once by its two texts (a pair the audit left as the reader wrote it is judged once, for both
    stages), shuffled (seed 1961), cut into PARTS sheets of near-equal length, OUTDIR/part-<k>.txt; a pair a line
@@ -26,6 +31,7 @@ import random
 import sys
 
 LOW = 3.0
+TRIAL = "frus-1961-03-"      # the trial's patches and their ledger claims (STYLE 1)
 
 
 def load_bib(worktree):
@@ -86,6 +92,9 @@ def pairs(worktree, patch, label):
     dupes, nouns, store = load_bib(worktree)
     series, raw = raw_entries(worktree, patch)
     everyone = dupes.pool(series)
+    for x in list(everyone.by_id.values()):   # STYLE 1: the trial's own patches and claims, at whatever stage, out
+        if TRIAL in x["where"]:
+            everyone.remove(x["id"])
     new = [dupes.item(e, "patch") for e in dupes.patch_adds(patch)]
     new_ids = {it["id"] for it in new}
     for it in new:                       # the patch's own adds stand in the pool as the patch has them
