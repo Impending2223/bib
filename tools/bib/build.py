@@ -274,6 +274,7 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
         if half and calsplit.cfg(lst):
             anchor = calsplit.thread_anchor(lst, slug, half)
     cjk_done = set()                    # a Names: person's characters: at their first on the page (cjk.py)
+    zh_done = set()                     # a Chinese paper's item, the paper: long at their first on the page (zhcite.py)
     cj = None
     if lst.kind == "calendar" and not is_thread:
         from . import cjk
@@ -316,6 +317,9 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
     if fns:                             # the footnotes, then the note's other sentences (footnotes.py, STYLE 1, 5)
         from . import cjk, works, footnotes
         bare = year_qualified(series, footnotes.SEP.join(fns[1]), year)    # the note's own characters as written
+        if lst.kind == "calendar":      # a Chinese paper's item or the paper cited again: the short form (zhcite.py)
+            from . import zhcite
+            bare = zhcite.page_form(series, e, bare, zh_done)
         joined = works.with_first_cites(series, e, bare)                   # (cjk.py, STYLE 4)
         printed = cjk.printed_by(bare, joined)
         fn_html = footnotes.notes_html(joined.split(footnotes.SEP), anchor, lambda t: text_html(t, "n"))
@@ -325,6 +329,9 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
         bare = works.ordered(series, n) if n else ""
         printed |= cjk.printed_by(bare, works.with_first_cites(series, e, bare) if bare else "")
         n = cj.tail(n, printed)
+    if n and lst.kind == "calendar" and not is_thread:   # a Chinese paper's item cited again: short (zhcite.py)
+        from . import zhcite
+        n = zhcite.page_form(series, e, n, zh_done)
     if n and lst.kind == "calendar":    # a work's first citation in full (tools/bib/works.py, FIRST CITE)
         from . import works
         n = works.with_first_cites(series, e, works.ordered(series, n))

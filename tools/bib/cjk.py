@@ -525,7 +525,7 @@ def page_rows(series, lst):
     return cache[lst.key]
 
 
-_FIRSTS = ("_page_rows", "_first_cites", "_stat_firsts", "_first_cjk")
+_FIRSTS = ("_page_rows", "_first_cites", "_stat_firsts", "_first_cjk", "_first_zh")
 
 
 @contextlib.contextmanager

@@ -923,7 +923,8 @@ def heading(name):
     form (SAME)."""
     name = SAME.get(name, name)
     own, sur, given, suffix, bare = name_parts(name)
-    if own:
+    if own:                         # a corporate author's translation (C23 [748a]) is not part of its heading
+        bare = re.sub(r"\s*\[[^\]]*\]", "", bare).strip()
         return bare, store.fold(re.sub(r"^(?:The|A|An) ", "", bare))
     shown = f"{sur}, {given}" + "".join(", " + s for s in suffix)
     return shown, store.fold(f"{sur} {given} {' '.join(suffix)}")
@@ -969,6 +970,8 @@ def short_form(cid, cat):
         own, sur, given, suffix, bare = name_parts(n)
         if own and CJK.search(sur):                        # the name without its own script
             sur = CJK.sub("", sur).strip()
+        if own and "[" in sur:                             # a corporate author's translation: the first cite's
+            sur = re.sub(r"\s*\[[^\]]*\]", "", sur).strip()  # alone (C23 [748a])
         if len(n.split()) == 1 and i + 1 < len(names):     # "Jim and Sybil Stockdale": one surname
             continue
         if sur not in surs:
