@@ -96,5 +96,17 @@ def main(dry, only=None):
         os.remove(p)
 
 
+def parse(argv):
+    """argv -> (dry, files). --help prints this file's docstring and folds nothing; any other flag but --dry-run is
+    refused, so a mistyped or guessed flag never folds for real."""
+    flags = [a for a in argv if a.startswith("-")]
+    if "--help" in flags or "-h" in flags:
+        sys.exit(__doc__)
+    bad = [a for a in flags if a != "--dry-run"]
+    if bad:
+        sys.exit("fold.py: unknown option %s; nothing folded\n%s" % (" ".join(bad), __doc__))
+    return "--dry-run" in flags, [a for a in argv if not a.startswith("-")]
+
+
 if __name__ == "__main__":
-    main("--dry-run" in sys.argv, [a for a in sys.argv[1:] if not a.startswith("--")])
+    main(*parse(sys.argv[1:]))
