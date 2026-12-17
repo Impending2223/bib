@@ -3,7 +3,9 @@ judges answer, blind, about the source. Reads notes/model-trial/ref/ (tools/work
 key under notes/model-trial/ref/judge/ and the judges' batches outside the repository, in /home/user/trials/judge/.
 
     python3 tools/workflow/modeltrial_judge.py items [LIST...]  the items, and the key (which run wrote what)
-    python3 tools/workflow/modeltrial_judge.py batches [SIZE]   the judges' batch files (default 30 items a batch)
+    python3 tools/workflow/modeltrial_judge.py batches [SIZE]   the judges' batch files (default 30 items a batch), for
+                                                                the items no judge has answered, numbered on from the last
+    python3 tools/workflow/modeltrial_judge.py check MODEL N    a judge's answers file for batch N: every item, valid
     python3 tools/workflow/modeltrial_judge.py prompt MODEL N   a judge's prompt for batch N
     python3 tools/workflow/modeltrial_judge.py doc KEY          a FRUS document whole, as the judges may read it
     python3 tools/workflow/modeltrial_judge.py compare          where the two judges agree and where they differ
@@ -269,6 +271,41 @@ def answers(model):
     return out
 
 
+def batch_items(n):
+    """The item ids of batch file N, in order."""
+    with open(os.path.join(BATCHES, "batch-%02d.md" % n)) as f:
+        return re.findall(r"^## (\S+)$", f.read(), re.M)
+
+
+def check(model, n, items):
+    """Faults in a judge's answers file for batch N: items or questions missing, answers not among the fixed ones."""
+    by_id = {it["item"]: it for it in items}
+    path = os.path.join(BATCHES, "answers-%s-%02d.tsv" % (model, n))
+    if not os.path.exists(path):
+        return ["no file " + path]
+    got = {}
+    with open(path, newline="") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            got[(str(r.get("item") or "").strip(), str(r.get("q") or "").strip())] = str(r.get("answer") or "").strip()
+    out = []
+    for i in batch_items(n):
+        it = by_id.get(i)
+        if it is None:
+            out.append("%s: not an item" % i)
+            continue
+        for q in (["same"] if it["kind"] == "same" else list(ANSWERS)):
+            a = got.get((i, q))
+            if a is None:
+                out.append("%s %s: missing" % (i, q))
+            elif q == "same":
+                letters = sorted(x for part in partition(a) for x in part)
+                if letters != sorted(v["letter"] for v in it["versions"]):
+                    out.append("%s same: %r does not place each version once" % (i, a))
+            elif a.lower() not in ANSWERS[q]:
+                out.append("%s %s: %r is not a fixed answer" % (i, q, a))
+    return out
+
+
 def compare(a, b, items):
     """Rows of (item, q, sonnet, opus, agree); STYLE 5."""
     rows = []
@@ -300,14 +337,25 @@ def main(argv):
               "groups settled without a judge")
     elif what == "batches":
         size = int(argv[1]) if len(argv) > 1 else 30
-        items = load_items()
         os.makedirs(BATCHES, exist_ok=True)
+        done = set()
+        for m in ("sonnet", "opus"):
+            done |= {i for i, _ in answers(m)}
+        have = sorted(int(x) for x in re.findall(r"batch-(\d+)\.md", " ".join(os.listdir(BATCHES))))
+        for n in have:
+            done |= set(batch_items(n))  # a batch already written is a judge's to answer, not to deal again
+        items = [it for it in load_items() if it["item"] not in done]
+        first = (have[-1] if have else 0) + 1
         for n in range(0, len(items), size):
-            with open(os.path.join(BATCHES, "batch-%02d.md" % (n // size + 1)), "w") as f:
+            with open(os.path.join(BATCHES, "batch-%02d.md" % (first + n // size)), "w") as f:
                 f.write("# Items\n\n" + "\n".join(show(it) for it in items[n:n + size]))
-        print((len(items) + size - 1) // size, "batches in", BATCHES)
+        print((len(items) + size - 1) // size, "new batches in", BATCHES, "from", first)
     elif what == "prompt":
         print(prompt(argv[1], int(argv[2])))
+    elif what == "check":
+        faults = check(argv[1], int(argv[2]), load_items())
+        print("\n".join(faults) if faults else "batch %s, %s: every item answered" % (argv[2], argv[1]))
+        sys.exit(1 if faults else 0)
     elif what == "doc":
         for p in marks.passages(argv[1]):
             print(p + "\n")

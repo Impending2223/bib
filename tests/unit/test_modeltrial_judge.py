@@ -60,3 +60,18 @@ def test_compare():
 def test_rules_text():
     t = judge.rules_text("HEAD")
     assert t.startswith("**C5 [") and "**C9 [" in t and "**C10 [" not in t
+
+
+def test_check_answers(tmp_path, monkeypatch):
+    monkeypatch.setattr(judge, "BATCHES", str(tmp_path))
+    items = [{"item": "E1", "kind": "entry"},
+             {"item": "S1", "kind": "same", "versions": [{"letter": "A"}, {"letter": "B"}, {"letter": "C"}]}]
+    (tmp_path / "batch-01.md").write_text("# Items\n\n## E1\n\nx\n\n## S1\n\ny\n")
+    head = "item\tq\tanswer\tnote\n"
+    rows = "E1\tact\tyes\t\nE1\tdate\tlooser\t\nE1\tfacts\tpartly\tsome\nE1\tone\tyes\t\n"
+    (tmp_path / "answers-opus-01.tsv").write_text(head + rows + "S1\tsame\tA C | B\t\n")
+    assert judge.check("opus", 1, items) == []
+    (tmp_path / "answers-opus-01.tsv").write_text(head + rows.replace("looser", "maybe") + "S1\tsame\tA | B\t\n")
+    faults = judge.check("opus", 1, items)
+    assert any("maybe" in f for f in faults) and any("S1 same" in f for f in faults)
+    assert judge.check("sonnet", 1, items) == ["no file " + str(tmp_path / "answers-sonnet-01.tsv")]
