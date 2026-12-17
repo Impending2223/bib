@@ -34,6 +34,7 @@ Decisions on the site's layout the owner approved, and the code that carries the
 ## The calendar's contents
 
 - A link in the calendar's contents (the grid of years, months and days on each calendar page, the index and the Outline drawer) to the year, month or day that comes first on its page goes to the top of that page, with no anchor. A link to any other year, month or day goes to its heading (the owner, Dec. 16, 2026). The README's links to the calendar's pages already go to each page's top. Code: `tools/bib/contents.py` STYLE 9, `tops()`, `to_top()`.
+- Not changed: the top bar's breadcrumb still sends a year to its first entry and a month to its heading, even where that year or month comes first on the page (the owner's ruling of Nov. 18, 2026, on the top bar's year). The owner's words of Dec. 16 speak of links "from a navigation tool", and the breadcrumb is one. Whether it should also go to the page's top is a question for the owner (`work/questions.md`).
 
 ## Read marks and the permalink
 

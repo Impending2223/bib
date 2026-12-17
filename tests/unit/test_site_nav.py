@@ -1,7 +1,14 @@
 """The site's navigation and Names links (the owner, Dec. 16, 2026): a contents link to the year, month or day first on
 its page goes to the page's top (contents.py, STYLE 9); a "Names:" link holds the name's characters with the name
-(build.Linker.names_markup; cjk.py, STYLE 3). The unread counts' links (readmarks.js, target) are checked in a
-browser, not here. On the fixture."""
+(build.Linker.names_markup; cjk.py, STYLE 3). The unread counts' links (readmarks.js, first, target and the
+panel's summary) are run in node where node is there, as test_maps.py runs vnmap.js. On the fixture."""
+import json
+import os
+import shutil
+import subprocess
+
+import pytest
+
 from bib import build, contents, store
 
 P1 = ('<nav class="toc" aria-label="Contents"><div id="tocCal" class="tocc">'
@@ -48,3 +55,65 @@ def test_a_names_link_holds_the_characters():
     got = lk.names_markup("Names: Mao Zedong 毛泽东, Wang Dongxing 汪东兴, Nitze.", "cal")
     assert "[[§nmx:names-m.html#mao-zedong|Mao Zedong 毛泽东]]" in got
     assert "Wang Dongxing 汪东兴," in got and "[[§nmx:" in got.split("汪东兴")[1]     # unlinked: as before
+
+
+# ---------------------------------------------------------------- the unread counts' links (readmarks.js, run in node)
+JS = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "tools", "bib",
+                  "readmarks.js")
+
+
+def _slice(js, start, end):
+    a = js.index(start)
+    return js[a:js.index(end, a)]
+
+
+def _run(tmp_path, body):
+    js = open(JS, encoding="utf-8").read()
+    code = ("var SRC, UNREAD, sum={}, total=null, PAGE=new Map();\n"
+            "function unread(id){ return UNREAD.has(id); }\n"
+            "function fmt(n){ return n.toLocaleString('en-US'); }\n"
+            "function root(src){ SRC=src; var document={querySelector:function(){ return src===null?null:"
+            "{getAttribute:function(){ return SRC; }}; }};\n"
+            + _slice(js, "var me=", "function eid") + " return ROOT; }\n"
+            "var ROOT='../';\n"
+            + _slice(js, "function first(h)", "// ----") + _slice(js, "function summary()", "// ----")
+            + "function A(attrs){ return {getAttribute:function(k){ return k in attrs?attrs[k]:null; }}; }\n"
+            "function H(ids,o){ o=o||{}; return {ids:new Set(ids), lis:new Map(o.lis||[]), via:new Map(o.via||[]),"
+            " rg:o.rg||null, el:o.el||null, n:o.n||0, ch:0}; }\n" + body)
+    p = tmp_path / "rm.js"
+    p.write_text(code, encoding="utf-8")
+    out = subprocess.run([shutil.which("node"), str(p)], capture_output=True, text=True, timeout=60)
+    assert out.returncode == 0, out.stderr
+    return json.loads(out.stdout)
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="node is not installed: the unread counts' links are not run")
+def test_unread_count_links_to_the_first_unread_entry(tmp_path):
+    """A count links to the first unread entry it counts: on this page by its li's id; else on the page its link goes
+    to, a person's ('key~id') or a thread's or place's ('t-id'); else the permalink resolver at the site's root."""
+    got = _run(tmp_path, r"""
+UNREAD=new Set(['b','c']);
+var nm=A({'data-rg':'nm:kennedy-jf','href':'names-k.html#kennedy-jf'}), th=A({'data-rg':'th:cuba','href':'th-cuba.html'});
+console.log(JSON.stringify([
+  target(H(['a','b','c'],{lis:[['b',{id:'kennedy-jf~b'}]]})),
+  target(H(['a','b'],{rg:'nm:kennedy-jf',el:nm})),
+  target(H(['a','c'],{rg:'th:cuba',el:th})),
+  target(H(['a','b'],{via:[['b',nm]]})),
+  target(H(['a','b'])),
+  target(H(['a'])),
+  root('../read/readmarks-abc.js'), root('read/readmarks-abc.js'), root(null)
+]));""")
+    assert got == ["#kennedy-jf~b", "names-k.html#kennedy-jf~b", "th-cuba.html#t-c", "names-k.html#kennedy-jf~b",
+                   "../e.html#b", "", "../", "", ""]
+
+
+@pytest.mark.skipif(not shutil.which("node"), reason="node is not installed: the unread counts' links are not run")
+def test_the_panels_link_is_escaped(tmp_path):
+    """The panel's count links to the first unread entry, the link's '&' and '"' escaped; none when none is unread."""
+    got = _run(tmp_path, r"""
+UNREAD=new Set(['x"&y']);
+total=H(['a','x"&y'],{n:1}); summary(); var one=sum.innerHTML;
+UNREAD=new Set(); total=H(['a'],{n:0}); summary();
+console.log(JSON.stringify([one, sum.innerHTML]));""")
+    assert got == ['Unread in the calendar: <a href="../e.html#x&quot;&amp;y"><b>1</b></a> of 2 entries.',
+                   "Unread in the calendar: <b>0</b> of 1 entries."]
