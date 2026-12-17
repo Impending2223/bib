@@ -78,7 +78,7 @@ def test_ownersample_leaves_out_joined_pairs_and_draws_by_question(tmp_path):
     assert got == dupetrial.ownersample(str(tmp_path))
 
 
-def test_routes_send_each_pair_one_way(tmp_path):
+def fixture(tmp_path):
     judge = tmp_path / "notes" / "dupes-trial" / "judge"
     judge.mkdir(parents=True)
     say = {"1": ("part", "distinct"), "2": ("unsure", "part"), "3": ("told", "told"), "4": ("same", "same"), "5": ("heard", "heard"),
@@ -90,6 +90,11 @@ def test_routes_send_each_pair_one_way(tmp_path):
             (judge / f"{who}-{n}.tsv").write_text("pair\tverdict\tquote\n")
     (judge / "splits.tsv").write_text("jpair\tsonnet\topus\tquestion\twhy\n1\tpart\tdistinct\ttwo-reported\tw\n2\tunsure\tpart\tfact\tw\n6\tdistinct\ttold\treport\tw\n")
     (judge / "links.tsv").write_text("jpair\tlinks\n" + "".join(f"{j}\t{'siblings' if j in ('4', '7') else ''}\n" for j in say))
+    return tmp_path
+
+
+def test_routes_send_each_pair_one_way(tmp_path):
+    fixture(tmp_path)
     dupetrial.AGREED, old = 3, dupetrial.AGREED
     try:
         r = dupetrial.routes(str(tmp_path))
@@ -97,3 +102,19 @@ def test_routes_send_each_pair_one_way(tmp_path):
         dupetrial.AGREED = old
     assert r["lookup"] == ["2"] and r["rejudge"] == ["1", "3", "5"]
     assert r["quest"][:2] == ["6", "4"] and len(r["quest"]) == 5 and not {"1", "2", "3", "5", "7"} & set(r["quest"][2:])
+
+
+def test_final_takes_the_owner_then_links_then_lookup_then_new_judging(tmp_path):
+    fixture(tmp_path)
+    t = tmp_path / "notes" / "dupes-trial"
+    (t / "owner").mkdir()
+    (t / "owner" / "answers.tsv").write_text("n\tjpair\tquestion\truling\tnote\nM1\t1\tmeeting\town\t\n")
+    (t / "rejudge" / "main-1").mkdir(parents=True)
+    (t / "rejudge" / "main-1" / "verdicts.tsv").write_text("pair\tverdict\taccount\tquote\n1\titem\tno\tq\n3\tnames\t\tq\n5\titem\tyes\tq\n")
+    dupetrial.AGREED, old = 3, dupetrial.AGREED
+    try:
+        f = dupetrial.final(str(tmp_path))
+    finally:
+        dupetrial.AGREED = old
+    assert f["1"] == ("no", "owner") and f["3"] == ("no", "new judging") and f["5"] == ("dup", "new judging")
+    assert f["2"] == ("open", "FRUS lookup") and f["7"] == ("no", "joined by a field") and f["6"] == ("open", "owner, waiting")

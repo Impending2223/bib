@@ -20,6 +20,7 @@ measures 1 and 3; the owner's order of Dec. 16, 2026). Reads only; writes only w
    counted; the lists' spans do not meet.
 6. judgelinks: `jpair links` for every pair of the judges' key, from links() (STYLE 7).
 8. routes: `route jpair` for every pair STYLE 9 sends to the FRUS lookup, the owner's questionnaire or the new judging.
+11. tally: the count of duplicates per patch (STYLE 10), with the entries each patch wrote, and the sample's line.
 10. questpage OUT: the owner's questionnaire (STYLE 9) as a page, and quest.tsv beside it.
 9. prep OUTDIR: the sheets for STYLE 9's lookup, the calibration and the new judging (see prep()).
 7. ownerpage OUT: the owner's sample of the two questions the judges split on (STYLE 8), as a page: OUT, and
@@ -517,6 +518,77 @@ def prep(outdir, root=".", main_parts=6):
     return r
 
 
+# STYLE 10: the trial's count of duplicates (README, measure 1), from every verdict in hand: the owner's own answers
+# first; a pair joined by part_of or follows is no duplicate (the owner, Dec. 16), save the 11 sent to the owner; the FRUS
+# lookup; the new judging under the owner's rules (STYLE 9); else the two first judges where they agree. A pair still
+# with the owner, or ruled `unsure`, is "open". Duplicates: `same`, `part`, `told`, `item`, `tells` (and the owner's
+# "item", "tells", "dup").
+DUPS = ("same", "part", "told", "item", "tells", "dup")
+
+
+def final(root="."):
+    """{jpair: (status, source)}: status "dup", "no" or "open"; source the verdict it rests on."""
+    tdir = os.path.join(root, "notes", "dupes-trial")
+    rows = lambda f: [r for r in csv.DictReader(open(f), delimiter="\t") if (r.get("pair") or r.get("jpair") or "").isdigit()] if os.path.exists(f) else []
+    owner = {}
+    for name in ("answers.tsv", "quest-answers.tsv"):
+        for r in rows(os.path.join(tdir, "owner", name)):
+            owner[r["jpair"]] = r["ruling"] or ("item" if r["n"] == "M18" else "")   # M18: M11's answer (owner, Dec. 17)
+    new = {r["pair"]: r["verdict"] for k in range(1, 7) for r in rows(os.path.join(tdir, "rejudge", f"main-{k}", "verdicts.tsv"))}
+    look = {r["pair"]: r["verdict"] for r in rows(os.path.join(tdir, "lookup", "verdicts.tsv"))}
+    joined = {r["jpair"] for r in csv.DictReader(open(os.path.join(tdir, "judge", "links.tsv")), delimiter="\t") if r["links"]}
+    r, v, out = routes(root), verdicts_all(root), {}
+    quest = set(r["quest"]) - set(r["quest"][-AGREED:])        # the agreed pairs are a check, settled by the judges
+    st = lambda x: "dup" if x in DUPS else "open" if x in ("unsure", "cant", "") else "no"
+    for j in v:
+        if j in owner and owner[j]:
+            out[j] = (st(owner[j]), "owner")
+        elif j in quest:
+            out[j] = ("open", "owner, waiting")
+        elif j in joined:
+            out[j] = ("no", "joined by a field")
+        elif j in r["lookup"]:
+            out[j] = (st(look.get(j, "")), "FRUS lookup")
+        elif j in r["rejudge"]:
+            out[j] = (st(new.get(j, "")), "new judging")
+        else:
+            s, o = (v[j].get(w, ("",))[0] for w in ("sonnet", "opus"))
+            out[j] = (st(s), "first judges") if (s in DUPS) == (o in DUPS) else ("open", "first judges split")
+    return out
+
+
+def entries_written(root="."):
+    """{label: number of calendar entries the patch adds}."""
+    import yaml
+    pdir, out = os.path.join(root, "notes", "dupes-trial", "patches"), {}
+    for f in sorted(os.listdir(pdir)):
+        if f.endswith(".yaml"):
+            ops = (yaml.safe_load(open(os.path.join(pdir, f))) or {}).get("ops") or []
+            out[f[:-5]] = sum(1 for op in ops if isinstance(op, dict) and "add" in op and
+                              str(((op["add"] or {}).get("entry") or {}).get("id", "")).startswith("cal."))
+    return out
+
+
+def tally(root="."):
+    """Rows (label, entries, dup, open, per 100 entries) for each patch, from the raised pairs, and the sample's line."""
+    fin, labels = final(root), {}
+    for b in ("s1", "s2"):
+        for r in csv.DictReader(open(os.path.join(root, SCREEN, f"key-{b}.tsv")), delimiter="\t"):
+            labels.setdefault((b, r["pair"]), set()).add(r["label"])
+    count, sample = {}, {"dup": 0, "no": 0, "open": 0}
+    for r in csv.DictReader(open(os.path.join(root, SCREEN, "key-judge.tsv")), delimiter="\t"):
+        status = fin[r["jpair"]][0]
+        if r["drawn"] == "sample":
+            sample[status] += 1
+            continue
+        for lab in labels[(r["batch"], r["screen_pair"])]:
+            c = count.setdefault(lab, {"dup": 0, "no": 0, "open": 0})
+            c[status] += 1
+    n = entries_written(root)
+    out = [(lab, n.get(lab, 0), c["dup"], c["open"], round(100 * c["dup"] / n[lab], 1) if n.get(lab) else 0) for lab, c in sorted(count.items())]
+    return out, sample
+
+
 def main(argv):
     if argv[:1] == ["pairs"] and len(argv) == 4:
         w = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
@@ -530,6 +602,9 @@ def main(argv):
         sys.stdout.write("jpair\tlinks\n" + "".join(f"{j}\t{k}\n" for j, k in judgelinks()))
     elif argv[:1] == ["ownerpage"] and len(argv) == 2:
         print(f"{len(ownerpage(argv[1]))} pairs in {argv[1]}")
+    elif argv[:1] == ["tally"] and len(argv) == 1:
+        rows, sample = tally()
+        print("label\tentries\tdup\topen\tper100\n" + "".join("\t".join(map(str, r)) + "\n" for r in rows) + f"sample of the screen's distinct pairs: {sample}")
     elif argv[:1] == ["questpage"] and len(argv) == 2:
         print(f"{len(questpage(argv[1]))} pairs in {argv[1]}")
     elif argv[:1] == ["prep"] and len(argv) == 2:
