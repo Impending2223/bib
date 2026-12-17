@@ -47,6 +47,7 @@
   name: Agra
   zone: Asia/Kolkata
   in: in
+  region: uttar-pradesh
 - key: ai-tu
   name: Ái Tử
   zone: Asia/Ho_Chi_Minh
@@ -219,6 +220,11 @@
   name: Andersonville, Ga.
   zone: America/New_York
   st: GA
+- key: andhra-pradesh
+  name: Andhra Pradesh
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: andrews
   name: Andrews, Md.
   zone: America/New_York
@@ -353,6 +359,11 @@
   name: Aspen
   zone: America/Denver
   st: CO
+- key: assam
+  name: Assam
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: aswan
   name: Aswan
   zone: Africa/Cairo
@@ -389,6 +400,7 @@
   name: Augsburg
   zone: Europe/Berlin
   in: de
+  region: bavaria
 - key: augusta
   name: Augusta, Me.
   zone: America/New_York
@@ -449,6 +461,7 @@
   name: Babelsberg
   zone: Europe/Berlin
   in: ddr
+  region: bezirk-potsdam
 - key: bac-giang
   name: Bắc Giang
   zone: Asia/Bangkok
@@ -465,6 +478,11 @@
   name: Badaling
   zone: Asia/Shanghai
   in: prc
+- key: baden-wurttemberg
+  name: Baden-Württemberg
+  zone: Europe/Berlin
+  in: de
+  kind: region
 - key: baghdad
   name: Baghdad
   zone: Asia/Baghdad
@@ -561,6 +579,7 @@
   name: Bangalore
   zone: Asia/Kolkata
   in: in
+  region: karnataka
 - key: bangkok
   name: Bangkok
   zone: Asia/Bangkok
@@ -670,6 +689,11 @@
   name: Bàu Nâu
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: bavaria
+  name: Bavaria
+  zone: Europe/Berlin
+  in: de
+  kind: region
 - key: bay-city-mi
   name: Bay City, Mich.
   zone: America/Detroit
@@ -828,6 +852,76 @@
   name: Beverly Hills, Cal.
   zone: America/Los_Angeles
   st: CA
+- key: bezirk-cottbus
+  name: Bezirk Cottbus
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: bezirk-dresden
+  name: Bezirk Dresden
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: bezirk-erfurt
+  name: Bezirk Erfurt
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: bezirk-frankfurt-oder
+  name: Bezirk Frankfurt (Oder)
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: bezirk-gera
+  name: Bezirk Gera
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: bezirk-halle
+  name: Bezirk Halle
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: bezirk-karl-marx-stadt
+  name: Bezirk Karl-Marx-Stadt
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: bezirk-leipzig
+  name: Bezirk Leipzig
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: bezirk-magdeburg
+  name: Bezirk Magdeburg
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: bezirk-neubrandenburg
+  name: Bezirk Neubrandenburg
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: bezirk-potsdam
+  name: Bezirk Potsdam
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: bezirk-rostock
+  name: Bezirk Rostock
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: bezirk-schwerin
+  name: Bezirk Schwerin
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: bezirk-suhl
+  name: Bezirk Suhl
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
 - key: bien-hoa
   name: Biên Hòa
   zone: Asia/Ho_Chi_Minh
@@ -852,6 +946,11 @@
   name: Big Sur, Cal.
   zone: America/Los_Angeles
   st: CA
+- key: bihar
+  name: Bihar
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: bijie
   name: Bijie
   zone: Asia/Shanghai
@@ -1010,6 +1109,16 @@
   name: Bombay
   zone: Asia/Kolkata
   in: in
+  region:
+    - key: bombay-state
+      until: '1960-04-30'
+    - key: maharashtra
+      from: '1960-05-01'
+- key: bombay-state
+  name: Bombay State
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: bong-son
   name: Bồng Sơn
   zone: Asia/Ho_Chi_Minh
@@ -1022,6 +1131,7 @@
   name: Bonn
   zone: Europe/Berlin
   in: de
+  region: north-rhine-westphalia
 - key: boston
   name: Boston
   zone: America/New_York
@@ -1038,6 +1148,11 @@
   name: Boyan
   zone: Asia/Shanghai
   in: prc
+- key: brandenburg
+  name: Brandenburg
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
 - key: brasilia
   name: Brasília
   zone: America/Sao_Paulo
@@ -1195,6 +1310,7 @@
   name: Calcutta
   zone: Asia/Kolkata
   in: in
+  region: west-bengal
 - key: calico-rock
   name: Calico Rock, Ark.
   zone: America/Chicago
@@ -1664,6 +1780,7 @@
   name: Chushul
   zone: Asia/Kolkata
   in: in
+  region: jammu-and-kashmir
 - key: chuxiong
   name: Chuxiong
   zone: Asia/Shanghai
@@ -2170,6 +2287,7 @@
   name: Dhola
   zone: Asia/Kolkata
   in: in
+  region: nefa
 - key: di-linh
   name: Di Linh
   zone: Asia/Ho_Chi_Minh
@@ -2324,6 +2442,7 @@
   name: Dresden
   zone: Europe/Berlin
   in: ddr
+  region: bezirk-dresden
 - key: dry-tortugas
   name: the Dry Tortugas
   zone: America/New_York
@@ -2489,6 +2608,7 @@
   name: Erfurt
   zone: Europe/Berlin
   in: ddr
+  region: bezirk-erfurt
 - key: erie
   name: Erie
   zone: America/New_York
@@ -2717,6 +2837,7 @@
   name: Frankfurt
   zone: Europe/Berlin
   in: de
+  region: hesse
 - key: franklin-park-il
   name: Franklin Park, Ill.
   zone: America/Chicago
@@ -2837,6 +2958,7 @@
   name: Gauhati
   zone: Asia/Kolkata
   in: in
+  region: assam
 - key: gaza
   name: Gaza
   zone: Asia/Gaza
@@ -3143,6 +3265,11 @@
   name: Guizhou
   zone: Asia/Shanghai
   in: prc
+- key: gujarat
+  name: Gujarat
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: gulangyu
   name: Gulangyu
   zone: Asia/Shanghai
@@ -3317,6 +3444,11 @@
   name: Hartford
   zone: America/New_York
   st: CT
+- key: haryana
+  name: Haryana
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: hastings-ne
   name: Hastings, Neb.
   zone: America/Chicago
@@ -3374,6 +3506,7 @@
   name: Heidelberg
   zone: Europe/Berlin
   in: de
+  region: baden-wurttemberg
 - key: heilongjiang
   name: Heilongjiang
   zone: Asia/Shanghai
@@ -3442,6 +3575,11 @@
   name: Hershey, Pa.
   zone: America/New_York
   st: PA
+- key: hesse
+  name: Hesse
+  zone: Europe/Berlin
+  in: de
+  kind: region
 - key: hexi-corridor
   name: Hexi Corridor
   zone: Asia/Shanghai
@@ -3502,6 +3640,11 @@
   name: Hillsboro, N.H.
   zone: America/New_York
   st: NH
+- key: himachal-pradesh
+  name: Himachal Pradesh
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: hinds-county-ms
   name: Hinds County, Miss.
   zone: America/Chicago
@@ -3966,6 +4109,11 @@
   name: Jakarta
   zone: Asia/Jakarta
   in: id
+- key: jammu-and-kashmir
+  name: Jammu and Kashmir
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: jefferson-county-al
   name: Jefferson County, Ala.
   zone: America/Chicago
@@ -4280,6 +4428,7 @@
   name: Kalimpong
   zone: Asia/Kolkata
   in: in
+  region: west-bengal
 - key: kalinin
   name: Kalinin
   zone: Europe/Moscow
@@ -4332,6 +4481,14 @@
   name: Karlovy Vary
   zone: Europe/Prague
   in: cs
+- key: karnataka
+  name: Karnataka
+  zone: Asia/Kolkata
+  in: in
+  kind: region
+  names:
+    - name: Mysore State
+      until: '1973-10-31'
 - key: kasai
   name: Kasai
   zone: Africa/Lubumbashi
@@ -4389,6 +4546,11 @@
   name: Kép
   zone: Asia/Bangkok
   in: drv
+- key: kerala
+  name: Kerala
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: kerhonkson
   name: Kerhonkson, N.Y.
   zone: America/New_York
@@ -4449,6 +4611,7 @@
   name: Kiel
   zone: Europe/Berlin
   in: de
+  region: schleswig-holstein
 - key: kien-hoa
   name: Kiến Hòa province
   zone: Asia/Ho_Chi_Minh
@@ -4529,6 +4692,7 @@
   name: Kottayam
   zone: Asia/Kolkata
   in: in
+  region: kerala
 - key: koulikoro
   name: Koulikoro
   zone: Africa/Bamako
@@ -4609,6 +4773,7 @@
   name: Ladakh
   zone: Asia/Kolkata
   in: in
+  region: jammu-and-kashmir
 - key: laershan
   name: Laershan
   zone: Asia/Shanghai
@@ -4776,6 +4941,7 @@
   name: Leipzig
   zone: Europe/Berlin
   in: ddr
+  region: bezirk-leipzig
 - key: leishan
   name: Leishan
   zone: Asia/Shanghai
@@ -5149,6 +5315,11 @@
   name: Louisville
   zone: America/Kentucky/Louisville
   st: KY
+- key: lower-saxony
+  name: Lower Saxony
+  zone: Europe/Berlin
+  in: de
+  kind: region
 - key: lowndes-county-al
   name: Lowndes County, Ala.
   zone: America/Chicago
@@ -5270,6 +5441,11 @@
   name: Madera, Cal.
   zone: America/Los_Angeles
   st: CA
+- key: madhya-pradesh
+  name: Madhya Pradesh
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: madison
   name: Madison
   zone: America/Chicago
@@ -5294,6 +5470,11 @@
   name: Maguan
   zone: Asia/Shanghai
   in: prc
+- key: maharashtra
+  name: Maharashtra
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: maine
   name: Maine
   zone: America/New_York
@@ -5360,6 +5541,11 @@
   name: Manila
   zone: Asia/Manila
   in: ph
+- key: manipur
+  name: Manipur
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: manokwari
   name: Manokwari
   zone: Asia/Jayapura
@@ -5396,6 +5582,7 @@
   name: Marienborn
   zone: Europe/Berlin
   in: ddr
+  region: bezirk-magdeburg
 - key: marietta-ga
   name: Marietta, Ga.
   zone: America/New_York
@@ -5494,10 +5681,20 @@
   name: Mê Pu
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: mecklenburg
+  name: Mecklenburg
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
 - key: medan
   name: Medan
   zone: Asia/Jakarta
   in: id
+- key: meghalaya
+  name: Meghalaya
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: meishan
   name: Meishan
   zone: Asia/Shanghai
@@ -5910,6 +6107,11 @@
   name: Nà Niêu
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: nagaland
+  name: Nagaland
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: nairobi
   name: Nairobi
   zone: Africa/Nairobi
@@ -6051,6 +6253,11 @@
   name: Nebraska City
   zone: America/Chicago
   st: NE
+- key: nefa
+  name: the North-East Frontier Agency
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: neijiang
   name: Neijiang
   zone: Asia/Shanghai
@@ -6253,6 +6460,11 @@
   name: North Miami Beach, Fla.
   zone: America/New_York
   st: FL
+- key: north-rhine-westphalia
+  name: North Rhine-Westphalia
+  zone: Europe/Berlin
+  in: de
+  kind: region
 - key: north-tonawanda
   name: North Tonawanda, N.Y.
   zone: America/New_York
@@ -6422,6 +6634,11 @@
   name: Oregon, Ill.
   zone: America/Chicago
   st: IL
+- key: orissa
+  name: Orissa
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: orlando
   name: Orlando
   zone: America/New_York
@@ -6545,6 +6762,7 @@
   name: Pandu
   zone: Asia/Kolkata
   in: in
+  region: assam
 - key: panjin
   name: Panjin
   zone: Asia/Shanghai
@@ -6591,6 +6809,7 @@
   name: Patna
   zone: Asia/Kolkata
   in: in
+  region: bihar
 - key: paulis
   name: Paulis
   zone: Africa/Lubumbashi
@@ -6944,6 +7163,7 @@
   name: Potsdam
   zone: Europe/Berlin
   in: ddr
+  region: bezirk-potsdam
 - key: pottsville
   name: Pottsville, Pa.
   zone: America/New_York
@@ -7020,6 +7240,11 @@
   name: Puning
   zone: Asia/Shanghai
   in: prc
+- key: punjab-india
+  name: Punjab
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: punta-del-este
   name: Punta del Este
   zone: America/Montevideo
@@ -7214,6 +7439,11 @@
   name: Rainelle, W. Va.
   zone: America/New_York
   st: WV
+- key: rajasthan
+  name: Rajasthan
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: raleigh
   name: Raleigh
   zone: America/New_York
@@ -7294,6 +7524,11 @@
   name: Reykjavik
   zone: Atlantic/Reykjavik
   in: is
+- key: rhineland-palatinate
+  name: Rhineland-Palatinate
+  zone: Europe/Berlin
+  in: de
+  kind: region
 - key: rhinelander
   name: Rhinelander, Wis.
   zone: America/Chicago
@@ -7307,6 +7542,7 @@
   name: Rhöndorf
   zone: Europe/Berlin
   in: de
+  region: north-rhine-westphalia
 - key: richmond
   name: Richmond
   zone: America/New_York
@@ -7411,6 +7647,7 @@
   name: Rostock
   zone: Europe/Berlin
   in: ddr
+  region: bezirk-rostock
 - key: rotterdam
   name: Rotterdam
   zone: Europe/Amsterdam
@@ -7460,6 +7697,11 @@
   name: Sa Thầy
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: saarland
+  name: the Saarland
+  zone: Europe/Berlin
+  in: de
+  kind: region
 - key: sacramento
   name: Sacramento
   zone: America/Los_Angeles
@@ -7659,6 +7901,7 @@
   name: Sarnath
   zone: Asia/Kolkata
   in: in
+  region: uttar-pradesh
 - key: sasebo
   name: Sasebo
   zone: Asia/Tokyo
@@ -7671,6 +7914,16 @@
   name: Savannakhet
   zone: Asia/Vientiane
   in: la
+- key: saxony
+  name: Saxony
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
+- key: saxony-anhalt
+  name: Saxony-Anhalt
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
 - key: sayaboury
   name: Sayaboury
   zone: Asia/Vientiane
@@ -7683,6 +7936,11 @@
   name: Schenectady
   zone: America/New_York
   st: NY
+- key: schleswig-holstein
+  name: Schleswig-Holstein
+  zone: Europe/Berlin
+  in: de
+  kind: region
 - key: scottsdale
   name: Scottsdale
   zone: America/Phoenix
@@ -8078,6 +8336,7 @@
   name: Srinagar
   zone: Asia/Kolkata
   in: in
+  region: jammu-and-kashmir
 - key: st-augustine
   name: St. Augustine
   zone: America/New_York
@@ -8162,6 +8421,7 @@
   name: Stuttgart
   zone: Europe/Berlin
   in: de
+  region: baden-wurttemberg
 - key: stuttgart-ar
   name: Stuttgart, Ark.
   zone: America/Chicago
@@ -8343,6 +8603,14 @@
   name: Tam Tanh
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: tamil-nadu
+  name: Tamil Nadu
+  zone: Asia/Kolkata
+  in: in
+  kind: region
+  names:
+    - name: Madras State
+      until: '1969-01-13'
 - key: tampa
   name: Tampa
   zone: America/New_York
@@ -8535,6 +8803,7 @@
   name: the Thag La
   zone: Asia/Kolkata
   in: in
+  region: nefa
 - key: thakhek
   name: Thakhek
   zone: Asia/Vientiane
@@ -8599,6 +8868,11 @@
   name: Thuận Ninh
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: thuringia
+  name: Thuringia
+  zone: Europe/Berlin
+  in: ddr
+  kind: region
 - key: tiandeng-county
   name: Tiandeng county
   zone: Asia/Shanghai
@@ -8751,6 +9025,11 @@
   name: Trenton
   zone: America/New_York
   st: NJ
+- key: tripura
+  name: Tripura
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: troy-ny
   name: Troy, N.Y.
   zone: America/New_York
@@ -8875,6 +9154,11 @@
   name: Utica
   zone: America/New_York
   st: NY
+- key: uttar-pradesh
+  name: Uttar Pradesh
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: uvalde
   name: Uvalde, Tex.
   zone: America/Chicago
@@ -8948,6 +9232,11 @@
   name: Việt An
   zone: Asia/Ho_Chi_Minh
   in: rvn
+- key: viet-bac
+  name: Việt Bắc
+  zone: Asia/Bangkok
+  in: drv
+  kind: region
 - key: viet-tri
   name: Việt Trì
   zone: Asia/Bangkok
@@ -9171,6 +9460,11 @@
   name: Wenzhou
   zone: Asia/Shanghai
   in: prc
+- key: west-bengal
+  name: West Bengal
+  zone: Asia/Kolkata
+  in: in
+  kind: region
 - key: west-berlin
   name: West Berlin
   zone: Europe/Berlin
@@ -9236,6 +9530,7 @@
   name: Wiesbaden
   zone: Europe/Berlin
   in: de
+  region: hesse
 - key: wilcox-county-al
   name: Wilcox County, Ala.
   zone: America/Chicago

@@ -17,7 +17,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v22/d376: 1, 2, 3'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d81: 1, 2'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt14/pdf/GPO-CRECB-1964-pt14-1-2.pdf#page=62: 1'
-    tags: [name:ohira-masayoshi, name:ball-george-w, name:kennedy-john-f, name:ikeda-hayato, name:rusk-dean]
+    tags: [name:ohira-masayoshi, name:ball-george-w, name:kennedy-john-f, name:ikeda-hayato, name:rusk-dean, a:place:washington, a:polity:jp]
     short: Ōhira on the equalization tax
   - id: cal.1963-08-01.economy
     when: Aug. 1
@@ -49,7 +49,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 858: 1, 2'
         - 'via w.branch-parting-the-waters 858 n.3: 1'
-    tags: [name:king-martin-luther-jr, name:odell-jack-h, state:ga]
+    tags: [name:king-martin-luther-jr, name:odell-jack-h, state:ga, a:place:georgia, a:place:chicago]
     time_range:
       - 1963-08-01T13:00Z
       - 1963-08-01T22:00Z
@@ -77,7 +77,7 @@ entries:
       title: Commentary
       text:
         - 'Chiang Kai-shek (Sept. 11, 1963, by Chiang Ching-kuo to Kennedy): he admires Kennedy''s foresight in predicting "in a recent speech" that "by 1970" the Chinese Communists could become "a much greater menace" ([FRUS 1961–63, XXII: Northeast Asia, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v22/d186), 387, ¶2d; the editors'' note 2 names this press conference).'
-    tags: [name:kennedy-john-f]
+    tags: [name:kennedy-john-f, a:polity:prc]
     aliases: [cal.1963-08-01.latin-america]
   - id: cal.1963-08-01.soviet-union
     when: Aug. 1
@@ -93,7 +93,7 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 I, 1143–44: 1'
         - 'via x.1963-08-01.presidium-protocol-108: 1, 2'
         - 'w.prezidium-tsk-kpss-1954 III, 555: ?'
-    tags: [name:khrushchev-nikita-s]
+    tags: [name:khrushchev-nikita-s, a:place:moscow]
   - id: cal.1963-08-01.china-leadership
     when: Aug. 1–2
     date: '1963-08-01'
@@ -116,7 +116,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 366: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 292: 2'
         - 'w.chen-yi-nianpu 979: ?'
-    tags: [polity:prc, polity:jp, name:zhou-enlai]
+    tags: [polity:prc, polity:jp, name:zhou-enlai, a:place:peking, a:place:hiroshima]
     time_range:
       - 1963-08-01T04:00Z
       - 1963-08-01T10:00Z
@@ -138,7 +138,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 366: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 292: 2'
         - 'w.chen-yi-nianpu 979: ?'
-    tags: [polity:prc, polity:jp, name:zhou-enlai]
+    tags: [polity:prc, polity:jp, name:zhou-enlai, a:place:peking, a:polity:jp]
     time_range:
       - 1963-08-01T04:00Z
       - 1963-08-01T10:00Z
@@ -159,7 +159,7 @@ entries:
       c: 180b6b18
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 293: all'
-    tags: [polity:prc, polity:af]
+    tags: [polity:prc, polity:af, a:polity:prc, a:polity:af, a:place:kabul]
   - id: cal.1963-08-01.china-leadership-4
     when: Aug. 1
     date: '1963-08-01'
@@ -170,7 +170,7 @@ entries:
       c: 08a23ef8
       rows:
         - 'w.jianguo-yilai-mao-zedong XVII, 25: all'
-    tags: [polity:prc, name:mao-zedong, vis:only:prc]
+    tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:nanjing, a:place:shanghai]
   - id: cal.1963-08-01.china-leadership-5
     when: Aug. 1
     date: '1963-08-01'
@@ -186,7 +186,7 @@ entries:
         - 'w.yang-shangkun-riji II, 303: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1768: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 286: ?'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:kurahara-korehito, name:yang-shangkun]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, name:kurahara-korehito, name:yang-shangkun, a:place:peking, a:place:fujian]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-01.china-leadership-6
     when: Aug. 1
@@ -196,7 +196,7 @@ entries:
       - cal.1963-08-01.china-leadership-3
     c: Chen Yi 陈毅 speaks at the reception of Hans Keller, the Swiss Ambassador, for Switzerland's national day; Swiss neutrality useful in world affairs.
     n: '[[w.chen-yi-nianpu]], 979. The words: 下午 (979). The order: after [[cal.1963-08-01.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 979, its order on the page). Names: Chen Yi.'
-    tags: [polity:prc, polity:ch, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:ch, name:chen-yi, ok:fields-place, a:polity:ch]
     time_range:
       - 1963-08-01T04:00Z
       - 1963-08-01T10:00Z
@@ -211,7 +211,7 @@ entries:
       - cal.1963-08-01.china-leadership-6
     c: Peking 北京, the Great Hall of the People 人民大会堂. Chen Yi 陈毅 at the reception of Luo Ruiqing 罗瑞卿, Vice-Premier and Chief of the General Staff, for the PLA's thirty-sixth anniversary.
     n: '[[w.chen-yi-nianpu]], 979. The words: 晚上 (979). The order: after [[cal.1963-08-01.china-leadership-6]], the parts of the day on the page, the afternoon and then the evening ([[w.chen-yi-nianpu]], 979). Names: Chen Yi, Luo Ruiqing.'
-    tags: [polity:prc, name:chen-yi, name:luo-ruiqing]
+    tags: [polity:prc, name:chen-yi, name:luo-ruiqing, a:place:peking]
     time_range:
       - 1963-08-01T11:00Z
       - 1963-08-01T14:00Z
@@ -226,7 +226,7 @@ entries:
       - cal.1963-08-01.china-leadership-7
     c: Chen Yi 陈毅, with Mao Zedong 毛泽东 and others, sees the Shenyang units' Anti-Enemy Drama Troupe 沈阳部队抗敌话剧团 in the play *Lei Feng* 《雷锋》.
     n: '[[w.chen-yi-nianpu]], 979. The words: 晚上 (979). The order: after [[cal.1963-08-01.china-leadership-7]], the printed order alone ([[w.chen-yi-nianpu]], 979, its order on the page). Names: Chen Yi, Mao Zedong.'
-    tags: [polity:prc, name:chen-yi, name:mao-zedong, ok:fields-place]
+    tags: [polity:prc, name:chen-yi, name:mao-zedong, ok:fields-place, a:place:shenyang]
     time_range:
       - 1963-08-01T11:00Z
       - 1963-08-01T14:00Z
@@ -239,7 +239,7 @@ entries:
     thread: africa
     c: 'Stevenson to the Security Council: the United States to end the sale of all military equipment to South Africa by the end of the year (Check the words).'
     n: '[FRUS 1961–63, XXI, doc. 411](https://history.state.gov/historicaldocuments/frus1961-63v21/d411). To check: [[w.noer-cold-war-and-black]]; [[w.borstelmann-cold-war-and-the]]; [[w.irwin-gordian-knot]]; [[w.martin-adlai-stevenson-and-the]]. See [[cal.1962-11-06.africa]]. Names: Stevenson.'
-    tags: [name:stevenson-adlai-e]
+    tags: [name:stevenson-adlai-e, a:polity:us, a:polity:za]
     time_range:
       - 1963-08-02T13:00Z
       - 1963-08-02T21:00Z
@@ -278,7 +278,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 864: 1, 2'
         - 'via w.branch-parting-the-waters 864 n.5: 1'
-    tags: [name:moore-william-l, state:al]
+    tags: [name:moore-william-l, state:al, a:place:gadsden-al, a:place:chicago, a:place:torrance, a:place:athens-ga]
   - id: cal.1963-08-02.defense
     when: Aug. 2
     date: '1963-08-02'
@@ -343,7 +343,7 @@ entries:
       c: 534ce6ce
       rows:
         - 'w.yang-shangkun-riji II, 303: all'
-    tags: [polity:prc, vis:only:prc, name:wang-yuming, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:wang-yuming, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-01T22:00Z
       - 1963-08-02T04:00Z
@@ -360,7 +360,7 @@ entries:
       c: 74d021a1
       rows:
         - 'w.yang-shangkun-riji II, 303: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-02T04:00Z
       - 1963-08-02T10:00Z
@@ -377,7 +377,7 @@ entries:
       c: 8272d79f
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1768: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:polity:prc]
   - id: cal.1963-08-02.china-leadership-5
     when: Aug. 2
     date: '1963-08-02'
@@ -389,7 +389,7 @@ entries:
       c: eb0d884d
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 286: all'
-    tags: [polity:prc, name:peng-zhen, name:chen-yi, vis:only:prc]
+    tags: [polity:prc, name:peng-zhen, name:chen-yi, vis:only:prc, a:place:peking, a:place:moscow]
     time_range:
       - 1963-08-02T04:00Z
       - 1963-08-02T10:00Z
@@ -404,7 +404,7 @@ entries:
     thread: china-leadership
     c: Zhu De 朱德 returns from Beidaihe 北戴河 to Peking 北京.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1881. Names: Zhu De.'
-    tags: [polity:prc, name:zhu-de]
+    tags: [polity:prc, name:zhu-de, a:place:beidaihe, a:place:peking]
   - id: cal.1963-08-02.china-leadership-7
     when: Aug. 2
     date: '1963-08-02'
@@ -412,7 +412,7 @@ entries:
     thread: china-polemic
     c: 'Wujiahuayuan 吴家花园, Peking 北京. At the gate, Peng Dehuai 彭德怀 to the sentry: have they read the papers? The three-power meeting the Soviet Union called attacks China; since the Twenty-second Congress Khrushchev 赫鲁晓夫 has done many bad things, more than ten, counting them on his fingers; he sells out China and the socialist countries.'
     n: '[[w.peng-dehuai-nianpu]], 779. The words: 晚上 (779). Made public: 1998. Names: Peng Dehuai, Khrushchev.'
-    tags: [polity:prc, vis:only:prc, name:peng-dehuai, name:khrushchev-nikita-s]
+    tags: [polity:prc, vis:only:prc, name:peng-dehuai, name:khrushchev-nikita-s, a:place:peking, a:polity:ussr, a:polity:prc]
     time_range:
       - 1963-08-02T11:00Z
       - 1963-08-02T14:00Z
@@ -436,7 +436,7 @@ entries:
       c: dffbb2c7
       rows:
         - 'w.poole-joint-chiefs-of-staff 211: all'
-    tags: [name:taylor-maxwell, name:mcnamara-robert-s]
+    tags: [name:taylor-maxwell, name:mcnamara-robert-s, a:place:stuttgart]
     time_range:
       - 1963-08-03T08:00Z
       - 1963-08-03T16:00Z
@@ -480,7 +480,7 @@ entries:
       c: 574a89e3
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 630: all'
-    tags: [polity:prc]
+    tags: [polity:prc, a:place:moscow]
   - id: cal.1963-08-03.china-leadership-2
     when: Aug. 3
     date: '1963-08-03'
@@ -496,7 +496,7 @@ entries:
         - 'w.yang-shangkun-riji II, 303: 1'
         - 'w.deng-xiaoping-nianpu-1904 III, 1768: ?'
         - 'w.mao-zedong-zhuan V, ch. 71 and n.19: 2'
-    tags: [polity:prc, vis:only:prc, name:kurahara-korehito, name:yang-shangkun, name:deng-xiaoping]
+    tags: [polity:prc, vis:only:prc, name:kurahara-korehito, name:yang-shangkun, name:deng-xiaoping, a:place:peking, a:place:fujian, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-03.china-leadership-3
     when: Aug. 3
@@ -509,7 +509,7 @@ entries:
       c: e8b68451
       rows:
         - 'w.yang-shangkun-riji II, 303: all'
-    tags: [polity:prc, vis:only:prc, name:kong-yuan, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:kong-yuan, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-03T14:00Z
       - 1963-08-03T16:00Z
@@ -548,6 +548,7 @@ entries:
       rows:
         - 'w.asselin-hanois-road-to-the 159: all'
         - 'via x.1963-08-04.nhan-dan-4-august-1963: all'
+    tags: [a:place:hanoi, a:place:peking, a:polity:ussr]
     time_range:
       - 1963-08-03T22:00Z
       - 1963-08-04T01:00Z
@@ -585,7 +586,7 @@ entries:
     also: [china-foreign]
     c: 'Mao, reading Zhou Enlai''s Aug. 3 submission of the State Council Foreign Affairs Office''s paper of Aug. 2 on backing the American Black struggle against racial discrimination, tells Zhou''s secretary Pu Shouchang to turn its appendix, "The American race question in brief and the Black struggle now," into a statement: China has promised the Black leader Robert F. Williams a public statement of support.'
     n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 4 or 5, 1963 (and n. 53). Made public: 2013. To check: the Foreign Affairs Office report of Aug. 2, 1963. Names: Mao Zedong, Zhou Enlai, Pu Shouchang, Robert F. Williams.'
-    tags: [polity:prc, polity:us, name:mao-zedong, name:zhou-enlai, vis:only:prc, name:pu-shouchang, name:robert-f-williams]
+    tags: [polity:prc, polity:us, name:mao-zedong, name:zhou-enlai, vis:only:prc, name:pu-shouchang, name:robert-f-williams, a:polity:prc]
   - id: cal.1963-08-04.china-leadership-3
     when: Aug. 4
     date: '1963-08-04'
@@ -601,7 +602,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 366: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 293–294: 1, 3'
         - 'w.chen-yi-nianpu 979–980: ?'
-    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke, a:polity:so, a:polity:prc]
     time_range:
       - 1963-08-04T11:00Z
       - 1963-08-04T14:00Z
@@ -617,7 +618,7 @@ entries:
       c: f27b55a6
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1769: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:xinjiang]
   - id: cal.1963-08-04.china-leadership-5
     when: Aug. 4
     date: '1963-08-04'
@@ -627,7 +628,7 @@ entries:
     also: [africa]
     c: Peking 北京, the Capital Airport 首都机场. Chen Yi 陈毅 welcomes Abdirashid Ali Shermarke 阿卜迪拉希德·阿里·舍马克, Prime Minister of Somalia.
     n: '[[w.chen-yi-nianpu]], 979. The words: 下午4时15分 (979). Names: Chen Yi, Shermarke.'
-    tags: [polity:prc, polity:so, name:chen-yi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:chen-yi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke, a:place:peking, a:polity:so]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-04.china-leadership-6
     when: Aug. 4
@@ -639,7 +640,7 @@ entries:
       - cal.1963-08-04.china-leadership-5
     c: Peking 北京. Zhou Enlai 周恩来 meets Shermarke and his party; Chen Yi 陈毅 present.
     n: '[[w.chen-yi-nianpu]], 979. The words: 下午 (979). The order: after [[cal.1963-08-04.china-leadership-5]], the printed order alone ([[w.chen-yi-nianpu]], 979, its order on the page). Names: Zhou Enlai, Chen Yi, Shermarke.'
-    tags: [polity:prc, polity:so, name:chen-yi, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:chen-yi, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke, a:place:peking]
     time_range:
       - 1963-08-04T04:00Z
       - 1963-08-04T10:00Z
@@ -653,7 +654,7 @@ entries:
     also: [africa, china-foreign]
     c: Peking 北京, the Great Hall of the People 人民大会堂. Chen Yi 陈毅 at Zhou Enlai's 周恩来 banquet welcoming Shermarke.
     n: '[[w.chen-yi-nianpu]], 979. The words: 晚上 (979). Names: Chen Yi, Zhou Enlai, Shermarke.'
-    tags: [polity:prc, polity:so, name:chen-yi, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:chen-yi, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke, a:place:peking]
     time_range:
       - 1963-08-04T11:00Z
       - 1963-08-04T14:00Z
@@ -665,7 +666,7 @@ entries:
     thread: china-foreign
     c: Zhu De 朱德 meets José Antonio Anzisa Lopez 何塞·安西萨尔·洛佩斯, Speaker of the House of Representatives 众议院议长 of Colombia 哥伦比亚, and the Colombian parliamentary delegation he leads.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1881. The name as the entry of Aug. 11 gives it, from the *Waijiao* chronology (何塞·安西萨·洛佩斯 there): see [[cal.1963-08-11.china-leadership]]. Names: Zhu De.'
-    tags: [polity:prc, polity:co, ok:fields-place, name:zhu-de]
+    tags: [polity:prc, polity:co, ok:fields-place, name:zhu-de, a:polity:co]
   - id: cal.1963-08-04.china-leadership-9
     when: Aug. 4
     date: '1963-08-04'
@@ -673,7 +674,7 @@ entries:
     thread: china-leadership
     c: 'Wujiahuayuan 吴家花园, Peking 北京. A Sunday. At the gate in the evening, Peng Dehuai 彭德怀 to the sentry: this year''s rice at home is the best in decades, his nephew writes.'
     n: '[[w.peng-dehuai-nianpu]], 779. The words: 星期日……晚上 (779). Made public: 1998. Names: Peng Dehuai.'
-    tags: [polity:prc, vis:only:prc, name:peng-dehuai]
+    tags: [polity:prc, vis:only:prc, name:peng-dehuai, a:place:peking]
     time_range:
       - 1963-08-04T11:00Z
       - 1963-08-04T14:00Z
@@ -701,7 +702,7 @@ entries:
         - 'w.sorensen-kennedy 737 & n.2: 2'
         - 'w.reeves-president-kennedy 552: 1, 2'
         - 'w.friedman-shadow-cold-war 103: ?'
-    tags: [name:rusk-dean, name:gromyko-andrei, name:u-thant, name:douglas-home-alec]
+    tags: [name:rusk-dean, name:gromyko-andrei, name:u-thant, name:douglas-home-alec, a:place:moscow]
     time_range:
       - 1963-08-05T06:00Z
       - 1963-08-05T14:00Z
@@ -722,7 +723,7 @@ entries:
         - 'w.branch-parting-the-waters 859-60: 1, 2, 3, 4'
         - 'via w.branch-parting-the-waters 859 n.4: 1'
         - 'via w.branch-parting-the-waters 860 n.1: 3'
-    tags: [name:king-martin-luther-jr, state:ny, city:nyc]
+    tags: [name:king-martin-luther-jr, state:ny, city:nyc, a:place:new-york-city, a:place:birmingham]
   - id: cal.1963-08-05.elections-1964
     when: Aug. 5
     date: '1963-08-05'
@@ -743,7 +744,7 @@ entries:
     also: [china-coal, china-transport]
     c: Zhou Enlai, told that for two or three days a downpour along the Shijiazhuang–Anyang line has cut the railway, flooded towns, broken power lines and drowned telephone lines, and that the Jingxing and Fengfeng mines may be flooded, at once informs Deng Xiaoping, Peng Zhen, Li Xiannian and Tan Zhenlin; the same day he calls the heads of water conservancy and coal and hears the facts. They decide to bring power from Anyang to save the Fengfeng mine and give up one old shaft of Jingxing to save the other three.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 571 (Aug. 5, 1963). Made public: 1997. Names: Zhou Enlai, Deng Xiaoping, Peng Zhen, Li Xiannian, Tan Zhenlin.'
-    tags: [polity:prc, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:li-xiannian, name:tan-zhenlin, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, name:deng-xiaoping, name:peng-zhen, name:li-xiannian, name:tan-zhenlin, vis:only:prc, a:place:shijiazhuang, a:place:anyang]
   - id: cal.1963-08-05.china-leadership-2
     when: Aug. 5
     date: '1963-08-05'
@@ -757,7 +758,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 367: all'
         - 'w.chen-yi-nianpu 980: ?'
-    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke, a:place:peking, a:polity:so]
     time_range:
       - 1963-08-05T11:00Z
       - 1963-08-05T14:00Z
@@ -772,7 +773,7 @@ entries:
     thread: china-liu
     c: Liu Shaoqi returns to Peking from Beidaihe.
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 579 (Aug. 5, 1963). Made public: 1996. Names: Liu Shaoqi.'
-    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc, a:place:peking, a:place:beidaihe]
   - id: cal.1963-08-05.china-leadership-4
     when: Aug. 5
     date: '1963-08-05'
@@ -794,7 +795,7 @@ entries:
       - cal.1963-08-05.china-leadership-4
     c: Chen Yi 陈毅 receives *Yang Miqi'er* 扬·米企耳, manager of New Zealand's Modern Films company.
     n: '[[w.chen-yi-nianpu]], 980. The words: 下午 (980). The order: after [[cal.1963-08-05.china-leadership-4]], the printed order alone ([[w.chen-yi-nianpu]], 980, its order on the page). Names: Chen Yi.'
-    tags: [polity:prc, polity:nz, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:nz, name:chen-yi, ok:fields-place, a:polity:nz]
     time_range:
       - 1963-08-05T04:00Z
       - 1963-08-05T10:00Z
@@ -825,7 +826,7 @@ entries:
       rows:
         - 'https://en.wikipedia.org/wiki/1963_Mississippi_gubernatorial_election: 1, 2, 3'
         - 'w.dittmer-local-people 189: 1, 3'
-    tags: [state:ms, name:johnson-paul-b-jr, name:coleman-j-p, name:sullivan-charles-l]
+    tags: [state:ms, name:johnson-paul-b-jr, name:coleman-j-p, name:sullivan-charles-l, a:place:mississippi]
     time_range:
       - 1963-08-07T02:00Z
       - 1963-08-07T08:00Z
@@ -879,7 +880,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 367: 1, 2'
         - 'w.shaoqi-liu-shaoqi-nianpu-chronology II, 579: 2'
         - 'w.chen-yi-nianpu 980: ?'
-    tags: [polity:prc, polity:so, name:zhou-enlai, name:liu-shaoqi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:liu-shaoqi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke, a:place:peking]
     time_range:
       - 1963-08-05T22:00Z
       - 1963-08-06T04:00Z
@@ -896,7 +897,7 @@ entries:
       c: 6e44c82a
       rows:
         - 'w.yang-shangkun-riji II, 304: all'
-    tags: [polity:prc, vis:only:prc, name:mei-xing, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:mei-xing, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-05T22:00Z
       - 1963-08-06T04:00Z
@@ -913,7 +914,7 @@ entries:
       c: 57d08dda
       rows:
         - 'w.yang-shangkun-riji II, 304: all'
-    tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-06T04:00Z
       - 1963-08-06T10:00Z
@@ -940,7 +941,7 @@ entries:
     also: [africa]
     c: Peking 北京, the Great Hall of the People 人民大会堂. Chen Yi 陈毅 at the capital's rally welcoming Shermarke.
     n: '[[w.chen-yi-nianpu]], 980. The words: 下午3时10分 (980). Names: Chen Yi, Shermarke.'
-    tags: [polity:prc, polity:so, name:chen-yi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:chen-yi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-06.china-leadership-6
     when: Aug. 6
@@ -950,7 +951,7 @@ entries:
     also: [africa]
     c: Peking 北京. Chen Yi 陈毅 takes Shermarke to the Summer Palace 颐和园 and dines with the guests at the Tingliguan 听鹂馆.
     n: '[[w.chen-yi-nianpu]], 980. The words: 傍晚 (980). Names: Chen Yi, Shermarke.'
-    tags: [polity:prc, polity:so, name:chen-yi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:chen-yi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke, a:place:peking]
     time_range:
       - 1963-08-06T09:00Z
       - 1963-08-06T11:00Z
@@ -982,7 +983,7 @@ entries:
         - 'https://undocs.org/S/RES/181(1963): 1, 2'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v21/d412: 1, 2'
         - 'w.poole-joint-chiefs-of-staff 254–55: 2'
-    tags: [name:kennedy-john-f]
+    tags: [name:kennedy-john-f, a:polity:uk, a:polity:fr, a:polity:za]
   - id: cal.1963-08-07.economy-debt-limit
     when: Aug. 7
     date: '1963-08-07'
@@ -1080,7 +1081,7 @@ entries:
       rows:
         - 'w.thomas-robert-kennedy 274: all'
         - 'via x.1963-08-07.robert-kennedy-to-terry-sanford: all'
-    tags: [name:kennedy-robert-f, name:sanford-terry]
+    tags: [name:kennedy-robert-f, name:sanford-terry, a:place:north-carolina]
   - id: cal.1963-08-07.china-leadership
     when: Aug. 7–9
     date: '1963-08-07'
@@ -1097,7 +1098,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 570: ?'
         - 'w.zhou-enlai-waijiao-huodong 367: 1'
         - 'w.chen-yi-nianpu 980: ?'
-    tags: [polity:prc, polity:so, polity:ussr, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, polity:ussr, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke, a:place:shanghai, a:polity:prc]
     time_range:
       - 1963-08-06T22:00Z
       - 1963-08-07T04:00Z
@@ -1113,7 +1114,7 @@ entries:
       - cal.1963-08-07.china-leadership-4
     c: 'Zhou Enlai with Chen Yi receives the medical workers of Shanghai''s Sixth Hospital, Qian Yunqing, Chen Zhongwei and others, who replanted a severed hand: he praises their useful, creative work in Chinese surgery. The same day he talks with persons concerned on Shanghai''s airport.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 571 (Aug. 7, 1963); [[w.chen-yi-nianpu]], 981 (Aug. 7, 1963, evening, Shanghai; Chen Yi with Zhou receives the Sixth People''s Hospital''s 钱允庆 and Chen Zhongwei 陈中伟 and others who rejoined the worker Wang Cunbai''s 王存柏 severed right hand). The order: after [[cal.1963-08-07.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 980–981, 981). The order: after [[cal.1963-08-07.china-leadership-4]], the printed order alone ([[w.chen-yi-nianpu]], 981, its order on the page). Names: Zhou Enlai, Chen Yi, Qian Yunqing, Chen Zhongwei.'
-    tags: [polity:prc, name:zhou-enlai, name:chen-yi, name:chen-zhongwei, name:qian-yunqing]
+    tags: [polity:prc, name:zhou-enlai, name:chen-yi, name:chen-zhongwei, name:qian-yunqing, a:place:shanghai]
     time_range:
       - 1963-08-07T11:00Z
       - 1963-08-07T14:00Z
@@ -1133,7 +1134,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 571: ?'
         - 'w.zhou-enlai-waijiao-huodong 366: 1'
-    tags: [polity:prc, polity:jp, name:zhou-enlai]
+    tags: [polity:prc, polity:jp, name:zhou-enlai, a:place:hiroshima, a:polity:prc]
     variants:
       - unit: '1'
         witness: w.zhou-enlai-waijiao-huodong
@@ -1154,7 +1155,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 367: all'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, polity:so, name:zhou-enlai, name:ke-qingshi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:ke-qingshi, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke, a:place:shanghai]
     time_range:
       - 1963-08-07T11:00Z
       - 1963-08-07T14:00Z
@@ -1171,7 +1172,7 @@ entries:
       c: b5471897
       rows:
         - 'w.yang-shangkun-riji II, 304: all'
-    tags: [polity:prc, vis:only:prc, name:huang-shuze, name:shi-shuhan, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:huang-shuze, name:shi-shuhan, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-06T22:00Z
       - 1963-08-07T04:00Z
@@ -1188,7 +1189,7 @@ entries:
       c: a2996cdd
       rows:
         - 'w.yang-shangkun-riji II, 304: all'
-    tags: [polity:prc, vis:only:prc, name:he-jun, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:he-jun, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-07T04:00Z
       - 1963-08-07T10:00Z
@@ -1201,7 +1202,7 @@ entries:
     thread: china-foreign
     c: 'Chen Yi 陈毅 writes to his son Chen Haosu 陈昊苏, on holiday at Beidaihe 北戴河 with the younger children: make the most of the family''s time together; he goes with the Somali Prime Minister to Shanghai 上海 the next day and hopes for a few days at Beidaihe after the 10th; he wants them to be people of learning and character.'
     n: '[[w.chen-yi-nianpu]], 980. The words: 晨1时30分……已经深夜1时半 (980). Made public: 1995. Names: Chen Yi.'
-    tags: [polity:prc, name:chen-yi, ok:fields-place, vis:only:prc, polity:so]
+    tags: [polity:prc, name:chen-yi, ok:fields-place, vis:only:prc, polity:so, a:place:beidaihe, a:place:shanghai]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-07.china-leadership-8
     when: Aug. 7
@@ -1213,7 +1214,7 @@ entries:
       - cal.1963-08-07.china-leadership
     c: Shanghai 上海. Chen Yi 陈毅 and Ke Qingshi 柯庆施, Mayor of Shanghai, take Shermarke to a people's commune outside the city and the Shanghai industrial exhibition, and about the city.
     n: '[[w.chen-yi-nianpu]], 980–981. The order: after [[cal.1963-08-07.china-leadership]], the printed order alone ([[w.chen-yi-nianpu]], 980, its order on the page). Names: Chen Yi, Ke Qingshi, Shermarke.'
-    tags: [polity:prc, polity:so, name:chen-yi, name:ke-qingshi, name:abdirascid-ali-shermarke, ok:fields-time, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:chen-yi, name:ke-qingshi, name:abdirascid-ali-shermarke, ok:fields-time, name:abdirashid-ali-shermarke, a:place:shanghai]
   - id: cal.1963-08-07.china
     when: Aug. 7
     date: '1963-08-07'
@@ -1228,7 +1229,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v22/d183: 1'
         - 'w.chang-friends-and-enemies 251–52: 1, 2'
         - 'via x.1963-08-07.cabot-to-rusk-cables-255-258: 1, 2'
-    tags: [polity:us, polity:prc, vis:only:us+prc, name:cabot-john-m, ok:fields-time]
+    tags: [polity:us, polity:prc, vis:only:us+prc, name:cabot-john-m, ok:fields-time, a:place:warsaw, a:polity:prc]
   - id: cal.1963-08-07.china-leadership-9
     when: Aug. 7
     date: '1963-08-07'
@@ -1239,7 +1240,7 @@ entries:
     thread: china-leadership
     c: Zhu De 朱德 leaves Peking 北京 for Beidaihe 北戴河 a third time.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1881. The words: 晚八时，离京去北戴河 (1881). Names: Zhu De.'
-    tags: [polity:prc, name:zhu-de]
+    tags: [polity:prc, name:zhu-de, a:place:peking, a:place:beidaihe]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-07.china-economy
     when: By Aug. 7
@@ -1248,7 +1249,7 @@ entries:
     thread: china-economy
     c: Shanghai 上海. Young doctors of the Sixth People's Hospital, Chen Zhongwei 陈中伟, Qian Yunqing 钱允庆 and others, successfully replant a severed hand.
     n: '"Yiwu renyuan keku zuanyan yewu quanxin quanyi wei renmin jiankang fuwu woguo waike jishu shuiping tigao" 〈医务人员刻苦钻研业务全心全意为人民健康服务 我国外科技术水平提高〉 ("Medical workers study their work hard and serve the people''s health wholeheartedly; China''s surgery advances"), [[w.renmin-ribao]], [Oct. 7, 1963, 1](https://cn.govopendata.com/renminribao/1963/10/07/1/). The words: 成功地施行了断手再植手术 (successfully performed the severed-hand replantation) (Oct. 7, 1963, 1). See [[cal.1963-08-07.china-leadership-2]]. Names: Chen Zhongwei, Qian Yunqing. Check: the day of the operation; the paper gives none. The tree''s entry of Aug. 7, when Zhou Enlai and Chen Yi receive the doctors, shows it done by then.'
-    tags: [polity:prc, name:chen-zhongwei, name:qian-yunqing]
+    tags: [polity:prc, name:chen-zhongwei, name:qian-yunqing, a:place:shanghai]
   - id: cal.1963-08-08.testing
     when: Aug. 8
     date: '1963-08-08'
@@ -1293,7 +1294,7 @@ entries:
         - 'w.branch-parting-the-waters 864-65: all'
         - 'via w.branch-parting-the-waters 864 n.7c: all'
         - 'via w.branch-parting-the-waters 864 n.7d: all'
-    tags: [state:ga]
+    tags: [state:ga, a:place:americus-ga]
   - id: cal.1963-08-08.civil-rights-organizations
     when: Aug. 8
     date: '1963-08-08'
@@ -1341,7 +1342,7 @@ entries:
     also: [china-economy]
     c: 'Zhou Enlai at the East China Bureau on the situation at home and abroad. Last October and this February the economy was judged to be beginning an all-round recovery, and half a year shows it right; but basic industries are not wholly restored, mines and railways need two or three years, investment is held down. Next year''s capital construction: expansion of reproduction, water works, flood and alkali control on the North China plain. The Secretariat said: food, clothing and use to be solved, the base balanced, the advanced caught up. This conference will take production first, class struggle after.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 571 (Aug. 8, 1963). Continues 572. Made public: 1997. Names: Zhou Enlai.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:polity:prc]
   - id: cal.1963-08-08.china-leadership-2
     when: Aug. 8
     date: '1963-08-08'
@@ -1366,7 +1367,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 367: all'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke, a:place:shanghai]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-08.china-leadership-4
     when: Aug. 8
@@ -1381,7 +1382,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 367: all'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke, a:place:shanghai, a:place:peking]
     time_range:
       - 1963-08-08T11:00Z
       - 1963-08-08T14:00Z
@@ -1398,7 +1399,7 @@ entries:
       c: 7dca1366
       rows:
         - 'w.jianguo-yilai-mao-zedong XVII, 32–33: all'
-    tags: [polity:prc, name:mao-zedong]
+    tags: [polity:prc, name:mao-zedong, a:polity:fr, a:place:cairo, a:polity:rh, a:polity:us, a:polity:za]
   - id: cal.1963-08-08.china-leadership-6
     when: Aug. 8
     date: '1963-08-08'
@@ -1410,7 +1411,7 @@ entries:
       c: 9a4a0bf4
       rows:
         - 'w.yang-shangkun-riji II, 304: all'
-    tags: [polity:prc, vis:only:prc, name:qian-ying, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:qian-ying, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-08T04:00Z
       - 1963-08-08T10:00Z
@@ -1423,7 +1424,7 @@ entries:
     thread: testing
     c: East Germany signs the test-ban treaty at Moscow.
     n: 'The Bundeszentrale für politische Bildung''s [*Deutschland Chronik*, Aug. 8, 1963](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131608/8-august-1963/). Check: the hour and the place; the Chronik gives the day only.'
-    tags: [polity:ddr, polity:ussr, ok:polity-tag]
+    tags: [polity:ddr, polity:ussr, ok:polity-tag, a:polity:ddr, a:place:moscow]
   - id: cal.1963-08-08.europe-and-the-alliance-federal-republic
     when: Aug. 8
     date: '1963-08-08'
@@ -1484,7 +1485,7 @@ entries:
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1, 4'
         - 'w.dobrynin-in-confidence 108: 1, 2, 3, 4'
         - 'w.reeves-president-kennedy 552: 4'
-    tags: [name:rusk-dean, name:kohler-foy-d, name:thompson-llewellyn-e, name:khrushchev-nikita-s, name:gromyko-andrei, name:dobrynin-anatoly, name:adenauer-konrad, name:de-gaulle-charles, name:macmillan-harold]
+    tags: [name:rusk-dean, name:kohler-foy-d, name:thompson-llewellyn-e, name:khrushchev-nikita-s, name:gromyko-andrei, name:dobrynin-anatoly, name:adenauer-konrad, name:de-gaulle-charles, name:macmillan-harold, a:place:pitsunda, a:place:berlin]
   - id: cal.1963-08-09.robert-kennedy
     when: Aug. 9
     date: '1963-08-09'
@@ -1514,7 +1515,7 @@ entries:
       rows:
         - 'w.rusk-as-i-saw-it-1990 258: all'
         - 'via x.1984.rusk-interviews-with-richard-rusk: all'
-    tags: [name:khrushchev-nikita-s, name:rusk-dean]
+    tags: [name:khrushchev-nikita-s, name:rusk-dean, a:place:virginia, a:place:leningrad]
   - id: cal.1963-08-09.china-leadership
     when: Aug. 9
     date: '1963-08-09'
@@ -1530,7 +1531,7 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XVII, 26 n.1: 3'
         - 'w.jianguo-yilai-mao-zedong XVII, 28–31: 1, 2'
         - 'via w.jianguo-yilai-mao-zedong XVII, 30 n.2: 1, 2, 3'
-    tags: [polity:prc, polity:us, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, name:qiao-guanhua, name:pu-shouchang, name:robert-f-williams]
+    tags: [polity:prc, polity:us, name:mao-zedong, name:liu-shaoqi, name:deng-xiaoping, name:qiao-guanhua, name:pu-shouchang, name:robert-f-williams, a:polity:cu, a:place:north-carolina]
   - id: cal.1963-08-09.china-leadership-2
     when: Aug. 9
     date: '1963-08-09'
@@ -1546,7 +1547,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 9, 1963: ?'
         - 'w.zhou-enlai-waijiao-huodong 367: 1'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:chen-yi, name:li-xiannian, polity:so, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:chen-yi, name:li-xiannian, polity:so, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke, a:polity:so, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-09.china-leadership-3
     when: Aug. 9
@@ -1564,7 +1565,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 367: all'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke, a:place:shanghai, a:place:peking, a:polity:prc, a:polity:so, a:polity:ussr]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-09.china-leadership-4
     when: Aug. 9
@@ -1582,7 +1583,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 367–68: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 293: 2'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke, a:place:peking, a:polity:prc, a:polity:so]
     time_range:
       - 1963-08-09T04:00Z
       - 1963-08-09T10:00Z
@@ -1604,7 +1605,7 @@ entries:
       c: 3f38e08f
       rows:
         - 'w.zhou-enlai-waijiao-huodong 368: all'
-    tags: [polity:prc, polity:id, name:zhou-enlai]
+    tags: [polity:prc, polity:id, name:zhou-enlai, a:place:peking, a:place:medan]
   - id: cal.1963-08-09.china-leadership-6
     when: Aug. 9
     date: '1963-08-09'
@@ -1617,7 +1618,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVII, 34–35: all'
         - 'via w.jianguo-yilai-mao-zedong XVII, 34 n.1a: all'
         - 'via w.jianguo-yilai-mao-zedong XVII, 34 n.1b: all'
-    tags: [polity:prc, name:mao-zedong, name:tan-zhenlin, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, vis:only:prc]
+    tags: [polity:prc, name:mao-zedong, name:tan-zhenlin, name:liu-shaoqi, name:deng-xiaoping, name:peng-zhen, vis:only:prc, a:place:hebei, a:place:shandong, a:place:henan, a:place:jiangsu, a:place:anhui]
   - id: cal.1963-08-09.china-leadership-7
     when: Aug. 9
     date: '1963-08-09'
@@ -1642,7 +1643,7 @@ entries:
       c: 0bfb4542
       rows:
         - 'w.yang-shangkun-riji II, 304–305: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, name:zeng-san]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, name:zeng-san, a:place:peking]
     time_range:
       - 1963-08-08T22:00Z
       - 1963-08-09T04:00Z
@@ -1659,7 +1660,7 @@ entries:
       c: 330bf70d
       rows:
         - 'w.yang-shangkun-riji II, 304–305: all'
-    tags: [polity:prc, vis:only:prc, name:kang-yimin, name:kong-yuan, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:kang-yimin, name:kong-yuan, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-09T11:00Z
       - 1963-08-09T14:00Z
@@ -1674,7 +1675,7 @@ entries:
       - cal.1963-08-09.china-leadership-4
     c: Chen Yi 陈毅 receives the Japan–China Friendship Association's study activists' delegation led by Ōtsuka Yūshō, and Sasaki Kazushi 佐佐木一司 of the Central Committee of the Democratic Youth League of Japan and his wife.
     n: '[[w.chen-yi-nianpu]], 981. The words: 下午 (981). The order: after [[cal.1963-08-09.china-leadership-4]], the printed order alone ([[w.chen-yi-nianpu]], 981, its order on the page). Names: Chen Yi.'
-    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place, a:polity:jp, a:polity:prc]
     time_range:
       - 1963-08-09T04:00Z
       - 1963-08-09T10:00Z
@@ -1687,7 +1688,7 @@ entries:
     thread: china-leadership
     c: Near Wujiahuayuan 吴家花园, Peking 北京. In the rain Peng Dehuai 彭德怀 goes to Jiaoyangju 教养局 nos. 6, 8 and 13 to see whether the members' houses leak.
     n: '[[w.peng-dehuai-nianpu]], 779. Names: Peng Dehuai.'
-    tags: [polity:prc, name:peng-dehuai]
+    tags: [polity:prc, name:peng-dehuai, a:place:peking]
   - id: cal.1963-08-10.republican-party
     when: Aug. 10
     date: '1963-08-10'
@@ -1722,7 +1723,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 570: ?'
         - 'w.zhou-enlai-waijiao-huodong 368: 1'
-    tags: [polity:prc, polity:so, polity:ussr, polity:us, polity:uk, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, polity:ussr, polity:us, polity:uk, name:zhou-enlai, name:abdirascid-ali-shermarke, vis:only:prc+so, name:abdirashid-ali-shermarke, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-10.china-leadership-2
     when: Aug. 10
@@ -1739,7 +1740,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 368: all'
         - 'w.chen-yi-nianpu 981: ?'
-    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:zhou-enlai, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke, a:place:peking]
   - id: cal.1963-08-10.china
     when: Aug. 10
     date: '1963-08-10'
@@ -1751,7 +1752,7 @@ entries:
       c: af285de7
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 293–294: all'
-    tags: [polity:prc, polity:so, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke]
+    tags: [polity:prc, polity:so, name:abdirascid-ali-shermarke, name:abdirashid-ali-shermarke, a:polity:prc, a:polity:so]
   - id: cal.1963-08-10.china-leadership-3
     when: Aug. 10
     date: '1963-08-10'
@@ -1763,7 +1764,7 @@ entries:
       c: fc32b830
       rows:
         - 'w.yang-shangkun-riji II, 305: all'
-    tags: [polity:prc, vis:only:prc, name:lin-ke, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:lin-ke, name:yang-shangkun, a:place:peking]
   - id: cal.1963-08-10.china-leadership-4
     when: Aug. 10
     date: '1963-08-10'
@@ -1777,7 +1778,7 @@ entries:
       c: 6e44c82a
       rows:
         - 'w.yang-shangkun-riji II, 305: all'
-    tags: [polity:prc, vis:only:prc, name:mei-xing, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:mei-xing, name:yang-shangkun, a:place:peking]
   - id: cal.1963-08-10.china-leadership-5
     when: Aug. 10
     date: '1963-08-10'
@@ -1791,7 +1792,7 @@ entries:
       c: 74d021a1
       rows:
         - 'w.yang-shangkun-riji II, 305: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-10T04:00Z
       - 1963-08-10T10:00Z
@@ -1805,7 +1806,7 @@ entries:
       - cal.1963-08-10.china-leadership-2
     c: Chen Yi 陈毅 receives Asian and African writers invited to China after the meeting of the Afro-Asian Writers' Conference's executive committee (the Koreans "Cui Ronghua" 崔荣化 and "Jiang Shangwei" 姜尚渭, the Vietnamese "Xin Gang" 新钢, the Japanese Miyake Tsuyako 三宅艳子 and "Xiyuansi Gongyi" 西园寺公一, "Jiaxianggeli" 加享格里, and "Makongbei" 马孔贝 of Zimbabwe).
     n: '[[w.chen-yi-nianpu]], 981. The words: 下午 (981). The order: after [[cal.1963-08-10.china-leadership-2]], the printed order alone ([[w.chen-yi-nianpu]], 981, its order on the page). Names: Chen Yi. Check: the Latin form of "Xiyuansi Gongyi" 西园寺公一.'
-    tags: [polity:prc, polity:dprk, polity:drv, polity:jp, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:dprk, polity:drv, polity:jp, name:chen-yi, ok:fields-place, a:polity:prc]
     time_range:
       - 1963-08-10T04:00Z
       - 1963-08-10T10:00Z
@@ -1820,7 +1821,7 @@ entries:
       - cal.1963-08-10.china-leadership-6
     c: Peking 北京, the CPPCC auditorium 政协礼堂. Chen Yi 陈毅 at the capital's meeting welcoming the Asian and African writers, held by six organizations, the Chinese Writers' Association 中国作家协会 among them.
     n: '[[w.chen-yi-nianpu]], 981. The words: 下午 (981). The order: after [[cal.1963-08-10.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 981, its order on the page). Names: Chen Yi.'
-    tags: [polity:prc, name:chen-yi]
+    tags: [polity:prc, name:chen-yi, a:place:peking]
     time_range:
       - 1963-08-10T04:00Z
       - 1963-08-10T10:00Z
@@ -1854,7 +1855,7 @@ entries:
       rows:
         - 'w.chang-friends-and-enemies 252 n.48: all'
         - 'via x.1963-08-10.forrestal-to-kennedy: all'
-    tags: [polity:us, vis:only:us, name:forrestal-michael-v, name:kennedy-john-f, ok:fields-place]
+    tags: [polity:us, vis:only:us, name:forrestal-michael-v, name:kennedy-john-f, ok:fields-place, a:place:warsaw]
   - id: cal.1963-08-10.china-nuclear-diplomacy
     when: Aug. 10
     date: '1963-08-10'
@@ -1883,7 +1884,7 @@ entries:
         - 'w.branch-parting-the-waters 861: 1, 2, 3'
         - 'via w.branch-parting-the-waters 861 n.4: 1, 2'
         - 'via w.branch-parting-the-waters 861 n.6: 2'
-    tags: [name:king-martin-luther-jr, name:marshall-burke, name:rustin-bayard, name:hoover-j-edgar, name:kennedy-robert-f]
+    tags: [name:king-martin-luther-jr, name:marshall-burke, name:rustin-bayard, name:hoover-j-edgar, name:kennedy-robert-f, a:place:new-york-city]
     time_range:
       - 1963-08-11T13:00Z
       - 1963-08-11T21:00Z
@@ -1925,7 +1926,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 572: ?'
         - 'w.zhou-enlai-waijiao-huodong 368: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 294–295: 1, 3'
-    tags: [polity:prc, polity:co, name:zhou-enlai, vis:only:prc+co]
+    tags: [polity:prc, polity:co, name:zhou-enlai, vis:only:prc+co, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-11.china-leadership-2
     when: Aug. 11
@@ -1938,7 +1939,7 @@ entries:
       c: ae6c553e
       rows:
         - 'w.yang-shangkun-riji II, 305: all'
-    tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-11T11:00Z
       - 1963-08-11T14:00Z
@@ -1956,7 +1957,7 @@ entries:
       c: 76b8a3eb
       rows:
         - 'w.yang-shangkun-riji II, 305: all'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-11T14:00Z
       - 1963-08-11T16:00Z
@@ -1973,7 +1974,7 @@ entries:
       c: 74d021a1
       rows:
         - 'w.yang-shangkun-riji II, 305: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-11T04:00Z
       - 1963-08-11T10:00Z
@@ -2109,7 +2110,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 572: ?'
         - 'w.zhou-enlai-waijiao-huodong 368: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 295: 1, 2'
-    tags: [polity:prc, polity:pk, polity:us, polity:ussr, name:zhou-enlai, name:chen-yi, vis:only:prc+pk]
+    tags: [polity:prc, polity:pk, polity:us, polity:ussr, name:zhou-enlai, name:chen-yi, vis:only:prc+pk, a:polity:pk, a:polity:prc, a:polity:ussr]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-12.china-leadership-2
     when: Aug. 12
@@ -2151,7 +2152,7 @@ entries:
       c: 8ab3f044
       rows:
         - 'w.yang-shangkun-riji II, 305: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-11T22:00Z
       - 1963-08-12T04:00Z
@@ -2168,7 +2169,7 @@ entries:
       c: 74d021a1
       rows:
         - 'w.yang-shangkun-riji II, 305: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-12T04:00Z
       - 1963-08-12T10:00Z
@@ -2181,7 +2182,7 @@ entries:
     thread: china-foreign
     c: Peking 北京, the Peking Gymnasium 北京体育馆. Chen Yi 陈毅 watches the Indonesian sports delegation's men's basketball and volleyball teams play China's; is photographed with the players after.
     n: '[[w.chen-yi-nianpu]], 982. The words: 晚上……赛后 (982). Names: Chen Yi.'
-    tags: [polity:prc, polity:id, name:chen-yi]
+    tags: [polity:prc, polity:id, name:chen-yi, a:place:peking, a:polity:prc]
     time_range:
       - 1963-08-12T11:00Z
       - 1963-08-12T14:00Z
@@ -2209,7 +2210,7 @@ entries:
     also: [south-asia]
     c: 'The S.S. Kuanghua reaches Zhanjiang with the third group of Chinese sent home from India: more than 800 persons, nationals and their families. More than 20 of them had been held in the prison at Nowgong, Assam.'
     n: '[[w.peking-review]], no. 36, 5 ("Call to Free Victimized Chinese": the ship and the port as "Chankiang"; the prison at Nowgong). Check: the hour; the Review gives the day only.'
-    tags: [polity:prc, polity:in]
+    tags: [polity:prc, polity:in, a:place:zhanjiang, a:polity:in, a:place:assam]
   - id: cal.1963-08-13.king
     when: Aug. 13
     date: '1963-08-13'
@@ -2264,7 +2265,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 864-65: 1, 2'
         - 'via w.branch-parting-the-waters 864 n.7d: 1'
-    tags: [name:kennedy-robert-f]
+    tags: [name:kennedy-robert-f, a:place:americus-ga, a:polity:us]
     time_range:
       - 1963-08-13T13:00Z
       - 1963-08-13T22:00Z
@@ -2322,7 +2323,7 @@ entries:
     also: [china-organization]
     c: Zhou Enlai at the capital's memorial meeting for Ji Chaoding, Vice-Chairman of the China Council for the Promotion of International Trade; later, to foreign guests, he regrets Ji's early death.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 572 (Aug. 13, 1963); [[w.chen-yi-nianpu]], 982 (Aug. 13, 1963, morning, the Capital Theatre 首都剧场; Chen Yi one of the chief mourners for Ji Chaoding 冀朝鼎). Continues 573. Names: Zhou Enlai, Ji Chaoding.'
-    tags: [polity:prc, name:zhou-enlai, name:ji-chaoding]
+    tags: [polity:prc, name:zhou-enlai, name:ji-chaoding, a:polity:prc]
     time_range:
       - 1963-08-12T22:00Z
       - 1963-08-13T04:00Z
@@ -2355,7 +2356,7 @@ entries:
       c: 9f796d77
       rows:
         - 'w.yang-shangkun-riji II, 306: all'
-    tags: [polity:prc, name:mao-zedong, vis:only:prc]
+    tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-13.china-leadership-4
     when: Aug. 13
@@ -2370,7 +2371,7 @@ entries:
       c: aa85f31f
       rows:
         - 'w.yang-shangkun-riji II, 306: all'
-    tags: [polity:prc, name:li-fuchun, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, name:li-fuchun, vis:only:prc, name:yang-shangkun, a:place:peking]
   - id: cal.1963-08-13.china-leadership-5
     when: Aug. 13
     date: '1963-08-13'
@@ -2385,7 +2386,7 @@ entries:
       c: 1a8a4149
       rows:
         - 'w.yang-shangkun-riji II, 306: all'
-    tags: [polity:prc, vis:only:prc, name:deng-diantao, name:lai-zulie, name:wang-dongxing, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:deng-diantao, name:lai-zulie, name:wang-dongxing, name:yang-shangkun, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-13.china-leadership-6
     when: Aug. 13
@@ -2399,7 +2400,7 @@ entries:
       c: 38bcf7e0
       rows:
         - 'w.yang-shangkun-riji II, 305: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-13.china-leadership-7
     when: Aug. 13
@@ -2443,7 +2444,7 @@ entries:
       c: c32c7962
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 287: all'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc]
+    tags: [polity:prc, name:peng-zhen, vis:only:prc, a:place:peking]
   - id: cal.1963-08-13.testing-2
     when: Aug. 13
     date: '1963-08-13'
@@ -2481,6 +2482,7 @@ entries:
     thread: middle-east
     c: The U.S.–Iraq cultural agreement of Jan. 23, 1961 enters into force.
     n: '[FRUS 1958–60, XII, doc. 223](https://history.state.gov/historicaldocuments/frus1958-60v12/d223) (n.1, 14 U.S.T. 1168). See [[cal.1961-01-23.middle-east]].'
+    tags: [a:polity:iq]
   - id: cal.1963-08-14.opinion-5
     when: Aug. 14
     date: '1963-08-14'
@@ -2588,7 +2590,7 @@ entries:
       c: bcead034
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 295: all'
-    tags: [polity:prc, polity:af]
+    tags: [polity:prc, polity:af, a:polity:prc, a:polity:af, a:place:peking]
   - id: cal.1963-08-14.china-leadership
     when: Aug. 14
     date: '1963-08-14'
@@ -2627,7 +2629,7 @@ entries:
       c: 26d0a1ca
       rows:
         - 'w.yang-shangkun-riji II, 306: all'
-    tags: [polity:prc, vis:only:prc, name:mei-xing, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:mei-xing, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-13T22:00Z
       - 1963-08-14T04:00Z
@@ -2646,7 +2648,7 @@ entries:
       c: e4a7f721
       rows:
         - 'w.yang-shangkun-riji II, 306: all'
-    tags: [polity:prc, vis:only:prc, name:li-boren, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:li-boren, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-13T22:00Z
       - 1963-08-14T04:00Z
@@ -2663,7 +2665,7 @@ entries:
       c: 318b5390
       rows:
         - 'w.yang-shangkun-riji II, 306: all'
-    tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:wang-dongxing, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-14T11:00Z
       - 1963-08-14T14:00Z
@@ -2686,7 +2688,7 @@ entries:
       - cal.1963-08-14.china-leadership-6
     c: Chen Yi 陈毅 at the China–Korea Friendship Association's reception for the anniversary of Korea's liberation.
     n: '[[w.chen-yi-nianpu]], 982. The words: 晚上 (982). The order: after [[cal.1963-08-14.china-leadership-6]], the printed order alone ([[w.chen-yi-nianpu]], 982, its order on the page). Names: Chen Yi.'
-    tags: [polity:prc, polity:dprk, name:chen-yi, ok:fields-place]
+    tags: [polity:prc, polity:dprk, name:chen-yi, ok:fields-place, a:polity:prc]
     time_range:
       - 1963-08-14T11:00Z
       - 1963-08-14T14:00Z
@@ -2718,7 +2720,7 @@ entries:
         - 'w.chang-friends-and-enemies 249: 4'
         - 'w.chang-friends-and-enemies 251: 5'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt21/pdf/GPO-CRECB-1963-pt21-1.pdf#page=394: date'
-    tags: [name:taylor-maxwell, ok:note-substance]
+    tags: [name:taylor-maxwell, ok:note-substance, a:place:peking]
     time_range:
       - 1963-08-15T13:00Z
       - 1963-08-15T21:00Z
@@ -2741,7 +2743,7 @@ entries:
         - 'w.reeves-president-kennedy 556: 1, 2, 3'
         - 'via w.reeves-president-kennedy 556 n.i-particularly-want-you-to-take: 2'
         - 'via w.reeves-president-kennedy 556 n.they-seem-to-agree: 3'
-    tags: [name:lodge-henry-cabot, name:manning-robert-j, name:ngo-dinh-diem, name:kennedy-john-f]
+    tags: [name:lodge-henry-cabot, name:manning-robert-j, name:ngo-dinh-diem, name:kennedy-john-f, a:place:saigon]
   - id: cal.1963-08-15.king
     when: Aug. 15
     date: '1963-08-15'
@@ -2755,7 +2757,7 @@ entries:
         - 'w.branch-parting-the-waters 858: 1, 2'
         - 'via w.branch-parting-the-waters 858 n.4a: 1, 2'
         - 'via w.branch-parting-the-waters 858 n.4b: 1'
-    tags: [state:ga]
+    tags: [state:ga, a:polity:us]
     time_range:
       - 1963-08-15T13:00Z
       - 1963-08-15T22:00Z
@@ -2774,7 +2776,7 @@ entries:
       c: 0774ddd1
       rows:
         - 'w.branch-parting-the-waters 862: all'
-    tags: [name:thurmond-strom, name:rustin-bayard]
+    tags: [name:thurmond-strom, name:rustin-bayard, a:place:los-angeles]
     time_range:
       - 1963-08-15T16:00Z
       - 1963-08-16T00:00Z
@@ -2793,7 +2795,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 868: all'
         - 'via w.branch-parting-the-waters 868 n.3: all'
-    tags: [state:al, city:birmingham]
+    tags: [state:al, city:birmingham, a:place:birmingham]
   - id: cal.1963-08-15.press-and-broadcasting
     when: Aug. 15
     date: '1963-08-15'
@@ -2842,7 +2844,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 368: 1'
         - 'w.zhou-enlai-waijiao-huodong 369: 1'
         - 'w.zhou-enlai-waijiao-huodong 370: 1'
-    tags: [polity:prc, polity:drv, name:zhou-enlai, vis:only:prc+drv, name:nguyen-van-linh]
+    tags: [polity:prc, polity:drv, name:zhou-enlai, vis:only:prc+drv, name:nguyen-van-linh, a:polity:rvn]
     time_range:
       - 1963-08-15T04:00Z
       - 1963-08-15T06:00Z
@@ -2861,7 +2863,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 368: all'
         - 'w.chen-yi-nianpu 982: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai]
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, a:place:peking]
     time_range:
       - 1963-08-15T11:00Z
       - 1963-08-15T14:00Z
@@ -2881,7 +2883,7 @@ entries:
         - 'w.lengxi-shinian-lunzhan-1956-1966 630: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 295–296: 2'
         - 'w.jian-zhou-enlai 516: ?'
-    tags: [polity:prc]
+    tags: [polity:prc, a:place:peking]
   - id: cal.1963-08-15.china-leadership-3
     when: Aug. 15
     date: '1963-08-15'
@@ -2897,7 +2899,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 306: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1769: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, name:luo-ruiqing, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, name:deng-xiaoping, name:peng-zhen, name:luo-ruiqing, vis:only:prc, name:yang-shangkun, a:place:peking, a:place:beidaihe]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-15.china-leadership-4
     when: Aug. 15
@@ -2912,7 +2914,7 @@ entries:
       c: 5a2b926f
       rows:
         - 'w.yang-shangkun-riji II, 306: all'
-    tags: [polity:prc, name:li-fuchun, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, name:li-fuchun, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
   - id: cal.1963-08-15.china-leadership-5
     when: Aug. 15
     date: '1963-08-15'
@@ -2926,7 +2928,7 @@ entries:
       c: d69e0bee
       rows:
         - 'w.yang-shangkun-riji II, 306: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
   - id: cal.1963-08-15.china-polemic
     when: Aug. 15
     date: '1963-08-15'
@@ -2935,7 +2937,7 @@ entries:
     also: [china, communist-parties-abroad]
     c: 'Brussels. The Brussels Federal Committee of the Belgian Communist Party passes a resolution in answer to the Soviet Party''s open letter and to the attack in *Pravda* on the Belgian Marxist-Leninists. It charges the Khrushchev group with revisionism: subordinating the parties to the Soviet Party, liquidating the dictatorship of the proletariat, a campaign against the "cult of personality", capitulation to imperialism in the Moscow test-ban agreement and over Cuba, and aid to India against China. It supports the Chinese government''s statement of July 31 and calls on Belgian Communists to unmask revisionism.'
     n: '[[w.peking-review]], no. 36, 28–40 (the resolution in translation; dated "Brussels, August 15, 1963" at its close, 40). Check: the resolution''s first thirteen headings, I and II, on pp. 28–30, were read by an earlier run; this line rests on pp. 31–40 and the close.'
-    tags: [polity:be, polity:prc]
+    tags: [polity:be, polity:prc, a:place:brussels, a:place:moscow, a:polity:cu, a:polity:in, a:polity:prc]
   - id: cal.1963-08-16.opinion
     when: Aug. 16
     date: '1963-08-16'
@@ -2955,7 +2957,7 @@ entries:
         - 'w.branch-pillar-of-fire 128–29: all'
         - 'via w.branch-pillar-of-fire 128 n.pratt-rushed-back-to: all'
         - 'via w.branch-pillar-of-fire 129 n.arterbery-greeted-him-with: all'
-    tags: [state:ms]
+    tags: [state:ms, a:place:parchman]
   - id: cal.1963-08-16.civil-rights-bill
     when: Aug. 16
     date: '1963-08-16'
@@ -3016,7 +3018,7 @@ entries:
     also: [china-propaganda]
     c: 'Zhou Enlai at the Ministry of Culture''s forum on music and dance, on national and popular character: one cannot take in the world''s good things and fuse them in fourteen years; art must stand on its national base; a hundred flowers, push out the old, a hundred schools, stress the present, are the line; China''s art starts from the 650 million, among them workers, peasants and soldiers. He speaks too of ideological content, standards of art and forms.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 573 (Aug. 16, 1963). Made public: 1997. Names: Zhou Enlai.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:polity:prc]
   - id: cal.1963-08-16.china-leadership-2
     when: Aug. 16
     date: '1963-08-16'
@@ -3028,7 +3030,7 @@ entries:
       c: a75e4848
       rows:
         - 'w.yang-shangkun-riji II, 306: all'
-    tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:wang-jiaxiang, name:yang-shangkun]
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc, name:wang-jiaxiang, name:yang-shangkun, a:place:beidaihe]
     time_range:
       - 1963-08-16T11:00Z
       - 1963-08-16T14:00Z
@@ -3045,7 +3047,7 @@ entries:
       c: d69e0bee
       rows:
         - 'w.yang-shangkun-riji II, 306: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
   - id: cal.1963-08-16.vietnam-3
     when: Aug. 16
     date: '1963-08-16'
@@ -3053,7 +3055,7 @@ entries:
     thread: vietnam
     c: 'Huế. A general strike, Aug. 16: markets, schools, offices and plants all shut against the curfew, martial law and the blockade of the pagodas.'
     n: '[[w.lich-su-khang-chien-chong-my]], III, 312.'
-    tags: [polity:rvn]
+    tags: [polity:rvn, a:place:hue]
   - id: cal.1963-08-16.china-leadership-4
     when: Aug. 16
     date: '1963-08-16'
@@ -3061,14 +3063,14 @@ entries:
     also: [indonesia]
     c: Chen Yi 陈毅 cables Subandrio, Indonesia's Foreign Minister, on Indonesia's national day.
     n: '[[w.chen-yi-nianpu]], 982–983. Names: Chen Yi, Subandrio.'
-    tags: [polity:prc, polity:id, name:chen-yi, name:subandrio, ok:fields-place]
+    tags: [polity:prc, polity:id, name:chen-yi, name:subandrio, ok:fields-place, a:polity:id]
   - id: cal.1963-08-16.europe-and-the-alliance-federal-republic
     when: Aug. 16
     date: '1963-08-16'
     thread: west-germany
     c: The Cabinet approves the Moscow test-ban treaty.
     n: '[[w.granieri-ambivalent-alliance]], 181, n.88. To check: the Cabinet''s minutes. Check: the place.'
-    tags: [polity:de]
+    tags: [polity:de, a:place:moscow]
   - id: cal.1963-08-16.china-nuclear-diplomacy
     when: Aug. 16
     date: '1963-08-16'
@@ -3076,7 +3078,7 @@ entries:
     thread: china-nuclear-diplomacy
     c: Nairobi. Jomo Kenyatta, Prime Minister of self-governing Kenya, answers Zhou Enlai's letter of Aug. 2. Kenya, like China, wishes the world freed from the threat of nuclear war at the earliest and will fully support every effort to that end. Past experience suggests that a general agreement to halt the production and distribution of nuclear weapons will take time, so Kenya welcomes any step that reduces the danger now.
     n: '"Kenyata zongli fuhan Zhou Enlai zongli" 〈肯雅塔总理复函周恩来总理〉 ("Prime Minister Kenyatta answers Premier Zhou Enlai"), [[w.renmin-ribao]], [Sept. 11, 1963, 4](https://cn.govopendata.com/renminribao/1963/09/11/4/). Made public: Sept. 10, 1963, by Xinhua; printed in full, [[w.renmin-ribao]], Sept. 11, 1963, 4. The words: 肯尼亚自治政府总理乔莫·肯雅塔八月十六日复信中华人民共和国国务院总理周恩来 (Sept. 11, 1963, 4). See [[cal.1963-08-02.china-leadership]]. Names: Kenyatta, Zhou Enlai.'
-    tags: [polity:ke, polity:prc, name:kenyatta-jomo, name:zhou-enlai]
+    tags: [polity:ke, polity:prc, name:kenyatta-jomo, name:zhou-enlai, a:place:nairobi, a:polity:ke, a:polity:prc]
   - id: cal.1963-08-16.canada
     when: Aug. 16
     date: '1963-08-16'
@@ -3084,7 +3086,7 @@ entries:
     also: [testing, defense]
     c: The United States and Canada sign an agreement under which the United States supplies nuclear warheads to the Canadian forces assigned to North American defense and to NATO, by the "Malaiya zhenyan" 《马来亚箴言》 article's account.
     n: '"Malaiya zhenyan jielu San guo tiaoyue shi dui renlei anzhi de xianjing …" 〈《马来亚箴言》揭露三国条约是对人类安置的陷阱 中国建议符合绝大多数人类的愿望 苏联领导人的投降使帝国主义阴谋得逞，蔑视群众的人将遭群众唾弃〉 (""Malaiya zhenyan" exposes the three-power treaty as a trap laid for mankind; China''s proposal fits the wish of most of mankind"), [[w.renmin-ribao]], [Sept. 11, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/11/5/). The words: 美国和加拿大在一九六三年八月十六日签订的协定，这个协定规定美国将“向参加北美防务和提交北大西洋公约组织的加拿大军队”提供核弹头 (Sept. 11, 1963, 5). To check: the agreement''s text and its place of signing. Check: the article''s periodical is known only from the characters, perhaps *Malayan Monitor*.'
-    tags: [polity:us, polity:ca, ok:fields-place]
+    tags: [polity:us, polity:ca, ok:fields-place, a:polity:us, a:polity:ca]
   - id: cal.1963-08-17.elections-1964
     when: Aug. 17
     date: '1963-08-17'
@@ -3116,7 +3118,7 @@ entries:
       c: 78ca8dd3
       rows:
         - 'w.zhou-enlai-waijiao-huodong 368–69: all'
-    tags: [polity:prc, polity:id, name:zhou-enlai]
+    tags: [polity:prc, polity:id, name:zhou-enlai, a:place:peking, a:polity:id]
   - id: cal.1963-08-17.china-leadership-3
     when: Aug. 17
     date: '1963-08-17'
@@ -3131,7 +3133,7 @@ entries:
       c: 34e09651
       rows:
         - 'w.yang-shangkun-riji II, 306–307: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:beidaihe, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-17.china-leadership-4
     when: Aug. 17
@@ -3144,7 +3146,7 @@ entries:
       c: 57d08dda
       rows:
         - 'w.yang-shangkun-riji II, 307: all'
-    tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-17T04:00Z
       - 1963-08-17T10:00Z
@@ -3162,7 +3164,7 @@ entries:
       c: ce5d6793
       rows:
         - 'w.yang-shangkun-riji II, 306: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-17.china-leadership-6
     when: Aug. 17
@@ -3172,7 +3174,7 @@ entries:
     also: [indonesia, china-bomb]
     c: 'Peking 北京, the Peking Hotel 北京饭店. Chen Yi 陈毅 speaks at the reception of *Sufulei Youshufu* 苏弗雷·尤淑夫, the Indonesian chargé, for the eighteenth anniversary of independence: Indonesia, birthplace of the Bandung spirit; the Games of the New Emerging Forces at Jakarta; the United States'' "nuclear fraud."'
     n: '[[w.chen-yi-nianpu]], 983. The words: 晚上 (983). Names: Chen Yi.'
-    tags: [polity:prc, polity:id, name:chen-yi]
+    tags: [polity:prc, polity:id, name:chen-yi, a:place:peking, a:polity:id, a:place:bandung, a:place:jakarta, a:polity:us]
     time_range:
       - 1963-08-17T11:00Z
       - 1963-08-17T14:00Z
@@ -3204,7 +3206,7 @@ entries:
         - 'via w.moyar-triumph-forsaken 231 n.5c: 2'
         - 'via w.moyar-triumph-forsaken 231 n.5d: 2'
         - 'via w.moyar-triumph-forsaken 231 n.3: 1'
-    tags: [name:tran-van-don, name:ton-that-dinh, name:tran-thien-khiem, name:nguyen-khanh, name:le-van-kim, name:duong-van-minh, name:ngo-dinh-nhu, place:saigon, name:do-cao-tri]
+    tags: [name:tran-van-don, name:ton-that-dinh, name:tran-thien-khiem, name:nguyen-khanh, name:le-van-kim, name:duong-van-minh, name:ngo-dinh-nhu, place:saigon, name:do-cao-tri, a:place:saigon, a:place:xa-loi]
   - id: cal.1963-08-18.china-leadership
     when: Aug. 18
     date: '1963-08-18'
@@ -3212,7 +3214,7 @@ entries:
     also: [indonesia, japan, china-foreign]
     c: 'Zhou Enlai receives and dines the Indonesian football team and other sports delegations; of the New Emerging Forces Games to come: a new force at its birth looks weaker and smaller than the old, as a newborn child is smaller and weaker than an old man, but which has life, which has a future? the child, not the old man. The same day he watches a China–Japan volleyball match.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 574 (Aug. 18, 1963). Names: Zhou Enlai.'
-    tags: [polity:prc, polity:id, polity:jp, name:zhou-enlai]
+    tags: [polity:prc, polity:id, polity:jp, name:zhou-enlai, a:polity:prc, a:polity:jp]
   - id: cal.1963-08-18.china-leadership-2
     when: Aug. 18
     date: '1963-08-18'
@@ -3225,7 +3227,7 @@ entries:
       c: 666cb833
       rows:
         - 'w.zhou-enlai-waijiao-huodong 369: all'
-    tags: [polity:prc, polity:gh, name:zhou-enlai]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, a:place:peking, a:polity:prc, a:polity:gh]
   - id: cal.1963-08-18.china-leadership-3
     when: Aug. 18
     date: '1963-08-18'
@@ -3240,7 +3242,7 @@ entries:
       c: 5a01374b
       rows:
         - 'w.zhou-enlai-waijiao-huodong 369: all'
-    tags: [polity:prc, polity:id, name:zhou-enlai, name:huang-zhong]
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:huang-zhong, a:place:peking]
   - id: cal.1963-08-18.china-leadership-4
     when: Aug. 18
     date: '1963-08-18'
@@ -3252,7 +3254,7 @@ entries:
       c: bac41812
       rows:
         - 'w.yang-shangkun-riji II, 307: all'
-    tags: [polity:prc, vis:only:prc, name:he-mingyang, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:he-mingyang, name:yang-shangkun, a:place:peking, a:place:shehong-county]
     time_range:
       - 1963-08-17T22:00Z
       - 1963-08-18T04:00Z
@@ -3269,7 +3271,7 @@ entries:
       c: 471d8445
       rows:
         - 'w.yang-shangkun-riji II, 307: all'
-    tags: [polity:prc, vis:only:prc, name:liu-lantao, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:liu-lantao, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-18T04:00Z
       - 1963-08-18T10:00Z
@@ -3282,7 +3284,7 @@ entries:
     thread: china-leadership
     c: Chen Yi 陈毅 goes to Beidaihe 北戴河 on holiday with his family.
     n: '[[w.chen-yi-nianpu]], 983. Names: Chen Yi.'
-    tags: [polity:prc, name:chen-yi, ok:fields-time]
+    tags: [polity:prc, name:chen-yi, ok:fields-time, a:place:beidaihe]
   - id: cal.1963-08-19.middle-east-dimona
     when: Aug. 19
     date: '1963-08-19'
@@ -3290,7 +3292,7 @@ entries:
     thread: middle-east-dimona
     c: 'Dimona. Eshkol''s reply: a first visit near the year''s end; later visits to be agreed. Ball to Kennedy, Aug. 23: reply as if he had agreed.'
     n: '[FRUS 1961–63, XVIII, doc. 317](https://history.state.gov/historicaldocuments/frus1961-63v18/d317) (Ball, Aug. 23). Check: Eshkol''s letter. Made public: FRUS 1961–63, XVIII (1995). See [[cal.1963-07-04.middle-east]]. Names: Eshkol, Ball, Kennedy.'
-    tags: [name:eshkol-levi, name:ball-george-w, name:kennedy-john-f]
+    tags: [name:eshkol-levi, name:ball-george-w, name:kennedy-john-f, a:place:dimona]
     time_range:
       - 1963-08-19T07:00Z
       - 1963-08-19T15:00Z
@@ -3421,7 +3423,7 @@ entries:
         - 'w.yang-shangkun-riji II, 307: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1769–1770: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 287: ?'
-    tags: [polity:prc, name:bo-yibo, vis:only:prc]
+    tags: [polity:prc, name:bo-yibo, vis:only:prc, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-19.china-leadership-3
     when: Aug. 19
@@ -3433,7 +3435,7 @@ entries:
       c: 09e2806e
       rows:
         - 'w.yang-shangkun-riji II, 307: all'
-    tags: [polity:prc, name:li-fuchun, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, name:li-fuchun, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-19T11:00Z
       - 1963-08-19T14:00Z
@@ -3452,7 +3454,7 @@ entries:
       c: e683e117
       rows:
         - 'w.yang-shangkun-riji II, 307: all'
-    tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-19T14:00Z
       - 1963-08-19T16:00Z
@@ -3465,7 +3467,7 @@ entries:
     thread: china-leadership
     c: Beidaihe 北戴河. Chen Yi 陈毅 begins to tell his eldest son, Chen Haosu 陈昊苏, newly a Party member, how he chose the revolutionary road in his youth; recorded by Chen Haosu, later printed as "Choosing the revolutionary road" 《选择革命的道路》.
     n: '[[w.chen-yi-nianpu]], 983. The words: 次日开始 (983). Made public: 1995. To check: *Chen Yi zaonian de huiyi he wengao* 陈毅早年的回忆和文稿 (not carded), "Xuanze geming de daolu" 选择革命的道路. Names: Chen Yi.'
-    tags: [polity:prc, name:chen-yi, ok:fields-time, vis:only:prc]
+    tags: [polity:prc, name:chen-yi, ok:fields-time, vis:only:prc, a:place:beidaihe]
   - id: cal.1963-08-19.china
     when: Aug. 19
     date: '1963-08-19'
@@ -3478,14 +3480,14 @@ entries:
       rows:
         - 'w.chang-friends-and-enemies 243 n.31: all'
         - 'via x.1963-08-19.memo-harriman-penn-nouth: all'
-    tags: [polity:us, polity:kh, vis:only:us+kh, name:harriman-w-averell, name:penn-nouth]
+    tags: [polity:us, polity:kh, vis:only:us+kh, name:harriman-w-averell, name:penn-nouth, a:polity:kh]
   - id: cal.1963-08-19.testing-2
     when: Aug. 19
     date: '1963-08-19'
     thread: testing
     c: The Federal Republic accedes to the test-ban treaty, despite Adenauer's grave misgivings, and declares that East Germany's signature at Moscow on Aug. 8 does not recognize it as a state. The USSR rejects the claim to sole representation; the Western powers support it.
     n: 'The Bundeszentrale für politische Bildung''s [*Deutschland Chronik*, Aug. 19, 1963](https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/131626/19-august-1963/). [[w.granieri-ambivalent-alliance]], 181, n.88 (the signatures in Washington, London and Moscow; the Foreign Office''s statement that the signature is no recognition of the GDR). Names: Adenauer. Check: the hour and the place; the Chronik gives the day only.'
-    tags: [polity:de, polity:ddr, name:adenauer-konrad, ok:fields-place, ok:polity-tag]
+    tags: [polity:de, polity:ddr, name:adenauer-konrad, ok:fields-place, ok:polity-tag, a:polity:de, a:polity:ddr, a:place:moscow]
   - id: cal.1963-08-20.testing
     when: Aug. 20
     date: '1963-08-20'
@@ -3552,7 +3554,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v03/d260: all'
         - 'w.mcnamara-in-retrospect ch. 2 at n.28: all'
         - 'via x.1963-08-20.taylor-to-mcnamara-jcsm-629-63: all'
-    tags: [name:mcnamara-robert-s, name:taylor-maxwell]
+    tags: [name:mcnamara-robert-s, name:taylor-maxwell, a:place:honolulu]
     time_range:
       - 1963-08-20T13:00Z
       - 1963-08-20T21:00Z
@@ -3572,7 +3574,7 @@ entries:
         - 'w.branch-parting-the-waters 868, 871: all'
         - 'via w.branch-parting-the-waters 868 n.4a: all'
         - 'via w.branch-parting-the-waters 868 n.4b: all'
-    tags: [name:shores-arthur-d, state:al, city:birmingham]
+    tags: [name:shores-arthur-d, state:al, city:birmingham, a:place:birmingham]
   - id: cal.1963-08-20.economy
     when: Aug. 20–23
     date: '1963-08-20'
@@ -3625,7 +3627,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 287–288: ?'
         - 'w.yang-shangkun-riji II, 307–09: 3'
         - 'w.peng-zhen-nianpu-1902 IV, 287: 4'
-    tags: [polity:prc, name:zhou-enlai, name:deng-xiaoping, vis:only:prc, name:chen-boda, name:bo-yibo, name:ke-qingshi, name:song-renqiong, name:tao-zhu, name:li-jingquan, name:li-xuefeng, name:liu-lantao, name:peng-zhen, name:nie-rongzhen, name:cheng-zihua]
+    tags: [polity:prc, name:zhou-enlai, name:deng-xiaoping, vis:only:prc, name:chen-boda, name:bo-yibo, name:ke-qingshi, name:song-renqiong, name:tao-zhu, name:li-jingquan, name:li-xuefeng, name:liu-lantao, name:peng-zhen, name:nie-rongzhen, name:cheng-zihua, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-20.china-leadership-2
     when: Aug. 20
@@ -3639,7 +3641,7 @@ entries:
       c: 8f600bac
       rows:
         - 'w.yang-shangkun-riji II, 307: all'
-    tags: [polity:prc, name:bo-yibo, name:deng-xiaoping, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, name:bo-yibo, name:deng-xiaoping, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-20.china-leadership-3
     when: Aug. 20
@@ -3652,7 +3654,7 @@ entries:
       c: b4bb91d8
       rows:
         - 'w.yang-shangkun-riji II, 307: all'
-    tags: [polity:prc, vis:only:prc, name:mei-xing, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:mei-xing, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-20T11:00Z
       - 1963-08-20T14:00Z
@@ -3675,7 +3677,7 @@ entries:
       title: Estimates
       text:
         - 'Dikötter: the debt rising from 968 to 1,407 million rubles, China pays off "roughly half a billion" between 1960 and 1962, perhaps less, the figure for 1960 leaving out interest ([[w.dikotter-maos-great-famine]], 105–106).'
-    tags: [polity:prc, vis:only:prc, ok:fields-place]
+    tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:peking, a:place:moscow]
   - id: cal.1963-08-20.testing-2
     when: Aug. 20
     date: '1963-08-20'
@@ -3687,7 +3689,7 @@ entries:
       rows:
         - 'w.chang-friends-and-enemies 247: all'
         - 'via x.1963-08-20.national-review-diplomatic-pearl-harbor: all'
-    tags: [polity:us, name:buckley-william-f-jr, ok:fields-place]
+    tags: [polity:us, name:buckley-william-f-jr, ok:fields-place, a:place:moscow, a:place:pearl-harbor]
   - id: cal.1963-08-21.vietnam
     when: Aug. 21
     date: '1963-08-21'
@@ -3739,7 +3741,7 @@ entries:
         - 'w.sen-church-alleged-assassination-plots 218: 1, 6'
         - 'w.lich-su-khang-chien-chong-my III, 313: 1, 2, 3, 7'
         - 'w.moyar-triumph-forsaken 232 n.6: 4'
-    tags: [name:ngo-dinh-nhu, name:lodge-henry-cabot, place:saigon, place:hue]
+    tags: [name:ngo-dinh-nhu, name:lodge-henry-cabot, place:saigon, place:hue, a:place:saigon, a:place:hue]
     time_range:
       - 1963-08-20T10:00Z
       - 1963-08-20T22:00Z
@@ -3778,7 +3780,7 @@ entries:
     thread: trade
     c: Proclamation 3548. The Tariff Schedules of the United States in force Aug. 31, under the Tariff Classification Act of 1962.
     n: '[Proclamation 3548—Proclamation to Make Effective the Tariff Schedules of the United States](https://www.presidency.ucsb.edu/documents/proclamation-3548-proclamation-make-effective-the-tariff-schedules-the-united-states) (Aug. 21, 1963). To check: [[w.zeiler-american-trade-and-power]]. See [[cal.1962-10-11.trade]].'
-    tags: [name:kennedy-john-f]
+    tags: [name:kennedy-john-f, a:polity:us]
     short: the new tariff schedules
     time_range:
       - 1963-08-21T13:00Z
@@ -3828,7 +3830,7 @@ entries:
         - 'w.branch-parting-the-waters 870-71: all'
         - 'via w.branch-parting-the-waters 870 n.2a: all'
         - 'via w.branch-parting-the-waters 870 n.2b: all'
-    tags: [name:king-martin-luther-jr, name:shores-arthur-d, state:il, city:chicago]
+    tags: [name:king-martin-luther-jr, name:shores-arthur-d, state:il, city:chicago, a:place:chicago, a:place:birmingham, a:place:alabama]
   - id: cal.1963-08-21.king-2
     when: Aug. 21
     date: '1963-08-21'
@@ -3840,7 +3842,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 870: all'
         - 'via w.branch-parting-the-waters 870 n.1: all'
-    tags: [name:levison-stanley-d, name:king-martin-luther-jr]
+    tags: [name:levison-stanley-d, name:king-martin-luther-jr, a:place:birmingham]
   - id: cal.1963-08-21.china-leadership
     when: Aug. 21
     date: '1963-08-21'
@@ -3852,7 +3854,7 @@ entries:
       c: 14034ee7
       rows:
         - 'w.yang-shangkun-riji II, 308: all'
-    tags: [polity:prc, vis:only:prc, name:chai-mo, name:mei-xing, name:tian-jiaying, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:chai-mo, name:mei-xing, name:tian-jiaying, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-20T22:00Z
       - 1963-08-21T04:00Z
@@ -3869,7 +3871,7 @@ entries:
       c: 36c409a7
       rows:
         - 'w.lich-su-khang-chien-chong-my III, 313: 2'
-    tags: [polity:rvn]
+    tags: [polity:rvn, a:place:saigon]
   - id: cal.1963-08-21.china-leadership-2
     when: Aug. 21
     date: '1963-08-21'
@@ -3882,7 +3884,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 79–81, 84–85: all'
         - 'via x.1963-08-21.letter-ccp-liaison-department-soviet-policy-guinea: ?'
-    tags: [polity:prc, vis:only:prc, polity:gn, polity:ml]
+    tags: [polity:prc, vis:only:prc, polity:gn, polity:ml, a:polity:gn, a:polity:ml, a:polity:ussr]
   - id: cal.1963-08-21.china-leadership-3
     when: Aug. 21
     date: '1963-08-21'
@@ -3891,7 +3893,7 @@ entries:
     also: [china-industry]
     c: Qinhuangdao 秦皇岛. Zhu De 朱德 inspects the new wharf 秦皇岛新建码头 and the glass fiber works 秦皇岛玻璃纤维厂.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1881. Names: Zhu De.'
-    tags: [polity:prc, name:zhu-de]
+    tags: [polity:prc, name:zhu-de, a:place:qinhuangdao]
   - id: cal.1963-08-21.soviet-union
     when: Aug. 21
     date: '1963-08-21'
@@ -3899,7 +3901,7 @@ entries:
     also: [china-polemic, china]
     c: The Soviet government issues a statement in reply to the Chinese government's of Aug. 15. It defends the test-ban treaty, says the Soviet Union will give nuclear weapons to no other state, China included, and charges the Chinese leaders with making public confidential matter on the defense of the socialist countries, and with being ready to stake the lives of hundreds of millions on a thermonuclear war. The Soviet government says it will draw its own conclusions.
     n: '[[w.peking-review]], no. 36, 7 (the Chinese reply: "On August 21 the Soviet Government issued a statement"), 16–23 (the text in English, "as published in Moscow News"). To check: *Pravda* and *Izvestiia* of the first printing. Check: the day of the first printing; the Review has *Renmin ribao* print it Sept. 1.'
-    tags: [polity:ussr, polity:prc]
+    tags: [polity:ussr, polity:prc, a:polity:ussr, a:polity:prc]
   - id: cal.1963-08-22.open-housing
     when: Aug. 22
     date: '1963-08-22'
@@ -3911,7 +3913,7 @@ entries:
       c: 84006dd0
       rows:
         - 'w.cohen-american-pharaoh 305: all'
-    tags: [state:il, city:chicago, name:daley-richard-j]
+    tags: [state:il, city:chicago, name:daley-richard-j, a:place:chicago]
   - id: cal.1963-08-22.king
     when: Aug. 22–23
     date: '1963-08-22'
@@ -3939,7 +3941,7 @@ entries:
       rows:
         - 'w.moyar-triumph-forsaken 233: all'
         - 'via w.moyar-triumph-forsaken 233 n.11a: all'
-    tags: [name:halberstam-david, name:ngo-dinh-nhu, place:hue]
+    tags: [name:halberstam-david, name:ngo-dinh-nhu, place:hue, a:place:hue]
     time_range:
       - 1963-08-22T09:00Z
       - 1963-08-22T12:00Z
@@ -3958,7 +3960,7 @@ entries:
       c: 1e99520c
       rows:
         - 'w.moyar-triumph-forsaken 238: all'
-    tags: [name:lodge-henry-cabot, name:harkins-paul-d, place:tan-son-nhut]
+    tags: [name:lodge-henry-cabot, name:harkins-paul-d, place:tan-son-nhut, a:place:tan-son-nhut]
   - id: cal.1963-08-22.china-leadership
     when: Aug. 22
     date: '1963-08-22'
@@ -3971,7 +3973,7 @@ entries:
       c: bd7125db
       rows:
         - 'w.zhou-enlai-waijiao-huodong 369: all'
-    tags: [polity:prc, polity:br, name:zhou-enlai]
+    tags: [polity:prc, polity:br, name:zhou-enlai, a:place:peking, a:polity:br, a:polity:prc]
   - id: cal.1963-08-22.china-leadership-2
     when: Aug. 22
     date: '1963-08-22'
@@ -3997,7 +3999,7 @@ entries:
       c: 409604fd
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 296: all'
-    tags: [polity:prc, polity:cu, polity:us, name:roa-y-garcia-raul]
+    tags: [polity:prc, polity:cu, polity:us, name:roa-y-garcia-raul, a:polity:prc, a:polity:cu]
   - id: cal.1963-08-22.china-leadership-3
     when: Aug. 22
     date: '1963-08-22'
@@ -4011,7 +4013,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVII, 43–45: all'
         - 'via w.jianguo-yilai-mao-zedong XVII, 44 n.1a: all'
         - 'via w.jianguo-yilai-mao-zedong XVII, 44 n.1b: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:gheorghiu-dej-gheorghe, name:maurer-ion-gheorghe, polity:ro]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:gheorghiu-dej-gheorghe, name:maurer-ion-gheorghe, polity:ro, a:polity:ro]
   - id: cal.1963-08-22.china-leadership-4
     when: Aug. 22
     date: '1963-08-22'
@@ -4023,7 +4025,7 @@ entries:
       c: c0c2f1d4
       rows:
         - 'w.yang-shangkun-riji II, 308: all'
-    tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-21T22:00Z
       - 1963-08-22T04:00Z
@@ -4039,7 +4041,7 @@ entries:
       c: 8f63c38d
       rows:
         - 'w.yang-shangkun-riji II, 308: all'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-22T14:00Z
       - 1963-08-22T16:00Z
@@ -4056,7 +4058,7 @@ entries:
       c: c55490d2
       rows:
         - 'w.lich-su-khang-chien-chong-my III, 313: 2'
-    tags: [polity:rvn]
+    tags: [polity:rvn, a:place:saigon]
   - id: cal.1963-08-22.china-leadership-6
     when: Aug. 22
     date: '1963-08-22'
@@ -4064,7 +4066,7 @@ entries:
     also: [comecon]
     c: Chen Yi 陈毅 cables Corneliu Mănescu, Romania's Foreign Minister, on the nineteenth anniversary of Romania's liberation.
     n: '[[w.chen-yi-nianpu]], 983. Names: Chen Yi, Mănescu.'
-    tags: [polity:prc, polity:ro, name:chen-yi, name:manescu-corneliu, ok:fields-place]
+    tags: [polity:prc, polity:ro, name:chen-yi, name:manescu-corneliu, ok:fields-place, a:polity:ro]
   - id: cal.1963-08-23.foreign-aid
     when: Aug. 23
     date: '1963-08-23'
@@ -4080,7 +4082,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=704: 1, 2'
         - 'https://voteview.com/rollcall/RH0880062: 1'
         - 'w.reeves-president-kennedy 560: 1'
-    tags: [name:kennedy-john-f]
+    tags: [name:kennedy-john-f, a:place:hyannis-port]
     short: the House's cut
     time_range:
       - 1963-08-23T16:00Z
@@ -4095,7 +4097,7 @@ entries:
     also: [space]
     c: Kennedy talks with Balewa, Prime Minister of Nigeria, in Lagos, by telephone relayed through the Syncom satellite.
     n: 'Conversation With the Prime Minister of Nigeria by Means of the Syncom Communications Satellite, [1963 Pub. Papers 640](https://www.govinfo.gov/content/pkg/PPP-1963-book1/pdf/PPP-1963-book1.pdf#page=698) (Aug. 23, 1963). See [[cal.1962-07-10.space]]. Names: Balewa.'
-    tags: [name:kennedy-john-f, name:balewa-abubakar-tafawa, polity:ng]
+    tags: [name:kennedy-john-f, name:balewa-abubakar-tafawa, polity:ng, a:polity:ng, a:place:lagos]
   - id: cal.1963-08-23.robert-kennedy
     when: Aug. 23
     date: '1963-08-23'
@@ -4109,7 +4111,7 @@ entries:
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 408: all'
         - 'via w.schlesinger-robert-kennedy-and-his 408 n.85: all'
-    tags: [name:kennedy-robert-f]
+    tags: [name:kennedy-robert-f, a:place:chicago]
   - id: cal.1963-08-23.vietnam-congress
     when: Aug. 23
     date: '1963-08-23'
@@ -4123,7 +4125,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1963-pt12/pdf/GPO-CRECB-1963-pt12-3-2.pdf: 1, 2'
         - 'w.gibbons-u-s-government-and II, 191: 1'
         - 'via w.gibbons-u-s-government-and II, 191 n.151a: 1, 2'
-    tags: [name:morse-wayne, name:ngo-dinh-diem]
+    tags: [name:morse-wayne, name:ngo-dinh-diem, a:polity:us]
     time_range:
       - 1963-08-23T16:00Z
       - 1963-08-23T22:49Z
@@ -4141,7 +4143,7 @@ entries:
       rows:
         - 'w.kabaservice-rule-and-ruin 66: all'
         - 'via w.kabaservice-rule-and-ruin 66 n.134: all'
-    tags: [name:ashbrook-john-m, name:rockefeller-nelson]
+    tags: [name:ashbrook-john-m, name:rockefeller-nelson, a:place:san-francisco]
   - id: cal.1963-08-23.intelligence
     when: Aug. 23
     date: '1963-08-23'
@@ -4173,7 +4175,7 @@ entries:
       c: f70d7903
       rows:
         - 'w.novak-agony-of-the-g 234 n.11: all'
-    tags: [name:goldwater-barry-m, name:rockefeller-nelson, city:atlanta]
+    tags: [name:goldwater-barry-m, name:rockefeller-nelson, city:atlanta, a:place:atlanta]
   - id: cal.1963-08-23.robert-kennedy-2
     when: Aug. 23
     date: '1963-08-23'
@@ -4186,7 +4188,7 @@ entries:
       rows:
         - 'w.thomas-robert-kennedy 261: all'
         - 'via w.thomas-robert-kennedy 261 n.slum-areas: all'
-    tags: [name:kennedy-robert-f, name:daley-richard-j, name:giancana-sam, city:chicago, state:il]
+    tags: [name:kennedy-robert-f, name:daley-richard-j, name:giancana-sam, city:chicago, state:il, a:place:chicago]
     time_range:
       - 1963-08-23T14:00Z
       - 1963-08-23T22:00Z
@@ -4220,7 +4222,7 @@ entries:
     also: [china-economy]
     c: 'Zhou Enlai, in the same speech, puts forward "the line and aims for developing the national economy": the three red flags, the general line above all, as program; agriculture the base and industry the leader as line; construction and production in the order of farming, light, heavy industry. After the transition of 1963–65 and the ten-year plan of 1966–75 an independent national economic system is to be basically set up, which takes in farming, commerce, science, culture, education and defense as well as industry; the proportions of its branches to be studied from China''s facts.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 575 (Aug. 23, 1963). Made public: 1997. To check: the speech. Names: Zhou Enlai.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:polity:prc]
   - id: cal.1963-08-23.china-leadership-2
     when: Aug. 23–24
     date: '1963-08-23'
@@ -4242,7 +4244,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 369: all'
         - 'w.peng-zhen-nianpu-1902 IV, 288: ?'
-    tags: [polity:prc, polity:ro, name:zhou-enlai]
+    tags: [polity:prc, polity:ro, name:zhou-enlai, a:place:peking, a:polity:ro]
     time_range:
       - 1963-08-23T11:00Z
       - 1963-08-23T14:00Z
@@ -4259,7 +4261,7 @@ entries:
       c: 636b3c9a
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 296: all'
-    tags: [polity:prc, polity:ussr, vis:only:prc+ussr]
+    tags: [polity:prc, polity:ussr, vis:only:prc+ussr, a:polity:prc]
   - id: cal.1963-08-23.china-leadership-4
     when: Aug. 23
     date: '1963-08-23'
@@ -4271,7 +4273,7 @@ entries:
       c: 57d08dda
       rows:
         - 'w.yang-shangkun-riji II, 308: all'
-    tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-22T22:00Z
       - 1963-08-23T04:00Z
@@ -4290,7 +4292,7 @@ entries:
       c: 534ce6ce
       rows:
         - 'w.yang-shangkun-riji II, 308: all'
-    tags: [polity:prc, vis:only:prc, name:wang-yuming, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:wang-yuming, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-22T22:00Z
       - 1963-08-23T04:00Z
@@ -4307,7 +4309,7 @@ entries:
       c: 851c322e
       rows:
         - 'w.yang-shangkun-riji II, 308: all'
-    tags: [polity:prc, vis:only:prc, name:chen-bingchen, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:chen-bingchen, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-23T11:00Z
       - 1963-08-23T14:00Z
@@ -4325,7 +4327,7 @@ entries:
       title: Commentary
       text:
         - 'Chiu (1965): with the Republic of China a party, Communist China "will never accept the Treaty," for that would create the impression of "two Chinas" (Hungdah Chiu, "Communist China''s Attitude Towards Nuclear Tests," 21 *China Q.* 96, n.53 (1965)).'
-    tags: [polity:roc, polity:us, name:tingfu-f-tsiang]
+    tags: [polity:roc, polity:us, name:tingfu-f-tsiang, a:polity:roc, a:polity:us]
     aliases: [cal.1963-09-11.testing-2]
   - id: cal.1963-08-23.europe-and-the-alliance-federal-republic
     when: Aug. 23
@@ -4393,7 +4395,7 @@ entries:
         - 'w.taylor-swords-and-plowshares 292: 8'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v03/d281: 1, 2, 3, 4, 5, 6, 7, 9'
         - 'w.sen-church-alleged-assassination-plots 218–19: 5, 7, 9'
-    tags: [name:hilsman-roger, name:harriman-w-averell, name:forrestal-michael-v, name:ball-george-w, name:kennedy-john-f, name:rusk-dean, name:mcnamara-robert-s, name:mccone-john-a, name:lodge-henry-cabot, name:ngo-dinh-diem, name:ngo-dinh-nhu, name:bundy-mcgeorge, ok:note-substance]
+    tags: [name:hilsman-roger, name:harriman-w-averell, name:forrestal-michael-v, name:ball-george-w, name:kennedy-john-f, name:rusk-dean, name:mcnamara-robert-s, name:mccone-john-a, name:lodge-henry-cabot, name:ngo-dinh-diem, name:ngo-dinh-nhu, name:bundy-mcgeorge, ok:note-substance, a:place:hyannis-port]
     short: cable 243
   - id: cal.1963-08-24.goldwater
     when: Aug. 24
@@ -4411,7 +4413,7 @@ entries:
         - 'via w.goldberg-barry-goldwater 177 n.159: 1'
         - 'w.novak-agony-of-the-g 237–38 & n.1: 1'
         - 'via w.novak-agony-of-the-g 237 n.1: 1'
-    tags: [name:goldwater-barry-m, name:alsop-stewart]
+    tags: [name:goldwater-barry-m, name:alsop-stewart, a:place:arizona]
   - id: cal.1963-08-24.vietnam-2
     when: Aug. 24
     date: '1963-08-24'
@@ -4425,7 +4427,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v03/d278: 1, 2'
         - 'w.preston-war-council 121–22: 2'
         - 'via w.preston-war-council 121 n.57c: 2'
-    tags: [name:forrestal-michael-v, name:kennedy-john-f, name:ngo-dinh-nhu, name:ngo-dinh-diem, name:harriman-w-averell, name:hilsman-roger]
+    tags: [name:forrestal-michael-v, name:kennedy-john-f, name:ngo-dinh-nhu, name:ngo-dinh-diem, name:harriman-w-averell, name:hilsman-roger, a:polity:us, a:place:saigon]
     time_range:
       - 1963-08-24T13:00Z
       - 1963-08-24T21:00Z
@@ -4476,7 +4478,7 @@ entries:
       rows:
         - 'w.moyar-triumph-forsaken 234: all'
         - 'via w.moyar-triumph-forsaken 234 n.13: all'
-    tags: [name:halberstam-david, place:hue]
+    tags: [name:halberstam-david, place:hue, a:place:hue]
     time_range:
       - 1963-08-24T09:00Z
       - 1963-08-24T12:00Z
@@ -4494,7 +4496,7 @@ entries:
       c: 92c53259
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 296: all'
-    tags: [polity:prc, polity:cs]
+    tags: [polity:prc, polity:cs, a:place:prague]
   - id: cal.1963-08-24.china-leadership
     when: Aug. 24
     date: '1963-08-24'
@@ -4506,7 +4508,7 @@ entries:
       c: 6e44c82a
       rows:
         - 'w.yang-shangkun-riji II, 308: all'
-    tags: [polity:prc, vis:only:prc, name:mei-xing, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:mei-xing, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-23T22:00Z
       - 1963-08-24T04:00Z
@@ -4519,7 +4521,7 @@ entries:
     thread: vietnam
     c: Saigon. Some 1,200 students of the Polytechnic, 700 of the School of Pharmacy and over 1,200 of the Law School leave exams and classes, Aug. 24, and rally against the Diệm government. Aug. 25 several thousand students and pupils hold a large rally at the Bến Thành market; the police break it up, the student Quách Thị Trang killed, nearly 200 taken to the Quang Trung training center.
     n: '[[w.lich-su-khang-chien-chong-my]], III, 313.'
-    tags: [polity:rvn]
+    tags: [polity:rvn, a:place:saigon]
   - id: cal.1963-08-24.china-leadership-2
     when: Aug. 24
     date: '1963-08-24'
@@ -4532,7 +4534,7 @@ entries:
       c: a806ea4d
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 288: all'
-    tags: [polity:prc, name:peng-zhen, polity:cm, polity:gh, polity:sd]
+    tags: [polity:prc, name:peng-zhen, polity:cm, polity:gh, polity:sd, a:place:peking, a:polity:lk, a:polity:nz, a:polity:gh, a:polity:sd, a:polity:cm, a:place:zanzibar, a:polity:prc, a:place:hiroshima]
     time_range:
       - 1963-08-24T04:00Z
       - 1963-08-24T10:00Z
@@ -4545,7 +4547,7 @@ entries:
     thread: china-leadership
     c: 'Near Wujiahuayuan 吴家花园, Peking 北京. Peng Dehuai 彭德怀 calls on the Wang family at Hucheng 虎城 no. 19 and asks whether they have a free market there: ten-odd li away, he is told.'
     n: '[[w.peng-dehuai-nianpu]], 779. The words: 晚上 (779). Made public: 1998. Names: Peng Dehuai.'
-    tags: [polity:prc, vis:only:prc, name:peng-dehuai]
+    tags: [polity:prc, vis:only:prc, name:peng-dehuai, a:place:peking]
     time_range:
       - 1963-08-24T11:00Z
       - 1963-08-24T14:00Z
@@ -4560,7 +4562,7 @@ entries:
     thread: vietnam
     c: 'Early evening. Gilpatric telephones Taylor at his quarters, Fort Myer, from his Maryland farm: Forrestal has told him the substance of the cable, for information, not Defense concurrence, the President having approved it. Gilpatric outlines it; both are concerned at its substance and at the handling.'
     n: '[[w.taylor-swords-and-plowshares]], 292 ("the early evening of August 24"; Taylor''s account). See [[cal.1963-08-24.vietnam]]. Names: Gilpatric, Taylor, Forrestal.'
-    tags: [name:gilpatric-roswell-l, name:taylor-maxwell, name:forrestal-michael-v]
+    tags: [name:gilpatric-roswell-l, name:taylor-maxwell, name:forrestal-michael-v, a:place:maryland]
     time_range:
       - 1963-08-24T23:00Z
       - 1963-08-25T02:00Z
@@ -4605,7 +4607,7 @@ entries:
     also: [soviet-union]
     c: Split. Khrushchev 赫鲁晓夫, in a speech on his Yugoslav trip, says the Soviet and Yugoslav positions coincide on most international questions, and that their agreement in action is a major factor in world politics and helps peaceful coexistence between all states; he has said too that Soviet and Yugoslav communists cannot have basic contradictions. Reported by the Albanian paper's article.
     n: '"Heluxiaofu Nansilafu zhi xing de jieguo; A''erbaniya "Renmin zhi sheng bao" shisan ri fabiao de wenzhang" 〈赫鲁晓夫南斯拉夫之行的结果 阿尔巴尼亚《人民之声报》十三日发表的文章〉 ("The results of Khrushchev''s Yugoslav trip: article printed in the Albanian *Renmin zhi sheng bao* of the 13th"), [[w.renmin-ribao]], [Sept. 29, 1963, 4](https://cn.govopendata.com/renminribao/1963/09/29/4/). The words: 赫鲁晓夫八月二十四日在斯普利特发表的讲话中公开声称 (Sept. 29, 1963, 4). Names: Khrushchev. Check: the speech''s text, known here only from the Albanian paper''s quotations, which the *Renmin ribao* printed.'
-    tags: [polity:ussr, polity:yu, name:khrushchev-nikita-s]
+    tags: [polity:ussr, polity:yu, name:khrushchev-nikita-s, a:place:split]
   - id: cal.1963-08-25.opinion-5
     when: Aug. 25
     date: '1963-08-25'
@@ -4648,7 +4650,7 @@ entries:
         - 'w.ball-past-has-another-pattern 372: 1'
         - 'via w.ball-past-has-another-pattern 372 n.17: 1'
         - 'w.sen-church-alleged-assassination-plots 219: ?'
-    tags: [name:lodge-henry-cabot, name:ngo-dinh-diem, name:ngo-dinh-nhu, name:harkins-paul-d, name:forrestal-michael-v, name:kennedy-john-f]
+    tags: [name:lodge-henry-cabot, name:ngo-dinh-diem, name:ngo-dinh-nhu, name:harkins-paul-d, name:forrestal-michael-v, name:kennedy-john-f, a:place:hyannis-port]
     time_range:
       - 1963-08-25T01:00Z
       - 1963-08-25T09:00Z
@@ -4669,7 +4671,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v03/d286: 1'
         - 'w.ball-past-has-another-pattern 372: 2'
-    tags: [name:lodge-henry-cabot, name:nguyen-khanh, name:ball-george-w, name:forrestal-michael-v]
+    tags: [name:lodge-henry-cabot, name:nguyen-khanh, name:ball-george-w, name:forrestal-michael-v, a:place:saigon]
     time_range:
       - 1963-08-25T13:00Z
       - 1963-08-25T21:00Z
@@ -4702,7 +4704,7 @@ entries:
       rows:
         - 'w.moyar-triumph-forsaken 234: all'
         - 'via w.moyar-triumph-forsaken 234 n.16: all'
-    tags: [name:halberstam-david, place:my-tho]
+    tags: [name:halberstam-david, place:my-tho, a:place:my-tho]
     time_range:
       - 1963-08-25T09:00Z
       - 1963-08-25T12:00Z
@@ -4760,7 +4762,7 @@ entries:
         - 'w.taylor-swords-and-plowshares 293–94: 2'
         - 'w.mcnamara-in-retrospect ch. 3 at nn.8–11: 1, 3'
         - 'w.schlesinger-robert-kennedy-and-his 713: 4'
-    tags: [name:kennedy-john-f, name:mcnamara-robert-s, name:gilpatric-roswell-l, name:taylor-maxwell, name:rusk-dean, name:ball-george-w, name:harriman-w-averell, name:hilsman-roger, name:colby-william-e, name:krulak-victor-h, name:nolting-frederick-e-jr, name:forrestal-michael-v, name:mccone-john-a, name:johnson-lyndon-b, name:ngo-dinh-diem, name:ngo-dinh-nhu]
+    tags: [name:kennedy-john-f, name:mcnamara-robert-s, name:gilpatric-roswell-l, name:taylor-maxwell, name:rusk-dean, name:ball-george-w, name:harriman-w-averell, name:hilsman-roger, name:colby-william-e, name:krulak-victor-h, name:nolting-frederick-e-jr, name:forrestal-michael-v, name:mccone-john-a, name:johnson-lyndon-b, name:ngo-dinh-diem, name:ngo-dinh-nhu, a:polity:us]
   - id: cal.1963-08-26.vietnam-saigon
     when: Aug. 26
     date: '1963-08-26'
@@ -4777,7 +4779,7 @@ entries:
         - 'via w.miller-misalliance 291 n.43: 1, 2, 3, 4'
         - 'w.sen-church-alleged-assassination-plots 219: ?'
         - 'w.miller-misalliance 291 n.43: 4'
-    tags: [name:lodge-henry-cabot, name:harkins-paul-d, name:trueheart-william-c, name:mecklin-john, name:conein-lucien, name:tran-thien-khiem, name:tran-van-don, name:nguyen-khanh, place:saigon]
+    tags: [name:lodge-henry-cabot, name:harkins-paul-d, name:trueheart-william-c, name:mecklin-john, name:conein-lucien, name:tran-thien-khiem, name:tran-van-don, name:nguyen-khanh, place:saigon, a:place:saigon, a:place:pleiku]
     time_range:
       - 1963-08-25T22:00Z
       - 1963-08-26T04:00Z
@@ -4813,7 +4815,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v03/d296: all'
         - 'via w.preston-war-council 124 n.63a: all'
-    tags: [name:forrestal-michael-v, name:kennedy-john-f, name:lodge-henry-cabot, name:ngo-dinh-diem, name:hilsman-roger, name:bundy-mcgeorge]
+    tags: [name:forrestal-michael-v, name:kennedy-john-f, name:lodge-henry-cabot, name:ngo-dinh-diem, name:hilsman-roger, name:bundy-mcgeorge, a:polity:us]
     time_range:
       - 1963-08-26T13:00Z
       - 1963-08-26T21:00Z
@@ -4832,7 +4834,7 @@ entries:
       c: becb7b1c
       rows:
         - 'w.dobrynin-in-confidence 109–10: all'
-    tags: [name:dobrynin-anatoly, name:kennedy-john-f, name:khrushchev-nikita-s, name:teller-edward, name:goldwater-barry-m]
+    tags: [name:dobrynin-anatoly, name:kennedy-john-f, name:khrushchev-nikita-s, name:teller-edward, name:goldwater-barry-m, a:polity:cu]
     time_range:
       - 1963-08-26T13:00Z
       - 1963-08-26T21:00Z
@@ -4851,7 +4853,7 @@ entries:
       c: f3ca076c
       rows:
         - 'w.cohen-american-pharaoh 307: all'
-    tags: [state:il, city:chicago]
+    tags: [state:il, city:chicago, a:place:chicago]
     time_range:
       - 1963-08-26T09:00Z
       - 1963-08-26T12:00Z
@@ -4870,7 +4872,7 @@ entries:
       c: a9d9c909
       rows:
         - 'w.young-easy-burden 271: all'
-    tags: [name:king-martin-luther-jr, name:young-andrew-j-jr]
+    tags: [name:king-martin-luther-jr, name:young-andrew-j-jr, a:place:washington]
   - id: cal.1963-08-26.republican-party-congress
     when: Aug. 26
     date: '1963-08-26'
@@ -4889,7 +4891,7 @@ entries:
     thread: vietnam-saigon
     c: Early morning. The Voice of America in South Vietnam blames Nhu for the raids of Aug. 21 and absolves the army; it reports speculation that the United States may suspend aid to the government.
     n: '[[w.sen-church-alleged-assassination-plots]], 219 (citing the Pentagon Papers, Gravel ed., II, 212). Made public: the Church Committee''s interim report, Nov. 20, 1975. See [[cal.1963-08-25.vietnam-3]]. Names: Nhu.'
-    tags: [name:ngo-dinh-nhu]
+    tags: [name:ngo-dinh-nhu, a:polity:rvn, a:polity:us]
   - id: cal.1963-08-26.vietnam-saigon-3
     when: Aug. 26
     date: '1963-08-26'
@@ -4935,7 +4937,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 575: ?'
         - 'w.zhou-enlai-waijiao-huodong 369: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 296–297: 1, 2, 4'
-    tags: [polity:prc, polity:be, name:zhou-enlai, vis:only:prc+be]
+    tags: [polity:prc, polity:be, name:zhou-enlai, vis:only:prc+be, a:polity:be, a:polity:prc]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-26.china-leadership-3
     when: Aug. 26
@@ -4946,7 +4948,7 @@ entries:
       - cal.1963-08-26.china-leadership-2
     c: Zhou Enlai reads the Ministry of Communications Party group's report on inspecting the safety of ocean ships at the South China ports and notes points to watch on the routes of ocean freighters and passenger ships and other matters.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 576 (Aug. 26, 1963). Made public: 1997. The order: after [[cal.1963-08-26.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 575, 576). Names: Zhou Enlai.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:polity:prc]
   - id: cal.1963-08-26.china
     when: Aug. 26
     date: '1963-08-26'
@@ -4961,7 +4963,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 297: all'
         - 'w.peking-review no. 36, 3: ?'
-    tags: [polity:prc, polity:in]
+    tags: [polity:prc, polity:in, a:polity:prc, a:polity:in]
   - id: cal.1963-08-26.africa
     when: Aug. 26
     date: '1963-08-26'
@@ -4977,7 +4979,7 @@ entries:
     also: [south-asia]
     c: 'The Foreign Ministry sends a note to the Indian embassy: by verified information a large number of peaceful, law-abiding Chinese are still interned in "the Indian concentration camp and prisons", and China will send ships a fourth time to bring them home. It asks the Indian government for a complete list of the interned with their health, for proper facilities and safety for the Chinese embassy''s officials at their work, and for concrete talks with the embassy on the shipping: the time and port of embarkation, and bringing out their property.'
     n: '[[w.peking-review]], no. 36, 5 (the note of Aug. 26, in the report on the third group). To check: the note, [[w.zhonghua-renmin-gongheguo-waijiao-2001]]. Check: whether the Ministry''s chronicle lists this note; its entry for the day gives only the note on the eastern sector.'
-    tags: [polity:prc, polity:in]
+    tags: [polity:prc, polity:in, a:polity:prc]
   - id: cal.1963-08-27.railroads
     when: Aug. 27–28
     date: '1963-08-27'
@@ -5026,7 +5028,7 @@ entries:
     also: [governors, elections-1963]
     c: 'Mississippi''s Democratic runoff for governor: Paul Johnson over Coleman, 261,493 to 194,958, 57.3 percent. Johnson ran against Coleman''s ties to Kennedy.'
     n: '[Wikipedia, "1963 Mississippi gubernatorial election"](https://en.wikipedia.org/wiki/1963_Mississippi_gubernatorial_election). Check: *Mississippi Official and Statistical Register, 1964–1968*. See [[cal.1963-08-06.mississippi-ms]]. Names: Paul Johnson, J. P. Coleman.'
-    tags: [state:ms, name:johnson-paul-b-jr, name:coleman-j-p, name:kennedy-john-f]
+    tags: [state:ms, name:johnson-paul-b-jr, name:coleman-j-p, name:kennedy-john-f, a:place:mississippi]
     time_range:
       - 1963-08-28T02:00Z
       - 1963-08-28T08:00Z
@@ -5131,7 +5133,7 @@ entries:
         - 'w.branch-parting-the-waters 875-76: 1, 2'
         - 'via w.branch-parting-the-waters 875 n.2a: 1, 2'
         - 'via w.branch-parting-the-waters 875 n.2b: 1'
-    tags: [name:king-martin-luther-jr, city:washington]
+    tags: [name:king-martin-luther-jr, city:washington, a:place:washington]
     time_range:
       - 1963-08-27T22:00Z
       - 1963-08-28T10:00Z
@@ -5163,7 +5165,7 @@ entries:
       rows:
         - 'w.moyar-triumph-forsaken 234: all'
         - 'via w.moyar-triumph-forsaken 234 n.17a: all'
-    tags: [name:halberstam-david, name:duong-van-minh]
+    tags: [name:halberstam-david, name:duong-van-minh, a:polity:rvn]
     time_range:
       - 1963-08-27T09:00Z
       - 1963-08-27T12:00Z
@@ -5195,7 +5197,7 @@ entries:
       - cal.1963-08-27.china-leadership-6
     c: Mao receives Thakin Ba Thein Tin, Vice-Chairman of the Communist Party of Burma; Deng Xiaoping and Li Qixin present. Unite the many, the more patriotic included, against the few; unite all anti-imperialist forces; oppose only the imperialists' lackeys and the comprador bourgeoisie; persuade General Ne Win to the same; and sends regards to Ne Win from himself, Liu Shaoqi and Zhou Enlai.
     n: '[[w.zedong-mao-zedong-nianpu]], V, Aug. 27, 1963. [[w.deng-xiaoping-nianpu-1904]], III, 1771 (Aug. 27, 1963; afternoon, 下午; Deng accompanies Mao in meeting Thakin Ba Thein Tin 德钦巴登项, vice-chairman of the Central Committee of the Burmese Communist Party). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1771 (2009; copyright page seen: no 内部 mark), the meeting; [[w.zedong-mao-zedong-nianpu]], V, Aug. 27, 1963 (2013; marking not seen), Mao''s words. The order: after [[cal.1963-08-27.china-leadership-6]], the printed order alone ([[w.deng-xiaoping-nianpu-1904]], III, 1771, its order on the page). Names: Mao Zedong, Deng Xiaoping, Ne Win, Liu Shaoqi, Zhou Enlai, Thakin Ba Thein Tin, Li Qixin. Check: whether the press reported the reception at the time; if so, only Mao''s words take "Made public:".'
-    tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:ne-win, name:liu-shaoqi, name:zhou-enlai, vis:only:prc, name:li-qixin, name:thakin-ba-thein-tin]
+    tags: [polity:prc, name:mao-zedong, name:deng-xiaoping, name:ne-win, name:liu-shaoqi, name:zhou-enlai, vis:only:prc, name:li-qixin, name:thakin-ba-thein-tin, a:polity:bu]
   - id: cal.1963-08-27.china-leadership-2
     when: Aug. 27
     date: '1963-08-27'
@@ -5215,7 +5217,7 @@ entries:
       c: 4fc5035d
       rows:
         - 'w.zhou-enlai-waijiao-huodong 369: all'
-    tags: [polity:prc, polity:drv, name:zhou-enlai]
+    tags: [polity:prc, polity:drv, name:zhou-enlai, a:place:peking]
   - id: cal.1963-08-27.china-leadership-4
     when: Aug. 27
     date: '1963-08-27'
@@ -5227,7 +5229,7 @@ entries:
       c: 63aad566
       rows:
         - 'w.yang-shangkun-riji II, 309: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-27T04:00Z
       - 1963-08-27T10:00Z
@@ -5244,7 +5246,7 @@ entries:
       c: e3b345e3
       rows:
         - 'w.yang-shangkun-riji II, 309: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-27T11:00Z
       - 1963-08-27T14:00Z
@@ -5279,7 +5281,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 117: all'
         - 'via x.1963-08-27.prc-embassy-burma-mfa-august-27-1963: ?'
-    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:ne-win]
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:ne-win, a:polity:bu]
   - id: cal.1963-08-27.china-leadership-8
     when: Aug. 27
     date: '1963-08-27'
@@ -5289,7 +5291,7 @@ entries:
     thread: china-leadership
     c: Chen Yun 陈云 goes from Qingdao 青岛 to Jinan 济南.
     n: '[[w.chen-yun-nianpu-xiuding]], III, 141. Names: Chen Yun.'
-    tags: [polity:prc, name:chen-yun]
+    tags: [polity:prc, name:chen-yun, a:place:qingdao, a:place:jinan]
   - id: cal.1963-08-27.africa
     when: Aug. 27
     date: '1963-08-27'
@@ -5303,7 +5305,7 @@ entries:
       c: 9ef488d7
       rows:
         - 'https://cn.govopendata.com/renminribao/1963/09/11/6/: 1, 2'
-    tags: [polity:gh, polity:us, name:w-e-b-du-bois]
+    tags: [polity:gh, polity:us, name:w-e-b-du-bois, a:place:accra]
     time_zone: Africa/Accra
   - id: cal.1963-08-27.china-foreign
     when: Aug. 27
@@ -5319,7 +5321,7 @@ entries:
     also: [china-foreign]
     c: Mao receives Racine Kane, director of the national broadcasting station of Mali.
     n: '[[w.peking-review]], no. 36, 4 ("Guests From Africa"). Names: Mao Zedong, Kane.'
-    tags: [ok:fields-place, polity:prc, polity:ml, name:mao-zedong, name:racine-kane]
+    tags: [ok:fields-place, polity:prc, polity:ml, name:mao-zedong, name:racine-kane, a:polity:ml]
   - id: cal.1963-08-28.march-on-washington
     when: Aug. 28
     date: '1963-08-28'
@@ -5372,7 +5374,7 @@ entries:
         - 'w.anderson-confronting-the-color-line 116: ?'
         - 'w.purdum-idea-whose-time-has-2014 105–13: 8'
         - 'w.branch-parting-the-waters 878: 9'
-    tags: [name:randolph-a-philip, name:rustin-bayard, name:lewis-john, name:king-martin-luther-jr, name:kennedy-john-f, name:wilkins-roy, name:mansfield-mike, name:dirksen-everett, name:mccormack-john-w, name:halleck-charles-a, name:w-e-b-du-bois, name:farmer-james, polity:gh]
+    tags: [name:randolph-a-philip, name:rustin-bayard, name:lewis-john, name:king-martin-luther-jr, name:kennedy-john-f, name:wilkins-roy, name:mansfield-mike, name:dirksen-everett, name:mccormack-john-w, name:halleck-charles-a, name:w-e-b-du-bois, name:farmer-james, polity:gh, a:place:washington, a:polity:gh]
     time_range:
       - 1963-08-28T16:00Z
       - 1963-08-28T21:00Z
@@ -5405,7 +5407,7 @@ entries:
         - 'w.selverstone-kennedy-withdrawal 143: 2, 3'
         - 'w.schlesinger-robert-kennedy-and-his 713: ?'
         - 'https://history.state.gov/historicaldocuments/frus1961-63v04/d1: 1, 2, 3, 4, 5, 6, 7, 8, 9'
-    tags: [name:ball-george-w, name:harriman-w-averell, name:nolting-frederick-e-jr, name:kennedy-john-f, name:ngo-dinh-diem, name:lodge-henry-cabot, name:harkins-paul-d, name:hilsman-roger, name:forrestal-michael-v, name:mcnamara-robert-s, name:dillon-c-douglas, name:kennedy-robert-f, name:taylor-maxwell, name:gilpatric-roswell-l, name:bundy-mcgeorge, name:colby-william-e, name:johnson-lyndon-b]
+    tags: [name:ball-george-w, name:harriman-w-averell, name:nolting-frederick-e-jr, name:kennedy-john-f, name:ngo-dinh-diem, name:lodge-henry-cabot, name:harkins-paul-d, name:hilsman-roger, name:forrestal-michael-v, name:mcnamara-robert-s, name:dillon-c-douglas, name:kennedy-robert-f, name:taylor-maxwell, name:gilpatric-roswell-l, name:bundy-mcgeorge, name:colby-william-e, name:johnson-lyndon-b, a:polity:us]
     variants:
       - unit: '9'
         witness: w.selverstone-kennedy-withdrawal
@@ -5446,7 +5448,7 @@ entries:
       rows:
         - 'w.ball-past-has-another-pattern 276, 283, 372: all'
         - 'w.ball-past-has-another-pattern 275: ?'
-    tags: [name:ball-george-w, name:salazar-antonio-de-oliveira, name:ayub-khan-mohammad, name:bowles-chester, name:quinn-william-w, name:mcnamara-robert-s]
+    tags: [name:ball-george-w, name:salazar-antonio-de-oliveira, name:ayub-khan-mohammad, name:bowles-chester, name:quinn-william-w, name:mcnamara-robert-s, a:place:washington, a:place:lisbon, a:place:rawalpindi, a:polity:pt, a:polity:in, a:polity:pk, a:polity:prc, a:place:new-delhi]
   - id: cal.1963-08-28.desegregation-schools
     when: Aug. 28
     date: '1963-08-28'
@@ -5458,7 +5460,7 @@ entries:
       c: 682ecff9
       rows:
         - 'w.navasky-kennedy-justice 184: all'
-    tags: [name:clark-ramsey, name:kennedy-robert-f]
+    tags: [name:clark-ramsey, name:kennedy-robert-f, a:place:shreveport]
     time_range:
       - 1963-08-28T13:00Z
       - 1963-08-28T21:00Z
@@ -5478,7 +5480,7 @@ entries:
       rows:
         - 'w.humphrey-education-of-a-public-1976 271–72: all'
         - 'w.purdum-idea-whose-time-has-2014 106: ?'
-    tags: [name:humphrey-hubert-h, name:mccarthy-eugene-j]
+    tags: [name:humphrey-hubert-h, name:mccarthy-eugene-j, a:place:minnesota]
   - id: cal.1963-08-28.march-on-washington-3
     when: Aug. 28
     date: '1963-08-28'
@@ -5581,7 +5583,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 289: ?'
         - 'w.peking-review no. 36, 3: ?'
         - 'w.peking-review no. 36, 4: 2'
-    tags: [polity:prc, polity:id, name:zhou-enlai, name:aidit-dipa-nusantara]
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:aidit-dipa-nusantara, a:place:peking]
     time_range:
       - 1963-08-28T04:00Z
       - 1963-08-28T10:00Z
@@ -5598,7 +5600,7 @@ entries:
       c: 9fd61775
       rows:
         - 'w.yang-shangkun-riji II, 309–310: all'
-    tags: [polity:prc, vis:only:prc, name:deng-diantao, name:lai-zulie, name:wu-zhenying, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:deng-diantao, name:lai-zulie, name:wu-zhenying, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-27T22:00Z
       - 1963-08-28T04:00Z
@@ -5615,7 +5617,7 @@ entries:
       c: 6449d3e7
       rows:
         - 'w.yang-shangkun-riji II, 310: all'
-    tags: [polity:prc, vis:only:prc, name:lin-ke, name:mei-xing, name:tian-jiaying, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:lin-ke, name:mei-xing, name:tian-jiaying, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-28T14:00Z
       - 1963-08-28T16:00Z
@@ -5632,7 +5634,7 @@ entries:
       c: 74d021a1
       rows:
         - 'w.yang-shangkun-riji II, 310: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-28T04:00Z
       - 1963-08-28T10:00Z
@@ -5649,7 +5651,7 @@ entries:
       c: 7f9b15ce
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1771: all'
-    tags: [polity:prc, name:deng-xiaoping, name:aidit-dipa-nusantara]
+    tags: [polity:prc, name:deng-xiaoping, name:aidit-dipa-nusantara, a:place:hanoi, a:place:peking]
     time_range:
       - 1963-08-28T11:00Z
       - 1963-08-28T14:00Z
@@ -5666,7 +5668,7 @@ entries:
       c: 8dfeb382
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 289: all'
-    tags: [polity:prc, name:peng-zhen, name:ke-qingshi, name:li-jingquan, name:tao-zhu, vis:only:prc, name:liu-lantao, name:song-renqiong]
+    tags: [polity:prc, name:peng-zhen, name:ke-qingshi, name:li-jingquan, name:tao-zhu, vis:only:prc, name:liu-lantao, name:song-renqiong, a:place:peking]
     time_range:
       - 1963-08-28T04:00Z
       - 1963-08-28T06:00Z
@@ -5694,7 +5696,7 @@ entries:
     also: [soviet-union]
     c: Brioni. Khrushchev 赫鲁晓夫 tells foreign journalists that he and the Yugoslavs belong to one idea and take one theory as their guide, by the Albanian paper's quotation.
     n: '"Heluxiaofu Nansilafu zhi xing de jieguo; A''erbaniya "Renmin zhi sheng bao" shisan ri fabiao de wenzhang" 〈赫鲁晓夫南斯拉夫之行的结果 阿尔巴尼亚《人民之声报》十三日发表的文章〉 ("The results of Khrushchev''s Yugoslav trip: article printed in the Albanian *Renmin zhi sheng bao* of the 13th"), [[w.renmin-ribao]], [Sept. 29, 1963, 4](https://cn.govopendata.com/renminribao/1963/09/29/4/). The words: 八月二十八日，他在布里俄尼对外国记者们说，“我们属于同一个思想，以同一个理论为指南” (Sept. 29, 1963, 4). Names: Khrushchev. Check: the remark''s text, known here only from the Albanian paper''s quotation.'
-    tags: [polity:ussr, polity:yu, name:khrushchev-nikita-s]
+    tags: [polity:ussr, polity:yu, name:khrushchev-nikita-s, a:place:brioni]
   - id: cal.1963-08-28.china
     when: Aug. 28
     date: '1963-08-28'
@@ -5702,7 +5704,7 @@ entries:
     also: [south-asia]
     c: '*Renmin ribao* 人民日报 prints an editorial on the Indian government''s treatment of Chinese in India. It says the aim is to block a peaceful settlement of the boundary question and to stir up an anti-Chinese mood; that China is right to go on sending ships to bring the victimized Chinese home; and that the Indian government has no ground to refuse.'
     n: '[[w.peking-review]], no. 36, 5 (the editorial of Aug. 28, quoted). To check: *Renmin ribao*, Aug. 28, 1963 (the original). Check: the title.'
-    tags: [polity:prc, polity:in]
+    tags: [polity:prc, polity:in, a:polity:in, a:polity:prc]
   - id: cal.1963-08-28.vietnam-hanoi
     when: Aug. 28
     date: '1963-08-28'
@@ -5710,7 +5712,7 @@ entries:
     also: [china-foreign]
     c: Hồ Chí Minh issues a statement on South Vietnam, strongly protesting the criminal acts of the United States and the Ngô Đình Diệm clique against the Buddhists, students and people there.
     n: '[[w.peking-review]], no. 36, 6 (Mao''s statement: "has issued a statement"), 24 (the rally report: "statement of August 28"). To check: the statement itself. Names: Hồ Chí Minh, Ngô Đình Diệm. Check: whether the day is the day of issue or of publication.'
-    tags: [polity:drv, polity:rvn, polity:us, name:ho-chi-minh, name:ngo-dinh-diem]
+    tags: [polity:drv, polity:rvn, polity:us, name:ho-chi-minh, name:ngo-dinh-diem, a:polity:rvn, a:polity:us]
   - id: cal.1963-08-29.testing
     when: Aug. 29
     date: '1963-08-29'
@@ -5773,7 +5775,7 @@ entries:
       c: b5be5ca2
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d356: all'
-    tags: [name:ball-george-w, name:ben-bella-ahmed]
+    tags: [name:ball-george-w, name:ben-bella-ahmed, a:place:lisbon, a:polity:us, a:polity:pt]
     time_range:
       - 1963-08-29T10:00Z
       - 1963-08-29T15:00Z
@@ -5794,7 +5796,7 @@ entries:
         - 'w.rusk-as-i-saw-it-1990 438: 1'
         - 'via x.1984.rusk-interviews-with-richard-rusk: 1'
         - 'w.schlesinger-robert-kennedy-and-his 714: ?'
-    tags: [name:lodge-henry-cabot, name:ngo-dinh-diem]
+    tags: [name:lodge-henry-cabot, name:ngo-dinh-diem, a:place:saigon]
   - id: cal.1963-08-29.vietnam-3
     when: Aug. 29
     date: '1963-08-29'
@@ -5850,7 +5852,7 @@ entries:
     thread: vietnam-saigon
     c: 'A White House message, Deptel 272: Harkins may confirm to the Vietnamese generals that the United States will support a coup that has a good chance of succeeding and does not involve American forces; Lodge may suspend aid at his discretion.'
     n: '[[w.sen-church-alleged-assassination-plots]], 219 (the report''s words for the telegram). Made public: the Church Committee''s interim report, Nov. 20, 1975. To check: Deptel 272, Aug. 29, 1963 (cited by [[w.sen-church-alleged-assassination-plots]], 219). See [[cal.1963-08-29.vietnam-4]]. Names: Harkins, Lodge.'
-    tags: [name:harkins-paul-d, name:lodge-henry-cabot]
+    tags: [name:harkins-paul-d, name:lodge-henry-cabot, a:polity:us]
   - id: cal.1963-08.vietnam-diplomacy
     when: Aug. 29
     date: '1963-08-29'
@@ -5865,7 +5867,7 @@ entries:
         - 'via x.1963-08-30.british-embassy-paris-to-fo: 1'
         - 'via x.1963-09-18.notes-reactions-declaration-de-gaulle: 2'
         - 'w.selverstone-kennedy-withdrawal 146–47: ?'
-    tags: [name:de-gaulle-charles]
+    tags: [name:de-gaulle-charles, a:polity:rvn, a:place:hanoi, a:place:algiers]
   - id: cal.1963-08-29.china-leadership
     when: Aug. 29
     date: '1963-08-29'
@@ -5882,7 +5884,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 29, 1963: 1, 2, 3'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 297–298: 2'
         - 'w.peking-review no. 36, 3: ?'
-    tags: [polity:prc, polity:nlf, polity:rvn, name:mao-zedong, name:nguyen-thi-binh, name:ho-chi-minh, vis:only:prc+nlf, name:ngo-dinh-diem, name:thanh-hai]
+    tags: [polity:prc, polity:nlf, polity:rvn, name:mao-zedong, name:nguyen-thi-binh, name:ho-chi-minh, vis:only:prc+nlf, name:ngo-dinh-diem, name:thanh-hai, a:polity:jp]
   - id: cal.1963-08-29.china-leadership-2
     when: Aug. 29
     date: '1963-08-29'
@@ -5908,7 +5910,7 @@ entries:
         - 'w.mao-zedong-waijiao-wenxuan 504–505: 6, 7'
         - 'w.peking-review no. 36, 3: ?'
         - 'w.peking-review no. 36, 6: 7'
-    tags: [polity:prc, polity:rvn, polity:us, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:ngo-dinh-diem, name:ho-chi-minh, name:rhee-syngman]
+    tags: [polity:prc, polity:rvn, polity:us, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:ngo-dinh-diem, name:ho-chi-minh, name:rhee-syngman, a:polity:rvn, a:polity:us, a:place:peking]
     variants:
       - unit: '1'
         witness: w.jianguo-yilai-mao-zedong
@@ -5929,7 +5931,7 @@ entries:
         - 'w.zedong-mao-zedong-nianpu V, Aug. 29, 1963: ?'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 297: 2'
         - 'w.jianguo-yilai-mao-zedong XVII, 51: 2'
-    tags: [polity:prc, polity:us, polity:gh, name:mao-zedong, name:w-e-b-du-bois]
+    tags: [polity:prc, polity:us, polity:gh, name:mao-zedong, name:w-e-b-du-bois, a:polity:gh, a:polity:prc]
   - id: cal.1963-08-29.china-leadership-4
     when: Aug. 29
     date: '1963-08-29'
@@ -5946,7 +5948,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949 II, 576: ?'
         - 'w.zhou-enlai-waijiao-huodong 369: 1'
         - 'w.renmin-ribao [Sept. 10, 1963, 1]: 2'
-    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk, vis:only:prc+kh]
+    tags: [polity:prc, polity:kh, name:zhou-enlai, name:norodom-sihanouk, vis:only:prc+kh, a:polity:prc]
   - id: cal.1963-08-29.china-leadership-5
     when: Aug. 29
     date: '1963-08-29'
@@ -5959,7 +5961,7 @@ entries:
       c: d1401273
       rows:
         - 'w.zhou-enlai-waijiao-huodong 369: all'
-    tags: [polity:prc, polity:us, name:zhou-enlai, name:w-e-b-du-bois]
+    tags: [polity:prc, polity:us, name:zhou-enlai, name:w-e-b-du-bois, a:place:peking]
   - id: cal.1963-08-29.china
     when: Aug. 29
     date: '1963-08-29'
@@ -5978,7 +5980,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 298: all'
         - 'w.peking-review no. 36, 3: ?'
         - 'w.peking-review no. 36, 4–5: ?'
-    tags: [polity:prc, polity:pk]
+    tags: [polity:prc, polity:pk, a:place:karachi]
   - id: cal.1963-08-29.china-2
     when: Aug. 29
     date: '1963-08-29'
@@ -5996,7 +5998,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 298: all'
         - 'w.peking-review no. 36, 3: ?'
-    tags: [polity:prc, polity:in]
+    tags: [polity:prc, polity:in, a:polity:prc]
   - id: cal.1963-08-29.china-leadership-6
     when: Aug. 29
     date: '1963-08-29'
@@ -6009,7 +6011,7 @@ entries:
       c: 8048e09b
       rows:
         - 'w.yang-shangkun-riji II, 310: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-29.china-leadership-7
     when: Aug. 29
@@ -6031,7 +6033,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 115: all'
         - 'via x.1963-08-29.prc-embassy-guinea-mfa-august-29-1963: ?'
-    tags: [polity:prc, vis:only:prc, name:toure-ahmed-sekou, polity:gn]
+    tags: [polity:prc, vis:only:prc, name:toure-ahmed-sekou, polity:gn, a:polity:gn]
   - id: cal.1963-08-29.china-leadership-9
     when: Aug. 29
     date: '1963-08-29'
@@ -6041,7 +6043,7 @@ entries:
     thread: china-leadership
     c: Zhu De 朱德 returns from Beidaihe 北戴河 to Peking 北京.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1881. Names: Zhu De.'
-    tags: [polity:prc, name:zhu-de]
+    tags: [polity:prc, name:zhu-de, a:place:beidaihe, a:place:peking]
   - id: cal.1963-08-29.china-foreign
     when: Aug. 29
     date: '1963-08-29'
@@ -6050,7 +6052,7 @@ entries:
     also: [africa-algeria-morocco]
     c: 'The Chinese cultural delegation leaves Peking for Algeria, at the Algerian government''s invitation. Ding Xilin 丁西林, deputy director of the Commission for Cultural Relations with Foreign Countries, leads it; Wang Kuang 王匡, of the standing council of the Chinese People''s Association for Cultural Relations with Foreign Countries, is deputy. At the airport to see it off: Zhang Zhixiang 张致祥, the commission''s acting director; Lin Mohan 林默涵, Vice-Minister of Culture; Zhu Guang 朱光, the association''s vice-president.'
     n: '"Wo wenhua daibiaotuan daoda A''erji''er" 〈我文化代表团到达阿尔及尔〉 ("Our cultural delegation arrives at Algiers"), [[w.renmin-ribao]], [Sept. 10, 1963, 4](https://cn.govopendata.com/renminribao/1963/09/10/4/). Names: Ding Xilin, Wang Kuang, Zhang Zhixiang, Lin Mohan, Zhu Guang.'
-    tags: [name:ding-xilin, name:wang-kuang, name:zhang-zhixiang, name:lin-mohan, name:zhu-guang, polity:prc, polity:dz]
+    tags: [name:ding-xilin, name:wang-kuang, name:zhang-zhixiang, name:lin-mohan, name:zhu-guang, polity:prc, polity:dz, a:place:peking, a:polity:dz]
   - id: cal.1963-08-29.china-foreign-2
     when: Aug. 29
     date: '1963-08-29'
@@ -6058,7 +6060,7 @@ entries:
     thread: china-foreign
     c: Algiers 阿尔及尔, afternoon. Xiao Fangzhou 萧方洲, secretary general of the China Council for the Promotion of International Trade and head of the exhibition mission, arrives by air to take charge of the PRC Economic Construction Exhibition 中华人民共和国经济建设展览会, due to open soon. At the airport he is greeted by "Zimili Muhanmode" 兹米利·穆罕默德, head of the Commerce Ministry's office, "Kabuya" 卡布亚, director of the Foreign Ministry's department for the socialist countries, "Hannuzi Laxide" 汉努兹·拉希德, the Foreign Ministry's economic and finance department's representative, and others, and by Zeng Tao 曾涛, China's ambassador.
     n: '"Wo zhanlantuan tuanzhang daoda A''erjier" 〈我展览团团长到达阿尔及尔〉 ("Our exhibition mission''s head arrives at Algiers"), [[w.renmin-ribao]], [Sept. 3, 1963, 6](https://cn.govopendata.com/renminribao/1963/09/03/6/). The words: 八月二十九日下午 (the afternoon of Aug. 29) (Sept. 3, 1963, 6). Names: Xiao Fangzhou, Zeng Tao. Check: the Latin forms of "Zimili Muhanmode", "Kabuya" and "Hannuzi Laxide".'
-    tags: [polity:prc, name:xiao-fangzhou, name:zeng-tao, ok:name-untagged, polity:dz]
+    tags: [polity:prc, name:xiao-fangzhou, name:zeng-tao, ok:name-untagged, polity:dz, a:place:algiers, a:polity:prc]
     time_range:
       - 1963-08-29T12:00Z
       - 1963-08-29T18:00Z
@@ -6074,13 +6076,14 @@ entries:
       - cal.1963-08-29.china
     c: Ding Guoyu 丁国钰, China's ambassador to Pakistan, gives a reception at Karachi to mark the air transport agreement.
     n: '[[w.peking-review]], no. 36, 4–5 ("China-Pakistan Air Link": "Chinese Ambassador to Pakistan Ting Kuo-yu"). The order: after [[cal.1963-08-29.china]], the printed order alone ([[w.peking-review]], no. 36, 4–5). Names: Ding Guoyu. Check: the day; the Review gives none.'
-    tags: [polity:prc, polity:pk, name:ding-guoyu]
+    tags: [polity:prc, polity:pk, name:ding-guoyu, a:polity:prc, a:polity:pk, a:place:karachi]
   - id: cal.1963-08-30.testing
     when: Aug. 30
     date: '1963-08-30'
     thread: testing
     c: The hot line in operation. Teletype, Washington to Moscow by way of London, Copenhagen, Stockholm, and Helsinki, under the memorandum signed at Geneva June 20.
     n: Memorandum of Understanding Regarding the Establishment of a Direct Communications Link, June 20, 1963, [14 U.S.T. 825](https://tile.loc.gov/storage-services/service/ll/lltreaties//lltreaties-14-1/lltreaties-14-1.pdf#page=837), [472 U.N.T.S. 163](https://treaties.un.org/doc/Publication/UNTS/Volume%20472/volume-472-I-6839-English.pdf). See [[cal.1963-06-10.testing]].
+    tags: [a:place:moscow, a:place:london, a:place:copenhagen, a:place:stockholm, a:place:helsinki, a:place:geneva]
   - id: cal.1963-08-30.opinion
     when: Aug. 30
     date: '1963-08-30'
@@ -6102,7 +6105,7 @@ entries:
         - 'https://static.case.law/sw2d/374/case-pdfs/0557-01.pdf: 1, 2, 3'
         - 'https://www.stlpr.org/government-politics-issues/2013-08-30/jefferson-bank-movement-turns-50-protesters-from-far-and-near-recall-segregated-st-louis: 1, 2, 3'
         - 'w.peirce-great-plains-states-of 62: 2'
-    tags: [state:mo, city:st-louis, name:clay-william-l-sr]
+    tags: [state:mo, city:st-louis, name:clay-william-l-sr, a:place:st-louis]
   - id: cal.1963-08-30.africa
     when: Aug. 30–31
     date: '1963-08-30'
@@ -6115,7 +6118,7 @@ entries:
       rows:
         - 'w.ball-past-has-another-pattern 277–78: 1, 2'
         - 'w.poole-joint-chiefs-of-staff 254: 1'
-    tags: [name:ball-george-w, name:salazar-antonio-de-oliveira, name:kennedy-john-f, polity:zr]
+    tags: [name:ball-george-w, name:salazar-antonio-de-oliveira, name:kennedy-john-f, polity:zr, a:place:lisbon, a:polity:pt, a:polity:zr]
   - id: cal.1963-08-30.south-asia
     when: Aug. 30
     date: '1963-08-30'
@@ -6127,6 +6130,7 @@ entries:
       c: f63820bb
       rows:
         - 'w.ball-past-has-another-pattern 283: all'
+    tags: [a:polity:pk, a:polity:prc, a:place:dacca, a:polity:us]
     time_range:
       - 1963-08-30T04:00Z
       - 1963-08-30T12:00Z
@@ -6173,7 +6177,7 @@ entries:
       rows:
         - 'w.navasky-kennedy-justice 387–88: 1, 2'
         - 'w.thomas-robert-kennedy 260-61: 1'
-    tags: [name:landis-james-m, name:morgenthau-robert-m, state:ny, city:nyc]
+    tags: [name:landis-james-m, name:morgenthau-robert-m, state:ny, city:nyc, a:place:new-york-city]
     time_range:
       - 1963-08-30T13:00Z
       - 1963-08-30T21:00Z
@@ -6229,6 +6233,7 @@ entries:
       c: e85d52d1
       rows:
         - 'w.schulimson-joint-chiefs-of-staff 354: all'
+    tags: [a:place:saigon]
     time_range:
       - 1963-08-30T13:00Z
       - 1963-08-30T21:00Z
@@ -6245,7 +6250,7 @@ entries:
       c: faab2106
       rows:
         - 'w.poole-joint-chiefs-of-staff 205–06: all'
-    tags: [name:kennedy-john-f]
+    tags: [name:kennedy-john-f, a:polity:gr, a:polity:it, a:polity:tr, a:polity:uk]
     time_range:
       - 1963-08-30T13:00Z
       - 1963-08-30T21:00Z
@@ -6291,7 +6296,7 @@ entries:
     thread: china-zhou
     c: 'Zhou Enlai, on a Central Committee General Office brief that some leading cadres have gone by the "back door" for their children in assigning graduates of Peking''s colleges: Zhou Rongxin is to investigate fully, and if true the original assignment must stand; any who go by the back door are turned back; even where the original assignment fits their wish, they are to be sent outside Peking for the back door.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 576 (Aug. 30, 1963). Made public: 1997. Names: Zhou Enlai, Zhou Rongxin.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:zhou-rongxin]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:zhou-rongxin, a:place:peking]
   - id: cal.1963-08-30.china-leadership-3
     when: Aug. 30
     date: '1963-08-30'
@@ -6306,7 +6311,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 370: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 298–299: 2'
         - 'w.peking-review no. 36, 4: ?'
-    tags: [polity:prc, polity:dz, name:zhou-enlai]
+    tags: [polity:prc, polity:dz, name:zhou-enlai, a:place:peking, a:place:bandung, a:polity:ma, a:polity:tn, a:polity:fr, a:polity:dz]
     time_range:
       - 1963-08-30T04:00Z
       - 1963-08-30T10:00Z
@@ -6326,7 +6331,7 @@ entries:
       c: 60bb6cdb
       rows:
         - 'w.zhou-enlai-waijiao-huodong 370: all'
-    tags: [polity:prc, polity:dz, name:zhou-enlai, name:mao-zedong]
+    tags: [polity:prc, polity:dz, name:zhou-enlai, name:mao-zedong, a:place:peking]
     time_range:
       - 1963-08-30T04:00Z
       - 1963-08-30T10:00Z
@@ -6352,7 +6357,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 289: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1881: ?'
         - 'w.peking-review no. 36, 4: ?'
-    tags: [polity:prc, polity:id, name:zhou-enlai, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:aidit-dipa-nusantara]
+    tags: [polity:prc, polity:id, name:zhou-enlai, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:aidit-dipa-nusantara, a:place:peking]
     time_range:
       - 1963-08-30T11:00Z
       - 1963-08-30T14:00Z
@@ -6369,7 +6374,7 @@ entries:
       c: f0f90c15
       rows:
         - 'w.yang-shangkun-riji II, 310: all'
-    tags: [polity:prc, name:aidit-dipa-nusantara, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, name:aidit-dipa-nusantara, vis:only:prc, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-29T22:00Z
       - 1963-08-30T04:00Z
@@ -6389,7 +6394,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 310: 1, 2, 3'
         - 'w.deng-xiaoping-nianpu-1904 III, 1771–1772: 2'
-    tags: [polity:prc, name:aidit-dipa-nusantara, name:deng-xiaoping, vis:only:prc+id, name:yang-shangkun]
+    tags: [polity:prc, name:aidit-dipa-nusantara, name:deng-xiaoping, vis:only:prc+id, name:yang-shangkun, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1963-08-30.china-leadership-8
     when: Aug. 30
@@ -6402,7 +6407,7 @@ entries:
       rows:
         - 'w.zhu-de-nianpu-xinbian III, 1881: 1'
         - 'w.peking-review no. 36, 4: 2'
-    tags: [polity:prc, polity:nlf, ok:fields-place, name:zhu-de, name:nguyen-thi-binh]
+    tags: [polity:prc, polity:nlf, ok:fields-place, name:zhu-de, name:nguyen-thi-binh, a:polity:rvn, a:polity:prc, a:place:peking]
   - id: cal.1963-08-30.china-polemic
     when: Aug. 30
     date: '1963-08-30'
@@ -6411,7 +6416,7 @@ entries:
     also: [china-nuclear-diplomacy, testing, soviet-union]
     c: '*Renmin ribao* 人民日报 editorial, "Further Exposure of Soviet Leaders'' Acts of Betrayal": the Chiang Kai-shek clique has signed the Moscow treaty as a participant with full powers, and the Soviet leaders and the United States set a "two Chinas" trap that China avoided by not signing. It cites the Deutsche Presse Agentur''s report from Washington of July 31 that a procedure was agreed, East Germany to send its papers to the Soviet Union and Taiwan its instruments of ratification to the United States, and says the Soviet Union has never denied it. The Soviet leaders stand beside Adenauer, it says.'
     n: '[[w.peking-review]], no. 36 (Sept. 6, 1963), 26–27 ([the issue](https://www.massline.org/PekingReview/PR1963/PR1963-36.pdf)), the editorial in translation, with its introduction "editorial of August 30"; 3 ("The Week"). To check: *Renmin ribao*, Aug. 30, 1963 (the original). See [[cal.1963-08-23.testing]]. Names: Adenauer.'
-    tags: [polity:prc, polity:roc, polity:ussr, polity:us, polity:de, name:adenauer-konrad]
+    tags: [polity:prc, polity:roc, polity:ussr, polity:us, polity:de, name:adenauer-konrad, a:place:moscow, a:polity:us, a:polity:prc, a:polity:ddr, a:polity:ussr, a:polity:roc]
   - id: cal.1963-08-30.vietnam-saigon-3
     when: Aug. 30
     date: '1963-08-30'
@@ -6420,7 +6425,7 @@ entries:
     also: [vietnam]
     c: Saigon. Mimeographed leaflets of the Buddhists appear, by Western agencies' reports. They condemn the Diệm government's raid on the pagodas of Aug. 21 and the mass arrest of demonstrating students of Aug. 25, and call on the Buddhists to go on against the American–Diệm clique.
     n: '"Xigong xuesheng yingyong juxing fan Mei Wu shiwei" 〈西贡学生英勇举行反美吴示威〉 ("Saigon students demonstrate bravely against America and Ngô"), [[w.renmin-ribao]], [Sept. 10, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/10/3/). The words: 八月三十日在西贡市出现了佛教徒的油印传单 (Sept. 10, 1963, 3). To check: the leaflets'' text and the Western agencies'' reports. Names: Ngô Đình Diệm.'
-    tags: [polity:rvn, polity:us, name:ngo-dinh-diem, ok:fields-time]
+    tags: [polity:rvn, polity:us, name:ngo-dinh-diem, ok:fields-time, a:place:saigon]
   - id: cal.1963-08-30.china-foreign
     when: Aug. 30
     date: '1963-08-30'
@@ -6429,7 +6434,7 @@ entries:
     also: [vietnam-hanoi]
     c: Peking. A rally of more than 10,000 in support of the South Vietnamese people's struggle against the United States and the Ngô Đình Diệm clique, called by the China Peace Committee and twelve other bodies. Zhu De 朱德, Guo Moruo 郭沫若 and Luo Ruiqing 罗瑞卿 are there, with Trần Tử Bình and the National Liberation Front's delegation under Nguyễn Thị Bình 阮氏萍.
     n: '[[w.peking-review]], no. 36, 24 ("Support the South Vietnamese People''s Heroic Struggle": the rally of Aug. 30). To check: *Renmin ribao*, Aug. 31. Names: Zhu De, Guo Moruo, Luo Ruiqing, Trần Tử Bình, Nguyễn Thị Bình. Check: the hour; the Review says only that the rally was held in Peking.'
-    tags: [polity:prc, polity:nlf, polity:drv, name:zhu-de, name:guo-moruo, name:luo-ruiqing, name:tran-tu-binh, name:nguyen-thi-binh]
+    tags: [polity:prc, polity:nlf, polity:drv, name:zhu-de, name:guo-moruo, name:luo-ruiqing, name:tran-tu-binh, name:nguyen-thi-binh, a:place:peking, a:polity:us, a:polity:prc]
   - id: cal.1963-08-30.china-foreign-2
     when: Aug. 30
     date: '1963-08-30'
@@ -6439,7 +6444,7 @@ entries:
     part_of: cal.1963-08-30.china-foreign
     c: 'Liao Chengzhi 廖承志, chairman of the Chinese Committee for Afro-Asian Solidarity, vice-chairman of the China Peace Committee: the struggle of the Buddhists and others is a new stage; its cause is the United States'' policy of war and aggression; the Kennedy Administration sent troops, began "special warfare", and now feigns sympathy for the Buddhists to turn attention from its own crimes. The modern revisionists throw cold water on it and belittle its world importance, to curry favor with the United States. China has always supported the South Vietnamese; Hồ''s statement and Mao''s express the voice of China''s 650 million and of the whole world.'
     n: '[[w.peking-review]], no. 36, 24–25. See [[cal.1963-08-30.china-foreign]]. Names: Liao, Hồ Chí Minh, Mao Zedong.'
-    tags: [polity:prc, name:liao-chengzhi, name:ho-chi-minh, name:mao-zedong]
+    tags: [polity:prc, name:liao-chengzhi, name:ho-chi-minh, name:mao-zedong, a:polity:prc, a:polity:us]
   - id: cal.1963-08-30.china-foreign-3
     when: Aug. 30
     date: '1963-08-30'
@@ -6451,7 +6456,7 @@ entries:
     part_of: cal.1963-08-30.china-foreign
     c: Chu Tsan, vice-president of the Buddhist Association of China, protests the persecution of Buddhists in South Vietnam. The Diệm regime's "free world" is a hell; those who paint a demon as a Buddha will not deceive honest people.
     n: '[[w.peking-review]], no. 36, 25. See [[cal.1963-08-30.china-foreign]]. The order: after [[cal.1963-08-30.china-foreign-2]], the printed order alone ([[w.peking-review]], no. 36, 25). Check: the pinyin and the characters of Chu Tsan''s name.'
-    tags: [polity:prc]
+    tags: [polity:prc, a:polity:prc, a:polity:rvn]
   - id: cal.1963-08-30.china-foreign-4
     when: Aug. 30
     date: '1963-08-30'
@@ -6475,7 +6480,7 @@ entries:
     part_of: cal.1963-08-30.china-foreign
     c: 'Nguyễn Thị Bình, for the National Liberation Front: the suppression, of the Buddhists too, shows the grave crisis the war has brought the United States; it has the Diệm clique suppress still more cruelly while it feigns concern. Only unity and resolute struggle will drive the United States out and set up a democratic coalition government, as the Front proposes. She welcomes Mao''s statement as extremely valuable support and unparalleled encouragement.'
     n: '[[w.peking-review]], no. 36, 25. See [[cal.1963-08-30.china-foreign]]. The order: after [[cal.1963-08-30.china-foreign-4]], the printed order alone ([[w.peking-review]], no. 36, 25). Names: Nguyễn Thị Bình, Mao Zedong.'
-    tags: [polity:prc, name:nguyen-thi-binh, name:mao-zedong]
+    tags: [polity:prc, name:nguyen-thi-binh, name:mao-zedong, a:polity:us]
   - id: cal.1963-08-30.china-foreign-6
     when: Aug. 30
     date: '1963-08-30'
@@ -6566,7 +6571,7 @@ entries:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 287: 1, 2, 4, 5'
         - 'w.schlesinger-robert-kennedy-and-his 725–26: ?'
         - 'w.logevall-choosing-war 51: 1, 2, 3, 4, 7'
-    tags: [name:rusk-dean, name:mcnamara-robert-s, name:johnson-lyndon-b, name:taylor-maxwell, name:bundy-mcgeorge, name:hilsman-roger, name:nolting-frederick-e-jr, name:kattenburg-paul-m, name:ngo-dinh-diem, ok:note-substance]
+    tags: [name:rusk-dean, name:mcnamara-robert-s, name:johnson-lyndon-b, name:taylor-maxwell, name:bundy-mcgeorge, name:hilsman-roger, name:nolting-frederick-e-jr, name:kattenburg-paul-m, name:ngo-dinh-diem, ok:note-substance, a:polity:us]
   - id: cal.1963-08.war-opposition
     when: Aug.
     date: 1963-08
@@ -6593,7 +6598,7 @@ entries:
       c: 94fb4009
       rows:
         - 'w.white-suite-3505 210: all'
-    tags: [name:goldwater-barry-m, name:brownell-herbert-jr, name:summerfield-arthur-e, state:il]
+    tags: [name:goldwater-barry-m, name:brownell-herbert-jr, name:summerfield-arthur-e, state:il, a:place:oregon-il]
   - id: cal.1963-08.goldwater-2
     when: Aug., early
     date: 1963-08
@@ -6606,7 +6611,7 @@ entries:
       c: 977d20fe
       rows:
         - 'w.white-suite-3505 191–92: all'
-    tags: [name:white-f-clifton, state:fl, state:oh, state:mi, state:il, state:ca, city:miami]
+    tags: [name:white-f-clifton, state:fl, state:oh, state:mi, state:il, state:ca, city:miami, a:place:florida, a:place:miami, a:place:fort-lauderdale, a:place:jacksonville, a:place:toledo, a:place:detroit, a:place:chicago, a:place:los-angeles]
   - id: cal.1963-08.civil-rights-bill
     when: Aug., early
     date: 1963-08
@@ -6635,7 +6640,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v04/d35: 1, 2'
         - 'w.preston-war-council 125: 1'
         - 'via w.preston-war-council 125 n.66a: 1'
-    tags: [name:bundy-mcgeorge, name:rusk-dean, name:johnson-lyndon-b]
+    tags: [name:bundy-mcgeorge, name:rusk-dean, name:johnson-lyndon-b, a:place:saigon]
   - id: cal.1963-08.testing
     when: Aug., after the signing
     date: 1963-08
@@ -6649,7 +6654,7 @@ entries:
       c: 5a448ea6
       rows:
         - 'w.humphrey-education-of-a-public-1976 253–55: all'
-    tags: [name:humphrey-hubert-h, name:stevenson-adlai-e]
+    tags: [name:humphrey-hubert-h, name:stevenson-adlai-e, a:place:moscow, a:polity:ussr]
   - id: cal.1963-08.elections-1964
     when: Aug.
     date: 1963-08
@@ -6676,7 +6681,7 @@ entries:
       c: 2e5b1c57
       rows:
         - 'w.white-making-of-the-president-1965 94–95: all'
-    tags: [name:goldwater-barry-m, name:kitchel-denison, name:mccabe-edward-a, name:kennedy-john-f]
+    tags: [name:goldwater-barry-m, name:kitchel-denison, name:mccabe-edward-a, name:kennedy-john-f, a:place:washington]
   - id: cal.1963-08.elections-1964-2
     when: Aug.
     date: 1963-08
@@ -6687,7 +6692,7 @@ entries:
       c: 08acef9c
       rows:
         - 'w.white-making-of-the-president-1965 108: all'
-    tags: [name:lodge-henry-cabot, name:rockefeller-nelson]
+    tags: [name:lodge-henry-cabot, name:rockefeller-nelson, a:place:saigon]
   - id: cal.1963-08.alabama
     when: Aug.
     date: 1963-08
@@ -6698,7 +6703,7 @@ entries:
       c: 5580b5b8
       rows:
         - 'w.navasky-kennedy-justice 221–22: all'
-    tags: [name:clark-ramsey, city:mobile]
+    tags: [name:clark-ramsey, city:mobile, a:place:mobile]
   - id: cal.1963-08.legislatures
     when: Aug., after the 21st
     date: 1963-08
@@ -6722,7 +6727,7 @@ entries:
       c: 85b8e1a6
       rows:
         - 'w.mcpherson-political-education 200–02: all'
-    tags: [name:vance-cyrus, name:mcpherson-harry, name:johnson-lyndon-b]
+    tags: [name:vance-cyrus, name:mcpherson-harry, name:johnson-lyndon-b, a:place:canal-zone, a:place:okinawa]
   - id: cal.1963-08.civil-rights-organizations
     when: Aug.
     date: 1963-08
@@ -6735,7 +6740,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 868-69: all'
         - 'via w.branch-parting-the-waters 868 n.5b: all'
-    tags: [name:farmer-james, state:la]
+    tags: [name:farmer-james, state:la, a:place:plaquemine-la]
   - id: cal.1963-08.march-on-washington
     when: Aug., before the 28th
     date: 1963-08
@@ -6750,7 +6755,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 872: 1, 2'
         - 'w.thomas-robert-kennedy 250: 1'
-    tags: [name:kennedy-john-f, city:washington]
+    tags: [name:kennedy-john-f, city:washington, a:place:washington, a:place:north-carolina]
   - id: cal.1963-08.march-on-washington-2
     when: Aug., before the 28th
     date: 1963-08
@@ -6765,7 +6770,7 @@ entries:
         - 'via w.branch-parting-the-waters 872 n.3: 1'
         - 'via w.branch-parting-the-waters 873 n.1: 1'
         - 'via w.branch-parting-the-waters 873 n.2: 1'
-    tags: [name:rustin-bayard, city:washington]
+    tags: [name:rustin-bayard, city:washington, a:place:new-york-city, a:place:washington, a:place:riverside]
   - id: cal.1963-08.march-on-washington-3
     when: Aug., the last week
     date: 1963-08
@@ -6820,7 +6825,7 @@ entries:
       c: 961042e1
       rows:
         - 'w.smith-on-his-own-terms 421: all'
-    tags: [name:gregg-hugh, name:rockefeller-nelson, name:hinman-george-l, state:nh]
+    tags: [name:gregg-hugh, name:rockefeller-nelson, name:hinman-george-l, state:nh, a:place:new-hampshire]
   - id: cal.1963-08.king
     when: Aug.
     date: 1963-08
@@ -6859,7 +6864,7 @@ entries:
       c: 70a02732
       rows:
         - 'w.futrell-united-states-air-force 188: all'
-    tags: [name:ngo-dinh-diem, name:u-thant]
+    tags: [name:ngo-dinh-diem, name:u-thant, a:polity:kh, a:polity:rvn]
   - id: cal.1963-08.middle-east
     when: Aug.
     date: 1963-08
@@ -6870,6 +6875,7 @@ entries:
       c: e3536541
       rows:
         - 'w.poole-joint-chiefs-of-staff 239: all'
+    tags: [a:polity:il]
   - id: cal.1963-08.defense
     when: Aug.
     date: 1963-08
@@ -6931,7 +6937,7 @@ entries:
       c: d3cd184b
       rows:
         - 'w.poole-joint-chiefs-of-staff 273: all'
-    tags: [name:mcnamara-robert-s]
+    tags: [name:mcnamara-robert-s, a:polity:in, a:polity:pk]
   - id: cal.1963-08.desegregation-schools-2
     when: Aug.
     date: 1963-08
@@ -6945,7 +6951,7 @@ entries:
         - 'w.ralph-northern-protest 22–23: all'
         - 'w.anderson-confronting-the-color-line 85, 116: all'
         - 'via w.anderson-confronting-the-color-line 85 n.34: all'
-    tags: [state:il, city:chicago]
+    tags: [state:il, city:chicago, a:place:chicago]
   - id: cal.1963-08.war-opposition-2
     when: Aug.
     date: 1963-08
@@ -6957,7 +6963,7 @@ entries:
       c: 78a917c0
       rows:
         - 'w.zaroulis-who-spoke-up 12: all'
-    tags: [state:pa, city:philadelphia]
+    tags: [state:pa, city:philadelphia, a:place:philadelphia, a:polity:rvn]
   - id: cal.1963-08.war-opposition-3
     when: Aug.
     date: 1963-08
@@ -6970,7 +6976,7 @@ entries:
       rows:
         - 'w.zaroulis-who-spoke-up 12–13: all'
         - 'via x.1963-08.catholic-worker-august-1963: all'
-    tags: [name:thich-quang-duc, state:ny, city:nyc]
+    tags: [name:thich-quang-duc, state:ny, city:nyc, a:place:new-york-city, a:polity:rvn]
   - id: cal.1963-08.desegregation-schools
     when: Aug.
     date: 1963-08
@@ -6982,7 +6988,7 @@ entries:
       c: ba965d89
       rows:
         - 'w.cohen-american-pharaoh 308: all'
-    tags: [state:il, city:chicago, name:daley-richard-j, name:willis-benjamin-c]
+    tags: [state:il, city:chicago, name:daley-richard-j, name:willis-benjamin-c, a:place:chicago]
   - id: cal.1963-08.march-on-washington-4
     when: Aug., before the 28th
     date: 1963-08
@@ -6998,7 +7004,7 @@ entries:
         - 'via x.undated.john-reilly-interview-thomas: all'
         - 'via x.undated.john-douglas-interview-thomas: all'
         - 'via x.undated.alan-raywid-oral-history-jfk-library: all'
-    tags: [name:reilly-john-r, name:daley-richard-j]
+    tags: [name:reilly-john-r, name:daley-richard-j, a:place:chicago]
   - id: cal.1963-08.economy
     when: Aug.
     date: 1963-08
@@ -7021,7 +7027,7 @@ entries:
       c: fbbb0ec4
       rows:
         - 'w.smith-on-his-own-terms 385: all'
-    tags: [name:rockefeller-nelson, state:ny]
+    tags: [name:rockefeller-nelson, state:ny, a:place:new-york-city]
   - id: cal.1963-08.march-on-washington-5
     when: Aug.
     date: 1963-08
@@ -7041,7 +7047,7 @@ entries:
       c: 4972f525
       rows:
         - 'w.branch-parting-the-waters 859: all'
-    tags: [name:king-martin-luther-jr, name:levison-stanley-d]
+    tags: [name:king-martin-luther-jr, name:levison-stanley-d, a:place:new-york-city, a:place:birmingham]
   - id: cal.1963-08.press-and-broadcasting
     when: Aug., after Lodge's arrival
     date: 1963-08
@@ -7055,7 +7061,7 @@ entries:
       c: '66137132'
       rows:
         - 'w.moyar-triumph-forsaken 238: all'
-    tags: [name:lodge-henry-cabot, name:manning-robert-j, name:halberstam-david, name:sheehan-neil, name:browne-malcolm-w, place:saigon]
+    tags: [name:lodge-henry-cabot, name:manning-robert-j, name:halberstam-david, name:sheehan-neil, name:browne-malcolm-w, place:saigon, a:place:saigon]
   - id: cal.1963-08.china-leadership
     when: Aug., early
     date: 1963-08
@@ -7068,7 +7074,7 @@ entries:
       c: e5e2c6ba
       rows:
         - 'w.lengxi-shinian-lunzhan-1956-1966 638–639: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:khrushchev-nikita-s, vis:only:prc]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:khrushchev-nikita-s, vis:only:prc, a:polity:prc]
   - id: cal.1963-08-31.china-leadership
     when: Aug. 31
     date: '1963-08-31'
@@ -7081,7 +7087,7 @@ entries:
       c: 9cee6d4e
       rows:
         - 'w.yang-shangkun-riji II, 310: all'
-    tags: [polity:prc, vis:only:prc+id, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc+id, name:yang-shangkun, a:place:peking]
     time_range:
       - 1963-08-31T11:00Z
       - 1963-08-31T14:00Z
@@ -7128,7 +7134,7 @@ entries:
       rows:
         - 'https://cn.govopendata.com/renminribao/1963/10/07/3/: 1'
         - 'w.renmin-ribao [Sept. 4, 1963, 3]: 2'
-    tags: [polity:dz, polity:prc, name:ben-bella-ahmed]
+    tags: [polity:dz, polity:prc, name:ben-bella-ahmed, a:place:algiers]
   - id: cal.1963-08-31.china-foreign-2
     when: Aug. 31
     date: '1963-08-31'
@@ -7140,7 +7146,7 @@ entries:
     part_of: cal.1963-08-31.china-foreign
     c: 'Algiers 阿尔及尔. At the opening of the Chinese exhibition Ben Bella 本·贝拉 speaks: the struggles of China and Algeria have much in common; "Algeria has not forgotten that in our liberation struggle China stood firmly on our side."'
     n: 'Cheng Liangping 程良平, "Dizhonghai pan de youyi qiaoliang" 〈地中海畔的友谊桥梁〉 ("A bridge of friendship on the Mediterranean shore"), [[w.renmin-ribao]], [Oct. 7, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/07/3/). The words: 八月三十一日在展览会开幕式上讲话 (his speech at the opening on Aug. 31) (Oct. 7, 1963, 3). [[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/). The order: after [[cal.1963-08-31.china-foreign-4]], the paper: Xiao Fangzhou spoke before Ben Bella, 在本·贝拉讲话之前 ([[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/)). See [[cal.1963-08-31.china-foreign]]. Names: Ben Bella.'
-    tags: [polity:dz, polity:prc, name:ben-bella-ahmed]
+    tags: [polity:dz, polity:prc, name:ben-bella-ahmed, a:place:algiers, a:polity:prc, a:polity:dz]
   - id: cal.1963-08-31.china-foreign-3
     when: Aug. 31
     date: '1963-08-31'
@@ -7158,7 +7164,7 @@ entries:
       rows:
         - 'https://cn.govopendata.com/renminribao/1963/10/07/3/: 2, 3'
         - 'w.renmin-ribao [Sept. 4, 1963, 3]: 3'
-    tags: [polity:dz, polity:prc, name:ben-bella-ahmed]
+    tags: [polity:dz, polity:prc, name:ben-bella-ahmed, a:place:algiers, a:polity:dz, a:polity:prc]
   - id: cal.1963-08-31.china-foreign-4
     when: Aug. 31
     date: '1963-08-31'
@@ -7168,7 +7174,7 @@ entries:
     part_of: cal.1963-08-31.china-foreign
     c: 'Algiers 阿尔及尔. At the opening of the Chinese exhibition Xiao Fangzhou 萧方洲, head of the Chinese exhibition group, speaks: the exhibition will further the two peoples'' mutual understanding, strengthen the fighting friendship long between the two countries, help them exchange experience and learn from each other, and serve each country''s construction.'
     n: 'Cheng Liangping 程良平, "Dizhonghai pan de youyi qiaoliang" 〈地中海畔的友谊桥梁〉 ("A bridge of friendship on the Mediterranean shore"), [[w.renmin-ribao]], [Oct. 7, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/07/3/). The words: 萧方洲团长在开幕式上说 (Xiao Fangzhou said at the opening) (Oct. 7, 1963, 3). [[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/). See [[cal.1963-08-31.china-foreign]]. Names: Xiao Fangzhou.'
-    tags: [polity:prc, polity:dz, name:xiao-fangzhou]
+    tags: [polity:prc, polity:dz, name:xiao-fangzhou, a:place:algiers]
   - id: cal.1963-08-31.vietnam-saigon
     when: By Aug. 31
     date: '1963-08-31'
@@ -7177,7 +7183,7 @@ entries:
     also: [vietnam]
     c: Saigon and the other chief towns of the South. More than 5,000 people are arrested between the martial-law proclamation of Aug. 20 and the end of August, by an incomplete count the paper gives.
     n: '"Xigong xuesheng yingyong juxing fan Mei Wu shiwei" 〈西贡学生英勇举行反美吴示威〉 ("Saigon students demonstrate bravely against America and Ngô"), [[w.renmin-ribao]], [Sept. 10, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/10/3/). The words: 截至八月底的不完全统计，已有五千多人被捕 (Sept. 10, 1963, 3). Check: the count''s source, which the paper does not name.'
-    tags: [polity:rvn, ok:fields-place]
+    tags: [polity:rvn, ok:fields-place, a:place:saigon]
   - id: cal.1963-08-31.china-foreign-5
     when: Aug. 31
     date: '1963-08-31'
@@ -7185,7 +7191,7 @@ entries:
     thread: china-foreign
     c: Algiers 阿尔及尔. Before the opening of the Chinese exhibition, Zeng Tao 曾涛, China's ambassador, and Xiao Fangzhou 萧方洲, head of the exhibition mission, give a large reception to celebrate the opening and to thank the Algerian ministries and friends for their warm help.
     n: '"Woguo jingji jianshe zhanlanhui zai A''erjier longzhong kaimu Ben Bei''la zongli zhuchi kaimu yishi bing jiancai zhichu Zhongguo shizhong jiandingdi zhan zai A''erjiliya renmin yibian, Zhong A liangguo youyi yongheng changqing" 〈我国经济建设展览会在阿尔及尔隆重开幕 本·贝拉总理主持开幕仪式并剪彩 指出中国始终坚定地站在阿尔及利亚人民一边，中阿两国友谊永恒长青〉 ("Our economic exhibition opens with ceremony at Algiers; Prime Minister Ben Bella presides at the opening and cuts the ribbon, and says China has always stood firmly with the Algerian people and the friendship of the two countries will be evergreen"), [[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/). The words: 在开幕式之前 (before the opening ceremony) (Sept. 4, 1963, 3). Names: Zeng Tao, Xiao Fangzhou. Check: the hour; the paper puts it before the opening, which it dates the evening of Aug. 31.'
-    tags: [polity:prc, name:zeng-tao, name:xiao-fangzhou, polity:dz]
+    tags: [polity:prc, name:zeng-tao, name:xiao-fangzhou, polity:dz, a:place:algiers, a:polity:prc]
   - id: cal.1963-08-31.china-foreign-6
     when: Aug. 31
     date: '1963-08-31'
@@ -7195,7 +7201,7 @@ entries:
       - cal.1963-08-31.china-foreign
     c: Algiers 阿尔及尔, evening. After the opening, Prime Minister Ben Bella 本·贝拉 and the other guests, with Zeng Tao 曾涛 and Xiao Fangzhou 萧方洲, tour the Chinese exhibition, Ben Bella for an hour and a half through every part. At the end he says an exhibition of such interest will help the Algerian people understand China. Over 700 Algerians of note see it that night, saying "Wonderful!" and "Very good!"
     n: '"Woguo jingji jianshe zhanlanhui zai A''erjier longzhong kaimu Ben Bei''la zongli zhuchi kaimu yishi bing jiancai zhichu Zhongguo shizhong jiandingdi zhan zai A''erjiliya renmin yibian, Zhong A liangguo youyi yongheng changqing" 〈我国经济建设展览会在阿尔及尔隆重开幕 本·贝拉总理主持开幕仪式并剪彩 指出中国始终坚定地站在阿尔及利亚人民一边，中阿两国友谊永恒长青〉 ("Our economic exhibition opens with ceremony at Algiers; Prime Minister Ben Bella presides at the opening and cuts the ribbon, and says China has always stood firmly with the Algerian people and the friendship of the two countries will be evergreen"), [[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/). The words: 开幕式结束后 (after the ceremony) (Sept. 4, 1963, 3); 花了一个半小时 (an hour and a half) (Sept. 4, 1963, 3); 今晚 (tonight) (Sept. 4, 1963, 3). The paper has a second dispatch of the 31st on the tour. The order: after [[cal.1963-08-31.china-foreign]], the paper: the tour after the ceremony, 开幕式结束后 ([[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/)). Names: Ben Bella, Zeng Tao, Xiao Fangzhou.'
-    tags: [polity:prc, name:ben-bella-ahmed, name:zeng-tao, name:xiao-fangzhou, polity:dz]
+    tags: [polity:prc, name:ben-bella-ahmed, name:zeng-tao, name:xiao-fangzhou, polity:dz, a:place:algiers, a:polity:prc]
     time_range:
       - 1963-08-31T19:00Z
       - 1963-08-31T22:00Z
@@ -7210,7 +7216,7 @@ entries:
       - cal.1963-08-31.china-foreign-6
     c: Algiers 阿尔及尔. At the end of the tour Ben Bella 本·贝拉 talks cordially with Zeng Tao 曾涛 and Xiao Fangzhou 萧方洲 in the exhibition's lounge. The paper gives no words.
     n: '"Woguo jingji jianshe zhanlanhui zai A''erjier longzhong kaimu Ben Bei''la zongli zhuchi kaimu yishi bing jiancai zhichu Zhongguo shizhong jiandingdi zhan zai A''erjiliya renmin yibian, Zhong A liangguo youyi yongheng changqing" 〈我国经济建设展览会在阿尔及尔隆重开幕 本·贝拉总理主持开幕仪式并剪彩 指出中国始终坚定地站在阿尔及利亚人民一边，中阿两国友谊永恒长青〉 ("Our economic exhibition opens with ceremony at Algiers; Prime Minister Ben Bella presides at the opening and cuts the ribbon, and says China has always stood firmly with the Algerian people and the friendship of the two countries will be evergreen"), [[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/). The words: 在展览会的休息厅 (in the exhibition''s rest hall) (Sept. 4, 1963, 3); 今晚 (that evening, of the tour) (Sept. 4, 1963, 3). The order: after [[cal.1963-08-31.china-foreign-6]], the paper puts it at the end of the tour. Names: Ben Bella, Zeng Tao, Xiao Fangzhou.'
-    tags: [polity:prc, name:ben-bella-ahmed, name:zeng-tao, name:xiao-fangzhou, polity:dz]
+    tags: [polity:prc, name:ben-bella-ahmed, name:zeng-tao, name:xiao-fangzhou, polity:dz, a:place:algiers]
     time_range:
       - 1963-08-31T19:00Z
       - 1963-08-31T22:00Z
@@ -7223,7 +7229,7 @@ entries:
     thread: china-foreign
     c: 'Algiers 阿尔及尔. "Mulude Beilawuni" 穆卢德·贝拉乌尼, Algeria''s Minister of Information, writes in the exhibition''s guest book: "In memory of the common struggle against the common enemy. May this friendly show help bring our two peoples closer."'
     n: '"Woguo jingji jianshe zhanlanhui zai A''erjier longzhong kaimu Ben Bei''la zongli zhuchi kaimu yishi bing jiancai zhichu Zhongguo shizhong jiandingdi zhan zai A''erjiliya renmin yibian, Zhong A liangguo youyi yongheng changqing" 〈我国经济建设展览会在阿尔及尔隆重开幕 本·贝拉总理主持开幕仪式并剪彩 指出中国始终坚定地站在阿尔及利亚人民一边，中阿两国友谊永恒长青〉 ("Our economic exhibition opens with ceremony at Algiers; Prime Minister Ben Bella presides at the opening and cuts the ribbon, and says China has always stood firmly with the Algerian people and the friendship of the two countries will be evergreen"), [[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/). The words: 阿尔及利亚新闻部长穆卢德·贝拉乌尼写道 (the guest-book note) (Sept. 4, 1963, 3). Also in Cheng Liangping 程良平, "Dizhonghai pan de youyi qiaoliang" 〈地中海畔的友谊桥梁〉 ("A bridge of friendship on the Mediterranean shore"), [[w.renmin-ribao]], [Oct. 7, 1963, 3](https://cn.govopendata.com/renminribao/1963/10/07/3/) (the quotation, not the day). Check: the Latin form of "Mulude Beilawuni" 穆卢德·贝拉乌尼.'
-    tags: [polity:prc, ok:name-untagged, polity:dz]
+    tags: [polity:prc, ok:name-untagged, polity:dz, a:place:algiers, a:polity:dz]
     time_range:
       - 1963-08-31T19:00Z
       - 1963-08-31T22:00Z
@@ -7236,7 +7242,7 @@ entries:
     thread: china-foreign
     c: Algiers 阿尔及尔. "Shabana" 沙巴纳, a major and director of the Defense Ministry's office, writes in the exhibition's guest book that the visit shows that when a great nation unites in one will it can reach its goals, and that his own people will do the same by their labor if they learn from the example.
     n: '"Woguo jingji jianshe zhanlanhui zai A''erjier longzhong kaimu Ben Bei''la zongli zhuchi kaimu yishi bing jiancai zhichu Zhongguo shizhong jiandingdi zhan zai A''erjiliya renmin yibian, Zhong A liangguo youyi yongheng changqing" 〈我国经济建设展览会在阿尔及尔隆重开幕 本·贝拉总理主持开幕仪式并剪彩 指出中国始终坚定地站在阿尔及利亚人民一边，中阿两国友谊永恒长青〉 ("Our economic exhibition opens with ceremony at Algiers; Prime Minister Ben Bella presides at the opening and cuts the ribbon, and says China has always stood firmly with the Algerian people and the friendship of the two countries will be evergreen"), [[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/). The words: 国防部办公厅主任沙巴纳少校写道 (the guest-book note) (Sept. 4, 1963, 3). Check: the Latin form of "Shabana" 沙巴纳.'
-    tags: [polity:prc, ok:name-untagged, polity:dz]
+    tags: [polity:prc, ok:name-untagged, polity:dz, a:place:algiers]
     time_range:
       - 1963-08-31T19:00Z
       - 1963-08-31T22:00Z
@@ -7249,7 +7255,7 @@ entries:
     thread: china-foreign
     c: Algiers 阿尔及尔. "Akebi Abudujiani" 阿克比·阿卜杜加尼, prefect of Sétif, writes in the exhibition's guest book that the exhibition by People's China in Algiers will strengthen the two countries' ties, and that the successive victories of People's China and the victories Algeria has won are greatly weakening the imperialist camp and encouraging peoples fighting for liberation.
     n: '"Woguo jingji jianshe zhanlanhui zai A''erjier longzhong kaimu Ben Bei''la zongli zhuchi kaimu yishi bing jiancai zhichu Zhongguo shizhong jiandingdi zhan zai A''erjiliya renmin yibian, Zhong A liangguo youyi yongheng changqing" 〈我国经济建设展览会在阿尔及尔隆重开幕 本·贝拉总理主持开幕仪式并剪彩 指出中国始终坚定地站在阿尔及利亚人民一边，中阿两国友谊永恒长青〉 ("Our economic exhibition opens with ceremony at Algiers; Prime Minister Ben Bella presides at the opening and cuts the ribbon, and says China has always stood firmly with the Algerian people and the friendship of the two countries will be evergreen"), [[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/). The words: 塞蒂夫省省长阿克比·阿卜杜加尼写道 (the guest-book note) (Sept. 4, 1963, 3). Check: the Latin form of "Akebi Abudujiani" 阿克比·阿卜杜加尼.'
-    tags: [polity:prc, ok:name-untagged, polity:dz]
+    tags: [polity:prc, ok:name-untagged, polity:dz, a:place:algiers, a:polity:prc, a:polity:dz]
     time_range:
       - 1963-08-31T19:00Z
       - 1963-08-31T22:00Z
@@ -7262,7 +7268,7 @@ entries:
     thread: china-foreign
     c: Algiers 阿尔及尔. "Ali Bumazha" 阿里·布马扎, mayor of Kherrata 克拉塔 in Sétif province, writes in the exhibition's guest book that such an exhibition can help strengthen the unbreakable friendship of the Algerian and Chinese peoples, and that Algerians greatly admire the Chinese people's victorious effort, by which they made their country free, strong and modern through self-sacrifice.
     n: '"Woguo jingji jianshe zhanlanhui zai A''erjier longzhong kaimu Ben Bei''la zongli zhuchi kaimu yishi bing jiancai zhichu Zhongguo shizhong jiandingdi zhan zai A''erjiliya renmin yibian, Zhong A liangguo youyi yongheng changqing" 〈我国经济建设展览会在阿尔及尔隆重开幕 本·贝拉总理主持开幕仪式并剪彩 指出中国始终坚定地站在阿尔及利亚人民一边，中阿两国友谊永恒长青〉 ("Our economic exhibition opens with ceremony at Algiers; Prime Minister Ben Bella presides at the opening and cuts the ribbon, and says China has always stood firmly with the Algerian people and the friendship of the two countries will be evergreen"), [[w.renmin-ribao]], [Sept. 4, 1963, 3](https://cn.govopendata.com/renminribao/1963/09/04/3/). The words: 塞蒂夫省克拉塔市长阿里·布马扎在留言簿上说 (the guest-book note) (Sept. 4, 1963, 3). Check: the Latin form of "Ali Bumazha" 阿里·布马扎; the paper gives the town as 克拉塔 (read here as Kherrata).'
-    tags: [polity:prc, ok:name-untagged, polity:dz]
+    tags: [polity:prc, ok:name-untagged, polity:dz, a:place:algiers]
     time_range:
       - 1963-08-31T19:00Z
       - 1963-08-31T22:00Z
@@ -7274,7 +7280,7 @@ entries:
     thread: china-foreign
     c: Racine Kane, director of the National Broadcasting Station of Mali, and Mei Yi 梅益, director of China's Broadcasting Administrative Bureau, sign an agreement on co-operation between their organizations.
     n: '[[w.peking-review]], no. 36, 4 ("Guests From Africa"). Names: Kane, Mei Yi. Check: the place.'
-    tags: [ok:fields-place, polity:prc, polity:ml, name:racine-kane, name:mei-yi]
+    tags: [ok:fields-place, polity:prc, polity:ml, name:racine-kane, name:mei-yi, a:polity:ml, a:polity:prc]
   - id: cal.1963-08-31.china-foreign-13
     when: Aug. 31
     date: '1963-08-31'
@@ -7282,4 +7288,4 @@ entries:
     also: [vietnam-hanoi]
     c: Twelve of China's people's organizations send messages to the South Vietnam National Liberation Front and to their counterparts in South Vietnam, in support of Hồ Chí Minh's statement and Mao's.
     n: '[[w.peking-review]], no. 36, 25. Names: Hồ Chí Minh, Mao Zedong. Check: which twelve; the Review does not name them.'
-    tags: [polity:prc, polity:nlf, name:ho-chi-minh, name:mao-zedong]
+    tags: [polity:prc, polity:nlf, name:ho-chi-minh, name:mao-zedong, a:polity:prc, a:polity:rvn]

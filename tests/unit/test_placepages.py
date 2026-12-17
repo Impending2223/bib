@@ -74,8 +74,8 @@ def test_nation_about_by_people_tags_and_thread(series, cal, register):
     assert w["tagged"]["nation"] == {"la"} and w["there"]["nation"] == set()
     w = W(series, cal, E(tags=["polity:cg"]))
     assert w["tagged"]["nation"] == {"cg"}
-    w = W(series, cal, E(thread="laos"))                     # no tag that names a nation: the thread's (vis.address)
-    assert w["tagged"]["nation"] == {"la", "us", "drv"}
+    w = W(series, cal, E(thread="laos"))                     # no tag that names a nation: none; the thread's are no
+    assert w["tagged"]["nation"] == set()                    # place of the entry's (the owner, Dec. 16, 2026)
     w = W(series, cal, E(thread="laos", tags=["name:souvanna-phouma"]))   # the tags first, as the register's address
     assert w["tagged"]["nation"] == {"la"}
     w = W(series, cal, E(tags=["name:thant-u"]))             # an organization is no nation
@@ -217,7 +217,7 @@ def test_places_line(series, cal, register):
     ent = next(e for _, e in cal.entries() if "when" in e and e.get("place") == "peking")
     got = pp.line(ent, series)
     assert got.startswith('Places: <a href="places-peking.html">Peking</a>')         # the smallest tier first
-    assert got.endswith('<a href="places-prc.html">China</a>.')
+    assert got.endswith('<a href="places-prc.html">Mainland</a>.')              # the line's name (LINE_NAME)
     assert pp.line(E(id="cal.nowhere"), series) == ""             # an entry it does not know: none
     assert pp.line(ent, None) == "" or pp.line(ent, None) == got   # no series, no build: none (or the build's)
 

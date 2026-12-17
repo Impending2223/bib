@@ -42,7 +42,7 @@ entries:
         - 'via x.1962-07-01.presidium-protocol-39: 2, 3, 4, 5, 7'
         - 'w.prezidium-tsk-kpss-1954 III, 284–85: ?'
         - 'w.poole-joint-chiefs-of-staff 31–32: 5'
-    tags: [name:mikoyan-anastas, name:khrushchev-nikita-s, name:mcnamara-robert-s, name:castro-raul, vis:only:ussr]
+    tags: [name:mikoyan-anastas, name:khrushchev-nikita-s, name:mcnamara-robert-s, name:castro-raul, vis:only:ussr, a:place:west-berlin, a:place:ann-arbor, a:polity:cu]
     aliases: [cal.1962-07-01.soviet-union]
     time_range:
       - 1962-07-01T06:00Z
@@ -61,6 +61,7 @@ entries:
       c: 44afc5dd
       rows:
         - 'w.marolda-united-states-navy-and 255: all'
+    tags: [a:place:saigon]
   - id: cal.1962-07-01.vietnam-diplomacy
     when: July 1
     date: '1962-07-01'
@@ -82,7 +83,7 @@ entries:
     part_of: cal.1962-07-01.soviet-union-leadership-2
     c: 'The Presidium at Ogarevo, the same session as Berlin and Cuba, on the KGB''s note of June 26: Moskalenko to be called in and dressed down before the marshals; Colonel Yuferov to be tried in closed court. The Leningrad party''s and sovnarkhoz''s note on the leading works and design bureaus: Brezhnev and Kirilenko to look into it.'
     n: 'Protocol 39, items XIII and XVII. [[w.prezidium-tsk-kpss-1954]], I, 570 (doc. 254, Malin''s notes); III, 285–87 (doc. 254.2, the KGB''s note, not printed; P 39/XVII and the note of Tolstikov and Antonov). The order: Malin''s notes of the session, all in his hand in one ink, put the Berlin and Cuba items before items XIII and XVII; the item numbers were added later in pencil and do not follow the notes (the McNamara item, numbered I, stands inside item II), so the order is that of the notes as written ([[w.prezidium-tsk-kpss-1954]], I, 569–70). The weakest kind of basis, a note-taker''s order alone. See [[cal.1962-07-01.berlin-and-vienna]], [[cal.1962-07-01.berlin-and-vienna]]. Made public: 2003. Names: Moskalenko, Yuferov, Brezhnev, Kirilenko.'
-    tags: [name:brezhnev-leonid, name:kirilenko-andrei-p, polity:ussr, name:moskalenko, name:yuferov]
+    tags: [name:brezhnev-leonid, name:kirilenko-andrei-p, polity:ussr, name:moskalenko, name:yuferov, a:place:ogarevo, a:place:berlin, a:polity:cu, a:place:leningrad]
   - id: cal.1962-07-01.soviet-union-leadership-2
     when: July 1
     date: '1962-07-01'
@@ -90,7 +91,7 @@ entries:
     thread: soviet-union-leadership
     c: 'The Presidium in session at Ogarevo, Protocol 39, Khrushchev presiding. Present: Brezhnev, Voronov, Kirilenko, Kosygin, Mikoyan, Suslov, Demichev, Ilyichev, Ponomarev, Shelepin, Grishin, Gromyko, Malin.'
     n: '[[w.prezidium-tsk-kpss-1954]], I, 569–70 (Protocol 39, Malin''s notes and his list of those present); III, 284–87 (P 39/II, III and XVII; XIII''s note not printed); III, 1001 n.1 (Khrushchev presiding). Check: Mikoyan among those present by Malin''s list (I, 569–70); absent by Fursenko and Naftali, 440 ([[cal.1962-07-01.berlin-and-vienna]]). Names: Khrushchev, Brezhnev, Voronov, Kirilenko, Kosygin, Mikoyan, Suslov, Demichev, Ponomarev, Shelepin, Gromyko, Ilyichev, Grishin.'
-    tags: [name:khrushchev-nikita-s, name:brezhnev-leonid, name:voronov-gennady-i, name:kirilenko-andrei-p, name:kosygin-aleksei, name:mikoyan-anastas, name:suslov-mikhail-a, name:demichev-pyotr-n, name:ponomarev-boris-n, name:shelepin-aleksandr-n, name:gromyko-andrei, name:grishin, name:ilyichev]
+    tags: [name:khrushchev-nikita-s, name:brezhnev-leonid, name:voronov-gennady-i, name:kirilenko-andrei-p, name:kosygin-aleksei, name:mikoyan-anastas, name:suslov-mikhail-a, name:demichev-pyotr-n, name:ponomarev-boris-n, name:shelepin-aleksandr-n, name:gromyko-andrei, name:grishin, name:ilyichev, a:place:ogarevo]
     time_range:
       - 1962-07-01T06:00Z
       - 1962-07-01T14:00Z
@@ -135,7 +136,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 332: all'
         - 'w.chen-yi-nianpu 923: ?'
-    tags: [polity:prc, polity:gh, name:zhou-enlai]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, a:place:peking, a:polity:gh]
     time_range:
       - 1962-07-01T11:00Z
       - 1962-07-01T14:00Z
@@ -153,7 +154,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 233: all'
         - 'w.chen-yi-nianpu 923: ?'
-    tags: [polity:prc, polity:bi, name:zhou-enlai, name:chen-yi]
+    tags: [polity:prc, polity:bi, name:zhou-enlai, name:chen-yi, a:polity:bi]
   - id: cal.1962-07-01.china-2
     when: July 1
     date: '1962-07-01'
@@ -166,7 +167,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 233: all'
         - 'w.chen-yi-nianpu 923: ?'
-    tags: [polity:prc, name:zhou-enlai, name:chen-yi, name:kayibanda-gregoire, polity:rw]
+    tags: [polity:prc, name:zhou-enlai, name:chen-yi, name:kayibanda-gregoire, polity:rw, a:polity:rw]
   - id: cal.1962-07-01.china-leadership-3
     when: July 1
     date: '1962-07-01'
@@ -179,7 +180,7 @@ entries:
       c: 293b9377
       rows:
         - 'w.yang-shangkun-riji II, 190–191: all'
-    tags: [polity:prc, name:kang-sheng, name:li-fuchun, name:li-xiannian, vis:only:prc, name:guo-moruo, name:yang-shangkun]
+    tags: [polity:prc, name:kang-sheng, name:li-fuchun, name:li-xiannian, vis:only:prc, name:guo-moruo, name:yang-shangkun, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-01.china-leadership-7
     when: July 1
@@ -206,7 +207,7 @@ entries:
       c: b0626688
       rows:
         - 'w.yang-shangkun-riji II, 191: all'
-    tags: [polity:prc, vis:only:prc, name:liu-xiao, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:liu-xiao, name:yang-shangkun, a:place:moscow]
     time_range:
       - 1962-07-01T04:00Z
       - 1962-07-01T10:00Z
@@ -222,7 +223,7 @@ entries:
       c: 84cfd810
       rows:
         - 'w.yang-shangkun-riji II, 191: all'
-    tags: [polity:prc, vis:only:prc, name:yan-mingfu, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yan-mingfu, name:yang-shangkun, a:place:moscow]
     time_range:
       - 1962-07-01T11:00Z
       - 1962-07-01T14:00Z
@@ -254,7 +255,7 @@ entries:
       rows:
         - 'w.yang-jisheng-mubei I, 537: all'
         - 'via w.yang-jisheng-mubei I, 537 n.15: all'
-    tags: [polity:prc, vis:only:prc]
+    tags: [polity:prc, vis:only:prc, a:place:hebei, a:place:cangzhou]
   - id: cal.1962-07-01.china-leadership-9
     when: July 1
     date: '1962-07-01'
@@ -267,7 +268,7 @@ entries:
       rows:
         - 'w.qian-xiangli-lishi-de-bianju 291: 1'
         - 'w.qian-xiangli-lishi-de-bianju 474 and n.84: 2'
-    tags: [polity:prc, vis:only:prc, name:deng-zihui]
+    tags: [polity:prc, vis:only:prc, name:deng-zihui, a:polity:prc]
   - id: cal.1962-07-02.republican-party
     when: July 2
     date: '1962-07-02'
@@ -280,7 +281,7 @@ entries:
       rows:
         - 'w.novak-agony-of-the-g 75: all'
         - 'via x.1962-07-02.goldwater-to-miller: all'
-    tags: [name:goldwater-barry-m, name:miller-william-e]
+    tags: [name:goldwater-barry-m, name:miller-william-e, a:place:gettysburg]
     time_range:
       - 1962-07-02T13:00Z
       - 1962-07-02T21:00Z
@@ -299,7 +300,7 @@ entries:
       c: 2c4af790
       rows:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 112: all'
-    tags: [name:mcnamara-robert-s]
+    tags: [name:mcnamara-robert-s, a:place:hershey]
   - id: cal.1962-07-02.laos
     when: July 2
     date: '1962-07-02'
@@ -317,6 +318,7 @@ entries:
         - 'w.zhai-china-and-the-vietnam 105: 1'
         - 'w.lich-su-khang-chien-chong-my III, 133: 1'
         - 'w.guan-vietnamese-communists-relations-with 226: ?'
+    tags: [a:place:geneva, a:polity:uk, a:polity:ussr, a:polity:la, a:place:saigon, a:place:bangkok]
     time_range:
       - 1962-07-02T08:00Z
       - 1962-07-02T16:00Z
@@ -330,7 +332,7 @@ entries:
     also: [china-organization, china-united-front]
     c: Zhou Enlai pays condolence for Long Yun, vice-chairman of the Revolutionary Committee of the Kuomintang, who died in Peking June 27.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 488 (July 2, 1962); [[w.peng-zhen-nianpu-1902]], IV, 203 (July 2, 1962; Peng Zhen, a member of Long Yun''s funeral committee, with Zhou Enlai at Long Yun''s home to pay condolence; Long Yun died June 27 (the page''s note: Long Yun, 1884–1962, member of the CPPCC Standing Committee and of the Kuomintang Revolutionary Committee''s Central Standing Committee)). Names: Zhou Enlai, Long Yun.'
-    tags: [polity:prc, name:zhou-enlai, name:long-yun]
+    tags: [polity:prc, name:zhou-enlai, name:long-yun, a:place:peking]
   - id: cal.1962-07-02.china-leadership-2
     when: July 2
     date: '1962-07-02'
@@ -339,7 +341,7 @@ entries:
       - cal.1962-07-02.china-leadership
     c: 'Zhou Enlai watches the Central Opera and Ballet''s restaging of *The White-Haired Girl*: too many in the orchestra, Western and folk instruments mixed, too loud, drowning the singers; "what I felt at Yan''an I feel not at all now"; he wants the Yan''an style kept.'
     n: '[[w.zhou-enlai-nianpu-1949]], II, 488 (July 2, 1962). Made public: 1997. The order: after [[cal.1962-07-02.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 488, its order on the page). Names: Zhou Enlai.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:place:yanan]
   - id: cal.1962-07-02.china-leadership-3
     when: July 2
     date: '1962-07-02'
@@ -349,7 +351,7 @@ entries:
       - cal.1962-07-02.china-leadership-2
     c: Zhou Enlai and Chen Yi with Hồ Chí Minh on the Geneva Conference, about to reconvene after the formation of the Laotian provisional government of national union, and the chance of a final agreement.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 488 (July 2, 1962). Made public: 1997. The order: after [[cal.1962-07-02.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 488, its order on the page). Names: Zhou Enlai, Chen Yi, Hồ Chí Minh.'
-    tags: [polity:prc, polity:drv, name:zhou-enlai, name:chen-yi, name:ho-chi-minh, vis:only:prc+drv]
+    tags: [polity:prc, polity:drv, name:zhou-enlai, name:chen-yi, name:ho-chi-minh, vis:only:prc+drv, a:place:geneva]
   - id: cal.1962-07-02.china
     when: July 2
     date: '1962-07-02'
@@ -362,7 +364,7 @@ entries:
       c: e0a500ec
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 233–234: all'
-    tags: [polity:prc, polity:la, polity:us, name:zhang-hanfu]
+    tags: [polity:prc, polity:la, polity:us, name:zhang-hanfu, a:place:geneva, a:polity:la, a:polity:prc, a:polity:th]
   - id: cal.1962-07-02.china-leadership-4
     when: July 2
     date: '1962-07-02'
@@ -438,7 +440,7 @@ entries:
         - 'https://www.nga.org/wp-content/uploads/2026/03/1962_Annual_Meeting-compressed.pdf#page=83: 1, 2, 3, 4, 5, 6'
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=597: 1, 2, 3, 4, 5, 6'
         - 'w.smith-on-his-own-terms 373: 1, 3, 5'
-    tags: [name:rockefeller-nelson, name:hatfield-mark-o, name:hollings-ernest-f, name:lawrence-david-l, name:kennedy-john-f, name:swainson-john-b]
+    tags: [name:rockefeller-nelson, name:hatfield-mark-o, name:hollings-ernest-f, name:lawrence-david-l, name:kennedy-john-f, name:swainson-john-b, a:place:hershey, a:place:michigan, a:place:independence-mo]
     short: the Governors' Conference
     time_range:
       - 1962-07-03T13:00Z
@@ -452,7 +454,7 @@ entries:
     thread: africa
     c: 'Algeria independent: France recognizes it after the referendum of July 1. Kennedy''s statement.'
     n: Statement by the President on the Occasion of Algerian Independence, [1962 Pub. Papers 536](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=596) (July 3, 1962). [[w.friedman-shadow-cold-war]], 116 (Algerian independence, July 1962, removes an obstacle to China's relations with several African states). See [[cal.1962-03-18.africa]].
-    tags: [name:kennedy-john-f, polity:dz]
+    tags: [name:kennedy-john-f, polity:dz, a:polity:dz, a:polity:fr]
   - id: cal.1962-07-03.republican-party
     when: July 3
     date: '1962-07-03'
@@ -467,7 +469,7 @@ entries:
         - 'via w.kabaservice-rule-and-ruin 59 n.110: 1, 2'
         - 'w.goldberg-barry-goldwater 165: 1'
         - 'via w.goldberg-barry-goldwater 165 n.89: 1'
-    tags: [name:eisenhower-dwight-d, name:goldwater-barry-m]
+    tags: [name:eisenhower-dwight-d, name:goldwater-barry-m, a:place:gettysburg]
     time_range:
       - 1962-07-03T13:00Z
       - 1962-07-03T22:00Z
@@ -486,7 +488,7 @@ entries:
       c: 129ff569
       rows:
         - 'w.fursenko-khrushchevs-cold-war 444: all'
-    tags: [name:castro-raul, name:khrushchev-nikita-s, vis:only:ussr+cu]
+    tags: [name:castro-raul, name:khrushchev-nikita-s, vis:only:ussr+cu, a:place:moscow, a:polity:cu]
     time_range:
       - 1962-07-03T06:00Z
       - 1962-07-03T14:00Z
@@ -507,7 +509,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v10/d350: 1, 2, 3'
         - 'w.thomas-robert-kennedy 426: 2'
         - 'via x.1962-07-03.mccone-memorandum-of-discussion-with-ag: 2'
-    tags: [name:mccone-john-a, name:kennedy-robert-f, name:castro-fidel]
+    tags: [name:mccone-john-a, name:kennedy-robert-f, name:castro-fidel, a:polity:cu]
     time_range:
       - 1962-07-03T10:00Z
       - 1962-07-03T16:00Z
@@ -520,7 +522,7 @@ entries:
     also: [peace-corps, latin-america]
     c: 'Kennedy telephones Goodwin, who has gone to work with Shriver at the Peace Corps without leave from State: "Bobby told me yesterday about your work in the Peace Corps. Whatever you feel like doing is okay with me ... but I want you to wait until after the Brazil trip ... I want you to go down in the advance party, and also there is the problem of speeches. ... Anyway ... if we ever do put out any announcement on your Peace Corps assignment I think we ought to emphasize the Latin American part of the work."'
     n: '[[w.goodwin-remembering-america]], 216 (Goodwin''s account; the Brazil trip "later postponed"). Names: Kennedy, Goodwin, Shriver, Robert Kennedy.'
-    tags: [name:kennedy-john-f, name:goodwin-richard-n, name:shriver-r-sargent, name:kennedy-robert-f]
+    tags: [name:kennedy-john-f, name:goodwin-richard-n, name:shriver-r-sargent, name:kennedy-robert-f, a:polity:br]
   - id: cal.1962-07-03.china-leadership
     when: July 3
     date: '1962-07-03'
@@ -551,7 +553,7 @@ entries:
       - cal.1962-07-03.china-leadership
     c: Zhou Enlai with Liao Chengzhi and Sun Pinghua on Japan.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 488 (July 3, 1962). Made public: 1997. The order: after [[cal.1962-07-03.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 488). Names: Zhou Enlai, Liao Chengzhi, Sun Pinghua.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:liao-chengzhi, name:sun-pinghua]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:liao-chengzhi, name:sun-pinghua, a:polity:jp]
   - id: cal.1962-07-03.china-leadership-3
     when: July 3
     date: '1962-07-03'
@@ -559,7 +561,7 @@ entries:
     also: [china-liu]
     c: 'Liu Shaoqi comments on the Shijiazhuang city committee''s report "Some opinions on methods for streamlining the placement of staff and workers," for Zhou Enlai and Yang Shangkun: it was drawn up by the Central Committee General Office''s work group and the city committee, and he finds it good; the streamlining small group is asked to discuss it and decide whether, after some changes, it can be sent to other places.'
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 558 (July 3, 1962). Made public: 1996. To check: Shijiazhuang city committee, "Some opinions on methods for streamlining the placement of staff and workers" (cited by [[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 558). Names: Liu Shaoqi, Zhou Enlai, Yang Shangkun.'
-    tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, vis:only:prc, name:yang-shangkun, a:place:shijiazhuang]
   - id: cal.1962-07-03.china
     when: July 3
     date: '1962-07-03'
@@ -572,7 +574,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 234: all'
         - 'w.chen-yi-nianpu 923: ?'
-    tags: [polity:prc, polity:dz, name:liu-shaoqi, name:zhou-enlai, name:chen-yi, name:ben-khedda-benyoussef]
+    tags: [polity:prc, polity:dz, name:liu-shaoqi, name:zhou-enlai, name:chen-yi, name:ben-khedda-benyoussef, a:polity:dz]
   - id: cal.1962-07-03.china-leadership-4
     when: July 3
     date: '1962-07-03'
@@ -604,7 +606,7 @@ entries:
     also: [governors]
     c: 'Hershey, Pa., the Governors'' Conference. By voice vote, no dissent, the governors adopt a resolution against the reserve reorganization plan: the National Guard to keep 400,000; McNamara to restudy it; no action in any State until the Guard''s advisory committee has gone over the details.'
     n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 112 ("The next day, by voice vote without dissent"). To check: the resolution, 108 Cong. Rec. A5968 (Aug. 3, 1962) (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 112 n.64). See [[cal.1962-07-02.defense]]. Names: McNamara.'
-    tags: [name:mcnamara-robert-s]
+    tags: [name:mcnamara-robert-s, a:place:hershey]
   - id: cal.1962-07-04.europe-and-the-alliance
     when: July 4
     date: '1962-07-04'
@@ -640,7 +642,7 @@ entries:
       c: ced17da7
       rows:
         - 'w.yang-shangkun-riji II, 191: all'
-    tags: [polity:prc, vis:only:prc, name:chen-bozhong, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:chen-bozhong, name:yang-shangkun, a:place:xian]
     time_range:
       - 1962-07-03T22:00Z
       - 1962-07-04T04:00Z
@@ -681,7 +683,7 @@ entries:
     thread: middle-east
     c: 'Ambassador Holmes from Tehran: financial disarray in Iran; Amini struggles to keep control of the budget and of his own Cabinet; the United States should go on supporting him.'
     n: 'FRUS 1961–63, XVIII, doc. [4](https://history.state.gov/historicaldocuments/frus1961-63v18/d4) n.1 (telegram 15 from Tehran, July 4; Department of State, Central Files, 888.10/7–462). See [[cal.1961-05-04.middle-east]]. Names: Amini, Holmes.'
-    tags: [name:amini-ali, name:holmes-julius-c]
+    tags: [name:amini-ali, name:holmes-julius-c, a:place:tehran, a:polity:ir, a:polity:us]
   - id: cal.1962-07-05.civil-rights-the-executive
     when: July 5
     date: '1962-07-05'
@@ -711,7 +713,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 445: 1, 2'
         - 'via w.fursenko-khrushchevs-cold-war 445 n.21: 1'
-    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:ulbricht-walter]
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f, name:ulbricht-walter, a:place:berlin, a:place:warsaw]
     time_range:
       - 1962-07-05T06:00Z
       - 1962-07-05T14:00Z
@@ -750,7 +752,7 @@ entries:
       c: 7ee285ae
       rows:
         - 'w.yang-shangkun-riji II, 192: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:sichuan]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-05.china-leadership-2
     when: July 5
@@ -793,7 +795,7 @@ entries:
       c: 190fa6dc
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1713: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:polity:nz]
   - id: cal.1962-07-05.china-leadership-5
     when: July 5
     date: '1962-07-05'
@@ -806,7 +808,7 @@ entries:
       rows:
         - 'w.mao-zedong-zhuan V, ch. 70: all'
         - 'via w.mao-zedong-zhuan V, ch.70 n.20: all'
-    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:liu-zihou]
+    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:liu-zihou, a:place:tianjin, a:place:henan, a:place:hunan]
   - id: cal.1962-07-05.south-asia
     when: July 5
     date: '1962-07-05'
@@ -893,6 +895,7 @@ entries:
       c: 7b99bc60
       rows:
         - 'w.poole-joint-chiefs-of-staff 260: all'
+    tags: [a:polity:zr]
   - id: cal.1962-07-06.economy-gold
     when: July 6
     date: '1962-07-06'
@@ -938,7 +941,7 @@ entries:
     part_of: cal.1962-07-06.soviet-union-leadership-2
     c: 'The Presidium, the same session as Cuba, on research in biology, Khrushchev, Keldysh and Olshansky speaking: the direction right; the draft to be thoroughly redone, "abroad" and "if only" thrown out; Zhebrak published an article in the United States against Lysenko; not to be drafted bureaucratically. A commission, Lysenko on it, to bring new proposals.'
     n: 'Protocol 40, item III. [[w.prezidium-tsk-kpss-1954]], I, 570 (doc. 255, Malin''s notes); III, 287–310 (P 40/III, the drafts and the Elyutin commission''s note). See [[cal.1962-07-06.missile-crisis]]. Made public: 2003. Names: Keldysh, Olshansky, Khrushchev, Zhebrak, Lysenko.'
-    tags: [name:khrushchev-nikita-s, polity:ussr, polity:us, name:keldysh-mstislav-v, name:lysenko, name:olshansky, name:zhebrak]
+    tags: [name:khrushchev-nikita-s, polity:ussr, polity:us, name:keldysh-mstislav-v, name:lysenko, name:olshansky, name:zhebrak, a:polity:cu, a:polity:us]
   - id: cal.1962-07-06.soviet-union-leadership-2
     when: July 6
     date: '1962-07-06'
@@ -976,7 +979,7 @@ entries:
         - 'w.yang-jisheng-tiandi-fanfu I, 74: ?'
         - 'w.chen-yun-nianpu-xiuding III, 135: ?'
         - 'w.qian-xiangli-lishi-de-bianju 204–05: ?'
-    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:tian-jiaying]
+    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:tian-jiaying, a:place:peking]
     variants:
       - unit: '3'
         witness: w.macfarquhar-origins-of-the-cultural
@@ -1036,7 +1039,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 234: all'
         - 'w.peng-zhen-nianpu-1902 IV, 204: ?'
         - 'w.zhu-de-nianpu-xinbian III, 1845–1846: ?'
-    tags: [polity:prc, polity:dprk, polity:us]
+    tags: [polity:prc, polity:dprk, polity:us, a:polity:rok]
     time_range:
       - 1962-07-05T22:00Z
       - 1962-07-06T04:00Z
@@ -1053,7 +1056,7 @@ entries:
       c: 96245d2c
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 234: all'
-    tags: [polity:prc, polity:iq, name:liu-fang, name:song-shilun]
+    tags: [polity:prc, polity:iq, name:liu-fang, name:song-shilun, a:polity:iq]
   - id: cal.1962-07-06.china-leadership-3
     when: July 6
     date: '1962-07-06'
@@ -1110,7 +1113,7 @@ entries:
       c: e14ba4f9
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1713: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:luoyang]
   - id: cal.1962-07-06.china-leadership-7
     when: July 6
     date: '1962-07-06'
@@ -1125,7 +1128,7 @@ entries:
         - 'w.jian-zhou-enlai 467: ?'
         - 'w.qian-xiangli-lishi-de-bianju 267: ?'
         - 'w.qian-xiangli-lishi-de-bianju 204, 208: ?'
-    tags: [polity:prc, name:mao-zedong, vis:only:prc]
+    tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:peking]
     time_range:
       - 1962-07-05T22:00Z
       - 1962-07-06T04:00Z
@@ -1155,7 +1158,7 @@ entries:
         - 'via w.fursenko-one-hell-of-a 192 n.36: 2'
         - 'via w.fursenko-one-hell-of-a 193 n.42a: 3'
         - 'via w.fursenko-one-hell-of-a 193 n.42b: 3'
-    tags: [name:khrushchev-nikita-s, name:castro-raul, vis:only:ussr]
+    tags: [name:khrushchev-nikita-s, name:castro-raul, vis:only:ussr, a:polity:cu]
     time_range:
       - 1962-07-07T06:00Z
       - 1962-07-07T14:00Z
@@ -1191,7 +1194,7 @@ entries:
       c: 3c613001
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 234: all'
-    tags: [polity:prc, polity:ussr]
+    tags: [polity:prc, polity:ussr, a:polity:ussr, a:place:urumqi]
   - id: cal.1962-07-07.china-leadership-3
     when: July 7
     date: '1962-07-07'
@@ -1277,7 +1280,7 @@ entries:
       c: 9f60b3ed
       rows:
         - 'w.fursenko-khrushchevs-cold-war 444: all'
-    tags: [name:castro-raul, name:khrushchev-nikita-s, vis:only:ussr+cu]
+    tags: [name:castro-raul, name:khrushchev-nikita-s, vis:only:ussr+cu, a:place:moscow]
     time_range:
       - 1962-07-08T06:00Z
       - 1962-07-08T14:00Z
@@ -1311,7 +1314,7 @@ entries:
         - 'w.yang-jisheng-tiandi-fanfu I, 74: ?'
         - 'w.chen-yun-nianpu-xiuding III, 136: ?'
         - 'w.qian-xiangli-lishi-de-bianju 208: 1, 2, 3'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:chen-boda, vis:only:prc, name:tian-jiaying]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:deng-xiaoping, name:chen-boda, vis:only:prc, name:tian-jiaying, a:place:henan, a:place:shandong, a:place:jiangxi, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-08.china
     when: July 8
@@ -1325,7 +1328,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 234–235: all'
         - 'w.jian-zhou-enlai 476: ?'
-    tags: [polity:prc, polity:in]
+    tags: [polity:prc, polity:in, a:place:xinjiang, a:polity:prc, a:polity:in]
   - id: cal.1962-07-08.china-leadership-2
     when: July 8
     date: '1962-07-08'
@@ -1374,6 +1377,7 @@ entries:
     thread: testing
     c: 'Starfish Prime: 1.4 megatons, 250 miles over Johnston Island. Artificial aurora; satellites damaged; streetlights out in Hawaii.'
     n: '[U.S. Department of Energy, *United States Nuclear Tests, July 1945 through September 1992*, DOE/NV-209, rev. 16 (2015), 26–27](https://www.osti.gov/servlets/purl/1351809#page=41). See [[cal.1962-04-25.testing]].'
+    tags: [a:place:johnston-island, a:place:hawaii]
   - id: cal.1962-07-09.vietnam
     when: July 9
     date: '1962-07-09'
@@ -1387,7 +1391,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v02/d238: 1, 2, 3'
         - 'w.moyar-triumph-forsaken 163–64: 1'
         - 'via w.moyar-triumph-forsaken 164 n.50: 1, 2'
-    tags: [name:kennedy-john-f, name:ngo-dinh-diem, name:nolting-frederick-e-jr]
+    tags: [name:kennedy-john-f, name:ngo-dinh-diem, name:nolting-frederick-e-jr, a:polity:la]
     time_range:
       - 1962-07-09T13:00Z
       - 1962-07-09T21:00Z
@@ -1406,7 +1410,7 @@ entries:
       rows:
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 256: 1, 2'
         - 'w.zhai-china-and-the-vietnam 105: 2'
-    tags: [name:souvanna-phouma]
+    tags: [name:souvanna-phouma, a:place:geneva]
     time_range:
       - 1962-07-09T08:00Z
       - 1962-07-09T16:00Z
@@ -1441,7 +1445,7 @@ entries:
     also: [china-liu]
     c: Zhou Enlai at Liu Shaoqi's hears Liu Jianxun, Party secretary of Henan, on Henan.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 488 (July 9, 1962); [[w.deng-xiaoping-nianpu-1904]], III, 1715 (July 9–10, 1962; Deng, Liu and Zhou in turn talk with Liu Jianxun and Tan Qilong (footnote 1: Tan, then first secretary in Shandong)); [[w.mao-zedong-zhuan]], V, ch. 70 (after n.28: on the day after Mao''s meeting of July 8, and the next, Liu, Zhou and Deng talk in turn with Liu Jianxun of Henan and Tan Qilong of Shandong). Continues 489. Made public: 1997. Names: Zhou Enlai, Liu Shaoqi, Liu Jianxun.'
-    tags: [polity:prc, name:zhou-enlai, name:liu-shaoqi, vis:only:prc, name:liu-jianxun]
+    tags: [polity:prc, name:zhou-enlai, name:liu-shaoqi, vis:only:prc, name:liu-jianxun, a:place:henan]
   - id: cal.1962-07-09.china
     when: July 9
     date: '1962-07-09'
@@ -1458,7 +1462,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 272 n.62c: 1'
         - 'w.friedman-shadow-cold-war 91: ?'
         - 'w.qian-xiangli-lishi-de-bianju 263–64: 1, 2, 3'
-    tags: [polity:prc, polity:ussr, polity:us]
+    tags: [polity:prc, polity:ussr, polity:us, a:place:moscow, a:polity:prc, a:polity:ussr]
   - id: cal.1962-07-09.china-2
     when: July 9
     date: '1962-07-09'
@@ -1474,7 +1478,7 @@ entries:
       c: 2be815f5
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 235: all'
-    tags: [polity:prc, polity:la, name:zhang-hanfu]
+    tags: [polity:prc, polity:la, name:zhang-hanfu, a:place:geneva, a:polity:la, a:polity:prc]
   - id: cal.1962-07-09.china-leadership-3
     when: July 9–11
     date: '1962-07-09'
@@ -1492,7 +1496,7 @@ entries:
         - 'w.mao-zedong-zhuan V, ch. 70 n.28: 1'
         - 'w.qian-xiangli-lishi-de-bianju 206: 3, 4'
         - 'w.jin-chongji-chen-yun-zhuan III, 1333: 1, 4'
-    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:liu-jianxun, name:tan-qilong, name:liu-junxiu, name:chen-boda, name:tian-jiaying]
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:liu-jianxun, name:tan-qilong, name:liu-junxiu, name:chen-boda, name:tian-jiaying, a:place:henan, a:place:shandong, a:place:jiangxi, a:place:peking]
     variants:
       - unit: '1'
         witness: w.mao-zedong-zhuan
@@ -1512,7 +1516,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 271–72: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 272 n.62a: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 272 n.62b: all'
-    tags: [polity:prc, polity:ussr, vis:only:prc+ussr, name:deng-xiaoping, name:wang-jiaxiang, name:wang-li]
+    tags: [polity:prc, polity:ussr, vis:only:prc+ussr, name:deng-xiaoping, name:wang-jiaxiang, name:wang-li, a:place:moscow]
   - id: cal.1962-07-09.china-leadership-5
     when: July 9
     date: '1962-07-09'
@@ -1560,7 +1564,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 193: all'
         - 'w.peng-zhen-nianpu-1902 IV, 205: ?'
-    tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:ho-chi-minh, name:peng-zhen, vis:only:prc+drv, name:yang-shangkun]
+    tags: [polity:prc, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:deng-xiaoping, name:ho-chi-minh, name:peng-zhen, vis:only:prc+drv, name:yang-shangkun, a:place:hanoi]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-09.china-leadership-8
     when: July 9
@@ -1599,7 +1603,7 @@ entries:
       rows:
         - 'w.friedman-shadow-cold-war 82: all'
         - 'via x.1962-07-09.prc-embassy-conakry-mfa-july-9-1962: ?'
-    tags: [polity:prc, vis:only:prc, polity:gh, polity:gn]
+    tags: [polity:prc, vis:only:prc, polity:gh, polity:gn, a:place:conakry, a:polity:gn, a:polity:gh]
   - id: cal.1962-07-10.space
     when: July 10
     date: '1962-07-10'
@@ -1682,7 +1686,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 600: all'
         - 'via w.branch-parting-the-waters 600 n.2: all'
-    tags: [name:king-martin-luther-jr]
+    tags: [name:king-martin-luther-jr, a:place:atlanta]
   - id: cal.1962-07-10.vietnam-hanoi
     when: July 10
     date: '1962-07-10'
@@ -1708,7 +1712,7 @@ entries:
     also: [china-agriculture-irrigation, china-industry-machines]
     c: Zhou Enlai hears a report on Shandong; the same day, talks on farm machinery production and flood control.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 489 (July 10, 1962). Made public: 1997. Names: Zhou Enlai.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:place:shandong]
   - id: cal.1962-07-10.china-leadership-2
     when: July 10
     date: '1962-07-10'
@@ -1722,7 +1726,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 332: all'
         - 'w.peng-zhen-nianpu-1902 IV, 205: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai]
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, a:place:peking, a:polity:prc]
     time_range:
       - 1962-07-10T04:00Z
       - 1962-07-10T10:00Z
@@ -1739,7 +1743,7 @@ entries:
       c: ccdf13bc
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 234–235: all'
-    tags: [polity:prc, polity:in]
+    tags: [polity:prc, polity:in, a:place:xinjiang]
   - id: cal.1962-07-10.china-leadership-3
     when: July 10
     date: '1962-07-10'
@@ -1754,7 +1758,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVI, 305–307: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 306 n.1: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 307 n.2: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:kim-il-sung, polity:dprk, name:choe-yong-gon]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:kim-il-sung, polity:dprk, name:choe-yong-gon, a:polity:prc]
   - id: cal.1962-07-10.china-leadership-4
     when: July 10
     date: '1962-07-10'
@@ -1842,7 +1846,7 @@ entries:
       c: 546d213d
       rows:
         - 'w.jian-zhou-enlai 477: all'
-    tags: [polity:prc, vis:only:prc, name:zhou-enlai]
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, a:place:xinjiang]
   - id: cal.1962-07-10.china-leadership-11
     when: July 10
     date: '1962-07-10'
@@ -1875,7 +1879,7 @@ entries:
         - 'w.thomas-robert-kennedy 206 n.: 1'
         - 'w.sorensen-kennedy 647: 1'
         - 'w.guan-vietnamese-communists-relations-with 227: ?'
-    tags: [name:kennedy-robert-f, name:bundy-mcgeorge, name:kennedy-john-f, name:khrushchev-nikita-s]
+    tags: [name:kennedy-robert-f, name:bundy-mcgeorge, name:kennedy-john-f, name:khrushchev-nikita-s, a:polity:th]
     time_range:
       - 1962-07-11T13:00Z
       - 1962-07-11T21:00Z
@@ -1950,7 +1954,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 603: all'
         - 'via w.branch-parting-the-waters 603 n.2: all'
-    tags: [name:kennedy-john-f, name:marshall-burke, name:king-coretta-scott]
+    tags: [name:kennedy-john-f, name:marshall-burke, name:king-coretta-scott, a:place:atlanta]
     time_range:
       - 1962-07-11T13:00Z
       - 1962-07-11T21:00Z
@@ -1992,7 +1996,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 604: all'
         - 'via w.branch-parting-the-waters 604 n.1: all'
-    tags: [name:kennedy-robert-f, name:king-martin-luther-jr, state:ga, city:albany-ga]
+    tags: [name:kennedy-robert-f, name:king-martin-luther-jr, state:ga, city:albany-ga, a:place:washington, a:place:georgia]
     time_range:
       - 1962-07-11T13:00Z
       - 1962-07-11T21:00Z
@@ -2080,7 +2084,7 @@ entries:
       - cal.1962-07-11.china-leadership-8
     c: Zhou Enlai with responsible persons on the tension on the Sino-Indian border from India's continued "forward policy"; the same day he goes to Mao's to report on it.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 489 (July 11, 1962); [[w.mao-zedong-zhuan]], V, ch. 70 (July 11: Zhou Enlai hears the reports on the border again, and reports to Mao). [[w.jian-zhou-enlai]], 477 (that evening Zhou''s meeting of military and diplomatic officials, past midnight). Made public: 1997. Check: the report to Mao is the midnight report of [[cal.1962-07-12.china-leadership]], which [[w.zedong-mao-zedong-nianpu]], V, puts on July 12; [[w.zhou-enlai-nianpu-1949]], II, 489 puts it on July 11. To check: [[w.zishen-yang-chengwu-nianpu-chronological]], 366 (cited by [[w.jian-zhou-enlai]], 477 n.55b). The order: the report of the helicopters and the new post came first; Zhou called the meeting that evening on what it showed ([[w.jian-zhou-enlai]], 477). Names: Zhou Enlai, Mao Zedong.'
-    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, vis:only:prc, a:polity:in]
   - id: cal.1962-07-11.china-leadership-3
     when: July 11–13
     date: '1962-07-11'
@@ -2113,7 +2117,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 232 n.93b: 5'
         - 'w.nongye-jitihua-zhongyao-wenjian 577–89: ?'
         - 'w.qian-xiangli-lishi-de-bianju 202: 6'
-    tags: [polity:prc, vis:only:prc, name:deng-zihui]
+    tags: [polity:prc, vis:only:prc, name:deng-zihui, a:polity:prc]
   - id: cal.1962-07-11.china-leadership-5
     when: July 11
     date: '1962-07-11'
@@ -2137,7 +2141,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 speaks at the reception of Dun Tsebegmid, the Mongolian Ambassador, at the Peking Hotel 北京饭店 for the revolution's anniversary.
     n: '[[w.chen-yi-nianpu]], 924. The words: 下午 (924). Names: Chen Yi.'
-    tags: [polity:prc, polity:mn, name:chen-yi]
+    tags: [polity:prc, polity:mn, name:chen-yi, a:place:peking]
     time_range:
       - 1962-07-11T04:00Z
       - 1962-07-11T10:00Z
@@ -2150,7 +2154,7 @@ entries:
     also: [vietnam-hanoi]
     c: Chen Yi 陈毅 meets Ung Văn Khiêm, the Vietnamese Foreign Minister and head of the delegation to the enlarged Geneva conference, and gives him a banquet.
     n: '[[w.chen-yi-nianpu]], 924. The words: 晚间 (924). Names: Chen Yi, Ung Văn Khiêm.'
-    tags: [polity:prc, polity:drv, name:chen-yi, name:ung-van-khiem, ok:fields-place]
+    tags: [polity:prc, polity:drv, name:chen-yi, name:ung-van-khiem, ok:fields-place, a:place:geneva]
     time_range:
       - 1962-07-11T11:00Z
       - 1962-07-11T14:00Z
@@ -2199,7 +2203,7 @@ entries:
     thread: confirmations
     c: Matthew McCloskey, the Democrats' treasurer, to Ireland. Williams of Delaware's motion to recommit fails, [30–62](https://voteview.com/rollcall/RS0870294); confirmed.
     n: '[108 Cong. Rec.](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt10/pdf/GPO-CRECB-1962-pt10-4-1.pdf) (1962). The Senate sat from noon to 7:10 p.m.: [Daily Digest, D3](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=1), [D367](https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt19/pdf/GPO-CRECB-1962-pt19-1.pdf#page=365). See [[cal.1961-03-07.confirmations]]. Names: McCloskey, Williams. Check: the page.'
-    tags: [name:mccloskey-matthew-h-jr, name:williams-john-j]
+    tags: [name:mccloskey-matthew-h-jr, name:williams-john-j, a:polity:ie, a:place:delaware]
     time_range:
       - 1962-07-12T16:00Z
       - 1962-07-12T23:10Z
@@ -2264,7 +2268,7 @@ entries:
       rows:
         - 'w.preston-war-council 108: all'
         - 'via w.preston-war-council 108 n.19f: all'
-    tags: [name:bundy-mcgeorge]
+    tags: [name:bundy-mcgeorge, a:place:saigon]
     time_range:
       - 1962-07-12T13:00Z
       - 1962-07-12T21:00Z
@@ -2349,6 +2353,7 @@ entries:
       c: 5244fe43
       rows:
         - 'w.poole-joint-chiefs-of-staff 238: all'
+    tags: [a:polity:il, a:polity:uar]
     time_range:
       - 1962-07-12T13:00Z
       - 1962-07-12T21:00Z
@@ -2370,7 +2375,7 @@ entries:
         - 'w.prezidium-tsk-kpss-1954 I, 572: all'
         - 'via x.1962-07-12.presidium-protocol-41: all'
         - 'w.prezidium-tsk-kpss-1954 III, 311: ?'
-    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:shelepin-aleksandr-n, name:rashidov]
+    tags: [name:khrushchev-nikita-s, name:mikoyan-anastas, name:shelepin-aleksandr-n, name:rashidov, a:polity:cu]
     time_range:
       - 1962-07-12T06:00Z
       - 1962-07-12T14:00Z
@@ -2385,7 +2390,7 @@ entries:
     part_of: cal.1962-07-12.soviet-union-leadership-2
     c: 'The Presidium, the same session as the advisers for Cuba, on the correctives of the plan for 1963–65, Zasyadko, Khrushchev, Dymshits, Korovushkin and Mikoyan speaking: the cuts in meat and milk procurement against the plenum''s decision to be explained; wages and pensions raised without thought; reserves; "Против необдуманных скачков" (against ill-considered leaps); perhaps a ten-year plan; a ministry of power. The draft adopted in the main, to go to the republics.'
     n: 'Protocol 41, item I. [[w.prezidium-tsk-kpss-1954]], I, 571–72 (doc. 256, Malin''s notes); III, 310 (P 41/I). See [[cal.1962-07-12.cuba]]. Made public: 2003. Names: Zasyadko, Khrushchev, Dymshits, Korovushkin, Mikoyan.'
-    tags: [name:dymshits-veniamin-e, name:mikoyan-anastas, name:khrushchev-nikita-s, polity:ussr, name:korovushkin, name:zasyadko]
+    tags: [name:dymshits-veniamin-e, name:mikoyan-anastas, name:khrushchev-nikita-s, polity:ussr, name:korovushkin, name:zasyadko, a:polity:cu]
   - id: cal.1962-07-12.soviet-union-leadership-2
     when: July 12
     date: '1962-07-12'
@@ -2448,7 +2453,7 @@ entries:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 235–236: 2'
         - 'w.chen-yi-nianpu 924: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 205: ?'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai]
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, a:place:peking]
     time_range:
       - 1962-07-12T11:00Z
       - 1962-07-12T14:00Z
@@ -2465,7 +2470,7 @@ entries:
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 263: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 263 n.14b: all'
-    tags: [polity:prc, vis:only:prc, name:li-xiannian, name:mao-zedong]
+    tags: [polity:prc, vis:only:prc, name:li-xiannian, name:mao-zedong, a:place:beidaihe]
   - id: cal.1962-07-12.china-leadership-4
     when: July 12
     date: '1962-07-12'
@@ -2477,7 +2482,7 @@ entries:
       c: 13991a5e
       rows:
         - 'w.yang-shangkun-riji II, 194: all'
-    tags: [polity:prc, vis:only:prc, name:deng-diantao, name:tian-chou, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:deng-diantao, name:tian-chou, name:yang-shangkun, a:place:beidaihe]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-12.china-leadership-7
     when: July 12
@@ -2503,7 +2508,7 @@ entries:
       c: b0636570
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 205: all'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc+pk, name:rashidi]
+    tags: [polity:prc, name:peng-zhen, vis:only:prc+pk, name:rashidi, a:place:peking, a:polity:prc, a:place:bandung]
     time_range:
       - 1962-07-11T22:00Z
       - 1962-07-12T04:00Z
@@ -2522,7 +2527,7 @@ entries:
       rows:
         - 'w.gibbons-u-s-government-and II, 117: all'
         - 'via w.gibbons-u-s-government-and II, 117 n.112: all'
-    tags: [name:rusk-dean, name:chayes-abram, name:morse-wayne]
+    tags: [name:rusk-dean, name:chayes-abram, name:morse-wayne, a:polity:la]
     time_range:
       - 1962-07-13T13:00Z
       - 1962-07-13T21:00Z
@@ -2558,7 +2563,7 @@ entries:
       c: d4102ec3
       rows:
         - 'w.dobrynin-in-confidence 67–68: all'
-    tags: [name:rusk-dean, name:dobrynin-anatoly]
+    tags: [name:rusk-dean, name:dobrynin-anatoly, a:polity:us, a:place:berlin]
     time_range:
       - 1962-07-13T13:00Z
       - 1962-07-13T21:00Z
@@ -2620,7 +2625,7 @@ entries:
       c: db6068d0
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 234–235: all'
-    tags: [polity:prc, polity:in]
+    tags: [polity:prc, polity:in, a:place:xinjiang]
   - id: cal.1962-07-13.china-leadership
     when: July 13
     date: '1962-07-13'
@@ -2676,7 +2681,7 @@ entries:
     thread: china-center
     c: Building 10 of the Diaoyutai 钓鱼台十号楼, Peking 北京. Zhu De 朱德 at the Politburo Standing Committee 中共中央政治局常委会.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1846. Made public: 2016. Names: Zhu De.'
-    tags: [polity:prc, name:zhu-de, vis:only:prc]
+    tags: [polity:prc, name:zhu-de, vis:only:prc, a:place:peking]
   - id: cal.1962-07-13.middle-east
     when: July 13
     date: '1962-07-13'
@@ -2684,7 +2689,7 @@ entries:
     thread: middle-east
     c: 'State, to Tehran, concurs with Ambassador Holmes: the United States to go on supporting Amini.'
     n: 'FRUS 1961–63, XVIII, doc. [4](https://history.state.gov/historicaldocuments/frus1961-63v18/d4) n.1 (telegram 33 to Tehran, July 13; Department of State, Central Files, 888.10/7–1162). See [[cal.1962-07-04.middle-east]]. Names: Amini, Holmes.'
-    tags: [name:amini-ali, name:holmes-julius-c]
+    tags: [name:amini-ali, name:holmes-julius-c, a:place:tehran, a:polity:us]
   - id: cal.1962-07-14.transition-and-staff-cleveland
     when: July 14
     date: '1962-07-14'
@@ -2698,7 +2703,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=615: 1'
         - 'w.sorensen-kennedy 274: 1'
         - 'w.graham-uncertain-triumph 33: 1'
-    tags: [state:oh, city:cleveland, name:kennedy-john-f, name:celebrezze-anthony-j, name:ribicoff-abraham]
+    tags: [state:oh, city:cleveland, name:kennedy-john-f, name:celebrezze-anthony-j, name:ribicoff-abraham, a:place:cleveland, a:place:connecticut]
     short: Celebrezze for Ribicoff
     time_range:
       - 1962-07-14T13:00Z
@@ -2741,7 +2746,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 332: all'
         - 'w.chen-yi-nianpu 924: ?'
-    tags: [polity:prc, polity:iq, name:zhou-enlai]
+    tags: [polity:prc, polity:iq, name:zhou-enlai, a:place:peking]
     time_range:
       - 1962-07-14T11:00Z
       - 1962-07-14T14:00Z
@@ -2762,7 +2767,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 304 n.40b: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 304 n.40c: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 304 n.40e: all'
-    tags: [polity:prc, vis:only:prc, name:liu-shaoqi, name:zhou-enlai, name:mao-zedong, name:nehru-jawaharlal]
+    tags: [polity:prc, vis:only:prc, name:liu-shaoqi, name:zhou-enlai, name:mao-zedong, name:nehru-jawaharlal, a:polity:prc, a:polity:in]
   - id: cal.1962-07-14.china-leadership-4
     when: July 14
     date: '1962-07-14'
@@ -2775,7 +2780,7 @@ entries:
       c: 6586f84b
       rows:
         - 'w.yang-shangkun-riji II, 194: all'
-    tags: [polity:prc, vis:only:prc, name:jiao-shanmin, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:jiao-shanmin, name:yang-shangkun, a:place:gansu]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-14.china-leadership-5
     when: July 14
@@ -2805,7 +2810,7 @@ entries:
       c: 88ce947a
       rows:
         - 'w.mao-zedong-zhuan V, ch. 70: all'
-    tags: [polity:prc, name:mao-zedong, vis:only:prc]
+    tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:xinjiang]
   - id: cal.1962-07-15.program
     when: July 15
     date: '1962-07-15'
@@ -2842,7 +2847,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu V, July 15, 1962: 1, 2, 3'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 236: 2'
-    tags: [polity:prc, polity:pk, name:mao-zedong, name:huang-zhen, vis:only:prc+pk, name:rashidi, name:huang-chen]
+    tags: [polity:prc, polity:pk, name:mao-zedong, name:huang-zhen, vis:only:prc+pk, name:rashidi, name:huang-chen, a:polity:pk, a:polity:prc]
   - id: cal.1962-07-15.china-leadership-2
     when: July 15
     date: '1962-07-15'
@@ -2855,7 +2860,7 @@ entries:
       c: 4f52197a
       rows:
         - 'w.zhou-enlai-waijiao-huodong 332: all'
-    tags: [polity:prc, polity:pk, name:zhou-enlai, name:rashidi]
+    tags: [polity:prc, polity:pk, name:zhou-enlai, name:rashidi, a:place:peking]
   - id: cal.1962-07-15.china-leadership-3
     when: July 15
     date: '1962-07-15'
@@ -2870,7 +2875,7 @@ entries:
       c: a57d4a77
       rows:
         - 'w.zhou-enlai-waijiao-huodong 332: all'
-    tags: [polity:prc, polity:dprk, name:zhou-enlai]
+    tags: [polity:prc, polity:dprk, name:zhou-enlai, a:place:peking]
     time_range:
       - 1962-07-15T11:00Z
       - 1962-07-15T14:00Z
@@ -2920,7 +2925,7 @@ entries:
         - 'w.yang-jisheng-mubei II, 825: 1, 2'
         - 'via w.yang-jisheng-mubei II, 825 n.36: 1, 2'
         - 'w.yang-jisheng-mubei I, 396: 1'
-    tags: [polity:prc, vis:only:prc]
+    tags: [polity:prc, vis:only:prc, a:place:jiangsu]
     variants:
       - unit: '1'
         witness: w.yang-jisheng-mubei
@@ -2934,7 +2939,7 @@ entries:
     also: [vietnam-operations, vietnam]
     c: 'Biên Hòa. The people of Tân Hiệp and Tân Hòa communes, Châu Thành, penned in the Hòa Nhật strategic hamlet, break out: the night of July 15 guerrillas outside fire on the blockhouse at the gate and 200 families go through the fence before dawn; the night of July 16 again, with the people calling the soldiers by loudspeaker to stand still or surrender; the morning of July 17, 107 more families leave. The hamlet is leveled.'
     n: '[[w.lich-su-khang-chien-chong-my]], III, 193.'
-    tags: [polity:drv]
+    tags: [polity:drv, a:place:bien-hoa, a:place:tan-hoa, a:place:hoa-nhat]
     time_range:
       - 1962-07-15T14:00Z
       - 1962-07-15T16:00Z
@@ -2968,7 +2973,7 @@ entries:
         - 'w.jian-zhou-enlai 468: all'
         - 'w.chen-yun-nianpu-xiuding III, 136: ?'
         - 'w.jin-chongji-chen-yun-zhuan III, 1334: ?'
-    tags: [polity:prc, vis:only:prc, name:chen-yun]
+    tags: [polity:prc, vis:only:prc, name:chen-yun, a:place:peking, a:place:beidaihe]
   - id: cal.1962-07-15.china-leadership-7
     when: July 15
     date: '1962-07-15'
@@ -2990,7 +2995,7 @@ entries:
     thread: china-leadership
     c: Zhu De 朱德 leaves Peking 北京 by train for Beidaihe 北戴河.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1846. The words: 晚，乘火车离京赴北戴河 (1846). Names: Zhu De.'
-    tags: [polity:prc, name:zhu-de]
+    tags: [polity:prc, name:zhu-de, a:place:peking, a:place:beidaihe]
     time_range:
       - 1962-07-15T11:00Z
       - 1962-07-15T14:00Z
@@ -3053,7 +3058,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v09/d14: 1'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 450: 2'
         - 'via x.1962-07-16.nsam-171: 1'
-    tags: [name:kennedy-john-f, name:mcnamara-robert-s]
+    tags: [name:kennedy-john-f, name:mcnamara-robert-s, a:polity:rvn, a:polity:roc]
     time_range:
       - 1962-07-16T13:00Z
       - 1962-07-16T21:00Z
@@ -3078,7 +3083,7 @@ entries:
     thread: medicare
     c: 'The day before the Senate''s Medicare vote. Ribicoff and Wilbur Cohen call on Senator Randolph of West Virginia, whose State has overspent its federal welfare funds by some $11 million and whom Kerr has offered to relieve of it in the welfare bill: the administration, they assure him, will do the same. Randolph stays noncommittal. By O''Brien''s account.'
     n: '[[w.obrien-no-final-victories]], 134–35. Names: Ribicoff, Cohen, Randolph, Kerr.'
-    tags: [name:ribicoff-abraham, name:cohen-wilbur-j, name:randolph-jennings, name:kerr-robert-s, state:wv]
+    tags: [name:ribicoff-abraham, name:cohen-wilbur-j, name:randolph-jennings, name:kerr-robert-s, state:wv, a:place:west-virginia]
   - id: cal.1962-07-16.china-leadership
     when: July 16
     date: '1962-07-16'
@@ -3093,7 +3098,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 332: all'
         - 'w.chen-yi-nianpu 924: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 205: ?'
-    tags: [polity:prc, name:zhou-enlai, name:chen-yi]
+    tags: [polity:prc, name:zhou-enlai, name:chen-yi, a:place:peking, a:place:geneva, a:polity:la]
     time_range:
       - 1962-07-15T22:00Z
       - 1962-07-16T04:00Z
@@ -3110,7 +3115,7 @@ entries:
       c: 38aa5052
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 234–235: all'
-    tags: [polity:prc, polity:in]
+    tags: [polity:prc, polity:in, a:place:xinjiang]
   - id: cal.1962-07-16.china-2
     when: July 16
     date: '1962-07-16'
@@ -3123,7 +3128,7 @@ entries:
       c: 1199fada
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 236: all'
-    tags: [polity:prc, polity:la, polity:roc, polity:us, name:chiang-kai-shek, name:liu-chun]
+    tags: [polity:prc, polity:la, polity:roc, polity:us, name:chiang-kai-shek, name:liu-chun, a:place:vientiane, a:polity:la, a:polity:prc]
   - id: cal.1962-07-16.china-leadership-2
     when: July 16
     date: '1962-07-16'
@@ -3151,7 +3156,7 @@ entries:
       c: a0635939
       rows:
         - 'w.yang-shangkun-riji II, 195: all'
-    tags: [polity:prc, vis:only:prc, name:wang-hongru, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:wang-hongru, name:yang-shangkun, a:place:baoding]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-16.china-leadership-4
     when: July 16
@@ -3166,7 +3171,7 @@ entries:
       c: 6e33bc05
       rows:
         - 'w.yang-shangkun-riji II, 195: all'
-    tags: [polity:prc, vis:only:prc, name:yan-mingfu, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yan-mingfu, name:yang-shangkun, a:place:moscow]
   - id: cal.1962-07-16.china-leadership-5
     when: July 16
     date: '1962-07-16'
@@ -3179,7 +3184,7 @@ entries:
       c: 952ebc66
       rows:
         - 'w.yang-shangkun-riji II, 195: all'
-    tags: [polity:prc, vis:only:prc]
+    tags: [polity:prc, vis:only:prc, a:place:shandong, a:place:jinan]
   - id: cal.1962-07-16.china-leadership-6
     when: July 16
     date: '1962-07-16'
@@ -3191,7 +3196,7 @@ entries:
       c: e45b47f1
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1716: all'
-    tags: [polity:prc, name:deng-xiaoping, name:tan-zhenlin, vis:only:prc]
+    tags: [polity:prc, name:deng-xiaoping, name:tan-zhenlin, vis:only:prc, a:place:hubei, a:place:peking]
   - id: cal.1962-07-16.china-leadership-7
     when: July 16
     date: '1962-07-16'
@@ -3200,7 +3205,7 @@ entries:
     also: [laos]
     c: Chen Yi 陈毅, on his way to Geneva, reaches Moscow 莫斯科.
     n: '[[w.chen-yi-nianpu]], 924. See [[cal.1962-07-16.china-leadership]]. The words: 下午 (924). Names: Chen Yi.'
-    tags: [polity:prc, name:chen-yi]
+    tags: [polity:prc, name:chen-yi, a:place:geneva, a:place:moscow]
     time_range:
       - 1962-07-16T09:00Z
       - 1962-07-16T15:00Z
@@ -3213,7 +3218,7 @@ entries:
     thread: middle-east
     c: 'Komer to Kennedy: whether Amini has resigned is not yet known, but Iran faces a major financial crisis; Amini cannot balance the budget, the military budget being the Shah''s. Iran to dig itself out: cut the budget, cover the rest by deficit financing and oil revenues diverted from development; no repeat of last year''s $15 million budget support. Press the Shah to keep Amini and cut the military budget.'
     n: 'FRUS 1961–63, XVIII, doc. [4](https://history.state.gov/historicaldocuments/frus1961-63v18/d4) (July 16, 1962). See [[cal.1962-07-04.middle-east]]. Names: Komer, Kennedy, Amini, Pahlavi.'
-    tags: [name:komer-robert-w, name:kennedy-john-f, name:amini-ali, name:pahlavi-mohammed-reza]
+    tags: [name:komer-robert-w, name:kennedy-john-f, name:amini-ali, name:pahlavi-mohammed-reza, a:polity:ir]
   - id: cal.1962-07-17.medicare
     when: July 17
     date: '1962-07-17'
@@ -3249,7 +3254,7 @@ entries:
       rows:
         - 'w.sorensen-kennedy 344: all'
         - 'w.obrien-no-final-victories 134: ?'
-    tags: [name:obrien-lawrence-f, name:randolph-jennings, name:kennedy-john-f]
+    tags: [name:obrien-lawrence-f, name:randolph-jennings, name:kennedy-john-f, a:place:west-virginia]
     time_range:
       - 1962-07-17T10:00Z
       - 1962-07-17T16:00Z
@@ -3273,7 +3278,7 @@ entries:
         - 'w.fursenko-khrushchevs-cold-war 446: 1, 2'
         - 'via w.fursenko-khrushchevs-cold-war 446 n.24: 1, 2'
         - 'w.dobrynin-in-confidence 68–70: 1'
-    tags: [name:kennedy-john-f, name:dobrynin-anatoly, name:khrushchev-nikita-s]
+    tags: [name:kennedy-john-f, name:dobrynin-anatoly, name:khrushchev-nikita-s, a:place:west-berlin, a:polity:us, a:polity:ussr]
   - id: cal.1962-07-17.missile-crisis
     when: July 17
     date: '1962-07-17'
@@ -3286,7 +3291,7 @@ entries:
       rows:
         - 'w.fursenko-one-hell-of-a 195: all'
         - 'via w.fursenko-one-hell-of-a 195 n.55: all'
-    tags: [name:gromyko-andrei, name:semichastny]
+    tags: [name:gromyko-andrei, name:semichastny, a:polity:tr]
     time_range:
       - 1962-07-17T06:00Z
       - 1962-07-17T14:00Z
@@ -3323,7 +3328,7 @@ entries:
         - 'w.yang-jisheng-mubei I, 335: 2'
         - 'w.chen-yun-nianpu-xiuding III, 136: ?'
         - 'w.qian-xiangli-lishi-de-bianju 206: 1, 2, 3, 4'
-    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:deng-zihui]
+    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:deng-zihui, a:place:anhui, a:place:suxian]
     variants:
       - unit: '4'
         witness: w.mao-zedong-zhuan
@@ -3384,7 +3389,7 @@ entries:
       rows:
         - 'w.yang-jisheng-mubei I, 126, 131: all'
         - 'via w.yang-jisheng-mubei I, 126 n.t1: all'
-    tags: [polity:prc, vis:only:prc, ok:fields-place]
+    tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:gansu]
   - id: cal.1962-07-17.china-leadership-7
     when: July 17
     date: '1962-07-17'
@@ -3395,13 +3400,14 @@ entries:
     also: [laos]
     c: Chen Yi 陈毅 flies from Moscow 莫斯科 to Geneva 日内瓦. At the airport he says he has come to sign the international agreement on Laos, a major international event; the cooperation of Laos's three political forces and the provisional government of national union prove that a people's long struggle wins.
     n: '[[w.chen-yi-nianpu]], 924–925. Names: Chen Yi.'
-    tags: [polity:prc, polity:la, polity:ch, name:chen-yi]
+    tags: [polity:prc, polity:la, polity:ch, name:chen-yi, a:place:moscow, a:place:geneva, a:polity:la]
   - id: cal.1962-07-18.latin-america
     when: July 18
     date: '1962-07-18'
     thread: latin-america
     c: Peru's army takes power after a disputed election. Relations and aid suspended; restored in August.
     n: '[FRUS vol. 12](https://history.state.gov/historicaldocuments/frus1961-63v12), docs; [420](https://history.state.gov/historicaldocuments/frus1961-63v12/d420), [426](https://history.state.gov/historicaldocuments/frus1961-63v12/d426). To check: [[w.rabe-most-dangerous-area-in]]. See [[cal.1961-03-13.latin-america]].'
+    tags: [a:polity:pe]
     short: the coup in Peru
   - id: cal.1962-07-18.legislatures-mi
     when: July 18
@@ -3411,7 +3417,7 @@ entries:
     also: [court]
     c: 'Michigan Supreme Court, *Scholle v. Secretary of State*, on remand after *Baker v. Carr*: the State Senate''s districts of 1952, from 55,806 people in the Upper Peninsula to 690,583 in Oakland County, void under the Equal Protection Clause; the Aug. 7 primary for the Senate called off, new districts ordered. July 27, Stewart stays the order until the Supreme Court can hear it.'
     n: '*Scholle v. Secretary of State*, [367 Mich. 176](https://static.case.law/mich/367/case-pdfs/0176-01.pdf) (1962). [Wikipedia, "1962 in Michigan"](https://en.wikipedia.org/wiki/1962_in_Michigan). To check: [[w.politics-of-reapportionment]]; [[w.dixon-democratic-representation]]. See [[cal.1962-03-26.court]]. Names: Stewart.'
-    tags: [state:mi, name:stewart-potter]
+    tags: [state:mi, name:stewart-potter, a:place:michigan, a:place:oakland]
     time_range:
       - 1962-07-18T14:00Z
       - 1962-07-18T22:00Z
@@ -3425,7 +3431,7 @@ entries:
     thread: middle-east
     c: Iran. The Shah accepts the resignation of Amini and his Cabinet and names Asadollah Alam Prime Minister.
     n: 'FRUS 1961–63, XVIII, doc. [8](https://history.state.gov/historicaldocuments/frus1961-63v18/d8) n.1 ("On July 18, the Shah of Iran accepted the resignation of Amini and his Cabinet and appointed Asadollah Alam as Iran''s new Prime Minister"). See [[cal.1961-05-04.middle-east]]. Names: Amini, Alam, Pahlavi.'
-    tags: [name:amini-ali, name:alam-assadollah, name:pahlavi-mohammed-reza]
+    tags: [name:amini-ali, name:alam-assadollah, name:pahlavi-mohammed-reza, a:polity:ir]
   - id: cal.1962-07-18.vietnam
     when: July 18
     date: '1962-07-18'
@@ -3443,7 +3449,7 @@ entries:
         - 'w.van-kien-dang-toan XXIII, 708: 1'
         - 'w.van-kien-dang-toan XXIII, 711–12: ?'
         - 'w.guan-vietnamese-communists-relations-with 229–230: ?'
-    tags: [name:le-duan, place:hanoi]
+    tags: [name:le-duan, place:hanoi, a:polity:la, a:place:saigon]
     time_range:
       - 1962-07-18T02:00Z
       - 1962-07-18T10:00Z
@@ -3461,7 +3467,7 @@ entries:
       c: 6c51723f
       rows:
         - 'w.schlesinger-thousand-days-1965 582: all'
-    tags: [name:kennedy-john-f, name:stevenson-adlai-e]
+    tags: [name:kennedy-john-f, name:stevenson-adlai-e, a:polity:pt, a:polity:fr]
     time_range:
       - 1962-07-18T13:00Z
       - 1962-07-18T21:00Z
@@ -3493,7 +3499,7 @@ entries:
       rows:
         - 'w.gavin-gold-dollars-and-power 84: all'
         - 'via w.gavin-gold-dollars-and-power 84 n.86: all'
-    tags: [name:kaysen-carl, name:gordon-kermit]
+    tags: [name:kaysen-carl, name:gordon-kermit, a:polity:us]
     time_range:
       - 1962-07-18T13:00Z
       - 1962-07-18T21:00Z
@@ -3588,7 +3594,7 @@ entries:
       c: 5e95dc17
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 206: all'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc, ok:fields-place, name:liu-ren]
+    tags: [polity:prc, name:peng-zhen, vis:only:prc, ok:fields-place, name:liu-ren, a:place:peking]
   - id: cal.1962-07-18.middle-east-2
     when: July 18
     date: '1962-07-18'
@@ -3596,7 +3602,7 @@ entries:
     thread: middle-east
     c: 'State''s press statement, after reports that Amini blames the lack of US support for his fall: the United States gave $67.3 million in grants and loans under Amini and committed $20 million more for a development loan.'
     n: 'FRUS 1961–63, XVIII, doc. [8](https://history.state.gov/historicaldocuments/frus1961-63v18/d8) n.1 (Department of State telegram 50 to Tehran, July 18, which records the statement). See [[cal.1962-07-18.middle-east]]. Names: Amini. Check: the hour of the statement.'
-    tags: [name:amini-ali]
+    tags: [name:amini-ali, a:polity:us]
   - id: cal.1962-07-18.middle-east-3
     when: July 18
     date: '1962-07-18'
@@ -3604,7 +3610,7 @@ entries:
     thread: middle-east
     c: 'Komer to Kennedy: base policy on saving Amini, the only good Prime Minister Iran has had in years; Amini''s charges of too little US aid are wild; tell the Iranians to cover the budget gap with oil revenues and deficit financing, no new money until the budget is pared. The Shah''s refusal to back cuts in the military and civil budgets is the real cause. Sent to Bundy with a note: $87.3 million given or pledged to Amini, against a four-year average of $59.4 million.'
     n: 'FRUS 1961–63, XVIII, doc. [5](https://history.state.gov/historicaldocuments/frus1961-63v18/d5) (July 18, 1962; "No indication has been found that the memorandum was forwarded to President Kennedy"). See [[cal.1962-07-18.middle-east]]. Names: Komer, Amini, Pahlavi, Bundy, Kennedy.'
-    tags: [name:komer-robert-w, name:amini-ali, name:pahlavi-mohammed-reza, name:bundy-mcgeorge, name:kennedy-john-f]
+    tags: [name:komer-robert-w, name:amini-ali, name:pahlavi-mohammed-reza, name:bundy-mcgeorge, name:kennedy-john-f, a:polity:ir]
   - id: cal.1962-07-18.middle-east-4
     when: July 18
     date: '1962-07-18'
@@ -3614,21 +3620,21 @@ entries:
       - cal.1962-07-18.middle-east
     c: 'Embassy Tehran: Amini has fallen for his inability to bring the deficit in Iran''s operating budget down to manageable proportions.'
     n: 'FRUS 1961–63, XVIII, doc. [8](https://history.state.gov/historicaldocuments/frus1961-63v18/d8) n.1 (telegram 78 from Tehran, July 18; Department of State, Central Files, 888.10/7–1862). See [[cal.1962-07-18.middle-east]]. Names: Amini.'
-    tags: [name:amini-ali]
+    tags: [name:amini-ali, a:place:tehran, a:polity:ir]
   - id: cal.1962-07-18.middle-east-5
     when: By July 18
     date: '1962-07-18'
     thread: middle-east
     c: Talbot telephones Kennedy with the figures of American aid to Amini's Iran.
     n: 'FRUS 1961–63, XVIII, doc. [5](https://history.state.gov/historicaldocuments/frus1961-63v18/d5), source note (Komer''s covering note to Bundy, July 18: "Talbot has already called JFK with aid figures"). See [[cal.1962-07-18.middle-east]]. Names: Talbot, Kennedy. Check: the day.'
-    tags: [name:talbot-phillips, name:kennedy-john-f, name:amini-ali]
+    tags: [name:talbot-phillips, name:kennedy-john-f, name:amini-ali, a:polity:ir]
   - id: cal.1962-07-18.china-retreat-1962
     when: July 18
     date: '1962-07-18'
     thread: china-retreat-1962
     c: 'The Central Control Commission 中共中央監察委員會 replies to the Anhui 安徽 committee: the Center agrees with its opinion on the screening and handling of Zhang Kaifan 張愷帆.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 518 n.115 (the reply of July 18, 1962). Printed for internal circulation: [[w.zedong-jianguo-yilai-mao-zedong]], 8 (1993), 432–33, as Lin Yunhui cites it. Made public: 2008. To check: [[w.zedong-jianguo-yilai-mao-zedong]], 8, 432–33 (cited by Lin Yunhui, 518 n.115); the Central Control Commission''s reply of July 18, 1962. See [[cal.1962-06-20.china-retreat-1962]]. Names: Zhang Kaifan.'
-    tags: [name:zhang-kaifan, polity:prc, vis:only:prc]
+    tags: [name:zhang-kaifan, polity:prc, vis:only:prc, a:place:anhui]
   - id: cal.1962-07-18.china-agriculture
     when: July 18
     date: '1962-07-18'
@@ -3647,6 +3653,7 @@ entries:
       rows:
         - 'w.asselin-hanois-road-to-the 136: 1, 2'
         - 'via w.asselin-hanois-road-to-the 136 n.124: 1, 2'
+    tags: [a:place:geneva, a:polity:rvn, a:polity:kh, a:polity:la]
     variants:
       - unit: '1'
         witness: x.1962-07-20.trich-tuyen-bo-ub-twmtdtgpmn
@@ -3664,7 +3671,7 @@ entries:
       c: ab3d13f5
       rows:
         - 'w.fursenko-khrushchevs-cold-war 446: all'
-    tags: [name:kennedy-john-f]
+    tags: [name:kennedy-john-f, a:place:berlin]
   - id: cal.1962-07-19.king
     when: July 19
     date: '1962-07-19'
@@ -3698,7 +3705,7 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1717: ?'
         - 'w.mao-zedong-zhuan V, ch. 70 n.30: 2, 4'
         - 'w.yang-shangkun-riji II, 196: 1, 2, 4, time'
-    tags: [polity:prc, name:mao-zedong, vis:only:prc]
+    tags: [polity:prc, name:mao-zedong, vis:only:prc, a:place:beidaihe]
     time_range:
       - 1962-07-19T08:00Z
       - 1962-07-19T10:00Z
@@ -3710,7 +3717,7 @@ entries:
     thread: china-zhou
     c: Zhou Enlai with Liu Junxiu, governor of Jiangxi, on disaster relief in Jiangxi.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 490 (July 19, 1962). Made public: 1997. Names: Zhou Enlai, Liu Junxiu.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:liu-junxiu]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:liu-junxiu, a:place:jiangxi]
   - id: cal.1962-07-19.china-leadership-3
     when: July 19
     date: '1962-07-19'
@@ -3724,7 +3731,7 @@ entries:
       c: a1d640e5
       rows:
         - 'w.zhou-enlai-waijiao-huodong 332: all'
-    tags: [polity:prc, polity:gh, name:zhou-enlai]
+    tags: [polity:prc, polity:gh, name:zhou-enlai, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-19.china-leadership-4
     when: July 19
@@ -3739,7 +3746,7 @@ entries:
       c: 4ccbc6c5
       rows:
         - 'w.zhou-enlai-waijiao-huodong 332: all'
-    tags: [polity:prc, polity:bg, name:zhou-enlai]
+    tags: [polity:prc, polity:bg, name:zhou-enlai, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-19.china-leadership-5
     when: July 19
@@ -3753,7 +3760,7 @@ entries:
       rows:
         - 'w.jianguo-yilai-mao-zedong XVI, 310–311: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 310 n.1: all'
-    tags: [polity:prc, name:mao-zedong, name:li-fuchun, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, name:mao-zedong, name:li-fuchun, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
   - id: cal.1962-07-19.china-leadership-6
     when: July 19
     date: '1962-07-19'
@@ -3767,7 +3774,7 @@ entries:
       rows:
         - 'w.jianguo-yilai-mao-zedong XVI, 312: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 312 n.1: all'
-    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:zhang-renjia, name:zhang-renti, name:zhang-youjin]
+    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:zhang-renjia, name:zhang-renti, name:zhang-youjin, a:place:changsha, a:place:hubei, a:place:hunan]
   - id: cal.1962-07-19.china-leadership-7
     when: July 19
     date: '1962-07-19'
@@ -3795,7 +3802,7 @@ entries:
       c: 8aa570f1
       rows:
         - 'w.yang-shangkun-riji II, 196: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:wuxi]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-19.china-leadership-9
     when: July 19
@@ -3807,7 +3814,7 @@ entries:
       c: f4eea227
       rows:
         - 'w.yang-shangkun-riji II, 196: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
     time_range:
       - 1962-07-19T11:00Z
       - 1962-07-19T14:00Z
@@ -3838,7 +3845,7 @@ entries:
     also: [laos]
     c: 'Geneva 日内瓦. Chen Yi 陈毅 gives a television talk to *Ameng Kaweize''er* 阿蒙·卡维泽尔 of Swiss television: thanks to the Swiss; the peaceful settlement in Laos a victory of the Laotian people and of all peace-loving people; large and small countries can settle disputes by consultation.'
     n: '[[w.chen-yi-nianpu]], 925. The words: 上午 (925). Names: Chen Yi.'
-    tags: [polity:prc, polity:ch, name:chen-yi]
+    tags: [polity:prc, polity:ch, name:chen-yi, a:place:geneva, a:polity:la]
     time_range:
       - 1962-07-19T05:00Z
       - 1962-07-19T11:00Z
@@ -3851,7 +3858,7 @@ entries:
     thread: china-foreign
     c: Geneva 日内瓦. Chen Yi 陈毅 receives *Luo'anggelan Feilipeiluo* 洛昂格兰·非利佩洛, a correspondent of the Monte Ceneri radio of southern Switzerland.
     n: '[[w.chen-yi-nianpu]], 925. The words: 下午 (925). Names: Chen Yi.'
-    tags: [polity:prc, polity:ch, name:chen-yi]
+    tags: [polity:prc, polity:ch, name:chen-yi, a:place:geneva, a:polity:ch]
     time_range:
       - 1962-07-19T11:00Z
       - 1962-07-19T17:00Z
@@ -3867,7 +3874,7 @@ entries:
       - cal.1962-07-19.china-leadership-12
     c: Geneva 日内瓦. Ung Văn Khiêm, head of the DRV delegation to the enlarged conference, calls on Chen Yi 陈毅.
     n: '[[w.chen-yi-nianpu]], 925. The words: 下午 (925). The order: after [[cal.1962-07-19.china-leadership-12]], the printed order alone ([[w.chen-yi-nianpu]], 925, its order on the page). Names: Ung Văn Khiêm, Chen Yi.'
-    tags: [polity:prc, polity:drv, name:chen-yi, name:ung-van-khiem]
+    tags: [polity:prc, polity:drv, name:chen-yi, name:ung-van-khiem, a:place:geneva]
     time_range:
       - 1962-07-19T11:00Z
       - 1962-07-19T17:00Z
@@ -3883,7 +3890,7 @@ entries:
       - cal.1962-07-19.china-leadership-13
     c: Geneva 日内瓦. Malcolm MacDonald 麦克唐纳, acting head of the British delegation to the enlarged conference, calls on Chen Yi 陈毅.
     n: '[[w.chen-yi-nianpu]], 925. The words: 下午 (925). The order: after [[cal.1962-07-19.china-leadership-13]], the printed order alone ([[w.chen-yi-nianpu]], 925, its order on the page). Names: MacDonald, Chen Yi.'
-    tags: [polity:prc, polity:uk, name:chen-yi, name:macdonald-malcolm-john]
+    tags: [polity:prc, polity:uk, name:chen-yi, name:macdonald-malcolm-john, a:place:geneva]
     time_range:
       - 1962-07-19T11:00Z
       - 1962-07-19T17:00Z
@@ -3896,7 +3903,7 @@ entries:
     thread: china-economy
     c: 'Beidaihe 北戴河. Zhu De 朱德 talks with his staff 身边工作人员, the first of two talks: under a single policy, the methods to suit each place, with local rules and differences in ownership, responsibility and management; the main thing now to oppose the "left," not the right, which anyone can do; people to dare to speak; the coast''s "export of labor," building companies too to work abroad; commerce wholly centralized a problem, the grain departments to make a small profit, not lose money; collective and household sidelines side by side, much to be met by the family, not society, the family not to be broken up, or the peasants will idle; peasants to be urged to open waste land, untaxed for some years; draft animals collectively owned and privately kept, or privately owned; enterprises run by their directors under rules, each man answerable; taxes the state''s basic revenue, the enterprises'' taxes, depreciation and profits to be reckoned apart. The nianpu gives the points for the two talks together.'
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1846. Made public: 2016. Names: Zhu De.'
-    tags: [polity:prc, name:zhu-de, vis:only:prc]
+    tags: [polity:prc, name:zhu-de, vis:only:prc, a:place:beidaihe]
   - id: cal.1962-07-19.china-leadership-16
     when: July 19
     date: '1962-07-19'
@@ -3904,7 +3911,7 @@ entries:
     thread: china-leadership
     c: Beidaihe 北戴河. Zhu De 朱德 talks with Dong Biwu 董必武, who calls on him.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1846. Made public: 2016. Names: Zhu De, Dong Biwu. Check: The nianpu prints the talk under its item of July 19 and 22, without saying which day.'
-    tags: [polity:prc, name:zhu-de, name:dong-biwu, vis:only:prc]
+    tags: [polity:prc, name:zhu-de, name:dong-biwu, vis:only:prc, a:place:beidaihe]
   - id: cal.1962-07-19.middle-east
     when: July 19
     date: '1962-07-19'
@@ -3952,7 +3959,7 @@ entries:
     thread: georgia-albany
     c: Mayor Kelley and City Attorney Grady Rawls go secretly to Atlanta to consult Governor Vandiver on seeking a federal injunction against the mass marches.
     n: '[[w.garrow-bearing-the-cross]], 205 (Thursday). See [[cal.1961-11-17.albany]]. Names: Vandiver.'
-    tags: [name:vandiver-s-ernest-jr, state:ga]
+    tags: [name:vandiver-s-ernest-jr, state:ga, a:place:atlanta]
   - id: cal.1962-07-19.georgia-albany-2
     when: July 19
     date: '1962-07-19'
@@ -4050,7 +4057,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v13/d258: 1'
         - 'w.gavin-gold-dollars-and-power 78: 1'
         - 'via w.gavin-gold-dollars-and-power 78 n.70: 1'
-    tags: [name:giscard-destaing-valery, name:kennedy-john-f]
+    tags: [name:giscard-destaing-valery, name:kennedy-john-f, a:polity:fr]
     time_zone: America/New_York
   - id: cal.1962-07-20.berlin-and-vienna
     when: July 20
@@ -4066,7 +4073,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d80: all'
         - 'w.preston-war-council 70: all'
         - 'via w.preston-war-council 70 n.43k: all'
-    tags: [name:bundy-mcgeorge, name:kennedy-john-f, name:gray-david-w]
+    tags: [name:bundy-mcgeorge, name:kennedy-john-f, name:gray-david-w, a:place:berlin]
     time_range:
       - 1962-07-20T13:00Z
       - 1962-07-20T21:00Z
@@ -4088,7 +4095,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 608–9: all'
         - 'via w.branch-parting-the-waters 608 n.4: all'
-    tags: [name:king-martin-luther-jr, state:ga, city:albany-ga]
+    tags: [name:king-martin-luther-jr, state:ga, city:albany-ga, a:place:atlanta, a:place:georgia]
     time_range:
       - 1962-07-20T22:00Z
       - 1962-07-21T08:00Z
@@ -4233,7 +4240,7 @@ entries:
       c: 50510de8
       rows:
         - 'w.yang-shangkun-riji II, 196: all'
-    tags: [polity:prc, vis:only:prc, name:lai-zulie, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:lai-zulie, name:yang-shangkun, a:place:beidaihe]
     time_range:
       - 1962-07-19T22:00Z
       - 1962-07-20T04:00Z
@@ -4249,7 +4256,7 @@ entries:
       c: d5a879ad
       rows:
         - 'w.yang-shangkun-riji II, 196: all'
-    tags: [polity:prc, vis:only:prc, name:huang-shuze, name:ji-suhua, name:li-bozhao, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:huang-shuze, name:ji-suhua, name:li-bozhao, name:yang-shangkun, a:place:peking]
     time_range:
       - 1962-07-20T04:00Z
       - 1962-07-20T10:00Z
@@ -4266,7 +4273,7 @@ entries:
       c: cfa4e4d3
       rows:
         - 'w.yang-shangkun-riji II, 196: all'
-    tags: [polity:prc, vis:only:prc, name:jiao-shanmin, name:ma-wenrui, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:jiao-shanmin, name:ma-wenrui, name:yang-shangkun, a:place:gansu, a:place:beidaihe]
     time_range:
       - 1962-07-20T11:00Z
       - 1962-07-20T14:00Z
@@ -4288,7 +4295,7 @@ entries:
     also: [laos]
     c: Geneva 日内瓦. Chen Yi 陈毅 at the airport welcomes Nhiek Tioulong, Cambodia's Foreign Minister and head of its delegation to the enlarged conference.
     n: '[[w.chen-yi-nianpu]], 925. The words: 上午 (925). Names: Chen Yi, Nhiek Tioulong.'
-    tags: [polity:prc, polity:kh, name:chen-yi, name:nhiek-tioulong]
+    tags: [polity:prc, polity:kh, name:chen-yi, name:nhiek-tioulong, a:place:geneva, a:polity:kh]
     time_range:
       - 1962-07-20T05:00Z
       - 1962-07-20T11:00Z
@@ -4304,7 +4311,7 @@ entries:
       - cal.1962-07-20.china-leadership-8
     c: Geneva 日内瓦. Chen Yi 陈毅 at the airport welcomes Prince Souvanna Phouma, Prime Minister of the Lao provisional government of national union, from Paris.
     n: '[[w.chen-yi-nianpu]], 925. The order: after [[cal.1962-07-20.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 925, its order on the page). Names: Chen Yi, Souvanna Phouma.'
-    tags: [polity:prc, polity:la, name:chen-yi, name:souvanna-phouma]
+    tags: [polity:prc, polity:la, name:chen-yi, name:souvanna-phouma, a:place:geneva, a:place:paris]
   - id: cal.1962-07-20.china-leadership-10
     when: July 20
     date: '1962-07-20'
@@ -4315,7 +4322,7 @@ entries:
       - cal.1962-07-20.china-leadership-9
     c: Geneva 日内瓦. Chen Yi 陈毅 at the airport welcomes Gromyko, Soviet Foreign Minister and head of the Soviet delegation.
     n: '[[w.chen-yi-nianpu]], 925. The order: after [[cal.1962-07-20.china-leadership-9]], the printed order alone ([[w.chen-yi-nianpu]], 925, its order on the page). Names: Chen Yi, Gromyko.'
-    tags: [polity:prc, polity:ussr, name:chen-yi, name:gromyko-andrei]
+    tags: [polity:prc, polity:ussr, name:chen-yi, name:gromyko-andrei, a:place:geneva]
   - id: cal.1962-07-20.china-leadership-11
     when: July 20
     date: '1962-07-20'
@@ -4326,7 +4333,7 @@ entries:
       - cal.1962-07-20.china-leadership-10
     c: Geneva 日内瓦. Chen Yi 陈毅 gives a banquet for the socialist countries' delegations to the enlarged conference.
     n: '[[w.chen-yi-nianpu]], 925. The words: 晚上 (925). The order: after [[cal.1962-07-20.china-leadership-10]], the printed order alone ([[w.chen-yi-nianpu]], 925, its order on the page). Names: Chen Yi.'
-    tags: [polity:prc, name:chen-yi]
+    tags: [polity:prc, name:chen-yi, a:place:geneva]
     time_range:
       - 1962-07-20T18:00Z
       - 1962-07-20T21:00Z
@@ -4342,7 +4349,7 @@ entries:
       - cal.1962-07-20.economy
     c: 'Giscard d''Estaing with Acting Secretary Ball at State, 6 to 6:50 p.m. Giscard: no unilateral change in the dollar''s parity; a secret approach among the United States, Britain, France, Germany and Italy under cover of the OECD, the creditors to abstain from buying gold and to hold their dollars for a time. Ball: minimum gold reserves, and a ratio of gold to dollars above them.'
     n: 'FRUS 1961–63, XIII, doc. [258](https://history.state.gov/historicaldocuments/frus1961-63v13/d258) (memorandum of conversation, Washington, July 20, 1962, 6–6:50 p.m.). [[w.gavin-gold-dollars-and-power]], 78–80 (Giscard with Ball, Bundy and Tobin after Kennedy; Ball on a ratio of gold to dollar holdings; Giscard: no unilateral action, the creditors to hold their dollars for a time). To check: memorandum of conversation (luncheon), July 21, 1962 (cited by [[w.gavin-gold-dollars-and-power]], 79 n.71). Check: Gavin''s meeting with Ball, Bundy and Tobin may be the luncheon of July 21 (79 n.71). See [[cal.1962-07-20.economy]]. Names: Giscard d''Estaing, Ball.'
-    tags: [name:giscard-destaing-valery, name:ball-george-w]
+    tags: [name:giscard-destaing-valery, name:ball-george-w, a:polity:us, a:polity:uk, a:polity:fr, a:polity:it]
     time_range:
       - 1962-07-20T22:00Z
       - 1962-07-20T22:50Z
@@ -4369,7 +4376,7 @@ entries:
     thread: georgia-albany
     c: Mayor Kelley and City Attorney Rawls, unannounced, go on from Atlanta to Columbus and meet Judge Elliott at his home.
     n: '[[w.garrow-bearing-the-cross]], 206. Check: the day: Garrow has the city commission learn of the trip on Friday. See [[cal.1962-07-19.georgia-albany]]. Names: Elliott.'
-    tags: [name:elliott-j-robert, state:ga]
+    tags: [name:elliott-j-robert, state:ga, a:place:atlanta]
   - id: cal.1962-07-20.georgia-albany-4
     when: July 20
     date: '1962-07-20'
@@ -4409,7 +4416,7 @@ entries:
     also: [legislatures, court]
     c: '*Sims v. Frink*. A three-judge court, Judge Johnson sitting: neither the 67-Senator Amendment nor the Crawford-Webb Act meets the equal protection clause. For the November election, its own provisional plan, drawn from parts of both: Jefferson County 17 representatives, Mobile 8, Montgomery 4; 35 senatorial districts, Jefferson and Mobile one each. Decree filed July 25.'
     n: '*Sims v. Frink*, [208 F. Supp. 431](https://static.case.law/f-supp/208/case-pdfs/0431-01.pdf) (M.D. Ala. 1962); the decree, *Alabama Official and Statistical Register, 1963*, [360](https://archive.org/details/alabama-official-statistical-register-1963/page/n359)–361. Affirmed: [[cal.1964-06-15.court]]. See [[cal.1962-07-12.alabama-al]]. Names: Frank Johnson.'
-    tags: [state:al, city:birmingham, city:mobile, city:montgomery, name:johnson-frank-m-jr]
+    tags: [state:al, city:birmingham, city:mobile, city:montgomery, name:johnson-frank-m-jr, a:place:mobile, a:place:montgomery]
     time_range:
       - 1962-07-21T14:00Z
       - 1962-07-21T23:00Z
@@ -4490,7 +4497,7 @@ entries:
       c: 4c75c136
       rows:
         - 'w.futrell-united-states-air-force 131: all'
-    tags: [name:felt-harry-d]
+    tags: [name:felt-harry-d, a:polity:ph, a:place:tan-son-nhut]
     time_range:
       - 1962-07-21T19:00Z
       - 1962-07-22T03:00Z
@@ -4535,7 +4542,7 @@ entries:
       c: bd73460a
       rows:
         - 'w.zhou-enlai-waijiao-huodong 332: all'
-    tags: [polity:prc, polity:pl, name:zhou-enlai]
+    tags: [polity:prc, polity:pl, name:zhou-enlai, a:place:peking]
     time_range:
       - 1962-07-21T04:00Z
       - 1962-07-21T10:00Z
@@ -4556,7 +4563,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 236–237: all'
         - 'w.chen-yi-nianpu 925–926: ?'
-    tags: [polity:prc, polity:la, polity:us, polity:rvn, name:chen-yi]
+    tags: [polity:prc, polity:la, polity:us, polity:rvn, name:chen-yi, a:place:geneva, a:polity:la, a:polity:prc, a:polity:th, a:polity:rvn]
     time_range:
       - 1962-07-21T05:00Z
       - 1962-07-21T11:00Z
@@ -4595,7 +4602,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 301: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 301 n.25: all'
         - 'w.qian-xiangli-lishi-de-bianju 333: ?'
-    tags: [polity:prc, polity:in]
+    tags: [polity:prc, polity:in, a:polity:in, a:polity:prc]
   - id: cal.1962-07-21.china-leadership-3
     when: July 21
     date: '1962-07-21'
@@ -4609,7 +4616,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVI, 313–315: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 314 n.1a: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 315 n.1b: all'
-    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:gomulka-wladyslaw, name:cyrankiewicz-jozef, polity:pl, name:zawadzki, name:gomu-ka-w-adys-aw]
+    tags: [polity:prc, name:mao-zedong, name:liu-shaoqi, name:zhu-de, name:zhou-enlai, name:gomulka-wladyslaw, name:cyrankiewicz-jozef, polity:pl, name:zawadzki, name:gomu-ka-w-adys-aw, a:place:moscow]
   - id: cal.1962-07-21.china-leadership-4
     when: July 21
     date: '1962-07-21'
@@ -4691,7 +4698,7 @@ entries:
     also: [laos]
     c: Geneva 日内瓦. Chen Yi 陈毅 at Gromyko's lunch for the socialist countries' delegations to the enlarged conference.
     n: '[[w.chen-yi-nianpu]], 926. The words: 午宴 (926). Names: Chen Yi, Gromyko.'
-    tags: [polity:prc, polity:ussr, name:chen-yi, name:gromyko-andrei, ok:fields-time]
+    tags: [polity:prc, polity:ussr, name:chen-yi, name:gromyko-andrei, ok:fields-time, a:place:geneva]
     time_range:
       - 1962-07-21T11:00Z
       - 1962-07-21T13:00Z
@@ -4705,7 +4712,7 @@ entries:
     also: [laos]
     c: Geneva 日内瓦. Chen Yi 陈毅 gives a reception for the delegations, the diplomatic missions at Geneva and notables.
     n: '[[w.chen-yi-nianpu]], 926. The words: 晚上 (926). Names: Chen Yi.'
-    tags: [polity:prc, name:chen-yi]
+    tags: [polity:prc, name:chen-yi, a:place:geneva]
     time_range:
       - 1962-07-21T18:00Z
       - 1962-07-21T21:00Z
@@ -4748,7 +4755,7 @@ entries:
       rows:
         - 'w.zhai-china-and-the-vietnam 242–43 n.78: all'
         - 'via w.zhai-china-and-the-vietnam 242 n.78: all'
-    tags: [name:harriman-w-averell, name:souvanna-phouma, name:pushkin-georgiyi-maksimovich, name:ung-van-khiem]
+    tags: [name:harriman-w-averell, name:souvanna-phouma, name:pushkin-georgiyi-maksimovich, name:ung-van-khiem, a:polity:drv, a:place:geneva, a:polity:la, a:place:hanoi]
     time_range:
       - 1962-07-22T08:00Z
       - 1962-07-22T16:00Z
@@ -4818,7 +4825,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 300 n.20a: 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 300 n.20b: 2'
         - 'w.jian-zhou-enlai 478: ?'
-    tags: [polity:prc, polity:in, name:mao-zedong, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, polity:in, name:mao-zedong, name:zhou-enlai, vis:only:prc, a:place:xinjiang]
     variants:
       - unit: '2'
         witness: w.lengxi-shinian-lunzhan-1956-1966
@@ -4851,7 +4858,7 @@ entries:
       c: 38eaa702
       rows:
         - 'w.zhou-enlai-waijiao-huodong 332: all'
-    tags: [polity:prc, polity:uar, name:zhou-enlai, vis:only:prc+uar]
+    tags: [polity:prc, polity:uar, name:zhou-enlai, vis:only:prc+uar, a:place:peking, a:place:suez, a:polity:uar]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-22.china-leadership-5
     when: July 22
@@ -4867,7 +4874,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 332–33: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 237: 2'
-    tags: [polity:prc, polity:dk, name:zhou-enlai]
+    tags: [polity:prc, polity:dk, name:zhou-enlai, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-22.china
     when: July 22
@@ -4880,7 +4887,7 @@ entries:
       c: ae49d077
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 234–235: all'
-    tags: [polity:prc, polity:in]
+    tags: [polity:prc, polity:in, a:place:xinjiang]
   - id: cal.1962-07-22.china-leadership-4
     when: July 22
     date: '1962-07-22'
@@ -4899,7 +4906,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 301 n.29d: all'
         - 'w.chen-yi-nianpu 926: ?'
         - 'w.jian-zhou-enlai 478: ?'
-    tags: [polity:prc, polity:in, vis:only:prc+in, name:chen-yi, name:menon-v-k-krishna]
+    tags: [polity:prc, polity:in, vis:only:prc+in, name:chen-yi, name:menon-v-k-krishna, a:place:geneva, a:polity:in, a:polity:la]
     time_range:
       - 1962-07-22T11:00Z
       - 1962-07-22T17:00Z
@@ -4973,7 +4980,7 @@ entries:
       c: 4662c05b
       rows:
         - 'w.yang-shangkun-riji II, 197: all'
-    tags: [polity:prc, vis:only:prc, name:li-shuhuai, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:li-shuhuai, name:yang-shangkun, a:place:beidaihe]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-22.china-leadership-10
     when: July 22
@@ -4992,7 +4999,7 @@ entries:
         - 'w.peng-zhen-nianpu-1902 IV, 206: ?'
         - 'w.nongye-jitihua-zhongyao-wenjian 590: 1'
         - 'w.qian-xiangli-lishi-de-bianju 207: ?'
-    tags: [polity:prc, name:mao-zedong, name:tao-zhu, vis:only:prc, name:wang-renzhong]
+    tags: [polity:prc, name:mao-zedong, name:tao-zhu, vis:only:prc, name:wang-renzhong, a:place:longsheng, a:place:guilin, a:place:guangxi]
   - id: cal.1962-07-22.china-leadership-13
     when: July 22
     date: '1962-07-22'
@@ -5006,7 +5013,7 @@ entries:
       c: ee4d8b60
       rows:
         - 'w.jian-zhou-enlai 478: all'
-    tags: [polity:prc, vis:only:prc, name:zhou-enlai]
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, a:place:xinjiang]
   - id: cal.1962-07-22.china-leadership-11
     when: July 22
     date: '1962-07-22'
@@ -5029,7 +5036,7 @@ entries:
       c: '16879431'
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 206: all'
-    tags: [polity:prc, name:peng-zhen, name:mao-zedong]
+    tags: [polity:prc, name:peng-zhen, name:mao-zedong, a:place:peking]
     time_range:
       - 1962-07-21T22:00Z
       - 1962-07-22T04:00Z
@@ -5041,7 +5048,7 @@ entries:
     thread: china-army
     c: Zhu De 朱德 talks again with Chen Qihan 陈奇涵 and Yang Zhicheng 杨至诚 on the army's history from the Nanchang rising 南昌起义 to the Jinggangshan 井冈山.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1845. See [[cal.1962-06-26.china-leadership-6]]. Made public: 1983 ([[w.de-zhu-de-xuanji-selected]], where the nianpu says the record is collected as 《从南昌起义到上井冈山》). To check: [[w.de-zhu-de-xuanji-selected]] (《从南昌起义到上井冈山》, the summary of the talks of June 26 and July 22, 1962, where the nianpu says it is collected: [[w.zhu-de-nianpu-xinbian]], III, 1845). Names: Zhu De.'
-    tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc]
+    tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc, a:place:nanchang, a:place:jinggangshan]
   - id: cal.1962-07-22.china-leadership-15
     when: July 22
     date: '1962-07-22'
@@ -5049,7 +5056,7 @@ entries:
     thread: china-leadership
     c: Beidaihe 北戴河. Zhu De 朱德 talks again with his staff 身边工作人员 on policy, the second of two talks.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1846. Made public: [[w.zhu-de-nianpu-xinbian]], III, 1846 (2016; copyright page seen: no 内部 mark). To check: [[w.zhu-de-nianpu]] (the 1986 edition). See [[cal.1962-07-19.china-leadership-15]]. Names: Zhu De. Check: whether the 1986 edition prints it; if so, Made public: [[w.zhu-de-nianpu]] (1986; marking not seen).'
-    tags: [polity:prc, name:zhu-de, vis:only:prc]
+    tags: [polity:prc, name:zhu-de, vis:only:prc, a:place:beidaihe]
   - id: cal.1962-07-22.china-center
     when: July 22
     date: '1962-07-22'
@@ -5058,7 +5065,7 @@ entries:
     thread: china-center
     c: Yang Shangkun 杨尚昆 with Niuniu 妞妞 at Peking Hospital 北京医院 to see Li Bozhao 李伯钊, 4:30 p.m.; they sit in the garden an hour and a half and he is home before 6.
     n: '[[w.yang-shangkun-riji]], II, 197 (July 22, 1962). The words: 4时半同妞妞一起去北京医院看伯钊，在花园中坐了1小时半，6时前回家 (II, 197). Made public: 2001 ([[w.shangkun-yang-shangkun-riji-2]]). See [[cal.1962-07-21.china-center]]. Names: Yang Shangkun, Li Bozhao.'
-    tags: [polity:prc, vis:only:prc, name:li-bozhao, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:li-bozhao, name:yang-shangkun, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-22.china-center-2
     when: July 22
@@ -5122,7 +5129,7 @@ entries:
         - 'w.lich-su-khang-chien-chong-my III, 133: 1, 2'
         - 'w.khoo-collateral-damage 42: ?'
         - 'w.guan-vietnamese-communists-relations-with 226: ?'
-    tags: [name:harriman-w-averell]
+    tags: [name:harriman-w-averell, a:place:geneva, a:polity:la]
     short: the neutrality declaration
     time_range:
       - 1962-07-23T08:00Z
@@ -5157,7 +5164,7 @@ entries:
         - 'w.guan-vietnamese-communists-relations-with 228: ?'
         - 'w.mcnamara-in-retrospect ch. 2 at nn.23, 25: 1, 2, 3'
         - 'w.kaplan-mcnamara-ascendancy-1961-1965 277: 1, 4'
-    tags: [name:mcnamara-robert-s, name:harkins-paul-d, ok:note-substance]
+    tags: [name:mcnamara-robert-s, name:harkins-paul-d, ok:note-substance, a:place:honolulu]
     time_range:
       - 1962-07-23T19:00Z
       - 1962-07-24T03:00Z
@@ -5172,7 +5179,7 @@ entries:
     also: [court]
     c: '*Sobel v. Adams*, Miami. A three-judge court holds Florida''s apportionment invidiously discriminatory: each of Dade County''s three representatives stands for 311,000 people, Gilchrist County''s for 2,868. Bryant calls a special session, July 24; it meets Aug. 1 and proposes an apportionment amendment for November. Sept. 5, the court finds the amendment a rational plan.'
     n: '*Sobel v. Adams*, [208 F. Supp. 316](https://static.case.law/f-supp/208/case-pdfs/0316-01.pdf) (S.D. Fla. 1962). To check: [[w.ansolabehere-end-of-inequality-2008]]; [[w.smith-on-democracys-doorstep-2014]]. See [[cal.1962-03-26.court]]. Names: Bryant.'
-    tags: [name:bryant-farris, state:fl, city:miami]
+    tags: [name:bryant-farris, state:fl, city:miami, a:place:miami, a:place:florida]
     time_range:
       - 1962-07-23T13:00Z
       - 1962-07-23T22:00Z
@@ -5186,7 +5193,7 @@ entries:
     thread: legislatures
     c: Maryland's Court of Appeals upholds the State Senate, one Senator a county.
     n: 'Check: the report of the decision. Its history in [377 U.S. 656](https://tile.loc.gov/storage-services/service/ll/usrep/usrep377/usrep377656/usrep377656.pdf) (1964). See [[cal.1962-05-24.legislatures-md]].'
-    tags: [state:md]
+    tags: [state:md, a:place:maryland]
     time_range:
       - 1962-07-23T13:00Z
       - 1962-07-23T22:00Z
@@ -5226,7 +5233,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=628: 1, 3'
         - 'w.reeves-president-kennedy 328–29: 1, 2'
         - 'w.graham-uncertain-triumph 38: 3'
-    tags: [name:salinger-pierre, name:kennedy-john-f]
+    tags: [name:salinger-pierre, name:kennedy-john-f, a:polity:us, a:place:london]
   - id: cal.1962-07-23.vietnam-2
     when: July 23
     date: '1962-07-23'
@@ -5260,7 +5267,7 @@ entries:
         - 'via w.branch-parting-the-waters 607 n.6: 1'
         - 'via w.branch-parting-the-waters 607 n.7: 2'
         - 'via w.branch-parting-the-waters 607 n.8: 2'
-    tags: [name:king-martin-luther-jr, state:ga, city:albany-ga]
+    tags: [name:king-martin-luther-jr, state:ga, city:albany-ga, a:place:georgia]
   - id: cal.1962-07-23.civil-rights-the-executive
     when: July 23
     date: '1962-07-23'
@@ -5296,7 +5303,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 613: all'
         - 'via w.branch-parting-the-waters 613 n.3b: all'
-    tags: [name:king-martin-luther-jr]
+    tags: [name:king-martin-luther-jr, a:place:albany-ga]
     time_range:
       - 1962-07-23T09:00Z
       - 1962-07-23T12:00Z
@@ -5310,7 +5317,7 @@ entries:
     also: [south-asia, laos, china-zhou-foreign]
     c: 'Zhou Enlai, agreed with Mao, drafts a telegram from the Central Committee to Chen Yi and the Chinese delegation at Geneva: seize the moment of Nehru''s wish to resume talks;{1} ask to see India''s Defense Minister, Krishna Menon; settle with him the procedure, time, place and level of the officials'' talks. Mao reads and approves it that evening.{2}'
     n: '[[w.zedong-mao-zedong-nianpu]], V, July 22, 1962 (the entry continues on July 23); [[w.zhou-enlai-nianpu-1949]], II, 490 (July 22–23, 1962: the telegram: the border question a long struggle, in the west an interlocking, long armed coexistence; Chen Yi to see Menon at Geneva and hint that only direct talks of the two sides can settle it; Zhou reports to Mao again at the end of the month); [[w.mao-zedong-zhuan]], V, ch. 70 n.14 (July 23: after consulting Mao, Zhou Enlai drafts for the Center the instruction to Chen Yi and the delegation at Geneva to see Menon, India''s Defense Minister, on resuming talks on the border). [[w.jian-zhou-enlai]], 478 (the telegram of the "highest urgency" to Chen Yi at Geneva, with Mao''s approval: seize Nehru''s interest in talks; see Krishna Menon; settle procedure, timing, place and level). Made public: 1997. Check: the day of the telegram: the Mao nianpu (V, July 22 entry: "on the 23rd" Zhou drafts it, Mao approves it that evening) and the Zhou nianpu (II, 490: drafted July 23) give July 23; Jian (478) has Zhou send it July 22; Chen Yi, who met Menon on the afternoon of July 22 and again the morning of July 23 ([[w.chen-yi-nianpu]], 926), does not mention it. To check: Zhou Enlai 周恩来, instruction drafted for the Center 中共中央 to Chen Yi 陈毅 and the delegation on continuing the talks with Menon 梅农 on the Sino-Indian boundary (manuscript 手稿), July 23, 1962 (cited by [[w.mao-zedong-zhuan]], V, ch. 70 n.14); [[w.li-lianqing-da-waijiaojia-zhou-enlai]], IV, 316 (cited by [[w.jian-zhou-enlai]], 478 n.62c). See [[cal.1962-07-22.china-leadership]]. Names: Mao Zedong, Zhou Enlai, Chen Yi, Nehru, Menon.'
-    tags: [polity:prc, polity:in, name:mao-zedong, name:zhou-enlai, name:chen-yi, name:nehru-jawaharlal, vis:only:prc, name:menon-v-k-krishna]
+    tags: [polity:prc, polity:in, name:mao-zedong, name:zhou-enlai, name:chen-yi, name:nehru-jawaharlal, vis:only:prc, name:menon-v-k-krishna, a:place:geneva, a:polity:in]
     variants:
       - unit: '1'
         witness: w.jian-zhou-enlai
@@ -5340,7 +5347,7 @@ entries:
       c: acb2a367
       rows:
         - 'w.zhou-enlai-waijiao-huodong 333: all'
-    tags: [polity:prc, polity:uar, name:zhou-enlai]
+    tags: [polity:prc, polity:uar, name:zhou-enlai, a:place:peking]
     time_range:
       - 1962-07-23T04:00Z
       - 1962-07-23T10:00Z
@@ -5363,7 +5370,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 273 n.75b: all'
         - 'w.chen-yi-nianpu 926: ?'
         - 'w.guan-vietnamese-communists-relations-with 226: ?'
-    tags: [polity:prc, name:chen-yi]
+    tags: [polity:prc, name:chen-yi, a:place:geneva, a:polity:la, a:polity:prc]
     time_zone: Europe/Zurich
   - id: cal.1962-07-23.china-leadership-4
     when: July 23
@@ -5399,7 +5406,7 @@ entries:
       c: 5b3dc8b3
       rows:
         - 'w.yang-shangkun-riji II, 197: all'
-    tags: [polity:prc, vis:only:prc, name:wang-yuming, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:wang-yuming, name:yang-shangkun, a:place:wuxi]
     time_range:
       - 1962-07-22T22:00Z
       - 1962-07-23T04:00Z
@@ -5416,7 +5423,7 @@ entries:
       - cal.1962-07-23.china-india-war
     c: Geneva 日内瓦. Chen Yi 陈毅 at the lunch of the co-chairmen, Gromyko and Lord Home 霍姆, for the delegations, marking the signing.
     n: '[[w.chen-yi-nianpu]], 926. The words: 午宴 (926). The order: after [[cal.1962-07-23.china-india-war]], the parts of the day on the page, the morning and then the luncheon ([[w.chen-yi-nianpu]], 926). Names: Chen Yi, Gromyko, Home.'
-    tags: [polity:prc, name:chen-yi, name:gromyko-andrei, name:douglas-home-alec, ok:fields-time]
+    tags: [polity:prc, name:chen-yi, name:gromyko-andrei, name:douglas-home-alec, ok:fields-time, a:place:geneva]
     time_range:
       - 1962-07-23T11:00Z
       - 1962-07-23T13:00Z
@@ -5432,7 +5439,7 @@ entries:
       - cal.1962-07-23.china-leadership-8
     c: Geneva 日内瓦. Chen Yi 陈毅 calls on Prince Souvanna Phouma.
     n: '[[w.chen-yi-nianpu]], 926. The words: 下午 (926). The order: after [[cal.1962-07-23.china-leadership-8]], the parts of the day on the page, the luncheon and then the afternoon ([[w.chen-yi-nianpu]], 926). Names: Chen Yi, Souvanna Phouma.'
-    tags: [polity:prc, polity:la, name:chen-yi, name:souvanna-phouma]
+    tags: [polity:prc, polity:la, name:chen-yi, name:souvanna-phouma, a:place:geneva]
     time_range:
       - 1962-07-23T11:00Z
       - 1962-07-23T17:00Z
@@ -5448,7 +5455,7 @@ entries:
       - cal.1962-07-23.china-leadership-9
     c: Geneva 日内瓦. Lord Home 霍姆, the British Foreign Secretary, calls on Chen Yi 陈毅.
     n: '[[w.chen-yi-nianpu]], 926. The words: 下午 (926). The order: after [[cal.1962-07-23.china-leadership-9]], the printed order alone ([[w.chen-yi-nianpu]], 926, its order on the page). Names: Home, Chen Yi.'
-    tags: [polity:prc, polity:uk, name:chen-yi, name:douglas-home-alec]
+    tags: [polity:prc, polity:uk, name:chen-yi, name:douglas-home-alec, a:place:geneva]
     time_range:
       - 1962-07-23T11:00Z
       - 1962-07-23T17:00Z
@@ -5465,7 +5472,7 @@ entries:
       - cal.1962-07-23.china-leadership-10
     c: Geneva 日内瓦. Chen Yi 陈毅 at Souvanna Phouma's reception for the signing, before he leaves Geneva.
     n: '[[w.chen-yi-nianpu]], 926. The words: 下午 (926). The order: after [[cal.1962-07-23.china-leadership-10]], the printed order alone ([[w.chen-yi-nianpu]], 926, its order on the page). Names: Chen Yi, Souvanna Phouma.'
-    tags: [polity:prc, polity:la, name:chen-yi, name:souvanna-phouma]
+    tags: [polity:prc, polity:la, name:chen-yi, name:souvanna-phouma, a:place:geneva]
     time_range:
       - 1962-07-23T11:00Z
       - 1962-07-23T17:00Z
@@ -5484,7 +5491,7 @@ entries:
       c: cf9aac6e
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 207: all'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc, name:mao-zedong]
+    tags: [polity:prc, name:peng-zhen, vis:only:prc, name:mao-zedong, a:place:peking, a:polity:prc]
   - id: cal.1962-07-23.vietnam-3
     when: July 23
     date: '1962-07-23'
@@ -5495,7 +5502,7 @@ entries:
       c: '18602306'
       rows:
         - 'via x.1962-07-24.journal-de-geneve: ?'
-    tags: [polity:rvn, name:tran-van-huu, ok:fields-place, name:souvanna-phouma]
+    tags: [polity:rvn, name:tran-van-huu, ok:fields-place, name:souvanna-phouma, a:place:geneva, a:polity:la]
   - id: cal.1962-07-23.china-india-war
     when: July 23
     date: '1962-07-23'
@@ -5514,7 +5521,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 301: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 301 n.30: all'
         - 'via x.1971-11-27.arthur-lall-review-maxwell-asian-student: all'
-    tags: [polity:prc, polity:in, vis:only:prc+in, name:chen-yi, name:menon-v-k-krishna]
+    tags: [polity:prc, polity:in, vis:only:prc+in, name:chen-yi, name:menon-v-k-krishna, a:place:geneva, a:place:new-delhi]
     time_range:
       - 1962-07-23T05:00Z
       - 1962-07-23T11:00Z
@@ -5574,7 +5581,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt9/pdf/GPO-CRECB-1964-pt9-9-1.pdf: 1, 2'
         - 'w.gibbons-u-s-government-and II, 119 n.116: 1'
         - 'via w.gibbons-u-s-government-and II, 119 n.116a: 1, 2'
-    tags: [name:laird-melvin-r, name:rusk-dean]
+    tags: [name:laird-melvin-r, name:rusk-dean, a:place:geneva, a:polity:la, a:polity:pl, a:place:yalta, a:polity:rvn]
     short: Laird's letters
     time_range:
       - 1962-07-24T13:00Z
@@ -5597,7 +5604,7 @@ entries:
         - 'via w.gavin-gold-dollars-and-power 82 n.80: 3'
         - 'via w.gavin-gold-dollars-and-power 82 n.83: 4'
         - 'w.ball-past-has-another-pattern 206–07: 1'
-    tags: [name:ball-george-w, name:kennedy-john-f, name:roosa-robert-v, name:tobin-james]
+    tags: [name:ball-george-w, name:kennedy-john-f, name:roosa-robert-v, name:tobin-james, a:polity:us]
     time_range:
       - 1962-07-24T13:00Z
       - 1962-07-24T21:00Z
@@ -5635,7 +5642,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 616: all'
         - 'via w.branch-parting-the-waters 616 n.3: all'
-    tags: [name:hoover-j-edgar, name:kennedy-robert-f, name:king-marion]
+    tags: [name:hoover-j-edgar, name:kennedy-robert-f, name:king-marion, a:place:georgia]
     time_range:
       - 1962-07-24T13:00Z
       - 1962-07-24T21:00Z
@@ -5692,7 +5699,7 @@ entries:
     thread: china-liu
     c: Liu Shaoqi reaches Beidaihe.
     n: '[[w.shaoqi-liu-shaoqi-nianpu-chronology]], II, 558 (July 24, 1962). Made public: 1996. Names: Liu Shaoqi.'
-    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc, a:place:beidaihe]
   - id: cal.1962-07-24.china-leadership-3
     when: July 24
     date: '1962-07-24'
@@ -5707,7 +5714,7 @@ entries:
       c: f1a312bf
       rows:
         - 'w.yang-shangkun-riji II, 198: all'
-    tags: [polity:prc, vis:only:prc, name:tian-chou, name:wu-zhenying, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:tian-chou, name:wu-zhenying, name:yang-shangkun, a:place:peking, a:place:beidaihe]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-24.china-leadership-4
     when: July 24
@@ -5720,7 +5727,7 @@ entries:
       c: c3fb5b67
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1718: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:beidaihe]
     time_range:
       - 1962-07-24T11:00Z
       - 1962-07-24T14:00Z
@@ -5737,7 +5744,7 @@ entries:
       rows:
         - 'w.yang-jisheng-mubei I, 210: all'
         - 'via w.yang-jisheng-mubei I, 210 n.48: all'
-    tags: [polity:prc, vis:only:prc]
+    tags: [polity:prc, vis:only:prc, a:place:sichuan]
   - id: cal.1962-07-24.vietnam-hanoi
     when: July 24
     date: '1962-07-24'
@@ -5746,7 +5753,7 @@ entries:
     also: [vietnam-operations, vietnam]
     c: Cà Mau. The boat of Tư Mâu, five crew, leaves the Bồ Đề mouth for the North, July 24, sent by Region 9's standing committee to report to the Center and ask for ships with arms for the landings prepared.
     n: '[[w.lich-su-khang-chien-chong-my]], III, 150. Made public: 2013.'
-    tags: [polity:drv, vis:only:drv]
+    tags: [polity:drv, vis:only:drv, a:place:ca-mau, a:place:bo-de]
   - id: cal.1962-07-24.china-leadership-6
     when: July 24
     date: '1962-07-24'
@@ -5755,7 +5762,7 @@ entries:
     also: [laos]
     c: Geneva 日内瓦. Gromyko calls on Chen Yi 陈毅.
     n: '[[w.chen-yi-nianpu]], 926. Names: Gromyko, Chen Yi.'
-    tags: [polity:prc, polity:ussr, name:chen-yi, name:gromyko-andrei]
+    tags: [polity:prc, polity:ussr, name:chen-yi, name:gromyko-andrei, a:place:geneva]
   - id: cal.1962-07-24.georgia-albany-3
     when: July 24
     date: '1962-07-24'
@@ -5777,7 +5784,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 225 n.73: 2'
         - 'w.nongye-jitihua-zhongyao-wenjian 596–98: 3'
         - 'w.lin-yunhui-wutuobang-yundong 707, 707 n.124: ?'
-    tags: [polity:prc, name:tao-zhu, name:li-fuchun, vis:only:prc, name:liu-jianxun, name:wang-renzhong, name:mao-zedong]
+    tags: [polity:prc, name:tao-zhu, name:li-fuchun, vis:only:prc, name:liu-jianxun, name:wang-renzhong, name:mao-zedong, a:place:henan]
   - id: cal.1962-07-25.georgia-albany
     when: July 25
     date: '1962-07-25'
@@ -5835,7 +5842,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v15/d87: 1, 2, 3'
         - 'w.fursenko-khrushchevs-cold-war 447: 1, 2, 3'
         - 'via w.fursenko-khrushchevs-cold-war 447 n.28: 2'
-    tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:kennedy-john-f]
+    tags: [name:khrushchev-nikita-s, name:thompson-llewellyn-e, name:kennedy-john-f, a:place:berlin]
     time_range:
       - 1962-07-25T06:00Z
       - 1962-07-25T14:00Z
@@ -5854,7 +5861,7 @@ entries:
       rows:
         - 'w.fursenko-khrushchevs-cold-war 450–51: 1, 2'
         - 'via w.fursenko-khrushchevs-cold-war 450 n.42: 1'
-    tags: [vis:only:ussr, polity:zr]
+    tags: [vis:only:ussr, polity:zr, a:polity:il, a:polity:uar, a:polity:zr, a:polity:tn, a:polity:sy, a:polity:lb, a:polity:ma, a:polity:iq, a:place:dhahran, a:place:west-berlin]
   - id: cal.1962-07-25.georgia-albany-2
     when: July 25
     date: '1962-07-25'
@@ -5867,7 +5874,7 @@ entries:
       rows:
         - 'w.branch-parting-the-waters 616, 618: 1, 2'
         - 'via w.branch-parting-the-waters 616 n.6: 2'
-    tags: [name:vandiver-s-ernest-jr, state:ga, city:albany-ga]
+    tags: [name:vandiver-s-ernest-jr, state:ga, city:albany-ga, a:place:georgia]
   - id: cal.1962-07-25.georgia-albany-3
     when: July 25
     date: '1962-07-25'
@@ -5899,7 +5906,7 @@ entries:
         - 'w.branch-parting-the-waters 619–20: all'
         - 'via w.branch-parting-the-waters 619 n.2a: all'
         - 'via w.branch-parting-the-waters 619 n.2b: all'
-    tags: [state:ga]
+    tags: [state:ga, a:place:terrell-county-ga]
     time_range:
       - 1962-07-25T22:00Z
       - 1962-07-26T08:00Z
@@ -5910,7 +5917,7 @@ entries:
     thread: cuba
     c: 'Lansdale to McGeorge Bundy and the Special Group (Augmented): the Joint Chiefs have "fully met its responsibility, under the March guidelines," for "planning and undertaking preliminary actions for a decisive U.S. capability for intervention in Cuba."'
     n: '[[w.bird-color-of-truth]], 243. See [[cal.1962-02-20.cuba]]. Names: Lansdale, McGeorge Bundy.'
-    tags: [name:lansdale-edward-g, name:bundy-mcgeorge]
+    tags: [name:lansdale-edward-g, name:bundy-mcgeorge, a:polity:cu]
     time_range:
       - 1962-07-25T13:00Z
       - 1962-07-25T21:00Z
@@ -5949,7 +5956,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 333: 1, 2'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 237–238: 2'
-    tags: [polity:prc, polity:cl, name:zhou-enlai]
+    tags: [polity:prc, polity:cl, name:zhou-enlai, a:place:peking]
     time_range:
       - 1962-07-25T04:00Z
       - 1962-07-25T10:00Z
@@ -5969,7 +5976,7 @@ entries:
       c: 7425bc54
       rows:
         - 'w.zhou-enlai-waijiao-huodong 333: all'
-    tags: [polity:prc, name:zhou-enlai, name:han-suyin]
+    tags: [polity:prc, name:zhou-enlai, name:han-suyin, a:place:peking]
     time_range:
       - 1962-07-25T09:00Z
       - 1962-07-25T16:00Z
@@ -6002,7 +6009,7 @@ entries:
       rows:
         - 'w.yang-shangkun-riji II, 198: all'
         - 'w.friedman-shadow-cold-war 93: ?'
-    tags: [polity:prc, vis:only:prc, name:deng-diantao, name:lai-zulie, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:deng-diantao, name:lai-zulie, name:yang-shangkun, a:place:beidaihe]
     time_range:
       - 1962-07-24T22:00Z
       - 1962-07-25T04:00Z
@@ -6021,7 +6028,7 @@ entries:
       c: 207ec8dc
       rows:
         - 'w.yang-shangkun-riji II, 198: all'
-    tags: [polity:prc, name:zhu-de, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, name:zhu-de, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
   - id: cal.1962-07-25.china-leadership-6
     when: July 25
     date: '1962-07-25'
@@ -6033,7 +6040,7 @@ entries:
       rows:
         - 'w.yang-jisheng-mubei I, 247: all'
         - 'via w.yang-jisheng-mubei I, 247 n.118: all'
-    tags: [polity:prc, vis:only:prc]
+    tags: [polity:prc, vis:only:prc, a:place:sichuan]
   - id: cal.1962-07-25.china-leadership-8
     when: July 25
     date: '1962-07-25'
@@ -6043,7 +6050,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 leaves Geneva 日内瓦 for home; at Moscow 莫斯科 in the afternoon.
     n: '[[w.chen-yi-nianpu]], 926. The words: 上午 (926). Names: Chen Yi.'
-    tags: [polity:prc, name:chen-yi]
+    tags: [polity:prc, name:chen-yi, a:place:geneva, a:place:moscow]
     time_range:
       - 1962-07-25T05:00Z
       - 1962-07-25T11:00Z
@@ -6056,7 +6063,7 @@ entries:
     thread: china-foreign
     c: Moscow 莫斯科. Ignatov 伊格纳托夫, Deputy Chairman of the Council of Ministers, gives a banquet for Chen Yi 陈毅, Ung Văn Khiêm and the Chinese and Vietnamese delegations.
     n: '[[w.chen-yi-nianpu]], 927. The words: 晚上 (927). Names: Ignatov, Chen Yi, Ung Văn Khiêm.'
-    tags: [polity:prc, polity:ussr, polity:drv, name:chen-yi, name:ignatov-nikolai-g, name:ung-van-khiem]
+    tags: [polity:prc, polity:ussr, polity:drv, name:chen-yi, name:ignatov-nikolai-g, name:ung-van-khiem, a:place:moscow]
     time_range:
       - 1962-07-25T16:00Z
       - 1962-07-25T19:00Z
@@ -6073,7 +6080,7 @@ entries:
       c: 2a10c219
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 207: all'
-    tags: [polity:prc, name:peng-zhen, vis:only:prc]
+    tags: [polity:prc, name:peng-zhen, vis:only:prc, a:place:beidaihe, a:place:peking]
     time_range:
       - 1962-07-25T04:00Z
       - 1962-07-25T10:00Z
@@ -6199,7 +6206,7 @@ entries:
     thread: soviet-union-leadership
     c: 'The Presidium. Khrushchev on the apparatus: the state committees work like the old ministries; specialization, trusts by branch, perhaps for the plenum; the Constitution, the state''s structure to be reorganized. The universities: fewer in the capitals, more in the provinces, too many lawyers and actors; Ilyichev, Demichev and Rudnev to bring proposals. Mikoyan''s trip to Indonesia, Burma and India approved, "useful."'
     n: 'Protocol 43, items I–III. [[w.prezidium-tsk-kpss-1954]], I, 573–74 (doc. 257, Malin''s notes); III, 311–12 (P 43/I–III). Made public: 2003. Names: Khrushchev, Ilyichev, Demichev, Rudnev, Mikoyan.'
-    tags: [name:khrushchev-nikita-s, name:demichev-pyotr-n, name:mikoyan-anastas, polity:ussr, polity:id, polity:in, polity:bu, name:ilyichev, name:rudnev]
+    tags: [name:khrushchev-nikita-s, name:demichev-pyotr-n, name:mikoyan-anastas, polity:ussr, polity:id, polity:in, polity:bu, name:ilyichev, name:rudnev, a:polity:id, a:polity:bu, a:polity:in]
   - id: cal.1962-07-26.china-leadership
     when: July 26
     date: '1962-07-26'
@@ -6212,7 +6219,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949 II, 491: ?'
         - 'w.zhou-enlai-waijiao-huodong 333: 1'
-    tags: [polity:prc, polity:cu, name:zhou-enlai, name:melba-hernandez]
+    tags: [polity:prc, polity:cu, name:zhou-enlai, name:melba-hernandez, a:polity:cu]
     time_range:
       - 1962-07-26T11:00Z
       - 1962-07-26T14:00Z
@@ -6232,7 +6239,7 @@ entries:
       c: c9eadc97
       rows:
         - 'w.zhou-enlai-waijiao-huodong 333: all'
-    tags: [polity:prc, polity:jp, name:zhou-enlai]
+    tags: [polity:prc, polity:jp, name:zhou-enlai, a:place:peking]
     time_range:
       - 1962-07-26T11:00Z
       - 1962-07-26T14:00Z
@@ -6252,7 +6259,7 @@ entries:
         - 'via w.macfarquhar-origins-of-the-cultural III, 301 n.26: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 301 n.28a: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 301 n.28b: all'
-    tags: [polity:in, polity:prc]
+    tags: [polity:in, polity:prc, a:polity:in]
   - id: cal.1962-07-26.china-leadership-3
     when: July 26
     date: '1962-07-26'
@@ -6266,7 +6273,7 @@ entries:
         - 'w.jianguo-yilai-mao-zedong XVI, 323: all'
         - 'via w.jianguo-yilai-mao-zedong XVI, 323 n.1: all'
         - 'w.jian-zhou-enlai 475: ?'
-    tags: [polity:prc, name:mao-zedong, name:luo-ruiqing, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:peng-zhen, vis:only:prc]
+    tags: [polity:prc, name:mao-zedong, name:luo-ruiqing, name:liu-shaoqi, name:zhu-de, name:deng-xiaoping, name:peng-zhen, vis:only:prc, a:place:fujian]
   - id: cal.1962-07-26.china-leadership-4
     when: July 26
     date: '1962-07-26'
@@ -6281,7 +6288,7 @@ entries:
         - 'w.yang-shangkun-riji II, 199: all'
         - 'w.deng-xiaoping-nianpu-1904 III, 1718: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 207: ?'
-    tags: [polity:prc, name:liu-shaoqi, vis:only:prc]
+    tags: [polity:prc, name:liu-shaoqi, vis:only:prc, a:place:beidaihe]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-26.china-leadership-5
     when: July 26
@@ -6296,7 +6303,7 @@ entries:
       c: 6a6b1d21
       rows:
         - 'w.yang-shangkun-riji II, 199: all'
-    tags: [polity:prc, name:zhu-de, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, name:zhu-de, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
   - id: cal.1962-07-26.china-leadership-6
     when: July 26
     date: '1962-07-26'
@@ -6308,7 +6315,7 @@ entries:
       c: 5c2991d0
       rows:
         - 'w.yang-shangkun-riji II, 199: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun, name:ye-zilong]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, name:ye-zilong, a:place:beidaihe]
     time_range:
       - 1962-07-25T22:00Z
       - 1962-07-26T04:00Z
@@ -6322,7 +6329,7 @@ entries:
     also: [vietnam-operations, vietnam]
     c: Cà Mau. The boat of Bông Văn Dĩa, five crew, leaves Vàm Lũng for the North, July 26.
     n: '[[w.lich-su-khang-chien-chong-my]], III, 150. Made public: 2013. Names: Bông Văn Dĩa.'
-    tags: [polity:drv, vis:only:drv, name:bong-van-dia]
+    tags: [polity:drv, vis:only:drv, name:bong-van-dia, a:place:ca-mau, a:place:vam-lung]
   - id: cal.1962-07-26.china-leadership-7
     when: July 26
     date: '1962-07-26'
@@ -6330,7 +6337,7 @@ entries:
     thread: china-foreign
     c: Chen Yi 陈毅 leaves Moscow 莫斯科.
     n: '[[w.chen-yi-nianpu]], 927. The words: 下午 (927). Names: Chen Yi.'
-    tags: [polity:prc, name:chen-yi]
+    tags: [polity:prc, name:chen-yi, a:place:moscow]
     time_range:
       - 1962-07-26T09:00Z
       - 1962-07-26T15:00Z
@@ -6460,6 +6467,7 @@ entries:
       c: 8d102bfe
       rows:
         - 'w.poole-joint-chiefs-of-staff 42: all'
+    tags: [a:polity:us]
     time_range:
       - 1962-07-27T13:00Z
       - 1962-07-27T21:00Z
@@ -6480,7 +6488,7 @@ entries:
         - 'w.zhou-enlai-waijiao-huodong 333: 1'
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 238: 1, 2'
         - 'w.chen-yi-nianpu 927: ?'
-    tags: [polity:prc, polity:drv, polity:pathet-lao, name:zhou-enlai, name:ung-van-khiem, name:phoumi-vongvichit]
+    tags: [polity:prc, polity:drv, polity:pathet-lao, name:zhou-enlai, name:ung-van-khiem, name:phoumi-vongvichit, a:place:geneva, a:polity:la]
     time_range:
       - 1962-07-27T04:00Z
       - 1962-07-27T06:00Z
@@ -6495,7 +6503,7 @@ entries:
       - cal.1962-07-27.china-leadership
     c: Zhou Enlai, after a meeting on streamlining, leaves for Beidaihe.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 492 (July 27, 1962). Made public: 1997. The order: after [[cal.1962-07-27.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949]], II, 491, 492). Names: Zhou Enlai.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:place:beidaihe]
   - id: cal.1962-07-27.china-leadership-3
     when: July 27
     date: '1962-07-27'
@@ -6509,7 +6517,7 @@ entries:
       rows:
         - 'w.zhou-enlai-waijiao-huodong 333: all'
         - 'w.chen-yi-nianpu 927: ?'
-    tags: [polity:prc, name:zhou-enlai, name:chen-yi, name:ung-van-khiem, name:phoumi-vongvichit]
+    tags: [polity:prc, name:zhou-enlai, name:chen-yi, name:ung-van-khiem, name:phoumi-vongvichit, a:place:peking, a:place:geneva]
     time_range:
       - 1962-07-26T22:00Z
       - 1962-07-27T04:00Z
@@ -6526,7 +6534,7 @@ entries:
       c: 70d6b153
       rows:
         - 'w.yang-shangkun-riji II, 199: all'
-    tags: [polity:prc, name:zhu-de, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, name:zhu-de, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
     time_range:
       - 1962-07-26T22:00Z
       - 1962-07-27T04:00Z
@@ -6545,7 +6553,7 @@ entries:
       c: e2f96a25
       rows:
         - 'w.yang-shangkun-riji II, 199: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
     time_range:
       - 1962-07-26T22:00Z
       - 1962-07-27T04:00Z
@@ -6562,7 +6570,7 @@ entries:
       c: b5fb1fc5
       rows:
         - 'w.yang-shangkun-riji II, 199: all'
-    tags: [polity:prc, vis:only:prc, name:ren-baige, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:ren-baige, name:yang-shangkun, a:place:beidaihe]
     time_range:
       - 1962-07-27T04:00Z
       - 1962-07-27T10:00Z
@@ -6579,7 +6587,7 @@ entries:
       c: 13816ac8
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1718: all'
-    tags: [polity:prc, name:deng-xiaoping, vis:only:prc]
+    tags: [polity:prc, name:deng-xiaoping, vis:only:prc, a:place:beidaihe, a:place:peking]
   - id: cal.1962-07-27.china-leadership-8
     when: July 27
     date: '1962-07-27'
@@ -6587,7 +6595,7 @@ entries:
     also: [vietnam-diplomacy]
     c: Zhu Qiwen, lately ambassador to Bulgaria, named Ambassador to North Vietnam, almost four months after He Wei's recall.
     n: '[[w.guan-vietnamese-communists-relations-with]], 229. To check: [[w.institute-whos-who-in-communist]], 156 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.117). Names: Zhu Qiwen.'
-    tags: [polity:prc, ok:fields-place, name:zhu-qiwen]
+    tags: [polity:prc, ok:fields-place, name:zhu-qiwen, a:polity:bg, a:polity:drv]
   - id: cal.1962-07-28.georgia-albany
     when: July 28
     date: '1962-07-28'
@@ -6621,7 +6629,7 @@ entries:
         - 'via w.mao-zedong-zhuan V, ch.70 n.38: 1, 3, 5'
         - 'w.jian-zhou-enlai 468–469: ?'
         - 'w.peng-zhen-nianpu-1902 IV, 208: ?'
-    tags: [polity:prc, polity:ussr, name:mao-zedong, name:zhou-enlai, name:peng-zhen, name:chen-boda, name:luo-ruiqing, name:khrushchev-nikita-s, vis:only:prc, name:wang-renzhong]
+    tags: [polity:prc, polity:ussr, name:mao-zedong, name:zhou-enlai, name:peng-zhen, name:chen-boda, name:luo-ruiqing, name:khrushchev-nikita-s, vis:only:prc, name:wang-renzhong, a:place:beidaihe]
     time_range:
       - 1962-07-28T04:00Z
       - 1962-07-28T10:00Z
@@ -6649,7 +6657,7 @@ entries:
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao-2001 238: all'
         - 'w.chen-yi-nianpu 927: ?'
-    tags: [polity:prc, polity:mx, polity:cu, polity:ve, name:chen-yi, name:melba-hernandez]
+    tags: [polity:prc, polity:mx, polity:cu, polity:ve, name:chen-yi, name:melba-hernandez, a:polity:cu]
     time_range:
       - 1962-07-28T04:00Z
       - 1962-07-28T10:00Z
@@ -6666,7 +6674,7 @@ entries:
       c: 403695e1
       rows:
         - 'w.yang-shangkun-riji II, 199: all'
-    tags: [polity:prc, vis:only:prc, name:liao-zhigao, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:liao-zhigao, name:yang-shangkun, a:place:beidaihe, a:place:sichuan]
     time_range:
       - 1962-07-28T04:00Z
       - 1962-07-28T10:00Z
@@ -6683,7 +6691,7 @@ entries:
       c: 7cef00b1
       rows:
         - 'w.yang-shangkun-riji II, 199: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
     time_range:
       - 1962-07-27T22:00Z
       - 1962-07-28T04:00Z
@@ -6703,7 +6711,7 @@ entries:
       c: f249a725
       rows:
         - 'w.yang-shangkun-riji II, 199–200: all'
-    tags: [polity:prc, vis:only:prc, name:li-bozhao, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:li-bozhao, name:yang-shangkun, a:place:beidaihe, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-28.china-leadership-7
     when: July 28
@@ -6722,7 +6730,7 @@ entries:
         - 'w.deng-xiaoping-nianpu-1904 III, 1719: all'
         - 'w.chen-yun-nianpu-xiuding III, 137: ?'
         - 'w.jin-chongji-chen-yun-zhuan III, 1334 and n.3: ?'
-    tags: [polity:prc, name:deng-xiaoping, name:chen-yun, name:mao-zedong, vis:only:prc]
+    tags: [polity:prc, name:deng-xiaoping, name:chen-yun, name:mao-zedong, vis:only:prc, a:place:beidaihe]
   - id: cal.1962-07-28.china-leadership-8
     when: July 28
     date: '1962-07-28'
@@ -6730,7 +6738,7 @@ entries:
     also: [vietnam-hanoi]
     c: Chen Yi 陈毅 sees off Ung Văn Khiêm and Trần Công Tường of the Vietnamese delegation and Phoumi Vongvichit of the Laotian, going home from the enlarged Geneva conference.
     n: '[[w.chen-yi-nianpu]], 927. The words: 上午 (927). Names: Chen Yi, Ung Văn Khiêm, Trần Công Tường, Phoumi Vongvichit.'
-    tags: [polity:prc, polity:drv, polity:la, name:chen-yi, name:ung-van-khiem, name:tran-cong-tuong, name:phoumi-vongvichit, ok:fields-place]
+    tags: [polity:prc, polity:drv, polity:la, name:chen-yi, name:ung-van-khiem, name:tran-cong-tuong, name:phoumi-vongvichit, ok:fields-place, a:place:geneva]
     time_range:
       - 1962-07-27T22:00Z
       - 1962-07-28T04:00Z
@@ -6807,7 +6815,7 @@ entries:
       c: d4de626a
       rows:
         - 'w.yang-shangkun-riji II, 200: all'
-    tags: [polity:prc, vis:only:prc, name:huang-shuze, name:ji-suhua, name:li-bozhao, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:huang-shuze, name:ji-suhua, name:li-bozhao, name:yang-shangkun, a:place:peking]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-29.china-leadership-3
     when: July 29
@@ -6867,7 +6875,7 @@ entries:
     also: [laos, south-asia, china-mao-foreign]
     c: Beidaihe, Building 1, evening. Mao presides at the Standing Committee, which hears Chen Yi on the Geneva conference (on Laos) and his meeting with Krishna Menon.
     n: '[[w.zedong-mao-zedong-nianpu]], V, July 30, 1962; [[w.deng-xiaoping-nianpu-1904]], III, 1719 (July 30, 1962; evening; Deng at Mao''s Standing Committee hearing Chen Yi on the Geneva conference on Laos); [[w.peng-zhen-nianpu-1902]], IV, 208 (July 30, 1962, evening; Peng Zhen sits in at Mao''s Standing Committee, hearing Chen Yi on the Geneva conference on Laos and his meeting with Menon); [[w.zhu-de-nianpu-xinbian]], III, 1847 (July 30, 1962; Zhu De 朱德 at the Politburo Standing Committee 中共中央政治局常委会议 in Building No. 1 一号楼 at 7:30 p.m.). Made public: [[w.deng-xiaoping-nianpu-1904]], III, 1719 (2009; copyright page seen: no 内部 mark). See [[cal.1962-07-22.china-leadership]]. Names: Mao Zedong, Chen Yi, Menon.'
-    tags: [polity:prc, polity:in, name:mao-zedong, name:chen-yi, vis:only:prc, name:menon-v-k-krishna]
+    tags: [polity:prc, polity:in, name:mao-zedong, name:chen-yi, vis:only:prc, name:menon-v-k-krishna, a:place:beidaihe, a:place:geneva, a:polity:la]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-30.china-leadership-2
     when: July 30–Aug. 24
@@ -6896,7 +6904,7 @@ entries:
       c: 38bc8fa5
       rows:
         - 'w.yang-shangkun-riji II, 200: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-30.china-leadership-4
     when: July 30
@@ -6911,7 +6919,7 @@ entries:
       c: 80d281ed
       rows:
         - 'w.yang-shangkun-riji II, 200: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
     time_range:
       - 1962-07-30T04:00Z
       - 1962-07-30T10:00Z
@@ -6936,7 +6944,7 @@ entries:
         - 'w.yang-jisheng-mubei I, 555: 1, 3'
         - 'w.nongye-jitihua-zhongyao-wenjian 609–16: ?'
         - 'w.nongye-jitihua-zhongyao-wenjian 612–13: 4'
-    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:hu-kaiming]
+    tags: [polity:prc, name:mao-zedong, vis:only:prc, name:hu-kaiming, a:place:hebei, a:polity:prc, a:place:zhangjiakou]
   - id: cal.1962-07-30.vietnam-hanoi
     when: July 30
     date: '1962-07-30'
@@ -6945,7 +6953,7 @@ entries:
     also: [vietnam-operations, vietnam]
     c: Quảng Trị. Off Cửa Việt, July 30, Saigon's naval ship Đống Đa 07 seizes Tư Mâu's boat and takes it to Đà Nẵng. After more than eight months' detention the Saigon side learns nothing.
     n: '[[w.lich-su-khang-chien-chong-my]], III, 150.'
-    tags: [polity:drv]
+    tags: [polity:drv, a:place:quang-tri, a:place:cua-viet, a:place:saigon, a:place:da-nang]
   - id: cal.1962-07-30.laos
     when: July 30
     date: '1962-07-30'
@@ -6957,7 +6965,7 @@ entries:
       rows:
         - 'via x.1962-07-30.fo-166504-df-2331-166: ?'
         - 'w.guan-vietnamese-communists-relations-with 200–201 & n.85: all'
-    tags: [polity:uk, name:macdonald-malcolm-john, vis:only:uk, ok:fields-place]
+    tags: [polity:uk, name:macdonald-malcolm-john, vis:only:uk, ok:fields-place, a:place:geneva, a:polity:la]
   - id: cal.1962-07-30.testing
     when: July 30
     date: '1962-07-30'
@@ -6978,7 +6986,7 @@ entries:
     also: [mayors]
     c: Celebrezze sworn in as Secretary of HEW. Locher, Cleveland's law director, mayor.
     n: 'Remarks at the Swearing In of Anthony J. Celebrezze as Secretary of Health, Education, and Welfare, [1962 Pub. Papers 587](https://www.govinfo.gov/content/pkg/PPP-1962-book1/pdf/PPP-1962-book1.pdf#page=647) (July 31, 1962). See [[cal.1962-07-14.transition-and-staff-cleveland]]. Names: Celebrezze, Locher.'
-    tags: [state:oh, city:cleveland, name:kennedy-john-f, name:celebrezze-anthony-j, name:locher-ralph-s]
+    tags: [state:oh, city:cleveland, name:kennedy-john-f, name:celebrezze-anthony-j, name:locher-ralph-s, a:place:cleveland]
   - id: cal.1962-07.missile-crisis
     when: July
     date: 1962-07
@@ -6993,7 +7001,7 @@ entries:
         - 'w.fursenko-one-hell-of-a 192: 1'
         - 'w.paterson-contesting-castro 259: 1, 2'
         - 'w.fursenko-khrushchevs-cold-war 444: 1'
-    tags: [name:castro-raul]
+    tags: [name:castro-raul, a:place:moscow, a:polity:cu]
   - id: cal.1962-07-31.governors-ar
     when: July 31
     date: '1962-07-31'
@@ -7002,7 +7010,7 @@ entries:
     also: [elections-1962]
     c: 'Arkansas, Democratic primary for governor: Faubus over McMath, governor 1949–53, 208,996 to 83,473, 51.6 percent, a fifth nomination without a runoff; Dale Alford, a U.S. Representative, 82,815, 20.4 percent; three others.'
     n: 'Votes: [Ark. *Historical Report of the Secretary of State* (2018), p. 412](https://www.sos.arkansas.gov/uploads/education/2018_Historical_Report.pdf#page=421). To check: [[w.reed-faubus]]. Names: Faubus, McMath, Alford.'
-    tags: [state:ar, name:faubus-orval-e, name:mcmath-sidney-s, name:alford-thomas-d]
+    tags: [state:ar, name:faubus-orval-e, name:mcmath-sidney-s, name:alford-thomas-d, a:place:arkansas]
     time_range:
       - 1962-08-01T00:30Z
       - 1962-08-01T08:00Z
@@ -7023,7 +7031,7 @@ entries:
         - 'w.garrow-bearing-the-cross 212: 1, 2'
         - 'via w.garrow-bearing-the-cross 212 n.39a: 2'
         - 'via w.garrow-bearing-the-cross 212 n.39b: 2'
-    tags: [name:marshall-burke]
+    tags: [name:marshall-burke, a:place:washington]
     time_range:
       - 1962-07-31T13:00Z
       - 1962-07-31T21:00Z
@@ -7072,7 +7080,7 @@ entries:
         - 'via w.fursenko-one-hell-of-a 194 n.48a: 1, 2'
         - 'via w.fursenko-one-hell-of-a 194 n.48b: 1, 2'
         - 'w.fursenko-khrushchevs-cold-war 448–49: 1, 2'
-    tags: [name:kennedy-john-f, name:kennedy-robert-f, name:bolshakov-georgi]
+    tags: [name:kennedy-john-f, name:kennedy-robert-f, name:bolshakov-georgi, a:place:moscow, a:place:berlin]
     time_range:
       - 1962-07-31T13:00Z
       - 1962-07-31T21:00Z
@@ -7130,7 +7138,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1961-63v24/d416: all'
         - 'w.preston-war-council 114: all'
         - 'via w.preston-war-council 114 n.37b: all'
-    tags: [name:forrestal-michael-v, name:bundy-mcgeorge]
+    tags: [name:forrestal-michael-v, name:bundy-mcgeorge, a:place:geneva, a:polity:la, a:polity:rvn]
     time_range:
       - 1962-07-31T13:00Z
       - 1962-07-31T21:00Z
@@ -7171,7 +7179,7 @@ entries:
       rows:
         - 'w.paterson-contesting-castro 260 n.37: 1, 2'
         - 'via x.1962-10-05.fbi-miami-anti-fidel-castro-activities: 2'
-    tags: [name:castro-fidel]
+    tags: [name:castro-fidel, a:place:miami, a:polity:cu]
   - id: cal.1962-07.press-and-broadcasting
     when: July
     date: 1962-07
@@ -7197,7 +7205,7 @@ entries:
         - 'w.branch-parting-the-waters 591: all'
         - 'via w.branch-parting-the-waters 591 n.4a: all'
         - 'via w.branch-parting-the-waters 591 n.4b: all'
-    tags: [state:nc]
+    tags: [state:nc, a:place:north-carolina, a:place:virginia]
   - id: cal.1962-07.civil-rights-organizations
     when: July
     date: 1962-07
@@ -7212,7 +7220,7 @@ entries:
         - 'w.branch-parting-the-waters 597–98: all'
         - 'via w.branch-parting-the-waters 598 n.1a: all'
         - 'via w.branch-parting-the-waters 598 n.1b: all'
-    tags: [name:wilkins-roy, name:meredith-james-h, state:ga, city:atlanta]
+    tags: [name:wilkins-roy, name:meredith-james-h, state:ga, city:atlanta, a:place:atlanta]
   - id: cal.1962-07-31.elections-1962
     when: July 31
     date: '1962-07-31'
@@ -7224,7 +7232,7 @@ entries:
       c: e489c1fd
       rows:
         - 'w.woods-fulbright 299: all'
-    tags: [name:fulbright-j-william, state:ar, ok:result-form]
+    tags: [name:fulbright-j-william, state:ar, ok:result-form, a:place:arkansas]
     time_range:
       - 1962-08-01T00:30Z
       - 1962-08-01T08:00Z
@@ -7243,7 +7251,7 @@ entries:
       c: 4715700e
       rows:
         - 'w.novak-agony-of-the-g 75: all'
-    tags: [name:goldwater-barry-m, name:rockefeller-nelson, name:hinman-george-l, name:kendall-david-w, name:nixon-richard-m, name:romney-george-w]
+    tags: [name:goldwater-barry-m, name:rockefeller-nelson, name:hinman-george-l, name:kendall-david-w, name:nixon-richard-m, name:romney-george-w, a:place:michigan]
   - id: cal.1962-07-31.laos
     when: July 31
     date: '1962-07-31'
@@ -7256,6 +7264,7 @@ entries:
       c: 7712c2f1
       rows:
         - 'w.schulimson-joint-chiefs-of-staff 238: all'
+    tags: [a:place:udorn]
   - id: cal.1962-07.vietnam-diplomacy
     when: July
     date: 1962-07
@@ -7269,7 +7278,7 @@ entries:
       rows:
         - 'w.asselin-hanois-road-to-the 127: all'
         - 'via x.1962-07-05.fo-vietnam-5-july-1962: all'
-    tags: [name:souvanna-phouma, name:norodom-sihanouk]
+    tags: [name:souvanna-phouma, name:norodom-sihanouk, a:place:geneva, a:polity:drv, a:polity:rvn, a:polity:la]
   - id: cal.1962-07.vietnam-diplomacy-2
     when: July
     date: 1962-07
@@ -7287,7 +7296,7 @@ entries:
         - 'via x.1967.fall-ho-chi-minh-on-revolution: 3'
         - 'via x.2002.guan-vietnam-war-from-the-64: 3'
         - 'w.guan-vietnamese-communists-relations-with 227–228: ?'
-    tags: [name:fall-bernard-b, name:pham-van-dong, name:ho-chi-minh, place:hanoi]
+    tags: [name:fall-bernard-b, name:pham-van-dong, name:ho-chi-minh, place:hanoi, a:place:hanoi, a:place:saigon]
   - id: cal.1962-07-31.transportation
     when: July 31
     date: '1962-07-31'
@@ -7345,6 +7354,7 @@ entries:
       c: a8538a3a
       rows:
         - 'w.poole-joint-chiefs-of-staff 54–55: all'
+    tags: [a:place:kwajalein, a:place:california]
   - id: cal.1962-07.europe-and-the-alliance
     when: July
     date: 1962-07
@@ -7379,7 +7389,7 @@ entries:
       c: 1a48bf0b
       rows:
         - 'w.anderson-confronting-the-color-line 85, 92: all'
-    tags: [state:il, city:chicago]
+    tags: [state:il, city:chicago, a:place:chicago, a:place:illinois]
     time_range:
       - 1962-07-31T14:00Z
       - 1962-07-31T22:00Z
@@ -7398,7 +7408,7 @@ entries:
       c: f4afb5aa
       rows:
         - 'w.thomas-robert-kennedy 179–80: all'
-    tags: [name:bohlen-charles-e, name:bolshakov-georgi, name:kennedy-robert-f, name:odonnell-kenneth-p, name:white-theodore-h, name:white-byron-r]
+    tags: [name:bohlen-charles-e, name:bolshakov-georgi, name:kennedy-robert-f, name:odonnell-kenneth-p, name:white-theodore-h, name:white-byron-r, a:place:hickory-hill]
   - id: cal.1962-07.rules
     when: July, late
     date: 1962-07
@@ -7415,7 +7425,7 @@ entries:
     also: [soviet-union, china-mao-foreign, china-economy, comecon, yugoslavia]
     c: 'Beidaihe. Mao sends to the Central Work Conference two items on Yugoslavia, with notes: a *Cankao ziliao* summary of Yugoslav leaders'' speeches at the League''s plenum of July 22–23 (output, productivity and consumption slow, farm output stagnant three years, debts falling due, no foreign exchange), and the *People''s Daily* report of July 29. "Please discuss: is it better to take the Yugoslav road or the Marxist–Leninist road?"'
     n: '[[w.zedong-mao-zedong-nianpu]], V, July 31, 1962. Made public: [[w.zedong-mao-zedong-nianpu]], V (2013; marking not seen). To check: the *Cankao ziliao* no. 5184 and the *Renmin ribao* of July 29, 1962. Names: Mao Zedong. Check: the *Renmin ribao* of July 29 and the *Cankao ziliao* are the items Mao sent on, not printings of his notes.'
-    tags: [polity:prc, polity:yu, name:mao-zedong, vis:only:prc]
+    tags: [polity:prc, polity:yu, name:mao-zedong, vis:only:prc, a:place:beidaihe, a:polity:yu]
   - id: cal.1962-07.china-leadership
     when: July, late
     date: 1962-07
@@ -7438,7 +7448,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 220: 1, 2'
         - 'via w.macfarquhar-origins-of-the-cultural III, 220 n.58: 1'
         - 'via w.macfarquhar-origins-of-the-cultural III, 220 n.59: 1, 2'
-    tags: [polity:prc, vis:only:prc]
+    tags: [polity:prc, vis:only:prc, a:place:anhui]
   - id: cal.1962-07.china-leadership-3
     when: July
     date: 1962-07
@@ -7466,7 +7476,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 266: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 266 n.26: all'
         - 'w.qian-xiangli-lishi-de-bianju 204: all'
-    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:tian-jiaying]
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:tian-jiaying, a:place:hebei, a:place:handan]
   - id: cal.1962-07.china-leadership-7
     when: July
     date: 1962-07
@@ -7530,7 +7540,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 272: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 272 n.62a: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 272 n.62b: all'
-    tags: [polity:prc, vis:only:prc, name:deng-xiaoping, name:peng-zhen, name:wang-jiaxiang]
+    tags: [polity:prc, vis:only:prc, name:deng-xiaoping, name:peng-zhen, name:wang-jiaxiang, a:place:peking, a:place:moscow]
   - id: cal.1962-07.south-asia
     when: July
     date: 1962-07
@@ -7549,7 +7559,7 @@ entries:
         - 'w.jian-zhou-enlai 478: ?'
         - 'via x.1962-07-13.pan-zili-farewell-conversation-nehru: ?'
         - 'via x.1962-07-16.foreign-ministry-to-pan-zili-revised-by-zhou: ?'
-    tags: [polity:in, polity:prc, vis:only:in+prc, name:nehru-jawaharlal, name:pan-zili]
+    tags: [polity:in, polity:prc, vis:only:in+prc, name:nehru-jawaharlal, name:pan-zili, a:place:new-delhi, a:polity:in]
   - id: cal.1962-07.south-asia-3
     when: July
     date: 1962-07
@@ -7562,7 +7572,7 @@ entries:
       rows:
         - 'w.macfarquhar-origins-of-the-cultural III, 300–01: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 301 n.23: all'
-    tags: [polity:in, name:thimayya-k-s]
+    tags: [polity:in, name:thimayya-k-s, a:polity:in, a:polity:prc]
   - id: cal.1962-07.south-asia-4
     when: July
     date: 1962-07
@@ -7577,7 +7587,7 @@ entries:
         - 'w.macfarquhar-origins-of-the-cultural III, 301–02: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 302 n.31a: all'
         - 'via w.macfarquhar-origins-of-the-cultural III, 302 n.31b: all'
-    tags: [polity:ussr, polity:in, name:mikoyan-anastas]
+    tags: [polity:ussr, polity:in, name:mikoyan-anastas, a:place:new-delhi]
   - id: cal.1962-07-31.china-leadership-2
     when: July 31
     date: '1962-07-31'
@@ -7637,7 +7647,7 @@ entries:
       c: 2a32934a
       rows:
         - 'w.yang-shangkun-riji II, 200: all'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:place:beidaihe]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-31.china-leadership-5
     when: July 31
@@ -7651,7 +7661,7 @@ entries:
       c: eb3b08a8
       rows:
         - 'w.yang-shangkun-riji II, 200: all'
-    tags: [polity:prc, vis:only:prc, name:yang-shangkun]
+    tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:beidaihe]
     time_zone: Asia/Shanghai
   - id: cal.1962-07-31.china-leadership-6
     when: July 31
@@ -7666,7 +7676,7 @@ entries:
         - 'w.jian-zhou-enlai 468: ?'
         - 'w.chen-yun-nianpu-xiuding III, 137: ?'
         - 'w.jin-chongji-chen-yun-zhuan III, 1334–35: ?'
-    tags: [polity:prc, name:mao-zedong, name:chen-yun, name:deng-xiaoping, vis:only:prc]
+    tags: [polity:prc, name:mao-zedong, name:chen-yun, name:deng-xiaoping, vis:only:prc, a:place:beidaihe]
   - id: cal.1962-07-31.china-leadership-7
     when: July 31
     date: '1962-07-31'
@@ -7679,7 +7689,7 @@ entries:
       c: 2ea1422a
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1719–1720: all'
-    tags: [polity:prc, name:deng-xiaoping, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:lin-biao, name:peng-zhen, vis:only:prc]
+    tags: [polity:prc, name:deng-xiaoping, name:mao-zedong, name:liu-shaoqi, name:zhou-enlai, name:zhu-de, name:lin-biao, name:peng-zhen, vis:only:prc, a:place:beidaihe]
   - id: cal.1962-07.china-leadership-12
     when: July
     date: 1962-07
@@ -7692,7 +7702,7 @@ entries:
       rows:
         - 'w.dikotter-maos-great-famine 206: all'
         - 'via w.dikotter-maos-great-famine 206 n.41: all'
-    tags: [polity:prc]
+    tags: [polity:prc, a:place:tianjin]
   - id: cal.1962-07.china-leadership-13
     when: July, after the 9th
     date: 1962-07
@@ -7708,7 +7718,7 @@ entries:
         - 'via w.yang-jisheng-mubei II, 1127 n.33: all'
         - 'w.yang-jisheng-tiandi-fanfu I, 75: ?'
         - 'w.qian-xiangli-lishi-de-bianju 266: ?'
-    tags: [polity:prc, vis:only:prc, name:mao-zedong, ok:fields-place]
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, ok:fields-place, a:place:moscow]
   - id: cal.1962-07.vietnam-hanoi
     when: July
     date: 1962-07
@@ -7736,7 +7746,7 @@ entries:
       - cal.1962-07-31.china-leadership-8
     c: Chen Yi 陈毅 and Luo Ruiqing 罗瑞卿 receive the PLA's special-class combat heroes at the evening, among them Zhi Shunyi 郅顺义, comrade of the late Dong Cunrui 董存瑞, and Zhang Jihui 张积慧, air hero of the Volunteers, and representatives of the "four-good" companies and "five-good" soldiers.
     n: '[[w.chen-yi-nianpu]], 927. The nianpu prints 郅顺义 ([[w.chen-yi-nianpu]], 927); the line had 郭顺义. The words: 晚上 (927). The order: after [[cal.1962-07-31.china-leadership-8]], the printed order alone ([[w.chen-yi-nianpu]], 927, its order on the page). Names: Chen Yi, Luo Ruiqing.'
-    tags: [polity:prc, name:chen-yi, name:luo-ruiqing, ok:fields-place]
+    tags: [polity:prc, name:chen-yi, name:luo-ruiqing, ok:fields-place, a:place:shunyi]
     time_range:
       - 1962-07-31T11:00Z
       - 1962-07-31T14:00Z
@@ -7761,7 +7771,7 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 75: all'
         - 'via w.yang-jisheng-tiandi-fanfu I, 75 n.82: all'
-    tags: [polity:prc, vis:only:prc, ok:fields-place, name:wang-jiaxiang]
+    tags: [polity:prc, vis:only:prc, ok:fields-place, name:wang-jiaxiang, a:place:moscow]
   - id: cal.1962-07.laos
     when: July, after the 11th
     date: 1962-07
@@ -7770,7 +7780,7 @@ entries:
     also: [soviet-union]
     c: 'Khrushchev to Kennedy, privately: the troops'' withdrawal from Thailand would mean a great deal to him.'
     n: '[[w.guan-vietnamese-communists-relations-with]], 227 (by Beschloss). Made public: 1991 ([[w.beschloss-crisis-years]]). To check: [[w.beschloss-crisis-years]], 398 (cited by [[w.guan-vietnamese-communists-relations-with]], 227 n.106). See [[cal.1962-07-11.laos]]. Names: Khrushchev, Kennedy. Check: the day.'
-    tags: [polity:ussr, polity:us, name:khrushchev-nikita-s, name:kennedy-john-f, vis:only:us+ussr, ok:fields-place]
+    tags: [polity:ussr, polity:us, name:khrushchev-nikita-s, name:kennedy-john-f, vis:only:us+ussr, ok:fields-place, a:polity:th]
   - id: cal.1962-07-31.china-leadership-10
     when: July 31
     date: '1962-07-31'
@@ -7783,7 +7793,7 @@ entries:
       rows:
         - 'w.dikotter-maos-great-famine 142: all'
         - 'via w.dikotter-maos-great-famine 142 n.60: all'
-    tags: [polity:prc, vis:only:prc]
+    tags: [polity:prc, vis:only:prc, a:place:peking]
   - id: cal.1962-07-31.china-leadership-11
     when: July 31
     date: '1962-07-31'
@@ -7799,7 +7809,7 @@ entries:
     thread: china-leadership
     c: Wujiahuayuan 吴家花园, Peking 北京, in the heaviest rain the Peking 北京 region has seen since 1949. Before dawn one day Peng Dehuai 彭德怀 runs through the rain to the villager Lu Xing's 卢兴 house, whose two old rooms leak badly, and urges the family to stay with him; they will not, and he has the guards bring reed mats and goes up to cover the roof. He goes house to house, brings the families in danger into Wujiahuayuan, and hands each of them a bowl of ginger soup.
     n: '[[w.peng-dehuai-nianpu]], 775. Names: Peng Dehuai.'
-    tags: [polity:prc, name:peng-dehuai, ok:fields-time]
+    tags: [polity:prc, name:peng-dehuai, ok:fields-time, a:place:peking]
   - id: cal.1962-07.china-leadership-17
     when: July, early (probably)
     date: 1962-07
@@ -7831,7 +7841,7 @@ entries:
     thread: china-mao
     c: At Zhongnanhai Mao Zedong 毛澤東, pointing at the Zhejiang 浙江 provincial committee's secretary, says Zhejiang has produced "two and a half go-it-alone theorists".
     n: '[[w.qian-xiangli-lishi-de-bianju]], 186. Names: Mao Zedong. Check: the day and the secretary''s name; the book gives neither and puts it just after the fee.'
-    tags: [polity:prc, vis:only:prc, name:mao-zedong]
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, a:place:zhejiang]
   - id: cal.1962-07.china-agriculture
     when: July
     date: 1962-07
@@ -7839,7 +7849,7 @@ entries:
     thread: china-agriculture
     c: The North China Bureau 華北局 holds its rural work forum 農村工作座談會 at Beidaihe 北戴河.
     n: '[[w.qian-xiangli-lishi-de-bianju]], 193. See [[cal.1962-07.china-leadership-4]]. Check: the opening day; the book gives July only.'
-    tags: [polity:prc, ok:fields-at]
+    tags: [polity:prc, ok:fields-at, a:polity:prc, a:place:beidaihe]
   - id: cal.1962-07.china-agriculture-2
     when: July, before the forum
     date: 1962-07
@@ -7847,7 +7857,7 @@ entries:
     thread: china-agriculture
     c: Preparing his materials for the North China Bureau's forum, Hu Kaiming 胡開明 hears from his wife Li Kelin 李克林 that if small-group accounting can be done in industry it can be done in farming, and that after decades of revolution, with Mao's "five fears not" (not fearing dismissal, expulsion from the Party, divorce, jail or beheading), there is nothing to fear. Hu agrees.
     n: '[[w.qian-xiangli-lishi-de-bianju]], 193 and n.20. Made public: [[w.wenping-zhenli-yu-mingyun-truth]] (1995), cited by [[w.qian-xiangli-lishi-de-bianju]], 193 n.20. To check: [[w.wenping-zhenli-yu-mingyun-truth]], 194 (cited by [[w.qian-xiangli-lishi-de-bianju]], 193 n.20). See [[cal.1962-07.china-agriculture]]. Names: Hu Kaiming, Li Kelin. Check: the day and the place.'
-    tags: [polity:prc, vis:only:prc, name:hu-kaiming, ok:fields-place, name:li-kelin]
+    tags: [polity:prc, vis:only:prc, name:hu-kaiming, ok:fields-place, name:li-kelin, a:polity:prc]
   - id: cal.1962-07.china-agriculture-3
     when: July
     date: 1962-07
@@ -7871,7 +7881,7 @@ entries:
     thread: china-leadership
     c: Deng Xiaoping 鄧小平, as Mao Zedong 毛澤東 has just got back to Peking, sends him Peng Dehuai's 彭德懷 letter of 80,000 characters, which Yang Shangkun 楊尚昆 had passed to him. He reports it to Liu Shaoqi 劉少奇 and Zhou Enlai 周恩來 and asks whether Peng's case should be screened and dealt with. Liu and Zhou give no view.
     n: '[[w.qian-xiangli-lishi-de-bianju]], 270. Made public: [[w.qian-xiangli-lishi-de-bianju]], 270 (2008). See [[cal.1962-06-16.china-leadership-2]]. Names: Deng Xiaoping, Mao Zedong, Peng Dehuai, Yang Shangkun, Liu Shaoqi, Zhou Enlai. Check: the day; the book says only "just back in Peking", and Mao''s return is July 6 or July 9 on other pages.'
-    tags: [polity:prc, vis:only:prc, name:deng-xiaoping, name:mao-zedong, name:peng-dehuai, name:yang-shangkun, name:liu-shaoqi, name:zhou-enlai, ok:fields-at]
+    tags: [polity:prc, vis:only:prc, name:deng-xiaoping, name:mao-zedong, name:peng-dehuai, name:yang-shangkun, name:liu-shaoqi, name:zhou-enlai, ok:fields-at, a:place:peking]
   - id: cal.1962-07.china-leadership-19
     when: July
     date: 1962-07
@@ -7880,7 +7890,7 @@ entries:
     thread: china-leadership
     c: At a meeting of leaders, Liu Shaoqi 劉少奇 and Zhou Enlai 周恩來 speak to Mao Zedong 毛澤東 of Peng Dehuai's 彭德懷 case. Mao, displeased, says he has read the "vast 80,000-character letter" and has asked the Central Committee General Office to print it, a copy for each Politburo member in Peking. Liu and Zhou say no more.
     n: '[[w.qian-xiangli-lishi-de-bianju]], 270–71. Made public: [[w.qian-xiangli-lishi-de-bianju]], 270–71 (2008). See [[cal.1962-07.china-leadership-18]]. Names: Liu Shaoqi, Zhou Enlai, Mao Zedong, Peng Dehuai. Check: the day and the place; the book says "at a meeting of leaders".'
-    tags: [polity:prc, vis:only:prc, name:liu-shaoqi, name:zhou-enlai, name:mao-zedong, name:peng-dehuai, ok:fields-at]
+    tags: [polity:prc, vis:only:prc, name:liu-shaoqi, name:zhou-enlai, name:mao-zedong, name:peng-dehuai, ok:fields-at, a:place:peking]
   - id: cal.1962-07.china-propaganda-2
     when: July
     date: 1962-07
@@ -7897,4 +7907,4 @@ entries:
     also: [soviet-union]
     c: The World Peace Council moves to give the Chinese delegation to the Moscow disarmament congress a gold medal.
     n: '[[w.qian-xiangli-lishi-de-bianju]], 264. See [[cal.1962-07-09.china]]. Check: the day, and whether the medal was given; the book says only that the Council proposed it, after Mao Dun''s speech.'
-    tags: [polity:prc, vis:only:prc, ok:fields-at, ok:fields-place]
+    tags: [polity:prc, vis:only:prc, ok:fields-at, ok:fields-place, a:place:moscow]
