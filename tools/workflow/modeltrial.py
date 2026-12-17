@@ -1,6 +1,6 @@
-"""STYLE: the model trials' runs (work/proposals/model-trials.md, sections 3 and 8, with the owner's change of Dec.
-16, 2026: shared readers): a git worktree for each reading and each audit, the agents' prompts, and the work saved
-after each.
+"""STYLE: the model trials' runs (work/proposals/model-trials.md, sections 3 and 8, with the owner's ruling of Dec.
+16, 2026: separate readers, with a cross-audit on one list): a git worktree for each reading and each audit, the
+agents' prompts, and the work saved after each.
 
     python3 tools/workflow/modeltrial.py base [COMMIT]          record the commit every tree starts from (default HEAD)
     python3 tools/workflow/modeltrial.py plan                   every run, its model, its arm and its tree
@@ -12,27 +12,27 @@ after each.
     python3 tools/workflow/modeltrial.py drop R LIST [A]        remove the tree (after `save`)
     python3 tools/workflow/modeltrial.py status                 every run: tree, saved
 
-1. The readers (READERS): h (Haiku) and s (Sonnet) on each of the three lists; h2 (Haiku) and s2 (Sonnet) a second
-   time on one list (REPEAT_LIST), to show how far two runs of one model differ. Each patch of h and s is audited
-   twice, apart: by Sonnet and by Opus (AUDITS); s2's by Opus alone (the baseline's repeat); h2's is not audited.
-2. The arms the report compares (ARMS): hs (Haiku reads, Sonnet audits), ho (Haiku, Opus), ss (Sonnet, Sonnet), so
-   (Sonnet, Opus: the baseline), so2 (the baseline's repeat).
-3. No agent sees a model's name. A reader's tree, patch and prompt carry its code (RCODES), a letter that says
-   nothing of the model; an audit's tree adds the audit's code (ACODES). The table of codes is
+1. The arms (READERS, keyed by arm, each with its reader's model): hs (Haiku reads, Sonnet audits), ho (Haiku,
+   Opus), ss (Sonnet, Sonnet), so (Sonnet, Opus: the baseline), each with a reader of its own on every list
+   (LISTS); so2, the baseline's repeat, on one list (REPEAT_LIST). Each reader's patch is audited by its arm's
+   auditor (AUDIT_MODEL); on one list (CROSS_LIST) the baseline's reader patch, as it stood before its audit, is audited
+   a second time, apart, by Sonnet (the cross-audit: the two auditors on the same patch).
+2. No agent sees a model's name. A reader's tree, patch and prompt carry its arm's code (RCODES), a letter that
+   says nothing of the models; an audit's tree adds the audit's code (ACODES). The table of codes is
    notes/model-trial/arms.tsv, outside every tree.
-4. Every tree starts from the same commit (notes/model-trial/base.txt), with its own inbox/, ledger
+3. Every tree starts from the same commit (notes/model-trial/base.txt), with its own inbox/, ledger
    (inbox/new-entries.tsv), people register and book-checks, so no run sees another's work (`./bib dupes` and the
    ledger read only their own tree). An audit's tree is the base with the reader's saved work applied (its
-   tree.diff), so the two audits of one patch start from the same files.
-5. The prompt is the role brief, whole, from the base commit, and the assignment in the brief's own fixed form
+   tree.diff), so both audits of the cross-audited patch start from the same files.
+4. The prompt is the role brief, whole, from the base commit, and the assignment in the brief's own fixed form
    (S12). The auditor's assignment is the same for every audit but for the codes and the paths; it never names the
    reader's model.
-6. The reader's report, its last message to the session, goes into its tree as notes/book-checks/report-<name>.md
+5. The reader's report, its last message to the session, goes into its tree as notes/book-checks/report-<name>.md
    (`report`), before `save`; the auditor's assignment names it.
-7. `save` copies the patch, the book-check file, the report, the witnesses, the audit note (for an audit) and the
+6. `save` copies the patch, the book-check file, the report, the witnesses, the audit note (for an audit) and the
    tree's whole diff against the base (new files included) to notes/model-trial/<R>/<LIST>/reader/ or .../audit-<A>/.
    A run already saved is not overwritten. A reader is saved before any audit of it begins.
-8. `blind` prints each line of the reader's patch, book-check, report and witnesses that names a model (Haiku,
+7. `blind` prints each line of the reader's patch, book-check, report and witnesses that names a model (Haiku,
    Sonnet, Opus), so the session can strike the word before the reader is saved; nothing else is changed.
 """
 import csv
@@ -52,12 +52,11 @@ DATE = "2026-12-16"  # the date in the patches' names: the night the trials run,
 
 LISTS = ["2", "5", "8"]
 REPEAT_LIST = "5"
-READERS = {"h": "haiku", "s": "sonnet", "h2": "haiku", "s2": "sonnet"}
-RCODES = {"h": "k", "s": "v", "h2": "m", "s2": "w"}
-AUDITS = {"h": ["sonnet", "opus"], "s": ["sonnet", "opus"], "h2": [], "s2": ["opus"]}
+CROSS_LIST = "5"
+READERS = {"hs": "haiku", "ho": "haiku", "ss": "sonnet", "so": "sonnet", "so2": "sonnet"}
+RCODES = {"hs": "k", "ho": "m", "ss": "r", "so": "v", "so2": "w"}
+AUDIT_MODEL = {"hs": "sonnet", "ho": "opus", "ss": "sonnet", "so": "opus", "so2": "opus"}
 ACODES = {"sonnet": "x", "opus": "y"}
-ARMS = {"hs": ("h", "sonnet"), "ho": ("h", "opus"), "ss": ("s", "sonnet"), "so": ("s", "opus"),
-        "so2": ("s2", "opus")}
 MODEL_WORDS = re.compile(r"\b(haiku|sonnet|opus)\b", re.I)
 
 
@@ -65,12 +64,20 @@ def lists_of(r):
     return [REPEAT_LIST] if r.endswith("2") else LISTS
 
 
+def audits(r, lst):
+    """The audit models of reader r's patch on list lst."""
+    out = [AUDIT_MODEL[r]]
+    if r == "so" and str(lst) == CROSS_LIST:
+        out.append("sonnet")
+    return out
+
+
 def check(r, lst, a=None):
     if r not in READERS:
         sys.exit("no such reader: %s (one of %s)" % (r, ", ".join(READERS)))
     if str(lst) not in lists_of(r):
         sys.exit("reader %s does not read list %s" % (r, lst))
-    if a is not None and a not in AUDITS[r]:
+    if a is not None and a not in audits(r, lst):
         sys.exit("reader %s's patch has no %s audit" % (r, a))
 
 
@@ -130,13 +137,13 @@ def runs():
     for r in READERS:
         for lst in lists_of(r):
             out.append((r, lst, None, READERS[r], tree(r, lst)))
-            for a in AUDITS[r]:
+            for a in audits(r, lst):
                 out.append((r, lst, a, a, tree(r, lst, a)))
     return out
 
 
 def arm_of(r, a):
-    return next((k for k, v in ARMS.items() if v == (r, a)), "-")
+    return r if a == AUDIT_MODEL[r] else "%s-cross-%s" % (r, a)
 
 
 def write_arms():

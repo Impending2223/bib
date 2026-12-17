@@ -4,9 +4,9 @@ The working record of the trials of `work/proposals/model-trials.md`, run by the
 
 ## The readers, the audits and the arms
 
-On the owner's ruling of Dec. 16, 2026 (shared readers, on the designer's advice), each list has one Haiku reader and one Sonnet reader, and each of their patches is copied and audited twice, apart: once by Sonnet and once by Opus. On one list (list 5) a second Haiku reader and a second Sonnet reader run as well; the second Sonnet reader's patch is audited by Opus (the baseline's repeat), the second Haiku reader's is not audited. That is 8 readers and 13 audits (`python3 tools/workflow/modeltrial.py plan`).
+The owner first chose shared readers (Dec. 16, about 4:05 p.m., to this session: `rules/owner-words/2026-12.md`, "shared readers"), then ruled, later and to the designer's session ("Workflow efficiency trials", about 4:18 p.m.; recorded on its branch): "separate readers, with the cross-audit on one list. do pass it back to the other session." The later ruling stands. So each arm has a reader of its own on each list, audited by the arm's auditor: Haiku and Sonnet each read every list twice. The baseline runs a second time on list 5. On list 5 too, the baseline's reader patch, as it stood before its audit, is audited a second time, apart, by Sonnet: one direct comparison of the two auditors on the same patch. That is 13 readers and 14 audits (`python3 tools/workflow/modeltrial.py plan`). List 5 for the repeat and the cross-audit is the session's choice: the smallest of the three lists.
 
-The arms the report compares: Haiku read and Sonnet audit; Haiku and Opus; Sonnet and Sonnet; Sonnet and Opus, the baseline; and the baseline's repeat. Every run has a one-letter code that says nothing of the models; agents see only the codes. The table of codes is `arms.tsv` here, outside every agent's tree.
+The arms the report compares: Haiku read and Sonnet audit; Haiku and Opus; Sonnet and Sonnet; Sonnet and Opus, the baseline; the baseline's repeat; and the cross-audit. Every run has a one-letter code that says nothing of the models; agents see only the codes. The table of codes is `arms.tsv` here, outside every agent's tree.
 
 The lists: September's 275 survey documents cut by `tools/daybook/frus_lists.py 1961-09 9` into nine lists of whole days (`notes/frus-reading/1961-09-1.tsv` to `-9.tsv`). The trials read lists 2 (Sept. 6-8, 28 documents), 5 (Sept. 15-16, 25) and 8 (Sept. 26-28, 31): 84 documents, one list in each third of the month, near trial A's size. The designer chose them, on the owner's word that its answer be taken. The other six lists stay for the trials that follow.
 
@@ -24,7 +24,7 @@ No patch is merged. At most four agents run at a time, after one Haiku reader on
 
 ## The order
 
-1. The Haiku test: the Haiku reader of list 5, alone. If its patch cannot pass `./bib patch-check`, the session stops and reports.
+1. The Haiku test: one Haiku reader on list 5 (the first arm's), alone. If its patch cannot pass `./bib patch-check`, the session stops and reports.
 2. The other readers, then the audits as their readers are saved, four agents at a time.
 3. The reference (section 4): scripts, agreement, two judges, the owner's questionnaire (a page), the one-in-five search.
 4. The six scripts of section 6 on the saved reader patches; the three self-marking versions, Haiku and Sonnet readers alone.

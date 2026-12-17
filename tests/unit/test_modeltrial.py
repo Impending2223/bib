@@ -38,20 +38,21 @@ def test_the_plan():
     rs = mt.runs()
     readers = [x for x in rs if x[2] is None]
     audits = [x for x in rs if x[2]]
-    assert len(readers) == 8 and len(audits) == 13
+    assert len(readers) == 13 and len(audits) == 14
     arms = {mt.arm_of(r, a) for r, _, a, _, _ in audits}
-    assert arms == {"hs", "ho", "ss", "so", "so2"}
+    assert arms == {"hs", "ho", "ss", "so", "so2", "so-cross-sonnet"}
+    assert [(r, lst) for r, lst, a, _, _ in audits if mt.arm_of(r, a) == "so-cross-sonnet"] == [("so", "5")]
     assert all(t.startswith(mt.TRIALS) for *_, t in rs)
 
 
 def test_names_carry_only_codes():
-    assert mt.name("h", 2) == "frus-1961-09-2-k"
-    assert mt.patch_rel("s", 5) == "inbox/2026-12-16-frus-1961-09-5-v.yaml"
-    assert mt.tree("s", "5", "opus").endswith("/v-5-y")
+    assert mt.name("hs", 2) == "frus-1961-09-2-k"
+    assert mt.patch_rel("so", 5) == "inbox/2026-12-16-frus-1961-09-5-v.yaml"
+    assert mt.tree("so", "5", "opus").endswith("/v-5-y")
 
 
 def test_reader_prompt_is_brief_and_fixed_form(setup):
-    p = mt.prompt("h", "2")
+    p = mt.prompt("hs", "2")
     assert p.startswith("# Reader")
     assert "Rule C1 of `rules/content.md`, whole" in p
     tail = p.split("## Assignment", 1)[1]
@@ -69,19 +70,20 @@ def test_auditor_prompt_same_for_every_audit_but_codes(setup):
         t = re.sub(r"frus-1961-09-5-[a-z]\b", "NAME", t)
         norm.add(t)
         assert not mt.MODEL_WORDS.search(t.split("## Assignment", 1)[1])
-    assert len(texts) == 5 and len(norm) == 1
+    assert len(texts) == 6 and len(norm) == 1
     assert re.findall(r"^- (\w[\w ]*):", texts[0].split("## Assignment", 1)[1], re.M) == [
         "Patch", "Sources", "Others at work"]
 
 
 def test_unknown_runs_refused():
     with pytest.raises(SystemExit):
-        mt.check("h2", "2")
+        mt.check("so2", "2")
     with pytest.raises(SystemExit):
-        mt.check("h2", "5", "opus")
+        mt.check("hs", "5", "opus")
     with pytest.raises(SystemExit):
-        mt.check("s2", "5", "sonnet")
-    mt.check("s2", "5", "opus")
+        mt.check("so", "2", "sonnet")
+    mt.check("so", "5", "sonnet")
+    mt.check("so2", "5", "opus")
 
 
 def test_model_words():
@@ -90,29 +92,26 @@ def test_model_words():
 
 
 def test_reader_to_audit_round_trip(setup):
-    mt.cmd_setup("h2", "5")
-    t = mt.tree("h2", "5")
-    p = os.path.join(t, mt.patch_rel("h2", "5"))
+    mt.cmd_setup("so2", "5")
+    t = mt.tree("so2", "5")
+    p = os.path.join(t, mt.patch_rel("so2", "5"))
     with open(p, "w") as f:
         f.write("patch: x\nby: a reader by Haiku\nops: []\n")
     assert mt.MODEL_WORDS.search(open(p).read())
-    mt.cmd_save("h2", "5")
-    d = mt.saved("h2", "5")
+    mt.cmd_save("so2", "5")
+    d = mt.saved("so2", "5")
     assert os.path.exists(os.path.join(d, os.path.basename(p)))
     assert "a reader by Haiku" in open(os.path.join(d, "tree.diff")).read()
     with pytest.raises(SystemExit):
-        mt.cmd_save("h2", "5")
-    # an audit tree is the base with the reader's work applied (AUDITS forbids h2's audit; patch the table here)
-    mt.AUDITS["h2"] = ["opus"]
+        mt.cmd_save("so2", "5")
     try:
-        mt.cmd_setup("h2", "5", "opus")
-        ta = mt.tree("h2", "5", "opus")
-        assert open(os.path.join(ta, mt.patch_rel("h2", "5"))).read() == open(p).read()
+        mt.cmd_setup("so2", "5", "opus")
+        ta = mt.tree("so2", "5", "opus")
+        assert open(os.path.join(ta, mt.patch_rel("so2", "5"))).read() == open(p).read()
         for a in (None, "opus"):
             if a:
-                mt.cmd_save("h2", "5", a)
-            mt.cmd_drop("h2", "5", a)
+                mt.cmd_save("so2", "5", a)
+            mt.cmd_drop("so2", "5", a)
     finally:
-        mt.AUDITS["h2"] = []
         subprocess.run(["git", "worktree", "prune"], cwd=mt.ROOT)
     assert not os.path.exists(t)
