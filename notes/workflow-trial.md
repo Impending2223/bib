@@ -88,9 +88,9 @@ On the owner's word ("run the Haiku test"), ten Haiku jobs read the 731 flags th
 - The 7 duplicates the old flag raised (the Opus comparison's): Haiku called 4 the same (South Tyrol; the Mexico conference; the Lumumba reports of Feb. 8 and of Feb. 9, one of the two pairs). It called 3 distinct: tax-sparing (two entries from one document, the clearest pair), the Committee of Principals, and the other Lumumba pair of Feb. 9.
 - The 6 sitting items the comparison found: 2 were among the flags (two Congo items of Feb. 6); Haiku called both distinct.
 - Its other 71 "same" and 62 "part": 70 and 61 of them cite one FRUS document in both entries. A sample read by the session is nearly all a report beside the act it reports, or a summary line beside an entry for one of its items: distinct by C6 and C7. A few are summaries that repeat another entry's act. None was checked one by one.
-- Cost: 12.0 million weighted Haiku tokens, 323 tool calls; at list prices about $1.20 (cache reads taken at a tenth of input, a price not checked). The Opus comparison, on the same entries by days, about $12.50.
+- Cost: 12.0 million weighted Haiku tokens, 323 tool calls. At list prices, by `tools/workflow/usage.py` as corrected on Dec. 16 (each request priced by its model; Haiku's price five times higher on a request whose prompt is over 100,000 tokens, which most of these were), $5.22. The first figure given here, about $1.20, left out that step and was wrong. The Opus comparison, on the same entries by days, $12.47.
 
-So Haiku is about a tenth of the cost. Its three "misses" are not duplicates by the rules (below); it did miss both sitting items among the flags, and its 137 other calls would all need reading.
+So Haiku cost about two-fifths of the Opus comparison, not a tenth as first written. Its three "misses" are not duplicates by the rules (below); it did miss both sitting items among the flags, and its 137 other calls would all need reading.
 
 ### The trial's duplicates rescored by the rules (Dec. 16)
 
@@ -117,7 +117,26 @@ On the owner's word ("do these new trials now: the revised question on the Haiku
 - The three sitting items missed are Hammarskjöld's words in his talk with Stevenson; the lines do not say they were said in the talk, and only the telegram shows it.
 - The Principals pair was again called distinct: the job compared the two entries' main acts and did not see the clause.
 - The 298 raised among the 2,614: not checked. The Opus comparison looked for duplicates and sitting items, not for repeated clauses, so some of the 154 `told` may be real faults; the jobs also noted six possible duplicates outside their pairs (`notes/leftovers/merge-followups-2026-12.md`).
-- Cost: 20.6 million weighted Haiku tokens, 494 tool calls; at list prices about $2.10 (cache reads taken at a tenth of input).
+- Cost: 20.6 million weighted Haiku tokens, 494 tool calls; $9.28 at list prices by the corrected script (first given as about $2.10, without Haiku's price step).
+
+## The matching-pass test, third question (Dec. 16, evening)
+
+The same 2,777 pairs, the same sheets, Haiku again (`notes/workflow-trial/match/q3-1.tsv` to `q3-10.tsv`), with the question refined as the second test's results suggested. `part` now also takes two items of one sitting, meeting, talk, call or news conference entered apart; the job reads every sentence and clause of each line; minutes and a memorandum of conversation count as the meeting, and a report or debrief made afterwards to others as an act of its own (C8, the owner's word of Dec. 16); and the job may not look the entries up in the tree, which has changed since the sheets were made (the second test did not forbid it, and a joined entry's alias would have shown the answer). Scored on a key with Burke's debrief pair (2670) labelled distinct, as the owner ruled (`key3.tsv`; `python3 tools/workflow/matchtest.py score notes/workflow-trial/match/key3.tsv notes/workflow-trial/match/q3-*.tsv`).
+
+| Label | Pairs | Raised, third question | Raised, second question (same key) |
+|---|---|---|---|
+| Joined as one act (same) | 152 | 148 | 127 |
+| Items of a sitting (part) | 6 | 5 | 3 |
+| One act told in another (told) | 1 | 0 | 0 |
+| Passed by the Opus comparison as distinct | 2,615 | 843 (32%): part 541, told 177, unsure 96, same 29 | 298 (11%) |
+
+- The joined pairs it passed as distinct: 4 of 152, against 25. Pair 6, two Bundy cables to Lodge of Oct. 29, 1963 ("different times... different content"); pair 190, two calls at 4:32 p.m. on Aug. 25, 1964 ("different conversations"); pair 1284, an NSC meeting and the note announcing its draft (Dec. 8, 1960); pair 1292, two Saigon entries of July 14, 1968. Each was joined by a reader or audit; whether each join was right under C7 and C8 has not been checked, and the owner's ruling of Dec. 16 on the three Haiku "misses" shows that a join is not always right.
+- Pair 641 (Achilles's memo of his talk with Dillon, and the talk), missed by the second question, is now raised as `same`, as the new C8 has it. Burke's debrief (2670) is called distinct, as ruled.
+- Still missed: the congo-7 talk items (1063) and the Principals pair (1392), both as before.
+- The price of the gain is more false alarms. It raised 843 of the pairs the Opus comparison passed, nearly three times as many as before; 541 of them are `part`, most of them two items of one memorandum of conversation or one telegram. Some of these may be real (the Opus comparison looked for duplicates and sitting items, not for every item of a memorandum), but none has been checked.
+- Cost: $7.73 at list prices by the corrected script, 358 tool calls, 257 of 354 requests over Haiku's 100,000-token step.
+
+So the third question catches 97% of the joined pairs (148 of 152) where the second caught 84%, at the cost of a second reader having about 1,000 pairs to read in place of about 430.
 
 ## Left to do
 
