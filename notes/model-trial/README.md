@@ -39,3 +39,17 @@ For the queue, not for the trial; nothing here was changed.
   entry by the document. Every arm reads it, so the reference will show how each took it.
 - Three readers of list 5 found FRUS XX, doc. 116 placing the Hammarskjöld crash on Sept. 17, against
   `cal.1961-09-18.congo`; each left a Check.
+
+### The lean agent type (Dec. 16, 2026)
+
+At the owner's word, `.claude/agents/lean.md` gives an agent only Read, Write, Edit, Bash, Grep, Glob and the Drive search tool. It was measured in a fresh Sonnet session started from this branch. Two Haiku subagents had the same one-line task. The first request's prompt was 11,344 tokens for `lean` and 71,276 for `general-purpose`, all of it cache. The test cost $0.29.
+
+Repricing three finished Haiku readers with 59,932 tokens taken off every request (an estimate: their own reading held the same):
+
+| Reader | Cost | Requests over the step | Lean cost | Lean requests over the step |
+|---|---|---|---|---|
+| ho/5 | $1.33 | 65 of 87 | $1.05 | 51 |
+| hs/2 | $1.20 | 48 of 59 | $0.99 | 42 |
+| ho/2 | $0.64 | 40 of 46 | $0.44 | 28 |
+
+Most requests still pass the 100,000-token step, because a reader's own reading fills its context; staying under it would take shorter runs as well. The trial's arms keep `general-purpose`, so that they stay comparable.
