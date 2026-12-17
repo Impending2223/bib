@@ -29,8 +29,8 @@ agents' prompts, and the work saved after each.
    reader's model.
 5. The reader's report, its last message to the session, goes into its tree as notes/book-checks/report-<name>.md
    (`report`), before `save`; the auditor's assignment names it.
-6. `save` copies the patch, the book-check file, the report, the witnesses, the audit note (for an audit) and the
-   tree's whole diff against the base (new files included) to notes/model-trial/<R>/<LIST>/reader/ or .../audit-<A>/.
+6. `save` copies the patch, the book-check file, the report, the witnesses (to witnesses/), the audit note (for an
+   audit) and the tree's whole diff against the base (new files included) to notes/model-trial/<R>/<LIST>/reader/ or .../audit-<A>/.
    A run already saved is not overwritten. A reader is saved before any audit of it begins.
 7. `blind` prints each line of the reader's patch, book-check, report and witnesses that names a model (Haiku,
    Sonnet, Opus), so the session can strike the word before the reader is saved; nothing else is changed.
@@ -247,13 +247,18 @@ def cmd_save(r, lst, a=None):
     if not os.path.exists(os.path.join(t, patch_rel(r, lst))):
         sys.exit("no patch: %s" % os.path.join(t, patch_rel(r, lst)))
     os.makedirs(d)
-    files = [patch_rel(r, lst), bookcheck_rel(r, lst), report_rel(r, lst)] + witness_files(t, r, lst)
+    files = [patch_rel(r, lst), bookcheck_rel(r, lst), report_rel(r, lst)]
     if a:
         files.append(audit_rel(r, lst))
     for rel in files:
         s = os.path.join(t, rel)
         if os.path.exists(s):
             shutil.copy(s, os.path.join(d, os.path.basename(rel)))
+    for rel in witness_files(t, r, lst):  # its own folder: a witnesses file may bear the patch's name
+        s = os.path.join(t, rel)
+        if os.path.exists(s):
+            os.makedirs(os.path.join(d, "witnesses"), exist_ok=True)
+            shutil.copy(s, os.path.join(d, "witnesses", os.path.basename(rel)))
     git("add", "-A", cwd=t)
     with open(os.path.join(d, "tree.diff"), "w") as f:
         f.write(git("diff", "--cached", "--binary", base(), cwd=t))
