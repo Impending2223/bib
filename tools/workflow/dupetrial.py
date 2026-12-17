@@ -3,6 +3,7 @@ measures 1 and 3; the owner's order of Dec. 16, 2026). Reads only; writes only w
 
     python3 tools/workflow/dupetrial.py pairs WORKTREE PATCH LABEL >> PAIRS.tsv
     python3 tools/workflow/dupetrial.py sheets PAIRS.tsv OUTDIR PARTS
+    python3 tools/workflow/dupetrial.py judgesheets OUTDIR PARTS SAMPLE BATCH...
 
 1. pairs: in WORKTREE (its tree, inbox and ledger, as the arm saw them; the bib package is loaded from the
    worktree, with BIB_ROOT set to it), for each calendar entry PATCH adds: every entry `./bib dupes` keeps for it at
@@ -16,6 +17,14 @@ measures 1 and 3; the owner's order of Dec. 16, 2026). Reads only; writes only w
    and claim of a patch whose name holds TRIAL is taken out of the pool, and PATCH's own adds put back: a patch is
    measured against the tree, the other waiting patches, and itself. Pairs across two lists of one arm are not
    counted; the lists' spans do not meet.
+5. judgesheets OUTDIR PARTS SAMPLE BATCH...: the judges' sheets (README, measure 1, as amended Dec. 16): every pair
+   a screen sheet of BATCH (a name such as s1, read from notes/dupes-trial/screen/BATCH-*.tsv and key-BATCH.tsv) does not
+   call `distinct`, and SAMPLE pairs (seed 1961) drawn from all the batches' `distinct` pairs together. A pair with no
+   screen verdict is judged. Each entry is shown whole, with no id (ids are handed out by each arm, so one id names
+   different entries in different arms): its thread, its `when`, its `c`, and its whole note, each cut into lines of at
+   most WRAP characters (a reading tool cuts longer lines). Shuffled (seed 1961). OUTDIR/key.tsv: `jpair batch
+   screen_pair verdict drawn` (drawn: "raised" or "sample"). The entries are found from the key's label: the worktree
+   `.claude/worktrees/dup-<arm>` and the patch `notes/dupes-trial/patches/<label>.yaml`.
 2. Measure 3 is read from the pairs of a reader's patch: those with a score of 4 or over.
 3. sheets: every pair once by its two texts (a pair the audit left as the reader wrote it is judged once, for both
    stages), shuffled (seed 1961), cut into PARTS sheets of near-equal length, OUTDIR/part-<k>.txt; a pair a line
@@ -46,6 +55,7 @@ def patch_entries(worktree, patch):
     import glob
     import yaml
     out = {}
+    worktree = os.path.abspath(worktree)   # glob then gives absolute paths, which are opened as they are
     for p in sorted(glob.glob(os.path.join(worktree, "inbox", "*.yaml"))) + [patch]:
         try:
             d = yaml.safe_load(open(p if os.path.isabs(p) else os.path.join(worktree, p))) or {}
@@ -164,12 +174,87 @@ def sheets(pairs_path, outdir, parts):
     print(f"{len(rows)} pair rows, {len(groups)} pairs to judge, {parts} sheets in {outdir}")
 
 
+WRAP = 600
+SCREEN = os.path.join("notes", "dupes-trial", "screen")
+
+
+def verdicts(batch, root="."):
+    """{screen pair: verdict} of the screen's output files of BATCH."""
+    import glob
+    out = {}
+    for f in glob.glob(os.path.join(root, SCREEN, batch + "-*.tsv")):
+        for r in csv.reader(open(f), delimiter="\t"):
+            if len(r) >= 4 and r[0].isdigit():
+                out[int(r[0])] = r[3].strip().lower()
+    return out
+
+
+def choose(keyed, verdict, sample, seed=1961):
+    """STYLE 5: [(batch, pair, verdict, drawn)]: every pair not called distinct, and SAMPLE of the distinct ones."""
+    raised = [(b, p, verdict.get((b, p), ""), "raised") for b, p in keyed if verdict.get((b, p)) != "distinct"]
+    plain = [(b, p, "distinct", "sample") for b, p in keyed if verdict.get((b, p)) == "distinct"]
+    rng = random.Random(seed)
+    return raised + rng.sample(plain, min(sample, len(plain)))
+
+
+def block(tag, e):
+    import textwrap
+    one = lambda s: " ".join(str(s or "").split())
+    also = "+".join(str(t) for t in (e.get("also") or []))
+    out = [f"{tag} thread: " + str(e.get("thread") or "") + ("+" + also if also else ""), f"{tag} when: " + one(e.get("when"))]
+    for name, text in (("line", e.get("c")), ("note", e.get("n"))):
+        parts = textwrap.wrap(one(text), WRAP) or [""]
+        out += [f"{tag} {name}: " + parts[0]] + [f"{tag} {name} (cont.): " + t for t in parts[1:]]
+    return out
+
+
+def judgesheets(outdir, parts, sample, batches, root="."):
+    keyed, labels, verdict = [], {}, {}
+    for b in batches:
+        v = verdicts(b, root)
+        seen = set()
+        for r in csv.DictReader(open(os.path.join(root, SCREEN, f"key-{b}.tsv")), delimiter="\t"):
+            p = int(r["pair"])
+            labels.setdefault((b, p), (r["label"], r["a_id"], r["b_id"]))
+            if p not in seen:
+                seen.add(p)
+                keyed.append((b, p))
+                if p in v:
+                    verdict[(b, p)] = v[p]
+    chosen = choose(keyed, verdict, sample)
+    rng = random.Random(1961)
+    rng.shuffle(chosen)
+    _, _, store = load_bib(os.path.join(root, ".claude", "worktrees", "dup-A"))
+    tree = tree_entries(store.Series())
+    cache = {}
+    os.makedirs(outdir, exist_ok=True)
+    size = -(-len(chosen) // parts)
+    with open(os.path.join(outdir, "key.tsv"), "w") as key:
+        key.write("jpair\tbatch\tscreen_pair\tverdict\tdrawn\n")
+        for k in range(parts):
+            with open(os.path.join(outdir, f"part-{k + 1}.txt"), "w") as fh:
+                for j, (b, p, v, drawn) in enumerate(chosen[k * size:(k + 1) * size], k * size + 1):
+                    label, a_id, b_id = labels[(b, p)]
+                    wt = os.path.join(root, ".claude", "worktrees", "dup-" + label.split("-")[0])
+                    patch = os.path.abspath(os.path.join(root, "notes", "dupes-trial", "patches", label + ".yaml"))
+                    if (wt, patch) not in cache:
+                        cache[(wt, patch)] = patch_entries(wt, patch)
+                    mine = cache[(wt, patch)]
+                    a, bb = mine.get(a_id) or tree.get(a_id), mine.get(b_id) or tree.get(b_id)
+                    fh.write(f"## PAIR {j}\n" + "\n".join(block("A", a or {}) + block("B", bb or {})) + "\n\n")
+                    key.write(f"{j}\t{b}\t{p}\t{v}\t{drawn}\n")
+    print(f"{len(chosen)} pairs to judge ({sum(1 for c in chosen if c[3] == 'raised')} raised, "
+          f"{sum(1 for c in chosen if c[3] == 'sample')} drawn), {parts} sheets in {outdir}")
+
+
 def main(argv):
     if argv[:1] == ["pairs"] and len(argv) == 4:
         w = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
         w.writerows(pairs(*argv[1:]))
     elif argv[:1] == ["sheets"] and len(argv) == 4:
         sheets(argv[1], argv[2], int(argv[3]))
+    elif argv[:1] == ["judgesheets"] and len(argv) >= 5:
+        judgesheets(argv[1], int(argv[2]), int(argv[3]), argv[4:])
     else:
         sys.exit(__doc__)
 

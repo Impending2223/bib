@@ -25,3 +25,20 @@ def test_group_once_by_texts():
     got = dupetrial.group(rows, lambda r: (ents[r[1]], ents[r[2]]) if r[2] in ents else None)
     assert [len(g[2]) for g in got] == [3, 1]
     assert [r[0] for r in got[0][2]] == ["A-1-reader", "A-1-audit", "B-1-reader"]
+
+
+def test_choose_takes_raised_and_a_fixed_sample():
+    keyed = [("s1", i) for i in range(1, 11)]
+    verdict = {("s1", i): "distinct" for i in range(1, 9)}
+    verdict[("s1", 9)] = "part"                          # pair 10 has no verdict: judged
+    got = dupetrial.choose(keyed, verdict, 3)
+    assert [g[1] for g in got[:2]] == [9, 10] and all(g[3] == "raised" for g in got[:2])
+    assert len(got) == 5 and all(g[2] == "distinct" and g[3] == "sample" for g in got[2:])
+    assert got == dupetrial.choose(keyed, verdict, 3)
+
+
+def test_block_has_no_id_and_wraps():
+    got = dupetrial.block("A", dict(X, n="FRUS " * 300))
+    assert not any("cal.1961" in g for g in got)
+    assert got[0] == "A thread: testing+arms" and got[2] == "A line: The Fisk panel reports."
+    assert all(len(g) <= dupetrial.WRAP + 20 for g in got) and any(g.startswith("A note (cont.): ") for g in got)
