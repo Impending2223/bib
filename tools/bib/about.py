@@ -20,7 +20,9 @@ STYLE
     key: "Jackson", a gazetteer place's only); a nation's name that names two nations or a man (AMBIGUOUS); "Congo"
     where the line names Brazzaville (EXEMPT_IF_LINE); a place's one word that the calendar writes in lower case three
     times or more ("Split", "Mobile"), at a sentence's head or inside a quotation ("Negro Leaders Split."). "Guinea"
-    after "New" is no name (NOT_AFTER). An exempt name is tagged
+    after "New" is no name (NOT_AFTER). A place's name inside the name of another thing (PART_OF: "District of
+    Columbia", "Independence Day", "Madison Square Garden", "Riverside Church", "Mobile Riverine Force"; and any name
+    before "County" or "Parish": "Dallas County, Ala.") is exempt (the review of Dec. 17, 2026). An exempt name is tagged
     where the entry's own place field or place tags give the same place (nothing to decide); else it is a row of the
     list for the second pass by eye (tools/places/about.py writes it): the eye adds the tag, or leaves it off.
  4. An entry's `a:place:` and `a:polity:` tags are replaced by what its line names now, in the order met; its other tags
@@ -57,6 +59,23 @@ AMBIGUOUS = {"Korea", "Vietnam", "Viet Nam", "Germany", "Jordan", "Chad", "Holla
 # Brazzaville, then exempt; "Guinea" after one of these words is another place, and no name at all.
 EXEMPT_IF_LINE = {"Congo": ("Brazzaville",)}
 NOT_AFTER = {"Guinea": ("New", "Portuguese", "Spanish", "Equatorial", "Papua", "French")}
+# A place's name inside the name of another thing (STYLE 3): the words before it, or after it, that make the longer name.
+PART_OF_BEFORE = {"Columbia": ("District of", "British", "Radio")}
+PART_OF_AFTER = {"Independence": ("Day", "Palace", "Hall", "Square", "Avenue", "Party"),
+                 "Madison": ("Square", "Avenue"), "Riverside": ("Church", "Drive"), "Mobile": ("Riverine",)}
+PART_OF_ANY_AFTER = ("County", "Parish")
+
+
+def part_of(name, before, after):
+    """True where the name at this place is a word of a longer name that names something else (STYLE 3)."""
+    a = after.split()[:1]
+    w = a[0].strip(".,;:)'\"") if a else ""
+    if w in PART_OF_AFTER.get(name, ()) or w in PART_OF_ANY_AFTER:
+        return True
+    b = " ".join(before.split()[-2:])
+    return any(b.endswith(x) for x in PART_OF_BEFORE.get(name, ()))
+
+
 SHORT_SAFE = {"DMZ", "Huế", "Kép", "Qom"}          # short names that name nothing else
 
 
@@ -194,6 +213,8 @@ def about(e, idx):
         if before and before[-1] in NOT_AFTER.get(name, ()):
             continue
         why = idx.why.get(name)
+        if why is None and part_of(name, text[:m.start()], text[m.end():]):
+            why = "a word of a longer name that names another thing"
         if why is None and any(w in text for w in EXEMPT_IF_LINE.get(name, ())):
             why = "the line names another place of the name"
         if why is None and name in idx.common and (re.search(r'(?:^|[.!?]["\']?\s+|["(]\s*)$', text[:m.start()])

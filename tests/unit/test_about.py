@@ -23,6 +23,9 @@ ROWS = {
     "damascus": {"key": "damascus", "name": "Damascus", "in": ["uar", "sy"]},
     "cairo": {"key": "cairo", "name": "Cairo", "in": "uar"},
     "split": {"key": "split", "name": "Split", "in": "yu"},
+    "columbia": {"key": "columbia", "name": "Columbia", "st": "SC"},
+    "madison": {"key": "madison", "name": "Madison", "st": "WI"},
+    "dallas": {"key": "dallas", "name": "Dallas", "st": "TX"},
 }
 POLITIES = {"polities": {"zr": {"name": "Congo"}, "gn": {"name": "Guinea"},
     "us": {"name": "United States"}, "at": {"name": "Austria"}, "mx": {"name": "Mexico"},
@@ -95,6 +98,17 @@ def test_a_word_of_the_language(small):
     t, ex = tags(small, 'The Times: "Negro Leaders Split."')
     assert t == [] and ex[0][1] == "a:place:split"
     assert tags(small, "Split. The party divides.")[0] == []
+
+
+def test_a_word_of_a_longer_name(small):
+    """A place's name inside the name of another thing is exempt, to the list (the review of Dec. 17, 2026)."""
+    for c, tag in [("Home rule for the District of Columbia.", "a:place:columbia"),
+                   ("A rally at Madison Square Garden.", "a:place:madison"),
+                   ("Marchers in Dallas County, Ala.", "a:place:dallas")]:
+        t, ex = tags(small, c)
+        assert t == [] and [x[1:3] for x in ex] == [(tag, "a word of a longer name that names another thing")]
+    assert tags(small, "Kennedy at Columbia and Madison; then Dallas.")[0] == [
+        "a:place:columbia", "a:place:madison", "a:place:dallas"]
 
 
 def test_apply_is_idempotent_and_keeps_other_tags(small):
