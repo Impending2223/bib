@@ -569,23 +569,38 @@ def entries_written(root="."):
     return out
 
 
+def fold(pairs):
+    """Entries to fold or trim: a small set of entries that touches every duplicate pair, chosen greedily (the entry in
+    most pairs first). One entry split out of a sitting overlaps each item of it, so pairs overcount the work."""
+    pairs, k = {frozenset(x) for x in pairs}, 0
+    while pairs:
+        top = max(sorted({i for x in pairs for i in x}), key=lambda i: sum(i in x for x in pairs))
+        pairs, k = {x for x in pairs if top not in x}, k + 1
+    return k
+
+
 def tally(root="."):
-    """Rows (label, entries, dup, open, per 100 entries) for each patch, from the raised pairs, and the sample's line."""
+    """Rows (label, entries, dup, open, per 100 entries, entries to fold, per 100) for each patch, from the raised
+    pairs, and the sample's line."""
     fin, labels = final(root), {}
     for b in ("s1", "s2"):
         for r in csv.DictReader(open(os.path.join(root, SCREEN, f"key-{b}.tsv")), delimiter="\t"):
-            labels.setdefault((b, r["pair"]), set()).add(r["label"])
-    count, sample = {}, {"dup": 0, "no": 0, "open": 0}
+            labels.setdefault((b, r["pair"]), set()).add((r["label"], r["a_id"], r["b_id"]))
+    count, sample, edges = {}, {"dup": 0, "no": 0, "open": 0}, {}
     for r in csv.DictReader(open(os.path.join(root, SCREEN, "key-judge.tsv")), delimiter="\t"):
         status = fin[r["jpair"]][0]
         if r["drawn"] == "sample":
             sample[status] += 1
             continue
-        for lab in labels[(r["batch"], r["screen_pair"])]:
+        for lab in {x[0] for x in labels[(r["batch"], r["screen_pair"])]}:
             c = count.setdefault(lab, {"dup": 0, "no": 0, "open": 0})
             c[status] += 1
-    n = entries_written(root)
-    out = [(lab, n.get(lab, 0), c["dup"], c["open"], round(100 * c["dup"] / n[lab], 1) if n.get(lab) else 0) for lab, c in sorted(count.items())]
+        if status == "dup":
+            for lab, a, b in labels[(r["batch"], r["screen_pair"])]:
+                edges.setdefault(lab, set()).add((a, b))
+    n, per = entries_written(root), lambda x, lab: round(100 * x / n[lab], 1) if n.get(lab) else 0
+    out = [(lab, n.get(lab, 0), c["dup"], c["open"], per(c["dup"], lab), fold(edges.get(lab, ())), per(fold(edges.get(lab, ())), lab))
+           for lab, c in sorted(count.items())]
     return out, sample
 
 
@@ -604,7 +619,7 @@ def main(argv):
         print(f"{len(ownerpage(argv[1]))} pairs in {argv[1]}")
     elif argv[:1] == ["tally"] and len(argv) == 1:
         rows, sample = tally()
-        print("label\tentries\tdup\topen\tper100\n" + "".join("\t".join(map(str, r)) + "\n" for r in rows) + f"sample of the screen's distinct pairs: {sample}")
+        print("label\tentries\tdup\topen\tper100\tfold\tfold_per100\n" + "".join("\t".join(map(str, r)) + "\n" for r in rows) + f"sample of the screen's distinct pairs: {sample}")
     elif argv[:1] == ["questpage"] and len(argv) == 2:
         print(f"{len(questpage(argv[1]))} pairs in {argv[1]}")
     elif argv[:1] == ["prep"] and len(argv) == 2:

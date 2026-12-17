@@ -118,3 +118,8 @@ def test_final_takes_the_owner_then_links_then_lookup_then_new_judging(tmp_path)
         dupetrial.AGREED = old
     assert f["1"] == ("no", "owner") and f["3"] == ("no", "new judging") and f["5"] == ("dup", "new judging")
     assert f["2"] == ("open", "FRUS lookup") and f["7"] == ("no", "joined by a field") and f["6"] == ("open", "owner, waiting")
+
+
+def test_fold_counts_one_entry_split_out_of_a_sitting_once():
+    assert dupetrial.fold([("r", "m1"), ("r", "m2"), ("m3", "r"), ("x", "y")]) == 2
+    assert dupetrial.fold([]) == 0
