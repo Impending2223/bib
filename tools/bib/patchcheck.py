@@ -73,7 +73,8 @@ STYLE
 17. The duplicate trials (Dec. 16, 2026: the owner's "dupes-forced agents"): where the worktree holds
     `inbox/.require-dupes` (dupes.FORCE_MARK), each calendar `add` whose id is not in the run log of `./bib dupes
     ID` (dupes STYLE 8) is an error: the reader runs `./bib dupes` on each new entry, alone, before handing in.
-    Without the mark, nothing.
+    A mark that names patches, one a line, holds only those (so that a patch's audit, in the same worktree, is not
+    held while the next reader's patch is). Without the mark, nothing.
 """
 import collections
 import os
@@ -94,7 +95,7 @@ def check(series, path, legacy=False, tags=None):
     name = d.get("patch") or os.path.basename(path)
     claimed = {r["id"]: r for r in ledger.rows()}
     from . import dupes
-    forced = dupes.logged_ids() if os.path.exists(os.path.join(store.ROOT, dupes.FORCE_MARK)) else None
+    forced = dupes.logged_ids() if dupes.forced_for(path) else None
     ops = d.get("ops") or []
     for op in ops:                       # YAML reads a bare `on:` as true: read back as the key (addops STYLE 9)
         for body in op.values() if isinstance(op, dict) else []:

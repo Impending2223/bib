@@ -44,7 +44,8 @@ Not wired into patch-check or the merge (the assignment of Dec. 16, 2026).
  8. The run log (the duplicate trials, Dec. 16, 2026: the owner's "dupes-forced agents"): each ID asked for alone
     (not a PATCH, which lists every entry at once) is written to RUNLOG, `.cache/dupes-runs.tsv` (time, id, date,
     the length of its list), which git ignores. patch-check reads it only where the worktree holds FORCE_MARK,
-    `inbox/.require-dupes` (patchcheck STYLE 17); elsewhere the log is kept and read by nobody.
+    `inbox/.require-dupes`, and only for the patches it names, or every patch where it names none (patchcheck
+    STYLE 17); elsewhere the log is kept and read by nobody.
 """
 import datetime
 import glob
@@ -317,6 +318,17 @@ def log_run(it, n):
                                           it["date"], n))
     except OSError:
         pass
+
+
+def forced_for(patch_path, root=None):
+    """STYLE 8: is PATCH held to the run log? Where FORCE_MARK is there: yes, if the mark is empty or names the
+    patch (its file name, with or without .yaml, one a line)."""
+    mark = os.path.join(root or store.ROOT, FORCE_MARK)
+    if not os.path.exists(mark):
+        return False
+    names = {ln.strip() for ln in open(mark) if ln.strip()}
+    base = os.path.basename(str(patch_path))
+    return not names or base in names or base[:-5] in names
 
 
 def logged_ids(root=None):

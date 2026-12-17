@@ -54,3 +54,11 @@ def test_mark_and_a_run_passes(tmp_path, monkeypatch):
     log = paths(tmp_path, monkeypatch, mark=True)
     log.write_text("2026-12-16T18:00:00\tcal.1961-04-29.fx\t1961-04-29\t3\n")
     assert forced_errors(tmp_path) == []
+
+
+def test_mark_naming_other_patches_holds_only_those(tmp_path, monkeypatch):
+    paths(tmp_path, monkeypatch, mark=True)
+    (tmp_path / ".require-dupes").write_text("2026-12-17-frus-1961-03-3\n")
+    assert forced_errors(tmp_path) == []
+    (tmp_path / ".require-dupes").write_text("2026-12-17-frus-1961-03-3\n2026-12-16-fx\n")
+    assert len(forced_errors(tmp_path)) == 1
