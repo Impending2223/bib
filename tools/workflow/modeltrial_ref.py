@@ -18,12 +18,14 @@ tools/workflow/modeltrial.py; writes only under notes/model-trial/ref/.
    - quote:N: N quotations of four words or more in `c` or `n` stand in none of the cited documents' text (letters
      and digits compared, case and spacing ignored, markup off);
    - empty: no `c`.
-4. The groups: the entries of every run of one list that cite a document in common and fall on days that meet
-   (tools/bib/dupes.py, its window), joined where tools/bib/dupes.py's `shared` finds a thread, a name, a place or
-   like words between them, and joined again through any entry they share (a group is a set of entries linked pair by
-   pair). A group is a candidate act, not a finding: the judges and the owner decide what is one act (C7, C8).
-   Entries of one run never join each other directly (a run's two entries are two acts by the run's own count),
-   only through entries of other runs.
+4. The groups: the entries of one list are joined pair by pair, the likeliest pairs first, and two groups join only
+   where no run has an entry in both: a group holds at most one entry of each run. Two entries can pair only where
+   they cite a document in common and their days meet (tools/bib/dupes.py, its window), and only where their
+   likeness reaches LINK. Likeness (`score`): the share of words in common (dupes.py's `ratio`), with more for the
+   same day, names in common, a thread in common and the same documents; a run's entry before and after its own audit
+   (the same reader, the same id) always pairs. Because a group holds one entry of a run at most, a chain of
+   likenesses cannot pull a day's documents into one group. A group is a candidate act, not a finding: the judges
+   and the owner decide what is one act (C7, C8).
 """
 import csv
 import glob
@@ -172,6 +174,26 @@ def write(name, rows, cols):
     return p
 
 
+LINK = 0.45
+
+
+def score(a, b):
+    """How alike two entries of different runs are (STYLE 4); None where they cannot be one act."""
+    if not (a["_docs"] & b["_docs"]):
+        return None
+    if not dupes.meets(a["_item"], b["_item"]) and not dupes.meets(b["_item"], a["_item"]):
+        return None
+    if a["reader"] == b["reader"] and a["id"] and a["id"] == b["id"]:
+        return 2.0  # one run's entry before and after its audit
+    na, nb = a["_item"]["names"], b["_item"]["names"]
+    s = dupes.ratio(a["_item"], b["_item"])
+    s += 0.3 * (a["date"] == b["date"])
+    s += 0.2 * (len(na & nb) / len(na | nb) if na | nb else 0)
+    s += 0.15 * bool(a["_item"]["threads"] & b["_item"]["threads"])
+    s += 0.1 * (a["_docs"] == b["_docs"])
+    return s
+
+
 def groups(rows):
     """Candidate acts (STYLE 4): lists of add rows."""
     adds = [r for r in rows if r["kind"] == "add"]
@@ -186,17 +208,22 @@ def groups(rows):
             i = parent[i]
         return i
 
+    runs_of = [{(r["list"], r["reader"], r["stage"])} for r in adds]
+    pairs = []
     for i, a in enumerate(adds):
         for j in range(i + 1, len(adds)):
             b = adds[j]
             if a["list"] != b["list"] or (a["reader"], a["stage"]) == (b["reader"], b["stage"]):
                 continue
-            if not (a["_docs"] & b["_docs"]):
-                continue
-            if not dupes.meets(a["_item"], b["_item"]) and not dupes.meets(b["_item"], a["_item"]):
-                continue
-            if dupes.shared(a["_item"], b["_item"]):
-                parent[find(i)] = find(j)
+            sc = score(a, b)
+            if sc is not None and sc >= LINK:
+                pairs.append((-sc, i, j))
+    for _, i, j in sorted(pairs):
+        ri, rj = find(i), find(j)
+        if ri == rj or runs_of[ri] & runs_of[rj]:
+            continue
+        parent[ri] = rj
+        runs_of[rj] |= runs_of[ri]
     out = {}
     for i, a in enumerate(adds):
         out.setdefault(find(i), []).append(a)

@@ -2,7 +2,7 @@
 judges answer, blind, about the source. Reads notes/model-trial/ref/ (tools/workflow/modeltrial_ref.py); writes the
 key under notes/model-trial/ref/judge/ and the judges' batches outside the repository, in /home/user/trials/judge/.
 
-    python3 tools/workflow/modeltrial_judge.py items            the items, and the key (which run wrote what)
+    python3 tools/workflow/modeltrial_judge.py items [LIST...]  the items, and the key (which run wrote what)
     python3 tools/workflow/modeltrial_judge.py batches [SIZE]   the judges' batch files (default 30 items a batch)
     python3 tools/workflow/modeltrial_judge.py prompt MODEL N   a judge's prompt for batch N
     python3 tools/workflow/modeltrial_judge.py doc KEY          a FRUS document whole, as the judges may read it
@@ -11,9 +11,9 @@ key under notes/model-trial/ref/judge/ and the judges' batches outside the repos
 1. A version is an entry as a run wrote it: its list, date, cited documents and line. The same version in a reader's
    patch and in its audit is one version (the audit left it as it was); the key keeps every run that wrote it.
 2. A candidate act (a group of tools/workflow/modeltrial_ref.py) that every saved run of its list entered once, on
-   the same day and citing the same documents, is settled without a judge, save one in five drawn at random (seed
-   SEED). Every other group is judged: each of its versions is an `entry` item, and a group of two or more versions
-   is also a `same` item.
+   the same day and citing the same documents, is settled without a judge, save one in five drawn by a hash of the
+   group (seed SEED), the same draw however many lists are pooled. Every other group is judged: each of its versions
+   is an `entry` item, and a group of two or more versions is also a `same` item.
 3. What the judge sees: the passage (the document's heading and the paragraphs nearest the line, or the whole
    document when it is short), and the entry's facts: its date, place, the documents it cites, the names it tags and
    its line (`c`). Not its note, its id, its thread or the run that wrote it.
@@ -24,10 +24,13 @@ key under notes/model-trial/ref/judge/ and the judges' batches outside the repos
    - entry/facts: do the source's words support who acted and what the line says was done? yes, no, partly;
    - entry/one: is the line one act (C7, C8)? yes, no;
    - same/same: which of the versions record the same act? the versions' letters, a bar between acts ("A C | B").
-5. compare: an answer of two judges that is the same stands; one that differs goes to the owner (the questionnaire).
+5. An item's id is a hash of the versions it asks about, so items made again (another list added) keep their ids and
+   the answers already given. The items are shuffled (seed SEED), so a group's items do not stand together.
+6. compare: an answer of two judges that is the same stands; one that differs goes to the owner (the questionnaire).
 """
 import csv
 import glob
+import hashlib
 import json
 import os
 import random
@@ -59,6 +62,11 @@ VOL = re.compile(r"frus:frus(\d{4})-(\d\d)v(\d+)(?:p(\d+))?/d(\w+)")
 
 def vkey(r):
     return (r["list"], r["date"], " ".join(sorted(r["docs"].split())), ref.norm(r["c"]))
+
+
+def hid(prefix, *keys):
+    """An item's id: a hash of what it asks about, the same whenever the items are made again."""
+    return prefix + hashlib.sha1(repr(sorted(keys)).encode()).hexdigest()[:7]
 
 
 def cite(key):
@@ -95,13 +103,12 @@ def facts(r):
             "docs": r["docs"].split(), "names": [n[5:] for n in r["names"].split()], "line": r["c"]}
 
 
-def build():
-    rows = ref.pool_rows()
+def build(lists=None):
+    rows = [r for r in ref.pool_rows() if not lists or r["list"] in lists]
     gs = ref.groups(rows)
     stages = {}
     for r in rows:
         stages.setdefault(r["list"], set()).add((r["reader"], r["stage"]))
-    rng = random.Random(SEED)
     items, key = [], []
     for g in gs:
         lst = g[0]["list"]
@@ -111,8 +118,8 @@ def build():
         runs = [(r["reader"], r["stage"]) for r in g]
         settled = (len(set(runs)) == len(runs) and set(runs) == stages[lst]
                    and len({(r["date"], " ".join(sorted(r["docs"].split()))) for r in g}) == 1)
-        drawn = rng.random() < 0.2
         gid = "%s.%s" % (lst, min(r["id"] or "" for r in g))
+        drawn = int(hashlib.sha1(("%s %s" % (SEED, gid)).encode()).hexdigest(), 16) % 5 == 0  # one in five
         if settled and not drawn:
             key.append({"item": "", "group": gid, "kind": "settled", "letter": "",
                         "runs": " ".join("%s/%s:%s" % (r["reader"], r["stage"], r["id"]) for r in g)})
@@ -121,20 +128,21 @@ def build():
         letters = {}
         for n, v in enumerate(vs):
             r = v[0]
-            iid = "E%04d" % (len(items) + 1)
+            iid = hid("E", vkey(r))
             letters[vkey(r)] = chr(65 + n) if n < 26 else "Z%d" % n
             items.append({"item": iid, "kind": "entry", "group": gid, "drawn": settled, "facts": facts(r),
                           "passage": passage(r["docs"].split(), r["c"])})
             key.append({"item": iid, "group": gid, "kind": "entry", "letter": letters[vkey(r)],
                         "runs": " ".join("%s/%s:%s" % (x["reader"], x["stage"], x["id"]) for x in v)})
         if len(vs) > 1:
-            iid = "S%04d" % (len(items) + 1)
+            iid = hid("S", *[vkey(v[0]) for v in vs])
             docs = sorted({d for v in vs for d in v[0]["docs"].split()})
             items.append({"item": iid, "kind": "same", "group": gid, "drawn": settled,
                           "versions": [dict(facts(v[0]), letter=letters[vkey(v[0])]) for v in vs],
                           "passage": passage(docs, " ".join(v[0]["c"] for v in vs))})
             key.append({"item": iid, "group": gid, "kind": "same", "letter": " ".join(sorted(letters.values())),
                         "runs": ""})
+    random.Random(SEED).shuffle(items)  # a group's items apart, in no run's order
     return items, key
 
 
@@ -266,7 +274,7 @@ def compare(a, b, items):
 def main(argv):
     what = argv[0] if argv else ""
     if what == "items":
-        items, key = build()
+        items, key = build(argv[1:] or None)
         os.makedirs(JUDGE, exist_ok=True)
         with open(os.path.join(JUDGE, "items.json"), "w") as f:
             json.dump(items, f, ensure_ascii=False, indent=1)
