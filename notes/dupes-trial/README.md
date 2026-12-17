@@ -32,3 +32,78 @@ Every arm's audit has the auditor brief as it stands (`rules/briefs/auditor.md`)
 5. The audit's share: entries the audit added, and duplicates it struck.
 
 How likely the measures are to tell the arms apart: in trial A each way left two to five duplicates over three lists. A difference of that size on three lists cannot be told from chance. Measures 3 and 4 are counted on every pair and every run, and will show more; measure 1 will show only a large difference.
+
+## Results (Dec. 17, 2026)
+
+Written on the owner's word ("Please do. Immediate.", `rules/owner-words/2026-12.md`), for the owner's verdict. No threshold was fixed beforehand and none is applied here. The figures come from `tools/workflow/dupetrial.py` (`tally`, STYLE 10) and are kept in `notes/dupes-trial/tally.tsv`.
+
+### How the pairs were settled
+
+30,331 candidate pairs. The Haiku screen raised 2,600 and called 27,731 distinct. The Sonnet and Opus judges read the 2,600 and a random 1,000 of the 27,731. The owner then ruled on 148 pairs: 70 on the two open questions (`owner/answers.tsv`) and 78 in the questionnaire (`owner/quest-answers.tsv`). On the owner's rules, one Opus judge at a time read the 718 pairs that turned on the reported act or the passing mention. Two calibration judges, each ruling on half the owner's 70 with the other half as examples, agreed with the owner on duplicate or not on 58 of the 70; the first judges had agreed with the owner on 40 (Sonnet) and 30 (Opus). Ten of the twelve misses are pairs the owner had called either way. The 27 pairs that turned on a fact were looked up in FRUS (`lookup/verdicts.tsv`): 8 one act, 18 not, 1 unsure, and no entry found wrong.
+
+The order in which the answers count, first to last: the owner's rulings; the joined pairs (`part_of`, `follows`) as not duplicates; the FRUS lookups; the new judging; and last the first judges, where they agree. Where nothing settles a pair it is left open. Of the pairs judged, 3,309 are not duplicates, 267 are, and 24 are open.
+
+On the 20 agreed pairs drawn at random for the questionnaire the owner sided with the judges on 19. Of the 11 joined pairs both judges had called one act, the owner called 5 duplicates; the rule that joined pairs count as not duplicates was left as it stands, and those 5 count as duplicates here, by the order above.
+
+### Measure 1, duplicates left
+
+Pairs count every duplicate pair. One entry split out of a sitting can pair with each item of that sitting, so the pair count runs high where that happens. "To fold" is the number of entries that would have to be folded into others to leave no duplicate pair (a greedy count, `fold`), which is the nearer measure of the work a duplicate leaves for the merge.
+
+| Arm, stage | Entries | Duplicate pairs | Open | To fold | To fold per 100 entries |
+|---|---|---|---|---|---|
+| A, reader | 428 | 12 | 3 | 9 | 2.1 |
+| A, audited | 568 | 54 | 7 | 19 | 3.3 |
+| B, reader | 458 | 42 | 4 | 23 | 5.0 |
+| B, audited | 668 | 103 | 4 | 41 | 6.1 |
+| C, reader | 396 | 23 | 2 | 10 | 2.5 |
+| C, audited | 618 | 59 | 7 | 20 | 3.2 |
+
+By list (to fold, reader then audited): A 2 and 7, 5 and 5, 2 and 7; B 8 and 9, 2 and 5, 13 and 27; C 1 and 8, 2 and 8, 7 and 4. Arm B's higher count is mostly list 5: without it, B's reader patches leave 10 to fold in 278 entries (3.6 per 100) and its audited patches 14 in 412 (3.4 per 100), about where A and C stand.
+
+The screen's misses. Of the random 1,000 pairs the screen called distinct, the judges found 4 duplicates and 1 open. At that rate the screen missed about 110 duplicate pairs among its 27,731, and on a sample of four the range is wide: 30 to 280 at 95 per cent. The four are too few to say which arms the misses fall in. Against the 293 duplicate pairs counted over all six stages, that is a tenth to nearly as many again, about two-fifths at the likeliest rate, and the differences between the arms are smaller than that uncertainty.
+
+### Measure 2, joins made wrongly
+
+Not done. The sample of twenty joins an arm has not been drawn.
+
+### Measure 3, pairs left unsettled
+
+Pairs scored 4 or over by `./bib dupes` in each reader's patch when handed in, lists 1, 3 and 5: A 903, 753 and 449 (2,105); B 962, 524 and 1,035 (2,521); C 697, 595 and 754 (2,046). These say nothing about duplicates: almost all such pairs are distinct, and the score of 4 is too loose to count by. Nor do they say which pairs were left unsettled: B's reader settled its pairs by listing those it kept apart, which leaves them in the count, and the other arms were not asked to list theirs.
+
+### Measure 4, cost
+
+Each run, from its transcript (`usage_new.py`; a run's own sub-agents may not be counted), in dollars, reader then audit:
+
+| Arm | List 1 | List 3 | List 5 | Readers | Audits | In all | Per reader entry | Per audited entry |
+|---|---|---|---|---|---|---|---|---|
+| A | 7.03, 18.98 | 4.59, 14.28 | 5.88, 8.66 | 17.50 | 41.92 | 59.42 | 0.041 | 0.105 |
+| B | 4.56, 17.31 | 5.67, 8.97 | 5.80, 11.50 | 16.03 | 37.78 | 53.81 | 0.035 | 0.081 |
+| C | 6.28, 15.90 | 4.45, 10.99 | 6.12, 16.55 | 16.85 | 43.44 | 60.29 | 0.043 | 0.098 |
+
+The differences between the arms are within the differences between lists in one arm. "Per audited entry" is the reader and the audit together over the audited patch's entries.
+
+The judging cost more than the nine runs did: the Haiku screen $80.28 (123 agents), the first judges about $77, the sorters $4.24, and the new judging with the lookups $19.37, about $181 against $173.52 for the runs. Most of the screen's requests went over Haiku 5.5's 100,000-token step and paid the higher card, five times the lower: a screen agent kept its sheets in one context and it grew past the step. A screen run again should start a fresh context for each sheet.
+
+### Measure 5, the audit's share
+
+Entries the audit added: A 140, B 210, C 222. Of the reader's duplicate pairs, the audit took away A 7, B 27, C 13.
+
+The audit also brought most of the duplicates. 186 duplicate pairs are found only in the audited patches (`auditonly.tsv`): A 49, B 88, C 49. In 165 of them one entry was added by the audit (A 42, B 79, C 44). Most are "By Mar. X" entries the audit split out of a sitting, as C1 [c6d6] and C5 [5070] tell it to (every remark a source dates is an entry; each act a report tells is an entry of its own). Under the owner's rulings in this trial, a reported act that is not discrete, and a view or position, is an item of the sitting, so those split-out entries count as duplicates. The content rules and the owner's rulings pull different ways here, and the audits followed the rules. Until that is settled, the audited counts measure that disagreement as much as any arm.
+
+### What weakens the results
+
+The new judges' brief mapped "wouldn't mind folding" to `act`, against the owner's ruling at M16 (pair 3441), and judges gave `act` on 3441, 2842 and 2060 against the owner. The owner's own rulings override those pairs, but pairs like them may lean toward `act`, so toward fewer duplicates.
+
+Some of the owner's rulings pull different ways, and the judges said so: studies under way on Formosa ruled an act of its own (1358) and studies of Pakistan ruled an item (2533); the French Ambassador at M4 against M7 and M23. A judge applying the rules had to pick one.
+
+Whether McGhee's memorandum on the Congo (pairs 1189, 2994 and 3354) is a report written afterwards, so not a duplicate, or the meeting's record under C8 [4023], so a duplicate, is not settled; FRUS calls it "McGhee's record of the meeting". Those pairs are counted by the lookup's verdict.
+
+The three arms gave ids on their own, so one id names different entries in different arms. Candidates were counted only within an arm, but the screen agents' notes on pairs beyond their own were mostly confused by this and were set aside.
+
+The first judges' sheets did not show `part_of` or `follows`, and some long sheet lines were cut off when read; the joined pairs were settled afterwards by the owner's ruling. Three Opus judges saw a few rows of another judge's verdicts when they listed the folder; none said it changed a verdict.
+
+Measure 1 can show only a large difference, as the design said. The differences here are smaller than the screen's misses alone could make up.
+
+### Left for the owner
+
+The verdict on the arms. Then, if the owner wishes, rules from what the trial showed: the reported act and the item; bare reports and richness; whose account an entry is, checked in the audit; a "perhaps:" lead between entries that may be one; the conflict above between C1 and C5 and the owner's rulings; and McGhee's memorandum under C8. Measure 2, if wanted. Arm A's audited patches are to be merged with their duplicates set right, as the design fixed; that waits for the owner's ruling on the audit's split-out entries.
