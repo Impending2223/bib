@@ -14,8 +14,8 @@ key under notes/model-trial/ref/judge/ and the judges' batches outside the repos
    the same day and citing the same documents, is settled without a judge, save one in five drawn by a hash of the
    group (seed SEED), the same draw however many lists are pooled. Every other group is judged: each of its versions
    is an `entry` item, and a group of two or more versions is also a `same` item.
-3. What the judge sees: the passage (the document's heading and the paragraphs nearest the line, or the whole
-   document when it is short), and the entry's facts: its date, place, the documents it cites, the names it tags and
+3. What the judge sees: the passage (the document's head, its heading and dateline and the short lines before its
+   text; its source note; and the paragraphs nearest the line; or the whole document when it is short), and the entry's facts: its date, place, the documents it cites, the names it tags and
    its line (`c`). Not its note, its id, its thread or the run that wrote it.
 4. The questions, each with fixed answers:
    - entry/act: does the source record this act, event, condition, word or sign (C5)? yes, no, partly;
@@ -48,6 +48,8 @@ SEED = 1961
 SHORT_DOC = 2500
 PASSAGES = 3
 CLIP = 1500
+HEAD = 200
+SOURCE = re.compile(r"^\d+ Source: ")
 ANSWERS = {"act": ["yes", "no", "partly"], "date": ["yes", "no", "looser", "report"], "facts": ["yes", "no", "partly"],
            "one": ["yes", "no"]}
 QUESTIONS = {
@@ -81,8 +83,19 @@ def words(s):
     return {w for w in ref.norm(s).split() if len(w) >= 4}
 
 
+def head_and_source(ps):
+    """The document's head (its heading, dateline and other short lines before the text) and its source note."""
+    head = []
+    for i, p in enumerate(ps[:5]):
+        if i and len(p) > HEAD:
+            break
+        head.append(i)
+    src = [i for i, p in enumerate(ps) if SOURCE.match(p)]
+    return head, src[:1]
+
+
 def passage(keys, line):
-    """The heading and the paragraphs nearest the line, for each document (STYLE 3)."""
+    """The head, the source note and the paragraphs nearest the line, for each document (STYLE 3)."""
     out = []
     want = words(line)
     for k in keys:
@@ -92,8 +105,11 @@ def passage(keys, line):
         if sum(len(p) for p in ps) <= SHORT_DOC:
             out.append((k, ps))
             continue
-        ranked = sorted(range(1, len(ps)), key=lambda i: (-len(words(ps[i]) & want), i))[:PASSAGES]
-        out.append((k, [ps[0]] + [ps[i][:CLIP] + (" [...]" if len(ps[i]) > CLIP else "") for i in sorted(ranked)]))
+        head, src = head_and_source(ps)
+        rest = [i for i in range(len(ps)) if i not in head and i not in src]
+        ranked = sorted(rest, key=lambda i: (-len(words(ps[i]) & want), i))[:PASSAGES]
+        keep = sorted(set(head) | set(src) | set(ranked))
+        out.append((k, [ps[i][:CLIP] + (" [...]" if len(ps[i]) > CLIP else "") for i in keep]))
     return out
 
 
@@ -213,7 +229,7 @@ For an item headed "Answer: act, date, facts, one":
 For an item headed "Answer: same":
 - same: {same} Give every version's letter once, with a bar between acts: "A B C" if all record one act, "A | B" if two, "A C | B" if A and C record one act and B another.
 
-The passage is the document's heading and the paragraphs nearest the entry; a short document is given whole. Where the passage is not enough to answer, read the whole document: `python3 tools/workflow/modeltrial_judge.py doc KEY`, run in `/home/user/bib`, where KEY is the document's key shown beside its source line. Read nothing else: no other file of the repository, no patch, no note, no other judge's answers.
+The passage is the document's heading and dateline, its source note, and the paragraphs nearest the entry, in the document's order; a short document is given whole. Where the passage is not enough to answer, read the whole document: `python3 tools/workflow/modeltrial_judge.py doc KEY`, run in `/home/user/bib`, where KEY is the document's key shown beside its source line. Read nothing else: no other file of the repository, no patch, no note, no other judge's answers.
 
 ## What you deliver
 
