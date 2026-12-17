@@ -62,3 +62,17 @@ def test_block_shows_links_and_links_names_them():
     assert "A part_of: s" in got and "A follows: b" in got
     assert dupetrial.links(a, b, "a", "b") == "A follows;siblings"
     assert dupetrial.links(dict(X), dict(X), "a", "b") == ""
+
+
+def test_ownersample_leaves_out_joined_pairs_and_draws_by_question(tmp_path):
+    judge = tmp_path / "notes" / "dupes-trial" / "judge"
+    judge.mkdir(parents=True)
+    rows = [(str(i), "part", "distinct", "two-reported" if i % 3 == 0 else "heard-or-part" if i % 3 == 1 else "told-clause", "w")
+            for i in range(1, 121)]
+    (judge / "splits.tsv").write_text("jpair\tsonnet\topus\tquestion\twhy\n" + "".join("\t".join(r) + "\n" for r in rows))
+    (judge / "links.tsv").write_text("jpair\tlinks\n" + "".join(f"{i}\t{'siblings' if i <= 30 else ''}\n" for i in range(1, 121)))
+    got = dupetrial.ownersample(str(tmp_path))
+    assert all(int(j) > 30 for _, j, _, _ in got)
+    assert [q for q, *_ in got] == ["meeting"] * 40 + ["told"] * 30
+    assert sum(1 for q, _, s, _ in got if s == "two-reported") == 20 and sum(1 for q, _, s, _ in got if s == "told-clause") == 30
+    assert got == dupetrial.ownersample(str(tmp_path))

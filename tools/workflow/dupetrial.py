@@ -4,6 +4,7 @@ measures 1 and 3; the owner's order of Dec. 16, 2026). Reads only; writes only w
     python3 tools/workflow/dupetrial.py pairs WORKTREE PATCH LABEL >> PAIRS.tsv
     python3 tools/workflow/dupetrial.py sheets PAIRS.tsv OUTDIR PARTS
     python3 tools/workflow/dupetrial.py judgesheets OUTDIR PARTS SAMPLE BATCH...
+    python3 tools/workflow/dupetrial.py ownerpage notes/dupes-trial/owner/sample.html
 
 1. pairs: in WORKTREE (its tree, inbox and ledger, as the arm saw them; the bib package is loaded from the
    worktree, with BIB_ROOT set to it), for each calendar entry PATCH adds: every entry `./bib dupes` keeps for it at
@@ -18,6 +19,8 @@ measures 1 and 3; the owner's order of Dec. 16, 2026). Reads only; writes only w
    measured against the tree, the other waiting patches, and itself. Pairs across two lists of one arm are not
    counted; the lists' spans do not meet.
 6. judgelinks: `jpair links` for every pair of the judges' key, from links() (STYLE 7).
+7. ownerpage OUT: the owner's sample of the two questions the judges split on (STYLE 8), as a page: OUT, and
+   sample.tsv beside it.
 5. judgesheets OUTDIR PARTS SAMPLE BATCH...: the judges' sheets (README, measure 1, as amended Dec. 16): every pair
    a screen sheet of BATCH (a name such as s1, read from notes/dupes-trial/screen/BATCH-*.tsv and key-BATCH.tsv) does not
    call `distinct`, and SAMPLE pairs (seed 1961) drawn from all the batches' `distinct` pairs together. A pair with no
@@ -303,14 +306,14 @@ def judgesheets(outdir, parts, sample, batches, root="."):
           f"{sum(1 for c in chosen if c[3] == 'sample')} drawn), {parts} sheets in {outdir}")
 
 
-def judgelinks(root="."):
-    """Rows `jpair links` for the judges' key (notes/dupes-trial/screen/key-judge.tsv): links() of each pair's entries."""
+def judgeentries(root="."):
+    """(jpair, a, b) for every pair of the judges' key (notes/dupes-trial/screen/key-judge.tsv): its two entries."""
     labels = {}
     for b in ("s1", "s2"):
         for r in csv.DictReader(open(os.path.join(root, SCREEN, f"key-{b}.tsv")), delimiter="\t"):
             labels.setdefault((b, int(r["pair"])), (r["label"], r["a_id"], r["b_id"]))
     _, _, store = load_bib(os.path.join(root, ".claude", "worktrees", "dup-A"))
-    tree, cache, out = tree_entries(store.Series()), {}, []
+    tree, cache = tree_entries(store.Series()), {}
     for r in csv.DictReader(open(os.path.join(root, SCREEN, "key-judge.tsv")), delimiter="\t"):
         label, a_id, b_id = labels[(r["batch"], int(r["screen_pair"]))]
         wt = os.path.join(root, ".claude", "worktrees", "dup-" + label.split("-")[0])
@@ -318,9 +321,61 @@ def judgelinks(root="."):
         if (wt, patch) not in cache:
             cache[(wt, patch)] = patch_entries(wt, patch)
         mine = cache[(wt, patch)]
-        a, b = mine.get(a_id) or tree.get(a_id) or {}, mine.get(b_id) or tree.get(b_id) or {}
-        out.append((r["jpair"], links(a, b, a_id, b_id)))
+        yield r["jpair"], mine.get(a_id) or tree.get(a_id) or {"id": a_id}, mine.get(b_id) or tree.get(b_id) or {"id": b_id}
+
+
+def judgelinks(root="."):
+    """Rows `jpair links` for the judges' key: links() of each pair's entries."""
+    return [(j, links(a, b, a.get("id"), b.get("id"))) for j, a, b in judgeentries(root)]
+
+
+# STYLE 8: the owner's own sample of the two open questions (owner, Dec. 16, 2026, night): pairs on which the judges
+# split, none joined by part_of or follows, drawn (seed 1961) by the sorters' question.
+OWNER = {"meeting": (("two-reported", 20), ("heard-or-part", 20)), "told": (("told-clause", 30),)}
+
+
+def ownersample(root=".", seed=1961):
+    """[(question, jpair, sort, why)]: OWNER's draw from notes/dupes-trial/judge/splits.tsv, leaving out the pairs
+    links.tsv joins; within a question, shuffled."""
+    judge = os.path.join(root, "notes", "dupes-trial", "judge")
+    joined = {r["jpair"] for r in csv.DictReader(open(os.path.join(judge, "links.tsv")), delimiter="\t") if r["links"]}
+    rows = [r for r in csv.DictReader(open(os.path.join(judge, "splits.tsv")), delimiter="\t") if r["jpair"] not in joined]
+    rng, out = random.Random(seed), []
+    for q, groups in OWNER.items():
+        mine = []
+        for sort, n in groups:
+            pool = sorted((r for r in rows if r["question"] == sort), key=lambda r: int(r["jpair"]))
+            mine += [(q, r["jpair"], sort, r["why"]) for r in rng.sample(pool, min(n, len(pool)))]
+        rng.shuffle(mine)
+        out += mine
     return out
+
+
+def ownerpage(out, root="."):
+    """The owner's sample as JSON for the page (tools/workflow/ownerpage.html): each pair's entries and the two
+    judges' verdicts and quotes; OUT is written, and the key beside it as sample.tsv."""
+    import json
+    judge = os.path.join(root, "notes", "dupes-trial", "judge")
+    chosen = ownersample(root)
+    want = {j for _, j, _, _ in chosen}
+    said = {}
+    for who in ("sonnet", "opus"):
+        for k in range(1, 31):
+            for r in csv.DictReader(open(os.path.join(judge, f"{who}-{k}.tsv")), delimiter="\t"):
+                if r["pair"] in want:
+                    said[(who, r["pair"])] = (r["verdict"], r.get("quote") or "")
+    ents = {j: (a, b) for j, a, b in judgeentries(root) if j in want}
+    keep = ("id", "thread", "also", "when", "c", "n", "part_of", "follows")
+    one = lambda e: {k: e[k] for k in keep if e.get(k)}
+    data = [{"q": q, "jpair": j, "sort": s, "why": w, "a": one(ents[j][0]), "b": one(ents[j][1]),
+             "sonnet": said.get(("sonnet", j), ("", "")), "opus": said.get(("opus", j), ("", ""))} for q, j, s, w in chosen]
+    html = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ownerpage.html")).read()
+    os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
+    with open(out, "w") as fh:
+        fh.write(html.replace("/*DATA*/[]", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
+    with open(os.path.join(os.path.dirname(os.path.abspath(out)), "sample.tsv"), "w") as fh:
+        fh.write("n\tquestion\tjpair\tsort\n" + "".join(f"{i}\t{q}\t{j}\t{s}\n" for i, (q, j, s, _) in enumerate(chosen, 1)))
+    return data
 
 
 def main(argv):
@@ -334,6 +389,8 @@ def main(argv):
         print("\n".join(bad) or "0 problems")
     elif argv[:1] == ["judgelinks"] and len(argv) == 1:
         sys.stdout.write("jpair\tlinks\n" + "".join(f"{j}\t{k}\n" for j, k in judgelinks()))
+    elif argv[:1] == ["ownerpage"] and len(argv) == 2:
+        print(f"{len(ownerpage(argv[1]))} pairs in {argv[1]}")
     elif argv[:1] == ["judgesheets"] and len(argv) >= 5:
         judgesheets(argv[1], int(argv[2]), int(argv[3]), argv[4:])
     else:
