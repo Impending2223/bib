@@ -15,7 +15,13 @@
 # - {at: '299–300', of: x.1961-03-15.commonwealth-communique-mar-15, kind: quotation}
 # - {at: '301–02', of: x.1961-03-21.macmillan-to-maud-mar-21, kind: quotation}
 # - {at: '297–99', of: x.1961-03-24.macmillan-diary-mar-24, kind: diary}
-# - {at: '313', of: x.1960-03-28.macmillan-diary-mar-28, kind: diary}
+# - {at: '313, 315', of: x.1960-03-28.macmillan-diary-mar-28, kind: diary}
+# - {at: '313', of: x.1960-03-13.macmillan-diary-mar-13, kind: diary}   (audit)
+# - {at: '288', of: x.1960-09-07.sandys-report-accra, kind: quotation}   (audit)
+# - {at: '300', of: x.1961-03-16.macmillan-commons-statement, kind: quotation}   (audit)
+# - {at: '302', of: x.1961-03-22.salisbury-lords-speech, kind: quotation}   (audit)
+# - {at: '302-03', of: x.1961-03-22.hailsham-lords-speech, kind: quotation}   (audit)
+# - {at: '303-05', of: x.1961-03-22.macmillan-commons-speech, kind: quotation}   (audit)
 # - {at: '315', of: x.1960-04-01.macmillan-diary-apr-1, kind: diary}
 # - {at: '315–16', of: x.1960-04-05.macmillan-diary-apr-5, kind: diary}
 # - {at: '316', of: x.1960-07-09.macmillan-diary-jul-9, kind: diary}
@@ -24,7 +30,7 @@
 # - {at: '251–52 n.9', of: x.1960-04-08.esterline-mr-review-of-cuban-operation, kind: citation}
 # The Esterline row is new here; the memorandum itself is quoted at 251-52 and dated by the note.
 #
-# People rows added to sources/people.yaml by this reader: romagna-jack, welensky-roy, maud-john, astor-gavin, salisbury-marquess-of
+# People rows added to sources/people.yaml by this reader: jack-romagna, gavin-astor, lord-salisbury (the audit: lord-salisbury is the FRUS person salisbury-robert-a-j-g; the patch now tags that key). Welensky and Maud were already rows (welensky-roy, maud-john-r-p).
 
 - id: x.1960-07-13.macmillan-to-verwoerd-jul-13
   what: Macmillan to Verwoerd, July 13, 1960 (message on South Africa and the Commonwealth)
@@ -38,7 +44,7 @@
   read: false
 
 - id: x.1960-08-02.macmillan-to-verwoerd-aug-2
-  what: Macmillan to Verwoerd, Aug. 2, 1960 (message, through the South African High Commissioner, on the referendum)
+  what: Macmillan to Verwoerd, Aug. 2, 1960 (a further appeal, after Verwoerd's message through the South African High Commissioner on the referendum)
   kind: letter
   date: '1960-08-02'
   where: "printed in Macmillan, Pointing the Way (1972), 286\u201387"
@@ -232,5 +238,71 @@
   agent: Esterline
   made: contemporaneous
   form: original
+  open: not held
+  read: false
+
+- id: x.1960-03-13.macmillan-diary-mar-13
+  what: "Macmillan's diary, Mar. 13, 1960 (de Gaulle on the Six and the Seven, as quoted in Pointing the Way)"
+  kind: diary
+  date: '1960-03-13'
+  where: "printed in Macmillan, Pointing the Way (1972), 313"
+  agent: Macmillan
+  made: contemporaneous
+  form: print
+  open: not held
+  read: false
+
+- id: x.1960-09-07.sandys-report-accra
+  what: "Sandys, report from Accra to Macmillan, Sept. 7, 1960 (the conference with Nkrumah, as quoted in Pointing the Way)"
+  kind: report
+  date: '1960-09-07'
+  where: "printed in Macmillan, Pointing the Way (1972), 288"
+  agent: Sandys
+  made: contemporaneous
+  form: print
+  open: not held
+  read: false
+
+- id: x.1961-03-16.macmillan-commons-statement
+  what: "Macmillan, statement in the House of Commons on South Africa, Mar. 16, 1961 (as quoted in Pointing the Way)"
+  kind: statement
+  date: '1961-03-16'
+  where: "Parliamentary Debates (Hansard), House of Commons; printed in Macmillan, Pointing the Way (1972), 300"
+  agent: Macmillan
+  made: contemporaneous
+  form: print
+  open: not held
+  read: false
+
+- id: x.1961-03-22.salisbury-lords-speech
+  what: "Lord Salisbury, speech in the House of Lords on the Commonwealth Conference, Mar. 22 or 23, 1961 (as quoted in Pointing the Way)"
+  kind: speech
+  date: '1961-03-22'
+  where: "Parliamentary Debates (Hansard), House of Lords; printed in Macmillan, Pointing the Way (1972), 302"
+  agent: Salisbury
+  made: contemporaneous
+  form: print
+  open: not held
+  read: false
+
+- id: x.1961-03-22.hailsham-lords-speech
+  what: "Lord Hailsham, reply for the Government in the House of Lords, Mar. 22 or 23, 1961 (as quoted in Pointing the Way)"
+  kind: speech
+  date: '1961-03-22'
+  where: "Parliamentary Debates (Hansard), House of Lords; printed in Macmillan, Pointing the Way (1972), 302-03"
+  agent: Hailsham
+  made: contemporaneous
+  form: print
+  open: not held
+  read: false
+
+- id: x.1961-03-22.macmillan-commons-speech
+  what: "Macmillan, speech in the House of Commons on the Commonwealth Conference, Mar. 22 or 23, 1961 (as quoted in Pointing the Way)"
+  kind: speech
+  date: '1961-03-22'
+  where: "Parliamentary Debates (Hansard), House of Commons; printed in Macmillan, Pointing the Way (1972), 303-05"
+  agent: Macmillan
+  made: contemporaneous
+  form: print
   open: not held
   read: false

@@ -51,3 +51,85 @@ The rows on 1957, 1959, the DIA (Aug. 1961, entered from its own document) and t
 The assignment's line that the leads "wait for a Sonnet reader and are not exclusions": documents already read are to be entered by whoever read them (C31), so the audit entered the acts they report.
 
 Tokens: about 1.5 million read across two contexts (an estimate).
+
+## Second audit (Dec. 18, 2026)
+
+Claude (Opus), auditor. It read the patch as the first audit left it (134 ops) and checked every op against its page again. The patch now has 216 ops: 197 adds, 5 edits, 7 add-words, 3 check, 1 to-check and 3 follows. `./bib patch-check`: 0 errors. Its 290 warnings are all same-day notices; the second audit read each high pair from `./bib dupes`.
+
+### Pages opened
+
+- FRUS 1961–63, from the stored text: XX, docs. 3, 8; XXIV, docs. 4, 9; XVII, doc. 2; X, docs. 6, 13; XIV, docs. 1, 250, 263; VII–IX, microfiche supp., docs. 226, 227, 339; XXI, docs. 36, 360; XXV, docs. 3, 78, 82, 356; X–XII, microfiche supp., docs. 236, 237; XVI, doc. 358.
+- Poole, DTIC ADA551509, pp. 256–57.
+- 106 Cong. Rec., govinfo pt. 9, PDF p. 56 (printed 11192–93), read from the page image.
+- UN doc. A/4711, PDF pp. 8–22 (printed pp. 4–18), read from the OCR text. The extraction also printed pars. 36–42. The audit checked only the reader's paragraphs against it and entered nothing from pars. 36–42; they stay with the next reader.
+
+### Faults, by kind
+
+- C25 (1). `cal.1961-01-09.congo` (XX, doc. 3): "the Embassy is against" is not on the page. The words are struck and a Check is added.
+- C7 (6). Each is split or folded:
+  - `cal.1961-01-09.laos-4` (XXIV, doc. 4): the Soviet airlift is a second act. It is now `cal.1961-01-09.laos-9`.
+  - `cal.1961-01-09.berlin-and-vienna-4` (XIV, doc. 1): the milk and pork shortages are a further fact, now entered as `-8`.
+  - `cal.1960.west-germany` (VII–IX, microfiche supp., doc. 339): the House vote and the majority sentiment in Congress are two acts. The sentiment is now `cal.1960.west-germany-2`.
+  - `cal.1961-02-15.congo-12` (A/4711): two documents in one entry. The Commission's message is now `cal.1961-02-15.congo-13`.
+  - Roll call No. 202 (Cong. Rec. 11192) was entered twice, as the law-of-the-sea edit and as `cal.1960-05-26.united-nations-2`. The two are folded into the edit, which now holds Executive V, with `also: [united-nations]`. The add is struck and its ledger claim released.
+  - `cal.1961-03-20.congo` (A/4711): it held the report's own condemnation. That moves to the report's entry; see C5/C8.
+- C19 (1). `cal.1961-12-31.france` (XIV, doc. 250): the Names line listed Macmillan, Adenauer, Dillon and Harriman, who are not in `c`. A sentence of the letter that names them, with Algeria, is added to `c`.
+- C14 (2). `cal.1960-12-27.congo-8` (A/4711): the place is unsupported; "Check: the place" added. `cal.1961-01.congo-5` (A/4711): the second stay ran from Jan. 24 to Feb. 20. `when` now reads "Jan., after the 24th, to Feb. 20", with a Check.
+- C26 (1). A/4711: the Feb. 15 message is n.12, not n.11. `congo-12` now cites n.11 only, and `congo-13` cites n.12.
+- C5/C8 (1). The report A/4711 itself (Mar. 20, 1961) is entered, as `cal.1961-03-20.congo-2`; the tree lacked it. The Mar. 20 entry points to it.
+- C31 (77 entries). Every act reported in a document the reader read and set aside "for want of time" is entered by the audit:
+  - XVI, doc. 358 (Turkey, Aug. 1960 to Feb. 1961): 20.
+  - X–XII, microfiche supp., doc. 236: 23. Doc. 237: 8.
+  - XXI, doc. 360: 7. It also became the read primary of `cal.1962-10-23.africa`, by an edit that drops its To check.
+  - XXIV, doc. 9: 3. XIV, doc. 250: 3. XIV, doc. 1: 3.
+  - XIV, doc. 263: 2, and one add-words on `cal.1962-01-11.europe-and-the-alliance-france`.
+  - XVII, doc. 2: 2, and one add-words on `cal.1961-01-09.middle-east-dimona`.
+  - XXIV, doc. 4: 1. XXV, doc. 78: 1 (the DIA, Aug. 1961). VII–IX, microfiche supp., doc. 339: 1.
+  - Poole, 257: 1 (ISA agrees with the Chiefs' appraisals).
+  - A/4711: 2.
+- Tree bug (1). The Names line of `cal.1961-01-05.defense-2` was split into single letters. It is mended by an edit on base 0eef0ba8.
+
+The tags, places and threads were sampled on one in five of the reader's adds: no fault.
+
+### The audit's own corrections, made before hand-in
+
+- `dupes` showed that the radio boat entered from doc. 237 (by Jan. 2) is the FRD's boat of doc. 236. The two are folded into `cal.1961-01.cuba-bay-of-pigs-13`, with "Check: whether Barnes's boat ... is the FRD's", and the claim on `cal.1961-01-02.cuba-bay-of-pigs-4` is released.
+- Two cite ops, d250 on `cal.1961-11-02.testing` and d236 on `cal.1960-05-17.cuba`, were dropped. FRUS has no card for the op to name, and the two letters only restate what those entries already source.
+
+### The day's order
+
+The later entry in each pair takes `follows`:
+
+- `cal.1961-01-10.turkey-3` follows `-2` (the refusal is delivered after it is made).
+- `cal.1961-01-10.turkey-5` follows `-4`.
+- `cal.1962-10-23.africa-4` follows `-3`.
+- `cal.1961-01-09.middle-east-dimona` follows `-4`. Basis: XVII, doc. 2, "he had given his word".
+- `cal.1962-10-23.africa` follows `-2`. Basis: XXI, doc. 360, "The recent decision ... has moved me".
+
+No other order is shown. In particular, the Cowles letter (`cal.1961-01-10.europe-and-the-alliance-turkey`) reports the Turkish acts, but nothing shows which of them it comes directly after.
+
+### Witnesses and register
+
+- Eight witness rows added, all not held: Ankara telegrams 788, 789, 805 and 965; Paris telegrams 28 and 31; McGhee to Williams, Nov. 5, 1962; UN doc. A/4690.
+- Register rows added to `sources/people.yaml`: morin, holden-roberto, agostinho-neto.
+
+### A question for the owner, not a fault
+
+The tree gives the X–XII microfiche supplement's "Made public" year as 1998 in 69 entries and as 2021 in 24, among them doc. 236. The patch follows the tree's 2021 for docs. 236–37. No rule or table settles it.
+
+### Pages unread after this audit
+
+- A/4711: pars. 36–42, sections III–VI, the annexes and the front matter.
+- 106 Cong. Rec. 11112–11191.
+- XXV, doc. 78: the "subsequently adopted many recommendations", a lead with no day, which waits for a Sonnet reader.
+- The archival telegrams cited with no copy (the witness rows).
+- XIV, docs. 176 and 187 n.2 (Oct. 1961), for the October 1961 reader.
+
+XVI, doc. 358; X–XII, microfiche supp., docs. 236–37; XXI, doc. 360; and XXIV, doc. 9 are now entered and no longer wait.
+
+### Disregarded under C1
+
+- The assignment's line that the leads "wait for a Sonnet reader and are not exclusions", insofar as it covered documents already read.
+- The reader's ground "for want of time" is none C1 allows: every act set aside on it is entered, since documents already read are entered by whoever read them (C31).
+
+Tokens: about 1.2 million read across two contexts (an estimate).

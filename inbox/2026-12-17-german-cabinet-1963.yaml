@@ -1,5 +1,5 @@
 patch: 2026-12-17-german-cabinet-1963
-by: Claude (Sonnet), reader, Dec. 17, 2026
+by: Claude (Sonnet), reader, Dec. 17, 2026; audited by Claude (Opus), Dec. 18, 2026 (notes/book-checks/audit-2026-12-17-german-cabinet-1963.md)
 ops:
 - add:
     entry:
@@ -31,8 +31,6 @@ ops:
       when: By Feb. 28
       date: '1963-02-28'
       thread: west-germany
-      follows:
-      - cal.1963-01-25.west-germany
       c: Blank, the Labor Minister, on the Foreign Office's recommendation receives the Moroccan Labor Minister and promises him an agreement on employing Moroccan workers in the Federal Republic, chiefly in mining.
       n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 7 (Blank tells the Cabinet that he "has received" the minister and "promised" the agreement; no day is given). See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-13]]. Names: Blank. Check: the day, which the minutes do not give; the Moroccan minister''s name.'
       tags:
@@ -69,6 +67,7 @@ ops:
       when: May 16
       date: '1962-05-16'
       thread: west-germany
+      place: bonn
       c: 'Bundestag debate on coal and energy policy, in which Erhard gives the pledges the miners'' union later holds him to: a yearly hard-coal output of 140 million tons secured, oil imports licensed.'
       n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP C, n.5 (the union''s letter of Feb. 19, 1963 cites "Erhard''s pledges from the Bundestag debate of May 16, 1962"; Stenographische Berichte, vol. 51, 1258–98). To check: the Bundestag''s record, pp. 1258–98. Names: Erhard. Check: what Erhard said, which the note gives only as the union''s demand.'
       tags:
@@ -103,11 +102,14 @@ ops:
       when: Nov. 29
       date: '1962-11-29'
       thread: berlin-and-vienna
-      c: The Soviet government sends the American government a note, which the Cabinet's minutes cite beside the Soviet protests that the trial to ban the VVN sits in Berlin.
-      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 4, n.23 (the note of Nov. 29, 1962, in *Dokumente zur Deutschlandpolitik* IV, 8/2, 1449–50). To check: the note. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-10]]. Check: the note''s subject; the place.'
+      place: moscow
+      c: Soviet note to the American government. The edition gives it for the Soviet protests, which Carstens cites to the Cabinet on Feb. 28, 1963, that the trial to ban the VVN sits in Berlin.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 4, n.23 (the note of Nov. 29, 1962, in *Dokumente zur Deutschlandpolitik* IV, 8/2, 1449–50). To check: the note. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-10]]. Names: Carstens. Check: the note''s subject; the place.'
       tags:
       - polity:ussr
       - polity:us
+      - name:carstens-karl
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-02-18.west-germany
@@ -213,12 +215,16 @@ ops:
       when: Oct. 23
       date: '1963-10-23'
       thread: west-germany
-      c: Erhard, the Chancellor, meets representatives of the CDU/CSU and FDP caucuses on the federal finances for 1964 and a ranking of the extra spending to be expected.
-      n: '[[w.kabinettsprotokolle-1963]], 96th session ([Oct. 23, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/ec09616f-c6a0-403c-ad66-09ff2723f585)), TOP A, n.1 (Erhard tells the Cabinet it is to take place "am Nachmittag"). To check: that it took place as announced. See [[cal.1963-10-23.europe-and-the-alliance-federal-republic-9]]. Names: Erhard. Check: who came; the place.'
+      time_range:
+      - '1963-10-23T11:00Z'
+      - '1963-10-23T17:00Z'
+      time_band: afternoon
+      time_zone: Europe/Berlin
+      c: A talk with representatives of the CDU/CSU and FDP caucuses, announced by Erhard to the Cabinet that morning for the afternoon, on the federal finances in 1964 and an order of rank for the extra spending to be expected.
+      n: '[[w.kabinettsprotokolle-1963]], 96th session ([Oct. 23, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/ec09616f-c6a0-403c-ad66-09ff2723f585)), TOP A, n.1 (Erhard: it "will take place" "am Nachmittag"). See [[cal.1963-10-23.europe-and-the-alliance-federal-republic-9]]. Names: Erhard. Check: that it took place as announced; who came; the place.'
       tags:
       - polity:de
       - name:erhard-ludwig
-      - ok:fields-time
 - add:
     entry:
       id: cal.1963-10-31.west-germany
@@ -226,8 +232,8 @@ ops:
       date: '1963-10-31'
       thread: west-germany
       place: bonn
-      c: 'The All-German Ministry writes the Chancellery asking that the minutes of the 96th sitting be corrected on war-victims'' pensions: its minister had not ruled out applying Art. 113 of the Basic Law to them, and the minutes should say so.'
-      n: '[[w.kabinettsprotokolle-1963]], 96th session ([Oct. 23, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/ec09616f-c6a0-403c-ad66-09ff2723f585)), TOP A, n.2 (the letter of Oct. 31, 1963, B 136/36308; the corrected wording printed in the edition). To check: the letter. See [[cal.1963-10-23.europe-and-the-alliance-federal-republic-9]]. Check: the place.'
+      c: 'The All-German Ministry asks that the minutes of the 96th sitting be corrected on war victims'' pensions: its minister held that Art. 113 of the Basic Law should not be invoked for them, where the draft had him not ruling it out; and the draft''s closing sentence, that the caucuses be told invoking Art. 113 would not restore the Government''s bill but first block any rise in benefits, to go.'
+      n: '[[w.kabinettsprotokolle-1963]], 96th session ([Oct. 23, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/ec09616f-c6a0-403c-ad66-09ff2723f585)), TOP A, n.2 (the letter of Oct. 31, 1963, B 136/36308; the edition prints the corrected wording and gives the draft''s in the note). To check: the letter. See [[cal.1963-10-23.europe-and-the-alliance-federal-republic-9]]. Check: to whom; the place.'
       tags:
       - polity:de
 - add:
@@ -309,23 +315,6 @@ ops:
       - ok:fields-place
 - add:
     entry:
-      id: cal.1963-01-02.france
-      when: Jan. 2
-      date: '1963-01-02'
-      thread: france
-      also:
-      - west-germany
-      place: paris
-      c: Adenauer arrives in Paris in the afternoon, by Mayer's date; de Gaulle says the word "treaty" only the next day.
-      n: '[[w.mayer-adenauer-and-kennedy]], 91 ("the afternoon of 2 January 1963"). Names: Adenauer, de Gaulle. Check: the printed date, which cannot be Jan. 2 (the visit and the signing were Jan. 20–22; the Jan. 20 evening at the German embassy, [[cal.1963-01-20.europe-and-the-alliance-federal-republic]]); the day de Gaulle first said "treaty".'
-      tags:
-      - polity:de
-      - polity:fr
-      - name:adenauer-konrad
-      - name:de-gaulle-charles
-      - ok:fields-time
-- add:
-    entry:
       id: cal.1963-01.europe-and-the-alliance
       when: Jan., after the 22nd
       date: 1963-01
@@ -333,12 +322,14 @@ ops:
       also:
       - west-germany
       at: after 1963-01-22
+      place: washington
       c: Ball writes in his memoirs that he can "hardly overestimate the shock produced in Washington" by the treaty or the speculation that followed. By Mayer, the White House even feared a future Paris–Bonn–Moscow deal that would reunify a neutral Germany.
       n: '[[w.mayer-adenauer-and-kennedy]], 91 (Ball, *The Past Has Another Pattern*, 271, in n.76; the White House''s fear, n.77, citing Ball and McGhee). To check: Ball''s memoirs, 271; McGhee, *At the Creation of a New Germany*, 23. Names: Ball. Check: the day; the fear is Mayer''s account.'
       tags:
       - polity:us
       - polity:de
       - name:ball-george-w
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963.europe-and-the-alliance-2
@@ -366,7 +357,7 @@ ops:
       n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 1990 A–D. Names: Wacher, Erler, Ritzel, Wehner.'
       tags:
       - polity:de
-      - name:abgeordneter-wacher
+      - name:wacher
       - name:erler-fritz-k-g
       - name:heinrich-georg-ritzel
       - name:wehner-herbert
@@ -382,11 +373,13 @@ ops:
       follows:
       - cal.1962-11-07.west-germany
       c: 'Erler (SPD): whoever brands the SPD again with solidarity with traitors, or doubts its will to defend the state, does the nation a bad turn and gives Ulbricht and Khrushchev illusions. The Bundestag''s task is not to judge the charge of treason, which is for the courts, but to control the Government. He reads from the *Frankfurter Allgemeine Zeitung* on Ahlers''s "inexplicable" arrest at Málaga, and cites von Hase, the Government''s spokesman, as admitting not only clumsiness but defects of procedure. He asks that the Defense Minister, in his question for the next day, begin a talk on briefing the whole press and not only the journalists on the Government''s line.'
-      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 1990 D–1993 A. Names: Erler.'
+      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 1990 D–1993 A. Names: Erler, Ulbricht, Khrushchev, Ahlers.'
       tags:
       - polity:de
       - name:erler-fritz-k-g
-      - name:wehner-herbert
+      - name:ulbricht-walter
+      - name:khrushchev-nikita-s
+      - name:ahlers-conrad
 - add:
     entry:
       id: cal.1962-11-07.west-germany-3
@@ -398,12 +391,15 @@ ops:
       follows:
       - cal.1962-11-07.west-germany-2
       c: 'Adenauer: Erler is skilful at drawing the debate away from its core. It was set off by Ritzel''s declaration, which the SPD joins; he objects to two of its passages and to setting the traitor against the people to be protected. The Federal Prosecutor said yesterday that an active Bundeswehr colonel told Augstein and the editors on Oct. 18 that proceedings for treason were opened; he doubts they left their papers lying. He does not read the *Spiegel*, and Augstein earns money on treason and on agitation against the coalition parties. It does not matter to him whether Ahlers is arrested at Málaga or Hamburg. He will fly to Washington next Tuesday at Kennedy''s invitation, for two days, and the talk of Gestapo methods in the American press harms the common cause; he was twice arrested himself. Errors of officials are to be examined calmly.'
-      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 1993 A–1995 A. Names: Adenauer, Kennedy, Wehner.'
+      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 1993 A–1995 A. Names: Adenauer, Erler, Ritzel, Augstein, Ahlers, Kennedy.'
       tags:
       - polity:de
       - name:adenauer-konrad
+      - name:erler-fritz-k-g
+      - name:heinrich-georg-ritzel
+      - name:augstein-rudolf
+      - name:ahlers-conrad
       - name:kennedy-john-f
-      - name:wehner-herbert
       - polity:us
 - add:
     entry:
@@ -469,7 +465,7 @@ ops:
       n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 1999 A–2001. Names: Güde, Arndt, Ritzel.'
       tags:
       - polity:de
-      - name:dr-gude
+      - name:gude
       - name:arndt-adolf
       - name:heinrich-georg-ritzel
       - ok:fields-time
@@ -488,7 +484,7 @@ ops:
       tags:
       - polity:de
       - name:dr-schafer
-      - name:dr-gude
+      - name:gude
       - name:hermann-hocherl
 - add:
     entry:
@@ -504,7 +500,7 @@ ops:
       n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2004 C–2005 A. Names: Memmel, Wittrock.'
       tags:
       - polity:de
-      - name:abgeordneter-memmel
+      - name:memmel
       - name:karl-wittrock
 - add:
     entry:
@@ -517,13 +513,12 @@ ops:
       follows:
       - cal.1962-11-07.west-germany-9
       c: 'Barzel again: he has heard no proof of illegality; one can talk a state sick as well as pray it well. He asks Döring and Güde, if they have evidence, to give it, and asks for no hasty judgments in the press either. Eighteen questions were put, answered at unusual speed; he proposes, without a motion, waiting for the second part of the answers at question time next day, which broke off just where the Interior Minister could have answered on Málaga. The State needs an atmosphere of clarity, not of unproved suspicions.'
-      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2005 C–2006 A. Names: Barzel, Döring, Güde, Erler.'
+      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2005 C–2006 A. Names: Barzel, Döring, Güde.'
       tags:
       - polity:de
       - name:barzel-rainer
-      - name:erler-fritz-k-g
       - name:abgeordneter-doring
-      - name:dr-gude
+      - name:gude
 - add:
     entry:
       id: cal.1962-11-07.west-germany-11
@@ -552,15 +547,12 @@ ops:
       follows:
       - cal.1962-11-07.west-germany-11
       c: 'Höcherl: Sänger''s speech was met in advance by question time. The proofs were seized not to censor but as evidence, and read by the judge. On Málaga, the deputy head of the Federal Criminal Office sent the warrant to the embassy at Madrid hours after the Spanish police had arrested Ahlers, and asked by telephone that the arrest be lifted; whether an order to execute the warrant had gone out at 2 a.m. on the 27th he has not been able to settle. He rejects as slander the charge that he gloated over the *Spiegel*''s fall. A second proceeding is pending: tomorrow the Federal Constitutional Court sits on the side matters, and the debate between the two dates acts as a tribunal and presses on the court. The Opposition has a right to ask, and the Government is as keen as it to learn whether all was lawful; but "useful fools" slander Germany abroad.'
-      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2007 C–2010 A. Names: Höcherl, Sänger, Schäfer, Erler, Strauss.'
+      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2007 C–2010 A. Names: Höcherl, Sänger, Ahlers.'
       tags:
       - polity:de
       - name:hermann-hocherl
       - name:fritz-sanger
-      - name:dr-schafer
-      - name:erler-fritz-k-g
-      - name:strauss-franz-josef
-      - name:dr-dehler
+      - name:ahlers-conrad
       - ok:fields-time
 - add:
     entry:
@@ -573,15 +565,14 @@ ops:
       follows:
       - cal.1962-11-07.west-germany-12
       c: 'Erler (SPD): the application at the Federal Constitutional Court for an interim order, for the return of rooms and objects, has nothing to do with the arrest in Spain. The sharp style of the debate was brought on by the Chancellor after question time, not by Ritzel''s declaration, as Güde himself said it gave no cause for popular excitement. If anyone formed an opinion in the main case it was the Chancellor, who treated as convicted a man whose case is pending. He accepts Barzel''s advice to clarify the rest at next day''s question time.'
-      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2010 A–D. Names: Erler, Höcherl, Güde, Barzel, Adenauer.'
+      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2010 A–D. Names: Erler, Ritzel, Güde, Barzel, Adenauer.'
       tags:
       - polity:de
       - name:erler-fritz-k-g
-      - name:hermann-hocherl
-      - name:dr-gude
+      - name:heinrich-georg-ritzel
+      - name:gude
       - name:barzel-rainer
       - name:adenauer-konrad
-      - name:rasner-will
 - add:
     entry:
       id: cal.1962-11-07.west-germany-14
@@ -593,10 +584,10 @@ ops:
       follows:
       - cal.1962-11-07.west-germany-13
       c: Vice-President Dehler closes the sitting at 3:18 p.m. and calls the next for Thursday, Nov. 8, at 9 a.m.
-      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2011. Names: Dehler.'
+      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2010 D. Names: Dehler.'
       tags:
       - polity:de
-      - name:dr-dehler
+      - name:dehler-thomas
       - ok:fields-time
 - add:
     entry:
@@ -604,27 +595,27 @@ ops:
       when: Nov. 8
       date: '1962-11-08'
       thread: west-germany
-      c: Karlsruhe. The Federal Constitutional Court sits on the *Spiegel*'s application for an interim order, for the return of its rooms and objects; the matter is separate from the criminal proceeding.
-      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2008, 2010 (Höcherl: "tomorrow"; Erler: the application for an interim order). To check: the Court''s record. See [[cal.1962-11-07.europe-and-the-alliance-federal-republic]]. Names: Höcherl, Erler. Check: that it sat on Nov. 8 as Höcherl said; the place, Karlsruhe, where the Court sits; the hour.'
+      c: The Federal Constitutional Court sits on the *Spiegel*'s application for an interim order, for the return of its rooms and objects; the matter is separate from the criminal proceeding.
+      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2008, 2010 (Höcherl: "tomorrow"; Erler: the application for an interim order). To check: the Court''s record. See [[cal.1962-11-07.europe-and-the-alliance-federal-republic]]. Names: Höcherl, Erler. Check: that it took place as announced; the place; the hour.'
       tags:
       - polity:de
       - name:hermann-hocherl
       - name:erler-fritz-k-g
       - ok:fields-time
-      - ok:fields-place
 - add:
     entry:
       id: cal.1963-07-23.west-germany
       when: July 23
       date: '1963-07-23'
       thread: west-germany
-      c: Kennedy writes Adenauer that the test-ban negotiations at Moscow are about to end. Adenauer answers cautiously on July 24.
-      n: '[[w.granieri-ambivalent-alliance]], 180, n.86 (the letter of July 23, *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 776–777; Krone''s notes, 176, July 27). To check: *AAP* 1963, 776–777. Names: Kennedy, Adenauer. Check: the place.'
+      c: Kennedy writes Adenauer that the test-ban negotiations at Moscow are about to end.
+      n: '[[w.granieri-ambivalent-alliance]], 180, n.86 (the letter of July 23, *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 776–777). To check: *AAP* 1963, 776–777. Names: Kennedy, Adenauer. Check: the place.'
       tags:
       - polity:us
       - polity:de
       - name:kennedy-john-f
       - name:adenauer-konrad
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-07-24.west-germany
@@ -646,13 +637,13 @@ ops:
       when: July 28
       date: '1963-07-28'
       thread: west-germany
-      c: 'Brentano writes Adenauer against signing the test-ban treaty: the Federal Republic should work as closely as possible with the French; the signature is unnecessary since Adenauer renounced ABC weapons in 1954, and Brentano, as a former Foreign Minister, will not give up non-recognition of the GDR.'
-      n: '[[w.granieri-ambivalent-alliance]], 181, text and n.91 (Brentano to Adenauer, July 28, 1963, *AAP* 1963, 806–808; Granieri puts the urging "the cabinet" and gives the two letters in the note). To check: *AAP* 1963, 806–808, which letter carries which argument. Names: Brentano, Adenauer. Check: the place; whether Brentano spoke to the Cabinet, which the page says.'
+      c: 'Brentano writes Adenauer against the test-ban treaty. Granieri gives the arguments of this letter and of that to Schröder of July 30 together: the Cabinet to reject the treaty and work "as closely as possible with the French"; a German signature needless, Adenauer having renounced ABC weapons in 1954; no giving up the non-recognition of the GDR.'
+      n: '[[w.granieri-ambivalent-alliance]], 181, text and n.91 (Brentano to Adenauer, July 28, 1963, *AAP* 1963, 806–808; Granieri puts the urging "the cabinet" and gives the two letters in the note). To check: *AAP* 1963, 806–808, which letter carries which argument. Names: Brentano, Adenauer, Schröder. Check: the place; which letter carries which argument.'
       tags:
       - polity:de
       - name:brentano-heinrich-von
       - name:adenauer-konrad
-      - ok:fields-place
+      - name:schroder-gerhard
 - add:
     entry:
       id: cal.1963-07-30.west-germany
@@ -661,8 +652,8 @@ ops:
       thread: west-germany
       follows:
       - cal.1963-07-28.west-germany
-      c: Brentano writes Schröder, urging the Cabinet to reject the test-ban treaty and to work as closely as possible with the French.
-      n: '[[w.granieri-ambivalent-alliance]], 181, text and n.91 (Brentano to Schröder, July 30, 1963, Bundesarchiv, Nachlass Brentano 239/180, 19–21). To check: the letter. See [[cal.1963-07-28.west-germany]]. Names: Brentano, Schröder. Check: the place.'
+      c: Brentano writes Schröder against the test-ban treaty; by Granieri he urges the Cabinet to reject it and to work "as closely as possible with the French".
+      n: '[[w.granieri-ambivalent-alliance]], 181, text and n.91 (Brentano to Schröder, July 30, 1963, Bundesarchiv, Nachlass Brentano 239/180, 19–21). To check: the letter. See [[cal.1963-07-28.west-germany]]. Names: Brentano, Schröder. Check: the place; which letter carries which argument.'
       tags:
       - polity:de
       - name:brentano-heinrich-von
@@ -673,8 +664,8 @@ ops:
       when: Aug. 5
       date: '1963-08-05'
       thread: west-germany
-      c: 'Krone notes in his diary: "We are the victims of the American détente policy." He concludes that West Germany must "activate" its relations with France as insurance against later American demands, though signing the treaty cannot be avoided.'
-      n: '[[w.granieri-ambivalent-alliance]], 181, text and n.92 (Krone, *Aufzeichnungen*, 177–178, "victim" from Aug. 5; "activate" the page puts with Krone, and n.92 dates a later note of Aug. 27 to *Aufzeichnungen* 180–181). To check: *Aufzeichnungen*, 177–178, 180–181, which note carries "activate". Names: Krone. Check: the place.'
+      c: 'Krone in his diary on the test ban: "[W]e are the victims of the American détente policy."'
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.92 (Krone, *Aufzeichnungen*, 177–178; "victim" from Aug. 5). To check: *Aufzeichnungen*, 177–178. Names: Krone. Check: the place. Check: Granieri gives with it, from Krone''s notes of July 31, Aug. 5, 6, 18 and 27 without saying which, that signing cannot be avoided and that relations with France must be "activated" as insurance against later American demands.'
       tags:
       - polity:de
       - name:krone-heinrich
@@ -686,21 +677,20 @@ ops:
       thread: west-germany
       follows:
       - cal.1963-08-05.west-germany
-      c: Krone writes in his diary that the test ban reminds him of Versailles. Strauss makes the same comparison. Brentano publishes an article in the *Deutschland-Union-Dienst* repeating his arguments against signing.
-      n: '[[w.granieri-ambivalent-alliance]], 181, text and n.91–92 (Krone, *Aufzeichnungen*, 178: "I am reminded of Versailles", Aug. 6; Brentano''s article in the DUD, Aug. 6). To check: *Aufzeichnungen*, 178; the DUD, Aug. 6. See [[cal.1963-07-30.west-germany]]. Names: Krone, Strauss, Brentano. Check: when Strauss said it; the place.'
+      c: 'Krone in his diary on the test ban: "I am reminded of Versailles."'
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.92 (Krone, *Aufzeichnungen*, 178, Aug. 6). To check: *Aufzeichnungen*, 178. Names: Krone. Check: the place.'
       tags:
       - polity:de
       - name:krone-heinrich
-      - name:strauss-franz-josef
-      - name:brentano-heinrich-von
+      - ok:fields-place
 - add:
     entry:
       id: cal.1963-09-21.west-germany
       when: Sept. 21
       date: '1963-09-21'
       thread: west-germany
-      c: The Junge Union of Lower Franconia, in a special discussion titled "De Gaulle or Kennedy? German Foreign Policy at a Turning Point", passes resolutions on the test ban and Bonn's choice between Paris and Washington.
-      n: '[[w.granieri-ambivalent-alliance]], 181, n.92 (the meeting of Sept. 21, 1963, Bundesarchiv, B 136/6205). To check: the resolutions, which the page does not give. Check: the place; whether Granieri''s "Bavarian branch" is Lower Franconia.'
+      c: The Junge Union of Lower Franconia meets for a special discussion, "De Gaulle or Kennedy? German Foreign Policy at a Turning Point", and passes resolutions; by Granieri they endorse "activating" relations with France as insurance against American demands.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.92 (the meeting of Sept. 21, 1963, Bundesarchiv, B 136/6205). To check: the resolutions. Check: the place.'
       tags:
       - polity:de
       - ok:fields-place
@@ -718,10 +708,951 @@ ops:
       - polity:us
       - name:schroder-gerhard
       - ok:fields-time
-- cite:
+- add:
+    entry:
+      id: cal.1963-07-27.west-germany
+      when: July 27
+      date: '1963-07-27'
+      thread: west-germany
+      also:
+      - testing
+      c: 'Krone in his diary on the test-ban treaty: "Through this agreement, Ulbricht gets a place at the table."'
+      n: '[[w.granieri-ambivalent-alliance]], 180, n.86 (Krone, *Aufzeichnungen*, 176, July 27). To check: Krone, *Aufzeichnungen*, 176. Names: Krone, Ulbricht. Check: the place.'
+      tags:
+      - polity:de
+      - name:krone-heinrich
+      - name:ulbricht-walter
+- add:
+    entry:
+      id: cal.1963-07.west-germany
+      when: July, after the 25th
+      date: 1963-07
+      thread: west-germany
+      also:
+      - testing
+      at: after 1963-07-25
+      c: The test-ban agreement announced on July 25 surprises Bonn. Its broad accession clause would let the GDR sign as a separate state; fearing legal recognition of the East German regime, the Federal government hesitates to endorse the treaty.
+      n: '[[w.granieri-ambivalent-alliance]], 180. Check: the day.'
+      tags:
+      - polity:de
+      - polity:ddr
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1963-07-26.west-germany
+      when: July 26
+      date: '1963-07-26'
+      thread: west-germany
+      also:
+      - testing
+      place: bonn
+      c: Carstens, State Secretary of the Foreign Office, writes the embassy in Washington and other missions on the test-ban treaty.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.89 (Carstens to Washington et al., July 26, *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 789–92; cited for Schröder''s legal objections and his search for Anglo-American declarations that would let Bonn sign). To check: *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 789–92. Names: Carstens. Check: what he wrote.'
+      tags:
+      - polity:de
+      - name:carstens-karl
+- add:
+    entry:
+      id: cal.1963-07-27.west-germany-2
+      when: July 27
+      date: '1963-07-27'
+      thread: west-germany
+      also:
+      - testing
+      place: washington
+      c: Lilienfeld, at the embassy in Washington, reports to Schröder on the test-ban treaty.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.88 (*Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 802–04; cited for Kennedy''s and Rusk''s statements that signing implies no recognition). To check: *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 802–04. Names: Lilienfeld, Schröder. Check: what he reported.'
+      tags:
+      - polity:de
+      - name:lilienfeld-georg-von
+      - name:schroder-gerhard
+- add:
+    entry:
+      id: cal.1963-07-29.west-germany
+      when: July 29
+      date: '1963-07-29'
+      thread: west-germany
+      also:
+      - testing
+      c: Schröder writes Rusk on the test-ban treaty.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.89 (*Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 809–10; cited for Schröder''s search for Anglo-American declarations that would let Bonn sign). To check: *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 809–10. Names: Schröder, Rusk. Check: what he wrote; the place.'
+      tags:
+      - polity:de
+      - polity:us
+      - name:schroder-gerhard
+      - name:rusk-dean
+- add:
+    entry:
+      id: cal.1963-07-29.west-germany-2
+      when: July 29
+      date: '1963-07-29'
+      thread: west-germany
+      also:
+      - testing
+      c: 'Krone in his diary, shortly after the treaty is made public: whatever his legal concerns, "Schröder has already said yes."'
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.89 (Krone, *Aufzeichnungen*, 177, July 29 and 31). To check: *Aufzeichnungen*, 177. Names: Krone, Schröder. Check: the day, July 29 or 31.'
+      tags:
+      - polity:de
+      - name:krone-heinrich
+      - name:schroder-gerhard
+- add:
+    entry:
+      id: cal.1963-07-31.west-germany
+      when: July 31
+      date: '1963-07-31'
+      thread: west-germany
+      also:
+      - testing
+      c: 'Adenauer, de Gaulle having refused to sign the test ban: "French help ... absolutely indispensable for us in the coming twelve months."'
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.90 (Osterheld I, 243, July 31, with Osterheld''s papers of Aug. 6 and 15). To check: Osterheld I, 243. Names: Adenauer, de Gaulle. Check: the day, which n.90 gives with two later papers; to whom.'
+      tags:
+      - polity:de
+      - name:adenauer-konrad
+      - name:de-gaulle-charles
+- add:
+    entry:
+      id: cal.1963-07-31.west-germany-2
+      when: July 31
+      date: '1963-07-31'
+      thread: west-germany
+      also:
+      - testing
+      c: Krone notes in his diary on the test ban.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.92 (Krone, *Aufzeichnungen*, 177–78, the notes of July 31, Aug. 5 and 6, cited together for his judgment that signing cannot be avoided and his call to "activate" relations with France). To check: *Aufzeichnungen*, 177. Names: Krone. Check: what this day''s note says.'
+      tags:
+      - polity:de
+      - name:krone-heinrich
+- add:
+    entry:
+      id: cal.1963-08-06.west-germany-2
+      when: Aug. 6
+      date: '1963-08-06'
+      thread: west-germany
+      also:
+      - testing
+      c: Osterheld, a memorandum for Globke on the American commitments to German unification.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.90 (ACDP NL Globke I-070-031/1). To check: the memorandum. Names: Osterheld, Globke. Check: the place.'
+      tags:
+      - polity:de
+      - name:osterheld-horst
+      - name:globke-hans
+- add:
+    entry:
+      id: cal.1963-07.west-germany-2
+      when: July, after the 25th
+      date: 1963-07
+      thread: west-germany
+      also:
+      - testing
+      at: after 1963-07-25
+      c: Strauss compares the test-ban treaty to Versailles.
+      n: '[[w.granieri-ambivalent-alliance]], 181. Names: Strauss. Check: the day, which Granieri does not give (Krone''s like comparison is of Aug. 6); where; to whom.'
+      tags:
+      - polity:de
+      - name:strauss-franz-josef
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1963-07.west-germany-3
+      when: July, after the 25th
+      date: 1963-07
+      thread: west-germany
+      also:
+      - testing
+      at: after 1963-07-25
+      c: Bundy angrily calls it "unthinkable" that the Federal Republic might not sign the test-ban treaty.
+      n: '[[w.granieri-ambivalent-alliance]], 180. Names: Bundy. Check: the day, which Granieri does not give (between the announcement of July 25 and the signing of Aug. 19); to whom.'
+      tags:
+      - polity:us
+      - polity:de
+      - name:bundy-mcgeorge
+- add:
+    entry:
+      id: cal.1963-08-06.west-germany-3
+      when: Aug. 6
+      date: '1963-08-06'
+      thread: west-germany
+      also:
+      - testing
+      c: Brentano, in the *Deutschland-Union-Dienst*, repeats his arguments against signing the test-ban treaty.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.91 (Krone, *Aufzeichnungen*, 178, Aug. 6). To check: the *Deutschland-Union-Dienst*, Aug. 6; *Aufzeichnungen*, 178. See [[cal.1963-07-28.west-germany]]. Names: Brentano.'
+      tags:
+      - polity:de
+      - name:brentano-heinrich-von
+- add:
+    entry:
+      id: cal.1963-08-08.west-germany
+      when: Aug. 8
+      date: '1963-08-08'
+      thread: west-germany
+      also:
+      - testing
+      c: Fritz von Haniel-Niethammer writes Strauss on the test ban.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.92 (enclosed in Haniel-Niethammer to the caucus, Aug. 17, ACDP NL Birrenbach I-433-012/1; cited for the bitterness over the treaty, with Krone''s notes and Strauss''s comparison to Versailles). To check: the letter. Names: Haniel-Niethammer, Strauss. Check: what he wrote; the place.'
+      tags:
+      - polity:de
+      - name:fritz-von-haniel-niethammer
+      - name:strauss-franz-josef
+- add:
+    entry:
+      id: cal.1963-08-17.west-germany
+      when: Aug. 17
+      date: '1963-08-17'
+      thread: west-germany
+      also:
+      - testing
+      follows:
+      - cal.1963-08-08.west-germany
+      c: Haniel-Niethammer sends his letter of Aug. 8 to Strauss on the test ban to the CDU/CSU caucus.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.92 (ACDP NL Birrenbach I-433-012/1). To check: the letter. Names: Haniel-Niethammer, Strauss. Check: the place.'
+      tags:
+      - polity:de
+      - name:fritz-von-haniel-niethammer
+      - name:strauss-franz-josef
+- add:
+    entry:
+      id: cal.1963-08-12.west-germany
+      when: Aug. 12
+      date: '1963-08-12'
+      thread: west-germany
+      also:
+      - testing
+      c: Carstens, a memorandum on the test-ban treaty.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.88 (*Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 989; cited for the run-up to the Cabinet''s approval and the signing). To check: *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 989. Names: Carstens. Check: what it says; the place.'
+      tags:
+      - polity:de
+      - name:carstens-karl
+- add:
+    entry:
+      id: cal.1963-08-14.west-germany
+      when: Aug. 14
+      date: '1963-08-14'
+      thread: west-germany
+      also:
+      - testing
+      c: Carstens writes Schröder on the test-ban treaty.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.88 (*Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 1024–26). To check: *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 1024–26. Names: Carstens, Schröder. Check: what he wrote; the place.'
+      tags:
+      - polity:de
+      - name:carstens-karl
+      - name:schroder-gerhard
+- add:
+    entry:
+      id: cal.1963-08-15.west-germany
+      when: Aug. 15
+      date: '1963-08-15'
+      thread: west-germany
+      also:
+      - testing
+      c: Osterheld's "Zeittafel", a table of Adenauer's conversations on the test ban.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.90 (ACDP NL Globke I-070-031/1). To check: the paper. Names: Osterheld, Adenauer. Check: the place.'
+      tags:
+      - polity:de
+      - name:osterheld-horst
+      - name:adenauer-konrad
+- add:
+    entry:
+      id: cal.1963-08-17.west-germany-2
+      when: Aug. 17
+      date: '1963-08-17'
+      thread: west-germany
+      also:
+      - testing
+      c: Schröder writes Rusk on the test-ban treaty.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.88 (*Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 1039–41). To check: *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 1039–41. Names: Schröder, Rusk. Check: what he wrote; the place.'
+      tags:
+      - polity:de
+      - polity:us
+      - name:schroder-gerhard
+      - name:rusk-dean
+- add:
+    entry:
+      id: cal.1963-08-18.west-germany
+      when: Aug. 18
+      date: '1963-08-18'
+      thread: west-germany
+      also:
+      - testing
+      c: Krone notes in his diary on the test ban.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.92 (Krone, *Aufzeichnungen*, 180–81, the notes of Aug. 18 and 27, cited with those of July 31, Aug. 5 and 6 for his call to "activate" relations with France). To check: *Aufzeichnungen*, 180–81. Names: Krone. Check: what this day''s note says.'
+      tags:
+      - polity:de
+      - name:krone-heinrich
+- add:
+    entry:
+      id: cal.1963-08-20.west-germany
+      when: Aug. 20
+      date: '1963-08-20'
+      thread: west-germany
+      also:
+      - testing
+      c: 'The *Westdeutsche Allgemeine Zeitung*: "Bonn hat Atomvertrag unterzeichnet" (Bonn has signed the atomic treaty).'
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.88 (the clipping in StBKAH III/43). To check: the *Westdeutsche Allgemeine Zeitung*, Aug. 20.'
+      tags:
+      - polity:de
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1963-08-27.west-germany
+      when: Aug. 27
+      date: '1963-08-27'
+      thread: west-germany
+      also:
+      - testing
+      c: Krone notes in his diary on the test ban.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.92 (Krone, *Aufzeichnungen*, 180–81). To check: *Aufzeichnungen*, 180–81. Names: Krone. Check: what this day''s note says.'
+      tags:
+      - polity:de
+      - name:krone-heinrich
+- add:
+    entry:
+      id: cal.1963-08.west-germany
+      when: Aug.
+      date: 1963-08
+      thread: west-germany
+      also:
+      - testing
+      c: A draft, dated August, of Schröder's answer to Brentano on the test-ban treaty.
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.91 (ACDP NL Schröder I-483-287/2). To check: the draft. Names: Schröder, Brentano. Check: the day; whether it went out.'
+      tags:
+      - polity:de
+      - name:schroder-gerhard
+      - name:brentano-heinrich-von
+- add:
+    entry:
+      id: cal.1963.west-germany
+      when: 1963, summer
+      date: '1963'
+      thread: west-germany
+      also:
+      - testing
+      at: before 1963-07
+      c: 'Krone, a paper: "Die Trugschüsse von Kennedys Appeasement-Politik" (Kennedy''s appeasement policy and its false shots).'
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.92 ("[summer 1963]", ACDP NL Krone I-028-033/2). To check: the paper. Names: Krone, Kennedy. Check: the day; the title as Granieri prints it ("Trugschüsse", perhaps "Trugschlüsse", fallacies).'
+      tags:
+      - polity:de
+      - name:krone-heinrich
+- add:
+    entry:
+      id: cal.1963-09-03.west-germany
+      when: Sept. 3
+      date: '1963-09-03'
+      thread: west-germany
+      also:
+      - testing
+      c: 'Leo Wagner in the *CSU-Korrespondenz*: "CSU und Moskauer Abkommen" (the CSU and the Moscow treaty).'
+      n: '[[w.granieri-ambivalent-alliance]], 182, n.94 (ACSP CSU-LG 4. WP Folder 214; cited with Strauss''s words to the Landesgruppe). To check: the article. Names: Wagner. Check: its argument.'
+      tags:
+      - polity:de
+      - name:leo-wagner
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1963-09-10.west-germany
+      when: Sept. 10
+      date: '1963-09-10'
+      thread: west-germany
+      also:
+      - testing
+      follows:
+      - cal.1963-08.west-germany
+      c: 'Schröder answers Brentano''s case against the test-ban treaty, belatedly (Granieri: his "delayed defense").'
+      n: '[[w.granieri-ambivalent-alliance]], 181, n.91 (ACDP NL Schröder I-483-287/2). To check: the letter. See [[cal.1963-07-30.west-germany]]. Names: Schröder, Brentano. Check: what he wrote; the place.'
+      tags:
+      - polity:de
+      - name:schroder-gerhard
+      - name:brentano-heinrich-von
+- add:
+    entry:
+      id: cal.1963-09-13.west-germany
+      when: Sept. 13
+      date: '1963-09-13'
+      thread: west-germany
+      also:
+      - testing
+      c: 'The *Rheinischer Merkur*: "Kennedys Entspannungspolitik und die deutsche Frage" (Kennedy''s détente policy and the German question), an interview with Guttenberg, CDU/CSU deputy.'
+      n: '[[w.granieri-ambivalent-alliance]], 182, n.94 (ACSP CSU-LG 4. WP Folder 214). To check: the interview. Names: Guttenberg. Check: what he said.'
+      tags:
+      - polity:de
+      - name:guttenberg-karl-theodor-freiherr-von-und-zu
+- add:
+    entry:
+      id: cal.1963-09-25.west-germany
+      when: Sept. 25
+      date: '1963-09-25'
+      thread: west-germany
+      c: Schröder interviewed on South West German Radio.
+      n: '[[w.granieri-ambivalent-alliance]], 182–83, n.95 (ACDP NL Schröder I-483-140/2; cited for his confidence in the Americans and his rejection of a choice between Paris and Washington). To check: the interview. Names: Schröder. Check: what he said; the place.'
+      tags:
+      - polity:de
+      - name:schroder-gerhard
+- add:
+    entry:
+      id: cal.1963-09-26.west-germany
+      when: Sept. 26
+      date: '1963-09-26'
+      thread: west-germany
+      c: Schröder interviewed on Second German Television.
+      n: '[[w.granieri-ambivalent-alliance]], 182–83, n.95 (ACDP NL Schröder I-483-140/2). To check: the interview. Names: Schröder. Check: what he said; the place.'
+      tags:
+      - polity:de
+      - name:schroder-gerhard
+- add:
+    entry:
+      id: cal.1963-09-26.west-germany-2
+      when: Sept. 26
+      date: '1963-09-26'
+      thread: west-germany
+      c: 'The Federal government''s *Bulletin*: "Das deutsche Volk und die US" (the German people and the US).'
+      n: '[[w.granieri-ambivalent-alliance]], 182–83, n.95 (*Bulletin*, Sept. 26, 1963, 1481). To check: the *Bulletin*, 1481. Check: whose words.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-09-30.west-germany
+      when: By Sept. 30
+      date: '1963-09-30'
+      thread: west-germany
+      c: A correspondent sums up Schröder's policy as "Hold on as tightly as possible to Kennedy."
+      n: '[[w.granieri-ambivalent-alliance]], 183, n.95. Names: Schröder, Kennedy. Check: the day and the paper (the note gives Kempski in the *Süddeutsche Zeitung* of Sept. 23 among its sources).'
+      tags:
+      - polity:de
+      - name:schroder-gerhard
+- add:
+    entry:
+      id: cal.1963-09-30.west-germany-2
+      when: Sept. 30
+      date: '1963-09-30'
+      thread: west-germany
+      follows:
+      - cal.1963-09-30.west-germany
+      c: Adenauer writes Schröder, with clippings, annoyed at the press's summing up of Schröder's policy as holding "as tightly as possible to Kennedy."
+      n: '[[w.granieri-ambivalent-alliance]], 183, n.95 (ACDP NL Globke I-070-052/3). To check: the letter. Names: Adenauer, Schröder. Check: what he wrote; the place.'
+      tags:
+      - polity:de
+      - name:adenauer-konrad
+      - name:schroder-gerhard
+- add:
+    entry:
+      id: cal.1963-09.west-germany
+      when: Sept.
+      date: 1963-09
+      thread: west-germany
+      c: 'Adenauer plans his farewell visits as Chancellor: Rome and Paris in the last weeks of September. The trip to Washington, put off for Kennedy''s journey to Europe, is quietly dropped after the test-ban crisis; London never considered.'
+      n: '[[w.granieri-ambivalent-alliance]], 183. Names: Adenauer, Kennedy. Check: the day.'
+      tags:
+      - polity:de
+      - name:adenauer-konrad
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1962.west-germany
+      when: '1962'
+      date: '1962'
+      thread: west-germany
+      c: Goldmann in close touch with Adenauer, the Finance Ministry and other Cabinet members on the final restitution law the Government announced at the start of the legislative period.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP D, n.6. Names: Goldmann, Adenauer. Check: the days.'
+      tags:
+      - polity:de
+      - name:goldmann-nahum
+      - name:adenauer-konrad
+- add:
+    entry:
+      id: cal.1962.west-germany-2
+      when: '1962'
+      date: '1962'
+      thread: west-germany
+      c: 'The Claims Conference, knowing the Finance Ministry''s drafts unofficially, is disappointed with them: it had asked a marked widening of the cases covered and higher payments.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP D, n.6. Check: the day.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-01.west-germany-2
+      when: Jan.
+      date: 1963-01
+      thread: west-germany
+      c: From January, Goldmann talks with Dahlgrün, the Finance Minister, on the final restitution law.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP D, n.6 (papers in B 136/3294 and 3295). Names: Goldmann, Dahlgrün. Check: the days; the place.'
+      tags:
+      - polity:de
+      - name:goldmann-nahum
+      - name:rolf-dahlgrun
+- add:
+    entry:
+      id: cal.1963-01.west-germany-3
+      when: Jan.
+      date: 1963-01
+      thread: west-germany
+      c: From January, Goldmann talks with Globke on the final restitution law.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP D, n.6 (papers in B 136/3294 and 3295). Names: Goldmann, Globke. Check: the days; the place.'
+      tags:
+      - polity:de
+      - name:goldmann-nahum
+      - name:globke-hans
+- add:
+    entry:
+      id: cal.1963-01-19.west-germany
+      when: Jan. 19
+      date: '1963-01-19'
+      thread: west-germany
+      place: bonn
+      c: 'The Finance Ministry writes the Chancellery on the burden the compensation and restitution laws are expected to lay on the Federation and the Länder to 1966. Its latest estimate of the savings under the compensation law in 1963–66, with unchanged appropriations: DM 2.7 billion, against Goldmann''s 4.5 billion.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP D, n.7 (B 136/3294). To check: the letter. Names: Goldmann. Check: the place.'
+      tags:
+      - polity:de
+      - name:goldmann-nahum
+- add:
+    entry:
+      id: cal.1963-01-23.west-germany
+      when: Jan. 23
+      date: '1963-01-23'
+      thread: west-germany
+      place: bonn
+      c: The Foreign Office proposes Ambassador Dr. Heinz Trützschler von Falkenstein for the embassy in Dublin.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 2, n.17 (the Foreign Office''s letter of Jan. 23, B 136/4643). To check: the letter. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-20]]. Names: Trützschler von Falkenstein. Check: the place.'
+      tags:
+      - polity:de
+      - name:heinz-trutzschler-von-falkenstein
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1963-02-21.west-germany
+      when: Feb. 21
+      date: '1963-02-21'
+      thread: west-germany
+      place: bonn
+      follows:
+      - cal.1963-01-23.west-germany
+      c: The Chancellery's State Secretary puts the Dublin embassy appointment to the Cabinet by letter.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 2, n.17 (letter of Feb. 21, B 136/4643). To check: the letter. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-20]]. Check: the place.'
+      tags:
+      - polity:de
+      - ok:fields-place
+- add:
+    entry:
+      id: cal.1963-01-01.west-germany
+      when: Jan. 1
+      date: '1963-01-01'
+      thread: west-germany
+      place: bonn
+      c: The Economics Ministry submits to the Cabinet on moving the cutoff dates in the currency-conversion and war-consequences laws.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 3, n.18 (B 102/72348, B 136/1190). To check: the submission. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-9]]. Check: what it proposed; the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-01-10.west-germany-2
+      when: Jan. 10
+      date: '1963-01-10'
+      thread: west-germany
+      place: bonn
+      follows:
+      - cal.1963-01-01.west-germany
+      c: The Economics Ministry's second submission on the cutoff dates in the conversion and war-consequences laws.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 3, n.18 (B 102/72348, B 136/1190). To check: the submission. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-9]]. Check: what it proposed; the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-02-01.west-germany
+      when: Feb. 1
+      date: '1963-02-01'
+      thread: west-germany
+      c: A meeting of the ministers (Chefbesprechung) on the cutoff dates; the majority favors moving the cutoff to Dec. 31, 1961 in the conversion law for banks and insurers.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 3, n.18 (as Krone''s submission of Feb. 15 reports it). Check: who took part; the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-02-06.west-germany-2
+      when: Feb. 6
+      date: '1963-02-06'
+      thread: west-germany
+      follows:
+      - cal.1963-02-01.west-germany
+      c: A second Chefbesprechung on the cutoff dates; the majority again for moving the cutoff to Dec. 31, 1961 in the conversion law for banks and insurers.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 3, n.18 (as Krone''s submission of Feb. 15 reports it). Check: who took part; the place; the order against the Cabinet of the day.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-02-08.west-germany
+      when: Feb. 8
+      date: '1963-02-08'
+      thread: west-germany
+      place: bonn
+      c: 'The All-German Ministry submits on the cutoff dates: moving them would put those who stay in the GDR at a further disadvantage against those who leave, and changing single dates for political reasons would make their extension to other laws unavoidable, at a cost not to be borne.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 3, n.18 (B 136/1190). To check: the submission. Check: the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-02-15.west-germany
+      when: By Feb. 15
+      date: '1963-02-15'
+      thread: west-germany
+      c: The Expellees Ministry proposes a phased plan for changing the conversion and war-consequences laws over 1963–65.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 3, n.18 (as Krone''s submission of Feb. 15 reports it). Check: the day; the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-02-15.west-germany-2
+      when: Feb. 15
+      date: '1963-02-15'
+      thread: west-germany
+      place: bonn
+      follows:
+      - cal.1963-02-06.west-germany-2
+      - cal.1963-02-15.west-germany
+      c: 'Krone, Minister for Special Tasks, submits to the Cabinet: approve moving the cutoff to Dec. 31, 1961 in the conversion law for banks and insurers, as the majority held on Feb. 1 and 6; fix no phased plan for 1963–65; and decide whether the Cabinet settles its view on the 16th amendment to the Equalization of Burdens Act or the Finance Minister only states the political and financial doubts in the Budget Committee and at the second reading.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 3, n.18 (B 136/1190). To check: the submission. Names: Krone. Check: the place.'
+      tags:
+      - polity:de
+      - name:krone-heinrich
+- add:
+    entry:
+      id: cal.1963-02-14.west-germany
+      when: Feb. 14
+      date: '1963-02-14'
+      thread: west-germany
+      place: bonn
+      c: 'The Interior Ministry submits on the VVN case: it rejects tolerating anti-constitutional aims as "atonement" for political persecution; the VVN has kept up its work since the ban was sought and is still led in the main by former KPD members; it is neither the only important body of the persecuted nor of special merit in restitution; withdrawing the application would be a great success for the communist states and organizations agitating against the trial.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 4, n.22 (B 106/71842, B 136/15204). To check: the submission. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-10]]. Check: the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-02-14.west-germany-2
+      when: Feb. 14
+      date: '1963-02-14'
+      thread: west-germany
+      place: bonn
+      c: 'The Interior Ministry''s paper on leave for federal workers and employees in 1963: the share of the 1962–63 leave year falling in the new year''s first quarter to be credited against 1963, else four to eight days'' extra leave arise.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 5, n.25 (B 106/19210). To check: the paper. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-11]]. Check: the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-01-08.west-germany-2
+      when: Jan. 8
+      date: '1963-01-08'
+      thread: west-germany
+      c: 'The Minimum Leave Act for employees: the leave year becomes the calendar year, for the Federation''s workers and employees too, where it had run from Apr. 1 to Mar. 31.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 5, n.25 (BGBl. I 2). To check: the act.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-02-08.west-germany-2
+      when: Feb. 8
+      date: '1963-02-08'
+      thread: west-germany
+      place: bonn
+      c: 'The Justice Ministry submits the third bill amending the Federal Constitutional Court Act: procedural changes to meet the cut in each senate from ten judges to eight due Sept. 1, 1963. It leaves aside the Bundestag''s request of June 3, 1959 for a bill turning the Court into one chamber, which by the Court''s and the Ministry''s view would narrow its jurisdiction.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 6, n.27 (B 141/50084, B 136/4437). To check: the submission. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-12]]. Check: the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-01-09.west-germany
+      when: Jan. 9
+      date: '1963-01-09'
+      thread: west-germany
+      place: bonn
+      c: 'The Interior Ministry writes the Justice Ministry proposing a new §97 of the Constitutional Court Act: the President and the ministers who countersign may, in doubt whether a law agrees with the Basic Law, put it to the Court for a binding ruling beforehand.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 6, n.28 (B 106/55537). To check: the letter. Check: the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-03-12.west-germany
+      when: Mar. 12
+      date: '1963-03-12'
+      thread: west-germany
+      place: bonn
+      c: The Finance Ministry's overview of the Federation's expected revenue and spending to 1965, which the Cabinet asked for on Feb. 28.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 3, n.20 (B 136/2258). To check: the overview. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-9]]. Check: its figures; the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-03-12.west-germany-2
+      when: Mar. 12
+      date: '1963-03-12'
+      thread: west-germany
+      place: bonn
+      c: 'The Chancellery corrects the 66th sitting''s minutes: DM 6–8 billion, not million, for Goldmann''s demand; §79, not §97, of the Constitutional Court Act for the Finance Ministry''s point.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP D, n.9; TOP 6, n.29 (B 136/36305). To check: the note. Names: Goldmann. Check: the place.'
+      tags:
+      - polity:de
+      - name:goldmann-nahum
+- add:
+    entry:
+      id: cal.1963-05-02.west-germany
+      when: May 2
+      date: '1963-05-02'
+      thread: west-germany
+      also:
+      - european-community
+      place: bonn
+      c: 'The Chancellery corrects Carstens''s words in the 66th sitting''s minutes: the German delegation proposed a transitional solution for the African states'' association, which the Council received well, where the draft said one had been found.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP E, n.13 (B 136/36129). To check: the note. Names: Carstens. Check: the place.'
+      tags:
+      - polity:de
+      - name:carstens-karl
+- add:
+    entry:
+      id: cal.1961-08-16.european-community
+      when: Aug. 16
+      date: '1961-08-16'
+      thread: european-community
+      c: EEC Regulation No. 15 on the free movement of workers within the Community. Its §36 sets up a technical committee at the Commission to watch and further the members' measures and draft recommendations.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 7, n.34 (BGBl. II 1610). To check: the regulation.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1960-03-31.west-germany
+      when: Mar. 31
+      date: '1960-03-31'
+      thread: west-germany
+      c: The Federation stops the compensation payments to officials and soldiers sent to NATO bodies, paid in the fiscal years 1957–59 where their pay fell below a federal official's foreign pay at the same post.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 8, n.36. Check: the day the decision was taken.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1962-10-20.west-germany
+      when: Oct. 20
+      date: '1962-10-20'
+      thread: west-germany
+      place: bonn
+      c: 'The Defense Ministry asks the Cabinet to resume the compensation payments to officials and soldiers sent to NATO: for about 40 percent of German staff, NATO pay is over DM 500 a month below comparable foreign pay.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 8, n.36 (BW 1/105589, B 106/64204, B 126/51789). To check: the submission. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-14]]. Check: the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1962-11-12.west-germany
+      when: Nov. 12
+      date: '1962-11-12'
+      thread: west-germany
+      place: bonn
+      follows:
+      - cal.1962-10-20.west-germany
+      c: 'The Finance Ministry rejects resuming the NATO compensation payments: a special rule would treat German staff at other bodies unequally and undo the uniform international pay now reached.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 8, n.36. To check: the paper. Check: the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1962-11-14.west-germany-2
+      when: Nov. 14
+      date: '1962-11-14'
+      thread: west-germany
+      place: bonn
+      follows:
+      - cal.1962-10-20.west-germany
+      c: The Interior Ministry rejects resuming the NATO compensation payments, on the same grounds as the Finance Ministry.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 8, n.36. To check: the paper. Check: the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-02-02.west-germany
+      when: Feb. 2
+      date: '1963-02-02'
+      thread: west-germany
+      place: bonn
+      c: The Defense Ministry's second submission asking that the NATO compensation payments be resumed.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 8, n.36. To check: the submission. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-14]]. Check: the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-02-12.west-germany
+      when: Feb. 12
+      date: '1963-02-12'
+      thread: west-germany
+      place: bonn
+      follows:
+      - cal.1963-02-02.west-germany
+      c: The Interior Ministry again rejects resuming the NATO compensation payments.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 8, n.36. To check: the paper. Check: the place.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963.west-germany-2
+      when: 1963, early
+      date: '1963'
+      thread: west-germany
+      at: before 1963-01
+      c: The unions give notice on the wage agreements in construction, agriculture and the public service (the Federation, the Länder, the municipalities, the railways and the post).
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP G, n.40. Check: the days; which unions.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963.west-germany-3
+      when: 1963, early
+      date: '1963'
+      thread: west-germany
+      at: before 1963-01
+      c: The horticulture, farming and forestry workers' union demands 28 percent more for farm workers, to match comparable wages elsewhere in the economy.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP G, n.40. Check: the day.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-02-28.west-germany-2
+      when: By Feb. 28
+      date: '1963-02-28'
+      thread: west-germany
+      c: 'A two-year wage agreement in the construction industry: 4.9 percent more from May 1, 1963, a further 4.8 percent from Apr. 1, 1964.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP G, n.40. Check: the day; the parties.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-02-28.west-germany-3
+      when: Feb. 28
+      date: '1963-02-28'
+      thread: west-germany
+      place: bonn
+      c: 'The Chancellery''s note for Adenauer on the wage movements: notice given in construction, agriculture and the public service, the farm workers'' 28 percent demand, the construction agreement, further notice expected, in metals among others.'
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP G, n.40 (B 136/8793). To check: the note. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-17]]. Names: Adenauer. Check: the hour; the place.'
+      tags:
+      - polity:de
+      - name:adenauer-konrad
+- add:
+    entry:
+      id: cal.1963-06-24.west-germany
+      when: June 24
+      date: '1963-06-24'
+      thread: west-germany
+      c: The Budget Act 1963, with the Finance Report 1963 in its annex.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP G, n.41 (BGBl. II 747). To check: the act. Check: its figures.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-05-28.west-germany
+      when: May 28
+      date: '1963-05-28'
+      thread: west-germany
+      c: The Postal Newspaper Ordinance and the Postal Newspaper Fee Ordinance.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP H, n.44 (BGBl. I 373, 380). To check: the ordinances. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-18]]. Check: the rates.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1964-01-22.west-germany
+      when: Jan. 22
+      date: '1964-01-22'
+      thread: west-germany
+      c: The Third Currency Conversion Supplementary Act.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 3, n.21 (BGBl. I 33; BR-Drs. 274/63, BT-Drs. IV/1457). To check: the act. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-9]]. Check: its terms.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1964-05-25.west-germany
+      when: May 25
+      date: '1964-05-25'
+      thread: west-germany
+      c: The Second Act amending and supplementing the act on claims from life and pension insurance.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 3, n.21 (BGBl. I 329; BR-Drs. 391/63, BT-Drs. IV/1671). To check: the act. Check: its terms.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1964-08-17.west-germany
+      when: Aug. 17
+      date: '1964-08-17'
+      thread: west-germany
+      c: The Third Act amending the Prisoners of War Compensation Act.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 3, n.21 (BGBl. I 637; BR-Drs. 392/62, BT-Drs. IV/997). To check: the act. Check: its terms.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1964-08-05.west-germany
+      when: Aug. 5
+      date: '1964-08-05'
+      thread: west-germany
+      c: The Act on the public law of associations. With its coming into force §129a of the Criminal Code lapses, and the proceedings pending under it, that against the VVN among them, end.
+      n: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)), TOP 4, n.24 (BGBl. I 593). To check: the act. See [[cal.1963-02-28.europe-and-the-alliance-federal-republic-10]]. Check: the day it came into force.'
+      tags:
+      - polity:de
+- add:
+    entry:
+      id: cal.1963-01-20.west-germany
+      when: Jan. 20
+      date: '1963-01-20'
+      thread: west-germany
+      also:
+      - france
+      place: paris
+      time_range:
+      - 1963-01-20T11:00Z
+      - 1963-01-20T17:00Z
+      time_band: afternoon
+      time_zone: Europe/Paris
+      c: Adenauer arrives in Paris in the afternoon.
+      n: '[[w.mayer-adenauer-and-kennedy]], 91 ("the afternoon of 2 January 1963"). See [[cal.1963-01-20.europe-and-the-alliance-federal-republic]]. Names: Adenauer. Check: the day: Mayer prints Jan. 2, but Monnet meets Adenauer at the German embassy in Paris on the evening of Jan. 20 (Mayer, 91) and the treaty is signed there on Jan. 22.'
+      tags:
+      - polity:de
+      - polity:fr
+      - name:adenauer-konrad
+- add:
+    entry:
+      id: cal.1963-01-21.west-germany
+      when: Jan. 21
+      date: '1963-01-21'
+      thread: west-germany
+      also:
+      - france
+      place: paris
+      follows:
+      - cal.1963-01-20.west-germany
+      c: De Gaulle first speaks of a "treaty", the day after Adenauer's arrival in Paris.
+      n: '[[w.mayer-adenauer-and-kennedy]], 91. See [[cal.1963-01-21.europe-and-the-alliance-federal-republic]]. Names: de Gaulle, Adenauer. Check: the day: Mayer has it the day after an arrival he prints as Jan. 2.'
+      tags:
+      - polity:de
+      - polity:fr
+      - name:de-gaulle-charles
+      - name:adenauer-konrad
+- add:
+    entry:
+      id: cal.1962-11-07.west-germany-16
+      when: Nov. 7
+      date: '1962-11-07'
+      thread: west-germany
+      place: bonn
+      part_of: cal.1962-11-07.europe-and-the-alliance-federal-republic
+      c: 'The annex, deputies on leave. To Nov. 7: Arendt (Wattenscheid), Bergmann, Burgbacher, Jaeger, Lenz (Brühl), Lücker (München), Margulies, Mauk, Müller (Ravensburg), Nissen, Opitz, Philipp, Schneider (Saarbrücken), Schütz, Toussaint, Weinkamm, Wischnewski. To Nov. 8: Illerhaus, Probst. To Nov. 9: Bucher, Ehnes, Gleissner, Hahn (Bielefeld), Höhmann (Hessisch Lichtenau), Klee, Kühlmann-Stumm, Kühn (Hildesheim), Löhr, Rademacher, Seidl (München), Walter. To Nov. 10: Biegler. To Nov. 12: Altmaier. To Nov. 15: Wahl. To Nov. 19: Auge. To Nov. 28: Friedensburg. To Dec. 31: Kühn (Bonn), Kuntscher. Leave asked: Albertz to Nov. 30, Harm to Dec. 1, Richarts to Nov. 16.'
+      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 2011. Check: the names, which the list gives by surname alone.'
+      tags:
+      - polity:de
+      - ok:fields-place
+- edit:
     id: cal.1963-02-28.europe-and-the-alliance-federal-republic
-    item: '[[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b))'
-    'on': Bonn, the Cabinet.
-- check:
-    id: cal.1963-02-28.europe-and-the-alliance-federal-republic
-    text: 'Check: the 66th session''s minutes name no reason for Erhard''s absence; "ostentatiously" rests on [[w.granieri-ambivalent-alliance]], 173, alone. The sitting is [[cal.1963-02-28.europe-and-the-alliance-federal-republic-3]].'
+    base: ad45758b
+    set:
+      n: '[[w.granieri-ambivalent-alliance]], 173. [[w.kabinettsprotokolle-1963]], 66th session ([Feb. 28, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/b77707c1-0585-4571-9e0a-459d96ea657b)) (Erhard not among those present; TOP 9, "the absent Minister for Economics"). See [[cal.1963-02.europe-and-the-alliance-federal-republic-3]]; the sitting, [[cal.1963-02-28.europe-and-the-alliance-federal-republic-3]]. Names: Erhard. Check: the hour. Check: "ostentatiously", which rests on [[w.granieri-ambivalent-alliance]], 173, alone; the minutes give no reason for the absence.'
+- edit:
+    id: cal.1962-11-07.europe-and-the-alliance-federal-republic-14
+    base: 3a8e742f
+    set:
+      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 1989. Names: Jaksch, Wels, Ritzel, Schmid.'
+- edit:
+    id: cal.1962-11-07.europe-and-the-alliance-federal-republic-10
+    base: 0748d777
+    set:
+      n: '[Bundestag, Plenarprotokoll 4/45](https://dserver.bundestag.de/btp/04/04045.pdf) (Nov. 7, 1962), 1984–85. See [[cal.1962-11-07.west-germany-10]] (his second speech, 2005 C). Names: Barzel.'
+- to-check:
+    id: cal.1963-02-15.europe-and-the-alliance-federal-republic
+    add: 'the Chancellery''s notes of Feb. 20 and 22, 1963, B 136/3297, cited by [[w.kabinettsprotokolle-1963]], 66th session, TOP D, n.8'
