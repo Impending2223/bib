@@ -66,7 +66,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 
 ## After 1963i merges (audit note: notes/leftovers/cuhk-v5-1963i-audit.md)
 - ./bib resolve cal.1962.china-army --take keep.
-- Tree question: cal.1963-07-31.china-leadership-2 holds the Aug. 1 Renmin ribao printing inside a July 31 entry (R17 would split it).
+- ~~Tree question: cal.1963-07-31.china-leadership-2 holds the Aug. 1 Renmin ribao printing inside a July 31 entry (R17 would split it).~~ (done Dec. 18: the Aug. 1 printing is cal.1963-08-01.china-polemic)
 - Card owed: Deng Xiaoping wenxuan III (1993).
 - Waiting for a Sonnet reader: Wengao XVI 436 n.3 (al-Gumhuriya, Cankao ziliao Nov. 19, 1962); Deng Xiaoping wenxuan III 291, 294–95; Renmin ribao Aug. 1, 1963 and Cankao ziliao July 31, 1963 (the Cambodian paper); press reports fall 1962–1964 of Luo Ruiqing with He Long.
 - 1962m audited (notes/leftovers/cuhk-v5-1962m-audit.md); merge queued after f. At the merge: --take keep on the three new entries; correct "Deng Xiaoqun" to Deng Liqun 邓力群 in cal.1962-04-16.china-leadership-2's line (the audit's edit was refused). Drop vis:only:prc on f's thirteen-cities entry cal.1961-02.china-foreign (public gatherings). Waiting for a Sonnet reader: Liu zhuan 902, Liu has Deng Liqun collect and print Chen Yun's talks after Mar. 18, 1962 (no entry); Deng Liqun (1981) 4–6; Bo Yibo II 1048.
@@ -83,7 +83,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 
 ## waiting-qian audit, outside the patch (notes/leftovers/cuhk-waiting-qian-audit.md)
 - cal.1970.china-bomb: no year on Qian p. 491; the audit says 1970 is outside R1's span, but the span runs to 1974: keep it, add a Check for the year.
-- cal.1965-11-13.china-leadership-5 and cal.1965-11.china-leadership-4 may be one departure: compare; combine if so.
+- ~~cal.1965-11-13.china-leadership-5 and cal.1965-11.china-leadership-4 may be one departure: compare; combine if so.~~ (done Dec. 18: one departure; combined into the Nov. 13 entry, the day left as a Check)
 - Card owed: *Yao Yilin baixi tan* (Zhuanji wenxue, 1995 no. 12); Chen Yun wenxuan (1995) has no card of its own.
 
 ## Li 2f audit (notes/leftovers/li-zhisui-2f-audit.md)
@@ -118,7 +118,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 - Seven cards owed, full forms in notes/leftovers/small-readings-y4-audit.md (replace the earlier Y4 card list).
 
 ## waiting-other-2 audit
-- Two tree entries hold two acts: cal.1963-02-12 (arrival; Liu's evening meeting) and cal.1964-05-16.china-leadership (spans May 16-20): split (R17).
+- ~~Two tree entries hold two acts: cal.1963-02-12 (arrival; Liu's evening meeting) and cal.1964-05-16.china-leadership (spans May 16-20): split (R17).~~ (done Dec. 18: Sihanouk's arrival and Liu's evening meeting split (cal.1963-02-12.china-leadership-8); Abboud split into May 16-17, May 18 (-10) and May 19-20 (-11))
 
 ## Y5
 - Cards owed: Tuomioja, Engers, Heurtematte, New Zealand and Kou Abhay items (KB files 7000010-21), listed in notes/leftovers/small-readings-y5.md.
@@ -226,7 +226,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 ## small-readings X6 (audit done Dec. 10)
 - Merge AFTER X5 (7 part_of ops on X5's parent cal.1960-08-03.united-nations). Queue right behind X5.
 - After X5's merge: edit X5's parent (line 791 to 804, kind: correct; note cites 791, 799–804; To check trimmed); edit X4's 793 entry cal.1960-11-22.united-nations-4 to part_of cal.1960-08-03.united-nations.
-- Split the tree's Crowflight entry of Apr. 4, 1960 (Argentina) as minor ruling 178.
+- ~~Split the tree's Crowflight entry of Apr. 4, 1960 (Argentina) as minor ruling 178.~~ (done Dec. 18: the Apr. 4 entry is the first note, cal.1960-04-08.latin-america-5 the second)
 - X7 reader launched on X6's waiting list.
 
 ## Y14 and Y12 (audits done Dec. 10; queued Y14 then Y12)
@@ -257,7 +257,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 - After other-10 merges: conform its Japanese names written in quoted Pinyin to the Japanese reading (minor ruling 180).
 
 ## Y15 audit (Dec. 10)
-- Y12 is already audited, but Y15's audit says Y12's cal.1960-01-06.laos-14 holds two acts: split it after Y12 merges.
+- Y12 is already audited, but Y15's audit says Y12's cal.1960-01-06.laos-14 holds two acts: split it after Y12 merges. Left Dec. 18: the sixth session's agreement is of Oct. 1959, before the span (rules/content.md, The span), so it cannot be an entry; the sentence stays in the Jan. 6 entry, which may name it.
 - Y15 merge: resolve --take keep on the seven ids its note lists; no combine.
 
 ## jin-4 (Dec. 10)
@@ -341,7 +341,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 - other-11: --take keep on all duplicate flags. After run 7 merges: "See [[cal.1963-09-09.laos]]" on Sept. 9 laos-3 to laos-11 and Sept. 10 laos-2, laos-4; "See [[cal.1963-09-10.laos]]" on Sept. 10 laos-3; apply its held UPI add-words on run 7's cal.1963-09-09.laos. After run 9: "See [[cal.1963-09-08.china-foreign-15]]" on both Cyprus entries. Done Dec. 18: the See links on Sept. 9 laos-3 to -11, Sept. 10 laos-2 to -4 and both Cyprus entries; the Anshan See to cal.1963-09-05.china-foreign-2 put on cal.1963-09-08.china-foreign-9 (the later Anshan entries already point to it); the Allende departure already points back to cal.1963-09-06.china-leadership-4; cal.1963-09-04.south-asia not trimmed (optional).
 - ckxx-19600116 (after ckxx-19600115): --take keep on its flags; its held file merges after the Jan. 15 patch.
 - frus-6 (before frus-7): --take keep on all flags. Parents still naming items now parts (Oct. 2, 1963: Verfassungsschutz, Adenauer's Sept. 27 proposals; Oct. 23: sugar beets, Green Plan funds) go to the old-entry split pass.
-- frus-1961-01-2b (after parts 1, 2, 4; part 3 after it): --take keep on all flags. Merge held after-4 after part 4 and after-1 after part 1. Its after-4 Checks say the Dimona entries cal.1961-01-30.middle-east-dimona-2, -4, -5 should be dated by Jan. 17: a later edit. Curtis and Conway left untagged (no given names).
+- frus-1961-01-2b (after parts 1, 2, 4; part 3 after it): --take keep on all flags. Merge held after-4 after part 4 and after-1 after part 1. Its after-4 Checks say the Dimona entries cal.1961-01-30.middle-east-dimona-2, -4, -5 should be dated by Jan. 17: a later edit. Curtis and Conway left untagged (no given names). Done Dec. 18: the three Dimona entries are dated Jan. 17 and their day Checks trimmed.
 - frus-1961-01-3 (after 2b; its two add-words on 2b's cal.1961-01-19.economy-gold-2 wait in inbox/deferred.yaml until 2b lands): --take keep on all flags. Register: jean-van-den-bosch row removed (van-den-bosch holds him); harold-daspremont-lynden is the right key.
 - Y21 (in queue-after-y9.list: queue after Y9): then its held file. Merger edits on Y9: cal.1960-10-30.thailand (kind: reword) keeps only Sarit's remarks, drops Thanom and Thanat sentences with their tags and names, adds 'at 6' to the cite; cal.1960-10-24.laos-4 (kind: correct): the letter does not say Mme Kaemmerer is leaving Laos; her things were looted after she brought them from Pakse to Phou Khao Khouai. Done Dec. 18: cal.1960-10-30.thailand reworded (Sarit only; Thanom and Thanat sentences, tags and names dropped; "at 6" added). The Y26 rewords on the other Y9 entries are in the Y26 line below.
 - Y20: --take keep on same-day flags. After Y9, Y10, Y17 merge: follows on cal.1960-12-12.laos-9 after Y17's cal.1960-12-12.laos-6; five See links listed in notes/leftovers/small-readings-y20-audit.md. The Assembly vote edit (cal.1961-01-20.laos-4 to Jan. 4) is in the patch. Done Dec. 18: follows and the five See links on the Y20 entries.
