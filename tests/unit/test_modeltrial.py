@@ -38,11 +38,23 @@ def test_the_plan():
     rs = mt.runs()
     readers = [x for x in rs if x[2] is None]
     audits = [x for x in rs if x[2]]
-    assert len(readers) == 13 and len(audits) == 14
+    assert len(readers) == 13 + 18 and len(audits) == 14
     arms = {mt.arm_of(r, a) for r, _, a, _, _ in audits}
     assert arms == {"hs", "ho", "ss", "so", "so2", "so-cross-sonnet"}
     assert [(r, lst) for r, lst, a, _, _ in audits if mt.arm_of(r, a) == "so-cross-sonnet"] == [("so", "5")]
     assert all(t.startswith(mt.TRIALS) for *_, t in rs)
+
+
+def test_self_marking_readers(setup):
+    marked = [x for x in mt.runs() if x[0][1:2] == "m"]
+    assert len(marked) == 18 and all(a is None for _, _, a, _, _ in marked)
+    assert {m for _, _, _, m, _ in marked} == {"haiku", "sonnet"}
+    p = mt.prompt("hm2", "2")
+    tail = p.split("## Assignment", 1)[1]
+    assert "## Trial instruction" in tail and "## Passed over" in tail
+    assert not mt.MODEL_WORDS.search(tail)
+    assert "## Trial instruction" not in mt.prompt("hs", "2")
+    assert len(set(mt.RCODES.values())) == len(mt.RCODES)
 
 
 def test_names_carry_only_codes():

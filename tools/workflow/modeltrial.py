@@ -32,6 +32,12 @@ agents' prompts, and the work saved after each.
 6. `save` copies the patch, the book-check file, the report, the witnesses (to witnesses/), the audit note (for an
    audit) and the tree's whole diff against the base (new files included) to notes/model-trial/<R>/<LIST>/reader/ or .../audit-<A>/.
    A run already saved is not overwritten. A reader is saved before any audit of it begins.
+8. The self-marking readers (section 6 of the proposal; the owner's word of Dec. 17, 2026, "Please do."): three
+   versions (MARKING), each crossed with Haiku and Sonnet, on the same three lists, no audit. Their arms are hm1,
+   sm1 (doubts), hm2, sm2 (every passage passed over), hm3, sm3 (scores), with codes of their own. The brief and the
+   assignment are those of every reader; the version's instruction follows the assignment under "## Trial
+   instruction", the one thing that differs. A doubt is written as the house's "Check:" sentence in the entry's
+   note, since the `to-check` op names a work to read, not a doubt.
 7. `blind` prints each line of the reader's patch, book-check, report and witnesses that names a model (Haiku,
    Sonnet, Opus), so the session can strike the word before the reader is saved; nothing else is changed.
 """
@@ -54,19 +60,37 @@ DATE = "2026-12-16"  # the date in the patches' names: the night the trials run,
 LISTS = ["2", "5", "8"]
 REPEAT_LIST = "5"
 CROSS_LIST = "5"
-READERS = {"hs": "haiku", "ho": "haiku", "ss": "sonnet", "so": "sonnet", "so2": "sonnet"}
-RCODES = {"hs": "k", "ho": "m", "ss": "r", "so": "v", "so2": "w"}
-AUDIT_MODEL = {"hs": "sonnet", "ho": "opus", "ss": "sonnet", "so": "opus", "so2": "opus"}
+READERS = {"hs": "haiku", "ho": "haiku", "ss": "sonnet", "so": "sonnet", "so2": "sonnet",
+           "hm1": "haiku", "sm1": "sonnet", "hm2": "haiku", "sm2": "sonnet", "hm3": "haiku", "sm3": "sonnet"}
+RCODES = {"hs": "k", "ho": "m", "ss": "r", "so": "v", "so2": "w",
+          "hm1": "b", "sm1": "c", "hm2": "f", "sm2": "g", "hm3": "j", "sm3": "q"}
+MARKING = {
+    "1": "Mark every call you are not sure of. Where you doubt an entry you write (whether it is an act, its date, "
+         "who acted, what was done, or whether it is the same act as another entry), end its note with a sentence "
+         "\"Check: \" and the doubt in a few words, with the reason: not sure this is an act; not sure of the date; "
+         "the page unreadable; the rule unclear; or another. Where you doubt whether a passage records an act at "
+         "all, enter it with such a Check: sentence rather than leave it out.",
+    "2": "In your book-check file, under \"## Passed over\", list every passage of every document you read that you "
+         "chose not to enter, not only whole documents: one line each, the document's number, the passage's first "
+         "few words, and why you did not enter it.",
+    "3": "Score every entry you write, and every passage of every document you read that you chose not to enter, "
+         "from 1 to 5 for how sure you are of the call (5: sure; 3: could go either way; 1: a guess). Put the "
+         "scores in your book-check file under \"## Scores\": one line each, the entry's id, or the document's "
+         "number and the passage's first few words, then the score and, below 4, the doubt in a few words.",
+}
+AUDIT_MODEL = {"hs": "sonnet", "ho": "opus", "ss": "sonnet", "so": "opus", "so2": "opus"}  # self-marking: none
 ACODES = {"sonnet": "x", "opus": "y"}
 MODEL_WORDS = re.compile(r"\b(haiku|sonnet|opus)\b", re.I)
 
 
 def lists_of(r):
-    return [REPEAT_LIST] if r.endswith("2") else LISTS
+    return [REPEAT_LIST] if r == "so2" else LISTS
 
 
 def audits(r, lst):
     """The audit models of reader r's patch on list lst."""
+    if r not in AUDIT_MODEL:
+        return []
     out = [AUDIT_MODEL[r]]
     if r == "so" and str(lst) == CROSS_LIST:
         out.append("sonnet")
@@ -194,7 +218,10 @@ def prompt(r, lst, a=None):
     if not sep:
         sys.exit("the brief has no Assignment section")
     form = brief[len(head):].split("\n", 1)[0]
-    return head + form + "\n\n" + assignment(r, lst, a) + "\n"
+    out = head + form + "\n\n" + assignment(r, lst, a) + "\n"
+    if a is None and r in READERS and r[1:2] == "m" and r[2:] in MARKING:
+        out += "\n## Trial instruction\n\n" + MARKING[r[2:]] + "\n"
+    return out
 
 
 def cmd_base(argv):
