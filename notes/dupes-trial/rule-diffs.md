@@ -4,7 +4,7 @@ A preview of `work/proposals/duplicates-rules.md`, made Dec. 17, 2026 at the own
 
 The proposals they carry out: C1, C5 and the first part of C7, proposal 1 (the reported act); C8's first part, proposal 2 (thin reports); C7's second part, proposals 3 and 5 (the passing mention, `perhaps:`); C8's second part, proposal 6 (a participant's memorandum); C27 and the auditor's brief, proposal 4 (whose account); the reader's brief, section 7 (arm C). The reader's fault 12 and the auditor's check against splitting items out of a sitting follow from proposal 1 and were not in the proposal; they are offered here. The `perhaps:` sentences in C7 are the session's wording; the proposal gave none.
 
-Ruled by the owner on Dec. 17, 2026, and shown so here: option (a) for a participant's memorandum ("Take option (a) for McGhee"), in the wording "for the file or for a superior"; `perhaps:` printed on the pages ("put perhaps: on the pages"), both ways, as "Perhaps Mar. 4".
+Ruled by the owner on Dec. 17, 2026, and shown so here: option (a) for a participant's memorandum ("Take option (a) for McGhee"), in the wording "for the file or for a superior"; "a dateable proposal", not "a dated proposal", in C7, so that a proposal the source dates only loosely is not passed over ("Make \"dated proposal\" \"dateable proposal\""); `perhaps:` printed on the pages ("put perhaps: on the pages"), both ways, as "Perhaps Mar. 4".
 
 Not shown, because they are not rules: the `perhaps:` field in the entry schema, `./bib check`, `./bib dupes`, the merge flag and the build, with tests, and its line in `notes/guide/entries.md`; the mark `inbox/.require-dupes` in the shared inbox, which turns on arm C's refusal in `./bib patch-check`. Taken, the rules are stamped again (`./bib rules stamp`), and C1, C5, C7, C8 and C27 keep their numbers and keys.
 
@@ -40,7 +40,7 @@ A figure tied to no place and no day (a national total) goes in the line of the 
 
 A sitting (an NSC meeting, a session, a conference) is one entry, whose line names every item, speech or statement made at it.
 
-*In:* An act done elsewhere or earlier and reported at a sitting (told, relayed or read out there) is an item of the sitting, in its line or as a part, unless it is a discrete act: one with its own occasion, its own actor and its own substance, told with enough particulars that a reader could tell whether another entry is the same act (a named meeting between named people, a dated proposal tabled at a conference, a promise one government made another).
+*In:* An act done elsewhere or earlier and reported at a sitting (told, relayed or read out there) is an item of the sitting, in its line or as a part, unless it is a discrete act: one with its own occasion, its own actor and its own substance, told with enough particulars that a reader could tell whether another entry is the same act (a named meeting between named people, a dateable proposal tabled at a conference, a promise one government made another).
 
 *In:* A discrete act may have an entry of its own or be folded into the sitting as an item, with its teller named; either is right, and neither is a fault for the audit or the merge.
 
