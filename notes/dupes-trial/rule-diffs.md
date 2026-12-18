@@ -6,7 +6,7 @@ The words. A unit is what a source dates and the calendar must tell: an act, eve
 
 How to read it. Where a change touches a few sentences of a rule, the rule is shown cut at its sentences, each a paragraph of its own: a sentence marked *Out:* and struck through is taken out; one marked *In:* is put in; one with no mark stands as it is, shown for context; where a change falls inside a long sentence, that sentence is cut at its semicolons as well; "…" marks the parts left out of the view. Where a change rewrites most of a rule (C7), the rule is shown whole, as it stands (*Now:*) and as proposed (*Proposed:*); the proposal's section 2 says where each sentence of the present C7 goes. The headings give each rule's present title. Keys are left as they stand here: `./bib rules stamp` gives each changed rule a new key and refreshes the briefs' quotation of C1, which is not shown. Made with `python3 tools/workflow/rulediff.py`, from the changes `tools/workflow/dupes_rules_apply.py` makes; with them in place and stamped, `./bib rules` reports 0 errors.
 
-Ruled by the owner on Dec. 17, 2026, and shown so: "a dateable proposal"; option (a) for a participant's memorandum; `perhaps:` printed on the pages, both ways, as "Perhaps Mar. 4"; "An act of a named person is always its own entry" kept as a must-include rule, amended, with the owner's "viable seed of a new entry"; "unit" throughout, and `unit_of` for `part_of`. The limit on `rules/content.md` goes from 32 KB to 36 KB, since the rules grow from 31.2 KB to 34.4 KB; that too needs the owner's word.
+Ruled by the owner on Dec. 17, 2026, and shown so: "a dateable proposal"; option (a) for a participant's memorandum; `perhaps:` printed on the pages, both ways, as "Perhaps Mar. 4"; "An act of a named person is always its own entry" kept as a must-include rule, amended, with the owner's "viable seed of a new entry"; "unit" throughout; `part_of` keeps its name ("Keep part_of"). The limit on `rules/content.md` goes from 32 KB to 36 KB, since the rules grow from 31.2 KB to 34.4 KB; that too needs the owner's word.
 
 ## `rules/content.md`
 
@@ -219,10 +219,10 @@ The forms:
 
 A split is marked by one of four links:
 
-- `unit_of`: a unit split out of the sitting or record whose entry tells the rest and names it.
+- `part_of`: a unit split out of the sitting or record whose entry tells the rest and names it.
 - `follows:`: two units with entries of their own, one answering, reporting, announcing or carrying out the other; the build prints "See" both ways, with a few words ("See Mar. 4 (delivered)").
 - *See*: the event's first entry keeps its bibliography (C21); later entries point back to it in their notes ("See [[id]]").
-- `perhaps:`: two entries that may tell one unit, or overlap, which the source in hand does not settle: written instead of a guess, never a fault, printed both ways ("Perhaps Mar. 4"). A later reader of the other entry's source settles it: by fusing the two, by `follows:` or `unit_of`, or by taking it out.
+- `perhaps:`: two entries that may tell one unit, or overlap, which the source in hand does not settle: written instead of a guess, never a fault, printed both ways ("Perhaps Mar. 4"). A later reader of the other entry's source settles it: by fusing the two, by `follows:` or `part_of`, or by taking it out.
 
 Before you add an entry, run `./bib dupes` on it and compare it with every entry the list gives: the entries, in the tree, the ledger and the inbox, of its day and the days either side that share a thread, a name, a place or many words with it. Where one tells the unit, add to that one. File a new entry under the thread its matter belongs to; never change an id, a thread or a tag to keep an entry off the list.
 

@@ -18,5 +18,5 @@ def test_applies_cleanly_and_says_unit(tmp_path):
     content = (tmp_path / "rules/content.md").read_text()
     assert "**C7 [42d6]. One unit, one telling: fusing and splitting.**" in content
     assert "is an entry" not in content
-    assert "- `unit_of`:" in content and "part_of" not in content
+    assert "- `part_of`:" in content and "unit_of" not in content
     assert "| `rules/content.md` | 36 KB |" in (tmp_path / "rules/README.md").read_text()

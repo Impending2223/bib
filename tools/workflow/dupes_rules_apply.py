@@ -36,10 +36,10 @@ def apply(R):
      "- *Mentions*: a clause that names or refers to a unit another entry tells, even with its gist or the speaker's view of it, does not tell it. A line that gives its particulars (what was decided, proposed, said or done) tells it twice: trim it to a mention, or fuse the two.",
      "",
      "A split is marked by one of four links:",
-     "- `unit_of`: a unit split out of the sitting or record whose entry tells the rest and names it.",
+     "- `part_of`: a unit split out of the sitting or record whose entry tells the rest and names it.",
      "- `follows:`: two units with entries of their own, one answering, reporting, announcing or carrying out the other; the build prints \"See\" both ways, with a few words (\"See Mar. 4 (delivered)\").",
      "- *See*: the event's first entry keeps its bibliography (C21); later entries point back to it in their notes (\"See [[id]]\").",
-     "- `perhaps:`: two entries that may tell one unit, or overlap, which the source in hand does not settle: written instead of a guess, never a fault, printed both ways (\"Perhaps Mar. 4\"). A later reader of the other entry's source settles it: by fusing the two, by `follows:` or `unit_of`, or by taking it out.",
+     "- `perhaps:`: two entries that may tell one unit, or overlap, which the source in hand does not settle: written instead of a guess, never a fault, printed both ways (\"Perhaps Mar. 4\"). A later reader of the other entry's source settles it: by fusing the two, by `follows:` or `part_of`, or by taking it out.",
      "",
      dupes + " Where one tells the unit, add to that one. File a new entry under the thread its matter belongs to; never change an id, a thread or a tag to keep an entry off the list.",
     ])
