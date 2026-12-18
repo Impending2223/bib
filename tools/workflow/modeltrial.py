@@ -66,7 +66,10 @@ agents' prompts, and the work saved after each.
     is kept apart as mo); mc, lean
     Haiku readers in pieces of at most PIECE_DOCS documents and PIECE_CHARS characters, each in a tree of its own
     (`psetup`, `pprompt`, `psave`), so that each stays under the 100,000-token price step. The pieces' patches,
-    their ids made distinct, are joined as one run, hc (code i), the reading before its merge.
+    their ids made distinct, are joined as one run, hc (code i), the reading before its merge. The pieces did not
+    stay under the step (a piece's context fills with the rules it reads and the output of `./bib`, not with its
+    documents): three finished, at $0.51 to $0.90 a piece, and the owner scrapped the arm (Dec. 18, about 12:15 p.m.,
+    "Alright, scrap the 100K test."); the rest were stopped unfinished. The three are kept in hc/<LIST>/pieces/.
 7. `blind` prints each line of the reader's patch, book-check, report and witnesses that names a model (Haiku,
    Sonnet, Opus), so the session can strike the word before the reader is saved; nothing else is changed.
 """
@@ -103,7 +106,7 @@ MERGE = {"list": "5", "patches": ["sm1", "hm1"], "code": "e", "run": "mg"}
 MERGES = {"mo": {"code": "e", "list": "5", "from": [("sm1", None), ("hm1", None)], "old": True},
           "mg": {"code": "z", "list": "5", "from": [("sm1", None), ("hm1", None)]},
           "ma": {"code": "t", "list": "5", "from": [("so", "opus")]},
-          "mc": {"code": "l", "list": "5", "from": [("hc", None)]}}
+          }  # mc, the pieces' merge (code l), dropped with the pieces: the owner, Dec. 18, "scrap the 100K test"
 PIECE_DOCS, PIECE_CHARS = 4, 25000
 MARKING = {
     "1": "Mark every call you are not sure of. Where you doubt an entry you write (whether it is an act, its date, "

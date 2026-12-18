@@ -72,3 +72,9 @@ At the owner's word ("Yes, run the lean test. Immediate."; then "Both. Immediate
 The control's documents are shorter than the marked ones on lists 2 and 8 (25,819 characters against 37,518; 16,971 against 20,785), there being no unmarked document as long as the longest marked; on list 5 they match (5,143 against 5,135). The results are compared by the dollar as well as by the document.
 
 sl's code is "h", a slip: the trial's codes avoid the letters h, s and o, and the test that says so found it after sl's reader had started. It is kept, so that the saved work matches the code.
+
+### The end-to-end test (Dec. 18, 2026)
+
+At the owner's word ("Don't we need a full end-to-end A/B test?", then "it's immediate"), each arm's work is merged into the calendar and the merged calendar judged and priced (`modeltrial.py` point 11). The merges run in trees from main (`merge-base.txt`), under the merger brief and the rules on joining and splitting as the owner revised them after the workflow trials; the reading is as it was read, under the trial's base rules. Arms: ma, arm so's reader patch after its Opus audit; mg, sm1's and hm1's patches, unaudited. The merge of sm1 and hm1 begun under the old rules (point 10) finishes apart, as mo.
+
+A third arm, lean Haiku readers in pieces of at most four documents meant to stay under the 100,000-token price step, was scrapped by the owner (about 12:15 p.m.). Its pieces did not stay under the step: a piece's context filled with the rules and guides it read (about 85,000 characters) and the output of `./bib` (about 121,000 characters in one piece), against about 15,000 characters of documents. Three pieces finished ($0.51, $0.90 and $0.71, for 2, 4 and 1 documents; kept in `hc/<LIST>/pieces/`); 22 were stopped unfinished, at $14.86 between them (`notes/runs.tsv`, modeltrial-hc-*).
