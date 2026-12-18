@@ -49,11 +49,12 @@ def test_compare():
     b = dict(a)
     b[("E0001", "facts")] = ("yes", "")
     b[("S0002", "same")] = ("C | B A", "")
-    del b[("E0001", "one")]
+    del b[("E0001", "date")]
     rows = {(r["item"], r["q"]): r for r in judge.compare(a, b, items)}
     assert rows[("E0001", "act")]["agree"] == "yes"
     assert rows[("E0001", "facts")]["agree"] == "no"
-    assert rows[("E0001", "one")]["agree"] == "no" and rows[("E0001", "one")]["missing"] == "opus"
+    assert rows[("E0001", "date")]["agree"] == "no" and rows[("E0001", "date")]["missing"] == "opus"
+    assert ("E0001", "one") not in rows  # dropped by the owner: an old answer to it is not compared
     assert rows[("S0002", "same")]["agree"] == "yes"
 
 
@@ -90,6 +91,13 @@ def test_questionnaire_draw():
     differ = {r["item"] for r in rows if r["agree"] == "no"}
     assert all((k["item"] in differ) == (k["pool"] == "judges differ") for k in key if k["pool"] != "no FRUS document")
     assert judge.questionnaire(items, rows)[1] == key
+    # drawn again with an item no longer differing: the rest of the draw stands, and the list is made up again
+    gone = next(k["item"] for k in key if k["pool"] == "judges differ" and k["list"] == "5")
+    rows2 = [dict(r, agree="yes") if r["item"] == gone else r for r in rows]
+    key2 = judge.questionnaire(items, rows2, key)[1]
+    kept = {k["item"] for k in key if k["item"] != gone}
+    assert kept <= {k["item"] for k in key2} and gone not in {k["item"] for k in key2 if k["pool"] == "judges differ"}
+    assert [(k["list"], k["pool"]) for k in key2].count(("5", "judges differ")) == judge.OWNER_DIFFER
 
 
 def test_owner_rows():
@@ -97,5 +105,5 @@ def test_owner_rows():
              '{"id": "S1", "data": {"item": "S1", "same": "a c | b"}}']
     rows = judge.owner_rows(lines)
     assert [(r["item"], r["q"], r["answer"]) for r in rows] == [("E1", "act", "yes"), ("E1", "date", "report"),
-           ("E1", "facts", "yes"), ("E1", "one", "no"), ("S1", "same", "A C | B")]
-    assert rows[3]["note"] == "two acts"
+           ("E1", "facts", "yes"), ("S1", "same", "A C | B")]
+    assert rows[2]["note"] == "two acts"

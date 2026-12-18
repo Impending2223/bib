@@ -27,7 +27,9 @@ key under notes/model-trial/ref/judge/ and the judges' batches outside the repos
    - entry/date: does the source give this date for it (C6, C14)? yes, no, looser (the source dates it less
      closely), report (dated by the report, C6);
    - entry/facts: do the source's words support who acted and what the line says was done? yes, no, partly;
-   - entry/one: is the line one act (C7, C8)? yes, no;
+   (entry/one, "is the line one act (C7, C8)? yes, no", was asked of the judges of lists 2, 5 and 8; the owner
+   dropped it from the set on Dec. 17, 2026, with the new C7 and C8 (rules/owner-words/2026-12.md). Its answers
+   stay in the judges' files and are neither checked nor compared.)
    - same/same: which of the versions record the same act? the versions' letters, a bar between acts ("A C | B").
 5. An item's id is a hash of the versions it asks about, so items made again (another list added) keep their ids and
    the answers already given. The items are shuffled (seed SEED), so a group's items do not stand together.
@@ -36,7 +38,9 @@ key under notes/model-trial/ref/judge/ and the judges' batches outside the repos
    drawn at random (seed SEED) from those the judges differ on in any question, and OWNER_AGREE from those they agree
    on in every question; and every entry item that cites no FRUS document (the judges had no passage for it), in
    place of a drawn one of its list. The owner sees what the judges saw, with neither judge's answers, and answers
-   the same questions. Which pool an item came from is kept apart, in questionnaire-key.tsv.
+   the same questions. Which pool an item came from is kept apart, in questionnaire-key.tsv. Drawn again
+   (`questionnaire` when questionnaire-key.tsv exists), every item of the last draw still in its pool is kept, and
+   each list is made up to its numbers from the rest, so that answers the owner has given stand.
 """
 import csv
 import glob
@@ -62,13 +66,11 @@ HEAD = 200
 SOURCE = re.compile(r"^\d+ Source: ")
 OWNER_DIFFER = 10
 OWNER_AGREE = 7
-ANSWERS = {"act": ["yes", "no", "partly"], "date": ["yes", "no", "looser", "report"], "facts": ["yes", "no", "partly"],
-           "one": ["yes", "no"]}
+ANSWERS = {"act": ["yes", "no", "partly"], "date": ["yes", "no", "looser", "report"], "facts": ["yes", "no", "partly"]}
 QUESTIONS = {
     "act": "Does the source record this act, event, condition, word or sign (C5)?",
     "date": "Does the source give this date for it (C6, C14)?",
     "facts": "Do the source's words support who acted and what the line says was done?",
-    "one": "Is the line one act (C7, C8)?",
     "same": "Which of the versions record the same act?",
 }
 VOL = re.compile(r"frus:frus(\d{4})-(\d\d)v(\d+)(?:p(\d+))?/d(\w+)")
@@ -194,7 +196,7 @@ def show(it):
         out.append("")
     if it["kind"] == "entry":
         out += ["The entry:", show_facts(it["facts"]), "",
-                "Answer: act, date, facts, one."]
+                "Answer: act, date, facts."]
     else:
         out.append("The versions:")
         out += [show_facts(v, v["letter"]) for v in it["versions"]]
@@ -232,11 +234,10 @@ You answer questions about historical sources for the calendar of the 1968 serie
 
 ## The questions
 
-For an item headed "Answer: act, date, facts, one":
+For an item headed "Answer: act, date, facts":
 - act: {act} Answer yes, no or partly (the source records part of what the line says happened).
 - date: {date} Answer yes; no; looser (the source dates it less closely than the entry, a month for a day); or report (the source gives no day of its own and the entry takes the day of the report that tells it, as C6 directs).
 - facts: {facts} Answer yes, no or partly (some of the line's actors or deeds are not in the source, or the source says otherwise).
-- one: {one} Answer yes, or no (the line holds two or more acts that C7 makes separate entries).
 
 For an item headed "Answer: same":
 - same: {same} Give every version's letter once, with a bar between acts: "A B C" if all record one act, "A | B" if two, "A C | B" if A and C record one act and B another.
@@ -245,7 +246,7 @@ The passage is the document's heading and dateline, its source note, and the par
 
 ## What you deliver
 
-A file of answers, `{answers}`: a TSV with the header line `item	q	answer	note` and one line for each question of each item (four lines for an entry item, one for a same item). `answer` is one of the fixed answers; `note` is a few words where an answer needs them (what part, which date the source gives), or empty. Write it with a script or a heredoc, tabs between the columns. Then reply in one line: the number of items answered.
+A file of answers, `{answers}`: a TSV with the header line `item	q	answer	note` and one line for each question of each item (three lines for an entry item, one for a same item). `answer` is one of the fixed answers; `note` is a few words where an answer needs them (what part, which date the source gives), or empty. Write it with a script or a heredoc, tabs between the columns. Then reply in one line: the number of items answered.
 
 ## The items
 
@@ -338,8 +339,8 @@ def item_list(it):
     return it["group"].split(".")[0]
 
 
-def questionnaire(items, rows):
-    """(chosen items, key rows); STYLE 7."""
+def questionnaire(items, rows, prior=()):
+    """(chosen items, key rows); STYLE 7. prior: the key rows of the last draw."""
     seen, uniq = set(), []
     for it in items:
         if it["item"] not in seen:
@@ -355,8 +356,14 @@ def questionnaire(items, rows):
         a = [it for it in mine if it["item"] not in differ and it not in bare]
         nd = max(0, OWNER_DIFFER - len([it for it in bare if it["item"] in differ]))
         na = max(0, OWNER_AGREE - len([it for it in bare if it["item"] not in differ]))
-        pick = ([(it, "no FRUS document") for it in bare] + [(it, "judges differ") for it in rng.sample(d, min(nd, len(d)))]
-                + [(it, "judges agree") for it in rng.sample(a, min(na, len(a)))])
+        was = {k["item"]: k["pool"] for k in prior}
+        kd = [it for it in d if was.get(it["item"]) == "judges differ"][:nd]
+        ka = [it for it in a if was.get(it["item"]) == "judges agree"][:na]
+        d = [it for it in d if it not in kd]
+        a = [it for it in a if it not in ka]
+        pick = ([(it, "no FRUS document") for it in bare]
+                + [(it, "judges differ") for it in kd + rng.sample(d, min(nd - len(kd), len(d)))]
+                + [(it, "judges agree") for it in ka + rng.sample(a, min(na - len(ka), len(a)))])
         for it, why in pick:
             chosen.append(it)
             key.append({"item": it["item"], "list": lst, "pool": why})
@@ -426,7 +433,11 @@ def main(argv):
     elif what == "questionnaire":
         with open(os.path.join(JUDGE, "compare.tsv"), newline="") as f:
             rows = list(csv.DictReader(f, delimiter="\t"))
-        chosen, key = questionnaire(load_items(), rows)
+        prior = []
+        if os.path.exists(os.path.join(JUDGE, "questionnaire-key.tsv")):
+            with open(os.path.join(JUDGE, "questionnaire-key.tsv"), newline="") as f:
+                prior = list(csv.DictReader(f, delimiter="\t"))
+        chosen, key = questionnaire(load_items(), rows, prior)
         with open(os.path.join(JUDGE, "questionnaire.json"), "w") as f:
             json.dump(chosen, f, ensure_ascii=False, indent=1)
         write_tsv(os.path.join(JUDGE, "questionnaire-key.tsv"), key, ["item", "list", "pool"])

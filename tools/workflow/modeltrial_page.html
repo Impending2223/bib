@@ -53,7 +53,6 @@ textarea{width:100%;font:16px/1.4 Inter,sans-serif;border:1px solid var(--line);
 <dt>Act: does the source record this act, event, condition, word or sign (C5)?</dt><dd>Partly: the source records part of what the line says happened.</dd>
 <dt>Date: does the source give this date for it (C6, C14)?</dt><dd>Looser: the source dates it less closely than the entry (a month for a day). Report: the source gives no day of its own and the entry takes the day of the report that tells it, as C6 directs.</dd>
 <dt>Facts: do the source's words support who acted and what the line says was done?</dt><dd>Partly: some of the line's actors or deeds are not in the source, or the source says otherwise.</dd>
-<dt>One: is the line one act (C7, C8)?</dt><dd>No: the line holds two or more acts that C7 makes separate entries.</dd>
 <dt>Same: which versions record the same act?</dt><dd>Give versions that record one act the same number: all 1 if they are one act; 1 and 2 if two.</dd>
 </dl></details>
 </div></header>
@@ -73,10 +72,9 @@ const Q = {
   act: ["Does the source record this act, event, condition, word or sign (C5)?", ["yes", "no", "partly"]],
   date: ["Does the source give this date for it (C6, C14)?", ["yes", "no", "looser", "report"]],
   facts: ["Do the source's words support who acted and what the line says was done?", ["yes", "no", "partly"]],
-  one: ["Is the line one act (C7, C8)?", ["yes", "no"]],
 };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
-const state = {};  // item -> {act, date, facts, one, groups: {A: 1}, note}
+const state = {};  // item -> {act, date, facts, groups: {A: 1}, note}
 let db = null;
 
 const facts = f => `<div class="facts">
