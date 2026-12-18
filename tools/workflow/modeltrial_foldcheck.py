@@ -6,8 +6,8 @@ C7's test (its actor, its substance and its day)? This covers folds by `./bib co
     python3 tools/workflow/modeltrial_foldcheck.py items [MERGE]   write the items and the judge's prompt
     python3 tools/workflow/modeltrial_foldcheck.py check [MERGE]   check the judge's answers, and count them
 
-The items go to notes/model-trial/ref/folds/items-MERGE.tsv; the prompt to /home/user/trials/judge/prompt-folds-MERGE.md;
-the judge answers in /home/user/trials/judge/answers-folds-MERGE.tsv (item, told, note), copied into
+The items go to notes/model-trial/ref/folds/items-MERGE-LIST.tsv; the prompts to /home/user/trials/judge/prompt-folds-MERGE-LIST.md;
+the judges answer in /home/user/trials/judge/answers-folds-MERGE-LIST.tsv (item, told, note), copied into
 notes/model-trial/ref/folds/ once checked.
 """
 import glob
@@ -84,15 +84,22 @@ def items(m):
             rows.append((item, lst, run + ":" + eid, line(src[0]),
                          " || ".join("%s: %s" % (e["id"], line(e)) for e in kept)))
     os.makedirs(OUT, exist_ok=True)
-    with open(os.path.join(OUT, "items-%s.tsv" % m), "w") as f:
-        f.write("item\tlist\tsource\tfolded\tkept\n")
-        for r in rows:
-            f.write("\t".join(x.replace("\t", " ") for x in r) + "\n")
+    for lst in sorted({r[1] for r in rows}):
+        write(m, lst, [r for r in rows if r[1] == lst])
+    print("%d items" % len(rows))
+
+
+def write(m, lst, rows):
+    key = "%s-%s" % (m, lst)
     # C7 as in force: main's text (the rules in force are those on main), not this branch's copy
     main = subprocess.run(["git", "-C", ROOT, "show", "origin/main:rules/content.md"], capture_output=True, text=True,
                           check=True).stdout
     c7 = re.search(r"^\*\*C7 .*$", main, re.M).group(0)
-    with open(os.path.join(JUDGE, "prompt-folds-%s.md" % m), "w") as f:
+    with open(os.path.join(OUT, "items-%s.tsv" % key), "w") as f:
+        f.write("item\tlist\tsource\tfolded\tkept\n")
+        for r in rows:
+            f.write("\t".join(x.replace("\t", " ") for x in r) + "\n")
+    with open(os.path.join(JUDGE, "prompt-folds-%s.md" % key), "w") as f:
         f.write("""You are a judge for a test of the 1968 series' calendar. Read nothing but this file and the items file it names; write one file.
 
 Two readers read the same documents and a merger joined their entries into one calendar, sometimes folding one entry into another with `./bib combine` (the dropped id kept only as an alias). For each item, one reader's entry seems to be missing from the merged calendar. The question is whether some entry of the merged calendar still tells that act, by the series' rule C7:
@@ -106,29 +113,34 @@ For each item in %s (columns: item, list, source, folded, kept), "folded" is the
 - no: no kept line tells the act (they tell other acts, or only mention the matter).
 
 Write %s/answers-folds-%s.tsv with a header line "item\\ttold\\tnote" and one line per item, in the items' order: the item, yes, partly or no, and a note of at most 25 words naming the kept entry that tells it, or saying what is missing. Answer every item. Then reply with one line: the counts of yes, partly and no.
-""" % (c7, os.path.join(OUT, "items-%s.tsv" % m), JUDGE, m))
-    print("%d items; prompt %s" % (len(rows), os.path.join(JUDGE, "prompt-folds-%s.md" % m)))
+""" % (c7, os.path.join(OUT, "items-%s.tsv" % key), JUDGE, key))
+    print("%d items; prompt %s" % (len(rows), os.path.join(JUDGE, "prompt-folds-%s.md" % key)))
 
 
 def check(m):
-    src = os.path.join(JUDGE, "answers-folds-%s.tsv" % m)
-    want = [l.split("\t")[0] for l in open(os.path.join(OUT, "items-%s.tsv" % m)).read().splitlines()[1:]]
-    got = [l.split("\t") for l in open(src).read().splitlines()[1:] if l.strip()]
-    bad = [r for r in got if len(r) < 2 or r[1] not in ("yes", "partly", "no")]
-    ids = [r[0] for r in got]
-    if bad or ids != want:
-        print("errors: %d bad lines; missing %s; extra %s" % (len(bad), sorted(set(want) - set(ids)),
-                                                             sorted(set(ids) - set(want))))
-        return 1
-    shutil.copy(src, os.path.join(OUT, "answers-%s.tsv" % m))
+    got, bad = [], 0
     for lst in "258":
-        n = [r[1] for r in got if r[0].startswith("F%s%s" % (m, lst))]
-        if n:
-            print("%s, list %s: %d folds: yes %d, partly %d, no %d" % (m, lst, len(n), n.count("yes"),
-                                                                     n.count("partly"), n.count("no")))
-    t = [r[1] for r in got]
-    print("%s, all: %d folds: yes %d, partly %d, no %d" % (m, len(t), t.count("yes"), t.count("partly"), t.count("no")))
-    return 0
+        key = "%s-%s" % (m, lst)
+        items_f = os.path.join(OUT, "items-%s.tsv" % key)
+        if not os.path.exists(items_f):
+            continue
+        src = os.path.join(JUDGE, "answers-folds-%s.tsv" % key)
+        want = [l.split("\t")[0] for l in open(items_f).read().splitlines()[1:]]
+        rows = [l.split("\t") for l in open(src).read().splitlines()[1:] if l.strip()]
+        wrong = [r for r in rows if len(r) < 2 or r[1] not in ("yes", "partly", "no")]
+        if wrong or [r[0] for r in rows] != want:
+            print("%s: %d bad lines; missing %s; extra %s" % (key, len(wrong), sorted(set(want) - {r[0] for r in rows}),
+                                                            sorted({r[0] for r in rows} - set(want))))
+            bad += 1
+            continue
+        shutil.copy(src, os.path.join(OUT, "answers-%s.tsv" % key))
+        n = [r[1] for r in rows]
+        print("%s, list %s: %d acts: told %d, partly %d, not %d" % (m, lst, len(n), n.count("yes"), n.count("partly"),
+                                                                  n.count("no")))
+        got += n
+    print("%s, all: %d acts: told %d, partly %d, not %d" % (m, len(got), got.count("yes"), got.count("partly"),
+                                                          got.count("no")))
+    return 1 if bad else 0
 
 
 if __name__ == "__main__":
