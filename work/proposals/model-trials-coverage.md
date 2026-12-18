@@ -150,3 +150,19 @@ You adopted the check on Dec. 18 ("Please do all of that. Immediate."). The two-
 28 of the 36 acts are told in the merged calendar after all: list 2, 7 of 7; list 5, 13 of 17; list 8, 8 of 12. Three are told with another day: two survey missions of 1960 that the merged entries date in 1961, and a Laos report of Sept. 26 that only the earlier meeting's entry tells. Five are not told. Four of those are earlier acts a document mentions in passing (a Security Council resolution of Feb. 21, a roundup of Aug. 28, a Foreign Office announcement, Kennedy's address of Sept. 25), and one is a suggestion of Rostow's for the U.N. speech.
 
 So the merges lost far less than the scoring showed. If the 28 told acts are sound, the two-reader merged arm rises from 47% to at most about 50% (28 of 1,026 real acts is 2.7 points), against 51% for the two patches before merging. My earlier reading of this as "32 folded" also counted ids the two readers happened to share; the judge's question covers both.
+
+## The three-patch merge, and the folds of both merges (Dec. 18, 2026)
+
+The three-patch merges (sm1, hm1 and the lean Haiku reader hl, unaudited, merged under the new rules) cost $5.69 for the three lists: list 2 $1.91, list 5 $2.16, list 8 $1.62 (`notes/runs.tsv`, modeltrial-m3-*-merge). Their new entries were judged by three Sonnet judges ($1.24, batches 184-186), and the reference rebuilt, which brought ten more real acts into it (1,036 in all). From `modeltrial_score.py coverage` (`notes/model-trial/coverage-e2e-2026-12-18.txt`):
+
+| Readers | Cost, merged | Sound as given | Sound merged, as scored | Folded acts the merged calendar tells | Sound merged, those counted |
+|---|---|---|---|---|---|
+| One Sonnet, Opus audit | $38.01 | 48% | 48% | (4 acts lost in all) | about 48% |
+| Sonnet and Haiku | $25.65 | 51% | 47% | 35 of 41 | about 50% |
+| Sonnet and two Haiku | $29.55 | 56% | 49% | 63 of 69 | about 54% |
+
+The fold check was run again on both merges against the rebuilt reference, one Sonnet judge for each list of each merge (about $0.40 each; the first run of the two-reader merges, 28 of 36 told, is kept in `notes/model-trial/ref/folds/first-run/`). The last column adds to the scored figure the told folds whose reader's version the judges called sound (29 for the two-reader merges, 2.8 points; 53 for the three-reader merges, 5.1 points). It assumes the kept line is as sound as the reader's version, which no judge has checked; it is an estimate.
+
+So the third reader adds about 4 points after merging (about 50% to about 54%) for $3.90 more, about $1 a point. That is about the rate at which the second reader paid its way before merging (sm1 alone 46% for $14.85; with hm1 51% for $19.16). On this trial the second Haiku earns its place. Two cautions: each arm ran once, and the second Haiku was the lean reader, which did better than the ordinary Haiku readers (28% against 19% to 23%) and may have been lucky. Under the new S11 every reader is lean, so the house standard would use the same kind of reader the trial did.
+
+What the merges still lose is small and of one kind: acts a document mentions in passing (a resolution, a roundup, an announcement, a telephone call), which the merger folded into the entry for the document's own act. The merger brief's new step 3 (the kept line must tell every unit the dropped entry told) is aimed at exactly this.
