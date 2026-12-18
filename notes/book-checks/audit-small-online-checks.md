@@ -18,14 +18,14 @@ The reader's patch had 22 ops: 10 adds, 2 edits, 6 add-words, 3 checks and 1 com
 
 ## Faults, by kind (op, page)
 
-C5/C7: dated acts on pages the reader read, missing from both the patch and the reader's list. Each is entered by the audit (8):
+C5/C7: dated acts on pages the reader read, missing from both the patch and the reader's list. Each is entered by the audit (7; item 7 was struck after the merge):
 1. III, 126. 1960: Dulles has to cancel a speech he was scheduled to give in Puerto Rico (`cal.1960.intelligence`).
 2. III, 126. Dulles commits a second time to give the speech "long before" the invasion's timing was set (`cal.1961.intelligence-2`). The entry carries a Check on the year. The Puerto Rico entry, `cal.1961-04.cuba-bay-of-pigs-16`, now follows it.
 3. III, 144. Gordon Gray is a member of the PFIAB "set up by President Kennedy in 1961" (`cal.1961.intelligence-3`). The entry carries a Check on the day of his appointment.
 4. III, 133 and 153 n.80. By Nov. 20, the PFIAB asks for a copy of the survey for Coyne's report at its Dec. 9 meeting (`cal.1961-11-20.cuba-bay-of-pigs-2`). Before this it appeared only inside the Nov. 20 delivery entry, which now follows it.
 5. III, 139-40. Nov. 22: McCone leaves for the West Coast, by Kirkpatrick's account (`cal.1961-11-22.intelligence`).
 6. IV, 78. McCone has recruited Schuyler (`cal.1961-11.intelligence-3`). Before this it appeared only as a clause in `cal.1961-11.intelligence-2`.
-7. III, 143. Barnes consults the Taylor Report in Bundy's office (`cal.1962-01-18.cuba-bay-of-pigs-2`). The entry is dated by the DDP analysis, with a Check.
+7. Struck, Dec. 18, 2026: III, 143, Barnes consulting the Taylor Report in Bundy's office, was already in the tree as `cal.1962-01-18.cuba-bay-of-pigs` (merged Dec. 16 from small-readings-y24). The audit's `cal.1962-01-18.cuba-bay-of-pigs-2` was combined into it.
 8. III, 139. Robert Kennedy knows of the survey, and Kirkpatrick does not know his source (`cal.1962-01.cuba-bay-of-pigs-3`).
 
 C17: a cite's matter about an entry's own act was missing from `c`. Fixed in 2 entries, 3 add-words ops:
@@ -64,7 +64,7 @@ C30: 2.
 
 C31: 2 rows added below.
 
-Counts: C5/C7 8, C17 2, C12 2, C1 1, C8 3, C2/C11 3, C18/C29 1, C26 1, C15 1, C33 1, C6 1, C30 2, C31 2. Total 28.
+Counts: C5/C7 7, C17 2, C12 2, C1 1, C8 3, C2/C11 3, C18/C29 1, C26 1, C15 1, C33 1, C6 1, C30 2, C31 2. Total 27.
 
 ## Held up
 
