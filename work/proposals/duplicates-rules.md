@@ -34,13 +34,13 @@ Proposed, in C27 [ee3a], at its end: "What someone reports at a sitting, or in a
 
 The owner's own idea (Dec. 16, night): a pointer between two entries that may record one act or overlap, which neither the reader nor the auditor could settle from the source in hand. It is weaker than `follows:`.
 
-Proposed: a field `perhaps: [id]`, written by a reader, auditor or merger instead of a guess. `./bib find -t perhaps` lists them. A later reader who reads the other entry's source settles it: `combine`, `follows:`, or the lead is taken out. It is never a fault for the audit, and `./bib dupes` and the merge flag do not raise a pair joined by it. For the owner: should the build print it (as "Compare Mar. 4", both ways) or keep it out of the pages? The session's advice is to keep it out until settled. Tools to change: the entry schema, `./bib check`, `./bib dupes`, the merge flag, with tests.
+Proposed: a field `perhaps: [id]`, written by a reader, auditor or merger instead of a guess. `./bib find -t perhaps` lists them. A later reader who reads the other entry's source settles it: `combine`, `follows:`, or the lead is taken out. It is never a fault for the audit, and `./bib dupes` and the merge flag do not raise a pair joined by it. Ruled by the owner, Dec. 17, 2026: the build prints it on the pages ("put perhaps: on the pages"), both ways, as "Perhaps Mar. 4" beside the "See" links. Tools to change: the entry schema, `./bib check`, `./bib dupes`, the merge flag, with tests.
 
 ## 6. A participant's memorandum of a meeting (C8)
 
 What the trial showed. McGhee's memorandum on the Congo (pairs 1189, 2994, 3354), which FRUS calls "McGhee's record of the meeting", written by a participant for his principal. C8 says minutes and a memorandum of conversation are the meeting's entry, and a debrief or report made afterwards to others is an entry of its own. This memorandum is both.
 
-For the owner to choose. Either (a): "A memorandum of a meeting by one who was there, for the file or for his principal, is the meeting's record and the meeting's entry, though written afterwards; a report to others that adds argument or recommendation of its own is an entry of its own." Or (b): "Any memorandum addressed to one who was not at the meeting is a report of it, and an entry of its own." The session's advice is (a): it keeps one entry where FRUS sees one record.
+Ruled by the owner, Dec. 17, 2026: option (a) ("Take option (a) for McGhee"). The choice was between (a): "A memorandum of a meeting by one who was there, for the file or for his principal, is the meeting's record and the meeting's entry, though written afterwards; a report to others that adds argument or recommendation of its own is an entry of its own." Or (b): "Any memorandum addressed to one who was not at the meeting is a report of it, and an entry of its own." The session's advice is (a): it keeps one entry where FRUS sees one record.
 
 ## 7. Not rules: the trial's own decisions
 
