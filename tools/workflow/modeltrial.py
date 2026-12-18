@@ -38,6 +38,9 @@ agents' prompts, and the work saved after each.
    assignment are those of every reader; the version's instruction follows the assignment under "## Trial
    instruction", the one thing that differs. A doubt is written as the house's "Check:" sentence in the entry's
    note, since the `to-check` op names a work to read, not a doubt.
+9. The lean test (the owner's word of Dec. 18, 2026, "Yes, run the lean test. Immediate."): readers run as the
+   `lean` agent type (.claude/agents/lean.md: the file and shell tools only), with the same brief and assignment as
+   every reader and no audit: hl, Haiku on the three lists; sl, Sonnet on list 5 alone (REPEAT_LIST).
 7. `blind` prints each line of the reader's patch, book-check, report and witnesses that names a model (Haiku,
    Sonnet, Opus), so the session can strike the word before the reader is saved; nothing else is changed.
 """
@@ -61,9 +64,10 @@ LISTS = ["2", "5", "8"]
 REPEAT_LIST = "5"
 CROSS_LIST = "5"
 READERS = {"hs": "haiku", "ho": "haiku", "ss": "sonnet", "so": "sonnet", "so2": "sonnet",
-           "hm1": "haiku", "sm1": "sonnet", "hm2": "haiku", "sm2": "sonnet", "hm3": "haiku", "sm3": "sonnet"}
+           "hm1": "haiku", "sm1": "sonnet", "hm2": "haiku", "sm2": "sonnet", "hm3": "haiku", "sm3": "sonnet",
+           "hl": "haiku", "sl": "sonnet"}
 RCODES = {"hs": "k", "ho": "m", "ss": "r", "so": "v", "so2": "w",
-          "hm1": "b", "sm1": "c", "hm2": "f", "sm2": "g", "hm3": "j", "sm3": "q"}
+          "hm1": "b", "sm1": "c", "hm2": "f", "sm2": "g", "hm3": "j", "sm3": "q", "hl": "d", "sl": "h"}
 MARKING = {
     "1": "Mark every call you are not sure of. Where you doubt an entry you write (whether it is an act, its date, "
          "who acted, what was done, or whether it is the same act as another entry), end its note with a sentence "
@@ -84,7 +88,7 @@ MODEL_WORDS = re.compile(r"\b(haiku|sonnet|opus)\b", re.I)
 
 
 def lists_of(r):
-    return [REPEAT_LIST] if r == "so2" else LISTS
+    return [REPEAT_LIST] if r in ("so2", "sl") else LISTS
 
 
 def audits(r, lst):
