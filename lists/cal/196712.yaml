@@ -617,13 +617,14 @@ entries:
     when: Dec. 5
     date: '1967-12-05'
     thread: laos
-    c: The ban on overflights of Laos by Thai-based B-52s rescinded, effective at 2400; each overflight cleared by the embassy at Vientiane.
-    n: '[[w.staaveren-u-s-air-force]], 251–52. See [[cal.1967-11-13.vietnam-air-war]].'
+    c: The ban on overflights of Laos by Thai-based B-52s rescinded, effective at 2400; each overflight cleared by the embassy at Vientiane.{1} Johnson and his chief advisers decide it, prompted by the great expansion of North Vietnamese truck traffic down the trail and Westmoreland's requests for fast-reacting Arc Light and tactical strikes at Đắk Tô and in the DMZ; also a perceived lessening of curiosity about the bombers' route round Cambodia, and the budget.{2}
+    n: '[[w.staaveren-u-s-air-force]], 251–52; [[w.staaveren-u-s-air-force]], 251. See [[cal.1967-11-13.vietnam-air-war]]. Names: Johnson, Westmoreland.'
     src:
-      c: ee6629d5
+      c: 398e56b8
       rows:
-        - 'w.staaveren-u-s-air-force 251–52: all'
-    tags: [a:polity:la, a:place:vientiane]
+        - 'w.staaveren-u-s-air-force 251–52: 1'
+        - 'w.staaveren-u-s-air-force 251: 2'
+    tags: [a:polity:la, a:place:vientiane, name:johnson-lyndon-b, name:westmoreland-william]
   - id: cal.1967-12-05.war-opposition
     when: Dec. 5
     date: '1967-12-05'
@@ -674,6 +675,15 @@ entries:
     c: 'Mao circles, in approval, Zhou Enlai''s draft of the same day, the two pacts of the two sides at the Zhengzhou and Xi''an railway bureaus on a great alliance, and the Center''s note forwarding them: let the other railway systems make similar pacts to keep the trains running.'
     n: '[[w.zedong-mao-zedong-nianpu]], VI, Dec. 5, 1967. [[w.zhou-enlai-nianpu-1949-2020]], III, 198–199 (Nov. 28–Dec. 5, 1967; the Zhengzhou and Xian agreements and the Center''s note, sent to Mao Dec. 5). Made public: 2013. Names: Mao Zedong, Zhou Enlai.'
     tags: [name:mao-zedong, name:zhou-enlai, polity:prc, vis:only:prc, a:place:zhengzhou, a:place:xian]
+  - id: cal.1967-12-05.laos
+    when: By Dec. 5
+    date: '1967-12-05'
+    place: washington
+    thread: laos
+    also: [vietnam-air-war]
+    c: Johnson authorizes B-52 daylight strikes in Laos and cancels the cover strikes in South Vietnam, three to five Arc Light missions a day there being cover enough. The curb on public disclosure of B-52 operations in Laos stays.
+    n: '[[w.staaveren-u-s-air-force]], 251–52 ("Simultaneously" with the end of the ban on overflights). See [[cal.1967-12-05.vietnam-air-war-2]]. Names: Johnson. Check: the day.'
+    tags: [name:johnson-lyndon-b]
   - id: cal.1967-12-06.opinion
     when: Dec. 6
     date: '1967-12-06'
@@ -3609,6 +3619,14 @@ entries:
       - 1967-12-23T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1967-12-23.japan-and-korea-korean-troops-2
+    when: Dec. 23–28
+    date: '1967-12-23'
+    thread: japan-and-korea-korean-troops
+    also: [vietnam-force-levels]
+    c: 'CINCPAC and COMUSMACV on an F-5 squadron for South Vietnam: a fighter squadron with the ROK division desirable, freeing American air for other forces; the men of a combat-ready squadron to be married up with equipment the ROK government proposed; no case for buying more ROKAF aircraft; if sent, Tuy Hòa the site, ramp space and housing for $1.952 million.'
+    n: '[[w.macv-command-history-1967]], 266 (the days from the messages n.186 gives, CINCPAC to COMUSMACV, 230210Z Dec 67, and COMUSMACV to CINCPAC, 280815Z Dec 67, "ROK Forces—RVN"). To check: CINCPAC to COMUSMACV, 230210Z Dec 67; COMUSMACV to CINCPAC, 280815Z Dec 67 (cited by [[w.macv-command-history-1967]], 266 n.186). Check: the days; who held which view. Check: the place.'
+    tags: [ok:fields-place]
   - id: cal.1967-12-24.vietnam
     when: Dec. 24–25
     date: '1967-12-24'
