@@ -339,6 +339,10 @@ def run(series, only=None):
     from . import subentries
     for where, msg in subentries.problems(series):
         add(ERROR, where, msg, "subentry")
+    # perhaps: two entries that may tell one unit (tools/bib/perhaps.py, STYLE 3)
+    from . import perhaps
+    for where, msg in perhaps.problems(series):
+        add(ERROR, where, msg, "perhaps")
     # the works catalogue (works/*.yaml)
     from . import works
     for level, where, msg in works.problems(series):

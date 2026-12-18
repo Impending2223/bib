@@ -49,15 +49,15 @@ A list of same-day entries that share a thread, a name or a place averages 6.6 e
 - `tools/daybook/frus_survey.py` sorts unread FRUS documents into "likely entered", "likely missing" and "routine" by day, persons and threads. It is the nearest model for a duplicate list and for sorting press items.
 - Nothing scores likely duplicates. Nothing sorts the Chinese press before it is read.
 
-**The Chinese press.** 2,373 entries cite *Renmin ribao* or *Cankao xiaoxi*. 1,046 of them fall in January 1960, which is 46% of that month and the reason its days are the densest in the calendar. A day of the two papers (about 12 pages, some 80 items) gave 56 to 194 new entries in the January runs. A day of *Cankao xiaoxi* alone cost about 700,000 tokens to read and audit. At those rates, the two papers for the span would add some 400,000 entries, five times the calendar today, and *Cankao xiaoxi* alone would cost about 2.5 billion tokens. The C5 and C9 limits you kept on Dec. 16 do not change this much: as your note says, the coarse filter catches little of it.
+**The Chinese press.** 2,373 entries cite *Renmin ribao* or *Cankao xiaoxi*. 1,046 of them fall in January 1960, which is 46% of that month and the reason its days are the densest in the calendar. A day of the two papers (about 12 pages, some 80 items) gave 56 to 194 new entries in the January runs. A day of *Cankao xiaoxi* alone cost about 700,000 tokens to read and audit. At those rates, the two papers for the span would add some 400,000 entries, five times the calendar today, and *Cankao xiaoxi* alone would cost about 2.5 billion tokens. The C5 and C10 limits you kept on Dec. 16 do not change this much: as your note says, the coarse filter catches little of it.
 
 ## 2. Your five points
 
 **1. Apply and keep to the thread-capping and thread-splitting rules.** There is no cap to apply, and the split rule is only a warning. Splitting large threads would help in three ways: the thread pages stay readable; the same-thread flag fires less often; and a reader choosing a thread chooses among narrower ones. It would not shorten the duplicate search by itself, since a quarter of real duplicates cross threads. Splitting is cheap only if a script files the entries: the China re-filing shows that rules can do most of it. My advice: make the warning a rule (a split is proposed, you rule, a script files), and set no hard cap.
 
-**2. Allow province and name threads.** Person threads already exist (Mao, Zhou). But an entry has one primary thread, chosen first by episode (C4). If every person and province had a thread, each entry would have many candidates, readers would argue over the primary one, and every such thread would need a statement (C34). The same pages can be built from tags with no filing at all: "every entry tagged `name:liu-shaoqi`", "every entry placed in Sichuan". `placepages.py` already does this for places. My advice: show person and province pages built from tags, by script; keep threads for episodes and matters; add a province or person thread only where it is itself an episode (Wuhan, 1967).
+**2. Allow province and name threads.** Person threads already exist (Mao, Zhou). But an entry has one primary thread, chosen first by episode (C4). If every person and province had a thread, each entry would have many candidates, readers would argue over the primary one, and every such thread would need a statement (C35). The same pages can be built from tags with no filing at all: "every entry tagged `name:liu-shaoqi`", "every entry placed in Sichuan". `placepages.py` already does this for places. My advice: show person and province pages built from tags, by script; keep threads for episodes and matters; add a province or person thread only where it is itself an episode (Wuhan, 1967).
 
-**3. Let names and places be added to the registers freely, by script.** C12 already lets anyone add a person's row without leave. The gazetteer took 2,151 rows by patch. The risk of free addition by script is namesakes and false matches. My advice: yes, with every row a script adds marked as such, and a second look by eye at the marked rows in a later pass, as you asked for places.
+**3. Let names and places be added to the registers freely, by script.** C13 already lets anyone add a person's row without leave. The gazetteer took 2,151 rows by patch. The risk of free addition by script is namesakes and false matches. My advice: yes, with every row a script adds marked as such, and a second look by eye at the marked rows in a later pass, as you asked for places.
 
 **4. Tag, thread and fill in data by script.** Yes, and first. It is also the condition for point 5 and for a shorter duplicate search: a list built from shared names and places is only as good as the tags. The pieces exist (name detection, places from the line, threading by rule, times by script). What is missing is a writer for each that emits ops into a patch, and a rule that readers correct what the script set rather than set it themselves.
 
@@ -80,19 +80,19 @@ A list of same-day entries that share a thread, a name or a place averages 6.6 e
 
 **C4, a new point:** "A thread with more than 150 entries of its own in one quarter is split: the session proposes subthreads by episode, the owner rules, and a script files the entries by rule; a reader files only what the script cannot. A thread has no cap."
 
-**C12, a new point after `tags`:** "Name tags, places and threads are set first by script, wherever a script can find them. A reader or auditor corrects what the script set and adds what it missed; never sets them all again by hand. A row a script adds to `sources/people.yaml` or the gazetteer is marked as added by script, and checked by eye in a later pass."
+**C13, a new point after `tags`:** "Name tags, places and threads are set first by script, wherever a script can find them. A reader or auditor corrects what the script set and adds what it missed; never sets them all again by hand. A row a script adds to `sources/people.yaml` or the gazetteer is marked as added by script, and checked by eye in a later pass."
 
 **S11, a sentence added:** "An audit checks every op the reader wrote against its page; it does not redo what a script has set or checked (tags, places, form, the duplicate list), and samples it instead."
 
 **A new rule in section C of `rules/running.md` (S13 or after):** "Bounded runs. Each batch has one reader and one audit. What the audit leaves unread goes into the next batch, not to a new reader of its own. A source's span is checked by script before a reader is assigned to it. Every run's tokens, pages read and ops are logged in `notes/runs.tsv`."
 
-C24's last sentence already says what to do with a source whose first pages show nothing within the span; the span check by script makes it a step before reading.
+C25's last sentence already says what to do with a source whose first pages show nothing within the span; the span check by script makes it a step before reading.
 
 ### Reading from text
 
 OCR has two uses: to find things, and to read from. They call for different rules.
 
-- **To find: OCR every scan, whatever its script.** It costs machine time, a few seconds a page, and no model tokens if the agent that starts it does not sit watching it. It gives the span check, the search for dates and names, and the audit's way to a page. One job agent runs it to the end, before any reader starts, and saves the text to the shared Drive beside the copy, under a fixed name (`<copy's name>.ocr.txt`). The work's book-check file records it. Nobody OCRs that copy again, and nobody stops another agent's OCR. The text never goes into the repository (C36). Whether a session can save files to your Drive folder is not yet known; the job tests it first.
+- **To find: OCR every scan, whatever its script.** It costs machine time, a few seconds a page, and no model tokens if the agent that starts it does not sit watching it. It gives the span check, the search for dates and names, and the audit's way to a page. One job agent runs it to the end, before any reader starts, and saves the text to the shared Drive beside the copy, under a fixed name (`<copy's name>.ocr.txt`). The work's book-check file records it. Nobody OCRs that copy again, and nobody stops another agent's OCR. The text never goes into the repository (C37). Whether a session can save files to your Drive folder is not yet known; the job tests it first.
 - **To read from: by the copy, not only by the script.** Chinese, Japanese and Korean scans are read by eye, at 100 dpi or more where there are figures; the OCR only finds the passage. Latin-script scans are read from the text. Either default gives way to a test: before reading, the job checks the dates, figures and names on five pages against the images. A Latin copy that fails (Vietnamese diacritics, an old font, a poor scan; no Vietnamese or Cyrillic OCR is installed) is read by eye. A CJK copy whose text passes might be read from it, but I would not do this until the second trial below shows it safe.
 - **Facts against the image, always.** Whatever the copy is read from, every date, time, figure, name and quotation entered is checked against the page image: a small crop or one page, not the whole run. The audit does the same for each op.
 - **Real text first.** Where a sound text exists (FRUS online and `sources/frus-text/`, HathiTrust's page texts, a good text layer), no OCR is needed.
@@ -107,7 +107,7 @@ Proposed wording for C2's last sentence: "A copy is read from its text layer or 
 4. **The place tagger** (from `fromlines.py` and `fields.py`): the place where the act was done, and the hidden `a:` tags for the places a line names. This is the queue's "Places" item; do the two together.
 5. **The thread filer** (from `tools/threads/china/`): rules for each thread (words, persons, places) in a data file; it proposes a thread for each new entry in a patch, and refiles a thread's entries when you approve a split. This is the queue's "Threads rebuilt" item; do the two together.
 6. **The OCR job and the span check** (`tools/survey/`): for a file, folder or box, the text layer, or an OCR of the whole copy saved to the Drive ("Reading from text"); the five-page test; a count of the years 1960 to 1970 in it, and the pages where they occur. A reader is assigned only the pages it names. It also searches the text for the 1959 events that January 1960 entries mention, which is where most of the Hammarskjöld ops came from.
-7. **The press sorter** (`tools/press/`): for a day of *Renmin ribao* or *Cankao xiaoxi*, from the site's text, a sheet of every item: page, headline, dateline, length, the C9 clause it may fall under, a proposed thread, and the duplicate list's matches. The reader still reads every item (C1), but writes from the sheet instead of searching. Worth writing only if the papers go on being read day by day ("For you to decide").
+7. **The press sorter** (`tools/press/`): for a day of *Renmin ribao* or *Cankao xiaoxi*, from the site's text, a sheet of every item: page, headline, dateline, length, the C10 clause it may fall under, a proposed thread, and the duplicate list's matches. The reader still reads every item (C1), but writes from the sheet instead of searching. Worth writing only if the papers go on being read day by day ("For you to decide").
 
 Steps 3 to 5 change many entries, so each runs alone (S13), after the Dec. 10 inbox is merged. Steps 1, 6 and 7 change no entries and can start at once.
 
@@ -117,7 +117,7 @@ Pages built from tags, one a person and one a province, like the place pages. Th
 
 ### For you to decide
 
-The daily Chinese press. Under C1 every dated item is an entry. At the present rate, the two papers would add about 400,000 entries over the span. Three choices: (a) read every day, as now, and accept the cost; (b) read only days or weeks you name, with the press sorter's sheet kept for the other days, so that nothing is lost and any day can be read later; (c) a new C9 clause for one more class of routine items. I recommend (b). It leaves C1 untouched: what is read is entered whole, and what is not yet read waits in the queue like any other source.
+The daily Chinese press. Under C1 every dated item is an entry. At the present rate, the two papers would add about 400,000 entries over the span. Three choices: (a) read every day, as now, and accept the cost; (b) read only days or weeks you name, with the press sorter's sheet kept for the other days, so that nothing is lost and any day can be read later; (c) a new C10 clause for one more class of routine items. I recommend (b). It leaves C1 untouched: what is read is entered whole, and what is not yet read waits in the queue like any other source.
 
 ## 4. Two trials before anything is used everywhere
 
@@ -185,10 +185,10 @@ For script 6:
 
 ### The reader, for the even lists of trial A
 
-The reader's role brief, with the changes below. S12 lets an assignment carry nothing beyond its fields, so these changes need your word. I propose that, for the trial alone, the even lists run on the briefs with these changes and the odd lists on the briefs as they stand; the changes go into the role briefs, with the rules they follow (C7, C12, the new running rule), only if the trial succeeds and you approve.
+The reader's role brief, with the changes below. S12 lets an assignment carry nothing beyond its fields, so these changes need your word. I propose that, for the trial alone, the even lists run on the briefs with these changes and the odd lists on the briefs as they stand; the changes go into the role briefs, with the rules they follow (C7, C13, the new running rule), only if the trial succeeds and you approve.
 - "The work", step 2, last sentence, becomes: "Run `./bib dupes` on each event before you add it, and compare it with every entry the list gives; where one records the event, add to that one."
 - A new step after step 2: "Tags, places and threads a script has set are a starting point: correct what is wrong and add what is missing. Do not set them again by hand."
-- A new line under "A run is about 100 to 150 pages": "Read each page once. If your first pages show nothing within the span, stop, and say so (C24); do not read on."
+- A new line under "A run is about 100 to 150 pages": "Read each page once. If your first pages show nothing within the span, stop, and say so (C25); do not read on."
 - Common fault 3 becomes: "Calling an event 'not found' without running `./bib dupes` on it, and without a search by date, name and thread."
 
 The assignment, filled in for list 2:
@@ -199,7 +199,7 @@ The assignment, filled in for list 2:
 ### The auditor, for the even lists of trial A
 
 The auditor's role brief, with these changes (on the same terms as the reader's):
-- "The work", step 1: after "Each field (date, place, time) against the record (C14)", add: "Tags, places and threads a script set: check one entry in five, and all of them if you find two faults."
+- "The work", step 1: after "Each field (date, place, time) against the record (C15)", add: "Tags, places and threads a script set: check one entry in five, and all of them if you find two faults."
 - A new step: "Run `./bib dupes` on the patch. Check each pair it ranks high. Do not compare the patch with the whole day by hand."
 - A new line under "What you deliver": "Your note gives your tokens, the pages you opened, and the faults by kind, as counts; the session logs them."
 - A new line under "Pages the reader did not reach": "List them for the next batch. Never ask for a reader of their own."

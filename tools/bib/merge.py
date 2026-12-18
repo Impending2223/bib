@@ -25,10 +25,11 @@ import re
 import subprocess
 
 from . import nouns, store
+from . import perhaps as _perhaps
 from .markup import plain, REF_RE
 from .refs import Refs
 
-SET_FIELDS = ("tags", "also", "aliases")
+SET_FIELDS = ("tags", "also", "aliases", "perhaps")
 SKIP = ("id", "conflict")
 
 
@@ -230,7 +231,8 @@ def find_duplicates(series, lst, e):
         if x["id"] == eid:
             continue
         if (x["id"], e.get("id")) in _PARTS or (e.get("id"), x["id"]) in _PARTS \
-                or str(x.get("part_of") or "") == e.get("id") or str(e.get("part_of") or "") == x["id"]:
+                or str(x.get("part_of") or "") == e.get("id") or str(e.get("part_of") or "") == x["id"] \
+                or _perhaps.linked(x, e):     # a pair already marked as perhaps one unit (perhaps.py, STYLE 4)
             continue
         if lst.kind == "calendar" and "date" in e and "date" in x:
             # The same date and the same matter: half the proper nouns shared, or a number (nouns.py STYLE 3; the
@@ -689,6 +691,10 @@ def combine(series, keep_id, drop_id, source, report, touched):
             new[f] = v
     new["aliases"] = [a for a in new.get("aliases", []) if a != keep_id] + [drop_id] + \
         [a for a in drop.get("aliases", []) if a not in new.get("aliases", [])]
+    if new.get("perhaps"):              # a perhaps link between the two is settled by the fold (perhaps.py, STYLE 1)
+        new["perhaps"] = [x for x in new["perhaps"] if x not in (keep_id, drop_id)]
+        if not new["perhaps"]:
+            del new["perhaps"]
     kc, dc = store.as_list(keep.get("c")), store.as_list(drop.get("c"))
     whence = f"{source}: combined {drop_id}"
     if lk.kind == "calendar":
@@ -734,6 +740,14 @@ def combine(series, keep_id, drop_id, source, report, touched):
                 if e.get(f) and f"[[{drop_id}" in e[f]:
                     e[f] = e[f].replace(f"[[{drop_id}]]", f"[[{keep_id}]]").replace(f"[[{drop_id}|", f"[[{keep_id}|")
                     changed = True
+            if drop_id in [str(x) for x in store.as_list(e.get("perhaps"))]:    # perhaps.py, STYLE 1
+                ps = [keep_id if str(x) == drop_id else str(x) for x in store.as_list(e["perhaps"])]
+                ps = [x for i, x in enumerate(ps) if x != e.get("id") and x not in ps[:i]]
+                if ps:
+                    e["perhaps"] = ps
+                else:
+                    del e["perhaps"]
+                changed = True
             if changed:
                 touched.add(s)
     report.add("conflict" if conflicts else "combined", keep_id, f"absorbed {drop_id}")
