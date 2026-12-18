@@ -777,7 +777,13 @@ def resolve(series, eid, take, field=None):
         new["conflict"] = left
     else:
         new.pop("conflict", None)
-    _replace(sec, cur, store.normalize_entry(new))
+    new = store.normalize_entry(new)
+    if new.get("c") != cur.get("c"):
+        # The line settled to another text: renew the map's hash where its parts are all still in the line, as
+        # op_edit does on a clean merge (cuts.py, STYLE 12; Dec. 18, 2026: 41 maps left stale by tools/threeway.py).
+        from . import cuts as _cuts
+        _cuts.renew(new)
+    _replace(sec, cur, new)
     series.save_section(sec)
     return "resolved" if not left else f"{len(left)} left"
 

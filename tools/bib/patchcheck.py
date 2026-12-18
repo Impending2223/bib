@@ -76,11 +76,16 @@ STYLE
     touches whose "Made public:" names a part (a label, or an act named before its year) and which no row ties,
     where the patch brings it, is a warning: its date would stand for the whole line. The fix: a `src` op, `row:
     'Made public (the label)'` (or `'Made public: the item's first words'`) with `on:` the part's words.
+18. An `edit` with a key the merge does not read (EDIT_KEYS: id, base, set, unset, kind, settles, and note, a
+    comment) is an error (Dec. 18, 2026: six held edits written with `replace: [{old, new}]` passed with 0 errors
+    and merged as nothing, for merge.op_edit reads only set and unset).
 """
 import collections
 import os
 
 from . import store
+
+EDIT_KEYS = frozenset(("id", "base", "set", "unset", "kind", "settles", "note"))
 
 
 def check(series, path, legacy=False, tags=None):
@@ -198,6 +203,13 @@ def check(series, path, legacy=False, tags=None):
             if old is not None:
                 names = {str(t).split(":", 1)[1].split("-")[0].capitalize() for t in old.get("tags") or [] if str(t).startswith("name:")}
                 errors += [f"edit {eid}: {m}" for m in cuts.edit_problems(old, body["set"]["c"], body, names)]
+        if kind == "edit" and isinstance(body, dict):
+            # A key the merge does not read (Dec. 18, 2026: six edits written with `replace:` passed with 0 errors and
+            # merged as nothing; merge.op_edit reads only set and unset): an error, never a silent no-op.
+            stray = sorted(set(body) - EDIT_KEYS)
+            if stray:
+                errors.append(f"edit {eid}: key(s) {', '.join(stray)} not read by the merge (an edit takes "
+                              f"{', '.join(sorted(EDIT_KEYS))}): write the new text whole under set: (c, n)")
         if kind == "edit":
             sets = set((body.get("set") or {}).keys())
             if sets and sets <= {"n", "src", "tags", "also"} and not body.get("unset"):
