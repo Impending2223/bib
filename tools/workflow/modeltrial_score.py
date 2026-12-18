@@ -252,7 +252,7 @@ def costs():
     out = {}
     with open(os.path.join(ref.ROOT, "notes", "runs.tsv"), newline="") as f:
         for r in csv.DictReader(f, delimiter="\t"):
-            m = re.match(r"modeltrial-(\w+)-([258])-(reader|audit-\w+)$", r["run"])
+            m = re.match(r"modeltrial-(\w+)-([258])-(reader|audit-\w+|merge)$", r["run"])
             d = re.search(r"dollars ([0-9.]+)", r["note"] or "")
             if m and d:
                 out[m.groups()] = out.get(m.groups(), 0) + float(d.group(1))
@@ -340,6 +340,34 @@ def coverage():
 
     frontier(["2", "5", "8"], "The three lists")
     frontier(["5"], "List 5 alone")
+
+    # The end-to-end test (point 11 of modeltrial.py): each arm to a merged calendar, priced whole. A merge's run is
+    # saved as <merge>/<list>/reader; what it was given is the union of its sources, shown beside it.
+    arms = [("ma", "one reader with an audit (so, Opus audit), merged under the new rules", [("so", "audit-opus")]),
+            ("mg", "two readers, no audit (sm1, hm1), merged under the new rules", [("sm1", "reader"), ("hm1", "reader")]),
+            ("mo", "two readers, no audit (sm1, hm1), merged under the old rules", [("sm1", "reader"), ("hm1", "reader")])]
+    print("\nThe end-to-end test: the merged calendar against what the merger was given")
+    for m, label, srcs in arms:
+        lists = [l for l in "258" if (m, l, "merge") in price]
+        if not lists:
+            continue
+        total = sum(len(real[l]) for l in lists)
+        cost_in = sum(price.get((r, l, "reader"), 0) + (price.get((r, l, st), 0) if st != "reader" else 0)
+                      for l in lists for r, st in srcs)
+        cost_m = sum(price[(m, l, "merge")] for l in lists)
+        f_in = sum(len(set().union(*[found[("%s/%s" % (r, st), l)] for r, st in srcs])) for l in lists)
+        s_in = sum(len(set().union(*[sound[("%s/%s" % (r, st), l)] for r, st in srcs])) for l in lists)
+        f_m = sum(len(found[(m + "/reader", l)]) for l in lists)
+        s_m = sum(len(sound[(m + "/reader", l)]) for l in lists)
+        print("  %s, lists %s (%d real acts)" % (label, ", ".join(lists), total))
+        print("    given:  $%6.2f  sound %3.0f%%  found %3.0f%%" % (cost_in, 100.0 * s_in / total, 100.0 * f_in / total))
+        print("    merged: $%6.2f  sound %3.0f%%  found %3.0f%%  (the merge $%.2f)"
+              % (cost_in + cost_m, 100.0 * s_m / total, 100.0 * f_m / total, cost_m))
+        for l in lists:
+            t = len(real[l])
+            print("      list %s: given sound %3.0f%%, merged sound %3.0f%%, of %d" % (
+                l, 100.0 * len(set().union(*[sound[("%s/%s" % (r, st), l)] for r, st in srcs])) / t,
+                100.0 * len(sound[(m + "/reader", l)]) / t, t))
 
 
 def main(argv):
