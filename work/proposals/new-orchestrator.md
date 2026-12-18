@@ -16,6 +16,7 @@ Done on the owner's word ("Please do re the tasks.", about 2:05 p.m.): "Model tr
 ## Open points, with the default taken
 
 - **Where the clean-up starts.** The default is commit 8f0cc758, the last before the night's merges. The follow-ups of the evening before (from about 01:00 UTC, Dec. 18) also ran under the old rules, and some by the same pattern of Opus review and fix (8f0cc758 itself is "Review fixes on the Dec. 17 follow-up batches"). The default keeps them; the owner may set an earlier start.
+- **One sentence for S6**, on the owner's word only, so that a rule changed on main reaches the queue: "At each start and resume, and before it starts any run, the session merges `origin/main` into its branch." No rule says so now: the old session last brought main in on Dec. 16, and read the rules on its own branch, so it never saw the revision of Dec. 17. The default is to leave S6 as it is; the new session's instructions have it bring main in once, at step 2.
 - **One sentence for S12**, on the owner's word only: "No agent runs without a role brief; no review, check or fix step runs unless a rule names it." The default is to leave S12 as it is; the instructions below say the same to the new session.
 
 ## The instructions
