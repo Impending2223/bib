@@ -1,0 +1,5 @@
+# What the trial's worktrees held
+
+The three arms worked in worktrees of their own (`.claude/worktrees/dup-A`, `-B`, `-C`), each with its own inbox and ledger. Before the worktrees were removed on Dec. 18, 2026, what they held and the repository did not was saved here, one folder an arm, at the paths it had there: the witnesses (`inbox/witnesses/`), the book-check and audit notes (`notes/book-checks/`), and, in `ledger-and-people.diff`, the arm's ledger claims (`inbox/new-entries.tsv`) and the register rows it added (`sources/people.yaml`). The audited patches themselves are `../patches/<arm>-<list>-audit.yaml`; the reader patches, before audit, `../patches/<arm>-<list>-reader.yaml`.
+
+Only arm A is to be merged (`../README.md`, "The design"). For its merge: copy `../patches/A-1-audit.yaml`, `A-3` and `A-5` into the inbox as `inbox/2026-12-17-frus-1961-03-1.yaml`, `-3` and `-5`; copy `A/inbox/witnesses/` into `inbox/witnesses/` and `A/notes/book-checks/` into `notes/book-checks/`; apply `A/ledger-and-people.diff` (`git apply`, or by hand where the ledger has moved), then `./bib patch-check` each patch. Arms B and C are records only.
