@@ -41,7 +41,7 @@ def test_the_plan():
     rs = mt.runs()
     readers = [x for x in rs if x[2] is None]
     audits = [x for x in rs if x[2]]
-    assert len(readers) == 13 + 18 + 4 + 6 and len(audits) == 14
+    assert len(readers) == 13 + 18 + 4 + 6 + 3 and len(audits) == 14
     arms = {mt.arm_of(r, a) for r, _, a, _, _ in audits}
     assert arms == {"hs", "ho", "ss", "so", "so2", "so-cross-sonnet"}
     assert [(r, lst) for r, lst, a, _, _ in audits if mt.arm_of(r, a) == "so-cross-sonnet"] == [("so", "5")]

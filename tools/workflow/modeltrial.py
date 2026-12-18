@@ -11,7 +11,8 @@ agents' prompts, and the work saved after each.
     python3 tools/workflow/modeltrial.py save R LIST [A]        copy the run's work into notes/model-trial/
     python3 tools/workflow/modeltrial.py drop R LIST [A]        remove the tree (after `save`)
     python3 tools/workflow/modeltrial.py status                 every run: tree, saved
-    python3 tools/workflow/modeltrial.py msetup | mprompt | msave   the merge test (point 10)
+    python3 tools/workflow/modeltrial.py msetup | mprompt | msave [M LIST]   a merge (points 10, 11; default mg 5)
+    python3 tools/workflow/modeltrial.py psetup LIST | pprompt LIST K | psave LIST K REPORT   Haiku in pieces (11)
 
 1. The arms (READERS, keyed by arm, each with its reader's model): hs (Haiku reads, Sonnet audits), ho (Haiku,
    Opus), ss (Sonnet, Sonnet), so (Sonnet, Opus: the baseline), each with a reader of its own on every list
@@ -55,6 +56,17 @@ agents' prompts, and the work saved after each.
      suffix (-2, -3 ...) in its patch, witnesses, notes and ledger rows, as the shared ledger would have. `msave` writes the calendar's
      new entries after the merge as a run of its own, mg (code e), an `add` for each, so the judges and the score
      read the merged calendar as they read a patch.
+11. The end-to-end test (the owner's word of Dec. 18, 2026, "it's immediate": a full A/B test, end to end, the merge
+    included). Each arm's work on lists 2, 5 and 8 is merged into the calendar by a lean Sonnet merger, under the
+    merger workflow and the rules on joining and splitting as the owner revised them after the workflow trials
+    (Dec. 17, 2026: the merge's tree is main at notes/model-trial/merge-base.txt, its brief, rules and tools; the
+    readers' work is as it was read, under the trial's base rules), and the
+    merged calendar is what is judged and priced (MERGES): ma, the house's way, arm so's reader patch after its Opus
+    audit; mg, two separate readers unaudited, sm1 and hm1 (the merge test of point 10, begun under the old rules,
+    is kept apart as mo); mc, lean
+    Haiku readers in pieces of at most PIECE_DOCS documents and PIECE_CHARS characters, each in a tree of its own
+    (`psetup`, `pprompt`, `psave`), so that each stays under the 100,000-token price step. The pieces' patches,
+    their ids made distinct, are joined as one run, hc (code i), the reading before its merge.
 7. `blind` prints each line of the reader's patch, book-check, report and witnesses that names a model (Haiku,
    Sonnet, Opus), so the session can strike the word before the reader is saved; nothing else is changed.
 """
@@ -82,11 +94,17 @@ REPEAT_LIST = "5"
 CROSS_LIST = "5"
 READERS = {"hs": "haiku", "ho": "haiku", "ss": "sonnet", "so": "sonnet", "so2": "sonnet",
            "hm1": "haiku", "sm1": "sonnet", "hm2": "haiku", "sm2": "sonnet", "hm3": "haiku", "sm3": "sonnet",
-           "hl": "haiku", "sl": "sonnet", "sn": "sonnet", "sc": "sonnet"}
+           "hl": "haiku", "sl": "sonnet", "sn": "sonnet", "sc": "sonnet", "hc": "haiku"}
 RCODES = {"hs": "k", "ho": "m", "ss": "r", "so": "v", "so2": "w",
-          "hm1": "b", "sm1": "c", "hm2": "f", "sm2": "g", "hm3": "j", "sm3": "q", "hl": "d", "sl": "h", "sn": "n", "sc": "p"}
+          "hm1": "b", "sm1": "c", "hm2": "f", "sm2": "g", "hm3": "j", "sm3": "q", "hl": "d", "sl": "h", "sn": "n", "sc": "p", "hc": "i"}
 AFTER = {"sn": "sm1", "sc": "sm1"}
 MERGE = {"list": "5", "patches": ["sm1", "hm1"], "code": "e", "run": "mg"}
+# the end-to-end test (point 11): each arm's work merged into the calendar by a lean Sonnet merger
+MERGES = {"mo": {"code": "e", "list": "5", "from": [("sm1", None), ("hm1", None)], "old": True},
+          "mg": {"code": "z", "list": "5", "from": [("sm1", None), ("hm1", None)]},
+          "ma": {"code": "t", "list": "5", "from": [("so", "opus")]},
+          "mc": {"code": "l", "list": "5", "from": [("hc", None)]}}
+PIECE_DOCS, PIECE_CHARS = 4, 25000
 MARKING = {
     "1": "Mark every call you are not sure of. Where you doubt an entry you write (whether it is an act, its date, "
          "who acted, what was done, or whether it is the same act as another entry), end its note with a sentence "
@@ -276,20 +294,130 @@ def prompt(r, lst, a=None):
     return out
 
 
-def mtree():
-    return os.path.join(TRIALS, "%s-%s" % (MERGE["code"], MERGE["list"]))
+def mbase(m):
+    """The commit a merge's tree starts from: the trial's base for the merge begun under the old rules (mo), else
+    the commit of main in notes/model-trial/merge-base.txt, with the owner's merger workflow and rules of Dec. 17."""
+    if MERGES[m].get("old"):
+        return base()
+    with open(os.path.join(OUT, "merge-base.txt")) as f:
+        return f.read().split()[0]
 
 
-def cmd_msetup():
-    t, lst = mtree(), MERGE["list"]
+def mtree(m=None, lst=None):
+    m, lst = m or "mo", lst or MERGE["list"]
+    return os.path.join(TRIALS, "%s-%s" % (MERGES[m]["code"], lst))
+
+
+def pieces(lst):
+    """The documents of a list in its order, cut into pieces of at most PIECE_DOCS documents and PIECE_CHARS
+    characters (a longer document is a piece alone)."""
+    import modeltrial_ref as ref
+    with open(listfile(lst), newline="") as f:
+        keys = [r["key"] for r in csv.DictReader(f, delimiter="\t")]
+    out, cur, size = [], [], 0
+    for k in keys:
+        n = len(ref.doc_text(k) or "")
+        if cur and (len(cur) >= PIECE_DOCS or size + n > PIECE_CHARS):
+            out.append(cur)
+            cur, size = [], 0
+        cur.append(k)
+        size += n
+    if cur:
+        out.append(cur)
+    return out
+
+
+def ptree(lst, k):
+    return os.path.join(TRIALS, "%s-%s-%d" % (RCODES["hc"], lst, k))
+
+
+def pname(lst, k):
+    return "frus-1961-09-%s-%s%d" % (lst, RCODES["hc"], k)
+
+
+def psrc(lst, k):
+    """The piece's work, as `save` keeps a run's: its patch, book-check, report and tree diff."""
+    return os.path.join(OUT, "hc", str(lst), "pieces", str(k))
+
+
+def cmd_psetup(lst):
+    for k, docs in enumerate(pieces(lst), 1):
+        t = ptree(lst, k)
+        if os.path.exists(t):
+            print("already there: %s" % t)
+            continue
+        git("worktree", "add", "--detach", t, base())
+        shutil.copy(listfile(lst), os.path.join(t, "notes", "frus-reading", os.path.basename(listfile(lst))))
+        with open(listfile(lst), newline="") as f:
+            rows = list(csv.reader(f, delimiter="\t"))
+        with open(os.path.join(t, "notes", "frus-reading", "1961-09-%s-%s%d.tsv" % (lst, RCODES["hc"], k)), "w",
+                  newline="") as f:
+            w = csv.writer(f, delimiter="\t", lineterminator="\n")
+            w.writerow(rows[0])
+            w.writerows(x for x in rows[1:] if x[0] in set(docs))
+        print(t, len(docs))
+
+
+def pprompt(lst, k):
+    brief = git("show", "%s:rules/briefs/reader.md" % base())
+    head, sep, _ = brief.rpartition("## Assignment")
+    form = brief[len(head):].split("\n", 1)[0]
+    t, n = ptree(lst, k), pname(lst, k)
+    lrel = "notes/frus-reading/1961-09-%s-%s%d.tsv" % (lst, RCODES["hc"], k)
+    cnt, days = span(lst, os.path.join(t, lrel))
+    return head + form + "\n\n" + "\n".join([
+        "- Sources: the FRUS documents listed in `%s` (%d documents, %s, 1961); the copy: "
+        "`sources/frus-text/1961-09.json.xz`, each document whole with its source note and footnotes, cited by "
+        "document number (no page offset)." % (lrel, cnt, days),
+        "- Patch: `inbox/%s-%s.yaml`, in the tree `%s` (run every `./bib` command there, and write every file there); "
+        "its `by:` line: \"Claude (reader, the FRUS documents of `%s`), %s\". Book-check file: "
+        "`notes/book-checks/%s.md`." % (DATE, n, t, lrel, DATE, n),
+        "- Others at work: none in this tree.",
+    ]) + "\n"
+
+
+def cmd_psave(lst, k, report):
+    t, n, d = ptree(lst, int(k)), pname(lst, int(k)), psrc(lst, k)
+    if os.path.exists(d):
+        sys.exit("already saved: %s" % d)
+    os.makedirs(d)
+    shutil.copy(report, os.path.join(t, "notes", "book-checks", "report-%s.md" % n))
+    for rel in ["inbox/%s-%s.yaml" % (DATE, n), "notes/book-checks/%s.md" % n, "notes/book-checks/report-%s.md" % n]:
+        if os.path.exists(os.path.join(t, rel)):
+            shutil.copy(os.path.join(t, rel), d)
+    git("add", "-A", cwd=t)
+    with open(os.path.join(d, "tree.diff"), "w") as f:
+        f.write(git("diff", "--cached", "--binary", base(), cwd=t))
+    git("worktree", "remove", "--force", t)
+    print(d)
+
+
+def sources_of(m, lst):
+    """A merge's sources in merge order: (tree diff, patch path in the tree, book-check path, label)."""
+    out = []
+    for r, a in MERGES[m]["from"]:
+        if r == "hc":
+            for k in range(1, len(pieces(lst)) + 1):
+                n = pname(lst, k)
+                out.append((os.path.join(psrc(lst, k), "tree.diff"), "inbox/%s-%s.yaml" % (DATE, n),
+                            "notes/book-checks/%s.md" % n, "hc%d" % k))
+        else:
+            out.append((os.path.join(saved(r, lst, a), "tree.diff"), patch_rel(r, lst), bookcheck_rel(r, lst), r))
+    return out
+
+
+def cmd_msetup(m="mg", lst=None):
+    lst = lst or MERGES[m]["list"]
+    t = mtree(m, lst)
     if os.path.exists(t):
         sys.exit("already there: %s" % t)
-    git("worktree", "add", "--detach", t, base())
-    for n, r in enumerate(MERGE["patches"]):
-        with open(os.path.join(saved(r, lst), "tree.diff")) as f:
+    git("worktree", "add", "--detach", t, mbase(m))
+    for n, (diff, _, _, _) in enumerate(sources_of(m, lst)):
+        with open(diff) as f:
             d = f.read()
         try:
-            git("apply", "--index", "--whitespace=nowarn", *([] if n == 0 else ["--3way"]), cwd=t, inp=d)
+            git("apply", "--index", "--whitespace=nowarn", *([] if n == 0 and MERGES[m].get("old") else ["--3way"]),
+                cwd=t, inp=d)
         except subprocess.CalledProcessError:
             pass
         for line in git("diff", "--name-only", "--diff-filter=U", cwd=t).split():  # append-only files: keep both
@@ -303,73 +431,108 @@ def cmd_msetup():
     dst = os.path.join(t, "notes", "frus-reading", os.path.basename(listfile(lst)))
     if not os.path.exists(dst):
         shutil.copy(listfile(lst), dst)
-    reid(t, lst)
+    reid(t, lst, sources_of(m, lst))
+    if MERGES[m]["from"][0][0] == "hc":
+        joined(t, lst, sources_of(m, lst))
     print(t)
 
 
-def reid(t, lst):
-    """Give the second patch's ids that the base or the first patch already holds the next free suffix."""
+def patch_ids(path):
+    with open(path) as f:
+        return [o["add"]["entry"]["id"] for o in (yaml.safe_load(f).get("ops") or []) if "add" in o]
+
+
+def reid(t, lst, srcs=None):
+    """Give each later patch's ids that the base or an earlier patch already holds the next free suffix, in its
+    patch, witnesses, notes and ledger rows, as one shared ledger would have."""
+    if srcs is None:
+        srcs = [(None, patch_rel(r, lst), bookcheck_rel(r, lst), r) for r in MERGE["patches"]]
     taken = set()
     for p in glob.glob(os.path.join(t, "lists", "cal", "*.yaml")):
         with open(p) as f:
             taken |= set(cal_entries(f.read()))
-    first, second = MERGE["patches"]
-
-    def ids(r):
-        with open(os.path.join(t, patch_rel(r, lst))) as f:
-            return [o["add"]["entry"]["id"] for o in (yaml.safe_load(f).get("ops") or []) if "add" in o]
-    taken |= set(ids(first))
-    mine = ids(second)
-    taken |= set(mine)
-    new = {}
-    for eid in mine:
-        if eid in set(ids(first)) or eid in new.values():
-            stem, k = re.sub(r"-\d+$", "", eid), 2
-            while "%s-%d" % (stem, k) in taken:
-                k += 1
-            new[eid] = "%s-%d" % (stem, k)
-            taken.add(new[eid])
-    if not new:
-        return
-    pat = re.compile("(?<![\\w.-])(%s)(?![\\w-])" % "|".join(re.escape(k) for k in sorted(new, key=len, reverse=True)))
-    files = [patch_rel(second, lst), bookcheck_rel(second, lst), report_rel(second, lst), witnesses_rel(second, lst)]
-    for rel in files:
-        p = os.path.join(t, rel)
-        if os.path.exists(p):
-            with open(p) as f:
-                text = f.read()
-            with open(p, "w") as f:
-                f.write(pat.sub(lambda m: new[m.group(1)], text))
-    p = os.path.join(t, "inbox", "new-entries.tsv")
-    tag = "%s-%s" % (DATE, name(second, lst))
-    with open(p) as f:
-        lines = f.readlines()
-    with open(p, "w") as f:
-        f.writelines(pat.sub(lambda m: new[m.group(1)], x) if x.rstrip("\n").endswith(tag) else x for x in lines)
+    for _, prel, _, _ in srcs:
+        taken |= set(patch_ids(os.path.join(t, prel)))
+    held, total = set(), 0
+    for _, prel, brel, _ in srcs:
+        mine, new = patch_ids(os.path.join(t, prel)), {}
+        for eid in mine:
+            if eid in held:
+                stem, k = re.sub(r"-\d+$", "", eid), 2
+                while "%s-%d" % (stem, k) in taken:
+                    k += 1
+                new[eid] = "%s-%d" % (stem, k)
+                taken.add(new[eid])
+        held |= {new.get(e, e) for e in mine}
+        if not new:
+            continue
+        total += len(new)
+        pat = re.compile(r"(?<![\w.-])(%s)(?![\w-])" % "|".join(re.escape(k) for k in sorted(new, key=len, reverse=True)))
+        stem = os.path.basename(prel)[:-5]
+        for rel in [prel, brel, "notes/book-checks/report-%s.md" % stem[11:], "inbox/witnesses/%s.yaml" % stem]:
+            p = os.path.join(t, rel)
+            if os.path.exists(p):
+                with open(p) as f:
+                    text = f.read()
+                with open(p, "w") as f:
+                    f.write(pat.sub(lambda m: new[m.group(1)], text))
+        p = os.path.join(t, "inbox", "new-entries.tsv")
+        with open(p) as f:
+            lines = f.readlines()
+        with open(p, "w") as f:
+            f.writelines(pat.sub(lambda m: new[m.group(1)], x) if x.rstrip("\n").endswith(stem) else x for x in lines)
     git("add", "-A", cwd=t)
-    print("%d ids of %s given a free suffix" % (len(new), second))
+    print("%d ids given a free suffix" % total)
 
 
-def merge_note():
-    return "notes/book-checks/merge-frus-1961-09-%s-%s.md" % (MERGE["list"], MERGE["code"])
+def joined(t, lst, srcs):
+    """The pieces' patches, their ids made distinct, as one patch: the run hc, the reading before its merge."""
+    d = saved("hc", lst)
+    if os.path.exists(os.path.join(d, os.path.basename(patch_rel("hc", lst)))):
+        return
+    ops = []
+    for _, prel, _, _ in srcs:
+        with open(os.path.join(t, prel)) as f:
+            ops += yaml.safe_load(f).get("ops") or []
+    os.makedirs(d, exist_ok=True)
+    name = os.path.basename(patch_rel("hc", lst))[:-5]
+    with open(os.path.join(d, name + ".yaml"), "w") as f:
+        yaml.safe_dump({"patch": name, "by": "the pieces' patches joined (modeltrial.py, point 11)", "ops": ops}, f,
+                       allow_unicode=True, sort_keys=False, width=10000)
 
 
-def mprompt():
-    lst, t = MERGE["list"], mtree()
-    brief = git("show", "%s:rules/briefs/merger.md" % base())
+def merge_note(m="mo", lst=None):
+    return "notes/book-checks/merge-frus-1961-09-%s-%s.md" % (lst or MERGES[m]["list"], MERGES[m]["code"])
+
+
+def mprompt(m="mg", lst=None):
+    lst = lst or MERGES[m]["list"]
+    t = mtree(m, lst)
+    brief = git("show", "%s:rules/briefs/merger.md" % mbase(m))
     head, sep, _ = brief.rpartition("## Assignment")
     form = brief[len(head):].split("\n", 1)[0]
-    ps = ", then ".join("`%s`" % patch_rel(r, lst) for r in MERGE["patches"])
-    notes = " and ".join("`%s`" % bookcheck_rel(r, lst) for r in MERGE["patches"])
+    srcs = sources_of(m, lst)
+    ps = ", then ".join("`%s`" % p for _, p, _, _ in srcs)
+    notes = ", ".join("`%s`" % b for _, _, b, _ in srcs)
     out = head + form + "\n\n" + "\n".join([
         "- Patches: %s, in the tree `%s` (run every `./bib` command there, and write every file there, not in "
         "`/home/user/bib`); the runs' notes: %s." % (ps, t, notes),
         "- Others at work: none in this tree.",
     ]) + "\n"
-    out += ("\n## Trial instruction\n\nNeither patch was audited: merge them as they stand, step 1's first sentence "
-            "notwithstanding. They are two separate readings of the same documents, so many entries of the second are "
-            "the same acts as entries of the first. Settle each duplicate the merge flags, and any other you see, by the "
-            "rules, keeping what each reading has that the other lacks. Put your report also in `%s`.\n" % merge_note())
+    if m == "ma":
+        out += ("\n## Trial instruction\n\nPut your report also in `%s`.\n" % merge_note(m, lst))
+    elif m == "mc":
+        out += ("\n## Trial instruction\n\nThe patches were not audited: merge them as they stand, step 1's first "
+                "sentence notwithstanding. Each is one reader's reading of a few of the list's documents, read apart "
+                "from the others, so an act told in two documents may be entered in two patches. Settle each duplicate "
+                "the merge flags, and any other you see, by the rules, keeping what each reading has that the other "
+                "lacks. Put your report also in `%s`.\n" % merge_note(m, lst))
+    else:
+        out += ("\n## Trial instruction\n\nNeither patch was audited: merge them as they stand, step 1's first sentence "
+                "notwithstanding. They are two separate readings of the same documents, so many entries of the second "
+                "are the same acts as entries of the first. Settle each duplicate the merge flags, and any other you "
+                "see, by the rules, keeping what each reading has that the other lacks. Put your report also in `%s`.\n"
+                % merge_note(m, lst))
     return out
 
 
@@ -378,9 +541,10 @@ def cal_entries(text):
     return {e["id"]: e for e in d.get("entries") or [] if isinstance(e, dict) and str(e.get("id", "")).startswith("cal.")}
 
 
-def cmd_msave():
-    lst, t, r = MERGE["list"], mtree(), MERGE["run"]
-    d = os.path.join(OUT, r, lst, "reader")
+def cmd_msave(m="mo", lst=None):
+    lst = lst or MERGES[m]["list"]
+    t = mtree(m, lst)
+    d = os.path.join(OUT, m, lst, "reader")
     if os.path.exists(d):
         sys.exit("already saved: %s" % d)
     old, new = {}, {}
@@ -389,22 +553,22 @@ def cmd_msave():
         with open(p) as f:
             new.update(cal_entries(f.read()))
         try:
-            old.update(cal_entries(git("show", "%s:%s" % (base(), rel))))
+            old.update(cal_entries(git("show", "%s:%s" % (mbase(m), rel))))
         except subprocess.CalledProcessError:
             pass
     added = [e for k, e in new.items() if k not in old]
     changed = [k for k, e in new.items() if k in old and e != old[k]]
-    name = "%s-frus-1961-09-%s-%s" % (DATE, lst, MERGE["code"])
+    name = "%s-frus-1961-09-%s-%s" % (DATE, lst, MERGES[m]["code"])
     os.makedirs(d)
     with open(os.path.join(d, name + ".yaml"), "w") as f:
-        yaml.safe_dump({"patch": name, "by": "the merge test: the calendar's new entries after the merge",
-                        "ops": [{"add": {"entry": e}} for e in added]}, f, allow_unicode=True, sort_keys=False, width=10000)
-    for rel in [merge_note()]:
-        if os.path.exists(os.path.join(t, rel)):
-            shutil.copy(os.path.join(t, rel), d)
+        yaml.safe_dump({"patch": name, "by": "the merge (%s): the calendar's new entries after it" % m,
+                        "ops": [{"add": {"entry": e}} for e in added]}, f, allow_unicode=True, sort_keys=False,
+                       width=10000)
+    if os.path.exists(os.path.join(t, merge_note(m, lst))):
+        shutil.copy(os.path.join(t, merge_note(m, lst)), d)
     git("add", "-A", cwd=t)
     with open(os.path.join(d, "tree.diff"), "w") as f:
-        f.write(git("diff", "--cached", "--binary", base(), cwd=t))
+        f.write(git("diff", "--cached", "--binary", mbase(m), cwd=t))
     print("%s: %d entries added, %d entries of the base changed" % (d, len(added), len(changed)))
 
 
@@ -549,11 +713,17 @@ def main(argv):
     elif c == "status":
         cmd_status()
     elif c == "msetup":
-        cmd_msetup()
+        cmd_msetup(*rest)
     elif c == "mprompt":
-        print(mprompt(), end="")
+        print(mprompt(*rest), end="")
     elif c == "msave":
-        cmd_msave()
+        cmd_msave(*rest)
+    elif c == "psetup":
+        cmd_psetup(*rest)
+    elif c == "pprompt":
+        print(pprompt(rest[0], int(rest[1])), end="")
+    elif c == "psave":
+        cmd_psave(*rest)
     else:
         sys.exit(__doc__)
 
