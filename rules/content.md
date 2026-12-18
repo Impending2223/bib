@@ -16,10 +16,11 @@ Cite a rule by its number and key: "C2 [57fb]". Numbers change when rules are ad
 - The span: Jan. 1, 1960, to Jan. 19, 1970, with November 1970 and the primary seasons of 1972 and 1976. An act of 1959 or earlier is not an entry; the entry that recounts it may name it.
 - Covered nations: any nation or state whose politics or policy a source we read treats (`sources/polities.yaml`, which grows as entries need it). A state is a sovereign state or one of the American States. An act of a province, a Land or a prefecture is an entry under its country's thread; it gets no polity of its own.
 
-**C4 [05b9]. Threads.** A thread is where an entry is filed, never a test of whether it is one. Every thread is its matter as the nation or state met it. An event no thread fits goes under the nearest thread of its country, region or matter, and the patch proposes a new thread or subthread; it is never passed over for want of a thread. Choosing the thread:
+**C4 [bdce]. Threads.** A thread is where an entry is filed, never a test of whether it is one. Every thread is its matter as the nation or state met it. An event no thread fits goes under the nearest thread of its country, region or matter, and the patch proposes a new thread or subthread; it is never passed over for want of a thread. Choosing the thread:
 - The primary thread (`thread:`) is the entry's chief matter: first the episode, then the person, then the system. Where the chief matter is a country, the country's thread.
 - Every other thread the entry fits strongly goes in `also:`. A thread never sits beside any thread above it (its parent, or the parent's parent) in one entry.
 - A new thread becomes an entry's primary thread only where the old one was a holding place that does not fit.
+- A nation (Taiwan is one) or a province of the People's Republic with no thread of its own is given one when an entry needs it, without asking the owner; its entries never wait in a region's thread, Europe and the alliance or a U.S. thread.
 - Where a settled exception keeps many entries of one matter out of the thread this rule would give them, the matter needs a thread of its own: propose one (the Sino-Indian War, say, or Aksai Chin).
 - The threads, their scopes and the special cases: `lists/cal/th.yaml`, `notes/threads.md`, and `notes/guide/entries.md`. Readers propose threads by patch and never write the thread index.
 
