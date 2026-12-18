@@ -9,6 +9,9 @@ key under notes/model-trial/ref/judge/ and the judges' batches outside the repos
     python3 tools/workflow/modeltrial_judge.py prompt MODEL N   a judge's prompt for batch N
     python3 tools/workflow/modeltrial_judge.py doc KEY          a FRUS document whole, as the judges may read it
     python3 tools/workflow/modeltrial_judge.py compare          where the two judges agree and where they differ
+    python3 tools/workflow/modeltrial_judge.py questionnaire    the owner's items (STYLE 7), in ref/judge/questionnaire.json
+    python3 tools/workflow/modeltrial_judge.py owner FILE       the owner's answers (the page's db rows, JSON lines) to
+                                                                ref/judge/answers-owner.tsv
 
 1. A version is an entry as a run wrote it: its list, date, cited documents and line. The same version in a reader's
    patch and in its audit is one version (the audit left it as it was); the key keeps every run that wrote it.
@@ -29,6 +32,11 @@ key under notes/model-trial/ref/judge/ and the judges' batches outside the repos
 5. An item's id is a hash of the versions it asks about, so items made again (another list added) keep their ids and
    the answers already given. The items are shuffled (seed SEED), so a group's items do not stand together.
 6. compare: an answer of two judges that is the same stands; one that differs goes to the owner (the questionnaire).
+7. questionnaire: about fifty items for the owner (proposal, section 4, "Fourth"): from each list, OWNER_DIFFER items
+   drawn at random (seed SEED) from those the judges differ on in any question, and OWNER_AGREE from those they agree
+   on in every question; and every entry item that cites no FRUS document (the judges had no passage for it), in
+   place of a drawn one of its list. The owner sees what the judges saw, with neither judge's answers, and answers
+   the same questions. Which pool an item came from is kept apart, in questionnaire-key.tsv.
 """
 import csv
 import glob
@@ -52,6 +60,8 @@ PASSAGES = 3
 CLIP = 1500
 HEAD = 200
 SOURCE = re.compile(r"^\d+ Source: ")
+OWNER_DIFFER = 10
+OWNER_AGREE = 7
 ANSWERS = {"act": ["yes", "no", "partly"], "date": ["yes", "no", "looser", "report"], "facts": ["yes", "no", "partly"],
            "one": ["yes", "no"]}
 QUESTIONS = {
@@ -324,6 +334,53 @@ def compare(a, b, items):
     return rows
 
 
+def item_list(it):
+    return it["group"].split(".")[0]
+
+
+def questionnaire(items, rows):
+    """(chosen items, key rows); STYLE 7."""
+    seen, uniq = set(), []
+    for it in items:
+        if it["item"] not in seen:
+            seen.add(it["item"])
+            uniq.append(it)
+    differ = {r["item"] for r in rows if r["agree"] != "yes"}
+    rng = random.Random(SEED)
+    chosen, key = [], []
+    for lst in sorted({item_list(it) for it in uniq}):
+        mine = [it for it in uniq if item_list(it) == lst]
+        bare = [it for it in mine if it["kind"] == "entry" and not it["facts"]["docs"]]
+        d = [it for it in mine if it["item"] in differ and it not in bare]
+        a = [it for it in mine if it["item"] not in differ and it not in bare]
+        nd = max(0, OWNER_DIFFER - len([it for it in bare if it["item"] in differ]))
+        na = max(0, OWNER_AGREE - len([it for it in bare if it["item"] not in differ]))
+        pick = ([(it, "no FRUS document") for it in bare] + [(it, "judges differ") for it in rng.sample(d, min(nd, len(d)))]
+                + [(it, "judges agree") for it in rng.sample(a, min(na, len(a)))])
+        for it, why in pick:
+            chosen.append(it)
+            key.append({"item": it["item"], "list": lst, "pool": why})
+    order = list(range(len(chosen)))
+    rng.shuffle(order)
+    return [chosen[i] for i in order], [key[i] for i in order]
+
+
+def owner_rows(lines):
+    """The page's db rows (JSON lines of {id, data}) -> answers rows like a judge's: item, q, answer, note."""
+    out = []
+    for line in lines:
+        line = line.strip()
+        if not line.startswith("{"):
+            continue
+        d = json.loads(line)
+        d = d.get("data", d)
+        for q in list(ANSWERS) + ["same"]:
+            if d.get(q):
+                out.append({"item": d["item"], "q": q, "answer": str(d[q]).strip().lower() if q != "same" else
+                            str(d[q]).strip().upper(), "note": str(d.get("note") or "").strip()})
+    return out
+
+
 def main(argv):
     what = argv[0] if argv else ""
     if what == "items":
@@ -366,6 +423,20 @@ def main(argv):
                   ["item", "q", "sonnet", "opus", "agree", "missing", "sonnet_note", "opus_note"])
         print(len(rows), "answers;", sum(r["agree"] == "yes" for r in rows), "agree;",
               sum(bool(r["missing"]) for r in rows), "missing")
+    elif what == "questionnaire":
+        with open(os.path.join(JUDGE, "compare.tsv"), newline="") as f:
+            rows = list(csv.DictReader(f, delimiter="\t"))
+        chosen, key = questionnaire(load_items(), rows)
+        with open(os.path.join(JUDGE, "questionnaire.json"), "w") as f:
+            json.dump(chosen, f, ensure_ascii=False, indent=1)
+        write_tsv(os.path.join(JUDGE, "questionnaire-key.tsv"), key, ["item", "list", "pool"])
+        print(len(chosen), "items;", ", ".join("%s %d" % (p, sum(k["pool"] == p for k in key))
+                                               for p in ("judges differ", "judges agree", "no FRUS document")))
+    elif what == "owner":
+        with open(argv[1]) as f:
+            rows = owner_rows(f)
+        write_tsv(os.path.join(JUDGE, "answers-owner.tsv"), rows, ["item", "q", "answer", "note"])
+        print(len(rows), "answers;", len({r["item"] for r in rows}), "items")
     else:
         sys.exit(__doc__)
 

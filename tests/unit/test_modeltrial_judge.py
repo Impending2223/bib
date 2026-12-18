@@ -75,3 +75,27 @@ def test_check_answers(tmp_path, monkeypatch):
     faults = judge.check("opus", 1, items)
     assert any("maybe" in f for f in faults) and any("S1 same" in f for f in faults)
     assert judge.check("sonnet", 1, items) == ["no file " + str(tmp_path / "answers-sonnet-01.tsv")]
+
+
+def test_questionnaire_draw():
+    def item(i, lst, docs=("frus:x/d1",)):
+        return {"item": i, "kind": "entry", "group": "%s.g%s" % (lst, i), "facts": {"docs": list(docs)}}
+    items = [item("E%d" % n, "2") for n in range(40)] + [item("Ebare", "2", ())] + [item("E%d" % n, "5") for n in range(40, 80)]
+    rows = [{"item": "E%d" % n, "q": "act", "agree": "no" if n % 3 == 0 else "yes"} for n in range(80)]
+    chosen, key = judge.questionnaire(items, rows)
+    pools = [(k["list"], k["pool"]) for k in key]
+    assert pools.count(("2", "no FRUS document")) == 1
+    assert pools.count(("2", "judges agree")) == judge.OWNER_AGREE - 1
+    assert pools.count(("5", "judges differ")) == judge.OWNER_DIFFER
+    differ = {r["item"] for r in rows if r["agree"] == "no"}
+    assert all((k["item"] in differ) == (k["pool"] == "judges differ") for k in key if k["pool"] != "no FRUS document")
+    assert judge.questionnaire(items, rows)[1] == key
+
+
+def test_owner_rows():
+    lines = ['{"id": "E1", "data": {"item": "E1", "act": "Yes", "date": "report", "facts": "yes", "one": "no", "note": " two acts "}}',
+             '{"id": "S1", "data": {"item": "S1", "same": "a c | b"}}']
+    rows = judge.owner_rows(lines)
+    assert [(r["item"], r["q"], r["answer"]) for r in rows] == [("E1", "act", "yes"), ("E1", "date", "report"),
+           ("E1", "facts", "yes"), ("E1", "one", "no"), ("S1", "same", "A C | B")]
+    assert rows[3]["note"] == "two acts"
