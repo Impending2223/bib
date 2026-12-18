@@ -5,13 +5,19 @@ and prints the table.
 
     python3 tools/workflow/modeltrial_score.py            the table, and score.tsv
     python3 tools/workflow/modeltrial_score.py --sonnet   the same, on Sonnet's answers alone (a check on the rule below)
+    python3 tools/workflow/modeltrial_score.py marks      the self-marks against the verdicts: each run's entries with a
+                                                          "Check" in their note and without, and the scoring versions'
+                                                          entries by their score (1 = guess, 5 = sure)
+    python3 tools/workflow/modeltrial_score.py scripts    the six marking scripts (notes/model-trial/ref/marks.tsv)
+                                                          against the acts each run missed, by document
 
 1. An answer stands as follows. The owner's answer, where the owner gave one, stands. Two judges who agree stand.
    Where they differ: on `facts`, the answer of the judge who said yes stands, as the owner's answers did on every
    such split of the first fifteen items (Dec. 17, 2026; and rules/owner-words, "answered against the source the
    reader had"); any other split is open. One judge alone stands. A `same` answer is Sonnet's where the judges differ
    (Sonnet answered every group; Opus only the groups of the first round).
-2. A version (an entry as a run wrote it) is sound where act is yes, date is yes or report (C6), and facts is yes; at
+2. A version that cites no FRUS document (the judges had no passage) is open, whatever a judge answered.
+   A version (an entry as a run wrote it) is sound where act is yes, date is yes or report (C6), and facts is yes; at
    fault where any answer is no, partly or looser; open otherwise. A group settled without a judge (every run entered
    it alike) is sound.
 3. An act is a part of a group's `same` answer (a group of one version is one act). It is real where any of its
@@ -21,9 +27,17 @@ and prints the table.
 4. Missed by all: the acts on the documents the search read (notes/model-trial/ref/search/drawn.tsv, one in five)
    that only the search found, against all the real acts on those documents.
 5. A version written by several runs (a reader's line its audit left alone) counts for each.
+7. scripts: for each run and script, the acts of the run's list it did not find (point 3) whose versions cite a
+   document the script marked for that run, against the share of the list's documents it marked: a script that
+   points at omissions catches a larger share of the missed acts than of the documents. Script 5 (cites) points at
+   faults, not omissions: its line gives the run's faulty versions that cite a document it marked. By document,
+   not by passage: a first measure.
+6. marks: a run's entry is marked where its note holds "Check" (C6 and the trial's first self-marking version ask for
+   one on every doubt); its score is the number its book-check gives it under "## Scores" ("- ID: N").
 """
 import csv
 import glob
+import re
 import json
 import os
 import sys
@@ -91,6 +105,8 @@ def load(sonnet_only=False):
                 a, h = resolve(k["item"], q, s, o, w, sonnet_only)
                 ans[q] = a
                 how[h] += 1
+            if not (items.get(k["item"]) or {}).get("passage"):  # no FRUS passage: nothing to judge against
+                ans = {q: "" for q in ans}
             versions[(g, k["letter"])] = {"runs": runs, "verdict": verdict(ans), "ans": ans, "item": k["item"]}
         elif k["kind"] == "same":
             a, _ = resolve(k["item"], "same", s, o, w, sonnet_only)
@@ -118,7 +134,113 @@ def acts(versions, same):
     return out
 
 
+def run_dirs():
+    for d in sorted(glob.glob(os.path.join(ref.OUT, "*", "[258]", "*"))):
+        reader, lst, stage = d.split(os.sep)[-3:]
+        if reader != "ref" and os.path.isdir(d):
+            yield reader, lst, stage, d
+
+
+def marks():
+    versions, _, _, _, _ = load()
+    verdict_of = {}
+    for (g, _), v in versions.items():
+        for r in v["runs"]:
+            run, eid = r.split(":", 1)
+            verdict_of[(run, g.split(".")[0], eid)] = v["verdict"]
+    checked = defaultdict(lambda: defaultdict(int))
+    scored = defaultdict(lambda: defaultdict(int))
+    for reader, lst, stage, d in run_dirs():
+        run = "%s/%s" % (reader, stage)
+        for path in glob.glob(os.path.join(d, "*.yaml")):
+            for k, o in ref.ops(path):
+                e = o.get("entry") if k == "add" else None
+                if not e or (run, lst, e.get("id")) not in verdict_of:
+                    continue
+                mark = "check" if re.search(r"\bCheck\b|\bTo check\b", str(e.get("n") or "")) else "none"
+                checked[(run, mark)][verdict_of[(run, lst, e["id"])]] += 1
+        for path in glob.glob(os.path.join(d, "frus-*.md")):
+            with open(path) as f:
+                text = f.read()
+            m = re.search(r"^## Scores.*?(?=^## |\Z)", text, re.M | re.S)
+            for eid, n in re.findall(r"^- (cal\.\S+?):\s*([1-5])\b", m.group(0) if m else "", re.M):
+                v = verdict_of.get((run, lst, eid))
+                if v:
+                    scored[(reader, n)][v] += 1
+
+    def line(label, c):
+        dec = c["sound"] + c["fault"]
+        return "%-26s %4d entries: sound %4d, fault %3d, open %4d; fault share of decided %s" % (
+            label, sum(c.values()), c["sound"], c["fault"], c["open"], "%.0f%%" % (100.0 * c["fault"] / dec) if dec else "-")
+    print("Entries with a Check in the note, and without:")
+    for run in sorted({r for r, _ in checked}):
+        for mark in ("check", "none"):
+            print(line("%s %s" % (run, mark), checked[(run, mark)]))
+    print("\nEntries by the run's own score:")
+    for key in sorted(scored):
+        print(line("%s score %s" % key, scored[key]))
+
+
+def scripts():
+    versions, same, docs, _, _ = load()
+    marked = defaultdict(set)   # (run, list, script) -> docs
+    with open(os.path.join(ref.REF, "marks.tsv"), newline="") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            reader, lst, stage = r["run"].split("/")
+            marked[("%s/%s" % (reader, stage), lst, r["script"])].add(r["doc"])
+    act_docs, finders, real = {}, {}, defaultdict(set)
+    for g, part in acts(versions, same).items():
+        lst = g.split(".")[0]
+        for n, letters in enumerate(part):
+            vs = [versions[(g, x)] for x in letters]
+            if not any(v["ans"].get("act") in ("yes", "partly", "") for v in vs):
+                continue
+            act = (g, n)
+            real[lst].add(act)
+            finders[act] = {r.split(":")[0] for v in vs for r in v["runs"]}
+            act_docs[act] = {d for v in vs for r in v["runs"]
+                             for d in docs.get((r.split(":")[0].split("/")[0], r.split(":")[0].split("/")[1],
+                                                r.split(":", 1)[1], lst), [])}
+    faulty = defaultdict(set)   # (run, list) -> docs of its faulty versions, counted per version below
+    fault_docs = defaultdict(list)
+    for (g, _), v in versions.items():
+        if v["verdict"] != "fault":
+            continue
+        lst = g.split(".")[0]
+        for r in v["runs"]:
+            run, eid = r.split(":", 1)
+            reader, stage = run.split("/")
+            fault_docs[(run, lst)].append(set(docs.get((reader, stage, eid, lst), [])))
+    runs = sorted({(run, lst) for (run, lst, _) in marked})
+    tot = defaultdict(lambda: [0, 0, 0, 0])  # script -> missed in marked, missed, docs marked, docs
+    ftot = [0, 0]
+    for run, lst in runs:
+        list_docs = set(ref.list_docs(lst))
+        missed = [a for a in real[lst] if run not in finders[a]]
+        for sc in "12346":
+            m = marked.get((run, lst, sc), set())
+            t = tot[sc]
+            t[0] += sum(1 for a in missed if act_docs[a] & m)
+            t[1] += len(missed)
+            t[2] += len(m & list_docs)
+            t[3] += len(list_docs)
+        m5 = marked.get((run, lst, "5"), set())
+        ftot[0] += sum(1 for ds in fault_docs[(run, lst)] if ds & m5)
+        ftot[1] += len(fault_docs[(run, lst)])
+    names = {"1": "uncited", "2": "thin", "3": "dates", "4": "names", "6": "tree"}
+    print("All runs pooled (%d run-lists). Missed acts citing a marked document, against documents marked:" % len(runs))
+    for sc in "12346":
+        a, b, c, d = tot[sc]
+        print("  %s %-8s missed acts %4d of %4d (%2.0f%%); documents marked %4d of %4d (%2.0f%%)"
+              % (sc, names[sc], a, b, 100.0 * a / b if b else 0, c, d, 100.0 * c / d if d else 0))
+    print("  5 cites    faulty versions citing a marked document: %d of %d" % tuple(ftot))
+
+
 def main(argv):
+    if argv[:1] == ["scripts"]:
+        return scripts()
+    if argv[:1] == ["marks"]:
+        return marks()
     sonnet_only = "--sonnet" in argv
     versions, same, docs, how, items = load(sonnet_only)
     with open(os.path.join(ref.REF, "search", "drawn.tsv"), newline="") as f:
