@@ -1,6 +1,6 @@
 # The place field: what a place is, and the gazetteer
 
-How to set `place:` on a calendar entry (rule C14 of `rules/content.md`). The field's form: `notes/guide/entries.md`, "The place". The gazetteer: `sources/places.yaml` (`tools/bib/places.py`, its STYLE). Missing places are added by script where a script can find them; a reader sets the field from the record and never guesses.
+How to set `place:` on a calendar entry (rule C15 of `rules/content.md`). The field's form: `notes/guide/entries.md`, "The place". The gazetteer: `sources/places.yaml` (`tools/bib/places.py`, its STYLE). Missing places are added by script where a script can find them; a reader sets the field from the record and never guesses.
 
 ## What a place is
 

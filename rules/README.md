@@ -98,7 +98,7 @@ A design or proposal for the owner is one file in `work/proposals/`. When the ow
 |---|---|
 | `CLAUDE.md` | 14 KB |
 | `rules/README.md` | 16 KB |
-| `rules/content.md` | 32 KB |
+| `rules/content.md` | 36 KB |
 | `rules/running.md` | 14 KB |
 | each role brief | 6 KB |
 | `work/queue.md` | 40 items, 16 KB |

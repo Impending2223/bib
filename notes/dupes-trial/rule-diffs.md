@@ -1,10 +1,10 @@
 # Duplicates: the rule changes, as diffs
 
-A preview of `work/proposals/duplicates-rules.md` as merged on Dec. 17, 2026: the owner's footing (the unit, coverage, joining and splitting), with "unit" throughout, and C7 and a new C8 taken from the second draft the session "Repository workspace reorganization" wrote, on the owner's word ("Take its reading of viable seed, and yes to a new C8"). Nothing here is in force: the rules are unchanged until the owner rules on the proposal.
+A preview of `work/proposals/duplicates-rules.md` (now `archive/proposals/duplicates-rules.md`) as merged on Dec. 17, 2026: the owner's footing (the unit, coverage, joining and splitting), with "unit" throughout, and C7 and a new C8 taken from the second draft the session "Repository workspace reorganization" wrote, on the owner's word ("Take its reading of viable seed, and yes to a new C8"). Carried out on the owner's word of Dec. 17, 2026 ("Alright. Good to go? If so, take it away."), with C17's new sentence and the reader's pointer to it, which the owner asked for the same evening. The headings below give the numbers and keys the rules had before.
 
 The words. A unit is the least thing the calendar tells: one act, event or condition, or one word or sign, of one actor, with its own day (C1, C7). An entry is the calendar's record; it tells one unit or more. A unit is told where an entry's line gives its actor, its substance and its day; naming it is not telling it. An event, as in C3 and C21, is the larger happening whose units several entries may tell, and it carries the bibliography. To join is to tell several units in one entry; to split is to divide an entry's units between entries.
 
-How to read it. Where a change touches a few sentences of a rule, the rule is shown cut at its sentences, each a paragraph of its own: a sentence marked *Out:* and struck through is taken out; one marked *In:* is put in; one with no mark stands as it is, shown for context; where a change falls inside a long sentence, that sentence is cut at its semicolons as well; "…" marks the parts left out of the view. Where a change rewrites most of a rule (C7), the rule is shown whole, as it stands (*Now:*) and as proposed (*Proposed:*), and the new rule follows it under the same heading. The headings give each rule's present number and title, and the new rule is written "C7a [new]". When `./bib rules stamp` is run, C7a becomes C8 and the present C8 to C36 become C9 to C37, every reference to them is renumbered with them, each changed rule gets a new key, and the briefs' quotation of C1 is refreshed; none of that is shown. Made with `python3 tools/workflow/rulediff.py`, from the changes `tools/workflow/dupes_rules_apply.py` makes; with them in place and stamped, `./bib rules` reports 0 errors.
+How to read it. Where a change touches a few sentences of a rule, the rule is shown cut at its sentences, each a paragraph of its own: a sentence marked *Out:* and struck through is taken out; one marked *In:* is put in; one with no mark stands as it is, shown for context; where a change falls inside a long sentence, that sentence is cut at its semicolons as well; "…" marks the parts left out of the view. Where a change rewrites most of a rule (C7), the rule is shown whole, as it stands (*Now:*) and as proposed (*Proposed:*), and the new rule follows it under the same heading. The headings give each rule's present number and title, and the new rule is written "C7a [new]". When `./bib rules stamp` is run, C7a becomes C8 and the present C8 to C36 become C9 to C37, every reference to them is renumbered with them, each changed rule gets a new key, and the briefs' quotation of C1 is refreshed; none of that is shown. Made with `python3 tools/workflow/rulediff.py`, from the changes `tools/workflow/dupes_rules_apply.py` made (deleted once they were carried out; git keeps it); with them in place and stamped, `./bib rules` reports 0 errors.
 
 What the second draft changed. C7 is now "Units and entries": what a unit is, what telling it means, that a line may recall in a clause a unit another entry tells without telling it twice, and the must-include rule. The standards for joining and splitting, and the four links, are a rule of their own, the new C8. The present C7's procedure for comparing a new entry with `./bib dupes` goes to the guide (`notes/guide/changing.md`); the rule keeps one sentence of it. Smaller points: C2 says "never told"; C5 says of the kinds it lists "each is a unit, and is told"; the briefs cite the new C8 where they cite the standards.
 
@@ -330,6 +330,8 @@ This gives way to the owner's words, to the same matter in an item given whole, 
 
 *In:* Where a source you cite gives more of a unit the entry tells than `c` says (who took part, the number, the words spoken, what was decided, the hour), put it into `c` by `add-words`, with the source cited for those words, and tag each person added.
 
+*In:* Where a source gives a unit the calendar does not tell, and C7a allows it to be joined to an entry already in, join it there by `add-words`, with the source cited for those words, rather than open a new entry; where C7a allows either way, joining is preferred, but a new entry is no fault.
+
 *In:* A parenthetical is not a unit of its own: a list of those present, a speech's points or a figure belong in `c`.
 
 *In:* An audit checks every entry against its cites and moves into `c` what a cite's parenthetical has of the units the entry tells.
@@ -406,7 +408,7 @@ Leads go at the end of your book-check file, under the headings of `notes/leads.
 
 *In:* 2. The whole source against the calendar over its span: each unit the calendar tells that the source treats takes its cite;
 
-*In:* each unit it does not tell is told, in a new entry or joined to one already in, as C7a allows (C5 to C10).
+*In:* each unit it does not tell is told, in a new entry or joined to one already in where C7a allows (C5 to C10, C17).
 
 *In:* For each new entry: claim it in the ledger, then run `./bib dupes <id>` on it, alone, and compare it with every entry the list gives, before you write its `add`.
 
