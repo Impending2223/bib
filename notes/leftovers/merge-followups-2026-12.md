@@ -75,7 +75,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 - Merge after the audit; resolve the same-day flags --take keep as the audit says. Cards owed: Documents on Disarmament, 1963; American Foreign Policy: Current Documents, 1963.
 
 ## Li 2f, CUHK waiting-qian (readers done; Opus audits running)
-- waiting-qian: --take keep on cal.1961-05.china-sixty-articles, cal.1962-03.china-retreat-1962-5, cal.1965-11.china-mao-2; name tags for Tan Qilong and Liu Jianxun where its cites name them.
+- waiting-qian: --take keep on cal.1961-05.china-sixty-articles, cal.1962-03.china-retreat-1962-5, cal.1965-11.china-mao-2; ~~name tags for Tan Qilong and Liu Jianxun where its cites name them~~ (done Dec. 18, with Zeng Yongquan and Qu Qiyu: 16 entries).
 - 2f: Zhang Yaoci characters (the Chinese page may print a different character from the tree).
 - Small y3 (Tuomioja letter, file pp. 6-11, 13-45): Sonnet reader running; audit with it.
 - CUHK waiting-other (audit running). Owed a Sonnet reader: Renmin ribao Oct. 26, 1962 p. 2 (Korean banquet speeches); the national-day attendance lists 1962-64 naming Luo and He against the tree; Fang Weizhong 1984 chronology, Apr. 1961 (reward rates; the 1986 chronology not held); the commerce chronology 1958-78. Card owed: Deng Xiaoping wenxuan III (1993).
@@ -127,7 +127,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 - Card owed: Qin Zhongda's article, *Zhongguo huagong bao*, Apr. 19, 1995 (Jin 1258 n.3).
 
 ## After X2 (audit of Dec. 10, notes/leftovers/small-readings-x2-audit.md)
-- Card: `w.nations-yearbook-of-the-united` is not in house form ("Nations" taken as surname). Add `w.un-yearbook-1960`: no author; title 'Yearbook of the United Nations, 1960'; year '1961'; short '*Yearbook of the United Nations, 1960*'; aliases [w.nations-yearbook-of-the-united]. Model: the *Current Documents* cards.
+- ~~Card: `w.nations-yearbook-of-the-united` is not in house form ("Nations" taken as surname). Add `w.un-yearbook-1960`: no author; title 'Yearbook of the United Nations, 1960'; year '1961'; short '*Yearbook of the United Nations, 1960*'; aliases [w.nations-yearbook-of-the-united]. Model: the *Current Documents* cards.~~ (done Dec. 18: w.un-yearbook-1960 made, the old card combined into it as an alias)
 - ~~Witnesses, Drea: registry edges `446 n.74b` and `450 n.90c` point wrongly to the Wheeler telegram of 1965; replace. Row `x.1967-11.frus-editorial-note-xix-1062-63` dated 1967-11-22 (FRUS XIX doc. 541).~~ Done Dec. 18: both edges now point to x.1967-06-08.frus-editorial-note-liberty-attack and the 1967 Nov. note; 74c-e and 90d added; the Nov. row dated '1967-11-22'. The edge 90c's page check stays with b16-drea-n90.
 - ~~Witnesses, Pfeiffer III: anchors `221 n.22a`, `n.22b` collide with Pfeiffer's own notes 22a, 22b; re-anchor the five items of note 22 as `n.22(a)` to `n.22(e)`.~~ Done Dec. 18: five edges 22(a) to 22(e); the other Pfeiffer edges of x2 appended.
 - Ledger words for `cal.1961-03-13.cuba` still describe the attack; the entry now records only Roa's letter.
@@ -211,7 +211,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 
 ## small-readings W3 (audit done Dec. 10; in chain4.list)
 - ~~After the merge: append the commented edges in inbox/witnesses/2026-12-10-small-readings-w3.yaml to two new by-work files, sources/witnesses/by-work/jackson-allen-welsh-dulles-as.yaml and jackson-allen-welsh-dulles-as-1973.yaml.~~ Done Dec. 18: folded; by-work files jackson-allen-welsh-dulles-as.yaml (27 edges) and -1973 (8) written. The reader's inbox/witnesses/2026-12-17-small-online-checks.yaml gives some of the same vol. 3 edges under other row ids (x.1970.*): settle when it is folded.
-- The Senate report's card is not in the `kind: report` form of the other congressional cards: fix in works/.
+- ~~The Senate report's card is not in the `kind: report` form of the other congressional cards: fix in works/.~~ (done Dec. 18: kind: report, cite in c with the Internet Archive link)
 - W4 reader (Sonnet) launched on W3's waiting list; held ops in inbox/held/...-w4-after-w3.yaml.
 
 ## Dec. 10, ~06:15 UTC: scratch scripts deleted
@@ -253,7 +253,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 
 ## other-9 audit (Dec. 10)
 - Merge other-9 before other-11 (other-11 links cal.1963-09-08.china-foreign-15). f02216ba already holds the audited patch.
-- Make a card for *Hongqi* (`./bib works new`); then "To check: *Hongqi*, 1963, no. 17" on cal.1963-09-10.china-polemic-2 can use it.
+- ~~Make a card for *Hongqi* (`./bib works new`); then "To check: *Hongqi*, 1963, no. 17" on cal.1963-09-10.china-polemic-2 can use it.~~ (done Dec. 18: w.hongqi made; the entry no longer carries that To check)
 - After other-10 merges: conform its Japanese names written in quoted Pinyin to the Japanese reading (minor ruling 180).
 
 ## Y15 audit (Dec. 10)
