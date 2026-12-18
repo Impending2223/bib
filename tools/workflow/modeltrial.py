@@ -483,7 +483,9 @@ def reid(t, lst, srcs=None):
         with open(p) as f:
             lines = f.readlines()
         with open(p, "w") as f:
-            f.writelines(pat.sub(lambda m: new[m.group(1)], x) if x.rstrip("\n").endswith(stem) else x for x in lines)
+            # A reader's ledger rows name its patch without the date (frus-1961-09-2-b): until Dec. 18 this matched
+            # the dated stem and renamed none, and the mergers on the end-to-end test had to put the claims right.
+            f.writelines(pat.sub(lambda m: new[m.group(1)], x) if x.rstrip("\n").endswith(stem[11:]) else x for x in lines)
     git("add", "-A", cwd=t)
     print("%d ids given a free suffix" % total)
 
