@@ -2518,3 +2518,12 @@ Not found in the calendar; each from memory, to be found in a source before it i
 
 - Bangkok 8316 (Dec. 30, 1966); Bangkok 9021; Embtel 2399; telegrams 1331 and 1351; the Rostow memorandum of July 26, 1968; Helmka and Hale on Thai bases; the Bangkok press for May 3, 1966 and Jan. 6, 1967.
 - Pages not read, for the next batch: FRUS 1961-63, XXIII, docs. 429-432; Moyar 160, 164; Gibbons II, 113; Cosmas MACV 38, 56; Cosmas JCS pt. 3, 53, 56; MACV 1967, 265; MACV 1968, 976; Anthony 131; Staaveren 252; DSB Mar. 26, 1962, 497; dashiji vol. 3, 77, 102, 130; FRUS 1961-63, II, doc. 187.
+
+### Dec. 17, 2026 run, merged Dec. 18 (w4-w5-leads; notes/book-checks/macmillan-pointing-the-way-1959.md, eisenhower-white-house-years.md, pfeiffer-official-history-of-the.md, public-papers-1960-61-jan-18-1961.md, audit-2026-12-17-w4-w5-leads.md)
+
+- Macmillan to Kennedy on South Africa and a renewed Commonwealth debate, *Pointing the Way*, 307 ("Later on I mentioned this incident to the new President"): no year or day on the page. Look in FRUS 1961-63 for the talk.
+- Macmillan, *Pointing the Way*, 307, dated items no one has entered: Macmillan in New York for the UN watches the first Kennedy-Nixon debate (Sept. 26, 1960) and talks of it that evening in Eisenhower's suite; his letter to the Foreign Secretary of Nov. 9, 1960; an earlier talk with Caccia. Pages 308-312 and 1-284 are unread.
+- The "handshake/abrazo" remark of *Waging Peace* 533 n.19: neither day nor year; find it in Eisenhower's Papers (the Santiago and Caracas stops). The OAS Committee of Twenty-One proposals and the Caracas (1954) and Santiago (1959) declarations of the same note are outside the span.
+- The hour of the Miami briefing at Pawley's and of the 439th NSC meeting (Apr. 1, 1960): Esterline's memorandum of Apr. 8, 1960 (CIA, DDP 0-1956) and Dulles's schedule (the Dulles papers). Pfeiffer, III, 251-52 and n.9 (383).
+- Keesing's 17979-80: no copy on the Drive; the cite on `cal.1961-03-09.transportation` (Bradshaw's guide ceasing) is unchecked, and Bradshaw's guide before the span has no source. Hansard for Mar. 16 and 22-23, 1961 is unread.
+- The Public Papers for Jan. 15-17 and 19 on are unread.
