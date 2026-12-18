@@ -123,3 +123,16 @@ def test_final_takes_the_owner_then_links_then_lookup_then_new_judging(tmp_path)
 def test_fold_counts_one_entry_split_out_of_a_sitting_once():
     assert dupetrial.fold([("r", "m1"), ("r", "m2"), ("m3", "r"), ("x", "y")]) == 2
     assert dupetrial.fold([]) == 0
+
+
+def test_armpairs_lists_one_arms_audited_pairs_judged_dup_or_open(tmp_path, monkeypatch):
+    s = tmp_path / dupetrial.SCREEN
+    s.mkdir(parents=True)
+    (s / "key-s1.tsv").write_text("pair\tlabel\ta_id\tb_id\n1\tA-1-audit\ta\tb\n1\tB-1-audit\ta\tb\n2\tA-1-reader\tc\td\n"
+                                  "3\tA-3-audit\te\tf\n4\tA-5-audit\tg\th\n")
+    (s / "key-s2.tsv").write_text("pair\tlabel\ta_id\tb_id\n")
+    (s / "key-judge.tsv").write_text("jpair\tbatch\tscreen_pair\tdrawn\n10\ts1\t1\traised\n11\ts1\t2\traised\n"
+                                     "12\ts1\t3\traised\n13\ts1\t4\tsample\n")
+    monkeypatch.setattr(dupetrial, "final", lambda root=".": {"10": ("dup", "owner"), "11": ("dup", "owner"),
+                                                              "12": ("no", "first judges"), "13": ("dup", "owner")})
+    assert dupetrial.armpairs("A-", str(tmp_path)) == [("A-1-audit", "a", "b", "dup", "owner", "10")]

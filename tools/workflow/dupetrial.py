@@ -604,7 +604,28 @@ def tally(root="."):
     return out, sample
 
 
+def armpairs(prefix, root="."):
+    """[(label, a_id, b_id, status, source, jpair)] for the patches whose label starts with prefix ("A-" and "-audit"
+    in it: arm A's audited patches), the pairs judged duplicate or left open, for the merger of that arm."""
+    fin, out = final(root), set()
+    labels = {}
+    for b in ("s1", "s2"):
+        for r in csv.DictReader(open(os.path.join(root, SCREEN, f"key-{b}.tsv")), delimiter="\t"):
+            labels.setdefault((b, r["pair"]), set()).add((r["label"], r["a_id"], r["b_id"]))
+    for r in csv.DictReader(open(os.path.join(root, SCREEN, "key-judge.tsv")), delimiter="\t"):
+        status, source = fin[r["jpair"]]
+        if r["drawn"] == "sample" or status == "no":
+            continue
+        for lab, a, b in labels[(r["batch"], r["screen_pair"])]:
+            if lab.startswith(prefix) and lab.endswith("-audit"):
+                out.add((lab, a, b, status, source, r["jpair"]))
+    return sorted(out)
+
+
 def main(argv):
+    if argv[:1] == ["armpairs"] and len(argv) == 2:
+        sys.stdout.write("label\ta_id\tb_id\tstatus\tsource\tjpair\n" + "".join("\t".join(r) + "\n" for r in armpairs(argv[1])))
+        return
     if argv[:1] == ["pairs"] and len(argv) == 4:
         w = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
         w.writerows(pairs(*argv[1:]))
