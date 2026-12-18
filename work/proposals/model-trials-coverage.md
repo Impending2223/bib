@@ -142,3 +142,11 @@ The way to settle the first is one more merge, needing no new reading: the three
 My recommendation: one Sonnet and two Haiku, both lean, if that merge keeps most of the gain. Until then, two readers is the specification that has been tested whole.
 
 The default, under S2, is to wait for the owner before running the merge, as it spends money.
+
+## The merger's folds, judged (Dec. 18, 2026)
+
+You adopted the check on Dec. 18 ("Please do all of that. Immediate."). The two-reader merges (mg) seemed to lose 36 real acts that a reader had entered. One Sonnet judge asked of each whether any entry of the merged calendar that cites the same document, or holds the reader's id, tells the act by main's C7 (its actor, its substance and its day). It cost $0.38 (`notes/runs.tsv`, modeltrial-folds-mg-judge). The items and answers are in `notes/model-trial/ref/folds/`; the tool is `tools/workflow/modeltrial_foldcheck.py`.
+
+28 of the 36 acts are told in the merged calendar after all: list 2, 7 of 7; list 5, 13 of 17; list 8, 8 of 12. Three are told with another day: two survey missions of 1960 that the merged entries date in 1961, and a Laos report of Sept. 26 that only the earlier meeting's entry tells. Five are not told. Four of those are earlier acts a document mentions in passing (a Security Council resolution of Feb. 21, a roundup of Aug. 28, a Foreign Office announcement, Kennedy's address of Sept. 25), and one is a suggestion of Rostow's for the U.N. speech.
+
+So the merges lost far less than the scoring showed. If the 28 told acts are sound, the two-reader merged arm rises from 47% to at most about 50% (28 of 1,026 real acts is 2.7 points), against 51% for the two patches before merging. My earlier reading of this as "32 folded" also counted ids the two readers happened to share; the judge's question covers both.
