@@ -189,7 +189,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 
 ## After waiting-jin-2 (audit notes/leftovers/cuhk-waiting-jin-2-audit.md)
 - Cards owed: Mianhuai Chen Yun (2000); Song Jiwen, Jingji ribao, Apr. 8, 1996; Wu Lengxi, Dang de wenxian 1998 no. 2; Qin Zhongda, Zhongguo huagong bao, Apr. 19, 1995; Yao Jin's 姚依林百夕谈 in Zhuanji wenxue 1995 no. 12 (check w.yao-yilin-baixi-tan).
-- Possible tree duplicates to look at: cal.1962-07-28.china-leadership-7 / cal.1962-07.china-leadership-8; cal.1962-04.china-leadership-7 / cal.1962-04.china-economy; cal.1962-08.china-leadership-12 / cal.1962-08.china-mao-2.
+- ~~Possible tree duplicates to look at: cal.1962-07-28.china-leadership-7 / cal.1962-07.china-leadership-8; cal.1962-04.china-leadership-7 / cal.1962-04.china-economy; cal.1962-08.china-leadership-12 / cal.1962-08.china-mao-2.~~ (done Dec. 18: all three pairs combined, each into its first-named entry; the April pair keeps a variant for 'late')
 - inbox/witnesses/cuhk-waiting-jin-2.yaml is all comments and registers nothing; witness rows wait for jin-3.
 - FRUS 1961 audit briefs: copy from frus-1960-12-8-audit.md but drop 'not split by speaker' (ruling 114 amended Dec. 10).
 
@@ -283,7 +283,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 
 ## FRUS Jan 1961 part 2 audit (Dec. 10)
 - Four ops on cal.1961-01-18.berlin-and-vienna (part 4's entry) wait for part 4 to merge (see the audit note).
-- After parts 1 and 2 merge: cal.1961-01-12.congo-2 (part 1) is the same item as cal.1961-01-12.intelligence-6 (part 2): combine, or part_of cal.1961-01-12.transition-and-staff-nsc.
+- ~~After parts 1 and 2 merge: cal.1961-01-12.congo-2 (part 1) is the same item as cal.1961-01-12.intelligence-6 (part 2): combine, or part_of cal.1961-01-12.transition-and-staff-nsc.~~ (done Dec. 18: part_of and follows set on congo-2)
 - The To check records (XX doc. 8, telegrams 1570, 0636, 1930, 322, despatch 295, Polto 948, the UN Commission report) wait for a Sonnet reader.
 
 ## Y10 audit (Dec. 10)
@@ -294,14 +294,14 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 
 ## One-speech sittings (the owner, Dec. 10: one entry, not parent + part)
 - Y10 Dec. 2 sitting folded (laos-13 dropped). A Sonnet fix pass folds 14 one-part parents in open patches; FRUS-1, FRUS-4 and jin-4 audits told of theirs.
-- The tree has 11 parents with one part (cal.1960-03-02.latin-america-trip-3, cal.1960-03-15.congress, cal.1960-04-21.united-nations-2, cal.1960-05-01.berlin-and-vienna-2, cal.1960-07-12.canada, cal.1960-10-04.united-nations-4, cal.1960-11-12.thailand, cal.1960-12-14.europe-and-the-alliance-5, cal.1967-02-05.china-leadership-2, cal.1967-04-20.china-leadership, cal.1969-04-24.china-leadership): review after the merges; fold those that are one speech at a sitting.
+- ~~The tree has 11 parents with one part (cal.1960-03-02.latin-america-trip-3, cal.1960-03-15.congress, cal.1960-04-21.united-nations-2, cal.1960-05-01.berlin-and-vienna-2, cal.1960-07-12.canada, cal.1960-10-04.united-nations-4, cal.1960-11-12.thailand, cal.1960-12-14.europe-and-the-alliance-5, cal.1967-02-05.china-leadership-2, cal.1967-04-20.china-leadership, cal.1969-04-24.china-leadership): review after the merges; fold those that are one speech at a sitting.~~ (done Dec. 18: of the 11, three folded (12-14 Paris, Feb. 5 Shanghai, Apr. 20 Peking), eight left; reasons in notes/leftovers/one-speech-sittings.md)
 
 ## Y16 audit
 - Main patch merges any time (printer-line entry taken out, minor 177). Held patch after Y13, re-check bases.
 - Waiting for a Sonnet reader: box 555 file 7 Jan. 1960 gap pages (Lao Presse Jan. 1-8: pp. 18, 19, 28, 45 uncited), file 5 p. 10, linked pages of files 1-30 not re-read as images, gap pages of files 10-28, box 552 from file 22.
 
 ## FRUS Jan 1961 part 1 audit
-- After part 2 merges: cal.1961-01-12.congo-2 part_of cal.1961-01-12.transition-and-staff-nsc, follows intelligence-6.
+- ~~After part 2 merges: cal.1961-01-12.congo-2 part_of cal.1961-01-12.transition-and-staff-nsc, follows intelligence-6.~~ (done Dec. 18: part_of and follows set on congo-2)
 - Waiting for a Sonnet reader: the Algerian referendum Jan. 6-8, 1961; the NSC on the Study Group report Jan. 12 and 18; Gray to Persons Jan. 17; footnote-dated acts (list in the note).
 
 ## FRUS Jan 1961 part 4 audit
@@ -492,7 +492,7 @@ Each is an item to enter, or to send to a reader, unless its note gives a ground
 
 - A polity for South West Africa and Bechuanaland (the X10 and X12 places).
 - Y9's opinions of the time, kept in notes, to be entries (C1).
-- other-12's joining a dance, its own entry (C7).
+- ~~other-12's joining a dance, its own entry (C7).~~ (done Dec. 18: `cal.1963-10-06.china-zhou-foreign-5`)
 
 ## The five links left from the printed-c sweep (the owner, Dec. 16, 2026)
 

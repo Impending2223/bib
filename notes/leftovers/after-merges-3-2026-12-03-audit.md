@@ -56,7 +56,7 @@ Run these after the patch merges, in this order. Each combine raises conflicts i
 
 ## Left
 
-- `cal.1960-12.laos-3` ("Dulles's working paper on Laos is circulated to the NSC"): the Dec. list 6 audit calls the circulation a covering note, a transmittal (R18), and R8a says a covering memorandum is no entry where what it covers is entered. If so, the entry goes and doc. 491 n.2's "circulated to the NSC" stays as a cite on `cal.1960-12-17.laos-3`. No op in a patch deletes an entry, so the session decides.
+- ~~`cal.1960-12.laos-3` ("Dulles's working paper on Laos is circulated to the NSC"): the Dec. list 6 audit calls the circulation a covering note, a transmittal (R18), and R8a says a covering memorandum is no entry where what it covers is entered. If so, the entry goes and doc. 491 n.2's "circulated to the NSC" stays as a cite on `cal.1960-12-17.laos-3`. No op in a patch deletes an entry, so the session decides.~~ (done Dec. 18: combined into `cal.1960-12-17.laos-3`, which cites the circulation to the NSC; the Check dropped)
 - `cal.1960-10-05.africa-4` reads "The Department to Flake at Accra, telegram 348.": a form and a number, no substance (R8a). Its record wants a reader.
 - The tree spells Nguyễn Đình Thuận two ways: "Thuận" and "Thuần" (`cal.1960-11-11.vietnam-17` and others). "Thuận" is the name. A pass over the Names and lines.
 - As the reader left them: Naim and "the Shah" (code), `lives.fold` (a script run across the tree), and the Wilson Center's Romanian transcripts (the archive did not answer).
