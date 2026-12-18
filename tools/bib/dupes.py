@@ -99,6 +99,7 @@ def item(e, where="tree"):
             "places": set(store.as_list(e.get("place"))),
             "words": {w for w in text.split() if len(w) > 3 and w not in STOP},
             "aliases": {str(a) for a in store.as_list(e.get("aliases"))},
+            "perhaps": {str(a) for a in store.as_list(e.get("perhaps"))},
             "show": plain(str(e.get("c") or e.get("words") or "")).replace("\n", " ")[:90], "where": where}
 
 
@@ -185,7 +186,8 @@ def rank(it, pool, level=None):
     out = []
     skip = {it["id"]} | it["aliases"]
     for x in pool.near(it):
-        if x["id"] in skip or it["id"] in x["aliases"]:
+        if x["id"] in skip or it["id"] in x["aliases"] or x["id"] in it.get("perhaps", ()) \
+                or it["id"] in x.get("perhaps", ()):      # a pair marked perhaps one unit is known (perhaps.py, STYLE 4)
             continue
         s = shared(it, x, level)
         if s:

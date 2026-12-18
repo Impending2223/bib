@@ -16,6 +16,7 @@ cite taken out) stays an `edit` with its `base`.
     - also:     {id, add: [vietnam-congress]}
     - variant:  {id, unit: C, witness: w.card, reads: 'Oct. 26', at: '710'}    a variant (R41), added once
     - follows:  {id, add: [cal.1964-08-04.vietnam]}                         the day's order (dayorder STYLE 2)
+    - perhaps:  {id, add: [cal.1961-03-04.congo]}  or  {id, remove: [...]}    may tell one unit (perhaps.py)
     - place:    {id, at: peking, basis: c}  or  {id, at: [washington, moscow], basis: n, note: '...'}   places.py
 
 STYLE
@@ -404,8 +405,14 @@ def place(e, body):
     return new, None
 
 
+def perhaps(e, body):
+    """`perhaps` ids added or removed (perhaps.py, STYLE 5)."""
+    from . import perhaps as _perhaps
+    return _perhaps.op(e, body)
+
+
 FNS = {"add-words": add_words, "place": place, "variant": variant, "follows": follows, "cite": cite, "primary": primary, "to-check": to_check, "check": check, "names": names, "also": also,
-       "src": src, "via": src}
+       "perhaps": perhaps, "src": src, "via": src}
 
 
 def defer(op, source):
