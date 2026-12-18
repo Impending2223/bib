@@ -53,7 +53,7 @@ textarea{width:100%;font:16px/1.4 Inter,sans-serif;border:1px solid var(--line);
 <dt>Act: does the source record this act, event, condition, word or sign (C5)?</dt><dd>Partly: the source records part of what the line says happened.</dd>
 <dt>Date: does the source give this date for it (C6, C14)?</dt><dd>Looser: the source dates it less closely than the entry (a month for a day). Report: the source gives no day of its own and the entry takes the day of the report that tells it, as C6 directs.</dd>
 <dt>Facts: do the source's words support who acted and what the line says was done?</dt><dd>Partly: some of the line's actors or deeds are not in the source, or the source says otherwise.</dd>
-<dt>Same: which versions record the same act?</dt><dd>Give versions that record one act the same number: all 1 if they are one act; 1 and 2 if two.</dd>
+<dt>Same: which versions tell the same act?</dt><dd>Some items show several entries that different readers wrote, which a script grouped because they look alike. Number the acts they tell, 1, 2 and on, and mark under each version every act it tells: all four 1 if they tell one act; a version that tells that act and another as well gets 1 and 2.</dd>
 </dl></details>
 </div></header>
 <div class="bar"><div class="in">
@@ -74,7 +74,8 @@ const Q = {
   facts: ["Do the source's words support who acted and what the line says was done?", ["yes", "no", "partly"]],
 };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
-const state = {};  // item -> {act, date, facts, groups: {A: 1}, note}
+const state = {};  // item -> {act, date, facts, groups: {A: [1, 2]}, note}
+const nums = g => (Array.isArray(g) ? g : (g ? [g] : [])).map(Number);
 let db = null;
 
 const facts = f => `<div class="facts">
@@ -89,7 +90,7 @@ const src = p => `<div class="src"><b>${esc(p[0])} · <a href="https://history.s
 
 function render() {
   document.getElementById("items").innerHTML = ITEMS.map((it, n) => {
-    const head = `<h2>${n + 1}. ${it.kind === "same" ? "Which versions are one act?" : "An entry"}</h2>`;
+    const head = `<h2>${n + 1}. ${it.kind === "same" ? "Several readers' versions: which acts does each tell?" : "An entry"}</h2>`;
     const srcs = it.passage.length ? it.passage.map(src).join("") : `<div class="src"><b>No FRUS passage: the entry cites no FRUS document.</b></div>`;
     let body;
     if (it.kind === "entry") {
@@ -97,7 +98,7 @@ function render() {
         opts.map(o => `<button type="button" data-i="${n}" data-q="${q}" data-a="${o}">${o}</button>`).join("")}</div></div>`).join("");
     } else {
       const k = it.versions.length;
-      body = `<div class="q"><p>${esc("Which of the versions record the same act?")}<small>Give versions that record one act the same number.</small></p>` +
+      body = `<div class="q"><p>${esc("Which acts does each version tell?")}<small>These are entries that different readers wrote, grouped by a script because they look alike. Number the acts they tell, and mark under each version every act it tells: the same number for versions that tell the same act, more than one number for a version that tells more than one act.</small></p>` +
         it.versions.map(v => `<div class="ver">${facts(v).replace('<div class="facts">', `<div class="facts"><div class="grp"><b>${esc(v.letter)}</b>${
           Array.from({length: k}, (_, j) => `<button type="button" data-i="${n}" data-v="${esc(v.letter)}" data-g="${j + 1}">act ${j + 1}</button>`).join("")}</div>`)}</div>`).join("") + "</div>";
     }
@@ -109,19 +110,19 @@ function render() {
 function complete(n) {
   const it = ITEMS[n], s = state[it.item] || {};
   if (it.kind === "entry") return Object.keys(Q).every(q => s[q]);
-  return it.versions.every(v => s.groups && s.groups[v.letter]);
+  return it.versions.every(v => s.groups && nums(s.groups[v.letter]).length);
 }
 
 function partition(it, s) {
   const by = {};
-  for (const v of it.versions) { const g = s.groups && s.groups[v.letter]; if (!g) return ""; (by[g] = by[g] || []).push(v.letter); }
+  for (const v of it.versions) { const gs = nums(s.groups && s.groups[v.letter]); if (!gs.length) return ""; for (const g of gs) (by[g] = by[g] || []).push(v.letter); }
   return Object.keys(by).sort((a, b) => a - b).map(g => by[g].join(" ")).join(" | ");
 }
 
 function paint(n) {
   const it = ITEMS[n], s = state[it.item] || {}, el = document.getElementById("it-" + n);
   el.querySelectorAll("button[data-q]").forEach(b => b.classList.toggle("sel", s[b.dataset.q] === b.dataset.a));
-  el.querySelectorAll("button[data-v]").forEach(b => b.classList.toggle("sel", String((s.groups || {})[b.dataset.v]) === b.dataset.g));
+  el.querySelectorAll("button[data-v]").forEach(b => b.classList.toggle("sel", nums((s.groups || {})[b.dataset.v]).includes(+b.dataset.g)));
   const t = document.getElementById("note-" + n);
   if (t !== document.activeElement) t.value = s.note || "";
   el.classList.toggle("done", complete(n));
@@ -152,7 +153,11 @@ document.addEventListener("click", e => {
   if (!b) return;
   const n = +b.dataset.i, it = ITEMS[n], s = state[it.item] = state[it.item] || {};
   if (b.dataset.q) s[b.dataset.q] = s[b.dataset.q] === b.dataset.a ? "" : b.dataset.a;
-  else { s.groups = s.groups || {}; s.groups[b.dataset.v] = String(s.groups[b.dataset.v]) === b.dataset.g ? "" : +b.dataset.g; }
+  else {
+    s.groups = s.groups || {};
+    const gs = nums(s.groups[b.dataset.v]), g = +b.dataset.g;
+    s.groups[b.dataset.v] = (gs.includes(g) ? gs.filter(x => x !== g) : gs.concat(g)).sort((x, y) => x - y);
+  }
   paint(n); save(n);
 });
 document.addEventListener("input", e => {
