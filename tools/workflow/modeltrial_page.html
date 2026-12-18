@@ -32,6 +32,7 @@ article.done h2::after{content:" · answered";font:14px Inter,sans-serif;color:v
 .src{background:var(--soft);border-radius:10px;padding:12px 16px;margin:14px 0}
 .src b{display:block;font-size:14px}.src a{color:var(--acc)}
 .src blockquote{margin:.5em 0;padding:0;font-size:15px}
+.whole{margin-top:10px;border-top:1px solid var(--line)}.whole blockquote{color:var(--ink)}
 .facts{border-left:3px solid var(--acc);padding:4px 0 4px 14px;margin:14px 0}
 .facts div{margin:2px 0}.facts span{color:var(--mute);display:inline-block;min-width:5.5em}
 .facts .ln{font-size:17px;margin-top:6px}
@@ -48,7 +49,7 @@ textarea{width:100%;font:16px/1.4 Inter,sans-serif;border:1px solid var(--line);
 <body>
 <header><div class="in">
 <h1>September 1961: your rulings on {{N}} items</h1>
-<p>Each item is an entry, or several versions of one entry, that a reader wrote from a FRUS document, with the passage of the document the judges saw. Answer from the source, as the rules read to you; the note is for anything the buttons cannot say. Answers save as you give them, and you can stop and come back.</p>
+<p>Each item is an entry, or several versions of one entry, that a reader wrote from a FRUS document. Answer against the whole document: the excerpt shown first is the part the judges were shown first (a long paragraph is cut at 1,500 characters, marked [...]), and the whole document opens under it, as the judges could open it. The note is for anything the buttons cannot say. Answers save as you give them, and you can stop and come back.</p>
 <details class="help"><summary>What the questions mean</summary><dl>
 <dt>Act: does the source record this act, event, condition, word or sign (C5)?</dt><dd>Partly: the source records part of what the line says happened.</dd>
 <dt>Date: does the source give this date for it (C6, C14)?</dt><dd>Looser: the source dates it less closely than the entry (a month for a day). Report: the source gives no day of its own and the entry takes the day of the report that tells it, as C6 directs.</dd>
@@ -85,8 +86,9 @@ const facts = f => `<div class="facts">
   ${f.names && f.names.length ? `<div><span>Names</span>${esc(f.names.join(", "))}</div>` : ""}
   <div class="ln">${esc(f.line)}</div></div>`;
 
-const src = p => `<div class="src"><b>${esc(p[0])} · <a href="https://history.state.gov/historicaldocuments/${esc(p[1])}" target="_blank" rel="noopener">the whole document</a></b>
-  ${p[2].map(x => `<blockquote>${esc(x)}</blockquote>`).join("")}</div>`;
+const src = p => `<div class="src"><b>${esc(p[0])} · <a href="https://history.state.gov/historicaldocuments/${esc(p[1])}" target="_blank" rel="noopener">at history.state.gov</a></b>
+  ${p[2].map(x => `<blockquote>${esc(x)}</blockquote>`).join("")}
+  ${p[3] && p[3].length ? `<details class="whole"><summary>The whole document (${p[3].length} paragraphs)</summary>${p[3].map(x => `<blockquote>${esc(x)}</blockquote>`).join("")}</details>` : ""}</div>`;
 
 function render() {
   document.getElementById("items").innerHTML = ITEMS.map((it, n) => {
