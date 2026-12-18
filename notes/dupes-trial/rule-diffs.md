@@ -424,10 +424,6 @@ Leads go at the end of your book-check file, under the headings of `notes/leads.
 
 *In:* 4. A unit told in two entries, or divided between them (C7).
 
-### The faults audits find most often: 12
-
-*In:* 12. Splitting out of a sitting a view, position or other item C7a keeps in it (C7a).
-
 ## `rules/briefs/auditor.md`
 
 ### The work: 1

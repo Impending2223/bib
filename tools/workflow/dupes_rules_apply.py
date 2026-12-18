@@ -117,8 +117,6 @@ def apply(R):
       "each unit the calendar tells that the source treats takes its cite; each unit it does not tell is told, in a new entry or fused into one already in, as C7a allows (C5 to C10). For each new entry: claim it in the ledger, then run `./bib dupes <id>` on it, alone, and compare it with every entry the list gives, before you write its `add`. Where one tells the unit, add to that one and release your claim (`./bib ledger drop`). `./bib patch-check` refuses an `add` on which `./bib dupes <id>` was not run."),
      ("3. Calling an event \"not found\"", "3. Calling a unit \"not found\""),
      ("4. Two acts in one entry (C7).", "4. A unit told in two entries, or divided between them (C7)."),
-     ("a list of kinds of event to look for.\n",
-      "a list of kinds of event to look for.\n12. Splitting out of a sitting a view, position or other item C7a keeps in it (C7a).\n"),
     ])
     ed("rules/briefs/auditor.md", [
      ("Each new entry: is the act on the page, dated as the page dates it, one act to an entry (C7),",
