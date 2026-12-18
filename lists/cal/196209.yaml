@@ -146,6 +146,12 @@ entries:
       - 1962-09-01T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1962-09-01.middle-east
+    when: Sept. 1
+    date: '1962-09-01'
+    thread: middle-east
+    c: Persia. An earthquake kills over 10,000 people.
+    n: '[[w.keesings-contemporary-archives]], 19645 (item A, editor''s note: the worst disaster before Skopje). To check: [[w.keesings-contemporary-archives]], 19008 B. Check: the place.'
   - id: cal.1962-09-02.press-and-broadcasting
     when: Sept. 2
     date: '1962-09-02'
@@ -1867,6 +1873,13 @@ entries:
     c: Zhu De 朱德 talks with others on the Party's history and the errors of Gao Gang 高岗 and others.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1849. See [[cal.1962-09-11.china-leadership-6]]. Made public: 2016. Names: Zhu De, Gao Gang.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc, name:gao-gang]
+  - id: cal.1962-09-13.italy
+    when: Sept. 13
+    date: '1962-09-13'
+    thread: italy
+    also: [communist-parties-abroad]
+    c: 'L''Unità prints the Theses for the party''s Tenth Congress: an "Italian road to socialism"; the autonomy of each party under the statements of 1957 and 1960; condemnation of the Albanian party; inter-party meetings with public confrontations; acceptance of Yugoslavia; condemnation of all deviations in the party.'
+    n: '[[w.watt-survey-of-international-affairs]], 315 and n.4 (L''Unità, Sept. 13, 1962; Documents, 1962, no. 165 (iii)). To check: L''Unità, Sept. 13, 1962. Check: the place.'
   - id: cal.1962-09-14.soviet-union
     when: Sept. 14
     date: '1962-09-14'
@@ -3200,6 +3213,15 @@ entries:
     c: Zhu De 朱德 talks with others on the Party's history and the errors of Gao Gang 高岗 and others.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1849. See [[cal.1962-09-11.china-leadership-6]]. Made public: 2016. Names: Zhu De, Gao Gang.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc, name:gao-gang]
+  - id: cal.1962-09-20.yugoslavia
+    when: Sept. 20
+    date: '1962-09-20'
+    place: belgrade
+    thread: yugoslavia
+    follows:
+      - cal.1960-12-02.yugoslavia
+    c: The constitutional commission submits its preliminary draft to a joint session of the Federal Assembly and the Federal Committee of the Socialist Alliance; the draft is then published for general discussion.
+    n: '[[w.keesings-contemporary-archives]], 19677 (item A). See [[cal.1960-12-02.yugoslavia]]. Check: the day of publication.'
   - id: cal.1962-09-21.middle-east-johnson-plan
     when: Sept. 21
     date: '1962-09-21'
@@ -6003,8 +6025,14 @@ entries:
     date: 1962-09
     thread: soviet-union-leadership
     also: [comecon, yugoslavia]
-    c: Yugoslavia. Brezhnev visits Tito; they stand together in an open car to the ovations of Belgrade, and hunt together.
-    n: '[[w.schattenberg-brezhnev]], 162 (n.367); [[w.qian-xiangli-lishi-de-bianju]], 332 (Brezhnev, as head of state, visits Yugoslavia officially Sept. 24–Oct. 4, 1962; he says Soviet policy toward Yugoslavia rests on the principles of Khrushchev''s Varna speech). Made public: [[w.qian-xiangli-lishi-de-bianju]], 332 (2008). To check: GARF, f. R-7523, op. 78, d. 127, l. 12 f. (cited by [[w.schattenberg-brezhnev]], 162 n.367). Names: Brezhnev, Tito. Check: the days.'
+    c: Yugoslavia. Brezhnev visits Tito; they stand together in an open car to the ovations of Belgrade, and hunt together.{1} Andropov, secretary of the Soviet Central Committee, accompanies Brezhnev and has long talks with Tito.{2}
+    n: '[[w.schattenberg-brezhnev]], 162 (n.367); [[w.qian-xiangli-lishi-de-bianju]], 332 (Brezhnev, as head of state, visits Yugoslavia officially Sept. 24–Oct. 4, 1962; he says Soviet policy toward Yugoslavia rests on the principles of Khrushchev''s Varna speech); [[w.keesings-contemporary-archives]], 19207 (item A). Made public: [[w.qian-xiangli-lishi-de-bianju]], 332 (2008). To check: GARF, f. R-7523, op. 78, d. 127, l. 12 f. (cited by [[w.schattenberg-brezhnev]], 162 n.367). Names: Brezhnev, Tito. Check: the days.'
+    src:
+      c: 79a6d654
+      rows:
+        - 'w.schattenberg-brezhnev 162: ?'
+        - 'w.qian-xiangli-lishi-de-bianju 332: ?'
+        - 'w.keesings-contemporary-archives 19207: 2'
     tags: [name:brezhnev-leonid, name:tito-josip-broz, polity:ussr, polity:yu, a:polity:yu, a:place:belgrade]
   - id: cal.1962-09-30.china-leadership
     when: Sept. 30
@@ -6554,3 +6582,11 @@ entries:
     c: W. E. B. Du Bois and his wife, Shirley Graham, visit China again, by Zhou Erfu's account.
     n: 'Zhou Erfu 周而复, "Heise de huoyan — dao Duboyisi boshi" 黑色的火焰——悼杜波依斯博士 ("The black flame: mourning Dr. Du Bois"), [[w.renmin-ribao]], [Sept. 11, 1963, 6](https://cn.govopendata.com/renminribao/1963/09/11/6/). The words: 一九六二年九月，他们夫妇两位又一次访问中国 (Sept. 11, 1963, 6). See [[cal.1963-09-11.china-propaganda-3]]. Names: Du Bois, Shirley Graham, Zhou Erfu. Check: the day of the arrival, the places and the length of the visit; the article gives only the month.'
     tags: [polity:prc, polity:us, name:w-e-b-du-bois, name:zhou-erfu, ok:fields-time, ok:fields-place, name:shirley-graham, a:polity:prc]
+  - id: cal.1962-09.yugoslavia
+    when: Sept., early fall (1962)
+    date: 1962-09
+    thread: yugoslavia
+    also: [trade]
+    c: Kennan passes Tito Kennedy's assurances that Most Favored Nation status for Yugoslavia will be continued without public debate.
+    n: '[[w.reeves-president-kennedy]], 632. Names: Kennan, Tito, Kennedy. Check: the day: Reeves says "the early fall of that year" after "the end of 1962".'
+    tags: [name:kennan-george-f, name:tito-josip-broz, name:kennedy-john-f, ok:fields-at]
