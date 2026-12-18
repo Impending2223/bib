@@ -517,3 +517,8 @@ The held file `inbox/held/2026-11-25-rerule-printed-c-sweep.yaml` is now in `inb
 - other-6 doubled cites: one "The order:" sentence dropped from cal.1963-10-01.china-leadership-13 (the one naming china-foreign-31, not in follows; the Oct. 2 cite is left to the r77 rebase); the doubled Nov. 1, 1964, 1 cite dropped from cal.1964-10-31.china-leadership-6 and -7.
 - Y21 back-pointers: See links added on cal.1960-08-31.thailand, cal.1960-09-13.laos-4 and cal.1960-10-30.laos.
 - Brown of WHO: left. The Dec. 16 and Dec. 20 lines show one WHO man at Saigon, but nothing shows him the Dr. Brown seen near Nong Khai on Dec. 18 (that lines own Check is open), so name:dr-brown is not put on them.
+## Done Dec. 18 (batch 2)
+
+- Done: the ten missing cards (Chapman, Coffin, Newsday 1965, Gray, six Eisenhower oral histories); the people rows for the Chen Yi nianpu names (27) and the Cuhk list (76 PRC rows, 14 foreign); the Hammarskjold Laos and UN rows and tags; the Townsend pair (kept as two acts, now linked).
+- Done: the eleven Feb. 1961 comparisons, each decided from the FRUS page. Combined away: cal.1961-02-16.middle-east-7 into middle-east-11, cal.1961-02-20.canada-22 into canada-14. New entry cal.1961-02-20.congo-15 (the Council sitting).
+- Left: bare-surname persons (Frans, Craw, Gardner, Ashton, Bapat, Dey, Cool, Too, Quentin-Baxter); quoted-pinyin foreign names (Okanse, Swai, Babu and others); the 13 "Leuam Insisiengmay fits no person" warnings; whether witness x.1972-10-23.douglas-oral-history-baker is the same interview as card OH-288.
