@@ -8,6 +8,9 @@ and prints the table.
     python3 tools/workflow/modeltrial_score.py marks      the self-marks against the verdicts: each run's entries with a
                                                           "Check" in their note and without, and the scoring versions'
                                                           entries by their score (1 = guess, 5 = sure)
+    python3 tools/workflow/modeltrial_score.py coverage   what each run, each reader with its audit, and each set of
+                                                          them gives together, against its cost: the cheapest way to
+                                                          sound entries for a share of the real acts (point 8)
     python3 tools/workflow/modeltrial_score.py scripts    the six marking scripts (notes/model-trial/ref/marks.tsv)
                                                           against the acts each run missed, by document
 
@@ -34,8 +37,16 @@ and prints the table.
    not by passage: a first measure.
 6. marks: a run's entry is marked where its note holds "Check" (C6 and the trial's first self-marking version ask for
    one on every doubt); its score is the number its book-check gives it under "## Scores" ("- ID: N").
+8. coverage (the owner's question of Dec. 18, 2026): a way of reading is a reader alone, or a reader and its audit
+   (the audit's patch, which keeps the reader's lines it did not strike), priced at what its agents cost in
+   notes/runs.tsv; a recipe is a set of ways of reading done apart on the same lists, at most one from each reader. A
+   recipe gives an act soundly where any of its ways has a sound version in the act (point 2), so a recipe of more
+   than one assumes a merger who keeps the sound version: an upper bound, and the merge is not priced. Shares are of
+   the real acts of the lists (point 3), and, as a second count, of the real acts on the search's documents (point 4).
+   Computed for the three lists (the ways read on all of them) and for list 5 alone (every way that read it).
 """
 import csv
+import itertools
 import glob
 import re
 import json
@@ -236,7 +247,104 @@ def scripts():
     print("  5 cites    faulty versions citing a marked document: %d of %d" % tuple(ftot))
 
 
+def costs():
+    """(reader, list, stage) -> dollars, from notes/runs.tsv."""
+    out = {}
+    with open(os.path.join(ref.ROOT, "notes", "runs.tsv"), newline="") as f:
+        for r in csv.DictReader(f, delimiter="\t"):
+            m = re.match(r"modeltrial-(\w+)-([258])-(reader|audit-\w+)$", r["run"])
+            d = re.search(r"dollars ([0-9.]+)", r["note"] or "")
+            if m and d:
+                out[m.groups()] = out.get(m.groups(), 0) + float(d.group(1))
+    return out
+
+
+def coverage():
+    versions, same, docs, _, _ = load()
+    with open(os.path.join(ref.REF, "search", "drawn.tsv"), newline="") as f:
+        drawn = {r["doc"] for r in csv.DictReader(f, delimiter="\t")}
+    real = defaultdict(set)
+    found = defaultdict(set)    # (run, list) -> acts
+    sound = defaultdict(set)    # (run, list) -> acts with a sound version by the run
+    on_drawn = set()
+    for g, part in acts(versions, same).items():
+        lst = g.split(".")[0]
+        for n, letters in enumerate(part):
+            vs = [versions[(g, x)] for x in letters]
+            if not any(v["ans"].get("act") in ("yes", "partly", "") for v in vs):
+                continue
+            act = (g, n)
+            real[lst].add(act)
+            for v in vs:
+                for r in v["runs"]:
+                    run, eid = r.split(":", 1)
+                    found[(run, lst)].add(act)
+                    if v["verdict"] == "sound":
+                        sound[(run, lst)].add(act)
+                    reader, stage = run.split("/")
+                    if drawn & set(docs.get((reader, stage, eid, lst), [])):
+                        on_drawn.add(act)
+    price = costs()
+    ways = defaultdict(dict)    # list -> way name -> (reader, cost, found, sound)
+    for (reader, lst, stage), c in price.items():
+        if stage != "reader" or reader == "search":
+            continue
+        ways[lst][reader] = (reader, c, found[(reader + "/reader", lst)], sound[(reader + "/reader", lst)])
+    for (reader, lst, stage), c in price.items():
+        if stage.startswith("audit-") and (reader, lst, "reader") in price:
+            ways[lst]["%s+%s" % (reader, stage[6:])] = (
+                reader, price[(reader, lst, "reader")] + c, found[("%s/%s" % (reader, stage), lst)],
+                sound[("%s/%s" % (reader, stage), lst)])
+
+    def frontier(lists, label):
+        names = sorted(set.intersection(*(set(ways[l]) for l in lists)))
+        fam = defaultdict(list)
+        for n in names:
+            fam[ways[lists[0]][n][0]].append(n)
+        total = sum(len(real[l]) for l in lists)
+        dtotal = sum(1 for l in lists for a in real[l] if a in on_drawn)
+        recs = []
+        for choice in itertools.product(*[[None] + fam[k] for k in sorted(fam)]):
+            pick = [c for c in choice if c]
+            if not pick:
+                continue
+            cost = sum(ways[l][n][1] for l in lists for n in pick)
+            f = sum(len(set().union(*[ways[l][n][2] for n in pick])) for l in lists)
+            sset = [set().union(*[ways[l][n][3] for n in pick]) for l in lists]
+            snd = sum(len(x) for x in sset)
+            dsnd = sum(1 for x in sset for a in x if a in on_drawn)
+            recs.append((cost, snd, f, dsnd, " + ".join(pick)))
+        recs.sort()
+        print("\n%s: %d real acts (%d on the search's documents); %d ways, %d recipes"
+              % (label, total, dtotal, len(names), len(recs)))
+        print("Each way alone:")
+        for r in sorted((r for r in recs if " + " not in r[4]), key=lambda r: r[0]):
+            print("  %-22s $%6.2f  sound %3.0f%%  found %3.0f%%  (search's documents: sound %3.0f%%)"
+                  % (r[4], r[0], 100.0 * r[1] / total, 100.0 * r[2] / total, 100.0 * r[3] / dtotal))
+        print("The cheapest recipe for each share of real acts with a sound entry:")
+        for t in (40, 50, 60, 70, 80, 90):
+            hit = [r for r in recs if 100.0 * r[1] / total >= t]
+            if hit:
+                r = min(hit)
+                print("  %d%%: $%6.2f  sound %3.0f%%  found %3.0f%%  (search's documents %3.0f%%)  %s"
+                      % (t, r[0], 100.0 * r[1] / total, 100.0 * r[2] / total, 100.0 * r[3] / dtotal, r[4]))
+            else:
+                print("  %d%%: no recipe" % t)
+        print("The frontier (no cheaper recipe gives as much):")
+        best = -1
+        for r in recs:
+            if r[1] > best:
+                best = r[1]
+                print("  $%6.2f  sound %3.0f%%  found %3.0f%%  (search's documents %3.0f%%)  %s"
+                      % (r[0], 100.0 * r[1] / total, 100.0 * r[2] / total, 100.0 * r[3] / dtotal, r[4]))
+
+    frontier(["2", "5", "8"], "The three lists")
+    frontier(["5"], "List 5 alone")
+
+
 def main(argv):
+    if argv[:1] == ["coverage"]:
+        return coverage()
     if argv[:1] == ["scripts"]:
         return scripts()
     if argv[:1] == ["marks"]:
