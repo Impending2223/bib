@@ -7419,9 +7419,11 @@ entries:
     date: '1962-10-23'
     place: washington
     thread: africa
-    c: 'Williams, Assistant Secretary for African Affairs, to Rusk: the U.S. should keep effective and public contact with nationalist leaders in the remaining African dependent territories.'
-    n: '[FRUS 1961–63, XXI, doc. 37](https://history.state.gov/historicaldocuments/frus1961-63v21/d37), n.1. Made public: FRUS 1961–63, XXI (1995). To check: the memorandum, printed as [FRUS 1961–63, XXI, doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v21/d360). Names: Williams, Rusk.'
-    tags: [name:williams-g-mennen, name:rusk-dean]
+    follows:
+      - cal.1962-10-23.africa-2
+    c: 'Williams, Assistant Secretary for African Affairs, to Rusk: the United States should keep effective, overt contact with the nationalist leaders of the remaining African dependent territories. Its present difficulties with Algeria''s new leaders stem in part from keeping, at France''s insistence, to covert contact with the independence movement. The recent decision not to receive Holden Roberto at USUN or the Department may push Roberto, who has kept aloof from the Communists, toward the MPLA, whose leaders admit to Communist connection; Neto, its new head, wants overt contact with the Embassy at Léopoldville. "Today''s terrorist is tomorrow''s statesman." He asks to discuss it with Rusk.'
+    n: '[FRUS 1961–63, XXI, doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v21/d360) (drafted by Mathews, Oct. 19; copies to Ball, McGhee and the Bureau of European Affairs; Department of State, Central Files, 770.00/10-2362). [FRUS 1961–63, XXI, doc. 37](https://history.state.gov/historicaldocuments/frus1961-63v21/d37), n.1. Made public: FRUS 1961–63, XXI (1995). The order: after [[cal.1962-10-23.africa-2]], [FRUS 1961–63, XXI, doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v21/d360) ("The recent decision that Holden Roberto should not be received at USUN or the Department has moved me to place before you once again the AF view"). Names: Williams, Rusk, Roberto, Neto.'
+    tags: [name:williams-g-mennen, name:rusk-dean, name:holden-roberto, name:agostinho-neto, ok:fields-place]
   - id: cal.1962-10-23.europe-and-the-alliance-federal-republic
     when: Oct. 23
     date: '1962-10-23'
@@ -7436,6 +7438,44 @@ entries:
     c: The North Rhine-Westphalian cabinet refuses to share in the cost of restructuring coal mining, so the Federal Government must bear it alone.
     n: '[[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.4. To check: *Kabinettsprotokolle NRW 1962–1966*, 151, as the note cites. See [[cal.1962-12-12.europe-and-the-alliance-federal-republic]].'
     tags: [polity:de]
+  - id: cal.1962-10-23.africa-2
+    when: By Oct. 23
+    date: '1962-10-23'
+    place:
+      - washington
+    thread: africa
+    c: The decision that Holden Roberto, leader of the UPA, should not be received at USUN or the Department.
+    n: '[FRUS 1961–63, XXI, doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v21/d360) (Williams to Rusk, Oct. 23: "The recent decision"). Made public: FRUS 1961–63, XXI (1995). See [[cal.1962-10-23.africa]]. Names: Roberto. Check: the day; who decided.'
+    tags: [name:holden-roberto]
+  - id: cal.1962-10-23.africa-3
+    when: By Oct. 23
+    date: '1962-10-23'
+    thread: africa
+    c: Agostinho Neto newly chosen head of the MPLA.
+    n: '[FRUS 1961–63, XXI, doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v21/d360) (Williams to Rusk, Oct. 23: "The newly chosen head of that group"). See [[cal.1962-10-23.africa]]. Names: Neto. Check: the day and the place.'
+    tags: [name:agostinho-neto]
+  - id: cal.1962-10-23.africa-4
+    when: By Oct. 23
+    date: '1962-10-23'
+    thread: africa
+    follows:
+      - cal.1962-10-23.africa-3
+    c: Neto lets it be known that he would like overt contact with the U.S. Embassy at Léopoldville.
+    n: '[FRUS 1961–63, XXI, doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v21/d360) (Williams to Rusk, Oct. 23: "has recently let it be known"). Made public: FRUS 1961–63, XXI (1995). See [[cal.1962-10-23.africa-3]]. Names: Neto. Check: the day and how it was made known.'
+    tags: [name:agostinho-neto, ok:fields-place]
+  - id: cal.1962-10-23.africa-5
+    when: By Oct. 23
+    date: '1962-10-23'
+    thread: africa
+    c: The Portuguese tell the United States that Holden Roberto is a terrorist.
+    n: '[FRUS 1961–63, XXI, doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v21/d360) (Williams to Rusk, Oct. 23: "The Portuguese, of course, tell us that Roberto is a terrorist"). Made public: FRUS 1961–63, XXI (1995). Names: Roberto. Check: the days and the places.'
+    tags: [name:holden-roberto]
+  - id: cal.1962-10-23.africa-algeria-morocco
+    when: By Oct. 23
+    date: '1962-10-23'
+    thread: africa-algeria-morocco
+    c: The United States has difficulties with the leaders of Algeria's new Government.
+    n: '[FRUS 1961–63, XXI, doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v21/d360) (Williams to Rusk, Oct. 23: "The difficulties which we are now having"). Made public: FRUS 1961–63, XXI (1995). See [[cal.1962-10-23.africa]]. Check: the days; what the difficulties are.'
   - id: cal.1962-10-24.missile-crisis
     when: Oct. 24
     date: '1962-10-24'

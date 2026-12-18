@@ -2469,3 +2469,11 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Jackson, *Allen Welsh Dulles as DCI*, III, 146 ("the White House ... may also have had a copy" of Murphy's manuscript: Jackson does not say it did; Kaplan, 191 n.72, Ewell's memorandum of Sept. 14, 1961, Taylor Papers; the Bay of Pigs files at the Kennedy Library); III, 125-26 (Cabell's memorandum, FRUS X, doc. 108, cited; the copy in Dulles's personal file named in n.76 not read); III, 148-152 (notes 1-75) and Appendix B, 155-160 unread; the cites at III, 115-124 and IV, 80-83, 86-87 not re-checked; Drea p. 446 n.74 on its image.
 - Jackson IV, 78 calls Carter "the new DDCI" in the talks after McCone's request of "shortly after" Nov. 29, 1961; Carter became DDCI in 1962 (from memory, not a fact): the Executive roster and the PFIAB and CIA records; if so `cal.1961-11.intelligence-2` and `-3` move.
 - The Romanian transcripts (Cold War International History Project Digital Archive, document 122559): digitalarchive.umd.edu answered 403 and digitalarchive.wilsoncenter.org a proxy 502; the Checks on the Ceausescu entries of Dec. 1965-Jan. 1966 (Apostol's and Czesak's full names, the Polish emissary to Hanoi, the DRV's ambassador) stand unsettled (small-online-checks).
+
+### Dec. 18, 2026 run, merged Dec. 18 (frus-1961-01-residue; notes/book-checks/frus-1961-01-residue.md, audit-2026-12-17-frus-1961-01-residue.md)
+- UN doc. A/4711 (Mar. 20, 1961): pars. 36-42 (the events of Feb. 7, 9 and 10), sections III-VI, the annexes and the front matter, unread; the audit entered only pars. 1-35 and 43-48.
+- 106 Cong. Rec. 11112-11191 (the debate of May 26, 1960) unread.
+- FRUS 1961-63, XXV, doc. 78: the "subsequently adopted many recommendations" (DIA, Aug. 1961), a lead with no day.
+- FRUS XIV, docs. 176 and 187 n.2: Kennedy's letters of Oct. 13, 1961 to Adenauer and de Gaulle and de Gaulle's reply of Oct. 21, for the October 1961 reader.
+- The archival telegrams cited with no copy (Ankara 788, 789, 805, 965; Paris 28 and 31; McGhee to Williams, Nov. 5, 1962; UN doc. A/4690): registered as witnesses, not held.
+- Question for the owner (the audit's): the tree gives the X-XII microfiche supplement's "Made public" year as 1998 in 69 entries and 2021 in 24 (doc. 236 among them); no rule or table settles it.
