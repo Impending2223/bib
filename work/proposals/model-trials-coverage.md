@@ -77,3 +77,43 @@ If the marked documents give clearly more new sound acts than the control, the s
 2. Run a test of merging two separate readers' patches (one Sonnet and one Haiku, on list 5), to price the merge and see whether the merger keeps the sound version? Its cost depends on the merger's model. My estimate is under $10 with Sonnet.
 
 The default, under S2, is to wait for the owner on both: each spends money.
+
+## Results of the tests of Dec. 18, 2026
+
+You answered both questions above "Both. Immediate.", and then asked for a full test from reading to merged calendar. All three are done, and every new entry has been judged by Sonnet, as in the second round. The figures below come from `python3 tools/workflow/modeltrial_score.py coverage`, saved in `notes/model-trial/coverage-e2e-2026-12-18.txt`, and from `python3 tools/workflow/modeltrial_folds.py`. The new runs found more acts, so the real acts on the three lists rose from 965 to 1,026, and every share given earlier in this file is now a few points lower. For example, sm1 alone was 49% and is now 46%.
+
+### The two ways from reading to merged calendar
+
+One way is the house's present way: one Sonnet reader, an Opus audit, then the merge. The other is two separate readers, one Sonnet and one Haiku, with no audit, then the merge. Both were merged under your revised merger brief and rules. Over the three lists:
+
+| | Cost | Real acts with a sound entry |
+|---|---|---|
+| One reader with an audit, as given to the merger | $36.33 | 49% |
+| The same, merged | $38.01 | 48% |
+| Two readers, no audit, as given to the merger | $19.16 | 51% |
+| The same, merged | $25.65 | 47% |
+
+The merge of one audited patch cost $1.68 for the three lists. The merge of two patches cost $6.49. Even so, the two readers' way is about a third cheaper for the same share of sound entries.
+
+The two readers' way loses about four points in the merge. Almost all of that is acts that the merger folded into another entry. Of the 36 acts the two readers had and the merged calendars do not, 32 still have the dropped entry's id in the merged patch, kept there by `./bib combine`. The merger judged the Haiku reader's entry to tell the same act as the Sonnet reader's and added what only the Haiku entry had to the kept line. The scoring counts such an act as missing, because the judges ruled it a separate act. So the merged figure of 47% understates what the calendar tells, and the true figure lies somewhere between 47% and 51%. Whether those folds are right under your new rules on joining is a judgment I cannot make by script.
+
+Two faults in my own setup made the two-reader merges cost a little more than they should. I have fixed the first. The merger had to put the shared ledger of claimed ids right, and it had to remove people rows that both readers had added. The README of the trial describes both.
+
+### The "names" script
+
+The documents the "names" script marked for the Sonnet reader sm1 went to one lean Sonnet reader, told to enter only what sm1's patch lacked. An equal number of unmarked documents went to another as a control. The marked documents gave 6% of the three lists' real acts as new sound entries, for $2.34. The control gave 3%, for $1.63. Per dollar the marked documents gave about 40% more, but they were also about 1.4 times as long as the control's, so most of the gain may be length alone. It is a small gain either way. sm1 plus this reader reaches 52% for $17.19. That is the cheapest way to 50% in the trial.
+
+### The lean agent
+
+The lean agent type did not make a reader cheaper, as reported before. It may have made one better. The lean Haiku reader reached 28% on the three lists, against 19% to 23% for the four ordinary Haiku readers, at about the same cost. The lean Sonnet reader on list 5 reached 50%, against 38% to 48% for the ordinary Sonnet readers there. These are single runs, so the gain may be chance.
+
+### Haiku in pieces
+
+You scrapped it. Its pieces did not stay under the 100,000-token price step: their context filled with rules, guides and `./bib` output, not with documents.
+
+## For the owner, after the tests
+
+1. Should the house read with two separate readers and no audit, in place of one reader with an Opus audit? On this trial it costs about a third less for the same share of sound entries. The audit may still catch faults the judges do not see, such as bad ids, links or claim maps.
+2. Are the merger's folds right? On the two-reader merges it folded 32 acts the judges call separate into another entry's line. A sample of them could be put to you as questionnaire items.
+
+The default, under S2, is to change nothing until you rule.
