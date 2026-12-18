@@ -1131,8 +1131,13 @@ entries:
     date: '1963-07-04'
     thread: west-germany
     part_of: cal.1963-07-04.europe-and-the-alliance-federal-republic
-    c: The Franco-German Youth Organization is created.
-    n: '[[w.granieri-ambivalent-alliance]], 178. Check: the day, the instrument and the signers.'
+    c: The Franco-German Youth Organization is created.{1} By the agreement the two governments name the Secretary-General, his deputy and the directors for five years.{2}
+    n: '[[w.granieri-ambivalent-alliance]], 178; [[w.kabinettsprotokolle-1963]], [94th session, Oct. 9, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d1343d42-3864-4ab4-be6f-c0dfdeb417b2) (n.15). Check: the day, the instrument and the signers. Check: the *Kabinettsprotokolle* date the agreement July 5, 1963 ([[w.kabinettsprotokolle-1963]], 94th session, TOP A and n.15).'
+    src:
+      c: 2133de80
+      rows:
+        - 'w.granieri-ambivalent-alliance 178: 1'
+        - 'https://kabinettsprotokolle.bundesarchiv.de/protokoll/d1343d42-3864-4ab4-be6f-c0dfdeb417b2: 2'
     tags: [polity:de]
   - id: cal.1963-07-04.europe-and-the-alliance-federal-republic-6
     when: July 4
@@ -5635,6 +5640,13 @@ entries:
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1881. The words: 晚十时，离京去北戴河 (1881). Made public: [[w.zhu-de-nianpu-xinbian]], III, 1881 (2016; marking not seen). Names: Zhu De.'
     tags: [polity:prc, name:zhu-de, a:place:peking, a:place:beidaihe]
     time_zone: Asia/Shanghai
+  - id: cal.1963-07-23.west-germany
+    when: July 23
+    date: '1963-07-23'
+    thread: west-germany
+    c: Kennedy writes Adenauer that the test-ban negotiations at Moscow are about to end.
+    n: '[[w.granieri-ambivalent-alliance]], 180, n.86 (the letter of July 23, *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 776–777). To check: *AAP* 1963, 776–777. Names: Kennedy, Adenauer. Check: the place.'
+    tags: [polity:us, polity:de, name:kennedy-john-f, name:adenauer-konrad, ok:fields-place]
   - id: cal.1963-07-24.opinion-5
     when: July 24
     date: '1963-07-24'
@@ -5866,6 +5878,15 @@ entries:
     c: Chen Yun 陈云 goes from Suzhou 苏州 to Qingdao 青岛.
     n: '[[w.chen-yun-nianpu-xiuding]], III, 141. Made public: [[w.chen-yun-nianpu-xiuding]], III, 141 (2015; marking not seen). Names: Chen Yun.'
     tags: [polity:prc, name:chen-yun, a:place:suzhou, a:place:qingdao]
+  - id: cal.1963-07-24.west-germany
+    when: July 24
+    date: '1963-07-24'
+    thread: west-germany
+    follows:
+      - cal.1963-07-23.west-germany
+    c: Adenauer answers Kennedy's letter of July 23 on the end of the test-ban talks, cautiously.
+    n: '[[w.granieri-ambivalent-alliance]], 180, n.86 (*AAP* 1963, 776–777). To check: *AAP* 1963, 776–777. See [[cal.1963-07-23.west-germany]]. Names: Adenauer, Kennedy. Check: the place.'
+    tags: [polity:de, polity:us, name:adenauer-konrad, name:kennedy-john-f]
   - id: cal.1963-07-25.testing
     when: July 25
     date: '1963-07-25'
@@ -6144,15 +6165,9 @@ entries:
     date: '1963-07-25'
     thread: west-germany
     c: Selbach, of the Chancellor's Office, writes Adenauer a paper on the legal forms and the timing of the change of Chancellor and the re-forming of the government.
-    n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.1 (the editors cite the paper, file B 136/4626). See [[cal.1962-12-14.europe-and-the-alliance-federal-republic-2]]. Check: the paper''s content, which the editors do not give.'
-    tags: [polity:de]
-  - id: cal.1963-07-25.europe-and-the-alliance-federal-republic-2
-    when: July 25
-    date: '1963-07-25'
-    thread: west-germany
-    c: Selbach submits to Adenauer a paper on the legal forms and timing of the coming change of Chancellor and the Cabinet reshuffle that goes with it.
-    n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.1. To check: the paper, B 136/4626, as the note cites. See [[cal.1963-10-02.europe-and-the-alliance-federal-republic]].'
+    n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.1 (the editors cite the paper, file B 136/4626). See [[cal.1962-12-14.europe-and-the-alliance-federal-republic-2]], [[cal.1963-10-02.europe-and-the-alliance-federal-republic]]. Check: the paper''s content, which the editors do not give.'
     tags: [polity:de, name:adenauer-konrad]
+    aliases: [cal.1963-07-25.europe-and-the-alliance-federal-republic-2]
   - id: cal.1963-07-26.testing
     when: July 26
     date: '1963-07-26'
@@ -6856,6 +6871,22 @@ entries:
     c: West Germany has not paid the reparations it was to pay the Soviet Union, with U.S. support, by Khrushchev's word to Harriman.
     n: '[FRUS 1961–63, XV: Berlin Crisis, 1962–1963, doc. 201](https://history.state.gov/historicaldocuments/frus1961-63v15/d201), 544 (Harriman''s telegram 365 from Moscow, July 27, 1963, noon, on the meeting of July 26; Secret, Eyes Only; Khrushchev: West Germany "had been supposed pay reparations to USSR, but had not paid with US support"). Made public: FRUS 1961–63, XV (1994). See [[cal.1963-07-26.china-nuclear-diplomacy]]. Names: Khrushchev, Harriman. Check: the sum and the agreement it rests on, which the record does not give; the record gives no day, so by July 26.'
     tags: [polity:ussr, polity:de, polity:us, name:khrushchev-nikita-s, name:harriman-w-averell, ok:fields-place, a:polity:de, a:polity:ussr]
+  - id: cal.1963-07-26.west-germany
+    when: July 26
+    date: '1963-07-26'
+    place: bonn
+    thread: west-germany
+    also: [testing]
+    c: Carstens, State Secretary of the Foreign Office, writes the embassy in Washington and other missions on the test-ban treaty.
+    n: '[[w.granieri-ambivalent-alliance]], 181, n.89 (Carstens to Washington et al., July 26, *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 789–92; cited for Schröder''s legal objections and his search for Anglo-American declarations that would let Bonn sign). To check: *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 789–92. Names: Carstens. Check: what he wrote.'
+    tags: [polity:de, name:carstens-karl]
+  - id: cal.1963-07-26.west-germany-2
+    when: July 26
+    date: '1963-07-26'
+    thread: west-germany
+    c: Guido Hertel, President of the Federal Audit Office and Federal Commissioner for Efficiency in Administration, dies.
+    n: '[[w.kabinettsprotokolle-1963]], 94th session ([Oct. 9, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d1343d42-3864-4ab4-be6f-c0dfdeb417b2)), n.12. See [[cal.1963-10-09.west-germany-16]]. Names: Hertel.'
+    tags: [polity:de, name:guido-hertel]
   - id: cal.1963-07-27.vietnam-hanoi
     when: July 27
     date: '1963-07-27'
@@ -6985,6 +7016,23 @@ entries:
       - 1963-07-27T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1963-07-27.west-germany
+    when: July 27
+    date: '1963-07-27'
+    thread: west-germany
+    also: [testing]
+    c: 'Krone in his diary on the test-ban treaty: "Through this agreement, Ulbricht gets a place at the table."'
+    n: '[[w.granieri-ambivalent-alliance]], 180, n.86 (Krone, *Aufzeichnungen*, 176, July 27). To check: Krone, *Aufzeichnungen*, 176. Names: Krone, Ulbricht. Check: the place.'
+    tags: [polity:de, name:krone-heinrich, name:ulbricht-walter]
+  - id: cal.1963-07-27.west-germany-2
+    when: July 27
+    date: '1963-07-27'
+    place: washington
+    thread: west-germany
+    also: [testing]
+    c: Lilienfeld, at the embassy in Washington, reports to Schröder on the test-ban treaty.
+    n: '[[w.granieri-ambivalent-alliance]], 181, n.88 (*Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 802–04; cited for Kennedy''s and Rusk''s statements that signing implies no recognition). To check: *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 802–04. Names: Lilienfeld, Schröder. Check: what he reported.'
+    tags: [polity:de, name:lilienfeld-georg-von, name:schroder-gerhard]
   - id: cal.1963-07-28.opinion-5
     when: July 28
     date: '1963-07-28'
@@ -7143,6 +7191,13 @@ entries:
     c: A ten-man Nationalist team is landed on the mainland, and every man is a casualty. By Chinese Communist radio, as Chiang Ching-kuo gives it to Kennedy, 3,000 troops are mobilized against it.
     n: '[FRUS 1961–63, XXII: Northeast Asia, doc. 186](https://history.state.gov/historicaldocuments/frus1961-63v22/d186), 388 (¶5; Chiang Ching-kuo to Kennedy, Sept. 11: "on July 28 of this year, a ten-man team was landed and suffered 100 percent casualties"; Top Secret; drafted by Popple, approved in the White House Sept. 20; Kennedy Library, National Security Files, Countries Series, China). To check: the Chinese Communist broadcasts (not named). See [[cal.1963-06-27.china]]. Names: Chiang Ching-kuo, Kennedy. Check: the place of the landing, which the record does not give; whether this is the team of ten sent to Zhongshan County ([[cal.1963-07.china-5]]).'
     tags: [polity:roc, polity:prc, name:chiang-ching-kuo, name:kennedy-john-f, ok:fields-place]
+  - id: cal.1963-07-28.west-germany
+    when: July 28
+    date: '1963-07-28'
+    thread: west-germany
+    c: 'Brentano writes Adenauer against the test-ban treaty. Granieri gives the arguments of this letter and of that to Schröder of July 30 together: the Cabinet to reject the treaty and work "as closely as possible with the French"; a German signature needless, Adenauer having renounced ABC weapons in 1954; no giving up the non-recognition of the GDR.'
+    n: '[[w.granieri-ambivalent-alliance]], 181, text and n.91 (Brentano to Adenauer, July 28, 1963, *AAP* 1963, 806–808; Granieri puts the urging "the cabinet" and gives the two letters in the note). To check: *AAP* 1963, 806–808, which letter carries which argument. Names: Brentano, Adenauer, Schröder. Check: the place; which letter carries which argument.'
+    tags: [polity:de, name:brentano-heinrich-von, name:adenauer-konrad, name:schroder-gerhard]
   - id: cal.1963-07-29.economy
     when: July 29
     date: '1963-07-29'
@@ -7342,6 +7397,22 @@ entries:
     c: The law to promote rationalization in coal mining is promulgated.
     n: '[[w.kabinettsprotokolle-1962]], 57th session ([Dec. 12, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/e656e7d5-d88d-43ff-9060-1897a35a9dd8)), n.9 (BGBl. I 549; BR-Drs. 51/63, BT-Drs. IV/1080). See [[cal.1962-12-12.europe-and-the-alliance-federal-republic]].'
     tags: [polity:de]
+  - id: cal.1963-07-29.west-germany
+    when: July 29
+    date: '1963-07-29'
+    thread: west-germany
+    also: [testing]
+    c: Schröder writes Rusk on the test-ban treaty.
+    n: '[[w.granieri-ambivalent-alliance]], 181, n.89 (*Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 809–10; cited for Schröder''s search for Anglo-American declarations that would let Bonn sign). To check: *Akten zur Auswärtigen Politik der Bundesrepublik Deutschland* 1963, 809–10. Names: Schröder, Rusk. Check: what he wrote; the place.'
+    tags: [polity:de, polity:us, name:schroder-gerhard, name:rusk-dean]
+  - id: cal.1963-07-29.west-germany-2
+    when: July 29
+    date: '1963-07-29'
+    thread: west-germany
+    also: [testing]
+    c: 'Krone in his diary, shortly after the treaty is made public: whatever his legal concerns, "Schröder has already said yes."'
+    n: '[[w.granieri-ambivalent-alliance]], 181, n.89 (Krone, *Aufzeichnungen*, 177, July 29 and 31). To check: *Aufzeichnungen*, 177. Names: Krone, Schröder. Check: the day, July 29 or 31.'
+    tags: [polity:de, name:krone-heinrich, name:schroder-gerhard]
   - id: cal.1963-07-30.defense
     when: July 30
     date: '1963-07-30'
@@ -7496,15 +7567,18 @@ entries:
     date: '1963-07-30'
     thread: west-germany
     c: The Justice Ministry writes the Chancellor's Office on the form of the change of government, setting out among the possible ways a resignation request that depends on the election of the successor.
-    n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.1 (the editors: the Justice Ministry''s letter, unlike the Interior Ministry''s, presents a "bedingtes Rücktrittsgesuch" as possible). See [[cal.1963-07-25.europe-and-the-alliance-federal-republic]]. Check: the letter''s other content.'
+    n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.1 (the editors: the Justice Ministry''s letter, unlike the Interior Ministry''s, presents a "bedingtes Rücktrittsgesuch" as possible). See [[cal.1963-07-25.europe-and-the-alliance-federal-republic]], [[cal.1963-10-02.europe-and-the-alliance-federal-republic]]. Check: the letter''s other content.'
     tags: [polity:de]
-  - id: cal.1963-07-30.europe-and-the-alliance-federal-republic-2
+    aliases: [cal.1963-07-30.europe-and-the-alliance-federal-republic-2]
+  - id: cal.1963-07-30.west-germany
     when: July 30
     date: '1963-07-30'
     thread: west-germany
-    c: The Justice Ministry writes the Chancellery on the change of Chancellor. Unlike the Interior Ministry, it sets out among the possibilities a conditional resignation, dependent on the election of the successor.
-    n: '[[w.kabinettsprotokolle-1963]], 93rd session ([Oct. 2, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a19c310b-d7f1-4fa9-8116-674b2b50d339)), n.1. See [[cal.1963-10-02.europe-and-the-alliance-federal-republic]].'
-    tags: [polity:de]
+    follows:
+      - cal.1963-07-28.west-germany
+    c: Brentano writes Schröder against the test-ban treaty; by Granieri he urges the Cabinet to reject it and to work "as closely as possible with the French".
+    n: '[[w.granieri-ambivalent-alliance]], 181, text and n.91 (Brentano to Schröder, July 30, 1963, Bundesarchiv, Nachlass Brentano 239/180, 19–21). To check: the letter. See [[cal.1963-07-28.west-germany]]. Names: Brentano, Schröder. Check: the place; which letter carries which argument.'
+    tags: [polity:de, name:brentano-heinrich-von, name:schroder-gerhard]
   - id: cal.1963-07-31.opinion-5
     when: July 31
     date: '1963-07-31'
@@ -8597,3 +8671,46 @@ entries:
     c: Deputy Sander and others move in the Bundestag to raise the sugar-beet minimum price (BT-Drs. IV/1416).
     n: '[[w.kabinettsprotokolle-1963]], 96th session ([Oct. 23, 1963](https://kabinettsprotokolle.bundesarchiv.de/protokoll/ec09616f-c6a0-403c-ad66-09ff2723f585)), n.9. See [[cal.1963-10-23.europe-and-the-alliance-federal-republic-12]]. To check: BT-Drs. IV/1416, for the day.'
     tags: [polity:de]
+  - id: cal.1963-07.west-germany
+    when: July, after the 25th
+    date: 1963-07
+    at: after 1963-07-25
+    thread: west-germany
+    also: [testing]
+    c: The test-ban agreement announced on July 25 surprises Bonn. Its broad accession clause would let the GDR sign as a separate state; fearing legal recognition of the East German regime, the Federal government hesitates to endorse the treaty.
+    n: '[[w.granieri-ambivalent-alliance]], 180. Check: the day.'
+    tags: [polity:de, polity:ddr, ok:fields-place]
+  - id: cal.1963-07-31.west-germany
+    when: July 31
+    date: '1963-07-31'
+    thread: west-germany
+    also: [testing]
+    c: 'Adenauer, de Gaulle having refused to sign the test ban: "French help ... absolutely indispensable for us in the coming twelve months."'
+    n: '[[w.granieri-ambivalent-alliance]], 181, n.90 (Osterheld I, 243, July 31, with Osterheld''s papers of Aug. 6 and 15). To check: Osterheld I, 243. Names: Adenauer, de Gaulle. Check: the day, which n.90 gives with two later papers; to whom.'
+    tags: [polity:de, name:adenauer-konrad, name:de-gaulle-charles]
+  - id: cal.1963-07-31.west-germany-2
+    when: July 31
+    date: '1963-07-31'
+    thread: west-germany
+    also: [testing]
+    c: Krone notes in his diary on the test ban.
+    n: '[[w.granieri-ambivalent-alliance]], 181, n.92 (Krone, *Aufzeichnungen*, 177–78, the notes of July 31, Aug. 5 and 6, cited together for his judgment that signing cannot be avoided and his call to "activate" relations with France). To check: *Aufzeichnungen*, 177. Names: Krone. Check: what this day''s note says.'
+    tags: [polity:de, name:krone-heinrich]
+  - id: cal.1963-07.west-germany-2
+    when: July, after the 25th
+    date: 1963-07
+    at: after 1963-07-25
+    thread: west-germany
+    also: [testing]
+    c: Strauss compares the test-ban treaty to Versailles.
+    n: '[[w.granieri-ambivalent-alliance]], 181. Names: Strauss. Check: the day, which Granieri does not give (Krone''s like comparison is of Aug. 6); where; to whom.'
+    tags: [polity:de, name:strauss-franz-josef, ok:fields-place]
+  - id: cal.1963-07.west-germany-3
+    when: July, after the 25th
+    date: 1963-07
+    at: after 1963-07-25
+    thread: west-germany
+    also: [testing]
+    c: Bundy angrily calls it "unthinkable" that the Federal Republic might not sign the test-ban treaty.
+    n: '[[w.granieri-ambivalent-alliance]], 180. Names: Bundy. Check: the day, which Granieri does not give (between the announcement of July 25 and the signing of Aug. 19); to whom.'
+    tags: [polity:us, polity:de, name:bundy-mcgeorge]
