@@ -28,3 +28,19 @@ def test_diff_names_rule_marks_clauses_and_has_no_code_block():
 
 def test_unchanged_file_gives_nothing():
     assert rulediff.diff_file(OLD, OLD, "rules/x.md") == []
+
+
+def test_rewrite_is_shown_whole_now_and_proposed():
+    old = "# R\n\n**C3 [1111]. Old.** One. Two. Three. Four.\n"
+    new = "# R\n\n**C3 [1111]. New.** Five. Six.\n- *A*: seven.\n- *B*: eight.\n"
+    out = "\n".join(rulediff.diff_file(old, new, "rules/x.md"))
+    assert "*Now:*" in out and "*Proposed:*" in out
+    assert "- *A*: seven.\n- *B*: eight." in out
+    assert "*Out:*" not in out
+
+
+def test_heading_inside_a_rule_names_only_the_rule():
+    old = "**C9 [2222]. Rule.** Only:\n- *X*: x.\n\nNothing else. Fine.\n"
+    new = "**C9 [2222]. Rule.** Only:\n- *X*: x.\n\nNothing else. Fine. Added.\n"
+    out = rulediff.diff_file(old, new, "rules/x.md")
+    assert "### C9 [2222], Rule" in out

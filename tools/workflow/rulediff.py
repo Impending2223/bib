@@ -6,9 +6,11 @@ Each PATH (e.g. rules/content.md) is read under OLD_ROOT and under NEW_ROOT. A r
 changed paragraph is cut at its sentences and compared sentence by sentence. Each sentence is printed as a paragraph of
 its own: one taken out as "*Out:* ~~...~~", one put in as "*In:* ...", one that stands as it is, for context, plain; "…"
 marks the parts of the paragraph left out. Headings name the file, then the rule (C1 [c6d6], its title) or the list
-item and the section it sits in.
+item and the section it sits in. Where a change rewrites most of what it touches (fewer than half its sentences stand),
+a sentence diff is a muddle: the text is shown whole instead, "*Now:*" and then "*Proposed:*".
 
 STYLE 1 (Dec. 17, 2026): written for the owner, who asked that the diffs wrap ("I hate horizontal scrolling").
+STYLE 2 (Dec. 17, 2026): a rewrite shown whole, Now and Proposed; a heading inside a rule names only the rule.
 """
 import difflib
 import os
@@ -47,8 +49,10 @@ def label(lines, k):
         if rule and section:
             break
     m = ITEM.match(line)
-    item = (m.group(1) or m.group(2)) if m else line[:40]
+    item = (m.group(1) or m.group(2)) if m else None
     where = rule or section
+    if item is None:
+        return where or line[:40]
     return f"{where}: {item}" if where else item
 
 
@@ -91,21 +95,68 @@ def show(old, new, context=1):
     return out
 
 
+def rewritten(old, new):
+    """Fewer than half the sentences of the longer side stand?"""
+    same = sum(size for _, _, size in difflib.SequenceMatcher(a=old, b=new, autojunk=False).get_matching_blocks())
+    return same * 2 < max(len(old), len(new))
+
+
+def blocks(lines):
+    """Lines -> [(key, lines)]: a rule (key "C7") runs from its first line to the next rule or heading; a heading
+    starts a block of its own (key: the heading), which holds what follows it up to the next rule or heading."""
+    out, key, cur = [], None, []
+    for line in lines:
+        m = RULE.match(line)
+        if m or line.startswith("#"):
+            if cur:
+                out.append((key, cur))
+            key, cur = (m.group(1).split()[0] if m else line), [line]
+        else:
+            cur.append(line)
+    if cur:
+        out.append((key, cur))
+    return out
+
+
+def show_block(old, new, title):
+    """One block changed -> its heading and the change: whole (Now, Proposed) where it is rewritten, else sentence
+    by sentence."""
+    a = [s for p in old if p.strip() for s in sentences(p)]
+    b = [s for p in new if p.strip() for s in sentences(p)]
+    out = [f"### {title}", ""]
+    if a and b and rewritten(a, b):
+        out += ["*Now:*", ""] + [x for p in old if p.strip() for x in (p, "")]
+        out += ["*Proposed:*", ""]
+        pars = [p for p in new if p.strip()]
+        for k, p in enumerate(pars):
+            nxt = pars[k + 1] if k + 1 < len(pars) else ""
+            out += [p] + ([] if p.startswith("- ") and nxt.startswith("- ") else [""])
+        return out
+    for para in show(a, b):
+        out += [para, ""]
+    return out
+
+
 def diff_file(old_text, new_text, path):
-    old, new = old_text.split("\n"), new_text.split("\n")
-    out = [f"## `{path}`", ""]
-    changed = False
-    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(a=old, b=new, autojunk=False).get_opcodes():
-        if tag == "equal":
-            continue
-        changed = True
-        title = label(old, i1) if i2 > i1 else label(new, j1)
-        a = [s for p in old[i1:i2] if p.strip() for s in sentences(p)]
-        b = [s for p in new[j1:j2] if p.strip() for s in sentences(p)]
-        out += [f"### {title}", ""]
-        for para in show(a, b):
-            out += [para, ""]
-    return out if changed else []
+    old, new = blocks(old_text.split("\n")), blocks(new_text.split("\n"))
+    out = []
+    keys = difflib.SequenceMatcher(a=[k for k, _ in old], b=[k for k, _ in new], autojunk=False)
+    for tag, i1, i2, j1, j2 in keys.get_opcodes():
+        pairs = list(zip(old[i1:i2], new[j1:j2])) if tag in ("equal", "replace") and i2 - i1 == j2 - j1 else \
+            [((None, sum((l for _, l in old[i1:i2]), [])), (None, sum((l for _, l in new[j1:j2]), [])))]
+        for (ok, ol), (nk, nl) in pairs:
+            if ol == nl:
+                continue
+            first = (ol or nl)[0]
+            m = RULE.match(first)
+            if m:
+                out += show_block(ol, nl, f"{m.group(1)}, {m.group(2)}")
+                continue
+            for t, x1, x2, y1, y2 in difflib.SequenceMatcher(a=ol, b=nl, autojunk=False).get_opcodes():
+                if t != "equal":
+                    title = label(ol, x1) if x2 > x1 else label(nl, y1)
+                    out += show_block(ol[x1:x2], nl[y1:y2], title)
+    return [f"## `{path}`", ""] + out if out else []
 
 
 def main(argv):
