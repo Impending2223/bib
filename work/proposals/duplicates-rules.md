@@ -1,6 +1,6 @@
 # Duplicates: rule proposals from the trial
 
-Asked for by the owner on Dec. 17, 2026 ("Can you give me the rule revision proposals now?", `rules/owner-words/2026-12.md`), after the duplicate trials on FRUS March 1961 (`notes/dupes-trial/README.md`). Nothing here changes a rule until the owner rules. Each proposal is drawn from the owner's rulings on 148 pairs of the trial (`notes/dupes-trial/owner/answers.tsv`, `quest-answers.tsv`), and from the points on which the judges found the rules hard to apply. The wording is the session's; the owner has not yet seen or approved any of it. Each proposal stands alone, and the owner can take any of them and leave the rest.
+Asked for by the owner on Dec. 17, 2026 ("Can you give me the rule revision proposals now?", `rules/owner-words/2026-12.md`), after the duplicate trials on FRUS March 1961 (`notes/dupes-trial/README.md`). Nothing here changes a rule until the owner rules. Each proposal is drawn from the owner's rulings on 148 pairs of the trial (`notes/dupes-trial/owner/answers.tsv`, `quest-answers.tsv`), and from the points on which the judges found the rules hard to apply. The wording is the session's; the owner has not yet seen or approved any of it. Each proposal stands alone, and the owner can take any of them and leave the rest. The changes shown as diffs against the rules as they stand: `notes/dupes-trial/rule-diffs.md`.
 
 ## 1. The reported act (C1, C5, C7)
 
