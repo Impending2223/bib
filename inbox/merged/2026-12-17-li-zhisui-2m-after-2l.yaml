@@ -1,9 +1,9 @@
-patch: 2026-12-10-li-zhisui-2m-held
-by: 'Li Zhisui reader 2m: the glosses on entries that reader 2l edits (2026-12-10-li-zhisui-2l and its held file), held until 2l has merged. Once "Merge 2026-12-10-li-zhisui-2l" is in git log (and the 2l held ops are in the tree): replace each base FRESH with the rev ./bib show prints; for each edit, keep the gloss paragraphs the entry then holds (2l''s among them) and put the paragraph below after them (the text lists below give the tree''s paragraph and 2l''s where the entry is 2l''s, then 2m''s); move the ops into a new patch inbox/<that day>-li-zhisui-2m-after-2l.yaml; patch-check; delete this file.'
+patch: 2026-12-17-li-zhisui-2m-after-2l
+by: 'Li Zhisui reader 2m: the four glosses moved from inbox/held/2026-12-10-li-zhisui-2m-held.yaml now that 2l has merged; fresh bases, the paragraphs the entries hold kept, 2m''s paragraph last.'
 ops:
 - edit:
     id: cal.1965-07.china-leadership-5
-    base: FRESH
+    base: 2f2fbe91
     set:
       gloss:
         title: Commentary
@@ -13,7 +13,7 @@ ops:
         - 'Li Zhisui (1994): Li says he "liked both local officials enormously", Zhang Zhenhe and the county party secretary, who "uttered not a word of complaint" and stayed "friendly and cooperative" ([[w.zhisui-private-life-of-chairman]], 425). The Chinese edition has both very easygoing, 十分隨和, and has them become friends who were often in touch afterward, 時常來往的朋友 ([[w.zhisui-mao-zedong-siren-yisheng]], 412).'
 - edit:
     id: cal.1965-07.china-four-cleanups-9
-    base: FRESH
+    base: 4999ed45
     set:
       gloss:
         title: Commentary
@@ -22,7 +22,7 @@ ops:
         - 'Li Zhisui (1994): Li says "There was corruption. That was undeniable" ([[w.zhisui-private-life-of-chairman]], 427). The Chinese edition has it that it was not that there was no corruption, there was, only among the cadres of the commune, county and province, 這也不是說真的沒有貪污問題，是有 ([[w.zhisui-mao-zedong-siren-yisheng]], 414).'
 - edit:
     id: cal.1965-07.china-four-cleanups-12
-    base: FRESH
+    base: d72beae3
     set:
       gloss:
         title: Commentary
@@ -32,7 +32,7 @@ ops:
         - 'Li Zhisui (1994): Li says "The standard of living was terrible. The government was cruel", and that "however bad life may have been under the Guomindang", hard work and good luck had always brought rewards, and a poor man of talent had a chance to rise ([[w.zhisui-private-life-of-chairman]], 429). The Chinese edition has the villages, sixteen years after liberation, going back rather than forward, 不進反退, and the regime harsh, 猛苛殘酷; it sets against it the old feudal days, 封建時代, not the Guomindang, when a commoner could still rise, 晉登龍門, while under the Communist system the "children" under control can never turn over, 永遠不得翻身 ([[w.zhisui-mao-zedong-siren-yisheng]], 415).'
 - edit:
     id: cal.1965-12.china-leadership-27
-    base: FRESH
+    base: d575eac8
     set:
       gloss:
         title: Commentary
