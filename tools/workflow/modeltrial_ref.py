@@ -10,7 +10,9 @@ tools/workflow/modeltrial.py; writes only under notes/model-trial/ref/.
    is an entry of the run; each other op (cite, primary, add-words, names, check, edit and the rest) is a touch on
    the entry it names, kept with the documents it cites.
 2. A FRUS document is named by its address at history.state.gov (historicaldocuments/<volume>/<doc>), as
-   frus:<volume>/<doc>, the survey's key. A run's own documents are its list's (notes/frus-reading/1961-09-N.tsv).
+   frus:<volume>/<doc>, the survey's key; an address with the volume's "v" dropped (frus1961-6319, as one run
+   wrote 42 of its 46) is read as the volume it means, the broken link being a fault of the line, not of the pool.
+   A run's own documents are its list's (notes/frus-reading/1961-09-N.tsv).
 3. The checks (pool rows of kind add), each a word in the row's `flags`, nothing judged:
    - nodoc: the entry cites no document of its list;
    - date: its date is not the day of any document of the list it cites, and no form of its day ("September 15",
@@ -46,6 +48,7 @@ ROOT = store.ROOT
 OUT = os.path.join(ROOT, "notes", "model-trial")
 REF = os.path.join(OUT, "ref")
 DOC = re.compile(r"history\.state\.gov/historicaldocuments/(frus[^/\s)]+)/([A-Za-z0-9_]+)")
+LOSTV = re.compile(r"^(frus\d{4}-\d\d)(\d\d)")  # a volume with its "v" dropped (hm2, list 2): frus1961-6319
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
           "November", "December"]
 SHORT = ["Jan.", "Feb.", "Mar.", "Apr.", "May", "June", "July", "Aug.", "Sept.", "Oct.", "Nov.", "Dec."]
@@ -68,7 +71,7 @@ def runs():
 
 
 def docs_in(text):
-    return sorted({"frus:%s/%s" % m for m in DOC.findall(str(text or ""))})
+    return sorted({"frus:%s/%s" % (LOSTV.sub(r"\1v\2", v), d) for v, d in DOC.findall(str(text or ""))})
 
 
 def list_docs(lst):
