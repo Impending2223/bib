@@ -128,8 +128,8 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 
 ## After X2 (audit of Dec. 10, notes/leftovers/small-readings-x2-audit.md)
 - Card: `w.nations-yearbook-of-the-united` is not in house form ("Nations" taken as surname). Add `w.un-yearbook-1960`: no author; title 'Yearbook of the United Nations, 1960'; year '1961'; short '*Yearbook of the United Nations, 1960*'; aliases [w.nations-yearbook-of-the-united]. Model: the *Current Documents* cards.
-- Witnesses, Drea: registry edges `446 n.74b` and `450 n.90c` point wrongly to the Wheeler telegram of 1965; replace. Row `x.1967-11.frus-editorial-note-xix-1062-63` dated 1967-11-22 (FRUS XIX doc. 541).
-- Witnesses, Pfeiffer III: anchors `221 n.22a`, `n.22b` collide with Pfeiffer's own notes 22a, 22b; re-anchor the five items of note 22 as `n.22(a)` to `n.22(e)`.
+- ~~Witnesses, Drea: registry edges `446 n.74b` and `450 n.90c` point wrongly to the Wheeler telegram of 1965; replace. Row `x.1967-11.frus-editorial-note-xix-1062-63` dated 1967-11-22 (FRUS XIX doc. 541).~~ Done Dec. 18: both edges now point to x.1967-06-08.frus-editorial-note-liberty-attack and the 1967 Nov. note; 74c-e and 90d added; the Nov. row dated '1967-11-22'. The edge 90c's page check stays with b16-drea-n90.
+- ~~Witnesses, Pfeiffer III: anchors `221 n.22a`, `n.22b` collide with Pfeiffer's own notes 22a, 22b; re-anchor the five items of note 22 as `n.22(a)` to `n.22(e)`.~~ Done Dec. 18: five edges 22(a) to 22(e); the other Pfeiffer edges of x2 appended.
 - Ledger words for `cal.1961-03-13.cuba` still describe the attack; the entry now records only Roa's letter.
 
 ## After waiting-frus-4 (reader's note notes/leftovers/cuhk-waiting-frus-4.md)
@@ -150,11 +150,11 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 
 ## After X3 (reader's note notes/leftovers/small-readings-x3.md)
 - Register rows: Carlos Mackehenie (Peru, Permanent Representative to the UN); Alberto Herrarte (Guatemala).
-- `follows:` for cal.1960-12-31.latin-america-peru-2 (moved to Dec. 30) not set: tools/times/day_order.py timed out.
+- ~~`follows:` for cal.1960-12-31.latin-america-peru-2 (moved to Dec. 30) not set: tools/times/day_order.py timed out.~~ Done Dec. 18: day_order.py run on Dec. 30, 1960; no entry of that day has an order with the Peru break in its words or sources, so no follows.
 - tel-00492 (LBJ call, Dec. 14, 1963): discoverlbj.org returned 403 from this host; still waiting.
-- (FRUS-4 audit, supersedes the list above) Keys for sources/people.yaml, polity de: Hans Lenz, Mischnick, Starke, Schmücker, Hans Krüger, Gerhard Jahn, Hans Merten, Hans Schmelz, Max Silberstein, Werner Pätsch, Josef Augstein, Ewald Bucher, Dahlgrün, Niederalt, Dollinger, Balke, Wuermeling, Lücke, Dufhues, Langer, Dürr (no first names for Langer, Dürr). Roles in the audit note are the auditor's own knowledge: check before adding. Heck has a key (heck-bruno).
+- (FRUS-4 audit, supersedes the list above) Keys for sources/people.yaml, polity de: Hans Lenz, Mischnick, Starke, Schmücker, Hans Krüger, Gerhard Jahn, Hans Merten, Hans Schmelz, Max Silberstein, Werner Pätsch, Josef Augstein, Ewald Bucher, Dahlgrün, Niederalt, Dollinger, Balke, Wuermeling, Lücke, Dufhues, Langer, Dürr (no first names for Langer, Dürr). Roles in the audit note are the auditor's own knowledge: check before adding. Heck has a key (heck-bruno). Done Dec. 18 (a1-rows-german): rows kurt-schmucker, hans-kruger, siegfried-balke, franz-josef-wuermeling, durr, gerhard-leibholz, ministerialdirigent-toyka; hans-merten and otto-riese were there; Schmidt, Lejins, Dickopf, Oster and Langer use existing keys (Weber left as a Check: the page gives no first name). Left: Lenz, Mischnick, Starke, Jahn and Schmelz (rows exist, tags partly), Silberstein, Pätsch, Augstein, Bucher, Dahlgrün, Niederalt, Lücke, Dufhues.
 - Cards (FRUS-4 audit): Deutschland Chronik (bpb); KAS introduction to the CDU Bundesvorstand protocols 1961–65; Bulletin des Presse- und Informationsamtes; Bundestag Stenographische Berichte; SPD-Fraktion protocols 1961–66; Seifert, Spiegel-Affäre; Schoenbaum, Landesverrat; Schwarz, Ära Adenauer 1957–1963; Der Spiegel; Borowsky's article; Hungdah Chiu, China Quarterly.
-- After the FRUS-4 merge, run tools/times/day_order.py on its days.
+- ~~After the FRUS-4 merge, run tools/times/day_order.py on its days.~~ Done Dec. 18: day_order.py run on the 26 days (1962 Nov.-Dec., 1963); the order the entries' words and sources show is already written (the printed-order follows, and the Oct. 17, 1963 committee before the Cabinet); no further follows proposed.
 
 ## After Y6 (audit notes/leftovers/small-readings-y6-audit.md). Order: Y5 (merged), Y6, Y7.
 - After Y6: add "See" links to Y5's entries; edit out three Y5 Checks Y6 settles (cal.1960-01-27.laos-4, cal.1960-01-28.laos-5, cal.1960-02-04.laos); an additive op cannot remove a Check. Done Dec. 18: the three Checks on cal.1960-01-27.laos-4, -01-28.laos-5 (file pp. 20–22 kept, skimmed only) and -02-04.laos edited out. Done Dec. 18: the nine See links added (the Check on cal.1960-01-27.laos-4 was already out).
@@ -164,7 +164,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 ## After W2 (audit notes/leftovers/small-readings-w2-audit.md)
 - Register rows: Boupheun Insisiengmay, Touby Lyfoung, Khamsing Gonvorarth, Andrew Boyle, Eduardo Zúñiga, Walter Tkach, Charles J. V. Murphy (not murphy-charles-s), Chapin, McCone's assistant (not chapin-dwight-l).
 - Witness rows (R35) for Jackson's notes 68–93: waiting for a reader.
-- Place keys owed (Y6 audit): Thakhek, Khong, Pakse.
+- ~~Place keys owed (Y6 audit): Thakhek, Khong, Pakse.~~ Done Dec. 18: khong added (Thakhek and Pakse were in the gazetteer).
 - (X3 audit) Rows carlos-mackehenie {polity: pe} and alberto-herrarte {polity: gt}, then `names` on cal.1961-01-04.united-nations, cal.1960-12-06.united-nations-3, cal.1961-04-05.africa, dropping their "no name entry" Checks. Done Dec. 10 by the session (ruling 172).
 
 ## After Y8 (audit notes/leftovers/small-readings-y8-audit.md)
@@ -190,7 +190,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 ## After waiting-jin-2 (audit notes/leftovers/cuhk-waiting-jin-2-audit.md)
 - Cards owed: Mianhuai Chen Yun (2000); Song Jiwen, Jingji ribao, Apr. 8, 1996; Wu Lengxi, Dang de wenxian 1998 no. 2; Qin Zhongda, Zhongguo huagong bao, Apr. 19, 1995; Yao Jin's 姚依林百夕谈 in Zhuanji wenxue 1995 no. 12 (check w.yao-yilin-baixi-tan).
 - ~~Possible tree duplicates to look at: cal.1962-07-28.china-leadership-7 / cal.1962-07.china-leadership-8; cal.1962-04.china-leadership-7 / cal.1962-04.china-economy; cal.1962-08.china-leadership-12 / cal.1962-08.china-mao-2.~~ (done Dec. 18: all three pairs combined, each into its first-named entry; the April pair keeps a variant for 'late')
-- inbox/witnesses/cuhk-waiting-jin-2.yaml is all comments and registers nothing; witness rows wait for jin-3.
+- ~~inbox/witnesses/cuhk-waiting-jin-2.yaml is all comments and registers nothing; witness rows wait for jin-3.~~ Done Dec. 18: the file removed; jin-3's rows and edges folded (by-work/jin-chongji-chen-yun-zhuan.yaml).
 - FRUS 1961 audit briefs: copy from frus-1960-12-8-audit.md but drop 'not split by speaker' (ruling 114 amended Dec. 10).
 
 ## After waiting-other-6 (audit notes/leftovers/cuhk-waiting-other-6-audit.md)
@@ -210,7 +210,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 - `for job in $(cat list)` splits on spaces: chain3's lines with two extra files made stray jobs ("NOT MERGED: minor-rulings.md"), harmless. chain4.list rewritten with brace lists. chain5 must use `while IFS='|' read -r n a x`.
 
 ## small-readings W3 (audit done Dec. 10; in chain4.list)
-- After the merge: append the commented edges in inbox/witnesses/2026-12-10-small-readings-w3.yaml to two new by-work files, sources/witnesses/by-work/jackson-allen-welsh-dulles-as.yaml and jackson-allen-welsh-dulles-as-1973.yaml.
+- ~~After the merge: append the commented edges in inbox/witnesses/2026-12-10-small-readings-w3.yaml to two new by-work files, sources/witnesses/by-work/jackson-allen-welsh-dulles-as.yaml and jackson-allen-welsh-dulles-as-1973.yaml.~~ Done Dec. 18: folded; by-work files jackson-allen-welsh-dulles-as.yaml (27 edges) and -1973 (8) written. The reader's inbox/witnesses/2026-12-17-small-online-checks.yaml gives some of the same vol. 3 edges under other row ids (x.1970.*): settle when it is folded.
 - The Senate report's card is not in the `kind: report` form of the other congressional cards: fix in works/.
 - W4 reader (Sonnet) launched on W3's waiting list; held ops in inbox/held/...-w4-after-w3.yaml.
 
@@ -266,7 +266,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 
 ## frus-7 audit (Dec. 10)
 - ~~Merges after frus-5 and frus-6. Then: held ops into a new patch; two edits with fresh bases removing the To checks on cal.1962-11-14.europe-and-the-alliance-2 (doc. 153, 430-33) and -4 (doc. 154, 442-43); patch-check to 0.~~ Done Dec. 17: the two To checks (doc. 153, doc. 154) taken out by hand.
-- frus-6 rows abgeordneter-wittrock, abgeordneter-rehs, dr-schafer name the same men as frus-7 keys: join them.
+- ~~frus-6 rows abgeordneter-wittrock, abgeordneter-rehs, dr-schafer name the same men as frus-7 keys: join them.~~ Done Dec. 18: abgeordneter-wittrock to karl-wittrock; abgeordneter-rehs to reinhold-rehs; dr-schafer to friedrich-schafer (rows renamed, tags changed).
 - frus-6 appointments left out: list for a Sonnet reader (minor ruling 181).
 
 ## other-8 audit (Dec. 10)
@@ -289,7 +289,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 ## Y10 audit (Dec. 10)
 - W3's cal.1960-12-30.laos-5 may be the same Dec. 30 call as Y10's laos-6 (Check on it).
 - After Y9 merges: See link to cal.1960-11-26.laos-2 on two entries.
-- Place keys proposed: Nongkhai, Pakse, Phon Hong; a card for box 559.
+- ~~Place keys proposed: Nongkhai, Pakse, Phon Hong; a card for box 559.~~ Done Dec. 18: nongkhai and phon-hong added (Pakse was in the gazetteer); the card for box 559 is not part of this step.
 - Defaults to minor-rulings: one-speech sitting still parent with one part (differs from other-8, minor 182); WHO cables dated By their covering letters.
 
 ## One-speech sittings (the owner, Dec. 10: one entry, not parent + part)
@@ -347,7 +347,7 @@ The session's working list, kept in its scratchpad during the runs of Dec. 2–1
 - Y20: --take keep on same-day flags. After Y9, Y10, Y17 merge: follows on cal.1960-12-12.laos-9 after Y17's cal.1960-12-12.laos-6; five See links listed in notes/leftovers/small-readings-y20-audit.md. The Assembly vote edit (cal.1961-01-20.laos-4 to Jan. 4) is in the patch. Done Dec. 18: follows and the five See links on the Y20 entries.
 - Y23 (after Y13 and Y16's held file): its held file after Y14 and the Y19 held file. The Y24 audit trims its held Check on cal.1960-01-27.laos-4 to what Y23 does not already fix.
 - X7 (after X5 and X6; queued after them): its held file names parents only X5/X6 add; apply it after both merge. Then: X6's cal.1960-07-08.united-nations-3 says "765 to 767"; X6's cal.1960-07-25.united-nations says "770 to 774" and drops its To check on "790 A and B" (that is 773 A and B); X5's cal.1960-08-03.united-nations says "776 to 804". Lodge's Aug. 16 history op applies after X6's edit of that entry. Answer its 110 same-day warnings keep. TIAS vol. 11 pts. 1–2, vol. 12 pt. 1 wait for a Sonnet reader (HathiTrust ids in its note). Done Dec. 18: the three number edits (765 to 767; 770 to 774 with the 790 A and B Check dropped; 776 to 804, since the parts hold 776–790 and 791–804, cited by 776 and 804, its To check cut to other resolutions).
-- Y9 (queued before Y17; Y21 after it): its combine op (keep cal.1960-04-22.laos-2, drop cal.1960-04-29.laos-7) writes conflicts on c, when, date, n: take ours. Kaysone has two keys, kaysone-phomvihan (FRUS) and kaysone-phomvihane (people.yaml): settle.
+- Y9 (queued before Y17; Y21 after it): its combine op (keep cal.1960-04-22.laos-2, drop cal.1960-04-29.laos-7) writes conflicts on c, when, date, n: take ours. Kaysone has two keys, kaysone-phomvihan (FRUS) and kaysone-phomvihane (people.yaml): settle. (Done Dec. 18: the four tags on kaysone-phomvihane moved to kaysone-phomvihan, the register row and its polities line dropped.)
 - Y24 (after Y13, the Y16 held file, Y23): then apply the Y24 held file (two add-words on cal.1960-01-27.laos-4). If Y23 lands before the Y16 held file, the Y16 edit conflicts on n. Possibly an edit afterwards to put Engers first in n (R26).
 - Y22 (held patch merged Dec. 17; the rest below still stands): held ops wait on Y10, Y17, Y9, Y25. Combine Y21's cal.1960-09-12.laos-9 with Y22's cal.1960-09-12.united-nations-3 (likely one act). Y25's held p. 67 primary on cal.1960-09-15.laos-6 repeats Y22's cite: drop one. Y20's cal.1960-09-19.laos-14 cites cable 394 as pp. 71–73: p. 72. ~~Y18 tags Durand name:durand: should be name:andre-durand.~~ (done Dec. 17) Y10's "Brown of WHO" may be dr-brown. Two register keys renamed: leopold-boissier, marcolino-candau. Done Dec. 18: cal.1960-09-12.laos-9 combined into cal.1960-09-12.united-nations-3 (the cable and the 6:30 p.m. note are one act; laos-9 kept as an alias, its follows on laos-4 and its time kept).
 - Y26 (after Y9, Y21): held ops as they stand, --take keep on duplicate flags. Then the three back-pointers and seven kind: reword edits on Y9's entries in notes/leftovers/small-readings-y26-audit.md, "After the Y9 and Y21 merges". Done Dec. 18: the three back-pointers and the seven rewords (done by direct edit, not by patch).
