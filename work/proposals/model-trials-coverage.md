@@ -182,3 +182,5 @@ A sample, on one page like the questionnaire, each pair shown blind and in rando
 3. What the merge keeps: 10 acts from the two-reader merges, the merged line beside the two readers' lines. The trial's mergers often kept the longest line; the new merger brief keeps differing facts as a Check. Does the merge keep the better writing?
 
 About 50 pairs, a script's work and no agent; nothing spent but your time. The default, under S2, is not to build it until you say so.
+
+Built on your word ("Please do.", Dec. 18, about 3:30 p.m.): the page "September 1961: which line is better written" (https://claude.ai/artifact/DTvdYdFqhbqVdBLnNXWGzE), 50 items (20 audit, 20 readers, 10 merge), drawn by `tools/workflow/modeltrial_writing.py` (seed 1961) from the acts the judges found real. Words one version has and another lacks are shaded. The key (which run wrote which letter) is in `notes/model-trial/ref/writing/key.tsv`; do not open it before you answer. Of the ten merge items, eight show two versions, because the merge kept one reader's line as it stood.
