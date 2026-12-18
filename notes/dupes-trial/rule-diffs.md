@@ -422,7 +422,7 @@ Leads go at the end of your book-check file, under the headings of `notes/leads.
 
 *In:* 3. Calling a unit "not found" without running `./bib dupes` on it, and without a search by date, name and thread.
 
-*In:* 4. A unit told in two entries, or divided between them (C7).
+Faults 5 to 11 stand as they are, numbered 4 to 10.
 
 ## `rules/briefs/auditor.md`
 

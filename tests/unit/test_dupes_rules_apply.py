@@ -21,3 +21,6 @@ def test_applies_cleanly_and_says_unit(tmp_path):
     assert "is an entry" not in content
     assert "- `part_of`:" in content and "unit_of" not in content
     assert "| `rules/content.md` | 36 KB |" in (tmp_path / "rules/README.md").read_text()
+    reader = (tmp_path / "rules/briefs/reader.md").read_text()
+    assert "Two acts in one entry" not in reader and "divided between them" not in reader
+    assert "\n10. Taking a word" in reader and "\n11. " not in reader and "\n12. " not in reader

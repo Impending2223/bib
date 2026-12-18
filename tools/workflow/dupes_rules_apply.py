@@ -116,7 +116,14 @@ def apply(R):
      ("each event the calendar has that the source treats takes its cite; each event it lacks is a new entry (C5 to C10). Run `./bib dupes` on each event before you add it, and compare it with every entry the list gives; where one records the event, add to that one.",
       "each unit the calendar tells that the source treats takes its cite; each unit it does not tell is told, in a new entry or fused into one already in, as C7a allows (C5 to C10). For each new entry: claim it in the ledger, then run `./bib dupes <id>` on it, alone, and compare it with every entry the list gives, before you write its `add`. Where one tells the unit, add to that one and release your claim (`./bib ledger drop`). `./bib patch-check` refuses an `add` on which `./bib dupes <id>` was not run."),
      ("3. Calling an event \"not found\"", "3. Calling a unit \"not found\""),
-     ("4. Two acts in one entry (C7).", "4. A unit told in two entries, or divided between them (C7)."),
+     # fault 4 struck on the owner's word; the rest renumbered
+     ("\n4. Two acts in one entry (C7).\n5. Words the page", "\n4. Words the page"),
+     ("\n6. \"No name entry\"", "\n5. \"No name entry\""),
+     ("\n7. `Names:`", "\n6. `Names:`"),
+     ("\n8. The PDF page", "\n7. The PDF page"),
+     ("\n9. A place given", "\n8. A place given"),
+     ("\n10. \"Made public:\"", "\n9. \"Made public:\""),
+     ("\n11. Taking a word", "\n10. Taking a word"),
     ])
     ed("rules/briefs/auditor.md", [
      ("Each new entry: is the act on the page, dated as the page dates it, one act to an entry (C7),",
