@@ -44,3 +44,17 @@ def test_heading_inside_a_rule_names_only_the_rule():
     new = "**C9 [2222]. Rule.** Only:\n- *X*: x.\n\nNothing else. Fine. Added.\n"
     out = rulediff.diff_file(old, new, "rules/x.md")
     assert "### C9 [2222], Rule" in out
+
+
+def test_a_changed_heading_is_shown_as_text():
+    out = rulediff.diff_file("## C. What is an entry\n\n**C5 [1111]. T.** A. B.\n", "## C. What is told\n\n**C5 [1111]. T.** A. B.\n", "x.md")
+    assert "### The heading C. What is an entry" in out
+    assert "*Out:* ~~C. What is an entry~~" in out and "*In:* C. What is told" in out
+    assert "## C." not in out
+
+
+def test_few_words_changed_in_a_short_rule_is_a_sentence_diff():
+    old = "**C2 [1111]. Read it.** One long sentence that stays as it is here. What you remember is a lead, never an entry. Last.\n"
+    new = "**C2 [1111]. Read it.** One long sentence that stays as it is here. What you remember is a lead, never told in an entry. Last.\n"
+    out = "\n".join(rulediff.diff_file(old, new, "x.md"))
+    assert "*Now:*" not in out and "*In:* What you remember is a lead, never told in an entry." in out

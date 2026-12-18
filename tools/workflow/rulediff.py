@@ -6,8 +6,8 @@ Each PATH (e.g. rules/content.md) is read under OLD_ROOT and under NEW_ROOT. A r
 changed paragraph is cut at its sentences and compared sentence by sentence. Each sentence is printed as a paragraph of
 its own: one taken out as "*Out:* ~~...~~", one put in as "*In:* ...", one that stands as it is, for context, plain; "…"
 marks the parts of the paragraph left out. Headings name the file, then the rule (C1 [c6d6], its title) or the list
-item and the section it sits in. Where a change rewrites most of what it touches (fewer than half its sentences stand),
-a sentence diff is a muddle: the text is shown whole instead, "*Now:*" and then "*Proposed:*".
+item and the section it sits in. Where a change rewrites most of what it touches,
+a sentence diff is a muddle: the text is shown whole instead (fewer than half its words stand), "*Now:*" and then "*Proposed:*".
 
 STYLE 1 (Dec. 17, 2026): written for the owner, who asked that the diffs wrap ("I hate horizontal scrolling").
 STYLE 2 (Dec. 17, 2026): a rewrite shown whole, Now and Proposed; a heading inside a rule names only the rule.
@@ -48,6 +48,8 @@ def label(lines, k):
             section = lines[j][3:].strip()
         if rule and section:
             break
+    if line.startswith("#"):
+        return "The heading " + line.lstrip("#").strip()
     m = ITEM.match(line)
     item = (m.group(1) or m.group(2)) if m else None
     where = rule or section
@@ -96,9 +98,9 @@ def show(old, new, context=1):
 
 
 def rewritten(old, new):
-    """Fewer than half the sentences of the longer side stand?"""
-    same = sum(size for _, _, size in difflib.SequenceMatcher(a=old, b=new, autojunk=False).get_matching_blocks())
-    return same * 2 < max(len(old), len(new))
+    """Is most of the text rewritten? Fewer than half its words stand, counted over the sentences on both sides."""
+    a, b = " ".join(old).split(), " ".join(new).split()
+    return difflib.SequenceMatcher(a=a, b=b, autojunk=False).ratio() < 0.5
 
 
 def blocks(lines):
@@ -121,13 +123,15 @@ def blocks(lines):
 def show_block(old, new, title):
     """One block changed -> its heading and the change: whole (Now, Proposed) where it is rewritten, else sentence
     by sentence."""
-    a = [s for p in old if p.strip() for s in sentences(p)]
-    b = [s for p in new if p.strip() for s in sentences(p)]
+    cut = lambda p: [p.lstrip("#").strip()] if p.startswith("#") else sentences(p)
+    a = [s for p in old if p.strip() for s in cut(p)]
+    b = [s for p in new if p.strip() for s in cut(p)]
     out = [f"### {title}", ""]
     if a and b and rewritten(a, b):
-        out += ["*Now:*", ""] + [x for p in old if p.strip() for x in (p, "")]
+        flat = lambda p: p.lstrip("#").strip() if p.startswith("#") else p
+        out += ["*Now:*", ""] + [x for p in old if p.strip() for x in (flat(p), "")]
         out += ["*Proposed:*", ""]
-        pars = [p for p in new if p.strip()]
+        pars = [flat(p) for p in new if p.strip()]
         for k, p in enumerate(pars):
             nxt = pars[k + 1] if k + 1 < len(pars) else ""
             out += [p] + ([] if p.startswith("- ") and nxt.startswith("- ") else [""])

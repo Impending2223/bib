@@ -1,12 +1,12 @@
 # Duplicates: the rule changes, as diffs
 
-A preview of `work/proposals/duplicates-rules.md` as redrafted on Dec. 17, 2026, on the owner's footing (the unit, coverage, fusing and splitting). Nothing here is in force: the rules are unchanged until the owner rules on the proposal.
+A preview of `work/proposals/duplicates-rules.md` as redrafted on Dec. 17, 2026, on the owner's footing (the unit, coverage, fusing and splitting), and rewritten so that every rule speaks of units wherever it means what is told. Nothing here is in force: the rules are unchanged until the owner rules on the proposal.
 
-How to read it. Each rule is one paragraph in its file. Where a change touches a few sentences, the rule is shown cut at its sentences, each a paragraph of its own: a sentence marked *Out:* and struck through is taken out; one marked *In:* is put in; one with no mark stands as it is, shown for context; where a change falls inside a long sentence, that sentence is cut at its semicolons as well; "…" marks the parts left out of the view. Where a change rewrites most of a rule (C7, and the reader's step 2), the rule is shown whole, as it stands (*Now:*) and as proposed (*Proposed:*); the proposal's section 2 says where each sentence of the present C7 goes. Made with `python3 tools/workflow/rulediff.py OLD_ROOT NEW_ROOT rules/content.md rules/briefs/reader.md rules/briefs/auditor.md`.
+The words. A unit is what a source dates and the calendar must tell: an act, event or condition, or a word or sign of a person or body (C1). An entry is the calendar's record; it tells one unit or more. An event, as in C3 and C21, is the larger happening whose units several entries may tell, and it carries the bibliography. To fuse is to tell several units in one entry; to split is to divide an entry's units between entries.
 
-Ruled by the owner on Dec. 17, 2026, and shown so: "a dateable proposal"; option (a) for a participant's memorandum; `perhaps:` printed on the pages, both ways, as "Perhaps Mar. 4"; "An act of a named person is always its own entry" kept as a must-include rule, amended to the new standard, with the owner's "viable seed of a new entry". The headings give each rule's present title.
+How to read it. Where a change touches a few sentences of a rule, the rule is shown cut at its sentences, each a paragraph of its own: a sentence marked *Out:* and struck through is taken out; one marked *In:* is put in; one with no mark stands as it is, shown for context; where a change falls inside a long sentence, that sentence is cut at its semicolons as well; "…" marks the parts left out of the view. Where a change rewrites most of a rule (C7), the rule is shown whole, as it stands (*Now:*) and as proposed (*Proposed:*); the proposal's section 2 says where each sentence of the present C7 goes. The headings give each rule's present title. Keys are left as they stand here: `./bib rules stamp` gives each changed rule a new key and refreshes the briefs' quotation of C1, which is not shown. Made with `python3 tools/workflow/rulediff.py`, from the changes `tools/workflow/dupes_rules_apply.py` makes; with them in place and stamped, `./bib rules` reports 0 errors.
 
-Not shown, because they are not rules: the tools for `perhaps:`, its line in `notes/guide/entries.md`, the guides brought into line, and the mark in the shared inbox that turns on arm C's refusal in `./bib patch-check`. Taken, the rules are stamped (`./bib rules stamp`): C1, C5, C7, C8, C9 and C27 keep their numbers and get new keys, and the briefs' quotation of C1 is refreshed. Checked: with these changes in place `./bib rules` reports only the keys and quotations that the stamp sets.
+Ruled by the owner on Dec. 17, 2026, and shown so: "a dateable proposal"; option (a) for a participant's memorandum; `perhaps:` printed on the pages, both ways, as "Perhaps Mar. 4"; "An act of a named person is always its own entry" kept as a must-include rule, amended, with the owner's "viable seed of a new entry"; "unit" throughout, and `unit_of` for `part_of`. The limit on `rules/content.md` goes from 32 KB to 36 KB, since the rules grow from 31.2 KB to 34.4 KB; that too needs the owner's word.
 
 ## `rules/content.md`
 
@@ -22,25 +22,179 @@ Not shown, because they are not rules: the tools for `perhaps:`, its line in `no
 
 only C9 and C10 take one out.
 
-*In:* Where these rules say that something is an entry, they mean that it is a unit, told in an entry of its own or fused into another (C7).
-
 Nothing else can narrow that: not a brief, its examples or its wording, not another agent's note, not earlier patches.
 
 …
 
-### C5 [5070], The test
+### C2 [57fb], Read it; nothing from memory
+
+**C2 [57fb]. Read it; nothing from memory.** Every date, figure, name and quotation comes from a page you have read.
+
+*Out:* ~~What you remember and have not checked is a lead (C32), never an entry.~~
+
+*In:* What you remember and have not checked is a lead (C32), never told in an entry.
+
+A copy's page you have not checked against the page image is not yet read.
+
+### C3 [2cb7], What the calendar is
 
 …
 
-A planned act is an entry, with "Check: that it took place as announced".
+Not a narrative: a memory aid and a bibliographic record.
+
+*Out:* ~~Each entry is a brief statement and its pointers.~~
+
+*In:* Each entry is a brief statement of one unit or more, and its pointers.
+
+Names, events.
+
+…
+
+Jan. 1, 1960, to Jan. 19, 1970, with November 1970 and the primary seasons of 1972 and 1976.
+
+*Out:* ~~An act of 1959 or earlier is not an entry;~~
+
+*In:* A unit of 1959 or earlier is not told;
+
+the entry that recounts it may name it.
+
+- Covered nations: any nation or state whose politics or policy a source we read treats (`sources/polities.yaml`, which grows as entries need it).
+
+A state is a sovereign state or one of the American States.
+
+*Out:* ~~An act of a province, a Land or a prefecture is an entry under its country's thread;~~
+
+*In:* A unit of a province, a Land or a prefecture is told under its country's thread;
+
+it gets no polity of its own.
+
+### C4 [05b9], Threads
+
+*Out:* ~~**C4 [05b9]. Threads.** A thread is where an entry is filed, never a test of whether it is one.~~
+
+*In:* **C4 [05b9]. Threads.** A thread is where an entry is filed, never a test of whether a unit is told.
+
+Every thread is its matter as the nation or state met it.
+
+*Out:* ~~An event no thread fits goes under the nearest thread of its country, region or matter, and the patch proposes a new thread or subthread;~~
+
+*In:* A unit no thread fits is filed under the nearest thread of its country, region or matter, and the patch proposes a new thread or subthread;
+
+it is never passed over for want of a thread.
+
+Choosing the thread:
+
+…
+
+### The heading C. What is an entry
+
+*Out:* ~~C. What is an entry~~
+
+*In:* C. What is told
+
+### C5 [5070], The test
+
+*Out:* ~~**C5 [5070]. The test.** Every act, event or condition, and every word or sign, within the span that the work being read dates, however loosely, is an entry, whether or not the calendar has it yet and whether or not a thread follows it.~~
+
+*In:* **C5 [5070]. The test.** Every act, event or condition, and every word or sign, within the span that the work being read dates, however loosely, is a unit, and is told, whether or not the calendar tells it yet and whether or not a thread follows it.
+
+Only C9 and C10 take anything out.
+
+…
+
+The term is never read narrowly.
+
+The kinds below are kinds readers have passed over by mistake;
+
+*Out:* ~~each is an entry.~~
+
+*In:* each is a unit.
+
+- *The public record*: messages, addresses, press conferences, orders, proclamations, signings, statutes, votes, hearings, reports, decisions, elections, nominations, appointments (an appointment made at a Cabinet sitting included).
+
+…
+
+- *The papers of government*: a staff or planning paper, a White House memorandum, a cable from an embassy, command or consulate, an intelligence memorandum or estimate.
+
+*Out:* ~~Each is an entry, dated by the paper.~~
+
+*Out:* ~~A FRUS document printed as a heading only is an entry for the act the heading records.~~
+
+*In:* Each is a unit, dated by the paper.
+
+*In:* A FRUS document printed as a heading only is told as the unit the heading records.
+
+- *The parties and the members*, never "minor": the statements, meetings, decisions, factions and allied groups of any party in any covered nation, in or out of power; the dated public word on policy or politics of any legislator, governor, party officer or party figure out of office.
+
+…
+
+Follow such a body and its leaders from their beginnings, not from the day a government took notice.
+
+*Out:* ~~The first notice Washington or a counterpart took is an entry of its own (its tag:~~
+
+*In:* The first notice Washington or a counterpart took is a unit, and heads an entry of its own (its tag:
+
+`notes/guide/entries.md`).
+
+…
+
+- *The press*, where it treats politics or current events and has reach, influence or access, in every covered nation: its comment, its decisions on what to cover, its coverage where a work or a record treats it as an event, and its people's dealings with officials.
+
+*Out:* ~~An article a work cites, even only in a note, is an entry where the citation dates it within the span and says what it says.~~
+
+*In:* An article a work cites, even only in a note, is a unit where the citation dates it within the span and says what it says.
+
+The daily list:
+
+…
+
+- *Trips and the operations of an event*: a trip, tour or campaign swing, its places named; the days, stops, actions and incidents of an event the calendar records.
+
+*Out:* ~~- *A report*: every act of any body, and every happening at a named place, that a report tells is an entry, dated by the report where it has no day of its own.~~
+
+*Out:* ~~A meeting called is an entry, with "Check: whether it met".~~
+
+*Out:* ~~A planned act is an entry, with "Check: that it took place as announced".~~
+
+*In:* - *A report*: every act of any body, and every happening at a named place, that a report tells is a unit, dated by the report where it has no day of its own.
+
+*In:* A meeting called is a unit, told with "Check: whether it met".
+
+*In:* A planned act is a unit, told with "Check: that it took place as announced".
 
 The report's own points (its findings, arguments and figures) go in its line;
 
 *Out:* ~~each separate act it tells is an entry of its own.~~
 
-*In:* each separate act it tells is a unit, told in an entry of its own or fused into another as C7 allows.
+*In:* each separate act it tells is a unit of its own, told in an entry of its own or fused into another as C7 allows.
 
 A figure tied to no place and no day (a national total) goes in the line of the report's own entry.
+
+…
+
+### C6 [69ba], Loose dates and dates by report
+
+*Out:* ~~**C6 [69ba]. Loose dates and dates by report.** An event a source dates only to a year, month, season or stretch of days is dated so (`date: '1961'`, `'1961-03'`), with its place in the month in `at:` where the source gives one ("July, after the convention").~~
+
+*In:* **C6 [69ba]. Loose dates and dates by report.** A unit a source dates only to a year, month, season or stretch of days is dated so (`date: '1961'`, `'1961-03'`), with its place in the month in `at:` where the source gives one ("July, after the convention").
+
+A season word is dated by the source's own calendar, and `when` says so ("1961, early winter (Chinese seasons)"); the season's days come from an authority on that calendar, cited in the note, with "Check: the season's days" until one is read (`notes/guide/entries.md`, "Loose dates").
+
+Never "undated": only what no source dates even to the year is undated, and it is a lead.
+
+*Out:* ~~An event a source reports without a day of its own is dated by the report:~~
+
+*Out:* ~~`when: 'By July 2'`, `date:` the report's day, and "Check: the day".~~
+
+*Out:* ~~"Yesterday" or "last week" in a report dates the event by the report's day.~~
+
+*In:* A unit a source reports without a day of its own is dated by the report: heading an entry of its own, `when: 'By July 2'`, `date:` the report's day, and "Check: the day";
+
+*In:* fused into the report's entry, it is given as reported (C7, C27).
+
+*In:* "Yesterday" or "last week" in a report dates the unit by the report's day.
+
+The forms:
 
 …
 
@@ -52,33 +206,55 @@ A figure tied to no place and no day (a national total) goes in the line of the 
 
 *Proposed:*
 
-**C7 [42d6]. One unit, one telling: fusing and splitting.** An entry tells at least one unit (C1), and no unit is divided between entries. Only one entry tells a unit; others may name it. Each unit is dated by its own record, and these are each a unit of its own: an announcement and the act it announces, hearings and the vote, a note and its reply, a call and a comment written after it. One event that touches several threads is one entry, with `also:`. An entry may fuse several units, and a reader, an audit or a merge may split an entry, by the standards below. Where they allow either, either is right, and neither is a fault for the audit or the merge.
+**C7 [42d6]. One unit, one telling: fusing and splitting.** An entry tells at least one unit (C1), and no unit is divided between entries. Only one entry tells a unit; others may name it. Each unit is dated by its own record, and each of these is a unit of its own: an announcement and the act it announces, hearings and the vote, a note and its reply, a call and a comment written after it. A unit that touches several threads is told in one entry, with `also:`. An entry may fuse units, and a reader, an audit or a merge may split one, by the standards below; where they allow either, neither is a fault.
 
-- *Discrete acts*: a unit with its own occasion, its own actor and its own substance, told with enough particulars that a reader could tell whether another entry tells the same (a named meeting between named people, a dateable proposal tabled at a conference, a promise one government made another), may head an entry of its own or be fused into the sitting or record that reports it, with its teller named.
-- *Named persons*: an act or word of a named person is always told in some entry, with the person named, and is always a viable seed of a new entry: where an entry that fuses it is split, it may head an entry of its own (a part, where it was said or done at a sitting).
-- *Items of a sitting*: a speaker's views, reading or understanding; a government's position, plans, intentions or course of conduct as its spokesman gives them; vague indications or suggestions; a sub-point of the matter discussed; an intention or plan with no date of its own. Each is fused into the sitting or record where it was expressed, as the word of whoever holds it (C27), and is split out only as a part of the sitting, for length.
-- *Richness and separability*: a report of a unit, made at about the same time, that tells no more than the unit's own entry is fused into that entry and cited there; a report that adds substance of its own heads an entry of its own, linked to the unit by `follows:`. Two units each told richly, and apart in the record, stand apart. An appendix or enclosure is no unit for being one; a covering paper that adds nothing is fused into what it covers (C8).
-- *Days and hours*: an entry is one event-day; spans of two or three days are good, a week the limit. A unit fused into an entry of another day keeps its own day in the line ("at a meeting on Mar. 3"). Where an entry of one day fuses two units and the record gives an hour for one, split it.
-- *Length*: a sitting (an NSC meeting, a session, a conference) is one entry, whose line names every unit told at it. Where that line would run past about 100 words (C8), each item the record shows discussed, and each speech or statement of substance, is split out as a part of the sitting; the sitting's line keeps the rest and names the parts.
-- *Like acts of unnamed actors* (greetings from several bodies to one congress), on one day, one matter and one place, may be fused into one entry; so may such acts in several places, where none of those places has another entry of the same thread that day. Each body or place is named in the line, and every place is in the place field.
-- *Mentions*: a clause in one entry's line that names or refers to a unit another entry tells, even with its gist or the speaker's view of it, does not tell it, and both entries stand. A line that gives the unit's substance (what was decided, proposed, said or done, in its particulars) tells it a second time: trim it to a mention, or fuse the two.
+- *Discrete acts*: a unit with its own occasion, actor and substance, particular enough that a reader could tell whether another entry tells it (a named meeting between named people, a dateable proposal tabled at a conference, a promise one government made another), may head an entry of its own or be fused, with its teller named, into the sitting or record that reports it.
+- *Named persons*: a unit of a named person is always told, with the person named, and is always a viable seed of a new entry: where an entry that fuses it is split, it may head one (at a sitting, as a unit of the sitting).
+- *Items of a sitting*: a speaker's views, reading or understanding; a government's position, plans, intentions or course of conduct as its spokesman gives them; vague indications or suggestions; a sub-point of the matter discussed; a plan with no date of its own. Each is fused into the sitting or record where it was expressed, as its holder's word (C27), and split out only for length.
+- *Richness and separability*: a report of a unit, made at about the same time, that adds nothing to the unit's own entry is fused into it and cited there; one that adds substance heads an entry of its own, linked by `follows:`. Two units each told richly, and apart in the record, stand apart. An appendix or enclosure is no unit for being one; a covering paper that adds nothing is fused into what it covers (C8).
+- *Days and hours*: an entry is one event-day; spans of two or three days are good, a week the limit. A unit fused into another day's entry keeps its own day in the line ("at a meeting on Mar. 3"). Where an entry fuses two units and the record gives an hour for one, split it.
+- *Length*: a sitting (an NSC meeting, a session, a conference) is told in one entry, whose line names every unit told at it. Where the line would run past about 100 words (C8), each item discussed and each speech or statement of substance is split out as a unit of the sitting, and the sitting's line names it.
+- *Like units of unnamed actors* (greetings from several bodies to one congress), on one day, one matter and one place, may be fused; so may such units in several places, where none of those places has another entry of the same thread that day. Each body and place is named in the line, and every place is in the place field.
+- *Mentions*: a clause that names or refers to a unit another entry tells, even with its gist or the speaker's view of it, does not tell it. A line that gives its particulars (what was decided, proposed, said or done) tells it twice: trim it to a mention, or fuse the two.
 
-The entries in which one event's units are told are joined by four links, one for each kind of split:
+A split is marked by one of four links:
 
-- `part_of`: a unit split out of the sitting or record that fuses the rest; the parent's line names its parts.
-- `follows:`: two units, each heading an entry of its own, where one answers, reports, announces or carries out the other, on one day or across days; the build prints "See" both ways, with a few words on what is seen ("See Mar. 4 (delivered)").
-- *See*: the event's first entry keeps its bibliography; the entries that tell its later units point back to it in their notes ("See [[id]]").
-- `perhaps:`: two entries that may tell one unit, or overlap, where the source in hand does not settle it; written in place of a guess, and never a fault; the build prints it both ways, as "Perhaps Mar. 4". A later reader of the other entry's source settles it: by fusing the two, by `follows:` or `part_of`, or by taking it out.
+- `unit_of`: a unit split out of the sitting or record whose entry tells the rest and names it.
+- `follows:`: two units with entries of their own, one answering, reporting, announcing or carrying out the other; the build prints "See" both ways, with a few words ("See Mar. 4 (delivered)").
+- *See*: the event's first entry keeps its bibliography (C21); later entries point back to it in their notes ("See [[id]]").
+- `perhaps:`: two entries that may tell one unit, or overlap, which the source in hand does not settle: written instead of a guess, never a fault, printed both ways ("Perhaps Mar. 4"). A later reader of the other entry's source settles it: by fusing the two, by `follows:` or `unit_of`, or by taking it out.
 
 Before you add an entry, run `./bib dupes` on it and compare it with every entry the list gives: the entries, in the tree, the ledger and the inbox, of its day and the days either side that share a thread, a name, a place or many words with it. Where one tells the unit, add to that one. File a new entry under the thread its matter belongs to; never change an id, a thread or a tag to keep an entry off the list.
 
 ### C8 [4023], A record's entry gives its substance
 
-…
+*Out:* ~~**C8 [4023]. A record's entry gives its substance.** The line gives the act and its substance: what was proposed, argued, asked, refused or decided, and the figures, in the record's terms.~~
 
-A debrief or report of the meeting made afterwards to others is an entry of its own.
+*In:* **C8 [4023]. A record's entry gives its substance.** The line gives each unit it tells, with its substance: what was proposed, argued, asked, refused or decided, and the figures, in the record's terms.
 
-*In:* A memorandum of the meeting by one who was there, for the file or for a superior, is the meeting's record and its entry, though written afterwards and sent to one who was not there; it is an entry of its own only where it adds argument or recommendation of its own.
+That a letter "on" a subject was written is not enough.
+
+A document's form and number (telegram 18, airgram A-2), its classification, its file and its transmission go in the cite, never in the line.
+
+*Out:* ~~A covering memorandum that adds nothing of its own is no entry where what it covers is entered;~~
+
+*In:* A covering memorandum that adds nothing of its own is no unit where what it covers is told;
+
+it is cited there.
+
+*Out:* ~~One that adds substance of its own is an entry.~~
+
+*Out:* ~~Minutes and a memorandum of conversation are the record of the meeting, not an act of their own: their entry is the meeting's entry.~~
+
+*Out:* ~~A debrief or report of the meeting made afterwards to others is an entry of its own.~~
+
+*In:* One that adds substance of its own is a unit.
+
+*In:* Minutes and a memorandum of conversation are the record of the meeting, not a unit of their own: they are told in the meeting's entry.
+
+*In:* A debrief or report of the meeting made afterwards to others is a unit of its own.
+
+*In:* A participant's memorandum of the meeting, for the file or for a superior, is the meeting's record, though written afterwards: it is told in the meeting's entry, and is a unit of its own only where it adds argument or recommendation.
 
 Minutes are a sitting (C7): the sitting's line names every item of business they list, with what they say of it: what was decided, argued or put off.
 
@@ -86,37 +262,173 @@ Minutes are a sitting (C7): the sitting's line names every item of business they
 
 ### C9 [97c5], What is not an entry
 
+*Out:* ~~**C9 [97c5]. What is not an entry.** Only:~~
+
+*In:* **C9 [97c5]. What is not told.** Only:
+
+- *Outside the brief*: outside the span (C3); or a sport, or a work of art or entertainment, with no trace in politics or policy.
+
+*Out:* ~~A crime is an entry.~~
+
+*Out:* ~~A public figure's life off the job is an entry (C5).~~
+
+*Out:* ~~The art and culture of the socialist states, and what their press prints of it, are entries;~~
+
+*In:* A crime is a unit.
+
+*In:* A public figure's life off the job is a unit (C5).
+
+*In:* The art and culture of the socialist states, and what their press prints of it, are units;
+
+their sport is not, unless it left a trace.
+
+- *Private*: the routine of a household or a day (a meal, sleep, the weather).
+
+…
+
+- *Covering papers*: a covering note or a transmittal that adds nothing of its own.
+
+*Out:* ~~A draft not sent, and the preparation of a meeting, are entries.~~
+
+*In:* A draft not sent, and the preparation of a meeting, are units.
+
+- *Chinese domestic reports*: in *Renmin ribao*'s reports on China's own economic and social affairs, one workshop's, worker's or commune's tool, output record or model deed, unless it is the first of its kind in the country;
+
+*Out:* ~~and a later report of a development already entered, unless it adds an act.~~
+
+*In:* and a later report of a development already told, unless it adds a unit.
+
+The clauses and the log of what is passed over:
+
 …
 
 (without citing it there), "adds nothing", "left for a later pass" and "left for the audit" are not grounds.
 
-*In:* A unit fused into another entry (C7) is not passed over: it is told there, and only where that entry's line gives its substance and its day.
+*Out:* ~~Run `python3 tools/daybook/leaveouts.py` on your note before you report: every line it prints is an item to enter, or to give its ground.~~
 
-Run `python3 tools/daybook/leaveouts.py` on your note before you report: every line it prints is an item to enter, or to give its ground.
+*In:* A unit fused into another entry (C7) is told there, not passed over, but only where that entry's line gives its substance and its day.
+
+*In:* Run `python3 tools/daybook/leaveouts.py` on your note before you report: every line it prints is a unit to tell, or to give its ground.
+
+### C10 [d06f], An item the owner cut short
+
+*Out:* ~~**C10 [d06f]. An item the owner cut short.** In the newspaper pages, clippings and screenshots the owner supplies, where the owner appears to have left an item out on purpose (only its headline, its tail or the edge of its column shows, beside items given whole), do not enter that item's matter and do not file it as a lead.~~
+
+*In:* **C10 [d06f]. An item the owner cut short.** In the newspaper pages, clippings and screenshots the owner supplies, where the owner appears to have left an item out on purpose (only its headline, its tail or the edge of its column shows, beside items given whole), do not tell that item's matter and do not file it as a lead.
+
+This gives way to the owner's words, to the same matter in an item given whole, and to a cut that looks like an accident.
+
+…
+
+### C17 [c749], Build on the entry
+
+**C17 [c749]. Build on the entry.** A reader or auditor may, and should, add to an entry already in.
+
+*Out:* ~~Where a source you cite gives more of the entry's own act than `c` says (who took part, the number, the words spoken, what was decided, the hour), put it into `c` by `add-words`, with the source cited for those words, and tag each person added.~~
+
+*Out:* ~~A parenthetical is not a second entry: a list of those present, a speech's points or a figure belong in `c`.~~
+
+*Out:* ~~An audit checks every entry against its cites and moves into `c` what a cite's parenthetical has of the entry's own act.~~
+
+*In:* Where a source you cite gives more of a unit the entry tells than `c` says (who took part, the number, the words spoken, what was decided, the hour), put it into `c` by `add-words`, with the source cited for those words, and tag each person added.
+
+*In:* A parenthetical is not a unit of its own: a list of those present, a speech's points or a figure belong in `c`.
+
+*In:* An audit checks every entry against its cites and moves into `c` what a cite's parenthetical has of the units the entry tells.
 
 ### C27 [ee3a], Accounts
 
 …
 
-A journalist's narrative is a secondary source: date its events by the record where there is one.
+A scholar's own reading of an act goes to a variant or the gloss (C15), not the line; a participant's account stays in the line as "X writes".
 
-*In:* What someone reports at a sitting, or in a record, is given as their report ("Ayub tells Harriman", "McCloy reports"), never as plain fact, whether it is fused into the sitting or heads an entry of its own.
+*Out:* ~~A journalist's narrative is a secondary source: date its events by the record where there is one.~~
+
+*In:* A journalist's narrative is a secondary source: date its units by the record where there is one.
+
+*In:* What someone reports is given as their report ("Ayub tells Harriman", "McCloy reports"), never as plain fact, fused or not.
+
+### C30 [683e], Register the witnesses
+
+…
+
+Independence is counted by distinct roots and agents, never by works.
+
+*Out:* ~~The record that constitutes the act (the statute, the order, the decision, the certified canvass) closes the units it constitutes.~~
+
+*In:* The record that constitutes the act (the statute, the order, the decision, the certified canvass) closes the parts of the line it constitutes.
+
+The forms:
+
+…
+
+### C31 [14ea], Passed over
+
+*Out:* ~~**C31 [14ea]. Passed over.** Your book-check file has a section "## Passed over": every dated event within the span that your source treats and you did not enter, a row each (page, date, the event in a few words, and which ground of C9 or C10).~~
+
+*In:* **C31 [14ea]. Passed over.** Your book-check file has a section "## Passed over": every unit within the span that your source dates and you did not tell, a row each (page, date, the unit in a few words, and which ground of C9 or C10).
+
+Say how the list was made.
+
+*Out:* ~~Never pass over a class of events in a blanket ("minor throughout").~~
+
+*In:* Never pass over a class of units in a blanket ("minor throughout").
+
+Want of room is not a ground: stop at a page boundary and say which pages are left.
+
+…
+
+### C32 [23ef], Leads
+
+*Out:* ~~**C32 [23ef]. Leads.** A lead is only what cannot yet go into the calendar from a source in hand: a source not reached or a host refused, an event no source read dates, a figure no source read gives, a thing you remember and have not checked, a press figure to propose.~~
+
+*Out:* ~~An event a source in hand dates, however loosely, is an entry, not a lead;~~
+
+*Out:* ~~so is an event reported with a partial or estimated figure (enter the source's figure, and "Check:" for the final one).~~
+
+*In:* **C32 [23ef]. Leads.** A lead is only what cannot yet go into the calendar from a source in hand: a source not reached or a host refused, a unit no source read dates, a figure no source read gives, a thing you remember and have not checked, a press figure to propose.
+
+*In:* A unit a source in hand dates, however loosely, is told, not a lead;
+
+*In:* so is a unit reported with a partial or estimated figure (tell the source's figure, and "Check:" for the final one).
+
+Leads go at the end of your book-check file, under the headings of `notes/leads.md`, with the entry concerned and where to look.
 
 ## `rules/briefs/reader.md`
 
 ### The work, for each source in order: 2
 
-*Now:*
+*Out:* ~~2. The whole source against the calendar over its span: each event the calendar has that the source treats takes its cite;~~
 
-2. The whole source against the calendar over its span: each event the calendar has that the source treats takes its cite; each event it lacks is a new entry (C5 to C10). Run `./bib dupes` on each event before you add it, and compare it with every entry the list gives; where one records the event, add to that one.
+*Out:* ~~each event it lacks is a new entry (C5 to C10).~~
 
-*Proposed:*
+*Out:* ~~Run `./bib dupes` on each event before you add it, and compare it with every entry the list gives;~~
 
-2. The whole source against the calendar over its span: each unit the calendar tells that the source treats takes its cite; each unit it does not tell is told, in a new entry or fused into one already in, as C7 allows (C5 to C10). For each new entry: claim it in the ledger, then run `./bib dupes <id>` on it, alone, and compare it with every entry the list gives, before you write its `add`. Where one tells the unit, add to that one and release your claim (`./bib ledger drop`). `./bib patch-check` refuses an `add` on which `./bib dupes <id>` was not run.
+*Out:* ~~where one records the event, add to that one.~~
+
+*In:* 2. The whole source against the calendar over its span: each unit the calendar tells that the source treats takes its cite;
+
+*In:* each unit it does not tell is told, in a new entry or fused into one already in, as C7 allows (C5 to C10).
+
+*In:* For each new entry: claim it in the ledger, then run `./bib dupes <id>` on it, alone, and compare it with every entry the list gives, before you write its `add`.
+
+*In:* Where one tells the unit, add to that one and release your claim (`./bib ledger drop`).
+
+*In:* `./bib patch-check` refuses an `add` on which `./bib dupes <id>` was not run.
+
+### The faults audits find most often: 3
+
+*Out:* ~~3. Calling an event "not found" without running `./bib dupes` on it, and without a search by date, name and thread.~~
+
+*Out:* ~~4. Two acts in one entry (C7).~~
+
+*In:* 3. Calling a unit "not found" without running `./bib dupes` on it, and without a search by date, name and thread.
+
+*In:* 4. A unit told in two entries, or divided between them (C7).
 
 ### The faults audits find most often: 12
 
-*In:* 12. Telling a unit a second time, or splitting out of a sitting a view, position or other item C7 keeps in it (C7).
+*In:* 12. Splitting out of a sitting a view, position or other item C7 keeps in it (C7).
 
 ## `rules/briefs/auditor.md`
 
@@ -135,3 +447,31 @@ Each field (date, place, time) against the record (C14).
 *In:* A fusion or a split that C7 allows either way is no fault: leave it as the reader made it.
 
 Tags, places and threads a script set: check one entry in five, and all of them if you find two faults.
+
+### The work: 5
+
+*Out:* ~~5. Each entry against its cites (C17): what a cite's parenthetical gives of the entry's own act goes into `c`.~~
+
+*In:* 5. Each entry against its cites (C17): what a cite's parenthetical gives of the units the entry tells goes into `c`.
+
+## `rules/briefs/merger.md`
+
+### The work, for each patch in order: 3
+
+3. After: settle every conflict and flagged duplicate the merge wrote (`./bib conflicts`;
+
+*Out:* ~~`resolve`, `combine`), by the rules, never by dropping a cite or a sentence another run wrote.~~
+
+*In:* `resolve`, `combine`), by the rules, never by dropping a cite or a sentence another run wrote: a flagged pair that tells one unit is fused (`combine`);
+
+*In:* one that C7 allows either way stands (`resolve --take keep`).
+
+Copy the run's leads into `notes/leads.md` and its press lines into `notes/press.md`.
+
+## `rules/README.md`
+
+### Limits
+
+*Out:* ~~| `rules/content.md` | 32 KB |~~
+
+*In:* | `rules/content.md` | 36 KB |

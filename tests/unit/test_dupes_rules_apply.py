@@ -1,0 +1,22 @@
+"""tools/workflow/dupes_rules_apply.py: the proposal still applies to the rules as they stand."""
+import os
+import shutil
+import sys
+
+ROOT = os.path.join(os.path.dirname(__file__), "..", "..")
+sys.path.insert(0, os.path.join(ROOT, "tools", "workflow"))
+import dupes_rules_apply  # noqa: E402
+
+FILES = ["rules/content.md", "rules/README.md", "rules/briefs/reader.md", "rules/briefs/auditor.md", "rules/briefs/merger.md"]
+
+
+def test_applies_cleanly_and_says_unit(tmp_path):
+    for f in FILES:
+        os.makedirs(tmp_path / os.path.dirname(f), exist_ok=True)
+        shutil.copy(os.path.join(ROOT, f), tmp_path / f)
+    dupes_rules_apply.apply(str(tmp_path))
+    content = (tmp_path / "rules/content.md").read_text()
+    assert "**C7 [42d6]. One unit, one telling: fusing and splitting.**" in content
+    assert "is an entry" not in content
+    assert "- `unit_of`:" in content and "part_of" not in content
+    assert "| `rules/content.md` | 36 KB |" in (tmp_path / "rules/README.md").read_text()
