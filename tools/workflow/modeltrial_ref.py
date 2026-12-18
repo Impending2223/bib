@@ -110,8 +110,35 @@ def ops(path):
             yield k, o[k] or {}
 
 
+SEARCH = os.path.join(OUT, "ref", "search", "reader")
+
+
+def search_runs():
+    """The one-in-five search (tools/workflow/modeltrial_search.py): its patch's new entries, each with the list whose
+    documents it cites, as a run of its own ("search"). Its other ops touch the arms' entries copied into its tree and
+    are not pooled."""
+    lists = {lst: set(list_docs(lst)) for lst in ("2", "5", "8")}
+    for p in glob.glob(os.path.join(SEARCH, "*-frus-1961-09-s.yaml")):
+        for k, body in ops(p):
+            if k != "add":
+                continue
+            e = body.get("entry") or body
+            ds = set(docs_in(e.get("n"))) | set(docs_in(e.get("c")))
+            lst = next((l for l in sorted(lists) if ds & lists[l]), None)
+            if lst:
+                yield lst, e
+
+
 def pool_rows():
     rows = []
+    for lst, e in search_runs():
+        rows.append({"reader": "search", "list": lst, "stage": "reader", "kind": "add", "id": e.get("id"),
+                     "date": str(e.get("date") or ""), "thread": e.get("thread") or "",
+                     "names": " ".join(t for t in e.get("tags") or [] if str(t).startswith("name:")),
+                     "docs": " ".join(docs_in(e.get("n")) + [d for d in docs_in(e.get("c")) if d not in
+                                                            docs_in(e.get("n"))]),
+                     "part_of": e.get("part_of") or "", "c": plain(str(e.get("c") or "")).replace("\n", " "),
+                     "_entry": e})
     for r, lst, stage, path in runs():
         for k, body in ops(path):
             if k == "add":
