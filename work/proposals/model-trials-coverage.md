@@ -117,3 +117,28 @@ You scrapped it. Its pieces did not stay under the 100,000-token price step: the
 2. Are the merger's folds right? On the two-reader merges it folded 32 acts the judges call separate into another entry's line. A sample of them could be put to you as questionnaire items.
 
 The default, under S2, is to change nothing until you rule.
+
+## Two readers or three (Dec. 18, 2026, after the owner's ruling)
+
+You chose two readers and no audit, and asked whether the house should use three: one Sonnet and two Haiku. The trial has the readers to answer it before any merge, but it merged only two patches. Over the three lists, before merging (`modeltrial_score.py coverage --recipe ...`):
+
+| Readers | Cost of reading | Real acts with a sound entry |
+|---|---|---|
+| Sonnet sm1 alone | $14.85 | 46% |
+| sm1 and one Haiku (hm1) | $19.16 | 51% |
+| sm1 and the lean Haiku (hl) | $19.55 | 53% |
+| sm1 and two Haiku (hm1, hm2) | $23.14 | 54% |
+| sm1, hm1 and the lean Haiku | $23.86 | 56% |
+| sm1, hm1 and a Sonnet reader of the documents "names" marked | $21.50 | 57% |
+| sm1 and a second Sonnet (sm3) | $29.80 | 55% |
+
+A second Haiku reader adds about three to five points for about $4. That is a better buy than a second Sonnet reader. Two things are not known.
+
+- **The merge of three patches.** Merging two cost $6.49 for the three lists, against $1.68 for one. A third patch would cost more again, and the merger folded about four points' worth of acts into other entries with two patches; with three it may fold more.
+- **The lean agent.** Both of the best mixes use the lean Haiku reader. It was one run, so its lead may be chance.
+
+The way to settle the first is one more merge, needing no new reading: the three patches sm1, hm1 and hl merged on lists 2, 5 and 8 under your revised rules, then judged by Sonnet. My estimate is about $10 for the merges, from the two-patch merges' $6.49, and about $4 for judging.
+
+My recommendation: one Sonnet and two Haiku, both lean, if that merge keeps most of the gain. Until then, two readers is the specification that has been tested whole.
+
+The default, under S2, is to wait for the owner before running the merge, as it spends money.

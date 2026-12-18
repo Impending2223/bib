@@ -259,7 +259,8 @@ def costs():
     return out
 
 
-def coverage():
+def coverage(asked=None):
+    """asked: recipes to price on the three lists, each a list of ways (`coverage --recipe "sm1 hm1" ...`)."""
     versions, same, docs, _, _ = load()
     with open(os.path.join(ref.REF, "search", "drawn.tsv"), newline="") as f:
         drawn = {r["doc"] for r in csv.DictReader(f, delimiter="\t")}
@@ -338,6 +339,18 @@ def coverage():
                 print("  $%6.2f  sound %3.0f%%  found %3.0f%%  (search's documents %3.0f%%)  %s"
                       % (r[0], 100.0 * r[1] / total, 100.0 * r[2] / total, 100.0 * r[3] / dtotal, r[4]))
 
+    if asked:
+        for pick in asked:
+            total = sum(len(real[l]) for l in "258")
+            if not all(n in ways[l] for l in "258" for n in pick):
+                print("  %-28s not on all three lists" % " + ".join(pick))
+                continue
+            cost = sum(ways[l][n][1] for l in "258" for n in pick)
+            snd = sum(len(set().union(*[ways[l][n][3] for n in pick])) for l in "258")
+            f = sum(len(set().union(*[ways[l][n][2] for n in pick])) for l in "258")
+            print("  %-28s $%6.2f  sound %3.0f%%  found %3.0f%%" % (" + ".join(pick), cost, 100.0 * snd / total,
+                                                                    100.0 * f / total))
+        return
     frontier(["2", "5", "8"], "The three lists")
     frontier(["5"], "List 5 alone")
 
@@ -371,6 +384,8 @@ def coverage():
 
 
 def main(argv):
+    if argv[:1] == ["coverage"] and "--recipe" in argv:
+        return coverage([argv[i + 1].split() for i, a in enumerate(argv) if a == "--recipe"])
     if argv[:1] == ["coverage"]:
         return coverage()
     if argv[:1] == ["scripts"]:
