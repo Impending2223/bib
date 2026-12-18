@@ -57,3 +57,56 @@ The other 13 Chinese names in the patch agree with the pages, and their Pinyin a
 - `cal.1966-09-17.china`: the consul general Xu Ren has no characters in the line. The page prints 徐仁.
 - `cal.1967-07-21.china`: the line writes "Beijing". C13 keeps "Peking".
 - None of the Chinese officials in this patch has a register row or a `name:` tag (C12).
+
+## Second audit (Dec. 18, 2026)
+
+A second audit of the same patch, by Claude (Opus). The first audit's mends were already in the patch.
+
+### What was checked
+
+- All 17 ops as the first audit left them: 16 edits and 1 tag. Every base was still current (`./bib show`).
+- Text lost: a script compared each edit's `c` and `n` with the entry as it stands, leaving out the characters. The only differences were the settled Checks and the intended changes. Nothing was lost.
+- The pages, read again on the page images of a fresh Drive copy: *Waijiao dashiji*, III, pp. 114, 122, 127, 137, 140, 143, 150, 160, 161, 164, 166, 173, 192, 203 and 209 (printed page = PDF page − 8), and MacFarquhar and Schoenhals, pp. 223 and 225. Each character the patch writes agrees with its page. On p. 164 I read the name at 600 dpi: it is 李颉, as the first audit found. The copies and images were deleted after reading.
+- A second sample of the left rows: left rows 3, 8, 13 ... 173 (35 rows), a different set from the first audit's.
+- `./bib patch-check` on the mended patch gives 0 errors and 0 warnings.
+
+### Mends to the ops
+
+- `cal.1966-09-17.china`: the consul general Xu Ren now has his characters, 徐仁, from p. 127 (C13). The cite names them.
+- `cal.1967-04-21.china`: the line said the shooting was by "Indonesian marines' fighters". Page 150 prints 雅加达印尼伞兵战斗团, the Jakarta paratroop combat team. The line now says so, the cite names the page's words, and the edit is `kind: correct`.
+- `cal.1966-06-30.china`: the line called the Soviet official "counsellor". Page 114 prints 公使衔参赞, minister-counsellor. The line now says "minister-counsellor", the Check is worded to match, and the edit is `kind: correct`.
+- `cal.1967-07-21.china`: the line wrote "Beijing". C13 keeps "Peking", so the line now has "Peking". The quotation in the note keeps the book's "Beijing".
+
+### Faults by kind (this audit)
+
+- A reading guessed: 0 in the patch's ops.
+- A Check dropped while unsettled: 0.
+- A name tag on the wrong person: 0. The one tag op (`name:dong-yueqian`) is right.
+- Text lost: 0.
+- A fact in a line that the cited page contradicts: 2 (marines; counsellor). Both mended.
+- Characters missing after a Chinese name the page prints: 1 (Xu Ren). Mended.
+- A place written against C13: 1 (Beijing). Mended.
+- Ops struck: 0. Ops added: 4 (3 edits and 1 tag, below).
+
+### The left rows (second sample of 35)
+
+3 rows could have been settled, and the patch now settles them:
+
+- Left row 3, `cal.1966-06-20.china`. The line wrote Cambodia's ambassador as "Chang Kang", a reading of 张岗. Five entries of 1964 and 1965 name Cambodia's ambassador in Peking Truong Cang, two of them with the same characters 张岗. By the rule in `entries.md`, "Characters" (the same person, by the same office, romanized elsewhere in the tree), he is Truong Cang. The new edit writes Truong Cang, names those entries in the note, and drops the Check. Those entries cite only Chinese sources, so the form Truong Cang itself still rests on no Latin printing.
+- Left row 48, `cal.1967-01-30.china-leadership-5`, in part. `cal.1968-09-27.china-leadership-3` gives the same office and the same characters 西吞·库马丹 as Sithon Kommadam. The new edit writes "Sithon" for the line's "Sithone". The Check is narrowed to the second man, 西萨纳·西山. `cal.1961-02-10.china-leadership-14` has a Sisana Sisane 西沙纳·西山, but one character is different, and the office is not the same.
+- Left row 133, `cal.1968-09-24.china-leadership`. The line had "the nianpu's Saif Ahmed Zalai", a reading of the characters. FRUS 1964-68, XXI, list of persons, has "Dhalai, Sayf Ahmad, Foreign Minister of Southern Yemen". `cal.1968-09-17.china-leadership-4` already names him Sayf Ahmad al-Dhalai on the same visit. The Check's second point, that the series has no South Yemen polity, is out of date: `polity:yd` exists, and the entry carries it. The new edit writes Sayf Ahmad al-Dhalai and drops the Check, and a tag op adds `name:dhalai-sayf-ahmad`.
+
+The left-list still lists these 3 rows. The patch settles them.
+
+32 rows were rightly left:
+
+- Japanese names with no cited authority for the reading: 7 rows (rows 38, 53, 58, 103, 108, 113 and 158). The tree's "Shirato Kimio" for 白土吾夫 (`cal.1960-08-12.china-leadership-7`) cites no Latin source, so it is no authority (C13).
+- Foreign names with no Latin source in the tree, the FRUS lists, the register or the names table: 13 rows (rows 8, 18, 28, 68, 73, 78, 83, 88, 93, 98, 123, 143 and 153). For row 123, the Hong Kong film workers 傅奇 and 石慧 are to be written as Hong Kong wrote them (C13), and no source at hand prints that.
+- Checks that are not about a name: 12 rows (rows 13, 23, 33, 43, 63, 118, 128, 138, 148, 163, 168 and 173). These need a source to be read, not a names pass.
+
+### Seen in passing, not changed
+
+- `cal.1967-11-27.china-leadership-3` (left row 108) writes the Japanese leader 林才 as "Hayashi". That is a reading worked out from the characters, which C13 does not allow. The Check on his name rightly stays.
+- `cal.1967-10-01.china` (left row 98) writes the Indian chargé 沙梯 as "Shati", without quotation marks and without the characters on the line (`entries.md`, "Characters").
+- None of the Chinese officials this patch names has a register row or a `name:` tag (C12), as the first audit said. Neither does Anthony Grey, or Truong Cang. The register also has two rows for one man, `al-dhalai` and `dhalai-sayf-ahmad`. A tagging pass should take these up. This audit adds no register rows.
+- While working, this audit wrote a check log to `check-before.txt` at the top of the shared scratchpad. That name may have overwritten another agent's file.
