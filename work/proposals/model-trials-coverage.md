@@ -166,3 +166,19 @@ The fold check was run again on both merges against the rebuilt reference, one S
 So the third reader adds about 4 points after merging (about 50% to about 54%) for $3.90 more, about $1 a point. That is about the rate at which the second reader paid its way before merging (sm1 alone 46% for $14.85; with hm1 51% for $19.16). On this trial the second Haiku earns its place. Two cautions: each arm ran once, and the second Haiku was the lean reader, which did better than the ordinary Haiku readers (28% against 19% to 23%) and may have been lucky. Under the new S11 every reader is lean, so the house standard would use the same kind of reader the trial did.
 
 What the merges still lose is small and of one kind: acts a document mentions in passing (a resolution, a roundup, an announcement, a telephone call), which the merger folded into the entry for the document's own act. The merger brief's new step 3 (the kept line must tell every unit the dropped entry told) is aimed at exactly this.
+
+## The writing: what the trial did not measure, and a sample for the owner (Dec. 18, 2026)
+
+You ruled that two readers, Sonnet and Haiku, with no audit, stays the standard ("No, it seems like two readers, Sonnet and Haiku, and no audit is the safer default."), and that you want qualitative sampling. You adopted the Sonnet reader and Opus audit partly on the impression that Sonnet alone wrote worse: to the house style, and in lucid, dense, compact prose with a perceptive choice of detail.
+
+The trial did not measure that. Its judges asked whether an entry tells a real act, with the right date and the right facts; not how well it is written.
+
+One figure bears on it, from a comparison of the Sonnet reader's patches (arm so) with the same patches after the Opus audit, by entry id, on the three lists: the audit left the line (`c`) as Sonnet wrote it in 386 of 465 entries (83%). It changed 79, and rewrote 25 of them heavily (under 80% alike); it added 100 entries of its own. So under the old standard most of what a reader of the calendar sees was Sonnet's prose already. The audit's gain, where there was one, was in what it added and corrected, not in the prose. Whether its 79 changes were better writing is a question for you.
+
+A sample, on one page like the questionnaire, each pair shown blind and in random order, you choosing the better line or "the same", with a note if you like:
+
+1. The audit's changes: 20 of the 79 lines the Opus audit changed, before and after. Did the audit improve the writing?
+2. Sonnet against Haiku: 20 acts both separate readers entered (sm1 and hm1), the two lines side by side. Is the Haiku reader's writing worse, and how?
+3. What the merge keeps: 10 acts from the two-reader merges, the merged line beside the two readers' lines. The trial's mergers often kept the longest line; the new merger brief keeps differing facts as a Check. Does the merge keep the better writing?
+
+About 50 pairs, a script's work and no agent; nothing spent but your time. The default, under S2, is not to build it until you say so.
