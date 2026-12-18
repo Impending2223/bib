@@ -64,3 +64,11 @@ The harness hands the session's queued messages to background agents that are ru
 - the Sonnet reader of list 8 for the so arm.
 
 The rest held only a generic line and the notices of their own commands. One message speaks of "the Haiku readers" in general. None names the model that read the patch an auditor was given, so the auditors stay blind on that point. Every agent that saw them read them as context, not as its task.
+
+### The lean test and the tests of Dec. 18, 2026
+
+At the owner's word ("Yes, run the lean test. Immediate."; then "Both. Immediate." for the two tests of `work/proposals/model-trials-coverage.md`), all as the `lean` agent type, no audits: arm hl (Haiku) on lists 2, 5 and 8 and arm sl (Sonnet) on list 5; the names test, arms sn (the documents the names script marked for sm1) and sc (as many unmarked documents, nearest in length), lean Sonnet readers in trees holding sm1's saved work; the merge test, mg, a lean Sonnet merger of sm1's and hm1's patches of list 5 (`modeltrial.py` point 10). These ran beside each other, ten at once at the most, past the trial's four at a time: the owner asked for them at once, and each has its own tree.
+
+The control's documents are shorter than the marked ones on lists 2 and 8 (25,819 characters against 37,518; 16,971 against 20,785), there being no unmarked document as long as the longest marked; on list 5 they match (5,143 against 5,135). The results are compared by the dollar as well as by the document.
+
+sl's code is "h", a slip: the trial's codes avoid the letters h, s and o, and the test that says so found it after sl's reader had started. It is kept, so that the saved work matches the code.
