@@ -203,7 +203,8 @@ def share(rows, ms):
 
 def main(argv):
     if argv == ["--all"]:
-        dirs = sorted(glob.glob(os.path.join(ref.OUT, "*", "*", "reader")))
+        dirs = sorted(d for d in glob.glob(os.path.join(ref.OUT, "*", "*", "reader"))
+                      if d.split(os.sep)[-2] in ("2", "5", "8"))  # not the search (ref/search/reader)
     else:
         dirs = argv
     out = []
