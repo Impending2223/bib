@@ -2,6 +2,38 @@
 
 This is the audit of `f17-file-13.tsv`, the threads filing of data rows 2845-3081 of `notes/leftovers/threads-to-file-2026-12-16.tsv` (file lines 2846-3082, 237 entries, Jan. 1960 to Nov. 1968). I mended the TSV in place. Nothing was applied or committed.
 
+The file has had two audits. The first, of Dec. 17, is the body of this note, from "What I read" on. A second audit was run on Dec. 18, on the file as the first audit left it. Its results come first.
+
+## The second audit (Dec. 18)
+
+What I read: the job brief and the assignment; the owner's words of Dec. 16 ("# threads" and the answers to "Threads, 1 of 8" to "8 of 8"); `notes/proposals/regional-threads-2026-11-28.md`; the STYLE notes of `tools/threads/rebuild.py`, `apply_new.py` and `check_new_tsv.py`; the threads of `lists/cal/th.yaml` the file uses; the first audit below and the two earlier reports.
+
+The checks by script, run after the mend: `python3 -I tools/threads/check_new_tsv.py notes/threads/new/f17-file-13.tsv --slice notes/leftovers/threads-to-file-2026-12-16.tsv 2845 3081` gave 0 faults. A second script of my own, written apart from that tool, gave the same results:
+
+- 237 rows, one for each id of the slice, and no other ids.
+- Every row has four columns.
+- Every slug is in `lists/cal/th.yaml`.
+- No also holds its row's primary, and none lists a slug twice.
+- No row puts a thread beside its own parent or child.
+
+What I read by eye, each entry whole with `./bib show`, against its row and its line in the slice:
+
+- All 51 rows whose basis begins "settled:".
+- A sample of one in five of the other 186 rows: 37 rows, drawn with Python's `random.sample` and seed 1218.
+- I also read the four rows the first audit changed that neither set holds (`cal.1960-10-04.europe-and-the-alliance-turkey`, `cal.1960-07-19.europe-and-the-alliance-7`, `cal.1963-07-18.testing`, `cal.1960-05-04.europe-and-the-alliance-3`). I agree with the first audit's changes to them.
+
+Faults found: 1, in the sample. None was found among the settled rows. One fault in the sample is under the two that would call for reading every row, so I did not read the rest again. The first audit had already read them all.
+
+- A primary chosen against the file's own test: 1. `cal.1961-02-17.economy` (Brentano with Kennedy and Rusk) was filed under West Germany. Most of its line is the American balance of payments. The file files the Bonn mission and the offset of 1960-61 under Economy, with West Germany in also. I made Economy the primary again, with west-germany, europe-and-the-alliance and berlin-and-vienna in also. `cm-b.tsv` also keeps this entry under Economy, so the two files now agree.
+
+Rows changed by the second audit: 1. Its basis keeps its earlier text and adds a note in brackets beginning "second audit, Dec. 18". With the first audit's 17, 18 rows of the file have been changed by audit.
+
+Rows whose basis begins "health:": 0.
+
+The dry run after the mend, `python3 tools/threads/apply_new.py --dry-run notes/threads/new/f17-file-13.tsv`, ended: "entries read 237; thread changed 102; also changed 75; unchanged 60" and "dry run: nothing written".
+
+One more choice for the owner, not a fault: `cal.1968-11-14.europe-and-the-alliance` (the NATO ministers after the invasion of Czechoslovakia) has soviet-union in also. The Soviet Union's Czechoslovakia subthread would also fit.
+
 ## What I read
 
 - The job brief (`rules/briefs/job.md`) and the assignment.
