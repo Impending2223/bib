@@ -8,6 +8,8 @@ On the night of Dec. 17-18 the old session merged the 30 audited patches of Dec.
 
 ## What the owner does
 
+Done on the owner's word ("Please do re the tasks.", about 2:05 p.m.): "Model trials" turned off the two tasks below and set a one-time scheduled task that starts the new session at 5:06 p.m. Pacific, Dec. 18, with the instructions below as its first message.
+
 1. Turn off the old session's two scheduled tasks, "Weekday resume (working hours)" and "Weekday pause (working hours)", so it does not wake at 5:04 p.m. The session "Model trials" can do this on the owner's word.
 2. Start the new session after 5 p.m. Pacific, without Ultracode, on the repository Impending2223/bib, with the instructions below as its first message. "Model trials" can start it with a scheduled task on the owner's word, or the owner can start it.
 
@@ -19,7 +21,7 @@ On the night of Dec. 17-18 the old session merged the 30 audited patches of Dec.
 ## The instructions
 
 ```
-You are the session that runs the 1968 series' queue (repository Impending2223/bib), from Dec. 18, 2026, in place of the session "Queued tasks orchestration", which the owner has relieved of it.
+You are the session that runs the 1968 series' queue (repository Impending2223/bib), from Dec. 18, 2026, in place of the session "Queued tasks orchestration", which the owner has relieved of it. If the repository is not checked out here, attach it and clone it first.
 
 First read, as the rules require: CLAUDE.md, rules/README.md, rules/running.md, work/queue.md and work/questions.md, on main. Then read rules/owner-words/2026-12.md from "Dec. 18, 2026" to its end on branch claude/dreamy-pasteur-5sz9fm, and work/proposals/new-orchestrator.md on the same branch: they say why you are here.
 
@@ -34,9 +36,9 @@ The first job is the clean-up, in this order.
 1. Make a new branch from commit 8f0cc758 of branch claude/epic-meitner-egg2mr: the last commit before the night's merges of Dec. 18. Leave claude/epic-meitner-egg2mr as it is; it is the record.
 2. Merge origin/main into your branch, so the owner's revised rules and briefs are in force (C1, C7, C8 and the merger brief). Where the two conflict, keep both sides of rules/owner-words/2026-12.md in date order, and keep main's rules and briefs. Then ./bib rules stamp, ./bib rules, ./bib check.
 3. Take work/queue.md from commit 6c0d81ed of claude/epic-meitner-egg2mr and put it in your branch, with its Running item replaced by this clean-up. Take work/questions.md from commit 09b149f3 of the same branch; drop any of its questions that the re-merge makes moot.
-4. Merge the 30 audited patches inbox/2026-12-17-*, one at a time, each by a Sonnet merger agent under rules/briefs/merger.md, the assignment naming only the patch and the others at work. Commit after each merge (the merger does not). A patch that fails ./bib patch-check is not merged (S14): put it in work/questions.md with its errors and go on to the next.
+4. Merge the 30 audited patches inbox/2026-12-17-*.yaml (the .tsv files beside some of them are their left-over lists, not patches), one at a time, each by a Sonnet merger agent under rules/briefs/merger.md, the assignment naming only the patch and the others at work. Commit after each merge (the merger does not). A patch that fails ./bib patch-check is not merged (S14): put it in work/questions.md with its errors and go on to the next.
 5. The two patches the old session's fix agent wrote from pages it read (2026-12-18-review-fixes-notes, DSB Feb. 13, 1961, pp. 244, 246; 2026-12-18-review-fixes-xue, Jin Chongji, Chen Yun zhuan III, 1277) are not carried over. Queue those pages as a reading, after the item "Reader standard".
-6. Make the two scheduled tasks for working hours point at this session and your branch (S1), with the prompts of the old session's two tasks of that name, the branch changed.
+6. Make the two scheduled tasks for working hours point at this session and your branch (S1), with the prompts of the old session's two tasks of that name ("Weekday resume (working hours)" and "Weekday pause (working hours)", now turned off; list_triggers shows them), the branch changed.
 7. Then take up the queue in its order. Its first items are the scripted applies of "Threads rebuilt" and "Places", alone (S13), then "Reader standard: two readers, no audit": the owner's ruling is in rules/owner-words/2026-12.md; change rules/running.md and the reader, auditor and merger briefs as rules/README.md says. Whether a second Haiku reader joins the standard waits on the three-patch merge test the session "Model trials" is running; it will report to the owner.
 
 Push to your branch after each step. Make no pull request unless the owner asks or the rules call for one (S17).
