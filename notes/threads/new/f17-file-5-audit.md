@@ -7,7 +7,7 @@ This audit checks `notes/threads/new/f17-file-5.tsv`. The file should hold data 
 - `rules/briefs/job.md`, `CLAUDE.md`, the owner's Dec. 16 notes under "# threads" and the answers after them in `rules/owner-words/2026-12.md`, `notes/proposals/regional-threads-2026-11-28.md`, the STYLE note at the head of `tools/threads/rebuild.py`, and the docstring and code of `tools/threads/apply_new.py`.
 - The thread tree in `lists/cal/th.yaml`: every slug and its parent, and the statements of the threads this file uses most (China: Agriculture, Irrigation, Famine, Twelve Articles, Sixty Articles, Finance and economy, Leadership, the Center's daily work, Foreign affairs, Forests, Railways and inland transport, Political-legal work, United front and nationalities, Propaganda and culture, the models; the top-level Farm and Oil).
 - The two earlier reports: the first filer's (237 rows, 15 unsure, 3 rows with a "health:" basis) and the unsure pass's (15 rows settled, basis "settled:").
-- The entry as it now stands for every row (thread and `also:`, by script), to see what each row would change: 125 rows change an entry, 112 leave it as it is.
+- The entry as it now stands for every row (thread and `also:`, by script), to see what each row would change. After the mend, 125 rows change an entry (90 its primary thread, 35 its `also:` alone) and 112 leave it as it is; row 208 differs only in the order of its `also:`, which the apply script keeps.
 - Entries read whole with `./bib show`: the sample, the settled rows, and eight more rows whose change I wanted to see (below).
 
 ## The sample
