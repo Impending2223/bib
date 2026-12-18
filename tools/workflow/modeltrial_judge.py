@@ -31,7 +31,8 @@ key under notes/model-trial/ref/judge/ and the judges' batches outside the repos
    dropped it from the set on Dec. 17, 2026, with the new C7 and C8 (rules/owner-words/2026-12.md). Its answers
    stay in the judges' files and are neither checked nor compared.)
    - same/same: which of the versions record the same act? the versions' letters, a bar between acts ("A C | B").
-5. An item's id is a hash of the versions it asks about, so items made again (another list added) keep their ids and
+5. A group is named by its list and its least id, with ~2, ~3 ... where groups share one (runs reuse ids; the draw of
+   point 2 goes by the name without it). An item's id is a hash of the versions it asks about, so items made again (another list added) keep their ids and
    the answers already given. The items are shuffled (seed SEED), so a group's items do not stand together.
 6. compare: an answer of two judges that is the same stands; one that differs goes to the owner (the questionnaire).
 7. questionnaire: about fifty items for the owner (proposal, section 4, "Fourth"): from each list, OWNER_DIFFER items
@@ -139,7 +140,7 @@ def build(lists=None):
     stages = {}
     for r in rows:
         stages.setdefault(r["list"], set()).add((r["reader"], r["stage"]))
-    items, key = [], []
+    items, key, taken = [], [], set()
     for g in gs:
         lst = g[0]["list"]
         versions = {}
@@ -150,6 +151,11 @@ def build(lists=None):
                    and len({(r["date"], " ".join(sorted(r["docs"].split()))) for r in g}) == 1)
         gid = "%s.%s" % (lst, min(r["id"] or "" for r in g))
         drawn = int(hashlib.sha1(("%s %s" % (SEED, gid)).encode()).hexdigest(), 16) % 5 == 0  # one in five
+        n = 1
+        while gid in taken:  # two groups can share their least id (runs reuse ids): the key keeps them apart
+            n += 1
+            gid = "%s.%s~%d" % (lst, min(r["id"] or "" for r in g), n)
+        taken.add(gid)
         if settled and not drawn:
             key.append({"item": "", "group": gid, "kind": "settled", "letter": "",
                         "runs": " ".join("%s/%s:%s" % (r["reader"], r["stage"], r["id"]) for r in g)})
