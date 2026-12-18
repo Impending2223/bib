@@ -358,7 +358,9 @@ def coverage(asked=None):
     # saved as <merge>/<list>/reader; what it was given is the union of its sources, shown beside it.
     arms = [("ma", "one reader with an audit (so, Opus audit), merged under the new rules", [("so", "audit-opus")]),
             ("mg", "two readers, no audit (sm1, hm1), merged under the new rules", [("sm1", "reader"), ("hm1", "reader")]),
-            ("mo", "two readers, no audit (sm1, hm1), merged under the old rules", [("sm1", "reader"), ("hm1", "reader")])]
+            ("mo", "two readers, no audit (sm1, hm1), merged under the old rules", [("sm1", "reader"), ("hm1", "reader")]),
+            ("m3", "three readers, no audit (sm1, hm1, hl), merged under the new rules",
+             [("sm1", "reader"), ("hm1", "reader"), ("hl", "reader")])]
     print("\nThe end-to-end test: the merged calendar against what the merger was given")
     for m, label, srcs in arms:
         lists = [l for l in "258" if (m, l, "merge") in price]

@@ -106,6 +106,7 @@ MERGE = {"list": "5", "patches": ["sm1", "hm1"], "code": "e", "run": "mg"}
 MERGES = {"mo": {"code": "e", "list": "5", "from": [("sm1", None), ("hm1", None)], "old": True},
           "mg": {"code": "z", "list": "5", "from": [("sm1", None), ("hm1", None)]},
           "ma": {"code": "t", "list": "5", "from": [("so", "opus")]},
+          "m3": {"code": "u", "list": "5", "from": [("sm1", None), ("hm1", None), ("hl", None)]},  # Dec. 18: three readers
           }  # mc, the pieces' merge (code l), dropped with the pieces: the owner, Dec. 18, "scrap the 100K test"
 PIECE_DOCS, PIECE_CHARS = 4, 25000
 MARKING = {
@@ -533,10 +534,12 @@ def mprompt(m="mg", lst=None):
                 "the merge flags, and any other you see, by the rules, keeping what each reading has that the other "
                 "lacks. Put your report also in `%s`.\n" % merge_note(m, lst))
     else:
-        out += ("\n## Trial instruction\n\nNeither patch was audited: merge them as they stand, step 1's first sentence "
-                "notwithstanding. They are two separate readings of the same documents, so many entries of the second "
-                "are the same acts as entries of the first. Settle each duplicate the merge flags, and any other you "
-                "see, by the rules, keeping what each reading has that the other lacks. Put your report also in `%s`.\n"
+        n = len(srcs)
+        out += ("\n## Trial instruction\n\n%s audited: merge them as they stand, step 1's first sentence "
+                "notwithstanding. They are %s separate readings of the same documents, so many entries of a later patch "
+                "are the same acts as entries of an earlier one. Settle each duplicate the merge flags, and any other "
+                "you see, by the rules, keeping what each reading has that the others lack." % (
+                    "Neither patch was" if n == 2 else "No patch was", "two" if n == 2 else "%d" % n) + " Put your report also in `%s`.\n"
                 % merge_note(m, lst))
     return out
 

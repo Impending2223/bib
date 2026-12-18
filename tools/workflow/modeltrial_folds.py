@@ -12,7 +12,8 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import modeltrial_score as S  # noqa: E402
 
-MERGES = (("mg", ("sm1/reader", "hm1/reader")), ("ma", ("so/audit-opus",)), ("mo", ("sm1/reader", "hm1/reader")))
+MERGES = (("mg", ("sm1/reader", "hm1/reader")), ("ma", ("so/audit-opus",)), ("mo", ("sm1/reader", "hm1/reader")),
+          ("m3", ("sm1/reader", "hm1/reader", "hl/reader")))
 
 
 def main():
