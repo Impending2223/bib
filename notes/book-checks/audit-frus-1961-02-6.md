@@ -58,6 +58,8 @@ The reader's six rows (all outside the span) stand. Added: telegram 2271 of Feb.
 
 Patch-check refuses links to entries only in unmerged patches, so these "See" links were taken out; add them once frus-1961-02-3, -4 and -5 are in: `cal.1961-02-16.middle-east-2`, `-8` (from the XVII 15 entries); `cal.1961-02-21.cuba-2`, `-3` (X 51); `cal.1961-02-20.laos-7`, `cal.1961-02-28.laos-3` (XXIV 20); `cal.1961-02-07.china` (XXII 6); `cal.1961-02-20.burma-3`, `cal.1961-02-21.burma` (XXII 7); `cal.1961-02-22.berlin-and-vienna-2` (XIV 7). Also `cal.1961-02.united-nations` (Ali's candidacy) may take a "See" from `cal.1961-02-15.united-nations-2`.
 
+Done Dec. 18, 2026: the Sees to the Feb. 16 Harman call and the Mirage (from the XVII 15 entries), to the NSAM 23 entry (from X 51), to Menshikov's statement (from XXIV 20, laos-4 and -5), to the Feb. 22 Thompson entry (from XIV 7, Feb. 28) and from the Feb. united-nations entry. Left: `cal.1961-02-20.laos-7` (no such id in the tree), `cal.1961-02-21.cuba-3` (not shown to belong to X 51), and the XXII 6 and XXII 7 links to `cal.1961-02-07.china`, `cal.1961-02-20.burma-3` and `cal.1961-02-21.burma` (the entries that should point there are not told).
+
 ## Pages opened, tokens
 
 The 27 documents of the reading list, and, for the notes' cross-references, FRUS 1961–63, V, doc. 34; XVII, doc. 12; XXII, doc. 5 (all from `sources/frus-text/1961-02.json.xz` and its neighbours). Tokens: about 1.2 million, estimated across two contexts. Scratch copies deleted.

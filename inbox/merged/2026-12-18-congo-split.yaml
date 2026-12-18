@@ -1,0 +1,31 @@
+patch: congo-split
+by: 'Claude (Sonnet), job, Dec. 18, 2026 (b21-f-congo-split)'
+ops:
+  - add:
+      entry:
+        id: cal.1961-02-21.congo-11
+        when: Feb. 21
+        date: '1961-02-21'
+        place: washington
+        thread: congo
+        c: 'The Joint Chiefs: the Gizenga regime "the one factor which is most seriously aggravating the situation"; support the Sudan against Nasser''s pressure for transit rights.{1}'
+        n: '[[w.poole-joint-chiefs-of-staff]], 258. See [[cal.1961-02-21.congo]]. Names: Gizenga, Nasser.'
+        src:
+          c: f3fd0c3e
+          rows:
+            - 'w.poole-joint-chiefs-of-staff 258: 1'
+        tags: [name:gizenga-antoine, name:nasser-gamal-abdel, polity:sd, a:polity:sd]
+      section: XV
+      after: cal.1961-02-21.congo
+  - edit:
+      id: cal.1961-02-21.congo
+      base: 57c8ac3e
+      kind: correct
+      set:
+        c: 'The Security Council strengthens the UN''s mandate in the Congo, calls for the withdrawal of foreign military and political advisers and the parliament''s convening. In the early hours of Feb. 21 the Council adopts the Ceylon–Liberia–UAR draft of Feb. 17, 9 to 0, France and the Soviet Union abstaining.{1}'
+        n: 'Editorial Note, [FRUS 1961–63, XX, doc. 34](https://history.state.gov/historicaldocuments/frus1961-63v20/d34). See [[cal.1961-02-21.congo-11]] (the Joint Chiefs, the same day; split from this entry, Dec. 18, 2026, C7).'
+        src:
+          c: f3fd0c3e
+          rows:
+            - 'https://history.state.gov/historicaldocuments/frus1961-63v20/d34: 1'
+        tags: [a:polity:zr, a:polity:lk, a:polity:lr, a:polity:fr, a:polity:ussr]

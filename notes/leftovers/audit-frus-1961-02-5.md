@@ -183,7 +183,7 @@ FRUS 1961–63, VII–IX, microfiche supp., doc. 3 (the Fisk report), sections I
 ## For the merger
 
 - Every "one event?" and "a duplicate of ...?" warning is a distinct act: resolve with `--take keep`.
-- A fault in the tree, not this patch's to edit: `cal.1961-02-21.congo` joins two acts (C7), the Council's vote and the Joint Chiefs' paper of the same day. A later edit should split it.
+- A fault in the tree, not this patch's to edit: `cal.1961-02-21.congo` joins two acts (C7), the Council's vote and the Joint Chiefs' paper of the same day. A later edit should split it. (Done Dec. 18, 2026: the Joint Chiefs' paper is cal.1961-02-21.congo-11.)
 
 ## Others at work
 
