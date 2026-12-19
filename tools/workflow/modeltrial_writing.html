@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>September 1961: which line is better written</title>
+<meta name="claude:search" content="A blind writing sample of {{N}} items: for each act from a Foreign Relations of the United States document of September 1961, two or three versions of a calendar line, with the source passage, a button for the better-written version or the same, and a note field. Answers are saved as they are given; a progress line counts what is done. Like a grading sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Spectral:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ece9e4);--mute:light-dark(#5b5f6b,#a3a7b3);--line:light-dark(#dcdee6,#2a2d3d);--acc:light-dark(#1d2bd8,#8f99ff);--soft:light-dark(#f3f4f9,#161827);--on:light-dark(#ffffff,#0d0e18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Spectral,Georgia,serif;font-weight:500;line-height:1.1;margin:0}
+h1{font-size:clamp(30px,5vw,44px)}h2{font-size:22px}
+main,header .in{max-width:860px;margin:0 auto;padding:0 18px}
+header{border-bottom:1px solid var(--line);padding:28px 0 18px}
+header p{color:var(--mute);margin:.6em 0 0;max-width:68ch}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{max-width:860px;margin:0 auto;padding:10px 18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.track{flex:1 1 180px;height:8px;background:var(--soft);border-radius:4px;overflow:hidden}
+.fill{height:100%;background:var(--acc);width:0}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;min-height:44px;padding:0 14px}
+button:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button.sel{background:var(--acc);border-color:var(--acc);color:var(--on)}
+#status{color:var(--mute);font-size:14px}
+details{margin:18px 0 0}summary{cursor:pointer;color:var(--acc);min-height:44px;display:flex;align-items:center}
+.help dt{font-weight:600;margin-top:.6em}.help dd{margin:0 0 0 1em;color:var(--mute)}
+article{border-top:1px solid var(--line);padding:26px 0 30px}
+article.done h2::after{content:" · answered";font:14px Inter,sans-serif;color:var(--acc)}
+.src{background:var(--soft);border-radius:10px;padding:12px 16px;margin:14px 0}
+.src b{display:block;font-size:14px}.src a{color:var(--acc)}
+.src blockquote{margin:.5em 0;padding:0;font-size:15px}
+.whole{margin-top:10px;border-top:1px solid var(--line)}.whole blockquote{color:var(--ink)}
+.facts{border-left:3px solid var(--acc);padding:4px 0 4px 14px;margin:14px 0}
+.facts div{margin:2px 0}.facts span{color:var(--mute);display:inline-block;min-width:5.5em}
+.facts .ln{font-size:17px;margin-top:6px}
+mark{background:light-dark(#fff1a8,#4a4110);color:inherit;border-radius:2px}
+.vh{font:600 18px Inter,sans-serif;margin:0 0 4px}
+.q{margin:16px 0 0}.q p{margin:0 0 6px;font-weight:600}.q small{display:block;font-weight:400;color:var(--mute)}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.ver{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;margin:10px 0}
+.grp{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.grp b{font-size:18px;width:1.4em}
+textarea{width:100%;font:16px/1.4 Inter,sans-serif;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink);min-height:44px}
+.warn{color:light-dark(#a3201b,#ff8a80)}
+@media (prefers-reduced-motion:no-preference){.fill{transition:width .3s}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<h1>September 1961: which line is better written? {{N}} items</h1>
+<p>Each item is one act from a FRUS document, told in two or three versions that different runs of the model trial wrote. Which run wrote which is hidden, and the order is shuffled. Pick the version that is better written, or "the same" if neither is. Words a version has and another lacks are shaded, so small differences show. The passage the judges saw comes first; the whole document opens under it. The note is for anything the buttons cannot say. Answers save as you give them, and you can stop and come back.</p>
+<details class="help"><summary>What "better written" means here</summary><dl>
+<dt>Your words, Dec. 18</dt><dd>Written to the house style, and lucid, dense, compact prose, with a selection of detail that is perspicuous, acute and, in a good way, novelistic.</dd>
+<dt>Not the question</dt><dd>Whether the facts are right was judged already. Where one version is wrong and the other right, say so in the note; pick on the writing.</dd>
+</dl></details>
+</div></header>
+<div class="bar"><div class="in">
+<div class="track" aria-hidden="true"><div class="fill" id="fill"></div></div>
+<span id="count">0 of {{N}} answered</span>
+<button id="next" type="button">Next unanswered</button>
+<span id="status">Connecting…</span>
+</div></div>
+<main id="items"></main>
+<script type="module">
+{
+let ITEMS = [];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const state = {};  // item -> {better, note}
+let db = null;
+
+// words a version has that another lacks (longest common subsequence of words), shaded
+const toks = s => String(s ?? "").split(/(\s+)/);
+function unmatched(a, b) {
+  const A = a.filter(t => t.trim()), B = b.filter(t => t.trim()), n = A.length, m = B.length;
+  const L = Array.from({length: n + 1}, () => new Int16Array(m + 1));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = A[i] === B[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const keep = new Set(); let i = 0, j = 0;
+  while (i < n && j < m) { if (A[i] === B[j]) { keep.add(i); i++; j++; } else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++; }
+  const out = new Set(); A.forEach((_, k) => { if (!keep.has(k)) out.add(k); }); return out;
+}
+function shaded(line, others) {
+  const t = toks(line), marks = new Set();
+  for (const o of others) for (const k of unmatched(t, toks(o))) marks.add(k);
+  let w = -1;
+  return t.map(x => { if (!x.trim()) return esc(x); w++; return marks.has(w) ? `<mark>${esc(x)}</mark>` : esc(x); }).join("");
+}
+
+const facts = (f, others) => `<div class="facts"><div class="vh">${esc(f.letter)}</div>
+  <div><span>Date</span>${esc(f.date)}${f.when ? " (" + esc(f.when) + ")" : ""}</div>
+  ${f.place ? `<div><span>Place</span>${esc(f.place)}</div>` : ""}
+  <div><span>Cites</span>${esc(f.docs.join("; ") || "no FRUS document")}</div>
+  <div class="ln">${shaded(f.line, others)}</div></div>`;
+
+const src = p => `<div class="src"><b>${esc(p[0])} · <a href="https://history.state.gov/historicaldocuments/${esc(p[1])}" target="_blank" rel="noopener">at history.state.gov</a></b>
+  ${p[2].map(x => `<blockquote>${esc(x)}</blockquote>`).join("")}
+  ${p[3] && p[3].length ? `<details class="whole"><summary>The whole document (${p[3].length} paragraphs)</summary>${p[3].map(x => `<blockquote>${esc(x)}</blockquote>`).join("")}</details>` : ""}</div>`;
+
+function render() {
+  document.getElementById("items").innerHTML = ITEMS.map((it, n) => {
+    const head = `<h2>${n + 1}. Which is better written?</h2>`;
+    const srcs = it.passage.length ? it.passage.map(src).join("") : `<div class="src"><b>No FRUS passage.</b></div>`;
+    const lines = it.versions.map(v => v.line);
+    const body = it.versions.map((v, i) => facts(v, lines.filter((_, j) => j !== i))).join("") +
+      `<div class="q"><p>The better-written version</p><div class="opts">${it.versions.map(v => v.letter).concat(["the same"]).map(o =>
+        `<button type="button" data-i="${n}" data-a="${o === "the same" ? "same" : o}">${o}</button>`).join("")}</div></div>`;
+    return `<article id="it-${n}">${head}${srcs}${body}<div class="q"><p>Note</p><textarea id="note-${n}" data-i="${n}" rows="2" aria-label="Note on item ${n + 1}"></textarea></div></article>`;
+  }).join("");
+  ITEMS.forEach((_, n) => paint(n));
+}
+
+const complete = n => !!(state[ITEMS[n].item] || {}).better;
+
+function paint(n) {
+  const it = ITEMS[n], s = state[it.item] || {}, el = document.getElementById("it-" + n);
+  el.querySelectorAll("button[data-a]").forEach(b => b.classList.toggle("sel", s.better === b.dataset.a));
+  const t = document.getElementById("note-" + n);
+  if (t !== document.activeElement) t.value = s.note || "";
+  el.classList.toggle("done", complete(n));
+  const done = ITEMS.filter((_, i) => complete(i)).length;
+  document.getElementById("count").textContent = `${done} of ${ITEMS.length} answered`;
+  document.getElementById("fill").style.width = (100 * done / ITEMS.length) + "%";
+}
+
+const timers = {};
+function save(n) {
+  const it = ITEMS[n], s = state[it.item] || {};
+  window.claude?.hot?.snapshot?.(() => state);
+  if (!db) return;
+  clearTimeout(timers[n]);
+  timers[n] = setTimeout(async () => {
+    const row = {item: it.item, kind: it.kind, better: s.better || "", note: s.note || "", at: new Date().toLocaleString()};
+    try { await db.doc("answers/" + it.item).set(row); setStatus("Saved"); }
+    catch (e) { setStatus("Not saved: " + (e && e.message || e), true); }
+  }, 400);
+}
+
+function setStatus(t, bad) { const e = document.getElementById("status"); e.textContent = t; e.classList.toggle("warn", !!bad); }
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("button[data-i]");
+  if (!b) return;
+  const n = +b.dataset.i, it = ITEMS[n], s = state[it.item] = state[it.item] || {};
+  s.better = s.better === b.dataset.a ? "" : b.dataset.a;
+  paint(n); save(n);
+});
+document.addEventListener("input", e => {
+  const t = e.target.closest("textarea[data-i]");
+  if (!t) return;
+  const n = +t.dataset.i, it = ITEMS[n];
+  (state[it.item] = state[it.item] || {}).note = t.value;
+  save(n);
+});
+document.getElementById("next").addEventListener("click", () => {
+  const n = ITEMS.findIndex((_, i) => !complete(i));
+  if (n >= 0) document.getElementById("it-" + n).scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+});
+
+const boot = d => { if (d) for (const [k, v] of Object.entries(d)) state[k] = state[k] || v; ITEMS.forEach((_, n) => paint(n)); };
+
+(async () => {
+  setStatus("Loading the items…");
+  try { ITEMS = await (await fetch("items.json")).json(); }
+  catch (e) { setStatus("Could not load the items: " + (e && e.message || e), true); return; }
+  render();
+  if (window.claude?.hot?.ready) window.claude.hot.ready(boot); else boot(window.claude?.hot?.data);
+  const timer = setTimeout(() => setStatus("No connection to the store yet: answers are not being saved.", true), 10000);
+  try {
+    db = await window.claude?.use?.("db");
+    if (!db) { clearTimeout(timer); setStatus("The store is not available here: answers will not be saved.", true); return; }
+    const snap = await db.collection("answers").get();
+    clearTimeout(timer);
+    for (const d of snap.docs) {
+      const r = d.data();
+      if (!ITEMS.find(x => x.item === r.item)) continue;
+      state[r.item] = {better: r.better || "", note: r.note || ""};
+    }
+    ITEMS.forEach((_, n) => paint(n));
+    setStatus("Saving as you go");
+  } catch (e) { clearTimeout(timer); setStatus("Could not read saved answers: " + (e && e.message || e), true); }
+})();
+}
+</script>
+</body>
+</html>

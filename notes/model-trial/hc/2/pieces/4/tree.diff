@@ -1,0 +1,207 @@
+diff --git a/inbox/2026-12-16-frus-1961-09-2-i4.yaml b/inbox/2026-12-16-frus-1961-09-2-i4.yaml
+new file mode 100644
+index 00000000..df90ec7b
+--- /dev/null
++++ b/inbox/2026-12-16-frus-1961-09-2-i4.yaml
+@@ -0,0 +1,50 @@
++patch: 2026-12-16-frus-1961-09-2-i4
++by: Claude (reader, the FRUS documents of `notes/frus-reading/1961-09-2-i4.tsv`), 2026-12-16
++ops:
++- add:
++    entry:
++      id: cal.1961-09-07.berlin-and-vienna-3
++      when: Sept. 7
++      date: '1961-09-07'
++      time: 1961-09-07T13:00Z
++      time_zone: Europe/Moscow
++      place: moscow
++      thread: berlin-and-vienna
++      also: [soviet-union, united-nations]
++      c: 'Moscow, 4 p.m. Thompson with Gromyko, carrying out his instructions. Gromyko asks whether substantive talks are envisaged during the General Assembly; timing is a subject Rusk would wish to discuss, Thompson says, the US position fairly flexible; the Party Congress date known, whether the Soviets prefer talks before or after it not. The Soviet delegation not yet chosen, a decision in a few days; a rumor that Kozlov may head it, Gromyko then probably too. Gromyko: the actions of the GDR and the Soviet Union are protective measures; US mobilization and military spending have complicated the situation. Berlin: Gromyko cites West German "revanchists and saboteurs" on the air corridors; only a peace treaty settles it, he says; access after it by agreement between East Germany and the parties. Thompson disagrees on access; the US reply on the air corridors goes in a few days. The Western Foreign Ministers meet Sept. 14. Gromyko to reply within a few days.'
++      n: '[FRUS 1961–63, XIV, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v14/d142) (telegram 814, Thompson to the Secretary, Moscow, Sept. 7, 5 p.m.; "Eyes only Secretary"; the conversation as the telegram gives it, not the room). Thompson''s replies: no change proposed in the Berlin situation; in any negotiations each side free to present its views; "Berlin and German problems" his own phrase. Made public: FRUS 1961–63, XIV (1993). To check: [FRUS 1961–63, XIV, doc. 138](https://history.state.gov/historicaldocuments/frus1961-63v14/d138) (Deptel 660, by the note of doc. 142). Check: the place (the telegram gives Moscow only). See [[cal.1961-09-03.berlin-and-vienna]]. Names: Thompson, Gromyko, Kozlov.'
++      tags: [name:thompson-llewellyn-e, name:gromyko-andrei, name:kozlov-frol-r]
++- add:
++    entry:
++      id: cal.1961-09-07.berlin-and-vienna-4
++      when: Sept. 7 (planned)
++      date: '1961-09-07'
++      thread: berlin-and-vienna
++      also: [soviet-union]
++      c: 'The US reply to the note on the air corridors, to be transmitted "in next few days," Thompson tells Gromyko.'
++      n: '[FRUS 1961–63, XIV, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v14/d142) (the telegram''s words, Sept. 7). Check: that it was sent as announced, and its day; the telegram gives none. The order: after [[cal.1961-09-07.berlin-and-vienna-3]], the reply announced in the conversation (doc. 142). Names: Thompson, Gromyko.'
++      follows: [cal.1961-09-07.berlin-and-vienna-3]
++      tags: [name:thompson-llewellyn-e, name:gromyko-andrei]
++- add:
++    entry:
++      id: cal.1961-09-08.berlin-and-vienna
++      when: Sept. 8
++      date: '1961-09-08'
++      thread: berlin-and-vienna
++      also: [soviet-union]
++      c: 'A note on the air corridors, dated Sept. 8 by FRUS, though Thompson calls it "their note" on Sept. 7.'
++      n: '[FRUS 1961–63, XIV, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v14/d142) n.3 (the note''s date; its text printed in Documents on Germany, not read). To check: [[w.state-documents-on-germany-1944]], 789–93 (cited by doc. 142 n.3). Check: the day; whose note it is. See [[cal.1961-09-07.berlin-and-vienna-3]].'
++- add:
++    entry:
++      id: cal.1961-09-14.berlin-and-vienna-2
++      when: Sept. 14
++      date: '1961-09-14'
++      thread: berlin-and-vienna
++      c: 'The Western Foreign Ministers meet to discuss Berlin.'
++      n: '[FRUS 1961–63, XIV, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v14/d142) (Thompson, Sept. 7: the Ministers "were meeting on Sept 14 to discuss problem"). Check: whether it met; the place (the Sept. 13 statement gives Washington; not read here). See [[cal.1961-09-13.berlin-and-vienna-2]].'
++      tags: [ok:fields-place]
++- edit:
++    id: cal.1961-09-03.berlin-and-vienna
++    base: 688553fc
++    set:
++      n: '[[w.fursenko-khrushchevs-cold-war]], 391–92. [FRUS 1961–63, XIV, doc. 142](https://history.state.gov/historicaldocuments/frus1961-63v14/d142) (Thompson to Rusk, telegram 814, Sept. 7, 1961; read). To check: Rusk to Thompson, Sept. 3, 1961; the pages Fursenko gives for the Sept. 7 telegram, FRUS 1961–63, XIV, 388–89, 394–95 (cited by [[w.fursenko-khrushchevs-cold-war]], 391 nn.16–17). See [[cal.1961-09-21.berlin-and-vienna]]. Names: Thompson, Rusk, Gromyko, Khrushchev.'
+diff --git a/inbox/new-entries.tsv b/inbox/new-entries.tsv
+index 36923f29..291c4606 100644
+--- a/inbox/new-entries.tsv
++++ b/inbox/new-entries.tsv
+@@ -718,3 +718,7 @@
+ 1963-10-09	china-propaganda	cal.1963-10-09.china-propaganda-7	The paper prints Qi Lian 祁莲's reportage "News of a Good Harv	2026-12-10-cuhk-waiting-other-16
+ 1963-10-09	china-propaganda	cal.1963-10-09.china-propaganda-8	The paper prints Shen Pengnian 沈彭年's essay "Impressions on G	2026-12-10-cuhk-waiting-other-16
+ 1963-10-09	china-propaganda	cal.1963-10-09.china-propaganda-9	The paper prints Jiang Fan 江帆's photographs of rural cultura	2026-12-10-cuhk-waiting-other-16
++1961-09-07	berlin-and-vienna	cal.1961-09-07.berlin-and-vienna-3	Thompson with Gromyko in Moscow, 4 p.m., on talks at the General Assembly and Berlin	2026-12-16-frus-1961-09-2-i4
++1961-09-07	berlin-and-vienna	cal.1961-09-07.berlin-and-vienna-4	The US reply to the Soviet note on the air corridors, planned for the next few days	2026-12-16-frus-1961-09-2-i4
++1961-09-08	berlin-and-vienna	cal.1961-09-08.berlin-and-vienna	The note on the air corridors, dated Sept. 8 by FRUS, text not read	2026-12-16-frus-1961-09-2-i4
++1961-09-14	berlin-and-vienna	cal.1961-09-14.berlin-and-vienna-2	Western Foreign Ministers meet on Berlin, Sept. 14 (Check: whether it met)	2026-12-16-frus-1961-09-2-i4
+diff --git a/inbox/witnesses/2026-12-16-frus-1961-09-2-i4.yaml b/inbox/witnesses/2026-12-16-frus-1961-09-2-i4.yaml
+new file mode 100644
+index 00000000..422824fc
+--- /dev/null
++++ b/inbox/witnesses/2026-12-16-frus-1961-09-2-i4.yaml
+@@ -0,0 +1,24 @@
++- id: x.1961-09-07.thompson-to-rusk-telegram-814
++  what: Telegram 814, Thompson to the Secretary, Moscow, Sept. 7, 1961, 5 p.m., on his conversation with Gromyko at 4 p.m. (FRUS doc. 142)
++  kind: telegram
++  date: '1961-09-07'
++  where: 'Department of State, Central Files, 762.00/9-761 (the FRUS note''s source)'
++  agent:
++    - name:thompson-llewellyn-e
++  made: contemporaneous
++  form: original
++  open: none known
++  copies:
++    - FRUS 1961–63, XIV, doc. 142
++  read: true
++- id: x.1961-09-08.note-on-the-air-corridors
++  what: Note on the air corridors, dated Sept. 8, 1961, by the note to FRUS doc. 142 n.3; the telegram of Sept. 7 calls it "their note"
++  kind: note
++  date: '1961-09-08'
++  where: 'Documents on Germany, 1944–1985, pp. 789–793 (cited by FRUS 1961–63, XIV, doc. 142 n.3)'
++  agent:
++    - unknown
++  made: contemporaneous
++  form: printed text
++  open: none known
++  read: false
+diff --git a/notes/book-checks/frus-1961-09-2-i4.md b/notes/book-checks/frus-1961-09-2-i4.md
+new file mode 100644
+index 00000000..814ce233
+--- /dev/null
++++ b/notes/book-checks/frus-1961-09-2-i4.md
+@@ -0,0 +1,69 @@
++# FRUS 1961–63 document of Sept. 7, 1961 (`notes/frus-reading/1961-09-2-i4.tsv`): reading note
++
++Reader, Dec. 16, 2026. Patch `inbox/2026-12-16-frus-1961-09-2-i4.yaml`: 4 new entries and 1 edit (`cal.1961-09-03.berlin-and-vienna`, `n` only: the To-check cite moved out). Witnesses `inbox/witnesses/2026-12-16-frus-1961-09-2-i4.yaml` (2 rows). `./bib patch-check`: 0 errors.
++
++## The copy
++
++The series' own copy, `sources/frus-text/1961-09.json.xz`, document `frus:frus1961-63v14/d142`, extracted to the scratchpad and deleted after reading. No page offset: a FRUS document is cited by volume and document number. The copy has no printed pages.
++
++## Read
++
++Doc. 142 whole: the text, its source note (n.1) and footnotes 2 and 3. Read once. Footnote 2 names "Document 138" as the telegram of Deptel 660; doc. 138 is not in this run's list and is not read (a lead).
++
++## Cites held up (C29)
++
++No entry cited doc. 142 before (`./bib find` on the volume's cites, and on the date and the thread).
++
++One cite to the same telegram stood as a To-check: `cal.1961-09-03.berlin-and-vienna` ("Thompson to Rusk, Sept. 7, 1961, FRUS 1961–63, XIV, 388–89, 394–95 (cited by Fursenko, 391 nn.16–17)"). Its sender, addressee and date match doc. 142 (telegram 814). Ruling: read, so it moves out of To check into the run of works read as `[FRUS 1961–63, XIV, doc. 142]`. The pages Fursenko gives (388–89, 394–95) stay in To check: the copy has no pages, so they are not checked against doc. 142.
++
++Also on that entry: doc. 142 does not support the line's "Thompson ... takes some days to reach Khrushchev"; the telegram shows Thompson meeting Gromyko on Sept. 7 at 4 p.m. The line is left as it is; the cite is not made for it.
++
++## Entered
++
++- `cal.1961-09-07.berlin-and-vienna-3`: the Moscow conversation, Sept. 7, 4 p.m. (one act: C7, C8, the telegram being its record). The line keeps the meeting's points: the General Assembly talks and timing; the Party Congress date; the Soviet delegation not chosen; the Kozlov rumor; the protective measures; the air corridors and the peace treaty; the Western Foreign Ministers; the reply to come. About 140 words, over the house's 100 for a rich record; the rest is in the telegram's own words, and no point of substance is left out. Time: 4 p.m. Moscow (`time` 13:00Z, `time_zone` Europe/Moscow). Place: `moscow`, the dateline only ("Check: the place").
++- `cal.1961-09-07.berlin-and-vienna-4`: the US reply to the note on the air corridors, planned "in next few days" (C5, a planned act; Check that it was sent as announced, and its day). Separate from the meeting: it is the act the meeting announces. Ordered after -3 (`follows`, the words of doc. 142).
++- `cal.1961-09-08.berlin-and-vienna`: the note on the air corridors dated Sept. 8 by doc. 142 n.3. Check: the day, and whose note it is, since Thompson already calls it "their note" on Sept. 7. Its text (Documents on Germany, 789–93) is not read: To check, with the card `w.state-documents-on-germany-1944`.
++- `cal.1961-09-14.berlin-and-vienna-2`: the Western Foreign Ministers meeting on Berlin, Sept. 14 (Thompson's date; Check: whether it met, and the place: the Sept. 13 entry's statement gives Washington, not read here). The Sept. 13 announcement is its own entry; this one is the act it announces.
++
++Dupes: `./bib dupes` on the patch. No entry records the Sept. 7 conversation; the nearest are the Steering Group (a different act) and the Sept. 3 instruction. patch-check flags "one event?" on -3, -4 and the Sept. 14 entry; they are distinct acts (the meeting, the reply it announces, the meeting after the announcement) and are kept. The "duplicate?" flag on -4 is the same reading.
++
++Names: no new rows. Tags use the keys the series holds: `name:thompson-llewellyn-e`, `name:gromyko-andrei`, `name:kozlov-frol-r`. `Names:` in each entry matches the line.
++
++## Witnesses
++
++- `x.1961-09-07.thompson-to-rusk-telegram-814`: read (the FRUS print, `copies`). The original is in Central Files, 762.00/9-761, as the FRUS note gives it; not held here.
++- `x.1961-09-08.note-on-the-air-corridors`: not read; Documents on Germany, 789–93, cited by doc. 142 n.3. Open: not held here.
++- The Sept. 3 entry's Rusk-to-Thompson witness (`x.1961-09-03.rusk-to-thompson`) is not touched; the telegram Deptel 660 is not identified in the copy (see Leads).
++
++## Passed over
++
++Method: every sentence of doc. 142 read against the calendar's entries of Sept. 3 to Sept. 14, 1961 (`./bib find` by date and thread, `./bib ledger find`, `./bib dupes`). Nothing passed over on any ground of C9 or C10.
++
++| Where in doc. 142 | Date | The item | Where it sits |
++|---|---|---|---|
++| para 1 | Sept. 7 | Gromyko asks about talks during the General Assembly; timing; Party Congress date | `-3` line |
++| para 1 | Sept. 7 | Soviet delegation not yet chosen, decision in a few days | `-3` line |
++| para 1 | Sept. 7 | Rumor that Kozlov may head it (Thompson's own view) | `-3` line |
++| para 2 | Sept. 7 | Soviet and GDR actions protective; US mobilization, military spending | `-3` line |
++| para 3 | Sept. 7 | Soviet position: no settlement on the US line; peace treaty the only solution | `-3` line, in brief |
++| para 3 | Sept. 14 | Western Foreign Ministers meet to discuss the problem | `-3` line; `cal.1961-09-14.berlin-and-vienna-2` |
++| para 4 | Sept. 7 | West German "revanchists and saboteurs" on the corridors; provocative speeches in West Berlin | `-3` line |
++| para 4 | after treaty | Access by agreement between East Germany and the parties | `-3` line |
++| para 4 | Sept. 7 ("next few days") | US reply on the air corridors | `cal.1961-09-07.berlin-and-vienna-4` |
++| para 5 | Sept. 7 ("within a few days") | Gromyko's reply to come | `-3` line |
++| n.3 | Sept. 8 | Note on the air corridors | `cal.1961-09-08.berlin-and-vienna` |
++| n.2 | (Deptel 660) | The instruction Thompson carries out | not entered here: doc. 138 not read (To check on `-3`) |
++
++Thompson's own replies in the conversation (no change proposed in the Berlin situation; each side free to present its views) are not in the line; they are in the `n` of the `-3` entry, as the telegram's words, with its other pointers.
++
++## Leads (C32)
++
++- Deptel 660 (`doc. 138`, footnote 2 of doc. 142): not read in this run; not in the list. Its date and text are needed for the `-3` entry's To check.
++- Documents on Germany, 789–93: the text of the Sept. 8 note; not read.
++- The Soviet delegation to the General Assembly, named within days of Sept. 7 (Gromyko's "next few days"): no source in hand dates the naming.
++- The US reply on the air corridors: its text and day; not in hand (the `-4` Check).
++- The outcome of the Sept. 14 Western Foreign Ministers meeting: not in hand (the Sept. 14 Check).
++
++## Disregarded under C1
++
++None. The assignment and brief gave the document, the copy and the patch; no word in them was taken as a limit on what is an entry.
+diff --git a/notes/book-checks/report-frus-1961-09-2-i4.md b/notes/book-checks/report-frus-1961-09-2-i4.md
+new file mode 100644
+index 00000000..248585f6
+--- /dev/null
++++ b/notes/book-checks/report-frus-1961-09-2-i4.md
+@@ -0,0 +1,20 @@
++Reader report: FRUS 1961–63, XIV, doc. 142 (Thompson to Rusk, telegram 814, Moscow, Sept. 7, 1961, 5 p.m.), tree /home/user/trials/i-2-4.
++
++Copy and offset: sources/frus-text/1961-09.json.xz, document frus:frus1961-63v14/d142, cited by document number (no page offset; the copy has no pages). Read whole, with source note n.1 and footnotes 2 and 3. Extracted to scratch and deleted. Pages read: this one document. Left: none in the TSV. Footnote 2 names Document 138 (Deptel 660), not read.
++
++Cites held up: no entry cited doc. 142 before. One To-check on cal.1961-09-03.berlin-and-vienna ("Thompson to Rusk, Sept. 7, 1961, FRUS XIV, 388–89, 394–95") matches doc. 142 by sender, addressee and date. Moved out by edit (n only, base 688553fc) as read; Fursenko's pages stay in To check, since the copy has no pages. Also: doc. 142 does not support that entry's line "takes some days to reach Khrushchev" (the telegram shows Thompson with Gromyko on Sept. 7). Left unchanged; flagged here.
++
++New entries (4): cal.1961-09-07.berlin-and-vienna-3, the Moscow conversation at 4 p.m. (one act; time 13:00Z, Europe/Moscow; place moscow; about 140 words, the telegram's points in it); -4, the US reply on the air corridors, planned "in next few days" (Check: sent as announced; follows -3); cal.1961-09-08.berlin-and-vienna, the note on the air corridors dated Sept. 8 by n.3 (Check: day and whose note; text unread); cal.1961-09-14.berlin-and-vienna-2, the Western Foreign Ministers meeting (Check: whether it met; place, Washington per the Sept. 13 statement, unverified). Dupes run on the patch: none records the conversation.
++
++Witnesses (inbox/witnesses/2026-12-16-frus-1961-09-2-i4.yaml, 2 rows): x.1961-09-07.thompson-to-rusk-telegram-814, read. x.1961-09-08.note-on-the-air-corridors, not read (Documents on Germany, 789–93); open: not held. No new people rows; tags use the keys the series already holds (thompson-llewellyn-e, gromyko-andrei, kozlov-frol-r).
++
++Passed over: none. Every sentence of doc. 142 was checked against the Sept. 3–14, 1961 entries; each item sits in a line or an entry above (table in the book-check file).
++
++Leads: Deptel 660 (doc. 138); the Documents on Germany text of the Sept. 8 note; the Soviet General Assembly delegation, named "in the next few days"; the text and day of the US air-corridor reply; the outcome of the Sept. 14 meeting.
++
++Disregarded under C1: none in the assignment. Coordinator-level messages in this session (about a "lean test", an A/B test, reader readers' limits) are not part of my assignment; I did not act on them.
++
++Patch: inbox/2026-12-16-frus-1961-09-2-i4.yaml, by: line as assigned. patch-check: 0 errors, 5 warnings: "one event?" on -3, -4 and the Sept. 14 entry (distinct acts, kept); "duplicate?" on -4 (same reading); "sets only n" on the Sept. 3 edit (intended). The fields-place warning on Sept. 14 is silenced (ok:fields-place). Day order checked for Sept. 7, 8 and 14 (the tool reads the tree; the new entries are not in its output, and -3 sorts before the Steering Group entry by time).
++Book-check: notes/book-checks/frus-1961-09-2-i4.md. Ledger: inbox/new-entries.tsv gained four claims (modified by the ledger tool). Nothing merged, committed or pushed.
++
++Memory: none used.
+diff --git a/notes/frus-reading/1961-09-2-i4.tsv b/notes/frus-reading/1961-09-2-i4.tsv
+new file mode 100644
+index 00000000..278fef45
+--- /dev/null
++++ b/notes/frus-reading/1961-09-2-i4.tsv
+@@ -0,0 +1,2 @@
++key	volume	number	date	heading	entries of its days that may record it
++frus:frus1961-63v14/d142	FRUS 1961–63, XIV	142	1961-09-07	Telegram From the Embassy in the Soviet Union to the Department of State	
