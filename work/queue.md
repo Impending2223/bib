@@ -2,6 +2,8 @@
 
 The one queue (S6 to S9, `rules/running.md`); rebuilt Dec. 16, 2026. "Dec. 8 hand-off" below means `archive/handoff/handoff.md`; "Nov. hand-off", `archive/handoff/handoff-2026-11-10-to-2026-12-08.md`. "Owner's words": `rules/owner-words/2026-12.md`.
 
+Off the queue: `work/shelf.md`, items shelved on the owner's word.
+
 ## Running
 
 - **Pages the Dec. 17 runs left unread**: what the merges listed as unread: Li Zhisui, English pp. 15, 31-300, the To check cites at pp. 319, 339, 356, 380, 392, 402-03, 416, 469-70, 483-87 and 518, and the Chinese note 2 to p. 435 (`notes/leftovers/audit-2026-12-17-li-zhisui-wait-*.md`); the SR.1151 and A/PV.995 speeches read but not written, and the passed-over rows of the b29 Italy and Yugoslavia run (`notes/leads.md`). From: the session, 2026-12-19. Last worked: 2026-12-19. Status: li-zhisui-31 (English 15, 31-150) and li-zhisui-cites (the To check cites, 319 to 518, and the Chinese note 2 to p. 435) read by two readers each and merged (Sonnet merger, Dec. 19). And the run dec17-left: the pages the b29 Italy and Yugoslavia audit left for a new reader (its "Pages left for a new reader", which holds what is left of the passed-over rows: the audit entered those) and A/C.1/SR.1151 and A/PV.995, 489-95. Left: English 151-300; Xue Muqiao's memoir (2006 ed.), p. 202, the year's targets and the 1960 steel plan, which the fix-pages Sonnet reader left untold for want of a day (C1 does not allow it); English 16, 46-91 and 93-150, which only the li-zhisui-31 Sonnet reader read (the Haiku reader stopped at p. 45, C25), read again by two readers (S11).
