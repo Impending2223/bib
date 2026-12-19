@@ -120,6 +120,10 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None):
             out.append((ERROR, f"calendar entry needs '{f}'", "general"))
     if e.get("s"):
         out.append((WARN, "calendar entries take no 's'; it is built from when + thread", "cal-s"))
+    from . import docnumber                        # C9: a document's form and number go in the cite (docnumber.py)
+    msg = docnumber.finding(e)
+    if msg:
+        out.append((WARN, msg, docnumber.RULE))
     if e.get("thread") and e["thread"] not in threads:
         out.append((ERROR, f"unknown thread {e['thread']!r} (threads live in {lst.key}/{lst.data.get('threads_section')})"
                            f"{thread_fix(lst, e['thread'])}", "general"))
