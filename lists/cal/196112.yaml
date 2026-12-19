@@ -165,6 +165,16 @@ entries:
       - 1961-12-01T04:00Z
     time_band: morning
     time_zone: Asia/Shanghai
+  - id: cal.1961-12-01.communist-parties-abroad
+    when: Dec. 1
+    date: '1961-12-01'
+    thread: communist-parties-abroad
+    also: [italy, france]
+    follows:
+      - cal.1961-11-30.communist-parties-abroad
+    c: L'Unità publishes a spirited rejection of Thorez's "misrepresentation" and of the "attacks" on the Italian party "expressed through several hints".
+    n: '[[w.watt-survey-of-international-affairs]], 282. See [[cal.1961-11-30.communist-parties-abroad]]. Names: Thorez.'
+    tags: [name:thorez-maurice]
   - id: cal.1961-12-02.cuba
     when: Dec. 2
     date: '1961-12-02'
@@ -277,6 +287,25 @@ entries:
         - 'via x.1961-12-02.fo-159953-df-2231-519: ?'
         - 'w.guan-vietnamese-communists-relations-with 209 & n.23: all'
     tags: [polity:uk, vis:only:uk, a:place:geneva]
+  - id: cal.1961-12-02.communist-parties-abroad
+    when: Dec. 2
+    date: '1961-12-02'
+    thread: communist-parties-abroad
+    also: [italy]
+    follows:
+      - cal.1961-11-17.communist-parties-abroad
+    c: L'Unità sharply rebukes the "leftists" of Nuova Generazione, who in "very hasty and superficial" style tried to reappraise Trotsky's position and significance.
+    n: '[[w.watt-survey-of-international-affairs]], 281 and n.1 (L''Unità, Dec. 2, 1961). See [[cal.1961-11-17.communist-parties-abroad]]. Names: Trotsky.'
+    tags: [name:trotsky]
+  - id: cal.1961-12-02.communist-parties-abroad-2
+    when: Dec. 2
+    date: '1961-12-02'
+    thread: communist-parties-abroad
+    also: [italy, france]
+    follows:
+      - cal.1961-12-01.communist-parties-abroad
+    c: L'Unità reprints an essay to convey the exact meaning of "the expression 'polycentrism'".
+    n: '[[w.watt-survey-of-international-affairs]], 282. See [[cal.1961-12-01.communist-parties-abroad]].'
   - id: cal.1961-12-03.soviet-union-leadership
     when: Dec. 3
     date: '1961-12-03'
@@ -2562,6 +2591,15 @@ entries:
         - 'w.jackson-allen-welsh-dulles-as 132, 153 n.79: 1'
         - 'w.jackson-allen-welsh-dulles-as 132: 2'
     tags: [name:cabell-charles-p, name:dulles-allen-w, ok:fields-place]
+  - id: cal.1961-12-15.communist-parties-abroad
+    when: Dec. 15
+    date: '1961-12-15'
+    thread: communist-parties-abroad
+    also: [italy]
+    follows:
+      - cal.1961-11-17.communist-parties-abroad
+    c: Nuova Generazione answers L'Unità's rebuke with "a very pert reply", with "a fierce sting in its tail about Stalinism", partially retracting its article of Nov. 17.
+    n: '[[w.watt-survey-of-international-affairs]], 280 n.2, 281 and n.2 (Nuova Generazione, Dec. 15, 1961). To check: Nuova Generazione, Dec. 15, 1961.'
   - id: cal.1961-12-16.latin-america
     when: Dec. 16–17
     date: '1961-12-16'
@@ -5904,3 +5942,37 @@ entries:
     c: Harriman tells Kennedy of the growing understanding between the United States and France on Laos.
     n: '[FRUS 1961–63, XIV, doc. 250](https://history.state.gov/historicaldocuments/frus1961-63v14/d250) (Kennedy to de Gaulle, the letter dated Dec. 31). Made public: FRUS 1961–63, XIV (1993). See [[cal.1961-12-31.france]]. Names: Harriman, Kennedy. Check: the day.'
     tags: [name:harriman-w-averell, name:kennedy-john-f]
+  - id: cal.1961-12.communist-parties-abroad
+    when: Dec.
+    date: 1961-12
+    thread: communist-parties-abroad
+    also: [italy]
+    c: The Italian Communist Party, pressed from the right, makes specific the attitude of its delegation at the Moscow Conference of 1960.
+    n: '[[w.watt-survey-of-international-affairs]], 281. Check: the day and the form.'
+    tags: [ok:fields-place]
+  - id: cal.1961-12.communist-parties-abroad-2
+    when: Dec., early
+    date: 1961-12
+    at: before 1961-12-11
+    thread: communist-parties-abroad
+    also: [italy, france]
+    c: Togliatti confesses himself "puzzled" by the "polemical interpretation adopted by the French comrades".
+    n: '[[w.watt-survey-of-international-affairs]], 282. Names: Togliatti. Check: the day.'
+    tags: [name:togliatti-palmiro]
+  - id: cal.1961-12.communist-parties-abroad-3
+    when: Dec.
+    date: 1961-12
+    place: moscow
+    thread: communist-parties-abroad
+    also: [italy, soviet-union]
+    c: Moscow, the Fifth World Federation of Trade Unions Congress. The Italian delegation under Novella, chairman of the WFTU and head of the CGIL, presses for the most cooperation with non-communist unions and more autonomy for the national bodies, colliding violently with the French; the Poles, the Indians and in part the Yugoslavs support it; the Soviet delegation steers round its position and holds the CGIL in the WFTU.
+    n: '[[w.watt-survey-of-international-affairs]], 281–82. Names: Novella. Check: the days.'
+    tags: [name:agostino-novella]
+  - id: cal.1961-12.communist-parties-abroad-4
+    when: Dec.
+    date: 1961-12
+    place: stockholm
+    thread: communist-parties-abroad
+    also: [italy]
+    c: Stockholm, the World Peace Congress. The Italian delegates pursue the same line as at the WFTU, with all their amendments and modifications.
+    n: '[[w.watt-survey-of-international-affairs]], 281 (citing Griffith, Albania and the Sino-Soviet Rift, 122–26, 129). Check: the days.'

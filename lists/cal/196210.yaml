@@ -2611,14 +2611,15 @@ entries:
     when: Oct. 11
     date: '1962-10-11'
     thread: trade
-    c: Trade Expansion Act signed, [76 Stat. 872](https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg872.pdf).{1} Herter named to negotiate, Nov. 15.{2}
-    n: '[[w.sorensen-kennedy]], 411–12 (the act, adjustment assistance intact); [[w.obrien-no-final-victories]], 131 (Kennedy signs the Trade Expansion Act of 1962 on Oct. 11, "the most important international piece of legislation since the Marshall Plan"; not Herter). Statute (K–J Cong. II.J.2). See [[cal.1962-01-25.trade]]. Names: Herter.'
+    c: Trade Expansion Act signed, [76 Stat. 872](https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg872.pdf).{1} Herter named to negotiate, Nov. 15.{2} Congress having voted to end Yugoslavia's most-favored-nation status, the Act carries the amendment.{3}
+    n: '[[w.sorensen-kennedy]], 411–12 (the act, adjustment assistance intact); [[w.obrien-no-final-victories]], 131 (Kennedy signs the Trade Expansion Act of 1962 on Oct. 11, "the most important international piece of legislation since the Marshall Plan"; not Herter); [[w.reeves-president-kennedy]], 632. Statute (K–J Cong. II.J.2). See [[cal.1962-01-25.trade]]. Names: Herter.'
     src:
-      c: 479b7208
+      c: 7ad150eb
       rows:
         - 'https://www.govinfo.gov/content/pkg/STATUTE-76/pdf/STATUTE-76-Pg872.pdf: 1'
         - 'w.sorensen-kennedy 411–12: 1'
         - 'w.obrien-no-final-victories 131: 1'
+        - 'w.reeves-president-kennedy 632: 3'
     tags: [name:herter-christian-a, name:kennedy-john-f, bill:trade-1962]
     short: the Trade Expansion Act signed, Herter named
     time_range:
@@ -4849,6 +4850,13 @@ entries:
     n: '[[w.odonnell-johnny-we-hardly-knew]], 364. See [[cal.1962-10-20.missile-crisis]]. Names: Kennedy, Robert Kennedy, O''Donnell, Burkley.'
     tags: [name:kennedy-john-f, name:kennedy-robert-f, name:odonnell-kenneth-p, name:burkley-george-g]
     time_zone: America/Chicago
+  - id: cal.1962-10-19.italy
+    when: Oct. 19
+    date: '1962-10-19'
+    thread: italy
+    c: Mattioli presents a serene report to the Banca Commerciale Italiana.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 26). Made public: Wilson Center Digital Archive. Names: Mattioli. Check: the year the Archive posted the document. Check: the place.'
+    tags: [name:raffaele-mattioli]
   - id: cal.1962-10-20.missile-crisis
     when: Oct. 20
     date: '1962-10-20'
@@ -6794,6 +6802,43 @@ entries:
     c: The International Olympic Committee accepts the conditions the West German National Olympic Committee has set for all-German teams at the 1964 Games.
     n: '[[w.kabinettsprotokolle-1962]], 54th session ([Nov. 20, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/d962074e-adcf-4c76-8522-18b0cdc1581e)), n.14. See [[cal.1962-11-20.europe-and-the-alliance-federal-republic]].'
     tags: [polity:de, polity:ddr]
+  - id: cal.1962-10-22.missile-crisis-diplomacy-6
+    when: Oct. 22
+    date: '1962-10-22'
+    time: 1962-10-22T19:45Z
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    c: Rome, 8:45 p.m. Reinhardt delivers to Fanfani a letter in which Kennedy announces that he must act with an embargo on strategic weapons against Cuba, being threatened by missile bases, with two of the four parts of the speech he will give at midnight, Rome time. Fanfani wonders to the ambassador whether they may be falling into a trap with repercussions in Berlin and elsewhere; caught by surprise, he decides to reply formally the next day.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 22). Made public: Wilson Center Digital Archive. Names: Fanfani, Reinhardt, Kennedy. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:reinhardt-g-frederick, name:kennedy-john-f]
+  - id: cal.1962-10-22.missile-crisis-diplomacy-7
+    when: Oct. 22
+    date: '1962-10-22'
+    place:
+      - rome
+      - sassari
+      - brussels
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-22.missile-crisis-diplomacy-6
+    c: Fanfani telephones Segni, the President of the Republic, at Sassari, and Piccioni, the Foreign Minister, at Brussels, urging prudence and peace at the next day's EEC meeting.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 22). Made public: Wilson Center Digital Archive. Names: Fanfani, Segni, Piccioni. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:segni-antonio, name:piccioni-attilio]
+  - id: cal.1962-10-22.missile-crisis-diplomacy-8
+    when: Oct. 22
+    date: '1962-10-22'
+    place:
+      - rome
+      - london
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-22.missile-crisis-diplomacy-7
+    c: Fanfani places a call to London; Macmillan says he will send him a message the next day.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 22). Made public: Wilson Center Digital Archive. Names: Fanfani, Macmillan. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:macmillan-harold]
   - id: cal.1962-10-23.missile-crisis
     when: Oct. 23
     date: '1962-10-23'
@@ -7524,6 +7569,114 @@ entries:
     thread: africa-algeria-morocco
     c: The United States has difficulties with the leaders of Algeria's new Government.
     n: '[FRUS 1961–63, XXI, doc. 360](https://history.state.gov/historicaldocuments/frus1961-63v21/d360) (Williams to Rusk, Oct. 23: "The difficulties which we are now having"). Made public: FRUS 1961–63, XXI (1995). See [[cal.1962-10-23.africa]]. Check: the days; what the difficulties are.'
+  - id: cal.1962-10-23.missile-crisis-diplomacy-6
+    when: Oct. 23
+    date: '1962-10-23'
+    place:
+      - rome
+      - sassari
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-22.missile-crisis-diplomacy-6
+    c: Fanfani telephones Segni at Sassari and advises him to come back to Rome within the day.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 23). Made public: Wilson Center Digital Archive. Names: Fanfani, Segni. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:segni-antonio]
+  - id: cal.1962-10-23.missile-crisis-diplomacy-7
+    when: Oct. 23
+    date: '1962-10-23'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-6
+    c: Rome. Fanfani gathers Moro, Saragat and Reale, the Christian Democratic, Social Democratic and Republican secretaries, and informs them; they approve the policy he will present to the Senate and the Chamber. He agrees the text of his declarations with Moro, Russo, the under-secretary for foreign affairs, and the chairmen of the parliamentary foreign affairs committees.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 23). Made public: Wilson Center Digital Archive. Names: Fanfani, Moro, Saragat, Reale, Russo. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:moro-aldo, name:saragat-giuseppe, name:oronzo-reale, name:carlo-russo]
+  - id: cal.1962-10-23.missile-crisis-diplomacy-8
+    when: Oct. 23
+    date: '1962-10-23'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy, britain]
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-5
+    c: Rome. Ward, the British Ambassador, delivers to Fanfani Macmillan's message, critical of Kennedy's decision and asking for an entente.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 23). Made public: Wilson Center Digital Archive. Names: Ward, Fanfani, Macmillan, Kennedy. Check: the year the Archive posted the document.'
+    tags: [name:ward-john-g, name:fanfani-amintore, name:macmillan-harold, name:kennedy-john-f]
+  - id: cal.1962-10-23.missile-crisis-diplomacy-9
+    when: Oct. 23
+    date: '1962-10-23'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy, britain]
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-8
+    c: Fanfani replies to Macmillan at once, suggesting an action for peace, and prepares his reply to Kennedy.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 23). Made public: Wilson Center Digital Archive. Names: Fanfani, Macmillan, Kennedy. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:macmillan-harold, name:kennedy-john-f]
+  - id: cal.1962-10-23.missile-crisis-diplomacy-10
+    when: Oct. 23
+    date: '1962-10-23'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    c: Fanfani enjoins the Italian Socialist Party not to associate itself with the Communists and to take a moderate position.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 23). Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore]
+  - id: cal.1962-10-23.missile-crisis-diplomacy-11
+    when: Oct. 23
+    date: '1962-10-23'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy, united-nations]
+    c: Fanfani sends Russo to New York to try to have the U.N. take the situation under its control and solve it peacefully.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 23). Made public: Wilson Center Digital Archive. Names: Fanfani, Russo. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:carlo-russo]
+  - id: cal.1962-10-23.missile-crisis-diplomacy-12
+    when: Oct. 23
+    date: '1962-10-23'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-7
+    c: Rome. Fanfani makes his declarations on Cuba to the Senate and the Chamber of Deputies, welcoming "the positive action of America".
+    n: '[[w.watt-survey-of-international-affairs]], 61. "[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 23). Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document. Check: the hours; the diary has the declarations "tonight".'
+    tags: [name:fanfani-amintore]
+  - id: cal.1962-10-23.missile-crisis-diplomacy-13
+    when: Oct. 23
+    date: '1962-10-23'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-12
+    c: Rome, the Chamber of Deputies. The Socialists, under De Martino, take the moderate position Fanfani asked of them.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 23). Made public: Wilson Center Digital Archive. Names: De Martino, Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:de-martino-francesco, name:fanfani-amintore]
+  - id: cal.1962-10-23.missile-crisis-diplomacy-14
+    when: Oct. 23
+    date: '1962-10-23'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-12
+    c: Rome, the Senate. The Socialists, under Lussu, do not take the moderate position Fanfani asked of them.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 23). Made public: Wilson Center Digital Archive. Names: Lussu, Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:emilio-lussu, name:fanfani-amintore]
+  - id: cal.1962-10-23.italy
+    when: Oct. 23
+    date: '1962-10-23'
+    time: 1962-10-23T23:00Z
+    place: rome
+    thread: italy
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-12
+    c: Rome. Fanfani chairs the meeting on the Leghorn shipyards until midnight, after the meetings at Parliament.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document. Check: the hour it began.'
+    tags: [name:fanfani-amintore]
   - id: cal.1962-10-24.missile-crisis
     when: Oct. 24
     date: '1962-10-24'
@@ -8048,6 +8201,122 @@ entries:
     c: 'The EEC Commission puts forward a memorandum, an action programme for the second stage of the Common Market: its idea of the Community''s future shape and its fusion into a comprehensive economic union, in eleven chapters on the several economic and action fields. The national economies are to fuse, the Commission to have far-reaching powers and the member governments'' powers to shrink.'
     n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP 1, n.3. See [[cal.1962-11-29.europe-and-the-alliance-federal-republic]]. Check: the place, and to whom it went.'
     tags: [polity:eec]
+  - id: cal.1962-10-24.missile-crisis-diplomacy-5
+    when: Oct. 24
+    date: '1962-10-24'
+    time: 1962-10-24T08:30Z
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-6
+    c: Rome, 9:30. Fanfani sees Segni, back from Sassari the evening before, and reads him Kennedy's and Macmillan's messages and his own replies; Segni approves them, suggesting some corrections in the reply to Kennedy.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Fanfani, Segni, Kennedy, Macmillan. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:segni-antonio, name:kennedy-john-f, name:macmillan-harold]
+  - id: cal.1962-10-24.missile-crisis-diplomacy-6
+    when: Oct. 24
+    date: '1962-10-24'
+    time: 1962-10-24T11:00Z
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-24.missile-crisis-diplomacy-5
+    c: Rome, noon. Fanfani delivers his reply to Kennedy to the U.S. Ambassador.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Fanfani, Kennedy. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:kennedy-john-f, name:reinhardt-g-frederick]
+  - id: cal.1962-10-24.missile-crisis-diplomacy-7
+    when: Oct. 24
+    date: '1962-10-24'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-24.missile-crisis-diplomacy-6
+    c: Rome. Fanfani sees Piccioni, back from Brussels.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Fanfani, Piccioni. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:piccioni-attilio]
+  - id: cal.1962-10-24.missile-crisis-diplomacy-8
+    when: Oct. 24
+    date: '1962-10-24'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-24.missile-crisis-diplomacy-7
+    c: Fanfani informs Saragat of Kennedy's and Macmillan's messages; Moro has known of them since the day before.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Fanfani, Saragat, Moro, Kennedy, Macmillan. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:saragat-giuseppe, name:moro-aldo]
+  - id: cal.1962-10-24.missile-crisis-diplomacy-9
+    when: By Oct. 24
+    date: '1962-10-24'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy, france]
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-12
+    c: Bérard, the French Ambassador, expresses to friends his appreciation of Fanfani's speech of Oct. 23.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Bérard, Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:berard-armand, name:fanfani-amintore]
+  - id: cal.1962-10-24.missile-crisis-diplomacy-10
+    when: By Oct. 24
+    date: '1962-10-24'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy, soviet-union]
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-12
+    c: Kozyrev, the Soviet Ambassador, is worried by Fanfani's speech of Oct. 23.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Kozyrev, Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:kozyrev-semen-p, name:fanfani-amintore]
+  - id: cal.1962-10-24.missile-crisis-diplomacy-11
+    when: By Oct. 24
+    date: '1962-10-24'
+    place: moscow
+    thread: missile-crisis-diplomacy
+    also: [italy, soviet-union]
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-12
+    c: Moscow. TASS calls Fanfani's speech of Oct. 23 pro-U.S. and criticizes it.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore]
+  - id: cal.1962-10-24.missile-crisis-diplomacy-12
+    when: By Oct. 24
+    date: '1962-10-24'
+    thread: missile-crisis-diplomacy
+    also: [italy, press-and-broadcasting]
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-12
+    c: The Italian press in general welcomes Fanfani's speech of Oct. 23.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore]
+  - id: cal.1962-10-24.missile-crisis-diplomacy-13
+    when: By Oct. 24
+    date: '1962-10-24'
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-23.missile-crisis-diplomacy-12
+    c: Moro is satisfied with Fanfani's speech of Oct. 23.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Moro, Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:moro-aldo, name:fanfani-amintore]
+  - id: cal.1962-10-24.italy
+    when: Oct. 24
+    date: '1962-10-24'
+    place: rome
+    thread: italy
+    c: Fanfani settles the problems of the aqueduct at Paola and of the Leghorn shipyards.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore]
+  - id: cal.1962-10-24.missile-crisis-diplomacy-14
+    when: Oct. 24
+    date: '1962-10-24'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy, europe-and-the-alliance]
+    c: Fanfani instructs that at the NATO meeting in Paris the next day Italy not associate itself with the U.S. proposal to suspend aid supplies to the Soviet Union, and postpone the issue so as not to exacerbate East–West relations.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 24). Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore]
   - id: cal.1962-10-25.missile-crisis
     when: Oct. 25
     date: '1962-10-25'
@@ -8547,6 +8816,86 @@ entries:
     c: Adenauer writes Kennedy. He thanks him for Dowling's presentation on the Cuban situation and offers to postpone the visit.
     n: '[FRUS 1961–63, XV, doc. 153](https://history.state.gov/historicaldocuments/frus1961-63v15/d153), 427 (source note). To check: the letter. Names: Adenauer, Kennedy, Dowling.'
     tags: [polity:de, name:adenauer-konrad, name:kennedy-john-f, name:dowling-walter-c]
+  - id: cal.1962-10-25.missile-crisis-diplomacy-6
+    when: Oct. 25
+    date: '1962-10-25'
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-24.missile-crisis-diplomacy-5
+    c: The Pope, informed of Fanfani's activity for peace in the past days, lets him know his satisfaction.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 25). Made public: Wilson Center Digital Archive. Names: John XXIII, Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:john-xxiii, name:fanfani-amintore]
+  - id: cal.1962-10-25.italy
+    when: Oct. 25
+    date: '1962-10-25'
+    time: 1962-10-25T10:00Z
+    place: rome
+    thread: italy
+    c: Rome, the Capitol, 11 a.m. The Balzan Prize is delivered to the Nobel Foundation, Fanfani attending.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 25). Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore]
+  - id: cal.1962-10-25.missile-crisis-diplomacy-7
+    when: Oct. 25
+    date: '1962-10-25'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-25.italy
+    c: Rome, the Quirinale. Fanfani talks with the King of Sweden, worried about the situation and critical of the Soviet decision about the blockade.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 25). Made public: Wilson Center Digital Archive. Names: Fanfani, Gustaf VI Adolf. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:gustaf-vi-adolf]
+  - id: cal.1962-10-25.missile-crisis-diplomacy-8
+    when: Oct. 25
+    date: '1962-10-25'
+    time: 1962-10-25T11:00Z
+    place: vatican-city
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-25.missile-crisis-diplomacy-7
+    c: Noon. The Pope speaks on the radio in favor of negotiation at any level.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 25). Made public: Wilson Center Digital Archive. Names: John XXIII. Check: the year the Archive posted the document.'
+    tags: [name:john-xxiii]
+  - id: cal.1962-10-25.italy-2
+    when: Oct. 25
+    date: '1962-10-25'
+    time: 1962-10-25T16:00Z
+    place: rome
+    thread: italy
+    follows:
+      - cal.1962-10-25.missile-crisis-diplomacy-8
+    c: Rome, Villa Madama, 5 p.m. Fanfani receives the Italian Episcopate, 22 cardinals and almost 400 bishops.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 25). Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore]
+  - id: cal.1962-10-25.italy-3
+    when: Oct. 25
+    date: '1962-10-25'
+    place: rome
+    thread: italy
+    follows:
+      - cal.1962-10-25.italy-2
+    c: Rome. Fanfani meets the ministers on the hospitals; they conclude the draft to be approved.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 25). (in the evening) Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, ok:fields-time]
+  - id: cal.1962-10-25.missile-crisis-diplomacy-9
+    when: By Oct. 25
+    date: '1962-10-25'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    c: Piccioni meets the U.S. and Soviet ambassadors, encouraging a peaceful resolution of the Cuban issue.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 25). Made public: Wilson Center Digital Archive. Names: Piccioni. Check: the year the Archive posted the document.'
+    tags: [name:piccioni-attilio]
+  - id: cal.1962-10-25.missile-crisis-diplomacy-10
+    when: By Oct. 25
+    date: '1962-10-25'
+    place: moscow
+    thread: missile-crisis-diplomacy
+    also: [italy, soviet-union]
+    c: Soviet newspapers attack the Italian Government's position.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 25). Made public: Wilson Center Digital Archive. Check: the year the Archive posted the document.'
   - id: cal.1962-10-26.missile-crisis
     when: Oct. 26
     date: '1962-10-26'
@@ -9009,6 +9358,60 @@ entries:
     c: A Foreign Office record on the succession to Riese at the Court of Justice of the European Communities.
     n: '[[w.kabinettsprotokolle-1962]], 58th session ([Dec. 19, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/a47e1283-2438-4b68-8b51-3d97a934ab3e)), TOP 2, n.5. Made public: [[w.kabinettsprotokolle-1962]] (the print volume, Oldenbourg, 2005; the Bundesarchiv''s online edition). To check: the record, PA AA B 130, vol. 2111 (cited there). See [[cal.1962-10-17.west-germany]], [[cal.1962-12-19.west-germany-2]]. Check: its content; the editors cite it at the Cabinet''s choice of Walter Strauss. Check: the place.'
     tags: [polity:de]
+  - id: cal.1962-10-26.missile-crisis-diplomacy-4
+    when: By Oct. 26
+    date: '1962-10-26'
+    place: new-york-city
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-25.missile-crisis-diplomacy-6
+    c: New York. Stevenson thanks Russo for what Fanfani said in Parliament and asks what Italy would think of exchanging a withdrawal of the missiles from Cuba for one from the European bases, particularly obsolete ones; Russo says it would be better to use the dismantling of the European bases in concluding the disarmament negotiations. Russo cables Fanfani.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 26). Made public: Wilson Center Digital Archive. Names: Stevenson, Russo, Fanfani. Check: the year the Archive posted the document. Check: the day of the talk.'
+    tags: [name:stevenson-adlai-e, name:carlo-russo, name:fanfani-amintore]
+  - id: cal.1962-10-26.missile-crisis-diplomacy-5
+    when: By Oct. 26
+    date: '1962-10-26'
+    thread: missile-crisis-diplomacy
+    also: [latin-america, united-nations]
+    c: The Brazilians propose the denuclearization of South America and Africa.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 26). Made public: Wilson Center Digital Archive. Check: the year the Archive posted the document. See [[cal.1962-10-25.missile-crisis-10]]. Check: the day.'
+  - id: cal.1962-10-26.missile-crisis-diplomacy-6
+    when: Oct. 26
+    date: '1962-10-26'
+    time: 1962-10-26T23:30Z
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    c: Rome. News comes of a stiffening in the U.S. position; Fanfani has a call made to the United States and at half past midnight learns that there was a stiffening in the morning, now reduced a bit.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 26). (the news "in the evening") Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore]
+  - id: cal.1962-10-26.italy
+    when: Oct. 26
+    date: '1962-10-26'
+    place: rome
+    thread: italy
+    c: Rome. Fanfani lunches at Segni's with Merzagora and Leone, chairmen of the Senate and the Chamber, who paint a black picture of the economy; when he compares Mattioli's serene report of Oct. 19, they fall back, saying they do not want to open a parliamentary crisis.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 26). Made public: Wilson Center Digital Archive. Names: Fanfani, Segni, Merzagora, Leone, Mattioli. Check: the year the Archive posted the document. See [[cal.1962-10-19.italy]].'
+    tags: [name:fanfani-amintore, name:segni-antonio, name:cesare-merzagora, name:leone-giovanni, name:raffaele-mattioli, ok:fields-time]
+  - id: cal.1962-10-26.italy-2
+    when: By Oct. 26
+    date: '1962-10-26'
+    place: milan
+    thread: italy
+    c: An anonymous express letter from Milan announces a death sentence on Fanfani and his family unless he resigns within 48 hours.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 26). Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document. Check: the day it was sent.'
+    tags: [name:fanfani-amintore]
+  - id: cal.1962-10-26.italy-3
+    when: Oct. 26
+    date: '1962-10-26'
+    place: rome
+    thread: italy
+    follows:
+      - cal.1962-10-26.italy-2
+    c: Fanfani gives copies of the threatening letter to Vicari, the chief of police, and De Lorenzo, commanding the Carabinieri.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 26). Made public: Wilson Center Digital Archive. Names: Fanfani, Vicari, De Lorenzo. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:angelo-vicari, name:de-lorenzo-giovanni]
   - id: cal.1962-10-27.missile-crisis-2
     when: Oct. 27
     date: '1962-10-27'
@@ -9661,6 +10064,72 @@ entries:
         - 'w.dobrynin-in-confidence 89–91: 4, 5'
     tags: [name:kennedy-robert-f, name:dobrynin-anatoly]
     time_zone: America/New_York
+  - id: cal.1962-10-27.missile-crisis-diplomacy-3
+    when: By Oct. 27
+    date: '1962-10-27'
+    place: new-york-city
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-26.missile-crisis-diplomacy-4
+    c: 'New York. Russo sees U Thant: Cuba would be willing to dismantle the missiles under U.N. control if the United States publicly declared it no longer wants to intervene in Cuba, and closed the camps training Cuban exiles, under U.N. control. Russo cables Fanfani.'
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 27). Made public: Wilson Center Digital Archive. Names: Russo, U Thant, Fanfani. Check: the year the Archive posted the document. Check: the day of the talk.'
+    tags: [name:carlo-russo, name:u-thant, name:fanfani-amintore]
+  - id: cal.1962-10-27.missile-crisis-diplomacy-4
+    when: Oct. 27
+    date: '1962-10-27'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-27.missile-crisis-diplomacy-3
+    c: Rome. Fanfani sees Piccioni and asks him to cable Russo to see U Thant again, encouraging and supporting his conciliatory action, and to instruct Straneo in Moscow and Fenoaltea in Washington to see Gromyko and Rusk and encourage them to find a solution for Cuba.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 27). Made public: Wilson Center Digital Archive. Names: Fanfani, Piccioni, Russo, U Thant, Straneo, Fenoaltea, Gromyko, Rusk. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:piccioni-attilio, name:carlo-russo, name:u-thant, name:straneo-carlo-alberto, name:fenoaltea-sergio, name:gromyko-andrei, name:rusk-dean]
+  - id: cal.1962-10-27.missile-crisis-diplomacy-5
+    when: Oct. 27
+    date: '1962-10-27'
+    place: london
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-27.missile-crisis-diplomacy-4
+    c: Quaroni, the Ambassador in London, does not overestimate the danger, and would suggest that if necessary, and if the United States asked, Italy might consider trading the dismantling of the bases in Cuba for that of the U.S. missile bases in Europe.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 27). Made public: Wilson Center Digital Archive. Names: Quaroni. Check: the year the Archive posted the document. Check: "a close Austro-Italian contact", as the translation reads.'
+    tags: [name:quaroni-pietro]
+  - id: cal.1962-10-27.missile-crisis-diplomacy-6
+    when: Oct. 27
+    date: '1962-10-27'
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-27.missile-crisis-diplomacy-5
+    c: Fanfani learns, half an hour later, that Khrushchev has suggested to U Thant a trade of the Cuban bases for the Turkish ones.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 27). Made public: Wilson Center Digital Archive. Names: Fanfani, Khrushchev, U Thant. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:khrushchev-nikita-s, name:u-thant]
+  - id: cal.1962-10-27.italy
+    when: Oct. 27
+    date: '1962-10-27'
+    place: bascape
+    thread: italy
+    c: Bascapè, near Linate. Mattei's plane crashes; all aboard are killed, Mattei among them.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 27). Made public: Wilson Center Digital Archive. Names: Mattei. Check: the year the Archive posted the document. Check: the hour: the plane had not arrived at Milan by 7 p.m.'
+    tags: [name:mattei-enrico]
+  - id: cal.1962-10-27.italy-2
+    when: Oct. 27
+    date: '1962-10-27'
+    place: rome
+    thread: italy
+    follows:
+      - cal.1962-10-27.italy
+    c: Rome, 8 p.m. Taviani tells Fanfani of his fears for Mattei's plane, not arrived at Milan at 7 p.m.; Fanfani orders a search, and at 9 p.m. they learn that it crashed at Bascapè.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 27). Made public: Wilson Center Digital Archive. Names: Taviani, Fanfani, Mattei. Check: the year the Archive posted the document.'
+    tags: [name:taviani-paolo-emilio, name:fanfani-amintore, name:mattei-enrico]
+    time_range:
+      - 1962-10-27T19:00Z
+      - 1962-10-27T20:00Z
+    range_basis: record
   - id: cal.1962-10-28.missile-crisis
     when: Oct. 28
     date: '1962-10-28'
@@ -10148,6 +10617,55 @@ entries:
       - 1962-10-28T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1962-10-28.missile-crisis-diplomacy-5
+    when: Oct. 28
+    date: '1962-10-28'
+    time: 1962-10-28T14:00Z
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy]
+    follows:
+      - cal.1962-10-27.missile-crisis-diplomacy-3
+    c: Rome, 3 p.m. News comes from Washington that the Soviet Union is willing to remove the missile bases from Cuba, the United States not intending to attack Cuba; Fanfani informs Segni.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 28). Made public: Wilson Center Digital Archive. Names: Fanfani, Segni. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:segni-antonio]
+  - id: cal.1962-10-28.missile-crisis-diplomacy-6
+    when: Oct. 28
+    date: '1962-10-28'
+    time: 1962-10-28T17:00Z
+    place: rome
+    thread: missile-crisis-diplomacy
+    also: [italy, missile-crisis-settlement]
+    follows:
+      - cal.1962-10-28.missile-crisis-diplomacy-5
+    c: Rome, 6 p.m. Fanfani, after waiting for confirmation, lets the U.S. and Soviet ambassadors know that Italy looks with favor on the news and encourages both countries to draw useful consequences for a peaceful restoration of the situation.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 28). Made public: Wilson Center Digital Archive. Names: Fanfani. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore]
+  - id: cal.1962-10-28.missile-crisis-diplomacy-7
+    when: Oct. 28
+    date: '1962-10-28'
+    thread: missile-crisis-diplomacy
+    also: [italy, europe-and-the-alliance]
+    c: An alert for an unforeseen meeting of the North Atlantic Council.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 28). (in the morning) Made public: Wilson Center Digital Archive. Check: the year the Archive posted the document. Check: the hour.'
+    tags: [ok:fields-time]
+  - id: cal.1962-10-28.italy
+    when: Oct. 28
+    date: '1962-10-28'
+    place: rome
+    thread: italy
+    c: Fanfani orders a state funeral for Mattei.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 28). Made public: Wilson Center Digital Archive. Names: Fanfani, Mattei. Check: the year the Archive posted the document.'
+    tags: [name:fanfani-amintore, name:mattei-enrico]
+  - id: cal.1962-10-28.italy-2
+    when: Oct. 28
+    date: '1962-10-28'
+    thread: italy
+    follows:
+      - cal.1962-10-28.italy
+    c: Fanfani and his wife Bianca visit Mattei's widow.
+    n: '"[Amintore Fanfani Diaries (excerpts)](https://digitalarchive.umd.edu/document/115421)" (1962), Italian Senate Historical Archives, trans. Leopoldo Nuti, Wilson Center Digital Archive (Oct. 28). Made public: Wilson Center Digital Archive. Names: Fanfani, Bianca Fanfani, Mattei. Check: the year the Archive posted the document. Check: the day and the place.'
+    tags: [name:fanfani-amintore, name:bianca-fanfani, name:mattei-enrico]
   - id: cal.1962-10-29.japan-and-korea
     when: Oct. 29
     date: '1962-10-29'

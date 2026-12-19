@@ -3019,6 +3019,14 @@ entries:
         - 'w.chang-friends-and-enemies 225 n.49: all'
         - 'via x.1962-01-17.rusk-to-drumright: all'
     tags: [polity:us, vis:only:us, name:rusk-dean, name:drumright-everett-f, a:polity:prc]
+  - id: cal.1962-01-17.italy
+    when: Jan. 17
+    date: '1962-01-17'
+    place: london
+    thread: italy
+    c: London. Fanfani and Segni confer with Macmillan, morning and afternoon; a luncheon at the Italian Embassy, a dinner at Admiralty House.
+    n: '[[w.macmillan-diaries]], 443 (diary of Jan. 18, 1962, "Yesterday"). Names: Macmillan, Fanfani, Segni.'
+    tags: [name:macmillan-harold, name:fanfani-amintore, name:segni-antonio, ok:fields-time]
   - id: cal.1962-01-18.economy
     when: Jan. 18
     date: '1962-01-18'
@@ -3360,6 +3368,16 @@ entries:
     n: '[[w.jackson-allen-welsh-dulles-as]], 143. Made public: [[w.jackson-allen-welsh-dulles-as]] (released by the CIA''s Historical Review Program, Apr. 26, 1994). Printed for internal circulation: [[w.jackson-allen-welsh-dulles-as]] (CIA Historical Staff, 1973). See [[cal.1962-01-18.cuba]]. Names: Barnes, Bundy. Check: the day; Jackson gives none, has it only from Barnes, and the DDP''s rebuttal of Jan. 18 shows its authors had the report.'
     tags: [name:barnes-c-tracy, name:bundy-mcgeorge, ok:fields-place]
     aliases: [cal.1962-01-18.cuba-bay-of-pigs-2]
+  - id: cal.1962-01-18.italy
+    when: Jan. 18
+    date: '1962-01-18'
+    thread: italy
+    also: [berlin-and-vienna, european-community]
+    follows:
+      - cal.1962-01-17.italy
+    c: 'Macmillan in his diary on the Italian talks of the day before: "useful but not dramatic"; Fanfani and Segni able, courteous and well-informed; their chief anxiety, as NATO members, not to be exposed to dangerous courses over Berlin; critical of the French; on Europe helpful, with rather "federationist" ideas.'
+    n: '[[w.macmillan-diaries]], 443 (diary of Jan. 18, 1962). Made public: [[w.macmillan-diaries]] (2011). See [[cal.1962-01-17.italy]]. Names: Macmillan, Fanfani, Segni.'
+    tags: [name:macmillan-harold, name:fanfani-amintore, name:segni-antonio, ok:fields-place]
   - id: cal.1962-01-19.robert-kennedy
     when: Jan. 19
     date: '1962-01-19'
@@ -8370,3 +8388,40 @@ entries:
     c: The EEC Council, in summer 1962, gives the Commission the mandate to negotiate an association treaty and a customs union with Turkey. Before the association itself the EEC is to lower its tariffs on Turkish products step by step over several years.
     n: '[[w.kabinettsprotokolle-1962]], special session ([Nov. 29, 1962](https://kabinettsprotokolle.bundesarchiv.de/protokoll/c021277e-1755-4958-82bb-1b77ae6cd04c)), TOP C, n.11. See [[cal.1962-11-29.europe-and-the-alliance-federal-republic]], [[cal.1962-12-03.turkey]]. Check: the season''s days and the day; the note says "im Sommer 1962".'
     tags: [polity:eec, polity:tr]
+  - id: cal.1962.yugoslavia
+    when: 1962, end
+    date: '1962'
+    at: before 1962-12
+    place: washington
+    thread: yugoslavia
+    c: 'Washington, the White House. Kennedy sees Kennan, upstairs, in his rocking chair, for an hour. Kennan in his diary: he understood "the cruelty of his choice"; if Kennedy could not support him "it was not for lack of desire"; "I was sorry that it was myself whom he was obliged in a way to destroy."'
+    n: '[[w.reeves-president-kennedy]], 632–33 (Kennan''s diary, quoted). Names: Kennedy, Kennan. Check: the date: Reeves puts it "then", when Kennan went back to Princeton "at the end of 1962"; Kennan left Belgrade July 27, 1963 (FRUS 1961–63, XVI, doc. 162 n.1). Check: the day of the diary entry.'
+    tags: [name:kennedy-john-f, name:kennan-george-f]
+  - id: cal.1962.communist-parties-abroad
+    when: 1962, autumn
+    date: '1962'
+    at: before 1962-09-23
+    thread: communist-parties-abroad
+    also: [italy, china-polemic]
+    follows:
+      - cal.1962-09-13.italy
+    c: The "leftists" of Padua, in one section of the Italian Communist Party, react against the Theses for the Tenth Congress in a pro-Chinese way; they are later expelled.
+    n: '[[w.watt-survey-of-international-affairs]], 315. See [[cal.1962-09-13.italy]]. Check: the days.'
+  - id: cal.1962.communist-parties-abroad-2
+    when: '1962'
+    date: '1962'
+    thread: communist-parties-abroad
+    also: [italy]
+    c: Amendola, of the Italian party's "right", presses for an extraordinary congress and urges closer contacts with Yugoslavia, a revision of views on the nature of capitalism and a reconsideration of the Common Market.
+    n: '[[w.watt-survey-of-international-affairs]], 282. Names: Amendola. Check: the days.'
+    tags: [name:giorgio-amendola]
+  - id: cal.1962.communist-parties-abroad-3
+    when: '1962'
+    date: '1962'
+    thread: communist-parties-abroad
+    also: [italy]
+    follows:
+      - cal.1962.communist-parties-abroad-2
+    c: Togliatti heads off the "leftist" rampage in the Italian party and steadily blocks the "rightists" under Amendola.
+    n: '[[w.watt-survey-of-international-affairs]], 282. Names: Togliatti, Amendola. Check: the days.'
+    tags: [name:togliatti-palmiro, name:giorgio-amendola]
