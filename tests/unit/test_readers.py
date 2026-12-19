@@ -88,6 +88,19 @@ def test_clash_with_the_tree_and_third_suffix(repo, tmp_path):
     assert any(l.split("\t")[2] == "cal.1961-05-05.x-3" for l in pl["ledger"])
 
 
+def test_free_suffix_skips_ids_the_tree_holds(repo, tmp_path):
+    """The Dec. 19 case: the Sonnet patch holds ...-5, the calendar already holds ...-2; the free suffix is -3, not -2."""
+    d = str(tmp_path / "trees")
+    s, h = R.setup(str(repo), d, "cal-x")
+    from pathlib import Path
+    eid = "cal.1961-07-14.berlin-and-vienna-5"
+    read_as(Path(s), "sonnet", "cal-x-a", eid, "")
+    read_as(Path(h), "haiku", "cal-x-b", eid, "")
+    held = {"cal.1961-07-14.berlin-and-vienna-2"}              # in the tree, not in the ledger or either patch
+    pl = R.plan(str(repo), d, "cal-x", lambda i: i in held or i == eid)
+    assert pl["renamed"]["haiku"] == {eid: "cal.1961-07-14.berlin-and-vienna-3"}
+
+
 def test_people_join():
     base = "# h\na: {name: A}\nb: {name: B}\n"
     main = base

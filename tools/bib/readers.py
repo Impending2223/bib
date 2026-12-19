@@ -13,7 +13,8 @@
    otherwise is listed and left. A path both readers made, with different text, stops the merge before anything is
    written.
 3. The second reader's new ids that the tree, the ledger or the first reader's patch already holds are renamed to the
-   next free suffix (`-2`, `-3`), in every file of its own that it made and in its ledger rows. A ledger row belongs to
+   next suffix that none of them holds (`-2`, `-3`; a suffix the tree holds is skipped too, Dec. 19, 2026), in every
+   file of its own that it made and in its ledger rows. A ledger row belongs to
    a patch by the patch's name as the row carries it: the file name without its date (`frus-1961-09-2-b`); the dated
    name and the file name are taken too. The first reader's ids are never renamed.
 4. The people register is joined by script: the rows of the tree as it stands, then each reader's new rows in turn. A
@@ -152,9 +153,10 @@ def patch_names(rel):
     return {base, stem, DATED.sub("", stem)}
 
 
-def free_id(eid, taken):
+def free_id(eid, taken, in_tree=lambda i: False):
+    """The first suffix (-2, -3 ...) that neither the ledger, the patches nor the tree holds."""
     stem, k = re.sub(r"-\d+$", "", eid), 2
-    while "%s-%d" % (stem, k) in taken:
+    while "%s-%d" % (stem, k) in taken or in_tree("%s-%d" % (stem, k)):
         k += 1
     return "%s-%d" % (stem, k)
 
@@ -239,7 +241,7 @@ def plan(root, d, source, in_tree):
                     new[eid] = None
             used = taken | first_ids | own
             for eid in list(new):
-                new[eid] = free_id(eid, used)
+                new[eid] = free_id(eid, used, in_tree)
                 used.add(new[eid])
         renamed[who] = new
         for rel, text in adds.items():
