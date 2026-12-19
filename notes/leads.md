@@ -2451,3 +2451,5 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - *Guizhou ribao*, 1966: the naming of Qin Tianzhen (to `cal.1966.china-leadership-72`). From the short-list checks run, Dec. 17, 2026.
 - *Renmin ribao* Oct.-Dec. 1966 and pp. 7-8 of the summer of 1966: not searched for Qin Tianzhen. From the same run.
 - Mao nianpu, Aug.-Nov. 1970, for the day of Wang Dongxing's suspension (to `cal.1970.china-leadership-2`; the book-check file names its earlier id). From the same run.
+
+- Yang Kuisong, *Zhonghua renmin gongheguo jianguo shi*: the card's year now reads 2009 (vol. 1 copyright page, first printing Sept. 2009; vol. 2 preface dated June 25, 2009); any entry citing it as 2010 in its text is to be found with `./bib works show`. From the drive-colophons run, Dec. 17, 2026 (`notes/book-checks/drive-colophons.md`, Leads).
