@@ -18,6 +18,7 @@ Every file in `rules/` and `work/` must be listed here; `./bib rules` fails on a
 | `rules/briefs/job.md` | The brief for any other agent: a script, code, an inventory, a survey. | those agents | see "Role briefs" below |
 | `rules/owner-words/*.md` | The owner's messages, verbatim and dated, one file a month (`2026-12.md`); `before-2026-12-16.md` has the earlier record. Append only. | nobody whole; the session searches it with grep | the session, appending only |
 | `work/queue.md` | The one queue: what is running and what comes next. | the session | the session |
+| `work/shelf.md` | Items taken off the queue on the owner's word, kept for later; not a queue. | the session, and the owner | the queue session, on the owner's word |
 | `work/questions.md` | Questions for the owner, each with the default taken meanwhile. | the session, and the owner | the session; the owner's answers |
 | `work/proposals/*.md` | Designs and proposals for the owner, one file each, until the owner rules. | the owner | the session |
 
@@ -77,7 +78,7 @@ An assignment is written in the brief's form, with only the fields the form list
 
 ## The queue
 
-`work/queue.md` has three sections: Running, Next, Waiting on the owner. Each item is one line: a short name in bold, what the work is, who asked and when, the date it was last worked on, and its status. The rules for the queue are S6 to S9 in `rules/running.md`. In short: one queue; items in the order they are to be taken up; a finished item is deleted, not marked done; an item untouched for 21 days is taken up or put to the owner, and one the owner keeps is not raised again for 60 days; past the limit, the session adds nothing of its own until the queue is pruned.
+`work/queue.md` has three sections: Running, Next, Waiting on the owner. One line above them, not an item, points to the shelf, `work/shelf.md`, which holds items taken off the queue on the owner's word (S6); the shelf has no limit and is never pruned or raised. Each item is one line: a short name in bold, what the work is, who asked and when, the date it was last worked on, and its status. The rules for the queue are S6 to S9 in `rules/running.md`. In short: one queue; items in the order they are to be taken up; a finished item is deleted, not marked done; an item untouched for 21 days is taken up or put to the owner, and one the owner keeps is not raised again for 60 days; past the limit, the session adds nothing of its own until the queue is pruned.
 
 ## Questions
 
