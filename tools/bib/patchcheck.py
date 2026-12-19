@@ -75,6 +75,10 @@ STYLE
     ID` (dupes STYLE 8) is an error: the reader runs `./bib dupes` on each new entry, alone, before handing in.
     A mark that names patches, one a line, holds only those (so that a patch's audit, in the same worktree, is not
     held while the next reader's patch is). Without the mark, nothing.
+18. A document's form and number in a line (C9 [e0be]; tools/bib/docnumber.py, the owner, Dec. 18, 2026): each
+    calendar entry the patch adds or edits, as the dry run leaves it, against its line before; a number the line did
+    not hold is an error, [doc-number] (`./bib check` warns of the numbers already in). The tag ok:doc-number on the
+    entry allows one.
 """
 import collections
 import os
@@ -226,6 +230,9 @@ def check(series, path, legacy=False, tags=None):
                 if lst is not None and hit[0] is lst:      # STYLE 11: the place keys an add or an edit sets
                     out |= {(eid, chk.ERROR, f"{m} [place]") for m in places.entry_problems(hit[2])}
         return out
+    from . import docnumber                               # STYLE 18: the lines as they stand, for the numbers
+    import copy
+    dn_before = {eid: copy.deepcopy(series.get(eid)[2]) for eid in touched if series.get(eid)}
     held = Before(series)                                 # STYLE 16: the sections as they stand, for 6 and 8
     ebefore = entry_errs()
 
@@ -253,6 +260,12 @@ def check(series, path, legacy=False, tags=None):
         else:
             errors.append(f"{eid}: {msg}")
     errors += [f"{w}: {m} [day-order]" for w, m in sorted(set(dayorder.problems(series)) - dbefore)]
+    for eid in touched:                                   # STYLE 18: a number the patch puts in a line (C9)
+        hit = series.get(eid)
+        if hit and lst is not None and hit[0] is lst and not str(eid).startswith(f"{lst.key}.thread."):
+            msg = docnumber.new_finding(dn_before.get(eid), hit[2])
+            if msg:
+                errors.append(f"{eid}: {msg} [{docnumber.RULE}]")
     errors += name_tag_errors(series, lst, nbefore, kbefore)  # STYLE 13
     warnings += untagged_warnings(series, ops, lst, ubefore)  # STYLE 14
     pw, pn = place_tag_lines(series, touched, lst, pbefore)   # STYLE 15
