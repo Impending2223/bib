@@ -6676,14 +6676,19 @@ entries:
     when: '1962'
     date: '1962'
     thread: china-center
-    c: Tian Jiaying holds back the document on which Mao had written that Chen Yun was of "bourgeois character." Mao unaware, by Li Zhisui's account.
-    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 439 n.56. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). To check: [[w.zhisui-private-life-of-chairman]], 392 (cited by [[w.macfarquhar-origins-of-the-cultural]], III, 439 n.56). Names: Mao Zedong, Chen Yun, Tian Jiaying, Li Zhisui.'
+    c: Tian Jiaying holds back the document on which Mao had written that Chen Yun was of "bourgeois character."{2} Mao unaware, by Li Zhisui's account.{3} Mao writes in the margin of Chen Yun's report that it "paints a very dark picture, showing not one trace of light"; that Chen "cannot get rid of his bourgeois character" and "leans consistently to the right." Lin Ke, ordered by Tian not to forward the document, hides it under his mattress; it is not transmitted. Chen Yun, put in charge of the economic and financial work after the 7,000 cadres' conference, retreats to Suzhou, "ill," when word of Mao's comments reaches him. By Li Zhisui's account.{4}
+    cut_from:
+      '2': '1'
+      '3': '1'
+    n: '[[w.macfarquhar-origins-of-the-cultural]], III, 439 n.56; [[w.zhisui-private-life-of-chairman]], 392 (Tian Jiaying''s order and the hiding of the document; not Mao''s unawareness); [[w.zhisui-private-life-of-chairman]], 392. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Check: [[w.zhisui-private-life-of-chairman]], 392, has Tian Jiaying order Lin Ke not to forward the document and Lin Ke hide it under his mattress, "not transmitted to the top"; it does not say Mao was unaware, and 393 has Xu Yefu report the hidden document to Mao and Wang Dongxing in 1964; the entry combines [[cal.1962.china-leadership-74]], which told Tian Jiaying''s order and Lin Ke''s hiding of Chen Yun''s report with Mao''s comments (Li''s account, 392). Check: Li Zhisui (392) does not say Mao was unaware of the holding back. Names: Mao Zedong, Chen Yun, Tian Jiaying, Li Zhisui, Lin Ke.'
     src:
-      c: 6f30d5c4
+      c: a071c6ac
       rows:
-        - 'w.macfarquhar-origins-of-the-cultural III, 439 n.56: all'
-        - 'via w.macfarquhar-origins-of-the-cultural III, 439 n.56: all'
-    tags: [polity:prc, name:mao-zedong, name:chen-yun, vis:only:prc, name:li-zhisui, name:tian-jiaying]
+        - 'w.macfarquhar-origins-of-the-cultural III, 439 n.56: 2, 3'
+        - 'via w.macfarquhar-origins-of-the-cultural III, 439 n.56: 2, 3'
+        - 'w.zhisui-private-life-of-chairman 392: 2, 4'
+    tags: [polity:prc, name:mao-zedong, name:chen-yun, vis:only:prc, name:li-zhisui, name:tian-jiaying, name:lin-ke]
+    aliases: [cal.1962.china-leadership-74]
   - id: cal.1962.china-leadership-34
     when: '1962'
     date: '1962'
@@ -7725,16 +7730,17 @@ entries:
     when: '1962'
     date: '1962'
     thread: china-mao
-    c: 'Chen Yun, put in charge of economic and financial work after the Seven Thousand Cadres conference, sends Mao a report on managing the crisis and returning land to the peasants. Mao does not approve it. In the margin: it "paints a very dark picture"; Chen, of small-business origin, "leans consistently to the right."'
+    c: 'Chen Yun, put in charge of economic and financial work after the Seven Thousand Cadres conference, sends Mao a report on managing the crisis and returning land to the peasants. Mao does not approve it. In the margin: it "paints a very dark picture"; Chen, of small-business origin, "leans consistently to the right."{1} Mao has long taken Chen for something of a rightist, and the two rarely meet; Chen holds that the only answer to the crisis is to dissolve the communes and return the land to the peasants.{2}'
     n: '[[w.zhisui-private-life-of-chairman]], 392 (Li''s account). Made public: 1994. Names: Chen Yun, Mao Zedong. Check: the day; whether this is Chen Yun''s speech of Mar. 7 that Mao reads and marks in April ([[cal.1962-04.china-leadership-10]]).'
+    src:
+      c: 4b0b93fd
+      rows:
+        - 'w.zhisui-private-life-of-chairman 392: 2'
+    gloss:
+      title: Commentary
+      text:
+        - 'Li Zhisui (1994): Li says Chen Yun''s retreat to Suzhou, for an "illness", "could only have been political"; Chen was never dismissed or directly attacked, but never again in Mao''s lifetime played an active part in politics, and was "spared many of the agonies" of the Cultural Revolution ([[w.zhisui-private-life-of-chairman]], 392).'
     tags: [polity:prc, vis:only:prc, name:chen-yun, name:mao-zedong]
-  - id: cal.1962.china-leadership-74
-    when: '1962'
-    date: '1962'
-    thread: china-mao
-    c: Tian Jiaying orders Lin Ke not to forward Chen Yun's report, with Mao's comments, to the Secretariat. Lin Ke hides it under his mattress.
-    n: '[[w.zhisui-private-life-of-chairman]], 392 (Li''s account). Made public: 1994. See [[cal.1962.china-leadership-73]]. Names: Tian Jiaying, Lin Ke, Chen Yun, Mao Zedong. Check: the day.'
-    tags: [polity:prc, vis:only:prc, name:tian-jiaying, name:lin-ke, name:chen-yun, name:mao-zedong]
   - id: cal.1962.china-leadership-75
     when: 1962, autumn
     date: '1962'
