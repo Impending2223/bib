@@ -47,13 +47,24 @@ def attr(t):
 
 # ---------------------------------------------------------------- calendar helpers
 
+US_PREFIX = "U.S.: "
+
+
+def thread_label(s):
+    """A thread's own name as the site shows it: the stored 'U.S.: ' prefix (th.yaml; tools/threads/us_prefix.py)
+    is a mark for the data and is not shown (the owner, Dec. 16, 2026: "on the site, the tags should read
+    'defense,' 'economy,' etc., everywhere")."""
+    s = plain(str(s))
+    return s[len(US_PREFIX):] if s.startswith(US_PREFIX) else s
+
+
 def thread_name(lst, slug):
-    """A thread's name; a subthread's after its parent's ("Defense: McNamara to Clifford")."""
+    """A thread's name; a subthread's after its parent's ("Defense: McNamara to Clifford"). Without the 'U.S.: '."""
     t = lst.threads().get(slug)
     if not t:
         return slug
     par = t.get("parent")
-    return f"{thread_name(lst, par)}: {plain(t['s'])}" if par and par != slug else plain(t["s"])
+    return f"{thread_name(lst, par)}: {thread_label(t['s'])}" if par and par != slug else thread_label(t["s"])
 
 
 def entry_threads(lst, e):

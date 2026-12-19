@@ -119,7 +119,7 @@ ABROAD = {   # the top-level threads of places abroad, and the abroad-facing thr
     "europe-and-the-alliance", "canada", "european-community", "indonesia", "singapore", "italy", "japan", "korea",
     "laos", "latin-america", "malaya", "middle-east", "mongolia", "philippines", "south-asia", "soviet-union",
     "thailand", "vietnam", "yugoslavia", "britain", "france", "west-germany", "turkey", "overseas-chinese",
-    "communist-parties-abroad",
+    "communist-parties-abroad", "austria", "finland", "greece", "spain", "taiwan",   # nations abroad, top-level
 }
 EXCEPT = {   # the owner's exceptions (arms control and testing, Jewish diaspora, oil, the UN) and the queue's
     "testing", "jewish-diaspora", "oil", "united-nations", "berlin-and-vienna", "missile-crisis", "law-of-the-sea",
