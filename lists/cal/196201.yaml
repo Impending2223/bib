@@ -7261,9 +7261,14 @@ entries:
     at: before 1962-06-21
     thread: vietnam-diplomacy
     also: [china-leadership, vietnam]
-    c: China supplies 90,000 guns of all kinds for the guerrilla war in the South.
-    n: '[[w.guan-vietnamese-communists-relations-with]], 229 (by Chinese sources; Chinese weapons made in 1962 captured in Chương Thiện in December 1964). Made public: 1979 ("On Hanoi''s White Book," *Beijing Review*, Nov. 23, 1979). To check: [[w.guoan-zhongyue-guanxi-jianbian]], 209 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115a); "On Hanoi''s White Book," Beijing Review no. 47, Nov. 23, 1979 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115e); Hoàng Văn Hoan, "Distortion of Facts about the Militant Friendship between Vietnam and China Is Impermissible," Beijing Review no. 49, Dec. 7, 1979, 15 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115f); Department of State, Aggression from the North (publication 7839), Feb. 1965 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.116a). See [[cal.1962.china-leadership-57]].'
-    tags: [polity:prc, polity:drv, vis:only:prc+drv, ok:fields-place, a:polity:prc]
+    c: 'China supplies 90,000 guns of all kinds for the guerrilla war in the South.{1} By Moyar, Mao decides it: 90,000 weapons, enough to equip 230 new battalions.{2}'
+    n: '[[w.guan-vietnamese-communists-relations-with]], 229 (by Chinese sources; Chinese weapons made in 1962 captured in Chương Thiện in December 1964); [[w.moyar-triumph-forsaken]], 162. Made public: 1979 ("On Hanoi''s White Book," *Beijing Review*, Nov. 23, 1979). To check: [[w.guoan-zhongyue-guanxi-jianbian]], 209 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115a); "On Hanoi''s White Book," Beijing Review no. 47, Nov. 23, 1979 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115e); Hoàng Văn Hoan, "Distortion of Facts about the Militant Friendship between Vietnam and China Is Impermissible," Beijing Review no. 49, Dec. 7, 1979, 15 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.115f); Department of State, Aggression from the North (publication 7839), Feb. 1965 (cited by [[w.guan-vietnamese-communists-relations-with]], 229 n.116a); Chen Xiaolu, "Chen Yi and China''s Diplomacy," in Hunt and Niu, eds., *Toward a History of Chinese Communist Foreign Relations, 1920s–1960s* (1992), 104; Zhai, *China and the Vietnam Wars*, 115–16; Jian, *Mao''s China*, 207; *Beijing Review*, Nov. 30, 1979 (cited by [[w.moyar-triumph-forsaken]], 162 n.45). See [[cal.1962.china-leadership-57]]. Names: Mao.'
+    src:
+      c: 8d3dbd60
+      rows:
+        - 'w.guan-vietnamese-communists-relations-with 229: ?'
+        - 'w.moyar-triumph-forsaken 162: 2'
+    tags: [polity:prc, polity:drv, vis:only:prc+drv, ok:fields-place, a:polity:prc, name:mao-zedong]
   - id: cal.1962.china-7
     when: '1962'
     date: '1962'
@@ -8425,3 +8430,80 @@ entries:
     c: Togliatti heads off the "leftist" rampage in the Italian party and steadily blocks the "rightists" under Amendola.
     n: '[[w.watt-survey-of-international-affairs]], 282. Names: Togliatti, Amendola. Check: the days.'
     tags: [name:togliatti-palmiro, name:giorgio-amendola]
+  - id: cal.1962.vietnam
+    when: '1962'
+    date: '1962'
+    thread: vietnam
+    also: [laos]
+    c: Diệm and Nhu press the Americans again and again to clear the Viet Cong out of Laos, stressing that the Greek Communists were not defeated until Tito shut off their access to Yugoslav territory.
+    n: '[[w.moyar-triumph-forsaken]], 162 (the year only; no note). Names: Diệm, Nhu, Tito.'
+    tags: [name:ngo-dinh-diem, name:ngo-dinh-nhu, name:tito-josip-broz]
+  - id: cal.1962.laos
+    when: '1962'
+    date: '1962'
+    thread: laos
+    also: [vietnam]
+    c: 'The Joint Chiefs and McCone, the new CIA Director, regularly strike at Harriman''s plan for neutralizing Laos: a coalition government could not control the Pathet Lao or halt North Vietnamese infiltration into South Vietnam. They call for generous aid and advisers for Phoumi''s rightist forces.'
+    n: '[[w.moyar-triumph-forsaken]], 162 (the year only; no note). Names: McCone, Harriman, Phoumi.'
+    tags: [name:mccone-john-a, name:harriman-w-averell, name:phoumi-nosavan]
+  - id: cal.1962.vietnam-diplomacy-3
+    when: '1962'
+    date: '1962'
+    thread: vietnam-diplomacy
+    also: [china]
+    c: Hồ Chí Minh makes pleas in person to the Chinese leadership for more military aid.
+    n: '[[w.moyar-triumph-forsaken]], 162 (the year only; "similar pleas" after his visit to Moscow; China, Moyar says, was by now taking a more aggressive approach to Southeast Asia as its farm output recovered). To check: Chen Xiaolu, "Chen Yi and China''s Diplomacy," in Hunt and Niu, eds., *Toward a History of Chinese Communist Foreign Relations, 1920s–1960s* (1992), 104; Zhai, *China and the Vietnam Wars*, 115–16; Jian, *Mao''s China*, 207 (cited by [[w.moyar-triumph-forsaken]], 162 n.45). Names: Hồ Chí Minh.'
+    tags: [name:ho-chi-minh]
+  - id: cal.1962.thailand
+    when: 1962, after May 30
+    date: '1962'
+    at: after 1962-05-30
+    thread: thailand
+    also: [vietnam-macv]
+    c: 'The Joint Chiefs endorse Felt''s proposal for one command in Thailand and Vietnam; political objections from the State Department block it. The argument continues over the fate of MACTHAI and the roles of that headquarters, Joint Task Force 116 and MACV in contingency planning and command arrangements: Harkins favors enlarging his regional role, Felt keeping MACV to South Vietnam.'
+    n: '[[w.cosmas-united-states-army-in]], 39–40 (no day). To check: JCSM 444-62, "Command Arrangements—Southeast Asia"; William P. Bundy for SecDef, June 26, 1962 (cited by [[w.cosmas-united-states-army-in]], 40 n.11). See [[cal.1962-05-30.thailand]]; [[cal.1962-06-26.thailand]]. Names: Felt, Harkins. Check: the day; the Chiefs'' endorsement before Bundy''s memorandum of June 26 ([[cal.1962-06-26.thailand]]).'
+    tags: [name:felt-harry-d, name:harkins-paul-d]
+  - id: cal.1962.vietnam-diplomacy-5
+    when: '1962'
+    date: '1962'
+    thread: vietnam-diplomacy
+    also: [vietnam-hanoi]
+    c: The Vietnamese Communists, their promises to the Viet Cong of a decisive military victory replaced by talk of long military and political effort, offer to negotiate with Diệm and the Americans, open to a neutral South Vietnam under a coalition of all political, social and religious groups.
+    n: '[[w.moyar-triumph-forsaken]], 161. To check: *Lịch sử biên niên Xứ ủy Nam Bộ và Trung ương Cục miền Nam*, 322–23; Porter, *A Peace Denied*, 17; Porter, *Perils of Dominance*, 120 (cited by [[w.moyar-triumph-forsaken]], 161 n.41). Names: Diệm. Check: the day.'
+    tags: [name:ngo-dinh-diem]
+  - id: cal.1962.vietnam-2
+    when: '1962'
+    date: '1962'
+    at: after 1962-06-01
+    thread: vietnam
+    c: Harriman lobbies again, as several times before, for Nolting's removal from South Vietnam, without success.
+    n: '[[w.moyar-triumph-forsaken]], 163. See [[cal.1962-06-09.laos]]. Names: Harriman, Nolting. Check: the days.'
+    tags: [name:harriman-w-averell, name:nolting-frederick-e-jr]
+  - id: cal.1962.vietnam-macv
+    when: '1962'
+    date: '1962'
+    thread: vietnam-macv
+    also: [thailand]
+    c: Harkins, commander-designate of American and SEATO ground forces, works on regional contingency plans after the Field Force headquarters is inactivated.
+    n: '[[w.cosmas-united-states-army-in]], 39 (no day). Names: Harkins. Check: the year; the Field Force headquarters'' inactivation is not dated on the page.'
+    tags: [name:harkins-paul-d]
+  - id: cal.1962.vietnam-macv-2
+    when: 1962, after Oct. 8
+    date: '1962'
+    at: after 1962-10-08
+    thread: vietnam-macv
+    also: [thailand, laos]
+    c: Harkins, as COMUSMACV/THAI and commander-designate of American and SEATO field forces, supervises the drafting and revision of Pacific Command and SEATO plans against North Vietnamese and Chinese attacks on Laos, South Vietnam and Thailand, from stepped-up insurgency to a full-scale onslaught of Chinese armies.
+    n: '[[w.cosmas-united-states-army-in]], 40 ("From then on"). To check: USARPAC Notebook, Jun.–Jul. 1963, tabs 4–6 (cited by [[w.cosmas-united-states-army-in]], 40 n.12). See [[cal.1962-10-08.vietnam-force-levels]]. Names: Harkins. Check: the days.'
+    tags: [name:harkins-paul-d]
+  - id: cal.1962.vietnam-macv-3
+    when: 1962–63
+    date: '1962'
+    thread: vietnam-macv
+    c: McNamara, the Joint Chiefs and Felt watch MACV closely and step in for their policies and services; members of the Joint Chiefs visit Harkins at Saigon regularly; the Defense Department's principals, often the ambassador and State and White House officials, meet in Hawaii roughly once a month for McNamara's conferences.
+    n: '[[w.cosmas-united-states-army-in]], 40. To check: MFR, "Trip to Hawaii—Third Secretary of Defense Conference on Vietnam, 19 February 1962," HQ CINCPAC (cited by [[w.cosmas-united-states-army-in]], 40 n.13). Names: McNamara, Felt, Harkins. Check: the days.'
+    gloss:
+      title: Commentary
+      text:
+        - 'Harkins (letter to Cowles, Aug. 29, 1979): "the personal feelings of many senior U.S. officials found their way into directives received in Saigon. . . . The whole setup of command and control . . . was too complicated" ([[w.cosmas-united-states-army-in]], 40 and n.13).'
+    tags: [name:mcnamara-robert-s, name:felt-harry-d, name:harkins-paul-d, ok:fields-place]

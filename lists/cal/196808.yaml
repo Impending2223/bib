@@ -4443,6 +4443,14 @@ entries:
     time_band: night
     time_zone: Asia/Ho_Chi_Minh
     range_basis: record
+  - id: cal.1968-08-17.press-and-broadcasting
+    when: Aug. 17
+    date: '1968-08-17'
+    thread: press-and-broadcasting
+    also: [thailand]
+    c: CINCPAC asks the Secretary of Defense whether the casualties of the July 26 terrorist attack on the Royal Thai Air Force base at Udorn should be treated separately or associated directly with the released Vietnam War figures.
+    n: '[[w.macv-command-history-1968]], 974. See [[cal.1968-07-26.thailand]]; [[cal.1968-08-20.press-and-broadcasting]].'
+    tags: [ok:fields-place]
   - id: cal.1968-08-18.vietnam
     when: Aug. 18
     date: '1968-08-18'
@@ -5091,13 +5099,13 @@ entries:
     date: '1968-08-20'
     thread: press-and-broadcasting
     also: [vietnam]
-    c: 'Clifford to Sharp: the casualties of the terrorist attack on the Royal Thai air base at Udorn, July 26, to be counted with the Vietnam war''s, as CINCPAC had asked Aug. 17.'
-    n: '[[w.macv-command-history-1968]], 974. To check: SECDEF to COMUSMACV, 200150Z Aug 68 (cited by [[w.macv-command-history-1968]], 974 n.32). Names: Clifford, Sharp.'
+    c: 'Clifford to Sharp: the casualties of the terrorist attack on the Royal Thai air base at Udorn, July 26, to be counted with the Vietnam war''s, as CINCPAC had asked Aug. 17.{1} Only the total casualties of American forces connected with the war in Vietnam unclassified and releasable; any breakdown by country or lesser area Confidential. The Secretary asks CINCPAC, COMUSMACTHAI and COMUSMACV whether to count Cambodia as Thailand is counted: the eleven interned men of the Army LCU held by the Cambodians, well publicized, were counted in the weekly release charged to Vietnam; under the ground rules they should not have been, but leaving them out would have drawn criticism.{2}'
+    n: '[[w.macv-command-history-1968]], 974. To check: SECDEF to COMUSMACV, 200150Z Aug 68, "Public Release of Casualty Information" (cited by [[w.macv-command-history-1968]], 975 n.32). See [[cal.1968-08-17.press-and-broadcasting]]; [[cal.1968-08-23.press-and-broadcasting-2]]. Names: Clifford, Sharp. Check: the addressee: n.32 lists the one SECDEF message, to COMUSMACV. Check: that the question on Cambodia is in the same message; the page gives it no day.'
     src:
-      c: '60101475'
+      c: 815cadbc
       rows:
-        - 'w.macv-command-history-1968 974: all'
-        - 'via w.macv-command-history-1968 974 n.32: all'
+        - 'via w.macv-command-history-1968 974 n.32: 1'
+        - 'w.macv-command-history-1968 974: 1, 2'
     tags: [name:clifford-clark, name:sharp-u-s-grant, a:place:udorn]
     time_range:
       - 1968-08-20T13:00Z
@@ -6257,6 +6265,16 @@ entries:
     c: Chen Yi 陈毅 and Guo Moruo 郭沫若 receive all the members of Japan's fourth students' friendship delegation and fourth teachers' and staff friendship delegation, visiting China.
     n: '[[w.chen-yi-nianpu]], 1207. The order: after [[cal.1968-08-23.china-leadership-2]], the printed order alone ([[w.chen-yi-nianpu]], 1207, its order on the page). Made public: [[w.chen-yi-nianpu]], 1207 (1995; marking not seen). Names: Chen Yi, Guo Moruo.'
     tags: [polity:prc, polity:jp, name:chen-yi, ok:fields-place, name:guo-moruo, a:polity:jp, a:polity:prc]
+  - id: cal.1968-08-23.press-and-broadcasting-2
+    when: Aug. 23
+    date: '1968-08-23'
+    place: saigon
+    thread: press-and-broadcasting
+    also: [thailand]
+    follows:
+      - cal.1968-08-20.press-and-broadcasting
+    c: 'COMUSMACV replies to SECDEF: he concurs that all casualties from direct actions or mission support of the Vietnam conflict be reported as one total, regardless of an individual''s base of origin, but doubts that men based in Thailand or other countries and hurt within their country of assignment belong in the Vietnam total if a breakdown stays classified, since such a total may not show the true picture of losses due to the Vietnam action. The U.S. Embassy in Saigon concurs with MACV. Casualty reporting procedures are not changed; DOD and COMUSMACV go on releasing figures for all casualties connected with the war.'
+    n: '[[w.macv-command-history-1968]], 974–75 (the day from the message n.32 gives, COMUSMACV to SECDEF, 231136Z Aug 68, "Public Release of Casualty Information"). To check: COMUSMACV to SECDEF, 231136Z Aug 68 (cited by [[w.macv-command-history-1968]], 975 n.32). See [[cal.1968-08-20.press-and-broadcasting]]. Check: the day. Check: that the reply is the message of n.32.'
   - id: cal.1968-08-24.specials
     when: Aug. 24
     date: '1968-08-24'

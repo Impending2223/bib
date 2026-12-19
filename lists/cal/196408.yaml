@@ -1026,6 +1026,17 @@ entries:
       - 1964-08-03T10:00Z
     time_band: afternoon
     time_zone: Asia/Shanghai
+  - id: cal.1964-08-03.laos-2
+    when: Aug. 3
+    date: '1964-08-03'
+    place: udorn
+    thread: laos
+    also: [thailand]
+    follows:
+      - cal.1964-07-25.laos-2
+    c: McCreery's command confined to the USAF units at Udorn; for planning, he is to be ready to take operational control of all USAF units in Thailand and Laos, a control for contingency operations only, exercised through the 35th Tactical Group.
+    n: '[[w.anthony-war-in-northern-laos]], 132. To check: 35th Tac Gp to 331st ABS et al., 031108Z Aug 64 (cited by [[w.anthony-war-in-northern-laos]], 132 n.115). Names: McCreery.'
+    tags: [name:jack-h-mccreery]
   - id: cal.1964-08-04.vietnam
     when: Aug. 4
     date: '1964-08-04'
@@ -11123,3 +11134,14 @@ entries:
     c: 'A man seeking favor carries Liu Shaoqi''s words to Lin Biao. Lin is angered: is his command being taken from him?'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 426. Made public: [[w.qian-xiangli-lishi-de-bianju]], 426 (2008). See [[cal.1964-08.china-luo-ruiqing]]. To check: the source. Names: Liu Shaoqi, Lin Biao. Check: the month; Qian gives no day and does not name the man, and puts the report after Liu''s words.'
     tags: [name:liu-shaoqi, name:lin-biao, polity:prc]
+  - id: cal.1964-08.laos
+    when: Aug., after the 3rd
+    date: 1964-08
+    at: after 1964-08-03
+    thread: laos
+    also: [thailand]
+    follows:
+      - cal.1964-08-03.laos-2
+    c: The 35th Tactical Group gives notice that it keeps operational control of all USAF units in Thailand except those at Udorn.
+    n: '[[w.anthony-war-in-northern-laos]], 132. To check: the messages of 071100Z Aug 64 (cited by [[w.anthony-war-in-northern-laos]], 132 n.115). Check: the day. Check: the place.'
+    tags: [ok:fields-place]

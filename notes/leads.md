@@ -2500,3 +2500,4 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Kennan's resignation date: FRUS XVI doc 162 n.1 gives leaving Belgrade July 27, 1963; Reeves has "the end of 1962". Entry kn1; Kennan's diary and letters. (patch `2026-12-17-b29-italy-yugoslavia`)
 - Brezhnev's plan of an automobile accident at Tito's Leningrad meeting, early June 1964 (S. Khrushchev, p. 704, PDF 755): not entered (the Semichastny entries of the calendar not searched for it); a lead for the next pass. (patch `2026-12-17-b29-italy-yugoslavia`)
 - Orville Freeman's East European tour, Aug. 1963 (Keesing 19645): his other stops. (patch `2026-12-17-b29-italy-yugoslavia`)
+- Bangkok 8316 (Dec. 30, 1966); Bangkok 9021; Embtel 2399; telegrams 1331 and 1351; the Rostow memorandum of July 26, 1968; Helmka and Hale on Thai bases; the Bangkok press for May 3, 1966 and Jan. 6, 1967. (patch `2026-12-17-b29-thailand`)

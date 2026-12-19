@@ -4024,12 +4024,12 @@ entries:
     when: Apr. 12
     date: '1968-04-12'
     thread: press-and-broadcasting
-    c: 'Westmoreland to Sharp: report to the press only the wounded who need hospital care, as in Korea and the World Wars, and revise the figures from 1961, announced at once in Washington and Saigon. CINCPAC concurs; the Assistant Secretary for Public Affairs lets it lie.'
-    n: '[[w.macv-command-history-1968]], 972–74; Counted so, 103,284 wounded in Korea, 56,992 in Vietnam, Jan. 1, 1961–Jan. 30, 1968 (973). Names: Westmoreland, Sharp.'
+    c: 'Westmoreland to Sharp: report to the press only the wounded who need hospital care, as in Korea and the World Wars, and revise the figures from 1961, announced at once in Washington and Saigon.{1} Copies to OSD (Public Affairs) and the Chairman; the announcement to be prepared by ASD (PA); no change in official in-house reporting; the press furore, if any, expected to be short-lived.{2}'
+    n: '[[w.macv-command-history-1968]], 972–74; Counted so, 103,284 wounded in Korea, 56,992 in Vietnam, Jan. 1, 1961–Jan. 30, 1968 (973). [[w.macv-command-history-1968]], 972–74. To check: COMUSMACV to CINCPAC, 121114Z Apr 68, "Casualty Reporting Procedures" (cited by [[w.macv-command-history-1968]], 974 n.31). CINCPAC''s concurrence is its own act, of Apr. 18 by the message [[w.macv-command-history-1968]], 974 n.31 lists: [[cal.1968-04-18.press-and-broadcasting]]. See [[cal.1968-04-12.press-and-broadcasting-4]]. Names: Westmoreland, Sharp.'
     src:
-      c: 20e23b11
+      c: d2969417
       rows:
-        - 'w.macv-command-history-1968 972–74: all'
+        - 'w.macv-command-history-1968 972–74: 1, 2'
     tags: [name:westmoreland-william, name:sharp-u-s-grant, a:place:saigon]
     time_range:
       - 1968-04-12T01:00Z
@@ -4083,6 +4083,13 @@ entries:
     c: Zhu De 朱德 finishes studying the conclusion of the *History of the Communist Party of the Soviet Union (Bolsheviks)* 《联共党史》 and takes notes.
     n: '[[w.zhu-de-nianpu-xinbian]], III, 1965. Made public: 2016. Names: Zhu De.'
     tags: [polity:prc, ok:fields-place, name:zhu-de, vis:only:prc]
+  - id: cal.1968-04-12.press-and-broadcasting-4
+    when: By Apr. 12
+    date: '1968-04-12'
+    thread: press-and-broadcasting
+    also: [vietnam]
+    c: 'Press stories that total American casualties in Vietnam exceed Korea''s and that the week ending Apr. 6 brought the war''s highest weekly figures. MACV holds them "in basic error": the Defense Department''s weekly summary, released Thursdays and cumulative from Jan. 1, 1961, counts the wounded who needed no hospital care, uncounted in earlier wars, and the casualties reported in a week, not those incurred.'
+    n: '[[w.macv-command-history-1968]], 972. See [[cal.1968-04-12.press-and-broadcasting-2]]. Check: the papers and the days.'
   - id: cal.1968-04-13.civil-disorders
     when: Apr. 13
     date: '1968-04-13'
@@ -4662,6 +4669,15 @@ entries:
       rows:
         - 'w.peng-zhen-nianpu-1902 IV, 499: all'
     tags: [polity:prc, name:peng-zhen, vis:only:prc, ok:fields-place]
+  - id: cal.1968-04-18.press-and-broadcasting
+    when: Apr. 18
+    date: '1968-04-18'
+    thread: press-and-broadcasting
+    also: [vietnam]
+    follows:
+      - cal.1968-04-12.press-and-broadcasting-2
+    c: CINCPAC replies concurring with the MACV position on casualty reporting. No action is taken at OASD (Public Affairs), and the matter is allowed to lie dormant.
+    n: '[[w.macv-command-history-1968]], 974 (the page gives no day; the day is from the message n.31 gives, CINCPAC to SECDEF, 180209Z Apr 68, "Casualty Reporting Procedures"). To check: CINCPAC to SECDEF, 180209Z Apr 68; interview, LCdr P. S. Frommer with LtC Dalton, MACOI, Oct. 11, 1968 (cited by [[w.macv-command-history-1968]], 974 n.31). See [[cal.1968-04-12.press-and-broadcasting-2]]. Check: the day. Check: that the reply is the message of n.31.'
   - id: cal.1968-04-19.vietnam-operations
     when: Apr. 19
     date: '1968-04-19'
