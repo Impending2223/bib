@@ -2455,3 +2455,8 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - Yang Kuisong, *Zhonghua renmin gongheguo jianguo shi*: the card's year now reads 2009 (vol. 1 copyright page, first printing Sept. 2009; vol. 2 preface dated June 25, 2009); any entry citing it as 2010 in its text is to be found with `./bib works show`. From the drive-colophons run, Dec. 17, 2026 (`notes/book-checks/drive-colophons.md`, Leads).
 - The press report of Nehru's remark on the U.N. and the Congo, before Feb. 15, 1961 (to `cal.1961-02-15.congo-9`; Kennedy quotes it, Papers p. 92). From the run feb-1961-elsalvador, Dec. 17, 2026.
 - The Ways and Means Committee's printed hearings of Feb. 15, 1961 (to `cal.1961-02-15.jobs-and-wages-2`). From the same run.
+
+- *Renmin ribao*, Sept. 11, 1963, 5; Sept. 29, 4-5; Oct. 7, 1 and 3 (Bellaouni, Kiouane and the other visitors); Oct. 8, whole; Oct. 9, 3-6 (Njoto): unread. From the run china-chronologies, Dec. 17, 2026.
+- The CUHK open questions (r-cuhk-open-questions), all but Qian 494: the two Checks of v5-1962l; leadership-62 on Huang Yao (Drive `1rDuz4eenV6ntJH3KYAuD9wNpUsOIhMaD`); Wu Lengxi 779-84 (no Drive id found); the Fourteen Points date; the day of the Feb. 1964 border talks; china-propaganda-4 and *Renmin ribao*, Oct. 16, 1964. The Made public 1981 item (Deng Liqun) has no copy. From the same run.
+- *Waijiao dashiji*, II, 132 (PDF 141), for Jan. 29, 1960 (U Chan Tun Aung). From the same run.
+- Jin, *Chen Yun zhuan*, III, 1277, the passage before the reader's row: Xue Muqiao's account (*Xue Muqiao huiyilu*, 1996, 268) of Chen gathering old peasants at Qingpu; waits for a Sonnet reader. From the same run.
