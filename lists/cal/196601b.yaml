@@ -1345,13 +1345,38 @@ entries:
     date: '1966-01-15'
     place: wuhan
     thread: china-mao
-    c: 'After five days the pill dose is back to normal. Li Zhisui asks to return to the Four Cleanups village. Mao refuses: the Four Cleanups are no longer the main matter, something else is under way, and Li is to stay; he may be needed. By Li Zhisui''s account.'
-    n: '[[w.zhisui-private-life-of-chairman]], 444–45. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). Names: Mao Zedong, Li Zhisui. Check: the day; Li has "after five days" at Wuhan.'
+    follows:
+      - cal.1966-01-15.china-mao-3
+    c: 'After five days the pill dose is back to normal. Li Zhisui asks to return to the Four Cleanups village.{5} Mao refuses: the Four Cleanups are no longer the main matter, something else is under way, and Li is to stay; he may be needed.{6} Li says he and Wu Xujun have only the clothes they wear; Mao: Zhang Yaoci is to have their clothes sent from Peking, and they go when Mao tells them.{4} By Li Zhisui''s account.{3}'
+    cut_from:
+      '2': '1'
+      '3': '1'
+      '5': '2'
+      '6': '2'
+    n: '[[w.zhisui-private-life-of-chairman]], 444–45; [[w.zhisui-private-life-of-chairman]], 445; [[w.zhisui-mao-zedong-siren-yisheng]], 430; [[w.zhisui-mao-zedong-siren-yisheng]], 429–30. Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). The order: after [[cal.1966-01-15.china-mao-3]], [[w.zhisui-mao-zedong-siren-yisheng]], 429 (先告訴張耀詞; 我又去見了毛). Names: Mao Zedong, Li Zhisui, Wu Xujun, Zhang Yaoci. Check: the day; Li has "after five days" at Wuhan.'
+    src:
+      c: 1a3e0cef
+      rows:
+        - 'w.zhisui-private-life-of-chairman 444–45: 5, 6, 3'
+        - 'w.zhisui-private-life-of-chairman 445: 4'
+        - 'w.zhisui-mao-zedong-siren-yisheng 430: 4'
+        - 'w.zhisui-mao-zedong-siren-yisheng 429–30: 6'
     gloss:
       title: Commentary
       text:
         - 'Li Zhisui (1994): Li says "The aura of impending change was almost palpable." ([[w.zhisui-private-life-of-chairman]], 445).'
-    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui]
+        - 'Li Zhisui (1994): Li puts the Four Cleanups as "one of the largest" campaigns since land reform, "hundreds of thousands of urban cadres" sent into the villages ([[w.zhisui-private-life-of-chairman]], 445). The Chinese edition has over ten million urban population sent down, 上千萬城市人口下鄉, the largest movement since land reform, 土改以來最大的運動 ([[w.zhisui-mao-zedong-siren-yisheng]], 430).'
+    tags: [polity:prc, vis:only:prc, name:mao-zedong, name:li-zhisui, name:wu-xujun, name:zhang-yaoci]
+  - id: cal.1966-01-15.china-mao-3
+    when: By Jan. 15
+    date: '1966-01-15'
+    place: wuhan
+    thread: china-mao
+    follows:
+      - cal.1966-01-09.china-mao-3
+    c: 'Li Zhisui and Wu Xujun, agreed that with Mao cured more staying may bring trouble and they should go back to the Four Cleanups at Qianshan, tell Zhang Yaoci first. Zhang looks troubled: only since their return has he learned anything of Mao''s state, and Qu Qiyu and the others shut him out. By Li Zhisui''s account.'
+    n: '[[w.zhisui-mao-zedong-siren-yisheng]], 429 (吳旭君同我商量，病治好了，再待下去，恐怕會有不愉快的事發生，不如見好就收，回鉛山去繼續搞四清。我們商量好了，先告訴張耀詞。張面露難色; 老曲他們對我封鎖得厲害，什麼都不告訴我). Made public: 1994 ([[w.zhisui-private-life-of-chairman]]). See [[cal.1966-01-15.china-mao]]. Names: Li Zhisui, Wu Xujun, Zhang Yaoci, Qu Qiyu. Check: the day, before Li goes to Mao on Jan. 15; the English edition ([[w.zhisui-private-life-of-chairman]], 445) has Zhang wishing them to stay and does not tell this talk.'
+    tags: [polity:prc, vis:only:prc, name:li-zhisui, name:wu-xujun, name:zhang-yaoci, name:qu-qiyu]
   - id: cal.1966-01-16.opinion
     when: Jan. 16
     date: '1966-01-16'
