@@ -38,41 +38,41 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 
 | Old | New |
 |---|---|
-| R0 | C1 [c6d6] |
-| R1 | C3 [2cb7] |
-| R2 | C4 [05b9] |
+| R0 | C1 [8fa1] |
+| R1 | C3 [a8f3] |
+| R2 | C4 [3d69] |
 | R3 | `rules/briefs/reader.md`, "The work" |
-| R4 | C2 [57fb] |
-| R5 to R16, R13 | C5 [5070]; the press list: `notes/guide/reading.md`, "The press" |
-| R15, R15a | C6 [69ba] |
-| R17, R25b | C7 [42d6] |
-| R8a | C8 [4023] |
-| R18 | C9 [97c5] |
-| R18a | C10 [d06f] |
-| R19, R57 | C11 [7e7d] |
-| R20, R21 | C12 [0e49], C19 [97c4]; `notes/guide/reading.md`, "People rows" |
-| R19a | C13 [6b5b] |
-| R25, R25a, R25c | C14 [7eb5]; `notes/guide/reading.md`, "Times and the day's order" |
-| R19b | C15 [2a6e] |
-| R22 | C16 [86e1] |
-| R33a, R33b | C17 [c749] |
-| R23 | C18 [9e06] |
-| R26, R26a | C19 [97c4]; `notes/guide/reading.md`, "The press" |
-| R26b | C9 [97c5]; `notes/guide/reading.md`, "*Renmin ribao*" |
-| R28 | C20 [416f]; `notes/guide/reading.md`, "The records" |
-| R29, R53 (cards) | C21 [86a4] |
-| R30 | C22 [47b0] |
-| R31 | C24 [28c5] |
-| R32, R34 | C25 [a0f3]; `notes/guide/reading.md`, "The claim map" |
-| R35a | C26 [dc8b] |
-| R24 | C27 [ee3a] |
-| R27 | C28 [a230]; `notes/guide/reading.md`, "Made public" |
-| R33 | C29 [f2ce] |
-| R35 to R43 | C30 [683e]; `notes/guide/reading.md`, "Witnesses" |
-| R44, R48 | C31 [14ea] |
-| R50 | C32 [23ef] |
-| R49, R51, R52, R53 (files) | C35 [74b9] |
-| R54, R54a, R55, R56 | C36 [e43f]; `notes/guide/reading-a-copy.md` |
+| R4 | C2 [1f91] |
+| R5 to R16, R13 | C5 [f2e4]; the press list: `notes/guide/reading.md`, "The press" |
+| R15, R15a | C6 [312a] |
+| R17, R25b | C7 [d548] |
+| R8a | C9 [e0be] |
+| R18 | C10 [956b] |
+| R18a | C11 [41d2] |
+| R19, R57 | C12 [7e7d] |
+| R20, R21 | C13 [0e49], C20 [97c4]; `notes/guide/reading.md`, "People rows" |
+| R19a | C14 [6b5b] |
+| R25, R25a, R25c | C15 [7eb5]; `notes/guide/reading.md`, "Times and the day's order" |
+| R19b | C16 [2a6e] |
+| R22 | C17 [86e1] |
+| R33a, R33b | C18 [e53f] |
+| R23 | C19 [9e06] |
+| R26, R26a | C20 [97c4]; `notes/guide/reading.md`, "The press" |
+| R26b | C10 [956b]; `notes/guide/reading.md`, "*Renmin ribao*" |
+| R28 | C21 [416f]; `notes/guide/reading.md`, "The records" |
+| R29, R53 (cards) | C22 [86a4] |
+| R30 | C23 [47b0] |
+| R31 | C25 [28c5] |
+| R32, R34 | C26 [a0f3]; `notes/guide/reading.md`, "The claim map" |
+| R35a | C27 [dc8b] |
+| R24 | C28 [91aa] |
+| R27 | C29 [a230]; `notes/guide/reading.md`, "Made public" |
+| R33 | C30 [f2ce] |
+| R35 to R43 | C31 [857a]; `notes/guide/reading.md`, "Witnesses" |
+| R44, R48 | C32 [b1dd] |
+| R50 | C33 [03a9] |
+| R49, R51, R52, R53 (files) | C36 [74b9] |
+| R54, R54a, R55, R56 | C37 [e43f]; `notes/guide/reading-a-copy.md` |
 | R58, R59 | `rules/briefs/reader.md`; `notes/guide/reading.md`, "Errors readers make most" |
 
 ## The rest of `notes/`

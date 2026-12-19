@@ -42,6 +42,7 @@ A lower document never narrows a higher one. Where a lower one disagrees with a 
 - The session, at the start of each session: `CLAUDE.md` (loaded automatically), this file, `rules/running.md`, `work/queue.md`, `work/questions.md`. That is about 50 KB. Then, for a task, the guide it touches.
 - A reader, auditor or merger: its role brief, `rules/content.md`, and the guide sections its brief names. Never `rules/running.md`, the queue, the owner's words or the archive.
 - Any other agent: `rules/briefs/job.md` and what its assignment names.
+- A session other than the queue session reads S6 before it finishes work that the queue names.
 
 ## Changing a rule
 
@@ -98,7 +99,7 @@ A design or proposal for the owner is one file in `work/proposals/`. When the ow
 |---|---|
 | `CLAUDE.md` | 14 KB |
 | `rules/README.md` | 16 KB |
-| `rules/content.md` | 32 KB |
+| `rules/content.md` | 36 KB |
 | `rules/running.md` | 14 KB |
 | each role brief | 6 KB |
 | `work/queue.md` | 40 items, 16 KB |

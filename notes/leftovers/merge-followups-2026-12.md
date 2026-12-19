@@ -487,3 +487,7 @@ Each is an item to enter, or to send to a reader, unless its note gives a ground
 - Feb. 4: Scheyven's talk with Rusk may stand in both cal.1961-02-04.congo-3 and cal.1961-02-04.congo-5, with different points; compare (a matching-pass job's note, Dec. 16).
 - Canada: an entry cal.*.canada-7 may state Kennedy's first bunker-oil decision that canada-6 records; canada-14 may mention the new party that canada-22 records (a matching-pass job's note, Dec. 16: pairs 1393, 1520, 1637 of the test, notes/workflow-trial/match/key.tsv); compare.
 - Under C8 as the owner ruled it on Dec. 16 (a debrief of a meeting is an entry of its own): cal.1961-05-05.cuba keeps as alias cal.1961-05-05.cuba-3, Burke's debrief of the NSC meeting, joined into the meeting's entry by an earlier run; split it out again (with `follows:`). The matching-pass test's key labels that pair "same" (pair 2670); score it as distinct from now on.
+
+Possible duplicates noted by the matching test's third-question jobs (Dec. 16, evening), outside their pairs, not checked:
+- `middle-east-6` and `middle-east-4` (Feb. 13, 1961) may both record the U.K. $1 million Jordan aid letter (FRUS doc. 10); `middle-east-11` may repeat the German project-aid remark `middle-east-4` records.
+- `cal.1961-02-06.defense-7` records McNamara's alert request at the Feb. 6 meeting; its pair with `defense-10` may be `told` or `part`.

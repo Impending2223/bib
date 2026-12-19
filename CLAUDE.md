@@ -81,7 +81,7 @@ A conflict never blocks a merge; it is written into the entry:
 
 Stored tags are free; use `namespace:value` (`topic:berlin`, `status:verified`, `todo`, `source:frus`). `./bib tag ID... +topic:berlin -todo` edits them.
 
-Derived tags are computed and searchable with `-t` but never stored: `list:kja section:II.D check person work event thread:cuba month:1961-04 pub:1990s in:opp in:cal conflict`. `in:<list>` means the same work or person is also in that list.
+Derived tags are computed and searchable with `-t` but never stored: `list:kja section:II.D check person work event thread:cuba month:1961-04 pub:1990s in:opp in:cal conflict perhaps`. `in:<list>` means the same work or person is also in that list.
 
 A deliberate exception to a `check` warning is tagged `ok:<rule>` on the entry (the rule name is printed in brackets), e.g. `ok:thread-first`.
 

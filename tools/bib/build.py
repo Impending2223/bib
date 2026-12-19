@@ -345,6 +345,11 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
         if n or where:
             parts.append(f'<span class="n">{placepages.into_note(text_html(n, "n") if n else "", where)}</span>'
                          if where else f'<span class="n">{text_html(n, "n")}</span>')
+        if lst.kind == "calendar":          # "Perhaps Mar. 4.", both ways (tools/bib/perhaps.py, STYLE 2)
+            from . import perhaps
+            maybe = perhaps.line(lst, e)
+            if maybe:
+                parts.append(f'<span class="n">{text_html(year_qualified(series, maybe, year), "n")}</span>')
     if rubric is not None and lst.kind == "calendar" and e.get("thread"):   # the Names pages too (lives.py, STYLE 9)
         prog = program_html(series, lst, e, year, text_html)
         if prog:

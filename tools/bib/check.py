@@ -120,6 +120,10 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None):
             out.append((ERROR, f"calendar entry needs '{f}'", "general"))
     if e.get("s"):
         out.append((WARN, "calendar entries take no 's'; it is built from when + thread", "cal-s"))
+    from . import docnumber                        # C9: a document's form and number go in the cite (docnumber.py)
+    msg = docnumber.finding(e)
+    if msg:
+        out.append((WARN, msg, docnumber.RULE))
     if e.get("thread") and e["thread"] not in threads:
         out.append((ERROR, f"unknown thread {e['thread']!r} (threads live in {lst.key}/{lst.data.get('threads_section')})"
                            f"{thread_fix(lst, e['thread'])}", "general"))
@@ -339,6 +343,10 @@ def run(series, only=None):
     from . import subentries
     for where, msg in subentries.problems(series):
         add(ERROR, where, msg, "subentry")
+    # perhaps: two entries that may tell one unit (tools/bib/perhaps.py, STYLE 3)
+    from . import perhaps
+    for where, msg in perhaps.problems(series):
+        add(ERROR, where, msg, "perhaps")
     # the works catalogue (works/*.yaml)
     from . import works
     for level, where, msg in works.problems(series):
