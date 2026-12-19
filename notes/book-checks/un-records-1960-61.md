@@ -48,3 +48,18 @@ A/PV.901-903 and 905-906 (Oct. 12-17, 1960), read for "catastrophe" in the text 
 - E/SR.1116: the Chile earthquake debate (Prebisch, Netherlands, Costa Rica, the United States on credits, the Soviet Union, China, Brazil and others) is still to be written up from pp. 27 on.
 - Resolution 806's meeting, Dec. 21 or 22.
 - Witnesses: none (no book notes read).
+
+## Dec. 19, 2026 (reader a, `inbox/2026-12-19-dec17-left-a.yaml`): A/C.1/SR.1151 (whole) and A/PV.995, 489-95
+
+Both from documents.un.org by symbol; A/C.1/SR.1151 (printed pp. 63-66, four pages) read as images, A/PV.995 pp. 489-95 (PDF 19-25) as images; copies deleted. Cites held up (C30): `cal.1961-04-17.cuba-bay-of-pigs-9`, `cal.1961-04-17.latin-america-2`, `cal.1961-04-21.cuba-bay-of-pigs-8`, `-11`, `-12`, `-13` and the Guatemala message entries: support, the speeches summarised as the record has them. Entered as parts: SR.1151 (Belaunde, Camara, Brucan, Roa's reply) under `cal.1961-04-17.cuba-bay-of-pigs-9`; PV.995 (Zorin, Roman, Jimenez, Brucan, Umana Bernal, Sosa Rodriguez, Amadeo) under `cal.1961-04-21.cuba-bay-of-pigs-8`. Every speaker of SR.1151 and of A/PV.995 489-95 is entered: Cooper's and Baroody's remarks on the motion to postpone (SR.1151 paras. 1-5) are entered in `cal.1961-04-17.cuba-bay-of-pigs-9` (the vote 14-10-39). Leads (C33): none.
+
+## Reader dec17-left-b (Haiku), Dec. 19, 2026
+
+
+## Dec. 19, 2026 batch: A/C.1/SR.1151 and A/PV.995, pp. 489–95
+
+Read by the Dec. 19 reader (patch `inbox/2026-12-19-dec17-left-b.yaml`). Copies fetched from the UN documents API into a scratchpad directory and deleted after reading.
+
+- A/C.1/SR.1151 (First Committee, Apr. 17, 1961), printed 63–66: checked by the page images; the calendar's `cal.1961-04-17.cuba-bay-of-pigs` entries and the latin-america and united-nations entries cover it. No new entry.
+- A/PV.995 (plenary, Apr. 21, 1961), printed 489–95 = PDF 19–25 (headers checked): the procedural votes on p. 489 (paras. 250–53; priority 67 to none with 78 abstentions; the United States proposal 71 to none with 18 abstentions) were not in the calendar. New entry `cal.1961-04-21.united-nations-2`. The rest is covered by `cal.1961-04-21.cuba-bay-of-pigs-4` to `-13`.
+- Passed over: the rest of the records beyond p. 495.

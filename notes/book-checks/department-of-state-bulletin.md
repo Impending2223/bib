@@ -88,3 +88,18 @@ None. How the list was made: each dated item on 244 and 246 (the treaty rows, th
 - `cal.1961-01-23.middle-east`: its note gives the cite "Feb. 13, 1961, 243-44" twice in succession; one should go (an auditor's `edit`, with a base).
 - The Recent Releases leaflets (Pubs. 6966-7105) are told in one entry with "Check: the day of each": the leaflets' own days are not given by the Bulletin, so each stays dated by the issue. The Libya leaflet on 245 is not read in this run.
 - The nine treaty texts: not held (above).
+
+## Dec. 19, 2026 (reader a, `inbox/2026-12-19-dec17-left-a.yaml`): Nov. 11, 1963, 738-39
+
+Copy: archive.org, `departmentofstat4963unit` (Oct.-Dec. 1963, the djvu text), read for pp. 738-39; scratch copy deleted. Cites held up (C30): `cal.1963-10-16.yugoslavia` (738, "from October 16 to 25") and `cal.1963-10-17.yugoslavia-9` (the communique, 738-39): both support. Entered: `cal.1963-10-17.yugoslavia-10` (the exchange of greetings on the south lawn) and `cal.1963-10.yugoslavia` (Tito cancels his visit to the West, 738 n.1); a cite on `cal.1963-10-17.trade`. Every item on the Tito pages is entered or already in the tree. Leads (C33): the Bulletin's other Tito item at 759-60 (cited already), not re-read.
+
+## Reader dec17-left-b (Haiku), Dec. 19, 2026
+
+Card `w.department-of-state-bulletin`. Patch `inbox/2026-12-19-dec17-left-b.yaml` (no new entries). Read Dec. 19, 2026.
+## The copy
+The archive.org text of the Oct.–Dec. 1963 volume, fetched by curl into a scratchpad directory and deleted after reading. Pages 738–39 (Tito's visit, Oct. 16–25; the Oct. 17 exchange of greetings and communiqué; a footnote that Tito cancelled the western part of his visit for illness).
+- Oct. 17 exchange and communiqué: `cal.1963-10-17.yugoslavia` (several entries).
+- Tito's illness and cancellation: `cal.1963-10.yugoslavia-5`.
+## Passed over
+- The rest of the issue.
+- None.
