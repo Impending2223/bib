@@ -2487,3 +2487,7 @@ Not found in the calendar; each from memory, to be found in a source before it i
 - *Kabinettsprotokolle 1961*, 252 f. (the 160th sitting, Sept. 20, 1961, TOP 2) and 132 (the 143rd, Mar. 22, 1961, TOP D) and 120 (the 141st, Mar. 3, 1961, TOP B): for a reader of the 1961 volume; my entries on those matters carry Checks. (patch `2026-12-17-kabinett-1963`)
 - The continuations in the 1963 volume the notes name (the 63rd, 64th, 66th, 68th, 71st, 73rd, 74th, 77th, 80th, 82nd, 90th, 92nd, 96th, 99th, 101st sittings and the special sitting of Feb. 4) and in 1964's (the 111th, 112th, 113th, 141st): for the readers of those sittings. (patch `2026-12-17-kabinett-1963`)
 - Seebohm's notes (Nachlass Seebohm N 1178/10e): Adenauer's and Schröder's remarks of Oct. 2 and Oct. 9, quoted by the editors; the notes themselves are not reachable. (patch `2026-12-17-kabinett-1963`)
+- BT-Drs. IV/755, IV/809, IV/845 (the SPD interpellations on the *Spiegel* affair): the printed papers, for a reader of the Bundestag's Drucksachen. (patch `2026-12-17-kabinett-1962`)
+- Bundesanzeiger no. 241 of Dec. 21, 1962 (the postal ordinances). (patch `2026-12-17-kabinett-1962`)
+- The Dec. 21, 1962 and later sittings (59th ff.) are in the 1963 volume's reader's hands for those dates. (patch `2026-12-17-kabinett-1962`)
+- The remaining footnote files of the 1962 volume (B 106, B 136, B 145 and others, cited by file number only) are open witnesses; only the six minutes are registered in the witnesses file. (patch `2026-12-17-kabinett-1962`)
