@@ -1147,6 +1147,13 @@ def main(argv=None):
     x.add_argument("args", nargs="*")
     x.add_argument("--until")
     x.add_argument("--thread")
+    x = sub.add_parser("readers", help="the two readers of one source: setup SOURCE | merge SOURCE | drop SOURCE (tools/bib/readers.py)")
+    x.add_argument("what", choices=["setup", "merge", "drop"])
+    x.add_argument("source")
+    x.add_argument("--dir", help="where the trees go (default $BIB_READERS_DIR, or readers/ beside the repository)")
+    x.add_argument("--commit", default="HEAD", help="setup: the commit both trees start from")
+    x.add_argument("--dry-run", action="store_true", help="merge: print the plan, write nothing")
+    x.add_argument("--force", action="store_true", help="drop: even if not merged")
     x = sub.add_parser("plan-readers", help="works grouped by the entries they share, a group a reader (tools/bib/planreaders.py)")
     x.add_argument("cards", nargs="+")
     x.add_argument("--min", type=int, default=10)
@@ -1213,6 +1220,9 @@ def _run(a):
         return cmd_git_merge(a)
     if a.cmd == "import":
         return cmd_import(a)
+    if a.cmd == "readers":
+        from . import readers
+        return readers.main(a)
     if a.cmd == "tag":
         a.changes = [t for t in a.ids if t[:1] in "+-"]
         a.ids = [t for t in a.ids if t[:1] not in "+-"]
