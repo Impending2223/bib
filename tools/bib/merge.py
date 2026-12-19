@@ -676,7 +676,8 @@ def combine(series, keep_id, drop_id, source, report, touched):
     KEEP so old links still resolve, [[DROP]] links are rewritten, and any text
     the two disagree on becomes a conflict on KEEP. A calendar line is set with its
     cuts and what names its parts, KEEP's or DROP's, never one side's line with the
-    other's cuts (_combine_line). An entry stored_form would refuse is refused here,
+    other's cuts (_combine_line). `follows` is joined, less any link between the two (KEEP would follow itself), and
+    another entry's `follows` naming DROP is rewritten to KEEP, as the day's order reads ids, not aliases. An entry stored_form would refuse is refused here,
     before anything changes, so no file is half written."""
     hk, hd = series.get(keep_id), series.get(drop_id)
     if not hk or not hd:
@@ -695,6 +696,13 @@ def combine(series, keep_id, drop_id, source, report, touched):
         new["perhaps"] = [x for x in new["perhaps"] if x not in (keep_id, drop_id)]
         if not new["perhaps"]:
             del new["perhaps"]
+    selves = {keep_id, drop_id, *map(str, new["aliases"])}
+    fol = [str(x) for x in store.as_list(keep.get("follows")) + store.as_list(drop.get("follows"))]
+    fol = [x for i, x in enumerate(fol) if x not in selves and x not in fol[:i]]     # joined; a link between the
+    if fol:                                                                            # two would follow itself
+        new["follows"] = fol
+    else:
+        new.pop("follows", None)
     kc, dc = store.as_list(keep.get("c")), store.as_list(drop.get("c"))
     whence = f"{source}: combined {drop_id}"
     if lk.kind == "calendar":
@@ -705,7 +713,7 @@ def combine(series, keep_id, drop_id, source, report, touched):
     line = LINE_FIELDS if lk.kind == "calendar" else ("c",)
     rest = [f for f in drop if not str(f).startswith("_") and f not in store.ENTRY_FIELDS]
     for f in list(store.ENTRY_FIELDS) + rest:          # a field the list of fields lacks (time_zone) is not lost
-        if f in SKIP or f in SET_FIELDS or f in line:
+        if f in SKIP or f in SET_FIELDS or f in line or f == "follows":
             continue
         a, b = keep.get(f), drop.get(f)
         if b is None or a == b:
@@ -747,6 +755,14 @@ def combine(series, keep_id, drop_id, source, report, touched):
                     e["perhaps"] = ps
                 else:
                     del e["perhaps"]
+                changed = True
+            if drop_id in [str(x) for x in store.as_list(e.get("follows"))]:    # the day's order reads ids, not aliases
+                fs = [keep_id if str(x) == drop_id else str(x) for x in store.as_list(e["follows"])]
+                fs = [x for i, x in enumerate(fs) if x != e.get("id") and x not in fs[:i]]
+                if fs:
+                    e["follows"] = fs
+                else:
+                    del e["follows"]
                 changed = True
             if changed:
                 touched.add(s)

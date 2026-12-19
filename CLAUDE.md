@@ -75,7 +75,7 @@ A conflict never blocks a merge; it is written into the entry:
 ./bib combine KEEP DROP               # it is a duplicate: fold DROP into KEEP
 ```
 
-`combine` unions tags, threads and citation lines, keeps DROP's id as an alias of KEEP (old links still resolve), rewrites `[[DROP]]` links, and turns any disagreement in text into a conflict on KEEP. Or edit the YAML by hand and delete the `conflict:` block.
+`combine` unions tags, threads and citation lines, keeps DROP's id as an alias of KEEP (old links still resolve), rewrites `[[DROP]]` links and other entries' `follows:` to DROP, joins the two `follows:` less any link between them, and turns any disagreement in text into a conflict on KEEP. Or edit the YAML by hand and delete the `conflict:` block.
 
 ## Tags
 
