@@ -2447,3 +2447,7 @@ Not found in the calendar; each from memory, to be found in a source before it i
 
 - Herter and Home, Sept. 18, 1960: were the two matters of that day one sitting? Each printed document (FRUS 1958–60) cites its own memorandum of conversation in the Central Files; neither is reachable here.
 - Macmillan on South Africa and a renewed Commonwealth debate, Kennedy's reply: Macmillan, *Pointing the Way*, 307, "Later on I mentioned this incident to the new President"; the page gives no year or day, so it falls between Mar. 1961 and Nov. 1963. Find the meeting (the Key West talks of Mar. 26, 1961 are the first; the Bermuda, Birch Grove or Nassau meetings are later) in the memoranda of conversation (FRUS 1961–63) before it is entered.
+
+- *Guizhou ribao*, 1966: the naming of Qin Tianzhen (to `cal.1966.china-leadership-72`). From the short-list checks run, Dec. 17, 2026.
+- *Renmin ribao* Oct.-Dec. 1966 and pp. 7-8 of the summer of 1966: not searched for Qin Tianzhen. From the same run.
+- Mao nianpu, Aug.-Nov. 1970, for the day of Wang Dongxing's suspension (to `cal.1970.china-leadership-2`; the book-check file names its earlier id). From the same run.
