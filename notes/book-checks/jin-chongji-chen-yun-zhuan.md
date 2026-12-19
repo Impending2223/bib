@@ -46,3 +46,59 @@ How the list was made: the pages named in the assignment, and the neighbouring p
 - The *Renmin ribao* of Oct. 3, 1964, p. 1, for the performance of Oct. 2 as the first public one (the line of `cal.1964-10-02.china-leadership-2` says so) against Qian's Oct. 15.
 - The Waijiao dashiji, II, for Jan. 29, 1960 (p. 132, PDF 141), not read.
 - Not reached in the assignment (items of r-cuhk-open-questions and r-rmrb-1963): the two Checks of v5-1962l; the re-dating of leadership-62 on Huang Yao; Wu Lengxi 779-84 (no Drive id found); the Fourteen Points' date; the day of the Feb. 1964 border talks; china-propaganda-4 and the Jan. 1, 1963 slogan (*Renmin ribao*, Oct. 16, 1964); the *Renmin ribao* pages of Sept. 11, 29, Oct. 7, 8 and 9, 1963 with the Bellaouni, Kiouane and Njoto items. They wait for a reader; the Made public 1981 item of the retreat entry has no copy (Deng Liqun), left as the assignment says.
+
+## Vol. III, 1277 and its notes (reader, Sonnet, Dec. 19, 2026; patch `inbox/2026-12-19-fix-pages-a.yaml`)
+
+Copy: Drive `1XkGkExJCKm6p_hUsw3LE2okhZPx35VhU` (the scan of vol. III, 450 PDF pages), printed page = PDF page - 1001 (checked: 1277 at PDF 276, 1276 at 275, 1275 at 274; each shows its printed number). 1276 is a plate (the photograph of Chen Yun and the Xiaozheng cadres, with its caption, June 27-July 11, 1961; Chen second row fourth from the left, Xue Muqiao fifth): the text of 1275 runs on at 1277.
+
+Page 1277 holds: the end of Chen's talk with the Jiangsu committee's secretariat of July 26 (n.1: the record of the talk, July 26, 1961); Jin's summary of Chen's three main views at Xiaozheng and their aim; Xue Muqiao's recollection (n.2: 《薛暮桥回忆录》, Tianjin renmin, 1996, 268); and the start of the sentence on Hangzhou and Suzhou.
+
+Cites held up (C30): `cal.1961-07-26.china-leadership-12` (1275-77 and 1277 n.1): stands; the page adds the clover dried as well, the green broad beans "eat first and say after", the wheat left on the stalks; told by add-words. `cal.1961-07-13.china-leadership-9`, `-07-17.china-leadership-11` and `-07-18.china-leadership-8` (1277-78): the page supports part: it names the county secretaries of Jiaxing, Jiashan, Wu, Wujiang and Kunshan and "some brigade branch secretaries"; Tongxiang (Jul. 13) and Changshu (Jul. 17) are not on 1277 (the sentence runs to 1278, not read). `cal.1961-07-11.china-leadership-3`: 1277 added by cite (Chen goes on to Hangzhou and Suzhou). `cal.1961-08-08.china-leadership-9`: 1277 added by cite (the three views are the three reports' matter).
+
+Told: the old peasants' talk, with Xue's account of the mess hall (new entry -sixty-articles-2; Jin's "three views" in its line).
+
+Witnesses (C31): n.1: `x.1961-07-26.chen-yun-talk-jiangsu-committee-rural-questions` (already a row; edge `1277 n.1`, citation, added in `inbox/witnesses/2026-12-19-fix-pages-a.yaml`); n.2: Xue's memoir, `w.xue-muqiao-huiyilu`, a work on the Drive: `1342S6ADxk-oicl6aO1Aq47DIDkIK57Zo`, the second edition of 2006 (433 PDF pages, scanned, JBIG2, no text layer; printed page = PDF page - 12; checked at printed 278 = PDF 290, 204-207 = PDF 216-219). Jin's n.2 gives 268 of the 1996 edition; in the 2006 edition the passage is printed 201 (PDF 213), and it reads word for word as Jin quotes it. Read: 201 and 202 (PDF 213-14); the Qingpu chapter runs 198-203. Not read: 198-200 and 203.
+
+Added from the memoir's 201-02 (all in the patch): five new entries (the double-cropped rice, the Qingpu fish quota, the late-rice transplanting contracted to households and the old peasant's "baochan daohu", the Anhui report studied by Xue and Zhou Taihe, spring 1962: Deng Zihui and Liu Shaoqi) and add-words on the coal forum entry (the month-long symposia; Xue's drafted report, the first cause). The card says 1996; the copy read is the 2006 second edition: the cites say so.
+
+## Passed over (this run)
+
+How made: 1277 whole, 201-02 of the memoir to where I stopped.
+- Memoir 201, last sentence of the page on the later move to one rice and one wheat crop (later cadres' practice: "after the Third Plenum of the Eleventh Central Committee"): outside the span (1978-79).
+- Memoir 202, from "由于庐山会议错误地批判了…" to the foot: the 1960 and 1961-62 coal and steel figures (coal 3.97 to 2.78 hundred million tons; steel 18.66 to 8.70 million tons in 1961; 2.2 and 6.67 in 1962) are told in the line of `cal.1961.china-leadership-83` and the coal entries as other works give them; Xue's list is in the add-words only as far as the capacity figures. The rest of the memoir's account of the year's targets (Sept. 1960 Center's directive; 1960's 18-million-ton steel plan "carried out at the cost of capital") is not told: it is a Xue summary with no day, to be matched by the reader of 198-203.
+No unit of 1277 is passed over.
+
+## Leads (this run)
+
+- Memoir (2006 ed.) 198-200 and 203: read by the next reader of the memoir (the sows, the Shanghai committee, the 1961 Qingpu chapter).
+- The 1996 edition's page 268, not on the Drive (the copy is the 2006 edition).
+- Jin III, 1278 on, for the sentence of 1277 on Hangzhou and Suzhou: the Tongxiang and Changshu cites.
+
+# Run of Dec. 19, 2026 (reader fix-pages-b): Jin, III, 1277 and its notes
+
+Patch `inbox/2026-12-19-fix-pages-b.yaml`, witnesses `inbox/witnesses/2026-12-19-fix-pages-b.yaml`. Copy: the Drive's `1XkGkExJCKm6p_hUsw3LE2okhZPx35VhU` (`[陈云传 3]`, 450 PDF pages, a scan with no text layer; fetched by curl into the run's own directory, read as images, deleted after reading). Offset: printed page - 1001 holds on this page: PDF 276 is printed 1277 on the image (the folio "1277" at the head, the notes ① and ② at the foot).
+
+## Pages read
+
+1277, whole, at 150 dpi: the foot of the quotation of Chen's July 26, 1961 talk (its last sentences: the threshing, the routes, "neither public nor private gains"); the three main opinions of the Qingpu inquiry (sows kept by the households, double-cropped rice and wheat, private plots); Xue Muqiao's recollection (memoir, p. 268) of a month with Chen at Qingpu and of Chen's words to the old peasants; Chen's move to Hangzhou and Suzhou for the county and brigade secretaries of Jiaxing and Suzhou prefectures, the sentence cut at the foot of the page. Notes ① (the talk's record, July 26, 1961) and ② (Xue Muqiao huiyilu, Tianjin renmin chubanshe, 1996, p. 268), read as printed.
+
+## Cites held up (C30)
+
+- `cal.1961-07-26.china-leadership-12` (the Jiangsu talk, Nanjing): `1277 n.1` supports the date and the talk's record; the line already tells the threshing and routes sentence ("forbid the main street and they take the lane, and neither public nor private gains"). Held up.
+- `cal.1961-07-13.china-leadership-9`, `cal.1961-07-17.china-leadership-11`, `cal.1961-07-18.china-leadership-8` (all cite `1277–78`): the page supports the study with the secretaries of Jiaxing and Jiashan, of Wu, Wujiang and Kunshan, and of the Suzhou brigades. It does not give Tongxiang or Changshu, the forum subjects or the days. Each gets a Check sentence (the patch's `check` ops); the cites stand for the part the page gives.
+- `cal.1961-07-11.china-leadership-3`, `cal.1961-07-16.china-leadership-8`: the trip from Qingpu to Hangzhou and from Hangzhou to Suzhou, the page's sentence "after the Qingpu inquiry, Chen went on to Hangzhou and Suzhou": the cites are to 1278 and not this page; not checked here.
+
+## Added
+
+- `cal.1961-06.china-leadership-18`, Chen's three main opinions from the Xiaozheng inquiry and his talk to the old peasants, at Qingpu, late June to July 11, 1961 (dated by the month and `at:` from the inquiry's span, as the calendar already dates it at `cal.1961-06-27.china-leadership-7` and `cal.1961-07-11`). Told in the line; Xue's account is the memoir's (C28), its page `To check:`; Made public: 1996, the second edition, which Jin's note names. Dupes run (`cal.1961-06.china-leadership-15`, the Shanghai call of Xue, Gu and Lu, is a different occasion: named in the new entry's note).
+- Witnesses (`inbox/witnesses/2026-12-19-fix-pages-b.yaml`): the record of the Jiangsu talk (note ①, `open: not held`). The memoir (note ②) is a card, `w.xue-muqiao-huiyilu`: not read, behind "To check:" in the new entry.
+
+## Passed over (C32)
+
+None. Items on 1277: the July 26 talk's sentences (told in `cal.1961-07-26.china-leadership-12`); the three opinions and Xue's recollection (told in `cal.1961-06.china-leadership-18`); the Hangzhou and Suzhou trip (told in the July 11, 13, 16 and 17 entries). How the list was made: each sentence of 1277 was matched to the calendar by a search of the entries of June and July 1961 for Qingpu, Xiaozheng, Jiaxing, Suzhou, the pigs, the private plots and Xue.
+
+## Leads (C33)
+
+- The sentence cut at the foot of 1277 runs over to 1278; 1278 is not read in this run.
+- The memoir (`w.xue-muqiao-huiyilu`, 268): not read; the first edition's year (for Made public) not known.
+- The record of the Jiangsu talk (note ①): not held.
