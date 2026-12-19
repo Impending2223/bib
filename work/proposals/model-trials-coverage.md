@@ -204,3 +204,11 @@ But nothing enforces it, and the audit was what caught it. Lines naming a telegr
 The trial's scores were not rated against this: the judges asked only whether a line tells a real act with the right date and facts, so a telegram number neither lowered nor raised a score. By the same token, the audit's improvements to the writing earned it nothing in the scores; this sample is the only measure of them.
 
 A fix that needs no agent: a check in `./bib patch-check` (an error, so no patch with one is merged) and `./bib check` (a warning on entries already in) for a document's form and number in `c`, with the pattern above. A merger, or the reader before it, then moves the number to the cite. This changes a tool, not a rule; it waits for your word.
+
+### A merger told to keep the better-written line (Dec. 18, 2026)
+
+On your word ("Please do. Immediate."): list 2 merged again from the same two readings (sm1, then hm1) by a lean Sonnet merger, its assignment adding that where two patches enter the same act it should not let the order choose the line, but keep the better-written one by `rules/content.md` and work in what the other adds (arm mw, `tools/workflow/modeltrial.py`). The merge cost $0.96 and its 23 new judge items $0.39 (`notes/runs.tsv`).
+
+The instruction barely took. Of 173 merged entries, the merger kept the Sonnet reader's line in 161 (the ordinary merge, mg: 164); it took the Haiku reader's line once; the two merges differ on 17 lines. Its report says it combined 47 pairs into the Sonnet reader's entries "because c's lines were the fuller ones": it read "better-written" as "longer", where in your sample you preferred the merged (Sonnet) line 3 times in 10. Soundness is unchanged: on list 2, 41% of the real acts have a sound entry after this merge, 42% after mg (`modeltrial_score.py coverage --sonnet`).
+
+The 17 lines where the two merges differ are on a page for you, blind, as before: "September 1961, list 2: which merged line is better written" (https://claude.ai/artifact/P2vDV9i1dFsnzHTYZTYdSh; items and key in `notes/model-trial/ref/writing-mw/`). The default, under S2: no change to the merger brief.
