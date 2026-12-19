@@ -60,6 +60,10 @@ def main(argv):
     cal = series.lists["cal"]
     threads = cal.threads()
     where = {e["id"]: (sec, e) for sec, e in cal.entries() if "when" in e}
+    for sec, e in cal.entries():     # an old id a combine kept as an alias reaches the same entry
+        if "when" in e:
+            for a in e.get("aliases") or []:
+                where.setdefault(a, (sec, e))
     refused = []
     want = {}                      # id -> {"thread": set of new primaries, "add": set, "drop": set}
     for p in paths:
