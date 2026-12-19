@@ -16,3 +16,16 @@ The owner wants a place for queue items they may come back to later but do not w
 ## How it came about
 
 The queue session first offered two forms: a separate file (the one above), or a fourth section, "Shelved", at the foot of `work/queue.md`. The owner answered: "I'm not sure we should have a "shelved" item at the foot of the queue. We might have a single (non-numbered) line with a pointer, but the shelf isn't "inside the one queue"; it's off the queue." The proposal above is the queue session's design after that answer. The owner then asked that it go to the session "Repository workspace reorganization" for its view.
+
+## The answer of the session "Repository workspace reorganization" (Dec. 19, 2026)
+
+How it would address the issue: the same way, a separate file in `work/`, off the queue, with one pointer line in the queue that is not an item. Not in `archive/`, which is for retired material; a shelved item is not retired. A section at the foot of the queue would put it back inside the one queue, which the owner ruled out.
+
+It recommends adopting the proposal with four amendments:
+
+- **(a) A limit.** Add `work/shelf.md` to "Limits" in `rules/README.md` (say 16 KB, like the queue). Past the limit, the session puts the list to the owner to drop items; it never prunes on its own. The owner is the only pruner.
+- **(b) Why each item is there.** Each shelved item carries the date it was shelved and the owner's words, or a pointer to them in `rules/owner-words/`, and keeps its "From:" and "Last worked:" as they stood.
+- **(c) One editor.** Only the queue session edits `work/shelf.md`, as for the queue. An item brought back goes where the owner puts it, else in its S7 place. A hold on the queue that names a shelved item is lifted or rewritten in the same commit.
+- **(d) The S6 sentence reworded:** "An item goes onto the shelf (`work/shelf.md`) or comes back from it only on the owner's word. The shelf is off the queue: it keeps each item whole, with its pointers, the date it was shelved and the owner's words, and the session never prunes it or raises it; past its limit, it is put to the owner."
+
+The rest stands as proposed. One check: `./bib rules` must know the new file, for the limit and for the map, so that it is not reported as unmapped.
