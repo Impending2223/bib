@@ -6,6 +6,9 @@
     python3 tools/workflow/modeltrial_writing.py page DIR  the page (DIR/index.html) and its items (DIR/items.json)
     python3 tools/workflow/modeltrial_writing.py owner FILE  the owner's answers (the page's db rows, JSON lines),
                                                           unblinded, to answers-owner.tsv, with counts
+    ... --mw    the second sample (the owner, Dec. 18, 2026, "Please do. Immediate."): in ref/writing-mw/, the
+                lines of the merge told to keep the better-written line (mw, list 2) against the merge's (mg), for
+                every act where the two differ, at most MW items
 
 Three kinds of item, each an act the judges found real (C5: yes or partly), drawn at random (seed SEED):
 1. audit: the Sonnet reader's line (arm so) and the same entry after the Opus audit, where the audit changed it
@@ -31,6 +34,10 @@ OUT = os.path.join(ROOT, "notes", "model-trial", "ref", "writing")
 PAGE = os.path.join(ROOT, "tools", "workflow", "modeltrial_writing.html")
 SEED = 1961
 AUDIT, READERS, MERGE = 20, 20, 10
+MW = 20
+if "--mw" in sys.argv:
+    sys.argv.remove("--mw")
+    OUT = os.path.join(ROOT, "notes", "model-trial", "ref", "writing-mw")
 
 
 def runs_of(v):
@@ -40,7 +47,7 @@ def runs_of(v):
 def items():
     versions, same, _, _, _ = S.load()
     entry = {it["item"]: it for it in judge.load_items() if it["kind"] == "entry"}
-    pools = {"audit": [], "readers": [], "merge": []}
+    pools = {"audit": [], "readers": [], "merge": [], "mw": []}
     for g, part in S.acts(versions, same).items():
         for letters in part:
             vs = [versions[(g, x)] for x in letters]
@@ -54,6 +61,9 @@ def items():
             r, a = by.get("so/reader"), by.get("so/audit-opus")
             if r and a and r is not a and runs_of(r)["so/reader"] == runs_of(a)["so/audit-opus"]:
                 pools["audit"].append((g, [("Sonnet reader", r), ("after the Opus audit", a)]))
+            w, m = by.get("mw/reader"), by.get("mg/reader")
+            if w and m and w is not m:
+                pools["mw"].append((g, [("the merge told to keep the better line", w), ("the merge", m)]))
             s, h = by.get("sm1/reader"), by.get("hm1/reader")
             if s and h and s is not h:
                 pools["readers"].append((g, [("Sonnet reader", s), ("Haiku reader", h)]))
@@ -63,7 +73,8 @@ def items():
     rnd = random.Random(SEED)
     out, key = [], []
     taken = set()
-    for kind, n in (("audit", AUDIT), ("merge", MERGE), ("readers", READERS)):
+    kinds = (("mw", MW),) if OUT.endswith("writing-mw") else (("audit", AUDIT), ("merge", MERGE), ("readers", READERS))
+    for kind, n in kinds:
         pool = [p for p in pools[kind] if p[0] not in taken]
         pool.sort(key=lambda p: p[0])
         for g, sides in rnd.sample(pool, min(n, len(pool))):
