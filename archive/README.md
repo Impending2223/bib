@@ -40,7 +40,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 |---|---|
 | R0 | C1 [8fa1] |
 | R1 | C3 [a8f3] |
-| R2 | C4 [dc99] |
+| R2 | C4 [3d69] |
 | R3 | `rules/briefs/reader.md`, "The work" |
 | R4 | C2 [1f91] |
 | R5 to R16, R13 | C5 [f2e4]; the press list: `notes/guide/reading.md`, "The press" |
