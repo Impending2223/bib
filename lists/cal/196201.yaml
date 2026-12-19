@@ -2288,6 +2288,26 @@ entries:
       - 1962-01-13T14:00Z
     time_band: evening
     time_zone: Asia/Shanghai
+  - id: cal.1962-01-13.south-asia
+    when: Jan. 13
+    date: '1962-01-13'
+    thread: south-asia
+    also: [soviet-union]
+    c: Ajoy Ghosh dies, adding a succession problem to the Communist Party of India's others; the Party is split into "leftists" who look to Peking, "rightists" who take their cue from Moscow, and regional organizations in West Bengal, the Punjab, Kerala and Maharashtra.
+    n: '[[w.watt-survey-of-international-affairs]], 283. Names: Ajoy Ghosh. Check: the place.'
+    tags: [name:ajoy-ghosh, name:ghosh]
+    aliases: [cal.1962-01-13.south-asia-2]
+    conflict:
+      - field: c
+        ours: Ajoy Ghosh dies, adding a succession problem to the Communist Party of India's others; the Party is split into "leftists" who look to Peking, "rightists" who take their cue from Moscow, and regional organizations in West Bengal, the Punjab, Kerala and Maharashtra.
+        theirs: Ajoy Ghosh, general secretary of the Communist Party of India, dies.
+        base: null
+        from: 'combine: combined cal.1962-01-13.south-asia-2'
+      - field: n
+        ours: '[[w.watt-survey-of-international-affairs]], 283. Names: Ajoy Ghosh. Check: the place.'
+        theirs: '[[w.watt-survey-of-international-affairs]], 283. Names: Ghosh.'
+        base: null
+        from: 'combine: combined cal.1962-01-13.south-asia-2'
   - id: cal.1962-01-14.european-community
     when: Jan. 14
     date: '1962-01-14'
@@ -8523,3 +8543,14 @@ entries:
     c: In the spring of 1962 more and more comrades approve household contracting of output (包产到户). Deng Zihui 邓子恢 urges it on Liu Shaoqi 刘少奇; the Anhui provincial committee 安徽省委 has by now condemned it as a "directional error." Liu says to draw no conclusion for the present, and let everyone try it.
     n: '[[w.xue-muqiao-huiyilu]], 202 (the second edition of 2006; Xue''s account; the text writes 少奇 and 子恢). Made public: 1996 ([[w.xue-muqiao-huiyilu]]). Names: Deng Zihui, Liu Shaoqi. Check: the season''s days; the day; the 1996 page; the Anhui committee''s condemnation, which Xue does not date.'
     tags: [polity:prc, name:deng-zihui, name:liu-shaoqi, vis:only:prc, ok:fields-at]
+  - id: cal.1962.britain
+    when: '1962'
+    date: '1962'
+    thread: britain
+    c: 'New capital issues in the United Kingdom in 1962 amount to £605,034,000, against £608,729,000 in 1961: £565,242,000 (93.4 per cent) for the home market, £29,059,000 (4.8 per cent) for Commonwealth and Empire countries, £10,732,000 (1.8 per cent) for foreign countries. The home issues are: Public Bodies £179,203,000; Production £162,618,000; Trade £102,142,000; Transport nil; Finance £121,280,000.'
+    n: '[[w.keesings-contemporary-archives]], 19207 (item B, weekly issue Jan. 19–26, 1963, which reports them; the Midland Bank''s figures, at the prices of issue). Check: the day or month of the figures; the year alone is given.'
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1962.china-leadership-50
+        from: 2026-12-19-dec17-left-a

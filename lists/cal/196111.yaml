@@ -3750,6 +3750,19 @@ entries:
     c: The President's Foreign Intelligence Advisory Board asks for a copy of the Inspector General's survey of the Cuban operation, in time for Coyne to give a brief report on it at the board's Dec. 9 meeting.
     n: '[[w.jackson-allen-welsh-dulles-as]], 133, 153 n.80 (Kirkpatrick''s transmittal memorandum of Nov. 20). Made public: [[w.jackson-allen-welsh-dulles-as]] (released by the CIA''s Historical Review Program, Apr. 26, 1994). Printed for internal circulation: [[w.jackson-allen-welsh-dulles-as]] (CIA Historical Staff, 1973). See [[cal.1961-10.cuba-bay-of-pigs]]. Names: Coyne. Check: the day; Jackson has the request only from the memorandum of Nov. 20.'
     tags: [name:coyne-j-patrick, ok:fields-place]
+  - id: cal.1961-11-20.south-asia
+    when: Nov. 20
+    date: '1961-11-20'
+    thread: south-asia
+    also: [china]
+    c: Nehru makes a statement on the frontier incidents with China.
+    n: '[[w.watt-survey-of-international-affairs]], 283 (Documents, 1962, No. 166, for Ghosh''s reply). See cal.1961-11-21.south-asia. Names: Nehru. Check: the place, and the words, which the Survey does not give.'
+    tags: [name:nehru-jawaharlal]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-11-20.soviet-union
+        from: 2026-12-19-dec17-left-a
   - id: cal.1961-11-21.vietnam
     when: Nov. 21
     date: '1961-11-21'
@@ -3914,6 +3927,28 @@ entries:
     also: [italy, soviet-union]
     c: A Pravda editorial passes over the Italian Communist Party's strictures in silence, with only an oblique comment on the significance of the cult of personality.
     n: '[[w.watt-survey-of-international-affairs]], 280 and n.4 (Pravda, Nov. 21, 1961). To check: Pravda, Nov. 21, 1961.'
+  - id: cal.1961-11-21.south-asia
+    when: Nov. 21
+    date: '1961-11-21'
+    thread: south-asia
+    also: [china]
+    follows:
+      - cal.1961-11-20.south-asia
+    c: Ajoy Ghosh, as general secretary of the Communist Party of India, issues a statement of his own, the day after Nehru's statement on the frontier incidents, that castigates the Chinese and demands that they desist in future from such dangerous and disruptive actions.
+    n: '[[w.watt-survey-of-international-affairs]], 283 and n.3 (Documents, 1962, No. 166; Nehru''s statement dated Nov. 20 by the Survey). See cal.1961-11-20.south-asia. Names: Ajoy Ghosh, Nehru.'
+    tags: [name:ajoy-ghosh, name:ghosh, name:nehru-jawaharlal]
+    aliases: [cal.1961-11-21.south-asia-2]
+    conflict:
+      - field: c
+        ours: Ajoy Ghosh, as general secretary of the Communist Party of India, issues a statement of his own that castigates the Chinese and demands that they desist in future from such dangerous and disruptive actions.
+        theirs: Ajoy Ghosh, as general secretary of the Communist Party of India, issues a statement the day after Nehru's statement on the frontier incidents. It castigates the Chinese and demands that they desist from such dangerous and disruptive actions.
+        base: null
+        from: 'combine: combined cal.1961-11-21.south-asia-2'
+      - field: n
+        ours: '[[w.watt-survey-of-international-affairs]], 283 and n.3 (Documents, 1962, No. 166). See cal.1961-11-20.south-asia. Names: Ajoy Ghosh.'
+        theirs: '[[w.watt-survey-of-international-affairs]], 283 (Nehru''s statement dated Nov. 20 by the Survey). Names: Ghosh, Nehru.'
+        base: null
+        from: 'combine: combined cal.1961-11-21.south-asia-2'
   - id: cal.1961-11-22.vietnam
     when: Nov. 22
     date: '1961-11-22'

@@ -4265,6 +4265,26 @@ entries:
         - 'w.lin-yunhui-wutuobang-yundong 682: 1'
         - 'w.jin-chongji-chen-yun-zhuan III, 1268: 2'
     tags: [polity:prc, vis:only:prc, name:chen-yun, ok:name-untagged, name:xue-muqiao, a:place:qingpu, name:gu-fusheng, name:lu-quan, name:wu-fulin]
+  - id: cal.1961-06-19.testing
+    when: June 19
+    date: '1961-06-19'
+    thread: testing
+    also: [soviet-union, berlin-and-vienna]
+    c: 'McCloy and Zorin, in preliminary talks on the new disarmament negotiations, agree on a group of ten nations, five from each bloc, but not on the number of neutrals: the United States wants two, India and Mexico, the Soviet Union adds Ghana, Indonesia and the United Arab Republic.'
+    n: '[[w.survey-of-international-affairs]], 241. Names: McCloy, Zorin. Check: the place of the talks. Check: the second reader gives the page as 243, not 241.'
+    tags: [name:mccloy-john-j, name:zorin-valerian, name:zorin-valentin-a]
+    aliases: [cal.1961-06-19.testing-2]
+    conflict:
+      - field: c
+        ours: 'McCloy and Zorin, in preliminary talks on the new disarmament negotiations, agree on a group of ten nations, five from each bloc, but not on the number of neutrals: the United States wants two, India and Mexico, the Soviet Union adds Ghana, Indonesia and the United Arab Republic.'
+        theirs: 'McCloy and Zorin agree on ten nations for the disarmament talks, five from each bloc. They cannot agree on the neutrals: the United States would add two, India and Mexico; the Soviet Union would add three, Ghana, Indonesia and the United Arab Republic.'
+        base: null
+        from: 'combine: combined cal.1961-06-19.testing-2'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 241. Names: McCloy, Zorin. Check: the place of the talks.'
+        theirs: '[[w.survey-of-international-affairs]], 243. Names: McCloy, Zorin.'
+        base: null
+        from: 'combine: combined cal.1961-06-19.testing-2'
   - id: cal.1961-06-20.transition-and-staff
     when: June 20–22
     date: '1961-06-20'
@@ -7344,3 +7364,28 @@ entries:
     c: 'Qingpu 青浦. From his inquiry at Xiaozheng 小蒸, Chen Yun 陈云 gives three main opinions: sows kept privately by the households, not the collective; less double-cropped rice and wheat; more private plots. The aim, in his words, is to get the old people fed in a short time. Xue Muqiao 薛暮桥 writes that he spent a month with Chen at Qingpu and took the blind orders from above to be the root of the three hard years. Chen calls several old peasants he knows and tells them the state cannot yet add to their grain: next year one meal of dry rice a day, the year after two, the year after that three. They nod: only so, not a step to heaven.'
     n: '[[w.jin-chongji-chen-yun-zhuan]], III, 1277. Made public: 1996, the second edition of Xue''s memoir, which Jin names ([[w.xue-muqiao-huiyilu]], 268). To check: [[w.xue-muqiao-huiyilu]], 268 (cited by [[w.jin-chongji-chen-yun-zhuan]], III, 1277 n.2). Names: Chen Yun, Xue Muqiao. Check: the day; the first edition of the memoir.'
     tags: [name:chen-yun, name:xue-muqiao, a:place:qingpu]
+  - id: cal.1961-06.testing
+    when: June, after the 19th
+    date: 1961-06
+    at: after 1961-06-19
+    thread: testing
+    also: [soviet-union]
+    follows:
+      - cal.1961-06-19.testing
+    c: The United States, after consulting its allies, comes back with a proposal to add ten neutral states; Zorin rejects it, and the talks languish for a month.
+    n: '[[w.survey-of-international-affairs]], 241. See cal.1961-06-19.testing. Names: Zorin. Check: the days.'
+    tags: [name:zorin-valerian]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-06.europe-and-the-alliance
+          - cal.1961-06.japan
+        from: 2026-12-19-dec17-left-a
+  - id: cal.1961-06.testing-2
+    when: June, late
+    date: 1961-06
+    at: after 1961-06-20
+    thread: testing
+    c: Reports begin to come from the seismographic institutes of Japan, Finland and Sweden of seismic events in Soviet territory which the Japanese and the Swedes at least believe to be low-yield nuclear explosions; two Japanese professors are later quoted as counting eight Soviet underground explosions since November 1960, two of them in August 1961. Kennedy, concerned, sets up a panel of scientists under Panofsky of Stanford to examine the evidence; its report gives the White House no evidence weighty enough to counter the arguments against American testing.
+    n: '[[w.survey-of-international-affairs]], 258 and n.1 (Sunday Times, July 2 and Sept. 3, 1961; Le Soir, Sept. 5, 1961). Check: the day, "At the end of June"; the day the panel was set up and the day it reported, which the Survey does not give. Names: Kennedy, Panofsky.'
+    tags: [name:kennedy-john-f, name:panofsky-wolfgang-k-h]

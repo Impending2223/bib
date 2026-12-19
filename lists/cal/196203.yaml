@@ -643,6 +643,13 @@ entries:
     c: 'Harriman to Thanat: the President is not going to let Phoumi, who alone is blocking the formation of a government, dictate American policy and force the United States into intervention in Laos.'
     n: '[FRUS 1961–63, XXIII, doc. 434](https://history.state.gov/historicaldocuments/frus1961-63v23/d434) n.2 (citing telegram 1331 to Bangkok, Mar. 6, Central Files 751J.00/3–662). Made public: FRUS 1961–63, XXIII (1994). To check: telegram 1331 to Bangkok, Mar. 6, 1962 (cited by FRUS 1961–63, XXIII, doc. 434 n.2). Names: Harriman, Thanat, Phoumi.'
     tags: [name:harriman-w-averell, name:thanat-khoman, name:phoumi-nosavan, a:polity:us, a:polity:la]
+  - id: cal.1962-03-03.transition-and-staff
+    when: Mar. 3–4
+    date: '1962-03-03'
+    thread: transition-and-staff
+    c: Schlesinger, back from his travels, spends the weekend of Mar. 3 recuperating, by his guess.
+    n: '[[w.schlesinger-journals]], 150 ("I guess I spent the weekend of March 3 recuperating from my travels"). Made public: [[w.schlesinger-journals]] (2007). Names: Schlesinger. Check: the days and the place; the journal says "I guess".'
+    tags: [name:schlesinger-arthur-m-jr]
   - id: cal.1962-03-04.opinion-5
     when: Mar. 4
     date: '1962-03-04'
@@ -923,7 +930,7 @@ entries:
     place: washington
     thread: testing
     c: 'The White House, dinner with Kennedy, Jacqueline Kennedy and Peter Lawford, by Schlesinger''s journal. Kennedy on the decision to resume testing in April: he called Truman and Eisenhower to tell them. Truman, sympathetic, understood how difficult it had been. Eisenhower, "cold and grumpy": "Well, I thought you should have done this a long time ago."'
-    n: '[[w.schlesinger-journals]], 150. Made public: [[w.schlesinger-journals]] (2007). Names: Kennedy, Schlesinger, Truman, Eisenhower, Jacqueline Kennedy. Check: the day of the calls; the journal has Kennedy tell of them at dinner on Mar. 5.'
+    n: '[[w.schlesinger-journals]], 150; [[w.schlesinger-journals]], 150 (the dinner with the Kennedys and Peter Lawford, Mar. 5; the calls to Truman and Eisenhower; Eisenhower "cold and grumpy"). Made public: [[w.schlesinger-journals]] (2007). Names: Kennedy, Schlesinger, Truman, Eisenhower, Jacqueline Kennedy. Check: the day of the calls; the journal has Kennedy tell of them at dinner on Mar. 5.'
     tags: [name:kennedy-john-f, name:schlesinger-arthur-m-jr, name:truman-harry-s, name:eisenhower-dwight-d, city:washington, name:kennedy-jacqueline]
     time_range:
       - 1962-03-05T22:00Z
@@ -1198,6 +1205,24 @@ entries:
     c: Ali Bengelloun, Morocco's new ambassador, presents his credentials to Kennedy.
     n: '[[w.department-of-state-bulletin]], [Mar. 26, 1962, 499](https://archive.org/details/departmentofstat461962unit/page/499/mode/1up). To check: press release 142, Mar. 5, 1962 (the remarks and the reply; cited by the *Bulletin*, 499). Names: Bengelloun, Kennedy.'
     tags: [name:ali-bengelloun, name:kennedy-john-f, a:polity:ma]
+  - id: cal.1962-03-05.program
+    when: Mar. 5
+    date: '1962-03-05'
+    time: 1962-03-06T03:00Z
+    time_approx: true
+    place: washington
+    thread: program
+    follows:
+      - cal.1962-03-05.testing
+    c: 'The White House, after dinner, Kennedy, Jacqueline Kennedy, Peter Lawford and Schlesinger go down to the projection room for the film *Sergeants Three*. Kennedy walks out of it "with great expedition". Schlesinger: one of the worst films he has ever seen.'
+    n: '[[w.schlesinger-journals]], 150 ("each time we went down around 10 o''clock to the projection room"; "Sergeants Three on Monday"). Made public: [[w.schlesinger-journals]] (2007). See [[cal.1962-03-05.testing]]. The order: after [[cal.1962-03-05.testing]], [[w.schlesinger-journals]], 150 (dinner, then the film). Names: Kennedy, Jacqueline Kennedy, Lawford, Schlesinger. Check: whether the "around 10 o''clock" is for both evenings; the journal says "each time".'
+    tags: [name:kennedy-john-f, name:kennedy-jacqueline, name:peter-lawford, name:schlesinger-arthur-m-jr]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1962-03-05.testing
+        from: 2026-12-19-dec17-left-a
+    time_zone: America/New_York
   - id: cal.1962-03-06.state-constitutions-mo
     when: Mar. 6
     date: '1962-03-06'
@@ -1787,6 +1812,40 @@ entries:
     c: 'The State Department announces it: the note an expression of recognition of the present government of Burma.'
     n: Department statement, press release 147 of Mar. 6, for release Mar. 7, [[w.department-of-state-bulletin]], [Mar. 26, 1962, 499](https://archive.org/details/departmentofstat461962unit/page/499/mode/1up). See [[cal.1962-03-07.burma]].
     tags: [a:polity:bu]
+  - id: cal.1962-03-07.program
+    when: Mar. 7
+    date: '1962-03-07'
+    time: 1962-03-08T03:00Z
+    time_approx: true
+    place: washington
+    thread: program
+    c: 'The White House, Jacqueline Kennedy''s last night (Mar. 7), after dinner with the Kennedys and the Bartletts: to the projection room for *Last Year in Marienbad*. Kennedy walks out of it "with great expedition"; Jacqueline Kennedy stays to the end and seems to watch with fascination. Schlesinger: one of the most enthralling films.'
+    n: '[[w.schlesinger-journals]], 150 ("Jackie''s last night, March 7"; "around 10 o''clock"; "Last Year in Marienbad on Wednesday"). Made public: [[w.schlesinger-journals]] (2007). See [[cal.1962-03-07.cuba-bay-of-pigs]]. The order: after [[cal.1962-03-07.cuba-bay-of-pigs]], [[w.schlesinger-journals]], 150 (dinner, then the film). Names: Kennedy, Jacqueline Kennedy, Bartlett, Schlesinger. Check: the hour for this evening.'
+    tags: [name:kennedy-john-f, name:kennedy-jacqueline, name:bartlett-charles, name:schlesinger-arthur-m-jr]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1962-03-07.cuba-bay-of-pigs
+        from: 2026-12-19-dec17-left-a
+    time_zone: America/New_York
+  - id: cal.1962-03-07.program-2
+    when: Mar. 7
+    date: '1962-03-07'
+    place: washington
+    thread: program
+    c: 'The White House, at dinner, the issue of raising children comes up. Kennedy, probably to provoke Marian Schlesinger and Martha Bartlett, says he does not see why children should not be brought up in community nurseries; a discussion of the family follows. Schlesinger asks why the Kennedys turned out so well, the Churchills and Roosevelts badly. Kennedy: not his mother''s doing but his father''s; he was not around as much as some fathers, but when he was he made his children feel they were the most important things in the world to him, held up standards and was very tough when they failed them; without that Teddy might be just a playboy; his father cracked down on him at a crucial time, and it brought out the discipline and seriousness that make him a possible political figure.'
+    n: '[[w.schlesinger-journals]], 150 ("On the 7th, the issue of raising children came up"). Made public: [[w.schlesinger-journals]] (2007). See [[cal.1962-03-07.cuba-bay-of-pigs]]. Names: Kennedy, Schlesinger, Bartlett. Check: the hour and whether it is at the dinner; the journal says only "On the 7th". The journal''s "Marian" is taken to be Marian Schlesinger and its "Martha Bartlett" Charles Bartlett''s wife.'
+    tags: [name:kennedy-john-f, name:schlesinger-arthur-m-jr, name:bartlett-charles]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1962-03-07.program
+        from: 2026-12-19-dec17-left-a
+    time_range:
+      - 1962-03-08T00:00Z
+      - 1962-03-08T03:00Z
+    time_band: evening
+    time_zone: America/New_York
   - id: cal.1962-03-08.soviet-union
     when: Mar. 8
     date: '1962-03-08'
@@ -6891,8 +6950,12 @@ entries:
     date: '1962-03-31'
     place: paris
     thread: yugoslavia
-    c: Paris. Kennan tells Schlesinger he greatly admires Kennedy and will not leave the administration in any way that would hurt him, but thinks his Belgrade mission "doomed to frustration". He cannot work with Rusk, a "parliamentary diplomat", or Kohler, "a Cold Warrior of the [John Foster] Dulles school"; his messages to the Department are ignored; Rusk's exposition to the Senate Foreign Relations Committee misconceived the whole base of Yugoslav policy; he thinks of resigning his embassy to write a history of the Russian Revolution.
-    n: '[[w.schlesinger-journals]], 149 (journal of Mar. 31, 1962). Made public: [[w.schlesinger-journals]] (2007). Names: Kennan, Schlesinger, Rusk, Kohler. Check: the rest of the talk, on p. 150, not read.'
+    c: Paris. Kennan tells Schlesinger he greatly admires Kennedy and will not leave the administration in any way that would hurt him, but thinks his Belgrade mission "doomed to frustration". He cannot work with Rusk, a "parliamentary diplomat", or Kohler, "a Cold Warrior of the [John Foster] Dulles school"; his messages to the Department are ignored; Rusk's exposition to the Senate Foreign Relations Committee misconceived the whole base of Yugoslav policy; he thinks of resigning his embassy to write a history of the Russian Revolution.{1} He does not want to do it precipitately, but wants the White House to know how things look to him, so that no one will be surprised when he finally decides to leave.{2}
+    n: '[[w.schlesinger-journals]], 149–50 (journal of Mar. 31, 1962); [[w.schlesinger-journals]], 149–50. Made public: [[w.schlesinger-journals]] (2007). Names: Kennan, Schlesinger, Rusk, Kohler.'
+    src:
+      c: d89de966
+      rows:
+        - 'w.schlesinger-journals 149–50: 2'
     tags: [name:kennan-george-f, name:schlesinger-arthur-m-jr, name:rusk-dean, name:kohler-foy-d, name:kennedy-john-f, a:place:paris, a:place:belgrade]
   - id: cal.1962-03-31.yugoslavia-2
     when: By Mar. 31

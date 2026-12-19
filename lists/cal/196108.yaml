@@ -322,6 +322,27 @@ entries:
     c: Moscow. Fanfani and Segni arrive.
     n: '[[w.survey-of-international-affairs]], 243. Names: Fanfani, Segni. Check: the day: FRUS 1961–63, XIII, doc. 290 n.1 gives the visit as Aug. 3–5.'
     tags: [name:fanfani-amintore, name:segni-antonio, a:place:moscow]
+  - id: cal.1961-08-01.berlin-and-vienna-2
+    when: Aug. 1
+    date: '1961-08-01'
+    thread: berlin-and-vienna
+    also: [west-germany]
+    follows:
+      - cal.1961-07.berlin-and-vienna-4
+    c: East Berlin. The East German authorities clamp down on the Grenzgänger, the some 37,000 East Berliners working in West Berlin, taking away their identity cards and sending their wives to their employers to ask for their employment cards.
+    n: '[[w.survey-of-international-affairs]], 243.'
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-08-01.soviet-union
+        from: 2026-12-19-dec17-left-a
+  - id: cal.1961-08-01.europe-and-the-alliance
+    when: Aug. 1
+    date: '1961-08-01'
+    thread: europe-and-the-alliance
+    c: The Foreign Ministers of Britain, France, West Germany and the United States open in Paris. The British delegation includes the Chief of the Imperial General Staff and Lord Home; the American includes one Pentagon official.
+    n: '[[w.survey-of-international-affairs]], 245. Names: Home.'
+    tags: [name:home-alec-douglas]
   - id: cal.1961-08-02.right-and-the-military
     when: Aug. 2
     date: '1961-08-02'
@@ -768,6 +789,19 @@ entries:
     c: The Soviet Union answers the three Western notes on Berlin. To Britain it attacks the training facilities given West German troops in Britain; to France it plays on old fears of Western Germany and attacks French policy in Algeria; to the United States it finds contradictions in the American position and expresses "serious doubts" of American readiness to talk on Berlin. All three attack the "militarists and revanchists" of Western Germany; the Soviet Union would see two peace treaties, one with each Germany, or else sign one with the GDR.
     n: '[[w.survey-of-international-affairs]], 244 and n.4 (N.Y. Times, Aug. 5, 1961; Cmnd. 1552, no. 184; Documentation française, no. 01131, Aug. 17, 1961). [FRUS 1961–63, XIV, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v14/d94) n.3 ("the August 3 Soviet note"; Documents on Germany, 1944–1985, 766–69). Check: the day: Survey has the notes as the Italians left Moscow.'
     tags: [a:polity:ussr, a:place:berlin, a:polity:uk, a:polity:fr, a:polity:dz, a:polity:us, a:polity:de]
+  - id: cal.1961-08-03.berlin-and-vienna-3
+    when: By Aug. 3
+    date: '1961-08-03'
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: It is reported that Ulbricht has flown to Moscow to seek Russian agreement to a complete closure of the frontier between East and West Berlin; he has in fact gone to attend a meeting of the Warsaw Pact powers.
+    n: '[[w.survey-of-international-affairs]], 243 and n.2 (Frankfurter Allgemeine Zeitung and N.Y. Herald Tribune, Aug. 4, 1961). See [[cal.1961-08-03.berlin-and-vienna]]. Names: Ulbricht.'
+    tags: [name:ulbricht-walter]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-08-03.soviet-union
+        from: 2026-12-19-dec17-left-a
   - id: cal.1961-08-04.welfare
     when: Aug. 4
     date: '1961-08-04'
@@ -955,6 +989,15 @@ entries:
     c: Moscow. The Italians tell the U.S. Ambassador that the Fanfani–Khrushchev talks largely covered the ground of the Vienna aide-mémoire and the McCloy talks, but that Khrushchev said that after a separate peace treaty the Soviets were prepared to use force to prevent unauthorized air access to Berlin. The Ambassador reports in telegram 403.
     n: '[FRUS 1961–63, XIV, doc. 94](https://history.state.gov/historicaldocuments/frus1961-63v14/d94) (Rusk, at the tripartite meeting in Paris, Aug. 5: "a cable from Moscow reporting that the Italians had told our Ambassador") and n.5 (telegram 403 from Moscow, Aug. 4, repeated to Paris as telegram 91; Central Files 762.00/8–461). [FRUS 1961–63, XIV, doc. 96](https://history.state.gov/historicaldocuments/frus1961-63v14/d96) (Couve reads the cable, Aug. 6). Made public: FRUS 1961–63, XIV (1993). To check: telegram 403 from Moscow, Aug. 4, 1961. Names: Fanfani, Khrushchev, Thompson. Check: the ambassador, "our Ambassador" in Moscow, Thompson.'
     tags: [name:thompson-llewellyn-e, name:fanfani-amintore, name:khrushchev-nikita-s, a:place:moscow, a:place:vienna, a:place:berlin]
+  - id: cal.1961-08-04.berlin-and-vienna
+    when: Aug. 4
+    date: '1961-08-04'
+    thread: berlin-and-vienna
+    also: [west-germany]
+    follows:
+      - cal.1961-08-01.berlin-and-vienna-2
+    c: East Berlin demands that the Grenzgänger pay for municipal services in West German marks; the West Berlin Senate answers with a 15 per cent rise in the part of their wages paid in West marks. The three Western commandants protest in a note to the Soviet Commandant that the action infringes the freedom of movement in Berlin laid down by the agreement of June 20, 1949.
+    n: '[[w.survey-of-international-affairs]], 243 and n.1 (Cmnd. 1552, no. 185). Check: the day of the Senate''s rise and of the commandants'' note, which the Survey does not give.'
   - id: cal.1961-08-05.latin-america
     when: Aug. 5–7
     date: '1961-08-05'
@@ -1223,6 +1266,38 @@ entries:
         - 'w.dikotter-maos-great-famine 306: all'
         - 'via w.dikotter-maos-great-famine 306 n.1: all'
     tags: [polity:prc, vis:only:prc, a:place:xiangtan, a:place:hunan, a:place:xinyang]
+  - id: cal.1961-08-06.berlin-and-vienna
+    when: By Aug. 6
+    date: '1961-08-06'
+    place: paris
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance, west-germany, france, britain]
+    c: The final communiqué of the four Foreign Ministers' meeting speaks of the Berlin problem being settled by negotiation, but a settlement "must depend on the willingness of the Soviet Union to negotiate on a reasonable basis". The West Germans are reluctant and the French refuse outright to negotiate on the current Soviet terms and under Soviet pressure; much of the time goes on military matters, the Americans pressing for more European strength; any real discussion of what to propose on Berlin is referred back to the Four-Power group in Washington. The Americans remain undecided on the timing and content of negotiations.
+    n: '[[w.survey-of-international-affairs]], 245 and n.1 (Department of State Bulletin, Aug. 28, 1961). See [[cal.1961-08-05.berlin-and-vienna]]. Check: the day; the Survey says the meeting "opened in Paris on 1 August", the calendar and the FRUS have it Aug. 5.'
+  - id: cal.1961-08-06.berlin-and-vienna-2
+    when: Aug. 6
+    date: '1961-08-06'
+    thread: berlin-and-vienna
+    also: [comecon, soviet-union]
+    c: 'The Warsaw Pact powers publish the communiqué of their meeting at Moscow of Aug. 3–5: it speaks only of the need to conclude a peace treaty as soon as possible, and of instructions to the "appropriate competent bodies" to prepare all necessary foreign political and economic measures ensuring its conclusion and observance of its provisions. The decision to close the frontier is apparently taken at the meeting.'
+    n: '[[w.survey-of-international-affairs]], 248 and n.3 (Documents, 1961, 339–41). See [[cal.1961-08-03.soviet-union]]. Check: the decision to close the frontier is the Survey''s inference ("apparently").'
+    aliases: [cal.1961-08-06.soviet-union]
+    conflict:
+      - field: c
+        ours: 'The Warsaw Pact powers publish the communiqué of their meeting at Moscow of Aug. 3–5: it speaks only of the need to conclude a peace treaty as soon as possible, and of instructions to the "appropriate competent bodies" to prepare all necessary foreign political and economic measures ensuring its conclusion and observance of its provisions. The decision to close the frontier is apparently taken at the meeting.'
+        theirs: The Warsaw Pact communiqué, published, calls for a German peace treaty as soon as possible and instructs the competent bodies to prepare the foreign political and economic measures that will secure its conclusion and observance.
+        base: null
+        from: 'combine: combined cal.1961-08-06.soviet-union'
+      - field: thread
+        ours: berlin-and-vienna
+        theirs: soviet-union
+        base: null
+        from: 'combine: combined cal.1961-08-06.soviet-union'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 248 and n.3 (Documents, 1961, 339–41). See [[cal.1961-08-03.soviet-union]]. Check: the decision to close the frontier is the Survey''s inference ("apparently").'
+        theirs: '[[w.survey-of-international-affairs]], 248 and 248 n.3 (the communiqué, "Documents, 1961, pp. 339–41"). See [[cal.1961-08-03.soviet-union]].'
+        base: null
+        from: 'combine: combined cal.1961-08-06.soviet-union'
   - id: cal.1961-08-07.conservation
     when: Aug. 7
     date: '1961-08-07'
@@ -1657,6 +1732,32 @@ entries:
     c: Fanfani gives Kennedy the results of the Moscow talks and his evaluation through Salinger.
     n: '[FRUS 1961–63, XIII, doc. 290](https://history.state.gov/historicaldocuments/frus1961-63v13/d290). Made public: FRUS 1961–63, XIII (1994). Names: Fanfani, Kennedy, Salinger. Check: the place of Salinger''s meeting with Fanfani.'
     tags: [name:fanfani-amintore, name:kennedy-john-f, name:salinger-pierre, ok:fields-place, a:place:moscow]
+  - id: cal.1961-08-08.berlin-and-vienna
+    when: Aug. 8–9
+    date: '1961-08-08'
+    place: paris
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance]
+    c: 'The N.A.T.O. Council meets in Paris. Rusk reports on the American military measures to resist pressure on Germany: the five U.S. divisions in Germany to be brought up to strength, and six army and two marine divisions to be airlifted to Europe if necessary. His pressure for like measures brings only a slight British reinforcement of the British Army of the Rhine and the movement of one Dutch brigade into Germany to join the N.A.T.O. strategic reserve. The Berlin question is not much discussed, the Soviet note of Aug. 3 included; the American delegation has one Pentagon official, the British the C.I.G.S., Sir Francis Festing, Major-General Craddock, Sir Evelyn Shuckburgh, Lord Home and Malcolm MacDonald. The communiqué: Berlin to be settled by negotiation, but a settlement "must depend on the willingness of the Soviet Union to negotiate on a reasonable basis."'
+    n: '[[w.survey-of-international-affairs]], 245–46, and 245 n.1 (the communiqué; Department of State Bulletin, Aug. 28, 1961, No. 1157). Names: Rusk, Home, Shuckburgh. Check: the names Festing, Craddock and MacDonald, with no name entries; the first names of Craddock and MacDonald are not on the page.'
+    tags: [name:rusk-dean, name:home-alec-douglas, name:shuckburgh-evelyn]
+    aliases: [cal.1961-08-08.europe-and-the-alliance]
+    conflict:
+      - field: c
+        ours: 'The N.A.T.O. Council meets in Paris. Rusk reports on the American military measures to resist pressure on Germany: the five U.S. divisions in Germany to be brought up to strength, and six army and two marine divisions to be airlifted to Europe if necessary. His pressure for like measures brings only a slight British reinforcement of the British Army of the Rhine and the movement of one Dutch brigade into Germany to join the N.A.T.O. strategic reserve. The Berlin question is not much discussed, the Soviet note of Aug. 3 included; the American delegation has one Pentagon official, the British the C.I.G.S., Sir Francis Festing, Major-General Craddock, Sir Evelyn Shuckburgh, Lord Home and Malcolm MacDonald.'
+        theirs: 'The NATO Council meets in Paris. Rusk reports the American measures: the five United States divisions in Germany brought up to strength; six army and two marine divisions ready to be airlifted to Europe. The communiqué: Berlin to be settled by negotiation, but a settlement "must depend on the willingness of the Soviet Union to negotiate on a reasonable basis."'
+        base: null
+        from: 'combine: combined cal.1961-08-08.europe-and-the-alliance'
+      - field: thread
+        ours: berlin-and-vienna
+        theirs: europe-and-the-alliance
+        base: null
+        from: 'combine: combined cal.1961-08-08.europe-and-the-alliance'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 245–46. Names: Rusk, Home, Shuckburgh. Check: the names Festing, Craddock and MacDonald, with no name entries; the first names of Craddock and MacDonald are not on the page.'
+        theirs: '[[w.survey-of-international-affairs]], 245 and 245 n.1 (the communiqué; Department of State Bulletin, Aug. 28, 1961, No. 1157). Names: Rusk.'
+        base: null
+        from: 'combine: combined cal.1961-08-08.europe-and-the-alliance'
   - id: cal.1961-08-09.confirmations
     when: Aug. 9
     date: '1961-08-09'
@@ -2108,6 +2209,39 @@ entries:
     c: British pressure, it is reported, obtains Rusk's visit to Fanfani and Segni.
     n: '[[w.survey-of-international-affairs]], 244 and n.2 (N.Y. Times, Aug. 12, 1961; Observer, Aug. 13, 1961). Names: Rusk, Fanfani, Segni. Check: the day.'
     tags: [name:rusk-dean, name:fanfani-amintore, name:segni-antonio]
+  - id: cal.1961-08-10.berlin-and-vienna-3
+    when: By Aug. 10
+    date: '1961-08-10'
+    thread: berlin-and-vienna
+    also: [britain]
+    c: Home, on his return from Paris, speaks scathingly of "looking on the word negotiate as if it were a magic incantation . . . that will solve anything", and remarks that the Soviets are ready to negotiate only on how Western rights in Berlin could be handed over to East Germany or whittled away. The British press (*Daily Express*, *Daily Mail*, *Daily Herald*, Aug. 10) criticizes the Government for not taking up the Soviet suggestion of a summit conference.
+    n: '[[w.survey-of-international-affairs]], 245 and n.2. Names: Home. Check: the day and place of the remarks.'
+    tags: [name:home-alec-douglas]
+  - id: cal.1961-08-10.berlin-and-vienna-4
+    when: Aug. 10
+    date: '1961-08-10'
+    place: washington
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance]
+    c: Kennedy and Rusk, at press conferences, hold out renewed hopes of negotiations.
+    n: '[[w.survey-of-international-affairs]], 246. Names: Kennedy, Rusk. Check: whether both were press conferences of the day; the Survey says "the press conferences held by President Kennedy and Mr. Rusk on 10 August".'
+    tags: [name:kennedy-john-f, name:rusk-dean]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-08-10.amendments
+          - cal.1961-08-10.european-community
+          - cal.1961-08-10.laos
+          - cal.1961-08-10.italy-2
+        from: 2026-12-19-dec17-left-a
+  - id: cal.1961-08-10.berlin-and-vienna-5
+    when: Aug. 10
+    date: '1961-08-10'
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Ulbricht returns from Moscow with Werner Bolz, the East German Foreign Minister.
+    n: '[[w.survey-of-international-affairs]], 248. Names: Ulbricht, Bolz.'
+    tags: [name:ulbricht-walter, name:bolz-lothar]
   - id: cal.1961-08-11.japan-and-korea
     when: Aug. 11
     date: '1961-08-11'
@@ -2293,6 +2427,17 @@ entries:
     c: The International Committee of the Red Cross issues a memorandum on its action in Laos. In nine months, with 100,000 Swiss francs, 40,000 of them its own, it has helped 7,000 victims in the Vientiane area and visited 500 detainees and prisoners in Vientiane, Paksé and Savannakhet; medicines went to the Xieng Khouang authorities. It will first aid 6,000 displaced persons, at a cost of over half a million Swiss francs for six months (540 tons of rice, milk, clothing), has advanced 50,000 francs from its relief fund, and appeals to the National Red Cross Societies for gifts.
     n: International Committee of the Red Cross, memorandum, "ICRC Action in Laos," Geneva, Aug. 11, 1961, [file pp. 7–9](https://weburn.kb.se/handskrifter/559/004351559,7000032.pdf#page=7) (Hammarskjöld papers, Royal Library, Stockholm).
     tags: [a:polity:la, a:place:vientiane, a:place:pakse, a:place:savannakhet, a:place:xieng-khouang]
+  - id: cal.1961-08-11.berlin-and-vienna-3
+    when: Aug. 11
+    date: '1961-08-11'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    follows:
+      - cal.1961-08-10.berlin-and-vienna-5
+    c: Bolz declares to the Volkskammer that the Warsaw Pact countries will soon meet to draft a peace treaty, and promises strict measures against the refugees. The Volkskammer in return votes Ulbricht a free hand to block the flight of refugees to West Berlin.
+    n: '[[w.survey-of-international-affairs]], 248–49 and n.1 (Neues Deutschland, Aug. 12, 1961). Names: Bolz, Ulbricht. Check: the place; the Volkskammer''s vote, which the Survey gives "in return", the day not distinct.'
+    tags: [name:bolz-lothar, name:ulbricht-walter]
   - id: cal.1961-08-12.japan-and-korea
     when: Aug. 12
     date: '1961-08-12'
@@ -2714,6 +2859,53 @@ entries:
     n: '[[w.chen-yi-nianpu]], 885 (Aug. 13, 1961; 下午2时25分, at the airport to welcome 若奥·贝尔希奥·古拉特, Vice President of Brazil, to visit China). The words: 下午2时25分 (885). Made public: [[w.chen-yi-nianpu]], 885 (1995; marking not seen). Names: Chen Yi, Goulart.'
     tags: [polity:prc, polity:br, name:chen-yi, name:goulart-joao, a:place:peking, a:polity:br, a:polity:prc]
     time_zone: Asia/Shanghai
+  - id: cal.1961-08-13.berlin-and-vienna-3
+    when: Aug. 13
+    date: '1961-08-13'
+    thread: berlin-and-vienna
+    also: [comecon]
+    c: The East German Government publishes a White Paper defending the closing of the borders, with a Warsaw Pact declaration calling on the D.D.R. to establish "reliable guards and effective controls" around the whole of West Berlin, as a means of stopping "diversionist activities originating in West Berlin". At first 13 crossing points are kept open; the East German police carrying out the closure are issued no live ammunition that day, only their officers.
+    n: '[[w.survey-of-international-affairs]], 249. Check: the day of the White Paper; the Survey gives "On 13 August".'
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-08-13.berlin-and-vienna-2
+        from: 2026-12-19-dec17-left-a
+  - id: cal.1961-08-13.berlin-and-vienna-4
+    when: Aug. 13
+    date: '1961-08-13'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    follows:
+      - cal.1961-08-13.berlin-and-vienna-3
+    c: On the evening, a crowd of three thousand West Berliners tries to break through the Brandenburg Gate; the West Berlin police put up barriers and use fire hoses. In retaliation the East Germans close the Gate, and the crossing posts go from 13 to 12.
+    n: '[[w.survey-of-international-affairs]], 249.'
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-08-13.berlin-and-vienna-2
+          - cal.1961-08-13.berlin-and-vienna-3
+        from: 2026-12-19-dec17-left-a
+    time_range:
+      - 1961-08-13T18:00Z
+      - 1961-08-13T21:00Z
+    time_band: evening
+    time_zone: Europe/Berlin
+  - id: cal.1961-08-13.berlin-and-vienna-5
+    when: Aug. 13–14
+    date: '1961-08-13'
+    thread: berlin-and-vienna
+    also: [west-germany, europe-and-the-alliance]
+    c: West Berlin's morale falls as no effective Western counteraction appears. Adenauer broadcasts an appeal for restraint but, under public pressure, calls for an embargo on all trade with the Communist bloc; Brandt becomes the spokesman of Berlin's anger, and the West Berlin Senate writes to Kennedy. To the Germans the action is an "unfriendly act" that might at other times have led to war; to the three occupying powers a deplorable act of a Soviet puppet state that risks a new East German rising, and in Washington many hail it as a major propaganda victory. None contemplates force to break down the barriers; there are prolonged consultations but no action.
+    n: '[[w.survey-of-international-affairs]], 249. Names: Adenauer, Brandt. Check: the days of Adenauer''s broadcast and embargo call and of the Senate''s letters; the Survey gives none.'
+    tags: [name:adenauer-konrad, name:brandt-willy]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-08-13.berlin-and-vienna-2
+          - cal.1961-08-13.berlin-and-vienna-4
+        from: 2026-12-19-dec17-left-a
   - id: cal.1961-08-14.berlin-and-vienna
     when: Aug. 14
     date: '1961-08-14'
@@ -3331,6 +3523,13 @@ entries:
     c: 'Zhang Wentian 张闻天 writes a note, "Dangqian de zhuyao maodun yi bu zai shi jieji maodun" 《当前的主要矛盾已不再是阶级矛盾》: the main contradiction of the day is no longer class contradiction.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 781 n.112; [[w.lin-yunhui-wutuobang-yundong]], 781–82, 781 n.112 (*Zhang Wentian wenji*, IV, 359–61; the note denies that the class struggle is still the chief contradiction of socialist society: the basic contradiction is between production ever growing and needs ever rising, a form of the contradiction of forces and relations of production; from 1949 to 1957 it was two classes and two roads, after 1958 not; to take it so is to enlarge class contradiction and to hand out hats at will, and the "hundred flowers" cannot be carried out; the three differences, those of ownership and of pay for labor are traits of socialist relations of production, not capitalist remnants). Made public: [[w.lin-yunhui-wutuobang-yundong]], 781 n.112 (2008). To check: Zhang Wentian wenji 张闻天文集, vol. 4 (Beijing: Zhonggong dangshi chubanshe 中共党史出版社, 1995), 359–61. Names: Zhang Wentian. Check: the place.'
     tags: [polity:prc, vis:only:prc, name:zhang-wentian]
+  - id: cal.1961-08-15.berlin-and-vienna-2
+    when: Aug. 15
+    date: '1961-08-15'
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: The Western military commandants protest strongly to their Soviet opposite number at the East German closure of the border.
+    n: '[[w.survey-of-international-affairs]], 250 and n.1 (Documents, 1961, 345).'
   - id: cal.1961-08-16.berlin-and-vienna
     when: Aug. 16
     date: '1961-08-16'
@@ -4059,6 +4258,28 @@ entries:
     c: 'Zhang Wentian 张闻天 writes a note, "Shehui zhuyi jingji ruogan lilun wenti" 《社会主义经济若干理论问题》: constant change of the production relations is not to be made a fetish.'
     n: '[[w.lin-yunhui-wutuobang-yundong]], 778, 780 n.109. Made public: [[w.lin-yunhui-wutuobang-yundong]], 778, 780 n.109 (2008). To check: Zhang Wentian wenji 张闻天文集, vol. 4 (Beijing: Zhonggong dangshi chubanshe 中共党史出版社, 1995), 362–65. Names: Zhang Wentian. Check: the place; the span is the note''s writing.'
     tags: [polity:prc, vis:only:prc, name:zhang-wentian]
+  - id: cal.1961-08-17.berlin-and-vienna-3
+    when: Aug. 17
+    date: '1961-08-17'
+    place: moscow
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1961-08-15.berlin-and-vienna-2
+    c: 'The three Western powers deliver notes to the Soviet Government in Moscow, more strongly worded, legalistic: the East German action contravenes the agreements of 1945 and 1949 on free passage in Berlin, and the Soviet Government is attacked for permitting it; the Western position on the whole Berlin question is reiterated, with warnings against its infringement.'
+    n: '[[w.survey-of-international-affairs]], 250 and n.2 (Documents, 1961, 345–47).'
+    aliases: [cal.1961-08-17.berlin-and-vienna-4]
+    conflict:
+      - field: c
+        ours: 'The three Western powers deliver notes to the Soviet Government in Moscow, more strongly worded, legalistic: the East German action contravenes the agreements of 1945 and 1949 on free passage in Berlin, and the Soviet Government is attacked for permitting it; the Western position on the whole Berlin question is reiterated, with warnings against its infringement.'
+        theirs: 'The United States, Britain and France deliver to the Soviet government in Moscow a stronger set of notes on the East German action: it is contrary to the agreements of 1945 and 1949 on free passage in Berlin, and the Soviet government is held to account for permitting it.'
+        base: null
+        from: 'combine: combined cal.1961-08-17.berlin-and-vienna-4'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 250 and n.2 (Documents, 1961, 345–47).'
+        theirs: '[[w.survey-of-international-affairs]], 250 and 250 n.2 (the notes, "Documents, 1961, pp. 345–7").'
+        base: null
+        from: 'combine: combined cal.1961-08-17.berlin-and-vienna-4'
   - id: cal.1961-08-18.berlin-and-vienna
     when: Aug. 18
     date: '1961-08-18'
@@ -4351,6 +4572,73 @@ entries:
     c: Peking. Zhou Enlai visits Soong Ching-ling 宋庆龄 and goes with her to meet Nkrumah.
     n: '[[w.zhou-enlai-nianpu-1949]], II, 428 (Aug. 18, 1961; 返回北京, then 看望宋庆龄，并陪同她会见恩克鲁玛). Split from [[cal.1961-08-18.china-leadership-2]] under R25b and R17. The order: after [[cal.1961-08-18.china-leadership-2]], the visit in Peking after the flight back to it (the nianpu, II, 428: 返回北京, then 看望宋庆龄). Made public: [[w.zhou-enlai-nianpu-1949]], II, 428 (1997; marking not seen). See [[cal.1961-08-18.china-leadership-2]]. Names: Zhou Enlai, Song Qingling, Nkrumah.'
     tags: [polity:prc, polity:gh, name:zhou-enlai, name:song-qingling, name:nkrumah-kwame, a:place:peking]
+  - id: cal.1961-08-18.berlin-and-vienna-2
+    when: Aug. 18
+    date: '1961-08-18'
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1961-08-17.berlin-and-vienna-3
+    c: The Soviet Government's reply to the Western notes of Aug. 17 is intransigent in tone.
+    n: '[[w.survey-of-international-affairs]], 250 and n.3 (Documents, 1961, 347–51).'
+    aliases: [cal.1961-08-18.soviet-union]
+    conflict:
+      - field: c
+        ours: The Soviet Government's reply to the Western notes of Aug. 17 is intransigent in tone.
+        theirs: The Soviet reply to the three western notes of Aug. 17 is equally intransigent in tone.
+        base: null
+        from: 'combine: combined cal.1961-08-18.soviet-union'
+      - field: thread
+        ours: berlin-and-vienna
+        theirs: soviet-union
+        base: null
+        from: 'combine: combined cal.1961-08-18.soviet-union'
+      - field: follows
+        ours:
+          - cal.1961-08-17.berlin-and-vienna-3
+        theirs:
+          - cal.1961-08-17.berlin-and-vienna-4
+        base: null
+        from: 'combine: combined cal.1961-08-18.soviet-union'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 250 and n.3 (Documents, 1961, 347–51).'
+        theirs: '[[w.survey-of-international-affairs]], 250 and 250 n.4 (the reply, "Documents, 1961, pp. 347–51"). See [[cal.1961-08-17.berlin-and-vienna-3]].'
+        base: null
+        from: 'combine: combined cal.1961-08-18.soviet-union'
+  - id: cal.1961-08-18.berlin-and-vienna-3
+    when: Aug. 18
+    date: '1961-08-18'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: The East German authorities begin to make the sealing-off permanent with a five-foot wall of concrete blocks topped with barbed wire. The Soviet Government begins a direct exchange of messages with Adenauer, to draw the West Germans into direct talks on recognition of East Germany; it reassures his Government on Soviet intentions but does little else.
+    n: '[[w.survey-of-international-affairs]], 250. See [[cal.1961-08-29.berlin-and-vienna]]. See [[cal.1961-08-13.berlin-and-vienna]]. Names: Adenauer.'
+    tags: [name:adenauer-konrad]
+    aliases: [cal.1961-08-18.berlin-and-vienna-5]
+    conflict:
+      - field: c
+        ours: The East German authorities begin to make the sealing-off permanent with a five-foot wall of concrete blocks topped with barbed wire. The Soviet Government begins a direct exchange of messages with Adenauer, to draw the West Germans into direct talks on recognition of East Germany; it reassures his Government on Soviet intentions but does little else.
+        theirs: 'East Germany begins to make the sealing of the border permanent: a five-foot wall of concrete blocks, topped with barbed wire, is put up.'
+        base: null
+        from: 'combine: combined cal.1961-08-18.berlin-and-vienna-5'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 250. See [[cal.1961-08-29.berlin-and-vienna]]. Names: Adenauer.'
+        theirs: '[[w.survey-of-international-affairs]], 250. See [[cal.1961-08-13.berlin-and-vienna]].'
+        base: null
+        from: 'combine: combined cal.1961-08-18.berlin-and-vienna-5'
+  - id: cal.1961-08-18.berlin-and-vienna-4
+    when: Aug. 18
+    date: '1961-08-18'
+    thread: berlin-and-vienna
+    also: [west-germany, france, britain]
+    c: To test East German intentions on access, an American battle group of 1,500 men is sent along the Autobahn to Berlin. The French Government announces the return from Algeria of one division to reinforce the defence of France, and the British Government takes minor measures to reinforce the Second Tactical Air Force. British troops in Berlin blockade the Soviet war memorial in their sector and give its Soviet guard of honour an escort "for their own protection".
+    n: '[[w.survey-of-international-affairs]], 250. See [[cal.1961-08-19.berlin-and-vienna]]. Check: the day of the French, British and war-memorial measures; the Survey gives them with the battle group only.'
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-08-18.berlin-and-vienna-2
+          - cal.1961-08-18.berlin-and-vienna-3
+        from: 2026-12-19-dec17-left-a
   - id: cal.1961-08-19.berlin-and-vienna
     when: Aug. 19–20
     date: '1961-08-19'
@@ -5074,7 +5362,7 @@ entries:
     thread: berlin-and-vienna
     also: [comecon]
     c: East Germany announces a hundred-meter no-man's-land on both sides of the wall, West Berliners warned they may be shot;{1} Aug. 23, the crossings for the West cut from seven to one, at Friedrichstrasse, Checkpoint Charlie.{2}
-    n: '[[w.fursenko-khrushchevs-cold-war]], 385; [[w.sorensen-kennedy]], 595 (the hundred meters; the American tests of the warnings successful); [[w.taylor-swords-and-plowshares]], 212 (the restrictions of Aug. 23, the Allies to Friedrichstrasse). See [[cal.1961-08-13.berlin-and-vienna]].'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 385; [[w.sorensen-kennedy]], 595 (the hundred meters; the American tests of the warnings successful); [[w.taylor-swords-and-plowshares]], 212 (the restrictions of Aug. 23, the Allies to Friedrichstrasse). Check: [[w.survey-of-international-affairs]], 251, has the closing of all crossing points to "foreigners" but Friedrichstrasse on Aug. 22 and, "the following day", five of the seven remaining closed entirely; this line has seven cut to one on Aug. 23 ([[w.taylor-swords-and-plowshares]], 212). See cal.1961-08-22.berlin-and-vienna-3. See [[cal.1961-08-13.berlin-and-vienna]].'
     src:
       c: ef404aba
       rows:
@@ -5248,6 +5536,14 @@ entries:
     c: Khrushchev writes Fanfani, confirming Fanfani's evaluations; Fanfani receives the letter on the night of Aug. 24.
     n: '[FRUS 1961–63, XIII, doc. 290](https://history.state.gov/historicaldocuments/frus1961-63v13/d290) (the letter dated Aug. 22, received the night of Aug. 24). Made public: FRUS 1961–63, XIII (1994). Names: Khrushchev, Fanfani. Check: whether this is the letter Kozyrev delivered on Aug. 27 (Survey).'
     tags: [name:khrushchev-nikita-s, name:fanfani-amintore, ok:fields-place]
+  - id: cal.1961-08-22.berlin-and-vienna-3
+    when: Aug. 22
+    date: '1961-08-22'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: The East German authorities close all crossing points left open to "foreigners", a term defined to include members of the occupation forces, save the one on the Friedrichstrasse, where they insist on checking the documents of the occupation forces, and forbid any approach to within 100 metres of the sector boundary. Four American soldiers who refuse to show their documents are arrested and detained. The American commandant patrols the zonal boundary with a thousand men and some tanks, three stationed within fifty yards of the crossing. The East Germans also try to stop three bus loads of American troops crossing into East Berlin, in the regular daily assertion of the right to circulate in all four zones; they are allowed on after delay, on the intervention of a Soviet officer.
+    n: '[[w.survey-of-international-affairs]], 251 and n.1. See [[cal.1961-08-22.berlin-and-vienna]]. Check: the order of the arrests, the patrol and the buses within the day.'
   - id: cal.1961-08-23.opinion
     when: Aug. 23
     date: '1961-08-23'
@@ -5539,6 +5835,16 @@ entries:
     c: Schnyder writes Hammarskjöld, with a copy of his Aug. 22 letter to the Lao Foreign Minister. Durand, the ICRC representative in Southeast Asia, estimates 31,000 displaced Laotians in urgent need, 25,000 of them in enclaves in the opponent's territory; only 5,000 to 6,000 can be reached, and the ICRC will not fly over territory the Government does not hold. Schnyder thinks his Office should not launch an appeal.
     n: 'Schnyder to Hammarskjöld, letter, Geneva, Aug. 23, 1961, [file p. 3](https://weburn.kb.se/handskrifter/559/004351559,7000032.pdf#page=3) (Hammarskjöld papers, Royal Library, Stockholm). Names: Schnyder, Hammarskjöld, André Durand.'
     tags: [name:felix-schnyder, name:hammarskjold-dag, name:andre-durand]
+  - id: cal.1961-08-23.berlin-and-vienna-2
+    when: Aug. 23
+    date: '1961-08-23'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    follows:
+      - cal.1961-08-22.berlin-and-vienna-3
+    c: The East Germans close five of the seven remaining crossing points between East and West Berlin entirely, and take drastic action against the few refugees still trying to find holes in the wall; East German police shoot at refugees attempting to cross it.
+    n: '[[w.survey-of-international-affairs]], 251. See [[cal.1961-08-22.berlin-and-vienna]]. Check: the Survey has the closing of Aug. 22 and "the following day"''s of five of seven; the entry [[cal.1961-08-22.berlin-and-vienna]] gives the cut from seven to one on Aug. 23.'
   - id: cal.1961-08-24.confirmations
     when: Aug. 24
     date: '1961-08-24'
@@ -5724,6 +6030,41 @@ entries:
         - 'via w.dikotter-maos-great-famine 246 n.5b: all'
         - 'via w.dikotter-maos-great-famine 246 n.5a: all'
     tags: [polity:prc, vis:only:prc, a:place:shanghai]
+  - id: cal.1961-08-24.berlin-and-vienna-4
+    when: Aug. 24
+    date: '1961-08-24'
+    place: bonn
+    thread: berlin-and-vienna
+    also: [west-germany, soviet-union]
+    c: Smirnov, the Soviet Ambassador in Bonn, says publicly that civilian air lines flying into Berlin "must be subjected as soon as possible" to East German control, preferably by landing at Schoenefeld airfield in East Berlin; failing that, the same control as on the railway, road and inland waterway routes.
+    n: '[[w.survey-of-international-affairs]], 252 and n.2 (N.Y. Herald Tribune, Aug. 26, 1961). Names: Smirnov. Check: the day, "the next day" after the notes of Aug. 23.'
+    tags: [name:smirnov-andrei-a]
+    aliases: [cal.1961-08-24.berlin-and-vienna-6]
+    conflict:
+      - field: c
+        ours: Smirnov, the Soviet Ambassador in Bonn, says publicly that civilian air lines flying into Berlin "must be subjected as soon as possible" to East German control, preferably by landing at Schoenefeld airfield in East Berlin; failing that, the same control as on the railway, road and inland waterway routes.
+        theirs: Smirnov, the Soviet ambassador in Bonn, says publicly that civil air lines into Berlin "must be subjected as soon as possible" to East German control, preferably by landing at Schoenefeld, in East Berlin.
+        base: null
+        from: 'combine: combined cal.1961-08-24.berlin-and-vienna-6'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 252 and n.2 (N.Y. Herald Tribune, Aug. 26, 1961). Names: Smirnov. Check: the day, "the next day" after the notes of Aug. 23.'
+        theirs: '[[w.survey-of-international-affairs]], 252 (the day after the Soviet notes of Aug. 23). Names: Smirnov.'
+        base: null
+        from: 'combine: combined cal.1961-08-24.berlin-and-vienna-6'
+  - id: cal.1961-08-24.berlin-and-vienna-5
+    when: Aug. 24
+    date: '1961-08-24'
+    thread: berlin-and-vienna
+    also: [britain, france]
+    follows:
+      - cal.1961-08-24.berlin-and-vienna-4
+    c: The three Western governments each issue an interim statement on the Soviet note on the air corridors. The British Foreign Office spokesman calls it "an extremely serious matter" and hints that British civilian air liners would be given fighter escorts if interfered with; "authorised circles" in Paris say it introduces "un élément nouveau et particulièrement grave"; a special White House statement says that "any interference by the Soviet government or its East German régime with free access to West Berlin would be an aggressive act for the consequences of which the Soviet government would bear full responsibility".
+    n: '[[w.survey-of-international-affairs]], 252–53 and nn.3–4 (Times and Le Monde, Aug. 25, 1961). Check: the day of the three statements; the Survey gives the Times and Le Monde of Aug. 25.'
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-08-24.berlin-and-vienna-4
+        from: 2026-12-19-dec17-left-a
   - id: cal.1961-08-25.latin-america
     when: Aug. 25
     date: '1961-08-25'
@@ -5918,17 +6259,69 @@ entries:
     c: 'The Zhangjiakou 张家口 prefectural committee reports to Liu Zihou 刘子厚, the Hebei 河北 committee''s acting first secretary, on the trial of the "big contract" in distribution: at Guoleizhuang 郭磊庄 brigade, Huai''an 怀安 county, grain this year 889,467 jin, 26.93 percent up on last year, collective income 21.2 percent up; the members want the contracts renewed, for three years at least.'
     n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 709 n.5 (the fourth of the five Hebei papers). Made public: 1997. Names: Liu Zihou.'
     tags: [polity:prc, vis:only:prc, ok:fields-place, name:liu-zihou, a:place:zhangjiakou, a:place:hebei, a:place:guoleizhuang]
+  - id: cal.1961-08-25.berlin-and-vienna
+    when: Aug. 25
+    date: '1961-08-25'
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    c: '*Pravda* and *Red Star* speak of American reinforcement of "the West Berlin mousetrap" as a "provocation which could not be ignored" and of an "unprecedented fit of war psychosis, feverish arming and overt preparations for war" by the United States and its allies.'
+    n: '[[w.survey-of-international-affairs]], 253 (the two papers of Aug. 25, as the Survey cites them). Made public: the issues of Aug. 25.'
+    aliases: [cal.1961-08-25.soviet-union]
+    conflict:
+      - field: c
+        ours: '*Pravda* and *Red Star* speak of American reinforcement of "the West Berlin mousetrap" as a "provocation which could not be ignored" and of an "unprecedented fit of war psychosis, feverish arming and overt preparations for war" by the United States and its allies.'
+        theirs: 'Pravda and Red Star, issues of Aug. 25: the American reinforcement of "the West Berlin mousetrap" is a "provocation which could not be ignored"; the United States and its allies show an "unprecedented fit of war psychosis".'
+        base: null
+        from: 'combine: combined cal.1961-08-25.soviet-union'
+      - field: thread
+        ours: berlin-and-vienna
+        theirs: soviet-union
+        base: null
+        from: 'combine: combined cal.1961-08-25.soviet-union'
+  - id: cal.1961-08-25.berlin-and-vienna-2
+    when: Aug. 25
+    date: '1961-08-25'
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Ulbricht, in a speech rebroadcast by loudspeaker across the Wall, announces that East Germany will not seek to control allied communications into West Berlin until the peace treaty is signed, which will be by the end of the year, after which the Western powers will have to negotiate their access "under the control of the organs" of East Germany.
+    n: '[[w.survey-of-international-affairs]], 253 and n.1 (N.Y. Times, Aug. 26, 1961). Names: Ulbricht. Check: the day; the Survey gives "the following day" as Aug. 26 for the Western reply, so the speech is of Aug. 25 or earlier. Check: the second reader gives "By Aug. 25", the Survey placing the speech after the press of Aug. 25.'
+    tags: [name:ulbricht-walter]
+    aliases: [cal.1961-08-25.berlin-and-vienna-3]
+    conflict:
+      - field: c
+        ours: Ulbricht, in a speech rebroadcast by loudspeaker across the Wall, announces that East Germany will not seek to control allied communications into West Berlin until the peace treaty is signed, which will be by the end of the year, after which the Western powers will have to negotiate their access "under the control of the organs" of East Germany.
+        theirs: 'Ulbricht, in a speech rebroadcast across the Wall: East Germany will not seek to control the allied communications into West Berlin until the peace treaty is signed, which he expects by the end of the year; after that the Western powers would negotiate their access "under the control of the organs" of East Germany.'
+        base: null
+        from: 'combine: combined cal.1961-08-25.berlin-and-vienna-3'
+      - field: when
+        ours: Aug. 25
+        theirs: By Aug. 25
+        base: null
+        from: 'combine: combined cal.1961-08-25.berlin-and-vienna-3'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 253 and n.1 (N.Y. Times, Aug. 26, 1961). Names: Ulbricht. Check: the day; the Survey gives "the following day" as Aug. 26 for the Western reply, so the speech is of Aug. 25 or earlier.'
+        theirs: '[[w.survey-of-international-affairs]], 253. Check: the day (the Survey places the speech after the press of Aug. 25). Names: Ulbricht.'
+        base: null
+        from: 'combine: combined cal.1961-08-25.berlin-and-vienna-3'
+  - id: cal.1961-08-25.berlin-and-vienna-4
+    when: Aug. 25
+    date: '1961-08-25'
+    thread: berlin-and-vienna
+    c: 'The White House statement: any interference by the Soviet government or the East German regime with free access to West Berlin would be an aggressive act, for which the Soviet government would bear full responsibility. The same day London calls the Soviet note "an extremely serious matter", and Paris, through its "authorised circles", a new and grave element.'
+    n: '[[w.survey-of-international-affairs]], 252–53 (the statements; the Survey cites the Times and Le Monde of Aug. 25, 1961).'
   - id: cal.1961-08-26.berlin-and-vienna
     when: Aug. 26
     date: '1961-08-26'
     thread: berlin-and-vienna
-    c: 'The American note to Moscow answering the charge of abusing the air corridors: a warning against any interference with the Western powers'' aircraft in the corridors.'
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 160. To check: the note, Aug. 26, 1961, *Documents on Germany, 1944–1985*, 785–86 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 160 n.72). See [[cal.1961-08-23.berlin-and-vienna]].'
+    c: 'The American note to Moscow answering the charge of abusing the air corridors: a warning against any interference with the Western powers'' aircraft in the corridors.{1} The three Western powers answer in identical terms: the Soviet Government will be "held responsible" for any interference, and they rebut any limit on the corridors or any "competence of the Soviet Union" to discuss it. Shorter identical notes to the Soviet Ambassador in East Germany protest the action of Aug. 22 and demand "continued unrestricted access to East Berlin without hindrance as to place and time".{2} Shorter notes, identical in terms, go the same day to the Soviet ambassador in East Germany, protesting the East German action of Aug. 22 and asking for Soviet action to secure "continued unrestricted access to East Berlin without hindrance as to place and time."{3}'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 160; [[w.survey-of-international-affairs]], 253 and nn.2–3 (Documents, 1961, 354–56); [[w.survey-of-international-affairs]], 253 and 253 n.3 (the shorter notes, "Documents, 1961, p. 356"). To check: the note, Aug. 26, 1961, *Documents on Germany, 1944–1985*, 785–86 (cited by [[w.kaplan-mcnamara-ascendancy-1961-1965]], 160 n.72). See [[cal.1961-08-23.berlin-and-vienna]].'
     src:
-      c: '36537443'
+      c: 4ef9fc85
       rows:
-        - 'w.kaplan-mcnamara-ascendancy-1961-1965 160: all'
-        - 'via x.1961-08-26.us-note-air-corridors: all'
+        - 'w.kaplan-mcnamara-ascendancy-1961-1965 160: 1'
+        - 'via x.1961-08-26.us-note-air-corridors: 1'
+        - 'w.survey-of-international-affairs 253 and nn.2–3: 2'
+        - 'w.survey-of-international-affairs 253 and 253 n.3: 3'
     tags: [a:place:moscow]
     time_range:
       - 1961-08-26T13:00Z
@@ -6023,6 +6416,26 @@ entries:
     c: 'Rome. Fanfani to Kennedy: he again asks that all steps be taken to prepare, announce and start negotiations, if possible just after the West German election, so as to prevent avoidable Soviet maneuvers and a chain reaction ending in catastrophe; the Berlin measures of Aug. 14 confirm his evaluation. He reports Khrushchev''s letter and offers its content.'
     n: '[FRUS 1961–63, XIII, doc. 290](https://history.state.gov/historicaldocuments/frus1961-63v13/d290). Made public: FRUS 1961–63, XIII (1994). Names: Fanfani, Kennedy, Khrushchev.'
     tags: [name:fanfani-amintore, name:kennedy-john-f, name:khrushchev-nikita-s, a:place:rome, a:place:berlin]
+  - id: cal.1961-08-26.berlin-and-vienna-3
+    when: Aug. 26
+    date: '1961-08-26'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: 'A second confrontation on the zonal boundary: the East Berlin police use tear gas and fire hoses across the boundary to disperse West Berlin demonstrators; an American tank rumbles up to the boundary to face the East German armoured fire-hose truck and secures its withdrawal. The East Berlin authorities try the same day to open offices in West Berlin to issue visas to West Berliners wishing to cross into East Berlin.'
+    n: '[[w.survey-of-international-affairs]], 253 and n.4 (N.Y. Times, Aug. 28, 1961). Made public: the Survey gives no press cite for the day itself.'
+    aliases: [cal.1961-08-26.berlin-and-vienna-4]
+    conflict:
+      - field: c
+        ours: 'A second confrontation on the zonal boundary: the East Berlin police use tear gas and fire hoses across the boundary to disperse West Berlin demonstrators; an American tank rumbles up to the boundary to face the East German armoured fire-hose truck and secures its withdrawal. The East Berlin authorities try the same day to open offices in West Berlin to issue visas to West Berliners wishing to cross into East Berlin.'
+        theirs: East Berlin police use tear gas and fire hoses across the boundary to disperse West Berlin demonstrators. An American tank comes up to the boundary against the East German armoured fire-hose truck, which withdraws. The same day the East Berlin authorities try to open offices in West Berlin to issue visas to West Berliners who wish to enter East Berlin.
+        base: null
+        from: 'combine: combined cal.1961-08-26.berlin-and-vienna-4'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 253 and n.4 (N.Y. Times, Aug. 28, 1961).'
+        theirs: '[[w.survey-of-international-affairs]], 253. Made public: the Survey gives no press cite for the day.'
+        base: null
+        from: 'combine: combined cal.1961-08-26.berlin-and-vienna-4'
   - id: cal.1961-08-27.opinion-5
     when: Aug. 27
     date: '1961-08-27'
@@ -6075,6 +6488,60 @@ entries:
     c: Rome. Kozyrev, the Soviet Ambassador, delivers to Fanfani a letter from Khrushchev affirming his willingness to negotiate with the Western allies on Berlin and other European problems.
     n: '[[w.survey-of-international-affairs]], 254 and n.1 (N.Y. Times, Aug. 28, 1961). See [[cal.1961-08-22.soviet-union]]. Names: Kozyrev, Fanfani, Khrushchev. Check: whether one letter or two: FRUS has the letter of Aug. 22 received the night of Aug. 24.'
     tags: [name:kozyrev-semen-p, name:fanfani-amintore, name:khrushchev-nikita-s, a:place:rome, a:place:berlin]
+  - id: cal.1961-08-27.berlin-and-vienna
+    when: By Aug. 27
+    date: '1961-08-27'
+    thread: berlin-and-vienna
+    also: [britain, europe-and-the-alliance]
+    c: 'Macmillan, at Gleneagles golf course: "There would be much more danger of war if weapons were not so destructive. Fifty years ago we could have had a war. Now it is not much fun for anybody."'
+    n: '[[w.survey-of-international-affairs]], 248 n.2 (Observer, Aug. 27, 1961). Names: Macmillan. Check: the day of the statement, "controversial", reported in the Observer of Aug. 27.'
+    tags: [name:macmillan-harold]
+    aliases: [cal.1961-08-27.europe-and-the-alliance]
+    conflict:
+      - field: c
+        ours: 'Macmillan, at Gleneagles golf course: "There would be much more danger of war if weapons were not so destructive. Fifty years ago we could have had a war. Now it is not much fun for anybody."'
+        theirs: 'Macmillan, at Gleneagles: "There would be much more danger of war if weapons were not so destructive."'
+        base: null
+        from: 'combine: combined cal.1961-08-27.europe-and-the-alliance'
+      - field: thread
+        ours: berlin-and-vienna
+        theirs: europe-and-the-alliance
+        base: null
+        from: 'combine: combined cal.1961-08-27.europe-and-the-alliance'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 248 n.2 (Observer, Aug. 27, 1961). Names: Macmillan. Check: the day of the statement, "controversial", reported in the Observer of Aug. 27.'
+        theirs: '[[w.survey-of-international-affairs]], 248 n.2 (cited there from the Observer, Aug. 27, 1961). Check: the day of the statement. Names: Macmillan.'
+        base: null
+        from: 'combine: combined cal.1961-08-27.europe-and-the-alliance'
+  - id: cal.1961-08-27.berlin-and-vienna-2
+    when: By Aug. 27
+    date: '1961-08-27'
+    thread: berlin-and-vienna
+    also: [france, europe-and-the-alliance]
+    c: It becomes known that Kennedy has sent de Gaulle a personal message urging the desirability of opening formal contacts with the Soviets, possibly at the United Nations in September. Reports follow from Washington of new proposals to be put to the Soviets but for French resistance, which has created "an atmosphere of quiet desperation among those in the know".
+    n: '[[w.survey-of-international-affairs]], 255 and nn.1–2 (Times, Aug. 28 and 29, 1961). Names: Kennedy, de Gaulle. Check: the day the message was sent.'
+    tags: [name:kennedy-john-f, name:de-gaulle-charles]
+    aliases: [cal.1961-08-27.berlin-and-vienna-3]
+    conflict:
+      - field: c
+        ours: It becomes known that Kennedy has sent de Gaulle a personal message urging the desirability of opening formal contacts with the Soviets, possibly at the United Nations in September. Reports follow from Washington of new proposals to be put to the Soviets but for French resistance, which has created "an atmosphere of quiet desperation among those in the know".
+        theirs: Kennedy sends a personal message to de Gaulle urging the opening of formal contacts with the Soviets, possibly at the United Nations in September.
+        base: null
+        from: 'combine: combined cal.1961-08-27.berlin-and-vienna-3'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 255 and nn.1–2 (Times, Aug. 28 and 29, 1961). Names: Kennedy, de Gaulle. Check: the day the message was sent.'
+        theirs: '[[w.survey-of-international-affairs]], 255 (the message "became known" on Aug. 27). Check: the day the message was sent. Names: Kennedy, de Gaulle.'
+        base: null
+        from: 'combine: combined cal.1961-08-27.berlin-and-vienna-3'
+  - id: cal.1961-08-27.testing
+    when: Aug. 27
+    date: '1961-08-27'
+    place: geneva
+    thread: testing
+    also: [soviet-union]
+    c: Tsarapkin, the Soviet delegate to the Geneva test-ban talks, returns to Geneva after a sudden and unexpected recall to Moscow for consultations. The note announcing the resumption of testing links the decision with "threats" by the United States and its allies of "having recourse to arms and unleashing war" in answer to a peace treaty with East Germany; there are to be about thirty tests, one of 30 to 50 megatons on Oct. 23 and one of rather over 50 megatons on Oct. 30, at the Central Asian grounds, near Novaya Zemlya and at a ground east of Stalingrad.
+    n: '[[w.survey-of-international-affairs]], 255–56. Check: the day of the recall, given as the end of the Soviet''s consultations; the megaton figures are the Survey''s account of the programme as carried out. Names: Tsarapkin.'
+    tags: [name:tsarapkin-semen-k]
   - id: cal.1961-08-28.congo
     when: Aug. 28
     date: '1961-08-28'
@@ -6332,6 +6799,36 @@ entries:
         - 'w.yang-shangkun-riji II, 63: all'
     tags: [polity:prc, vis:only:prc, name:yang-shangkun, a:place:lushan]
     time_zone: Asia/Shanghai
+  - id: cal.1961-08-29.berlin-and-vienna-2
+    when: Aug. 29
+    date: '1961-08-29'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: The Western troops in Berlin stage manoeuvres along the streets to encourage local morale.
+    n: '[[w.survey-of-international-affairs]], 253.'
+    aliases: [cal.1961-08-29.berlin-and-vienna-5]
+  - id: cal.1961-08-29.berlin-and-vienna-3
+    when: Aug. 29
+    date: '1961-08-29'
+    place: washington
+    thread: berlin-and-vienna
+    also: [europe-and-the-alliance]
+    c: The State Department says that the four Western foreign ministers will meet in New York before the opening of the U.N. General Assembly and that an approach to Gromyko by the Western ambassadors in Moscow is possible.
+    n: '[[w.survey-of-international-affairs]], 255 and n.5 (Le Monde and Times, Aug. 30, 1961). Names: Gromyko.'
+    tags: [name:gromyko-andrei]
+    aliases: [cal.1961-08-29.berlin-and-vienna-4]
+    conflict:
+      - field: c
+        ours: The State Department says that the four Western foreign ministers will meet in New York before the opening of the U.N. General Assembly and that an approach to Gromyko by the Western ambassadors in Moscow is possible.
+        theirs: The State Department announces that the four western Foreign Ministers are to meet in New York before the General Assembly opens, and that an approach to Gromyko by the western ambassadors in Moscow is possible.
+        base: null
+        from: 'combine: combined cal.1961-08-29.berlin-and-vienna-4'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 255 and n.5 (Le Monde and Times, Aug. 30, 1961). Names: Gromyko.'
+        theirs: '[[w.survey-of-international-affairs]], 255. Names: Gromyko.'
+        base: null
+        from: 'combine: combined cal.1961-08-29.berlin-and-vienna-4'
   - id: cal.1961-08-30.states-and-cities
     when: Aug. 30
     date: '1961-08-30'
@@ -6686,6 +7183,31 @@ entries:
     c: 'Segni, in an interview with the weekly Tempo: the Italian Government has the impression that Khrushchev is disposed to offer what he can; Italy differs from her allies not over whether to negotiate but when: "they want to wait, we prefer to begin now. ... The Italian government thinks it dangerous to lose time. ... One cannot negotiate without a minimum of elasticity."'
     n: '[[w.survey-of-international-affairs]], 254 and n.5 (cited in Corriere della Sera, Aug. 31, 1961). Names: Segni, Khrushchev. Check: the day of the interview.'
     tags: [name:segni-antonio, name:khrushchev-nikita-s, a:polity:it]
+  - id: cal.1961-08-30.berlin-and-vienna-2
+    when: Aug. 30
+    date: '1961-08-30'
+    place: berlin
+    thread: berlin-and-vienna
+    also: [west-germany]
+    follows:
+      - cal.1961-08-29.berlin-and-vienna-2
+    c: The East Berlin authorities hold an American staff car for an hour and a quarter in East Berlin when its occupants refuse to show identity documents. Three American tanks and five armoured personnel carriers go right up to the zonal boundary, their guns trained on the East German guards; the East Germans release the car and the tanks withdraw.
+    n: '[[w.survey-of-international-affairs]], 254 ("the following day", after the manoeuvres of Aug. 29).'
+    aliases: [cal.1961-08-30.berlin-and-vienna-4]
+    conflict:
+      - field: c
+        ours: The East Berlin authorities hold an American staff car for an hour and a quarter in East Berlin when its occupants refuse to show identity documents. Three American tanks and five armoured personnel carriers go right up to the zonal boundary, their guns trained on the East German guards; the East Germans release the car and the tanks withdraw.
+        theirs: East Berlin authorities hold an American staff car for an hour and a quarter, its occupants having refused to show identity documents. Three American tanks and five armoured personnel carriers come up to the boundary, guns trained on the East German guards; the car is released and the tanks withdraw.
+        base: null
+        from: 'combine: combined cal.1961-08-30.berlin-and-vienna-4'
+  - id: cal.1961-08-30.berlin-and-vienna-3
+    when: By Aug. 30
+    date: '1961-08-30'
+    thread: berlin-and-vienna
+    also: [west-germany]
+    c: Macmillan writes Adenauer personally, praising his "cool head and warm heart". Adenauer, alarmed by the last reports of Western proposals, recalls his Ambassador in Washington, Grewe, for brief consultation and sends him back with a personal letter to Kennedy expressing his anxiety that any further reverse to the Allied position in Berlin might bring a neutralist mood in Germany and a panic exodus from Berlin.
+    n: '[[w.survey-of-international-affairs]], 255 and nn.3–4 (Observer, Aug. 27; N.Y. Times, Aug. 30, 1961). Names: Macmillan, Adenauer, Grewe, Kennedy. Check: the days of Macmillan''s letter, Grewe''s recall and Adenauer''s letter.'
+    tags: [name:macmillan-harold, name:adenauer-konrad, name:grewe-wilhelm, name:kennedy-john-f]
   - id: cal.1961-08-31.rules
     when: Aug. 31
     date: '1961-08-31'
@@ -7764,3 +8286,42 @@ entries:
     c: Saragat's Social Democrats threaten to leave the coalition unless Fanfani can show that Italy is using her influence to the best advantage.
     n: '[[w.survey-of-international-affairs]], 254. Names: Saragat, Fanfani. Check: the day.'
     tags: [name:saragat-giuseppe, name:fanfani-amintore, a:polity:it]
+  - id: cal.1961-08.berlin-and-vienna-7
+    when: Aug.
+    date: 1961-08
+    at: after 1961-08-10
+    thread: berlin-and-vienna
+    also: [soviet-union, britain]
+    c: Khrushchev praises Kennedy's remarks of Aug. 10, remarks cheerfully to the British Ambassador that "there is no reason why we should not be cheerful", and announces his return to his Black Sea villa at Sochi for a holiday until mid-September. He had before then, in speeches, threatened to answer American reinforcements with equivalent Soviet moves ("it is impossible for us to sit with arms folded") while appealing not to let West Berlin "become another Sarajevo" or to create a "war psychosis".
+    n: '[[w.survey-of-international-affairs]], 246 and n.3 (Sunday Telegraph, Aug. 13, 1961). Names: Khrushchev, Kennedy. Check: the day; the Survey does not give it, and its note suggests it was set off by Lord Home''s remarks.'
+    tags: [name:khrushchev-nikita-s, name:kennedy-john-f]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-08.opinion
+          - cal.1961-08.testing-2
+          - cal.1961-08.testing-3
+        from: 2026-12-19-dec17-left-a
+  - id: cal.1961-08.elections-1961
+    when: Aug.–Sept.
+    date: 1961-08
+    thread: elections-1961
+    also: [west-germany]
+    c: Adenauer, to reduce Brandt's electoral progress, attacks the illegitimacy of his birth and his war record, which deepens the rift between West Berlin and Bonn.
+    n: '[[w.survey-of-international-affairs]], 249. Names: Adenauer, Brandt. Check: the days; the Survey places it after Aug. 13 in the campaign.'
+    tags: [name:adenauer-konrad, name:brandt-willy]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-08.opinion
+        from: 2026-12-19-dec17-left-a
+  - id: cal.1961-08.berlin-and-vienna-6
+    when: Aug., after the 24th
+    date: 1961-08
+    at: after 1961-08-24
+    place: washington
+    thread: berlin-and-vienna
+    also: [france, europe-and-the-alliance]
+    c: Alphand, the French member of the tripartite group in Washington, returns to Paris for brief consultations after the East German action of Aug. 22 and the Soviet note of Aug. 24, and is back in Washington the next day with instructions to continue his resistance.
+    n: '[[w.survey-of-international-affairs]], 255. Names: Alphand. Check: the days.'
+    tags: [name:alphand-herve]

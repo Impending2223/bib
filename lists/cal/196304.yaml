@@ -1477,9 +1477,24 @@ entries:
     thread: yugoslavia
     follows:
       - cal.1962-09-20.yugoslavia
-    c: 'The Federal Assembly adopts the new Constitution: Yugoslavia a "Socialist", not a "People''s", Republic; the office of Prime Minister, abolished in 1953, restored and a Vice-President of the Republic created; five chambers instead of two, four specialized councils replacing the Council of Producers; direct and indirect elections; rotation in office, no second consecutive term in public bodies.'
-    n: '[[w.keesings-contemporary-archives]], 19677 (item A). See [[cal.1962-09-20.yugoslavia]]. To check: [[w.keesings-contemporary-archives]], 19678–80 (the item continues; not read).'
+    c: 'The Federal Assembly adopts the new Constitution: Yugoslavia a "Socialist", not a "People''s", Republic; the office of Prime Minister, abolished in 1953, restored and a Vice-President of the Republic created; five chambers instead of two, four specialized councils replacing the Council of Producers; direct and indirect elections; rotation in office, no second consecutive term in public bodies.{1} The Assembly adopts it unanimously later the same day, after Kardelj''s speech, passes a decree on its own dissolution and issues writs for general elections. The Federation is exclusively responsible for defence, State security, international relations, foreign trade, customs and currency. Farmers may own up to 10 hectares of arable land to the household; the working week is limited to 42 hours (the preliminary draft had 48). A Federal Constitutional Court, a President and 10 judges elected for eight years, decides the conformity of laws with the Constitution. The President of the Republic is elected for four years and may be re-elected once, but no limit on tenure applies to Tito.{2}'
+    n: '[[w.keesings-contemporary-archives]], 19677 (item A); [[w.keesings-contemporary-archives]], 19678–80. See [[cal.1962-09-20.yugoslavia]].'
+    src:
+      c: 58156aed
+      rows:
+        - 'w.keesings-contemporary-archives 19677: ?'
+        - 'w.keesings-contemporary-archives 19678–80: 2'
     tags: [a:polity:yu]
+  - id: cal.1963-04-07.yugoslavia-2
+    when: Apr. 7
+    date: '1963-04-07'
+    place: belgrade
+    thread: yugoslavia
+    follows:
+      - cal.1963-03.yugoslavia
+    c: 'Kardelj places the new Constitution before a joint session of the Federal Council and the Council of Producers. Socialism, he says, is not "strongly authoritative and centralized power", nor does it exclude democracy and personal liberties; the Constitution is "permeated" with these aims, but the State remains "the instrument of the authority of the working class, in defence of the achievements of the Socialist revolution". The provisions on the League of Communists and the Socialist Alliance are "not a matter of political opportunism" but "essential and substantial": it is they that must organize people for conscious Socialist action and counter bureaucracy and technocracy. On the flag, it has become "an inseparable integral part of our revolutionary tradition", "just as dear to all of us as the red flag of the revolutionary workers'' movement".'
+    n: '[[w.keesings-contemporary-archives]], 19680 (Adoption of the Constitution); 19677 (the flag, in a bracket). See [[cal.1963-04-07.yugoslavia]]. Names: Kardelj. Check: the place and the hour.'
+    tags: [name:kardelj-edvard]
   - id: cal.1963-04-08.elections-1964
     when: Apr. 8
     date: '1963-04-08'
@@ -1937,6 +1952,34 @@ entries:
     c: 'Shandong 山东. Mao 毛泽东 arrives and hears Bai Rubing 白如冰, secretary of the provincial committee. Mao interjects: without a rectification, those counties will go revisionist.'
     n: '[[w.qian-xiangli-lishi-de-bianju]], 296. Made public: [[w.qian-xiangli-lishi-de-bianju]], 296 (2008). Names: Mao, Bai Rubing.'
     tags: [polity:prc, name:mao-zedong, name:bai-rubing, a:place:shandong]
+  - id: cal.1963-04-09.yugoslavia
+    when: Apr. 9–10
+    date: '1963-04-09'
+    thread: yugoslavia
+    follows:
+      - cal.1963-04-07.yugoslavia-2
+      - cal.1963-04-07.yugoslavia
+    c: The Assemblies of the six Republics meet to promulgate new Republican constitutions modelled on the Federal Constitution of Apr. 7.
+    n: '[[w.keesings-contemporary-archives]], vol. XIV, 19680 (the Republics'' assemblies, Apr. 9–10). See [[cal.1963-04-07.yugoslavia]]. Made public: the Yugoslav publications of the constitutions, as Keesing''s cites them.'
+    aliases: [cal.1963-04-09.yugoslavia-2]
+    conflict:
+      - field: c
+        ours: The Assemblies of the six Republics meet to promulgate new Republican constitutions modelled on the Federal Constitution.
+        theirs: The assemblies of the six Republics meet and promulgate new republican constitutions, modelled on the Federal Constitution of Apr. 7.
+        base: null
+        from: 'combine: combined cal.1963-04-09.yugoslavia-2'
+      - field: follows
+        ours:
+          - cal.1963-04-07.yugoslavia-2
+        theirs:
+          - cal.1963-04-07.yugoslavia
+        base: null
+        from: 'combine: combined cal.1963-04-09.yugoslavia-2'
+      - field: n
+        ours: '[[w.keesings-contemporary-archives]], 19680. See [[cal.1963-04-07.yugoslavia]].'
+        theirs: '[[w.keesings-contemporary-archives]], vol. XIV, 19680 (the Republics'' assemblies, Apr. 9–10). Made public: the Yugoslav publications of the constitutions, as Keesing''s cites them.'
+        base: null
+        from: 'combine: combined cal.1963-04-09.yugoslavia-2'
   - id: cal.1963-04-10.program
     when: Apr. 10
     date: '1963-04-10'
@@ -3621,6 +3664,25 @@ entries:
     c: Chen Yun 陈云 goes from Suzhou 苏州 to Shanghai 上海.
     n: '[[w.chen-yun-nianpu-xiuding]], III, 140. Made public: [[w.chen-yun-nianpu-xiuding]], III, 140 (2015; marking not seen). Names: Chen Yun.'
     tags: [polity:prc, name:chen-yun, a:place:suzhou, a:place:shanghai]
+  - id: cal.1963-04-18.yugoslavia
+    when: Apr. 18
+    date: '1963-04-18'
+    thread: yugoslavia
+    c: 'Changes in the Federal Executive Council: Stefanovich, State Secretary for Internal Affairs, becomes President of the Committee for Internal Affairs in place of Ranković, a Vice-President of the Council; Lukich, of the Serbian Executive Council, becomes State Secretary for Internal Affairs. Vipotnik, editor of *Delo*, is Secretary for Education and Culture in place of Crvenkovski; Vinterhalter, of the Bosnian Executive Council, Secretary for Information; Djuverovich, Secretary for Foreign Trade in place of Krauger; Pozderach, Secretary for General Economic Affairs in place of Djuverovich; Bajkovich, president of the Montenegrin Republican Assembly, Secretary for Industry in place of Kekich; Ingolich, director of the Federal Institute of Planning, Secretary for Agriculture and Forestry in place of Komar; Kosovach, president of the Socialist Committee of Sarajevo, Secretary for Trade in place of Brecelj; Djumov, of the Macedonian Executive Council, Secretary for Labour in place of Bijedich; Mme. Kufrin, President of the Federal Committee for Tourism; Rukavina, Public Prosecutor for Croatia, Secretary of the Federal Executive Council in place of Zekovich; Grujovski, of the Macedonian Executive Council, Secretary for Legislation and Organization. The changes are officially to "ensure the continuous work of the Federal Administration" before the new Assembly meets and confirms them; those relieved stay members of the Executive Council meanwhile.'
+    n: '[[w.keesings-contemporary-archives]], 19680 (spellings as Keesing''s prints them). See [[cal.1963-04-07.yugoslavia]]. Names: Ranković, Stefanovich, Lukich, Vipotnik, Crvenkovski, Vinterhalter, Djuverovich, Krauger, Pozderach, Bajkovich, Kekich, Ingolich, Komar, Kosovach, Brecelj, Djumov, Bijedich, Kufrin, Rukavina, Zekovich, Grujovski. Check: the spellings of the names, anglicized in Keesing''s ("Tarjce" is as printed); the day of the confirmation by the new Assembly.'
+    tags: [name:rankovic-aleksandar, name:svetislav-stefanovich, name:vojin-lukich, name:janez-vipotnik, name:krsto-crvenkovski, name:vilko-vinterhalter, name:nikola-djuverovich, name:krauger, name:hakija-pozderach, name:filip-bajkovich, name:danilo-kekich, name:joze-ingolich, name:slavko-komar, name:dragutin-kosovach, name:marjan-brecelj, name:risto-djumov, name:dzemal-bijedich, name:milka-kufrin, name:milivoje-rukavina, name:veljko-zekovich, name:tarjce-grujovski]
+    aliases: [cal.1963-04-18.yugoslavia-2]
+    conflict:
+      - field: c
+        ours: 'Changes in the Federal Executive Council: Stefanovich, State Secretary for Internal Affairs, becomes President of the Committee for Internal Affairs in place of Ranković, a Vice-President of the Council; Lukich, of the Serbian Executive Council, becomes State Secretary for Internal Affairs. Vipotnik, editor of *Delo*, is Secretary for Education and Culture in place of Crvenkovski; Vinterhalter, of the Bosnian Executive Council, Secretary for Information; Djuverovich, Secretary for Foreign Trade in place of Krauger; Pozderach, Secretary for General Economic Affairs in place of Djuverovich; Bajkovich, president of the Montenegrin Republican Assembly, Secretary for Industry in place of Kekich; Ingolich, director of the Federal Institute of Planning, Secretary for Agriculture and Forestry in place of Komar; Kosovach, president of the Socialist Committee of Sarajevo, Secretary for Trade in place of Brecelj; Djumov, of the Macedonian Executive Council, Secretary for Labour in place of Bijedich; Mme. Kufrin, President of the Federal Committee for Tourism; Rukavina, Public Prosecutor for Croatia, Secretary of the Federal Executive Council in place of Zekovich; Grujovski, of the Macedonian Executive Council, Secretary for Legislation and Organization. The changes are officially to "ensure the continuous work of the Federal Administration" before the new Assembly meets and confirms them; those relieved stay members of the Executive Council meanwhile.'
+        theirs: 'Changes in the Federal Executive Council are announced: a new President of the Committee for Internal Affairs, vice Ranković, and new secretaries for foreign trade, industry, labour and other posts.'
+        base: null
+        from: 'combine: combined cal.1963-04-18.yugoslavia-2'
+      - field: n
+        ours: '[[w.keesings-contemporary-archives]], 19680 (spellings as Keesing''s prints them). See [[cal.1963-04-07.yugoslavia]]. Names: Ranković, Stefanovich, Lukich, Vipotnik, Crvenkovski, Vinterhalter, Djuverovich, Krauger, Pozderach, Bajkovich, Kekich, Ingolich, Komar, Kosovach, Brecelj, Djumov, Bijedich, Kufrin, Rukavina, Zekovich, Grujovski. Check: the spellings of the names, anglicized in Keesing''s ("Tarjce" is as printed); the day of the confirmation by the new Assembly.'
+        theirs: '[[w.keesings-contemporary-archives]], vol. XIV, 19680 (the list runs into the columns of the copy, and is not read to its end). Check: the full list of changes. Names: Ranković.'
+        base: null
+        from: 'combine: combined cal.1963-04-18.yugoslavia-2'
   - id: cal.1963-04-19.mississippi
     when: Apr. 19
     date: '1963-04-19'
@@ -8051,3 +8113,11 @@ entries:
     c: 'Word of Khrushchev''s call to Kozlov spreads in the Central Committee: in the corridors it is said that he spoke unfairly and harshly to Kozlov, and later whispered that Kozlov''s heart trouble followed the reprimand.'
     n: '[[w.khrushchev-nikita-khrushchev-and-the]], 681. See [[cal.1963-04.soviet-union-leadership]]. Names: Khrushchev, Kozlov. Check: the days.'
     tags: [name:khrushchev-nikita-s, name:kozlov-frol-r]
+  - id: cal.1963-04.yugoslavia
+    when: Apr.
+    date: 1963-04
+    thread: yugoslavia
+    follows:
+      - cal.1963-04-09.yugoslavia
+    c: Meetings of electors nominate the candidates for the Communal, District, Republican and Federal Assemblies; they are officially said to have been attended by about 7,000,000 people.
+    n: '[[w.keesings-contemporary-archives]], 19680 (General Elections). See [[cal.1963-04-07.yugoslavia]]. Check: the days of the meetings.'

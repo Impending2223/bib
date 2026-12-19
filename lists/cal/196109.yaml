@@ -261,6 +261,40 @@ entries:
     c: Fanfani forwards to Kennedy, by a personal emissary, a copy of Khrushchev's message.
     n: '[FRUS 1961–63, XIII, doc. 290](https://history.state.gov/historicaldocuments/frus1961-63v13/d290) n.3 (Tyler to Rusk, Sept. 1: Fanfani forwarded the Khrushchev message by an emissary). Made public: FRUS 1961–63, XIII (1994). See [[cal.1961-08-26.italy]]. Names: Fanfani, Kennedy, Khrushchev. Check: whether the emissary carried the letter of Aug. 22 or that of Sept. 1.'
     tags: [name:fanfani-amintore, name:kennedy-john-f, name:khrushchev-nikita-s]
+  - id: cal.1961-09-01.testing-3
+    when: Sept. 1
+    date: '1961-09-01'
+    thread: testing
+    also: [soviet-union, britain]
+    c: 'Khrushchev tells a visiting group of British Labour M.P.s that he decided to resume testing to shock the Western powers into negotiation on Germany and disarmament. The Soviet delegation at the United Nations is quoted as defending it as deterring the West from war and inducing it to come to terms; Tsarapkin, cross-examined by Ormsby-Gore, says: "The Soviet Union is obliged to look to her defences. What she needs is power."'
+    n: '[[w.survey-of-international-affairs]], 256 and nn.1–3 (N.Y. Times, Sept. 2, 1961; Times, Aug. 31, 1961). Check: the days of the Soviet delegation''s defence (the Survey cites Sept. 1) and of the Geneva exchange (Aug. 31). Names: Khrushchev, Tsarapkin, Ormsby-Gore.'
+    tags: [name:khrushchev-nikita-s, name:tsarapkin-semen-k, name:ormsby-gore-david]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-09-01.testing
+          - cal.1961-09-01.italy
+        from: 2026-12-19-dec17-left-a
+  - id: cal.1961-09-01.berlin-and-vienna-4
+    when: Sept. 1
+    date: '1961-09-01'
+    thread: berlin-and-vienna
+    also: [west-germany, elections-1961]
+    c: The Soviet Government publicly calls on the people of West Germany to throw out the Adenauer Government, comparing it to Hitler's.
+    n: '[[w.survey-of-international-affairs]], 260 (given as "a day previously", before the Soviet reply of Sept. 2). Names: Adenauer. Check: the day.'
+    tags: [name:adenauer-konrad]
+    aliases: [cal.1961-09-01.berlin-and-vienna-5]
+    conflict:
+      - field: c
+        ours: The Soviet Government publicly calls on the people of West Germany to throw out the Adenauer Government, comparing it to Hitler's.
+        theirs: The Soviet government publicly calls on the people of West Germany to throw out the Adenauer government, which it compares to Hitler's.
+        base: null
+        from: 'combine: combined cal.1961-09-01.berlin-and-vienna-5'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 260. Names: Adenauer. Names: Adenauer.'
+        theirs: '[[w.survey-of-international-affairs]], 260 (given as "a day previously", before the Soviet reply of Sept. 2). Check: the day. Names: Adenauer.'
+        base: null
+        from: 'combine: combined cal.1961-09-01.berlin-and-vienna-5'
   - id: cal.1961-09-02.berlin-and-vienna
     when: Sept. 2
     date: '1961-09-02'
@@ -395,6 +429,27 @@ entries:
     c: Shanghai 上海. Chen Yun 陈云 rests, to Sept. 7.
     n: '[[w.chen-yun-nianpu-xiuding]], III, 106. Made public: [[w.chen-yun-nianpu-xiuding]], III, 106 (2015; marking not seen). Names: Chen Yun.'
     tags: [polity:prc, name:chen-yun, a:place:shanghai]
+  - id: cal.1961-09-02.berlin-and-vienna-2
+    when: Sept. 2
+    date: '1961-09-02'
+    thread: berlin-and-vienna
+    also: [soviet-union]
+    follows:
+      - cal.1961-08-26.berlin-and-vienna
+    c: 'The Soviet Government replies to the Allied notes on the air corridors to Berlin: the measures sealing off West Berlin are "internal measures" of a "sovereign state", and the Allied case for free use of the corridors is unjustified "either from a juridical point of view or as regards their substance"; the Allies are accused of "trying to shield" West German activity in Berlin, are told to "put an end to the unlawful and provocative acts" of the Federal Republic there, and warned that they will "bear the full responsibility for the possible consequences". A threat to disrupt the Four-Power Air Safety Centre in Berlin follows.'
+    n: '[[w.survey-of-international-affairs]], 260 and n.1 (Documents, 1961, 356–59). Check: the day of the threat to the Air Safety Centre, which the Survey gives only as following the reply.'
+    aliases: [cal.1961-09-02.berlin-and-vienna-3]
+    conflict:
+      - field: c
+        ours: 'The Soviet Government replies to the Allied notes on the air corridors to Berlin: the measures sealing off West Berlin are "internal measures" of a "sovereign state", and the Allied case for free use of the corridors is unjustified "either from a juridical point of view or as regards their substance"; the Allies are accused of "trying to shield" West German activity in Berlin, are told to "put an end to the unlawful and provocative acts" of the Federal Republic there, and warned that they will "bear the full responsibility for the possible consequences". A threat to disrupt the Four-Power Air Safety Centre in Berlin follows.'
+        theirs: 'The Soviet reply to the Allied notes on the air corridors: the measures sealing West Berlin are the "internal measures" of a "sovereign state"; the Allies are to end the "unlawful and provocative acts" of the Federal Republic in Berlin, or bear the consequences. It threatens to disrupt the Four-Power Air Safety Centre in Berlin.'
+        base: null
+        from: 'combine: combined cal.1961-09-02.berlin-and-vienna-3'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 260 and n.1 (Documents, 1961, 356–59). Check: the day of the threat to the Air Safety Centre, which the Survey gives only as following the reply.'
+        theirs: '[[w.survey-of-international-affairs]], 260 and 260 n.1 (the note, "Documents, 1961, pp. 356–9").'
+        base: null
+        from: 'combine: combined cal.1961-09-02.berlin-and-vienna-3'
   - id: cal.1961-09-03.economy
     when: Sept. 3
     date: '1961-09-03'
@@ -479,6 +534,19 @@ entries:
     c: Khrushchev, in a statement answering the American–British joint proposal, calls it a swindle, by the "Malaiya zhenyan" 《马来亚箴言》 article's account.
     n: '"Malaiya zhenyan" 马来亚箴言 ("''Malaiya zhenyan'' jielu Sanguo tiaoyue shi dui renlei anzhi de xianjing; Zhongguo jianyi fuhe jueda duoshu renlei de yuanwang; Sulian lingdaoren de touxiang shi diguo zhuyi yinmou decheng, mieshi qunzhong de ren jiang zao qunzhong tuoqi")揭露三国条约是对人类安置的陷阱 中国建议符合绝大多数人类的愿望 苏联领导人的投降使帝国主义阴谋得逞，蔑视群众的人将遭群众唾弃 ("''Malaiya zhenyan'' exposes the three-power treaty as a trap laid for mankind; China''s proposal fits the wish of most of mankind"), [[w.renmin-ribao]], [Sept. 11, 1963, 5](https://cn.govopendata.com/renminribao/1963/09/11/5/). The words: 赫鲁晓夫在一九六一年九月三日发表声明答复美国—联合王国的联合建议时曾说这种建议是欺骗勾当 (Sept. 11, 1963, 5). Names: Khrushchev. Check: the day and the statement''s text, which the article gives only in this sentence; the article gives the day of the joint proposal ([[cal.1961-09-03.testing]]) as the statement''s. The article''s periodical is known only from the characters, perhaps *Malayan Monitor*. Check: Khrushchev''s answer to the joint proposal is usually dated Sept. 9, 1961.'
     tags: [polity:ussr, polity:us, polity:uk, name:khrushchev-nikita-s, ok:fields-place]
+  - id: cal.1961-09-03.testing-3
+    when: Sept. 3
+    date: '1961-09-03'
+    thread: testing
+    also: [soviet-union, britain]
+    c: The Soviet press does not report the Anglo-American proposal to Khrushchev, but carries a stream of reports and comment to justify Soviet action; the timing of the second Soviet test is taken in Washington and London as a deliberate rejection of the proposal, which Khrushchev quickly confirms. British opinion veers steadily toward the French and West German view that the Soviet action is a criminally irresponsible attempt to bully them into submission.
+    n: '[[w.survey-of-international-affairs]], 259 and n.1 (Documents, 1961, 465–66). See [[cal.1961-09-03.testing]]. Check: the day of the second test and of the Soviet confirmation; the Survey gives neither. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-09-03.testing-2
+        from: 2026-12-19-dec17-left-a
   - id: cal.1961-09-04.foreign-aid
     when: Sept. 4
     date: '1961-09-04'
@@ -747,7 +815,7 @@ entries:
     thread: soviet-union
     also: [press-and-broadcasting, berlin-and-vienna]
     c: 'Moscow.{1} Khrushchev with Sulzberger of the *New York Times*, five hours, invited by Yuri Zhukov''s cable of Aug. 26.{2} Material for front-page articles, and a note for Kennedy alone: "some sort of informal contact . . . to find a means of settling the crisis without damaging the prestige of the United States"; agreement "in principle with the peace treaty and a free city." Sulzberger mails it Sept. 10.{3}'
-    n: '[[w.fursenko-khrushchevs-cold-war]], 388, 390; [[w.guan-vietnamese-communists-relations-with]], 199 (by Sulzberger: Khrushchev asks him to take Kennedy a message proposing direct contact on Berlin; a Laotian settlement, he thinks, would appeal to Kennedy and better the air for Berlin). Made public: [[w.guan-vietnamese-communists-relations-with]], 199 (1997). To check: Sulzberger, *The Last of the Giants* (1970), 786, 801–2 (cited by [[w.fursenko-khrushchevs-cold-war]], 388 n.1, 390 n.12); C. L. Sulzberger, "The Two K''s and Germany," New York Times, Nov. 6, 1966, 10 (cited by Slusser, 209–210) (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78a); FO 371/159947, DF 2231/381, Aug. 11, 1961, Foreign Office minutes: extract of Moscow telegram 1447 on a private communication from Khrushchev to Macmillan (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78b); William Burr, "New Sources on the Berlin Crisis, 1958–1962," Cold War International History Project Bulletin, no. 2, Fall 1992, 21–24, 32, 21–24 (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78c). See [[cal.1961-08-29.berlin-and-vienna]]. Names: Khrushchev, Sulzberger, Kennedy.'
+    n: '[[w.fursenko-khrushchevs-cold-war]], 388, 390; [[w.guan-vietnamese-communists-relations-with]], 199 (by Sulzberger: Khrushchev asks him to take Kennedy a message proposing direct contact on Berlin; a Laotian settlement, he thinks, would appeal to Kennedy and better the air for Berlin). Made public: [[w.guan-vietnamese-communists-relations-with]], 199 (1997). Check: Survey 1961, 262, dates the Sulzberger interview Sept. 6 and the altered transcript Sept. 7 (see cal.1961-09-07.soviet-union). To check: Sulzberger, *The Last of the Giants* (1970), 786, 801–2 (cited by [[w.fursenko-khrushchevs-cold-war]], 388 n.1, 390 n.12); C. L. Sulzberger, "The Two K''s and Germany," New York Times, Nov. 6, 1966, 10 (cited by Slusser, 209–210) (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78a); FO 371/159947, DF 2231/381, Aug. 11, 1961, Foreign Office minutes: extract of Moscow telegram 1447 on a private communication from Khrushchev to Macmillan (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78b); William Burr, "New Sources on the Berlin Crisis, 1958–1962," Cold War International History Project Bulletin, no. 2, Fall 1992, 21–24, 32, 21–24 (cited by [[w.guan-vietnamese-communists-relations-with]], 199 n.78c). See [[cal.1961-08-29.berlin-and-vienna]]. Names: Khrushchev, Sulzberger, Kennedy.'
     src:
       c: 78ce5ff0
       rows:
@@ -900,6 +968,13 @@ entries:
     c: 'Shanghai 上海. Chen Yun 陈云 talks with the heads of the Shanghai People''s Pingtan Troupe 上海市人民评弹团 and the opera section of the Shanghai People''s Broadcasting Station 上海人民广播电台: what the public likes is not always good; ask whether most like it and whether it serves their lasting good; the old dance halls and brothels would draw people again if reopened; the obscene matter of the old repertoire sold well and would again, but no such tradition is to be dug up, however popular: on this no ground is to be given.'
     n: '[[w.chen-yun-nianpu-xiuding]], III, 106. Made public: [[w.chen-yun-tongzhi-guanyu-1997]] (1997; marking not seen; where the nianpu says it is printed). To check: [[w.chen-yun-tongzhi-guanyu-1997]] (as 《衡量一个节目的好坏，要看对人民是否有利》); [[w.chen-yun-tongzhi-guanyu]] (the 1983 first edition). Names: Chen Yun. Check: whether the 1983 first edition prints it; if so, Made public: [[w.chen-yun-tongzhi-guanyu]] (1983; marking not seen).'
     tags: [polity:prc, name:chen-yun, vis:only:prc, a:place:shanghai]
+  - id: cal.1961-09-05.berlin-and-vienna
+    when: Sept. 5
+    date: '1961-09-05'
+    thread: berlin-and-vienna
+    c: 'De Gaulle, at his press conference: the whole crisis is a device to divert Soviet attention from the failure of Soviet internal policy.'
+    n: '[[w.survey-of-international-affairs]], 262 (the press conference of Sept. 5). Names: de Gaulle.'
+    tags: [name:de-gaulle-charles]
   - id: cal.1961-09-06.steel
     when: Sept. 6
     date: '1961-09-06'
@@ -1428,6 +1503,13 @@ entries:
     c: 'Hammarskjöld answers Schnyder: he shares his view that an appeal for these refugees by his Office would be inopportune for now, and that his proposed action under resolution 1388 (XIV) accords with its letter and spirit.'
     n: 'Hammarskjöld to Schnyder, letter, Sept. 7, 1961, [file p. 6](https://weburn.kb.se/handskrifter/559/004351559,7000032.pdf#page=6) (Hammarskjöld papers, Royal Library, Stockholm). Names: Hammarskjöld, Schnyder.'
     tags: [name:hammarskjold-dag, name:felix-schnyder]
+  - id: cal.1961-09-07.soviet-union
+    when: Sept. 7
+    date: '1961-09-07'
+    thread: soviet-union
+    c: Khrushchev, the day after his interview with Sulzberger of the New York Times, which he had agreed, alters its transcript. The statement "we have a 100-megaton bomb and are going to test it" becomes "we already have such a bomb and shall test the exploding device for it". His saying he sees "no use" in another meeting with Kennedy becomes that he is always glad to meet the President "to resolve pressing international problems".
+    n: '[[w.survey-of-international-affairs]], 262 (the transcript changed "the following day"). Check: the day of the interview; the entry of Sept. 5 gives Sept. 5, the Survey Sept. 6. Names: Khrushchev, Sulzberger, Kennedy.'
+    tags: [name:khrushchev-nikita-s, name:sulzberger-arthur-ochs, name:kennedy-john-f]
   - id: cal.1961-09-08.crime-and-hijacking
     when: Sept. 8
     date: '1961-09-08'
@@ -1587,13 +1669,33 @@ entries:
     c: 'The Baoding 保定 prefectural committee reports to the Hebei 河北 committee on the "big contract" in distribution found in some brigades while the Sixty Articles were carried down: where it is used the "five winds" are slight, output rises year by year; it gives the team more economic power and avoids levelling between teams, within the three-level ownership based on the brigade.'
     n: '[[w.jianguo-yilai-zhongyao-wenxian]], XIV, 709 n.5 (the second of the five Hebei papers). Made public: 1997.'
     tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:baoding, a:place:hebei]
+  - id: cal.1961-09-08.soviet-union
+    when: Sept. 8
+    date: '1961-09-08'
+    thread: soviet-union
+    also: [south-asia]
+    c: Khrushchev makes a lengthy speech at the reception for Nehru.
+    n: '[[w.survey-of-international-affairs]], 261 and n.1 (Soviet News, Sept. 11, 1961). Check: the place, which the Survey does not give; the speech itself, not read. Names: Khrushchev, Nehru. Check: the second reader places the reception in Moscow, which the Survey does not give.'
+    tags: [name:khrushchev-nikita-s, name:nehru-jawaharlal]
+    aliases: [cal.1961-09-08.soviet-union-2]
+    conflict:
+      - field: c
+        ours: Khrushchev makes a lengthy speech at the reception for Nehru.
+        theirs: Khrushchev makes a lengthy speech at the reception for Nehru in Moscow.
+        base: null
+        from: 'combine: combined cal.1961-09-08.soviet-union-2'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 261 and n.1 (Soviet News, Sept. 11, 1961). Check: the place, which the Survey does not give; the speech itself, not read. Names: Khrushchev, Nehru.'
+        theirs: '[[w.survey-of-international-affairs]], 261 and 261 n.1 ("Soviet News, 11 September 1961"). Check: the speech''s substance, which the Survey does not give. Names: Khrushchev, Nehru.'
+        base: null
+        from: 'combine: combined cal.1961-09-08.soviet-union-2'
   - id: cal.1961-09-09.berlin-and-vienna
     when: Sept. 9
     date: '1961-09-09'
     thread: berlin-and-vienna
     also: [defense]
     c: Kennedy approves 37,000 men to augment the Seventh Army in Europe;{1} McNamara's other proposals put off.{2}
-    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 161; [[w.poole-joint-chiefs-of-staff]], 151. See [[cal.1961-09-07.berlin-and-vienna-2]]. Names: Kennedy.'
+    n: '[[w.kaplan-mcnamara-ascendancy-1961-1965]], 161; [[w.poole-joint-chiefs-of-staff]], 151. Check: Survey 1961, 262, gives 40,000 extra U.S. reinforcements to Germany announced Sept. 9; the entry has 37,000 men to the Seventh Army. See [[cal.1961-09-07.berlin-and-vienna-2]]. Names: Kennedy.'
     src:
       c: f97957d9
       rows:
@@ -1659,6 +1761,33 @@ entries:
         - 'w.zhisui-private-life-of-chairman 382: ?'
         - 'w.lin-yunhui-wutuobang-yundong 729: ?'
     tags: [polity:prc, name:mao-zedong, a:place:lushan]
+  - id: cal.1961-09-09.testing
+    when: Sept. 9
+    date: '1961-09-09'
+    thread: testing
+    also: [soviet-union, britain]
+    c: A joint statement of Kennedy and Macmillan reaffirms their readiness to negotiate a controlled test ban and declares the Geneva conference in indefinite recess; the Soviet Government's note of the same day answers their proposal.
+    n: '[[w.survey-of-international-affairs]], 259 and nn.2–3 (Documents, 1961, 466–73, 473). Check: whether the Soviet note is of Sept. 9, as the Survey''s footnote gives it. Names: Kennedy, Macmillan.'
+    tags: [name:kennedy-john-f, name:macmillan-harold]
+    aliases: [cal.1961-09-09.testing-2]
+    conflict:
+      - field: c
+        ours: A joint statement of Kennedy and Macmillan reaffirms their readiness to negotiate a controlled test ban and declares the Geneva conference in indefinite recess; the Soviet Government's note of the same day answers their proposal.
+        theirs: Kennedy and Macmillan, in a joint statement, reaffirm their readiness to negotiate a controlled test ban, and declare the Geneva conference in indefinite recess.
+        base: null
+        from: 'combine: combined cal.1961-09-09.testing-2'
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 259 and nn.2–3 (Documents, 1961, 466–73, 473). Check: whether the Soviet note is of Sept. 9, as the Survey''s footnote gives it. Names: Kennedy, Macmillan.'
+        theirs: '[[w.survey-of-international-affairs]], 259 and 259 n.3 (the statement, "Documents, 1961, p. 473"). Names: Kennedy, Macmillan.'
+        base: null
+        from: 'combine: combined cal.1961-09-09.testing-2'
+  - id: cal.1961-09-09.berlin-and-vienna-2
+    when: Sept. 9
+    date: '1961-09-09'
+    thread: berlin-and-vienna
+    c: Watkinson, the British Minister of Defence, says Khrushchev has completely miscalculated the resolution of the British government and people.
+    n: '[[w.survey-of-international-affairs]], 262. Names: Watkinson.'
+    tags: [name:watkinson-harold]
   - id: cal.1961-09-10.elections-1964
     when: Sept. 10
     date: '1961-09-10'
@@ -1753,6 +1882,22 @@ entries:
       rows:
         - 'w.deng-xiaoping-nianpu-1904 III, 1659: all'
     tags: [polity:prc, name:deng-xiaoping, a:place:pyongyang, a:polity:prc]
+  - id: cal.1961-09-10.soviet-union
+    when: Sept. 10
+    date: '1961-09-10'
+    place: volgograd
+    thread: soviet-union
+    also: [testing]
+    c: Khrushchev, at the inauguration of the Stalingrad power station, makes a fiery speech and announces long-range Soviet rocket tests for Sept. 14, which demonstrate the range and accuracy of the Soviet intercontinental missiles. Of the speeches of that month the Survey notes his contempt for the European members of N.A.T.O., whom he believes will restrain the United States or contract out of the alliance.
+    n: '[[w.survey-of-international-affairs]], 261 and n.2 (Soviet News, Sept. 12, 1961). Check: the speech itself, not read; the Survey''s name for the town is Stalingrad. Names: Khrushchev.'
+    tags: [name:khrushchev-nikita-s]
+    aliases: [cal.1961-09-10.soviet-union-2]
+    conflict:
+      - field: n
+        ours: '[[w.survey-of-international-affairs]], 261 and n.2 (Soviet News, Sept. 12, 1961). Check: the speech itself, not read; the Survey''s name for the town is Stalingrad. Names: Khrushchev.'
+        theirs: '[[w.survey-of-international-affairs]], 261 and 261 n.2 ("Soviet News, 12 September 1961"). Names: Khrushchev.'
+        base: null
+        from: 'combine: combined cal.1961-09-10.soviet-union-2'
   - id: cal.1961-09-11.intelligence
     when: Sept. 11
     date: '1961-09-11'
@@ -2145,6 +2290,12 @@ entries:
     c: Khrushchev writes Fanfani again; the Italian Government does nothing.
     n: '[[w.survey-of-international-affairs]], 261. Names: Khrushchev, Fanfani.'
     tags: [name:khrushchev-nikita-s, name:fanfani-amintore]
+  - id: cal.1961-09-12.berlin-and-vienna-2
+    when: Sept. 12
+    date: '1961-09-12'
+    thread: berlin-and-vienna
+    c: The American government issues a formal statement holding the Soviet Union responsible "for any action" by the East German government that would violate the Four-Power status of Berlin.
+    n: '[[w.survey-of-international-affairs]], 262.'
   - id: cal.1961-09-13.crime-and-hijacking
     when: Sept. 13
     date: '1961-09-13'
@@ -2430,6 +2581,23 @@ entries:
       rows:
         - 'via x.1961-09-15.fo-159870-df-1015-1178: ?'
     tags: [polity:ussr, polity:us, name:pushkin-georgiyi-maksimovich, name:harriman-w-averell, name:souvanna-phouma, name:phoumi-vongvichit, name:phoumi-nosavan, vis:only:ussr+us+uk, a:place:geneva, a:polity:ussr, a:polity:la, a:polity:fi, a:place:berlin, a:polity:pathet-lao]
+  - id: cal.1961-09-14.berlin-and-vienna-2
+    when: Sept. 14
+    date: '1961-09-14'
+    thread: berlin-and-vienna
+    c: Two Soviet MIG fighters buzz two American commercial airliners in broad daylight.
+    n: '[[w.survey-of-international-affairs]], 262.'
+  - id: cal.1961-09-14.soviet-union
+    when: Sept. 14
+    date: '1961-09-14'
+    thread: soviet-union
+    c: Soviet long-range rocket tests, announced by Khrushchev on Sept. 10, show the range and accuracy of the Soviet intercontinental missiles to American and Soviet opinion.
+    n: '[[w.survey-of-international-affairs]], 261. See [[cal.1961-09-10.soviet-union]].'
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-09-14.berlin-and-vienna-2
+        from: dec17-left-b
   - id: cal.1961-09-15.testing
     when: Sept. 15
     date: '1961-09-15'
@@ -6743,3 +6911,25 @@ entries:
     c: Before his meeting with Field Marshal Montgomery Mao 毛泽东 tells Xiong Xianghui that even Qin Shihuangdi 秦始皇 had not been able to find the elixir of long life, and that such an elixir is nonsense. By the editor's note to Li Zhisui's account.
     n: '[[w.zhisui-private-life-of-chairman]], 642 (Anne F. Thurston''s note to p. 105: "In a September ''961 meeting with Field Marshal Montgomery, Mao talked about his death and possible successor. Before the meeting, he told Xiong Xianghui that even Qin Shihangdi had not been able to find the elixir of long life and said that such an elixir was nonsense"). Made public: 1994. Names: Mao Zedong, Xiong Xianghui, Montgomery, Li Zhisui. Check: the day, and whether it is the talk of [[cal.1961-09-23.china-leadership-5]]; the note gives "September" only for the meeting, which the calendar has on Sept. 23 and 24 ([[cal.1961-09-23.china-leadership]]); the entry stands before the first. The note prints the year as ''961.'
     tags: [polity:prc, vis:only:prc, name:li-zhisui, name:mao-zedong, name:xiong-xianghui, name:montgomery-of-alamein-bernard-l, ok:fields-place]
+  - id: cal.1961-09.testing-2
+    when: Sept.
+    date: 1961-09
+    at: after 1961-09-01
+    thread: testing
+    also: [soviet-union, britain]
+    c: Canada, Japan and Norway protest bitterly as the fall-out from the Soviet air-blasts is gradually deposited over their territories; in Britain the opponents of nuclear weapons are discouraged, the great powers seeming equally incorrigible. China's press greets the decision with strong approval, and its effect on the Belgrade Conference is less than neutralists had expected.
+    n: '[[w.survey-of-international-affairs]], 256–57 (the Observer, Sept. 5, 1961, quoted at n.4: the neutrals had "demonstrated their professionalism rather than their strict neutrality"). Check: the days.'
+  - id: cal.1961-09.testing-3
+    when: Sept.
+    date: 1961-09
+    at: after 1961-09-01
+    thread: testing
+    also: [congress]
+    c: The White House issues one final statement that Kennedy is "entirely confident that the size of the United States nuclear weapons stockpile and the capabilities of individual weapons and delivery systems are wholly adequate for the defence needs of the United States and of the Free World". An emergency conference of leading officials and Congressional leaders the same day fails to restrain American opinion. Symington denounces advocates of disarmament as unworthy assassins of America's national security, and a resolution backed by fifteen Senators is introduced for an immediate resumption of tests by the United States; Humphrey opposes it.
+    n: '[[w.survey-of-international-affairs]], 258 and n.2 (Public Papers, 1961, 580–81). Check: the days; the Survey places these after the Soviet announcement and before the joint proposal of Sept. 3. Names: Symington, Humphrey.'
+    tags: [name:symington-william-s, name:humphrey-hubert-h]
+    conflict:
+      - kind: duplicate
+        of:
+          - cal.1961-09.italy
+        from: 2026-12-19-dec17-left-a
