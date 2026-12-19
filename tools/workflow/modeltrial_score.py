@@ -360,7 +360,9 @@ def coverage(asked=None):
             ("mg", "two readers, no audit (sm1, hm1), merged under the new rules", [("sm1", "reader"), ("hm1", "reader")]),
             ("mo", "two readers, no audit (sm1, hm1), merged under the old rules", [("sm1", "reader"), ("hm1", "reader")]),
             ("m3", "three readers, no audit (sm1, hm1, hl), merged under the new rules",
-             [("sm1", "reader"), ("hm1", "reader"), ("hl", "reader")])]
+             [("sm1", "reader"), ("hm1", "reader"), ("hl", "reader")]),
+            ("mw", "two readers, no audit (sm1, hm1), merged keeping the better-written line",
+             [("sm1", "reader"), ("hm1", "reader")])]
     print("\nThe end-to-end test: the merged calendar against what the merger was given")
     for m, label, srcs in arms:
         lists = [l for l in "258" if (m, l, "merge") in price]

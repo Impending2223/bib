@@ -107,6 +107,9 @@ MERGES = {"mo": {"code": "e", "list": "5", "from": [("sm1", None), ("hm1", None)
           "mg": {"code": "z", "list": "5", "from": [("sm1", None), ("hm1", None)]},
           "ma": {"code": "t", "list": "5", "from": [("so", "opus")]},
           "m3": {"code": "u", "list": "5", "from": [("sm1", None), ("hm1", None), ("hl", None)]},  # Dec. 18: three readers
+          # Dec. 18, the owner: "Please do. Immediate." mg's merge again, on list 2, the merger told to keep the
+          # better-written line where two readers enter the same act, not the earlier patch's
+          "mw": {"code": "a", "list": "2", "from": [("sm1", None), ("hm1", None)], "better": True},
           }  # mc, the pieces' merge (code l), dropped with the pieces: the owner, Dec. 18, "scrap the 100K test"
 PIECE_DOCS, PIECE_CHARS = 4, 25000
 MARKING = {
@@ -541,6 +544,13 @@ def mprompt(m="mg", lst=None):
                 "you see, by the rules, keeping what each reading has that the others lack." % (
                     "Neither patch was" if n == 2 else "No patch was", "two" if n == 2 else "%d" % n) + " Put your report also in `%s`.\n"
                 % merge_note(m, lst))
+        if MERGES[m].get("better"):
+            out += ("\nWhere two patches enter the same act, the entry `combine` keeps is the earlier patch's, with its "
+                    "line; do not let that order choose the line. Read both lines and keep the better-written, by "
+                    "`rules/content.md`: the one that tells the act most clearly, exactly and compactly, with the most "
+                    "telling choice of detail. Then work into it what the other line tells that it lacks, where by the "
+                    "rules that belongs in the line; what belongs in the note goes in the note. Where the two lines "
+                    "disagree on a fact, settle it as the rules say.\n")
     return out
 
 
