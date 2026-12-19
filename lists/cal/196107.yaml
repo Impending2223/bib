@@ -2627,17 +2627,6 @@ entries:
     n: '[[w.survey-of-international-affairs]], 239. See cal.1961-07-12.berlin-and-vienna-2. Names: Vinogradov, de Gaulle. Check: the day (the Survey gives "two days later").'
     tags: [name:vinogradov-sergei-aleksandrovich, name:de-gaulle-charles]
     aliases: [cal.1961-07-14.berlin-and-vienna-6]
-    conflict:
-      - field: c
-        ours: Vinogradov, the Soviet Ambassador in Paris, takes the occasion of de Gaulle's speech of July 12 to remonstrate with him.
-        theirs: Vinogradov, in Paris, remonstrates with de Gaulle over his firm speech on Berlin of July 12.
-        base: null
-        from: 'combine: combined cal.1961-07-14.berlin-and-vienna-6'
-      - field: n
-        ours: '[[w.survey-of-international-affairs]], 239. See cal.1961-07-12.berlin-and-vienna-2. Names: Vinogradov, de Gaulle.'
-        theirs: '[[w.survey-of-international-affairs]], 239. Check: the day (the Survey gives "two days later"). Names: de Gaulle, Vinogradov.'
-        base: null
-        from: 'combine: combined cal.1961-07-14.berlin-and-vienna-6'
   - id: cal.1961-07-15.berlin-and-vienna
     when: July 15
     date: '1961-07-15'
@@ -4019,22 +4008,6 @@ entries:
     n: '[[w.survey-of-international-affairs]], 240 and n.3 (Assemblée nationale, J.O., July 20, 1961, 1861–64). Names: Couve de Murville. Check: the gravity the Survey notes of the speech; its other parts, not read.'
     tags: [name:couve-de-murville-maurice]
     aliases: [cal.1961-07-20.europe-and-the-alliance]
-    conflict:
-      - field: c
-        ours: 'Couve de Murville, in the National Assembly: "le sort final de ce pays est bien toujours le véritable enjeu"; the Common Market plays a part in the crisis in standing firm "face aux menaces qui sont proférées"; France will not consider recognizing the D.D.R.'
-        theirs: 'Couve de Murville to the National Assembly: the Common Market has its part in the crisis; France stands firm against the threats made; France will not recognize the German Democratic Republic.'
-        base: null
-        from: 'combine: combined cal.1961-07-20.europe-and-the-alliance'
-      - field: thread
-        ours: berlin-and-vienna
-        theirs: europe-and-the-alliance
-        base: null
-        from: 'combine: combined cal.1961-07-20.europe-and-the-alliance'
-      - field: n
-        ours: '[[w.survey-of-international-affairs]], 240 and n.3 (Assemblée nationale, J.O., July 20, 1961, 1861–64). Names: Couve de Murville. Check: the gravity the Survey notes of the speech; its other parts, not read.'
-        theirs: '[[w.survey-of-international-affairs]], 240 and 240 n.3 (the Assemblée Nationale, séance of July 20, 1961, pp. 1861–4). Names: Couve de Murville.'
-        base: null
-        from: 'combine: combined cal.1961-07-20.europe-and-the-alliance'
   - id: cal.1961-07-21.space
     when: July 21
     date: '1961-07-21'
@@ -4234,11 +4207,6 @@ entries:
     c: Rusk receives the western ambassadors, outlines a "step-by-step" plan to increase the political and economic strength of the alliance, and gives them an advance text of Kennedy's coming speech.
     n: '[[w.survey-of-international-affairs]], 240 ("Two days later" than the press conference of July 19). Names: Rusk, Kennedy. Check: the day, which the Survey gives as two days after July 19.'
     tags: [name:rusk-dean, name:kennedy-john-f]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1961-07-21.vietnam
-        from: 2026-12-19-dec17-left-a
   - id: cal.1961-07-22.berlin-and-vienna
     when: July 22
     date: '1961-07-22'
@@ -5340,12 +5308,6 @@ entries:
     c: Rusk, at his news conference, underlines that there is room for negotiation on Berlin.
     n: '[[w.survey-of-international-affairs]], 242 and n.3 (Department of State Bulletin, Aug. 14, 1961). Names: Rusk.'
     tags: [name:rusk-dean]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1961-07-27.berlin-and-vienna
-          - cal.1961-07-27.press-and-broadcasting
-        from: 2026-12-19-dec17-left-a
   - id: cal.1961-07-28.laos
     when: July 28
     date: '1961-07-28'
@@ -5759,11 +5721,6 @@ entries:
     also: [west-germany]
     c: In the week July 30–Aug. 5 over 10,000 refugees cross into West Berlin; on Aug. 7 over 2,000, for the first time since the East German revolt of 1953.
     n: '[[w.survey-of-international-affairs]], 243.'
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1961-07-30.opinion
-        from: 2026-12-19-dec17-left-a
   - id: cal.1961-07-31.opinion
     when: July 31
     date: '1961-07-31'
@@ -6568,11 +6525,6 @@ entries:
     c: London. During Gagarin's visit hints are dropped that a new British mediation, perhaps on the lines of Macmillan's visit to Moscow in 1959, would be welcome in Moscow.
     n: '[[w.survey-of-international-affairs]], 239. Names: Gagarin, Macmillan. Check: the days, "during the visit of the Soviet ''cosmonaut'', Major Gagarin"; who dropped the hints.'
     tags: [name:gagarin-yuri, name:macmillan-harold]
-    conflict:
-      - kind: duplicate
-        of:
-          - cal.1961-07.yugoslavia
-        from: 2026-12-19-dec17-left-a
   - id: cal.1961-07-31.berlin-and-vienna
     when: July 31
     date: '1961-07-31'
