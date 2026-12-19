@@ -5,8 +5,8 @@ The one queue (S6 to S9, `rules/running.md`); rebuilt Dec. 16, 2026. "Dec. 8 han
 ## Running
 
 - **The fix agent's two pages**: read, under the reader standard, the pages the old session's fix agent read for its two patches, which are not carried over (2026-12-18-review-fixes-notes and -xue, on branch claude/epic-meitner-egg2mr): DSB, Feb. 13, 1961, pp. 244 and 246; Jin Chongji, *Chen Yun zhuan* III, 1277. From: the owner, 2026-12-18 (the clean-up, step 5). Last worked: 2026-12-19. Status: two readers at work (Sonnet, patch 2026-12-19-fix-pages-a; Haiku, -b), in worktrees `../readers/fix-pages-*` (`./bib readers setup fix-pages`); then `./bib readers merge fix-pages` and a Sonnet merger.
-
 - **Pages the Dec. 17 runs left unread**: what the merges listed as unread: Li Zhisui, English pp. 15, 31-300, the To check cites at pp. 319, 339, 356, 380, 392, 402-03, 416, 469-70, 483-87 and 518, and the Chinese note 2 to p. 435 (`notes/leftovers/audit-2026-12-17-li-zhisui-wait-*.md`); the SR.1151 and A/PV.995 speeches read but not written, and the passed-over rows of the b29 Italy and Yugoslavia run (`notes/leads.md`). From: the session, 2026-12-19. Last worked: 2026-12-19. Status: two runs of two readers at work (Sonnet -a, Haiku -b; worktrees `../readers/<run>-*`): li-zhisui-31 (English 15, 31-150) and li-zhisui-cites (the To check cites, 319 to 518, and the Chinese note 2 to p. 435). Left: English 151-300; the SR.1151 and A/PV.995 speeches; the b29 rows.
+
 Reading is by two readers, one Sonnet and one Haiku, set up and merged with `./bib readers` (S11; `notes/guide/changing.md`); an item of `work/proposals/reading-queue-recovered.md` or the Drive plan is queued once the owner approves it.
 
 ## Next
