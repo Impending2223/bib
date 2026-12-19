@@ -48,3 +48,15 @@ The first job is the clean-up, in this order.
 
 Push to your branch after each step. Make no pull request unless the owner asks or the rules call for one (S17).
 ```
+
+## Restarting the queue session (Dec. 18, 2026, evening)
+
+The queue session started at 5:14 p.m. by the session "Model trials" has the repository but neither Google Drive (a session started by another session gets no connectors) nor the lean agent type (`.claude/agents/lean.md` reached main only with PR #272, after it started; agent types are read when a session starts). A session the owner starts from the app, with Impending2223/bib chosen, has both. The message to start it with:
+
+```
+You are the session that runs the 1968 series' queue (repository Impending2223/bib), taking over from the session "Queue (1968 series), from Dec. 18", which the owner has stopped so that the queue runs with Google Drive and the lean agent type. Check out branch claude/queue-from-2026-12-18 and work on it; push to it after each step.
+
+Read the rules on main, as the rules require: CLAUDE.md, rules/README.md, rules/running.md, work/queue.md and work/questions.md; then, on your branch, work/queue.md and work/questions.md, and work/proposals/new-orchestrator.md on branch claude/dreamy-pasteur-5sz9fm (its fenced instructions are the clean-up you are continuing). Merge origin/main into your branch first (S16).
+
+Go on with the clean-up where the branch's last commit left it (the merges of the 30 patches inbox/2026-12-17-*.yaml are numbered in the commit messages, "clean-up step 4, N of 30"), then its steps 5 to 7, then the queue in its order, by the rules as written: every agent the lean type, with its role brief and an assignment in the brief's fixed form, nothing more (S12); mergers Sonnet, one at a time; no step a rule does not name; where the rules do not say how, a question in work/questions.md with the default taken (S2). The 142 errors of ./bib check that were there at the start are in the waiting patches' own witness files (and one key, david-langue, in sources/people.yaml): each patch's merger settles its own under the merger brief's step 4. Step 6 (pointing the scheduled tasks "Weekday resume (working hours)" and "Weekday pause (working hours)" at you and your branch) is yours if you have the tool for scheduled tasks; if not, name your branch in your report and the session "Model trials" does it.
+```
