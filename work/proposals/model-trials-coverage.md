@@ -184,3 +184,23 @@ A sample, on one page like the questionnaire, each pair shown blind and in rando
 About 50 pairs, a script's work and no agent; nothing spent but your time. The default, under S2, is not to build it until you say so.
 
 Built on your word ("Please do.", Dec. 18, about 3:30 p.m.): the page "September 1961: which line is better written" (https://claude.ai/artifact/DTvdYdFqhbqVdBLnNXWGzE), 50 items (20 audit, 20 readers, 10 merge), drawn by `tools/workflow/modeltrial_writing.py` (seed 1961) from the acts the judges found real. Words one version has and another lacks are shaded. The key (which run wrote which letter) is in `notes/model-trial/ref/writing/key.tsv`; do not open it before you answer. Of the ten merge items, eight show two versions, because the merge kept one reader's line as it stood.
+
+### What you chose (Dec. 18, 2026)
+
+You answered 49 of the 50 items (the page's rows, unblinded by `modeltrial_writing.py owner` into `notes/model-trial/ref/writing/answers-owner.tsv`). The one left: a line that follows another, which you said cannot be judged without its neighbours.
+
+- **The audit's changes.** You preferred the line after the Opus audit 12 times, the Sonnet reader's line 6 times, and called one the same. So where the audit changed a line it usually improved it; but it changed only 79 of 465 lines (17%), so it improved the writing of roughly one line in nine.
+- **Sonnet against Haiku.** On the 20 reader pairs, Sonnet 10 and Haiku 10. On the merge items, Haiku's line 6 times and Sonnet's 4. In all, Haiku 16 and Sonnet 14 of 30: no sign that the Haiku reader writes worse.
+- **What the merge keeps.** In 8 of the 10 merge items the merge kept the Sonnet reader's line as it stood (the Sonnet patch is merged first, and `combine` keeps the earlier entry); in the other two it wrote a third line. You preferred the line the merge kept 3 times in 10. The merge does not choose the better writing; it keeps Sonnet's.
+
+Your notes, in short: a document's numbers (telegram numbers) in the line are disfavoured detail; lead with the subject of interest, not the primary actor, where the actor is someone the reader will not know; keep the source's voice where it serves; avoid phrasing that sounds like the model ("Logistics is the ceiling:"); a bare telegraphic line can become opaque without its object ("to the U.N. General Assembly"); and attributions belong in the line.
+
+### Telegram numbers in the line
+
+The rule is in force: C9 [e0be] on main says "A document's form and number (telegram 18, airgram A-2), its classification, its file and its transmission go in the cite, never in the line." It was C8 [4023] before the revision of Dec. 17; it was not dropped. No brief repeats it; readers read `rules/content.md` whole.
+
+But nothing enforces it, and the audit was what caught it. Lines naming a telegram or cable by number, by run, on the three lists (a pattern search over `c`): Sonnet reader (so) 19 of 470 (4%), the same after the Opus audit 7 of 565 (1%); sm1 31 of 511 (6%); hm1 37 of 273 (14%); the lean Haiku reader hl 14 of 320 (4%); the two-reader merges 37 of 534 (7%). With no audit, about one merged line in fifteen would carry one.
+
+The trial's scores were not rated against this: the judges asked only whether a line tells a real act with the right date and facts, so a telegram number neither lowered nor raised a score. By the same token, the audit's improvements to the writing earned it nothing in the scores; this sample is the only measure of them.
+
+A fix that needs no agent: a check in `./bib patch-check` (an error, so no patch with one is merged) and `./bib check` (a warning on entries already in) for a document's form and number in `c`, with the pattern above. A merger, or the reader before it, then moves the number to the cite. This changes a tool, not a rule; it waits for your word.
