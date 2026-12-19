@@ -79,6 +79,10 @@ def derived_tags(series, lst, sec, e):
         t += [f"in:{k}" for k in sorted(others)]
         if re.search(r"\bCal\.", text) or linker.calendar_entry_citing(e):
             t.append("in:cal")
+    if lst.kind == "calendar":
+        from . import perhaps
+        if perhaps.links(lst).get(e.get("id")):
+            t.append("perhaps")     # either side of a perhaps link (perhaps.py, STYLE 4)
     if e.get("conflict"):
         t.append("conflict")
     return t

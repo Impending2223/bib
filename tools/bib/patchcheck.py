@@ -79,6 +79,11 @@ STYLE
 18. An `edit` with a key the merge does not read (EDIT_KEYS: id, base, set, unset, kind, settles, and note, a
     comment) is an error (Dec. 18, 2026: six held edits written with `replace: [{old, new}]` passed with 0 errors
     and merged as nothing, for merge.op_edit reads only set and unset).
+19. The duplicate trials (Dec. 16, 2026: the owner's "dupes-forced agents"): where the worktree holds
+    `inbox/.require-dupes` (dupes.FORCE_MARK), each calendar `add` whose id is not in the run log of `./bib dupes
+    ID` (dupes STYLE 8) is an error: the reader runs `./bib dupes` on each new entry, alone, before handing in.
+    A mark that names patches, one a line, holds only those (so that a patch's audit, in the same worktree, is not
+    held while the next reader's patch is). Without the mark, nothing.
 """
 import collections
 import os
@@ -100,6 +105,8 @@ def check(series, path, legacy=False, tags=None):
         return [f"does not load: {x}"], []
     name = d.get("patch") or os.path.basename(path)
     claimed = {r["id"]: r for r in ledger.rows()}
+    from . import dupes
+    forced = dupes.logged_ids() if dupes.forced_for(path) else None
     ops = d.get("ops") or []
     for op in ops:                       # YAML reads a bare `on:` as true: read back as the key (addops STYLE 9)
         for body in op.values() if isinstance(op, dict) else []:
@@ -182,6 +189,8 @@ def check(series, path, legacy=False, tags=None):
                       and (i, eid) not in parts and (eid, i) not in parts]   # a parent and its subentries: no duplicate
             if others:
                 warnings.append(f"add {eid}: {e.get('date')} {e.get('thread')} also holds {', '.join(others)} (one event?)")
+            if forced is not None and eid not in forced and str(eid).startswith("cal."):
+                errors.append(f"add {eid}: `./bib dupes {eid}` not run on it (this worktree requires it: STYLE 17)")
             added.add(eid)
         elif kind in addops.FNS:
             hit = series.get(eid)
