@@ -1337,6 +1337,55 @@ def build_series(series):
     return page, linker
 
 
+def front_page(series):
+    """The site's front page, series.html (and index.html, the deploy's copy): what stood at the head of the one-page
+    reader, without the reader (the owner, Dec. 19, 2026: the reader retired). Each list, part and calendar page links to
+    its own page; the reader's Names index gives way to the Names pages. No list is rendered here."""
+    h = series.data["home"]
+    main = [f'<h1>{esc(h["h1"])}</h1>', f'<p class="lede">{to_html(h["lede"])}</p>']
+    for p in h.get("logic", []):
+        main.append(f'<p class="logic">{to_html(p.replace(" {counts}", "").replace("{counts}", ""))}</p>')
+    groups = {}
+    for lst in series.lists.values():
+        groups.setdefault(lst.meta.get("group", ""), []).append(lst)
+    for g, lsts in groups.items():
+        gid = "home--" + (g.split("–")[0] if g else "other")
+        lines = []
+        for l in lsts:
+            m = l.meta
+            split = calsplit.cfg(l) if l.kind == "calendar" else None
+            halves = list(range(1, len(split) + 1)) if split else [None]
+            if split and calsplit.index_page(l):
+                halves = [0] + halves
+            for half in halves:
+                k = l.key if half in (0, None) else calsplit.page_key(l, half)
+                pp = split[half - 1] if split and half else {}
+                abbr, title, span = pp.get("abbr", m["abbr"]), pp.get("title", m["title"]), pp.get("span", m.get("span", ""))
+                n = sum(1 for sec, e in l.entries() if half in (None, 0) or calsplit.half_of_entry(l, sec, e) == half
+                        and not e["id"].startswith(f"{l.key}.thread."))
+                lines.append(f'<li><a class="lk" href="{k}.html"><span class="ab">{esc(abbr)}</span>'
+                             f'<span class="tt">{esc(title)}, {esc(span)}</span></a><span class="r">{n} entries</span></li>')
+        main.append(f'<h2 id="{gid}">{esc(g)}</h2><ol class="e lists">' + "".join(lines) + "</ol>")
+    from . import threads
+    def one(gid, short, href, ab, tt, r):
+        return (f'<h2 id="{gid}">{esc(short)}</h2><ol class="e lists"><li><a class="lk" href="{href}"><span class="ab">{ab}</span>'
+                f'<span class="tt">{tt}</span></a><span class="r">{r}</span></li></ol>')
+    main.append(one("home--nx", "Names", "names.html", "Names", "Every person the series names, A to Z, with where each appears", "A–Z"))
+    main.append(one("home--th", "Threads", "threads.html", "Threads", "A page a thread: every entry of the thread, in the calendar's order",
+                    f'{sum(len(threads.slugs(l)) for l in series.lists.values() if l.kind == "calendar")} threads'))
+    main.append(one("home--wk", "Works", "works.html", "Works", "Every work the series cites, A to Z, with where it is cited", f"{len(series.works.cards):,} works"))
+    main.append(one("home--cg", "Elections", "congress.html", "Elections", "The elections, 1958–1974: President, House, Senate, governors, legislatures; each Congress at its opening, 1961–1973", "87th–93rd"))
+    main.append(one("home--ix", "Indicators", "indicators.html", "Indicators", "The economic indicators under each calendar month, 1960–1969: concepts and sources, and every series in full", "1960–69"))
+    main.append(one("home--ex", "The Executive Branch", "executive.html", "Executive", "The Executive Branch at each inauguration, 1953–1974: every office, its authority, its holders", "1953–74"))
+    for m, gid in zip(maps.modules(), ("home--ic", "home--cn")):
+        main.append(f'<h2 id="{gid}">{m.NAME}</h2><ol class="e lists">{maps.listing(m)}</ol>')
+    main.append(one("home--eb", "Ebooks and feeds", "ebooks.html", "Ebooks", "The daybook's documents, an ebook a month: FRUS in full, the Public Papers by title; the free White House recordings, a podcast feed a year", "1960–69"))
+    page = open(os.path.join(TEMPLATES, "list.html"), encoding="utf-8").read()
+    page = page.replace("{{page_title}}", esc(series.data["title"]) + ": bibliographies and calendar").replace("{{main}}", "\n".join(main))
+    page = page.replace("</head>", maps.CSS + "\n</head>", 1)
+    return page.replace("<head>", "<head>\n" + source_note(series, "lists/"), 1)
+
+
 def _section_series(series, lst, sec, linker, li_extra):
     out = [headings(lst, sec, linker.sec_id)]
     prose = linker.text_html(lst, sec, None)
@@ -1509,35 +1558,9 @@ def run(series, which=None):
         if lst.kind == "calendar":           # e.html and e.json, the permalinks' resolver (tools/bib/permalink.py)
             written += permalink.write(OUT, lst)
         calsplit.CUR.update(half=None)
-    if which in (None, "series"):
-        page, linker = build_series(series)
-        page = congress.inject(page, series, linker, "series")
-        page = executive.inject(page, series, linker, "series")
-        page = specials.inject(page, series)
-        page = primaries.inject(page, series)
-        page = conventions.inject(page, series)
-        page = governors.inject(page, series)
-        page = legislatures.inject(page, series)
-        page = oilworld.inject(page, series)
-        page = statefin.inject(page, series)
-        page = budgets.inject(page, series)
-        page = bills.inject(page, series)
-        page = appropriations.inject(page, series)
-        page = maps.inject(page, series, "series")
-        page = indicators.inject(page, series, "series")
-        page = dayblocks.inject(page, series, "series")   # day blocks: the war table, Armed Forces Day
-        page = daybook.inject(page)
-        page = permalink.inject(page)                # the permalink mark's style (tools/bib/permalink.py)
-        if cal is not None:                  # the thread statements' tables and maps (tools/bib/contents.py)
-            page = contents.finish(page, cal, None)
-        page = page.replace("</head>", calsplit.STYLE + "\n</head>", 1)
-        page = page.replace("</body>", (calsplit.nav_data(page, cal) if cal is not None else "") + calsplit.SCRIPT
-                            + "\n</body>", 1)
-        page = vispage.inject(page)                  # the panel's style and script (tools/bib/vispage.py)
+    if which in (None, "series"):            # the front page; the one-page reader retired (the owner, Dec. 19, 2026)
         path = os.path.join(OUT, "series.html")
-        page = pages.route(page)                     # links to the parts of a split page (tools/bib/pages.py)
-        page = lazydays.split(page, "series", OUT)   # the days' blocks, a file a month (tools/bib/lazydays.py)
-        smart.write(path, page)
+        smart.write(path, routed(front_page(series)))
         written.append(path)
     for fam in ("congress", "executive"):
         if which not in (None, fam):
