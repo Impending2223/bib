@@ -111,6 +111,9 @@ sources/china/            the map of China's data: one border geometry (the coun
                           frame, tools/vnmap/frames.py) and the cities' populations, cities.yaml (kept by hand)
 sources/vendor/           MapLibre GL JS, PMTiles and the map's font, pinned and served from the site (its README)
 build/                    generated pages (git-ignored); build/days/, the calendar's daily blocks a month a file
+.cache/run/                the records that let a run go on after a kill (git-ignored; tools/bib/runstate.py): check.json,
+                          the last check passed; build-<page>.pickle and build-<page>/, the stages a build finished;
+                          prcheck.json, ./bib prcheck's steps; lock. Safe to delete: the next run starts from the beginning
 tools/bib/                the code behind ./bib
 tools/congress/           one-time scripts that made congress/ (see below)
 tools/executive/          the one-time script that seeded executive/ from POCOM

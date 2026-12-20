@@ -121,19 +121,23 @@ def test_build_with_a_fault_exits_1_after_writing_the_rest(monkeypatch, capsys):
     written = []
     monkeypatch.setattr(unprocured, "after_build", lambda series, which: None)
 
-    def run(series, which):
+    def run(series, which, state=None):
         written.append("a.html")
         faults.record("names: Doe, John", "KeyError('x')")
         written.append("b.html")
         return iter(())
     monkeypatch.setattr(vis, "keep", lambda series: None)
     monkeypatch.setattr(build, "run", run)
+    from tools.bib import runstate                     # no record of the stages in the fixture (runstate.py)
+    import contextlib
+    monkeypatch.setattr(runstate, "lock", lambda what: contextlib.nullcontext())
+    monkeypatch.setattr(runstate, "Build", lambda *a, **k: runstate.Stages())
     monkeypatch.setitem(vispage.STATS, "entries", 0)
     assert cli.cmd_build(None, argparse.Namespace(force=True, which=None)) == 1
     assert written == ["a.html", "b.html"]
     assert "1 build fault: content left out of the pages\n  names: Doe, John: KeyError('x')" in capsys.readouterr().err
     faults.reset()
-    monkeypatch.setattr(build, "run", lambda series, which: iter(()))
+    monkeypatch.setattr(build, "run", lambda series, which, state=None: iter(()))
     assert not cli.cmd_build(None, argparse.Namespace(force=True, which=None))   # no fault: exit 0
 
 

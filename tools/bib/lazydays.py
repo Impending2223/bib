@@ -22,7 +22,7 @@ import json
 import os
 import re
 
-from . import smart
+from . import smart, store
 
 SUB = "days"
 # a day's div, whatever its other classes ("day sun", a Sunday; "day ix", an intercalary day; "day mo", a month's
@@ -67,9 +67,8 @@ def split(page, name, out):
         f = f"{SUB}/{name}-{mon}-{h}.json"
         files[mon] = f
         p = os.path.join(out, f)
-        if not os.path.exists(p):
-            with open(p, "w", encoding="utf-8") as fh:
-                fh.write(text)
+        if not os.path.exists(p):         # whole or not at all: a killed build leaves no part file under the name
+            store.atomic_write(p, text)
     keep = {os.path.basename(f) for f in files.values()}
     for p in glob.glob(os.path.join(d, f"{name}-[0-9][0-9][0-9][0-9]-[0-9][0-9]-*.json")):
         if os.path.basename(p) not in keep:
