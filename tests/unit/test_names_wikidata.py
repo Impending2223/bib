@@ -78,40 +78,97 @@ def test_variants():
     assert W.variants("毛泽东", {}) == ["毛泽东", "毛沢東"]   # no traditional form: none asked twice
 
 
-def _b(name, qid, en="", ja="", desc="", born=None, died=None):
-    b = {"name": {"value": name}, "item": {"value": "http://www.wikidata.org/entity/" + qid}}
-    for k, v in (("en", en), ("ja", ja), ("desc", desc)):
+def _b(name, qid, en="", ja="", desc="", born=None, died=None, how="label", cit=None):
+    b = {"item": {"value": "http://www.wikidata.org/entity/" + qid}}
+    for k, v in (("name", name), ("how", how), ("en", en), ("ja", ja), ("desc", desc)):
         if v:
             b[k] = {"value": v}
     for k, v in (("born", born), ("died", died)):
         if v:
             b[k] = {"value": v[0]}
             b[k + "p"] = {"value": str(v[1])}
+    if cit:
+        b["cit"] = {"value": "http://www.wikidata.org/entity/" + cit[0]}
+        b["citen"] = {"value": cit[1]}
     return b
 
 
 def test_parse_and_status():
     data = {"results": {"bindings": [
         _b("袴田里見", "Q11626638", "Satomi Hakamada", "袴田里見", "Japanese politician",
-           ("1904-08-11T00:00:00Z", 11), ("1990-05-10T00:00:00Z", 11)),
-        _b("袴田里见", "Q11626638", "Satomi Hakamada", born=("1904-08-11T00:00:00Z", 11)),
+           ("1904-08-11T00:00:00Z", 11), ("1990-05-10T00:00:00Z", 11), cit=("Q17", "Japan")),
+        _b("袴田里见", "Q11626638", "Satomi Hakamada", born=("1904-08-11T00:00:00Z", 11), how="alias",
+           cit=("Q188712", "Empire of Japan")),
         _b("中島健蔵", "Q1", "Kenzō Nakajima", born=("1903-01-01T00:00:00Z", 9)),
         _b("中島健蔵", "Q2", "Kenzo Nakajima (footballer)", born=("1980-06-01T00:00:00Z", 10)),
         _b("王一", "Q3", "Wang Yi"), _b("王一", "Q4", "Wang Yi", born=("1920-03-01T00:00:00Z", 10)),
+        _b("王一", "Q5", "Wang Yi", born=("1304-01-01T00:00:00Z", 9), died=("1370-01-01T00:00:00Z", 9)),
+        _b("王一", "Q6", "Wang Yi", born=("1820-01-01T00:00:00Z", 9)),
     ]}}
     back = {"袴田里見": ["袴田里见"], "袴田里见": ["袴田里见"], "中島健蔵": ["中岛健藏"], "王一": ["王一"]}
-    hits = W.parse_results(data, back)
+    found = W.parse_found(data) + [("王一", "Q99", "label")]      # Q99 no human: not in the details
+    items, _ = W.parse_items(data)
+    hits = W.parse_results(found, back, items)
+    assert "Q99" not in hits["王一"]
     h = hits["袴田里见"]["Q11626638"]
     assert (h["en"], h["ja"], h["born"], h["died"]) == ("Satomi Hakamada", "袴田里見", ["1904-08-11"], ["1990-05-10"])
-    assert h["description"] == "Japanese politician"
-    kept = [x for x in hits["中岛健藏"].values() if W.keep_hit(x)]
+    assert h["description"] == "Japanese politician" and h["how"] == ["label", "alias"]
+    assert dict(h["cit"]) == {"Q17": "Japan", "Q188712": "Empire of Japan"}
+    kept = [x for x in hits["中岛健藏"].values() if W.keep_hit(x)[0]]
     assert [x["qid"] for x in kept] == ["Q1"] and kept[0]["born"] == ["1903"]
+    assert W.keep_hit(hits["中岛健藏"]["Q2"])[1] == "born after 1955"
     assert W.status(kept) == "match"
-    kept = [x for x in hits["王一"].values() if W.keep_hit(x)]      # no birth date: kept
-    assert W.status(kept) == "several" and hits["王一"]["Q4"]["born"] == ["1920-03"]
+    kept = [x for x in hits["王一"].values() if W.keep_hit(x)[0]]   # no birth date: kept; dead before 1950: not
+    assert [x["qid"] for x in kept] == ["Q3", "Q4"] and W.status(kept) == "several"
+    assert hits["王一"]["Q4"]["born"] == ["1920-03"]
+    assert W.keep_hit(hits["王一"]["Q5"])[1] == W.keep_hit(hits["王一"]["Q6"])[1] == "died before 1950"
     assert W.status([]) == "none"
+
+
+def test_citizenship():
+    h = W.new_hit("Q1")
+    h["cit"]["Q17"] = "Japan"
+    nations = {"prc": ["thread china"], "jp": ["tag polity:jp"]}
+    ok, why, said = W.keep_hit(h, nations)
+    assert ok and said == "agrees with prc (thread china); jp (tag polity:jp)"
+    ok, why, said = W.keep_hit(h, {"prc": ["thread china"], "us": ["thread china"]})
+    assert not ok and why == "citizenship" and said.startswith("differs from prc")
+    assert W.keep_hit(h, {"xx": ["thread x"]})[2] == "not compared: no item for xx"
+    assert W.keep_hit(h, {})[2] == "not compared: no nation"
+    assert W.keep_hit(W.new_hit("Q2"), nations)[2] == "not compared: no citizenship"
+
+
+def test_nations_of():
+    line = {"china-foreign": ["china-foreign", "china"], "china": ["china"], "communist-parties-abroad":
+            ["communist-parties-abroad"]}.get
+    e = {"thread": "china-foreign", "also": ["communist-parties-abroad"], "tags": ["polity:jp", "polity:un", "x:y"]}
+    got = W.nations_of(e, line, {"china": ["prc", "roc"], "communist-parties-abroad": []},
+                       {"communist-parties-abroad"}, {"un"})
+    assert dict(got) == {"prc": ["thread china"], "roc": ["thread china"], "jp": ["tag polity:jp"]}
+
+
+def test_wiki_items():
+    data = {"query": {"normalized": [{"from": "a_b", "to": "A b"}],
+                      "converted": [{"from": "袴田里见", "to": "袴田里見"}],
+                      "redirects": [{"from": "黑田寿男", "to": "黑田壽男"}],
+                      "pages": [{"title": "袴田里見", "pageprops": {"wikibase_item": "Q11626638"}},
+                                {"title": "黑田壽男", "pageprops": {"wikibase_item": "Q11179318"}},
+                                {"title": "无此人", "missing": True}, {"title": "A b"}]}}
+    got = W.wiki_items(data, ["袴田里见", "黑田寿男", "无此人", "a_b"])
+    assert got == {"袴田里见": ("Q11626638", "title"), "黑田寿男": ("Q11179318", "redirect")}
+
+
+def test_is_japanese():
+    d = {"nations": {}, "checks": ["Check: the Latin form."]}
+    assert W.is_japanese("ひらがな", d)
+    assert not W.is_japanese("袴田里见", d)
+    assert W.is_japanese("袴田里见", {"nations": {"jp": []}, "checks": []})
+    assert W.is_japanese("袴田里见", {"nations": {}, "checks": ["Check: the Japanese names."]})
+    assert not W.is_japanese("保罗·维尔纳", {"nations": {"jp": []}, "checks": []})
 
 
 def test_sparql():
     q = W.sparql(["袴田里见"])
-    assert q.count('"袴田里见"@') == len(W.LANGS) and "wdt:P31 wd:Q5" in q and "P569" in q
+    assert q.count('"袴田里见"@') == len(W.LANGS) and 'BIND("alias" AS ?how)' in q
+    q = W.sparql_items(["Q1", "Q2"])
+    assert "wd:Q1 wd:Q2" in q and "wdt:P31 wd:Q5" in q and "P569" in q and "P27" in q
