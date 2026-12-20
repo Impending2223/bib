@@ -44,7 +44,14 @@ STYLE
     heading the file knows takes the file's (a year across its parts); beside every counting link (STYLE 3); on a page
     with no entries of its own (an index), a heading holds the links under it. Unread: no mark, or a mark at another
     version. A count of none is not shown. One mark an entry, so a mark made on one page counts on all. Entries that
-    arrive after the page loads (the reader's months) are taken in as they come.
+    arrive after the page loads (the reader's months) are taken in as they come. A count is a link to the first
+    unread entry it counts, in its order (the owner, Dec. 16, 2026: "clicking the unread counts anywhere on any page
+    should navigate to the first relevant unread entry"): the entry on this page under the heading; else, for a link
+    to a person, a thread or a place, the entry on that page ('names-k.html#<key>~<id>', 'threads-cuba.html#t-<id>',
+    a split page's forwarding taking it on; on an index, a heading's count by the link under it that holds the entry);
+    else its permalink (e.html#<id>), which finds its calendar page. The
+    link is made again as the count changes. The panel's count is such a link too. The count keeps its class and
+    look, but takes the site's faint underline for links.
  5. The panel, "Read", in the visibility panel's markup and style (vispage.css; the CSS linked where the page has no
     panel of its own): the page's count ("Unread here: 1,204 of 3,310 entries; 12 changed."; on an index, the
     calendar's), "Export" (a file of the marks, read-marks-<date>.json) and "Import" (such a file: a mark taken where

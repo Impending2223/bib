@@ -219,5 +219,5 @@ These are acts that the pages date and the tree does not hold, or holds on anoth
 
 ## For the session
 
-- **June 6 and Nov. 10.** Two of the three `part_of` changes are in the patch, and the owner's word of tonight was applied to them: each sitting reports other speakers, so `part_of` stands. If the owner meant that a sitting with only one part entry is one entry, the merger drops `part_of` from `cal.1961-11-10.china-leadership-5`; June 6 has two parts. This default is recorded here and for `notes/minor-rulings.md`.
-- **Zhu De's June 6 speech** (`cal.1961-06-06.china-leadership-12`). It may be a third part of the June 6 plenary. Nothing I read places it there.
+- ~~**June 6 and Nov. 10.** Two of the three `part_of` changes are in the patch, and the owner's word of tonight was applied to them: each sitting reports other speakers, so `part_of` stands. If the owner meant that a sitting with only one part entry is one entry, the merger drops `part_of` from `cal.1961-11-10.china-leadership-5`; June 6 has two parts. This default is recorded here and for `notes/minor-rulings.md`.~~ (Dec. 18, merger: `part_of` stays on `cal.1961-11-10.china-leadership-5`; the parent reports other speakers and the part is about 190 words, past C7 [4eab]'s 100)
+- ~~**Zhu De's June 6 speech** (`cal.1961-06-06.china-leadership-12`). It may be a third part of the June 6 plenary. Nothing I read places it there.~~ (Dec. 18, merger: left as it is; the nianpu cite (III, 1806–1807) gives the day and the conference, not the plenary or the morning, so no third part)

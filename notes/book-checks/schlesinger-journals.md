@@ -341,3 +341,20 @@ Two Opus auditors, every op, the pages blind first. The reader's tables above st
 - 1967 (pp. 257–70): 8 of 14 ops wrong. Dropped as opinion with nothing done: Rockefeller on Svetlana Stalin, the SDS leaders, Kissinger and Lippmann at lunch (the page image reads Dec. 7, not Dec. 1), Goodwin on Johnson (Sunday, Dec. 3, not Nov. 26). The King Cole Bar talk is `cal.1967-11-29.robert-kennedy-2` (an edit of its `c`); McGovern's call a cite on `cal.1967-10-17.democratic-party`. Kept: McNamara's call (May 3, rewritten), the ADA board's vote (Sept. 23–24), Kennedy at Hickory Hill (Nov. 4–5). Added cites: `cal.1966-12-14.transition-and-staff` (Moyers, p. 257), `cal.1967-11.robert-kennedy` (C). Left: `cal.1967-09-25.democratic-party` wants "See [[cal.1967-09-23.democratic-party]]".
 - 1968–Jan. 1969 (pp. 273–306): 29 of 50 ops wrong (adds 25 of 33). Dropped as opinion, social or family (8): Moyers at Armstrong's, Jacqueline Kennedy at Vreeland's and on Edward Kennedy, Reuther at Penn Station, Ethel Kennedy on the biography, Kissinger's lunch story, Kissinger at Princeton, Moyers at the Algonquin. Folded into cites (5) and already in (2: the Kennedy–McCarthy meeting is `cal.1968-03-13.robert-kennedy`; Karr's telling is `cal.1968-04-03.elections-1968-7`). McNamara at Hickory Hill was the Feb. 2 call about *Meet the Press*: `cal.1968-02-02.press-and-broadcasting`. The breakfast-words variant (Mar. 15) dropped: the same sense. Added: `cal.1969-01.press-and-broadcasting` (Johnson's "traitors", by Christian) and eight cites.
 - Left for later: `cal.1968-02-16.elections-1968` still carries the *Journals*, 278, behind "To check" (read now); Rauh and Loeb on the ADA endorsement (May 24–25, p. 289), maybe an entry; the May 30 Central Valley train (p. 295) to be cited on Witcover's entry when it merges.
+
+## Dec. 19, 2026 (reader a, `inbox/2026-12-19-dec17-left-a.yaml`): p. 150 (PDF 168; printed = PDF minus 18)
+
+Read Dec. 19, 2026, from the Drive copy; scratch copy deleted. Cites held up (C30): `cal.1962-03-05.testing` (the dinner of Mar. 5; supports, now cited at 150); the Kennan entries of Mar. 31 (149-50): support; the Check on `cal.1962-03-31.yugoslavia` ("the rest of the talk, on p. 150, not read") settled. Entered: `cal.1962-03-03.transition-and-staff`, `cal.1962-03-05.program`, `cal.1962-03-07.program` and `-2`. Passed over (C32): none on 150. Leads (C33): none.
+
+## Reader dec17-left-b (Haiku), Dec. 19, 2026
+
+Card `w.schlesinger-journals`. Patch `inbox/2026-12-19-dec17-left-b.yaml`. Read Dec. 19, 2026.
+## The copy
+Drive copy (916 pp.), fetched by curl into a scratchpad directory and deleted after reading. **Printed page = PDF page − 18** (150 = PDF 168, checked by the page image).
+## Cites held up
+- March 1962: Kennedy's calls to Truman and Eisenhower, and the dinner with Kennedy, Jacqueline Kennedy and Lawford, are already in `cal.1962-03-05.testing`. The planned add was dropped as a duplicate.
+- The film screenings are entertainment with no political trace and are not entered (C10).
+- The Mar. 7 family remarks (on community nurseries and on the President's father and Teddy): no thread fits them; not entered.
+- The Mar. 3 weekend ("recuperating from my travels"): a unit of travel without a political act; not told (C10).
+## Leads
+- The family remarks may need a thread decision from the owner.

@@ -100,8 +100,8 @@ The held file waits for both merges. After `git log` shows "Merge 2026-12-10-cuh
 
 1. Moves every op in the held file into a new patch (for example `inbox/2026-12-11-cuhk-waiting-frus-7-after.yaml`). The held file's adds are claimed in the ledger under the patch name `2026-12-10-cuhk-waiting-frus-7-held`. Either keep that name or move the claims with `./bib ledger drop` and `./bib ledger add`.
 2. Places these two edits before the add-words, each with a base from `./bib show`:
-   - `cal.1962-11-14.europe-and-the-alliance-2`: an `edit` with `kind: correct` that removes the sentence "To check: doc. 153, 430–33, and the letters of Oct. 10–25 its source note names." and lists it in `settles:`. The add-words cover pp. 429–33, and this patch enters the letters.
-   - `cal.1962-11-14.europe-and-the-alliance-4`: the same for "To check: doc. 154, 442–43." The add-words cover pp. 441–43.
+   - `cal.1962-11-14.europe-and-the-alliance-2`: an `edit` with `kind: correct` that removes the sentence "To check: doc. 153, 430–33, and the letters of Oct. 10–25 its source note names." and lists it in `settles:`. The add-words cover pp. 429–33, and this patch enters the letters. (Done Dec. 17.)
+   - `cal.1962-11-14.europe-and-the-alliance-4`: the same for "To check: doc. 154, 442–43." The add-words cover pp. 441–43. (Done Dec. 17.)
 3. Runs `./bib patch-check` on the new patch until it shows 0 errors.
 
 The held ops, in short:

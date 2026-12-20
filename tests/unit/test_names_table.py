@@ -1,0 +1,124 @@
+"""The names table (tools/bib/nameforms.py; tools/names/table.py, apply.py; the owner, Dec. 16, 2026): readings by
+script, whether a Latin form reads a name's characters, true CJK names, the spelling skeleton, the register's rows
+changed in place, a line fixed outside quotations, and check's rule. On readings and rows written for each test."""
+import os
+import sys
+
+import pytest
+
+from bib import lives, nameforms as N
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
+                                "tools", "names"))
+import apply as A  # noqa: E402
+import table as T  # noqa: E402
+
+R = {  # char: mandarin, on, kun, hangul, viet
+    "毛": ("máo", "MOU", "KE", "모", "mao"), "泽": ("zé", "TAKU", "SAWA", "택", "trạch"),
+    "东": ("dōng", "TOU", "HIGASHI", "동", "đông"), "周": ("zhōu", "SHUU", "", "주", "chu"),
+    "恩": ("ēn", "ON", "", "은", "ân"), "来": ("lái", "RAI", "", "래", "lai"),
+    "金": ("jīn", "KIN", "KANE", "김 금", "kim"), "日": ("rì", "NICHI", "HI", "일", "nhật"),
+    "成": ("chéng", "SEI", "NARU", "성", "thành"), "张": ("zhāng", "CHOU", "", "장", "trương"),
+    "劲": ("jìn jìng", "KEI", "", "경", ""), "夫": ("fū", "FU", "", "부", "phu"),
+    "黄": ("huáng", "KOU", "", "황", "hoàng"), "国": ("guó", "KOKU", "", "국", "quốc"),
+    "越": ("yuè", "ETSU", "", "월", "việt"), "巴": ("bā", "HA", "", "파", "ba"),
+    "德": ("dé", "TOKU", "", "덕", "đức"), "尔": ("ěr", "JI", "", "이", "nhĩ"),
+    "孙": ("sūn", "SON", "", "손", "tôn"), "中": ("zhōng", "CHUU", "", "중", "trung"),
+    "山": ("shān", "SAN", "", "산", "sơn"), "托": ("tuō", "TAKU", "", "탁", "thác"),
+    "洛": ("luò", "RAKU", "", "락", "lạc"), "茨": ("cí", "SHI", "", "자", "từ"), "基": ("jī", "KI", "", "기", "cơ"),
+}
+
+
+@pytest.fixture(autouse=True)
+def readings(monkeypatch):
+    t = {c: {"mandarin": m.split(), "on": o.split(), "kun": k.split(), "hangul": h.split(), "viet": v.split(),
+             "trad": ""} for c, (m, o, k, h, v) in R.items()}
+    monkeypatch.setattr(N, "table_of_readings", lambda: t)
+    monkeypatch.setattr(N, "learned_viet", lambda: {})
+    monkeypatch.setattr(N, "transcribing", lambda: frozenset("巴德尔托洛茨基"))
+    N.syllables.cache_clear() if hasattr(N.syllables, "cache_clear") else None
+    monkeypatch.setattr(N, "syllables", lambda: frozenset(
+        {N.plain(N.toneless(x)) for v in t.values() for x in v["mandarin"]}
+        | {N.plain(N.wade_giles(N.toneless(x))) for v in t.values() for x in v["mandarin"]} | {"yat", "sen"}))
+    yield
+
+
+def test_readings_by_script():
+    r = N.readings("毛泽东")
+    assert r["pinyin"] == "Mao Zedong" and r["wade_giles"] == "Mao Tse-tung"
+    assert N.readings("周恩来")["wade_giles"] == "Chou En-lai"
+    assert N.mr("金日成") == "Kim Il-sŏng"
+    assert N.vietnamese("黄国越") == "Hoàng Quốc Việt"
+    assert N.pinyin("阿卜·杜勒") == ""                    # a dotted transcription has no reading
+
+
+def test_wade_giles_syllables():
+    assert [N.wade_giles(s) for s in ("zhou", "xiao", "qing", "zi", "shi", "ri", "guo", "jue", "ge")] == \
+        ["chou", "hsiao", "ch'ing", "tzu", "shih", "jih", "kuo", "chüeh", "ko"]
+
+
+def test_reads_as():
+    assert N.reads_as("毛泽东", "Mao Zedong") == "Pinyin"
+    assert N.reads_as("毛泽东", "Mao Tse-tung") == "Wade-Giles"
+    assert N.reads_as("张劲夫", "Zhang Jingfu") == "Pinyin"      # any reading of each character
+    assert N.reads_as("黄国越", "Hoàng Quốc Việt") == "Vietnamese"
+    assert N.reads_as("金日成", "Kim Il Sung") == "Korean"
+    assert N.reads_as("巴德尔", "Badr") == ""
+
+
+def test_true_cjk():
+    assert N.true_cjk("Mao Zedong", "毛泽东", "prc") == ("yes", "Pinyin")
+    assert N.true_cjk("X", "阿卜·杜勒", "prc")[0] == "no"                 # the name dot
+    assert N.true_cjk("Badr", "巴德尔", None)[0] == "no"                  # transcribing characters
+    assert N.true_cjk("Trotsky", "托洛茨基", None)[0] == "no"
+    assert N.true_cjk("Someone", "金日", "ussr")[0] == "no"               # a state not written in characters
+    assert N.true_cjk('"Anzhai Kuzhi"', "安斋库治", "jp")[0] == "yes"     # Japanese (ruling 77)
+    assert N.true_cjk("Sun Yat-sen", "孙中山", None)[0] == "?"           # for a reader
+
+
+def test_skeleton_and_latin():
+    assert {T.skeleton(w) for w in ("Qasim", "Qassim", "Kassem", "Kasim", "Kassim")} == {"kasim"}
+    assert T.skeleton("Deng") != T.skeleton("Dong")
+    assert T.latin_of("Qassim, Abdul Karim") == "Abdul Karim Qassim"
+    assert T.latin_of("Badr 巴德尔") == "Badr"
+    assert T.script_of("毛泽东") == "Han" and T.script_of("Хрущёв") == "Cyrillic"
+
+
+def test_fix_line_outside_quotes_and_italics():
+    fx = {"Qasim": "Qassim"}
+    c = 'Qasim to Zaitsev: "Qasim will not yield." *Qasim and Iraq*; Qasim\'s army.'
+    assert A.fix_line(c, fx) == 'Qassim to Zaitsev: "Qasim will not yield." *Qasim and Iraq*; Qassim\'s army.'
+    assert A.fix_line("Qasimov came.", fx) == "Qasimov came."          # a whole word only
+
+
+def test_line_problems(monkeypatch):
+    e = {"id": "cal.x", "c": "Qasim speaks; \"Qasim\" quoted.", "tags": ["name:qassim-abdul-karim"]}
+    out = list(N.line_problems(e, {"qassim-abdul-karim": {"Qasim": "Qassim"}}))
+    assert len(out) == 1 and "Qassim" in out[0]
+    e["tags"] = ["name:someone-else"]                                  # an untagged entry is not held
+    assert not list(N.line_problems(e, {"qassim-abdul-karim": {"Qasim": "Qassim"}}))
+
+
+def test_set_row_keeps_the_rest():
+    text = ("# head\nbadr: {name: Badr, chars: 巴德尔}\nan-pingsheng: {name: An Pingsheng, polity: prc}\n"
+            "fan-hong: {name: '\"Fan Hong\"', chars: 范鸿, polity: drv}\n")
+    t = A.set_row(text, "badr", drop_chars=True)
+    t = A.set_row(t, "an-pingsheng", chars="安平生")
+    t = A.set_row(t, "fan-hong", drop_row=True)
+    assert t == "# head\nbadr: {name: Badr}\nan-pingsheng: {name: An Pingsheng, chars: 安平生, polity: prc}\n"
+
+
+def test_replace_name_in_line_and_names_sentence():
+    e = {"c": 'Members: "Fan Hong" 范鸿 and others.', "n": "[[w.x]], 3. Names: Zhou Enlai, Fan Hong."}
+    assert A.replace_name(e, '"Fan Hong"', "Phạm Hồng")
+    assert e["c"] == "Members: Phạm Hồng 范鸿 and others."
+    assert e["n"] == "[[w.x]], 3. Names: Zhou Enlai, Phạm Hồng."
+
+
+def test_register_rule(monkeypatch):
+    rows = {"badr": {"name": "Badr", "chars": "巴德尔"}, "mao-zedong": {"name": "Mao Zedong", "chars": "毛泽东"},
+            "x": {"name": "X", "chars": "巴德尔"}, "x-2": {"name": "X", "chars": "托洛"}}
+    monkeypatch.setattr(lives, "register", lambda: rows)
+    monkeypatch.setattr(N, "fixes", lambda: {})
+    out = list(N.problems(None))
+    assert [m.split(":")[0] for _, m in out] == ["badr"]               # a second man's characters stay (x, x-2)

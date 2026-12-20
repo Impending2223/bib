@@ -1,6 +1,6 @@
 # The most-cited works we do not yet have
 
-One file, kept current: git holds the earlier versions. Made Dec. 5, 2026.
+One file, kept current: git holds the earlier versions. Made Dec. 5, 2026. Since Dec. 16, 2026, the CSV beside this note is rewritten by every build (`tools/bib/unprocured.py`; notes/guide/works.md), by a stricter reading of the records than the one below: a card's id is matched whole, so a later edition on hand no longer hides an earlier one cited (the *Zhu De nianpu* of 1986 is now first); and a book-check file holds only the book it is about, so a work it names in passing is no longer taken for held (Wang Li's *fansi lu* is now second). The table below is the list of Dec. 5.
 
 The owner, Dec. 5, 2026: "What are the most cited works we have yet to procure?"
 

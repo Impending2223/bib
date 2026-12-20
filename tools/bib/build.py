@@ -13,7 +13,7 @@ import os
 import re
 
 from . import calsplit, daybook, governors, legislatures, loose, maps, primaries, readmarks, specials, statefin, store, vispage
-from . import chron
+from . import chron, dayorder
 from . import permalink
 from . import conventions
 from . import oilworld
@@ -48,13 +48,24 @@ def attr(t):
 
 # ---------------------------------------------------------------- calendar helpers
 
+US_PREFIX = "U.S.: "
+
+
+def thread_label(s):
+    """A thread's own name as the site shows it: the stored 'U.S.: ' prefix (th.yaml; tools/threads/us_prefix.py)
+    is a mark for the data and is not shown (the owner, Dec. 16, 2026: "on the site, the tags should read
+    'defense,' 'economy,' etc., everywhere")."""
+    s = plain(str(s))
+    return s[len(US_PREFIX):] if s.startswith(US_PREFIX) else s
+
+
 def thread_name(lst, slug):
-    """A thread's name; a subthread's after its parent's ("Defense: McNamara to Clifford")."""
+    """A thread's name; a subthread's after its parent's ("Defense: McNamara to Clifford"). Without the 'U.S.: '."""
     t = lst.threads().get(slug)
     if not t:
         return slug
     par = t.get("parent")
-    return f"{thread_name(lst, par)}: {plain(t['s'])}" if par and par != slug else plain(t["s"])
+    return f"{thread_name(lst, par)}: {thread_label(t['s'])}" if par and par != slug else thread_label(t["s"])
 
 
 def entry_threads(lst, e):
@@ -275,6 +286,7 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
         if half and calsplit.cfg(lst):
             anchor = calsplit.thread_anchor(lst, slug, half)
     cjk_done = set()                    # a Names: person's characters: at their first on the page (cjk.py)
+    zh_done = set()                     # a Chinese paper's item, the paper: long at their first on the page (zhcite.py)
     cj = None
     if lst.kind == "calendar" and not is_thread:
         from . import cjk
@@ -311,21 +323,29 @@ def entry_html(series, lst, sec, e, text_html, extra_attrs="", extra_spans="", r
     if lst.kind == "calendar" and not is_thread and n:   # the unread records behind "To check:" (footnotes.py, STYLE 7)
         from . import footnotes
         n = footnotes.with_unread(series, e, n)
+    if lst.kind == "calendar" and not is_thread:   # "See" both ways for `follows:` (tools/bib/dayorder.py, STYLE 8)
+        n = dayorder.with_see(lst, e, n or "")
     n = year_qualified(series, n, year)
     fn_html = None
     printed = frozenset()               # the characters the block's full cites print (cjk.py, STYLE 3)
     if fns:                             # the footnotes, then the note's other sentences (footnotes.py, STYLE 1, 5)
         from . import cjk, works, footnotes
         bare = year_qualified(series, footnotes.SEP.join(fns[1]), year)    # the note's own characters as written
+        if lst.kind == "calendar":      # a Chinese paper's item or the paper cited again: the short form (zhcite.py)
+            from . import zhcite
+            bare = zhcite.page_form(series, e, bare, zh_done)
         joined = works.with_first_cites(series, e, bare)                   # (cjk.py, STYLE 4)
         printed = cjk.printed_by(bare, joined)
         fn_html = footnotes.notes_html(joined.split(footnotes.SEP), anchor, lambda t: text_html(t, "n"))
-        n = year_qualified(series, fns[2], year) if fns[2] else ""
+        n = year_qualified(series, dayorder.with_see(lst, e, fns[2] or ""), year)   # (dayorder.py, STYLE 8)
     if cj:                              # the Names: persons' characters, the line's quoted originals (cjk.py, STYLE 3, 7)
         from . import works
         bare = works.ordered(series, n) if n else ""
         printed |= cjk.printed_by(bare, works.with_first_cites(series, e, bare) if bare else "")
         n = cj.tail(n, printed)
+    if n and lst.kind == "calendar" and not is_thread:   # a Chinese paper's item cited again: short (zhcite.py)
+        from . import zhcite
+        n = zhcite.page_form(series, e, n, zh_done)
     if n and lst.kind == "calendar":    # a work's first citation in full (tools/bib/works.py, FIRST CITE)
         from . import works
         n = works.with_first_cites(series, e, works.ordered(series, n))
@@ -1041,7 +1061,10 @@ class Linker:
                 if scanned:
                     x = self.find_person(tok, scanned[0][2], [c for _, _, k, c in scanned if c], tags)
                     u = self.name_url(x, tok) if x else None
-            out.append((f"[[§nmx:{u}|{tok}]]" if u else f"[[§nm:{x['id']}|{tok}]]" if x and internal else tok) + cjs_)
+            # the characters inside the link, with the name (the owner, Dec. 16, 2026: "link and underline both
+            # transliteration and CJK in Names: links")
+            out.append(f"[[§nmx:{u}|{tok}{cjs_}]]" if u else f"[[§nm:{x['id']}|{tok}{cjs_}]]" if x and internal
+                       else tok + cjs_)
         return head + ", ".join(out) + tail
 
     def name_url(self, x, tok=None):
@@ -1346,10 +1369,12 @@ def write_calendar(series, lst, linker, held, routed):
         for a in set(calsplit.ID.findall(page)):
             seen[a] = None if a in seen else half - 1
     calsplit.REAL.update({a: h for a, h in seen.items() if h is not None})
-    for half, name, path, page in held:
+    firsts = {f"{name}.html": contents.tops(page) for half, name, path, page in held}   # the pages' first year, month
+    for half, name, path, page in held:                                                 # and day (contents STYLE 9)
         calsplit.CUR.update(half=half, mode="list")
         page = contents.fill(page, lst, half)
         page = routed(page, half)
+        page = contents.to_top(page, firsts, f"{name}.html")
         readmarks.scan(page, half)              # its entries and headings, for the read marks' file (readmarks.py)
         page = lazydays.split(page, name, OUT)   # the days' blocks, a file a month (tools/bib/lazydays.py)
         smart.write(path, page)
@@ -1358,6 +1383,7 @@ def write_calendar(series, lst, linker, held, routed):
     calsplit.CUR.update(half=0, mode="list")
     page = build_list(series, lst.key, linker, 0)
     page = contents.fill(page, lst, 0)
+    page = contents.to_top(page, firsts, f"{lst.key}.html")
     # no register of the standing conditions on the index (the owner, Nov. 18, 2026: standing.py, STYLE 2)
     page = page.replace("</head>", calsplit.STYLE + "\n</head>", 1)
     page = page.replace("</body>", calsplit.forward_script(lst, fwd, lst.key) + "\n</body>", 1)

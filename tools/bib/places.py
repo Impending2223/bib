@@ -15,7 +15,12 @@ STYLE
  5. A place renamed in the span: `names:` on its row, each `{name, from, until}` (ISO dates, either open), the name
     the dateline prints for an entry of that date; `name` otherwise (Cape Kennedy, Nov. 29, 1963-Oct. 9, 1973).
  6. `check`: every place key resolves; a list is not empty; every row has a name and a zone the zone database knows;
-    no key or alias twice.
+    no key or alias twice; a row's `region` names a row `kind: region`.
+ 7. Regions (the owner, Dec. 16, 2026: "populate and tag subnational regions in West Germany, East Germany, India";
+    "add and tag the defunct DRV region "Viet Bac""): a row `kind: region` (a Land, a Bezirk, a State of India, Viet
+    Bac) with its `in`; a place in one carries `region:` its key, or a list of {key, from, until} where it changed in
+    the span (Bombay: Bombay State, then Maharashtra). The "Places:" line pairs a place with its region
+    (placepages.py, STYLE 12). tools/places/about.py adds the rows it knows (REGIONS).
 """
 import os
 import re
@@ -97,6 +102,11 @@ def problems(series):
             if k in seen:
                 out.append(("sources/places.yaml", f"{k}: twice (rows {seen[k]} and {r.get('key')})"))
             seen[k] = r.get("key")
+    for r in rows:
+        for g in store.as_list(r.get("region")):
+            g = g.get("key") if isinstance(g, dict) else g
+            if (get(g) or {}).get("kind") != "region":
+                out.append(("sources/places.yaml", f"{r.get('key')}: region {g!r} is no row `kind: region`"))
     lst = series.lists.get("cal")
     if lst:
         for _, e in lst.entries():
@@ -123,7 +133,8 @@ def add_row(body, save=True):
     """A place-key op's row added (or, `fix: true`, its name and zone set on the row the key names). Returns an
     error or None."""
     global GEN
-    row = {k: body[k] for k in ("key", "name", "names", "zone", "st", "in", "kind", "aliases") if body.get(k) not in (None, "")}
+    row = {k: body[k] for k in ("key", "name", "names", "zone", "st", "in", "kind", "aliases", "region")
+           if body.get(k) not in (None, "")}
     if "in" in row:                         # a polity by its old id is written with its new one (ruling 67)
         from . import vis
         row["in"] = [vis.canon(p) for p in row["in"]] if isinstance(row["in"], list) else vis.canon(row["in"])

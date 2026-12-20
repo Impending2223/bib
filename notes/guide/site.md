@@ -31,6 +31,11 @@ Decisions on the site's layout the owner approved, and the code that carries the
 - A parent with no entries of its own has a page with its statement and its subthreads only. It has no map. The calendar's index gives it no "All entries" link.
 - An old link to an entry or a day that a thread's page no longer lists goes to the calendar: the entry by its permalink, the day to `cal.html`. Code: `threads.py` STYLE 10.
 
+## The calendar's contents
+
+- A link in the calendar's contents (the grid of years, months and days on each calendar page, the index and the Outline drawer) to the year, month or day that comes first on its page goes to the top of that page, with no anchor. A link to any other year, month or day goes to its heading (the owner, Dec. 16, 2026). The README's links to the calendar's pages already go to each page's top. Code: `tools/bib/contents.py` STYLE 9, `tops()`, `to_top()`.
+- Not changed: the top bar's breadcrumb still sends a year to its first entry and a month to its heading, even where that year or month comes first on the page (the owner's ruling of Nov. 18, 2026, on the top bar's year). The owner's words of Dec. 16 speak of links "from a navigation tool", and the breadcrumb is one. Whether it should also go to the page's top is a question for the owner (`work/questions.md`).
+
 ## Read marks and the permalink
 
 - Only calendar entries carry a read mark. Code: `tools/bib/readmarks.py` (STYLE), `readmarks.js`, `readmarks.css`.
@@ -38,6 +43,7 @@ Decisions on the site's layout the owner approved, and the code that carries the
 - An entry is marked read after 2 seconds on screen with six tenths of it, or half the screen, showing. It is also marked read when it leaves the screen at the top after a second on it. There is nothing to click and there are no bulk marks.
 - An entry the reader marks unread by hand stays unread until the page is left.
 - A count of none is not shown. A count is the number alone. Its tooltip reads, for example, "12 unread, 3 changed since read".
+- A count is a link to the first unread entry it counts: the month's first unread entry, the day's, the person's, the thread's (the owner, Dec. 16, 2026). It goes to the entry on the same page where it is there, else to the entry on the page of the person, thread or place the count stands beside, else to the entry's permalink. The count in the "Read" panel is such a link too. Code: `readmarks.js`, `target()`.
 - No counts appear in the contents' grid of years and months. The grid of days keeps its counts.
 - On import, a mark is taken where this browser has none for the entry, or where the mark is the entry's current version.
 - The permalink box is full (■) while an entry is unread and empty (□) once it is read. Code: `readmarks.js`; the box itself is `tools/bib/permalink.py`.

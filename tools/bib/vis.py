@@ -19,6 +19,9 @@ STYLE
     no row covers takes the whole entry's witnesses, unmapped. "Made public:" (the note's sentence for a private act)
     is a witness of every unit: its items' dates and series; an item "in China, ..." (LOCAL_NAMES; R27, a Red Guard
     printing) is a local witness, public in that polity only (its P and A), and "elsewhere, ..." an ordinary one.
+    Where the map ties an item to parts (a "Made public" row, claims.py STYLE 10), it is a witness of those parts'
+    units only (and of the one claim `all` of an unmapped entry); an item no row names stays every unit's. Items
+    are split at semicolons outside parentheses and brackets, so a parenthesis holding a semicolon stays whole.
  2. A witness (a row's source) is classified by the registry: a card by `works` (its kind, country, year; a periodical
     card by its series), a link by the first series whose `url` its address holds, an item without a link by the first
     whose `text` it names, a registered witness (`via` rows; sources/witnesses/) by its kind, its agents and its copies
@@ -650,46 +653,45 @@ def local_polity(name):
 
 def made_public(e, event, addressed):
     """The witnesses the note's "Made public:" sentence names (STYLE 1): each item's series and date; an item "in
-    China, ..." a local witness (pub that polity, `local`: it makes the act public there only)."""
-    from .claims import note_parts
+    China, ..." a local witness (pub that polity, `local`: it makes the act public there only). Each carries `units`,
+    the letters of the units it stands for where the map ties it to parts (claims.py, STYLE 10), else None (all)."""
+    from .claims import public_items, public_units
     out = []
-    for s in note_parts(e.get("n"))[1]:
-        if not s.startswith("Made public"):
+    its = public_items(e.get("n"))
+    for (_, _, it), units in zip(its, public_units(e)):
+        m = LOCAL_RX.match(it)
+        local = local_polity(m.group(1)) if m else None
+        if local:
+            it = it[m.end():]
+        else:
+            it = ELSEWHERE_RX.sub("", it)
+        lk = LINK.search(it)
+        ser = (series_for_url(lk.group(2)) if lk else None) or series_for_text(it)
+        card = re.search(r"\[\[(w\.[^\]|]+)", it)
+        ds = [d for d in dates_in(it)]
+        ys = YEAR_PAREN.findall(it) or re.findall(r"\b((?:19|20)\d\d)\b", it)
+        public = ds[0] if ds else (f"{ys[-1]}-01-01" if ys else "?")
+        if ser and ser.get("dated") == "volume" and not ys:
+            y = frus_year(frus_volume(it))
+            public = f"{y}-01-01" if y else "?"
+        if ser:
+            pub = ser.get("polity") if ser.get("polity") not in ("parties",) else None
+            kind = ser.get("kind")
+        elif card:
+            row = registry()["works"].get(card.group(1)) or {}
+            pub, kind = row.get("country") or "?", row.get("kind") or "scholarship"
+        else:
+            pub, kind = "?", "made public"
+        if local:
+            pub = local
+        if public == "?" and kind == "made public":
             continue
-        body = re.sub(r"^Made public[^:]*:\s*", "", s).rstrip(".")
-        for it in re.split(r";\s+", body):
-            m = LOCAL_RX.match(it)
-            local = local_polity(m.group(1)) if m else None
-            if local:
-                it = it[m.end():]
-            else:
-                it = ELSEWHERE_RX.sub("", it)
-            lk = LINK.search(it)
-            ser = (series_for_url(lk.group(2)) if lk else None) or series_for_text(it)
-            card = re.search(r"\[\[(w\.[^\]|]+)", it)
-            ds = [d for d in dates_in(it)]
-            ys = YEAR_PAREN.findall(it) or re.findall(r"\b((?:19|20)\d\d)\b", it)
-            public = ds[0] if ds else (f"{ys[-1]}-01-01" if ys else "?")
-            if ser and ser.get("dated") == "volume" and not ys:
-                y = frus_year(frus_volume(it))
-                public = f"{y}-01-01" if y else "?"
-            if ser:
-                pub = ser.get("polity") if ser.get("polity") not in ("parties",) else None
-                kind = ser.get("kind")
-            elif card:
-                row = registry()["works"].get(card.group(1)) or {}
-                pub, kind = row.get("country") or "?", row.get("kind") or "scholarship"
-            else:
-                pub, kind = "?", "made public"
-            if local:
-                pub = local
-            if public == "?" and kind == "made public":
-                continue
-            w = W("Made public: " + (f"in {m.group(1)}, " if local else "") + it.strip()[:60],
-                  kind if kind != "archive" else "press", pub, public, basis="made public")
-            if local:
-                w["local"] = True
-            out.append(w)
+        w = W("Made public: " + (f"in {m.group(1)}, " if local else "") + it.strip()[:60],
+              kind if kind != "archive" else "press", pub, public, basis="made public")
+        if local:
+            w["local"] = True
+        w["units"] = units
+        out.append(w)
     return out
 
 
@@ -942,7 +944,8 @@ def compute(series, lst, e):
                 if k not in wcache:
                     wcache[k] = witness_for_row(series, e, r, date, addr)
                 rws.append(wcache[k])
-        for w in rws + mp:
+        mine = [w for w in mp if w["units"] is None or cl["unit"] == "all" or cl["unit"] in w["units"]]
+        for w in rws + mine:                             # "Made public:" by part: only its units' (claims STYLE 10)
             if w["label"] not in seen:
                 seen.add(w["label"])
                 ws.append(w)

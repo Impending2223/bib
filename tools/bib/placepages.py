@@ -19,11 +19,10 @@ STYLE
  2. Which entries a page holds (every calendar entry with a `when`, a subentry too):
     a nation's: those that took place there (a `place:` key whose gazetteer row is `in` the nation, or has a State's
     `st` for the United States) and those that concern it (the visibility register's address, vis.address: the
-    polities of the entry's name, place, State, city, province and `polity:` tags; where its tags give none, its
-    threads', but only where it has no place of its own; and the nations of the places its line names). The owner,
-    Nov. 28, 2026, of a Polish trial listed under the United States, France, Germany and the United Kingdom: "What's
-    going on with the places line here?" (owner-rulings 101). Each line marked which in its rubric, before the
-    threads: "In Laos", "About Laos" (MARK).
+    polities of the entry's name, place, State, city, province and `polity:` tags; and the nations its line names
+    and the nations of the places it names, its `a:` tags, STYLE 11). A thread's nations are not taken (the owner,
+    Dec. 16, 2026, of the "Places:" line: "A number of them seem to be backfilled from the thread nations"). Each
+    line marked which in its rubric, before the threads: "In Laos" (the place field), "About Laos" (MARK).
     a State's: those that took place in it (a `place:` row whose `st` is the State's) and those tagged for it: its
     `state:` tag (its postal code, or its gazetteer key), or the `city:` or `place:` tag of a place in it.
     a province's: those that took place in it (a `place:` key the map of China puts in the province: cnmap.placed's
@@ -51,15 +50,21 @@ STYLE
     SCRIPT). The clock's city, given where the entry has no place, is not linked: it is not a place of record.
  7. "Places:" (the same ruling): in every calendar entry's citation block, just before "Names:" (else at its end), a
     sentence written by the build, never stored: the cities, provinces, States and nations with a page that the
-    entry took place in or concerns (STYLE 2), in that order, the smallest first (the owner, Nov. 27, 2026: "New York
-    City, New York, United States"; each tier by name, the nations as the register lists them), each linked to its
-    page as the names are. A city that bears a State's name in the line is "New York City". Some go by a short name
-    there, their pages keeping the full one (LINE_NAME; the owner, Nov. 27, 2026): South Vietnam, North Vietnam, South Korea, North Korea, and D.C.
-    for Washington, which the line sorts among the States, the federal district being of their rank (LINE_AS; the
-    owner, the same day: "Shouldn't it be 'D.C., Washington' by the logic of the alphabetical sort?"). A place of the
-    United Kingdom is listed by its part, the gazetteer row's `part` (Great Britain,
-    Northern Ireland, a territory abroad), in place of "United Kingdom" and linked to its page; a part that is itself
-    a place listed (Hong Kong) is not written twice (the owner, the same day: "For now, just 'Hong Kong' seems best").
+    entry took place in or concerns (STYLE 2), in bundles, a nation's each, the smallest first, a semicolon between
+    (the owner, Dec. 16, 2026: "Albany, Buffalo, New York City, New York, United States; Vienna, Austria"): in a
+    bundle each region (a State, a province, a region: STYLE 12) after its cities, then the cities of no region
+    listed, then the nation; each tier by name; the bundles of the nations the entry took place in first, then as the
+    register lists them (_bundles). Each linked to its page as the names are; a place with no page in plain text.
+    A city that bears a State's name in the line is "New York City"; a town's State's abbreviation goes where its
+    State follows in the bundle ("Hyannis, Massachusetts": _bare). Some go by a short name there, their pages
+    keeping the full one (LINE_NAME; the owner, Nov. 27, 2026): South Vietnam, North Vietnam, South Korea, North
+    Korea; Mainland for China and Taiwan for the Republic of China, Egypt for the United Arab Republic (the owner,
+    Dec. 16, 2026: "Just the places line"); and D.C. for Washington, which the line sorts among the States, the
+    federal district being of their rank (LINE_AS; the owner, Nov. 27: "Shouldn't it be 'D.C., Washington' by the
+    logic of the alphabetical sort?"). A place of the United Kingdom is listed by its part, the gazetteer row's
+    `part` (Great Britain, Northern Ireland, a territory abroad), in place of "United Kingdom" and linked to its page;
+    a part that is itself a place listed (Hong Kong) is not written twice (the owner, the same day: "For now, just
+    'Hong Kong' seems best").
  8. The place tags held to the entry (the owner, Nov. 26, 2026, 9:36 p.m.: "What would minimize error at least
     cost?"; ruling 67; notes/proposals/place-pages.md, "The States' tags"), in `./bib check` (check.entry_problems):
     an error, a tag that names nothing (tag_errors): `state:` not a postal code of the States or D.C. in lower case
@@ -83,13 +88,20 @@ STYLE
     tag or a row names it (vis.canon; a patch's `polity:cuba` is `polity:cu`), its words still support its tag
     (nation_words), a city that bears it is still the nation's (Singapore: STYLE 1), and its page's old address
     (`places-cuba.html`) is a page that forwards to the new one (`places-cu.html`), the anchor kept (moved).
-11. The places a line names (ruling 88; the owner, Nov. 28, 2026: "can we do this programmatically? ... it certainly
-    shouldn't take 100 million readers given that it's already had 100 million readers"): every gazetteer place an
-    entry's `c` names, as whole words, the longest name first, titles and links not read (named_places), is a place
-    the entry concerns, beside its place field and its tags, with no cap; a name that is also a person's the
-    calendar tags (NAMED_PEOPLE) or shorter than four letters is left to a stored tag. A place with no page of its
-    own (a city of fewer than CITY_MIN entries, a province of Vietnam) is written in the "Places:" sentence as plain
-    text in its tier (STYLE 7; _no_page), whether the line, the place field or a tag gives it.
+11. The places a line names (ruling 88; the owner, Dec. 16, 2026: "A separate hidden tag"): the entry's `a:place:`
+    and `a:polity:` tags, which tools/places/about.py writes from its `c` (tools/bib/about.py, its STYLE: the
+    gazetteer's places and the nations a line names, the exempt names left to an eye); each a place the entry
+    concerns, beside its place field and its tags, with no cap. The build reads the tags, not the line: an entry
+    merged since the script last ran has none until it runs again. named_places, the line's gazetteer places, is kept
+    for the scripts that read lines. A place with no page of its own (a city of fewer than CITY_MIN entries, a
+    province of Vietnam, a region) is written in the "Places:" sentence as plain text in its tier (STYLE 7;
+    _no_page), whether the line, the place field or a tag gives it.
+12. Regions and unions (the owner, Dec. 16, 2026). A place's region (regions_of): its province of China (the map's
+    unit), its gazetteer `region:` (a Land, a Bezirk, a State of India, Viet Bac: places.py, STYLE 7), its province
+    of Vietnam (the map of Indochina's, where it is no city of that name). A region is of the province tier, and is in
+    the entry beside its place. A member of a union in the union's span is a region of the union's nation in the
+    line (UNION: Syria under Egypt, Feb. 22, 1958-Sept. 28, 1961, "Damascus, Syria, Egypt"); a gazetteer row `in`
+    both is the member's alone outside the span (_row_polities).
 """
 import datetime
 import html
@@ -148,6 +160,8 @@ LINE_NAME = {                           # the "Places:" line's short names (the 
     ("nation", "rok"): "South Korea", ("nation", "dprk"): "North Korea",
     ("nation", "de"): "West Germany", ("nation", "ddr"): "East Germany",   # the owner, Nov. 28, 2026: "Shouldn't its short title be West Germany?"
     ("city", "washington"): "D.C.",
+    ("nation", "prc"): "Mainland", ("nation", "roc"): "Taiwan",           # the owner, Dec. 16, 2026: "Just the places line"
+    ("nation", "uar"): "Egypt",                                            # the owner, the same day
 }
 
 
@@ -180,11 +194,15 @@ def provinces():
     return {u["id"]: u["name"] for u in cnmap.units().values() if u.get("c") == "prc"}
 
 
-def _row_polities(row):
-    """A gazetteer row's nations: its `in`, folded; a U.S. place (`st`) the United States's."""
+def _row_polities(row, date=None):
+    """A gazetteer row's nations: its `in`, folded; a U.S. place (`st`) the United States's. On a date, a row of a
+    union and its member is the member's alone outside the union's span (Damascus after Sept. 28, 1961: UNION)."""
     if row.get("st"):
         return ["us"]
-    return [q for p in store.as_list(row.get("in")) if p and p != "?" for q in _fold(str(p))]
+    ps = [q for p in store.as_list(row.get("in")) if p and p != "?" for q in _fold(str(p))]
+    if date:
+        ps = [p for p in ps if not any(UNION.get(o, (None,))[0] == p and not in_union(o, date) for o in ps)]
+    return ps
 
 
 def tag_row(tag):
@@ -283,7 +301,8 @@ def named_places(text):
 
 def where(series, lst, e):
     """What an entry is in (STYLE 2): {"there": {kind: set of slugs}, "tagged": {kind: set of slugs}}, kind one of
-    nation, state, province, city; a nation's "tagged" its concern by the register."""
+    nation, state, province, city; a nation's "tagged" its concern by the register and the line's `a:` tags. The
+    province tier holds the regions too (STYLE 12)."""
     from . import cnmap, places, vis
     there = {k: set() for k, _ in KINDS}
     tagged = {k: set() for k, _ in KINDS}
@@ -292,18 +311,25 @@ def where(series, lst, e):
     st_keys = {str(r["key"]): c for c, r in codes.items()}
     prov = provinces()
     G = cnmap.gazetteer()
+    date = vis.iso(e.get("date")) or "1960-01-01"
+
+    def put(into, r, city=True):
+        """A row's place, State and region into one side (there or tagged)."""
+        if str(r.get("st") or "").upper() in codes:
+            into["state"].add(str(r["st"]).upper())
+        into["province"] |= regions_of(r, date, prov, G)
+        if r.get("kind") == "region":
+            into["province"].add(str(r["key"]))
+        elif city and r.get("kind") != "state":
+            into["city"].add(r["key"])
+
     for k in places.keys(e):
         r = places.get(k)
         if r is None:
             continue
-        there["nation"] |= set(_row_polities(r))
-        if str(r.get("st") or "").upper() in codes:
-            there["state"].add(str(r["st"]).upper())
-        p = G.get(r["key"])
-        if p and p.get("unit") in prov:
-            there["province"].add(p["unit"])
-        if r.get("kind") != "state":
-            there["city"].add(r["key"])
+        there["nation"] |= set(_row_polities(r, date))
+        put(there, r)
+    named, named_nations = set(), set()                          # the places the line names (STYLE 11): its a: tags
     for g in e.get("tags") or []:
         g = str(g)
         ns, _, k = g.partition(":")
@@ -314,37 +340,78 @@ def where(series, lst, e):
         elif ns in ("city", "place"):
             r = tag_row(g)
             if r is not None:
-                tagged["city"].add(r["key"])
-                if str(r.get("st") or "").upper() in codes:
-                    tagged["state"].add(str(r["st"]).upper())
+                put(tagged, r)
         elif ns == "province" and (k in prov or k in _vn_units()):   # a province of Vietnam has no page (STYLE 7)
             tagged["province"].add(k)
-    tagged["province"] |= named_provinces(e.get("c") or "")      # the line names it (the owner, Nov. 27, 2026)
-    named = set()
-    for _, k in named_places(e.get("c") or ""):                  # the places the line names (STYLE 11; ruling 88)
-        r = places.get(k)
-        if r is None:
-            continue
-        p = G.get(r["key"])
-        if p and p.get("unit") in prov:
-            tagged["province"].add(p["unit"])
-            if p.get("area"):                                    # a province named as a place: the province
+        elif g.startswith("a:place:"):
+            r = places.get(g[8:])
+            if r is None:
                 continue
-        named.add(r["key"])
-        if str(r.get("st") or "").upper() in codes:
-            tagged["state"].add(str(r["st"]).upper())
+            named_nations |= set(_row_polities(r, date))
+            p = G.get(r["key"])
+            if p and p.get("area") and p.get("unit") in prov:  # a province named as a place: the province
+                tagged["province"].add(p["unit"])
+                continue
+            put(tagged, r, city=False)
+            if r.get("kind") not in ("state", "region"):
+                named.add(r["key"])
+        elif g.startswith("a:polity:"):
+            named_nations |= set(_fold(g[9:]))
     tagged["city"] |= named
-    named_nations = set()                                        # the nations of the places the line names
-    for k in named:
-        r = places.get(k)
-        if r is not None:
-            named_nations |= set(_row_polities(r))
-    date = vis.iso(e.get("date")) or "1960-01-01"
     addr, _, _, basis = vis.address(lst, e, None, date)
-    if basis == "thread":
-        addr = [] if (there["nation"] or named_nations) else lent(lst, e)   # a place of its own says where it is (STYLE 2)
+    if basis == "thread":           # a thread's nations are no place of the entry's (the owner, Dec. 16, 2026: "A
+        addr = []                   # number of them seem to be backfilled from the thread nations")
     tagged["nation"] = {q for p in addr if not vis.is_org(p) for q in _fold(p)} | named_nations
     return {"there": there, "tagged": tagged, "named": named}
+
+
+# Syria a part of the United Arab Republic, Egypt's union, Feb. 22, 1958-Sept. 28, 1961 (STYLE 12; the owner, Dec. 16,
+# 2026: "Syria is taken as a child to the parent Egypt for the duration of the union"): the member, its union, the span.
+UNION = {"sy": ("uar", "1958-02-22", "1961-09-28")}
+
+
+def in_union(p, date):
+    """The union a polity is a member of on a date, or None (UNION)."""
+    u = UNION.get(p)
+    return u[0] if u and u[1] <= str(date or "")[:10] < u[2] else None
+
+
+def region_of(r, date=None):
+    """A gazetteer row's region (its `region:`: a key, or a list of {key, from, until}, ISO dates, either open), the
+    region's gazetteer key on that date, or None (STYLE 12)."""
+    v = r.get("region")
+    if not v:
+        return None
+    if not isinstance(v, list):
+        return str(v)
+    d = str(date or "")[:10]
+    for x in v:
+        if isinstance(x, dict) and (not d or ((not x.get("from") or d >= str(x["from"]))
+                                              and (not x.get("until") or d <= str(x["until"])))):
+            return str(x.get("key"))
+    return None
+
+
+def regions_of(r, date, prov=None, G=None):
+    """The province-tier places a row lies in (STYLE 12): its province of China (the map's unit; a province's own row,
+    the province), its region (region_of), its province of Vietnam (the map of Indochina's unit, where it is no city of
+    the same name)."""
+    from . import cnmap, vnmap
+    prov = provinces() if prov is None else prov
+    G = cnmap.gazetteer() if G is None else G
+    out = set()
+    p = G.get(r["key"])
+    if p and p.get("unit") in prov:
+        out.add(p["unit"])
+    rg = region_of(r, date)
+    if rg:
+        out.add(rg)
+    v = vnmap.gazetteer().get(r["key"])
+    vu = _vn_units()
+    if v and v.get("province") in vu and v["province"] != r["key"] and \
+            store.fold(vu[v["province"]]) != store.fold(str(r.get("name") or "")):
+        out.add(v["province"])
+    return out
 
 
 def _vn_units():
@@ -353,28 +420,6 @@ def _vn_units():
         from . import vnmap
         _C["vn-units"] = {k: str(u.get("name") or k) for k, u in vnmap.units().items()}
     return _C["vn-units"]
-
-
-def lent(lst, e):
-    """The nations an entry's threads lend it (STYLE 2): each thread's register row, or its nearest ancestor's, as
-    vis.thread_polities finds it; a row marked `region: true` (Europe and the Alliance, Comecon, Latin America ...)
-    lends none, nor does a subthread with no row of its own under it. The owner, Nov. 28, 2026: "They're just regional
-    groupings, not 'matters that concern all member nations.'" (owner-rulings 102)."""
-    from . import vis
-    T = vis.polities()["threads"]
-    out = []
-    for slug in [e.get("thread")] + store.as_list(e.get("also")):
-        for s in (lst.thread_line(slug) if lst is not None else [slug]):
-            v = T.get(s)
-            if v is None:
-                continue
-            if isinstance(v, dict) and v.get("region"):
-                break
-            pol = v.get("polities") if isinstance(v, dict) else v
-            if pol:
-                out += [p for p in store.as_list(pol) if p != "?" and not vis.is_org(p)]
-                break
-    return out
 
 
 def gather(series):
@@ -494,10 +539,10 @@ def _what(pl, n, whole, n_there):
     here = "" if whole else " here"
     if k == "nation":
         why = (f"those that took place in {name}, marked <i>In {name}</i>, and those that concern it by its people, "
-               f"its places or its threads, marked <i>About {name}</i>")
+               f"its tags or the places its line names, marked <i>About {name}</i>")
         if whole:
             why = (f"{n_there:,} that took place in {name}, marked <i>In {name}</i>, and {n - n_there:,} that concern "
-                   f"it by its people, its places or its threads, marked <i>About {name}</i>")
+                   f"it by its people, its tags or the places its line names, marked <i>About {name}</i>")
     elif k == "state":
         why = f"those that took place in {name} and those that carry its tag or the tag of a city in it"
     elif k == "province":
@@ -659,8 +704,8 @@ def index_section(series):
         return []
     out = ['<h2 id="places" data-short="Places" data-crumb="Places">Places</h2>',
            '<p class="logic">A page a place, built from the entries: a nation\'s holds the entries that took place '
-           "there and those that concern it by its people, its places or its threads, each marked which; a State's, "
-           "a province's or a city's, those that took place there and those that carry its tag. A province is as it "
+           "there and those that concern it by its people, its tags or the places its line names, each marked which; "
+           "a State's, a province's or a city's, those that took place there and those that carry its tag. A province is as it "
            f"was in 1966; a city has a page where it has {CITY_MIN} entries or more. Each page is laid out as a "
            "thread's, and a large one is in parts by date.</p>"]
     from . import readmarks
@@ -744,10 +789,9 @@ def dateline_link(e, place, series=None):
 
 def line(e, series=None):
     """STYLE 7: the "Places:" sentence of an entry's citation block, as HTML, or "": the places with a page the entry
-    took place in or concerns (its cities, provinces, States, nations, in that order: "New York City, New York, United
-    States"), each linked to its page. A city named as a State of the line is written "New York City" (the owner,
-    Nov. 27, 2026: "could we change the settlement of the 'New York, New York' question from 'New York State, New
-    York' to 'New York, New York City'? ... could we reverse the default sort of the tiers?")."""
+    took place in or concerns, in bundles, a nation's each, the smallest first, a semicolon between ("Albany, Buffalo,
+    New York City, New York, United States; Vienna, Austria"), each linked to its page. A city named as a State of
+    the line is written "New York City" (the owner, Nov. 27, 2026)."""
     series = _series(series)
     if series is None or "when" not in e:
         return ""
@@ -759,29 +803,52 @@ def line(e, series=None):
         _C.update(pos_of=got, pos={k: i for i, k in enumerate(got)})
     pos = _C["pos"]                     # the index's order: the nations as the register lists them, the rest by name
     keys = {(kind, slug) for kind, _ in KINDS for slug in w["there"][kind] | w["tagged"][kind] if (kind, slug) in pos}
-    plain = _no_page(w, got, keys)                                    # a place with no page: its name, not linked
+    plain = _no_page(w, got, keys, e.get("date"))                     # a place with no page: its name, not linked
     here = {("nation", s) for s in w["there"]["nation"]}              # the nations it took place in, before the others
     allp = {**plain, **{k: got[k] for k in keys}}
-    out = [allp[k] for k in sorted(allp, key=lambda k: _line_order(k, allp[k], pos, k in here))]
-    if not out:
+    bundles = _bundles(allp, got, pos, here, str(e.get("date") or "")[:10])
+    if not bundles:
         return ""
-    shown = [(pl, LINE_NAME.get((pl["kind"], pl["slug"]), pl["name"])) for pl in out]
-    states = {n for pl, n in shown if pl["kind"] == "state"}        # beside the State of New York, "New York City"
+    shown = [[(pl, LINE_NAME.get((pl["kind"], pl["slug"]), pl["name"])) for pl in b] for b in bundles]
+    states = {n for b in shown for pl, n in b if pl["kind"] == "state"}   # beside the State of New York, "New York City"
     uk = _uk_parts(e)
     if uk:                              # the United Kingdom by its parts (the owner, Nov. 27, 2026)
-        listed = {n for _, n in shown}
-        shown = [x for pl, n in shown for x in ([(pl, p) for p in uk if p not in listed]
-                                                if (pl["kind"], pl["slug"]) == ("nation", "uk") else [(pl, n)])]
-    names = [(pl, f"{n} City" if pl["kind"] == "city" and n in states else n) for pl, n in shown]
-    return "Places: " + ", ".join(f'<a href="{pl["page"]}.html">{esc(n)}</a>' if pl["page"] else esc(n)
-                                  for pl, n in names) + ("" if names[-1][1].endswith(".") else ".")
+        listed = {n for b in shown for _, n in b}
+        shown = [[x for pl, n in b for x in ([(pl, p) for p in uk if p not in listed]
+                                             if (pl["kind"], pl["slug"]) == ("nation", "uk") else [(pl, n)])]
+                 for b in shown]
+    names = [[(pl, f"{n} City" if pl["kind"] == "city" and n in states else n) for pl, n in b] for b in shown]
+    names = [[(pl, _bare(pl, n, b)) for pl, n in b] for b in names if b]
+    if not names:
+        return ""
+    last = names[-1][-1][1]
+    return "Places: " + "; ".join(", ".join(f'<a href="{pl["page"]}.html">{esc(n)}</a>' if pl["page"] else esc(n)
+                                            for pl, n in b) for b in names) + ("" if last.endswith(".") else ".")
 
 
-def _no_page(w, got, keys):
+ABBR = re.compile(r"^(.+?), (?:[A-Z][a-z]*\.)(?: ?[A-Z][a-z]*\.)*$")     # "Anniston, Ala."; "Bismarck, N. Dak."
+
+
+def _bare(pl, n, bundle):
+    """A town's name without its State's abbreviation where its State follows in the bundle ("Hyannis, Massachusetts",
+    not "Hyannis, Mass., Massachusetts")."""
+    if pl["kind"] != "city":
+        return n
+    from . import places
+    r = places.get(pl["slug"]) or {}
+    st = str(r.get("st") or "").upper()
+    m = ABBR.match(n)
+    if m and st and any(x["kind"] == "state" and x["slug"] == st for x, _ in bundle):
+        return m.group(1)
+    return n
+
+
+def _no_page(w, got, keys, date=None):
     """{(kind, slug): place} for the places an entry took place in, is tagged for or names that have no page of their
-    own (STYLE 7, 11; ruling 88): a city of the gazetteer (by its name there), a province of Vietnam (by the map's);
-    each "page" None. A place shown already under another tier (a city whose key is a nation's or a province's page,
-    Singapore, Peking; a province named as a place) is not written again; keys gains the page it is shown by."""
+    own (STYLE 7, 11, 12; ruling 88): a city of the gazetteer (by its name there), a province of Vietnam (by the
+    map's), a region (by its gazetteer name); each "page" None. A place shown already under another tier (a city whose
+    key is a nation's or a province's page, Singapore, Peking; a province named as a place) is not written again; keys
+    gains the page it is shown by."""
     from . import places
     out = {}
     for slug in sorted(w["there"]["city"] | w["tagged"]["city"]):
@@ -792,13 +859,18 @@ def _no_page(w, got, keys):
             keys.add(other)
             continue
         r = places.get(slug)
-        if r is None or r.get("kind") == "state" or cnmap_area(slug):
+        if r is None or r.get("kind") in ("state", "region") or cnmap_area(slug):
             continue
-        out[("city", slug)] = {"kind": "city", "slug": slug, "name": places.name_on(r, None), "page": None}
+        out[("city", slug)] = {"kind": "city", "slug": slug, "name": places.name_on(r, date), "page": None}
     vn = _vn_units()
     for slug in sorted(w["there"]["province"] | w["tagged"]["province"]):
-        if ("province", slug) not in got and slug in vn:
+        if ("province", slug) in got:
+            continue
+        r = places.get(slug)
+        if slug in vn:
             out[("province", slug)] = {"kind": "province", "slug": slug, "name": vn[slug], "page": None}
+        elif r is not None and r.get("kind") == "region":
+            out[("province", slug)] = {"kind": "province", "slug": slug, "name": places.name_on(r, date), "page": None}
     seen = {LINE_NAME.get(k, got[k]["name"]) for k in keys}
     for k in list(out):
         if out[k]["name"] in seen:
@@ -811,15 +883,70 @@ def _no_page(w, got, keys):
 LINE_AS = {("city", "washington"): "state"}   # the federal district goes with the States (the owner, Nov. 27, 2026)
 
 
-def _line_order(key, pl, pos, here=False):
-    """The line's order, the tiers from the smallest (the owner, Nov. 27, 2026): the cities, the provinces, the States
-    (D.C. among them, LINE_AS), each by the name the line writes; then the nations, those the entry took place in
-    first ("London, Great Britain, China"), each group as the register lists them."""
-    kind = LINE_AS.get(key, key[0])
-    tier = len(KINDS) - 1 - [k for k, _ in KINDS].index(kind)
+def _parents(k, pl, allp, date):
+    """(region, nation) of a place of the line, each a (kind, slug) or None (STYLE 7, 12): a city's region, the first
+    of its regions the line lists; a region's or a State's nation; a member of a union in its span (Syria) is a
+    region of its union's nation (Egypt)."""
+    from . import places
+    kind, slug = k
     if kind == "nation":
-        return (tier, (not here, pos[key]), "")
-    return (tier, 0, store.fold(LINE_NAME.get(key, pl["name"])).lower())
+        u = in_union(slug, date)
+        return None, (("nation", u) if u else None)
+    if kind == "state" or LINE_AS.get(k) == "state":
+        return None, ("nation", "us")
+    if kind == "province":
+        if slug in provinces():
+            return None, ("nation", "prc")
+        if slug in _vn_units():
+            return None, ("nation", "rvn")
+        r = places.get(slug)
+        ps = _row_polities(r, date) if r is not None else []
+        return None, (("nation", ps[0]) if ps else None)
+    r = places.get(slug)
+    if r is None:
+        return None, None
+    ps = _row_polities(r, date)
+    regs = [("state", str(r["st"]).upper())] if r.get("st") else []
+    regs += [("province", x) for x in sorted(regions_of(r, date))]
+    regs += [("nation", p) for p in ps if in_union(p, date)]
+    region = next((x for x in regs if x in allp and x != k), None)
+    if region is not None:
+        return region, _parents(region, allp[region], allp, date)[1]
+    nation = next((("nation", p) for p in ps if ("nation", p) in allp), None)
+    return None, nation or (("nation", ps[0]) if ps else None)
+
+
+def _bundles(allp, got, pos, here, date):
+    """The line's places in bundles (the owner, Dec. 16, 2026: "pair localities with regions, regions with nations,
+    and unpaired localities ... with their parent nations; separate each bundle with a semicolon"): a nation's
+    bundle its regions, each after its cities; then its cities of no region listed; then the nation. Each tier by the
+    name the line writes; the bundles of the nations the entry took place in first, then as the register lists them;
+    a place of no nation last. [[place]]."""
+    allp = dict(allp)
+    par = {k: _parents(k, pl, allp, date) for k, pl in allp.items()}
+    for k, (_, nat) in list(par.items()):          # a nation the line's places lie in, though it is not listed
+        if nat is not None and nat not in allp and nat in got:
+            allp[nat] = got[nat]
+            par[nat] = _parents(nat, got[nat], allp, date)
+    name = lambda k: store.fold(LINE_NAME.get(k, allp[k]["name"])).lower()
+    regionish = lambda k: k[0] in ("state", "province") or LINE_AS.get(k) == "state" or \
+        (k[0] == "nation" and par[k][1] is not None)
+    tops = [k for k in allp if k[0] == "nation" and par[k][1] is None]
+    tops.sort(key=lambda k: (k not in here, pos.get(k, len(pos)), name(k)))
+    top_of = lambda k: par[k][1] if par[k][1] in tops else None
+    out = []
+    for top in tops + [None]:
+        regs = sorted((k for k in allp if regionish(k) and top_of(k) == top), key=name)
+        cities = [k for k in allp if not regionish(k) and k[0] != "nation" and top_of(k) == top]
+        b = []
+        for rg in regs:
+            b += [allp[c] for c in sorted((c for c in cities if par[c][0] == rg), key=name)] + [allp[rg]]
+        b += [allp[c] for c in sorted((c for c in cities if par[c][0] not in regs), key=name)]
+        if top is not None:
+            b.append(allp[top])
+        if b:
+            out.append(b)
+    return out
 
 
 def _uk_parts(e):

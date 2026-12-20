@@ -344,3 +344,18 @@ Written into `notes/leads.md`, National, with the pages above: Prescott Bush's a
 - Lead: the private 'bluff' remark after Mar. 23, 1961 (75): entered as `cal.1961-03.laos-3` (month only; the page's 'two days later' belongs to the public warning, Check: the day).
 - Lead: Steeves's paper, 'July' (220): passed over, already in (`cal.1961-07.vietnam`, citing 220).
 - Lead: Hilsman's report, January 1962 (281): passed over, no day and no month on the page (the 'Fantastic mobility' report; Hilsman's own book is the source); the mission already cited under `cal.1962-01-18.defense`.
+
+## Dec. 19, 2026 (reader a, `inbox/2026-12-19-dec17-left-a.yaml`): p. 635 (PDF 653; printed = PDF minus 18)
+
+Read from the Drive copy; scratch copy deleted. Cites held up (C30): `cal.1963-10-18.vietnam` (Nhu's interview, 635-36): the page gives the quotation as the entry has it, the second half running onto 636, which is the Vietnam run's. Entered: `cal.1963-10-17.vietnam` (the CIA's "Situation Appraisal", read by Kennedy Oct. 17). Passed over (C32): none on 635. Leads (C33): the CIA's weekly Situation Appraisal for Oct. 17, 1963 (Reeves's note; witness not named on the page).
+
+## Reader dec17-left-b (Haiku), Dec. 19, 2026
+
+Card `w.reeves-president-kennedy`. Patch `inbox/2026-12-19-dec17-left-b.yaml`. Read Dec. 19, 2026.
+## The copy
+Drive copy (820 pp.), fetched by curl into a scratchpad directory and deleted after reading. **Printed page = PDF page − 18** from PDF 339 on; 635 is a chapter opener (PDF 653), checked by the page image.
+## Units added
+- `cal.1963-10-17.vietnam-2`: the CIA's weekly "Situation Appraisal" read by Kennedy on Oct. 17, 1963. Names Kennedy, McNamara, Taylor, Nhu. The duplicate warning against `cal.1963-10-17.yugoslavia-4` is a false match and is left for the merger.
+- Nhu's Oct. 18 interview is already in `cal.1963-10-18.vietnam`.
+- The rest of the chapter after the opener (printed 636 on) was not read; the brief names p. 635 only.
+- The chapter's other dated units (Nov. 1963) would need a further read.

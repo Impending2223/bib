@@ -1,6 +1,6 @@
 # The Cultural Revolution book list: what is useful to us
 
-The owner, Dec. 6, 2026, sending the README of a GitHub repository that stores the books on a Cultural Revolution reading list: "What in this collection is useful to us? What would be most useful to us?" Made Dec. 6, 2026.
+The owner, Dec. 6, 2026, sending the README of a GitHub repository that stores the books on a Cultural Revolution reading list: "What in this collection is useful to us? What would be most useful to us?" Made Dec. 6, 2026. The README itself was not saved then; the owner sent it again Dec. 19 ("to card what we don't have"), saved word for word as `cultural-revolution-booklist-readme.md`.
 
 ## What the list is
 
@@ -38,3 +38,7 @@ The list's books not on the Drive are to be got, all of them, the local historie
 ## The second archive
 
 The "Harmonious History Archive" on GitHub collects texts of the period. It may serve as Shuiluzhou's compilation does: a copy of a document's text, with its provenance recorded. Added to the queued inventory of collections.
+
+## The repository of copies (Dec. 19)
+
+The README is that of the GitHub repository PirateBook1/history ("文革史书单书籍存放库", a store of the list's books), found Dec. 19. It is public and answers this session by git: 227 files, the ticked books, as PDFs, EPUBs and a few 7z archives (`cultural-revolution-booklist-files.txt`, the file names). No file name gives a year; a card's year is read from the copy's title or copyright page. `cultural-revolution-booklist.tsv`: each title on the list, its card, and whether it was carded before (Haiku job, Dec. 19: 30 carded before, 121 not, 7 unsure).

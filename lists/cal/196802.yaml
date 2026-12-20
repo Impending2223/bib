@@ -18,7 +18,7 @@ entries:
         - 'via x.1988.mcpherson-harry-a-political-education-1988: 1, 2, 3'
         - 'w.bernstein-guns-or-butter 475: 2, 3'
         - 'w.westmoreland-soldier-reports 328: 1, 2'
-    tags: [name:nguyen-ngoc-loan, name:adams-eddie, place:saigon]
+    tags: [name:nguyen-ngoc-loan, name:adams-eddie, place:saigon, a:place:saigon]
   - id: cal.1968-02-01.elections-1968
     when: Feb. 1–2
     date: '1968-02-01'
@@ -32,7 +32,7 @@ entries:
         - 'w.nixon-rn 297: 2, 3, 4'
         - 'w.cq-weekly-report Aug. 16, 1968, 2186: ?'
         - 'w.white-making-of-the-president-1969 5–6, 128: 2, 4'
-    tags: [name:nixon-richard-m, state:nh]
+    tags: [name:nixon-richard-m, state:nh, a:place:new-hampshire, a:place:manchester]
     short: Nixon announces
   - id: cal.1968-02-01.consumers
     when: Feb. 1
@@ -108,7 +108,7 @@ entries:
       rows:
         - 'w.chester-american-melodrama 298–99: all'
         - 'via x.undated.blaine-whipple-to-chester-hodgson-and-page: all'
-    tags: [name:mccarthy-eugene-j, name:morgan-howard, state:or]
+    tags: [name:mccarthy-eugene-j, name:morgan-howard, state:or, a:place:portland]
     time_range:
       - 1968-02-02T01:00Z
       - 1968-02-02T08:00Z
@@ -124,7 +124,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d51: all'
         - 'w.berman-lyndon-johnsons-war 149: ?'
-    tags: [name:wheeler-earle, name:sharp-u-s-grant, name:westmoreland-william, place:khe-sanh]
+    tags: [name:wheeler-earle, name:sharp-u-s-grant, name:westmoreland-william, place:khe-sanh, a:place:khe-sanh]
     time_range:
       - 1968-02-01T14:00Z
       - 1968-02-01T22:00Z
@@ -155,7 +155,7 @@ entries:
         - 'via x.1970-01-30.t-o-jones-oral-history-jan-2: 1, 2, 3, 4, 5'
         - 'via x.1968.workers-final-check-pays-on-his: 1, 2, 3, 4, 5'
         - 'w.young-easy-burden 449: 2, 4'
-    tags: [name:jones-thomas-o, name:loeb-henry, state:tn, city:memphis]
+    tags: [name:jones-thomas-o, name:loeb-henry, state:tn, city:memphis, a:place:memphis]
   - id: cal.1968-02-01.vietnam-congress
     when: Feb. 1
     date: '1968-02-01'
@@ -230,15 +230,16 @@ entries:
   - id: cal.1968-02-01.china
     when: Feb. 1
     date: '1968-02-01'
-    thread: china
-    also: [vietnam-hanoi]
+    place: peking
+    thread: china-foreign
+    also: [vietnam-hanoi, china-shipping]
     c: The Foreign Ministry's statement protests strongly at U.S. aircraft's bombing in turn of the Chinese freighters *Hongqi 152*, at Hongay, and *Hongqi 153*, at Cẩm Phả, Vietnam. The U.S. will never stop the Chinese people's support of the Vietnamese people with bombs, and the Chinese people will go on with the Vietnamese people to give the U.S. bandits sterner punishment.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 188–189 (Feb. 1, 1968).'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 188–189 (Feb. 1, 1968). Check: the place.'
     src:
       c: b803373f
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 188–189: all'
-    tags: [polity:prc, polity:us]
+    tags: [polity:prc, polity:us, a:place:cam-pha]
   - id: cal.1968-02-01.vietnam-tet-2
     when: Feb. 1
     date: '1968-02-01'
@@ -248,7 +249,7 @@ entries:
     also: [vietnam-hanoi]
     c: Quảng Trị. Battalion 1 of Regiment 2 crosses the Thạch Hãn and attacks into the town as far as the old citadel; the 1st Regiment of the Saigon 1st Division stops it and it holds outside all day; by evening the attacks in southern Quảng Trị are all pulled out to the outer ring. The people of Triệu Phong, Hải Lăng and Bến Đá rise and hold Route 1 from Diên Sanh to Mỹ Chánh.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 105–06. Check: the clock; the history does not say whose.'
-    tags: [polity:drv, polity:us]
+    tags: [polity:drv, polity:us, a:place:quang-tri, a:place:saigon]
     time_zone: Asia/Ho_Chi_Minh
   - id: cal.1968-02-01.vietnam-tet-3
     when: Feb. 1
@@ -290,7 +291,7 @@ entries:
     thread: japan-and-korea-pueblo
     c: 'Panmunjom, the Neutral Nations Supervisory Commission''s conference room, 11 a.m.: the first private meeting on the *Pueblo* of the Military Armistice Commission''s senior members, Rear Admiral Smith and Major General Pak Chung Kuk. Rostow to Johnson: the North Korean "obviously instructed to stonewall."'
     n: 'FRUS 1964–68, XXIX, pt. 1, docs. [247](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d247), [254](https://history.state.gov/historicaldocuments/frus1964-68v29p1/d254). Made public: FRUS 1964–68, XXIX, pt. 1 (2000). See [[cal.1968-01-23.japan-and-korea]]. Names: Smith, Pak Chung Kuk, Rostow, Johnson.'
-    tags: [name:smith-john-v, name:pak-chung-kuk, name:rostow-walt-w, name:johnson-lyndon-b]
+    tags: [name:smith-john-v, name:pak-chung-kuk, name:rostow-walt-w, name:johnson-lyndon-b, a:place:panmunjom]
   - id: cal.1968-02-02.jobs-and-wages-nyc
     when: Feb. 2
     date: '1968-02-02'
@@ -304,7 +305,7 @@ entries:
       rows:
         - 'https://case.hks.harvard.edu/labor-relations-politics-and-public-opinion-the-new-york-city-sanitation-strike-of-1968: 1, 2'
         - 'w.smith-on-his-own-terms 506: 2'
-    tags: [state:ny, city:nyc]
+    tags: [state:ny, city:nyc, a:place:new-york-city]
     short: New York's sanitation strike
   - id: cal.1968-02-02.elections-1968
     when: Feb. 2
@@ -336,7 +337,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d47: 1'
         - 'w.berman-lyndon-johnsons-war 142: 1, 2'
         - 'via x.1968-02-02.notes-of-the-presidents-discussion-with-correspondents: 1'
-    tags: [name:johnson-lyndon-b]
+    tags: [name:johnson-lyndon-b, a:place:khe-sanh]
   - id: cal.1968-02-02.press-and-broadcasting
     when: Feb. 2
     date: '1968-02-02'
@@ -351,7 +352,7 @@ entries:
     thread: robert-kennedy-campaign-decision
     c: 'New York, Robert Kennedy''s apartment, three days after the breakfast. A columnist who had been at it, unnamed, finds him second-guessing: is "any foreseeable circumstances" better than "any conceivable circumstances"? Polls show him running well against the prospective Republicans in Nebraska, Iowa, Idaho and parts of Wisconsin; he thinks he could win all or most of the open primaries, but entry would tear the party apart and might bring down Vietnam critics seeking reelection, McGovern among them. By Witcover''s account.'
     n: '[[w.witcover-85-days]], 47–48. Check: the day (the work has "three days later," from Jan. 30). Names: Robert Kennedy, McGovern.'
-    tags: [name:kennedy-robert-f, name:mcgovern-george]
+    tags: [name:kennedy-robert-f, name:mcgovern-george, a:place:new-york-city, a:place:nebraska, a:place:iowa, a:place:idaho, a:place:wisconsin]
   - id: cal.1968-02-02.china-leadership
     when: Feb. 2
     date: '1968-02-02'
@@ -366,12 +367,12 @@ entries:
     thread: china-zhou-foreign
     also: [vietnam-hanoi, china-foreign, china-army]
     c: Zhou cables Nguyễn Hữu Thọ, chairman of the Front's Presidium, to warmly congratulate the South Vietnamese armed forces and people on their brilliant new spring victories in attacking Saigon, Đà Nẵng, Huế and other large cities, provincial capitals and military strongholds in the enemy's area, and says the Chinese people will always be the Vietnamese people's strong backing.
-    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 189 (Feb. 2, 1968). Names: Zhou Enlai, Nguyễn Hữu Thọ.'
+    n: '[[w.zhonghua-renmin-gongheguo-waijiao]], 189 (Feb. 2, 1968). Made public: [[w.zhonghua-renmin-gongheguo-waijiao]], 189 (2002; marking not seen). Names: Zhou Enlai, Nguyễn Hữu Thọ.'
     src:
       c: 3b4cf0d0
       rows:
         - 'w.zhonghua-renmin-gongheguo-waijiao 189: all'
-    tags: [polity:prc, polity:nlf, polity:drv, name:zhou-enlai, name:nguyen-huu-tho]
+    tags: [polity:prc, polity:nlf, polity:drv, name:zhou-enlai, name:nguyen-huu-tho, a:place:saigon, a:place:da-nang, a:place:hue]
   - id: cal.1968-02-02.china-leadership-3
     when: Feb. 2
     date: '1968-02-02'
@@ -382,7 +383,7 @@ entries:
       c: 45a2473e
       rows:
         - 'w.mao-zedong-zhuan VI, ch. 77: all'
-    tags: [polity:prc, ok:fields-place, vis:only:prc]
+    tags: [polity:prc, ok:fields-place, vis:only:prc, a:place:tianjin]
   - id: cal.1968-02-02.china
     when: Feb. 2
     date: '1968-02-02'
@@ -395,7 +396,7 @@ entries:
       rows:
         - 'w.chang-friends-and-enemies 280: all'
         - 'via x.1968-02-02.jenkins-memo-china-experts-meeting: all'
-    tags: [polity:us, vis:only:us, name:reischauer-edwin-o, name:johnson-lyndon-b, name:chiang-kai-shek]
+    tags: [polity:us, vis:only:us, name:reischauer-edwin-o, name:johnson-lyndon-b, name:chiang-kai-shek, a:place:warsaw, a:place:peking, a:place:taipei]
   - id: cal.1968-02-03.elections-1968
     when: Feb. 3
     date: '1968-02-03'
@@ -403,7 +404,7 @@ entries:
     thread: elections-1968-republican-nomination
     c: Pennsylvania's Republicans choose a ten-man at-large slate and endorse Shafer as favorite son.
     n: '[[w.cq-weekly-report]], Aug. 16, 1968, 2186 To check: CQ''s report at the time, Weekly Report p. 303 (cited by [[w.cq-weekly-report]], Aug. 16, 1968, 2186). Names: Shafer.'
-    tags: [name:shafer-raymond-p, state:pa]
+    tags: [name:shafer-raymond-p, state:pa, a:place:pennsylvania]
   - id: cal.1968-02-03.vietnam-khe-sanh
     when: Feb. 3
     date: '1968-02-03'
@@ -417,7 +418,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d51: 1, 2, 3, 4'
         - 'w.westmoreland-soldier-reports 350: 1, 3'
         - 'via x.1968-02-03.wheeler-to-johnson-feb-3-1968: 1, 3'
-    tags: [name:wheeler-earle, name:johnson-lyndon-b, name:westmoreland-william, place:khe-sanh]
+    tags: [name:wheeler-earle, name:johnson-lyndon-b, name:westmoreland-william, place:khe-sanh, a:place:khe-sanh, a:place:dien-bien-phu, a:place:hai-van-pass, a:place:dmz]
     time_range:
       - 1968-02-03T14:00Z
       - 1968-02-03T22:00Z
@@ -436,7 +437,7 @@ entries:
       rows:
         - 'w.westmoreland-soldier-reports 351: all'
         - 'via x.1968-02-03.westmoreland-press-conference-saigon: all'
-    tags: [name:westmoreland-william, name:johnson-lyndon-b, place:saigon]
+    tags: [name:westmoreland-william, name:johnson-lyndon-b, place:saigon, a:place:saigon, a:place:khe-sanh]
     time_range:
       - 1968-02-03T01:00Z
       - 1968-02-03T09:00Z
@@ -467,7 +468,7 @@ entries:
     thread: elections-1968-nixon
     c: 'Manchester, St. Anselm''s College. Nixon''s first public reception of the campaign, some two thousand. Mothers of men in Vietnam on the line; Nixon to his wife: "We''re going to see to it that boys of fourteen or fifteen ... don''t have to go off to any more wars like this."'
     n: '[[w.white-making-of-the-president-1969]], 6, 129. See [[cal.1968-02-01.elections-1968]]. Names: Nixon, Pat Nixon.'
-    tags: [name:nixon-richard-m, name:nixon-pat, state:nh]
+    tags: [name:nixon-richard-m, name:nixon-pat, state:nh, a:place:manchester]
   - id: cal.1968-02-03.elections-1968-3
     when: Feb. 3
     date: '1968-02-03'
@@ -475,7 +476,7 @@ entries:
     thread: elections-1968-nixon
     c: 'Concord, N.H., the New Hampshire Highway Hotel, a dinner of several hundred Republicans: Nixon''s first formal speech. "I don''t think America can afford four more years of Lyndon Johnson"; what America needs "the lift of a driving dream."'
     n: '[[w.white-making-of-the-president-1969]], 10, 129–30. See [[cal.1968-02-01.elections-1968]]. Names: Nixon, Johnson.'
-    tags: [name:nixon-richard-m, name:johnson-lyndon-b, state:nh]
+    tags: [name:nixon-richard-m, name:johnson-lyndon-b, state:nh, a:place:concord-nh, a:place:new-hampshire]
     time_range:
       - 1968-02-03T22:00Z
       - 1968-02-04T05:00Z
@@ -487,7 +488,7 @@ entries:
     thread: elections-1968-nixon
     c: Hillsboro, N.H., the town hall, Saturday and Sunday mornings. Nixon answers a panel of New Hampshire Republicans before a color tape truck, no reporters admitted; Treleaven and Garment produce. The tapes cut into five-minute spots.
     n: '[[w.white-making-of-the-president-1969]], 133–34 (Shakespeare on "the Hillsboro approach"). See [[cal.1968-02-01.elections-1968]]. Names: Nixon, Garment.'
-    tags: [name:nixon-richard-m, name:garment-leonard, state:nh]
+    tags: [name:nixon-richard-m, name:garment-leonard, state:nh, a:place:hillsboro-nh, a:place:new-hampshire]
   - id: cal.1968-02-03.elections-1968-5
     when: Feb. 3
     date: '1968-02-03'
@@ -495,7 +496,7 @@ entries:
     thread: elections-1968-republican-nomination
     c: Boston. A planning session for Gavin's candidacy, on entering New Hampshire's primary; Rockefeller, told of it, has Hinman telephone to stop it. Romney the standard-bearer.
     n: '[[w.white-making-of-the-president-1969]], 228. See [[cal.1968-02-23.elections-1968-2]]. Names: Gavin, Rockefeller, Hinman, Romney.'
-    tags: [name:gavin-james-m, name:rockefeller-nelson, name:hinman-george-l, name:romney-george-w, state:ma, city:boston]
+    tags: [name:gavin-james-m, name:rockefeller-nelson, name:hinman-george-l, name:romney-george-w, state:ma, city:boston, a:place:boston, a:place:new-hampshire]
     time_range:
       - 1968-02-03T14:00Z
       - 1968-02-03T22:00Z
@@ -540,7 +541,7 @@ entries:
     when: Feb. 3
     date: '1968-02-03'
     thread: china-zhou
-    also: [india-and-china-cultural-revolution, china-industry-coal]
+    also: [india-and-china-cultural-revolution, china-coal]
     c: Zhou Enlai has his secretary obtain the coal output bulletins of the last few days.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 212 (Feb. 3, 1968). Made public: 2020. Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
@@ -560,14 +561,14 @@ entries:
     thread: china-zhou-foreign
     also: [vietnam-hanoi, china-foreign]
     c: Zhou receives in the Jiangsu Hall of the Great Hall of the People Vietnam's ambassador Ngô Minh Loan and Nguyễn Minh Phương, head of the National Liberation Front's permanent mission, and congratulates them, in the name of the Chinese Communist Party Central Committee, the State Council and the Military Commission, on the new great victory in the war against the U.S.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 522 (Feb. 3, 1968; 2:45 p.m., Jiangsu Hall, Great Hall of the People); [[w.zhonghua-renmin-gongheguo-waijiao]], 189 (Feb. 3, 1968; Zhou and Chen Yi receive Ngô Minh Loan and Nguyễn Minh Phương, acting head of the Front''s mission; congratulations on the victories); [[w.chen-yi-nianpu]], 1199 (Feb. 3, 1968; Chen Yi and Zhou receive Ngô Minh Loan 吴明鸾, the DRV''s Ambassador, and, in a second item, Nguyễn Minh Phương 阮明芳, acting head of the Front''s permanent mission). Names: Zhou Enlai, Ngo Minh Loan, Nguyễn Minh Phương.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 522 (Feb. 3, 1968; 2:45 p.m., Jiangsu Hall, Great Hall of the People); [[w.zhonghua-renmin-gongheguo-waijiao]], 189 (Feb. 3, 1968; Zhou and Chen Yi receive Ngô Minh Loan and Nguyễn Minh Phương, acting head of the Front''s mission; congratulations on the victories); [[w.chen-yi-nianpu]], 1199 (Feb. 3, 1968; Chen Yi and Zhou receive Ngô Minh Loan 吴明鸾, the DRV''s Ambassador, and, in a second item, Nguyễn Minh Phương 阮明芳, acting head of the Front''s permanent mission). Made public: [[w.zhou-enlai-waijiao-huodong]], 522 (1993; marking not seen). Names: Zhou Enlai, Ngo Minh Loan, Nguyễn Minh Phương.'
     src:
       c: ddb0a129
       rows:
         - 'w.zhou-enlai-waijiao-huodong 522: all'
         - 'w.zhonghua-renmin-gongheguo-waijiao 189: all'
         - 'w.chen-yi-nianpu 1199: ?'
-    tags: [polity:prc, name:zhou-enlai, name:ngo-minh-loan, name:nguyen-minh-phuong]
+    tags: [polity:prc, name:zhou-enlai, name:ngo-minh-loan, name:nguyen-minh-phuong, a:place:jiangsu]
     time_zone: Asia/Shanghai
   - id: cal.1968-02-03.china-leadership-4
     when: Feb. 3
@@ -575,13 +576,13 @@ entries:
     place: hebei
     thread: china-class-ranks
     c: 'Hebei 河北: the Hebei Revolutionary Committee is founded; its chairman Li Xuefeng 李雪峰.'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 458; [[w.teiwes-tragedy-of-lin-biao]], 91 (in the process leading to the Hebei revolutionary committee Yang Chengwu backs a "conservative" coalition of military units and mass organizations). To check: [[w.nianyi-da-dongluande-niandai]], 273–284, 286, 293 (cited by [[w.teiwes-tragedy-of-lin-biao]], 92 n.73a); [[w.harding-chinese-state-in-crisis-1991]], 186 (cited by [[w.teiwes-tragedy-of-lin-biao]], 92 n.73b); [[w.teiwes-provincial-leadership-in-china]], 12, 22–24, 31 (cited by [[w.teiwes-tragedy-of-lin-biao]], 92 n.73c); [[w.kau-lin-piao-affair]], 488–500 (cited by [[w.teiwes-tragedy-of-lin-biao]], 92 n.73d); [[w.barnouin-ten-years-of-turbulence]], 165, 167 (cited by [[w.teiwes-tragedy-of-lin-biao]], 92 n.73e). Names: Li Xuefeng.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 458; [[w.teiwes-tragedy-of-lin-biao]], 91 (in the process leading to the Hebei revolutionary committee Yang Chengwu backs a "conservative" coalition of military units and mass organizations). Made public: [[w.teiwes-provincial-leadership-in-china]], 12, 22–24, 31 (1974). To check: [[w.nianyi-da-dongluande-niandai]], 273–284, 286, 293 (cited by [[w.teiwes-tragedy-of-lin-biao]], 92 n.73a); [[w.harding-chinese-state-in-crisis-1991]], 186 (cited by [[w.teiwes-tragedy-of-lin-biao]], 92 n.73b); [[w.teiwes-provincial-leadership-in-china]], 12, 22–24, 31 (cited by [[w.teiwes-tragedy-of-lin-biao]], 92 n.73c); [[w.kau-lin-piao-affair]], 488–500 (cited by [[w.teiwes-tragedy-of-lin-biao]], 92 n.73d); [[w.barnouin-ten-years-of-turbulence]], 165, 167 (cited by [[w.teiwes-tragedy-of-lin-biao]], 92 n.73e). Names: Li Xuefeng. Check: whether [[w.teiwes-provincial-leadership-in-china]] prints the act; if not, the next in line is [[w.kau-lin-piao-affair]], 488–500 (1975).'
     src:
       c: 918d8ff8
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 458: all'
         - 'w.teiwes-tragedy-of-lin-biao 91: ?'
-    tags: [polity:prc, name:li-xuefeng]
+    tags: [polity:prc, name:li-xuefeng, a:place:hebei]
   - id: cal.1968-02-03.china-leadership-5
     when: Feb. 3
     date: '1968-02-03'
@@ -629,7 +630,7 @@ entries:
       rows:
         - 'w.westmoreland-soldier-reports 336: all'
         - 'via x.1968-02-04.wheeler-to-westmoreland-khe-sanh-personal-matter: all'
-    tags: [name:wheeler-earle, name:westmoreland-william]
+    tags: [name:wheeler-earle, name:westmoreland-william, a:place:khe-sanh]
     time_range:
       - 1968-02-04T14:00Z
       - 1968-02-04T22:00Z
@@ -653,7 +654,7 @@ entries:
         - 'via x.1991.miller-keith-d-voice-ofdeliverance-the: all'
         - 'via x.1995.lischer-richard-the-preacher-king-martin: all'
         - 'via x.2001.warren-marvyn-a-king-came-preaching: all'
-    tags: [name:king-martin-luther-jr, state:ga, city:atlanta]
+    tags: [name:king-martin-luther-jr, state:ga, city:atlanta, a:place:atlanta]
   - id: cal.1968-02-04.war-opposition
     when: Feb. 4
     date: '1968-02-04'
@@ -705,7 +706,7 @@ entries:
         - 'via w.jianguo-yilai-mao-zedong XIX, 217 n.1: 1, 2, 3'
         - 'w.mao-zedong-zhuan VI, ch. 77 n.2: 2'
         - 'via w.mao-zedong-zhuan VI, ch.77 n.2: 2'
-    tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:kang-sheng, name:jiang-qing, name:xie-fuzhi, name:lin-biao, vis:only:prc, name:yang-chengwu]
+    tags: [polity:prc, name:mao-zedong, name:zhou-enlai, name:kang-sheng, name:jiang-qing, name:xie-fuzhi, name:lin-biao, vis:only:prc, name:yang-chengwu, a:place:peking, a:place:xuzhou]
   - id: cal.1968-02-04.vietnam-hanoi
     when: Feb. 4–5
     date: '1968-02-04'
@@ -713,7 +714,7 @@ entries:
     also: [vietnam-tet]
     c: 'COSVN''s Standing Committee meets the evening of Feb. 4 on the key zone, Saigon, and resolves Feb. 5 with the Region''s Military Commission: the attack a great first success, struck on time and on target, the Saigon administration and command paralyzed; but it fell short, many spearhead battalions never reached the city to join the sappers, the people were not roused to rise; "a concrete opportunity" lost, by faults of planning and command. The new plan: hold on, fight on inside and around Saigon, encircle it in several rings, toward the final blow.'
     n: '*Nghị quyết của Thường vụ Trung ương cục và Quân uỷ Miền, ngày 5 tháng 2 năm 1968, Về quân sự đối với khu trọng điểm* (the appendix). [[w.van-kien-dang-toan]], XXIX, 1267–74. Made public: 2004. See [[cal.1968-02-01.vietnam-tet]].'
-    tags: [polity:drv, polity:us, polity:rvn, vis:only:drv]
+    tags: [polity:drv, polity:us, polity:rvn, vis:only:drv, a:place:saigon]
   - id: cal.1968-02-04.china-leadership-2
     when: Feb. 4
     date: '1968-02-04'
@@ -721,7 +722,7 @@ entries:
     also: [china-organization, china-transport]
     c: 'On the Railway Ministry''s military control commission''s report of the grave stoppage of rail traffic in the Xuzhou area, Zhou Enlai at once convenes a liaison meeting and fixes measures, then writes Mao with the report: damage is worst on the cross of Xuzhou, Bengbu, Zhengzhou and Lianyungang, next on the Hengyang, Liuzhou and Guangzhou triangle, then on Kunming and Chengdu in the southwest. The wrecking of lines and bridges is past factionalism, done by counterrevolutionaries and agents mixed into one or both factions. The Jinan Military Region is first to move mobile forces to close on them along the line, combining political attack with military encirclement until they lay down all arms; ringleaders are then to be treated apart from those coerced; a local proclamation is to declare the sabotage counterrevolutionary and subject to dictatorship, to take effect that night, ahead of the national order.'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 212–213 (Feb. 4, 1968). Made public: 2020. To check: the letter in the Central archive. See [[cal.1968-02-04.china-leadership]]. Names: Zhou Enlai, Mao Zedong.'
-    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, vis:only:prc, a:place:xuzhou, a:place:bengbu, a:place:zhengzhou, a:place:lianyungang, a:place:hengyang, a:place:liuzhou, a:place:canton, a:place:kunming, a:place:chengdu, a:place:jinan]
   - id: cal.1968-02-04.vietnam-tet-2
     when: Feb. 4
     date: '1968-02-04'
@@ -730,7 +731,7 @@ entries:
     also: [vietnam-hanoi]
     c: Nha Trang. The fighting in the city goes on to the sixth day of Tết and the attackers, unable to finish it as the enemy's pressure grows, withdraw. Regiment 20 with local forces works in Diên Khánh and Vĩnh Xương districts, cutting Route 21 and Route 1.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 125. See [[cal.1968-01-29.vietnam-tet-2]]. Check: the day; "the sixth day of Tết" by the South''s calendar.'
-    tags: [polity:drv, polity:rvn]
+    tags: [polity:drv, polity:rvn, a:place:nha-trang]
   - id: cal.1968-02-04.vietnam-tet-3
     when: Feb. 4
     date: '1968-02-04'
@@ -740,7 +741,7 @@ entries:
     also: [vietnam-hanoi]
     c: 'Vĩnh Long. After naval gunfire and bombing the enemy lands two battalions of the American 9th Division''s 2d Brigade behind the Cầu Vồng road, with Saigon troops, closing two arms around the town. The front command, after six days and heavy losses, decides to hit a part of the American force and withdraw. At 11 p.m. Battalion 306 raids an American group south of the Cá Trê bridge, destroys a company and by the history''s count puts hundreds out of action, and opens the way for the wounded and the mobile battalion to leave for Phước Hậu, 5 kilometers south. The history''s count for the six days: 9,800 of the other side out of action; its own dead 228.'
     n: '[[w.lich-su-khang-chien-chong-my]], V, 147–48. See [[cal.1968-01-30.vietnam-tet-16]]. Check: the clock, whose it is. The figures are the history''s.'
-    tags: [polity:drv, polity:us, polity:rvn]
+    tags: [polity:drv, polity:us, polity:rvn, a:place:vinh-long, a:place:saigon]
     time_zone: Asia/Ho_Chi_Minh
   - id: cal.1968-02-04.vietnam-tet-4
     when: Feb. 4
@@ -750,7 +751,7 @@ entries:
     also: [vietnam-hanoi]
     c: Đà Lạt. Battalion 186, now all up, with Sapper Company 852 and Company 809, attacks the subsector again; the forces take only three quarters of the positions, held off in the southwest by an armored battalion the enemy brings in. In the northwest three thrusts go deep toward the center, at the province chief's residence, the Civil Guard headquarters and the Public Security office; the enemy counterattacks hard and there is heavy fighting at the Hòa Bình market until helicopters are called to destroy it, and the forces fall back to Đa Cát.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 135–36. See [[cal.1968-01-31.vietnam-tet-16]]. Battalion 186 reached its position only the night of Feb. 4. Check: whether the northwest thrusts are Feb. 4; the history gives no day.'
-    tags: [polity:drv, polity:rvn]
+    tags: [polity:drv, polity:rvn, a:place:hoa-binh]
   - id: cal.1968-02-04.china-leadership-3
     when: Feb. 4
     date: '1968-02-04'
@@ -806,7 +807,7 @@ entries:
       rows:
         - 'w.johnson-vantage-point 399: all'
         - 'via w.johnson-vantage-point 399 n.dagger: all'
-    tags: [name:nixon-richard-m]
+    tags: [name:nixon-richard-m, a:place:green-bay, a:place:hanoi]
   - id: cal.1968-02-05.vietnam-congress
     when: Feb. 5
     date: '1968-02-05'
@@ -821,7 +822,7 @@ entries:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt2/pdf/GPO-CRECB-1968-pt2-5-2.pdf#page=56: 1, 2'
         - 'w.mann-grand-delusion 573: 1'
         - 'via w.mann-grand-delusion 573 n.11: 1'
-    tags: [name:javits-jacob-k]
+    tags: [name:javits-jacob-k, a:place:khe-sanh]
     time_range:
       - 1968-02-05T19:00Z
       - 1968-02-05T22:00Z
@@ -839,7 +840,7 @@ entries:
       c: b6f39974
       rows:
         - 'w.westmoreland-soldier-reports 350: all'
-    tags: [name:wheeler-earle, name:westmoreland-william, name:mcnamara-robert-s]
+    tags: [name:wheeler-earle, name:westmoreland-william, name:mcnamara-robert-s, a:place:khe-sanh]
     time_range:
       - 1968-02-05T14:00Z
       - 1968-02-05T22:00Z
@@ -862,7 +863,7 @@ entries:
         - 'via x.1968-02-06.new-york-times-feb-6-1968: all'
         - 'via x.1990-05-28.int-bernard-lafayette-may-28-1990: all'
         - 'via x.1968-03-25.wiley-to-young-march-25-1968: all'
-    tags: [name:king-martin-luther-jr, state:il, city:chicago]
+    tags: [name:king-martin-luther-jr, state:il, city:chicago, a:place:chicago, a:place:new-york-city]
     time_range:
       - 1968-02-05T15:00Z
       - 1968-02-05T23:00Z
@@ -890,7 +891,7 @@ entries:
         - 'via x.1968.in-whose-name-a-calcav-pamphlet-2: 1, 2, 3'
         - 'w.zaroulis-who-spoke-up 153: 1, 2'
         - 'w.debenedetti-american-ordeal 208: 2'
-    tags: [name:young-andrew-j-jr]
+    tags: [name:young-andrew-j-jr, a:place:washington, a:place:new-york-city]
   - id: cal.1968-02-05.vietnam-tet-2
     when: Feb. 5
     date: '1968-02-05'
@@ -902,7 +903,7 @@ entries:
       rows:
         - 'w.macv-command-history-1968 390: 1, 2'
         - 'w.westmoreland-soldier-reports 328: 2'
-    tags: [place:saigon]
+    tags: [place:saigon, a:place:saigon]
   - id: cal.1968-02-05.vietnam-tet-3
     when: Feb. 5
     date: '1968-02-05'
@@ -914,7 +915,7 @@ entries:
       rows:
         - 'w.macv-command-history-1968 397: all'
       c: '89265837'
-    tags: [place:can-tho]
+    tags: [place:can-tho, a:place:can-tho]
   - id: cal.1968-02-05.elections-1968-2
     when: Feb. 5
     date: '1968-02-05'
@@ -927,7 +928,7 @@ entries:
       rows:
         - 'w.shesol-mutual-contempt 419: all'
         - 'via x.1968-02-05.pierson-to-johnson-sorensen: all'
-    tags: [name:pierson-devier, name:johnson-lyndon-b, name:sorensen-theodore-c, name:kennedy-robert-f]
+    tags: [name:pierson-devier, name:johnson-lyndon-b, name:sorensen-theodore-c, name:kennedy-robert-f, a:place:new-york-city, a:place:new-hampshire]
     time_range:
       - 1968-02-05T17:00Z
       - 1968-02-05T23:00Z
@@ -947,7 +948,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v29p1/d268: 1'
         - 'w.drea-mcnamara-clifford-and-the-2011 491: 1'
         - 'via x.1968-02-05.johnson-to-kosygin-pueblo: 1'
-    tags: [name:johnson-lyndon-b, name:kosygin-aleksei]
+    tags: [name:johnson-lyndon-b, name:kosygin-aleksei, a:polity:rok, a:polity:jp]
   - id: cal.1968-02-05.press-and-broadcasting
     when: Feb. 5
     date: '1968-02-05'
@@ -967,7 +968,7 @@ entries:
     also: [china-zhou-cr]
     c: Zhou Enlai, after talking with Nan Ping, Chen Liyun and others on Zhejiang's problems, talks separately with the delegates of Zhejiang's "Hongbao" and "Lianzong" factions.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 213 (Feb. 5, 1968). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 213 (2020; copyright page seen: no 内部 mark). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai, Nan Ping, Chen Liyun. Check: whether the 1997 edition prints it; if so, Made public: 1997.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:chen-liyun, name:nan-ping]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:chen-liyun, name:nan-ping, a:place:zhejiang]
   - id: cal.1968-02-05.china-leadership-2
     when: Feb. 5
     date: '1968-02-05'
@@ -979,10 +980,11 @@ entries:
       c: 59e7cc79
       rows:
         - 'w.jianguo-yilai-mao-zedong XIX, 215: all'
-    tags: [polity:prc, name:mao-zedong]
+    tags: [polity:prc, name:mao-zedong, a:place:hebei, a:polity:prc]
   - id: cal.1968-02-05.china-leadership-3
     when: Feb. 5
     date: '1968-02-05'
+    place: peking
     thread: china-class-ranks
     also: [china-army]
     c: The Center, State Council, Military Commission and Cultural Revolution Group forward the Heilongjiang 黑龙江 revolutionary committee's report of Jan. 25 on digging out traitors (Guanyu shenwa pantu gongzuo qingkuang de baogao 关于深挖叛徒工作情况的报告).
@@ -995,20 +997,20 @@ entries:
         - 'w.dikotter-cultural-revolution 183 n.1: ?'
         - 'via w.dikotter-cultural-revolution 183 n.1a: ?'
         - 'via w.dikotter-cultural-revolution 183 n.1b: ?'
-    tags: [polity:prc, vis:only:prc]
+    tags: [polity:prc, vis:only:prc, a:place:heilongjiang]
   - id: cal.1968-02-05.china-leadership-4
     when: Feb. 5
     date: '1968-02-05'
     place: hubei
     thread: china-class-ranks
     c: 'Hubei 湖北: the Hubei Revolutionary Committee is founded; its chairman Zeng Siyu 曾思玉.'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 458; [[w.yang-jisheng-tiandi-fanfu]], II, 1029 (Hu Houmin 胡厚民 a standing member). Names: Zeng Siyu.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 458; [[w.yang-jisheng-tiandi-fanfu]], II, 1029 (Hu Houmin 胡厚民 a standing member). Made public: [[w.yang-jisheng-tiandi-fanfu]], I, 458 (2016; marking not seen). Names: Zeng Siyu.'
     src:
       c: 3eea65c8
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 458: all'
         - 'w.yang-jisheng-tiandi-fanfu II, 1029: ?'
-    tags: [polity:prc, name:zeng-siyu]
+    tags: [polity:prc, name:zeng-siyu, a:place:hubei]
   - id: cal.1968-02-05.china-leadership-5
     when: Feb. 5
     date: '1968-02-05'
@@ -1023,7 +1025,7 @@ entries:
       c: e79c8ccc
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 474: all'
-    tags: [polity:prc, name:liu-feng, name:zeng-siyu, name:zhang-tixue]
+    tags: [polity:prc, name:liu-feng, name:zeng-siyu, name:zhang-tixue, a:place:hubei]
   - id: cal.1968-02-05.china-leadership-6
     when: Feb. 5
     date: '1968-02-05'
@@ -1063,7 +1065,7 @@ entries:
     thread: middle-east
     c: 'Rusk and McNamara to Johnson: an arms package for Jordan, after General Khammash''s talks in Washington from Jan. 17: $82 million over fiscal 1968–70, 18 F-104s and 88 M-48 tanks in it, against Hussein''s request for $200 million; without it the King may take Soviet arms. McNamara the same day: a decision on Israel''s request for fifty Phantoms by Dec. 31, 1968, for deliveries from January 1970, about four a month.'
     n: 'FRUS 1964–68, XX, docs. [69](https://history.state.gov/historicaldocuments/frus1964-68v20/d69), [71](https://history.state.gov/historicaldocuments/frus1964-68v20/d71), [72](https://history.state.gov/historicaldocuments/frus1964-68v20/d72). Made public: FRUS 1964–68, XX (2001). See [[cal.1968-01-07.middle-east]]. Names: Rusk, McNamara, Khammash, Hussein, Johnson.'
-    tags: [name:rusk-dean, name:mcnamara-robert-s, name:khammash-amer, name:hussein-ibn-talal, name:johnson-lyndon-b]
+    tags: [name:rusk-dean, name:mcnamara-robert-s, name:khammash-amer, name:hussein-ibn-talal, name:johnson-lyndon-b, a:place:washington, a:polity:il, a:polity:jo]
     time_range:
       - 1968-02-06T14:00Z
       - 1968-02-06T22:00Z
@@ -1097,7 +1099,7 @@ entries:
     also: [elections-1968]
     c: 'Louisiana''s general election. McKeithen (D), renominated Nov. 4, 1967, re-elected governor unopposed: no Republican filed. The first governor the constitution lets succeed himself, by the amendment of 1966.'
     n: '[Wikipedia, "1967 Louisiana gubernatorial election"](https://en.wikipedia.org/wiki/1967_Louisiana_gubernatorial_election). Check: the Secretary of State''s *General Election Returns*, Feb. 6, 1968, and the vote. See [[cal.1967-11-04.governors-la]]. Names: McKeithen.'
-    tags: [governors:1968-02-06, state:la, name:mckeithen-john-j]
+    tags: [governors:1968-02-06, state:la, name:mckeithen-john-j, a:place:louisiana]
     time_range:
       - 1968-02-07T02:00Z
       - 1968-02-07T08:00Z
@@ -1120,7 +1122,7 @@ entries:
         - 'via w.drea-mcnamara-clifford-and-the-2011 223 n.81b: 1, 3, 5'
         - 'w.berman-lyndon-johnsons-war 154–56: ?'
         - 'w.drea-mcnamara-clifford-and-the-2011 223: 1'
-    tags: [name:wheeler-earle, name:mcnamara-robert-s, name:clifford-clark, name:rusk-dean, name:johnson-lyndon-b]
+    tags: [name:wheeler-earle, name:mcnamara-robert-s, name:clifford-clark, name:rusk-dean, name:johnson-lyndon-b, a:place:hanoi, a:place:haiphong, a:place:washington]
   - id: cal.1968-02-06.vietnam-tet
     when: Feb. 6
     date: '1968-02-06'
@@ -1147,7 +1149,7 @@ entries:
         - 'w.branch-at-canaans-edge 693: ?'
         - 'via x.1968-02-06.notes-of-lbj-breakfast-meeting-with: 1, 2, 3, 4, 5, 6'
         - 'w.berman-lyndon-johnsons-war 152–54: ?'
-    tags: [name:boggs-hale, name:mansfield-mike, name:byrd-robert-c, name:johnson-lyndon-b, name:long-russell-b, name:johnson-tom]
+    tags: [name:boggs-hale, name:mansfield-mike, name:byrd-robert-c, name:johnson-lyndon-b, name:long-russell-b, name:johnson-tom, a:polity:rvn, a:place:panmunjom]
     time_range:
       - 1968-02-06T11:00Z
       - 1968-02-06T17:00Z
@@ -1166,7 +1168,7 @@ entries:
     thread: legislatures
     c: 'Missouri. Durward Hall asks the House Judiciary Committee to investigate Judge Oliver''s meeting with Hearnes and legislators: "a patent breach of judicial ethics."'
     n: '[[w.cq-weekly-report]], July 26, 1968, 2003. See [[cal.1967-12-29.legislatures]]. Names: Hall, Hearnes.'
-    tags: [name:hall-durward-g, name:hearnes-warren-e, state:mo]
+    tags: [name:hall-durward-g, name:hearnes-warren-e, state:mo, a:place:missouri]
     time_range:
       - 1968-02-06T14:00Z
       - 1968-02-06T22:00Z
@@ -1209,7 +1211,7 @@ entries:
         - 'via x.1968-02-19.newsweek-feb-19-1968-p-58: 1, 2, 3'
         - 'via x.1968.in-whose-name-a-calcav-pamphlet-3: 1, 2, 3'
         - 'w.wells-war-within 228: 2'
-    tags: [name:king-martin-luther-jr, name:coffin-william-sloane-jr, state:va]
+    tags: [name:king-martin-luther-jr, name:coffin-william-sloane-jr, state:va, a:place:new-york-city]
     time_range:
       - 1968-02-06T14:00Z
       - 1968-02-06T22:00Z
@@ -1234,7 +1236,7 @@ entries:
         - 'via x.1968-02-08.wiretap-transcript-of-telephone-call-between: all'
         - 'via x.2004-12-07.int-william-rutherford-dec-7-2004: all'
         - 'via x.2005-06-14.int-jefferson-rogers-june-14-2005: all'
-    tags: [name:king-martin-luther-jr, name:carmichael-stokely]
+    tags: [name:king-martin-luther-jr, name:carmichael-stokely, a:place:washington]
     time_range:
       - 1968-02-06T14:00Z
       - 1968-02-06T22:00Z
@@ -1253,7 +1255,7 @@ entries:
       c: 8b835ff7
       rows:
         - 'w.smith-on-his-own-terms 507: all'
-    tags: [name:lindsay-john-v, name:rockefeller-nelson, state:ny, city:nyc]
+    tags: [name:lindsay-john-v, name:rockefeller-nelson, state:ny, city:nyc, a:place:new-york-city]
   - id: cal.1968-02-06.press-and-broadcasting
     when: Feb. 6
     date: '1968-02-06'
@@ -1266,6 +1268,7 @@ entries:
       rows:
         - 'w.woods-j-william-fulbright-vietnam 161: all'
         - 'via x.1968-02-06.wsj-vietnam-american-dilemma: all'
+    tags: [a:place:saigon]
     time_range:
       - 1968-02-06T10:00Z
       - 1968-02-06T13:00Z
@@ -1286,8 +1289,8 @@ entries:
     thread: china-foreign
     also: [africa]
     c: Chen Yi 陈毅 receives nine friends from the Congo (Brazzaville), *Baoxina Qiaozhi* 鲍西纳·乔治 among them.
-    n: '[[w.chen-yi-nianpu]], 1199. Names: Chen Yi.'
-    tags: [polity:prc, polity:cg, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 1199. Made public: [[w.chen-yi-nianpu]], 1199 (1995; marking not seen). Names: Chen Yi.'
+    tags: [polity:prc, polity:cg, name:chen-yi, ok:fields-place, a:place:brazzaville]
   - id: cal.1968-02-07.vietnam
     when: Feb. 7
     date: '1968-02-07'
@@ -1303,7 +1306,7 @@ entries:
         - 'w.westmoreland-soldier-reports 341: 1'
         - 'w.clifford-counsel-to-the-president-2 476: ?'
         - 'w.lich-su-khang-chien-chong-my V, 121–22: 1'
-    tags: [place:lang-vei]
+    tags: [place:lang-vei, a:place:lang-vei, a:place:khe-sanh]
     time_range:
       - 1968-02-06T16:00Z
       - 1968-02-06T23:00Z
@@ -1329,7 +1332,7 @@ entries:
       c: d396d054
       rows:
         - 'w.zaroulis-who-spoke-up 151: 2'
-    tags: [name:arnett-peter, place:ben-tre]
+    tags: [name:arnett-peter, place:ben-tre, a:place:ben-tre, a:place:mekong-delta]
     short: Bến Tre
   - id: cal.1968-02-07.crime-and-hijacking
     when: Feb. 7
@@ -1351,6 +1354,7 @@ entries:
     also: [soviet-union, vietnam]
     c: 'Gallup, special survey, 28 nations rated on a scale from plus 5 to minus 5, favorable: Canada 94 percent, Switzerland 90, Australia 89, England 85, West Germany 75, Israel 74, Japan 72, India 62, South Vietnam 62, France 49, Egypt 39, Russia 19, North Vietnam 7, Cuba 6, Communist China 5.'
     n: '[[w.gallup-poll]], III, 2104–05.'
+    tags: [a:polity:ca, a:polity:ch, a:polity:au, a:polity:de, a:polity:il, a:polity:jp, a:polity:in, a:polity:rvn, a:polity:fr, a:polity:uar, a:polity:ussr, a:polity:drv, a:polity:cu, a:polity:prc]
   - id: cal.1968-02-07.king-poor-peoples
     when: Feb. 7
     date: '1968-02-07'
@@ -1367,7 +1371,7 @@ entries:
         - 'w.branch-at-canaans-edge 690–91: ?'
         - 'via x.1968-02-08.wiretap-transcript-oftelephone-call-between-stanley: 1, 2'
         - 'via x.1968-02-07.mlk-rally-speech-vermont-avenue-baptist: 1, 2'
-    tags: [name:king-martin-luther-jr]
+    tags: [name:king-martin-luther-jr, a:place:washington]
   - id: cal.1968-02-07.vietnam-khe-sanh
     when: Feb. 7
     date: '1968-02-07'
@@ -1388,7 +1392,7 @@ entries:
         - 'w.drea-mcnamara-clifford-and-the-2011 181: ?'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d60: 1, 2, 3, 4, 5, 6, 7'
         - 'w.berman-lyndon-johnsons-war 156–59: 6, 7'
-    tags: [name:wheeler-earle, name:mcnamara-robert-s, name:johnson-lyndon-b, name:westmoreland-william, name:abrams-creighton, ok:note-substance]
+    tags: [name:wheeler-earle, name:mcnamara-robert-s, name:johnson-lyndon-b, name:westmoreland-william, name:abrams-creighton, ok:note-substance, a:place:lang-vei, a:place:da-nang, a:polity:au, a:polity:rvn]
   - id: cal.1968-02-07.vietnam-congress
     when: Feb. 7
     date: '1968-02-07'
@@ -1420,7 +1424,7 @@ entries:
     thread: elections-1968-congress
     c: Illinois. Kerner will not seek re-election as governor.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 423. Names: Kerner.'
-    tags: [name:kerner-otto, state:il]
+    tags: [name:kerner-otto, state:il, a:place:illinois]
   - id: cal.1968-02-07.japan-and-korea-pueblo
     when: Feb. 7
     date: '1968-02-07'
@@ -1444,7 +1448,7 @@ entries:
       c: a89b0316
       rows:
         - 'w.smith-on-his-own-terms 507: all'
-    tags: [name:lindsay-john-v, name:rockefeller-nelson, state:ny]
+    tags: [name:lindsay-john-v, name:rockefeller-nelson, state:ny, a:place:albany]
   - id: cal.1968-02-07.vietnam-operations
     when: Feb. 7
     date: '1968-02-07'
@@ -1455,7 +1459,7 @@ entries:
       c: 0d9fcbef
       rows:
         - 'w.macv-command-history-1968 1032: all'
-    tags: [place:lang-vei, place:hue]
+    tags: [place:lang-vei, place:hue, a:place:hue]
   - id: cal.1968-02-07.vietnam-tet
     when: Feb. 7
     date: '1968-02-07'
@@ -1467,7 +1471,7 @@ entries:
       c: a7f7e8f9
       rows:
         - 'w.macv-command-history-1968 538: all'
-    tags: [place:saigon]
+    tags: [place:saigon, a:place:saigon]
   - id: cal.1968-02-07.robert-kennedy
     when: Feb. 7
     date: '1968-02-07'
@@ -1481,7 +1485,7 @@ entries:
       rows:
         - 'w.shesol-mutual-contempt 414: 1'
         - 'w.palermo-in-his-own-right 120: 2'
-    tags: [name:kennedy-robert-f, name:schlesinger-arthur-m-jr, name:goodwin-richard-n, name:walinsky-adam, name:johnson-lyndon-b, city:nyc]
+    tags: [name:kennedy-robert-f, name:schlesinger-arthur-m-jr, name:goodwin-richard-n, name:walinsky-adam, name:johnson-lyndon-b, city:nyc, a:place:new-york-city]
   - id: cal.1968-02-07.school-aid
     when: Feb. 7
     date: '1968-02-07'
@@ -1514,7 +1518,7 @@ entries:
       c: '72981058'
       rows:
         - 'w.westmoreland-soldier-reports 341–42: all'
-    tags: [name:westmoreland-william, name:cushman-robert-e-jr, place:da-nang]
+    tags: [name:westmoreland-william, name:cushman-robert-e-jr, place:da-nang, a:place:da-nang]
     time_range:
       - 1968-02-06T22:00Z
       - 1968-02-07T04:00Z
@@ -1529,7 +1533,7 @@ entries:
     thread: middle-east
     c: 'The White House, Yellow Room, 3 p.m. Mrs. Avraham Harman, leaving with her husband after nine years as Israel''s Ambassador, makes her farewell call on Mrs. Johnson: between 60 and 65 percent of the people of Israel are "Oriental" Jews; the press in Israel is free and "gives poor Prime Minister Eshkol a great deal of trouble"; on return her husband will head the Hebrew University.'
     n: '[[w.johnson-white-house-diary]], 628–29 (Lady Bird Johnson''s account). Mrs. Harman''s words as Mrs. Johnson recalls them. Names: Lady Bird Johnson, Harman, Eshkol.'
-    tags: [name:johnson-lady-bird, name:harman-avraham, name:eshkol-levi]
+    tags: [name:johnson-lady-bird, name:harman-avraham, name:eshkol-levi, a:polity:il]
   - id: cal.1968-02-07.china-leadership
     when: Feb. 7
     date: '1968-02-07'
@@ -1543,7 +1547,7 @@ entries:
       rows:
         - 'w.zedong-mao-zedong-nianpu VI, Feb. 7, 1968: 1, 2'
         - 'w.zhou-enlai-nianpu-1949-2020 III, 213: 1'
-    tags: [polity:prc, polity:drv, name:mao-zedong, name:ho-chi-minh, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing, name:ye-qun, vis:only:prc+drv]
+    tags: [polity:prc, polity:drv, name:mao-zedong, name:ho-chi-minh, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing, name:ye-qun, vis:only:prc+drv, a:place:peking]
   - id: cal.1968-02-07.china-leadership-2
     when: Feb. 7
     date: '1968-02-07'
@@ -1636,7 +1640,7 @@ entries:
     thread: vietnam-tet
     c: 'Wheeler to Westmoreland, JCS 1529: the enemy''s build-up at Khe Sanh may be meant to draw his troops north and expose the South; the 82d Airborne and half a Marine division could be sent. "If you need more troops, ask for them."'
     n: 'FRUS 1964–68, VI, doc. [63](https://history.state.gov/historicaldocuments/frus1964-68v06/d63), note 1 (JCS 1529, Feb. 7). [[w.westmoreland-soldier-reports]], 350–51 (the cable quoted, no day); [[w.barrett-uncertain-warriors]], 115 (Feb. 8: "if you need more troops ask for them"); [[w.drea-mcnamara-clifford-and-the-2011]], 182 (Feb. 8, the first of two cables: MACV needs reinforcements); 181 n.35 (msg JCS 1529 Wheeler to Westmoreland, 8 Feb 68). To check: Wheeler to Westmoreland, JCS 1529, Westmoreland Eyes Only message files, Feb. 1968, CMH (cited by [[w.drea-mcnamara-clifford-and-the-2011]], 181 n.35); [[w.schandler-unmaking-of-a-president]], 92, 95 (cited by [[w.barrett-uncertain-warriors]], 115 n.20). Made public: FRUS 1964–68, VI (2002). Check: the day: FRUS''s note has Feb. 7; Drea (182; 181 n.35) and Barrett (115) have Feb. 8. Names: Wheeler, Westmoreland.'
-    tags: [name:wheeler-earle, name:westmoreland-william]
+    tags: [name:wheeler-earle, name:westmoreland-william, a:place:khe-sanh]
   - id: cal.1968-02-08.south-carolina
     when: Feb. 8
     date: '1968-02-08'
@@ -1656,7 +1660,7 @@ entries:
         - 'via x.undated.undated-statement-with-mlk-signature-in: 1, 2, 3'
         - 'via x.1993.nelson-terror-in-the-night: 1, 2, 3'
         - 'w.white-making-of-the-president-1969 206: ?'
-    tags: [name:mcnair-robert-e, state:sc]
+    tags: [name:mcnair-robert-e, state:sc, a:place:south-carolina]
     short: the Orangeburg shootings
     time_range:
       - 1968-02-08T23:00Z
@@ -1678,7 +1682,7 @@ entries:
       c: 4ea8d488
       rows:
         - 'w.chester-american-melodrama 289: 1'
-    tags: [name:wallace-george-c, state:ca]
+    tags: [name:wallace-george-c, state:ca, a:place:washington, a:place:california]
     short: Wallace announces
     time_range:
       - 1968-02-08T14:00Z
@@ -1710,7 +1714,7 @@ entries:
         - 'w.goodwin-remembering-america 485: ?'
         - 'w.witcover-85-days 48: 1, 2'
         - 'w.shesol-mutual-contempt 414: 3'
-    tags: [name:kennedy-robert-f, city:chicago, ok:note-substance]
+    tags: [name:kennedy-robert-f, city:chicago, ok:note-substance, a:place:chicago]
     time_range:
       - 1968-02-08T17:00Z
       - 1968-02-08T22:00Z
@@ -1735,7 +1739,7 @@ entries:
     time: 1968-02-08T16:30Z
     time_approx: true
     place: washington
-    thread: europe-and-the-alliance
+    thread: britain
     also: [economy]
     c: 'Wilson in Washington.{1} Johnson reads him a briefing paper likening sterling''s plight to 1931; Wilson: exports better.{2} The British withdrawal from east of Suez not pressed, by the British record.{3}'
     n: '[[w.schwartz-lyndon-johnson-and-europe]], 198–99 (the talks, by the British record); [[w.johnson-white-house-diary]], 629–30 (Feb. 8: the conference with Wilson "supposed to last from 11:30 to one"; Johnson brings Wilson and his party of about fourteen to lunch on the second floor instead of the British Embassy, "talking and working until past 3:30"; nothing of sterling, the briefing paper or Suez). To check: record of talks, Johnson and Wilson, Feb. 8 and 9, 1968, PREM 13/2455, Public Record Office (cited by [[w.schwartz-lyndon-johnson-and-europe]], 199 n.67). See [[cal.1968-01-11.europe-and-the-alliance]]. Names: Wilson, Johnson.'
@@ -1745,7 +1749,7 @@ entries:
         - 'w.schwartz-lyndon-johnson-and-europe 198–99: 1, 2, 3'
         - 'via w.schwartz-lyndon-johnson-and-europe 199 n.67: 2'
         - 'w.johnson-white-house-diary 629–30: 1'
-    tags: [name:wilson-harold, name:johnson-lyndon-b]
+    tags: [name:wilson-harold, name:johnson-lyndon-b, a:place:washington, a:place:suez]
     time_zone: America/New_York
   - id: cal.1968-02-08.robert-kennedy-2
     when: Feb. 8
@@ -1763,7 +1767,7 @@ entries:
         - 'w.white-making-of-the-president-1969 9, 159: ?'
         - 'w.cohen-american-pharaoh 449–50: 1'
         - 'w.witcover-85-days 50: ?'
-    tags: [name:daley-richard-j, name:kennedy-robert-f, name:johnson-lyndon-b, city:chicago]
+    tags: [name:daley-richard-j, name:kennedy-robert-f, name:johnson-lyndon-b, city:chicago, a:place:chicago]
     time_range:
       - 1968-02-08T15:00Z
       - 1968-02-08T23:00Z
@@ -1807,7 +1811,7 @@ entries:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d63: 1'
         - 'w.westmoreland-soldier-reports 353: 2'
         - 'via x.1968-02-09.westmoreland-to-wheeler-feb-9-1968: 2'
-    tags: [name:westmoreland-william, name:wheeler-earle]
+    tags: [name:westmoreland-william, name:wheeler-earle, a:place:khe-sanh]
     time_range:
       - 1968-02-08T01:00Z
       - 1968-02-08T09:00Z
@@ -1830,7 +1834,7 @@ entries:
         - 'via x.1968.tonight-show-notice-for-feb-8: all'
         - 'via x.1997-09-28.belafonte-segment-on-cbs-60-minutes: all'
         - 'via x.undated.dates-and-barlow-eds-split-image: all'
-    tags: [name:king-martin-luther-jr, state:ny, city:nyc]
+    tags: [name:king-martin-luther-jr, state:ny, city:nyc, a:place:new-york-city]
   - id: cal.1968-02-08.jobs-and-wages-nyc
     when: Feb. 8
     date: '1968-02-08'
@@ -1845,7 +1849,7 @@ entries:
         - 'w.smith-on-his-own-terms 507–8: 1, 2, 3'
         - 'via x.undated.marshall-interview-by-smith: 2'
         - 'via x.undated.sweet-interview-by-smith: 2'
-    tags: [name:lindsay-john-v, name:rockefeller-nelson, name:odwyer-paul, state:ny, city:nyc]
+    tags: [name:lindsay-john-v, name:rockefeller-nelson, name:odwyer-paul, state:ny, city:nyc, a:place:new-york-city]
   - id: cal.1968-02-08.vietnam-congress
     when: Feb. 8
     date: '1968-02-08'
@@ -1887,12 +1891,12 @@ entries:
     date: '1968-02-08'
     time: 1968-02-09T03:27Z
     place: washington
-    thread: europe-and-the-alliance
+    thread: britain
     follows:
       - cal.1968-02-08.europe-and-the-alliance
     c: 'The White House, the State Dinner for Wilson, 150 guests. Wilson had warned Mrs. Johnson that his toast would be "quite long and quite serious," and that "Bill Fulbright wouldn''t like it." Johnson''s toast: "The American and British peoples are not short-distance crusaders. We are veteran campaigners, not amateurs, and we have never been quitters." On the songs: "Mr. Prime Minister, we could compromise and sing a duet. You sing ''God Save the Queen'' and I''ll sing ''God Bless America.''" Wilson''s toast backs the San Antonio formula for starting peace talks on Vietnam, tells of his explaining Britain''s stand to the Russian leaders in Moscow the month before, promises Britain''s part "both in negotiations and reconstruction in Vietnam," and says Johnson''s restraint over the Pueblo "will earn tribute from reasoning men everywhere." Robert Merrill sings. After, Johnson goes upstairs for the reports from Vietnam: "I''ve got to get back to Khe Sanh."'
     n: 'Toasts of the President and Prime Minister Wilson of the United Kingdom, [1968–69 Pub. Papers 209](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=287) (Feb. 8, 1968) (the hour in its note: the President''s toast, 10:27 p.m., the State Dining Room). [[w.johnson-white-house-diary]], 630–32 (Lady Bird Johnson''s account; the toasts in her quotation and paraphrase, not the texts). Merrill''s songs, "On the Road to Mandalay" and the Gershwin, had been called by the press an insult to the British Empire; Wilson sent word they were his favorites (629). After [[cal.1968-02-08.europe-and-the-alliance|the talks]]: the conference set for 11:30 to one, then lunch on the second floor, "talking and working until past 3:30"; the dinner that night ([[w.johnson-white-house-diary]], 629–30). See [[cal.1968-02-08.europe-and-the-alliance]]. Names: Wilson, Lady Bird Johnson, Fulbright, Johnson.'
-    tags: [name:wilson-harold, name:johnson-lady-bird, name:fulbright-j-william, name:johnson-lyndon-b, polity:uk, city:washington]
+    tags: [name:wilson-harold, name:johnson-lady-bird, name:fulbright-j-william, name:johnson-lyndon-b, polity:uk, city:washington, a:place:san-antonio, a:polity:uk, a:place:moscow, a:place:pueblo, a:place:khe-sanh]
     time_zone: America/New_York
   - id: cal.1968-02-08.vietnam-hanoi
     when: Feb. 8
@@ -1902,7 +1906,7 @@ entries:
     also: [vietnam-tet, vietnam]
     c: 'The Politburo''s secret cable no. 44 to Phạm Hùng and COSVN on the Alliance''s emergency manifesto, broadcast Feb. 7: it says nothing of overthrowing Thiệu and Kỳ, may make the Alliance seem neutral between the Americans and the Front, and leaves out the socialist countries. Not to be carried in the North; in the South, if broadcast already, to be passed over; COSVN to draft another. The alliances of Huế and central Trung Bộ, with good manifestos, not yet to join Saigon''s. Henceforth COSVN to cable its major statements in advance; the Politburo''s directives to be signed by the Politburo, particular matters by Lê Đức Thọ or Lê Văn Lương.'
     n: '*Điện mật của Bộ Chính trị số 44, ngày 8 tháng 2 năm 1968*, to "anh Bảy Cường và Trung ương Cục," signed "Bộ Chính trị." The calls of the Front''s central committee and the liberation armed forces'' command, and the command''s special communiqué no. 2, drafted in the North on the Politburo''s instructions (171). [[w.van-kien-dang-toan]], XXIX, 169–72. Made public: 2004. See [[cal.1968-01-21.vietnam-hanoi]]. Names: Phạm Hùng, Thiệu, Kỳ, Lê Đức Thọ, Lê Văn Lương.'
-    tags: [polity:drv, polity:us, polity:rvn, vis:only:drv, name:nguyen-van-thieu, name:nguyen-cao-ky, name:le-duc-tho, name:le-van-luong, name:pham-hung]
+    tags: [polity:drv, polity:us, polity:rvn, vis:only:drv, name:nguyen-van-thieu, name:nguyen-cao-ky, name:le-duc-tho, name:le-van-luong, name:pham-hung, a:place:hue, a:place:saigon]
   - id: cal.1968-02-08.china-leadership
     when: Feb. 8
     date: '1968-02-08'
@@ -1912,7 +1916,7 @@ entries:
       - cal.1968-02-08.china-leadership-2
     c: 'Zhou Enlai drafts for the Military Commission and the Cultural Revolution Group the comment forwarding the Hubei Military District provisional Party committee''s report on the Cultural Revolution in the province''s districts and counties: the report is very good, its points to be studied and followed. The report says six of eight districts and 49 of 77 counties and cities have revolutionary committees.'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 213 (Feb. 8, 1968). Made public: 2020. The order: after [[cal.1968-02-08.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 212, 213). Names: Zhou Enlai.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:place:hubei]
   - id: cal.1968-02-08.china-leadership-2
     when: Feb. 8
     date: '1968-02-08'
@@ -1929,7 +1933,7 @@ entries:
     also: [vietnam-hanoi]
     c: Huế. The Americans and Saigon open a heavy counterattack.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 110.'
-    tags: [polity:drv, polity:us]
+    tags: [polity:drv, polity:us, a:place:hue, a:place:saigon]
   - id: cal.1968-02-08.china-leadership-3
     when: Feb. 8
     date: '1968-02-08'
@@ -1962,7 +1966,7 @@ entries:
     thread: vietnam-tet
     c: Vĩnh Long city secured, with South Vietnamese and American reinforcements.
     n: '[[w.macv-command-history-1968]], 397 (Vĩnh Long City "secured on 8 February," with ARVN and US reinforcements). See [[cal.1968-02-05.vietnam-tet-3]].'
-    tags: [place:vinh-long]
+    tags: [place:vinh-long, a:place:vinh-long]
   - id: cal.1968-02-08.vietnam-tet-4
     when: Feb. 8
     date: '1968-02-08'
@@ -2014,7 +2018,7 @@ entries:
         - 'w.barrett-uncertain-warriors 115–16: 1'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d64: 1, 4, 2, 3, 6, 5'
         - 'w.berman-lyndon-johnsons-war 160–61: 6'
-    tags: [name:johnson-lyndon-b, name:wheeler-earle, name:rusk-dean, name:mcnamara-robert-s, name:clifford-clark, name:rostow-walt-w, name:westmoreland-william, name:nitze-paul, name:christian-george, name:johnson-tom]
+    tags: [name:johnson-lyndon-b, name:wheeler-earle, name:rusk-dean, name:mcnamara-robert-s, name:clifford-clark, name:rostow-walt-w, name:westmoreland-william, name:nitze-paul, name:christian-george, name:johnson-tom, a:place:gulf-of-tonkin, a:place:moscow, a:place:peking]
   - id: cal.1968-02-09.robert-kennedy
     when: Feb. 9
     date: '1968-02-09'
@@ -2027,7 +2031,7 @@ entries:
       rows:
         - 'w.palermo-in-his-own-right 106, 126: all'
         - 'via w.palermo-in-his-own-right 126 n.36: all'
-    tags: [name:helms-richard, name:christian-george, name:kennedy-robert-f, name:johnson-lyndon-b, name:nguyen-ngoc-loan]
+    tags: [name:helms-richard, name:christian-george, name:kennedy-robert-f, name:johnson-lyndon-b, name:nguyen-ngoc-loan, a:place:chicago]
     time_range:
       - 1968-02-09T14:00Z
       - 1968-02-09T22:00Z
@@ -2103,7 +2107,7 @@ entries:
       rows:
         - 'w.smith-on-his-own-terms 508–9: 1, 2'
         - 'via x.1968-02.albright-strike-chronology: 2'
-    tags: [name:rockefeller-nelson, name:lindsay-john-v, state:ny, city:nyc]
+    tags: [name:rockefeller-nelson, name:lindsay-john-v, state:ny, city:nyc, a:place:new-york-city]
   - id: cal.1968-02-09.jobs-and-wages-nyc-2
     when: Feb. 9, evening
     date: '1968-02-09'
@@ -2117,7 +2121,7 @@ entries:
       rows:
         - 'w.smith-on-his-own-terms 509–10: 1, 2, 3'
         - 'via x.1968-02.albright-strike-chronology: 2'
-    tags: [name:rockefeller-nelson, name:lindsay-john-v, state:ny, city:nyc]
+    tags: [name:rockefeller-nelson, name:lindsay-john-v, state:ny, city:nyc, a:place:new-york-city]
   - id: cal.1968-02-09.transportation-ny
     when: Feb. 9
     date: '1968-02-09'
@@ -2130,7 +2134,7 @@ entries:
       c: 625534a8
       rows:
         - 'w.smith-on-his-own-terms 509: all'
-    tags: [name:rockefeller-nelson, state:ny, city:nyc]
+    tags: [name:rockefeller-nelson, state:ny, city:nyc, a:place:new-york-city]
   - id: cal.1968-02-09.vietnam-khe-sanh
     when: Feb. 9
     date: '1968-02-09'
@@ -2143,7 +2147,7 @@ entries:
       rows:
         - 'w.macv-command-history-1968 1032: 1, 2'
         - 'w.cosmas-joint-chiefs-of-staff 147: 1'
-    tags: [name:abrams-creighton, name:nguyen-van-thieu, place:phu-bai]
+    tags: [name:abrams-creighton, name:nguyen-van-thieu, place:phu-bai, a:place:hue, a:place:phu-bai, a:place:saigon]
   - id: cal.1968-02-09.press-and-broadcasting
     when: Feb. 9
     date: '1968-02-09'
@@ -2156,6 +2160,7 @@ entries:
       rows:
         - 'w.macv-command-history-1968 955: all'
         - 'via w.macv-command-history-1968 955 n.15: all'
+    tags: [a:place:saigon, a:polity:us]
     time_range:
       - 1968-02-09T17:00Z
       - 1968-02-09T23:00Z
@@ -2174,7 +2179,7 @@ entries:
       c: ff28069f
       rows:
         - 'w.macv-command-history-1968 960: all'
-    tags: [name:abrams-creighton]
+    tags: [name:abrams-creighton, a:place:dmz]
     time_range:
       - 1968-02-09T13:00Z
       - 1968-02-09T16:00Z
@@ -2192,7 +2197,7 @@ entries:
       c: 922f3175
       rows:
         - 'w.shesol-mutual-contempt 414: all'
-    tags: [name:alsop-joseph, name:kennedy-robert-f]
+    tags: [name:alsop-joseph, name:kennedy-robert-f, a:place:chicago, a:polity:us]
     time_range:
       - 1968-02-09T14:00Z
       - 1968-02-09T22:00Z
@@ -2206,7 +2211,7 @@ entries:
     also: [india-and-china-cultural-revolution, china-army]
     c: Zhou Enlai strikes from "The Jiangxi Military District's experience in educating troops by the two lines" a sentence naming the district's commander, substitutes "certain leaders", and sends it to Mao and Lin Biao.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 213 (Feb. 9, 1968). Made public: 2020. Names: Zhou Enlai, Lin Biao, Mao Zedong.'
-    tags: [polity:prc, name:zhou-enlai, name:lin-biao, name:mao-zedong, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, name:lin-biao, name:mao-zedong, vis:only:prc, a:place:jiangxi]
   - id: cal.1968-02-09.vietnam-tet-2
     when: Feb. 9–12
     date: '1968-02-09'
@@ -2215,7 +2220,7 @@ entries:
     also: [vietnam-hanoi]
     c: Huế, the northern wing. From Feb. 9 to 12 the forces fight enemy counterattacks without a break. Feb. 11 Battalion 1 of the American 5th Marines is added in the Triangle, bringing the enemy there to 16 American and Saigon battalions.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 110–11. See [[cal.1968-02-08.vietnam-tet-2]].'
-    tags: [polity:drv, polity:us, polity:rvn]
+    tags: [polity:drv, polity:us, polity:rvn, a:place:hue, a:place:saigon]
   - id: cal.1968-02-09.china-leadership-2
     when: Feb. 9
     date: '1968-02-09'
@@ -2241,7 +2246,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v29p1/d180: 1, 2'
         - 'w.longley-lbjs-1968 47–48: 1'
-    tags: [name:vance-cyrus, name:johnson-lyndon-b, name:park-chung-hee]
+    tags: [name:vance-cyrus, name:johnson-lyndon-b, name:park-chung-hee, a:place:seoul]
     short: Vance at Seoul
   - id: cal.1968-02-10.jobs-and-wages-nyc
     when: Feb. 10
@@ -2256,7 +2261,7 @@ entries:
       rows:
         - 'w.cq-weekly-report Aug. 16, 1968, 2186: ?'
         - 'w.smith-on-his-own-terms 510: 2, 4'
-    tags: [state:ny, city:nyc, name:lindsay-john-v, name:rockefeller-nelson]
+    tags: [state:ny, city:nyc, name:lindsay-john-v, name:rockefeller-nelson, a:place:new-york-city]
   - id: cal.1968-02-10.robert-kennedy
     when: Feb. 10
     date: '1968-02-10'
@@ -2289,7 +2294,7 @@ entries:
       rows:
         - 'w.palermo-in-his-own-right 126–27: all'
         - 'via w.palermo-in-his-own-right 127 n.39: all'
-    tags: [name:fulbright-j-william, name:kennedy-robert-f]
+    tags: [name:fulbright-j-william, name:kennedy-robert-f, a:place:chicago]
     time_range:
       - 1968-02-10T14:00Z
       - 1968-02-10T22:00Z
@@ -2303,7 +2308,7 @@ entries:
     thread: elections-1968-republican-nomination
     c: New Hampshire. Reagan's backers call off a write-in for him in the Mar. 12 primary.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 415. Names: Reagan.'
-    tags: [name:reagan-ronald]
+    tags: [name:reagan-ronald, a:place:new-hampshire]
   - id: cal.1968-02-10.elections-1968-state-conventions
     when: Feb. 10
     date: '1968-02-10'
@@ -2311,7 +2316,7 @@ entries:
     thread: elections-1968-state-conventions
     c: Oklahoma. The Republican district conventions choose twelve delegates.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 426.'
-    tags: [state:ok]
+    tags: [state:ok, a:place:oklahoma]
   - id: cal.1968-02-10.vietnam-tet
     when: Feb. 10
     date: '1968-02-10'
@@ -2324,7 +2329,7 @@ entries:
       rows:
         - 'w.clifford-counsel-to-the-president-2 477: all'
         - 'via w.clifford-counsel-to-the-president-2 477 n.13: all'
-    tags: [name:westmoreland-william, name:sharp-u-s-grant, name:wheeler-earle, place:khe-sanh]
+    tags: [name:westmoreland-william, name:sharp-u-s-grant, name:wheeler-earle, place:khe-sanh, a:place:khe-sanh, a:place:dmz]
     time_range:
       - 1968-02-10T01:00Z
       - 1968-02-10T09:00Z
@@ -2347,7 +2352,7 @@ entries:
         - 'w.clifford-counsel-to-the-president-2 477: 2'
         - 'w.berman-lyndon-johnsons-war 162: ?'
         - 'w.drea-mcnamara-clifford-and-the-2011 182: ?'
-    tags: [name:johnson-lyndon-b, name:mcnamara-robert-s, name:clifford-clark, name:vo-nguyen-giap, name:westmoreland-william]
+    tags: [name:johnson-lyndon-b, name:mcnamara-robert-s, name:clifford-clark, name:vo-nguyen-giap, name:westmoreland-william, a:place:khe-sanh]
   - id: cal.1968-02-10.elections-1968-2
     when: Feb. 10–11
     date: '1968-02-10'
@@ -2367,12 +2372,12 @@ entries:
     place: phuc-yen
     thread: vietnam-air-war
     c: The first sighting of Soviet-built IL-28 jet bombers at Phúc Yên airfield near Hanoi.
-    n: '[[w.macv-command-history-1968]], 1032.'
+    n: '[[w.macv-command-history-1968]], 1032. Made public: [[w.macv-command-history-1968]], 1032 (1969).'
     src:
       c: 550cd62c
       rows:
         - 'w.macv-command-history-1968 1032: all'
-    tags: [place:phuc-yen]
+    tags: [place:phuc-yen, a:place:phuc-yen, a:place:hanoi]
   - id: cal.1968-02-10.robert-kennedy-3
     when: Feb. 10
     date: '1968-02-10'
@@ -2397,7 +2402,7 @@ entries:
       c: f7dd1d03
       rows:
         - 'w.schlight-united-states-air-force 284: all'
-    tags: [name:momyer-william-w]
+    tags: [name:momyer-william-w, a:place:khe-sanh]
   - id: cal.1968-02-10.elections-1968-mccarthy
     when: Feb. 10
     date: '1968-02-10'
@@ -2418,15 +2423,15 @@ entries:
     also: [vietnam-tet]
     c: 'The Politburo''s secret cable to COSVN, Region V and the Trị–Thiên committee: the Saigon armed forces'' letter of resolve to Hồ Chí Minh not to be published, the enemy could twist it; it will be given him and kept. The armed forces in the South not to declare in public their obedience to the Party and to Hồ; the Front''s role to be put forward, the Party''s leadership spoken of only within.'
     n: '*Điện mật của Bộ Chính trị, ngày 10 tháng 2 năm 1968*, signed for the Politburo by Lê Đức Thọ. [[w.van-kien-dang-toan]], XXIX, 173. Made public: 2004. Names: Hồ Chí Minh.'
-    tags: [polity:drv, vis:only:drv, name:ho-chi-minh, name:le-duc-tho]
+    tags: [polity:drv, vis:only:drv, name:ho-chi-minh, name:le-duc-tho, a:place:saigon]
   - id: cal.1968-02-10.china-leadership
     when: Feb. 10
     date: '1968-02-10'
     thread: china-zhou
-    also: [india-and-china-cultural-revolution, china-industry-coal, china-transport]
+    also: [india-and-china-cultural-revolution, china-coal, china-transport]
     c: Zhou Enlai convenes the State Council business group on farm output, coal and rail traffic, with Li Xiannian, Su Jing, Zhao Qimin, Peng Deqing, Wang Su and Fan Wencai.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 213–214 (Feb. 10, 1968). Made public: 2020. Names: Zhou Enlai, Li Xiannian, Su Jing.'
-    tags: [polity:prc, name:zhou-enlai, name:li-xiannian, vis:only:prc, name:su-jing]
+    tags: [polity:prc, name:zhou-enlai, name:li-xiannian, vis:only:prc, name:su-jing, a:place:deqing-guangdong]
   - id: cal.1968-02-10.china-leadership-2
     when: Feb. 10
     date: '1968-02-10'
@@ -2434,12 +2439,12 @@ entries:
     thread: china-zhou-foreign
     also: [africa, china-foreign]
     c: Zhou receives nine friends from the Congo (Brazzaville).
-    n: '[[w.zhou-enlai-waijiao-huodong]], 522 (Feb. 10, 1968; Beijing; the time not given). The book names the first 鲍西纳·乔治. Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 522 (Feb. 10, 1968; Beijing; the time not given). The book names the first 鲍西纳·乔治. Made public: [[w.zhou-enlai-waijiao-huodong]], 522 (1993; marking not seen). Names: Zhou Enlai.'
     src:
       c: 5cac0023
       rows:
         - 'w.zhou-enlai-waijiao-huodong 522: all'
-    tags: [polity:prc, name:zhou-enlai, polity:cg]
+    tags: [polity:prc, name:zhou-enlai, polity:cg, a:place:brazzaville]
   - id: cal.1968-02-10.china-leadership-3
     when: Feb. 10
     date: '1968-02-10'
@@ -2452,7 +2457,7 @@ entries:
       rows:
         - 'w.jianguo-yilai-mao-zedong XIX, 218–219: all'
         - 'via w.jianguo-yilai-mao-zedong XIX, 219 n.1: all'
-    tags: [polity:prc, name:mao-zedong, name:lin-biao, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:mao-zedong, name:lin-biao, name:zhou-enlai, vis:only:prc, a:place:jiangxi]
   - id: cal.1968-02-10.vietnam-khe-sanh-2
     when: Feb. 10
     date: '1968-02-10'
@@ -2460,8 +2465,8 @@ entries:
     thread: vietnam-khe-sanh
     also: [vietnam-hanoi]
     c: Tà Cơn, Route 9. After the fall of Làng Vây, the front command decides to besiege Tà Cơn and force the enemy out to relieve it; the siege opens Feb. 10. Division 325 holds the north and northwest against hills 845 and 832 and Động Tri; mortars of 82 mm and 12.7 mm machine guns hold the enemy down from a distance. The enemy, busy with Huế, does not relieve; it takes hills 550, 595 and 573 to complete its defense.
-    n: '[[w.lich-su-khang-chien-chong-my]], V, 153–54. See [[cal.1968-02-07.vietnam]]. Made public: 2013.'
-    tags: [polity:drv, polity:us, vis:only:drv]
+    n: '[[w.lich-su-khang-chien-chong-my]], V, 153–54. See [[cal.1968-02-07.vietnam]]. Made public: 2013. Printed for internal circulation: the first edition of [[w.lich-su-khang-chien-chong-my]] (1995–2012).'
+    tags: [polity:drv, polity:us, vis:only:drv, a:place:ta-con, a:place:hue]
   - id: cal.1968-02-10.china-leadership-4
     when: Feb. 10
     date: '1968-02-10'
@@ -2477,7 +2482,7 @@ entries:
     also: [japan-and-korea-pueblo]
     c: 'Gallup, Feb. 1–6: the North Korean situation involving the *Pueblo* likely to lead to war: is 45 percent, is not 41. What the United States should do: get the ship back, using force if necessary, 40; negotiate as at present 21; negotiate to a point, then use force, 6; apologize for spying 2. Johnson''s handling of it: approve 47, disapprove 33.'
     n: '[[w.gallup-poll]], III, 2105. Names: Johnson.'
-    tags: [name:johnson-lyndon-b]
+    tags: [name:johnson-lyndon-b, a:polity:us]
   - id: cal.1968-02-11.war-opposition
     when: Feb. 11
     date: '1968-02-11'
@@ -2486,7 +2491,7 @@ entries:
     also: [elections-1968-chicago, black-nationalism]
     c: Chicago. The National Mobilization hosts delegates of black organizations, SNCC and CORE among them. Rennie Davis and Carlos Russell on a national structure joining black organizations and the white protest groups.
     n: '[[w.rights-in-conflict-convention-week]], 25. See [[cal.1967-12-18.war-opposition]]. Names: Davis.'
-    tags: [name:davis-rennie, state:il, city:chicago]
+    tags: [name:davis-rennie, state:il, city:chicago, a:place:chicago]
   - id: cal.1968-02-11.vietnam-tet
     when: Feb. 11
     date: '1968-02-11'
@@ -2516,7 +2521,7 @@ entries:
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d51: 1'
         - 'w.westmoreland-soldier-reports 338: 2'
-    tags: [name:johnson-lyndon-b, name:westmoreland-william]
+    tags: [name:johnson-lyndon-b, name:westmoreland-william, a:place:khe-sanh]
     time_range:
       - 1968-02-11T14:00Z
       - 1968-02-11T22:00Z
@@ -2536,7 +2541,7 @@ entries:
         - 'w.branch-at-canaans-edge 692: all'
         - 'via x.1968-02-11.new-york-times-feb-11-1968: all'
         - 'via x.1968-02-11.action-committee-meeting-paschals-motor-hotel: all'
-    tags: [name:king-martin-luther-jr, state:ga, city:atlanta]
+    tags: [name:king-martin-luther-jr, state:ga, city:atlanta, a:place:atlanta]
     time_range:
       - 1968-02-11T14:00Z
       - 1968-02-11T22:00Z
@@ -2556,7 +2561,7 @@ entries:
         - 'w.branch-at-canaans-edge 692–93: all'
         - 'via x.1968-05-29.charles-blackburn-oral-history-by-selma: all'
         - 'via x.1999.honey-michael-keith-black-workers-remember: all'
-    tags: [state:tn, city:memphis]
+    tags: [state:tn, city:memphis, a:place:memphis]
     time_range:
       - 1968-02-12T00:00Z
       - 1968-02-12T09:00Z
@@ -2572,7 +2577,7 @@ entries:
       c: f64065e7
       rows:
         - 'w.smith-on-his-own-terms 510: all'
-    tags: [name:lindsay-john-v, name:rockefeller-nelson, state:ny, city:nyc]
+    tags: [name:lindsay-john-v, name:rockefeller-nelson, state:ny, city:nyc, a:place:new-york-city]
   - id: cal.1968-02-11.vietnam-order-of-battle
     when: Feb. 11
     date: '1968-02-11'
@@ -2601,7 +2606,7 @@ entries:
       c: 89ec4e4e
       rows:
         - 'w.macv-command-history-1968 73: all'
-    tags: [name:tran-do]
+    tags: [name:tran-do, a:place:saigon]
   - id: cal.1968-02-11.defense
     when: Feb. 11
     date: '1968-02-11'
@@ -2612,6 +2617,7 @@ entries:
       c: e3977144
       rows:
         - 'w.drea-mcnamara-clifford-and-the-2011 483: all'
+    tags: [a:place:san-francisco, a:place:oakland]
   - id: cal.1968-02-11.china-leadership
     when: Feb. 11
     date: '1968-02-11'
@@ -2655,7 +2661,7 @@ entries:
         - 'w.taylor-swords-and-plowshares 385: 2, 5'
         - 'w.barrett-uncertain-warriors 116: 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d68: 1, 2, 5'
-    tags: [name:westmoreland-william, name:johnson-lyndon-b]
+    tags: [name:westmoreland-william, name:johnson-lyndon-b, a:place:quang-tri]
     time_zone: Asia/Ho_Chi_Minh
   - id: cal.1968-02-12.king
     when: Feb. 12
@@ -2675,7 +2681,7 @@ entries:
         - 'via x.undated.goulden-joseph-c-jerry-wurf-labors: 1, 2, 3'
         - 'via x.1968-02-13.loeb-issues-order-to-stop-garbage: 1, 2, 3'
         - 'w.bernstein-guns-or-butter 493: ?'
-    tags: [name:loeb-henry, state:tn, city:memphis]
+    tags: [name:loeb-henry, state:tn, city:memphis, a:place:memphis]
     short: the Memphis strike
   - id: cal.1968-02-12.vietnam-congress
     when: Feb. 12
@@ -2711,7 +2717,7 @@ entries:
     thread: transportation
     c: 'Las Vegas. Boyd to the American Road Builders: the cities can no longer "undertake extensive road building" for the automobile without weighing rail or other mass transit; the urban Interstates slowed or stalled "in city after city."'
     n: '[[w.cq-weekly-report]], June 7, 1968, 1402. Names: Boyd.'
-    tags: [name:boyd-alan-s, state:nv]
+    tags: [name:boyd-alan-s, state:nv, a:place:las-vegas]
   - id: cal.1968-02-12.elections-1968
     when: Feb. 12
     date: '1968-02-12'
@@ -2723,7 +2729,7 @@ entries:
       rows:
         - 'w.white-making-of-the-president-1969 88: ?'
         - 'w.bernstein-guns-or-butter 484: 1'
-    tags: [name:brown-sam, name:mccarthy-eugene-j, state:nh]
+    tags: [name:brown-sam, name:mccarthy-eugene-j, state:nh, a:place:new-hampshire]
   - id: cal.1968-02-12.republican-party-congress
     when: Feb. 12
     date: '1968-02-12'
@@ -2735,7 +2741,7 @@ entries:
       c: 04693377
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt4/pdf/GPO-CRECB-1968-pt4-1-1.pdf#page=57: all'
-    tags: [name:taft-robert-jr, name:fulbright-j-william]
+    tags: [name:taft-robert-jr, name:fulbright-j-william, a:place:los-angeles]
   - id: cal.1968-02-12.vietnam-205000
     when: Feb. 12
     date: '1968-02-12'
@@ -2780,19 +2786,19 @@ entries:
     thread: china-class-ranks
     also: [china-army]
     c: 'Nanning 南寧, the Guangxi Military District. Over 5,000 of the "4·22" rally to keep Unit 6984: "we kneel before Chairman Mao''s picture ... keep the 6984."'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 507. To check: [[w.guangxi-wenge-dashi-nianbiao]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 501 n.45). See [[cal.1968-02.china-leadership-5]]. Names: Mao Zedong.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 507. Made public: [[w.guangxi-wenge-dashi-nianbiao]] (1990; marking not seen). To check: [[w.guangxi-wenge-dashi-nianbiao]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 501 n.45). See [[cal.1968-02.china-leadership-5]]. Names: Mao Zedong. Check: whether [[w.guangxi-wenge-dashi-nianbiao]] prints the act; if not, the next in line is [[w.yang-jisheng-tiandi-fanfu]], I, 507 (2016; marking not seen).'
     src:
       c: 8b44896f
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 507: all'
-    tags: [polity:prc, name:mao-zedong]
+    tags: [polity:prc, name:mao-zedong, a:place:nanning, a:place:guangxi]
   - id: cal.1968-02-12.china-leadership-3
     when: Feb. 12
     date: '1968-02-12'
     thread: china-foreign
     c: '"Doukesen" 窦克森, the Netherlands'' new chargé d''affaires in China, presents his letter of appointment to Chen Yi 陈毅.'
-    n: '[[w.chen-yi-nianpu]], 1199. The words: 上午 (1199). Names: Chen Yi.'
-    tags: [polity:prc, polity:nl, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 1199. The words: 上午 (1199). Made public: [[w.chen-yi-nianpu]], 1199 (1995; marking not seen). Names: Chen Yi.'
+    tags: [polity:prc, polity:nl, name:chen-yi, ok:fields-place, a:polity:nl, a:polity:prc]
     time_range:
       - 1968-02-11T22:00Z
       - 1968-02-12T04:00Z
@@ -2871,7 +2877,7 @@ entries:
     also: [transportation, cities-and-housing]
     c: Seattle and King County vote on Forward Thrust's twelve bond propositions, each needing 60 percent. Seven carry, among them parks, $118 million, 64.7 percent; a domed stadium, $40 million, 62.3; arterial highways, $81.6 million, 62.2. Rapid transit, $385 million with $765 million federal, fails, 50.8 percent; low-income housing, $3 million, 57.9.
     n: 'Votes: [Wikipedia, "Forward Thrust"](https://en.wikipedia.org/wiki/Forward_Thrust), from HistoryLink; Check: the King County canvass, Feb. 13, 1968. To check: [[w.schwantes-pacific-northwest]]; [[w.peirce-pacific-states-of-america]]. See [[cal.1964-03-10.mayors-seattle]].'
-    tags: [state:wa, city:seattle]
+    tags: [state:wa, city:seattle, a:place:seattle]
     short: Forward Thrust
   - id: cal.1968-02-13.robert-kennedy
     when: Feb. 13
@@ -2887,7 +2893,7 @@ entries:
         - 'w.schlesinger-robert-kennedy-and-his 845–46: 1, 2'
         - 'via w.schlesinger-robert-kennedy-and-his 846 n.20: 1, 2'
         - 'w.goodwin-remembering-america 479–80: 1'
-    tags: [name:goodwin-richard-n, name:kennedy-robert-f, name:kennedy-edward-m, state:ma]
+    tags: [name:goodwin-richard-n, name:kennedy-robert-f, name:kennedy-edward-m, state:ma, a:place:boston]
     time_range:
       - 1968-02-13T22:00Z
       - 1968-02-14T05:00Z
@@ -2954,7 +2960,7 @@ entries:
         - 'w.clifford-counsel-to-the-president-2 479: 2'
         - 'https://history.state.gov/historicaldocuments/frus1964-68v06/d74: 1, 2, 3'
         - 'w.longley-lbjs-1968 64 n.30: 3'
-    tags: [name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:helms-richard, name:wheeler-earle, name:clifford-clark, name:rostow-walt-w]
+    tags: [name:johnson-lyndon-b, name:rusk-dean, name:mcnamara-robert-s, name:helms-richard, name:wheeler-earle, name:clifford-clark, name:rostow-walt-w, a:place:khe-sanh, a:place:hanoi, a:place:haiphong]
   - id: cal.1968-02-13.court-fortas
     when: Feb. 13
     date: '1968-02-13'
@@ -2967,7 +2973,7 @@ entries:
       rows:
         - 'w.mann-walls-of-jericho 494: all'
         - 'via w.mann-walls-of-jericho 494 n.nothing-however-hastened-the-disintegration: all'
-    tags: [name:russell-richard-b, name:talmadge-herman-e, state:ga, name:johnson-lyndon-b]
+    tags: [name:russell-richard-b, name:talmadge-herman-e, state:ga, name:johnson-lyndon-b, a:place:savannah, a:place:georgia]
     time_range:
       - 1968-02-13T14:00Z
       - 1968-02-13T22:00Z
@@ -2984,7 +2990,7 @@ entries:
       c: 9216846c
       rows:
         - 'w.macv-command-history-1968 245, 247: 1'
-    tags: [place:da-nang]
+    tags: [place:da-nang, a:place:california, a:place:da-nang, a:place:fort-bragg]
     time_range:
       - 1968-02-13T14:00Z
       - 1968-02-13T22:00Z
@@ -3003,11 +3009,12 @@ entries:
     thread: china
     also: [vietnam-air-war]
     c: One of two unarmed Navy A-1 Skyraiders flying from Cubi Point to Yankee Station strays over Hainan and is shot down, the ninth incident between Chinese and American aircraft since September 1965.
-    n: '[[w.macv-command-history-1968]], 1033.'
+    n: '[[w.macv-command-history-1968]], 1033. Made public: [[w.macv-command-history-1968]], 1033 (1969).'
     src:
       c: 4b5927e3
       rows:
         - 'w.macv-command-history-1968 1033: all'
+    tags: [a:place:hainan]
   - id: cal.1968-02-13.vietnam-205000-4
     when: Feb. 13
     date: '1968-02-13'
@@ -3062,7 +3069,7 @@ entries:
     also: [china-zhou-cr]
     c: Zhou Enlai, learning that the delegates of Yunnan's two factions in Peking have agreed to stop armed fights, restore transport and keep post and telegraph clear, tells the Cultural Revolution Group's liaison members to receive both delegations and the Kunming Military Region's people in Peking that night.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 214 (Feb. 13, 1968). Made public: 2020. Names: Zhou Enlai.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:place:yunnan, a:place:peking, a:place:kunming]
   - id: cal.1968-02-13.china-leadership-2
     when: Feb. 13
     date: '1968-02-13'
@@ -3078,7 +3085,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 214–215: ?'
         - 'w.jianguo-yilai-mao-zedong XIX, 220–221: 2'
         - 'via w.jianguo-yilai-mao-zedong XIX, 220 n.1: 1, 2'
-    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, vis:only:prc, a:place:peking]
   - id: cal.1968-02-13.china-leadership-3
     when: Feb. 13
     date: '1968-02-13'
@@ -3110,7 +3117,7 @@ entries:
     also: [vietnam-hanoi]
     c: Quế Chữ, Bôn Trì and Bôn Phổ, outside Huế. The enemy attacks from Liễu Cốc Thượng toward Quế Chữ and from Rú Lầu toward Bôn Trì and Bôn Phổ; the forces strike hard at the enemy's rear and push him back. That evening Battalion 9 of Regiment 8 goes into the citadel to reinforce it; the enemy has gained strength and the forces turn to defend the four gates, Chánh Tây, Hữu, Thượng Tứ and Đông Ba, and the road from Route 1 into An Hòa. Battalion 815 of Regiment 9 is brought from the southern wing to replace Battalion 816, which is sent into the city.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 111–12. See [[cal.1968-02-08.vietnam-tet-2]]. The history gives the Battalion 815 move without a day.'
-    tags: [polity:drv, polity:us, polity:rvn, ok:fields-time]
+    tags: [polity:drv, polity:us, polity:rvn, ok:fields-time, a:place:hue, a:place:an-hoa-quang-ngai]
   - id: cal.1968-02-13.china-leadership-5
     when: Feb. 13
     date: '1968-02-13'
@@ -3119,8 +3126,8 @@ entries:
     follows:
       - cal.1968-02-13.china-leadership-3
     c: Chen Yi 陈毅 at the banquet of Nguyễn Văn Quảng 阮文广, head of the South Vietnam National Liberation Front's permanent mission in China, for the seventh anniversary of the unification of the South Vietnamese people's liberation armed forces.
-    n: '[[w.chen-yi-nianpu]], 1200. The words: 晚上 (1200). The order: after [[cal.1968-02-13.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1199–1200, 1200). Names: Chen Yi, Nguyễn Văn Quảng.'
-    tags: [polity:prc, polity:nlf, name:chen-yi, ok:fields-place, name:nguyen-van-quang]
+    n: '[[w.chen-yi-nianpu]], 1200. The words: 晚上 (1200). The order: after [[cal.1968-02-13.china-leadership-3]], the printed order alone ([[w.chen-yi-nianpu]], 1199–1200, 1200). Made public: [[w.chen-yi-nianpu]], 1200 (1995; marking not seen). Names: Chen Yi, Nguyễn Văn Quảng.'
+    tags: [polity:prc, polity:nlf, name:chen-yi, ok:fields-place, name:nguyen-van-quang, a:polity:rvn, a:polity:prc]
     time_range:
       - 1968-02-13T11:00Z
       - 1968-02-13T14:00Z
@@ -3201,7 +3208,7 @@ entries:
     also: [latin-america]
     c: 'Johnson: the United States will sign Protocol II of the Treaty of Tlatelolco, respecting Latin America''s denuclearized status; the Senate''s consent needed. The treaty signed by 21 States of the region, ratified by Mexico and Brazil.'
     n: 'Statement by the President on the Treaty for the Prohibition of Nuclear Weapons in Latin America, [1968–69 Pub. Papers 223](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=301) (Feb. 14, 1968). [[w.cq-weekly-report]], Mar. 1, 1968, 414. Names: Johnson.'
-    tags: [name:johnson-lyndon-b]
+    tags: [name:johnson-lyndon-b, a:polity:us, a:polity:mx, a:polity:br]
     time_range:
       - 1968-02-14T14:00Z
       - 1968-02-14T22:00Z
@@ -3222,7 +3229,7 @@ entries:
     thread: elections-1968-johnson
     c: The New York State Democratic Committee endorses Johnson for re-election.
     n: '[[w.cq-weekly-report]], Aug. 16, 1968, 2186 To check: CQ''s report at the time, Weekly Report p. 360 (cited by [[w.cq-weekly-report]], Aug. 16, 1968, 2186). Names: Johnson.'
-    tags: [name:johnson-lyndon-b, state:ny]
+    tags: [name:johnson-lyndon-b, state:ny, a:place:new-york-city]
   - id: cal.1968-02-14.economy-gold
     when: Feb. 14
     date: '1968-02-14'
@@ -3283,7 +3290,7 @@ entries:
       rows:
         - 'w.johns-vietnams-second-front 191: all'
         - 'via w.johns-vietnams-second-front 191 n.123: all'
-    tags: [name:nixon-richard-m, city:boston]
+    tags: [name:nixon-richard-m, city:boston, a:place:boston, a:polity:rvn]
   - id: cal.1968-02-15.economy-surcharge
     when: Feb. 15
     date: '1968-02-15'
@@ -3319,7 +3326,7 @@ entries:
     thread: elections-1968-congress
     c: California. Cecil King (D), of the 17th District, will not seek re-election.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 423. Names: King.'
-    tags: [name:king-cecil-r, state:ca]
+    tags: [name:king-cecil-r, state:ca, a:place:california]
   - id: cal.1968-02-15.king-poor-peoples
     when: Feb. 15–17
     date: '1968-02-15'
@@ -3343,7 +3350,7 @@ entries:
         - 'via x.2004.citizen-king-a-roja-production-for: all'
         - 'via x.1968.assassination-attempt-in-plane-1968-a: all'
         - 'via x.1968-03-31.jose-iglesias-dr-kings-march-on: all'
-    tags: [name:king-martin-luther-jr, name:williams-hosea, state:ms, state:al]
+    tags: [name:king-martin-luther-jr, name:williams-hosea, state:ms, state:al, a:place:birmingham, a:place:selma, a:place:montgomery]
   - id: cal.1968-02-15.vietnam-air-war
     when: Feb. 15
     date: '1968-02-15'
@@ -3359,6 +3366,7 @@ entries:
         - 'via x.1968-02-10.comusmacv-mac-1909-to-cincpac-101410z-feb: 1'
         - 'via x.1968-02-13.jcs-9947-to-cincpac-and-cincsac-131611z: 1'
         - 'via x.1968-04-02.jcs-2472-254-2-2-apr-68: 1'
+    tags: [a:place:khe-sanh, a:place:kadena]
   - id: cal.1968-02-15.china-leadership
     when: Feb. 15
     date: '1968-02-15'
@@ -3367,15 +3375,15 @@ entries:
     also: [india-and-china-cultural-revolution]
     c: 'Zhou Enlai receives Zhejiang''s army cadres and the "Lianzong" and "Hongbao" delegates in Peking and conveys Mao''s instruction of Feb. 12: Jiang Hua, from history, is good, went up Jinggangshan with Mao, and the Center does not count him among those to be overthrown.'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 215 (Feb. 15, 1968); [[w.macfarquhar-maos-last-revolution]], 253 (Zhou Enlai to the Zhejiang delegation: drag out not only capitalist roaders but bad people in their own ranks, some come "from across the ocean," others "out of the sky"). Made public: abroad, [[w.macfarquhar-maos-last-revolution]], 253 (2006); in China, [[w.zhou-enlai-nianpu-1949-2020]], III, 215 (2020; copyright page seen: no 内部 mark). Circulated in China: Zhou''s talk to the Zhejiang delegation, in *Xuexi ziliao* (Tsinghua University Jinggangshan Struggle-Criticize-Transform Battle Regiment, a Red Guard printing), no. 117, Feb. 20, 1968, 4 (cited by [[w.macfarquhar-maos-last-revolution]], 253 n.3). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition). Names: Zhou Enlai, Mao Zedong, Jiang Hua. Check: whether the 1997 edition prints it; if so, Made public: in China, [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen).'
-    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, vis:only:prc, name:jiang-hua]
+    tags: [polity:prc, name:zhou-enlai, name:mao-zedong, vis:only:prc, name:jiang-hua, a:place:zhejiang, a:place:peking, a:place:jinggangshan]
   - id: cal.1968-02-15.vietnam-tet
     when: Feb. 15
     date: '1968-02-15'
     thread: vietnam-tet
     also: [vietnam-hanoi]
     c: 'The Central Military Party Committee orders Huế held: "the citadel must be held for the interest of the whole South and of Trị–Thiên itself", when the Regional Committee and the front''s directing group had meant to pull out.'
-    n: '[[w.lich-su-khang-chien-chong-my]], V, 111. Made public: 2013. Check: the clock and the means; the history says "đêm 15-2".'
-    tags: [polity:drv, vis:only:drv, ok:fields-place]
+    n: '[[w.lich-su-khang-chien-chong-my]], V, 111. Made public: 2013. Printed for internal circulation: the first edition of [[w.lich-su-khang-chien-chong-my]] (1995–2012). Check: the clock and the means; the history says "đêm 15-2".'
+    tags: [polity:drv, vis:only:drv, ok:fields-place, a:place:hue]
   - id: cal.1968-02-15.vietnam-205000
     when: Feb. 15
     date: '1968-02-15'
@@ -3449,7 +3457,7 @@ entries:
     thread: elections-1968-republican-nomination
     c: Wisconsin. Rockefeller takes his name off the Republican primary ballot of Apr. 2.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 426. [[w.cq-weekly-report]], Aug. 16, 1968, 2186 (Rockefeller''s affidavit, Feb. 16). Names: Rockefeller.'
-    tags: [name:rockefeller-nelson, state:wi]
+    tags: [name:rockefeller-nelson, state:wi, a:place:wisconsin]
   - id: cal.1968-02-16.elections-1968
     when: Feb. 16
     date: '1968-02-16'
@@ -3464,7 +3472,7 @@ entries:
         - 'w.smith-on-his-own-terms 507, 511–12: 1, 2, 3'
         - 'via x.1968-02-19.schlesinger-journal-feb-19-1968: 1, 2, 3'
         - 'w.schlesinger-journals 277–79: 3'
-    tags: [name:rockefeller-nelson, name:schlesinger-arthur-m-jr, name:kissinger-henry-a, name:romney-george-w, name:nixon-richard-m]
+    tags: [name:rockefeller-nelson, name:schlesinger-arthur-m-jr, name:kissinger-henry-a, name:romney-george-w, name:nixon-richard-m, a:place:new-york-city, a:place:new-hampshire, a:place:oregon]
     time_range:
       - 1968-02-16T16:00Z
       - 1968-02-16T21:00Z
@@ -3485,6 +3493,7 @@ entries:
       c: 43dd399f
       rows:
         - 'w.macv-command-history-1968 842: all'
+    tags: [a:place:vientiane, a:place:hanoi]
   - id: cal.1968-02-16.robert-kennedy-campaign-decision
     when: Feb. 16
     date: '1968-02-16'
@@ -3514,7 +3523,7 @@ entries:
       - cal.1968-02-16.china-leadership
     c: Zhou Enlai at the Cultural Revolution Group's liaison meeting; beforehand he proposes to Chen Boda, Kang Sheng and Jiang Qing that Chen Xilian and Song Renqiong attend to discuss the make-up of the Jilin revolutionary committee's leadership.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 215 (Feb. 16, 1968). Made public: 2020. The order: after [[cal.1968-02-16.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 215, its order on the page). Names: Zhou Enlai, Chen Boda, Kang Sheng, Jiang Qing, Chen Xilian, Song Renqiong.'
-    tags: [polity:prc, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing, name:chen-xilian, vis:only:prc, name:song-renqiong]
+    tags: [polity:prc, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing, name:chen-xilian, vis:only:prc, name:song-renqiong, a:place:jilin, a:place:jilin-province]
   - id: cal.1968-02-16.vietnam-tet
     when: Feb. 16–17
     date: '1968-02-16'
@@ -3523,7 +3532,7 @@ entries:
     also: [vietnam-hanoi]
     c: Huế, Đông Ba. After the Military Committee's order of the night of Feb. 15 to hold the citadel for the good of the whole South and Trị–Thiên, and the region committee's decision to hold a week more, the enemy counterattacks hard on Feb. 16 and 17 and takes Đông Ba.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 111. See [[cal.1968-02-15.vietnam-tet]].'
-    tags: [polity:drv, polity:us, polity:rvn]
+    tags: [polity:drv, polity:us, polity:rvn, a:place:hue]
   - id: cal.1968-02-17.vietnam-tet
     when: Feb. 17–18
     date: '1968-02-17'
@@ -3543,7 +3552,7 @@ entries:
         - 'via x.1968-02-18.new-york-times-feb-18-1968: 1, 2'
         - 'via x.1988.mcpherson-harry-a-political-education-1988: 1, 2'
         - 'via x.1968-02-18.notes-of-lbj-breakfast-on-the: 1, 2'
-    tags: [name:johnson-lyndon-b]
+    tags: [name:johnson-lyndon-b, a:place:fort-bragg]
   - id: cal.1968-02-17.elections-1968
     when: Feb. 17
     date: '1968-02-17'
@@ -3551,7 +3560,7 @@ entries:
     thread: elections-1968
     c: New Hampshire. Beckett, of the University of New Hampshire, an assistant budget director under Eisenhower, announces a write-in for Rockefeller in the Mar. 12 primary, against Rockefeller's wishes.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 415. Names: Rockefeller.'
-    tags: [name:rockefeller-nelson]
+    tags: [name:rockefeller-nelson, a:place:new-hampshire]
   - id: cal.1968-02-17.consumers
     when: Feb. 17
     date: '1968-02-17'
@@ -3570,7 +3579,7 @@ entries:
       c: 54bafee2
       rows:
         - 'w.chester-american-melodrama 397: all'
-    tags: [name:mccarthy-eugene-j, state:ct]
+    tags: [name:mccarthy-eugene-j, state:ct, a:place:connecticut, a:place:hartford]
     time_range:
       - 1968-02-17T23:00Z
       - 1968-02-18T05:00Z
@@ -3587,7 +3596,7 @@ entries:
       rows:
         - 'w.branch-at-canaans-edge 703–4: all'
         - 'via x.1968-03-08.jail-interview-with-huey-p-newton: all'
-    tags: [name:carmichael-stokely, name:newton-huey-p, name:forman-james, state:ca]
+    tags: [name:carmichael-stokely, name:newton-huey-p, name:forman-james, state:ca, a:place:oakland]
   - id: cal.1968-02-17.jobs-and-wages-nyc
     when: Feb. 17
     date: '1968-02-17'
@@ -3599,7 +3608,7 @@ entries:
       c: 1ee2d3db
       rows:
         - 'w.smith-on-his-own-terms 510: all'
-    tags: [name:lindsay-john-v, name:rockefeller-nelson, state:ny, city:nyc]
+    tags: [name:lindsay-john-v, name:rockefeller-nelson, state:ny, city:nyc, a:place:new-york-city]
   - id: cal.1968-02-17.vietnam
     when: Feb. 17
     date: '1968-02-17'
@@ -3622,7 +3631,7 @@ entries:
         - 'w.bernstein-guns-or-butter 456: 1, 2'
         - 'via x.1968-02-16.cater-to-johnson-legislative-background-public-broadcasting: 1, 2'
         - 'https://www.govinfo.gov/app/details/CHRG-90shrg91649: 2'
-    tags: [name:johnson-lyndon-b, name:killian-james-r-jr, name:hobby-oveta-culp, name:valenti-jack, name:sanders-carl-e, name:eisenhower-milton-s, name:pace-frank-jr]
+    tags: [name:johnson-lyndon-b, name:killian-james-r-jr, name:hobby-oveta-culp, name:valenti-jack, name:sanders-carl-e, name:eisenhower-milton-s, name:pace-frank-jr, a:place:pennsylvania]
     time_range:
       - 1968-02-17T14:00Z
       - 1968-02-17T22:00Z
@@ -3657,7 +3666,7 @@ entries:
       - cal.1968-02-17.china-leadership-2
     c: Zhou Enlai tells Wei Guoqing to take hold of the Liuzhou rail backlog himself, 75 trains stuck by the 16th through the two factions' fighting, and to send mobile forces to keep the line open if need be. Next day he has the General Staff, the Railway, Foreign Trade and Foreign Ministries form a supervising group to inspect the southwest railways.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 215–216 (Feb. 17, 1968). Made public: 2020. Check: the day: receiving the Vietnamese at 1:40 p.m. Feb. 17, Zhou says he told Wei Guoqing "yesterday" (昨天) to hold a meeting on Guangxi''s railways and report today ([[w.zhou-enlai-nianpu-1949-2020]], III, 216). The order: after [[cal.1968-02-17.china-leadership-2]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 214, 215–216). Names: Zhou Enlai, Wei Guoqing.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:wei-guoqing]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:wei-guoqing, a:place:liuzhou]
   - id: cal.1968-02-17.china-leadership-2
     when: Feb. 17
     date: '1968-02-17'
@@ -3682,7 +3691,7 @@ entries:
       rows:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 216: ?'
         - 'w.zhou-enlai-waijiao-huodong 522: 1'
-    tags: [polity:prc, polity:drv, name:zhou-enlai, vis:only:prc+drv, name:ngo-minh-loan, name:ly-ban, name:wei-guoqing]
+    tags: [polity:prc, polity:drv, name:zhou-enlai, vis:only:prc+drv, name:ngo-minh-loan, name:ly-ban, name:wei-guoqing, a:place:hunan, a:place:guangxi]
     time_zone: Asia/Shanghai
   - id: cal.1968-02-17.china-leadership-4
     when: Feb. 17
@@ -3694,7 +3703,7 @@ entries:
       - cal.1968-02-17.china-leadership
     c: Zhou Enlai convenes the State Council business group on Guangxi's rail traffic.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 216 (Feb. 17, 1968). Made public: 2020. The order: after [[cal.1968-02-17.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 216). The order: after [[cal.1968-02-17.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 215–216, 216). Names: Zhou Enlai.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:place:guangxi]
   - id: cal.1968-02.robert-kennedy-campaign-4
     when: Feb. 17–18
     date: '1968-02-17'
@@ -3709,7 +3718,7 @@ entries:
         - 'w.thomas-robert-kennedy 357: 1, 2, 3'
         - 'via w.thomas-robert-kennedy 357 n.god-im-going-to-lose-them: 1, 2, 3'
         - 'w.witcover-85-days 51–52: 1'
-    tags: [name:mccarthy-eugene-j, name:kennedy-robert-f, state:nh, ok:result-form]
+    tags: [name:mccarthy-eugene-j, name:kennedy-robert-f, state:nh, ok:result-form, a:place:new-hampshire]
     variants:
       - unit: '2'
         witness: w.witcover-85-days
@@ -3723,7 +3732,7 @@ entries:
     also: [vietnam-hanoi]
     c: 'Saigon. The night of Feb. 17 the rocket regiments 96 and 208 fire on Tân Sơn Nhứt, the Capital police headquarters and the 1st Division''s base at Phú Lợi: the BBC''s report of Feb. 18, at least 400 casualties at Phú Lợi, many stores and aircraft destroyed. Battalion 1 of the Quyết Thắng Regiment attacks the airborne 8th Battalion at Tân Thới Hiệp.'
     n: '[[w.lich-su-khang-chien-chong-my]], V, 115–16. The figures are the history''s. Check: the clock.'
-    tags: [polity:drv, polity:us]
+    tags: [polity:drv, polity:us, a:place:saigon, a:place:tan-son-nhut, a:place:tan-thoi-hiep]
     time_range:
       - 1968-02-17T14:00Z
       - 1968-02-17T16:00Z
@@ -3737,7 +3746,7 @@ entries:
     also: [vietnam-hanoi]
     c: Nam Bộ. The night of Feb. 17 into Feb. 18 the forces attack together 11 provincial towns, 17 district towns and 7 airfields, besides Saigon. Across the country from Feb. 17 the history has the forces attack dozens of cities and provincial towns and hundreds of district seats and bases again.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 156–57. See [[cal.1968-02-17.vietnam-tet-2]]. The history says "the night of the 17th into the 18th". Check: the clock, whose it is.'
-    tags: [polity:drv, polity:us, polity:rvn, ok:fields-place]
+    tags: [polity:drv, polity:us, polity:rvn, ok:fields-place, a:place:saigon]
     time_range:
       - 1968-02-17T14:00Z
       - 1968-02-17T16:00Z
@@ -3751,7 +3760,7 @@ entries:
     also: [vietnam-hanoi]
     c: Central Highlands. From Feb. 17 to Mar. 15 the forces fight over 100 actions and by the history's count put thousands out of action, mostly Americans. Regiment 95, on Route 19, destroys 145 vehicles in March; Regiment 18 destroys 98 vehicles and shoots down 17 aircraft; Regiment 320 destroys Battalion 4 of the Saigon 45th Regiment north of Buôn Ma Thuột; Battalion 6 of Regiment 24 destroys two companies of the American 173d Airborne Brigade at Kon Tum.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 156. The history gives the span, Feb. 17 to Mar. 15. Check: the days of the Regiment 95, 18, 320 and Battalion 6 actions. The figures are the history''s.'
-    tags: [polity:drv, polity:us, polity:rvn, ok:fields-place]
+    tags: [polity:drv, polity:us, polity:rvn, ok:fields-place, a:place:saigon, a:place:kontum]
   - id: cal.1968-02-17.vietnam-tet-5
     when: Feb. 17
     date: '1968-02-17'
@@ -3760,7 +3769,7 @@ entries:
     also: [vietnam-hanoi]
     c: Mỹ Tho. At the second peak the enemy has strengthened the city's defenses, and only part of Battalion 514 gets in, from the southeast, destroying an M113 and a bunker at the Quay bridge and setting a boat afire on the Bảo Định. Regiments 1 and 2 of the region, Feb. 19 to 29, cannot enter the town and fight the counterattacks in the outlying communes of Đạo Thạnh, Mỹ Phong, Thanh Bình and Mỹ Tịnh An.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 157–58. See [[cal.1968-01-29.vietnam-tet-3]]. The history says "the night of Feb. 17". Check: the clock, whose it is. The figures are the history''s.'
-    tags: [polity:drv, polity:us, polity:rvn]
+    tags: [polity:drv, polity:us, polity:rvn, a:place:my-tho]
     time_range:
       - 1968-02-17T14:00Z
       - 1968-02-17T16:00Z
@@ -3777,7 +3786,7 @@ entries:
       c: bdd8eb09
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 617: all'
-    tags: [polity:prc, ok:fields-place]
+    tags: [polity:prc, ok:fields-place, a:place:yulin-hainan, a:place:rong-county, a:place:changshou, a:place:guangxi]
   - id: cal.1968-02-17.china-leadership-6
     when: Feb. 17
     date: '1968-02-17'
@@ -3810,6 +3819,7 @@ entries:
     when: Feb. 18
     date: '1968-02-18'
     thread: trade
+    also: [canada]
     c: 'The Canadian-American Committee, 78 business, labor and farm leaders of both countries, warns Congress against the quota bills: "grave threats" to world trade; easier adjustment assistance instead.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 409.'
   - id: cal.1968-02-18.vietnam-tet
@@ -3825,12 +3835,12 @@ entries:
         - 'w.branch-at-canaans-edge 694: ?'
         - 'via x.1968-02-23.new-york-times-feb-23-1968: 1, 2, 3'
         - 'w.westmoreland-soldier-reports 332: 2'
-    tags: [place:saigon]
+    tags: [place:saigon, a:place:saigon]
   - id: cal.1968-02-18.china-leadership
     when: Feb. 18
     date: '1968-02-18'
     thread: china-class-ranks
-    also: [vietnam-hanoi, china-zhou-cr, china-army, china-transport]
+    also: [vietnam-hanoi, china-zhou-cr, china-army, china-transport, china-shipping]
     c: 'Zhou Enlai revises the Center, State Council, Military Commission and Cultural Revolution Group''s urgent supplementary order. To keep aid transport to Vietnam clear: (1) inciting fire on trains, disorder at stations and ports, fights among rail workers, and beating and kidnapping military control men is counterrevolutionary banditry, to be dealt with by the Feb. 6 order; (2) rail and port workers hold their posts, no late arrival or early leaving, pay docked for unexplained absence; (3) military control men, line-guard troops and garrisons stop linking up and fights, and apply the Feb. 6 order if they fail; (4) the Center sends supervising groups at once to the main stations and ports.'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 216–217 (Feb. 18, 1968). Made public: 2020. Names: Zhou Enlai.'
     tags: [polity:prc, name:zhou-enlai, vis:only:prc]
@@ -3847,7 +3857,7 @@ entries:
         - 'w.thomas-robert-kennedy 357: 1, 2'
         - 'w.witcover-85-days 51–52: 2'
         - 'w.witcover-85-days 52: 3'
-    tags: [name:kennedy-robert-f, name:goodwin-richard-n, name:mccarthy-eugene-j, name:kennedy-edward-m, name:marshall-burke, name:vanden-heuvel-william-j]
+    tags: [name:kennedy-robert-f, name:goodwin-richard-n, name:mccarthy-eugene-j, name:kennedy-edward-m, name:marshall-burke, name:vanden-heuvel-william-j, a:place:hickory-hill]
     time_range:
       - 1968-02-18T17:00Z
       - 1968-02-18T23:00Z
@@ -3862,7 +3872,7 @@ entries:
     also: [vietnam-hanoi]
     c: 'Phan Thiết. Battalion 840 and sapper Company 482 attack the town, the main target of Region 6''s first rank: the Bình Thuận subsector, the police office and the jail. After four days the forces hold some targets and break the jail, freeing 780 prisoners; the enemy counterattacks hard with aircraft and naval guns and shells the center, and the forces move to the outskirts.'
     n: '[[w.lich-su-khang-chien-chong-my]], V, 156–57. See [[cal.1968-01-30.vietnam-tet-12]]. The figures are the history''s.'
-    tags: [polity:drv, polity:rvn, polity:us]
+    tags: [polity:drv, polity:rvn, polity:us, a:place:phan-thiet]
   - id: cal.1968-02-18.vietnam-tet-3
     when: Feb. 18
     date: '1968-02-18'
@@ -3881,7 +3891,7 @@ entries:
     also: [vietnam-hanoi]
     c: Lộ Tẻ airfield, Cần Thơ. At 1 a.m. a part of the sappers and Battalion 307 of the region attack from the Vòng Cung road, where the forces had held since Feb. 4, destroy 29 aircraft, mostly helicopters, burn a fuel store and a rocket-ammunition store and destroy two trucks. At 8 a.m. they withdraw; the Saigon 42d Ranger Battalion follows to the Rau Răm creek, where Battalion 307 hurts it badly.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 158. See [[cal.1968-01-30.vietnam-tet-15]]. Check: the clock, whose it is. The figures are the history''s.'
-    tags: [polity:drv, polity:rvn]
+    tags: [polity:drv, polity:rvn, a:place:lo-te, a:place:can-tho, a:place:saigon]
     time_zone: Asia/Ho_Chi_Minh
   - id: cal.1968-02-18.vietnam-tet-5
     when: Feb. 18
@@ -3891,7 +3901,7 @@ entries:
     also: [vietnam-hanoi]
     c: An Bình and Long Tuyền, outskirts of Cần Thơ. The enemy sends in Battalion 3 of the American 9th Division's 2d Brigade, three Saigon main-force and security battalions, an M113 troop and aircraft, the first American infantry in a direct fight in the western Nam Bộ. By the history's count the defenders stop them, kill nearly 300 and shoot down 2 aircraft. The morning of Feb. 20 another battalion of the brigade hits their rear and the defenders destroy a company.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 158. See [[cal.1968-02-18.vietnam-tet-4]]. The Feb. 20 action is the same operation. The figures are the history''s.'
-    tags: [polity:drv, polity:us, polity:rvn]
+    tags: [polity:drv, polity:us, polity:rvn, a:place:an-binh, a:place:can-tho, a:place:saigon]
   - id: cal.1968-02-18.vietnam-tet-6
     when: Feb. 18
     date: '1968-02-18'
@@ -3900,7 +3910,7 @@ entries:
     also: [vietnam-hanoi]
     c: Huế. The enemy takes the Thủy Quan gate and threatens the Hữu, An Hòa and Thượng Tứ gates. The command sends Battalion 816 of Regiment 9, from stopping the enemy at Bôn Trì and An Lưu, to Regiments 6 and 8, and Battalion 810 from the southern wing across the Gia Hội quarter to hold the enemy at the Đông Ba gate. A regiment coming from Route 9 arrives only on Feb. 18 at its assembly point, Battalion 7 with it, and cannot throw the enemy back; the forces are pushed into the citadel. The enemy has added a Marine battalion at Mang Cá and Đông Ba and bombards day and night with naval guns and aircraft.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 111–12. See [[cal.1968-02-16.vietnam-tet]].'
-    tags: [polity:drv, polity:us, polity:rvn]
+    tags: [polity:drv, polity:us, polity:rvn, a:place:hue, a:place:an-hoa-quang-ngai, a:place:mang-ca]
   - id: cal.1968-02-18.china-leadership-2
     when: Feb. 18
     date: '1968-02-18'
@@ -3913,7 +3923,7 @@ entries:
       c: 9ee99175
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 507: all'
-    tags: [polity:prc, vis:only:prc]
+    tags: [polity:prc, vis:only:prc, a:place:nanning]
     time_range:
       - 1968-02-18T04:00Z
       - 1968-02-18T10:00Z
@@ -3949,7 +3959,7 @@ entries:
     also: [state-and-city-finance, labor-disputes]
     c: 'Florida. The teachers'' statewide walkout, called by the Florida Education Association: at its height 25,712, some 40 percent of the State''s teachers, by resignations; schools closed in about two-thirds of the counties. The special session Kirk called in January had raised taxes for the schools; the FEA calls the sums too small. Kirk and the legislature give no more. By the end of March most teachers back.'
     n: '[Wikipedia, "Florida statewide teachers'' strike of 1968"](https://en.wikipedia.org/wiki/Florida_statewide_teachers%27_strike_of_1968). Check: the taxes enacted in the special session (the sales tax to 4 percent) and whether Kirk signed them, from the *Laws of Florida*, 1968, Extraordinary Session. To check: [[w.kallina-claude-kirk-and-the]]; [[w.colburn-floridas-gubernatorial-politics-in]]. See [[cal.1967-01.crime-and-hijacking-fl]]. Names: Kirk.'
-    tags: [state:fl, name:kirk-claude-r-jr]
+    tags: [state:fl, name:kirk-claude-r-jr, a:place:florida]
     short: the Florida teachers' walkout
   - id: cal.1968-02-19.democratic-party
     when: Feb. 19
@@ -3964,7 +3974,7 @@ entries:
       rows:
         - 'w.palermo-in-his-own-right 125–26: all'
         - 'via w.palermo-in-his-own-right 126 n.35: all'
-    tags: [name:connally-john, name:kennedy-robert-f, name:ho-chi-minh, city:atlanta, state:ga, ok:diacritics]
+    tags: [name:connally-john, name:kennedy-robert-f, name:ho-chi-minh, city:atlanta, state:ga, ok:diacritics, a:place:atlanta]
     time_range:
       - 1968-02-19T22:00Z
       - 1968-02-20T05:00Z
@@ -3983,7 +3993,7 @@ entries:
     thread: republican-party
     c: 'Chafee: the Republican Governors Association to hold hearings on the platform in Washington, Little Rock, Albuquerque, Seattle and a Midwestern city; Chafee, Rockefeller, Shafer, Love and Babcock to conduct them.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 423. Names: Chafee, Rockefeller, Shafer, Love, Babcock.'
-    tags: [name:chafee-john-h, name:rockefeller-nelson, name:shafer-raymond-p, name:love-john-a, name:babcock-tim-m]
+    tags: [name:chafee-john-h, name:rockefeller-nelson, name:shafer-raymond-p, name:love-john-a, name:babcock-tim-m, a:place:little-rock, a:place:albuquerque, a:place:seattle, a:place:washington]
   - id: cal.1968-02-19.elections-1968
     when: Feb. 19
     date: '1968-02-19'
@@ -4005,6 +4015,7 @@ entries:
     thread: economy-gold
     c: 'Joint Economic Committee, economists on the balance of payments. Machlup: the United States to stop buying and selling gold, dollar holders offered gold for a time, other countries free to float. Butler, of the Chase Manhattan: the deficit cut by restraint and a surcharge. Behrman: controls on capital "attest to" the dollar''s weakness.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 386–87. See [[cal.1968-02-14.economy-surcharge]].'
+    tags: [a:polity:us]
     time_range:
       - 1968-02-19T14:00Z
       - 1968-02-19T22:00Z
@@ -4080,14 +4091,14 @@ entries:
     thread: elections-1968-congress
     c: Minnesota. Alec Olson, beaten by Zwach in 1966, will not run against him.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 424. Names: Olson, Zwach.'
-    tags: [name:olson-alec-g, name:zwach-john-m, state:mn]
+    tags: [name:olson-alec-g, name:zwach-john-m, state:mn, a:place:minnesota]
   - id: cal.1968-02-19.elections-1968-2
     when: Feb. 19
     date: '1968-02-19'
     thread: elections-1968-republican-nomination
     c: Reagan confirms F. Clifton White's hiring, to take soundings for California's delegation.
     n: '[[w.cq-weekly-report]], Aug. 16, 1968, 2186 To check: CQ''s report at the time, Weekly Report p. 361 (cited by [[w.cq-weekly-report]], Aug. 16, 1968, 2186). Names: Reagan, White.'
-    tags: [name:reagan-ronald, name:white-f-clifton]
+    tags: [name:reagan-ronald, name:white-f-clifton, a:place:california]
   - id: cal.1968-02-19.elections-1968-3
     when: Feb. 19
     date: '1968-02-19'
@@ -4095,7 +4106,7 @@ entries:
     thread: elections-1968-republican-nomination
     c: Nebraska. Rockefeller takes his name off the primary ballot of May 14.
     n: '[[w.cq-weekly-report]], Aug. 16, 1968, 2187 To check: CQ''s report at the time, Weekly Report p. 361 (cited by [[w.cq-weekly-report]], Aug. 16, 1968, 2187). Names: Rockefeller.'
-    tags: [name:rockefeller-nelson, state:ne]
+    tags: [name:rockefeller-nelson, state:ne, a:place:nebraska]
   - id: cal.1968-02-19.king-poor-peoples
     when: Feb. 19–23
     date: '1968-02-19'
@@ -4118,7 +4129,7 @@ entries:
         - 'via x.1968-02-23.mlk-speech-pre-washington-campaign-feb: 1, 2'
         - 'via x.1968-05-28.gwen-kyles-oral-history-may-28: 1, 2'
         - 'w.kotz-judgment-days 400: 1'
-    tags: [name:king-martin-luther-jr, name:moynihan-daniel-patrick, state:fl]
+    tags: [name:king-martin-luther-jr, name:moynihan-daniel-patrick, state:fl, a:place:miami]
   - id: cal.1968-02-19.vietnam-operations
     when: Feb. 19
     date: '1968-02-19'
@@ -4157,7 +4168,7 @@ entries:
     also: [vietnam-hanoi]
     c: Phú Lâm, Saigon. At 2:15 a.m. Battalion 1 of Long An and Battalion 6 of Bình Tân attack the Saigon 30th Ranger Battalion and do not succeed.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 116. See [[cal.1968-02-17.vietnam-tet-2]]. The history opens this "second peak" of the offensive in Saigon with shelling, Feb. 17, by Rocket Regiments 96 and 208. Check: the clock, whose it is.'
-    tags: [polity:drv, polity:rvn]
+    tags: [polity:drv, polity:rvn, a:place:phu-lam-phu-yen, a:place:saigon]
     time_zone: Asia/Ho_Chi_Minh
   - id: cal.1968-02-19.china-leadership
     when: Feb. 19
@@ -4166,8 +4177,8 @@ entries:
     thread: china-class-ranks
     also: [china-mao-cr, china-army]
     c: Mao Zedong 毛泽东 and others, Chen Yi 陈毅 among them, receive the representatives of the PLA's 中国人民解放军 Peking Garrison 北京卫戍区 units and of the units on the "three supports, two militaries" 三支两军 duty in Peking, and the officers and men of Unit 8341 八三四一部队.
-    n: '[[w.chen-yi-nianpu]], 1200; [[w.liu-jixian-ye-jianying-nianpu]], II, 975 (Feb. 19, 1968; in the Great Hall of the People 人民大会堂, Ye Jianying 叶剑英 with Mao receiving the PLA''s men in the "three supports and two militaries" 三支两军). Names: Chen Yi, Mao Zedong.'
-    tags: [polity:prc, name:chen-yi, name:mao-zedong, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 1200; [[w.liu-jixian-ye-jianying-nianpu]], II, 975 (Feb. 19, 1968; in the Great Hall of the People 人民大会堂, Ye Jianying 叶剑英 with Mao receiving the PLA''s men in the "three supports and two militaries" 三支两军). Made public: [[w.chen-yi-nianpu]], 1200 (1995; marking not seen). Names: Chen Yi, Mao Zedong.'
+    tags: [polity:prc, name:chen-yi, name:mao-zedong, ok:fields-place, a:place:peking]
   - id: cal.1968-02-19.china-leadership-2
     when: Feb. 19
     date: '1968-02-19'
@@ -4176,8 +4187,8 @@ entries:
     follows:
       - cal.1968-02-19.china-leadership
     c: Chen Yi 陈毅 at the cocktail party of the China–Africa Friendship Association 中非友协 for the third anniversary of the Sino-Tanzanian Treaty of Friendship.
-    n: '[[w.chen-yi-nianpu]], 1200. The order: after [[cal.1968-02-19.china-leadership]], the printed order alone ([[w.chen-yi-nianpu]], 1200). Names: Chen Yi.'
-    tags: [polity:prc, polity:tz, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 1200. The order: after [[cal.1968-02-19.china-leadership]], the printed order alone ([[w.chen-yi-nianpu]], 1200). Made public: [[w.chen-yi-nianpu]], 1200 (1995; marking not seen). Names: Chen Yi.'
+    tags: [polity:prc, polity:tz, name:chen-yi, ok:fields-place, a:polity:prc]
   - id: cal.1968-02-20.economy-surcharge-2
     when: Feb. 20
     date: '1968-02-20'
@@ -4200,7 +4211,7 @@ entries:
     also: [war-opposition]
     c: New York 13th, Brooklyn. Podell (D), an assemblyman, takes the seat of Multer (D), who resigned Dec. 31 for the State Supreme Court, over the New Leadership Party's candidate, against the war, 36,093 to 27,856, 49.7 percent; the Republican 4,848, 6.7 percent; the Conservative 3,806, 5.2 percent.
     n: 'Shares: [Wikipedia, "1968 United States House of Representatives elections"](https://en.wikipedia.org/wiki/1968_United_States_House_of_Representatives_elections). Check: the State''s canvass, the *Legislative Manual*, 1968. Votes: CQ Guide 6th (2010) 1284. See [[cal.1967-12-12.specials]]. Names: Podell, Multer.'
-    tags: [special:1968-02-20-h-NY-13, name:podell-bertram-l, name:multer-abraham-j, state:ny, city:nyc]
+    tags: [special:1968-02-20-h-NY-13, name:podell-bertram-l, name:multer-abraham-j, state:ny, city:nyc, a:place:new-york-city]
     short: Podell
     time_range:
       - 1968-02-21T01:00Z
@@ -4230,7 +4241,7 @@ entries:
         - 'via x.1968-02-21.fulbright-hints-northwest-arkansas-times: 1, 2, 4'
         - 'w.woods-fulbright 477–78: 1, 2, 4, 6, 7'
         - 'w.zaroulis-who-spoke-up 154: ?'
-    tags: [name:mcnamara-robert-s, name:wheeler-earle, name:fulbright-j-william, name:morse-wayne, name:herrick-john-j, name:mansfield-mike, name:pell-claiborne-d, name:symington-william-s, ok:note-substance]
+    tags: [name:mcnamara-robert-s, name:wheeler-earle, name:fulbright-j-william, name:morse-wayne, name:herrick-john-j, name:mansfield-mike, name:pell-claiborne-d, name:symington-william-s, ok:note-substance, a:place:gulf-of-tonkin]
     time_range:
       - 1968-02-20T14:00Z
       - 1968-02-20T22:00Z
@@ -4276,7 +4287,7 @@ entries:
     thread: elections-1968-mccarthy
     c: 'Pennsylvania. McCarthy lets his name stand on the Democratic ballot of Apr. 23, the only Democrat entered. Barr: Johnson''s supporters plan no write-in.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 421. Names: McCarthy.'
-    tags: [name:mccarthy-eugene-j, state:pa]
+    tags: [name:mccarthy-eugene-j, state:pa, a:place:pennsylvania]
   - id: cal.1968-02-20.economy-gold
     when: Feb. 20
     date: '1968-02-20'
@@ -4312,7 +4323,7 @@ entries:
     thread: consumers
     c: 'Chicago, the American Bar Association''s winter meeting: a resolution for a one-year study of reforms of the automobile liability system.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 402.'
-    tags: [city:chicago, state:il]
+    tags: [city:chicago, state:il, a:place:chicago]
     time_range:
       - 1968-02-20T15:00Z
       - 1968-02-20T23:00Z
@@ -4359,7 +4370,7 @@ entries:
     thread: crime-and-hijacking
     c: 'Johnson adds $5,745,000 to the budget for law enforcement: 100 more FBI agents, 100 assistant United States attorneys, 100 places at the Food and Drug Administration for drug control, 60 narcotics agents.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 414. See [[cal.1968-02-07.crime-and-hijacking]]. Names: Johnson.'
-    tags: [name:johnson-lyndon-b]
+    tags: [name:johnson-lyndon-b, a:polity:us]
     time_range:
       - 1968-02-20T14:00Z
       - 1968-02-20T22:00Z
@@ -4380,7 +4391,7 @@ entries:
     thread: elections-1968
     c: 'New Hampshire. Stark, the secretary of state: some 100,000 Republican votes on Mar. 12, 3,000 to 4,000 over 1964''s 96,994; some 52,000 Democratic, over 10,000 more than 1964''s 41,436.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 415.'
-    tags: [state:nh, ok:result-form]
+    tags: [state:nh, ok:result-form, a:place:new-hampshire]
   - id: cal.1968-02-20.elections-1968-ca
     when: Feb. 20
     date: '1968-02-20'
@@ -4388,7 +4399,7 @@ entries:
     thread: elections-1968-congress
     c: California. Glenn Anderson, lieutenant governor until 1967, for the Democratic nomination in the 17th District.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 423. See [[cal.1968-02-15.elections-1968-ca]]. Names: Anderson.'
-    tags: [name:anderson-glenn-m, state:ca]
+    tags: [name:anderson-glenn-m, state:ca, a:place:california]
   - id: cal.1968-02-20.elections-1968-il
     when: Feb. 20
     date: '1968-02-20'
@@ -4396,7 +4407,7 @@ entries:
     thread: elections-1968-congress
     c: Illinois. Choate, a State representative, the favorite, will not seek Gray's seat in the 21st District.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 424. Names: Gray.'
-    tags: [name:gray-kenneth-j, state:il]
+    tags: [name:gray-kenneth-j, state:il, a:place:illinois]
   - id: cal.1968-02-20.elections-1968-2
     when: Feb. 20
     date: '1968-02-20'
@@ -4430,7 +4441,7 @@ entries:
       rows:
         - 'w.macv-command-history-1968 461–62: all'
         - 'via w.macv-command-history-1968 462 n.203: all'
-    tags: [name:abrams-creighton, place:hue]
+    tags: [name:abrams-creighton, place:hue, a:place:cua-viet, a:place:hue]
     time_range:
       - 1968-02-20T01:00Z
       - 1968-02-20T09:00Z
@@ -4446,7 +4457,7 @@ entries:
     also: [vietnam-hanoi]
     c: Triều Châu cemetery, 3 kilometers northwest of the Phú Thọ racecourse, Saigon. From noon Feb. 20 to 2 p.m. Feb. 21 the forces, attacking at Cầu Tre, Tân Thới and Phú Thọ Hòa, beat many counterattacks by the Saigon 33rd Ranger Battalion with aircraft and tanks, burn two tanks and M113s and shoot down an aircraft. At the same time a battalion of Regiment 2, 9th Division, attacks the 25th Division's 3d Brigade on a relief sweep at Vĩnh Lộc, Tân Bình, 6 kilometers northwest of the city.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 116–17. See [[cal.1968-02-19.vietnam-tet]]. Check: the clock, whose it is. The figures are the history''s.'
-    tags: [polity:drv, polity:rvn, polity:us]
+    tags: [polity:drv, polity:rvn, polity:us, a:place:saigon, a:place:cau-tre, a:place:phu-tho-hoa]
     time_zone: Asia/Ho_Chi_Minh
   - id: cal.1968-02-20.china-leadership
     when: Feb. 20
@@ -4454,8 +4465,8 @@ entries:
     thread: china-foreign
     also: [africa]
     c: Chen Yi 陈毅 at the reception of "Lu'anjisa" 卢安基萨, Tanzania's chargé d'affaires, for the third anniversary of the Tanzania–China Treaty of Friendship.
-    n: '[[w.chen-yi-nianpu]], 1200. Names: Chen Yi.'
-    tags: [polity:prc, polity:tz, name:chen-yi, ok:fields-place]
+    n: '[[w.chen-yi-nianpu]], 1200. Made public: [[w.chen-yi-nianpu]], 1200 (1995; marking not seen). Names: Chen Yi.'
+    tags: [polity:prc, polity:tz, name:chen-yi, ok:fields-place, a:polity:tz, a:polity:prc]
   - id: cal.1968-02-21.economy
     when: Feb. 21
     date: '1968-02-21'
@@ -4472,7 +4483,7 @@ entries:
         - 'https://voteview.com/rollcall/RH0900258: 3'
         - 'w.cq-weekly-report Mar. 1, 1968, 382: 1, 2, 3'
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt3/pdf/GPO-CRECB-1968-pt3-8-1.pdf#page=30: 2, 3'
-    tags: [name:fowler-henry-h, name:johnson-lyndon-b]
+    tags: [name:fowler-henry-h, name:johnson-lyndon-b, a:place:london]
     time_range:
       - 1968-02-21T17:00Z
       - 1968-02-21T22:00Z
@@ -4484,7 +4495,7 @@ entries:
     thread: vietnam
     c: U Thant with Johnson, after talks in New Delhi and Paris. Hanoi, through the French, takes "the appropriate time" after a halt to mean the time needed to show the halt effective; officially told of a halt, it would talk at once. "They want to talk."
     n: 'FRUS 1964–68, VI, doc. [81](https://history.state.gov/historicaldocuments/frus1964-68v06/d81). Made public: FRUS 1964–68, VI (2002). To check: [[w.thant-view-from-the-un]]; [[w.herring-secret-diplomacy-of-the]]. See [[cal.1967-12-29.vietnam]]. Names: U Thant, Johnson.'
-    tags: [name:u-thant, name:johnson-lyndon-b]
+    tags: [name:u-thant, name:johnson-lyndon-b, a:place:new-delhi, a:place:paris, a:place:hanoi]
     time_range:
       - 1968-02-21T14:00Z
       - 1968-02-21T23:00Z
@@ -4544,7 +4555,7 @@ entries:
     also: [elections-1968]
     c: 'South Dakota. The South Dakota Poll, in the *Sioux Falls Argus-Leader* and other papers: McGovern (D) 71 percent, Boe (R) 24; McGovern 70, Gubbrud (R) 27; in December, 60 to 36 and 66 to 29. For the Republican nomination for governor, Farrar 59, Bartron 19; in December, 70 to 8.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 425–26. Names: McGovern, Boe, Gubbrud.'
-    tags: [name:mcgovern-george, name:boe-nils-a, name:gubbrud-archie, state:sd]
+    tags: [name:mcgovern-george, name:boe-nils-a, name:gubbrud-archie, state:sd, a:place:south-dakota]
   - id: cal.1968-02-21.elections-1968
     when: Feb. 21
     date: '1968-02-21'
@@ -4552,7 +4563,7 @@ entries:
     thread: elections-1968-republican-nomination
     c: 'Amherst, N.H. Romney: the administration''s reading of the Tet offensive "incredible"; Nixon "buys the line" that it was a last effort of the Viet Cong.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 419. Names: Romney, Nixon.'
-    tags: [name:romney-george-w, name:nixon-richard-m]
+    tags: [name:romney-george-w, name:nixon-richard-m, a:place:amherst-nh]
   - id: cal.1968-02-21.elections-1968-2
     when: Feb. 21
     date: '1968-02-21'
@@ -4561,7 +4572,7 @@ entries:
     also: [defense]
     c: 'Rhinelander, Wis. Nixon: McNamara has long accepted "nuclear parity"; American land-based launchers fixed, the Soviet land-based missiles from 340 to 720 in a year. In a taped interview: the country "cannot tolerate" a long war.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 420 (Portsmouth, N.H., Feb. 23, the same). Names: Nixon, McNamara.'
-    tags: [name:nixon-richard-m, name:mcnamara-robert-s]
+    tags: [name:nixon-richard-m, name:mcnamara-robert-s, a:place:rhinelander]
   - id: cal.1968-02-21.elections-1968-3
     when: Feb. 21
     date: '1968-02-21'
@@ -4577,7 +4588,7 @@ entries:
     also: [labor]
     c: Ohio. The State AFL-CIO's Committee on Political Education endorses Gilligan over Lausche for the Democratic Senate nomination, May 7. Lausche had refused to appear before its screening committee.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 426. Names: Gilligan, Lausche.'
-    tags: [name:gilligan-john-j, name:lausche-frank-j, state:oh]
+    tags: [name:gilligan-john-j, name:lausche-frank-j, state:oh, a:place:ohio]
     time_range:
       - 1968-02-21T14:00Z
       - 1968-02-21T22:00Z
@@ -4610,7 +4621,7 @@ entries:
       rows:
         - 'w.cq-weekly-report Mar. 1, 1968, 385: 1, 2'
         - 'w.gibbons-u-s-government-and II, 285 n.12: 1'
-    tags: [name:morse-wayne]
+    tags: [name:morse-wayne, a:polity:us, a:place:gulf-of-tonkin]
     time_range:
       - 1968-02-21T19:00Z
       - 1968-02-21T22:00Z
@@ -4625,6 +4636,7 @@ entries:
     also: [jewish-diaspora]
     c: Poultry hearings. Katz, a kosher processor of Mifflintown, Pa., for the administration's bill and against the kosher exemption; Ferster, for New York's kosher processors, against deciding it.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 389. See [[cal.1968-02-19.consumers]].'
+    tags: [a:place:mifflintown, a:place:new-york-city]
     time_range:
       - 1968-02-21T14:00Z
       - 1968-02-21T22:00Z
@@ -4642,6 +4654,7 @@ entries:
       c: d7908293
       rows:
         - 'w.clifford-counsel-to-the-president-2 479: all'
+    tags: [a:place:hanoi]
   - id: cal.1968-02-21.king-poor-peoples
     when: Feb. 21
     date: '1968-02-21'
@@ -4653,7 +4666,7 @@ entries:
       rows:
         - 'w.branch-at-canaans-edge 696: all'
         - 'via x.1968-02-21.hoover-to-mildred-stegall-feb-21: all'
-    tags: [name:hoover-j-edgar, name:king-martin-luther-jr, name:johnson-lyndon-b, name:rostow-walt-w, name:bundy-mcgeorge]
+    tags: [name:hoover-j-edgar, name:king-martin-luther-jr, name:johnson-lyndon-b, name:rostow-walt-w, name:bundy-mcgeorge, a:place:miami]
     time_range:
       - 1968-02-21T14:00Z
       - 1968-02-21T22:00Z
@@ -4672,7 +4685,7 @@ entries:
       rows:
         - 'w.smith-on-his-own-terms 513 n.: all'
         - 'via x.1968-02-21.minutes-rockefeller-advisers: all'
-    tags: [name:rockefeller-nelson, name:hinman-george-l, name:romney-george-w, name:nixon-richard-m, state:ny, city:nyc]
+    tags: [name:rockefeller-nelson, name:hinman-george-l, name:romney-george-w, name:nixon-richard-m, state:ny, city:nyc, a:place:new-york-city, a:place:oregon, a:place:wisconsin]
     time_range:
       - 1968-02-21T14:00Z
       - 1968-02-21T22:00Z
@@ -4682,9 +4695,10 @@ entries:
   - id: cal.1968-02-21.vietnam-order-of-battle
     when: Feb. 21
     date: '1968-02-21'
+    place: washington
     thread: vietnam-order-of-battle
     c: 'The CIA''s Directorate of Intelligence on the Communist units at Tet: on MACV''s estimates the enemy committed over half its regular force; were the 32,500 killed and 5,500 detained all regulars, it lost more than 65 percent of the forces committed; but guerrillas and recruited laborers and civilians "almost certainly" a larger part of the casualties.'
-    n: '[[w.berman-lyndon-johnsons-war]], 164. To check: the memorandum, Feb. 21, 1968, LBJ Library (quoted by [[w.berman-lyndon-johnsons-war]], 164).'
+    n: '[[w.berman-lyndon-johnsons-war]], 164. To check: the memorandum, Feb. 21, 1968, LBJ Library (quoted by [[w.berman-lyndon-johnsons-war]], 164). Check: the place.'
     src:
       c: a32a456d
       rows:
@@ -4707,7 +4721,7 @@ entries:
       rows:
         - 'w.macv-command-history-1968 242–43: all'
         - 'via w.macv-command-history-1968 242 n.32: all'
-    tags: [name:westmoreland-william, province:dinh-tuong]
+    tags: [name:westmoreland-william, province:dinh-tuong, a:place:dong-tam]
     time_range:
       - 1968-02-21T01:00Z
       - 1968-02-21T09:00Z
@@ -4722,8 +4736,8 @@ entries:
     thread: soviet-union-leadership
     also: [soviet-union-czechoslovakia, comecon]
     c: Prague. Brezhnev leads the delegation (Shelest, Katushev, Kulinichenko) to the twentieth anniversary of the Czechoslovak February events, flying out Feb. 21, noon; back in Moscow Feb. 23, 3 p.m.
-    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 242 (Feb. 21–23). Names: Brezhnev, Shelest, Katushev, Kulinichenko.'
-    tags: [name:brezhnev-leonid, name:shelest-petro-y, name:katushev-konstantin-f, polity:ussr, polity:cs, name:kulinichenko]
+    n: '[[w.brezhnev-rabochie-i-dnevnikovye]], II, 242 (Feb. 21–23). Made public: [[w.brezhnev-rabochie-i-dnevnikovye]], II, 242 (2016). Names: Brezhnev, Shelest, Katushev, Kulinichenko.'
+    tags: [name:brezhnev-leonid, name:shelest-petro-y, name:katushev-konstantin-f, polity:ussr, polity:cs, name:kulinichenko, a:place:prague, a:place:moscow]
   - id: cal.1968-02-21.vietnam-hanoi
     when: Feb. 21
     date: '1968-02-21'
@@ -4739,7 +4753,7 @@ entries:
     also: [china-zhou-cr, china-transport]
     c: 'Zhou Enlai at the Cultural Revolution Group''s liaison meeting: the draft emergency supplementary order on rail transport, the notice on the 1968 Guangzhou spring export fair and the order on army discipline.'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 217 (Feb. 21, 1968). Made public: 2020. Names: Zhou Enlai.'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, a:place:canton]
   - id: cal.1968-02-21.china-leadership-2
     when: Feb. 21, 23
     date: '1968-02-21'
@@ -4755,20 +4769,20 @@ entries:
     thread: vietnam-tet
     also: [vietnam-hanoi]
     c: Đà Lạt. The forward command decides to move most of Battalions 186 and 145 to the countryside, chiefly Đức Trọng district, leaving Company 810 and the commando teams to keep up small attacks and hold the enemy.
-    n: '[[w.lich-su-khang-chien-chong-my]], V, 157. See [[cal.1968-02-18.vietnam-tet-3]]. Made public: 2013.'
-    tags: [polity:drv, vis:only:drv, polity:rvn]
+    n: '[[w.lich-su-khang-chien-chong-my]], V, 157. See [[cal.1968-02-18.vietnam-tet-3]]. Made public: 2013. Printed for internal circulation: the first edition of [[w.lich-su-khang-chien-chong-my]] (1995–2012).'
+    tags: [polity:drv, vis:only:drv, polity:rvn, a:place:duc-trong]
   - id: cal.1968-02-21.china-leadership-3
     when: Feb. 21
     date: '1968-02-21'
     place: guangdong
     thread: china-class-ranks
     c: 'Guangdong 廣東: the Guangdong Revolutionary Committee is founded; its chairman Huang Yongsheng 黃永勝.'
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 458. Names: Huang Yongsheng.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 458. Made public: [[w.yang-jisheng-tiandi-fanfu]], I, 458 (2016; marking not seen). Names: Huang Yongsheng.'
     src:
       c: 9ebcbcce
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 458: all'
-    tags: [polity:prc, name:huang-yongsheng]
+    tags: [polity:prc, name:huang-yongsheng, a:place:guangdong]
   - id: cal.1968-02-21.china-leadership-4
     when: Feb. 21
     date: '1968-02-21'
@@ -4781,7 +4795,7 @@ entries:
       c: 25b86255
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 595: all'
-    tags: [polity:prc, vis:only:prc]
+    tags: [polity:prc, vis:only:prc, a:place:peking]
   - id: cal.1968-02-21.china-leadership-5
     when: Feb. 21
     date: '1968-02-21'
@@ -4795,7 +4809,7 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 627: all'
         - 'via w.yang-jisheng-tiandi-fanfu II, 627 n.107: all'
-    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing]
+    tags: [polity:prc, vis:only:prc, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing, a:place:peking, a:place:tianjin, a:place:hebei]
     time_range:
       - 1968-02-21T11:00Z
       - 1968-02-21T14:00Z
@@ -4868,7 +4882,7 @@ entries:
     thread: elections-1968-republican-nomination
     c: New Hampshire, at Mount St. Mary College. Romney proposes a standing U.N. peace-keeping force of 10,000 under the Security Council; American technicians, not combat troops, for it.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 419. Names: Romney.'
-    tags: [name:romney-george-w]
+    tags: [name:romney-george-w, a:place:new-hampshire]
   - id: cal.1968-02-22.republican-party
     when: Feb. 22
     date: '1968-02-22'
@@ -4890,7 +4904,7 @@ entries:
     thread: elections-1968-congress
     c: 'Kentucky. Thruston Morton (R) will not seek a third term in the Senate: "track sore."'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 424. [[w.cq-weekly-report]], Aug. 16, 1968, 2187 (Morton will not seek re-election). Names: Thruston Morton.'
-    tags: [name:morton-thruston-b, state:ky]
+    tags: [name:morton-thruston-b, state:ky, a:place:kentucky]
   - id: cal.1968-02-22.war-opposition
     when: Feb. 22
     date: '1968-02-22'
@@ -4899,7 +4913,7 @@ entries:
     also: [cities-and-housing]
     c: 'San Diego. The National Council of Churches'' general board: a guaranteed minimum income, open housing and summer jobs; the bombing of North Vietnam stopped, talks with the National Liberation Front, Communist China in the United Nations, Cuba recognized; Flemming, its president, given emergency powers in a crisis of the cities.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 408. Names: Flemming.'
-    tags: [name:flemming-arthur-s, state:ca]
+    tags: [name:flemming-arthur-s, state:ca, a:place:san-diego, a:polity:drv, a:polity:prc, a:polity:cu]
   - id: cal.1968-02-22.alabama
     when: Feb. 22
     date: '1968-02-22'
@@ -4907,7 +4921,7 @@ entries:
     thread: alabama
     c: Montgomery. Lurleen Wallace operated on to remove a malignant tumor, her third operation for cancer in two years.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 426. Names: Lurleen Wallace.'
-    tags: [name:wallace-lurleen-b]
+    tags: [name:wallace-lurleen-b, a:place:montgomery]
   - id: cal.1968-02-22.vietnam-congress-2
     when: Feb. 22
     date: '1968-02-22'
@@ -4934,7 +4948,7 @@ entries:
     thread: consumers
     c: 'New Jersey. The insurance commissioner: insurers to use part of their investment income against underwriting losses.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 400.'
-    tags: [state:nj]
+    tags: [state:nj, a:place:new-jersey]
   - id: cal.1968-02-22.elections-1968-ny
     when: Feb. 22
     date: '1968-02-22'
@@ -4942,7 +4956,7 @@ entries:
     thread: elections-1968-congress
     c: New York. Abram takes the presidency of Brandeis, out of the Democratic race against Javits; the administration had rejected his position paper on Vietnam (by report).
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 424. Names: Abram, Javits.'
-    tags: [name:abram-morris-b, name:javits-jacob-k, state:ny]
+    tags: [name:abram-morris-b, name:javits-jacob-k, state:ny, a:place:new-york-city]
   - id: cal.1968-02-22.king-memphis
     when: Feb. 22
     date: '1968-02-22'
@@ -4955,7 +4969,7 @@ entries:
       rows:
         - 'w.branch-at-canaans-edge 698–99: all'
         - 'via x.undated.goulden-joseph-c-jerry-wurf-labors: all'
-    tags: [name:lawson-james-m-jr, state:tn, city:memphis]
+    tags: [name:lawson-james-m-jr, state:tn, city:memphis, a:place:memphis]
     time_range:
       - 1968-02-22T15:00Z
       - 1968-02-22T23:00Z
@@ -4972,7 +4986,7 @@ entries:
       c: 23c6248b
       rows:
         - 'w.macv-command-history-1968 1034: all'
-    tags: [name:westmoreland-william]
+    tags: [name:westmoreland-william, a:polity:rvn]
     time_range:
       - 1968-02-22T01:00Z
       - 1968-02-22T09:00Z
@@ -4986,8 +5000,8 @@ entries:
     thread: vietnam-tet
     also: [vietnam-hanoi]
     c: The Trị–Thiên Regional Committee and the Huế front's command decide to withdraw all forces from the city, the Region having meant to pull out Feb. 20. Feb. 22–23 raids on An Lưu, An Hòa, Trúc Lưu, Phú Tài and Phú Thiện and cutting the river to Thuận An and the roads in cover the move; Feb. 25 all forces are out, secretly and safely.
-    n: '[[w.lich-su-khang-chien-chong-my]], V, 113–14. Made public: 2013. Check: the place of the decision; the history says "Khu uỷ ... và chỉ huy mặt trận Huế".'
-    tags: [polity:drv, vis:only:drv]
+    n: '[[w.lich-su-khang-chien-chong-my]], V, 113–14. Made public: 2013. Printed for internal circulation: the first edition of [[w.lich-su-khang-chien-chong-my]] (1995–2012). Check: the place of the decision; the history says "Khu uỷ ... và chỉ huy mặt trận Huế".'
+    tags: [polity:drv, vis:only:drv, a:place:hue, a:place:an-hoa-quang-ngai]
   - id: cal.1968-02-22.china
     when: Feb. 22
     date: '1968-02-22'
@@ -4999,7 +5013,7 @@ entries:
       rows:
         - 'w.chang-friends-and-enemies 280: all'
         - 'via x.1968-02-22.rostow-to-johnson: all'
-    tags: [polity:us, vis:only:us, name:rostow-walt-w, name:johnson-lyndon-b, ok:fields-place]
+    tags: [polity:us, vis:only:us, name:rostow-walt-w, name:johnson-lyndon-b, ok:fields-place, a:polity:prc, a:place:peking]
   - id: cal.1968-02-22.china-leadership
     when: Feb. 22
     date: '1968-02-22'
@@ -5051,7 +5065,7 @@ entries:
         - 'via x.undated.goulden-joseph-c-jerry-wurf-labors: 1, 2'
         - 'via x.undated.h-ralph-jackson-oral-history-pp: 1, 2'
         - 'w.bernstein-guns-or-butter 493: 1, 2'
-    tags: [state:tn, city:memphis]
+    tags: [state:tn, city:memphis, a:place:memphis]
   - id: cal.1968-02-23.elections-1968
     when: Feb. 23
     date: '1968-02-23'
@@ -5067,7 +5081,7 @@ entries:
       rows:
         - 'w.cq-weekly-report Mar. 1, 1968, 385, 420: 1, 2'
         - 'w.goodwin-remembering-america 488–90: 1, 3'
-    tags: [name:mccarthy-eugene-j, ok:note-substance]
+    tags: [name:mccarthy-eugene-j, ok:note-substance, a:place:berlin-nh, a:place:gulf-of-tonkin, a:place:berlin]
     time_range:
       - 1968-02-23T17:00Z
       - 1968-02-23T19:00Z
@@ -5081,7 +5095,7 @@ entries:
     thread: elections-1968-republican-nomination
     c: Wisconsin. Percy files an affidavit that he is not a candidate, taking his name off the Republican primary ballot of Apr. 2; Nixon, Romney, Reagan and Stassen left on it.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 426 (Rockefeller''s name taken off Feb. 16). Names: Percy, Nixon, Romney, Reagan, Stassen.'
-    tags: [name:percy-charles-h, name:nixon-richard-m, name:romney-george-w, name:reagan-ronald, name:stassen-harold-e, state:wi]
+    tags: [name:percy-charles-h, name:nixon-richard-m, name:romney-george-w, name:reagan-ronald, name:stassen-harold-e, state:wi, a:place:wisconsin]
   - id: cal.1968-02-23.vietnam-congress
     when: Feb. 23
     date: '1968-02-23'
@@ -5109,7 +5123,7 @@ entries:
     thread: legislatures
     c: 'New York. Greenberg, of the Liberal party, on the redistricting plan: a 10 percent variation "isn''t good enough"; 5 percent or less can be done.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 421. See [[cal.1968-02-26.legislatures-ny]].'
-    tags: [state:ny]
+    tags: [state:ny, a:place:new-york-city]
   - id: cal.1968-02-23.republican-party
     when: Feb. 23
     date: '1968-02-23'
@@ -5130,7 +5144,7 @@ entries:
     thread: republican-party
     c: Pierce, Wisconsin's national committeeman, vice chairman of the arrangements committee, dies.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 423.'
-    tags: [state:wi]
+    tags: [state:wi, a:place:wisconsin]
   - id: cal.1968-02-23.elections-1968-2
     when: Feb. 23
     date: '1968-02-23'
@@ -5148,7 +5162,7 @@ entries:
       c: 9398b9e7
       rows:
         - 'w.clifford-counsel-to-the-president-2 479: all'
-    tags: [place:khe-sanh, place:hue]
+    tags: [place:khe-sanh, place:hue, a:place:khe-sanh, a:place:hanoi, a:place:hue]
     time_range:
       - 1968-02-23T14:00Z
       - 1968-02-23T22:00Z
@@ -5187,7 +5201,7 @@ entries:
         - 'via x.1978.lewis-david-l-king-a-critical: all'
         - 'via x.1968-02-23.mlk-speech-honoring-dr-du-bois: all'
         - 'via x.1968-02-24.wiretap-transcript-of-telephone-call-between: all'
-    tags: [name:king-martin-luther-jr, state:ny, city:nyc, name:w-e-b-du-bois]
+    tags: [name:king-martin-luther-jr, state:ny, city:nyc, name:w-e-b-du-bois, a:place:new-york-city]
   - id: cal.1968-02-23.economy-surcharge
     when: Feb. 23
     date: '1968-02-23'
@@ -5235,7 +5249,7 @@ entries:
       c: 7ca0dafd
       rows:
         - 'w.cosmas-joint-chiefs-of-staff 147: all'
-    tags: [place:khe-sanh]
+    tags: [place:khe-sanh, a:place:khe-sanh]
   - id: cal.1968-02-23.vietnam-hanoi
     when: Feb. 23
     date: '1968-02-23'
@@ -5243,7 +5257,7 @@ entries:
     also: [vietnam-operations, vietnam-support]
     c: Ship 165 of the Navy's Group 125 sails for Cà Mau, the first of the four ships, 165, 56, 43 and 235, the Navy's command sends with arms and ammunition for the general offensive.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 50. Her end: [[cal.1968-03-01.vietnam-operations]]. Check: the port of departure; the history gives none.'
-    tags: [polity:drv, ok:fields-place]
+    tags: [polity:drv, ok:fields-place, a:place:ca-mau]
   - id: cal.1968-02-23.elections-1968-mccarthy
     when: Feb. 23
     date: '1968-02-23'
@@ -5253,7 +5267,7 @@ entries:
     thread: elections-1968-mccarthy
     c: Berlin, N.H., the Perkins Motel, from midnight. Goodwin, just arrived to join McCarthy, and Hersh, his press secretary, draft statements on the Gulf of Tonkin, to make news; they finish about 3 a.m.
     n: '[[w.goodwin-remembering-america]], 488–89 (Goodwin''s account: "midnight as I drove into the Perkins Motel"; "Finishing the statements at about 3 a.m."). Check: the day, the luncheon''s (Feb. 23, CQ); Goodwin gives none. The time is the start, midnight. See [[cal.1968-02-23.elections-1968]]. Names: Goodwin, Hersh, McCarthy.'
-    tags: [name:goodwin-richard-n, name:hersh-seymour, name:mccarthy-eugene-j]
+    tags: [name:goodwin-richard-n, name:hersh-seymour, name:mccarthy-eugene-j, a:place:berlin-nh, a:place:gulf-of-tonkin]
     time_zone: America/New_York
   - id: cal.1968-02-23.elections-1968-mccarthy-2
     when: Feb. 23
@@ -5264,7 +5278,7 @@ entries:
       - cal.1968-02-23.elections-1968-mccarthy
     c: Berlin, N.H., at breakfast. McCarthy approves Goodwin's and Hersh's statements on the Gulf of Tonkin and will use them in his luncheon address to the Berlin Chamber of Commerce.
     n: '[[w.goodwin-remembering-america]], 489 ("we took our drafts to the breakfasting senator"). See [[cal.1968-02-23.elections-1968]]. Names: McCarthy, Goodwin, Hersh.'
-    tags: [name:mccarthy-eugene-j, name:goodwin-richard-n, name:hersh-seymour]
+    tags: [name:mccarthy-eugene-j, name:goodwin-richard-n, name:hersh-seymour, a:place:berlin-nh, a:place:gulf-of-tonkin, a:place:berlin]
     time_range:
       - 1968-02-23T11:00Z
       - 1968-02-23T14:00Z
@@ -5276,7 +5290,7 @@ entries:
     date: '1968-02-23'
     thread: cuba-bay-of-pigs
     c: Mann is interviewed for the Eisenhower Library's oral history project (OH-57).
-    n: '[[w.pfeiffer-official-history-of-the]], III, 203 n.*, and 203 n.46. To check: Eisenhower Library, Oral History OH-57, Thomas C. Mann, Feb. 23, 1968 (cited by [[w.pfeiffer-official-history-of-the]], III, 203 n.46). See [[cal.1964-07-28.cuba-bay-of-pigs]]. Names: Mann. Check: the subjects; Pfeiffer says only that the Bay of Pigs was apparently barred.'
+    n: '[[w.pfeiffer-official-history-of-the]], III, 203 n.*, and 203 n.46. To check: [[w.eisenhower-oral-history-oh-57]] (cited by [[w.pfeiffer-official-history-of-the]], III, 203 n.46). See [[cal.1964-07-28.cuba-bay-of-pigs]]. Names: Mann. Check: the subjects; Pfeiffer says only that the Bay of Pigs was apparently barred.'
     gloss:
       title: Commentary
       text:
@@ -5297,7 +5311,7 @@ entries:
         - 'w.westmoreland-soldier-reports 330: 1, 2'
         - 'w.westmoreland-soldier-reports 330–31: 3'
         - 'w.clifford-counsel-to-the-president-2 479: ?'
-    tags: [name:ngo-quang-truong, place:hue]
+    tags: [name:ngo-quang-truong, place:hue, a:place:hue]
     variants:
       - unit: '1'
         witness: w.lich-su-khang-chien-chong-my
@@ -5310,7 +5324,7 @@ entries:
     thread: elections-1968-republican-nomination
     c: 'Detroit, after a fund-raising luncheon for Romney. Rockefeller: he would accept the Republican nomination if drafted at the convention.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 418. Names: Rockefeller, Romney.'
-    tags: [name:rockefeller-nelson, name:romney-george-w]
+    tags: [name:rockefeller-nelson, name:romney-george-w, a:place:detroit]
     time_range:
       - 1968-02-24T17:00Z
       - 1968-02-24T23:00Z
@@ -5331,7 +5345,7 @@ entries:
     also: [georgia]
     c: 'Atlanta, a regional Democratic conference. Maddox: Georgia and much of the South will not stay in the party without "an equitable and just voice"; "our views" in the platform. Bailey, the national chairman: "one-issue Democrats" to be brought back after the convention.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 423. Names: Maddox.'
-    tags: [name:maddox-lester]
+    tags: [name:maddox-lester, a:place:atlanta, a:place:georgia]
   - id: cal.1968-02-24.elections-1968-ca
     when: Feb. 24
     date: '1968-02-24'
@@ -5339,7 +5353,7 @@ entries:
     thread: elections-1968-republican-nomination
     c: California. Reagan names the 86 delegates of his favorite-son slate for the June 4 primary, William French Smith at its head; Knowland and Salvatori on it.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 423. Names: Reagan, Knowland.'
-    tags: [name:reagan-ronald, name:knowland-william-f, state:ca]
+    tags: [name:reagan-ronald, name:knowland-william-f, state:ca, a:place:california]
   - id: cal.1968-02-24.elections-1968-state-conventions
     when: Feb. 24
     date: '1968-02-24'
@@ -5347,7 +5361,7 @@ entries:
     thread: elections-1968-state-conventions
     c: Oklahoma. The Republican State convention names Bartlett its favorite son and chooses ten delegates. Of the State's 22, 17 believed for Nixon, 5 for Reagan.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 426 (twelve chosen at the district conventions, Feb. 10). Names: Bartlett, Nixon, Reagan.'
-    tags: [name:bartlett-dewey-f, name:nixon-richard-m, name:reagan-ronald, state:ok]
+    tags: [name:bartlett-dewey-f, name:nixon-richard-m, name:reagan-ronald, state:ok, a:place:oklahoma]
   - id: cal.1968-02-24.vietnam-congress
     when: Feb. 24
     date: '1968-02-24'
@@ -5361,7 +5375,7 @@ entries:
     thread: elections-1968-mccarthy
     c: McCarthy asks again that Johnson's supporters in New Hampshire stop their numbered pledge cards, "the closest thing to denying the citizen the right of a secret ballot."
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 420. Names: McCarthy, Johnson.'
-    tags: [name:mccarthy-eugene-j, name:johnson-lyndon-b]
+    tags: [name:mccarthy-eugene-j, name:johnson-lyndon-b, a:place:new-hampshire]
   - id: cal.1968-02-24.elections-1968-3
     when: Feb. 24–25
     date: '1968-02-24'
@@ -5369,7 +5383,7 @@ entries:
     thread: elections-1968-mccarthy
     c: Washington's Birthday weekend. Three chartered buses from Washington and Baltimore, and nearly three hundred students from the Boston area, to canvass New Hampshire for McCarthy.
     n: '[[w.white-making-of-the-president-1969]], 85–86. Check: the days. Names: McCarthy.'
-    tags: [name:mccarthy-eugene-j, state:nh]
+    tags: [name:mccarthy-eugene-j, state:nh, a:place:baltimore, a:place:boston, a:place:new-hampshire, a:place:washington]
   - id: cal.1968-02-24.vietnam-205000
     when: Feb. 24
     date: '1968-02-24'
@@ -5381,7 +5395,7 @@ entries:
       rows:
         - 'w.berman-lyndon-johnsons-war 170: all'
         - 'via x.1968-02-24.rostow-to-johnson: all'
-    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:taylor-maxwell, name:westmoreland-william]
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:taylor-maxwell, name:westmoreland-william, a:place:providence]
     time_range:
       - 1968-02-24T14:00Z
       - 1968-02-24T22:00Z
@@ -5399,7 +5413,7 @@ entries:
       rows:
         - 'w.macv-command-history-1968 24: all'
         - 'via w.macv-command-history-1968 24 n.14: all'
-    tags: [name:westmoreland-william, place:a-shau-valley]
+    tags: [name:westmoreland-william, place:a-shau-valley, a:place:khe-sanh, a:place:delaware]
     time_range:
       - 1968-02-24T01:00Z
       - 1968-02-24T09:00Z
@@ -5417,7 +5431,7 @@ entries:
       c: f3ed527e
       rows:
         - 'w.zaroulis-who-spoke-up 154: all'
-    tags: [state:ny, city:nyc]
+    tags: [state:ny, city:nyc, a:place:new-york-city]
   - id: cal.1968-02-24.china-leadership
     when: Feb. 24
     date: '1968-02-24'
@@ -5438,7 +5452,7 @@ entries:
       - cal.1968-02-24.china-leadership
     c: 'Zhou Enlai with Chen Boda, Kang Sheng, Jiang Qing and Yang Chengwu receives the delegations of Jilin and Liaoning: one organization''s factionalism is not to sway the revolutionary committees; minority cadres and masses to be drawn in. Last year''s great linking up and power seizures hurt production, this year they should not; normal production is to begin in March.'
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 217 (Feb. 24, 1968); [[w.macfarquhar-maos-last-revolution]], 253–254 (Zhou quotes Mao to the leaders of the Jilin revolutionary committee: in special circumstances bad people behind the scenes may deceive; drag them out yourselves). Made public: [[w.zhou-enlai-nianpu-1949-2020]], III, 217 (2020; copyright page seen: no 内部 mark). Check: [[w.macfarquhar-maos-last-revolution]], 253–254, puts Zhou''s quotation of Mao to the Jilin leaders "two weeks" after Feb. 15; it may be another reception than this one. The order: after [[cal.1968-02-24.china-leadership-3]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 215, 217). The order: after [[cal.1968-02-24.china-leadership]], the printed order alone ([[w.zhou-enlai-nianpu-1949-2020]], III, 217, its order on the page). To check: [[w.zhou-enlai-nianpu-1949]] (the 1997 edition); [[w.qingli-jieji-duiwu-ziliao]], 107 (cited by [[w.macfarquhar-maos-last-revolution]], 254 n.4a); *Xuexi ziliao* (Zhantuan), no. 127, Mar. 2, 1968, 9 (cited by [[w.macfarquhar-maos-last-revolution]], 254 n.4b). Names: Zhou Enlai, Chen Boda, Kang Sheng, Jiang Qing, Yang Chengwu. Check: whether the 1997 edition prints it; if so, Made public: [[w.zhou-enlai-nianpu-1949]] (1997; marking not seen). Check: if MacFarquhar''s reception of two weeks after Feb. 15 is this one, Made public: abroad, [[w.macfarquhar-maos-last-revolution]], 253–254 (2006), and *Qingli jieji duiwu ziliao huibian* (1969) and *Xuexi ziliao* (Zhantuan), no. 127 (Mar. 2, 1968), both cited by him at 254 n.4, are Red Guard or small-batch printings to note under Circulated in China.'
-    tags: [polity:prc, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing, vis:only:prc, name:yang-chengwu]
+    tags: [polity:prc, name:zhou-enlai, name:chen-boda, name:kang-sheng, name:jiang-qing, vis:only:prc, name:yang-chengwu, a:place:jilin, a:place:liaoning, a:place:jilin-province]
   - id: cal.1968-02-24.china-leadership-3
     when: Feb. 24
     date: '1968-02-24'
@@ -5467,7 +5481,7 @@ entries:
     also: [vietnam-hanoi]
     c: Saigon. Shelling of Tân Sơn Nhứt, the Capital Special Zone, the Thủ Đức NCO school and the An Nhơn fuel depot; Feb. 24 the Giồng Ông Tố and Kinh bridges blown; Feb. 25 the Sicovina mill at Thủ Đức taken.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 117. The figures are the history''s.'
-    tags: [polity:drv, polity:us]
+    tags: [polity:drv, polity:us, a:place:saigon, a:place:tan-son-nhut]
   - id: cal.1968-02-24.vietnam-2
     when: Feb. 24
     date: '1968-02-24'
@@ -5497,7 +5511,7 @@ entries:
     also: [elections-1968-polls, georgia]
     c: 'Georgia. A poll for a client not named, in the *Atlanta Journal* and *Constitution*: Johnson 41 percent, Nixon 41, undecided 9; with Wallace, Johnson 37, Nixon 29, Wallace 28, undecided 9.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 426 (the figures for Reagan, Rockefeller and Romney there too). Names: Johnson, Nixon, Wallace.'
-    tags: [name:johnson-lyndon-b, name:nixon-richard-m, name:wallace-george-c, state:ga]
+    tags: [name:johnson-lyndon-b, name:nixon-richard-m, name:wallace-george-c, state:ga, a:place:georgia]
     time_range:
       - 1968-02-25T10:00Z
       - 1968-02-25T13:00Z
@@ -5511,7 +5525,7 @@ entries:
     thread: elections-1968-congress
     c: Virginia. Porter Hardy (D), of the 2nd District, Norfolk and Portsmouth, in the House since 1947, will not seek re-election.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 424. Names: Hardy.'
-    tags: [name:hardy-porter-jr, state:va]
+    tags: [name:hardy-porter-jr, state:va, a:place:virginia, a:place:norfolk-va]
   - id: cal.1968-02-25.vietnam-congress
     when: Feb. 25
     date: '1968-02-25'
@@ -5533,7 +5547,7 @@ entries:
     thread: elections-1968-wallace
     c: 'Wallace, in the Philadelphia *Evening Bulletin*: to court in Idaho and Ohio for a place on the ballot, their requirements "unreasonable."'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 426. Names: Wallace.'
-    tags: [name:wallace-george-c, state:id, state:oh]
+    tags: [name:wallace-george-c, state:id, state:oh, a:place:philadelphia, a:place:idaho, a:place:ohio]
   - id: cal.1968-02-25.vietnam-205000
     when: Feb. 25
     date: '1968-02-25'
@@ -5552,7 +5566,7 @@ entries:
     thread: elections-1968-republican-nomination
     c: 'New York, Rockefeller''s suite, Sunday afternoon. Leonard Hall, Romney''s manager, with Scranton and Hinman: Rockefeller''s last secret poll for Romney in New Hampshire, six to one against him. Scranton: mobilize the governors now; Hinman: wait. Rockefeller undecided.'
     n: '[[w.white-making-of-the-president-1969]], 229. See [[cal.1968-02-24.elections-1968]]. Names: Rockefeller, Leonard Hall, Romney, Scranton, Hinman.'
-    tags: [name:rockefeller-nelson, name:hall-leonard-w, name:romney-george-w, name:scranton-william-w, name:hinman-george-l, state:ny, city:nyc]
+    tags: [name:rockefeller-nelson, name:hall-leonard-w, name:romney-george-w, name:scranton-william-w, name:hinman-george-l, state:ny, city:nyc, a:place:new-york-city, a:place:new-hampshire]
     time_range:
       - 1968-02-25T17:00Z
       - 1968-02-25T23:00Z
@@ -5602,7 +5616,7 @@ entries:
     also: [vietnam-hanoi]
     c: Tà Cơn. The first of four counterattacks, in two columns of two American Marine companies, falls on a post held by a unit of Regiment 66; the fight runs from 8 a.m. to 2:45 p.m. and by the history's count over 100 of the attackers are killed, the rest fleeing.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 155. See [[cal.1968-02-10.vietnam-khe-sanh-2]]. Check: the clock, whose it is. The figures are the history''s.'
-    tags: [polity:drv, polity:us]
+    tags: [polity:drv, polity:us, a:place:ta-con]
     time_zone: Asia/Ho_Chi_Minh
   - id: cal.1968-02-26.open-housing
     when: Feb. 26
@@ -5631,7 +5645,7 @@ entries:
     also: [europe-and-the-alliance]
     c: 'Ronne''s note to Rusk: Denmark takes the American assurances that no nuclear weapons are in Greenland and none fly over it.'
     n: 'FRUS 1964–68, XII, doc. [11](https://history.state.gov/historicaldocuments/frus1964-68v12/d11). See [[cal.1968-01-21.defense]]. Names: Ronne, Rusk.'
-    tags: [name:ronne-torben, name:rusk-dean]
+    tags: [name:ronne-torben, name:rusk-dean, a:polity:dk]
     time_range:
       - 1968-02-26T14:00Z
       - 1968-02-26T22:00Z
@@ -5654,7 +5668,7 @@ entries:
     also: [elections-1968]
     c: New York. Rockefeller signs the bill redistricting the State's 41 congressional districts, the legislature's final action less than 90 minutes before; the three-judge court's deadline, Mar. 1. Twenty-nine districts altered, 26 of them in New York City and on Long Island. Edna Kelly's Brooklyn district eliminated; Bingham's in the Bronx extended into Manhattan.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 421. To check: the act, the session laws of 1968. Names: Rockefeller, Kelly, Bingham.'
-    tags: [name:rockefeller-nelson, name:kelly-edna-f, name:bingham-jonathan-b, state:ny]
+    tags: [name:rockefeller-nelson, name:kelly-edna-f, name:bingham-jonathan-b, state:ny, a:place:new-york-city]
     time_range:
       - 1968-02-26T14:00Z
       - 1968-02-26T22:00Z
@@ -5776,7 +5790,7 @@ entries:
     thread: elections-1968-mccarthy
     c: 'Nashua, N.H., the Rotary Club. McCarthy: "the war in our great cities" more important than the war in Vietnam; the administration "not even fighting" it.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 420. Names: McCarthy.'
-    tags: [name:mccarthy-eugene-j]
+    tags: [name:mccarthy-eugene-j, a:place:nashua]
   - id: cal.1968-02-26.elections-1968-3
     when: Feb. 26
     date: '1968-02-26'
@@ -5808,7 +5822,7 @@ entries:
       c: 97e60ce9
       rows:
         - 'https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt4/pdf/GPO-CRECB-1968-pt4-1-1.pdf#page=57: all'
-    tags: [name:taft-robert-jr, name:young-stephen-m, name:fulbright-j-william]
+    tags: [name:taft-robert-jr, name:young-stephen-m, name:fulbright-j-william, a:place:los-angeles]
     time_range:
       - 1968-02-26T17:00Z
       - 1968-02-26T23:16Z
@@ -5828,7 +5842,7 @@ entries:
         - 'w.woods-j-william-fulbright-vietnam 170: all'
         - 'via x.1968-02-26.white-fulbright-inquiry-post: all'
         - 'w.woods-fulbright 478: ?'
-    tags: [name:fulbright-j-william]
+    tags: [name:fulbright-j-william, a:polity:us, a:place:hanoi]
     time_range:
       - 1968-02-26T10:00Z
       - 1968-02-26T13:00Z
@@ -5845,7 +5859,7 @@ entries:
       c: 4ee54588
       rows:
         - 'w.macv-command-history-1968 381: all'
-    tags: [province:thua-thien, province:quang-nam]
+    tags: [province:thua-thien, province:quang-nam, a:place:hue]
   - id: cal.1968-02-26.press-and-broadcasting
     when: Feb. 26
     date: '1968-02-26'
@@ -5857,6 +5871,7 @@ entries:
       c: ce395448
       rows:
         - 'w.macv-command-history-1968 1035: all'
+    tags: [a:place:tay-ninh]
     time_range:
       - 1968-02-26T01:00Z
       - 1968-02-26T09:00Z
@@ -5874,7 +5889,7 @@ entries:
       c: b4ec3b90
       rows:
         - 'w.macv-command-history-1968 943: all'
-    tags: [name:abrams-creighton]
+    tags: [name:abrams-creighton, a:place:phu-bai, a:place:da-nang]
     time_range:
       - 1968-02-26T01:00Z
       - 1968-02-26T09:00Z
@@ -5949,7 +5964,7 @@ entries:
         - 'w.zaroulis-who-spoke-up 152: 1'
         - 'w.berman-lyndon-johnsons-war 175: 3'
         - 'w.longley-lbjs-1968 71: 1, 2, 3'
-    tags: [name:cronkite-walter, place:saigon, place:hue, ok:note-substance]
+    tags: [name:cronkite-walter, place:saigon, place:hue, ok:note-substance, a:place:saigon, a:place:hue]
     short: Cronkite's "stalemate"
     variants:
       - unit: '3'
@@ -5998,7 +6013,7 @@ entries:
         - 'w.bernstein-guns-or-butter 477: 3, 11'
         - 'w.califano-triumph-and-tragedy-of 262–63: 12'
         - 'w.califano-triumph-and-tragedy-of 263–64: 13'
-    tags: [name:wheeler-earle, name:westmoreland-william, name:mcnamara-robert-s, name:johnson-lyndon-b, place:saigon, name:bundy-william, name:clifford-clark, name:mcpherson-harry, name:rusk-dean, name:rostow-walt-w, name:katzenbach-nicholas, name:califano-joseph-a-jr]
+    tags: [name:wheeler-earle, name:westmoreland-william, name:mcnamara-robert-s, name:johnson-lyndon-b, place:saigon, name:bundy-william, name:clifford-clark, name:mcpherson-harry, name:rusk-dean, name:rostow-walt-w, name:katzenbach-nicholas, name:califano-joseph-a-jr, a:place:saigon, a:polity:drv]
     aliases: [cal.1968-02-27.vietnam-205000]
     short: Wheeler's report after Tet, the 205,000
     time_range:
@@ -6040,7 +6055,7 @@ entries:
     thread: elections-1968
     c: 'Washington, a news conference. The candidates'' managers on their budgets for New Hampshire: Nixon $200,000 to $250,000; Romney $275,000; the Rockefeller write-in, $14,000 hoped for; McCarthy over $60,000 or $70,000, perhaps $100,000; Johnson about $50,000.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 416 (Romney''s, a later figure, by Hall). Names: Nixon, Romney, Rockefeller, McCarthy, Johnson.'
-    tags: [name:nixon-richard-m, name:romney-george-w, name:rockefeller-nelson, name:mccarthy-eugene-j, name:johnson-lyndon-b]
+    tags: [name:nixon-richard-m, name:romney-george-w, name:rockefeller-nelson, name:mccarthy-eugene-j, name:johnson-lyndon-b, a:place:washington, a:place:new-hampshire]
     time_range:
       - 1968-02-27T14:00Z
       - 1968-02-27T22:00Z
@@ -6055,7 +6070,7 @@ entries:
     also: [democratic-party]
     c: 'Illinois. The Democratic slatemakers, Daley deciding: Shapiro, the lieutenant governor, for governor; William G. Clark, the attorney general, against Dirksen. Adlai Stevenson III and Shriver passed over. Mikva over Barratt O''Hara in the 2nd District.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 423–24. Names: Daley, Shapiro, Dirksen, Adlai E. Stevenson III, Shriver, O''Hara.'
-    tags: [name:daley-richard-j, name:shapiro-samuel-h, name:dirksen-everett, name:stevenson-adlai-e-iii, name:shriver-r-sargent, name:ohara-barratt, state:il]
+    tags: [name:daley-richard-j, name:shapiro-samuel-h, name:dirksen-everett, name:stevenson-adlai-e-iii, name:shriver-r-sargent, name:ohara-barratt, state:il, a:place:illinois]
   - id: cal.1968-02-27.elections-1968-ny
     when: Feb. 27
     date: '1968-02-27'
@@ -6063,7 +6078,7 @@ entries:
     thread: elections-1968-congress
     c: New York. Javits will seek a third term.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 424 (Abram to Brandeis, Feb. 22, out of the race for the Democratic nomination). Names: Javits.'
-    tags: [name:javits-jacob-k, state:ny]
+    tags: [name:javits-jacob-k, state:ny, a:place:new-york-city]
   - id: cal.1968-02-27.congress
     when: Feb. 27
     date: '1968-02-27'
@@ -6102,7 +6117,7 @@ entries:
     thread: elections-1968-nixon
     c: 'Edens, South Carolina''s national committeeman, back from Nixon''s national advisory committee in New York: a "soft-sell, low-key" campaign; no fight for delegates; "He needs a few victories."'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 420. Names: Nixon.'
-    tags: [name:nixon-richard-m]
+    tags: [name:nixon-richard-m, a:place:south-carolina, a:place:new-york-city]
   - id: cal.1968-02-27.democratic-party
     when: Feb. 27
     date: '1968-02-27'
@@ -6118,7 +6133,7 @@ entries:
     thread: elections-1968-congress
     c: Kentucky. Siler, in the House 1955–65, for the Republican Senate nomination, on withdrawal from Vietnam by Christmas.
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 424. See [[cal.1968-02-22.elections-1968-ky]]. Names: Siler.'
-    tags: [name:siler-eugene, state:ky]
+    tags: [name:siler-eugene, state:ky, a:place:kentucky]
   - id: cal.1968-02-27.specials
     when: Feb. 27
     date: '1968-02-27'
@@ -6127,7 +6142,7 @@ entries:
     also: [mississippi]
     c: Mississippi 3rd, special election, all candidates on one ballot, a majority needed. Charles Evers (D) over Charles H. Griffin (D), 33,706 to 28,927, 29.3 percent, Ellis Bodron (D) 22,842, 19.9 percent, and four others; a run-off.
     n: 'Votes: CQ Guide 6th (2010) 1284, 1286 n.1. Check: the Mississippi secretary of state''s returns. [[w.dittmer-local-people]], 420; [[w.cq-weekly-report]], Mar. 1, 1968, 421, 422 (the date; seven candidates). Check: [[w.cq-weekly-report]], Mar. 1, 1968, 421, from 308 of 309 precincts: Evers 33,645, Griffin 28,792, Bodron 22,829. Griffin, after the vote, asked the white candidates'' supporters to unite behind him; Evers: "the beginning of the end of racism in Mississippi" (422). To check: [[w.crespino-in-search-of-another]]. See [[cal.1968-02-20.specials]]. Names: Charles Evers, Griffin.'
-    tags: [name:evers-charles, name:griffin-charles-h, state:ms]
+    tags: [name:evers-charles, name:griffin-charles-h, state:ms, a:place:mississippi]
     time_range:
       - 1968-02-28T02:00Z
       - 1968-02-28T08:00Z
@@ -6192,7 +6207,7 @@ entries:
       c: '22840519'
       rows:
         - 'w.anthony-war-in-northern-laos 261: all'
-    tags: [name:sullivan-william-h]
+    tags: [name:sullivan-william-h, a:place:nam-bac, a:place:udorn]
     time_range:
       - 1968-02-27T02:00Z
       - 1968-02-27T10:00Z
@@ -6221,7 +6236,7 @@ entries:
     also: [vietnam-hanoi]
     c: Huế, left bank of the Perfume river. A part of the forces, late in receiving the order to withdraw, crosses the river Feb. 27 to the liberated area of Phú Vang.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 114. See [[cal.1968-02-22.vietnam-tet-2]]. The history gives the rest of the forces'' withdrawal complete Feb. 25.'
-    tags: [polity:drv, polity:rvn]
+    tags: [polity:drv, polity:rvn, a:place:hue]
   - id: cal.1968-02-27.china-leadership
     when: Feb. 27
     date: '1968-02-27'
@@ -6235,7 +6250,7 @@ entries:
         - 'w.dikotter-cultural-revolution 89–91: all'
         - 'via w.dikotter-cultural-revolution 90 n.30: all'
         - 'via w.dikotter-cultural-revolution 91 n.38: all'
-    tags: [polity:prc, vis:only:prc]
+    tags: [polity:prc, vis:only:prc, a:place:hubei, a:place:wuhan]
   - id: cal.1968-02-27.press-and-broadcasting-2
     when: Feb. 27
     date: '1968-02-27'
@@ -6265,7 +6280,7 @@ entries:
         - 'w.califano-triumph-and-tragedy-of 290: ?'
         - 'w.thomas-robert-kennedy 357: 2'
         - 'w.guthman-we-band-of-brothers 324: 2'
-    tags: [name:romney-george-w]
+    tags: [name:romney-george-w, a:place:washington, a:place:new-hampshire]
     short: Romney withdraws
     time_range:
       - 1968-02-28T14:00Z
@@ -6325,7 +6340,7 @@ entries:
     thread: states-and-cities
     c: 'Washington. The National Governors'' Conference''s first Mid-Year Meeting, on federal-state relations, set by its 59th Annual Meeting: its eleven committees with the administration''s and Congress''s leaders on pending federal bills. Johnson opens it, Feb. 29.'
     n: 'Remarks Opening the Midyear Conference of Governors of the States and Territories, [1968–69 Pub. Papers 292](https://www.govinfo.gov/content/pkg/PPP-1968-book1/pdf/PPP-1968-book1.pdf#page=370) (Feb. 29, 1968). National Governors'' Conference, [*Summary of the Mid-Year Meeting on Federal-State Relations, February 28–March 1, 1968*, 1](https://www.nga.org/wp-content/uploads/2021/03/1968NGAWinterMeeting.pdf). To check: [[w.sabato-goodbye-to-good-time]]. See [[cal.1967-10-16.states-and-cities-us]]. Names: Johnson.'
-    tags: [name:johnson-lyndon-b]
+    tags: [name:johnson-lyndon-b, a:place:washington]
   - id: cal.1968-02-28.opinion
     when: Feb. 28
     date: '1968-02-28'
@@ -6355,7 +6370,7 @@ entries:
       - cal.1968-02-28.elections-1968
     c: 'Washington. Rockefeller, arriving after Romney''s statement: "not a candidate"; Romney''s withdrawal "a great loss for the party. He was my candidate." Chafee, chairman of the Republican Governors Association, to call a caucus of the governors at the Governors'' Conference.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 418. Order: after Romney''s statement, by its words. See [[cal.1968-02-28.elections-1968]]. Names: Rockefeller, Romney, Chafee.'
-    tags: [name:rockefeller-nelson, name:romney-george-w, name:chafee-john-h]
+    tags: [name:rockefeller-nelson, name:romney-george-w, name:chafee-john-h, a:place:washington]
     time_range:
       - 1968-02-28T14:00Z
       - 1968-02-28T22:00Z
@@ -6404,6 +6419,7 @@ entries:
     also: [farm]
     c: 'The House, H. Res. 1070: three Agriculture Committee members to the European attachés'' conference at Madrid, Mar. 6–12, at public expense, 300–92.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 444. The House sat from noon to 4:21 p.m.: [Daily Digest, D67](https://www.govinfo.gov/content/pkg/GPO-CRECB-1968-pt26/pdf/GPO-CRECB-1968-pt26-1.pdf#page=65).'
+    tags: [a:place:madrid]
     time_range:
       - 1968-02-28T17:00Z
       - 1968-02-28T21:21Z
@@ -6416,14 +6432,14 @@ entries:
       - cal.1968-02-28.elections-1968
     c: 'Nixon, at Manchester, N.H., on Romney: "an energetic and vigorous campaign." Goldwater: Romney "merely talking for Rockefeller"; McCall: an "obstacle" removed from Rockefeller''s path; Hatfield: "an opening"; Percy: "The game has changed," not a candidate; Reagan: Nixon has not the nomination "wrapped up."'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 418–19. Order: the reactions to the withdrawal. See [[cal.1968-02-28.elections-1968]]. Names: Nixon, Romney, Goldwater, McCall, Hatfield, Percy, Reagan.'
-    tags: [name:nixon-richard-m, name:romney-george-w, name:goldwater-barry-m, name:mccall-tom, name:hatfield-mark-o, name:percy-charles-h, name:reagan-ronald]
+    tags: [name:nixon-richard-m, name:romney-george-w, name:goldwater-barry-m, name:mccall-tom, name:hatfield-mark-o, name:percy-charles-h, name:reagan-ronald, a:place:manchester]
   - id: cal.1968-02-28.elections-1968-4
     when: Feb. 28
     date: '1968-02-28'
     thread: elections-1968-republican-nomination
     c: 'Romney, at Boston: Johnson''s broadcasting holdings "a conflict of interest."'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 419. Names: Romney, Johnson. Check: the day and place (CQ: Boston, Feb. 28, the day of his withdrawal in Washington).'
-    tags: [name:romney-george-w, name:johnson-lyndon-b]
+    tags: [name:romney-george-w, name:johnson-lyndon-b, a:place:boston]
   - id: cal.1968-02-28.elections-1968-5
     when: Feb. 28
     date: '1968-02-28'
@@ -6493,7 +6509,7 @@ entries:
     thread: china-zhou-foreign
     also: [china-foreign, comecon]
     c: Zhou calls at a guesthouse on the Albanian government science and technology delegation led by *Puluokepu Mula* 普罗科普·穆拉, deputy chairman of the State Planning Commission.
-    n: '[[w.zhou-enlai-waijiao-huodong]], 522 (Feb. 28, 1968; Beijing guesthouse; the time not given). Names: Zhou Enlai.'
+    n: '[[w.zhou-enlai-waijiao-huodong]], 522 (Feb. 28, 1968; Beijing guesthouse; the time not given). Made public: [[w.zhou-enlai-waijiao-huodong]], 522 (1993; marking not seen). Names: Zhou Enlai.'
     src:
       c: 0d170741
       rows:
@@ -6507,7 +6523,7 @@ entries:
     also: [vietnam-hanoi]
     c: Tà Cơn. At night, and again Mar. 1 and 2, Regiment 9 tries to take stretches of the trenches south of the base; its lines had closed to 40 or 50 meters. The attempts fail.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 155. See [[cal.1968-02-10.vietnam-khe-sanh-2]]. The history says "the night of Feb. 28 and Mar. 1 and 2". Check: the clock, whose it is.'
-    tags: [polity:drv, polity:us]
+    tags: [polity:drv, polity:us, a:place:ta-con]
     time_range:
       - 1968-02-28T14:00Z
       - 1968-02-28T16:00Z
@@ -6522,19 +6538,19 @@ entries:
     also: [vietnam-hanoi]
     c: Saigon. By the history's word the sound of the general offensive stops Feb. 28, closing the first wave on all the main fronts and across the South.
     n: '[[w.lich-su-khang-chien-chong-my]], V, 117. See [[cal.1968-01-31.vietnam-tet]]. Check: the day; the history says "by Feb. 28".'
-    tags: [polity:drv, polity:rvn, ok:fields-place]
+    tags: [polity:drv, polity:rvn, ok:fields-place, a:place:saigon]
   - id: cal.1968-02-28.china-leadership-3
     when: Feb. 28
     date: '1968-02-28'
     place: nanning
     thread: china-class-ranks
     c: Nanning 南寧, the Xinwen cinema. Huang Dasheng 黃達升 and other standing members of the Guangxi "4·22" found the "4·22 Field Army" 4·22野戰軍 to resist the "Lianzhi"'s massacres.
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 507. To check: [[w.guangxi-wenge-dashi-nianbiao]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 501 n.45).'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 507. Made public: [[w.guangxi-wenge-dashi-nianbiao]] (1990; marking not seen). To check: [[w.guangxi-wenge-dashi-nianbiao]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 501 n.45). Check: whether [[w.guangxi-wenge-dashi-nianbiao]] prints the act; if not, the next in line is [[w.yang-jisheng-tiandi-fanfu]], I, 507 (2016; marking not seen).'
     src:
       c: 29d74cf0
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 507: all'
-    tags: [polity:prc]
+    tags: [polity:prc, a:place:nanning, a:place:guangxi]
   - id: cal.1968-02-28.open-housing-2
     when: Feb. 28
     date: '1968-02-28'
@@ -6577,7 +6593,7 @@ entries:
     also: [vietnam]
     c: 'The Secretariat''s secret cable to COSVN, Region V and Trị–Thiên: the armed bands formed by the risen people of the cities to be led closely by the Party and named for workers, women, students, Buddhists. Propagandists, writers and cameramen to Saigon, Đà Nẵng, Huế and Route 9; Burchett, Madeleine Riffaud, Joris Ivens and a Cuban journalist to be invited to the battlefield; the Propaganda Board to send cadres to COSVN; *Sud Vietnam en lutte* to be kept going.'
     n: '*Điện mật của Ban Bí thư, tháng 12 năm 1968*, signed for the Secretariat "Thọ" (Lê Đức Thọ). [[w.van-kien-dang-toan]], XXIX, 1210–11. Made public: 2004. The volume dates the cable December 1968 (*tháng 12*), very likely a slip for February (*tháng 2*): its matter, the cities'' risings, Huế, Route 9, the propagandists sent to the fighting, is of the first weeks of the Tết offensive, when Lê Đức Thọ was in Hanoi (redated by the owner''s ruling, Nov. 14, 2026). Names: Lê Đức Thọ, Burchett, Madeleine Riffaud, Joris Ivens.'
-    tags: [polity:drv, vis:only:drv, name:burchett-wilfred, name:le-duc-tho, name:joris-ivens, name:madeleine-riffaud]
+    tags: [polity:drv, vis:only:drv, name:burchett-wilfred, name:le-duc-tho, name:joris-ivens, name:madeleine-riffaud, a:place:saigon, a:place:da-nang, a:place:hue]
   - id: cal.1968-02.states-and-cities-nj
     when: Feb.
     date: 1968-02
@@ -6586,7 +6602,7 @@ entries:
     also: [civil-disorders]
     c: 'New Jersey. The Governor''s Select Commission on Civil Disorder, Lilley its chairman, named by Richard Hughes Aug. 8, 1967, reports, *Report for Action*: no evidence of a conspiracy to organize the disorders of July in Newark and Plainfield; "excessive and unjustified force" by police and Guard against Negro citizens; ninety-nine recommendations. For Newark, a five-man Board of Police Commissioners named by the mayor to hear complaints against the police. Check the day.'
     n: '[*Report for Action*](https://www.ojp.gov/pdffiles1/Digitization/69748NCJRS.pdf) (Governor''s Select Commission on Civil Disorder, State of New Jersey, Feb. 1968), iii, 142–143, 164; [Rutgers, "Governor Richard Hughes and the Newark Report"](https://governors.rutgers.edu/governor-richard-hughes-and-the-newark-report/). To check: [[w.mumford-newark]]; [[w.tuttle-how-newark-became-newark]]. See [[cal.1967-07-12.civil-disorders]]. Names: Lilley, Hughes.'
-    tags: [state:nj, city:newark, name:lilley-robert-d, name:hughes-richard-j]
+    tags: [state:nj, city:newark, name:lilley-robert-d, name:hughes-richard-j, a:place:new-jersey, a:place:newark]
   - id: cal.1968-02-29.state-constitutions-pa
     when: Feb. 29
     date: '1968-02-29'
@@ -6595,7 +6611,7 @@ entries:
     also: [legislatures]
     c: 'Harrisburg. Pennsylvania''s constitutional convention adjourns, its proposals adopted for the ballot of Apr. 23: the legislature''s apportionment; the judiciary; local government; taxation and State finance.'
     n: '[Jenkins Law Library, "1967–68 Convention"](https://guides.jenkinslaw.org/pennsylvania-constitution/1967-68-convention) (the *Journal* and *Debates* run to Feb. 29). Check: *Constitutional Proposals Adopted by the Convention, 1967–68*. See [[cal.1967-12-01.state-constitutions-pa]].'
-    tags: [state:pa]
+    tags: [state:pa, a:place:harrisburg, a:place:pennsylvania]
   - id: cal.1968-02.states-and-cities-ar
     when: Feb., early
     date: 1968-02
@@ -6605,7 +6621,7 @@ entries:
     also: [crime-and-hijacking]
     c: 'Arkansas. Thomas Murton, Rockefeller''s superintendent at the Cummins prison farm, digs up three skeletons on its grounds, early February, after an inmate''s word of prisoners killed and buried as "escapees." Rockefeller: no point in "washing dirty linen for weeks on end as each body is dug up." A report on the Tucker farm that Faubus had ordered and kept back, released by Rockefeller in 1967, had told of floggings and the "Tucker telephone."'
     n: '[Wikipedia, "Tom Murton"](https://en.wikipedia.org/wiki/Tom_Murton), from *Time*, Feb. 1968. Check: the dates of the digging, from the *Arkansas Gazette*. To check: [[w.urwin-agenda-for-reform]]; [[w.johnson-arkansas-in-modern-america]]. Names: Murton, Rockefeller, Faubus.'
-    tags: [state:ar, name:murton-thomas-o, name:rockefeller-winthrop, name:faubus-orval-e]
+    tags: [state:ar, name:murton-thomas-o, name:rockefeller-winthrop, name:faubus-orval-e, a:place:arkansas]
   - id: cal.1968-02.robert-kennedy
     when: Feb., after the 26th
     date: 1968-02
@@ -6627,7 +6643,7 @@ entries:
     thread: elections-1968
     c: 'South Dakota. The legislature amends the presidential primary law: unpledged slates on the ballot; a pledged slate bound until its candidate falls below 35 percent of the convention''s vote, three ballots pass, or he releases it. Farrar, the attorney general: the act not in force until May, after the Apr. 20 filing deadline; the 1967 law to govern the June 4 primary.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 421. To check: the act, the session laws of 1968. Check: the day of the act and of Farrar''s ruling.'
-    tags: [state:sd]
+    tags: [state:sd, a:place:south-dakota]
   - id: cal.1968-02-29.elections-1968
     when: Feb. 29
     date: '1968-02-29'
@@ -6654,6 +6670,7 @@ entries:
     thread: war-opposition
     c: 'The Friends Committee on National Legislation''s agenda for 1968, in its *Washington Newsletter*: the bombing of North Vietnam stopped; no more money for the war; no surcharge; no defoliants or napalm; the nonproliferation treaty ratified; no ABMs.'
     n: '[[w.cq-weekly-report]], Mar. 1, 1968, 408–09. Check: the day (CQ: early February).'
+    tags: [a:polity:drv]
   - id: cal.1968-02.medicare
     when: Feb.
     date: 1968-02
@@ -6688,7 +6705,7 @@ entries:
       rows:
         - 'w.chester-american-melodrama 93: 1, 2'
         - 'w.goodwin-remembering-america 486–89: ?'
-    tags: [name:goodwin-richard-n, name:mccarthy-eugene-j, state:nh]
+    tags: [name:goodwin-richard-n, name:mccarthy-eugene-j, state:nh, a:place:manchester, a:place:hue, a:place:boston]
     variants:
       - unit: '2'
         witness: w.goodwin-remembering-america
@@ -6707,7 +6724,7 @@ entries:
         - 'w.chester-american-melodrama 94–95: 1, 2, 3'
         - 'w.white-making-of-the-president-1969 84: ?'
         - 'via x.1968-02.the-johnson-write-ins-pledge-cards-new-hampshire: 2'
-    tags: [name:boutin-bernard-l, name:king-john-w, name:mccarthy-eugene-j, name:johnson-lyndon-b, state:nh]
+    tags: [name:boutin-bernard-l, name:king-john-w, name:mccarthy-eugene-j, name:johnson-lyndon-b, state:nh, a:place:new-hampshire, a:place:texas]
   - id: cal.1968-02.vietnam-tet-3
     when: Feb., after the 2nd
     date: 1968-02
@@ -6747,7 +6764,7 @@ entries:
       c: 62fa8d1d
       rows:
         - 'w.westmoreland-soldier-reports 333: all'
-    tags: [name:westmoreland-william, name:forsythe-george-i, name:komer-robert-w, name:bunker-ellsworth, name:nguyen-van-thieu, name:nguyen-cao-ky, name:cao-van-vien, place:saigon]
+    tags: [name:westmoreland-william, name:forsythe-george-i, name:komer-robert-w, name:bunker-ellsworth, name:nguyen-van-thieu, name:nguyen-cao-ky, name:cao-van-vien, place:saigon, a:place:saigon]
   - id: cal.1968-02.vietnam-tet-2
     when: Feb., early
     date: 1968-02
@@ -6760,7 +6777,7 @@ entries:
       c: 4c5e480c
       rows:
         - 'w.westmoreland-soldier-reports 345: all'
-    tags: [name:westmoreland-william, name:abrams-creighton, name:cushman-robert-e-jr]
+    tags: [name:westmoreland-william, name:abrams-creighton, name:cushman-robert-e-jr, a:place:phu-bai, a:place:hai-van-pass]
   - id: cal.1968-02.vietnam-khe-sanh
     when: Feb.
     date: 1968-02
@@ -6773,7 +6790,7 @@ entries:
       c: 86d5f204
       rows:
         - 'w.westmoreland-soldier-reports 341–42: all'
-    tags: [name:sullivan-william-h, place:khe-sanh]
+    tags: [name:sullivan-william-h, place:khe-sanh, a:place:khe-sanh, a:place:vientiane]
   - id: cal.1968-02.press-and-broadcasting
     when: Feb.
     date: 1968-02
@@ -6807,7 +6824,7 @@ entries:
     thread: elections-1968-nixon
     c: Nixon names Kleindienst, of Arizona, Goldwater's deputy in 1964, his director of field operations.
     n: '[[w.white-making-of-the-president-1969]], 135 (Parkinson, then Bellmon, then Ellsworth and Sears before him; eight delegate regions, Denver the first meeting a few days after New Hampshire). Check: the day. Names: Nixon, Kleindienst.'
-    tags: [name:nixon-richard-m, name:kleindienst-richard-g]
+    tags: [name:nixon-richard-m, name:kleindienst-richard-g, a:place:arizona]
   - id: cal.1968-02.soviet-union
     when: Feb.
     date: 1968-02
@@ -6819,7 +6836,7 @@ entries:
       c: a046fb63
       rows:
         - 'w.dobrynin-in-confidence 174–75: all'
-    tags: [name:rusk-dean, name:dobrynin-anatoly]
+    tags: [name:rusk-dean, name:dobrynin-anatoly, a:place:haiphong, a:place:moscow, a:place:hanoi, a:place:tashkent, a:polity:us]
   - id: cal.1968-02-29.civil-disorders-kerner
     when: Feb. 29
     date: '1968-02-29'
@@ -6849,7 +6866,7 @@ entries:
       rows:
         - 'w.branch-pillar-of-fire 610: all'
         - 'via w.branch-pillar-of-fire 610 n.burned-a-store: all'
-    tags: [state:ms]
+    tags: [state:ms, a:place:meridian]
   - id: cal.1968-02-29.economy-surcharge
     when: Feb. 29
     date: '1968-02-29'
@@ -6897,7 +6914,7 @@ entries:
         - 'w.woods-j-william-fulbright-vietnam 162: all'
         - 'via x.1968-02-16.fleming-to-johnson: all'
         - 'w.woods-fulbright 470: ?'
-    tags: [name:brinkley-david, name:fulbright-j-william, name:rusk-dean]
+    tags: [name:brinkley-david, name:fulbright-j-william, name:rusk-dean, a:polity:drv]
   - id: cal.1968-02.vietnam-congress-2
     when: Feb., mid-month
     date: 1968-02
@@ -6938,7 +6955,7 @@ entries:
       rows:
         - 'w.berman-lyndon-johnsons-war 142–43: all'
         - 'via x.1968-02.tom-johnson-to-johnson-on-the-notes: all'
-    tags: [name:johnson-tom, name:johnson-lyndon-b]
+    tags: [name:johnson-tom, name:johnson-lyndon-b, a:place:khe-sanh]
   - id: cal.1968-02.vietnam-order-of-battle
     when: Feb.
     date: 1968-02
@@ -6997,7 +7014,7 @@ entries:
       rows:
         - 'w.berman-lyndon-johnsons-war 166–67: all'
         - 'via x.1968-02.rostow-to-johnson-on-the-reserves: all'
-    tags: [name:rostow-walt-w, name:johnson-lyndon-b]
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b, a:place:hanoi]
   - id: cal.1968-02.vietnam-205000-2
     when: Feb.
     date: 1968-02
@@ -7010,7 +7027,7 @@ entries:
       rows:
         - 'w.berman-lyndon-johnsons-war 167: all'
         - 'via x.1968-02.eisenhower-message-to-johnson: all'
-    tags: [name:eisenhower-dwight-d, name:johnson-lyndon-b, name:westmoreland-william]
+    tags: [name:eisenhower-dwight-d, name:johnson-lyndon-b, name:westmoreland-william, a:place:khe-sanh]
   - id: cal.1968-02.vietnam-205000-3
     when: Feb.
     date: 1968-02
@@ -7035,7 +7052,7 @@ entries:
       rows:
         - 'w.berman-lyndon-johnsons-war 167–68: all'
         - 'via x.1968-02.taylor-to-johnson-on-khe-sanh: all'
-    tags: [name:taylor-maxwell, name:johnson-lyndon-b, name:westmoreland-william]
+    tags: [name:taylor-maxwell, name:johnson-lyndon-b, name:westmoreland-william, a:place:khe-sanh]
   - id: cal.1968-02.vietnam-khe-sanh-4
     when: Feb.
     date: 1968-02
@@ -7047,7 +7064,7 @@ entries:
       rows:
         - 'w.berman-lyndon-johnsons-war 168: all'
         - 'via x.1968-02.rostow-to-johnson-on-khe-sanh: all'
-    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:westmoreland-william]
+    tags: [name:rostow-walt-w, name:johnson-lyndon-b, name:westmoreland-william, a:place:khe-sanh]
   - id: cal.1968-02.vietnam-khe-sanh-5
     when: Feb.
     date: 1968-02
@@ -7059,7 +7076,7 @@ entries:
       rows:
         - 'w.berman-lyndon-johnsons-war 168–69: all'
         - 'via x.1968-02.johnson-to-westmoreland-on-khe-sanh-clifford-draft: all'
-    tags: [name:johnson-lyndon-b, name:westmoreland-william, name:clifford-clark]
+    tags: [name:johnson-lyndon-b, name:westmoreland-william, name:clifford-clark, a:place:khe-sanh]
   - id: cal.1968-02.vietnam-tet-5
     when: Feb.
     date: 1968-02
@@ -7094,6 +7111,7 @@ entries:
       c: e2a1121f
       rows:
         - 'w.macv-command-history-1968 1036: 1, 2, 3'
+    tags: [a:place:saigon]
     variants:
       - unit: '2'
         witness: w.westmoreland-soldier-reports
@@ -7110,7 +7128,7 @@ entries:
       rows:
         - 'w.macv-command-history-1968 75: all'
         - 'via w.macv-command-history-1968 75 n.55: all'
-    tags: [place:ban-me-thuot]
+    tags: [place:ban-me-thuot, a:place:ban-me-thuot]
   - id: cal.1968-02-29.robert-kennedy
     when: Feb. 29
     date: '1968-02-29'
@@ -7221,13 +7239,14 @@ entries:
     when: Feb. 29
     date: '1968-02-29'
     place: ottawa
-    thread: economy
+    thread: canada
     c: Ottawa, the Canadian dollar under pressure, draws $425 million from the Fund for the Bank of Canada's reserves.
     n: '[FRUS 1964–68, VIII: International Monetary and Trade Policy, doc. 185](https://history.state.gov/historicaldocuments/frus1964-68v08/d185) (editorial note). To check: *Current Economic Developments*, No. 801, Mar. 12, 1968, 4–6 (cited by FRUS 1964–68, VIII, doc. 185). See [[cal.1968-01-01.economy]].'
     src:
       c: f88717da
       rows:
         - 'https://history.state.gov/historicaldocuments/frus1964-68v08/d185: all'
+    tags: [a:place:ottawa, a:polity:ca]
   - id: cal.1968-02.king-poor-peoples
     when: Feb.
     date: 1968-02
@@ -7240,7 +7259,7 @@ entries:
       c: 19272f4d
       rows:
         - 'w.young-easy-burden 445–46: all'
-    tags: [name:young-andrew-j-jr, name:chavez-cesar]
+    tags: [name:young-andrew-j-jr, name:chavez-cesar, a:place:california]
   - id: cal.1968-02.intelligence
     when: Feb.
     date: 1968-02
@@ -7275,7 +7294,7 @@ entries:
       c: aa4ccc5b
       rows:
         - 'w.wofford-of-kennedys-and-kings 423–24: all'
-    tags: [name:kennedy-robert-f, name:mcnamara-robert-s, name:wofford-harris]
+    tags: [name:kennedy-robert-f, name:mcnamara-robert-s, name:wofford-harris, a:place:aspen]
   - id: cal.1968-02.war-opposition-2
     when: Feb.
     date: 1968-02
@@ -7287,6 +7306,7 @@ entries:
       c: f55c9334
       rows:
         - 'w.debenedetti-american-ordeal 232: all'
+    tags: [a:place:fort-jackson]
   - id: cal.1968-02.war-opposition-3
     when: Feb.
     date: 1968-02
@@ -7294,12 +7314,12 @@ entries:
     thread: war-opposition
     also: [vietnam-prisoners]
     c: Dellinger, Daniel Berrigan and Zinn go to Hanoi to bring three released Air Force prisoners home.
-    n: '[[w.debenedetti-american-ordeal]], 207. Check: the days. Names: Dellinger, Berrigan.'
+    n: '[[w.debenedetti-american-ordeal]], 207. Made public: [[w.debenedetti-american-ordeal]], 207 (1990). Check: the days. Names: Dellinger, Berrigan.'
     src:
       c: b8d6a4e3
       rows:
         - 'w.debenedetti-american-ordeal 207: all'
-    tags: [name:dellinger-david, name:berrigan-daniel]
+    tags: [name:dellinger-david, name:berrigan-daniel, a:place:hanoi]
   - id: cal.1968-02.war-opposition-4
     when: Feb.
     date: 1968-02
@@ -7375,7 +7395,7 @@ entries:
         - 'w.smith-on-his-own-terms 513–14: 1, 2'
         - 'via x.undated.ronan-interview-by-smith: 2'
         - 'via x.undated.braun-history: 1, 2'
-    tags: [name:rockefeller-nelson, name:nixon-richard-m]
+    tags: [name:rockefeller-nelson, name:nixon-richard-m, a:place:oregon]
   - id: cal.1968-02.king-memphis
     when: Feb.
     date: 1968-02
@@ -7388,7 +7408,7 @@ entries:
       rows:
         - 'w.branch-at-canaans-edge 697: 1, 2, 3'
         - 'via x.undated.goulden-joseph-c-jerry-wurf-labors: 2'
-    tags: [name:loeb-henry, city:memphis, state:tn]
+    tags: [name:loeb-henry, city:memphis, state:tn, a:place:memphis]
   - id: cal.1968-02.robert-kennedy-campaign-decision-7
     when: Feb., after the 8th
     date: 1968-02
@@ -7402,7 +7422,7 @@ entries:
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 843: 1, 2'
         - 'via w.schlesinger-robert-kennedy-and-his 843 n.6: 2'
-    tags: [name:alsop-joseph, name:kennedy-robert-f, name:schlesinger-arthur-m-jr, name:johnson-lyndon-b]
+    tags: [name:alsop-joseph, name:kennedy-robert-f, name:schlesinger-arthur-m-jr, name:johnson-lyndon-b, a:place:chicago, a:polity:us]
   - id: cal.1968-02.robert-kennedy-campaign-decision-8
     when: Feb., after the 8th
     date: 1968-02
@@ -7418,7 +7438,7 @@ entries:
         - 'via w.schlesinger-robert-kennedy-and-his 844 n.9: 2'
         - 'via w.schlesinger-robert-kennedy-and-his 844 n.10: 3'
         - 'via w.schlesinger-robert-kennedy-and-his 844 n.11: 4'
-    tags: [name:kennedy-robert-f, name:walton-william, name:harriman-w-averell, name:evans-rowland-jr]
+    tags: [name:kennedy-robert-f, name:walton-william, name:harriman-w-averell, name:evans-rowland-jr, a:polity:us]
   - id: cal.1968-02-29.robert-kennedy-campaign-decision
     when: Feb. 29
     date: '1968-02-29'
@@ -7430,7 +7450,7 @@ entries:
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 845 & n.*: all'
         - 'via w.schlesinger-robert-kennedy-and-his 845 n.*: all'
-    tags: [name:kennedy-jacqueline, name:kennedy-robert-f]
+    tags: [name:kennedy-jacqueline, name:kennedy-robert-f, a:polity:us, a:polity:es]
   - id: cal.1968-02.robert-kennedy-campaign-decision-9
     when: Feb.
     date: 1968-02
@@ -7441,7 +7461,7 @@ entries:
       c: ba30963b
       rows:
         - 'w.schlesinger-robert-kennedy-and-his 845: all'
-    tags: [name:kennedy-robert-f, name:malcolm-x]
+    tags: [name:kennedy-robert-f, name:malcolm-x, a:polity:ie]
   - id: cal.1968-02.robert-kennedy-campaign-decision-4
     when: Feb.
     date: 1968-02
@@ -7454,7 +7474,7 @@ entries:
       rows:
         - 'w.thomas-robert-kennedy 357: all'
         - 'via x.undated.martin-nolan-interview-thomas: all'
-    tags: [name:kennedy-robert-f, name:mccarthy-eugene-j]
+    tags: [name:kennedy-robert-f, name:mccarthy-eugene-j, a:place:new-hampshire]
   - id: cal.1968-02.robert-kennedy-campaign-decision-5
     when: Feb., late
     date: 1968-02
@@ -7480,7 +7500,7 @@ entries:
       rows:
         - 'w.thomas-robert-kennedy 359: all'
         - 'via x.undated.david-burke-oral-history-jfk-library: all'
-    tags: [name:kennedy-robert-f, name:johnson-lyndon-b]
+    tags: [name:kennedy-robert-f, name:johnson-lyndon-b, a:place:hickory-hill]
   - id: cal.1968-02.opinion
     when: Feb., early
     date: 1968-02
@@ -7519,7 +7539,7 @@ entries:
     also: [china-zhou-cr]
     c: Zhou Enlai hears the report of Tianjin's leaders. Beforehand he asked Jiang Qing whether Xie Xuegong, head of Tianjin's revolutionary committee, should attend, the meeting coming after the mass meeting and the core group's, and whether it might have bad effects.
     n: '[[w.zhou-enlai-nianpu-1949-2020]], III, 217 (Feb. 29, 1968). Made public: 2020. Names: Zhou Enlai, Jiang Qing.'
-    tags: [polity:prc, name:zhou-enlai, name:jiang-qing, vis:only:prc]
+    tags: [polity:prc, name:zhou-enlai, name:jiang-qing, vis:only:prc, a:place:tianjin]
   - id: cal.1968-02-29.china-leadership-2
     when: Feb. 29
     date: '1968-02-29'
@@ -7535,7 +7555,7 @@ entries:
         - 'w.zhou-enlai-nianpu-1949-2020 III, 217–218: ?'
         - 'w.dikotter-cultural-revolution 175 n.31: ?'
         - 'via w.dikotter-cultural-revolution 175 n.31: ?'
-    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:wei-guoqing]
+    tags: [polity:prc, name:zhou-enlai, vis:only:prc, name:wei-guoqing, a:place:guangxi, a:place:shanxi]
   - id: cal.1968-02.china-leadership
     when: Feb.
     date: 1968-02
@@ -7557,12 +7577,12 @@ entries:
       - shijiazhuang
     thread: china-class-ranks
     c: Hebei's capital moves from Baoding to Shijiazhuang, the seat of the provincial revolutionary committee.
-    n: '[[w.macfarquhar-maos-last-revolution]], 242 n.13. To check: [[w.zhongguo-gongchandang-hebei-lishi]], 380, 395, 402 (cited by [[w.macfarquhar-maos-last-revolution]], 242 n.13). See [[cal.1966-12.china-leadership-14]].'
+    n: '[[w.macfarquhar-maos-last-revolution]], 242 n.13. Made public: [[w.zhongguo-gongchandang-hebei-lishi]], 380, 395, 402 (1999). To check: [[w.zhongguo-gongchandang-hebei-lishi]], 380, 395, 402 (cited by [[w.macfarquhar-maos-last-revolution]], 242 n.13). See [[cal.1966-12.china-leadership-14]]. Check: whether [[w.zhongguo-gongchandang-hebei-lishi]] prints the act; if not, the next in line is [[w.macfarquhar-maos-last-revolution]], 242 n.13 (2006).'
     src:
       c: 2a9c0c85
       rows:
         - 'w.macfarquhar-maos-last-revolution 242 n.13: all'
-    tags: [polity:prc]
+    tags: [polity:prc, a:place:hebei, a:place:baoding, a:place:shijiazhuang]
   - id: cal.1968-02.china-leadership-3
     when: Feb.
     date: 1968-02
@@ -7593,7 +7613,7 @@ entries:
     thread: china-class-ranks
     also: [china-army]
     c: Huang Yongsheng 黃永勝, commander of the Guangzhou Military Region, orders Unit 6984 (the 55th Army), which backs the "4·22," out of Guangxi; its deputy commander Sun Fengzhang 孫鳳章 is punished for it.
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 506–507; [[w.dikotter-cultural-revolution]], 175 n.31 (troops of the Fifty-Fifth Army quietly withdraw, leaving the rebels to their fate; by March 1968 large-scale massacres claim thousands of rebel victims). To check: Ning Guoxue''s wife to Yang Jisheng, Nov. 5, 2012 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 507 n.49); Shen Xiaoyun, "The Revolutionary Committee Grows out of the Barrel of a Gun," *Modern China Studies* 20, no. 1 (2013), 141–182 (cited by [[w.dikotter-cultural-revolution]], 175 n.31). Names: Huang Yongsheng.'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 506–507; [[w.dikotter-cultural-revolution]], 175 n.31 (troops of the Fifty-Fifth Army quietly withdraw, leaving the rebels to their fate; by March 1968 large-scale massacres claim thousands of rebel victims). Made public: [[w.yang-jisheng-tiandi-fanfu]], I, 506–507 (2016; marking not seen). To check: Ning Guoxue''s wife to Yang Jisheng, Nov. 5, 2012 (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 507 n.49); Shen Xiaoyun, "The Revolutionary Committee Grows out of the Barrel of a Gun," *Modern China Studies* 20, no. 1 (2013), 141–182 (cited by [[w.dikotter-cultural-revolution]], 175 n.31). Names: Huang Yongsheng.'
     src:
       c: 5de72f2e
       rows:
@@ -7601,19 +7621,19 @@ entries:
         - 'via w.yang-jisheng-tiandi-fanfu I, 507 n.49: all'
         - 'w.dikotter-cultural-revolution 175 n.31: ?'
         - 'via w.dikotter-cultural-revolution 175 n.31: ?'
-    tags: [polity:prc, name:huang-yongsheng, ok:fields-place]
+    tags: [polity:prc, name:huang-yongsheng, ok:fields-place, a:place:canton, a:place:guangxi]
   - id: cal.1968-02.china-leadership-6
     when: Feb., late
     date: 1968-02
     at: before 1968-02-19
     thread: china-class-ranks
     c: The Guangxi preparatory group twice in a week issues its "Notice on setting up prefecture, city and county revolutionary committees".
-    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 507. To check: [[w.guangxi-wenge-dashi-nianbiao]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 501 n.45).'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], I, 507. Made public: [[w.guangxi-wenge-dashi-nianbiao]] (1990; marking not seen). To check: [[w.guangxi-wenge-dashi-nianbiao]] (cited by [[w.yang-jisheng-tiandi-fanfu]], I, 501 n.45). Check: whether [[w.guangxi-wenge-dashi-nianbiao]] prints the act; if not, the next in line is [[w.yang-jisheng-tiandi-fanfu]], I, 507 (2016; marking not seen).'
     src:
       c: 5a150460
       rows:
         - 'w.yang-jisheng-tiandi-fanfu I, 507: all'
-    tags: [polity:prc]
+    tags: [polity:prc, a:place:guangxi]
   - id: cal.1968-02.china-leadership-8
     when: Feb., after the 21st
     date: 1968-02
@@ -7627,7 +7647,7 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 627: all'
         - 'via w.yang-jisheng-tiandi-fanfu II, 627 n.107: all'
-    tags: [polity:prc]
+    tags: [polity:prc, a:place:tianjin]
   - id: cal.1968-02.china-leadership-10
     when: Feb., after the 21st
     date: 1968-02
@@ -7641,7 +7661,7 @@ entries:
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 627: all'
         - 'via w.yang-jisheng-tiandi-fanfu II, 627 n.107: all'
-    tags: [polity:prc, vis:only:prc]
+    tags: [polity:prc, vis:only:prc, a:place:tianjin]
   - id: cal.1968-02.china-leadership-9
     when: Feb.
     date: 1968-02
@@ -7653,13 +7673,13 @@ entries:
       c: 66032afe
       rows:
         - 'w.yang-jisheng-tiandi-fanfu II, 628: all'
-    tags: [polity:prc, vis:only:prc, ok:fields-place]
+    tags: [polity:prc, vis:only:prc, ok:fields-place, a:place:canton, a:place:guangxi, a:place:hepu]
   - id: cal.1968-02.china-leadership-7
     when: Feb.
     date: 1968-02
     thread: china-class-ranks
     c: Xie Juzhang 謝聚璋, Chen Yaoting's wife, is arrested.
-    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 649. To check: [[w.youqin-wenge-shounanzhe]], 46 (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 649 n.34).'
+    n: '[[w.yang-jisheng-tiandi-fanfu]], II, 649. Made public: [[w.youqin-wenge-shounanzhe]], 46 (2004). To check: [[w.youqin-wenge-shounanzhe]], 46 (cited by [[w.yang-jisheng-tiandi-fanfu]], II, 649 n.34). Check: whether [[w.youqin-wenge-shounanzhe]] prints the act; if not, the next in line is [[w.yang-jisheng-tiandi-fanfu]], II, 649 (2016; marking not seen).'
     src:
       c: 686efe54
       rows:
@@ -7680,12 +7700,12 @@ entries:
     thread: china-class-ranks
     also: [china-political-legal]
     c: Peking. Wall posters attack Xie Fuzhi 谢富治, minister of public security and head of the municipal revolutionary committee, in a struggle for local dominance in the capital with Yang Chengwu 杨成武 and Fu Chongbi 傅崇碧.
-    n: '[[w.teiwes-tragedy-of-lin-biao]], 96. To check: [[w.nianyi-da-dongluande-niandai]], 280 (cited by [[w.teiwes-tragedy-of-lin-biao]], 96 n.85). Names: Xie Fuzhi, Yang Chengwu, Fu Chongbi.'
+    n: '[[w.teiwes-tragedy-of-lin-biao]], 96. Made public: [[w.nianyi-da-dongluande-niandai]], 280 (1988; marking not seen). To check: [[w.nianyi-da-dongluande-niandai]], 280 (cited by [[w.teiwes-tragedy-of-lin-biao]], 96 n.85). Names: Xie Fuzhi, Yang Chengwu, Fu Chongbi. Check: whether [[w.nianyi-da-dongluande-niandai]] prints the act; if not, the next in line is [[w.teiwes-tragedy-of-lin-biao]], 96 (1996).'
     src:
       c: a680ed49
       rows:
         - 'w.teiwes-tragedy-of-lin-biao 96: all'
-    tags: [polity:prc, name:xie-fuzhi, name:fu-chongbi, name:yang-chengwu]
+    tags: [polity:prc, name:xie-fuzhi, name:fu-chongbi, name:yang-chengwu, a:place:peking]
   - id: cal.1968-02.china-leadership-12
     when: Feb., after the 13th
     date: 1968-02

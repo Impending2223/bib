@@ -116,9 +116,10 @@ def test_vis_pass_that_fails_warns_but_is_no_fault(monkeypatch):
 
 def test_build_with_a_fault_exits_1_after_writing_the_rest(monkeypatch, capsys):
     import argparse
-    from tools.bib import build, cli, faults, vis, vispage
+    from tools.bib import build, cli, faults, unprocured, vis, vispage
     faults.reset()
     written = []
+    monkeypatch.setattr(unprocured, "after_build", lambda series, which: None)
 
     def run(series, which, state=None):
         written.append("a.html")
