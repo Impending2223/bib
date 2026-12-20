@@ -185,9 +185,11 @@ def payload(data):
 def _put(rel, data):
     path = os.path.join(store.ROOT, "build", rel)
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    if not os.path.exists(path):
-        with open(path, "wb") as f:
+    if not os.path.exists(path):          # whole or not at all: a killed build leaves no part file under the name
+        tmp = f"{path}.{os.getpid()}.tmp"
+        with open(tmp, "wb") as f:
             f.write(data)
+        os.replace(tmp, path)
     return rel
 
 

@@ -26,6 +26,7 @@ from . import smart
 from . import feeds
 from . import contents
 from . import pages              # the pages' budget and splits (tools/bib/pages.py)
+from . import runstate           # the stages a resumed build skips (tools/bib/runstate.py)
 from .markup import to_html, plain, italics, ITAL_RE, REF_RE
 from .refs import Refs, split_protected
 
@@ -1392,10 +1393,64 @@ def retired(fam):
     return out
 
 
-def run(series, which=None):
+# ---------------------------------------------------------------- the run, in stages (runstate.py, STYLE 3)
+
+PROGRESS = None     # callable(path): told of each page as it is written (cli.cmd_build: the time, the page, its size)
+STAGE = None        # callable(name, seconds): told as each stage ends (seconds None: finished before, skipped)
+
+
+class Written(list):
+    """The pages a run wrote, each told to PROGRESS as it is added, so that a killed build's log shows how far it got."""
+
+    def append(self, p):
+        super().append(p)
+        if PROGRESS:
+            PROGRESS(p)
+
+    def extend(self, ps):
+        for p in ps:
+            self.append(p)
+
+    def __iadd__(self, ps):
+        self.extend(ps)
+        return self
+
+
+def carry(base):
+    """What the stages still to come read of those finished (runstate.py, STYLE 3): the anchors each calendar page
+    holds (calsplit.REAL), the pages cut at their sections (pages.MAPS), the read marks gathered (readmarks.carry);
+    since the run began (base), the visibility counts and the faults."""
+    from . import faults
+    return {"real": dict(calsplit.REAL), "maps": dict(pages.MAPS), "readmarks": readmarks.carry(),
+            "vis": {k: v - base["vis"].get(k, 0) for k, v in vispage.STATS.items()},
+            "merged": vispage.MERGED[base["merged"]:], "faults": faults.FAULTS[base["faults"]:]}
+
+
+def uncarry(c):
+    """The state carry() kept, taken up by a resumed run."""
+    from . import faults
+    calsplit.REAL.clear()
+    calsplit.REAL.update(c["real"])
+    pages.MAPS.update(c["maps"])
+    readmarks.uncarry(c["readmarks"])
+    for k, v in c["vis"].items():
+        vispage.STATS[k] = vispage.STATS.get(k, 0) + v
+    vispage.MERGED.extend(c["merged"])
+    faults.FAULTS.extend(c["faults"])
+
+
+def run(series, which=None, state=None):
+    """Every page (which None), or one page or family; the pages written, in order. A stage at a time (each list; each
+    part of the calendar, held for its contents; the series page; Congress; the Executive; the maps; the indicators;
+    the works; the names; places; threads; the ebooks; the feeds; the read marks): state (runstate.Build) records each
+    as it ends and skips those finished before on the same inputs, so that a resumed run writes what one run would."""
+    from . import faults
+    import time
     os.makedirs(OUT, exist_ok=True)
-    written = []
+    st = state or runstate.Stages()
+    written = Written()
     readmarks.reset()                     # the read marks: the versions, the pages' groups (tools/bib/readmarks.py)
+    base = {"vis": dict(vispage.STATS), "merged": len(vispage.MERGED), "faults": len(faults.FAULTS)}
     PAGES = ("series", "congress", "executive", "names", "lives", "works", "indochina", "china", "maps", "indicators",
              "ebooks", "feeds", "threads", "places")
     for l in series.lists.values():       # the calendar's later parts are built with its first
@@ -1407,29 +1462,59 @@ def run(series, which=None):
     linker = None
     cal = next((l for l in series.lists.values() if l.kind == "calendar"), None)
 
+    def lk():
+        nonlocal linker
+        linker = linker or Linker(series)
+        return linker
+
     def routed(page, own=None):          # links into the calendar's other half (tools/bib/calsplit.py); to the
         page = calsplit.route(page, cal, own) if cal is not None else page   # parts of a split page (pages.py)
         return pages.route(page)
+
+    def stage(name, fn):
+        """fn run as the stage `name`, unless the record has it finished on these inputs."""
+        if st.skip(name):
+            if STAGE:
+                STAGE(name, None)
+            return
+        t0, n0 = time.time(), len(written)
+        fn()
+        st.finish(name, written[n0:], carry(base))
+        if STAGE:
+            STAGE(name, time.time() - t0)
+
+    def put(page, name):                 # a page of the family, routed and written
+        path = os.path.join(OUT, name)
+        smart.write(path, routed(page))
+        written.append(path)
     # the splits the pages' budget directs (tools/bib/pages.py, pages.yaml): the works' letters from the cards; a page cut
     # at its sections (the Executive, Congress) built first where this build writes it, so that every page links to
     # its parts; else the last build's map (.cache), or built here for the map alone
     pages.reset()
     pages.prepare(series)
+    kept = st.restore()
+    if kept:
+        uncarry(kept)
     early = {}
-    makers = {"executive": lambda: executive.page(series, linker or Linker(series), os.path.join(TEMPLATES, "list.html")),
-              "congress": lambda: congress.page(series, linker or Linker(series), os.path.join(TEMPLATES, "list.html"))}
-    for fam, make in makers.items():
-        if not pages.sections_plan(fam):
-            continue
-        if which in (None, fam):
-            linker = linker or Linker(series)
-            early[fam] = make()
-            if early[fam]:
-                early[fam] = pages.cut(fam, early[fam], TITLES[fam])
-                pages.save_cache(fam)
-        else:
-            pages.ensure_map(fam, make)
-    for k in keys:
+    makers = {"executive": lambda: executive.page(series, lk(), os.path.join(TEMPLATES, "list.html")),
+              "congress": lambda: congress.page(series, lk(), os.path.join(TEMPLATES, "list.html"))}
+
+    def cut():
+        for fam, make in makers.items():
+            if not pages.sections_plan(fam):
+                continue
+            if which in (None, fam):
+                early[fam] = make()
+                if early[fam]:
+                    early[fam] = pages.cut(fam, early[fam], TITLES[fam])
+                    pages.save_cache(fam)
+            else:
+                pages.ensure_map(fam, make)
+        st.put("early", early)           # the cut pages, written after the calendar (a resumed run takes them up)
+    stage("cut", cut)
+
+    def one_list(k):
+        nonlocal written
         lst = series.lists[k]
         halves = range(1, len(calsplit.cfg(lst)) + 1) if lst.kind == "calendar" and calsplit.cfg(lst) else (None,)
         whole = lst.kind == "calendar" and calsplit.index_page(lst)   # a page a year and the index (calsplit STYLE 13)
@@ -1438,9 +1523,16 @@ def run(series, which=None):
         for half in halves:
             name = calsplit.page_key(lst, half) if half else k
             path = os.path.join(OUT, f"{name}.html")
-            linker = linker or Linker(series)
+            part = f"{k}:{name}"          # a part held for the whole calendar's contents: a stage of its own
+            if whole and st.skip(part):
+                page, contents.FOUND[half] = st.get(part)
+                held.append((half, name, path, page))
+                if STAGE:
+                    STAGE(part, None)
+                continue
+            t0 = time.time()
             calsplit.CUR.update(half=half, mode="list")
-            page = build_list(series, k, linker, half)
+            page = build_list(series, k, lk(), half)
             if lst.kind == "calendar":
                 page = congress.inject(page, series, linker, "list")
                 page = executive.inject(page, series, linker, "list")
@@ -1468,6 +1560,10 @@ def run(series, which=None):
                 page = vispage.inject(page)              # the panel's style and script (tools/bib/vispage.py)
             if whole:
                 held.append((half, name, path, page))
+                st.put(part, (page, contents.FOUND.get(half)))
+                st.finish(part, [], carry(base))
+                if STAGE:
+                    STAGE(part, time.time() - t0)
                 continue
             page = routed(page, half) if lst.kind == "calendar" and half else routed(page)
             if lst.kind == "calendar":
@@ -1477,11 +1573,17 @@ def run(series, which=None):
             smart.write(path, page)
             written.append(path)
         if whole:
-            written += write_calendar(series, lst, linker, held, routed)
+            written += write_calendar(series, lst, lk(), held, routed)
         if lst.kind == "calendar":           # e.html and e.json, the permalinks' resolver (tools/bib/permalink.py)
             written += permalink.write(OUT, lst)
+            readmarks.seal()                 # the read marks need its pages' headings alone from here (readmarks.py)
         calsplit.CUR.update(half=None)
-    if which in (None, "series"):
+    for k in keys:
+        stage(k, lambda: one_list(k))
+        st.drop(f"{k}:")                     # the parts held: the calendar is written
+
+    def series_page():
+        nonlocal linker
         page, linker = build_series(series)
         page = congress.inject(page, series, linker, "series")
         page = executive.inject(page, series, linker, "series")
@@ -1511,78 +1613,76 @@ def run(series, which=None):
         page = lazydays.split(page, "series", OUT)   # the days' blocks, a file a month (tools/bib/lazydays.py)
         smart.write(path, page)
         written.append(path)
-    for fam in ("congress", "executive"):
-        if which not in (None, fam):
-            continue
-        linker = linker or Linker(series)
-        if fam in early:                     # cut at its sections (pages.py): the index and a page a part
+    if which in (None, "series"):
+        stage("series", series_page)
+
+    def family(fam):
+        nonlocal written
+        lk()
+        if fam in early or (pages.sections_plan(fam) and which in (None, fam)):   # cut at its sections (pages.py):
+            if fam not in early:                                                  # the index and a page a part
+                early.update(st.get("early"))
             got = early[fam] or {}
         else:
             page = makers[fam]()
             got = {f"{fam}.html": page} if page else {}
         for name, page in got.items():
-            path = os.path.join(OUT, name)
-            smart.write(path, routed(page))
-            written.append(path)
+            put(page, name)
         written += retired(fam)
-    if which in (None, "indochina"):      # the map of Indochina on its own (tools/bib/indochina.py)
+    for fam in ("congress", "executive"):
+        if which in (None, fam):
+            stage(fam, lambda: family(fam))
+
+    def indochina_page():                # the map of Indochina on its own (tools/bib/indochina.py)
         from . import indochina
         page = indochina.page(series, os.path.join(TEMPLATES, "list.html"))
         if page:
-            path = os.path.join(OUT, "indochina.html")
-            smart.write(path, routed(page))
-            written.append(path)
-    if which in (None, "china"):          # the map of China on its own (tools/bib/china.py)
+            put(page, "indochina.html")
+
+    def china_page():                    # the map of China on its own (tools/bib/china.py)
         from . import china
         page = china.page(series, os.path.join(TEMPLATES, "list.html"))
         if page:
-            path = os.path.join(OUT, "china.html")
-            smart.write(path, routed(page))
-            written.append(path)
-    if which in (None, "maps", "indochina", "china"):   # the page that lists the two maps (tools/bib/maps.py)
+            put(page, "china.html")
+
+    def maps_page():                     # the page that lists the two maps (tools/bib/maps.py)
         page = maps.page(series, os.path.join(TEMPLATES, "list.html"))
         if page:
-            path = os.path.join(OUT, "maps.html")
-            smart.write(path, routed(page))
-            written.append(path)
-    if which in (None, "indicators"):     # the indicators' master: concepts, sources, tables (tools/bib/concepts.py)
+            put(page, "maps.html")
+
+    def indicators_page():               # the indicators' master: concepts, sources, tables (tools/bib/concepts.py)
         from . import concepts
         page = concepts.page(series, os.path.join(TEMPLATES, "list.html"))
         if page:
-            path = os.path.join(OUT, "indicators.html")
-            smart.write(path, routed(page))
-            written.append(path)
-    if which in (None, "works"):          # the A–Z bibliography (tools/bib/bibliography.py)
+            put(page, "indicators.html")
+
+    def works_pages():                   # the A–Z bibliography (tools/bib/bibliography.py)
+        nonlocal written
         from . import bibliography
-        linker = linker or Linker(series)
-        for name, page in bibliography.pages_(series, linker, os.path.join(TEMPLATES, "list.html")).items():
-            path = os.path.join(OUT, name)       # works.html; or the index and a page a letter (pages.py)
-            smart.write(path, routed(page))
-            written.append(path)
+        for name, page in bibliography.pages_(series, lk(), os.path.join(TEMPLATES, "list.html")).items():
+            put(page, name)              # works.html; or the index and a page a letter (pages.py)
         written += retired("works")
-    if which in (None, "names", "lives"):
+
+    def names_pages():
         from . import lives
-        linker = linker or Linker(series)
-        for name, page in lives.pages(series, linker, os.path.join(TEMPLATES, "list.html")).items():
-            path = os.path.join(OUT, name)
-            smart.write(path, routed(page))
-            written.append(path)
-    if which in (None, "threads", "places") and cal is not None:   # a page a thread (tools/bib/threads.py), a page
-        from . import placepages, threads                           # a place (tools/bib/placepages.py)
-        linker = linker or Linker(series)
+        for name, page in lives.pages(series, lk(), os.path.join(TEMPLATES, "list.html")).items():
+            put(page, name)
+
+    def places_pages():                  # a page a place (tools/bib/placepages.py): first, so that the threads' index
+        from . import placepages          # lists the parts the build divided
+        for name, page in placepages.pages_(series, lk(), os.path.join(TEMPLATES, "list.html")):
+            put(page, name)
+
+    def threads_pages():                 # a page a thread (tools/bib/threads.py); with places alone, the index alone:
+        from . import threads             # its "Places"
         tpl = os.path.join(TEMPLATES, "list.html")
-        if which in (None, "places"):        # first, so that the threads' index lists the parts the build divided
-            for name, page in placepages.pages_(series, linker, tpl):
-                path = os.path.join(OUT, name)
-                smart.write(path, routed(page))
-                written.append(path)
-        got = threads.pages_(series, linker, tpl) if which != "places" else [
-            (f"{threads.INDEX}.html", threads.index_page(series, tpl, cal))]   # the index alone: its "Places"
+        got = threads.pages_(series, lk(), tpl) if which != "places" else [
+            (f"{threads.INDEX}.html", threads.index_page(series, tpl, cal))]
         for name, page in got:
-            path = os.path.join(OUT, name)
-            smart.write(path, routed(page))
-            written.append(path)
-    if which in (None, "ebooks"):         # the documents, an EPUB a month (tools/bib/ebooks.py)
+            put(page, name)
+
+    def ebooks_files():                  # the documents, an EPUB a month (tools/bib/ebooks.py)
+        nonlocal written
         from . import ebooks
         written += [p for p, _, _ in ebooks.build(series)]
         from . import calbook                # the whole calendar, one EPUB, from the pages just built (calbook.py)
@@ -1592,10 +1692,24 @@ def run(series, which=None):
             if errs:
                 print(f"calbook: {len(errs)} problems in {p}:", *errs[:10], sep="\n  ")
             written.append(p)
-    if which in (None, "ebooks", "feeds"):  # the recordings' feeds and the page of both (tools/bib/feeds.py)
+
+    def feeds_files():                   # the recordings' feeds and the page of both (tools/bib/feeds.py)
+        nonlocal written
         written += feeds.build(series)
-        path = os.path.join(OUT, feeds.PAGE)
-        smart.write(path, routed(feeds.page(series, os.path.join(TEMPLATES, "list.html"))))
-        written.append(path)
-    written += readmarks.write(OUT, series)   # every entry's version and the pages' groups (readmarks.py, STYLE 2)
+        put(feeds.page(series, os.path.join(TEMPLATES, "list.html")), feeds.PAGE)
+
+    def marks_file():                    # every entry's version and the pages' groups (readmarks.py, STYLE 2)
+        nonlocal written
+        written += readmarks.write(OUT, series)
+    has_cal = cal is not None
+    for name, fn, on in (("indochina", indochina_page, ("indochina",)), ("china", china_page, ("china",)),
+                         ("maps", maps_page, ("maps", "indochina", "china")), ("indicators", indicators_page, ("indicators",)),
+                         ("works", works_pages, ("works",)), ("names", names_pages, ("names", "lives")),
+                         ("places", places_pages, ("places",) if has_cal else ()),
+                         ("threads", threads_pages, ("threads", "places") if has_cal else ()),
+                         ("ebooks", ebooks_files, ("ebooks",)), ("feeds", feeds_files, ("ebooks", "feeds"))):
+        if which in on or (which is None and (has_cal or name not in ("places", "threads"))):
+            stage(name, fn)
+    stage("read marks", marks_file)
+    st.complete(carry(base))
     return written

@@ -307,20 +307,66 @@ def cmd_check(series, a):
     if faults.FAULTS:                    # a data file that would not load, counted not fatal (faults.py): still a failure
         print(faults.report(), file=sys.stderr)
         return 1
+    if not nerr and not a.list:          # the whole check passed: recorded on these inputs (runstate.py, STYLE 2)
+        from . import runstate
+        runstate.record_check(fingerprint_of(a))
     return 1 if nerr else 0
 
 
+def fingerprint_of(a):
+    """The inputs' fingerprint, taken before the series was read (_run), else now (runstate.py, STYLE 1)."""
+    from . import runstate
+    if not getattr(a, "fingerprint", None):
+        a.fingerprint = runstate.fingerprint()
+    return a.fingerprint
+
+
+def say(line):
+    """A line of a long run's log: the time first, written at once (a killed run's log shows how far it got)."""
+    from . import runstate
+    print(f"[{runstate.clock()}] {line}", flush=True)
+
+
 def cmd_build(series, a):
-    from . import build, check, vis, vispage
+    """The pages; each told as it is written, with the time. The check first unless --force; with --resume, not where
+    one passed on the same inputs, and the stages a build on the same inputs finished are skipped (runstate.py)."""
+    from . import build, check, runstate, vis, vispage
+    resume = getattr(a, "resume", False)
     vis.keep(series)                     # the claims computed once, for the check and the pages (vispage.py, STYLE 1)
     if not a.force:
-        errs = [p for p in check.run(series) if p[0] == check.ERROR]
-        if errs:
-            print(check.report(errs, 20)[0])
-            print("build refused: fix the errors (or --force)")
-            return 1
-    for p in build.run(series, a.which):
-        print(os.path.relpath(p, HERE), f"{os.path.getsize(p) // 1024} KB")
+        on = runstate.check_passed(fingerprint_of(a)) if resume else None
+        if on:
+            say(f"check: passed on these inputs at {on['at']}; not run again")
+        else:
+            from . import faults
+            n = len(faults.FAULTS)
+            errs = [p for p in check.run(series) if p[0] == check.ERROR]
+            if errs:
+                print(check.report(errs, 20)[0])
+                print("build refused: fix the errors (or --force)")
+                return 1
+            if len(faults.FAULTS) == n:
+                runstate.record_check(fingerprint_of(a))
+            say("check: 0 errors")
+    build.PROGRESS = lambda p: say(f"{os.path.relpath(p, HERE)} {os.path.getsize(p) // 1024} KB")
+    build.STAGE = lambda name, secs: say(f"-- {name}: " + ("finished before on these inputs, skipped" if secs is None
+                                                           else f"done in {secs:.0f} s"))
+    try:
+        if resume or a.which is None:    # a record of the stages (runstate.py, STYLE 3, 4)
+            try:
+                with runstate.lock("./bib build" + (f" {a.which}" if a.which else "") + (" --resume" if resume else "")):
+                    state = runstate.Build(a.which, fingerprint_of(a), resume=resume, say=say)
+                    build.run(series, a.which, state=state)
+            except runstate.Busy as held:
+                if resume:
+                    print(f"build refused: another build or prcheck is running in this tree ({held})")
+                    return 1
+                say(f"another build or prcheck holds the record ({held}): building without one")
+                build.run(series, a.which)
+        else:
+            build.run(series, a.which)
+    finally:
+        build.PROGRESS = build.STAGE = None
     if vispage.STATS["entries"]:
         print(vispage.report())
     from . import readmarks
@@ -330,6 +376,117 @@ def cmd_build(series, a):
     if faults.FAULTS:                    # content left out of a page (faults.py): the other pages are written; exit 1
         print(faults.report(), file=sys.stderr)
         return 1
+
+
+PRSTEPS = ("readme", "check", "build", "pages", "links")
+
+
+def cmd_prcheck(series, a):
+    """The steps before a pull request (rules/running.md, S17): `./bib readme --check`, `./bib check`, `./bib build`,
+    `./bib pages`, `./bib links`, in that order, stopping at the first that fails. Each step's result is recorded on
+    the inputs' fingerprint; run again on the same inputs, the steps passed are skipped and the run starts at the
+    first that did not pass, the build taking up its own stages (runstate.py). --status: the record, nothing run;
+    --fresh: the record and the build's dropped first. `series` is read only when a step needs it."""
+    import argparse as ap
+    import time
+    import traceback
+    from . import runstate
+    if a.status:
+        return prcheck_status()
+    try:
+        with runstate.lock("./bib prcheck"):
+            fp = fingerprint_of(a)
+            rec = runstate.read_json("prcheck.json")
+            if a.fresh or rec.get("fingerprint") != fp:
+                if rec and not a.fresh:
+                    say("prcheck: the inputs changed since the last run: every step again")
+                rec = {"fingerprint": fp, "steps": {}}
+            if a.fresh:
+                runstate.Build(None, fp)      # the build on record dropped: a new one
+            got = {}
+
+            def the_series():
+                if "s" not in got:
+                    say("prcheck: reading the series")
+                    got["s"] = series() if callable(series) else series
+                return got["s"]
+            run = {"readme": lambda: cmd_readme(the_series(), ap.Namespace(check=True)),
+                   "check": lambda: cmd_check(the_series(), ap.Namespace(list=None, quiet=True, limit=None,
+                                                                         fingerprint=fp)),
+                   "build": lambda: cmd_build(the_series(), ap.Namespace(which=None, force=False, resume=True,
+                                                                         fingerprint=fp)),
+                   "pages": lambda: cmd_pages(the_series(), ap.Namespace(plan=False, all=False)),
+                   "links": lambda: cmd_links(the_series(), ap.Namespace())}
+            advice = {"readme": "run ./bib readme, commit README.md",
+                      "check": "fix the errors",
+                      "build": "read the log above",
+                      "pages": "run ./bib pages --plan (the build then runs again)",
+                      "links": "read the missing anchors above"}
+            going = False
+            for step in PRSTEPS:
+                old = rec["steps"].get(step) or {}
+                if not going and old.get("result") == "passed":
+                    say(f"prcheck: {step}: passed on these inputs at {old.get('ended')}; skipped")
+                    continue
+                going = True
+                for later in PRSTEPS[PRSTEPS.index(step):]:
+                    rec["steps"].pop(later, None)
+                rec["steps"][step] = {"result": "running", "started": runstate.now(), "pid": os.getpid()}
+                runstate.write_json("prcheck.json", rec)
+                say(f"prcheck: {step}")
+                t0 = time.time()
+                try:
+                    rc = run[step]() or 0
+                except Exception:                 # noqa: BLE001: a step that raised failed; the record says so
+                    traceback.print_exc()
+                    rc = "raised"
+                rec["steps"][step] = {"result": "failed" if rc else "passed", "started": rec["steps"][step]["started"],
+                                      "ended": runstate.now(), "seconds": round(time.time() - t0)}
+                runstate.write_json("prcheck.json", rec)
+                if rc:
+                    say(f"prcheck: {step} failed: " + ("it raised the error above" if rc == "raised" else advice[step])
+                        + f"; then ./bib prcheck again (it starts at {step})")
+                    return 1
+                say(f"prcheck: {step} passed ({time.time() - t0:.0f} s)")
+            say("prcheck: all five steps passed on these inputs; the pull request may be made")
+            return 0
+    except runstate.Busy as held:
+        print(f"prcheck refused: another build or prcheck is running in this tree ({held})")
+        return 1
+
+
+def prcheck_status():
+    """What ./bib prcheck has on record, against the inputs as they are now; nothing run."""
+    from . import runstate
+    rec = runstate.read_json("prcheck.json")
+    fp = runstate.fingerprint()
+    who = runstate.holder()
+    print(f"running now: {who}" if who else "running now: nothing")
+    if not rec:
+        print("prcheck: nothing on record")
+    else:
+        print("prcheck: on record for " + ("these inputs" if rec.get("fingerprint") == fp else
+                                           "other inputs (the files changed since): every step will run again"))
+        for step in PRSTEPS:
+            r = rec["steps"].get(step)
+            if not r:
+                print(f"  {step:7} not run")
+                continue
+            line = f"  {step:7} {r['result']:8} started {r.get('started')}"
+            if r.get("ended"):
+                line += f", ended {r['ended']} ({r.get('seconds')} s)"
+            if r["result"] == "running" and not who:
+                line += " (no process holds it now: killed)"
+            print(line)
+    b = runstate.build_record(None)
+    if b:
+        print(f"build: started {b.get('started')}, {len(b.get('done') or {})} stages finished"
+              + (f", complete at {b['complete']}" if b.get("complete") else "")
+              + ("" if b.get("fingerprint") == fp else " (other inputs)")
+              + (f"; last: {list(b['done'])[-1]}" if b.get("done") else ""))
+    c = runstate.check_passed(fp)
+    print(f"check: passed on these inputs at {c['at']}" if c else "check: no pass on record for these inputs")
+    return 0
 
 
 def cmd_hearings(series, a):
@@ -1094,7 +1251,13 @@ def main(argv=None):
     x.add_argument("--limit", type=int)
     x = sub.add_parser("build", help="write build/<key>.html and build/series.html")
     x.add_argument("which", nargs="?", help="a list key, or 'series', 'threads', 'places' ...; default all")
-    x.add_argument("--force", action="store_true")
+    x.add_argument("--force", action="store_true", help="no check first")
+    x.add_argument("--resume", action="store_true", help="skip the stages a build on the same inputs finished, "
+                   "and the check where one passed on them (tools/bib/runstate.py)")
+    x = sub.add_parser("prcheck", help="the steps before a pull request (S17): readme --check, check, build, pages, "
+                       "links; run again, it starts at the first step not passed on the same inputs")
+    x.add_argument("--status", action="store_true", help="what is on record; nothing run")
+    x.add_argument("--fresh", action="store_true", help="drop the record and the build's, and run every step")
     x = sub.add_parser("hearings", help="the printed nomination hearings: all | open (a name only, for the hand file)")
     x.add_argument("action", nargs="?", choices=["all", "open"], default="all")
     x = sub.add_parser("executive", help="the Executive Branch roster: check | who NAME | names [cal|part3|daybook] | sources [all]")
@@ -1196,6 +1359,12 @@ def _run(a):
     if a.cmd == "tag":
         a.changes = [t for t in a.ids if t[:1] in "+-"]
         a.ids = [t for t in a.ids if t[:1] not in "+-"]
+    if a.cmd in ("check", "build", "prcheck"):   # the inputs' fingerprint before they are read (runstate.py)
+        from . import runstate
+        a.fingerprint = runstate.fingerprint()
+    if a.cmd == "prcheck":               # the series read only if a step needs it
+        sys.stdout.reconfigure(line_buffering=True)
+        return cmd_prcheck(store.Series, a) or 0
     series = store.Series()
     fn = globals()["cmd_" + a.cmd.replace("-", "_")]
     return fn(series, a) or 0

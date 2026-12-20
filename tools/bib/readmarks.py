@@ -137,6 +137,29 @@ def scan(page, order):
     SCANS.append((order, page))
 
 
+def seal():
+    """The calendar's pages scanned read for their entries and headings now, and let go: the file needs no more of
+    them (build.run, once the calendar is written: the state a resumed build takes up, runstate.py)."""
+    if SCANS and "heads" not in _C:
+        _C["heads"] = headings([p for _, p in sorted(SCANS, key=lambda x: x[0])])
+        SCANS.clear()
+
+
+def carry():
+    """What the file needs of the pages built so far (build.carry)."""
+    return {"hash": dict(HASH), "groups": {f: dict(g) for f, g in GROUPS.items()}, "scans": list(SCANS),
+            "heads": _C.get("heads"), "report": _C.get("report")}
+
+
+def uncarry(c):
+    HASH.update(c["hash"])
+    GROUPS.update(c["groups"])
+    SCANS.extend(c["scans"])
+    for k in ("heads", "report"):
+        if c.get(k) is not None:
+            _C[k] = c[k]
+
+
 HEAD = re.compile(r'<h([1-6])\b([^>]*)>|<div class="day(?: [^"]*)?"([^>]*)>|<li id="([^"]+)"[^>]*\sdata-rv="([0-9a-f]+)"')
 ATTR_ID = re.compile(r'\sid="([^"]+)"')
 ATTR_H = re.compile(r'\sdata-h="(\d)"')
@@ -187,11 +210,12 @@ def _load_cache():
 def write(out=None, series=None):
     """The file of every entry's version, the pointer to it, the cache (STYLE 2). Returns the paths written."""
     out = out or OUT
-    if not (HASH or SCANS or GROUPS):
+    if not (HASH or SCANS or GROUPS or "heads" in _C):
         return []
     cache = _load_cache()
-    if SCANS:
-        order, ranges = headings([p for _, p in sorted(SCANS, key=lambda x: x[0])])
+    seal()
+    if "heads" in _C:
+        order, ranges = _C["heads"]
     else:
         order, ranges = [tuple(x) for x in cache.get("e") or []], cache.get("c") or {}
     hashes = dict(cache.get("h") or {})
