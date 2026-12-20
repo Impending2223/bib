@@ -653,8 +653,8 @@ def run(series, only=None):
     for cid, name in zhcite.card_problems(series):
         add(WARN, cid, f"{name!r}: a corporate author in another language takes its English in square brackets "
             "(C23; notes/cjk/corporate-authors-for-reader.tsv)", "zh-cite")
-    for cid, msg in zhcite.pinyin_card_problems(series):     # a card in Chinese, short of the three parts (STYLE 6)
-        add(WARN, cid, msg + " (C24)", "zh-card")
+    for cid, msg in zhcite.script_card_problems(series):     # a card in another script short of its parts (STYLE 6)
+        add(WARN, cid, msg + " (C24)", "script-card")
     # a reading's Passed over lists every dated event a row (CLAUDE.md, "Military matters": the owner, Oct. 30, 2026)
     for path in sorted(glob.glob(os.path.join(store.ROOT, "notes", "book-checks", "*.md"))):
         text = open(path, encoding="utf-8").read()
