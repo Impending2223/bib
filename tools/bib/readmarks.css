@@ -3,8 +3,10 @@
    already; the source is named. The panel "Read" is the visibility panel's markup, in vispage.css. */
 /* a count: the visibility panel's count in a cell (.vis .vt .vn), in the sans */
 .rc{font-family:var(--sans);color:var(--muted);font-weight:400;font-size:.72rem;margin-left:.25rem;white-space:nowrap}
-/* "Changed since read": the line the visibility pin puts over an entry (li.vny::before, vispage.css) */
-.rcl{display:block;font-family:var(--sans);font-size:.7rem;font-weight:600;letter-spacing:.03em;color:var(--muted);text-transform:uppercase}
+/* "Changed since read": in the entry's corner, left of the read mark (the permalink's box, permalink.py), where "Mark
+   unread" stands on a read entry (a changed entry is unread, so the two never meet); in the links' blue; no line of its
+   own, so nothing moves when it goes (the owner, Dec. 19, 2026) */
+.rcl{position:absolute;right:1.6em;bottom:.3rem;font-family:var(--sans);font-size:.7rem;line-height:1;font-weight:600;letter-spacing:.03em;color:var(--accent);text-transform:uppercase;padding:.25rem .1rem;pointer-events:none}
 /* "Mark unread": the visibility panel's "Hide" (.vis .vcol), in the entry's corner left of the permalink mark (permalink.py) */
 .rmu{position:absolute;right:1.6em;bottom:.3rem;font-family:var(--sans);font-size:.74rem;line-height:1;background:var(--bg);border:0;color:var(--accent);cursor:pointer;padding:.25rem .1rem}
 #pv .rmu,#pv .rcl,#pv .rc{display:none}

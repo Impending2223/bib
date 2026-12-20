@@ -52,3 +52,4 @@ Decisions on the site's layout the owner approved, and the code that carries the
 
 - A dateline drops a leading "the" from its place ("LBJ Ranch", "Plain of Jars"). The gazetteer keeps the article, so running text, the "Places:" line and the place pages keep it. Code: `tools/bib/dateline.py` STYLE 3, `_bare`.
 - The rest of the dateline: `notes/guide/entries.md`, "The dateline".
+- The one-page reader is retired (the owner, Dec. 19, 2026): `series.html`, which the deploy copies to `index.html`, is the front page alone (`build.front_page`: the lede, each list and calendar page, Names, Threads, Works, Elections, Indicators, the Executive, the two maps, the ebooks, each linked to its own page), not the whole series on one page. `build_series` stays in the code, unused.

@@ -160,7 +160,7 @@ LINE_NAME = {                           # the "Places:" line's short names (the 
     ("nation", "rok"): "South Korea", ("nation", "dprk"): "North Korea",
     ("nation", "de"): "West Germany", ("nation", "ddr"): "East Germany",   # the owner, Nov. 28, 2026: "Shouldn't its short title be West Germany?"
     ("city", "washington"): "D.C.",
-    ("nation", "prc"): "Mainland", ("nation", "roc"): "Taiwan",           # the owner, Dec. 16, 2026: "Just the places line"
+    ("nation", "prc"): "Mainland China", ("nation", "roc"): "Taiwan",     # the owner, Dec. 16, 2026: "Just the places line"; "Mainland China", Dec. 19
     ("nation", "uar"): "Egypt",                                            # the owner, the same day
 }
 

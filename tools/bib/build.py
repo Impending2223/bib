@@ -84,6 +84,8 @@ def entry_subject(lst, e):
         return f"{e['when']} ({thread_name(lst, e['thread'])})"
     if lst.kind == "calendar" and e.get("parent") and e["id"].startswith(f"{lst.key}.thread."):
         return thread_name(lst, e["id"].split(".", 2)[2])   # a subthread in the index by its full name
+    if lst.kind == "calendar" and e["id"].startswith(f"{lst.key}.thread.") and e.get("s"):
+        return thread_label(e["s"])                        # a top-level thread, without the stored 'U.S.: '
     return e.get("s")
 
 
@@ -1336,6 +1338,75 @@ def build_series(series):
     return page, linker
 
 
+FRONT_CSS = """<style id="frontcss">
+/* the front page: README.md's site section, its tables as the lists' rows (build.front_page) */
+table.fp{width:100%;border-collapse:collapse;margin:.4rem 0 1.6rem}
+table.fp th{font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);text-align:left;padding:.2rem .9rem .35rem 0;border-bottom:1px solid var(--rule)}
+table.fp td{vertical-align:baseline;padding:.55rem .9rem .55rem 0;border-bottom:1px solid var(--rule)}
+table.fp td:first-child{font-family:var(--sans);font-weight:800;width:14rem;padding-right:1.2rem}
+table.fp td:first-child a{color:var(--ink);text-decoration:none}
+table.fp td:first-child a:hover{color:var(--accent);text-decoration:underline}
+table.fp td+td a{white-space:nowrap}
+</style>"""
+
+
+def _front_inline(t):
+    """README Markdown's inline marks as HTML: links (the site's own made relative), code, bold, italics, <br>."""
+    from . import readme
+    t = esc(t).replace("&lt;br&gt;", "<br>")
+    t = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", lambda m: f'<a href="{attr(m.group(2).replace(readme.URL, "") or "./")}">{m.group(1)}</a>', t)
+    t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+    t = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", t)
+    return re.sub(r"(?<![\w*])\*([^*\s][^*]*)\*(?![\w*])", r"<i>\1</i>", t)
+
+
+def front_page(series):
+    """The site's front page, series.html (and index.html, the deploy's copy): README.md's site section, kept current
+    by tools/bib/readme.py, in the site's style (the owner, Dec. 19, 2026: "bring the whole thing into alignment with
+    the readme.md layout ... in the better-looking CSS we have here"); the one-page reader retired the same day. The lede
+    is the README's opening sentence; the reader's row, the repository's notes and the commands are left out."""
+    from . import readme
+    rp = os.path.join(store.ROOT, "README.md")
+    text = readme.render(series, open(rp, encoding="utf-8").read()) if os.path.exists(rp) else "# \n\n\n## The site\n"
+                                                    # (a tree without a README, the tests' fixture: the title alone)
+    lede = re.split(r"\n\n", text.split("\n", 1)[1].strip(), 1)[0]
+    lede = re.split(r"\s+Kept here as data", lede)[0]
+    lede = re.sub(r"^The 1968 series:\s*(\w)", lambda m: m.group(1).upper(), lede)      # the h1 says it
+    site = text.split("## The site", 1)[1].split("\n## ", 1)[0]
+    main = [f'<h1>{esc(series.data["title"])}</h1>', f'<p class="lede">{_front_inline(lede)}</p>', '<h2 id="home--the-site">The site</h2>']
+    rows = []
+
+    def flush():
+        if not rows:
+            return
+        head = [c.strip() for c in rows[0].strip().strip("|").split("|")]
+        body = [r for r in rows[2:] if "[The reader]" not in r]
+        out = ['<table class="fp"><thead><tr>' + "".join(f"<th>{esc(h)}</th>" for h in head) + "</tr></thead><tbody>"]
+        for r in body:
+            cells = [c.strip() for c in r.strip().strip("|").split("|")]
+            out.append("<tr>" + "".join(f"<td>{_front_inline(c)}</td>" for c in cells) + "</tr>")
+        main.append("".join(out) + "</tbody></table>")
+        rows.clear()
+    for line in site.split("\n"):
+        if line.startswith("|"):
+            rows.append(line)
+            continue
+        flush()
+        line = line.strip()
+        if not line or line.startswith("<!--") or "series.yaml" in line:
+            continue
+        if line.startswith("### "):
+            main.append(f'<h2 id="{attr("home--" + re.sub(r"[^a-z0-9]+", "-", line[4:].lower()).strip("-"))}">{esc(line[4:])}</h2>')
+            continue
+        line = re.sub(r"\s*\(`\./bib[^)]*\)", "", line)
+        main.append(f'<p class="logic">{_front_inline(line)}</p>')
+    flush()
+    page = open(os.path.join(TEMPLATES, "list.html"), encoding="utf-8").read()
+    page = page.replace("{{page_title}}", esc(series.data["title"]) + ": a calendar and bibliography").replace("{{main}}", "\n".join(main))
+    page = page.replace("</head>", FRONT_CSS + "\n</head>", 1)
+    return page.replace("<head>", "<head>\n" + source_note(series, "lists/"), 1)
+
+
 def _section_series(series, lst, sec, linker, li_extra):
     out = [headings(lst, sec, linker.sec_id)]
     prose = linker.text_html(lst, sec, None)
@@ -1608,36 +1679,9 @@ def run(series, which=None, state=None):
         stage(k, lambda: one_list(k))
         st.drop(f"{k}:")                     # the parts held: the calendar is written
 
-    def series_page():
-        nonlocal linker
-        page, linker = build_series(series)
-        page = congress.inject(page, series, linker, "series")
-        page = executive.inject(page, series, linker, "series")
-        page = specials.inject(page, series)
-        page = primaries.inject(page, series)
-        page = conventions.inject(page, series)
-        page = governors.inject(page, series)
-        page = legislatures.inject(page, series)
-        page = oilworld.inject(page, series)
-        page = statefin.inject(page, series)
-        page = budgets.inject(page, series)
-        page = bills.inject(page, series)
-        page = appropriations.inject(page, series)
-        page = maps.inject(page, series, "series")
-        page = indicators.inject(page, series, "series")
-        page = dayblocks.inject(page, series, "series")   # day blocks: the war table, Armed Forces Day
-        page = daybook.inject(page)
-        page = permalink.inject(page)                # the permalink mark's style (tools/bib/permalink.py)
-        if cal is not None:                  # the thread statements' tables and maps (tools/bib/contents.py)
-            page = contents.finish(page, cal, None)
-        page = page.replace("</head>", calsplit.STYLE + "\n</head>", 1)
-        page = page.replace("</body>", (calsplit.nav_data(page, cal) if cal is not None else "") + calsplit.SCRIPT
-                            + "\n</body>", 1)
-        page = vispage.inject(page)                  # the panel's style and script (tools/bib/vispage.py)
+    def series_page():                       # the front page; the one-page reader retired (the owner, Dec. 19, 2026)
         path = os.path.join(OUT, "series.html")
-        page = pages.route(page)                     # links to the parts of a split page (tools/bib/pages.py)
-        page = lazydays.split(page, "series", OUT)   # the days' blocks, a file a month (tools/bib/lazydays.py)
-        smart.write(path, page)
+        smart.write(path, routed(front_page(series)))
         written.append(path)
     if which in (None, "series"):
         stage("series", series_page)

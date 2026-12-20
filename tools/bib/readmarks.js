@@ -147,7 +147,7 @@
       var u=unread(id);
       [].forEach.call(li.querySelectorAll('a.pl'),function(a){ var g=u?'\u25a0':'\u25a1'; if(a.textContent!==g) a.textContent=g; });
       var c=changed(id), l=li.querySelector(':scope>.rcl');
-      if(c&&!l){ l=document.createElement('span'); l.className='rcl'; l.textContent='Changed since read'; li.insertBefore(l,li.firstChild); }
+      if(c&&!l){ l=document.createElement('span'); l.className='rcl'; l.textContent='Changed since read'; li.appendChild(l); }
       else if(!c&&l) l.remove();
     });
   }

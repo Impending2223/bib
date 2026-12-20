@@ -27,3 +27,11 @@ def test_label():
     assert build.thread_label("U.S.: Defense") == "Defense"
     assert build.thread_label("Defense") == "Defense"
     assert build.thread_label("U.S.: *Burton*") == "Burton"
+
+
+def test_thread_entry_subject():
+    """A top-level thread's entry on a calendar page (its row in the page's list of threads) shows no 'U.S.: '."""
+    class L:
+        kind, key = "calendar", "cal"
+    assert build.entry_subject(L(), {"id": "cal.thread.labor", "s": "U.S.: Labor"}) == "Labor"
+    assert build.entry_subject(L(), {"id": "cal.thread.laos", "s": "Laos"}) == "Laos"

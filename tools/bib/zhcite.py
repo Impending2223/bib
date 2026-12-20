@@ -27,6 +27,10 @@ STYLE
    ribao*, May 25, 1969"; a title in 《》 or 〈〉 just before the paper; a dispatch's "Xinhua," just before it); a
    warning, item by item, where the item has no English: a reader supplies it (the list:
    notes/cjk/zh-cites-for-reader.tsv), never translated by eye in a script.
+5. The page prints the pinyin title in italics, without its quotation marks (`italic`, from page_form): '*Wujiang
+   zuida de xiantan datong* 乌江最大的险滩打通 ("The biggest rapids of the Wu River are cleared")', short
+   '*Wujiang zuida de xiantan datong*,'. Either paper's name, date and page print as one link to the page's
+   copy (markup.py, WHOLE LINK).
 """
 import re
 
@@ -90,7 +94,7 @@ def short(text, seen):
         b = max(_boundary(text, m.start()), k)
         out.append(text[k:b])
         out.append(AU_GLOSS.sub("", text[b:m.start()]))
-        out.append(f'"{m.group("py")}," ')
+        out.append(f'"{m.group("py")}," ')                 # italicized by page_form (STYLE 5)
         k = m.end()
     out.append(text[k:])
     return "".join(out)
@@ -123,7 +127,26 @@ def page_form(series, e, text, done):
     found = keys(text)
     out = short(text, {k for k in found if (e["id"], k) not in first} | set(done))
     done |= set(found)
-    return out
+    return italic(out)
+
+
+# STYLE 5: the page prints an item's pinyin title in italics, without quotation marks (the owner, Dec. 19, 2026:
+# "the transliterated title is given in italics, without quotation marks"); a quotation inside it takes double marks.
+SHORT_ITEM = re.compile(r'"(?P<py>[^"]+)," (?=' + CARD_RE + ")")
+INNER_Q = re.compile(r"(?<![\w'])'([^']+)'(?![\w'])")
+
+
+def _ital(py):
+    return "*" + INNER_Q.sub(r'"\1"', py) + "*"
+
+
+def italic(text):
+    """The text with each item's pinyin title, long or short, in italics (STYLE 5). The data keeps the quotation
+    marks (STYLE 1); only the page changes."""
+    if not text or "[[w." not in text:
+        return text
+    text = ITEM.sub(lambda m: _ital(m.group("py")) + m.group(0)[len(m.group("py")) + 2:], text)
+    return SHORT_ITEM.sub(lambda m: _ital(m.group("py")) + ", ", text)
 
 
 # ---------------------------------------------------------------- the check (STYLE 4)
