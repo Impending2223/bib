@@ -8,7 +8,7 @@ Off the queue: `work/shelf.md`, items shelved on the owner's word. Copies for th
 
 - **Pages the Dec. 17 runs left unread**: dec17-left's notes' lines that `leaveouts.py` flags, unread by its merger. From: the session, 2026-12-19. Last worked: 2026-12-19. Status: the Li Zhisui pages (English 16-300) and Xue Muqiao p. 202 read and merged Dec. 19 (li-zhisui-46, 194e0261; li-zhisui-151, ee55eff0); left: the flagged lines, for an auditor.
 
-- **A build that survives a restart**: the build's progress as it goes; no second check on inputs already checked; `./bib prcheck`, the S17 steps, starting again after a kill at the step not finished; `./bib build --resume`, by stages. On branch `claude/build-graceful`, its own pull request. From: the owner, 2026-12-19. Last worked: 2026-12-19. Status: written, tested on the fixture (2a0acf58); its first full run going; then the pull request.
+- **A build that survives a restart**: the build's progress as it goes; no second check on inputs already checked; `./bib prcheck`, the S17 steps, starting again after a kill at the step not finished; `./bib build --resume`, by stages. On branch `claude/build-graceful`, its own pull request. From: the owner, 2026-12-19. Last worked: 2026-12-19. Status: S17 passed; pull request #277, for the owner.
 
 Reading is by two readers, one Sonnet and one Haiku, set up and merged with `./bib readers` (S11; `notes/guide/changing.md`); an item of `work/proposals/reading-queue-recovered.md` or the Drive plan is queued once the owner approves it.
 
