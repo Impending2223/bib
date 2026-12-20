@@ -24,13 +24,15 @@ There are 21 Russian cards. 18 of them carry the Cyrillic, so their transliterat
 
 ## The proposal
 
-Revised Dec. 20, 2026, after the workspace reorganization session's answer and the owner's word: "Add the two other changes" ("ya/yu" for я/ю, and "-y" for a final -ий/-ый).
+Revised twice on Dec. 20, 2026:
+- after the workspace reorganization session's first answer and the owner's "Add the two other changes" ("ya/yu" for я/ю, and "-y" for a final -ий/-ый);
+- after the owner's questions on the other Cyrillic languages, below.
 
-**C14 [684f], three sentences added** after "Other languages as the tree writes them (Vietnamese with diacritics).":
+**C14 [684f], five sentences added** after "Other languages as the tree writes them (Vietnamese with diacritics).":
 
-> Russian is romanized by the Library of Congress's table (ALA-LC Romanization Tables: Russian) with these departures: no tie-bars or diacritics; я written ya and ю yu; й written i, and a word's final -ий or -ый written -y; э and ё written e; the soft sign ь written ', the hard sign ъ left out. A title or name printed in Cyrillic is romanized so; one printed in Latin letters stays as printed. Kept: a person who published in English under their own spelling keeps it, and a name familiar in English keeps its familiar form, as listed in `sources/russian-names-kept.tsv`, to which the owner adds.
+> Russian is romanized by the Library of Congress's table (ALA-LC Romanization Tables: Russian) with these departures: no tie-bars or diacritics; я written ya and ю yu; й written i, and a word's final -ий or -ый written -y; э and ё written e; the soft sign ь written ', the hard sign ъ left out. Another language in Cyrillic is romanized by its own ALA-LC table, without tie-bars, its other marks kept (Bulgarian ŭ for ъ; Serbian č, ć, đ, š, ž). A name or place of a Soviet republic not written in Latin letters keeps its Russian form, as the span's documents and English sources wrote it (Kiev, Lvov, Podgorny, Shelest). A title or name printed in Cyrillic is romanized so; one printed in Latin letters stays as printed (Đilas, Ranković). Kept: a person who published in English under their own spelling keeps it, and a name familiar in English keeps its familiar form, as listed in `sources/romanized-names-kept.tsv`, to which the owner adds.
 
-What the departures give:
+What the Russian departures give:
 
 | Cyrillic | ALA-LC as published | This rule |
 |---|---|---|
@@ -42,26 +44,34 @@ What the departures give:
 | Достоевский, Горький | Dostoevskiĭ, Gorʹkiĭ | Dostoevsky, Gor'ky |
 | Толстой, Время. Люди. Власть | Tolstoĭ, Vremi͡a. Li͡udi. Vlastʹ | Tolstoi, Vremya. Lyudi. Vlast' |
 
-A final -ой stays -oi (Tolstoi) unless the name is on the kept list (Tolstoy). The amendments taken from the workspace session's answer:
-- (b) the familiar names in a list the owner controls, not in the rule;
-- (c) the sentence on Cyrillic against Latin print;
-- (e) no attribution in the rule's text.
+A final -ой stays -oi (Tolstoi) unless the name is on the kept list (Tolstoy).
 
-Its amendment (a) falls away: with "ya/yu" and "-y", the system is no longer LC without diacritics, so Shaw's System II (unchecked) would not describe it. The rule cites ALA-LC and states its departures.
+From the workspace session's first answer:
+- (b), (c), (e): taken. The kept names are in a list the owner controls; a sentence covers Cyrillic against Latin print; the rule carries no attribution.
+- (a): falls away. With "ya/yu" and "-y" the system is no longer LC without diacritics, so Shaw's System II (unchecked) would not describe it.
+- (d): answered by the second and third sentences.
 
-**Other Cyrillic languages: open, for the owner.** The series holds none: no Ukrainian, Belarusian, Serbian, Macedonian or Mongolian letter in the entries, cards or names table. Bulgarian shares the Russian alphabet, and none is known. Each language's own ALA-LC table is the library and scholarly standard. "The same departures" does not carry over whole, though:
-- Bulgarian ъ is a vowel (ŭ);
-- Serbian Cyrillic maps to Serbian's own Latin letters (đ, ć, ž);
-- Ukrainian reads г as h and и as y.
+**The other Cyrillic languages: why their own LC tables, and not the national systems.** The other standards considered:
+- the countries' own official romanizations, now taken over by BGN/PCGN and the UN: Ukraine 2010, Bulgaria's Streamlined System of 2009, Belarus 2007, Mongolia 2012, Serbian's own Latin alphabet;
+- ISO 9, one letter for one with heavy diacritics, not meant for prose.
 
-So either one sentence ("Another language in Cyrillic waits on the owner's word"), or "by its own ALA-LC table, keeping the letters that are the language's own".
+The national systems were set aside on the owner's question (below). They date from after independence and carry a present-day national position: the Ukrainian system is behind "Kyiv, not Kiev". A series of 1961–74, in which Ukrainian names and places reached English in Russian forms, would be put in that position by adopting them. C14 already writes places outside the People's Republic "as they were written there" in the span. The data mostly does the same now: Kiev 20 times against Kyiv 4, Odessa 7, Lvov 3, Kharkov 1, and no Lviv, Kharkiv or Odesa. The LC tables date from the mid-twentieth century and were the scholarly standard in the span and since.
 
-**The guide** (`notes/guide/entries.md`) gets the table and the departures, and the note that ' is doubled inside single-quoted YAML (`'Gor''ky'`) and curled by the build. `./bib find` should match both ' and ’.
+The series holds no text in another Cyrillic language today: no Ukrainian, Belarusian, Serbian, Macedonian or Mongolian letter in the entries, cards or names table, and no Bulgarian known.
+
+**The owner's words on the other languages** (Dec. 20, 2026, in order):
+5. "Add the two other changes. What's at stake as regards the other Cyrillic languages? Is a rule that they "follow their own LC tables" (or, rather, "follow their own ALA-LC tables with the same departures") the standard?"
+6. "Claude! Tell me what the standard is/standards are for non-Russian languages in Cyrillic script! If we can take care of them in this rule I would like to do so; I don't expect to have developed a refined view on non-Russian languages in Cyrillic script before we encounter this issue in the series."
+7. (On the national systems:) "Isn't adopting post-1989 standards here a bit... I don't know how to phrase this, but... the Ukrainian national system in particular..."
+8. (On the revision: Russian forms for the Soviet republics' names and places, each other Cyrillic language by its own LC table.) "Yes, please do. Well, run your revised language by the workspace reorganization session again first, with the same questions."
+
+**The guide** (`notes/guide/entries.md`) gets the table and the departures. It also gets the note that ' is doubled inside single-quoted YAML (`'Gor''ky'`) and curled by the build. `./bib find` should match both ' and ’.
 
 **Carrying it out** (after the rule is merged; an Opus code job, S11):
-- a romanizer for Russian in `tools/` by the table and departures above, reading `sources/russian-names-kept.tsv`, with tests from the table;
+- a romanizer for Russian in `tools/` by the table and departures above, reading `sources/romanized-names-kept.tsv`, with tests from the table;
 - the 18 cards that carry Cyrillic rewritten from it (a script that rewrites many entries runs alone, S13);
 - the 3 without Cyrillic left for a reader to supply it;
+- the four "Kyiv" written Kiev;
 - [script-card] extended to warn where a card's transliteration differs from the romanizer's;
 - `notes/guide/entries.md` given the table and the departures;
 - the names table's Cyrillic rows taken up under its queue item.
