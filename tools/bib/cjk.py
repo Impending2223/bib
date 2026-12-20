@@ -31,7 +31,8 @@ STYLE
 3. A dropped run's characters are not collected (no "Characters:" sentence: the owner, above); a person's in the
    note's "Names:" sentence are given after his name at their first appearance on the page (a calendar half, as
    tools/bib/works.py FIRST CITE counts pages; the entries in the page's order, a day's as the day lays them out:
-   dayorder.page_rows): "Names: Liu Shaoqi 刘少奇, Deng Xiaoping 邓小平.". The person is the one the Names: line
+   dayorder.page_rows): "Names: Liu Shaoqi 刘少奇, Deng Xiaoping 邓小平.", inside his link with the name where the line
+   links him, both underlined (build.Linker.names_markup; the owner, Dec. 16, 2026). The person is the one the Names: line
    links (build.Linker, by the entry's name: tags); his characters the line's whose label is his token ("Mao
    Zedong"), else those his name entry records, else his surname's alone where no other unmatched token has it
    ("Mao"), else his token's with words before it ("Vice-Premier Li Xiannian") or after it where the Linker finds it
@@ -525,7 +526,7 @@ def page_rows(series, lst):
     return cache[lst.key]
 
 
-_FIRSTS = ("_page_rows", "_first_cites", "_stat_firsts", "_first_cjk")
+_FIRSTS = ("_page_rows", "_first_cites", "_stat_firsts", "_first_cjk", "_first_zh")
 
 
 @contextlib.contextmanager

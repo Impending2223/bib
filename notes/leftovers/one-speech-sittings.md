@@ -16,3 +16,20 @@ Nine patches had parents with exactly one part. Each parent is below: what was d
 - `cal.1963-10-05.china-foreign-19` (`cuhk-waiting-other-10`): folded. The Women's Federation banquet; Shi Liang's is the one speech reported in its own words, and the parent already sums up the eight delegates' toasts in one line. Part id dropped: `cal.1963-10-05.china-foreign-20`.
 - `cal.1963-10-06.china-army` (`cuhk-waiting-other-12`): folded. The Defense Ministry banquet; one speech, Yang Chengwu's. Part id dropped: `cal.1963-10-06.china-army-2`. (`china-army-3` and `-4` are other sittings.)
 - `cal.1963-10-18.europe-and-the-alliance-federal-republic-6` (`cuhk-waiting-frus-6`): left. The Bundestag sitting's other item, the Chancellor's declaration, is entered as `...-federal-republic-3` (with an `add-words` and a `primary` in the same patch); the one part, `...-5`, is the business after it. The sitting has other items entered elsewhere.
+
+## The 11 parents with one part in the tree (Dec. 18, 2026; C7 [4eab])
+
+Folded when the parent and the part fit in about 100 words together; left when they do not.
+
+- `cal.1960-12-14.europe-and-the-alliance-5`: folded (19 and 25 words). The Congo item is now in the parent's line; part id `cal.1960-12-14.congo-10` kept as an alias; `congo` is in `also`.
+- `cal.1967-02-05.china-leadership-2`: folded (24 and 30 words). General Order No. 1 is a sentence of the rally's line; part id `cal.1967-02-05.china-leadership-3` an alias.
+- `cal.1967-04-20.china-leadership`: folded (81 and 22 words). The part's smashing of the signboards was already a sentence of the parent; its sources and Wu De's remark went into the parent's note; part id `cal.1967-04-20.china-leadership-3` an alias.
+- `cal.1960-03-02.latin-america-trip-3`: left. The part (Cuba, 107 words) is the one item the memorandum prints; the parent names three more not printed.
+- `cal.1960-03-15.congress`: left. The part (the Sugar Act, 106 words) alone passes the limit; the parent says "other matters" not printed.
+- `cal.1960-04-21.united-nations-2`: left. Parent 109 words, part 116: the telephone call to Dean is a second act in the meeting.
+- `cal.1960-05-01.berlin-and-vienna-2`: left. Parent 119 words, part 89.
+- `cal.1960-07-12.canada`: left. The parent is 109 words already; the part is the evening's secret session, with its own hours.
+- `cal.1960-10-04.united-nations-4`: left. Parent 107 words, part 98.
+- `cal.1960-11-12.thailand`: left. Parent 114 words, part 64.
+- `cal.1969-04-24.china-leadership`: left. Parent 241 words.
+

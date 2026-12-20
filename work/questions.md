@@ -2,14 +2,18 @@
 
 Each question has the default taken meanwhile. The rules for this file are in `rules/README.md`, "Questions".
 
-## A second audit trial
-
-You were not satisfied with how the Dec. 8 trial of Opus against Sonnet audits was run, and may want another once the briefs are clean. Should a second trial run on the new briefs, and if so, on what? Default meanwhile: no trial; Sonnet reads and Opus audits (S11). Applies to: every audited run. Asked: 2026-12-16.
-
-## One resolution adopted in two pieces
-
-ECOSOC resolution 799 was adopted in two pieces, as drafts B and K, at two different points of one sitting (E/SR.1132). Is it one entry, or two acts, one for each piece? Default meanwhile: one entry. Applies to: the X8 run's resolutions of that sitting, and any resolution adopted piece by piece. Asked: 2026-12-16.
-
 ## A thread for health in China
 
-The audit of CUHK run waiting-other-12 proposed a thread "China: health" for public health and medicine in the PRC. Should it be made? Default meanwhile: no new thread; those entries are filed under the nearest China thread (C4). Applies to: the health entries of the CUHK runs. Asked: 2026-12-16.
+The audit of CUHK run waiting-other-12 proposed a thread "China: health" for public health and medicine in the PRC. Should it be made? Default meanwhile: no new thread; those entries are filed under the nearest China thread (C4). To be put to the owner again once the thread filing shows how many entries it would hold (the owner, Dec. 16). Applies to: the health entries of the CUHK runs. Asked: 2026-12-16.
+
+## The top bar's breadcrumb and the page's top
+
+Your note of Dec. 16 says a link to a year, month or day "from a navigation tool" should go to the top of the page when that year, month or day comes first on the page. This is now done in the calendar's contents and the Outline drawer. The top bar's breadcrumb is also a navigation tool, on every calendar page. Should its year and month go to the page's top too, where they come first on the page? Default meanwhile: no change; the breadcrumb's year goes to the year's first entry, as you ruled on Nov. 18, and its month to the month's heading. Applies to: the breadcrumb on every calendar page (`templates/list.html`, `tools/bib/build.py`). Asked: 2026-12-17.
+
+## What the clean-up's merge of main dropped from the old queue branch
+
+Merging main into the new queue branch (from 8f0cc758 of claude/epic-meitner-egg2mr), main's side was kept where both had changed the same lines, as the instructions say. These changes of the old branch were dropped: in `notes/guide/calendar-by-day.md`, the day's order paragraph's words on `follows:` within a day or a month's undated block and across days, with "See" printed both ways and the other entry's `see_as:` words in parentheses; in `notes/guide/changing.md`, the additive-ops paragraph's words on tying a "Made public:" that names a part by a `row:`, and on naming a part by its words (`on:`) and the old letters read only with `base:`; in `notes/guide/entries.md`, the "Characters" paragraph's words on Japanese and Korean readings needing a cited authority, the quoted form of a transcribed name ("Peilika Bikuli" 培利卡·比库里) and titles kept as printed, and the "Standing conditions" paragraph's words on long sittings split by `tools/sittings/parts.py`; in `notes/guide/reading.md`, the paragraph "The old letter units"; in `archive/README.md`, the old branch's rule keys in the old-to-new table (main's, restamped); in `tools/bib/store.py`, the field `see_as` in the list of entry fields (the entries of February to April 1963 that carry it keep it, after the listed fields; the fast tests pass). Should any of these be put back? Default meanwhile: main's text stands. Applies to: those four guides and `tools/bib/store.py`. Asked: 2026-12-18.
+
+## The readers' notes in a book-check file that already exists
+
+Each reader writes its findings into the work's book-check file (`notes/book-checks/<card>.md`), and that file usually exists already. `./bib readers merge` brings each reader's new files into the tree but leaves a file that already exists, saying only that the reader changed it; neither the merger brief nor the guide says what is then done with the readers' lines. Default meanwhile: where each reader only added lines to the end of the file, the session appends them to the tree's file as written, the Sonnet reader's first, before the merger starts; anything else waits for your answer. Applies to: every run of two readers on a work with a book-check file (first, fix-pages, Dec. 19). Asked: 2026-12-19.

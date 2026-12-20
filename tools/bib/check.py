@@ -468,6 +468,12 @@ def run(series, only=None):
     from . import lives
     for where, msg in lives.problems(series):
         add(ERROR, where, msg, "lives")
+    # the names table: characters only for true CJK names; a line writes the series' form of a person it tags
+    # (tools/bib/nameforms.py, STYLE 4; sources/name-table.tsv; the owner, Dec. 16, 2026)
+    if not only:
+        from . import nameforms
+        for where, msg in nameforms.problems(series):
+            add(ERROR, where, msg, nameforms.RULE)
     # a person the calendar's `c` names without his name: tag (tools/bib/nametags.py; the owner, Nov. 21, 2026)
     if not only or series.lists.get(only) is not None and series.lists[only].kind == "calendar":
         from . import nametags
@@ -613,6 +619,14 @@ def run(series, only=None):
             if k:
                 add(WARN, f"lists/{lst.key}/{sec.file}", f"{k} range{'s' if k > 1 else ''} with a hyphen; an en dash "
                     "(python3 -I tools/works/endash.py FILE)", "en-dash")
+    # the Chinese periodicals' items in the long form of C23 (tools/bib/zhcite.py, STYLE 4; tools/works/zh_cites.py)
+    from . import zhcite
+    for level, where, msg in zhcite.problems(series):
+        add(ERROR if level == "error" else WARN, where, msg + " (notes/cjk/zh-cites-for-reader.tsv)"
+            if level == "warn" else msg + " (python3 tools/works/zh_cites.py --write)", "zh-cite")
+    for cid, name in zhcite.card_problems(series):
+        add(WARN, cid, f"{name!r}: a corporate author in another language takes its English in square brackets "
+            "(C23; notes/cjk/corporate-authors-for-reader.tsv)", "zh-cite")
     # a reading's Passed over lists every dated event a row (CLAUDE.md, "Military matters": the owner, Oct. 30, 2026)
     for path in sorted(glob.glob(os.path.join(store.ROOT, "notes", "book-checks", "*.md"))):
         text = open(path, encoding="utf-8").read()

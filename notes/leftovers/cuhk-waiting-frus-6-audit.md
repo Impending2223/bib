@@ -125,7 +125,7 @@ The new entries were checked against the merged entries for Nov. 8, Nov. 20 and 
   - 1962: Nov. 8, Nov. 9, Nov. 20, Nov. 22, Nov. 27, Dec. 3, Dec. 12.
   - 1963: Jan. 11, Jan. 30, February ("before the 28th" and "after the 4th"), Feb. 28, Mar. 7, Mar. 14, Mar. 20, Apr. 26, Aug. 8 and Aug. 19 (the test-ban entries, East Germany's signature and the Federal Republic's accession, distinct from the tree's), Oct. 2, Oct. 17, Oct. 18, Oct. 23, Dec. 17.
 - The 49 parts sit under parent entries some of which are the tree's (the 54th, 57th, 93rd, 95th) and frus-5's (the 62nd, 96th). Those parents' lines still summarize their items. Trimming each parent to who met, where and when is part of the queued pass to split old entries.
-- The tree's entry on Nov. 9 keeps a "To check" for the *Stenographische Berichte* at 2075–90. Those pages are now read. The queued pass can drop that part of the sentence.
+- ~~The tree's entry on Nov. 9 keeps a "To check" for the *Stenographische Berichte* at 2075–90. Those pages are now read. The queued pass can drop that part of the sentence.~~ Done Dec. 17.
 
 ## The people rows (ruling 172)
 

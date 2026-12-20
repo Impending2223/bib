@@ -95,6 +95,8 @@ Disregarded under R0: nothing. The brief I was given narrows nothing.
 
 ## After the Y9 and Y21 merges
 
+Done Dec. 18 (job, by direct edit): the three back-pointers and the seven rewords below. The held ops and the duplicate flags are not part of that step.
+
 - The order: Y9, then Y21, then this patch (it can go at any time; it links to no pending entry), then Y21's held file, then this held file. Run `./bib patch-check` on each held file once Y9 and Y21 are in.
 - The held ops: the `follows` on Churchill's remark (after Y21's verdict); the `follows` on Y9's `cal.1960-10-24.laos-4` (after `-6`); the `follows` on Y21's `cal.1960-10-07.laos-11` (after `-12` and `-14`); the `add-words` on Y9's `cal.1960-11-09.laos-12`. Merge them as they stand.
 - At the merge, each new entry's duplicate flag takes `--take keep`: they are distinct acts.

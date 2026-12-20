@@ -323,6 +323,10 @@ def cmd_build(series, a):
         print(os.path.relpath(p, HERE), f"{os.path.getsize(p) // 1024} KB")
     if vispage.STATS["entries"]:
         print(vispage.report())
+    from . import unprocured              # the most-cited works not on hand, rewritten (tools/bib/unprocured.py)
+    said = unprocured.after_build(series, a.which)
+    if said:
+        print(said)
     from . import readmarks
     if readmarks.report():
         print(readmarks.report())
@@ -658,6 +662,11 @@ def cmd_claims(series, a):
                 print(f"  {claims.LETTERS[k]:>2}  {u}")
         for row in (e.get("src") or {}).get("rows") or []:
             print(f"   src  {row}")
+        pu = claims.public_units(e)                # "Made public:" by part (claims.py, STYLE 10): each item's units
+        if any(u is not None for u in pu):
+            for (_, _, it), u in zip(claims.public_items(e.get("n")), pu):
+                where = "the whole line" if u is None else ", ".join(sorted(u, key=claims.LETTERS.index))
+                print(f"   made public  {where}: {it[:70]}")
         text, notes, other = claims.verbose(series, e, inline=a.inline)
         print()
         print(text)
@@ -788,6 +797,8 @@ WORKS_HELP = """The works catalogue (works/*.yaml; tools/bib/works.py).
   ./bib works combine KEEP DROP  one work on two cards: fold DROP into KEEP (DROP stays an alias; listings, notes,
                                  [[w.…]] links and containers follow)
   ./bib works inventory          rewrite notes/works-inventory.md
+  ./bib works unprocured [--top N]   rewrite notes/proposals/most-cited-unprocured.csv (the cited works no record
+                                 shows on hand; tools/bib/unprocured.py), and print the first N (20)
   ./bib works WORDS              every entry whose title or person matches, the old search
 """
 
@@ -949,6 +960,15 @@ def cmd_works(series, a):
                 if left:
                     cat.save(left[0]["id"])
         print(f"{rest[1]} -> {rest[0]}: {plain(cat.render(rest[0]))}")
+        return
+    if cmd == "unprocured":
+        from . import unprocured
+        top = int(rest[rest.index("--top") + 1]) if "--top" in rest else 20
+        rows, cited, have, _ = unprocured.unprocured(series)
+        for r in rows[:top]:
+            print(f"{r[0]:5}  {r[1]:4} {r[2]:5}  {r[5]}   {r[6][:90]}")
+        path, said = unprocured.write(series, rows=(rows, cited, have))
+        print(said or "no notes/proposals/ here: nothing written")
         return
     if cmd == "inventory":
         path = os.path.join(store.ROOT, "notes", "works-inventory.md")
@@ -1127,6 +1147,13 @@ def main(argv=None):
     x.add_argument("args", nargs="*")
     x.add_argument("--until")
     x.add_argument("--thread")
+    x = sub.add_parser("readers", help="the two readers of one source: setup SOURCE | merge SOURCE | drop SOURCE (tools/bib/readers.py)")
+    x.add_argument("what", choices=["setup", "merge", "drop"])
+    x.add_argument("source")
+    x.add_argument("--dir", help="where the trees go (default $BIB_READERS_DIR, or readers/ beside the repository)")
+    x.add_argument("--commit", default="HEAD", help="setup: the commit both trees start from")
+    x.add_argument("--dry-run", action="store_true", help="merge: print the plan, write nothing")
+    x.add_argument("--force", action="store_true", help="drop: even if not merged")
     x = sub.add_parser("plan-readers", help="works grouped by the entries they share, a group a reader (tools/bib/planreaders.py)")
     x.add_argument("cards", nargs="+")
     x.add_argument("--min", type=int, default=10)
@@ -1193,6 +1220,9 @@ def _run(a):
         return cmd_git_merge(a)
     if a.cmd == "import":
         return cmd_import(a)
+    if a.cmd == "readers":
+        from . import readers
+        return readers.main(a)
     if a.cmd == "tag":
         a.changes = [t for t in a.ids if t[:1] in "+-"]
         a.ids = [t for t in a.ids if t[:1] not in "+-"]

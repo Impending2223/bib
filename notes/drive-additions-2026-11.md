@@ -459,7 +459,7 @@ Taken Nov. 12, 2026, at the owner's word that another batch was shared. A Drive 
 |---|---|---|---|---|
 | 11-12 | 1 Histoire de la république gaullienne -- Viansson-Ponté, Pierre, 1920-.pdf | 24 MB | `1rDBP4RjHBt0psKf4jH2hyUVhfWtAjegE` |  |
 | 11-12 | 2 Histoire de la république gaullienne -- Viansson-Ponté, Pierre, 1920-.pdf | 33 MB | `1btcmrwQ782yLXUa8bhBX-plMbaDaFOBn` |  |
-| 11-12 | Adenauer Bd_ 2_ Der Staatsmann _ 1952 - 1967 -- Schwarz, Hans-Peter, 1934-.pdf | 61 MB | `1xpIP9Ro8DuPIc1hrO3GKFJasGhy0daWZ` |  |
+| 11-12 | Adenauer Bd_ 2_ Der Staatsmann _ 1952 - 1967 -- Schwarz, Hans-Peter, 1934-.pdf | 61 MB | `1xpIP9Ro8DuPIc1hrO3GKFJasGhy0daWZ` | file is vol. 1, *Der Aufstieg 1876–1952*, not vol. 2 as its name says (corrected Dec. 18); card w.schwarz-adenauer-vol-1 |
 | 11-12 | Brezhnev The Making of a Statesman Susanne Schattenberg.pdf | 14 MB | `1fgXkTvr2TQMbTh03g01I7DgT93AyiOn1` |  |
 | 11-12 | Buddha's child _ my fight to save Vietnam -- Nguyẽ̂n, Cao Kỳ, Wolf, Marvin J.pdf | 21 MB | `1KCsW-CBGjpJs5pwmpwZ62zUJLdhoCzxx` | card vn.nguyen-cao-ky (*Twenty Years*; *Buddha's Child* not matched) |
 | 11-12 | HAI MƯƠI NĂM QUA Việc từng ngày (1945-1964) của Läng -hán.pdf | 11 MB | `1wL0dHL9kT-ke33WVc58-sk_tJdXLlnCx` |  |

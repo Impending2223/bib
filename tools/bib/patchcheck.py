@@ -40,8 +40,9 @@ STYLE
     `place-key` ops (places.PENDING); a single key or a list (no cap: ruling 88 as amended). The `place` additive op holds its own
     (addops.place).
 12. The day's order (dayorder.problems, check's day rules) on the calendar as the dry run leaves it: a `follows` naming
-    nothing, itself, or an entry of another day (an exact day: two month- or year-dated entries cannot follow one
-    another), a time before the one it follows, a cycle. Held on the whole calendar, not the touched ids: a cycle is
+    nothing, itself, or an entry dated wholly after the follower (a link across days, months or loose dates is taken,
+    whatever their `at:`: dayorder STYLE 2, 4), a time before the one it follows, a cycle; a `see_as` not a few plain
+    words (dayorder STYLE 8). Held on the whole calendar, not the touched ids: a cycle is
     reported on whichever end the search meets last, and an entry following one the patch moves or deletes is not
     the patch's. An error the tree already had is not the patch's.
 13. The calendar's `name:` tags as the dry run leaves it, held to check's lives rule (lives.problems): each the key
@@ -70,7 +71,15 @@ STYLE
     witnesses.problems on an entry is the entry's own, from the entry, the witnesses' files and which cards there
     are; the findings not on an entry are the same before and after and cancel. Where the dry run changes the
     calendar's sections themselves, or which cards there are, every entry is held, as before.
-17. The duplicate trials (Dec. 16, 2026: the owner's "dupes-forced agents"): where the worktree holds
+17. "Made public:" by part (claims.py, STYLE 10): a map row tying it to parts is held by claims.problems (6): naming
+    no sentence or item of the note, or more than one, or no part of the line, is an error. An entry the patch
+    touches whose "Made public:" names a part (a label, or an act named before its year) and which no row ties,
+    where the patch brings it, is a warning: its date would stand for the whole line. The fix: a `src` op, `row:
+    'Made public (the label)'` (or `'Made public: the item's first words'`) with `on:` the part's words.
+18. An `edit` with a key the merge does not read (EDIT_KEYS: id, base, set, unset, kind, settles, and note, a
+    comment) is an error (Dec. 18, 2026: six held edits written with `replace: [{old, new}]` passed with 0 errors
+    and merged as nothing, for merge.op_edit reads only set and unset).
+19. The duplicate trials (Dec. 16, 2026: the owner's "dupes-forced agents"): where the worktree holds
     `inbox/.require-dupes` (dupes.FORCE_MARK), each calendar `add` whose id is not in the run log of `./bib dupes
     ID` (dupes STYLE 8) is an error: the reader runs `./bib dupes` on each new entry, alone, before handing in.
     A mark that names patches, one a line, holds only those (so that a patch's audit, in the same worktree, is not
@@ -84,6 +93,8 @@ import collections
 import os
 
 from . import store
+
+EDIT_KEYS = frozenset(("id", "base", "set", "unset", "kind", "settles", "note"))
 
 
 def check(series, path, legacy=False, tags=None):
@@ -205,6 +216,13 @@ def check(series, path, legacy=False, tags=None):
             if old is not None:
                 names = {str(t).split(":", 1)[1].split("-")[0].capitalize() for t in old.get("tags") or [] if str(t).startswith("name:")}
                 errors += [f"edit {eid}: {m}" for m in cuts.edit_problems(old, body["set"]["c"], body, names)]
+        if kind == "edit" and isinstance(body, dict):
+            # A key the merge does not read (Dec. 18, 2026: six edits written with `replace:` passed with 0 errors and
+            # merged as nothing; merge.op_edit reads only set and unset): an error, never a silent no-op.
+            stray = sorted(set(body) - EDIT_KEYS)
+            if stray:
+                errors.append(f"edit {eid}: key(s) {', '.join(stray)} not read by the merge (an edit takes "
+                              f"{', '.join(sorted(EDIT_KEYS))}): write the new text whole under set: (c, n)")
         if kind == "edit":
             sets = set((body.get("set") or {}).keys())
             if sets and sets <= {"n", "src", "tags", "also"} and not body.get("unset"):
@@ -242,6 +260,7 @@ def check(series, path, legacy=False, tags=None):
     kbefore = person_keys(series) if people_ops(ops, lst) else None   # held where the patch may change it (Part III)
     ubefore = untagged_before(series, ops, lst)          # STYLE 14: the edited entries as they stood
     pbefore = place_tags(series, touched, lst)           # STYLE 15: the place tags and their findings, before
+    mpbefore = {eid for eid in touched if series.get(eid) and claims.public_untied(series.get(eid)[2])}   # STYLE 17
     rep = merge.Report()
     merge.apply_patch(series, d, name, rep, dry=True)
     addops.join_clean(series, name, save=False)          # as the rolling merge will join them
@@ -249,6 +268,13 @@ def check(series, path, legacy=False, tags=None):
     before = {(i, m) for i, m in claims.problems(was)[0]}
     after = {(i, m) for i, m in claims.problems(now)[0]}
     errors += [f"claims {i}: {m}" for i, m in sorted(after - before)]
+    for eid in touched:                                   # STYLE 17: "Made public:" naming a part, untied
+        hit = series.get(eid)
+        if hit and eid not in mpbefore and hit[0].kind == "calendar" and claims.public_untied(hit[2]):
+            warnings.append(f"{eid}: \"Made public:\" names a part (a label, or an act named before its year) and "
+                            "no map row ties it, so its date stands for the whole line: add a src op whose row is "
+                            "Made public (the label), or Made public: and the item's first words, with on: the "
+                            "part's words (claims.py, STYLE 10)")
     wbefore = set(witnesses.problems(was)[0])
     errors += [f"witnesses {i}: {m}" for i, m in sorted(set(witnesses.problems(now)[0]) - wbefore, key=str)]
     for eid, lvl, msg in sorted(entry_errs() - ebefore):

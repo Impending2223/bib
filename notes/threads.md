@@ -36,7 +36,7 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 
 ### China
 
-- The tree. Agriculture (`china-agriculture`) is over Famine (`china-famine`), Twelve Articles (`china-twelve-articles`) and Sixty Articles (`china-sixty-articles`). Finance and economy (`china-economy`) is over Xilou and the retreat (`china-retreat-1962`), Third Front (`china-third-front`), Industry (`china-industry`) and Railways and transport (`china-transport`). Foreign affairs (`china-foreign`) is over Split with Moscow (`china-moscow`), the India war (`china-india-war`), Zhou in Africa (`china-africa-tour`) and the Afro-Asian conference (`china-afro-asian`). Split with Moscow is over Bucharest and Moscow (`china-moscow-1960`), Polemic (`china-polemic`) and Border war (`china-border-war`). Propaganda and culture (`china-propaganda`) is over Opera reform (`china-opera`), the models (`china-models`) and Hai Rui (`china-hai-rui`). Army (`china-army`) is over Luo Ruiqing (`china-luo-ruiqing`). Cultural Revolution (`india-and-china-cultural-revolution`) is over its six stages. Nuclear weapons (`china-nuclear`) is over Bomb (`china-bomb`) and Nuclear diplomacy (`china-nuclear-diplomacy`).
+- The tree. Agriculture (`china-agriculture`) is over Famine (`china-famine`), Irrigation (`china-agriculture-irrigation`), Pigs (`china-agriculture-pigs`), Twelve Articles (`china-twelve-articles`) and Sixty Articles (`china-sixty-articles`). Finance and economy (`china-economy`) is over Xilou and the retreat (`china-retreat-1962`) and Third Front (`china-third-front`). Industry (`china-industry`), Coal (`china-coal`), Railways and inland transport (`china-transport`), Shipping (`china-shipping`) and Forests, timber, lumber (`china-forests`) stand straight under China. Foreign affairs (`china-foreign`) is over Split with Moscow (`china-moscow`), the India war (`china-india-war`), Zhou in Africa (`china-africa-tour`) and the Afro-Asian conference (`china-afro-asian`). Split with Moscow is over Bucharest and Moscow (`china-moscow-1960`), Polemic (`china-polemic`) and Border war (`china-border-war`). Propaganda and culture (`china-propaganda`) is over Opera reform (`china-opera`), the models (`china-models`) and Hai Rui (`china-hai-rui`). Army (`china-army`) is over Luo Ruiqing (`china-luo-ruiqing`). Cultural Revolution (`india-and-china-cultural-revolution`) is over its six stages. Nuclear weapons (`china-nuclear`) is over Bomb (`china-bomb`) and Nuclear diplomacy (`china-nuclear-diplomacy`).
 - Mao (`china-mao`) and Zhou (`china-zhou`) each have subthreads for foreign business and for the Cultural Revolution (`china-mao-foreign`, `china-mao-cr`, `china-zhou-foreign`, `china-zhou-cr`). Add more where a count calls for them.
 - The famine and the episodes related to it go under Agriculture. The famine thread takes the famine whole.
 - A thread has no limit on its count. A large count is a reason to propose subthreads, never to leave entries out of a family of threads.
@@ -52,9 +52,9 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 
 ### China's industry
 
-- Industry is cut as the State Council's ministries cut it. Industry (`china-industry`), under Finance and economy, is industry as a whole. Under it are eight sectors: Chemicals (`china-industry-chemicals`); Coal (`china-industry-coal`); Defense industry (`china-industry-defense`); Electric power (`china-industry-power`); Iron and steel (`china-industry-steel`); Light industry and textiles (`china-industry-light`); Machine building (`china-industry-machines`); Oil (`china-industry-oil`).
-- The bombs and missiles stay under Nuclear weapons (`china-nuclear`), not Defense industry. Iron and steel includes the nonferrous metals. Oil includes natural gas. Building materials and forestry go to Industry.
-- Railways and transport (`china-transport`) stands beside Industry. It includes the air lines and civil aviation.
+- Industry is cut as the State Council's ministries cut it. Industry (`china-industry`), under China, is industry as a whole. Under it are seven sectors: Chemicals (`china-industry-chemicals`); Defense industry (`china-industry-defense`); Electric power (`china-industry-power`); Iron and steel (`china-industry-steel`); Light industry and textiles (`china-industry-light`); Machinery and tools (`china-industry-machines`); Oil (`china-industry-oil`). Coal (`china-coal`) stands beside Industry, under China.
+- The bombs and missiles stay under Nuclear weapons (`china-nuclear`), not Defense industry. Iron and steel includes the nonferrous metals. Oil includes natural gas. Building materials go to Industry; forests, timber and lumber to Forests, timber, lumber (`china-forests`). Water works and irrigation go to Irrigation (`china-agriculture-irrigation`); dams built for power to Electric power.
+- Railways and inland transport (`china-transport`) stands beside Industry. It includes the roads, the rivers and canals, the air lines and civil aviation. Coasting and seaborne transport go to Shipping (`china-shipping`).
 - The Third Front (`china-third-front`) stays under Finance and economy. It takes a sector in `also:` where one fits.
 - A sector goes in `also:` of an entry whose primary thread is elsewhere in China.
 - A body's sitting on a sector's report keeps the body's thread and takes the sector in `also:`. A sitting on the whole plan that names the sectors' targets takes `china-industry` in `also:`.
@@ -75,11 +75,12 @@ The general rule for choosing an entry's threads is `rules/content.md`, C4. Thes
 
 ### Country threads
 
-- `yugoslavia`, `italy` and `thailand` are country threads. The Holy See is not Italy and has no thread.
+- `yugoslavia`, `italy`, `thailand`, `britain`, `france`, `west-germany` and `turkey` are country threads. The Holy See is not Italy and has no thread. The Turkish coup is Turkey: 1960 coup (`turkey-1960-coup`).
+- Overseas Chinese (`overseas-chinese`) is a top-level thread. Communist parties abroad (`communist-parties-abroad`) is a top-level thread for the Communist parties of the noncommunist states; an entry on one is filed under its nation's thread, with the party thread in `also:`.
 - A passing mention of a country does not move an entry.
 - Brezhnev's receptions and visits with a foreign leader stay under Soviet Union: Leadership (`soviet-union-leadership`), with the visitor's country in `also:`.
 - A leg of a trip that is an event of its own stays under the trip.
-- Europe and the Alliance (`europe-and-the-alliance`) stays on an entry only where the entry has Alliance matter.
+- Europe and the Alliance (`europe-and-the-alliance`) is NATO and the other security arrangements with non-Bloc European states, multilateral or bilateral, formal or informal, actual or anticipated, to which the United States is a party. It stays on an entry only where the entry has that matter.
 - The drafting of a text about a country takes that country's thread.
 - `australia-new-zealand` is a top-level thread. The two countries share one thread.
 

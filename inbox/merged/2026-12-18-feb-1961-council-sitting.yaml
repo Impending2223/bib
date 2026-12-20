@@ -1,0 +1,31 @@
+patch: 2026-12-18-feb-1961-council-sitting
+by: 'Claude (Sonnet), job, Dec. 18, 2026 (b21-f-compare)'
+ops:
+  - add:
+      entry:
+        id: cal.1961-02-20.congo-15
+        when: Feb. 20–21
+        date: '1961-02-20'
+        place: nyc
+        thread: congo
+        also: [united-nations]
+        c: 'The Security Council meets on the Congo. Hammarskjöld informs it of the report of six Lumumba supporters executed at Bakwanga; Stevenson says the U.S. will support the Ceylon–Liberia–UAR draft of Feb. 17; the Council rejects the Soviet draft of Feb. 15 and adopts that draft, 9 to 0, France and the Soviet Union abstaining.'
+        n: 'Editorial Note, [FRUS 1961–63, XX, doc. 34](https://history.state.gov/historicaldocuments/frus1961-63v20/d34) (U.N. documents S/PV.941 and 942, not read). Made public: FRUS 1961–63, XX (1994). See [[cal.1961-02-21.congo]]. Names: Hammarskjöld, Stevenson. Check: the day and hour; the note puts the meetings on Feb. 20–21.'
+        tags: [name:hammarskjold-dag, name:stevenson-adlai-e, a:polity:ussr, a:polity:lk, a:polity:lr, a:polity:fr, a:polity:zr]
+      section: XV
+      after: cal.1961-02-20.congo-7
+  - edit:
+      id: cal.1961-02-20.congo-5
+      base: 0892b626
+      set:
+        part_of: cal.1961-02-20.congo-15
+  - edit:
+      id: cal.1961-02-20.congo-6
+      base: 4a6885a2
+      set:
+        part_of: cal.1961-02-20.congo-15
+  - edit:
+      id: cal.1961-02-20.congo-7
+      base: 47c30b4e
+      set:
+        part_of: cal.1961-02-20.congo-15

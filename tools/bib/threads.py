@@ -146,9 +146,10 @@ def under(lst, slug):
 
 def name_under(lst, slug, top):
     """A subthread's name after the thread whose page names it: "Split with Moscow: Polemic" under china-foreign."""
+    from . import build
     line = lst.thread_line(slug)
     line = line[:line.index(top)] if top in line else line
-    return ": ".join(store_plain(lst.threads()[s].get("s") or s) for s in reversed(line))
+    return ": ".join(build.thread_label(lst.threads()[s].get("s") or s) for s in reversed(line))
 
 
 def span(ents):
@@ -430,7 +431,7 @@ def _head(series, lst, slug, text_html, lo, hi, n, whole):
     kids = [s for s in have if lst.threads()[s].get("parent") == slug and s != slug]
     if kids and not whole:                  # a part: the subthreads' names; the list is on the thread's own page
         links.append("Subthreads: " + ", ".join(
-            f'<a href="{page_of(s)}.html">{esc(store_plain(lst.threads()[s].get("s") or s))}</a>' for s in kids))
+            f'<a href="{page_of(s)}.html">{esc(build.thread_label(lst.threads()[s].get("s") or s))}</a>' for s in kids))
     links.append('<a href="threads.html">All threads</a>')
     out.append(f'<p class="logic">{line} ' + ". ".join(links) + ".</p>")
     if whole:
