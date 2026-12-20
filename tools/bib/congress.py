@@ -465,7 +465,7 @@ def geo_files():
             for old in os.listdir(GEO_OUT):
                 if old.startswith(k + "-"):
                     os.remove(os.path.join(GEO_OUT, old))
-            open(path, "w", encoding="utf-8").write(txt)
+            store.atomic_write(path, txt)     # whole or not at all: a killed build leaves no part file
         out[k] = "geo/" + name
     _geo_src = out
     return out

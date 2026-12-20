@@ -83,12 +83,18 @@ def snapshot(data, where):
     return where
 
 
+CLOCK = [(re.compile(r"^\[\d\d:\d\d:\d\d\] ", re.M), "[hh:mm:ss] "), (re.compile(r"\bdone in \d+ s\b"), "done in N s")]
+
+
 def run(where, args, log):
     env = dict(os.environ, BIB_ROOT=where, PYTHONDONTWRITEBYTECODE="1")
     t = time.time()
     p = subprocess.run(["./bib", *args], cwd=where, env=env, capture_output=True, text=True)
+    out = p.stdout + p.stderr
+    for rx, rep in CLOCK:                # a long run's log lines: the time, a stage's seconds (cli.say)
+        out = rx.sub(rep, out)
     with open(log, "w", encoding="utf-8") as f:
-        f.write(p.stdout + p.stderr + f"exit {p.returncode}\n")
+        f.write(out + f"exit {p.returncode}\n")
     return p.returncode, time.time() - t
 
 

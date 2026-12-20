@@ -40,13 +40,19 @@ def fixture_copy(where):
     return str(where)
 
 
+# A long run's log lines (cli.say): the time first, a stage's seconds; neither is the data's.
+CLOCK = [(re.compile(r"^\[\d\d:\d\d:\d\d\] ", re.M), "[hh:mm:ss] "), (re.compile(r"\bdone in \d+ s\b"), "done in N s")]
+
+
 def bib(root, *args, env=None):
-    """`./bib ARGS` on the tree at root; its output (stdout, then stderr) with the root's path written <ROOT>, and
-    the exit status as a last line."""
+    """`./bib ARGS` on the tree at root; its output (stdout, then stderr) with the root's path written <ROOT>, the
+    log's times written as CLOCK has them, and the exit status as a last line."""
     e = dict(os.environ, BIB_ROOT=str(root), PYTHONDONTWRITEBYTECODE="1")
     e.update(env or {})
     p = subprocess.run([os.path.join(REPO, "bib"), *args], cwd=root, env=e, capture_output=True, text=True)
     out = p.stdout + (("\n--- stderr\n" + p.stderr) if p.stderr else "")
+    for rx, rep in CLOCK:
+        out = rx.sub(rep, out)
     return out.replace(str(root), "<ROOT>") + f"\n--- exit {p.returncode}\n"
 
 
