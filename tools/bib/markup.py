@@ -159,7 +159,23 @@ def italics(text):
     return ITAL_RE.findall(LINK_RE.sub(r"\1", text or ""))
 
 
+_TC = []
+
+
+def title_case_module():
+    """tools/cites/title_case.py, loaded once: the short words of a title in the Bluebook's case (its STYLE)."""
+    if not _TC:
+        import importlib.util
+        import os
+        p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "cites", "title_case.py")
+        sp = importlib.util.spec_from_file_location("title_case", p)
+        m = importlib.util.module_from_spec(sp)
+        sp.loader.exec_module(m)
+        _TC.append(m)
+    return _TC[0]
+
+
 def lower_from(t):
-    """FRUS headings in sentence case for 'from': 'Memorandum From Rusk to Kennedy' -> 'Memorandum from Rusk to Kennedy'."""
-    import re
-    return re.sub(r"(?<=\S )From\b", "from", t)
+    """A document's title with its short words in the Bluebook's case, rule 8(a) (tools/cites/title_case.py, its STYLE;
+    the owner, Dec. 19, 2026): 'Memorandum From Rusk to Kennedy' -> 'Memorandum from Rusk to Kennedy'."""
+    return title_case_module().title_case(t)

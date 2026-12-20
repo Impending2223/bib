@@ -84,6 +84,25 @@ def section_fix(lst, d):
     return ": no section holds that date"
 
 
+def title_case_left(d, path=""):
+    """[(field, word)]: each short word (title_case.SHORT) left capitalized inside a title, in any text field of an
+    entry or a card (never an id, an address, a tag, the claim map or a conflict's record) [title-case]."""
+    from .markup import title_case_module
+    tc = title_case_module()
+    out = []
+    if isinstance(d, dict):
+        for k, v in d.items():
+            if k in tc.SKIP_KEYS or k in ("src", "conflict"):
+                continue
+            out += title_case_left(v, f"{path}.{k}" if path else str(k))
+    elif isinstance(d, list):
+        for v in d:
+            out += title_case_left(v, path)
+    elif isinstance(d, str):
+        out += [(path, w) for _, w in tc.places(d)]
+    return out
+
+
 def entry_problems(series, lst, sec, e, idx=None, threads=None):
     """(level, message, rule) for one entry, as `run` holds every entry; tools/bib/patchcheck.py holds the entries a
     patch adds or edits to the same rules, by this function. The order of a section's dates is `run`'s alone."""
@@ -103,7 +122,10 @@ def entry_problems(series, lst, sec, e, idx=None, threads=None):
                 out.append((ERROR, f"[[{r}]] points to no entry{ref_fix(r, idx)}", "general"))
         if t and t.count("*") % 2:
             out.append((WARN, "odd number of '*': an italic span is not closed", "italics"))
-    is_thread = lst.kind == "calendar" and eid.startswith(f"{lst.key}.thread.")
+    for f, word in title_case_left(e):            # Bluebook 8(a): "from" in lower case inside a title
+        out.append((WARN, f"{f}: {word!r} inside a title, in lower case by the Bluebook's rule 8(a) "
+                          "(python3 -I tools/cites/title_case.py --write)", "title-case"))
+    is_thread =lst.kind == "calendar" and eid.startswith(f"{lst.key}.thread.")
     if not is_thread and not e.get("c") and not (e.get("s") and (e.get("r") or e.get("n"))):
         out.append((ERROR, "needs a 'c' line (or, for a person, 's' with 'r' or 'n')", "general"))
     # place tags that name nothing: a State's postal code, a polity of the register (placepages.py, STYLE 8)
@@ -351,6 +373,10 @@ def run(series, only=None):
     from . import works
     for level, where, msg in works.problems(series):
         add(ERROR if level == "error" else WARN, where, msg, "works")
+    for cid, card in series.works.cards.items():      # a card's title, as an entry's (title_case_left)
+        for f, word in title_case_left(card):
+            add(WARN, cid, f"works/{series.works.file_of.get(cid)}: {f}: {word!r} inside a title, in lower case by "
+                "the Bluebook's rule 8(a) (python3 -I tools/cites/title_case.py --write)", "title-case")
     # economic indicators (indicators/*.yaml)
     from . import indicators
     for where, msg in indicators.problems():

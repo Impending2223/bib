@@ -105,6 +105,8 @@ The run of cites. A semicolon within a run of cites. A period ends the run: befo
 
 A work is its card with its pinpoint after it: `[[w.gibbons-u-s-government-and]], II, 84–85`. Pinpoints in Bluebook's form ("123–25"; "45, 211"). A work cited for the event as a whole goes at the end of the run; the build orders the run.
 
+Titles. Inside a title the word "from" is written in lower case, as the Bluebook's rule 8(a) has it, unless it is the title's first word or follows a colon: "Telegram from the Embassy in Saigon to the Department of State", "Return from the Moon", a headline, ours in English included (the owner, Dec. 19, 2026; `tools/cites/title_case.py`; `./bib check` warns [title-case]).
+
 FRUS. A single document, linked whole: "[FRUS 1958–60, XIV, doc. 127](…)". Several documents in one cite, the numbers alone linked: "FRUS 1958–60, XII, docs. [297](…), [298](…)".
 
 Chinese-language citations (C24; the owner, Dec. 16, 2026):

@@ -27,7 +27,9 @@ STYLE:
     15–19"). The day's own date is not repeated (it shows in link previews and search).
  3. A ranged entry is filed under its first day; each later day of the range carries a muted
     "Continuing" line linking back to it, directly under the date and the New York Times.
- 4. Document line: author, title (linked to the text), source in grey. Author: a person where the
+ 4. Document line: author, title (linked to the text), source in grey. Every list's titles (APP, FRUS, the
+    recordings, the Bulletin) take "from" in lower case inside a title, by the Bluebook's rule 8(a) (the owner, Dec.
+    19, 2026; tools/cites/title_case.py); the daybook's files keep the titles as their sources print them. Author: a person where the
     sources name one, by surname, or by full name where another person in the FRUS volumes' lists (or
     a President) shares the surname ("Rusk"; "McGeorge Bundy", "John F. Kennedy"); an office or body
     where no person signed ("Embassy in France"); the rules are in tools/daybook/make_daybook.py. FRUS
@@ -404,7 +406,7 @@ def doc_html(x, ab):
         pp = ppp.match(x.get("url"))
         if pp:
             url, hint = pp["url"], f' title="{esc(pp["hover"])}"'
-    title = esc(lower_from(x["title"]) if x["src"] == "frus" else x["title"])
+    title = esc(lower_from(x["title"]))         # "from" in lower case inside a title (tools/cites/title_case.py)
     title = f'<a href="{esc(url)}"{hint}>{title}</a>' if url else title
     au = esc(x["author"]) if x.get("author") else ""
     if au and x["src"] == "frus" and SERIES is not None:

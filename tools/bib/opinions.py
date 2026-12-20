@@ -15,7 +15,8 @@ The record (notes/extensions/memos/ag-olc-opinions.md, the memo on what the Atto
 STYLE:
  1. A row a document, in the day's Documents block after FRUS and before the recordings: the signer by surname (in
     full, running order, where the surname is shared: "Robert F. Kennedy", "Ramsey Clark"), linked to his name entry
-    where one person fits (lives.person_named), his title as signed on hover; the title as printed, linked to the copy read at its
+    where one person fits (lives.person_named), his title as signed on hover; the title as printed ("from" in lower case inside it, by the Bluebook's rule 8(a):
+    tools/cites/title_case.py), linked to the copy read at its
     first page; the cite in grey ("42 Op. Att'y Gen. 69", the Bluebook's; "1 Op. O.L.C. Supp. 195", the form the
     Office's supplement prints for itself; the FRUS document), the full cite on hover; "to the President" in grey; then
     the holding on its own line, as an abstract (daybook STYLE 5).
@@ -111,7 +112,8 @@ def line_html(x, series=None):
             who = lives.person_named(series, x["by"])
             au = namelinks.a(series, who, au) if who else au
         au = f'<span class="au" title="{esc(x.get("by_title", ""))}">{au}</span> '
-    title = f'<a href="{esc(x["copy"])}" title="{esc(x.get("read", ""))}">{esc(x["title"])}</a>'
+    from .markup import lower_from          # "from" in lower case inside a title (tools/cites/title_case.py)
+    title = f'<a href="{esc(x["copy"])}" title="{esc(x.get("read", ""))}">{esc(lower_from(x["title"]))}</a>'
     bits = [f'<span class="src" title="{esc(KINDS[x["kind"]] + ": " + x["cite"])}">{esc(short_cite(x))}</span>']
     if x["kind"] == "state":
         bits.append('<span class="src">State</span>')
