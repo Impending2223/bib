@@ -230,3 +230,59 @@ def problems(series):
                         for lvl, msg in text_problems(tt):
                             out.append((lvl, e.get("id"), msg))
     return out
+
+
+# ---------------------------------------------------------------- cards in Chinese (STYLE 6)
+# 6. A card whose title is in pinyin gives its title in characters (`script`) and in English (`trans`, or the old
+#    forms: a translation in parentheses in the title, "Translation of the title:" in its note), and each author and
+#    editor in characters after the pinyin (C24 [748a]; the owner, Dec. 20, 2026: "a flag for CJK citations that
+#    don't accord with our threefold transliteration-CJK-translation mandate"). A warning, card by card: the
+#    characters come from a source that prints them (works.py, the `script` field), never from the pinyin. A title is
+#    pinyin when nearly every word of it splits into pinyin syllables; Japanese and Korean titles are not tested.
+
+_INI = "b p m f d t n l g k h j q x zh ch sh r z c s y w".split()
+_FIN = ("a o e i u v ai ei ao ou an en ang eng ong er ia ie iao iu ian in iang ing iong ua uo uai ui uan un uang ue "
+        "ve uen").split()
+SYLLABLES = set(_FIN) | {i + f for i in _INI for f in _FIN} | {"lü", "nü", "lüe", "nüe", "lv", "nv"}
+
+
+def _syllables(w, memo=None):
+    w = w.lower()
+    memo = {} if memo is None else memo
+    if not w:
+        return True
+    if w in memo:
+        return memo[w]
+    ok = any(w[:k] in SYLLABLES and _syllables(w[k:].lstrip("'’"), memo) for k in range(min(6, len(w)), 0, -1))
+    memo[w] = ok
+    return ok
+
+
+def is_pinyin(text, least=2):
+    """True where the words of text (numbers and abbreviations aside) are pinyin, nearly all of them (STYLE 6)."""
+    words = [w for w in re.findall(r"[A-Za-züÜ'’]+", text or "") if len(w) > 1 or w.lower() in "aeo"]
+    words = [w.strip("'’") for w in words if w not in ("No", "Vol", "vol", "eds", "ed")]
+    if len(words) < least:
+        return False
+    good = sum(1 for w in words if w and all(_syllables(p) for p in w.split("-") if p))
+    return good >= max(least, round(0.85 * len(words)))
+
+
+def pinyin_card_problems(series):
+    """[(card id, message)] for each card in pinyin short of the three parts (STYLE 6)."""
+    out = []
+    for cid, c in series.works.cards.items():
+        title = str(c.get("title") or "")
+        main = title.split(" (")[0]
+        if CJK.search(title) or not is_pinyin(main, 2):
+            continue
+        if not CJK.search(str(c.get("script") or "")):
+            out.append((cid, "a title in pinyin without its characters (`script`, from a source that prints them)"))
+        if not c.get("trans") and " (" not in title and "Translation of the title" not in str(c.get("n") or ""):
+            out.append((cid, "a title in pinyin without its English (`trans`)"))
+        for role in ("author", "editor"):
+            for a in c.get(role) or []:
+                a = str(a)
+                if not CJK.search(a) and is_pinyin(a, 2) and len(a.split()) <= 3:
+                    out.append((cid, f"{role} {a!r} without characters, after the pinyin"))
+    return out
