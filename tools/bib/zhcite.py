@@ -175,6 +175,11 @@ def text_problems(text):
         out.append(("warn", "a Chinese title glossed in 《》 or 〈〉 after a quoted title: '\"pinyin\" 字 (\"English\")' "
                             "(C23; python3 tools/works/zh_cites.py --write, or by hand where it cannot)"))
     for m, key in items(text):
+        before = text[m.start() - 1:m.start()] if m.start() else ""
+        if before and (before.isalnum() or before in ":,"):
+            out.append(("error", f"a quotation inside an item's title in double marks, so that only \"{m.group('py')}\" "
+                                 "reads as the title: single marks inside it, in the English too (C24; the owner, "
+                                 "Dec. 20, 2026)"))
         if not m.group("tr"):
             out.append(("warn", f"no English for the item \"{m.group('py')}\": a reader adds it"))
     return out
