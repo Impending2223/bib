@@ -51,7 +51,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R18a | C11 [41d2] |
 | R19, R57 | C12 [7e7d] |
 | R20, R21 | C13 [0e49], C20 [97c4]; `notes/guide/reading.md`, "People rows" |
-| R19a | C14 [6b5b] |
+| R19a | C14 [684f] |
 | R25, R25a, R25c | C15 [7eb5]; `notes/guide/reading.md`, "Times and the day's order" |
 | R19b | C16 [2a6e] |
 | R22 | C17 [86e1] |
