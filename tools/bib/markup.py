@@ -90,7 +90,8 @@ def _at(text):
 # through the page number ... I want the CKXX hyperlinks to match the NYT hyperlinks"): a paper's card cited with its
 # linked date and page ('[[w.cankao-xiaoxi]], [Jan. 13, 1960, 3](https://…)') prints as one link to the page's copy,
 # the paper's long or short form, the date and the page; the card keeps the citation in the Works pages.
-WHOLE_LINK = ("w.cankao-xiaoxi",)
+# The *Renmin ribao* too (the owner, Dec. 19, 2026: "please go make the RMRB links cover the whole citation too").
+WHOLE_LINK = ("w.cankao-xiaoxi", "w.renmin-ribao")
 WHOLE_RE = re.compile(r"\[\[(" + "|".join(re.escape(c) for c in WHOLE_LINK) + r")(?:\|([^\]]*))?\]\], \[([^\]]+)\]\((https?://[^)\s]+)\)")
 
 

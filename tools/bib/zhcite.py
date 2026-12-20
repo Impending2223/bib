@@ -29,7 +29,7 @@ STYLE
    notes/cjk/zh-cites-for-reader.tsv), never translated by eye in a script.
 5. The page prints the pinyin title in italics, without its quotation marks (`italic`, from page_form): '*Wujiang
    zuida de xiantan datong* 乌江最大的险滩打通 ("The biggest rapids of the Wu River are cleared")', short
-   '*Wujiang zuida de xiantan datong*,'. The *Cankao xiaoxi*'s paper, date and page print as one link to the page's
+   '*Wujiang zuida de xiantan datong*,'. Either paper's name, date and page print as one link to the page's
    copy (markup.py, WHOLE LINK).
 """
 import re
