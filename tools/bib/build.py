@@ -83,6 +83,8 @@ def entry_subject(lst, e):
         return f"{e['when']} ({thread_name(lst, e['thread'])})"
     if lst.kind == "calendar" and e.get("parent") and e["id"].startswith(f"{lst.key}.thread."):
         return thread_name(lst, e["id"].split(".", 2)[2])   # a subthread in the index by its full name
+    if lst.kind == "calendar" and e["id"].startswith(f"{lst.key}.thread.") and e.get("s"):
+        return thread_label(e["s"])                        # a top-level thread, without the stored 'U.S.: '
     return e.get("s")
 
 
