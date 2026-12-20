@@ -217,7 +217,7 @@ def test_places_line(series, cal, register):
     ent = next(e for _, e in cal.entries() if "when" in e and e.get("place") == "peking")
     got = pp.line(ent, series)
     assert got.startswith('Places: <a href="places-peking.html">Peking</a>')         # the smallest tier first
-    assert got.endswith('<a href="places-prc.html">Mainland</a>.')              # the line's name (LINE_NAME)
+    assert got.endswith('<a href="places-prc.html">Mainland China</a>.')              # the line's name (LINE_NAME)
     assert pp.line(E(id="cal.nowhere"), series) == ""             # an entry it does not know: none
     assert pp.line(ent, None) == "" or pp.line(ent, None) == got   # no series, no build: none (or the build's)
 

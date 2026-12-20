@@ -159,7 +159,7 @@ def test_syria_under_egypt_for_the_union(small):
 
 
 def test_line_names():
-    assert pp.LINE_NAME[("nation", "prc")] == "Mainland" and pp.LINE_NAME[("nation", "roc")] == "Taiwan"
+    assert pp.LINE_NAME[("nation", "prc")] == "Mainland China" and pp.LINE_NAME[("nation", "roc")] == "Taiwan"
     assert pp.LINE_NAME[("nation", "uar")] == "Egypt"
 
 
