@@ -170,6 +170,10 @@ The order in every batch follows one rule. The record and the chronologies come 
 - Stage 2, histories and studies, readers 62 to 130: The Crisis Years: Kennedy and Khrushchev, (62 to 74); Р. Г. Пихоя СОВЕТСКИЙ СОЮЗ. история власти (75 to 84); The Sword and the Shield: The Mitrokhin (85 to 95); The World Was Going Our Way: The KGB and the (96 to 106); Khrushchev's Cold War: The Inside Story of an [remainder] (107 to 112); A Failed Empire: The Soviet Union in the Cold (113 to 119); To Run the World: The Kremlin's Cold War Bid (120 to 130).
 - Stage 3, lives, memoirs and diaries, readers 131 to 215: Khrushchev Remembers: The Last Testament (131 to 141); In Confidence: Moscow's Ambassador to [remainder] (142 to 150); Dobrynin, Sugubo doveritel'no: Posol v (151 to 153); Khrushchev, Vremya. Lyudi. Vlast' (154 to 193); Khrushchev: The Man and His Era (194 to 200); Serov, Zapiski iz chemodana: Tainye dnevniki (201 to 209); Brezhnev: The Making of a Statesman [remainder] (210 to 215).
 
+#### To procure (the owner's)
+
+The Radio Free Europe research reports, *Background Reports* (card `w.rfe-background-reports`; the Open Society Archives, Budapest, fonds HU OSA 300): filed by country, the Soviet Union and the Soviet bloc as a whole here, Czechoslovakia in A8, and the other bloc countries in A9 once that batch has a section. The collection's page (osaarchivum.org) answers and says its catalogue is open without registration. The catalogue (catalog.archivum.org) gave an error page to every address tried this session, and the old catalogue address (catalog.osaarchivum.org) gave 403, so no report was reached and none is on hand. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
+
 ### A2. The Sino-Soviet split
 
 - 13 works, 13 files, 5,175 pages in the files (4,942 to read), 72 readers. The Sino-Soviet works the calendar names behind To check but has not read, with the scholarship the owner put ahead of some nianpu (queue item 12, 4i.3); Zhang's two books on the economic cold war and Chinese economic aid, Zagoria on Moscow, Peking and Hanoi, and issue 16 of the Wilson Center's Cold War International History Project Bulletin (its first page, read Nov. 27, lists documents on Mao and Stalin, the Geneva conference of 1954, Mongolia and North Korea in 1956; most are of the 1950s). It would add 1960 to 1969; threads china-moscow-1960, china-moscow, china-polemic, china-border-war, china-foreign.
@@ -207,10 +211,20 @@ The order in every batch follows one rule. The record and the chronologies come 
 - Stage 3, histories and studies, readers 68 to 198: India's China War (68 to 75); The Chinese Calculus of Deterrence: India and [remainder] (76 to 80); 1949-1989年的中国_曲折发展的岁月 -- 丛进 -- 1989 -- 河南人民出版社 (81 to 90); Friends and Enemies: The United States, [remainder] (91 to 96); Yuan Yue Kang Mei Shilu (97 to 100); Zhongguo Gong Chan Dang Zhi Zheng Si Shi (101 to 110); Xin Zhongguo Liu Ci Fan Qinlue Zhanzheng Shilu (111 to 115); Zhongguo mimi da fabing: Yuan Yue kang Mei (116 to 120); Zhong-Yin bianjing ziwei fanji zuozhan shi (121 to 125); Zhonghua renmin gongheguo fengyun shilu, 2 (126 to 147); Mao's China and the Cold War [remainder] (148 to 153); 中国共产党重大史实考证 (第一-四卷) -- 汤应武主编;许广亮副主编 -- Di 1 (154 to 164); Negotiating with the Enemy: US–China Talks (165 to 170); 第5卷. 歷史的變局: 從挽救危機到反修防修, 1962-1965 - 錢庠理 (171 to 176); 中国人民解放军军史 第五卷 (《中国人民解放军军史》编写组) (177 to 182); 中国人民解放军军史 第六卷 (《中国人民解放军军史》编写组) (183 to 189); Spying for the People: Mao’s Secret Agents, (190 to 193); 困守与反攻 : 冷战中的台湾选择 -- 林孝庭 (歷史), 1971- 文字作者 -- (194 to 198).
 - Stage 4, lives, memoirs and diaries, readers 199 to 201: 中美会谈九年回顾 -- 王炳南著 -- 1985 -- 北京_世界知识出版社 (199 to 201).
 
+Read beside these, online: *Hongqi* (*Red Flag*), the Central Committee's journal, at bannedthought.net (China/Magazines/Hongqi/; card `w.hongqi`), issues from 1958 to 1976 (1968 has five, 1969 twelve), scans with no text layer (tested: no. 1 of 1962). It is the source itself, where *Peking Review* is its translation, and is read whole, issue by issue, as a queue item of its own ("*Hongqi* from Jan. 1960"; the owner, Dec. 19, 2026); this batch's readers cite it by date where they meet it. The State Council's *Gazette* (card `w.zhonghua-renmin-gongheguo-guowuyuan`), 1954 to 1966, on Wikimedia Commons (one category a year, each PDF one issue; the years are uneven, 1954 listing 3 files and 1966 listing 5). It is filed here and not in A5 because it is the State's gazette of decrees, appointments and treaties on every subject, and the PRC's laws and regulations of 1960 to 1963 are in this batch. The Drive's copy of the Gazette for 1960 is one row of 12 files, and that row is in this batch.
+
+#### To procure (the owner's)
+
+*Asian Survey*'s yearly review of China (each January or February from 1961, "China in 1966" and so on): the University of California Press site gives 403 and JSTOR a script check this session, so none was reached. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
+
 ### A8. Czechoslovakia in 1968 (the Prague Spring)
 
 - 3 works, 3 files, 1,363 pages in the files (1,363 to read), 18 readers. Three works on Czechoslovakia in 1968: the Russian documents on the Prague Spring and the crisis of 1968, Williams, and the Czech documents edited by Navratil and Bencik. The Romanian, Albanian, Hungarian, Stasi and Russian archive sets that stood here were read in Batch 17 (Nov. 20, 2026) and are out. It would add 1965 to 1968; threads soviet-union-czechoslovakia, comecon, china-foreign, vietnam-hanoi, europe-and-the-alliance.
 - Stage 1, the record (documents, hearings, reports, periodicals), readers 1 to 3: „Пражская весна“ и международный кризис 1968 (1 to 3).
+
+#### To procure (the owner's)
+
+The Czechoslovak reports of Radio Free Europe's *Background Reports* (card `w.rfe-background-reports`; see A1 for the collection and why none was reached). The list is put to the owner when this batch is called, and nothing in this batch waits on it.
 - Stage 2, histories and studies, readers 4 to 18: The Prague Spring and Its Aftermath: (4 to 8); Jaromir Navratíl (editor): Antonín Benčík (9 to 18).
 
 ### V1. Vietnam: Hanoi, the Front and Saigon (the Vietnamese sides)
@@ -220,6 +234,10 @@ The order in every batch follows one rule. The record and the chronologies come 
 - Stage 2, the record (documents, hearings, reports, periodicals), readers 3 to 52: Lich su khang chien chong My [remainder] (3 to 25); Van kien Dang toan tap [remainder] (26 to 52).
 - Stage 3, histories and studies, readers 53 to 171: South Vietnam: Nation Under Stress (53 to 56); Viet Cong: The Organization and Techniques of (57 to 65); The Viet-Cong Strategy of Terror (66); South Vietnam; a political history, 1954-1970 (67 to 69); Politics in War: The Bases of Political (70 to 74); War by Other Means: National Liberation and (75 to 79); Lịch sử Quân đội Nhân dân Việt Nam, vol. I (80 to 85); Lịch sử Quân đội Nhân dân Việt Nam, vol. II (86 to 94); The Soviet Union and the Vietnam War [remainder] (95 to 99); Vietnamese Communists' Relations with China [remainder] (100 to 103); China and the Vietnam Wars, 1950–1975 [remainder] (104 to 107); Military History Institute of Vietnam, [remainder] (108 to 114); Ilya V. Gaiduk, Confronting Vietnam: Soviet (115 to 119); Cold War Mandarin: Ngo Dinh Diem and the (120 to 123); Vietnam's Forgotten Army: Heroism and (124 to 129); Hanoi's War: An International History of the [remainder] (130 to 135); Hanoi's Road to the Vietnam War, 1954–1965 [remainder] (136 to 138); Voices from the Second Republic of South (139 to 141); Vietnam's Communist Revolution: The Power and (142 to 148); The Republic of Vietnam 1955–1975: Vietnamese (149 to 152); Drawn Swords in a Distant Land: South (153 to 159); The History of South Vietnam: the Quest for (160 to 162); Building a Republican Nation in Vietnam, (163 to 166); Republican Vietnam, 1963–1975: War, Society, (167 to 171).
 - Stage 4, lives, memoirs and diaries, readers 172 to 211: Twenty Years and Twenty Days: How and Why the (172 to 175); Our Endless War: Inside Vietnam (176 to 180); Hoàng Linh Đỗ Mậu, Việt Nam: Máu Lửa Quê (181 to 186); In the jaws of history -- Diem, Bui, Bui, (187 to 192); Những ngày chưa quên (1954-1963) -- Đoàn Thêm (193 to 195); The Twenty-Five Year Century: A South (196 to 202); Hồi ký chính trị 1965-1975 đại tá Phạm Bá Hoa (203 to 205); Nguyen Cao Ky with Marvin J. Wolf, Buddha's (206 to 211).
+
+#### To procure (the owner's)
+
+*Asian Survey*'s yearly reviews of Vietnam ("Vietnam in 1964" and so on) and of the countries that have no batch in this plan yet: Laos, Cambodia, Thailand, Malaysia, Singapore, Indonesia and the Philippines. Those belong to batch S1 (Southeast Asia outside Vietnam, proposed Dec. 1), which has no section here, so they stand here until it has one. The review of each country goes to the batch of that country: China to A6; Japan, Korea, India, Pakistan and the rest of South Asia to W7. The University of California Press site gives 403 and JSTOR a script check this session, so none was reached. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
 
 ### V2. Vietnam: American war histories, memoirs and intelligence
 
@@ -329,12 +347,24 @@ The order in every batch follows one rule. The record and the chronologies come 
 - Stage 1, histories and studies, readers 1 to 29: Never Had It So Good: A History of Britain (1 to 14); White Heat: A History of Britain in the (15 to 29).
 - Stage 2, lives, memoirs and diaries, readers 30 to 112: The Labour Government, 1964–1970: A Personal (30 to 42); The Cecil King Diary 1965–1970 (43 to 45); The Diaries of a Cabinet Minister, vol. 1: (46 to 51); The Diaries of a Cabinet Minister, vol. 2: (52 to 57); The Diaries of a Cabinet Minister, vol. 3: (58 to 64); The Castle Diaries 1964–70 (65 to 70); Out of the Wilderness: Diaries 1963–67 (71 to 75); Office Without Power: Diaries 1968–72 (76 to 79); Harold Wilson (80 to 92); Wilson: The Authorised Life of Lord Wilson of (93 to 102); Years of Hope: Diaries, Letters and Papers (103 to 106); The Macmillan Diaries: Prime Minister and [remainder] (107 to 112).
 
+Read beside these, online: Hansard, both Houses, to 2005, on the historic site (api.parliament.uk/historic-hansard). The current site, hansard.parliament.uk, refuses this session, so it is not used. Macmillan's diaries and the three volumes of Crossman's diaries are on the Drive and are rows above.
+
+#### To procure (the owner's)
+
+The Cabinet's conclusions (CAB 128, at The National Archives) are not reached: that site turns this session away with a script check, so the owner would download them. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
+
 ### W2. France
 
 - 11 works, 22 files, 15,368 pages in the files (15,368 to read), 134 readers. de Gaulle's letters and notes, Peyrefitte, Viansson-Ponte and the Documents diplomatiques francais; queue item 21 holds the French pilot. It would add 1960 to 1969; threads europe-and-the-alliance-france, european-community, economy-franc.
 - Stage 1, the record (documents, hearings, reports, periodicals), readers 1 to 84: DDF (1 to 55); Discours et messages, vol. 4: Pour l'effort, (56 to 59); de Gaulle, Lettres, notes et carnets, Tome 8: (60 to 62); de Gaulle, Lettres, notes et carnets, Tome (63 to 67); de Gaulle, Lettres, notes et carnets, Tome 9: (68 to 70); de Gaulle, Lettres, notes et carnets, Tome (71 to 75); de Gaulle, Lettres, notes et carnets, Tome (76 to 80); de Gaulle, Lettres, notes et carnets, Tome (81 to 84).
 - Stage 2, histories and studies, readers 85 to 104: Viansson-Ponte, Histoire de la Republique (85 to 104).
 - Stage 3, lives, memoirs and diaries, readers 105 to 134: Mémoires d'espoir (105 to 112); C'était de Gaulle (113 to 134).
+
+Read beside these, on the Drive: the *Documents diplomatiques français* volumes, already in Stage 1 above (DDF (1 to 55)).
+
+#### To procure (the owner's)
+
+*L'Année politique, économique, sociale et diplomatique en France*, the annual chronicle of each year (no card yet, and no copy the series has found); the *Journal officiel*, the debates of the Assemblée nationale (the periodicals note says they are free online; the Assemblée's main site answers, but its archive site, archives.assemblee-nationale.fr, does not, and Légifrance refuses, 403); and *Le Monde* (card `w.le-monde`; its archive refuses this session, 402). The list is put to the owner when this batch is called, and nothing in this batch waits on it.
 
 ### W3. Berlin, Germany and Western Europe
 
@@ -344,11 +374,25 @@ The order in every batch follows one rule. The record and the chronologies come 
 - Stage 3, histories and studies, readers 99 to 130: Adenauer and Kennedy: A Study in (99 to 101); A Constructed Peace: The Making of the (102 to 108); Driving the Soviets up the Wall: Soviet–East (109 to 114); Lyndon Johnson and Europe: In the Shadow of [remainder] (115 to 120); Berlin 1961: Kennedy, Khrushchev, and the (121 to 130).
 - Stage 4, lives, memoirs and diaries, readers 131 to 142: Adenauer Bd: 2: Der Staatsmann : 1952 - 1967 (131 to 142).
 
+Read beside these, online (each address tried Dec. 20):
+- The Bundestag's verbatim record, the *Stenographische Berichte*, at dserver.bundestag.de, one PDF a sitting with a text layer (btp/03/03100.pdf, 04/04100.pdf and 05/05100.pdf all answer). The card `w.bundestag-stenographische-berichte-4-wahlperiode` covers the fourth term, 1961 to 1965. The third term, 1957 to 1961, and the fifth, 1965 to 1969, are at the same site and have no card.
+- The Federal Cabinet's minutes, the *Kabinettsprotokolle* (card `w.kabinettsprotokolle` and a card a year, `-1960` to `-1969`). The series has read sittings of 1962 and 1963 from them (the runs kabinett-1962, kabinett-1963 and german-cabinet-1963), so they are on hand. The edition's front page is a script page that a plain fetch cannot read. The list of a year's sittings, with each sitting's id and date, comes from `https://kapro-api.bundesarchiv.de/exist/apps/kabinettsprotokolle-API/api/minutes?volume=vol_15_1962&range=60&page=1` (the volumes `vol_13_1960` to `vol_22_1969` all answer), and a sitting is the PDF `https://kabinettsprotokolle.bundesarchiv.de/resources/pdf/<id>.pdf`, minutes and notes on a text layer. The sources/access.yaml entry for it (partial, "API not found") is out of date.
+- The Italian Chamber's *Atti parlamentari*, the Discussioni (the verbatim sittings): legislature.camera.it/_dati/leg03/lavori/stenografici/sedNNNN/sedNNNN.pdf, and the same with leg04 and leg05 (the third legislature, 1958 to 1963; the fourth, 1963 to 1968; the fifth from 1968). A PDF a sitting with a text layer; no card. Italy has no batch of its own, and W3 is Western Europe, so it stands here.
+- *Der Spiegel*'s year pages (spiegel.de/spiegel/print/index-1962.html and the issue pages) answer, but the page a plain fetch gets lists no 1962 articles, and no article of the 1960s was reached. So it is not on hand until one article is read; it is filed here (card `w.der-spiegel`), with the German press and not with P1, which holds the books on the press, CQ Weekly and the American magazines. Read on the Drive, already in Stage 2 above: the AAPD.
+
+#### To procure (the owner's)
+
+*Das Parlament*, the weekly of the Bundestag's debates, from the Federal Agency for Civic Education (no copy tested); *Europa-Archiv*, the German foreign-policy documents, twice a month (no copy tested); *Archiv der Gegenwart*, the German twin of Keesing's, which the access file marks dead-end (the owner's ruling 64 on Keesing's applies); the Istituto Cattaneo's political yearbook for Italy, from about 1963 (no card, no copy tested); and the Italian Senate's *Atti parlamentari* (senato.it gives a script check this session). The *Documenti diplomatici italiani* are not listed: the published volumes end in 1953 (the Italian Wikipedia page on the series), so none reaches the 1960s. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
+
 ### W4. Cuba, the missile crisis and Latin America
 
 - 14 works, 15 files, 6,386 pages in the files (6,119 to read), 89 readers. Cuba, the missile crisis and Latin America, with the Mikoyan, Plokhy and Hershberg books moved here from A1, Jones on the Bay of Pigs and Wyden. Read after A1. The missile crisis and Bay of Pigs have heavy coverage, the rest less. It would add 1960 to 1969; threads cuba, cuba-bay-of-pigs, missile-crisis, latin-america, latin-america-dominican-republic.
 - Stage 1, the record (documents, hearings, reports, periodicals), readers 1 to 3: CIA Documents on the Cuban Missle Crisis of (1 to 3).
 - Stage 2, histories and studies, readers 4 to 89: Eisenhower and Latin America: The Foreign (4 to 7); Cuba on the brink : Castro, the missile (8 to 15); "One Hell of a Gamble": Khrushchev, Castro, [remainder] (16 to 20); Bay of Pigs Declassified: The Secret CIA (21 to 26); G. Pope Atkins - The Dominican Republic and (27 to 31); The Most Dangerous Area in the World: John F. (32 to 35); The Castro Obsession: U.S. Covert Operations (36 to 40); The Bay of Pigs [remainder] (41 to 44); That Infernal Little Cuban Republic: The (45 to 55); The Soviet Cuban Missile Crisis: Castro, (56 to 64); Back Channel to Cuba: The Hidden History of (65 to 72); New Russian Evidence on Soviet-Cuban (73); Nuclear Folly: A History of the Cuban Missile (74 to 89).
+
+#### To procure (the owner's)
+
+*Hispanic American Report* (Stanford, monthly to 1964) and *Latin America* (London, weekly from 1967): no copy the series can reach. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
 
 ### W5. Africa
 
@@ -356,11 +400,19 @@ The order in every batch follows one rule. The record and the chronologies come 
 - Stage 1, the record (documents, hearings, reports, periodicals), readers 1 to 7: сост.: Антошин А. В. и др. : редкол.: С. В. (1 to 7).
 - Stage 2, histories and studies, readers 8 to 60: Crisis in the Congo: A United Nations Force (8 to 11); Africa independent;: A survey of political (12 to 16); American Foreign Policy in the Congo, (17 to 23); The Congo Cables: The Cold War in Africa—From (24 to 31); JFK: Ordeal in Africa (32 to 37); Cold War and Black Liberation: The United (38 to 42); A Diplomatic Revolution: Algeria's Fight for (43 to 49); Betting on the Africans: John F. Kennedy's (50 to 55); Death in the Congo: Murdering Patrice Lumumba (56 to 60).
 
+#### To procure (the owner's)
+
+*Africa Research Bulletin* (Exeter, monthly from 1964; each item is sourced to a named paper or broadcast) and *Africa Report*: no copy the series can reach. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
+
 ### W6. The Middle East
 
 - 9 works, 14 files, 6,072 pages in the files (6,072 to read), 86 readers. The Middle East, 374 calendar entries, 98 of them in 1967; queue item 17 holds Pollack. The four Johnson Library papers on the attack on the Liberty are here. It would add 1960 to 1969; threads middle-east, middle-east-six-day-war, middle-east-yemen, middle-east-iran-oil.
 - Stage 1, the record (documents, hearings, reports, periodicals), readers 1 to 6: Johnson Library papers on the attack on the (1); Naumkin, Blizhnevostochnyi konflikt (2 to 6).
 - Stage 2, histories and studies, readers 7 to 86: The Turkish Revolution, 1960–1961: Aspects of (7 to 9); The Other Arab-Israeli Conflict: Making (10 to 25); The Eagle and the Lion: The Tragedy of (26 to 33); Peace Process: American Diplomacy and the (34 to 41); Arabs at War: Military Effectiveness, (42 to 74); Support Any Friend: Kennedy's Middle East and (75 to 80); Nasser's Gamble: How Intervention in Yemen (81 to 86).
+
+#### To procure (the owner's)
+
+*Middle East Record* (Tel Aviv; the volumes for 1960, 1961 and 1967 to 1970 are to be checked) and the quarterly chronology of the *Middle East Journal*: no copy the series can reach. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
 
 ### W7. Korea, Japan and South Asia
 
@@ -369,12 +421,26 @@ The order in every batch follows one rule. The record and the chronologies come 
 - Stage 2, histories and studies, readers 36 to 70: Protest in Tokyo: The Security Treaty Crisis (36 to 42); Pyongyang Between Peking and Moscow: North [remainder] (43 to 46); Kim Il Sung in the Khrushchev Era: (47 to 52); Nation Building in South Korea: Koreans, (53 to 57); The Park Chung Hee Era: The Transformation of (58 to 70).
 - Stage 3, lives, memoirs and diaries, readers 71 to 80: Ambassador's Journal: A Personal Account of (71 to 80).
 
+Read beside these, online: the Japanese Diet's minutes, the *Kokkai kaigiroku* of the National Diet Library (kokkai.ndl.go.jp; the meeting list answers, tried Dec. 20 for June 1960 and it gave 49 records; no card): every sitting of both Houses and of their committees since 1947, in full text.
+
+#### To procure (the owner's)
+
+For Japan: the Foreign Ministry's *Diplomatic Bluebook* (*Waga gaikō no kinkyō*; the Ministry's site refuses this session, and the National Diet Library's digital collections answer but their holdings are not tested); the *Asahi nenkan*, by subscription; and *Japan Quarterly*. For India: the Lok Sabha's and the Rajya Sabha's debates (the Parliament's library does not answer this session); the Ministry of External Affairs' monthly *Foreign Affairs Record*; the *Economic Weekly* (to 1965) and the *Economic and Political Weekly* (from 1966); Nehru's fortnightly *Letters to Chief Ministers* (to 1964); the *Selected Works of Jawaharlal Nehru*, second series (card `w.selected-works-of-jawaharlal`; whether it reaches 1964 is to be checked); and *Asian Recorder*. For both countries and Korea: *Asian Survey*'s yearly reviews ("Japan in 1964", "India in 1962", "Korea in 1961" and so on), which go to this batch by country, as the other countries' go to A6 and V1; the University of California Press site gives 403 and JSTOR a script check this session. The list is put to the owner when this batch is called, and nothing in this batch waits on it.
+
 ### P1. The press and the periodicals (read by date)
 
 - 10 works, 10 files, 2,665 pages in the files (2,665 to read), 37 readers. The press and the periodicals: books on the press, the five Newsweek issues of January 1968 and one New Yorker. Periodicals are read by date, one reader to about 150 pages. Keesing's has its own batch, K1, the State Department Bulletin is in F1, Freedom of Communications is in U2, and the New York Times folders belong to the Times reading already under way. It would add 1960, 1963 to 1964 and 1968; threads press-and-broadcasting, elections-1968.
 - Stage 1, the record (documents, hearings, reports, periodicals), readers 1 to 6: The New Yorker 1960-11-05: Vol 36 Iss 38 -- (1 to 2); Newsweek 1968-01-01 (3); Newsweek 1968-01-08 (3); Newsweek 1968-01-15 (4); Newsweek 1968-01-22 (5); Newsweek 1968-01-29 (6).
 - Stage 2, histories and studies, readers 7 to 31: The Powers That Be (7 to 18); The Place to Be: Washington, CBS, and the (19 to 25); Heather Hendershot - When the News Broke: (26 to 31).
 - Stage 3, lives, memoirs and diaries, readers 32 to 37: Confessions of a muckraker : the inside story (32 to 37).
+
+### P2. Daily translations and bulletins (proposed Dec. 17; read by date, beside P1)
+
+This batch is proposed in `notes/proposals/drive-additions-2026-12-17.md` and is in the Drive reading plan's data file (`drive-reading-plan.tsv`, 96 rows) but not in the table above, which was last counted before it. It holds two things from the Drive, each read by date, as P1 is: 76 rows of the *FBIS Daily Report* (81 ZIPs, 1960 to 1962; card `w.fbis-daily-report`), each ZIP a few days' issues in page texts (46 to 962 page files a ZIP), eight of the 1961 ones the supplement on the 22d Congress of the CPSU; and 20 daily issues of the CIA's *Central Intelligence Bulletin* of January 1960 (20 rows, one PDF each; no card yet). It would add the foreign governments' public word by the day (Hanoi, Peking, Moscow and others) for 1960 to 1962.
+
+#### To procure (the owner's)
+
+The *FBIS Daily Report* volumes that are not on the Drive: single volumes are on HathiTrust, which gives 403 this session, and on Google Books, whose search feed answers but whose full-view downloads are not tested (the API gave 429); the full run is by subscription from Readex. The BBC's *Summary of World Broadcasts*: no copy found by the series. The other issues of the *Central Intelligence Bulletin*, which the CIA's reading room may hold (not tested). The list is put to the owner when this batch is called, and nothing in this batch waits on it.
 
 ### O1. Oral histories (JFK and RFK libraries)
 
