@@ -22,7 +22,7 @@ STYLE
 3. Never inside a title, so left as written: the first word of the text; a word after a colon (a subtitle, or a
    field's key); after an opening quotation mark, italic mark, bracket or parenthesis, with no space between (the
    opening of a quotation or of an italic title: '"From Coast to Coast"', '*From Yale to Jail*', "[From the Diary
-   ..."); after a semicolon, a dash, a slash or a cut mark ("{1}"); after the end of a sentence (". From", '." From',
+   ..."); after a semicolon, a slash or a cut mark (an em dash is not a colon: after it the word is mid-title, the owner, Dec. 19) ("{1}"); after the end of a sentence (". From", '." From',
    "? From"). These are the places a title or a sentence begins, so a quotation of a sentence that opens with "From",
    and a sentence of the note's own, keep the capital.
 4. Only the capitalized form ("From") is changed; a word in capitals throughout ("FROM") is left as printed.
@@ -64,8 +64,8 @@ def _mid(t, i):
         return False
     ch = t[j - 1]
     if j == i:                                   # joined to what stands before it
-        return ch in "-\u2010" and j >= 2 and _word_char(t[j - 2])
-    if _word_char(ch) or ch in ",)]":
+        return ch in "-\u2010\u2014" and j >= 2 and _word_char(t[j - 2])
+    if _word_char(ch) or ch in ",)]\u2014":
         return True
     if ch in CLOSERS:                            # a closing quotation or italic mark: after a word, or after a sentence
         k = j - 1

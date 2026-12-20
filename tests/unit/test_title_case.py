@@ -6,6 +6,9 @@ import pytest
 from cites import title_case as T
 
 CHANGED = [
+    # after an em dash: not a colon (the owner, Dec. 19)
+    ("The Cold War in Africa—From Eisenhower to Kennedy", "The Cold War in Africa—from Eisenhower to Kennedy"),
+    ("Africa — From Eisenhower", "Africa — from Eisenhower"),
     # a FRUS heading, alone (the daybook) and at the head of a note
     ("Telegram From the Embassy in Saigon to the Department of State",
      "Telegram from the Embassy in Saigon to the Department of State"),
@@ -51,7 +54,6 @@ UNCHANGED = [
     '"From now on, I am telling the lawyers how to fight"',          # a quotation of a sentence
     "spread everywhere.{1} From province to commune",                 # after a cut mark
     "Political Tendencies; From Thurmond to Wallace",                 # after a semicolon
-    "The Cold War in Africa—From Eisenhower to Kennedy",              # after a dash
     "A Swiss Paper Says / From Office",                               # after a slash
     "从海岸到海岸 From",                                              # after the characters of the original
     "Telegram FROM the Embassy",                                      # capitals throughout, as printed
