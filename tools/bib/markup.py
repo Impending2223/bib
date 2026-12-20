@@ -86,6 +86,14 @@ def _at(text):
     return "".join(out) if len(out) > 1 else text
 
 
+# WHOLE LINK (the owner, Dec. 19, 2026: "fix the CKXX citation links so our hyperlink covers the whole from 'CKXX'
+# through the page number ... I want the CKXX hyperlinks to match the NYT hyperlinks"): a paper's card cited with its
+# linked date and page ('[[w.cankao-xiaoxi]], [Jan. 13, 1960, 3](https://…)') prints as one link to the page's copy,
+# the paper's long or short form, the date and the page; the card keeps the citation in the Works pages.
+WHOLE_LINK = ("w.cankao-xiaoxi",)
+WHOLE_RE = re.compile(r"\[\[(" + "|".join(re.escape(c) for c in WHOLE_LINK) + r")(?:\|([^\]]*))?\]\], \[([^\]]+)\]\((https?://[^)\s]+)\)")
+
+
 def to_html(text, resolve=None):
     """resolve(id, shown_text) -> html for an internal reference, or None if unknown."""
     if text is None:
@@ -126,7 +134,21 @@ def to_html(text, resolve=None):
             after = ppp.note_paren(url, m.group(1), m.string[:m.start()], m.string[m.end():])
         return hold(f'<a href="{html.escape(url)}">{_inline(m.group(1))}</a>' + after)
 
-    t = REF_RE.sub(ref, _at(text))
+    def whole(m):                            # WHOLE LINK: the paper, its date and page, one link to the copy
+        cid, shown = m.group(1), m.group(2)
+        sf = work_label(cid)
+        if sf is None:
+            return m.group(0)
+        label = sf
+        if shown in FULL_MARKS and WORKS_FULL:
+            label = WORKS_FULL(WORKS_ID(cid))
+            if shown == "\x01head":
+                from . import works
+                label = works.split_full(label)[0]
+        return hold(f'<a href="{html.escape(m.group(4))}">{_inline(label + ", " + m.group(3))}</a>')
+
+    t = WHOLE_RE.sub(whole, _at(text))
+    t = REF_RE.sub(ref, t)
     t = LINK_RE.sub(link, t)
     t = _inline(t)
     return re.sub(r"\x00(\d+)\x00", lambda m: held[int(m.group(1))], t)
