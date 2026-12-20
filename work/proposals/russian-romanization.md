@@ -24,14 +24,42 @@ There are 21 Russian cards. 18 of them carry the Cyrillic, so their transliterat
 
 ## The proposal
 
-**C14 [684f], two sentences added** after "Other languages as the tree writes them (Vietnamese with diacritics).":
+Revised Dec. 20, 2026, after the workspace reorganization session's answer and the owner's word: "Add the two other changes" ("ya/yu" for я/ю, and "-y" for a final -ий/-ый).
 
-> Russian is romanized by the Library of Congress's table (ALA-LC Romanization Tables: Russian) with these departures: no tie-bars; й written i, э written e, ё written e; the soft sign ь written ', the hard sign ъ left out (the owner, Dec. 20, 2026). Kept: a person who published in English under their own spelling keeps it (Sergei Khrushchev, Andrei Gromyko); and, by the owner's word, names familiar in English in their familiar form (Yeltsin, Trotsky, Gorky).
+**C14 [684f], three sentences added** after "Other languages as the tree writes them (Vietnamese with diacritics).":
 
-The list of familiar names is the owner's to settle; the three given are placeholders. The sentence "Titles of works and words inside quotations stay as printed" stands: a title printed in Latin letters, such as an English-language edition's own transliteration, is not re-romanized.
+> Russian is romanized by the Library of Congress's table (ALA-LC Romanization Tables: Russian) with these departures: no tie-bars or diacritics; я written ya and ю yu; й written i, and a word's final -ий or -ый written -y; э and ё written e; the soft sign ь written ', the hard sign ъ left out. A title or name printed in Cyrillic is romanized so; one printed in Latin letters stays as printed. Kept: a person who published in English under their own spelling keeps it, and a name familiar in English keeps its familiar form, as listed in `sources/russian-names-kept.tsv`, to which the owner adds.
+
+What the departures give:
+
+| Cyrillic | ALA-LC as published | This rule |
+|---|---|---|
+| Холодная война | Kholodnai͡a voĭna | Kholodnaya voina |
+| История КПСС | Istorii͡a KPSS | Istoriya KPSS |
+| Памятное | Pami͡atnoe | Pamyatnoe |
+| Кровавый снег | Krovavyĭ sneg | Krovavy sneg |
+| Корейский полуостров | Koreĭskiĭ poluostrov | Koreisky poluostrov |
+| Достоевский, Горький | Dostoevskiĭ, Gorʹkiĭ | Dostoevsky, Gor'ky |
+| Толстой, Время. Люди. Власть | Tolstoĭ, Vremi͡a. Li͡udi. Vlastʹ | Tolstoi, Vremya. Lyudi. Vlast' |
+
+A final -ой stays -oi (Tolstoi) unless the name is on the kept list (Tolstoy). The amendments taken from the workspace session's answer:
+- (b) the familiar names in a list the owner controls, not in the rule;
+- (c) the sentence on Cyrillic against Latin print;
+- (e) no attribution in the rule's text.
+
+Its amendment (a) falls away: with "ya/yu" and "-y", the system is no longer LC without diacritics, so Shaw's System II (unchecked) would not describe it. The rule cites ALA-LC and states its departures.
+
+**Other Cyrillic languages: open, for the owner.** The series holds none: no Ukrainian, Belarusian, Serbian, Macedonian or Mongolian letter in the entries, cards or names table. Bulgarian shares the Russian alphabet, and none is known. Each language's own ALA-LC table is the library and scholarly standard. "The same departures" does not carry over whole, though:
+- Bulgarian ъ is a vowel (ŭ);
+- Serbian Cyrillic maps to Serbian's own Latin letters (đ, ć, ž);
+- Ukrainian reads г as h and и as y.
+
+So either one sentence ("Another language in Cyrillic waits on the owner's word"), or "by its own ALA-LC table, keeping the letters that are the language's own".
+
+**The guide** (`notes/guide/entries.md`) gets the table and the departures, and the note that ' is doubled inside single-quoted YAML (`'Gor''ky'`) and curled by the build. `./bib find` should match both ' and ’.
 
 **Carrying it out** (after the rule is merged; an Opus code job, S11):
-- a romanizer for Russian in `tools/` by the table and departures above, with tests from the table;
+- a romanizer for Russian in `tools/` by the table and departures above, reading `sources/russian-names-kept.tsv`, with tests from the table;
 - the 18 cards that carry Cyrillic rewritten from it (a script that rewrites many entries runs alone, S13);
 - the 3 without Cyrillic left for a reader to supply it;
 - [script-card] extended to warn where a card's transliteration differs from the romanizer's;
@@ -42,5 +70,4 @@ The list of familiar names is the owner's to settle; the three given are placeho
 
 ## Open, and not part of this rule
 
-- J. Thomas Shaw, *The Transliteration of Modern Russian for English-Language Publications* (1967), may already set out Library of Congress without diacritics as one of its systems. If a reader confirms its table matches the departures above, the rule could cite it in their place. Unchecked, so not cited.
-- Other Cyrillic languages (Ukrainian, Bulgarian, Serbian) have tables of their own. None is in the series yet.
+- The kept list's first names (Yeltsin, Trotsky, Gorky, Tolstoy and the like; Khrushchev needs none, the rule gives it): the owner's to settle.
