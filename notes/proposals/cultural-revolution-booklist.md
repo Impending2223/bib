@@ -1,6 +1,6 @@
 # The Cultural Revolution book list: what is useful to us
 
-The owner, Dec. 6, 2026, sending the README of a GitHub repository that stores the books on a Cultural Revolution reading list: "What in this collection is useful to us? What would be most useful to us?" Made Dec. 6, 2026.
+The owner, Dec. 6, 2026, sending the README of a GitHub repository that stores the books on a Cultural Revolution reading list: "What in this collection is useful to us? What would be most useful to us?" Made Dec. 6, 2026. The README itself was not saved then; the owner sent it again Dec. 19 ("to card what we don't have"), saved word for word as `cultural-revolution-booklist-readme.md`.
 
 ## What the list is
 
