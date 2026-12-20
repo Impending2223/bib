@@ -56,6 +56,9 @@ def clock():
 # ---------------------------------------------------------------- the fingerprint (STYLE 1)
 
 SKIP = {"build", ".cache", ".git", "__pycache__", ".venv", ".hypothesis", ".pytest_cache"}
+# Tracked files the build itself rewrites: their changes are its output, not its input, and would otherwise make the
+# next run start again from the first step.
+BUILD_WRITES = {"notes/proposals/most-cited-unprocured.csv"}
 
 
 def _git(root, *args):
@@ -93,6 +96,8 @@ def _git_tree(top, h):
         if len(rec) < 4:
             continue
         path = rec[3:]
+        if path.decode("utf-8", "surrogateescape") in BUILD_WRITES:
+            continue
         h.update(rec[:3] + path + b"\0" + _bytes_of(os.path.join(top.encode("utf-8", "surrogateescape"), path)) + b"\n")
 
 
@@ -103,6 +108,8 @@ def _walk_tree(root, h):
             if f.endswith((".pyc", ".tmp")):
                 continue
             p = os.path.join(d, f)
+            if os.path.relpath(p, root).replace(os.sep, "/") in BUILD_WRITES:
+                continue
             h.update(os.path.relpath(p, root).encode("utf-8", "surrogateescape") + b"\0" + _bytes_of(p) + b"\n")
 
 

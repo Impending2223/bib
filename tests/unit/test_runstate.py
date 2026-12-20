@@ -297,3 +297,22 @@ def test_resumed_on_changed_inputs_starts_again(tmp_path):
                        capture_output=True, text=True)
     assert "build/kja.html, written by a stage finished, is gone or changed: building from the start" in r.stdout
     assert "build/kja.html 56 KB" in r.stdout
+
+
+def test_build_writes_not_inputs(tmp_path):
+    """A tracked file the build rewrites (BUILD_WRITES) does not change the fingerprint."""
+    import subprocess
+    from bib import runstate
+    rel = next(iter(runstate.BUILD_WRITES))
+    p = tmp_path / rel
+    p.parent.mkdir(parents=True)
+    p.write_text("a\n")
+    (tmp_path / "x.yaml").write_text("x\n")
+    subprocess.run(["git", "init", "-q", str(tmp_path)], check=True)
+    subprocess.run(["git", "-C", str(tmp_path), "add", "."], check=True)
+    subprocess.run(["git", "-C", str(tmp_path), "-c", "user.email=t@t", "-c", "user.name=t", "commit", "-qm", "t"], check=True)
+    before = runstate.fingerprint(str(tmp_path))
+    p.write_text("b\n")
+    assert runstate.fingerprint(str(tmp_path)) == before
+    (tmp_path / "x.yaml").write_text("y\n")
+    assert runstate.fingerprint(str(tmp_path)) != before
