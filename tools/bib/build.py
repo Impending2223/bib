@@ -1337,52 +1337,70 @@ def build_series(series):
     return page, linker
 
 
+FRONT_CSS = """<style id="frontcss">
+/* the front page: README.md's site section, its tables as the lists' rows (build.front_page) */
+table.fp{width:100%;border-collapse:collapse;margin:.4rem 0 1.6rem}
+table.fp th{font-family:var(--sans);font-size:.72rem;font-weight:600;letter-spacing:.03em;text-transform:uppercase;color:var(--muted);text-align:left;padding:.2rem .9rem .35rem 0;border-bottom:1px solid var(--rule)}
+table.fp td{vertical-align:baseline;padding:.55rem .9rem .55rem 0;border-bottom:1px solid var(--rule)}
+table.fp td:first-child{font-family:var(--sans);font-weight:800;width:14rem;padding-right:1.2rem}
+table.fp td:first-child a{color:var(--ink);text-decoration:none}
+table.fp td:first-child a:hover{color:var(--accent);text-decoration:underline}
+table.fp td+td a{white-space:nowrap}
+</style>"""
+
+
+def _front_inline(t):
+    """README Markdown's inline marks as HTML: links (the site's own made relative), code, bold, italics, <br>."""
+    from . import readme
+    t = esc(t).replace("&lt;br&gt;", "<br>")
+    t = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", lambda m: f'<a href="{attr(m.group(2).replace(readme.URL, "") or "./")}">{m.group(1)}</a>', t)
+    t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+    t = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", t)
+    return re.sub(r"(?<![\w*])\*([^*\s][^*]*)\*(?![\w*])", r"<i>\1</i>", t)
+
+
 def front_page(series):
-    """The site's front page, series.html (and index.html, the deploy's copy): what stood at the head of the one-page
-    reader, without the reader (the owner, Dec. 19, 2026: the reader retired). Each list, part and calendar page links to
-    its own page; the reader's Names index gives way to the Names pages. No list is rendered here."""
-    h = series.data["home"]
-    main = [f'<h1>{esc(h["h1"])}</h1>', f'<p class="lede">{to_html(h["lede"])}</p>']
-    for p in h.get("logic", []):
-        main.append(f'<p class="logic">{to_html(p.replace(" {counts}", "").replace("{counts}", ""))}</p>')
-    groups = {}
-    for lst in series.lists.values():
-        groups.setdefault(lst.meta.get("group", ""), []).append(lst)
-    for g, lsts in groups.items():
-        gid = "home--" + (g.split("–")[0] if g else "other")
-        lines = []
-        for l in lsts:
-            m = l.meta
-            split = calsplit.cfg(l) if l.kind == "calendar" else None
-            halves = list(range(1, len(split) + 1)) if split else [None]
-            if split and calsplit.index_page(l):
-                halves = [0] + halves
-            for half in halves:
-                k = l.key if half in (0, None) else calsplit.page_key(l, half)
-                pp = split[half - 1] if split and half else {}
-                abbr, title, span = pp.get("abbr", m["abbr"]), pp.get("title", m["title"]), pp.get("span", m.get("span", ""))
-                n = sum(1 for sec, e in l.entries() if half in (None, 0) or calsplit.half_of_entry(l, sec, e) == half
-                        and not e["id"].startswith(f"{l.key}.thread."))
-                lines.append(f'<li><a class="lk" href="{k}.html"><span class="ab">{esc(abbr)}</span>'
-                             f'<span class="tt">{esc(title)}, {esc(span)}</span></a><span class="r">{n} entries</span></li>')
-        main.append(f'<h2 id="{gid}">{esc(g)}</h2><ol class="e lists">' + "".join(lines) + "</ol>")
-    from . import threads
-    def one(gid, short, href, ab, tt, r):
-        return (f'<h2 id="{gid}">{esc(short)}</h2><ol class="e lists"><li><a class="lk" href="{href}"><span class="ab">{ab}</span>'
-                f'<span class="tt">{tt}</span></a><span class="r">{r}</span></li></ol>')
-    main.append(one("home--nx", "Names", "names.html", "Names", "Every person the series names, A to Z, with where each appears", "A–Z"))
-    main.append(one("home--th", "Threads", "threads.html", "Threads", "A page a thread: every entry of the thread, in the calendar's order",
-                    f'{sum(len(threads.slugs(l)) for l in series.lists.values() if l.kind == "calendar")} threads'))
-    main.append(one("home--wk", "Works", "works.html", "Works", "Every work the series cites, A to Z, with where it is cited", f"{len(series.works.cards):,} works"))
-    main.append(one("home--cg", "Elections", "congress.html", "Elections", "The elections, 1958–1974: President, House, Senate, governors, legislatures; each Congress at its opening, 1961–1973", "87th–93rd"))
-    main.append(one("home--ix", "Indicators", "indicators.html", "Indicators", "The economic indicators under each calendar month, 1960–1969: concepts and sources, and every series in full", "1960–69"))
-    main.append(one("home--ex", "The Executive Branch", "executive.html", "Executive", "The Executive Branch at each inauguration, 1953–1974: every office, its authority, its holders", "1953–74"))
-    for m, gid in zip(maps.modules(), ("home--ic", "home--cn")):
-        main.append(f'<h2 id="{gid}">{m.NAME}</h2><ol class="e lists">{maps.listing(m)}</ol>')
-    main.append(one("home--eb", "Ebooks and feeds", "ebooks.html", "Ebooks", "The daybook's documents, an ebook a month: FRUS in full, the Public Papers by title; the free White House recordings, a podcast feed a year", "1960–69"))
+    """The site's front page, series.html (and index.html, the deploy's copy): README.md's site section, kept current
+    by tools/bib/readme.py, in the site's style (the owner, Dec. 19, 2026: "bring the whole thing into alignment with
+    the readme.md layout ... in the better-looking CSS we have here"); the one-page reader retired the same day. The lede
+    is the README's opening sentence; the reader's row, the repository's notes and the commands are left out."""
+    from . import readme
+    text = readme.render(series, open(os.path.join(store.ROOT, "README.md"), encoding="utf-8").read())
+    lede = re.split(r"\n\n", text.split("\n", 1)[1].strip(), 1)[0]
+    lede = re.split(r"\s+Kept here as data", lede)[0]
+    lede = re.sub(r"^The 1968 series:\s*(\w)", lambda m: m.group(1).upper(), lede)      # the h1 says it
+    site = text.split("## The site", 1)[1].split("\n## ", 1)[0]
+    main = [f'<h1>{esc(series.data["title"])}</h1>', f'<p class="lede">{_front_inline(lede)}</p>', '<h2 id="home--the-site">The site</h2>']
+    rows = []
+
+    def flush():
+        if not rows:
+            return
+        head = [c.strip() for c in rows[0].strip().strip("|").split("|")]
+        body = [r for r in rows[2:] if "[The reader]" not in r]
+        out = ['<table class="fp"><thead><tr>' + "".join(f"<th>{esc(h)}</th>" for h in head) + "</tr></thead><tbody>"]
+        for r in body:
+            cells = [c.strip() for c in r.strip().strip("|").split("|")]
+            out.append("<tr>" + "".join(f"<td>{_front_inline(c)}</td>" for c in cells) + "</tr>")
+        main.append("".join(out) + "</tbody></table>")
+        rows.clear()
+    for line in site.split("\n"):
+        if line.startswith("|"):
+            rows.append(line)
+            continue
+        flush()
+        line = line.strip()
+        if not line or line.startswith("<!--") or "series.yaml" in line:
+            continue
+        if line.startswith("### "):
+            main.append(f'<h2 id="{attr("home--" + re.sub(r"[^a-z0-9]+", "-", line[4:].lower()).strip("-"))}">{esc(line[4:])}</h2>')
+            continue
+        line = re.sub(r"\s*\(`\./bib[^)]*\)", "", line)
+        main.append(f'<p class="logic">{_front_inline(line)}</p>')
+    flush()
     page = open(os.path.join(TEMPLATES, "list.html"), encoding="utf-8").read()
-    page = page.replace("{{page_title}}", esc(series.data["title"]) + ": bibliographies and calendar").replace("{{main}}", "\n".join(main))
-    page = page.replace("</head>", maps.CSS + "\n</head>", 1)
+    page = page.replace("{{page_title}}", esc(series.data["title"]) + ": a calendar and bibliography").replace("{{main}}", "\n".join(main))
+    page = page.replace("</head>", FRONT_CSS + "\n</head>", 1)
     return page.replace("<head>", "<head>\n" + source_note(series, "lists/"), 1)
 
 
