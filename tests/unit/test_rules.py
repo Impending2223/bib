@@ -117,3 +117,32 @@ def test_stamp_follows_each_rule_in_the_concordance(tmp_path, capsys):
     text = (tmp_path / "archive/README.md").read_text()
     assert "| R2 | C2 [%s] |" % new["Second"] in text
     assert "| R1 | C1 [%s] |" % old["First"] in text or "| R1 | C1 [%s] |" % new["First"] in text
+
+
+def test_languages_rules_are_stamped_and_their_references_rewritten(tmp_path, capsys):
+    _tree(tmp_path, CONTENT.replace("Points back to C1.", "Points back to C1; names: L2."))
+    (tmp_path / "rules/README.md").write_text(README.replace(
+        "| `rules/running.md` | rules |", "| `rules/running.md` | rules |\n| `rules/languages.md` | rules |"))
+    (tmp_path / "rules/languages.md").write_text(
+        "# Languages\n\n**L1 [new]. Every reader.** See L2 and C1.\n\n**L1a [new]. Chinese.** Pinyin.\n\n"
+        "**L2 [new]. Russian.** The table.\n")
+    (tmp_path / "notes/guide").mkdir(parents=True)
+    (tmp_path / "notes/guide/entries.md").write_text("# Entries\n\nRussian (L2, C2).\n")
+    rules.stamp()
+    assert [r[0] for r in rules.parse_rules("L")] == ["1", "2", "3"]
+    assert "See L3 and C1." in (tmp_path / "rules/languages.md").read_text()
+    assert "names: L3." in (tmp_path / "rules/content.md").read_text()
+    assert "Russian (L3, C3)." in (tmp_path / "notes/guide/entries.md").read_text()
+    assert "L rules" in capsys.readouterr().out
+    assert rules.check() == 0
+    (tmp_path / "notes/guide/entries.md").write_text("# Entries\n\nRussian (L9).\n")
+    assert rules.check() == 1
+    assert "L9 names no rule" in capsys.readouterr().out
+    assert rules.show("L2") == 0
+
+
+def test_no_languages_file_means_no_l_rules(tmp_path, capsys):
+    _tree(tmp_path)
+    rules.stamp()
+    assert rules.parse_rules("L") == []
+    assert rules.check() == 0

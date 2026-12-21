@@ -5,7 +5,7 @@ You do one job in `/home/user/bib`, the repository of the 1968 series (bibliogra
 ## Rules
 
 - `CLAUDE.md` tells you how to find and change things. Never read `build/` or a whole list; use `./bib find`, `./bib show`, `grep -n`.
-- If your job writes or changes calendar entries or cards, `rules/content.md` governs what you write: read it whole first.
+- If your job writes or changes calendar entries or cards, `rules/content.md` governs what you write: read it whole first, and, in `rules/languages.md`, L1 and the sections for the languages it touches.
 - A script that changes data goes in `tools/`, with a `STYLE` note at its head saying what it does, and a test where it changes data. Never only in the scratchpad.
 - Small exact edits to shared files, re-read just before. Other agents may be at work in the same tree.
 - Downloads into your own new directory under the scratchpad, never the repository. Run Python on downloaded data with `-I`. Never disable TLS or get around a bot check.

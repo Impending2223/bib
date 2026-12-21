@@ -2,8 +2,9 @@
 
     ./bib rules                check the map, the limits, the numbers and keys, the wraps, the owner's words,
                                the queue and the questions; exit 1 on an error
-    ./bib rules stamp          renumber the rules of rules/content.md (C) and rules/running.md (S), recompute
-                               their keys, rewrite references to them, and refresh the quotations of rule C1
+    ./bib rules stamp          renumber the rules of rules/content.md (C), rules/languages.md (L) and
+                               rules/running.md (S), recompute their keys, rewrite references to them, and
+                               refresh the quotations of rule C1
     ./bib rules find KEY       the rule with that key now, or the commit where the key last appeared
     ./bib rules show C7        print one rule
 
@@ -14,8 +15,8 @@ STYLE
     the first four hex digits of the SHA-1 of its text, with the label and key taken off, references to other rules
     (C9, S4, C7a) replaced by one token, and white space folded: renumbering other rules never changes a key.
  3. A new rule may be written with any label not yet used ("C7a") and the key "[new]"; stamp numbers it in order and
-    rewrites every reference to the old labels. References are rewritten in rules/, work/ and CLAUDE.md for both
-    prefixes, and in notes/guide/*.md for C only.
+    rewrites every reference to the old labels. References are rewritten in rules/, work/ and CLAUDE.md for every
+    prefix, and in notes/guide/*.md for C and L only. A rule file that does not exist has no rules.
  4. Reading briefs quote rule C1 whole, as '**Rule C1 of `rules/content.md`, whole:** "..."'; stamp refreshes it
     and the check compares it.
  5. The owner's words (rules/owner-words/*.md) may only grow: the file at HEAD must be a prefix of the file now.
@@ -30,9 +31,10 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-RULE_FILES = {"C": "rules/content.md", "S": "rules/running.md"}
-RULE_RE = re.compile(r"^\*\*([CS])(\w+) \[([0-9a-f]{4}|new)\]\. ")
-REF_RE = re.compile(r"\b([CS])(\d{1,3}[a-z]?)\b")
+RULE_FILES = {"C": "rules/content.md", "L": "rules/languages.md", "S": "rules/running.md"}
+RULE_RE = re.compile(r"^\*\*([CLS])(\w+) \[([0-9a-f]{4}|new)\]\. ")
+REF_RE = re.compile(r"\b([CLS])(\d{1,3}[a-z]?)\b")
+GUIDE_PREFIXES = "CL"  # the prefixes whose references are checked and rewritten in notes/guide/
 QUOTE_RE = re.compile(r'(\*\*Rule C1 of `rules/content\.md`, whole:\*\* ")(.*)("\s*)$')
 GOVERNED_DIRS = ("rules", "work")
 
@@ -59,6 +61,8 @@ def _key(body):
 
 def parse_rules(prefix):
     """[(label, key, start line, end line, body)] of a rule file; body is the text after 'label [key]. '."""
+    if not os.path.exists(os.path.join(ROOT, RULE_FILES[prefix])):
+        return []
     lines = _read(RULE_FILES[prefix]).split("\n")
     rules, cur = [], None
     for i, line in enumerate(lines):
@@ -96,13 +100,15 @@ def _governed_md(with_guides=True):
 
 
 CONCORDANCE = "archive/README.md"
-KEYED_RE = re.compile(r"\b([CS])(\d{1,3}[a-z]?) \[([0-9a-f]{4})\]")
+KEYED_RE = re.compile(r"\b([CLS])(\d{1,3}[a-z]?) \[([0-9a-f]{4})\]")
 
 
 def stamp():
     mapping = {}
     rekey = {}  # the key a rule had before this stamp -> its new "C7 [abcd]"
     for prefix, rel in RULE_FILES.items():
+        if not os.path.exists(os.path.join(ROOT, rel)):
+            continue
         rules = parse_rules(prefix)
         lines = _read(rel).split("\n")
         for n, (label, key, a, b, body) in enumerate(rules, 1):
@@ -120,7 +126,7 @@ def stamp():
 
     if changed:
         for rel in _governed_md():
-            prefixes = "C" if rel.startswith("notes/guide/") else "CS"
+            prefixes = GUIDE_PREFIXES if rel.startswith("notes/guide/") else "CLS"
             text = _read(rel)
             new = rewrite(text, prefixes) if not rel.startswith("rules/") or rel not in RULE_FILES.values() else None
             if rel in RULE_FILES.values():
@@ -149,8 +155,8 @@ def stamp():
             if m:
                 lines[i] = m.group(1) + c1 + m.group(3)
         _write(rel, "\n".join(lines))
-    print("stamped: %d C rules, %d S rules; %d renumbered" % (
-        len(parse_rules("C")), len(parse_rules("S")), len(changed)))
+    print("stamped: %d C rules, %d L rules, %d S rules; %d renumbered" % (
+        len(parse_rules("C")), len(parse_rules("L")), len(parse_rules("S")), len(changed)))
 
 
 def _c1_text():
@@ -265,11 +271,11 @@ def check():
     for rel in _governed_md():
         if not os.path.exists(os.path.join(ROOT, rel)):
             continue
-        prefixes = "C" if rel.startswith("notes/guide/") else "CS"
+        prefixes = GUIDE_PREFIXES if rel.startswith("notes/guide/") else "CLS"
         for i, line in enumerate(_read(rel).split("\n"), 1):
             for m in REF_RE.finditer(line):
                 if m.group(1) in prefixes and m.group(2) not in labels[m.group(1)]:
-                    if rel.startswith("notes/guide/") and not re.search(r"\bC\d", line):
+                    if rel.startswith("notes/guide/") and not re.search(r"\b[CL]\d", line):
                         continue
                     errors.append("%s:%d: %s%s names no rule" % (rel, i, m.group(1), m.group(2)))
 
@@ -354,9 +360,9 @@ def find(key):
 
 
 def show(ref):
-    m = re.match(r"([CS])(\w+)$", ref)
+    m = re.match(r"([CLS])(\w+)$", ref)
     if not m:
-        print("show C7 or S4")
+        print("show C7, L3 or S4")
         return 1
     for label, k, a, b, body in parse_rules(m.group(1)):
         if label == m.group(2):

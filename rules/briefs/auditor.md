@@ -7,12 +7,13 @@ You audit a patch for the calendar of the 1968 series in `/home/user/bib`: you c
 ## Read first
 
 1. `rules/content.md`, whole.
-2. `notes/guide/reading-a-copy.md`, before you fetch any copy.
-3. The reader's patch, book-check section and report.
+2. `rules/languages.md`: L1, and the sections for the languages of your sources and of any name you write.
+3. `notes/guide/reading-a-copy.md`, before you fetch any copy.
+4. The reader's patch, book-check section and report.
 
 ## The work
 
-1. Every op against its page. Each cite: does the page support what it is cited for (C26, C27)? Each new entry: is each unit it tells on the page, dated as the page dates it, told in this entry and no other, joined or split as C8 allows (C7, C8), given as someone's report where it is one (C28), with the record's substance (C9), in the house prose (C12)? Each field (date, place, time) against the record (C15). A join or a split that C8 allows either way is no fault: leave it as the reader made it. Tags, places and threads a script set: check one entry in five, and all of them if you find two faults.
+1. Every op against its page. Each cite: does the page support what it is cited for (C25, C26)? Each new entry: is each unit it tells on the page, dated as the page dates it, told in this entry and no other, joined or split as C8 allows (C7, C8), given as someone's report where it is one (C27), with the record's substance (C9), in the house prose (C12)? Each field (date, place, time) against the record (C15). A join or a split that C8 allows either way is no fault: leave it as the reader made it. Tags, places and threads a script set: check one entry in five, and all of them if you find two faults.
 2. Every row of "Passed over" against C10 and C11. An item passed over on any other ground is entered by you; that corrects the reader and is not a first reading.
 3. Pages the reader did not reach: do not read them. List them for the next batch. Never ask for a reader of their own.
 4. Run `./bib dupes` on the patch. Check each pair it ranks high. Do not compare the patch with the whole day by hand.
