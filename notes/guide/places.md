@@ -59,6 +59,7 @@ R2. Settled under C15. Days of fighting that changed control are contested.
 - Portugal's colonies: Portugal; contested where and while the wars of liberation were fought on the ground; each itself from its independence.
 - Katanga: the Congo (Léopoldville) and Katanga, contested, from July 11, 1960; the Congo alone from Jan. 1963. Biafra: Nigeria and Biafra, contested, from May 30, 1967; Nigeria alone from Jan. 15, 1970.
 - North Yemen: itself through the civil war. Aden and its protectorates: the United Kingdom, by way of South Arabia for each member while it was in the Federation of South Arabia; South Yemen from Nov. 30, 1967.
+- The exceptions to the visibility defaults (C15): the federations of Rhodesia and Nyasaland, the West Indies and South Arabia. Why these three: each governed some matters under another's sovereignty. A sovereign federation (the United States, India, West Germany) is no exception: its central government can be presumed to know what happens on its territory. A new exception is added on the owner's word only.
 - Bangladesh: Pakistan; contested from Mar. 26, 1971; itself from Dec. 16, 1971.
 - Sabah and Sarawak, 1963-66, and West New Guinea, 1962: contested, by Indonesia's raids and paratroop drops, in the places the fighting reached, while it lasted.
 - The NEFA: India; contested, Mainland China and India, in the war of Oct. 20-Nov. 21, 1962.

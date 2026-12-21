@@ -52,7 +52,7 @@ The new numbers and keys as of Dec. 16, 2026; a key finds the rule after later r
 | R19, R57 | C12 [7e7d] |
 | R20, R21 | C13 [4834], C20 [a453]; `notes/guide/reading.md`, "People rows" |
 | R19a | C14 [09ca]; `rules/languages.md`, L1 [73fa] to L8 [8b73] |
-| R25, R25a, R25c | C15 [3eba]; `notes/guide/reading.md`, "Times and the day's order" |
+| R25, R25a, R25c | C15 [e64a]; `notes/guide/reading.md`, "Times and the day's order" |
 | R19b | C16 [2a6e] |
 | R22 | C17 [86e1] |
 | R33a, R33b | C18 [e53f] |
