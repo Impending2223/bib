@@ -1,4 +1,4 @@
-"""The citations of the Chinese periodicals' items in the lists' notes, rewritten in the long form of C23 [748a]
+"""The citations of the Chinese periodicals' items in the lists' notes, rewritten in the long form of L7 [775c]
 (notes/guide/reading.md, "Citation forms"; the owner, Dec. 9 and 16, 2026; queue item "Chinese-language citations").
 The build prints the short form after an item's or a paper's first citation on a page (tools/bib/zhcite.py); the
 check holds the form ([zh-cite]). Nothing is read from a source: the characters and the English are the tree's own,
@@ -44,7 +44,7 @@ STYLE
    surname written surname apart ("Mao Zedong"). Marks: 「」
    『』 《》 “” become single quotation marks, ，、 a comma, ：a colon, ；a semicolon, ！？ themselves, （） round
    brackets, the name dot a space, a dash an em dash, the space between a headline's parts a semicolon. Provisional
-   (C23): a reader may better it.
+   (L2): a reader may better it.
 5. What the script cannot do goes to notes/cjk/zh-cites-for-reader.tsv, a row each (entry, field, what is wanting,
    the citation): an item with no English (the reader translates; nothing is translated by eye here), an item with
    English and no characters, an author in roman with no characters, a byline with no English, an item the parser
@@ -54,7 +54,7 @@ STYLE
    is listed.
 7. `--corporate`: the cards' non-English corporate authors and editors with no English in square brackets after
    them (zhcite.card_problems) are written to notes/cjk/corporate-authors-for-reader.tsv, for a reader to translate
-   (C23: "Viện Lịch sử Quân sự Việt Nam [Military History Institute of Vietnam]"); the tree held the English of one
+   (L2: "Viện Lịch sử Quân sự Việt Nam [Military History Institute of Vietnam]"); the tree held the English of one
    (the guide's own example), set by hand on Dec. 17, 2026, and of none of the Chinese ones. works.py drops the
    translation from the short form and the heading.
 8. Any other Chinese title in a note glossed the old way, the characters in 《》 or 〈〉 after a quoted title, a
@@ -356,7 +356,7 @@ def author_text(au, want):
             continue
         m = re.match(r"^(?P<name>.*?)(?P<role> \([a-z ]+\))?$", u)
         name, role = m.group("name"), m.group("role") or ""
-        if name == "Xinhua":                                   # a dispatch's credit: dropped (C23)
+        if name == "Xinhua":                                   # a dispatch's credit: dropped (L7)
             continue
         if HAN.search(name) and not re.search(r"[A-Za-z]", name):
             names = name.split()

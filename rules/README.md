@@ -11,6 +11,7 @@ Every file in `rules/` and `work/` must be listed here; `./bib rules` fails on a
 | `CLAUDE.md` | The entry point: what the project is, how to find and change data, where to start. Loaded into every session. | everyone, automatically | the session, on the owner's word for anything that is a rule |
 | `rules/README.md` | This map, and how each document is kept. | the session, at the start of each session | the owner's word only |
 | `rules/content.md` | The rules for what goes into the series and how it is written and cited (rules C1, C2 ...). | every agent that writes data, and the session | the owner's word only |
+| `rules/languages.md` | The rules for writing and citing other languages and scripts (rules L1, L2 ...). | every agent that writes data: L1 and the sections for its languages; the session | the owner's word only |
 | `rules/running.md` | The rules for running the work: the owner, the queue, runs, records, publishing (rules S1, S2 ...). | the session, at the start of each session | the owner's word only |
 | `rules/briefs/reader.md` | The reader's role brief. | readers | see "Role briefs" below |
 | `rules/briefs/auditor.md` | The auditor's role brief. | auditors | see "Role briefs" below |
@@ -31,7 +32,7 @@ Outside `rules/` and `work/`:
 ## Order of authority
 
 1. The owner's words: a newer message over an older one.
-2. `rules/content.md` and `rules/running.md`.
+2. `rules/content.md`, `rules/languages.md` and `rules/running.md`.
 3. The guides, `notes/guide/*.md`.
 4. The role briefs, `rules/briefs/*.md`.
 5. An assignment.
@@ -41,13 +42,13 @@ A lower document never narrows a higher one. Where a lower one disagrees with a 
 ## Who reads what
 
 - The session, at the start of each session: `CLAUDE.md` (loaded automatically), this file, `rules/running.md`, `work/queue.md`, `work/questions.md`. That is about 50 KB. Then, for a task, the guide it touches.
-- A reader, auditor or merger: its role brief, `rules/content.md`, and the guide sections its brief names. Never `rules/running.md`, the queue, the owner's words or the archive.
+- A reader, auditor or merger: its role brief, `rules/content.md`, L1 and the sections of `rules/languages.md` for its sources' languages, and the guide sections its brief names. Never `rules/running.md`, the queue, the owner's words or the archive.
 - Any other agent: `rules/briefs/job.md` and what its assignment names.
 - A session other than the queue session reads S6 before it finishes work that the queue names.
 
 ## Changing a rule
 
-A rule in `rules/content.md` or `rules/running.md` changes only on the owner's word: a request to add, change or drop a rule, or an answer to a question in `work/questions.md` that settles a general point. Then, in one commit:
+A rule in `rules/content.md`, `rules/languages.md` or `rules/running.md` changes only on the owner's word: a request to add, change or drop a rule, or an answer to a question in `work/questions.md` that settles a general point. Then, in one commit:
 1. Append the owner's words, verbatim and dated, to `rules/owner-words/<year>-<month>.md`.
 2. Edit the rule where it stands. If the new rule overlaps an old one, merge them into one. A new rule goes in the section where it belongs, not at the end.
 3. State the rule as it now stands, in the fewest words that will be obeyed: what to do or not do. No dates, no quotations, no history, no "formerly", no "superseded by". A rule that is dropped is deleted, and leaves no line behind.
@@ -61,7 +62,7 @@ A file that would pass its limit after a change must be cut in the same commit: 
 
 ## Numbers and keys
 
-Each rule is numbered in reading order (C1, C2 ... in `content.md`; S1, S2 ... in `running.md`) and carries a key in brackets: the first four hexadecimal digits of a checksum of the rule's own text. `./bib rules stamp` renumbers and restamps; nobody writes a number or a key by hand.
+Each rule is numbered in reading order (C1, C2 ... in `content.md`; L1, L2 ... in `languages.md`; S1, S2 ... in `running.md`) and carries a key in brackets: the first four hexadecimal digits of a checksum of the rule's own text. `./bib rules stamp` renumbers and restamps; nobody writes a number or a key by hand.
 - Cite a rule as "C2 [57fb]". The number says where it is now; the key says which text was meant.
 - If the key of a citation no longer matches the rule at that number, the rule has moved or changed. `./bib rules find 4837` finds the rule with that key today, or, if its text has changed, the commit where that key last appeared.
 - Old numbers (R18, ruling 114) are retired. `archive/README.md` says where to look them up.
@@ -101,6 +102,7 @@ A design or proposal for the owner is one file in `work/proposals/`. When the ow
 | `CLAUDE.md` | 14 KB |
 | `rules/README.md` | 16 KB |
 | `rules/content.md` | 36 KB |
+| `rules/languages.md` | 12 KB |
 | `rules/running.md` | 14 KB |
 | each role brief | 6 KB |
 | `work/queue.md` | 40 items, 16 KB |
@@ -127,6 +129,6 @@ The old setup failed in these ways; each line gives the guard.
 ## `./bib rules`
 
 - `./bib rules`: check everything above; exit 1 on an error.
-- `./bib rules stamp`: renumber the rules and recompute their keys in `content.md` and `running.md`.
+- `./bib rules stamp`: renumber the rules and recompute their keys in `content.md`, `languages.md` and `running.md`.
 - `./bib rules find KEY`: the rule with that key now, or the commit where it last appeared.
 - `./bib rules show C7`: print one rule.

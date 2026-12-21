@@ -1,6 +1,6 @@
 """The readers' pinyin put back where tools/works/zh_cites.py replaced it with machine pinyin (the review of Dec. 17,
 2026, of commit 11c4f641: "The owner asked for pinyin by script, not for readers' readings of names and places to be
-overwritten"; C23 [748a], C13 [6b5b]).
+overwritten"; L7 [775c], C13 [6b5b]).
 
     python3 -I tools/works/zh_pinyin_restore.py [--commit 11c4f641]           a dry run: each change
     python3 -I tools/works/zh_pinyin_restore.py --write                       the files rewritten in place
