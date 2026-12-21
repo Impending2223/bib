@@ -42,3 +42,26 @@ A1. The place field is where the act was done (C15): the place's "In". A place t
 A2. Exempt names: a name that may name no place here (a person's name, a name of fewer than four letters, "Germany", "Jordan", "Congo" beside Brazzaville, a common word at a sentence's head or in a quotation) is tagged only where the entry's place field or place tags give that place. The rest are listed in `notes/places/about-exempt-<date>.tsv` for a second pass by eye: where the name is the place, `./bib tag ID +a:place:KEY` (or `+a:polity:CODE`); else nothing. The script keeps a tag the eye added.
 
 A3. Regions: a Land or Bezirk of the two Germanys, a State of India, Việt Bắc are gazetteer rows `kind: region`; a place in one carries `region:` its key (dated where it changed: Bombay). A new place in those nations takes its region in its `place-key` op (`region: bavaria`). The "Places:" line pairs each place with its region, each region with its nation, a semicolon between nations ("Munich, Bavaria, West Germany; Vienna, Austria"); Syria stands under Egypt while the union lasted (to Sept. 28, 1961).
+
+## Parents
+
+R1. Where they are kept. A place's dated parents go in `sources/polities.yaml`, under `places:`, as a list of `{polity, from}` spans, the form the names already use; each span begins the day the parent began to govern, and a contested span lists both. A reader who finds a parent missing or wrong puts it in the patch's report with its source, for the session to write. The build reads the spans for each entry's date: the "Places:" line and the places' pages follow them (`tools/bib/placepages.py`), and the visibility code gives knowledge by territory only from a parent that is not contested (`tools/bib/vis.py`, STYLE 4). Until the code job queued for it lands, the cases are kept in the list below; then they move to `sources/polities.yaml` and the list goes.
+
+R2. Settled under C15 (open cases: `work/questions.md`, "Places' parents"). Days of fighting that changed control are contested.
+- Taiwan, with the Pescadores, Quemoy and Matsu: the Republic of China's; never Mainland China's.
+- South Vietnam: itself; ground the NLF held or fought for, South and North Vietnam both (the NLF's acts are the DRV's).
+- Syria: Egypt from Feb. 22, 1958; itself from Sept. 28, 1961.
+- Tanganyika: the United Kingdom; itself from Dec. 9, 1961. From the union, Apr. 26, 1964, the same place is named Tanzania (the United Republic, so named from Oct. 29, 1964), as the UAR's place is still named Egypt. Zanzibar: the United Kingdom; itself from Dec. 10, 1963; Tanzania's child from Apr. 26, 1964.
+- Singapore: the United Kingdom (its self-government from June 3, 1959 covered internal affairs only); Malaysia from Sept. 16, 1963; itself from Aug. 9, 1965. Sabah (North Borneo) and Sarawak: the United Kingdom; Malaysia from Sept. 16, 1963. Malaya's place is named Malaysia from Sept. 16, 1963, by the same logic as Tanzania's.
+- Rhodesia: itself from its declaration of independence, Nov. 11, 1965.
+- Algeria: France; contested from the war's start, Nov. 1, 1954; itself from July 3, 1962.
+- Portugal's colonies: Portugal; contested where and while the wars of liberation were fought on the ground; each itself from its independence.
+- Katanga: the Congo (Léopoldville) and Katanga, contested, from July 11, 1960; the Congo alone from Jan. 1963. Biafra: Nigeria and Biafra, contested, from May 30, 1967; Nigeria alone from Jan. 15, 1970.
+- North Yemen: itself through the civil war. Aden and its protectorates: the United Kingdom; South Yemen from Nov. 30, 1967. The Federation of South Arabia is no place.
+- Bangladesh: Pakistan; contested from Mar. 26, 1971; itself from Dec. 16, 1971.
+- Sabah and Sarawak, 1963-66, and West New Guinea, 1962: contested, by Indonesia's raids and paratroop drops, in the places the fighting reached, while it lasted.
+- The NEFA: India; contested, Mainland China and India, in the war of Oct. 20-Nov. 21, 1962.
+- Goa, Daman and Diu: Portugal; contested Dec. 18-19, 1961; India from Dec. 19, 1961.
+- West New Guinea: the Netherlands; no parent from Oct. 1, 1962 (the UN has no territory); Indonesia from May 1, 1963.
+- Gaza, Sinai, the West Bank with East Jerusalem, the Golan Heights: Egypt, Jordan or Syria; contested June 5-10, 1967; Israel from June 10, 1967.
+- Kashmir, partitioned by the ceasefire line of 1949 (the Line of Control from Dec. 1972), which held for most of the span: Jammu and Kashmir (the Valley, Jammu, Ladakh), a region of India; Azad Kashmir and Gilgit and Baltistan (the Northern Areas from 1970), regions of Pakistan; Aksai Chin, and from Mar. 2, 1963 the Shaksgam Valley, Mainland China. Contested, India and Pakistan, in the fighting of Aug. 5-Sept. 23, 1965 and Dec. 3-17, 1971. No place is named "Kashmir": an entry on the dispute takes every part it concerns.
