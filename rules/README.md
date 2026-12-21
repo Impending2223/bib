@@ -13,6 +13,7 @@ Every file in `rules/` and `work/` must be listed here; `./bib rules` fails on a
 | `rules/content.md` | The rules for what goes into the series and how it is written and cited (rules C1, C2 ...). | every agent that writes data, and the session | the owner's word only |
 | `rules/languages.md` | The rules for writing and citing other languages and scripts (rules L1, L2 ...). | every agent that writes data: L1 and the sections for its languages; the session | the owner's word only |
 | `rules/running.md` | The rules for running the work: the owner, the queue, runs, records, publishing (rules S1, S2 ...). | the session, at the start of each session | the owner's word only |
+| `rules/rules-session.md` | The rules session's charter: what it does, what it reads, how it answers, where to look up a past change. | the rules session, at each start | the owner's word only |
 | `rules/briefs/reader.md` | The reader's role brief. | readers | see "Role briefs" below |
 | `rules/briefs/auditor.md` | The auditor's role brief. | auditors | see "Role briefs" below |
 | `rules/briefs/merger.md` | The merger's role brief. | mergers | see "Role briefs" below |
@@ -44,9 +45,12 @@ A lower document never narrows a higher one. Where a lower one disagrees with a 
 - The session, at the start of each session: `CLAUDE.md` (loaded automatically), this file, `rules/running.md`, `work/queue.md`, `work/questions.md`. That is about 50 KB. Then, for a task, the guide it touches.
 - A reader, auditor or merger: its role brief, `rules/content.md`, L1 and the sections of `rules/languages.md` for its sources' languages, and the guide sections its brief names. Never `rules/running.md`, the queue, the owner's words or the archive.
 - Any other agent: `rules/briefs/job.md` and what its assignment names.
+- The rules session, at each start: this file, `rules/rules-session.md`, `rules/content.md`, `rules/languages.md`, `rules/running.md`; then, for a draft, the owner's words it cites and the code and guides it touches.
 - A session other than the queue session reads S6 before it finishes work that the queue names.
 
 ## Changing a rule
+
+Before the owner rules on it, every proposed change to a rule (in `rules/content.md`, `rules/languages.md` or `rules/running.md`), to this file, or to a role brief goes to the rules session, the session kept for the series' rules (`rules/rules-session.md`). The session that drafts the change sends it by `send_message`: the issue, the owner's words on it, and the draft's branch and commit, without opening its pull request. The rules session answers two questions: how it would address the issue; and whether to adopt the change as it stands, with amendments (which), or something else. The drafting session puts the answer to the owner with the draft, and the owner decides. Not sent: a stamp, a fix to a reference or a key, and words the owner dictates whole. Where no rules session is running, the queue session starts one from `rules/rules-session.md`.
 
 A rule in `rules/content.md`, `rules/languages.md` or `rules/running.md` changes only on the owner's word: a request to add, change or drop a rule, or an answer to a question in `work/questions.md` that settles a general point. Then, in one commit:
 1. Append the owner's words, verbatim and dated, to `rules/owner-words/<year>-<month>.md`.
@@ -54,7 +58,7 @@ A rule in `rules/content.md`, `rules/languages.md` or `rules/running.md` changes
 3. State the rule as it now stands, in the fewest words that will be obeyed: what to do or not do. No dates, no quotations, no history, no "formerly", no "superseded by". A rule that is dropped is deleted, and leaves no line behind.
 4. Move anything that says *how* (a command, a field, a file format, a list of settled cases) to the guide for that topic, and point to it.
 5. Run `./bib rules stamp` (it renumbers the rules and recomputes their keys), then `./bib rules`.
-6. The commit message names the rule changed, its new number and key, and quotes the owner's words.
+6. The commit message names the rule changed, its new number and key, and quotes the owner's words. Where the rules session answered on the change, the message says in a line what it advised, and what the owner took or declined.
 
 The test for a rule: it says what must or must not be done, for any case of its kind. A decision that settles one case, one entry or one run is not a rule: it is carried out in the data and recorded in that commit's message, and nowhere else.
 
@@ -104,6 +108,7 @@ A design or proposal for the owner is one file in `work/proposals/`. When the ow
 | `rules/content.md` | 36 KB |
 | `rules/languages.md` | 12 KB |
 | `rules/running.md` | 14 KB |
+| `rules/rules-session.md` | 6 KB |
 | each role brief | 6 KB |
 | `work/queue.md` | 40 items, 16 KB |
 | `work/questions.md` | 12 questions, 10 KB |
