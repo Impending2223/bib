@@ -59,6 +59,8 @@ R2. Settled under C15 (open cases: `work/questions.md`, "Places' parents"). Days
 - Katanga: the Congo (Léopoldville) and Katanga, contested, from July 11, 1960; the Congo alone from Jan. 1963. Biafra: Nigeria and Biafra, contested, from May 30, 1967; Nigeria alone from Jan. 15, 1970.
 - North Yemen: itself through the civil war. Aden and its protectorates: the United Kingdom; South Yemen from Nov. 30, 1967. The Federation of South Arabia is no place.
 - Bangladesh: Pakistan; contested from Mar. 26, 1971; itself from Dec. 16, 1971.
+- Sabah and Sarawak, 1963-66, and West New Guinea, 1962: contested, by Indonesia's raids and paratroop drops, in the places the fighting reached, while it lasted.
+- The NEFA: India; contested, Mainland China and India, in the war of Oct. 20-Nov. 21, 1962.
 - Goa, Daman and Diu: Portugal; contested Dec. 18-19, 1961; India from Dec. 19, 1961.
 - West New Guinea: the Netherlands; no parent from Oct. 1, 1962 (the UN has no territory); Indonesia from May 1, 1963.
 - Gaza, Sinai, the West Bank with East Jerusalem, the Golan Heights: Egypt, Jordan or Syria; contested June 5-10, 1967; Israel from June 10, 1967.
