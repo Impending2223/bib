@@ -1,7 +1,8 @@
 # The pages' size budget and the splits it directs (tools/bib/pages.py, its docstring; ./bib pages, ./bib pages --plan).
 # budget: bytes a page may hold, its HTML alone; budgets: a family's own; fill: a split packs its parts to this share
 # of the budget; exempt: reported, never split. The rest is the plan, written by `./bib pages --plan` (by hand only to
-# set a split aside): names, a letter in surname ranges; works, a page a letter; executive and congress, their top
+# set a split aside): names, a letter in surname ranges, a person's entry in years; works, a page a letter;
+# executive and congress, their top
 # sections in parts; threads, a thread's page in parts by date; places, a place's the same; retired, the pages a
 # split replaced, each forwarding
 # its old links. The calendar's parts are in
@@ -69,6 +70,15 @@ names:
     from: chen-yi
     label: Chen Yi
     only: chen-yi
+    years:
+    - page: names-chenyi-1960-63
+      from: 1960
+      to: 1963
+      label: Chen Yi, 1960–63
+    - page: names-chenyi-1964-69
+      from: 1964
+      to: 1969
+      label: Chen Yi, 1964–69
   - page: names-chenyo-chenyi
     from: chen-yo
     label: Chen, Yo–Chen, Yi
@@ -96,7 +106,21 @@ names:
     label: Da–Deng, F
   - page: names-dengx-dengx
     from: deng-x
-    label: Deng, X–Deng, X
+    label: Deng Xiaoping
+    only: deng-xiaoping
+    years:
+    - page: names-dengxiaoping-1960-62
+      from: 1960
+      to: 1962
+      label: Deng Xiaoping, 1960–62
+    - page: names-dengxiaoping-1963-65
+      from: 1963
+      to: 1965
+      label: Deng Xiaoping, 1963–65
+    - page: names-dengxiaoping-1966-76
+      from: 1966
+      to: 1976
+      label: Deng Xiaoping, 1966–76
   - page: names-dengy-deng
     from: deng-y
     label: Deng, Y–Deng
@@ -117,6 +141,19 @@ names:
     from: eisenhower-dwight-d
     label: Eisenhower, Dwight D.
     only: eisenhower-dwight-d
+    years:
+    - page: names-eisenhowerdwightd-1953
+      from: 1953
+      to: 1953
+      label: Eisenhower, Dwight D., 1953
+    - page: names-eisenhowerdwightd-1960
+      from: 1960
+      to: 1960
+      label: Eisenhower, Dwight D., 1960
+    - page: names-eisenhowerdwightd-1961-69
+      from: 1961
+      to: 1969
+      label: Eisenhower, Dwight D., 1961–69
   - page: names-eisenhowerj-ez
     from: eisenhower-j
     label: Eisenhower, J–Ez
@@ -189,6 +226,31 @@ names:
     from: johnson-lyndon-b
     only: johnson-lyndon-b
     label: Johnson, Lyndon B.
+    years:
+    - page: names-johnsonlyndonb-1908-63
+      from: 1908
+      to: 1963
+      label: Johnson, Lyndon B., 1908–63
+    - page: names-johnsonlyndonb-1964
+      from: 1964
+      to: 1964
+      label: Johnson, Lyndon B., 1964
+    - page: names-johnsonlyndonb-1965
+      from: 1965
+      to: 1965
+      label: Johnson, Lyndon B., 1965
+    - page: names-johnsonlyndonb-1966
+      from: 1966
+      to: 1966
+      label: Johnson, Lyndon B., 1966
+    - page: names-johnsonlyndonb-1967
+      from: 1967
+      to: 1967
+      label: Johnson, Lyndon B., 1967
+    - page: names-johnsonlyndonb-1968-73
+      from: 1968
+      to: 1973
+      label: Johnson, Lyndon B., 1968–73
   - page: names-johnsonm-jz
     from: johnson-m
     label: Johnson, M–Jz
@@ -203,6 +265,23 @@ names:
     from: kennedy-john-f
     only: kennedy-john-f
     label: Kennedy, John F.
+    years:
+    - page: names-kennedyjohnf-1917-60
+      from: 1917
+      to: 1960
+      label: Kennedy, John F., 1917–60
+    - page: names-kennedyjohnf-1961
+      from: 1961
+      to: 1961
+      label: Kennedy, John F., 1961
+    - page: names-kennedyjohnf-1962
+      from: 1962
+      to: 1962
+      label: Kennedy, John F., 1962
+    - page: names-kennedyjohnf-1963-93
+      from: 1963
+      to: 1993
+      label: Kennedy, John F., 1963–93
   - page: names-kennedyjos-kennedyri
     from: kennedy-jos
     label: Kennedy, Jos–Kennedy, Ri
@@ -210,6 +289,15 @@ names:
     from: kennedy-robert-f
     label: Kennedy, Robert F.
     only: kennedy-robert-f
+    years:
+    - page: names-kennedyrobertf-1925-66
+      from: 1925
+      to: 1966
+      label: Kennedy, Robert F., 1925–66
+    - page: names-kennedyrobertf-1967-69
+      from: 1967
+      to: 1969
+      label: Kennedy, Robert F., 1967–69
   - page: names-kennedyw-kho
     from: kennedy-w
     label: Kennedy, W–Kho
@@ -257,6 +345,19 @@ names:
     from: liu-shaoqi
     label: Liu Shaoqi
     only: liu-shaoqi
+    years:
+    - page: names-liushaoqi-1960-62
+      from: 1960
+      to: 1962
+      label: Liu Shaoqi, 1960–62
+    - page: names-liushaoqi-1963-65
+      from: 1963
+      to: 1965
+      label: Liu Shaoqi, 1963–65
+    - page: names-liushaoqi-1966-69
+      from: 1966
+      to: 1969
+      label: Liu Shaoqi, 1966–69
   - page: names-liuz-llor
     from: liuz
     label: Liuz–Llor
@@ -280,6 +381,35 @@ names:
     from: mao-zedong
     only: mao-zedong
     label: Mao Zedong
+    years:
+    - page: names-maozedong-1960
+      from: 1960
+      to: 1960
+      label: Mao Zedong, 1960
+    - page: names-maozedong-1961-62
+      from: 1961
+      to: 1962
+      label: Mao Zedong, 1961–62
+    - page: names-maozedong-1963-64
+      from: 1963
+      to: 1964
+      label: Mao Zedong, 1963–64
+    - page: names-maozedong-1965
+      from: 1965
+      to: 1965
+      label: Mao Zedong, 1965
+    - page: names-maozedong-1966
+      from: 1966
+      to: 1966
+      label: Mao Zedong, 1966
+    - page: names-maozedong-1967-68
+      from: 1967
+      to: 1968
+      label: Mao Zedong, 1967–68
+    - page: names-maozedong-1969-76
+      from: 1969
+      to: 1976
+      label: Mao Zedong, 1969–76
   - page: names-mar-mccarthyc
     from: mar
     label: Mar–Mccarthy, C
@@ -336,7 +466,21 @@ names:
     label: Pa–Peng, M
   - page: names-pengz-peng
     from: peng-z
-    label: Peng, Z–Peng
+    label: Peng Zhen
+    only: peng-zhen
+    years:
+    - page: names-pengzhen-1960-62
+      from: 1960
+      to: 1962
+      label: Peng Zhen, 1960–62
+    - page: names-pengzhen-1963-65
+      from: 1963
+      to: 1965
+      label: Peng Zhen, 1963–65
+    - page: names-pengzhen-1966-69
+      from: 1966
+      to: 1969
+      label: Peng Zhen, 1966–69
   - page: names-penn-perri
     from: penn
     label: Penn–Perri
@@ -424,6 +568,15 @@ names:
     from: yang-shangkun
     label: Yang Shangkun 杨尚昆
     only: yang-shangkun
+    years:
+    - page: names-yangshangkun-1960-62
+      from: 1960
+      to: 1962
+      label: Yang Shangkun, 1960–62
+    - page: names-yangshangkun-1963-69
+      from: 1963
+      to: 1969
+      label: Yang Shangkun, 1963–69
   - page: names-yangshangl-yef
     from: yang-shangl
     label: Yang, Shangl–Ye, F
@@ -444,6 +597,39 @@ names:
     from: zhou-enlai
     only: zhou-enlai
     label: Zhou Enlai
+    years:
+    - page: names-zhouenlai-1960
+      from: 1960
+      to: 1960
+      label: Zhou Enlai, 1960
+    - page: names-zhouenlai-1961-62
+      from: 1961
+      to: 1962
+      label: Zhou Enlai, 1961–62
+    - page: names-zhouenlai-1963
+      from: 1963
+      to: 1963
+      label: Zhou Enlai, 1963
+    - page: names-zhouenlai-1964
+      from: 1964
+      to: 1964
+      label: Zhou Enlai, 1964
+    - page: names-zhouenlai-1965
+      from: 1965
+      to: 1965
+      label: Zhou Enlai, 1965
+    - page: names-zhouenlai-1966
+      from: 1966
+      to: 1966
+      label: Zhou Enlai, 1966
+    - page: names-zhouenlai-1967-68
+      from: 1967
+      to: 1968
+      label: Zhou Enlai, 1967–68
+    - page: names-zhouenlai-1969-76
+      from: 1969
+      to: 1976
+      label: Zhou Enlai, 1969–76
   - page: names-zhous-zho
     from: zhou-s
     label: Zhou, S–Zho

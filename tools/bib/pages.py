@@ -12,8 +12,10 @@ pages.yaml, the one place for both:
     budgets         a family's own budget (cal: the owner's page-size rule for the calendar, "some 8 MB", Nov. 12)
     fill            a split packs its parts to this share of the budget, room to grow before the next split
     exempt          {page: why}: reported, never split (series.html, the one-page reader)
-    names           {letter: [{page, from, label}]}: a letter's page over budget, in surname ranges, each part by the
-                    first key it holds (a person's key, `lives.key_of`; one person is never split)
+    names           {letter: [{page, from, label, only, years}]}: a letter's page over budget, in surname ranges, each
+                    part by the first key it holds (a person's key, `lives.key_of`; one person never on two ranges);
+                    a page of one person bounded to him (`only`), and his entry over budget in ranges of years
+                    (`years`: [{page, from, to, label}], STYLE 6), his old page then forwarding
     works           {by: letter}: the A–Z bibliography a page a letter (works-a.html ...; works.html the index)
     executive, congress   {parts: [{page, label, sections: [h2 id, ...]}]}: the page cut at its own top sections
                     (the terms; the Congresses), each part a page, the old page the index
@@ -40,6 +42,21 @@ STYLE:
     map (forward_script; compressed by an anchor's first word where that word names one part).
  5. Navigation: each part carries its family's bar (the A–Z, a split letter's ranges under it, the terms, the
     Congresses), the page's own unlinked, and at its foot the part before and after ("‹ Ma–Mc · Index · Md–Mi ›").
+ 6. One person's Names entry over budget (the owner, Dec. 19, 2026: "the first split of a single name entry should
+    carve the name at the "year" mark, but I'm not sure we should jump to "Deng Xiaoping, 1961," "Deng Xiaoping,
+    1962" before we need to"): cut at the year marks of its Life (a paragraph or a day's block goes with the year of
+    its first sentence), its years packed in order to the fill as a letter's persons are (pack), so as few pages as
+    hold it, a year alone on a page only where the years beside it do not fit with it; a single year over budget is
+    reported, not cut finer. The head (the description, "In the series") on the first page, the lists after the Life
+    (the record, Publications ... Secondary sources) on the last. Each page labelled by the person and its years
+    ("Zhou Enlai, 1960–62"; the page names-zhouenlai-1960-62), in the letter's bar and in the sequence in place of
+    his one page; its h1 "Names: Zhou Enlai, 1960–62", a later page's h2 his name and its years. The plan from the
+    sizes the Names build measured (.cache/pages-map.json `names-years`: an entry alone on a page, by year). Links:
+    his key, his heading's and the forms joined in his entry on the first page (names_href); an entry's anchor
+    ('<key>~cal.1965-…', its footnotes' 'fn-'/'fr-') on the page of its id's year, the build's exceptions (an entry
+    shown in another year) in a map; each page of his years forwards an anchor it does not hold to the one that does
+    (years_script), and his old page, and a retired page of his years, forward by the same rule (person_stub). A
+    later plan keeps a page of his years within budget as it is and cuts again only one over (recut_years).
 """
 import bisect
 import html
@@ -115,14 +132,18 @@ def names_parts(letter):
 
 
 def names_page(letter, key):
-    """The page (without .html) that holds the person keyed `key` filed under `letter`."""
+    """The page (without .html) that holds the person keyed `key` filed under `letter`; or the anchor `key` of an entry
+    in his Life ('zhou-enlai~cal.1965-…', its footnotes' 'fn-zhou-enlai~…'): a person in years, the year's page."""
     ps = names_parts(letter)
     if not ps:
         return f"names-{letter}"
+    who = person_of(key)
     froms = [str(p["from"]) for p in ps]
-    i = max(0, bisect.bisect_right(froms, key) - 1)
-    if ps[i].get("only") and key != str(ps[i]["only"]) and i + 1 < len(ps):    # a page of one person: his alone
+    i = max(0, bisect.bisect_right(froms, who) - 1)
+    if ps[i].get("only") and who != str(ps[i]["only"]) and i + 1 < len(ps):    # a page of one person: his alone
         i += 1
+    if ps[i].get("years") and who == str(ps[i].get("only")):                   # his entry in years (STYLE 6)
+        return year_page(ps[i]["years"], key, NAMES.get("x"))
     return ps[i]["page"]
 
 
@@ -130,16 +151,177 @@ def names_href(letter, key):
     return f"{names_page(letter, key)}.html#{key}"
 
 
+def names_bar(letter):
+    """[(page, label)] a letter's pages as its bar shows them: its ranges, a person in years by his years' pages."""
+    out = []
+    for p in names_parts(letter) or []:
+        if p.get("years"):
+            out += [(q["page"], q.get("label") or q["page"]) for q in p["years"]]
+        else:
+            out.append((p["page"], p.get("label") or p["page"]))
+    return out
+
+
 def names_sequence(letters):
-    """[(page, label, letter)] every Names page in order: a letter, or its ranges."""
+    """[(page, label, letter)] every Names page in order: a letter, or its ranges (a person in years, his years)."""
     out = []
     for L in letters:
-        ps = names_parts(L)
-        if ps:
-            out += [(p["page"], p.get("label") or p["page"], L) for p in ps]
+        if names_parts(L):
+            out += [(pg, lab, L) for pg, lab in names_bar(L)]
         else:
             out.append((f"names-{L}", L.upper(), L))
     return out
+
+
+# ---------------------------------------------------------------- Names: one person's entry in ranges of years
+
+ENTRY_ANCHOR = re.compile(r"^(?:f[nr]-)?(.+?)~cal\.(\d{4})")
+
+
+def person_of(anchor):
+    """The person whose Names page an anchor is on: an entry's in his Life ('zhou-enlai~cal.1965-…') and its footnotes'
+    ('fn-zhou-enlai~…', 'fr-…') by the key before '~'; any other anchor, itself."""
+    m = ENTRY_ANCHOR.match(anchor)
+    return m.group(1) if m else anchor
+
+
+def year_index(years, year):
+    """The index of the part of a person's years [{page, from, ...}] that holds the year: the last whose `from` is at
+    or before it; a year before them all, the first."""
+    i = 0
+    for j, p in enumerate(years[1:], 1):
+        if year is not None and int(p["from"]) <= int(year):
+            i = j
+    return i
+
+
+def year_page(years, anchor, exact=None):
+    """The page of a person's years that holds the anchor: an exception the build found (exact: an entry shown in
+    another year than its id's), else an entry's by the year in its id, else (his key, his heading, the forms joined
+    in his entry) the first."""
+    if exact and anchor in exact:
+        return exact[anchor]
+    m = ENTRY_ANCHOR.match(anchor)
+    return years[year_index(years, int(m.group(2)) if m else None)]["page"]
+
+
+def years_text(a, b, dash="–"):
+    """A range of years as the series writes it: '1966', '1960–64', '1898–1962'."""
+    a, b = int(a), int(b)
+    if a == b:
+        return str(a)
+    return f"{a}{dash}{b % 100:02d}" if a // 100 == b // 100 else f"{a}{dash}{b}"
+
+
+CJK = re.compile(r"\s*[\u2e80-\u9fff\uf900-\ufaff\u3000-\u303f\uac00-\ud7af]+")
+
+
+def names_years(name, key, sizes, target, base=None):
+    """[{page, from, to, label}]: a person's Names entry, its sizes by year [(year, bytes)] in order (the first year's
+    with the entry's head, the last's with its lists), packed in order to the target and cut only at a year's mark:
+    as few pages as hold it, a year alone on a page only where the years beside it do not fit with it (STYLE 6). Each
+    page labelled by the person and its years ("Zhou Enlai, 1960–62"), named by his key and the years
+    (names-zhouenlai-1960-62). None where one page holds it."""
+    runs = pack([(int(y), n) for y, n in sizes], target)
+    if len(runs) < 2:
+        return None
+    nm = CJK.sub("", name).strip() or name
+    base = base or "names-" + re.sub(r"[^a-z]", "", key)
+    return [{"page": f"{base}-{years_text(r[0], r[-1], '-')}", "from": r[0], "to": r[-1],
+             "label": f"{nm}, {years_text(r[0], r[-1])}"} for r in runs]
+
+
+def person_pages(c=None):
+    """{page: (the person's part, his years)}: each person in years, by his old page and each of his years' pages."""
+    c = conf() if c is None else c
+    out = {}
+    for ps in (c.get("names") or {}).values():
+        for p in ps or []:
+            if p.get("years"):
+                out[p["page"]] = (p, p["years"])
+                for q in p["years"]:
+                    out[q["page"]] = (p, p["years"])
+    return out
+
+
+def year_of_page(page):
+    """(the person's part, his years, the index) where page is one of a person's years' pages, else None."""
+    got = person_pages().get(page)
+    if not got or got[0]["page"] == page:
+        return None
+    return got[0], got[1], next(i for i, q in enumerate(got[1]) if q["page"] == page)
+
+
+def retired_years_page(page):
+    """The person's part a retired page of his years belonged to (named by his key: names-zhouenlai-1960-64), or None."""
+    for ps in (conf().get("names") or {}).values():
+        for p in ps or []:
+            if p.get("years") and re.match(re.escape("names-" + re.sub(r"[^a-z]", "", str(p["only"]))) + r"-\d{4}",
+                                           page):
+                return p
+    return None
+
+
+YEARS_JS = r"""function(D,h){
+    var p=D.x[h], m=/~cal\.(\d{4})/.exec(h);
+    if(!p){ p=D.p[0][1]; if(m) for(var i=1;i<D.p.length;i++) if(+m[1]>=D.p[i][0]) p=D.p[i][1]; }
+    return p;
+  }"""
+
+
+def _years_data(years, exact, me):
+    return json.dumps({"p": [[int(q["from"]), q["page"]] for q in years], "x": exact or {}, "me": me},
+                      ensure_ascii=False, sort_keys=True, separators=(",", ":")).replace("</", "<\\/")
+
+
+def years_script(years, me, exact=None):
+    """On each page of a person's years: an anchor it does not hold sent to the page of his years that does (an
+    entry's by its year; STYLE 6)."""
+    return f"""<script>
+/* an anchor of this person's entry another page of his years holds, forwarded there (tools/bib/pages.py, STYLE 6) */
+(function(){{
+  var D={_years_data(years, exact, me)}, at={YEARS_JS};
+  function go(){{
+    var h=location.hash.slice(1); try{{ h=decodeURIComponent(h); }}catch(e){{}}
+    if(!h||document.getElementById(h)) return;
+    var p=at(D,h);
+    if(p&&p!==D.me) location.replace(p+'.html#'+h);
+  }}
+  go(); window.addEventListener('hashchange',go);
+}})();
+</script>"""
+
+
+def person_stub(part, exact=None, name=None):
+    """A person's old Names page, his entry now in years: sends an anchor to the page of his years that holds it;
+    without one, to the first."""
+    years = part["years"]
+    name = name or CJK.sub("", str(part.get("label") or "")).strip() or part["page"]
+    first = years[0]["page"]
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Names: {html.escape(name)}</title>
+<style>:root{{--ink:#1a1a1a;--bg:#f6f4ef}}@media (prefers-color-scheme:dark){{:root{{--ink:#e8e6e1;--bg:#16181c}}}}
+body{{margin:0;padding:3rem 1rem;background:var(--bg);color:var(--ink);font:18px/1.55 Georgia,serif}}
+p{{max-width:36rem;margin:0 auto}}a{{color:inherit}}</style></head>
+<body><p>The name entry of {html.escape(name)} is now on {len(years)} pages, by years: """ + ", ".join(
+        f'<a href="{q["page"]}.html">{html.escape(str(q.get("label") or q["page"]))}</a>' for q in years) + f""". This
+address forwards to the page that holds the entry or the note it named; without one, to the first.</p>
+<noscript><p>Without scripts: <a href="{first}.html">the first of them</a>, or <a href="names.html">the Names
+index</a>.</p></noscript>
+<script>
+/* an old link, forwarded by its anchor to the page of the person's years that holds it (tools/bib/pages.py, STYLE 6) */
+(function(){{
+  var D={_years_data(years, exact, part["page"])}, at={YEARS_JS};
+  function go(){{
+    var h=location.hash.slice(1); try{{ h=decodeURIComponent(h); }}catch(e){{}}
+    location.replace((h?at(D,h):D.p[0][1])+'.html'+(h?'#'+h:''));
+  }}
+  go(); window.addEventListener('hashchange',go);
+}})();
+</script>
+</body></html>
+"""
 
 
 def _before(s):
@@ -516,6 +698,15 @@ def _home(base, anchor):
             exact = names_anchors()
             return exact.get(anchor) or names_page(L, anchor)
         return None
+    pp = person_pages() if base.startswith("names-") else {}
+    if base[:-5] in pp:                 # a person in years: his old page, or one of his years' (STYLE 6)
+        part, years = pp[base[:-5]]
+        h = names_anchors().get(anchor)
+        if h:
+            return h
+        if ENTRY_ANCHOR.match(anchor) or base[:-5] == part["page"]:
+            return year_page(years, anchor, NAMES.get("x"))
+        return None
     if base == "works.html":
         return WORKS.get(anchor) if WORKS else None
     fam = base[:-5]
@@ -599,6 +790,7 @@ def names_stub(letter, alias):
     """A letter's old page (names-m.html), now in ranges: sends an anchor to its range's page, an alias to its
     person's page; with none, to the letter's first range."""
     data = json.dumps({"f": [[str(p["from"]), p["page"]] + ([str(p["only"])] if p.get("only") else [])
+                             + ([[[int(q["from"]), q["page"]] for q in p["years"]]] if p.get("years") else [])
                              for p in names_parts(letter)], "a": alias},
                       ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     first = names_parts(letter)[0]["page"]
@@ -608,8 +800,8 @@ def names_stub(letter, alias):
 <style>:root{{--ink:#1a1a1a;--bg:#f6f4ef}}@media (prefers-color-scheme:dark){{:root{{--ink:#e8e6e1;--bg:#16181c}}}}
 body{{margin:0;padding:3rem 1rem;background:var(--bg);color:var(--ink);font:18px/1.55 Georgia,serif}}
 p{{max-width:36rem;margin:0 auto}}a{{color:inherit}}</style></head>
-<body><p>The names under {letter.upper()} are now on {len(names_parts(letter))} pages: """ + ", ".join(
-        f'<a href="{p["page"]}.html">{p.get("label") or p["page"]}</a>' for p in names_parts(letter)) + f""". This address
+<body><p>The names under {letter.upper()} are now on {len(names_bar(letter))} pages: """ + ", ".join(
+        f'<a href="{pg}.html">{lab}</a>' for pg, lab in names_bar(letter)) + f""". This address
 forwards to the page that holds the person it named; without one, to the first.</p>
 <noscript><p>Without scripts: <a href="{first}.html">the first of them</a>, or <a href="names.html">the Names
 index</a>.</p></noscript>
@@ -621,9 +813,12 @@ index</a>.</p></noscript>
     var h=location.hash.slice(1); try{{ h=decodeURIComponent(h); }}catch(e){{}}
     if(!h){{ location.replace('{first}.html'); return; }}
     if(D.a[h]){{ location.replace(D.a[h]); return; }}
-    var k=0; for(var i=0;i<D.f.length;i++) if(h>=D.f[i][0]) k=i;
-    if(D.f[k][2]&&h!==D.f[k][2]&&k+1<D.f.length) k++;    /* a page of one person: his alone */
-    location.replace(D.f[k][1]+'.html#'+h);
+    var q=h.indexOf('~')>0?h.replace(/^f[nr]-/,'').split('~')[0]:h;    /* an entry in a person's Life: his */
+    var k=0; for(var i=0;i<D.f.length;i++) if(q>=D.f[i][0]) k=i;
+    if(D.f[k][2]&&q!==D.f[k][2]&&k+1<D.f.length) k++;    /* a page of one person: his alone */
+    var p=D.f[k][1], Y=D.f[k][2]===q&&D.f[k][3], m=/~cal\\.(\\d{{4}})/.exec(h);
+    if(Y){{ p=Y[0][1]; if(m) for(var j=1;j<Y.length;j++) if(+m[1]>=Y[j][0]) p=Y[j][1]; }}   /* his entry in years */
+    location.replace(p+'.html#'+h);
   }}
   go(); window.addEventListener('hashchange',go);
 }})();
@@ -699,8 +894,17 @@ def measure(out):
         over = n > b and not exempt(name)
         rows.append({"page": name, "bytes": n, "units": units, "unit": unit, "budget": b,
                      "over": over, "exempt": exempt(name), "stub": stubbed(text), "family": fam,
-                     "alone": over and fam == "names" and units == 1})    # one person: no split divides him
+                     "alone": over and fam == "names" and units == 1 and one_year(name)})   # no split divides it
     return sorted(rows, key=lambda r: -r["bytes"])
+
+
+def one_year(name):
+    """A page of one person's entry that holds one year of it: no split by years divides it (STYLE 6)."""
+    got = year_of_page(name[:-5] if name.endswith(".html") else name)
+    if not got:
+        return False
+    q = got[1][got[2]]
+    return q.get("to") is not None and int(q["from"]) == int(q["to"])
 
 
 def _sizes_of(text, rx_start, end_marks=("</main>",)):
@@ -722,6 +926,8 @@ def propose(out, rows=None):
     if "names" in over:
         letters = {}
         of = {f"{p['page']}.html": L for L, ps in (conf().get("names") or {}).items() for p in ps}   # a range's letter
+        of.update({f"{q['page']}.html": L for L, ps in (conf().get("names") or {}).items() for p in ps
+                   for q in p.get("years") or []})                                          # a person's years'
         for r in rows:
             m = re.match(r"^names-([a-z])\.html$", r["page"])
             L = m.group(1) if m else of.get(r["page"])
@@ -755,10 +961,22 @@ def propose(out, rows=None):
                 continue
             by = {x["page"]: x for x in rs}                              # a letter in ranges: a range within
             cut, changed = [], False                                     # budget kept as it is; one over, re-cut
-            for part in old:
+            for k, part in enumerate(old):
+                if part.get("years"):                                    # a person in years: a page of them over
+                    got = recut_years(part, by, target)                  # budget planned again alone (STYLE 6)
+                    cut.append(got or dict(part))
+                    changed = changed or bool(got)
+                    continue
                 x = by.get(f"{part['page']}.html")
                 if not x or not x["over"] or x.get("alone"):
                     cut.append(dict(part))
+                    continue
+                if x["units"] == 1:                                      # one person over budget: his entry in
+                    got = LV.findall(open(pages_[x["page"]], encoding="utf-8").read())  # years (STYLE 6)
+                    got = person_years(part, str(part.get("only") or (got[0] if got else "")), target,
+                                       last=k == len(old) - 1)
+                    cut.append(got or dict(part))
+                    changed = changed or bool(got)
                     continue
                 sizes, nm, oh = measured([x])
                 sub = names_ranges(L, sizes, target - oh, nm)
@@ -834,6 +1052,78 @@ def propose(out, rows=None):
         if c:
             prop["cal"] = c
     return prop
+
+
+# ---------------------------------------------------------------- Names: a person's entry in years, planned (STYLE 6)
+
+YEARS_CACHE = "names-years"
+
+
+def names_cache():
+    """{person key: {letter, name, years: [[year, bytes]], fixed}}: the sizes by year of each entry alone on a Names
+    page, as the last build of the Names measured them (lives.pages): fixed, the page's bytes around the entry."""
+    return load_cache().get(YEARS_CACHE) or {}
+
+
+def save_names_cache(got):
+    """The Names build's measures (names_cache), merged into .cache/pages-map.json."""
+    c = load_cache()
+    c.setdefault(YEARS_CACHE, {}).update(got)
+    os.makedirs(os.path.dirname(CACHE), exist_ok=True)
+    store.atomic_write(CACHE, json.dumps(c, sort_keys=True, separators=(",", ":")))
+
+
+def person_years(part, key, target, last=False):
+    """A page holding one person, over budget: the part again with his entry in years (`only`, `years`), or None
+    where the build has not measured him or one page holds him. A range that holds him alone is bounded to him
+    (`only`) and labelled by his name, unless it is the letter's last (a person filed after him would have no
+    page)."""
+    if not part.get("only") and last:
+        return None
+    data = names_cache().get(key)
+    if not data:
+        return None
+    yrs = names_years(data["name"], key, data["years"], target - int(data.get("fixed") or 0))
+    if not yrs:
+        return None
+    out = dict(part)
+    if not part.get("only"):
+        out.update(only=key, label=data["name"])
+    out["years"] = yrs
+    return out
+
+
+def recut_years(part, by, target):
+    """A person in years planned again: a page of his years within budget kept as it is; one over cut again alone,
+    its first page keeping its `from` (STYLE 6). None where nothing changes."""
+    data = names_cache().get(str(part["only"]))
+    years = part["years"]
+    if not data:
+        return None
+    new, changed = [], False
+    for i, q in enumerate(years):
+        x = by.get(f"{q['page']}.html")
+        if not x or not x["over"] or x.get("alone"):
+            new.append(dict(q))
+            continue
+        hi = int(years[i + 1]["from"]) if i + 1 < len(years) else None
+        sizes = [(y, n) for y, n in data["years"] if (i == 0 or int(y) >= int(q["from"])) and (hi is None or int(y) < hi)]
+        sub = names_years(data["name"], str(part["only"]), sizes, target - int(data.get("fixed") or 0))
+        if not sub:
+            new.append(dict(q))
+            continue
+        if i:
+            sub[0]["from"] = q["from"]
+        new += sub
+        changed = True
+    if not changed:
+        return None
+    seen = set()
+    for q in new:
+        while q["page"] in seen:
+            q["page"] += "x"
+        seen.add(q["page"])
+    return dict(part, years=new)
 
 
 # ---------------------------------------------------------------- the Threads (threads.py, STYLE 6): a thread by date
@@ -1046,7 +1336,8 @@ def apply_calendar(props, path=None):
 HEAD = """# The pages' size budget and the splits it directs (tools/bib/pages.py, its docstring; ./bib pages, ./bib pages --plan).
 # budget: bytes a page may hold, its HTML alone; budgets: a family's own; fill: a split packs its parts to this share
 # of the budget; exempt: reported, never split. The rest is the plan, written by `./bib pages --plan` (by hand only to
-# set a split aside): names, a letter in surname ranges; works, a page a letter; executive and congress, their top
+# set a split aside): names, a letter in surname ranges, a person's entry in years; works, a page a letter;
+# executive and congress, their top
 # sections in parts; threads, a thread's page in parts by date; places, a place's the same; retired, the pages a
 # split replaced, each forwarding
 # its old links. The calendar's parts are in
@@ -1069,6 +1360,7 @@ def live_pages(c=None):
     c = conf() if c is None else c
     out = {"names", "works", "executive", "congress"}
     out |= {p["page"] for ps in (c.get("names") or {}).values() for p in ps or []}
+    out |= set(person_pages(c))                              # a person in years: his years' pages (his old page too)
     for fam in ("executive", "congress"):
         out |= {p["page"] for p in ((c.get(fam) or {}).get("parts") or [])}
     if (c.get("works") or {}).get("by") == "letter":
@@ -1088,9 +1380,9 @@ def plan(out):
     if prop.get("names"):
         names = dict(c.get("names") or {})
         for L, rng in prop["names"].items():
-            old = [p["page"] for p in names.get(L) or []]
+            old = _pages_of(names.get(L))
             names[L] = rng
-            retired += [p for p in old if p not in {x["page"] for x in rng}]
+            retired += [p for p in old if p not in set(_pages_of(rng))]
         c["names"] = dict(sorted(names.items()))
     if prop.get("works"):
         c["works"] = prop["works"]
@@ -1114,6 +1406,11 @@ def plan(out):
     return prop, cal
 
 
+def _pages_of(ps):
+    """Every page a letter's plan names: its ranges, and a person's years."""
+    return [p["page"] for p in ps or []] + [q["page"] for p in ps or [] for q in p.get("years") or []]
+
+
 def one_person_warnings(rows):
     """A Names page labelled for one person: bounded to him (`only`), and holding him alone (STYLE 2)."""
     units = {r["page"]: r["units"] for r in rows if r["family"] == "names"}
@@ -1123,7 +1420,11 @@ def one_person_warnings(rows):
             label = str(p.get("label") or "")
             if "–" in label:
                 continue
-            n = units.get(f"{p['page']}.html")
+            n = None if p.get("years") else units.get(f"{p['page']}.html")    # in years: his old page a stub
+            for q in p.get("years") or []:
+                m = units.get(f"{q['page']}.html")
+                if m is not None and m != 1:
+                    out.append(f"warn: {q['page']} is a page of the years of {label} and holds {m} persons")
             if not p.get("only") and 0 < ps.index(p) < len(ps) - 1:
                 out.append(f"warn: {p['page']} is labelled for one person ({label}) but not bounded to him "
                            f"(pages.yaml `only:`): a person filed beside him would land on it")
@@ -1136,18 +1437,19 @@ def report(rows, prop=None):
     """The table `./bib pages` prints."""
     def mb(n):
         return f"{n / MB:.1f} MB" if n >= 100_000 else f"{n / 1000:.0f} KB"
-    out = [f"{'page':<28} {'size':>9} {'units':>16}  budget"]
+    out = [f"{'page':<36} {'size':>9} {'units':>16}  budget"]
     for r in rows:
         if r["stub"]:
             continue
-        mark = ("OVER, one person: no split divides him" if r.get("alone") else "OVER") if r["over"] else (
+        mark = ("OVER, one year of one person: no split by years divides it" if r.get("alone") else "OVER") if r["over"] else (
             "exempt" if r["exempt"] else "")
-        out.append(f"{r['page']:<28} {mb(r['bytes']):>9} {r['units']:>8,} {r['unit']:<7}  {mb(r['budget']):>6} {mark}")
+        out.append(f"{r['page']:<36} {mb(r['bytes']):>9} {r['units']:>8,} {r['unit']:<7}  {mb(r['budget']):>6} {mark}")
     stubs = [r["page"] for r in rows if r["stub"]]
     over = [r for r in rows if r["over"]]
     out.append(f"{len(rows) - len(stubs)} pages, {sum(r['bytes'] for r in rows if not r['stub']) / MB:.0f} MB; "
                f"{len(stubs)} forwarding stubs; {len(over)} over budget"
-               + (f" ({sum(1 for r in over if r.get('alone'))} a single person's Names entry, which no split divides)"
+               + (f" ({sum(1 for r in over if r.get('alone'))} a single year of one person's Names entry, which no split "
+                  "by years divides)"
                   if any(r.get("alone") for r in over) else ""))
     for r in rows:
         if r["exempt"] and not r["stub"]:
@@ -1157,7 +1459,9 @@ def report(rows, prop=None):
         out.append("")
         out.append("Proposed splits (./bib pages --plan writes them; then ./bib build, ./bib links, ./bib pages):")
         for L, rng in (prop.get("names") or {}).items():
-            out.append(f"  names-{L}: " + ", ".join(f"{p['page']} ({p['label']})" for p in rng))
+            out.append(f"  names-{L}: " + ", ".join(f"{p['page']} ({p['label']})" + (
+                " in years: " + ", ".join(f"{q['page']} ({q['label']})" for q in p["years"]) if p.get("years") else "")
+                for p in rng))
         if prop.get("works"):
             out.append("  works: a page a letter (works-a.html ...), works.html the index")
         for fam in ("executive", "congress"):
