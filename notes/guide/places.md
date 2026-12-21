@@ -53,7 +53,7 @@ R2. Settled under C15 (open cases: `work/questions.md`, "Places' parents"). Days
 - Syria: Egypt from Feb. 22, 1958; itself from Sept. 28, 1961.
 - Tanganyika: the United Kingdom; itself from Dec. 9, 1961. From the union, Apr. 26, 1964, the same place is named Tanzania (the United Republic, so named from Oct. 29, 1964), as the UAR's place is still named Egypt. Zanzibar: the United Kingdom; itself from Dec. 10, 1963; Tanzania's child from Apr. 26, 1964.
 - Singapore: the United Kingdom (its self-government from June 3, 1959 covered internal affairs only); Malaysia from Sept. 16, 1963; itself from Aug. 9, 1965. Sabah (North Borneo) and Sarawak: the United Kingdom; Malaysia from Sept. 16, 1963. Malaya's place is named Malaysia from Sept. 16, 1963, by the same logic as Tanzania's.
-- Rhodesia: itself from its declaration of independence, Nov. 11, 1965.
+- Southern Rhodesia: named Rhodesia from Oct. 24, 1964; itself from its declaration of independence, Nov. 11, 1965. Nyasaland: itself, named Malawi, from July 6, 1964. Northern Rhodesia: itself, named Zambia, from Oct. 24, 1964. Until then the United Kingdom's, by way of Rhodesia and Nyasaland while the Federation lasted (`work/questions.md`, "Places' parents").
 - Algeria: France; contested from the war's start, Nov. 1, 1954; itself from July 3, 1962.
 - Portugal's colonies: Portugal; contested where and while the wars of liberation were fought on the ground; each itself from its independence.
 - Katanga: the Congo (Léopoldville) and Katanga, contested, from July 11, 1960; the Congo alone from Jan. 1963. Biafra: Nigeria and Biafra, contested, from May 30, 1967; Nigeria alone from Jan. 15, 1970.
