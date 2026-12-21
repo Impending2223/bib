@@ -79,6 +79,7 @@ The Encyclopedia of Alabama says that in the early 1960s the federal government 
 
 - Andrew J. Dunar & Stephen P. Waring, *Power to Explore* (1999): has a card (`w.dunar-power-to-explore`), cited only as "To check." [repo]
 - Roger E. Bilstein, *Stages to Saturn*, and W. Henry Lambright, *Powering Apollo*: have cards, cited only as "To check." [repo]
+- Free copies, confirmed Dec. 20, 2026: Dunar and Waring, the whole book (NASA SP-4313, 729 pages, with a text layer, 642 MB), at https://ntrs.nasa.gov/citations/20000031366; Bilstein (NASA SP-4206) at https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf. Lambright and the five uncarded books are not on the Drive (inventory of Dec. 1); no free copy of them was looked for.
 - Richard Paul & Steven Moss, *We Could Not Fail* (2015): no card. https://www.jstor.org/stable/10.7560/772496. [snippet]
 - Monique Laney, *German Rocketeers in the Heart of Dixie* (2015): no card. [memory]
 - Brian C. Odom & Stephen P. Waring, eds., *NASA and the Long Civil Rights Movement* (2019): no card. [memory]
