@@ -62,4 +62,4 @@ R2. Settled under C15 (open cases: `work/questions.md`, "Places' parents"). Days
 - Goa, Daman and Diu: Portugal; contested Dec. 18-19, 1961; India from Dec. 19, 1961.
 - West New Guinea: the Netherlands; no parent from Oct. 1, 1962 (the UN has no territory); Indonesia from May 1, 1963.
 - Gaza, Sinai, the West Bank with East Jerusalem, the Golan Heights: Egypt, Jordan or Syria; contested June 5-10, 1967; Israel from June 10, 1967.
-- Aksai Chin: Mainland China. Kashmir: each side of the ceasefire line of 1949 its holder's.
+- Kashmir, partitioned by the ceasefire line of 1949 (the Line of Control from Dec. 1972), which held for most of the span: Jammu and Kashmir (the Valley, Jammu, Ladakh), a region of India; Azad Kashmir and Gilgit and Baltistan (the Northern Areas from 1970), regions of Pakistan; Aksai Chin, and from Mar. 2, 1963 the Shaksgam Valley, Mainland China. Contested, India and Pakistan, in the fighting of Aug. 5-Sept. 23, 1965 and Dec. 3-17, 1971. No place is named "Kashmir": an entry on the dispute takes every part it concerns.
