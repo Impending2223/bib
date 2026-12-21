@@ -263,7 +263,8 @@ def cmd_links(series, a):
 
 def cmd_pages(series, a):
     """Every built page's size against its budget, and the splits it directs (tools/bib/pages.py); exit 1 while a page
-    not exempt is over budget and a split could bring it in (one person's Names entry, which none divides, reported)."""
+    not exempt is over budget and a split could bring it in (a page of one year of one person's Names entry, which no
+    split by years divides, reported)."""
     from . import pages
     rows = pages.measure(OUT_DIR())
     if not rows:

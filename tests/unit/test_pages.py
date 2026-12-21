@@ -298,3 +298,186 @@ def test_one_person_page_warned(monkeypatch):
     text = pages.report(rows)
     assert "warn" in text and "names-johnsonlyndonb" in text
     pages.reset()
+
+
+# ---------------------------------------------------------------- one person's entry in years (STYLE 6; Dec. 21, 2026)
+
+ZY = [{"page": "names-zhouenlai-1960-61", "from": 1960, "to": 1961, "label": "Zhou Enlai, 1960–61"},
+      {"page": "names-zhouenlai-1962", "from": 1962, "to": 1962, "label": "Zhou Enlai, 1962"},
+      {"page": "names-zhouenlai-1963-76", "from": 1963, "to": 1976, "label": "Zhou Enlai, 1963–76"}]
+ZP = [{"page": "names-za-zhoue", "from": "z", "label": "Za–Zhou, E"},
+      {"page": "names-zhouenlai", "from": "zhou-enlai", "only": "zhou-enlai", "label": "Zhou Enlai", "years": ZY},
+      {"page": "names-zhouf-zz", "from": "zhou-f", "label": "Zhou, F–Zz"}]
+
+
+@pytest.mark.parametrize("a,b,text", [(1966, 1966, "1966"), (1960, 1964, "1960–64"), (1898, 1962, "1898–1962"),
+                                      (1960, 1961, "1960–61")])
+def test_years_text(a, b, text):
+    assert pages.years_text(a, b) == text
+
+
+def test_names_years_packed_no_finer_than_needed():
+    """Packed in order to the target, cut only at a year: as few pages as hold it; a year alone only where the years
+    beside it do not fit with it; none where one page holds it."""
+    sizes = [(1960, 30), (1961, 30), (1962, 50), (1963, 20), (1964, 20), (1976, 5)]
+    got = pages.names_years("Zhou Enlai 周恩来", "zhou-enlai", sizes, 70)
+    assert got == [{"page": "names-zhouenlai-1960-61", "from": 1960, "to": 1961, "label": "Zhou Enlai, 1960–61"},
+                   {"page": "names-zhouenlai-1962-63", "from": 1962, "to": 1963, "label": "Zhou Enlai, 1962–63"},
+                   {"page": "names-zhouenlai-1964-76", "from": 1964, "to": 1976, "label": "Zhou Enlai, 1964–76"}]
+    assert pages.names_years("Zhou Enlai", "zhou-enlai", sizes, 1000) is None
+    assert [q["label"] for q in pages.names_years("Zhou Enlai", "zhou-enlai", sizes, 120)] == [
+        "Zhou Enlai, 1960–62", "Zhou Enlai, 1963–76"]                     # never by single years first
+
+
+@pytest.mark.parametrize("key,page", [
+    ("zhou-enlai", "names-zhouenlai-1960-61"),                          # his key and heading: the first page
+    ("zhou-enlai~cal.1961-03-02.china-leadership", "names-zhouenlai-1960-61"),
+    ("zhou-enlai~cal.1962-01-01.china", "names-zhouenlai-1962"),
+    ("fn-zhou-enlai~cal.1962-01-01.china", "names-zhouenlai-1962"),     # its footnotes' anchors with it
+    ("fr-zhou-enlai~cal.1970-04.china-2", "names-zhouenlai-1963-76"),
+    ("zhou-enlai~cal.1959-12-31.china", "names-zhouenlai-1960-61"),     # before his years: the first
+    ("zhou-enlai-x", "names-zhouf-zz"),                                 # another person after him: not his
+    ("zhou-e", "names-za-zhoue"),
+])
+def test_names_page_in_years(monkeypatch, key, page):
+    conf_(monkeypatch, {"names": {"z": ZP}})
+    assert pages.names_page("z", key) == page
+    pages.reset()
+
+
+def test_names_page_in_years_exception(monkeypatch):
+    """An entry the build shows in another year than its id's: by the build's map."""
+    conf_(monkeypatch, {"names": {"z": ZP}})
+    pages.NAMES["x"] = {"zhou-enlai~cal.1961-12-31.china": "names-zhouenlai-1962"}
+    assert pages.names_page("z", "zhou-enlai~cal.1961-12-31.china") == "names-zhouenlai-1962"
+    pages.reset()
+
+
+def test_names_bar_and_sequence_in_years(monkeypatch):
+    conf_(monkeypatch, {"names": {"z": ZP}})
+    assert [p for p, _ in pages.names_bar("z")] == ["names-za-zhoue", "names-zhouenlai-1960-61",
+                                                   "names-zhouenlai-1962", "names-zhouenlai-1963-76", "names-zhouf-zz"]
+    seq = pages.names_sequence(["y", "z"])
+    assert seq[0] == ("names-y", "Y", "y") and ("names-zhouenlai-1962", "Zhou Enlai, 1962", "z") in seq
+    assert "names-zhouenlai" not in [p for p, _, _ in seq]                  # his old page, a stub, not in the bar
+    pages.reset()
+
+
+def test_route_in_years(monkeypatch):
+    conf_(monkeypatch, {"names": {"z": ZP}})
+    html = ('<a href="names-zhouenlai.html#zhou-enlai">a</a>'
+            '<a href="names-zhouenlai.html#zhou-enlai~cal.1965-01-01.china">b</a>'
+            '<a href="names-zhouenlai-1960-61.html#fn-zhou-enlai~cal.1962-02-02.china">c</a>'
+            '<a href="names-z.html#zhou-enlai">d</a>'
+            '<a href="names-zhouenlai-1962.html#doc">e</a>')
+    got = pages.route(html)
+    assert 'href="names-zhouenlai-1960-61.html#zhou-enlai"' in got
+    assert 'href="names-zhouenlai-1963-76.html#zhou-enlai~cal.1965-01-01.china"' in got
+    assert 'href="names-zhouenlai-1962.html#fn-zhou-enlai~cal.1962-02-02.china"' in got
+    assert got.count('href="names-zhouenlai-1960-61.html#zhou-enlai"') == 2
+    assert 'href="names-zhouenlai-1962.html#doc"' in got                    # not his entry's: left
+    pages.reset()
+
+
+def test_live_and_retired_years(monkeypatch):
+    c = {"names": {"z": ZP}}
+    live = pages.live_pages(c)
+    assert {"names-zhouenlai", "names-zhouenlai-1962", "names-zhouenlai-1963-76"} <= live
+    conf_(monkeypatch, c)
+    assert pages.retired_years_page("names-zhouenlai-1960-64")["only"] == "zhou-enlai"
+    assert pages.retired_years_page("names-zhous-zz") is None
+    assert pages.year_of_page("names-zhouenlai-1962")[2] == 1 and pages.year_of_page("names-zhouenlai") is None
+    pages.reset()
+
+
+def test_stubs_in_years(monkeypatch):
+    """His old page forwards by the same rule; the letter's old page knows his years."""
+    conf_(monkeypatch, {"names": {"z": ZP}})
+    s = pages.person_stub(ZP[1], {"zhou-enlai~cal.1961-12-31.china": "names-zhouenlai-1962"}, "Zhou Enlai")
+    assert '"p":[[1960,"names-zhouenlai-1960-61"],[1962,"names-zhouenlai-1962"],[1963,"names-zhouenlai-1963-76"]]' in s
+    assert '"x":{"zhou-enlai~cal.1961-12-31.china":"names-zhouenlai-1962"}' in s and "on 3 pages, by years" in s
+    t = pages.names_stub("z", {})
+    assert ('["zhou-enlai","names-zhouenlai","zhou-enlai",[[1960,"names-zhouenlai-1960-61"],'
+            '[1962,"names-zhouenlai-1962"],[1963,"names-zhouenlai-1963-76"]]]') in t
+    assert "/~cal\\.(\\d{4})/" in t
+    y = pages.years_script(ZY, "names-zhouenlai-1962")
+    assert '"me":"names-zhouenlai-1962"' in y and "document.getElementById(h)" in y
+    pages.reset()
+
+
+def _years_cache(monkeypatch, tmp_path, data):
+    path = tmp_path / ".cache" / "pages-map.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    import json
+    path.write_text(json.dumps({"names-years": data}), encoding="utf-8")
+    monkeypatch.setattr(pages, "CACHE", str(path))
+
+
+def test_plan_a_person_in_years(monkeypatch, tmp_path):
+    """A page of one person over budget planned in years from the build's measures, his part bounded to him; a range
+    holding him alone (not bounded) bounded and labelled by his name."""
+    c = {"budget": 3000, "fill": 1.0, "names": {"z": [dict(p) for p in ZP[:1]] + [
+        {"page": "names-zhouenlai", "from": "zhou-enlai", "only": "zhou-enlai", "label": "Zhou Enlai"},
+        {"page": "names-zhouf-zhoux", "from": "zhou-f", "label": "Zhou, F–Zhou, X"},
+        {"page": "names-zhouy-zz", "from": "zhou-y", "label": "Zhou, Y–Zz"}]}}
+    conf_(monkeypatch, c)
+    _years_cache(monkeypatch, tmp_path, {
+        "zhou-enlai": {"letter": "z", "name": "Zhou Enlai", "fixed": 0,
+                       "years": [[1960, 2000], [1961, 1000], [1962, 1500], [1963, 500]]},
+        "zhou-xuan": {"letter": "z", "name": "Zhou Xuan", "fixed": 100, "years": [[1965, 2000], [1966, 2000]]}})
+    out = tmp_path / "build"
+    out.mkdir()
+    names_built(out, "names-za-zhoue", [("zha", 100)])
+    names_built(out, "names-zhouenlai", [("zhou-enlai", 5000)])
+    names_built(out, "names-zhouf-zhoux", [("zhou-xuan", 4000)])
+    names_built(out, "names-zhouy-zz", [("zhu-de", 100)])
+    rows = pages.measure(str(out))
+    assert not any(r["alone"] for r in rows)                      # a split by years can bring them in
+    got = pages.propose(str(out), rows)["names"]["z"]
+    z = got[1]
+    assert z["page"] == "names-zhouenlai" and z["only"] == "zhou-enlai"
+    assert [(q["page"], q["label"]) for q in z["years"]] == [("names-zhouenlai-1960-61", "Zhou Enlai, 1960–61"),
+                                                             ("names-zhouenlai-1962-63", "Zhou Enlai, 1962–63")]
+    x = got[2]
+    assert x["only"] == "zhou-xuan" and x["label"] == "Zhou Xuan" and x["page"] == "names-zhouf-zhoux"
+    assert [q["label"] for q in x["years"]] == ["Zhou Xuan, 1965", "Zhou Xuan, 1966"]
+    assert got[0] == c["names"]["z"][0] and got[3] == c["names"]["z"][3]
+    pages.reset()
+
+
+def test_replan_years_keeps_pages_within_budget(monkeypatch, tmp_path):
+    """A person in years planned again: a page of his years within budget kept; one over cut again alone, keeping
+    its from; a page of one year over reported, not planned (no split by years divides it)."""
+    c = {"budget": 3000, "fill": 1.0, "names": {"z": ZP}}
+    conf_(monkeypatch, c)
+    _years_cache(monkeypatch, tmp_path, {"zhou-enlai": {"letter": "z", "name": "Zhou Enlai", "fixed": 0, "years": [
+        [1960, 1000], [1961, 1000], [1962, 3500], [1963, 2000], [1965, 2000], [1976, 10]]}})
+    out = tmp_path / "build"
+    out.mkdir()
+    names_built(out, "names-za-zhoue", [("zha", 100)])
+    names_built(out, "names-zhouenlai-1960-61", [("zhou-enlai", 2000)])
+    names_built(out, "names-zhouenlai-1962", [("zhou-enlai-y1962", 3500)])
+    names_built(out, "names-zhouenlai-1963-76", [("zhou-enlai-y1963", 4010)])
+    names_built(out, "names-zhouf-zz", [("zhu-de", 100)])
+    rows = pages.measure(str(out))
+    alone = {r["page"] for r in rows if r["alone"]}
+    assert alone == {"names-zhouenlai-1962.html"}
+    got = pages.propose(str(out), rows)["names"]["z"][1]["years"]
+    assert got[:2] == ZY[:2]
+    assert [(q["from"], q["to"]) for q in got[2:]] == [(1963, 1963), (1965, 1976)]
+    text = pages.report(rows)
+    assert "one year of one person" in text
+    pages.reset()
+
+
+def test_life_chunks_years():
+    """The Life's paragraphs and day blocks, each with its first sentence's year; a sentence with none takes the
+    year before it."""
+    from bib import lives
+    s = [lives.sent("", "Undated.", ["A"]), lives.sent("1898-03-05", "Born.", ["B"]),
+         lives.sent("1949", "Premier.", ["C"]), lives.sent("x", "Then.", ["D"])]
+    c = dict(lives.sent("1961-04-17", "<li>e</li>", para=True, kind="cal"), head='<div class="day"><div class="dh">')
+    got = lives.life_chunks(s + [c])
+    assert [y for y, _ in got] == [1898, 1898, 1949, 1949, 1961]
+    assert lives.life_html(s + [c]) == "".join(h for _, h in got)
+    assert got[-1][1].startswith('<div class="day')
