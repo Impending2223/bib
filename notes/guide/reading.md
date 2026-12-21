@@ -260,7 +260,7 @@ Settled cases (C1, C7, C8):
 
 NSC meetings. An item opens with its subject or speaker: "Minuteman. Gray briefs." The head keeps the meeting's number and drops item numbers ("Item 1"); items do not repeat "The NSC, 439th meeting,". An entry that stands alone keeps its number. Where `patch-check` counts a number leaving the line as a changed fact, mark the edit `kind: expand`.
 
-Visibility within one entry. One entry may have parts of different visibility. A Soviet report of a partner's words is Soviet-only for the report and Soviet-and-partner for the words ("Alekseyev to Moscow:" against "Guevara says ..."). An entry that mixes a private Soviet act with its public form is not split on that ground. A visibility ruling (`vis:only`) is scoped to a part.
+Visibility within one entry. One entry may have parts of different visibility. A Soviet report of a partner's words is Soviet-only for the report and Soviet-and-partner for the words ("Alekseyev to Moscow:" against "Guevara says ..."). An entry that mixes a private Soviet act with its public form is not split on that ground. A visibility ruling (`vis:only`) is scoped to a part. An act done in secret on a power's ground (an underground's deliberations, a clandestine operation) is not that power's by territory until exposed or made public: rule it `vis:only` for that part.
 
 ## Errors readers make most
 
