@@ -95,3 +95,7 @@ Ruled Nov. 11 (the owner: "Defaults on the other three"):
 2. The territory rule: as stated, every act within the territory, rulings for the exceptions (§3).
 3. Entries dated after the pin: greyed, as not yet known (§5).
 4. ~~Organizations~~: ruled Nov. 11 (§2): state parties' P and A; an organization a polity only where a claim is nonpublic-P to it and to no state party.
+
+## 11. The owner's design, not yet taken up
+
+Dec. 21, 2026. Low priority: no job is run only to fix visibility. The design, to be kept open: a public or private flag on each event-unit; an allegiance on each person; and two kinds of reference to persons and places, `a:` (address) and `p:` (provenance, "or perhaps provenance *and presence*"), which between them should settle most units mechanically. Until it is taken up, `tools/bib/vis.py` stays as it is. The `place:` field does not decide visibility: the program reads only the old place, city, province and state tags, so about 465 of some 28,800 calendar entries placed abroad can get knowledge by territory (§3). Read from the field as §3 stands, a U.S. post's own telegram would count as known to its host. The exceptions among places' parents: `rules/content.md`, C15.
