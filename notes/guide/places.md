@@ -45,18 +45,20 @@ A3. Regions: a Land or Bezirk of the two Germanys, a State of India, Việt Bắ
 
 ## Parents
 
-R1. A place is parented to its de facto sovereign (C15 [4a6d]): the state that governs it on the ground; a colony's, a protectorate's or a trust territory's, the power that rules it. Where control on the ground is contested by armed force or acts of government there, it is parented to each contestant while the contest lasts. A claim, a diplomatic note, fighting offshore or a raid is not control. The place takes its parents' "place:" tags.
+R1. The rule is C15 [fb14]. Each parent is recorded from the day it began to govern; days of fighting that changed control are contested, both places. A place named for its territory stands for its power (Mainland China, North Vietnam, Egypt for the UAR); the states and their titles are in `sources/polities.yaml`. Until the code job queued for it writes these parents into `sources/polities.yaml` and the build reads them there, the list below is where they are kept; then it gives way to that file.
 
-R2. The cases decided (the owner, Dec. 20-21, 2026; open ones in `work/questions.md`):
-- Taiwan, the Pescadores, Quemoy and Matsu: the Republic of China.
-- South Vietnam: the RVN; ground the NLF held or fought for, the RVN and the DRV (the NLF's acts are the DRV's).
-- Syria: the United Arab Republic (Egypt), Feb. 22, 1958-Sept. 28, 1961; itself before and after.
-- Zanzibar: the United Kingdom to Dec. 10, 1963; itself to Apr. 26, 1964; then Tanganyika (Tanzania from Oct. 29, 1964).
-- Tanganyika: the United Kingdom to Dec. 9, 1961; itself after.
-- Singapore: the United Kingdom to Sept. 16, 1963 (its self-government from June 3, 1959 was internal only: Britain kept defence, foreign affairs and the power to suspend its constitution); Malaysia to Aug. 9, 1965; itself after.
-- Sabah (North Borneo) and Sarawak: the United Kingdom to Sept. 16, 1963; Malaysia after. Indonesia's raids of 1963-66 are not control.
-- Northern Rhodesia and Nyasaland: the Federation of Rhodesia and Nyasaland, under the United Kingdom, to Dec. 31, 1963. Southern Rhodesia: the Federation to Dec. 31, 1963; the United Kingdom to Nov. 11, 1965; itself after (its government ruled it from the declaration of independence on).
-- Goa, Daman and Diu: Portugal to Dec. 19, 1961; India after.
-- West New Guinea: the Netherlands to Oct. 1, 1962; Indonesia from May 1, 1963. The paratroop drops of 1962 are not control.
-- Kashmir: each side of the ceasefire line of 1949 its holder (India; Pakistan); "Kashmir" as a whole, both. Aksai Chin: the People's Republic of China.
-- Gaza, Sinai, the West Bank with East Jerusalem, and the Golan Heights: Egypt, Jordan or Syria to the war of June 1967; Israel after.
+R2. Settled under C15 (open cases: `work/questions.md`, "Places' parents"):
+- Taiwan, with the Pescadores, Quemoy and Matsu: never Mainland China's.
+- South Vietnam: itself; ground the NLF held or fought for, North Vietnam too (the owner counts the NLF as the DRV).
+- Syria: Egypt from Feb. 22, 1958; itself from Sept. 28, 1961.
+- Zanzibar: the United Kingdom; itself from Dec. 10, 1963; Tanganyika from Apr. 26, 1964.
+- Tanganyika: the United Kingdom; itself from Dec. 9, 1961.
+- Singapore: the United Kingdom (its self-government of June 3, 1959 left Britain defence and foreign affairs); Malaysia from Sept. 16, 1963; itself from Aug. 9, 1965.
+- Sabah (North Borneo) and Sarawak: the United Kingdom; Malaysia from Sept. 16, 1963.
+- Northern Rhodesia and Nyasaland: the United Kingdom to their independence (Malawi July 6, 1964; Zambia Oct. 24, 1964). The Federation of Rhodesia and Nyasaland is no place.
+- Algeria: France; itself from July 3, 1962. Portuguese Guinea, Angola and Mozambique: Portugal. Katanga: the Congo (Léopoldville) throughout. Biafra: Nigeria throughout. The Pathet Lao's zones: Laos.
+- North Yemen: itself through the civil war (Egypt's army was there at its government's call). Aden and its protectorates: the United Kingdom; South Yemen from Nov. 30, 1967. The Federation of South Arabia is no place.
+- Goa, Daman and Diu: Portugal; India from Dec. 19, 1961 (Dec. 18-19 contested).
+- West New Guinea: the Netherlands; no parent from Oct. 1, 1962 (the UN's authority has no territory); Indonesia from May 1, 1963.
+- Kashmir: each side of the ceasefire line of 1949 its holder's. Aksai Chin: Mainland China.
+- Gaza, Sinai, the West Bank with East Jerusalem, the Golan Heights: Egypt, Jordan or Syria; Israel from June 10, 1967 (June 5-10 contested).
