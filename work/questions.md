@@ -17,3 +17,7 @@ Merging main into the new queue branch (from 8f0cc758 of claude/epic-meitner-egg
 ## The readers' notes in a book-check file that already exists
 
 Each reader writes its findings into the work's book-check file (`notes/book-checks/<card>.md`), and that file usually exists already. `./bib readers merge` brings each reader's new files into the tree but leaves a file that already exists, saying only that the reader changed it; neither the merger brief nor the guide says what is then done with the readers' lines. Default meanwhile: where each reader only added lines to the end of the file, the session appends them to the tree's file as written, the Sonnet reader's first, before the merger starts; anything else waits for your answer. Applies to: every run of two readers on a work with a book-check file (first, fix-pages, Dec. 19). Asked: 2026-12-19.
+
+## Places' parents: three cases the rule leaves open
+
+C15 [7eb5] parents a place to its de facto sovereign (`notes/guide/places.md`, "Parents"). Three cases it does not settle. (1) West New Guinea, Oct. 1, 1962-May 1, 1963, when the UN's Temporary Executive Authority governed it: is the UN its parent? Default meanwhile: the UN, for it governed. (2) The NEFA in the war of Oct. 20-Nov. 21, 1962, when Chinese troops held Tawang and other ground for weeks: both China and India? Default meanwhile: both, for the length of the fighting. (3) An entry on "Kashmir" as a whole: both India and Pakistan? Default meanwhile: both. Asked: 2026-12-21.

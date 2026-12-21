@@ -42,3 +42,21 @@ A1. The place field is where the act was done (C15): the place's "In". A place t
 A2. Exempt names: a name that may name no place here (a person's name, a name of fewer than four letters, "Germany", "Jordan", "Congo" beside Brazzaville, a common word at a sentence's head or in a quotation) is tagged only where the entry's place field or place tags give that place. The rest are listed in `notes/places/about-exempt-<date>.tsv` for a second pass by eye: where the name is the place, `./bib tag ID +a:place:KEY` (or `+a:polity:CODE`); else nothing. The script keeps a tag the eye added.
 
 A3. Regions: a Land or Bezirk of the two Germanys, a State of India, Việt Bắc are gazetteer rows `kind: region`; a place in one carries `region:` its key (dated where it changed: Bombay). A new place in those nations takes its region in its `place-key` op (`region: bavaria`). The "Places:" line pairs each place with its region, each region with its nation, a semicolon between nations ("Munich, Bavaria, West Germany; Vienna, Austria"); Syria stands under Egypt while the union lasted (to Sept. 28, 1961).
+
+## Parents
+
+R1. A place is parented to its de facto sovereign (C15 [7eb5]): the state that governs it on the ground; a colony's, a protectorate's or a trust territory's, the power that rules it. Where control on the ground is contested by armed force or acts of government there, it is parented to each contestant while the contest lasts. A claim, a diplomatic note, fighting offshore or a raid is not control. The place takes its parents' "place:" tags.
+
+R2. The cases decided (the owner, Dec. 20-21, 2026; open ones in `work/questions.md`):
+- Taiwan, the Pescadores, Quemoy and Matsu: the Republic of China.
+- South Vietnam: the RVN; ground the NLF held or fought for, the RVN and the DRV (the NLF's acts are the DRV's).
+- Syria: the United Arab Republic (Egypt), Feb. 22, 1958-Sept. 28, 1961; itself before and after.
+- Zanzibar: the United Kingdom to Dec. 10, 1963; itself to Apr. 26, 1964; then Tanganyika (Tanzania from Oct. 29, 1964).
+- Tanganyika: the United Kingdom to Dec. 9, 1961; itself after.
+- Singapore: the United Kingdom to Sept. 16, 1963 (its self-government from June 3, 1959 was internal only: Britain kept defence, foreign affairs and the power to suspend its constitution); Malaysia to Aug. 9, 1965; itself after.
+- Sabah (North Borneo) and Sarawak: the United Kingdom to Sept. 16, 1963; Malaysia after. Indonesia's raids of 1963-66 are not control.
+- Northern Rhodesia and Nyasaland: the Federation of Rhodesia and Nyasaland, under the United Kingdom, to Dec. 31, 1963. Southern Rhodesia: the Federation to Dec. 31, 1963; the United Kingdom to Nov. 11, 1965; itself after (its government ruled it from the declaration of independence on).
+- Goa, Daman and Diu: Portugal to Dec. 19, 1961; India after.
+- West New Guinea: the Netherlands to Oct. 1, 1962; Indonesia from May 1, 1963. The paratroop drops of 1962 are not control.
+- Kashmir: each side of the ceasefire line of 1949 its holder (India; Pakistan); "Kashmir" as a whole, both. Aksai Chin: the People's Republic of China.
+- Gaza, Sinai, the West Bank with East Jerusalem, and the Golan Heights: Egypt, Jordan or Syria to the war of June 1967; Israel after.
