@@ -52,6 +52,13 @@ STYLE:
     span), the title as printed to "hearing before", linked to govinfo; the committee, Congress and session, and the
     office named, muted; one line of source under the list. Every matched nominee has it, the calendar's own
     included. Who is whom and the line's form: tools/bib/hearings.py, RULES and STYLE 1.
+10. A person's entry over the pages' budget in ranges of years (the owner, Dec. 19, 2026; pages.py, STYLE 6): cut
+    at its Life's years (entry_pieces, life_chunks: a paragraph or a day's block goes with its first sentence's
+    year), a page a range, "Names: Zhou Enlai, 1960–62"; the head on the first, under his name; a later page opened
+    by his name and its years (h2, anchored '<key>-y<year>'), its Life, and on the last the record and the lists;
+    each page's list of persons links his first page; each carries the script that sends an anchor another page of
+    his years holds to it; his old page a stub that forwards. The build measures each entry alone on a page by year
+    for the plan (.cache/pages-map.json `names-years`).
 """
 import datetime
 import functools
@@ -2223,10 +2230,17 @@ def life_html(sents):
     """Running text. Each run of sentences with the same sources and the same pointers is one sentence block, its
     source block after it (the cites, then the pointers), and each sentence block is a paragraph; a new paragraph
     also at each office and election. The calendar's entries in its day blocks, a block a heading (STYLE 9)."""
-    paras, cur, block = [], [], None
+    return "".join(h for _, h in life_chunks(sents))
+
+
+def life_chunks(sents):
+    """life_html's paragraphs and day blocks in order, each with the year of its first sentence: [(year, html)], the
+    marks a person's entry is cut at when it is over the pages' budget (pages.py, STYLE 6). A sentence with no year in
+    its key takes the year before it (the first, the first year after it)."""
+    paras, cur, block, first = [], [], None, None
 
     def close():
-        nonlocal block, cur
+        nonlocal block, cur, first
         if block:
             ext, intl = block
             if ext:
@@ -2234,32 +2248,41 @@ def life_html(sents):
             if intl:
                 cur.append('<span class="lvq">' + pointers(list(intl)) + "</span>")
         if cur:
-            paras.append(" ".join(cur))
-        cur, block = [], None
-    days = None                         # the calendar's day block open: [its heading, its entries]
+            paras.append((first, " ".join(cur)))
+        cur, block, first = [], None, None
+    days = None                         # the calendar's day block open: [its heading, its entries, its first key]
 
     def close_day():
         nonlocal days
         if days:
-            paras.append(days[0] + '<ol class="e">' + "".join(days[1]) + "</ol></div>")
+            paras.append((days[2], days[0] + '<ol class="e">' + "".join(days[1]) + "</ol></div>"))
         days = None
     for s in sents:
         if s["kind"] == "cal":           # the calendar's entries, in its day blocks, a block a day (STYLE 9)
             close()
             if days and days[0] != s["head"]:
                 close_day()
-            days = days or [s["head"], []]
+            days = days or [s["head"], [], s["key"]]
             days[1].append(s["text"])
             continue
         close_day()
         key = (tuple(dict.fromkeys(s["ext"])), tuple(dict.fromkeys(s["int"])))
         if block is not None and (key != block or s["para"]):
             close()
+        if not cur:
+            first = s["key"]
         cur.append(s["text"])
         block = key
     close()
     close_day()
-    return "".join(p if p.startswith('<div class="day') else f'<p class="lvl">{p}</p>' for p in paras)
+    years = [int(k[:4]) if re.match(r"\d{4}", str(k or "")) else None for k, _ in paras]
+    known = [y for y in years if y is not None]
+    last = known[0] if known else 0
+    out = []
+    for y, (_, p) in zip(years, paras):
+        last = y if y is not None else last
+        out.append((last, p if p.startswith('<div class="day') else f'<p class="lvl">{p}</p>'))
+    return out
 
 
 # ---------------------------------------------------------------- the lists
@@ -2938,6 +2961,14 @@ def joined_problems(series, linker):
 
 
 def entry(series, linker, ptrs, p):
+    head, life, tail = entry_pieces(series, linker, ptrs, p)
+    return "\n".join(head + (["<h3>Life</h3>" + "".join(h for _, h in life)] if life else []) + tail)
+
+
+def entry_pieces(series, linker, ptrs, p):
+    """A person's name entry in three: ([its head's elements], [(year, html)] its Life's paragraphs and day blocks,
+    [the rest's elements, to the section's close]); entry() joins them, and a person's entry in years is cut at its
+    Life's years (pages.py, STYLE 6). No Life where it has no words."""
     if isinstance(p, str):
         p = person_for(series, p)
     name, names = p["name"], p["names"]
@@ -2990,9 +3021,10 @@ def entry(series, linker, ptrs, p):
     pts = [p_ for p_ in series_lines(subs, cal) if p_ != shown]
     if pts:
         out.append('<p class="lvs">In the series: ' + "; ".join(pts) + ".</p>")
-    lh = life_html(life)
-    if re.sub(r"<[^>]+>|\s", "", lh):         # no heading over an empty life
-        out.append("<h3>Life</h3>" + lh)
+    chunks = life_chunks(life)
+    if not re.sub(r"<[^>]+>|\s", "", "".join(h for _, h in chunks)):    # no heading over an empty life
+        chunks = []
+    head, out = out, []
     out.append(record_html(record, rp))
 
     def section(title, items, empty="None in the series.", cls="lvb", fold=None, foot=()):
@@ -3035,7 +3067,7 @@ def entry(series, linker, ptrs, p):
     section("White House recordings", rec, "None found.", "lvb lvf lvy", fold=f"{nr:,}")
     section("Secondary sources", by_date(g_about + babout))
     out.append("</section>")
-    return "\n".join(out)
+    return head, chunks, out
 
 
 CSS = """<style>
@@ -3208,8 +3240,8 @@ def pages(series, linker, template):
             for L in sorted(by_letter)) + "</p>"
         if cur and PG.names_parts(cur):
             h += '<p class="az azr">' + "".join(
-                f'<span aria-current="page">{x["label"]}</span>' if x["page"] == part else
-                f'<a href="{x["page"]}.html">{x["label"]}</a>' for x in PG.names_parts(cur)) + "</p>"
+                f'<span aria-current="page">{lab}</span>' if pg == part else
+                f'<a href="{pg}.html">{lab}</a>' for pg, lab in PG.names_bar(cur)) + "</p>"
         return h + "</div>"
 
     def names_list(ps, here):
@@ -3218,16 +3250,59 @@ def pages(series, linker, template):
             f'<li><a href="{"" if here else f"{home(p)}.html"}#{key_of(p["name"])}" data-rg="nm:{key_of(p["name"])}">'
             f'{esc(p["name"])}</a></li>'
             for p in ps) + "</ul>"
+    measured = {}                       # a person alone on a page: his entry's sizes by year (pages.py, STYLE 6)
+    in_years = {}                       # a person in years: his entry's pieces by page, and the anchors' exceptions
+
+    def years_of(p, part):
+        """A person's entry in years (pages.py, STYLE 6): ({page: [its elements]}, {anchor: page} the entries shown
+        in a year other than their id's)."""
+        k = key_of(p["name"])
+        if k not in in_years:
+            years = part["years"]
+            head, life, tail = entry_pieces(series, linker, ptrs, p)
+            by = [[] for _ in years]
+            for y, h in life:
+                by[PG.year_index(years, y)].append(h)
+            x, got = {}, {}
+            for i, q in enumerate(years):
+                for a in PG.IDS.findall("".join(by[i])):
+                    if PG.ENTRY_ANCHOR.match(a) and PG.year_page(years, a) != q["page"]:
+                        x[a] = q["page"]
+                if i == 0:
+                    els = list(head)
+                else:
+                    yt = PG.years_text(q["from"], q.get("to") or q["from"])
+                    els = [f'<section class="lv" id="{k}-y{q["from"]}"><h2 id="{k}-y{q["from"]}-h" '
+                           f'data-crumb="{esc(p["name"])}">{esc(p["name"])}, {yt}</h2>']
+                if by[i]:
+                    els.append("<h3>Life</h3>" + "".join(by[i]))
+                els += tail if i + 1 == len(years) else ["</section>"]
+                got[q["page"]] = els
+            PG.NAMES.setdefault("x", {}).update(x)
+            in_years[k] = (got, x)
+            measured[k] = sizes_of(p, head, life, tail)
+        return in_years[k]
+
+    def sizes_of(p, head, life, tail):
+        ys = {}
+        for y, h in life:
+            ys[y] = ys.get(y, 0) + len(h.encode("utf-8"))
+        ys = sorted(ys.items()) or [(0, 0)]
+        ys[0] = (ys[0][0], ys[0][1] + sum(len(h.encode("utf-8")) + 1 for h in head))
+        ys[-1] = (ys[-1][0], ys[-1][1] + sum(len(h.encode("utf-8")) + 1 for h in tail))
+        return {"letter": letter_of(p), "name": re.sub(r"<[^>]+>", "", p["name"]), "years": [list(y) for y in ys]}
     index.append(nav())
     for L in sorted(by_letter):
         ps = by_letter[L]
         index.append(f'<h2 id="{L}" data-short="{L.upper()}">{L.upper()}</h2>'
-                     + ('<p class="lvs">' + " · ".join(f'<a class="lvp" href="{x["page"]}.html">{x["label"]}</a>'
-                                                     for x in PG.names_parts(L)) + "</p>" if PG.names_parts(L) else "")
+                     + ('<p class="lvs">' + " · ".join(f'<a class="lvp" href="{pg}.html">{lab}</a>'
+                                                     for pg, lab in PG.names_bar(L)) + "</p>" if PG.names_parts(L) else "")
                      + names_list(ps, False))
         parts = [(pg, lab) for pg, lab, L_ in seq if L_ == L]
         for pg, lab in parts:
-            mine = [p for p in ps if home(p) == pg]
+            yr = PG.year_of_page(pg)     # one of a person's years' pages (pages.py, STYLE 6): his entry's piece
+            mine = [p for p in ps if key_of(p["name"]) == str(yr[0]["only"])] if yr else \
+                [p for p in ps if home(p) == pg]
             split = len(parts) > 1
             title = f"Names: {lab}" if split else f"Names: {L.upper()}"
             i = [x[0] for x in seq].index(pg)
@@ -3235,10 +3310,21 @@ def pages(series, linker, template):
                     f'<p class="logic">{len(mine):,} {"person" if len(mine) == 1 else "persons"}'
                     + (f"; {len(ps):,} under {L.upper()}." if split else ".") + "</p>",
                     nav(L, pg), '<p class="lvs"><a class="lvp" href="names.html">Index</a></p>' if not split else
-                    seam_line(seq, i), names_list(mine, True)]
+                    seam_line(seq, i), names_list(mine, not yr or yr[2] == 0)]
+            alone = None                 # a person alone on the page: his entry's bytes, for the plan (STYLE 6)
             for p in mine:
                 try:
-                    main.append(entry(series, linker, ptrs, p))
+                    if yr:
+                        main.append("\n".join(years_of(p, yr[0])[0][pg]))
+                        alone = (key_of(p["name"]), len(main[-1].encode("utf-8")))
+                    elif len(mine) == 1 and split:       # alone on a page: measured by year, for the plan
+                        head, life, tail = entry_pieces(series, linker, ptrs, p)
+                        main.append("\n".join(head + (["<h3>Life</h3>" + "".join(h for _, h in life)] if life
+                                                       else []) + tail))
+                        measured[key_of(p["name"])] = sizes_of(p, head, life, tail)
+                        alone = (key_of(p["name"]), len(main[-1].encode("utf-8")))
+                    else:
+                        main.append(entry(series, linker, ptrs, p))
                 except Exception as ex:          # one entry's fault names the person and does not stop the page; counted
                     import traceback              # (faults.py): the build exits 1
                     from . import faults
@@ -3252,11 +3338,21 @@ def pages(series, linker, template):
             if away:
                 main.append("<script>(function(){var m=" + json.dumps(away) + ";var t=m[location.hash.slice(1)];"
                             "if(t)location.replace(t);})();</script>")
+            if yr:                       # an anchor another page of his years holds, sent there
+                main.append(PG.years_script(yr[1], pg, in_years.get(str(yr[0]["only"]), ({}, {}))[1]))
             out[f"{pg}.html"] = wrap(template, title, main)
+            if alone and alone[0] in measured:           # the page's bytes around his entry
+                m = measured[alone[0]]
+                m["fixed"] = max(m.get("fixed") or 0, len(out[f"{pg}.html"].encode("utf-8")) - alone[1])
+        for part in PG.names_parts(L) or []:     # a person in years: his old page forwards (pages.py, STYLE 6)
+            if part.get("years"):
+                k = str(part["only"])
+                nm = next((p["name"] for p in ps if key_of(p["name"]) == k), None)
+                out[f"{part['page']}.html"] = PG.person_stub(part, in_years.get(k, ({}, {}))[1], nm)
         if PG.names_parts(L):          # the letter's old page: an anchor to its range's page (pages.py, STYLE 4)
             alias = {k: PG.names_href(filed[pk], pk) for k, pk in _CACHE.get("frus-alias", {}).items()
                      if k[:1] == L and pk in filed}
-            mine_ = {p["page"] for p in PG.names_parts(L)}    # a form joined in an entry of this letter whose own key
+            mine_ = {pg for pg, _ in PG.names_bar(L)}      # a form joined in an entry of this letter whose own key
             for a, at in (PG.names_anchors() or anchors(series)).items():   # files it in another range or letter
                 if at in mine_ and PG.names_page(L, a) != at:           # ('teng-hsiao-ping', in Deng's entry)
                     alias.setdefault(a, f"{at}.html#{a}")
@@ -3267,9 +3363,13 @@ def pages(series, linker, template):
     for old in (PG.conf().get("retired") or []):     # a range a later plan replaced: forwarded by its letter's ranges,
         L = old[len("names-"):][:1] if old.startswith("names-") else ""     # with the letter's aliases
         if L and old not in live and f"{old}.html" not in out and PG.names_parts(L):
-            out[f"{old}.html"] = PG.names_stub(L, aliases.get(L) or {})
+            part = PG.retired_years_page(old)          # a page of a person's years a later plan replaced: by his
+            out[f"{old}.html"] = PG.person_stub(part, PG.NAMES.get("x")) if part else \
+                PG.names_stub(L, aliases.get(L) or {})
     out["names.html"] = wrap(template, "Names", index)
     out["lives.html"] = moved("names.html")
+    if measured:
+        PG.save_names_cache(measured)
     return out
 
 

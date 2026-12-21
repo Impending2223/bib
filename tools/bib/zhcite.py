@@ -31,6 +31,7 @@ STYLE
    zuida de xiantan datong* 乌江最大的险滩打通 ("The biggest rapids of the Wu River are cleared")', short
    '*Wujiang zuida de xiantan datong*,'. Either paper's name, date and page print as one link to the page's
    copy (markup.py, WHOLE LINK).
+6. A card in a non-Latin script or in Vietnamese short of its transliteration, script or English: a warning (below).
 """
 import re
 
@@ -175,6 +176,11 @@ def text_problems(text):
         out.append(("warn", "a Chinese title glossed in 《》 or 〈〉 after a quoted title: '\"pinyin\" 字 (\"English\")' "
                             "(L7; python3 tools/works/zh_cites.py --write, or by hand where it cannot)"))
     for m, key in items(text):
+        before = text[m.start() - 1:m.start()] if m.start() else ""
+        if before and (before.isalnum() or before in ":,"):
+            out.append(("error", f"a quotation inside an item's title in double marks, so that only \"{m.group('py')}\" "
+                                 "reads as the title: single marks inside it, in the English too (C24; the owner, "
+                                 "Dec. 20, 2026)"))
         if not m.group("tr"):
             out.append(("warn", f"no English for the item \"{m.group('py')}\": a reader adds it"))
     return out
@@ -224,4 +230,124 @@ def problems(series):
                     if isinstance(tt, str):
                         for lvl, msg in text_problems(tt):
                             out.append((lvl, e.get("id"), msg))
+    return out
+
+
+# ---------------------------------------------------------------- cards in other scripts (STYLE 6)
+# 6. A card for a work in a non-Latin script gives its title in transliteration (`title`), in its own script
+#    (`script`) and in English (`trans`; the old forms: a translation in parentheses in the title or in square brackets
+#    in `c`, "Translation of the title:" in its note); each author and editor in transliteration and then in script.
+#    A work in Vietnamese gives its title's English; its script is the Latin. (C24 [748a]; the owner, Dec. 20, 2026:
+#    "a flag for CJK citations that don't accord with our threefold transliteration-CJK-translation mandate"; "We
+#    should also have complete transliteration-script-translation mapping on the citations and works. (Only for works
+#    in non-Latin scripts and Vietnamese, at least for now. I don't need translations of titles or corporate authors
+#    of works in French, German, Italian, Spanish...)"). A warning, card by card: the script comes from a source that
+#    prints it (works.py, the `script` field), never from the transliteration.
+#    The language is read from the card: characters, Cyrillic, kana, hangul, Arabic or Hebrew anywhere in it; else a
+#    title in pinyin (nearly every word splits into pinyin syllables), in Vietnamese (its diacritics, no Romanian
+#    letter, and no English, French or German small word), or in Russian transliteration (three words or more, nearly
+#    every one with a mark of it, "kh", "-yi", "-ogo", and no such small word). A Japanese or Korean title in romanization alone is not found.
+
+_INI = "b p m f d t n l g k h j q x zh ch sh r z c s y w".split()
+_FIN = ("a o e i u v ai ei ao ou an en ang eng ong er ia ie iao iu ian in iang ing iong ua uo uai ui uan un uang ue "
+        "ve uen").split()
+SYLLABLES = set(_FIN) | {i + f for i in _INI for f in _FIN} | {"lü", "nü", "lüe", "nüe", "lv", "nv"}
+
+
+def _syllables(w, memo=None):
+    w = w.lower()
+    memo = {} if memo is None else memo
+    if not w:
+        return True
+    if w in memo:
+        return memo[w]
+    ok = any(w[:k] in SYLLABLES and _syllables(w[k:].lstrip("'’"), memo) for k in range(min(6, len(w)), 0, -1))
+    memo[w] = ok
+    return ok
+
+
+def is_pinyin(text, least=2):
+    """True where the words of text (numbers and abbreviations aside) are pinyin, nearly all of them (STYLE 6)."""
+    words = [w for w in re.findall(r"[A-Za-züÜ'’]+", text or "") if len(w) > 1 or w.lower() in "aeo"]
+    words = [w.strip("'’") for w in words if w not in ("No", "Vol", "vol", "vols", "eds", "ed")]
+    if len(words) < least:
+        return False
+    good = sum(1 for w in words if w and all(_syllables(p) for p in w.split("-") if p))
+    return good >= max(least, round(0.85 * len(words)))
+
+
+CYR = re.compile("[\u0400-\u04ff]")
+OTHER = {"Japanese": re.compile("[\u3040-\u30ff]"), "Korean": re.compile("[\uac00-\ud7af]"),
+         "Arabic": re.compile("[\u0600-\u06ff]"), "Hebrew": re.compile("[\u0590-\u05ff]")}
+VIET = re.compile("[ăđơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]", re.I)
+ROMANIAN = re.compile("[şţșțîÎŞŢȘȚ]")
+RU_MARK = re.compile(r"kh|zh|shch|ts|iu|ia|ya|yu|(?:ii|yi|aya|oe|ogo|ykh|ikh|nyi|nye|oi|ei|ost|nie|ov|ev)$", re.I)
+WEST = re.compile(r"\b(?:the|of|and|in|to|a|an|for|on|with|from|after|at|by|le|la|les|des|du|de|et|der|die|und|das|"
+                  r"el|los|di|il)\b", re.I)
+
+
+def _russian(title):
+    words = re.findall(r"[A-Za-z']+", title)
+    if len(words) < 3 or WEST.search(title):
+        return False
+    return sum(1 for w in words if RU_MARK.search(w)) >= round(0.6 * len(words))
+
+
+def language(card):
+    """The card's language as STYLE 6 reads it: 'Chinese', 'Russian', 'Japanese', 'Korean', 'Arabic', 'Hebrew',
+    'Vietnamese', or None (a Latin-script language, or not known)."""
+    title = str(card.get("title") or "")
+    c = str(card.get("c") or "")
+    if not title:                                   # the old form: the title the first italic of `c`
+        m = re.search(r"\*([^*]+)\*", c)
+        title = m.group(1) if m else ""
+    main = title.split(" (")[0]
+    text = " ".join(str(card.get(k) or "") for k in ("title", "script", "c", "author", "editor"))
+    for name, rx in OTHER.items():
+        if rx.search(text):
+            return name
+    if CYR.search(text):
+        return "Russian"
+    if CJK.search(text) or is_pinyin(main, 2):
+        return "Chinese"
+    if VIET.search(main) and not WEST.search(main) and not ROMANIAN.search(main):
+        return "Vietnamese"
+    if _russian(main):
+        return "Russian"
+    return None
+
+
+SCRIPT = {"Chinese": CJK, "Russian": CYR, **OTHER}
+SCRIPT_NAME = {"Chinese": "characters", "Russian": "Cyrillic", "Japanese": "characters", "Korean": "hangul",
+               "Arabic": "Arabic script", "Hebrew": "Hebrew script"}
+
+
+RULE = {"Chinese": "L7", "Russian": "L9", "Vietnamese": "L8"}     # rules/languages.md; the rest by L4
+
+
+def script_card_problems(series):
+    """[(card id, message)] for each card in a non-Latin script or in Vietnamese short of the parts (STYLE 6)."""
+    out = []
+    for cid, card in series.works.cards.items():
+        lang = language(card)
+        if lang is None:
+            continue
+        rule = f" ({RULE.get(lang, 'L4')})"
+        title, c = str(card.get("title") or ""), str(card.get("c") or "")
+        if lang in SCRIPT:
+            rx = SCRIPT[lang]
+            if not (rx.search(str(card.get("script") or "")) or rx.search(title) or (not title and rx.search(c))):
+                out.append((cid, f"a {lang} title without its {SCRIPT_NAME[lang]} (`script`, from a source that "
+                                  "prints it)" + rule))
+        if not (card.get("trans") or " (" in title or (not title and "[" in c)
+                or "Translation of the title" in str(card.get("n") or "")):
+            out.append((cid, f"a {lang} title without its English (`trans`)" + rule))
+        if lang in ("Chinese", "Russian"):
+            for role in ("author", "editor"):
+                for a in card.get(role) or []:
+                    a = str(a)
+                    if SCRIPT[lang].search(a) or len(a.split()) < 2 or len(a.split()) > 3:
+                        continue
+                    if lang == "Russian" or is_pinyin(a, 2):
+                        out.append((cid, f"{role} {a!r} without {SCRIPT_NAME[lang]}, after the transliteration" + rule))
     return out
