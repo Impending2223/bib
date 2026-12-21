@@ -79,10 +79,10 @@ no:  Gilpatric at Hot Springs, Virginia, to the Business Council. The American s
 yes: Gilpatric to the Business Council at Hot Springs. The American second strike at least equal to any Soviet first strike. The missile gap reversed.
 ```
 
-**C13 [0e49]. The fields.** `id` from `./bib new-id cal DATE THREAD`, never renamed or reused; `when`, `date`, `thread`, `also`; no `s:`.
+**C13 [4834]. The fields.** `id` from `./bib new-id cal DATE THREAD`, never renamed or reused; `when`, `date`, `thread`, `also`; no `s:`.
 - `c`: what happened, in one to three clipped sentences: who, what, the number. A memoir's account is said to be one where it matters ("Johnson writes that ...").
 - `n`: the pointers, in the order of C20.
-- `tags`, hidden: `name:<key>` for every person the entry names or whose act it records, the President for his own acts. A person with no row in `sources/people.yaml` gets one, added by whoever tags the person, without asking leave. Not tagged: a namesake, a name in a case's title, an author named only as the source of an account, an eponym, an unnamed class of persons ("Check: who"). `state:`, `city:` for the American States and cities; `polity:` for a new state from the day it exists.
+- `tags`, hidden: `name:<key>` for every person the entry names or whose act it records, the President for his own acts. A person with no row in `sources/people.yaml` gets one, added by whoever tags the person, without asking leave. Not tagged: a namesake, a name in a case's title, an author named only as the source of an account, unless present at what it tells, an eponym, an unnamed class of persons ("Check: who"). `state:`, `city:` for the American States and cities; `polity:` for a new state from the day it exists.
 - The date, the place and the time, set from the record wherever it gives them (C15).
 - The house forms (places, Vietnamese names, election results, a law named in `c`, markup and YAML quoting): `notes/guide/entries.md`. `./bib check` enforces most of them.
 
@@ -104,7 +104,7 @@ yes: Gilpatric to the Business Council at Hot Springs. The American second strik
 
 ## E. Citing
 
-**C20 [97c4]. The order of `n`.** The primary record, read and linked; the works read, each with its pinpoint; "Made public:"; "To check:"; "See [[id]]"; "Names:"; any "Check:". A semicolon within a run of cites, a period at its end. "Names:" lists every person in `c` with a name entry, by surname ("Names: Heller, Tobin."); nothing follows it but a sentence of its own.
+**C20 [a453]. The order of `n`.** The primary record, read and linked; the works read, each with its pinpoint; "Made public:"; "To check:"; "See [[id]]"; "Names:"; any "Check:". A semicolon within a run of cites, a period at its end. "Names:" lists, by surname, every person `c` names whom C13 tags ("Names: Heller, Tobin."); nothing follows it but a sentence of its own.
 
 **C21 [416f]. The primary record first.** Where a record of the act exists, cite it first, read and linked, in the series' forms: the statute, the Public Papers, the Federal Register, the Congressional Record, the hearing, the FRUS document, the case, the opinion, the *Bulletin*, the recording, the Daily Diary, the library's file, a State's canvass or session laws. Where the event's first entry lacks the record, add it there too. A record found and not readable goes behind "To check:", with where it is. Many events have no record of their own; leave them, and say so in your notes. The forms and where each record is: `notes/guide/public-papers.md`, `notes/guide/reading.md`, "The records".
 
