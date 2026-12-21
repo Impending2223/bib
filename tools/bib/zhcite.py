@@ -1,4 +1,4 @@
-"""Chinese-language citations of the periodicals' items (C23 [748a]; notes/guide/reading.md, "Citation forms"; the
+"""Chinese-language citations of the periodicals' items (L7 [775c]; notes/guide/reading.md, "Citation forms"; the
 owner, Dec. 9 and Dec. 16, 2026; queue item "Chinese-language citations"): their forms, the short form the build
 prints after an item's first citation on a page, and the check that holds the data to the long form.
 
@@ -7,7 +7,7 @@ STYLE
    shortens. The paper is its card (C21 [86a4]: `[[w.renmin-ribao]]`, `[[w.cankao-xiaoxi]]`), whose citation is
    the paper's long form, '*Renmin ribao* 人民日报 (*People's Daily*)', and whose short form is '*Renmin ribao*':
    works.py's FIRST CITE prints the one at the paper's first citation on a page and the other after, so that the
-   paper is shortened on its own (C23: "A periodical or compilation and its item are each cited, and shortened, on
+   paper is shortened on its own (L7: "A periodical or compilation and its item are each cited, and shortened, on
    their own"). The item, a true or collective author first where there is one:
        "Wujiang zuida de xiantan datong" 乌江最大的险滩打通 ("The biggest rapids of the Wu River are cleared"),
        [[w.renmin-ribao]], [Jan. 8, 1960, 1](https://cn.govopendata.com/...)
@@ -16,7 +16,7 @@ STYLE
    the pinyin title in quotation marks (a quotation inside it in single marks), the characters as the source prints
    them with no 《》 or 〈〉 round them, the English in parentheses, in quotation marks where it is a title's
    translation; then the paper's card, the date and the page, linked to the page's copy where there is one.
-2. The short form of an item cited again on the page (C23: "every later citation on that page gives the
+2. The short form of an item cited again on the page (L7: "every later citation on that page gives the
    transliteration alone"): '"Wujiang zuida de xiantan datong," [[w.renmin-ribao]], [Jan. 8, 1960, 1](...)', its
    author's characters and translation dropped ('Guanchajia, "Ruci 'heping yitu',"' ...).
 3. A page is the calendar's page as works.first_cites counts it (cjk.page_rows: a half of the calendar, the entries
@@ -166,21 +166,21 @@ def text_problems(text):
         return out
     if BY_NAME.search(text):
         out.append(("error", "a Chinese paper cited by name: by its card, '[[w.renmin-ribao]], [Jan. 8, 1960, 1](url)' "
-                             "(C21, C23)"))
+                             "(C21, L7)"))
     if BRACKETS.search(text):
-        out.append(("error", "a title in 《》 or 〈〉 before a Chinese paper: no marks round a title (C23)"))
+        out.append(("error", "a title in 《》 or 〈〉 before a Chinese paper: no marks round a title (L7)"))
     if XINHUA.search(text):
-        out.append(("error", "a dispatch's \"Xinhua,\" before a Chinese paper: dropped (C23)"))
+        out.append(("error", "a dispatch's \"Xinhua,\" before a Chinese paper: dropped (L7)"))
     if GLOSSED.search(text) and not BRACKETS.search(text):
         out.append(("warn", "a Chinese title glossed in 《》 or 〈〉 after a quoted title: '\"pinyin\" 字 (\"English\")' "
-                            "(C23; python3 tools/works/zh_cites.py --write, or by hand where it cannot)"))
+                            "(L7; python3 tools/works/zh_cites.py --write, or by hand where it cannot)"))
     for m, key in items(text):
         if not m.group("tr"):
             out.append(("warn", f"no English for the item \"{m.group('py')}\": a reader adds it"))
     return out
 
 
-# A corporate author in a language other than English (C23): by the words such names are made of. Pinyin, as the
+# A corporate author in a language other than English (L2): by the words such names are made of. Pinyin, as the
 # cards write them ("Zhonggong Zhongyang Wenxian Yanjiushi", "'Peng Dehuai zhuan' bianxiezu"), Vietnamese, German,
 # French, Russian.
 CORP = re.compile(r"(?i:\b(?:bianxiezu|bianjizu|bianjibu|bianjishi|bianweihui|bianzuan|bianxiu|yanjiushi|yanjiusuo|"
@@ -196,7 +196,7 @@ CORP = re.compile(r"(?i:\b(?:bianxiezu|bianjizu|bianjibu|bianjishi|bianweihui|bi
 
 def card_problems(series):
     """[(card id, the name)] for each non-English corporate author or editor of a card with no translation in
-    square brackets after it (C23 [748a]: "Viện Lịch sử Quân sự Việt Nam [Military History Institute of
+    square brackets after it (L2 [24af]: "Viện Lịch sử Quân sự Việt Nam [Military History Institute of
     Vietnam]"). A reader supplies the translation (notes/cjk/corporate-authors-for-reader.tsv); a card gives it
     once, for every citation (notes/guide/reading.md, "Citation forms")."""
     out = []
