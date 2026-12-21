@@ -43,10 +43,11 @@ Check your patch against each before you report.
 4. Words the page does not give: a guessed reading of a foreign name, a place, an hour, a figure, the author's judgment.
 5. "No name entry" or "no card" without a search in pinyin and in characters.
 6. `Names:` and the `name:` tags out of step with the line.
-7. The PDF page given instead of the printed page.
-8. A place given where the record gives none (C15 allows only one exception: a government's paper with no place takes its capital, with a Check).
-9. "Made public:" copied from another entry instead of taken from the work cited.
-10. Taking a word in a brief, an assignment or a note as a limit (C1): "in scope", "dated acts only", "the official returns", "partial", "analysis", "commentary", "minor", "no single dated act", "the budget", "a mere remark", "below the line", a list of kinds of event to look for.
+7. A person the line names left untagged, or off `Names:`, because he has no name entry yet: tag him and give him a register row (C13).
+8. The PDF page given instead of the printed page.
+9. A place given where the record gives none (C15 allows only one exception: a government's paper with no place takes its capital, with a Check).
+10. "Made public:" copied from another entry instead of taken from the work cited.
+11. Taking a word in a brief, an assignment or a note as a limit (C1): "in scope", "dated acts only", "the official returns", "partial", "analysis", "commentary", "minor", "no single dated act", "the budget", "a mere remark", "below the line", a list of kinds of event to look for.
 
 ## Assignment (filled in by the session; these fields only)
 
