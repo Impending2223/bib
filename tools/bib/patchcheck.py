@@ -55,8 +55,10 @@ STYLE
     build (the series has changed under it); who the series held before is built only for a patch with an op
     outside the calendar.
 14. A person `c` names without his `name:` tag, on each calendar entry the patch adds or edits, as the dry run leaves
-    it: check's [name-untagged] (tools/bib/nametags.py), a warning; on an edited entry only what the edit brings
-    (a finding the entry had before is the tree's). Fixed by the `names` op, or silenced by `ok:name-untagged`.
+    it: check's [name-untagged] (tools/bib/nametags.py), a warning, its full forms and its titles and surnames alone
+    (nametags STYLE 6-9); on an edited entry only what the edit brings (a finding the entry had before is the
+    tree's). Fixed by the `names` op (a register row first for a person the series lacks), or silenced by
+    `ok:name-untagged`.
 15. The place tags (`polity:`, `state:`, `city:`, `province:`, `place:`) of each entry the patch adds or touches, as
     the dry run leaves it: a tag that names nothing is check's error (placepages.tag_errors, by check.entry_problems:
     8); a tag nothing else in the entry supports, check's [polity-tag], [state-tag] or [city-tag] (placepages.py,
@@ -494,7 +496,8 @@ def person_keys(series):
     from . import lives
     if not os.path.isdir(os.path.join(store.ROOT, "congress")):
         return None
-    for k in ("people", "everyone", "frus-alias", "frus-union", "name-untagged", "name-untagged-chars"):
+    for k in ("people", "everyone", "frus-alias", "frus-union", "name-untagged", "name-untagged-chars",
+              "name-untagged-wide"):
         lives._CACHE.pop(k, None)
     return {lives.key_of(p["name"]) for p in lives.everyone(series)} | set(lives._CACHE.get("frus-alias", {}))
 
@@ -556,8 +559,10 @@ def untagged_warnings(series, ops, lst, before):
         return []
     _, names = nametags.table(series)
     old = {(i, k) for i, k, _ in nametags.findings(series, list(before.values()))}
-    return [f"{i}: {nametags.message(k, w, names)} [{nametags.RULE}]"
-            for i, k, w in nametags.findings(series, ents) if (i, k) not in old]
+    out = [f"{i}: {nametags.message(k, w, names)} [{nametags.RULE}]"
+           for i, k, w in nametags.findings(series, ents) if (i, k) not in old]
+    old = {(i, k) for i, k, _ in nametags.wide_findings(series, list(before.values()))}
+    return out + [f"{i}: {m} [{nametags.RULE}]" for i, k, m in nametags.wide_findings(series, ents) if (i, k) not in old]
 
 
 def person_keys_ready(series):

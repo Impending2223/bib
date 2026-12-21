@@ -7,7 +7,7 @@ Off the queue: `work/shelf.md`, items shelved on the owner's word. Copies for th
 ## Running
 
 - **Pages the Dec. 17 runs left unread**: dec17-left's notes' lines that `leaveouts.py` flags, unread by its merger. From: the session, 2026-12-19. Last worked: 2026-12-19. Status: the Li Zhisui pages (English 16-300) and Xue Muqiao p. 202 read and merged Dec. 19 (li-zhisui-46, 194e0261; li-zhisui-151, ee55eff0); left: the flagged lines, for an auditor.
-- **Untagged names, the check widened**: `[name-untagged]` to catch a person written with a title and surname, entry or none, and a bare surname the entry's thread makes plain (the owner, Dec. 21: "our general problem of under-naming"). An Opus job on branch `claude/names-untagged-wider`. From: the owner, 2026-12-21. Last worked: 2026-12-21. Status: running.
+- **Untagged names, the check widened**: `[name-untagged]` now also catches a title and surname, entry or none, and a bare surname the thread makes plain (the owner, Dec. 20: "our general problem of under-naming"). From: the owner, 2026-12-20. Last worked: 2026-12-20. Status: merged; 3,596 new warnings (1,251 by title, 2,345 by surname; 38 of 40 sampled of each real). Readers fix them as they read (C13, C20).
 
 
 Reading is by two readers, one Sonnet and one Haiku, set up and merged with `./bib readers` (S11; `notes/guide/changing.md`); an item of `work/proposals/reading-queue-recovered.md` or the Drive plan is queued once the owner approves it.

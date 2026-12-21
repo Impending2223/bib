@@ -4,9 +4,10 @@ claimed cal.1961-04-30.cuba-bay-of-pigs-2
 --- exit 0
 
 $ ./bib patch-check inbox/08-duplicate-1.yaml
-== 08-duplicate-1.yaml: 0 errors, 2 warnings
+== 08-duplicate-1.yaml: 0 errors, 3 warnings
   warn   add cal.1961-04-30.cuba-bay-of-pigs-2: 1961-04-30 cuba-bay-of-pigs also holds cal.1961-04-30.cuba-bay-of-pigs (one event?)
   warn   cal.1961-04-30.cuba-bay-of-pigs-2: a duplicate of cal.1961-04-30.cuba-bay-of-pigs? at the merge (./bib resolve cal.1961-04-30.cuba-bay-of-pigs-2 --take ...; keep, for a duplicate that is distinct)
+  warn   cal.1961-04-30.cuba-bay-of-pigs-2: c names 'Fulbright', a surname alone, which of the persons the thread cuba-bay-of-pigs tags only Fulbright, J. William has; the entry does not tag him: add name:fulbright-j-william and the name to 'Names:' (the names op), or tag ok:name-untagged [name-untagged]
 
 --- exit 0
 
