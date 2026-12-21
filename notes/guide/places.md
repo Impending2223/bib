@@ -45,7 +45,7 @@ A3. Regions: a Land or Bezirk of the two Germanys, a State of India, Việt Bắ
 
 ## Parents
 
-R1. A place is parented to its de facto sovereign (C15 [7eb5]): the state that governs it on the ground; a colony's, a protectorate's or a trust territory's, the power that rules it. Where control on the ground is contested by armed force or acts of government there, it is parented to each contestant while the contest lasts. A claim, a diplomatic note, fighting offshore or a raid is not control. The place takes its parents' "place:" tags.
+R1. A place is parented to its de facto sovereign (C15 [4a6d]): the state that governs it on the ground; a colony's, a protectorate's or a trust territory's, the power that rules it. Where control on the ground is contested by armed force or acts of government there, it is parented to each contestant while the contest lasts. A claim, a diplomatic note, fighting offshore or a raid is not control. The place takes its parents' "place:" tags.
 
 R2. The cases decided (the owner, Dec. 20-21, 2026; open ones in `work/questions.md`):
 - Taiwan, the Pescadores, Quemoy and Matsu: the Republic of China.
