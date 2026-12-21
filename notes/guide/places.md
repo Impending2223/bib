@@ -45,7 +45,7 @@ A3. Regions: a Land or Bezirk of the two Germanys, a State of India, Việt Bắ
 
 ## Parents
 
-R1. The rule is C15 [fb14]. Each parent is recorded from the day it began to govern; days of fighting that changed control are contested, both places. A place named for its territory stands for its power (Mainland China, North Vietnam, Egypt for the UAR); the states and their titles are in `sources/polities.yaml`. Until the code job queued for it writes these parents into `sources/polities.yaml` and the build reads them there, the list below is where they are kept; then it gives way to that file.
+R1. The rule is C15 [3689]. Each parent is recorded from the day it began to govern; days of fighting that changed control are contested, both places. A place named for its territory stands for its power (Mainland China, North Vietnam, Egypt for the UAR); the states and their titles are in `sources/polities.yaml`. Until the code job queued for it writes these parents into `sources/polities.yaml` and the build reads them there, the list below is where they are kept; then it gives way to that file.
 
 R2. Settled under C15 (open cases: `work/questions.md`, "Places' parents"):
 - Taiwan, with the Pescadores, Quemoy and Matsu: never Mainland China's.
@@ -55,8 +55,9 @@ R2. Settled under C15 (open cases: `work/questions.md`, "Places' parents"):
 - Tanganyika: the United Kingdom; itself from Dec. 9, 1961.
 - Singapore: the United Kingdom (its self-government of June 3, 1959 left Britain defence and foreign affairs); Malaysia from Sept. 16, 1963; itself from Aug. 9, 1965.
 - Sabah (North Borneo) and Sarawak: the United Kingdom; Malaysia from Sept. 16, 1963.
-- Northern Rhodesia and Nyasaland: the United Kingdom to their independence (Malawi July 6, 1964; Zambia Oct. 24, 1964). The Federation of Rhodesia and Nyasaland is no place.
-- Algeria: France; itself from July 3, 1962. Portuguese Guinea, Angola and Mozambique: Portugal. Katanga: the Congo (Léopoldville) throughout. Biafra: Nigeria throughout. The Pathet Lao's zones: Laos.
+- Northern Rhodesia and Nyasaland: the United Kingdom to their independence (Malawi July 6, 1964; Zambia Oct. 24, 1964). Southern Rhodesia: the United Kingdom; itself from its declaration of independence, Nov. 11, 1965 (sanctions and the Beira patrol are not control). The Federation of Rhodesia and Nyasaland is no place.
+- Algeria: France; itself from July 3, 1962. Portuguese Guinea, Angola and Mozambique: Portugal; each itself from its independence. A war of independence on the ground before that: `work/questions.md`.
+- Katanga: contested, the Congo (Léopoldville) and Katanga itself, from July 11, 1960; the Congo alone from Jan. 1963. Biafra: contested, Nigeria and Biafra itself, from May 30, 1967; Nigeria alone from Jan. 15, 1970. The Pathet Lao's zones: Laos.
 - North Yemen: itself through the civil war (Egypt's army was there at its government's call). Aden and its protectorates: the United Kingdom; South Yemen from Nov. 30, 1967. The Federation of South Arabia is no place.
 - Goa, Daman and Diu: Portugal; India from Dec. 19, 1961 (Dec. 18-19 contested).
 - West New Guinea: the Netherlands; no parent from Oct. 1, 1962 (the UN's authority has no territory); Indonesia from May 1, 1963.
